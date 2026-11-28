@@ -7856,5 +7856,75 @@
     "image_credit": "J-Connect編集部（AI生成画像）",
     "content_type": "event",
     "home_order": 0
+  },
+  {
+    "id": "C034",
+    "content_type": "column",
+    "slug": "german-stollen-guide",
+    "url": "/germany/ja/events/columns/german-stollen-guide/",
+    "markdown_path": "/content/events/columns/german-stollen-guide.md",
+    "published": true,
+    "status": "published",
+    "home_visible": true,
+    "home_order": 1,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect editorial (AI-assisted; primary sources checked; no independent review claimed)",
+      "last_reviewed_at": "2026-11-28",
+      "next_review_due": "2027-10-01"
+    },
+    "title": "ドイツのシュトレンとは？｜断食のパンからクリスマス菓子へ・選び方と切り方",
+    "category": "季節・文化",
+    "summary": "白い粉砂糖に包まれたシュトレン。ドレスデンでの1474年の記録、豊かな材料へ変わった背景、金色の認証シールの意味をたどります。初めて買う人向けに原材料の見方、中央から切る方法、保存の目安も紹介します。",
+    "published_at": "2026-11-28",
+    "last_verified": "2026-11-28",
+    "canonical_url": "/germany/ja/events/columns/german-stollen-guide/",
+    "tags": [
+      "シュトレン",
+      "クリスマス",
+      "ドレスデン",
+      "ドイツのお菓子",
+      "アドベント",
+      "季節文化"
+    ],
+    "updated_at": "2026-11-28",
+    "related_articles": [
+      "advent-wreath-calendar-origin",
+      "german-bread-culture",
+      "christmas-tree-origin-germany",
+      "christmas-markets-duesseldorf"
+    ],
+    "city": "ドイツ全土・ドレスデン",
+    "location": "",
+    "event_date": "アドベント・クリスマスの季節",
+    "official_url": "https://www.dresdnerstollen.com/dresdner-christstollen/",
+    "official_sources": [
+      {
+        "title": "ザクセン州公式ポータル：ドレスデンのシュトレンと歴史（2026年11月28日確認）",
+        "url": "https://www.regionales.sachsen.de/spezialitaeten/details/dresdner-stollen"
+      },
+      {
+        "title": "ドレスデン・シュトレン保護協会：材料と製法（2026年11月28日確認）",
+        "url": "https://www.dresdnerstollen.com/dresdner-christstollen/"
+      },
+      {
+        "title": "ドレスデン・シュトレン保護協会：認証シールと産地表示（2026年11月28日確認）",
+        "url": "https://www.dresdnerstollen.com/nur-echt-mit-dem-siegel/"
+      },
+      {
+        "title": "ドレスデン・シュトレン保護協会：切り方・保存と文化の解説（2026年11月28日確認）",
+        "url": "https://www.dresdnerstollen.com/en/the-stollen-alphabet/"
+      },
+      {
+        "title": "ドレスデン・シュトレン保護協会：シュトレン祭2026（2026年11月28日確認）",
+        "url": "https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/"
+      }
+    ],
+    "image": "/assets/img/events/german-stollen-guide.webp",
+    "image_alt": "粉砂糖をまとったレーズン入りシュトレンと薄切りの断面を描いたAI生成イメージ"
   }
 ]

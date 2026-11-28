@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="870" viewBox="0 0 720 870" role="img" aria-labelledby="cafe-title cafe-desc">
+<title id="cafe-title">カフェ会話の3つの一言</title>
+<desc id="cafe-desc">注文はIch hätte gern einen Kaffee, bitte.。聞き返しはKönnten Sie das bitte wiederholen?。会計はIch würde gern bezahlen.。各節の表にも日本語訳とともに掲載している。</desc>
+<rect width="720" height="870" rx="24" fill="#f1f6f5"/>
+<g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif">
+<text x="40" y="49" font-size="22" fill="#176557">J-CONNECT / ドイツ語・学び</text>
+<text x="40" y="106" font-size="36" font-weight="700" fill="#193c48">カフェで使う3つの一言</text>
+<rect x="32" y="145" width="656" height="192" rx="18" fill="white"/>
+<text x="56" y="194" font-size="30" font-weight="700" fill="#176557">1　注文する</text>
+<text x="56" y="249" font-size="28" fill="#193c48">Ich hätte gern einen Kaffee, bitte.</text>
+<text x="56" y="300" font-size="28" fill="#3a515a">コーヒーを1杯お願いします。</text>
+<path d="M360 346v25m-8-8 8 8 8-8" fill="none" stroke="#176557" stroke-width="3"/>
+<rect x="32" y="382" width="656" height="192" rx="18" fill="white"/>
+<text x="56" y="431" font-size="30" font-weight="700" fill="#176557">2　聞き返す</text>
+<text x="56" y="486" font-size="28" fill="#193c48">Könnten Sie das bitte wiederholen?</text>
+<text x="56" y="537" font-size="28" fill="#3a515a">もう一度言っていただけますか。</text>
+<path d="M360 583v25m-8-8 8 8 8-8" fill="none" stroke="#176557" stroke-width="3"/>
+<rect x="32" y="619" width="656" height="192" rx="18" fill="white"/>
+<text x="56" y="668" font-size="30" font-weight="700" fill="#176557">3　会計する</text>
+<text x="56" y="723" font-size="28" fill="#193c48">Ich würde gern bezahlen.</text>
+<text x="56" y="774" font-size="28" fill="#3a515a">お会計をお願いします。</text>
+<text x="40" y="846" font-size="21" fill="#3a515a">編集部作成の学習用図解 / 2026-11-28</text>
+</g></svg>

@@ -109,7 +109,7 @@ const travelHubConfigs = [
     title: '週末・日帰り旅行',
     lead: 'デュッセルドルフ・NRWからの週末旅行を、日帰り、1泊、予約負担の三点で選びます。到着から帰路30分前までの現地時間が短い場合は、目的地を増やさず近場へ切り替えます。',
     articleSlugs: [
-      'aachen-day-trip', 'rhine-river-relax-guide', 'bremen-weekend-trip',
+      'duesseldorf-weekend-trips', 'aachen-day-trip', 'rhine-river-relax-guide', 'bremen-weekend-trip',
       'hamburg-weekend-trip', 'berlin-weekend-trip', 'munich-weekend-trip',
       'amsterdam-weekend-trip', 'brussels-weekend-trip', 'strasbourg-weekend-trip',
       'paris-weekend-trip', 'london-weekend-trip', 'copenhagen-weekend-trip',

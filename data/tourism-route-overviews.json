@@ -2247,6 +2247,117 @@
         "note": "OpenStreetMapの地点データ（Nominatim）から緯度経度を北が上の図へ投影してマーカーを配置。背景の公園・旧市街・森・線路の向きは模式表現で、道路形状や縮尺の資料ではない。"
       },
       "caption": "バート・ヴィルドゥンゲン中心部の概略図（縮尺不同）。地点の位置はOpenStreetMapで確認し、背景の公園・旧市街・森は模式的に描いています。地理参照：© OpenStreetMap contributors。"
+    },
+    {
+      "slug": "duesseldorf-weekend-trips",
+      "title": "アーヘン旧市街の基本ルート",
+      "alt": "アーヘン中央駅から大聖堂、旧市街、Elisenbrunnenを巡る観光案内図",
+      "asset": "/assets/images/living/aachen-day-trip-guide-map-v2.webp",
+      "asset_dimensions": {
+        "width": 1440,
+        "height": 960
+      },
+      "nodes": [
+        {
+          "id": "hbf",
+          "label": "Aachen Hbf",
+          "note": "到着・荷物",
+          "x": 453.6,
+          "y": 430,
+          "latitude": 50.7677663,
+          "longitude": 6.0913818,
+          "source": "https://www.openstreetmap.org/node/3070631211"
+        },
+        {
+          "id": "elisen",
+          "label": "Elisenbrunnen",
+          "note": "旧市街の入口",
+          "x": 249.6,
+          "y": 301,
+          "latitude": 50.7741045,
+          "longitude": 6.0868638,
+          "source": "https://www.openstreetmap.org/way/80716477"
+        },
+        {
+          "id": "dom",
+          "label": "Dom / Katschhof",
+          "note": "見学の固定点",
+          "x": 119.6,
+          "y": 287.7,
+          "latitude": 50.7747551,
+          "longitude": 6.0839856,
+          "source": "https://www.openstreetmap.org/way/20470246"
+        },
+        {
+          "id": "markt",
+          "label": "Rathaus / Markt",
+          "note": "広場を通り抜け",
+          "x": 110,
+          "y": 260.9,
+          "latitude": 50.7760729,
+          "longitude": 6.0837735,
+          "source": "https://www.openstreetmap.org/way/8068434"
+        },
+        {
+          "id": "printen",
+          "label": "Printen休憩",
+          "note": "午後を選び直す",
+          "x": 136.4,
+          "y": 273.3,
+          "latitude": 50.7754632,
+          "longitude": 6.0843576,
+          "source": "https://www.openstreetmap.org/way/5168919"
+        },
+        {
+          "id": "therme",
+          "label": "温泉施設",
+          "note": "別目的の分岐",
+          "x": 710,
+          "y": 120,
+          "optional": true,
+          "latitude": 50.7829925,
+          "longitude": 6.0970593,
+          "source": "https://www.openstreetmap.org/way/105659501"
+        }
+      ],
+      "edges": [
+        [
+          "hbf",
+          "elisen"
+        ],
+        [
+          "elisen",
+          "dom"
+        ],
+        [
+          "dom",
+          "markt"
+        ],
+        [
+          "markt",
+          "printen"
+        ]
+      ],
+      "optionalEdges": [
+        [
+          "printen",
+          "therme"
+        ]
+      ],
+      "illustration": {
+        "asset": "/assets/images/living/aachen-day-trip-guide-map-v2.webp",
+        "generated_at": "2026-07-26",
+        "style": "hand-painted watercolor-and-ink city guide",
+        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+      },
+      "geography": {
+        "verified_at": "2026-07-22",
+        "orientation": "north-up",
+        "source": "https://www.openstreetmap.org/copyright",
+        "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
+        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+      },
+      "caption": "アーヘン日帰りルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
     }
   ]
 }

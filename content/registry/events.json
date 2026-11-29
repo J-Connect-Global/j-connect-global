@@ -4,7 +4,7 @@
     "title": "デュッセルドルフ日本デー｜ライン川に映る日独交流と日本文化",
     "slug": "japan-day-duesseldorf",
     "image_url": "/assets/img/placeholders/jconnect-default-card.webp",
-    "image_alt": "Local event calendar card",
+    "image_alt": "ライン川に浮かぶ船の上に開いたデュッセルドルフ日本デーの花火",
     "category": "日本文化",
     "summary": "デュッセルドルフ日本デーを、食・武道・舞台・ポップカルチャー・花火が集まる催しとして紹介。大きな日本人コミュニティと街の関係、現地で見たい文化の交わりを解説します。",
     "url": "/germany/ja/events/japan-day-duesseldorf/",
@@ -12,8 +12,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-06-28",
-    "last_verified": "2026-06-28",
+    "updated_at": "2026-11-29",
+    "last_verified": "2026-11-29",
     "tags": [
       "日本文化",
       "日独交流",
@@ -30,9 +30,13 @@
     "canonical_url": "/germany/ja/events/japan-day-duesseldorf/",
     "city": "Düsseldorf",
     "location": "Rheinuferpromenade 周辺",
-    "event_date": "次回日程は公式発表を確認",
+    "event_date": "2027-05-22（土）",
     "official_url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw",
     "official_sources": [
+      {
+        "title": "デュッセルドルフ観光局：2027年5月22日の日本デー",
+        "url": "https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e"
+      },
       {
         "title": "Visit Düsseldorf：デュッセルドルフの日本人コミュニティ",
         "url": "https://www.visitduesseldorf.de/en/experience/sights/little-tokyo"
@@ -45,9 +49,10 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-28",
+      "last_reviewed_at": "2026-11-29",
       "next_review_due": "2027-06-28"
-    }
+    },
+    "image": "/assets/img/events/japan-day-duesseldorf.webp"
   },
   {
     "id": "E004",
@@ -4185,14 +4190,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-01",
+      "last_reviewed_at": "2026-11-29",
       "next_review_due": "2026-12-10"
     },
-    "title": "ドイツの大晦日はなぜ花火だらけ？｜販売期間・使用日・禁止区域のルール",
+    "title": "ドイツの年越し2026–27｜デュッセルドルフ・ケルンの大晦日イベント、花火規制とSilvesterの過ごし方",
     "category": "季節・文化",
-    "summary": "ドイツの一般向けF2花火は、原則12月29〜31日に販売され、18歳以上の人が12月31日・1月1日に使用できます。販売期間の日曜例外、教会・病院周辺の禁止、自治体の追加規制、環境面を一次情報で整理します。",
+    "summary": "2026年12月31日のデュッセルドルフとケルンで、第九、ライン川の年越し船、大聖堂のライトアップを比較。公演時刻・料金と最新の花火禁止区域、家で楽しむラクレット、年越し番組、ドイツ語の挨拶も紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-11-29",
     "tags": [
       "大晦日",
       "シルベスター",
@@ -4203,17 +4208,18 @@
       "デュッセルドルフ",
       "ケルン"
     ],
-    "updated_at": "2026-11-23",
+    "updated_at": "2026-11-29",
     "related_articles": [
+      "germany-events-2027",
       "germany-public-holidays-by-state",
       "nrw-christmas-opening-hours-2026",
-      "christmas-tree-origin-germany",
-      "three-kings-day-sternsinger"
+      "germany-new-year-family-trips",
+      "christmas-new-year-greetings"
     ],
     "city": "ドイツ全土",
     "location": "",
     "event_date": "2026-12-31 大晦日",
-    "official_url": "https://www.bmi.bund.de/SharedDocs/faqs/DE/themen/bevoelkerungsschutz/silvester/silvester.html",
+    "official_url": "https://www.duesseldorf.de/stadtrecht/3/32/2023",
     "official_sources": [
       {
         "title": "爆発物法 第1施行令（1. SprengV）第20条（年齢制限）",
@@ -4232,20 +4238,36 @@
         "url": "https://www.gesetze-im-internet.de/sprengv_1/__24.html"
       },
       {
-        "title": "連邦内務省：花火の取り扱い（よくある質問）",
-        "url": "https://www.bmi.bund.de/SharedDocs/faqs/DE/themen/bevoelkerungsschutz/silvester/silvester.html"
+        "title": "デュッセルドルフ市｜2026/27年の花火規制と区域図",
+        "url": "https://www.duesseldorf.de/stadtrecht/3/32/2023"
       },
       {
-        "title": "連邦環境庁（UBA）：大晦日の花火による微小粒子状物質",
-        "url": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk"
+        "title": "ケルン市｜2026年11月27日発表の禁止区域・照明計画",
+        "url": "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28812/index.html"
       },
       {
-        "title": "デュッセルドルフ市：旧市街の花火禁止（2025/26年）",
-        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2025-26-mehr-sicherheit-in-der-duesseldorfer-altstadt"
+        "title": "Heinersdorff Konzerte｜トーンハレの年越し公演",
+        "url": "https://www.heinersdorff-konzerte.de/de/konzerte/silvesterkonzert/1819"
       },
       {
-        "title": "ケルン市：爆竹禁止区域（2025/26年）",
-        "url": "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28087/index.html"
+        "title": "Kölner Philharmonie｜公演時刻・価格",
+        "url": "https://www.koelner-philharmonie.de/de/konzerte/silvesterkonzert/9336"
+      },
+      {
+        "title": "WDR｜大晦日のコンサートの中継",
+        "url": "https://www1.wdr.de/orchester-und-chor/sinfonieorchester/konzerte/termine/silvesterkonzert-148.html"
+      },
+      {
+        "title": "KD｜デュッセルドルフ発の年越し船",
+        "url": "https://www.k-d.com/produkt/all-inclusive-silvesterfahrt-duesseldorf/"
+      },
+      {
+        "title": "PASCH｜ドイツの年越し文化",
+        "url": "https://www.pasch-net.de/de/lernmaterial/kultur-musik/silvester-und-neujahr-in-dtl.html"
+      },
+      {
+        "title": "NDR｜Dinner for One の番組表",
+        "url": "https://www.ndr.de/fernsehen/programm/epg/Dinner-for-One-oder-Der-90-Geburtstag,sendung64956.html"
       }
     ],
     "image": "/assets/img/events/germany-silvester-fireworks-rules.webp",
@@ -8738,5 +8760,105 @@
     ],
     "image": "/assets/img/events/german-japanese-christmas-traditions.webp",
     "image_alt": "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ"
+  },
+  {
+    "id": "E043",
+    "published": true,
+    "slug": "germany-events-2027",
+    "url": "/germany/ja/events/germany-events-2027/",
+    "markdown_path": "/content/events/germany-events-2027.md",
+    "home_visible": false,
+    "home_order": 0,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "content_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（主催者・自治体の2027年開催案内と予約条件を照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-04"
+    },
+    "title": "2027年に体験したいドイツのイベント12選｜開催日・子連れの楽しみ方・予約時期",
+    "category": "季節行事",
+    "summary": "2027年のドイツで行きたいイベント12選。デュッセルドルフの日本デー、ルール地方の国際園芸博、カッセルのドクメンタ、ミュンヘンのオクトーバーフェストなど、主催者発表をもとに開催日、一般公開日、入場料、家族向けの見どころと予約時期を比較します。",
+    "status": "published",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/events/germany-events-2027/",
+    "tags": [
+      "ドイツ イベント 2027",
+      "ドイツのお祭り",
+      "ドイツ旅行",
+      "子連れ",
+      "NRW",
+      "年間カレンダー"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "duesseldorf-carnival-2026-27-guide",
+      "japan-day-duesseldorf",
+      "boot-duesseldorf-2027-guide",
+      "nrw-public-holidays-2027",
+      "nrw-school-holidays-2026-2027",
+      "germany-silvester-fireworks-rules"
+    ],
+    "city": "ドイツ各地",
+    "location": "デュッセルドルフ、ケルン、ルール地方、カッセル、ハンブルクほか",
+    "event_date": "2027年1月〜12月（各催しの日程は早見表を参照）",
+    "official_url": "https://www.iga2027.ruhr/tickets",
+    "official_sources": [
+      {
+        "title": "メッセ・デュッセルドルフ｜bootの入場券",
+        "url": "https://shop.messe-duesseldorf.de/cgi-bin/bms_visit/lib/pub/tt.cgi/Preise.html?lang=1&oid=46677&ticket=g_u_e_s_t"
+      },
+      {
+        "title": "デュッセルドルフ・カーニバル委員会｜行事日程",
+        "url": "https://www.duesseldorfer-carneval.de/de/pages/veranstaltungen-3"
+      },
+      {
+        "title": "ライプツィヒ・ブックフェア｜一般来場案内",
+        "url": "https://www.leipziger-buchmesse.de/de/besuchen/besucherinfo/"
+      },
+      {
+        "title": "ルール国際園芸博｜料金とチケットの有効範囲",
+        "url": "https://www.iga2027.ruhr/tickets"
+      },
+      {
+        "title": "ハンブルク市｜2027年の港の誕生祭",
+        "url": "https://www.hamburg.de/freizeit/hafengeburtstag-hamburg"
+      },
+      {
+        "title": "デュッセルドルフ観光局｜日本デー",
+        "url": "https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e"
+      },
+      {
+        "title": "ドクメンタ16｜開催日・料金・家族券",
+        "url": "https://documentasixteen.com/de/visit/faq"
+      },
+      {
+        "title": "キール週間｜子ども会場の案内",
+        "url": "https://kieler-woche.de/de/event/spiellinie.php"
+      },
+      {
+        "title": "ゲームズコム｜一般公開日",
+        "url": "https://www.gamescom.global/en/info/opening-times"
+      },
+      {
+        "title": "ドイツ文化財保護財団｜2027年のテーマ",
+        "url": "https://www.denkmalschutz.de/pressemitteilung/gemeinschaftsraeume-im-fokus-motto-zum-tag-des-offenen-denkmalsr-2027.html"
+      },
+      {
+        "title": "ミュンヘン・オクトーバーフェスト｜日程と開場時間",
+        "url": "https://www.oktoberfest.de/informationen/die-oeffnungszeiten"
+      },
+      {
+        "title": "ニュルンベルク観光局｜クリスマスマーケットの開催予定",
+        "url": "https://tourismus.nuernberg.de/reiseindustrie/christkindlesmarkt/auf-einen-blick/"
+      }
+    ],
+    "image": "/assets/img/events/germany-events-2027.webp",
+    "image_alt": "キール湾を進む大型帆船と多数のヨットを上空から見た様子"
   }
 ]

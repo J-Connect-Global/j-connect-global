@@ -1577,6 +1577,73 @@
         "/assets/img/events/german-japanese-christmas-traditions-480w.webp",
         "/assets/img/events/german-japanese-christmas-traditions-og.jpg"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_(DE),_Japan-Tag,_Feuerwerk_--_2022_--_0156.jpg",
+      "author": "© Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・形式変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/japan-day-duesseldorf.webp",
+        "/assets/img/events/japan-day-duesseldorf-768w.webp",
+        "/assets/img/events/japan-day-duesseldorf-480w.webp",
+        "/assets/img/events/japan-day-duesseldorf-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kieler_Woche_2014_Windjammerparade_1.jpg",
+      "author": "senior master",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "トリミング・縮小・形式変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/germany-events-2027.webp",
+        "/assets/img/events/germany-events-2027-768w.webp",
+        "/assets/img/events/germany-events-2027-480w.webp",
+        "/assets/img/events/germany-events-2027-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hafengeburtstag_2015_Einlaufparade_Wende.jpg",
+      "author": "Michael Krahe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade.webp",
+        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade-768w.webp",
+        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japantag_in_D%C3%BCsseldorf,_2024_(04).jpg",
+      "author": "Kürschner",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/japan-tag-duesseldorf-stall-2024.webp",
+        "/assets/images/events/japan-tag-duesseldorf-stall-2024-768w.webp",
+        "/assets/images/events/japan-tag-duesseldorf-stall-2024-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japan-Tag_2016_04.jpg",
+      "author": "Sven Volkens",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-tag-duesseldorf-kobudo-2016.webp",
+        "/assets/images/events/japan-tag-duesseldorf-kobudo-2016-768w.webp",
+        "/assets/images/events/japan-tag-duesseldorf-kobudo-2016-480w.webp"
+      ]
     }
   ]
 }

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="410" viewBox="0 0 620 410" role="img" aria-labelledby="title desc">
+<title id="title">料理講座の食材費は別払い？ 込み？</title>
+<desc id="desc">メットマンの魚料理は30ユーロに食材費約15ユーロを加え約45ユーロ。ノイスの南仏料理は食材費18ユーロ込みで44.25ユーロ。</desc>
+<rect width="620" height="410" rx="18" fill="#f9f6ee"/>
+<g font-family="sans-serif" fill="#293e38"><text x="30" y="49" font-size="33" font-weight="700">料理講座の食材費を比べる</text>
+<rect x="24" y="74" width="572" height="143" rx="11" fill="#ffffff"/><rect x="24" y="235" width="572" height="149" rx="11" fill="#edf4ef"/>
+<text x="45" y="112" font-size="27" font-weight="700">メットマン ｜ 魚とスキャンピ</text>
+<text x="45" y="154" font-size="24">受講料 €30 ＋ 当日の食材費 約€15</text>
+<text x="45" y="198" font-size="33" font-weight="700" fill="#9a422b">合計 約€45</text>
+<text x="45" y="275" font-size="27" font-weight="700">ノイス ｜ 南仏の料理</text>
+<text x="45" y="318" font-size="24">受講料に食材費 €18 を含む</text>
+<text x="45" y="363" font-size="33" font-weight="700" fill="#195a46">合計 €44.25</text></g>
+</svg>

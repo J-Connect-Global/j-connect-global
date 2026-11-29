@@ -14,9 +14,9 @@ next_review: "2027-04-15"
 canonical_url: "/germany/ja/living/nrw-fruit-picking-guide/"
 image: "/assets/img/living/nrw-fruit-picking-guide.webp"
 hero_image: "/assets/img/living/nrw-fruit-picking-guide.webp"
-image_alt: "いちご畑の畝を背景に、摘んだ赤いいちごを手に載せた様子"
-image_caption: "ドイツ南部アウクスブルクのいちご摘み。写真は収穫風景の一例です。"
-hero_image_caption: "ドイツ南部アウクスブルクのいちご摘み。写真は収穫風景の一例です。"
+image_alt: "いちご畑で、大人が持つ収穫かごに子どもが赤い実を入れる様子"
+image_caption: "親子で楽しむいちご狩りを描いたAI生成イメージ（J-Connect編集部制作）。"
+hero_image_caption: "親子で楽しむいちご狩りを描いたAI生成イメージ（J-Connect編集部制作）。"
 related_articles: ["duesseldorf-family-trip", "nrw-nature-relax-guide", "cologne-city-guide", "nrw-school-holidays-2026-2027"]
 official_sources:
   - title: "Benninghoven｜直売所と収穫畑の地図"

@@ -7286,7 +7286,7 @@
     "markdown_path": "/content/living/nrw-fruit-picking-guide.md",
     "published": true,
     "status": "published",
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 263,
     "hub_visible": true,
     "search_visible": true,
@@ -7371,6 +7371,6 @@
     ],
     "image": "/assets/img/living/nrw-fruit-picking-guide.webp",
     "hero_image": "/assets/img/living/nrw-fruit-picking-guide.webp",
-    "image_alt": "いちご畑の畝を背景に、摘んだ赤いいちごを手に載せた様子"
+    "image_alt": "いちご畑で、大人が持つ収穫かごに子どもが赤い実を入れる様子"
   }
 ]

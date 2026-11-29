@@ -14,7 +14,7 @@ next_review: "2027-02-01"
 canonical_url: "/germany/ja/living/nrw-adult-hobbies-guide/"
 image: "/assets/img/living/nrw-adult-hobbies-guide.webp"
 image_url: "/assets/img/living/nrw-adult-hobbies-guide.webp"
-image_alt: "陶芸の作業台で参加者が粘土の器を形づくる手元"
+image_alt: "陶芸教室で、作った器を手に笑顔を交わす参加者たち"
 image_caption: "陶芸体験をイメージしたAI生成画像です。"
 image_credit: "J-Connect編集部制作"
 related_articles: ["duesseldorf-relocation-guide", "nrw-school-holidays-2026-2027", "duesseldorf-city-guide"]

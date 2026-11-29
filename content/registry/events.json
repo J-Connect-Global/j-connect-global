@@ -210,6 +210,77 @@
     }
   },
   {
+    "id": "E041",
+    "slug": "germany-opera-ballet-classical-guide",
+    "url": "/germany/ja/events/germany-opera-ballet-classical-guide/",
+    "markdown_path": "/content/events/germany-opera-ballet-classical-guide.md",
+    "canonical_url": "/germany/ja/events/germany-opera-ballet-classical-guide/",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（劇場公式の公演表・料金・字幕・座席・アクセス案内を照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-01-05"
+    },
+    "published": true,
+    "title": "ドイツのオペラ・バレエ・クラシック鑑賞ガイド｜NRWから選ぶ劇場・チケット・座席・服装",
+    "category": "芸術・文化",
+    "summary": "ドイツで初めてオペラ、バレエ、クラシックを楽しむ人へ。デュッセルドルフ発で選べるNRWの公演料金、二人分の予算、字幕が見える席、割引、服装や拍手のタイミングを解説。ベルリン・ミュンヘン・ドレスデンの予約方法も紹介します。",
+    "status": "published",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "tags": [
+      "オペラ",
+      "バレエ",
+      "クラシック音楽",
+      "デュッセルドルフ",
+      "NRW",
+      "チケット",
+      "劇場"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "duesseldorf-city-guide",
+      "cologne-city-guide",
+      "germany-train-travel-guide",
+      "beethovenfest-bonn-2026-guide"
+    ],
+    "city": "デュッセルドルフ・NRWほか",
+    "location": "ライン歌劇場、トーンハレ、ケルン歌劇場ほか",
+    "event_date": "通年（開催日は劇場・公演による）",
+    "official_url": "https://www.operamrhein.de/spielplan/kalender/",
+    "official_sources": [
+      {
+        "title": "ライン歌劇場｜日付・会場から公演を探す",
+        "url": "https://www.operamrhein.de/spielplan/kalender/"
+      },
+      {
+        "title": "ケルン歌劇場｜公演日程・購入",
+        "url": "https://www.oper.koeln/programm"
+      },
+      {
+        "title": "ドルトムント劇場｜座席区分・料金",
+        "url": "https://www.theaterdo.de/karten-abo/kartenvorverkauf/"
+      },
+      {
+        "title": "バイエルン州立歌劇場｜発売日・申込方法",
+        "url": "https://www.staatsoper.de/kartenkauf"
+      },
+      {
+        "title": "ゼンパーオーパー｜3D座席図・購入方法",
+        "url": "https://www.semperoper.de/spielplan-tickets/wissenswertes-zum-kartenkauf.html"
+      }
+    ],
+    "image": "/assets/img/events/germany-opera-ballet-classical-guide.webp",
+    "image_url": "/assets/img/events/germany-opera-ballet-classical-guide.webp",
+    "image_alt": "赤い幕が開いた劇場で、客席から舞台とオーケストラを望む写真調のイメージ"
+  },
+  {
     "id": "E003",
     "title": "ボンで日本映画に出会う｜上映会から文化を読む楽しみ方",
     "slug": "bonn-japanese-film-festival",
@@ -8010,7 +8081,7 @@
     "image_alt": "木樽の注ぎ口のそばに並ぶ、濃い琥珀色のアルトと淡い金色のケルシュのイメージ"
   },
   {
-    "id": "E041",
+    "id": "E042",
     "published": true,
     "slug": "europe-scenic-marathons",
     "url": "/germany/ja/events/europe-scenic-marathons/",

@@ -181,7 +181,7 @@ Kitaや学校の先生へは、子どもの名前を入れて「Danke, dass Mia 
 | 健康を願う | Ein gesundes neues Jahr! | 健康な一年を！ |
 | 抱負を聞く | Hast du gute Vorsätze für 2027? | 2027年の抱負はある？ |
 
-ドイツの大晦日の過ごし方や花火のルールは、コラム「[ドイツの大晦日はなぜ花火だらけ？](/germany/ja/events/columns/germany-silvester-fireworks-rules/)」で紹介しています。
+友人に年越しの予定を聞かれたら、[ドイツの大晦日の食卓、年越し公演と花火のルール](/germany/ja/events/columns/germany-silvester-fireworks-rules/)も参考になります。
 
 ## 年末年始の単語
 

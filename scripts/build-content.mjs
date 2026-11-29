@@ -565,6 +565,10 @@ function markdownToHtml(markdown, context) {
   const lines = source.split('\n');
   const html = [];
   const headingIdCounts = new Map();
+  // Each race comparison row links to its profile. FAQ headings have no race row.
+  const raceHeadingIds = context.item.slug === 'europe-scenic-marathons'
+    ? new Set(Array.from(source.matchAll(/^\| \[[^\]]+\]\(#([^)]*)\)/gm), match => match[1]))
+    : null;
   let index = 0;
 
   while (index < lines.length) {
@@ -585,10 +589,11 @@ function markdownToHtml(markdown, context) {
       }
       const level = Math.min(heading[1].length + (heading[1].length === 1 ? 1 : 0), 3);
       const headingId = createUniqueHeadingId(headingText, headingIdCounts);
-      const classAttribute = context.item.slug === 'berlin-weekend-trip' && /^公式情報/.test(headingText)
+      let classAttribute = context.item.slug === 'berlin-weekend-trip' && /^公式情報/.test(headingText)
         ? ' class="official-source-section"'
         : '';
-html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${renderInline(heading[2], context)}</h${level}>`);
+      if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
+      html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${renderInline(heading[2], context)}</h${level}>`);
       index += 1;
       continue;
     }

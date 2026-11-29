@@ -828,6 +828,31 @@
         "/assets/images/events/schluessel-altbier-duesseldorf.webp",
         "/assets/images/events/schluessel-altbier-duesseldorf-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jungfrau-Marathon_2006_019.jpg",
+      "author": "Simon Mannweiler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング、縮小、WebP変換。加工版もCC BY-SA 4.0で公開。",
+      "files": [
+        "/assets/img/events/europe-scenic-marathons-jungfrau-2006.webp",
+        "/assets/img/events/europe-scenic-marathons-jungfrau-2006-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stockholm_Marathon_2017_02.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "リサイズ、WebP変換。加工版もCC BY-SA 4.0で公開。",
+      "files": [
+        "/assets/img/events/europe-scenic-marathons-stockholm-480w.webp",
+        "/assets/img/events/europe-scenic-marathons-stockholm-768w.webp",
+        "/assets/img/events/europe-scenic-marathons-stockholm.webp"
+      ]
     }
   ]
 }

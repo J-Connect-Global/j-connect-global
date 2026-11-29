@@ -1662,7 +1662,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-11-29",
     "last_verified": "2026-08-29",
     "tags": [
       "ケルンマラソン",
@@ -8152,5 +8152,75 @@
     ],
     "image": "/assets/img/events/germany-brewery-tours-altbier-koelsch.webp",
     "image_alt": "木樽の注ぎ口のそばに並ぶ、濃い琥珀色のアルトと淡い金色のケルシュのイメージ"
+  },
+  {
+    "id": "E042",
+    "published": true,
+    "slug": "europe-scenic-marathons",
+    "url": "/germany/ja/events/europe-scenic-marathons/",
+    "markdown_path": "/content/events/europe-scenic-marathons.md",
+    "home_visible": false,
+    "home_order": 0,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "content_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（大会主催者の規約・種目案内・公式登録窓口を照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-02-01"
+    },
+    "title": "ヨーロッパの絶景マラソン完全ガイド｜ドイツ発で選ぶ31大会",
+    "category": "遊び・スポーツ・家族",
+    "summary": "ユングフラウ、ツェルマットから地中海、白夜の北欧まで31大会を比較。2027年の日程、参加費、標高差、途中関門、デュッセルドルフからの行き方と家族の応援場所を、大会公式情報から選べます。",
+    "status": "published",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/events/europe-scenic-marathons/",
+    "tags": [
+      "ヨーロッパの絶景マラソン",
+      "海外マラソン",
+      "ユングフラウマラソン",
+      "ツェルマットマラソン",
+      "家族旅行",
+      "ランニング"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "cologne-marathon-2026-guide",
+      "cologne-family-trip",
+      "prague-weekend-trip",
+      "copenhagen-weekend-trip"
+    ],
+    "city": "欧州各地",
+    "location": "アルプス・湖岸・海岸・歴史都市・北欧・田園",
+    "event_date": "各大会の開催日は比較表を参照",
+    "official_url": "https://www.jungfrau-marathon.ch/de/",
+    "official_sources": [
+      {
+        "title": "ウィーン・主催者による一般受付終了の告知",
+        "url": "https://www.vienna-marathon.com/?go=news&newsid=4520"
+      },
+      {
+        "title": "LGTアルピン・2026年公式要項・料金と関門（PDF）",
+        "url": "https://www.lgt-alpin-marathon.li/CFDOCS/cms/admin/download.cfm?FileID=12556&GroupID=187"
+      },
+      {
+        "title": "ユングフラウ・マラソン公式コース・途中関門",
+        "url": "https://www.jungfrau-marathon.ch/de/strecke.html"
+      },
+      {
+        "title": "ツェルマット・マラソン公式種目案内",
+        "url": "https://www.zermattmarathon.ch/en/our-courses/marathon"
+      },
+      {
+        "title": "インターラーケン観光局・大会案内（標高比較図の出典）",
+        "url": "https://www.interlaken.swiss/en/planning/events/top-events/international-jungfrau-marathon"
+      }
+    ],
+    "image": "/assets/img/events/europe-scenic-marathons.webp",
+    "image_alt": "朝の光が差すアルプスの谷と青い湖を望む山道を、ランナーが進む写実的なイメージ"
   }
 ]

@@ -7204,5 +7204,79 @@
     "image_url": "/assets/img/living/bundid-eat-registration-germany.webp",
     "image_caption": "AI生成の編集イメージ。実際の身分証や行政ポータル画面を撮影したものではありません。",
     "image_credit": "J-Connect編集部（AI生成画像）"
+  },
+  {
+    "id": "L126",
+    "slug": "german-regional-cuisine-guide",
+    "url": "/germany/ja/living/german-regional-cuisine-guide/",
+    "markdown_path": "/content/living/german-regional-cuisine-guide.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 126,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "living",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（観光局・店舗公式メニュー・製品表示を照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-02-28"
+    },
+    "title": "ドイツ料理・郷土料理ガイド｜地域別の名物、味と注文のしかた",
+    "category": "暮らし・買い物",
+    "summary": "デュッセルドルフの血のソーセージとリンゴ、港町の魚サンド、南西部の包み麺。ドイツ各地の名物を写真・ドイツ語名・味で引き、NRWの店での予算や注文、スーパーの食材選びまで使える保存版です。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/german-regional-cuisine-guide/",
+    "tags": [
+      "ドイツ料理",
+      "郷土料理",
+      "デュッセルドルフ",
+      "NRW",
+      "食文化",
+      "買い物"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "germany-bread-guide",
+      "duesseldorf-city-guide",
+      "cafe-restaurant-phrases",
+      "german-stollen-guide"
+    ],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ観光局｜醸造所とラインラント料理",
+        "url": "https://www.visitduesseldorf.de/storys/2026/01/29/6-hotspots-brauhaus-duesseldorf-altbier/"
+      },
+      {
+        "title": "Himmel & Ähd｜定番メニュー・日替わり・予約",
+        "url": "https://www.himmel-aehd.de/"
+      },
+      {
+        "title": "FRÜH am Dom｜現行メニューと予約",
+        "url": "https://www.frueh-am-dom.de/brauhaus.html"
+      },
+      {
+        "title": "ベルギッシェス・ラント観光案内｜伝統のコーヒーテーブル",
+        "url": "https://www.dasbergische.de/uebernachtung-und-einkehr/essen-und-trinken/bergische-kaffeetafel"
+      },
+      {
+        "title": "ハンブルク観光局｜港町の魚料理",
+        "url": "https://www.hamburg-tourism.de/shoppen-geniessen/restaurants-cafes/fischerhaus/"
+      },
+      {
+        "title": "バイエルン州観光案内｜オーバーバイエルンの名物",
+        "url": "https://erlebe.bayern/listicles/oberbayern-kulinarisch/"
+      },
+      {
+        "title": "BÜRGER｜野菜入りスープ用マウルタッシェの材料と調理法",
+        "url": "https://www.buerger.de/produkte/gemuese-suppenmaultaschen-250g"
+      }
+    ],
+    "image": "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead.webp",
+    "hero_image": "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead.webp",
+    "image_alt": "ラインラントの郷土料理ヒンメル・ウン・エートの盛り付け例"
   }
 ]

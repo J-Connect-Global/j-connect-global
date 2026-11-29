@@ -13,8 +13,9 @@ last_verified: "2026-11-29"
 next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/germany-hands-on-experiences/"
 image: "/assets/img/living/germany-hands-on-experiences.webp"
-image_alt: "打ち粉を広げた台でパン生地を両手でこねる様子"
-image_caption: "パン作りの手つきを写した参考写真。"
+image_alt: "ろくろの上で、両手を使って赤土の器を形づくる様子"
+image_caption: "ろくろで器を形づくる様子を描いたAI生成の編集イメージです。"
+image_credit: "J-Connect編集部（AI生成画像）"
 related_articles: ["german-wine-regions-guide", "german-beer-purity-law", "germany-bread-guide", "duesseldorf-family-trip", "cologne-family-trip"]
 official_sources:
   - title: "デュッセルドルフ観光局｜旧市街の醸造所めぐり"

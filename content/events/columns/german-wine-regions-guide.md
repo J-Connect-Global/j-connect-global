@@ -29,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-10-27"
+updated_at: "2026-11-29"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/german-wine-regions-guide/"
 official_url: "https://www.deutscheweine.de/regionen"
@@ -123,6 +123,8 @@ NRWに住む人にとって身近なのは、ライン川を南へさかのぼ�
 ラベルのドイツ語が少し読めるようになると、ワイン売り場はぐっと楽しい場所になります。次の週末は、リースリングのボトルを1本選んで、どの産地の、どんな段階のワインなのか、ラベルを眺めてみてはいかがでしょうか。
 
 実際に出かけるときは、[アールとフランケンのワイン蔵を訪ねる｜ドイツの体験ガイド](/germany/ja/living/germany-hands-on-experiences/)で料金と予約方法を確認できます。
+
+夕食に合わせて一本選ぶなら、[ドイツのスーパーで買えるワインの比較表](/germany/ja/living/germany-supermarket-wine/)で、店頭の品名、味の表示、容量、価格を確認できます。
 
 ## 参考情報（2026年10月27日参照）
 

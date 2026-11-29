@@ -29,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-11-29"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/online-shopping-returns-germany/"
 official_url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/widerruf-im-internet-was-tun-wenn-sich-der-onlineshop-quer-stellt-60076"
@@ -99,6 +99,8 @@ image_credit: "Illustration / J-Connect"
 4. **撤回と保証は別のもの**：壊れていた物の修理や交換を求める権利（2年間の法定保証）は、14日の撤回とは別にあります。
 
 荷物の受け取りについては「[DHLのパックステーションの使い方](/germany/ja/living/dhl-packstation-guide/)」も参考にしてください。
+
+購入前に割引条件を比較したい方は、[ドイツの年末セールの買い物ガイド](/germany/ja/living/germany-year-end-sale-shopping/)へ。チラシの期間と通常の単価を並べて、いつ、どの店で買うとよいかを判断できます。
 
 ## 参考情報（2026年10月29日参照）
 

@@ -1647,6 +1647,71 @@
     "image": "/assets/img/living/bad-wildungen-weekend-trip.webp"
   },
   {
+    "id": "T022",
+    "title": "デュッセルドルフ発の週末旅行33選｜日帰り・1泊2日・2泊3日で巡る5か国",
+    "slug": "duesseldorf-weekend-trips",
+    "category": "観光",
+    "summary": "デュッセルドルフから車・鉄道で行ける週末旅行先33か所を5か国から厳選。片道の所要時間、城や湖への最後の乗り継ぎ、子連れでの歩き方、予算、予約先を日程別に比較できます。",
+    "url": "/germany/ja/living/duesseldorf-weekend-trips/",
+    "markdown_path": "/content/living/duesseldorf-weekend-trips.md",
+    "published": true,
+    "status": "published",
+    "published_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "tags": [
+      "デュッセルドルフ",
+      "週末旅行",
+      "日帰り旅行",
+      "子連れ旅行",
+      "鉄道旅行"
+    ],
+    "home_visible": false,
+    "home_order": 222,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "canonical_url": "/germany/ja/living/duesseldorf-weekend-trips/",
+    "related_articles": [
+      "germany-train-travel-guide",
+      "aachen-day-trip",
+      "nrw-nature-relax-guide",
+      "brussels-weekend-trip",
+      "strasbourg-weekend-trip"
+    ],
+    "official_sources": [
+      {
+        "title": "ドイツ鉄道・国際列車検索",
+        "url": "https://int.bahn.de/en"
+      },
+      {
+        "title": "オランダ鉄道・国内乗り継ぎ",
+        "url": "https://www.ns.nl/en/journeyplanner/"
+      },
+      {
+        "title": "ベルギー鉄道・国際線",
+        "url": "https://www.b-europe.com/EN"
+      },
+      {
+        "title": "ルクセンブルク・公共交通検索",
+        "url": "https://www.mobiliteit.lu/en/"
+      },
+      {
+        "title": "フランス国鉄・列車検索",
+        "url": "https://www.sncf-connect.com/en-en/"
+      }
+    ],
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（施設・観光局の案内を照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-03-01"
+    },
+    "image": "/assets/img/living/duesseldorf-weekend-trips.webp",
+    "image_alt": "川沿いの町とブドウ畑を見下ろす高台の古城"
+  },
+  {
     "id": "L011",
     "title": "ドイツの放送負担金（旧GEZ）｜月18.36ユーロ・同居は1住戸1件・免除と引っ越し",
     "slug": "rundfunkbeitrag-guide",

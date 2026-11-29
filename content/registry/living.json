@@ -3732,14 +3732,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：NRW州日曜・祝日法第2条の祝日11日を原典で確認し、2027年の日付と曜日を計算で検算（復活祭3月28日）。学校休暇はBASSで確認",
-      "last_reviewed_at": "2026-10-27",
+      "last_reviewed_at": "2026-11-29",
       "next_review_due": "2027-01-27"
     },
     "title": "NRWの祝日2027年一覧｜連休・ブリッジデー・学校休暇との違い",
     "category": "暮らし・買い物",
     "summary": "NRWの2027年の法定祝日11日を曜日つきで一覧化。休暇を1日取ると連休になる日、週末に重なる祝日の注意点、学校休暇やKitaの休園日との違いを整理します。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-11-29",
     "next_review": "2027-01-27",
     "canonical_url": "/germany/ja/living/nrw-public-holidays-2027/",
     "tags": [
@@ -3750,7 +3750,7 @@
       "休暇計画",
       "学校休暇"
     ],
-    "updated_at": "2026-10-27",
+    "updated_at": "2026-11-29",
     "related_articles": [
       "nrw-school-holidays-2026-2027",
       "germany-public-holidays-by-state",
@@ -3762,6 +3762,14 @@
     "image_caption": "AI生成の編集イメージ。特定の場所や実際の休日を記録した写真ではありません。",
     "image_credit": "AI-generated editorial image",
     "official_sources": [
+      {
+        "title": "NRW州議会の2027年公式カレンダー",
+        "url": "https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMI18-213.pdf"
+      },
+      {
+        "title": "NRW州教育省の学校休暇日程",
+        "url": "https://bass.schule.nrw/Inhalt/191.htm"
+      },
       {
         "title": "NRW州：日曜・祝日に関する法律",
         "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
@@ -7417,7 +7425,7 @@
     "image_credit": "J-Connect編集部制作",
     "title": "デュッセルドルフ周辺で始める大人の習い事｜スポーツ・陶芸・料理の料金と体験参加",
     "category": "季節・文化",
-    "summary": "デュッセルドルフの成人水泳・サルサ・ボルダリング、ラーティンゲンの陶芸、ノイスの料理・洋裁を比較。単発・連続講座・クラブの参加条件、初回費用、継続料金、日本語の親子ダンス、予約先を案内します。",
+    "summary": "デュッセルドルフのヨガ・ピラティス・水泳、ラーティンゲンの陶芸、ノイスの料理教室などを比較。体験料金と通常料金、通う回数、予約先を紹介します。",
     "status": "published",
     "published_at": "2026-11-29",
     "last_verified": "2026-11-29",
@@ -7438,6 +7446,14 @@
       "duesseldorf-city-guide"
     ],
     "official_sources": [
+      {
+        "title": "YogaKitchenの体験料金・通常料金",
+        "url": "https://www.yogakitchen-duesseldorf.de/preise-und-tarife-der-yogakitchen.php"
+      },
+      {
+        "title": "Pilates Düsseldorfの初回料金・取消条件",
+        "url": "https://pilates-duesseldorf.net/de/preise/"
+      },
       {
         "title": "デュッセルドルフ市営プール｜成人の初心者水泳",
         "url": "https://www.baeder-duesseldorf.de/kurse/schwimmkurse-fuer-erwachsene/anfaengerkurs-fuer-erwachsene/"

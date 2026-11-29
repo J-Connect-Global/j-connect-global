@@ -1644,6 +1644,18 @@
         "/assets/images/events/japan-tag-duesseldorf-kobudo-2016-768w.webp",
         "/assets/images/events/japan-tag-duesseldorf-kobudo-2016-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weckmann.jpg",
+      "author": "Flammingo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/weckmann-bread.webp",
+        "/assets/images/events/weckmann-bread-480w.webp"
+      ]
     }
   ]
 }

@@ -33,6 +33,10 @@ Use Japanese first outside `/content/learn-german/`:
 
 Event guides give culture, history, local meaning, atmosphere, works, performers, or programme enough space to answer "why is this worth experiencing?" Practical details should help a reader decide whether and how to attend; step-by-step instructions for every possible movement, item, or contingency should not dominate the article.
 
+### Article covers and social previews
+
+Use a relevant photograph or a clearly disclosed photorealistic editorial AI image for the article cover, its Open Graph preview and the first image on X and Threads. For identifiable products, locations and events, prefer an accurately identified photograph. Label archive dates, AI imagery and product illustrations so readers can distinguish them from documentary photographs. Retain useful diagrams inside the article or on later slides. For licensed images, record the source, creator, permitted use and edits, and check that credit is visible on the published page. Verify the mobile crop and social preview when changing a cover.
+
 ## Generated Files
 
 Running the content build and layout application updates:

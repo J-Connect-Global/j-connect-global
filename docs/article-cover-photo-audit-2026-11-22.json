@@ -1746,14 +1746,13 @@
       "canonical": "/germany/ja/events/columns/saint-nicholas-day-germany/",
       "currently_configured_image": "/assets/img/events/saint-nicholas-day-germany.webp",
       "image_url_mismatch": false,
-      "alt": "玄関に置かれたブーツに、みかんやくるみ、チョコレートが入っている様子を描いたイラスト",
-      "status": "requires_photographic_cover_review",
+      "alt": "玄関の子ども用ブーツに、みかんと金紙のチョコレートが入っている様子",
+      "status": "photo_replaced_december_calendar",
       "priority": "P3",
       "visual_screening": {
-        "date": "2026-11-25",
-        "method": "Manual contact-sheet inspection of exact repository assets",
-        "source_run": 45704843207,
-        "result": "illustration_replacement_candidate"
+        "date": "2026-11-29",
+        "method": "Visual inspection of new disclosed AI cover and responsive set",
+        "result": "photorealistic_editorial_cover"
       }
     },
     {

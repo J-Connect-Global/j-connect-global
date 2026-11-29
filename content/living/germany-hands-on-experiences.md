@@ -147,6 +147,8 @@ Am Trippelsberg 170, 40589 Düsseldorf-Itter。連絡先ページから電話ま
 
 徒歩入口はKlinikstraße 1, 97070 Würzburg。敷地に入ってから、新しいワインショップ横の庭に集合します。2026年の公表日程は12月20日までの金〜日で、曜日により開始時刻が異なります。公式ショップで日付を指定して予約し、翌年は新しいカレンダーを確認してください。公開枠の英語対応は要照会。[地図](https://www.google.com/maps/search/?api=1&query=Juliusspital%20Klinikstra%C3%9Fe%201%20W%C3%BCrzburg) ／ [公開見学・予約](https://www.juliusspital-weingut.de/besuch/weinfuehrungen-und--proben/) ／ [入口と集合場所](https://www.juliusspital-weingut.de/besuch/besucherinfo/index.html) ／ [ドイツワインの13産地とラベルの読み方](/germany/ja/events/columns/german-wine-regions-guide/)
 
+さらに産地を比べたい人には、[ドイツのワイナリー巡りの専門ガイド](/germany/ja/events/columns/germany-winery-tours/)に試飲・見学・収穫体験の予約方法をまとめています。
+
 ## デュッセルドルフ発、半日と週末の組み方
 
 | 使える時間 | 行程例 | 予約する順番 |

@@ -8,7 +8,7 @@ summary: "デュッセルドルフへの赴任が決まった人向けの入口�
 status: "published"
 published: true
 published_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-11-29"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/duesseldorf-relocation-guide/"
@@ -65,6 +65,8 @@ image_alt: "住居、住民登録、保険、銀行、通信、交通に使う�
 - 万一の賠償に備える：[個人賠償責任保険](/germany/ja/living/liability-household-insurance-germany/)
 
 ### 生活が落ち着いてから
+
+- 地域で一緒に運動したり趣味を始めたりするなら、[デュッセルドルフ周辺の大人の習い事・体験参加ガイド](/germany/ja/living/nrw-adult-hobbies-guide/)で通いやすい教室を探せます。
 
 - ごみの分別と収集日（デュッセルドルフの例あり）：[ごみ分別ガイド](/germany/ja/living/germany-waste-sorting-guide/)
 - 返却できる飲料容器：[Pfand返却ガイド](/germany/ja/living/germany-pfand-return-guide/)

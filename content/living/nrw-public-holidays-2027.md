@@ -7,8 +7,8 @@ summary: "NRWの2027年の法定祝日11日を曜日つきで一覧化。休暇�
 status: "published"
 published: true
 published_at: "2026-10-27"
-updated_at: "2026-10-27"
-last_verified: "2026-10-27"
+updated_at: "2026-11-29"
+last_verified: "2026-11-29"
 next_review: "2027-01-27"
 canonical_url: "/germany/ja/living/nrw-public-holidays-2027/"
 tags: ["NRW","祝日","2027年","連休","休暇計画","学校休暇"]
@@ -17,6 +17,10 @@ image_alt: "NRW州の公園や自然の中で休暇を過ごすイメージ"
 image_caption: "AI生成の編集イメージ。特定の場所や実際の休日を記録した写真ではありません。"
 related_articles: ["nrw-school-holidays-2026-2027","germany-public-holidays-by-state","kita-u3-tagesmutter-guide","duesseldorf-family-trip"]
 official_sources:
+  - title: "NRW州議会の2027年公式カレンダー"
+    url: "https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMI18-213.pdf"
+  - title: "NRW州教育省の学校休暇日程"
+    url: "https://bass.schule.nrw/Inhalt/191.htm"
   - title: "NRW州：日曜・祝日に関する法律"
     url: "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
   - title: "NRW州：学校休暇"
@@ -49,7 +53,7 @@ NRW州の祝日法に定められた祝日を、2027年の暦日に当てはめ�
 | 12月25日 | 土 | クリスマス第1日 | 土曜日に重なります。 |
 | 12月26日 | 日 | クリスマス第2日 | 日曜日に重なります。 |
 
-日付と曜日は2026年10月27日にNRW州の祝日法と公式カレンダーを照合しています。勤務先の休日や個別の勤務表は別途確認してください。
+日付と曜日は2026年11月29日に[NRW州議会の2027年カレンダー](https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMI18-213.pdf)と照合しました。勤務先の休日や個別の勤務表は別途確認してください。
 
 この一覧はNRW州の法定祝日を対象にしています。ドイツ全土で祝日がすべて同じというわけではなく、州によって追加の祝日が異なります。たとえば、宗教改革記念日はNRW州の法定祝日ではありません。
 
@@ -70,6 +74,8 @@ NRW州の祝日法に定められた祝日を、2027年の暦日に当てはめ�
 
 連休の行き先を探すなら、[2027年に体験したいドイツのイベント12選](/germany/ja/events/germany-events-2027/)で、休みを取れる日と開催日を照らし合わせられます。
 
+![展望台から緑の斜面越しに見下ろすアイフェルのルール湖](/assets/images/living/eifel-hirschley-lake.webp "5月の連休に歩く行き先の一例。写真は2021年5月のヒルシュライ展望台からの眺め。")
+
 ## 祝日が土日に重なったら？
 
 2027年は、メーデーが土曜日、ドイツ統一の日が日曜日、クリスマスが土曜日と日曜日に当たります。これらが別の平日に自動的に振り替わると考えて予定を組むのは避けてください。
@@ -81,6 +87,10 @@ NRW州の祝日法に定められた祝日を、2027年の暦日に当てはめ�
 州の法定祝日と学校休暇は別のカレンダーです。NRWの2027年春休みは3月22日〜4月3日で、聖金曜日・復活祭翌月曜日を含む期間と重なります。学校ごとに決まる移動休日もあるため、州共通の休暇一覧だけでは、子どもの学校のすべての休校日が分かるとは限りません。
 
 保育施設（Kita）の休園日も、学校休暇と必ず一致するわけではありません。勤務先への休暇申請や代替保育を決める前に、学校と保育施設の年間予定をそれぞれ確認してください。学校休暇の日付は「[NRWの学校休暇2026/27年度](/germany/ja/living/nrw-school-holidays-2026-2027/)」にまとめています。
+
+2027年5月は、17日（月）の祝日に続き、18日（火）も州の学校休暇です。土日休みの保護者が18日に出勤する場合は、子どもの預け先を確認してください。[州教育省の休暇日程](https://bass.schule.nrw/Inhalt/191.htm)
+
+![保育室で子どもと保育者が積み木で遊ぶ場面](/assets/images/living/childcare-play-editorial-v2.webp "園の休みは通園先の年間予定表で確認します。AI生成の編集イメージ。")
 
 ## 休暇を決める前のチェックリスト
 

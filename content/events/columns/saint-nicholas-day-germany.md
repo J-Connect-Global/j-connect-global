@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-11-29"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/saint-nicholas-day-germany/"
 official_url: "https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus"
 image: "/assets/img/events/saint-nicholas-day-germany.webp"
-image_alt: "玄関に置かれたブーツに、みかんやくるみ、チョコレートが入っている様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。聖ニコラウスの日のテーマを表したもので、特定の家庭を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "玄関の子ども用ブーツに、みかんと金紙のチョコレートが入っている様子"
+image_caption: "12月5日の夜に置いた靴に、翌朝、小さな贈り物が届く習慣を描いた写真調AI生成画像です。"
+image_credit: "AI生成画像／J-Connect編集部"
 ---
 
 # 聖ニコラウスの日とは？｜12月6日の朝、靴にお菓子が入っている理由と、ラインラントの「ヴェックマン」
@@ -85,6 +85,8 @@ image_credit: "Illustration / J-Connect"
 
 このパンの人形は、もともと司教ニコラウスの姿を表したもので、ラインラントではかつてニコラウスの日に焼かれていました。今では、ニコラウスの日より前から店に並び、11月11日の聖マルティン祭にも欠かせないパンになっています（[LVR：ヴェックマンのラインラントの祖先](https://www.lvr.de/de/nav_main/derlvr/presse_1/pressemeldungen/press_report_archiv_31360.jsp)）。聖マルティン祭については「[コメルンの聖マルティン祭2026](/germany/ja/events/kommern-saint-martin-2026-guide/)」で紹介しています。
 
+![白いパイプを抱えた人の形のパンが3個並ぶ](/assets/images/events/weckmann-bread.webp "白いパイプが目印のヴェックマン。パン屋や地域によって姿が違います。")
+
 ![ヴェックマンはレーズンの目と陶器のパイプが付いた人の形のパンで、地域によってシュトゥーテンケールなどと呼ばれ、もとは司教ニコラウスの姿を表していたことを示した図](/assets/images/events/weckmann-rhineland.svg "図解：J-Connect。LVR（ラインラント地域連合）の資料に基づく（2026年10月29日参照）。")
 
 ## サンタクロースとクリストキント
@@ -95,6 +97,10 @@ image_credit: "Illustration / J-Connect"
 
 つまりドイツの子どもたちは、12月6日にニコラウスから、そしてクリスマスにはクリストキントやヴァイナハツマンから、2回贈り物をもらえることが多いのです。
 
+![クリスマスツリーの下に積まれた包装済みの贈り物](/assets/images/events/christmas-eve-in-germany-1.webp "12月24日のプレゼントの置き方の一例。6日の朝に靴をのぞく習慣とは別に、イブに贈り物を開ける家庭があります。")
+
+[クリスマスイブに招かれたときの過ごし方](/germany/ja/events/columns/christmas-eve-in-germany/)もあわせて読むと、二つの贈り物の機会を区別できます。
+
 ## 家庭で楽しむヒント
 
 1. **靴をきれいに磨いておく**：「きれいな靴にしか入れてもらえない」と言われることもあり、前の晩に家族で靴を磨くのも楽しい準備です。
@@ -102,7 +108,7 @@ image_credit: "Illustration / J-Connect"
 3. **幼稚園や学校の行事を確認**：12月6日の前後に、ニコラウスが来る行事があることがあります。お便りを確認しておきましょう。
 4. **ヴェックマンを味わう**：パン屋さんで1つ買って、パイプが付いているか確かめてみてください。
 
-12月6日の朝、靴の中のみかんを見つけた子どもの笑顔は、4世紀の司教の伝説が、今もドイツの家庭に生きている証です。
+12月6日の靴に入れるお菓子を選ぶなら、[スーパーで買える季節のお菓子7種](/germany/ja/events/columns/german-christmas-supermarket-sweets/)で、味や原材料を比べられます。
 
 ## 参考情報（2026年10月29日参照）
 

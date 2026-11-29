@@ -2868,6 +2868,18 @@
     "summary": "2027年1月からドイツで変わる制度を、在独日本人の生活に関わる項目に絞って整理。決定済みのものと、まだ法案段階のものを分けて解説します。",
     "official_sources": [
       {
+        "title": "連邦参議院の同意決議（2026年11月20日）",
+        "url": "https://dserver.bundestag.de/brd/2026/0576-26B.pdf"
+      },
+      {
+        "title": "連邦議会の所得税改革法案の審議記録",
+        "url": "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787"
+      },
+      {
+        "title": "ドイツ鉄道のドイツチケット料金と継続手続き",
+        "url": "https://www.bahn.de/angebot/regio/deutschland-Ticket"
+      },
+      {
         "title": "連邦労働社会省：2027年の社会保険計算値を閣議決定（2026年10月7日）",
         "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-sozialversicherungsrechengroessen-2027.html"
       },
@@ -2940,8 +2952,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-21",
-    "updated_at": "2026-11-22",
-    "last_verified": "2026-11-07",
+    "updated_at": "2026-11-29",
+    "last_verified": "2026-11-29",
     "canonical_url": "/germany/ja/events/news/germany-january-2027-changes/",
     "official_url": "",
     "url": "/germany/ja/events/news/germany-january-2027-changes/",
@@ -2955,8 +2967,8 @@
     "review": {
       "status": "needs_review",
       "reviewed_by": "AI-assisted update; human editorial review pending",
-      "last_reviewed_at": "2026-11-07",
-      "next_review_due": "2026-11-14"
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-15"
     },
     "image": "/assets/img/events/germany-january-2027-changes.webp",
     "image_alt": "ドイツの制度変更を調べるためカレンダーと書類とユーロ紙幣を整理した机のAI生成イメージ",
@@ -4384,7 +4396,7 @@
       "季節文化",
       "ラインラント"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-11-29",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "kommern-saint-martin-2026-guide",
@@ -4421,7 +4433,7 @@
       }
     ],
     "image": "/assets/img/events/saint-nicholas-day-germany.webp",
-    "image_alt": "玄関に置かれたブーツに、みかんやくるみ、チョコレートが入っている様子を描いたイラスト"
+    "image_alt": "玄関の子ども用ブーツに、みかんと金紙のチョコレートが入っている様子"
   },
   {
     "slug": "cologne-cathedral-632-years",

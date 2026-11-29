@@ -4,7 +4,7 @@ title: "デュッセルドルフ周辺で始める大人の習い事｜スポー
 slug: "nrw-adult-hobbies-guide"
 category: "季節・文化"
 tags: ["デュッセルドルフ", "習い事", "スポーツクラブ", "VHS", "友達作り", "NRW", "駐在生活"]
-summary: "デュッセルドルフの成人水泳・サルサ・ボルダリング、ラーティンゲンの陶芸、ノイスの料理・洋裁を比較。単発・連続講座・クラブの参加条件、初回費用、継続料金、日本語の親子ダンス、予約先を案内します。"
+summary: "デュッセルドルフのヨガ・ピラティス・水泳、ラーティンゲンの陶芸、ノイスの料理教室などを比較。体験料金と通常料金、通う回数、予約先を紹介します。"
 status: "published"
 published: true
 published_at: "2026-11-29"
@@ -19,6 +19,10 @@ image_caption: "陶芸体験をイメージしたAI生成画像です。"
 image_credit: "J-Connect編集部制作"
 related_articles: ["duesseldorf-relocation-guide", "nrw-school-holidays-2026-2027", "duesseldorf-city-guide"]
 official_sources:
+  - title: "YogaKitchenの体験料金・通常料金"
+    url: "https://www.yogakitchen-duesseldorf.de/preise-und-tarife-der-yogakitchen.php"
+  - title: "Pilates Düsseldorfの初回料金・取消条件"
+    url: "https://pilates-duesseldorf.net/de/preise/"
   - title: "デュッセルドルフ市営プール｜成人の初心者水泳"
     url: "https://www.baeder-duesseldorf.de/kurse/schwimmkurse-fuer-erwachsene/anfaengerkurs-fuer-erwachsene/"
   - title: "TV Ratingen｜成人のクロール講座"
@@ -69,6 +73,17 @@ official_sources:
 ### 泳げない大人のための水泳教室
 
 市内のプールを運営する **Bäder Düsseldorf** の成人初心者コースは、泳げない方が対象。45分×12回で216.50ユーロ、入場料込みです。会場の一つはFreizeitbad Düsselstrand（Kettwiger Straße 50, 40233 Düsseldorf）。水着・タオル・プール用サンダルなどを持参します。オンラインに日程が出ても販売前の場合があり、受付開始は各コース開始の4週間前です。公式案内で通えるプールを選び、その施設のショップで予約します。[対象者・料金・プール別の申込み](https://www.baeder-duesseldorf.de/kurse/schwimmkurse-fuer-erwachsene/anfaengerkurs-fuer-erwachsene/)
+
+## ヨガやピラティスを1回だけ試したいとき
+
+ヨガもピラティスも、初回から回数券を買わずに参加できる教室があります。デュッセルドルフ市内の2例を、2026年11月29日の公式料金で比べました。
+
+| 教室 | 初回 | 2回目以降に見るところ |
+| --- | --- | --- |
+| [YogaKitchen（オーバーカッセル）](https://www.yogakitchen-duesseldorf.de/preise-und-tarife-der-yogakitchen.php) | 公開クラスの体験は通常10ユーロ | 都度払いの通常料金は60分18ユーロ、75分20ユーロ、90分22ユーロ。選んだ回の長さを確認 |
+| [Pilates Düsseldorf](https://pilates-duesseldorf.net/de/preise/) | 事前に相談して少人数グループの体験へ。60分25ユーロ | グループは最大6人で、通常の単発は32ユーロ。予約後の無料キャンセルは開始48時間前まで |
+
+まず公式の日程で行ける曜日を探し、初参加なら「初めてですが、この回に参加できますか」と予約時に伝えてください。ピラティスの個人体験は80ユーロで、グループ体験とは別料金です。
 
 ## 冬に試す屋内クラス｜親子ダンス、ひとりでサルサ、初めてのボルダリング
 

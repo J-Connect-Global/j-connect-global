@@ -7449,6 +7449,100 @@
     "image_alt": "牛肉のルラーデンの断面、芋団子、赤キャベツと小皿の焼きソーセージ"
   },
   {
+    "id": "L163",
+    "slug": "nrw-fruit-picking-guide",
+    "url": "/germany/ja/living/nrw-fruit-picking-guide/",
+    "markdown_path": "/content/living/nrw-fruit-picking-guide.md",
+    "published": true,
+    "status": "published",
+    "home_visible": true,
+    "home_order": 263,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（各施設の収穫案内・料金告知と照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-04-15"
+    },
+    "title": "ドイツのフルーツ狩り・農園体験ガイド｜デュッセルドルフ近郊のいちご狩りから秋のりんごまで",
+    "category": "家族・子育て",
+    "summary": "ドイツで果物や花を摘める季節を年間カレンダーで紹介。デュッセルドルフ、エアクラート、ノイス、ケルン周辺の畑を、住所・最低収穫量・予約・交通・子連れの過ごし方で選べます。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/nrw-fruit-picking-guide/",
+    "tags": [
+      "フルーツ狩り",
+      "いちご狩り",
+      "農園体験",
+      "子連れ",
+      "デュッセルドルフ",
+      "NRW"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "duesseldorf-family-trip",
+      "nrw-nature-relax-guide",
+      "cologne-city-guide",
+      "nrw-school-holidays-2026-2027"
+    ],
+    "official_sources": [
+      {
+        "title": "Benninghoven｜直売所と収穫畑の地図",
+        "url": "https://bauerngarten-benninghoven.de/index.html"
+      },
+      {
+        "title": "Brachter Hof｜いちごの料金・最低量（2026年5月23日の案内）",
+        "url": "https://www.brachterhof.de/2026/05/23/langes-wochenende-und-erdbeeren-pfluecken-%F0%9F%8D%93%F0%9F%8D%93%F0%9F%8D%93/"
+      },
+      {
+        "title": "Erdbeerhof Dahmen｜畑の地図",
+        "url": "https://www.erdbeerhof-dahmen.de/standorte/"
+      },
+      {
+        "title": "Erdbeerhof Dahmen｜ベリー畑への公共交通",
+        "url": "https://www.erdbeerhof-dahmen.de/so-erreichen-sie-unsere-erdbeerfelder/"
+      },
+      {
+        "title": "Erdbeerhof Dahmen｜ブルーベリーの数量別料金",
+        "url": "https://www.erdbeerhof-dahmen.de/was-kostet-blaubeeren-pfluecken/"
+      },
+      {
+        "title": "Hofladen Weeger｜サワーチェリーの時期と最低量",
+        "url": "https://www.hofladen-weeger.de/sus-und-sauerkirschen/"
+      },
+      {
+        "title": "Gut Clarenhof｜夏の花摘み",
+        "url": "https://gut-clarenhof.de/sonnenblumen/"
+      },
+      {
+        "title": "Gut Clarenhof｜農園カフェ",
+        "url": "https://gut-clarenhof.de/hofcafe/"
+      },
+      {
+        "title": "Obstplantagen Krämer｜2026年のりんご狩り",
+        "url": "https://biokraemer.de/demeter-aepfel-zum-selber-pfluecken/"
+      },
+      {
+        "title": "Gut Halfeshof｜かぼちゃ体験・団体申込み",
+        "url": "https://www.halfeshof.de/Kuerbisschnitzen-fuer-Schulklassen--Kindergaerten--OGATA-s-_24.aspx"
+      },
+      {
+        "title": "エアクラート自然保護センター｜イベント日程",
+        "url": "https://www.naturschutzzentrum-bruchhausen.de/aktuelle-nachrichten/"
+      },
+      {
+        "title": "エアクラート自然保護センター｜駐車場と公共交通",
+        "url": "https://www.naturschutzzentrum-bruchhausen.de/kontakt/"
+      }
+    ],
+    "image": "/assets/img/living/nrw-fruit-picking-guide.webp",
+    "hero_image": "/assets/img/living/nrw-fruit-picking-guide.webp",
+    "image_alt": "いちご畑で、大人が持つ収穫かごに子どもが赤い実を入れる様子"
+  },
+  {
     "id": "L122",
     "title": "NRWの子連れお出かけ先30選｜デュッセルドルフ発・雨の日、無料、年齢別ガイド",
     "slug": "nrw-family-day-trips",

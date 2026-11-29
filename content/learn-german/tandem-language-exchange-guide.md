@@ -52,8 +52,6 @@ Tandemは、学びたい言語と教えられる言語を交換しながら、�
 
 公開プロフィールには住所、勤務先の詳細、身分証、金銭情報を載せません。初対面で外部アプリへの移動を急がず、プラットフォーム内の通報・ブロック機能を使える状態に保ちます。不快な誘い、差別的発言、金銭の依頼があれば会話を終え、必要に応じて報告します。利用条件や安全機能は変わるため、開始前に [Tandem の公式案内](https://tandem.net/) と [利用規約](https://tandem.net/en/pages/termsofservice)を確認してください。
 
-対面でも練習したい人は、[デュッセルドルフで参加できる日独交流会・語学カフェ](/germany/ja/living/making-friends-germany-nrw/)から、通える曜日の会を探せます。
-
 ## 関連する実用フレーズ
 
 - [職場会話で使うドイツ語](/germany/ja/learn-german/workplace-conversation-phrases/)

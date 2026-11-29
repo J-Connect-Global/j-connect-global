@@ -8245,10 +8245,13 @@
   },
   {
     "id": "L585",
-    "title": "ドイツのスーパーで買えるおすすめワイン｜1.99€から、和食に合う白・赤・ロゼ8本",
+    "title": "ドイツのスーパーで迷わないワインの選び方｜trocken・süßの読み方と和食に合う8本",
     "slug": "germany-supermarket-wine",
     "category": "暮らし・買い物",
     "tags": [
+      "ワインの選び方",
+      "ワインラベル",
+      "甘口・辛口",
       "ドイツワイン",
       "スーパー",
       "ワイン",
@@ -8259,7 +8262,7 @@
       "EDEKA",
       "Lidl"
     ],
-    "summary": "塩焼きに合う1.99€の白、照り焼きに合わせるリースリング、軽めの赤。ALDI SÜD・Lidl・REWE・EDEKAの8本を商品写真・価格・甘辛表示で比較。デュッセルドルフの売り場で使える選び方も紹介します。",
+    "summary": "trockenは辛口、süßは甘口。ドイツのワインラベルを図解し、甘さ・酸味・渋み、6品種の特徴、ゼクトのbrutとtrockenの違いを日独対照表で解説。スーパー4社の8本を和食と予算から選べます。",
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
@@ -8279,6 +8282,18 @@
       "nrw-christmas-opening-hours-2026"
     ],
     "official_sources": [
+      {
+        "title": "EU規則2019/33 附属書III｜ワイン・スパークリングの糖分表示",
+        "url": "https://eur-lex.europa.eu/eli/reg_del/2019/33/2025-01-18/eng"
+      },
+      {
+        "title": "ドイツワイン協会｜ぶどうの収穫条件とプレディカート",
+        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
+      },
+      {
+        "title": "ドイツワイン協会｜品種とテイスティング用語の解説",
+        "url": "https://www.deutscheweine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf"
+      },
       {
         "title": "ALDI SÜD｜白ピノの容量・産地・価格",
         "url": "https://www.aldi-sued.de/produkt/no-brand-weisser-burgunder-qba-0-75-l-000000000000557207"
@@ -8301,7 +8316,7 @@
       },
       {
         "title": "ドイツワイン協会｜甘辛表示",
-        "url": "https://www.deutscheweine.de/wein-speise/195/geschmacksrichtungen/"
+        "url": "https://www.deutscheweine.de/wein-probieren/195/geschmacksrichtungen"
       },
       {
         "title": "ALDI SÜD｜12月4日からの数量限定ロゼゼクト",

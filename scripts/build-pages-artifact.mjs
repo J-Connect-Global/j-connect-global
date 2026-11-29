@@ -4,6 +4,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { generatePublicDetails } from "./generate-public-details.mjs";
 
+import { checkEditorialLanguage } from "./validate-editorial-language.mjs";
+
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourceDirectories = ["assets", "germany", "de", "en", "ja"];
 const sourceFiles = [
@@ -67,6 +69,8 @@ export async function buildPagesArtifact({
   await writeDeploymentManifest(resolvedSite, { commitSha: resolvedCommitSha, now });
 
   const generated = await generatePublicDetails({ siteDir: resolvedSite, now });
+  await checkEditorialLanguage(path.join(rootDir, "content"));
+  await checkEditorialLanguage(resolvedSite);
   return { siteDir: resolvedSite, commitSha: resolvedCommitSha, ...generated };
 }
 

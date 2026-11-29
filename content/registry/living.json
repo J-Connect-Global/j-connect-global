@@ -554,7 +554,7 @@
     "image": "/assets/img/living/germany-therme-spa-guide.webp",
     "title": "ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方",
     "category": "季節・文化",
-    "summary": "デュッセルドルフ近郊・ケルン・アーヘン・オイスキルヒェンと南ドイツの2施設を比較。水着の境界、女性専用区画、子どもの年齢と曜日、入場料・予約・現地への行き方を案内します。",
+    "summary": "ドイツの温泉・テルメ6施設を水着・サウナ・子どもの年齢条件で比較。ケルンとアーヘンの親子3人の入浴・駐車代、NRW4施設のクリスマスイブ・大みそか・元日の営業時間、予約と交通を確認できます。",
     "published_at": "2026-11-29",
     "last_verified": "2026-11-29",
     "canonical_url": "/germany/ja/living/germany-therme-spa-guide/",
@@ -7387,14 +7387,14 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（各講座・運営団体の公式案内、会費表を照合）",
       "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-02-01"
+      "next_review_due": "2026-12-06"
     },
     "published": true,
     "image_caption": "陶芸体験をイメージしたAI生成画像です。",
     "image_credit": "J-Connect編集部制作",
     "title": "デュッセルドルフ周辺で始める大人の習い事｜スポーツ・陶芸・料理の料金と体験参加",
     "category": "季節・文化",
-    "summary": "デュッセルドルフの成人水泳、ラーティンゲンの手びねり陶芸、ノイスの料理や洋裁など、大人向けの習い事を紹介。単発・連続講座・クラブの違いと、体験の申し込み方、材料費、実際の会場を確認できます。",
+    "summary": "デュッセルドルフの成人水泳・サルサ・ボルダリング、ラーティンゲンの陶芸、ノイスの料理・洋裁を比較。単発・連続講座・クラブの参加条件、初回費用、継続料金、日本語の親子ダンス、予約先を案内します。",
     "status": "published",
     "published_at": "2026-11-29",
     "last_verified": "2026-11-29",
@@ -7783,7 +7783,7 @@
       "無料",
       "ベビーカー"
     ],
-    "summary": "NRWで子どもと週末に行ける30施設を比較。デュッセルドルフ中央駅からの車の目安、家族料金、駐車場、ベビーカーで通れる範囲、授乳・おむつ交換設備を、動物園・農園・科学館・屋内遊び場・プール別に紹介します。",
+    "summary": "NRWの子連れお出かけ先30施設の料金・駐車場・ベビーカー対応を比較。雨の日や寒い日の屋内コースはアクアツォー、DASA、冬の番外編K20の家族予算・休館日・時間指定券まで案内します。",
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
@@ -7841,5 +7841,186 @@
         "url": "https://stadtwerke-hilden.de/baeder/hildorado/"
       }
     ]
+  },
+  {
+    "id": "S-XMAS-CITIES",
+    "slug": "europe-christmas-cities-from-nrw",
+    "url": "/germany/ja/living/europe-christmas-cities-from-nrw/",
+    "markdown_path": "/content/living/europe-christmas-cities-from-nrw.md",
+    "home_visible": false,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-07"
+    },
+    "published": true,
+    "title": "クリスマスに訪れたいヨーロッパの街3選｜マーストリヒト・ストラスブール・ブルージュ",
+    "category": "季節・文化",
+    "summary": "12月25日も屋台が開く街、年始までスケートができる街は？ 2026年の開催日、点灯、料金、駅からのアクセス、子どもの休憩場所を比べ、デュッセルドルフ発の日帰りと1泊のコースを紹介します。",
+    "status": "published",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/europe-christmas-cities-from-nrw/",
+    "tags": [
+      "クリスマス",
+      "ヨーロッパ旅行",
+      "子連れ",
+      "NRW発"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "strasbourg-weekend-trip",
+      "brussels-weekend-trip",
+      "duesseldorf-weekend-trips",
+      "germany-new-year-family-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "www.magischmaastrichtvrijthof.nl｜主催者の料金・会場図",
+        "url": "https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek"
+      },
+      {
+        "title": "www.maastrichtbereikbaar.nl｜交通・駐車案内",
+        "url": "https://www.maastrichtbereikbaar.nl/agenda/magisch-maastricht"
+      },
+      {
+        "title": "www.bahn.de｜DBの区間検索",
+        "url": "https://www.bahn.de/reisen/view/verbindung/duesseldorf/strassburg.shtml"
+      },
+      {
+        "title": "noel.strasbourg.eu｜市の家族向け設備・交通FAQ",
+        "url": "https://noel.strasbourg.eu/foire-aux-questions/"
+      },
+      {
+        "title": "www.visitbruges.be｜市観光局のマーケット案内",
+        "url": "https://www.visitbruges.be/en/winter-glow/christmas-markets"
+      }
+    ],
+    "image": "/assets/img/living/europe-christmas-cities-from-nrw.webp",
+    "image_alt": "ブルージュの歴史的な建物に囲まれたクリスマスマーケット",
+    "home_order": 300
+  },
+  {
+    "id": "S-NRW-WINTER",
+    "slug": "nrw-winter-scenic-day-trips",
+    "url": "/germany/ja/living/nrw-winter-scenic-day-trips/",
+    "markdown_path": "/content/living/nrw-winter-scenic-day-trips.md",
+    "home_visible": false,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-21"
+    },
+    "published": true,
+    "title": "デュッセルドルフ発・冬の絶景日帰り4選｜ライン川の展望台、アイフェルの湖、雪の高原へ",
+    "category": "季節・文化",
+    "summary": "NRWで冬景色を楽しむ4コース。デュイスブルクの工場夜景、ドラッヘンフェルスの登山鉄道、アイフェル国立公園の湖、カーラー・アステンを、交通・駐車場・費用・子どもと歩く距離で比較します。",
+    "status": "published",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/nrw-winter-scenic-day-trips/",
+    "tags": [
+      "冬の日帰り",
+      "デュッセルドルフ",
+      "NRW",
+      "冬景色"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "nrw-nature-relax-guide",
+      "rhine-river-relax-guide",
+      "nrw-family-day-trips",
+      "germany-new-year-family-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "www.landschaftspark.de｜公園の点灯案内",
+        "url": "https://www.landschaftspark.de/freizeitangebote/lichtinstallation/"
+      },
+      {
+        "title": "www.drachenfelsbahn.de｜鉄道の時刻表",
+        "url": "https://www.drachenfelsbahn.de/fahrplan"
+      },
+      {
+        "title": "www.nationalpark-eifel.de｜国立公園の距離・勾配案内",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/wilder-kermeter/"
+      },
+      {
+        "title": "www.winterberg.de｜山の紹介",
+        "url": "https://www.winterberg.de/poi-detail/der-kahle-asten-5455"
+      }
+    ],
+    "image": "/assets/img/living/nrw-winter-scenic-day-trips.webp",
+    "image_alt": "雪のカーラー・アステンから望む冬の稜線（2016年撮影）",
+    "home_order": 301
+  },
+  {
+    "id": "S-NEW-YEAR-FAMILY",
+    "slug": "germany-new-year-family-trips",
+    "url": "/germany/ja/living/germany-new-year-family-trips/",
+    "markdown_path": "/content/living/germany-new-year-family-trips.md",
+    "home_visible": false,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-23"
+    },
+    "published": true,
+    "title": "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、大晦日・元日に遊べる3都市",
+    "category": "家族・子育て",
+    "summary": "ブリュールの遊園地、ミュンスターの動物園、ハンブルクのミニチュア・ワンダーランドを日別に比較。年末年始の家族料金、駐車場、休日の交通、雨の日の代案から日帰り・1泊・2泊の予定を立てられます。",
+    "status": "published",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/germany-new-year-family-trips/",
+    "tags": [
+      "年末年始",
+      "家族旅行",
+      "冬休み",
+      "元日"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "hamburg-weekend-trip",
+      "cologne-family-trip",
+      "nrw-school-holidays-2026-2027",
+      "nrw-winter-scenic-day-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "bass.schule.nrw｜NRW州学校省の休暇日程",
+        "url": "https://bass.schule.nrw/191.htm"
+      },
+      {
+        "title": "www.phantasialand.de｜冬のプログラム",
+        "url": "https://www.phantasialand.de/de/themenpark/wintertraum/"
+      },
+      {
+        "title": "www.allwetterzoo.de｜動物園の特別営業時間・アクセス",
+        "url": "https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜日別の営業案内",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+      }
+    ],
+    "image": "/assets/img/living/germany-new-year-family-trips.webp",
+    "image_alt": "雪景色のファンタジアラントで回転ブランコに乗る来園者",
+    "home_order": 302
   }
 ]

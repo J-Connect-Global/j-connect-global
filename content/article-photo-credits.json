@@ -918,6 +918,175 @@
         "/assets/images/living/germany-hands-on-experiences-mayschoss-480w.webp",
         "/assets/images/living/germany-hands-on-experiences-mayschoss-768w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CT-Ruhepool1.JPG",
+      "author": "ACBahn",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/carolus-thermen-ruhepool.webp",
+        "/assets/images/living/carolus-thermen-ruhepool-768w.webp",
+        "/assets/images/living/carolus-thermen-ruhepool-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2020-12-11-Forst-Benrath.-Foto-01.jpg",
+      "author": "Velopilger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。改変版も同ライセンス。",
+      "files": [
+        "/assets/images/living/benrath-forest-class.webp",
+        "/assets/images/living/benrath-forest-class-768w.webp",
+        "/assets/images/living/benrath-forest-class-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss_(DE),_Romaneum_--_2023_--_0093.jpg",
+      "author": "© Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。改変版も同ライセンス。",
+      "files": [
+        "/assets/images/living/neuss-romaneum-course.webp",
+        "/assets/images/living/neuss-romaneum-course-768w.webp",
+        "/assets/images/living/neuss-romaneum-course-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bruges_Winter_Market.jpg",
+      "author": "Arthurious",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。SNS用は中央を切り抜き。同ライセンスで掲載。",
+      "files": [
+        "/assets/img/living/europe-christmas-cities-from-nrw.webp",
+        "/assets/img/living/europe-christmas-cities-from-nrw-768w.webp",
+        "/assets/img/living/europe-christmas-cities-from-nrw-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022_Magisch_Maastricht_%2806%29.jpg",
+      "author": "Kleon3",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/maastricht-vrijthof-market.webp",
+        "/assets/images/living/maastricht-vrijthof-market-768w.webp",
+        "/assets/images/living/maastricht-vrijthof-market-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Sapin_de_No%C3%ABl_place_Kl%C3%A9ber.jpg",
+      "author": "Lidine Mia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/strasbourg-kleber-tree.webp",
+        "/assets/images/living/strasbourg-kleber-tree-768w.webp",
+        "/assets/images/living/strasbourg-kleber-tree-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3_Jpg_%28135853633%29.jpeg",
+      "author": "Jürgen Klemt",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "WebP変換・リサイズ。SNS用は中央を切り抜き",
+      "files": [
+        "/assets/img/living/nrw-winter-scenic-day-trips.webp",
+        "/assets/img/living/nrw-winter-scenic-day-trips-768w.webp",
+        "/assets/img/living/nrw-winter-scenic-day-trips-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duisburg_Landschaftspark_blast_furnace_2_at_night.jpg",
+      "author": "Arnoldius",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/living/duisburg-night-furnace.webp",
+        "/assets/images/living/duisburg-night-furnace-768w.webp",
+        "/assets/images/living/duisburg-night-furnace-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blick_von_der_Hirschley,_Kermeter,_Nationalpark_Eifel.jpg",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/living/eifel-hirschley-lake.webp",
+        "/assets/images/living/eifel-hirschley-lake-768w.webp",
+        "/assets/images/living/eifel-hirschley-lake-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigswinter_Drachenfelsbahn_Winter.jpg",
+      "author": "Faldrian.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/living/drachenfels-snow-railway.webp",
+        "/assets/images/living/drachenfels-snow-railway-768w.webp",
+        "/assets/images/living/drachenfels-snow-railway-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wintertraum_(2018).jpg",
+      "author": "Phantasialand DE",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。カバー・OGではトリミング。",
+      "files": [
+        "/assets/img/living/germany-new-year-family-trips.webp",
+        "/assets/img/living/germany-new-year-family-trips-768w.webp",
+        "/assets/img/living/germany-new-year-family-trips-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artenschutzcampus_Allwetterzoo_M%C3%BCnster.jpg",
+      "author": "Enzyklo24",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/muenster-zoo-campus.webp",
+        "/assets/images/living/muenster-zoo-campus-768w.webp",
+        "/assets/images/living/muenster-zoo-campus-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2025-Miniatur-Wunderland_Hamburg-8_Knuffingen_Airport.jpg",
+      "author": "Miniatur Wunderland Hamburg GmbH",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/hamburg-wunderland-airport.webp",
+        "/assets/images/living/hamburg-wunderland-airport-768w.webp",
+        "/assets/images/living/hamburg-wunderland-airport-480w.webp"
+      ]
     }
   ]
 }

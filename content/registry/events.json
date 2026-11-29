@@ -6959,14 +6959,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-28"
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-07"
     },
-    "title": "デュッセルドルフ・ケルンから日帰りで行くクリスマスマーケット2026｜モンシャウ、ミュンスター、メローデ城、ファルケンブルフの洞窟、マーストリヒト",
+    "title": "NRWの子連れクリスマスマーケット2026｜デュッセルドルフ・ケルン発、近場と日帰り7会場",
     "category": "季節行事",
-    "summary": "大都市の市とは違う冬を探す人へ。木組みの小さな町モンシャウ、6つの市が並ぶミュンスター、水城を舞台にしたメローデ城、オランダ・ファルケンブルフの洞窟の市、マーストリヒトの広場を、2026年の公式日程・時間とともに紹介します。",
+    "summary": "赤ちゃんと行きやすいケルン港、工作を楽しむモンシャウ、ニコラウスに会えるメローデ城など7会場を比較。2026年の開催日、家族料金、ベビーカーで使える出口、おむつ替え室、駐車場とシャトルを紹介します。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-11-29",
     "tags": [
       "クリスマスマーケット",
       "日帰り旅行",
@@ -6976,7 +6976,7 @@
       "2026年12月",
       "アドベント"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-11-29",
     "related_articles": [
       "aachen-christmas-market-2026-guide",
       "cologne-christmas-markets-2026-guide",
@@ -6991,6 +6991,14 @@
     "event_date": "2026-11-13〜2027-01-03",
     "official_url": "",
     "official_sources": [
+      {
+        "title": "ケルン港の子ども向け企画",
+        "url": "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
+      },
+      {
+        "title": "ケルン港の交通・駐車と会場図",
+        "url": "https://hafen-weihnachtsmarkt.de/de/besuch"
+      },
       {
         "title": "モンシャウ市：モンシャウのクリスマスマーケット2026",
         "url": "https://www.monschau.de/tourismus/weihnachtsmarkt/"

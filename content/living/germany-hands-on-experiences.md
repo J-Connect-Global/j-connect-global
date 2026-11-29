@@ -125,6 +125,8 @@ Glashüttenweg 4, 77709 Wolfach（バーデン＝ヴュルテンベルク州）�
 
 場所はViehstraße 56, 41516 Grevenbroich-Neukirchen。畑に駐車場があり、公共交通ならGrevenbroich駅から自転車またはタクシーで移動できます。開園日の個人利用は予約不要。持参した容器を**空のうちに計量**してから畑へ入り、帰りに果実の重さで精算します。子ども歓迎で最低年齢の記載はありません。公式に日本語の利用案内もあり、当日の受付手順を家族で先に読めます。[地図](https://www.google.com/maps/search/?api=1&query=Erdbeerhof%20Dahmen%20Viehstra%C3%9Fe%2056%20Grevenbroich) ／ [今季の開園状況](https://www.erdbeerhof-dahmen.de/) ／ [日本語の参加案内](https://www.erdbeerhof-dahmen.de/doitsu-ichigogari/) ／ [過去の料金表](https://www.erdbeerhof-dahmen.de/was-kostet-erdbeeren-selberpfluecken-2025/) ／ [畑へのアクセス](https://www.erdbeerhof-dahmen.de/standorte-selberpfluecken/)
 
+いちご以外も摘みたいときは、[NRWのフルーツ狩り・農園ガイド](/germany/ja/living/nrw-fruit-picking-guide/)で季節ごとの候補を比較できます。
+
 ### 初騎乗は市内イッターの馬場で｜Horses4Kids
 
 馬を引いてもらうポニー乗馬には、柵のある馬場を回る枠と、草地やライン川の湾曲部を行く外乗があります。**初めての子は2歳から馬場内**で、30分30€、貸しヘルメットは2€。ポニーに乗る子の体重上限は30kgです。ライン河畔の60分50€の外乗は、すでに何度か乗った子が対象。小さい子の初回なら、長いコースより馬場内の枠が合います。

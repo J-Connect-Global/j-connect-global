@@ -145,3 +145,5 @@ NRWに住んでいるなら、ぜひ試したいのが地元のビールです�
 - [青少年保護法 第9条](https://www.gesetze-im-internet.de/juschg/__9.html)
 
 本記事は公開情報をもとにした一般的な情報です。お酒は適量を守り、飲んだら運転しないでください。
+
+工場を訪ねるなら、[デュッセルドルフ・ケルンの醸造所見学ガイド](/germany/ja/events/columns/germany-brewery-tours-altbier-koelsch/)で見学内容と予約条件を比較できます。

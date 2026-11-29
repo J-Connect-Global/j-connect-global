@@ -801,7 +801,8 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "トリミング・縮小・WebP変換",
       "files": [
-        "/assets/images/events/schluessel-altbier-duesseldorf.webp"
+        "/assets/images/events/schluessel-altbier-duesseldorf.webp",
+        "/assets/images/events/schluessel-altbier-duesseldorf-480w.webp"
       ]
     }
   ]

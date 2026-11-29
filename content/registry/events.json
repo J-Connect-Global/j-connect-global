@@ -4020,6 +4020,79 @@
     "image_alt": "秋の日差しに照らされた、川沿いの急斜面のぶどう畑を描いたイラスト"
   },
   {
+    "slug": "germany-winery-tours",
+    "id": "C-WINERY-TOURS",
+    "content_type": "column",
+    "url": "/germany/ja/events/columns/germany-winery-tours/",
+    "markdown_path": "/content/events/columns/germany-winery-tours.md",
+    "canonical_url": "/germany/ja/events/columns/germany-winery-tours/",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 985,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "editorial_column",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-01-01"
+    },
+    "title": "ドイツのワイナリー巡り｜デュッセルドルフ発、4産地の試飲・見学・収穫体験",
+    "category": "季節・文化",
+    "summary": "アール、モーゼル、ラインガウ、プファルツの醸造所を、試飲料金・人数・予約方法で比較。車を使わない日帰りと1泊の旅程、ワイン祭り、子どもと楽しめる修道院や公園を紹介します。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "tags": [
+      "ワイナリー巡り",
+      "ワイン街道",
+      "試飲",
+      "収穫体験",
+      "デュッセルドルフ発",
+      "ワイン祭り"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "german-wine-regions-guide",
+      "rhine-river-relax-guide",
+      "germany-train-travel-guide"
+    ],
+    "city": "ドイツ西部",
+    "location": "ドイツの4つのワイン産地",
+    "event_date": "通年・収穫体験は秋",
+    "official_url": "https://www.deutscheweine.de/regionen",
+    "official_sources": [
+      {
+        "title": "醸造組合の料金・実施条件（2026年11月29日確認）",
+        "url": "https://www.wg-mayschoss.de/weinproben/"
+      },
+      {
+        "title": "市観光案内の施設情報（2026年11月29日確認）",
+        "url": "https://www.traben-trarbach.de/de/weingut-emil-franz.html"
+      },
+      {
+        "title": "公式予約・年齢別料金（2026年11月29日確認）",
+        "url": "https://shop.kloster-eberbach.de/article/157"
+      },
+      {
+        "title": "Wiesbaden市のワイン祭り公式案内（2026年11月29日確認）",
+        "url": "https://www.wiesbaden.de/freizeit/feste/weinwoche"
+      },
+      {
+        "title": "公式の試飲条件・公開ツアー予約（2026年11月29日確認）",
+        "url": "https://von-buhl.de/events/?sid=events-events"
+      },
+      {
+        "title": "IMI Wineryの募集要項（2026年11月29日確認）",
+        "url": "https://www.imi-winery.de/mehr/erntehilfe/"
+      }
+    ],
+    "image": "/assets/img/events/germany-winery-tours.webp",
+    "image_alt": "夕陽に透ける白ワインのグラスと、川の蛇行に沿って広がるぶどう畑のAI生成イメージ"
+  },
+  {
     "slug": "germany-kleingarten-schrebergarten",
     "id": "C018",
     "content_type": "column",

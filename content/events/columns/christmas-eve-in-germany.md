@@ -59,7 +59,7 @@ official_sources:
 
 夕食に招かれたつもりで家に向かったら、相手は教会で待っていた、という行き違いは避けたいもの。「何時から？」に加えて「最初はどこ？」まで聞いておきましょう。初めての訪問でも、次のように短く聞けます。
 
-- **Wann und wo treffen wir uns an Heiligabend?**　イブは何時に、どこで待ち合わせる？
+- **イブは何時に、どこで待ち合わせる？** Wann und wo treffen wir uns an Heiligabend?
 - **Soll ich etwas zum Essen mitbringen?**　食べ物を何か持っていこうか？　すでに献立がある場合は、デザートや飲み物を頼まれてから選べます。
 - **Beschenken sich bei euch auch die Erwachsenen?**　大人同士でもプレゼントを交換する？　子どもだけにする家、大人は誰か一人を担当する家なら、人数分を買わずに済みます。
 - **Wir würden mit den Kindern gegen sieben nach Hause gehen. Passt das?**　子どもと一緒なので7時ごろ失礼したいけれど、大丈夫？　帰宅時刻が決まっていれば、子どもが贈り物を開ける時間も相談できます。

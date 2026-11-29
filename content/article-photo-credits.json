@@ -757,20 +757,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Himmel_un_%C3%84%C3%A4d_2023.jpg",
-      "author": "Michael Wittwer",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "縮小・WebP変換（共有用JPEGは中央を切り抜き）",
-      "files": [
-        "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead.webp",
-        "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead-768w.webp",
-        "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead-480w.webp",
-        "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead-og.jpg"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Matjes-Fischbr%C3%B6tchen.jpg",
       "author": "RudolfSimon",
       "license": "CC BY-SA 3.0",

@@ -273,6 +273,66 @@
     "image_alt": "小型パンや種入りパンなど、形と焼き色の異なるパンを盛ったかご"
   },
   {
+    "id": "L122",
+    "slug": "germany-hands-on-experiences",
+    "url": "/germany/ja/living/germany-hands-on-experiences/",
+    "markdown_path": "/content/living/germany-hands-on-experiences.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "canonical_url": "/germany/ja/living/germany-hands-on-experiences/",
+    "disclaimer_type": "living",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（施設・観光局の公式料金・参加条件・予約先を照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-01-04"
+    },
+    "title": "ドイツの体験型アクティビティ完全ガイド｜デュッセルドルフ発、夫婦・友人・子連れで選ぶ",
+    "category": "季節・文化",
+    "summary": "デュッセルドルフ・NRWを中心に、ドイツのワイナリー、醸造所、チーズ・パン・チョコ作り、陶芸、乗馬、いちご狩り、伝統工芸を比較。料金・年齢・案内言語・予約先から、夫婦、友人グループ、子連れに合う週末の体験を選べます。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "tags": [
+      "体験型アクティビティ",
+      "デュッセルドルフ",
+      "NRW",
+      "工房体験",
+      "農園",
+      "ワイナリー",
+      "子連れ",
+      "週末"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "german-wine-regions-guide",
+      "german-beer-purity-law",
+      "germany-bread-guide",
+      "duesseldorf-family-trip",
+      "cologne-family-trip"
+    ],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ観光局｜旧市街の醸造所めぐり",
+        "url": "https://www.visitduesseldorf.de/event/altbier-safari-f763a39bc5"
+      },
+      {
+        "title": "アール渓谷観光局｜鉄道・車でのアクセス",
+        "url": "https://www.ahrtal.com/de/anreise"
+      },
+      {
+        "title": "ラインラント地方連合｜アルテ・ドンバッハ製紙博物館",
+        "url": "https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/"
+      }
+    ],
+    "image": "/assets/img/living/germany-hands-on-experiences.webp",
+    "image_alt": "ろくろの上で、両手を使って赤土の器を形づくる様子"
+  },
+  {
     "id": "T001",
     "title": "デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方",
     "slug": "duesseldorf-city-guide",
@@ -7379,68 +7439,8 @@
         "url": "https://www.buerger.de/produkte/gemuese-suppenmaultaschen-250g"
       }
     ],
-    "image": "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead.webp",
-    "hero_image": "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead.webp",
-    "image_alt": "ラインラントの郷土料理ヒンメル・ウン・エートの盛り付け例"
-  },
-  {
-    "id": "L122",
-    "slug": "germany-hands-on-experiences",
-    "url": "/germany/ja/living/germany-hands-on-experiences/",
-    "markdown_path": "/content/living/germany-hands-on-experiences.md",
-    "published": true,
-    "status": "published",
-    "home_visible": false,
-    "home_order": 999,
-    "hub_visible": true,
-    "search_visible": true,
-    "sitemap_visible": true,
-    "canonical_url": "/germany/ja/living/germany-hands-on-experiences/",
-    "disclaimer_type": "living",
-    "review": {
-      "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（施設・観光局の公式料金・参加条件・予約先を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-01-04"
-    },
-    "title": "ドイツの体験型アクティビティ完全ガイド｜デュッセルドルフ発、夫婦・友人・子連れで選ぶ",
-    "category": "季節・文化",
-    "summary": "デュッセルドルフ・NRWを中心に、ドイツのワイナリー、醸造所、チーズ・パン・チョコ作り、陶芸、乗馬、いちご狩り、伝統工芸を比較。料金・年齢・案内言語・予約先から、夫婦、友人グループ、子連れに合う週末の体験を選べます。",
-    "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
-    "tags": [
-      "体験型アクティビティ",
-      "デュッセルドルフ",
-      "NRW",
-      "工房体験",
-      "農園",
-      "ワイナリー",
-      "子連れ",
-      "週末"
-    ],
-    "updated_at": "2026-11-29",
-    "related_articles": [
-      "german-wine-regions-guide",
-      "german-beer-purity-law",
-      "germany-bread-guide",
-      "duesseldorf-family-trip",
-      "cologne-family-trip"
-    ],
-    "official_sources": [
-      {
-        "title": "デュッセルドルフ観光局｜旧市街の醸造所めぐり",
-        "url": "https://www.visitduesseldorf.de/event/altbier-safari-f763a39bc5"
-      },
-      {
-        "title": "アール渓谷観光局｜鉄道・車でのアクセス",
-        "url": "https://www.ahrtal.com/de/anreise"
-      },
-      {
-        "title": "ラインラント地方連合｜アルテ・ドンバッハ製紙博物館",
-        "url": "https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/"
-      }
-    ],
-    "image": "/assets/img/living/germany-hands-on-experiences.webp",
-    "image_alt": "ろくろの上で、両手を使って赤土の器を形づくる様子"
+    "image": "/assets/img/living/german-regional-cuisine-guide/regional-table.webp",
+    "hero_image": "/assets/img/living/german-regional-cuisine-guide/regional-table.webp",
+    "image_alt": "牛肉のルラーデンの断面、芋団子、赤キャベツと小皿の焼きソーセージ"
   }
 ]

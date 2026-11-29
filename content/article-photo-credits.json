@@ -778,6 +778,18 @@
         "/assets/img/living/german-regional-cuisine-guide/kaesespaetzle.webp",
         "/assets/img/living/german-regional-cuisine-guide/kaesespaetzle-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brauerei_zum_Schl%C3%BCssel,_Altbier.jpg",
+      "author": "© 1971markus@wikipedia.de",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP変換",
+      "files": [
+        "/assets/images/events/schluessel-altbier-duesseldorf.webp",
+        "/assets/images/events/schluessel-altbier-duesseldorf-480w.webp"
+      ]
     }
   ]
 }

@@ -16,7 +16,7 @@ image: "/assets/img/living/japanese-speaking-doctors-germany.webp"
 image_alt: "診察室で医師と患者が向かい合い、吹き出しの中に日本語の文字を思わせる記号が描かれたイラスト"
 image_caption: "イラスト：J-Connect。日本語での受診のテーマを表したもので、特定の医療機関を描いたものではありません。"
 image_credit: "Illustration / J-Connect"
-related_articles: ["doctor-appointment-germany", "dentist-germany-guide", "health-insurance-guide"]
+related_articles: ["doctor-appointment-germany", "dentist-germany-guide", "health-insurance-guide", "christmas-holiday-medical-care-germany"]
 official_sources:
   - title: "外務省：世界の医療事情（ドイツ）"
     url: "https://www.mofa.go.jp/mofaj/toko/medi/europe/germany.html"

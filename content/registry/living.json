@@ -2909,7 +2909,8 @@
       "germany-first-30-days",
       "epa-guide-germany",
       "japanese-speaking-doctors-germany",
-      "dentist-germany-guide"
+      "dentist-germany-guide",
+      "christmas-holiday-medical-care-germany"
     ],
     "official_sources": [
       {
@@ -2974,7 +2975,8 @@
       "rent-apartment-germany",
       "anmeldung-guide",
       "rundfunkbeitrag-guide",
-      "utilities-internet-contract-phrases"
+      "utilities-internet-contract-phrases",
+      "germany-heating-ventilation-mold-guide"
     ],
     "official_sources": [
       {
@@ -3939,18 +3941,18 @@
   {
     "id": "L057",
     "slug": "nrw-christmas-opening-hours-2026",
-    "title": "NRWのクリスマス2026｜スーパー・薬局・公共交通の営業日チェック",
+    "title": "ドイツのクリスマス休暇前の準備チェックリスト2026｜NRWのスーパー・薬局・営業時間",
     "category": "暮らし・買い物",
-    "summary": "2026年12月24〜27日のノルトライン＝ヴェストファーレン州で、スーパーの閉店時刻、祝日の営業例外、薬局の緊急当番、公共交通の確認手順を整理。州法と個別店舗の営業時間を分けて案内します。",
+    "summary": "2026年12月24〜27日のNRWの店舗営業時間、学校休暇、食品・子ども用品・薬の準備、公共交通・旅行前のチェックリストをまとめた保存版。",
     "url": "/germany/ja/living/nrw-christmas-opening-hours-2026/",
     "markdown_path": "/content/living/nrw-christmas-opening-hours-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-28",
     "updated_at": "2026-11-29",
-    "last_verified": "2026-10-28",
-    "next_review": "2026-12-01",
-    "home_visible": false,
+    "last_verified": "2026-11-29",
+    "next_review": "2026-12-15",
+    "home_visible": true,
     "home_order": 110,
     "hub_visible": true,
     "search_visible": true,
@@ -3959,23 +3961,25 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：NRW店舗営業時間法（12月24日は平日14時まで）、NRW祝日法（12月25・26日）を原典で確認し、2026年の曜日を検算。薬局当番・交通は各事業者の検索を案内（数値なし）",
-      "last_reviewed_at": "2026-10-28",
-      "next_review_due": "2026-12-01"
+      "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-15"
     },
     "tags": [
-      "NRW",
       "クリスマス",
+      "NRW",
       "営業時間",
-      "スーパー",
-      "薬局",
-      "公共交通",
-      "2026年"
+      "買い物",
+      "休暇",
+      "年末年始",
+      "子育て"
     ],
     "related_articles": [
       "germany-sunday-rest-shops-closed",
-      "nrw-public-holidays-2027",
-      "christmas-markets-duesseldorf"
+      "nrw-school-holidays-2026-2027",
+      "christmas-gifts-germany",
+      "christmas-holiday-medical-care-germany",
+      "germany-heating-ventilation-mold-guide"
     ],
     "official_sources": [
       {
@@ -3983,15 +3987,19 @@
         "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
       },
       {
-        "title": "NRW州：日曜・祝日に関する法律",
+        "title": "NRW州：日曜・祝日法",
         "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "NRW州教育省：学校休暇",
+        "url": "https://bass.schule.nrw/191.htm"
       },
       {
         "title": "アポネット：薬局の緊急当番検索",
         "url": "https://www.aponet.de/notdienstsuche"
       },
       {
-        "title": "ラインバーン：公共交通の案内",
+        "title": "ラインバーン：運行案内",
         "url": "https://www.rheinbahn.de/"
       },
       {
@@ -4000,8 +4008,8 @@
       }
     ],
     "image_url": "/assets/img/living/nrw-christmas-opening-hours-2026.webp",
-    "image_alt": "クリスマスの飾りがあるドイツの食料品店と冬の街並みのAI生成イメージ",
-    "image_caption": "AI生成の編集イメージ。実在の店舗、営業時間、2026年の営業状況を示すものではありません。",
+    "image_alt": "クリスマス休暇前に家族で食品やプレゼントを準備する食卓",
+    "image_caption": "AI生成の編集イメージ。実在の人物、施設、店舗の記録ではありません。",
     "image_credit": "AI-generated editorial image / J-Connect Global",
     "image": "/assets/img/living/nrw-christmas-opening-hours-2026.webp"
   },
@@ -4555,7 +4563,8 @@
     "related_articles": [
       "doctor-appointment-germany",
       "dentist-germany-guide",
-      "health-insurance-guide"
+      "health-insurance-guide",
+      "christmas-holiday-medical-care-germany"
     ],
     "official_sources": [
       {
@@ -7268,7 +7277,7 @@
     "markdown_path": "/content/living/germany-heating-ventilation-mold-guide.md",
     "published": true,
     "status": "published",
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 999,
     "hub_visible": true,
     "search_visible": true,
@@ -7276,49 +7285,63 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-16：法令・公的機関の原典で確認。習慣の部分と責任の所在は記事内に未確認・編集部の整理と明記",
-      "last_reviewed_at": "2026-11-16",
-      "next_review_due": "2027-03-16"
+      "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-03-01"
     },
-    "title": "ドイツの冬の暖房と換気｜サーモスタットの目盛り・窓の開け方・カビと光熱費を防ぐ基本【2026年】",
+    "title": "ドイツの冬の暖房費・電気代節約完全ガイド｜暖房の目盛り・換気・カビ対策と料金比較",
     "category": "住まい",
-    "summary": "ドイツの冬に、暖房の目盛りと室温の対応、窓を全開にして短時間で換気するやり方、カビを防ぐ湿度の目安を整理。窓を傾けたままにする、留守中に暖房を切るといったよくある失敗と、カビを見つけたときの大家への連絡の流れも紹介します。",
+    "summary": "ドイツの冬の暖房費と電気代を節約する方法を、室温・サーモスタットの目盛り・換気・家電・料金計算・契約の順に解説。賃貸や子育て世帯のチェックリスト付き。",
     "published_at": "2026-11-16",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-11-29",
     "canonical_url": "/germany/ja/living/germany-heating-ventilation-mold-guide/",
     "tags": [
       "暖房",
+      "電気代",
+      "暖房費",
       "換気",
       "カビ",
-      "結露",
-      "光熱費",
       "賃貸",
-      "冬",
-      "サーモスタット"
+      "冬"
     ],
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-11-29",
     "related_articles": [
-      "rent-apartment-germany",
       "electricity-internet-contracts-germany",
       "nebenkostenabrechnung-2025-deadline",
-      "landlord-housing-email-phrases"
+      "rent-apartment-germany",
+      "nrw-christmas-opening-hours-2026"
     ],
     "official_sources": [
       {
-        "title": "連邦環境庁：正しい暖房と換気で光熱費とカビを抑える",
-        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/heizen-bauen/heizen-raumtemperatur"
+        "title": "連邦環境庁：正しい暖房と換気",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel"
       },
       {
-        "title": "連邦環境庁：カビ（健康への影響と原因）",
-        "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel"
+        "title": "連邦環境庁：カビを防ぐ換気",
+        "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
       },
       {
-        "title": "消費者センター：暖房費を節約する10のヒント（サーモスタットの目盛り・換気）",
-        "url": "https://www.verbraucherzentrale.de/node/13892"
+        "title": "消費者センター：暖房費・サーモスタットの設定",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-optimieren-und-heizkosten-sparen-30096"
+      },
+      {
+        "title": "連邦環境庁：家庭の省エネ",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/energiesparen-im-haushalt"
+      },
+      {
+        "title": "連邦ネットワーク庁：基本供給と解約",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html"
+      },
+      {
+        "title": "連邦市民保護・災害支援庁：停電への備え",
+        "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
       }
     ],
     "image": "/assets/img/living/germany-heating-ventilation-mold-guide.webp",
-    "image_alt": "冬の朝、窓を全開にした部屋の、暖房のつまみが付いたラジエーターを描いたイラスト"
+    "image_alt": "冬のドイツの住まいでラジエーターの温度を調整する手元",
+    "next_review": "2027-03-01",
+    "image_caption": "AI生成の編集イメージ。実在の人物、施設、店舗の記録ではありません。",
+    "image_credit": "AI-generated editorial image / J-Connect Global"
   },
   {
     "id": "L118",
@@ -8734,6 +8757,84 @@
       {
         "title": "ドイツ連邦リスク評価研究所｜家庭用品の扱い",
         "url": "https://mobil.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf"
+      }
+    ]
+  },
+  {
+    "id": "L589",
+    "slug": "christmas-holiday-medical-care-germany",
+    "url": "/germany/ja/living/christmas-holiday-medical-care-germany/",
+    "markdown_path": "/content/living/christmas-holiday-medical-care-germany.md",
+    "home_visible": true,
+    "home_order": 100,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "medical",
+    "title": "ドイツのクリスマス休暇中の急病・医療対応ガイド｜112・116117・小児科・当番薬局",
+    "category": "医療・健康",
+    "summary": "ドイツでクリスマス・年末年始に急病になったときの112と116117の使い分け、子どもの休日診療、NRWの当番医、薬局の探し方を公的情報に基づき解説。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "next_review": "2026-12-15",
+    "canonical_url": "/germany/ja/living/christmas-holiday-medical-care-germany/",
+    "tags": [
+      "クリスマス",
+      "急病",
+      "救急",
+      "116117",
+      "112",
+      "薬局",
+      "小児科",
+      "休日診療"
+    ],
+    "image": "/assets/img/living/christmas-holiday-medical-care-germany.webp",
+    "image_alt": "冬の夜、医療施設の入口付近でスマートフォンを確認する親子",
+    "image_caption": "AI生成の編集イメージ。実在の人物、施設、店舗の記録ではありません。",
+    "image_credit": "AI-generated editorial image / J-Connect Global",
+    "related_articles": [
+      "doctor-appointment-germany",
+      "japanese-speaking-doctors-germany",
+      "health-insurance-guide",
+      "nrw-christmas-opening-hours-2026"
+    ],
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-15"
+    },
+    "official_sources": [
+      {
+        "title": "連邦保健省の健康情報：緊急連絡先",
+        "url": "https://gesund.bund.de/notfallnummern"
+      },
+      {
+        "title": "連邦保健省の健康情報：緊急通報と救急外来",
+        "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/notfaelle/notruf-und-notaufnahme"
+      },
+      {
+        "title": "法定健康保険医協会：時間外診療116117",
+        "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+      },
+      {
+        "title": "北ライン法定健康保険医協会：デュッセルドルフの当番診療",
+        "url": "https://patienten.kvno.de/service/notdienst/duesseldorf"
+      },
+      {
+        "title": "連邦公的健康情報：子どもが医師の診察を必要とする場合",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/"
+      },
+      {
+        "title": "連邦薬剤師会データ：当番薬局検索",
+        "url": "https://www.aponet.de/notdienstsuche"
+      },
+      {
+        "title": "連邦保健省の健康情報：電子処方箋",
+        "url": "https://gesund.bund.de/das-e-rezept"
       }
     ]
   }

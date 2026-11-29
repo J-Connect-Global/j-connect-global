@@ -59,6 +59,8 @@ Hausbrauerei Zum Schlüsselでは、店内で飲んでいるビールがどこ�
 
 Bolkerstraße 41–47, 40213 Düsseldorf。旧市街のHeinrich-Heine-Alleeから徒歩で向かえます。幹事が公式の問い合わせフォームで希望日・人数・言語をまとめて送り、確定回答を受け取ります。外国語の種類と未成年の見学条件は予約前に照会してください。[地図](https://www.google.com/maps/search/?api=1&query=Hausbrauerei%20Zum%20Schl%C3%BCssel%20Bolkerstra%C3%9Fe%2041-47%20D%C3%BCsseldorf) ／ [醸造所の団体料金・申込フォーム](https://www.zumschluessel.de/brauereibesichtigung-duesseldorf/) ／ [アルトビールを味わう前に読む、ドイツのビール純粋令](/germany/ja/events/columns/german-beer-purity-law/)
 
+ケルンにも足を伸ばして2都市の醸造文化を比べるなら、[醸造所見学の専門ガイド｜アルトとケルシュを飲み比べる](/germany/ja/events/columns/germany-brewery-tours-altbier-koelsch/)へ。
+
 ## パン・料理・チーズ・チョコを自分で作る
 
 ### デュッセルドルフ中心部でパン作り｜BULLE Bäckerei

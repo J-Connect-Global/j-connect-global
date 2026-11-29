@@ -22,7 +22,7 @@ tags: ["クリスマスマーケット", "デュッセルドルフ", "2026年11�
 published: true
 status: "published"
 source_type: "manual"
-updated_at: "2026-11-25"
+updated_at: "2026-11-29"
 last_verified: "2026-11-25"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
@@ -122,3 +122,5 @@ image_credit: "Kürschner / CC0 / Wikimedia Commons"
 - 本文写真2：[デュッセルドルフのクリスマスマーケットに飾られたツリー](https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_D%C3%BCsseldorf%2C_November_2025_%2806%29.jpg) — Kürschner / [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)。
 
 写真は各出典の条件に基づき、縦横比を保って縮小しWebP形式へ変換しています。
+
+ほかの街へ足を延ばすなら、[ドイツのクリスマスマーケット10選](/germany/ja/events/germany-christmas-markets-2026/)で会期と名物を比べられます。市庁舎前で軽食を探す方には、[屋台グルメの価格例](/germany/ja/events/columns/christmas-market-food-guide/)もあります。

@@ -42,7 +42,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-25"
+updated_at: "2026-11-29"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/nrw-christmas-market-day-trips-2026/"
 official_url: ""
@@ -169,6 +169,8 @@ NRW州北部のミュンスターは、旧市街の中に性格の違う6つの�
 - **スケートや観覧車も楽しみたい人**：マーストリヒト。NRW州内のスケートリンクは[NRWの冬のアイスリンク2026/27](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)にまとめました。
 
 ![5つの行き先を「町並み」「歴史」「子ども向け」「雨の日」「スケート・観覧車」の観点で比べた図。洞窟の市は雨の日と子ども向けに、ミュンスターとモンシャウは町並みに、メローデ城は歴史と子ども向けに、マーストリヒトはスケートと観覧車に強い](/assets/images/events/nrw-christmas-day-trips-2026-character.svg "図解：J-Connect。各公式サイトの説明をもとにJ-Connect編集部が整理したもので、優劣を示すものではありません。")
+
+泊まりで使える週末には、[ドイツ全国のマーケット10選](/germany/ja/events/germany-christmas-markets-2026/)から、ドレスデンやニュルンベルクなどNRWの外にも候補を広げられます。
 
 ## 公式情報の確認ポイント
 

@@ -918,6 +918,210 @@
         "/assets/images/living/germany-hands-on-experiences-mayschoss-480w.webp",
         "/assets/images/living/germany-hands-on-experiences-mayschoss-768w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_12.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP/JPEG変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/germany-christmas-markets-2026.webp",
+        "/assets/img/events/germany-christmas-markets-2026-768w.webp",
+        "/assets/img/events/germany-christmas-markets-2026-480w.webp",
+        "/assets/img/events/germany-christmas-markets-2026-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012-12-09_Bundesrepublik_Deutschland_Bayern_Franken_N%C3%BCrnberg_d.jpg",
+      "author": "Lothar Weber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-christmas-markets-2026-1.webp",
+        "/assets/images/events/germany-christmas-markets-2026-1-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden_Striezelmarkt_-_Pyramide_am_Abend,_Foto_Christoph_M%C3%BCnch.jpg",
+      "author": "Christoph Münch",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-christmas-markets-2026-2.webp",
+        "/assets/images/events/germany-christmas-markets-2026-2-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spekulatius.jpg",
+      "author": "Zimt-Speculatius",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "横長にトリミング・縮小・WebP/JPEG変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/german-christmas-supermarket-sweets.webp",
+        "/assets/img/events/german-christmas-supermarket-sweets-768w.webp",
+        "/assets/img/events/german-christmas-supermarket-sweets-480w.webp",
+        "/assets/img/events/german-christmas-supermarket-sweets-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dominostein_cut.jpg",
+      "author": "Daniel Schwen",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/german-christmas-supermarket-sweets-1.webp",
+        "/assets/images/events/german-christmas-supermarket-sweets-1-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsgeb%C3%A4ck_auf_dem_Teller_20241224_HOF9586_RAW-Export.png",
+      "author": "PantheraLeo1359531",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/german-christmas-supermarket-sweets-2.webp",
+        "/assets/images/events/german-christmas-supermarket-sweets-2-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reibekuchen_frying_on_a_large_griddle,_Erfurt_Christmas_market_2025.jpg",
+      "author": "Asif Masimov / FoodTour.info",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "横長にトリミング・縮小・WebP/JPEG変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/christmas-market-food-guide.webp",
+        "/assets/img/events/christmas-market-food-guide-768w.webp",
+        "/assets/img/events/christmas-market-food-guide-480w.webp",
+        "/assets/img/events/christmas-market-food-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bratwurst_and_bread_rolls_on_a_large_grill,_Hamburg_Christmas_market_2025.jpg",
+      "author": "Fidan Masimova / FoodTour.info",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-market-food-guide-1.webp",
+        "/assets/images/events/christmas-market-food-guide-1-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Verkaufsstand_mit_S%C3%BC%C3%9Figkeiten.JPG",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-market-food-guide-2.webp",
+        "/assets/images/events/christmas-market-food-guide-2-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%A4nsekeule_mit_Klo%C3%9F_und_Rotkohl.JPG",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP/JPEG変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/german-christmas-dinner.webp",
+        "/assets/img/events/german-christmas-dinner-768w.webp",
+        "/assets/img/events/german-christmas-dinner-480w.webp",
+        "/assets/img/events/german-christmas-dinner-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kartoffelsalat_mit_Wiener_W%C3%BCrstchen.JPG",
+      "author": "3268zauber",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/german-christmas-dinner-1.webp",
+        "/assets/images/events/german-christmas-dinner-1-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Raclette-Grill_mit_Zutaten.jpg",
+      "author": "Raclette-Rezepte",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/german-christmas-dinner-2.webp",
+        "/assets/images/events/german-christmas-dinner-2-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Man_holding_beautiful_Christmas_gift_with_Christmas_tree_backgroun.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "横長にトリミング・縮小・WebP/JPEG変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/christmas-eve-in-germany.webp",
+        "/assets/img/events/christmas-eve-in-germany-768w.webp",
+        "/assets/img/events/christmas-eve-in-germany-480w.webp",
+        "/assets/img/events/christmas-eve-in-germany-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_tree_with_lots_of_presents_2.jpg",
+      "author": "Matt J",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-eve-in-germany-1.webp",
+        "/assets/images/events/christmas-eve-in-germany-1-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtskrippe,_Dominikaner-Kirche_St._Andreas,_D%C3%BCsseldorf,_1._Januar_2025.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-eve-in-germany-2.webp",
+        "/assets/images/events/christmas-eve-in-germany-2-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japanese_Christmas_Cake_2011.jpg",
+      "author": "nubobo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "横長にトリミング・縮小・WebP/JPEG変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/german-japanese-christmas-traditions.webp",
+        "/assets/img/events/german-japanese-christmas-traditions-768w.webp",
+        "/assets/img/events/german-japanese-christmas-traditions-480w.webp",
+        "/assets/img/events/german-japanese-christmas-traditions-og.jpg"
+      ]
     }
   ]
 }

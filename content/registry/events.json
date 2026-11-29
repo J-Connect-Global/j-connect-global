@@ -60,7 +60,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-11-29",
     "last_verified": "2026-11-25",
     "tags": [
       "クリスマスマーケット",
@@ -3830,7 +3830,7 @@
       "季節文化",
       "冬"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-11-29",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "christmas-markets-duesseldorf",
@@ -4289,7 +4289,7 @@
       "食文化",
       "冬"
     ],
-    "updated_at": "2026-11-23",
+    "updated_at": "2026-11-29",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "german-wine-regions-guide",
@@ -6976,7 +6976,7 @@
       "2026年12月",
       "アドベント"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-11-29",
     "related_articles": [
       "aachen-christmas-market-2026-guide",
       "cologne-christmas-markets-2026-guide",
@@ -7289,7 +7289,7 @@
       "アドベント",
       "冬"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-11-29",
     "related_articles": [
       "berlin-weekend-trip",
       "dresden-striezelmarkt-2026-guide",
@@ -8035,7 +8035,7 @@
       "アドベント",
       "季節文化"
     ],
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "german-bread-culture",
@@ -8222,5 +8222,513 @@
     ],
     "image": "/assets/img/events/europe-scenic-marathons.webp",
     "image_alt": "朝の光が差すアルプスの谷と青い湖を望む山道を、ランナーが進む写実的なイメージ"
+  },
+  {
+    "id": "E-XMAS-DE-2026",
+    "content_type": "event",
+    "slug": "germany-christmas-markets-2026",
+    "url": "/germany/ja/events/germany-christmas-markets-2026/",
+    "markdown_path": "/content/events/germany-christmas-markets-2026.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 99,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（公式資料照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-18"
+    },
+    "title": "ドイツのクリスマスマーケットおすすめ10選【2026年】日程・名物・NRWからの行き先",
+    "category": "季節イベント",
+    "summary": "2026年のドイツのクリスマスマーケットを10都市の代表会場で比較。ケルンやアーヘンへの日帰り、シュトレンや木工を楽しむ週末旅行、12月24日以降も開く会場を、公式日程・営業時間・名物から選べます。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/events/germany-christmas-markets-2026/",
+    "tags": [
+      "クリスマスマーケット",
+      "ドイツ旅行",
+      "2026年12月",
+      "NRW"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "christmas-market-food-guide",
+      "german-christmas-supermarket-sweets",
+      "nrw-christmas-market-day-trips-2026",
+      "christmas-markets-duesseldorf",
+      "gluehwein-christmas-market-guide",
+      "christmas-eve-in-germany"
+    ],
+    "city": "ドイツ各地",
+    "location": "ドイツ国内の10都市",
+    "event_date": "2026-11-16〜2026-12-31",
+    "official_url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
+    "official_sources": [
+      {
+        "title": "ホイマルクトの公式営業日（2026年11月29日確認）",
+        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+      },
+      {
+        "title": "デュッセルドルフ｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
+      },
+      {
+        "title": "ケルン｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/"
+      },
+      {
+        "title": "アーヘン｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
+      },
+      {
+        "title": "フランクフルト｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+      },
+      {
+        "title": "ニュルンベルク｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.christkindlesmarkt.de/"
+      },
+      {
+        "title": "ドレスデン｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt"
+      },
+      {
+        "title": "シュトゥットガルト｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/"
+      },
+      {
+        "title": "ミュンヘン｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise"
+      },
+      {
+        "title": "ハンブルク｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+      },
+      {
+        "title": "主催者の大みそか案内（2026年11月29日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/silvester/"
+      },
+      {
+        "title": "ベルリン｜2026年の公式案内（2026年11月29日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/kontakt/"
+      }
+    ],
+    "image": "/assets/img/events/germany-christmas-markets-2026.webp",
+    "image_alt": "アーヘン大聖堂の屋根から見たカッチュホーフと市庁舎（2013年）"
+  },
+  {
+    "id": "C-XMAS-SWEETS",
+    "content_type": "column",
+    "slug": "german-christmas-supermarket-sweets",
+    "url": "/germany/ja/events/columns/german-christmas-supermarket-sweets/",
+    "markdown_path": "/content/events/columns/german-christmas-supermarket-sweets.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 99,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（公式資料照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-18"
+    },
+    "title": "ドイツのスーパーで買えるクリスマス限定お菓子｜7品の味・値段と選び方",
+    "category": "季節・文化",
+    "summary": "ドイツのスーパーのクリスマス菓子を、味と食感で選ぶガイド。ALDI SÜD・REWE・dmのレープクーヘン、スペクラティウス、シナモンの星など7品の容量・価格と、デュッセルドルフでの購入先を紹介します。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/events/columns/german-christmas-supermarket-sweets/",
+    "tags": [
+      "ドイツのスーパー",
+      "クリスマスのお菓子",
+      "レープクーヘン"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "german-christmas-dinner",
+      "christmas-market-food-guide",
+      "german-stollen-guide",
+      "germany-christmas-markets-2026",
+      "christmas-eve-in-germany"
+    ],
+    "city": "ドイツ各地",
+    "location": "",
+    "event_date": "アドベント・クリスマスの季節",
+    "official_url": "https://www.rewe.de/shop/p/coppenrath-gewuerzspekulatius-600g/850510",
+    "official_sources": [
+      {
+        "title": "Coppenrath Gewürzspekulatius（2026年11月29日確認）",
+        "url": "https://www.rewe.de/shop/p/coppenrath-gewuerzspekulatius-600g/850510"
+      },
+      {
+        "title": "WINTERTRAUM Lebkuchen, Allerlei（2026年11月29日確認）",
+        "url": "https://www.aldi-sued.de/produkt/wintertraum-lebkuchen-allerlei-600-g-000000000194139004"
+      },
+      {
+        "title": "REWE Beste Wahl Dominosteine（2026年11月29日確認）",
+        "url": "https://www.rewe.de/shop/p/rewe-beste-wahl-dominosteine-175g/577211"
+      },
+      {
+        "title": "dmBio Zimtsterne（2026年11月29日確認）",
+        "url": "https://www.dm.de/p/d/1582030/dmbio-zimtsterne-mit-haselnuessen-und-mandeln"
+      },
+      {
+        "title": "dmBio Vanille Kipferl（2026年11月29日確認）",
+        "url": "https://www.dm.de/p/d/1582720/dmbio-vanille-kipferl"
+      },
+      {
+        "title": "WINTERTRAUM Winter Schokoriegel, Spekulatius（2026年11月29日確認）",
+        "url": "https://www.aldi-sued.de/produkt/wintertraum-winter-schokoriegel-200-g-spekulatius-000000000496585003"
+      },
+      {
+        "title": "Manner Winterglück Spekulatius（2026年11月29日確認）",
+        "url": "https://www.aldi-sued.de/produkt/manner-winterglueck-spekulatius-185-g-000000000625605003"
+      },
+      {
+        "title": "ケーニヒスアレーのREWE｜店舗公式情報（2026年11月29日確認）",
+        "url": "https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/"
+      },
+      {
+        "title": "シャドウ通りのdm｜店舗公式情報（2026年11月29日確認）",
+        "url": "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
+      },
+      {
+        "title": "dmのクリスマス限定商品（2026年11月29日確認）",
+        "url": "https://www.dm.de/app-root-context/dmbio-weihnachts-limited-edition-940478"
+      },
+      {
+        "title": "Schulteの原材料（2026年11月29日確認）",
+        "url": "https://www.rewe.de/shop/p/schulte-feingebaeck-dominosteine-125g/741290"
+      },
+      {
+        "title": "ドイツ食品典委員会の焼き菓子指針（2026年11月29日確認）",
+        "url": "https://www.deutsche-lebensmittelbuch-kommission.de/fileadmin/Dokumente/LS/3_leitsaetze_feine_backwaren_stand_2025-01-09_bf.pdf"
+      },
+      {
+        "title": "ドイツ情報ポータルのレープクーヘン史（2026年11月29日確認）",
+        "url": "https://www.deutschland.de/de/topic/leben/lifestyle-kulinarik/weihnachtsklassiker-lebkuchen"
+      }
+    ],
+    "image": "/assets/img/events/german-christmas-supermarket-sweets.webp",
+    "image_alt": "シナモンやアーモンドと並べた、風車や動物の模様を型押ししたスペクラティウス"
+  },
+  {
+    "id": "C-XMAS-FOOD",
+    "content_type": "column",
+    "slug": "christmas-market-food-guide",
+    "url": "/germany/ja/events/columns/christmas-market-food-guide/",
+    "markdown_path": "/content/events/columns/christmas-market-food-guide.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 99,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（公式資料照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-18"
+    },
+    "title": "ドイツのクリスマスマーケットで食べたい屋台グルメ10選｜2026年の値段と注文のドイツ語",
+    "category": "季節・文化",
+    "summary": "焼きソーセージ、ライベクーヘン、炙りサーモン、プリンテンなど屋台グルメ10選。デュッセルドルフ、ケルン、アーヘンの実際の屋台番号、値段、2人分の予算と注文フレーズを紹介します。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/events/columns/christmas-market-food-guide/",
+    "tags": [
+      "クリスマスマーケット",
+      "屋台グルメ",
+      "ケルン",
+      "デュッセルドルフ"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "germany-christmas-markets-2026",
+      "gluehwein-christmas-market-guide",
+      "german-christmas-supermarket-sweets",
+      "german-christmas-dinner",
+      "cologne-christmas-markets-2026-guide"
+    ],
+    "city": "ドイツ各地",
+    "location": "",
+    "event_date": "アドベント・クリスマスの季節",
+    "official_url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf",
+    "official_sources": [
+      {
+        "title": "ケルン大聖堂前の公式会場図（PDF）（2026年11月29日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf"
+      },
+      {
+        "title": "ケルン港の主催者による飲食案内（2026年11月29日確認）",
+        "url": "https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken"
+      },
+      {
+        "title": "アーヘンの公式出店一覧（PDF）（2026年11月29日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf"
+      },
+      {
+        "title": "Printenbäckerei Kleinの商品・原材料表示（2026年11月29日確認）",
+        "url": "https://printen.de/Printenshop/Cellophanbeutel/Die-Originalen-font-color000000knusprig-hart/440/Kraeuter-Schnitt-Printen"
+      },
+      {
+        "title": "WDRによる主催者・販売者への価格調査（2026年11月29日確認）",
+        "url": "https://www1.wdr.de/wirtschaft/weihnachtsmaerkte-gluehwein-preise-nrw-100.html"
+      }
+    ],
+    "image": "/assets/img/events/christmas-market-food-guide.webp",
+    "image_alt": "エアフルトのクリスマスマーケットの鉄板で、きつね色に揚がるライベクーヘン"
+  },
+  {
+    "id": "C-XMAS-DINNER",
+    "content_type": "column",
+    "slug": "german-christmas-dinner",
+    "url": "/germany/ja/events/columns/german-christmas-dinner/",
+    "markdown_path": "/content/events/columns/german-christmas-dinner.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 99,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（公式資料照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-18"
+    },
+    "title": "ドイツのクリスマス料理｜イブのポテトサラダと祝日のガチョウ、家庭の献立と買い物",
+    "category": "季節・文化",
+    "summary": "ドイツの家庭でクリスマスに何を食べる？ 24日のポテトサラダ、25・26日のガチョウと紫キャベツ、野菜のラクレットを、2人分の材料や食材のドイツ語名、スーパーとNRWの直売価格とともに紹介します。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/events/columns/german-christmas-dinner/",
+    "tags": [
+      "クリスマス料理",
+      "ドイツの家庭料理",
+      "食材"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "german-christmas-supermarket-sweets",
+      "christmas-eve-in-germany",
+      "german-japanese-christmas-traditions",
+      "german-stollen-guide",
+      "nrw-christmas-opening-hours-2026"
+    ],
+    "city": "ドイツ各地",
+    "location": "",
+    "event_date": "アドベント・クリスマスの季節",
+    "official_url": "https://www.stiftshof-ramrath.de/kontakt/",
+    "official_sources": [
+      {
+        "title": "予約フォーム（2026年11月29日確認）",
+        "url": "https://www.stiftshof-ramrath.de/kontakt/"
+      },
+      {
+        "title": "ドイツ食品連盟｜イブと祝日の食事調査（2022年）（2026年11月29日確認）",
+        "url": "https://www.lebensmittelverband.de/de/presse/pressemitteilungen/pm-20221207-die-deutschen-essen-an-heiligabend-kartoffelsalat-mit-wuerstchen"
+      },
+      {
+        "title": "Kerrygold｜ガチョウのもも肉・紫キャベツ・団子（2026年11月29日確認）",
+        "url": "https://www.kerrygold.de/rezepte/gaensekeulen-mit-apfelrotkohl-und-kartoffelkloessen/"
+      },
+      {
+        "title": "ALDI SÜD｜リンゴ入り紫キャベツ煮（2026年11月29日確認）",
+        "url": "https://www.aldi-sued.de/produkt/nur-nur-natur-bio-apfelrotkohl-520-g-000000000586762001"
+      },
+      {
+        "title": "EDEKA｜野菜のラクレット（2026年11月29日確認）",
+        "url": "https://www.edeka.de/rezeptwelt/rezepte/gemuese-raclette/"
+      },
+      {
+        "title": "Der Gänsepeter｜直売店と価格表（2026年11月29日確認）",
+        "url": "https://www.stiftshof-ramrath.de/unser-hofladen/"
+      },
+      {
+        "title": "Der Gänsepeter｜2026/27秋冬の価格表（PDF）（2026年11月29日確認）",
+        "url": "https://sac748263c4018983.jimcontent.com/download/version/1764063468/module/16747361422/name/Preisliste%2BEndkunden%2BHerbst%2BWinter%2Bab%2BKW%2B48.pdf"
+      },
+      {
+        "title": "連邦リスク評価研究所｜鶏肉などの加熱（2026年11月29日確認）",
+        "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/campylobacter-der-durchfall-erreger-findet-sich-oft-auf-gefluegelfleisch/"
+      }
+    ],
+    "image": "/assets/img/events/german-christmas-dinner.webp",
+    "image_alt": "ガチョウの脚のローストに団子と紫キャベツを添えた一皿"
+  },
+  {
+    "id": "C-XMAS-EVE",
+    "content_type": "column",
+    "slug": "christmas-eve-in-germany",
+    "url": "/germany/ja/events/columns/christmas-eve-in-germany/",
+    "markdown_path": "/content/events/columns/christmas-eve-in-germany.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 99,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（公式資料照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-18"
+    },
+    "title": "ドイツのクリスマスイブの過ごし方｜贈り物を開ける時間、礼拝、招かれたときのドイツ語",
+    "category": "季節・文化",
+    "summary": "ドイツのクリスマスイブ、Heiligabendの過ごし方を紹介。贈り物を開けるBescherungの由来、招待への返事と手土産、子連れでの礼拝の探し方、2026年のデュッセルドルフで買い物やマーケットに行ける時間をまとめました。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/events/columns/christmas-eve-in-germany/",
+    "tags": [
+      "クリスマスイブ",
+      "贈り物",
+      "デュッセルドルフ"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "german-christmas-dinner",
+      "german-japanese-christmas-traditions",
+      "christmas-tree-origin-germany",
+      "germany-christmas-markets-2026",
+      "christmas-new-year-greetings"
+    ],
+    "city": "ドイツ各地",
+    "location": "",
+    "event_date": "アドベント・クリスマスの季節",
+    "official_url": "https://www.evdus.de/kalender/weihnachten",
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ福音主義教会：季節の行事予定（2026年11月29日確認）",
+        "url": "https://www.evdus.de/kalender/weihnachten"
+      },
+      {
+        "title": "EKD：Heiligabend・Christvesperの由来（2026年11月29日確認）",
+        "url": "https://www.ekd.de/weihnachten-52034.htm"
+      },
+      {
+        "title": "deutschland.de：家庭の習慣と贈り物（2026年11月29日確認）",
+        "url": "https://www.deutschland.de/de/topic/leben/wie-deutschland-weihnachten-feiert"
+      },
+      {
+        "title": "NRW州店舗営業時間法 第4条ほか（2026年11月29日確認）",
+        "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
+      },
+      {
+        "title": "NRW州の祝日法 第2条（ラインラント福音主義教会収録）（2026年11月29日確認）",
+        "url": "https://www.kirchenrecht-ekir.de/document/2956"
+      },
+      {
+        "title": "Visit Düsseldorf：市中心部の特別営業時間（2026年11月29日確認）",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
+      },
+      {
+        "title": "dm：季節限定商品の表示価格（2026年11月29日確認）",
+        "url": "https://www.dm.de/app-root-context/dmbio-weihnachts-limited-edition-940478"
+      }
+    ],
+    "image": "/assets/img/events/christmas-eve-in-germany.webp",
+    "image_alt": "ツリーの前で赤いリボンをかけた贈り物を手にする様子"
+  },
+  {
+    "id": "C-XMAS-COMPARE",
+    "content_type": "column",
+    "slug": "german-japanese-christmas-traditions",
+    "url": "/germany/ja/events/columns/german-japanese-christmas-traditions/",
+    "markdown_path": "/content/events/columns/german-japanese-christmas-traditions.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 99,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（公式資料照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-18"
+    },
+    "title": "ドイツと日本のクリスマスの違い｜24〜26日の祝日、食卓、贈り物を比べる",
+    "category": "季節・文化",
+    "summary": "ドイツの25・26日は祝日。日本のクリスマスケーキやチキン、ドイツのイブの食事、プレゼントを開ける時刻を比べ、NRWでの買い物や日独の家族で予定を合わせる方法を紹介します。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/events/columns/german-japanese-christmas-traditions/",
+    "tags": [
+      "ドイツと日本",
+      "クリスマス",
+      "祝日",
+      "食文化"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "christmas-eve-in-germany",
+      "german-christmas-dinner",
+      "german-christmas-supermarket-sweets",
+      "christmas-tree-origin-germany",
+      "advent-wreath-calendar-origin"
+    ],
+    "city": "ドイツ各地",
+    "location": "",
+    "event_date": "アドベント・クリスマスの季節",
+    "official_url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/",
+    "official_sources": [
+      {
+        "title": "NRW州の日曜・祝日法（第2条）（2026年11月29日確認）",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "店舗営業時間法（第4条）（2026年11月29日確認）",
+        "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
+      },
+      {
+        "title": "内閣府「国民の祝日」（2026年11月29日確認）",
+        "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+      },
+      {
+        "title": "deutschland.deのクリスマスの習慣（2026年11月29日確認）",
+        "url": "https://www.deutschland.de/en/topic/life/how-germany-celebrates-christmas"
+      },
+      {
+        "title": "ドイツの家庭料理3例（2026年11月29日確認）",
+        "url": "https://www.deutschland.de/de/topic/leben/weihnachtsessen-aus-deutschland-drei-traditionsgerichte"
+      },
+      {
+        "title": "日本政府観光局による日本のクリスマス紹介（ドイツ語）（2026年11月29日確認）",
+        "url": "https://www.japan.travel/en/de/story/weihnachten-in-japan/"
+      },
+      {
+        "title": "不二家の沿革（2026年11月29日確認）",
+        "url": "https://www.fujiya-peko.co.jp/company/about/history/"
+      },
+      {
+        "title": "日本KFCの沿革（PDF）（2026年11月29日確認）",
+        "url": "https://japan.kfc.co.jp/cmr/KFCreport2025_ALL.pdf"
+      },
+      {
+        "title": "日本KFCの2026年商品・価格の発表（2026年11月29日確認）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000500.000032088.html"
+      }
+    ],
+    "image": "/assets/img/events/german-japanese-christmas-traditions.webp",
+    "image_alt": "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ"
   }
 ]

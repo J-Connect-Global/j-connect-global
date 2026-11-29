@@ -4,13 +4,13 @@ title: "デュッセルドルフ周辺で始める大人の習い事｜スポー
 slug: "nrw-adult-hobbies-guide"
 category: "季節・文化"
 tags: ["デュッセルドルフ", "習い事", "スポーツクラブ", "VHS", "友達作り", "NRW", "駐在生活"]
-summary: "デュッセルドルフの成人水泳、ラーティンゲンの手びねり陶芸、ノイスの料理や洋裁など、大人向けの習い事を紹介。単発・連続講座・クラブの違いと、体験の申し込み方、材料費、実際の会場を確認できます。"
+summary: "デュッセルドルフの成人水泳・サルサ・ボルダリング、ラーティンゲンの陶芸、ノイスの料理・洋裁を比較。単発・連続講座・クラブの参加条件、初回費用、継続料金、日本語の親子ダンス、予約先を案内します。"
 status: "published"
 published: true
 published_at: "2026-11-29"
 updated_at: "2026-11-29"
 last_verified: "2026-11-29"
-next_review: "2027-02-01"
+next_review: "2026-12-06"
 canonical_url: "/germany/ja/living/nrw-adult-hobbies-guide/"
 image: "/assets/img/living/nrw-adult-hobbies-guide.webp"
 image_url: "/assets/img/living/nrw-adult-hobbies-guide.webp"
@@ -64,9 +64,35 @@ official_sources:
 
 ランニングクラブ **Lauftreff Düsseldorf-Süd** の集合は、ベンラートの森の入口にあるクラブ敷地、Paulsmühlenstr. 118a, 40597 Düsseldorf。火・金曜は9時集合。土曜13時の回は担当者との事前の取り決めが必要です。最初は無料で練習でき、2.5・3・5・8・10km、さらに長いコースもあります。初回は希望距離と普段のペースを伝えると、自分と同じくらいの速さで走る人を見つけやすくなります。[集合場所・曜日・連絡先](https://www.lt-duesseldorf-sued.de/sportarten/laufen)
 
+![ベンラートの森に立つ「森の教室」の案内板と木立](/assets/images/living/benrath-forest-class.webp "冬のベンラートの森で見られる「森の教室」の案内板。2020年12月撮影。クラブの集合場所は記事記載のPaulsmühlenstraßeの住所を参照。")
+
 ### 泳げない大人のための水泳教室
 
 市内のプールを運営する **Bäder Düsseldorf** の成人初心者コースは、泳げない方が対象。45分×12回で216.50ユーロ、入場料込みです。会場の一つはFreizeitbad Düsselstrand（Kettwiger Straße 50, 40233 Düsseldorf）。水着・タオル・プール用サンダルなどを持参します。オンラインに日程が出ても販売前の場合があり、受付開始は各コース開始の4週間前です。公式案内で通えるプールを選び、その施設のショップで予約します。[対象者・料金・プール別の申込み](https://www.baeder-duesseldorf.de/kurse/schwimmkurse-fuer-erwachsene/anfaengerkurs-fuer-erwachsene/)
+
+## 冬に試す屋内クラス｜親子ダンス、ひとりでサルサ、初めてのボルダリング
+
+同じダンスでも、子どもと一緒に遊ぶ1時間と、大人が仕事帰りに通う週1回では、探す場所も予約方法も変わります。デュッセルドルフ市内で、初めての人が参加できる3つの入口を選びました。
+
+| 参加したい人 | 初回の選び方 | 予算の考え方 |
+| --- | --- | --- |
+| 日本語で幼児と体を動かしたい | tanzhaus nrwの「ContaKids mit Eltern (Japanisch)」。子どもの年齢で回を選ぶ | 2026年12月5日開催分の掲載額€15、割引€12。各回1時間 |
+| ダンスの相手を探さず仕事帰りに通いたい | Anima Dance Communityの「Salsa Level 1」または「Bachata Level 1」で無料体験を予約 | 継続は週1回のBasicで月€49〜59。契約期間によって月額が異なる |
+| 初回からスポーツの基本動作を教わりたい | Superblockのボルダリング入門「Schnupper-Einsteiger-Kurs」は90分を1回 | 通常の一般入場券は€14。指導を受ける日は講座費・入場料・レンタル靴を分けて確かめる |
+
+### 日本語で親子体操ができるtanzhaus nrw
+
+親子で体を支え合ったり、触れ合いながら動いたりする「ContaKids」は、日本語開催の回があります。2026年12月5日（土）は4〜5歳向けが14〜15時（講座番号2627G16）、2〜4歳向けが15時15分〜16時15分（2627G17）。どちらも経験不問で、英語・ドイツ語の参加者も歓迎しています。兄弟姉妹を連れて行きたい場合は、対象年齢と同伴人数を申し込み前に主催者に伝えてください。12月5日以降は「Kurse & Workshops」の一覧で次の開催を検索できます。[4〜5歳の回](https://tanzhaus-nrw.de/de/workshop/kreativer-kindertanz/2627g16/contakids-mit-eltern-japanisch-with-tomoko/10089) ／ [2〜4歳の回](https://tanzhaus-nrw.de/de/workshop/kreativer-kindertanz/2627g17/contakids-mit-eltern-japanisch-with-tomoko/10093) ／ [次の講座を探す](https://tanzhaus-nrw.de/de/akademie/kurse-workshops)
+
+会場はErkrather Straße 30, 40233 Düsseldorf。Worringer Platz停留所から徒歩約5分で、公式ページには中央駅の案内所からの道順もあります。施設の駐車区画は早く埋まるため、開始に間に合わせたい日は電車での到着時刻を先に決めておけます。[道順・駐車案内](https://tanzhaus-nrw.de/de/dein-besuch)
+
+### 大人がひとりで始めるサルサとボルダリング
+
+**Anima Dance Community**（Jahnstraße 105, 40215 Düsseldorf）は、クラス中に組む相手を交代するため、一人で申し込めます。公式時間割では初心者向けサルサが月曜18時、バチャータが木曜18時。初回は無料体験を予約します。Basicは週1回で、契約が1か月なら月€59、6か月なら月€54、12か月なら月€49。12か月契約の合計は€588です。転居や長期帰省が決まっている方は、安い月額だけを見ず、最後まで通える契約期間を選びましょう。[無料体験・最新の時間割](https://anima-dance.de/) ／ [契約期間別料金](https://anima-dance.de/preise/)
+
+**Superblock**（Fichtenstraße 53, 40233 Düsseldorf）には、靴を履いて初めて壁に向かう人向けの90分入門と、すでに少し登れる人向けの90分×3回の基礎技術講座があります。初回は「Schnupper-Einsteiger-Kurs」、足の置き方・体重移動を復習したければ「Technik-Grundkurs」が目印。路面電車706番のFichtenstraße下車。通りからSEGROの敷地に入り、ロータリーを左へ進んだ先が会場です。予約時には「Sind Eintritt und Leihschuhe im Kurspreis enthalten?（講座料金に入場料とレンタル靴は含まれますか）」と聞くと、自分が支払う総額が分かります。[講座内容](https://www.superblock.nrw/technikkurse/) ／ [一般利用の料金](https://www.superblock.nrw/preise-neu/) ／ [入口までの道順](https://www.superblock.nrw/oeffnungszeiten/)
+
+日程・料金の確認日は2026年11月29日です。予約をせず親子で好きな時間に遊びたい日は、[雨の日に楽しめるNRWの子連れスポット](/germany/ja/living/nrw-family-day-trips/)で、屋内施設の家族料金と設備を比較できます。
 
 ## ラーティンゲン｜金曜のバレー、クロール、手びねり陶芸
 
@@ -81,6 +107,8 @@ official_sources:
 ## ノイス｜絵画・洋裁・料理を講座番号で選ぶ
 
 **絵画**なら、絵の具作りから取り組む卵テンペラ講座（262K701440）。2026年12月11日〜2027年1月22日の金曜全5回、16時30分〜19時30分。RomaNEum（Brückstraße 1, 41460 Neuss）の2.21室で、受講料105ユーロ、講師に支払う材料代20ユーロの計125ユーロです。描くための厚紙・キャンバスなどは自分で用意。作品について話す時間もあり、絵を描きながらドイツ語も使いたい方に向きます。[絵画講座の用具・日程・予約](https://www.vhs-neuss.de/malen-und-zeichnen/kurs/Malatelier-Eitempera/262K701440)
+
+![夕暮れのノイスの市民大学会場ロマネウム](/assets/images/living/neuss-romaneum-course.webp "ノイスのRomaNEum。絵画・料理講座で使う建物を2023年7月に撮影。")
 
 **手芸・洋裁**なら、初心者と経験者向けの裁断・縫製（271K702121）。2027年2月17日〜5月26日の水曜全7回、18時30分〜21時30分、156.80ユーロ。会場は市中心部のVHSではなくGymnasium Norf（Eichenallee 8, 41469 Neuss）です。ミシン・型紙・布・はさみなどは持参。車を使わない方はミシンを運べる経路かも確認してください。満席時の「Warteliste」はキャンセル待ちです。[洋裁講座の持参品と申込状況](https://www.vhs-neuss.de/malen-und-zeichnen/kurs/Naehen-und-Zuschneiden-fuer-Einsteigerinnen-und-Fortgeschrittene/271K702121)
 

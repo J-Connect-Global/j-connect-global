@@ -754,6 +754,17 @@
         "/assets/img/living/bad-wildungen-weekend-trip-480w.webp",
         "/assets/img/living/bad-wildungen-weekend-trip-og.jpg"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_Traben-Trarbach,_Moselbr%C3%BCcke_Ri%C3%9Fbach,_Aussicht_002.jpg",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/img/events/germany-winery-tours.webp"
+      ]
     }
   ]
 }

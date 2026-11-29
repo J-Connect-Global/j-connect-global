@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | [newsletter-plan.md](newsletter-plan.md) | メルマガ開始と登録特典PDF | 配信サービスの選定・登録、配信者表示（インプレッサム）、同意の取り方 |
 | [arrival-90-days-checklist.md](arrival-90-days-checklist.md) | 登録特典「到着後90日チェックリスト」の原稿・PDF | PDF下書き作成済み（会話添付、未公開・未配布）。配布前の公式情報・リンク再確認、メルマガ環境の整備 |
-| [sns-posts-2026-12.md](sns-posts-2026-12.md) | SNS投稿の定期化 | 12月1〜10日分の予約前にキュー照合、11日以降は当日確認 |
+| [sns-posts-2026-12.md](sns-posts-2026-12.md) | SNS投稿の定期化 | 12月1〜10日は両媒体で実予約済み。配信後に公開URLを記録し、11日以降は当日確認 |
 | [affiliate-options.md](affiliate-options.md) | アフィリエイト提携先の選定と広告表記 | 提携先の決定・申込み、Cookie同意の設計、税務 |
 | [job-referral-listings-plan.md](job-referral-listings-plan.md) | 公開求人の紹介掲載 | 掲載方針の承認、元の企業ページの確認 |
 | [birth-kit-outline.md](birth-kit-outline.md) | 有料テンプレート第1弾「出産手続きキット」 | 価格、販売方法（決済）の決定 |

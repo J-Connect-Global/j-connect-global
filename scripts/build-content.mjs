@@ -1697,21 +1697,21 @@ function updateEventsHub(items) {
     config.gridMarker,
     hubGridPattern('events'),
     eventCards,
-    2
+    0
   );
   html = replaceMarkedDivContent(
     html,
     'events-news-grid',
     /<div class="news-card-grid news-events-grid is-list-view" id="newsGrid"[^>]*>/,
     newsCards,
-    14
+    0
   );
   html = replaceMarkedDivContent(
     html,
     'events-column-grid',
     /<div class="news-card-grid news-events-grid is-grid-view" id="columnGrid"[^>]*>/,
     columnCards,
-    10
+    0
   );
 
   writeText(hubPath, html);

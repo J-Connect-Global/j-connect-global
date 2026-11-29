@@ -14,8 +14,8 @@ canonical_url: "/germany/ja/living/making-friends-germany-nrw/"
 article_standard: "2026-11"
 tags: ["友達作り", "日本人コミュニティ", "デュッセルドルフ", "帯同家族", "語学交流", "留学生", "NRW"]
 image: "/assets/img/living/making-friends-germany-nrw.webp"
-image_alt: "図書館のテーブルを囲んで会話を楽しむ参加者を描いたイラスト"
-image_caption: "交流会をイメージした編集イラスト。"
+image_alt: "交流会のテーブルで笑顔で話す参加者たちを表現した写真調のAI生成画像"
+image_caption: "日独交流会をイメージしたAI生成画像。実際の参加者や会場を撮影した写真ではありません。"
 image_credit: "J-Connect編集部（AI生成）"
 related_articles: ["study-in-germany-student-visa", "schools-germany-japanese-families"]
 official_sources:

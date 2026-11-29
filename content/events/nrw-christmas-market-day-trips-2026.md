@@ -38,7 +38,7 @@ official_sources:
     url: "https://www.visitmaastricht.com/nl/doen/events/magisch-maastricht/kerstmarkt"
 related_articles: ["aachen-christmas-market-2026-guide", "cologne-christmas-markets-2026-guide", "christmas-markets-duesseldorf", "nrw-ice-rinks-winter-2026-27", "nrw-christmas-opening-hours-2026", "frankfurt-christmas-market-2026-guide"]
 city: "NRW・オランダ南部"
-location: "モンシャウ、ミュンスター、ランガーヴェーエ（メローデ城）、ファルケンブルフ、マーストリヒト"
+location: "デュッセルドルフ中心部、ケルン港、モンシャウ、ミュンスター、メローデ城、ファルケンブルフ、マーストリヒト"
 event_date: "2026-11-13〜2027-01-03"
 next_review: "2026-12-07"
 tags: ["クリスマスマーケット", "日帰り旅行", "NRW", "オランダ", "2026年11月", "2026年12月", "アドベント"]
@@ -83,7 +83,7 @@ image_credit: "Wikimedia Commons / L.1951a / CC BY-SA 3.0"
 
 兄弟で年齢が違うときは、まずMalakoffturmのトイレで身支度を整え、その後、年上の子とGivvel Hüssjeで謎解き用紙を受け取ると動きやすくなります。回転橋の周りでカカオとクリスマスの謎を探す間、小さい子は子ども列車や回転木馬へ。開催は11月13日〜翌1月3日。通常は日〜木11〜21時、金・土11〜22時。12月24・25日は休業、31日は20時終了です。[港の子ども向けプログラム](https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten)
 
-![ケルン大聖堂と広場に並ぶクリスマスマーケットの屋台](/assets/img/events/cologne-christmas-markets-2026-guide.webp "2011年のケルン大聖堂前。港の市とは別会場で、中央駅からの寄り道候補。")
+![ケルンのチョコレート博物館前、水辺に白い屋根の屋台が並ぶクリスマスマーケット](/assets/images/living/cologne-harbour-christmas-market.webp "ケルン港のクリスマスマーケットを見渡す。2021年11月20日撮影。2026年の設備や屋台配置は本文の公式会場図を参照。")
 
 ### 12月5日の家族予算｜お城へ行く日、旧市街へ行く日
 

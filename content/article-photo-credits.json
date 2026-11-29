@@ -1087,6 +1087,19 @@
         "/assets/images/living/hamburg-wunderland-airport-768w.webp",
         "/assets/images/living/hamburg-wunderland-airport-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cologne_Christmas_Market_at_the_Chocolate_Museum_(53442390916).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/cologne-harbour-christmas-market.webp",
+        "/assets/images/living/cologne-harbour-christmas-market-768w.webp",
+        "/assets/images/living/cologne-harbour-christmas-market-480w.webp"
+      ]
     }
   ]
 }

@@ -5503,6 +5503,110 @@
     "image_alt": "窓の外に古い大学の建物が見え、本棚の前の机に教科書とノートパソコン、メモが置かれたイラスト"
   },
   {
+    "id": "L326",
+    "slug": "making-friends-germany-nrw",
+    "url": "/germany/ja/living/making-friends-germany-nrw/",
+    "markdown_path": "/content/living/making-friends-germany-nrw.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "living",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（主催者・自治体・大学の案内で照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-17"
+    },
+    "title": "ドイツで友達を作る方法｜デュッセルドルフ・NRWの日本人会、語学交流、親子サークル",
+    "category": "季節・文化",
+    "summary": "ドイツで一人から参加できる交流先を、日本語で話せる会、無料の語学カフェ、親子の集まり、学生交流、スポーツ、ボランティアに分けて紹介。デュッセルドルフ・ケルンの会場、費用、予約方法と、初対面から次の約束につなげる一言が分かります。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/making-friends-germany-nrw/",
+    "tags": [
+      "友達作り",
+      "日本人コミュニティ",
+      "デュッセルドルフ",
+      "帯同家族",
+      "語学交流",
+      "留学生",
+      "NRW"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "study-in-germany-student-visa",
+      "schools-germany-japanese-families"
+    ],
+    "official_sources": [
+      {
+        "title": "日本クラブの同好会一覧",
+        "url": "https://jc-duesseldorf.de/ja/dohkohkai-top/"
+      },
+      {
+        "title": "日本クラブの入会方法と会費",
+        "url": "https://jc-duesseldorf.de/ja/jc-admission-2025/"
+      },
+      {
+        "title": "日独ラウンジの次回予約と会場",
+        "url": "https://maimacher.com/deutsch-japanische-lounge/"
+      },
+      {
+        "title": "デュッセルドルフ市の語学カフェ案内",
+        "url": "https://integreat.app/duesseldorf/de/sprache/selbstst%C3%A4ndig-deutsch-lernen/sprachcafes"
+      },
+      {
+        "title": "デュッセルドルフ市の会話パートナー紹介",
+        "url": "https://www.duesseldorf.de/amt-fuer-migration-und-integration/kommunales-integrationszentrum/saeule-1/sprachtandems"
+      },
+      {
+        "title": "HHUの言語交換登録",
+        "url": "https://www.studierendenakademie.hhu.de/en/languages/language-tandem-1"
+      },
+      {
+        "title": "HHUの国際交流案内",
+        "url": "https://www.hhu.de/internationales/internationalisation-at-home"
+      },
+      {
+        "title": "ESN Düsseldorfのイベント予約",
+        "url": "https://tickets.esn-germany.de/esnduesseldorf/"
+      },
+      {
+        "title": "EVKの親子交流会",
+        "url": "https://www.evk-duesseldorf.de/geburt-und-kindernetzwerk/familiencafe.html"
+      },
+      {
+        "title": "親子カフェの所在地",
+        "url": "https://kinderschutzbund-duesseldorf.de/locations/familiencafe-am-evk/"
+      },
+      {
+        "title": "市民大学の受講申込",
+        "url": "https://vhs.duesseldorf.de/organisation-verwaltung/an-und-abmeldung"
+      },
+      {
+        "title": "市民大学の料理講座・料金内訳",
+        "url": "https://vhs.duesseldorf.de/programm/sprachen/kurs/Kurs-Alles-Boerek-oder-was/I821208"
+      },
+      {
+        "title": "ASVケルンの成人会費と体験窓口",
+        "url": "https://asv-koeln.de/vereinsleben/mitglied-werden/beitrage-erwachsene"
+      },
+      {
+        "title": "ケルンのランニング会の集合場所とペース",
+        "url": "https://koeln.bunert.de/colognerunningcrew"
+      },
+      {
+        "title": "ボランティア相談窓口 impuls",
+        "url": "https://www.caritas-duesseldorf.de/engagement/impuls/"
+      }
+    ],
+    "image": "/assets/img/living/making-friends-germany-nrw.webp",
+    "image_alt": "交流会のテーブルで笑顔で話す参加者たちを表現した写真調のAI生成画像"
+  },
+  {
     "id": "L082",
     "slug": "ausbildung-germany-japanese",
     "url": "/germany/ja/living/ausbildung-germany-japanese/",

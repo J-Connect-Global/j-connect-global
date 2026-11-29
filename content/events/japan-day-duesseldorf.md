@@ -5,16 +5,23 @@ slug: "japan-day-duesseldorf"
 category: "日本文化"
 city: "Düsseldorf"
 location: "Rheinuferpromenade 周辺"
-event_date: "次回日程は公式発表を確認"
+event_date: "2027-05-22（土）"
 published_at: "2026-06-12"
-last_verified: "2026-06-28"
+updated_at: "2026-11-29"
+last_verified: "2026-11-29"
 summary: "デュッセルドルフ日本デーを、食・武道・舞台・ポップカルチャー・花火が集まる催しとして紹介。大きな日本人コミュニティと街の関係、現地で見たい文化の交わりを解説します。"
+image: "/assets/img/events/japan-day-duesseldorf.webp"
+image_alt: "ライン川に浮かぶ船の上に開いたデュッセルドルフ日本デーの花火"
+image_caption: "2022年5月21日の日本デー。デュッセルドルフのライン川を照らす夜の花火。"
+image_credit: "Wikimedia Commons / © Anil Öztas / CC BY-SA 4.0"
 tags: ["日本文化", "日独交流", "Düsseldorf", "日本人コミュニティ", "花火", "NRW"]
 status: "published"
 published: true
 canonical_url: "/germany/ja/events/japan-day-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw"
 official_sources:
+  - title: "デュッセルドルフ観光局：2027年5月22日の日本デー"
+    url: "https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e"
   - title: "Visit Düsseldorf：デュッセルドルフの日本人コミュニティ"
     url: "https://www.visitduesseldorf.de/en/experience/sights/little-tokyo"
 related_articles: ["germany-belonging-three-layers"]
@@ -36,13 +43,15 @@ related_articles: ["germany-belonging-three-layers"]
 
 伝統の舞台では、型、道具、衣装、礼の意味に注目できます。ポップカルチャーの会場では、作品の受け手だった人が衣装や演技を通じて表現者になる姿が見えます。両者を優劣で比べるのではなく、現代の日本像が複数の入口から作られていると考えると面白くなります。
 
-![デュッセルドルフの日本人街と中心部を結ぶ案内図](/assets/images/living/duesseldorf-city-guide-guide-map-v2.webp "J-Connect作成の案内図。日本デー当日の会場配置は公式地図を確認してください。")
+![観客に囲まれた会場で行われる沖縄古武道の演武](/assets/images/events/japan-tag-duesseldorf-kobudo-2016.webp "2016年5月21日の日本デーで披露された沖縄古武道。")
 
 ## 食は「懐かしさ」と「翻訳」が交わる場所
 
 屋台には、日本で日常的な料理、祭りを連想させる料理、ドイツで独自に広がった日本食が並びます。在住日本人にとっては懐かしさがあり、初めて食べる人には日本文化への入口になります。
 
 同じ料理名でも、材料、味、量、提供方法が日本と同じとは限りません。その違いを「本物か偽物か」だけで裁かず、誰に向けてどう翻訳されているかを見ると、移住と交流の食文化が見えてきます。自治体や県のブースでは、地域が自分たちの食や観光をどう説明しているかも比較できます。
+
+![イラストやTシャツが並ぶ日本デーの出店](/assets/images/events/japan-tag-duesseldorf-stall-2024.webp "2024年6月1日の日本デー。会場には絵や衣類を扱うブースも並びます。")
 
 ## コスプレが公共空間を変える
 
@@ -56,7 +65,7 @@ related_articles: ["germany-belonging-three-layers"]
 
 花火だけを見ると大規模な夜イベントですが、昼の舞台やブースから続けて体験すると、日中に紹介された文化が最後に街全体の共同体験へ広がる構成が見えます。
 
-![ライン川沿いを歩きながら街の風景と文化を味わうイメージ](/assets/images/living/duesseldorf-japanese-quarter-choice-editorial-v1.webp "AI生成の編集イメージ。実際の日本デー、花火、来場者を撮影したものではありません。")
+年間の旅行日程と合わせるなら、[2027年に体験したいドイツのイベント12選](/germany/ja/events/germany-events-2027/)から同じ時期に開かれるほかの街のお祭りも探せます。
 
 ## 在住日本人にとっての見え方
 
@@ -66,7 +75,9 @@ related_articles: ["germany-belonging-three-layers"]
 
 ## 訪問に必要な情報
 
-日程、会場図、舞台プログラム、花火の有無、荒天時の変更は毎年公式案内で確認します。会場は広く、特に夕方と花火後は混雑するため、見たい舞台や展示を一つか二つ選ぶと文化をゆっくり見られます。
+第24回の開催日は**2027年5月22日（土）**です。観光局は、ライン川沿いの遊歩道、マルクト広場、ラインテラッセ、ラインパークを会場として紹介しています。舞台を選ぶときは、プログラムや会場図が2027年版か確かめてください。[デュッセルドルフ観光局の2027年開催案内](https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e)
+
+会場は広く、特に夕方と花火後は混雑するため、見たい舞台や展示を一つか二つ選ぶと文化をゆっくり見られます。
 
 子ども連れや長時間立つのが難しい人は、昼の比較的早い時間に文化プログラムを中心に見る選択もあります。細かな行動表より、昼の文化体験を主役にするか、夜の花火まで含めるかを決めることが大切です。
 

@@ -18,11 +18,11 @@ location: ""
 event_date: "通年の文化体験"
 official_url: "https://altbier-safari.de/faq"
 image: "/assets/img/events/germany-brewery-tours-altbier-koelsch.webp"
-image_alt: "ツム・シュリュッセルで注がれた、きめ細かな泡のアルトビールが2杯並ぶ様子"
+image_alt: "木樽の注ぎ口のそばに並ぶ、濃い琥珀色のアルトと淡い金色のケルシュのイメージ"
 next_review: "2027-03-01"
 source_type: "manual"
-image_caption: "デュッセルドルフのツム・シュリュッセルで提供されたアルトビール。2018年撮影。"
-image_credit: "© 1971markus@wikipedia.de / CC BY-SA 4.0"
+image_caption: "アルトとケルシュの色やグラスの違いを表したAI生成イメージ。"
+image_credit: "J-Connect編集部（AI生成）"
 official_sources:
   - title: "アルトビール・サファリの料金・参加条件"
     url: "https://altbier-safari.de/faq"
@@ -65,6 +65,8 @@ official_sources:
 ### 1人から旧市街を巡るアルトビール・サファリ
 
 集合場所は旧市街ブルク広場（Burgplatz）の城塔前。中央駅からは地下鉄でHeinrich-Heine-Alleeへ出て、ライン川側へ歩きます。フュクスヒェン、キュルツァー、ツム・シュリュッセル、シューマッハー、ユーリゲの5軒を巡り、5種のアルトを味わいます。製造設備に入るのはそのうち1軒です。どの店の内部に入るかを目当てにするより、造り手による味の幅を知りたい方に向きます。
+
+![デュッセルドルフのツム・シュリュッセルで注がれたアルトビール2杯](/assets/images/events/schluessel-altbier-duesseldorf.webp "サファリで訪れる5軒の一つ、ツム・シュリュッセルのアルトビール。2018年3月撮影。")
 
 予約は主催者ページの「Tour buchen」から。ドイツ語・英語に対応し、当日の組み合わせは需要に応じて決まります。飲まない方は開始前にガイドへ伝えると、在庫の範囲で同価格のノンアルコール飲料を選べます。15歳以下は同行無料で飲料は付きません。16歳から通常料金です。車いす利用者は同伴者と参加できると主催者が案内しています。[ツアーの予約](https://altbier-safari.de/tour)・[飲料・年齢・移動の条件](https://altbier-safari.de/faq)
 

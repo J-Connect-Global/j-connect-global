@@ -1103,6 +1103,279 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loewensenf_Extra.jpg",
+      "author": "AlMare",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/img/living/christmas-gifts-germany/mustard.webp",
+        "/assets/img/living/christmas-gifts-germany/mustard-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LAMY_safari_and_vista_with_a_cartridge_and_a_confertor.jpg",
+      "author": "Yhr",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/img/living/christmas-gifts-germany/fountain.webp",
+        "/assets/img/living/christmas-gifts-germany/fountain-480w.webp",
+        "/assets/img/living/christmas-gifts-germany/fountain-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:160507_Qwixx_Spielmaterial_06.jpg",
+      "author": "Achim Raschka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/img/living/christmas-gifts-germany/qwixx.webp",
+        "/assets/img/living/christmas-gifts-germany/qwixx-480w.webp",
+        "/assets/img/living/christmas-gifts-germany/qwixx-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ABB-Senf-T%C3%B6pfe.jpg",
+      "author": "Thomas Schröder Hamburg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/souvenirs-abb-pots.webp",
+        "/assets/images/living/souvenirs-abb-pots-480w.webp",
+        "/assets/images/living/souvenirs-abb-pots-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Staedtler_Noris_products.jpg",
+      "author": "Saggittarius A",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/souvenirs-noris.webp",
+        "/assets/images/living/souvenirs-noris-480w.webp",
+        "/assets/images/living/souvenirs-noris-768w.webp"
+      ]
+    },
+    {
+      "source_name": "REWE Media Center",
+      "source_url": "https://mediacenter.rewe.de/regionen/ost/bilder/rewe-in-berlin-ist-supermarkt-des-jahres",
+      "author": "©REWE／Christoph Große",
+      "license": "編集目的の利用許諾",
+      "license_url": "https://mediacenter.rewe.de/bilder",
+      "modifications": "縮小・トリミング・WebP／JPEG変換",
+      "files": [
+        "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle-480w.webp",
+        "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle-768w.webp",
+        "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle-og.jpg",
+        "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp"
+      ]
+    },
+    {
+      "source_name": "ALDI SÜD Newsroom",
+      "source_url": "https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/marke-und-produkte/2026/aldi-dreht-an-der-preisschraube--wein--sekt-und-snacks-jetzt-dau",
+      "author": "©ALDI SÜD",
+      "license": "ドイツ国内での編集目的の利用許諾",
+      "license_url": "https://www.aldi-sued.de/newsroom/bild-und-videodatenbank-alle/marke-und-produkte",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/img/living/germany-supermarket-wine/aldi-riesling-label-480w.webp",
+        "/assets/img/living/germany-supermarket-wine/aldi-riesling-label-768w.webp",
+        "/assets/img/living/germany-supermarket-wine/aldi-riesling-label.webp"
+      ]
+    },
+    {
+      "source_name": "ALDI SÜD Newsroom",
+      "source_url": "https://www.aldi-sued.de/newsroom/bild-und-videodatenbank-alle/marke-und-produkte",
+      "author": "©ALDI SÜD",
+      "license": "ドイツ国内での編集目的の利用許諾",
+      "license_url": "https://www.aldi-sued.de/newsroom/bild-und-videodatenbank-alle/unternehmen",
+      "modifications": "白地の余白を調整・縮小・WebP変換",
+      "files": [
+        "/assets/img/living/germany-supermarket-wine/mueller-oswald-blend-480w.webp",
+        "/assets/img/living/germany-supermarket-wine/mueller-oswald-blend-768w.webp",
+        "/assets/img/living/germany-supermarket-wine/mueller-oswald-blend.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FrozenFoodSupermarket.jpg",
+      "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。原写真と同条件で掲載。SNS用にトリミング・JPEG変換",
+      "files": [
+        "/assets/img/living/germany-supermarket-frozen-food/cover.webp",
+        "/assets/img/living/germany-supermarket-frozen-food/cover-og.jpg",
+        "/assets/img/living/germany-supermarket-frozen-food/cover-480w.webp",
+        "/assets/img/living/germany-supermarket-frozen-food/cover-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fishfinger_classic_frozen_1.jpg",
+      "author": "© Superbass",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。原写真と同条件で掲載",
+      "files": [
+        "/assets/img/living/germany-supermarket-frozen-food/fish.webp",
+        "/assets/img/living/germany-supermarket-frozen-food/fish-480w.webp",
+        "/assets/img/living/germany-supermarket-frozen-food/fish-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tiefk%C3%BChlspinat.JPG",
+      "author": "3268zauber",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。原写真と同条件で掲載",
+      "files": [
+        "/assets/img/living/germany-supermarket-frozen-food/spinach.webp",
+        "/assets/img/living/germany-supermarket-frozen-food/spinach-480w.webp",
+        "/assets/img/living/germany-supermarket-frozen-food/spinach-768w.webp"
+      ]
+    },
+    {
+      "source_name": "ALDI SÜD Newsroom",
+      "source_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/MUCCI_FunkyAmericanCream-1",
+      "author": "©ALDI SÜD",
+      "license": "ドイツ国内の編集用途",
+      "license_url": "https://www.aldi-sued.de/newsroom/bild-und-videodatenbank-alle/marke-und-produkte",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/img/living/germany-supermarket-frozen-food/cookie-dough.webp",
+        "/assets/img/living/germany-supermarket-frozen-food/cookie-dough-480w.webp",
+        "/assets/img/living/germany-supermarket-frozen-food/cookie-dough-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4010355407580",
+      "author": "anticultist",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "余白の追加・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-urea.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-urea-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roermond_%28NL%29%2C_Designer_Outlet_%26_Riesenrad_--_2024_--_0023.jpg",
+      "author": "© Anil Öztas",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "トリミング・縮小・WebP・JPEG変換。",
+      "files": [
+        "/assets/img/living/nrw-winter-outlet-shopping.webp",
+        "/assets/img/living/nrw-winter-outlet-shopping-768w.webp",
+        "/assets/img/living/nrw-winter-outlet-shopping-480w.webp",
+        "/assets/img/living/nrw-winter-outlet-shopping-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:City_Outlet_Shops%2C_Trierer_Stra%C3%9Fe%2C_Bad_M%C3%BCnstereifel-2442.jpg",
+      "author": "© Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/winter-outlets-bad-muenstereifel.webp",
+        "/assets/images/living/winter-outlets-bad-muenstereifel-768w.webp",
+        "/assets/images/living/winter-outlets-bad-muenstereifel-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ochtrup%2C_Factory_Outlet-Center_--_2014_--_9474.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/winter-outlets-ochtrup.webp",
+        "/assets/images/living/winter-outlets-ochtrup-768w.webp",
+        "/assets/images/living/winter-outlets-ochtrup-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adidas_Samba_OG.jpg",
+      "author": "LeDroider",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/winter-outlets-adidas-samba-og.webp",
+        "/assets/images/living/winter-outlets-adidas-samba-og-768w.webp",
+        "/assets/images/living/winter-outlets-adidas-samba-og-480w.webp"
+      ]
+    },
+    {
+      "source_name": "dm公式ニュースルーム（Mynewsdesk）",
+      "source_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/jvmys4iw2dky4nrunc8s",
+      "author": "dm-drogerie markt GmbH + Co. KG",
+      "license": "Nutzung in Medien（編集報道用）",
+      "license_url": "https://www.mynewsdesk.com/de/dm-drogeriemarkt/images/co2-recycling-dm-drogerie-markt-2-punkt-jpg-2373739",
+      "modifications": "提供元が配布する横746px版を無加工で掲載",
+      "files": [
+        "/assets/images/living/dm-action-year-end-cleaning-dish-soap.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsware.JPG",
+      "author": "Mattes（写真）、Iste Praetor（色調整）",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "トリミング・縮小・WebP・JPEG変換。",
+      "files": [
+        "/assets/img/living/germany-year-end-sale-shopping.webp",
+        "/assets/img/living/germany-year-end-sale-shopping-768w.webp",
+        "/assets/img/living/germany-year-end-sale-shopping-480w.webp",
+        "/assets/img/living/germany-year-end-sale-shopping-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shopping_carts_of_Aldi-S%C3%BCd_in_Germany.jpg",
+      "author": "Salino01",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/year-end-aldi-shopping-carts.webp",
+        "/assets/images/living/year-end-aldi-shopping-carts-768w.webp",
+        "/assets/images/living/year-end-aldi-shopping-carts-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nutella_Spread.jpg",
+      "author": "Bruno /Germany",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/year-end-nutella-jar.webp",
+        "/assets/images/living/year-end-nutella-jar-768w.webp",
+        "/assets/images/living/year-end-nutella-jar-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_12.jpg",
       "author": "Thomas Hummel",
       "license": "CC BY-SA 4.0",

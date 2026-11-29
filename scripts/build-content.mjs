@@ -677,6 +677,7 @@ ${title || photoCredit ? `  <figcaption>${title ? escapeHtml(title) : ''}${photo
 }
 
 const INLINE_IMAGE_VARIANTS = Object.freeze({
+  '/assets/images/living/dm-action-year-end-cleaning-dish-soap.webp': { width: 746, height: 497 },
   '/assets/images/learn-german/hospital-appointment-prep.webp': {
     small: '/assets/images/learn-german/hospital-appointment-prep-480.webp', width: 820, height: 461
   },

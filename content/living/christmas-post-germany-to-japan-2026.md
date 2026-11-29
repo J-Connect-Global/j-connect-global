@@ -7,7 +7,7 @@ summary: "2026年のドイツから日本への公式締切は手紙・はがき
 status: "published"
 published: true
 published_at: "2026-11-01"
-updated_at: "2026-11-25"
+updated_at: "2026-11-29"
 last_verified: "2026-11-18"
 next_review: "2026-11-27"
 canonical_url: "/germany/ja/living/christmas-post-germany-to-japan-2026/"
@@ -63,6 +63,8 @@ DHLは、国際小包をオンラインで送料支払いした場合、電子�
 根拠：[Deutsche Postのクリスマス案内](https://www.deutschepost.de/de/w/weihnachtspost.html)、[DHLのクリスマス案内](https://www.dhl.de/de/privatkunden/kampagnenseiten/weihnachten.html)（2026年11月25日確認）。
 
 ![ドイツから日本へ、手紙・はがきは11月25日、小包は11月26日、Expressは12月18日が2026年の最終差出日であることを示したカレンダー図](/assets/images/living/seo/japan-post-deadlines-2026.svg "図解：J-Connect。根拠：Deutsche Post・DHLの2026年クリスマス最終差出日（ヨーロッパ以外あて）。2026年11月18日確認。")
+
+年末に自分で日本へ持ち帰る予定なら、[一時帰国向けのドイツ土産7選](/germany/ja/living/germany-souvenirs-for-japan/)で、配る人数に合う品と、空港・日本到着時の注意点を確認できます。
 
 ## 何で送る？日本向けの方法と料金
 

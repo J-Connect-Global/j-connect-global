@@ -7232,7 +7232,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-16",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-11-29",
     "last_verified": "2026-11-16",
     "tags": [
       "デュッセルドルフ",
@@ -7272,6 +7272,74 @@
     "image_alt": "住居、住民登録、保険、銀行、通信、交通に使うものを順に並べた机",
     "image_url": "/assets/images/living/first-month-checklist.webp",
     "home_order": 999
+  },
+  {
+    "id": "L135",
+    "slug": "nrw-adult-hobbies-guide",
+    "url": "/germany/ja/living/nrw-adult-hobbies-guide/",
+    "markdown_path": "/content/living/nrw-adult-hobbies-guide.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "living",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（各講座・運営団体の公式案内、会費表を照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-02-01"
+    },
+    "published": true,
+    "image_caption": "陶芸体験をイメージしたAI生成画像です。",
+    "image_credit": "J-Connect編集部制作",
+    "title": "デュッセルドルフ周辺で始める大人の習い事｜NRW・5都市の教室、料金と体験参加",
+    "category": "季節・文化",
+    "summary": "デュッセルドルフ、エアクラート、ラーティンゲン、ノイス、メットマンで大人が通える習い事を比較。VHS・スポーツクラブ・大学スポーツ・民間教室の費用、体験参加、ドイツ語の目安、実際の会場と公式申込先を紹介します。",
+    "status": "published",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/nrw-adult-hobbies-guide/",
+    "tags": [
+      "デュッセルドルフ",
+      "習い事",
+      "スポーツクラブ",
+      "VHS",
+      "友達作り",
+      "NRW",
+      "駐在生活"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "duesseldorf-relocation-guide",
+      "nrw-school-holidays-2026-2027",
+      "duesseldorf-city-guide"
+    ],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市民大学｜日独タンデム",
+        "url": "https://vhs.duesseldorf.de/programm/sprachen/japanisch/1-1-1/kurs/I435511"
+      },
+      {
+        "title": "ホッホダールのスポーツクラブ｜入会申込書と会費表",
+        "url": "https://www.tsv-hochdahl.de/verein/downloads/"
+      },
+      {
+        "title": "デュッセルドルフ大学スポーツ｜参加資格・料金・登録",
+        "url": "https://hss-d.de/allgemeines-organisatorisches/teilnahme-kosten-bankverbindung/"
+      },
+      {
+        "title": "ノイス市民大学｜料理講座の検索",
+        "url": "https://www.vhs-neuss.de/kochkurse"
+      },
+      {
+        "title": "メットマン・ヴュルフラート市民大学｜講座検索",
+        "url": "https://www.vhs-mettmann.de/"
+      }
+    ],
+    "image": "/assets/img/living/nrw-adult-hobbies-guide.webp",
+    "image_url": "/assets/img/living/nrw-adult-hobbies-guide.webp",
+    "image_alt": "陶芸教室で、作った器を手に笑顔を交わす参加者たち"
   },
   {
     "id": "L119",

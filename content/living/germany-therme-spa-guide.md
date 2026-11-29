@@ -14,11 +14,11 @@ canonical_url: "/germany/ja/living/germany-therme-spa-guide/"
 article_standard: "2026-11"
 tags: ["ドイツの温泉", "テルメ", "サウナ", "デュッセルドルフ", "子連れ", "スパ"]
 image_url: "/assets/img/living/germany-therme-spa-guide.webp"
-image_caption: "パレ・テルマルの外観（2015年撮影）。"
-image_credit: "Frank Vincentz／Wikimedia Commons、CC BY-SA 3.0（縮小・WebP変換）"
+image_caption: "ドイツのテルメをイメージしたAI生成画像。"
+image_credit: "J-Connect編集部"
 image: "/assets/img/living/germany-therme-spa-guide.webp"
 hero_image: "/assets/img/living/germany-therme-spa-guide.webp"
-image_alt: "バート・ヴィルトバートの歴史ある浴場パレ・テルマルの外観"
+image_alt: "森に面した温浴プールの湯気と木造のサウナ棟を描いたイメージ"
 related_articles: ["aachen-day-trip", "cologne-family-trip", "munich-weekend-trip", "germany-train-travel-guide"]
 official_sources:
   - title: "vabali Düsseldorf｜料金・地図・予約"
@@ -114,6 +114,8 @@ Elbseeに面し、サウナの後に庭や暖炉のある休憩室でのんび�
 
 ### Palais Thermal｜黒い森の歴史浴場は火曜が水着の日
 
+
+![ケルナー通りから見た歴史浴場パレ・テルマルの外観](/assets/images/living/palais-thermal-bad-wildbad-exterior.webp "パレ・テルマルの外観。バート・ヴィルトバート、2015年撮影。")
 
 装飾のあるムーア様式の広間を抜け、小さな浴槽を巡るバート・ヴィルトバートの浴場。館内の歴史浴場と青い浴場では、通常は水着の人と裸の人が一緒に入れます。**ほかの人も水着の時間に入りたいなら、火曜に屋内浴槽を選びます。** サウナは火曜も水着不可。大判の敷きタオルが必要です。
 

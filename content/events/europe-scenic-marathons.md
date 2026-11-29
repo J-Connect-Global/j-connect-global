@@ -17,9 +17,9 @@ published: true
 canonical_url: "/germany/ja/events/europe-scenic-marathons/"
 official_url: "https://www.jungfrau-marathon.ch/de/"
 image: "/assets/img/events/europe-scenic-marathons.webp"
-image_alt: "雪を頂いた山を背景に、山道の脇でスイス国旗が振られ、アルプホルンが並ぶ"
-image_caption: "2006年のユングフラウマラソン。雪と岩の山肌を背に、スイス国旗とアルプホルンがランナーを迎える。"
-image_credit: "© Simon Mannweiler / Wikimedia Commons / CC BY-SA 4.0"
+image_alt: "朝の光が差すアルプスの谷と青い湖を望む山道を、ランナーが進む写実的なイメージ"
+image_caption: "アルプスを走る旅を描いたAI生成の編集イメージです。"
+image_credit: "J-Connect編集部（AI生成）"
 related_articles: ["cologne-marathon-2026-guide", "cologne-family-trip", "prague-weekend-trip", "copenhagen-weekend-trip"]
 official_sources:
   - title: "ウィーン・主催者による一般受付終了の告知"
@@ -83,6 +83,8 @@ official_sources:
 **家族の応援**　幼い子と待つなら標高2,320 mのフィニッシュよりウェンゲン駅が候補。30.7 kmの通過を目安に列車と待ち合わせを組める。
 
 [2027年の日程・受付開始](https://www.jungfrau-marathon.ch/de/) ／ [公式コース・途中関門・荷物](https://www.jungfrau-marathon.ch/de/strecke.html) ／ [参加費の前年実績](https://www.jungfrau-marathon.ch/de/anmeldung.html)
+
+![雪を頂いた山を背景に、山道の脇でスイス国旗が振られ、アルプホルンが並ぶ](/assets/img/events/europe-scenic-marathons-jungfrau-2006.webp "2006年のユングフラウマラソン。雪と岩の山肌を背に、スイス国旗とアルプホルンがランナーを迎える。")
 
 ### ゴルナーグラート・ツェルマット・マラソン
 
@@ -378,7 +380,7 @@ Datasportの「LGT Alpin-Marathon Bendern-Malbun」が個人フル。2026年は�
 
 ### ローママラソン
 
-**イタリア・ローマ／フォーリ・インペリアーリ通り**　Run Rome The Marathon。コロッセオを起点に、サン・ピエトロやナヴォーナ広場など時代の異なるローマの景色を巡る。
+**イタリア・ローマ。** Run Rome The Marathonの発着エリアはフォーリ・インペリアーリ通りです。コロッセオを起点に、サン・ピエトロやナヴォーナ広場など時代の異なるローマの景色を巡る。
 
 **距離・高低差**　42.195 km。最高30 m・最低10 m、標高差約20 m（累積上昇ではない）。**難易度**　初フル〜中級。高低差は小さいが石畳が約6 kmある。
 
@@ -426,7 +428,7 @@ RunCzechのRunners IDを作り、個人フルを選択。ユーロ・チェコ�
 
 ### ヴェネツィアマラソン
 
-**イタリア・ストラのヴィッラ・ピザーニからヴェネツィアのリーヴァ・セッテ・マルティリへ**　Venicemarathon。ブレンタ川沿いの邸宅から、潟を渡る長い橋、ジュデッカ運河沿い、そして大会用の大運河の浮橋へ。サン・マルコ広場通過は潮位次第。
+**イタリア・ストラ発、ヴェネツィア着。**　Venicemarathonはヴィッラ・ピザーニからリーヴァ・セッテ・マルティリまでを結びます。ブレンタ川沿いの邸宅から、潟を渡る長い橋、ジュデッカ運河沿い、そして大会用の大運河の浮橋へ。サン・マルコ広場通過は潮位次第。
 
 **距離・高低差**　42.195 km。大半は平坦。25〜35 kmに短い坂が3〜4カ所、最後の3 kmに小橋14本。累積上昇は未確認。**難易度**　中級。30 km関門は約7分40秒/km以内。6時間完走の一定ペースでは間に合わない。
 

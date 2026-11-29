@@ -799,11 +799,10 @@
       "author": "Simon Mannweiler",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "トリミング、リサイズ、WebP・JPEG変換。加工版もCC BY-SA 4.0で公開。",
+      "modifications": "トリミング、縮小、WebP変換。加工版もCC BY-SA 4.0で公開。",
       "files": [
-        "/assets/img/events/europe-scenic-marathons-480w.webp",
-        "/assets/img/events/europe-scenic-marathons-og.jpg",
-        "/assets/img/events/europe-scenic-marathons.webp"
+        "/assets/img/events/europe-scenic-marathons-jungfrau-2006.webp",
+        "/assets/img/events/europe-scenic-marathons-jungfrau-2006-480w.webp"
       ]
     },
     {

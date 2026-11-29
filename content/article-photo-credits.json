@@ -16,14 +16,28 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:GER_Traben-Trarbach,_Moselbr%C3%BCcke_Ri%C3%9Fbach,_Aussicht_002.jpg",
-      "author": "-wuppertaler",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tonhalle_D%C3%BCsseldorf_-_Blick_von_der_Oberkasseler_Br%C3%BCcke.JPG",
+      "author": "EveryPicture",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "modifications": "縮小・WebP変換",
       "files": [
-        "/assets/images/events/mosel-rissbach-vineyard.webp",
-        "/assets/images/events/mosel-rissbach-vineyard-480w.webp"
+        "/assets/images/events/opera-guide-tonhalle.webp",
+        "/assets/images/events/opera-guide-tonhalle-768w.webp",
+        "/assets/images/events/opera-guide-tonhalle-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Essen_-_Aalto_Musiktheater_Essen_%2849419080158%29.jpg",
+      "author": "Fred Romero",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/opera-guide-aalto.webp",
+        "/assets/images/events/opera-guide-aalto-768w.webp",
+        "/assets/images/events/opera-guide-aalto-480w.webp"
       ]
     },
     {
@@ -765,6 +779,18 @@
         "/assets/img/living/bad-wildungen-weekend-trip-768w.webp",
         "/assets/img/living/bad-wildungen-weekend-trip-480w.webp",
         "/assets/img/living/bad-wildungen-weekend-trip-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_Traben-Trarbach,_Moselbr%C3%BCcke_Ri%C3%9Fbach,_Aussicht_002.jpg",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/mosel-rissbach-vineyard.webp",
+        "/assets/images/events/mosel-rissbach-vineyard-480w.webp"
       ]
     },
     {

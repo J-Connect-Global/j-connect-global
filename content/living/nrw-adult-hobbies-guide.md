@@ -91,7 +91,7 @@ official_sources:
 
 ## ラーティンゲン｜金曜のバレー、クロール、手びねり陶芸
 
-**TV Ratingenの趣味バレーボール**は16歳以上の初心者・再開組も参加でき、金曜18時30分〜20時、クラブが「Sporthalle an der Volkerdeyer Straße」と案内する体育館に集合します。事前登録なしで練習を試せます。成人のバレー会費は2026年4月料金表で月22ユーロ、入会金16.50ユーロです。[練習と体験の案内](https://www.tv-ratingen.de/de/sportarten/ballsport/volleyball/) ／ [公式料金表（PDF）](https://www.tv-ratingen.de/download-file?file_code=e00b277ce9&file_id=9063)
+**TV Ratingenの趣味バレーボール**は16歳以上の初心者・再開組も参加でき、金曜18時30分〜20時、クラブが「Sporthalle an der Volkerdeyer Straße」と案内する体育館に集合します。事前登録なしで練習を試せます。成人のバレー会費は2026年4月料金表で月22ユーロ、入会金16.50ユーロです。[練習と体験の案内](https://www.tv-ratingen.de/de/sportarten/ballsport/volleyball/) ／ [会員区分・会費の公式案内](https://www.tv-ratingen.de/de/mitgliedschaft/)
 
 すでに泳げてクロールを習いたい方には、同クラブの成人技術講座があります。4〜7週間の少人数コースで、会員・一般とも各期開始の6週間前から専用フォームで登録します。事前の待機名簿はありません。料金とプールは選んだ回の表示を確認してください。[クロール講座の募集フォーム](https://www.tv-ratingen.de/de/sportarten/wassersport/schwimmen/kraul-kurs-fuer-erwachsene/)
 
@@ -115,7 +115,7 @@ official_sources:
 
 絵画では**アクリルまたは水彩**を選ぶ講座（Q2630）があり、2026年秋期は2時間×8回106ユーロ。初心者・経験者向けで、絵の具・筆・紙は持参します。こちらの会場はDüsseldorfer Straße 14a, 40822 Mettmannです。秋期はすでに開始しているため、途中参加を希望する方は空席と追いつける内容かを問い合わせてください。次期は公式検索に「Aquarell」を入れると探せます。[秋期の画材と会場](https://www.vhs-mettmann.de/p/kultur-kreativitaet/malen-mit-acryl-oder-aquarellfarbe-du-entscheidest-688-C-Q2630) ／ [市民大学の講座検索](https://www.vhs-mettmann.de/)
 
-趣味の講座と並行して**ドイツ語を順序立てて学びたい**場合は、同VHSの無料の語学相談を利用できます。自分のレベルが分からないときや途中から入りたいときは、受講料を払う前に相談窓口でクラスを選びましょう。[VHSの語学相談・レベル判定](https://www.vhs-mettmann.de/p/beratung/sprachberatung-688-CAT-KAT318)
+趣味の講座と並行して**ドイツ語を順序立てて学びたい**場合は、同VHSの無料の語学相談を利用できます。自分のレベルが分からないときや途中から入りたいときは、受講料を払う前に相談窓口でクラスを選びましょう。[市民大学の問い合わせ窓口](https://www.vhs-mettmann.de/)
 
 ## ドイツ語はどのくらい必要？ 初回までの手順
 
@@ -149,5 +149,3 @@ official_sources:
 ### 体験後すぐに入会を決める必要はある？
 
 ホッホダールのバドミントンでは最大3回試せます。市民大学の単発講座や工房のワークショップは、申し込んだ回の料金で参加します。定期的に通うなら、体験料、入会金、基本会費、種目加算、支払周期、退会期限を分けて確認しましょう。短期滞在では、帰国後に受取日が来る陶芸作品の配送可否も確認しておくと安心です。
-
-掲載した料金・練習枠・講座例の公式情報確認日は2026年11月29日です。各見出しのリンクから主催者の案内と次回の募集状況を確認できます。

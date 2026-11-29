@@ -11,9 +11,10 @@ published_at: "2026-11-29"
 updated_at: "2026-11-29"
 last_verified: "2026-11-29"
 canonical_url: "/germany/ja/living/duesseldorf-weekend-trips/"
-image: "/assets/img/events/cologne-antwerp-direct-ice-2026.webp"
-image_alt: "ケルン・ドイツを走る高速列車ICE"
+image: "/assets/img/living/duesseldorf-weekend-trips.webp"
+image_alt: "川沿いの町とブドウ畑を見下ろす高台の古城"
 related_articles: ["germany-train-travel-guide", "aachen-day-trip", "nrw-nature-relax-guide", "brussels-weekend-trip", "strasbourg-weekend-trip"]
+image_caption: "モーゼル地方の城とワインの町をイメージしたAI生成画像。制作：J-Connect編集部。"
 next_review: "2027-03-01"
 official_sources:
   - title: "ドイツ鉄道・国際列車検索"

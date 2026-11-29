@@ -2659,6 +2659,7 @@
 
   @media (max-width:760px){
     .article-hero-frame{aspect-ratio:16 / 9;}
+    .article-hero-frame:has(> img[src$="/german-regional-cuisine-guide/regional-table.webp"]){aspect-ratio:2 / 1;}
   }
 
   .article-image-caption{

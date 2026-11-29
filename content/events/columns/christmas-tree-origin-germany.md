@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-11-25"
+updated_at: "2026-11-29"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/christmas-tree-origin-germany/"
 official_url: "https://katholisch.de/artikel/317-weihnachtsbaum"
@@ -111,3 +111,5 @@ image_credit: "Wikimedia Commons / Kora27 / CC BY-SA 4.0"
 - [連邦環境庁：クリスマスツリーの選び方](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/oekologisch-zertifizierte-weihnachtsbaeume-aus-der)
 
 本記事は公開情報をもとにした文化紹介です。習慣の始まりには諸説あり、資料によって説明が異なる場合があります。
+
+ツリーの下の贈り物をいつ開けるのか、招かれた日は何を用意するか。[ドイツのクリスマスイブの過ごし方](/germany/ja/events/columns/christmas-eve-in-germany/)で家庭の習慣を紹介しています。

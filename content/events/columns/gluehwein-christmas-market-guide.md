@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-11-23"
+updated_at: "2026-11-29"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/gluehwein-christmas-market-guide/"
 official_url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32014R0251"
@@ -103,3 +103,5 @@ image_credit: "Wikimedia Commons / Basotxerri / CC BY-SA 4.0"
 - [消費者センター：食品に隠れたアルコール](https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/alkohol-in-lebensmitteln-wie-erkenne-ich-versteckte-zutaten-59477)
 
 本記事は公開情報をもとにした一般的な情報です。お酒は法律で認められた年齢になってから、適量を楽しんでください。飲んだら運転しないでください。
+
+温かい一杯に何を合わせるか迷ったら、[クリスマスマーケットの屋台グルメ10選](/germany/ja/events/columns/christmas-market-food-guide/)で、塩気のある軽食や持ち帰れる甘いものを探せます。

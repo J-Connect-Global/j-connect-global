@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-28"
-updated_at: "2026-11-28"
+updated_at: "2026-11-29"
 last_verified: "2026-11-28"
 canonical_url: "/germany/ja/events/columns/german-stollen-guide/"
 official_url: "https://www.dresdnerstollen.com/dresdner-christstollen/"
@@ -108,6 +108,8 @@ image_credit: "AI-generated editorial image / J-Connect Global"
 クリスマスを待つ習慣の背景は「[アドベントクランツとアドベントカレンダーの物語](/germany/ja/events/columns/advent-wreath-calendar-origin/)」、ふだんの焼き物との違いは「[ドイツのパン文化](/germany/ja/events/columns/german-bread-culture/)」でも紹介しています。お店での注文や会計の言い方を練習したい人は「[カフェ・レストランのドイツ語](/germany/ja/learn-german/cafe-restaurant-phrases/)」へどうぞ。
 
 執筆：J-Connect編集部
+
+シュトレンの隣に並ぶ香辛料菓子やチョコレート菓子は、[スーパーのクリスマス菓子の選び方](/germany/ja/events/columns/german-christmas-supermarket-sweets/)で、袋の名前と断面を見ながら比較できます。
 
 ## 公式情報・参考ソース
 

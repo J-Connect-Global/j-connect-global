@@ -18,8 +18,9 @@ canonical_url: "/germany/ja/events/germany-opera-ballet-classical-guide/"
 official_url: "https://www.operamrhein.de/spielplan/kalender/"
 image: "/assets/img/events/germany-opera-ballet-classical-guide.webp"
 image_url: "/assets/img/events/germany-opera-ballet-classical-guide.webp"
-image_alt: "舞台の赤い幕と左右の桟敷席を正面から見たドレスデンのゼンパーオーパー"
-image_caption: "ドレスデンのゼンパーオーパー。舞台脇に張り出した桟敷席と正面席では、同じ舞台でも見る角度が変わります。"
+image_alt: "赤い幕が開いた劇場で、客席から舞台とオーケストラを望む写真調のイメージ"
+image_caption: "開演の高揚感を描いたAI生成の編集イメージです。劇場と公演は架空のものです。"
+image_credit: "J-Connect編集部（AI生成画像）"
 related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "germany-train-travel-guide", "beethovenfest-bonn-2026-guide"]
 official_sources:
   - title: "ライン歌劇場｜日付・会場から公演を探す"

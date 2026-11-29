@@ -16,19 +16,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden_Germany_Interior-of-Semperoper-10.jpg",
-      "author": "Photo by CEphoto, Uwe Aranas",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "modifications": "トリミング・縮小・WebP変換",
-      "files": [
-        "/assets/img/events/germany-opera-ballet-classical-guide.webp",
-        "/assets/img/events/germany-opera-ballet-classical-guide-768w.webp",
-        "/assets/img/events/germany-opera-ballet-classical-guide-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tonhalle_D%C3%BCsseldorf_-_Blick_von_der_Oberkasseler_Br%C3%BCcke.JPG",
       "author": "EveryPicture",
       "license": "CC BY-SA 3.0",

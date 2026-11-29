@@ -1,10 +1,10 @@
 ---
 id: "L585"
-title: "ドイツのスーパーで買えるおすすめワイン｜1.99€から、和食に合う白・赤・ロゼ8本"
+title: "ドイツのスーパーで迷わないワインの選び方｜trocken・süßの読み方と和食に合う8本"
 slug: "germany-supermarket-wine"
 category: "暮らし・買い物"
-tags: ["ドイツワイン", "スーパー", "ワイン", "買い物", "和食", "ALDI", "REWE", "EDEKA", "Lidl"]
-summary: "塩焼きに合う1.99€の白、照り焼きに合わせるリースリング、軽めの赤。ALDI SÜD・Lidl・REWE・EDEKAの8本を商品写真・価格・甘辛表示で比較。デュッセルドルフの売り場で使える選び方も紹介します。"
+tags: ["ワインの選び方", "ワインラベル", "甘口・辛口", "ドイツワイン", "スーパー", "ワイン", "買い物", "和食", "ALDI", "REWE", "EDEKA", "Lidl"]
+summary: "trockenは辛口、süßは甘口。ドイツのワインラベルを図解し、甘さ・酸味・渋み、6品種の特徴、ゼクトのbrutとtrockenの違いを日独対照表で解説。スーパー4社の8本を和食と予算から選べます。"
 status: "published"
 published: true
 published_at: "2026-11-29"
@@ -18,6 +18,12 @@ image_alt: "ベルリンのREWEで、通路の左右にドイツなどのワイ�
 image_caption: "ベルリンのREWEのワイン売り場。棚の構成や取扱銘柄は店舗によって異なります。"
 related_articles: ["germany-supermarket-frozen-food", "german-wine-regions-guide", "german-regional-cuisine-guide", "germany-winery-tours", "nrw-christmas-opening-hours-2026"]
 official_sources:
+  - title: "EU規則2019/33 附属書III｜ワイン・スパークリングの糖分表示"
+    url: "https://eur-lex.europa.eu/eli/reg_del/2019/33/2025-01-18/eng"
+  - title: "ドイツワイン協会｜ぶどうの収穫条件とプレディカート"
+    url: "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
+  - title: "ドイツワイン協会｜品種とテイスティング用語の解説"
+    url: "https://www.deutscheweine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf"
   - title: "ALDI SÜD｜白ピノの容量・産地・価格"
     url: "https://www.aldi-sued.de/produkt/no-brand-weisser-burgunder-qba-0-75-l-000000000000557207"
   - title: "ALDI SÜD｜Raimund Prümの温度と価格"
@@ -29,16 +35,77 @@ official_sources:
   - title: "EDEKA｜グラウブルグンダーの商品仕様"
     url: "https://www.edeka.de/sortiment/4311605701305/"
   - title: "ドイツワイン協会｜甘辛表示"
-    url: "https://www.deutscheweine.de/wein-speise/195/geschmacksrichtungen/"
+    url: "https://www.deutscheweine.de/wein-probieren/195/geschmacksrichtungen"
   - title: "ALDI SÜD｜12月4日からの数量限定ロゼゼクト"
     url: "https://www.aldi-sued.de/produkt/no-brand-geldermann-les-premier-rose-0-75-l-000000000000773339"
   - title: "EDEKA｜デュッセルドルフ中心部の店舗・営業時間"
     url: "https://www.edeka.de/maerkte/072322/"
 ---
 
-# ドイツのスーパーで買えるおすすめワイン｜1.99€から、和食に合う白・赤・ロゼ8本
+# ドイツのスーパーで迷わないワインの選び方｜trocken・süßの読み方と和食に合う8本
 
-焼き魚に合わせて白を1本買うなら、ALDI SÜDの **Weißer Burgunder QbA（1.99€／750ml）**。同じ店でも、照り焼きや甘辛いタレには、少し甘みを残した **Riesling QbA（2.79€／1L）** が候補です。ラベルに大きく書かれた品種が同じでも、横にある小さな「trocken」「feinherb」の文字で食卓での使い道が変わります。
+ドイツのスーパーで「甘くない白」を探すなら、まず瓶に **Weißwein（白ワイン）** と **trocken（辛口）** の文字を探してください。そこから、レモンを搾ったような酸味が好きならリースリング、繊細な香りの白ならヴァイスブルグンダーへ。乾杯用のゼクトでは同じ「trocken」の甘さが変わります。ここではラベルの実例を読み解きながら、好きな味と今夜の献立から一本を選びます。
+
+## ラベルのどこを見る？ 一本を読み解いてみよう
+
+![ラベル見本のMoselは産地、Rieslingは品種、Kabinettは格付け、trockenは辛口の表示](/assets/images/living/wine-bottle-label-reading.svg "編集部作図。ドイツ語の単語とその役割を示す架空のラベルです。実際のボトルでは並び順や表裏の位置が変わります。")
+
+図の **Mosel Riesling Kabinett trocken** は「モーゼル産の、リースリングというぶどうを使った、カビネットの辛口」。店頭で読むときは、上から訳す必要はありません。欲しい味が決まっていれば、最後の **trocken** から探すほうが早く見つかります。
+
+| 棚やラベルのドイツ語 | 日本語 | 一本を選ぶときの見方 |
+|---|---|---|
+| Weißwein / Rotwein / Rosé | 白 / 赤 / ロゼ | 色を決めてから甘辛表示へ。ロゼにも辛口があります |
+| Sekt / Schaumwein | ゼクト / スパークリングワイン | 泡を選ぶなら、下のゼクト専用の表を使います |
+| Rebsorte / Cuvée | ぶどう品種 / キュヴェ | Rieslingなどが品種名。Cuvéeは複数品種などを組み合わせたワインでよく見る表記。構成は裏ラベルへ |
+| Anbaugebiet / Weingut | 栽培地域 / ワイナリー | Mosel、Pfalz、Badenなどが産地。大きく書かれた名前が生産者名のこともあります |
+| Jahrgang / Alkohol / Inhalt | 収穫年 / アルコール度数 / 内容量 | 例「2023」「12 % vol」「0,75 l」。同じ名前の商品を探すなら収穫年と容量も照合 |
+| Qualitätswein / Prädikatswein | 品質ワイン / プレディカートワイン | 原産地・品質に関する区分。Kabinett、Spätlese（遅摘み）などがあっても、仕上がりの甘さは別に確認 |
+
+**Trockenbeerenauslese** は特に紛らわしい名前です。ここでの「Trocken」は干しぶどう状にしぼんだ果粒を指し、このワインは濃厚な甘口。一方、**Spätlese trocken** は「遅摘みの辛口」です。[ドイツワイン協会の格付け解説](https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate)
+
+## trockenからsüßまで｜甘辛度の日独早見表
+
+泡のないワインでは、下の順に甘みが増します。**辛口は糖分が少ないという意味**。赤の渋さや白の酸っぱさは別の軸です。日本語の「やや辛口」「やや甘口」は、店頭で好みを伝えるための目安として使ってください。
+
+| ラベル・読み方 | 日本語と味の目安 | 残糖の表示基準（1L当たり） |
+|---|---|---|
+| **trocken**（トロッケン） | **辛口**。甘みを抑え、塩で食べる魚や天ぷらに合わせたいとき | 原則4g以下。残糖が「総酸＋2g」以下なら最大9g |
+| **halbtrocken**（ハルプトロッケン） | **やや辛口**。ほんのり丸みのある白やロゼを探すとき | 辛口の上限を超え、原則12g以下。残糖が「総酸＋10g」以下なら最大18g |
+| **lieblich**（リープリヒ） | **やや甘口**。はっきり果実の甘みを感じたいとき。赤にもこの表示があります | やや辛口の上限を超え、45g以下 |
+| **süß**（ズュース） | **甘口**。食後に少量楽しむ一本を探すとき | 45g以上 |
+
+表の「残糖」は発酵後にワインに残る糖分、「総酸」は酒石酸に換算した値です。例えば残糖8g/L、総酸6g/Lのワインは差が2g/Lなので、辛口と表示できます。45g/LちょうどはEUの規定上、lieblichとsüßの両方の境界に当たります。糖分の数字が見えない棚では、ボトルに書かれた区分を手掛かりにしましょう。[EU規則・附属書III](https://eur-lex.europa.eu/eli/reg_del/2019/33/2025-01-18/eng)
+
+**feinherb（ファインヘルプ）はどこに入る？**　甘みを少し残したワインに多い表現です。法律で一律の糖分範囲は決まっておらず、やや辛口から軽い甘口寄りまで造り手によって幅があります。甘さを避けたいならtrockenを、ほんのり甘い白を試したいならfeinherbを候補に。ドイツ語の **süß** は、ウムラウトとßを入力できないときは **suess** と打つと探しやすくなります。[ドイツワイン協会の味の区分](https://www.deutscheweine.de/wein-probieren/195/geschmacksrichtungen)
+
+## 甘さ・酸味・渋み・コクを分けると、裏ラベルが読める
+
+「辛口を買ったのに好みと違った」というときは、どんな感覚が苦手だったかを一つ思い出してみてください。例えば、口の横にじわっと唾液が出る酸っぱさと、濃い紅茶を飲んだように歯ぐきがきゅっとする渋さでは、次に探す言葉が違います。
+
+| 裏ラベルや棚札の言葉 | 味のどこを説明する？ | 選び方 |
+|---|---|---|
+| Säure / säurebetont / milde Säure | 酸味 / 酸が際立つ / 穏やかな酸 | レモンのような爽やかさが好きならsäurebetont。酸っぱい白が苦手ならmilde Säure |
+| Tannin / Gerbstoffe / weiche Tannine | タンニン（渋みのもと） / 渋み成分 / 柔らかな渋み | 渋い赤が苦手ならweiche Tannineを手掛かりに。甘辛度は別に見る |
+| fruchtig / beerig | 果実味がある / ベリーを思わせる | 桃やベリーの香りは辛口にもあります。「fruchtig, trocken」なら果実の香る辛口 |
+| leicht / kräftig / vollmundig | 軽やか / 力強い / 口当たりが豊か | だしや蒸し料理には軽やかな一本、焼き色の濃い肉にはコクのある一本から試す |
+| im Barrique gereift | 小さな木樽で熟成 | バニラやトーストを思わせる香りが好きなときの候補。甘辛度はtrockenなどで確認 |
+
+## ぶどう品種6つを、好きな香りと料理から選ぶ
+
+同じ品種でも、産地・熟度・造り手によって味は変わります。品種は香りや口当たりの候補を絞る手掛かり、甘辛表示は同じ品種の中から好みの一本を選ぶ手掛かりです。
+
+| ドイツ語・日本語 | 香りと口当たりの目安 | 和食で試すなら |
+|---|---|---|
+| 白・**Riesling**（リースリング） | りんごや桃の香りと輪郭のある酸。辛口から甘口まで幅広い | レモンを添えた唐揚げにはtrocken。甘酢あんにはfeinherbから |
+| 白・**Weißburgunder / Weißer Burgunder**（ヴァイスブルグンダー、ピノ・ブラン） | 香りは比較的繊細。洋梨やかすかなナッツを思わせるものも | 鯛の塩焼きや鶏の酒蒸しなど、素材の味を残したい日に |
+| 白・**Grauburgunder**（グラウブルグンダー、ピノ・グリ） | 洋梨やナッツを思わせ、ふくらみのあるタイプも。イタリア語名はPinot Grigio | 鮭のバター焼き、きのこのクリーム煮。油脂のコクに合わせる |
+| 白・**Silvaner**（ジルヴァーナー） | 穏やかな香り。ハーブや土を思わせる風味が出ることも | 若竹煮、焼き野菜など、香りの繊細な皿に辛口を |
+| 赤・**Spätburgunder**（シュペートブルグンダー、ピノ・ノワール） | チェリーや赤いベリーの香り。軽やかなものから樽を使った力強いものまで | きのこのバター醤油や鴨。軽めが好みならleichtの表示も確認 |
+| 赤・**Dornfelder**（ドルンフェルダー） | 色が濃く、サワーチェリーやブラックベリーを思わせる品種。甘口の赤やロゼにもなる | 甘辛味の肉料理には、濃い赤が好みなら赤、軽快さが欲しいならロゼを候補に |
+
+### 同じ魚でも、塩・タレ・バターで組み合わせを変える
+
+塩焼きなら繊細な辛口の白、照り焼きならタレに寄り添うほのかな甘み、ムニエルならバターに負けない厚み。**魚の種類より、食べる直前に皿に残る味**から考えると、選択肢が絞れます。次の比較表では、同じリースリングでも天ぷら用と照り焼き用を分けました。料理との組み合わせは編集部の提案です。[ドイツワイン協会の品種・テイスティング資料](https://www.deutscheweine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf)
 
 ## 今夜の献立から選ぶ、スーパーのドイツワイン8本
 
@@ -79,13 +146,33 @@ official_sources:
 
 写真の[Müller-Oswald](https://www.aldi-sued.de/produkt/no-brand-mueller-oswald-bio-weissburgunder-chardonnay-qba-0-75-l-000000000000626912)はラインヘッセン産。公式ページでは確認時に在庫なしの表示だったため、上の8本には含めていません。似た名前の「Weißer Burgunder」を探す場合は、シャルドネも併記したこのブレンドと、白ピノ単一のボトルを見分けてください。
 
-## 12月の乾杯用なら、泡があるかも確認
+## ゼクトの選び方｜brutとtrockenはどちらが辛口？
+
+**ゼクトの2本に「brut」と「trocken」があれば、糖分が少ないのはbrutです。** 泡のないワインとは表示の基準が変わります。同じ言葉がどれだけ違うか、1Lの糖分を同じ物差しで比べてみましょう。
+
+![スティルワインとゼクトのtrockenを0〜35g/Lの共通目盛りで比較](/assets/images/living/wine-trocken-comparison.svg "編集部作図。泡のないワインの薄緑部分は、酸度の条件を満たす場合の範囲です。")
+
+| ゼクトの表示（辛口側から） | 日本語での目安 | 糖分（g/L） |
+|---|---|---|
+| brut nature / naturherb | ごく辛口。二次発酵後に糖を加えていないもの | 3未満 |
+| extra brut / extra herb | 極辛口 | 0〜6 |
+| brut / herb | 辛口。すっきりした乾杯用を探すときの目印 | 12未満 |
+| extra trocken / extra dry | brutより甘みのある側。英語表記でも同じ | 12〜17 |
+| trocken / sec | 泡のない辛口より糖分の多い区分 | 17〜32 |
+| halbtrocken / demi-sec | 甘みがはっきりしたタイプ | 32〜50 |
+| mild / doux | 甘口。デザートに合わせる候補 | 50超 |
+
+数値は表示区分の基準で、境界付近の表記だけで味の違いを細かく比べることはできません。**Perlwein（弱発泡ワイン）** はゼクトとは別の種類なので、この表はSekt・Schaumweinに使います。[EU規則・附属書III A](https://eur-lex.europa.eu/eli/reg_del/2019/33/2025-01-18/eng)
+
+### 12月にスーパーで探せるロゼのゼクト
 
 2026年12月4日からALDI SÜDが予告している **Geldermann Les Premier Rosé（750ml・7.99€）** は、瓶内発酵のロゼのゼクト（スパークリングワイン）。上表のドルンフェルダー・ロゼは泡のないワインです。手土産に「乾杯に開ける1本」を頼まれたら「Sekt」の表示まで見ると選びやすくなります。こちらは数量限定で、期間中の在庫は店舗によります。[ALDIの販売日・価格・商品写真](https://www.aldi-sued.de/produkt/no-brand-geldermann-les-premier-rose-0-75-l-000000000000773339)／[Geldermannの製法とシリーズ](https://shop.geldermann.de/les-premiers)
 
 ## 買い物中によく出る疑問
 
-**「trocken」は口の中が渋くなるという意味？**　ワインの甘辛の区分で「辛口」の意味です。白ワインにも使います。泡のないワインでは、目安として甘さの少ない順に trocken（辛口）、halbtrocken（やや辛口）、lieblich（甘口寄り）、süß（甘口）。「feinherb」は甘さの数値が一律に決まらず、造り手によって印象が変わります。[ドイツワイン協会の甘辛表示](https://www.deutscheweine.de/wein-speise/195/geschmacksrichtungen/)
+**甘辛度がどこにも書いていなかったら？**　泡のないワインでは甘辛表示は任意です。品種やアルコール度数から甘さを決めつけず、裏ラベルや商品ページの「Geschmack（味わい）」「Restzucker（残糖）」を探しましょう。それでも分からなければ、同じ品種でtrockenなどの表示が明確な一本を選ぶ方法もあります。
+
+**辛口は好きでも酸っぱい白が苦手。店員さんにはどう伝える？**　「Ich suche einen trockenen Weißwein mit wenig Säure.（酸味の穏やかな辛口の白を探しています）」と伝えると、甘さと酸味の好みが両方伝わります。赤の渋みを抑えたい場合は「einen Rotwein mit wenig Tannin（渋みの少ない赤）」が便利です。
 
 **値札に商品名が見当たらないときは？**　ボトル写真を見せて「Haben Sie diesen Wein auch in trocken?（このワインの辛口はありますか）」と尋ねられます。同じ銘柄が見つからなければ「Ich suche einen trockenen Weißwein zu Fisch, für ungefähr drei Euro.（魚に合わせる辛口の白を、3ユーロくらいで探しています）」と伝えると、予算と用途の両方が分かります。
 

@@ -754,6 +754,17 @@
         "/assets/img/living/bad-wildungen-weekend-trip-480w.webp",
         "/assets/img/living/bad-wildungen-weekend-trip-og.jpg"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erdbeerfeld_Schweiger.jpg",
+      "author": "Kutlusafa",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "トリミング・縮小・WebP変換",
+      "files": [
+        "/assets/img/living/nrw-fruit-picking-guide.webp"
+      ]
     }
   ]
 }

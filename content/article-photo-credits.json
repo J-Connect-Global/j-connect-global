@@ -16,6 +16,19 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bad_Wildbad_-_Kernerstra%C3%9Fe_-_Palais_Thermal_01_ies.jpg",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/palais-thermal-bad-wildbad-exterior.webp",
+        "/assets/images/living/palais-thermal-bad-wildbad-exterior-768w.webp",
+        "/assets/images/living/palais-thermal-bad-wildbad-exterior-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Essen_Light_Festival_2018_(01).jpg",
       "author": "Wiki05",
       "license": "CC BY-SA 4.0",
@@ -791,19 +804,6 @@
       "files": [
         "/assets/img/living/german-regional-cuisine-guide/kaesespaetzle.webp",
         "/assets/img/living/german-regional-cuisine-guide/kaesespaetzle-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bad_Wildbad_-_Kernerstra%C3%9Fe_-_Palais_Thermal_01_ies.jpg",
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "modifications": "縮小・WebP変換。同ライセンスで掲載",
-      "files": [
-        "/assets/images/living/palais-thermal-bad-wildbad-exterior.webp",
-        "/assets/images/living/palais-thermal-bad-wildbad-exterior-768w.webp",
-        "/assets/images/living/palais-thermal-bad-wildbad-exterior-480w.webp"
       ]
     }
   ]

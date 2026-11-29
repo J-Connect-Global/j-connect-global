@@ -473,6 +473,105 @@
     "image_alt": "アーヘン日帰り旅行の記事イメージ"
   },
   {
+    "id": "T-THERME",
+    "slug": "germany-therme-spa-guide",
+    "url": "/germany/ja/living/germany-therme-spa-guide/",
+    "markdown_path": "/content/living/germany-therme-spa-guide.md",
+    "home_visible": false,
+    "home_order": 230,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-02-28"
+    },
+    "published": true,
+    "status": "published",
+    "image": "/assets/img/living/germany-therme-spa-guide.webp",
+    "title": "ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方",
+    "category": "季節・文化",
+    "summary": "デュッセルドルフ近郊・ケルン・アーヘン・オイスキルヒェンと南ドイツの2施設を比較。水着の境界、女性専用区画、子どもの年齢と曜日、入場料・予約・現地への行き方を案内します。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/germany-therme-spa-guide/",
+    "tags": [
+      "ドイツの温泉",
+      "テルメ",
+      "サウナ",
+      "デュッセルドルフ",
+      "子連れ",
+      "スパ"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "aachen-day-trip",
+      "cologne-family-trip",
+      "munich-weekend-trip",
+      "germany-train-travel-guide"
+    ],
+    "official_sources": [
+      {
+        "title": "vabali Düsseldorf｜料金・地図・予約",
+        "url": "https://www.vabali.de/duesseldorf/"
+      },
+      {
+        "title": "vabali｜入館条件と服装",
+        "url": "https://www.vabali.de/faq/"
+      },
+      {
+        "title": "Claudius Therme｜料金・営業時間",
+        "url": "https://www.claudius-therme.de/oeffnungszeiten-preise/"
+      },
+      {
+        "title": "Claudius Therme｜服装と館内マナー",
+        "url": "https://www.claudius-therme.de/sauna-knigge/"
+      },
+      {
+        "title": "Claudius Therme｜女性専用区画",
+        "url": "https://www.claudius-therme.de/sauna/saunainnenbereich/"
+      },
+      {
+        "title": "Carolus Thermen｜料金",
+        "url": "https://carolus-thermen.de/preise/"
+      },
+      {
+        "title": "Carolus Thermen｜予約とサウナの規則",
+        "url": "https://carolus-thermen.de/faq/"
+      },
+      {
+        "title": "Therme Euskirchen｜日付別の営業・入場券",
+        "url": "https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/"
+      },
+      {
+        "title": "Therme Euskirchen｜子どもと利用できる区画",
+        "url": "https://www.badewelt-euskirchen.de/de/informationen/faq.php"
+      },
+      {
+        "title": "Palais Thermal｜曜日別の服装・営業時間",
+        "url": "https://www.palais-thermal.de/preise-infos/"
+      },
+      {
+        "title": "Bad Wildbad市｜浴場・入場料・駐車場",
+        "url": "https://www.bad-wildbad.de/de/palais-thermal/"
+      },
+      {
+        "title": "Therme Erding｜通常日と割増日の料金",
+        "url": "https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/"
+      },
+      {
+        "title": "Therme Erding｜家族エリアと予約",
+        "url": "https://shop.therme-erding.de/2-stunden-therme"
+      }
+    ],
+    "image_url": "/assets/img/living/germany-therme-spa-guide.webp",
+    "image_alt": "森に面した温浴プールの湯気と木造のサウナ棟を描いたイメージ",
+    "hero_image": "/assets/img/living/germany-therme-spa-guide.webp"
+  },
+  {
     "id": "T004",
     "title": "ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる",
     "slug": "strasbourg-weekend-trip",
@@ -5503,6 +5602,110 @@
     "image_alt": "窓の外に古い大学の建物が見え、本棚の前の机に教科書とノートパソコン、メモが置かれたイラスト"
   },
   {
+    "id": "L326",
+    "slug": "making-friends-germany-nrw",
+    "url": "/germany/ja/living/making-friends-germany-nrw/",
+    "markdown_path": "/content/living/making-friends-germany-nrw.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "living",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（主催者・自治体・大学の案内で照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2026-12-17"
+    },
+    "title": "ドイツで友達を作る方法｜デュッセルドルフ・NRWの日本人会、語学交流、親子サークル",
+    "category": "季節・文化",
+    "summary": "ドイツで一人から参加できる交流先を、日本語で話せる会、無料の語学カフェ、親子の集まり、学生交流、スポーツ、ボランティアに分けて紹介。デュッセルドルフ・ケルンの会場、費用、予約方法と、初対面から次の約束につなげる一言が分かります。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/making-friends-germany-nrw/",
+    "tags": [
+      "友達作り",
+      "日本人コミュニティ",
+      "デュッセルドルフ",
+      "帯同家族",
+      "語学交流",
+      "留学生",
+      "NRW"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "study-in-germany-student-visa",
+      "schools-germany-japanese-families"
+    ],
+    "official_sources": [
+      {
+        "title": "日本クラブの同好会一覧",
+        "url": "https://jc-duesseldorf.de/ja/dohkohkai-top/"
+      },
+      {
+        "title": "日本クラブの入会方法と会費",
+        "url": "https://jc-duesseldorf.de/ja/jc-admission-2025/"
+      },
+      {
+        "title": "日独ラウンジの次回予約と会場",
+        "url": "https://maimacher.com/deutsch-japanische-lounge/"
+      },
+      {
+        "title": "デュッセルドルフ市の語学カフェ案内",
+        "url": "https://integreat.app/duesseldorf/de/sprache/selbstst%C3%A4ndig-deutsch-lernen/sprachcafes"
+      },
+      {
+        "title": "デュッセルドルフ市の会話パートナー紹介",
+        "url": "https://www.duesseldorf.de/amt-fuer-migration-und-integration/kommunales-integrationszentrum/saeule-1/sprachtandems"
+      },
+      {
+        "title": "HHUの言語交換登録",
+        "url": "https://www.studierendenakademie.hhu.de/en/languages/language-tandem-1"
+      },
+      {
+        "title": "HHUの国際交流案内",
+        "url": "https://www.hhu.de/internationales/internationalisation-at-home"
+      },
+      {
+        "title": "ESN Düsseldorfのイベント予約",
+        "url": "https://tickets.esn-germany.de/esnduesseldorf/"
+      },
+      {
+        "title": "EVKの親子交流会",
+        "url": "https://www.evk-duesseldorf.de/geburt-und-kindernetzwerk/familiencafe.html"
+      },
+      {
+        "title": "親子カフェの所在地",
+        "url": "https://kinderschutzbund-duesseldorf.de/locations/familiencafe-am-evk/"
+      },
+      {
+        "title": "市民大学の受講申込",
+        "url": "https://vhs.duesseldorf.de/organisation-verwaltung/an-und-abmeldung"
+      },
+      {
+        "title": "市民大学の料理講座・料金内訳",
+        "url": "https://vhs.duesseldorf.de/programm/sprachen/kurs/Kurs-Alles-Boerek-oder-was/I821208"
+      },
+      {
+        "title": "ASVケルンの成人会費と体験窓口",
+        "url": "https://asv-koeln.de/vereinsleben/mitglied-werden/beitrage-erwachsene"
+      },
+      {
+        "title": "ケルンのランニング会の集合場所とペース",
+        "url": "https://koeln.bunert.de/colognerunningcrew"
+      },
+      {
+        "title": "ボランティア相談窓口 impuls",
+        "url": "https://www.caritas-duesseldorf.de/engagement/impuls/"
+      }
+    ],
+    "image": "/assets/img/living/making-friends-germany-nrw.webp",
+    "image_alt": "交流会のテーブルで笑顔で話す参加者たちを表現した写真調のAI生成画像"
+  },
+  {
     "id": "L082",
     "slug": "ausbildung-germany-japanese",
     "url": "/germany/ja/living/ausbildung-germany-japanese/",
@@ -7278,104 +7481,5 @@
     "image": "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead.webp",
     "hero_image": "/assets/img/living/german-regional-cuisine-guide/himmel-un-aead.webp",
     "image_alt": "ラインラントの郷土料理ヒンメル・ウン・エートの盛り付け例"
-  },
-  {
-    "id": "T-THERME",
-    "slug": "germany-therme-spa-guide",
-    "url": "/germany/ja/living/germany-therme-spa-guide/",
-    "markdown_path": "/content/living/germany-therme-spa-guide.md",
-    "home_visible": false,
-    "home_order": 230,
-    "hub_visible": true,
-    "search_visible": true,
-    "sitemap_visible": true,
-    "disclaimer_type": "tourism",
-    "review": {
-      "status": "reviewed",
-      "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-02-28"
-    },
-    "published": true,
-    "status": "published",
-    "image": "/assets/img/living/germany-therme-spa-guide.webp",
-    "title": "ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方",
-    "category": "季節・文化",
-    "summary": "デュッセルドルフ近郊・ケルン・アーヘン・オイスキルヒェンと南ドイツの2施設を比較。水着の境界、女性専用区画、子どもの年齢と曜日、入場料・予約・現地への行き方を案内します。",
-    "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
-    "canonical_url": "/germany/ja/living/germany-therme-spa-guide/",
-    "tags": [
-      "ドイツの温泉",
-      "テルメ",
-      "サウナ",
-      "デュッセルドルフ",
-      "子連れ",
-      "スパ"
-    ],
-    "updated_at": "2026-11-29",
-    "related_articles": [
-      "aachen-day-trip",
-      "cologne-family-trip",
-      "munich-weekend-trip",
-      "germany-train-travel-guide"
-    ],
-    "official_sources": [
-      {
-        "title": "vabali Düsseldorf｜料金・地図・予約",
-        "url": "https://www.vabali.de/duesseldorf/"
-      },
-      {
-        "title": "vabali｜入館条件と服装",
-        "url": "https://www.vabali.de/faq/"
-      },
-      {
-        "title": "Claudius Therme｜料金・営業時間",
-        "url": "https://www.claudius-therme.de/oeffnungszeiten-preise/"
-      },
-      {
-        "title": "Claudius Therme｜服装と館内マナー",
-        "url": "https://www.claudius-therme.de/sauna-knigge/"
-      },
-      {
-        "title": "Claudius Therme｜女性専用区画",
-        "url": "https://www.claudius-therme.de/sauna/saunainnenbereich/"
-      },
-      {
-        "title": "Carolus Thermen｜料金",
-        "url": "https://carolus-thermen.de/preise/"
-      },
-      {
-        "title": "Carolus Thermen｜予約とサウナの規則",
-        "url": "https://carolus-thermen.de/faq/"
-      },
-      {
-        "title": "Therme Euskirchen｜日付別の営業・入場券",
-        "url": "https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/"
-      },
-      {
-        "title": "Therme Euskirchen｜子どもと利用できる区画",
-        "url": "https://www.badewelt-euskirchen.de/de/informationen/faq.php"
-      },
-      {
-        "title": "Palais Thermal｜曜日別の服装・営業時間",
-        "url": "https://www.palais-thermal.de/preise-infos/"
-      },
-      {
-        "title": "Bad Wildbad市｜浴場・入場料・駐車場",
-        "url": "https://www.bad-wildbad.de/de/palais-thermal/"
-      },
-      {
-        "title": "Therme Erding｜通常日と割増日の料金",
-        "url": "https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/"
-      },
-      {
-        "title": "Therme Erding｜家族エリアと予約",
-        "url": "https://shop.therme-erding.de/2-stunden-therme"
-      }
-    ],
-    "image_url": "/assets/img/living/germany-therme-spa-guide.webp",
-    "image_alt": "森に面した温浴プールの湯気と木造のサウナ棟を描いたイメージ",
-    "hero_image": "/assets/img/living/germany-therme-spa-guide.webp"
   }
 ]

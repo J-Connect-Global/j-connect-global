@@ -1,5 +1,5 @@
 ---
-id: "L122"
+id: "L140"
 title: "ドイツの体験型アクティビティ完全ガイド｜デュッセルドルフ発、夫婦・友人・子連れで選ぶ"
 slug: "germany-hands-on-experiences"
 category: "季節・文化"
@@ -163,7 +163,7 @@ Am Trippelsberg 170, 40589 Düsseldorf-Itter。連絡先ページから電話ま
 
 料理教室をきっかけに各地の食文化も巡りたい人は、[ドイツ料理・郷土料理ガイド](/germany/ja/living/german-regional-cuisine-guide/)で現地で食べたい一皿を探せます。
 
-当日の時刻表は[ドイツ鉄道の経路検索](https://int.bahn.de/en)で出発日を指定してください。市内のお出かけを組み合わせるなら、[子連れデュッセルドルフの公園と水族館](/germany/ja/living/duesseldorf-family-trip/)や[子連れケルンの過ごし方](/germany/ja/living/cologne-family-trip/)も参考になります。
+当日の時刻表は[ドイツ鉄道の経路検索](https://int.bahn.de/en)で出発日を指定してください。体験の前後にもう一か所寄るなら、[NRWの子連れお出かけ先30選](/germany/ja/living/nrw-family-day-trips/)で候補を探せます。市内なら、[子連れデュッセルドルフの公園と水族館](/germany/ja/living/duesseldorf-family-trip/)や[子連れケルンの過ごし方](/germany/ja/living/cologne-family-trip/)も参考になります。
 
 ## 予約前によくある質問
 

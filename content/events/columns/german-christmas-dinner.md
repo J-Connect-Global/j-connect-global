@@ -18,13 +18,13 @@ published_at: "2026-11-29"
 updated_at: "2026-11-29"
 last_verified: "2026-11-29"
 canonical_url: "/germany/ja/events/columns/german-christmas-dinner/"
-official_url: "https://www.stiftshof-ramrath.de/kontakt/"
+official_url: "https://www.stiftshof-ramrath.de/kontakt-bestellung/"
 image: "/assets/img/events/german-christmas-dinner.webp"
 image_alt: "ガチョウの脚のローストに団子と紫キャベツを添えた一皿"
 image_caption: "ガチョウの脚のローストに団子と紫キャベツを添えた一皿"
 official_sources:
   - title: "予約フォーム（2026年11月29日確認）"
-    url: "https://www.stiftshof-ramrath.de/kontakt/"
+    url: "https://www.stiftshof-ramrath.de/kontakt-bestellung/"
   - title: "ドイツ食品連盟｜イブと祝日の食事調査（2022年）（2026年11月29日確認）"
     url: "https://www.lebensmittelverband.de/de/presse/pressemitteilungen/pm-20221207-die-deutschen-essen-an-heiligabend-kartoffelsalat-mit-wuerstchen"
   - title: "Kerrygold｜ガチョウのもも肉・紫キャベツ・団子（2026年11月29日確認）"
@@ -77,9 +77,9 @@ Kerrygoldの公式レシピは4人分でもも肉4本。キャベツと団子も
 
 ## デュッセルドルフ近郊でガチョウを予約するなら
 
-ロマースキルヒェンの農場直売店 Der Gänsepeter（Kölner Straße 2, 41569 Rommerskirchen/Ramrath）は、部位を選んで注文できます。2026/27年秋冬の直売価格表でガチョウのもも肉は**1kgあたり48ユーロ**。1本の値段ではありません。たとえば合計800gなら肉代は38.40ユーロです。通常の土曜営業は9〜13時。2026年12月23日（水）のクリスマス販売は事前予約分の受け取り専用です。実際の重さと当日の受取時刻を予約時に確認してください。
+ロマースキルヒェンの農場直売店 Der Gänsepeter（Kölner Straße 2, 41569 Rommerskirchen/Ramrath）は、部位を選んで注文できます。2026/27年秋冬の直売価格表でガチョウのもも肉は**1kgあたり48ユーロ**。1本の値段ではありません。たとえば合計800gなら肉代は38.40ユーロです。通常の土曜営業は9〜13時。2026年12月23日（水）のクリスマス販売は事前予約分の受け取り専用で、時間は10〜17時です。予約は農場からの確認を受けて成立します。もも肉の重さと受取時間を返信で確かめてください。
 
-予約するときは「Ich möchte zwei Gänsekeulen vorbestellen. Wie viel wiegen sie ungefähr, und wann kann ich sie abholen?」（ガチョウのもも肉を2本予約したいです。重さはどのくらいで、いつ受け取れますか？）。直売店の[予約フォーム](https://www.stiftshof-ramrath.de/kontakt/)で受取希望日を伝えられます。スーパーで選ぶ場合も冷蔵・冷凍と、100g表示か1kg表示かを確かめてください。
+予約するときは「Ich möchte zwei Gänsekeulen vorbestellen. Wie viel wiegen sie ungefähr, und wann kann ich sie abholen?」（ガチョウのもも肉を2本予約したいです。重さはどのくらいで、いつ受け取れますか？）。直売店の[予約フォーム](https://www.stiftshof-ramrath.de/kontakt-bestellung/)で受取希望日を伝えられます。スーパーで選ぶ場合も冷蔵・冷凍と、100g表示か1kg表示かを確かめてください。
 
 ## 肉を使わず、野菜とチーズのラクレットにする
 

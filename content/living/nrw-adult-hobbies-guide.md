@@ -1,5 +1,5 @@
 ---
-id: "L122"
+id: "L135"
 title: "デュッセルドルフ周辺で始める大人の習い事｜NRW・5都市の教室、料金と体験参加"
 slug: "nrw-adult-hobbies-guide"
 category: "季節・文化"

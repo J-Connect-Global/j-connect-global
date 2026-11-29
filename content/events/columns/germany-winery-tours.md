@@ -21,8 +21,8 @@ last_verified: "2026-11-29"
 canonical_url: "/germany/ja/events/columns/germany-winery-tours/"
 official_url: "https://www.deutscheweine.de/regionen"
 image: "/assets/img/events/germany-winery-tours.webp"
-image_alt: "モーゼル川のリースバッハ橋から望む、川辺の集落と斜面のぶどう畑"
-image_caption: "トラーベン＝トラーバッハのリースバッハ橋から。川沿いの家々の背後にぶどう畑が広がります。"
+image_alt: "夕陽に透ける白ワインのグラスと、川の蛇行に沿って広がるぶどう畑のAI生成イメージ"
+image_caption: "ドイツ西部のワイン産地をイメージしたAI生成画像。特定の醸造所や実在の眺望を再現したものではありません。"
 official_sources:
   - title: "醸造組合の料金・実施条件（2026年11月29日確認）"
     url: "https://www.wg-mayschoss.de/weinproben/"
@@ -68,6 +68,8 @@ official_sources:
 ## モーゼル｜川沿いの列車でリースリングの畑へ
 
 モーゼル（Mosel）の急斜面の畑とワインを結びつけて見るなら、トラーベン＝トラーバッハ（Traben-Trarbach）が便利です。デュッセルドルフからコブレンツ（Koblenz）方面へ出て、モーゼル線でブライ（Bullay）へ。ここで支線RB85に乗り換えると、二層橋と高架橋を渡り、約18分で終点の町に着きます。この区間は往復ともに接続を先に確認すると、試飲の終了時刻を決めやすくなります。[モーゼルワイン鉄道のルートと時刻表](https://www.moselwein-bahn.de/de/fahrplaene-strecke/strecke)
+
+![トラーベン＝トラーバッハのリースバッハ橋から見た、川岸の家々と斜面のぶどう畑](/assets/images/events/mosel-rissbach-vineyard.webp "2023年4月撮影。川辺の集落から丘の上まで、ぶどう畑が続く様子がわかります。")
 
 **少人数で手軽に試すなら Emil Franz。** 住所はAm Bahnhof 24, 56841 Traben-Trarbach。市観光案内は試飲を1人8€、ドイツ語、日時は個別調整としています。ゼクト（発泡ワイン）も造る醸造所です。セラー見学も希望する場合は、試飲と同じ枠・料金で可能かを予約時に確認しましょう。連絡は06541 9713、またはweingut-emil-franz@t-online.deへ。[市観光案内の施設情報](https://www.traben-trarbach.de/de/weingut-emil-franz.html)
 

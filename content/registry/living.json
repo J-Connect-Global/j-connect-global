@@ -7541,5 +7541,78 @@
     "image": "/assets/img/living/nrw-fruit-picking-guide.webp",
     "hero_image": "/assets/img/living/nrw-fruit-picking-guide.webp",
     "image_alt": "いちご畑で、大人が持つ収穫かごに子どもが赤い実を入れる様子"
+  },
+  {
+    "id": "L122",
+    "title": "NRWの子連れお出かけ先30選｜デュッセルドルフ発・雨の日、無料、年齢別ガイド",
+    "slug": "nrw-family-day-trips",
+    "category": "家族・子育て",
+    "tags": [
+      "NRW",
+      "デュッセルドルフ",
+      "子連れ",
+      "日帰り",
+      "雨の日",
+      "無料",
+      "ベビーカー"
+    ],
+    "summary": "NRWで子どもと週末に行ける30施設を比較。デュッセルドルフ中央駅からの車の目安、家族料金、駐車場、ベビーカーで通れる範囲、授乳・おむつ交換設備を、動物園・農園・科学館・屋内遊び場・プール別に紹介します。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-11-29",
+    "updated_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "next_review": "2027-03-01",
+    "canonical_url": "/germany/ja/living/nrw-family-day-trips/",
+    "related_articles": [
+      "duesseldorf-family-trip",
+      "cologne-family-trip",
+      "nrw-nature-relax-guide",
+      "germany-train-travel-guide",
+      "nrw-school-holidays-2026-2027"
+    ],
+    "image": "/assets/img/living/nrw-family-day-trips.webp",
+    "image_alt": "秋の森で木柵越しにシカを観察する親子",
+    "image_caption": "ケルン動物園で撮影された子ゾウのミン・ユング（2007年）。",
+    "url": "/germany/ja/living/nrw-family-day-trips/",
+    "markdown_path": "/content/living/nrw-family-day-trips.md",
+    "home_visible": true,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（施設・自治体の料金、季節営業、来場案内を照合）",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-03-01"
+    },
+    "official_sources": [
+      {
+        "title": "NRW観光局の雨の日の外出案内",
+        "url": "https://www.nrw-tourismus.de/kurztipps/regentage"
+      },
+      {
+        "title": "アクアツォー・レーベッケ博物館｜料金・予約・設備",
+        "url": "https://aquazoo-duesseldorf.de/besuchen"
+      },
+      {
+        "title": "ノイス子ども農園｜入場・アクセス",
+        "url": "https://www.kinderbauernhof-neuss.de/cms/front_content.php?idart=68"
+      },
+      {
+        "title": "ネアンデルタール博物館｜料金・アクセス・予約",
+        "url": "https://neanderthal.de/de/dein-besuch"
+      },
+      {
+        "title": "イルラント｜2027年営業日・予約・料金・園内図",
+        "url": "https://www.irrland.de/oeffnungszeitenundpreise/"
+      },
+      {
+        "title": "ヒルドラド｜施設・スライダー利用条件",
+        "url": "https://stadtwerke-hilden.de/baeder/hildorado/"
+      }
+    ]
   }
 ]

@@ -154,6 +154,8 @@ Am Trippelsberg 170, 40589 Düsseldorf-Itter。連絡先ページから電話ま
 | 夫婦で鉄道の日帰り | Remagen経由でMayschoßへ。公開の蔵見学に合わせて昼食を組む | 集合店の営業、見学開始時刻、帰りの列車を照合 |
 | NRWを離れる週末 | ヴュルツブルクの蔵か、黒い森のガラス工房を一つ選ぶ | ワインは公開枠を予約。ガラスは作りたい品の実施日を照会してから宿を決める |
 
+料理教室をきっかけに各地の食文化も巡りたい人は、[ドイツ料理・郷土料理ガイド](/germany/ja/living/german-regional-cuisine-guide/)で現地で食べたい一皿を探せます。
+
 当日の時刻表は[ドイツ鉄道の経路検索](https://int.bahn.de/en)で出発日を指定してください。市内のお出かけを組み合わせるなら、[子連れデュッセルドルフの公園と水族館](/germany/ja/living/duesseldorf-family-trip/)や[子連れケルンの過ごし方](/germany/ja/living/cologne-family-trip/)も参考になります。
 
 ## 予約前によくある質問

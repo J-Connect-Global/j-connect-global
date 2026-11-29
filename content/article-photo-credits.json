@@ -796,6 +796,18 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_Traben-Trarbach,_Moselbr%C3%BCcke_Ri%C3%9Fbach,_Aussicht_002.jpg",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/mosel-rissbach-vineyard.webp",
+        "/assets/images/events/mosel-rissbach-vineyard-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Matjes-Fischbr%C3%B6tchen.jpg",
       "author": "RudolfSimon",
       "license": "CC BY-SA 3.0",

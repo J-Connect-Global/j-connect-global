@@ -795,19 +795,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ming_Jung_CNG.jpg",
-      "author": "Lars Schmitt",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5/",
-      "modifications": "上下をトリミング・縮小・WebP変換",
-      "files": [
-        "/assets/img/living/nrw-family-day-trips.webp",
-        "/assets/img/living/nrw-family-day-trips-480w.webp",
-        "/assets/img/living/nrw-family-day-trips-768w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Neanderthal_Museum_01.jpg",
       "author": "Einsamer Schütze",
       "license": "CC BY-SA 4.0",

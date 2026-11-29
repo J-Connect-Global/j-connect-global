@@ -14,8 +14,9 @@ next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/nrw-family-day-trips/"
 related_articles: ["duesseldorf-family-trip", "cologne-family-trip", "nrw-nature-relax-guide", "germany-train-travel-guide", "nrw-school-holidays-2026-2027"]
 image: "/assets/img/living/nrw-family-day-trips.webp"
-image_alt: "ケルン動物園で大きなゾウの間を歩く子ゾウ"
-image_caption: "ケルン動物園で撮影された子ゾウのミン・ユング（2007年）。"
+image_alt: "秋の森で木柵越しにシカを観察する親子"
+image_caption: "NRWの野生動物公園で過ごす週末をイメージしたAI生成画像。"
+image_credit: "J-Connect編集部（AI生成）"
 official_sources:
   - title: "NRW観光局の雨の日の外出案内"
     url: "https://www.nrw-tourismus.de/kurztipps/regentage"

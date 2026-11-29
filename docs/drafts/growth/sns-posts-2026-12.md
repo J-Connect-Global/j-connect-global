@@ -1,6 +1,6 @@
 # 2026年12月 J-Connect Germany 投稿台帳
 
-12月1〜10日はTypefully予約用、11〜31日は当日に最新情報を確かめて投稿するための原稿。日付はドイツ現地時間。X・Threadsとも未送信で、この台帳から予約は実行していません。
+12月1〜10日は各日1件をTypefullyで実予約済みです。配信先はX（@jconnectglobal）とThreads（@jconnectgermany）。11〜31日は当日の予約・公開状況と最新情報を確認して運用します。日時はベルリン時間（CET）です。
 
 元の企画区分は不足10・改善17・既存4。現在は31テーマに29の公開URLがあります。18日と21日は休暇準備と営業時間、27日と31日は外出と家庭の文化に分け、同じ記事の該当見出しへ案内します。元の区分と記事の制作実績は別々に記録しています。
 
@@ -8,16 +8,16 @@
 
 | 日 | テーマ・公開記事 | 企画時 | 今回を含む制作状況 | カバー／本文写真数 | X・Threads |
 |---|---|---|---|---|---|
-| 12/1 | [ドイツのマーケット10選](https://j-connect-global.com/germany/ja/events/germany-christmas-markets-2026/) | 改善 | 新規公開済 [#573](https://github.com/J-Connect-Global/j-connect-global/pull/573) | 実写真／2 | [予約用原稿](#day-01) |
-| 12/2 | [スーパーのクリスマス菓子](https://j-connect-global.com/germany/ja/events/columns/german-christmas-supermarket-sweets/) | 改善 | 新規公開済 [#573](https://github.com/J-Connect-Global/j-connect-global/pull/573) | 実写真／2 | [予約用原稿](#day-02) |
-| 12/3 | [クリスマスプレゼント15選](https://j-connect-global.com/germany/ja/living/christmas-gifts-germany/) | 不足 | 新規公開済 [#575](https://github.com/J-Connect-Global/j-connect-global/pull/575) | 写真調AI／3 | [予約用原稿](#day-03) |
-| 12/4 | [dm・Rossmannの冬用品](https://j-connect-global.com/germany/ja/living/dm-rossmann-winter-essentials/) | 不足 | 新規公開済 [#575](https://github.com/J-Connect-Global/j-connect-global/pull/575) | 写真調AI／3 | [予約用原稿](#day-04) |
-| 12/5 | [子連れクリスマスマーケット](https://j-connect-global.com/germany/ja/events/nrw-christmas-market-day-trips-2026/) | 改善 | 既存更新済 [#574](https://github.com/J-Connect-Global/j-connect-global/pull/574) | 実写真／2 | [予約用原稿](#day-05) |
-| 12/6 | [ニコラウスの日](https://j-connect-global.com/germany/ja/events/columns/saint-nicholas-day-germany/) | 既存 | 今回改訂 | 写真調AI／2 | [予約用原稿](#day-06) |
-| 12/7 | [屋台グルメ10選](https://j-connect-global.com/germany/ja/events/columns/christmas-market-food-guide/) | 改善 | 新規公開済 [#573](https://github.com/J-Connect-Global/j-connect-global/pull/573) | 実写真／2 | [予約用原稿](#day-07) |
-| 12/8 | [一時帰国のドイツ土産](https://j-connect-global.com/germany/ja/living/germany-souvenirs-for-japan/) | 不足 | 新規公開済 [#575](https://github.com/J-Connect-Global/j-connect-global/pull/575) | 写真調AI／2 | [予約用原稿](#day-08) |
-| 12/9 | [暖房費・電気代](https://j-connect-global.com/germany/ja/living/germany-heating-ventilation-mold-guide/) | 改善 | 既存更新済 [#578](https://github.com/J-Connect-Global/j-connect-global/pull/578) | 写真調AI／2 | [予約用原稿](#day-09) |
-| 12/10 | [温泉・テルメ](https://j-connect-global.com/germany/ja/living/germany-therme-spa-guide/) | 改善 | 既存更新済 [#574](https://github.com/J-Connect-Global/j-connect-global/pull/574) | 写真調AI／2 | [予約用原稿](#day-10) |
+| 12/1 | [ドイツのマーケット10選](https://j-connect-global.com/germany/ja/events/germany-christmas-markets-2026/) | 改善 | 新規公開済 [#573](https://github.com/J-Connect-Global/j-connect-global/pull/573) | 実写真／2 | [両媒体予約済み](#day-01) |
+| 12/2 | [スーパーのクリスマス菓子](https://j-connect-global.com/germany/ja/events/columns/german-christmas-supermarket-sweets/) | 改善 | 新規公開済 [#573](https://github.com/J-Connect-Global/j-connect-global/pull/573) | 実写真／2 | [両媒体予約済み](#day-02) |
+| 12/3 | [クリスマスプレゼント15選](https://j-connect-global.com/germany/ja/living/christmas-gifts-germany/) | 不足 | 新規公開済 [#575](https://github.com/J-Connect-Global/j-connect-global/pull/575) | 写真調AI／3 | [両媒体予約済み](#day-03) |
+| 12/4 | [dm・Rossmannの冬用品](https://j-connect-global.com/germany/ja/living/dm-rossmann-winter-essentials/) | 不足 | 新規公開済 [#575](https://github.com/J-Connect-Global/j-connect-global/pull/575) | 写真調AI／3 | [両媒体予約済み](#day-04) |
+| 12/5 | [子連れクリスマスマーケット](https://j-connect-global.com/germany/ja/events/nrw-christmas-market-day-trips-2026/) | 改善 | 既存更新済 [#574](https://github.com/J-Connect-Global/j-connect-global/pull/574) | 実写真／2 | [両媒体予約済み](#day-05) |
+| 12/6 | [ニコラウスの日](https://j-connect-global.com/germany/ja/events/columns/saint-nicholas-day-germany/) | 既存 | 今回改訂 | 写真調AI／2 | [両媒体予約済み](#day-06) |
+| 12/7 | [屋台グルメ10選](https://j-connect-global.com/germany/ja/events/columns/christmas-market-food-guide/) | 改善 | 新規公開済 [#573](https://github.com/J-Connect-Global/j-connect-global/pull/573) | 実写真／2 | [両媒体予約済み](#day-07) |
+| 12/8 | [一時帰国のドイツ土産](https://j-connect-global.com/germany/ja/living/germany-souvenirs-for-japan/) | 不足 | 新規公開済 [#575](https://github.com/J-Connect-Global/j-connect-global/pull/575) | 写真調AI／2 | [両媒体予約済み](#day-08) |
+| 12/9 | [暖房費・電気代](https://j-connect-global.com/germany/ja/living/germany-heating-ventilation-mold-guide/) | 改善 | 既存更新済 [#578](https://github.com/J-Connect-Global/j-connect-global/pull/578) | 写真調AI／2 | [両媒体予約済み](#day-09) |
+| 12/10 | [温泉・テルメ](https://j-connect-global.com/germany/ja/living/germany-therme-spa-guide/) | 改善 | 既存更新済 [#574](https://github.com/J-Connect-Global/j-connect-global/pull/574) | 写真調AI／2 | [両媒体予約済み](#day-10) |
 | 12/11 | [欧州のクリスマス3都市](https://j-connect-global.com/germany/ja/living/europe-christmas-cities-from-nrw/) | 改善 | 新規公開済 [#574](https://github.com/J-Connect-Global/j-connect-global/pull/574) | 実写真／2 | [当日確認用原稿](#day-11) |
 | 12/12 | [アウトレットと冬セール](https://j-connect-global.com/germany/ja/living/nrw-winter-outlet-shopping/) | 不足 | 新規公開済 [#575](https://github.com/J-Connect-Global/j-connect-global/pull/575) | 実写真／3 | [当日確認用原稿](#day-12) |
 | 12/13 | [ドイツのクリスマス料理](https://j-connect-global.com/germany/ja/events/columns/german-christmas-dinner/) | 不足 | 新規公開済 [#573](https://github.com/J-Connect-Global/j-connect-global/pull/573) | 実写真／2 | [当日確認用原稿](#day-13) |
@@ -40,12 +40,11 @@
 | 12/30 | [2027年のイベント12選](https://j-connect-global.com/germany/ja/events/germany-events-2027/) | 改善 | 新規公開済 [#577](https://github.com/J-Connect-Global/j-connect-global/pull/577) | 実写真／3 | [当日確認用原稿](#day-30) |
 | 12/31 | [家庭の年越し文化](https://j-connect-global.com/germany/ja/events/columns/germany-silvester-fireworks-rules/) | 改善 | 既存更新済・統合 [#577](https://github.com/J-Connect-Global/j-connect-global/pull/577) | 実写真／2 | [当日確認用原稿](#day-31) |
 
-## Typefullyの予約準備
+## Typefullyの予約記録
 
-1. 1〜10日の各見出しに、媒体別の本文・計測URL・写真カード・候補時刻をまとめました。土日の5・6日は外出前・行事の朝に読める9時、ほかは19時30分を候補としています。
-2. キューと各媒体の実投稿を日付・記事URLで照合します。11月16日の運用記録には12月の予約枠に既存予約がありました。この記録だけでは現在の空き枠は判断できません。重なる枠は内容を照合してから編集します。
-3. XとThreadsで対応する原稿とURLを使い、写真のリンクプレビューを両媒体で確認します。画像を直接添付する場合は、記事の撮影者・ライセンス・原典、またはAI生成表示を添え、利用条件に合うものを使います。
-4. 予約後に媒体別に日時と予約ID、配信後に投稿URLを下表へ記録。日曜は表示回数・リンククリック・反応を媒体別に記録し、未取得の値は空欄にします。
+- 12月1〜4日・7〜10日は19:30、5・6日は09:00。各日ともX・Threadsに媒体別の本文と計測URLを設定しました。
+- [11月16日の運用記録](README.md)と実際のキューを照合しました。1日（税金還付）、4日（ニコラウス）、7日（DB新ダイヤ）、10日（日帰りマーケット）の旧20:00予約を解除し、原稿は下書きに残しました。予定日付きの下書きは自動配信されません。
+- 配信後に各媒体の公開URLを下表に追記します。11日以降は同日分の予約・公開履歴を先に確認し、同じ媒体で重複投稿しないようにします。日曜に表示・クリック・反応を媒体別に記録します。
 
 ## 媒体別の原稿
 
@@ -57,7 +56,7 @@
 
 画像　[写真カード](https://j-connect-global.com/assets/img/events/germany-christmas-markets-2026-og.jpg)。実写真。本文写真2点、図解0点。
 
-確認項目　会期・休業日。予約候補は19:30（ベルリン）。
+確認項目　会期・休業日。両媒体の予約時刻は19:30（ベルリン）。
 
 **X**
 
@@ -79,7 +78,7 @@ https://j-connect-global.com/germany/ja/events/germany-christmas-markets-2026/?u
 
 画像　[写真カード](https://j-connect-global.com/assets/img/events/german-christmas-supermarket-sweets-og.jpg)。実写真。本文写真2点、図解0点。
 
-確認項目　販売店・価格。予約候補は19:30（ベルリン）。
+確認項目　販売店・価格。両媒体の予約時刻は19:30（ベルリン）。
 
 **X**
 
@@ -101,7 +100,7 @@ https://j-connect-global.com/germany/ja/events/columns/german-christmas-supermar
 
 画像　[写真カード](https://j-connect-global.com/assets/img/living/christmas-gifts-germany-og.jpg)。写真調AI。本文写真3点、図解0点。
 
-確認項目　取扱と在庫。予約候補は19:30（ベルリン）。
+確認項目　取扱と在庫。両媒体の予約時刻は19:30（ベルリン）。
 
 **X**
 
@@ -123,7 +122,7 @@ https://j-connect-global.com/germany/ja/living/christmas-gifts-germany/?utm_sour
 
 画像　[写真カード](https://j-connect-global.com/assets/img/living/dm-rossmann-winter-essentials-og.jpg)。写真調AI。本文写真3点、図解0点。
 
-確認項目　商品価格・在庫。予約候補は19:30（ベルリン）。
+確認項目　商品価格・在庫。両媒体の予約時刻は19:30（ベルリン）。
 
 **X**
 
@@ -145,7 +144,7 @@ https://j-connect-global.com/germany/ja/living/dm-rossmann-winter-essentials/?ut
 
 画像　[写真カード](https://j-connect-global.com/assets/img/events/nrw-christmas-market-day-trips-2026-og.jpg)。実写真。本文写真2点、図解3点。
 
-確認項目　会場と当日の交通。予約候補は09:00（ベルリン）。
+確認項目　会場と当日の交通。両媒体の予約時刻は09:00（ベルリン）。
 
 **X**
 
@@ -167,7 +166,7 @@ https://j-connect-global.com/germany/ja/events/nrw-christmas-market-day-trips-20
 
 画像　[写真カード](https://j-connect-global.com/assets/img/events/saint-nicholas-day-germany-og.jpg)。写真調AI。本文写真2点、図解2点。
 
-確認項目　6日朝の時点。予約候補は09:00（ベルリン）。
+確認項目　6日朝の時点。両媒体の予約時刻は09:00（ベルリン）。
 
 **X**
 
@@ -189,7 +188,7 @@ https://j-connect-global.com/germany/ja/events/columns/saint-nicholas-day-german
 
 画像　[写真カード](https://j-connect-global.com/assets/img/events/christmas-market-food-guide-og.jpg)。実写真。本文写真2点、図解0点。
 
-確認項目　会場と価格例。予約候補は19:30（ベルリン）。
+確認項目　会場と価格例。両媒体の予約時刻は19:30（ベルリン）。
 
 **X**
 
@@ -211,7 +210,7 @@ https://j-connect-global.com/germany/ja/events/columns/christmas-market-food-gui
 
 画像　[写真カード](https://j-connect-global.com/assets/images/living/souvenirs-japan-cover-og.jpg)。写真調AI。本文写真2点、図解0点。
 
-確認項目　セット内容・在庫。予約候補は19:30（ベルリン）。
+確認項目　セット内容・在庫。両媒体の予約時刻は19:30（ベルリン）。
 
 **X**
 
@@ -233,7 +232,7 @@ https://j-connect-global.com/germany/ja/living/germany-souvenirs-for-japan/?utm_
 
 画像　[写真カード](https://j-connect-global.com/assets/img/living/germany-heating-ventilation-mold-guide-og.jpg)。写真調AI。本文写真2点、図解2点。
 
-確認項目　目安と実測の区別。予約候補は19:30（ベルリン）。
+確認項目　目安と実測の区別。両媒体の予約時刻は19:30（ベルリン）。
 
 **X**
 
@@ -255,7 +254,7 @@ https://j-connect-global.com/germany/ja/living/germany-heating-ventilation-mold-
 
 画像　[写真カード](https://j-connect-global.com/assets/img/living/germany-therme-spa-guide-og.jpg)。写真調AI。本文写真2点、図解2点。
 
-確認項目　服装・年齢・休館。予約候補は19:30（ベルリン）。
+確認項目　服装・年齢・休館。両媒体の予約時刻は19:30（ベルリン）。
 
 **X**
 
@@ -737,16 +736,16 @@ https://j-connect-global.com/germany/ja/events/columns/germany-silvester-firewor
 
 | 日 | X 予約ID・日時／公開URL | X 表示／クリック／反応 | Threads 予約ID・日時／公開URL | Threads 表示／クリック／反応 |
 |---|---|---|---|---|
-| 12/1 | | | | |
-| 12/2 | | | | |
-| 12/3 | | | | |
-| 12/4 | | | | |
-| 12/5 | | | | |
-| 12/6 | | | | |
-| 12/7 | | | | |
-| 12/8 | | | | |
-| 12/9 | | | | |
-| 12/10 | | | | |
+| 12/1 | 予約済み 19:30 CET | | 予約済み 19:30 CET | |
+| 12/2 | 予約済み 19:30 CET | | 予約済み 19:30 CET | |
+| 12/3 | 予約済み 19:30 CET | | 予約済み 19:30 CET | |
+| 12/4 | 予約済み 19:30 CET | | 予約済み 19:30 CET | |
+| 12/5 | 予約済み 09:00 CET | | 予約済み 09:00 CET | |
+| 12/6 | 予約済み 09:00 CET | | 予約済み 09:00 CET | |
+| 12/7 | 予約済み 19:30 CET | | 予約済み 19:30 CET | |
+| 12/8 | 予約済み 19:30 CET | | 予約済み 19:30 CET | |
+| 12/9 | 予約済み 19:30 CET | | 予約済み 19:30 CET | |
+| 12/10 | 予約済み 19:30 CET | | 予約済み 19:30 CET | |
 | 12/11 | | | | |
 | 12/12 | | | | |
 | 12/13 | | | | |

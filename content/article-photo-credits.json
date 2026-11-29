@@ -879,6 +879,32 @@
         "/assets/images/living/nrw-family-park-480w.webp",
         "/assets/images/living/nrw-family-park-768w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bergisch_Gladbach_-_Papierm%C3%BChle_Alte_Dombach_12_ies.jpg",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換（同一ライセンス）",
+      "files": [
+        "/assets/images/living/germany-hands-on-experiences-dombach.webp",
+        "/assets/images/living/germany-hands-on-experiences-dombach-480w.webp",
+        "/assets/images/living/germany-hands-on-experiences-dombach-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019_Mayschoss_01.jpg",
+      "author": "Derzno",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（同一ライセンス）",
+      "files": [
+        "/assets/images/living/germany-hands-on-experiences-mayschoss.webp",
+        "/assets/images/living/germany-hands-on-experiences-mayschoss-480w.webp",
+        "/assets/images/living/germany-hands-on-experiences-mayschoss-768w.webp"
+      ]
     }
   ]
 }

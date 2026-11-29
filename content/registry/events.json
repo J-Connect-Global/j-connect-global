@@ -7926,5 +7926,87 @@
     ],
     "image": "/assets/img/events/german-stollen-guide.webp",
     "image_alt": "粉砂糖をまとったレーズン入りシュトレンと薄切りの断面を描いたAI生成イメージ"
+  },
+  {
+    "slug": "germany-brewery-tours-altbier-koelsch",
+    "id": "C081",
+    "content_type": "column",
+    "url": "/germany/ja/events/columns/germany-brewery-tours-altbier-koelsch/",
+    "markdown_path": "/content/events/columns/germany-brewery-tours-altbier-koelsch.md",
+    "canonical_url": "/germany/ja/events/columns/germany-brewery-tours-altbier-koelsch/",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 915,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "editorial_column",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-03-01"
+    },
+    "title": "ドイツのビール醸造所見学ガイド｜デュッセルドルフのアルトとケルンのケルシュを訪ねる",
+    "category": "季節・文化",
+    "summary": "旧市街のアルト5軒、ケルシュの貯蔵タンク、大聖堂前の老舗酒場、見学列車で巡るピルス工場を比較。料金、予約、アクセス、英語案内、飲まない方や子どもの参加条件から、半日のお出かけや週末旅行を選べます。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "tags": [
+      "ドイツのビール",
+      "醸造所見学",
+      "アルトビール",
+      "ケルシュ",
+      "デュッセルドルフ",
+      "ケルン",
+      "NRW"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "german-beer-purity-law",
+      "cologne-city-guide",
+      "duesseldorf-city-guide"
+    ],
+    "city": "デュッセルドルフ・ケルンほか",
+    "location": "",
+    "event_date": "通年の文化体験",
+    "official_url": "https://altbier-safari.de/faq",
+    "official_sources": [
+      {
+        "title": "アルトビール・サファリの料金・参加条件",
+        "url": "https://altbier-safari.de/faq"
+      },
+      {
+        "title": "ユーリゲの見学予約",
+        "url": "https://uerige.de/reservierung/"
+      },
+      {
+        "title": "ブラウヴェルトの見学コース",
+        "url": "https://www.brauwelt-koeln.de/pages/brauereifuhrungen"
+      },
+      {
+        "title": "ケルン観光局のフリュー見学案内",
+        "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/fruehs-brauhaus-tour"
+      },
+      {
+        "title": "ヴァルシュタイナーの来場案内",
+        "url": "https://warsteiner-welt.de/brauereibesichtigung/"
+      },
+      {
+        "title": "ドイツ醸造者連盟の地域別解説",
+        "url": "https://brauer-bund.de/biervielfalt/bierstile-in-deutschland/bierregionen/"
+      },
+      {
+        "title": "フランケン醸造博物館",
+        "url": "https://brauereimuseum.de/fuehrungen/"
+      },
+      {
+        "title": "ヴァイエンシュテファン州立醸造所",
+        "url": "https://www.weihenstephaner.de/en/our-brewery/brewery-tour"
+      }
+    ],
+    "image": "/assets/img/events/germany-brewery-tours-altbier-koelsch.webp",
+    "image_alt": "ツム・シュリュッセルで注がれた、きめ細かな泡のアルトビールが2杯並ぶ様子"
   }
 ]

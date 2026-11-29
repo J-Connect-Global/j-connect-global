@@ -37,6 +37,8 @@ official_sources:
 
 ![アーヘン中央駅から大聖堂、旧市街、Elisenbrunnenを巡る観光案内図](/assets/images/living/aachen-day-trip-guide-map-v2.webp "アーヘン日帰りルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
+午後に温泉を組み合わせるなら、[Carolus Thermenの料金と水着で入れるエリア](/germany/ja/living/germany-therme-spa-guide/)も確認しておきましょう。
+
 ## アーヘンはなぜ「皇帝の街」なのか
 
 現在はドイツ、ベルギー、オランダの国境に近い落ち着いた大学都市ですが、アーヘンは中世ヨーロッパの政治と宗教の中心でした。カール大帝が宮廷を置き、その礼拝堂を核に大聖堂が発展しました。国境に近い地理は、今も言語、食、鉄道、人の往来に独特の開放感を与えています。

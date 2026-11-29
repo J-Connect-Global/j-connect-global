@@ -533,6 +533,105 @@
     "image_alt": "アーヘン日帰り旅行の記事イメージ"
   },
   {
+    "id": "T-THERME",
+    "slug": "germany-therme-spa-guide",
+    "url": "/germany/ja/living/germany-therme-spa-guide/",
+    "markdown_path": "/content/living/germany-therme-spa-guide.md",
+    "home_visible": false,
+    "home_order": 230,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-11-29",
+      "next_review_due": "2027-02-28"
+    },
+    "published": true,
+    "status": "published",
+    "image": "/assets/img/living/germany-therme-spa-guide.webp",
+    "title": "ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方",
+    "category": "季節・文化",
+    "summary": "デュッセルドルフ近郊・ケルン・アーヘン・オイスキルヒェンと南ドイツの2施設を比較。水着の境界、女性専用区画、子どもの年齢と曜日、入場料・予約・現地への行き方を案内します。",
+    "published_at": "2026-11-29",
+    "last_verified": "2026-11-29",
+    "canonical_url": "/germany/ja/living/germany-therme-spa-guide/",
+    "tags": [
+      "ドイツの温泉",
+      "テルメ",
+      "サウナ",
+      "デュッセルドルフ",
+      "子連れ",
+      "スパ"
+    ],
+    "updated_at": "2026-11-29",
+    "related_articles": [
+      "aachen-day-trip",
+      "cologne-family-trip",
+      "munich-weekend-trip",
+      "germany-train-travel-guide"
+    ],
+    "official_sources": [
+      {
+        "title": "vabali Düsseldorf｜料金・地図・予約",
+        "url": "https://www.vabali.de/duesseldorf/"
+      },
+      {
+        "title": "vabali｜入館条件と服装",
+        "url": "https://www.vabali.de/faq/"
+      },
+      {
+        "title": "Claudius Therme｜料金・営業時間",
+        "url": "https://www.claudius-therme.de/oeffnungszeiten-preise/"
+      },
+      {
+        "title": "Claudius Therme｜服装と館内マナー",
+        "url": "https://www.claudius-therme.de/sauna-knigge/"
+      },
+      {
+        "title": "Claudius Therme｜女性専用区画",
+        "url": "https://www.claudius-therme.de/sauna/saunainnenbereich/"
+      },
+      {
+        "title": "Carolus Thermen｜料金",
+        "url": "https://carolus-thermen.de/preise/"
+      },
+      {
+        "title": "Carolus Thermen｜予約とサウナの規則",
+        "url": "https://carolus-thermen.de/faq/"
+      },
+      {
+        "title": "Therme Euskirchen｜日付別の営業・入場券",
+        "url": "https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/"
+      },
+      {
+        "title": "Therme Euskirchen｜子どもと利用できる区画",
+        "url": "https://www.badewelt-euskirchen.de/de/informationen/faq.php"
+      },
+      {
+        "title": "Palais Thermal｜曜日別の服装・営業時間",
+        "url": "https://www.palais-thermal.de/preise-infos/"
+      },
+      {
+        "title": "Bad Wildbad市｜浴場・入場料・駐車場",
+        "url": "https://www.bad-wildbad.de/de/palais-thermal/"
+      },
+      {
+        "title": "Therme Erding｜通常日と割増日の料金",
+        "url": "https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/"
+      },
+      {
+        "title": "Therme Erding｜家族エリアと予約",
+        "url": "https://shop.therme-erding.de/2-stunden-therme"
+      }
+    ],
+    "image_url": "/assets/img/living/germany-therme-spa-guide.webp",
+    "image_alt": "森に面した温浴プールの湯気と木造のサウナ棟を描いたイメージ",
+    "hero_image": "/assets/img/living/germany-therme-spa-guide.webp"
+  },
+  {
     "id": "T004",
     "title": "ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる",
     "slug": "strasbourg-weekend-trip",

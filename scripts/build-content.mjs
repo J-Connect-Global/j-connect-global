@@ -1697,7 +1697,7 @@ function updateEventsHub(items) {
     config.gridMarker,
     hubGridPattern('events'),
     eventCards,
-    8
+    2
   );
   html = replaceMarkedDivContent(
     html,

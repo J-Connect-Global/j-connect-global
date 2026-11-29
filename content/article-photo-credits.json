@@ -792,6 +792,32 @@
         "/assets/img/living/german-regional-cuisine-guide/kaesespaetzle.webp",
         "/assets/img/living/german-regional-cuisine-guide/kaesespaetzle-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jungfrau-Marathon_2006_019.jpg",
+      "author": "Simon Mannweiler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング、リサイズ、WebP・JPEG変換。加工版もCC BY-SA 4.0で公開。",
+      "files": [
+        "/assets/img/events/europe-scenic-marathons-480w.webp",
+        "/assets/img/events/europe-scenic-marathons-og.jpg",
+        "/assets/img/events/europe-scenic-marathons.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stockholm_Marathon_2017_02.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "リサイズ、WebP変換。加工版もCC BY-SA 4.0で公開。",
+      "files": [
+        "/assets/img/events/europe-scenic-marathons-stockholm-480w.webp",
+        "/assets/img/events/europe-scenic-marathons-stockholm-768w.webp",
+        "/assets/img/events/europe-scenic-marathons-stockholm.webp"
+      ]
     }
   ]
 }

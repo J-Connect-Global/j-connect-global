@@ -1,0 +1,2739 @@
+{
+  "as_of": "2026-11-30",
+  "scope": "全公開記事のmainレジストリ。画像の目視・ライセンス監査ではない。imageを優先、image_urlを代替として分類。",
+  "counts": {
+    "requires_visual_review": 46,
+    "missing_or_placeholder": 63,
+    "declared_photo": 28,
+    "declared_ai_photo": 57,
+    "illustration_metadata": 78
+  },
+  "categories": {
+    "living": 119,
+    "events": 122,
+    "learn-german": 31
+  },
+  "total": 272,
+  "entries": [
+    {
+      "id": "L045",
+      "category": "living",
+      "slug": "birth-day-germany",
+      "url": "/germany/ja/living/birth-day-germany/",
+      "image": "/assets/img/living/birth-day-germany.webp",
+      "image_alt": "出産用バッグを持ち病院へ向かう妊婦と付き添い",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L042",
+      "category": "living",
+      "slug": "germany-waste-sorting-guide",
+      "url": "/germany/ja/living/germany-waste-sorting-guide/",
+      "image": "/assets/img/living/germany-waste-sorting-guide.webp",
+      "image_alt": "青い資源容器へ段ボールを入れる住民",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L043",
+      "category": "living",
+      "slug": "germany-pfand-return-guide",
+      "url": "/germany/ja/living/germany-pfand-return-guide/",
+      "image": "/assets/img/living/germany-pfand-return-guide.webp",
+      "image_alt": "スーパーの返却機に空のペットボトルを入れる様子",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L041",
+      "category": "living",
+      "slug": "germany-bread-guide",
+      "url": "/germany/ja/living/germany-bread-guide/",
+      "image": "/assets/img/living/germany-bread-guide/bread-basket.webp",
+      "image_alt": "小型パンや種入りパンなど、形と焼き色の異なるパンを盛ったかご",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L140",
+      "category": "living",
+      "slug": "germany-hands-on-experiences",
+      "url": "/germany/ja/living/germany-hands-on-experiences/",
+      "image": "/assets/img/living/germany-hands-on-experiences.webp",
+      "image_alt": "ろくろの上で、両手を使って赤土の器を形づくる様子",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "T001",
+      "category": "living",
+      "slug": "duesseldorf-city-guide",
+      "url": "/germany/ja/living/duesseldorf-city-guide/",
+      "image": "",
+      "image_alt": "デュッセルドルフ観光ガイドの記事イメージ",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T002",
+      "category": "living",
+      "slug": "cologne-city-guide",
+      "url": "/germany/ja/living/cologne-city-guide/",
+      "image": "",
+      "image_alt": "ケルン観光ガイドの記事イメージ",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T003",
+      "category": "living",
+      "slug": "aachen-day-trip",
+      "url": "/germany/ja/living/aachen-day-trip/",
+      "image": "",
+      "image_alt": "アーヘン日帰り旅行の記事イメージ",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T-THERME",
+      "category": "living",
+      "slug": "germany-therme-spa-guide",
+      "url": "/germany/ja/living/germany-therme-spa-guide/",
+      "image": "/assets/img/living/germany-therme-spa-guide.webp",
+      "image_alt": "森に面した温浴プールの湯気と木造のサウナ棟を描いたイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "T004",
+      "category": "living",
+      "slug": "strasbourg-weekend-trip",
+      "url": "/germany/ja/living/strasbourg-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T005",
+      "category": "living",
+      "slug": "rhine-river-relax-guide",
+      "url": "/germany/ja/living/rhine-river-relax-guide/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T006",
+      "category": "living",
+      "slug": "nrw-nature-relax-guide",
+      "url": "/germany/ja/living/nrw-nature-relax-guide/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T007",
+      "category": "living",
+      "slug": "duesseldorf-family-trip",
+      "url": "/germany/ja/living/duesseldorf-family-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T008",
+      "category": "living",
+      "slug": "cologne-family-trip",
+      "url": "/germany/ja/living/cologne-family-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T009",
+      "category": "living",
+      "slug": "amsterdam-weekend-trip",
+      "url": "/germany/ja/living/amsterdam-weekend-trip/",
+      "image": "",
+      "image_alt": "アムステルダム週末旅行の記事イメージ",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T010",
+      "category": "living",
+      "slug": "hamburg-weekend-trip",
+      "url": "/germany/ja/living/hamburg-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T011",
+      "category": "living",
+      "slug": "berlin-weekend-trip",
+      "url": "/germany/ja/living/berlin-weekend-trip/",
+      "image": "",
+      "image_alt": "ベルリン週末旅行の記事イメージ",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T012",
+      "category": "living",
+      "slug": "bremen-weekend-trip",
+      "url": "/germany/ja/living/bremen-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T013",
+      "category": "living",
+      "slug": "brussels-weekend-trip",
+      "url": "/germany/ja/living/brussels-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T014",
+      "category": "living",
+      "slug": "paris-weekend-trip",
+      "url": "/germany/ja/living/paris-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T015",
+      "category": "living",
+      "slug": "munich-weekend-trip",
+      "url": "/germany/ja/living/munich-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T016",
+      "category": "living",
+      "slug": "london-weekend-trip",
+      "url": "/germany/ja/living/london-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T017",
+      "category": "living",
+      "slug": "copenhagen-weekend-trip",
+      "url": "/germany/ja/living/copenhagen-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T018",
+      "category": "living",
+      "slug": "warsaw-weekend-trip",
+      "url": "/germany/ja/living/warsaw-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T019",
+      "category": "living",
+      "slug": "krakow-weekend-trip",
+      "url": "/germany/ja/living/krakow-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T020",
+      "category": "living",
+      "slug": "prague-weekend-trip",
+      "url": "/germany/ja/living/prague-weekend-trip/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "T021",
+      "category": "living",
+      "slug": "bad-wildungen-weekend-trip",
+      "url": "/germany/ja/living/bad-wildungen-weekend-trip/",
+      "image": "/assets/img/living/bad-wildungen-weekend-trip.webp",
+      "image_alt": "南側から眺めたバート・ヴィルドゥンゲンの旧市街とフリードリヒシュタイン城（2017年撮影）",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "T022",
+      "category": "living",
+      "slug": "duesseldorf-weekend-trips",
+      "url": "/germany/ja/living/duesseldorf-weekend-trips/",
+      "image": "/assets/img/living/duesseldorf-weekend-trips.webp",
+      "image_alt": "川沿いの町とブドウ畑を見下ろす高台の古城",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L011",
+      "category": "living",
+      "slug": "rundfunkbeitrag-guide",
+      "url": "/germany/ja/living/rundfunkbeitrag-guide/",
+      "image": "/assets/img/placeholders/jconnect-default-card.webp",
+      "image_alt": "ドイツの新居で住居に関する書類を確認する日本人の住民",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L004",
+      "category": "living",
+      "slug": "rent-apartment-germany",
+      "url": "/germany/ja/living/rent-apartment-germany/",
+      "image": "/assets/img/placeholders/jconnect-default-card.webp",
+      "image_alt": "明るい住居の机に置かれた鍵、間取り図、ノートパソコン",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L005",
+      "category": "living",
+      "slug": "schufa-guide",
+      "url": "/germany/ja/living/schufa-guide/",
+      "image": "",
+      "image_alt": "ドイツの賃貸応募に使う信用証明と自己確認用データの違いを示す図",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L006",
+      "category": "living",
+      "slug": "bank-account-germany",
+      "url": "/germany/ja/living/bank-account-germany/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L007",
+      "category": "living",
+      "slug": "tax-id-steuernummer-steuerklasse",
+      "url": "/germany/ja/living/tax-id-steuernummer-steuerklasse/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L008",
+      "category": "living",
+      "slug": "pregnancy-birth-germany",
+      "url": "/germany/ja/living/pregnancy-birth-germany/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L009",
+      "category": "living",
+      "slug": "kita-u3-tagesmutter-guide",
+      "url": "/germany/ja/living/kita-u3-tagesmutter-guide/",
+      "image": "/assets/images/living/childcare-first-visit-editorial-v1.webp",
+      "image_alt": "保育施設を家族で訪れ、保育者と子どもの様子を確認するイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L010",
+      "category": "living",
+      "slug": "moving-checklist-germany",
+      "url": "/germany/ja/living/moving-checklist-germany/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L001",
+      "category": "living",
+      "slug": "anmeldung-guide",
+      "url": "/germany/ja/living/anmeldung-guide/",
+      "image": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
+      "image_alt": "ドイツの住民登録に必要な書類を自宅で準備する日本人の住民",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L002",
+      "category": "living",
+      "slug": "germany-first-30-days",
+      "url": "/germany/ja/living/germany-first-30-days/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L003",
+      "category": "living",
+      "slug": "health-insurance-guide",
+      "url": "/germany/ja/living/health-insurance-guide/",
+      "image": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
+      "image_alt": "ドイツの診療所で保険と受診について受付に確認するイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L031",
+      "category": "living",
+      "slug": "world-cup-2026-watch-germany",
+      "url": "/germany/ja/living/world-cup-2026-watch-germany/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L040",
+      "category": "living",
+      "slug": "germany-wild-birds-guide",
+      "url": "/germany/ja/living/germany-wild-birds-guide/",
+      "image": "/assets/img/living/germany-wild-birds/germany-wild-birds-hero.webp",
+      "image_alt": "NRWの公園で見られるヨーロッパコマドリ、クロウタドリ、オオバン",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L039",
+      "category": "living",
+      "slug": "germany-train-travel-guide",
+      "url": "/germany/ja/living/germany-train-travel-guide/",
+      "image": "/assets/img/living/germany-train-travel-guide.webp",
+      "image_alt": "スーツケースを持ち長距離列車の横に立つ旅行者",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L037",
+      "category": "living",
+      "slug": "residence-permit-renewal-germany",
+      "url": "/germany/ja/living/residence-permit-renewal-germany/",
+      "image": "",
+      "image_alt": "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L035",
+      "category": "living",
+      "slug": "doctor-appointment-germany",
+      "url": "/germany/ja/living/doctor-appointment-germany/",
+      "image": "",
+      "image_alt": "ドイツの診療所で受付に健康保険証を提示する日本人の患者",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L036",
+      "category": "living",
+      "slug": "electricity-internet-contracts-germany",
+      "url": "/germany/ja/living/electricity-internet-contracts-germany/",
+      "image": "",
+      "image_alt": "ドイツの新居で電気メーターと契約書を確認する日本人の夫婦",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "L044",
+      "category": "living",
+      "slug": "stroller-buying-guide-germany",
+      "url": "/germany/ja/living/stroller-buying-guide-germany/",
+      "image": "/assets/images/living/stroller-germany-thumbnail.webp",
+      "image_alt": "緑豊かなドイツの公園の小道に置かれたベージュのベビーカー",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L046",
+      "category": "living",
+      "slug": "birth-procedures-germany",
+      "url": "/germany/ja/living/birth-procedures-germany/",
+      "image": "/assets/images/living/birth-procedures-germany.webp",
+      "image_alt": "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L047",
+      "category": "living",
+      "slug": "dhl-packstation-guide",
+      "url": "/germany/ja/living/dhl-packstation-guide/",
+      "image": "/assets/img/living/dhl-packstation-guide.webp",
+      "image_alt": "黄色い宅配ロッカーから荷物を受け取る人とスマートフォン",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L048",
+      "category": "living",
+      "slug": "dhl-delivered-but-not-received",
+      "url": "/germany/ja/living/dhl-delivered-but-not-received/",
+      "image": "/assets/img/living/dhl-delivered-but-not-received.webp",
+      "image_alt": "荷物のない玄関とスマートフォンを確認する住民",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L049",
+      "category": "living",
+      "slug": "winter-tires-germany-2026",
+      "url": "/germany/ja/living/winter-tires-germany-2026/",
+      "image": "/assets/img/living/winter-tires-germany-2026.webp",
+      "image_alt": "雪の残る路面に接した車の冬用タイヤと深い溝",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L050",
+      "category": "living",
+      "slug": "nebenkostenabrechnung-2025-deadline",
+      "url": "/germany/ja/living/nebenkostenabrechnung-2025-deadline/",
+      "image": "/assets/img/living/nebenkostenabrechnung-2025-deadline.webp",
+      "image_alt": "自宅で精算書と電卓を見比べて共益費を確認する借主",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L051",
+      "category": "living",
+      "slug": "kindergeld-auszahlungstermine-2027",
+      "url": "/germany/ja/living/kindergeld-auszahlungstermine-2027/",
+      "image": "/assets/images/living/birth-procedures-germany.webp",
+      "image_alt": "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L052",
+      "category": "living",
+      "slug": "epa-guide-germany",
+      "url": "/germany/ja/living/epa-guide-germany/",
+      "image": "/assets/images/living/health-insurance-path.webp",
+      "image_alt": "保険証、医療書類、予約カレンダー、スマートフォン、聴診器を机に準備した様子",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L053",
+      "category": "living",
+      "slug": "nrw-school-holidays-2026-2027",
+      "url": "/germany/ja/living/nrw-school-holidays-2026-2027/",
+      "image": "/assets/images/living/childcare-play-editorial-v2.webp",
+      "image_alt": "明るい保育室で子どもと保育者が積み木をする様子",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L054",
+      "category": "living",
+      "slug": "nrw-public-holidays-2027",
+      "url": "/germany/ja/living/nrw-public-holidays-2027/",
+      "image": "/assets/img/living/nrw-nature-relax-guide.webp",
+      "image_alt": "NRW州の公園や自然の中で休暇を過ごすイメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L055",
+      "category": "living",
+      "slug": "ees-etias-germany-japan-travel-2026",
+      "url": "/germany/ja/living/ees-etias-germany-japan-travel-2026/",
+      "image": "/assets/img/living/ees-etias-germany-japan-travel-2026.webp",
+      "image_alt": "パスポートと搭乗券、指紋とカメラの読み取り機がある入国審査のブース、飛び立つ飛行機を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L056",
+      "category": "living",
+      "slug": "minijob-grenze-2027",
+      "url": "/germany/ja/living/minijob-grenze-2027/",
+      "image": "/assets/img/living/minijob-grenze-2027.webp",
+      "image_alt": "小さなカフェのカウンターで働く人と、コーヒーマシンを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L057",
+      "category": "living",
+      "slug": "nrw-christmas-opening-hours-2026",
+      "url": "/germany/ja/living/nrw-christmas-opening-hours-2026/",
+      "image": "/assets/img/living/nrw-christmas-opening-hours-2026.webp",
+      "image_alt": "クリスマス休暇前に家族で食品やプレゼントを準備する食卓",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L060",
+      "category": "living",
+      "slug": "returning-to-japan-checklist",
+      "url": "/germany/ja/living/returning-to-japan-checklist/",
+      "image": "/assets/img/living/returning-to-japan-checklist.webp",
+      "image_alt": "積み上げた段ボール箱とスーツケース、窓の外を飛ぶ飛行機を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L061",
+      "category": "living",
+      "slug": "liability-household-insurance-germany",
+      "url": "/germany/ja/living/liability-household-insurance-germany/",
+      "image": "/assets/img/living/liability-household-insurance-germany.webp",
+      "image_alt": "リビングのソファの前で花びんが倒れて水がこぼれ、緑の盾のマークが部屋を守る様子を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L062",
+      "category": "living",
+      "slug": "mobile-phone-sim-germany",
+      "url": "/germany/ja/living/mobile-phone-sim-germany/",
+      "image": "/assets/img/living/mobile-phone-sim-germany.webp",
+      "image_alt": "机の上のスマートフォンとSIMカード、電波のマークを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L063",
+      "category": "living",
+      "slug": "unemployment-benefit-germany",
+      "url": "/germany/ja/living/unemployment-benefit-germany/",
+      "image": "/assets/img/living/unemployment-benefit-germany.webp",
+      "image_alt": "机の上のノートパソコンとカレンダー、書類とマグカップを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L064",
+      "category": "living",
+      "slug": "schools-germany-japanese-families",
+      "url": "/germany/ja/living/schools-germany-japanese-families/",
+      "image": "/assets/img/living/schools-germany-japanese-families.webp",
+      "image_alt": "ドイツの校舎の前を、かばんを背負った子どもたちと大人が歩く様子を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L065",
+      "category": "living",
+      "slug": "drivers-license-japan-germany",
+      "url": "/germany/ja/living/drivers-license-japan-germany/",
+      "image": "/assets/img/living/drivers-license-japan-germany.webp",
+      "image_alt": "机の上に置いた2枚の運転免許証と地図、車のキーを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L066",
+      "category": "living",
+      "slug": "japan-germany-social-security-pension",
+      "url": "/germany/ja/living/japan-germany-social-security-pension/",
+      "image": "/assets/img/living/japan-germany-social-security-pension.webp",
+      "image_alt": "積み上げた硬貨と、日本とドイツを点線で結ぶマーク、書類を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L067",
+      "category": "living",
+      "slug": "japanese-speaking-doctors-germany",
+      "url": "/germany/ja/living/japanese-speaking-doctors-germany/",
+      "image": "/assets/img/living/japanese-speaking-doctors-germany.webp",
+      "image_alt": "診察室で医師と患者が向かい合い、吹き出しの中に日本語の文字を思わせる記号が描かれたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L068",
+      "category": "living",
+      "slug": "dentist-germany-guide",
+      "url": "/germany/ja/living/dentist-germany-guide/",
+      "image": "/assets/img/living/dentist-germany-guide.webp",
+      "image_alt": "歯科の診察台とライト、歯ブラシと歯の模型を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L069",
+      "category": "living",
+      "slug": "buying-registering-car-germany",
+      "url": "/germany/ja/living/buying-registering-car-germany/",
+      "image": "/assets/img/living/buying-registering-car-germany.webp",
+      "image_alt": "街の道路を走る車と、ナンバープレート、書類を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L070",
+      "category": "living",
+      "slug": "overseas-voting-japan",
+      "url": "/germany/ja/living/overseas-voting-japan/",
+      "image": "/assets/img/living/overseas-voting-japan.webp",
+      "image_alt": "投票箱と投票用紙、封筒と郵便のマークを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L071",
+      "category": "living",
+      "slug": "family-reunification-spouse-work-germany",
+      "url": "/germany/ja/living/family-reunification-spouse-work-germany/",
+      "image": "/assets/img/living/family-reunification-spouse-work-germany.webp",
+      "image_alt": "空港の到着ロビーで、スーツケースを持った家族が抱き合う様子を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L072",
+      "category": "living",
+      "slug": "eu-blue-card-germany",
+      "url": "/germany/ja/living/eu-blue-card-germany/",
+      "image": "/assets/img/living/eu-blue-card-germany.webp",
+      "image_alt": "青いカードとパスポート、ドイツの街並みのシルエットを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L073",
+      "category": "living",
+      "slug": "christmas-post-germany-to-japan-2026",
+      "url": "/germany/ja/living/christmas-post-germany-to-japan-2026/",
+      "image": "/assets/img/living/christmas-post-germany-to-japan-2026.webp",
+      "image_alt": "ドイツの郵便窓口でクリスマス前に日本宛ての荷物を準備する人のAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L074",
+      "category": "living",
+      "slug": "income-tax-return-germany",
+      "url": "/germany/ja/living/income-tax-return-germany/",
+      "image": "/assets/img/living/income-tax-return-germany.webp",
+      "image_alt": "机の上に書類の束、電卓、ノートパソコン、領収書を並べ、1年分の税金を整理する様子のイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L075",
+      "category": "living",
+      "slug": "permanent-residence-germany",
+      "url": "/germany/ja/living/permanent-residence-germany/",
+      "image": "/assets/img/living/permanent-residence-germany.webp",
+      "image_alt": "窓辺に植木鉢が並ぶ集合住宅の玄関前で、鍵と滞在カードを思わせる無地のカードが置かれた様子のイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L076",
+      "category": "living",
+      "slug": "elterngeld-guide-germany",
+      "url": "/germany/ja/living/elterngeld-guide-germany/",
+      "image": "/assets/img/living/elterngeld-guide-germany.webp",
+      "image_alt": "ベビーカーと小さな靴、カレンダー、電卓を置いた明るい部屋で、育児の期間とお金を計画する様子のイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L077",
+      "category": "living",
+      "slug": "einbuergerung-germany-japanese",
+      "url": "/germany/ja/living/einbuergerung-germany-japanese/",
+      "image": "/assets/img/living/einbuergerung-germany-japanese.webp",
+      "image_alt": "二つの道が分かれる場所に立つ道しるべと、遠くに見えるドイツの街並みと日本の山並みを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L078",
+      "category": "living",
+      "slug": "germany-visa-types-japanese",
+      "url": "/germany/ja/living/germany-visa-types-japanese/",
+      "image": "/assets/img/living/germany-visa-types-japanese.webp",
+      "image_alt": "窓辺の机に、表紙の無地のパスポートと色違いの3枚のカード、マグカップが置かれ、横にスーツケースと観葉植物があるイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L079",
+      "category": "living",
+      "slug": "chancenkarte-germany-japanese",
+      "url": "/germany/ja/living/chancenkarte-germany-japanese/",
+      "image": "/assets/img/living/chancenkarte-germany-japanese.webp",
+      "image_alt": "窓の外に教会の塔と街並みが見える机に、ノートパソコンと書類、マグカップが置かれた、仕事探しを表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L080",
+      "category": "living",
+      "slug": "working-holiday-germany",
+      "url": "/germany/ja/living/working-holiday-germany/",
+      "image": "/assets/img/living/working-holiday-germany.webp",
+      "image_alt": "街並みを背に赤い列車が停まる駅のホームに、スーツケースとリュックが置かれたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L081",
+      "category": "living",
+      "slug": "study-in-germany-student-visa",
+      "url": "/germany/ja/living/study-in-germany-student-visa/",
+      "image": "/assets/img/living/study-in-germany-student-visa.webp",
+      "image_alt": "窓の外に古い大学の建物が見え、本棚の前の机に教科書とノートパソコン、メモが置かれたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L082",
+      "category": "living",
+      "slug": "ausbildung-germany-japanese",
+      "url": "/germany/ja/living/ausbildung-germany-japanese/",
+      "image": "/assets/img/living/ausbildung-germany-japanese.webp",
+      "image_alt": "工具が掛かった壁の前の作業台に、料理人の帽子とエプロン、焼きたてのパン、工具が並ぶ、職業訓練を表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L083",
+      "category": "living",
+      "slug": "sick-leave-germany",
+      "url": "/germany/ja/living/sick-leave-germany/",
+      "image": "/assets/img/living/sick-leave-germany.webp",
+      "image_alt": "ベッドの横の小さな机に、湯気の立つマグカップと体温計、スマートフォンが置かれた、病気で休む日を表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L084",
+      "category": "living",
+      "slug": "employment-contract-germany",
+      "url": "/germany/ja/living/employment-contract-germany/",
+      "image": "/assets/img/living/employment-contract-germany.webp",
+      "image_alt": "木の机の上に契約書のような2枚の書類と万年筆、眼鏡、観葉植物が置かれたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L085",
+      "category": "living",
+      "slug": "werkstudent-student-jobs-germany",
+      "url": "/germany/ja/living/werkstudent-student-jobs-germany/",
+      "image": "/assets/img/living/werkstudent-student-jobs-germany.webp",
+      "image_alt": "オフィスの机でノートパソコンが開かれ、横に大学の教科書とリュックが置かれた、学生の仕事を表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L086",
+      "category": "living",
+      "slug": "kindergeld-application-germany",
+      "url": "/germany/ja/living/kindergeld-application-germany/",
+      "image": "/assets/img/living/kindergeld-application-germany.webp",
+      "image_alt": "机の上にノートパソコンと封筒、子どものおもちゃの積み木が置かれた、家族の手続きを表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L087",
+      "category": "living",
+      "slug": "church-tax-germany",
+      "url": "/germany/ja/living/church-tax-germany/",
+      "image": "/assets/img/living/church-tax-germany.webp",
+      "image_alt": "時計のある教会の塔と街並みを背に、机の上に電卓と書類が置かれた、教会税を表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L089",
+      "category": "living",
+      "slug": "bicycle-rules-germany",
+      "url": "/germany/ja/living/bicycle-rules-germany/",
+      "image": "/assets/img/living/bicycle-rules-germany.webp",
+      "image_alt": "赤く塗られた自転車道を、ライトをつけた自転車が走り、並木と石畳の歩道、街並みが見えるイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L091",
+      "category": "living",
+      "slug": "leaving-japan-before-moving-germany",
+      "url": "/germany/ja/living/leaving-japan-before-moving-germany/",
+      "image": "/assets/img/living/leaving-japan-before-moving-germany.webp",
+      "image_alt": "段ボール箱とスーツケースが並ぶ部屋に、メモと盆栽が置かれた、引っ越しの準備を表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L092",
+      "category": "living",
+      "slug": "japanese-passport-consulate-germany",
+      "url": "/germany/ja/living/japanese-passport-consulate-germany/",
+      "image": "/assets/img/living/japanese-passport-consulate-germany.webp",
+      "image_alt": "旅行かばんの上に、表紙の無地のパスポートと航空券、ドイツの街並みの絵はがきが置かれたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L093",
+      "category": "living",
+      "slug": "germany-import-fees-japan-packages-2026",
+      "url": "/germany/ja/living/germany-import-fees-japan-packages-2026/",
+      "image": "/assets/img/living/germany-import-fees-japan-packages-2026.webp",
+      "image_alt": "日本からドイツへ届く段ボール箱と税関書類を示すイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L094",
+      "category": "living",
+      "slug": "d-you-eudi-wallet-germany-2027",
+      "url": "/germany/ja/living/d-you-eudi-wallet-germany-2027/",
+      "image": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
+      "image_alt": "スマートフォンの画面にデジタル身分証と安全確認のマークを表示したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L095",
+      "category": "living",
+      "slug": "grundsicherung-buergergeld-germany-2026",
+      "url": "/germany/ja/living/grundsicherung-buergergeld-germany-2026/",
+      "image": "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp",
+      "image_alt": "申請書と書類を机で確認する人、住居と書類フォルダーを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L096",
+      "category": "living",
+      "slug": "wohngeld-antrag-germany-2026",
+      "url": "/germany/ja/living/wohngeld-antrag-germany-2026/",
+      "image": "/assets/img/living/wohngeld-antrag-germany-2026.webp",
+      "image_alt": "住宅、賃貸契約書、電卓とコインを組み合わせた住宅手当のイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L110",
+      "category": "living",
+      "slug": "birth-registration-foreign-spouse-germany",
+      "url": "/germany/ja/living/birth-registration-foreign-spouse-germany/",
+      "image": "/assets/images/living/birth-procedures-germany.webp",
+      "image_alt": "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L111",
+      "category": "living",
+      "slug": "certified-translation-germany",
+      "url": "/germany/ja/living/certified-translation-germany/",
+      "image": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
+      "image_alt": "机の上で書類とパスポートを確認するイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L112",
+      "category": "living",
+      "slug": "income-tax-prepayment-germany",
+      "url": "/germany/ja/living/income-tax-prepayment-germany/",
+      "image": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
+      "image_alt": "机の上で税務書類を確認するイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L113",
+      "category": "living",
+      "slug": "dental-supplementary-insurance-germany",
+      "url": "/germany/ja/living/dental-supplementary-insurance-germany/",
+      "image": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
+      "image_alt": "ドイツの診療所の受付で確認するイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L114",
+      "category": "living",
+      "slug": "family-vaccination-before-birth-germany",
+      "url": "/germany/ja/living/family-vaccination-before-birth-germany/",
+      "image": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
+      "image_alt": "ドイツの診療所の受付で予約を確認するイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L115",
+      "category": "living",
+      "slug": "newborn-items-checklist-germany",
+      "url": "/germany/ja/living/newborn-items-checklist-germany/",
+      "image": "/assets/images/living/birth-procedures-germany.webp",
+      "image_alt": "赤ちゃんの衣類と靴下を机に並べたイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L116",
+      "category": "living",
+      "slug": "germany-manners-mistakes-japanese",
+      "url": "/germany/ja/living/germany-manners-mistakes-japanese/",
+      "image": "/assets/img/living/germany-manners-mistakes-japanese.webp",
+      "image_alt": "カフェの会計とチップの場面を表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "L117",
+      "category": "living",
+      "slug": "germany-heating-ventilation-mold-guide",
+      "url": "/germany/ja/living/germany-heating-ventilation-mold-guide/",
+      "image": "/assets/img/living/germany-heating-ventilation-mold-guide.webp",
+      "image_alt": "冬のドイツの住まいでラジエーターの温度を調整する手元",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L118",
+      "category": "living",
+      "slug": "duesseldorf-relocation-guide",
+      "url": "/germany/ja/living/duesseldorf-relocation-guide/",
+      "image": "/assets/images/living/first-month-checklist.webp",
+      "image_alt": "住居、住民登録、保険、銀行、通信、交通に使うものを順に並べた机",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L135",
+      "category": "living",
+      "slug": "nrw-adult-hobbies-guide",
+      "url": "/germany/ja/living/nrw-adult-hobbies-guide/",
+      "image": "/assets/img/living/nrw-adult-hobbies-guide.webp",
+      "image_alt": "陶芸教室で、作った器を手に笑顔を交わす参加者たち",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L121",
+      "category": "living",
+      "slug": "bundid-eat-registration-germany",
+      "url": "/germany/ja/living/bundid-eat-registration-germany/",
+      "image": "/assets/img/living/bundid-eat-registration-germany.webp",
+      "image_alt": "スマートフォンと身分証明書を使ってオンライン本人確認を準備する様子",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L126",
+      "category": "living",
+      "slug": "german-regional-cuisine-guide",
+      "url": "/germany/ja/living/german-regional-cuisine-guide/",
+      "image": "/assets/img/living/german-regional-cuisine-guide/regional-table.webp",
+      "image_alt": "牛肉のルラーデンの断面、芋団子、赤キャベツと小皿の焼きソーセージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L163",
+      "category": "living",
+      "slug": "nrw-fruit-picking-guide",
+      "url": "/germany/ja/living/nrw-fruit-picking-guide/",
+      "image": "/assets/img/living/nrw-fruit-picking-guide.webp",
+      "image_alt": "いちご畑で、大人が持つ収穫かごに子どもが赤い実を入れる様子",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L122",
+      "category": "living",
+      "slug": "nrw-family-day-trips",
+      "url": "/germany/ja/living/nrw-family-day-trips/",
+      "image": "/assets/img/living/nrw-family-day-trips.webp",
+      "image_alt": "秋の森で木柵越しにシカを観察する親子",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "S-XMAS-CITIES",
+      "category": "living",
+      "slug": "europe-christmas-cities-from-nrw",
+      "url": "/germany/ja/living/europe-christmas-cities-from-nrw/",
+      "image": "/assets/img/living/europe-christmas-cities-from-nrw.webp",
+      "image_alt": "ブルージュの歴史的な建物に囲まれたクリスマスマーケット",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "S-NRW-WINTER",
+      "category": "living",
+      "slug": "nrw-winter-scenic-day-trips",
+      "url": "/germany/ja/living/nrw-winter-scenic-day-trips/",
+      "image": "/assets/img/living/nrw-winter-scenic-day-trips.webp",
+      "image_alt": "雪のカーラー・アステンから望む冬の稜線（2016年撮影）",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "S-NEW-YEAR-FAMILY",
+      "category": "living",
+      "slug": "germany-new-year-family-trips",
+      "url": "/germany/ja/living/germany-new-year-family-trips/",
+      "image": "/assets/img/living/germany-new-year-family-trips.webp",
+      "image_alt": "雪景色のファンタジアラントで回転ブランコに乗る来園者",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L581",
+      "category": "living",
+      "slug": "christmas-gifts-germany",
+      "url": "/germany/ja/living/christmas-gifts-germany/",
+      "image": "/assets/img/living/christmas-gifts-germany.webp",
+      "image_alt": "もみの枝とチョコレートを置いたテーブルでクリスマスの包みに赤いリボンを結ぶ手元",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L583",
+      "category": "living",
+      "slug": "germany-souvenirs-for-japan",
+      "url": "/germany/ja/living/germany-souvenirs-for-japan/",
+      "image": "/assets/images/living/souvenirs-japan-cover.webp",
+      "image_alt": "焼き菓子と陶器の小壺をスーツケースに詰める様子",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L585",
+      "category": "living",
+      "slug": "germany-supermarket-wine",
+      "url": "/germany/ja/living/germany-supermarket-wine/",
+      "image": "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp",
+      "image_alt": "ベルリンのREWEで、通路の左右にドイツなどのワインが並ぶ売り場",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L586",
+      "category": "living",
+      "slug": "germany-supermarket-frozen-food",
+      "url": "/germany/ja/living/germany-supermarket-frozen-food/",
+      "image": "/assets/img/living/germany-supermarket-frozen-food/cover.webp",
+      "image_alt": "ガラス扉が通路の奥まで続くスーパーの冷凍食品売り場",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L582",
+      "category": "living",
+      "slug": "dm-rossmann-winter-essentials",
+      "url": "/germany/ja/living/dm-rossmann-winter-essentials/",
+      "image": "/assets/img/living/dm-rossmann-winter-essentials.webp",
+      "image_alt": "窓辺に置いた冬用のハンドクリームとリップ、手袋",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L584",
+      "category": "living",
+      "slug": "nrw-winter-outlet-shopping",
+      "url": "/germany/ja/living/nrw-winter-outlet-shopping/",
+      "image": "/assets/img/living/nrw-winter-outlet-shopping.webp",
+      "image_alt": "夜のルールモントのアウトレット入口とライトアップされた観覧車",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L588",
+      "category": "living",
+      "slug": "germany-year-end-sale-shopping",
+      "url": "/germany/ja/living/germany-year-end-sale-shopping/",
+      "image": "/assets/img/living/germany-year-end-sale-shopping.webp",
+      "image_alt": "ミュンヘンのスーパーに積まれたクリスマスの菓子と箱入り商品",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "L587",
+      "category": "living",
+      "slug": "dm-action-year-end-cleaning",
+      "url": "/germany/ja/living/dm-action-year-end-cleaning/",
+      "image": "/assets/img/living/dm-action-year-end-cleaning.webp",
+      "image_alt": "浴室にそろえたクロス、水切りワイパー、目地ブラシ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "L589",
+      "category": "living",
+      "slug": "christmas-holiday-medical-care-germany",
+      "url": "/germany/ja/living/christmas-holiday-medical-care-germany/",
+      "image": "/assets/img/living/christmas-holiday-medical-care-germany.webp",
+      "image_alt": "冬の夜、医療施設の入口付近でスマートフォンを確認する親子",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E001",
+      "category": "events",
+      "slug": "japan-day-duesseldorf",
+      "url": "/germany/ja/events/japan-day-duesseldorf/",
+      "image": "/assets/img/events/japan-day-duesseldorf.webp",
+      "image_alt": "ライン川に浮かぶ船の上に開いたデュッセルドルフ日本デーの花火",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "E004",
+      "category": "events",
+      "slug": "christmas-markets-duesseldorf",
+      "url": "/germany/ja/events/christmas-markets-duesseldorf/",
+      "image": "/assets/img/events/christmas-markets-duesseldorf.webp",
+      "image_alt": "デュッセルドルフ市庁舎前のクリスマスマーケットの夜景",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E005",
+      "category": "events",
+      "slug": "family-weekend-events-nrw",
+      "url": "/germany/ja/events/family-weekend-events-nrw/",
+      "image": "/assets/img/placeholders/jconnect-default-card.webp",
+      "image_alt": "Weekend event calendar card",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "E002",
+      "category": "events",
+      "slug": "cologne-flea-market",
+      "url": "/germany/ja/events/cologne-flea-market/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "E041",
+      "category": "events",
+      "slug": "germany-opera-ballet-classical-guide",
+      "url": "/germany/ja/events/germany-opera-ballet-classical-guide/",
+      "image": "/assets/img/events/germany-opera-ballet-classical-guide.webp",
+      "image_alt": "赤い幕が開いた劇場で、客席から舞台とオーケストラを望む写真調のイメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E003",
+      "category": "events",
+      "slug": "bonn-japanese-film-festival",
+      "url": "/germany/ja/events/bonn-japanese-film-festival/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "N001",
+      "category": "events",
+      "slug": "europe-heatwave-basic-checks",
+      "url": "/germany/ja/events/news/europe-heatwave-basic-checks/",
+      "image": "/assets/img/placeholders/jconnect-default-card.webp",
+      "image_alt": "暑い日の生活チェックリスト",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "N002",
+      "category": "events",
+      "slug": "world-cup-germany-basic-checks",
+      "url": "/germany/ja/events/news/world-cup-germany-basic-checks/",
+      "image": "/assets/img/placeholders/jconnect-default-card.webp",
+      "image_alt": "イベント期間中の交通チェックリスト",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "E008",
+      "category": "events",
+      "slug": "natsu-hikari-japan-festival-cologne",
+      "url": "/germany/ja/events/natsu-hikari-japan-festival-cologne/",
+      "image": "/assets/img/events/natsu-hikari-editorial-v2.webp",
+      "image_alt": "工業建築のホールでライブ、フード、マーケットを楽しむ日本文化フェスティバルの編集イラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "E009",
+      "category": "events",
+      "slug": "gamescom-2026-cologne-guide",
+      "url": "/germany/ja/events/gamescom-2026-cologne-guide/",
+      "image": "/assets/img/events/gamescom-2026-cologne-guide.webp",
+      "image_alt": "大規模ゲーム見本市へ入場する前にスマートフォンで予定を確認する来場者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E010",
+      "category": "events",
+      "slug": "eko-haus-autumn-2026",
+      "url": "/germany/ja/events/eko-haus-autumn-2026/",
+      "image": "/assets/img/events/eko-haus-autumn-2026.webp",
+      "image_alt": "日本庭園を望む文化施設で茶道イベントの準備をする来場者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E011",
+      "category": "events",
+      "slug": "cologne-east-asian-art-museum-2026",
+      "url": "/germany/ja/events/cologne-east-asian-art-museum-2026/",
+      "image": "/assets/img/events/cologne-east-asian-art-museum-2026.webp",
+      "image_alt": "東アジアの陶磁器や漆芸を展示する静かな美術館を見学する来館者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E012",
+      "category": "events",
+      "slug": "beethovenfest-bonn-2026-guide",
+      "url": "/germany/ja/events/beethovenfest-bonn-2026-guide/",
+      "image": "/assets/img/events/beethovenfest-bonn-2026-guide.webp",
+      "image_alt": "コンサートホールの開演前にスマートフォンでチケットを確認する来場者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N003",
+      "category": "events",
+      "slug": "ganztag-primary-school-nrw-2026",
+      "url": "/germany/ja/events/news/ganztag-primary-school-nrw-2026/",
+      "image": "/assets/img/events/ganztag-primary-school-nrw-2026.webp",
+      "image_alt": "NRWの小学校で全日保育について職員へ相談する保護者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N004",
+      "category": "events",
+      "slug": "eu-ai-act-transparency-august-2026",
+      "url": "/germany/ja/events/news/eu-ai-act-transparency-august-2026/",
+      "image": "/assets/img/events/eu-ai-act-transparency-august-2026.webp",
+      "image_alt": "画像や音声にAI生成・改変の表示があるかを画面で確かめる利用者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N005",
+      "category": "events",
+      "slug": "eu-right-to-repair-2026-germany",
+      "url": "/germany/ja/events/news/eu-right-to-repair-2026-germany/",
+      "image": "/assets/img/events/eu-right-to-repair-2026-germany.webp",
+      "image_alt": "修理工房でスマートフォンと小型家電の修理方法を相談する利用者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N006",
+      "category": "events",
+      "slug": "building-modernisation-law-germany-2026",
+      "url": "/germany/ja/events/news/building-modernisation-law-germany-2026/",
+      "image": "/assets/img/events/building-modernisation-law-germany-2026.webp",
+      "image_alt": "ドイツの住宅で暖房設備の選択肢をエネルギー相談員と確認する住民",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N007",
+      "category": "events",
+      "slug": "germany-unemployment-july-2026",
+      "url": "/germany/ja/events/news/germany-unemployment-july-2026/",
+      "image": "/assets/img/events/germany-unemployment-july-2026.webp",
+      "image_alt": "ドイツで求人票と応募書類を確認しながら転職活動の計画を立てる日本人の会社員",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N008",
+      "category": "events",
+      "slug": "germany-inflation-july-2026",
+      "url": "/germany/ja/events/news/germany-inflation-july-2026/",
+      "image": "/assets/img/events/germany-inflation-july-2026.webp",
+      "image_alt": "ドイツの家庭で食料品のレシートと光熱費を確認する日本人の夫婦",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N009",
+      "category": "events",
+      "slug": "rhine-low-water-august-2026",
+      "url": "/germany/ja/events/news/rhine-low-water-august-2026/",
+      "image": "/assets/img/events/rhine-low-water-august-2026.webp",
+      "image_alt": "低水位で川岸が広く見えるライン川を積載量を抑えた貨物船が航行する様子",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N010",
+      "category": "events",
+      "slug": "eu-packaging-regulation-august-2026",
+      "url": "/germany/ja/events/news/eu-packaging-regulation-august-2026/",
+      "image": "/assets/img/events/eu-packaging-regulation-august-2026.webp",
+      "image_alt": "紙・ガラス・金属・プラスチックの包装表示を家庭で確認する生活者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N011",
+      "category": "events",
+      "slug": "germany-bureaucracy-costs-2026",
+      "url": "/germany/ja/events/news/germany-bureaucracy-costs-2026/",
+      "image": "/assets/img/events/germany-bureaucracy-costs-2026.webp",
+      "image_alt": "ドイツの小さな職場で行政書類とデジタル申請に時間を使う人々",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N012",
+      "category": "events",
+      "slug": "germany-gdp-q2-2026",
+      "url": "/germany/ja/events/news/germany-gdp-q2-2026/",
+      "image": "/assets/img/events/germany-gdp-q2-2026.webp",
+      "image_alt": "ドイツの工場で産業機械の生産と輸出準備を進める作業員",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N013",
+      "category": "events",
+      "slug": "germany-flight-prices-2026",
+      "url": "/germany/ja/events/news/germany-flight-prices-2026/",
+      "image": "/assets/img/events/germany-flight-prices-2026.webp",
+      "image_alt": "ドイツの自宅で航空券の日程と旅行予算を比較する日本人の家族",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N014",
+      "category": "events",
+      "slug": "germany-import-prices-june-2026",
+      "url": "/germany/ja/events/news/germany-import-prices-june-2026/",
+      "image": "/assets/img/events/germany-import-prices-june-2026.webp",
+      "image_alt": "輸入材料の価格変化が製造と家庭の買い物へ届くまでを考える様子",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E013",
+      "category": "events",
+      "slug": "tag-des-offenen-denkmals-2026-guide",
+      "url": "/germany/ja/events/tag-des-offenen-denkmals-2026-guide/",
+      "image": "/assets/img/events/tag-des-offenen-denkmals-2026-guide.webp",
+      "image_alt": "赤レンガの歴史的産業施設へガイドと入る見学者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E014",
+      "category": "events",
+      "slug": "duesseldorf-oktoberfest-2026-guide",
+      "url": "/germany/ja/events/duesseldorf-oktoberfest-2026-guide/",
+      "image": "/assets/img/events/duesseldorf-oktoberfest-2026-guide.webp",
+      "image_alt": "秋の祭典テントで食事と音楽を楽しむ日本人とドイツ人の友人",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E015",
+      "category": "events",
+      "slug": "cologne-marathon-2026-guide",
+      "url": "/germany/ja/events/cologne-marathon-2026-guide/",
+      "image": "/assets/img/events/cologne-marathon-2026-guide.webp",
+      "image_alt": "ケルン大聖堂を遠景に市街地を走る市民ランナー",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E016",
+      "category": "events",
+      "slug": "frankfurt-book-fair-2026-guide",
+      "url": "/germany/ja/events/frankfurt-book-fair-2026-guide/",
+      "image": "/assets/img/events/frankfurt-book-fair-2026-guide.webp",
+      "image_alt": "フランクフルト・ブックフェアの会場風景",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E017",
+      "category": "events",
+      "slug": "art-cologne-2026-guide",
+      "url": "/germany/ja/events/art-cologne-2026-guide/",
+      "image": "/assets/img/events/art-cologne-2026-guide.webp",
+      "image_alt": "現代美術の展示を静かに鑑賞する日本人と来場者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N015",
+      "category": "events",
+      "slug": "germany-september-2026-changes",
+      "url": "/germany/ja/events/news/germany-september-2026-changes/",
+      "image": "/assets/img/events/germany-september-2026-changes.webp",
+      "image_alt": "ドイツの制度変更をタブレットと書類で確認する日本人の夫婦",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N016",
+      "category": "events",
+      "slug": "baucode-nrw-september-2026",
+      "url": "/germany/ja/events/news/baucode-nrw-september-2026/",
+      "image": "/assets/img/events/baucode-nrw-september-2026.webp",
+      "image_alt": "NRWの既存集合住宅前で改修計画をタブレットで確認する所有者と専門家",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N017",
+      "category": "events",
+      "slug": "germany-labour-market-august-2026",
+      "url": "/germany/ja/events/news/germany-labour-market-august-2026/",
+      "image": "/assets/img/events/germany-labour-market-august-2026.webp",
+      "image_alt": "ドイツでオンライン面接と応募書類を準備する日本人の求職者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C001",
+      "category": "events",
+      "slug": "germany-belonging-three-layers",
+      "url": "/germany/ja/events/columns/germany-belonging-three-layers/",
+      "image": "/assets/img/events/germany-belonging-three-layers.webp",
+      "image_alt": "地域の交流会で次回の日程を相談する日本人とドイツ人の仲間",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C002",
+      "category": "events",
+      "slug": "germany-information-triage-guide",
+      "url": "/germany/ja/events/columns/germany-information-triage-guide/",
+      "image": "/assets/img/events/germany-information-triage-guide.webp",
+      "image_alt": "公式サイト、経験談、AIの回答を分けて確認する日本人の生活者",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E018",
+      "category": "events",
+      "slug": "essen-light-festival-2026-guide",
+      "url": "/germany/ja/events/essen-light-festival-2026-guide/",
+      "image": "/assets/img/events/essen-light-festival-2026-guide.webp",
+      "image_alt": "エッセンの街路を彩るシャンデリア型の光の作品",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E019",
+      "category": "events",
+      "slug": "spiel-essen-2026-guide",
+      "url": "/germany/ja/events/spiel-essen-2026-guide/",
+      "image": "/assets/img/events/spiel-essen-2026-guide.webp",
+      "image_alt": "エッセンのボードゲーム見本市のホールと来場者",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E020",
+      "category": "events",
+      "slug": "kommern-saint-martin-2026-guide",
+      "url": "/germany/ja/events/kommern-saint-martin-2026-guide/",
+      "image": "/assets/img/events/kommern-saint-martin-2026-guide.webp",
+      "image_alt": "コメルン野外博物館に移築された木組みの貯蔵建物",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N018",
+      "category": "events",
+      "slug": "germany-inflation-august-2026",
+      "url": "/germany/ja/events/news/germany-inflation-august-2026/",
+      "image": "/assets/img/events/germany-inflation-august-2026.webp",
+      "image_alt": "ハンブルクの食品スーパーの店内",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N019",
+      "category": "events",
+      "slug": "cologne-antwerp-direct-ice-2026",
+      "url": "/germany/ja/events/news/cologne-antwerp-direct-ice-2026/",
+      "image": "/assets/img/events/cologne-antwerp-direct-ice-2026.webp",
+      "image_alt": "ケルンのメッセ・ドイツ駅を通るICE車両",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N020",
+      "category": "events",
+      "slug": "germany-warning-day-2026-results",
+      "url": "/germany/ja/events/news/germany-warning-day-2026-results/",
+      "image": "/assets/img/events/germany-warning-day-2026-results.webp",
+      "image_alt": "ドイツの屋外に設置された電子サイレン",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C003",
+      "category": "events",
+      "slug": "german-bread-culture",
+      "url": "/germany/ja/events/columns/german-bread-culture/",
+      "image": "/assets/img/events/german-bread-culture.webp",
+      "image_alt": "ベルリンのパン店が作るライ麦パン",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C004",
+      "category": "events",
+      "slug": "germany-autumn-forest-walk",
+      "url": "/germany/ja/events/columns/germany-autumn-forest-walk/",
+      "image": "/assets/img/events/germany-autumn-forest-walk.webp",
+      "image_alt": "ベルリンのデュッペルの森を彩る秋のブナ",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N021",
+      "category": "events",
+      "slug": "deutschlandticket-2027-price-consent",
+      "url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
+      "image": "/assets/images/living/german-regional-train-editorial-v1.webp",
+      "image_alt": "地域列車のホームで公式アプリを確認する旅行者の編集イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N022",
+      "category": "events",
+      "slug": "db-2027-timetable-family-ticket",
+      "url": "/germany/ja/events/news/db-2027-timetable-family-ticket/",
+      "image": "/assets/img/events/db-2027-timetable-family-ticket.webp",
+      "image_alt": "荷物を持ち長距離列車へ乗り込む家族",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C005",
+      "category": "events",
+      "slug": "germany-winter-time-2026",
+      "url": "/germany/ja/events/columns/germany-winter-time-2026/",
+      "image": "/assets/img/events/germany-winter-time-2026.webp",
+      "image_alt": "秋の朝にアナログ時計を調整する手",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N023",
+      "category": "events",
+      "slug": "germany-january-2027-changes",
+      "url": "/germany/ja/events/news/germany-january-2027-changes/",
+      "image": "/assets/img/events/germany-january-2027-changes.webp",
+      "image_alt": "ドイツの制度変更を調べるためカレンダーと書類とユーロ紙幣を整理した机のAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N024",
+      "category": "events",
+      "slug": "europe-protests-mofa-october-2026",
+      "url": "/germany/ja/events/news/europe-protests-mofa-october-2026/",
+      "image": "/assets/img/events/europe-protests-mofa-october-2026.webp",
+      "image_alt": "ヨーロッパの大きな駅で、スマートフォンで安全情報を確認する旅行者を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N025",
+      "category": "events",
+      "slug": "health-insurance-zusatzbeitrag-2027",
+      "url": "/germany/ja/events/news/health-insurance-zusatzbeitrag-2027/",
+      "image": "/assets/img/events/health-insurance-zusatzbeitrag-2027.webp",
+      "image_alt": "台所のテーブルで手紙を見比べ、電卓で計算する人を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C006",
+      "category": "events",
+      "slug": "germany-winter-mold-ventilation",
+      "url": "/germany/ja/events/columns/germany-winter-mold-ventilation/",
+      "image": "/assets/img/events/germany-winter-mold-ventilation.webp",
+      "image_alt": "冬の朝、暖房器具の上の窓を大きく開けて換気する人と湿度計",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C007",
+      "category": "events",
+      "slug": "germany-sunday-rest-shops-closed",
+      "url": "/germany/ja/events/columns/germany-sunday-rest-shops-closed/",
+      "image": "/assets/img/events/germany-sunday-rest-shops-closed.webp",
+      "image_alt": "日曜の朝、お店が閉まった静かな歩行者天国を歩く人を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C008",
+      "category": "events",
+      "slug": "germany-autobahn-speed-limit",
+      "url": "/germany/ja/events/columns/germany-autobahn-speed-limit/",
+      "image": "/assets/img/events/germany-autobahn-speed-limit.webp",
+      "image_alt": "緑の田園地帯を通るアウトバーンと、走る車を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C009",
+      "category": "events",
+      "slug": "german-beer-purity-law",
+      "url": "/germany/ja/events/columns/german-beer-purity-law/",
+      "image": "/assets/img/events/german-beer-purity-law.webp",
+      "image_alt": "木のテーブルの上のビールのグラスと、大麦とホップを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C010",
+      "category": "events",
+      "slug": "rhineland-carnival-11-11",
+      "url": "/germany/ja/events/columns/rhineland-carnival-11-11/",
+      "image": "/assets/img/events/rhineland-carnival-11-11.webp",
+      "image_alt": "ラインラントの旧市街で赤や金の仮装をしてカーニバルを楽しむ人々",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C011",
+      "category": "events",
+      "slug": "germany-tap-water-drinkable",
+      "url": "/germany/ja/events/columns/germany-tap-water-drinkable/",
+      "image": "/assets/img/events/germany-tap-water-drinkable.webp",
+      "image_alt": "台所の蛇口から、グラスに注がれる透明な水道水を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C012",
+      "category": "events",
+      "slug": "germany-public-holidays-by-state",
+      "url": "/germany/ja/events/columns/germany-public-holidays-by-state/",
+      "image": "/assets/img/events/germany-public-holidays-by-state.webp",
+      "image_alt": "祝日の朝、お店が閉まった静かな旧市街の広場を歩く家族を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C013",
+      "category": "events",
+      "slug": "advent-wreath-calendar-origin",
+      "url": "/germany/ja/events/columns/advent-wreath-calendar-origin/",
+      "image": "/assets/img/events/advent-wreath-calendar-origin.webp",
+      "image_alt": "2011年撮影のアドベントリースの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C014",
+      "category": "events",
+      "slug": "germany-cash-payment-habits",
+      "url": "/germany/ja/events/columns/germany-cash-payment-habits/",
+      "image": "/assets/img/events/germany-cash-payment-habits.webp",
+      "image_alt": "パン屋のカウンターで、ユーロの硬貨と紙幣で支払う手元を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C015",
+      "category": "events",
+      "slug": "christmas-tree-origin-germany",
+      "url": "/germany/ja/events/columns/christmas-tree-origin-germany/",
+      "image": "/assets/img/events/christmas-tree-origin-germany.webp",
+      "image_alt": "2014年撮影のケムニッツのクリスマスツリーの装飾の実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C016",
+      "category": "events",
+      "slug": "deutsche-bahn-delays-why",
+      "url": "/germany/ja/events/columns/deutsche-bahn-delays-why/",
+      "image": "/assets/img/events/deutsche-bahn-delays-why.webp",
+      "image_alt": "曇りの日、ホームに到着する赤い列車と、荷物を持って待つ乗客を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C017",
+      "category": "events",
+      "slug": "german-wine-regions-guide",
+      "url": "/germany/ja/events/columns/german-wine-regions-guide/",
+      "image": "/assets/img/events/german-wine-regions-guide.webp",
+      "image_alt": "秋の日差しに照らされた、川沿いの急斜面のぶどう畑を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C-WINERY-TOURS",
+      "category": "events",
+      "slug": "germany-winery-tours",
+      "url": "/germany/ja/events/columns/germany-winery-tours/",
+      "image": "/assets/img/events/germany-winery-tours.webp",
+      "image_alt": "夕陽に透ける白ワインのグラスと、川の蛇行に沿って広がるぶどう畑のAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C018",
+      "category": "events",
+      "slug": "germany-kleingarten-schrebergarten",
+      "url": "/germany/ja/events/columns/germany-kleingarten-schrebergarten/",
+      "image": "/assets/img/events/germany-kleingarten-schrebergarten.webp",
+      "image_alt": "小さな木の小屋と野菜の畑がある、ドイツの市民農園の区画を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C019",
+      "category": "events",
+      "slug": "germany-silvester-fireworks-rules",
+      "url": "/germany/ja/events/columns/germany-silvester-fireworks-rules/",
+      "image": "/assets/img/events/germany-silvester-fireworks-rules.webp",
+      "image_alt": "2009年撮影のフランクフルトの大晦日の花火の実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C020",
+      "category": "events",
+      "slug": "gluehwein-christmas-market-guide",
+      "url": "/germany/ja/events/columns/gluehwein-christmas-market-guide/",
+      "image": "/assets/img/events/gluehwein-christmas-market-guide.webp",
+      "image_alt": "2015年撮影のオスナブリュックのクリスマスマーケットのグリューワインの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C021",
+      "category": "events",
+      "slug": "saint-nicholas-day-germany",
+      "url": "/germany/ja/events/columns/saint-nicholas-day-germany/",
+      "image": "/assets/img/events/saint-nicholas-day-germany.webp",
+      "image_alt": "玄関の子ども用ブーツに、みかんと金紙のチョコレートが入っている様子",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "C022",
+      "category": "events",
+      "slug": "cologne-cathedral-632-years",
+      "url": "/germany/ja/events/columns/cologne-cathedral-632-years/",
+      "image": "/assets/img/events/cologne-cathedral-632-years.webp",
+      "image_alt": "夕暮れのライン川のほとりにそびえるゴシック様式の大聖堂の2本の尖塔を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C023",
+      "category": "events",
+      "slug": "ruhr-coal-mining-history",
+      "url": "/germany/ja/events/columns/ruhr-coal-mining-history/",
+      "image": "/assets/img/events/ruhr-coal-mining-history.webp",
+      "image_alt": "夕日に照らされたルール地方の旧炭鉱の立坑やぐらを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C024",
+      "category": "events",
+      "slug": "three-kings-day-sternsinger",
+      "url": "/germany/ja/events/columns/three-kings-day-sternsinger/",
+      "image": "/assets/img/events/three-kings-day-sternsinger.webp",
+      "image_alt": "冠をかぶり星の棒を持った3人の子どもが、雪の残る家のドアの前に立つ様子を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C025",
+      "category": "events",
+      "slug": "berlin-wall-history",
+      "url": "/germany/ja/events/columns/berlin-wall-history/",
+      "image": "/assets/img/events/berlin-wall-history.webp",
+      "image_alt": "記念の場所に残る灰色のコンクリートの壁と、地面に続く2列の石畳を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C026",
+      "category": "events",
+      "slug": "german-school-grades-1-to-6",
+      "url": "/germany/ja/events/columns/german-school-grades-1-to-6/",
+      "image": "/assets/img/events/german-school-grades-1-to-6.webp",
+      "image_alt": "子どもの学習机のノートを、親が指さしている手元を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N026",
+      "category": "events",
+      "slug": "germany-inflation-september-2026",
+      "url": "/germany/ja/events/news/germany-inflation-september-2026/",
+      "image": "/assets/img/events/germany-inflation-september-2026.webp",
+      "image_alt": "スーパーのレジで野菜と卵の入ったかごと、レシートを持つ手を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N027",
+      "category": "events",
+      "slug": "sugar-drink-tax-germany-2027",
+      "url": "/germany/ja/events/news/sugar-drink-tax-germany-2027/",
+      "image": "/assets/img/events/sugar-drink-tax-germany-2027.webp",
+      "image_alt": "スーパーの冷蔵棚に並ぶ色とりどりの清涼飲料と、手前の水のボトルを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N028",
+      "category": "events",
+      "slug": "altersvorsorgedepot-2027",
+      "url": "/germany/ja/events/news/altersvorsorgedepot-2027/",
+      "image": "/assets/img/events/altersvorsorgedepot-2027.webp",
+      "image_alt": "台所のテーブルで、右肩上がりのグラフが表示されたタブレットを操作する手元を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N029",
+      "category": "events",
+      "slug": "pflegeversicherung-reform-2027",
+      "url": "/germany/ja/events/news/pflegeversicherung-reform-2027/",
+      "image": "/assets/img/events/pflegeversicherung-reform-2027.webp",
+      "image_alt": "ひじ掛け椅子に座る高齢者の手を、介護をする人がそっと握る様子を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N030",
+      "category": "events",
+      "slug": "germany-rent-law-reform-furnished-2026",
+      "url": "/germany/ja/events/news/germany-rent-law-reform-furnished-2026/",
+      "image": "/assets/img/events/germany-rent-law-reform-furnished-2026.webp",
+      "image_alt": "家具がそろった明るい賃貸アパートの居間と、テーブルの上の鍵を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N031",
+      "category": "events",
+      "slug": "wohngeld-reform-2027",
+      "url": "/germany/ja/events/news/wohngeld-reform-2027/",
+      "image": "/assets/img/events/wohngeld-reform-2027.webp",
+      "image_alt": "秋の夕方、窓に明かりが灯るドイツの集合住宅を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N032",
+      "category": "events",
+      "slug": "flu-covid-vaccination-2026-27",
+      "url": "/germany/ja/events/news/flu-covid-vaccination-2026-27/",
+      "image": "/assets/img/events/flu-covid-vaccination-2026-27.webp",
+      "image_alt": "診察室で大人の腕にワクチンを接種する医師の手元を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N033",
+      "category": "events",
+      "slug": "tax-refund-2022-deadline-december-2026",
+      "url": "/germany/ja/events/news/tax-refund-2022-deadline-december-2026/",
+      "image": "/assets/img/events/tax-refund-2022-deadline-december-2026.webp",
+      "image_alt": "ノートパソコンと電卓、領収書が並ぶ自宅の机を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N034",
+      "category": "events",
+      "slug": "car-insurance-switch-november-2026",
+      "url": "/germany/ja/events/news/car-insurance-switch-november-2026/",
+      "image": "/assets/img/events/car-insurance-switch-november-2026.webp",
+      "image_alt": "11月の住宅街に止められた車と、書類を持って歩く人を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N035",
+      "category": "events",
+      "slug": "sick-note-rules-germany-2026",
+      "url": "/germany/ja/events/news/sick-note-rules-germany-2026/",
+      "image": "/assets/img/events/sick-note-rules-germany-2026.webp",
+      "image_alt": "ベッドで休む人と、枕元の体温計とお茶を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C027",
+      "category": "events",
+      "slug": "snow-ice-clearing-duty-germany",
+      "url": "/germany/ja/events/columns/snow-ice-clearing-duty-germany/",
+      "image": "/assets/img/events/snow-ice-clearing-duty-germany.webp",
+      "image_alt": "朝早く、集合住宅の前の歩道の雪をスコップで片付ける人を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C028",
+      "category": "events",
+      "slug": "online-shopping-returns-germany",
+      "url": "/germany/ja/events/columns/online-shopping-returns-germany/",
+      "image": "/assets/img/events/online-shopping-returns-germany.webp",
+      "image_alt": "机の上の返品用の段ボール箱と、スマートフォン、返品を表す矢印を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C029",
+      "category": "events",
+      "slug": "quiet-holidays-november-germany",
+      "url": "/germany/ja/events/columns/quiet-holidays-november-germany/",
+      "image": "/assets/img/events/quiet-holidays-november-germany.webp",
+      "image_alt": "霧の11月の夕方、墓地に赤いろうそくの灯りが並ぶ様子を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C030",
+      "category": "events",
+      "slug": "unused-vacation-days-germany",
+      "url": "/germany/ja/events/columns/unused-vacation-days-germany/",
+      "image": "/assets/img/events/unused-vacation-days-germany.webp",
+      "image_alt": "玄関に置かれたスーツケースと冬のコート、12月の休暇の出発前を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C031",
+      "category": "events",
+      "slug": "cancel-contracts-germany",
+      "url": "/germany/ja/events/columns/cancel-contracts-germany/",
+      "image": "/assets/img/events/cancel-contracts-germany.webp",
+      "image_alt": "ソファでスマートフォンを操作する人と、横に置かれたジムのバッグを描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C032",
+      "category": "events",
+      "slug": "job-notice-period-germany",
+      "url": "/germany/ja/events/columns/job-notice-period-germany/",
+      "image": "/assets/img/events/job-notice-period-germany.webp",
+      "image_alt": "机で手紙に万年筆で署名する人と、私物を入れた段ボール箱を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "C033",
+      "category": "events",
+      "slug": "st-martin-day-germany",
+      "url": "/germany/ja/events/columns/st-martin-day-germany/",
+      "image": "/assets/img/events/st-martin-day-germany.webp",
+      "image_alt": "夜の街並みに、丸・星・月の形の色とりどりの紙ランタンが棒の先で灯っている様子を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "E021",
+      "category": "events",
+      "slug": "cologne-christmas-markets-2026-guide",
+      "url": "/germany/ja/events/cologne-christmas-markets-2026-guide/",
+      "image": "/assets/img/events/cologne-christmas-markets-2026-guide.webp",
+      "image_alt": "2011年撮影のケルン大聖堂前クリスマスマーケットの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E022",
+      "category": "events",
+      "slug": "aachen-christmas-market-2026-guide",
+      "url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
+      "image": "/assets/img/events/aachen-christmas-market-2026-guide.webp",
+      "image_alt": "2008年撮影のアーヘンのクリスマスマーケットの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E023",
+      "category": "events",
+      "slug": "nuremberg-christkindlesmarkt-2026-guide",
+      "url": "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
+      "image": "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp",
+      "image_alt": "2023年撮影のニュルンベルクのクリストキントレスマルクトの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E024",
+      "category": "events",
+      "slug": "cologne-museumsnacht-2026-guide",
+      "url": "/germany/ja/events/cologne-museumsnacht-2026-guide/",
+      "image": "/assets/img/events/cologne-museumsnacht-2026-guide.webp",
+      "image_alt": "夜の美術館の展示室で、明かりに照らされた絵画と彫刻を眺める人々を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "E025",
+      "category": "events",
+      "slug": "essen-motor-show-2026-guide",
+      "url": "/germany/ja/events/essen-motor-show-2026-guide/",
+      "image": "/assets/img/events/essen-motor-show-2026-guide.webp",
+      "image_alt": "見本市のホールでスポットライトを浴びるスポーツカーと、それを囲む来場者を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "E026",
+      "category": "events",
+      "slug": "boot-duesseldorf-2027-guide",
+      "url": "/germany/ja/events/boot-duesseldorf-2027-guide/",
+      "image": "/assets/img/events/boot-duesseldorf-2027-guide.webp",
+      "image_alt": "見本市の大きなホールに白いヨットが並び、天井から色とりどりの旗が下がる様子を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "E027",
+      "category": "events",
+      "slug": "cologne-carnival-2026-27-guide",
+      "url": "/germany/ja/events/cologne-carnival-2026-27-guide/",
+      "image": "/assets/img/events/cologne-carnival-2026-27-guide.webp",
+      "image_alt": "ケルン大聖堂の近くで華やかな衣装を着てカーニバルを祝う人々のAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E028",
+      "category": "events",
+      "slug": "duesseldorf-carnival-2026-27-guide",
+      "url": "/germany/ja/events/duesseldorf-carnival-2026-27-guide/",
+      "image": "/assets/img/events/duesseldorf-carnival-2026-27-guide.webp",
+      "image_alt": "2015年撮影のデュッセルドルフ・ケーニヒスアレーの子どもカーニバルの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E030",
+      "category": "events",
+      "slug": "frankfurt-christmas-market-2026-guide",
+      "url": "/germany/ja/events/frankfurt-christmas-market-2026-guide/",
+      "image": "/assets/img/events/frankfurt-christmas-market-2026-guide.webp",
+      "image_alt": "2024年撮影のフランクフルトのクリスマスマーケットの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E031",
+      "category": "events",
+      "slug": "stuttgart-christmas-market-2026-guide",
+      "url": "/germany/ja/events/stuttgart-christmas-market-2026-guide/",
+      "image": "/assets/img/events/stuttgart-christmas-market-2026-guide.webp",
+      "image_alt": "2023年撮影のシュトゥットガルトのクリスマスマーケットの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E032",
+      "category": "events",
+      "slug": "dresden-striezelmarkt-2026-guide",
+      "url": "/germany/ja/events/dresden-striezelmarkt-2026-guide/",
+      "image": "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
+      "image_alt": "2023年撮影のドレスデンのシュトリーツェルマルクトの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E033",
+      "category": "events",
+      "slug": "nrw-christmas-market-day-trips-2026",
+      "url": "/germany/ja/events/nrw-christmas-market-day-trips-2026/",
+      "image": "/assets/img/events/nrw-christmas-market-day-trips-2026.webp",
+      "image_alt": "2013年12月に撮影されたモンシャウの冬の街並みの写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E034",
+      "category": "events",
+      "slug": "nrw-ice-rinks-winter-2026-27",
+      "url": "/germany/ja/events/nrw-ice-rinks-winter-2026-27/",
+      "image": "/assets/img/events/nrw-ice-rinks-winter-2026-27.webp",
+      "image_alt": "冬の街の屋外スケートリンクで家族が滑る様子",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E035",
+      "category": "events",
+      "slug": "munich-christmas-markets-2026-guide",
+      "url": "/germany/ja/events/munich-christmas-markets-2026-guide/",
+      "image": "/assets/img/events/munich-christmas-markets-2026-guide.webp",
+      "image_alt": "2013年撮影のミュンヘンのマリエン広場クリスマスマーケットの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E036",
+      "category": "events",
+      "slug": "berlin-christmas-markets-2026-guide",
+      "url": "/germany/ja/events/berlin-christmas-markets-2026-guide/",
+      "image": "/assets/img/events/berlin-christmas-markets-2026-guide.webp",
+      "image_alt": "2016年撮影のベルリン・ジャンダルメンマルクトのクリスマスマーケットの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E037",
+      "category": "events",
+      "slug": "hamburg-christmas-markets-2026-guide",
+      "url": "/germany/ja/events/hamburg-christmas-markets-2026-guide/",
+      "image": "/assets/img/events/hamburg-christmas-markets-2026-guide.webp",
+      "image_alt": "2010年撮影のハンブルク市庁舎前クリスマスマーケットの実写真",
+      "classification": "declared_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N039",
+      "category": "events",
+      "slug": "rundfunkbeitrag-meldedatenabgleich-2026",
+      "url": "/germany/ja/events/news/rundfunkbeitrag-meldedatenabgleich-2026/",
+      "image": "/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026.webp",
+      "image_alt": "ドイツの自宅に届いた行政通知を読んで確認する人のAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N040",
+      "category": "events",
+      "slug": "euro-7-germany-2026",
+      "url": "/germany/ja/events/news/euro-7-germany-2026/",
+      "image": "/assets/img/events/euro-7-germany-2026.webp",
+      "image_alt": "ドイツの自動車販売店で新車の特徴を相談する二人のAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "N036",
+      "category": "events",
+      "slug": "germany-inflation-october-2026",
+      "url": "/germany/ja/events/news/germany-inflation-october-2026/",
+      "image": "/assets/img/events/germany-inflation-october-2026.webp",
+      "image_alt": "机の上の買い物かごと、上がっていく棒グラフ、レシートを描いた、物価の上昇を表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N037",
+      "category": "events",
+      "slug": "germany-labour-market-october-2026",
+      "url": "/germany/ja/events/news/germany-labour-market-october-2026/",
+      "image": "/assets/img/events/germany-labour-market-october-2026.webp",
+      "image_alt": "求人の紙が貼られた掲示板と、机の上のノートパソコンとかばんを描いた、仕事探しを表したイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "N038",
+      "category": "events",
+      "slug": "thg-quote-2026-deadline-november-15",
+      "url": "/germany/ja/events/news/thg-quote-2026-deadline-november-15/",
+      "image": "/assets/img/events/thg-quote-2026-deadline-november-15.webp",
+      "image_alt": "充電スタンドにつながった電気自動車と、葉のマークが入った証書を描いたイラスト",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "E038",
+      "category": "events",
+      "slug": "duesseldorf-european-week-waste-reduction-2026",
+      "url": "/germany/ja/events/duesseldorf-european-week-waste-reduction-2026/",
+      "image": "/assets/images/events/duesseldorf-waste-reduction-week-2026-hero.webp",
+      "image_alt": "買い物袋、修理道具、図書館の本で資源を大切にする暮らしを示す図解",
+      "classification": "illustration_metadata",
+      "visual_verified": false
+    },
+    {
+      "id": "E039",
+      "category": "events",
+      "slug": "neuss-christmas-markets-2026-guide",
+      "url": "/germany/ja/events/neuss-christmas-markets-2026-guide/",
+      "image": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",
+      "image_alt": "雪の降る夕暮れ、木製の屋台とイルミネーションを楽しむ家族を描いたノイスのクリスマスマーケットのAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "E040",
+      "category": "events",
+      "slug": "christmas-lights-candles-safety-germany",
+      "url": "/germany/ja/events/christmas-lights-candles-safety-germany/",
+      "image": "/assets/img/events/christmas-lights-candles-safety-germany.webp",
+      "image_alt": "LED電飾で彩られたクリスマスツリーと火を消したアドベントリース",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C034",
+      "category": "events",
+      "slug": "german-stollen-guide",
+      "url": "/germany/ja/events/columns/german-stollen-guide/",
+      "image": "/assets/img/events/german-stollen-guide.webp",
+      "image_alt": "粉砂糖をまとったレーズン入りシュトレンと薄切りの断面を描いたAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C081",
+      "category": "events",
+      "slug": "germany-brewery-tours-altbier-koelsch",
+      "url": "/germany/ja/events/columns/germany-brewery-tours-altbier-koelsch/",
+      "image": "/assets/img/events/germany-brewery-tours-altbier-koelsch.webp",
+      "image_alt": "木樽の注ぎ口のそばに並ぶ、濃い琥珀色のアルトと淡い金色のケルシュのイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "E042",
+      "category": "events",
+      "slug": "europe-scenic-marathons",
+      "url": "/germany/ja/events/europe-scenic-marathons/",
+      "image": "/assets/img/events/europe-scenic-marathons.webp",
+      "image_alt": "朝の光が差すアルプスの谷と青い湖を望む山道を、ランナーが進む写実的なイメージ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "E-XMAS-DE-2026",
+      "category": "events",
+      "slug": "germany-christmas-markets-2026",
+      "url": "/germany/ja/events/germany-christmas-markets-2026/",
+      "image": "/assets/img/events/germany-christmas-markets-2026.webp",
+      "image_alt": "アーヘン大聖堂の屋根から見たカッチュホーフと市庁舎（2013年）",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "C-XMAS-SWEETS",
+      "category": "events",
+      "slug": "german-christmas-supermarket-sweets",
+      "url": "/germany/ja/events/columns/german-christmas-supermarket-sweets/",
+      "image": "/assets/img/events/german-christmas-supermarket-sweets.webp",
+      "image_alt": "シナモンやアーモンドと並べた、風車や動物の模様を型押ししたスペクラティウス",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "C-XMAS-FOOD",
+      "category": "events",
+      "slug": "christmas-market-food-guide",
+      "url": "/germany/ja/events/columns/christmas-market-food-guide/",
+      "image": "/assets/img/events/christmas-market-food-guide.webp",
+      "image_alt": "エアフルトのクリスマスマーケットの鉄板で、きつね色に揚がるライベクーヘン",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "C-XMAS-DINNER",
+      "category": "events",
+      "slug": "german-christmas-dinner",
+      "url": "/germany/ja/events/columns/german-christmas-dinner/",
+      "image": "/assets/img/events/german-christmas-dinner.webp",
+      "image_alt": "ガチョウの脚のローストに団子と紫キャベツを添えた一皿",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "C-XMAS-EVE",
+      "category": "events",
+      "slug": "christmas-eve-in-germany",
+      "url": "/germany/ja/events/columns/christmas-eve-in-germany/",
+      "image": "/assets/img/events/christmas-eve-in-germany.webp",
+      "image_alt": "ツリーの前で赤いリボンをかけた贈り物を手にする様子",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "C-XMAS-COMPARE",
+      "category": "events",
+      "slug": "german-japanese-christmas-traditions",
+      "url": "/germany/ja/events/columns/german-japanese-christmas-traditions/",
+      "image": "/assets/img/events/german-japanese-christmas-traditions.webp",
+      "image_alt": "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "E043",
+      "category": "events",
+      "slug": "germany-events-2027",
+      "url": "/germany/ja/events/germany-events-2027/",
+      "image": "/assets/img/events/germany-events-2027.webp",
+      "image_alt": "キール湾を進む大型帆船と多数のヨットを上空から見た様子",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "G001",
+      "category": "learn-german",
+      "slug": "appointment-phrase",
+      "url": "/germany/ja/learn-german/appointment-phrase/",
+      "image": "/assets/img/learn-german/appointment-phrase.webp",
+      "image_alt": "カレンダーを確認しながら電話で予約する女性",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "G002",
+      "category": "learn-german",
+      "slug": "hospital-phrases",
+      "url": "/germany/ja/learn-german/hospital-phrases/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G003",
+      "category": "learn-german",
+      "slug": "work-email-phrases",
+      "url": "/germany/ja/learn-german/work-email-phrases/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G004",
+      "category": "learn-german",
+      "slug": "behoerde-anmeldung-phrases",
+      "url": "/germany/ja/learn-german/behoerde-anmeldung-phrases/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G005",
+      "category": "learn-german",
+      "slug": "landlord-housing-email-phrases",
+      "url": "/germany/ja/learn-german/landlord-housing-email-phrases/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G006",
+      "category": "learn-german",
+      "slug": "kita-school-inquiry-phrases",
+      "url": "/germany/ja/learn-german/kita-school-inquiry-phrases/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G007",
+      "category": "learn-german",
+      "slug": "bank-account-phrases",
+      "url": "/germany/ja/learn-german/bank-account-phrases/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G008",
+      "category": "learn-german",
+      "slug": "health-insurance-phrases",
+      "url": "/germany/ja/learn-german/health-insurance-phrases/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G009",
+      "category": "learn-german",
+      "slug": "shopping-phrases",
+      "url": "/germany/ja/learn-german/shopping-phrases/",
+      "image": "/assets/img/learn-german/shopping-phrases.webp",
+      "image_alt": "スーパーのレジでカード払いをする女性と買い物袋",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "G010",
+      "category": "learn-german",
+      "slug": "parenting-phrases",
+      "url": "/germany/ja/learn-german/parenting-phrases/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G011",
+      "category": "learn-german",
+      "slug": "telephone-phrases",
+      "url": "/germany/ja/learn-german/telephone-phrases/",
+      "image": "",
+      "image_alt": "電話で予約の相談をしながらノートにメモを取り、机にカレンダーを置いた人物の編集イラスト",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G012",
+      "category": "learn-german",
+      "slug": "workplace-conversation-phrases",
+      "url": "/germany/ja/learn-german/workplace-conversation-phrases/",
+      "image": "",
+      "image_alt": "同僚3人がノートとパソコンを置いたテーブルを囲み、仕事の内容を確認する編集イラスト",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G013",
+      "category": "learn-german",
+      "slug": "arrival-german-learning-route",
+      "url": "/germany/ja/learn-german/arrival-german-learning-route/",
+      "image": "/assets/img/placeholders/jconnect-default-card.webp",
+      "image_alt": "German learning route milestones",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G014",
+      "category": "learn-german",
+      "slug": "a1-daily-life-german-route",
+      "url": "/germany/ja/learn-german/a1-daily-life-german-route/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G015",
+      "category": "learn-german",
+      "slug": "job-seeker-german-route",
+      "url": "/germany/ja/learn-german/job-seeker-german-route/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G016",
+      "category": "learn-german",
+      "slug": "parenting-german-route",
+      "url": "/germany/ja/learn-german/parenting-german-route/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G017",
+      "category": "learn-german",
+      "slug": "b1-daily-life-german-route",
+      "url": "/germany/ja/learn-german/b1-daily-life-german-route/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G018",
+      "category": "learn-german",
+      "slug": "b2-work-german-route",
+      "url": "/germany/ja/learn-german/b2-work-german-route/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G019",
+      "category": "learn-german",
+      "slug": "tandem-language-exchange-guide",
+      "url": "/germany/ja/learn-german/tandem-language-exchange-guide/",
+      "image": "/assets/img/placeholders/jconnect-default-card.webp",
+      "image_alt": "German learning resource cards",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G020",
+      "category": "learn-german",
+      "slug": "hellotalk-language-exchange-guide",
+      "url": "/germany/ja/learn-german/hellotalk-language-exchange-guide/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G021",
+      "category": "learn-german",
+      "slug": "dw-nicos-weg-guide",
+      "url": "/germany/ja/learn-german/dw-nicos-weg-guide/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G022",
+      "category": "learn-german",
+      "slug": "duolingo-german-guide",
+      "url": "/germany/ja/learn-german/duolingo-german-guide/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G023",
+      "category": "learn-german",
+      "slug": "zdf-listening-german-guide",
+      "url": "/germany/ja/learn-german/zdf-listening-german-guide/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G024",
+      "category": "learn-german",
+      "slug": "vhs-german-course-guide",
+      "url": "/germany/ja/learn-german/vhs-german-course-guide/",
+      "image": "",
+      "image_alt": "",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G025",
+      "category": "learn-german",
+      "slug": "german-news-reading-guide",
+      "url": "/germany/ja/learn-german/german-news-reading-guide/",
+      "image": "/assets/img/placeholders/jconnect-default-card.webp",
+      "image_alt": "ニュース記事を使ったドイツ語読解練習",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G026",
+      "category": "learn-german",
+      "slug": "travel-german-phrases",
+      "url": "/germany/ja/learn-german/travel-german-phrases/",
+      "image": "/assets/img/learn-german/travel-german-phrases.webp",
+      "image_alt": "ホテルの受付で地図を指して道を尋ねる旅行者",
+      "classification": "requires_visual_review",
+      "visual_verified": false
+    },
+    {
+      "id": "G027",
+      "category": "learn-german",
+      "slug": "auslaenderbehoerde-residence-phrases",
+      "url": "/germany/ja/learn-german/auslaenderbehoerde-residence-phrases/",
+      "image": "",
+      "image_alt": "外国人局の窓口でパスポートと滞在許可申請書を確認しながら話す様子",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G028",
+      "category": "learn-german",
+      "slug": "pharmacy-prescription-phrases",
+      "url": "/germany/ja/learn-german/pharmacy-prescription-phrases/",
+      "image": "",
+      "image_alt": "ドイツの薬局で電子健康保険証を提示し薬剤師から薬の説明を受ける様子",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G029",
+      "category": "learn-german",
+      "slug": "utilities-internet-contract-phrases",
+      "url": "/germany/ja/learn-german/utilities-internet-contract-phrases/",
+      "image": "",
+      "image_alt": "新居の電気メーター番号とインターネット契約書を見ながらカスタマーサービスへ電話する様子",
+      "classification": "missing_or_placeholder",
+      "visual_verified": false
+    },
+    {
+      "id": "G030",
+      "category": "learn-german",
+      "slug": "christmas-new-year-greetings",
+      "url": "/germany/ja/learn-german/christmas-new-year-greetings/",
+      "image": "/assets/img/learn-german/christmas-new-year-greetings.webp",
+      "image_alt": "クリスマスの飾りがある机でドイツ語のグリーティングカードを書く人のAI生成イメージ",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "G031",
+      "category": "learn-german",
+      "slug": "cafe-restaurant-phrases",
+      "url": "/germany/ja/learn-german/cafe-restaurant-phrases/",
+      "image": "/assets/img/learn-german/cafe-restaurant-phrases.webp",
+      "image_alt": "カフェのカウンターで飲み物を注文する客と店員を描いたAI生成イラスト",
+      "classification": "declared_ai_photo",
+      "visual_verified": false
+    }
+  ]
+}

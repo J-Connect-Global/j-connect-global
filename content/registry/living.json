@@ -397,7 +397,8 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-01"
     },
-    "image_alt": "デュッセルドルフ観光ガイドの記事イメージ"
+    "image_alt": "デュッセルドルフ観光ガイドの記事イメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T002",
@@ -464,7 +465,8 @@
       "last_reviewed_at": "2026-07-22",
       "next_review_due": "2026-09-15"
     },
-    "image_alt": "ケルン観光ガイドの記事イメージ"
+    "image_alt": "ケルン観光ガイドの記事イメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T003",
@@ -530,7 +532,8 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_alt": "アーヘン日帰り旅行の記事イメージ"
+    "image_alt": "アーヘン日帰り旅行の記事イメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T-THERME",
@@ -642,7 +645,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "ストラスブール",
@@ -702,7 +705,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-09-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T005",
@@ -715,7 +719,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "ライン川",
@@ -771,7 +775,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-09-01"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T006",
@@ -840,7 +845,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-09-30"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T007",
@@ -905,7 +911,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-01"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T008",
@@ -970,7 +977,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-09-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T009",
@@ -1040,7 +1048,8 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-01"
     },
-    "image_alt": "アムステルダム週末旅行の記事イメージ"
+    "image_alt": "アムステルダム週末旅行の記事イメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T010",
@@ -1100,7 +1109,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T011",
@@ -1172,8 +1182,9 @@
     },
     "hero_image": "/assets/images/living/berlin-weekend-route.svg",
     "hero_image_alt": "Berlin HbfからMitte主要スポットを回る週末旅行ルート図",
-    "hero_image_caption": "初回ベルリンは、Berlin HbfからMitteの歴史スポットを線でつなぐと移動が読みやすくなります。",
-    "image_alt": "ベルリン週末旅行の記事イメージ"
+    "hero_image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "ベルリン週末旅行の記事イメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T012",
@@ -1253,7 +1264,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-22",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T013",
@@ -1266,7 +1278,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "ブリュッセル",
@@ -1309,7 +1321,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T014",
@@ -1369,7 +1382,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T015",
@@ -1429,7 +1443,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T016",
@@ -1489,7 +1504,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T017",
@@ -1549,7 +1565,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T018",
@@ -1562,7 +1579,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "ワルシャワ",
@@ -1609,7 +1626,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T019",
@@ -1669,7 +1687,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T020",
@@ -1682,7 +1701,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "プラハ",
@@ -1729,7 +1748,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
   {
     "id": "T021",
@@ -1816,7 +1836,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-11-29",
     "tags": [
       "デュッセルドルフ",
@@ -1948,7 +1968,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-11-07",
       "next_review_due": "2026-12-15"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L004",
@@ -2013,7 +2034,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-11-16",
       "next_review_due": "2027-02-16"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L005",
@@ -2072,7 +2094,8 @@
       "last_reviewed_at": "2026-10-17",
       "next_review_due": "2027-01-17"
     },
-    "image_alt": "ドイツの賃貸応募に使う信用証明と自己確認用データの違いを示す図"
+    "image_alt": "ドイツの賃貸応募に使う信用証明と自己確認用データの違いを示す図",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L006",
@@ -2133,7 +2156,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-11-15",
       "next_review_due": "2027-04-17"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L007",
@@ -2195,7 +2219,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-08-31",
       "next_review_due": "2026-11-30"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L008",
@@ -2261,7 +2286,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-11-15",
       "next_review_due": "2027-02-14"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L009",
@@ -2332,7 +2358,8 @@
       "next_review_due": "2027-02-14"
     },
     "image_url": "/assets/images/living/childcare-first-visit-editorial-v1.webp",
-    "image_alt": "保育施設を家族で訪れ、保育者と子どもの様子を確認するイメージ"
+    "image_alt": "保育施設を家族で訪れ、保育者と子どもの様子を確認するイメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L010",
@@ -2407,7 +2434,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-10-17",
       "next_review_due": "2027-01-17"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L001",
@@ -2488,7 +2516,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-11-16",
       "next_review_due": "2027-02-16"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L002",
@@ -2532,7 +2561,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-08-31",
       "next_review_due": "2026-11-30"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L003",
@@ -2598,7 +2628,8 @@
       "next_review_due": "2027-01-15"
     },
     "image_url": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
-    "image_alt": "ドイツの診療所で保険と受診について受付に確認するイメージ"
+    "image_alt": "ドイツの診療所で保険と受診について受付に確認するイメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L031",
@@ -2655,7 +2686,8 @@
       "last_reviewed_at": "2026-08-30",
       "next_review_due": "2027-02-28"
     },
-    "hero_image": "/assets/images/living/football-viewing-culture-editorial-v1.webp"
+    "hero_image": "/assets/images/living/football-viewing-culture-editorial-v1.webp",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L040",
@@ -2671,7 +2703,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-05",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-08-30",
     "tags": [
       "野鳥",
@@ -2718,7 +2750,8 @@
       "last_reviewed_at": "2026-08-30",
       "next_review_due": "2027-02-28"
     },
-    "hero_image": "/assets/img/living/germany-wild-birds/germany-wild-birds-hero.webp"
+    "hero_image": "/assets/img/living/germany-wild-birds/germany-wild-birds-hero.webp",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の観察写真ではありません。"
   },
   {
     "id": "L039",
@@ -2746,7 +2779,7 @@
       "切符",
       "遅延"
     ],
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-11-30",
     "related_articles": [
       "cologne-city-guide",
       "duesseldorf-city-guide",
@@ -2873,7 +2906,8 @@
       "last_reviewed_at": "2026-08-30",
       "next_review_due": "2026-11-30"
     },
-    "image_alt": "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民"
+    "image_alt": "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L035",
@@ -2941,7 +2975,8 @@
       "last_reviewed_at": "2026-08-30",
       "next_review_due": "2026-11-30"
     },
-    "image_alt": "ドイツの診療所で受付に健康保険証を提示する日本人の患者"
+    "image_alt": "ドイツの診療所で受付に健康保険証を提示する日本人の患者",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L036",
@@ -3007,7 +3042,8 @@
       "last_reviewed_at": "2026-08-30",
       "next_review_due": "2026-12-01"
     },
-    "image_alt": "ドイツの新居で電気メーターと契約書を確認する日本人の夫婦"
+    "image_alt": "ドイツの新居で電気メーターと契約書を確認する日本人の夫婦",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L044",
@@ -6609,7 +6645,8 @@
       }
     ],
     "image": "/assets/img/living/germany-import-fees-japan-packages-2026.webp",
-    "image_alt": "日本からドイツへ届く段ボール箱と税関書類を示すイラスト"
+    "image_alt": "日本からドイツへ届く段ボール箱と税関書類を示すイラスト",
+    "image_caption": "図解：J-Connect編集部制作。制度の概要を説明するイラストです。"
   },
   {
     "id": "L094",
@@ -6676,7 +6713,8 @@
       }
     ],
     "image": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
-    "image_alt": "スマートフォンの画面にデジタル身分証と安全確認のマークを表示したイラスト"
+    "image_alt": "スマートフォンの画面にデジタル身分証と安全確認のマークを表示したイラスト",
+    "image_caption": "図解：J-Connect編集部制作。制度の概要を説明するイラストです。"
   },
   {
     "id": "L095",
@@ -6921,7 +6959,8 @@
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",
-    "image_alt": "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ"
+    "image_alt": "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L111",
@@ -6983,7 +7022,8 @@
       }
     ],
     "image_url": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
-    "image_alt": "机の上で書類とパスポートを確認するイメージ"
+    "image_alt": "机の上で書類とパスポートを確認するイメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L112",
@@ -7044,7 +7084,8 @@
       }
     ],
     "image_url": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
-    "image_alt": "机の上で税務書類を確認するイメージ"
+    "image_alt": "机の上で税務書類を確認するイメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L113",
@@ -7101,7 +7142,8 @@
       }
     ],
     "image_url": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
-    "image_alt": "ドイツの診療所の受付で確認するイメージ"
+    "image_alt": "ドイツの診療所の受付で確認するイメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L114",
@@ -7159,7 +7201,8 @@
       }
     ],
     "image_url": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
-    "image_alt": "ドイツの診療所の受付で予約を確認するイメージ"
+    "image_alt": "ドイツの診療所の受付で予約を確認するイメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L115",
@@ -7209,7 +7252,8 @@
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",
-    "image_alt": "赤ちゃんの衣類と靴下を机に並べたイメージ"
+    "image_alt": "赤ちゃんの衣類と靴下を机に並べたイメージ",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L116",
@@ -7401,7 +7445,8 @@
     "image": "/assets/images/living/first-month-checklist.webp",
     "image_alt": "住居、住民登録、保険、銀行、通信、交通に使うものを順に並べた机",
     "image_url": "/assets/images/living/first-month-checklist.webp",
-    "home_order": 999
+    "home_order": 999,
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L135",
@@ -7673,7 +7718,7 @@
       "食文化",
       "買い物"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-11-30",
     "related_articles": [
       "germany-bread-guide",
       "duesseldorf-city-guide",

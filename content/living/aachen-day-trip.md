@@ -27,6 +27,7 @@ official_sources:
     url: "https://www.aseag.de/mova-app"
   - title: "ASEAG：路線・停留所図"
     url: "https://www.aseag.de/service/downloads/plaene"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # アーヘン日帰り観光｜皇帝の都の歴史と名物菓子を味わう

@@ -35,6 +35,7 @@ official_sources:
     url: "https://www.duesseldorf.de/einwohnerangelegenheiten/meldeangelegenheiten/informationen-zur-meldepflicht"
   - title: "連邦住民登録法第54条：過料"
     url: "https://www.gesetze-im-internet.de/bmg/__54.html"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツの住民登録（Anmeldung）｜入居後2週間の期限・必要書類・予約が取れないとき

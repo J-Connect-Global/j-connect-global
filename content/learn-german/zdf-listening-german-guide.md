@@ -10,6 +10,7 @@ published_at: "2026-06-20"
 last_verified: "2026-07-16"
 tags: ["ZDF","リスニング","B1"]
 canonical_url: "/germany/ja/learn-german/zdf-listening-german-guide/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ZDFでドイツ語リスニングを鍛える方法

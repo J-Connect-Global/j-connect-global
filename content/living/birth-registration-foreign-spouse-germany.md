@@ -29,6 +29,7 @@ official_sources:
     url: "https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer"
   - title: "在デュッセルドルフ日本国総領事館：出生届"
     url: "https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 外国籍の配偶者がいる場合の出生届（ドイツ）｜必要書類・認定翻訳・アポスティーユの要否【2026年版】

@@ -13,6 +13,7 @@ last_verified: "2026-08-31"
 next_review: "2026-11-30"
 canonical_url: "/germany/ja/living/germany-first-30-days/"
 related_articles: ["anmeldung-guide","health-insurance-guide","bank-account-germany","tax-id-steuernummer-steuerklasse","residence-permit-renewal-germany","moving-checklist-germany"]
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツ移住後の手続きチェックリスト｜最初の30日にすること

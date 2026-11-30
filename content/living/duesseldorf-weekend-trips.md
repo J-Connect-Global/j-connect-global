@@ -8,7 +8,7 @@ summary: "デュッセルドルフから車・鉄道で行ける週末旅行先3
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-11-29"
 canonical_url: "/germany/ja/living/duesseldorf-weekend-trips/"
 image: "/assets/img/living/duesseldorf-weekend-trips.webp"
@@ -136,6 +136,8 @@ official_sources:
 - **現地予算と予約**　大人1人1日€20〜40。大人€5、18歳未満は証明書提示で無料。通常シーズンは4〜11月、入場枠は正時。10人以上は事前連絡。
 - **現地の目印**　Museum Rotes Haus、Laufenstraße 10、Monschau。[施設・観光局の公式案内](https://rotes-haus-monschau.de/besucherinfos/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20Rotes%20Haus%E3%80%81Laufenstra%C3%9Fe%2010%E3%80%81Monschau%20%E3%83%89%E3%82%A4%E3%83%84)
 
+![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（撮影：J-Connect編集部）")
+
 ### フェンロー（Venlo）
 
 駅の向かいのリンブルフ博物館で州の歴史に触れ、昼食後にMarktの市庁舎からマース河岸まで歩く。帰りの買い物は駅へ戻る途中にまとめる。
@@ -227,6 +229,8 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **現地予算と予約**　大人1人1日€25〜55。通常の城内ガイドは約40分、予約不要。大人は2026年€10、2027年€12。冬季・催事日は最終見学時刻や実施言語を確認。
 - **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
 
+![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（撮影：J-Connect編集部）")
+
 ### ベルンカステル＝クース｜モーゼルのワイン産地
 
 初日はBernkastelのMarktplatzで木組みの町並みを見て、橋を渡りKuesのワインを味わう。翌朝は川岸からブドウ畑の斜面を眺める。
@@ -254,6 +258,8 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **現地予算と予約**　大人1人1日€25～60。博物館公式のTicketsへ。中央駅からの列車はNSで別途乗車券と時刻を確認。
 - **現地の目印**　Spoorwegmuseum, Maliebaanstation 16, Utrecht。[施設・観光局の公式案内](https://www.spoorwegmuseum.nl/en/visit/visitor-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Spoorwegmuseum%2C%20Maliebaanstation%2016%2C%20Utrecht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
+![ユトレヒトの運河沿いにある水辺の低いテラスと建物](/assets/images/living/utrecht-oudegracht-canal-editorial-photo.webp "ユトレヒトの旧運河オウデグラハト（撮影：J-Connect編集部）")
+
 ### デルフト（Delft）
 
 初日はMarktと旧市街の運河を巡り、翌日は中心部の南にあるRoyal Delftへ。街中の土産店で見た青い模様と工房の絵付けを見比べる。
@@ -262,6 +268,8 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **おすすめの季節・子連れ**　春～秋。工房見学は通年向き。絵付け体験を組み込むなら年齢条件と所要時間を予約画面で確認。駅から工房まではトラムやバスを使い、帰り道で歩く距離を減らせる。
 - **現地予算と予約**　大人1人1日€25～55。公式Book your ticketから購入。通常の見学は大人€17.50。体験は別枠で空きと料金を確認。
 - **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+
+![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（撮影：J-Connect編集部）")
 
 ### ブリュッセル（Bruxelles / Brussel）
 

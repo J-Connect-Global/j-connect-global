@@ -29,6 +29,7 @@ official_sources:
     url: "https://www.rijksmuseum.nl/en/tickets/articles"
   - title: "I amsterdam：自転車利用"
     url: "https://www.iamsterdam.com/en/travel-stay/getting-around/cycling-in-amsterdam"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # アムステルダム週末旅行｜運河都市の成り立ちと市民文化を歩く
@@ -74,6 +75,8 @@ official_sources:
 アムステルダムの自転車の多さは、単なる国民性ではなく、道路空間を自動車中心から組み替えてきた政策と市民運動の結果です。自転車専用の信号、立体的な駐輪施設、鉄道との接続を見ると、移動手段が都市の暮らし方を変えることが分かります。
 
 旅行者は、自転車道を歩道の延長として扱わないことが大切です。実際に借りるかどうかより、駅前や交差点で人の流れを数分観察すると、歩行者、自転車、路面電車、自動車がどう空間を分けているかを理解できます。
+
+![運河沿いに停められた自転車と花、運河住宅](/assets/images/living/amsterdam-canal-bicycles-editorial-photo.webp "運河沿いの自転車とアムステルダムの街並み（撮影：J-Connect編集部）")
 
 ## 一泊二日なら、二つの物語に分ける
 

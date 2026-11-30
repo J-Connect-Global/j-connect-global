@@ -27,6 +27,7 @@ official_sources:
     url: "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
   - title: "Düsseldorf市：環境ゾーン"
     url: "https://www.duesseldorf.de/kfz/feinstaub/faq-und-rechtliches"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方
@@ -53,6 +54,8 @@ official_sources:
 
 ![ケーニヒスアレーの運河と両側の並木](/assets/images/living/duesseldorf-koenigsallee-canal-editorial-photo.webp "ケーニヒスアレーの運河と並木道（撮影：J-Connect編集部）")
 
+![デュッセルドルフの曲線的なケーボーゲンの建築](/assets/images/living/duesseldorf-koe-bogen-architecture-editorial-photo.webp "中心街のケーボーゲンの建築（撮影：J-Connect編集部）")
+
 ## 旧市街は「世界一長いバー」以上のもの
 
 旧市街は飲食店の密集で有名ですが、市庁舎、聖ランベルトゥス教会、芸術施設、細い路地が重なる歴史地区です。昼は建築と市場、夕方以降は社交の場所というように、時間帯で表情が変わります。
@@ -60,6 +63,8 @@ official_sources:
 地元の濃色ビール、アルトビール（Altbier）は、ケルンの淡色ビールと対照的な地域文化です。どちらが優れているかを競う冗談も、近隣都市の強い地域意識を示します。飲酒しない人も、食堂の活気や地元料理から同じ文化を感じられます。
 
 美術に関心がある人は、旧市街の美術館やノルトライン＝ヴェストファーレン州の美術コレクションを一館選びます。デュッセルドルフは美術大学を中心に現代美術と写真の重要な拠点で、買物とビールだけでは街の半分しか見えません。
+
+![デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会](/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp "旧市街の城塔と聖ランベルトゥス教会（撮影：J-Connect編集部）")
 
 ## ライン川の遊歩道が街を水辺へ戻した
 

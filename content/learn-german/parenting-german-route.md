@@ -10,6 +10,7 @@ published_at: "2026-06-20"
 last_verified: "2026-07-16"
 tags: ["子育て","Kita","A2"]
 canonical_url: "/germany/ja/learn-german/parenting-german-route/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 子育て世帯向けドイツ語ルート

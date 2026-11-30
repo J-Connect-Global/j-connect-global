@@ -32,6 +32,7 @@ official_sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2152"
   - title: "ドイツ税関：郵便・通販荷物と贈り物の案内"
     url: "https://www.zoll.de/SharedDocs/Downloads/DE/Publikation/Broschuere/Reise-Post/faltblatt_zoll_post_internethandel.pdf?__blob=publicationFile&v=4"
+image_caption: "図解：J-Connect編集部制作。制度の概要を説明するイラストです。"
 ---
 
 # 日本からドイツに届く荷物の関税は？2026年11月の2ユーロ手数料と3ユーロ定額関税

@@ -14,6 +14,7 @@ status: "published"
 published: true
 canonical_url: "/germany/ja/events/bonn-japanese-film-festival/"
 official_url: ""
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ボンで日本映画に出会う｜上映会から文化を読む楽しみ方

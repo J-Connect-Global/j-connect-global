@@ -26,6 +26,7 @@ official_sources:
     url: "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
   - title: "Rheinbahn：路線図"
     url: "https://www.rheinbahn.de/fahren/verbindungen/netzplaene"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # 子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ

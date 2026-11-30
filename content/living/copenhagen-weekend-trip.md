@@ -24,6 +24,7 @@ official_sources:
     url: "https://www.tivoli.dk/en/practical-information"
   - title: "Designmuseum Danmark - Accessibility"
     url: "https://designmuseum.dk/en/accessibility/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # コペンハーゲン週末旅行｜港町の歴史と北欧デザインを巡る
@@ -56,11 +57,15 @@ official_sources:
 
 近くのフレデリク教会や港の軸線まで見ると、十八世紀の都市計画が王権、宗教、海を一つの景観に組み込んだことが分かります。現代デンマークの平等な社会像と王室の継続が共存する点も、この国を考える手がかりです。
 
+![アマリエンボー宮殿の広場と奥に見える大理石教会](/assets/images/living/copenhagen-amalienborg-square-editorial-photo.webp "アマリエンボー宮殿の広場から望む大理石教会（撮影：J-Connect編集部）")
+
 ## デザインは高級家具だけではない
 
 デンマークのデザインは、椅子や照明の美しさで知られますが、本来は日常を使いやすくする社会的な発想と結び付いています。素材、身体への負担、量産、公共施設での使われ方まで見ると、形の簡潔さが単なる流行ではないことが分かります。
 
 デザイン博物館では、工芸から近代家具、服飾までを通して、誰の生活を良くするデザインなのかを考えられます。美しい物を撮るだけでなく、座り方、手触り、修理しやすさ、長く使う発想に注目すると、街のベンチや駅の案内にも同じ思想を見つけられます。
+
+![波線模様と街路灯のあるスーペルキレン公園](/assets/images/living/copenhagen-superkilen-black-square-editorial-photo.webp "ノアブロの公共空間スーペルキレン（撮影：J-Connect編集部）")
 
 ## クリスチャンハウンに残る計画都市と対抗文化
 

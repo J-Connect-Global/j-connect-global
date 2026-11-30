@@ -34,6 +34,7 @@ official_sources:
     url: "https://www.uebersee-museum.de/en/visit-us/plan-your-visit/entrance-and-opening/"
   - title: "Bremen Umweltzone"
     url: "https://umwelt.bremen.de/umwelt/luft/luftreinhalteplanung/umweltzone-bremen-24570"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ブレーメン週末旅行｜ハンザ都市の歴史とシュノーア地区を歩く

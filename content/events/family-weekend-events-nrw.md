@@ -15,6 +15,7 @@ published: true
 canonical_url: "/germany/ja/events/family-weekend-events-nrw/"
 official_url: ""
 related_articles: ["cologne-flea-market", "kommern-saint-martin-2026-guide", "german-bread-culture", "cologne-museumsnacht-2026-guide"]
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # NRWの週末を家族で楽しむ｜子どもと地域文化に出会うイベント選び

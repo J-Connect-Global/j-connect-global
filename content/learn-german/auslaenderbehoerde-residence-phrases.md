@@ -18,6 +18,7 @@ official_sources:
     url: "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/eAufenthaltstitel/eaufenthaltstitel-node.html"
   - title: "連邦法務省：滞在法第81条"
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 外国人局で使うドイツ語｜滞在許可・更新・Fiktionsbescheinigungのフレーズ

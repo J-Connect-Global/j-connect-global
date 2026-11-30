@@ -24,6 +24,7 @@ official_sources:
     url: "https://wawel.krakow.pl/en/accessibility"
   - title: "Museum of Krakow - Rynek Underground visiting rules"
     url: "https://muzeumkrakowa.pl/en/branches/visiting-rules-for-the-permanent-exhibition-traces-of-krakows-european-identity-at-the-rynek-underground-branch"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # クラクフ1泊2日｜中央市場・ヴァヴェル城・旧ユダヤ人街を歩く
@@ -44,6 +45,8 @@ official_sources:
 
 地下博物館では、市場の下に残る道路、墓地、商業の痕跡から、現在の広場より古い都市の層を見られます。地上の建物を見た後に入ると、街が地面の上へ何度も積み重なったことを実感できます。
 
+![クラクフの中央市場広場に建つ織物会館](/assets/images/living/krakow-cloth-hall-market-editorial-photo.webp "中央市場広場にある織物会館（撮影：J-Connect編集部）")
+
 ## 王の丘でポーランドの物語を見る
 
 ヴァヴェルの丘には王城と大聖堂があり、王の居所、戴冠、埋葬が同じ場所に重なります。ポーランドが分割され国家を失った時代にも、この丘は文化と歴史の連続性を示す象徴でした。
@@ -53,6 +56,8 @@ official_sources:
 丘の竜の伝説は、子ども向けの物語であると同時に、都市が古い地形と想像力を結び付けてきた例です。国家の大きな歴史だけでなく、伝説が世代を越えて共有される仕組みにも目を向けられます。
 
 ![花壇越しに見えるクラクフのヴァヴェル城と聖堂](/assets/images/living/krakow-wawel-castle-garden-editorial-photo.webp "庭園から望むヴァヴェルの建物群（撮影：J-Connect編集部）")
+
+![ヴィスワ川の向こうに立つヴァヴェル城と丘](/assets/images/living/krakow-wawel-vistula-editorial-photo.webp "ヴィスワ川から望むヴァヴェル城（撮影：J-Connect編集部）")
 
 ## カジミエシュを「雰囲気」で消費しない
 

@@ -26,6 +26,7 @@ official_sources:
     url: "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle"
   - title: "連邦健康情報ポータル：ePAの管理とアクセス"
     url: "https://gesund.bund.de/wie-verwalte-ich-meine-epa"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツの健康保険｜公的保険と民間保険をどう選ぶか

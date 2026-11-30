@@ -8,7 +8,7 @@ summary: "プラハを、王都、宗教改革、多民族社会、国民文化�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/prague-weekend-trip/"
@@ -24,6 +24,7 @@ official_sources:
     url: "https://www.dpp.cz/en/fares/cashless-payment-of-fare"
   - title: "Prague City Tourism - Lesser Town Bridge Towers"
     url: "https://prague.eu/en/objevujte/lesser-town-bridge-towers-malostranske-mostecke-veze"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # プラハ1泊2日｜王都の建築と市民文化をヴルタヴァ川沿いに歩く
@@ -61,6 +62,10 @@ official_sources:
 プラハ城は、王宮、大聖堂、教会、庭園、官庁が集まる複合地区です。何世紀にもわたり増築され、ボヘミア王、神聖ローマ皇帝、現在の国家を象徴してきました。遠くから見える大聖堂の尖塔も、完成まで長い時間を要し、各時代が「過去らしさ」を加えています。
 
 すべての有料区域を回るより、大聖堂、旧王宮、修道院など関心を一つ決めます。建物間の広場や眺望からは、城が丘の上で市民都市を見下ろす配置も理解できます。
+
+![川向こうからプラハ城と赤い屋根の旧市街を望む](/assets/images/living/prague-castle-city-panorama-editorial-photo.webp "ヴルタヴァ川の向こうに広がるプラハ城周辺（撮影：J-Connect編集部）")
+
+![聖ヴィート大聖堂の彫刻のある正面とバラ窓](/assets/images/living/prague-st-vitus-cathedral-editorial-photo.webp "プラハ城内の聖ヴィート大聖堂（撮影：J-Connect編集部）")
 
 ## マラー・ストラナで城下の生活を見る
 

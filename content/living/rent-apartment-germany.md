@@ -26,6 +26,7 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/bmg/__19.html"
   - title: "デュッセルドルフ市：市内転居の住所変更"
     url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツの賃貸・家探し｜必要書類・内見・契約・敷金

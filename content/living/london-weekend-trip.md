@@ -24,6 +24,7 @@ official_sources:
     url: "https://www.visitlondon.com/things-to-do/london-areas/south-bank/things-to-do/sightseeing"
   - title: "British Museum - Accessibility"
     url: "https://www.britishmuseum.org/visit/accessibility-museum"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ロンドン1泊2日｜ウェストミンスターと南岸から都市を読む

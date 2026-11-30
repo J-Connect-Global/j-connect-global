@@ -10,6 +10,7 @@ published_at: "2026-06-20"
 last_verified: "2026-07-16"
 tags: ["Tandem","言語交換","会話"]
 canonical_url: "/germany/ja/learn-german/tandem-language-exchange-guide/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # Tandemとは？ドイツ語会話練習に使える言語交換アプリ

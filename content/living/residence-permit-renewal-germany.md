@@ -31,6 +31,7 @@ official_sources:
     url: "https://www.make-it-in-germany.com/en/visa-residence"
   - title: "ベルリン州公式サービス：審査中であることを示す証明"
     url: "https://service.berlin.de/dienstleistung/326233/en/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツの滞在許可を申請・更新する方法｜期限、必要書類、審査中の証明（Fiktionsbescheinigung）

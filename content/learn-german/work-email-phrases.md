@@ -10,6 +10,7 @@ published_at: "2026-06-07"
 last_verified: "2026-07-16"
 tags: ["仕事","メール","B1"]
 canonical_url: "/germany/ja/learn-german/work-email-phrases/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ビジネスメールで使う丁寧なドイツ語表現

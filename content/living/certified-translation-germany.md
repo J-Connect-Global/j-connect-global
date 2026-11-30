@@ -25,6 +25,7 @@ official_sources:
     url: "https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer"
   - title: "州司法当局の通訳・翻訳者データベース"
     url: "https://www.justiz-dolmetscher.de/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツで認定翻訳（beglaubigte Übersetzung）を頼む｜翻訳者の探し方・見積もり依頼のメール文例【2026年版】

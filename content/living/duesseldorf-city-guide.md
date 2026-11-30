@@ -9,7 +9,7 @@ summary: "デュッセルドルフを日本人街、ケーニヒスアレー、�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-01"
 canonical_url: "/germany/ja/living/duesseldorf-city-guide/"
@@ -53,6 +53,8 @@ official_sources:
 
 店へ入らなくても、運河の両側で建物、歩行者、交通の雰囲気がどう違うかを見られます。消費の象徴であると同時に、市が自らを国際的で洗練された都市として見せる舞台です。
 
+![ケーニヒスアレーの運河と両側の並木](/assets/images/living/duesseldorf-koenigsallee-canal-editorial-photo.webp "ケーニヒスアレーの運河と並木道（撮影：J-Connect編集部）")
+
 ## 旧市街は「世界一長いバー」以上のもの
 
 旧市街は飲食店の密集で有名ですが、市庁舎、聖ランベルトゥス教会、芸術施設、細い路地が重なる歴史地区です。昼は建築と市場、夕方以降は社交の場所というように、時間帯で表情が変わります。
@@ -66,6 +68,8 @@ official_sources:
 現在のライン川沿いは広い歩行空間ですが、かつては自動車交通が川と旧市街を分断していました。道路を地下化し、地上を遊歩道へ変えたことで、市民が再び水辺へ集まるようになりました。
 
 階段に座る人、散歩する家族、船を待つ旅行者を眺めると、都市計画が日常の行動をどう変えるかが分かります。対岸やメディア港まで足を伸ばさなくても、川辺から旧市街を振り返るだけで、デュッセルドルフの現代的な顔が見えます。
+
+![ライン川沿いの遊歩道と遠くに見える観覧車](/assets/images/living/duesseldorf-rhine-promenade-editorial-photo.webp "ライン川沿いの遊歩道と旧市街方面の眺め（撮影：J-Connect編集部）")
 
 ## 日本とのつながりを一日でどう見るか
 

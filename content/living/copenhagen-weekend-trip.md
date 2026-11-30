@@ -8,7 +8,7 @@ summary: "コペンハーゲンを、海運、王室、市民生活、デザイ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/copenhagen-weekend-trip/"
@@ -47,6 +47,8 @@ official_sources:
 カラフルな家と木造船で知られるニューハウンは、もともと王の広場と港を結ぶ実用的な運河でした。船員、宿、酒場が集まる労働の場所で、童話作家アンデルセンも複数の家に暮らしました。現在の飲食店街は、荒れた港湾地区が観光と保存の空間へ変わった姿です。
 
 建物の色だけでなく、運河の幅、荷を上げた倉庫、船と道路の近さを見ると、都市が海から物を受け取っていた構造が分かります。混雑する岸辺を離れ、橋から両側を眺めると、港の奥行きをつかみやすくなります。
+
+![ニューハウンのカラフルな建物と係留された船](/assets/images/living/copenhagen-nyhavn-harbor-editorial-photo.webp "ニューハウンの運河と色とりどりの港の建物（撮影：J-Connect編集部）")
 
 ## 王宮の広場にある四つの同じ建物
 

@@ -9,7 +9,7 @@ summary: "アムステルダムを、運河、商業、市民の住まい、美�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-01"
 canonical_url: "/germany/ja/living/amsterdam-weekend-trip/"
@@ -52,6 +52,8 @@ official_sources:
 細長い運河住宅は、間口の狭い敷地を奥へ使うつくりです。急な階段では大きな家具を運びにくいため、上部の梁と滑車を使って窓から荷物を上げる習慣が生まれました。建物を見上げると、装飾的な破風とともにその梁が残っています。
 
 同じように見える外壁にも、階段形、鐘形、首形など時代ごとの輪郭があります。豪華な正面の裏に倉庫や中庭が隠れ、商売と家庭が近接していたことも特徴です。運河クルーズに乗る場合は建物全体を、水辺を歩く場合は玄関、窓、橋との距離を観察すると、同じ地区を二つの縮尺で楽しめます。
+
+![運河に沿って並ぶアムステルダムの住宅と水面](/assets/images/living/amsterdam-canal-houses-editorial-photo.webp "運河沿いに並ぶアムステルダムの住宅（撮影：J-Connect編集部）")
 
 ## 美術館で「黄金時代」を問い直す
 

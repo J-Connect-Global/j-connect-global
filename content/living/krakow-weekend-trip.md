@@ -8,7 +8,7 @@ summary: "クラクフを、王都、中世の市場、大学文化、ユダヤ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/krakow-weekend-trip/"
@@ -51,6 +51,8 @@ official_sources:
 城内には複数の展示があり、すべてを見る必要はありません。王の居室、工芸、宝物、建築など関心を一つ選びます。中庭ではイタリア・ルネサンスの影響が見られ、ポーランドが東西ヨーロッパの文化を受け入れた王国だったことが分かります。
 
 丘の竜の伝説は、子ども向けの物語であると同時に、都市が古い地形と想像力を結び付けてきた例です。国家の大きな歴史だけでなく、伝説が世代を越えて共有される仕組みにも目を向けられます。
+
+![花壇越しに見えるクラクフのヴァヴェル城と聖堂](/assets/images/living/krakow-wawel-castle-garden-editorial-photo.webp "庭園から望むヴァヴェルの建物群（撮影：J-Connect編集部）")
 
 ## カジミエシュを「雰囲気」で消費しない
 

@@ -343,7 +343,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "デュッセルドルフ",
@@ -410,7 +410,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-22",
     "tags": [
       "ケルン",
@@ -477,7 +477,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "アーヘン",
@@ -983,7 +983,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "アムステルダム",
@@ -1113,7 +1113,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "ベルリン",
@@ -1502,7 +1502,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "コペンハーゲン",
@@ -1622,7 +1622,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-07-19",
     "tags": [
       "クラクフ",

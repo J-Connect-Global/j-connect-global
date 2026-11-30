@@ -26,7 +26,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-11-23"
+updated_at: "2026-11-30"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/aachen-christmas-market-2026-guide/"
 official_url: "https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/"
@@ -49,6 +49,8 @@ image_credit: "Wikimedia Commons / Amel / CC BY-SA 3.0"
 ![かつての王の広間である市庁舎と、宮廷礼拝堂である大聖堂の間に、宮殿の中庭だったカッチュホーフがあり、マルクト広場や大聖堂周辺とともに屋台が並ぶことを示す模式図](/assets/images/events/aachen-christmas-market-palace-layout.svg "図解：J-Connect。アーヘン観光局の解説に基づく模式図で、縮尺や実際の形とは異なります（2026年10月30日参照）。")
 
 昼間に大聖堂の八角形の礼拝堂を見学してから、夕方に灯りのともった市へ出ると、同じ広場の表情が大きく変わるのが分かります。歴史の重い建物と、温かい飲み物を手にした人のにぎわいが同じ場所にあることが、アーヘンの市の個性です。
+
+![青い夕空の下のアーヘン市庁舎とクリスマスマーケットの飾り](/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp "過去のアーヘン・クリスマスマーケットの夕景。開催年によって会場の装飾や配置は異なります。（撮影：J-Connect編集部）")
 
 ## プリンテンの市から始まった
 

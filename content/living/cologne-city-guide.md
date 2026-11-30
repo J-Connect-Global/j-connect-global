@@ -9,7 +9,7 @@ summary: "ケルンを大聖堂、ローマ都市、戦後復興、ライン川�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-22"
 next_review: "2026-09-15"
 canonical_url: "/germany/ja/living/cologne-city-guide/"
@@ -45,6 +45,8 @@ official_sources:
 
 塔へ上る体験、内部の静かな見学、宗教美術を見る体験はそれぞれ異なります。行列の長さで決めるのではなく、建築、眺望、信仰のどれを主役にするかを一つ選ぶ方が、短い訪問でも記憶に残ります。
 
+![ケルン大聖堂のゴシック様式の西正面](/assets/images/living/cologne-cathedral-facade-editorial-photo.webp "ケルン大聖堂の西正面（撮影：J-Connect編集部）")
+
 ## ローマ都市から中世の交易都市へ
 
 ケルンの歴史は大聖堂より古く、ローマ帝国の植民都市にさかのぼります。中心部では道路、地下遺構、博物館の収蔵品を通して、現在の街路の下に別の都市があることを想像できます。
@@ -58,6 +60,8 @@ official_sources:
 市庁舎、旧市場、魚市場周辺では、政治、商業、観光が隣り合っています。狭い路地をすべて回るより、広場ごとの役割とライン川へ開く方向を意識すると、街の構造が分かります。
 
 ![小さなデイパックでケルンのライン川沿いを歩く旅行者](/assets/images/living/cologne-rhine-handsfree-walk-editorial-v1.webp "大聖堂から旧市街、ライン川へ歩くと、都市と水運の関係が見えてくる。AI生成の編集イメージ。実際の現地写真ではありません。")
+
+![ケルン旧市街のカラフルな家屋と聖マルティン教会](/assets/images/living/cologne-gross-st-martin-old-town-editorial-photo.webp "旧市街の色彩豊かな家屋と大聖マルティン教会（撮影：J-Connect編集部）")
 
 ## ライン川の対岸から街を見る
 

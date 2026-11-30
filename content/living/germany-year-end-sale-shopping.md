@@ -7,7 +7,7 @@ summary: "2026年12月のALDI SÜDの期間限定商品とデュッセルドル�
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-11-29"
 next_review: "2026-12-07"
 canonical_url: "/germany/ja/living/germany-year-end-sale-shopping/"
@@ -89,6 +89,8 @@ official_sources:
 | zzgl. Pfand | 容器預り金を別途加算。レジで必要な金額に加える。返却方法は[ドイツのPfandガイド](/germany/ja/living/germany-pfand-return-guide/) |
 
 30日間の最低価格表示には、個別の値引きや、傷みやすい商品の期限接近を明示して行う割引などの例外があります。期限が迫った商品のシールには、値引きの大きさよりも、使える日までに食べ切れる量かをまず確認しましょう。[ドイツ価格表示令第11条](https://www.gesetze-im-internet.de/pangv_2022/__11.html)
+
+![Dauertiefpreis（通常の低価格）と書かれた過去の店頭値札の例。現在の価格ではありません](/assets/images/living/retail-dauertiefpreis-label-editorial-photo.webp "Dauertiefpreis（通常の低価格）と書かれた過去の店頭値札の例。現在の価格ではありません。（撮影：J-Connect編集部）")
 
 ## 手順｜年末の買い物を、支店別チラシからレシートまで確認する
 

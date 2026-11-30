@@ -24,7 +24,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-26"
+updated_at: "2026-11-30"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/frankfurt-christmas-market-2026-guide/"
 official_url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
@@ -58,6 +58,8 @@ image_credit: "Wikimedia Commons / Matti Blume / CC BY-SA 4.0"
 屋台は広場の中だけでなく、北の繁華街ハウプトヴァッヘやロスマルクト広場から、パウルス教会の前のパウルス広場、レーマーベルク広場を通り、マイン川沿いまで続きます。観光局の2026年プレス発表では約250の屋台が案内されています。マイン川沿いの子ども向けエリアは2025年に初開催され、2026年は規模を拡大し、工作や遊具、船上プログラムが予定されています。街の中心を北から南へ歩きながら、場所ごとに違う雰囲気を楽しめます。[フランクフルト観光局の案内](https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt)
 
 レーマーベルク広場に面した旧ニコライ教会では、塔の上から金管楽器の奏者がクリスマスの曲を吹く習慣があります。2026年の開幕日の演奏は、観光局の開幕プログラムでは18時15分から。その後の毎週水曜・土曜は18時からと案内されています。冷えた空気の中、広場の上から響く音を聞きながらグリューワインを手にする時間は、この市ならではの体験です。グリューワインの決まりごとは[グリューワインのコラム](/germany/ja/events/columns/gluehwein-christmas-market-guide/)で紹介しています。
+
+![クリスマスマーケット会場となるレーマーベルク広場の平常時の風景](/assets/images/events/roemerberg-daytime-editorial-photo.webp "クリスマスマーケット会場となるレーマーベルク広場の平常時の風景（撮影：J-Connect編集部）")
 
 ## 名物は、銀行家の名前がついた焼き菓子
 

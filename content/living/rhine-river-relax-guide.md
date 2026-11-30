@@ -75,6 +75,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![ライン川を見下ろす斜面に並ぶ葡萄畑](/assets/images/living/rhine-vineyards-slope-editorial-photo.webp "ライン川沿いの斜面に広がる葡萄畑（撮影：J-Connect編集部）")
 
+![ライン川の岸辺とぶどう畑の広がる斜面](/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp "ライン川の岸辺とぶどう畑の広がる斜面（撮影：J-Connect編集部）")
+
 ## ロマン主義がつくったラインのイメージ
 
 十九世紀の作家、画家、旅行者は、廃城、岩、霧、川の急流を中世的で神秘的な景観として描きました。ローレライの物語もその代表です。鉄道と蒸気船が旅を広げる一方、近代化が進む川を「失われた過去」の象徴として眺めました。

@@ -47,6 +47,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![ワルシャワ旧市街の広場に並ぶ色彩豊かな家屋](/assets/images/living/warsaw-old-town-market-houses-editorial-photo.webp "ワルシャワ旧市街市場広場の建物（撮影：J-Connect編集部）")
 
+![旧市街の赤レンガの城壁と再建された家並み](/assets/images/living/barbican-walls-houses-editorial-photo.webp "旧市街の赤レンガの城壁と再建された家並み（撮影：J-Connect編集部）")
+
+![旧市街の王宮周辺と教会の塔](/assets/images/living/castle-square-approach-editorial-photo.webp "旧市街の王宮周辺と教会の塔（撮影：J-Connect編集部）")
+
 ## 二つの蜂起を混同しない
 
 ワルシャワの二十世紀史を理解するうえで、ワルシャワ・ゲットー蜂起とワルシャワ蜂起は別の出来事です。前者は一九四三年、ナチ・ドイツが設置したゲットーで、残されたユダヤ人が強制移送と絶滅に抵抗した蜂起です。後者は一九四四年、ポーランド国内軍を中心に占領からの解放を目指した大規模な蜂起でした。
@@ -71,6 +75,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 道を端から端まで歩くことより、旧市街、大学周辺、公園の三つから二つを選びます。建物の正面、記念板、現在の学生や市民の使い方を比べると、儀式の道が生活の道でもあると気付きます。
 
+![王の道沿いに並ぶ教会と街路](/assets/images/living/royal-route-church-street-editorial-photo.webp "王の道沿いに並ぶ教会と街路（撮影：J-Connect編集部）")
+
 ## 社会主義期の建築も都市の歴史
 
 中央駅近くの文化科学宮殿は、ソ連から贈られた高層建築で、支配の象徴、都市の目印、文化施設という複数の意味を持ちます。不要な遺物として壊すべきか、困難な歴史を残すべきか、現在も意見が分かれます。
@@ -79,6 +85,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![青空にそびえるワルシャワの文化科学宮殿](/assets/images/living/warsaw-palace-culture-science-editorial-photo.webp "ワルシャワの文化科学宮殿（撮影：J-Connect編集部）")
 
+![ワルシャワ中心街の現代的な高層建築群](/assets/images/living/modern-skyscrapers-center-editorial-photo.webp "ワルシャワ中心街の現代的な高層建築群（撮影：J-Connect編集部）")
+
 ## ヴィスワ川で今のワルシャワへ戻る
 
 ![ワルシャワのヴィスワ川沿いで、遊歩道、自然に近い岸、市街地を眺める人々](/assets/images/living/warsaw-vistula-promenade-editorial-v1.webp "重い歴史を学んだ後、川辺で現在の市民生活と自然の回復を見る。AI生成の編集イメージ。実際の現地写真ではありません。")
@@ -86,6 +94,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ヴィスワ川の両岸は性格が異なります。中心部側には遊歩道や文化施設が整備され、対岸には比較的自然に近い河岸が残ります。首都の中心で、開発された公共空間と生態系を同時に見られます。
 
 夏は市民が集まり、散歩、音楽、会話を楽しみます。川は破壊と再建の歴史から離れ、現在の生活を感じる場所です。同時に増水や季節変化へ応答する自然空間でもあり、都市がすべてを固定できないことを思い出させます。
+
+![ヴィスワ川越しに眺めるワルシャワの市街地](/assets/images/living/vistula-riverbank-city-editorial-photo.webp "ヴィスワ川越しに眺めるワルシャワの市街地（撮影：J-Connect編集部）")
 
 ## 一泊二日なら、再建と記憶に分ける
 

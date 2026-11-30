@@ -45,11 +45,17 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 中央駅の東側に国会議事堂と政府地区があり、ブランデンブルク門を越えると大通りが博物館島へ延びます。壁の記憶を深く知る場所は中心部の一点にまとまっていないため、初日は国家と記念の空間、二日目は分断の跡か地域文化のどちらかに絞ると理解しやすくなります。
 
+![青空にそびえるベルリンのテレビ塔](/assets/images/living/fernsehturm-blue-sky-editorial-photo.webp "青空にそびえるベルリンのテレビ塔（撮影：J-Connect編集部）")
+
+![赤レンガのベルリン市庁舎](/assets/images/living/rotes-rathaus-brick-editorial-photo.webp "赤レンガのベルリン市庁舎（撮影：J-Connect編集部）")
+
 ## 壊して建て直すことを繰り返した首都
 
 ベルリンの景観は、古い建物が連続して残る歴史都市とは異なります。王都、ドイツ帝国の首都、ナチ体制の中心、戦災都市、東西に分断された都市、再統一後の首都という役割が短い間に入れ替わりました。空き地、再建された外観、現代建築が隣り合うのは、その断絶が街の形に現れているからです。
 
 建物を「本物の古さ」だけで評価せず、なぜ残され、壊され、復元されたのかを見ることがベルリン理解の入口です。新しい建物にも、過去を隠すのか、引用するのか、対話するのかという選択が刻まれています。
+
+![戦災の跡を伝えるカイザー・ヴィルヘルム記念教会](/assets/images/living/kaiser-wilhelm-memorial-church-editorial-photo.webp "戦災の跡を伝えるカイザー・ヴィルヘルム記念教会（撮影：J-Connect編集部）")
 
 ## 国会議事堂と門が語る国家の変化
 
@@ -60,6 +66,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ![ブランデンブルク門の柱と頂上のクアドリガ](/assets/images/living/berlin-brandenburg-gate-editorial-photo.webp "ブランデンブルク門の正面（撮影：J-Connect編集部）")
 
 ![ベルリン国会議事堂の屋上にあるガラスのドーム](/assets/images/living/berlin-reichstag-glass-dome-editorial-photo.webp "国会議事堂のガラスドーム（撮影：J-Connect編集部）")
+
+![国会議事堂の屋上とドイツ国旗](/assets/images/living/reichstag-rooftop-flag-editorial-photo.webp "国会議事堂の屋上とドイツ国旗（撮影：J-Connect編集部）")
+
+![国会議事堂正面の石柱と外壁](/assets/images/living/reichstag-column-facade-editorial-photo.webp "国会議事堂正面の石柱と外壁（撮影：J-Connect編集部）")
 
 ## 記念碑は「何を覚えるか」を問いかける
 
@@ -74,6 +84,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 建物ごとに改修や展示変更が続くため、島全体を一日で制覇する必要はありません。時代や地域で一館を選び、「何が展示され、誰の説明で語られているか」を見ると、美術品の数以上の学びがあります。
 
 ![シュプレー川越しに見えるベルリン大聖堂と橋](/assets/images/living/berlin-museum-island-spree-editorial-photo.webp "博物館島付近のシュプレー川とベルリン大聖堂（撮影：J-Connect編集部）")
+
+![市街地から見たベルリン大聖堂のドーム](/assets/images/living/cathedral-city-front-editorial-photo.webp "市街地から見たベルリン大聖堂のドーム（撮影：J-Connect編集部）")
+
+![博物館島付近のシュプレー川を進む観光船](/assets/images/living/spree-boat-museum-island-editorial-photo.webp "博物館島付近のシュプレー川を進む観光船（撮影：J-Connect編集部）")
 
 ## 壁の跡は一本の線ではない
 

@@ -29,6 +29,7 @@ official_sources:
     url: "https://www.duesseldorf.de/familie/kinderbetreuung/elternbeitrag"
   - title: "デュッセルドルフ市：保育料（2027年8月から）"
     url: "https://www.duesseldorf.de/familie/kinderbetreuung/elternbeitrag-2027"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # NRWでKitaと保育ママを探す｜8月入園が基本・1歳台の枠は少ない【2026年 編集部の照会記録】

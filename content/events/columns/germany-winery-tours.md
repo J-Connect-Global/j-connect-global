@@ -16,7 +16,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-11-29"
 canonical_url: "/germany/ja/events/columns/germany-winery-tours/"
 official_url: "https://www.deutscheweine.de/regionen"
@@ -76,6 +76,8 @@ official_sources:
 **英語でじっくり聞きたいなら Martin Müllen。** Alte Marktstr. 2, 56841 Traben-Trarbach。自家畑のリースリングを中心に、カビネットからシュペートレーゼ、アウスレーゼまで好みに合わせて案内してくれます。「辛口中心で」「収穫時の熟度による違いを知りたい」と先に伝えると、飲み比べの軸が決まります。英語・ドイツ語対応、事前連絡推奨、日曜休み。費用はinfo@muellen.deで確認できます。[醸造所の試飲案内](https://muellen.de/index.php/de/weinprobe-traben-trarbach)
 
 **大人4人以上なら Ulrich Langguth。** Rissbacherstraße 1, 56841 Traben-Trarbach。築100年以上のセラーを見学する約90分の試飲で、子どもにはブドウジュースを無料で用意しています。大人4人が最低人数なので、大人2人と子ども2人なら別の枠を相談してください。公式ページ内で試飲料金の表示が分かれているため、希望日と人数を添え、info@weingut-langguth.deから総額の返信をもらって予約しましょう。[醸造所の家族向け案内・連絡先](https://weingut-langguth.de/kontakt/)
+
+![モーゼル川とコッヘムの町を見下ろす葡萄畑](/assets/images/events/moselle-vineyard-cochem-editorial-photo.webp "コッヘム周辺のモーゼル川と葡萄畑の景観（撮影：J-Connect編集部）")
 
 ### ブドウを自分で摘みたい人へ
 

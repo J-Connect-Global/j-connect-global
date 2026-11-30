@@ -15,7 +15,7 @@ next_review: "2026-09-30"
 canonical_url: "/germany/ja/living/berlin-weekend-trip/"
 hero_image: "/assets/images/living/berlin-weekend-route.svg"
 hero_image_alt: "Berlin HbfからMitte主要スポットを回る週末旅行ルート図"
-hero_image_caption: "初回ベルリンは、Berlin HbfからMitteの歴史スポットを線でつなぐと移動が読みやすくなります。"
+hero_image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 related_articles: ["munich-weekend-trip", "hamburg-weekend-trip", "berlin-wall-history"]
 official_sources:
   - title: "BVG：運賃ゾーン"
@@ -32,6 +32,7 @@ official_sources:
     url: "https://www.smb.museum/en/plan-your-visit/prices-tickets/"
   - title: "Berlin.de：環境ゾーン"
     url: "https://www.berlin.de/en/tourism/travel-information/1760452-2862820-environmental-zone.en.html"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ベルリン1泊2日｜分断と再統一、現代文化を歩いて知る
@@ -58,6 +59,8 @@ official_sources:
 
 ![ブランデンブルク門の柱と頂上のクアドリガ](/assets/images/living/berlin-brandenburg-gate-editorial-photo.webp "ブランデンブルク門の正面（撮影：J-Connect編集部）")
 
+![ベルリン国会議事堂の屋上にあるガラスのドーム](/assets/images/living/berlin-reichstag-glass-dome-editorial-photo.webp "国会議事堂のガラスドーム（撮影：J-Connect編集部）")
+
 ## 記念碑は「何を覚えるか」を問いかける
 
 ブランデンブルク門の近くには、ヨーロッパで殺害されたユダヤ人を追悼する記念碑があります。大きさの異なる石の間を歩く抽象的な空間で、決まった感情や解釈を押し付けません。地下展示を見ると、膨大な数字の背後に個人と家族の人生があったことが分かります。
@@ -77,6 +80,8 @@ official_sources:
 ベルリンの壁は、現在の観光名所だけに存在したわけではありません。住宅地、道路、川、墓地を切り、家族や職場を分ける広い境界施設でした。ベルナウアー通りの記念施設では、壁そのものだけでなく、監視区域、逃亡、地域住民の生活を空間として理解できます。
 
 一方、壁画で知られる東側の保存区間は、壁崩壊後に芸術家が自由への期待を描いた場所です。二つを比べると、壁が抑圧の装置であると同時に、再統一後の記憶と表現の媒体にもなったことが見えます。
+
+![ベルリンのオーバーバウム橋と走行する黄色い列車](/assets/images/living/berlin-oberbaum-bridge-rail-editorial-photo.webp "シュプレー川に架かるオーバーバウム橋（撮影：J-Connect編集部）")
 
 ## 現代文化は空白から生まれた
 

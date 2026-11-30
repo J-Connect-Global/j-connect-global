@@ -22,6 +22,11 @@ for (const file of walk(path.join(root, 'germany', 'ja'))) {
   if (!article) continue;
   articleCount += 1;
   const label = path.relative(root, file);
+  const hero = article.match(/<figure\b[^>]*class="[^"]*\barticle-hero-(?:media|figure)\b[^"]*"[^>]*>([\s\S]*?)<\/figure>/)?.[1];
+  assert.ok(hero, `${label}: missing article cover figure.`);
+  const heroCaption = hero.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/)?.[1];
+  assert.ok(heroCaption && /AI生成|生成AI|AI-generated|J-Connect|出典|Credit:|撮影[:：]|作者|Wikimedia|図解|イラスト/.test(heroCaption),
+    `${label}: cover image needs a visible source or creation credit.`);
   const images = [...article.matchAll(/<img\b[^>]*?\ssrc="([^"]+)"[^>]*>/g)]
     .filter(([, src]) => credits.has(src));
   let creditedFigures = 0;

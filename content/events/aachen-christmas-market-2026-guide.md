@@ -66,6 +66,8 @@ image_credit: "Wikimedia Commons / Amel / CC BY-SA 3.0"
 
 週末は特に混み合うため、ゆっくり屋台を見たい人は平日の昼過ぎ、灯りを楽しみたい人は暗くなり始める夕方が向いています。12月は16時半ごろには暗くなるので、平日でも早い時間から灯りの中を歩けます。
 
+![アーヘン市庁舎の外壁と灯りがともる屋台](/assets/images/events/aachen-rathaus-market-lights-editorial-photo.webp "市庁舎に沿って屋台が並ぶ過去のクリスマスマーケット（撮影：J-Connect編集部）")
+
 ## 2026年の開催情報
 
 | 項目 | 内容 |

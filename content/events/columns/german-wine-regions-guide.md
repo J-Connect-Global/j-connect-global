@@ -29,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/german-wine-regions-guide/"
 official_url: "https://www.deutscheweine.de/regionen"
@@ -93,6 +93,8 @@ NRWに住む人にとって身近なのは、ライン川を南へさかのぼ�
 | アイスヴァイン（Eiswein） | 木の上で凍ったぶどうを、凍ったまま収穫して搾る |
 
 「貴腐ぶどう」とは、特別なカビの働きで水分が抜け、糖分がぎゅっと濃くなったぶどうのことです。ベーレンアウスレーゼやトロッケンベーレンアウスレーゼは、とても甘く、デザートワインとして楽しまれます。ドイツワイン協会は、トロッケンベーレンアウスレーゼはどの年でも作れるわけではない、としています（[ドイツワイン協会：プレディカート](https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate)）。
+
+![ラインガウ産リースリングの2019年シュペートレーゼのラベル](/assets/images/events/rheingau-riesling-spaetlese-label-editorial-photo.webp "Riesling Spätleseと記されたラインガウ産ワインのラベル（撮影：J-Connect編集部）")
 
 ## ラベルの読み方（2）：甘さを表す言葉
 

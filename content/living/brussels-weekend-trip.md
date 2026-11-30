@@ -8,7 +8,7 @@ summary: "ブリュッセルを、ギルドの広場、職人街、多言語社�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/brussels-weekend-trip/"
@@ -22,6 +22,7 @@ official_sources:
     url: "https://www.brusselscitymuseum.brussels/en/your-visit/you-are/prm"
   - title: "Royal Museums of Fine Arts - Visitors requiring assistance"
     url: "https://fine-arts-museum.be/en/visit/planning-my-visit/visitors-requiring-assistance"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ブリュッセル1泊2日｜広場、職人街、欧州都市の多層性を歩く
@@ -41,6 +42,8 @@ official_sources:
 十七世紀末の砲撃で多くが破壊された後、短期間で再建されました。そのため、広場は中世から無傷で残った場所ではなく、市民が失われた中心を意識的につくり直した場所でもあります。金色の装飾だけでなく、建物上部の像や商売の印を探すと、石の外壁が看板の役割を果たしていたことが分かります。
 
 市立博物館へ入ると、都市の成長、広場の再建、有名な小便小僧像の衣装文化をまとめて見られます。小さな像がなぜ世界的な記号になったのかを、土産物だけでなく都市のユーモアと贈答の歴史から考えられます。
+
+![ブリュッセルのグランプラスの歴史的建物](/assets/images/living/brussels-grand-place-editorial-photo.webp "ブリュッセルの中央広場グランプラス（撮影：J-Connect編集部）")
 
 ## 高台と低地に表れる権力の距離
 
@@ -73,6 +76,8 @@ official_sources:
 サブロンの整った広場からマロルの古物市へ向かうと、数十分の徒歩で都市の社会的な表情が変わります。売られている物、店構え、建物の修復状態、人の滞在の仕方を比べると、観光名所ではない都市の層が見えます。
 
 この一帯には石畳と坂があります。歩行の負担を減らしたい場合は公共交通や高低差をつなぐエレベーターを使い、距離を縮めても構いません。重要なのは全区間を踏破することではなく、異なる地区を一つずつ観察することです。
+
+![サブロン地区のゴシック様式の教会と整えられた花壇](/assets/images/living/brussels-sablon-church-garden-editorial-photo.webp "ブリュッセルのサブロン地区にある教会と庭園（撮影：J-Connect編集部）")
 
 ## 一泊二日なら、商業と生活を対比する
 

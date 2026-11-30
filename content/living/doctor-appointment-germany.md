@@ -25,6 +25,7 @@ official_sources:
     url: "https://www.bundesgesundheitsministerium.de/e-rezept"
   - title: "連邦保健省の健康情報：電子就労不能証明"
     url: "https://gesund.bund.de/die-elektronische-arbeitsunfaehigkeitsbescheinigung-eau"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツで医師の予約を取る方法｜かかりつけ医の探し方・夜間は116117・救急は112

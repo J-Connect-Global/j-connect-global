@@ -10,6 +10,7 @@ published_at: "2026-06-20"
 last_verified: "2026-06-28"
 tags: ["VHS","講座","A1-B2","統合コース"]
 canonical_url: "/germany/ja/learn-german/vhs-german-course-guide/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # VHSとは？ドイツで通える市民講座のドイツ語コース

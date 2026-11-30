@@ -25,6 +25,7 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/estg/__32b.html"
   - title: "ELSTER（税務オンライン申請）"
     url: "https://www.elster.de/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 会社員に前払い税（Vorauszahlung）の通知が来たら｜年4回の納期とELSTERで調整を申請する手順【2026年】

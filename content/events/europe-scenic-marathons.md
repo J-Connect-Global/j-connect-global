@@ -7,7 +7,7 @@ city: "欧州各地"
 location: "アルプス・湖岸・海岸・歴史都市・北欧・田園"
 event_date: "各大会の開催日は比較表を参照"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-11-29"
 next_review: "2027-02-01"
 summary: "ユングフラウ、ツェルマットから地中海、白夜の北欧まで32大会を比較。2027年の日程、参加費、標高差、途中関門、デュッセルドルフからの行き方と家族の応援場所を、大会公式情報から選べます。"
@@ -441,6 +441,8 @@ RunCzechのRunners IDを作り、個人フルを選択。ユーロ・チェコ�
 
 [大会公式・料金とキャンセル待ち](https://www.vienna-marathon.com/index.html?go=marathon) ／ [2027年公式コース図と高低図（PDF）](https://www.vienna-marathon.com/var/upload/public/2027/VCM-Streckenplaene_2027_SO_v1.pdf) ／ [空港鉄道案内](https://viennaairport.com/en/passengers/arrival__parking/s-bahn__suburban_railway)
 
+![ウィーンのシェーンブルン宮殿の正面と前庭](/assets/images/events/vienna-schoenbrunn-palace-editorial-photo.webp "開催都市ウィーンのシェーンブルン宮殿。通常の観光時の風景（撮影：J-Connect編集部）")
+
 ### ヴェネツィアマラソン
 
 **イタリア・ストラ発、ヴェネツィア着。**　Venicemarathonはヴィッラ・ピザーニからリーヴァ・セッテ・マルティリまでを結びます。ブレンタ川沿いの邸宅から、潟を渡る長い橋、ジュデッカ運河沿い、そして大会用の大運河の浮橋へ。サン・マルコ広場通過は潮位次第。
@@ -502,6 +504,8 @@ RunCzechのRunners IDを作り、個人フルを選択。ユーロ・チェコ�
 **家族の応援**　同行者は広い沿道を追いかけるより、市庁舎前などの水辺で1回応援し、競技場の外で再集合すると動きやすい。当年コースと地下鉄経路を照合する。
 
 [大会要項・料金・関門](https://stockholmmarathon.se/eng/eng-lopare/) ／ [公式受付状況](https://stockholmmarathon.se/eng/) ／ [前年のコース](https://stockholmmarathon.se/start/banan/)
+
+![ストックホルムの旧市街ガムラスタンの色彩豊かな建物](/assets/images/events/stockholm-gamla-stan-square-editorial-photo.webp "開催都市ストックホルムの旧市街。通常の観光時の風景（撮影：J-Connect編集部）")
 
 ### レイキャビクマラソン
 

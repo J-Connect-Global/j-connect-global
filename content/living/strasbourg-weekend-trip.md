@@ -8,7 +8,7 @@ summary: "ストラスブールを、大聖堂、川の産業、フランスと�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-09-15"
 canonical_url: "/germany/ja/living/strasbourg-weekend-trip/"
@@ -30,6 +30,7 @@ official_sources:
     url: "https://www.visitstrasbourg.fr/en/discover/must-see-attractions/"
   - title: "Batorama：乗船・券売案内"
     url: "https://www.batorama.com/en/informations/access-and-contact"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる
@@ -50,6 +51,8 @@ official_sources:
 
 ヴォーバン堰と橋の塔は、水運だけでなく都市防衛を伝えます。川の流れを利用し、場合によっては周辺を冠水させて敵を防ぐ仕組みがありました。穏やかな遊覧船の風景の背後に、国境都市の緊張が残ります。
 
+![ストラスブールの川沿いに建つ木組みの建物](/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp "プティット・フランス地区の川と伝統的な木組み家屋（撮影：J-Connect編集部）")
+
 ## 大聖堂は市民が見上げた宇宙
 
 ストラスブール大聖堂は、砂岩の色、細密な彫刻、高い単塔で街の中心を示します。何世代もの職人が建設に関わり、宗教施設であると同時に都市共同体の誇りとなりました。
@@ -57,6 +60,8 @@ official_sources:
 内部の天文時計は、時刻、暦、天体、宗教的な世界観を一つの機械へ組み込みます。仕掛けが動く瞬間だけでなく、人が宇宙の秩序を測り、公共空間で共有しようとした知識の歴史を見る装置です。
 
 周辺の広場には商人の家や旧薬局などが並び、教会と日常の商業が近接します。大聖堂を孤立した名所としてではなく、職人、巡礼者、市場、政治を集めた都市の中心として眺めると、巨大さの意味が分かります。
+
+![ストラスブール大聖堂の彫刻が並ぶ正面とバラ窓](/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp "ストラスブール大聖堂の正面に見える精緻な彫刻とバラ窓（撮影：J-Connect編集部）")
 
 ## 所属が変わるたび、街は建て足された
 
@@ -77,6 +82,8 @@ official_sources:
 第二次世界大戦後、ストラスブールはフランスとドイツの和解、そして欧州統合を象徴する都市として選ばれました。欧州議会、欧州評議会、欧州人権裁判所などが置かれ、国境地域の痛みを協力の場所へ変えようとする意思が表れています。
 
 欧州地区の現代建築は、中世の旧市街とは大きく異なります。しかし、川、橋、国境を越える路面電車まで含めると、街が閉じた要塞から越境協力の拠点へ変化したことが見えます。制度に詳しくなくても、「なぜこの街なのか」という問いから欧州の歴史へ入れます。
+
+![ストラスブールの欧州議会議事堂と加盟国旗](/assets/images/living/strasbourg-european-parliament-flags-editorial-photo.webp "ストラスブールの欧州議会の外観（撮影：J-Connect編集部）")
 
 ## 路面電車で歴史地区をつなぐ
 

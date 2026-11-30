@@ -27,6 +27,7 @@ official_sources:
     url: "https://www.kvb.koeln/service/barrierefreiheit.html"
   - title: "KölnTourismus：Brauhaus文化"
     url: "https://www.koelntourismus.de/essen-trinken/brauhaeuser"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ケルン観光ガイド｜大聖堂・旧市街・ライン川から街を読む

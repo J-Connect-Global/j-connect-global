@@ -138,6 +138,8 @@ official_sources:
 
 ![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（撮影：J-Connect編集部）")
 
+![丘の上から見下ろすモンシャウの町並み](/assets/images/living/monschau-hillside-overview-editorial-photo.webp "丘の上から見下ろすモンシャウの町並み（撮影：J-Connect編集部）")
+
 ### フェンロー（Venlo）
 
 駅の向かいのリンブルフ博物館で州の歴史に触れ、昼食後にMarktの市庁舎からマース河岸まで歩く。帰りの買い物は駅へ戻る途中にまとめる。
@@ -231,6 +233,12 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 ![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（撮影：J-Connect編集部）")
 
+![コッヘム旧市街の木組み家屋と教会の塔](/assets/images/living/cochem-old-town-timber-editorial-photo.webp "コッヘム旧市街の木組み家屋と教会の塔（撮影：J-Connect編集部）")
+
+![ライヒスブルク城を見上げる花壇と石垣](/assets/images/living/cochem-reichsburg-garden-editorial-photo.webp "ライヒスブルク城を見上げる花壇と石垣（撮影：J-Connect編集部）")
+
+![モーゼル川とコッヘムの家並み、斜面のぶどう畑](/assets/images/living/cochem-moselle-vineyard-town-editorial-photo.webp "モーゼル川とコッヘムの家並み、斜面のぶどう畑（撮影：J-Connect編集部）")
+
 ### ベルンカステル＝クース｜モーゼルのワイン産地
 
 初日はBernkastelのMarktplatzで木組みの町並みを見て、橋を渡りKuesのワインを味わう。翌朝は川岸からブドウ畑の斜面を眺める。
@@ -270,6 +278,10 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（撮影：J-Connect編集部）")
+
+![デルフトのマルクト広場と市庁舎](/assets/images/living/delft-markt-stadhuis-editorial-photo.webp "デルフトのマルクト広場と市庁舎（撮影：J-Connect編集部）")
+
+![デルフトの街路から望む旧教会の塔](/assets/images/living/delft-oude-kerk-street-editorial-photo.webp "デルフトの街路から望む旧教会の塔（撮影：J-Connect編集部）")
 
 ### ブリュッセル（Bruxelles / Brussel）
 

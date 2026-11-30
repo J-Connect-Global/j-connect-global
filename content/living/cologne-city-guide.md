@@ -48,6 +48,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![ケルン大聖堂のゴシック様式の西正面](/assets/images/living/cologne-cathedral-facade-editorial-photo.webp "ケルン大聖堂の西正面（撮影：J-Connect編集部）")
 
+![ケルン大聖堂の尖塔と南側の外観](/assets/images/living/cathedral-south-spires-editorial-photo.webp "ケルン大聖堂の尖塔と南側の外観（撮影：J-Connect編集部）")
+
 ## ローマ都市から中世の交易都市へ
 
 ケルンの歴史は大聖堂より古く、ローマ帝国の植民都市にさかのぼります。中心部では道路、地下遺構、博物館の収蔵品を通して、現在の街路の下に別の都市があることを想像できます。

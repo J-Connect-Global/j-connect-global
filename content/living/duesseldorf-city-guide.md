@@ -56,6 +56,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![デュッセルドルフの曲線的なケーボーゲンの建築](/assets/images/living/duesseldorf-koe-bogen-architecture-editorial-photo.webp "中心街のケーボーゲンの建築（撮影：J-Connect編集部）")
 
+![冬のケーニヒスアレーの運河と並木](/assets/images/living/koenigsallee-winter-canal-editorial-photo.webp "冬のケーニヒスアレーの運河と並木（撮影：J-Connect編集部）")
+
+![中心街の噴水とヨハネス教会](/assets/images/living/johanneskirche-fountain-city-editorial-photo.webp "中心街の噴水とヨハネス教会（撮影：J-Connect編集部）")
+
 ## 旧市街は「世界一長いバー」以上のもの
 
 旧市街は飲食店の密集で有名ですが、市庁舎、聖ランベルトゥス教会、芸術施設、細い路地が重なる歴史地区です。昼は建築と市場、夕方以降は社交の場所というように、時間帯で表情が変わります。
@@ -65,6 +69,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 美術に関心がある人は、旧市街の美術館やノルトライン＝ヴェストファーレン州の美術コレクションを一館選びます。デュッセルドルフは美術大学を中心に現代美術と写真の重要な拠点で、買物とビールだけでは街の半分しか見えません。
 
 ![デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会](/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp "旧市街の城塔と聖ランベルトゥス教会（撮影：J-Connect編集部）")
+
+![夜に照らされた旧市街の城塔](/assets/images/living/schlossturm-night-editorial-photo.webp "夜に照らされた旧市街の城塔（撮影：J-Connect編集部）")
 
 ## ライン川の遊歩道が街を水辺へ戻した
 

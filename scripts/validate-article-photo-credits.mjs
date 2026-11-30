@@ -10,6 +10,7 @@ const photos = new Set(credits.values());
 const seen = new Set();
 let articleCount = 0;
 let photoCount = 0;
+let editorialPhotoCount = 0;
 
 for (const file of credits.keys()) {
   assert.ok(fs.existsSync(path.join(root, file)), `Missing credited photo: ${file}`);
@@ -18,7 +19,7 @@ for (const file of credits.keys()) {
 for (const file of walk(path.join(root, 'germany', 'ja'))) {
   if (!file.endsWith('.html')) continue;
   const html = fs.readFileSync(file, 'utf8');
-  const article = html.match(/<article class="article-content-shell">([\s\S]*?)<\/article>/)?.[1];
+  const article = html.match(/<article class="article-content-shell">([\s\S]*?)<\/article>\s*<aside class="article-sidebar"/)?.[1];
   if (!article) continue;
   articleCount += 1;
   const label = path.relative(root, file);
@@ -32,6 +33,12 @@ for (const file of walk(path.join(root, 'germany', 'ja'))) {
   let creditedFigures = 0;
   for (const [, figure] of article.matchAll(/<figure\b[^>]*>([\s\S]*?)<\/figure>/g)) {
     const src = figure.match(/<img\b[^>]*?\ssrc="([^"]+)"/)?.[1];
+    if (src?.endsWith('-editorial-photo.webp')) {
+      assert.match(figure, /<figcaption\b[^>]*>[\s\S]*?<strong class="article-editorial-photo-credit">J-Connect編集部撮影<\/strong>[\s\S]*?<\/figcaption>/,
+        `${label}: ${src} needs a visible editorial photography credit directly below the photo.`);
+      assert.ok(fs.existsSync(path.join(root, src)), `${label}: missing editorial photograph ${src}.`);
+      editorialPhotoCount += 1;
+    }
     const credit = credits.get(src);
     if (!credit) continue;
     const caption = figure.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/)?.[1];
@@ -53,7 +60,7 @@ for (const file of walk(path.join(root, 'germany', 'ja'))) {
 
 assert.ok(articleCount > 0, 'No generated articles were checked.');
 assert.equal(seen.size, photos.size, 'Some registered photos have no credited article placement.');
-console.log(`Photo credits passed: ${articleCount} articles checked, ${photoCount} credited placements, ${seen.size} distinct photos.`);
+console.log(`Photo credits passed: ${articleCount} articles checked, ${photoCount} credited placements, ${seen.size} distinct external photos, ${editorialPhotoCount} editorial photos.`);
 
 function walk(directory) {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {

@@ -8,7 +8,7 @@ summary: "ブレートヒェンからプンパーニッケルまで、ドイツ�
 status: "published"
 published: true
 published_at: "2026-09-21"
-updated_at: "2026-09-21"
+updated_at: "2026-11-30"
 last_verified: "2026-09-21"
 next_review: "2027-03-21"
 canonical_url: "/germany/ja/living/germany-bread-guide/"
@@ -91,6 +91,8 @@ taste: 表面の香ばしさと塩気がはっきり。細い腕の部分と、�
 pairing: そのまま、またはバターを薄く挟んで。太い部分を横に切ると、バターを広げやすくなります。
 note: 同じ製法の丸いパンや棒形もあります。結び目の形だけでは、甘いブレーツェルとの区別はできません。
 :::
+
+![いろいろな形の小型パンの一例](/assets/images/living/small-bread-rolls-example-editorial-photo.webp "いろいろな形の小型パンの一例（撮影地・種類未確定）（撮影：J-Connect編集部）")
 
 ## 毎日の食卓を支える、小麦とライ麦のパン
 

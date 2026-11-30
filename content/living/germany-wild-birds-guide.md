@@ -130,6 +130,8 @@ note: 動きが速いため、色より体形と群れ方が分かりやすい�
 
 ## ライン川と池で見る水鳥
 
+![水面を泳ぐカンムリカイツブリ](/assets/images/living/great-crested-grebe-water-editorial-photo.webp "水面を泳ぐカンムリカイツブリ（撮影地未確定）（撮影：J-Connect編集部）")
+
 ### マガモ
 
 オスは緑色の頭、白い首輪、灰色の体が分かりやすく、メスは褐色の細かな模様です。都市の池から大きな川まで広く見られます。繁殖期以外はオスの羽色が地味になるため、翼の青い部分や体形も手掛かりになります。
@@ -247,6 +249,10 @@ note: 飼育個体に由来する都市の個体群です。
 ![NRWの湖畔で自然を観察する人々](/assets/images/living/nrw-lakeside-short-loop-editorial-v1.webp "AI生成の編集イメージ。実在の公園、観察者、鳥ではありません。")
 
 ![ナイルガンの親鳥の下に集まるひな](/assets/images/living/egyptian-goose-goslings-editorial-photo.webp "ひなが親鳥の体の下に集まる様子（撮影：J-Connect編集部）")
+
+![独特の目の周りの模様を持つナイルガンのつがい](/assets/images/living/egyptian-goose-pair-editorial-photo.webp "独特の目の周りの模様を持つナイルガンのつがい（撮影地未確定）（撮影：J-Connect編集部）")
+
+![黒い首と白い頬のカナダガンとひな](/assets/images/living/canada-geese-goslings-editorial-photo.webp "黒い首と白い頬のカナダガンとひな（撮影地未確定）（撮影：J-Connect編集部）")
 
 ## 観察するときに大切なこと
 

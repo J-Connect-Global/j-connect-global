@@ -79,6 +79,8 @@ official_sources:
 
 ![モーゼル川とコッヘムの町を見下ろす葡萄畑](/assets/images/events/moselle-vineyard-cochem-editorial-photo.webp "コッヘム周辺のモーゼル川と葡萄畑の景観（撮影：J-Connect編集部）")
 
+![コッヘムの城の麓に広がるぶどう畑](/assets/images/events/moselle-reichsburg-vines-editorial-photo.webp "コッヘムの城の麓に広がるぶどう畑（撮影：J-Connect編集部）")
+
 ### ブドウを自分で摘みたい人へ
 
 ![ブドウの木を借りる契約と、畑の収穫協力者として参加する方法の違い](/assets/images/events/winery-harvest.svg "編集部作図。Langguthの契約条件とIMI Wineryの収穫協力者募集をもとに作成。")

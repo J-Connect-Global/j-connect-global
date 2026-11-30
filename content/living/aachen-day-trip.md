@@ -56,6 +56,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![アーヘン大聖堂のゴシック様式の外観](/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp "アーヘン大聖堂の外観（撮影：J-Connect編集部）")
 
+![大聖堂とカチホーフ周辺の歴史的建物](/assets/images/living/cathedral-katschhof-houses-editorial-photo.webp "大聖堂とカチホーフ周辺の歴史的建物（撮影：J-Connect編集部）")
+
 ## 広場と市庁舎が示す、市民の側の歴史
 
 大聖堂の北側にあるカチホーフ広場は、かつての宮殿空間と現在の市庁舎をつなぎます。大聖堂が宗教と王権を語るのに対し、市庁舎は都市の自治と市民社会を表します。
@@ -65,6 +67,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 旧市街の路地には戦災と再建の痕跡もあります。古そうに見える建物がすべて中世からそのまま残ったわけではありません。保存されたもの、復元されたもの、現代の用途へ変わったものを見比べることも、ドイツの歴史都市を歩く楽しみです。
 
 ![アーヘンの市庁舎とマルクト広場の噴水](/assets/images/living/aachen-rathaus-fountain-editorial-photo.webp "マルクト広場から見たアーヘン市庁舎（撮影：J-Connect編集部）")
+
+![マルクト広場を囲む歴史的な家並み](/assets/images/living/markt-square-houses-editorial-photo.webp "マルクト広場を囲む歴史的な家並み（撮影：J-Connect編集部）")
 
 ## 温泉は都市名より古い記憶
 

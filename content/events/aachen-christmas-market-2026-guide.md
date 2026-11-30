@@ -52,6 +52,8 @@ image_credit: "Wikimedia Commons / Amel / CC BY-SA 3.0"
 
 ![青い夕空の下のアーヘン市庁舎とクリスマスマーケットの飾り](/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp "過去のアーヘン・クリスマスマーケットの夕景。開催年によって会場の装飾や配置は異なります。（撮影：J-Connect編集部）")
 
+![アーヘン市庁舎の外壁と過去のクリスマスマーケットのイルミネーション](/assets/images/events/market-rathaus-facade-editorial-photo.webp "アーヘン市庁舎の外壁と過去のクリスマスマーケットのイルミネーション（撮影：J-Connect編集部）")
+
 ## プリンテンの市から始まった
 
 アーヘン観光局によると、このクリスマスマーケットの始まりは1970年代、温泉の噴水エリーゼンブルンネンの周りに立った「プリンテン市」でした。その後、マルクト広場やカッチュホーフ、大聖堂前の広場へと広がり、2026年は53回目の開催になります。現在は120を超える店や職人、飲食店が参加し、毎年100万人ほどが訪れるとされています。[アーヘン観光局](https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/)

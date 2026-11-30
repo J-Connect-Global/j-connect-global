@@ -554,7 +554,6 @@ const tourismEditorialImages = [
   ['berlin-weekend-trip', 'berlin-transit-transfer-editorial-v1'],
   ['cologne-city-guide', 'cologne-rhine-handsfree-walk-editorial-v1'],
   ['cologne-family-trip', 'cologne-rheinpark-family-rest-editorial-v1'],
-  ['duesseldorf-city-guide', 'duesseldorf-japanese-quarter-choice-editorial-v1'],
   ['duesseldorf-family-trip', 'duesseldorf-family-park-rest-editorial-v1'],
   ['nrw-nature-relax-guide', 'nrw-lakeside-short-loop-editorial-v1'],
   ['rhine-river-relax-guide', 'rhine-regional-train-walk-editorial-v1'],

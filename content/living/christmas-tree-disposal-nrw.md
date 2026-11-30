@@ -1,0 +1,102 @@
+---
+id: "L590"
+title: "ドイツのクリスマスツリーの捨て方｜NRWの3都市で回収日を探す方法と2027年1月の準備"
+slug: "christmas-tree-disposal-nrw"
+category: "暮らし・買い物"
+summary: "生木のクリスマスツリーはどこへ出す？ デュッセルドルフ・ケルン・ボンの回収条件、2mの長さ制限、回収日の調べ方、飾りの外し方と回収に間に合わない場合の持込先を公式情報で比較。2027年の個別日程は確認でき次第更新します。"
+status: "draft"
+published: false
+published_at: ""
+updated_at: "2026-11-30"
+last_verified: "2026-11-30"
+next_review: "2026-12-15"
+canonical_url: "/germany/ja/living/christmas-tree-disposal-nrw/"
+article_standard: "2026-11"
+tags: ["クリスマスツリー","生木","ゴミ分別","回収日","NRW","年末年始"]
+image_url: ""
+image_alt: ""
+related_articles: ["germany-waste-sorting-guide","nrw-christmas-opening-hours-2026"]
+official_sources:
+  - title: "AWISTA Kommunal｜クリスマスツリーの分別・回収条件"
+    url: "https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum"
+  - title: "AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）"
+    url: "https://www.awista-kommunal.de/weihnachtsbaum"
+  - title: "AWB Köln｜クリスマスツリーの回収・持込方法"
+    url: "https://www.awbkoeln.de/entsorgung-von-abfaellen/weihnachtsbaum"
+  - title: "AWB Köln｜住所別回収カレンダー"
+    url: "https://www.awbkoeln.de/abfuhrkalender"
+  - title: "bonnorange｜クリスマスツリーの回収条件"
+    url: "https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum"
+  - title: "bonnorange｜住所別回収日"
+    url: "https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine"
+---
+
+# ドイツのクリスマスツリーの捨て方｜NRWの3都市で回収日を探す方法と2027年1月の準備
+
+ドイツで初めて本物のクリスマスツリーを飾ると、年明けにどこへ捨てるのか迷うことがあります。この記事では、NRWのデュッセルドルフ・ケルン・ボンの公式案内を比べ、自宅の回収日を調べる方法と、回収に出せる状態にする準備を紹介します。2027年1月の住所別回収日は2026年11月30日時点で確認できていないため、前年の日程をそのまま使わず、最新のカレンダーで確認してください。
+
+## まず結論
+
+3都市とも、使い終えた生木の回収では飾りを外し、長さを2m以内にしておくのが基本です。年明けに自治体が案内する日を調べ、指定場所へ出します。ケルン・ボンでは公式案内上、指定回収日の回収は無料です。デュッセルドルフの料金については今回参照した案内に明記がないため、個別の費用が気になる場合は事業者へ確認してください。
+
+| 都市 | 回収日に出す時刻 | 木の条件 | 回収に間に合わない場合 |
+| --- | --- | --- | --- |
+| デュッセルドルフ | 午前6時から回収開始 | 2m以内、飾りなし、プラスチック袋なし | 緑ごみの受入施設 |
+| ケルン | 午前7時まで | 2m以内、幹の直径15cm以内、飾りなし、プラスチック袋・鉢などなし | 指定集積場所または資源回収施設 |
+| ボン | 午前6時30分まで | 2m以内、飾りなし | 資源回収施設または指定の緑ごみコンテナ |
+
+デュッセルドルフの地区別一覧には現在、2026年1月の日程が掲載されています。ケルンの集積場所案内にも2026年の日付が残っています。2027年の日付はこれらから推測しません。
+
+## あなたはどのケース？
+
+| 家にあるもの・状況 | 選ぶ方法 |
+| --- | --- |
+| 根のない天然木 | 住所別のツリー回収日を確認して出す |
+| 2mを超える天然木 | 安全に短くできる場合に限り切り分ける。難しい場合は受入先へ相談 |
+| 鉢植え・根鉢つき | 土や鉢も含めて回収できるとは限らない。処分先に条件を確認 |
+| プラスチック製の人工ツリー | 天然木の回収には混ぜず、地域の分別案内で素材・大きさに応じた処分方法を確認 |
+| まだ飾っていたい・回収日に留守 | 指定の持込先、受付時間、費用、搬入条件を確認してから運ぶ |
+
+## 手順
+
+1. **自宅の回収日を調べる。** デュッセルドルフは[AWISTAの地区別案内](https://www.awista-kommunal.de/weihnachtsbaum)、ケルンは[AWBの住所別カレンダー](https://www.awbkoeln.de/abfuhrkalender)、ボンは[bonnorangeの回収日検索](https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine)を開きます。年が2027年になっているか確認してください。ケルンのカレンダーでは木のマークや「Weihnachtsbaum」の項目が目印です。ボンでは公式案内上、各住所に1月の回収日が2回設定されます。
+2. **飾りをすべて外す。** ライト、電池式飾り、リボン、細い金属状の飾り（Lametta）、オーナメントのフックも見落とさないようにします。ツリースタンドも取り外し、再利用するものは箱にまとめましょう。
+3. **長さを測る。** 3都市とも2mを超える木は短くするよう案内しています。ケルンでは幹の直径にも15cmの上限があります。室内から運び出すときに針葉が落ちる場合は、運搬用のシートで包むと片づけやすくなりますが、回収時にはシートやプラスチック袋を外します。
+4. **回収日に指定位置へ出す。** 通行人や自転車の邪魔にならない、回収車が近づきやすい場所を選びます。集合住宅では管理会社の案内も確認します。何日も前から路上に出すのではなく、自治体の指定に従いましょう。
+5. **残った場合は持込先を調べる。** 回収時刻は必ずしも早朝に限らず、デュッセルドルフの案内では夜まで回収を行います。ケルンは天候等で遅れることがあります。すぐに別の場所へ捨て直さず、最新の案内や事業者への問い合わせで確認してください。
+
+## 落とし穴
+
+- **2026年1月の表を2027年の日程と読み違える。** 年末は翌年版に切り替わる時期です。表の年と住所を両方確認しましょう。
+- **ビニール袋に入れたまま出す。** デュッセルドルフとケルンの案内ではプラスチック袋を付けた状態の木は対象外です。
+- **人工ツリーを生木と一緒に出す。** 素材が違うため同じ扱いとは限りません。自治体の分別辞典で調べてください。
+- **資源回収コンテナの横に置く。** ケルンは一般の資源ごみコンテナの場所に置かないよう案内しています。持ち込みは指定施設へ。
+- **長さだけ測って幹の太さを忘れる。** ケルンの15cm条件にも注意。大きな木を買う前に処分方法を確認しておくと安心です。
+
+## そのまま使えるドイツ語
+
+| 確認したいこと | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 回収日 | Wann wird der Weihnachtsbaum an meiner Adresse abgeholt? | 私の住所ではクリスマスツリーをいつ回収しますか？ |
+| 持ち込み | Wo kann ich meinen Weihnachtsbaum abgeben? | どこへ持ち込めますか？ |
+| 鉢植え | Nehmen Sie auch Weihnachtsbäume mit Wurzelballen an? | 根鉢つきのクリスマスツリーも受け付けていますか？ |
+
+回収日検索で使う単語は Weihnachtsbaum（クリスマスツリー）、Abfuhrkalender（回収カレンダー）、Grünschnitt（剪定枝などの緑ごみ）です。
+
+## 12月に済ませておきたい準備
+
+生木を買ったら、ツリースタンドを置く場所だけでなく、玄関やエレベーターを通して運び出せるかを考えておくと片づけが楽です。飾りを箱へ戻す日、回収日前日の準備、回収当日の3つに分けて、家族で役割を決めてもよいでしょう。回収日が未掲載なら、12月中旬と年明けにカレンダーを再確認してください。
+
+## 関連記事
+
+- [ドイツのごみ分別ガイド](/germany/ja/living/germany-waste-sorting-guide/)
+- [クリスマス休暇前の準備と営業時間](/germany/ja/living/nrw-christmas-opening-hours-2026/)
+
+## 公式情報・参考ソース
+
+- [AWISTA Kommunal｜クリスマスツリーの分別・回収条件](https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum)（2026年11月30日確認）
+- [AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）](https://www.awista-kommunal.de/weihnachtsbaum)（2026年11月30日確認）
+- [AWB Köln｜クリスマスツリーの回収・持込方法](https://www.awbkoeln.de/entsorgung-von-abfaellen/weihnachtsbaum)（2026年11月30日確認）
+- [AWB Köln｜住所別回収カレンダー](https://www.awbkoeln.de/abfuhrkalender)（2026年11月30日確認）
+- [bonnorange｜クリスマスツリーの回収条件](https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum)（2026年11月30日確認）
+- [bonnorange｜住所別回収日](https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine)（2026年11月30日確認）

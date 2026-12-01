@@ -24,6 +24,7 @@ official_sources:
     url: "https://www.pinakothek.de/en/visit"
   - title: "Munich Residence - Accessibility"
     url: "https://www.residenz-muenchen.de/englisch/tourist/mobility.htm"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ミュンヘン週末旅行｜旧市街・美術館・イーザル川から選ぶ

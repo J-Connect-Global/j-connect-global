@@ -10,6 +10,7 @@ published_at: "2026-06-20"
 last_verified: "2026-06-20"
 tags: ["到着直後","Anmeldung","A1"]
 canonical_url: "/germany/ja/learn-german/arrival-german-learning-route/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツ到着直後に読むドイツ語ルート

@@ -23,6 +23,7 @@ official_sources:
     url: "https://www.schufa.de/scoring-daten/schufa-score-kostenlos/"
   - title: "データ保護監督当局：賃貸応募者の情報取得（2026年版）"
     url: "https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2026-06/oh_einholung_von_selbstauskuenften_mietinteressenten_01_2026.pdf"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # SCHUFAの取り方｜賃貸に出す証明と無料データの違い・履歴がないとき

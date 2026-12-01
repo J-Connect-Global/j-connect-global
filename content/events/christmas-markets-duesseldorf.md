@@ -22,7 +22,7 @@ tags: ["クリスマスマーケット", "デュッセルドルフ", "2026年11�
 published: true
 status: "published"
 source_type: "manual"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-11-25"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
@@ -64,6 +64,8 @@ image_credit: "Kürschner / CC0 / Wikimedia Commons"
 これは会場を順位付けする表ではありません。初めてなら、市庁舎前のように背景の分かりやすい場所を一つ選び、そこから気になる方向へ歩くと、街とマーケットの関係をつかめます。配置や個別企画は毎年変わるため、当年の会場図で確認してください。
 
 昼は建物や商品の細部が見え、夕方からは灯りが空間の主役になります。昼と夜のどちらが正解というより、ゆっくり品物を見たいか、冬の夜景を楽しみたいかで選べます。
+
+![夜のデュッセルドルフのブルク広場の観覧車と城塔](/assets/images/events/duesseldorf-burgplatz-winter-wheel-editorial-photo.webp "ブルク広場の観覧車と城塔の過去の冬景色（撮影：J-Connect編集部）")
 
 ## 温かい飲み物は、立ち止まる理由になる
 

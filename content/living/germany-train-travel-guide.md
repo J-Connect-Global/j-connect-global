@@ -8,7 +8,7 @@ summary: "ドイツの鉄道を初めて使う人向けに、長距離列車と�
 status: "published"
 published: true
 published_at: "2026-08-03"
-updated_at: "2026-11-21"
+updated_at: "2026-11-30"
 last_verified: "2026-11-21"
 next_review: "2027-02-28"
 canonical_url: "/germany/ja/living/germany-train-travel-guide/"
@@ -127,6 +127,8 @@ ICEは高速列車、ICとECは都市間列車です。REやRBは地域の駅を
 遠距離列車は[ドイツ鉄道の公式アプリ](https://int.bahn.de/en/booking-information/db-navigator)、デュッセルドルフ市内の地下鉄・バスは[ラインバーンの公式案内](https://www.rheinbahn.de/)で別々に確認します。祝日・イベント時は通常の平日ダイヤを前提にせず、出発当日に運行情報を再確認してください。
 
 デュッセルドルフを起点に旅先を選ぶときは、[日帰り・1泊・2泊の週末旅行33選](/germany/ja/living/duesseldorf-weekend-trips/)で、鉄道の所要時間と駅から観光地までの移動を比較できます。
+
+![デュッセルドルフ中央駅のDB看板と時計塔、冬の屋台](/assets/images/living/duesseldorf-central-station-winter-editorial-photo.webp "デュッセルドルフ中央駅の駅舎と過去の冬の屋台（撮影：J-Connect編集部）")
 
 ## 子どもと乗る場合
 

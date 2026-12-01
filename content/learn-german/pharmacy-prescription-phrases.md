@@ -20,6 +20,7 @@ official_sources:
     url: "https://www.bundesgesundheitsministerium.de/e-rezept"
   - title: "aponet：公式データによる夜間・休日薬局検索"
     url: "https://www.aponet.de/notdienstsuche"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 薬局・処方箋で使うドイツ語｜E-Rezept・在庫・服用方法のフレーズ

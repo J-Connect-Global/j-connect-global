@@ -9,7 +9,7 @@ summary: "アーヘンを皇帝都市、温泉地、国境の街という三つ�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/aachen-day-trip/"
@@ -27,6 +27,7 @@ official_sources:
     url: "https://www.aseag.de/mova-app"
   - title: "ASEAG：路線・停留所図"
     url: "https://www.aseag.de/service/downloads/plaene"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # アーヘン日帰り観光｜皇帝の都の歴史と名物菓子を味わう
@@ -53,6 +54,10 @@ official_sources:
 
 宝物館は、大聖堂の内部とは別の施設です。聖遺物、典礼具、写本など、権力と信仰が物として保存されてきた過程を見られます。内部の説明を深く聞きたい人は公式のガイドツアーを選び、静かに建築を感じたい人は礼拝時間を避けて一般見学を選びます。
 
+![アーヘン大聖堂のゴシック様式の外観](/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp "アーヘン大聖堂の外観（撮影：J-Connect編集部）")
+
+![大聖堂とカチホーフ周辺の歴史的建物](/assets/images/living/cathedral-katschhof-houses-editorial-photo.webp "大聖堂とカチホーフ周辺の歴史的建物（撮影：J-Connect編集部）")
+
 ## 広場と市庁舎が示す、市民の側の歴史
 
 大聖堂の北側にあるカチホーフ広場は、かつての宮殿空間と現在の市庁舎をつなぎます。大聖堂が宗教と王権を語るのに対し、市庁舎は都市の自治と市民社会を表します。
@@ -60,6 +65,10 @@ official_sources:
 市庁舎の外壁には、アーヘンで戴冠した支配者たちの像が並びます。ただ記念写真を撮るだけでなく、「なぜ市の建物が王たちを並べるのか」と考えると、皇帝都市という記憶が観光だけでなく都市の自己像になっていることが見えます。
 
 旧市街の路地には戦災と再建の痕跡もあります。古そうに見える建物がすべて中世からそのまま残ったわけではありません。保存されたもの、復元されたもの、現代の用途へ変わったものを見比べることも、ドイツの歴史都市を歩く楽しみです。
+
+![アーヘンの市庁舎とマルクト広場の噴水](/assets/images/living/aachen-rathaus-fountain-editorial-photo.webp "マルクト広場から見たアーヘン市庁舎（撮影：J-Connect編集部）")
+
+![マルクト広場を囲む歴史的な家並み](/assets/images/living/markt-square-houses-editorial-photo.webp "マルクト広場を囲む歴史的な家並み（撮影：J-Connect編集部）")
 
 ## 温泉は都市名より古い記憶
 

@@ -25,6 +25,7 @@ official_sources:
     url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html"
   - title: "消費者センター：引っ越し時の電気・ガス契約"
     url: "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/was-passiert-beim-umzug-mit-stromvertrag-oder-gasvertrag-10915"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツで電気・インターネットを契約する方法｜入居から解約まで

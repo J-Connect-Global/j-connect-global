@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-11-29"
 canonical_url: "/germany/ja/events/germany-christmas-markets-2026/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
@@ -75,6 +75,8 @@ official_sources:
 ハインリヒ・ハイネ・アレー駅から、市庁舎前のマルクト広場へ。職人の作品を見たい日は広場から、イルミネーションを撮りたい日はケーニヒスアレーから入ると、限られた時間でも歩く目的が定まります。12月24日は11〜15時、25日は休業、26日は14〜21時。夕食後に行くなら26日のほうが向いています。
 
 [デュッセルドルフの会場・行き方を詳しく見る](/germany/ja/events/christmas-markets-duesseldorf/) ／ [2026年の公式案内](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf)（11月29日確認）
+
+![ブルク広場の大きな観覧車](/assets/images/events/duesseldorf-burgplatz-ferris-wheel-editorial-photo.webp "ブルク広場の観覧車の過去の風景（撮影：J-Connect編集部）")
 
 ## 2．ケルン｜列車を降りてすぐ、光の天蓋の下へ
 

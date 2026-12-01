@@ -8,7 +8,7 @@ summary: "クラクフを、王都、中世の市場、大学文化、ユダヤ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/krakow-weekend-trip/"
@@ -24,6 +24,7 @@ official_sources:
     url: "https://wawel.krakow.pl/en/accessibility"
   - title: "Museum of Krakow - Rynek Underground visiting rules"
     url: "https://muzeumkrakowa.pl/en/branches/visiting-rules-for-the-permanent-exhibition-traces-of-krakows-european-identity-at-the-rynek-underground-branch"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # クラクフ1泊2日｜中央市場・ヴァヴェル城・旧ユダヤ人街を歩く
@@ -36,6 +37,8 @@ official_sources:
 
 中央駅の南西に旧市街と中央市場があり、さらに南へ歩くとヴァヴェルの丘とヴィスワ川に出ます。川の東側へ続くカジミエシュ地区は、旧市街とは異なる宗教と生活の歴史を持ちます。初日は王都と市場、二日目はユダヤ人社会と戦争後の記憶に分けます。
 
+![旧市街のグロツカ通りに並ぶ歴史的教会](/assets/images/living/grodzka-church-street-editorial-photo.webp "旧市街のグロツカ通りに並ぶ歴史的教会（撮影：J-Connect編集部）")
+
 ## 中央市場は中世都市の経済装置
 
 クラクフの中央市場は、ヨーロッパでも大きな中世広場の一つです。中央の織物会館は、布、塩、香辛料などの交易を支え、広場を単なる空地ではなく商業の中心にしました。現在の飲食店や土産店のにぎわいの下に、都市の税、規則、国際交易がありました。
@@ -44,6 +47,12 @@ official_sources:
 
 地下博物館では、市場の下に残る道路、墓地、商業の痕跡から、現在の広場より古い都市の層を見られます。地上の建物を見た後に入ると、街が地面の上へ何度も積み重なったことを実感できます。
 
+![クラクフの中央市場広場に建つ織物会館](/assets/images/living/krakow-cloth-hall-market-editorial-photo.webp "中央市場広場にある織物会館（撮影：J-Connect編集部）")
+
+![夜の中央市場広場から望む織物会館](/assets/images/living/cloth-hall-night-editorial-photo.webp "夜の中央市場広場から望む織物会館（撮影：J-Connect編集部）")
+
+![中央市場広場に面する聖マリア教会](/assets/images/living/st-mary-basilica-market-editorial-photo.webp "中央市場広場に面する聖マリア教会（撮影：J-Connect編集部）")
+
 ## 王の丘でポーランドの物語を見る
 
 ヴァヴェルの丘には王城と大聖堂があり、王の居所、戴冠、埋葬が同じ場所に重なります。ポーランドが分割され国家を失った時代にも、この丘は文化と歴史の連続性を示す象徴でした。
@@ -51,6 +60,12 @@ official_sources:
 城内には複数の展示があり、すべてを見る必要はありません。王の居室、工芸、宝物、建築など関心を一つ選びます。中庭ではイタリア・ルネサンスの影響が見られ、ポーランドが東西ヨーロッパの文化を受け入れた王国だったことが分かります。
 
 丘の竜の伝説は、子ども向けの物語であると同時に、都市が古い地形と想像力を結び付けてきた例です。国家の大きな歴史だけでなく、伝説が世代を越えて共有される仕組みにも目を向けられます。
+
+![花壇越しに見えるクラクフのヴァヴェル城と聖堂](/assets/images/living/krakow-wawel-castle-garden-editorial-photo.webp "庭園から望むヴァヴェルの建物群（撮影：J-Connect編集部）")
+
+![ヴィスワ川の向こうに立つヴァヴェル城と丘](/assets/images/living/krakow-wawel-vistula-editorial-photo.webp "ヴィスワ川から望むヴァヴェル城（撮影：J-Connect編集部）")
+
+![ヴァヴェル城のレンガの城壁と宮殿](/assets/images/living/wawel-castle-brick-walls-editorial-photo.webp "ヴァヴェル城のレンガの城壁と宮殿（撮影：J-Connect編集部）")
 
 ## カジミエシュを「雰囲気」で消費しない
 
@@ -79,6 +94,8 @@ official_sources:
 初日は中央市場、聖マリア教会、大学周辺、ヴァヴェルの丘を歩きます。商業、信仰、学問、王権が旧市街の中でどう配置されたかを見る日です。内部見学は地下博物館か王城の一展示に絞ります。
 
 二日目はカジミエシュを歩き、シナゴーグまたは歴史展示を一つ選びます。その後にヴィスワ川沿いで街の輪郭を眺め、重い歴史を自分の中で整理する時間を取ります。
+
+![クラクフのヴィスワ川とアーチ形の歩道橋](/assets/images/living/vistula-pedestrian-bridge-editorial-photo.webp "クラクフのヴィスワ川とアーチ形の歩道橋（撮影：J-Connect編集部）")
 
 ## 交通・予約で必要なこと
 

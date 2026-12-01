@@ -11,6 +11,7 @@ published: true
 published_at: "2026-06-28"
 last_verified: "2026-07-16"
 canonical_url: "/germany/ja/learn-german/german-news-reading-guide/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツ語ニュースを読んで語彙と読解力を伸ばす

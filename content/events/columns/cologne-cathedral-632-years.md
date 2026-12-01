@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-11-25"
+updated_at: "2026-11-30"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/cologne-cathedral-632-years/"
 official_url: "https://www.koelner-dom.de/erleben/geschichte"
@@ -95,6 +95,8 @@ image_credit: "Illustration / J-Connect"
 4. **見学の料金や時間を確認**：ケルン大聖堂は、2026年7月1日から新しい見学料を設けると案内しています。最新の開館時間や料金は、大聖堂の公式サイトで確認してください。
 
 ケルンの街歩きは「[ケルン 街歩きガイド](/germany/ja/living/cologne-city-guide/)」、家族での楽しみ方は「[ケルン 家族旅行](/germany/ja/living/cologne-family-trip/)」で紹介しています。600年以上かけて完成し、今も修復が続く大聖堂。その前に立つと、ケルンの人々が何世代にもわたって受け継いできた思いを感じられるはずです。
+
+![ケルン旧市街の建物の間から見える大聖堂の尖塔](/assets/images/events/cologne-cathedral-from-old-town-editorial-photo.webp "旧市街から見上げたケルン大聖堂（撮影：J-Connect編集部）")
 
 ## 参考情報（2026年10月29日参照）
 

@@ -9,7 +9,7 @@ summary: "デュッセルドルフを日本人街、ケーニヒスアレー、�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-01"
 canonical_url: "/germany/ja/living/duesseldorf-city-guide/"
@@ -27,6 +27,7 @@ official_sources:
     url: "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
   - title: "Düsseldorf市：環境ゾーン"
     url: "https://www.duesseldorf.de/kfz/feinstaub/faq-und-rechtliches"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方
@@ -41,8 +42,6 @@ official_sources:
 
 中央駅の西側、インマーマン通り周辺には、日本食店、書店、食品店、ホテル、企業関連の施設が集まります。これは自然にできた観光テーマ街ではなく、戦後に日本企業がライン・ルール地域へ進出し、駐在員と家族の生活基盤が形成された歴史の結果です。
 
-![デュッセルドルフ日本人街で昼食候補を見比べる旅行者](/assets/images/living/duesseldorf-japanese-quarter-choice-editorial-v1.webp "日本人街では食だけでなく、戦後の日独交流が日常の店へ根付いた姿を見られる。AI生成の編集イメージ。実際の現地写真ではありません。")
-
 現在は日本人だけの閉じた地区ではなく、地元の人や各国の旅行者がラーメン、パン、漫画、食材を求めて訪れます。「本物の日本か」を採点するより、日本文化がドイツの都市でどう受け取られ、変化したかを見ると面白くなります。
 
 昼食だけで立ち去らず、掲示、商品、周囲のドイツ系店舗との並びを見ると、海外で日本文化が生活文化として続くために必要な仕組みが見えます。
@@ -53,6 +52,14 @@ official_sources:
 
 店へ入らなくても、運河の両側で建物、歩行者、交通の雰囲気がどう違うかを見られます。消費の象徴であると同時に、市が自らを国際的で洗練された都市として見せる舞台です。
 
+![ケーニヒスアレーの運河と両側の並木](/assets/images/living/duesseldorf-koenigsallee-canal-editorial-photo.webp "ケーニヒスアレーの運河と並木道（撮影：J-Connect編集部）")
+
+![デュッセルドルフの曲線的なケーボーゲンの建築](/assets/images/living/duesseldorf-koe-bogen-architecture-editorial-photo.webp "中心街のケーボーゲンの建築（撮影：J-Connect編集部）")
+
+![冬のケーニヒスアレーの運河と並木](/assets/images/living/koenigsallee-winter-canal-editorial-photo.webp "冬のケーニヒスアレーの運河と並木（撮影：J-Connect編集部）")
+
+![中心街の噴水とヨハネス教会](/assets/images/living/johanneskirche-fountain-city-editorial-photo.webp "中心街の噴水とヨハネス教会（撮影：J-Connect編集部）")
+
 ## 旧市街は「世界一長いバー」以上のもの
 
 旧市街は飲食店の密集で有名ですが、市庁舎、聖ランベルトゥス教会、芸術施設、細い路地が重なる歴史地区です。昼は建築と市場、夕方以降は社交の場所というように、時間帯で表情が変わります。
@@ -61,11 +68,17 @@ official_sources:
 
 美術に関心がある人は、旧市街の美術館やノルトライン＝ヴェストファーレン州の美術コレクションを一館選びます。デュッセルドルフは美術大学を中心に現代美術と写真の重要な拠点で、買物とビールだけでは街の半分しか見えません。
 
+![デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会](/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp "旧市街の城塔と聖ランベルトゥス教会（撮影：J-Connect編集部）")
+
+![夜に照らされた旧市街の城塔](/assets/images/living/schlossturm-night-editorial-photo.webp "夜に照らされた旧市街の城塔（撮影：J-Connect編集部）")
+
 ## ライン川の遊歩道が街を水辺へ戻した
 
 現在のライン川沿いは広い歩行空間ですが、かつては自動車交通が川と旧市街を分断していました。道路を地下化し、地上を遊歩道へ変えたことで、市民が再び水辺へ集まるようになりました。
 
 階段に座る人、散歩する家族、船を待つ旅行者を眺めると、都市計画が日常の行動をどう変えるかが分かります。対岸やメディア港まで足を伸ばさなくても、川辺から旧市街を振り返るだけで、デュッセルドルフの現代的な顔が見えます。
+
+![ライン川沿いの遊歩道と遠くに見える観覧車](/assets/images/living/duesseldorf-rhine-promenade-editorial-photo.webp "ライン川沿いの遊歩道と旧市街方面の眺め（撮影：J-Connect編集部）")
 
 ## 日本とのつながりを一日でどう見るか
 

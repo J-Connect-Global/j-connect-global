@@ -8,7 +8,7 @@ summary: "ライン川を、都市の生活、城と通行税、ワイン、文�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-09-01"
 canonical_url: "/germany/ja/living/rhine-river-relax-guide/"
@@ -28,6 +28,7 @@ official_sources:
     url: "https://www.romantischer-rhein.de/service/unterwegs-im-tal-oepnv"
   - title: "Rheinsteig：Siebengebirge区間"
     url: "https://www.rheinsteig.de/rheinsteig/rheinsteig-etappen/rheinsteig-etappen-siebengebirge"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる
@@ -54,6 +55,8 @@ official_sources:
 
 都市河岸には祭りや市場も集まり、川は日常と祝祭をつなぐ公共空間です。ただし、増水時には同じ場所が閉鎖されます。川を完全に制御した広場ではなく、水位に応じて使い方が変わる場所であることも重要です。
 
+![デュッセルドルフのライン川岸、遠くのライン塔と市街地](/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp "デュッセルドルフのライン川沿いの風景（撮影：J-Connect編集部）")
+
 ## ジーベンゲビルゲで伝説と国民像を見る
 
 ボン南東のジーベンゲビルゲは、火山活動がつくった丘陵とライン川の眺望で知られます。ドラッヘンフェルスには竜退治の伝説が重ねられ、十九世紀には廃城と自然景観が詩や絵画の題材になりました。
@@ -69,6 +72,10 @@ official_sources:
 リンツやバハラッハでは、木組みの家、教会、市壁、ワイン店が小さな範囲に集まります。建物の「かわいらしさ」だけでなく、川の交易、斜面の農業、洪水への対応が町の形を決めたことを見ると、写真以上の記憶になります。
 
 ワインを飲まない人でも、ぶどう畑の季節、石垣、収穫道、地域料理から文化を味わえます。試飲を旅の目的にせず、土地と仕事の関係を見る選択肢もあります。
+
+![ライン川を見下ろす斜面に並ぶ葡萄畑](/assets/images/living/rhine-vineyards-slope-editorial-photo.webp "ライン川沿いの斜面に広がる葡萄畑（撮影：J-Connect編集部）")
+
+![ライン川の岸辺とぶどう畑の広がる斜面](/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp "ライン川の岸辺とぶどう畑の広がる斜面（撮影：J-Connect編集部）")
 
 ## ロマン主義がつくったラインのイメージ
 

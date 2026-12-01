@@ -15,6 +15,7 @@ published: true
 canonical_url: "/germany/ja/events/cologne-flea-market/"
 official_url: ""
 related_articles: ["family-weekend-events-nrw"]
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ケルンの蚤の市・フリーマーケットの楽しみ方

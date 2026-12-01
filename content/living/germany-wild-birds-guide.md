@@ -8,7 +8,7 @@ summary: "ドイツ西部の街、公園、川辺でよく出会う野鳥を、�
 status: "published"
 published: true
 published_at: "2026-08-05"
-updated_at: "2026-08-30"
+updated_at: "2026-11-30"
 last_verified: "2026-08-30"
 next_review: "2027-02-28"
 canonical_url: "/germany/ja/living/germany-wild-birds-guide/"
@@ -23,6 +23,7 @@ official_sources:
     url: "https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/sittiche-am-schlafbaum-koeln"
   - title: "バイエルン州鳥類保護協会：水鳥への餌やり"
     url: "https://www.lbv.de/ratgeber/lebensraum-garten/voegel-fuettern/soll-man-enten-fuettern/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の観察写真ではありません。"
 ---
 
 # ドイツ・NRWで出会う野鳥｜街、公園、ライン川の見分け方
@@ -129,6 +130,8 @@ note: 動きが速いため、色より体形と群れ方が分かりやすい�
 
 ## ライン川と池で見る水鳥
 
+![水面を泳ぐカンムリカイツブリ](/assets/images/living/great-crested-grebe-water-editorial-photo.webp "水面を泳ぐカンムリカイツブリ（撮影地未確定）（撮影：J-Connect編集部）")
+
 ### マガモ
 
 オスは緑色の頭、白い首輪、灰色の体が分かりやすく、メスは褐色の細かな模様です。都市の池から大きな川まで広く見られます。繁殖期以外はオスの羽色が地味になるため、翼の青い部分や体形も手掛かりになります。
@@ -141,9 +144,13 @@ note: 動きが速いため、色より体形と群れ方が分かりやすい�
 
 黒く細長い体で、水面に低く浮かび、長く潜ります。岸や杭の上で翼を広げて乾かす姿が印象的です。ライン川では、飛ぶと首を伸ばした黒いシルエットになります。
 
+![翼を広げて水辺で羽を乾かすカワウ](/assets/images/living/cormorant-wings-drying-editorial-photo.webp "水辺で翼を広げるカワウ（撮影：J-Connect編集部）")
+
 ### アオサギ
 
 灰色の大きな体、長い脚とくちばしを持ち、水辺でほとんど動かず魚を待ちます。飛ぶときは首を縮めるため、首を伸ばして飛ぶコウノトリ類と見分けられます。大都市の小さな池にも現れ、都市の水辺が魚や両生類を支えていることを教えてくれます。
+
+![水辺に立つ長い首のアオサギ](/assets/images/living/grey-heron-waterside-editorial-photo.webp "水辺で静かに立っているアオサギ（撮影：J-Connect編集部）")
 
 ### カワセミ
 
@@ -240,6 +247,12 @@ note: 飼育個体に由来する都市の個体群です。
 鳴き声を録音できる図鑑アプリは便利ですが、結果を確定ではなく候補として使います。周囲の環境、鳥の大きさ、動き、群れか単独かを合わせると、見分けの精度が上がります。
 
 ![NRWの湖畔で自然を観察する人々](/assets/images/living/nrw-lakeside-short-loop-editorial-v1.webp "AI生成の編集イメージ。実在の公園、観察者、鳥ではありません。")
+
+![ナイルガンの親鳥の下に集まるひな](/assets/images/living/egyptian-goose-goslings-editorial-photo.webp "ひなが親鳥の体の下に集まる様子（撮影：J-Connect編集部）")
+
+![独特の目の周りの模様を持つナイルガンのつがい](/assets/images/living/egyptian-goose-pair-editorial-photo.webp "独特の目の周りの模様を持つナイルガンのつがい（撮影地未確定）（撮影：J-Connect編集部）")
+
+![黒い首と白い頬のカナダガンとひな](/assets/images/living/canada-geese-goslings-editorial-photo.webp "黒い首と白い頬のカナダガンとひな（撮影地未確定）（撮影：J-Connect編集部）")
 
 ## 観察するときに大切なこと
 

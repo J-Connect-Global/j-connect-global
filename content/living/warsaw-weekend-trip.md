@@ -8,7 +8,7 @@ summary: "ワルシャワを、破壊と再建、王都、蜂起、ユダヤ人�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/warsaw-weekend-trip/"
@@ -24,6 +24,7 @@ official_sources:
     url: "https://go2warsaw.pl/en/getting-around-warsaw/"
   - title: "Royal Castle - Architectural accessibility"
     url: "https://zamek-krolewski.pl/en/strona/accessibility/2508-description-architectural-accessibility-royal-castle"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ワルシャワ1泊2日｜旧市街・王の道・ヴィスワ川をつなぐ週末旅
@@ -43,6 +44,12 @@ official_sources:
 広場の外壁は調和して見えますが、どの時代の姿を復元するか、戦後の住宅機能をどう入れるかという選択がありました。外観だけを「本物か偽物か」で分けず、再建が生存と国家再生の象徴だったことを見ると、街並みの意味が変わります。
 
 王城も同様に、市民の寄付や保存された部材を使って再建されました。内部では王の美術だけでなく、失われた建物を取り戻す過程そのものが展示の一部です。
+
+![ワルシャワ旧市街の広場に並ぶ色彩豊かな家屋](/assets/images/living/warsaw-old-town-market-houses-editorial-photo.webp "ワルシャワ旧市街市場広場の建物（撮影：J-Connect編集部）")
+
+![旧市街の赤レンガの城壁と再建された家並み](/assets/images/living/barbican-walls-houses-editorial-photo.webp "旧市街の赤レンガの城壁と再建された家並み（撮影：J-Connect編集部）")
+
+![旧市街の王宮周辺と教会の塔](/assets/images/living/castle-square-approach-editorial-photo.webp "旧市街の王宮周辺と教会の塔（撮影：J-Connect編集部）")
 
 ## 二つの蜂起を混同しない
 
@@ -68,11 +75,17 @@ official_sources:
 
 道を端から端まで歩くことより、旧市街、大学周辺、公園の三つから二つを選びます。建物の正面、記念板、現在の学生や市民の使い方を比べると、儀式の道が生活の道でもあると気付きます。
 
+![王の道沿いに並ぶ教会と街路](/assets/images/living/royal-route-church-street-editorial-photo.webp "王の道沿いに並ぶ教会と街路（撮影：J-Connect編集部）")
+
 ## 社会主義期の建築も都市の歴史
 
 中央駅近くの文化科学宮殿は、ソ連から贈られた高層建築で、支配の象徴、都市の目印、文化施設という複数の意味を持ちます。不要な遺物として壊すべきか、困難な歴史を残すべきか、現在も意見が分かれます。
 
 周囲には戦後の大規模な道路、集合住宅、広場と、近年の高層建築が並びます。旧市街だけを見ると、ワルシャワが保存された小都市のように感じられますが、実際には急速に変化する大都市です。異なる時代の建築を比べることで、政治体制と経済が都市の尺度を変えたことが分かります。
+
+![青空にそびえるワルシャワの文化科学宮殿](/assets/images/living/warsaw-palace-culture-science-editorial-photo.webp "ワルシャワの文化科学宮殿（撮影：J-Connect編集部）")
+
+![ワルシャワ中心街の現代的な高層建築群](/assets/images/living/modern-skyscrapers-center-editorial-photo.webp "ワルシャワ中心街の現代的な高層建築群（撮影：J-Connect編集部）")
 
 ## ヴィスワ川で今のワルシャワへ戻る
 
@@ -81,6 +94,8 @@ official_sources:
 ヴィスワ川の両岸は性格が異なります。中心部側には遊歩道や文化施設が整備され、対岸には比較的自然に近い河岸が残ります。首都の中心で、開発された公共空間と生態系を同時に見られます。
 
 夏は市民が集まり、散歩、音楽、会話を楽しみます。川は破壊と再建の歴史から離れ、現在の生活を感じる場所です。同時に増水や季節変化へ応答する自然空間でもあり、都市がすべてを固定できないことを思い出させます。
+
+![ヴィスワ川越しに眺めるワルシャワの市街地](/assets/images/living/vistula-riverbank-city-editorial-photo.webp "ヴィスワ川越しに眺めるワルシャワの市街地（撮影：J-Connect編集部）")
 
 ## 一泊二日なら、再建と記憶に分ける
 

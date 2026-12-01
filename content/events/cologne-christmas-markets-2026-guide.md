@@ -28,7 +28,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-11-25"
+updated_at: "2026-11-30"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -73,6 +73,8 @@ image_credit: "Wikimedia Commons / Franz Gerd Frank / CC BY-SA 4.0"
 19世紀の詩人アウグスト・コピッシュの詩で広く知られるようになったこの物語は、今もケルンの人にとって身近な昔話です。大聖堂の近くには小人たちを描いた噴水もあり、市の装飾や屋台の名前にもその世界が生かされています。働き者の小人と、好奇心で幸運を逃した人間の話は、子どもと一緒に聞いても大人が聞いても、少し考えさせられる結末です。
 
 ホイマルクトには期間中スケートリンクが設けられ、市の中で滑る人を眺めるだけでも冬らしい光景です。2026年は11月23日に始まり、スケートリンクのある会場は2027年1月10日まで続くと複数の案内で紹介されていますが、会場ごとに終了日が異なるため、最新の日程は[koeln.deの旧市街の案内](https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-altstadt/)などで確認してください。
+
+![ケルン旧市街のハインツェルのクリスマスマーケット入口](/assets/images/events/cologne-heinzels-wintermaerchen-editorial-photo.webp "ケルンの旧市街にあるハインツェルのクリスマスマーケットの過去の装飾（撮影：J-Connect編集部）")
 
 ## 2026年の開催情報
 

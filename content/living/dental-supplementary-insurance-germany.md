@@ -23,6 +23,7 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
   - title: "民間医療・介護保険オンブズマン"
     url: "https://www.pkv-ombudsmann.de/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツの歯科補助保険で「契約前の治療」と言われたら｜不払いの理由の読み方と異議申立ての書き方【2026年版】

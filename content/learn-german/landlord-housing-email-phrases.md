@@ -11,6 +11,7 @@ last_verified: "2026-06-19"
 tags: ["住まい","大家","メール"]
 canonical_url: "/germany/ja/learn-german/landlord-housing-email-phrases/"
 related_articles: ["work-email-phrases", "telephone-phrases", "appointment-phrase"]
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 大家・住まいの連絡で使うドイツ語フレーズ

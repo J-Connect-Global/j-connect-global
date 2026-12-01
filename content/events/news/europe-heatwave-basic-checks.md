@@ -14,6 +14,7 @@ last_verified: "2026-07-06"
 canonical_url: "/germany/ja/events/news/europe-heatwave-basic-checks/"
 source_type: "manual"
 related_articles: ["flu-covid-vaccination-2026-27", "snow-ice-clearing-duty-germany", "landlord-housing-email-phrases"]
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ドイツの熱波を暮らしから考える｜住まい・体調・街の暑さ

@@ -25,6 +25,7 @@ official_sources:
   - title: "連邦共同委員会（G-BA）：予防接種指針"
     url: "https://www.g-ba.de/richtlinien/60/"
 related_articles: ["birth-day-germany","birth-procedures-germany","elterngeld-guide-germany","stroller-buying-guide-germany","kita-u3-tagesmutter-guide","health-insurance-guide"]
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツで妊娠・出産する日本人へ｜病院選び・産休・出生届を時期順に

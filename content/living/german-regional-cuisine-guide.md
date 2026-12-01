@@ -8,7 +8,7 @@ summary: "デュッセルドルフの血のソーセージとリンゴ、港町�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-11-29"
 next_review: "2027-02-28"
 canonical_url: "/germany/ja/living/german-regional-cuisine-guide/"
@@ -77,6 +77,8 @@ official_sources:
 | Schnitzel | 薄くのばした肉の料理。paniert はパン粉衣付き。Wiener Schnitzel は子牛、Schweineschnitzel は豚。豚肉を避けたいときは付け合わせのベーコン（Speck）も見る |
 
 ニュルンベルクで焼きたてを買う場合と、ミュンヘンの店で白ソーセージを食べる場合では、同じ「一本」でも大きさが違います。メニューの Stück（個）や Paar（一対）まで読むと量の見当がつきます。[ニュルンベルク観光局のパン入り焼きソーセージ](https://tourismus.nuernberg.de/geniessen/spezialitaeten/nuernberger-bratwuerste/3-im-weggla/)／[バイエルンの白ソーセージ](https://erlebe.bayern/listicles/oberbayern-kulinarisch/)
+
+![こんがり焼いた骨付きの豚肉とジャガイモの付け合わせ](/assets/images/living/roasted-pork-knuckle-plate-editorial-photo.webp "骨付き豚肉のローストと付け合わせの一例（撮影：J-Connect編集部）")
 
 ## 北の港町で食べる魚と、漁師町の食堂の一皿
 

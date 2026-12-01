@@ -20,6 +20,7 @@ official_sources:
     url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/artikel.html"
   - title: "Bundesnetzagentur：通信契約"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 電気・インターネット契約で使うドイツ語｜開通・引っ越し・解約のフレーズ

@@ -28,6 +28,7 @@ official_sources:
     url: "https://naturpark-hohe-mark.de/"
   - title: "Externsteine：見学案内"
     url: "https://www.externsteine-info.de/tickets-und-anreise/tickets/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場

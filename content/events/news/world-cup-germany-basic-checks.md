@@ -13,6 +13,7 @@ updated_at: "2026-08-30"
 last_verified: "2026-07-06"
 canonical_url: "/germany/ja/events/news/world-cup-germany-basic-checks/"
 source_type: "manual"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # 2026年ワールドカップをドイツで観る｜時差とパブリックビューイング文化

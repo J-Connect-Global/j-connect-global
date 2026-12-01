@@ -80,7 +80,8 @@
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-08"
     },
-    "home_image_class": "img-hospital"
+    "home_image_class": "img-hospital",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G003",
@@ -118,7 +119,8 @@
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-07"
     },
-    "home_image_class": "img-meeting"
+    "home_image_class": "img-meeting",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G004",
@@ -160,7 +162,8 @@
     "home_phrase": {
       "de": "Ich möchte meinen Wohnsitz anmelden.",
       "ja": "住所を登録したいです。"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G005",
@@ -202,7 +205,8 @@
     "home_phrase": {
       "de": "Könnte ich einen Besichtigungstermin vereinbaren?",
       "ja": "内見の予約を取れますか。"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G006",
@@ -244,7 +248,8 @@
     "home_phrase": {
       "de": "Haben Sie freie Plätze?",
       "ja": "空きはありますか。"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G007",
@@ -281,7 +286,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-06-20",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G008",
@@ -318,7 +324,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-06-20",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G009",
@@ -394,7 +401,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-06-20",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G011",
@@ -519,7 +527,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-06-20",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G014",
@@ -556,7 +565,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-06-28",
       "next_review_due": "2026-12-28"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G015",
@@ -593,7 +603,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G016",
@@ -630,7 +641,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G017",
@@ -667,7 +679,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G018",
@@ -704,7 +717,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G019",
@@ -752,7 +766,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G020",
@@ -798,7 +813,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-06-28",
       "next_review_due": "2026-12-28"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G021",
@@ -844,7 +860,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G022",
@@ -890,7 +907,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G023",
@@ -936,7 +954,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-20"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G024",
@@ -982,7 +1001,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-06-28",
       "next_review_due": "2026-12-28"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G025",
@@ -1031,7 +1051,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-16",
       "next_review_due": "2026-12-28"
-    }
+    },
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G026",
@@ -1121,7 +1142,8 @@
       "de": "Ich möchte meine Aufenthaltserlaubnis verlängern.",
       "ja": "滞在許可を更新したいです。"
     },
-    "image_alt": "外国人局の窓口でパスポートと滞在許可申請書を確認しながら話す様子"
+    "image_alt": "外国人局の窓口でパスポートと滞在許可申請書を確認しながら話す様子",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G028",
@@ -1176,7 +1198,8 @@
       "de": "Wie soll ich das Medikament einnehmen?",
       "ja": "この薬はどう服用しますか。"
     },
-    "image_alt": "ドイツの薬局で電子健康保険証を提示し薬剤師から薬の説明を受ける様子"
+    "image_alt": "ドイツの薬局で電子健康保険証を提示し薬剤師から薬の説明を受ける様子",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G029",
@@ -1231,7 +1254,8 @@
       "de": "Bitte bestätigen Sie mir den Vertragsbeginn.",
       "ja": "契約開始日を書面で確認してください。"
     },
-    "image_alt": "新居の電気メーター番号とインターネット契約書を見ながらカスタマーサービスへ電話する様子"
+    "image_alt": "新居の電気メーター番号とインターネット契約書を見ながらカスタマーサービスへ電話する様子",
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "G030",
@@ -1286,7 +1310,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-28",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-30",
     "last_verified": "2026-11-28",
     "tags": ["カフェ", "レストラン", "注文", "会計", "A1", "A2"],
     "home_visible": true,

@@ -24,6 +24,7 @@ jobs:
           photos=[('essen-motor-show-2026-guide','Essen Motor Show 2013 (14160332644).jpg'),('boot-duesseldorf-2027-guide','Bavaria boot Düsseldorf 20070121a.jpg'),('cologne-cathedral-632-years','Cologne Cathedral and the Hohenzollern Bridge.jpg')]
           for slug,filename in photos:
               try:
+                  filename=filename.replace(' ','_')
                   h=hashlib.md5(filename.encode()).hexdigest()
                   url='https://upload.wikimedia.org/wikipedia/commons/'+h[0]+'/'+h[:2]+'/'+urllib.parse.quote(filename)
                   req=urllib.request.Request(url,headers={'User-Agent':'J-Connect Global editorial image preparation (https://j-connect-global.com/)'})
@@ -36,7 +37,7 @@ jobs:
                   for suffix,sz in sizes:
                       p=pathlib.Path('assets/img/events/'+slug+suffix)
                       assert p.is_file(),str(p)
-                      limit=min(p.stat().st_size,{' .webp':65000}.get(suffix,80000))
+                      limit=min(p.stat().st_size,{'.webp':65000}.get(suffix,80000))
                       img=ImageOps.fit(im,sz,method=Image.Resampling.LANCZOS)
                       fmt='WEBP' if suffix.endswith('.webp') else 'JPEG'
                       for q in range(84,19,-2):

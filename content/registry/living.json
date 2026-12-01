@@ -8951,6 +8951,22 @@
         "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_200.html"
       },
       {
+        "title": "Georgia Travel：ガブリアゼの時計塔",
+        "url": "https://georgia.travel/gabriadze-clock-tower"
+      },
+      {
+        "title": "Georgia Travel：バグラティ大聖堂",
+        "url": "https://georgia.travel/bagrati-cathedral"
+      },
+      {
+        "title": "Georgia Travel：マルトヴィリ峡谷",
+        "url": "https://georgia.travel/martvili-canyon"
+      },
+      {
+        "title": "Georgia Travel：プロメテウス洞窟",
+        "url": "https://georgia.travel/prometheus-cave"
+      },
+      {
         "title": "Georgia Travel：トビリシ旧市街のアバノトゥバニ",
         "url": "https://georgia.travel/abanotubani-in-tbilisi"
       },
@@ -8984,8 +9000,8 @@
       }
     ],
     "image": "/assets/img/living/georgia-travel-guide.webp",
-    "image_alt": "緑の斜面と石造りの塔があるジョージアのスヴァネティの山村",
-    "image_caption": "スヴァネティ地方の山村と緑豊かな山の斜面（2014年撮影）｜J-Connect編集部撮影",
+    "image_alt": "夕日に染まるコーカサスの峰々とスヴァネティの石造りの塔",
+    "image_caption": "夕焼けに染まるコーカサスの山々とスヴァネティの集落（2024年撮影）｜J-Connect編集部撮影",
     "next_review": "2027-03-01",
     "url": "/germany/ja/living/georgia-travel-guide/",
     "markdown_path": "/content/living/georgia-travel-guide.md",

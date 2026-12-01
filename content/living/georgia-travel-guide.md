@@ -14,8 +14,8 @@ last_verified: "2026-12-01"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/georgia-travel-guide/"
 image: "/assets/img/living/georgia-travel-guide.webp"
-image_alt: "緑の斜面と石造りの塔があるジョージアのスヴァネティの山村"
-image_caption: "スヴァネティ地方の山村と緑豊かな山の斜面（2014年撮影）｜J-Connect編集部撮影"
+image_alt: "夕日に染まるコーカサスの峰々とスヴァネティの石造りの塔"
+image_caption: "夕焼けに染まるコーカサスの山々とスヴァネティの集落（2024年撮影）｜J-Connect編集部撮影"
 related_articles: ["duesseldorf-weekend-trips", "germany-train-travel-guide", "germany-supermarket-wine"]
 official_sources:
   - title: "Lufthansa：ミュンヘン発トビリシ便"
@@ -30,6 +30,14 @@ official_sources:
     url: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/georgiensicherheit-201918"
   - title: "日本外務省：ジョージア危険情報"
     url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_200.html"
+  - title: "Georgia Travel：ガブリアゼの時計塔"
+    url: "https://georgia.travel/gabriadze-clock-tower"
+  - title: "Georgia Travel：バグラティ大聖堂"
+    url: "https://georgia.travel/bagrati-cathedral"
+  - title: "Georgia Travel：マルトヴィリ峡谷"
+    url: "https://georgia.travel/martvili-canyon"
+  - title: "Georgia Travel：プロメテウス洞窟"
+    url: "https://georgia.travel/prometheus-cave"
   - title: "Georgia Travel：トビリシ旧市街のアバノトゥバニ"
     url: "https://georgia.travel/abanotubani-in-tbilisi"
   - title: "UNESCO：ムツヘタの歴史的建造物群"
@@ -52,7 +60,7 @@ official_sources:
 
 コーカサス山脈の雪を戴く峰々、石造りの塔が並ぶ山村、赤い屋根の首都トビリシ、黒海に沈む夕日。ジョージア（Georgien）は、ドイツから飛行機で約4時間で訪れられる、自然と文化の豊かな旅先です。
 
-初めてならトビリシを拠点に4〜5日。山岳地方の風景もじっくり楽しみたいなら8〜10日を確保すると、移動に追われずに過ごせます。この記事ではJ-Connect編集部が2014年および後年に撮影した現地写真を交えながら、ドイツ在住者が旅を組み立てるための情報を紹介します。写真は撮影当時の記録です。運航・道路・施設の現況は訪問日ごとに確認してください。
+初めてならトビリシを拠点に4〜5日。山岳地方の風景もじっくり楽しみたいなら8〜10日を確保すると、移動に追われずに過ごせます。この記事ではJ-Connect編集部が2014年と2024年に撮影した現地写真を交えながら、ドイツ在住者が旅を組み立てるための情報を紹介します。写真は撮影当時の記録です。運航・道路・施設の現況は訪問日ごとに確認してください。
 
 ## まず結論｜旅行日数と目的で選ぶ
 
@@ -112,8 +120,14 @@ official_sources:
 
 対岸の丘に建つサメバ大聖堂は、トビリシの遠景でもひときわ目を引きます。礼拝中は静かにし、肌の露出を控えるなど現地の宗教施設のルールに従いましょう。[地図で見る](https://www.google.com/maps/search/?api=1&query=Holy+Trinity+Cathedral+Tbilisi)
 
-![金色のドームが特徴的なトビリシの大聖堂](/assets/images/living/georgia-tbilisi-sameba-editorial-photo.webp "サメバ大聖堂の外観（2014年）（撮影：J-Connect編集部）")
+![石造りのファサードとアーチが特徴的なサメバ大聖堂](/assets/images/living/georgia-tbilisi-sameba-2024-editorial-photo.webp "サメバ大聖堂の建築（2024年）（撮影：J-Connect編集部）")
 
+
+### ガブリアゼの時計塔（Gabriadze Clock Tower）
+
+旧市街のシャヴテリ通りに、人形劇場と一体になった個性的な時計塔があります。傾いたように見える建物や装飾タイルが、歴史的な街並みに遊び心を加えています。短い旧市街散策にも組み込みやすいスポットです。[地図で見る](https://www.google.com/maps/search/?api=1&query=Gabriadze+Clock+Tower+Tbilisi)
+
+![トビリシ旧市街の装飾的な時計塔と周囲の建物](/assets/images/living/georgia-tbilisi-gabriadze-clock-2024-editorial-photo.webp "ガブリアゼの時計塔と旧市街の建築（2024年）（撮影：J-Connect編集部）")
 
 ### 古都ムツヘタ（Mtskheta）の日帰り旅行
 
@@ -129,7 +143,7 @@ official_sources:
 
 ![石造りの塔と石積みの小道](/assets/images/living/georgia-svaneti-tower-lane-editorial-photo.webp "スヴァネティの石造建築と小道（2014年）（撮影：J-Connect編集部）")
 
-![紅葉と遠くに望むコーカサス山脈](/assets/images/living/georgia-svaneti-autumn-editorial-photo.webp "秋のコーカサスの山と森林（2024年のアルバム素材）（撮影：J-Connect編集部）")
+![紅葉と遠くに望むコーカサス山脈](/assets/images/living/georgia-svaneti-autumn-editorial-photo.webp "秋のコーカサスの山と森林（2024年）（撮影：J-Connect編集部）")
 
 
 ### 上スヴァネティ（Upper Svaneti）の世界遺産
@@ -155,7 +169,25 @@ official_sources:
 
 ![夕方の赤い光を浴びる雪山](/assets/images/living/georgia-svaneti-sunset-editorial-photo.webp "スヴァネティ地方の山岳夕景（2014年）（撮影：J-Connect編集部）")
 
-![緑豊かな岩壁の峡谷と滝](/assets/images/living/georgia-georgia-gorge-editorial-photo.webp "ジョージアの峡谷と水の流れ（撮影地の詳細未確定）（撮影：J-Connect編集部）")
+![秋の山の斜面に放牧される牛](/assets/images/living/georgia-svaneti-pasture-2024-editorial-photo.webp "コーカサスの秋の山岳風景と放牧（2024年）（撮影：J-Connect編集部）")
+
+## クタイシ（Kutaisi）｜西部の歴史都市と自然
+
+### バグラティ大聖堂（Bagrati Cathedral）
+
+クタイシ中心部から丘へ上がると、淡い石造りと緑色の屋根が印象的な大聖堂があります。ジョージア統一の歴史とゆかりが深い建物で、現在の外観は修復・再建を経たものです。[地図で見る](https://www.google.com/maps/search/?api=1&query=Bagrati+Cathedral+Kutaisi)
+
+![バグラティ大聖堂の緑色のドームと石造りの壁](/assets/images/living/georgia-kutaisi-bagrati-2024-editorial-photo.webp "クタイシのバグラティ大聖堂（2024年）（撮影：J-Connect編集部）")
+
+### マルトヴィリ峡谷（Martvili Canyon）と鍾乳洞
+
+クタイシ周辺に滞在するなら、森に囲まれたマルトヴィリ峡谷への遠足も候補になります。岩壁、水の流れ、深い緑が山岳地帯とは違った西部の自然を見せてくれます。歩道やボートの利用可否は天候や水量によって変わるため、訪問前に現地の公式案内を確認してください。[地図で見る](https://www.google.com/maps/search/?api=1&query=Martvili+Canyon)
+
+![樹木に囲まれたマルトヴィリ峡谷の岩壁と水面](/assets/images/living/georgia-martvili-canyon-2024-editorial-photo.webp "マルトヴィリ峡谷の森と水の流れ（2024年）（撮影：J-Connect編集部）")
+
+クタイシ近郊には、カルスト地形を見学できるプロメテウス洞窟（Prometheus Cave）もあります。峡谷と合わせて巡る場合は移動手段と入場時間を確認し、洞窟内の歩行に備えて滑りにくい靴を用意しましょう。[地図で見る](https://www.google.com/maps/search/?api=1&query=Prometheus+Cave+Georgia)
+
+![照明に照らされたジョージアの鍾乳洞の岩壁](/assets/images/living/georgia-western-georgia-cave-2024-editorial-photo.webp "ジョージア西部で撮影した鍾乳洞（2024年、詳細な洞窟名は未確認）（撮影：J-Connect編集部）")
 
 
 ## バトゥミ（Batumi）｜黒海に面する港町
@@ -188,6 +220,10 @@ official_sources:
 | シュクメルリ（Shkmeruli） | 鶏肉をにんにくの効いたソースと合わせた料理 |
 | ロビオ（Lobio） | 豆を使った煮込み料理 |
 | チュルチヘラ（Churchkhela） | くるみなどを果汁を使った生地で包んだ菓子 |
+
+![船型のパンにチーズと卵を載せたハチャプリ](/assets/images/living/georgia-adjaruli-khachapuri-2024-editorial-photo.webp "アジャリア風ハチャプリ（2024年）（撮影：J-Connect編集部）")
+
+![ひだを寄せたジョージアの包み料理ヒンカリ](/assets/images/living/georgia-khinkali-2024-editorial-photo.webp "ヒンカリ（2024年）（撮影：J-Connect編集部）")
 
 ![クリームソースで煮込んだ鶏肉料理](/assets/images/living/georgia-georgia-chicken-cream-editorial-photo.webp "ジョージアで撮影した鶏肉のクリームソース料理（撮影：J-Connect編集部）")
 

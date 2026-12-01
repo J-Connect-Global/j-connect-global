@@ -3,12 +3,12 @@ id: "L590"
 title: "ドイツのクリスマスツリーの捨て方｜NRWの3都市で回収日を探す方法と2027年1月の準備"
 slug: "christmas-tree-disposal-nrw"
 category: "暮らし・買い物"
-summary: "生木のクリスマスツリーはどこへ出す？ デュッセルドルフ・ケルン・ボンの回収条件、2mの長さ制限、回収日の調べ方、飾りの外し方と回収に間に合わない場合の持込先を公式情報で比較。2027年の個別日程は確認でき次第更新します。"
+summary: "生木のクリスマスツリーはどこへ出す？ NRWの3都市の回収条件、2mの長さ制限、飾りの外し方と持込先を公式情報で比較。ケルンは2027年1月7〜22日に無料回収、住所別の日程は公式カレンダーで確認します。"
 status: "draft"
 published: false
 published_at: ""
-updated_at: "2026-11-30"
-last_verified: "2026-11-30"
+updated_at: "2026-12-01"
+last_verified: "2026-12-01"
 next_review: "2026-12-15"
 canonical_url: "/germany/ja/living/christmas-tree-disposal-nrw/"
 article_standard: "2026-11"
@@ -33,7 +33,7 @@ official_sources:
 
 # ドイツのクリスマスツリーの捨て方｜NRWの3都市で回収日を探す方法と2027年1月の準備
 
-ドイツで初めて本物のクリスマスツリーを飾ると、年明けにどこへ捨てるのか迷うことがあります。この記事では、NRWのデュッセルドルフ・ケルン・ボンの公式案内を比べ、自宅の回収日を調べる方法と、回収に出せる状態にする準備を紹介します。2027年1月の住所別回収日は2026年11月30日時点で確認できていないため、前年の日程をそのまま使わず、最新のカレンダーで確認してください。
+ドイツで初めて本物のクリスマスツリーを飾ると、年明けにどこへ捨てるのか迷うことがあります。この記事では、NRWのデュッセルドルフ・ケルン・ボンの公式案内を比べ、自宅の回収日を調べる方法と、回収に出せる状態にする準備を紹介します。2026年12月1日の再確認では、ケルンの2027年の回収期間が公表され、ボンのカレンダーも2027年版に切り替わっていました。住所ごとの回収日は公式カレンダーで確認してください。
 
 ## まず結論
 
@@ -45,9 +45,9 @@ official_sources:
 | ケルン | 午前7時まで | 2m以内、幹の直径15cm以内、飾りなし、プラスチック袋・鉢などなし | 指定集積場所または資源回収施設 |
 | ボン | 午前6時30分まで | 2m以内、飾りなし | 資源回収施設または指定の緑ごみコンテナ |
 
-デュッセルドルフの地区別一覧には現在、2026年1月の日程が掲載されています。ケルンの集積場所案内にも2026年の日付が残っています。2027年の日付はこれらから推測しません。
+**2027年の日程（12月1日確認）**：ケルンは1月7〜22日に無料の戸別回収を実施し、専用集積場所は1月4日〜2月13日に利用できるとAWBが案内しています。ボンの回収日検索は2027年版が初期表示です。デュッセルドルフの地区別一覧にはまだ2026年1月の日程が掲載されているため、2027年の日付は推測しません。
 
-![生木の長さ2m以内とケルンの幹の直径15cm以内を示す図](/assets/images/living/christmas-tree-disposal-size.svg "図解：J-Connect編集部。3都市の公式回収条件に基づく（2026年11月30日確認）。")
+![生木の長さ2m以内とケルンの幹の直径15cm以内を示す図](/assets/images/living/christmas-tree-disposal-size.svg "図解：J-Connect編集部。3都市の公式回収条件に基づく（2026年12月1日確認）。")
 
 ## あなたはどのケース？
 
@@ -67,7 +67,7 @@ official_sources:
 4. **回収日に指定位置へ出す。** 通行人や自転車の邪魔にならない、回収車が近づきやすい場所を選びます。集合住宅では管理会社の案内も確認します。何日も前から路上に出すのではなく、自治体の指定に従いましょう。
 5. **残った場合は持込先を調べる。** 回収時刻は必ずしも早朝に限らず、デュッセルドルフの案内では夜まで回収を行います。ケルンは天候等で遅れることがあります。すぐに別の場所へ捨て直さず、最新の案内や事業者への問い合わせで確認してください。
 
-![自治体公式ページで2027年版と住所を確認し、回収日または持込先を調べる手順](/assets/images/living/christmas-tree-disposal-calendar.svg "図解：J-Connect編集部。2027年の回収日は未確認。")
+![自治体公式ページで2027年版と住所を確認し、回収日または持込先を調べる手順](/assets/images/living/christmas-tree-disposal-calendar.svg "図解：J-Connect編集部。住所別の回収日は公式カレンダーで確認。")
 
 ## 落とし穴
 
@@ -89,7 +89,7 @@ official_sources:
 
 ## 12月に済ませておきたい準備
 
-生木を買ったら、ツリースタンドを置く場所だけでなく、玄関やエレベーターを通して運び出せるかを考えておくと片づけが楽です。飾りを箱へ戻す日、回収日前日の準備、回収当日の3つに分けて、家族で役割を決めてもよいでしょう。回収日が未掲載なら、12月中旬と年明けにカレンダーを再確認してください。
+生木を買ったら、ツリースタンドを置く場所だけでなく、玄関やエレベーターを通して運び出せるかを考えておくと片づけが楽です。飾りを箱へ戻す日、回収日前日の準備、回収当日の3つに分けて、家族で役割を決めてもよいでしょう。デュッセルドルフなど回収日が未掲載の場合は、12月中旬と年明けにカレンダーを再確認してください。
 
 ## 関連記事
 
@@ -98,9 +98,9 @@ official_sources:
 
 ## 公式情報・参考ソース
 
-- [AWISTA Kommunal｜クリスマスツリーの分別・回収条件](https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum)（2026年11月30日確認）
-- [AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）](https://www.awista-kommunal.de/weihnachtsbaum)（2026年11月30日確認）
-- [AWB Köln｜クリスマスツリーの回収・持込方法](https://www.awbkoeln.de/entsorgung-von-abfaellen/weihnachtsbaum)（2026年11月30日確認）
-- [AWB Köln｜住所別回収カレンダー](https://www.awbkoeln.de/abfuhrkalender)（2026年11月30日確認）
-- [bonnorange｜クリスマスツリーの回収条件](https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum)（2026年11月30日確認）
-- [bonnorange｜住所別回収日](https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine)（2026年11月30日確認）
+- [AWISTA Kommunal｜クリスマスツリーの分別・回収条件](https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum)（2026年12月1日確認）
+- [AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）](https://www.awista-kommunal.de/weihnachtsbaum)（2026年12月1日確認）
+- [AWB Köln｜クリスマスツリーの回収・持込方法](https://www.awbkoeln.de/entsorgung-von-abfaellen/weihnachtsbaum)（2026年12月1日確認）
+- [AWB Köln｜住所別回収カレンダー](https://www.awbkoeln.de/abfuhrkalender)（2026年12月1日確認）
+- [bonnorange｜クリスマスツリーの回収条件](https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum)（2026年12月1日確認）
+- [bonnorange｜住所別回収日](https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine)（2026年12月1日確認）

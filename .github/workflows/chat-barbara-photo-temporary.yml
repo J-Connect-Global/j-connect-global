@@ -1,56 +1,34 @@
-name: Temporary verified event cover preparation (do not merge)
+name: Temporary production verification (do not merge)
 on:
   pull_request:
     types: [opened, synchronize, reopened]
 permissions:
   contents: read
 jobs:
-  photos:
+  verify:
     if: github.head_ref == 'chat/diagnostic-barbara-photo-20261201'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 4
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: 5d07f378725d06824a74800ef611fc17cb3d8598
-          persist-credentials: false
-      - run: python3 -m pip install --quiet Pillow
-      - name: Fetch three original photographs and fit within previous asset budget
+      - name: Verify live article and photograph
         shell: bash
         run: |
           python3 - <<'PY'
-          from PIL import Image,ImageOps
-          import urllib.request,urllib.parse,hashlib,io,base64,pathlib
-          photos=[('essen-motor-show-2026-guide','Essen Motor Show 2013 (14160332644).jpg'),('boot-duesseldorf-2027-guide','Bavaria boot Düsseldorf 20070121a.jpg'),('cologne-cathedral-632-years','Cologne Cathedral and the Hohenzollern Bridge.jpg')]
-          for slug,filename in photos:
+          import urllib.request,hashlib
+          origin='https://j-connect-global.com'
+          checks=[('/germany/ja/events/columns/barbara-branches-germany/',['バルバラの枝','KarlGruber','creativecommons.org/licenses/by-sa/4.0/','barbara-branches-germany-og.jpg']),('/germany/ja/events/dresden-striezelmarkt-2026-guide/',['9:45','15:30']),('/sitemap.xml',['/germany/ja/events/columns/barbara-branches-germany/'])]
+          for path,terms in checks:
               try:
-                  filename=filename.replace(' ','_')
-                  h=hashlib.md5(filename.encode()).hexdigest()
-                  url='https://upload.wikimedia.org/wikipedia/commons/'+h[0]+'/'+h[:2]+'/'+urllib.parse.quote(filename)
-                  req=urllib.request.Request(url,headers={'User-Agent':'J-Connect Global editorial image preparation (https://j-connect-global.com/)'})
-                  with urllib.request.urlopen(req,timeout=30) as resp: raw=resp.read(25000001)
-                  assert len(raw)<=25000000
-                  im=ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert('RGB')
-                  print('SOURCE',slug,url,len(raw),hashlib.sha1(raw).hexdigest(),im.size)
-                  sizes=[('.webp',(1200,675)),('-768w.webp',(768,432)),('-480w.webp',(480,270)),('-og.jpg',(1200,630))]
-                  outputs=[]
-                  for suffix,sz in sizes:
-                      p=pathlib.Path('assets/img/events/'+slug+suffix)
-                      assert p.is_file(),str(p)
-                      limit=min(p.stat().st_size,{'.webp':65000}.get(suffix,80000))
-                      img=ImageOps.fit(im,sz,method=Image.Resampling.LANCZOS)
-                      fmt='WEBP' if suffix.endswith('.webp') else 'JPEG'
-                      for q in range(84,19,-2):
-                          buf=io.BytesIO()
-                          img.save(buf,format=fmt,quality=q,optimize=True)
-                          b=buf.getvalue()
-                          if len(b)<=limit: break
-                      assert len(b)<=limit,(slug,suffix,limit,len(b))
-                      outputs.append((str(p),b,q,limit))
-                  for name,b,q,limit in outputs:
-                      print('JC_FILE '+name+' '+str(len(b))+' '+hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()+' quality='+str(q)+' oldlimit='+str(limit))
-                      s=base64.b64encode(b).decode()
-                      for i in range(0,len(s),512): print('JC_B64 '+name+' '+s[i:i+512])
-              except Exception as e:
-                  print('PHOTO_ERROR',slug,str(e))
+                  with urllib.request.urlopen(urllib.request.Request(origin+path,headers={'User-Agent':'J-Connect editorial verification'}),timeout=15) as r:
+                      s=r.read(6000000).decode('utf-8','replace')
+                      print('PUBLIC',path,'HTTP',r.status,'terms',[(t,t in s) for t in terms])
+              except Exception as e: print('PUBLIC',path,'ERROR',str(e))
+          for suffix,expected in [('.webp','46c33d1c3fbf51005c751fe88832b30f28253289'),('-768w.webp','7b36650e2a018d264fae78f71ae2033e7a21b724'),('-480w.webp','98264470f1ce49dd7a3d53539283b1965160f7ca'),('-og.jpg','68f6bd57adb9c8bbba49ac354722c9bf550b7fce')]:
+              try:
+                  path='/assets/img/events/barbara-branches-germany'+suffix
+                  with urllib.request.urlopen(urllib.request.Request(origin+path,headers={'User-Agent':'J-Connect editorial verification'}),timeout=15) as r:
+                      raw=r.read(1000000)
+                      sha=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+                      print('PUBLIC_IMAGE',path,'HTTP',r.status,'bytes',len(raw),'exact_blob',sha==expected)
+              except Exception as e: print('PUBLIC_IMAGE',suffix,'ERROR',str(e))
           PY

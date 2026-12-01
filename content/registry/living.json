@@ -8898,5 +8898,109 @@
         "url": "https://gesund.bund.de/das-e-rezept"
       }
     ]
+  },
+  {
+    "id": "T023",
+    "title": "ドイツから行くジョージア旅行完全ガイド｜トビリシ・コーカサス・黒海・ワインを巡る旅",
+    "slug": "georgia-travel-guide",
+    "category": "観光",
+    "summary": "ドイツから直行便で約4時間。トビリシの旧市街、スヴァネティの山岳景観、バトゥミの黒海、ジョージア料理を編集部の実写真で紹介。旅程、航空券、入国保険、安全情報、移動手段をまとめました。",
+    "published": true,
+    "status": "published",
+    "published_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "tags": [
+      "ジョージア",
+      "トビリシ",
+      "コーカサス",
+      "スヴァネティ",
+      "ドイツ発旅行",
+      "海外旅行",
+      "ワイン"
+    ],
+    "canonical_url": "/germany/ja/living/georgia-travel-guide/",
+    "related_articles": [
+      "duesseldorf-weekend-trips",
+      "germany-train-travel-guide",
+      "germany-supermarket-wine"
+    ],
+    "official_sources": [
+      {
+        "title": "Lufthansa：ミュンヘン発トビリシ便",
+        "url": "https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/muenchen-tiflis"
+      },
+      {
+        "title": "Eurowings：ケルン／ボン発トビリシ便",
+        "url": "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/CGN/nach/GE/TBS.html"
+      },
+      {
+        "title": "ジョージア外務省：ビザ免除対象",
+        "url": "https://www.geoconsul.gov.ge/en/HtmlPage/html/View?id=25"
+      },
+      {
+        "title": "駐日ジョージア大使館：旅行保険の義務化",
+        "url": "https://japan.mfa.gov.ge/en"
+      },
+      {
+        "title": "ドイツ外務省：ジョージア渡航・安全情報",
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/georgiensicherheit-201918"
+      },
+      {
+        "title": "日本外務省：ジョージア危険情報",
+        "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_200.html"
+      },
+      {
+        "title": "Georgia Travel：トビリシ旧市街のアバノトゥバニ",
+        "url": "https://georgia.travel/abanotubani-in-tbilisi"
+      },
+      {
+        "title": "UNESCO：ムツヘタの歴史的建造物群",
+        "url": "https://whc.unesco.org/en/list/708"
+      },
+      {
+        "title": "Georgia Travel：スヴァネティ地方の観光",
+        "url": "https://georgia.travel/unique-things-to-do-in-svaneti"
+      },
+      {
+        "title": "UNESCO：上スヴァネティ",
+        "url": "https://whc.unesco.org/en/list/709"
+      },
+      {
+        "title": "Georgia Travel：バトゥミのヨーロッパ広場",
+        "url": "https://georgia.travel/family-attractions/batumi-europe-square"
+      },
+      {
+        "title": "Georgian Railway：列車時刻表",
+        "url": "https://www.railway.ge/en/traffic-general-schedule/"
+      },
+      {
+        "title": "Georgia Travel：気候と季節",
+        "url": "https://georgia.travel/weather-and-climate/weather-and-seasons"
+      },
+      {
+        "title": "UNESCO：クヴェヴリの伝統的ワイン製法",
+        "url": "https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870"
+      }
+    ],
+    "image": "/assets/img/living/georgia-travel-guide.webp",
+    "image_alt": "緑の斜面と石造りの塔があるジョージアのスヴァネティの山村",
+    "image_caption": "スヴァネティ地方の山村と緑豊かな山の斜面（2014年撮影）｜J-Connect編集部撮影",
+    "next_review": "2027-03-01",
+    "url": "/germany/ja/living/georgia-travel-guide/",
+    "markdown_path": "/content/living/georgia-travel-guide.md",
+    "home_visible": false,
+    "home_order": 250,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial",
+      "last_reviewed_at": "2026-12-01",
+      "next_review_due": "2027-03-01"
+    },
+    "guide_scope": "country"
   }
 ]

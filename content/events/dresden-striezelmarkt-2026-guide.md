@@ -18,19 +18,21 @@ official_sources:
     url: "https://www.dresdnerstollen.com/en/dresden-christmas-stollen/"
   - title: "ドレスデン・シュトレン保護協会：第31回シュトレン祭り（2026年12月5日）"
     url: "https://www.dresdnerstollen.com/herzlich-willkommen-ruth-liebscher/"
+  - title: "ドレスデン・シュトレン保護協会：2026年シュトレン祭りプログラム（11月30日確認）"
+    url: "https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/"
   - title: "ドレスデン市：市内のほかのクリスマスマーケット"
     url: "https://www.dresden.de/de/tourismus/sehen/weihnachtszeit/weitere-weihnachtsmaerkte.php"
 related_articles: ["germany-bread-guide", "german-bread-culture", "gluehwein-christmas-market-guide", "advent-wreath-calendar-origin", "frankfurt-christmas-market-2026-guide", "stuttgart-christmas-market-2026-guide", "nuremberg-christkindlesmarkt-2026-guide"]
 city: "ドレスデン"
 location: "旧市街のアルトマルクト広場"
 event_date: "2026-11-25〜2026-12-24"
-next_review: "2026-11-24"
+next_review: "2026-12-04"
 tags: ["クリスマスマーケット", "ドレスデン", "ザクセン", "シュトレン", "2026年11月", "2026年12月", "アドベント"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-23"
+updated_at: "2026-12-01"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/dresden-striezelmarkt-2026-guide/"
 official_url: "https://striezelmarkt.dresden.de/de/"
@@ -65,7 +67,19 @@ image_credit: "Wikimedia Commons / Dietmar Rabich / CC BY-SA 4.0"
 
 シュトレンの街らしい行事が、毎年アドベント第2日曜日の前の土曜日に開かれる「シュトレン祭り」です。18世紀の君主アウグスト強王がつくらせた巨大なシュトレンにちなみ、1994年から保護協会が開いています。2026年は第31回として12月5日（土）に行われ、旧市街を進む行列のあと、巨大なシュトレンが切り分けられます。[保護協会のお知らせ](https://www.dresdnerstollen.com/herzlich-willkommen-ruth-liebscher/)
 
-行列のルートや時間は、祭りが近づいてから発表されます。この日に合わせて訪れる場合は、保護協会と市の公式サイトで最新の案内を確認してください。
+保護協会が発表した2026年12月5日（土）のプログラムは次のとおりです（2026年12月1日再確認）。
+
+| 時刻（現地時間・予定） | 内容 |
+| --- | --- |
+| 9:45 | 文化宮殿（Kulturpalast）で催し開始 |
+| 10:00 | 開会 |
+| 11:00頃 | 旧市街の行列 |
+| 12:00頃 | 文化宮殿前の舞台へ行列が戻る |
+| 12:00過ぎ | 巨大シュトレンの切り分け |
+| 12:15頃 | 販売・音楽プログラム |
+| 15:30頃 | 終了 |
+
+時刻・内容は変更される場合があります。[主催者の最新プログラム](https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/)を当日も確認してください。市のマーケット公式サイトは11月30日に再取得できなかったため、通常営業時間などは前回確認情報のままです。
 
 ## 世界最大級の木のピラミッドと、プラムの煙突掃除人
 

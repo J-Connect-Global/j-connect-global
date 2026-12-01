@@ -6,8 +6,8 @@ category: "季節・文化"
 title: "聖ニコラウスの日とは？｜12月6日の朝、靴にお菓子が入っている理由と、ラインラントの「ヴェックマン」"
 summary: "ドイツでは12月5日の夜に子どもたちが靴を玄関に置き、6日の朝にはお菓子が入っています。4世紀の司教ニコラウスの伝説、靴を置く習慣の始まり、黒い服の従者クネヒト・ループレヒト、ラインラントのパン「ヴェックマン」、サンタクロースとの関係までを紹介します。"
 official_sources:
-  - title: "カトリック教会ポータル（katholisch.de）：聖ニコラウス"
-    url: "https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus"
+  - title: "カトリック教会ポータル（katholisch.de）：ニコラウスの重要な事実（2026年12月1日確認）"
+    url: "https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten"
   - title: "カトリック教会ポータル（katholisch.de）：ニコラウス 確かな事実"
     url: "https://www.katholisch.de/artikel/15722-nikolaus-die-harten-fakten"
   - title: "ケルン大司教区：ミラのニコラウスの3つの物語"
@@ -18,7 +18,7 @@ official_sources:
     url: "https://www.lvr.de/de/nav_main/derlvr/presse_1/pressemeldungen/press_report_archiv_31360.jsp"
   - title: "LVR 方言地図：ヴェックマン"
     url: "https://dat-portal.lvr.de/orte/regiolektkarten/wortkarten-regiolekt/weckmann"
-related_articles: ["advent-wreath-calendar-origin", "kommern-saint-martin-2026-guide", "christmas-tree-origin-germany"]
+related_articles: ["advent-wreath-calendar-origin", "kommern-saint-martin-2026-guide", "christmas-tree-origin-germany", "barbara-branches-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
@@ -29,10 +29,10 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-11-29"
+updated_at: "2026-12-01"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/saint-nicholas-day-germany/"
-official_url: "https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus"
+official_url: "https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten"
 image: "/assets/img/events/saint-nicholas-day-germany.webp"
 image_alt: "玄関の子ども用ブーツに、みかんと金紙のチョコレートが入っている様子"
 image_caption: "12月5日の夜に置いた靴に、翌朝、小さな贈り物が届く習慣を描いた写真調AI生成画像です。"
@@ -55,13 +55,13 @@ image_credit: "AI生成画像／J-Connect編集部"
 
 ニコラウスの伝説で最もよく知られているのが、貧しい家の3人の娘の話です。
 
-ケルン大司教区によると、ある貧しい父親は、娘たちを結婚させるお金がなく、困り果てていました。それを知ったニコラウスは、夜にこっそり窓から金の塊を投げ入れ、娘たちを救ったと伝えられています（[ケルン大司教区](https://www.erzbistum-koeln.de/presse_und_medien/magazin/Nikolaus-von-Myra-Drei-Geschichten-aus-dem-Leben-des-Heiligen/)）。この話から、ニコラウスは「こっそり贈り物をする人」になりました。絵や像で、ニコラウスが3つの金の玉を持っているのは、この伝説にちなんだものです（[katholisch.de](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus)）。
+ケルン大司教区によると、ある貧しい父親は、娘たちを結婚させるお金がなく、困り果てていました。それを知ったニコラウスは、夜にこっそり窓から金の塊を投げ入れ、娘たちを救ったと伝えられています（[ケルン大司教区](https://www.erzbistum-koeln.de/presse_und_medien/magazin/Nikolaus-von-Myra-Drei-Geschichten-aus-dem-Leben-des-Heiligen/)）。この話から、ニコラウスは「こっそり贈り物をする人」になりました。絵や像で、ニコラウスが3つの金の玉を持っているのは、この伝説にちなんだものです（[katholisch.de](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten)）。
 
 ほかにも、嵐の海で船乗りを救った話などが伝わり、ニコラウスは船乗りの守護聖人としても知られています。
 
 ## 靴を置く習慣は「紙の船」から
 
-12月5日の夜に靴を玄関に置くと、6日の朝にはお菓子が入っている。この習慣のルーツについて、カトリック教会のポータルサイトは、昔の子どもたちが紙で船を作り、ニコラウスからの贈り物を入れてもらおうとした「船を置く」習慣にさかのぼると説明しています（[katholisch.de](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus)）。船乗りの守護聖人らしい始まりです。
+12月5日の夜に靴を玄関に置くと、6日の朝にはお菓子が入っている。この習慣のルーツについて、カトリック教会のポータルサイトは、昔の子どもたちが紙で船を作り、ニコラウスからの贈り物を入れてもらおうとした「船を置く」習慣にさかのぼると説明しています（[katholisch.de](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten)）。船乗りの守護聖人らしい始まりです。
 
 今では、家の玄関や子ども部屋のドアの前に、きれいに磨いた靴や長靴を置くのが一般的です。中に入るのは、みかん、くるみ、ピーナッツ、チョコレートのニコラウス人形などです。幼稚園や学校でも、ニコラウスの格好をした人が来てお菓子を配る行事がよく行われます。
 
@@ -73,7 +73,7 @@ image_credit: "AI生成画像／J-Connect編集部"
 
 ドイツのニコラウスの話には、ちょっと怖い相棒が登場します。黒っぽい服を着て、袋とむちを持った従者「クネヒト・ループレヒト（Knecht Ruprecht）」です。
 
-カトリック教会のポータルサイトによると、クネヒト・ループレヒトは16世紀から記録に残っていて、もともとは子どもたちに行いを正させるための「怖い存在」でした。むちを持った、司教の反対側の役回りです。やがて、贈り物を運ぶ手伝い役へと変わっていきました（[katholisch.de](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus)）。
+カトリック教会のポータルサイトによると、クネヒト・ループレヒトは16世紀から記録に残っていて、もともとは子どもたちに行いを正させるための「怖い存在」でした。むちを持った、司教の反対側の役回りです。やがて、贈り物を運ぶ手伝い役へと変わっていきました（[katholisch.de](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten)）。
 
 地域によって、似た役回りの人物の名前や姿はさまざまです。ルクセンブルクでは、贈り物を持ってくるのは「クレースヒェン（Kleeschen）」と呼ばれ、12月6日は学校がお休みになるそうです（[katholisch.de：クレースヒェンたち](https://katholisch.de/artikel/7172-kleeschen-samichlaus-und-co)）。
 
@@ -110,9 +110,11 @@ image_credit: "AI生成画像／J-Connect編集部"
 
 12月6日の靴に入れるお菓子を選ぶなら、[スーパーで買える季節のお菓子7種](/germany/ja/events/columns/german-christmas-supermarket-sweets/)で、味や原材料を比べられます。
 
-## 参考情報（2026年10月29日参照）
+12月4日の[バルバラの枝を飾る風習](/germany/ja/events/columns/barbara-branches-germany/)も、アドベントの家庭で楽しめる季節の習慣です。
 
-- [katholisch.de：聖ニコラウス](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus)
+## 参考情報（2026年10月29日参照・一部2026年12月1日再確認）
+
+- [katholisch.de：ニコラウスの重要な事実（2026年12月1日再確認）](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten)
 - [katholisch.de：ニコラウス 確かな事実](https://www.katholisch.de/artikel/15722-nikolaus-die-harten-fakten)
 - [katholisch.de：クレースヒェンたち](https://katholisch.de/artikel/7172-kleeschen-samichlaus-und-co)
 - [katholisch.de：いつもクリストキントとは限らない](https://katholisch.de/artikel/4466-nicht-immer-das-christkind)

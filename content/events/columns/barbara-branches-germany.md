@@ -27,13 +27,17 @@ updated_at: "2026-12-01"
 last_verified: "2026-12-01"
 canonical_url: "/germany/ja/events/columns/barbara-branches-germany/"
 official_url: "https://bistum-osnabrueck.de/barbarazweige/"
-image: ""
-image_alt: ""
+image: "/assets/img/events/barbara-branches-germany.webp"
+image_alt: "2014年12月24日にオーストリアで撮影されたバルバラの枝に咲く白い花"
+image_caption: "2014年12月24日、オーストリアで撮影されたバルバラの枝。ドイツの同様の風習を紹介する参考写真。トリミング・縮小・圧縮。"
+image_credit: "Wikimedia Commons / KarlGruber / CC BY-SA 4.0"
 ---
 
 # ドイツのバルバラの枝とは？｜12月4日に飾ってクリスマスに花を咲かせる冬の風習
 
 冬のドイツには、クリスマスツリーやリースとは少し違う、花を待つアドベントの習慣があります。12月4日に木の枝を花瓶へ入れ、クリスマス頃に花が開くのを楽しむ「バルバラの枝（Barbarazweige）」です。庭のない家庭でも花屋で枝を探せるように、由来と植物の選び方、室内での育て方を紹介します。
+
+カバー写真：[Wikimedia Commons / KarlGruber（2014年12月24日、オーストリア）](https://commons.wikimedia.org/wiki/File:Barbarazweig_4011.JPG)。[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。トリミング・縮小・圧縮を施した画像も同ライセンスです。
 
 ## 12月4日、まだ花のない枝を飾る理由
 

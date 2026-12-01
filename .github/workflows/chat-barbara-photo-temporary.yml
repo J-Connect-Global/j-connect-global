@@ -31,7 +31,7 @@ jobs:
           print('VERIFIED_SOURCE '+url+' '+hashlib.sha1(raw).hexdigest())
           im=ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert('RGB')
           print('ORIGINAL_DIMENSIONS '+str(im.size))
-          for name,sz,limit in [('hero.webp',(1200,675),65000),('hero-768w.webp',(768,432),28000),('hero-480w.webp',(480,270),12000),('hero-og.jpg',(1200,630),70000)]:
+          for name,sz,limit in [('hero.webp',(1200,675),43000),('hero-768w.webp',(768,432),21000),('hero-480w.webp',(480,270),10000),('hero-og.jpg',(1200,630),51000)]:
               img=ImageOps.fit(im,sz,method=Image.Resampling.LANCZOS)
               fmt='WEBP' if name.endswith('.webp') else 'JPEG'
               for q in range(84,19,-2):

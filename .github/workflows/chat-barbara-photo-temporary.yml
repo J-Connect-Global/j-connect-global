@@ -1,0 +1,52 @@
+name: Temporary verified Barbara branch photograph (do not merge)
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    if: github.head_ref == 'chat/diagnostic-barbara-photo-20261201'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch and verify the original Commons photo
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/barbara-photo"
+          cd "$RUNNER_TEMP/barbara-photo"
+          python3 -m pip install --quiet Pillow
+          python3 - <<'PY'
+          from PIL import Image,ImageOps
+          import urllib.request,urllib.parse,hashlib,io,base64
+          filename='Barbarazweig_4011.JPG'
+          h=hashlib.md5(filename.encode()).hexdigest()
+          url='https://upload.wikimedia.org/wikipedia/commons/'+h[0]+'/'+h[:2]+'/'+urllib.parse.quote(filename)
+          req=urllib.request.Request(url,headers={'User-Agent':'J-Connect Global editorial image preparation (https://j-connect-global.com/)'})
+          with urllib.request.urlopen(req,timeout=30) as resp:
+              raw=resp.read(15000001)
+          assert len(raw)==5160924, len(raw)
+          assert hashlib.sha1(raw).hexdigest()=='9e95c0cc4115b5cd879b629c898ea1f9b17e471b'
+          print('VERIFIED_SOURCE '+url+' '+hashlib.sha1(raw).hexdigest())
+          im=ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert('RGB')
+          print('ORIGINAL_DIMENSIONS '+str(im.size))
+          for name,sz,limit in [('hero.webp',(1200,675),65000),('hero-768w.webp',(768,432),28000),('hero-480w.webp',(480,270),12000),('hero-og.jpg',(1200,630),70000)]:
+              img=ImageOps.fit(im,sz,method=Image.Resampling.LANCZOS)
+              fmt='WEBP' if name.endswith('.webp') else 'JPEG'
+              for q in range(84,19,-2):
+                  buf=io.BytesIO()
+                  img.save(buf,format=fmt,quality=q,optimize=True)
+                  b=buf.getvalue()
+                  if len(b)<=limit: break
+              assert len(b)<=limit
+              open(name,'wb').write(b)
+              print('JC_FILE '+name+' '+str(len(b))+' '+hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()+' quality='+str(q))
+              s=base64.b64encode(b).decode()
+              for i in range(0,len(s),512): print('JC_B64 '+name+' '+s[i:i+512])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: barbara-licensed-cover
+          path: ${{ runner.temp }}/barbara-photo/
+          retention-days: 3

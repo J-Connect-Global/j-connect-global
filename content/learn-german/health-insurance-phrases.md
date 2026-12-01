@@ -10,6 +10,7 @@ published_at: "2026-06-20"
 last_verified: "2026-06-20"
 tags: ["健康保険","保険証","A1"]
 canonical_url: "/germany/ja/learn-german/health-insurance-phrases/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 保険・健康保険で使うドイツ語

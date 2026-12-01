@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-11-29"
+updated_at: "2026-11-30"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/christmas-tree-origin-germany/"
 official_url: "https://katholisch.de/artikel/317-weihnachtsbaum"
@@ -86,6 +86,8 @@ image_credit: "Wikimedia Commons / Kora27 / CC BY-SA 4.0"
 連邦統計局によると、2024年にドイツに輸入されたクリスマスツリーは180万本で、そのうち83%がデンマークからでした。同じ年、国内でクリスマスツリーを育てている農家は3,310軒ありました（[連邦統計局](https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html)）。飾られるツリーの多くは、ドイツ国内で育てられたものなのです。
 
 ![ドイツで毎年飾られるクリスマスツリー約2,300万〜2,500万本、ノルドマンもみの割合約75〜80%、2024年の輸入180万本（デンマーク産83%）、国内の栽培農家3,310軒を示した図](/assets/images/events/christmas-tree-germany-numbers.svg "図解：J-Connect。ドイツ森林保護協会と連邦統計局の資料に基づく（2026年10月27日参照）。")
+
+![イルミネーションで飾られたクリスマスツリーの一例](/assets/images/events/illuminated-tree-example-editorial-photo.webp "イルミネーションで飾られたクリスマスツリーの一例（撮影地未確定）（撮影：J-Connect編集部）")
 
 ## ツリーを選ぶときのヒント
 

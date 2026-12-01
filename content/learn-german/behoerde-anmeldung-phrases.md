@@ -11,6 +11,7 @@ updated_at: "2026-07-19"
 last_verified: "2026-07-19"
 tags: ["役所","Anmeldung","A1"]
 canonical_url: "/germany/ja/learn-german/behoerde-anmeldung-phrases/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # Anmeldung・ドイツの役所で使う会話フレーズ

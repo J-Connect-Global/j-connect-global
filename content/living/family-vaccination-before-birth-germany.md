@@ -23,6 +23,7 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/sgb_5/__20i.html"
   - title: "ロベルト・コッホ研究所：百日咳予防接種FAQ（近い接触者・出産4週間前の目安）"
     url: "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Pertussis/FAQ-Liste_Pertussis_Impfen.html"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 出産前に家族が受ける予防接種（ドイツ）｜百日咳・インフルエンザの対象と接種時期【2026年版】

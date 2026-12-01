@@ -9,13 +9,13 @@ summary: "ベルリンを、帝国、独裁、分断、再統一の記憶が重�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
+updated_at: "2026-11-30"
 last_verified: "2026-07-19"
 next_review: "2026-09-30"
 canonical_url: "/germany/ja/living/berlin-weekend-trip/"
 hero_image: "/assets/images/living/berlin-weekend-route.svg"
 hero_image_alt: "Berlin HbfからMitte主要スポットを回る週末旅行ルート図"
-hero_image_caption: "初回ベルリンは、Berlin HbfからMitteの歴史スポットを線でつなぐと移動が読みやすくなります。"
+hero_image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 related_articles: ["munich-weekend-trip", "hamburg-weekend-trip", "berlin-wall-history"]
 official_sources:
   - title: "BVG：運賃ゾーン"
@@ -32,6 +32,7 @@ official_sources:
     url: "https://www.smb.museum/en/plan-your-visit/prices-tickets/"
   - title: "Berlin.de：環境ゾーン"
     url: "https://www.berlin.de/en/tourism/travel-information/1760452-2862820-environmental-zone.en.html"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ベルリン1泊2日｜分断と再統一、現代文化を歩いて知る
@@ -44,17 +45,31 @@ official_sources:
 
 中央駅の東側に国会議事堂と政府地区があり、ブランデンブルク門を越えると大通りが博物館島へ延びます。壁の記憶を深く知る場所は中心部の一点にまとまっていないため、初日は国家と記念の空間、二日目は分断の跡か地域文化のどちらかに絞ると理解しやすくなります。
 
+![青空にそびえるベルリンのテレビ塔](/assets/images/living/fernsehturm-blue-sky-editorial-photo.webp "青空にそびえるベルリンのテレビ塔（撮影：J-Connect編集部）")
+
+![赤レンガのベルリン市庁舎](/assets/images/living/rotes-rathaus-brick-editorial-photo.webp "赤レンガのベルリン市庁舎（撮影：J-Connect編集部）")
+
 ## 壊して建て直すことを繰り返した首都
 
 ベルリンの景観は、古い建物が連続して残る歴史都市とは異なります。王都、ドイツ帝国の首都、ナチ体制の中心、戦災都市、東西に分断された都市、再統一後の首都という役割が短い間に入れ替わりました。空き地、再建された外観、現代建築が隣り合うのは、その断絶が街の形に現れているからです。
 
 建物を「本物の古さ」だけで評価せず、なぜ残され、壊され、復元されたのかを見ることがベルリン理解の入口です。新しい建物にも、過去を隠すのか、引用するのか、対話するのかという選択が刻まれています。
 
+![戦災の跡を伝えるカイザー・ヴィルヘルム記念教会](/assets/images/living/kaiser-wilhelm-memorial-church-editorial-photo.webp "戦災の跡を伝えるカイザー・ヴィルヘルム記念教会（撮影：J-Connect編集部）")
+
 ## 国会議事堂と門が語る国家の変化
 
 国会議事堂は帝国時代に建てられ、火災、戦争、分断を経て、再統一後に再び議会の場となりました。屋上のガラスドームは、歴史的外壁に透明な現代建築を重ね、市民が政治を見下ろすという象徴性を持ちます。見学するなら眺望だけでなく、古い石と新しいガラスの関係を見てください。
 
 ブランデンブルク門は、王の都市門から軍事的勝利の象徴、分断の境界、再統一の舞台へ意味を変えてきました。現在のにぎわいだけを見ると、一つの建造物が時代ごとに異なる物語へ使われたことを見落とします。
+
+![ブランデンブルク門の柱と頂上のクアドリガ](/assets/images/living/berlin-brandenburg-gate-editorial-photo.webp "ブランデンブルク門の正面（撮影：J-Connect編集部）")
+
+![ベルリン国会議事堂の屋上にあるガラスのドーム](/assets/images/living/berlin-reichstag-glass-dome-editorial-photo.webp "国会議事堂のガラスドーム（撮影：J-Connect編集部）")
+
+![国会議事堂の屋上とドイツ国旗](/assets/images/living/reichstag-rooftop-flag-editorial-photo.webp "国会議事堂の屋上とドイツ国旗（撮影：J-Connect編集部）")
+
+![国会議事堂正面の石柱と外壁](/assets/images/living/reichstag-column-facade-editorial-photo.webp "国会議事堂正面の石柱と外壁（撮影：J-Connect編集部）")
 
 ## 記念碑は「何を覚えるか」を問いかける
 
@@ -68,11 +83,19 @@ official_sources:
 
 建物ごとに改修や展示変更が続くため、島全体を一日で制覇する必要はありません。時代や地域で一館を選び、「何が展示され、誰の説明で語られているか」を見ると、美術品の数以上の学びがあります。
 
+![シュプレー川越しに見えるベルリン大聖堂と橋](/assets/images/living/berlin-museum-island-spree-editorial-photo.webp "博物館島付近のシュプレー川とベルリン大聖堂（撮影：J-Connect編集部）")
+
+![市街地から見たベルリン大聖堂のドーム](/assets/images/living/cathedral-city-front-editorial-photo.webp "市街地から見たベルリン大聖堂のドーム（撮影：J-Connect編集部）")
+
+![博物館島付近のシュプレー川を進む観光船](/assets/images/living/spree-boat-museum-island-editorial-photo.webp "博物館島付近のシュプレー川を進む観光船（撮影：J-Connect編集部）")
+
 ## 壁の跡は一本の線ではない
 
 ベルリンの壁は、現在の観光名所だけに存在したわけではありません。住宅地、道路、川、墓地を切り、家族や職場を分ける広い境界施設でした。ベルナウアー通りの記念施設では、壁そのものだけでなく、監視区域、逃亡、地域住民の生活を空間として理解できます。
 
 一方、壁画で知られる東側の保存区間は、壁崩壊後に芸術家が自由への期待を描いた場所です。二つを比べると、壁が抑圧の装置であると同時に、再統一後の記憶と表現の媒体にもなったことが見えます。
+
+![ベルリンのオーバーバウム橋と走行する黄色い列車](/assets/images/living/berlin-oberbaum-bridge-rail-editorial-photo.webp "シュプレー川に架かるオーバーバウム橋（撮影：J-Connect編集部）")
 
 ## 現代文化は空白から生まれた
 

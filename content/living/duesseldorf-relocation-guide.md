@@ -16,6 +16,7 @@ related_articles: ["germany-first-30-days", "anmeldung-guide", "health-insurance
 official_sources: []
 image_url: "/assets/images/living/first-month-checklist.webp"
 image_alt: "住居、住民登録、保険、銀行、通信、交通に使うものを順に並べた机"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # デュッセルドルフ赴任ガイド｜渡独前から到着後・本帰国まで、やることと読む記事の順番

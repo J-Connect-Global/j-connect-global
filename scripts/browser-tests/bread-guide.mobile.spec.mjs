@@ -7,15 +7,23 @@ test("bread guide keeps every photo and its attribution together on small screen
   const cards = page.locator(".bread-profile-card");
   await expect(cards).toHaveCount(12);
   const figures = page.locator(".article-content-shell figure");
-  await expect(figures).toHaveCount(15);
+  await expect(figures).toHaveCount(16);
+  await expect(figures.locator(".article-photo-credit")).toHaveCount(15);
+  await expect(figures.locator(".article-editorial-photo-credit")).toHaveCount(1);
   for (const figure of await figures.all()) {
     const photo = figure.locator("img");
     await photo.scrollIntoViewIfNeeded();
     await expect.poll(() => photo.evaluate((image) => image.complete && image.naturalWidth > 0)).toBe(true);
-    const credit = figure.locator("figcaption .article-photo-credit");
+    const editorial = await figure.locator(".article-editorial-photo-credit").count() > 0;
+    const credit = figure.locator(editorial ? "figcaption .article-editorial-photo-credit" : "figcaption .article-photo-credit");
     await expect(credit).toBeVisible();
-    await expect(credit.getByRole("link", { name: "Wikimedia Commons", exact: true })).toHaveAttribute("href", /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
-    await expect(credit.getByRole("link").last()).toHaveAttribute("href", /^https:\/\/creativecommons\.org\//);
+    if (editorial) {
+      await expect(credit).toHaveText("J-Connect編集部撮影");
+      await expect(credit).toHaveCSS("font-weight", "800");
+    } else {
+      await expect(credit.getByRole("link", { name: "Wikimedia Commons", exact: true })).toHaveAttribute("href", /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+      await expect(credit.getByRole("link").last()).toHaveAttribute("href", /^https:\/\/creativecommons\.org\//);
+    }
     const media = figure.locator(".article-hero-frame, picture, img").first();
     const imageBox = await media.boundingBox();
     const creditBox = await credit.boundingBox();

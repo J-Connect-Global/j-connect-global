@@ -406,7 +406,7 @@ ${indent(ogMeta, 2)}
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=mobile-20261116">
-  <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -633,21 +633,25 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    const image = trimmed.match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$/);
+    const image = parseInlineArticleImage(trimmed);
     if (image) {
-      const [, alt, src, title] = image;
-      const normalizedSrc = normalizeHref(src, context);
-      const photoCredit = renderArticlePhotoCredit(normalizedSrc);
-      const renderedImage = renderInlineArticleImage(normalizedSrc, stripInlineMarkdown(alt).trim());
-      const isLocalImage = normalizedSrc.startsWith('/assets/images/') || normalizedSrc.startsWith('/assets/img/');
-      const zoomLink = isLocalImage && ['.svg', '.webp', '.png', '.jpg', '.jpeg'].some((ext) => normalizedSrc.toLowerCase().endsWith(ext))
-        ? `<a class="article-inline-image-zoom" href="${escapeAttribute(normalizedSrc)}" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く">${renderedImage}</a>`
-        : renderedImage;
-      html.push(`<figure class="article-inline-figure">
-  ${zoomLink}
-${title || photoCredit ? `  <figcaption>${title ? escapeHtml(title) : ''}${photoCredit}</figcaption>` : ''}
-</figure>`);
       index += 1;
+      const photos = [image];
+      if (isEditorialPhotoCaption(image[3])) {
+        while (index < lines.length) {
+          let next = index;
+          while (next < lines.length && !lines[next].trim()) next += 1;
+          const following = parseInlineArticleImage(lines[next]?.trim() || '');
+          if (!following || !isEditorialPhotoCaption(following[3])) break;
+          photos.push(following);
+          index = next + 1;
+        }
+      }
+      if (photos.length > 1) {
+        html.push(`<div class="article-editorial-photo-gallery">${photos.map(photo => renderInlineArticleFigure(photo, context, true)).join('\n')}</div>`);
+      } else {
+        html.push(renderInlineArticleFigure(image, context));
+      }
       continue;
     }
 
@@ -698,7 +702,32 @@ const INLINE_IMAGE_VARIANTS = Object.freeze({
   }
 });
 
-function renderInlineArticleImage(src, alt) {
+function parseInlineArticleImage(line) {
+  return line.match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$/);
+}
+
+function isEditorialPhotoCaption(title) {
+  return Boolean(title && title.endsWith('（撮影：J-Connect編集部）'));
+}
+
+function renderInlineArticleFigure([, alt, src, title], context, gallery = false) {
+  const normalizedSrc = normalizeHref(src, context);
+  const photoCredit = renderArticlePhotoCredit(normalizedSrc);
+  const editorial = isEditorialPhotoCaption(title) && !photoCredit;
+  const caption = editorial ? title.replace(/（撮影：J-Connect編集部）$/, '').trim() : title;
+  const editorialCredit = editorial ? '<strong class="article-editorial-photo-credit">J-Connect編集部撮影</strong>' : '';
+  const renderedImage = renderInlineArticleImage(normalizedSrc, stripInlineMarkdown(alt).trim(), gallery);
+  const isLocalImage = normalizedSrc.startsWith('/assets/images/') || normalizedSrc.startsWith('/assets/img/');
+  const zoomLink = isLocalImage && ['.svg', '.webp', '.png', '.jpg', '.jpeg'].some((ext) => normalizedSrc.toLowerCase().endsWith(ext))
+    ? `<a class="article-inline-image-zoom" href="${escapeAttribute(normalizedSrc)}" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く">${renderedImage}</a>`
+    : renderedImage;
+  return `<figure class="article-inline-figure${editorial ? ' article-editorial-photo' : ''}">
+  ${zoomLink}
+${caption || photoCredit || editorialCredit ? `  <figcaption>${caption ? escapeHtml(caption) : ''}${editorialCredit}${photoCredit}</figcaption>` : ''}
+</figure>`;
+}
+
+function renderInlineArticleImage(src, alt, gallery = false) {
   const variant = INLINE_IMAGE_VARIANTS[src];
   const safeSrc = escapeAttribute(src);
   const safeAlt = escapeAttribute(alt);
@@ -733,10 +762,12 @@ ${variant.small ? `    <source media="(max-width: 600px)" srcset="${escapeAttrib
   const srcset = candidates
     .map((candidate) => `${escapeAttribute(candidate.src)} ${candidate.width}w`)
     .join(', ');
-  const sizes = '(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)';
+  const sizes = gallery
+    ? '(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)'
+    : '(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)';
 
   return `<picture>
-${small ? `    <source media="(max-width: 600px)" srcset="${escapeAttribute(small.src)}">\n` : ''}${medium ? `    <source media="(max-width: 960px)" srcset="${escapeAttribute(medium.src)}">\n` : ''}    <img src="${safeSrc}" alt="${safeAlt}" width="${localVariant.width}" height="${localVariant.height}" srcset="${srcset}" sizes="${escapeAttribute(sizes)}" loading="lazy" decoding="async">
+${!gallery && small ? `    <source media="(max-width: 600px)" srcset="${escapeAttribute(small.src)}">\n` : ''}${!gallery && medium ? `    <source media="(max-width: 960px)" srcset="${escapeAttribute(medium.src)}">\n` : ''}    <img src="${safeSrc}" alt="${safeAlt}" width="${localVariant.width}" height="${localVariant.height}" srcset="${srcset}" sizes="${escapeAttribute(sizes)}" loading="lazy" decoding="async">
   </picture>`;
 }
 

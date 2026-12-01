@@ -24,6 +24,7 @@ official_sources:
     url: "https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html"
   - title: "ELSTER：開業時の税務登録"
     url: "https://www.portal.elster.de/elsterweb/infoseite/unternehmensgruendung"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツの税務IDが届かないとき｜税務署番号・給与税区分との違いと勤務先に伝えること

@@ -10,6 +10,7 @@ published_at: "2026-06-20"
 last_verified: "2026-06-28"
 tags: ["HelloTalk","言語交換","チャット","会話練習"]
 canonical_url: "/germany/ja/learn-german/hellotalk-language-exchange-guide/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # HelloTalkとは？チャットと通話でドイツ語を練習する方法

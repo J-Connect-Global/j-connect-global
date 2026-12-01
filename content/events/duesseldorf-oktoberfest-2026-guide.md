@@ -81,7 +81,7 @@ official_sources:
 
 この混ざり方には、伝統が観光や娯楽として広がる面と、地域文化が型として再利用される面があります。ミュンヘンの祭りと同じかを採点するより、衣装、料理、音楽、企業席が一つのテントでどう共存しているかを見ると、現代ドイツの祝祭文化として興味深く読めます。
 
-![デュッセルドルフの街で催しへ向かう人々をイメージした風景](/assets/images/living/duesseldorf-japanese-quarter-choice-editorial-v1.webp "AI生成の編集イメージ。実際の会場、交通、来場者を示すものではありません。")
+![ミュンヘンの祭りの発祥とデュッセルドルフの現代的な音楽イベントを比較した案内図](/assets/images/events/oktoberfest-regional-culture.svg "図解：J-Connect編集部。本文で紹介した本祭と地域版の違い。")
 
 ## どの日を選ぶ？
 

@@ -24,6 +24,7 @@ official_sources:
     url: "https://www.louvre.fr/en/visit/accessibility"
   - title: "Musée d’Orsay - Accessibility services"
     url: "https://www.musee-orsay.fr/en/articles/accessibility-services-296252"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # パリ1泊2日｜セーヌ川・マレ地区と美術館一館を味わう

@@ -19,6 +19,7 @@ related_articles: ["stroller-buying-guide-germany","pregnancy-birth-germany","bi
 official_sources:
   - title: "道路交通規則第21条第1a項：子どもの乗車時のチャイルドシート"
     url: "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツ語の商品名つき・新生児用品チェックリスト｜dm・Rossmannで探すときの売り場の言葉【2026年】

@@ -32,7 +32,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-30"
+updated_at: "2026-12-01"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/dresden-striezelmarkt-2026-guide/"
 official_url: "https://striezelmarkt.dresden.de/de/"
@@ -67,14 +67,15 @@ image_credit: "Wikimedia Commons / Dietmar Rabich / CC BY-SA 4.0"
 
 シュトレンの街らしい行事が、毎年アドベント第2日曜日の前の土曜日に開かれる「シュトレン祭り」です。18世紀の君主アウグスト強王がつくらせた巨大なシュトレンにちなみ、1994年から保護協会が開いています。2026年は第31回として12月5日（土）に行われ、旧市街を進む行列のあと、巨大なシュトレンが切り分けられます。[保護協会のお知らせ](https://www.dresdnerstollen.com/herzlich-willkommen-ruth-liebscher/)
 
-保護協会が発表した2026年12月5日（土）のプログラムは次のとおりです（2026年11月30日確認）。
+保護協会が発表した2026年12月5日（土）のプログラムは次のとおりです（2026年12月1日再確認）。
 
 | 時刻（現地時間・予定） | 内容 |
 | --- | --- |
 | 9:45 | 文化宮殿（Kulturpalast）で催し開始 |
 | 10:00 | 開会 |
 | 11:00頃 | 旧市街の行列 |
-| 12:00頃 | 文化宮殿の舞台へ戻り、巨大シュトレンの切り分け |
+| 12:00頃 | 文化宮殿前の舞台へ行列が戻る |
+| 12:00過ぎ | 巨大シュトレンの切り分け |
 | 12:15頃 | 販売・音楽プログラム |
 | 15:30頃 | 終了 |
 

@@ -24,6 +24,7 @@ official_sources:
     url: "https://www.hamburg.com/visitors/sights/architecture/speicherstadt-19324"
   - title: "Landungsbrücken Piers"
     url: "https://www.hamburg.com/visitors/sights/architecture/landungsbruecken-19332"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # ハンブルク1泊2日｜港・倉庫街・公共交通の船で水都を知る

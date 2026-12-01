@@ -10,6 +10,7 @@ published_at: "2026-06-19"
 last_verified: "2026-06-19"
 tags: ["Kita","学校","メール"]
 canonical_url: "/germany/ja/learn-german/kita-school-inquiry-phrases/"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # Kita・学校への問い合わせで使うドイツ語フレーズ

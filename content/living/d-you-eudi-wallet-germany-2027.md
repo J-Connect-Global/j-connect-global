@@ -28,6 +28,7 @@ official_sources:
     url: "https://digital-strategy.ec.europa.eu/en/factpages/european-digital-identity-wallet"
   - title: "EU規則2024/1183：欧州デジタルIDの法的枠組み"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183"
+image_caption: "図解：J-Connect編集部制作。制度の概要を説明するイラストです。"
 ---
 
 # ドイツのデジタル身分証「d-you」とは？2027年1月開始予定と日本人居住者の注意点

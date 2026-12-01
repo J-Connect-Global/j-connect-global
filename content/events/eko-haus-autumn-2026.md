@@ -82,7 +82,7 @@ EKŌ-Hausは、文化施設、仏教寺院、日本庭園、伝統建築の要�
 
 日本人にとって身近な行事でも、宗派や家庭で経験は異なります。「日本ではこうだ」と一つの代表へまとめず、ここで行われる実践を学びます。
 
-![デュッセルドルフの日本文化施設と街の関係を考えながら歩くイメージ](/assets/images/living/duesseldorf-japanese-quarter-choice-editorial-v1.webp "AI生成の編集イメージ。実際のEKŌ-Haus、庭、催しを撮影したものではありません。")
+![展示の鑑賞、茶会や着物の体験、書や寺子屋での学習、法要や法話への参加を分けた案内図](/assets/images/events/eko-haus-event-types.svg "図解：J-Connect編集部。本文で紹介した催しの種類。")
 
 ## 参加に必要な情報
 

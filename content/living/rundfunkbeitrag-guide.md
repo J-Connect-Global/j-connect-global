@@ -33,6 +33,7 @@ official_sources:
     url: "https://www.rundfunkbeitrag.de/presse-und-aktuelles/servicethemen/ploetzlich-post-vom-beitragsservice-meldedatenabgleich-2026-das-muessen-sie-tun"
   - title: "放送負担金州間協定第11条：住民登録データの照合"
     url: "https://www.gesetze-bayern.de/Content/Document/RBeitrStV-11"
+image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツの放送負担金（旧GEZ）｜月18.36ユーロ・同居は1住戸1件・免除と引っ越し

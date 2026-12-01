@@ -8877,5 +8877,66 @@
     ],
     "image": "/assets/img/events/germany-events-2027.webp",
     "image_alt": "キール湾を進む大型帆船と多数のヨットを上空から見た様子"
+  },
+  {
+    "slug": "barbara-branches-germany",
+    "id": "C035",
+    "content_type": "column",
+    "url": "/germany/ja/events/columns/barbara-branches-germany/",
+    "markdown_path": "/content/events/columns/barbara-branches-germany.md",
+    "canonical_url": "/germany/ja/events/columns/barbara-branches-germany/",
+    "published": false,
+    "status": "draft",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "disclaimer_type": "editorial_column",
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "J-Connect編集部（出典確認・写真と公開QA待ち）",
+      "last_reviewed_at": "2026-12-01",
+      "next_review_due": "2027-11-15"
+    },
+    "title": "ドイツのバルバラの枝とは？｜12月4日に飾ってクリスマスに花を咲かせる冬の風習",
+    "category": "季節・文化",
+    "summary": "12月4日の聖バルバラの日には、花瓶に果樹の枝を飾る伝統があります。由来、向いている枝、花芽の見分け方、水替え、暖房のある室内での注意点まで、庭がない家庭でも楽しめるように紹介します。",
+    "published_at": "",
+    "last_verified": "2026-12-01",
+    "tags": [
+      "バルバラの枝",
+      "12月4日",
+      "クリスマス",
+      "アドベント",
+      "ドイツ文化",
+      "花のある暮らし"
+    ],
+    "updated_at": "2026-12-01",
+    "related_articles": [
+      "advent-wreath-calendar-origin",
+      "saint-nicholas-day-germany",
+      "christmas-tree-origin-germany"
+    ],
+    "city": "ドイツ全土",
+    "location": "",
+    "event_date": "2026-12-04 聖バルバラの日",
+    "official_url": "https://bistum-osnabrueck.de/barbarazweige/",
+    "official_sources": [
+      {
+        "title": "オスナブリュック司教区：バルバラの枝（2026年12月1日確認）",
+        "url": "https://bistum-osnabrueck.de/barbarazweige/"
+      },
+      {
+        "title": "バイエルン州ブドウ・園芸研究所（園芸アカデミー）：クリスマスに咲く花（2026年12月1日、掲載本文取得）",
+        "url": "https://lwg.bayern.de/gartenakademie/gartendokumente/wochentipps/389344/index.php"
+      },
+      {
+        "title": "DOMRADIO：フルダの修道院の栽培経験に基づくインタビュー（2026年12月1日確認）",
+        "url": "https://www.domradio.de/artikel/wie-man-barbarazweige-weihnachten-zum-bluehen-bringt"
+      }
+    ],
+    "image": "",
+    "image_alt": ""
   }
 ]

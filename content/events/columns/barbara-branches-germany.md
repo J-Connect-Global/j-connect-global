@@ -12,6 +12,8 @@ official_sources:
     url: "https://lwg.bayern.de/gartenakademie/gartendokumente/wochentipps/389344/index.php"
   - title: "DOMRADIO：フルダの修道院の栽培経験に基づくインタビュー（2026年12月1日確認）"
     url: "https://www.domradio.de/artikel/wie-man-barbarazweige-weihnachten-zum-bluehen-bringt"
+  - title: "バイエルン農業者協会：バルバラの枝（2020年12月4日掲載、2026年12月1日確認）"
+    url: "https://www.bayerischerbauernverband.de/themen/ernaehrung-verbraucher/barbarazweige-16391"
 related_articles: ["advent-wreath-calendar-origin","saint-nicholas-day-germany","christmas-tree-origin-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -19,10 +21,10 @@ location: ""
 event_date: "2026-12-04 聖バルバラの日"
 next_review: "2027-11-15"
 tags: ["バルバラの枝","12月4日","クリスマス","アドベント","ドイツ文化","花のある暮らし"]
-published: false
-status: "draft"
+published: true
+status: "published"
 source_type: "manual"
-published_at: ""
+published_at: "2026-12-01"
 updated_at: "2026-12-01"
 last_verified: "2026-12-01"
 canonical_url: "/germany/ja/events/columns/barbara-branches-germany/"
@@ -74,7 +76,7 @@ image_credit: "Wikimedia Commons / KarlGruber / CC BY-SA 4.0"
 1. **枝を用意する。** 12月4日を目安に、冬の寒さを経験した花芽のある枝を用意します。暖かい秋の後は、開花が遅れることがあります。
 2. **切り口を整える。** 清潔な道具で斜めに切り直し、切った部分をすぐぬるめの水へ入れます。大人が道具を扱い、枝が倒れない花瓶を選びます。
 3. **暖房の熱が直接当たらない場所へ。** 初めから熱い場所へ移す必要はありません。暖かくなりすぎず、乾燥しすぎない場所で様子を見ます。
-4. **水を替えて観察する。** 州の園芸アカデミーは3〜4日ごとの水替えと花瓶の洗浄を勧めています。つぼみが膨らむか、枝が乾いていないかを確認しましょう。
+4. **水を替えて観察する。** 州の園芸アカデミーとバイエルン農業者協会はいずれも3〜4日ごとの水替えを勧めています。花瓶も洗浄しましょう。つぼみが膨らむか、枝が乾いていないかを確認しましょう。
 
 ![枝の準備、斜めの切り口、暖房から離す、水替えと観察の四工程](/assets/images/events/barbara-branches-care.svg "図解：J-Connect編集部。園芸アカデミーの案内とフルダの修道院のインタビューに基づく。")
 
@@ -104,5 +106,7 @@ image_credit: "Wikimedia Commons / KarlGruber / CC BY-SA 4.0"
 - [オスナブリュック司教区：バルバラの枝（2026年12月1日確認）](https://bistum-osnabrueck.de/barbarazweige/)
 - [バイエルン州ブドウ・園芸研究所（園芸アカデミー）：クリスマスに咲く花（2026年12月1日、掲載本文取得）](https://lwg.bayern.de/gartenakademie/gartendokumente/wochentipps/389344/index.php)
 - [DOMRADIO：フルダの修道院の栽培経験に基づくインタビュー（2026年12月1日確認）](https://www.domradio.de/artikel/wie-man-barbarazweige-weihnachten-zum-bluehen-bringt)
+
+- [バイエルン農業者協会：バルバラの枝（2020年12月4日掲載、2026年12月1日確認）](https://www.bayerischerbauernverband.de/themen/ernaehrung-verbraucher/barbarazweige-16391)
 
 文化的背景は教会の案内、植物の種類と手入れは園芸アカデミーおよび修道院の実践紹介を参照しました。特定の家庭での体験談や、開花日の保証を示すものではありません。

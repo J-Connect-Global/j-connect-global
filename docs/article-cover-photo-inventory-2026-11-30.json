@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "scope": "全公開記事のmainレジストリ。画像の目視・ライセンス監査ではない。imageを優先、image_urlを代替として分類。",
   "counts": {
     "requires_visual_review": 46,
     "missing_or_placeholder": 63,
-    "declared_photo": 28,
+    "declared_photo": 29,
     "declared_ai_photo": 57,
     "illustration_metadata": 78
   },
   "categories": {
     "living": 119,
-    "events": 122,
+    "events": 123,
     "learn-german": 31
   },
-  "total": 272,
+  "total": 273,
   "entries": [
     {
       "id": "L045",
@@ -2733,6 +2733,16 @@
       "image": "/assets/img/learn-german/cafe-restaurant-phrases.webp",
       "image_alt": "カフェのカウンターで飲み物を注文する客と店員を描いたAI生成イラスト",
       "classification": "declared_ai_photo",
+      "visual_verified": false
+    },
+    {
+      "id": "C035",
+      "category": "events",
+      "slug": "barbara-branches-germany",
+      "url": "/germany/ja/events/columns/barbara-branches-germany/",
+      "image": "/assets/img/events/barbara-branches-germany.webp",
+      "image_alt": "2014年12月24日にオーストリアで撮影されたバルバラの枝に咲く白い花",
+      "classification": "declared_photo",
       "visual_verified": false
     }
   ]

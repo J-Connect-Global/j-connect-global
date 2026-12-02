@@ -1072,7 +1072,7 @@ ${indent(messages, 4)}
     const ownRole = rows.find(([role]) => ownRoles.test(role))?.[0] || '自分';
     const inPerson = otherRole === '医師';
     const portrait = (side, image, role) => `<figure class="learn-dialogue-character" data-character="${side}">
-      <img src="/assets/images/learn-german/hospital-roleplay-${image}.webp" width="480" height="720" loading="lazy" decoding="async" alt="${escapeAttribute(role)}の学習用人物イメージ">
+      <img src="/assets/images/learn-german/hospital-roleplay-${image}.webp" width="336" height="504" loading="lazy" decoding="async" alt="${escapeAttribute(role)}の学習用人物イメージ">
       <figcaption>${escapeHtml(role)}</figcaption>
     </figure>`;
     return `<section class="learn-dialogue learn-dialogue--photo" data-learn-dialogue data-roleplay-mode="${inPerson ? 'in-person' : 'phone'}" aria-label="${label}">

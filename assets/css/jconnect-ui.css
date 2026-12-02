@@ -3917,7 +3917,7 @@
     margin:0 0 10px;
     border:1px solid var(--jc-line);
     border-radius:var(--jc-radius-md);
-    background:var(--jc-surface, #fff);
+    background:var(--jc-panel);
     overflow:hidden;
   }
 

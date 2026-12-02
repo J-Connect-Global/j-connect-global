@@ -60,3 +60,43 @@
 .jcr-my-page>[data-jcr-my-status]{min-height:22px;margin-top:12px}
 @media(max-width:760px){.jcr-search{padding:14px;margin:14px 0}.jcr-search-heading{align-items:flex-start}.jcr-search-heading p{font-size:12px}.jcr-my-link{font-size:12px}.jcr-search-form{grid-template-columns:minmax(0,1fr)}.jcr-search-form textarea{font-size:16px}.jcr-search-form .jcr-primary{min-height:42px}.jcr-result-list,.jcr-my-grid{grid-template-columns:minmax(0,1fr)}.jcr-my-header,.jcr-storage-note,.jcr-backup{align-items:flex-start;flex-direction:column}.jcr-my-card{padding:15px}.jcr-task-form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.jcr-task-form button{grid-column:1/-1;grid-row:3}.jcr-task-details{grid-template-columns:minmax(0,1fr)}.jcr-task-details input[type="text"]{font-size:16px}.jcr-task-form input{font-size:16px}.jcr-selection-dialog{position:fixed;inset:auto 0 0!important;width:100%;max-height:56dvh;border-radius:16px 16px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom))}}
 @media print{.jcr-article-actions,.jcr-selection-trigger,.jcr-selection-dialog{display:none!important}}
+
+/* Reader discovery and saved-article navigation */
+.jcr-article-thumbnail{width:128px;height:86px;object-fit:cover;border-radius:8px;flex:none;display:block;background:var(--jcr-soft)}
+.jcr-result .jcr-article-thumbnail{width:124px;height:84px;align-self:flex-start}
+.jcr-saved-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.jcr-saved-copy a{font-weight:700;line-height:1.55}
+.jcr-saved-category{color:var(--jcr-muted);font-size:11.5px;font-weight:650}
+.jcr-saved-row{align-items:center}
+.jcr-saved-controls{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px;margin:12px 0}
+.jcr-saved-controls input{grid-column:1/-1}
+.jcr-saved-controls input,.jcr-saved-controls select{width:100%;min-width:0;box-sizing:border-box;min-height:40px;padding:8px 11px;background:var(--jcr-soft);color:var(--jcr-text);border:1px solid var(--jcr-border);border-radius:8px;font:inherit;font-size:13px}
+.jcr-saved-controls input:focus-visible,.jcr-saved-controls select:focus-visible{outline:2px solid var(--jcr-blue);outline-offset:2px}
+.jcr-my-saved [data-jcr-saved]{margin-bottom:14px}
+.jcr-header-bookmarks{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;border:0;border-radius:9px;background:transparent;color:#e3a32b;cursor:pointer;font:700 23px/1 system-ui,sans-serif;padding:0}
+.jcr-header-bookmarks:hover,.jcr-header-bookmarks[aria-expanded="true"]{background:var(--jcr-soft)}
+.jcr-header-bookmarks:focus-visible{outline:2px solid var(--jcr-blue);outline-offset:2px}
+.jcr-header-bookmark-count{position:absolute;top:0;right:0;min-width:16px;height:16px;padding:0 3px;border-radius:12px;background:#0756a0;color:white;font:700 10px/16px system-ui,sans-serif;text-align:center}
+.jcr-header-bookmark-count[hidden],.jcr-header-bookmark-panel[hidden]{display:none!important}
+.jcr-header-bookmark-panel{position:fixed;z-index:10005;width:min(410px,calc(100vw - 16px));max-height:calc(100dvh - 100px);display:flex;flex-direction:column;box-sizing:border-box;background:var(--jcr-surface);border:1px solid var(--jcr-border);border-radius:14px;padding:14px;box-shadow:0 16px 48px rgba(13,56,100,.22);color:var(--jcr-text)}
+.jcr-header-bookmark-panel header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.jcr-header-bookmark-panel header h2{font-size:17px;margin:0;color:var(--jcr-text)}
+.jcr-header-bookmark-list{min-height:0;overflow:auto;overscroll-behavior:contain}
+.jcr-header-bookmark-panel .jcr-saved-row{padding:10px 0}
+.jcr-header-bookmark-panel .jcr-article-thumbnail{width:79px;height:55px;border-radius:6px}
+.jcr-header-bookmark-panel .jcr-saved-copy a{font-size:13px}
+.jcr-header-my-link{margin-top:12px;width:100%;box-sizing:border-box}
+.jcr-chat-greeting{position:absolute;bottom:62px;right:0;width:min(300px,calc(100vw - 30px));box-sizing:border-box;border:1px solid var(--jcr-border);border-radius:15px;background:var(--jcr-surface);color:var(--jcr-text);padding:16px 15px 13px;box-shadow:0 10px 32px rgba(13,56,100,.2);line-height:1.55}
+.jcr-chat-greeting:after{content:"";position:absolute;right:19px;bottom:-7px;width:13px;height:13px;background:var(--jcr-surface);border-right:1px solid var(--jcr-border);border-bottom:1px solid var(--jcr-border);transform:rotate(45deg)}
+.jcr-chat-greeting strong{display:block;color:var(--jcr-text);padding-right:22px;font-size:14px}
+.jcr-chat-greeting p{color:var(--jcr-muted);font-size:13px;margin:5px 0 11px}
+.jcr-greeting-dismiss{position:absolute;top:8px;right:8px;width:25px;height:25px;border:0;border-radius:50%;background:var(--jcr-soft);color:var(--jcr-text);font-size:18px;cursor:pointer;line-height:1}
+.jcr-greeting-ask,.jcr-greeting-voice{border:0;border-radius:8px;min-height:34px;padding:5px 10px;font:inherit;font-weight:700;font-size:12px;line-height:1.5;cursor:pointer}
+.jcr-greeting-ask{background:#0756a0;color:#fff}.jcr-greeting-voice{background:var(--jcr-soft);color:var(--jcr-text);margin-left:7px}
+.jcr-greeting-ask:focus-visible,.jcr-greeting-voice:focus-visible,.jcr-greeting-dismiss:focus-visible{outline:2px solid var(--jcr-blue);outline-offset:2px}
+@media(max-width:760px){.jcr-result .jcr-article-thumbnail{width:86px;height:69px}.jcr-saved-row .jcr-article-thumbnail{width:82px;height:60px}.jcr-header-bookmarks{width:32px;height:32px;font-size:20px}.jcr-header-bookmark-panel{max-height:calc(100dvh - 80px)}.jcr-chat-greeting{bottom:57px;width:min(270px,calc(100vw - 24px));padding:12px}.jcr-saved-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:370px){.jcr-saved-controls{grid-template-columns:1fr}.jcr-result .jcr-article-thumbnail{width:72px;height:64px}.jcr-saved-row .jcr-article-thumbnail{width:64px;height:52px}.jcr-header-bookmarks{width:29px;height:32px;font-size:19px}}
+@media print{.jcr-header-bookmarks,.jcr-header-bookmark-panel,.jcr-chat-greeting{display:none!important}}
+/* Reserve room for the four header controls even with wider mobile fonts. */
+@media(max-width:440px){body .site-header .brand{gap:5px;flex-shrink:1;min-width:0}body .site-header .brand-logo{width:84px;flex-shrink:0}body .site-header .brand-region{font-size:13px;white-space:nowrap}}
+@media(max-width:350px){body .site-header .brand-logo{width:72px}body .site-header .brand-region{font-size:12px}body .site-header .header-actions{gap:1px}body .site-header .header-category-trigger{width:38px;min-width:38px}body .site-header .theme-toggle{width:36px;min-width:36px}body .site-header .header-search .search-btn{width:32px;min-width:32px}.jcr-header-bookmarks{width:27px}}

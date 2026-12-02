@@ -524,28 +524,27 @@ function validateHome(datasets) {
   const homePath = 'germany/ja/index.html';
   const html = readText(homePath);
 
-  for (const [type, items] of Object.entries(datasets)) {
-    const config = contentTypes[type];
-    const selectableItems = type === 'events'
-      ? items.filter((item) => !['news', 'column'].includes(item.content_type))
-      : items;
-    const selected = homeItems(selectableItems, config.homeLimit, type === 'events', latestContentDate(Object.values(datasets).flat()));
-    const markerContent = extractMarker(html, config.homeMarker);
-
-    for (const item of selected) {
-      if (!html.includes(item.url)) {
-        problems.push(`${homePath} missing selected Home ${type} item: ${item.url}`);
-      }
+  const config = JSON.parse(readText('content/registry/home-features.json'));
+  const publishedBySlug = new Map(Object.values(datasets).flat().filter(item => item.published && item.home_visible).map(item => [item.slug, item]));
+  const picks = {
+    'home-seasonal': [config.seasonal], 'home-travel': [config.rhine],
+    'home-featured': [config.bread, config.rhine, config.event], 'home-living': config.living,
+    'home-learn-german': config.language
+  };
+  for (const [marker, slots] of Object.entries(picks)) {
+    const panel = extractMarker(html, marker);
+    const urls = extractUrls(panel);
+    for (const slot of slots) {
+      const item = publishedBySlug.get(slot.slug);
+      if (!item || !urls.includes(item.url)) problems.push(homePath + ' ' + marker + ' must select a published, Home-visible article: ' + slot.slug);
+      if (slot.image && (!localTargetExists(slot.image) || !panel.includes(slot.image))) problems.push(homePath + ' missing configured editorial image: ' + slot.image);
     }
-
-    for (const item of items.filter((entry) => entry.published !== true || entry.home_visible !== true)) {
-      if (markerContent.includes(item.url)) {
-        problems.push(`${homePath} ${config.homeMarker} includes unpublished or hidden item: ${item.url}`);
-      }
-    }
-
-    validateNoPlaceholderHash(markerContent, `${homePath} ${config.homeMarker}`);
-    validateNoDuplicateUrls(extractUrls(markerContent), `${homePath} ${config.homeMarker}`);
+    validateNoDuplicateUrls(urls, homePath + ' ' + marker);
+    validateNoPlaceholderHash(panel, homePath + ' ' + marker);
+  }
+  const news = extractUrls(extractMarker(html, 'home-news'));
+  for (const url of news) {
+    if (!datasets.events.some(item => item.url === url && item.published && item.content_type === 'news')) problems.push('Home news item must link to a published news article: ' + url);
   }
 }
 
@@ -674,57 +673,6 @@ function localTargetExists(url) {
     return fs.existsSync(path.join(target, 'index.html'));
   }
   return fs.existsSync(`${target}.html`);
-}
-
-function homeItems(items, limit, eventOrder = false, referenceDate = '') {
-  return items
-    .map((item, index) => ({ item, index }))
-    .filter(({ item }) => item.published === true && item.home_visible === true)
-    .sort((a, b) => (eventOrder ? compareHomeEventEntries(a, b, referenceDate) : 0) || compareHomeItemEntries(a, b))
-    .slice(0, limit)
-    .map(({ item }) => item);
-}
-
-// Mirrors build-content.mjs: use the next scheduled date for multi-date events.
-function compareHomeEventEntries(a, b, referenceDate) {
-  const rank = (item) => {
-    const next = getHomeEventDateInfo(item, referenceDate).date;
-    if (!next) return [1, 0];
-    return next >= referenceDate ? [0, Date.parse(next)] : [2, -Date.parse(next)];
-  };
-  const [ra, va] = rank(a.item);
-  const [rb, vb] = rank(b.item);
-  if (ra !== rb) return ra - rb;
-  if (va !== vb) return va - vb;
-  return (a.item.home_order ?? Infinity) - (b.item.home_order ?? Infinity);
-}
-
-function latestContentDate(items) {
-  return items.reduce((latest, item) => {
-    for (const field of ['updated_at', 'published_at']) {
-      const value = String(item?.[field] || '').slice(0, 10);
-      if (/^20\d{2}-\d{2}-\d{2}$/.test(value) && value > latest) latest = value;
-    }
-    return latest;
-  }, '');
-}
-
-function compareHomeItemEntries(a, b) {
-  const aTime = getHomeDateTimestamp(a.item);
-  const bTime = getHomeDateTimestamp(b.item);
-  const aHasDate = Number.isFinite(aTime);
-  const bHasDate = Number.isFinite(bTime);
-  if (aHasDate && bHasDate && aTime !== bTime) return bTime - aTime;
-  if (aHasDate !== bHasDate) return aHasDate ? -1 : 1;
-  return a.index - b.index;
-}
-
-function getHomeDateTimestamp(item) {
-  for (const field of ['lastModifiedAt', 'last_modified_at', 'updatedAt', 'updated_at', 'publishedAt', 'published_at', 'postedAt', 'posted_at', 'date', 'createdAt', 'created_at']) {
-    const time = Date.parse(item?.[field] || '');
-    if (Number.isFinite(time)) return time;
-  }
-  return NaN;
 }
 
 function checkUnique(seen, value, message) {

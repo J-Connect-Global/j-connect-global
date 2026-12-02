@@ -43,8 +43,9 @@
 
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=mobile-20261116">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/destination-hubs.css">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <script src="/assets/js/cookie-consent.js" defer></script>
@@ -59,22 +60,25 @@
   <div class="container header-inner">
     <a class="brand" href="/germany/ja/" aria-label="J-Connect Germany ホーム">
       <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
-      <span class="brand-copy">
-        <span class="brand-title">J-CONNECT GERMANY</span>
-        <span class="brand-sub">J-Connect Global のドイツ向け生活ポータル</span>
-      </span>
+      <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
       <nav class="header-nav" aria-label="主要ナビゲーション">
-        <a href="/germany/ja/">ホーム</a>
-        <a href="/germany/ja/about/">このサイトについて</a>
+        <a href="/germany/ja/living/">生活・手続き</a>
+        <a href="/germany/ja/living/travel/">観光・旅行</a>
+        <a href="/germany/ja/events/" class="active" aria-current="page">ニュース・イベント</a>
+        <a href="/germany/ja/learn-german/">ドイツ語</a>
+        <a href="/germany/ja/jobs/">求人</a>
       </nav>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
-        <summary class="header-category-trigger" aria-haspopup="true">
-          <span>カテゴリ</span>
-          <span class="header-category-chevron" aria-hidden="true">▼</span>
+        <summary class="header-category-trigger" aria-label="サイトメニュー">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </summary>
         <div class="category-dropdown">
+          <a href="/germany/ja/">ホーム</a>
+          <a href="/germany/ja/living/travel/">観光・週末旅行</a>
+          <a href="/germany/ja/tools/">AIツール</a>
+          <a href="/germany/ja/about/">このサイトについて</a>
           <a href="/germany/ja/community/">交流・掲示板</a>
           <a href="/germany/ja/living/">生活・手続き</a>
           <a href="/germany/ja/jobs/">仕事・求人</a>
@@ -90,7 +94,7 @@
               <path d="M16 16l4.5 4.5"></path>
             </svg>
           </span>
-          <input type="search" name="q" placeholder="検索">
+          <input type="search" name="q" aria-label="サイト内検索" placeholder="サイト内を検索">
         </label>
         <button class="search-btn" type="submit" aria-label="検索">
           <span class="search-btn-icon" aria-hidden="true">
@@ -120,32 +124,50 @@
   </div>
 </header>
 <!-- LAYOUT:ja-header:end -->
-<main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack news-events-hub">
-  <section class="jc-page-hero news-events-hero">
-    <div class="jc-eyebrow"><span class="jc-dot"></span>ニュース・イベント</div>
-    <h1>ドイツのニュース・イベント</h1>
-    <p>ドイツ生活に関係するニュース、制度変更、サイトからのお知らせ、NRWや日本関連の交流会・セミナーなどをまとめて確認できます。</p>
-  </section>
-
-  <aside class="jc-trust-notice" aria-labelledby="eventsTrustTitle">
-    <h2 id="eventsTrustTitle">参加前に公式情報を確認してください</h2>
-    <p>開催日、会場、料金、定員、プログラム、交通情報は変更される場合があります。主催者・会場の公式案内を確認し、J-Connect Germany の記事は速報や開催保証の代わりとして使用しないでください。修正情報は <a href="/germany/ja/contact/">お問い合わせ</a> からお知らせいただけます。</p>
-  </aside>
-
-  <section class="jc-section news-events-guide" aria-labelledby="eventsGuideTitle">
-    <div class="jc-section-head">
-      <div>
-        <h2 id="eventsGuideTitle">ドイツの1年と、このページの読み方</h2>
-        <p>このページには、在独日本人の暮らしに関わる制度のニュース、NRWを中心にした催しのガイド、季節の習慣を説明するコラムをまとめています。ニュースは「いつから何が変わるか」、催しのガイドは「なぜ行ってみる価値があるか」、コラムは「なぜドイツではそうなっているのか」を中心に書いています。季節ごとの主な記事は次のとおりです。</p>
+<main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack news-events-hub destination-hub">
+  <div id="news-edition">
+    <!-- CONTENT:events-edition:start -->
+  <nav class="edition-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><span>ニュース・イベント</span></nav>
+      <div class="edition-intro"><div><h1>ドイツのニュース・イベント</h1><p>ドイツの最新ニュースと、日本語で読めるイベント情報をお届けします。</p></div>
+        <div class="edition-tabs" role="group" aria-label="表示する記事"><button type="button" data-news-scope="all" aria-pressed="true">すべて</button><button type="button" data-news-scope="news" aria-pressed="false">ニュース</button><button type="button" data-news-scope="events" aria-pressed="false">イベント</button></div>
       </div>
-    </div>
-    <ul class="news-events-guide-list">
-      <li><strong>秋（10〜11月）：</strong>夏時間の終わり（<a href="/germany/ja/events/columns/germany-winter-time-2026/">冬時間のコラム</a>）、追悼の日が続く<a href="/germany/ja/events/columns/quiet-holidays-november-germany/">11月の静かな祝日</a>、11月11日に始まる<a href="/germany/ja/events/columns/rhineland-carnival-11-11/">ラインラントのカーニバル</a>と、同じ時期の<a href="/germany/ja/events/kommern-saint-martin-2026-guide/">聖マルティン祭のランタン行列</a>。</li>
-      <li><strong>冬（11月下旬〜1月）：</strong><a href="/germany/ja/events/columns/advent-wreath-calendar-origin/">アドベント</a>、<a href="/germany/ja/events/cologne-christmas-markets-2026-guide/">ケルン</a>や<a href="/germany/ja/events/christmas-markets-duesseldorf/">デュッセルドルフ</a>のクリスマスマーケット、<a href="/germany/ja/events/columns/saint-nicholas-day-germany/">聖ニコラウスの日</a>、<a href="/germany/ja/events/columns/germany-silvester-fireworks-rules/">大晦日の花火のルール</a>、1月6日の<a href="/germany/ja/events/columns/three-kings-day-sternsinger/">三賢王の日</a>。</li>
-      <li><strong>2月ごろ：</strong>カーニバルの街頭行事（<a href="/germany/ja/events/cologne-carnival-2026-27-guide/">ケルン</a>・<a href="/germany/ja/events/duesseldorf-carnival-2026-27-guide/">デュッセルドルフ</a>）。日付は復活祭に合わせて毎年変わります。</li>
-      <li><strong>年間を通して：</strong><a href="/germany/ja/events/columns/germany-sunday-rest-shops-closed/">日曜日に店が閉まる理由</a>や<a href="/germany/ja/events/columns/germany-public-holidays-by-state/">州ごとに違う祝日</a>など、暮らしの前提になる習慣。</li>
-    </ul>
-  </section>
+      <figure class="edition-feature">
+      <a class="hub-hero-link" href="/germany/ja/events/cologne-christmas-markets-2026-guide/">
+        <img src="/assets/images/editorial/cologne-christmas-market.webp" alt="ケルン大聖堂前のクリスマスマーケット。赤い屋台の上に金色の照明が輝く" class="edition-hero-image" width="1360" height="648" srcset="/assets/images/editorial/cologne-christmas-market-480w.webp 480w, /assets/images/editorial/cologne-christmas-market-768w.webp 768w, /assets/images/editorial/cologne-christmas-market.webp 1360w" sizes="(max-width: 760px) calc(100vw - 32px), min(960px, 100vw - 64px)" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}" fetchpriority="high">
+        <span class="edition-hero-copy"><span class="edition-label">イベント特集</span><strong>ケルンのクリスマスマーケット</strong></span>
+        <span class="edition-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="edition-photo-note" href="#edition-credits">写真の出典</a>
+    </figure>
+      <div class="edition-news-sections">
+        <section id="hub-latest-news" aria-labelledby="editionNewsHeading"><div class="edition-heading"><h2 id="editionNewsHeading">最新ニュース</h2><a href="#news">ニュース一覧へ</a></div><div class="edition-row-list"><a class="hub-story-link is-row" href="/germany/ja/events/news/germany-january-2027-changes/">
+      <span class="edition-thumb"><img src="/assets/img/events/germany-january-2027-changes.webp" alt="ドイツの制度変更を調べるためカレンダーと書類とユーロ紙幣を整理した机のAI生成イメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-january-2027-changes-480w.webp 480w, /assets/img/events/germany-january-2027-changes-768w.webp 768w, /assets/img/events/germany-january-2027-changes.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"><small class="edition-thumb-credit">AI生成イメージ</small></span>
+      <span class="edition-card-copy"><strong>【2027年1月から】ドイツで何が変わる？ 最低賃金・ドイツチケット・社会保険・児童手当まとめ</strong><small>2026-11-29</small></span>
+    </a>
+  <a class="hub-story-link is-row" href="/germany/ja/events/news/rundfunkbeitrag-meldedatenabgleich-2026/">
+      <span class="edition-thumb"><img src="/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026.webp" alt="ドイツの自宅に届いた行政通知を読んで確認する人のAI生成イメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-480w.webp 480w, /assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-768w.webp 768w, /assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"><small class="edition-thumb-credit">AI生成イメージ</small></span>
+      <span class="edition-card-copy"><strong>ドイツの放送負担金2026</strong><small>2026-11-22</small></span>
+    </a>
+  <a class="hub-story-link is-row" href="/germany/ja/events/news/euro-7-germany-2026/">
+      <span class="edition-thumb"><img src="/assets/img/events/euro-7-germany-2026.webp" alt="ドイツの自動車販売店で新車の特徴を相談する二人のAI生成イメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/euro-7-germany-2026-480w.webp 480w, /assets/img/events/euro-7-germany-2026-768w.webp 768w, /assets/img/events/euro-7-germany-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"><small class="edition-thumb-credit">AI生成イメージ</small></span>
+      <span class="edition-card-copy"><strong>Euro 7は2026年11月29日から新しい車種の型式認証に適用</strong><small>2026-11-22</small></span>
+    </a></div></section>
+        <section id="hub-featured-events" aria-labelledby="editionEventsHeading"><div class="edition-heading"><h2 id="editionEventsHeading">注目のイベント</h2><a href="#events">イベント一覧へ</a></div><div class="edition-card-grid"><a class="hub-story-link" href="/germany/ja/events/christmas-markets-duesseldorf/">
+      <span class="edition-thumb"><img src="/assets/img/events/christmas-markets-duesseldorf.webp" alt="デュッセルドルフ市庁舎前のクリスマスマーケットの夜景" class="article-card-image" width="1024" height="658" srcset="/assets/img/events/christmas-markets-duesseldorf-480w.webp 480w, /assets/img/events/christmas-markets-duesseldorf-768w.webp 768w, /assets/img/events/christmas-markets-duesseldorf.webp 1024w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+      <span class="edition-card-copy"><strong>デュッセルドルフ クリスマスマーケット2026</strong><small>2026-11-19〜2026-12-30・デュッセルドルフ</small></span>
+    </a>
+  <a class="hub-story-link" href="/germany/ja/events/aachen-christmas-market-2026-guide/">
+      <span class="edition-thumb"><img src="/assets/img/events/aachen-christmas-market-2026-guide.webp" alt="2008年撮影のアーヘンのクリスマスマーケットの実写真" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/aachen-christmas-market-2026-guide-480w.webp 480w, /assets/img/events/aachen-christmas-market-2026-guide-768w.webp 768w, /assets/img/events/aachen-christmas-market-2026-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+      <span class="edition-card-copy"><strong>アーヘン・クリスマスマーケット2026</strong><small>2026-11-20〜2026-12-23・アーヘン</small></span>
+    </a>
+  <a class="hub-story-link" href="/germany/ja/events/nrw-christmas-market-day-trips-2026/">
+      <span class="edition-thumb"><img src="/assets/img/events/nrw-christmas-market-day-trips-2026.webp" alt="2013年12月に撮影されたモンシャウの冬の街並みの写真" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/nrw-christmas-market-day-trips-2026-480w.webp 480w, /assets/img/events/nrw-christmas-market-day-trips-2026-768w.webp 768w, /assets/img/events/nrw-christmas-market-day-trips-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+      <span class="edition-card-copy"><strong>NRWの子連れクリスマスマーケット2026</strong><small>2026-11-13〜2027-01-03・NRW・オランダ南部</small></span>
+    </a></div></section>
+      </div>
+      <details class="edition-credits" id="edition-credits"><summary>写真の出典・利用条件</summary><ul><li><span class="article-photo-credit">出典：<a href="https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Weihnachtsmarkt_vor_dem_Rathaus,_Dezember_2022.jpg">Wikimedia Commons</a> ／ 作者：Kürschner ／ 利用条件：<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a> ／ 加工：縮小・WebP変換</span></li><li><span class="article-photo-credit">出典：<a href="https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Aachen_(Markt).jpg">Wikimedia Commons</a> ／ 作者：Amel ／ 利用条件：<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> ／ 加工：横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）</span></li><li><span class="article-photo-credit">出典：<a href="https://commons.wikimedia.org/wiki/File:Monschau%2C_Dezember_2013%2C_020.jpg">Wikimedia Commons</a> ／ 作者：L.1951a ／ 利用条件：<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> ／ 加工：横長トリミング・縮小・WebP/JPEG変換（改変版を元画像と同じCC BY-SAライセンスで公開）</span></li><li><span class="article-photo-credit">出典：<a href="https://commons.wikimedia.org/wiki/File:Christmas_market_-_Cologne,_Germany_-_DSC00428.jpg">Wikimedia Commons</a> ／ 作者：Daderot ／ 利用条件：<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a> ／ 加工：トリミング・縮小・WebP変換。</span></li></ul></details>
+  <!-- CONTENT:events-edition:end -->
+  </div>
 
   <nav class="news-events-ribbon" aria-label="ニュース・イベント内ナビゲーション">
     <a href="#news">
@@ -1475,6 +1497,26 @@
       </nav>
     </aside>
   </div>
+  <aside class="jc-trust-notice" aria-labelledby="eventsTrustTitle">
+    <h2 id="eventsTrustTitle">参加前に公式情報を確認してください</h2>
+    <p>開催日、会場、料金、定員、プログラム、交通情報は変更される場合があります。主催者・会場の公式案内を確認し、J-Connect Germany の記事は速報や開催保証の代わりとして使用しないでください。修正情報は <a href="/germany/ja/contact/">お問い合わせ</a> からお知らせいただけます。</p>
+  </aside>
+
+  <section class="jc-section news-events-guide" aria-labelledby="eventsGuideTitle">
+    <div class="jc-section-head">
+      <div>
+        <h2 id="eventsGuideTitle">ドイツの1年と、このページの読み方</h2>
+        <p>このページには、在独日本人の暮らしに関わる制度のニュース、NRWを中心にした催しのガイド、季節の習慣を説明するコラムをまとめています。ニュースは「いつから何が変わるか」、催しのガイドは「なぜ行ってみる価値があるか」、コラムは「なぜドイツではそうなっているのか」を中心に書いています。季節ごとの主な記事は次のとおりです。</p>
+      </div>
+    </div>
+    <ul class="news-events-guide-list">
+      <li><strong>秋（10〜11月）：</strong>夏時間の終わり（<a href="/germany/ja/events/columns/germany-winter-time-2026/">冬時間のコラム</a>）、追悼の日が続く<a href="/germany/ja/events/columns/quiet-holidays-november-germany/">11月の静かな祝日</a>、11月11日に始まる<a href="/germany/ja/events/columns/rhineland-carnival-11-11/">ラインラントのカーニバル</a>と、同じ時期の<a href="/germany/ja/events/kommern-saint-martin-2026-guide/">聖マルティン祭のランタン行列</a>。</li>
+      <li><strong>冬（11月下旬〜1月）：</strong><a href="/germany/ja/events/columns/advent-wreath-calendar-origin/">アドベント</a>、<a href="/germany/ja/events/cologne-christmas-markets-2026-guide/">ケルン</a>や<a href="/germany/ja/events/christmas-markets-duesseldorf/">デュッセルドルフ</a>のクリスマスマーケット、<a href="/germany/ja/events/columns/saint-nicholas-day-germany/">聖ニコラウスの日</a>、<a href="/germany/ja/events/columns/germany-silvester-fireworks-rules/">大晦日の花火のルール</a>、1月6日の<a href="/germany/ja/events/columns/three-kings-day-sternsinger/">三賢王の日</a>。</li>
+      <li><strong>2月ごろ：</strong>カーニバルの街頭行事（<a href="/germany/ja/events/cologne-carnival-2026-27-guide/">ケルン</a>・<a href="/germany/ja/events/duesseldorf-carnival-2026-27-guide/">デュッセルドルフ</a>）。日付は復活祭に合わせて毎年変わります。</li>
+      <li><strong>年間を通して：</strong><a href="/germany/ja/events/columns/germany-sunday-rest-shops-closed/">日曜日に店が閉まる理由</a>や<a href="/germany/ja/events/columns/germany-public-holidays-by-state/">州ごとに違う祝日</a>など、暮らしの前提になる習慣。</li>
+    </ul>
+  </section>
+
 </main>
 <!-- LAYOUT:ja-footer:start -->
 <footer class="page-footer">
@@ -1519,7 +1561,8 @@
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/main.js"></script>
 <script src="/assets/js/news.js"></script>
+<script src="/assets/js/destination-hubs.js" defer></script>
 <script src="/assets/js/social-share.js"></script>
-<script src="/assets/js/jc-chat-widget.js?v=20261116m" defer></script>
+<script src="/assets/js/jc-chat-widget.js?v=20261202a" defer></script>
 </body>
 </html>

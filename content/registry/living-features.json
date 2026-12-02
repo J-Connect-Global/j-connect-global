@@ -1,0 +1,8 @@
+[
+  { "slug": "anmeldung-guide", "image": "/assets/images/editorial/buergeramt.webp", "alt": "コンスタンツ市民窓口の入口とBürgerbüroの案内表示" },
+  { "slug": "rent-apartment-germany", "image": "/assets/images/editorial/german-housing.webp", "alt": "ケルンのヘンデル通りに並ぶ集合住宅" },
+  { "slug": "kita-u3-tagesmutter-guide", "image": "/assets/images/living/childcare-play-editorial-v2.webp", "alt": "保育者と色とりどりの積み木で遊ぶ子どものイメージ", "ai": true },
+  { "slug": "health-insurance-guide", "image": "/assets/img/learn-german/health-insurance-phrases.webp", "alt": "診察の受付で使う健康保険証のイメージ", "ai": true },
+  { "slug": "germany-bread-guide", "image": "/assets/images/editorial/german-bread.webp", "alt": "店頭の籠に並ぶドイツのパンと種類を示す札" },
+  { "slug": "rhine-river-relax-guide", "image": "/assets/images/editorial/rhine-katz-castle.webp", "alt": "ライン川を行く船とカッツ城" }
+]

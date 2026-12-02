@@ -7,28 +7,18 @@
 .jcw-ico svg{display:block}
 
 /* 右下のロボットボタン */
-.jcw-launcher{position:relative;display:flex;align-items:center;justify-content:center;width:64px;height:64px;margin-left:auto;border:0;border-radius:50%;cursor:pointer;
+.jcw-launcher{position:relative;display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin-left:auto;border:0;border-radius:50%;cursor:pointer;
   background:linear-gradient(145deg,#1769c4,var(--jcw-navy));color:#fff;box-shadow:0 10px 26px rgba(11,58,110,.35),0 2px 6px rgba(11,58,110,.25);transition:transform .18s ease,box-shadow .18s ease}
 .jcw-launcher:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 14px 30px rgba(11,58,110,.42)}
 .jcw-launcher:focus-visible{outline:3px solid #ffb703;outline-offset:3px}
-.jcw-launcher .jcw-ico{width:38px;height:38px}
-.jcw-launcher-dot{position:absolute;top:6px;right:6px;width:13px;height:13px;border-radius:50%;background:#22c55e;border:2px solid #fff}
-.jcw.is-open .jcw-launcher-dot{display:none}
-
-/* スマホの小さな吹き出し */
-.jcw-teaser{position:absolute;right:0;bottom:76px;display:flex;align-items:flex-start;gap:4px;width:min(290px,calc(100vw - 40px));background:var(--jcw-bg);border:1px solid var(--jcw-line);border-radius:16px 16px 4px 16px;box-shadow:0 12px 28px rgba(11,58,110,.2);padding:4px;animation:jcwPop .25s ease}
-.jcw-teaser-open{flex:1;display:flex;flex-direction:column;gap:2px;text-align:left;background:none;border:0;padding:10px 6px 10px 12px;color:var(--jcw-ink);cursor:pointer;font:inherit}
-.jcw-teaser-open strong{font-size:15px;color:var(--jcw-navy)}
-.jcw-teaser-open span{font-size:13px;color:var(--jcw-muted)}
-.jcw-teaser-close{flex:none;width:32px;height:32px;border:0;background:none;color:var(--jcw-muted);font-size:22px;line-height:1;border-radius:8px;cursor:pointer}
-.jcw-teaser-close:hover{background:var(--jcw-soft)}
+.jcw-launcher .jcw-ico,.jcw-launcher .jcw-ico svg{width:27px;height:27px}
 
 /* チャット画面 */
-.jcw-panel{position:absolute;right:0;bottom:80px;display:flex;flex-direction:column;width:400px;height:min(620px,calc(100vh - 120px));background:var(--jcw-bg);border:1px solid var(--jcw-line);border-radius:20px;
+.jcw-panel{position:absolute;right:0;bottom:58px;display:flex;flex-direction:column;width:400px;height:min(620px,calc(100vh - 120px));background:var(--jcw-bg);border:1px solid var(--jcw-line);border-radius:20px;
   box-shadow:0 24px 60px rgba(11,58,110,.28),0 4px 14px rgba(11,58,110,.12);overflow:hidden;animation:jcwPop .25s ease;transform-origin:bottom right}
 @keyframes jcwPop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
 .jcw-restore .jcw-panel{animation:none}
-@media (prefers-reduced-motion:reduce){.jcw-panel,.jcw-teaser{animation:none}.jcw-launcher{transition:none}}
+@media (prefers-reduced-motion:reduce){.jcw-panel{animation:none}.jcw-launcher{transition:none}}
 
 .jcw-head{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 14px;background:linear-gradient(135deg,#0d4a8c,var(--jcw-navy));color:#fff}
 .jcw-avatar{flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.16)}
@@ -46,7 +36,7 @@
 .jcw-body{flex:1;overflow-y:auto;padding:16px 14px 8px;background:var(--jcw-soft);scroll-behavior:smooth;overscroll-behavior:contain}
 .jcw-row{display:flex;gap:8px;margin:0 0 12px}
 .jcw-row-user{justify-content:flex-end}
-.jcw-mini-av{flex:none;display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#dbe9fa;color:var(--jcw-navy);margin-top:2px}
+.jcw-mini-av{flex:none;display:flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:50%;background:#dbe9fa;color:var(--jcw-navy);margin-top:2px}
 .jcw-mini-av .jcw-ico{width:20px;height:20px}
 .jcw-msg{max-width:86%;border-radius:16px;padding:10px 13px;font-size:14.5px;word-break:break-word}
 .jcw-msg p{margin:0 0 6px}
@@ -69,7 +59,7 @@
 .jcw-chips{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 14px 38px}
 .jcw-chip{border:1px solid #b9d2ef;background:#fff;color:var(--jcw-navy);border-radius:999px;padding:6px 11px;font:inherit;font-size:13px;font-weight:700;line-height:1.4;cursor:pointer;text-align:left}
 .jcw-chip:hover{background:#e9f2fd;border-color:var(--jcw-blue)}
-.jcw-chip:focus-visible,.jcw-copy:focus-visible,.jcw-send:focus-visible,.jcw-teaser button:focus-visible{outline:2px solid var(--jcw-blue);outline-offset:2px}
+.jcw-chip:focus-visible,.jcw-copy:focus-visible,.jcw-send:focus-visible{outline:2px solid var(--jcw-blue);outline-offset:2px}
 
 .jcw-sources{margin-top:10px;padding-top:8px;border-top:1px dashed var(--jcw-line);display:flex;flex-direction:column;gap:3px}
 .jcw-sources-h{font-size:12px;font-weight:800;color:var(--jcw-muted);margin:0 0 2px!important}
@@ -98,10 +88,8 @@
 /* スマホ：下からのシート表示 */
 @media (max-width:767px){
   .jcw{right:12px;bottom:calc(12px + env(safe-area-inset-bottom))}
-  .jcw-launcher{width:52px;height:52px}
-  .jcw-launcher .jcw-ico{width:30px;height:30px}
-  .jcw-launcher-dot{top:3px;right:3px;width:11px;height:11px}
-  .jcw-teaser{bottom:62px}
+  .jcw-launcher{width:44px;height:44px}
+  .jcw-launcher .jcw-ico,.jcw-launcher .jcw-ico svg{width:25px;height:25px}
   .jcw.is-open{left:0;right:0;bottom:0}
   .jcw.is-open .jcw-launcher{display:none}
   .jcw-panel{position:fixed;left:0;right:0;bottom:0;width:auto;height:min(82vh,680px);height:min(82dvh,680px);border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom)}
@@ -116,8 +104,8 @@
 
 /* ダークモード */
 :root[data-theme="dark"] .jcw{--jcw-ink:#e6edf5;--jcw-muted:#b8c6d6;--jcw-line:#2f4560;--jcw-soft:#0f1b2a;--jcw-bg:#132235}
-:root[data-theme="dark"] .jcw-msg-ai,:root[data-theme="dark"] .jcw-teaser,:root[data-theme="dark"] .jcw-chip,:root[data-theme="dark"] .jcw-copy,:root[data-theme="dark"] .jcw-input{background:#16273c;color:var(--jcw-ink)}
-:root[data-theme="dark"] .jcw-hello,:root[data-theme="dark"] .jcw-h,:root[data-theme="dark"] .jcw-teaser-open strong{color:#9fcbff}
+:root[data-theme="dark"] .jcw-msg-ai,:root[data-theme="dark"] .jcw-chip,:root[data-theme="dark"] .jcw-copy,:root[data-theme="dark"] .jcw-input{background:#16273c;color:var(--jcw-ink)}
+:root[data-theme="dark"] .jcw-hello,:root[data-theme="dark"] .jcw-h{color:#9fcbff}
 :root[data-theme="dark"] .jcw-chip,:root[data-theme="dark"] .jcw-tool,:root[data-theme="dark"] .jcw-toolcard{color:#cfe3ff!important;border-color:#3d5a7d}
 :root[data-theme="dark"] .jcw-tool,:root[data-theme="dark"] .jcw-toolcard{background:#1a2f48}
 :root[data-theme="dark"] .jcw-chip:hover,:root[data-theme="dark"] .jcw-tool:hover{background:#21395a}

@@ -183,7 +183,7 @@ test("home renders no more than four active Jobs and can activate dark mode", as
   await expect(page.locator("#homeJobsCards .portal3-fallback-actions")).toHaveCount(0);
   await activateDarkMode(page);
   await assertWcagTextContrast(page, "body", "dark-mode body text");
-  await assertWcagTextContrast(page, ".portal3-red", "dark-mode primary action");
+  await assertWcagTextContrast(page, "#living .home-primary", "dark-mode primary action");
   await assertSharedLayout(page);
   await assertRouteReady(page);
 });
@@ -297,11 +297,11 @@ test("Home shows a post published after the last static sync and drops a hidden 
 });
 
 test("Home uses modern responsive hero and bounded Community thumbnail delivery", async ({ page }) => {
-  const heroRequests = [];
+  const imageRequests = [];
   const driveRequests = [];
   page.on("request", (request) => {
     if (request.resourceType() !== "image") return;
-    if (/\/assets\/images\/hero\/home-portal-hero/.test(request.url())) heroRequests.push(request.url());
+    imageRequests.push(request.url());
     if (request.url().startsWith("https://drive.google.com/thumbnail")) driveRequests.push(request.url());
   });
   await page.route("https://drive.google.com/**", (route) => route.fulfill({
@@ -330,11 +330,13 @@ test("Home uses modern responsive hero and bounded Community thumbnail delivery"
     "/assets/data/jobs/jobs.json"
   ]);
 
-  await expect(page.locator(".portal3-hero")).toBeVisible();
-  await expect.poll(() => heroRequests.length, { message: "Home hero must request an image" }).toBeGreaterThan(0);
-  expect(heroRequests).toHaveLength(1);
-  expect(heroRequests[0]).toMatch(/home-portal-hero-1440w\.(?:avif|webp)$/);
-  expect(heroRequests[0]).not.toContain("-dark-");
+  const hero = page.locator(".home-seasonal img");
+  await expect(hero).toBeVisible();
+  await expect(hero).toHaveAttribute("fetchpriority", "high");
+  await expect(hero).toHaveAttribute("srcset", /480w.*768w/);
+  const loadedHero = await hero.evaluate(img => ({ url: img.currentSrc, width: img.naturalWidth }));
+  expect(loadedHero.width).toBeGreaterThan(768);
+  expect(imageRequests.filter(url => url === loadedHero.url)).toHaveLength(1);
 
   const photoId = String(fixturePhotoCommunityPost.post_id || fixturePhotoCommunityPost.id);
   const noImageId = String(fixtureNoImageCommunityPost.post_id || fixtureNoImageCommunityPost.id);
@@ -358,11 +360,12 @@ test("Home uses modern responsive hero and bounded Community thumbnail delivery"
   for (const image of await noImageImages.all()) {
     await expect(image).toHaveAttribute("src", /\/assets\/img\/placeholders\/jconnect-default-card\.webp$/);
   }
+  await cardImage.scrollIntoViewIfNeeded();
+  await expect.poll(() => driveRequests.some(url => /[?&]sz=w480(?:&|$)/.test(url))).toBe(true);
   const uniqueDriveRequests = [...new Set(driveRequests)];
-  expect(uniqueDriveRequests.length).toBeGreaterThanOrEqual(2);
+  expect(uniqueDriveRequests.length).toBeGreaterThanOrEqual(1);
   expect(uniqueDriveRequests.length).toBeLessThanOrEqual(activeCommunityPosts.length * 2);
   expect(uniqueDriveRequests).toEqual(expect.arrayContaining([
-    expect.stringMatching(/[?&]sz=w128(?:&|$)/),
     expect.stringMatching(/[?&]sz=w480(?:&|$)/)
   ]));
   for (const requestUrl of uniqueDriveRequests) {
@@ -393,18 +396,16 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
     await expect(image).toHaveAttribute("width", /\d+/);
     await expect(image).toHaveAttribute("height", /\d+/);
   }
-  await expect(page.locator('.portal3-section-buttons a[href="/germany/ja/jobs/"]')).toHaveAccessibleName(/求人を探す/);
+  await expect(page.locator('#jobs .home-service-links a[href="/germany/ja/jobs/"]')).toHaveAccessibleName(/求人を探す/);
 
   const contrastTargets = [
-    [".portal3-community-date", "Community date"],
-    [".portal3-latest-date", "latest-content date"],
-    [".portal3-panel .portal3-mini small", "panel metadata"],
-    [".portal3-card small", "content-card metadata"],
-    [".portal3-job-card small", "Job card metadata"],
-    [".portal3-job-card em", "Job card emphasis"],
-    [".portal3-news-list small", "news metadata"],
-    [".event-date", "event date"],
-    [".event-date strong", "event date value"]
+    [".home-intro p", "intro text"],
+    [".home-card-copy small", "content card metadata"],
+    [".home-news-item time", "news date"],
+    ["#living .home-primary", "living article action"],
+    ["#homeJobsCards .portal3-job-card small", "job metadata"],
+    ["#homeJobsCards .portal3-job-card em", "job emphasis"],
+    [".home-services .home-trust", "job information note"]
   ];
   for (const [selector, label] of contrastTargets) await assertWcagTextContrast(page, selector, `light-mode ${label}`);
 

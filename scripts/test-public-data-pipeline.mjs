@@ -693,10 +693,12 @@ for (const [type, backText] of [
     const html = read(path.posix.join(publicPath, "index.html"));
     const mobileTocCount = (html.match(/<details class="article-mobile-toc">/g) || []).length;
     const sidebarTocCount = (html.match(/<section class="article-sidebar-card article-sidebar-toc">/g) || []).length;
+    const sharedTocCount = (html.match(/<nav class="reader-contents article-sidebar-toc"/g) || []).length;
+    assert.equal(sharedTocCount, item.editorial_layout === 'illustrated-guide' ? 1 : 0, `${type}/${item.slug} has an invalid shared table of contents`);
     assert.ok(mobileTocCount <= 1, `${type}/${item.slug} has duplicate mobile tables of contents`);
     assert.equal((html.match(/<details class="article-mobile-toc" open>/g) || []).length, 0, `${type}/${item.slug} opens the mobile TOC by default`);
     assert.equal(sidebarTocCount, mobileTocCount, `${type}/${item.slug} must render matching desktop and mobile TOCs`);
-    assert.equal((html.match(/aria-label="記事内目次"/g) || []).length, sidebarTocCount, `${type}/${item.slug} has an invalid desktop TOC label`);
+    assert.equal((html.match(/aria-label="記事内目次"/g) || []).length, sidebarTocCount + sharedTocCount, `${type}/${item.slug} has an invalid desktop TOC label`);
     assert.equal((html.match(/aria-label="モバイル記事内目次"/g) || []).length, mobileTocCount, `${type}/${item.slug} has an invalid mobile TOC label`);
     assert.ok((html.match(/>関連記事<\//g) || []).length <= 1, `${type}/${item.slug} has duplicate related-article headings`);
     assert.ok((html.match(new RegExp(backText, "g")) || []).length <= 1, `${type}/${item.slug} has duplicate back links`);

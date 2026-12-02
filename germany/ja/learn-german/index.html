@@ -43,13 +43,15 @@
 
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=mobile-20261116">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
 <link rel="stylesheet" href="/assets/css/learn-german-flashcards.css?v=word-audio-20261018">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
 
   <script src="/assets/js/cookie-consent.js" defer></script>
+
+<link rel="stylesheet" href="/assets/css/learn-scenes.css">
 
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"ドイツ語学習・実用フレーズ・Web教材","description":"日常生活、役所、病院、仕事で使えるドイツ語フレーズ、学習ルート、外部教材、J-ConnectオリジナルWeb教材をまとめたページです。","inLanguage":"ja","url":"https://j-connect-global.com/germany/ja/learn-german/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://j-connect-global.com/germany/ja/"},{"@type":"ListItem","position":2,"name":"ドイツ語学習・実用フレーズ・Web教材","item":"https://j-connect-global.com/germany/ja/learn-german/"}]}</script>
@@ -61,22 +63,25 @@
   <div class="container header-inner">
     <a class="brand" href="/germany/ja/" aria-label="J-Connect Germany ホーム">
       <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
-      <span class="brand-copy">
-        <span class="brand-title">J-CONNECT GERMANY</span>
-        <span class="brand-sub">J-Connect Global のドイツ向け生活ポータル</span>
-      </span>
+      <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
       <nav class="header-nav" aria-label="主要ナビゲーション">
-        <a href="/germany/ja/">ホーム</a>
-        <a href="/germany/ja/about/">このサイトについて</a>
+        <a href="/germany/ja/living/">生活・手続き</a>
+        <a href="/germany/ja/living/travel/">観光・旅行</a>
+        <a href="/germany/ja/events/">ニュース・イベント</a>
+        <a href="/germany/ja/learn-german/" class="active" aria-current="page">ドイツ語</a>
+        <a href="/germany/ja/jobs/">求人</a>
       </nav>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
-        <summary class="header-category-trigger" aria-haspopup="true">
-          <span>カテゴリ</span>
-          <span class="header-category-chevron" aria-hidden="true">▼</span>
+        <summary class="header-category-trigger" aria-label="サイトメニュー">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </summary>
         <div class="category-dropdown">
+          <a href="/germany/ja/">ホーム</a>
+          <a href="/germany/ja/living/travel/">観光・週末旅行</a>
+          <a href="/germany/ja/tools/">AIツール</a>
+          <a href="/germany/ja/about/">このサイトについて</a>
           <a href="/germany/ja/community/">交流・掲示板</a>
           <a href="/germany/ja/living/">生活・手続き</a>
           <a href="/germany/ja/jobs/">仕事・求人</a>
@@ -92,7 +97,7 @@
               <path d="M16 16l4.5 4.5"></path>
             </svg>
           </span>
-          <input type="search" name="q" placeholder="検索">
+          <input type="search" name="q" aria-label="サイト内検索" placeholder="サイト内を検索">
         </label>
         <button class="search-btn" type="submit" aria-label="検索">
           <span class="search-btn-icon" aria-hidden="true">
@@ -123,17 +128,44 @@
 </header>
 <!-- LAYOUT:ja-header:end -->
 <main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack learn-german-hub">
-  <section class="jc-page-hero">
-    <div class="jc-eyebrow"><span class="jc-dot"></span>ドイツ語・学び</div>
-    <h1>ドイツ語学習・生活で使える実用フレーズとWeb教材</h1>
-    <p>ドイツでの日常生活に使う実用フレーズ、目的別の学習ルート、外部教材・リソース、ブラウザですぐ使えるJ-ConnectオリジナルWeb教材を分けて確認できます。</p>
-    <div class="jc-hero-actions"><a class="jc-button is-primary" href="#phrase-library">フレーズを探す</a><a class="jc-button" href="#learning-routes">ルートを見る</a><a class="jc-button" href="#learning-resources">教材を探す</a><a class="jc-button" href="#original-web-tools">Web教材を使う</a></div>
+  <nav class="scene-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span>ドイツ語</nav>
+  <header class="scene-heading"><div><h1>ドイツ語・学び</h1><p>日常生活や仕事、旅行で使えるドイツ語表現や、学習のコツを紹介します。</p></div><a class="scene-primary" href="#learning-routes">ドイツ語の学習ガイドを見る</a></header>
+  <form class="scene-filter" action="#phrase-library" method="get" aria-label="フレーズ記事を絞り込む">
+    <strong>記事を絞り込む</strong>
+    <label>レベル<select name="level" id="scene-level"><option value="all">すべて</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></label>
+    <label>場面<select name="situation" id="scene-situation"><option value="all">すべて</option><option value="shopping">買い物・外食</option><option value="medical,pharmacy">病院・薬局</option><option value="work,business-email">職場</option><option value="phone,appointment">電話・予約</option><option value="administration,anmeldung">役所</option><option value="housing,landlord">住まい</option><option value="kita,school">Kita・学校</option><option value="bank,insurance">銀行・保険</option><option value="parenting">子育て</option><option value="travel">旅行</option></select></label>
+    <label class="scene-skill">スキル<select name="skill" id="scene-skill"><option value="all">すべて</option><option value="speaking">話す</option><option value="listening">聞く</option><option value="reading">読む</option><option value="writing">書く</option></select></label>
+    <button class="scene-primary" type="submit">記事一覧で見る</button>
+  </form>
+  <section class="scene-showcase" aria-labelledby="scene-title"><h2 id="scene-title">すぐに使えるドイツ語フレーズ</h2>
+    <div class="scene-cards" id="scene-cards" aria-live="polite">
+      <!-- CONTENT:learn-scene-cards:start -->
+      <a class="scene-card" href="/germany/ja/learn-german/cafe-restaurant-phrases/">
+        <div class="scene-photo"><img src="/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp" alt="カフェで楽しむコーヒーとデザート" class="article-card-image" width="1200" height="684" srcset="/assets/images/learn-german/coffee-dessert-example-editorial-photo-480w.webp 480w, /assets/images/learn-german/coffee-dessert-example-editorial-photo-768w.webp 768w, /assets/images/learn-german/coffee-dessert-example-editorial-photo.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"><small>J-Connect編集部撮影</small></div>
+        <div class="scene-copy"><span class="scene-tag">暮らし・外食 · A1 / A2</span><h3>カフェ・レストランで使うドイツ語｜注文・聞き返し・別会計のフレーズ</h3><p>注文から別会計まで</p></div>
+      </a>
+      <a class="scene-card" href="/germany/ja/learn-german/hospital-phrases/">
+        <div class="scene-photo"><img src="/assets/images/living/german-clinic-reception-editorial-v1.webp" alt="病院の窓口で受付スタッフと話す患者のイメージ" class="article-card-image" width="1280" height="853" srcset="/assets/images/living/german-clinic-reception-editorial-v1-480w.webp 480w, /assets/images/living/german-clinic-reception-editorial-v1-768w.webp 768w, /assets/images/living/german-clinic-reception-editorial-v1.webp 1280w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"><small>AI生成イメージ</small></div>
+        <div class="scene-copy"><span class="scene-tag">医療・電話 · A1</span><h3>病院予約の電話で使うドイツ語</h3><p>電話での予約・聞き返し</p></div>
+      </a>
+      <a class="scene-card" href="/germany/ja/learn-german/workplace-conversation-phrases/">
+        <div class="scene-photo"><img src="/assets/img/learn-german/b2-work-german-route.webp" alt="デスクを囲んで同僚と打ち合わせをするイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/learn-german/b2-work-german-route-480w.webp 480w, /assets/img/learn-german/b2-work-german-route-768w.webp 768w, /assets/img/learn-german/b2-work-german-route.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"><small>AI生成イメージ</small></div>
+        <div class="scene-copy"><span class="scene-tag">職場・ビジネスメール · A2 / B1</span><h3>職場会話で使うドイツ語</h3><p>依頼・質問・予定の確認</p></div>
+      </a>
+      <!-- CONTENT:learn-scene-cards:end -->
+    </div>
   </section>
-  <aside class="jc-trust-notice" aria-labelledby="learnTrustTitle">
-    <h2 id="learnTrustTitle">学習素材・外部サービスについて</h2>
-    <p>例文は場面に合わせて調整し、契約・医療・行政など重要な手続きでは公式窓口や専門家の説明を優先してください。外部教材の料金、機能、利用条件は提供元で最新情報を確認してください。</p>
-  </aside>
-  <nav class="learn-pillar-ribbon" aria-label="ドイツ語・学びの主要セクション">
+  <section class="scene-showcase" aria-labelledby="scene-level-title"><h2 id="scene-level-title">レベル別の学習コンテンツ</h2>
+    <div class="scene-levels">
+      <!-- CONTENT:learn-level-routes:start -->
+      <a href="/germany/ja/learn-german/arrival-german-learning-route/" class="scene-level"><b>A1</b><span>渡独直後の会話</span></a>
+      <a href="/germany/ja/learn-german/a1-daily-life-german-route/" class="scene-level"><b>A2</b><span>日常会話を広げる</span></a>
+      <a href="/germany/ja/learn-german/b1-daily-life-german-route/" class="scene-level"><b>B1</b><span>暮らしの場面で使う</span></a>
+      <a href="/germany/ja/learn-german/b2-work-german-route/" class="scene-level"><b>B2</b><span>仕事で使いこなす</span></a>
+      <!-- CONTENT:learn-level-routes:end -->
+    </div>
+  </section>
+  <nav class="learn-pillar-ribbon jc-hero-actions" aria-label="ドイツ語・学びの主要セクション">
     <a href="#phrase-library"><span>① 実用フレーズ集</span><small>生活場面ですぐ使う</small></a>
     <a href="#learning-routes"><span>② 学習ルート</span><small>目的に合わせて順番に学ぶ</small></a>
     <a href="#learning-resources"><span>③ 教材・リソース</span><small>アプリ・動画・教材を探す</small></a>
@@ -271,7 +303,7 @@
         </a>
 
         <a class="jc-article-card learn-article-card card--has-media" href="/germany/ja/learn-german/health-insurance-phrases/" data-learn-article-card data-content-type="phrase" data-title="保険・健康保険で使うドイツ語" data-summary="公的健康保険への加入、保険証、補償範囲、保険会社への問い合わせで使える表現です。" data-category="銀行・保険" data-tags="健康保険 保険証 A1" data-situation="insurance medical phone" data-goal="healthcare new-arrival" data-level="A1 A2" data-skill="speaking reading" data-duration="15min" data-search="保険・健康保険で使うドイツ語 公的健康保険への加入、保険証、補償範囲、保険会社への問い合わせで使える表現です。 銀行・保険 健康保険 保険証 A1 insurance medical phone healthcare new-arrival A1 A2 speaking reading 15min 保険 / 病院・薬局 / 電話 医療・健康保険 / ドイツに来たばかり A1 / A2 話す / 読む 15分" data-published="2026-06-20">
-          <div class="article-card-media card-media"><img src="/assets/img/learn-german/health-insurance-phrases.webp" alt="保険・健康保険で使うドイツ語 のイメージ" class="article-card-image" width="1440" height="810" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
+          <div class="article-card-media card-media"><img src="/assets/img/learn-german/health-insurance-phrases.webp" alt="保険・健康保険で使うドイツ語 のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/learn-german/health-insurance-phrases-480w.webp 480w, /assets/img/learn-german/health-insurance-phrases-768w.webp 768w, /assets/img/learn-german/health-insurance-phrases.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
           <div class="jc-card-meta"><span>銀行・保険</span><span>医療・健康保険 / ドイツに来たばかり</span><span>A1 / A2</span><span>話す / 読む</span><span>15分</span></div>
           <h3>保険・健康保険で使うドイツ語</h3>
           <p>公的健康保険への加入、保険証、補償範囲、保険会社への問い合わせで使える表現です。</p>
@@ -427,7 +459,7 @@
         </a>
 
         <a class="jc-card learn-route-card card--has-media" href="/germany/ja/learn-german/b2-work-german-route/" data-learn-route-card>
-          <div class="article-card-media card-media"><img src="/assets/img/learn-german/b2-work-german-route.webp" alt="B2で仕事に使うドイツ語ルート のイメージ" class="article-card-image" width="1440" height="810" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
+          <div class="article-card-media card-media"><img src="/assets/img/learn-german/b2-work-german-route.webp" alt="B2で仕事に使うドイツ語ルート のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/learn-german/b2-work-german-route-480w.webp 480w, /assets/img/learn-german/b2-work-german-route-768w.webp 768w, /assets/img/learn-german/b2-work-german-route.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
           <div class="jc-card-meta"><span>B1 / B2</span><span>仕事</span><span>30分</span></div>
           <h3>B2で仕事に使うドイツ語ルート</h3>
           <p>B2で仕事に使うドイツ語を伸ばしたい人向けに、既存記事と今後追加予定の仕事表現を整理します。</p>
@@ -676,6 +708,10 @@
       <a href="#original-web-tools">J-ConnectオリジナルWeb教材</a>
     </aside>
   </div>
+  <aside class="jc-trust-notice" aria-labelledby="learnTrustTitle">
+    <h2 id="learnTrustTitle">学習素材・外部サービスについて</h2>
+    <p>例文は場面に合わせて調整し、契約・医療・行政など重要な手続きでは公式窓口や専門家の説明を優先してください。外部教材の料金、機能、利用条件は提供元で最新情報を確認してください。</p>
+  </aside>
 </main>
 <!-- LAYOUT:ja-footer:start -->
 <footer class="page-footer">
@@ -723,6 +759,6 @@
 <script src="/assets/js/learn-german-flashcards-storage.js" defer></script>
 <script src="/assets/js/learn-german-original-tools.js?v=vocabulary-sheet-20261021" defer></script>
 <script src="/assets/js/social-share.js"></script>
-<script src="/assets/js/jc-chat-widget.js?v=20261116m" defer></script>
+<script src="/assets/js/jc-chat-widget.js?v=20261202a" defer></script>
 </body>
 </html>

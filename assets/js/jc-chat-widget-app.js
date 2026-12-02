@@ -10,8 +10,9 @@
   if (window.__jcChatWidget) return;
   window.__jcChatWidget = true;
 
-  var VERSION = '20261202a';
+  var VERSION = '20261202b';
   var STATE_KEY = 'jcChatWidgetState';   // 'open' | 'min'
+  var SIZE_KEY = 'jcChatWidgetSize';    // 'large' | 'compact'
   var LOG_KEY = 'jcChatWidgetLog';
   var QUOTA_KEY = 'jcChatWidgetQuota';
   var CONSENT_KEY = 'jcChatWidgetConsent';
@@ -55,7 +56,7 @@
   }
   function saveLog() { lsSet(LOG_KEY, JSON.stringify({ t: Date.now(), m: log.slice(-24) })); }
   function getPending() { try { var p = JSON.parse(lsGet(PENDING_KEY) || 'null'); return p && Date.now() - p.t < 5 * 60 * 1000 ? p : null; } catch (e) { return null; } }
-  function setPending(q) { if (q) lsSet(PENDING_KEY, JSON.stringify({ q: q, t: Date.now() })); else { try { window.localStorage.removeItem(PENDING_KEY); } catch (e) { /* noop */ } } }
+  function setPending(q, context) { if (q) lsSet(PENDING_KEY, JSON.stringify({ q: q, context: context || null, t: Date.now() })); else { try { window.localStorage.removeItem(PENDING_KEY); } catch (e) { /* noop */ } } }
   function today() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
   function quotaLeft() {
     var q = {}; try { q = JSON.parse(lsGet(QUOTA_KEY) || '{}'); } catch (e) { q = {}; }
@@ -83,6 +84,8 @@
   var RESET = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var SEND = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M4 12l16-8-6 16-2.5-6.5L4 12z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
   var GRID = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none"><rect x="3.5" y="3.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2"/></svg>';
+  var EXPAND = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6M4 20l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var CONTRACT = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none"><path d="M20 4l-6 6h6M14 4v6M4 20l6-6H4M10 20v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   // ---------- 必要になったときだけ読み込む ----------
   function loadScript(src) {
@@ -104,18 +107,73 @@
 
   // ---------- 状態 ----------
   var log = loadLog();
-  var root, launcher, panel, body, input, form, sendBtn, quotaNote;
+  var root, launcher, panel, body, input, form, sendBtn, quotaNote, sizeBtn;
   var busy = false;
   var history = [];
-  log.forEach(function (m) { if (m.role === 'user' || m.role === 'ai') history.push({ role: m.role === 'ai' ? 'assistant' : 'user', text: String(m.text || '').slice(0, 1200) }); });
+  log.forEach(function (m) { if (m.role === 'user' || m.role === 'ai') history.push({ role: m.role === 'ai' ? 'assistant' : 'user', text: (m.role === 'user' ? contextualQuestion(m.text, m.article) : String(m.text || '')).slice(0, 1200) }); });
 
   function isArticlePage() { return !!document.querySelector('main .article-body'); }
   function pageTitle() { var h = document.querySelector('main h1'); return (h ? h.textContent : document.title).trim().replace(/\s+/g, ' '); }
-  function pageText() {
+  function pageText(focusId) {
     var b = document.querySelector('main .article-body'); if (!b) return '';
     var c = b.cloneNode(true);
-    c.querySelectorAll('script,style,nav,.article-experience-invite,.letter-tool-cta').forEach(function (n) { n.remove(); });
-    return (c.innerText || c.textContent || '').replace(/\n{3,}/g, '\n\n').trim().slice(0, 7000);
+    c.querySelectorAll('script,style,nav,.article-experience-invite,.letter-tool-cta,.jc-table-scroll-hint').forEach(function (n) { n.remove(); });
+    var sections = [], current = '';
+    Array.from(c.children).forEach(function (node) {
+      if (node.tagName === 'H2' && current) { sections.push(current); current = ''; }
+      current += (node.innerText || node.textContent || '').trim() + '\n';
+    });
+    if (current.trim()) sections.push(current);
+    var full = sections.join('\n').trim() || (c.textContent || '').trim();
+    if (full.length <= 7000) return full;
+
+    // 後半にあるFAQの質問も、該当する本文を優先して渡す。
+    var focus = Array.from(c.querySelectorAll('h2,h3,h4')).find(function (heading) { return heading.id === focusId; });
+    var excerpt = '';
+    if (focus) {
+      var level = Number(focus.tagName.slice(1));
+      for (var node = focus; node; node = node.nextElementSibling) {
+        if (node !== focus && /^H[234]$/.test(node.tagName) && Number(node.tagName.slice(1)) <= level) break;
+        excerpt += (node.innerText || node.textContent || '').trim() + '\n';
+      }
+      excerpt = excerpt.slice(0, 2500).trim() + '\n\n';
+    }
+    // 長い記事は先頭だけでなく各章を含めた要約用の素材にする。
+    var room = 7000 - excerpt.length;
+    var perSection = Math.max(1, Math.floor((room - sections.length) / Math.max(1, sections.length)));
+    var sample = sections.map(function (section) { return section.trim().slice(0, perSection); }).join('\n\n');
+    return (excerpt + (sample || full)).slice(0, 7000);
+  }
+
+  function articleContext(focusId, summary) {
+    return isArticlePage() ? { title: pageTitle(), url: location.pathname, text: pageText(focusId), summary: !!summary } : null;
+  }
+
+  function articleRef(context) { return context ? { title: context.title, url: context.url } : null; }
+  function contextualQuestion(q, context) {
+    if (!context) return String(q || '');
+    return '参照記事「' + context.title + '」\n質問：' + q;
+  }
+
+  function articleQuestions() {
+    var headings = Array.from(document.querySelectorAll('main .article-body h2, main .article-body h3, main .article-body h4'));
+    var main = [], faq = [], inFaq = false;
+    headings.forEach(function (heading, index) {
+      var title = heading.textContent.trim().replace(/\s+/g, ' ').replace(/^Q\s*(?:[.．:：]|\d+[.．:：]?)\s*/i, '');
+      if (heading.tagName === 'H2') inFaq = /よくある|FAQ|Q\s*[&＆]\s*A/i.test(title);
+      if (!title || title.length > 70 || /^(まとめ|結論|まず結論|目次|概要|はじめに|公式情報|参考|出典|関連記事|関連リンク|編集部|更新履歴|免責|よくある|FAQ|Q\s*[&＆]\s*A)/i.test(title)) return;
+      if (index === 0 && (title.length > 25 || /[｜|]/.test(title))) return;
+      var practical = /違い|比較|料金|費用|いくら|保険料|家族|子ども|条件|必要|期限|方法|手順|持ち物|予約|アクセス|行き方|選び方|注意|どう|どこ|なぜ/.test(title);
+      var question = /[？?]$/.test(title) ? title : /(?:ですか|ますか|でしょうか|か)$/.test(title) ? title + '？' :
+        /(?:違い|料金|費用|条件|期限|方法|手順|持ち物|アクセス|行き方|選び方|注意点)$/.test(title) ? title + 'は？' : '「' + title + '」について教えて';
+      var item = { text: question, id: heading.id, score: (practical ? 2 : 0) + (/[？?]|ですか$|ますか$|か$/.test(title) ? 1 : 0) + (/違い|比較/.test(title) ? 2 : 0) };
+      if (inFaq) faq.push(item);
+      else if (heading.tagName === 'H2') main.push(item);
+    });
+    main.sort(function (a, b) { return b.score - a.score; });
+    faq.sort(function (a, b) { return b.score - a.score; });
+    var candidates = main.slice(0, 1).concat(faq, main.slice(1));
+    return candidates.filter(function (q, i) { return candidates.findIndex(function (p) { return p.text === q.text; }) === i; }).slice(0, 3);
   }
 
   // ---------- 画面 ----------
@@ -135,17 +193,20 @@
     var av = el('span', { class: 'jcw-avatar' }); av.appendChild(svg(ROBOT));
     var ttl = el('div', { class: 'jcw-title' });
     ttl.appendChild(el('strong', null, 'J-Connect AI'));
-    ttl.appendChild(el('span', null, 'ドイツ生活の質問に回答'));
+    ttl.appendChild(el('span', null, isArticlePage() ? 'この記事について質問' : 'ドイツ生活の質問に回答'));
     var hb = el('div', { class: 'jcw-head-btns' });
-    var toolsLink = el('a', { class: 'jcw-head-link', href: TOOLS_URL });
+    var toolsLink = el('a', { class: 'jcw-head-link', href: TOOLS_URL, 'aria-label': 'AIツール一覧', title: 'AIツール一覧' });
+    if (isArticlePage()) toolsLink.classList.add('jcw-head-link-compact');
     toolsLink.appendChild(svg(GRID)); toolsLink.appendChild(el('span', null, 'AIツール一覧'));
     var resetBtn = el('button', { type: 'button', class: 'jcw-icon-btn', 'aria-label': '新しい会話を始める', title: '新しい会話' });
     resetBtn.appendChild(svg(RESET));
     resetBtn.addEventListener('click', resetChat);
+    sizeBtn = el('button', { type: 'button', class: 'jcw-icon-btn jcw-size-btn' });
+    sizeBtn.addEventListener('click', function () { setSize(!root.classList.contains('jcw-large'), true); });
     var minBtn = el('button', { type: 'button', class: 'jcw-icon-btn', 'aria-label': '最小化する', title: '最小化' });
     minBtn.appendChild(svg(MINUS));
     minBtn.addEventListener('click', function () { setOpen(false, true); });
-    hb.appendChild(toolsLink); hb.appendChild(resetBtn); hb.appendChild(minBtn);
+    hb.appendChild(toolsLink); hb.appendChild(resetBtn); hb.appendChild(sizeBtn); hb.appendChild(minBtn);
     head.appendChild(av); head.appendChild(ttl); head.appendChild(hb);
 
     body = el('div', { class: 'jcw-body', 'aria-live': 'polite' });
@@ -173,7 +234,19 @@
 
     root.appendChild(panel); root.appendChild(launcher);
     document.body.appendChild(root);
+    setSize(lsGet(SIZE_KEY) === 'large', false);
     renderAll();
+  }
+
+  function setSize(large, byUser) {
+    var atEnd = body.scrollHeight - body.scrollTop - body.clientHeight < 48;
+    root.classList.toggle('jcw-large', large);
+    var label = large ? 'チャットを標準サイズに戻す' : 'チャットを拡大する';
+    sizeBtn.setAttribute('aria-label', label);
+    sizeBtn.setAttribute('title', label);
+    sizeBtn.setAttribute('aria-pressed', String(large));
+    sizeBtn.replaceChildren(svg(large ? CONTRACT : EXPAND));
+    if (byUser) { lsSet(SIZE_KEY, large ? 'large' : 'compact'); if (atEnd) scrollDown(); }
   }
 
   function autosize() { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 132) + 'px'; }
@@ -231,8 +304,7 @@
     body.appendChild(r.row);
 
     var chips = el('div', { class: 'jcw-chips', role: 'group', 'aria-label': 'よくある質問' });
-    var list = (isArticlePage() ? ['このページを3行で要約して', 'このページで一番大事なポイントは？'] : []).concat(GENERAL_CHIPS);
-    list.forEach(function (q) {
+    GENERAL_CHIPS.forEach(function (q) {
       var c = el('button', { type: 'button', class: 'jcw-chip' }, q);
       c.addEventListener('click', function () { ask(q); });
       chips.appendChild(c);
@@ -240,9 +312,31 @@
     body.appendChild(chips);
   }
 
-  function renderUser(text) {
+  function renderArticleHelp() {
+    var card = el('section', { class: 'jcw-article-help', 'aria-label': 'この記事について質問' });
+    card.appendChild(el('p', { class: 'jcw-article-label' }, 'この記事の読解サポート'));
+    card.appendChild(el('p', { class: 'jcw-article-title' }, pageTitle()));
+    var summary = el('button', { type: 'button', class: 'jcw-article-summary' }, '記事を3行で要約する');
+    summary.addEventListener('click', function () { ask('この記事を3行で要約して', articleContext(null, true)); });
+    card.appendChild(summary);
+    var questions = articleQuestions();
+    if (questions.length) {
+      card.appendChild(el('p', { class: 'jcw-article-caption' }, 'この記事の気になるポイント'));
+      questions.forEach(function (q) {
+        var btn = el('button', { type: 'button', class: 'jcw-article-question' }, q.text);
+        btn.addEventListener('click', function () { ask(q.text, articleContext(q.id)); });
+        card.appendChild(btn);
+      });
+    }
+    body.appendChild(card);
+  }
+
+  function renderUser(text, article) {
     var row = el('div', { class: 'jcw-row jcw-row-user' });
-    row.appendChild(el('div', { class: 'jcw-msg jcw-msg-user' }, text));
+    var bubble = el('div', { class: 'jcw-msg jcw-msg-user' });
+    if (article && article.url !== location.pathname) bubble.appendChild(el('span', { class: 'jcw-user-context' }, article.title));
+    bubble.appendChild(document.createTextNode(text));
+    row.appendChild(bubble);
     body.appendChild(row);
   }
 
@@ -298,7 +392,7 @@
       var chips = el('div', { class: 'jcw-chips' });
       follow.slice(0, 3).forEach(function (q) {
         var c = el('button', { type: 'button', class: 'jcw-chip' }, q);
-        c.addEventListener('click', function () { ask(q); });
+        c.addEventListener('click', function () { ask(q, m.article || undefined); });
         chips.appendChild(c);
       });
       body.appendChild(chips);
@@ -307,8 +401,9 @@
 
   function renderAll() {
     body.textContent = '';
-    renderGreeting();
-    log.forEach(function (m) { if (m.role === 'user') renderUser(m.text); else renderAi(m); });
+    if (!isArticlePage()) renderGreeting();
+    log.forEach(function (m) { if (m.role === 'user') renderUser(m.text, m.article); else renderAi(m); });
+    if (isArticlePage()) renderArticleHelp();
     updateQuota();
   }
 
@@ -344,9 +439,9 @@
     return r.row;
   }
 
-  function ask(q) { input.value = q; submit(); }
+  function ask(q, context) { if (!busy) { input.value = q; submit(context); } }
 
-  function askConsent(q) {
+  function askConsent(q, context) {
     var r = aiRow();
     r.row.classList.add('jcw-consent');
     r.bubble.appendChild(el('p', { class: 'jcw-h' }, 'はじめに確認させてください'));
@@ -359,27 +454,28 @@
     ok.addEventListener('click', function () {
       lsSet(CONSENT_KEY, 'yes');
       r.row.remove();
-      sendToAi(q);
+      sendToAi(q, context);
     });
     r.bubble.appendChild(ok);
     body.appendChild(r.row); scrollDown();
     ok.focus();
   }
 
-  async function submit() {
+  async function submit(context) {
     var q = input.value.trim();
     if (!q || busy) return;
     if (q.length < 3) { q = q + '？'; }
+    if (context === undefined) context = articleContext();
     input.value = ''; autosize();
-    renderUser(q); push({ role: 'user', text: q }); scrollDown();
+    renderUser(q, context); push({ role: 'user', text: q, article: articleRef(context) }); scrollDown();
 
     var local = localAnswer(q);
     if (local) { renderAi(local); push(local); scrollDown(); return; }
-    if (lsGet(CONSENT_KEY) !== 'yes') { body.querySelectorAll('.jcw-consent').forEach(function (n) { n.remove(); }); askConsent(q); return; }
-    sendToAi(q);
+    if (lsGet(CONSENT_KEY) !== 'yes') { body.querySelectorAll('.jcw-consent').forEach(function (n) { n.remove(); }); askConsent(q, context); return; }
+    sendToAi(q, context);
   }
 
-  async function sendToAi(q) {
+  async function sendToAi(q, context) {
     if (busy) return;
 
     if (!quotaLeft()) {
@@ -388,27 +484,27 @@
     }
 
     busy = true; sendBtn.disabled = true;
-    setPending(q); // 回答を待つ間にページを移っても、移った先で続きを作れるように
+    setPending(q, context); // ページ移動後も元の記事を使う
     var typing = typingRow();
-    var result = null, found = [];
+    var result = null, found = [], sources = [];
     try {
       var J = await ensureJCAI();
       if (!J) throw new Error('load');
-      var sources = [];
-      var aboutPage = /このページ|この記事/.test(q) && isArticlePage();
-      if (aboutPage) sources.push({ title: pageTitle(), url: location.pathname, text: pageText() });
+      if (context) sources.push({ title: context.title, url: context.url, text: context.text || await J.articleText(context.url, 7000) });
       // 記事は今の質問だけで探す。「それは？」のような短い・指示語だけの質問のときに限り、直前の質問で補う
-      found = await J.searchArticles(q, aboutPage ? 2 : 3);
-      var lastUser = history.filter(function (h) { return h.role === 'user'; }).pop();
-      if (!found.length && lastUser && (q.length < 10 || /^(それ|これ|あれ|その|この|あの|じゃあ|では)/.test(q))) {
-        found = await J.searchArticles(lastUser.text + ' ' + q, aboutPage ? 2 : 3);
-      }
-      found = found.filter(function (f) { return f.url !== location.pathname; });
-      for (var i = 0; i < found.length; i++) {
-        sources.push({ title: found[i].title, url: found[i].url, text: await J.articleText(found[i].url, aboutPage ? 3000 : 6000) });
+      if (!context || !context.summary) {
+        found = await J.searchArticles(q, 3);
+        var lastUser = history.filter(function (h) { return h.role === 'user'; }).pop();
+        if (!found.length && lastUser && (q.length < 10 || /^(それ|これ|あれ|その|この|あの|じゃあ|では)/.test(q))) {
+          found = await J.searchArticles(lastUser.text + ' ' + q, 3);
+        }
+        found = found.filter(function (f) { return f.url !== (context ? context.url : location.pathname); }).slice(0, context ? 2 : 3);
+        for (var i = 0; i < found.length; i++) {
+          sources.push({ title: found[i].title, url: found[i].url, text: await J.articleText(found[i].url, context ? 3000 : 6000) });
+        }
       }
       useQuota();
-      result = await J.post('chat', { question: q, sources: sources, history: history.slice(-6) });
+      result = await J.post('chat', { question: contextualQuestion(q, context), sources: sources, history: history.slice(-6) });
     } catch (e) {
       result = { ok: false, error: '読み込みに失敗しました。ページを再読み込みしてお試しください。' };
     }
@@ -425,11 +521,12 @@
       var tool = toolSuggestion(q);
       m = {
         role: 'ai', text: r.answer || '', basis: !!basis,
-        sources: basis ? r.sources : found.map(function (f) { return { title: f.title, url: f.url }; }),
+        sources: basis ? r.sources : sources.map(function (f) { return { title: f.title, url: f.url }; }),
+        article: articleRef(context),
         web: r.web_sources || [],
         follow: r.follow_ups || [], low: r.confidence === 'low', tool: tool ? tool.url : null
       };
-      history.push({ role: 'user', text: q }, { role: 'assistant', text: String(m.text).slice(0, 1200) });
+      history.push({ role: 'user', text: contextualQuestion(q, context) }, { role: 'assistant', text: String(m.text).slice(0, 1200) });
       history = history.slice(-12);
     }
     renderAi(m); push(m); updateQuota();
@@ -451,7 +548,7 @@
     var lastMsg = log[log.length - 1];
     if (!lastMsg || lastMsg.role !== 'user' || lastMsg.text !== p.q) { setPending(null); return false; }
     setOpen(true, false);
-    sendToAi(p.q);
+    sendToAi(p.q, p.context || null);
     return true;
   }
 

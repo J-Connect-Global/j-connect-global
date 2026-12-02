@@ -22,6 +22,7 @@
   margin:0 0 4px; padding-left:8px; border-left:4px solid #69ac26; font-size:1rem; color:var(--list-ink);
 }
 .category-browse-sidebar .edition-filter label { display:grid; gap:4px; font-size:.85rem; font-weight:650; }
+.destination-hub .news-events-control span { color:var(--list-muted); }
 .category-browse-sidebar .edition-filter select { background:var(--list-paper); color:var(--list-ink); border-color:var(--list-line); }
 .category-browse-sidebar nav { display:grid; }
 .category-browse-sidebar nav a { display:flex; justify-content:space-between; color:var(--list-ink); font-size:.88rem; padding:7px 5px; border-bottom:1px solid var(--list-line); }

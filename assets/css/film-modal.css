@@ -16,11 +16,11 @@ html:has(.home-film-dialog[open]) { overflow:hidden; }
 .jc-film-trigger .home-film-play { fill:currentColor; stroke:none; }
 .article-film-action { margin:12px 0 0; }
 .home-seasonal-film { position:relative; }
-.home-seasonal-film > .jc-film-trigger { position:absolute; z-index:2; top:clamp(10px,2vw,20px); right:clamp(10px,2vw,20px); color:#101e3e; background:#fff; border-color:#fff; box-shadow:0 2px 12px rgb(0 15 30 / 20%); }
-.home-seasonal-film > .jc-film-trigger:hover { background:#f4f7fa; }
+.home-editorial .home-seasonal-film > a.jc-film-trigger { position:absolute; z-index:2; top:clamp(10px,2vw,20px); right:clamp(10px,2vw,20px); color:#101e3e; background:#fff; border-color:#fff; box-shadow:0 2px 12px rgb(0 15 30 / 20%); }
+.home-editorial .home-seasonal-film > a.jc-film-trigger:hover { background:#f4f7fa; }
 @media (max-width:700px) {
   .jc-film-trigger { min-height:38px; padding:6px 10px; gap:6px; font-size:.8rem; }
   .jc-film-trigger svg { width:17px; height:17px; }
-  .home-seasonal-film > .jc-film-trigger { top:10px; right:10px; }
+  .home-editorial .home-seasonal-film > a.jc-film-trigger { top:10px; right:10px; }
   .home-film-dialog { padding:12px; }
 }

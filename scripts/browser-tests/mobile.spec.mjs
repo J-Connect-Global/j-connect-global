@@ -51,6 +51,26 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
   await assertRouteReady(page);
 });
 
+test("article thumbnails omit AI badges while article image credits remain", async ({ page }) => {
+  test.setTimeout(60_000);
+  for (const route of [
+    "/germany/ja/",
+    "/germany/ja/living/",
+    "/germany/ja/living/travel/",
+    "/germany/ja/events/",
+    "/germany/ja/learn-german/"
+  ]) {
+    await openRoute(page, route);
+    await expect(page.locator(".home-image-label, .life-credit")).toHaveCount(0);
+    await expect(page.locator(".edition-thumb-credit, .scene-photo small").filter({
+      hasText: /AI生成|生成AI|AIイメージ/
+    })).toHaveCount(0);
+  }
+  await expect(page.locator(".scene-photo small").filter({ hasText: "J-Connect編集部撮影" })).toHaveCount(1);
+  await openRoute(page, "/germany/ja/living/germany-bread-guide/");
+  await expect(page.locator(".article-hero-media figcaption")).toContainText("AI生成");
+});
+
 for (const route of [
   "/germany/ja/living/germany-bread-guide/",
   "/germany/ja/living/health-insurance-guide/",

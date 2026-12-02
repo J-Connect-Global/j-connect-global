@@ -35,7 +35,20 @@ image_credit: "J-Connect"
 - どこで：消耗品はdmやRossmannなどのドラッグストア、チャイルドシートやベビーカーはベビー用品店や専門店。
 - 費用と注意：車で退院するなら、乳児用チャイルドシート（Babyschale）は**必須**（道路交通規則第21条第1a項：12歳未満で身長150cm未満の子は、基準に合うチャイルドシートが必要）。
 
-![おむつ替え、授乳、お風呂と体調、衣類と移動の4つに分けて新生児用品をドイツ語の名前と並べた図](/assets/images/living/newborn-items-four-groups.svg "新生児用品をドイツ語の名前と一緒に4つに分ける")
+:::article-info
+**新生児用品は4つに分けてそろえる**
+
+ドラッグストアの売り場で探しやすいよう、ドイツ語の名前と一緒に
+
+- **おむつ替え** — Windeln ／ おむつ（新生児用） ／ Feuchttücher ／ おしりふき ／ Wundschutzcreme ／ おしりのクリーム ／ Wickelunterlage ／ おむつ替えシート
+- **授乳** — Stilleinlagen ／ 母乳パッド ／ Brustwarzensalbe ／ 乳頭ケアのクリーム ／ Spucktücher ／ 吐き戻し用の布 ／ Babyflaschen ／ 哺乳びん
+- **お風呂と体調** — Babybadewanne ／ ベビーバス ／ Badethermometer ／ 湯温計 ／ Fieberthermometer ／ 体温計 ／ Nasensauger ／ 鼻吸い器
+- **衣類と移動** — Bodys ／ 肌着 ／ Strampler ／ カバーオール ／ Schlafsack ／ スリーパー ／ Babyschale ／ 乳児用チャイルドシート
+
+整理：J-Connect編集部。数は家庭の洗濯の回数などで変わります。
+
+新生児用品をドイツ語の名前と一緒に4つに分ける
+:::
 
 ## あなたはどのケース？
 
@@ -80,7 +93,15 @@ image_credit: "J-Connect"
 
 数は目安で、洗濯の回数や季節で変わります。
 
-![ベビーカーとチャイルドシートを買う前に確認する点を示した図](/assets/images/living/stroller-purchase-checks.svg "大きな物は、車や住まいに合うかを確かめてから買う")
+:::article-info
+**買う前に確認する3つの場所**
+
+- **1. 家の入口・保管場所** — 扉とエレベーターの幅 ／ 畳んだ本体の置き場所 ／ 持ち運ぶ部分の重さ
+- **2. 車のトランク** — 開口部を通るか ／ コットも一緒に入るか ／ 普段の荷物が残せるか
+- **3. 車と接続部品** — シートとベースの型番 ／ 車の年式・使用座席 ／ 本体とアダプターの適合
+
+大きな物は、車や住まいに合うかを確かめてから買う
+:::
 
 ![おむつや肌着、哺乳瓶などを準備した赤ちゃんのお世話スペース](/assets/images/living/newborn-items-checklist-germany-scene-20261202.webp "AI生成の編集イメージ。おむつや肌着、哺乳瓶などを準備した赤ちゃんのお世話スペース。")
 

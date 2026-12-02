@@ -45,7 +45,18 @@ DHLの宅配ロッカー（Packstation／パックステーション）は、自
 
 根拠：[DHLの受取案内](https://www.dhl.de/de/privatkunden/hilfe-kundenservice/packstation/empfangen.html)と[宛先・受取の説明](https://www.dhl.de/de/privatkunden/pakete-empfangen/an-einem-abholort-empfangen/packstation/empfangen-packstation.html)。
 
-![直接指定、不在後の移送、通販サイトの登録なしサービスで確認する通知を分けた図](/assets/images/living/seo/packstation-receipt-routes.svg "図解：J-Connect。根拠：DHL公式の受取案内。2026年10月19日確認。")
+:::article-info
+**Packstation：どの通知を使う？**
+
+- 荷物の届き方を確認してから操作する
+- **通常の直接指定 → アプリの受取コード** — DHLアカウント登録・端末の有効化が必要
+- **不在後の移送 → 通知票・メールのコード** — この受取のための会員登録は不要
+- **通販の「登録なし」対応 → 注文の通知** — 画面なし機では、いずれもアプリが必要
+
+整理：J-Connect  ｜  2026-10-19
+
+整理：J-Connect。根拠：DHL公式の受取案内。2026年10月19日確認。
+:::
 
 ![宅配ボックスの開いた収納部から小包を取り出す手元](/assets/images/living/dhl-packstation-guide-scene-20261202.webp "AI生成の編集イメージ。宅配ボックスの開いた収納部から小包を取り出す手元。")
 
@@ -101,7 +112,17 @@ DHLの宅配ロッカー（Packstation／パックステーション）は、自
 
 暦日は土日も数えます。通常の保管期間の延長はできず、期限を過ぎると差出人へ返送されるため、**自分の通知に出ている受取期限を優先して**早めに取りに行きます。店舗での保管日数と混同しないでください。
 
-![通常の直接指定は7暦日、不在後に移された荷物は9暦日、いずれも通知の期限を確認する図](/assets/images/living/seo/packstation-storage-days.svg "図解：J-Connect。根拠：DHL公式FAQの保管期間。2026年10月19日確認。通販サイトの特別な受取サービスは個別通知を確認。")
+:::article-info
+**保管期限：7日と9日を分ける**
+
+- 通知に表示された、その荷物の受取期限を優先する
+- **通常のロッカー宛て：7暦日** — 入庫日を含む。土日も数える
+- **自宅で受け取れず移送：9暦日** — 通常の延長は不可。期限後は差出人へ返送
+
+整理：J-Connect  ｜  2026-10-19
+
+整理：J-Connect。根拠：DHL公式FAQの保管期間。2026年10月19日確認。通販サイトの特別な受取サービスは個別通知を確認。
+:::
 
 ## コードが出ない・扉が開かないとき
 

@@ -41,7 +41,21 @@ official_sources:
 
 また、EUブルーカードや企業内転勤（ICT）の滞在許可を持つ人の配偶者も、ドイツ語の証明が不要とされています（[連邦移民難民庁](https://www.bamf.de/DE/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Familie/NachzugZuDrittstaatlern/nachzug-zu-drittstaatlern-node.html)）。
 
-![日本国籍の配偶者や子どもは、ビザなしでドイツに入国し、住民登録をしてから外国人局で家族の呼び寄せの滞在許可を申請でき、配偶者は入国前のドイツ語の証明が原則不要であることを示した流れの図](/assets/images/living/family-reunification-steps.svg "図解：J-Connect。連邦移民難民庁とMake it in Germanyの資料に基づく（2026年10月29日参照）。")
+:::article-info
+**日本国籍の家族をドイツに呼び寄せる**
+
+ビザなしで入国して、ドイツで申請できる
+
+- **1. 住まいを決める** — 家族が住める広さの家を用意する
+- **2. 入国する** — 日本国籍ならビザなしで入国できる
+- **3. 住民登録** — 引っ越しから2週間以内に届け出る
+- **4. 外国人局で申請** — 家族の呼び寄せの滞在許可を申請する
+- **配偶者のドイツ語の証明（A1）** — 日本国籍の配偶者は、入国前のドイツ語の証明が原則不要です
+
+出典：連邦移民難民庁、Make it in Germany（2026年10月29日参照）
+
+整理：J-Connect。連邦移民難民庁とMake it in Germanyの資料に基づく（2026年10月29日参照）。
+:::
 
 ![家族の渡航に向けて書類と荷物を準備する家庭](/assets/images/living/family-reunification-spouse-work-germany-scene-20261202.webp "AI生成の編集イメージ。家族の渡航に向けて書類と荷物を準備する家庭。")
 

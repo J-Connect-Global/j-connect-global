@@ -103,8 +103,16 @@ function validateLead(relative, body) {
 
 function validateImages(relative, body) {
   const imageCount = (body.match(/^!\[[^\]]*\]\([^\n]+\)$/gm) || []).length;
-  if (imageCount < 2) {
-    fail(relative, `本文画像が${imageCount}点です。一般記事には少なくとも2点必要です`);
+  const informationBlocks = [...body.matchAll(/^:::article-info[ \t]*\n([\s\S]*?)^:::[ \t]*$/gm)]
+    .filter((match) => {
+      const content = match[1];
+      const listItems = (content.match(/^[-*]\s+\S/gm) || []).length;
+      const tableRows = (content.match(/^\|.+\|$/gm) || []).length;
+      return listItems >= 2 || tableRows >= 4;
+    }).length;
+  // Native summaries and tables replace text-only infographic images while retaining editorial photographs.
+  if (imageCount < 1 || imageCount + informationBlocks < 2) {
+    fail(relative, `本文画像${imageCount}点・情報ブロック${informationBlocks}点です。本文画像1点以上、合計2点以上必要です`);
   }
 }
 
@@ -263,7 +271,7 @@ function validatePrivacyScreen(relative, markdown) {
 }
 
 function isStructuralLine(line) {
-  return /^(?:#{2,6}\s|!\[|[-*+]\s|\d+[.)]\s|\||>|```|~~~|<\/?(?:div|figure|table|aside|section)\b)/u.test(line);
+  return /^(?:#{2,6}\s|:::article-info|!\[|[-*+]\s|\d+[.)]\s|\||>|```|~~~|<\/?(?:div|figure|table|aside|section)\b)/u.test(line);
 }
 
 function stripFrontmatter(markdown) {

@@ -215,15 +215,15 @@ document.addEventListener("DOMContentLoaded", () => {
     if (location.pathname === '/germany/ja/my/') link.setAttribute('aria-current', 'page');
     menu.querySelector('a[href="/germany/ja/tools/"]')?.after(link);
   }
-  if (!document.querySelector('[data-jc-ai-search], [data-jc-my], main .article-body')) return;
-  const css = '/assets/css/jc-reader-tools.css?v=20261202a';
+  if (!document.querySelector('.site-header .header-actions, [data-jc-ai-search], [data-jc-my], main .article-body')) return;
+  const css = '/assets/css/jc-reader-tools.css?v=20261202b';
   if (!document.querySelector('link[href="' + css + '"]')) {
     const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css;
     document.head.append(link);
   }
   if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/jc-reader-tools.js?v=20261202b';
+  reader.src = '/assets/js/jc-reader-tools.js?v=20261202c';
   reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);

@@ -50,7 +50,7 @@
   let progressByCardId = new Map();
 
   function safeViewMode(value) {
-    return value === "list" ? "list" : "grid";
+    return window.JConnectListViews.normalize(value);
   }
 
   function getSavedViewMode() {
@@ -63,13 +63,7 @@
 
   function setViewMode(mode, persist = true) {
     const safeMode = safeViewMode(mode);
-    elements.grid.classList.toggle("is-grid-view", safeMode === "grid");
-    elements.grid.classList.toggle("is-list-view", safeMode === "list");
-    elements.viewButtons.forEach(button => {
-      const active = button.dataset.deckView === safeMode;
-      button.classList.toggle("is-active", active);
-      button.setAttribute("aria-pressed", active ? "true" : "false");
-    });
+    window.JConnectListViews.apply(elements.grid, safeMode, elements.viewButtons, button => button.dataset.deckView);
     if (persist) {
       try {
         localStorage.setItem(VIEW_KEY, safeMode);

@@ -806,3 +806,10 @@
         background:rgba(13,26,43,.94);
       }
     }
+
+.board-grid.is-compact-view { grid-template-columns:1fr; gap:4px; }
+.board-grid.is-compact-view .card-link { display:block; min-height:0; padding:0 44px 0 0; }
+.board-grid.is-compact-view :is(.card-media,.card-excerpt,.card-meta,.card-top,.card-price,.trust-row,.card-actions,.closed-inline-label) { display:none; }
+.board-grid.is-compact-view .card-body { display:block; padding:10px; min-height:0; }
+.board-grid.is-compact-view .card-title { display:block; font-size:.93rem; line-height:1.4; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; }
+.board-grid.is-compact-view .save-button { top:50%; transform:translateY(-50%); right:8px; }

@@ -20,6 +20,7 @@
   })();
   </script>
 <script src="/assets/js/site-identity.js"></script>
+<script src="/assets/js/list-views.js"></script>
 <title>ドイツ生活・手続きガイド | 住民登録・住まい・保険・子育て | J-Connect Germany</title>
   <meta name="description" content="ドイツ生活に必要な住民登録、住まい、銀行、健康保険、税金、子育て、教育、観光の日本語ガイドを手続き別に整理しています。">
   <meta name="robots" content="index, follow">
@@ -136,6 +137,7 @@
       <div><h1 id="living-title">ドイツ生活・手続きガイド</h1><p>住民登録や住まい、医療、子育てなど、ドイツで暮らすための手続きを解説します。</p></div>
       <a class="life-primary life-jump" href="#procedures">目的別の手続きガイドを見る</a>
     </header>
+    <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-living-hero.webp" alt="美しいドイツの街並みと緑豊かな歩道" width="1200" height="600" srcset="/assets/img/entry-heroes/entry-living-hero-480w.webp 480w, /assets/img/entry-heroes/entry-living-hero-768w.webp 768w, /assets/img/entry-heroes/entry-living-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI生成イメージ</figcaption></figure>
     <section id="columns" data-living-hub aria-labelledby="livingColumnsTitle">
       <h2 class="life-sr" id="livingColumnsTitle">生活・手続きの記事一覧</h2>
       <form class="life-toolbar" role="search" aria-label="生活・手続きの記事検索">
@@ -153,7 +155,7 @@
             <label class="life-check"><input type="checkbox" name="saved" data-living-saved-filter>保存済みの記事</label>
             <button type="button" data-living-reset>条件をリセット</button>
           </div></details>
-          <div class="life-switch" role="group" aria-label="表示切替"><button type="button" data-living-view="grid" aria-pressed="true"><span aria-hidden="true">⊞</span> カード<span class="life-mode-label">表示</span></button><button type="button" data-living-view="list" aria-pressed="false"><span aria-hidden="true">☰</span> リスト<span class="life-mode-label">表示</span></button></div>
+          <div class="life-switch" role="group" aria-label="表示切替"><button type="button" data-living-view="grid" aria-pressed="true"><span aria-hidden="true">⊞</span> グリッド</button><button type="button" data-living-view="list" aria-pressed="false"><span aria-hidden="true">☰</span> 写真付きリスト</button><button type="button" data-living-view="compact" aria-pressed="false">1行リスト</button></div>
         </div>
       </form>
       <p class="life-status" aria-live="polite" data-living-count></p>

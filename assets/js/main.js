@@ -341,7 +341,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!mobile.matches) return;
     document.querySelectorAll('[data-view-mode="list"]').forEach(function (button) {
       var active = button.classList.contains('is-active') || button.classList.contains('active') || button.getAttribute('aria-pressed') === 'true';
-      if (!active && !button.disabled) button.click();
+      if (!active && !button.disabled && !button.closest('[data-jc-view-target], [data-view-changed]')) button.click();
     });
   });
 })();

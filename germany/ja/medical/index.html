@@ -19,6 +19,7 @@
   })();
   </script>
 <script src="/assets/js/site-identity.js"></script>
+<script src="/assets/js/list-views.js"></script>
 <title>ドイツの医療・緊急連絡先 | 112・116117・医師・薬局 | J-Connect Germany</title>
   <meta name="description" content="ドイツの救急番号112、診療時間外116117、医師・専門医、薬局を探す公式確認先を日本語でまとめた医療案内です。" />
   <meta name="theme-color" content="#f4f8fc" />
@@ -155,6 +156,7 @@
   <!-- LAYOUT:ja-header:end -->
 
   <section class="hero jc-directory-hero">
+    <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-medical-hero.webp" alt="明るい医療機関の受付のイメージ" width="1200" height="400" srcset="/assets/img/entry-heroes/entry-medical-hero-480w.webp 480w, /assets/img/entry-heroes/entry-medical-hero-768w.webp 768w, /assets/img/entry-heroes/entry-medical-hero.webp 1200w" sizes="(max-width:760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI生成イメージ</figcaption></figure>
     <div class="hero-box jc-directory-hero-box">
       <div class="eyebrow"><span class="eyebrow-dot"></span>医療・緊急の公式案内</div>
       <div class="jc-directory-breadcrumb"><a href="/germany/ja/living/">生活・手続き</a><span>医療</span></div>
@@ -199,8 +201,9 @@
   <section id="medicalDirectory" hidden aria-labelledby="medicalDirectoryTitle">
   <div class="view-toggle-wrap jc-filter-row">
     <div class="view-toggle" role="tablist" aria-label="表示切替">
-      <button id="cardViewBtn" class="view-btn active" type="button" aria-pressed="true">リスト</button>
+      <button id="cardViewBtn" class="view-btn active" type="button" aria-pressed="true">詳細リスト</button>
       <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">グリッド</button>
+      <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">1行リスト</button>
       <button id="mapViewBtn" class="view-btn" type="button" aria-pressed="false">マップ</button>
     </div>
   </div>
@@ -1054,19 +1057,17 @@
 
     async function setView(view) {
       currentView = view;
-      const isList = view === "list";
+      const isList = view === "list" || view === "compact";
       const isGrid = view === "grid";
       const isMap = view === "map";
 
       els.mainLayout.classList.toggle("list-mode", isList);
       els.mainLayout.classList.toggle("grid-mode", isGrid);
       els.mainLayout.classList.toggle("map-mode", isMap);
-      els.cardViewBtn.classList.toggle("active", isList);
-      els.gridViewBtn.classList.toggle("active", isGrid);
-      els.mapViewBtn.classList.toggle("active", isMap);
-      els.cardViewBtn.setAttribute("aria-pressed", String(isList));
-      els.gridViewBtn.setAttribute("aria-pressed", String(isGrid));
-      els.mapViewBtn.setAttribute("aria-pressed", String(isMap));
+      els.mainLayout.classList.toggle("is-compact-view", view === "compact");
+      const compact = document.getElementById("compactViewBtn");
+      const modes = new Map([[els.cardViewBtn,"list"],[els.gridViewBtn,"grid"],[compact,"compact"],[els.mapViewBtn,"map"]]);
+      window.JConnectListViews.setButtons([...modes.keys()], view, button => modes.get(button));
 
       if (isMap) {
         await ensureMap();
@@ -1096,6 +1097,7 @@
       els.resetFiltersBtn.addEventListener("click", resetFilters);
       els.cardViewBtn.addEventListener("click", () => setView("list"));
       els.gridViewBtn.addEventListener("click", () => setView("grid"));
+      document.getElementById("compactViewBtn").addEventListener("click", () => setView("compact"));
       els.mapViewBtn.addEventListener("click", () => setView("map"));
       els.listingModalClose.addEventListener("click", closeListingModal);
       els.listingModal.addEventListener("click", event => {

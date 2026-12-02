@@ -19,6 +19,7 @@
   })();
   </script>
 <script src="/assets/js/site-identity.js"></script>
+<script src="/assets/js/list-views.js"></script>
 <title>ドイツ語学習・実用フレーズ・Web教材 | J-Connect Germany</title>
   <meta name="description" content="ドイツ生活で使える実用フレーズ、目的別の学習ルート、教材・リソース、ブラウザですぐ使えるJ-ConnectオリジナルWeb教材をまとめています。">
   <meta name="robots" content="index, follow">
@@ -134,6 +135,7 @@
 <main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack learn-german-hub">
   <nav class="scene-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span>ドイツ語</nav>
   <header class="scene-heading"><div><h1>ドイツ語・学び</h1><p>日常生活や仕事、旅行で使えるドイツ語表現や、学習のコツを紹介します。</p></div><a class="scene-primary" href="#learning-routes">ドイツ語の学習ガイドを見る</a></header>
+    <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-language-hero.webp" alt="カフェでドイツ語の会話を楽しむ学習者" width="1200" height="600" srcset="/assets/img/entry-heroes/entry-language-hero-480w.webp 480w, /assets/img/entry-heroes/entry-language-hero-768w.webp 768w, /assets/img/entry-heroes/entry-language-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI生成イメージ</figcaption></figure>
   <form class="scene-filter" action="#phrase-library" method="get" aria-label="フレーズ記事を絞り込む">
     <strong>記事を絞り込む</strong>
     <label>レベル<select name="level" id="scene-level"><option value="all">すべて</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></label>
@@ -237,7 +239,8 @@
             <p id="articleFilterStatus">すべての記事を表示しています。</p>
             <div class="learn-view-toggle" role="group" aria-label="実用フレーズ記事の表示切替" data-learn-view-toggle data-view-target="learningArticleGrid">
               <button class="learn-view-button is-active" type="button" data-view-mode="grid" aria-pressed="true">グリッド</button>
-              <button class="learn-view-button" type="button" data-view-mode="list" aria-pressed="false">リスト</button>
+              <button class="learn-view-button" type="button" data-view-mode="list" aria-pressed="false">写真付きリスト</button>
+              <button class="learn-view-button" type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button>
             </div>
           </div>
         </div>
@@ -420,7 +423,8 @@
 
   <section class="jc-section" id="learning-routes" aria-labelledby="learningRoutesTitle">
     <div class="jc-section-head"><div><h2 id="learningRoutesTitle">おすすめ学習ルート</h2><p>状況や目標に合わせて、どの記事をどの順番で読めばよいかを確認できます。</p></div></div>
-    <div class="learn-route-grid" id="learningRouteGrid">
+    <div class="learn-view-toggle jc-view-toggle" role="group" aria-label="学習ルートの表示切替" data-learn-view-toggle data-view-target="learningRouteGrid"><button type="button" data-view-mode="grid" aria-pressed="true">グリッド</button><button type="button" data-view-mode="list" aria-pressed="false">写真付きリスト</button><button type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button></div>
+    <div class="learn-route-grid is-grid-view" id="learningRouteGrid">
         <!-- CONTENT:learn-german-route-grid:start -->
         <a class="jc-card learn-route-card card--has-media" href="/germany/ja/learn-german/arrival-german-learning-route/" data-learn-route-card>
           <div class="article-card-media card-media"><img src="/assets/img/learn-german/arrival-german-learning-route.webp" alt="German learning route milestones" class="article-card-image" width="1440" height="810" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
@@ -534,7 +538,8 @@
             <p id="resourceFilterStatus">すべてのリソースを表示しています。</p>
             <div class="learn-view-toggle" role="group" aria-label="教材・リソース記事の表示切替" data-learn-view-toggle data-view-target="resourceArticleGrid">
               <button class="learn-view-button is-active" type="button" data-view-mode="grid" aria-pressed="true">グリッド</button>
-              <button class="learn-view-button" type="button" data-view-mode="list" aria-pressed="false">リスト</button>
+              <button class="learn-view-button" type="button" data-view-mode="list" aria-pressed="false">写真付きリスト</button>
+              <button class="learn-view-button" type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button>
             </div>
           </div>
         </div>
@@ -684,7 +689,8 @@
             <p id="deckFilterStatus" role="status">教材を読み込んでいます。</p>
             <div class="learn-view-toggle" role="group" aria-label="Web教材の表示切替" data-deck-view-toggle>
               <button class="learn-view-button is-active" type="button" data-deck-view="grid" aria-pressed="true">グリッド</button>
-              <button class="learn-view-button" type="button" data-deck-view="list" aria-pressed="false">リスト</button>
+              <button class="learn-view-button" type="button" data-deck-view="list" aria-pressed="false">詳細リスト</button>
+              <button class="learn-view-button" type="button" data-deck-view="compact" aria-pressed="false">1行リスト</button>
             </div>
           </div>
         </div>

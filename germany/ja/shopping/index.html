@@ -19,6 +19,7 @@
   })();
   </script>
 <script src="/assets/js/site-identity.js"></script>
+<script src="/assets/js/list-views.js"></script>
 <title>デュッセルドルフの日本食材・スーパー・生活サービス | J-Connect Germany</title>
   <meta name="description" content="デュッセルドルフの日本食材、スーパー、買い物、暮らしに役立つサービスをカテゴリと住所から探せます。公式サイト・地図リンクも確認できます。" />
   <meta name="theme-color" content="#f4f8fc" />
@@ -155,6 +156,7 @@
   <!-- LAYOUT:ja-header:end -->
 
   <section class="hero jc-directory-hero">
+    <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-shopping-hero.webp" alt="色鮮やかな食材が並ぶドイツの街の食料品店" width="1200" height="600" srcset="/assets/img/entry-heroes/entry-shopping-hero-480w.webp 480w, /assets/img/entry-heroes/entry-shopping-hero-768w.webp 768w, /assets/img/entry-heroes/entry-shopping-hero.webp 1200w" sizes="(max-width:760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI生成イメージ</figcaption></figure>
     <div class="hero-box jc-directory-hero-box">
       <div class="eyebrow"><span class="eyebrow-dot"></span>買い物・サービスガイド</div>
       <div class="jc-directory-breadcrumb"><a href="/germany/ja/living/">生活・手続き</a><span>買い物</span></div>
@@ -167,8 +169,9 @@
 
   <div class="view-toggle-wrap jc-filter-row">
     <div class="view-toggle" role="tablist" aria-label="表示切替">
-      <button id="cardViewBtn" class="view-btn active" type="button" aria-pressed="true">リスト</button>
+      <button id="cardViewBtn" class="view-btn active" type="button" aria-pressed="true">詳細リスト</button>
       <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">グリッド</button>
+      <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">1行リスト</button>
       <button id="mapViewBtn" class="view-btn" type="button" aria-pressed="false" hidden>マップ</button>
     </div>
   </div>
@@ -1130,12 +1133,10 @@ async function setViewMode(mode) {
   els.mainLayout.classList.toggle("map-mode", isMap);
   els.mainLayout.classList.toggle("grid-mode", isGrid);
   els.mainLayout.classList.toggle("list-mode", !isMap && !isGrid);
-  els.cardViewBtn.classList.toggle("active", !isMap && !isGrid);
-  els.gridViewBtn.classList.toggle("active", isGrid);
-  els.mapViewBtn.classList.toggle("active", isMap);
-  els.cardViewBtn.setAttribute("aria-pressed", String(!isMap && !isGrid));
-  els.gridViewBtn.setAttribute("aria-pressed", String(isGrid));
-  els.mapViewBtn.setAttribute("aria-pressed", String(isMap));
+  els.mainLayout.classList.toggle("is-compact-view", mode === "compact");
+  const compact = document.getElementById("compactViewBtn");
+  const modes = new Map([[els.cardViewBtn,"list"],[els.gridViewBtn,"grid"],[compact,"compact"],[els.mapViewBtn,"map"]]);
+  window.JConnectListViews.setButtons([...modes.keys()], mode, button => modes.get(button));
 
   if (isMap) {
     await initMapIfNeeded();
@@ -1206,6 +1207,7 @@ rawItems = sortItems(items).map((item, index) => ({
 
     els.cardViewBtn.addEventListener("click", () => setViewMode("list"));
     els.gridViewBtn.addEventListener("click", () => setViewMode("grid"));
+    document.getElementById("compactViewBtn").addEventListener("click", () => setViewMode("compact"));
     els.mapViewBtn.addEventListener("click", () => setViewMode("map"));
     els.listingModalClose.addEventListener("click", closeListingModal);
     els.listingModal.addEventListener("click", event => {

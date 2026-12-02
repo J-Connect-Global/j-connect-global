@@ -24,7 +24,7 @@
   // GA4 Loader（同意後のみ実行）
   // -------------------------------
   function loadGA() {
-    if (!IS_GERMANY_JA_PAGE) return;
+    if (!IS_GERMANY_JA_PAGE || /^\/germany\/ja\/my(?:\/|$)/.test(location.pathname)) return;
 
     window.gtag("consent", "update", {
       ad_storage: "denied",

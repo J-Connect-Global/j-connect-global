@@ -1,11 +1,11 @@
-/* J-Connect reader tools. All personal data stays in this browser. */
-(() => {
+/* J-Connect reader tools. Guest storage and optional account sync share these entry points. */
+(async () => {
   'use strict';
   if (window.__jcReaderTools) return;
   window.__jcReaderTools = true;
   const MY_URL = '/germany/ja/my/';
-  const SAVED_KEY = 'jconnectLivingSavedArticles';
-  const TASKS_KEY = 'jconnectMyTasksV1';
+  const store = await import('/assets/js/my-sync-store.js');
+  const {SAVED: SAVED_KEY, TASKS: TASKS_KEY} = store;
   const CONSENT_KEY = 'jcChatWidgetConsent';
   const QUOTA_KEY = 'jcChatWidgetQuota';
   const MAX_DAILY = 30;
@@ -20,8 +20,8 @@
     return result;
   }
   function button(text, className = 'jcr-secondary') { return node('button', { type: 'button', class: className }, text); }
-  function read(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
-  function write(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } }
+  function read(key, fallback) { try { return key === SAVED_KEY || key === TASKS_KEY ? store.readItems(key) : JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
+  function write(key, value) { try { if (key === SAVED_KEY || key === TASKS_KEY) store.writeItems(key, value); else localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } }
   function localArticlePath(value) {
     try {
       const url = new URL(value, location.origin);
@@ -30,8 +30,7 @@
       return url.pathname;
     } catch { return ''; }
   }
-  function savedPaths() {
-    const paths = read(SAVED_KEY, []);
+  function savedPaths(paths = read(SAVED_KEY, [])) {
     return Array.isArray(paths) ? [...new Set(paths.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean))] : [];
   }
   function notifyChanged() { window.dispatchEvent(new Event('jcr-personal-changed')); }
@@ -46,10 +45,9 @@
     if (!raw || typeof raw !== 'object' || typeof raw.id !== 'string' || !raw.id || typeof raw.title !== 'string' || !raw.title.trim()) return null;
     return { id: raw.id.slice(0, 100), title: raw.title.trim().slice(0, 150), url: typeof raw.url === 'string' ? localArticlePath(raw.url) : '', due: typeof raw.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.due) && !Number.isNaN(Date.parse(raw.due)) ? raw.due : '', done: raw.done === true };
   }
-  function tasks() {
-    const raw = read(TASKS_KEY, []);
+  function tasks(raw = read(TASKS_KEY, [])) {
     if (!Array.isArray(raw)) return [];
-    return raw.map(cleanTask).filter(Boolean).slice(0, 1000);
+    return raw.map(cleanTask).filter(Boolean);
   }
   function setTasks(items) { const ok = write(TASKS_KEY, items); if (ok) notifyChanged(); return ok; }
   function taskId() { return globalThis.crypto?.randomUUID?.() || `task-${Date.now()}-${Math.random().toString(36).slice(2)}`; }
@@ -487,9 +485,24 @@
     page.removeAttribute('aria-busy');
     articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); renderSaved(); });
   }
+  window.JConnectBookmarks = {savedPaths, setSaved};
+  notifyChanged();
   const search = document.querySelector('[data-jc-ai-search]'); if (search) initSearch(search);
   const article = document.querySelector('main .article-body'); if (article) initArticle(article);
   const my = document.querySelector('[data-jc-my]'); if (my) initMy(my);
   initHeaderBookmarks();
+  let active = false;
+  try { active = !!store.owner(); } catch { /* Guest browsing with storage disabled. */ }
+  if (my || active) {
+    if (my && 'serviceWorker' in navigator) navigator.serviceWorker.register('/germany/ja/my/offline.js').catch(() => {});
+    import('/assets/js/my-sync.js').then(({start}) => start(() => ({
+      saved: savedPaths(JSON.parse(localStorage.getItem(SAVED_KEY)) || []),
+      tasks: tasks(JSON.parse(localStorage.getItem(TASKS_KEY)) || [])
+    }))).catch(() => {
+      const status = my?.querySelector('[data-jcr-account] [role=status]');
+      if (status) status.textContent = '同期の接続を確認できません。端末内のデータは引き続き利用できます。';
+    });
+  }
+  window.addEventListener('storage', e => { if (e.key === store.OWNER) location.reload(); });
   if (search && location.pathname === '/germany/ja/') initChatGreeting(search);
 })();

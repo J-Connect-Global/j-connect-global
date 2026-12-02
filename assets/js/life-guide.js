@@ -62,7 +62,9 @@
     try { localStorage.setItem(key, value); } catch { /* Storage is optional. */ }
   }
   function readBookmarks() {
-    try { const values = JSON.parse(readStorage('jconnectLivingSavedArticles')); return new Set(Array.isArray(values) ? values : []); } catch { return new Set(); }
+    try { if (window.JConnectBookmarks) return new Set(window.JConnectBookmarks.savedPaths());
+      if (localStorage.getItem('jcr:owner')) return new Set();
+      const values = JSON.parse(readStorage('jconnectLivingSavedArticles')); return new Set(Array.isArray(values) ? values : []); } catch { return new Set(); }
   }
   let bookmarks = readBookmarks();
   let mode = 'list';
@@ -132,6 +134,8 @@
     if (!button) return;
     const { url } = cards.find(card => card.node === button.closest('[data-living-card]'));
     bookmarks = readBookmarks();
+    if (window.JConnectBookmarks) { window.JConnectBookmarks.setSaved(url, !bookmarks.has(url)); return; }
+    if (readStorage('jcr:owner')) return;
     if (bookmarks.has(url)) bookmarks.delete(url); else bookmarks.add(url);
     writeStorage('jconnectLivingSavedArticles', JSON.stringify([...bookmarks])); show();
     window.dispatchEvent(new Event('jcr-personal-changed'));

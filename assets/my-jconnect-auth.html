@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Googleログイン | My J-Connect</title></head>
+<body><main><h1>My J-Connect</h1><p role="status">Googleログインを確認しています…</p>
+<a href="/germany/ja/my/">My J-Connectに戻る</a></main>
+<script type="module">
+import {configuration, clientFor, INTENT, POLICY} from '/assets/js/my-sync-auth.js';
+const code = new URL(location.href).searchParams.get('code');
+history.replaceState(null, '', location.pathname);
+let client;
+try {
+  if (!code || sessionStorage.getItem(INTENT) !== POLICY) throw new Error('missing');
+  client = await clientFor(await configuration());
+  const {error} = await client.auth.exchangeCodeForSession(code);
+  if (error) throw error;
+  const consent = await client.rpc('my_jconnect_consent', {policy:POLICY});
+  if (consent.error) throw consent.error;
+  sessionStorage.removeItem(INTENT);
+  location.replace('/germany/ja/my/');
+} catch {
+  if (client) await client.auth.signOut({scope:'local'}).catch(() => {});
+  document.querySelector('[role=status]').textContent = 'ログインできませんでした。開始したブラウザでMy J-Connectに戻り、もう一度お試しください。';
+}
+</script></body></html>

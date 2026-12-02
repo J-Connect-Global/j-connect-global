@@ -1,0 +1,170 @@
+import {OWNER, owner, queued, snapshot, apply, accept, migrate, purge} from './my-sync-store.js';
+import {AUTH_KEY, CALLBACK, INTENT, POLICY, configuration, clientFor} from './my-sync-auth.js';
+
+const changed = () => window.dispatchEvent(new Event('jcr-personal-changed'));
+export async function start(guestData) {
+  const box = document.querySelector('[data-jcr-account]');
+  const status = box?.querySelector('[role=status]');
+  const login = box?.querySelector('[data-login]');
+  const controls = box?.querySelector('[data-account-controls]');
+  const heading = box?.querySelector('strong');
+  const message = text => { if (status && status.textContent !== text) status.textContent = text; };
+  const config = await configuration();
+  if (!config) return;
+  let client, timer, retry = 1000, nextAttempt = 0, lastDisplay, stopping = false;
+  function showUser(session) {
+    if (!box) return;
+    box.querySelector('[data-signin]').hidden = !!session;
+    controls.hidden = !session;
+    heading.textContent = session ? '端末間の同期' : 'このブラウザに保存';
+    box.querySelector('[data-account-info]').textContent = session
+      ? (session.user.email || 'Googleでログイン中')
+      : 'Googleでログインすると、保存記事・手続き・期限・進捗を同期できます。このブラウザの既存データは、最初に同期するアカウントに取り込みます。';
+  }
+  function schedule(delay = 200) {
+    clearTimeout(timer);
+    if (!stopping && owner()) timer = setTimeout(sync, Math.max(delay, nextAttempt - Date.now()));
+  }
+  async function localExit(uid, clear = true) {
+    stopping = true;
+    clearTimeout(timer);
+    if (owner() === uid) localStorage.removeItem(OWNER);
+    if (clear) purge(uid);
+    changed();
+    try { if (navigator.onLine) await client.auth.signOut({scope:'local'}); } finally {
+      // Explicit logout must also remove the cached session while offline.
+      localStorage.removeItem(AUTH_KEY);
+      localStorage.removeItem(AUTH_KEY + '-code-verifier');
+      location.reload();
+    }
+  }
+  async function sync() {
+    const uid = owner();
+    if (!uid || stopping) return;
+    if (!navigator.onLine) { message('オフラインです。変更はこの端末に保存し、接続後に同期します。'); return; }
+    try {
+      await navigator.locks.request('jcr-sync-' + uid, async () => {
+        if (stopping || owner() !== uid) return;
+        const {data:{session}} = await client.auth.getSession();
+        if (!session || session.user.id !== uid) return;
+        const base = snapshot(uid), entries = queued(uid);
+        const merged = entries.length ? apply(base.items, entries) : null;
+        const keys = new Set(entries.flatMap(({batch}) => batch.ops.map(op => op.key)));
+        const patch = merged ? Object.fromEntries([...keys].map(key => [key, merged[key]])) : null;
+        // Bind this particular request to the session we just checked, even if a different tab switches accounts.
+        const response = await fetch(config.url + '/rest/v1/rpc/my_jconnect_sync', {
+          method: 'POST', cache:'no-store', credentials:'omit', referrerPolicy:'no-referrer',
+          headers:{apikey:config.publishableKey, Authorization:'Bearer ' + session.access_token, 'Content-Type':'application/json'},
+          body:JSON.stringify({expected:base.revision, document:patch}), signal:AbortSignal.timeout(15000)
+        });
+        if (stopping || owner() !== uid) return;
+        if (response.status === 403) {
+          const error = await response.json();
+          if (error.code === '42501' && error.message === 'Session ended') {
+            await localExit(uid); return;
+          }
+        }
+        if (response.status === 402 || response.status === 429) {
+          nextAttempt = Date.now() + 600000;
+          message('同期サービスが利用上限に達しました。変更は端末に保存し、後で再試行します。');
+          schedule(600000);
+          return;
+        }
+        if (!response.ok) throw new Error('sync');
+        const remote = await response.json();
+        if (owner() !== uid || stopping) return;
+        const before = JSON.stringify(apply(base.items, queued(uid)));
+        if (remote.accepted) accept(uid, {...remote, items:merged}, entries);
+        else if (remote.items !== null) accept(uid, remote, []);
+        const after = JSON.stringify(apply(snapshot(uid).items, queued(uid)));
+        if (before !== after) changed();
+        retry = 1000; nextAttempt = 0;
+        if (queued(uid).length) { message('変更を同期しています…'); schedule(100); }
+        else { message('同期済み'); if (document.visibilityState !== 'hidden') schedule(30000); }
+      });
+    } catch {
+      message('変更はこの端末に保存されています。接続を確認して再試行します。');
+      schedule(retry); retry = Math.min(retry * 2, 60000);
+    }
+  }
+  window.addEventListener('jcr-sync-pending', () => { message('端末に保存しました。同期を待っています。'); schedule(); });
+  window.addEventListener('online', () => schedule(0));
+  window.addEventListener('offline', () => { if (owner()) message('オフラインです。接続後に同期します。'); });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState !== 'hidden') schedule(0); });
+  window.addEventListener('pageshow', () => schedule(0));
+  window.addEventListener('storage', e => {
+    if (owner() && e.key?.startsWith('jcr:user:' + owner() + ':')) { changed(); }
+  });
+  async function connect() {
+    client = await clientFor(config);
+    if (lastDisplay !== undefined) return;
+    client.auth.onAuthStateChange((event, session) => {
+      // The SDK holds its auth lock during this callback. Network I/O runs after it returns.
+      if (stopping) return;
+      const uid = session?.user.id;
+      if (uid) {
+        try {
+          const previous = owner();
+          if (previous && previous !== uid) purge(previous);
+          if (previous !== uid || !localStorage.getItem('jcr:guest-imported')) {
+            const guest = guestData();
+            migrate(uid, guest.saved, guest.tasks);
+            localStorage.setItem(OWNER, uid);
+          }
+          if (lastDisplay !== uid) { changed(); showUser(session); }
+          lastDisplay = uid;
+          schedule(0);
+        } catch { message('端末の空き容量を確認してください。既存データは端末に残っています。'); }
+      } else {
+        const previous = owner();
+        if (previous && !navigator.onLine) {
+          showUser({user:{}});
+          message('オフラインです。接続後に同期します。');
+          return;
+        }
+        if (previous) { localStorage.removeItem(OWNER); if (!queued(previous).length) purge(previous); changed(); }
+        lastDisplay = null; showUser(null);
+        if (event === 'SIGNED_OUT') message('同期を再開するには、同じGoogleアカウントでログインしてください。');
+      }
+    });
+  }
+  showUser(null);
+  const consent = box?.querySelector('[data-sync-consent]');
+  consent?.addEventListener('change', () => { login.disabled = !consent.checked; });
+  login?.addEventListener('click', async () => {
+    if (!consent.checked) return;
+    login.disabled = true;
+    try {
+      sessionStorage.setItem(INTENT, POLICY);
+      await connect();
+      const {error} = await client.auth.signInWithOAuth({provider:'google', options:{redirectTo:location.origin + CALLBACK, queryParams:{prompt:'select_account'}}});
+      if (error) throw error;
+    } catch { message('ログインを開始できませんでした。接続を確認してください。'); }
+    finally { login.disabled = !consent.checked; }
+  });
+  controls?.querySelector('[data-logout]').addEventListener('click', async () => {
+    const uid = owner();
+    if (!uid || (queued(uid).length && !confirm('未同期の変更があります。バックアップせずにこの端末から削除してログアウトしますか？'))) return;
+    await localExit(uid);
+  });
+  controls?.querySelector('[data-delete]').addEventListener('click', async event => {
+    const uid = owner();
+    if (!uid || !confirm('My J-Connectアカウントと同期したすべてのデータを削除しますか？ 元に戻せません。Googleアカウントは引き続き利用できます。')) return;
+    const button = event.currentTarget;
+    button.disabled = true;
+    stopping = true;
+    try {
+      await navigator.locks.request('jcr-sync-' + uid, async () => {
+        const {data:{session}} = await client.auth.getSession();
+        if (owner() !== uid || session?.user.id !== uid) throw new Error('session');
+        const response = await fetch(config.url + '/rest/v1/rpc/my_jconnect_delete', {
+          method:'POST', headers:{apikey:config.publishableKey, Authorization:'Bearer ' + session.access_token, 'Content-Type':'application/json'},
+          body:'{}', credentials:'omit', referrerPolicy:'no-referrer', signal:AbortSignal.timeout(15000)
+        });
+        if (!response.ok) throw new Error('delete');
+        await localExit(uid);
+      });
+    } catch { stopping = false; button.disabled = false; message('削除を確認できませんでした。接続後にもう一度お試しください。'); schedule(30000); }
+  });
+  if (owner() || localStorage.getItem(AUTH_KEY)) await connect();
+}

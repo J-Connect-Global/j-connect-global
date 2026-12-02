@@ -126,7 +126,14 @@
 <!-- LAYOUT:ja-header:end -->
 <main id="main-content" tabindex="-1" class="container jcr-my-page" data-jc-my aria-busy="true">
   <header class="jcr-my-header"><div><h1>My J-Connect</h1><p>ドイツでの暮らしに必要な手続きを整理し、気になる記事を保存しましょう。</p></div><a href="/germany/ja/living/" class="jcr-secondary">生活・手続きガイドへ</a></header>
-  <aside class="jcr-storage-note"><strong>このブラウザに保存</strong><span>登録不要。保存記事とチェックリストは端末内に保存されます。別の端末へ移す場合はバックアップをお使いください。</span></aside>
+  <aside class="jcr-storage-note jcr-account" data-jcr-account aria-label="保存と同期">
+    <div><strong>このブラウザに保存</strong><p data-account-info>登録不要で保存記事とチェックリストを管理できます。端末を変更するときはバックアップを利用できます。</p>
+      <a href="/germany/ja/privacy/#my-sync">データの取り扱い</a><p role="status" aria-live="polite"></p></div>
+    <div data-signin hidden><label><input type="checkbox" data-sync-consent> 医療・妊娠に関する保存項目を含め、自分のデータの端末間同期に同意します。</label>
+      <button class="jcr-primary" type="button" data-login disabled>Googleでログイン</button></div>
+    <div data-account-controls hidden><button class="jcr-secondary" type="button" data-logout>ログアウト</button>
+      <button class="jcr-remove" type="button" data-delete>アカウント削除</button></div>
+  </aside>
   <div class="jcr-my-grid">
     <section class="jcr-my-card jcr-my-saved" aria-labelledby="jcr-saved-title">
       <header><h2 id="jcr-saved-title">保存した記事</h2><p data-jcr-saved-count>0件</p></header>

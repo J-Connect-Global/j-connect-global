@@ -1,0 +1,192 @@
+/* Photo-based role-play, opt-in for individual lessons. */
+.article-body .learn-dialogue--photo {
+  --roleplay-other: #14528b;
+  --roleplay-own: #976600;
+  --roleplay-active-other: #438ee9;
+  --roleplay-active-own: #d29b25;
+  padding: 14px;
+  border-radius: 14px;
+  container-type: inline-size;
+}
+:root[data-theme="dark"] body .article-body .learn-dialogue--photo {
+  --roleplay-other: #17548d;
+  --roleplay-own: #895c00;
+  --roleplay-active-other: #80b9ff;
+  --roleplay-active-own: #eabe68;
+}
+.learn-dialogue--photo .learn-dialogue-toolbar {
+  justify-content: center;
+  margin: 0 0 14px;
+}
+.learn-dialogue-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.45fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+.learn-dialogue-cast { display: contents; }
+.article-body .learn-dialogue-character {
+  --character-color: var(--roleplay-other);
+  --character-highlight: var(--roleplay-active-other);
+  grid-row: 1;
+  grid-column: 1;
+  position: sticky;
+  top: 116px;
+  align-self: start;
+  margin: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--learn-dialogue-other);
+  transition: border-color .2s, box-shadow .2s;
+}
+.article-body .learn-dialogue-character[data-character="own"] {
+  --character-color: var(--roleplay-own);
+  --character-highlight: var(--roleplay-active-own);
+  grid-column: 3;
+}
+.learn-dialogue-character img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  margin: 0;
+  border-radius: 9px 9px 0 0;
+}
+.article-body .learn-dialogue-character figcaption {
+  margin: 0;
+  padding: 8px 4px;
+  color: #fff;
+  background: var(--character-color);
+  font-size: .82rem;
+  font-weight: 750;
+  line-height: 1.4;
+  text-align: center;
+}
+.learn-dialogue--photo[data-active-speaker="other"] [data-character="other"],
+.learn-dialogue--photo[data-active-speaker="own"] [data-character="own"] {
+  border-color: var(--character-highlight);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--character-highlight) 30%, transparent);
+}
+.learn-dialogue-script {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+}
+.learn-dialogue-connection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  color: var(--learn-dialogue-ink);
+}
+.learn-dialogue-connection::before,
+.learn-dialogue-connection::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--learn-dialogue-border);
+}
+.learn-dialogue-connection svg {
+  width: 28px;
+  height: 28px;
+  padding: 6px;
+  border-radius: 50%;
+  background: #103c6b;
+  color: #fff;
+}
+.article-body .learn-dialogue--photo .learn-dialogue-turns { gap: 11px; }
+.article-body .learn-dialogue--photo .learn-dialogue-turn,
+.article-body .learn-dialogue--photo .learn-dialogue-turn.is-own {
+  --turn-color: var(--roleplay-other);
+  --turn-highlight: var(--roleplay-active-other);
+  display: block;
+  max-width: none;
+  width: 100%;
+  justify-self: stretch;
+}
+.article-body .learn-dialogue--photo .learn-dialogue-turn.is-own {
+  --turn-color: var(--roleplay-own);
+  --turn-highlight: var(--roleplay-active-own);
+}
+.learn-dialogue--photo .learn-dialogue-message {
+  padding: 11px 12px 9px;
+  background: var(--learn-dialogue-other);
+  border: 1px solid var(--learn-dialogue-border);
+  border-left: 4px solid var(--turn-color);
+  border-radius: 9px;
+  box-shadow: 0 2px 6px #12253c0c;
+  transition: border-color .2s, box-shadow .2s;
+}
+.learn-dialogue--photo .learn-dialogue-turn.is-speaking .learn-dialogue-message {
+  border-color: var(--turn-highlight);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--turn-highlight) 35%, transparent);
+}
+.learn-dialogue--photo .learn-dialogue-role {
+  display: inline-block;
+  color: #fff;
+  background: var(--turn-color);
+  border-radius: 5px;
+  font-size: .72rem;
+  padding: 3px 8px;
+  margin: 0 0 6px;
+  text-align: left;
+}
+.learn-dialogue--photo .learn-dialogue-bubble,
+.learn-dialogue--photo .learn-dialogue-turn.is-own .learn-dialogue-bubble {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.article-body .learn-dialogue--photo .learn-dialogue-german {
+  font-size: 1.06rem;
+  line-height: 1.5;
+}
+.article-body .learn-dialogue--photo .learn-dialogue-japanese { margin-top: 5px; }
+.article-body .learn-roleplay-credit {
+  font-size: .73rem;
+  line-height: 1.5;
+  color: var(--learn-dialogue-muted);
+  margin: 12px 0 0;
+  text-align: right;
+}
+@container (max-width: 710px) {
+  .learn-dialogue-stage { display: block; }
+  .learn-dialogue-cast {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    position: sticky;
+    top: 97px;
+    z-index: 2;
+    padding: 5px 0 10px;
+    background: var(--learn-dialogue-paper);
+  }
+  .article-body .learn-dialogue-character,
+  .article-body .learn-dialogue-character[data-character="own"] {
+    position: static;
+    grid-row: auto;
+    grid-column: auto;
+  }
+  .learn-dialogue-character img {
+    height: clamp(100px, 30vw, 150px);
+    aspect-ratio: auto;
+    object-position: center 32%;
+  }
+  .article-body .learn-dialogue-character figcaption { padding: 6px 4px; }
+  .learn-dialogue-connection { margin-bottom: 10px; }
+}
+@media (max-width: 640px) {
+  .article-body .learn-dialogue--photo { padding: 10px; }
+  .learn-dialogue-cast { top: 89px; }
+  .learn-dialogue--photo .learn-dialogue-toolbar { justify-content: flex-start; }
+  .learn-dialogue--photo .learn-dialogue-message { padding: 11px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .learn-dialogue--photo .learn-dialogue-character,
+  .learn-dialogue--photo .learn-dialogue-message { transition: none; }
+}

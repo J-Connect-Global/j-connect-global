@@ -2096,6 +2096,7 @@ ${indent(renderJaHreflang(canonicalHref), 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/destination-hubs.css">
   <link rel="stylesheet" href="/assets/css/category-lists.css">
+  <link rel="stylesheet" href="/assets/css/travel-list.css">
   <script src="/assets/js/destination-hubs.js" defer></script>
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <script src="/assets/js/cookie-consent.js" defer></script>

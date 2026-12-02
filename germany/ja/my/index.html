@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script data-jconnect-theme-init>
+  (function () {
+    try {
+      var saved = localStorage.getItem('jconnect-theme');
+      var theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.style.colorScheme = 'light';
+    }
+  })();
+  </script>
+<script src="/assets/js/site-identity.js"></script>
+  <title>My J-Connect | J-Connect Germany</title>
+  <meta name="description" content="自分の手続き・チェックリストと保存したJ-Connectの記事を管理できます。">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://j-connect-global.com/germany/ja/my/">
+  <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/my/">
+  <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/my/">
+  <meta property="og:title" content="My J-Connect | J-Connect Germany">
+  <meta property="og:description" content="自分の手続き・チェックリストと保存したJ-Connectの記事を管理できます。">
+  <meta property="og:url" content="https://j-connect-global.com/germany/ja/my/">
+  <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Connect Germany">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="My J-Connect | J-Connect Germany">
+  <meta name="twitter:description" content="自分の手続き・チェックリストと保存したJ-Connectの記事を管理できます。">
+  <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+<link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/cookie-consent.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">
+  <link rel="stylesheet" href="/assets/css/jc-reader-tools.css?v=20261202a">
+  <script src="/assets/js/cookie-consent.js" defer></script>
+</head>
+<body>
+<!-- LAYOUT:ja-header:start -->
+<a class="jc-skip-link" href="#main-content">本文へ移動</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/germany/ja/" aria-label="J-Connect Germany ホーム">
+      <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
+      <span class="brand-region" lang="en">GERMANY</span>
+    </a>
+    <div class="header-actions">
+      <details class="header-category header-category-menu" aria-label="カテゴリ選択">
+        <summary class="header-category-trigger" aria-label="サイトメニュー">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </summary>
+        <div class="category-dropdown">
+          <a href="/germany/ja/">ホーム</a>
+          <a href="/germany/ja/living/travel/">観光・週末旅行</a>
+          <a href="/germany/ja/tools/">AIツール</a>
+          <a href="/germany/ja/about/">このサイトについて</a>
+          <a href="/germany/ja/community/">交流・掲示板</a>
+          <a href="/germany/ja/living/">生活・手続き</a>
+          <a href="/germany/ja/jobs/">仕事・求人</a>
+          <a href="/germany/ja/events/">ニュース・イベント</a>
+          <a href="/germany/ja/learn-german/">ドイツ語・学び</a>
+        </div>
+      </details>
+      <form class="header-search" action="/germany/ja/search/" method="get" role="search">
+        <label class="search-box" aria-label="サイト内検索">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+          <input type="search" name="q" aria-label="サイト内検索" placeholder="サイト内を検索">
+        </label>
+        <button class="search-btn" type="submit" aria-label="検索">
+          <span class="search-btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+        </button>
+      </form>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="ダークモードに切り替え">
+        <span class="theme-toggle-track" aria-hidden="true">
+          <span class="theme-toggle-icon theme-toggle-sun">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle-icon theme-toggle-moon">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.4 14.6A7.7 7.7 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z"></path>
+            </svg>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+  <div class="header-navigation">
+    <nav class="header-nav" aria-label="主要ナビゲーション">
+      <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
+      <a href="/germany/ja/living/">生活・手続き</a>
+      <a href="/germany/ja/living/travel/">観光・旅行</a>
+      <a href="/germany/ja/events/">ニュース・イベント</a>
+      <a href="/germany/ja/learn-german/">ドイツ語</a>
+      <a href="/germany/ja/community/">交流・掲示板</a>
+      <a href="/germany/ja/jobs/">求人</a>
+    </nav>
+  </div>
+</header>
+<!-- LAYOUT:ja-header:end -->
+<main id="main-content" tabindex="-1" class="container jcr-my-page" data-jc-my>
+  <header class="jcr-my-header"><div><h1>My J-Connect</h1><p>ドイツでの暮らしに必要な手続きを整理し、気になる記事を保存しましょう。</p></div><a href="/germany/ja/living/" class="jcr-secondary">生活・手続きガイドへ</a></header>
+  <aside class="jcr-storage-note"><strong>このブラウザに保存</strong><span>登録不要。保存記事とチェックリストは端末内に保存されます。別の端末へ移す場合はバックアップをお使いください。</span></aside>
+  <div class="jcr-my-grid">
+    <section class="jcr-my-card" aria-labelledby="jcr-tasks-title"><header><h2 id="jcr-tasks-title">手続き・チェックリスト</h2><p data-jcr-progress-text>0件完了</p><progress max="1" value="0" data-jcr-progress aria-label="手続きの完了率"></progress></header>
+      <div class="jcr-templates"><span>チェックリストを追加</span><button type="button" class="jcr-secondary" data-template="arrival">渡独・引越し準備</button><button type="button" class="jcr-secondary" data-template="birth">妊娠・出産後の手続き</button></div>
+      <form class="jcr-task-form" data-jcr-task-form><label for="jcr-task-title">タスク名</label><input id="jcr-task-title" name="title" maxlength="150" required placeholder="例：住民登録の予約"><label for="jcr-task-due">期限（任意）</label><input id="jcr-task-due" name="due" type="date"><button class="jcr-primary" type="submit">追加</button></form>
+      <div class="jcr-filter" role="group" aria-label="タスクの表示"><button type="button" data-filter="all" aria-pressed="true">すべて</button><button type="button" data-filter="open" aria-pressed="false">未完了</button><button type="button" data-filter="done" aria-pressed="false">完了</button></div>
+      <div data-jcr-tasks></div>
+    </section>
+    <section class="jcr-my-card" aria-labelledby="jcr-saved-title"><header><h2 id="jcr-saved-title">保存した記事</h2><p data-jcr-saved-count>0件</p></header><div data-jcr-saved></div><a class="jcr-secondary" href="/germany/ja/living/">記事を探す</a></section>
+  </div>
+  <section class="jcr-my-card jcr-backup"><div><h2>バックアップ</h2><p>端末変更に備え、保存記事とチェックリストを1つのファイルにまとめられます。</p></div><div class="jcr-backup-actions"><button type="button" class="jcr-secondary" data-jcr-export>バックアップを保存</button><label class="jcr-secondary" for="jcr-backup-file">バックアップを読み込む</label><input class="jcr-sr" id="jcr-backup-file" type="file" accept=".json,application/json" data-jcr-import></div></section>
+  <p class="jcr-status" role="status" data-jcr-my-status></p>
+  <noscript><p>My J-Connectを利用するにはJavaScriptを有効にしてください。</p></noscript>
+</main>
+<!-- LAYOUT:ja-footer:start -->
+<footer class="page-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+      <div class="footer-copy">
+        <div class="footer-title">J-CONNECT GERMANY</div>
+        <div class="footer-sub">J-Connect Global のドイツ向け生活ポータル</div>
+        <div class="footer-relationship">J-Connect Germany は、J-Connect Global のドイツ向けポータルです。</div>
+        <div class="footer-meta">© 2026 J-Connect Global</div>
+      </div>
+    </div>
+    <div class="footer-links" aria-label="フッターサイトマップ">
+      <div class="footer-group">
+        <div class="footer-heading">サイト</div>
+        <a href="/germany/ja/">ホーム</a>
+        <a href="/germany/ja/about/">このサイトについて</a>
+        <a href="/germany/ja/living/">ガイド</a>
+      </div>
+      <div class="footer-group">
+        <div class="footer-heading">主要カテゴリ</div>
+        <a href="/germany/ja/community/">交流・掲示板</a>
+        <a href="/germany/ja/living/">生活・手続き</a>
+        <a href="/germany/ja/jobs/">仕事・求人</a>
+        <a href="/germany/ja/events/">ニュース・イベント</a>
+        <a href="/germany/ja/learn-german/">ドイツ語・学び</a>
+      </div>
+      <div class="footer-group">
+        <div class="footer-heading">サポート・運営情報</div>
+        <a href="/germany/ja/jobs/posting/">求人掲載について</a>
+        <a href="/germany/ja/contact/">お問い合わせ</a>
+        <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
+        <a href="/germany/ja/terms/">利用規約</a>
+        <a href="/germany/ja/privacy/">プライバシー</a>
+        <a href="/germany/ja/impressum/">運営者情報</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- LAYOUT:ja-footer:end -->
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/social-share.js"></script>
+<script src="/assets/js/jc-chat-widget.js?v=20261202b" defer></script>
+</body>
+</html>

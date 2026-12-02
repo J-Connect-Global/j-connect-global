@@ -206,4 +206,23 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("img[data-fallback-src]").forEach((img) => {
     window.JCONNECT_IMAGE_FALLBACK?.applyFallbackImage(img);
   });
+  if (!location.pathname.startsWith('/germany/ja/')) return;
+  const menu = document.querySelector('.category-dropdown');
+  if (menu && !menu.querySelector('a[href="/germany/ja/my/"]')) {
+    const link = document.createElement('a');
+    link.href = '/germany/ja/my/';
+    link.textContent = 'My J-Connect';
+    if (location.pathname === '/germany/ja/my/') link.setAttribute('aria-current', 'page');
+    menu.querySelector('a[href="/germany/ja/tools/"]')?.after(link);
+  }
+  if (!document.querySelector('[data-jc-ai-search], [data-jc-my], main .article-body')) return;
+  const css = '/assets/css/jc-reader-tools.css?v=20261202a';
+  if (!document.querySelector('link[href="' + css + '"]')) {
+    const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css;
+    document.head.append(link);
+  }
+  const reader = document.createElement('script');
+  reader.src = '/assets/js/jc-reader-tools.js?v=20261202a';
+  reader.async = true;
+  document.head.append(reader);
 });

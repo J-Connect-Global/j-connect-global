@@ -1049,6 +1049,28 @@
     ]
   },
   {
+    "id": "page-my-jconnect",
+    "title": "My J-Connect",
+    "url": "/germany/ja/my/",
+    "type": "utility",
+    "pillar": "utility",
+    "status": "published",
+    "canonical_url": "/germany/ja/my/",
+    "nav_visible": false,
+    "footer_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "legacy": false,
+    "redirect_target": "",
+    "layout": "utility",
+    "hero_type": "utility",
+    "description": "保存した記事や自分の生活手続き、チェックリストを管理するページです。",
+    "tags": [
+      "保存記事",
+      "チェックリスト"
+    ]
+  },
+  {
     "id": "page-terms",
     "title": "利用規約",
     "url": "/germany/ja/terms/",

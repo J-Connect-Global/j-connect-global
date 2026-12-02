@@ -61,8 +61,10 @@
   function writeStorage(key, value) {
     try { localStorage.setItem(key, value); } catch { /* Storage is optional. */ }
   }
-  let bookmarks = new Set();
-  try { const values = JSON.parse(readStorage('jconnectLivingSavedArticles')); if (Array.isArray(values)) bookmarks = new Set(values); } catch { /* Start with an empty set. */ }
+  function readBookmarks() {
+    try { const values = JSON.parse(readStorage('jconnectLivingSavedArticles')); return new Set(Array.isArray(values) ? values : []); } catch { return new Set(); }
+  }
+  let bookmarks = readBookmarks();
   let mode = 'list';
   const pageSize = () => narrow.matches ? 12 : 6;
   let limit = pageSize();
@@ -129,6 +131,7 @@
     const button = event.target.closest('[data-living-save]');
     if (!button) return;
     const { url } = cards.find(card => card.node === button.closest('[data-living-card]'));
+    bookmarks = readBookmarks();
     if (bookmarks.has(url)) bookmarks.delete(url); else bookmarks.add(url);
     writeStorage('jconnectLivingSavedArticles', JSON.stringify([...bookmarks])); show();
   });
@@ -139,7 +142,8 @@
     if (firstNew) firstNew.querySelector('a').focus({ preventScroll: true });
   });
   narrow.addEventListener('change', () => { limit = pageSize(); show(); });
-  window.addEventListener('pageshow', () => { readLocation(); show(); });
+  window.addEventListener('pageshow', () => { bookmarks = readBookmarks(); readLocation(); show(); });
+  window.addEventListener('storage', event => { if (event.key === 'jconnectLivingSavedArticles') { bookmarks = readBookmarks(); show(); } });
   window.addEventListener('popstate', () => { readLocation(); show(); });
   readLocation(); show();
 })();

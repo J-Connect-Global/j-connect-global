@@ -11,6 +11,7 @@ last_verified: "2026-06-28"
 tags: ["A1","生活ドイツ語","初心者","新生活"]
 canonical_url: "/germany/ja/learn-german/a1-daily-life-german-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-28"
 ---
 
 # A1から生活で困らないレベルを目指すドイツ語ルート
@@ -31,6 +32,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 * A2やB1に進む前の「生活の土台」を作れる
 
 A1の段階では、「自然なドイツ語を自由に話す」よりも、「決まった場面で止まらない」ことを優先します。
+
+![ドイツの家庭で朝食の準備をしながらドイツ語を学ぶ人](/assets/images/learn-german/a1-daily-life-german-route-scene-20261202.webp "AI生成の編集イメージ。ドイツの家庭で朝食の準備をしながらドイツ語を学ぶ人。")
 
 ## 向いている人
 

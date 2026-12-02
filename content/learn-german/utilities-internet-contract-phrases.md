@@ -46,6 +46,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 退去 | Ich ziehe am [日付] aus der Wohnung aus. | [日付]に退去します。 |
 | 解約 | Ich möchte den Vertrag zum nächstmöglichen Termin kündigen. | 可能な最短日で契約を解約したいです。 |
 
+![自宅の通信機器を確認し電話で契約について問い合わせる人](/assets/images/learn-german/utilities-internet-contract-phrases-scene-20261202.webp "AI生成の編集イメージ。自宅の通信機器を確認し電話で契約について問い合わせる人。")
+
 ## 電気の入居登録
 
 | 伝えること | ドイツ語 | 日本語 |

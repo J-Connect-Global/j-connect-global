@@ -13,9 +13,9 @@ next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/overseas-voting-japan/"
 tags: ["在外選挙", "選挙", "在留届", "総領事館", "日本の手続き"]
 image: "/assets/img/living/overseas-voting-japan.webp"
-image_alt: "投票箱と投票用紙、封筒と郵便のマークを描いたイラスト"
-image_caption: "イラスト：J-Connect。在外選挙のテーマを表したもので、実際の投票用紙や書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "投票箱に投票用紙を入れる手元"
+image_caption: "AI生成の編集イメージ。投票箱に投票用紙を入れる手元。"
+image_credit: "J-Connect"
 related_articles: ["returning-to-japan-checklist", "anmeldung-guide", "residence-permit-renewal-germany"]
 official_sources:
   - title: "総務省：在外選挙制度"
@@ -46,6 +46,8 @@ official_sources:
 在外公館で申請する場合、3か月たっていなくても申請はできますが、名簿に登録されるのは、その地域に3か月以上住んだ後です（[総務省](https://www.soumu.go.jp/senkyo/netsenkyo.html)）。在外公館は、在留届で住所を確認するので、**在留届を出していることが前提**です（[外務省](https://www.mofa.go.jp/mofaj/press/release/pressit_000001_01808.html)）。
 
 ![在外選挙人名簿の登録は、日本を出る前に市区町村で申請する出国時申請と、ドイツに来てから在外公館で申請する在外公館申請の2つがあり、登録されると在外選挙人証が届き、それを使って投票することを示した図](/assets/images/living/overseas-voting-registration.svg "図解：J-Connect。総務省と外務省の資料に基づく（2026年10月29日参照）。")
+
+![在外選挙の手続きに向けて書類と封筒を準備する手元](/assets/images/living/overseas-voting-japan-scene-20261202.webp "AI生成の編集イメージ。在外選挙の手続きに向けて書類と封筒を準備する手元。")
 
 ## 在外選挙人証
 

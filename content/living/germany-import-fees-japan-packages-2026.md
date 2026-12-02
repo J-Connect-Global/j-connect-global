@@ -49,6 +49,8 @@ image_credit: "J-Connect"
 - 日本の通販で買った商品と、家族からの私的な贈り物の違い
 - 配達時に請求があった場合の確認順序
 
+![ドイツで国際小包と関係書類を確認する人](/assets/images/living/germany-import-fees-japan-packages-2026-scene-20261202.webp "AI生成の編集イメージ。ドイツで国際小包と関係書類を確認する人。")
+
 ## まず結論
 
 | 費用 | 適用開始 | 対象 | 計算単位 |

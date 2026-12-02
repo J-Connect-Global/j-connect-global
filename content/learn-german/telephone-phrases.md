@@ -11,13 +11,14 @@ updated_at: "2026-11-27"
 last_verified: "2026-08-01"
 tags: ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/telephone-phrases/"
-image_alt: "電話で予約の相談をしながらノートにメモを取り、机にカレンダーを置いた人物の編集イラスト"
-image_caption: "AI生成の編集イラスト。実在の人物・通話・予約を記録したものではありません。"
-image_credit: "J-Connect Global"
+image_alt: "自宅で笑顔で電話をかける日本人女性"
+image_caption: "AI生成の編集イメージ。自宅で笑顔で電話をかける日本人女性。"
+image_credit: "J-Connect"
 official_sources:
   - title: "DIN：都市名を使う綴り用語表と任意の利用（2026年11月27日確認）"
     url: "https://www.din.de/de/din-und-seine-partner/presse/mitteilungen/von-aachen-bis-zwickau-867074"
 related_articles: ["appointment-phrase", "hospital-phrases", "work-email-phrases", "auslaenderbehoerde-residence-phrases"]
+image: "/assets/img/learn-german/telephone-phrases.webp"
 ---
 
 # 電話でよく使うドイツ語｜名乗り方・聞き返し・予約・留守電フレーズ
@@ -38,6 +39,8 @@ related_articles: ["appointment-phrase", "hospital-phrases", "work-email-phrases
 | 希望する結果 | 新しい日程、メール回答、折り返し |
 
 相手に聞かれそうな住所、生年月日、電話番号も用意します。ただし、相手が本物か確認できない不審な着信には、顧客番号、銀行情報、認証コードを伝えないでください。
+
+![電話で話しながらノートにメモをとる人](/assets/images/learn-german/telephone-phrases-scene-20261202.webp "AI生成の編集イメージ。電話で話しながらノートにメモをとる人。")
 
 ## 最短の電話スクリプト
 

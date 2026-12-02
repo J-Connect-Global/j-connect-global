@@ -34,9 +34,9 @@ official_sources:
   - title: "ADAC：2026年のTHG-Quoteと申請の仕組み（2026年6月24日）"
     url: "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/elektroauto/thg-quote/"
 image: "/assets/img/events/thg-quote-2026-deadline-november-15.webp"
-image_alt: "充電スタンドにつながった電気自動車と、葉のマークが入った証書を描いたイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。電気自動車と温室効果ガスの削減証書を表したもので、実在の車種や書類を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツの住宅街で充電器につながれた電気自動車"
+image_caption: "AI生成の編集イメージ。ドイツの住宅街で充電器につながれた電気自動車。"
+image_credit: "J-Connect"
 ---
 
 # ドイツのTHG-Quote 2026｜電気自動車の申告期限は11月15日（日）、休日扱いと手数料
@@ -52,6 +52,8 @@ image_credit: "AI-assisted vector illustration / J-Connect"
 - 仲介事業者の受付期限は、法律上の期限より早い場合があります。11月15日まで待たず、利用する事業者の締切を先に確認してください。
 
 ![2026年のTHG-Quote申告期限の違い](/assets/images/events/thg-quote-2026-deadline.svg)
+
+![街中の充電器で電気自動車に充電ケーブルをつなぐ手元](/assets/images/events/thg-quote-2026-deadline-november-15-scene-20261202.webp "AI生成の編集イメージ。街中の充電器で電気自動車に充電ケーブルをつなぐ手元。")
 
 ## THG-Quoteとは
 

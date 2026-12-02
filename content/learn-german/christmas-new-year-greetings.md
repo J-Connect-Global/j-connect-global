@@ -45,6 +45,8 @@ image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
 
 1月になってから「Guten Rutsch」と言うと、日本語で年明けに「よいお年を」と言うのと同じで、少し不自然に聞こえます。
 
+![クリスマスの飾りのそばで年末の挨拶カードを書く人](/assets/images/learn-german/christmas-new-year-greetings-scene-20261202.webp "AI生成の編集イメージ。クリスマスの飾りのそばで年末の挨拶カードを書く人。")
+
 ## 言われたときの返し方
 
 一番便利なのは、相手と同じことを願う「あなたもね」です。

@@ -32,9 +32,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/pflegeversicherung-reform-2027/"
 official_url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
 image: "/assets/img/events/pflegeversicherung-reform-2027.webp"
-image_alt: "ひじ掛け椅子に座る高齢者の手を、介護をする人がそっと握る様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。介護保険のテーマを表したもので、特定の人物や施設を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "明るい自宅で高齢者の歩行を支える介護者"
+image_caption: "AI生成の編集イメージ。明るい自宅で高齢者の歩行を支える介護者。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの介護保険が改革へ｜子どものいない人は2027年から上乗せ0.9％、扶養の配偶者にも負担案
@@ -59,6 +59,8 @@ image_credit: "Illustration / J-Connect"
 （出典：[連邦保健省](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz)、[連邦保健省：よくある質問](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog)）
 
 ![介護保険料率3.6％は据え置き、子どものいない人の上乗せは2027年から0.6％から0.9％へ、扶養の配偶者の分の上乗せ0.52％は2028年からという改革案の流れを示した図](/assets/images/events/pflegeversicherung-reform-overview.svg "図解：J-Connect。連邦保健省の資料に基づく（2026年10月29日参照）。")
+
+![自宅のテーブルで高齢者と介護者が温かい飲み物を楽しむ様子](/assets/images/events/pflegeversicherung-reform-2027-scene-20261202.webp "AI生成の編集イメージ。自宅のテーブルで高齢者と介護者が温かい飲み物を楽しむ様子。")
 
 ## 子どものいない人：手取りはいくら減る？
 

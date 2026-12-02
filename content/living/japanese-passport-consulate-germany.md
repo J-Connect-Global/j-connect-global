@@ -13,9 +13,9 @@ next_review: "2027-04-01"
 canonical_url: "/germany/ja/living/japanese-passport-consulate-germany/"
 tags: ["パスポート", "旅券", "総領事館", "大使館", "在留届", "在留証明", "署名証明"]
 image: "/assets/img/living/japanese-passport-consulate-germany.webp"
-image_alt: "旅行かばんの上に、表紙の無地のパスポートと航空券、ドイツの街並みの絵はがきが置かれたイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。パスポートと旅を表したもので、実在の公的書類を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "領事館を訪れる準備としてパスポートと封筒を持つ旅行者"
+image_caption: "AI生成の編集イメージ。領事館を訪れる準備としてパスポートと封筒を持つ旅行者。"
+image_credit: "J-Connect"
 related_articles: ["overseas-voting-japan", "birth-procedures-germany", "drivers-license-japan-germany", "leaving-japan-before-moving-germany", "returning-to-japan-checklist"]
 official_sources:
   - title: "在ドイツ日本国大使館：大使館・総領事館の管轄"
@@ -45,6 +45,8 @@ official_sources:
 - **受け取り**：本人が窓口に行き、古いパスポートと手数料を持参します
 
 ![ドイツでのパスポート更新の流れの図。在留届をオンラインで提出、オンラインで切替申請、交付の連絡を待つ、本人が窓口で受け取り、外国人局で滞在許可の情報を新しいパスポートに移す、という順番を示す](/assets/images/living/seo/passport-renewal-germany-steps.svg "図解：J-Connect。根拠：在デュッセルドルフ総領事館・政府広報オンラインの案内。手続きは公館により異なることがあります。2026年11月6日確認。")
+
+![パスポート更新のために書類を準備する人の手元](/assets/images/living/japanese-passport-consulate-germany-scene-20261202.webp "AI生成の編集イメージ。パスポート更新のために書類を準備する人の手元。")
 
 ## ドイツ国内の大使館・総領事館の管轄
 

@@ -51,6 +51,8 @@ image_credit: "AI-generated editorial image / J-Connect Global"
 
 材料は[保護協会の製品解説](https://www.dresdnerstollen.com/dresdner-christstollen/)、象徴の説明は[同協会の文化解説](https://www.dresdnerstollen.com/en/the-stollen-alphabet/)で確認できます（2026年11月28日確認）。
 
+![粉砂糖をまぶしたシュトレンの切り口とクリスマスの飾り](/assets/images/events/german-stollen-guide-scene-20261202.webp "AI生成の編集イメージ。粉砂糖をまぶしたシュトレンの切り口とクリスマスの飾り。")
+
 ## 1474年の記録から、豊かなクリスマス菓子へ
 
 ザクセン州の公式案内によると、ドレスデンのシュトレンが文書に登場するのは1474年。当時は断食のための焼き物で、現在のようにバターをたっぷり使うものではありませんでした。その後、教皇による「バターの許可状」を経て、より豊かな材料を使えるようになったと説明されています。

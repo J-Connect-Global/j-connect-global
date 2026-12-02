@@ -10,7 +10,11 @@ published_at: "2026-06-20"
 last_verified: "2026-06-20"
 tags: ["健康保険","保険証","A1"]
 canonical_url: "/germany/ja/learn-german/health-insurance-phrases/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。健康保険の手続きについて相談窓口の職員と会話する人。"
+updated_at: "2026-06-20"
+image: "/assets/img/learn-german/health-insurance-phrases.webp"
+image_alt: "健康保険の手続きについて相談窓口の職員と会話する人"
+image_credit: "J-Connect"
 ---
 
 # 保険・健康保険で使うドイツ語
@@ -19,6 +23,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 使い方
 健康保険では、加入状況、保険証、補償範囲、書類の提出を確認する場面が多くあります。難しい条件の判断は保険会社の説明を読み、分からない部分だけを短く質問しましょう。
+
+![健康保険の手続きについて相談窓口で説明を聞く人](/assets/images/learn-german/health-insurance-phrases-scene-20261202.webp "AI生成の編集イメージ。健康保険の手続きについて相談窓口で説明を聞く人。")
 
 ## 基本フレーズ
 

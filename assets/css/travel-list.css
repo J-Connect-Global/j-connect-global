@@ -1,4 +1,12 @@
-/* Travel-specific row styling. */
+/* Travel-specific list and filter styling. */
+.category-browse-sidebar .edition-filter { display:grid; gap:9px; margin:0 0 12px; }
+.category-browse-sidebar .edition-filter label { display:grid; gap:4px; font-size:.85rem; font-weight:650; }
+.category-browse-sidebar .edition-filter select { background:var(--list-paper); color:var(--list-ink); border-color:var(--list-line); }
+.category-browse-sidebar nav { display:grid; }
+.category-browse-sidebar nav a { display:flex; justify-content:space-between; color:var(--list-ink); font-size:.88rem; padding:7px 5px; border-bottom:1px solid var(--list-line); }
+.category-browse-sidebar nav a::after { content:'›'; }
+.category-browse-sidebar nav a:last-child { border-bottom:0; }
+.category-browse-sidebar nav a:hover { color:var(--list-blue); }
 .travel-edition #destination-results.is-list-view:not(.is-compact-view) .hub-story-link {
   grid-template-columns:var(--list-thumb) minmax(0,1fr); gap:11px; padding:7px 0; border-bottom:1px solid var(--list-line); background:var(--list-paper);
 }

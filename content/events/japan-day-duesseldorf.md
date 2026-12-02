@@ -10,10 +10,10 @@ published_at: "2026-06-12"
 updated_at: "2026-11-29"
 last_verified: "2026-11-29"
 summary: "デュッセルドルフ日本デーを、食・武道・舞台・ポップカルチャー・花火が集まる催しとして紹介。大きな日本人コミュニティと街の関係、現地で見たい文化の交わりを解説します。"
-image: "/assets/img/events/japan-day-duesseldorf.webp"
-image_alt: "ライン川に浮かぶ船の上に開いたデュッセルドルフ日本デーの花火"
-image_caption: "2022年5月21日の日本デー。デュッセルドルフのライン川を照らす夜の花火。"
-image_credit: "Wikimedia Commons / © Anil Öztas / CC BY-SA 4.0"
+image: "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp"
+image_alt: "ライン川の風景をイメージした夜空を彩る華やかな花火と川面の反射"
+image_caption: "AI生成の編集イメージ。ライン川の風景をイメージした夜空を彩る華やかな花火と川面の反射。"
+image_credit: "J-Connect"
 tags: ["日本文化", "日独交流", "Düsseldorf", "日本人コミュニティ", "花火", "NRW"]
 status: "published"
 published: true
@@ -36,6 +36,8 @@ related_articles: ["germany-belonging-three-layers"]
 デュッセルドルフと周辺には、企業、学校、文化施設、飲食店を含む大きな日本人コミュニティがあります。公式観光案内では、周辺を含め約1万5,000人の日本人が暮らすと紹介されています。日本食店や書店が集まる地区も、観光のために突然作られた場所ではなく、長年の生活と仕事の積み重ねです。
 
 日本デーは、その存在が街の中心とライン川沿いへ大きく開かれる日です。日本人が自文化を紹介するだけでなく、ドイツの団体、自治体、企業、観客が参加し、デュッセルドルフが日本との関係を自分の都市文化として表現します。
+
+![ライン川に浮かぶ船の上に開いたデュッセルドルフ日本デーの花火](/assets/img/events/japan-day-duesseldorf.webp "参考写真。撮影時の風景。")
 
 ## 同じ会場に「いくつもの日本」がある
 

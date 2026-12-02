@@ -13,7 +13,7 @@ last_verified: "2026-11-16"
 next_review: "2027-05-16"
 canonical_url: "/germany/ja/living/germany-manners-mistakes-japanese/"
 image: "/assets/img/living/germany-manners-mistakes-japanese.webp"
-image_alt: "カフェの会計とチップの場面を表したイラスト"
+image_alt: "ドイツのカフェで店員とあいさつを交わす客"
 related_articles: ["germany-first-30-days", "bicycle-rules-germany", "rent-apartment-germany", "germany-waste-sorting-guide"]
 official_sources:
   - title: "価格表示規則2条：総額（税・その他の価格要素を含む価格）の定義"
@@ -26,8 +26,8 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/bimschv_32/anhang.html"
   - title: "道路交通規則25条：歩行者は歩道を通る"
     url: "https://www.gesetze-im-internet.de/stvo_2013/__25.html"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。チップの場面のイメージで、実在の店舗や人物を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_caption: "AI生成の編集イメージ。ドイツのカフェで店員とあいさつを交わす客。"
+image_credit: "J-Connect"
 ---
 
 # ドイツで日本人がやりがちな「知らずに失礼」8選｜チップ・あいさつ・日曜の音・自転車レーン【2026年】
@@ -81,6 +81,8 @@ image_credit: "AI-assisted vector illustration / J-Connect"
 
 - **どうする：** 色の違う舗装や、路面の自転車マークを見たら自転車道だと考えて、歩道側に寄ります。
 - **自転車に乗る側のルール：** [ドイツの自転車ルール](/germany/ja/living/bicycle-rules-germany/)にまとめています。
+
+![自転車専用レーンから離れて歩く歩行者と自転車](/assets/images/living/germany-manners-mistakes-japanese-scene-20261202.webp "AI生成の編集イメージ。自転車専用レーンから離れて歩く歩行者と自転車。")
 
 ## 5. 予約や約束に遅れるのに、連絡しない
 

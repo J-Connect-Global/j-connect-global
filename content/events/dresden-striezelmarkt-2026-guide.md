@@ -36,10 +36,10 @@ updated_at: "2026-12-01"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/dresden-striezelmarkt-2026-guide/"
 official_url: "https://striezelmarkt.dresden.de/de/"
-image: "/assets/img/events/dresden-striezelmarkt-2026-guide.webp"
-image_alt: "2023年撮影のドレスデンのシュトリーツェルマルクトの実写真"
-image_caption: "2023年に撮影されたドレスデンの過去の会場風景。2026年の出店状況を示すものではありません。"
-image_credit: "Wikimedia Commons / Dietmar Rabich / CC BY-SA 4.0"
+image: "/assets/img/events/dresden-striezelmarkt-2026-guide-photo-20261202.webp"
+image_alt: "大きな木製のクリスマスピラミッドが輝くドイツの冬の広場のイメージ"
+image_caption: "AI生成の編集イメージ。大きな木製のクリスマスピラミッドが輝くドイツの冬の広場のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # ドレスデンのシュトリーツェルマルクト2026｜シュトレンの名を持つ、1434年からのクリスマス市
@@ -52,6 +52,8 @@ image_credit: "Wikimedia Commons / Dietmar Rabich / CC BY-SA 4.0"
 
 公式サイトによると、市の始まりは1434年、ザクセン選帝侯フリードリヒ2世と弟のジギスムント公が、現在のアルトマルクト広場での自由な市を認めたことでした。最初は期限付きの肉の市でしたが、評判がよかったため続けられ、ほかの品物も扱うようになっていきました。[公式サイトの歴史解説](https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Geschichte-Tradition.php)
 
+![2023年撮影のドレスデンのシュトリーツェルマルクトの実写真](/assets/img/events/dresden-striezelmarkt-2026-guide.webp "2023年に撮影されたドレスデンの過去の会場風景。2026年の出店状況を示すものではありません。")
+
 ## シュトレンが「ドレスデンの名物」になるまで
 
 ドレスデンのシュトレン職人たちでつくる保護協会によると、シュトレンが最初に文書に現れるのは1474年、ある病院の勘定書です。ただし当時のシュトレンは、小麦粉と酵母と水だけでつくる質素なものでした。キリスト教の断食期間にはバターや牛乳を使うことが禁じられていたためです。
@@ -62,6 +64,7 @@ image_credit: "Wikimedia Commons / Dietmar Rabich / CC BY-SA 4.0"
 
 ![1434年の市の始まり、1474年のシュトレンの最初の記録、1491年のバターの使用許可、1994年に始まったシュトレン祭り、1999年のピラミッドのギネス認定、EUの地理的表示保護（現在）、2026年の第592回の開催を並べた年表](/assets/images/events/dresden-striezelmarkt-history.svg "図解：J-Connect。ドレスデン市、公式サイト、シュトレン保護協会の資料に基づく（2026年10月31日参照）。")
 
+![粉砂糖をまとったドイツのクリスマス菓子シュトレンの切り口](/assets/images/events/dresden-striezelmarkt-2026-guide-scene-20261202.webp "AI生成の編集イメージ。粉砂糖をまとったドイツのクリスマス菓子シュトレンの切り口。")
 
 ## 12月5日は、巨大シュトレンの祭り
 
@@ -88,9 +91,6 @@ image_credit: "Wikimedia Commons / Dietmar Rabich / CC BY-SA 4.0"
 市のもう一つの象徴が、干しプラムでつくる煙突掃除人の小さな人形「プラウメントッフェル」です。幸運のお守りとされ、ドレスデンのクリスマスとこの市を代表する存在として親しまれています。市では毎年、いちばん美しく飾られた屋台に、ろくろで木を削ってつくった高さ約35センチのプラウメントッフェル像が贈られます。
 
 2026年は、高さ23メートルのモミの木が広場のツリーとして立てられます。木彫りの人形や、くるみ割り人形、ろうそくのアーチ飾りなど、エルツ地方の手工芸品を扱う屋台が多いのもこの市の特徴です。[ドレスデン市の発表](https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/10/pm_077.php)
-
-![金色の認証シールが目印のドレスデンのシュトレン、高さ約14.6メートルの多段の木のピラミッド、12月5日のシュトレン祭りの三つを紹介する図](/assets/images/events/dresden-striezelmarkt-symbols.svg "図解：J-Connect。イメージを表したもので、実際の認証シールや会場を再現していません。")
-
 
 ## 2026年の開催情報
 

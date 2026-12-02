@@ -33,10 +33,10 @@ updated_at: "2026-11-25"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/advent-wreath-calendar-origin/"
 official_url: "https://katholisch.de/artikel/15632-der-erfinder-des-adventskranzes"
-image: "/assets/img/events/advent-wreath-calendar-origin.webp"
-image_alt: "2011年撮影のアドベントリースの実写真"
-image_caption: "2011年撮影のアドベントリースの写真。起源の説明に添える参考写真で、歴史資料そのものではありません。"
-image_credit: "Wikimedia Commons / Eugenio Hansen, OFS / CC BY-SA 3.0"
+image: "/assets/img/events/advent-wreath-calendar-origin-photo-20261202.webp"
+image_alt: "赤いろうそくとモミの枝を美しく飾ったアドベントクランツ"
+image_caption: "AI生成の編集イメージ。赤いろうそくとモミの枝を美しく飾ったアドベントクランツ。"
+image_credit: "J-Connect"
 ---
 
 # アドベントクランツとアドベントカレンダーはドイツ生まれ？｜ろうそく4本と24の扉の物語
@@ -52,6 +52,8 @@ image_credit: "Wikimedia Commons / Eugenio Hansen, OFS / CC BY-SA 3.0"
 2026年の第1アドベントは11月29日です。続いて12月6日が第2アドベント、12月13日が第3アドベント、12月20日が第4アドベントになります（[ケルン大司教区](https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/)）。
 
 アドベントの長さは、クリスマスイブの曜日によって変わり、最も短い年で22日、最も長い年で28日です。2026年は11月29日から12月24日までの26日間です。
+
+![2011年撮影のアドベントリースの実写真](/assets/img/events/advent-wreath-calendar-origin.webp "2011年撮影のアドベントリースの写真。起源の説明に添える参考写真で、歴史資料そのものではありません。")
 
 ## アドベントクランツ：1839年、ハンブルクの子どもたちのために
 
@@ -72,6 +74,8 @@ image_credit: "Wikimedia Commons / Eugenio Hansen, OFS / CC BY-SA 3.0"
 ハンブルクのラウエス・ハウスでは、今もヴィヒェルンの形のクランツが飾られ、2008年からは毎年、ヴィヒェルン式のクランツが連邦議会に贈られています（[EKD](https://www.ekd.de/wichern-adventskranz-an-bundestag-ueberreicht-76492.htm)）。
 
 ![1839年のヴィヒェルンの車輪のクランツ（日曜日は白い大きなろうそく、平日は赤い小さなろうそく）と、今の4本のろうそくのクランツを比べた図](/assets/images/events/advent-wreath-then-now.svg "図解：J-Connect。katholisch.de、EKD、ラウエス・ハウスの資料に基づく（2026年10月27日参照）。")
+
+![モミの枝と4本のろうそくを飾ったアドベントクランツ](/assets/images/events/advent-wreath-calendar-origin-scene-20261202.webp "AI生成の編集イメージ。モミの枝と4本のろうそくを飾ったアドベントクランツ。")
 
 ## アドベントカレンダー：母親の手作りから、印刷へ
 

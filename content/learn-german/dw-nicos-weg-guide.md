@@ -10,7 +10,11 @@ published_at: "2026-06-20"
 last_verified: "2026-07-16"
 tags: ["DW","Nicos Weg","無料教材"]
 canonical_url: "/germany/ja/learn-german/dw-nicos-weg-guide/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人。"
+updated_at: "2026-06-20"
+image: "/assets/img/learn-german/dw-nicos-weg-guide.webp"
+image_alt: "明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人"
+image_credit: "J-Connect"
 ---
 
 # DW・Nicos Wegとは？無料でドイツ語を学べるオンライン教材
@@ -20,6 +24,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ## これは何か
 
 DW Learn Germanは、ドイツ語学習者向けのオンライン教材です。Nicos Wegは、動画や練習問題を通じて基礎から学ぶ教材として使えます。
+
+![ノートパソコンで語学動画を見ながら学習する人](/assets/images/learn-german/dw-nicos-weg-guide-scene-20261202.webp "AI生成の編集イメージ。ノートパソコンで語学動画を見ながら学習する人。")
 
 ## できること
 

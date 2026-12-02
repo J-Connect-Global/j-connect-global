@@ -31,9 +31,9 @@ last_verified: "2026-10-30"
 canonical_url: "/germany/ja/events/essen-motor-show-2026-guide/"
 official_url: "https://www.essen-motorshow.de/"
 image: "/assets/img/events/essen-motor-show-2026-guide.webp"
-image_alt: "見本市のホールでスポットライトを浴びるスポーツカーと、それを囲む来場者を描いたイラスト"
-image_caption: "イラスト：J-Connect。モーターショーのテーマを表したもので、特定の車種や展示を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "照明のある展示ホールでスポーツカーを眺める来場者のイメージ"
+image_caption: "AI生成の編集イメージ。照明のある展示ホールでスポーツカーを眺める来場者のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # エッセン・モーターショー2026｜改造車、レースカー、旧車がそろうドイツの車好きの祭典
@@ -47,6 +47,8 @@ image_credit: "Illustration / J-Connect"
 会場には、エンジンや足回りの部品、ホイール、塗装やカスタマイズの技術を扱う店が並び、手を加えた車を持ち込む人や、部品を探しに来る人もいます。ドイツでは、走行に関わる多くの改造に、検査機関の確認と登録が必要です。厳しい決まりの中で、それぞれが自分の一台を仕上げていく。その積み重ねが、この見本市の熱気を支えています。
 
 2024年には56回目を迎えており、半世紀以上続く催しです。2025年は10日間で20万人を超える来場者を集めたと主催者は発表しています。
+
+![モーターショーのクラシックな車両のホイールと展示風景のイメージ](/assets/images/events/essen-motor-show-2026-guide-scene-20261202.webp "AI生成の編集イメージ。モーターショーのクラシックな車両のホイールと展示風景のイメージ。")
 
 ## レースとともに育った催し
 

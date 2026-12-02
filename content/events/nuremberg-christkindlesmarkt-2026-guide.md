@@ -30,10 +30,10 @@ updated_at: "2026-11-25"
 last_verified: "2026-10-30"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
-image: "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp"
-image_alt: "2023年撮影のニュルンベルクのクリストキントレスマルクトの実写真"
-image_caption: "2023年撮影のニュルンベルクの過去の会場風景。2026年の出店状況を再現したものではありません。"
-image_credit: "Wikimedia Commons / DALIBRI / CC BY-SA 4.0"
+image: "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide-photo-20261202.webp"
+image_alt: "ニュルンベルクの伝統的なクリスマスマーケットを思わせる赤と白の屋台のイメージ"
+image_caption: "AI生成の編集イメージ。ニュルンベルクの伝統的なクリスマスマーケットを思わせる赤と白の屋台のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # ニュルンベルクのクリスマスマーケット2026｜クリストキントの言葉で始まる、旧市街の4週間
@@ -47,6 +47,10 @@ image_credit: "Wikimedia Commons / DALIBRI / CC BY-SA 4.0"
 もともとドイツでは、子どもへの贈り物は12月6日の聖ニコラウスの日や新年に渡すものでした。16世紀の宗教改革以降、聖人を祝う習慣から距離を置いたプロテスタントの地域で、贈り物はクリスマスイブに「クリストキント」が届けるものになっていきます。イブに向けて贈り物を買い求める人が増え、その前の数週間に開かれる市が育っていった――ニュルンベルク市は、市の成り立ちをそう説明しています。
 
 今もドイツ南部やオーストリアなどでは、子どもたちはサンタクロースではなく、クリストキントが贈り物を運んでくると教わることがあります。聖ニコラウスの日の習慣は[聖ニコラウスの日のコラム](/germany/ja/events/columns/saint-nicholas-day-germany/)で紹介しています。
+
+![クリスマスマーケットで買えるレープクーヘンやローストアーモンドなどの食品のイメージ](/assets/images/events/nuremberg-christkindlesmarkt-2026-guide-scene-20261202.webp "AI生成の編集イメージ。クリスマスマーケットで買えるレープクーヘンやローストアーモンドなどの食品のイメージ。")
+
+![2023年撮影のニュルンベルクのクリストキントレスマルクトの実写真](/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp "2023年撮影のニュルンベルクの過去の会場風景。2026年の出店状況を再現したものではありません。")
 
 ## 11月27日、教会のバルコニーから始まる
 
@@ -73,8 +77,6 @@ image_credit: "Wikimedia Commons / DALIBRI / CC BY-SA 4.0"
 ニュルンベルクの名物として必ず名前が挙がるのが、スパイスやナッツを使った焼き菓子「レープクーヘン」です。ニュルンベルクのレープクーヘンもEUの地理的表示保護を受けた名産品で、薄いウエハースの上に焼いた柔らかいタイプなど、ほかの街のものとは違う食感を楽しめます。
 
 もう一つが、指ほどの細さの焼きソーセージです。小さなパンに3本挟んだ食べ方が定番で、立ったまま片手で食べられるため、屋台の間を歩きながら味わう人がたくさんいます。干しプラムとナッツで作られた素朴な人形も、この市ならではの工芸品として並びます。
-
-![スパイスとナッツの焼き菓子レープクーヘン、小さなパンに3本挟む細い焼きソーセージ、干しプラムとナッツで作る人形の3つの名物を紹介する図](/assets/images/events/nuremberg-christkindlesmarkt-specialties.svg "図解：J-Connect。名物のイメージを表したもので、特定の店や商品を再現していません。")
 
 ## 子どもと行くなら
 

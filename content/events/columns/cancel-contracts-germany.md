@@ -34,9 +34,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/cancel-contracts-germany/"
 official_url: "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gesetz-fuer-fairere-vertraege-mehr-schutz-bei-kosten-und-laufzeiten-55274"
 image: "/assets/img/events/cancel-contracts-germany.webp"
-image_alt: "ソファでスマートフォンを操作する人と、横に置かれたジムのバッグを描いたイラスト"
-image_caption: "イラスト：J-Connect。契約の解約のテーマを表したもので、特定の会社やサービスを描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "スマートフォンで契約の見直しをする人とジムバッグ"
+image_caption: "AI生成の編集イメージ。スマートフォンで契約の見直しをする人とジムバッグ。"
+image_credit: "J-Connect"
 ---
 
 # ジムやスマホの契約、ドイツではどうやって解約する？｜最初の期間が過ぎれば「1か月前」でOK、ネット契約には解約ボタン
@@ -56,6 +56,8 @@ image_credit: "Illustration / J-Connect"
 2022年2月28日までに結んだ契約は、以前のルールのままです。この場合は、自動で最長1年延長され、解約の通知は最長3か月前まで、という決まりも有効です（[消費者センター](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gesetz-fuer-fairere-vertraege-mehr-schutz-bei-kosten-und-laufzeiten-55274)）。まずは、自分の契約をいつ結んだかを確認しましょう。
 
 ![2022年3月1日以降に結んだ契約は、最長2年の最初の期間の後、1か月前の通知でいつでも解約でき、2022年2月までの古い契約は自動で最長1年延長され、解約の通知は最長3か月前までという違いを示した図](/assets/images/events/contract-cancel-old-vs-new.svg "図解：J-Connect。消費者センターと連邦司法・消費者保護省の資料に基づく（2026年10月29日参照）。")
+
+![ジムの契約書とスマートフォンを確認する利用者](/assets/images/events/cancel-contracts-germany-scene-20261202.webp "AI生成の編集イメージ。ジムの契約書とスマートフォンを確認する利用者。")
 
 ## ネットで結べる契約には「解約ボタン」がある
 
@@ -81,8 +83,6 @@ image_credit: "Illustration / J-Connect"
 2. **解約の方法を選ぶ**：ネットで結べる契約なら解約ボタン、そうでなければメールや手紙などの文書で送ります。
 3. **「いつ付けで解約するか」をはっきり書く**：「できるだけ早い日付で（zum nächstmöglichen Zeitpunkt）」と書いておくと、日付の計算違いを防げます。
 4. **確認の連絡を保存する**：会社から解約の確認が届くまで、控えを保存しておきましょう。
-
-![契約の解約は、契約を結んだ日と最初の期間を確認し、解約ボタンか文書で通知し、できるだけ早い日付での解約と書き、会社からの確認を保存するという4つの手順を示した図](/assets/images/events/contract-cancel-steps.svg "図解：J-Connect。消費者センターの資料に基づく（2026年10月29日参照）。")
 
 ## 日本に帰るときの注意
 

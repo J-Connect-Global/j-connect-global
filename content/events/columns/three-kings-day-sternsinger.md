@@ -34,9 +34,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/three-kings-day-sternsinger/"
 official_url: "https://www.sternsinger.de/sternsingen/"
 image: "/assets/img/events/three-kings-day-sternsinger.webp"
-image_alt: "冠をかぶり星の棒を持った3人の子どもが、雪の残る家のドアの前に立つ様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。シュテルンジンガーのテーマを表したもので、特定の地域や団体の活動を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち"
+image_caption: "AI生成の編集イメージ。冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち。"
+image_credit: "J-Connect"
 ---
 
 # ドアに書かれた「20*C+M+B+27」とは？｜1月6日の三賢王の日と、家々を回る子どもたち「シュテルンジンガー」
@@ -50,6 +50,8 @@ image_credit: "Illustration / J-Connect"
 1月6日は、キリスト教で「公現祭（Epiphanias）」と呼ばれる日です。ドイツでは「三賢王の日（Dreikönigstag）」とも呼ばれます。聖書には、東方から来た博士たちが、星に導かれて生まれたばかりのイエスを訪ね、贈り物をささげたという話があります。後の時代に、この博士たちは3人の王として描かれるようになり、カスパール、メルヒオール、バルタザールという名前で知られるようになりました。
 
 1月6日は、バーデン＝ヴュルテンベルク州、バイエルン州、ザクセン＝アンハルト州では祝日ですが、NRWでは平日です。州ごとの祝日の違いは「[ドイツの祝日は州ごとに違う？](/germany/ja/events/columns/germany-public-holidays-by-state/)」で紹介しています。
+
+![三賢王の日に使う金紙の王冠や星の飾りを準備する様子](/assets/images/events/three-kings-day-sternsinger-scene-20261202.webp "AI生成の編集イメージ。三賢王の日に使う金紙の王冠や星の飾りを準備する様子。")
 
 ## 家々を回る「シュテルンジンガー」
 

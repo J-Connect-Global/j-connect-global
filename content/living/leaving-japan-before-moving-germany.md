@@ -13,9 +13,9 @@ next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/leaving-japan-before-moving-germany/"
 tags: ["海外転出届", "マイナンバーカード", "国民年金", "住民税", "在留届", "海外赴任", "ドイツ移住"]
 image: "/assets/img/living/leaving-japan-before-moving-germany.webp"
-image_alt: "段ボール箱とスーツケースが並ぶ部屋に、メモと盆栽が置かれた、引っ越しの準備を表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。引っ越しの準備を表したもので、実在の書類や住まいを描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "日本の住まいで渡独に向けてスーツケースと段ボールを準備する人"
+image_caption: "AI生成の編集イメージ。日本の住まいで渡独に向けてスーツケースと段ボールを準備する人。"
+image_credit: "J-Connect"
 related_articles: ["germany-first-30-days", "germany-visa-types-japanese", "drivers-license-japan-germany", "japan-germany-social-security-pension", "anmeldung-guide"]
 official_sources:
   - title: "日本学生支援機構：海外留学の前にする役所の手続き"
@@ -44,6 +44,8 @@ official_sources:
 1年未満の滞在で日本に住所を残す場合は、海外転出届を出さないのが一般的です。その場合、年金や住民税などは日本に住んでいるときと同じ扱いになります。
 
 ![ドイツへ引っ越す前の手続きのタイムラインの図。3か月前に滞在許可・パスポート・運転免許、1〜2か月前に年金・保険・税金・銀行、14日前から海外転出届とマイナンバーカード、出国後に住民登録と在留届を示す](/assets/images/living/seo/leaving-japan-timeline.svg "図解：J-Connect。根拠：日本学生支援機構・マイナンバーカード総合サイトの案内。手続きは自治体や勤め先で異なります。2026年11月6日確認。")
+
+![渡独に向けてパスポートや荷物、必要書類を準備する人](/assets/images/living/leaving-japan-before-moving-germany-scene-20261202.webp "AI生成の編集イメージ。渡独に向けてパスポートや荷物、必要書類を準備する人。")
 
 ## 3か月前：ドイツ側の条件とパスポート、運転免許
 

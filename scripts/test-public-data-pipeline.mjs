@@ -525,18 +525,18 @@ for (const route of utilityHubRoutes) {
   assert.doesNotMatch(generatedHub, /準備中|このPRでは構造だけ/, `${route} regressed to placeholder content`);
 }
 for (const [relative, asset] of [
-  ["germany/ja/learn-german/hospital-phrases/index.html", "hospital-appointment-prep"],
-  ["germany/ja/learn-german/job-seeker-german-route/index.html", "job-application-prep"],
-  ["germany/ja/learn-german/parenting-german-route/index.html", "parenting-contact-prep"],
-  ["germany/ja/living/anmeldung-guide/index.html", "anmeldung-preparation"],
-  ["germany/ja/living/germany-first-30-days/index.html", "first-month-checklist"],
-  ["germany/ja/living/health-insurance-guide/index.html", "health-insurance-path"]
+  ["germany/ja/learn-german/hospital-phrases/index.html", "hospital-phrases-scene-20261202"],
+  ["germany/ja/learn-german/job-seeker-german-route/index.html", "job-seeker-german-route-scene-20261202"],
+  ["germany/ja/learn-german/parenting-german-route/index.html", "parenting-german-route-scene-20261202"],
+  ["germany/ja/living/anmeldung-guide/index.html", "anmeldung-guide-scene-20261202"],
+  ["germany/ja/living/germany-first-30-days/index.html", "germany-first-30-days-scene-20261202"],
+  ["germany/ja/living/health-insurance-guide/index.html", "health-insurance-guide-scene-20261202"]
 ]) {
   const html = read(relative);
-  assert.match(html, new RegExp(`/assets/images/(?:learn-german|living)/${asset}-480\\.webp`), `${relative} is missing the small inline image variant`);
+  assert.match(html, new RegExp(`/assets/images/(?:learn-german|living)/${asset}-480w\\.webp`), `${relative} is missing the small inline image variant`);
   assert.match(html, new RegExp(`/assets/images/(?:learn-german|living)/${asset}\\.webp`), `${relative} is missing the main inline image asset`);
-  assert.match(html, /width="820" height="461" loading="lazy" decoding="async"/, `${relative} inline image is missing intrinsic dimensions or lazy loading`);
-  assert.match(html, /AI生成イラスト/, `${relative} does not label its generated illustration`);
+  assert.match(html, /width="1200" height="675" srcset="[^"]+" sizes="[^"]+" loading="lazy" decoding="async"/, `${relative} inline photo is missing responsive sizes, intrinsic dimensions or lazy loading`);
+  assert.match(html, /AI生成の編集イメージ/, `${relative} does not label its generated editorial photography`);
 }
 const tourismEditorialImages = [
   ['bremen-weekend-trip', 'bremen-schnoor-walk-editorial-v1'],

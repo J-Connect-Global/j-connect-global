@@ -23,7 +23,10 @@ official_sources:
     url: "https://www.bundesbank.de/en/tasks/financial-supervision/individual-aspects/deposit-protection-622748"
   - title: "欧州委員会：IBAN discrimination"
     url: "https://finance.ec.europa.eu/consumer-finance-and-payments/payment-services/payment-services/iban-discrimination_en"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。ドイツの銀行窓口で口座開設について相談する日本人の住民。"
+image: "/assets/img/living/bank-account-germany.webp"
+image_alt: "ドイツの銀行窓口で口座開設について相談する日本人の住民"
+image_credit: "J-Connect"
 ---
 
 # ドイツの銀行口座開設｜必要書類・選び方・Basiskonto

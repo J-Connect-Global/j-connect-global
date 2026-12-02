@@ -53,6 +53,8 @@ image_credit: "J-Connect編集部（AI生成画像）"
 
 連邦環境庁によると、湿ってカビの生えた住まいでは、呼吸器の病気や感染症のリスクが高まり、ぜんそくが悪化しやすくなります（[UBA](https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel)）。小さな子どもがいる家庭では、特に気をつけたいところです。
 
+![寒い朝に窓を開けて換気する様子と室内の湿度計](/assets/images/events/germany-winter-mold-ventilation-scene-20261202.webp "AI生成の編集イメージ。寒い朝に窓を開けて換気する様子と室内の湿度計。")
+
 ## 数字で覚える：湿度と室温の目安
 
 まずは、目に見えない湿度を「見える」ようにすることから始めます。消費者センターは、数ユーロでホームセンターでも買える温湿度計（Thermo-Hygrometer）で湿度を確かめるよう勧めています（[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426)）。

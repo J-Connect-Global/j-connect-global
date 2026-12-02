@@ -13,9 +13,9 @@ next_review: "2027-02-01"
 canonical_url: "/germany/ja/living/elterngeld-guide-germany/"
 tags: ["Elterngeld", "育児給付", "ElterngeldPlus", "育児休業", "出産後の手続き", "共働き", "給付金"]
 image: "/assets/img/living/elterngeld-guide-germany.webp"
-image_alt: "ベビーカーと小さな靴、カレンダー、電卓を置いた明るい部屋で、育児の期間とお金を計画する様子のイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。育児給付の計画を表したもので、実在の人物・書類・画面を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "赤ちゃんを抱きながら家庭の収入と育児給付の書類を確認する両親"
+image_caption: "AI生成の編集イメージ。赤ちゃんを抱きながら家庭の収入と育児給付の書類を確認する両親。"
+image_credit: "J-Connect"
 related_articles: ["birth-procedures-germany", "pregnancy-birth-germany", "kindergeld-auszahlungstermine-2027", "income-tax-return-germany"]
 official_sources:
   - title: "連邦両親手当・育児休業法第1条：受給できる人、外国籍の条件、所得の上限"
@@ -61,6 +61,8 @@ official_sources:
 | **パートナーボーナス** | ElterngeldPlusを1人あたり2〜4か月分追加 | 両親が同時に週24〜32時間働く月 | 共働きで、2人とも時短勤務にする家庭 |
 
 基本給付は子どもの生後14か月まで、ElterngeldPlusは条件を満たせば生後32か月まで受け取れます。2025年4月1日以降に生まれた子どもでは、両親の前年の課税所得の合計が**17万5,000ユーロ**を超えると受給できません（連邦両親手当・育児休業法第1条第8項）。
+
+![赤ちゃんと暮らす両親が自宅で予定を確認する様子](/assets/images/living/elterngeld-guide-germany-scene-20261202.webp "AI生成の編集イメージ。赤ちゃんと暮らす両親が自宅で予定を確認する様子。")
 
 ## 金額はどう計算する？
 

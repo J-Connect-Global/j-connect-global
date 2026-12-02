@@ -30,7 +30,10 @@ official_sources:
     url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show"
   - title: "デュッセルドルフ市：市外からの住所登録"
     url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。引っ越し先のドイツの住まいへ段ボール箱を運ぶ人。"
+image: "/assets/img/living/moving-checklist-germany.webp"
+image_alt: "引っ越し先のドイツの住まいへ段ボール箱を運ぶ人"
+image_credit: "J-Connect"
 ---
 
 # ドイツの引っ越しチェックリスト｜退去・入居・住所変更の順番

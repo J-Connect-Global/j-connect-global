@@ -32,9 +32,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/germany-inflation-september-2026/"
 official_url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
 image: "/assets/img/events/germany-inflation-september-2026.webp"
-image_alt: "スーパーのレジで野菜と卵の入ったかごと、レシートを持つ手を描いたイラスト"
-image_caption: "イラスト：J-Connect。物価とエネルギーのテーマを表したもので、実際の統計グラフではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ドイツのスーパーで買い物かごを持ち食料品を選ぶ人"
+image_caption: "AI生成の編集イメージ。ドイツのスーパーで買い物かごを持ち食料品を選ぶ人。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇
@@ -61,6 +61,8 @@ image_credit: "Illustration / J-Connect"
 （出典：[連邦統計局](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html)）
 
 ![2026年7月2.8％、8月2.9％、9月3.3％と物価上昇率が高まり、9月はエネルギー14.9％、食品0.4％、サービス2.7％、コア2.4％だったことを示した図](/assets/images/events/germany-inflation-september-2026-overview.svg "図解：J-Connect。連邦統計局の発表に基づく（2026年10月29日参照）。")
+
+![ドイツのスーパーで買ったパンや野菜、乳製品などの食料品](/assets/images/events/germany-inflation-september-2026-scene-20261202.webp "AI生成の編集イメージ。ドイツのスーパーで買ったパンや野菜、乳製品などの食料品。")
 
 ## 物価を押し上げたのは「エネルギー」
 

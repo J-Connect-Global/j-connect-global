@@ -11,7 +11,11 @@ last_verified: "2026-06-19"
 tags: ["住まい","大家","メール"]
 canonical_url: "/germany/ja/learn-german/landlord-housing-email-phrases/"
 related_articles: ["work-email-phrases", "telephone-phrases", "appointment-phrase"]
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。ドイツの住まいで大家さんと話し合う入居者のイメージ。"
+image: "/assets/img/learn-german/landlord-housing-email-phrases.webp"
+image_alt: "ドイツの住まいで大家さんと話し合う入居者のイメージ"
+image_credit: "J-Connect"
+updated_at: "2026-06-19"
 ---
 
 # 大家・住まいの連絡で使うドイツ語フレーズ
@@ -22,6 +26,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 大家、管理会社、不動産会社への連絡では、丁寧なメール表現を使い、物件名、住所、用件、希望日時を具体的に書くと伝わりやすくなります。修理依頼では状況を事実ベースで短く説明しましょう。
 
 書類は求められた場合に必要なものだけ添付し、契約や解約に関する判断は契約書や専門家の確認を優先してください。
+
+![住まいの問い合わせメールを書く人とドイツの住宅街](/assets/images/learn-german/landlord-housing-email-phrases-scene-20261202.webp "AI生成の編集イメージ。住まいの問い合わせメールを書く人とドイツの住宅街。")
 
 ## 基本フレーズ
 

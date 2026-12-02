@@ -34,6 +34,8 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 
 DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この接続のことですか）と聞くと、駅名や似た時刻の取り違えを減らせます。
 
+![ホテルで受付担当者と会話する旅行者](/assets/images/learn-german/travel-german-phrases-scene-20261202.webp "AI生成の編集イメージ。ホテルで受付担当者と会話する旅行者。")
+
 ## 運休・代行バス・列車変更を聞く
 
 | 状況 | 短い質問 | 返答で聞く語 |

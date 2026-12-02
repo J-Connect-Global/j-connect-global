@@ -66,6 +66,8 @@ DHLは、国際小包をオンラインで送料支払いした場合、電子�
 
 年末に自分で日本へ持ち帰る予定なら、[一時帰国向けのドイツ土産7選](/germany/ja/living/germany-souvenirs-for-japan/)で、配る人数に合う品と、空港・日本到着時の注意点を確認できます。
 
+![クリスマスの贈り物とお菓子を小包に詰める手元](/assets/images/living/christmas-post-germany-to-japan-2026-scene-20261202.webp "AI生成の編集イメージ。クリスマスの贈り物とお菓子を小包に詰める手元。")
+
 ## 何で送る？日本向けの方法と料金
 
 日本はDHLの国際小包料金で「ゾーン7（アジア・アフリカ）」に入ります。2026年11月18日時点の個人向け料金は次のとおりです。
@@ -123,8 +125,6 @@ DHLは、住所や税関情報が不完全・誤りの場合、**有料で返送
 ドイツ税関によると、個人から個人への贈り物は、通常、輸出申告（Ausfuhranmeldung）なしで送れる条件を満たします。一方、商用の品物で価格が1,000ユーロを超える場合や、輸出許可が必要な物などは、事前の電子申告が必要です。転売用の品物や高額な物を送る場合は、[ドイツ税関の案内](https://www.zoll.de/DE/Privatpersonen/Postsendungen-Internetbestellungen/Sendungen-in-einen-Nicht-EU-Staat/Verfahren/verfahren_node.html)と[DHLの税関情報](https://www.dhl.de/de/toolbar/footer/informationen/zollinformationen.html)を確認してください。
 
 日本側で関税や消費税がかかるかどうかは、日本の税関の基準で決まります。この記事では日本側の免税額などは扱っていないため、高価な物を送る場合は、事前に日本の税関の案内を確認してください。
-
-![日本向けの小包を出す前に、送れない物の確認、梱包、国際用の料金、完全な住所、税関申告書CN22/CN23の5点を確認するチェックリスト図](/assets/images/living/seo/japan-parcel-checklist.svg "図解：J-Connect。根拠：DHLの海外発送チェックリスト・税関情報、ドイツ税関の案内。2026年11月18日確認。")
 
 ## 送れない物：電池・香水・スプレー・肉製品に注意
 

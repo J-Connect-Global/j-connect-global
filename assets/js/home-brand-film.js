@@ -13,11 +13,22 @@
     video.muted = false;
     video.play().catch(() => { /* The native play control remains available. */ });
   });
-  dialog.querySelector('.home-film-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog.addEventListener('close', () => {
+  function stopVideo() {
     video.pause();
     video.currentTime = 0;
+  }
+  function closeFilm() {
+    stopVideo();
+    dialog.close();
     trigger.focus({ preventScroll: true });
+  }
+  dialog.querySelector('.home-film-close').addEventListener('click', closeFilm);
+  dialog.addEventListener('click', event => { if (event.target === dialog) closeFilm(); });
+  dialog.addEventListener('cancel', event => {
+    event.preventDefault();
+    closeFilm();
+  });
+  dialog.addEventListener('close', () => {
+    if (!dialog.open) stopVideo();
   });
 })();

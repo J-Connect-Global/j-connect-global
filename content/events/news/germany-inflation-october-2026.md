@@ -30,9 +30,9 @@ official_sources:
   - title: "連邦統計局：2026年9月の消費者物価・確定値（10月13日）"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
 image: "/assets/img/events/germany-inflation-october-2026.webp"
-image_alt: "机の上の買い物かごと、上がっていく棒グラフ、レシートを描いた、物価の上昇を表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。物価の動きを表したもので、実際の統計グラフではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "食料品の入ったカートと買い物レシートを確認する手元"
+image_caption: "AI生成の編集イメージ。食料品の入ったカートと買い物レシートを確認する手元。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの物価は2026年10月に2.8％上昇｜確報で確認、9月から鈍化
@@ -48,6 +48,8 @@ image_credit: "AI-assisted vector illustration / J-Connect"
 - 食品とエネルギーを除く基調的な物価上昇率は **+2.1％**。
 - エネルギーは前年同月比 **+12.7％**。9月の+14.9％より伸びは鈍化しましたが、なお高い上昇率です。
 - 10月の確報値は **2026年11月11日** に公表され、11月17日に訂正されました。前年比2.8％は変更されていません。
+
+![ドイツの食品売り場でパンや果物を選ぶ買い物客](/assets/images/events/germany-inflation-october-2026-scene-20261202.webp "AI生成の編集イメージ。ドイツの食品売り場でパンや果物を選ぶ買い物客。")
 
 ## 9月から何が変わったか
 

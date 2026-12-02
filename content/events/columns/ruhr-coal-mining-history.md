@@ -34,9 +34,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/ruhr-coal-mining-history/"
 official_url: "https://www.unesco.de/staette/industriekomplex-zeche-zollverein-in-essen/"
 image: "/assets/img/events/ruhr-coal-mining-history.webp"
-image_alt: "夕日に照らされたルール地方の旧炭鉱の立坑やぐらを描いたイラスト"
-image_caption: "イラスト：J-Connect。ルール地方の炭鉱のテーマを表したもので、特定の施設を正確に再現したものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ルール地方の産業遺産を思わせる炭鉱の立坑塔と赤レンガ建築"
+image_caption: "AI生成の編集イメージ。ルール地方の産業遺産を思わせる炭鉱の立坑塔と赤レンガ建築。"
+image_credit: "J-Connect"
 ---
 
 # ルール地方は炭鉱の街だった？｜2018年に閉じた最後の炭鉱と、世界遺産ツォルフェアアインの今
@@ -54,6 +54,8 @@ image_credit: "Illustration / J-Connect"
 第二次世界大戦の後、ドイツの復興を支えたのも、ルール地方の石炭でした。
 
 連邦政治教育センターによると、1956年にルール地方で掘られた石炭は1億2,460万トンで、西ドイツ全体の石炭の82%以上を占めていました（[連邦政治教育センター](https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/)）。ヴェストファーレン地域連合（LWL）によると、同じ1956年、ルール地方の炭鉱で働く人は約48万5,000人に達し、ルール地方で働く人の52%にのぼりました（[LWL](https://www.lwl.org/westfaelische-geschichte/portal/Internet/input_felder/langDatensatz_ebene4.php?urlID=359&url_tabelle=tab_websegmente)）。働く人の2人に1人が、炭鉱で働いていたことになります。
+
+![ルール地方の産業遺産を思わせる歴史的な工場内の機械](/assets/images/events/ruhr-coal-mining-history-scene-20261202.webp "AI生成の編集イメージ。ルール地方の産業遺産を思わせる歴史的な工場内の機械。")
 
 ## 1958年、炭鉱の危機が始まる
 

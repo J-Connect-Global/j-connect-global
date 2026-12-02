@@ -11,6 +11,7 @@ last_verified: "2026-06-20"
 tags: ["到着直後","Anmeldung","A1"]
 canonical_url: "/germany/ja/learn-german/arrival-german-learning-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-20"
 ---
 
 # ドイツ到着直後に読むドイツ語ルート
@@ -22,6 +23,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - 役所、銀行、保険、住まいで最初に伝える内容を短く言える
 - 予約や問い合わせで、日時・書類・次の手順を確認できる
 - 生活ガイドとフレーズ記事を行き来しながら準備できる
+
+![ドイツで新生活を始めた人が自宅で単語を学ぶ様子](/assets/images/learn-german/arrival-german-learning-route-scene-20261202.webp "AI生成の編集イメージ。ドイツで新生活を始めた人が自宅で単語を学ぶ様子。")
 
 ## 読む順番
 

@@ -48,6 +48,8 @@ official_sources:
 
 短い期間の仕事が多かった人は、条件を満たせば6か月の加入でもよい場合があります（[連邦雇用エージェンシー](https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/finanzielle-hilfen/arbeitslosengeld-anspruch-hoehe-dauer)）。
 
+![仕事探しについて相談する求職者と職業相談員](/assets/images/living/unemployment-benefit-germany-scene-20261202.webp "AI生成の編集イメージ。仕事探しについて相談する求職者と職業相談員。")
+
 ## 金額：手取りの給与の60％（子どもがいれば67％）
 
 失業手当の額は、直近12か月の、保険料がかかっていた給与（額面）をもとに計算した「1日あたりの手取りの給与」の**60％**です。本人または配偶者に、児童手当の対象になる子どもがいる場合は**67％**になります（[社会法典第3編 第149条](https://www.gesetze-im-internet.de/sgb_3/__149.html)）。

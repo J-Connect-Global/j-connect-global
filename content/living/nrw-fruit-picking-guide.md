@@ -69,6 +69,8 @@ official_sources:
 
 [いちごの開始告知](https://www.brachterhof.de/2026/05/21/erdbeeren-saison-ist-gestartet/)・[ブルーベリーの開始告知](https://www.erdbeerhof-dahmen.de/heidelbeeren-selbstpfluecken/)・[Erkrathの公開・販売日](https://www.naturschutzzentrum-bruchhausen.de/aktuelle-nachrichten/)
 
+![農園で熟したいちごを摘みかごに集める手元](/assets/images/living/nrw-fruit-picking-guide-scene-20261202.webp "AI生成の編集イメージ。農園で熟したいちごを摘みかごに集める手元。")
+
 ## 春から初夏｜いちごは出発地と最低量で畑を選ぶ
 
 ### Düsseldorf東部・Erkrathから近い畑｜Benninghoven

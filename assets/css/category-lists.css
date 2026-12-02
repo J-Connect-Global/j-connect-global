@@ -17,18 +17,10 @@
 .category-browse-sidebar > *,.destination-hub .news-events-filter-pane,.learn-german-hub .learn-filter-sidebar {
   background:var(--list-soft); border:1px solid var(--list-line); border-radius:9px; padding:12px; box-shadow:none; color:var(--list-ink);
 }
-.category-browse-sidebar .edition-filter { display:grid; gap:9px; margin:0 0 12px; }
 .category-browse-sidebar .edition-filter h2,.destination-hub .news-events-filter-pane h3 {
   margin:0 0 4px; padding-left:8px; border-left:4px solid #69ac26; font-size:1rem; color:var(--list-ink);
 }
-.category-browse-sidebar .edition-filter label { display:grid; gap:4px; font-size:.85rem; font-weight:650; }
 .destination-hub .news-events-control span { color:var(--list-muted); }
-.category-browse-sidebar .edition-filter select { background:var(--list-paper); color:var(--list-ink); border-color:var(--list-line); }
-.category-browse-sidebar nav { display:grid; }
-.category-browse-sidebar nav a { display:flex; justify-content:space-between; color:var(--list-ink); font-size:.88rem; padding:7px 5px; border-bottom:1px solid var(--list-line); }
-.category-browse-sidebar nav a::after { content:'›'; }
-.category-browse-sidebar nav a:last-child { border-bottom:0; }
-.category-browse-sidebar nav a:hover { color:var(--list-blue); }
 .travel-edition #destination-results.is-list-view:not(.is-compact-view),
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) {
   grid-template-columns:1fr; gap:0; border:1px solid var(--list-line); border-radius:9px; background:var(--list-paper); padding:0 11px;

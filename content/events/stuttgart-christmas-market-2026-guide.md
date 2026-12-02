@@ -32,10 +32,10 @@ updated_at: "2026-11-25"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/stuttgart-christmas-market-2026-guide/"
 official_url: "https://www.stuttgarter-weihnachtsmarkt.de/"
-image: "/assets/img/events/stuttgart-christmas-market-2026-guide.webp"
-image_alt: "2023年撮影のシュトゥットガルトのクリスマスマーケットの実写真"
-image_caption: "2023年12月撮影のシュトゥットガルトの過去の会場風景。2026年の会場状況ではありません。"
-image_credit: "Wikimedia Commons / Heinz Bunse / CC BY-SA 2.0"
+image: "/assets/img/events/stuttgart-christmas-market-2026-guide-photo-20261202.webp"
+image_alt: "冬の飾りを屋台の屋根に載せたドイツのクリスマスマーケットのイメージ"
+image_caption: "AI生成の編集イメージ。冬の飾りを屋台の屋根に載せたドイツのクリスマスマーケットのイメージ。"
+image_credit: "J-Connect"
 ---
 
 # シュトゥットガルトのクリスマスマーケット2026｜屋根の上の小さな冬景色を見上げる市
@@ -52,6 +52,9 @@ image_credit: "Wikimedia Commons / Heinz Bunse / CC BY-SA 2.0"
 
 ![1507年の屋台使用料の権利、その後に生まれたクリスマス前の火曜から土曜の幼子キリストの市、1692年の最初の記録、現在の約250の屋台と年間数百万人の来場、2026年11月25日の開幕を並べた年表](/assets/images/events/stuttgart-christmas-market-history.svg "図解：J-Connect。公式サイトの資料に基づく（2026年10月31日参照）。")
 
+![クリスマスの飾りと明かりで彩られた屋台のイメージ](/assets/images/events/stuttgart-christmas-market-2026-guide-scene-20261202.webp "AI生成の編集イメージ。クリスマスの飾りと明かりで彩られた屋台のイメージ。")
+
+![2023年撮影のシュトゥットガルトのクリスマスマーケットの実写真](/assets/img/events/stuttgart-christmas-market-2026-guide.webp "2023年12月撮影のシュトゥットガルトの過去の会場風景。2026年の会場状況ではありません。")
 
 ## 主役は、屋台の屋根
 
@@ -66,9 +69,6 @@ image_credit: "Wikimedia Commons / Heinz Bunse / CC BY-SA 2.0"
 2026年の開幕日は11月25日（水）です。この日は屋台が17時から営業し、18時から旧宮殿の中庭で開幕式が行われます。石造りの中庭に音楽が響き、4週間の市が始まる瞬間を見届けられます。[開幕式の公式案内](https://www.stuttgarter-weihnachtsmarkt.de/en/general/official-opening-ceremony)
 
 子ども連れなら、昔ながらのメリーゴーラウンドや、子どもが乗れる本物の小さな蒸気機関車がある「子どものメルヘンランド」も楽しみの一つです。工作などに参加できる催しも用意されています。
-
-![屋台の屋根に載る手づくりの冬景色、旧宮殿の中庭で行われる開幕式、蒸気機関車に乗れる子どものメルヘンランドの三つの見どころを紹介する図](/assets/images/events/stuttgart-christmas-market-highlights.svg "図解：J-Connect。見どころのイメージを表したもので、実際の屋台や建物を再現していません。")
-
 
 ## 2026年の開催情報
 

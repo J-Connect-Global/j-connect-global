@@ -11,6 +11,7 @@ last_verified: "2026-06-20"
 tags: ["銀行口座","本人確認","A1"]
 canonical_url: "/germany/ja/learn-german/bank-account-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-20"
 ---
 
 # 銀行口座開設で使うドイツ語
@@ -19,6 +20,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 使い方
 銀行では、口座を開きたいこと、本人確認をしたいこと、必要書類を知りたいことを短く伝えます。難しい説明を一度に聞くより、手順を紙やメールで確認してもらうと進めやすくなります。
+
+![銀行の窓口で口座開設について相談する人](/assets/images/learn-german/bank-account-phrases-scene-20261202.webp "AI生成の編集イメージ。銀行の窓口で口座開設について相談する人。")
 
 ## 基本フレーズ
 

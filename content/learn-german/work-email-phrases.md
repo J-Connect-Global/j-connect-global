@@ -13,6 +13,7 @@ canonical_url: "/germany/ja/learn-german/work-email-phrases/"
 image_caption: "画像：J-Connect編集部。職場でのメール作成を描いたAI生成の編集イメージ。実在の人物や企業、画面を記録したものではありません。"
 image_url: "/assets/img/learn-german/work-email-phrases-cover-v2.webp"
 image_alt: "ドイツの明るいオフィスでメール作成について相談する同僚（AI生成イメージ）"
+updated_at: "2026-06-07"
 ---
 
 # ビジネスメールで使う丁寧なドイツ語表現
@@ -21,6 +22,8 @@ image_alt: "ドイツの明るいオフィスでメール作成について相�
 
 ## 使い方
 ドイツ語の仕事メールは、要件を明確にしつつ丁寧な依頼形を使うと読みやすくなります。
+
+![ドイツの職場のデスクで仕事のメールを書く人](/assets/images/learn-german/work-email-phrases-scene-20261202.webp "AI生成の編集イメージ。ドイツの職場のデスクで仕事のメールを書く人。")
 
 ## フレーズ
 | 場面 | ドイツ語 | 日本語 |

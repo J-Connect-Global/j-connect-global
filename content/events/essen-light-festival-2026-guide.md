@@ -24,10 +24,10 @@ updated_at: "2026-11-25"
 last_verified: "2026-10-19"
 canonical_url: "/germany/ja/events/essen-light-festival-2026-guide/"
 official_url: "https://essen.de/meldungen/pressemeldung_1605407.de.html"
-image: "/assets/img/events/essen-light-festival-2026-guide.webp"
-image_alt: "エッセンの街路を彩るシャンデリア型の光の作品"
-image_caption: "2018年のエッセン光の祭典。2026年の作品構成を示す写真ではありません。"
-image_credit: "Wiki05 / CC BY-SA 4.0 / Wikimedia Commons"
+image: "/assets/img/events/essen-light-festival-2026-guide-photo-20261202.webp"
+image_alt: "ドイツの街に光のアート作品が並ぶ幻想的な夜景のイメージ"
+image_caption: "AI生成の編集イメージ。ドイツの街に光のアート作品が並ぶ幻想的な夜景のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # エッセン光の祭典2026｜いつもの街が夜の美術館になる10日間
@@ -43,6 +43,8 @@ image_credit: "Wiki05 / CC BY-SA 4.0 / Wikimedia Commons"
 2026年のエッセン市の案内では、投影作品、来場者の動きなどに反応する展示、音と光の体験を中心街で展開するとしています。美術の専門用語を知らなくても、壁の凹凸と映像がどう重なるか、同じ作品が近くと遠くでどう違うかに目を向ければ、鑑賞の入口になります。[2026年の開催案内](https://essen.de/meldungen/pressemeldung_1605407.de.html)
 
 ![エッセンの通りに浮かぶ巨大な月の作品](/assets/images/events/october2026-light-4.webp "2018年の展示「Museum of the Moon」。街の建物と作品の大きさを見比べられます。")
+
+![エッセンの街路を彩るシャンデリア型の光の作品](/assets/img/events/essen-light-festival-2026-guide.webp "2018年のエッセン光の祭典。2026年の作品構成を示す写真ではありません。")
 
 ## 工業地域の街で、文化を道に開く
 

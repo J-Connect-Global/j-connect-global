@@ -10,7 +10,11 @@ published_at: "2026-06-20"
 last_verified: "2026-07-16"
 tags: ["子育て","Kita","A2"]
 canonical_url: "/germany/ja/learn-german/parenting-german-route/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。ドイツの家庭で朝の通園や学校の準備をする親子。"
+updated_at: "2026-06-20"
+image: "/assets/img/learn-german/parenting-german-route.webp"
+image_alt: "ドイツの家庭で朝の通園や学校の準備をする親子"
+image_credit: "J-Connect"
 ---
 
 # 子育て世帯向けドイツ語ルート
@@ -23,9 +27,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - 子どもの体調や予定変更を短く説明できる
 - 病院予約や電話連絡で聞き返しながら進められる
 
-## 読む順番
+![ドイツの家庭で子どもの通園や学校の準備をする親子](/assets/images/learn-german/parenting-german-route-scene-20261202.webp "AI生成の編集イメージ。ドイツの家庭で子どもの通園や学校の準備をする親子。")
 
-![子どものリュック、連絡メモ、時計、電話、色鉛筆を机に準備した様子](/assets/images/learn-german/parenting-contact-prep.webp "AI生成イラスト：Kita・学校への連絡前に確認するもの")
+## 読む順番
 
 1. [Kita・学校への問い合わせで使うドイツ語フレーズ](/germany/ja/learn-german/kita-school-inquiry-phrases/)
 2. [子育て・育児で使うドイツ語](/germany/ja/learn-german/parenting-phrases/)

@@ -47,6 +47,8 @@ DHLの宅配ロッカー（Packstation／パックステーション）は、自
 
 ![直接指定、不在後の移送、通販サイトの登録なしサービスで確認する通知を分けた図](/assets/images/living/seo/packstation-receipt-routes.svg "図解：J-Connect。根拠：DHL公式の受取案内。2026年10月19日確認。")
 
+![宅配ボックスの開いた収納部から小包を取り出す手元](/assets/images/living/dhl-packstation-guide-scene-20261202.webp "AI生成の編集イメージ。宅配ボックスの開いた収納部から小包を取り出す手元。")
+
 ## 通販の宛先として使うための登録
 
 通常の直接指定を使いたい場合は、注文前に次の準備を済ませます。

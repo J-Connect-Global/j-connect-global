@@ -16,7 +16,7 @@ canonical_url: "/germany/ja/living/south-africa-travel-guide/"
 image: "/assets/images/living/south-africa-editorial-097.webp"
 image_alt: "青い湾の向こうにそびえる岩山"
 image_caption: "ケープ半島の湾と山並み（撮影地点の詳細は未確認）｜J-Connect編集部撮影"
-related_articles: ["namibia-travel-guide", "tanzania-travel-guide", "duesseldorf-weekend-trips"]
+related_articles: ["namibia-travel-guide", "tanzania-travel-guide", "duesseldorf-weekend-trips", "lesotho-travel-guide", "botswana-travel-guide", "zimbabwe-travel-guide"]
 official_sources:
   - title: "日本外務省（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_122.html"

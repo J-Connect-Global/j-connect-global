@@ -35,7 +35,17 @@ image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
 | もう一度聞く | Könnten Sie das bitte wiederholen? | もう一度言っていただけますか。 |
 | 会計をお願いする | Ich würde gern bezahlen. | お会計をお願いします。 |
 
-![注文、聞き返し、会計の順に、短いドイツ語と日本語を確認する図](/assets/images/learn-german/cafe-conversation-steps.svg "J-Connect編集部作成。会話の順序を示す学習用図解です。下の各節でも同じ表現を確認できます。")
+:::article-info
+**カフェで使う3つの一言**
+
+- **1　注文する** — Ich hätte gern einen Kaffee, bitte. ／ コーヒーを1杯お願いします。
+- **2　聞き返す** — Könnten Sie das bitte wiederholen? ／ もう一度言っていただけますか。
+- **3　会計する** — Ich würde gern bezahlen. ／ お会計をお願いします。
+
+編集部整理（学習用） / 2026-11-28
+
+J-Connect編集部作成。会話の順序を示す学習用図解です。下の各節でも同じ表現を確認できます。
+:::
 
 以下の文例・会話・金額は、編集部が作成した架空の学習例です。店舗での実録や、実際のメニュー価格ではありません。注文・支払いの方法は店によって異なるので、文例で確認してください。
 

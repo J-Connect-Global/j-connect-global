@@ -71,6 +71,12 @@
     return indexPromise;
   }
   function articleTitle(item, fallback) { return item?.title || fallback || '保存した記事'; }
+  function articleThumbnail(item, className = 'jcr-article-thumbnail') {
+    if (typeof item?.image !== 'string' || !/^\/assets\/(?:img|images)\//.test(item.image)) return null;
+    const img = node('img', { class: className, src: item.image, alt: '', loading: 'lazy', decoding: 'async', width: '120', height: '80' });
+    img.addEventListener('error', () => img.remove(), { once: true });
+    return img;
+  }
   function loadScript(src) {
     return new Promise((resolve, reject) => {
       const script = node('script', { src });
@@ -144,8 +150,104 @@
     const path = localArticlePath(item.url);
     info.append(node('a', { href: path, class: 'jcr-result-title' }, item.title));
     if (item.description) info.append(node('p', {}, item.description));
+    const thumbnail = articleThumbnail(item);
+    if (thumbnail) row.append(thumbnail);
     row.append(info, bookmarkControl(path, true));
     return row;
+  }
+  function savedArticleRow(url, item, onRemove) {
+    const row = node('article', { class: 'jcr-saved-row' });
+    const thumbnail = articleThumbnail(item);
+    if (thumbnail) row.append(thumbnail);
+    const info = node('div', { class: 'jcr-saved-copy' });
+    if (item?.category) info.append(node('span', { class: 'jcr-saved-category' }, item.category));
+    info.append(node('a', { href: url }, articleTitle(item, url.split('/').filter(Boolean).pop())));
+    row.append(info);
+    const remove = button('削除', 'jcr-remove');
+    remove.setAttribute('aria-label', `${articleTitle(item, url)}の保存を解除`);
+    remove.addEventListener('click', () => onRemove(url));
+    row.append(remove);
+    return row;
+  }
+  function initHeaderBookmarks() {
+    const actions = document.querySelector('.site-header .header-actions');
+    if (!actions || actions.querySelector('[data-jcr-header-bookmarks]')) return;
+    const trigger = button('', 'jcr-header-bookmarks');
+    trigger.dataset.jcrHeaderBookmarks = 'true';
+    trigger.setAttribute('aria-haspopup', 'dialog');
+    trigger.setAttribute('aria-expanded', 'false');
+    trigger.setAttribute('aria-controls', 'jcr-header-bookmark-panel');
+    const icon = node('span', { 'aria-hidden': 'true' }, '★');
+    const count = node('span', { class: 'jcr-header-bookmark-count', 'aria-hidden': 'true' });
+    trigger.append(icon, count);
+    const panel = node('section', { class: 'jcr-header-bookmark-panel', id: 'jcr-header-bookmark-panel', role: 'dialog', 'aria-label': '保存した記事', hidden: '' });
+    const header = node('header'); header.append(node('h2', {}, '保存した記事'));
+    const close = button('×', 'jcr-dialog-close'); close.setAttribute('aria-label', '保存記事の一覧を閉じる'); header.append(close);
+    const list = node('div', { class: 'jcr-header-bookmark-list', 'aria-live': 'polite' });
+    panel.append(header, list, node('a', { href: MY_URL, class: 'jcr-primary jcr-header-my-link' }, 'My J-Connectで管理 ›'));
+    (actions.querySelector('[data-theme-toggle]') || actions.firstChild)?.before(trigger);
+    if (!trigger.isConnected) actions.append(trigger);
+    document.body.append(panel);
+    let index = new Map();
+    function render() {
+      const entries = savedPaths();
+      trigger.setAttribute('aria-label', `保存した記事を開く（${entries.length}件）`);
+      trigger.title = '保存した記事'; count.textContent = entries.length ? String(Math.min(entries.length, 99)) : ''; count.hidden = !entries.length;
+      if (panel.hidden) return;
+      list.replaceChildren();
+      if (!entries.length) list.append(node('p', { class: 'jcr-empty' }, '記事の☆を押すと、ここに保存されます。'));
+      else [...entries].reverse().forEach(url => list.append(savedArticleRow(url, index.get(url), path => { setSaved(path, false); })));
+    }
+    function place() {
+      const rect = trigger.getBoundingClientRect();
+      panel.style.top = `${Math.max(8, rect.bottom + 8)}px`;
+      panel.style.left = `${Math.max(8, Math.min(rect.right - panel.offsetWidth, innerWidth - panel.offsetWidth - 8))}px`;
+    }
+    function setOpen(open, restore = false) {
+      panel.hidden = !open; trigger.setAttribute('aria-expanded', String(open));
+      if (!open) { if (restore) trigger.focus(); return; }
+      render(); place(); close.focus();
+      articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); render(); });
+    }
+    trigger.addEventListener('click', () => setOpen(panel.hidden));
+    close.addEventListener('click', () => setOpen(false, true));
+    document.addEventListener('pointerdown', event => { if (!panel.hidden && !panel.contains(event.target) && !trigger.contains(event.target)) setOpen(false); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && !panel.hidden) { event.preventDefault(); setOpen(false, true); } });
+    window.addEventListener('resize', () => { if (!panel.hidden) place(); });
+    window.addEventListener('jcr-personal-changed', render);
+    window.addEventListener('storage', event => { if (event.key === SAVED_KEY) render(); });
+    window.addEventListener('pageshow', render);
+    render();
+  }
+  function initChatGreeting(searchSection) {
+    const key = 'jconnectChatGreetingDismissedV1';
+    if (read(key, false)) return;
+    const message = 'こんにちは！ドイツ生活で気になることはありますか？ J-Connect AIがお手伝いします。';
+    let observer, bubble, dismissed = false;
+    function hide() { dismissed = true; bubble?.remove(); observer?.disconnect(); write(key, true); }
+    searchSection.querySelector('form')?.addEventListener('submit', hide, { once: true });
+    function attach() {
+      if (dismissed) return;
+      const widget = document.querySelector('#jcChatWidget');
+      const launcher = widget?.querySelector('.jcw-launcher');
+      if (!launcher) return;
+      observer?.disconnect();
+      if (launcher.getAttribute('aria-expanded') === 'true') return;
+      bubble = node('div', { class: 'jcr-chat-greeting', role: 'region', 'aria-label': 'AIチャットのご案内' });
+      const dismiss = button('×', 'jcr-greeting-dismiss'); dismiss.setAttribute('aria-label', 'AIチャットの案内を閉じる');
+      const ask = button('AIに質問する', 'jcr-greeting-ask');
+      ask.addEventListener('click', () => { hide(); if (launcher.getAttribute('aria-expanded') !== 'true') launcher.click(); });
+      dismiss.addEventListener('click', hide);
+      bubble.append(dismiss, node('strong', {}, 'こんにちは！ J-Connect AIです'), node('p', {}, 'ドイツ生活の疑問をなんでも聞いてください。'), ask);
+      if ('speechSynthesis' in window && typeof SpeechSynthesisUtterance === 'function') {
+        const voice = button('🔊 音声', 'jcr-greeting-voice'); voice.setAttribute('aria-label', 'AIの案内を音声で聞く');
+        voice.addEventListener('click', () => { const utterance = new SpeechSynthesisUtterance(message); utterance.lang = 'ja-JP'; window.speechSynthesis.cancel(); window.speechSynthesis.speak(utterance); });
+        bubble.append(voice);
+      }
+      launcher.addEventListener('click', hide, { once: true });
+      widget.append(bubble);
+    }
+    observer = new MutationObserver(attach); observer.observe(document.body, { childList: true, subtree: true }); attach(); setTimeout(() => observer.disconnect(), 20000);
   }
   function initSearch(section) {
     const form = section.querySelector('form'), input = form.elements.q, submit = form.querySelector('button[type="submit"]');
@@ -295,6 +397,7 @@
   function initMy(page) {
     const status = page.querySelector('[data-jcr-my-status]'), taskList = page.querySelector('[data-jcr-tasks]'), savedList = page.querySelector('[data-jcr-saved]');
     const form = page.querySelector('[data-jcr-task-form]');
+    const savedSearch = page.querySelector('[data-jcr-saved-search]'), savedCategory = page.querySelector('[data-jcr-saved-category]'), savedSort = page.querySelector('[data-jcr-saved-sort]');
     let filter = 'all', index = new Map();
     function announce(text) { status.textContent = text; }
     function renderTasks() {
@@ -321,16 +424,24 @@
       });
     }
     function renderSaved() {
-      const entries = savedPaths(); page.querySelector('[data-jcr-saved-count]').textContent = `${entries.length}件`;
+      const entries = savedPaths();
+      const category = savedCategory.value;
+      const categories = [...new Set(entries.map(url => index.get(url)?.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ja'));
+      savedCategory.replaceChildren(node('option', { value: '' }, 'すべてのカテゴリ'), ...categories.map(value => node('option', { value }, value)));
+      savedCategory.value = categories.includes(category) ? category : '';
+      const words = savedSearch.value.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
+      const matches = entries.filter(url => {
+        const item = index.get(url);
+        const text = [item?.title, item?.description, ...(item?.tags || []), url].join(' ').normalize('NFKC').toLowerCase();
+        return (!savedCategory.value || item?.category === savedCategory.value) && words.every(word => text.includes(word));
+      });
+      if (savedSort.value === 'title') matches.sort((a, b) => articleTitle(index.get(a), a).localeCompare(articleTitle(index.get(b), b), 'ja'));
+      else if (savedSort.value === 'recent') matches.reverse();
+      page.querySelector('[data-jcr-saved-count]').textContent = matches.length === entries.length ? `${entries.length}件` : `${matches.length} / ${entries.length}件`;
       savedList.replaceChildren();
       if (!entries.length) { savedList.append(node('p', { class: 'jcr-empty' }, 'お気に入りの記事を保存すると、ここから読み返せます。')); return; }
-      entries.forEach(url => {
-        const item = index.get(url), row = node('article', { class: 'jcr-saved-row' });
-        row.append(node('a', { href: url }, articleTitle(item, url.split('/').filter(Boolean).pop())));
-        const remove = button('削除', 'jcr-remove'); remove.setAttribute('aria-label', `${articleTitle(item, url)}の保存を解除`);
-        remove.addEventListener('click', () => announce(storageStatus(setSaved(url, false))));
-        row.append(remove); savedList.append(row);
-      });
+      if (!matches.length) { savedList.append(node('p', { class: 'jcr-empty' }, '条件に一致する保存記事はありません。')); return; }
+      matches.forEach(url => { savedList.append(savedArticleRow(url, index.get(url), path => announce(storageStatus(setSaved(path, false))))); });
     }
     function render() { renderTasks(); renderSaved(); }
     form.addEventListener('submit', event => {
@@ -368,6 +479,9 @@
     window.addEventListener('jcr-personal-changed', render);
     window.addEventListener('storage', event => { if (event.key === SAVED_KEY || event.key === TASKS_KEY) render(); });
     window.addEventListener('pageshow', render);
+    savedSearch.addEventListener('input', renderSaved);
+    savedCategory.addEventListener('change', renderSaved);
+    savedSort.addEventListener('change', renderSaved);
     render();
     page.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });
     page.removeAttribute('aria-busy');
@@ -376,4 +490,6 @@
   const search = document.querySelector('[data-jc-ai-search]'); if (search) initSearch(search);
   const article = document.querySelector('main .article-body'); if (article) initArticle(article);
   const my = document.querySelector('[data-jc-my]'); if (my) initMy(my);
+  initHeaderBookmarks();
+  if (search && location.pathname === '/germany/ja/') initChatGreeting(search);
 })();

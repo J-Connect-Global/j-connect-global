@@ -7,7 +7,7 @@ summary: "Anmeldungやドイツの役所で使う会話フレーズ集。住民�
 status: "published"
 published: true
 published_at: "2026-06-19"
-updated_at: "2026-07-19"
+updated_at: "2026-12-02"
 last_verified: "2026-07-19"
 tags: ["役所","Anmeldung","A1"]
 canonical_url: "/germany/ja/learn-german/behoerde-anmeldung-phrases/"
@@ -23,7 +23,20 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 このページはドイツ語表現のサポートです。手続き条件、必要書類、予約方法、期限は自治体によって異なります。実際に行く前に、必ず居住地の Bürgeramt / Einwohnermeldeamt / Meldebehörde の公式サイトで最新情報を確認してください。
 
-![用件、書類、不足、次の行動の順に役所で確認する4つのドイツ語フレーズ](/assets/images/learn-german/behoerde-dialogue-route.svg "役所では短い4段階の質問で次の行動まで確認する")
+:::article-info
+**役所で使う4つの質問**
+
+分からない回答は「Bitte schreiben Sie das auf.」で書いてもらいます。
+
+| 目的 | ドイツ語 |
+| --- | --- |
+| 用件 | Ich möchte meinen Wohnsitz anmelden. |
+| 書類 | Sind diese Unterlagen vollständig? |
+| 不足 | Welches Dokument fehlt noch? |
+| 次の行動 | Was muss ich als Nächstes tun? |
+
+役所では短い4段階の質問で次の行動まで確認する
+:::
 
 ![行政の窓口で書類を手に担当者と話す日本人の住民](/assets/images/learn-german/behoerde-anmeldung-phrases-scene-20261202.webp "AI生成の編集イメージ。行政の窓口で書類を手に担当者と話す日本人の住民。")
 
@@ -102,43 +115,35 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 **Am Bürgeramt**
 
-**Ich:** Guten Morgen. Ich habe einen Termin zur Anmeldung.
-
-**Mitarbeiterin:** Guten Morgen. Haben Sie Ihre Terminnummer?
-
-**Ich:** Ja, meine Terminnummer ist [Nummer]. Es geht um meine Anmeldung.
-
-**Mitarbeiterin:** Haben Sie Ihren Pass und die Wohnungsgeberbestätigung dabei?
-
-**Ich:** Ja, hier sind mein Reisepass und die Wohnungsgeberbestätigung. Fehlt noch etwas?
-
-**Mitarbeiterin:** Nein, das ist vollständig. Bitte unterschreiben Sie hier.
-
-**Ich:** Danke. Bekomme ich heute eine Meldebescheinigung?
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Morgen. Ich habe einen Termin zur Anmeldung. | おはようございます。住民登録の予約があります。 |
+| 窓口職員 | Guten Morgen. Haben Sie Ihre Terminnummer? | おはようございます。予約番号はありますか。 |
+| 自分 | Ja, meine Terminnummer ist [Nummer]. Es geht um meine Anmeldung. | はい、予約番号は[番号]です。住民登録の件です。 |
+| 窓口職員 | Haben Sie Ihren Pass und die Wohnungsgeberbestätigung dabei? | パスポートと入居証明書を持参しましたか。 |
+| 自分 | Ja, hier sind mein Reisepass und die Wohnungsgeberbestätigung. Fehlt noch etwas? | はい、こちらがパスポートと入居証明書です。他に必要なものがありますか。 |
+| 窓口職員 | Nein, das ist vollständig. Bitte unterschreiben Sie hier. | いいえ、書類は揃っています。ここに署名してください。 |
+| 自分 | Danke. Bekomme ich heute eine Meldebescheinigung? | ありがとうございます。今日、住民登録証明書を受け取れますか。 |
 
 ## 会話例2：書類が足りない場合
 
-**Ich:** Entschuldigung, mir fehlt noch die Wohnungsgeberbestätigung. Kann ich das Dokument nachreichen?
-
-**Mitarbeiter:** Ja, bitte reichen Sie es per E-Mail nach.
-
-**Ich:** Bis wann muss ich es nachreichen?
-
-**Mitarbeiter:** Bitte bis nächste Woche.
-
-**Ich:** Vielen Dank. Können Sie mir das bitte schriftlich geben?
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Entschuldigung, mir fehlt noch die Wohnungsgeberbestätigung. Kann ich das Dokument nachreichen? | すみません、入居証明書がまだありません。後から提出できますか。 |
+| 窓口職員 | Ja, bitte reichen Sie es per E-Mail nach. | はい、メールで追加提出してください。 |
+| 自分 | Bis wann muss ich es nachreichen? | いつまでに提出すればよいですか。 |
+| 窓口職員 | Bitte bis nächste Woche. | 来週までにお願いします。 |
+| 自分 | Vielen Dank. Können Sie mir das bitte schriftlich geben? | ありがとうございます。書面でいただけますか。 |
 
 ## 会話例3：家族も一緒に登録する場合
 
-**Ich:** Ich möchte meine Familie mit anmelden.
-
-**Mitarbeiterin:** Wie viele Personen möchten Sie anmelden?
-
-**Ich:** Drei Personen: mich, meine Partnerin / meinen Partner und mein Kind.
-
-**Mitarbeiterin:** Haben Sie die Pässe von allen Personen dabei?
-
-**Ich:** Ja, hier sind die Pässe. Welche Unterlagen brauchen Sie noch für mein Kind?
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Ich möchte meine Familie mit anmelden. | 家族も一緒に住民登録したいです。 |
+| 窓口職員 | Wie viele Personen möchten Sie anmelden? | 何人を登録したいですか。 |
+| 自分 | Drei Personen: mich, meine Partnerin / meinen Partner und mein Kind. | 3人です。私と配偶者と子どもです。 |
+| 窓口職員 | Haben Sie die Pässe von allen Personen dabei? | 全員分のパスポートを持参しましたか。 |
+| 自分 | Ja, hier sind die Pässe. Welche Unterlagen brauchen Sie noch für mein Kind? | はい、こちらです。子どもについては他にどの書類が必要ですか。 |
 
 ## メール・問い合わせ例：必要書類を確認する
 

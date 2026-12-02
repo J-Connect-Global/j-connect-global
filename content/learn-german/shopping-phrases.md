@@ -7,7 +7,7 @@ summary: "ドイツ語での買い物に使える例文集。スーパーで商�
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-11-26"
+updated_at: "2026-12-02"
 last_verified: "2026-08-01"
 tags: ["買い物", "スーパー", "レジ", "Pfand", "返品", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/shopping-phrases/"
@@ -135,17 +135,14 @@ Pfand対象のボトル・缶は、店内の返却機へ入れ、`Pfandbon`を�
 
 ### 会計の短い会話
 
-**Kasse:** Haben Sie eine Kundenkarte?
-
-**Ich:** Nein, danke.
-
-**Kasse:** Möchten Sie eine Tüte?
-
-**Ich:** Nein, danke. Ich habe eine Tasche dabei.
-
-**Kasse:** Bar oder mit Karte?
-
-**Ich:** Mit Karte, bitte. Und den Kassenbon hätte ich gern.
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 店員 | Haben Sie eine Kundenkarte? | 会員カードはありますか。 |
+| 自分 | Nein, danke. | いいえ、結構です。 |
+| 店員 | Möchten Sie eine Tüte? | 袋は必要ですか。 |
+| 自分 | Nein, danke. Ich habe eine Tasche dabei. | いいえ、結構です。自分の袋があります。 |
+| 店員 | Bar oder mit Karte? | 現金ですか、カードですか。 |
+| 自分 | Mit Karte, bitte. Und den Kassenbon hätte ich gern. | カードでお願いします。レシートもいただけますか。 |
 
 ## カード・現金・支払いエラー
 
@@ -272,15 +269,13 @@ Pfand対象のボトル・缶は、店内の返却機へ入れ、`Pfandbon`を�
 
 ## 会話例：不良品を返す
 
-**Ich:** Guten Tag. Ich möchte diesen Artikel reklamieren.
-
-**Mitarbeiterin:** Was ist das Problem?
-
-**Ich:** Das Gerät lässt sich nicht einschalten. Ich habe es gestern gekauft und den Kassenbon dabei.
-
-**Mitarbeiterin:** Möchten Sie einen Austausch?
-
-**Ich:** Ja, bitte. Falls das nicht möglich ist, möchte ich wissen, ob der Betrag zurückerstattet werden kann.
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Tag. Ich möchte diesen Artikel reklamieren. | こんにちは。この商品について苦情を申し出たいです。 |
+| 店員 | Was ist das Problem? | どういった問題がありますか。 |
+| 自分 | Das Gerät lässt sich nicht einschalten. Ich habe es gestern gekauft und den Kassenbon dabei. | 電源が入りません。昨日購入し、レシートも持参しました。 |
+| 店員 | Möchten Sie einen Austausch? | 交換をご希望ですか。 |
+| 自分 | Ja, bitte. Falls das nicht möglich ist, möchte ich wissen, ob der Betrag zurückerstattet werden kann. | はい、お願いします。難しい場合は返金できるか知りたいです。 |
 
 ## よくある失敗
 

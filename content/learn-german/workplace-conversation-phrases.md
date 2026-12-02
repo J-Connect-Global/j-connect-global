@@ -7,7 +7,7 @@ summary: "雑談、会議、質問、聞き返し、予定確認で使えるA2-B
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-11-27"
+updated_at: "2026-12-02"
 last_verified: "2026-06-20"
 tags: ["職場","会議","A2"]
 canonical_url: "/germany/ja/learn-german/workplace-conversation-phrases/"
@@ -57,7 +57,17 @@ image: "/assets/img/learn-german/workplace-conversation-phrases.webp"
 
 「分かりました」で終わらせず、何をいつまでに仕上げるか確認します。間に合わない場合は、分かった時点で相談しましょう。
 
-![作業内容、期限、優先順位の順に、職場で確認したい3つの質問](/assets/images/learn-german/workplace-task-confirmation.svg "J-Connect編集部の学習用図解。実際の会議記録ではありません。")
+:::article-info
+**仕事を始める前に、3つ確認**
+
+内容 → 期限 → 優先順位
+
+- **1. 作業内容** — Was genau soll ich vorbereiten?
+- **2. 期限** — Bis wann brauchen Sie die Unterlagen?
+- **3. 優先順位** — Welche Aufgabe hat Vorrang?
+
+J-Connect編集部の学習用整理。実際の会議記録ではありません。
+:::
 
 | 目的 | ドイツ語 | 日本語 |
 | --- | --- | --- |
@@ -73,23 +83,14 @@ image: "/assets/img/learn-german/workplace-conversation-phrases.webp"
 
 学習用の架空の会話です。変更先の週と曜日、時刻を順に確認します。
 
-**同僚:** Wir sollten den Termin auf nächste Woche verschieben.
-予定を来週に変更したほうがよさそうです。
-
-**私:** Habe ich das richtig verstanden? Der Termin soll nächste Woche stattfinden?
-正しく理解できているでしょうか。予定は来週になるのですね。
-
-**同僚:** Ja, genau.
-はい、そのとおりです。
-
-**私:** Passt es Ihnen nächste Woche Dienstag um 10 Uhr?
-来週火曜日の10時はご都合がよいですか。
-
-**同僚:** Dienstag passt gut.
-火曜日で大丈夫です。
-
-**私:** Super. Ich schicke Ihnen die Bestätigung per E-Mail.
-よかったです。確認のメールをお送りします。
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 同僚 | Wir sollten den Termin auf nächste Woche verschieben. | 予定を来週に変更したほうがよさそうです。 |
+| 私 | Habe ich das richtig verstanden? Der Termin soll nächste Woche stattfinden? | 正しく理解できているでしょうか。予定は来週になるのですね。 |
+| 同僚 | Ja, genau. | はい、そのとおりです。 |
+| 私 | Passt es Ihnen nächste Woche Dienstag um 10 Uhr? | 来週火曜日の10時はご都合がよいですか。 |
+| 同僚 | Dienstag passt gut. | 火曜日で大丈夫です。 |
+| 私 | Super. Ich schicke Ihnen die Bestätigung per E-Mail. | よかったです。確認のメールをお送りします。 |
 
 ## 雑談で使いやすい一言
 

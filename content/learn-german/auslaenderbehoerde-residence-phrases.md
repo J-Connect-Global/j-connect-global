@@ -9,7 +9,7 @@ tags: ["外国人局", "滞在許可", "Fiktionsbescheinigung", "eAT", "A2", "B1
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-08-01"
+updated_at: "2026-12-02"
 last_verified: "2026-08-01"
 canonical_url: "/germany/ja/learn-german/auslaenderbehoerde-residence-phrases/"
 image_alt: "外国人局の窓口でパスポートと滞在許可申請書を確認しながら話す様子"
@@ -93,6 +93,20 @@ Aktenzeichenがない場合は、`Ich habe noch kein Aktenzeichen erhalten.`（�
 | 連絡方法 | Wie werde ich über den nächsten Schritt informiert? | 次の手順はどのように通知されますか。 |
 
 申請を再送する前に、Vorgangsnummer、送信日時、自動返信を示し、再送が必要か確認します。
+
+## 実践会話：申請の受領と審査状況を確認する
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 申請者 | Guten Tag. Mein Name ist [Name]. Ich habe am [Datum] die Verlängerung meines Aufenthaltstitels beantragt. | こんにちは。[氏名]です。[日付]に滞在許可の更新を申請しました。 |
+| 窓口職員 | Haben Sie ein Aktenzeichen? | 案件番号はありますか。 |
+| 申請者 | Ja, mein Aktenzeichen lautet [Nummer]. Können Sie prüfen, ob mein Antrag eingegangen ist? | はい、[番号]です。申請が届いているか確認していただけますか。 |
+| 窓口職員 | Ich sehe nach. Ihr Antrag liegt uns vor. | 確認します。申請は届いています。 |
+| 申請者 | Vielen Dank. Fehlen noch Unterlagen? | ありがとうございます。不足書類はありますか。 |
+| 窓口職員 | Wir informieren Sie, falls wir weitere Unterlagen benötigen. | 追加書類が必要になった場合はお知らせします。 |
+| 申請者 | Könnten Sie mir den Eingang bitte schriftlich bestätigen? | 申請の受領を書面で確認していただけますか。 |
+
+実際の申請方法、法的な扱い、回答までの期間は担当の窓口から個別に確認してください。会話は架空の学習例です。
 
 ## 必要書類・追加提出
 

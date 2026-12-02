@@ -85,7 +85,19 @@ official_sources:
 
 ガラス容器は透明・茶・緑に分け、青などその他の色は緑へ入れます。ただしガラスのコップや耐熱容器は、瓶と溶け方が違うため混ぜません。電球・LEDもガラス容器の回収先ではありません。
 
-![預り金付きの瓶、通常の空き瓶、ガラス食器を別の回収先へ分ける図](/assets/images/living/seo/waste-glass-routes.svg "図解：J-Connect。根拠：連邦環境庁のガラス分別案内。容器の用途を確認してから色で分ける。")
+:::article-info
+**瓶を捨てる前に**
+
+「用途」→「返却」→「色」の順で確認。
+
+| 容器 | 回収方法・注意点 |
+| --- | --- |
+| 預り金が付いている瓶 | まず店へ返却。ガラス回収には入れない。 |
+| 預り金のない空き瓶 | 透明・茶・緑に分別。青など他の色は緑へ。 |
+| 食器・鏡・耐熱ガラス | 空き瓶の回収に混ぜない。品目ごとの自治体ルールを確認。 |
+
+根拠：連邦環境庁のガラス分別案内。
+:::
 
 瓶を投入できる時間は現地の表示に従い、日曜や夜間の騒音に注意します。満杯でも袋や瓶を容器の横に置かず、別の回収場所を探してください。[連邦環境庁のガラス案内](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/altglas-richtig-trennen-entsorgen)と[デュッセルドルフの回収場所マップ](https://www.awista-kommunal.de/privathaushalte/abgabemoeglichkeiten/depotcontainer)が役立ちます。
 

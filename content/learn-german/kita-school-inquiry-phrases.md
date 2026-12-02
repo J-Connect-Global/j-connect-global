@@ -1,9 +1,9 @@
 ---
 id: "G006"
-title: "Kita・学校への問い合わせで使うドイツ語フレーズ"
+title: "Kita・学校への問い合わせで使うドイツ語｜空き確認・見学・待機リスト・メール"
 slug: "kita-school-inquiry-phrases"
 category: "Kita・学校"
-summary: "Kita、Tagesmutter、Großtagespflege、学校への空き状況確認、見学、必要書類、待機リストの問い合わせに使える表現です。"
+summary: "Kita・保育ママ・学校への空き確認、見学、待機リスト、必要書類、慣らし保育の問い合わせをドイツ語の実践会話と4つのメール文例で解説。"
 status: "published"
 published: true
 published_at: "2026-06-19"
@@ -11,62 +11,194 @@ last_verified: "2026-06-19"
 tags: ["Kita","学校","メール"]
 canonical_url: "/germany/ja/learn-german/kita-school-inquiry-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-06-19"
+updated_at: "2026-12-02"
 ---
 
-# Kita・学校への問い合わせで使うドイツ語フレーズ
+# Kita・学校への問い合わせで使うドイツ語｜空き確認・見学・待機リスト・メール
 
-この記事は、保育先や学校へ空き、見学、必要書類、待機状況を問い合わせるためのドイツ語フレーズ集です。子育て中の人が、長い説明を書かなくても、子どもの年齢と希望時期を正確に伝えられるようにします。メールと対面で必要な部分を入れ替えて使えます。
+ドイツで保育先や学校を探すときは、子どもの年齢、希望開始時期、預かり時間を簡潔に伝えることが大切です。このガイドでは、Kita、保育ママ、学校への問い合わせから、見学予約、待機リスト、必要書類、慣らし保育の質問まで、電話とメールで使えるドイツ語を日本語訳付きで紹介します。会話例の内容は個々の施設に合わせて調整できます。
 
-## 使い方
-Kita、Tagesmutter、Großtagespflege、学校に問い合わせるときは、子どもの年齢、希望開始時期、希望する預かり時間、住んでいる地域を短く伝えます。空き状況、待機リスト、見学の可否を丁寧に確認しましょう。
+## 問い合わせ前に準備する情報
 
-このページはドイツ語表現のサポートです。入園や入学を保証するものではありません。申し込み方法は自治体や施設によって異なります。
+| 準備すること | ドイツ語 | 記入例 |
+| --- | --- | --- |
+| 子どもの氏名 | Name des Kindes | [氏名] |
+| 生年月日・年齢 | Geburtsdatum / Alter | [日付]、[年齢] |
+| 希望開始時期 | gewünschter Betreuungsbeginn | ab August [Jahr] |
+| 希望する預かり時間 | gewünschte Betreuungszeiten | [時刻] bis [時刻] |
+| 居住地域 | Wohnort / Stadtteil | [市・地区] |
+| 連絡先 | Kontaktdaten | [電話・メール] |
+
+保育先や学校に申し込む手順は自治体・施設によって異なります。問い合わせと正式な申し込みの関係は、施設や自治体の案内で確認しましょう。
 
 ![ドイツの保育施設で保育者と会話する保護者](/assets/images/learn-german/kita-school-inquiry-phrases-scene-20261202.webp "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する保護者。")
 
-## 基本フレーズ
+## 空き・待機リストを確認する
 
 | 場面 | ドイツ語 | 日本語 |
 | --- | --- | --- |
-| 空き状況 | Haben Sie freie Plätze? | 空きはありますか。 |
-| 希望開始時期 | Wir suchen einen Betreuungsplatz ab ... | ...からの保育枠を探しています。 |
-| 子どもの年齢 | Unser Kind ist ... Jahre alt. | 子どもは...歳です。 |
-| 預かり時間 | Welche Betreuungszeiten bieten Sie an? | どの預かり時間がありますか。 |
-| 待機リスト | Gibt es eine Warteliste? | 待機リストはありますか。 |
-| 見学予約 | Können wir einen Besichtigungstermin vereinbaren? | 見学の予約を取れますか。 |
-| 必要書類 | Welche Unterlagen benötigen Sie? | どの書類が必要ですか。 |
-| 慣らし保育 | Wie läuft die Eingewöhnung ab? | 慣らし保育はどのように進みますか。 |
-| 空きが出たら連絡 | Können Sie uns bitte informieren, wenn ein Platz frei wird? | 空きが出たら連絡していただけますか。 |
-| 返信へのお礼 | Vielen Dank für Ihre Rückmeldung. | ご返信ありがとうございます。 |
+| 空き状況 | Haben Sie noch freie Plätze? | まだ空きはありますか。 |
+| いつから | Wir suchen einen Betreuungsplatz ab [Monat/Jahr]. | [月・年]から保育枠を探しています。 |
+| 年齢 | Unser Kind ist [Alter] Jahre alt. | 子どもは[年齢]歳です。 |
+| 3歳未満 | Gibt es auch Plätze für Kinder unter drei Jahren? | 3歳未満の子どもの枠もありますか。 |
+| 預かり時間 | Welche Betreuungszeiten bieten Sie an? | どの預かり時間を提供していますか。 |
+| 待機リスト | Führen Sie eine Warteliste? | 待機リストはありますか。 |
+| 申し込み | Wie können wir uns für einen Platz anmelden? | 保育枠にどう申し込めますか。 |
+| 期限 | Bis wann müssen wir den Antrag stellen? | いつまでに申請する必要がありますか。 |
+| 空きが出たら | Könnten Sie uns informieren, wenn ein Platz frei wird? | 空きが出たら知らせていただけますか。 |
+| 状況確認 | Können Sie mir sagen, wie der aktuelle Stand unserer Anfrage ist? | 問い合わせの現在の状況を教えていただけますか。 |
 
-## 問い合わせメール例
+## 会話例1：Kitaに空きがあるか電話する
 
-Betreff: Anfrage für einen Betreuungsplatz
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 保護者 | Guten Tag. Wir suchen einen Betreuungsplatz für unser Kind ab August. Haben Sie noch freie Plätze? | こんにちは。8月から子どもの保育先を探しています。空きはありますか。 |
+| 保育園 | Wie alt ist Ihr Kind zum gewünschten Betreuungsbeginn? | 希望する開始時期にお子さんは何歳ですか。 |
+| 保護者 | Unser Kind wird dann zwei Jahre alt sein. | その時点で2歳になります。 |
+| 保育園 | Für diese Altersgruppe sind derzeit leider alle Plätze belegt. | その年齢の枠は現在、残念ながら埋まっています。 |
+| 保護者 | Verstehe. Können wir uns auf die Warteliste setzen lassen? | 分かりました。待機リストに入れていただけますか。 |
+| 保育園 | Bitte schicken Sie uns zunächst eine Anfrage per E-Mail. | まずはメールで問い合わせを送ってください。 |
+| 保護者 | Vielen Dank. Welche Angaben benötigen Sie von uns? | ありがとうございます。どの情報が必要ですか。 |
 
-Sehr geehrte Damen und Herren,
+`belegt` は空きがなく使用中、`frei` は空きがあることを表します。問い合わせだけで席が確保されたと考えず、登録や返答の次の手順を確認してください。
 
-wir suchen einen Betreuungsplatz ab [Monat/Jahr]. Unser Kind ist [Alter] Jahre alt. Wir wohnen in [Ort/Stadtteil] und benötigen eine Betreuung von [Uhrzeit] bis [Uhrzeit].
+## 見学を予約して確認したいこと
 
-Haben Sie freie Plätze oder eine Warteliste? Können wir einen Besichtigungstermin vereinbaren?
+| ドイツ語 | 日本語 |
+| --- | --- |
+| Könnten wir einen Besichtigungstermin vereinbaren? | 見学の予約を取れますか。 |
+| Gibt es einen Tag der offenen Tür? | オープンデーはありますか。 |
+| Wie sieht ein typischer Tagesablauf bei Ihnen aus? | 通常の1日の流れはどうなっていますか。 |
+| Wie läuft die Eingewöhnung ab? | 慣らし保育はどう進みますか。 |
+| Wie groß sind die Gruppen? | グループは何人くらいですか。 |
+| Gibt es Mittagessen und einen Mittagsschlaf? | 昼食や昼寝の時間はありますか。 |
+| Was müssen wir selbst mitbringen? | 自分たちで何を持参する必要がありますか。 |
+| Welche zusätzlichen Kosten gibt es? | 追加の費用はありますか。 |
+| Was passiert, wenn unser Kind noch wenig Deutsch spricht? | 子どもがまだあまりドイツ語を話せない場合はどうなりますか。 |
+| Wie informieren Sie die Eltern über den Alltag? | 日々の様子を保護者にはどう伝えますか。 |
 
-Vielen Dank für Ihre Rückmeldung.
+## 会話例2：見学時に慣らし保育について聞く
 
-Mit freundlichen Grüßen
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 園の担当者 | Haben Sie noch Fragen zum Ablauf? | 進め方について、ほかに質問はありますか。 |
+| 保護者 | Ja. Wie läuft die Eingewöhnung bei Ihnen ab? | はい。こちらでは慣らし保育をどのように進めますか。 |
+| 園の担当者 | Wir besprechen den Ablauf individuell mit den Eltern. | 保護者と個別に進め方を相談します。 |
+| 保護者 | Muss am Anfang ein Elternteil dabei sein? | 最初は保護者の一人が付き添う必要がありますか。 |
+| 園の担当者 | Das besprechen wir vor dem Start mit Ihnen. | 開始前に相談します。 |
+| 保護者 | Gut. Könnten Sie uns die wichtigsten Informationen schriftlich geben? | 分かりました。主な情報を書面でいただけますか。 |
 
-[Name]
+## 学校への問い合わせで使う表現
 
-## 見学・Schnupperterminで聞く質問
+| 場面 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 入学手続き | Wie läuft die Schulanmeldung ab? | 入学の申し込みはどのように行いますか。 |
+| 担当窓口 | An wen können wir uns wenden? | どの担当者に連絡できますか。 |
+| 必要書類 | Welche Unterlagen benötigen Sie für die Anmeldung? | 登録に必要な書類は何ですか。 |
+| 面談 | Können wir einen Gesprächstermin vereinbaren? | 面談を予約できますか。 |
+| 言語支援 | Welche Unterstützung gibt es für Kinder, die noch Deutsch lernen? | まだドイツ語を学んでいる子どもへの支援はありますか。 |
+| 放課後 | Gibt es eine Betreuung nach dem Unterricht? | 放課後の預かりはありますか。 |
+| 学校の資料 | Könnten Sie uns die Informationen per E-Mail schicken? | 情報をメールで送っていただけますか。 |
 
-* Welche Betreuungszeiten bieten Sie an?
-* Wie läuft die Eingewöhnung ab?
-* Gibt es Mittagessen?
-* Welche Kosten entstehen zusätzlich?
-* Gibt es Unterstützung, wenn unser Kind noch wenig Deutsch spricht?
-* Was müssen wir zum ersten Tag mitbringen?
+## 会話例3：学校の事務室に必要書類を確認する
 
-## メモ
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 保護者 | Guten Tag. Wir sind neu in der Stadt und möchten uns über die Schulanmeldung informieren. | こんにちは。最近この街に引っ越し、入学手続きについて知りたいです。 |
+| 学校職員 | Wie alt ist Ihr Kind? | お子さんは何歳ですか。 |
+| 保護者 | Mein Kind ist [Alter] Jahre alt. An wen können wir uns wegen der Anmeldung wenden? | [年齢]歳です。入学手続きについて誰に問い合わせればよいですか。 |
+| 学校職員 | Ich gebe Ihnen die Kontaktdaten der zuständigen Stelle. | 担当窓口の連絡先をお渡しします。 |
+| 保護者 | Danke. Können Sie uns auch mitteilen, welche Unterlagen benötigt werden? | ありがとうございます。必要書類も教えていただけますか。 |
 
-* 空き状況は都市、施設、年齢、希望時間によって大きく変わります。
-* 早めに問い合わせ、複数の施設を並行して確認すると進めやすくなります。
-* 自治体ポータルや Jugendamt の案内がある場合は、そちらも確認してください。
+学校への登録方法や指定校は自治体・州の案内を確認してください。会話は学習用の架空の場面です。
+
+## コピペできるメール文例
+
+### 1. 保育枠を問い合わせる
+
+**件名：** Anfrage für einen Betreuungsplatz ab [Monat/Jahr]
+
+> Sehr geehrte Damen und Herren,
+>
+> wir suchen einen Betreuungsplatz für unser Kind ab [Monat/Jahr]. Unser Kind wird zu diesem Zeitpunkt [Alter] Jahre alt sein. Wir wohnen in [Ort/Stadtteil] und benötigen eine Betreuung von [Uhrzeit] bis [Uhrzeit].
+>
+> Haben Sie noch freie Plätze? Falls nicht, gibt es eine Warteliste? Könnten Sie uns bitte den weiteren Ablauf mitteilen?
+>
+> Vielen Dank für Ihre Rückmeldung.
+>
+> Mit freundlichen Grüßen
+> [Name]
+
+日本語：[月・年]からの保育枠を探しています。その時点で子どもは[年齢]歳です。[居住地]に住んでおり、[時刻]から[時刻]まで預かりを希望しています。空きか待機リストはありますか。次の手順を教えてください。
+
+### 2. 見学を依頼する
+
+**件名：** Bitte um einen Besichtigungstermin
+
+> Guten Tag,
+>
+> wir interessieren uns für Ihre Einrichtung und würden sie gern kennenlernen. Wäre ein Besichtigungstermin am [Datum] oder alternativ am [Datum] möglich?
+>
+> Vielen Dank im Voraus.
+>
+> Mit freundlichen Grüßen
+> [Name]
+
+日本語：そちらの施設に興味があり、見学したいです。[日付]か、別候補の[日付]に見学できますか。
+
+### 3. 待機リストの状況を確認する
+
+**件名：** Rückfrage zum Betreuungsplatz – [Name des Kindes]
+
+> Guten Tag,
+>
+> wir haben am [Datum] eine Anfrage für einen Betreuungsplatz gestellt. Wir wollten freundlich nachfragen, ob es inzwischen Neuigkeiten gibt und ob Sie noch Informationen von uns benötigen.
+>
+> Vielen Dank für Ihre Hilfe.
+>
+> Mit freundlichen Grüßen
+> [Name]
+
+日本語：[日付]に保育枠を問い合わせました。その後の状況や、追加で必要な情報があるか確認したいです。
+
+### 4. 学校への登録に必要な書類を尋ねる
+
+**件名：** Informationen zur Schulanmeldung
+
+> Sehr geehrte Damen und Herren,
+>
+> wir möchten uns über die Anmeldung unseres Kindes an einer Schule informieren. Könnten Sie uns bitte mitteilen, an welche Stelle wir uns wenden müssen und welche Unterlagen erforderlich sind?
+>
+> Vielen Dank im Voraus.
+>
+> Mit freundlichen Grüßen
+> [Name]
+
+日本語：子どもの学校への登録方法を知りたいです。連絡先と必要書類を教えていただけますか。
+
+## 用件別の単語
+
+| ドイツ語 | 日本語 |
+| --- | --- |
+| der Betreuungsplatz | 保育枠 |
+| die Warteliste | 待機リスト |
+| die Eingewöhnung | 慣らし保育 |
+| die Betreuungszeit | 預かり時間 |
+| die Anmeldung | 申し込み・登録 |
+| die Zusage | 受入れ決定・承諾 |
+| die Absage | 断り・取り消し |
+| die Unterlagen | 必要書類・資料 |
+| das Schulsekretariat | 学校の事務室 |
+
+## 送信前チェック
+
+- [月・年]、開始時の子どもの年齢、希望時間を具体的に記入する。
+- 希望する保育形態や対象施設で必要な申込手順を確認する。
+- 見学希望であれば候補日を二つ程度挙げる。
+- 施設の指示に沿って必要情報だけを送る。
+
+## 関連記事
+
+- [NRWでKitaと保育ママを探す方法](/germany/ja/living/kita-u3-tagesmutter-guide/)
+- [子育て・育児で使うドイツ語](/germany/ja/learn-german/parenting-phrases/)
+- [職場のメールで使うドイツ語](/germany/ja/learn-german/work-email-phrases/)

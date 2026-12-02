@@ -9,7 +9,7 @@ tags: ["電気", "インターネット", "引っ越し", "解約", "Zählerstan
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-08-01"
+updated_at: "2026-12-02"
 last_verified: "2026-08-01"
 canonical_url: "/germany/ja/learn-german/utilities-internet-contract-phrases/"
 image_alt: "新居の電気メーター番号とインターネット契約書を見ながらカスタマーサービスへ電話する様子"
@@ -135,6 +135,20 @@ ZählernummerとZählerstandは似ています。
 - `Bis wann soll die Störung behoben sein?`（いつまでに復旧する予定ですか）
 - `Wie kann ich die Geschwindigkeit offiziell messen?`（速度を正式に測定するにはどうしますか）
 - `Gibt es für die Ausfallzeit eine Ersatzlösung?`（停止期間の代替手段はありますか）
+
+## 実践会話：インターネット障害をサポートへ連絡する
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Tag. Seit gestern funktioniert mein Internetanschluss nicht mehr. | こんにちは。昨日からインターネットが使えなくなりました。 |
+| サポート担当者 | Können Sie mir sagen, welche Leuchten am Router blinken? | ルーターのどのランプが点滅しているか教えていただけますか。 |
+| 自分 | Die Internet-Leuchte blinkt rot. Ich habe den Router bereits neu gestartet. | インターネットのランプが赤く点滅しています。ルーターはすでに再起動しました。 |
+| サポート担当者 | Ich prüfe, ob in Ihrer Region eine Störung vorliegt. | お住まいの地域で障害が起きているか確認します。 |
+| 自分 | Vielen Dank. Könnten Sie mir bitte die Störungsnummer nennen? | ありがとうございます。障害受付番号を教えていただけますか。 |
+| サポート担当者 | Die Nummer lautet [Nummer]. | 番号は[番号]です。 |
+| 自分 | Wie erfahre ich, wann die Störung behoben ist? | 障害が解消したことをどうやって知ることができますか。 |
+
+会話例は架空のものです。端末の特定や本人確認は契約会社の公式サポートの案内に従いましょう。
 
 ## 引っ越し：契約を移すか終了するか
 

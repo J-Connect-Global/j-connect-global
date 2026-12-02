@@ -134,6 +134,7 @@
     bookmarks = readBookmarks();
     if (bookmarks.has(url)) bookmarks.delete(url); else bookmarks.add(url);
     writeStorage('jconnectLivingSavedArticles', JSON.stringify([...bookmarks])); show();
+    window.dispatchEvent(new Event('jcr-personal-changed'));
   });
   more.addEventListener('click', () => {
     const previous = new Set([...grid.children].filter(node => !node.hidden));
@@ -144,6 +145,10 @@
   narrow.addEventListener('change', () => { limit = pageSize(); show(); });
   window.addEventListener('pageshow', () => { bookmarks = readBookmarks(); readLocation(); show(); });
   window.addEventListener('storage', event => { if (event.key === 'jconnectLivingSavedArticles') { bookmarks = readBookmarks(); show(); } });
+  window.addEventListener('jcr-personal-changed', () => {
+    const stored = readBookmarks();
+    if (stored.size !== bookmarks.size || [...stored].some(url => !bookmarks.has(url))) { bookmarks = stored; show(); }
+  });
   window.addEventListener('popstate', () => { readLocation(); show(); });
   readLocation(); show();
 })();

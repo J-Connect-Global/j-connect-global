@@ -133,3 +133,122 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 .life-guide [data-view="compact"] .life-card-copy h3 { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:.96rem; }
 .life-guide [data-view="compact"] .life-save { top:50%; transform:translateY(-50%); right:2px; }
 @media (max-width:759px) { .life-switch button { font-size:.8rem; padding-inline:4px; } }
+
+/* Purpose-based entry cards: independent guide and article links, consistent media. */
+.life-guide .living-route-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px;
+  align-items:stretch;
+}
+.life-guide .living-route-card {
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  min-width:0;
+  gap:0;
+  padding:0;
+  border:1px solid var(--life-line);
+  border-radius:12px;
+  overflow:hidden;
+  background:var(--life-paper);
+  box-shadow:0 3px 12px rgba(17,27,56,.06);
+  transition:box-shadow .18s ease,border-color .18s ease;
+}
+.life-guide .living-route-card:hover,
+.life-guide .living-route-card:focus-within {
+  border-color:var(--life-blue);
+  box-shadow:0 6px 18px rgba(17,27,56,.12);
+}
+.life-guide .living-route-main {
+  display:block;
+  color:inherit;
+  text-decoration:none;
+}
+.life-guide .living-route-main::after {
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:0;
+  border-radius:12px;
+}
+.life-guide .living-route-main:focus-visible { outline:none; }
+.life-guide .living-route-main:focus-visible::after {
+  outline:3px solid var(--life-blue);
+  outline-offset:-3px;
+}
+.life-guide .living-route-media {
+  display:block;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  background:var(--life-soft);
+}
+.life-guide .living-route-media img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .28s ease;
+}
+.life-guide .living-route-main:hover .living-route-media img { transform:scale(1.035); }
+.life-guide .living-route-copy { padding:13px 15px 11px; }
+.life-guide .living-route-copy h3 {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  color:var(--life-ink);
+  font-size:1.13rem;
+  line-height:1.42;
+  letter-spacing:-.02em;
+}
+.life-guide .living-route-arrow { color:var(--life-blue); flex:none; font-size:1.25rem; }
+.life-guide .living-route-copy p {
+  margin-top:5px;
+  color:var(--life-muted);
+  font-size:.86rem;
+  line-height:1.55;
+}
+.life-guide .living-route-articles {
+  margin:auto 14px 0;
+  padding:0 0 7px;
+  border-top:1px solid var(--life-line);
+  list-style:none;
+}
+.life-guide .living-route-articles li + li { border-top:1px solid var(--life-line); }
+.life-guide .living-route-articles a {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:relative;
+  z-index:2;
+  gap:8px;
+  padding:8px 0;
+  min-height:40px;
+  color:var(--life-ink);
+  font-size:.84rem;
+  font-weight:650;
+  line-height:1.45;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+}
+.life-guide .living-route-articles a span { flex:none; font-size:1.25rem; color:var(--life-muted); }
+.life-guide .living-route-articles a:hover,
+.life-guide .living-route-articles a:focus-visible { color:var(--life-blue); text-decoration:underline; text-underline-offset:3px; }
+@media (max-width:1119px) {
+  .life-guide .living-route-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:599px) {
+  .life-guide .living-route-grid { grid-template-columns:1fr; gap:12px; }
+  .life-guide .living-route-main { display:grid; grid-template-columns:38% minmax(0,1fr); align-items:center; }
+  .life-guide .living-route-media { height:100%; min-height:106px; aspect-ratio:auto; }
+  .life-guide .living-route-copy { padding:11px 12px; }
+  .life-guide .living-route-copy h3 { font-size:1.05rem; }
+  .life-guide .living-route-copy p { font-size:.82rem; }
+  .life-guide .living-route-articles { margin:0 12px; padding-bottom:4px; }
+  .life-guide .living-route-articles a { min-height:44px; font-size:.86rem; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .life-guide .living-route-card,
+  .life-guide .living-route-media img { transition:none; }
+}

@@ -49,7 +49,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![旧市街の赤レンガの城壁と再建された家並み](/assets/images/living/barbican-walls-houses-editorial-photo.webp "旧市街の赤レンガの城壁と再建された家並み（撮影：J-Connect編集部）")
 
-![旧市街の王宮周辺と教会の塔](/assets/images/living/castle-square-approach-editorial-photo.webp "旧市街の王宮周辺と教会の塔（撮影：J-Connect編集部）")
+![旧市街の王宮周辺と教会の塔](/assets/images/living/castle-square-approach-editorial-photo.webp "旧市街の王宮周辺と教会の塔（2023年撮影）（撮影：J-Connect編集部）")
 
 ## 二つの蜂起を混同しない
 
@@ -85,7 +85,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![青空にそびえるワルシャワの文化科学宮殿](/assets/images/living/warsaw-palace-culture-science-editorial-photo.webp "ワルシャワの文化科学宮殿（撮影：J-Connect編集部）")
 
-![ワルシャワ中心街の現代的な高層建築群](/assets/images/living/modern-skyscrapers-center-editorial-photo.webp "ワルシャワ中心街の現代的な高層建築群（撮影：J-Connect編集部）")
+![ワルシャワ中心街の現代的な高層建築群](/assets/images/living/modern-skyscrapers-center-editorial-photo.webp "ワルシャワ中心街の現代的な高層建築群（2023年撮影）（撮影：J-Connect編集部）")
 
 ## ヴィスワ川で今のワルシャワへ戻る
 
@@ -95,7 +95,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 夏は市民が集まり、散歩、音楽、会話を楽しみます。川は破壊と再建の歴史から離れ、現在の生活を感じる場所です。同時に増水や季節変化へ応答する自然空間でもあり、都市がすべてを固定できないことを思い出させます。
 
-![ヴィスワ川越しに眺めるワルシャワの市街地](/assets/images/living/vistula-riverbank-city-editorial-photo.webp "ヴィスワ川越しに眺めるワルシャワの市街地（撮影：J-Connect編集部）")
+![ヴィスワ川越しに眺めるワルシャワの市街地](/assets/images/living/vistula-riverbank-city-editorial-photo.webp "ヴィスワ川越しに眺めるワルシャワの市街地（2023年撮影）（撮影：J-Connect編集部）")
 
 ## 一泊二日なら、再建と記憶に分ける
 

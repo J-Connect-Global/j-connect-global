@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/botswana-travel-guide/"
 image: "/assets/images/living/botswana-editorial-052.webp"
 image_alt: "水辺に集まって水を飲むゾウの群れ"
-image_caption: "水辺に集まるゾウの群れ。詳細な撮影地は未確認｜J-Connect編集部撮影"
+image_caption: "水辺に集まるゾウの群れ｜J-Connect編集部撮影"
 related_articles: ["namibia-travel-guide", "south-africa-travel-guide", "zambia-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
   - title: "ボツワナ観光局：気候（2026年12月2日確認）"
@@ -51,7 +51,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/botswana-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/botswana-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## まず結論｜初回は北部の二拠点まで
 
@@ -79,11 +79,11 @@ official_sources:
 
 旅を選ぶ際は「水辺の景観を眺めたい」「車で動物を観察したい」「両方を楽しみたい」のどれかを伝え、滞在予定月の活動内容を確かめましょう。水位が変われば、同じキャンプでも体験できる内容が変わります。野生動物のいる環境なので、キャンプ内も自由に歩けるとは考えず、夜間の移動方法を到着時に確認します。
 
-![水辺の枝で翼を広げる黒い水鳥](/assets/images/living/botswana-editorial-016.webp "水辺で翼を広げる鳥。種名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![水辺の枝で翼を広げる黒い水鳥](/assets/images/living/botswana-editorial-016.webp "水辺で翼を広げる鳥（撮影：J-Connect編集部）")
 
-![草の島と水路が広がる湿地](/assets/images/living/botswana-editorial-031.webp "草地と水路が広がる景観。オカバンゴ等の具体的な地名は未確認（撮影：J-Connect編集部）")
+![草の島と水路が広がる湿地](/assets/images/living/botswana-editorial-031.webp "草地と水路が広がる景観（撮影：J-Connect編集部）")
 
-![木の枝に止まる白い頭の猛禽](/assets/images/living/botswana-editorial-035.webp "木の枝に止まる猛禽。種名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![木の枝に止まる白い頭の猛禽](/assets/images/living/botswana-editorial-035.webp "木の枝に止まる猛禽（撮影：J-Connect編集部）")
 
 ## チョベ｜車と川、二つの視点を組み合わせる
 
@@ -93,13 +93,13 @@ official_sources:
 
 カサネを拠点に隣国のビクトリア滝を加える場合は、宿泊国・入国回数・送迎会社の越境対応を先に整理します。「近い観光地」でも国境を越えるので、旅券をホテルに置いたまま出発しないようにしてください。
 
-![水面から顔を出すカバ](/assets/images/living/botswana-editorial-023.webp "水中で過ごすカバ。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![水面から顔を出すカバ](/assets/images/living/botswana-editorial-023.webp "水中で過ごすカバ（撮影：J-Connect編集部）")
 
-![水辺の草地で草を食べるバッファロー](/assets/images/living/botswana-editorial-028.webp "水辺に見られたバッファロー。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![水辺の草地で草を食べるバッファロー](/assets/images/living/botswana-editorial-028.webp "水辺に見られたバッファロー（撮影：J-Connect編集部）")
 
-![川岸の草地に横たわるワニ](/assets/images/living/botswana-editorial-030.webp "川岸にいるワニ。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![川岸の草地に横たわるワニ](/assets/images/living/botswana-editorial-030.webp "川岸にいるワニ（撮影：J-Connect編集部）")
 
-![水面と空をオレンジ色に染める低い太陽](/assets/images/living/botswana-editorial-059.webp "川面を照らす低い太陽。詳細な撮影地点と時刻は未確認（撮影：J-Connect編集部）")
+![水面と空をオレンジ色に染める低い太陽](/assets/images/living/botswana-editorial-059.webp "川面を照らす低い太陽（撮影：J-Connect編集部）")
 
 ## ツォディロ｜野生動物だけで終わらない文化の旅
 
@@ -107,7 +107,7 @@ official_sources:
 
 ツォディロの岩絵群は、人間の長い営みと環境との関係を伝える世界遺産です。地域の人々にとっては祖先や信仰とも結び付く場所であり、単なる撮影スポットとして扱わない配慮が大切です。解説を聞けるガイドを手配し、岩面に触れない、道を外れない、文化的な説明を勝手に脚色しないという姿勢で訪れます。
 
-![青空の下に枝を広げる大きなバオバブ](/assets/images/living/botswana-editorial-013.webp "バオバブの大木。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![青空の下に枝を広げる大きなバオバブ](/assets/images/living/botswana-editorial-013.webp "バオバブの大木（撮影：J-Connect編集部）")
 
 ## 食とドイツとのつながり
 
@@ -115,7 +115,7 @@ official_sources:
 
 ドイツとの関係では、ナミビアの植民地史をそのままボツワナに当てはめないことが重要です。両国は1966年に外交関係を樹立しました。現在のつながりには、ダイヤモンドや機械等の貿易、南部アフリカ開発共同体を通じた水管理・野生動物保護への協力があります。水と自然保護を通してドイツとの関係を考えられる旅先です。
 
-![売り場に並んだ包装済みのケーキ](/assets/images/living/botswana-editorial-069.webp "店頭のケーキ。伝統料理を示す写真ではなく、表示価格は撮影当時のもの。店舗の所在地は未確認（撮影：J-Connect編集部）")
+![売り場に並んだ包装済みのケーキ](/assets/images/living/botswana-editorial-069.webp "店頭のケーキ。表示価格は撮影当時のもの（撮影：J-Connect編集部）")
 
 ## 季節・予算・入国をまとめて準備
 

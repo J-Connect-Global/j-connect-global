@@ -93,7 +93,7 @@ image_credit: "Wikimedia Commons / Basotxerri / CC BY-SA 4.0"
 
 デュッセルドルフのクリスマスマーケットは「[デュッセルドルフのクリスマスマーケット2026](/germany/ja/events/christmas-markets-duesseldorf/)」で、ドイツワインの産地は「[ドイツワインは「白」の国？](/germany/ja/events/columns/german-wine-regions-guide/)」で紹介しています。寒い夜、シナモンの香りの1杯を手に、ドイツの冬の広場を歩いてみてください。
 
-![冬の温かい飲み物に使われる赤いマグカップの一例](/assets/images/events/winter-red-mug-example-editorial-photo.webp "冬の温かい飲み物に使われる赤いマグカップの一例（撮影地・飲料の種類未確定）（撮影：J-Connect編集部）")
+![冬の温かい飲み物に使われる赤いマグカップの一例](/assets/images/events/winter-red-mug-example-editorial-photo.webp "冬の温かい飲み物に使われる赤いマグカップの一例（撮影：J-Connect編集部）")
 
 ## 参考情報（2026年10月29日参照）
 

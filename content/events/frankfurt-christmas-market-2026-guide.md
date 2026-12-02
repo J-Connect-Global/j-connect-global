@@ -59,7 +59,7 @@ image_credit: "Wikimedia Commons / Matti Blume / CC BY-SA 4.0"
 
 レーマーベルク広場に面した旧ニコライ教会では、塔の上から金管楽器の奏者がクリスマスの曲を吹く習慣があります。2026年の開幕日の演奏は、観光局の開幕プログラムでは18時15分から。その後の毎週水曜・土曜は18時からと案内されています。冷えた空気の中、広場の上から響く音を聞きながらグリューワインを手にする時間は、この市ならではの体験です。グリューワインの決まりごとは[グリューワインのコラム](/germany/ja/events/columns/gluehwein-christmas-market-guide/)で紹介しています。
 
-![クリスマスマーケット会場となるレーマーベルク広場の平常時の風景](/assets/images/events/roemerberg-daytime-editorial-photo.webp "クリスマスマーケット会場となるレーマーベルク広場の平常時の風景（撮影：J-Connect編集部）")
+![クリスマスマーケット会場となるレーマーベルク広場の平常時の風景](/assets/images/events/roemerberg-daytime-editorial-photo.webp "クリスマスマーケット会場となるレーマーベルク広場の平常時の風景（2024年撮影）（撮影：J-Connect編集部）")
 
 ## 名物は、銀行家の名前がついた焼き菓子
 

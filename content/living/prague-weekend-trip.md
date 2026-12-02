@@ -63,7 +63,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 すべての有料区域を回るより、大聖堂、旧王宮、修道院など関心を一つ決めます。建物間の広場や眺望からは、城が丘の上で市民都市を見下ろす配置も理解できます。
 
-![川向こうからプラハ城と赤い屋根の旧市街を望む](/assets/images/living/prague-castle-city-panorama-editorial-photo.webp "ヴルタヴァ川の向こうに広がるプラハ城周辺（撮影：J-Connect編集部）")
+![川向こうからプラハ城と赤い屋根の旧市街を望む](/assets/images/living/prague-castle-city-panorama-editorial-photo.webp "ヴルタヴァ川の向こうに広がるプラハ城周辺（2013年撮影）（撮影：J-Connect編集部）")
 
 ![聖ヴィート大聖堂の彫刻のある正面とバラ窓](/assets/images/living/prague-st-vitus-cathedral-editorial-photo.webp "プラハ城内の聖ヴィート大聖堂（撮影：J-Connect編集部）")
 

@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/zimbabwe-travel-guide/"
 image: "/assets/images/living/zimbabwe-editorial-023.webp"
 image_alt: "幅広い崖から落ちる滝と水煙にかかる虹"
-image_caption: "ビクトリアの滝の水流。撮影時の眺めであり、現在の水量を示すものではない｜J-Connect編集部撮影"
+image_caption: "ビクトリアの滝の水流｜J-Connect編集部撮影"
 related_articles: ["zambia-travel-guide", "south-africa-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
   - title: "日本外務省（2026年12月2日確認）"
@@ -47,7 +47,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/zimbabwe-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/zimbabwe-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 目的別の組み方
 
@@ -74,13 +74,13 @@ official_sources:
 
 両国側を巡る場合は、橋を渡ること自体が出入国を伴う可能性があるため、取得する査証の入国回数と、戻る国の条件を確認しましょう。展望地点ごとに濡れ方や足元が異なります。カメラの防水、転びにくい靴、体調に合わせた散策を優先します。
 
-![滝の水煙の中で峡谷にかかる虹](/assets/images/living/zimbabwe-editorial-014.webp "ビクトリアの滝の水煙と虹。厳密な撮影地点は未確認（撮影：J-Connect編集部）")
+![滝の水煙の中で峡谷にかかる虹](/assets/images/living/zimbabwe-editorial-014.webp "ビクトリアの滝の水煙と虹（撮影：J-Connect編集部）")
 
-![露出した岩壁を何本もの水流が流れ落ちる滝](/assets/images/living/zimbabwe-editorial-027.webp "ビクトリアの滝の岩壁と水流。撮影日・季節は未確認（撮影：J-Connect編集部）")
+![露出した岩壁を何本もの水流が流れ落ちる滝](/assets/images/living/zimbabwe-editorial-027.webp "ビクトリアの滝の岩壁と水流（撮影：J-Connect編集部）")
 
-![深い峡谷をまたぐビクトリアフォールズ橋](/assets/images/living/zimbabwe-editorial-036.webp "ビクトリアフォールズ橋。厳密な撮影地点は未確認（撮影：J-Connect編集部）")
+![深い峡谷をまたぐビクトリアフォールズ橋](/assets/images/living/zimbabwe-editorial-036.webp "ビクトリアフォールズ橋（撮影：J-Connect編集部）")
 
-![水煙と樹木のシルエットを照らす低い太陽](/assets/images/living/zimbabwe-editorial-041.webp "水煙を照らす光。日の出・日没の別と撮影時刻は未確認（撮影：J-Connect編集部）")
+![水煙と樹木のシルエットを照らす低い太陽](/assets/images/living/zimbabwe-editorial-041.webp "水煙を照らす光（撮影：J-Connect編集部）")
 
 ## グレート・ジンバブエ｜石造都市が伝える歴史
 
@@ -104,7 +104,7 @@ official_sources:
 
 ドイツとジンバブエの関係では、ハラレとミュンヘンの都市間交流、ドイツ語教育や文化交流が身近な接点です。1998年の文化協定があり、自然保護については南部アフリカの地域協力を通じた支援も行われています。歴史的な関係には政治的緊張も含まれるため、単純に「友好国」とだけまとめず、文化と社会の両面を見たいところです。
 
-![白米と豆と野菜の料理が並ぶ食卓](/assets/images/living/zimbabwe-editorial-050.webp "白米と豆・野菜の料理。伝統料理名や調理者は未確認（撮影：J-Connect編集部）")
+![白米と豆と野菜の料理が並ぶ食卓](/assets/images/living/zimbabwe-editorial-050.webp "白米と豆・野菜の料理（撮影：J-Connect編集部）")
 
 ## 7日間の西部モデルと費用
 
@@ -112,13 +112,13 @@ official_sources:
 
 **1人分の仮計算**として、航空券1,100€、町のホテル3泊×90€、サファリ3泊×300€、送迎・食事・入場等330€なら2,600€です。予約相場を保証する数字ではありません。現地通貨・米ドルのどちらで請求されるか、カード手数料、釣り銭、取消条件まで見積書で確認します。過去の通貨情報だけを見て現金を大量に用意するのは避け、宿泊施設の最新支払案内に従います。
 
-![岩と草の島が点在する幅広い川](/assets/images/living/zimbabwe-editorial-005.webp "岩が点在する水辺。河川名と厳密な撮影地点は未確認（撮影：J-Connect編集部）")
+![岩と草の島が点在する幅広い川](/assets/images/living/zimbabwe-editorial-005.webp "岩が点在する水辺（撮影：J-Connect編集部）")
 
-![太い幹と枝を持つビッグツリーのバオバブ](/assets/images/living/zimbabwe-editorial-007.webp "案内板に「THE BIG TREE」「BAOBAB」と記載された大木。所在地の詳細は未確認（撮影：J-Connect編集部）")
+![太い幹と枝を持つビッグツリーのバオバブ](/assets/images/living/zimbabwe-editorial-007.webp "案内板に「THE BIG TREE」「BAOBAB」と記載された大木（撮影：J-Connect編集部）")
 
-![青空を背景に咲く黄色い花](/assets/images/living/zimbabwe-editorial-010.webp "黄色い花を咲かせた木。種名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![青空を背景に咲く黄色い花](/assets/images/living/zimbabwe-editorial-010.webp "黄色い花を咲かせた木（撮影：J-Connect編集部）")
 
-![乾いた草むらに立つ茶色いアンテロープ](/assets/images/living/zimbabwe-editorial-049.webp "草むらのアンテロープ。種名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![乾いた草むらに立つ茶色いアンテロープ](/assets/images/living/zimbabwe-editorial-049.webp "草むらのアンテロープ（撮影：J-Connect編集部）")
 
 ## 査証・安全・季節で見落としたくないこと
 

@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/egypt-travel-guide/"
 image: "/assets/images/living/egypt-editorial-031.webp"
 image_alt: "砂地の道の向こうに並ぶギザのピラミッド群"
-image_caption: "砂地の道の向こうに並ぶギザのピラミッド群｜J-Connect編集部撮影"
+image_caption: "砂地の道の向こうに並ぶギザのピラミッド群（2026年撮影）｜J-Connect編集部撮影"
 related_articles: ["turkey-travel-guide", "kenya-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
   - title: "日本外務省：エジプト危険情報（2026年9月11日更新）（2026年12月2日確認）"
@@ -59,7 +59,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/egypt-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/egypt-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## まず結論｜遺跡巡りと海辺の滞在は別プランから考える
 
@@ -94,19 +94,19 @@ Lufthansaの公式案内では、フランクフルト（FRA）〜カイロ（CA
 
 古いガイド本に載る展示品が今も同じ館にあるとは限りません。大エジプト博物館、タハリール広場のエジプト考古学博物館、NMECは別施設なので、予約する館名と場所を照合してください。撮影禁止の展示室やフラッシュ・三脚の制限にも注意し、案内表示と職員の指示に従いましょう。
 
-![ピラミッドの表面を構成する大きな石材](/assets/images/living/egypt-editorial-014.webp "ピラミッドの表面を構成する大きな石材（撮影：J-Connect編集部）")
+![ピラミッドの表面を構成する大きな石材](/assets/images/living/egypt-editorial-014.webp "ピラミッドの表面を構成する大きな石材（2026年撮影）（撮影：J-Connect編集部）")
 
-![青空を背景に見上げるギザのピラミッド](/assets/images/living/egypt-editorial-015.webp "青空を背景に見上げるギザのピラミッド（撮影：J-Connect編集部）")
+![青空を背景に見上げるギザのピラミッド](/assets/images/living/egypt-editorial-015.webp "青空を背景に見上げるギザのピラミッド（2026年撮影）（撮影：J-Connect編集部）")
 
-![太陽を背にしたピラミッドの稜線](/assets/images/living/egypt-editorial-019.webp "太陽を背にしたピラミッドの稜線（撮影：J-Connect編集部）")
+![太陽を背にしたピラミッドの稜線](/assets/images/living/egypt-editorial-019.webp "太陽を背にしたピラミッドの稜線（2026年撮影）（撮影：J-Connect編集部）")
 
-![手前の石積みと奥のピラミッド](/assets/images/living/egypt-editorial-036.webp "手前の石積みと奥のピラミッド（撮影：J-Connect編集部）")
+![手前の石積みと奥のピラミッド](/assets/images/living/egypt-editorial-036.webp "手前の石積みと奥のピラミッド（2026年撮影）（撮影：J-Connect編集部）")
 
-![青空にそびえるカイロ・タワー](/assets/images/living/egypt-editorial-125.webp "青空にそびえるカイロ・タワー（撮影：J-Connect編集部）")
+![青空にそびえるカイロ・タワー](/assets/images/living/egypt-editorial-125.webp "青空にそびえるカイロ・タワー（2026年撮影）（撮影：J-Connect編集部）")
 
-![遠くまで建物が密集するカイロの市街地](/assets/images/living/egypt-editorial-146.webp "遠くまで建物が密集するカイロの市街地（撮影：J-Connect編集部）")
+![遠くまで建物が密集するカイロの市街地](/assets/images/living/egypt-editorial-146.webp "遠くまで建物が密集するカイロの市街地（2026年撮影）（撮影：J-Connect編集部）")
 
-![カイロの市街地を背景にしたモスクのドームとミナレット](/assets/images/living/egypt-editorial-148.webp "カイロの市街地を背景にしたモスクのドームとミナレット（撮影：J-Connect編集部）")
+![カイロの市街地を背景にしたモスクのドームとミナレット](/assets/images/living/egypt-editorial-148.webp "カイロの市街地を背景にしたモスクのドームとミナレット（2026年撮影）（撮影：J-Connect編集部）")
 
 ## ルクソール｜東岸と西岸で見学日を分ける
 
@@ -132,9 +132,9 @@ Lufthansaの公式案内では、フランクフルト（FRA）〜カイロ（CA
 
 日中の見学を短く区切り、屋内施設や休憩と組み合わせます。海辺の服装をそのまま宗教施設に持ち込まず、肩や脚を覆う服を用意しましょう。ラマダンなどの時期は施設や食事の時間が通常と異なる場合があるため、旅行日が決まってから再確認します。
 
-![夕暮れの水面に映るピラミッドと建物の明かり](/assets/images/living/egypt-editorial-050.webp "夕暮れの水面に映るピラミッドと建物の明かり（撮影：J-Connect編集部）")
+![夕暮れの水面に映るピラミッドと建物の明かり](/assets/images/living/egypt-editorial-050.webp "夕暮れの水面に映るピラミッドと建物の明かり（2026年撮影）（撮影：J-Connect編集部）")
 
-![屋外席の向こうに見えるギザのピラミッド群](/assets/images/living/egypt-editorial-059.webp "屋外席の向こうに見えるギザのピラミッド群（撮影：J-Connect編集部）")
+![屋外席の向こうに見えるギザのピラミッド群](/assets/images/living/egypt-editorial-059.webp "屋外席の向こうに見えるギザのピラミッド群（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 現地交通とモデルコース
 
@@ -142,7 +142,7 @@ Lufthansaの公式案内では、フランクフルト（FRA）〜カイロ（CA
 
 **8日間の編集部案**は、1日目カイロ到着、2日目ギザ、3日目博物館と街の歴史、4日目ルクソールへ移動、5日目東岸、6日目西岸、7日目国際線出発地へ移動、8日目帰国。アスワンを加える場合は2〜4日延ばし、ルクソールとアスワンのどちらにも十分な見学日を置きます。実際の便・列車に合わせて組み直してください。
 
-![夜の川沿いに並ぶ明かりと遊歩道](/assets/images/living/egypt-editorial-190.webp "夜の川沿いに並ぶ明かりと遊歩道。エジプトで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![夜の川沿いに並ぶ明かりと遊歩道](/assets/images/living/egypt-editorial-190.webp "夜の川沿いに並ぶ明かりと遊歩道。エジプトで撮影（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 費用の考え方｜追加券と専用車を忘れない
 

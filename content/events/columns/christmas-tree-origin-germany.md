@@ -87,7 +87,7 @@ image_credit: "Wikimedia Commons / Kora27 / CC BY-SA 4.0"
 
 ![ドイツで毎年飾られるクリスマスツリー約2,300万〜2,500万本、ノルドマンもみの割合約75〜80%、2024年の輸入180万本（デンマーク産83%）、国内の栽培農家3,310軒を示した図](/assets/images/events/christmas-tree-germany-numbers.svg "図解：J-Connect。ドイツ森林保護協会と連邦統計局の資料に基づく（2026年10月27日参照）。")
 
-![イルミネーションで飾られたクリスマスツリーの一例](/assets/images/events/illuminated-tree-example-editorial-photo.webp "イルミネーションで飾られたクリスマスツリーの一例（撮影地未確定）（撮影：J-Connect編集部）")
+![イルミネーションで飾られたクリスマスツリーの一例](/assets/images/events/illuminated-tree-example-editorial-photo.webp "イルミネーションで飾られたクリスマスツリーの一例（2022年撮影）（撮影：J-Connect編集部）")
 
 ## ツリーを選ぶときのヒント
 

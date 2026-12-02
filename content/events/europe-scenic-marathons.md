@@ -441,7 +441,7 @@ RunCzechのRunners IDを作り、個人フルを選択。ユーロ・チェコ�
 
 [大会公式・料金とキャンセル待ち](https://www.vienna-marathon.com/index.html?go=marathon) ／ [2027年公式コース図と高低図（PDF）](https://www.vienna-marathon.com/var/upload/public/2027/VCM-Streckenplaene_2027_SO_v1.pdf) ／ [空港鉄道案内](https://viennaairport.com/en/passengers/arrival__parking/s-bahn__suburban_railway)
 
-![ウィーンのシェーンブルン宮殿の正面と前庭](/assets/images/events/vienna-schoenbrunn-palace-editorial-photo.webp "開催都市ウィーンのシェーンブルン宮殿。通常の観光時の風景（撮影：J-Connect編集部）")
+![ウィーンのシェーンブルン宮殿の正面と前庭](/assets/images/events/vienna-schoenbrunn-palace-editorial-photo.webp "開催都市ウィーンのシェーンブルン宮殿。通常の観光時の風景（2013年撮影）（撮影：J-Connect編集部）")
 
 ### ヴェネツィアマラソン
 
@@ -505,7 +505,7 @@ RunCzechのRunners IDを作り、個人フルを選択。ユーロ・チェコ�
 
 [大会要項・料金・関門](https://stockholmmarathon.se/eng/eng-lopare/) ／ [公式受付状況](https://stockholmmarathon.se/eng/) ／ [前年のコース](https://stockholmmarathon.se/start/banan/)
 
-![ストックホルムの旧市街ガムラスタンの色彩豊かな建物](/assets/images/events/stockholm-gamla-stan-square-editorial-photo.webp "開催都市ストックホルムの旧市街。通常の観光時の風景（撮影：J-Connect編集部）")
+![ストックホルムの旧市街ガムラスタンの色彩豊かな建物](/assets/images/events/stockholm-gamla-stan-square-editorial-photo.webp "開催都市ストックホルムの旧市街。通常の観光時の風景（2017年撮影）（撮影：J-Connect編集部）")
 
 ### レイキャビクマラソン
 

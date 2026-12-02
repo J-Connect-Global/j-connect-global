@@ -76,7 +76,13 @@ for (const article of articles) {
     const countryMap = `/assets/images/living/${slug.replace(/-travel-guide$/, '')}-route-overview.svg`;
     assert(article.body.includes(countryMap), `${slug}: country overview map missing`);
     assert(fs.existsSync(path.join(root, normalizeRepoPath(countryMap))), `${slug}: country overview map asset missing`);
-    assert(article.body.includes('縮尺不同') && article.body.includes('https://www.google.com/maps/search/'), `${slug}: country overview disclosure or destination map links missing`);
+    assert(article.body.includes('地図データ：Natural Earth') && article.body.includes('https://www.google.com/maps/search/'), `${slug}: country overview source or destination map links missing`);
+    const countrySvg = read(normalizeRepoPath(countryMap));
+    assert(/<title\b[^>]*>[^<]+<\/title>/i.test(countrySvg) && /<desc\b[^>]*>[^<]+<\/desc>/i.test(countrySvg), `${slug}: country map must have accessible title and description`);
+    assert(countrySvg.includes('Natural Earth') && /<path data-country-outline="true" d="[^"]{100,}"/.test(countrySvg), `${slug}: country map must include a sourced geographic outline`);
+    assert(!/<script\b|<foreignObject\b|\b(?:href|xlink:href)=["']https?:|data:image|base64/i.test(countrySvg), `${slug}: country map contains prohibited active or external content`);
+    const editorialPhotos = new Set([...article.markdown.matchAll(/\/assets\/images\/living\/[^\s)"\n]*editorial[^\s)"\n]*\.webp/g)].map(match => match[0]));
+    assert(editorialPhotos.size === 0 || editorialPhotos.size >= 10, `${slug}: expected at least ten distinct editorial photographs, found ${editorialPhotos.size}`);
     assert(article.body.indexOf(countryMap) / article.body.length <= 0.25, `${slug}: country overview must be near the start`);
   }
   const route = routesBySlug.get(slug);

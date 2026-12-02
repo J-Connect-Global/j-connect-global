@@ -77,9 +77,9 @@ official_sources:
 
 **大人4人以上なら Ulrich Langguth。** Rissbacherstraße 1, 56841 Traben-Trarbach。築100年以上のセラーを見学する約90分の試飲で、子どもにはブドウジュースを無料で用意しています。大人4人が最低人数なので、大人2人と子ども2人なら別の枠を相談してください。公式ページ内で試飲料金の表示が分かれているため、希望日と人数を添え、info@weingut-langguth.deから総額の返信をもらって予約しましょう。[醸造所の家族向け案内・連絡先](https://weingut-langguth.de/kontakt/)
 
-![モーゼル川とコッヘムの町を見下ろす葡萄畑](/assets/images/events/moselle-vineyard-cochem-editorial-photo.webp "コッヘム周辺のモーゼル川と葡萄畑の景観（撮影：J-Connect編集部）")
+![モーゼル川とコッヘムの町を見下ろす葡萄畑](/assets/images/events/moselle-vineyard-cochem-editorial-photo.webp "コッヘム周辺のモーゼル川と葡萄畑の景観（2025年撮影）（撮影：J-Connect編集部）")
 
-![コッヘムの城の麓に広がるぶどう畑](/assets/images/events/moselle-reichsburg-vines-editorial-photo.webp "コッヘムの城の麓に広がるぶどう畑（撮影：J-Connect編集部）")
+![コッヘムの城の麓に広がるぶどう畑](/assets/images/events/moselle-reichsburg-vines-editorial-photo.webp "コッヘムの城の麓に広がるぶどう畑（2025年撮影）（撮影：J-Connect編集部）")
 
 ### ブドウを自分で摘みたい人へ
 

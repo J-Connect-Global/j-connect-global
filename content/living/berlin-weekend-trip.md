@@ -55,7 +55,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 建物を「本物の古さ」だけで評価せず、なぜ残され、壊され、復元されたのかを見ることがベルリン理解の入口です。新しい建物にも、過去を隠すのか、引用するのか、対話するのかという選択が刻まれています。
 
-![戦災の跡を伝えるカイザー・ヴィルヘルム記念教会](/assets/images/living/kaiser-wilhelm-memorial-church-editorial-photo.webp "戦災の跡を伝えるカイザー・ヴィルヘルム記念教会（撮影：J-Connect編集部）")
+![戦災の跡を伝えるカイザー・ヴィルヘルム記念教会](/assets/images/living/kaiser-wilhelm-memorial-church-editorial-photo.webp "戦災の跡を伝えるカイザー・ヴィルヘルム記念教会（2023年撮影）（撮影：J-Connect編集部）")
 
 ## 国会議事堂と門が語る国家の変化
 
@@ -65,11 +65,11 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![ブランデンブルク門の柱と頂上のクアドリガ](/assets/images/living/berlin-brandenburg-gate-editorial-photo.webp "ブランデンブルク門の正面（撮影：J-Connect編集部）")
 
-![ベルリン国会議事堂の屋上にあるガラスのドーム](/assets/images/living/berlin-reichstag-glass-dome-editorial-photo.webp "国会議事堂のガラスドーム（撮影：J-Connect編集部）")
+![ベルリン国会議事堂の屋上にあるガラスのドーム](/assets/images/living/berlin-reichstag-glass-dome-editorial-photo.webp "国会議事堂のガラスドーム（2023年撮影）（撮影：J-Connect編集部）")
 
-![国会議事堂の屋上とドイツ国旗](/assets/images/living/reichstag-rooftop-flag-editorial-photo.webp "国会議事堂の屋上とドイツ国旗（撮影：J-Connect編集部）")
+![国会議事堂の屋上とドイツ国旗](/assets/images/living/reichstag-rooftop-flag-editorial-photo.webp "国会議事堂の屋上とドイツ国旗（2023年撮影）（撮影：J-Connect編集部）")
 
-![国会議事堂正面の石柱と外壁](/assets/images/living/reichstag-column-facade-editorial-photo.webp "国会議事堂正面の石柱と外壁（撮影：J-Connect編集部）")
+![国会議事堂正面の石柱と外壁](/assets/images/living/reichstag-column-facade-editorial-photo.webp "国会議事堂正面の石柱と外壁（2023年撮影）（撮影：J-Connect編集部）")
 
 ## 記念碑は「何を覚えるか」を問いかける
 
@@ -95,7 +95,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 一方、壁画で知られる東側の保存区間は、壁崩壊後に芸術家が自由への期待を描いた場所です。二つを比べると、壁が抑圧の装置であると同時に、再統一後の記憶と表現の媒体にもなったことが見えます。
 
-![ベルリンのオーバーバウム橋と走行する黄色い列車](/assets/images/living/berlin-oberbaum-bridge-rail-editorial-photo.webp "シュプレー川に架かるオーバーバウム橋（撮影：J-Connect編集部）")
+![ベルリンのオーバーバウム橋と走行する黄色い列車](/assets/images/living/berlin-oberbaum-bridge-rail-editorial-photo.webp "シュプレー川に架かるオーバーバウム橋（2023年撮影）（撮影：J-Connect編集部）")
 
 ## 現代文化は空白から生まれた
 

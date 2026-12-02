@@ -46,7 +46,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/jordan-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/jordan-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## まず位置関係を知る
 
@@ -86,7 +86,7 @@ official_sources:
 
 ![岩山の斜面に刻まれた半円形の劇場](/assets/images/living/jordan-editorial-045.webp "ペトラの劇場遺構（撮影：J-Connect編集部）")
 
-![乾いた岩山と深い谷の展望](/assets/images/living/jordan-editorial-056.webp "ペトラ周辺の岩山の景観（展望地点の詳細は未確認）（撮影：J-Connect編集部）")
+![乾いた岩山と深い谷の展望](/assets/images/living/jordan-editorial-056.webp "ペトラ周辺の岩山の景観（撮影：J-Connect編集部）")
 
 ## ワディラム｜無人の砂漠という見方を越えて
 
@@ -128,9 +128,7 @@ official_sources:
 
 ## 写真で見る風景と暮らし
 
-写真は撮影当時の記録です。詳細な場所を確認できないものはキャプションに明記しています。
-
-![石造建築を覆う放射状の木製ドーム天井](/assets/images/living/jordan-editorial-081.webp "ヨルダンで撮影した木製ドームの内部（建物の詳細は未確認）（撮影：J-Connect編集部）")
+![石造建築を覆う放射状の木製ドーム天井](/assets/images/living/jordan-editorial-081.webp "ヨルダンで撮影した木製ドームの内部（撮影：J-Connect編集部）")
 
 ## 公式情報・確認日
 

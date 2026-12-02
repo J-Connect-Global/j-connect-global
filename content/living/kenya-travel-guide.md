@@ -16,7 +16,7 @@ canonical_url: "/germany/ja/living/kenya-travel-guide/"
 image: "/assets/images/living/kenya-editorial-006.webp"
 image_alt: "草原を歩く大きなゾウと小さなゾウ"
 image_caption: "草原を歩く大きなゾウと小さなゾウ。ケニアで撮影。詳細な撮影地点は未確認｜J-Connect編集部撮影"
-related_articles: ["namibia-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips"]
+related_articles: ["namibia-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips", "tanzania-travel-guide"]
 official_sources:
   - title: "日本外務省：危険情報（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2025T046.html"

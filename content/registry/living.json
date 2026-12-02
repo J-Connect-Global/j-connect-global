@@ -9332,7 +9332,8 @@
     "related_articles": [
       "kenya-travel-guide",
       "egypt-travel-guide",
-      "duesseldorf-weekend-trips"
+      "duesseldorf-weekend-trips",
+      "botswana-travel-guide"
     ],
     "official_sources": [
       {
@@ -9421,7 +9422,8 @@
     "related_articles": [
       "turkey-travel-guide",
       "georgia-travel-guide",
-      "duesseldorf-weekend-trips"
+      "duesseldorf-weekend-trips",
+      "iran-culture-guide"
     ],
     "official_sources": [
       {
@@ -9510,7 +9512,8 @@
     "related_articles": [
       "namibia-travel-guide",
       "egypt-travel-guide",
-      "duesseldorf-weekend-trips"
+      "duesseldorf-weekend-trips",
+      "tanzania-travel-guide"
     ],
     "official_sources": [
       {
@@ -9607,7 +9610,8 @@
     "related_articles": [
       "armenia-travel-guide",
       "egypt-travel-guide",
-      "duesseldorf-weekend-trips"
+      "duesseldorf-weekend-trips",
+      "iran-culture-guide"
     ],
     "official_sources": [
       {
@@ -9825,7 +9829,10 @@
     "related_articles": [
       "namibia-travel-guide",
       "tanzania-travel-guide",
-      "duesseldorf-weekend-trips"
+      "duesseldorf-weekend-trips",
+      "lesotho-travel-guide",
+      "botswana-travel-guide",
+      "zimbabwe-travel-guide"
     ],
     "official_sources": [
       {
@@ -10237,6 +10244,456 @@
     "markdown_path": "/content/living/jordan-travel-guide.md",
     "home_visible": false,
     "home_order": 269,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T034",
+    "title": "ボツワナ旅行ガイド｜オカバンゴとチョベ、ドイツから組み立てる水辺のサファリ",
+    "slug": "botswana-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "ボツワナ",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "ボツワナのオカバンゴとチョベを比較。ドイツからの乗継、サファリの日数と費用、季節、日本旅券の入国条件、野生動物との距離を実写真で紹介します。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/botswana-travel-guide/",
+    "image": "/assets/images/living/botswana-editorial-052.webp",
+    "image_alt": "水辺に集まって水を飲むゾウの群れ",
+    "image_caption": "水辺に集まるゾウの群れ。詳細な撮影地は未確認｜J-Connect編集部撮影",
+    "related_articles": [
+      "namibia-travel-guide",
+      "south-africa-travel-guide",
+      "zambia-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "ボツワナ観光局：気候（2026年12月2日確認）",
+        "url": "https://www.botswanatourism.co.bw/index.php/climate"
+      },
+      {
+        "title": "日本外務省（査証・旅券・家族旅行）（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_296.html"
+      },
+      {
+        "title": "ドイツ外務省（安全）（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/botsuanasicherheit-219522"
+      },
+      {
+        "title": "UNESCO（オカバンゴ）（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/1432/"
+      },
+      {
+        "title": "UNESCO（ツォディロ）（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/1021/"
+      },
+      {
+        "title": "ボツワナ観光局（チョベ）（2026年12月2日確認）",
+        "url": "https://www.botswanatourism.co.bw/index.php/explore/chobe"
+      },
+      {
+        "title": "ボツワナ政府DailyNews（食文化、2023年記事の料理説明のみ使用）（2026年12月2日確認）",
+        "url": "https://dailynews.gov.bw/news-detail/74029"
+      },
+      {
+        "title": "ドイツ外務省（二国間関係）（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/bilateral-219510"
+      },
+      {
+        "title": "Lufthansa（南部アフリカへの接続起点）（2026年12月2日確認）",
+        "url": "https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/frankfurt-johannesburg"
+      },
+      {
+        "title": "Ethiopian Airlines（就航地一覧）（2026年12月2日確認）",
+        "url": "https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations"
+      }
+    ],
+    "url": "/germany/ja/living/botswana-travel-guide/",
+    "markdown_path": "/content/living/botswana-travel-guide.md",
+    "home_visible": false,
+    "home_order": 270,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T035",
+    "title": "ザンビア旅行ガイド｜ビクトリア滝と南ルアングワ、ドイツからの旅の選び方",
+    "slug": "zambia-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "ザンビア",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "ザンビアのリビングストンとビクトリアの滝、サファリの計画を解説。ドイツ発の乗継、越境時の書類、日数、費用、安全と健康情報を写真とともに整理。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/zambia-travel-guide/",
+    "image": "/assets/images/living/zambia-editorial-004.webp",
+    "image_alt": "深い峡谷の崖から流れ落ちる滝",
+    "image_caption": "ビクトリアの滝の峡谷と水流。厳密な撮影地点は未確認｜J-Connect編集部撮影",
+    "related_articles": [
+      "botswana-travel-guide",
+      "zimbabwe-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_104.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/sambia-node/sambiasicherheit/208606"
+      },
+      {
+        "title": "UNESCO（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/509/"
+      },
+      {
+        "title": "Zambia Tourism Agency（2026年12月2日確認）",
+        "url": "https://www.zambia.travel/southluangwanp.html"
+      },
+      {
+        "title": "Ethiopian Airlines（2026年12月2日確認）",
+        "url": "https://www.ethiopianairlines.com/en-de/flights-from-frankfurt-to-lusaka"
+      },
+      {
+        "title": "ドイツ外務省（二国間関係）（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/sambia-node/bilateral-208596"
+      },
+      {
+        "title": "料理の補足資料（非公的・優先度低）（2026年12月2日確認）",
+        "url": "https://www.welcometozambia.com/local_cuisines/nshima"
+      }
+    ],
+    "url": "/germany/ja/living/zambia-travel-guide/",
+    "markdown_path": "/content/living/zambia-travel-guide.md",
+    "home_visible": false,
+    "home_order": 271,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T036",
+    "title": "ジンバブエ旅行ガイド｜ビクトリア滝、石造遺跡、ザンベジの自然を選ぶ旅",
+    "slug": "zimbabwe-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "ジンバブエ",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "ジンバブエ側のビクトリアの滝、歴史遺産とサファリの違いを紹介。ドイツからのアクセス、査証、越境、支払い、日数と予算を実写真で確認できます。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/zimbabwe-travel-guide/",
+    "image": "/assets/images/living/zimbabwe-editorial-023.webp",
+    "image_alt": "幅広い崖から落ちる滝と水煙にかかる虹",
+    "image_caption": "ビクトリアの滝の水流。撮影時の眺めであり、現在の水量を示すものではない｜J-Connect編集部撮影",
+    "related_articles": [
+      "zambia-travel-guide",
+      "south-africa-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_106.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/simbabwesicherheit-208948"
+      },
+      {
+        "title": "UNESCO（滝）（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/509/"
+      },
+      {
+        "title": "UNESCO（グレート・ジンバブエ）（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/364/"
+      },
+      {
+        "title": "UNESCO（マナ・プールズ）（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/302/"
+      },
+      {
+        "title": "ジンバブエ観光省（食文化）（2026年12月2日確認）",
+        "url": "https://tourismzim.gov.zw/"
+      },
+      {
+        "title": "ドイツ外務省（二国間関係）（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/simbabwe-node/bilateral-208938"
+      },
+      {
+        "title": "Ethiopian Airlines（2026年12月2日確認）",
+        "url": "https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations"
+      }
+    ],
+    "url": "/germany/ja/living/zimbabwe-travel-guide/",
+    "markdown_path": "/content/living/zimbabwe-travel-guide.md",
+    "home_visible": false,
+    "home_order": 272,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T037",
+    "title": "レソト旅行ガイド｜山の王国の文化と自然、南アフリカからの移動を考える",
+    "slug": "lesotho-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "レソト",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "南アフリカに囲まれた山の国レソトを写真で紹介。マセルと高地の文化、季節、道路と越境、ドイツからのアクセス、日本旅券の条件と費用の考え方を整理。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/lesotho-travel-guide/",
+    "image": "/assets/images/living/lesotho-editorial-001.webp",
+    "image_alt": "円すい形の屋根が特徴的な大きな建物",
+    "image_caption": "レソトで撮影した円すい形屋根の建物。施設名と所在地の詳細は未確認｜J-Connect編集部撮影",
+    "related_articles": [
+      "south-africa-travel-guide",
+      "namibia-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_130.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/lesothosicherheit-226974"
+      },
+      {
+        "title": "レソト観光開発公社（2026年12月2日確認）",
+        "url": "https://www.visitlesotho.org.ls/place-to-visit/thaba-bosiu-cultural-village"
+      },
+      {
+        "title": "レソト国家ブランド（2026年12月2日確認）",
+        "url": "https://lesotho.ls/tourism/"
+      },
+      {
+        "title": "UNESCO（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/985/"
+      },
+      {
+        "title": "レソト中央銀行（料理の説明。元資料は観光情報）（2026年12月2日確認）",
+        "url": "https://centralbank.org.ls/about-the-kingdom-of-lesotho/"
+      },
+      {
+        "title": "Airlink（2026年12月2日確認）",
+        "url": "https://www.flyairlink.com/news/jnb-maseru-flights"
+      },
+      {
+        "title": "Lufthansa（2026年12月2日確認）",
+        "url": "https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/frankfurt-johannesburg"
+      },
+      {
+        "title": "ドイツ外務省（二国間関係）（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/lesotho-node/bilateral-226964"
+      }
+    ],
+    "url": "/germany/ja/living/lesotho-travel-guide/",
+    "markdown_path": "/content/living/lesotho-travel-guide.md",
+    "home_visible": false,
+    "home_order": 273,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T038",
+    "title": "イランの歴史文化ガイド｜ペルセポリス、イスファハン、ヤズドを写真と地図で知る",
+    "slug": "iran-culture-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "イラン",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "全土レベル4の退避勧告を踏まえ、イランの都市・建築・食文化を過去の写真で知る特集。渡航を勧めず、歴史、地理、ドイツとの関係と公式安全情報を紹介。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/iran-culture-guide/",
+    "image": "/assets/images/living/iran-editorial-098.webp",
+    "image_alt": "柱や石造の基礎が広がるペルセポリス遺跡",
+    "image_caption": "ペルセポリスの遺跡群。撮影時の景観｜J-Connect編集部撮影",
+    "related_articles": [
+      "armenia-travel-guide",
+      "turkey-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省（全土レベル4）（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_046.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/iransicherheit-202396"
+      },
+      {
+        "title": "UNESCO（ペルセポリス）（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/114/"
+      },
+      {
+        "title": "UNESCO（イスファハン）（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/115/"
+      },
+      {
+        "title": "UNESCO（ヤズド）（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/1544/"
+      },
+      {
+        "title": "UNESCO（薄焼きパン文化）（2026年12月2日確認）",
+        "url": "https://ich.unesco.org/en/RL/flatbread-making-and-sharing-culture-lavash-katyrma-jupka-yufka-01181"
+      },
+      {
+        "title": "ワイマール古典財団（2026年12月2日確認）",
+        "url": "https://100schaetze.klassik-stiftung.de/objekt/object-id/0024/"
+      }
+    ],
+    "url": "/germany/ja/living/iran-culture-guide/",
+    "markdown_path": "/content/living/iran-culture-guide.md",
+    "home_visible": false,
+    "home_order": 274,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,

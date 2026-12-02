@@ -21,6 +21,26 @@ async function mockEndpoint(page, consent = false) {
   return requests;
 }
 
+test('slow reader script never submits a native search before AI search is ready', async ({ page }) => {
+  await mockEndpoint(page);
+  let release;
+  const gate = new Promise(resolve => { release = resolve; });
+  await page.route('**/assets/js/jc-reader-tools.js?*', async route => { await gate; await route.continue(); });
+  try {
+    await page.goto(home, { waitUntil: 'commit' });
+    const search = page.locator('[data-jc-ai-search]');
+    const submit = search.getByRole('button', { name: 'AIで探す' });
+    await expect(submit).toBeDisabled();
+    await expect(search).toHaveAttribute('aria-busy', 'true');
+    await search.getByRole('textbox', { name: 'ドイツ生活の疑問' }).fill('公的医療保険の選び方は？');
+    release();
+    await expect(submit).toBeEnabled();
+    await submit.click();
+    await expect(search.getByRole('link', { name: /ドイツの健康保険の選び方/ })).toHaveAttribute('href', health);
+    expect(new URL(page.url()).pathname).toBe(home);
+  } finally { release(); }
+});
+
 test('AI search retrieves actual articles, obtains consent, and marks validated sources', async ({ page }) => {
   const requests = await mockEndpoint(page);
   await page.goto(home);

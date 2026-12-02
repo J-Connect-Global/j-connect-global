@@ -46,6 +46,7 @@
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <link rel="stylesheet" href="/assets/css/jc-reader-tools.css?v=20261202a">
+  <script src="/assets/js/jc-reader-tools.js?v=20261202b" defer data-jcr-script></script>
   <script src="/assets/js/cookie-consent.js" defer></script>
 </head>
 <body>
@@ -123,19 +124,19 @@
   </div>
 </header>
 <!-- LAYOUT:ja-header:end -->
-<main id="main-content" tabindex="-1" class="container jcr-my-page" data-jc-my>
+<main id="main-content" tabindex="-1" class="container jcr-my-page" data-jc-my aria-busy="true">
   <header class="jcr-my-header"><div><h1>My J-Connect</h1><p>ドイツでの暮らしに必要な手続きを整理し、気になる記事を保存しましょう。</p></div><a href="/germany/ja/living/" class="jcr-secondary">生活・手続きガイドへ</a></header>
   <aside class="jcr-storage-note"><strong>このブラウザに保存</strong><span>登録不要。保存記事とチェックリストは端末内に保存されます。別の端末へ移す場合はバックアップをお使いください。</span></aside>
   <div class="jcr-my-grid">
     <section class="jcr-my-card" aria-labelledby="jcr-tasks-title"><header><h2 id="jcr-tasks-title">手続き・チェックリスト</h2><p data-jcr-progress-text>0件完了</p><progress max="1" value="0" data-jcr-progress aria-label="手続きの完了率"></progress></header>
-      <div class="jcr-templates"><span>チェックリストを追加</span><button type="button" class="jcr-secondary" data-template="arrival">渡独・引越し準備</button><button type="button" class="jcr-secondary" data-template="birth">妊娠・出産後の手続き</button></div>
-      <form class="jcr-task-form" data-jcr-task-form><label for="jcr-task-title">タスク名</label><input id="jcr-task-title" name="title" maxlength="150" required placeholder="例：住民登録の予約"><label for="jcr-task-due">期限（任意）</label><input id="jcr-task-due" name="due" type="date"><button class="jcr-primary" type="submit">追加</button></form>
-      <div class="jcr-filter" role="group" aria-label="タスクの表示"><button type="button" data-filter="all" aria-pressed="true">すべて</button><button type="button" data-filter="open" aria-pressed="false">未完了</button><button type="button" data-filter="done" aria-pressed="false">完了</button></div>
+      <div class="jcr-templates"><span>チェックリストを追加</span><button type="button" class="jcr-secondary" disabled data-jcr-init-disabled data-template="arrival">渡独・引越し準備</button><button type="button" class="jcr-secondary" disabled data-jcr-init-disabled data-template="birth">妊娠・出産後の手続き</button></div>
+      <form class="jcr-task-form" data-jcr-task-form><label for="jcr-task-title">タスク名</label><input id="jcr-task-title" name="title" maxlength="150" required placeholder="例：住民登録の予約"><label for="jcr-task-due">期限（任意）</label><input id="jcr-task-due" name="due" type="date"><button class="jcr-primary" type="submit" disabled data-jcr-init-disabled>追加</button></form>
+      <div class="jcr-filter" role="group" aria-label="タスクの表示"><button type="button" disabled data-jcr-init-disabled data-filter="all" aria-pressed="true">すべて</button><button type="button" disabled data-jcr-init-disabled data-filter="open" aria-pressed="false">未完了</button><button type="button" disabled data-jcr-init-disabled data-filter="done" aria-pressed="false">完了</button></div>
       <div data-jcr-tasks></div>
     </section>
     <section class="jcr-my-card" aria-labelledby="jcr-saved-title"><header><h2 id="jcr-saved-title">保存した記事</h2><p data-jcr-saved-count>0件</p></header><div data-jcr-saved></div><a class="jcr-secondary" href="/germany/ja/living/">記事を探す</a></section>
   </div>
-  <section class="jcr-my-card jcr-backup"><div><h2>バックアップ</h2><p>端末変更に備え、保存記事とチェックリストを1つのファイルにまとめられます。</p></div><div class="jcr-backup-actions"><button type="button" class="jcr-secondary" data-jcr-export>バックアップを保存</button><label class="jcr-secondary" for="jcr-backup-file">バックアップを読み込む</label><input class="jcr-sr" id="jcr-backup-file" type="file" accept=".json,application/json" data-jcr-import></div></section>
+  <section class="jcr-my-card jcr-backup"><div><h2>バックアップ</h2><p>端末変更に備え、保存記事とチェックリストを1つのファイルにまとめられます。</p></div><div class="jcr-backup-actions"><button type="button" class="jcr-secondary" disabled data-jcr-init-disabled data-jcr-export>バックアップを保存</button><label class="jcr-secondary" for="jcr-backup-file">バックアップを読み込む</label><input class="jcr-sr" id="jcr-backup-file" type="file" accept=".json,application/json" disabled data-jcr-init-disabled data-jcr-import></div></section>
   <p class="jcr-status" role="status" data-jcr-my-status></p>
   <noscript><p>My J-Connectを利用するにはJavaScriptを有効にしてください。</p></noscript>
 </main>

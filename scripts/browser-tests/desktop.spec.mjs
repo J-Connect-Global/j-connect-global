@@ -1021,3 +1021,54 @@ test("post and report completion utilities are distinct noindex pages with the s
   await assertSharedLayout(page);
   await assertRouteReady(page);
 });
+
+test("German conversation practice offers accessible dialogue, speech and mail copy", async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem("jconnect_cookie_consent", "denied");
+    window.jconnectTestSpeech = [];
+    window.jconnectTestClipboard = "";
+    Object.defineProperty(window, "SpeechSynthesisUtterance", { configurable: true, value: class {
+      constructor(text) { this.text = text; }
+    }});
+    Object.defineProperty(window, "speechSynthesis", { configurable: true, value: {
+      getVoices: () => [], cancel: () => {},
+      speak: utterance => {
+        window.jconnectTestSpeech.push(utterance.text);
+        setTimeout(() => utterance.onend?.(), 0);
+      }
+    }});
+    Object.defineProperty(navigator, "clipboard", { configurable: true, value: {
+      writeText: async text => { window.jconnectTestClipboard = text; }
+    }});
+  });
+  await openRoute(page, "/germany/ja/learn-german/hospital-phrases/");
+  const dialogues = page.locator(".learn-dialogue");
+  await expect(dialogues).toHaveCount(6);
+  const dialogue = dialogues.first();
+  const firstAvatar = await dialogue.locator(".learn-dialogue-turn:not(.is-own) .learn-dialogue-avatar").first().boundingBox();
+  const ownAvatar = await dialogue.locator(".learn-dialogue-turn.is-own .learn-dialogue-avatar").first().boundingBox();
+  expect(ownAvatar.x).toBeGreaterThan(firstAvatar.x + 100);
+  const translations = dialogue.locator("[data-learn-translation]");
+  await expect(translations.first()).toBeVisible();
+  await dialogue.getByRole("button", { name: "日本語を隠す" }).click();
+  await expect(translations.first()).toBeHidden();
+  await dialogue.getByRole("button", { name: "日本語を表示" }).click();
+  await expect(translations.first()).toBeVisible();
+  await dialogue.getByRole("button", { name: "会話を通して聞く" }).click();
+  const expectedTurns = await dialogue.locator("[data-learn-de]").count();
+  await expect.poll(() => page.evaluate(() => window.jconnectTestSpeech.length)).toBe(expectedTurns);
+  await expect(dialogue.getByRole("button", { name: "会話を通して聞く" })).toHaveAttribute("aria-pressed", "false");
+  await dialogue.getByRole("button", { name: "ドイツ語をコピー" }).first().click();
+  const firstGerman = await dialogue.locator("[data-learn-de]").first().textContent();
+  await expect.poll(() => page.evaluate(() => window.jconnectTestClipboard)).toBe(firstGerman.trim());
+  await assertNoHorizontalOverflow(page);
+  await activateDarkMode(page);
+  await assertWcagTextContrast(page, ".learn-dialogue-german", "German dialogue in dark mode");
+  await assertWcagTextContrast(page, ".learn-dialogue-japanese", "Japanese dialogue in dark mode");
+  await openRoute(page, "/germany/ja/learn-german/work-email-phrases/");
+  await expect(page.getByRole("button", { name: "メール文をコピー" })).toHaveCount(15);
+  await page.getByRole("button", { name: "メール文をコピー" }).first().click();
+  const copied = await page.evaluate(() => window.jconnectTestClipboard);
+  expect(copied).toContain("Betreff:");
+  expect(copied).toContain("Mit freundlichen Grüßen");
+});

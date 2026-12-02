@@ -20,6 +20,8 @@ Events remain static article pages. Do not make Spreadsheet or GAS the primary E
 
 ## Editorial Audience And Language
 
+For new or substantively revised articles, use the [December 2026 editorial quality standard](article-content-quality-standard-2026-12.md) to review reader value, search intent, appropriate depth, and genre-specific requirements before publication. The existing Living article standard and primary-source review criteria continue to apply.
+
 Living, Events, and News articles are written for the broad shared audience of Japanese-speaking residents of Germany and people preparing to live in or visit Germany. A specialist may still find an article useful, but a general article must not be organized around a shipper, compliance officer, recruiter, architect, marketer, or other narrow professional role.
 
 Every article outside Learn German starts immediately after the H1 with two to four sentences of ordinary prose. The lead must tell readers what the article is about, who it is for, and what they will understand or be able to decide. Do not open with an image, blockquote, table, checklist, or a heading such as "3分で分かる一覧".

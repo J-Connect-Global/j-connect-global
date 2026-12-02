@@ -1,9 +1,9 @@
 ---
 id: "G010"
-title: "子育て・育児で使うドイツ語"
+title: "子育て・育児で使うドイツ語｜Kitaの送迎・体調・食事・小児科の実践会話"
 slug: "parenting-phrases"
 category: "子育て"
-summary: "育児、子どもの体調、Kita、日常会話で使うA1-A2向けの実用フレーズです。"
+summary: "Kitaの送迎、食事、睡眠、体調不良、欠席、小児科の予約を日本語訳付きフレーズ、3つの実践会話、メール文例で学べる育児ドイツ語ガイド。"
 status: "published"
 published: true
 published_at: "2026-06-20"
@@ -11,71 +11,163 @@ last_verified: "2026-06-20"
 tags: ["子育て","Kita","A1"]
 canonical_url: "/germany/ja/learn-german/parenting-phrases/"
 image_caption: "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する日本人の親子。"
-updated_at: "2026-06-20"
+updated_at: "2026-12-02"
 image: "/assets/img/learn-german/parenting-phrases.webp"
 image_alt: "ドイツの保育施設で保育者と会話する日本人の親子"
 image_credit: "J-Connect"
 ---
 
-# 子育て・育児で使うドイツ語
+# 子育て・育児で使うドイツ語｜Kitaの送迎・体調・食事・小児科の実践会話
 
-この記事は、子どもの体調、食事、睡眠、保育先での引渡しなどを伝えるための初級ドイツ語フレーズ集です。親が完璧な文章を作れなくても、子どもに関する大切な事実を短く共有できるようにします。家庭の状況に合わせ、主語や時間だけ入れ替えて使えます。
+ドイツで子どもを育てていると、Kitaの送迎、お迎えの変更、体調不良、食事やアレルギーなどを毎日ドイツ語で伝える場面があります。このガイドでは、初めての保護者でも名前・時間・状態を短く正確に伝えられるよう、場面別の日本語訳付きフレーズと会話をまとめました。子どもの生活に合わせて角括弧の部分を入れ替えて使えます。
 
-## 使い方
-子育ての場面では、子どもの年齢、体調、迎えの時間、Kitaでの様子を短く伝えることが大切です。完璧な文より、名前、時間、症状、お願いをはっきり言いましょう。
+## 今日から使える6つの基本表現
+
+| 場面 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 挨拶 | Guten Morgen. Wie geht es Ihnen heute? | おはようございます。今日はお元気ですか。 |
+| 迎え | Ich hole mein Kind um 15 Uhr ab. | 15時に子どもを迎えに来ます。 |
+| 状態 | Mein Kind hat heute nicht so gut geschlafen. | 今日は子どもがあまりよく眠れませんでした。 |
+| 質問 | Wie war der Tag heute? | 今日はどんな一日でしたか。 |
+| 連絡 | Können Sie mich bitte anrufen, wenn etwas ist? | 何かあれば電話していただけますか。 |
+| 確認 | Habe ich das richtig verstanden? | 正しく理解できているでしょうか。 |
 
 ![子どもの日々の予定を確認する家庭の様子](/assets/images/learn-german/parenting-phrases-scene-20261202.webp "AI生成の編集イメージ。子どもの日々の予定を確認する家庭の様子。")
 
-## 日常で使うフレーズ
+短く話すときは、`mein Kind`（私の子ども）を使うと子どもの性別に関わらず伝えられます。娘なら `meine Tochter`、息子なら `mein Sohn`。Kitaは保育施設、`Erzieherin` / `Erzieher` は保育者です。
+
+## 会話例1：朝の引き渡しで子どもの様子を伝える
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 保護者 | Guten Morgen. Mein Kind hat heute nicht so gut geschlafen. | おはようございます。今日は子どもがあまりよく眠れませんでした。 |
+| 保育士 | Hat es Fieber? | 熱はありますか。 |
+| 保護者 | Nein, kein Fieber. Aber können Sie mich bitte anrufen, wenn es ihm nicht gut geht? | いいえ、熱はありません。でも、体調が悪くなったら電話をいただけますか。 |
+| 保育士 | Ja, natürlich. | はい、もちろんです。 |
+| 保護者 | Danke. Ich hole mein Kind heute um 15 Uhr ab. | ありがとうございます。今日は15時に迎えに来ます。 |
+| 保育士 | Alles klar. Bis später! | 分かりました。また後ほど！ |
+
+登園の可否は施設のルールと子どもの状態によって異なります。体調が気になる場合には、保育者や医療機関に相談してください。
+
+## 朝の送迎・持ち物・引き渡し
+
+| 伝えたいこと | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 到着が遅れる | Wir kommen heute etwas später. | 今日は少し遅れて到着します。 |
+| 何を持ってきたか | Ich habe Wechselkleidung dabei. | 着替えを持ってきました。 |
+| おむつの補充 | Brauchen Sie neue Windeln? | 新しいおむつが必要ですか。 |
+| 持ち物の確認 | Was sollen wir morgen mitbringen? | 明日は何を持参すればよいですか。 |
+| 飲み物 | Die Trinkflasche ist in der Tasche. | 水筒はバッグに入っています。 |
+| お迎え担当 | Heute holt mein Partner / meine Partnerin unser Kind ab. | 今日はパートナーが子どもを迎えに来ます。 |
+| 迎えの変更 | Kann ich mein Kind heute früher abholen? | 今日は早めに迎えに来られますか。 |
+| 迎えが遅れる | Ich komme voraussichtlich zehn Minuten später. | 10分ほど遅れる見込みです。 |
+
+迎えに来る人が変わる場合は、施設が指定する確認方法を使い、事前に知らせましょう。
+
+## 食事・睡眠・アレルギーを伝える
 
 | 場面 | ドイツ語 | 日本語 |
 | --- | --- | --- |
-| 子どもの年齢 | Mein Kind ist zwei Jahre alt. | 子どもは2歳です。 |
-| 迎えの時間 | Ich hole mein Kind um 15 Uhr ab. | 15時に迎えに来ます。 |
-| 休ませる | Mein Kind bleibt heute zu Hause. | 子どもは今日は家にいます。 |
-| 体調不良 | Mein Kind hat Fieber. | 子どもに熱があります。 |
-| 食べられないもの | Mein Kind darf keine Nüsse essen. | 子どもはナッツを食べられません。 |
-| 着替え | Braucht mein Kind Wechselkleidung? | 着替えは必要ですか。 |
-| 連絡 | Können Sie mich bitte anrufen? | 私に電話していただけますか。 |
+| 朝食 | Mein Kind hat schon gefrühstückt. | 子どもはもう朝食を食べました。 |
+| 食事量 | Mein Kind hat heute wenig gegessen. | 今日はあまり食べませんでした。 |
+| 昼寝 | Mein Kind braucht normalerweise einen Mittagsschlaf. | 普段は昼寝が必要です。 |
+| 寝つき | Mein Kind braucht zum Einschlafen etwas Ruhe. | 寝つくには少し静かな時間が必要です。 |
+| おむつ | Die Windel muss gewechselt werden. | おむつを替える必要があります。 |
+| アレルギー | Mein Kind ist gegen [Lebensmittel] allergisch. | 子どもは[食品]にアレルギーがあります。 |
+| 避ける食品 | Mein Kind darf keine Nüsse essen. | 子どもはナッツを食べることができません。 |
+| 食事確認 | Enthält das Essen [Lebensmittel]? | 食事に[食品]は含まれていますか。 |
+| 飲水 | Bitte erinnern Sie mein Kind daran, etwas zu trinken. | 飲み物を飲むよう声をかけていただけますか。 |
 
-## Kitaでの会話例
+アレルギーや薬については、口頭だけで済ませず、施設の指定に従って書面でも確認します。
 
-**Ich:** Guten Morgen. Mein Kind hat heute nicht so gut geschlafen.
+## 会話例2：お迎えのときに今日の様子を聞く
 
-**Erzieherin:** Hat es Fieber?
-
-**Ich:** Nein, kein Fieber. Aber können Sie mich bitte anrufen, wenn es ihm nicht gut geht?
-
-**Erzieherin:** Ja, natürlich.
-
-**Ich:** Danke. Ich hole mein Kind heute um 15 Uhr ab.
-
-## 小児科で伝えるフレーズ
-
-| 場面 | ドイツ語 | 日本語 |
+| 話す人 | ドイツ語 | 日本語 |
 | --- | --- | --- |
-| 症状 | Mein Kind hat Husten und Schnupfen. | 子どもは咳と鼻水があります。 |
-| 期間 | Seit gestern hat mein Kind Fieber. | 昨日から熱があります。 |
-| 食欲 | Mein Kind isst wenig. | 子どもはあまり食べません。 |
-| 薬 | Wie oft soll mein Kind das Medikament nehmen? | 薬は1日に何回飲めばよいですか。 |
-| 証明書 | Brauchen wir eine Bescheinigung für die Kita? | Kita用の証明書は必要ですか。 |
+| 保護者 | Hallo! Wie war der Tag heute? | こんにちは！今日はどんな一日でしたか。 |
+| 保育士 | Heute hat Ihr Kind viel draußen gespielt. | 今日はお子さんが外でたくさん遊びました。 |
+| 保護者 | Schön! Hat es zu Mittag gegessen? | よかったです！昼食は食べましたか。 |
+| 保育士 | Ja, und es hat ungefähr eine Stunde geschlafen. | はい。それから1時間ほど昼寝しました。 |
+| 保護者 | Das freut mich. Gibt es etwas, das wir morgen mitbringen sollen? | よかったです。明日持ってくるものはありますか。 |
+| 保育士 | Bitte bringen Sie neue Wechselkleidung mit. | 新しい着替えを持ってきてください。 |
+| 保護者 | Alles klar, mache ich. Bis morgen! | 分かりました。持ってきます。また明日！ |
 
-## Kitaへの短いメール例
+`abholen` は迎えに行く、`bringen` は連れて行く／持って行くという意味です。送迎でよく使う二つの動詞をまとめて覚えましょう。
 
-Betreff: Abmeldung für heute
+## 体調不良・欠席を伝える
 
-Guten Morgen,
+| ドイツ語 | 日本語 |
+| --- | --- |
+| Mein Kind bleibt heute zu Hause. | 子どもは今日は家にいます。 |
+| Mein Kind hat seit gestern Fieber. | 子どもは昨日から熱があります。 |
+| Mein Kind hat Husten und Schnupfen. | 子どもは咳と鼻水があります。 |
+| Mein Kind fühlt sich noch nicht gut. | 子どもはまだ体調がよくありません。 |
+| Ich habe einen Termin beim Kinderarzt vereinbart. | 小児科の予約を取りました。 |
+| Wann darf mein Kind wieder in die Kita kommen? | 子どもはいつからKitaに戻れますか。 |
+| Brauchen Sie eine ärztliche Bescheinigung? | 医師による証明書が必要ですか。 |
+| Ich melde mich morgen noch einmal. | 明日改めて連絡します。 |
 
-mein Kind [Name] kommt heute nicht in die Kita, weil es Fieber hat. Ich informiere Sie, wenn es wieder gesund ist.
+**件名：** Abmeldung für heute – [Name des Kindes]
 
-Vielen Dank.
+> Guten Morgen,
+>
+> mein Kind [Name] kann heute leider nicht in die Kita kommen, da es krank ist. Ich melde mich, sobald ich weiß, wann es wiederkommen kann.
+>
+> Vielen Dank für Ihr Verständnis.
+>
+> Mit freundlichen Grüßen
+> [Name]
 
-Mit freundlichen Grüßen
+日本語：子ども[名前]は体調不良のため、本日Kitaを欠席します。再登園できる日が分かり次第、ご連絡します。ご理解ありがとうございます。
 
-[Name]
+## 会話例3：子どもの受診を電話で予約する
 
-## メモ
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 保護者 | Guten Tag. Ich möchte einen Termin für mein Kind vereinbaren. | こんにちは。子どもの受診予約を取りたいです。 |
+| 受付 | Wie alt ist Ihr Kind und welche Beschwerden hat es? | お子さんは何歳で、どのような症状がありますか。 |
+| 保護者 | Mein Kind ist [Alter] Jahre alt. Es hat seit gestern Husten. | [年齢]歳です。昨日から咳が出ています。 |
+| 受付 | Waren Sie schon einmal in unserer Praxis? | 当診療所を受診したことはありますか。 |
+| 保護者 | Ja. Welche Unterlagen soll ich mitbringen? | はい。どの書類を持参すればよいですか。 |
+| 受付 | Bitte bringen Sie die Gesundheitskarte Ihres Kindes mit. | お子さんの保険証を持参してください。 |
+| 保護者 | Vielen Dank. Können Sie mir Datum und Uhrzeit bitte noch einmal sagen? | ありがとうございます。日時をもう一度教えていただけますか。 |
 
-* 子どもの名前、グループ名、迎えの時間を最初に伝えるとスムーズです。
-* アレルギーや薬のことは、口頭だけでなく書面でも伝えると安心です。
-* 体調不良時の登園ルールは施設によって違うため、Kitaの案内を確認しましょう。
+電話の質問への答え方や症状の言い分けは、[病院・小児科のドイツ語完全ガイド](/germany/ja/learn-german/hospital-phrases/)で詳しく学べます。
+
+## 保育者と面談するときの質問
+
+| 質問 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 友達 | Mit wem spielt mein Kind gern? | 子どもは誰と遊ぶのが好きですか。 |
+| 言葉 | Wie entwickelt sich die Sprache meines Kindes? | 子どもの言語発達はどうですか。 |
+| 家でできること | Wie können wir unser Kind zu Hause unterstützen? | 家庭でどう支援できますか。 |
+| 困りごと | Gibt es zurzeit besondere Schwierigkeiten? | 現在、特に困っていることはありますか。 |
+| 次回面談 | Können wir einen weiteren Gesprächstermin vereinbaren? | 次の面談を予約できますか。 |
+
+**件名：** Bitte um ein Gespräch über [Name des Kindes]
+
+> Guten Tag, Frau / Herr [Name],
+>
+> wir würden gern mit Ihnen über die Entwicklung unseres Kindes sprechen. Hätten Sie in den nächsten Tagen Zeit für ein kurzes Gespräch?
+>
+> Vielen Dank.
+>
+> Mit freundlichen Grüßen
+> [Name]
+
+日本語：子どもの成長についてお話ししたいです。近いうちに短く面談する時間はありますか。
+
+## 練習と覚え方
+
+- 朝の引き渡しの会話の日本語を隠し、保育者の質問を聞いて答える。
+- 迎えに来る時間を自分の予定に置き換え、時刻を一回声に出す。
+- 体調、睡眠、持ち物を一文ずつ伝えられるようにする。
+- 欠席や迎えの変更の連絡文をスマートフォンに準備しておく。
+
+## 関連記事
+
+- [Kita・学校への問い合わせで使うドイツ語](/germany/ja/learn-german/kita-school-inquiry-phrases/)
+- [NRWでKitaと保育ママを探す方法](/germany/ja/living/kita-u3-tagesmutter-guide/)
+- [病院・小児科で使うドイツ語](/germany/ja/learn-german/hospital-phrases/)
+
+文例と会話は架空の学習例です。子どもの状態に応じて保育施設や医療機関の案内に従ってください。

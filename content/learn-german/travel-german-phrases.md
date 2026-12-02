@@ -4,12 +4,12 @@ title: "観光・週末旅行で使えるドイツ語｜駅・ホテル・観光
 slug: "travel-german-phrases"
 category: "旅行・交通"
 content_type: "phrase"
-summary: "駅の遅延・乗換、ホテルの荷物預け、観光案内所の当日券、予約時刻と入口を、画面を見せながら短く確認するドイツ語フレーズ集です。"
+summary: "駅の遅延・乗換、ホテルの荷物預け、観光案内所、集合場所の確認を日独対訳フレーズと3つの実践会話で学べる週末旅行向けガイド。"
 tags: ["旅行", "駅", "ホテル", "観光案内所", "ドイツ語フレーズ"]
 status: "published"
 published: true
 published_at: "2026-07-19"
-updated_at: "2026-10-20"
+updated_at: "2026-12-02"
 last_verified: "2026-07-19"
 canonical_url: "/germany/ja/learn-german/travel-german-phrases/"
 image: "/assets/img/learn-german/travel-german-phrases.webp"
@@ -19,18 +19,18 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 
 # 観光・週末旅行で使えるドイツ語｜駅・ホテル・観光案内所のフレーズ
 
-週末旅行では、長い文章を組み立てるより、スマートフォンの経路・予約・住所を見せて「この理解で合っていますか」と確認するほうが確実です。下の表は、短い質問と、返答で聞き取りたい語をセットにしています。
+週末旅行で列車が運休したり、ホテルのチェックインまで時間があったりすると、ドイツ語で次の行動を確認する必要があります。このガイドでは駅、ホテル、観光案内所での質問と返答を日本語訳付きのフレーズと実践会話で練習できます。スマートフォンの経路・予約・住所を見せながら使える表現を中心にしました。
 
 丁寧な呼びかけには `Entschuldigung` を先に置き、最後に `Danke` を添えれば十分です。日時、人数、番線、入口は、聞き取った後に画面や紙へ書いてもらいましょう。
 
 ## 駅でホーム・乗換・遅延を確認する
 
-| 目的 | 見せながら言う表現 | 返答で聞く語 |
-| --- | --- | --- |
-| ホーム確認 | `Von welchem Gleis fährt dieser Zug ab?`（この列車は何番線から出ますか） | `Gleis`、番線、`geändert`（変更） |
-| 乗換確認 | `Wo muss ich umsteigen?`（どこで乗り換えますか） | 駅名、`Umstieg`、`gegenüber`（向かい） |
-| 遅延確認 | `Wie viel Verspätung hat der Zug?`（何分遅れていますか） | 分数、`voraussichtlich`（見込み） |
-| 接続確認 | `Erreiche ich den Anschluss?`（接続に間に合いますか） | `ja/nein`、`warten`（待つ）、別の列車番号 |
+| 場面 | ドイツ語 | 日本語 | 返答で聞く語 |
+| --- | --- | --- | --- |
+| ホーム確認 | Von welchem Gleis fährt dieser Zug ab? | この列車は何番線から出ますか | `Gleis`、番線、`geändert`（変更） |
+| 乗換確認 | Wo muss ich umsteigen? | どこで乗り換えますか | 駅名、`Umstieg`、`gegenüber`（向かい） |
+| 遅延確認 | Wie viel Verspätung hat der Zug? | 何分遅れていますか | 分数、`voraussichtlich`（見込み） |
+| 接続確認 | Erreiche ich den Anschluss? | 接続に間に合いますか | `ja/nein`、`warten`（待つ）、別の列車番号 |
 
 DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この接続のことですか）と聞くと、駅名や似た時刻の取り違えを減らせます。
 
@@ -38,45 +38,94 @@ DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この接続�
 
 ## 運休・代行バス・列車変更を聞く
 
-| 状況 | 短い質問 | 返答で聞く語 |
-| --- | --- | --- |
-| 運休 | `Fällt dieser Zug aus?`（この列車は運休ですか） | `Ausfall`、`fällt aus` |
-| 代行バス | `Wo fährt der Ersatzbus ab?`（代行バスはどこから出ますか） | `Ersatzverkehr`、`SEV`、通り名、出口 |
-| 別経路 | `Welche Verbindung kann ich stattdessen nehmen?`（代わりにどの接続を使えますか） | `Alternative`、列車番号、乗換駅 |
-| 番線変更 | `Ist das Gleis geändert worden?`（番線は変更されましたか） | `Gleiswechsel`、新しい番線 |
+| 場面 | ドイツ語 | 日本語 | 返答で聞く語 |
+| --- | --- | --- | --- |
+| 運休 | Fällt dieser Zug aus? | この列車は運休ですか | `Ausfall`、`fällt aus` |
+| 代行バス | Wo fährt der Ersatzbus ab? | 代行バスはどこから出ますか | `Ersatzverkehr`、`SEV`、通り名、出口 |
+| 別経路 | Welche Verbindung kann ich stattdessen nehmen? | 代わりにどの接続を使えますか | `Alternative`、列車番号、乗換駅 |
+| 番線変更 | Ist das Gleis geändert worden? | 番線は変更されましたか | `Gleiswechsel`、新しい番線 |
 
 返答が早いときは、`Können Sie mir das bitte auf der App zeigen?`（アプリ上で示してもらえますか）と頼み、表示された列車番号と時刻を保存します。
 
+## 会話例1：列車が運休して別の経路を探す
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Entschuldigung, fällt dieser Zug nach Köln aus? | すみません、このケルン行きの列車は運休ですか。 |
+| 駅員 | Ja, der Zug fällt leider aus. | はい、残念ながら運休です。 |
+| 自分 | Welche Verbindung kann ich stattdessen nehmen? | 代わりにどの経路を使えますか。 |
+| 駅員 | Sie können den nächsten Regionalzug nehmen. | 次の地域列車を利用できます。 |
+| 自分 | Von welchem Gleis fährt er ab? | 何番線から出ますか。 |
+| 駅員 | Von Gleis sechs. Bitte beachten Sie die Anzeigen. | 6番線からです。案内表示をご確認ください。 |
+| 自分 | Vielen Dank. Können Sie mir die Verbindung bitte auf der App zeigen? | ありがとうございます。アプリで経路を示していただけますか。 |
+
+この会話では、運休を確認した後に代替経路と番線を聞いています。実際の利用条件やチケットの扱いは、その時の公式案内で確認してください。
+
 ## ホテルで荷物を預ける
 
-| 目的 | 表現 | 返答で聞く語 |
-| --- | --- | --- |
-| 到着前 | `Können wir unser Gepäck vor dem Check-in abgeben?`（チェックイン前に荷物を預けられますか） | `Gepäckraum`、`ab ... Uhr` |
-| 出発後 | `Können wir das Gepäck nach dem Check-out noch hier lassen?`（チェックアウト後も荷物を置けますか） | 回収時刻、`bis`、受取票 |
-| 受取場所 | `Wo können wir das Gepäck später abholen?`（後でどこで受け取れますか） | `Rezeption`、`Abholschein` |
+| 場面 | ドイツ語 | 日本語 | 返答で聞く語 |
+| --- | --- | --- | --- |
+| 到着前 | Können wir unser Gepäck vor dem Check-in abgeben? | チェックイン前に荷物を預けられますか | `Gepäckraum`、`ab ... Uhr` |
+| 出発後 | Können wir das Gepäck nach dem Check-out noch hier lassen? | チェックアウト後も荷物を置けますか | 回収時刻、`bis`、受取票 |
+| 受取場所 | Wo können wir das Gepäck später abholen? | 後でどこで受け取れますか | `Rezeption`、`Abholschein` |
 
 予約名を示して `Die Reservierung läuft auf den Namen ...`（予約名は…です）と言い、回収締切とフロント営業時間を確認します。
 
+ホテルでの到着・滞在に使える表現も覚えておきましょう。
+
+| ドイツ語 | 日本語 |
+| --- | --- |
+| Ich habe ein Zimmer auf den Namen [Name] reserviert. | [名前]で部屋を予約しています。 |
+| Ist das Zimmer schon fertig? | 部屋の準備はもうできていますか。 |
+| Ab wann können wir einchecken? | 何時からチェックインできますか。 |
+| Ist das Frühstück im Preis enthalten? | 朝食は料金に含まれますか。 |
+| Bis wann müssen wir auschecken? | 何時までにチェックアウトする必要がありますか。 |
+| Gibt es eine Möglichkeit, ein Taxi zu bestellen? | タクシーを手配してもらえますか。 |
+
+## 会話例2：チェックイン前に荷物を預ける
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Tag. Wir haben ein Zimmer auf den Namen [Name] reserviert. | こんにちは。[名前]で部屋を予約しています。 |
+| ホテル受付 | Ihr Zimmer ist leider noch nicht fertig. | 残念ながら、お部屋の準備はまだできていません。 |
+| 自分 | Kein Problem. Können wir unser Gepäck bis zum Check-in hier lassen? | 大丈夫です。チェックインまで荷物をこちらに預けられますか。 |
+| ホテル受付 | Ja, gerne. Wir haben einen Gepäckraum. | はい、もちろんです。荷物預かり室があります。 |
+| 自分 | Vielen Dank. Wo können wir das Gepäck später abholen? | ありがとうございます。後でどこで荷物を受け取れますか。 |
+| ホテル受付 | Melden Sie sich bitte wieder hier an der Rezeption. | またこちらのフロントにお声がけください。 |
+| 自分 | Alles klar. Bis später! | 分かりました。また後ほど！ |
+
 ## 観光案内所で当日券・ツアーを聞く
 
-| 目的 | 表現 | 返答で聞く語 |
-| --- | --- | --- |
-| 当日券 | `Gibt es für heute noch Tickets?`（今日の券はまだありますか） | `ausverkauft`、`Restkarten`、時刻 |
-| ツアー | `Gibt es heute eine Führung auf Englisch?`（今日、英語ツアーはありますか） | `Führung`、言語、開始時刻 |
-| 代替 | `Was können Sie bei Regen empfehlen?`（雨なら何がおすすめですか） | 施設名、休館、最終入場 |
+| 場面 | ドイツ語 | 日本語 | 返答で聞く語 |
+| --- | --- | --- | --- |
+| 当日券 | Gibt es für heute noch Tickets? | 今日の券はまだありますか | `ausverkauft`、`Restkarten`、時刻 |
+| ツアー | Gibt es heute eine Führung auf Englisch? | 今日、英語ツアーはありますか | `Führung`、言語、開始時刻 |
+| 代替 | Was können Sie bei Regen empfehlen? | 雨なら何がおすすめですか | 施設名、休館、最終入場 |
 
 空きがあると言われたら、`Für wie viele Personen?`（何人分ですか）と `Wo ist der Treffpunkt?`（集合場所はどこですか）まで続けて確認します。
 
 ## 予約・集合場所・入場口を確認する
 
-| 目的 | 表現 | 返答で聞く語 |
-| --- | --- | --- |
-| 予約確認 | `Ist diese Reservierung gültig?`（この予約は有効ですか） | `gültig`、日付、人数 |
-| 集合場所 | `Wo genau ist der Treffpunkt?`（集合場所は正確にどこですか） | `Eingang`、門名、広場名 |
-| 入場口 | `Welchen Eingang sollen wir benutzen?`（どの入口を使いますか） | `Haupteingang`、`Nebeneingang`、左右 |
-| 最終入場 | `Wann ist der letzte Einlass?`（最終入場は何時ですか） | `letzter Einlass`、時刻 |
+| 場面 | ドイツ語 | 日本語 | 返答で聞く語 |
+| --- | --- | --- | --- |
+| 予約確認 | Ist diese Reservierung gültig? | この予約は有効ですか | `gültig`、日付、人数 |
+| 集合場所 | Wo genau ist der Treffpunkt? | 集合場所は正確にどこですか | `Eingang`、門名、広場名 |
+| 入場口 | Welchen Eingang sollen wir benutzen? | どの入口を使いますか | `Haupteingang`、`Nebeneingang`、左右 |
+| 最終入場 | Wann ist der letzte Einlass? | 最終入場は何時ですか | `letzter Einlass`、時刻 |
 
 予約画面を指して `Stimmen Datum, Uhrzeit und Personenzahl?`（日付・時刻・人数は合っていますか）と一度に照合できます。ブラウザ翻訳を使った場合も、回答後に原文の数字へ戻します。
+
+## 会話例3：観光案内所でツアーの空きと集合場所を確認する
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Tag. Gibt es heute noch eine Stadtführung? | こんにちは。今日はまだ街歩きツアーがありますか。 |
+| 観光案内所 | Ja, die nächste Führung beginnt um 14 Uhr. | はい、次のツアーは14時に始まります。 |
+| 自分 | Gibt es noch zwei freie Plätze? Und in welcher Sprache findet die Führung statt? | まだ2人分空きがありますか。また何語で行われますか。 |
+| 観光案内所 | Ja, es gibt noch Plätze. Die Führung findet auf Deutsch statt. | はい、まだ空きがあります。ドイツ語で行われます。 |
+| 自分 | Verstehe. Wo genau ist der Treffpunkt? | 分かりました。集合場所は正確にどこですか。 |
+| 観光案内所 | Vor dem Haupteingang. | 正面入口の前です。 |
+| 自分 | Könnten Sie mir den Treffpunkt bitte auf der Karte zeigen? | 地図上で集合場所を示していただけますか。 |
 
 ## ゆっくり話してもらう・書いてもらう
 
@@ -93,3 +142,10 @@ DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この接続�
 経路は列車番号と時刻が見える画面、ホテルは予約名と住所、施設は予約日・人数・QRコードが見える画面を用意します。支払い情報や本人確認書類など、不要な個人情報まで見せないようにスクロール位置を整えてください。
 
 ドイツの列車種別、Deutschlandticket、検札、代行バスの確認順は、[ドイツの電車の乗り方ガイド](/germany/ja/living/germany-train-travel-guide/)にまとめています。
+
+## 旅行前の練習
+
+- 会話例1の日本語を隠し、駅員の返答から列車と番線を聞き取る。
+- 会話例2の予約名を自分の名前に置き換える。
+- 観光案内所の会話例で、人数・集合時刻・集合場所を確認する。
+- [カフェ・レストランで使うドイツ語](/germany/ja/learn-german/cafe-restaurant-phrases/)で注文・会計も練習する。会話は全て架空の学習例です。

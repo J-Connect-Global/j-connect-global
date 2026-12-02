@@ -138,7 +138,7 @@
       <a class="life-primary life-jump" href="#procedures">目的別の手続きガイドを見る</a>
     </header>
     <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-living-hero.webp" alt="美しいドイツの街並みと緑豊かな歩道" width="1200" height="600" srcset="/assets/img/entry-heroes/entry-living-hero-480w.webp 480w, /assets/img/entry-heroes/entry-living-hero-768w.webp 768w, /assets/img/entry-heroes/entry-living-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI生成イメージ</figcaption></figure>
-    <section id="columns" data-living-hub aria-labelledby="livingColumnsTitle">
+    <section id="columns" data-living-hub data-view="list" aria-labelledby="livingColumnsTitle">
       <h2 class="life-sr" id="livingColumnsTitle">生活・手続きの記事一覧</h2>
       <form class="life-toolbar" role="search" aria-label="生活・手続きの記事検索">
         <div class="life-query"><label class="life-sr" for="life-q">生活・手続きの記事を検索</label><input id="life-q" type="search" name="q" placeholder="生活・手続きの記事を検索" data-living-search><button class="life-primary" type="submit">検索</button></div>
@@ -155,14 +155,14 @@
             <label class="life-check"><input type="checkbox" name="saved" data-living-saved-filter>保存済みの記事</label>
             <button type="button" data-living-reset>条件をリセット</button>
           </div></details>
-          <div class="life-switch" role="group" aria-label="表示切替"><button type="button" data-living-view="grid" aria-pressed="true"><span aria-hidden="true">⊞</span> グリッド</button><button type="button" data-living-view="list" aria-pressed="false"><span aria-hidden="true">☰</span> 写真付きリスト</button><button type="button" data-living-view="compact" aria-pressed="false">1行リスト</button></div>
+          <div class="life-switch" role="group" aria-label="表示切替"><button type="button" data-living-view="grid" aria-pressed="false"><span aria-hidden="true">⊞</span> グリッド</button><button type="button" data-living-view="list" aria-pressed="true"><span aria-hidden="true">☰</span> 写真付きリスト</button><button type="button" data-living-view="compact" aria-pressed="false">1行リスト</button></div>
         </div>
       </form>
       <p class="life-status" aria-live="polite" data-living-count></p>
       <div class="life-layout">
-        <aside class="life-sidebar" aria-label="記事の絞り込み" hidden><section><h2>分野で絞り込む</h2><div data-life-shortcuts="category"></div></section><section><h2>対象で絞り込む</h2><div data-life-shortcuts="audience"></div></section></aside>
+        <aside class="life-sidebar" aria-label="記事の絞り込み"><section><h2>分野で絞り込む</h2><div data-life-shortcuts="category"></div></section><section><h2>対象で絞り込む</h2><div data-life-shortcuts="audience"></div></section></aside>
         <div class="life-results">
-          <div class="jc-article-grid living-column-grid is-grid-view" data-living-results>
+          <div class="jc-article-grid living-column-grid is-list-view" data-living-results>
 <!-- CONTENT:living-grid:start -->
 <article data-living-card data-search="ドイツの住民登録は一般則として入居後2週間以内です。国外に通常居住しドイツ国内で未登録の人は、入居時点で3か月を超える滞在が決まっているか、滞在中に延長したかで期限が異なります。必要書類、入居証明、予約が取れないときの対応を整理します。" data-category="役所・滞在" data-tags="住民登録 入居証明 市民窓口 初渡独 引っ越し" data-published="2026-06-07">
 <a class="life-card-link" href="/germany/ja/living/anmeldung-guide/" aria-label="ドイツの住民登録（Anmeldung）｜入居後2週間の期限・必要書類・予約が取れないとき">
@@ -204,148 +204,12 @@
 <button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツのパン図鑑">☆</button>
 </article>
 
-<article data-living-card data-search="ライン川を、都市の生活、城と通行税、ワイン、文学、世界遺産、現代の水運が重なる文化景観として紹介。一般旅行者向けに区間ごとの魅力を案内します。" data-category="観光" data-tags="ライン川 散歩 Mittelrhein 鉄道 船" data-published="2026-06-27">
-<a class="life-card-link" href="/germany/ja/living/rhine-river-relax-guide/" aria-label="ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/rhine-river-relax-guide-cover-v2.webp" alt="ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/rhine-river-relax-guide-cover-v2-480w.webp 480w, /assets/img/living/rhine-river-relax-guide-cover-v2-768w.webp 768w, /assets/img/living/rhine-river-relax-guide-cover-v2.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ライン川の休日</h3><p>ケルンからバハラッハまで川辺の文化をたどる</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ライン川の休日">☆</button>
-</article>
-
-<article data-living-card data-search="ドイツからナミビアへ。砂丘・エトーシャ・大西洋の組み合わせ、10〜14日の旅程、車と宿の予算、日本旅券の査証、植民地史と現在のドイツとの関係を実写真で解説。" data-category="観光" data-tags="ナミビア ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/namibia-travel-guide/" aria-label="ドイツから行くナミビア旅行ガイド｜砂丘・エトーシャ・大西洋を巡る計画">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/namibia-editorial-088.webp" alt="光と影が分かれる砂丘の稜線" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/namibia-editorial-088-480w.webp 480w, /assets/images/living/namibia-editorial-088-768w.webp 768w, /assets/images/living/namibia-editorial-088.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツから行くナミビア旅行ガイド</h3><p>砂丘・エトーシャ・大西洋を巡る計画</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツから行くナミビア旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="エレバンを拠点にアルメニアの修道院、湖、食文化を知る旅。ドイツからの航空便、4〜6日の計画、日本旅券の入国条件と仮滞在証明書での帰路の注意をまとめます。" data-category="観光" data-tags="アルメニア ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/armenia-travel-guide/" aria-label="ドイツから行くアルメニア旅行ガイド｜エレバン・修道院・湖と食文化">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/armenia-editorial-038.webp" alt="エレバンのブルーモスクの青いドーム" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/armenia-editorial-038-480w.webp 480w, /assets/images/living/armenia-editorial-038-768w.webp 768w, /assets/images/living/armenia-editorial-038.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツから行くアルメニア旅行ガイド</h3><p>エレバン・修道院・湖と食文化</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツから行くアルメニア旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="ケニアのサファリを公園選びから計画。ドイツ発のアクセス、7〜10日の旅程、見積もりの比較、eTAと指定保険、安全情報を編集部の野生動物写真とともに紹介。" data-category="観光" data-tags="ケニア ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/kenya-travel-guide/" aria-label="ドイツから行くケニア旅行ガイド｜サファリの選び方・日数・eTAと保険">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/kenya-editorial-006.webp" alt="草原を歩く大きなゾウと小さなゾウ" class="article-card-image" width="720" height="540" srcset="/assets/images/living/kenya-editorial-006-480w.webp 480w, /assets/images/living/kenya-editorial-006.webp 720w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツから行くケニア旅行ガイド</h3><p>サファリの選び方・日数・eTAと保険</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツから行くケニア旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="ドイツから行くトルコ旅行をイスタンブール、カッパドキア、エーゲ海の遺跡から選ぶガイド。食文化、空港の違い、日数と予算、日本旅券の入国条件を実写真で整理。" data-category="観光" data-tags="トルコ ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/turkey-travel-guide/" aria-label="ドイツから行くトルコ旅行完全ガイド｜イスタンブール・カッパドキア・エーゲ海の遺跡を選ぶ">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/turkey-editorial-472.webp" alt="カッパドキアの岩の地形の上を飛ぶ熱気球" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/turkey-editorial-472-480w.webp 480w, /assets/images/living/turkey-editorial-472-768w.webp 768w, /assets/images/living/turkey-editorial-472.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツから行くトルコ旅行完全ガイド</h3><p>イスタンブール・カッパドキア・エーゲ海の遺跡を選ぶ</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツから行くトルコ旅行完全ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="カイロ・ギザ、ルクソール、アスワンの違いからエジプトの旅を計画。ドイツ発便、日数、費用、eVisaと安全情報、博物館の選び方を現地写真とともに解説。" data-category="観光" data-tags="エジプト ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/egypt-travel-guide/" aria-label="ドイツから行くエジプト旅行完全ガイド｜カイロ・ルクソール・アスワンの選び方と準備">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/egypt-editorial-031.webp" alt="砂地の道の向こうに並ぶギザのピラミッド群" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/egypt-editorial-031-480w.webp 480w, /assets/images/living/egypt-editorial-031-768w.webp 768w, /assets/images/living/egypt-editorial-031.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツから行くエジプト旅行完全ガイド</h3><p>カイロ・ルクソール・アスワンの選び方と準備</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツから行くエジプト旅行完全ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="南アフリカのケープタウン、ケープ半島、サファリをどう組み合わせる？ドイツ発の空路、移動と予算、日本旅券の条件、防犯、文化と食を過去の実写真で紹介。" data-category="観光" data-tags="南アフリカ ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/south-africa-travel-guide/" aria-label="ドイツからの南アフリカ旅行ガイド｜ケープタウン・ガーデンルート・サファリの選び方">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/south-africa-editorial-097.webp" alt="青い湾の向こうにそびえる岩山" class="article-card-image" width="854" height="480" srcset="/assets/images/living/south-africa-editorial-097-480w.webp 480w, /assets/images/living/south-africa-editorial-097-768w.webp 768w, /assets/images/living/south-africa-editorial-097.webp 854w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツからの南アフリカ旅行ガイド</h3><p>ケープタウン・ガーデンルート・サファリの選び方</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツからの南アフリカ旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="タンザニア本土とザンジバルの違いを解説。サファリ・山・海の旅程、ドイツからのアクセス、査証と入国保険、季節、安全情報を実写真とともに整理します。" data-category="観光" data-tags="タンザニア ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/tanzania-travel-guide/" aria-label="ドイツからのタンザニア旅行ガイド｜サファリとザンジバルをどう組み合わせる？">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/tanzania-editorial-021.webp" alt="白い砂浜と浅い青色の海、岸に並ぶヤシ" class="article-card-image" width="720" height="540" srcset="/assets/images/living/tanzania-editorial-021-480w.webp 480w, /assets/images/living/tanzania-editorial-021.webp 720w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツからのタンザニア旅行ガイド</h3><p>サファリとザンジバルをどう組み合わせる？</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツからのタンザニア旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="ドイツからモロッコへ。マラケシュ、歴史都市、アトラス、砂漠の距離感、日数と予算、交通、タジンなどの食文化、入国条件と安全を写真で紹介します。" data-category="観光" data-tags="モロッコ ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/morocco-travel-guide/" aria-label="ドイツからのモロッコ旅行ガイド｜マラケシュ・フェズ・砂漠を無理なく選ぶ">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/morocco-editorial-018.webp" alt="丘の斜面に重なる土色の城塞集落" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/morocco-editorial-018-480w.webp 480w, /assets/images/living/morocco-editorial-018-768w.webp 768w, /assets/images/living/morocco-editorial-018.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツからのモロッコ旅行ガイド</h3><p>マラケシュ・フェズ・砂漠を無理なく選ぶ</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツからのモロッコ旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="UAEのドバイとアブダビを歴史・建築・食文化から知る写真特集。不要不急の渡航を控える現行勧告、日本旅券の条件、空港と交通、ドイツとの関係も整理。" data-category="観光" data-tags="UAE ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/uae-travel-guide/" aria-label="UAE文化ガイド｜ドバイ旧市街・アブダビ・砂漠の暮らしを写真で知る">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/uae-editorial-024.webp" alt="ヤシの間にそびえるブルジュ・ハリファ" class="article-card-image" width="900" height="1200" srcset="/assets/images/living/uae-editorial-024-480w.webp 480w, /assets/images/living/uae-editorial-024-768w.webp 768w, /assets/images/living/uae-editorial-024.webp 900w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>UAE文化ガイド</h3><p>ドバイ旧市街・アブダビ・砂漠の暮らしを写真で知る</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: UAE文化ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="ペトラ、ジェラシュ、アンマンを実写真で知るヨルダン文化特集。現在の渡航勧告を最初に確認し、入国制度、地理、食文化、ドイツとのつながりを解説します。" data-category="観光" data-tags="ヨルダン ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/jordan-travel-guide/" aria-label="ヨルダン文化ガイド｜ペトラ・ワディラムと交易の歴史を知る">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/jordan-editorial-054.webp" alt="岩山と一体になったエド・ディルの正面" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/jordan-editorial-054-480w.webp 480w, /assets/images/living/jordan-editorial-054-768w.webp 768w, /assets/images/living/jordan-editorial-054.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ヨルダン文化ガイド</h3><p>ペトラ・ワディラムと交易の歴史を知る</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ヨルダン文化ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="ボツワナのオカバンゴとチョベを比較。ドイツからの乗継、サファリの日数と費用、季節、日本旅券の入国条件、野生動物との距離を実写真で紹介します。" data-category="観光" data-tags="ボツワナ ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/botswana-travel-guide/" aria-label="ボツワナ旅行ガイド｜オカバンゴとチョベ、ドイツから組み立てる水辺のサファリ">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/botswana-editorial-052.webp" alt="水辺に集まって水を飲むゾウの群れ" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/botswana-editorial-052-480w.webp 480w, /assets/images/living/botswana-editorial-052-768w.webp 768w, /assets/images/living/botswana-editorial-052.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ボツワナ旅行ガイド</h3><p>オカバンゴとチョベ、ドイツから組み立てる水辺のサファリ</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ボツワナ旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="ザンビアのリビングストンとビクトリアの滝、サファリの計画を解説。ドイツ発の乗継、越境時の書類、日数、費用、安全と健康情報を写真とともに整理。" data-category="観光" data-tags="ザンビア ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/zambia-travel-guide/" aria-label="ザンビア旅行ガイド｜ビクトリア滝と南ルアングワ、ドイツからの旅の選び方">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/zambia-editorial-004.webp" alt="深い峡谷の崖から流れ落ちる滝" class="article-card-image" width="720" height="540" srcset="/assets/images/living/zambia-editorial-004-480w.webp 480w, /assets/images/living/zambia-editorial-004.webp 720w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ザンビア旅行ガイド</h3><p>ビクトリア滝と南ルアングワ、ドイツからの旅の選び方</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ザンビア旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="ジンバブエ側のビクトリアの滝、歴史遺産とサファリの違いを紹介。ドイツからのアクセス、査証、越境、支払い、日数と予算を実写真で確認できます。" data-category="観光" data-tags="ジンバブエ ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/zimbabwe-travel-guide/" aria-label="ジンバブエ旅行ガイド｜ビクトリア滝、石造遺跡、ザンベジの自然を選ぶ旅">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/zimbabwe-editorial-023.webp" alt="幅広い崖から落ちる滝と水煙にかかる虹" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/zimbabwe-editorial-023-480w.webp 480w, /assets/images/living/zimbabwe-editorial-023-768w.webp 768w, /assets/images/living/zimbabwe-editorial-023.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ジンバブエ旅行ガイド</h3><p>ビクトリア滝、石造遺跡、ザンベジの自然を選ぶ旅</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ジンバブエ旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="南アフリカに囲まれた山の国レソトを写真で紹介。マセルと高地の文化、季節、道路と越境、ドイツからのアクセス、日本旅券の条件と費用の考え方を整理。" data-category="観光" data-tags="レソト ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/lesotho-travel-guide/" aria-label="レソト旅行ガイド｜山の王国の文化と自然、南アフリカからの移動を考える">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/lesotho-editorial-001.webp" alt="円すい形の屋根が特徴的な大きな建物" class="article-card-image" width="854" height="480" srcset="/assets/images/living/lesotho-editorial-001-480w.webp 480w, /assets/images/living/lesotho-editorial-001-768w.webp 768w, /assets/images/living/lesotho-editorial-001.webp 854w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>レソト旅行ガイド</h3><p>山の王国の文化と自然、南アフリカからの移動を考える</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: レソト旅行ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="全土レベル4の退避勧告を踏まえ、イランの都市・建築・食文化を過去の写真で知る特集。渡航を勧めず、歴史、地理、ドイツとの関係と公式安全情報を紹介。" data-category="観光" data-tags="イラン ドイツ発旅行 海外旅行 文化" data-published="2026-12-02">
-<a class="life-card-link" href="/germany/ja/living/iran-culture-guide/" aria-label="イランの歴史文化ガイド｜ペルセポリス、イスファハン、ヤズドを写真と地図で知る">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/images/living/iran-editorial-098.webp" alt="柱や石造の基礎が広がるペルセポリス遺跡" class="article-card-image" width="1200" height="900" srcset="/assets/images/living/iran-editorial-098-480w.webp 480w, /assets/images/living/iran-editorial-098-768w.webp 768w, /assets/images/living/iran-editorial-098.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>イランの歴史文化ガイド</h3><p>ペルセポリス、イスファハン、ヤズドを写真と地図で知る</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: イランの歴史文化ガイド">☆</button>
-</article>
-
 <article data-living-card data-search="生木のクリスマスツリーはどこへ出す？ NRWの3都市の回収条件、2mの長さ制限、飾りの外し方と持込先を公式情報で比較。ケルンは2027年1月7〜22日に無料回収、住所別の日程は公式カレンダーで確認します。" data-category="暮らし・買い物" data-tags="クリスマスツリー 生木 ゴミ分別 回収日 NRW 年末年始" data-published="2026-12-02">
 <a class="life-card-link" href="/germany/ja/living/christmas-tree-disposal-nrw/" aria-label="ドイツのクリスマスツリーの捨て方｜NRWの3都市で回収日を探す方法と2027年1月の準備">
 <div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/christmas-tree-disposal-nrw-photo-20261202.webp" alt="冬の住宅街でクリスマスツリーを回収場所に運ぶ住民" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/christmas-tree-disposal-nrw-photo-20261202-480w.webp 480w, /assets/img/living/christmas-tree-disposal-nrw-photo-20261202-768w.webp 768w, /assets/img/living/christmas-tree-disposal-nrw-photo-20261202.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
 <div class="life-card-copy"><h3>ドイツのクリスマスツリーの捨て方</h3><p>NRWの3都市で回収日を探す方法と2027年1月の準備</p></div>
 </a>
 <button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツのクリスマスツリーの捨て方">☆</button>
-</article>
-
-<article data-living-card data-search="ドイツから直行便で約4時間。トビリシの旧市街、スヴァネティの山岳景観、バトゥミの黒海、ジョージア料理を編集部の実写真で紹介。旅程、航空券、入国保険、安全情報、移動手段をまとめました。" data-category="観光" data-tags="ジョージア トビリシ コーカサス スヴァネティ ドイツ発旅行 海外旅行 ワイン" data-published="2026-12-01">
-<a class="life-card-link" href="/germany/ja/living/georgia-travel-guide/" aria-label="ドイツから行くジョージア旅行完全ガイド｜トビリシ・コーカサス・黒海・ワインを巡る旅">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/georgia-travel-guide.webp" alt="夕日に染まるコーカサスの峰々とスヴァネティの石造りの塔" class="article-card-image" width="1200" height="900" srcset="/assets/img/living/georgia-travel-guide-480w.webp 480w, /assets/img/living/georgia-travel-guide-768w.webp 768w, /assets/img/living/georgia-travel-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ドイツから行くジョージア旅行完全ガイド</h3><p>トビリシ・コーカサス・黒海・ワインを巡る旅</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツから行くジョージア旅行完全ガイド">☆</button>
 </article>
 
 <article data-living-card data-search="ドイツでクリスマス・年末年始に急病になったときの112と116117の使い分け、子どもの休日診療、NRWの当番医、薬局の探し方を公的情報に基づき解説。" data-category="医療・健康" data-tags="クリスマス 急病 救急 116117 112 薬局 小児科 休日診療" data-published="2026-11-29">
@@ -362,14 +226,6 @@
 <div class="life-card-copy"><h3>ドイツ料理・郷土料理ガイド</h3><p>地域別の名物、味と注文のしかた</p></div>
 </a>
 <button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツ料理・郷土料理ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="デュッセルドルフから車・鉄道で行ける週末旅行先33か所を5か国から厳選。片道の所要時間、城や湖への最後の乗り継ぎ、子連れでの歩き方、予算、予約先を日程別に比較できます。" data-category="観光" data-tags="デュッセルドルフ 週末旅行 日帰り旅行 子連れ旅行 鉄道旅行" data-published="2026-11-29">
-<a class="life-card-link" href="/germany/ja/living/duesseldorf-weekend-trips/" aria-label="デュッセルドルフ発の週末旅行33選｜日帰り・1泊2日・2泊3日で巡る5か国">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/duesseldorf-weekend-trips.webp" alt="川沿いの町とブドウ畑を見下ろす高台の古城" class="article-card-image" width="1280" height="720" srcset="/assets/img/living/duesseldorf-weekend-trips-480w.webp 480w, /assets/img/living/duesseldorf-weekend-trips-768w.webp 768w, /assets/img/living/duesseldorf-weekend-trips.webp 1280w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>デュッセルドルフ発の週末旅行33選</h3><p>日帰り・1泊2日・2泊3日で巡る5か国</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: デュッセルドルフ発の週末旅行33選">☆</button>
 </article>
 
 <article data-living-card data-search="ドイツの温泉・テルメ6施設を水着・サウナ・子どもの年齢条件で比較。ケルンとアーヘンの親子3人の入浴・駐車代、NRW4施設のクリスマスイブ・大みそか・元日の営業時間、予約と交通を確認できます。" data-category="季節・文化" data-tags="ドイツの温泉 テルメ サウナ デュッセルドルフ 子連れ スパ" data-published="2026-11-29">
@@ -530,14 +386,6 @@
 <div class="life-card-copy"><h3>デュッセルドルフ赴任ガイド</h3><p>渡独前から到着後・本帰国まで、やることと読む記事の順番</p></div>
 </a>
 <button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: デュッセルドルフ赴任ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="北ヘッセンの保養地バート・ヴィルドゥンゲンを、丘の上の旧市街、1403年の祭壇画、鉱泉と飲泉ホール、50ヘクタールの療養公園から読む1泊2日ガイド。中世の町が保養地へ変わった道筋を歩いてたどります。" data-category="観光" data-tags="バート・ヴィルドゥンゲン 週末旅行 温泉・保養地 ヘッセン" data-published="2026-11-15">
-<a class="life-card-link" href="/germany/ja/living/bad-wildungen-weekend-trip/" aria-label="バート・ヴィルドゥンゲン1泊2日｜ヨーロッパ最大級の療養公園と鉱泉の町を歩く">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/bad-wildungen-weekend-trip.webp" alt="南側から眺めたバート・ヴィルドゥンゲンの旧市街とフリードリヒシュタイン城（2017年撮影）" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/bad-wildungen-weekend-trip-480w.webp 480w, /assets/img/living/bad-wildungen-weekend-trip-768w.webp 768w, /assets/img/living/bad-wildungen-weekend-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>バート・ヴィルドゥンゲン1泊2日</h3><p>ヨーロッパ最大級の療養公園と鉱泉の町を歩く</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: バート・ヴィルドゥンゲン1泊2日">☆</button>
 </article>
 
 <article data-living-card data-search="配偶者が外国籍の家庭がドイツで出生届を出すときの準備を、書類の原本・翻訳者の資格・アポスティーユの要否に分けて整理します。出生地の戸籍登録所へ事前確認する項目、日本側の出生届と国籍留保の期限も解説します。" data-category="家族・子育て" data-tags="出生届 国際結婚 外国籍の配偶者 認定翻訳 アポスティーユ 国籍留保 出産" data-published="2026-11-14">
@@ -1020,158 +868,6 @@
 <button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ドイツで電気・インターネットを契約する方法">☆</button>
 </article>
 
-<article data-living-card data-search="アムステルダムを、運河、商業、市民の住まい、美術、自転車文化から読み解く1泊2日ガイド。定番を並べるのではなく、水と暮らす都市の個性を味わいます。" data-category="観光" data-tags="アムステルダム 週末旅行 オランダ OVpay 美術館" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/amsterdam-weekend-trip/" aria-label="アムステルダム週末旅行｜運河都市の成り立ちと市民文化を歩く">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/amsterdam-weekend-trip.webp" alt="アムステルダム週末旅行の記事イメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/amsterdam-weekend-trip-768w.webp 768w, /assets/img/living/amsterdam-weekend-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>アムステルダム週末旅行</h3><p>運河都市の成り立ちと市民文化を歩く</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: アムステルダム週末旅行">☆</button>
-</article>
-
-<article data-living-card data-search="ハンブルクを、ハンザ交易、港湾労働、倉庫街、現代建築、市民の水辺から読む週末ガイド。エルベ川と運河が街を変えてきた歴史をたどります。" data-category="観光" data-tags="ハンブルク 週末旅行 港町 ドイツ" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/hamburg-weekend-trip/" aria-label="ハンブルク1泊2日｜港・倉庫街・公共交通の船で水都を知る">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/hamburg-weekend-trip.webp" alt="ハンブルク1泊2日｜港・倉庫街・公共交通の船で水都を知る のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/hamburg-weekend-trip-480w.webp 480w, /assets/img/living/hamburg-weekend-trip-768w.webp 768w, /assets/img/living/hamburg-weekend-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ハンブルク1泊2日</h3><p>港・倉庫街・公共交通の船で水都を知る</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ハンブルク1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="ベルリンを、帝国、独裁、分断、再統一の記憶が重なる都市として紹介。記念碑、博物館、旧東西の街並みから、歴史との向き合い方を考える週末旅行です。" data-category="観光" data-tags="ベルリン 週末旅行 Mitte BVG モデルコース" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/berlin-weekend-trip/" aria-label="ベルリン1泊2日｜分断と再統一、現代文化を歩いて知る">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/berlin-weekend-trip.webp" alt="ベルリン週末旅行の記事イメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/berlin-weekend-trip-480w.webp 480w, /assets/img/living/berlin-weekend-trip-768w.webp 768w, /assets/img/living/berlin-weekend-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ベルリン1泊2日</h3><p>分断と再統一、現代文化を歩いて知る</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ベルリン1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="ブレーメンを、自治都市、ハンザ交易、童話、表現主義建築、港の記憶から読む週末ガイド。小さな旧市街に重なる市民文化を歩いて味わいます。" data-category="観光" data-tags="ブレーメン 週末旅行 旧市街 ハンザ都市" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/bremen-weekend-trip/" aria-label="ブレーメン週末旅行｜ハンザ都市の歴史とシュノーア地区を歩く">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/bremen-weekend-trip.webp" alt="ブレーメン週末旅行｜ハンザ都市の歴史とシュノーア地区を歩く のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/bremen-weekend-trip-480w.webp 480w, /assets/img/living/bremen-weekend-trip-768w.webp 768w, /assets/img/living/bremen-weekend-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ブレーメン週末旅行</h3><p>ハンザ都市の歴史とシュノーア地区を歩く</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ブレーメン週末旅行">☆</button>
-</article>
-
-<article data-living-card data-search="ブリュッセルを、ギルドの広場、職人街、多言語社会、美術、食文化から紹介。首都の華やかさと生活の歴史を一泊二日で対比して歩きます。" data-category="観光" data-tags="ブリュッセル 週末旅行 ベルギー 美術館" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/brussels-weekend-trip/" aria-label="ブリュッセル1泊2日｜広場、職人街、欧州都市の多層性を歩く">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/brussels-weekend-trip.webp" alt="ブリュッセル1泊2日｜広場、職人街、欧州都市の多層性を歩く のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/brussels-weekend-trip-480w.webp 480w, /assets/img/living/brussels-weekend-trip-768w.webp 768w, /assets/img/living/brussels-weekend-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ブリュッセル1泊2日</h3><p>広場、職人街、欧州都市の多層性を歩く</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ブリュッセル1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="パリを、セーヌ川、王権、革命、都市改造、多様な地区、美術館の成り立ちから読む週末ガイド。名所を追わず、一つの街の物語として歩きます。" data-category="観光" data-tags="パリ 週末旅行 フランス 美術館" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/paris-weekend-trip/" aria-label="パリ1泊2日｜セーヌ川・マレ地区と美術館一館を味わう">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/paris-weekend-trip.webp" alt="パリ1泊2日｜セーヌ川・マレ地区と美術館一館を味わう のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/paris-weekend-trip-480w.webp 480w, /assets/img/living/paris-weekend-trip-768w.webp 768w, /assets/img/living/paris-weekend-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>パリ1泊2日</h3><p>セーヌ川・マレ地区と美術館一館を味わう</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: パリ1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="ミュンヘンを、バイエルン王家、宗教、美術、ビール文化、二十世紀史、川辺の暮らしから紹介。華やかな州都の複雑な個性を歩いて知ります。" data-category="観光" data-tags="ミュンヘン 週末旅行 バイエルン 美術館" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/munich-weekend-trip/" aria-label="ミュンヘン週末旅行｜旧市街・美術館・イーザル川から選ぶ">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/munich-weekend-trip.webp" alt="ミュンヘン週末旅行｜旧市街・美術館・イーザル川から選ぶ のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/munich-weekend-trip-480w.webp 480w, /assets/img/living/munich-weekend-trip-768w.webp 768w, /assets/img/living/munich-weekend-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ミュンヘン週末旅行</h3><p>旧市街・美術館・イーザル川から選ぶ</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ミュンヘン週末旅行">☆</button>
-</article>
-
-<article data-living-card data-search="ロンドンを、王権、議会、帝国、公共文化、多民族社会が重なる都市として紹介。ウェストミンスターとテムズ川南岸を軸に一泊二日で歩きます。" data-category="観光" data-tags="ロンドン 週末旅行 イギリス 美術館" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/london-weekend-trip/" aria-label="ロンドン1泊2日｜ウェストミンスターと南岸から都市を読む">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/london-weekend-trip.webp" alt="ロンドン1泊2日｜ウェストミンスターと南岸から都市を読む のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/london-weekend-trip-768w.webp 768w, /assets/img/living/london-weekend-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ロンドン1泊2日</h3><p>ウェストミンスターと南岸から都市を読む</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ロンドン1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="コペンハーゲンを、海運、王室、市民生活、デザイン、自転車都市の歴史から紹介。港と街路を歩き、北欧らしさが生まれた背景を味わう週末旅行です。" data-category="観光" data-tags="コペンハーゲン 週末旅行 デンマーク デザイン" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/copenhagen-weekend-trip/" aria-label="コペンハーゲン週末旅行｜港町の歴史と北欧デザインを巡る">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/copenhagen-weekend-trip.webp" alt="コペンハーゲン週末旅行｜港町の歴史と北欧デザインを巡る のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/copenhagen-weekend-trip-768w.webp 768w, /assets/img/living/copenhagen-weekend-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>コペンハーゲン週末旅行</h3><p>港町の歴史と北欧デザインを巡る</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: コペンハーゲン週末旅行">☆</button>
-</article>
-
-<article data-living-card data-search="ワルシャワを、破壊と再建、王都、蜂起、ユダヤ人社会、社会主義期、現在の川辺文化から読む週末ガイド。街が記憶を形にする方法を歩きます。" data-category="観光" data-tags="ワルシャワ 週末旅行 ポーランド 公園" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/warsaw-weekend-trip/" aria-label="ワルシャワ1泊2日｜旧市街・王の道・ヴィスワ川をつなぐ週末旅">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/warsaw-weekend-trip.webp" alt="ワルシャワ1泊2日｜旧市街・王の道・ヴィスワ川をつなぐ週末旅 のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/warsaw-weekend-trip-768w.webp 768w, /assets/img/living/warsaw-weekend-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ワルシャワ1泊2日</h3><p>旧市街・王の道・ヴィスワ川をつなぐ週末旅</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ワルシャワ1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="クラクフを、王都、中世の市場、大学文化、ユダヤ人社会、戦争の記憶から読む週末ガイド。美しい旧市街の背後にある多層の歴史をたどります。" data-category="観光" data-tags="クラクフ 週末旅行 ポーランド 旧市街" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/krakow-weekend-trip/" aria-label="クラクフ1泊2日｜中央市場・ヴァヴェル城・旧ユダヤ人街を歩く">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/krakow-weekend-trip.webp" alt="クラクフ1泊2日｜中央市場・ヴァヴェル城・旧ユダヤ人街を歩く のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/krakow-weekend-trip-768w.webp 768w, /assets/img/living/krakow-weekend-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>クラクフ1泊2日</h3><p>中央市場・ヴァヴェル城・旧ユダヤ人街を歩く</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: クラクフ1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="プラハを、王都、宗教改革、多民族社会、国民文化、二十世紀の自由をめぐる歴史から紹介。城と旧市街を川の両側から味わいます。" data-category="観光" data-tags="プラハ 週末旅行 チェコ 旧市街" data-published="2026-06-29">
-<a class="life-card-link" href="/germany/ja/living/prague-weekend-trip/" aria-label="プラハ1泊2日｜王都の建築と市民文化をヴルタヴァ川沿いに歩く">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/prague-weekend-trip.webp" alt="プラハ1泊2日｜王都の建築と市民文化をヴルタヴァ川沿いに歩く のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/prague-weekend-trip-768w.webp 768w, /assets/img/living/prague-weekend-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>プラハ1泊2日</h3><p>王都の建築と市民文化をヴルタヴァ川沿いに歩く</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: プラハ1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="デュッセルドルフを日本人街、ケーニヒスアレー、旧市街、ライン川という異なる都市文化から紹介。在住者にも旅行者にも役立つ街歩きガイドです。" data-category="観光" data-tags="デュッセルドルフ 日本人街 Immermannstraße 旧市街 ライン川" data-published="2026-06-27">
-<a class="life-card-link" href="/germany/ja/living/duesseldorf-city-guide/" aria-label="デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/duesseldorf-city-guide.webp" alt="デュッセルドルフ観光ガイドの記事イメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/duesseldorf-city-guide-480w.webp 480w, /assets/img/living/duesseldorf-city-guide-768w.webp 768w, /assets/img/living/duesseldorf-city-guide.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>デュッセルドルフ観光ガイド</h3><p>日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: デュッセルドルフ観光ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="ケルンを大聖堂、ローマ都市、戦後復興、ライン川の街という四つの層から紹介。半日から一日で文化の輪郭をつかむ観光ガイドです。" data-category="観光" data-tags="ケルン 大聖堂 旧市街 ライン川 KVB" data-published="2026-06-27">
-<a class="life-card-link" href="/germany/ja/living/cologne-city-guide/" aria-label="ケルン観光ガイド｜大聖堂・旧市街・ライン川から街を読む">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/cologne-city-guide.webp" alt="ケルン観光ガイドの記事イメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/cologne-city-guide-480w.webp 480w, /assets/img/living/cologne-city-guide-768w.webp 768w, /assets/img/living/cologne-city-guide.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ケルン観光ガイド</h3><p>大聖堂・旧市街・ライン川から街を読む</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ケルン観光ガイド">☆</button>
-</article>
-
-<article data-living-card data-search="アーヘンを皇帝都市、温泉地、国境の街という三つの背景から紹介。大聖堂、旧市街、名物菓子を味わう日帰り旅行を文化中心に案内します。" data-category="観光" data-tags="アーヘン 日帰り旅行 NRW 大聖堂 Printen" data-published="2026-06-27">
-<a class="life-card-link" href="/germany/ja/living/aachen-day-trip/" aria-label="アーヘン日帰り観光｜皇帝の都の歴史と名物菓子を味わう">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/aachen-day-trip.webp" alt="アーヘン日帰り旅行の記事イメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/aachen-day-trip-480w.webp 480w, /assets/img/living/aachen-day-trip-768w.webp 768w, /assets/img/living/aachen-day-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>アーヘン日帰り観光</h3><p>皇帝の都の歴史と名物菓子を味わう</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: アーヘン日帰り観光">☆</button>
-</article>
-
-<article data-living-card data-search="ストラスブールを、大聖堂、川の産業、フランスとドイツの間で変化した都市、欧州統合、アルザス文化から読む週末ガイドです。" data-category="観光" data-tags="ストラスブール 週末旅行 フランス CTS P+R" data-published="2026-06-27">
-<a class="life-card-link" href="/germany/ja/living/strasbourg-weekend-trip/" aria-label="ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/strasbourg-weekend-trip.webp" alt="ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/strasbourg-weekend-trip-480w.webp 480w, /assets/img/living/strasbourg-weekend-trip-768w.webp 768w, /assets/img/living/strasbourg-weekend-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ストラスブール1泊2日</h3><p>旧市街とフランス・ドイツ文化をたどる</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ストラスブール1泊2日">☆</button>
-</article>
-
-<article data-living-card data-search="州内の公園、人工湖、国立公園、文化的な森、奇岩を、景観が生まれた歴史とともに紹介。自然を消費せず、地域との関係を味わう日帰りガイドです。" data-category="観光" data-tags="NRW 自然 公園 湖 バリアフリー" data-published="2026-06-27">
-<a class="life-card-link" href="/germany/ja/living/nrw-nature-relax-guide/" aria-label="ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/nrw-nature-relax-guide.webp" alt="ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場 のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/nrw-nature-relax-guide-768w.webp 768w, /assets/img/living/nrw-nature-relax-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>ノルトライン＝ヴェストファーレン州の自然5選</h3><p>公園・湖・森・岩場</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: ノルトライン＝ヴェストファーレン州の自然5選">☆</button>
-</article>
-
-<article data-living-card data-search="子どもとデュッセルドルフを訪れる家庭向けに、北公園、日本庭園、水族館・自然博物館の文化的な魅力を紹介。年齢や天候に合う楽しみ方を案内します。" data-category="観光" data-tags="子連れ デュッセルドルフ Nordpark Aquazoo ベビーカー" data-published="2026-06-27">
-<a class="life-card-link" href="/germany/ja/living/duesseldorf-family-trip/" aria-label="子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/duesseldorf-family-trip.webp" alt="子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/duesseldorf-family-trip-768w.webp 768w, /assets/img/living/duesseldorf-family-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>子連れデュッセルドルフ</h3><p>北公園と水族館・自然博物館を楽しむ</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: 子連れデュッセルドルフ">☆</button>
-</article>
-
-<article data-living-card data-search="子どもとケルンを訪れる家庭向けに、ライン公園、動物園、市立博物館を遊びと文化の両面から紹介。年齢や天候に合う一日の考え方を案内します。" data-category="観光" data-tags="子連れ ケルン Rheinpark 動物園 ベビーカー" data-published="2026-06-27">
-<a class="life-card-link" href="/germany/ja/living/cologne-family-trip/" aria-label="子連れケルン｜ライン公園と屋内施設で街を楽しむ">
-<div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/cologne-family-trip.webp" alt="子連れケルン｜ライン公園と屋内施設で街を楽しむ のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/cologne-family-trip-768w.webp 768w, /assets/img/living/cologne-family-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
-<div class="life-card-copy"><h3>子連れケルン</h3><p>ライン公園と屋内施設で街を楽しむ</p></div>
-</a>
-<button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="保存: 子連れケルン">☆</button>
-</article>
-
 <article data-living-card data-search="ドイツの銀行口座開設を日本語で解説。必要書類、Girokontoの選び方、支店型とオンライン型、本人確認、カード・ATM、Basiskontoまで整理します。" data-category="お金・税金" data-tags="銀行口座 口座開設 必要書類 Girokonto Basiskonto 初渡独" data-published="2026-06-12">
 <a class="life-card-link" href="/germany/ja/living/bank-account-germany/" aria-label="ドイツの銀行口座開設｜必要書類・選び方・Basiskonto">
 <div class="life-media"><div class="article-card-media card-media"><img src="/assets/img/living/bank-account-germany.webp" alt="ドイツの銀行窓口で口座開設について相談する日本人の住民" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/bank-account-germany-480w.webp 480w, /assets/img/living/bank-account-germany-768w.webp 768w, /assets/img/living/bank-account-germany.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div></div>
@@ -1342,53 +1038,7 @@
           </div>
         </section>
 
-        <section class="jc-section living-section" id="travel" aria-labelledby="livingTravelTitle">
-          <div class="jc-section-head">
-            <div>
-              <h2 id="livingTravelTitle">観光・週末旅行</h2>
-              <p>公開中の観光ガイドを、地域、週末、自然、家族の目的別に比較できます。各入口では移動負担、天候、同行者の条件から候補を絞れます。</p>
-            </div>
-          </div>
-          <p><a class="life-inline" href="/germany/ja/living/travel/">観光・週末旅行一覧へ</a></p>
-          <div class="living-travel-grid">
-            <article class="living-travel-card">
-              <h3>地域・街別</h3>
-              <p>NRW、ドイツ国内、近隣国の旅を地域・街名から探せます。</p>
-              <div class="living-route-links" aria-label="関連する観光記事">
-                <a href="/germany/ja/living/duesseldorf-city-guide/">デュッセルドルフ観光｜日本人街を起点にKö・旧市街・川を選ぶ</a>
-                <a href="/germany/ja/living/cologne-city-guide/">ケルン観光ガイド｜Hbf・大聖堂・旧市街・Deutzを一方向で回る</a>
-              </div>
-              <a class="jc-button is-primary living-card-action" href="/germany/ja/living/travel/area/">詳しく見る</a>
-            </article>
-            <article class="living-travel-card">
-              <h3>週末・日帰り旅行</h3>
-              <p>NRWからの日帰りと1泊旅行を、現地時間と予約負担で比較します。</p>
-              <div class="living-route-links" aria-label="関連する観光記事">
-                <a href="/germany/ja/living/aachen-day-trip/">アーヘン日帰り観光｜大聖堂・旧市街・Printenを回る</a>
-                <a href="/germany/ja/living/bremen-weekend-trip/">ブレーメン週末旅行｜旧市街・Schnoorの1泊2日</a>
-              </div>
-              <a class="jc-button is-primary living-card-action" href="/germany/ja/living/travel/weekend/">詳しく見る</a>
-            </article>
-            <article class="living-travel-card">
-              <h3>リラックス・自然</h3>
-              <p>川、公園、湖、森を、路面、設備、天候から選べます。</p>
-              <div class="living-route-links" aria-label="関連する観光記事">
-                <a href="/germany/ja/living/rhine-river-relax-guide/">ライン川沿いで過ごす休日：散歩・景色・カフェの楽しみ方</a>
-                <a href="/germany/ja/living/nrw-nature-relax-guide/">NRWの自然スポット入門：森・湖・公園でリラックスする休日</a>
-              </div>
-              <a class="jc-button is-primary living-card-action" href="/germany/ja/living/travel/relax/">詳しく見る</a>
-            </article>
-            <article class="living-travel-card">
-              <h3>家族・子連れ</h3>
-              <p>年齢、雨天、ベビーカー、トイレ、休憩条件から選べます。</p>
-              <div class="living-route-links" aria-label="関連する観光記事">
-                <a href="/germany/ja/living/duesseldorf-family-trip/">子連れで楽しむデュッセルドルフ観光：公園・川沿い・短時間ルート</a>
-                <a href="/germany/ja/living/cologne-family-trip/">家族で行くケルン観光：大聖堂周辺と休憩しやすいスポット</a>
-              </div>
-              <a class="jc-button is-primary living-card-action" href="/germany/ja/living/travel/family/">詳しく見る</a>
-            </article>
-          </div>
-        </section>
+        <section class="jc-section living-section" id="travel" aria-labelledby="livingTravelTitle"><div class="jc-section-head"><div><h2 id="livingTravelTitle">観光・週末旅行</h2><p>旅行ガイドは独立した観光・旅行カテゴリからご覧いただけます。</p></div><a class="life-primary" href="/germany/ja/living/travel/">観光・旅行一覧へ</a></div></section>
 
     <nav class="living-ribbon" aria-label="生活ディレクトリ">
       <a href="/germany/ja/eat/"><span>飲食店</span><small>地域・料理から探す</small></a>

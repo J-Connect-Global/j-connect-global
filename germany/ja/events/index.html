@@ -51,6 +51,8 @@
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <script src="/assets/js/cookie-consent.js" defer></script>
 
+<link rel="stylesheet" href="/assets/css/category-lists.css">
+
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"ドイツのニュース・イベント","description":"ドイツ生活に関係するニュース、サイトからのお知らせ、交流会・セミナーなどのイベント情報をまとめて確認できるハブです。","inLanguage":"ja","url":"https://j-connect-global.com/germany/ja/events/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://j-connect-global.com/germany/ja/"},{"@type":"ListItem","position":2,"name":"ドイツのニュース・イベント","item":"https://j-connect-global.com/germany/ja/events/"}]}</script>
 </head>
@@ -129,7 +131,7 @@
   </div>
 </header>
 <!-- LAYOUT:ja-header:end -->
-<main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack news-events-hub destination-hub">
+<main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack news-events-hub destination-hub category-list-hub">
   <div id="news-edition">
     <!-- CONTENT:events-edition:start -->
   <nav class="edition-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><span>ニュース・イベント</span></nav>
@@ -265,7 +267,7 @@
                 </div>
               </div>
             </div>
-            <div class="news-card-grid news-events-grid is-list-view" id="newsGrid" aria-live="polite" data-news-view-container>
+            <div class="news-card-grid news-events-grid is-list-view" id="newsGrid" data-category-list aria-live="polite" data-news-view-container>
               <!-- CONTENT:events-news-grid:start -->
 <article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの放送負担金2026｜住民データ照合・12月中旬からの確認書面" data-search="ドイツの放送負担金2026｜住民データ照合・12月中旬からの確認書面 住民データ照合の基準日は2026年11月8日、データ送信は11月9日〜12月8日予定。確認書面は12月14日ごろから順次発送予定です。同居人がすでに支払っている場合の回答方法を案内します。 住まい  ドイツ全土 放送負担金 住民登録 2026年11月 共同生活 個人情報 ドイツ行政 admin life-update germany life-info" data-news-category="admin life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-11-07">
   <div class="article-card-media card-media"><img src="/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2.webp" alt="テレビのある明るい自宅で届いた書面を開封する女性（AI生成イメージ）" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2-480w.webp 480w, /assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2-768w.webp 768w, /assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
@@ -641,8 +643,8 @@
           </div>
         </div>
         <div class="news-events-results">
-          <div class="jc-view-toggle" role="group" aria-label="コラムの表示切替" data-view-toggle="columns"><button type="button" data-view-mode="grid" aria-pressed="true">グリッド</button><button type="button" data-view-mode="list" aria-pressed="false">写真付きリスト</button><button type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button></div>
-          <div class="news-card-grid news-events-grid is-grid-view" id="columnGrid">
+          <div class="jc-view-toggle" role="group" aria-label="コラムの表示切替" data-view-toggle="columns"><button type="button" data-view-mode="grid" aria-pressed="false">グリッド</button><button type="button" data-view-mode="list" aria-pressed="true">写真付きリスト</button><button type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button></div>
+          <div class="news-card-grid news-events-grid is-list-view" id="columnGrid" data-category-list>
             <!-- CONTENT:events-column-grid:start -->
 <article class="news-card manual-news-card card--has-media">
   <div class="article-card-media card-media"><img src="/assets/img/events/barbara-branches-germany.webp" alt="2014年12月24日にオーストリアで撮影されたバルバラの枝に咲く白い花" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/barbara-branches-germany-480w.webp 480w, /assets/img/events/barbara-branches-germany-768w.webp 768w, /assets/img/events/barbara-branches-germany.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
@@ -1113,13 +1115,13 @@
               </div>
               <div class="news-events-results-actions">
                 <div class="news-events-view-toggle" role="group" aria-label="イベントの表示切替" data-view-toggle="events">
-                  <button class="news-events-view-button is-active" type="button" data-view-mode="grid" aria-pressed="true">グリッド</button>
-                  <button class="news-events-view-button" type="button" data-view-mode="list" aria-pressed="false">写真付きリスト</button>
+                  <button class="news-events-view-button" type="button" data-view-mode="grid" aria-pressed="false">グリッド</button>
+                  <button class="news-events-view-button" type="button" data-view-mode="list" aria-pressed="true">写真付きリスト</button>
               <button class="news-events-view-button" type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button>
                 </div>
               </div>
             </div>
-            <div class="jc-article-grid event-card-grid news-events-grid is-grid-view" id="eventArticleGrid" aria-live="polite" data-event-view-container>
+            <div class="jc-article-grid event-card-grid news-events-grid is-list-view" id="eventArticleGrid" data-category-list aria-live="polite" data-event-view-container>
         <!-- CONTENT:events-grid:start -->
         <a class="jc-article-card events-hub-card card--has-media" href="/germany/ja/events/europe-scenic-marathons/" data-events-card data-title="ヨーロッパの絶景マラソン完全ガイド｜ドイツ発で選ぶ32大会" data-category="遊び・スポーツ・家族" data-location="欧州各地 アルプス・湖岸・海岸・歴史都市・北欧・田園" data-tags="ヨーロッパの絶景マラソン 海外マラソン ユングフラウマラソン ツェルマットマラソン 家族旅行 ランニング" data-search="ヨーロッパの絶景マラソン完全ガイド｜ドイツ発で選ぶ32大会 ユングフラウ、ツェルマットから地中海、白夜の北欧まで32大会を比較。2027年の日程、参加費、標高差、途中関門、デュッセルドルフからの行き方と家族の応援場所を、大会公式情報から選べます。 遊び・スポーツ・家族 欧州各地 アルプス・湖岸・海岸・歴史都市・北欧・田園 各大会の開催日は比較表を参照 ヨーロッパの絶景マラソン 海外マラソン ユングフラウマラソン ツェルマットマラソン 家族旅行 ランニング" data-published="2026-11-29" data-event-date="" data-event-area="germany" data-event-category="family" data-event-format="" data-event-language="" data-event-price="">
           <div class="article-card-media card-media"><img src="/assets/img/events/europe-scenic-marathons.webp" alt="朝の光が差すアルプスの谷と青い湖を望む山道を、ランナーが進む写実的なイメージ" class="article-card-image" width="1280" height="720" srcset="/assets/img/events/europe-scenic-marathons-480w.webp 480w, /assets/img/events/europe-scenic-marathons-768w.webp 768w, /assets/img/events/europe-scenic-marathons.webp 1280w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>

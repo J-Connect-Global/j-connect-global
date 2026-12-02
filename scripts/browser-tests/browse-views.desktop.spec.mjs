@@ -11,6 +11,7 @@ for (const viewport of [{ width: 1440, height: 1000 }, { width: 390, height: 844
     const visible = page.locator("[data-destination]:visible");
     const count = await cards.count();
     expect(count).toBeGreaterThan(20);
+    await expect(page.locator('#destination-results')).toHaveClass(/is-list-view/);
     await expect(visible).toHaveCount(count);
     await expect(page.locator("[data-destination-more], #travel-guides")).toHaveCount(0);
 
@@ -53,6 +54,38 @@ test("all travel entry pages use a photo hero, instant region selection and shar
     await expect(page.locator("[data-view-mode]")).toHaveCount(3);
     await expect(page.locator('[name="region"]')).toBeVisible();
   }
+});
+
+test("Home plays the brand film in place at medium volume and stops when closed", async ({ page }) => {
+  await openRoute(page, '/germany/ja/');
+  const url = page.url();
+  const trigger = page.getByRole('link', { name: /公式ブランドムービー.*40秒/ });
+  await trigger.click();
+  const dialog = page.locator('#home-brand-film-dialog');
+  await expect(dialog).toBeVisible();
+  expect(page.url()).toBe(url);
+  const video = dialog.locator('video');
+  expect(await video.evaluate(v => v.volume)).toBe(0.5);
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  expect(await video.evaluate(v => v.paused)).toBe(true);
+  await expect(trigger).toBeFocused();
+});
+
+test("travel articles belong to the separate travel category and retain original URLs", async ({ page }) => {
+  await openRoute(page, '/germany/ja/living/');
+  await expect(page.locator('[data-living-card][data-category="観光"]')).toHaveCount(0);
+  await expect(page.locator('[data-living-results]')).toHaveClass(/is-list-view/);
+  await openRoute(page, '/germany/ja/living/travel/');
+  await expect(page.locator('.category-browse-sidebar')).toBeVisible();
+  await expect(page.locator('[data-destination] a[href$="/namibia-travel-guide/"]')).toHaveCount(1);
+  await openRoute(page, '/germany/ja/living/namibia-travel-guide/');
+  await expect(page.locator('.header-nav a[aria-current]')).toHaveText('観光・旅行');
+  await expect(page.locator('a.article-back-link')).toHaveAttribute('href', '/germany/ja/living/travel/');
+  await openRoute(page, '/germany/ja/events/');
+  await expect(page.locator('#eventArticleGrid')).toHaveClass(/is-list-view/);
+  await openRoute(page, '/germany/ja/learn-german/');
+  await expect(page.locator('#learningArticleGrid')).toHaveClass(/is-list-view/);
 });
 
 test("photo-free mode remains available for other article collections", async ({ page }) => {

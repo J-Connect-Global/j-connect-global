@@ -63,14 +63,14 @@
   }
   let bookmarks = new Set();
   try { const values = JSON.parse(readStorage('jconnectLivingSavedArticles')); if (Array.isArray(values)) bookmarks = new Set(values); } catch { /* Start with an empty set. */ }
-  let mode = 'grid';
+  let mode = 'list';
   const pageSize = () => narrow.matches ? 12 : 6;
   let limit = pageSize();
   function readLocation() {
     const params = new URLSearchParams(location.search);
     for (const field of [q, category, audience, region, tag, sort]) field.value = params.get(field.name) || '';
     saved.checked = params.get('saved') === '1';
-    mode = window.JConnectListViews.normalize(params.get('view') || readStorage('jconnectLivingColumnView'));
+    mode = window.JConnectListViews.normalize(params.get('view') || readStorage('jconnectLivingColumnView'), 'list');
     limit = Math.max(pageSize(), Number(history.state?.livingLimit) || 0);
   }
   function writeLocation() {
@@ -79,7 +79,7 @@
       if (field.value) url.searchParams.set(field.name, field.value); else url.searchParams.delete(field.name);
     }
     if (saved.checked) url.searchParams.set('saved', '1'); else url.searchParams.delete('saved');
-    if (mode !== 'grid') url.searchParams.set('view', mode); else url.searchParams.delete('view');
+    if (mode !== 'list') url.searchParams.set('view', mode); else url.searchParams.delete('view');
     history.replaceState({ ...history.state, livingLimit: limit }, '', url);
   }
   function show() {

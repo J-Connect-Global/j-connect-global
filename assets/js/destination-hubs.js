@@ -46,7 +46,7 @@
   const fields = ['region', 'theme', 'duration'];
   const container = document.getElementById('destination-results');
   const buttons = [...document.querySelectorAll('[data-jc-view-target="destination-results"] [data-view-mode]')];
-  let mode = 'grid';
+  let mode = 'list';
 
   function restore() {
     const params = new URLSearchParams(location.search);
@@ -65,7 +65,7 @@
     cards.forEach(card => { card.hidden = !visible.has(card); });
     document.querySelector('[data-destination-empty]').hidden = matches.length > 0;
     document.querySelector('[data-destination-count]').textContent = matches.length + '件';
-    mode = window.JConnectListViews.normalize(params.get('view'));
+    mode = window.JConnectListViews.normalize(params.get('view'), 'list');
     window.JConnectListViews.apply(container, mode, buttons);
     if (location.hash === '#edition-credits') document.getElementById('edition-credits')?.setAttribute('open', '');
   }
@@ -78,7 +78,7 @@
       else url.searchParams.delete(field);
     }
     url.searchParams.delete('show');
-    if (mode === 'grid') url.searchParams.delete('view');
+    if (mode === 'list') url.searchParams.delete('view');
     else url.searchParams.set('view', mode);
     history.replaceState(history.state, '', url);
     restore();

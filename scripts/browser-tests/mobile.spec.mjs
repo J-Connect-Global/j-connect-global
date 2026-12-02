@@ -247,6 +247,8 @@ test("phone living guide switches from cards to a compact list and reveals more 
   test.skip((page.viewportSize()?.width || 360) >= 760, "phone layout only");
   await openRoute(page, "/germany/ja/living/");
   const grid = page.locator(".living-column-grid");
+  await expect(grid).toHaveClass(/is-list-view/);
+  await page.locator('[data-living-view="grid"]').click();
   await expect(grid).toHaveClass(/is-grid-view/);
   await page.locator('[data-living-view="list"]').click();
   await expect(grid).toHaveClass(/is-list-view/);

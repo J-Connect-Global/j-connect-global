@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { headerNavigation } from './header-navigation.mjs';
+import { headerNavigation, isTravelUrl } from './header-navigation.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
@@ -93,6 +93,11 @@ const contentTypes = {
     backText: 'ドイツ語・学びへ戻る'
   }
 };
+
+function articleHubConfig(type, item) {
+  if (type !== 'living' || item.category !== '観光') return contentTypes[type];
+  return { ...contentTypes.living, label: '観光・旅行', hubUrl: '/germany/ja/living/travel/', backText: '観光・旅行一覧へ戻る' };
+}
 
 const travelHubConfigs = [
   {
@@ -358,7 +363,7 @@ function writeArticlePage(type, item, allItems) {
 }
 
 function renderArticlePage(type, item, bodyHtml, allItems) {
-  const config = contentTypes[type];
+  const config = articleHubConfig(type, item);
   const title = `${item.meta_title || item.title} | ${SITE_NAME}`;
   const canonicalHref = absoluteUrl(item.canonical_url);
   const metaBlock = renderArticleMetaSpans(type, item);
@@ -434,7 +439,7 @@ ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/c
 }
 
 function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
-  const config = contentTypes[type];
+  const config = articleHubConfig(type, item);
   const related = getExplicitRelatedItems(item, allItems).filter((entry) => entry.published);
   const sidebar = related.map((entry) => `<a class="reader-related-card" href="${escapeAttribute(entry.url)}">
     ${renderCardMedia(entry, entry.type)}
@@ -1278,8 +1283,8 @@ function renderStructuredData(type, item, title, canonicalHref) {
       {
         '@type': 'ListItem',
         position: 2,
-        name: contentTypes[type].label,
-        item: absoluteUrl(contentTypes[type].hubUrl)
+        name: articleHubConfig(type, item).label,
+        item: absoluteUrl(articleHubConfig(type, item).hubUrl)
       },
       {
         '@type': 'ListItem',
@@ -1719,7 +1724,7 @@ function updateHub(type, items) {
   const hubPath = config.hubPath;
   const features = readJson('content/registry/living-features.json');
   const priority = new Map(features.map((feature, index) => [feature.slug, index]));
-  const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
+  const published = sortForHub(items).filter((item) => item.published && item.hub_visible && item.category !== '観光');
   published.sort((a, b) => (priority.get(a.slug) ?? features.length) - (priority.get(b.slug) ?? features.length));
   const cards = published
     .map(item => renderLivingHubCard(item, features[priority.get(item.slug)]).replace(/^[ \t]+/gm, ''))
@@ -1834,7 +1839,7 @@ function travelHeroImage(slug) {
 
 function renderViewToggle(target) {
   const options = [['grid', 'グリッド'], ['list', '写真付きリスト'], ['compact', '1行リスト']];
-  return `<div class="jc-view-toggle" role="group" aria-label="表示切替" data-jc-view-target="${target}">${options.map(([mode, label]) => `<button type="button" data-view-mode="${mode}" aria-pressed="${mode === 'grid'}">${label}</button>`).join('')}</div>`;
+  return `<div class="jc-view-toggle" role="group" aria-label="表示切替" data-jc-view-target="${target}">${options.map(([mode, label]) => `<button type="button" data-view-mode="${mode}" aria-pressed="${mode === 'list'}">${label}</button>`).join('')}</div>`;
 }
 
 function renderTravelResults(items, credits, config) {
@@ -1847,12 +1852,13 @@ function renderTravelResults(items, credits, config) {
     ['theme', 'テーマ', [['culture', '街歩き・文化'], ['nature', '自然・川辺'], ['family', '家族・子連れ']]],
     ['duration', '日程', [['day', '日帰り'], ['weekend', '1泊・週末'], ['long', '2泊以上']]]
   ];
-  const selects = fields.map(([field, label, options]) => `<label><span class="edition-sr">${label}</span><select name="${field}"><option value="">${label}：すべて</option>${options.map(([key, text]) => `<option value="${key}">${text}</option>`).join('')}</select></label>`).join('');
+  const selects = fields.map(([field, label, options]) => `<label><span>${label}</span><select name="${field}"><option value="">すべて</option>${options.map(([key, text]) => `<option value="${key}">${text}</option>`).join('')}</select></label>`).join('');
   return `<section class="edition-travel-sections" aria-labelledby="destination-heading">
-    <form class="edition-filter" data-destination-filter role="search" aria-label="行き先で絞り込む"><strong>行き先で絞り込む</strong>${selects}</form>
+    <div class="category-browse-layout"><aside class="category-browse-sidebar" aria-label="旅行先の絞り込み"><form class="edition-filter" data-destination-filter role="search" aria-label="行き先で絞り込む"><h2>行き先で絞り込む</h2>${selects}</form><nav aria-label="旅行の目的"><a href="/germany/ja/living/travel/">すべての旅行先</a><a href="/germany/ja/living/travel/area/">地域・街別</a><a href="/germany/ja/living/travel/weekend/">週末・日帰り旅行</a><a href="/germany/ja/living/travel/family/">家族・子連れ</a><a href="/germany/ja/living/travel/relax/">自然・リラックス</a></nav></aside><div class="category-browse-results">
     <div class="edition-heading travel-results-heading"><h2 id="destination-heading">${config.slug ? '観光ガイド' : 'おすすめの旅行先'}</h2><span data-destination-count role="status">${items.length}件</span>${renderViewToggle('destination-results')}</div>
-    <div class="edition-card-grid" id="destination-results" data-destination-results>${destinations}</div>
+    <div class="edition-card-grid is-list-view" id="destination-results" data-destination-results>${destinations}</div>
     <div data-destination-empty hidden><p>条件に合う旅行先がありません。</p><button class="edition-button" type="button" data-destination-reset>条件をすべて解除</button></div>
+    </div></div>
   </section>`;
 }
 
@@ -1867,7 +1873,7 @@ function renderTravelEdition(items, config) {
     <img ${renderArticleImageAttributes(travelHeroImage(config.slug), travelHeroAlt[config.slug], 'edition-hero-image', 'eager')} fetchpriority="high">
     <figcaption class="edition-photo-note">AI生成イメージ</figcaption>
   </figure>` : renderEditionHero(hero, preferred ? feature : {}, '特集｜週末旅行', credits);
-  return `<main id="main-content" tabindex="-1" class="jc-shell jc-main destination-hub travel-edition"${config.slug ? ` data-travel-hub="${config.slug}"` : ''}>
+  return `<main id="main-content" tabindex="-1" class="jc-shell jc-main destination-hub travel-edition category-list-hub"${config.slug ? ` data-travel-hub="${config.slug}"` : ''}>
     ${config.slug ? `<nav class="edition-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="/germany/ja/living/travel/">観光・旅行</a><span aria-hidden="true">›</span><span>${escapeHtml(title)}</span></nav>` : renderHubCrumb('観光・旅行')}
     <div class="edition-intro"><div><h1>${escapeHtml(title)}</h1><p>${escapeHtml(lead)}</p></div></div>
     ${banner}
@@ -1912,7 +1918,7 @@ function updateEventsHub(items) {
   html = replaceMarkedDivContent(
     html,
     'events-column-grid',
-    /<div class="news-card-grid news-events-grid is-grid-view" id="columnGrid"[^>]*>/,
+    /<div class="news-card-grid news-events-grid is-(?:grid|list)-view" id="columnGrid"[^>]*>/,
     columnCards,
     0
   );
@@ -2023,7 +2029,7 @@ function updateTravelHubs(livingItems, pages) {
 
 function renderTravelHubPage(config, page, items) {
   const canonicalHref = absoluteUrl(page.canonical_url || page.url);
-  const title = `${config.title} | 生活・手続き | ${SITE_NAME}`;
+  const title = `${config.title} | 観光・旅行 | ${SITE_NAME}`;
   const description = page.description || config.lead;
   const structuredData = {
     '@context': 'https://schema.org',
@@ -2039,8 +2045,8 @@ function renderTravelHubPage(config, page, items) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'ホーム', item: absoluteUrl('/germany/ja/') },
-          { '@type': 'ListItem', position: 2, name: '生活・手続き', item: absoluteUrl('/germany/ja/living/') },
-          { '@type': 'ListItem', position: 3, name: config.title, item: canonicalHref }
+          ...(config.slug ? [{ '@type': 'ListItem', position: 2, name: '観光・旅行', item: absoluteUrl('/germany/ja/living/travel/') },
+          { '@type': 'ListItem', position: 3, name: config.title, item: canonicalHref }] : [{ '@type': 'ListItem', position: 2, name: '観光・旅行', item: canonicalHref }])
         ]
       },
       {
@@ -2089,6 +2095,7 @@ ${indent(renderJaHreflang(canonicalHref), 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/destination-hubs.css">
+  <link rel="stylesheet" href="/assets/css/category-lists.css">
   <script src="/assets/js/destination-hubs.js" defer></script>
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <script src="/assets/js/cookie-consent.js" defer></script>
@@ -2549,7 +2556,7 @@ function updateSearchIndex(allItems, pages) {
       title: item.title,
       description: item.summary,
       url: item.url,
-      category: contentTypes[item.type].label,
+      category: articleHubConfig(item.type, item).label,
       ...searchEntryImage(item),
       headings: extractSearchHeadings(item.markdown),
       tags: item.type === 'learn-german'
@@ -2622,7 +2629,7 @@ function pageToSearchEntry(page) {
     title: page.title,
     description: page.description,
     url: page.url,
-    category: pillarLabels[page.pillar] || page.pillar || 'J-CONNECTについて',
+    category: isTravelUrl(page.url) ? '観光・旅行' : pillarLabels[page.pillar] || page.pillar || 'J-CONNECTについて',
     tags: page.tags.length ? page.tags : [page.type, page.pillar].filter(Boolean)
   };
 }

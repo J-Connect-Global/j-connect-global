@@ -169,6 +169,11 @@
     </div>
     <a class="home-brand-film" href="/germany/ja/about/#brand-film"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path class="home-film-play" d="m10 7.5 6 4.5-6 4.5z"/></svg><span>公式ブランドムービー</span><small>40秒</small><span aria-hidden="true">›</span></a>
   </header>
+  <dialog class="home-film-dialog" id="home-brand-film-dialog" aria-labelledby="home-film-title">
+    <div class="home-film-dialog-heading"><h2 id="home-film-title">J-Connect 公式ブランドムービー</h2><button class="home-film-close" type="button" aria-label="動画を閉じる">×</button></div>
+    <video controls playsinline preload="none" width="1280" height="720" poster="/assets/img/brand/jc001-brand-film-poster.webp" aria-label="J-Connect 公式ブランドムービー（40秒）"><source src="/assets/video/jc001-brand-film-v07-720p.mp4" type="video/mp4"></video>
+    <p>ドイツの暮らしを、もっと豊かに。 <span>40秒 · AI生成映像</span></p>
+  </dialog>
   <div class="home-seasonal">
     <!-- CONTENT:home-seasonal:start -->
     <a class="home-banner" href="/germany/ja/events/cologne-christmas-markets-2026-guide/">
@@ -838,6 +843,7 @@
   })();
 </script>
 <script src="/assets/js/main.js"></script>
+<script src="/assets/js/home-brand-film.js" defer></script>
 <script src="/assets/js/jc-chat-widget.js?v=20261202a" defer></script>
 
 </body>

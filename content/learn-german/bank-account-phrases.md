@@ -1,9 +1,9 @@
 ---
 id: "G007"
-title: "銀行口座開設で使うドイツ語"
+title: "ドイツの銀行口座開設で使うドイツ語｜本人確認・手数料・カード・オンラインバンキング"
 slug: "bank-account-phrases"
 category: "銀行・保険"
-summary: "銀行口座の開設、本人確認、必要書類、予約、オンラインバンキングで使う基本フレーズです。"
+summary: "銀行口座開設、必要書類、手数料、本人確認、カード、オンラインバンキングで使えるドイツ語を対訳、3つの実践会話、メール文例で紹介。"
 status: "published"
 published: true
 published_at: "2026-06-20"
@@ -11,72 +11,167 @@ last_verified: "2026-06-20"
 tags: ["銀行口座","本人確認","A1"]
 canonical_url: "/germany/ja/learn-german/bank-account-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-06-20"
+updated_at: "2026-12-02"
+official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres Onlinebanking（2026年12月2日確認）","url":"https://www.verbraucherzentrale.de/sites/default/files/2021-12/smsu_modul_4_risiken_im_netz_2112.pdf#page=33"}]
 ---
 
-# 銀行口座開設で使うドイツ語
+# ドイツの銀行口座開設で使うドイツ語｜本人確認・手数料・カード・オンラインバンキング
 
-この記事は、銀行口座の開設や本人確認で必要になるドイツ語を、質問の目的ごとにまとめたフレーズ集です。必要書類、費用、カード、オンライン手続きについて、初級者でも短く確認できるようにします。窓口へ行く前に、自分が聞きたい項目だけ選んで練習できます。
+ドイツで銀行口座を開くときは、必要書類、毎月の維持費、カードやオンラインバンキングの使い方を確認する必要があります。このガイドは、初めての口座開設や銀行から届くドイツ語の案内に困った人向けに、窓口・電話・メールで使える日本語訳付きフレーズを整理したものです。会話例を練習して自分が聞きたい条件に置き換えられます。
 
-## 使い方
-銀行では、口座を開きたいこと、本人確認をしたいこと、必要書類を知りたいことを短く伝えます。難しい説明を一度に聞くより、手順を紙やメールで確認してもらうと進めやすくなります。
-
-![銀行の窓口で口座開設について相談する人](/assets/images/learn-german/bank-account-phrases-scene-20261202.webp "AI生成の編集イメージ。銀行の窓口で口座開設について相談する人。")
-
-## 基本フレーズ
+## 銀行でまず確認する6つの質問
 
 | 場面 | ドイツ語 | 日本語 |
 | --- | --- | --- |
-| 口座を開きたい | Ich möchte ein Girokonto eröffnen. | 普通口座を開設したいです。 |
-| 予約したい | Ich hätte gern einen Termin zur Kontoeröffnung. | 口座開設の予約を取りたいです。 |
-| 必要書類を聞く | Welche Unterlagen brauche ich? | どの書類が必要ですか。 |
-| 本人確認 | Ich möchte meine Identität bestätigen. | 本人確認をしたいです。 |
-| 住所証明 | Reicht die Meldebescheinigung als Nachweis? | 住民登録証明書は証明として足りますか。 |
-| カード | Wann bekomme ich die Bankkarte? | 銀行カードはいつ届きますか。 |
-| オンラインバンキング | Wie aktiviere ich das Online-Banking? | オンラインバンキングはどう有効化しますか。 |
-| 手数料 | Gibt es monatliche Gebühren? | 月額手数料はありますか。 |
+| 口座を開く | Ich möchte ein Girokonto eröffnen. | 普通口座を開設したいです。 |
+| 予約 | Muss ich dafür einen Termin vereinbaren? | そのために予約を取る必要がありますか。 |
+| 書類 | Welche Unterlagen benötige ich? | どの書類が必要ですか。 |
+| 費用 | Welche monatlichen Gebühren fallen an? | 毎月どの費用がかかりますか。 |
+| カード | Welche Karten sind im Kontomodell enthalten? | この口座プランにはどのカードが含まれますか。 |
+| アプリ | Wie richte ich das Online-Banking ein? | オンラインバンキングはどう設定しますか。 |
 
-## 窓口での会話例
+![銀行の窓口で口座開設について相談する人](/assets/images/learn-german/bank-account-phrases-scene-20261202.webp "AI生成の編集イメージ。銀行の窓口で口座開設について相談する人。")
 
-**Ich:** Guten Tag. Ich möchte ein Girokonto eröffnen.
+口座の条件は銀行やプランによって違います。口座の選び方や書類については[ドイツの銀行口座開設ガイド](/germany/ja/living/bank-account-germany/)も参照してください。
 
-**Bank:** Haben Sie einen Ausweis und eine Meldebescheinigung dabei?
+## 会話例1：窓口で口座開設を申し込む
 
-**Ich:** Ja, meinen Pass habe ich dabei. Reicht die Meldebescheinigung als Nachweis?
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Tag. Ich möchte ein Girokonto eröffnen. | こんにちは。普通口座を開設したいです。 |
+| 銀行担当者 | Haben Sie einen gültigen Ausweis dabei? | 有効な身分証を持参しましたか。 |
+| 自分 | Ja, hier ist mein Reisepass. Welche weiteren Unterlagen benötigen Sie? | はい、こちらがパスポートです。他に必要な書類はありますか。 |
+| 銀行担当者 | Wir benötigen noch einen Nachweis Ihrer Adresse. | 住所を証明する書類も必要です。 |
+| 自分 | Reicht meine Meldebescheinigung als Nachweis aus? | 住民登録証明書で足りますか。 |
+| 銀行担当者 | In diesem Fall ja. | この場合は大丈夫です。 |
+| 自分 | Gut. Können Sie mir auch die monatlichen Gebühren erklären? | 分かりました。月額費用も説明していただけますか。 |
 
-**Bank:** Ja. Wir brauchen außerdem Ihre Telefonnummer und E-Mail-Adresse.
+この会話に出てくる必要書類は架空の銀行での例です。実際に持参するものは申込先に確認しましょう。
 
-**Ich:** Verstehe. Wie aktiviere ich später das Online-Banking?
+## 必要書類と本人確認を尋ねる
 
-## オンライン銀行でよく見る言葉
-
-| ドイツ語 | 意味 |
+| ドイツ語 | 日本語 |
 | --- | --- |
-| Identitätsprüfung | 本人確認 |
-| Ausweis | 身分証 |
-| Meldebescheinigung | 住民登録証明書 |
-| Kontoführung | 口座維持 |
-| PIN | 暗証番号 |
-| TAN | 取引認証番号 |
-| Überweisung | 振込 |
-| Lastschrift | 口座引き落とし |
+| Kann ich das Konto mit meinem Reisepass eröffnen? | パスポートで口座を開設できますか。 |
+| Benötigen Sie auch meinen Aufenthaltstitel? | 滞在許可証も必要ですか。 |
+| Benötige ich meine Steueridentifikationsnummer? | 税務識別番号は必要ですか。 |
+| Kann ich das fehlende Dokument nachreichen? | 不足している書類を後から提出できますか。 |
+| Wie funktioniert die Identitätsprüfung? | 本人確認はどう行いますか。 |
+| Ist eine persönliche Vorsprache notwendig? | 本人が窓口に行く必要がありますか。 |
+| Kann ich die Unterlagen online einreichen? | 書類をオンラインで提出できますか。 |
+| Gibt es eine Anleitung für die Identifizierung per Video? | ビデオによる本人確認の案内はありますか。 |
 
-## メール問い合わせ例
+## 料金・カード・振込に関する質問
 
-Betreff: Frage zur Kontoeröffnung
+| 場面 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 維持費 | Ist die Kontoführung kostenlos? | 口座維持費は無料ですか。 |
+| 無料の条件 | Unter welchen Voraussetzungen ist das Konto kostenlos? | どの条件を満たせば口座が無料になりますか。 |
+| カード発行 | Kostet die Ausstellung der Karte etwas? | カード発行に費用はかかりますか。 |
+| 年会費 | Gibt es eine jährliche Kartengebühr? | カードの年会費はありますか。 |
+| 現金引き出し | Wo kann ich kostenlos Bargeld abheben? | どこで無料で現金を引き出せますか。 |
+| 送金 | Welche Gebühren fallen bei Überweisungen ins Ausland an? | 海外送金の手数料はいくらですか。 |
+| 口座明細 | Wie kann ich meine Kontoauszüge herunterladen? | 口座明細をどうダウンロードできますか。 |
+| 解約 | Wie kann ich mein Konto kündigen? | 口座をどう解約できますか。 |
 
-Sehr geehrte Damen und Herren,
+`kostenlos`（無料）がどのサービスを指すのかを確認しましょう。口座維持、カード、ATM、送金では条件が異なることがあります。
 
-ich möchte ein Girokonto eröffnen. Könnten Sie mir bitte mitteilen, welche Unterlagen ich brauche und ob ich einen Termin vereinbaren muss?
+## 会話例2：無料の条件を窓口で確認する
 
-Vielen Dank im Voraus.
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 銀行担当者 | Wir bieten verschiedene Kontomodelle an. | 複数の口座プランがあります。 |
+| 自分 | Welches Konto eignet sich für den Alltag? | 日常用途にはどの口座が適していますか。 |
+| 銀行担当者 | Das hängt davon ab, welche Leistungen Sie benötigen. | 必要なサービスによります。 |
+| 自分 | Mir sind niedrige Gebühren und Online-Banking wichtig. Welche Kosten kommen auf mich zu? | 手数料が安いこととオンラインバンキングが大切です。どの費用がかかりますか。 |
+| 銀行担当者 | Hier finden Sie die Preisübersicht der einzelnen Kontomodelle. | こちらに各プランの料金一覧があります。 |
+| 自分 | Vielen Dank. Darf ich die Übersicht mitnehmen und zu Hause vergleichen? | ありがとうございます。持ち帰って比較してもよいですか。 |
 
-Mit freundlichen Grüßen
+費用を比較したいときは `Preisübersicht` や `Preis- und Leistungsverzeichnis`（料金・サービス一覧）を尋ねると確認しやすくなります。
 
-[Name]
+## オンラインバンキング・カードのトラブル
 
-## メモ
+| ドイツ語 | 日本語 |
+| --- | --- |
+| Wie aktiviere ich den Online-Zugang? | オンラインアクセスをどう有効にしますか。 |
+| Ich habe meine Zugangsdaten noch nicht erhalten. | アクセス情報がまだ届いていません。 |
+| Ich kann mich nicht in der App anmelden. | アプリにログインできません。 |
+| Ich habe meine PIN vergessen. | 暗証番号を忘れました。 |
+| Meine Karte ist gesperrt. | カードが利用停止になっています。 |
+| Ich habe meine Karte verloren. Wie kann ich sie sperren lassen? | カードを紛失しました。利用停止にはどうすればよいですか。 |
+| Ich kenne diese Abbuchung nicht. | この引き落としに心当たりがありません。 |
+| Wie kann ich eine unklare Abbuchung melden? | 不明な引き落としをどう報告できますか。 |
 
-* パスポート、滞在許可、住所登録書類、税番号など、銀行によって求められる書類が違います。
-* オンライン銀行では VideoIdent や PostIdent などの本人確認が出てくることがあります。
-* 口座維持費、カード手数料、送金手数料を開設前に確認しましょう。
+カードの紛失や不審な取引は、銀行が案内する公式の連絡先やアプリで速やかに相談してください。消費者センターも、PINやTANなどの認証情報を第三者に伝えないよう案内しています。メールの文例にも認証情報は記入せず、[安全なオンラインバンキングの案内](https://www.verbraucherzentrale.de/sites/default/files/2021-12/smsu_modul_4_risiken_im_netz_2112.pdf#page=33)を参考にしてください。
+
+## 会話例3：オンラインバンキングにログインできない
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Tag. Ich kann mich momentan nicht im Online-Banking anmelden. | こんにちは。現在オンラインバンキングにログインできません。 |
+| 銀行担当者 | Welche Fehlermeldung wird angezeigt? | どのエラーメッセージが表示されますか。 |
+| 自分 | Es wird angezeigt, dass mein Zugang gesperrt ist. | アクセスが停止されていると表示されます。 |
+| 銀行担当者 | Wir erklären Ihnen gern, wie Sie den Zugang wieder freischalten können. | アクセスを再び有効にする方法をご案内します。 |
+| 自分 | Vielen Dank. Gibt es dafür eine Anleitung in der App? | ありがとうございます。アプリ内にその手順の案内はありますか。 |
+
+## コピペできるメール文例
+
+### 口座開設に必要な書類を確認する
+
+**件名：** Frage zur Kontoeröffnung
+
+> Sehr geehrte Damen und Herren,
+>
+> ich möchte ein Girokonto eröffnen. Könnten Sie mir bitte mitteilen, welche Unterlagen ich hierfür benötige und ob eine vorherige Terminvereinbarung notwendig ist?
+>
+> Vielen Dank im Voraus.
+>
+> Mit freundlichen Grüßen
+> [Name]
+
+日本語：普通口座を開設したいです。必要書類と事前予約の要否を教えていただけますでしょうか。
+
+### 口座の料金について問い合わせる
+
+**件名：** Rückfrage zu den Kontoführungsgebühren
+
+> Guten Tag,
+>
+> ich interessiere mich für Ihr Kontomodell [Name]. Könnten Sie mir bitte mitteilen, welche monatlichen Kosten anfallen und ob zusätzliche Gebühren für die Karte entstehen?
+>
+> Vielen Dank für Ihre Rückmeldung.
+>
+> Mit freundlichen Grüßen
+> [Name]
+
+日本語：口座プラン[名称]に興味があります。毎月の費用とカードの追加費用を教えてください。
+
+## 覚えておきたい銀行用語
+
+| ドイツ語 | 日本語 |
+| --- | --- |
+| das Girokonto | 普通口座 |
+| die Kontoführung | 口座維持・管理 |
+| der Kontoauszug | 口座明細 |
+| die IBAN | 国際銀行口座番号 |
+| die Überweisung | 振込 |
+| die Lastschrift | 口座引き落とし |
+| die Gutschrift | 入金・返金等の貸方記入 |
+| die Gebühr | 手数料 |
+| die Identitätsprüfung | 本人確認 |
+| die Zugangsdaten | ログイン情報 |
+| die PIN | 暗証番号 |
+| die TAN | 取引認証番号 |
+
+## 窓口へ行く前のチェック
+
+- 必要書類と本人確認方法を申し込み先に確認した。
+- 口座維持費、カード料金、ATM・送金の条件を確認する質問を準備した。
+- 重要な情報は書面でも確認できるようにする。
+- 自分の状況に関係する文例だけを選び、読み上げで練習した。
+
+## 関連記事
+
+- [ドイツの銀行口座開設ガイド](/germany/ja/living/bank-account-germany/)
+- [住民登録で使うドイツ語](/germany/ja/learn-german/behoerde-anmeldung-phrases/)
+- [電話でよく使うドイツ語](/germany/ja/learn-german/telephone-phrases/)

@@ -9,7 +9,7 @@ tags: ["薬局", "処方箋", "E-Rezept", "薬", "A1", "A2"]
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-08-01"
+updated_at: "2026-12-02"
 last_verified: "2026-08-01"
 canonical_url: "/germany/ja/learn-german/pharmacy-prescription-phrases/"
 image_alt: "ドイツの薬局で電子健康保険証を提示し薬剤師から薬の説明を受ける様子"
@@ -174,21 +174,16 @@ eGKに処方内容そのものが保存されているわけではなく、薬�
 
 ## 会話例：E-Rezeptの薬が在庫切れ
 
-**Ich:** Guten Tag. Ich möchte ein E-Rezept mit meiner Gesundheitskarte einlösen.
-
-**Apotheke:** Das Medikament haben wir leider nicht vorrätig.
-
-**Ich:** Können Sie es bestellen? Wann kann ich es abholen?
-
-**Apotheke:** Morgen ab 11 Uhr.
-
-**Ich:** Danke. Können Sie mir bitte noch sagen, wie ich es einnehmen soll?
-
-**Apotheke:** Zweimal täglich eine Tablette, jeweils nach dem Essen.
-
-**Ich:** Also morgens und abends je eine Tablette nach dem Essen. Ist das richtig?
-
-**Apotheke:** Ja, genau.
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 患者 | Guten Tag. Ich möchte ein E-Rezept mit meiner Gesundheitskarte einlösen. | こんにちは。健康保険証で電子処方箋の薬を受け取りたいです。 |
+| 薬剤師 | Das Medikament haben wir leider nicht vorrätig. | 申し訳ありませんが、その薬は在庫がありません。 |
+| 患者 | Können Sie es bestellen? Wann kann ich es abholen? | 注文できますか。いつ受け取りに来られますか。 |
+| 薬剤師 | Morgen ab 11 Uhr. | 明日の11時以降です。 |
+| 患者 | Danke. Können Sie mir bitte noch sagen, wie ich es einnehmen soll? | ありがとうございます。服用方法も教えていただけますか。 |
+| 薬剤師 | Zweimal täglich eine Tablette, jeweils nach dem Essen. | 1日2回、食後に1錠ずつです。 |
+| 患者 | Also morgens und abends je eine Tablette nach dem Essen. Ist das richtig? | では、朝と夜の食後に1錠ずつですね。合っていますか。 |
+| 薬剤師 | Ja, genau. | はい、そのとおりです。 |
 
 最後に用量を復唱することで、`zweimal täglich`（1日2回）と`zwei Tabletten`（2錠）の聞き違いを防げます。
 

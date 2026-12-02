@@ -7,7 +7,7 @@ summary: "ドイツ語の電話で、名乗る、用件を伝える、担当者�
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-11-27"
+updated_at: "2026-12-02"
 last_verified: "2026-08-01"
 tags: ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/telephone-phrases/"
@@ -255,45 +255,27 @@ DINが2022年に公開した仕事・行政向けの綴り用語表では、都�
 
 以下は学習用の架空の会話です。氏名・生年月日・日時は自分の情報に置き換えてください。
 
-**私:** Guten Tag. Mein Name ist Tanaka. Ich rufe wegen meines Termins am 6. August an.
-こんにちは。田中と申します。8月6日の予約の件で電話しています。
-
-**診療所:** Wie lautet Ihr Geburtsdatum?
-生年月日を教えていただけますか。
-
-**私:** Der 12. Mai 1993. Ich muss den Termin leider verschieben.
-1993年5月12日です。申し訳ありませんが、予約を変更しなければなりません。
-
-**診療所:** Wir hätten am 10. August um 9:20 Uhr etwas frei.
-8月10日9時20分でしたら空きがあります。
-
-**私:** Also Montag, den 10. August, um 9:20 Uhr. Ist das richtig?
-では、8月10日月曜日の9時20分ですね。合っていますか。
-
-**診療所:** Ja.
-はい。
-
-**私:** Vielen Dank. Muss ich etwas mitbringen?
-ありがとうございます。何か持参するものはありますか。
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 私 | Guten Tag. Mein Name ist Tanaka. Ich rufe wegen meines Termins am 6. August an. | こんにちは。田中と申します。8月6日の予約の件で電話しています。 |
+| 診療所 | Wie lautet Ihr Geburtsdatum? | 生年月日を教えていただけますか。 |
+| 私 | Der 12. Mai 1993. Ich muss den Termin leider verschieben. | 1993年5月12日です。申し訳ありませんが、予約を変更しなければなりません。 |
+| 診療所 | Wir hätten am 10. August um 9:20 Uhr etwas frei. | 8月10日9時20分でしたら空きがあります。 |
+| 私 | Also Montag, den 10. August, um 9:20 Uhr. Ist das richtig? | では、8月10日月曜日の9時20分ですね。合っていますか。 |
+| 診療所 | Ja. | はい。 |
+| 私 | Vielen Dank. Muss ich etwas mitbringen? | ありがとうございます。何か持参するものはありますか。 |
 
 ## 会話例：担当者が不在
 
 こちらも学習用の架空の会話です。電話番号は実際に連絡を受けられる番号に置き換えます。
 
-**私:** Könnten Sie mich bitte mit Herrn Weber verbinden?
-Weberさんにつないでいただけますか。
-
-**受付:** Herr Weber ist heute nicht im Haus.
-Weberは本日不在です。
-
-**私:** Könnten Sie ihn um einen Rückruf bitten?
-折り返し電話するよう、お伝えいただけますか。
-
-**受付:** Gern. Wie lautet Ihre Telefonnummer?
-承知しました。お電話番号を教えていただけますか。
-
-**私:** Meine Telefonnummer ist [番号]. Könnten Sie die Nummer bitte wiederholen?
-私の電話番号は[番号]です。番号を復唱していただけますか。
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 私 | Könnten Sie mich bitte mit Herrn Weber verbinden? | Weberさんにつないでいただけますか。 |
+| 受付 | Herr Weber ist heute nicht im Haus. | Weberは本日不在です。 |
+| 私 | Könnten Sie ihn um einen Rückruf bitten? | 折り返し電話するよう、お伝えいただけますか。 |
+| 受付 | Gern. Wie lautet Ihre Telefonnummer? | 承知しました。お電話番号を教えていただけますか。 |
+| 私 | Meine Telefonnummer ist [番号]. Könnten Sie die Nummer bitte wiederholen? | 私の電話番号は[番号]です。番号を復唱していただけますか。 |
 
 ## よくある失敗
 

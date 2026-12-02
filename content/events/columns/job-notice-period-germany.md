@@ -27,14 +27,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/job-notice-period-germany/"
 official_url: "https://www.gesetze-im-internet.de/bgb/__622.html"
 image: "/assets/img/events/job-notice-period-germany.webp"
-image_alt: "机で手紙に万年筆で署名する人と、私物を入れた段ボール箱を描いたイラスト"
-image_caption: "イラスト：J-Connect。退職の手続きのテーマを表したもので、特定の会社や書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "オフィスで退職関係の書類を準備するビジネスパーソン"
+image_caption: "AI生成の編集イメージ。オフィスで退職関係の書類を準備するビジネスパーソン。"
+image_credit: "J-Connect"
 ---
 
 # ドイツで仕事を辞めるときの解約の期間｜原則4週間、試用期間は2週間、退職届は「手書きの署名」が必要

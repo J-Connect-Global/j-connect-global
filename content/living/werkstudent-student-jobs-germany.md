@@ -7,15 +7,15 @@ summary: "ドイツの大学生は、ワークスチューデント、ミニジ�
 status: "published"
 published: true
 published_at: "2026-11-06"
-updated_at: "2026-11-06"
+updated_at: "2026-12-02"
 last_verified: "2026-11-06"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/werkstudent-student-jobs-germany/"
 tags: ["ワークスチューデント", "Werkstudent", "学生", "アルバイト", "ミニジョブ", "インターン", "社会保険"]
 image: "/assets/img/living/werkstudent-student-jobs-germany.webp"
-image_alt: "オフィスの机でノートパソコンが開かれ、横に大学の教科書とリュックが置かれた、学生の仕事を表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。学生が働く場面を表したもので、実在の会社や人物を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "大学のカフェで教材とノートパソコンを使う学生"
+image_caption: "AI生成の編集イメージ。大学のカフェで教材とノートパソコンを使う学生。"
+image_credit: "J-Connect"
 related_articles: ["study-in-germany-student-visa", "minijob-grenze-2027", "employment-contract-germany", "tax-id-steuernummer-steuerklasse", "income-tax-return-germany"]
 official_sources:
   - title: "社会法典第5編第6条：学生の健康保険の加入義務の免除"

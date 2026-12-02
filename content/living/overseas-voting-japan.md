@@ -7,15 +7,15 @@ summary: "ドイツに住む日本人も、国政選挙に投票できます。�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/overseas-voting-japan/"
 tags: ["在外選挙", "選挙", "在留届", "総領事館", "日本の手続き"]
 image: "/assets/img/living/overseas-voting-japan.webp"
-image_alt: "投票箱と投票用紙、封筒と郵便のマークを描いたイラスト"
-image_caption: "イラスト：J-Connect。在外選挙のテーマを表したもので、実際の投票用紙や書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "投票箱に投票用紙を入れる手元"
+image_caption: "AI生成の編集イメージ。投票箱に投票用紙を入れる手元。"
+image_credit: "J-Connect"
 related_articles: ["returning-to-japan-checklist", "anmeldung-guide", "residence-permit-renewal-germany"]
 official_sources:
   - title: "総務省：在外選挙制度"

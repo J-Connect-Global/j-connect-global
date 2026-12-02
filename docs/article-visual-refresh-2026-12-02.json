@@ -6,9 +6,9 @@
     "inline_image_placements": 848,
     "unique_inline_images": 768,
     "svg_placements": 298,
-    "cover_candidates": 86,
-    "completed_covers": 35,
-    "completed_inline_photos": 12
+    "cover_candidates": 87,
+    "completed_covers": 55,
+    "completed_inline_photos": 22
   },
   "replacements": [
     {
@@ -285,14 +285,18 @@
       "id": "L042",
       "kind": "body",
       "source": "/assets/images/living/germany-waste-sorting-guide-scene-20261202.webp",
-      "removed_diagrams": [],
+      "removed_diagrams": [
+        "waste-local-rules.svg"
+      ],
       "alt": "ドイツの住宅のごみ収集場所に並ぶ資源ごみの容器と分別する家庭ごみ"
     },
     {
       "id": "L043",
       "kind": "body",
       "source": "/assets/images/living/germany-pfand-return-guide-scene-20261202.webp",
-      "removed_diagrams": [],
+      "removed_diagrams": [
+        "pfand-troubleshooting.svg"
+      ],
       "alt": "スーパーの返却機に空の飲料ボトルを入れる手元"
     },
     {
@@ -345,6 +349,218 @@
         "st-martin-day-germany-checklist.svg"
       ],
       "alt": "聖マルティン祭の星形のランタンを手作りする親子の手元"
+    },
+    {
+      "id": "L071",
+      "kind": "cover",
+      "source": "/assets/img/living/family-reunification-spouse-work-germany.webp",
+      "previous": "/assets/img/living/family-reunification-spouse-work-germany.webp",
+      "alt": "空港の到着ロビーで再会を喜ぶ家族"
+    },
+    {
+      "id": "L080",
+      "kind": "cover",
+      "source": "/assets/img/living/working-holiday-germany.webp",
+      "previous": "/assets/img/living/working-holiday-germany.webp",
+      "alt": "大きなリュックを背負いドイツの街の駅に到着した若い旅行者"
+    },
+    {
+      "id": "L070",
+      "kind": "cover",
+      "source": "/assets/img/living/overseas-voting-japan.webp",
+      "previous": "/assets/img/living/overseas-voting-japan.webp",
+      "alt": "投票箱に投票用紙を入れる手元"
+    },
+    {
+      "id": "L062",
+      "kind": "cover",
+      "source": "/assets/img/living/mobile-phone-sim-germany.webp",
+      "previous": "/assets/img/living/mobile-phone-sim-germany.webp",
+      "alt": "携帯電話とSIMカードを確認する人の手元"
+    },
+    {
+      "id": "L078",
+      "kind": "cover",
+      "source": "/assets/img/living/germany-visa-types-japanese.webp",
+      "previous": "/assets/img/living/germany-visa-types-japanese.webp",
+      "alt": "パスポートと滞在許可カード、旅行の荷物が並ぶテーブル"
+    },
+    {
+      "id": "L077",
+      "kind": "cover",
+      "source": "/assets/img/living/einbuergerung-germany-japanese.webp",
+      "previous": "/assets/img/living/einbuergerung-germany-japanese.webp",
+      "alt": "ドイツ国旗のある街の広場で書類を持つ人"
+    },
+    {
+      "id": "L092",
+      "kind": "cover",
+      "source": "/assets/img/living/japanese-passport-consulate-germany.webp",
+      "previous": "/assets/img/living/japanese-passport-consulate-germany.webp",
+      "alt": "領事館を訪れる準備としてパスポートと封筒を持つ旅行者"
+    },
+    {
+      "id": "C030",
+      "kind": "cover",
+      "source": "/assets/img/events/unused-vacation-days-germany.webp",
+      "previous": "/assets/img/events/unused-vacation-days-germany.webp",
+      "alt": "休暇の計画をカレンダーで確認する夫婦"
+    },
+    {
+      "id": "N027",
+      "kind": "cover",
+      "source": "/assets/img/events/sugar-drink-tax-germany-2027.webp",
+      "previous": "/assets/img/events/sugar-drink-tax-germany-2027.webp",
+      "alt": "冷たい炭酸飲料と砂糖を並べたテーブル"
+    },
+    {
+      "id": "L116",
+      "kind": "cover",
+      "source": "/assets/img/living/germany-manners-mistakes-japanese.webp",
+      "previous": "/assets/img/living/germany-manners-mistakes-japanese.webp",
+      "alt": "ドイツのカフェで店員とあいさつを交わす客"
+    },
+    {
+      "id": "N026",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-inflation-september-2026.webp",
+      "previous": "/assets/img/events/germany-inflation-september-2026.webp",
+      "alt": "ドイツのスーパーで買い物かごを持ち食料品を選ぶ人"
+    },
+    {
+      "id": "N029",
+      "kind": "cover",
+      "source": "/assets/img/events/pflegeversicherung-reform-2027.webp",
+      "previous": "/assets/img/events/pflegeversicherung-reform-2027.webp",
+      "alt": "明るい自宅で高齢者の歩行を支える介護者"
+    },
+    {
+      "id": "L051",
+      "kind": "body",
+      "source": "/assets/images/living/kindergeld-auszahlungstermine-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "赤ちゃんのそばで児童手当に関する通知を確認する親"
+    },
+    {
+      "id": "G012",
+      "kind": "body",
+      "source": "/assets/images/learn-german/workplace-conversation-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "同僚とパソコンを見ながら相談する仕事の場面"
+    },
+    {
+      "id": "L116",
+      "kind": "body",
+      "source": "/assets/images/living/germany-manners-mistakes-japanese-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "自転車専用レーンから離れて歩く歩行者と自転車"
+    },
+    {
+      "id": "L061",
+      "kind": "body",
+      "source": "/assets/images/living/liability-household-insurance-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "住まいで起きた破損の状況をスマートフォンで撮影する人"
+    },
+    {
+      "id": "L085",
+      "kind": "cover",
+      "source": "/assets/img/living/werkstudent-student-jobs-germany.webp",
+      "previous": "/assets/img/living/werkstudent-student-jobs-germany.webp",
+      "alt": "大学のカフェで教材とノートパソコンを使う学生"
+    },
+    {
+      "id": "L095",
+      "kind": "cover",
+      "source": "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp",
+      "previous": "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp",
+      "alt": "相談窓口で就職支援について話す求職者と相談員"
+    },
+    {
+      "id": "L094",
+      "kind": "cover",
+      "source": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
+      "previous": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
+      "alt": "サービス窓口でスマートフォンのデジタル身分証を提示する人"
+    },
+    {
+      "id": "C024",
+      "kind": "cover",
+      "source": "/assets/img/events/three-kings-day-sternsinger.webp",
+      "previous": "/assets/img/events/three-kings-day-sternsinger.webp",
+      "alt": "冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち"
+    },
+    {
+      "id": "L118",
+      "kind": "cover",
+      "source": "/assets/img/living/duesseldorf-relocation-guide-photo-20261202.webp",
+      "previous": "/assets/images/living/first-month-checklist.webp",
+      "alt": "ドイツのライン川沿いを荷物とともに歩く新生活を始める人"
+    },
+    {
+      "id": "C023",
+      "kind": "cover",
+      "source": "/assets/img/events/ruhr-coal-mining-history.webp",
+      "previous": "/assets/img/events/ruhr-coal-mining-history.webp",
+      "alt": "ルール地方の産業遺産を思わせる炭鉱の立坑塔と赤レンガ建築"
+    },
+    {
+      "id": "C032",
+      "kind": "cover",
+      "source": "/assets/img/events/job-notice-period-germany.webp",
+      "previous": "/assets/img/events/job-notice-period-germany.webp",
+      "alt": "オフィスで退職関係の書類を準備するビジネスパーソン"
+    },
+    {
+      "id": "E025",
+      "kind": "cover",
+      "source": "/assets/img/events/essen-motor-show-2026-guide.webp",
+      "previous": "/assets/img/events/essen-motor-show-2026-guide.webp",
+      "alt": "照明のある展示ホールでスポーツカーを眺める来場者のイメージ"
+    },
+    {
+      "id": "L054",
+      "kind": "body",
+      "source": "/assets/images/living/nrw-public-holidays-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "家族で休日の外出に備えてピクニック用具を準備する様子"
+    },
+    {
+      "id": "L074",
+      "kind": "body",
+      "source": "/assets/images/living/income-tax-return-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "税金関係の資料と電卓を机に並べて申告を準備する人"
+    },
+    {
+      "id": "E038",
+      "kind": "body",
+      "source": "/assets/images/events/duesseldorf-european-week-waste-reduction-2026-scene-20261202.webp",
+      "removed_diagrams": [
+        "duesseldorf-waste-reduction-week-2026.svg"
+      ],
+      "alt": "修理カフェの作業台で小さな照明器具を直す人の手元"
+    },
+    {
+      "id": "L052",
+      "kind": "body",
+      "source": "/assets/images/living/epa-guide-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "診察室でタブレットを使って医療記録について説明する医師"
+    },
+    {
+      "id": "G011",
+      "kind": "body",
+      "source": "/assets/images/learn-german/telephone-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "電話で話しながらノートにメモをとる人"
+    },
+    {
+      "id": "L075",
+      "kind": "body",
+      "source": "/assets/images/living/permanent-residence-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "滞在について行政窓口の担当者に相談する夫婦"
     }
   ]
 }

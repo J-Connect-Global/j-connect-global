@@ -7,15 +7,15 @@ summary: "日本とドイツのワーキングホリデー制度では、18歳�
 status: "published"
 published: true
 published_at: "2026-11-06"
-updated_at: "2026-11-07"
+updated_at: "2026-12-02"
 last_verified: "2026-11-06"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/working-holiday-germany/"
 tags: ["ワーキングホリデー", "ワーホリ", "ドイツ", "ビザ", "滞在許可", "アルバイト", "海外旅行保険"]
 image: "/assets/img/living/working-holiday-germany.webp"
-image_alt: "街並みを背に赤い列車が停まる駅のホームに、スーツケースとリュックが置かれたイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。旅と暮らしの始まりを表したもので、実在の駅や列車を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "大きなリュックを背負いドイツの街の駅に到着した若い旅行者"
+image_caption: "AI生成の編集イメージ。大きなリュックを背負いドイツの街の駅に到着した若い旅行者。"
+image_credit: "J-Connect"
 related_articles: ["germany-visa-types-japanese", "germany-first-30-days", "anmeldung-guide", "tax-id-steuernummer-steuerklasse", "chancenkarte-germany-japanese"]
 official_sources:
   - title: "在日ドイツ大使館：ワーキングホリデー・ビザ"

@@ -8,15 +8,17 @@ summary: "デュッセルドルフへの赴任が決まった人向けの入口�
 status: "published"
 published: true
 published_at: "2026-11-16"
-updated_at: "2026-11-29"
+updated_at: "2026-12-02"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/duesseldorf-relocation-guide/"
 related_articles: ["germany-first-30-days", "anmeldung-guide", "health-insurance-guide", "bank-account-germany", "tax-id-steuernummer-steuerklasse", "japanese-speaking-doctors-germany", "germany-waste-sorting-guide", "duesseldorf-city-guide", "returning-to-japan-checklist"]
 official_sources: []
 image_url: "/assets/images/living/first-month-checklist.webp"
-image_alt: "住居、住民登録、保険、銀行、通信、交通に使うものを順に並べた机"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_alt: "ドイツのライン川沿いを荷物とともに歩く新生活を始める人"
+image_caption: "AI生成の編集イメージ。ドイツのライン川沿いを荷物とともに歩く新生活を始める人。"
+image: "/assets/img/living/duesseldorf-relocation-guide-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # デュッセルドルフ赴任ガイド｜渡独前から到着後・本帰国まで、やることと読む記事の順番

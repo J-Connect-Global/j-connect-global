@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/unused-vacation-days-germany/"
 official_url: "https://www.gesetze-im-internet.de/burlg/__7.html"
 image: "/assets/img/events/unused-vacation-days-germany.webp"
-image_alt: "玄関に置かれたスーツケースと冬のコート、12月の休暇の出発前を描いたイラスト"
-image_caption: "イラスト：J-Connect。有給休暇のテーマを表したもので、特定の会社や制度の書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "休暇の計画をカレンダーで確認する夫婦"
+image_caption: "AI生成の編集イメージ。休暇の計画をカレンダーで確認する夫婦。"
+image_credit: "J-Connect"
 ---
 
 # 残った有給休暇は年末で消える？｜ドイツの休暇は「その年のうちに」が原則、3月末までの持ち越しと会社の通知義務

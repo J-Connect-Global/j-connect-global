@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-11-28"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/three-kings-day-sternsinger/"
 official_url: "https://www.sternsinger.de/sternsingen/"
 image: "/assets/img/events/three-kings-day-sternsinger.webp"
-image_alt: "冠をかぶり星の棒を持った3人の子どもが、雪の残る家のドアの前に立つ様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。シュテルンジンガーのテーマを表したもので、特定の地域や団体の活動を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち"
+image_caption: "AI生成の編集イメージ。冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち。"
+image_credit: "J-Connect"
 ---
 
 # ドアに書かれた「20*C+M+B+27」とは？｜1月6日の三賢王の日と、家々を回る子どもたち「シュテルンジンガー」

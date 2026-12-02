@@ -25,14 +25,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/sugar-drink-tax-germany-2027/"
 official_url: "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html"
 image: "/assets/img/events/sugar-drink-tax-germany-2027.webp"
-image_alt: "スーパーの冷蔵棚に並ぶ色とりどりの清涼飲料と、手前の水のボトルを描いたイラスト"
-image_caption: "イラスト：J-Connect。砂糖入り飲料税のテーマを表したもので、実在の商品を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "冷たい炭酸飲料と砂糖を並べたテーブル"
+image_caption: "AI生成の編集イメージ。冷たい炭酸飲料と砂糖を並べたテーブル。"
+image_credit: "J-Connect"
 ---
 
 # ドイツで「砂糖入り飲料税」導入へ｜2027年7月から、コーラや甘いジュースに1リットル26〜32セント

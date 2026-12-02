@@ -27,14 +27,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/pflegeversicherung-reform-2027/"
 official_url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
 image: "/assets/img/events/pflegeversicherung-reform-2027.webp"
-image_alt: "ひじ掛け椅子に座る高齢者の手を、介護をする人がそっと握る様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。介護保険のテーマを表したもので、特定の人物や施設を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "明るい自宅で高齢者の歩行を支える介護者"
+image_caption: "AI生成の編集イメージ。明るい自宅で高齢者の歩行を支える介護者。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの介護保険が改革へ｜子どものいない人は2027年から上乗せ0.9％、扶養の配偶者にも負担案

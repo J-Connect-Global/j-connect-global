@@ -7,15 +7,15 @@ summary: "ドイツでスマホを使うには、プリペイドSIMか、毎月�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/mobile-phone-sim-germany/"
 tags: ["スマートフォン", "携帯", "SIM", "解約", "初渡独"]
 image: "/assets/img/living/mobile-phone-sim-germany.webp"
-image_alt: "机の上のスマートフォンとSIMカード、電波のマークを描いたイラスト"
-image_caption: "イラスト：J-Connect。携帯電話の契約のテーマを表したもので、特定の会社や料金プランを描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "携帯電話とSIMカードを確認する人の手元"
+image_caption: "AI生成の編集イメージ。携帯電話とSIMカードを確認する人の手元。"
+image_credit: "J-Connect"
 related_articles: ["germany-first-30-days", "cancel-contracts-germany", "electricity-internet-contracts-germany", "eu-right-to-repair-2026-germany"]
 official_sources:
   - title: "連邦ネットワーク庁：プリペイド携帯の本人確認"

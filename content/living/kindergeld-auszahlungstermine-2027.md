@@ -7,7 +7,7 @@ summary: "2027年の公式支給日、申請なし支給の段階導入、支給
 status: "published"
 published: true
 published_at: "2026-10-27"
-updated_at: "2026-11-14"
+updated_at: "2026-12-02"
 last_verified: "2026-11-14"
 next_review: "2027-01-27"
 canonical_url: "/germany/ja/living/kindergeld-auszahlungstermine-2027/"
@@ -72,6 +72,8 @@ Kindergeldと子ども加算（Kinderzuschlag）は同じ日程で支給され�
 Familienkasse（家族給付窓口）から届いた通知や過去の書類でKindergeld番号を確認します。番号全体を第三者へ送る必要はありません。最後の数字だけを表に当てはめれば、通常の送金日を確認できます。
 
 連邦雇用庁によると、送金日に振り込まれた金額はその日のうちに口座で利用できるとされています。ただし、週末や祝日には入金が前後することがあり、毎月の特定日に支給される法的な権利があるわけではありません。
+
+![赤ちゃんのそばで児童手当に関する通知を確認する親](/assets/images/living/kindergeld-auszahlungstermine-2027-scene-20261202.webp "AI生成の編集イメージ。赤ちゃんのそばで児童手当に関する通知を確認する親。")
 
 ## 出生後に初めて申請する場合
 

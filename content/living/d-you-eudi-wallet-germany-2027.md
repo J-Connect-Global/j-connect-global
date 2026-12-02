@@ -7,12 +7,12 @@ summary: "ドイツのEUデジタル身分証ウォレット「d-you」は2027�
 status: "published"
 published: true
 published_at: "2026-11-07"
-updated_at: "2026-11-25"
+updated_at: "2026-12-02"
 last_verified: "2026-11-05"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/d-you-eudi-wallet-germany-2027/"
 image: "/assets/img/living/d-you-eudi-wallet-germany-2027.webp"
-image_alt: "スマートフォンの画面にデジタル身分証と安全確認のマークを表示したイラスト"
+image_alt: "サービス窓口でスマートフォンのデジタル身分証を提示する人"
 tags: ["d-you", "EUDI Wallet", "デジタル身分証", "行政手続", "ドイツ", "2027年", "プライバシー"]
 related_articles: ["germany-january-2027-changes"]
 official_sources:
@@ -28,7 +28,8 @@ official_sources:
     url: "https://digital-strategy.ec.europa.eu/en/factpages/european-digital-identity-wallet"
   - title: "EU規則2024/1183：欧州デジタルIDの法的枠組み"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183"
-image_caption: "図解：J-Connect編集部制作。制度の概要を説明するイラストです。"
+image_caption: "AI生成の編集イメージ。サービス窓口でスマートフォンのデジタル身分証を提示する人。"
+image_credit: "J-Connect"
 ---
 
 # ドイツのデジタル身分証「d-you」とは？2027年1月開始予定と日本人居住者の注意点

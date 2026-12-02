@@ -7,14 +7,14 @@ summary: "2026年7月1日から旧Bürgergeldは新しい求職者向け基礎�
 status: "published"
 published: true
 published_at: "2026-11-07"
-updated_at: "2026-11-07"
+updated_at: "2026-12-02"
 last_verified: "2026-11-04"
 next_review: "2026-11-18"
 canonical_url: "/germany/ja/living/grundsicherung-buergergeld-germany-2026/"
 image: "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp"
-image_alt: "申請書と書類を机で確認する人、住居と書類フォルダーを描いたイラスト"
-image_caption: "求職者向け基礎保障の申請準備をイメージしたJ-Connectオリジナル図"
-image_credit: "J-Connect Global制作（2026年11月4日）"
+image_alt: "相談窓口で就職支援について話す求職者と相談員"
+image_caption: "AI生成の編集イメージ。相談窓口で就職支援について話す求職者と相談員。"
+image_credit: "J-Connect"
 tags: ["Grundsicherungsgeld", "Bürgergeld", "失業", "低所得", "社会保障", "Jobcenter", "滞在許可", "2026年"]
 related_articles: ["unemployment-benefit-germany", "wohngeld-reform-2027", "residence-permit-renewal-germany", "family-reunification-spouse-work-germany", "wohngeld-antrag-germany-2026"]
 official_sources:

@@ -7,7 +7,7 @@ summary: "雑談、会議、質問、聞き返し、予定確認で使えるA2-B
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-11-27"
+updated_at: "2026-12-02"
 last_verified: "2026-06-20"
 tags: ["職場","会議","A2"]
 canonical_url: "/germany/ja/learn-german/workplace-conversation-phrases/"
@@ -65,6 +65,8 @@ related_articles: ["work-email-phrases", "telephone-phrases", "appointment-phras
 | 優先順位 | Welche Aufgabe hat Vorrang? | どの作業を優先すればよいですか。 |
 | 復唱 | Ich soll also die Liste bis Freitag aktualisieren. Stimmt das? | つまり金曜日までにリストを更新するのですね。合っていますか。 |
 | 遅れる見込み | Ich schaffe es voraussichtlich erst bis Montag. Wäre das in Ordnung? | 完了は月曜日になる見込みです。それでも大丈夫でしょうか。 |
+
+![同僚とパソコンを見ながら相談する仕事の場面](/assets/images/learn-german/workplace-conversation-phrases-scene-20261202.webp "AI生成の編集イメージ。同僚とパソコンを見ながら相談する仕事の場面。")
 
 ## 会議での会話例
 

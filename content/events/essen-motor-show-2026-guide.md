@@ -26,14 +26,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-10-30"
+updated_at: "2026-12-02"
 last_verified: "2026-10-30"
 canonical_url: "/germany/ja/events/essen-motor-show-2026-guide/"
 official_url: "https://www.essen-motorshow.de/"
 image: "/assets/img/events/essen-motor-show-2026-guide.webp"
-image_alt: "見本市のホールでスポットライトを浴びるスポーツカーと、それを囲む来場者を描いたイラスト"
-image_caption: "イラスト：J-Connect。モーターショーのテーマを表したもので、特定の車種や展示を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "照明のある展示ホールでスポーツカーを眺める来場者のイメージ"
+image_caption: "AI生成の編集イメージ。照明のある展示ホールでスポーツカーを眺める来場者のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # エッセン・モーターショー2026｜改造車、レースカー、旧車がそろうドイツの車好きの祭典

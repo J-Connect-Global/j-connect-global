@@ -7,7 +7,7 @@ summary: "ドイツの無期限の滞在許可（永住許可）は、一般的�
 status: "published"
 published: true
 published_at: "2026-11-05"
-updated_at: "2026-11-14"
+updated_at: "2026-12-02"
 article_standard: "2026-11"
 last_verified: "2026-11-05"
 next_review: "2027-05-01"
@@ -180,6 +180,8 @@ official_sources:
 永住許可の手数料は、一般的な場合**113ユーロ**です（滞在令第44条）。自営業者は124ユーロ、高度専門人材の特例は147ユーロです。
 
 今の滞在許可の期限が近い場合は、永住許可の申請中でも、期限内に申請を出しておくことが大切です。申請中の扱いについては、[滞在許可の更新記事の「審査中であることを示す証明」](/germany/ja/living/residence-permit-renewal-germany/)を確認してください。
+
+![滞在について行政窓口の担当者に相談する夫婦](/assets/images/living/permanent-residence-germany-scene-20261202.webp "AI生成の編集イメージ。滞在について行政窓口の担当者に相談する夫婦。")
 
 ## ドイツ国籍の取得とは別の制度
 

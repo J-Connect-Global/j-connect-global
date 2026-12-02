@@ -7,15 +7,15 @@ summary: "ドイツに住む日本人は、住所を管轄する大使館・総�
 status: "published"
 published: true
 published_at: "2026-11-06"
-updated_at: "2026-11-07"
+updated_at: "2026-12-02"
 last_verified: "2026-11-06"
 next_review: "2027-04-01"
 canonical_url: "/germany/ja/living/japanese-passport-consulate-germany/"
 tags: ["パスポート", "旅券", "総領事館", "大使館", "在留届", "在留証明", "署名証明"]
 image: "/assets/img/living/japanese-passport-consulate-germany.webp"
-image_alt: "旅行かばんの上に、表紙の無地のパスポートと航空券、ドイツの街並みの絵はがきが置かれたイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。パスポートと旅を表したもので、実在の公的書類を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "領事館を訪れる準備としてパスポートと封筒を持つ旅行者"
+image_caption: "AI生成の編集イメージ。領事館を訪れる準備としてパスポートと封筒を持つ旅行者。"
+image_credit: "J-Connect"
 related_articles: ["overseas-voting-japan", "birth-procedures-germany", "drivers-license-japan-germany", "leaving-japan-before-moving-germany", "returning-to-japan-checklist"]
 official_sources:
   - title: "在ドイツ日本国大使館：大使館・総領事館の管轄"

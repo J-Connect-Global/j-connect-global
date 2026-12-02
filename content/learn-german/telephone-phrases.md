@@ -7,7 +7,7 @@ summary: "ドイツ語の電話で、名乗る、用件を伝える、担当者�
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-11-27"
+updated_at: "2026-12-02"
 last_verified: "2026-08-01"
 tags: ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/telephone-phrases/"
@@ -38,6 +38,8 @@ related_articles: ["appointment-phrase", "hospital-phrases", "work-email-phrases
 | 希望する結果 | 新しい日程、メール回答、折り返し |
 
 相手に聞かれそうな住所、生年月日、電話番号も用意します。ただし、相手が本物か確認できない不審な着信には、顧客番号、銀行情報、認証コードを伝えないでください。
+
+![電話で話しながらノートにメモをとる人](/assets/images/learn-german/telephone-phrases-scene-20261202.webp "AI生成の編集イメージ。電話で話しながらノートにメモをとる人。")
 
 ## 最短の電話スクリプト
 

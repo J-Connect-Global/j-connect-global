@@ -27,14 +27,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/germany-inflation-september-2026/"
 official_url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
 image: "/assets/img/events/germany-inflation-september-2026.webp"
-image_alt: "スーパーのレジで野菜と卵の入ったかごと、レシートを持つ手を描いたイラスト"
-image_caption: "イラスト：J-Connect。物価とエネルギーのテーマを表したもので、実際の統計グラフではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ドイツのスーパーで買い物かごを持ち食料品を選ぶ人"
+image_caption: "AI生成の編集イメージ。ドイツのスーパーで買い物かごを持ち食料品を選ぶ人。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇

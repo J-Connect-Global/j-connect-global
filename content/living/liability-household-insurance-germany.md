@@ -46,6 +46,8 @@ official_sources:
 
 ![個人賠償責任保険はほぼ全員に必要で補償額は少なくとも1,000万ユーロ、家財保険は家財の価値が高い人に必要、自動車保険は車を持つ人の義務であることを3段階で示した図](/assets/images/living/insurance-priority.svg "図解：J-Connect。消費者センターとStiftung Warentestの資料に基づく（2026年10月29日参照）。")
 
+![住まいで起きた破損の状況をスマートフォンで撮影する人](/assets/images/living/liability-household-insurance-germany-scene-20261202.webp "AI生成の編集イメージ。住まいで起きた破損の状況をスマートフォンで撮影する人。")
+
 ## 個人賠償責任保険
 
 ### どんなときに使える？

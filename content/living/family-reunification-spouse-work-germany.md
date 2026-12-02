@@ -7,15 +7,15 @@ summary: "ドイツで働く人の配偶者や子どもは、家族の呼び寄�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/family-reunification-spouse-work-germany/"
 tags: ["家族", "滞在許可", "配偶者", "子連れ", "仕事"]
 image: "/assets/img/living/family-reunification-spouse-work-germany.webp"
-image_alt: "空港の到着ロビーで、スーツケースを持った家族が抱き合う様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。家族の呼び寄せのテーマを表したもので、特定の家族や空港を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "空港の到着ロビーで再会を喜ぶ家族"
+image_caption: "AI生成の編集イメージ。空港の到着ロビーで再会を喜ぶ家族。"
+image_credit: "J-Connect"
 related_articles: ["residence-permit-renewal-germany", "eu-blue-card-germany", "anmeldung-guide", "unemployment-benefit-germany"]
 official_sources:
   - title: "連邦移民難民庁（BAMF）：第三国の人への家族の呼び寄せ"

@@ -51,7 +51,6 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 .life-card-link:focus-visible { outline:3px solid #076de9; outline-offset:-3px; }
 .life-guide .life-media { position:relative; aspect-ratio:2.14; overflow:hidden; }
 .life-guide .life-media .card-media, .life-guide .life-media img { position:static; display:block; width:100%; height:100%; min-height:0; max-height:none; object-fit:cover; aspect-ratio:auto; border:0; border-radius:0; padding:0; margin:0; }
-.life-credit { position:absolute; inset:auto 5px 4px auto; font-size:.65rem; line-height:1.5; padding:0 4px; background:#162133ce; border-radius:3px; color:white; }
 .life-card-copy { position:relative; padding:10px 28px 11px 14px; }
 .life-card-copy::after { content:'›'; position:absolute; right:10px; top:50%; transform:translateY(-50%); font-size:1.4rem; }
 .life-card-copy h3, .life-card-copy p { margin:0; overflow-wrap:anywhere; }
@@ -106,7 +105,6 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
   .life-layout { margin-top:7px; }
   .life-guide [data-living-results] { grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px 8px; }
   .life-guide .life-media { aspect-ratio:1.54; }
-  .life-credit { font-size:.58rem; }
   .life-card-copy { padding:6px 15px 9px 8px; }
   .life-card-copy::after { font-size:1.04rem; right:4px; }
   .life-card-copy h3 { font-size:.94rem; line-height:1.4; }

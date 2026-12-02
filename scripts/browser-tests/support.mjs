@@ -293,11 +293,11 @@ export async function activateDarkMode(page) {
   await expect.poll(() => page.evaluate(() => localStorage.getItem("jconnect-theme"))).toBe("dark");
 }
 
-export async function assertWcagTextContrast(page, selector, label) {
+export async function assertWcagTextContrast(page, selector, label, pseudoElement = null) {
   const element = page.locator(selector).first();
   await expect(element).toBeVisible();
 
-  const result = await element.evaluate((target) => {
+  const result = await element.evaluate((target, pseudoElement) => {
     const parseColor = (value) => {
       const channels = String(value).match(/[\d.]+/g)?.map(Number) || [];
       if (channels.length < 3) throw new Error(`Unsupported computed color: ${value}`);
@@ -341,8 +341,11 @@ export async function assertWcagTextContrast(page, selector, label) {
       + 0.0722 * linearChannel(color.b)
     );
 
-    const style = getComputedStyle(target);
-    const background = effectiveBackground(target);
+    const style = getComputedStyle(target, pseudoElement);
+    const elementBackground = effectiveBackground(target);
+    const background = pseudoElement
+      ? composite(parseColor(style.backgroundColor), elementBackground)
+      : elementBackground;
     const foreground = composite(parseColor(style.color), background);
     const lighter = Math.max(luminance(foreground), luminance(background));
     const darker = Math.min(luminance(foreground), luminance(background));
@@ -359,7 +362,7 @@ export async function assertWcagTextContrast(page, selector, label) {
       ratio: (lighter + 0.05) / (darker + 0.05),
       threshold: largeText ? 3 : 4.5
     };
-  });
+  }, pseudoElement);
 
   expect(
     result.ratio,

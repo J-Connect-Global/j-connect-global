@@ -10,6 +10,7 @@ import {
   assertNoRuntimeDiagnostics,
   assertPublicJobs,
   assertRouteReady,
+  assertWcagTextContrast,
   fixtureCommunityDetailPath,
   fixtureCommunityPost,
   installRuntimeDiagnostics,
@@ -49,6 +50,33 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
   }
   await assertRouteReady(page);
 });
+
+for (const route of [
+  "/germany/ja/living/germany-bread-guide/",
+  "/germany/ja/living/health-insurance-guide/",
+  "/germany/ja/events/news/germany-january-2027-changes/",
+  "/germany/ja/learn-german/appointment-phrase/"
+]) {
+  test(`article table cells remain readable in both themes: ${route}`, async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem("jconnect-theme", "light");
+      localStorage.setItem("jconnect_cookie_consent", "denied");
+    });
+    await openRoute(page, route);
+    const table = ".article-body .jc-info-table";
+    const firstCell = `${table} tbody tr:first-child td:first-child`;
+    const detailCell = `${table} tbody tr:first-child td:nth-child(2)`;
+    for (const theme of ["light", "dark"]) {
+      if (theme === "dark") await activateDarkMode(page);
+      await assertWcagTextContrast(page, firstCell, `${theme} table heading`);
+      await assertWcagTextContrast(page, detailCell, `${theme} table detail`);
+      if (page.viewportSize().width <= 640) {
+        await assertWcagTextContrast(page, detailCell, `${theme} mobile table label`, "::before");
+      }
+    }
+    await assertNoHorizontalOverflow(page);
+  });
+}
 
 test("mobile Community renders the active fixtures", async ({ page }) => {
   await openDataRoute(page, "/germany/ja/community/", "/assets/data/community/posts.json");

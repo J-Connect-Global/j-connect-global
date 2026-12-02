@@ -3,8 +3,8 @@
   const article = document.querySelector('.article-body');
   if (!article) return;
 
-  const speechAvailable = typeof window.speechSynthesis?.speak === 'function'
-    && typeof window.SpeechSynthesisUtterance === 'function';
+  const audio = window.JCGermanAudio;
+  const speechAvailable = audio.hasClips || audio.available();
   const icons = {
     speech: '<path d="M3 9v6h4l5 4V5L7 9H3Zm13 0a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10"/>',
     copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',
@@ -46,7 +46,7 @@
   let generation = 0;
   function stopReading() {
     generation += 1;
-    if (speechAvailable) window.speechSynthesis.cancel();
+    audio.stop();
     if (activeControl) setPlaybackButton(activeControl, false);
     activeControl = null;
   }
@@ -64,7 +64,6 @@
       const token = generation;
       activeControl = control;
       setPlaybackButton(control, true);
-      const voices = (window.speechSynthesis.getVoices?.() || []).filter(entry => /^de(?:[-_]|$)/i.test(entry.lang));
       function speak(index) {
         if (token !== generation) return;
         if (index >= texts.length) {
@@ -73,19 +72,15 @@
         }
         const entry = texts[index];
         const phrase = typeof entry === 'string' ? entry : entry.text;
-        const utterance = new SpeechSynthesisUtterance(phrase.replace(/\[[^\]]+\]/g, '…'));
-        const voice = voices[typeof entry === 'string' || !entry.own ? 0 : 1] || voices[0];
-        utterance.lang = 'de-DE';
-        utterance.rate = 0.9;
-        if (voice) utterance.voice = voice;
-        utterance.onend = () => speak(index + 1);
-        utterance.onerror = () => {
-          if (token !== generation) return;
-          stopReading();
-          announce('音声を再生できませんでした。端末の音声設定を確認してください。');
-        };
-        try { window.speechSynthesis.speak(utterance); }
-        catch { stopReading(); announce('音声を再生できませんでした。'); }
+        audio.play(phrase, {
+          own: typeof entry !== 'string' && entry.own,
+          ended: () => speak(index + 1),
+          failed: () => {
+            if (token !== generation) return;
+            stopReading();
+            announce('音声を再生できませんでした。');
+          }
+        });
       }
       speak(0);
     });
@@ -123,7 +118,7 @@
     if (!text) return;
     const actions = document.createElement('div');
     actions.className = 'learn-inline-actions';
-    if (speechAvailable) actions.append(speechButton('ドイツ語を聞く', 'speech', [text], true));
+    if (speechAvailable) actions.append(speechButton('ドイツ語を聞く', 'speech', [{ text, own: Boolean(element.closest('.learn-dialogue-turn.is-own')) }], true));
     actions.append(copyButton(text));
     const container = element.closest('.learn-dialogue-bubble') || element.parentElement;
     container.append(actions);

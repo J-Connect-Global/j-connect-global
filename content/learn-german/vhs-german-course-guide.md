@@ -10,7 +10,11 @@ published_at: "2026-06-20"
 last_verified: "2026-06-28"
 tags: ["VHS","講座","A1-B2","統合コース"]
 canonical_url: "/germany/ja/learn-german/vhs-german-course-guide/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。ドイツの成人向け語学講座で会話を練習する参加者たち。"
+image: "/assets/img/learn-german/vhs-german-course-guide.webp"
+image_alt: "ドイツの成人向け語学講座で会話を練習する参加者たち"
+image_credit: "J-Connect"
+updated_at: "2026-06-28"
 ---
 
 # VHSとは？ドイツで通える市民講座のドイツ語コース
@@ -33,6 +37,8 @@ VHSのドイツ語コースでは、次のような学習ができます。
 * オンライン、対面、集中コース、夜間コースなどを選べる場合がある
 
 VHSは、アプリや動画教材と違い、定期的に授業がある点が強みです。独学で止まりやすい人には、学習のペースメーカーになります。
+
+![地域の成人向け語学教室で勉強する参加者](/assets/images/learn-german/vhs-german-course-guide-scene-20261202.webp "AI生成の編集イメージ。地域の成人向け語学教室で勉強する参加者。")
 
 ## 向いている人
 

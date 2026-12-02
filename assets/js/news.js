@@ -282,19 +282,8 @@ function initNewsEventsToc() {
 
 function setupViewToggle(toggle, container) {
   if (!toggle || !container) return;
-  const buttons = Array.from(toggle.querySelectorAll("[data-view-mode]"));
-  buttons.forEach((button) => {
-    button.addEventListener("click", () => {
-      const mode = button.getAttribute("data-view-mode") || "grid";
-      container.classList.toggle("is-list-view", mode === "list");
-      container.classList.toggle("is-grid-view", mode !== "list");
-      buttons.forEach((item) => {
-        const isActive = item === button;
-        item.classList.toggle("is-active", isActive);
-        item.setAttribute("aria-pressed", isActive ? "true" : "false");
-      });
-    });
-  });
+  const active = toggle.querySelector('[aria-pressed="true"]');
+  window.JConnectListViews.bind(toggle, container, active?.dataset.viewMode);
 }
 
 function setupLinkedCards(cards, getHref) {
@@ -407,3 +396,5 @@ function escapeHtml(value) {
 function escapeAttribute(value) {
   return escapeHtml(value).replaceAll("`", "&#096;");
 }
+
+setupViewToggle(document.querySelector('[data-view-toggle="columns"]'), document.getElementById("columnGrid"));

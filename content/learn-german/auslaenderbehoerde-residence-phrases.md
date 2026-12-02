@@ -44,6 +44,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 仮証明 | Kann mir eine Fiktionsbescheinigung ausgestellt werden? | Fiktionsbescheinigungを発行してもらえますか。 |
 | 次の行動 | Was muss ich als Nächstes tun? | 次に何をしなければなりませんか。 |
 
+![行政の窓口で手続きについて質問する住民](/assets/images/learn-german/auslaenderbehoerde-residence-phrases-scene-20261202.webp "AI生成の編集イメージ。行政の窓口で手続きについて質問する住民。")
+
 ## 自分の状況を30秒で伝える型
 
 次の順で言えば、担当者が案件を探しやすくなります。

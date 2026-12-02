@@ -296,7 +296,7 @@
     "redirect_target": "",
     "layout": "hub",
     "hero_type": "hub",
-    "description": "ライン川の古城やドイツ各地の街歩き、近隣国への週末旅行を、地域・テーマ・日程から選べる日本語の観光ガイドです。",
+    "description": "ドイツ国内・欧州域内・欧州域外の旅行先を、地域・テーマ・日程から選べる日本語の観光ガイドです。",
     "tags": [
       "ドイツ観光",
       "週末旅行",
@@ -320,7 +320,7 @@
     "redirect_target": "",
     "layout": "utility",
     "hero_type": "utility",
-    "description": "NRW、ドイツ国内、近隣国の観光ガイド20本を地域・街別に比較できる入口です。",
+    "description": "ドイツ国内、欧州域内、欧州域外の各地の観光ガイドを探せる入口です。",
     "tags": [
       "生活",
       "観光",
@@ -366,7 +366,7 @@
     "redirect_target": "",
     "layout": "utility",
     "hero_type": "utility",
-    "description": "デュッセルドルフ・NRWからの日帰りと1泊旅行を、移動負担と現地時間から選べる15本のガイドです。",
+    "description": "デュッセルドルフ・NRWからの日帰りと週末旅行の観光ガイドです。",
     "tags": [
       "生活",
       "観光",

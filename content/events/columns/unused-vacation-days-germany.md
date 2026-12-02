@@ -29,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-10-29"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/unused-vacation-days-germany/"
 official_url: "https://www.gesetze-im-internet.de/burlg/__7.html"
@@ -50,6 +50,8 @@ image_credit: "J-Connect"
 ドイツの連邦休暇法は、休暇の最低の日数を**年24日**と決めています。これは、月曜日から土曜日までの週6日で数えた日数です（[連邦休暇法 第3条](https://www.gesetze-im-internet.de/burlg/__3.html)）。
 
 週5日勤務の人に置き換えると、**最低で年20日**になります。実際には、労働契約や労働協約で、年25日から30日の休暇を決めている会社も多くあります。法律の最低の日数を超える部分は、契約の内容によってルールが違うことがあるので、自分の契約を確認しておきましょう。
+
+![休暇の旅行に向けて衣類をスーツケースに詰める人](/assets/images/events/unused-vacation-days-germany-scene-20261202.webp "AI生成の編集イメージ。休暇の旅行に向けて衣類をスーツケースに詰める人。")
 
 ## 原則は「その年のうちに取る」
 

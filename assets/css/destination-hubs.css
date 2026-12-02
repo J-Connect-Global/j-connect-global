@@ -117,3 +117,32 @@
   .travel-edition .hub-hero-link { aspect-ratio:2.98; }
   .travel-edition .edition-hero-image { object-position:center 25%; }
 }
+
+/* Destination filtering and presentation occupy the full editorial width. */
+.edition-travel-sections { display:block; margin-top:16px; }
+.edition-travel-sections .edition-filter { margin:0 0 16px; }
+.travel-results-heading { flex-wrap:wrap; }
+.travel-results-heading [role=status] { margin-inline-end:auto; }
+.travel-entry-hero { aspect-ratio:3.1; overflow:hidden; border-radius:11px; }
+.travel-entry-hero .edition-hero-image { object-position:center 55%; }
+.travel-back { margin:20px 0; }
+.travel-back a { color:var(--edition-link); font-weight:700; }
+.travel-edition [data-destination-results].is-list-view { grid-template-columns:1fr; gap:0; }
+.travel-edition .is-list-view .hub-story-link { display:grid; grid-template-columns:clamp(110px,20vw,220px) minmax(0,1fr); align-items:center; gap:14px; padding:8px 0; border:0; border-bottom:1px solid var(--edition-line); border-radius:0; }
+.travel-edition .is-list-view .edition-thumb { border-radius:7px; }
+.travel-edition .is-list-view .edition-card-copy { padding:4px 10px 4px 0; }
+.travel-edition .is-compact-view .hub-story-link { display:block; padding:11px 8px; }
+.travel-edition .is-compact-view .edition-thumb, .travel-edition .is-compact-view .edition-card-copy small { display:none; }
+.travel-edition .is-compact-view .edition-card-copy { display:block; padding:0; }
+.travel-edition .is-compact-view .edition-card-copy strong { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+@media (max-width:740px) {
+  .travel-entry-hero { aspect-ratio:2.08; }
+  .travel-results-heading { gap:8px; }
+  .travel-results-heading .jc-view-toggle { flex:1 0 100%; }
+  .travel-edition .is-list-view .hub-story-link { grid-template-columns:minmax(88px,29%) minmax(0,1fr); gap:10px; }
+}
+@media (max-width:740px) {
+  .travel-edition .edition-filter { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .travel-edition .edition-filter label:first-of-type { grid-column:1/-1; }
+  .travel-edition .edition-filter select { padding:5px 8px; font-size:.86rem; }
+}

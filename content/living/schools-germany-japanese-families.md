@@ -13,9 +13,9 @@ next_review: "2027-08-01"
 canonical_url: "/germany/ja/living/schools-germany-japanese-families/"
 tags: ["学校", "日本人学校", "補習校", "子育て", "NRW"]
 image: "/assets/img/living/schools-germany-japanese-families.webp"
-image_alt: "ドイツの校舎の前を、かばんを背負った子どもたちと大人が歩く様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。学校選びのテーマを表したもので、特定の学校を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "登校する子どもと見送る保護者"
+image_caption: "AI生成の編集イメージ。登校する子どもと見送る保護者。"
+image_credit: "J-Connect"
 related_articles: ["german-school-grades-1-to-6", "kita-u3-tagesmutter-guide", "nrw-school-holidays-2026-2027", "ganztag-primary-school-nrw-2026"]
 official_sources:
   - title: "NRW州学校省：学校の種類"
@@ -56,6 +56,8 @@ official_sources:
 在デュッセルドルフ日本国総領事館の案内では、NRW州の日本人学校・補習授業校として、デュッセルドルフ日本人学校、デュッセルドルフ日本語補習授業校、デュッセルドルフ・バイリンガル日本語補習授業校、ケルンとボンの補習授業校が紹介されています。日本人学校や補習授業校に通う子どもは、学校を通じて日本の教科書を無償で受け取れます（[在デュッセルドルフ日本国総領事館](https://www.dus.emb-japan.go.jp/itpr_ja/jkonsular_schulbuch.html)）。
 
 ほかの州にも日本人学校や補習授業校があります。最新の一覧や入学の条件は、各学校と、住んでいる地域を担当する在外公館の案内で確認してください。
+
+![子どもたちの作品が飾られたドイツの小学校の教室](/assets/images/living/schools-germany-japanese-families-scene-20261202.webp "AI生成の編集イメージ。子どもたちの作品が飾られたドイツの小学校の教室。")
 
 ## ドイツの現地校のしくみ（NRWの例）
 

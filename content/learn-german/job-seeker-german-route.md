@@ -10,7 +10,11 @@ published_at: "2026-06-20"
 last_verified: "2026-07-16"
 tags: ["仕事探し","メール","B1"]
 canonical_url: "/germany/ja/learn-german/job-seeker-german-route/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。仕事探しに向けて会話を練習する求職者と相談員。"
+updated_at: "2026-06-20"
+image: "/assets/img/learn-german/job-seeker-german-route.webp"
+image_alt: "仕事探しに向けて会話を練習する求職者と相談員"
+image_credit: "J-Connect"
 ---
 
 # 仕事を探す人向けドイツ語ルート
@@ -23,9 +27,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - 電話で相手の名前、用件、折り返しを確認できる
 - 職場で質問や聞き返しをしやすくなる
 
-## 読む順番
+![自宅で仕事の面接に向けてドイツ語の受け答えを練習する求職者](/assets/images/learn-german/job-seeker-german-route-scene-20261202.webp "AI生成の編集イメージ。自宅で仕事の面接に向けてドイツ語の受け答えを練習する求職者。")
 
-![ノートパソコン、応募チェックリスト、カレンダー、封筒を机に準備した様子](/assets/images/learn-german/job-application-prep.webp "AI生成イラスト：応募準備で確認する道具")
+## 読む順番
 
 1. [ビジネスメールで使う丁寧なドイツ語表現](/germany/ja/learn-german/work-email-phrases/)
 2. [電話でよく使うドイツ語](/germany/ja/learn-german/telephone-phrases/)

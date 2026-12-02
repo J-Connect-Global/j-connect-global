@@ -12,7 +12,7 @@ updated_at: "2026-10-17"
 last_verified: "2026-10-17"
 next_review: "2027-01-17"
 canonical_url: "/germany/ja/living/schufa-guide/"
-image_alt: "ドイツの賃貸応募に使う信用証明と自己確認用データの違いを示す図"
+image_alt: "ドイツの賃貸住宅を見学し申込書類を持つ入居希望者"
 related_articles: ["rent-apartment-germany", "bank-account-germany", "germany-first-30-days", "liability-household-insurance-germany"]
 official_sources:
   - title: "SCHUFA：無料の個人データコピー"
@@ -23,7 +23,9 @@ official_sources:
     url: "https://www.schufa.de/scoring-daten/schufa-score-kostenlos/"
   - title: "データ保護監督当局：賃貸応募者の情報取得（2026年版）"
     url: "https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2026-06/oh_einholung_von_selbstauskuenften_mietinteressenten_01_2026.pdf"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。ドイツの賃貸住宅を見学し申込書類を持つ入居希望者。"
+image: "/assets/img/living/schufa-guide.webp"
+image_credit: "J-Connect"
 ---
 
 # SCHUFAの取り方｜賃貸に出す証明と無料データの違い・履歴がないとき

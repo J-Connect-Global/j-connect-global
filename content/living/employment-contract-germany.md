@@ -13,9 +13,9 @@ next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/employment-contract-germany/"
 tags: ["労働契約", "試用期間", "有給休暇", "解約", "解雇", "労働時間", "ドイツ就職"]
 image: "/assets/img/living/employment-contract-germany.webp"
-image_alt: "木の机の上に契約書のような2枚の書類と万年筆、眼鏡、観葉植物が置かれたイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。契約書を確認する場面を表したもので、実在の書類を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "オフィスで労働契約書を確認する二人の仕事関係者"
+image_caption: "AI生成の編集イメージ。オフィスで労働契約書を確認する二人の仕事関係者。"
+image_credit: "J-Connect"
 related_articles: ["sick-leave-germany", "tax-id-steuernummer-steuerklasse", "unemployment-benefit-germany", "minijob-grenze-2027", "werkstudent-student-jobs-germany"]
 official_sources:
   - title: "証明書法第2条：労働条件を書面で渡す義務"
@@ -64,6 +64,8 @@ official_sources:
 会社は、これらの主な条件を**書面で渡す義務**があります（証明書法第2条）。署名前に分からない点があれば、遠慮なく質問しましょう。
 
 ![労働契約で確認したい8項目の図。試用期間、予告期間、有給休暇、労働時間、給与と残業、有期か無期か、勤務地と仕事、労働協約を並べ、法律の最低ラインを示す](/assets/images/living/seo/employment-contract-checklist.svg "図解：J-Connect。根拠：民法第622条、連邦休暇法、労働時間法、証明書法。2026年11月6日確認。")
+
+![仕事の契約書を机に広げて内容を確認する二人](/assets/images/living/employment-contract-germany-scene-20261202.webp "AI生成の編集イメージ。仕事の契約書を机に広げて内容を確認する二人。")
 
 ## 試用期間
 

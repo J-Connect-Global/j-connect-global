@@ -48,6 +48,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 併用 | Verträgt sich das mit meinen anderen Medikamenten? | ほかの薬と併用できますか。 |
 | 副作用 | Auf welche Nebenwirkungen soll ich achten? | どの副作用に注意すべきですか。 |
 
+![ドイツの薬局で薬剤師に質問する日本人の住民](/assets/images/learn-german/pharmacy-prescription-phrases-scene-20261202.webp "AI生成の編集イメージ。ドイツの薬局で薬剤師に質問する日本人の住民。")
+
 ## E-Rezeptを提示する
 
 公的健康保険の処方薬は、通常E-Rezeptで発行されます。薬局ではeGK、対応アプリ、または紙のトークンを使います。

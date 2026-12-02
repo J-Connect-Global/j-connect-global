@@ -45,10 +45,10 @@ updated_at: "2026-11-29"
 last_verified: "2026-11-29"
 canonical_url: "/germany/ja/events/columns/germany-silvester-fireworks-rules/"
 official_url: "https://www.duesseldorf.de/stadtrecht/3/32/2023"
-image: "/assets/img/events/germany-silvester-fireworks-rules.webp"
-image_alt: "2009年撮影のフランクフルトの大晦日の花火の実写真"
-image_caption: "2009年1月1日撮影のフランクフルトの花火。2026年末の実際の規制・禁止区域を示す画像ではありません。"
-image_credit: "Wikimedia Commons / Thomas Wolf / www.foto-tw.de / CC BY-SA 3.0"
+image: "/assets/img/events/germany-silvester-fireworks-rules-photo-20261202.webp"
+image_alt: "川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ"
+image_caption: "AI生成の編集イメージ。川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの年越し2026–27｜デュッセルドルフ・ケルンの大晦日イベント、花火規制とSilvesterの過ごし方
@@ -79,6 +79,8 @@ image_credit: "Wikimedia Commons / Thomas Wolf / www.foto-tw.de / CC BY-SA 3.0"
 ケルン中央駅から歩いて行けるフィルハーモニーは Bischofsgartenstraße 1, 50667 Köln。WDR交響楽団が『ばらの騎士』『くるみ割り人形』などを演奏します。休憩の予定は18時50分ごろ。子どもと行くなら、年齢やチケットの扱いを会場に問い合わせてから隣同士の席を選びましょう。
 
 乳幼児と自宅にいる家庭でも、同じ演奏を18時から[WDRのライブ配信・ラジオ（WDR 3）](https://www1.wdr.de/orchester-und-chor/sinfonieorchester/konzerte/termine/silvesterkonzert-148.html)で楽しめます。大聖堂のライトアップを選ぶ場合、市は混雑を予想しています。駅前での待ち合わせは、広場一帯を指定するより、混雑を離れた店や通りの名前を決めておく方が合流しやすくなります。
+
+![2009年撮影のフランクフルトの大晦日の花火の実写真](/assets/img/events/germany-silvester-fireworks-rules.webp "2009年1月1日撮影のフランクフルトの花火。2026年末の実際の規制・禁止区域を示す画像ではありません。")
 
 ## デュッセルドルフ・ケルンの花火禁止区域｜観覧だけでも荷物に注意
 

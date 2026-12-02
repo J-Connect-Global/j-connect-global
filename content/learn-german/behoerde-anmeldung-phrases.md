@@ -25,6 +25,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![用件、書類、不足、次の行動の順に役所で確認する4つのドイツ語フレーズ](/assets/images/learn-german/behoerde-dialogue-route.svg "役所では短い4段階の質問で次の行動まで確認する")
 
+![行政の窓口で書類を手に担当者と話す日本人の住民](/assets/images/learn-german/behoerde-anmeldung-phrases-scene-20261202.webp "AI生成の編集イメージ。行政の窓口で書類を手に担当者と話す日本人の住民。")
+
 ## まず覚える10文
 
 | 場面 | ドイツ語 | 日本語 |

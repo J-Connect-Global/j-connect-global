@@ -12,7 +12,7 @@ updated_at: "2026-11-07"
 last_verified: "2026-11-07"
 next_review: "2026-12-15"
 canonical_url: "/germany/ja/living/rundfunkbeitrag-guide/"
-image_alt: "ドイツの新居で住居に関する書類を確認する日本人の住民"
+image_alt: "テレビのあるドイツのリビングで放送負担金関連の通知を確認する夫婦"
 related_articles: ["rundfunkbeitrag-meldedatenabgleich-2026", "moving-checklist-germany", "germany-first-30-days", "anmeldung-guide"]
 official_sources:
   - title: "放送負担金公式サイト：市民向け案内"
@@ -33,7 +33,9 @@ official_sources:
     url: "https://www.rundfunkbeitrag.de/presse-und-aktuelles/servicethemen/ploetzlich-post-vom-beitragsservice-meldedatenabgleich-2026-das-muessen-sie-tun"
   - title: "放送負担金州間協定第11条：住民登録データの照合"
     url: "https://www.gesetze-bayern.de/Content/Document/RBeitrStV-11"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。テレビのあるドイツのリビングで放送負担金関連の通知を確認する夫婦。"
+image: "/assets/img/living/rundfunkbeitrag-guide.webp"
+image_credit: "J-Connect"
 ---
 
 # ドイツの放送負担金（旧GEZ）｜月18.36ユーロ・同居は1住戸1件・免除と引っ越し

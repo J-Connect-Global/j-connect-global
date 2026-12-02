@@ -38,6 +38,8 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 | 返品 | Ich möchte diesen Artikel zurückgeben. | この商品を返品したいです。 |
 | 不良 | Der Artikel ist leider defekt. | 残念ですが、この商品は不良です。 |
 
+![ドイツの市場で野菜について質問する買い物客と店員](/assets/images/learn-german/shopping-phrases-scene-20261202.webp "AI生成の編集イメージ。ドイツの市場で野菜について質問する買い物客と店員。")
+
 ## 商品を探す
 
 | 場面 | ドイツ語 | 日本語 |

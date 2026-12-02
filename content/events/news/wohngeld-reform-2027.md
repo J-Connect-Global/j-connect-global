@@ -32,9 +32,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/wohngeld-reform-2027/"
 official_url: "https://www.bundestag.de/presse/hib/kurzmeldungen-1222360"
 image: "/assets/img/events/wohngeld-reform-2027.webp"
-image_alt: "秋の夕方、窓に明かりが灯るドイツの集合住宅を描いたイラスト"
-image_caption: "イラスト：J-Connect。住宅手当のテーマを表したもので、特定の建物や制度の書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "冬の自宅で家賃と暖房費の書類を確認する家族"
+image_caption: "AI生成の編集イメージ。冬の自宅で家賃と暖房費の書類を確認する家族。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの住宅手当が2027年に見直しへ｜2年ごとの引き上げを止め、暖房費の分を半分に
@@ -48,6 +48,8 @@ image_credit: "Illustration / J-Connect"
 住宅手当は、収入が少ない世帯の家賃（持ち家の場合は住居費）の負担を軽くするための、国と州の手当です。働いて収入があっても、家賃に比べて収入が少なければ受け取れることがあります。年金生活の人や、子どものいる家庭なども多く受け取っています。
 
 いくらもらえるかは、世帯の人数、収入、家賃、そして住んでいる市町村の家賃の水準（Mietenstufe）によって決まります。申請は、住んでいる市町村の住宅手当の窓口（Wohngeldstelle）で行います。
+
+![冬の集合住宅にある暖房器具と家計の請求書](/assets/images/events/wohngeld-reform-2027-scene-20261202.webp "AI生成の編集イメージ。冬の集合住宅にある暖房器具と家計の請求書。")
 
 ## 何が変わる案なのか
 

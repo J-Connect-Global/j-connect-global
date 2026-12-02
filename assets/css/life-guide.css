@@ -123,3 +123,13 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 
 .life-credits { margin-top:20px; font-size:.86rem; color:var(--life-muted); }
 .life-credits a { color:var(--life-blue); }
+
+.life-guide [data-view="compact"] .life-layout { display:block; }
+.life-guide [data-view="compact"] .life-sidebar { display:none; }
+.life-guide [data-view="compact"] [data-living-results] { grid-template-columns:1fr; gap:0; }
+.life-guide [data-view="compact"] [data-living-card] { border-radius:0; border:0; border-bottom:1px solid var(--life-line); box-shadow:none; }
+.life-guide [data-view="compact"] .life-media,.life-guide [data-view="compact"] .life-card-copy p,.life-guide [data-view="compact"] .life-card-copy::after { display:none; }
+.life-guide [data-view="compact"] .life-card-copy { padding:10px 36px 10px 10px; }
+.life-guide [data-view="compact"] .life-card-copy h3 { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:.96rem; }
+.life-guide [data-view="compact"] .life-save { top:50%; transform:translateY(-50%); right:2px; }
+@media (max-width:759px) { .life-switch button { font-size:.8rem; padding-inline:4px; } }

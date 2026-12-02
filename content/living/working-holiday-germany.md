@@ -7,7 +7,7 @@ summary: "日本とドイツのワーキングホリデー制度では、18歳�
 status: "published"
 published: true
 published_at: "2026-11-06"
-updated_at: "2026-12-02"
+updated_at: "2026-11-07"
 last_verified: "2026-11-06"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/working-holiday-germany/"
@@ -50,6 +50,8 @@ official_sources:
 必要書類や資金の金額は見直されることがあります。この記事は大使館の案内と滞在法をもとにした概要なので、申請前に必ず在日ドイツ大使館の最新の案内を確認してください。
 
 ![ドイツのワーキングホリデーの準備の流れの図。大使館の予約の確認、資金と保険の準備、出発の3か月前から2週間前までの申請、ドイツ到着後に住民登録と税番号、仕事探しという順番を示す](/assets/images/living/seo/working-holiday-germany-timeline.svg "図解：J-Connect。根拠：在日ドイツ大使館の案内、滞在令第41条。申請の時期は目安です。2026年11月6日確認。")
+
+![ドイツのカフェで働く若い旅行者のイメージ](/assets/images/living/working-holiday-germany-scene-20261202.webp "AI生成の編集イメージ。ドイツのカフェで働く若い旅行者のイメージ。")
 
 ## 申請の条件と書類
 
@@ -106,8 +108,6 @@ official_sources:
 - **給与明細**：所得税や社会保険料が差し引かれます。働いた年に源泉徴収された税金は、[確定申告](/germany/ja/living/income-tax-return-germany/)で一部戻ることがあります。
 
 ドイツ語ができると、仕事の選択肢が大きく広がります。到着前から[A1から始めるドイツ語ルート](/germany/ja/learn-german/a1-daily-life-german-route/)などで準備しておくと役立ちます。
-
-![ワーキングホリデー中に働くときの確認点の図。最低賃金、ミニジョブの上限、書面の雇用契約、給与明細と税金、健康保険の5つを並べる](/assets/images/living/seo/working-holiday-germany-work-checks.svg "図解：J-Connect。根拠：最低賃金法、社会法典第4編第8条。金額は2026年11月時点。2026年11月6日確認。")
 
 ## ワーホリの後の進路
 

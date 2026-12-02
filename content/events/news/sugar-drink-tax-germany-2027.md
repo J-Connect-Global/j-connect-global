@@ -25,7 +25,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-10-29"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/sugar-drink-tax-germany-2027/"
 official_url: "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html"
@@ -57,6 +57,8 @@ image_credit: "J-Connect"
 連邦議会で法案が可決されれば、この税は**2027年7月1日**から導入される予定です（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。
 
 ![100ミリリットルあたり砂糖5グラム未満は課税なし、5〜8グラム未満は1リットル26セント、8グラム以上は1リットル32セントという2段階の税額を示した図](/assets/images/events/sugar-drink-tax-tiers.svg "図解：J-Connect。連邦財務省の発表に基づく（2026年10月29日参照）。")
+
+![清涼飲料のボトルが並ぶ売り場のイメージ](/assets/images/events/sugar-drink-tax-germany-2027-scene-20261202.webp "AI生成の編集イメージ。清涼飲料のボトルが並ぶ売り場のイメージ。")
 
 ## 対象になる飲み物、ならない飲み物
 

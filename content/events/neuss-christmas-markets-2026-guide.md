@@ -56,7 +56,7 @@ disclaimer_type: "event"
 
 *出典：ノイス市の2026年11月17日付[公式一覧](https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026)。2026年11月23日確認。*
 
-![ノイスの5会場を抽象的な屋台と冬の夜で示す編集部作成の図解](/assets/images/events/neuss-advent-markets-2026.svg "編集部作成の概念図。実際の会場の外観や位置関係を再現したものではありません。")
+![クリスマスマーケットの焼きソーセージやナッツ、温かい飲み物](/assets/images/events/neuss-christmas-markets-2026-guide-scene-20261202.webp "AI生成の編集イメージ。クリスマスマーケットの焼きソーセージやナッツ、温かい飲み物。")
 
 ## どの会場を選ぶ？
 

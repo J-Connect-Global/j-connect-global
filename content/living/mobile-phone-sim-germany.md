@@ -7,7 +7,7 @@ summary: "ドイツでスマホを使うには、プリペイドSIMか、毎月�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-10-29"
 last_verified: "2026-10-29"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/mobile-phone-sim-germany/"
@@ -47,6 +47,8 @@ official_sources:
 
 ![プリペイドは先払いで身分証があれば使え、契約プランは口座引き落としで最初の期間は最長24か月、その後は1か月前の通知で解約できるという違いを示した図](/assets/images/living/mobile-prepaid-vs-contract.svg "図解：J-Connect。電気通信法と消費者センターの資料に基づく（2026年10月29日参照）。")
 
+![スマートフォンのSIMカードトレイを取り出す手元](/assets/images/living/mobile-phone-sim-germany-scene-20261202.webp "AI生成の編集イメージ。スマートフォンのSIMカードトレイを取り出す手元。")
+
 ## プリペイドでも本人確認が必要
 
 ドイツでは2017年7月から、プリペイドSIMを使い始める前に、身分証で本人確認をすることが法律で義務になっています（[連邦ネットワーク庁](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/IdentverfahrenPrepaid/start.html)、[電気通信法 第172条](https://www.gesetze-im-internet.de/tkg_2021/__172.html)）。
@@ -70,8 +72,6 @@ official_sources:
 3. **EUでの利用**：EUの国の中では、追加料金なしで国内と同じように使えるのが原則です。スイスやイギリスは対象外のことがあるので確認しましょう。
 4. **日本への通話**：日本への電話が多い人は、通話アプリを使うほうが安く済むことが多いです。
 5. **eSIM**：対応しているスマホなら、カードを差し替えずに使える eSIM も選べます。
-
-![スマホのプランを選ぶときは、電波のつながりやすさ、データ量、EUでの利用、日本への通話、eSIM、日本の電話番号のSMS認証を確認することを示した図](/assets/images/living/mobile-plan-checkpoints.svg "図解：J-Connect。消費者センターと連邦ネットワーク庁の資料に基づく（2026年10月29日参照）。")
 
 ## 日本の電話番号はどうする？
 

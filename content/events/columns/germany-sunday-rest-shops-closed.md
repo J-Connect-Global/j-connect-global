@@ -87,6 +87,8 @@ image_credit: "J-Connect"
 
 日曜の朝、焼きたてのパン（ブレートヒェン）を買いに近所のパン屋さんへ行くのは、ドイツの週末らしい光景の一つです。開いている時間はお店ごとに違うので、普段使うお店の日曜の営業時間を一度確かめておきましょう。ドイツのパンについては「[ドイツのパンは、なぜこんなに違う？](/germany/ja/events/columns/german-bread-culture/)」で紹介しています。
 
+![日曜の朝に閉じたパン屋の前を通る自転車](/assets/images/events/germany-sunday-rest-shops-closed-scene-20261202.webp "AI生成の編集イメージ。日曜の朝に閉じたパン屋の前を通る自転車。")
+
 ## 年に数回の「日曜営業日」
 
 街の中心部で、日曜日なのにお店が開いていて人であふれている日があります。これが「日曜営業日」（verkaufsoffener Sonntag）です。

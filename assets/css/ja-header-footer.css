@@ -50,7 +50,7 @@ body .site-header {
 }
 body .site-header .header-inner {
   width: min(1320px, calc(100% - 48px));
-  min-height: 56px;
+  min-height: 54px;
   margin: 0 auto;
   padding: 0;
   display: flex;
@@ -66,31 +66,30 @@ body .site-header .brand {
   color: var(--header-text);
   text-decoration: none;
 }
-body .site-header .brand-logo { width: 108px; height: auto; display: block; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+body .site-header .brand-logo { width: 119px; height: auto; display: block; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
 body .site-header .brand-region { font: 800 17px/1 system-ui,sans-serif; letter-spacing: .015em; }
-body .site-header .header-actions,
-body .site-header .header-nav { display: flex; align-items: center; flex-wrap: nowrap; gap: clamp(4px,1vw,16px); }
-body .site-header .header-actions { justify-content: flex-end; min-width: 0; }
-body .site-header .header-nav a,
-body .site-header .header-quick-nav a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 4px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--header-text);
-  box-shadow: none;
-  font-size: .9rem;
-  font-weight: 750;
-  text-decoration: none;
-  white-space: nowrap;
+body .site-header .header-actions { display: flex; align-items: center; flex-wrap: nowrap; justify-content: flex-end; gap: 12px; min-width: 0; }
+body .site-header .header-navigation { background: #062b52; color: #fff; }
+body .site-header .header-nav {
+  display: flex; flex-wrap: nowrap; gap: 0; align-items: stretch; justify-content: space-between;
+  width: min(1320px, calc(100% - 48px)); margin: 0 auto; padding: 0;
+  overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }
-body .site-header .header-nav a::after { content: none; }
-body .site-header .header-nav a:hover,
-body .site-header .header-quick-nav a:hover,
-body .site-header .header-nav a.active { color: var(--header-brand); text-decoration: underline; text-underline-offset: .35em; }
+body .site-header .header-nav::-webkit-scrollbar { display: none; }
+body .site-header .header-nav a {
+  position: relative; display: inline-flex; align-items: center; justify-content: center;
+  flex: 1 0 auto; min-height: 42px; padding: 0 18px; gap: 7px;
+  border: 0; border-radius: 0; background: transparent; color: #fff;
+  box-shadow: none; font-size: .9rem; font-weight: 720; text-decoration: none; white-space: nowrap;
+}
+body .site-header .header-nav a:not(:last-child)::after {
+  content: ""; position: absolute; right: 0; top: 28%; bottom: 28%; width: 1px; background: rgb(255 255 255 / 27%);
+}
+body .site-header .header-nav a:hover { background: rgb(255 255 255 / 10%); color: #fff; text-decoration: none; }
+body .site-header .header-nav a.active,
+body .site-header .header-nav a[aria-current] { color: #fff; background: rgb(255 255 255 / 6%); box-shadow: inset 0 -4px 0 #8bc716; }
+body .site-header .header-nav a:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+body .site-header .header-home-icon { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 body .site-header .header-search,
 body .site-header .header-category,
 body .site-header .header-category-trigger,
@@ -155,7 +154,7 @@ body .site-header .search-btn:hover { background: var(--header-soft); color: var
 body .site-header .header-search .search-box {
   display: flex;
   align-items: center;
-  width: clamp(120px,13vw,200px);
+  width: clamp(200px,23vw,320px);
   height: 34px;
   gap: 7px;
   padding: 0 12px;
@@ -174,21 +173,19 @@ body .site-header .theme-toggle-moon,
 :root[data-theme="dark"] body .site-header .theme-toggle-sun { display: none; }
 :root[data-theme="dark"] body .site-header .theme-toggle-moon { display: inline-flex; }
 :root[data-theme="dark"] body .site-header .brand-logo { background: #fff; padding: 2px 3px; border-radius: 3px; }
-body .site-header .header-quick-nav { display: none; }
-
 @media (max-width: 1080px) {
-  body .site-header .header-actions, body .site-header .header-nav { gap: 3px; }
-  body .site-header .header-nav a { font-size: .83rem; }
+  body .site-header .header-nav a { font-size: .83rem; padding-inline: 12px; }
 }
 @media (max-width: 900px) {
-  body .site-header .header-actions { width: auto; }
+  body .site-header .header-actions { width: auto; gap: 3px; }
   body .site-header .header-inner { width: calc(100% - 24px); min-height: 50px; gap: 6px; }
-  body .site-header .header-nav, body .site-header .header-search .search-box { display: none; }
+  body .site-header .header-search .search-box { display: none; }
   body .site-header .header-search .search-btn { position: static; width: 40px; height: 44px; }
   body .site-header .brand-logo { width: 96px; }
   body .site-header .brand-region { font-size: 15px; }
-  body .site-header .header-quick-nav { display: flex; justify-content: space-evenly; gap: 2px; padding: 0 6px; border-top: 1px solid var(--header-line); }
-  body .site-header .header-quick-nav a { min-height: 36px; padding: 0 2px; font-size: clamp(.67rem,2.8vw,.83rem); }
+  body .site-header .header-nav { width: 100%; justify-content: flex-start; }
+  body .site-header .header-nav a { flex: 0 0 auto; min-height: 38px; padding: 0 12px; font-size: .79rem; }
+  body .site-header .header-home-icon { width: 15px; height: 15px; }
 }
 
 .page-footer{

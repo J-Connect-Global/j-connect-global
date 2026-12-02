@@ -36,9 +36,9 @@ last_verified: "2026-10-26"
 canonical_url: "/germany/ja/events/news/health-insurance-zusatzbeitrag-2027/"
 official_url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz"
 image: "/assets/img/events/health-insurance-zusatzbeitrag-2027.webp"
-image_alt: "台所のテーブルで手紙を見比べ、電卓で計算する人を描いたイラスト"
-image_caption: "イラスト：J-Connect。追加保険料率のテーマを表したもので、実在の保険証や公式資料を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "医療保険の選択肢を自宅で比較する夫婦"
+image_caption: "AI生成の編集イメージ。医療保険の選択肢を自宅で比較する夫婦。"
+image_credit: "J-Connect"
 ---
 
 # 【2027年】ドイツの健康保険料は上がる？ 追加保険料率「平均2.9%据え置き」の意味と乗り換え方
@@ -62,6 +62,8 @@ image_credit: "Illustration / J-Connect"
 連邦保健省によると、据え置きの主な理由は、2026年7月に成立した「GKV保険料率安定化法（GKV-BStabG）」です。この法律は2027年の保険組合の支出を最大150億ユーロ抑える内容で、7月30日に施行されています（[連邦保健省：法律の経過](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gkv-beitragssatzstabilisierungsgesetz)）。
 
 なお、2.9%という数字は、法律上は連邦保健省が**11月1日までに連邦官報（Bundesanzeiger）で告示**して確定します（[SGB V §242a](https://www.gesetze-im-internet.de/sgb_5/__242a.html)）。10月26日時点で参照した範囲では、正式な告示はまだ確認できていません。
+
+![健康保険と家計の費用を比較する机の上の書類と電卓](/assets/images/events/health-insurance-zusatzbeitrag-2027-scene-20261202.webp "AI生成の編集イメージ。健康保険と家計の費用を比較する机の上の書類と電卓。")
 
 ## 「平均2.9%」と「自分の保険料」は別もの
 

@@ -463,3 +463,24 @@ button{cursor:pointer}
   .view-btn{min-height:40px}
   .save-button{min-width:40px;min-height:40px}
 }
+
+/* Text-only directory results keep their existing detail links and actions. */
+.layout.is-compact-view .cards { grid-template-columns:1fr; gap:4px; }
+.layout.is-compact-view .card .card-body { display:block; padding:7px 12px; }
+.layout.is-compact-view .card-main { display:flex; align-items:center; justify-content:space-between; gap:8px; min-width:0; }
+.layout.is-compact-view .card-main > :first-child { min-width:0; flex:1; }
+.layout.is-compact-view .card-title { font-size:.92rem; margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.layout.is-compact-view :is(.card-subtitle,.meta-list,.eat-tags,.list-detail-comment,.card-desc,.card-rating,.medical-tags,.shopping-tags) { display:none; }
+.layout.is-compact-view .link-row { margin:0; padding:0; flex:0 0 auto; gap:4px; }
+.layout.is-compact-view .link-row .btn { min-height:32px; padding:4px 8px; font-size:.74rem; }
+#job-listings .layout.is-compact-view .jobs-card .job-card-body { display:flex; align-items:center; gap:8px; padding:7px 40px 7px 10px; }
+#job-listings .layout.is-compact-view .jobs-card .job-main { flex:1; min-width:0; }
+#job-listings .layout.is-compact-view .job-title { font-size:.92rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; }
+#job-listings .layout.is-compact-view :is(.jobs-card-company,.jobs-card-summary,.job-side) { display:none; }
+#job-listings .layout.is-compact-view .job-card-actions { flex:0 0 auto; margin:0; }
+#job-listings .layout.is-compact-view .job-card-actions .card-action { min-height:32px; padding:4px 8px; font-size:.75rem; }
+@media(max-width:759px) {
+  .view-toggle { display:flex; flex-wrap:wrap; }
+  .view-toggle .view-btn { flex:1; }
+  .layout.is-compact-view .link-row .btn { font-size:.72rem; padding-inline:4px; }
+}

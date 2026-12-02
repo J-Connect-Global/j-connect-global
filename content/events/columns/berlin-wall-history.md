@@ -34,9 +34,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/berlin-wall-history/"
 official_url: "https://www.stiftung-berliner-mauer.de/de/ueber-uns/leichte-sprache/geschichte"
 image: "/assets/img/events/berlin-wall-history.webp"
-image_alt: "記念の場所に残る灰色のコンクリートの壁と、地面に続く2列の石畳を描いたイラスト"
-image_caption: "イラスト：J-Connect。ベルリンの壁のテーマを表したもので、特定の場所を正確に再現したものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵"
+image_caption: "AI生成の編集イメージ。ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵。"
+image_credit: "J-Connect"
 ---
 
 # ベルリンの壁はどこにあった？｜1961年から28年間、155kmの壁と、1989年11月9日の夜
@@ -50,6 +50,8 @@ image_credit: "Illustration / J-Connect"
 第二次世界大戦の後、ドイツは西側の国々が支える西ドイツ（ドイツ連邦共和国）と、ソ連が支える東ドイツ（ドイツ民主共和国、DDR）に分かれました。首都ベルリンも東西に分けられ、西ベルリンは、東ドイツの中に浮かぶ「島」のような街になりました。
 
 連邦政治教育センターによると、1950年代、東ドイツから西ドイツへ逃れる人は後を絶たず、その多くがベルリンを通って西側へ向かいました（[連邦政治教育センター：1961年 ベルリンの壁の建設](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/337560/1961-bau-der-berliner-mauer/)）。働き手が減り続けることを恐れた東ドイツは、人の流れを止めるために、街を物理的に分ける決断をしました。
+
+![ベルリンの歴史を伝えるコンクリート壁と彩色のイメージ](/assets/images/events/berlin-wall-history-scene-20261202.webp "AI生成の編集イメージ。ベルリンの歴史を伝えるコンクリート壁と彩色のイメージ。")
 
 ## 1961年8月13日、壁が造られ始める
 

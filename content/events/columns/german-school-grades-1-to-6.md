@@ -66,6 +66,8 @@ NRW州の学校法は、6つの成績の意味を次のように定めていま�
 
 ![1は「とてもよい」から6は「不十分」まで6段階の成績を並べ、4までが合格ライン、5と6は求められることにこたえていない成績であることを示した図](/assets/images/events/german-school-grades-scale.svg "図解：J-Connect。NRW州学校法第48条に基づく（2026年10月29日参照）。")
 
+![ドイツの教室で学習帳や色鉛筆を広げる生徒の手元](/assets/images/events/german-school-grades-1-to-6-scene-20261202.webp "AI生成の編集イメージ。ドイツの教室で学習帳や色鉛筆を広げる生徒の手元。")
+
 ## 成績は、テストだけで決まるわけではない
 
 NRW州学校省によると、成績表の成績は、筆記のテスト（Klassenarbeit）だけでなく、授業中の発言や取り組み、宿題、小さなテスト、発表などの「その他の成績（Sonstige Mitarbeit）」もあわせて決まります（[NRW州学校省：成績表の成績はどう決まる？](https://www.schulministerium.nrw/wie-kommt-eine-zeugnisnote-zustande)）。

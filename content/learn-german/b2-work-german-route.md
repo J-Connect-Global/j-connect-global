@@ -11,6 +11,7 @@ last_verified: "2026-07-16"
 tags: ["B2","仕事","職場"]
 canonical_url: "/germany/ja/learn-german/b2-work-german-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-20"
 ---
 
 # B2で仕事に使うドイツ語ルート
@@ -22,6 +23,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - 丁寧なメール、会議での確認、職場での短い説明を整理できる
 - B2向けに伸ばしたい領域と、まだ記事がない領域を分けて確認できる
 - 外部リソースで聞く量と話す量を増やす計画を立てられる
+
+![ドイツの職場の打ち合わせで発言しメモをとるビジネスパーソン](/assets/images/learn-german/b2-work-german-route-scene-20261202.webp "AI生成の編集イメージ。ドイツの職場の打ち合わせで発言しメモをとるビジネスパーソン。")
 
 ## 読む順番
 

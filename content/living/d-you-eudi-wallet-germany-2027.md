@@ -7,7 +7,7 @@ summary: "ドイツのEUデジタル身分証ウォレット「d-you」は2027�
 status: "published"
 published: true
 published_at: "2026-11-07"
-updated_at: "2026-12-02"
+updated_at: "2026-11-25"
 last_verified: "2026-11-05"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/d-you-eudi-wallet-germany-2027/"
@@ -44,6 +44,8 @@ image_credit: "J-Connect"
 - 2027年1月の開始予定と、2026年11月20日の連邦参議院の同意
 - 日本人など第三国籍の居住者が確認すべき本人確認書類
 - 初期版の機能、任意利用、プライバシー上の注意点
+
+![窓口でスマートフォンを使って本人確認をする場面のイメージ](/assets/images/living/d-you-eudi-wallet-germany-2027-scene-20261202.webp "AI生成の編集イメージ。窓口でスマートフォンを使って本人確認をする場面のイメージ。")
 
 ## 2026年11月25日時点の結論
 

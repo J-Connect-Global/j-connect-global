@@ -29,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-11-28"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/three-kings-day-sternsinger/"
 official_url: "https://www.sternsinger.de/sternsingen/"
@@ -50,6 +50,8 @@ image_credit: "J-Connect"
 1月6日は、キリスト教で「公現祭（Epiphanias）」と呼ばれる日です。ドイツでは「三賢王の日（Dreikönigstag）」とも呼ばれます。聖書には、東方から来た博士たちが、星に導かれて生まれたばかりのイエスを訪ね、贈り物をささげたという話があります。後の時代に、この博士たちは3人の王として描かれるようになり、カスパール、メルヒオール、バルタザールという名前で知られるようになりました。
 
 1月6日は、バーデン＝ヴュルテンベルク州、バイエルン州、ザクセン＝アンハルト州では祝日ですが、NRWでは平日です。州ごとの祝日の違いは「[ドイツの祝日は州ごとに違う？](/germany/ja/events/columns/germany-public-holidays-by-state/)」で紹介しています。
+
+![三賢王の日に使う金紙の王冠や星の飾りを準備する様子](/assets/images/events/three-kings-day-sternsinger-scene-20261202.webp "AI生成の編集イメージ。三賢王の日に使う金紙の王冠や星の飾りを準備する様子。")
 
 ## 家々を回る「シュテルンジンガー」
 

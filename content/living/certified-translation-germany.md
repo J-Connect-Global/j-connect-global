@@ -41,6 +41,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![翻訳者の資格、原本かコピーか、認証の要否の3点を、翻訳を頼む前に提出先へ確認することを示した図](/assets/images/living/certified-translation-questions.svg "翻訳を頼む前に、提出先へ聞く3つのこと")
 
+![翻訳業務のために机に広げた書類を確認する翻訳者](/assets/images/living/certified-translation-germany-scene-20261202.webp "AI生成の編集イメージ。翻訳業務のために机に広げた書類を確認する翻訳者。")
+
 ## あなたはどのケース？
 
 | あなたの状況 | 違うところ | 確認すること |

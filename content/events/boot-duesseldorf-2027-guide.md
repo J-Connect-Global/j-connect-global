@@ -31,9 +31,9 @@ last_verified: "2026-10-30"
 canonical_url: "/germany/ja/events/boot-duesseldorf-2027-guide/"
 official_url: "https://www.boot.de/"
 image: "/assets/img/events/boot-duesseldorf-2027-guide.webp"
-image_alt: "見本市の大きなホールに白いヨットが並び、天井から色とりどりの旗が下がる様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。ボートの見本市のテーマを表したもので、実際の会場や展示を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "屋内のボート展示会に並ぶ白いヨットと見学者のイメージ"
+image_caption: "AI生成の編集イメージ。屋内のボート展示会に並ぶ白いヨットと見学者のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # ボート・デュッセルドルフ2027｜冬の見本市会場に、海と湖の季節がやってくる
@@ -47,6 +47,8 @@ image_credit: "Illustration / J-Connect"
 1972年からは街の北にある現在の見本市会場で、毎年1月に開かれるようになりました。1973年にはサーフボードが初めて登場し、1970年代の終わりにはダイビングが常設の分野に加わります。1997年には大型ヨットのためのホールができ、2017年には屋内でサーフィンができる波のプールも登場しました。小さなボートから豪華なヨットまで、水辺の楽しみ方の変化をそのまま映してきた歴史です。
 
 2025年の開催では、約1500の出展者と20万人を超える来場者が集まったと主催者は発表しています。
+
+![ボート展示会のヨットの磨かれたデッキとロープのイメージ](/assets/images/events/boot-duesseldorf-2027-guide-scene-20261202.webp "AI生成の編集イメージ。ボート展示会のヨットの磨かれたデッキとロープのイメージ。")
 
 ## 一番寒い時期に、夏の計画を立てる
 

@@ -13,9 +13,9 @@ next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/chancenkarte-germany-japanese/"
 tags: ["チャンスカード", "Chancenkarte", "求職ビザ", "ドイツ就職", "滞在許可", "点数制", "転職"]
 image: "/assets/img/living/chancenkarte-germany-japanese.webp"
-image_alt: "窓の外に教会の塔と街並みが見える机に、ノートパソコンと書類、マグカップが置かれた、仕事探しを表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。仕事探しを表したもので、実在の人物や書類を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツのオフィス街を仕事の面接に向かって歩く求職者"
+image_caption: "AI生成の編集イメージ。ドイツのオフィス街を仕事の面接に向かって歩く求職者。"
+image_credit: "J-Connect"
 related_articles: ["germany-visa-types-japanese", "eu-blue-card-germany", "working-holiday-germany", "residence-permit-renewal-germany", "health-insurance-guide"]
 official_sources:
   - title: "滞在法第20a条：チャンスカード"
@@ -47,6 +47,8 @@ official_sources:
 - **申請先**：ビザなしで入国した人はドイツ国内で申請できないため、**日本のドイツ大使館・総領事館**で申請するのが基本です（同条第4項）
 
 ![チャンスカードの点数表の図。資格の部分的な認定4点、ドイツ語B2が3点・B1が2点・A2が1点、職務経験5年3点・2年2点、35歳以下2点などを示し、合計6点以上で条件を満たす](/assets/images/living/seo/chancenkarte-points.svg "図解：J-Connect。根拠：滞在法第20b条と別表。2026年11月6日確認。")
+
+![ドイツの街で応募の準備を確認する求職者](/assets/images/living/chancenkarte-germany-japanese-scene-20261202.webp "AI生成の編集イメージ。ドイツの街で応募の準備を確認する求職者。")
 
 ## 条件1：専門人材なら点数は不要
 

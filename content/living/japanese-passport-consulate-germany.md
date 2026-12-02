@@ -7,7 +7,7 @@ summary: "ドイツに住む日本人は、住所を管轄する大使館・総�
 status: "published"
 published: true
 published_at: "2026-11-06"
-updated_at: "2026-12-02"
+updated_at: "2026-11-07"
 last_verified: "2026-11-06"
 next_review: "2027-04-01"
 canonical_url: "/germany/ja/living/japanese-passport-consulate-germany/"
@@ -45,6 +45,8 @@ official_sources:
 - **受け取り**：本人が窓口に行き、古いパスポートと手数料を持参します
 
 ![ドイツでのパスポート更新の流れの図。在留届をオンラインで提出、オンラインで切替申請、交付の連絡を待つ、本人が窓口で受け取り、外国人局で滞在許可の情報を新しいパスポートに移す、という順番を示す](/assets/images/living/seo/passport-renewal-germany-steps.svg "図解：J-Connect。根拠：在デュッセルドルフ総領事館・政府広報オンラインの案内。手続きは公館により異なることがあります。2026年11月6日確認。")
+
+![パスポート更新のために書類を準備する人の手元](/assets/images/living/japanese-passport-consulate-germany-scene-20261202.webp "AI生成の編集イメージ。パスポート更新のために書類を準備する人の手元。")
 
 ## ドイツ国内の大使館・総領事館の管轄
 

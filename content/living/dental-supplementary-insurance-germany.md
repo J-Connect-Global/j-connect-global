@@ -39,6 +39,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![不払いの通知を読む、約款を読む、日付を並べる、書面で異議を出す、次の相談先へという流れの図](/assets/images/living/dental-insurance-objection.svg "「契約前の治療」で不払いと言われたときの流れ")
 
+![歯科医院で歯の模型を使い治療について説明する医療従事者](/assets/images/living/dental-supplementary-insurance-germany-scene-20261202.webp "AI生成の編集イメージ。歯科医院で歯の模型を使い治療について説明する医療従事者。")
+
 ## あなたはどのケース？
 
 | あなたの状況 | 違うところ | 確認すること |

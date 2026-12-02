@@ -14,12 +14,14 @@ canonical_url: "/germany/ja/living/newborn-items-checklist-germany/"
 article_standard: "2026-11"
 tags: ["出産準備","新生児","ベビー用品","dm","Rossmann","チェックリスト","買い物"]
 image_url: "/assets/images/living/birth-procedures-germany.webp"
-image_alt: "赤ちゃんの衣類と靴下を机に並べたイメージ"
+image_alt: "新生児のために洗面用品やおむつ、衣類をそろえたベビー用品"
 related_articles: ["stroller-buying-guide-germany","pregnancy-birth-germany","birth-day-germany"]
 official_sources:
   - title: "道路交通規則第21条第1a項：子どもの乗車時のチャイルドシート"
     url: "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。新生児のために洗面用品やおむつ、衣類をそろえたベビー用品。"
+image: "/assets/img/living/newborn-items-checklist-germany-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # ドイツ語の商品名つき・新生児用品チェックリスト｜dm・Rossmannで探すときの売り場の言葉【2026年】
@@ -79,6 +81,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 数は目安で、洗濯の回数や季節で変わります。
 
 ![ベビーカーとチャイルドシートを買う前に確認する点を示した図](/assets/images/living/stroller-purchase-checks.svg "大きな物は、車や住まいに合うかを確かめてから買う")
+
+![おむつや肌着、哺乳瓶などを準備した赤ちゃんのお世話スペース](/assets/images/living/newborn-items-checklist-germany-scene-20261202.webp "AI生成の編集イメージ。おむつや肌着、哺乳瓶などを準備した赤ちゃんのお世話スペース。")
 
 ## 落とし穴
 

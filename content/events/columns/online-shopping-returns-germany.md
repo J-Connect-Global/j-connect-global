@@ -34,9 +34,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/online-shopping-returns-germany/"
 official_url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/widerruf-im-internet-was-tun-wenn-sich-der-onlineshop-quer-stellt-60076"
 image: "/assets/img/events/online-shopping-returns-germany.webp"
-image_alt: "机の上の返品用の段ボール箱と、スマートフォン、返品を表す矢印を描いたイラスト"
-image_caption: "イラスト：J-Connect。ネット通販の返品のテーマを表したもので、特定のショップを描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ネットで購入した衣類を返品用の段ボールに詰める人"
+image_caption: "AI生成の編集イメージ。ネットで購入した衣類を返品用の段ボールに詰める人。"
+image_credit: "J-Connect"
 ---
 
 # ネットで買った物は14日以内なら返品できる？｜ドイツの「撤回の権利」と、ブラックフライデー前に知っておきたいこと
@@ -58,6 +58,8 @@ image_credit: "Illustration / J-Connect"
 2026年6月19日からは、ネットで契約を結べるショップやサービスは、ウェブサイトに**撤回のためのボタン**（撤回の機能）を用意することが義務になりました。撤回の権利そのものは変わりませんが、手続きが分かりやすくなります（[消費者センター：撤回ボタン](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/widerrufsbutton-seit-juni-2026-onlinevertraege-einfacher-widerrufen-118449)）。
 
 ![ネットで買った物は、受け取った日の翌日から14日以内に撤回をショップに伝え、撤回を伝えてから14日以内に物を送り返し、ショップは原則14日以内に返金することを示した流れの図](/assets/images/events/online-return-14-days.svg "図解：J-Connect。民法と消費者センターの資料に基づく（2026年10月29日参照）。")
+
+![返品する衣類を梱包する手元と返送用の段ボール](/assets/images/events/online-shopping-returns-germany-scene-20261202.webp "AI生成の編集イメージ。返品する衣類を梱包する手元と返送用の段ボール。")
 
 ## 返品の送料は誰が払う？
 

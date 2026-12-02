@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-10-29"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/job-notice-period-germany/"
 official_url: "https://www.gesetze-im-internet.de/bgb/__622.html"
@@ -54,6 +54,8 @@ image_credit: "J-Connect"
 ### 試用期間中は「2週間」
 
 試用期間（Probezeit）中は、どちらからでも**2週間の期間**で解約できます。試用期間は最長6か月までです（[民法 第622条](https://www.gesetze-im-internet.de/bgb/__622.html)）。この場合は、「15日か月末」に合わせる必要はありません。
+
+![退職関係の書類と封筒を準備し署名する手元](/assets/images/events/job-notice-period-germany-scene-20261202.webp "AI生成の編集イメージ。退職関係の書類と封筒を準備し署名する手元。")
 
 ## 会社から解約する場合は、勤めた年数で長くなる
 

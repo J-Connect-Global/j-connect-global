@@ -13,9 +13,9 @@ next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/bicycle-rules-germany/"
 tags: ["自転車", "交通ルール", "罰金", "自転車道", "電動自転車", "子ども", "盗難"]
 image: "/assets/img/living/bicycle-rules-germany.webp"
-image_alt: "赤く塗られた自転車道を、ライトをつけた自転車が走り、並木と石畳の歩道、街並みが見えるイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。自転車で街を走る場面を表したもので、実在の道路を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツの市街地の自転車専用レーンを走る自転車"
+image_caption: "AI生成の編集イメージ。ドイツの市街地の自転車専用レーンを走る自転車。"
+image_credit: "J-Connect"
 related_articles: ["germany-train-travel-guide", "drivers-license-japan-germany", "liability-household-insurance-germany", "germany-first-30-days", "winter-tires-germany-2026"]
 official_sources:
   - title: "道路交通規則第2条：自転車道と歩道、子どもの自転車"
@@ -51,6 +51,8 @@ official_sources:
 5. **電動自転車は2種類**：時速25kmまでのアシスト付きは自転車、時速45kmまでのものはバイクの扱い
 
 ![ドイツで自転車に乗るときの過料の例の図。信号無視60ユーロ、1秒以上の赤信号で100ユーロ、運転中のスマートフォン55ユーロ、歩道の走行25〜55ユーロ、ライトの不備20ユーロ、ベルの不備15ユーロを示す](/assets/images/living/seo/bicycle-fines-germany.svg "図解：J-Connect。根拠：過料一覧規則の別表（2026年11月時点）。危険を生じさせた場合などは増額されます。2026年11月6日確認。")
+
+![ドイツの自転車レーンのそばに停められたライトとベル付きの自転車](/assets/images/living/bicycle-rules-germany-scene-20261202.webp "AI生成の編集イメージ。ドイツの自転車レーンのそばに停められたライトとベル付きの自転車。")
 
 ## どこを走るか
 

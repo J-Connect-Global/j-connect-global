@@ -62,6 +62,8 @@ image_credit: "Wikimedia Commons / Solches / CC BY-SA 4.0"
 
 二人組は、2026年11月13日（金）にライン川沿いの会場ラインテラッセで開かれる式典で正式に選ばれます（有料、CCの案内では19時から）。
 
+![カーニバルの車両を彩る青と白の衣装や装飾のイメージ](/assets/images/events/duesseldorf-carnival-2026-27-guide-scene-20261202.webp "AI生成の編集イメージ。カーニバルの車両を彩る青と白の衣装や装飾のイメージ。")
+
 ## 11月11日（水）：マスタードの壺から目覚める道化
 
 デュッセルドルフのシーズン開幕は、市庁舎前のマルクト広場で行われる「ホッペディッツの目覚め」（Hoppeditz-Erwachen）です。CCによると、2026年は11月11日（水）、11時から広場でプログラムが始まり、入場は無料です。夕方17時30分からは、同じ広場で夜の催しも予定されています（[CC：11月11日の案内](https://www.helau.cc/de/News/231,am-1111-erwacht-unser-hoppeditz-in-dusseldorf)）。

@@ -10,7 +10,11 @@ published_at: "2026-06-20"
 last_verified: "2026-06-20"
 tags: ["子育て","Kita","A1"]
 canonical_url: "/germany/ja/learn-german/parenting-phrases/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する日本人の親子。"
+updated_at: "2026-06-20"
+image: "/assets/img/learn-german/parenting-phrases.webp"
+image_alt: "ドイツの保育施設で保育者と会話する日本人の親子"
+image_credit: "J-Connect"
 ---
 
 # 子育て・育児で使うドイツ語
@@ -19,6 +23,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 使い方
 子育ての場面では、子どもの年齢、体調、迎えの時間、Kitaでの様子を短く伝えることが大切です。完璧な文より、名前、時間、症状、お願いをはっきり言いましょう。
+
+![子どもの日々の予定を確認する家庭の様子](/assets/images/learn-german/parenting-phrases-scene-20261202.webp "AI生成の編集イメージ。子どもの日々の予定を確認する家庭の様子。")
 
 ## 日常で使うフレーズ
 

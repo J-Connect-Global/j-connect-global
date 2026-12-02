@@ -7,7 +7,7 @@ summary: "日本国籍の人は、ビザなしでドイツに入国し、入国�
 status: "published"
 published: true
 published_at: "2026-11-06"
-updated_at: "2026-12-02"
+updated_at: "2026-11-06"
 last_verified: "2026-11-06"
 next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/germany-visa-types-japanese/"
@@ -68,6 +68,8 @@ official_sources:
 働ける範囲は、滞在許可のカードや補足の紙に書かれます（滞在法第4a条）。「就労可（Erwerbstätigkeit erlaubt）」などの記載がない仕事はできないので、受け取ったら必ず確認してください。
 
 ![ドイツの主な滞在許可を目的別に整理した図。就労、学ぶ、仕事を探す、家族、自営業の5つに分け、それぞれの代表的な許可と働ける範囲を示す](/assets/images/living/seo/germany-visa-types-overview.svg "図解：J-Connect。根拠：滞在法第16a条〜第21条、滞在令第41条。主な種類のみで、すべてではありません。2026年11月6日確認。")
+
+![パスポートと滞在に関する書類を整理する手元](/assets/images/living/germany-visa-types-japanese-scene-20261202.webp "AI生成の編集イメージ。パスポートと滞在に関する書類を整理する手元。")
 
 ## 日本人はビザなしで入国して、ドイツで申請できる
 

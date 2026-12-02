@@ -43,6 +43,8 @@ image_credit: "J-Connect"
 
 ![確定申告で追加の納税が出る、税務署が前払いの通知を出す、年4回払う、収入が変わったら調整を申請する、翌年の申告で精算するという流れの図](/assets/images/living/tax-prepayment-flow.svg "前払い税の流れ。根拠は所得税法第37条。")
 
+![税金の通知と納付予定をカレンダーや電卓で確認する手元](/assets/images/living/income-tax-prepayment-germany-scene-20261202.webp "AI生成の編集イメージ。税金の通知と納付予定をカレンダーや電卓で確認する手元。")
+
 ## あなたはどのケース？
 
 | あなたの状況 | 前払いが来やすい理由 | 確認すること |

@@ -13,9 +13,9 @@ next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/study-in-germany-student-visa/"
 tags: ["ドイツ留学", "大学", "学生ビザ", "滞在許可", "閉鎖口座", "学費", "アルバイト"]
 image: "/assets/img/living/study-in-germany-student-visa.webp"
-image_alt: "窓の外に古い大学の建物が見え、本棚の前の机に教科書とノートパソコン、メモが置かれたイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。大学で学ぶ場面を表したもので、実在の大学を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツの大学図書館で学習する日本人学生"
+image_caption: "AI生成の編集イメージ。ドイツの大学図書館で学習する日本人学生。"
+image_credit: "J-Connect"
 related_articles: ["germany-visa-types-japanese", "health-insurance-guide", "bank-account-germany", "minijob-grenze-2027", "rent-apartment-germany"]
 official_sources:
   - title: "滞在法第16b条：大学での留学（働ける日数を含む）"
@@ -47,6 +47,8 @@ official_sources:
 - **卒業後**：仕事を探すために**最長18か月**の滞在許可を受けられます
 
 ![ドイツ留学の費用の内訳の図。授業料は多くの州立大学で無料、学期ごとの学生納付金、生活費の証明は月992ユーロ、学生の健康保険などを示す](/assets/images/living/seo/study-in-germany-costs.svg "図解：J-Connect。根拠：滞在法第16b条、社会法典第5編。金額は2026年の目安です。2026年11月6日確認。")
+
+![ドイツの大学のキャンパスを歩く学生たち](/assets/images/living/study-in-germany-student-visa-scene-20261202.webp "AI生成の編集イメージ。ドイツの大学のキャンパスを歩く学生たち。")
 
 ## 費用：授業料と学生納付金
 

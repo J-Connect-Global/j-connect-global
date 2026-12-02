@@ -8,7 +8,7 @@ tags: ["マナー", "チップ", "日曜", "騒音", "自転車", "あいさつ"
 published: true
 status: "published"
 published_at: "2026-11-16"
-updated_at: "2026-12-02"
+updated_at: "2026-11-16"
 last_verified: "2026-11-16"
 next_review: "2027-05-16"
 canonical_url: "/germany/ja/living/germany-manners-mistakes-japanese/"

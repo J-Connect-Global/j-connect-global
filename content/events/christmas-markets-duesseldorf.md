@@ -26,10 +26,10 @@ updated_at: "2026-11-30"
 last_verified: "2026-11-25"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
-image: "/assets/img/events/christmas-markets-duesseldorf.webp"
-image_alt: "デュッセルドルフ市庁舎前のクリスマスマーケットの夜景"
-image_caption: "2022年12月、市庁舎前。2026年の会場配置や装飾を示すものではありません。"
-image_credit: "Kürschner / CC0 / Wikimedia Commons"
+image: "/assets/img/events/christmas-markets-duesseldorf-photo-20261202.webp"
+image_alt: "ドイツの旧市街のクリスマスマーケットをイメージした金色の照明と温かい飲み物"
+image_caption: "AI生成の編集イメージ。ドイツの旧市街のクリスマスマーケットをイメージした金色の照明と温かい飲み物。"
+image_credit: "J-Connect"
 ---
 
 # デュッセルドルフ クリスマスマーケット2026｜11月19日〜12月30日・営業時間・休業日
@@ -49,6 +49,8 @@ image_credit: "Kürschner / CC0 / Wikimedia Commons"
 短い昼、冷たい空気、暗くなった広場。その条件の中に灯りと温かい食べ物が加わるからこそ、室内の店で同じ物を買う時とは違う印象になります。何かを購入しなくても、人が集まる季節の空間そのものを味わえます。
 
 ![市庁舎を背景に準備が進むデュッセルドルフの屋台](/assets/images/events/october2026-christmas2-1.webp "2018年11月、開幕前の市庁舎前。昼には建物と屋台の細部が見えます。")
+
+![デュッセルドルフ市庁舎前のクリスマスマーケットの夜景](/assets/img/events/christmas-markets-duesseldorf.webp "2022年12月、市庁舎前。2026年の会場配置や装飾を示すものではありません。")
 
 ## 一つの大きな会場ではなく、街をつなぐマーケット
 

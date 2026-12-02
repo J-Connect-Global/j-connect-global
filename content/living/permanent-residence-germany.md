@@ -7,16 +7,16 @@ summary: "ドイツの無期限の滞在許可（永住許可）は、一般的�
 status: "published"
 published: true
 published_at: "2026-11-05"
-updated_at: "2026-12-02"
+updated_at: "2026-11-14"
 article_standard: "2026-11"
 last_verified: "2026-11-05"
 next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/permanent-residence-germany/"
 tags: ["永住許可", "Niederlassungserlaubnis", "滞在許可", "外国人局", "ブルーカード", "ドイツ語B1", "年金"]
 image: "/assets/img/living/permanent-residence-germany.webp"
-image_alt: "窓辺に植木鉢が並ぶ集合住宅の玄関前で、鍵と滞在カードを思わせる無地のカードが置かれた様子のイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。ドイツに長く暮らすことを表したもので、実在の建物や公的書類を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツの住宅街を自宅のバルコニーから眺める夫婦"
+image_caption: "AI生成の編集イメージ。ドイツの住宅街を自宅のバルコニーから眺める夫婦。"
+image_credit: "J-Connect"
 related_articles: ["residence-permit-renewal-germany", "einbuergerung-germany-japanese", "eu-blue-card-germany", "japan-germany-social-security-pension", "family-reunification-spouse-work-germany"]
 official_sources:
   - title: "滞在法第9条：永住許可（一般の条件）"
@@ -167,8 +167,6 @@ official_sources:
 - EUブルーカードそのものは、国外滞在の期限が12か月と長く決められています。
 
 本帰国の手続き全体は[ドイツから本帰国するときの手続き](/germany/ja/living/returning-to-japan-checklist/)で確認できます。
-
-![永住許可の準備チェックリスト図。カードの条文番号、年金の加入月数、ドイツ語と社会の知識の証明、収入と住居の書類を確認し、取得後は6か月以上の出国に注意することを示す](/assets/images/living/seo/permanent-residence-checklist.svg "図解：J-Connect。根拠：滞在法第9条・第18c条・第51条。必要書類は外国人局により異なります。2026年11月5日確認。")
 
 ## 手順：申請の流れと費用
 

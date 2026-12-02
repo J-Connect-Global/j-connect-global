@@ -66,6 +66,8 @@ image_credit: "J-Connect"
 
 ![2025年の長距離列車の定時率60.1%、地域の列車88.7%を比べ、定時の基準が予定から6分未満であることを示した図](/assets/images/events/db-punctuality-2025.svg "図解：J-Connect。ドイツ鉄道の2025年決算と年次報告書に基づく（2026年10月27日参照）。")
 
+![ドイツの駅のホームで列車と荷物を待つ旅行者](/assets/images/events/deutsche-bahn-delays-why-scene-20261202.webp "AI生成の編集イメージ。ドイツの駅のホームで列車と荷物を待つ旅行者。")
+
 ## なぜ遅れるのか：古い線路と、増え続ける列車
 
 ドイツ鉄道は、遅れの主な原因として、**線路などの設備が古くなっていること**と、**列車の本数が増え続けていること**を挙げています（[ドイツ鉄道：2025年決算](https://www.deutschebahn.com/resource/blob/13792052/bdef59b876537ee9fb47f0e2c59f9270/DB-Presseinformation-Bilanz-2025-data.pdf)）。

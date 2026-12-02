@@ -34,9 +34,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/sick-note-rules-germany-2026/"
 official_url: "https://www.bundesregierung.de/breg-de/aktuelles/telefonische-krankschreibung-1800026"
 image: "/assets/img/events/sick-note-rules-germany-2026.webp"
-image_alt: "ベッドで休む人と、枕元の体温計とお茶を描いたイラスト"
-image_caption: "イラスト：J-Connect。病気で仕事を休むテーマを表したもので、特定の人物や医療機関を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "体調不良で自宅から医師に電話する人"
+image_caption: "AI生成の編集イメージ。体調不良で自宅から医師に電話する人。"
+image_credit: "J-Connect"
 ---
 
 # ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日
@@ -50,6 +50,8 @@ image_credit: "Illustration / J-Connect"
 法律では、病気で働けないときは、**すぐに会社に知らせる**必要があります（[賃金継続支払法 第5条](https://www.gesetze-im-internet.de/entgfg/__5.html)）。どれくらい休む見込みかも伝えます。電話、メール、チャットなど、どの方法で連絡するかは、会社の決まりに従ってください。
 
 医師の診断書（就労不能証明、Arbeitsunfähigkeitsbescheinigung）は、病気が**3日を超えて続く場合**、遅くとも4日目までに必要になります（[賃金継続支払法 第5条](https://www.gesetze-im-internet.de/entgfg/__5.html)）。ただし、会社は1日目から診断書を求めることもできます。労働契約や社内の決まりを確認しておきましょう。
+
+![家庭で子どもの体温を確認する親](/assets/images/events/sick-note-rules-germany-2026-scene-20261202.webp "AI生成の編集イメージ。家庭で子どもの体温を確認する親。")
 
 ## 診断書は「電子」で保険組合へ
 

@@ -13,9 +13,9 @@ next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/sick-leave-germany/"
 tags: ["病欠", "病気休暇", "診断書", "傷病手当金", "子どもの看病", "給与", "健康保険"]
 image: "/assets/img/living/sick-leave-germany.webp"
-image_alt: "ベッドの横の小さな机に、湯気の立つマグカップと体温計、スマートフォンが置かれた、病気で休む日を表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。病気で休む日を表したもので、実在の人物や医療機関を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "自宅のベッドで休みながら携帯電話を手にする人"
+image_caption: "AI生成の編集イメージ。自宅のベッドで休みながら携帯電話を手にする人。"
+image_credit: "J-Connect"
 related_articles: ["doctor-appointment-germany", "health-insurance-guide", "employment-contract-germany", "japanese-speaking-doctors-germany", "kita-u3-tagesmutter-guide"]
 official_sources:
   - title: "賃金継続支払法第3条：病気のときの給与（6週間）"
@@ -48,6 +48,8 @@ official_sources:
 - **子どもの看病**：12歳未満の子どもの看病で休むと、公的保険から手当が出ます。2026年は子ども1人につき年**15日**ですが、2027年は**10日**に戻る見込みです
 
 ![病気で休むときの流れの図。朝に職場へ連絡、3日を超えるなら医師の受診、電子の病欠証明、6週間までは会社が給与を支払い、その後は傷病手当金、という順番を示す](/assets/images/living/seo/sick-leave-germany-flow.svg "図解：J-Connect。根拠：賃金継続支払法第3条・第5条、社会法典第5編第44条・第47条。2026年11月6日確認。")
+
+![体調を崩して自宅で休む人と体温計、温かい飲み物](/assets/images/living/sick-leave-germany-scene-20261202.webp "AI生成の編集イメージ。体調を崩して自宅で休む人と体温計、温かい飲み物。")
 
 ## 1. 職場への連絡
 

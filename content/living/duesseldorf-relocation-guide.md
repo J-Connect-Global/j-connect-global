@@ -8,7 +8,7 @@ summary: "デュッセルドルフへの赴任が決まった人向けの入口�
 status: "published"
 published: true
 published_at: "2026-11-16"
-updated_at: "2026-12-02"
+updated_at: "2026-11-29"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/duesseldorf-relocation-guide/"
@@ -34,7 +34,7 @@ image_credit: "J-Connect"
 - **日本側の手続きは出国前に終わらせます。** 海外転出届、年金、健康保険、運転免許などは[日本でする手続き](/germany/ja/living/leaving-japan-before-moving-germany/)で確認します。
 - **日本語で診てもらえる医師を、病気になる前に探しておきます。** デュッセルドルフなど日本人の多い都市では、日本語で診療する医師や通訳の案内があります。→[日本語で受診できる医療機関の探し方](/germany/ja/living/japanese-speaking-doctors-germany/)
 
-![住民登録の書類、予約、鍵、郵便物を準備する様子](/assets/images/living/anmeldung-preparation.webp "AI生成イラスト：住民登録前に準備する書類と生活用品。実在の申請書、予約画面、個人情報ではありません。")
+![デュッセルドルフで新生活を始める家族が荷物や移住の書類を整理する様子](/assets/images/living/duesseldorf-relocation-guide-scene-20261202.webp "AI生成の編集イメージ。デュッセルドルフで新生活を始める家族が荷物や移住の書類を整理する様子。")
 
 ## あなたはどのケース？
 

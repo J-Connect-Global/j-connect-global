@@ -38,10 +38,10 @@ updated_at: "2026-11-29"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/berlin-christmas-markets-2026-guide/"
 official_url: "https://www.visitberlin.de/de/weihnachtsmaerkte-berlin"
-image: "/assets/img/events/berlin-christmas-markets-2026-guide.webp"
-image_alt: "2016年撮影のベルリン・ジャンダルメンマルクトのクリスマスマーケットの実写真"
-image_caption: "2016年撮影の過去の会場風景。2026年の会場配置・料金・出店内容は本文をご確認ください。"
-image_credit: "Wikimedia Commons / Sergey Galyonkin / CC BY-SA 2.0"
+image: "/assets/img/events/berlin-christmas-markets-2026-guide-photo-20261202.webp"
+image_alt: "白いテントと冬の装飾が並ぶベルリンのクリスマスマーケットを思わせる広場のイメージ"
+image_caption: "AI生成の編集イメージ。白いテントと冬の装飾が並ぶベルリンのクリスマスマーケットを思わせる広場のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # ベルリン クリスマスマーケット2026｜日程・営業時間・入場料と5会場
@@ -56,7 +56,9 @@ image_credit: "Wikimedia Commons / Sergey Galyonkin / CC BY-SA 2.0"
 
 どこへ行くかを選ぶことは、その日にベルリンのどの時代に触れるかを選ぶことでもあります。屋台の品揃えに大きな違いはなくても、背景にある建物と広場の記憶が、同じグリューワインの味を違うものにしてくれます。シーズンの始まりは、亡くなった人をしのぶ11月22日の死者の日曜日の後です。この日の意味は[11月の「静かな祝日」のコラム](/germany/ja/events/columns/quiet-holidays-november-germany/)で説明しています。
 
-![ジャンダルメンマルクトは白いテントと舞台で入場料あり、シャルロッテンブルク宮殿前は2007年からの宮殿の市、赤の市庁舎前は観覧車とスケートリンク、記念教会前は100を超える屋台と追悼の場、ルチア市は北欧風の市であることを示す図](/assets/images/events/berlin-christmas-markets-2026-five-markets.svg "図解：J-Connect。ベルリン観光局、ベルリン市、ルチア市主催者の案内に基づく（2026年11月1日参照）。")
+![手作りのクリスマスオーナメントが並ぶ暖かな屋台のイメージ](/assets/images/events/berlin-christmas-markets-2026-guide-scene-20261202.webp "AI生成の編集イメージ。手作りのクリスマスオーナメントが並ぶ暖かな屋台のイメージ。")
+
+![2016年撮影のベルリン・ジャンダルメンマルクトのクリスマスマーケットの実写真](/assets/img/events/berlin-christmas-markets-2026-guide.webp "2016年撮影の過去の会場風景。2026年の会場配置・料金・出店内容は本文をご確認ください。")
 
 ## ジャンダルメンマルクト：白いテントと、劇場前の舞台
 

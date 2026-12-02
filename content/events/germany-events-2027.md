@@ -18,10 +18,10 @@ last_verified: "2026-11-29"
 next_review: "2026-12-04"
 canonical_url: "/germany/ja/events/germany-events-2027/"
 official_url: "https://www.iga2027.ruhr/tickets"
-image: "/assets/img/events/germany-events-2027.webp"
-image_alt: "キール湾を進む大型帆船と多数のヨットを上空から見た様子"
-image_caption: "キール週間のウィンドジャマー・パレード（2014年）。"
-image_credit: "Wikimedia Commons / senior master / CC BY-SA 2.0"
+image: "/assets/img/events/germany-events-2027-photo-20261202.webp"
+image_alt: "ドイツの街の広場で屋外イベントと食事を楽しむ家族のイメージ"
+image_caption: "AI生成の編集イメージ。ドイツの街の広場で屋外イベントと食事を楽しむ家族のイメージ。"
+image_credit: "J-Connect"
 related_articles: ["duesseldorf-carnival-2026-27-guide", "japan-day-duesseldorf", "boot-duesseldorf-2027-guide", "nrw-public-holidays-2027", "nrw-school-holidays-2026-2027", "germany-silvester-fireworks-rules"]
 official_sources:
   - title: "メッセ・デュッセルドルフ｜bootの入場券"
@@ -130,6 +130,8 @@ official_sources:
 6月19〜27日、シュレースヴィヒ＝ホルシュタイン州の港町キールにヨットや船が集まります。岸からレースを見るなら、市内の海沿いの道キールリーニエからも観戦できる海軍カッターボートの競走が候補。同じ海岸に一日立ち続けず、午後は子どもの野外文化会場「シュピールリーニエ」へ移ると、船を見る人も作って遊びたい人も楽しめます。
 
 会場はクルーゼンコッペル。2027年は庭の小さな生き物がテーマで、木材で蜂の巣を組んだり、羊毛をフェルトの虫にしたりする企画が紹介されています。宿を予約する際は会期を使い、体験や観戦の日は目当てのレース・ワークショップの個別日程を見て選びます。[子ども会場の2027年テーマ](https://kieler-woche.de/de/event/spiellinie.php)・[岸から見られる競走](https://www.kieler-woche.de/de/wasser/kutterregatten.php)
+
+![キール週間の帆船パレードで海上に並ぶ船の風景](/assets/img/events/germany-events-2027.webp "2014年のキール週間（Kieler Woche）の帆船パレード。")
 
 ### 9．ゲームズコム｜一般客の最初の日は8月26日
 

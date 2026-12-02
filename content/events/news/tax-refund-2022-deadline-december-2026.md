@@ -38,9 +38,9 @@ last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/news/tax-refund-2022-deadline-december-2026/"
 official_url: "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022"
 image: "/assets/img/events/tax-refund-2022-deadline-december-2026.webp"
-image_alt: "ノートパソコンと電卓、領収書が並ぶ自宅の机を描いたイラスト"
-image_caption: "イラスト：J-Connect。確定申告のテーマを表したもので、実際の申告画面を再現したものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "年末に自宅で確定申告書類を整理する人"
+image_caption: "AI生成の編集イメージ。年末に自宅で確定申告書類を整理する人。"
+image_credit: "J-Connect"
 ---
 
 # 2022年分の税金の還付申告は2026年12月31日まで｜会社員が自分から出す申告は4年が期限
@@ -60,6 +60,8 @@ NRW州税務当局は、申告義務のない人が自分から申告する場�
 そのため、**2022年分の申告は、2026年12月31日までに税務署に届いている必要があります**。ELSTERの案内によると、この期限は延長できません（[ELSTER：2022年分の申告の手引き](https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022)）。2026年12月31日は木曜日です。年末は郵便も混むので、オンラインのELSTERで出すのが確実です。
 
 ![自分から出す確定申告は4年以内が期限で、2022年分は2026年12月31日、2023年分は2027年12月31日、2024年分は2028年12月31日、2025年分は2029年12月31日までという早見表](/assets/images/events/tax-refund-four-year-deadline.svg "図解：J-Connect。NRW州財務行政とELSTERの資料に基づく（2026年11月1日参照）。")
+
+![年別の税金関係の書類と電卓を使って申告する手元](/assets/images/events/tax-refund-2022-deadline-december-2026-scene-20261202.webp "AI生成の編集イメージ。年別の税金関係の書類と電卓を使って申告する手元。")
 
 ## 税金が戻りやすいのはこんな人
 

@@ -56,6 +56,8 @@ image_credit: "J-Connect"
 
 ![新型コロナワクチンの毎年の接種を標準とする年齢が60歳以上から75歳以上に変わり、持病のある人や介護施設の入居者などは引き続き対象、インフルエンザは60歳以上に毎年秋の接種が勧められていることを示した図](/assets/images/events/vaccination-2026-27-who.svg "図解：J-Connect。RKIの資料に基づく（2026年10月29日参照）。")
 
+![冬の診療室で予防接種について相談する患者と医師](/assets/images/events/flu-covid-vaccination-2026-27-scene-20261202.webp "AI生成の編集イメージ。冬の診療室で予防接種について相談する患者と医師。")
+
 ## インフルエンザ：60歳以上は毎年秋に
 
 インフルエンザについては、STIKOは引き続き、**60歳以上の人に毎年秋の接種**を勧めています。60歳以上には、効き目を高めた高用量のワクチンなどを使うことが勧められています（[RKI：インフルエンザワクチンの勧告](https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Influenza/FAQ_Liste_Impfempfehlung.html)）。

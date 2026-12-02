@@ -80,6 +80,8 @@ related_articles: ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-
 
 用件を入れ替えるなら、`für eine Beratung`（相談）、`zur Anmeldung`（登録）のようにします。役所の登録手続きで使う表現は[住民登録のフレーズ集](/germany/ja/learn-german/behoerde-anmeldung-phrases/)にあります。
 
+![スマートフォンで予約の電話をしながらメモをとる人](/assets/images/learn-german/appointment-phrase-scene-20261202.webp "AI生成の編集イメージ。スマートフォンで予約の電話をしながらメモをとる人。")
+
 ## 日付と時刻を聞き間違えないための確認
 
 | 確認する内容 | ドイツ語 | 日本語 |

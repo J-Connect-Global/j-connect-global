@@ -19,6 +19,7 @@
   })();
   </script>
 <script src="/assets/js/site-identity.js"></script>
+<script src="/assets/js/list-views.js"></script>
 <title>サイト内検索 | J-Connect Germany</title>
   <meta name="description" content="J-Connect Germanyの日本語サイト内検索。ドイツ生活、仕事、医療、グルメ、買い物、掲示板、イベント、手続き、ドイツ語学習のページを検索できます。" />
   <meta name="robots" content="noindex, follow">
@@ -42,7 +43,7 @@
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png" />
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css" />
   <link rel="stylesheet" href="/assets/css/social-share.css">
@@ -116,6 +117,32 @@
       color: var(--muted);
       font-size: 13px;
       font-weight: 700;
+    }
+
+    .search-results-heading {
+      display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;
+    }
+
+    .search-result-media { display:block; min-width:0; }
+    .search-image-credit { display:block; font-size:.65rem; line-height:1.35; color:var(--muted); }
+    .search-result-copy { display:grid; gap:6px; min-width:0; }
+    .search-result-image { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:8px; }
+    .search-result-list.is-grid-view { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .search-result-list.is-list-view:not(.is-compact-view) .search-result-card:has(.search-result-image) {
+      grid-template-columns:minmax(100px,22%) minmax(0,1fr); align-items:center;
+    }
+    .search-result-list.is-compact-view .search-result-card {
+      grid-template-columns:1fr; padding:9px 12px; border-radius:7px; gap:0;
+    }
+    .search-result-list.is-compact-view :is(.search-result-media,.result-kicker,.result-desc,.result-url) { display:none; }
+    .search-result-list.is-compact-view .result-title { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:.94rem; }
+    @media(max-width:759px) {
+      .search-result-list.is-grid-view { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .search-result-list.is-grid-view .search-result-card { padding:8px; }
+      .search-result-list.is-grid-view .result-title { font-size:.9rem; }
+      .search-result-list.is-grid-view .result-desc { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+      .search-result-list.is-list-view .search-result-card { gap:8px; padding:9px; }
+      .search-result-list.is-list-view .result-title { font-size:1rem; }
     }
 
     .search-result-list {
@@ -282,13 +309,6 @@
         <span class="brand-region" lang="en">GERMANY</span>
       </a>
       <div class="header-actions">
-        <nav class="header-nav" aria-label="主要ナビゲーション">
-          <a href="/germany/ja/living/">生活・手続き</a>
-          <a href="/germany/ja/living/travel/">観光・旅行</a>
-          <a href="/germany/ja/events/">ニュース・イベント</a>
-          <a href="/germany/ja/learn-german/">ドイツ語</a>
-          <a href="/germany/ja/jobs/">求人</a>
-        </nav>
         <details class="header-category header-category-menu" aria-label="カテゴリ選択">
           <summary class="header-category-trigger" aria-label="サイトメニュー">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -340,6 +360,17 @@
           </span>
         </button>
       </div>
+    </div>
+    <div class="header-navigation">
+      <nav class="header-nav" aria-label="主要ナビゲーション">
+        <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
+        <a href="/germany/ja/living/">生活・手続き</a>
+        <a href="/germany/ja/living/travel/">観光・旅行</a>
+        <a href="/germany/ja/events/">ニュース・イベント</a>
+        <a href="/germany/ja/learn-german/">ドイツ語</a>
+        <a href="/germany/ja/community/">交流・掲示板</a>
+        <a href="/germany/ja/jobs/">求人</a>
+      </nav>
     </div>
   </header>
   <!-- LAYOUT:ja-header:end -->
@@ -570,14 +601,24 @@
     function renderResults(query, results) {
       els.meta.textContent = `「${query}」の検索結果: ${results.length}件`;
       els.results.innerHTML = `
-        <h2 class="section-title">検索結果</h2>
+        <div class="search-results-heading">
+          <h2 class="section-title">検索結果</h2>
+          <div class="jc-view-toggle" role="group" aria-label="検索結果の表示切替" data-search-view-toggle>
+            <button type="button" data-view-mode="grid" aria-pressed="false">グリッド</button>
+            <button type="button" data-view-mode="list" aria-pressed="true">写真付きリスト</button>
+            <button type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button>
+          </div>
+        </div>
         <div class="search-result-list">
           ${results.map((item) => `
-            <a class="search-result-card" href="${escapeHtml(item.url)}">
-              <span class="result-kicker">${escapeHtml(item.category)}</span>
-              <span class="result-title">${escapeHtml(item.title)}</span>
-              <span class="result-desc">${escapeHtml(item.description)}</span>
-              <span class="result-url">${escapeHtml(item.url)}</span>
+            <a class="search-result-card" href="${escapeHtml(item.url)}" aria-label="${escapeHtml(item.title)}">
+              ${item.image && item.image.startsWith('/assets/') ? `<span class="search-result-media"><img class="search-result-image" src="${escapeHtml(item.image)}" alt="" loading="lazy" decoding="async" width="480" height="270">${item.image_credit ? `<small class="search-image-credit">${escapeHtml(item.image_credit)}</small>` : ''}</span>` : ''}
+              <span class="search-result-copy">
+                <span class="result-kicker">${escapeHtml(item.category)}</span>
+                <span class="result-title">${escapeHtml(item.title)}</span>
+                <span class="result-desc">${escapeHtml(item.description)}</span>
+                <span class="result-url">${escapeHtml(item.url)}</span>
+              </span>
             </a>
           `).join("")}
         </div>
@@ -585,6 +626,13 @@
           ${categoryLinks.slice(0, 5).map(([href, label]) => `<a class="site-chip" href="${escapeHtml(href)}">${escapeHtml(label)}</a>`).join("")}
         </div>
       `;
+      let savedMode = 'list';
+      try { savedMode = window.JConnectListViews.normalize(localStorage.getItem('jconnect-search-view'), 'list'); } catch { /* Optional preference. */ }
+      const toggle = els.results.querySelector('[data-search-view-toggle]');
+      const list = els.results.querySelector('.search-result-list');
+      window.JConnectListViews.bind(toggle, list, savedMode, mode => {
+        try { localStorage.setItem('jconnect-search-view', mode); } catch { /* Optional preference. */ }
+      });
     }
 
     function renderLoadError(query) {

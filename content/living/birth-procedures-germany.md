@@ -250,6 +250,8 @@ official_sources:
 
 この回答は、その窓口・その国の書類についてのものです。同じ国の書類でも、電子発行か紙か、どの窓口かで答えが変わることがあります。必要な書類と翻訳者の探し方は「[外国籍の配偶者がいる場合の出生届](/germany/ja/living/birth-registration-foreign-spouse-germany/)」と「[ドイツで認定翻訳を頼む](/germany/ja/living/certified-translation-germany/)」にまとめています。
 
+![赤ちゃんがいる家庭で出生後の手続き書類を整理する両親](/assets/images/living/birth-procedures-germany-scene-20261202.webp "AI生成の編集イメージ。赤ちゃんがいる家庭で出生後の手続き書類を整理する両親。")
+
 ## 職場：産前産後の保護と育児休業を区別する
 
 産前産後保護（Mutterschutz）は、母親の就業上の保護です。通常は予定日の6週間前から出生後8週間までで、早産・多胎などには延長の規定があります。一方、育児休業（Elternzeit）は、親が子育てのために仕事を休む制度です。さらに育児給付は金銭給付であり、勤務先への休業通知とは申請先が違います。

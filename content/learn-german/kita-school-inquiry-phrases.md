@@ -11,6 +11,7 @@ last_verified: "2026-06-19"
 tags: ["Kita","学校","メール"]
 canonical_url: "/germany/ja/learn-german/kita-school-inquiry-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-19"
 ---
 
 # Kita・学校への問い合わせで使うドイツ語フレーズ
@@ -21,6 +22,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 Kita、Tagesmutter、Großtagespflege、学校に問い合わせるときは、子どもの年齢、希望開始時期、希望する預かり時間、住んでいる地域を短く伝えます。空き状況、待機リスト、見学の可否を丁寧に確認しましょう。
 
 このページはドイツ語表現のサポートです。入園や入学を保証するものではありません。申し込み方法は自治体や施設によって異なります。
+
+![ドイツの保育施設で保育者と会話する保護者](/assets/images/learn-german/kita-school-inquiry-phrases-scene-20261202.webp "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する保護者。")
 
 ## 基本フレーズ
 

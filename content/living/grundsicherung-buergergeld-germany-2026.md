@@ -7,7 +7,7 @@ summary: "2026年7月1日から旧Bürgergeldは新しい求職者向け基礎�
 status: "published"
 published: true
 published_at: "2026-11-07"
-updated_at: "2026-12-02"
+updated_at: "2026-11-07"
 last_verified: "2026-11-04"
 next_review: "2026-11-18"
 canonical_url: "/germany/ja/living/grundsicherung-buergergeld-germany-2026/"
@@ -54,6 +54,8 @@ official_sources:
 - 申請・相談先は原則として居住地を担当するジョブセンターです。
 - 失業中でなくても、働いている世帯の収入が不足していれば対象になる可能性があります。
 - 外国籍の人は、就労許可と在留資格、給付除外の規定を個別に確認してください。
+
+![職業相談窓口で求職者の話を聞く相談員](/assets/images/living/grundsicherung-buergergeld-germany-2026-scene-20261202.webp "AI生成の編集イメージ。職業相談窓口で求職者の話を聞く相談員。")
 
 ## 2026年7月1日から何が変わった？
 

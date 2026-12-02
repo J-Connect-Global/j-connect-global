@@ -26,7 +26,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-02"
+updated_at: "2026-10-30"
 last_verified: "2026-10-30"
 canonical_url: "/germany/ja/events/essen-motor-show-2026-guide/"
 official_url: "https://www.essen-motorshow.de/"
@@ -47,6 +47,8 @@ image_credit: "J-Connect"
 会場には、エンジンや足回りの部品、ホイール、塗装やカスタマイズの技術を扱う店が並び、手を加えた車を持ち込む人や、部品を探しに来る人もいます。ドイツでは、走行に関わる多くの改造に、検査機関の確認と登録が必要です。厳しい決まりの中で、それぞれが自分の一台を仕上げていく。その積み重ねが、この見本市の熱気を支えています。
 
 2024年には56回目を迎えており、半世紀以上続く催しです。2025年は10日間で20万人を超える来場者を集めたと主催者は発表しています。
+
+![モーターショーのクラシックな車両のホイールと展示風景のイメージ](/assets/images/events/essen-motor-show-2026-guide-scene-20261202.webp "AI生成の編集イメージ。モーターショーのクラシックな車両のホイールと展示風景のイメージ。")
 
 ## レースとともに育った催し
 

@@ -7,17 +7,18 @@ summary: "雑談、会議、質問、聞き返し、予定確認で使えるA2-B
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-12-02"
+updated_at: "2026-11-27"
 last_verified: "2026-06-20"
 tags: ["職場","会議","A2"]
 canonical_url: "/germany/ja/learn-german/workplace-conversation-phrases/"
-image_alt: "同僚3人がノートとパソコンを置いたテーブルを囲み、仕事の内容を確認する編集イラスト"
-image_caption: "AI生成の編集イラスト。実在の人物・職場・会議を記録したものではありません。"
-image_credit: "J-Connect Global"
+image_alt: "ドイツのオフィスで仕事について話し合う同僚たち"
+image_caption: "AI生成の編集イメージ。ドイツのオフィスで仕事について話し合う同僚たち。"
+image_credit: "J-Connect"
 official_sources:
   - title: "Goethe-Institut：職場の呼びかけ du / Sie の練習（2026年11月27日確認）"
     url: "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds1.html"
 related_articles: ["work-email-phrases", "telephone-phrases", "appointment-phrase"]
+image: "/assets/img/learn-german/workplace-conversation-phrases.webp"
 ---
 
 # 職場会話で使うドイツ語

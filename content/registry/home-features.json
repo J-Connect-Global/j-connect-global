@@ -3,7 +3,11 @@
     "slug": "cologne-christmas-markets-2026-guide",
     "headline": "ケルンのクリスマスマーケット",
     "image": "/assets/images/editorial/cologne-christmas-market.webp",
-    "image_alt": "ケルン大聖堂前のクリスマスマーケット。赤い屋台の上に金色の照明が輝く"
+    "image_alt": "ケルン大聖堂前のクリスマスマーケット。赤い屋台の上に金色の照明が輝く",
+    "home_image": "/assets/img/events/cologne-christmas-market-hero-20261202.webp",
+    "mobile_image": "/assets/img/events/cologne-christmas-market-hero-mobile-20261202.webp",
+    "home_image_alt": "ケルン大聖堂と華やかなクリスマスマーケットを描いた夜景のイメージ",
+    "home_credit": "J-Connect編集部・AI生成の編集イメージ"
   },
   "rhine": {
     "slug": "rhine-river-relax-guide",

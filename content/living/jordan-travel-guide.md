@@ -65,7 +65,6 @@ official_sources:
 
 ![弧を描いて並ぶ石柱と広場の舗装](/assets/images/living/jordan-editorial-010.webp "ジェラシュの列柱広場（撮影：J-Connect編集部）")
 
-![半円形の石段が広がる古代劇場](/assets/images/living/jordan-editorial-012.webp "ジェラシュに残る劇場（撮影：J-Connect編集部）")
 
 ![青空に向かって立つ装飾柱頭の石柱](/assets/images/living/jordan-editorial-015.webp "ジェラシュの神殿遺構の石柱（撮影：J-Connect編集部）")
 

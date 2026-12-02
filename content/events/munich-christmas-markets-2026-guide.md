@@ -48,10 +48,10 @@ updated_at: "2026-11-26"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/munich-christmas-markets-2026-guide/"
 official_url: "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
-image: "/assets/img/events/munich-christmas-markets-2026-guide.webp"
-image_alt: "2013年撮影のミュンヘンのマリエン広場クリスマスマーケットの実写真"
-image_caption: "2013年撮影のミュンヘン・マリエン広場の過去の風景。2026年の実際の屋台配置を示しません。"
-image_credit: "Wikimedia Commons / Usien / CC BY-SA 3.0"
+image: "/assets/img/events/munich-christmas-markets-2026-guide-cover-20261202.webp"
+image_alt: "星形の手工芸品、巨大なクリスマスツリーと歴史的な市庁舎をイメージした冬景色"
+image_caption: "ミュンヘンの冬の市と手工芸品をイメージしたAI生成画像。"
+image_credit: "J-Connect編集部（AI生成画像）"
 ---
 
 # ミュンヘン クリスマスマーケット2026｜日程・営業時間・会場比較
@@ -71,6 +71,8 @@ image_credit: "Wikimedia Commons / Usien / CC BY-SA 3.0"
 ![手工芸の飾りやホットドリンクが並ぶクリスマスの屋台のイメージ](/assets/images/events/munich-christmas-markets-2026-guide-scene-20261202.webp "AI生成の編集イメージ。手工芸の飾りやホットドリンクが並ぶクリスマスの屋台のイメージ。")
 
 ## 毎年違う村から届く、大きなツリー
+
+![2013年のミュンヘン・マリエン広場のクリスマスマーケット](/assets/img/events/munich-christmas-markets-2026-guide.webp "2013年撮影のマリエン広場のクリスマスマーケット。")
 
 市庁舎の前にそびえる大きなもみの木は、ミュンヘンのアドベントの象徴です。このツリーは市が買うのではなく、1977年から毎年、バイエルン州やオーストリア、南チロルの自治体から贈られています。贈られるのは、もともと伐採する必要のあった木で、贈り主の順番待ちは長いそうです。お礼として、贈った自治体は市の期間中、市庁舎の中庭で自分たちの地域を紹介する屋台を出すことができます。[ツリーの案内](https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt/christbaum-am-marienplatz-2026)
 

@@ -28,10 +28,10 @@ updated_at: "2026-11-30"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/frankfurt-christmas-market-2026-guide/"
 official_url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
-image: "/assets/img/events/frankfurt-christmas-market-2026-guide.webp"
-image_alt: "2024年撮影のフランクフルトのクリスマスマーケットの実写真"
-image_caption: "2024年に撮影されたフランクフルトの会場風景。2026年の日程・営業時間は本文でご確認ください。"
-image_credit: "Wikimedia Commons / Matti Blume / CC BY-SA 4.0"
+image: "/assets/img/events/frankfurt-christmas-market-2026-guide-cover-20261202.webp"
+image_alt: "焼き菓子と温かい飲み物、旧市街のクリスマスマーケットをイメージした冬景色"
+image_caption: "フランクフルトの冬の市と名物の焼き菓子をイメージしたAI生成画像。"
+image_credit: "J-Connect編集部（AI生成画像）"
 ---
 
 # フランクフルト クリスマスマーケット2026｜11月23日〜12月22日・営業時間・会場
@@ -52,6 +52,8 @@ image_credit: "Wikimedia Commons / Matti Blume / CC BY-SA 4.0"
 
 
 ## レーマーベルク広場から川沿いまで、街をつなぐ市
+
+![2024年のフランクフルトのクリスマスマーケット](/assets/img/events/frankfurt-christmas-market-2026-guide.webp "2024年撮影のレーマーベルク広場のクリスマスマーケット。")
 
 市の中心は、旧市庁舎「レーマー」と、三角屋根の木組みの家並みに囲まれたレーマーベルク広場です。広場には毎年大きなクリスマスツリーが立ち、開幕の夕方に初めて明かりがともります。
 

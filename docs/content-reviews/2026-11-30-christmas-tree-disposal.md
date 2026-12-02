@@ -13,3 +13,7 @@
 - Reopened all six official sources. AWB Köln now explicitly announces free curbside collection 2027-01-07–2027-01-22 and dedicated collection points 2027-01-04–2027-02-13. Address-specific dates are not asserted; calendar and app remain the authoritative lookup. Existing 07:00, 2 m and 15 cm conditions remain in the official text.
 - Bonn calendar now defaults to 2027; the waste ABC confirms two January dates per address, 06:30 and no extra fee. Individual results were not queried. AWISTA district table still lists January 2026; no 2027 Düsseldorf dates inferred.
 - Updated source article, summary, figure caption and registry metadata. No changes to image assets or visibility. Commons candidate still returned HTTP 429; the cover and final CI/QA remain publication gates.
+
+## 2026-12-02 — 公開前確認
+
+3都市の公式案内を再照合。カバーは2021年1月にハノーファーで撮影された生木回収の写真を原寸で取得し、構図・作者・CC BY-SA 4.0を確認。掲載用と共有用の派生画像を作成し、出典台帳に登録。

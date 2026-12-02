@@ -13,8 +13,8 @@ last_verified: "2026-11-15"
 next_review: "2027-02-14"
 canonical_url: "/germany/ja/living/kita-u3-tagesmutter-guide/"
 article_standard: "2026-11"
-image_url: "/assets/images/living/childcare-first-visit-editorial-v1.webp"
-image_alt: "保育施設を家族で訪れ、保育者と子どもの様子を確認するイメージ"
+image_url: "/assets/img/living/kita-u3-tagesmutter-guide-cover-v2.webp"
+image_alt: "日差しが入る保育施設で積み木を楽しむ子どもと保育者（AI生成イメージ）"
 related_articles: ["pregnancy-birth-germany","birth-procedures-germany","nrw-school-holidays-2026-2027","moving-checklist-germany"]
 official_sources:
   - title: "連邦社会法第8編第24条：保育を利用する権利"
@@ -29,7 +29,7 @@ official_sources:
     url: "https://www.duesseldorf.de/familie/kinderbetreuung/elternbeitrag"
   - title: "デュッセルドルフ市：保育料（2027年8月から）"
     url: "https://www.duesseldorf.de/familie/kinderbetreuung/elternbeitrag-2027"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "画像：J-Connect編集部。保育施設での遊びを描いたAI生成の編集イメージ。実在の子ども・人物・施設を撮影したものではありません。"
 ---
 
 # NRWでKitaと保育ママを探す｜8月入園が基本・1歳台の枠は少ない【2026年 編集部の照会記録】

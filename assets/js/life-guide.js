@@ -1,0 +1,147 @@
+(() => {
+  const hub = document.querySelector('[data-living-hub]');
+  if (!hub) return;
+  const form = hub.querySelector('form');
+  const { q, category, audience, region, tag, sort, saved } = form.elements;
+  const grid = hub.querySelector('[data-living-results]');
+  const more = hub.querySelector('[data-life-more]');
+  const status = hub.querySelector('[data-living-count]');
+  const empty = hub.querySelector('[data-living-empty]');
+  const sidebar = hub.querySelector('.life-sidebar');
+  const narrow = matchMedia('(max-width: 759px)');
+  const filterToggle = form.querySelector('.life-mobile-filters');
+  const views = Array.from(form.querySelectorAll('[data-living-view]'));
+  const topicPatterns = {
+    '留学生': /学生|ワーキングホリデー|留学|大学|Ausbildung/i,
+    '働く人': /仕事|雇用|労働|年金|失業|就職|就労|給与|会社員|赴任|ミニジョブ/i,
+    '家族・子育て': /子育て|Kita|育児|妊娠|出産|家族|子連れ|子ども|学校|保育|Kindergeld/i
+  };
+  const regionPatterns = {
+    'NRW': /NRW|ノルトライン|デュッセルドルフ|ケルン|アーヘン|エッセン|ボン/,
+    'ベルリン': /ベルリン/,
+    'バイエルン': /バイエルン|ミュンヘン/,
+    'ハンブルク': /ハンブルク/
+  };
+  const cards = Array.from(grid.children, node => {
+    const link = node.querySelector('a.life-card-link');
+    const title = link.getAttribute('aria-label');
+    const fields = node.dataset;
+    const tags = fields.tags.split(/\s+/).filter(Boolean);
+    const text = `${title} ${node.querySelector('p').textContent} ${fields.search || ''} ${fields.category} ${tags.join(' ')}`.normalize('NFKC').toLowerCase();
+    const topics = `${title} ${fields.category} ${tags.join(' ')}`;
+    const matching = patterns => Object.keys(patterns).filter(key => patterns[key].test(topics));
+    return { node, link, title, url: link.getAttribute('href'), category: fields.category, tags, published: fields.published, text, audience: matching(topicPatterns), region: matching(regionPatterns) };
+  });
+  const tagCounts = new Map();
+  cards.forEach(card => new Set(card.tags).forEach(value => tagCounts.set(value, (tagCounts.get(value) || 0) + 1)));
+  function addOptions(select, values) {
+    for (const value of [...new Set(values)].sort((a, b) => a.localeCompare(b, 'ja'))) select.add(new Option(value, value));
+  }
+  addOptions(category, cards.map(card => card.category));
+  addOptions(audience, cards.flatMap(card => card.audience));
+  addOptions(region, cards.flatMap(card => card.region));
+  addOptions(tag, [...tagCounts.keys()].filter(value => tagCounts.get(value) >= 3));
+  for (const group of sidebar.querySelectorAll('[data-life-shortcuts]')) {
+    const select = form.elements[group.dataset.lifeShortcuts];
+    const keys = select === category
+      ? ['住まい', '役所・滞在', '医療・健康', '家族・子育て', '暮らし・買い物', '交通・車']
+      : [...select.options].map(option => option.value).filter(Boolean);
+    for (const value of [...keys.filter(key => [...select.options].some(option => option.value === key)), '']) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = value || 'すべて';
+      button.dataset.shortcut = select.name;
+      button.value = value;
+      group.append(button);
+    }
+  }
+  function readStorage(key) {
+    try { return localStorage.getItem(key); } catch { return null; }
+  }
+  function writeStorage(key, value) {
+    try { localStorage.setItem(key, value); } catch { /* Storage is optional. */ }
+  }
+  let bookmarks = new Set();
+  try { const values = JSON.parse(readStorage('jconnectLivingSavedArticles')); if (Array.isArray(values)) bookmarks = new Set(values); } catch { /* Start with an empty set. */ }
+  let mode = 'grid';
+  const pageSize = () => narrow.matches ? 12 : 6;
+  let limit = pageSize();
+  function readLocation() {
+    const params = new URLSearchParams(location.search);
+    for (const field of [q, category, audience, region, tag, sort]) field.value = params.get(field.name) || '';
+    saved.checked = params.get('saved') === '1';
+    mode = (params.get('view') || readStorage('jconnectLivingColumnView')) === 'list' ? 'list' : 'grid';
+    limit = Math.max(pageSize(), Number(history.state?.livingLimit) || 0);
+  }
+  function writeLocation() {
+    const url = new URL(location.href);
+    for (const field of [q, category, audience, region, tag, sort]) {
+      if (field.value) url.searchParams.set(field.name, field.value); else url.searchParams.delete(field.name);
+    }
+    if (saved.checked) url.searchParams.set('saved', '1'); else url.searchParams.delete('saved');
+    if (mode === 'list') url.searchParams.set('view', 'list'); else url.searchParams.delete('view');
+    history.replaceState({ ...history.state, livingLimit: limit }, '', url);
+  }
+  function show() {
+    const words = q.value.trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
+    const order = sort.value ? [...cards].sort((a, b) => (sort.value === 'oldest' ? 1 : -1) * a.published.localeCompare(b.published)) : cards;
+    let matched = 0;
+    order.forEach((card, index) => {
+      if (grid.children[index] !== card.node) grid.insertBefore(card.node, grid.children[index]);
+      const kept = bookmarks.has(card.url);
+      const visible = words.every(word => card.text.includes(word)) && (!category.value || card.category === category.value)
+        && (!tag.value || card.tags.includes(tag.value)) && (!audience.value || card.audience.includes(audience.value))
+        && (!region.value || card.region.includes(region.value)) && (!saved.checked || kept);
+      if (visible) matched += 1;
+      card.node.hidden = !visible || matched > limit;
+      const button = card.node.querySelector('[data-living-save]');
+      button.textContent = kept ? '★' : '☆';
+      button.setAttribute('aria-pressed', String(kept));
+      button.setAttribute('aria-label', `${kept ? '保存を解除' : '保存'}：${card.title}`);
+    });
+    const hasFilter = !!(q.value || category.value || tag.value || audience.value || region.value || saved.checked);
+    status.textContent = hasFilter ? `${matched}件の記事が見つかりました` : '';
+    empty.hidden = matched !== 0;
+    more.hidden = matched <= limit;
+    more.textContent = `もっと見る（残り${Math.max(0, matched - limit)}件）`;
+    hub.dataset.view = mode;
+    grid.classList.toggle('is-grid-view', mode === 'grid');
+    grid.classList.toggle('is-list-view', mode === 'list');
+    sidebar.hidden = mode !== 'list';
+    views.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.livingView === mode)));
+    sidebar.querySelectorAll('[data-shortcut]').forEach(button => button.setAttribute('aria-pressed', String(form.elements[button.dataset.shortcut].value === button.value)));
+    filterToggle.textContent = `絞り込み${[category, audience, region].some(field => field.value) ? '（選択中）' : ''}`;
+  }
+  function apply() { limit = pageSize(); writeLocation(); show(); }
+  form.addEventListener('submit', event => { event.preventDefault(); apply(); });
+  q.addEventListener('input', apply);
+  form.addEventListener('change', apply);
+  views.forEach(button => button.addEventListener('click', () => {
+    mode = button.dataset.livingView;
+    writeStorage('jconnectLivingColumnView', mode);
+    writeLocation(); show();
+  }));
+  sidebar.addEventListener('click', event => {
+    const button = event.target.closest('[data-shortcut]');
+    if (button) { form.elements[button.dataset.shortcut].value = button.value; apply(); }
+  });
+  for (const reset of hub.querySelectorAll('[data-living-reset]')) reset.addEventListener('click', () => { form.reset(); apply(); });
+  filterToggle.addEventListener('click', () => filterToggle.setAttribute('aria-expanded', String(filterToggle.getAttribute('aria-expanded') !== 'true')));
+  grid.addEventListener('click', event => {
+    const button = event.target.closest('[data-living-save]');
+    if (!button) return;
+    const { url } = cards.find(card => card.node === button.closest('[data-living-card]'));
+    if (bookmarks.has(url)) bookmarks.delete(url); else bookmarks.add(url);
+    writeStorage('jconnectLivingSavedArticles', JSON.stringify([...bookmarks])); show();
+  });
+  more.addEventListener('click', () => {
+    const previous = new Set([...grid.children].filter(node => !node.hidden));
+    limit += pageSize(); writeLocation(); show();
+    const firstNew = [...grid.children].find(node => !node.hidden && !previous.has(node));
+    if (firstNew) firstNew.querySelector('a').focus({ preventScroll: true });
+  });
+  narrow.addEventListener('change', () => { limit = pageSize(); show(); });
+  window.addEventListener('pageshow', () => { readLocation(); show(); });
+  window.addEventListener('popstate', () => { readLocation(); show(); });
+  readLocation(); show();
+})();

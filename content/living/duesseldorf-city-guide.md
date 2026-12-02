@@ -56,7 +56,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![デュッセルドルフの曲線的なケーボーゲンの建築](/assets/images/living/duesseldorf-koe-bogen-architecture-editorial-photo.webp "中心街のケーボーゲンの建築（撮影：J-Connect編集部）")
 
-![冬のケーニヒスアレーの運河と並木](/assets/images/living/koenigsallee-winter-canal-editorial-photo.webp "冬のケーニヒスアレーの運河と並木（撮影：J-Connect編集部）")
+![冬のケーニヒスアレーの運河と並木](/assets/images/living/koenigsallee-winter-canal-editorial-photo.webp "冬のケーニヒスアレーの運河と並木（2022年撮影）（撮影：J-Connect編集部）")
 
 ![中心街の噴水とヨハネス教会](/assets/images/living/johanneskirche-fountain-city-editorial-photo.webp "中心街の噴水とヨハネス教会（撮影：J-Connect編集部）")
 

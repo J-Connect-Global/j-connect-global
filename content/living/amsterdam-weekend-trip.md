@@ -74,7 +74,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 土曜の市場や小規模なギャラリーをのぞくと、観光都市の裏側にある日常が見えます。ただし住宅の窓や中庭は住民の生活空間です。景色を消費するのではなく、声量や撮影に配慮して歩くことも、その街の文化を尊重する一部です。
 
-![橋から望む運河沿いの並木と家並み](/assets/images/living/canal-trees-street-editorial-photo.webp "橋から望む運河沿いの並木と家並み（撮影：J-Connect編集部）")
+![橋から望む運河沿いの並木と家並み](/assets/images/living/canal-trees-street-editorial-photo.webp "橋から望む運河沿いの並木と家並み（2017年撮影）（撮影：J-Connect編集部）")
 
 ## 自転車は名物ではなく都市の仕組み
 

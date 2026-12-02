@@ -81,7 +81,9 @@
       "next_review_due": "2026-12-08"
     },
     "home_image_class": "img-hospital",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部。診察での会話を描いたAI生成の編集イメージ。実在の人物や医療施設を撮影したものではありません。",
+    "image_url": "/assets/img/learn-german/hospital-phrases-cover-v2.webp",
+    "image_alt": "明るい診察室で医師に症状を伝える日本人の患者（AI生成イメージ）"
   },
   {
     "id": "G003",
@@ -120,7 +122,9 @@
       "next_review_due": "2026-12-07"
     },
     "home_image_class": "img-meeting",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部。職場でのメール作成を描いたAI生成の編集イメージ。実在の人物や企業、画面を記録したものではありません。",
+    "image_url": "/assets/img/learn-german/work-email-phrases-cover-v2.webp",
+    "image_alt": "ドイツの明るいオフィスでメール作成について相談する同僚（AI生成イメージ）"
   },
   {
     "id": "G004",
@@ -1338,13 +1342,14 @@
       "last_reviewed_at": "2026-11-28",
       "next_review_due": "2027-05-28"
     },
-    "image": "/assets/img/learn-german/cafe-restaurant-phrases.webp",
-    "image_alt": "カフェのカウンターで飲み物を注文する客と店員を描いたAI生成イラスト",
-    "image_caption": "AI生成の編集イラスト。実在の人物や飲食店を撮影したものではありません。",
-    "image_credit": "AI-generated editorial illustration / J-Connect Global",
+    "image": "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp",
+    "image_alt": "ドイツの街角の明るいカフェで楽しむカプチーノ、ベリーのケーキとクロワッサン（AI生成イメージ）",
+    "image_caption": "画像：J-Connect編集部。ドイツのカフェ文化を描いたAI生成の編集イメージ。実在の人物や店舗、商品を撮影したものではありません。",
+    "image_credit": "AI-generated editorial image / J-Connect Global",
     "home_phrase": {
       "de": "Ich hätte gern einen Kaffee, bitte.",
       "ja": "コーヒーを1杯お願いします。"
-    }
+    },
+    "image_url": "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
   }
 ]

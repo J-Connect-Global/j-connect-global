@@ -1,5 +1,5 @@
 /* J-Connect AIチャット（全ページ右下のウィジェット）
- * - 初めての訪問では開いた状態で表示（スマホは画面をふさがないよう小さな吹き出しだけ）
+ * - 初めての訪問では小さなランチャーだけを表示
  * - 最小化・開いた状態は localStorage に保存し、ほかのページでも同じ状態にする
  * - 会話はこのタブの間だけ sessionStorage に残す（ページを移っても続きから）
  * - 回答は既存のAIツールAPI（chat アクション）を使い、J-Connectの記事をもとに答える
@@ -10,9 +10,8 @@
   if (window.__jcChatWidget) return;
   window.__jcChatWidget = true;
 
-  var VERSION = '20261116m';
+  var VERSION = '20261202a';
   var STATE_KEY = 'jcChatWidgetState';   // 'open' | 'min'
-  var TEASER_KEY = 'jcChatWidgetTeaserShown'; // スマホの吹き出しを出したら '1'
   var LOG_KEY = 'jcChatWidgetLog';
   var QUOTA_KEY = 'jcChatWidgetQuota';
   var CONSENT_KEY = 'jcChatWidgetConsent';
@@ -105,7 +104,7 @@
 
   // ---------- 状態 ----------
   var log = loadLog();
-  var root, launcher, panel, body, input, form, teaser, sendBtn, quotaNote;
+  var root, launcher, panel, body, input, form, sendBtn, quotaNote;
   var busy = false;
   var history = [];
   log.forEach(function (m) { if (m.role === 'user' || m.role === 'ai') history.push({ role: m.role === 'ai' ? 'assistant' : 'user', text: String(m.text || '').slice(0, 1200) }); });
@@ -129,17 +128,7 @@
 
     launcher = el('button', { type: 'button', class: 'jcw-launcher', 'aria-label': 'AIチャットを開く', 'aria-expanded': 'false', 'aria-controls': 'jcwPanel' });
     launcher.appendChild(svg(ROBOT));
-    launcher.appendChild(el('span', { class: 'jcw-launcher-dot', 'aria-hidden': 'true' }));
     launcher.addEventListener('click', function () { setOpen(panel.hidden, true); });
-
-    teaser = el('div', { class: 'jcw-teaser', hidden: true });
-    var tOpen = el('button', { type: 'button', class: 'jcw-teaser-open' });
-    tOpen.appendChild(el('strong', null, 'こんにちは！J-ConnectのAIです🤖'));
-    tOpen.appendChild(el('span', null, 'ドイツ生活のこと、なんでも聞いてください'));
-    tOpen.addEventListener('click', function () { setOpen(true, true); });
-    var tClose = el('button', { type: 'button', class: 'jcw-teaser-close', 'aria-label': '閉じる' }, '×');
-    tClose.addEventListener('click', function () { teaser.hidden = true; lsSet(STATE_KEY, 'min'); });
-    teaser.appendChild(tOpen); teaser.appendChild(tClose);
 
     panel = el('section', { class: 'jcw-panel', id: 'jcwPanel', role: 'dialog', 'aria-modal': 'false', 'aria-label': 'J-Connect AIアシスタント', hidden: true });
     var head = el('div', { class: 'jcw-head' });
@@ -182,7 +171,7 @@
     panel.appendChild(head); panel.appendChild(body); panel.appendChild(form); panel.appendChild(quotaNote); panel.appendChild(foot);
     panel.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false, true); launcher.focus(); } });
 
-    root.appendChild(panel); root.appendChild(teaser); root.appendChild(launcher);
+    root.appendChild(panel); root.appendChild(launcher);
     document.body.appendChild(root);
     renderAll();
   }
@@ -193,7 +182,6 @@
     // ページを移って開き直すときはアニメーションなしで、ずっと開いていたように見せる
     root.classList.toggle('jcw-restore', open && !byUser);
     panel.hidden = !open;
-    teaser.hidden = true;
     root.classList.toggle('is-open', open);
     launcher.setAttribute('aria-expanded', open ? 'true' : 'false');
     launcher.setAttribute('aria-label', open ? 'AIチャットを最小化する' : 'AIチャットを開く');
@@ -452,13 +440,6 @@
   }
 
   // ---------- 起動 ----------
-  function cookieBannerVisible() {
-    var b = document.getElementById('cookie-banner');
-    if (!b) return false;
-    var s = window.getComputedStyle(b);
-    return s.display !== 'none' && s.visibility !== 'hidden' && b.getClientRects().length > 0;
-  }
-
   var leaving = false;
   window.addEventListener('pagehide', function () { leaving = true; });
   window.addEventListener('pageshow', function (e) { if (e.persisted) leaving = false; });
@@ -477,25 +458,8 @@
   function start() {
     if (document.getElementById('jcChatWidget')) return;
     build();
-    var state = lsGet(STATE_KEY);
-    var wide = window.matchMedia && window.matchMedia('(min-width: 768px)').matches;
     if (resumePending()) return;
-    if (state === 'open') { setOpen(true, false); return; }
-    if (state === 'min') return;
-    // 操作ボタンが多いページ（暗記カード・AIツール・投稿フォームなど）では自動で開かない
-    if (/\/learn-german\/flashcards\/|\/tools\/.|\/community\/(post|contact|report|manage|delete|complete)\/?$|\/contact\//.test(location.pathname)) return;
-    // 初めての訪問：Cookieの案内が閉じられてから表示する
-    var tries = 0;
-    (function waitBanner() {
-      if (cookieBannerVisible() && tries++ < 120) { setTimeout(waitBanner, 800); return; }
-      if (lsGet(STATE_KEY)) return;
-      if (wide) { setOpen(true, false); return; }
-      // スマホは小さな吹き出しを最初の1回だけ出し、しばらくしたら自動で消す
-      if (lsGet(TEASER_KEY)) return;
-      lsSet(TEASER_KEY, '1');
-      teaser.hidden = false;
-      setTimeout(function () { teaser.hidden = true; }, 8000);
-    })();
+    if (lsGet(STATE_KEY) === 'open') setOpen(true, false);
   }
 
   start();

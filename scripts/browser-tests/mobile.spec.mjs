@@ -10,6 +10,7 @@ import {
   assertNoRuntimeDiagnostics,
   assertPublicJobs,
   assertRouteReady,
+  assertWcagTextContrast,
   fixtureCommunityDetailPath,
   fixtureCommunityPost,
   installRuntimeDiagnostics,
@@ -27,43 +28,75 @@ test.afterEach(async ({ page }) => {
 });
 
 test("mobile Home has no overflow and can activate dark mode", async ({ page }) => {
-  const heroWidth = (page.viewportSize()?.width || 360) <= 480 ? 480 : 768;
-  const heroRequests = [];
-  page.on("request", (request) => {
-    if (request.resourceType() === "image" && /\/assets\/images\/hero\/home-portal-hero/.test(request.url())) {
-      heroRequests.push(request.url());
-    }
-  });
   await openDataRoute(page, "/germany/ja/", [
     "/assets/data/community/posts.json",
     "/assets/data/jobs/jobs.json"
   ]);
   await expect(page.locator("main h1")).toBeVisible();
-  await expect.poll(() => heroRequests.length, { message: "mobile Home must request its hero" }).toBeGreaterThan(0);
-  expect(heroRequests).toHaveLength(1);
-  expect(heroRequests[0]).toMatch(new RegExp(`home-portal-hero-${heroWidth}w\\.(?:avif|webp)$`));
+  const hero = page.locator(".home-seasonal img");
+  await expect(hero).toBeVisible();
+  await expect(hero).toHaveAttribute("srcset", /480w.*768w/);
+  await expect.poll(() => hero.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+  const heroUrl = await hero.evaluate(img => img.currentSrc);
   await activateDarkMode(page);
-  await expect.poll(() => heroRequests.length, { message: "dark mode must request its dark hero" }).toBe(2);
-  expect(heroRequests[1]).toMatch(new RegExp(`home-portal-hero-dark-${heroWidth}w\\.(?:avif|webp)$`));
-  // On phones the top "掲示板トピック" and "求人ピックアップ" panels repeat sections ① and ③, so they are hidden there.
-  const phone = (page.viewportSize()?.width || 360) <= 720;
-  for (const duplicate of [".portal3-top-grid .portal3-panel:nth-child(1)", ".portal3-top-grid .portal3-panel:nth-child(3)"]) {
-    if (phone) await expect(page.locator(duplicate)).toBeHidden();
-    else await expect(page.locator(`${duplicate} h2`)).toBeVisible();
-  }
-  for (const section of [
-    ".portal3-top-grid .portal3-panel:nth-child(2)",
-    "#community",
-    "#living",
-    "#jobs",
-    "#news-events",
-    "#learn-german"
-  ]) {
+  expect(await hero.evaluate(img => img.currentSrc)).toBe(heroUrl);
+  const phone = page.viewportSize().width <= 700;
+  await expect(page.locator(".home-featured .home-card:visible")).toHaveCount(phone ? 2 : 3);
+  await expect(page.locator(".home-news-item:visible")).toHaveCount(phone ? 2 : 3);
+  await expect(page.locator("#living .home-primary")).toHaveAccessibleName("生活・手続きの記事一覧へ");
+  for (const section of ["#community", "#living", "#jobs", "#news-events", "#travel", "#learn-german"]) {
     await page.locator(section).scrollIntoViewIfNeeded();
-    await expect(page.locator(`${section} h2`)).toBeVisible();
+    await expect(page.locator(section + " h2")).toBeVisible();
   }
   await assertRouteReady(page);
 });
+
+test("article thumbnails omit AI badges while article image credits remain", async ({ page }) => {
+  test.setTimeout(60_000);
+  for (const route of [
+    "/germany/ja/",
+    "/germany/ja/living/",
+    "/germany/ja/living/travel/",
+    "/germany/ja/events/",
+    "/germany/ja/learn-german/"
+  ]) {
+    await openRoute(page, route);
+    await expect(page.locator(".home-image-label, .life-credit")).toHaveCount(0);
+    await expect(page.locator(".edition-thumb-credit, .scene-photo small").filter({
+      hasText: /AI生成|生成AI|AIイメージ/
+    })).toHaveCount(0);
+  }
+  await expect(page.locator(".scene-photo small").filter({ hasText: "J-Connect編集部撮影" })).toHaveCount(1);
+  await openRoute(page, "/germany/ja/living/germany-bread-guide/");
+  await expect(page.locator(".article-hero-media figcaption")).toContainText("AI生成");
+});
+
+for (const route of [
+  "/germany/ja/living/germany-bread-guide/",
+  "/germany/ja/living/health-insurance-guide/",
+  "/germany/ja/events/news/germany-january-2027-changes/",
+  "/germany/ja/learn-german/appointment-phrase/"
+]) {
+  test(`article table cells remain readable in both themes: ${route}`, async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem("jconnect-theme", "light");
+      localStorage.setItem("jconnect_cookie_consent", "denied");
+    });
+    await openRoute(page, route);
+    const table = ".article-body .jc-info-table";
+    const firstCell = `${table} tbody tr:first-child td:first-child`;
+    const detailCell = `${table} tbody tr:first-child td:nth-child(2)`;
+    for (const theme of ["light", "dark"]) {
+      if (theme === "dark") await activateDarkMode(page);
+      await assertWcagTextContrast(page, firstCell, `${theme} table heading`);
+      await assertWcagTextContrast(page, detailCell, `${theme} table detail`);
+      if (page.viewportSize().width <= 640) {
+        await assertWcagTextContrast(page, detailCell, `${theme} mobile table label`, "::before");
+      }
+    }
+    await assertNoHorizontalOverflow(page);
+  });
+}
 
 test("mobile Community renders the active fixtures", async ({ page }) => {
   await openDataRoute(page, "/germany/ja/community/", "/assets/data/community/posts.json");
@@ -202,10 +235,12 @@ test("phone filters start collapsed, keep keyword search open and report selecti
   await assertNoHorizontalOverflow(page);
 });
 
-test("phone article lists start as compact lists and reveal more in steps", async ({ page }) => {
+test("phone living guide switches from cards to a compact list and reveals more in steps", async ({ page }) => {
   test.skip((page.viewportSize()?.width || 360) >= 760, "phone layout only");
   await openRoute(page, "/germany/ja/living/");
   const grid = page.locator(".living-column-grid");
+  await expect(grid).toHaveClass(/is-grid-view/);
+  await page.locator('[data-living-view="list"]').click();
   await expect(grid).toHaveClass(/is-list-view/);
   const visibleCards = grid.locator(":scope > [data-living-card]:visible");
   await expect(visibleCards).toHaveCount(12);

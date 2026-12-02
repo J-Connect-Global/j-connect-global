@@ -37,7 +37,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 中央駅の東側に市庁舎広場と歩行者中心の旧市街が広がり、さらに東へ進むとニューハウンと王宮、港に出ます。対岸や南東には運河のあるクリスチャンハウンがあります。初日は王都と港、二日目はデザインと市民生活という視点に分けると、街の小ささを生かせます。
 
-![コペンハーゲン中央駅の赤レンガ建築](/assets/images/living/central-station-brick-editorial-photo.webp "コペンハーゲン中央駅の赤レンガ建築（撮影：J-Connect編集部）")
+![コペンハーゲン中央駅の赤レンガ建築](/assets/images/living/central-station-brick-editorial-photo.webp "コペンハーゲン中央駅の赤レンガ建築（2022年撮影）（撮影：J-Connect編集部）")
 
 ## 海に守られ、海へ開いた首都
 
@@ -45,7 +45,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 かつて港湾産業に使われた場所の多くは、住宅、文化施設、遊泳場所、公共空間へ転換されました。水面近くに人が座り、橋を徒歩や自転車で渡る現在の景色は自然に生まれたものではなく、港を市民へ開き直した都市政策の結果です。
 
-![カステレット要塞の入口と堀を渡る橋](/assets/images/living/kastellet-entrance-moat-editorial-photo.webp "カステレット要塞の入口と堀を渡る橋（撮影：J-Connect編集部）")
+![カステレット要塞の入口と堀を渡る橋](/assets/images/living/kastellet-entrance-moat-editorial-photo.webp "カステレット要塞の入口と堀を渡る橋（2022年撮影）（撮影：J-Connect編集部）")
 
 ## ニューハウンは絵はがきの裏側を見る
 
@@ -55,7 +55,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![ニューハウンのカラフルな建物と係留された船](/assets/images/living/copenhagen-nyhavn-harbor-editorial-photo.webp "ニューハウンの運河と色とりどりの港の建物（撮影：J-Connect編集部）")
 
-![ニューハウンの夜の運河と建物の灯り](/assets/images/living/nyhavn-night-reflections-editorial-photo.webp "ニューハウンの夜の運河と建物の灯り（撮影：J-Connect編集部）")
+![ニューハウンの夜の運河と建物の灯り](/assets/images/living/nyhavn-night-reflections-editorial-photo.webp "ニューハウンの夜の運河と建物の灯り（2022年撮影）（撮影：J-Connect編集部）")
 
 ## 王宮の広場にある四つの同じ建物
 
@@ -63,7 +63,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 近くのフレデリク教会や港の軸線まで見ると、十八世紀の都市計画が王権、宗教、海を一つの景観に組み込んだことが分かります。現代デンマークの平等な社会像と王室の継続が共存する点も、この国を考える手がかりです。
 
-![アマリエンボー宮殿の広場と奥に見える大理石教会](/assets/images/living/copenhagen-amalienborg-square-editorial-photo.webp "アマリエンボー宮殿の広場から望む大理石教会（撮影：J-Connect編集部）")
+![アマリエンボー宮殿の広場と奥に見える大理石教会](/assets/images/living/copenhagen-amalienborg-square-editorial-photo.webp "アマリエンボー宮殿の広場から望む大理石教会（2022年撮影）（撮影：J-Connect編集部）")
 
 ![王宮の近くにある大理石教会のドームと外観](/assets/images/living/frederiks-church-dome-editorial-photo.webp "王宮の近くにある大理石教会のドームと外観（撮影：J-Connect編集部）")
 
@@ -73,7 +73,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 デザイン博物館では、工芸から近代家具、服飾までを通して、誰の生活を良くするデザインなのかを考えられます。美しい物を撮るだけでなく、座り方、手触り、修理しやすさ、長く使う発想に注目すると、街のベンチや駅の案内にも同じ思想を見つけられます。
 
-![波線模様と街路灯のあるスーペルキレン公園](/assets/images/living/copenhagen-superkilen-black-square-editorial-photo.webp "ノアブロの公共空間スーペルキレン（撮影：J-Connect編集部）")
+![波線模様と街路灯のあるスーペルキレン公園](/assets/images/living/copenhagen-superkilen-black-square-editorial-photo.webp "ノアブロの公共空間スーペルキレン（2022年撮影）（撮影：J-Connect編集部）")
 
 ## クリスチャンハウンに残る計画都市と対抗文化
 

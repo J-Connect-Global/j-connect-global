@@ -1,3 +1,4 @@
+import { homeEditorialProblems } from './validate-home-editorial.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -96,29 +97,7 @@ function validateHomeMarkers(html, label) {
     }
   }
 
-  const livingMarker = extractMarkedContent(html, 'home-living');
-  if (!livingMarker) {
-    fail(`${label} missing generated Home latest digest marker.`);
-  } else {
-    const latestRows = (livingMarker.match(/class="portal3-mini portal3-latest-mini"/g) || []).length;
-    if (latestRows !== 3) fail(`${label} Home latest digest marker should contain exactly 3 generated mixed-source rows.`);
-    if (html.includes('<a class="portal3-panel-more" href="/germany/ja/living/">コンテンツ一覧へ</a>')) {
-      fail(`${label} Home latest digest should not render a top-right content list button.`);
-    }
-    if (/class="portal3-latest-date"[^>]*>[^<]*・/.test(livingMarker)) {
-      fail(`${label} Home latest digest date metadata should not repeat the source label.`);
-    }
-    for (const source of ['living', 'events', 'learn-german']) {
-      if (!livingMarker.includes(`data-home-latest-source="${source}"`)) {
-        fail(`${label} Home latest digest marker missing ${source} row.`);
-      }
-    }
-    if (/準備中|coming soon|読み込み中|loading\.\.\./i.test(livingMarker)) fail(`${label} Home latest digest marker contains placeholder/loading copy.`);
-  }
-
-  const livingSection = extractSectionById(html, 'living');
-  const livingArticleCards = (livingSection.match(/class="portal3-card"/g) || []).length;
-  if (livingArticleCards < 5) fail(`${label} Home Living section should contain at least 5 article cards.`);
+  for (const issue of homeEditorialProblems(html, label)) fail(issue);
 
   const jobsSection = extractSectionById(html, 'jobs');
   for (const marker of [
@@ -143,33 +122,9 @@ function validateHomeMarkers(html, label) {
     if (!jobsSection.includes(requiredText)) fail(`${label} Home Jobs section missing current trust copy: ${requiredText}`);
   }
 
-  const eventsMarker = extractMarkedContent(html, 'home-events');
-  if (!eventsMarker) {
-    fail(`${label} missing generated Home Events marker.`);
-  } else {
-    validateHomeEventBadges(eventsMarker, label);
-  }
-
   const communitySection = extractSectionById(html, 'community');
   if (!communitySection.includes('data-community-posts')) {
     fail(`${label} Home Community section missing static/GAS post container.`);
-  }
-}
-
-function validateHomeEventBadges(html, label) {
-  const staleBadgePatterns = [
-    /<b>\s*日程\s*<\/b>\s*<strong>\s*確認\s*<\/strong>/,
-    /<b>\s*冬\s*<\/b>\s*<strong>\s*確認\s*<\/strong>/,
-    /日程\s*確認/,
-    /冬\s*確認/,
-    /æ—¥ç¨‹\s*ç¢ºèª/,
-    /å†¬\s*ç¢ºèª/,
-  ];
-  for (const pattern of staleBadgePatterns) {
-    if (pattern.test(html)) fail(`${label} contains stale Home event badge label: ${pattern}`);
-  }
-  if (!['公式情報', '開催日', '開催中', '冬の', '週末', '開催時期'].some((label) => html.includes(label))) {
-    fail(`${label} Home Events marker is missing polished event badge wording.`);
   }
 }
 
@@ -182,15 +137,6 @@ function validateMedicalMarkers(html, label) {
   ]) {
     if (!html.includes(requiredText)) fail(`${label} missing Medical official-guide copy: ${requiredText}`);
   }
-}
-
-function extractMarkedContent(html, marker) {
-  const start = `<!-- CONTENT:${marker}:start -->`;
-  const end = `<!-- CONTENT:${marker}:end -->`;
-  const startIndex = html.indexOf(start);
-  const endIndex = html.indexOf(end);
-  if (startIndex === -1 || endIndex === -1 || endIndex < startIndex) return '';
-  return html.slice(startIndex + start.length, endIndex);
 }
 
 function extractSectionById(html, id) {

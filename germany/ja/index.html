@@ -42,8 +42,8 @@
 <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=mobile-20261116">
-<link rel="stylesheet" href="/assets/css/home.css?v=font-unify-20260719">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
+<link rel="stylesheet" href="/assets/css/home.css?v=editorial-20261202">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -92,22 +92,25 @@
   <div class="container header-inner">
     <a class="brand" href="/germany/ja/" aria-label="J-Connect Germany ホーム">
       <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
-      <span class="brand-copy">
-        <span class="brand-title">J-CONNECT GERMANY</span>
-        <span class="brand-sub">J-Connect Global のドイツ向け生活ポータル</span>
-      </span>
+      <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
       <nav class="header-nav" aria-label="主要ナビゲーション">
-        <a href="/germany/ja/" class="active" aria-current="page">ホーム</a>
-        <a href="/germany/ja/about/">このサイトについて</a>
+        <a href="/germany/ja/living/">生活・手続き</a>
+        <a href="/germany/ja/living/travel/">観光・旅行</a>
+        <a href="/germany/ja/events/">ニュース・イベント</a>
+        <a href="/germany/ja/learn-german/">ドイツ語</a>
+        <a href="/germany/ja/jobs/">求人</a>
       </nav>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
-        <summary class="header-category-trigger" aria-haspopup="true">
-          <span>カテゴリ</span>
-          <span class="header-category-chevron" aria-hidden="true">▼</span>
+        <summary class="header-category-trigger" aria-label="サイトメニュー">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </summary>
         <div class="category-dropdown">
+          <a href="/germany/ja/" class="active" aria-current="page">ホーム</a>
+          <a href="/germany/ja/living/travel/">観光・週末旅行</a>
+          <a href="/germany/ja/tools/">AIツール</a>
+          <a href="/germany/ja/about/">このサイトについて</a>
           <a href="/germany/ja/community/">交流・掲示板</a>
           <a href="/germany/ja/living/">生活・手続き</a>
           <a href="/germany/ja/jobs/">仕事・求人</a>
@@ -123,7 +126,7 @@
               <path d="M16 16l4.5 4.5"></path>
             </svg>
           </span>
-          <input type="search" name="q" placeholder="検索">
+          <input type="search" name="q" aria-label="サイト内検索" placeholder="サイト内を検索">
         </label>
         <button class="search-btn" type="submit" aria-label="検索">
           <span class="search-btn-icon" aria-hidden="true">
@@ -151,84 +154,131 @@
       </button>
     </div>
   </div>
+  <nav class="header-quick-nav" aria-label="カテゴリへのショートカット">
+    <a href="/germany/ja/" aria-current="page">ホーム</a>
+    <a href="/germany/ja/living/">生活・手続き</a>
+    <a href="/germany/ja/living/travel/">観光・旅行</a>
+    <a href="/germany/ja/events/">ニュース・イベント</a>
+  </nav>
 </header>
 <!-- LAYOUT:ja-header:end -->
 
-<main id="main-content" tabindex="-1" class="portal3-main">
-  <section class="portal3-hero" aria-labelledby="portal3-hero-title">
-    <div class="portal3-hero-bg" aria-hidden="true"></div>
-    <div class="portal3-hero-inner">
-      <h1 id="portal3-hero-title">ドイツ在住日本人の生活を、探す・つながる・働く・学ぶ。</h1>
-      <p>
-        ドイツで暮らす日本人の毎日をサポート。コミュニティ、仕事、ニュース、イベント、<br>
-        ドイツ語学習まで、必要な情報とつながりがここにあります。
-      </p>
-
-      <div class="portal3-quick">
-        <a class="portal3-red" href="/germany/ja/community/post/">投稿する</a>
-        <a class="portal3-blue" href="/germany/ja/jobs/">求人を見る</a>
-        <a class="portal3-alert" href="/germany/ja/medical/">医療・緊急</a>
-        <a class="portal3-green" href="/germany/ja/events/">今週のイベント</a>
-        <a class="portal3-purple" href="/germany/ja/learn-german/">ドイツ語を学ぶ</a>
-        <a class="portal3-ai" href="/germany/ja/tools/">AIツール（無料）</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="portal3-ribbon-wrap">
-    <nav class="portal3-ribbon" aria-label="主要カテゴリ">
-      <a href="#community">
-        <strong>① 交流・掲示板</strong>
-        <span>つながる・助け合う</span>
-      </a>
-      <a href="#living">
-        <strong>② 生活・手続き</strong>
-        <span>暮らしに役立つ情報</span>
-      </a>
-      <a href="#jobs">
-        <strong>③ 仕事・求人</strong>
-        <span>働く・キャリア支援</span>
-      </a>
-      <a href="#news-events">
-        <strong>④ ニュース・イベント</strong>
-        <span>ニュース・イベントを見る</span>
-      </a>
-      <a href="#learn-german">
-        <strong>⑤ ドイツ語・学び</strong>
-        <span>学んで、もっと広がる</span>
-      </a>
-    </nav>
+<main id="main-content" tabindex="-1" class="home-editorial">
+  <header class="home-intro">
+    <p class="home-crumb">⌂　ホーム</p>
+    <h1>ドイツの暮らしとお出かけ</h1>
+    <p>ドイツの生活情報、観光・週末旅行、ドイツ語、仕事まで。暮らしに役立つ情報をお届けします。</p>
+  </header>
+  <div class="home-seasonal">
+    <!-- CONTENT:home-seasonal:start -->
+    <a class="home-banner" href="/germany/ja/events/cologne-christmas-markets-2026-guide/">
+          <img src="/assets/images/editorial/cologne-christmas-market.webp" alt="ケルン大聖堂前のクリスマスマーケット。赤い屋台の上に金色の照明が輝く" class="home-card-image" width="1360" height="648" srcset="/assets/images/editorial/cologne-christmas-market-480w.webp 480w, /assets/images/editorial/cologne-christmas-market-768w.webp 768w, /assets/images/editorial/cologne-christmas-market.webp 1360w" sizes="(max-width: 700px) 100vw, min(1380px, 96vw)" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}" fetchpriority="high">
+          <span class="home-banner-copy"><strong>ケルンのクリスマスマーケット</strong></span>
+          <span class="home-banner-next" aria-hidden="true">›</span>
+        </a>
+    <!-- CONTENT:home-seasonal:end -->
   </div>
-
-  <div class="portal3-container">
-    <section class="portal3-ai-banner" aria-labelledby="portal3-ai-title">
-      <div class="portal3-ai-banner-head">
-        <div class="portal3-ai-avatar"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.5" r="1"/><circle cx="9" cy="13.5" r="1.3" fill="currentColor"/><circle cx="15" cy="13.5" r="1.3" fill="currentColor"/><path d="M2 12v3M22 12v3"/></svg></div>
-        <div>
-          <p class="portal3-ai-kicker">J-Connect AIツール・無料・登録不要</p>
-          <h2 id="portal3-ai-title">ドイツ語の手紙も、手続きの疑問も、AIが日本語でサポート</h2>
-        </div>
-        <a class="portal3-ai-cta" href="/germany/ja/tools/">AIツールを使う</a>
-      </div>
-      <div class="portal3-ai-tools">
-        <a href="/germany/ja/tools/letter-explainer/"><strong>手紙AI解説</strong><span>届いた手紙を写真で日本語に</span></a>
-        <a href="/germany/ja/tools/ask/"><strong>AIに質問</strong><span>記事をもとに根拠つきで回答</span></a>
-        <a href="/germany/ja/tools/write/"><strong>手紙・メール作成</strong><span>日本語の用件をドイツ語に</span></a>
-        <a href="/germany/ja/tools/navi/"><strong>手続きナビ</strong><span>状況別のチェックリスト</span></a>
-        <a href="/germany/ja/tools/form-helper/"><strong>申請書の書き方</strong><span>欄ごとに意味と記入例</span></a>
-        <a href="/germany/ja/tools/conversation/"><strong>会話練習</strong><span>電話・窓口のドイツ語</span></a>
+  <div class="home-top-grid">
+    <section class="home-news" id="news-events" aria-labelledby="home-news-title">
+      <div class="home-news-heading home-heading-row"><h2 id="home-news-title"><a href="/germany/ja/events/">最新ニュース</a></h2><a class="home-more" href="/germany/ja/events/">すべて見る</a></div>
+      <div class="home-news-list">
+        <!-- CONTENT:home-news:start -->
+    <a class="home-news-item" href="/germany/ja/events/news/germany-january-2027-changes/">
+          <span class="home-news-media"><img src="/assets/img/events/germany-january-2027-changes-cover-v2.webp" alt="ドイツの冬の街で路面電車に乗る家族（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/events/germany-january-2027-changes-cover-v2-480w.webp 480w, /assets/img/events/germany-january-2027-changes-cover-v2-768w.webp 768w, /assets/img/events/germany-january-2027-changes-cover-v2.webp 1200w" sizes="(max-width: 700px) 23vw, 128px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span><strong>【2027年1月から】ドイツで何が変わる？ 最低賃金・ドイツチケット・社会保険・児童手当まとめ</strong><time datetime="2026-11-29">2026.11.29</time></span>
+        </a>
+    <a class="home-news-item" href="/germany/ja/events/news/rundfunkbeitrag-meldedatenabgleich-2026/">
+          <span class="home-news-media"><img src="/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2.webp" alt="テレビのある明るい自宅で届いた書面を開封する女性（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2-480w.webp 480w, /assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2-768w.webp 768w, /assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2.webp 1200w" sizes="(max-width: 700px) 23vw, 128px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span><strong>ドイツの放送負担金2026｜住民データ照合・12月中旬からの確認書面</strong><time datetime="2026-11-22">2026.11.22</time></span>
+        </a>
+    <a class="home-news-item" href="/germany/ja/events/news/euro-7-germany-2026/">
+          <span class="home-news-media"><img src="/assets/img/events/euro-7-germany-2026-cover-v2.webp" alt="ドイツの街に停まる鮮やかなブルーの自動車（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/events/euro-7-germany-2026-cover-v2-480w.webp 480w, /assets/img/events/euro-7-germany-2026-cover-v2-768w.webp 768w, /assets/img/events/euro-7-germany-2026-cover-v2.webp 1200w" sizes="(max-width: 700px) 23vw, 128px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span><strong>Euro 7は2026年11月29日から新しい車種の型式認証に適用｜ドイツで車を買う人向け</strong><time datetime="2026-11-22">2026.11.22</time></span>
+        </a>
+    <!-- CONTENT:home-news:end -->
       </div>
     </section>
-
-    <section class="portal3-top-grid" aria-label="注目情報">
-      <article class="portal3-panel">
-        <div class="portal3-panel-head">
-          <h2><a class="portal3-panel-title-link" href="/germany/ja/community/">掲示板トピック</a></h2>
-          <a class="portal3-panel-more" href="/germany/ja/community/">掲示板一覧へ</a>
-        </div>
-
-        <div class="portal3-mini-list" id="homeCommunityMini" data-community-mini aria-live="polite">
-          <!-- PUBLIC-SNAPSHOT:home-community-mini:start -->
+    <section class="home-featured" aria-labelledby="home-featured-title">
+      <div class="home-heading-row"><h2 id="home-featured-title">注目の特集</h2></div>
+      <div class="home-card-grid">
+        <!-- CONTENT:home-featured:start -->
+    <a class="home-card" href="/germany/ja/living/germany-bread-guide/">
+          <span class="home-card-media"><img src="/assets/img/living/germany-bread-guide-cover-v2.webp" alt="焼きたてのドイツパン、プレッツェル、ライ麦パン、種入りの小型パンが並ぶ明るいパン店（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/living/germany-bread-guide-cover-v2-480w.webp 480w, /assets/img/living/germany-bread-guide-cover-v2-768w.webp 768w, /assets/img/living/germany-bread-guide-cover-v2.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>ドイツのパン図鑑</strong><small>定番12タイプの味と見分け方</small></span>
+        </a>
+    <a class="home-card" href="/germany/ja/living/rhine-river-relax-guide/">
+          <span class="home-card-media"><img src="/assets/img/living/rhine-river-relax-guide-cover-v2.webp" alt="ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/living/rhine-river-relax-guide-cover-v2-480w.webp 480w, /assets/img/living/rhine-river-relax-guide-cover-v2-768w.webp 768w, /assets/img/living/rhine-river-relax-guide-cover-v2.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>ライン川の休日</strong><small>古城とワインの風景をたどる</small></span>
+        </a>
+    <a class="home-card" href="/germany/ja/events/dresden-striezelmarkt-2026-guide/">
+          <span class="home-card-media"><img src="/assets/img/events/dresden-striezelmarkt-2026-guide.webp" alt="2023年撮影のドレスデンのシュトリーツェルマルクトの実写真" class="home-card-image" width="1200" height="675" srcset="/assets/img/events/dresden-striezelmarkt-2026-guide-480w.webp 480w, /assets/img/events/dresden-striezelmarkt-2026-guide-768w.webp 768w, /assets/img/events/dresden-striezelmarkt-2026-guide.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>ドレスデンのクリスマスマーケット</strong><small>シュトリーツェルマルクトを歩く</small></span>
+        </a>
+    <!-- CONTENT:home-featured:end -->
+      </div>
+    </section>
+  </div>
+  <section class="home-section" id="living" aria-labelledby="home-living-title">
+    <div class="home-heading-row">
+      <div class="home-section-title"><h2 id="home-living-title"><a href="/germany/ja/living/">生活・手続き</a></h2><p>住まい、保険、子育て。ドイツの暮らしに必要な手続きをご案内します。</p></div>
+      <nav class="home-purpose" aria-label="目的別の手続きガイド"><a href="/germany/ja/living/routes/housing/">住まい</a><a href="/germany/ja/living/routes/family/">家族・子育て</a><a href="/germany/ja/living/routes/health/">医療・健康</a></nav>
+      <a class="home-primary" href="/germany/ja/living/">生活・手続きの記事一覧へ</a>
+    </div>
+    <div class="home-card-grid home-life-cards">
+      <!-- CONTENT:home-living:start -->
+    <a class="home-card" href="/germany/ja/living/anmeldung-guide/">
+          <span class="home-card-media"><img src="/assets/img/living/anmeldung-guide-cover-v2.webp" alt="ドイツの住民登録窓口で書類を渡す日本人の住民と職員（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/living/anmeldung-guide-cover-v2-480w.webp 480w, /assets/img/living/anmeldung-guide-cover-v2-768w.webp 768w, /assets/img/living/anmeldung-guide-cover-v2.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>住民登録（Anmeldung）の手続き</strong><small>入居後の期限、必要書類、予約の取り方。</small></span>
+        </a>
+    <a class="home-card" href="/germany/ja/living/health-insurance-guide/">
+          <span class="home-card-media"><img src="/assets/img/living/health-insurance-guide-cover-v2.webp" alt="明るい診療所の受付で保険証を提示する日本人の住民（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/living/health-insurance-guide-cover-v2-480w.webp 480w, /assets/img/living/health-insurance-guide-cover-v2-768w.webp 768w, /assets/img/living/health-insurance-guide-cover-v2.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>ドイツの健康保険と加入の流れ</strong><small>公的・民間の違いと、加入手続きのポイント。</small></span>
+        </a>
+    <a class="home-card" href="/germany/ja/living/kita-u3-tagesmutter-guide/">
+          <span class="home-card-media"><img src="/assets/img/living/kita-u3-tagesmutter-guide-cover-v2.webp" alt="日差しが入る保育施設で積み木を楽しむ子どもと保育者（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/living/kita-u3-tagesmutter-guide-cover-v2-480w.webp 480w, /assets/img/living/kita-u3-tagesmutter-guide-cover-v2-768w.webp 768w, /assets/img/living/kita-u3-tagesmutter-guide-cover-v2.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>NRWでKitaと保育ママを探す</strong><small>保育先の探し方と入園までの流れ。</small></span>
+        </a>
+    <!-- CONTENT:home-living:end -->
+    </div>
+  </section>
+  <section class="home-section home-travel" id="travel" aria-labelledby="home-travel-title">
+    <div class="home-section-title"><h2 id="home-travel-title"><a href="/germany/ja/living/travel/">観光・週末旅行</a></h2><p>ドイツの美しい街や自然、週末の小旅行を探す。</p><a class="home-more" href="/germany/ja/living/travel/">旅行ガイド一覧へ</a></div>
+    <div class="home-travel-banner">
+      <!-- CONTENT:home-travel:start -->
+    <a class="home-banner" href="/germany/ja/living/rhine-river-relax-guide/">
+          <img src="/assets/img/living/rhine-river-relax-guide-cover-v2.webp" alt="ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/living/rhine-river-relax-guide-cover-v2-480w.webp 480w, /assets/img/living/rhine-river-relax-guide-cover-v2-768w.webp 768w, /assets/img/living/rhine-river-relax-guide-cover-v2.webp 1200w" sizes="(max-width: 700px) 94vw, min(980px, 70vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}">
+          <span class="home-banner-copy"><strong>ライン川の休日</strong><small>古城とワインの風景をたどる</small></span>
+          <span class="home-banner-next" aria-hidden="true">›</span>
+        </a>
+    <!-- CONTENT:home-travel:end -->
+    </div>
+  </section>
+  <section class="home-section" id="learn-german" aria-labelledby="home-learn-title">
+    <div class="home-heading-row"><div class="home-section-title"><h2 id="home-learn-title"><a href="/germany/ja/learn-german/">ドイツ語・学び</a></h2><p>カフェ、病院、職場など、使いたい場面からフレーズを探せます。</p></div><a class="home-primary" href="/germany/ja/learn-german/">ドイツ語の学習ガイドを見る</a></div>
+    <div class="home-card-grid home-language-cards">
+      <!-- CONTENT:home-learn-german:start -->
+    <a class="home-card" href="/germany/ja/learn-german/cafe-restaurant-phrases/">
+          <span class="home-card-media"><img src="/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp" alt="ドイツの街角の明るいカフェで楽しむカプチーノ、ベリーのケーキとクロワッサン（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/cafe-restaurant-phrases-cover-v2-480w.webp 480w, /assets/img/learn-german/cafe-restaurant-phrases-cover-v2-768w.webp 768w, /assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>カフェで使えるドイツ語フレーズ</strong><small>注文からお会計まで、カフェでのやりとり。</small></span>
+        </a>
+    <a class="home-card" href="/germany/ja/learn-german/hospital-phrases/">
+          <span class="home-card-media"><img src="/assets/img/learn-german/hospital-phrases-cover-v2.webp" alt="明るい診察室で医師に症状を伝える日本人の患者（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/hospital-phrases-cover-v2-480w.webp 480w, /assets/img/learn-german/hospital-phrases-cover-v2-768w.webp 768w, /assets/img/learn-german/hospital-phrases-cover-v2.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>病院で使えるドイツ語フレーズ</strong><small>予約、受付、診察で症状を伝える表現。</small></span>
+        </a>
+    <a class="home-card" href="/germany/ja/learn-german/work-email-phrases/">
+          <span class="home-card-media"><img src="/assets/img/learn-german/work-email-phrases-cover-v2.webp" alt="ドイツの明るいオフィスでメール作成について相談する同僚（AI生成イメージ）" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/work-email-phrases-cover-v2-480w.webp 480w, /assets/img/learn-german/work-email-phrases-cover-v2-768w.webp 768w, /assets/img/learn-german/work-email-phrases-cover-v2.webp 1200w" sizes="(max-width: 700px) 46vw, min(440px, 31vw)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+          <span class="home-card-copy"><strong>職場のメールで使うドイツ語</strong><small>依頼・確認・日程調整に使える表現。</small></span>
+        </a>
+    <!-- CONTENT:home-learn-german:end -->
+    </div>
+    <nav class="portal3-chips home-study-links" aria-label="ドイツ語の学習メニュー"><a href="/germany/ja/learn-german/#phrase-library">実用フレーズ集</a><a href="/germany/ja/learn-german/#learning-routes">学習ルート</a><a href="/germany/ja/learn-german/#learning-resources">教材・リソース</a><a href="/germany/ja/learn-german/#original-web-tools">J-ConnectオリジナルWeb教材</a></nav>
+  </section>
+  <div class="home-services">
+    <section class="home-section" id="community">
+      <div class="home-section-title"><h2><a href="/germany/ja/community/">交流・掲示板</a></h2><p>ドイツ生活の質問や情報交換ができるコミュニティです。</p></div>
+      <div class="home-service-links"><a href="/germany/ja/community/">掲示板を見る</a><a href="/germany/ja/community/post/">投稿する</a></div>
+      <div id="homeCommunityMini" data-community-mini aria-live="polite">
+        <!-- PUBLIC-SNAPSHOT:home-community-mini:start -->
           <a class="portal3-mini portal3-community-mini" href="/germany/ja/community/posts/post_61853d2d-7545-4459-b666-eff428feb32b/" data-post-id="post_61853d2d-7545-4459-b666-eff428feb32b" data-public-snapshot-item="community">
             <span class="portal3-thumb thumb-office has-photo">
               <img src="/assets/img/placeholders/jconnect-default-card.webp" alt="現地在住の方へ：荷物の受け取り・日本への発送パートナー募集 のイメージ" width="62" height="52" sizes="62px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp">
@@ -257,92 +307,8 @@
             </span>
           </a>
 <!-- PUBLIC-SNAPSHOT:home-community-mini:end -->
-        </div>
-      </article>
-
-      <article class="portal3-panel">
-        <div class="portal3-panel-head">
-          <h2><a class="portal3-panel-title-link" href="/germany/ja/living/">おすすめコンテンツ</a></h2>
-        </div>
-
-        <!-- CONTENT:home-living:start -->
-        <a class="portal3-mini portal3-latest-mini" href="/germany/ja/living/germany-bread-guide/" data-home-latest-source="living">
-          <span class="portal3-thumb thumb-laptop has-photo"><img src="/assets/img/living/germany-bread-guide/bread-basket.webp" alt="小型パンや種入りパンなど、形と焼き色の異なるパンを盛ったかご" class="home-card-image" width="1200" height="800" srcset="/assets/img/living/germany-bread-guide/bread-basket-480w.webp 480w, /assets/img/living/germany-bread-guide/bread-basket-768w.webp 768w, /assets/img/living/germany-bread-guide/bread-basket.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <span class="portal3-latest-copy">
-            <span class="portal3-latest-meta"><em>生活</em><small class="portal3-latest-date">11月30日</small></span>
-            <strong>ドイツのパン図鑑｜定番12タイプの味・見分け方・楽しみ方</strong>
-          </span>
-        </a>
-
-        <a class="portal3-mini portal3-latest-mini" href="/germany/ja/events/dresden-striezelmarkt-2026-guide/" data-home-latest-source="events">
-          <span class="portal3-thumb thumb-office has-photo"><img src="/assets/img/events/dresden-striezelmarkt-2026-guide.webp" alt="2023年撮影のドレスデンのシュトリーツェルマルクトの実写真" class="home-card-image" width="1200" height="675" srcset="/assets/img/events/dresden-striezelmarkt-2026-guide-480w.webp 480w, /assets/img/events/dresden-striezelmarkt-2026-guide-768w.webp 768w, /assets/img/events/dresden-striezelmarkt-2026-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <span class="portal3-latest-copy">
-            <span class="portal3-latest-meta"><em>ニュース・イベント</em><small class="portal3-latest-date">12月1日</small></span>
-            <strong>ドレスデンのシュトリーツェルマルクト2026｜シュトレンの名を持つ、1434年からのクリスマス市</strong>
-          </span>
-        </a>
-
-        <a class="portal3-mini portal3-latest-mini" href="/germany/ja/learn-german/cafe-restaurant-phrases/" data-home-latest-source="learn-german">
-          <span class="portal3-thumb thumb-mountain has-photo"><img src="/assets/img/learn-german/cafe-restaurant-phrases.webp" alt="カフェのカウンターで飲み物を注文する客と店員を描いたAI生成イラスト" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/cafe-restaurant-phrases-480w.webp 480w, /assets/img/learn-german/cafe-restaurant-phrases-768w.webp 768w, /assets/img/learn-german/cafe-restaurant-phrases.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <span class="portal3-latest-copy">
-            <span class="portal3-latest-meta"><em>ドイツ語</em><small class="portal3-latest-date">11月30日</small></span>
-            <strong>カフェ・レストランで使うドイツ語｜注文・聞き返し・別会計のフレーズ</strong>
-          </span>
-        </a>
-        <!-- CONTENT:home-living:end -->
-</article>
-
-      <article class="portal3-panel">
-        <div class="portal3-panel-head">
-          <h2><a class="portal3-panel-title-link" href="/germany/ja/jobs/">求人ピックアップ</a></h2>
-          <a class="portal3-panel-more" href="/germany/ja/jobs/">求人一覧へ</a>
-        </div>
-
-        <div id="homeJobsMini" data-home-jobs-mini aria-live="polite">
-          <!-- PUBLIC-SNAPSHOT:home-jobs-mini:start -->
-          <a class="portal3-job-mini" href="/germany/ja/jobs/a/" data-job-id="a" data-public-snapshot-item="jobs">
-            <span class="portal3-job-icon">▦</span>
-            <span><strong>会計アシスタント（Japanese Desk）</strong><small>A社 (求人サンプル)・ハンブルク・給与額 41,000–48,000 EUR（支給期間は各求人で確認）・インターン</small></span>
-          </a>
-          <a class="portal3-job-mini" href="/germany/ja/jobs/b/" data-job-id="b" data-public-snapshot-item="jobs">
-            <span class="portal3-job-icon">▥</span>
-            <span><strong>物流オペレーション担当</strong><small>B社 (求人サンプル)・デュッセルドルフ・給与額 48,000–60,000 EUR（支給期間は各求人で確認）・正社員</small></span>
-          </a>
-          <a class="portal3-job-mini" href="/germany/ja/jobs/c/" data-job-id="c" data-public-snapshot-item="jobs">
-            <span class="portal3-job-icon">▣</span>
-            <span><strong>サポートエンジニア</strong><small>C社 (求人サンプル)・デュッセルドルフ・給与額 48,000–60,000 EUR（支給期間は各求人で確認）・正社員</small></span>
-          </a>
-          <a class="portal3-job-mini" href="/germany/ja/jobs/d/" data-job-id="d" data-public-snapshot-item="jobs">
-            <span class="portal3-job-icon">▤</span>
-            <span><strong>営業担当（食品）</strong><small>D社 (求人サンプル)・フランクフルト・給与額 50,000–65,000 EUR（支給期間は各求人で確認）・正社員</small></span>
-          </a>
-<!-- PUBLIC-SNAPSHOT:home-jobs-mini:end -->
-        </div>
-      </article>
-    </section>
-
-    <section class="portal3-section portal3-community" id="community">
-      <div class="portal3-section-head with-buttons">
-        <div>
-          <h2><a class="portal3-section-title-link" href="/germany/ja/community/" aria-label="交流・掲示板をもっと見る"><span>①</span>交流・掲示板</a></h2>
-          <p>売買・譲渡、質問、友達募集、レッスンなど、投稿をカテゴリから探せます。</p>
-        </div>
-        <div class="portal3-section-buttons">
-          <a href="/germany/ja/community/post/">投稿する</a>
-          <a href="/germany/ja/community/" aria-label="交流・掲示板をもっと見る">もっと見る</a>
-        </div>
       </div>
-
-      <div class="portal3-chips">
-        <a href="/germany/ja/community/">売ります</a>
-        <a href="/germany/ja/community/">買います</a>
-        <a href="/germany/ja/community/">譲ります</a>
-        <a href="/germany/ja/community/">探しています</a>
-        <a href="/germany/ja/community/">友達募集</a>
-        <a href="/germany/ja/community/">質問</a>
-      </div>
-
-      <div class="portal3-card-row" id="homeCommunityCards" data-community-posts aria-live="polite">
+      <div id="homeCommunityCards" data-community-posts aria-live="polite">
         <!-- PUBLIC-SNAPSHOT:home-community-cards:start -->
         <a class="portal3-card" href="/germany/ja/community/posts/post_61853d2d-7545-4459-b666-eff428feb32b/" data-post-id="post_61853d2d-7545-4459-b666-eff428feb32b" data-public-snapshot-item="community">
           <span class="portal3-card-img img-doc has-photo">
@@ -387,88 +353,30 @@
 <!-- PUBLIC-SNAPSHOT:home-community-cards:end -->
       </div>
     </section>
-
-    <section class="portal3-section portal3-living" id="living">
-      <div class="portal3-section-head portal3-section-head--with-navigation">
-        <div>
-          <h2><a class="portal3-section-title-link" href="/germany/ja/living/" aria-label="生活・手続きの記事をもっと見る"><span>②</span>生活・手続き</a></h2>
-          <p>ドイツでの暮らしに必要な手続きから、医療・住まい・食・観光まで幅広くカバー。</p>
-        </div>
-        <div class="portal3-section-navigation">
-          <div class="portal3-chips green">
-            <a href="/germany/ja/living/#procedures">制度・手続き</a>
-            <a href="/germany/ja/living/#travel">観光</a>
-            <a href="/germany/ja/living/#columns">コラム</a>
-          </div>
-          <a class="portal3-section-more" href="/germany/ja/living/" aria-label="生活・手続きの記事をもっと見る">もっと見る</a>
-        </div>
+    <section class="home-section" id="jobs">
+      <div class="home-section-title"><h2><a href="/germany/ja/jobs/">仕事・求人</a></h2><p>ドイツの求人と、応募に役立つ情報をまとめています。</p></div>
+      <div class="home-service-links"><a href="/germany/ja/jobs/">求人を探す</a><a href="/germany/ja/jobs/guide/">転職・応募ガイド</a><a href="/germany/ja/jobs/posting/">求人を掲載する</a></div>
+      <div id="homeJobsMini" data-home-jobs-mini aria-live="polite">
+        <!-- PUBLIC-SNAPSHOT:home-jobs-mini:start -->
+          <a class="portal3-job-mini" href="/germany/ja/jobs/a/" data-job-id="a" data-public-snapshot-item="jobs">
+            <span class="portal3-job-icon">▦</span>
+            <span><strong>会計アシスタント（Japanese Desk）</strong><small>A社 (求人サンプル)・ハンブルク・給与額 41,000–48,000 EUR（支給期間は各求人で確認）・インターン</small></span>
+          </a>
+          <a class="portal3-job-mini" href="/germany/ja/jobs/b/" data-job-id="b" data-public-snapshot-item="jobs">
+            <span class="portal3-job-icon">▥</span>
+            <span><strong>物流オペレーション担当</strong><small>B社 (求人サンプル)・デュッセルドルフ・給与額 48,000–60,000 EUR（支給期間は各求人で確認）・正社員</small></span>
+          </a>
+          <a class="portal3-job-mini" href="/germany/ja/jobs/c/" data-job-id="c" data-public-snapshot-item="jobs">
+            <span class="portal3-job-icon">▣</span>
+            <span><strong>サポートエンジニア</strong><small>C社 (求人サンプル)・デュッセルドルフ・給与額 48,000–60,000 EUR（支給期間は各求人で確認）・正社員</small></span>
+          </a>
+          <a class="portal3-job-mini" href="/germany/ja/jobs/d/" data-job-id="d" data-public-snapshot-item="jobs">
+            <span class="portal3-job-icon">▤</span>
+            <span><strong>営業担当（食品）</strong><small>D社 (求人サンプル)・フランクフルト・給与額 50,000–65,000 EUR（支給期間は各求人で確認）・正社員</small></span>
+          </a>
+<!-- PUBLIC-SNAPSHOT:home-jobs-mini:end -->
       </div>
-
-      <nav class="portal3-purpose" aria-label="目的から探す">
-        <strong>目的から探す</strong>
-        <div class="portal3-chips green">
-          <a href="/germany/ja/living/routes/new-arrival/">着いたばかり</a>
-          <a href="/germany/ja/living/routes/housing/">住まい</a>
-          <a href="/germany/ja/living/routes/family/">家族・子育て</a>
-          <a href="/germany/ja/living/routes/work/">仕事</a>
-          <a href="/germany/ja/living/routes/health/">医療・健康</a>
-          <a href="/germany/ja/living/routes/money/">お金・税金</a>
-          <a href="/germany/ja/living/routes/return/">本帰国</a>
-        </div>
-      </nav>
-
-      <div class="portal3-card-row">
-        <a class="portal3-card" href="/germany/ja/living/germany-bread-guide/">
-          <span class="portal3-card-img has-photo"><img src="/assets/img/living/germany-bread-guide/bread-basket.webp" alt="小型パンや種入りパンなど、形と焼き色の異なるパンを盛ったかご" class="home-card-image" width="1200" height="800" srcset="/assets/img/living/germany-bread-guide/bread-basket-480w.webp 480w, /assets/img/living/germany-bread-guide/bread-basket-768w.webp 768w, /assets/img/living/germany-bread-guide/bread-basket.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>ドイツのパン図鑑｜定番12タイプの味・見分け方・楽しみ方</strong>
-          <small>暮らし・買い物</small>
-        </a>
-
-        <a class="portal3-card" href="/germany/ja/living/duesseldorf-city-guide/">
-          <span class="portal3-card-img has-photo"><img src="/assets/img/living/duesseldorf-city-guide.webp" alt="デュッセルドルフ観光ガイドの記事イメージ" class="home-card-image" width="1440" height="810" srcset="/assets/img/living/duesseldorf-city-guide-480w.webp 480w, /assets/img/living/duesseldorf-city-guide-768w.webp 768w, /assets/img/living/duesseldorf-city-guide.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方</strong>
-          <small>観光</small>
-        </a>
-
-        <a class="portal3-card" href="/germany/ja/living/cologne-city-guide/">
-          <span class="portal3-card-img has-photo"><img src="/assets/img/living/cologne-city-guide.webp" alt="ケルン観光ガイドの記事イメージ" class="home-card-image" width="1440" height="810" srcset="/assets/img/living/cologne-city-guide-480w.webp 480w, /assets/img/living/cologne-city-guide-768w.webp 768w, /assets/img/living/cologne-city-guide.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>ケルン観光ガイド｜大聖堂・旧市街・ライン川から街を読む</strong>
-          <small>観光</small>
-        </a>
-
-        <a class="portal3-card" href="/germany/ja/living/aachen-day-trip/">
-          <span class="portal3-card-img has-photo"><img src="/assets/img/living/aachen-day-trip.webp" alt="アーヘン日帰り旅行の記事イメージ" class="home-card-image" width="1200" height="675" srcset="/assets/img/living/aachen-day-trip-480w.webp 480w, /assets/img/living/aachen-day-trip-768w.webp 768w, /assets/img/living/aachen-day-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>アーヘン日帰り観光｜皇帝の都の歴史と名物菓子を味わう</strong>
-          <small>観光</small>
-        </a>
-
-        <a class="portal3-card" href="/germany/ja/living/rhine-river-relax-guide/">
-          <span class="portal3-card-img has-photo"><img src="/assets/img/living/rhine-river-relax-guide.webp" alt="ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる のイメージ" class="home-card-image" width="1200" height="675" srcset="/assets/img/living/rhine-river-relax-guide-480w.webp 480w, /assets/img/living/rhine-river-relax-guide-768w.webp 768w, /assets/img/living/rhine-river-relax-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる</strong>
-          <small>観光</small>
-        </a>
-</div>
-    </section>
-
-    <section class="portal3-section portal3-jobs" id="jobs">
-      <div class="portal3-section-head with-buttons">
-        <div>
-          <h2><a class="portal3-section-title-link" href="/germany/ja/jobs/" aria-label="仕事・求人をもっと見る"><span>③</span>仕事・求人</a></h2>
-          <p>ドイツの求人情報と、転職・応募準備に役立つ情報を掲載しています。</p>
-        </div>
-        <div class="portal3-section-buttons">
-          <a href="/germany/ja/jobs/" aria-label="求人を探す（仕事・求人をもっと見る）">求人を探す</a>
-          <a href="/germany/ja/jobs/posting/">求人を掲載する</a>
-        </div>
-      </div>
-
-      <div class="portal3-chips blue">
-        <a href="/germany/ja/jobs/guide/">転職ガイド</a>
-        <a href="/germany/ja/jobs/guide/">履歴書</a>
-        <a href="/germany/ja/jobs/guide/">面接</a>
-      </div>
-
-      <div class="portal3-job-row" id="homeJobsCards" data-home-jobs aria-live="polite">
+      <div id="homeJobsCards" data-home-jobs aria-live="polite">
         <!-- PUBLIC-SNAPSHOT:home-jobs-cards:start -->
         <a class="portal3-job-card" href="/germany/ja/jobs/a/" data-job-id="a" data-public-snapshot-item="jobs">
           <span class="portal3-job-icon">▦</span>
@@ -500,111 +408,29 @@
         </a>
 <!-- PUBLIC-SNAPSHOT:home-jobs-cards:end -->
       </div>
-      <p class="portal3-trust-note portal3-trust-note-after">掲載情報は掲載元の提供内容です。応募前に雇用条件、ビザ要件、連絡先をご確認ください。</p>
-    </section>
-
-    <section class="portal3-section portal3-news" id="news-events">
-      <div class="portal3-section-head">
-        <div>
-          <h2><a class="portal3-section-title-link" href="/germany/ja/events/" aria-label="ニュース・イベントをもっと見る"><span>④</span>ニュース・イベント</a></h2>
-          <p>制度や地域情報は、公式情報とあわせて確認できる形で整理しています。</p>
-        </div>
-        <a href="/germany/ja/events/" aria-label="ニュース・イベントをもっと見る">もっと見る</a>
-      </div>
-
-      <div class="portal3-news-grid">
-        <article class="portal3-news-list">
-  <h3><a class="portal3-content-heading-link" href="/germany/ja/events/#news">ニュース <span aria-hidden="true">›</span></a></h3>
-  <a href="/germany/ja/events/news/germany-january-2027-changes/"><span>【2027年1月から】ドイツで何が変わる？ 最低賃金・ドイツチケット・社会保険・児童手当まとめ</span><small>11月29日・お金・税金</small></a>
-  <a href="/germany/ja/events/news/rundfunkbeitrag-meldedatenabgleich-2026/"><span>ドイツの放送負担金2026｜住民データ照合・12月中旬からの確認書面</span><small>11月22日・住まい</small></a>
-  <a href="/germany/ja/events/news/euro-7-germany-2026/"><span>Euro 7は2026年11月29日から新しい車種の型式認証に適用｜ドイツで車を買う人向け</span><small>11月22日・交通・車</small></a>
-</article>
-
-        <div class="portal3-event-panel">
-          <h3><a class="portal3-content-heading-link" href="/germany/ja/events/#events">イベント <span aria-hidden="true">›</span></a></h3>
-          <div class="portal3-event-row">
-          <!-- CONTENT:home-events:start -->
-          <a class="portal3-event-card" href="/germany/ja/events/christmas-markets-duesseldorf/">
-            <span class="event-date"><b>開催中</b><strong>12/1</strong><small>2026</small></span>
-            <span class="event-img img-japan-day has-photo"><img src="/assets/img/events/christmas-markets-duesseldorf.webp" alt="デュッセルドルフ市庁舎前のクリスマスマーケットの夜景" class="home-card-image" width="1024" height="658" srcset="/assets/img/events/christmas-markets-duesseldorf-480w.webp 480w, /assets/img/events/christmas-markets-duesseldorf-768w.webp 768w, /assets/img/events/christmas-markets-duesseldorf.webp 1024w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-            <strong>デュッセルドルフ クリスマスマーケット2026｜11月19日〜12月30日・営業時間・休業日</strong>
-            <small>デュッセルドルフ</small>
-            <em>季節行事</em>
-          </a>
-
-          <a class="portal3-event-card" href="/germany/ja/events/cologne-christmas-markets-2026-guide/">
-            <span class="event-date"><b>開催中</b><strong>12/1</strong><small>2026</small></span>
-            <span class="event-img img-market has-photo"><img src="/assets/img/events/cologne-christmas-markets-2026-guide.webp" alt="2011年撮影のケルン大聖堂前クリスマスマーケットの実写真" class="home-card-image" width="1200" height="675" srcset="/assets/img/events/cologne-christmas-markets-2026-guide-480w.webp 480w, /assets/img/events/cologne-christmas-markets-2026-guide-768w.webp 768w, /assets/img/events/cologne-christmas-markets-2026-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-            <strong>ケルン クリスマスマーケット2026｜日程・営業時間・大聖堂前と旧市街</strong>
-            <small>ケルン</small>
-            <em>季節行事</em>
-          </a>
-
-          <a class="portal3-event-card" href="/germany/ja/events/aachen-christmas-market-2026-guide/">
-            <span class="event-date"><b>開催中</b><strong>12/1</strong><small>2026</small></span>
-            <span class="event-img img-movie has-photo"><img src="/assets/img/events/aachen-christmas-market-2026-guide.webp" alt="2008年撮影のアーヘンのクリスマスマーケットの実写真" class="home-card-image" width="1200" height="675" srcset="/assets/img/events/aachen-christmas-market-2026-guide-480w.webp 480w, /assets/img/events/aachen-christmas-market-2026-guide-768w.webp 768w, /assets/img/events/aachen-christmas-market-2026-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-            <strong>アーヘン・クリスマスマーケット2026｜カール大帝の都で、プリンテンの香りに包まれる</strong>
-            <small>アーヘン</small>
-            <em>季節行事</em>
-          </a>
-          <!-- CONTENT:home-events:end -->
-</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="portal3-section portal3-learn" id="learn-german">
-      <div class="portal3-section-head portal3-section-head--with-navigation">
-        <div>
-          <h2><a class="portal3-section-title-link" href="/germany/ja/learn-german/" aria-label="ドイツ語・学びをもっと見る"><span>⑤</span>ドイツ語・学び</a></h2>
-          <p>日常生活・役所・病院・仕事で使えるドイツ語を、楽しく効率的に学ぼう。</p>
-        </div>
-        <div class="portal3-section-navigation">
-          <div class="portal3-chips purple">
-            <a href="/germany/ja/learn-german/#phrase-library">実用フレーズ集</a>
-            <a href="/germany/ja/learn-german/#learning-routes">学習ルート</a>
-            <a href="/germany/ja/learn-german/#learning-resources">教材・リソース</a>
-            <a href="/germany/ja/learn-german/#original-web-tools">J-ConnectオリジナルWeb教材</a>
-          </div>
-          <a class="portal3-section-more" href="/germany/ja/learn-german/" aria-label="ドイツ語・学びをもっと見る">もっと見る</a>
-        </div>
-      </div>
-
-      <div class="portal3-learn-row">
-        <!-- CONTENT:home-learn-german:start -->
-        <a class="portal3-card" href="/germany/ja/learn-german/cafe-restaurant-phrases/">
-          <span class="portal3-card-img img-study has-photo"><img src="/assets/img/learn-german/cafe-restaurant-phrases.webp" alt="カフェのカウンターで飲み物を注文する客と店員を描いたAI生成イラスト" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/cafe-restaurant-phrases-480w.webp 480w, /assets/img/learn-german/cafe-restaurant-phrases-768w.webp 768w, /assets/img/learn-german/cafe-restaurant-phrases.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>カフェ・レストランで使うドイツ語｜注文・聞き返し・別会計のフレーズ</strong>
-          <small>カフェ・レストラン</small>
-        </a>
-
-        <a class="portal3-card" href="/germany/ja/learn-german/christmas-new-year-greetings/">
-          <span class="portal3-card-img img-study has-photo"><img src="/assets/img/learn-german/christmas-new-year-greetings.webp" alt="クリスマスの飾りがある机でドイツ語のグリーティングカードを書く人のAI生成イメージ" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/christmas-new-year-greetings-480w.webp 480w, /assets/img/learn-german/christmas-new-year-greetings-768w.webp 768w, /assets/img/learn-german/christmas-new-year-greetings.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>クリスマス・年末年始のドイツ語あいさつ｜カード・メール・職場で使う言い方と返し方</strong>
-          <small>クリスマス・年末年始</small>
-        </a>
-
-        <a class="portal3-card" href="/germany/ja/learn-german/appointment-phrase/">
-          <span class="portal3-card-img img-office has-photo"><img src="/assets/img/learn-german/appointment-phrase.webp" alt="カレンダーを確認しながら電話で予約する女性" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/appointment-phrase-480w.webp 480w, /assets/img/learn-german/appointment-phrase-768w.webp 768w, /assets/img/learn-german/appointment-phrase.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>予約のドイツ語フレーズ｜電話・メールで予約・変更・キャンセルする</strong>
-          <small>予約・電話</small>
-        </a>
-
-        <a class="portal3-card" href="/germany/ja/learn-german/auslaenderbehoerde-residence-phrases/">
-          <span class="portal3-card-img img-study has-photo"><img src="/assets/img/learn-german/auslaenderbehoerde-residence-phrases.webp" alt="外国人局の窓口でパスポートと滞在許可申請書を確認しながら話す様子" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/auslaenderbehoerde-residence-phrases-480w.webp 480w, /assets/img/learn-german/auslaenderbehoerde-residence-phrases-768w.webp 768w, /assets/img/learn-german/auslaenderbehoerde-residence-phrases.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>外国人局で使うドイツ語｜滞在許可・更新・Fiktionsbescheinigungのフレーズ</strong>
-          <small>外国人局・滞在許可</small>
-        </a>
-
-        <a class="portal3-card" href="/germany/ja/learn-german/pharmacy-prescription-phrases/">
-          <span class="portal3-card-img img-study has-photo"><img src="/assets/img/learn-german/pharmacy-prescription-phrases.webp" alt="ドイツの薬局で電子健康保険証を提示し薬剤師から薬の説明を受ける様子" class="home-card-image" width="1200" height="675" srcset="/assets/img/learn-german/pharmacy-prescription-phrases-480w.webp 480w, /assets/img/learn-german/pharmacy-prescription-phrases-768w.webp 768w, /assets/img/learn-german/pharmacy-prescription-phrases.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
-          <strong>薬局・処方箋で使うドイツ語｜E-Rezept・在庫・服用方法のフレーズ</strong>
-          <small>薬局・処方箋</small>
-        </a>
-        <!-- CONTENT:home-learn-german:end -->
-</div>
+      <p class="home-trust">掲載情報は掲載元の提供内容です。応募前に雇用条件、ビザ要件、連絡先をご確認ください。</p>
     </section>
   </div>
+  <section class="home-section home-ai"><div class="home-section-title"><h2><a href="/germany/ja/tools/">AIツール</a></h2><p>手紙の読み解き、ドイツ語のメール作成、会話練習をサポートします。</p></div><a class="home-primary" href="/germany/ja/tools/">AIツールを使う</a></section>
+  <details class="home-credits"><summary>写真・画像について</summary>
+    <!-- CONTENT:home-credits:start -->
+    <ul>
+    <li><strong>ケルンのクリスマスマーケット</strong>　<span class="article-photo-credit">出典：<a href="https://commons.wikimedia.org/wiki/File:Christmas_market_-_Cologne,_Germany_-_DSC00428.jpg">Wikimedia Commons</a> ／ 作者：Daderot ／ 利用条件：<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a> ／ 加工：トリミング・縮小・WebP変換。</span></li>
+    <li><strong>ライン川の休日</strong>　画像：J-Connect編集部。ライン川中流域の文化景観を題材にしたAI生成の編集イメージ。特定の城や町の実景ではありません。</li>
+    <li><strong>ドイツのパン図鑑</strong>　画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。</li>
+    <li><strong>ドレスデンのクリスマスマーケット</strong>　<span class="article-photo-credit">出典：<a href="https://commons.wikimedia.org/wiki/File:Dresden%2C_Striezelmarkt_--_2023_--_9362.jpg">Wikimedia Commons</a> ／ 作者：Dietmar Rabich ／ 利用条件：<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> ／ 加工：横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）</span></li>
+    <li><strong>【2027年1月から】ドイツで何が変わる？ 最低賃金・ドイツチケット・社会保険・児童手当まとめ</strong>　画像：J-Connect編集部。2027年の暮らしに関わる制度変更を題材にしたAI生成の編集イメージ。実際の交通機関や制度を示すものではありません。</li>
+    <li><strong>ドイツの放送負担金2026｜住民データ照合・12月中旬からの確認書面</strong>　画像：J-Connect編集部。放送負担金の通知を確認する場面のAI生成の編集イメージ。実際の通知書を再現したものではありません。</li>
+    <li><strong>Euro 7は2026年11月29日から新しい車種の型式認証に適用｜ドイツで車を買う人向け</strong>　画像：J-Connect編集部。自動車を題材にしたAI生成の編集イメージ。特定の車種のEuro 7適合や認証を示すものではありません。</li>
+    <li><strong>住民登録（Anmeldung）の手続き</strong>　画像：J-Connect編集部。住民登録の窓口手続きを描いたAI生成の編集イメージ。実在の人物・施設・書類を記録したものではありません。</li>
+    <li><strong>ドイツの健康保険と加入の流れ</strong>　画像：J-Connect編集部。健康保険証を使う場面のAI生成の編集イメージ。実在の人物・施設・保険証を記録したものではありません。</li>
+    <li><strong>NRWでKitaと保育ママを探す</strong>　画像：J-Connect編集部。保育施設での遊びを描いたAI生成の編集イメージ。実在の子ども・人物・施設を撮影したものではありません。</li>
+    <li><strong>カフェで使えるドイツ語フレーズ</strong>　画像：J-Connect編集部。ドイツのカフェ文化を描いたAI生成の編集イメージ。実在の人物や店舗、商品を撮影したものではありません。</li>
+    <li><strong>病院で使えるドイツ語フレーズ</strong>　画像：J-Connect編集部。診察での会話を描いたAI生成の編集イメージ。実在の人物や医療施設を撮影したものではありません。</li>
+    <li><strong>職場のメールで使うドイツ語</strong>　画像：J-Connect編集部。職場でのメール作成を描いたAI生成の編集イメージ。実在の人物や企業、画面を記録したものではありません。</li>
+    </ul>
+    <!-- CONTENT:home-credits:end -->
+  </details>
 </main>
 
 <!-- LAYOUT:ja-footer:start -->
@@ -1012,7 +838,7 @@
   })();
 </script>
 <script src="/assets/js/main.js"></script>
-<script src="/assets/js/jc-chat-widget.js?v=20261116m" defer></script>
+<script src="/assets/js/jc-chat-widget.js?v=20261202a" defer></script>
 
 </body>
 </html>

@@ -12,8 +12,8 @@ updated_at: "2026-11-06"
 last_verified: "2026-11-06"
 next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/health-insurance-guide/"
-image_url: "/assets/images/living/german-clinic-reception-editorial-v1.webp"
-image_alt: "ドイツの診療所で保険と受診について受付に確認するイメージ"
+image_url: "/assets/img/living/health-insurance-guide-cover-v2.webp"
+image_alt: "明るい診療所の受付で保険証を提示する日本人の住民（AI生成イメージ）"
 related_articles: ["germany-first-30-days","anmeldung-guide","doctor-appointment-germany","residence-permit-renewal-germany","pregnancy-birth-germany","epa-guide-germany"]
 official_sources:
   - title: "連邦保健省：公的医療保険の加入者・2026年の基準"
@@ -26,7 +26,7 @@ official_sources:
     url: "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle"
   - title: "連邦健康情報ポータル：ePAの管理とアクセス"
     url: "https://gesund.bund.de/wie-verwalte-ich-meine-epa"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "画像：J-Connect編集部。健康保険証を使う場面のAI生成の編集イメージ。実在の人物・施設・保険証を記録したものではありません。"
 ---
 
 # ドイツの健康保険｜公的保険と民間保険をどう選ぶか

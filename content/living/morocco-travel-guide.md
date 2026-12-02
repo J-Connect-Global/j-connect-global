@@ -1,0 +1,143 @@
+---
+id: "T031"
+title: "ドイツからのモロッコ旅行ガイド｜マラケシュ・フェズ・砂漠を無理なく選ぶ"
+slug: "morocco-travel-guide"
+category: "観光"
+guide_scope: "country"
+tags: ["モロッコ", "ドイツ発旅行", "海外旅行", "文化"]
+summary: "ドイツからモロッコへ。マラケシュ、歴史都市、アトラス、砂漠の距離感、日数と予算、交通、タジンなどの食文化、入国条件と安全を写真で紹介します。"
+status: "published"
+published: true
+published_at: "2026-12-02"
+updated_at: "2026-12-02"
+last_verified: "2026-12-02"
+next_review: "2027-01-02"
+canonical_url: "/germany/ja/living/morocco-travel-guide/"
+image: "/assets/images/living/morocco-editorial-018.webp"
+image_alt: "丘の斜面に重なる土色の城塞集落"
+image_caption: "アイット・ベン・ハドゥの集落を望む景観（2024年撮影）｜J-Connect編集部撮影"
+related_articles: ["egypt-travel-guide", "turkey-travel-guide", "duesseldorf-weekend-trips"]
+official_sources:
+  - title: "日本外務省（2026年12月2日確認）"
+    url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_124.html"
+  - title: "ドイツ外務省（2026年12月2日確認）"
+    url: "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080"
+  - title: "Eurowings（2026年12月2日確認）"
+    url: "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/DUS/nach/MA/RAK.html"
+  - title: "観光局マラケシュ（2026年12月2日確認）"
+    url: "https://www.visitmorocco.com/en/travel/marrakesh"
+  - title: "観光局フェズ（2026年12月2日確認）"
+    url: "https://www.visitmorocco.com/en/travel/fez"
+  - title: "食文化（2026年12月2日確認）"
+    url: "https://www.visitmorocco.com/en/travel-info/food-drinks"
+  - title: "ONCF（2026年12月2日確認）"
+    url: "https://www.oncf-voyages.ma/media/static/ar/images/Marrakech-fes.pdf"
+  - title: "独モロッコ関係（2026年12月2日確認）"
+    url: "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/bilaterale-beziehungen/224064"
+---
+
+# ドイツからのモロッコ旅行ガイド｜マラケシュ・フェズ・砂漠を無理なく選ぶ
+モロッコ旅行の最初の判断は、街と食を楽しむ短期旅行か、山と砂漠を含む周遊かです。4〜5日ならマラケシュまたはフェズを中心に、二都市と移動を含めるなら7〜9日を目安にすると、旧市街で過ごす時間を確保できます。砂漠を加える場合は、地図上の距離だけでなく山道と移動時間を確認しましょう。
+
+
+## 位置関係と基本ルート
+
+掲載写真は編集部が過去に撮影した記録です。施設・道路・景観の現況とは異なる場合があります。
+
+この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
+
+![主な拠点の位置関係](/assets/images/living/morocco-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+## ドイツからの便と空港
+
+マラケシュ・メナラ空港（RAK）は南部の旅、フェズ・サイス空港（FEZ）は古都周辺、カサブランカ・ムハンマド5世空港（CMN）は広域の接続を考える際の玄関口です。Eurowingsはデュッセルドルフ〜マラケシュの販売案内を掲載していますが、確認時のページには直行頻度の表示に不整合があり、週何便と固定して紹介できません。希望日の検索結果で直行・乗継、運航会社、預け荷物を確認してください。
+
+往復空港を一つに固定すると、最後に長距離で戻る旅程になりがちです。マラケシュ着・別都市発の周遊券が取れるかを調べ、追加航空運賃と戻る交通費・宿泊費を比べます。NRWの空港名ではデュッセルドルフ（DUS）とヴェーツェ（NRN）を取り違えないことも大切です。
+
+## マラケシュ｜旧市街の中庭と広場
+
+赤みを帯びた壁、スークの路地、ジャマ・エル・フナ広場が街の印象をつくります。中庭を持つリヤドは建築を身近に感じられる宿泊形式ですが、車が入口まで入れない場合もあるため、最初の到着時の迎えを宿へ確認します。写真映えだけで宿を選ばず、夜の帰路、階段、空調も比べましょう。[マラケシュ旧市街](https://www.google.com/maps/search/?api=1&query=Medina+Marrakech)・[ジャマ・エル・フナ](https://www.google.com/maps/search/?api=1&query=Jemaa+el-Fnaa)
+
+広場や市場では、人を撮る前に了承を得ます。「案内は無料」と声を掛けられても、ついていく必要はありません。道が分からなくなったときは、宿に連絡するか、信頼できる店・施設で確認する方が落ち着いて判断できます。
+
+## フェズ｜職人の町をゆっくり読む
+
+フェズのメディナには、狭い路地、工房、商店が集まり、暮らしと仕事が隣り合っています。入口となるブー・ジュルード門やネジャーリン博物館を位置の手がかりにすると、単に歩き回るより街を理解しやすくなります。宗教施設は外観を見られても入場できるとは限らないため、現地の規則を確認します。[ブー・ジュルード門](https://www.google.com/maps/search/?api=1&query=Bab+Bou+Jeloud+Fes)・[ネジャーリン博物館](https://www.google.com/maps/search/?api=1&query=Nejjarine+Museum+Fes)
+
+革の染色場などは作業の場所でもあります。見学・写真・販売の条件を先に確かめ、働く人を展示物のように扱わない配慮が必要です。古い建物の段差が多いので、歩きやすい靴と休憩場所も計画に入れましょう。
+
+## 山と砂漠｜短い旅行に無理に加えない
+
+メルズーガ周辺の砂丘とマラケシュ近郊の景観は、距離も旅行内容も異なります。「砂漠ツアー」という名前だけで選ばず、訪れる地点、毎日の車内時間、宿の暖房・トイレ、車両、送迎地点を照合してください。[メルズーガ](https://www.google.com/maps/search/?api=1&query=Merzouga+Morocco)
+
+ドイツ外務省はアルジェリア国境周辺と西サハラへの旅行を強く控えるよう案内し、山岳・砂漠の活動には登録された土地勘のあるガイドとグループを勧めています。自由な単独オフロード走行は旅程に含めません。冬の山越え、雨による道路状況、朝晩の寒暖差も確認します。
+
+![乾燥した山々と斜面を曲がる舗装道路](/assets/images/living/morocco-editorial-014.webp "モロッコの山岳道路（2024年撮影）（撮影：J-Connect編集部）")
+
+![川と橋の向こうに広がる土色の家並み](/assets/images/living/morocco-editorial-023.webp "アイット・ベン・ハドゥ周辺の川と集落（2024年撮影）（撮影：J-Connect編集部）")
+
+![赤い岩山の麓に広がるヤシの緑](/assets/images/living/morocco-editorial-031.webp "モロッコの岩山とヤシ林（2024年撮影）（撮影：J-Connect編集部）")
+
+![青空の下に波打つ砂丘と車輪の跡](/assets/images/living/morocco-editorial-035.webp "モロッコの砂丘の風景（2024年撮影）（撮影：J-Connect編集部）")
+
+![斜光に照らされた砂丘の尾根と足跡](/assets/images/living/morocco-editorial-067.webp "夕方の砂丘の尾根。モロッコで撮影（2024年撮影）（撮影：J-Connect編集部）")
+
+![夕日に染まる砂丘と遠くまで続く砂漠](/assets/images/living/morocco-editorial-077.webp "モロッコの砂丘から見た夕景（2024年撮影）（撮影：J-Connect編集部）")
+
+## 食文化を旅のテーマにする
+
+タジンは器の印象だけでなく、肉・野菜・果物や香辛料の組み合わせを楽しむ料理です。クスクスは地域や家庭によって具材が異なり、ハリラは豆やトマトなどを使うスープ。パスティラでは甘さと塩味の組み合わせ、マラケシュのタンジアでは壺を使った調理に注目できます。ミントティーも人を迎える文化と結びついています。
+
+料理名が同じでも内容は店によって違うので、ナッツ、乳製品、卵、肉の種類は注文時に確認します。メニューに写真がなくても、具材と調理法を一つずつ尋ねる方が、自分に合う食事を選びやすくなります。
+
+![魚料理と肉・野菜の串焼きを盛った皿](/assets/images/living/morocco-editorial-011.webp "モロッコで撮影した魚料理と串焼きの食卓（2024年撮影）（撮影：J-Connect編集部）")
+
+![トマト色のソースと卵が入った土鍋料理](/assets/images/living/morocco-editorial-017.webp "モロッコで撮影したタジン鍋の料理（2024年撮影）（撮影：J-Connect編集部）")
+
+![鶏肉とレモンを盛ったタジン鍋](/assets/images/living/morocco-editorial-030.webp "モロッコで撮影した鶏肉のタジン料理（2024年撮影）（撮影：J-Connect編集部）")
+
+## 日数・季節・鉄道と予算
+
+| 日数 | 組み方の例 | 判断のポイント |
+| --- | --- | --- |
+| 4〜5日 | マラケシュ連泊 | 広場・市場・建築・食事を中心にする |
+| 7〜9日 | マラケシュ＋フェズ、途中で移動日 | 毎日観光する前提にしない |
+| 10日以上 | 二都市＋ガイド付き山・砂漠 | 移動日と悪天候の余白を確保 |
+
+観光局はマラケシュとフェズの街歩きに3〜5月・9〜11月を案内しています。夏の内陸は暑く、冬も朝晩には防寒が必要です。ONCFの公式時刻表にはマラケシュ〜カサブランカ〜ラバト〜フェズの列車が掲載されているので、鉄道沿いの都市を組み合わせると旅程を整理しやすくなります。実際のダイヤは乗車日で検索してください。
+
+2人・5泊の予算作例として、航空券1人300€、1室90€×5泊、食事1人25€×6日、移動・入場250€を置くと計1,600€です。実売価格の平均ではありません。砂漠ツアー、空港送迎、ガイド、保険は契約内容に応じて追加し、現地払いと前払いを分けて管理しましょう。
+
+![夜の川沿いに続く街灯と遊歩道](/assets/images/living/morocco-editorial-137.webp "モロッコの水辺の夕景（2024年撮影）（撮影：J-Connect編集部）")
+
+## 入国条件とドイツとの関係
+
+日本国籍の90日以内の短期滞在は査証不要と日本外務省が案内しています。旅券の有効期間、復路とドイツへ戻るための書類を確認してください。ドローンの個人持込みは禁止とされているため、撮影目的でも持参しません。
+
+ドイツとの関係では、産業・職業教育、気候・エネルギー、大学交流、文化財保存が重要です。観光の裏側にある雇用や水・エネルギーにも目を向けると、旧市街と現代の産業が同じ国でどう結びついているかを理解する助けになります。
+
+## 写真で見る風景と暮らし
+
+![コウノトリが巣を構える装飾的な塔](/assets/images/living/morocco-editorial-108.webp "モロッコで撮影した塔とコウノトリ（2024年撮影）（撮影：J-Connect編集部）")
+
+![木々に囲まれた石積みの遺跡](/assets/images/living/morocco-editorial-120.webp "モロッコで撮影した遺跡の石積み（2024年撮影）（撮影：J-Connect編集部）")
+
+## 公式情報・確認日
+
+以下は2026年12月2日確認。
+- [日本外務省](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_124.html)
+- [ドイツ外務省](https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080)
+- [Eurowings](https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/DUS/nach/MA/RAK.html)
+- [観光局マラケシュ](https://www.visitmorocco.com/en/travel/marrakesh)
+- [観光局フェズ](https://www.visitmorocco.com/en/travel/fez)
+- [食文化](https://www.visitmorocco.com/en/travel-info/food-drinks)
+- [ONCF](https://www.oncf-voyages.ma/media/static/ar/images/Marrakech-fes.pdf)
+- [独モロッコ関係](https://www.auswaertiges-amt.de/de/service/laender/marokko-node/bilaterale-beziehungen/224064)
+
+## まとめ
+
+**確認手順**：予約前と出発直前に、日本外務省の危険情報の対象地域と更新日を確認し、予定ルートと照合してください。入国条件は日本旅券向けの案内で確認し、国籍の異なる同行者は各自の条件を調べます。
+
+**確認手順**：航空会社の公式予約画面で、旅行日・実際の運航会社・乗継時間・受託手荷物を確認します。現地宿と交通の見積書では税金、送迎、食事、入園料、取消条件まで揃え、ドイツへ戻るための有効な滞在書類も用意してください。
+
+ドイツ国内の空港アクセスを調べる際は、[鉄道チケットの選び方](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)と[駅で乗換・遅延を確認するドイツ語](/germany/ja/learn-german/travel-german-phrases/#駅でホーム-乗換-遅延を確認する)を参照できます。旅行先の比較には[旅行ガイド一覧](/germany/ja/living/travel/)をご利用ください。

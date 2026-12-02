@@ -13,8 +13,8 @@ last_verified: "2026-11-16"
 article_standard: "2026-11"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/anmeldung-guide/"
-image_alt: "ドイツの住民登録に必要な書類を自宅で準備する日本人の住民"
-image_url: "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp"
+image_alt: "ドイツの住民登録窓口で書類を渡す日本人の住民と職員（AI生成イメージ）"
+image_url: "/assets/img/living/anmeldung-guide-cover-v2.webp"
 related_articles: ["germany-first-30-days", "moving-checklist-germany", "tax-id-steuernummer-steuerklasse", "bank-account-germany", "health-insurance-guide"]
 official_sources:
   - title: "連邦住民登録法第17条：登録と転出"
@@ -35,7 +35,7 @@ official_sources:
     url: "https://www.duesseldorf.de/einwohnerangelegenheiten/meldeangelegenheiten/informationen-zur-meldepflicht"
   - title: "連邦住民登録法第54条：過料"
     url: "https://www.gesetze-im-internet.de/bmg/__54.html"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "画像：J-Connect編集部。住民登録の窓口手続きを描いたAI生成の編集イメージ。実在の人物・施設・書類を記録したものではありません。"
 ---
 
 # ドイツの住民登録（Anmeldung）｜入居後2週間の期限・必要書類・予約が取れないとき
@@ -121,6 +121,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 自治体によって、対面、オンライン、郵送などの対応が異なります。オンライン登録には電子身分証など条件があるため、「ドイツ全国で誰でもオンライン」とは考えないでください。公式サイトで自分の国籍、本人確認手段、住所が対象かを確認します。
 
 予約画面では、住民登録、国内転居、主住所の登録など近い名称が並ぶことがあります。初めてドイツの住所へ入るのか、同じ市内で移るのか、別の市から移るのかを区別して選びます。
+
+![コンスタンツ市のBürgerbüroの入口と案内表示](/assets/images/editorial/buergeramt.webp "実際の市民窓口の一例（コンスタンツ市）。窓口の名称や受付方法は自治体で異なります。")
 
 ## 一般的に必要なもの
 

@@ -12,12 +12,13 @@ last_verified: "2026-11-28"
 next_review: "2027-05-28"
 tags: ["カフェ", "レストラン", "注文", "会計", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/cafe-restaurant-phrases/"
-image: "/assets/img/learn-german/cafe-restaurant-phrases.webp"
-image_alt: "カフェのカウンターで飲み物を注文する客と店員を描いたAI生成イラスト"
-image_caption: "AI生成の編集イラスト。実在の人物や飲食店を撮影したものではありません。"
-image_credit: "AI-generated editorial illustration / J-Connect Global"
+image: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
+image_alt: "ドイツの街角の明るいカフェで楽しむカプチーノ、ベリーのケーキとクロワッサン（AI生成イメージ）"
+image_caption: "画像：J-Connect編集部。ドイツのカフェ文化を描いたAI生成の編集イメージ。実在の人物や店舗、商品を撮影したものではありません。"
+image_credit: "AI-generated editorial image / J-Connect Global"
 related_articles: ["shopping-phrases", "travel-german-phrases", "telephone-phrases"]
 official_sources: [{"title":"Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年11月28日確認）","url":"https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf"}]
+image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
 ---
 
 # カフェ・レストランで使うドイツ語｜注文・聞き返し・別会計のフレーズ
@@ -67,7 +68,7 @@ official_sources: [{"title":"Deutsche Welle：Deutschtrainer 54『Im Restaurant�
 
 `ein stilles Wasser`だけでは容器・量・料金までは決まりません。必要なら`Welche Größen haben Sie?`（どのサイズがありますか）や`Wie viel kostet das?`（いくらですか）と確認します。
 
-![カップに入ったコーヒーとデザートの一例](/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp "カップに入ったコーヒーとデザートの一例（撮影地未確定）（撮影：J-Connect編集部）")
+![カップに入ったコーヒーとデザートの一例](/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp "カップに入ったコーヒーとデザートの一例（2023年撮影）（撮影：J-Connect編集部）")
 
 ### 相手から聞かれたら
 
@@ -92,7 +93,7 @@ official_sources: [{"title":"Deutsche Welle：Deutschtrainer 54『Im Restaurant�
 
 この例ではカード払いができますが、すべての店で使えるという意味ではありません。利用したい支払い方法がある場合は、注文前に確認する文としても使えます。
 
-![コーヒーとチョコレートケーキの組み合わせの一例](/assets/images/learn-german/coffee-chocolate-cake-example-editorial-photo.webp "コーヒーとチョコレートケーキの組み合わせの一例（撮影地未確定）（撮影：J-Connect編集部）")
+![コーヒーとチョコレートケーキの組み合わせの一例](/assets/images/learn-german/coffee-chocolate-cake-example-editorial-photo.webp "コーヒーとチョコレートケーキの組み合わせの一例（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 聞き取れない・注文が違うとき
 

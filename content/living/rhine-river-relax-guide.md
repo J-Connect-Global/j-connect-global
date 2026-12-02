@@ -28,7 +28,9 @@ official_sources:
     url: "https://www.romantischer-rhein.de/service/unterwegs-im-tal-oepnv"
   - title: "Rheinsteig：Siebengebirge区間"
     url: "https://www.rheinsteig.de/rheinsteig/rheinsteig-etappen/rheinsteig-etappen-siebengebirge"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "画像：J-Connect編集部。ライン川中流域の文化景観を題材にしたAI生成の編集イメージ。特定の城や町の実景ではありません。"
+image_url: "/assets/img/living/rhine-river-relax-guide-cover-v2.webp"
+image_alt: "ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）"
 ---
 
 # ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる
@@ -55,7 +57,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 都市河岸には祭りや市場も集まり、川は日常と祝祭をつなぐ公共空間です。ただし、増水時には同じ場所が閉鎖されます。川を完全に制御した広場ではなく、水位に応じて使い方が変わる場所であることも重要です。
 
-![デュッセルドルフのライン川岸、遠くのライン塔と市街地](/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp "デュッセルドルフのライン川沿いの風景（撮影：J-Connect編集部）")
+![デュッセルドルフのライン川岸、遠くのライン塔と市街地](/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp "デュッセルドルフのライン川沿いの風景（2025年撮影）（撮影：J-Connect編集部）")
 
 ## ジーベンゲビルゲで伝説と国民像を見る
 
@@ -65,6 +67,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 山頂へ行くことだけが目的ではありません。麓の町、斜面のぶどう畑、鉄道、対岸の景色を一緒に見ると、自然、観光、産業が近い距離で成り立つ地域だと理解できます。
 
+![ザンクト・ゴアールスハウゼン付近のライン川とカッツ城](/assets/images/editorial/rhine-katz-castle.webp "ライン川沿いに立つ実際のカッツ城と船の風景。")
+
 ## ワインの斜面は人が維持する文化景観
 
 ライン川沿いの急斜面には、日当たりと水はけを生かしたぶどう畑があります。石垣を築き、狭い畑を手入れするには大きな労力が必要です。美しい縞模様の斜面は自然そのものではなく、何世代もの農作業がつくった文化景観です。
@@ -73,9 +77,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ワインを飲まない人でも、ぶどう畑の季節、石垣、収穫道、地域料理から文化を味わえます。試飲を旅の目的にせず、土地と仕事の関係を見る選択肢もあります。
 
-![ライン川を見下ろす斜面に並ぶ葡萄畑](/assets/images/living/rhine-vineyards-slope-editorial-photo.webp "ライン川沿いの斜面に広がる葡萄畑（撮影：J-Connect編集部）")
+![ライン川を見下ろす斜面に並ぶ葡萄畑](/assets/images/living/rhine-vineyards-slope-editorial-photo.webp "ライン川沿いの斜面に広がる葡萄畑（2024年撮影）（撮影：J-Connect編集部）")
 
-![ライン川の岸辺とぶどう畑の広がる斜面](/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp "ライン川の岸辺とぶどう畑の広がる斜面（撮影：J-Connect編集部）")
+![ライン川の岸辺とぶどう畑の広がる斜面](/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp "ライン川の岸辺とぶどう畑の広がる斜面（2024年撮影）（撮影：J-Connect編集部）")
 
 ## ロマン主義がつくったラインのイメージ
 

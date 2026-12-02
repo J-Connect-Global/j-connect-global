@@ -24,10 +24,10 @@ updated_at: "2026-10-19"
 last_verified: "2026-10-19"
 canonical_url: "/germany/ja/events/kommern-saint-martin-2026-guide/"
 official_url: "https://www.lvr.de/kultur/aktuelles/veranstaltungen/"
-image: "/assets/img/events/kommern-saint-martin-2026-guide.webp"
-image_alt: "コメルン野外博物館に移築された木組みの貯蔵建物"
-image_caption: "2020年撮影、コメルンの歴史的建築。2026年の行列当日の写真ではありません。"
-image_credit: "Rigorius / CC BY-SA 4.0 / Wikimedia Commons"
+image: "/assets/img/events/kommern-saint-martin-2026-guide-photo-20261202.webp"
+image_alt: "歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ"
+image_caption: "AI生成の編集イメージ。歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # コメルンの聖マルティン祭2026｜ランタンの灯りと「分け合う」物語
@@ -43,6 +43,8 @@ image_credit: "Rigorius / CC BY-SA 4.0 / Wikimedia Commons"
 宗教に由来する行事ですが、現代の参加の仕方は家庭や地域でさまざまです。信仰を同じように持つことと、土地の行事に関心を寄せることは別です。背景を知って眺めるだけでも、街でこの祭りが繰り返される理由に近づけます。
 
 ![ランタンを持って聖マルティンの行列に参加する子どもたち](/assets/images/events/october2026-martin-0.webp "1949年の聖マルティン行列の記録。コメルンの2026年行事を写したものではありません。")
+
+![コメルン野外博物館に移築された木組みの貯蔵建物](/assets/img/events/kommern-saint-martin-2026-guide.webp "2020年撮影、コメルンの歴史的建築。2026年の行列当日の写真ではありません。")
 
 ## ランタンは、子どもが祭りをつくる道具
 

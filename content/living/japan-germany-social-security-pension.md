@@ -58,6 +58,8 @@ official_sources:
 
 ![日本の会社から5年以内の予定で派遣される人は適用証明書で日本の年金だけに入り、現地採用の人はドイツの年金に入り、両国の加入期間は年金を受け取る資格の判断で合わせて数えられることを示した図](/assets/images/living/social-security-agreement-overview.svg "図解：J-Connect。日本年金機構と在外公館の資料に基づく（2026年10月29日参照）。")
 
+![年金関連の書類や過去の給与明細を整理する夫婦の手元](/assets/images/living/japan-germany-social-security-pension-scene-20261202.webp "AI生成の編集イメージ。年金関連の書類や過去の給与明細を整理する夫婦の手元。")
+
 ## 適用証明書とは
 
 適用証明書（Entsendebescheinigung）は、「この人は日本の年金に入っているので、ドイツの年金には入らなくてよい」ことを示す書類です。日本の会社が、日本年金機構の窓口に申請します（[日本年金機構](https://www.nenkin.go.jp/service/shaho-kyotei/shaho.html)）。

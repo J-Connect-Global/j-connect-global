@@ -38,9 +38,9 @@ official_sources:
   - title: "法令：社会法典第3編第141条（失業登録）"
     url: "https://www.gesetze-im-internet.de/sgb_3/__141.html"
 image: "/assets/img/events/germany-labour-market-october-2026.webp"
-image_alt: "求人の紙が貼られた掲示板と、机の上のノートパソコンとかばんを描いた、仕事探しを表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。雇用と仕事探しを表したもので、実在の求人や機関を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツのオフィスへ採用面接に向かう求職者"
+image_caption: "AI生成の編集イメージ。ドイツのオフィスへ採用面接に向かう求職者。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの失業率は2026年10月に6.3％｜登録失業者295.5万人、季節調整後は増加
@@ -61,6 +61,8 @@ image_credit: "AI-assisted vector illustration / J-Connect"
 登録失業者数は季節調整前の数字です。10月は秋の採用で前月より減りましたが、季節調整後は増えています。したがって「失業者が減った」という一つの数字だけで、労働市場が回復したとは判断できません。
 
 ![2026年10月の登録失業者数、失業率、季節調整後の変化](/assets/images/events/germany-labour-market-october-2026-main.svg)
+
+![ドイツのオフィスで採用に関する相談をする担当者と求職者](/assets/images/events/germany-labour-market-october-2026-scene-20261202.webp "AI生成の編集イメージ。ドイツのオフィスで採用に関する相談をする担当者と求職者。")
 
 ## 失業者数と広い意味の未就業者数は違う
 

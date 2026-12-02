@@ -13,8 +13,8 @@ next_review: "2027-01-27"
 canonical_url: "/germany/ja/living/kindergeld-auszahlungstermine-2027/"
 tags: ["Kindergeld","児童手当","支給日","2027年","出産後の手続き"]
 image_url: "/assets/images/living/birth-procedures-germany.webp"
-image_alt: "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ"
-image_caption: "AI生成のイメージ画像。実際の申請書類を示すものではありません。"
+image_alt: "赤ちゃんを抱きながらスマートフォンで入金を確認する親"
+image_caption: "AI生成の編集イメージ。赤ちゃんを抱きながらスマートフォンで入金を確認する親。"
 related_articles: ["birth-procedures-germany","pregnancy-birth-germany","kita-u3-tagesmutter-guide","germany-january-2027-changes"]
 official_sources:
   - title: "連邦雇用庁：Kindergeld・子ども加算の支給日"
@@ -31,6 +31,8 @@ official_sources:
     url: "https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916"
   - title: "連邦議会：2027年所得税改革法案の審議状況"
     url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-einkommensteuerreform-1217520"
+image: "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # Kindergeld（ドイツの児童手当）2027年の支給日一覧｜番号末尾0〜9で確認
@@ -63,8 +65,6 @@ Kindergeld番号の最後の数字を確認し、該当する列を見てくだ�
 | 11月 | 4日 | 5日 | 8日 | 10日 | 11日 | 12日 | 15日 | 16日 | 19日 | 22日 |
 | 12月 | 3日 | 6日 | 7日 | 8日 | 9日 | 10日 | 13日 | 14日 | 15日 | 16日 |
 
-![Kindergeld番号末尾と対象月から公式支給日を確認し、入金が見えない場合に口座と家族給付窓口の連絡を順番に確認する3ステップ図](/assets/images/living/kindergeld-payment-checklist-2027.svg "公式支給日表の使い方。支給日と支給額は別に確認します。")
-
 Kindergeldと子ども加算（Kinderzuschlag）は同じ日程で支給されます。予定を立てる際は、毎月の公式表も確認してください。公式ページは更新される場合があります。
 
 ## 番号の末尾はどこで確認する？
@@ -72,6 +72,8 @@ Kindergeldと子ども加算（Kinderzuschlag）は同じ日程で支給され�
 Familienkasse（家族給付窓口）から届いた通知や過去の書類でKindergeld番号を確認します。番号全体を第三者へ送る必要はありません。最後の数字だけを表に当てはめれば、通常の送金日を確認できます。
 
 連邦雇用庁によると、送金日に振り込まれた金額はその日のうちに口座で利用できるとされています。ただし、週末や祝日には入金が前後することがあり、毎月の特定日に支給される法的な権利があるわけではありません。
+
+![赤ちゃんのそばで児童手当に関する通知を確認する親](/assets/images/living/kindergeld-auszahlungstermine-2027-scene-20261202.webp "AI生成の編集イメージ。赤ちゃんのそばで児童手当に関する通知を確認する親。")
 
 ## 出生後に初めて申請する場合
 

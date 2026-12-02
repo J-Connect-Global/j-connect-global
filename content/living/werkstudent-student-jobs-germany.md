@@ -13,9 +13,9 @@ next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/werkstudent-student-jobs-germany/"
 tags: ["ワークスチューデント", "Werkstudent", "学生", "アルバイト", "ミニジョブ", "インターン", "社会保険"]
 image: "/assets/img/living/werkstudent-student-jobs-germany.webp"
-image_alt: "オフィスの机でノートパソコンが開かれ、横に大学の教科書とリュックが置かれた、学生の仕事を表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。学生が働く場面を表したもので、実在の会社や人物を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "大学のカフェで教材とノートパソコンを使う学生"
+image_caption: "AI生成の編集イメージ。大学のカフェで教材とノートパソコンを使う学生。"
+image_credit: "J-Connect"
 related_articles: ["study-in-germany-student-visa", "minijob-grenze-2027", "employment-contract-germany", "tax-id-steuernummer-steuerklasse", "income-tax-return-germany"]
 official_sources:
   - title: "社会法典第5編第6条：学生の健康保険の加入義務の免除"
@@ -50,6 +50,8 @@ official_sources:
 どの働き方でも、雇用契約、有給休暇、病気のときの給与の権利があります。契約の基本は[ドイツの労働契約で確認したいこと](/germany/ja/living/employment-contract-germany/)にまとめています。
 
 ![学生の働き方の比較図。ワークスチューデント、ミニジョブ、必修インターン、任意インターンの4つについて、時間・収入の目安、社会保険、最低賃金の扱いを並べる](/assets/images/living/seo/student-jobs-germany-comparison.svg "図解：J-Connect。根拠：社会法典第3編・第4編・第5編、最低賃金法第22条。金額は2026年11月時点。2026年11月6日確認。")
+
+![大学図書館でノートパソコンを使って学習する学生](/assets/images/living/werkstudent-student-jobs-germany-scene-20261202.webp "AI生成の編集イメージ。大学図書館でノートパソコンを使って学習する学生。")
 
 ## ワークスチューデント
 

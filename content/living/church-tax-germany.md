@@ -13,9 +13,9 @@ next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/church-tax-germany/"
 tags: ["教会税", "Kirchensteuer", "住民登録", "宗教", "給与明細", "税金", "教会離脱"]
 image: "/assets/img/living/church-tax-germany.webp"
-image_alt: "時計のある教会の塔と街並みを背に、机の上に電卓と書類が置かれた、教会税を表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。教会税を表したもので、実在の教会や書類を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツの教会が見える広場とテーブルの税金関係の書類"
+image_caption: "AI生成の編集イメージ。ドイツの教会が見える広場とテーブルの税金関係の書類。"
+image_credit: "J-Connect"
 related_articles: ["anmeldung-guide", "tax-id-steuernummer-steuerklasse", "income-tax-return-germany", "employment-contract-germany", "returning-to-japan-checklist"]
 official_sources:
   - title: "所得税法第51a条：教会税などの付加税の計算"
@@ -41,6 +41,8 @@ official_sources:
 - **やめるには**：役所や区裁判所で教会からの離脱を届け出ます。費用は州により異なり、NRW州は**30ユーロ**です
 
 ![教会税がかかるかどうかの判断の図。住民登録の宗教欄にカトリックやプロテスタントと登録されると給与から教会税、仏教・無宗教などは対象外、間違いがあれば住民登録の窓口と税務署に訂正を求める流れを示す](/assets/images/living/seo/church-tax-who-pays.svg "図解：J-Connect。根拠：所得税法第51a条、連邦住民登録法第3条。2026年11月6日確認。")
+
+![教会の尖塔が見えるドイツの市街地と手続きに向かう人](/assets/images/living/church-tax-germany-scene-20261202.webp "AI生成の編集イメージ。教会の尖塔が見えるドイツの市街地と手続きに向かう人。")
 
 ## 教会税のしくみ
 

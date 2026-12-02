@@ -11,6 +11,7 @@ last_verified: "2026-07-16"
 tags: ["B1","生活ドイツ語","説明力"]
 canonical_url: "/germany/ja/learn-german/b1-daily-life-german-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-20"
 ---
 
 # B1を目指す生活ドイツ語ルート
@@ -22,6 +23,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - 事実だけでなく、理由や希望を少し長く説明できる
 - 住まい、保険、仕事のメールで丁寧に依頼できる
 - 聞き取れないときに、言い換えや書面での確認を頼める
+
+![カフェでドイツ語の会話を練習する二人](/assets/images/learn-german/b1-daily-life-german-route-scene-20261202.webp "AI生成の編集イメージ。カフェでドイツ語の会話を練習する二人。")
 
 ## 読む順番
 

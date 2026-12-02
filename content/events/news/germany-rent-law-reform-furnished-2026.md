@@ -32,9 +32,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/germany-rent-law-reform-furnished-2026/"
 official_url: "https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/0429_Miete_II.html"
 image: "/assets/img/events/germany-rent-law-reform-furnished-2026.webp"
-image_alt: "家具がそろった明るい賃貸アパートの居間と、テーブルの上の鍵を描いたイラスト"
-image_caption: "イラスト：J-Connect。家具付き賃貸のテーマを表したもので、特定の物件を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "家具付き賃貸住宅のリビングと鍵を持つ入居者"
+image_caption: "AI生成の編集イメージ。家具付き賃貸住宅のリビングと鍵を持つ入居者。"
+image_credit: "J-Connect"
 ---
 
 # 家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会
@@ -59,6 +59,8 @@ image_credit: "Illustration / J-Connect"
 | インデックス賃料 | 住宅が足りない地域では、物価上昇が年3％を超えた分は、半分しか家賃に反映できない |
 
 ![家具付き物件は家具代を分けて書き、すべての家具がそろった物件は家賃の10％が目安、短期賃貸は原則6か月まで、インデックス賃料は物価上昇3％を超えた分は半分だけ反映という改正案の4つの柱を示した図](/assets/images/events/rent-law-reform-four-points.svg "図解：J-Connect。連邦司法・消費者保護省の資料に基づく（2026年10月29日参照）。")
+
+![家具付きの賃貸住宅を見学する入居希望者と案内担当者](/assets/images/events/germany-rent-law-reform-furnished-2026-scene-20261202.webp "AI生成の編集イメージ。家具付きの賃貸住宅を見学する入居希望者と案内担当者。")
 
 ## 家具付き物件：家具代を「見える化」
 

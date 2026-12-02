@@ -13,9 +13,9 @@ next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/einbuergerung-germany-japanese/"
 tags: ["ドイツ国籍", "帰化", "Einbürgerung", "日本国籍", "二重国籍", "国籍留保", "永住許可"]
 image: "/assets/img/living/einbuergerung-germany-japanese.webp"
-image_alt: "二つの道が分かれる場所に立つ道しるべと、遠くに見えるドイツの街並みと日本の山並みを描いたイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。国籍の選択を表したもので、実在の場所・書類・人物を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツ国旗のある街の広場で書類を持つ人"
+image_caption: "AI生成の編集イメージ。ドイツ国旗のある街の広場で書類を持つ人。"
+image_credit: "J-Connect"
 related_articles: ["permanent-residence-germany", "residence-permit-renewal-germany", "birth-procedures-germany", "returning-to-japan-checklist"]
 official_sources:
   - title: "ドイツ国籍法第10条：帰化の条件（5年、B1、帰化テスト）"
@@ -110,6 +110,8 @@ official_sources:
 ドイツの法律・社会・暮らしの知識は、原則として**帰化テスト（Einbürgerungstest）**の合格で証明します（第10条第5項）。準備のための講座もありますが、参加は義務ではありません。病気・障害・高齢のために条件を満たせない人には、例外があります。
 
 ドイツ語の学習の進め方は「[B1を目指す生活ドイツ語ルート](/germany/ja/learn-german/b1-daily-life-german-route/)」が参考になります。
+
+![ドイツ語の学習教材を机に広げて勉強する人](/assets/images/living/einbuergerung-germany-japanese-scene-20261202.webp "AI生成の編集イメージ。ドイツ語の学習教材を机に広げて勉強する人。")
 
 ## 日本国籍への影響
 

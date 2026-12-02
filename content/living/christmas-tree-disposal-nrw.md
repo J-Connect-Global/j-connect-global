@@ -13,9 +13,9 @@ next_review: "2026-12-15"
 canonical_url: "/germany/ja/living/christmas-tree-disposal-nrw/"
 article_standard: "2026-11"
 tags: ["クリスマスツリー","生木","ゴミ分別","回収日","NRW","年末年始"]
-image: "/assets/img/living/christmas-tree-disposal-nrw.webp"
-image_alt: "ハノーファーの住宅街で回収を待つ、飾りを外したクリスマスツリー"
-image_caption: "ドイツの回収風景。ハノーファー、2021年1月撮影。"
+image: "/assets/img/living/christmas-tree-disposal-nrw-photo-20261202.webp"
+image_alt: "冬の住宅街でクリスマスツリーを回収場所に運ぶ住民"
+image_caption: "AI生成の編集イメージ。冬の住宅街でクリスマスツリーを回収場所に運ぶ住民。"
 related_articles: ["germany-waste-sorting-guide","nrw-christmas-opening-hours-2026"]
 official_sources:
   - title: "AWISTA Kommunal｜クリスマスツリーの分別・回収条件"
@@ -30,6 +30,7 @@ official_sources:
     url: "https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum"
   - title: "bonnorange｜住所別回収日"
     url: "https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine"
+image_credit: "J-Connect"
 ---
 
 # ドイツのクリスマスツリーの捨て方｜NRWの3都市で回収日を探す方法と2027年1月の準備
@@ -49,6 +50,10 @@ official_sources:
 **2027年の日程（12月2日確認）**：ケルンは1月7〜22日に無料の戸別回収を実施し、専用集積場所は1月4日〜2月13日に利用できるとAWBが案内しています。ボンの回収日検索は2027年版が初期表示です。デュッセルドルフの地区別一覧にはまだ2026年1月の日程が掲載されているため、[AWISTAの住所別カレンダー](https://www.awista-kommunal.de/abfallkalender)に通り名と番地を入力し、2027年の「Weihnachtsbaumabholung」を確認してください。
 
 ![生木の長さ2m以内とケルンの幹の直径15cm以内を示す図](/assets/images/living/christmas-tree-disposal-size.svg "図解：J-Connect編集部。3都市の公式回収条件に基づく（2026年12月2日確認）。")
+
+![冬の住宅街で回収に出された天然のクリスマスツリー](/assets/images/living/christmas-tree-disposal-nrw-scene-20261202.webp "AI生成の編集イメージ。冬の住宅街で回収に出された天然のクリスマスツリー。")
+
+![ハノーファーの住宅街で回収を待つ、飾りを外したクリスマスツリー](/assets/img/living/christmas-tree-disposal-nrw.webp "ドイツの回収風景。ハノーファー、2021年1月撮影。")
 
 ## あなたはどのケース？ 生木・鉢植え・人工ツリーの分け方
 

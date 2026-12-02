@@ -11,6 +11,7 @@ last_verified: "2026-07-16"
 tags: ["Duolingo","アプリ","A1"]
 canonical_url: "/germany/ja/learn-german/duolingo-german-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-20"
 ---
 
 # Duolingoはドイツ語学習に使える？向いている人と弱点
@@ -20,6 +21,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ## これは何か
 
 Duolingoは、短いレッスンを毎日進めるタイプの語学学習アプリです。ドイツ語では、習慣化、語彙の反復、短い文の練習に使いやすい教材の一つです。
+
+![スマートフォンで語彙練習に取り組む学習者](/assets/images/learn-german/duolingo-german-guide-scene-20261202.webp "AI生成の編集イメージ。スマートフォンで語彙練習に取り組む学習者。")
 
 ## できること
 

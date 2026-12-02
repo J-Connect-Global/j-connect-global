@@ -47,6 +47,8 @@ image_credit: "J-Connect"
 
 ![出生地の戸籍登録所、子の居住地の窓口、保険者と勤務先、日本公館が担当する手続きを整理した図](/assets/images/living/birth-procedures-offices.svg "出生登録は出生地の戸籍登録所、日本の出生届は日本の在外公館と、窓口が分かれます。")
 
+![赤ちゃんがいる家庭で出生後の書類を整理している手元](/assets/images/living/birth-registration-foreign-spouse-germany-scene-20261202.webp "AI生成の編集イメージ。赤ちゃんがいる家庭で出生後の書類を整理している手元。")
+
 ## あなたはどのケース？
 
 | あなたの家庭 | 違うところ | 確認すること |

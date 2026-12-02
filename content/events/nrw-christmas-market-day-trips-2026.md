@@ -50,10 +50,10 @@ updated_at: "2026-11-29"
 last_verified: "2026-11-29"
 canonical_url: "/germany/ja/events/nrw-christmas-market-day-trips-2026/"
 official_url: ""
-image: "/assets/img/events/nrw-christmas-market-day-trips-2026.webp"
-image_alt: "2013年12月に撮影されたモンシャウの冬の街並みの写真"
-image_caption: "2013年12月のモンシャウの写真。日帰り候補の1地点で、2026年の全会場を撮影したものではありません。"
-image_credit: "Wikimedia Commons / L.1951a / CC BY-SA 3.0"
+image: "/assets/img/events/nrw-christmas-market-day-trips-2026-photo-20261202.webp"
+image_alt: "ドイツの木組みの家が並ぶ冬の旧市街と明かりに包まれたクリスマスマーケット"
+image_caption: "AI生成の編集イメージ。ドイツの木組みの家が並ぶ冬の旧市街と明かりに包まれたクリスマスマーケット。"
+image_credit: "J-Connect"
 ---
 
 # NRWの子連れクリスマスマーケット2026｜デュッセルドルフ・ケルン発、近場と日帰り7会場
@@ -90,6 +90,8 @@ image_credit: "Wikimedia Commons / L.1951a / CC BY-SA 3.0"
 **メローデ城**では、12月5日（土）の公式販売価格例が大人13ユーロ、子ども区分4.50ユーロ。大人2人＋8歳1人なら券面合計30.50ユーロです。乗り物と飲食は別。無料の人形劇を見て、17時のニコラウスを楽しんで帰るプランが組めます。公共交通はMerode停留所（237・296番）、車はK27のWesterloer Allee沿いの指定無料駐車場へ。チケットに駐車枠は付きません。開催は11月25日〜12月22日、11月30日・12月1日休業。日曜は12時、土曜は14時、平日は15時開場です。[12月5日の公式販売ページ](https://weihnachtsmarkt-merode.ticket.io/VjmF6KwG/)・[主催者の子ども向け案内](https://www.weihnachtsmarkt-merode.de/de/haeufig-gestellte-fragen)・[アクセス](https://www.weihnachtsmarkt-merode.de/de/anfahrt)
 
 **モンシャウ**では、同じ家族構成なら郊外からのシャトル往復は家族券13ユーロ。通常は6歳以上が1人6.50ユーロ、6歳未満無料で、家族券は大人2人と18歳以下の子ども3人までを含みます。車なら例えばImgenbroich（Trierer Str. 113）に停め、乗車前に窓口で切符を購入します。帰りは切符の色と駐車場名を照合すると、別の駐車場行きの列に並ばずに済みます。11月27日〜12月20日の金・土・日のみ開催。工作を優先するなら土曜の昼、ニコラウスにも会いたければ15時前後を組み込んでください。[モンシャウ市の工作・催し案内](https://www.monschau.de/tourismus/weihnachtsmarkt/)・[市のシャトル路線図・料金表（PDF）](https://www.monschau.de/pdf/tourismus/monschau-weihnachtsmarkt-p-r-shuttle-flyer-2026.pdf?cid=60a)
+
+![2013年12月に撮影されたモンシャウの冬の街並みの写真](/assets/img/events/nrw-christmas-market-day-trips-2026.webp "2013年12月のモンシャウの写真。日帰り候補の1地点で、2026年の全会場を撮影したものではありません。")
 
 ## 大都市の市と何が違う？
 

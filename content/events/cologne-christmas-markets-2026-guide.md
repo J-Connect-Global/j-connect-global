@@ -32,10 +32,10 @@ updated_at: "2026-11-30"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
-image: "/assets/img/events/cologne-christmas-markets-2026-guide.webp"
-image_alt: "2011年撮影のケルン大聖堂前クリスマスマーケットの実写真"
-image_caption: "2011年撮影の過去の会場風景。2026年の会場配置・屋台状況を示すものではありません。"
-image_credit: "Wikimedia Commons / Franz Gerd Frank / CC BY-SA 4.0"
+image: "/assets/img/events/cologne-christmas-markets-2026-guide-photo-20261202.webp"
+image_alt: "ケルン大聖堂を思わせるゴシック建築と華やかなクリスマスマーケットの夜景"
+image_caption: "AI生成の編集イメージ。ケルン大聖堂を思わせるゴシック建築と華やかなクリスマスマーケットの夜景。"
+image_credit: "J-Connect"
 ---
 
 # ケルン クリスマスマーケット2026｜日程・営業時間・大聖堂前と旧市街
@@ -51,6 +51,8 @@ image_credit: "Wikimedia Commons / Franz Gerd Frank / CC BY-SA 4.0"
 そのため、どこが一番かを決めるより、その日の気分で選ぶほうが楽しめます。ゴシック建築の迫力を感じたい日は大聖堂前、落ち着いた灯りの中で手仕事の品を見たい日は天使の市場、ケルンの昔話の世界に入りたい日は旧市街、というように、同じ街の中で違う冬の表情に出会えます。
 
 ![大聖堂前は大聖堂を見上げる広場で大きなツリーと光の天蓋、舞台の催しがある。天使の市場はノイマルクト広場で星の灯りと手仕事の品。旧市街は小人の伝説がテーマで、ホイマルクトにスケートリンクがあることを示す図](/assets/images/events/cologne-christmas-markets-2026-three-markets.svg "図解：J-Connect。主催者、ケルン観光局、koeln.deの案内に基づく（2026年10月30日参照）。")
+
+![2011年撮影のケルン大聖堂前クリスマスマーケットの実写真](/assets/img/events/cologne-christmas-markets-2026-guide.webp "2011年撮影の過去の会場風景。2026年の会場配置・屋台状況を示すものではありません。")
 
 ## 大聖堂前：見上げる建物と、足元の温かさ
 

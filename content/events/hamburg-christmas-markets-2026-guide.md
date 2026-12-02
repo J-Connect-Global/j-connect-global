@@ -36,10 +36,10 @@ updated_at: "2026-11-23"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/hamburg-christmas-markets-2026-guide/"
 official_url: "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
-image: "/assets/img/events/hamburg-christmas-markets-2026-guide.webp"
-image_alt: "2010年撮影のハンブルク市庁舎前クリスマスマーケットの実写真"
-image_caption: "2010年に撮影されたハンブルク市庁舎前の過去の風景。2026年の会場配置や出店内容ではありません。"
-image_credit: "Wikimedia Commons / TH:Korr / CC BY 3.0"
+image: "/assets/img/events/hamburg-christmas-markets-2026-guide-photo-20261202.webp"
+image_alt: "北ドイツの歴史ある建物を背景にしたきらびやかな夜のクリスマスマーケットのイメージ"
+image_caption: "AI生成の編集イメージ。北ドイツの歴史ある建物を背景にしたきらびやかな夜のクリスマスマーケットのイメージ。"
+image_credit: "J-Connect"
 ---
 
 # ハンブルクのクリスマスマーケット2026｜日程・営業時間・空飛ぶサンタと会場の選び方
@@ -56,7 +56,9 @@ image_credit: "Wikimedia Commons / TH:Korr / CC BY 3.0"
 
 この市は環境への配慮でも知られています。電気はすべて再生可能エネルギーで、明かりはLEDを使い、23時以降は消灯します。食べ物や飲み物はプラスチックではなく紙の容器やデポジット制の食器で提供され、会場のもみの木は持続可能な林業で育てられた北ドイツとデンマークの木です。伝統的な見た目の市が、今の時代の価値観に合わせて少しずつ形を変えていることがわかります。
 
-![市庁舎前の市は空飛ぶサンタとおもちゃ通り、ユングフェルンシュティークは白いテントと湖のツリーと1899年の観覧車、ザンクト・パウリは歓楽街の大人向けの市であることを示す図](/assets/images/events/hamburg-christmas-markets-2026-three-markets.svg "図解：J-Connect。ハンブルク市の案内に基づく（2026年11月1日参照）。")
+![ドイツ北部の水辺をイメージした夜のクリスマスマーケット](/assets/images/events/hamburg-christmas-markets-2026-guide-scene-20261202.webp "AI生成の編集イメージ。ドイツ北部の水辺をイメージした夜のクリスマスマーケット。")
+
+![2010年撮影のハンブルク市庁舎前クリスマスマーケットの実写真](/assets/img/events/hamburg-christmas-markets-2026-guide.webp "2010年に撮影されたハンブルク市庁舎前の過去の風景。2026年の会場配置や出店内容ではありません。")
 
 ## 1日3回、市の上を飛ぶサンタクロース
 

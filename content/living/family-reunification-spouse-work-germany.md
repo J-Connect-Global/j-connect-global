@@ -13,9 +13,9 @@ next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/family-reunification-spouse-work-germany/"
 tags: ["家族", "滞在許可", "配偶者", "子連れ", "仕事"]
 image: "/assets/img/living/family-reunification-spouse-work-germany.webp"
-image_alt: "空港の到着ロビーで、スーツケースを持った家族が抱き合う様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。家族の呼び寄せのテーマを表したもので、特定の家族や空港を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "空港の到着ロビーで再会を喜ぶ家族"
+image_caption: "AI生成の編集イメージ。空港の到着ロビーで再会を喜ぶ家族。"
+image_credit: "J-Connect"
 related_articles: ["residence-permit-renewal-germany", "eu-blue-card-germany", "anmeldung-guide", "unemployment-benefit-germany"]
 official_sources:
   - title: "連邦移民難民庁（BAMF）：第三国の人への家族の呼び寄せ"
@@ -43,6 +43,8 @@ official_sources:
 
 ![日本国籍の配偶者や子どもは、ビザなしでドイツに入国し、住民登録をしてから外国人局で家族の呼び寄せの滞在許可を申請でき、配偶者は入国前のドイツ語の証明が原則不要であることを示した流れの図](/assets/images/living/family-reunification-steps.svg "図解：J-Connect。連邦移民難民庁とMake it in Germanyの資料に基づく（2026年10月29日参照）。")
 
+![家族の渡航に向けて書類と荷物を準備する家庭](/assets/images/living/family-reunification-spouse-work-germany-scene-20261202.webp "AI生成の編集イメージ。家族の渡航に向けて書類と荷物を準備する家庭。")
+
 ## 手続きの流れ
 
 | ステップ | やること |
@@ -54,8 +56,6 @@ official_sources:
 | 5 | 滞在許可のカードを受け取る |
 
 必要な書類は、外国人局によって違います。多くの場合、パスポート、証明写真、住民登録の証明、婚姻証明書や出生証明書（ドイツ語や英語の訳が必要なことがある）、健康保険の証明、住まいの賃貸契約書、呼び寄せる人の滞在許可と収入の証明が求められます。日本の戸籍の証明を使う場合は、翻訳やアポスティーユが必要か、事前に外国人局に確認しましょう。
-
-![家族の滞在許可の申請では、家族側はパスポートと写真、住民登録の証明、婚姻証明書や出生証明書、健康保険の証明、呼び寄せる人側は滞在許可、収入の証明、賃貸契約書などがよく求められ、外国人局によって違うことを示した図](/assets/images/living/family-reunification-documents.svg "図解：J-Connect。連邦移民難民庁とMake it in Germanyの資料に基づく（2026年10月29日参照）。")
 
 住民登録は「[ドイツの住民登録ガイド](/germany/ja/living/anmeldung-guide/)」、滞在許可の更新は「[ドイツの滞在許可の更新](/germany/ja/living/residence-permit-renewal-germany/)」で紹介しています。
 

@@ -29,9 +29,9 @@ last_verified: "2026-10-30"
 canonical_url: "/germany/ja/events/cologne-museumsnacht-2026-guide/"
 official_url: "https://koelner-museumsnacht.de/"
 image: "/assets/img/events/cologne-museumsnacht-2026-guide.webp"
-image_alt: "夜の美術館の展示室で、明かりに照らされた絵画と彫刻を眺める人々を描いたイラスト"
-image_caption: "イラスト：J-Connect。夜の美術館のテーマを表したもので、特定の館や展示を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "夜の美術館で展示作品を楽しむ来場者のイメージ"
+image_caption: "AI生成の編集イメージ。夜の美術館で展示作品を楽しむ来場者のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # ケルン・ミュージアムナイト2026｜1枚の券で、夜の美術館と街をめぐる
@@ -45,6 +45,8 @@ image_credit: "Illustration / J-Connect"
 昼間の美術館は、静かに一人で作品と向き合う場所です。ミュージアムナイトの夜は少し様子が違います。展示室には仕事帰りの人や友人同士、家族連れが集まり、館によっては音楽や案内ツアー、普段は見られない場所の公開などが組み込まれます。
 
 作品そのものは変わらなくても、外が暗くなると展示室の照明が際立ち、建物の印象も変わります。昼に一度見た作品を夜にもう一度見ると、色や陰影の感じ方が違うことに気づくかもしれません。「勉強のために見る」より「夜の街に出かけるついでに寄る」くらいの気持ちで入れるのが、この催しの良さです。
+
+![夜間の展示室で作品を鑑賞する人々のイメージ](/assets/images/events/cologne-museumsnacht-2026-guide-scene-20261202.webp "AI生成の編集イメージ。夜間の展示室で作品を鑑賞する人々のイメージ。")
 
 ## 新しい形で戻ってきた夜
 

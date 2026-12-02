@@ -12,9 +12,9 @@ last_verified: "2026-11-04"
 next_review: "2026-11-18"
 canonical_url: "/germany/ja/living/grundsicherung-buergergeld-germany-2026/"
 image: "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp"
-image_alt: "申請書と書類を机で確認する人、住居と書類フォルダーを描いたイラスト"
-image_caption: "求職者向け基礎保障の申請準備をイメージしたJ-Connectオリジナル図"
-image_credit: "J-Connect Global制作（2026年11月4日）"
+image_alt: "相談窓口で就職支援について話す求職者と相談員"
+image_caption: "AI生成の編集イメージ。相談窓口で就職支援について話す求職者と相談員。"
+image_credit: "J-Connect"
 tags: ["Grundsicherungsgeld", "Bürgergeld", "失業", "低所得", "社会保障", "Jobcenter", "滞在許可", "2026年"]
 related_articles: ["unemployment-benefit-germany", "wohngeld-reform-2027", "residence-permit-renewal-germany", "family-reunification-spouse-work-germany", "wohngeld-antrag-germany-2026"]
 official_sources:
@@ -54,6 +54,8 @@ official_sources:
 - 申請・相談先は原則として居住地を担当するジョブセンターです。
 - 失業中でなくても、働いている世帯の収入が不足していれば対象になる可能性があります。
 - 外国籍の人は、就労許可と在留資格、給付除外の規定を個別に確認してください。
+
+![職業相談窓口で求職者の話を聞く相談員](/assets/images/living/grundsicherung-buergergeld-germany-2026-scene-20261202.webp "AI生成の編集イメージ。職業相談窓口で求職者の話を聞く相談員。")
 
 ## 2026年7月1日から何が変わった？
 

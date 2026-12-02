@@ -66,6 +66,8 @@ image_credit: "J-Connect"
 
 ![2023年と2025年の支払い件数の割合を比べ、現金が51%から45%に下がり、モバイル決済が6%から10%に増えたことを示す図](/assets/images/events/germany-payment-shares-2023-2025.svg "図解：J-Connect。ドイツ連邦銀行「ドイツの支払い行動」2023年・2025年に基づく（2026年10月27日参照）。")
 
+![硬貨を用意してカフェの会計をする手元](/assets/images/events/germany-cash-payment-habits-scene-20261202.webp "AI生成の編集イメージ。硬貨を用意してカフェの会計をする手元。")
+
 ## スマートフォン決済が、変化を引っぱっている
 
 この2年間の変化を引っぱっているのは、スマートフォンなどを使ったモバイル決済です。ドイツ連邦銀行によると、モバイル決済の割合は2023年の6%から、2025年には10%に増えました（[ドイツ連邦銀行 2025年](https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736)）。2021年から2023年にかけても、2%から6%へと3倍に増えています（[ドイツ連邦銀行 2023年](https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2023-934828)）。

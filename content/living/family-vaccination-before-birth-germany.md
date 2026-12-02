@@ -14,7 +14,7 @@ canonical_url: "/germany/ja/living/family-vaccination-before-birth-germany/"
 article_standard: "2026-11"
 tags: ["予防接種","百日咳","インフルエンザ","はしか","出産","かかりつけ医","同居家族"]
 image_url: "/assets/images/living/german-clinic-reception-editorial-v1.webp"
-image_alt: "ドイツの診療所の受付で予約を確認するイメージ"
+image_alt: "診察室で予防接種を準備する医療従事者と相談する妊婦家族"
 related_articles: ["pregnancy-birth-germany","doctor-appointment-germany","birth-procedures-germany"]
 official_sources:
   - title: "連邦共同委員会（G-BA）：予防接種指針（2026年10月29日施行）"
@@ -23,7 +23,9 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/sgb_5/__20i.html"
   - title: "ロベルト・コッホ研究所：百日咳予防接種FAQ（近い接触者・出産4週間前の目安）"
     url: "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Pertussis/FAQ-Liste_Pertussis_Impfen.html"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。診察室で予防接種を準備する医療従事者と相談する妊婦家族。"
+image: "/assets/img/living/family-vaccination-before-birth-germany-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # 出産前に家族が受ける予防接種（ドイツ）｜百日咳・インフルエンザの対象と接種時期【2026年版】
@@ -38,6 +40,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - 費用：指針に書かれた接種は公的保険の対象（社会法典第5編第20i条とG-BAの予防接種指針）。民間保険は契約による。
 
 ![妊婦、同居の家族、1970年以降生まれの大人、家族のインフルエンザについて、指針に書かれた接種と時期を示した図](/assets/images/living/family-vaccination-before-birth.svg "出産前に確認したい家族の予防接種（2026年10月29日施行の指針）")
+
+![出産前の予防接種について医師に相談する家族](/assets/images/living/family-vaccination-before-birth-germany-scene-20261202.webp "AI生成の編集イメージ。出産前の予防接種について医師に相談する家族。")
 
 ## あなたはどのケース？
 

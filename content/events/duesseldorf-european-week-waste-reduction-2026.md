@@ -19,9 +19,9 @@ canonical_url: "/germany/ja/events/duesseldorf-european-week-waste-reduction-202
 official_url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/europaeische-woche-der-abfallvermeidung-vom-19-bis-zum-30-november"
 source_type: "manual"
 image: "/assets/images/events/duesseldorf-waste-reduction-week-2026-hero.webp"
-image_alt: "買い物袋、修理道具、図書館の本で資源を大切にする暮らしを示す図解"
-image_caption: "J-Connectのオリジナル図解。実際の会場や展示を再現したものではありません。"
-image_credit: "Original vector illustration / J-Connect"
+image_alt: "地域の修理カフェで家庭用品を修理する参加者のイメージ"
+image_caption: "AI生成の編集イメージ。地域の修理カフェで家庭用品を修理する参加者のイメージ。"
+image_credit: "J-Connect"
 related_articles: ["germany-waste-sorting-guide", "duesseldorf-city-guide", "germany-pfand-return-guide"]
 official_sources:
   - title: "デュッセルドルフ市：欧州ごみ削減週間の市内プログラム（2026年11月12日）"
@@ -47,8 +47,6 @@ disclaimer_type: "event"
 # デュッセルドルフの欧州ごみ削減週間2026｜日程・会場・Repair Café・図書館展示
 
 デュッセルドルフでは2026年11月19日から30日まで、市内独自のプログラムとして欧州ごみ削減週間に合わせた催しが続きます。国際キャンペーンの期間である11月21〜29日より3日長く、Südparkの体験ブース、プラスチック削減の講演、リサイクルクイズ、Repair Café、図書館展示が予定されています。この記事では、11月21日以降の日程と会場、無料・予約不要などの条件を整理します。
-
-![本、修理工具、再利用の循環を描いたオリジナル図解](/assets/images/events/duesseldorf-waste-reduction-week-2026.svg "J-Connectのオリジナル図解。実際の会場や展示を再現したものではありません。")
 
 ![11月21日から28日までの主な催しを日付順に並べたオリジナル図解](/assets/images/events/duesseldorf-waste-reduction-week-2026-schedule.svg "参加できる催しの日付を示すJ-Connectのオリジナル図解。")
 
@@ -93,6 +91,8 @@ disclaimer_type: "event"
 15〜16時30分には、AWISTAのごみ相談員と消費者相談センターの担当者による、資源保護と共同修理についての短い講演もあります。
 
 ただし、公式案内には持ち込める物の種類、修理受付の締切、部品代、当日の受付人数が記載されていません。大きな家具や特殊な機器を持参する場合は、事前にGarageLabへ確認してください。無料・予約不要という案内だけで、すべての物をその場で修理してもらえるとは限りません。
+
+![修理カフェの作業台で小さな照明器具を直す人の手元](/assets/images/events/duesseldorf-european-week-waste-reduction-2026-scene-20261202.webp "AI生成の編集イメージ。修理カフェの作業台で小さな照明器具を直す人の手元。")
 
 ## 図書館展示：Bilkは30日まで、KAP1は29日まで
 

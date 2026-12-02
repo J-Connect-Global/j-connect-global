@@ -13,7 +13,10 @@ last_verified: "2026-08-31"
 next_review: "2026-11-30"
 canonical_url: "/germany/ja/living/germany-first-30-days/"
 related_articles: ["anmeldung-guide","health-insurance-guide","bank-account-germany","tax-id-steuernummer-steuerklasse","residence-permit-renewal-germany","moving-checklist-germany"]
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。ドイツの新居で荷物を広げ新生活を始める夫婦。"
+image: "/assets/img/living/germany-first-30-days.webp"
+image_alt: "ドイツの新居で荷物を広げ新生活を始める夫婦"
+image_credit: "J-Connect"
 ---
 
 # ドイツ移住後の手続きチェックリスト｜最初の30日にすること
@@ -35,7 +38,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 これは準備の目安であり、法定期限の一覧ではありません。保険や就労資格など、開始前に確認が必要なものを「二週目まで待ってよい」と読まないでください。
 
-![住居、住民登録、保険、銀行、通信、交通に使うものを順に並べた机](/assets/images/living/first-month-checklist.webp "AI生成イラスト：ドイツ生活の最初の一か月は、住所と連絡手段から整えていく")
+![ドイツの新居で荷物をほどき手続き書類を準備する新生活の様子](/assets/images/living/germany-first-30-days-scene-20261202.webp "AI生成の編集イメージ。ドイツの新居で荷物をほどき手続き書類を準備する新生活の様子。")
 
 ## 最初の一か月は「四つの土台」で考える
 

@@ -15,8 +15,10 @@ canonical_url: "/germany/ja/living/duesseldorf-relocation-guide/"
 related_articles: ["germany-first-30-days", "anmeldung-guide", "health-insurance-guide", "bank-account-germany", "tax-id-steuernummer-steuerklasse", "japanese-speaking-doctors-germany", "germany-waste-sorting-guide", "duesseldorf-city-guide", "returning-to-japan-checklist"]
 official_sources: []
 image_url: "/assets/images/living/first-month-checklist.webp"
-image_alt: "住居、住民登録、保険、銀行、通信、交通に使うものを順に並べた机"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_alt: "ドイツのライン川沿いを荷物とともに歩く新生活を始める人"
+image_caption: "AI生成の編集イメージ。ドイツのライン川沿いを荷物とともに歩く新生活を始める人。"
+image: "/assets/img/living/duesseldorf-relocation-guide-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # デュッセルドルフ赴任ガイド｜渡独前から到着後・本帰国まで、やることと読む記事の順番
@@ -32,7 +34,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - **日本側の手続きは出国前に終わらせます。** 海外転出届、年金、健康保険、運転免許などは[日本でする手続き](/germany/ja/living/leaving-japan-before-moving-germany/)で確認します。
 - **日本語で診てもらえる医師を、病気になる前に探しておきます。** デュッセルドルフなど日本人の多い都市では、日本語で診療する医師や通訳の案内があります。→[日本語で受診できる医療機関の探し方](/germany/ja/living/japanese-speaking-doctors-germany/)
 
-![住民登録の書類、予約、鍵、郵便物を準備する様子](/assets/images/living/anmeldung-preparation.webp "AI生成イラスト：住民登録前に準備する書類と生活用品。実在の申請書、予約画面、個人情報ではありません。")
+![デュッセルドルフで新生活を始める家族が荷物や移住の書類を整理する様子](/assets/images/living/duesseldorf-relocation-guide-scene-20261202.webp "AI生成の編集イメージ。デュッセルドルフで新生活を始める家族が荷物や移住の書類を整理する様子。")
 
 ## あなたはどのケース？
 

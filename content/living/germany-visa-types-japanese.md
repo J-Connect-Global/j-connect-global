@@ -13,9 +13,9 @@ next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/germany-visa-types-japanese/"
 tags: ["ビザ", "滞在許可", "外国人局", "就労ビザ", "学生ビザ", "日本人", "Aufenthaltserlaubnis"]
 image: "/assets/img/living/germany-visa-types-japanese.webp"
-image_alt: "窓辺の机に、表紙の無地のパスポートと色違いの3枚のカード、マグカップが置かれ、横にスーツケースと観葉植物があるイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。滞在の準備を表したもので、実在の公的書類を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "パスポートと滞在許可カード、旅行の荷物が並ぶテーブル"
+image_caption: "AI生成の編集イメージ。パスポートと滞在許可カード、旅行の荷物が並ぶテーブル。"
+image_credit: "J-Connect"
 related_articles: ["residence-permit-renewal-germany", "eu-blue-card-germany", "permanent-residence-germany", "family-reunification-spouse-work-germany", "germany-first-30-days"]
 official_sources:
   - title: "滞在令第41条：日本国籍者などのビザなし入国と国内での申請"
@@ -68,6 +68,8 @@ official_sources:
 働ける範囲は、滞在許可のカードや補足の紙に書かれます（滞在法第4a条）。「就労可（Erwerbstätigkeit erlaubt）」などの記載がない仕事はできないので、受け取ったら必ず確認してください。
 
 ![ドイツの主な滞在許可を目的別に整理した図。就労、学ぶ、仕事を探す、家族、自営業の5つに分け、それぞれの代表的な許可と働ける範囲を示す](/assets/images/living/seo/germany-visa-types-overview.svg "図解：J-Connect。根拠：滞在法第16a条〜第21条、滞在令第41条。主な種類のみで、すべてではありません。2026年11月6日確認。")
+
+![パスポートと滞在に関する書類を整理する手元](/assets/images/living/germany-visa-types-japanese-scene-20261202.webp "AI生成の編集イメージ。パスポートと滞在に関する書類を整理する手元。")
 
 ## 日本人はビザなしで入国して、ドイツで申請できる
 

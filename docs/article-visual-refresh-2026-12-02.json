@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "method": "全290公開記事のHTMLから主画像と本文画像を取得し、縮小コンタクトシートで主画像290点、本文の重複除外768点を確認。画像生成は写真調のオリジナル編集イメージ。正確な数値・地図・公式情報・実写真の出典は維持。",
+  "method": "全290公開記事のHTMLから主画像と本文画像を取得し、縮小コンタクトシートで主画像290点、本文の重複除外768点を確認。画像生成は写真調のオリジナル編集イメージ。正確な数値・地図・公式情報・実写真の出典は維持。画像のみの更新で古いニュースが再浮上しないよう、公開済みの編集日を保護し、画像変更日はこの台帳に記録。",
   "audit": {
     "published_articles": 290,
     "inline_image_placements": 848,
     "unique_inline_images": 768,
     "svg_placements": 298,
-    "cover_candidates": 86,
-    "completed_covers": 35,
-    "completed_inline_photos": 12
+    "cover_candidates": 116,
+    "completed_covers": 116,
+    "completed_inline_photos": 155
   },
   "replacements": [
     {
@@ -285,14 +285,18 @@
       "id": "L042",
       "kind": "body",
       "source": "/assets/images/living/germany-waste-sorting-guide-scene-20261202.webp",
-      "removed_diagrams": [],
+      "removed_diagrams": [
+        "waste-local-rules.svg"
+      ],
       "alt": "ドイツの住宅のごみ収集場所に並ぶ資源ごみの容器と分別する家庭ごみ"
     },
     {
       "id": "L043",
       "kind": "body",
       "source": "/assets/images/living/germany-pfand-return-guide-scene-20261202.webp",
-      "removed_diagrams": [],
+      "removed_diagrams": [
+        "pfand-troubleshooting.svg"
+      ],
       "alt": "スーパーの返却機に空の飲料ボトルを入れる手元"
     },
     {
@@ -313,7 +317,9 @@
       "id": "L069",
       "kind": "body",
       "source": "/assets/images/living/buying-registering-car-germany-scene-20261202.webp",
-      "removed_diagrams": [],
+      "removed_diagrams": [
+        "car-registration-steps.svg"
+      ],
       "alt": "工場で自動車のタイヤとブレーキを点検する整備士"
     },
     {
@@ -345,6 +351,1745 @@
         "st-martin-day-germany-checklist.svg"
       ],
       "alt": "聖マルティン祭の星形のランタンを手作りする親子の手元"
+    },
+    {
+      "id": "L071",
+      "kind": "cover",
+      "source": "/assets/img/living/family-reunification-spouse-work-germany.webp",
+      "previous": "/assets/img/living/family-reunification-spouse-work-germany.webp",
+      "alt": "空港の到着ロビーで再会を喜ぶ家族"
+    },
+    {
+      "id": "L080",
+      "kind": "cover",
+      "source": "/assets/img/living/working-holiday-germany.webp",
+      "previous": "/assets/img/living/working-holiday-germany.webp",
+      "alt": "大きなリュックを背負いドイツの街の駅に到着した若い旅行者"
+    },
+    {
+      "id": "L070",
+      "kind": "cover",
+      "source": "/assets/img/living/overseas-voting-japan.webp",
+      "previous": "/assets/img/living/overseas-voting-japan.webp",
+      "alt": "投票箱に投票用紙を入れる手元"
+    },
+    {
+      "id": "L062",
+      "kind": "cover",
+      "source": "/assets/img/living/mobile-phone-sim-germany.webp",
+      "previous": "/assets/img/living/mobile-phone-sim-germany.webp",
+      "alt": "携帯電話とSIMカードを確認する人の手元"
+    },
+    {
+      "id": "L078",
+      "kind": "cover",
+      "source": "/assets/img/living/germany-visa-types-japanese.webp",
+      "previous": "/assets/img/living/germany-visa-types-japanese.webp",
+      "alt": "パスポートと滞在許可カード、旅行の荷物が並ぶテーブル"
+    },
+    {
+      "id": "L077",
+      "kind": "cover",
+      "source": "/assets/img/living/einbuergerung-germany-japanese.webp",
+      "previous": "/assets/img/living/einbuergerung-germany-japanese.webp",
+      "alt": "ドイツ国旗のある街の広場で書類を持つ人"
+    },
+    {
+      "id": "L092",
+      "kind": "cover",
+      "source": "/assets/img/living/japanese-passport-consulate-germany.webp",
+      "previous": "/assets/img/living/japanese-passport-consulate-germany.webp",
+      "alt": "領事館を訪れる準備としてパスポートと封筒を持つ旅行者"
+    },
+    {
+      "id": "C030",
+      "kind": "cover",
+      "source": "/assets/img/events/unused-vacation-days-germany.webp",
+      "previous": "/assets/img/events/unused-vacation-days-germany.webp",
+      "alt": "休暇の計画をカレンダーで確認する夫婦"
+    },
+    {
+      "id": "N027",
+      "kind": "cover",
+      "source": "/assets/img/events/sugar-drink-tax-germany-2027.webp",
+      "previous": "/assets/img/events/sugar-drink-tax-germany-2027.webp",
+      "alt": "冷たい炭酸飲料と砂糖を並べたテーブル"
+    },
+    {
+      "id": "L116",
+      "kind": "cover",
+      "source": "/assets/img/living/germany-manners-mistakes-japanese.webp",
+      "previous": "/assets/img/living/germany-manners-mistakes-japanese.webp",
+      "alt": "ドイツのカフェで店員とあいさつを交わす客"
+    },
+    {
+      "id": "N026",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-inflation-september-2026.webp",
+      "previous": "/assets/img/events/germany-inflation-september-2026.webp",
+      "alt": "ドイツのスーパーで買い物かごを持ち食料品を選ぶ人"
+    },
+    {
+      "id": "N029",
+      "kind": "cover",
+      "source": "/assets/img/events/pflegeversicherung-reform-2027.webp",
+      "previous": "/assets/img/events/pflegeversicherung-reform-2027.webp",
+      "alt": "明るい自宅で高齢者の歩行を支える介護者"
+    },
+    {
+      "id": "L051",
+      "kind": "body",
+      "source": "/assets/images/living/kindergeld-auszahlungstermine-2027-scene-20261202.webp",
+      "removed_diagrams": [
+        "kindergeld-payment-checklist-2027.svg"
+      ],
+      "alt": "赤ちゃんのそばで児童手当に関する通知を確認する親"
+    },
+    {
+      "id": "G012",
+      "kind": "body",
+      "source": "/assets/images/learn-german/workplace-conversation-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "同僚とパソコンを見ながら相談する仕事の場面"
+    },
+    {
+      "id": "L116",
+      "kind": "body",
+      "source": "/assets/images/living/germany-manners-mistakes-japanese-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "自転車専用レーンから離れて歩く歩行者と自転車"
+    },
+    {
+      "id": "L061",
+      "kind": "body",
+      "source": "/assets/images/living/liability-household-insurance-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "住まいで起きた破損の状況をスマートフォンで撮影する人"
+    },
+    {
+      "id": "L085",
+      "kind": "cover",
+      "source": "/assets/img/living/werkstudent-student-jobs-germany.webp",
+      "previous": "/assets/img/living/werkstudent-student-jobs-germany.webp",
+      "alt": "大学のカフェで教材とノートパソコンを使う学生"
+    },
+    {
+      "id": "L095",
+      "kind": "cover",
+      "source": "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp",
+      "previous": "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp",
+      "alt": "相談窓口で就職支援について話す求職者と相談員"
+    },
+    {
+      "id": "L094",
+      "kind": "cover",
+      "source": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
+      "previous": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
+      "alt": "サービス窓口でスマートフォンのデジタル身分証を提示する人"
+    },
+    {
+      "id": "C024",
+      "kind": "cover",
+      "source": "/assets/img/events/three-kings-day-sternsinger.webp",
+      "previous": "/assets/img/events/three-kings-day-sternsinger.webp",
+      "alt": "冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち"
+    },
+    {
+      "id": "L118",
+      "kind": "cover",
+      "source": "/assets/img/living/duesseldorf-relocation-guide-photo-20261202.webp",
+      "previous": "/assets/images/living/first-month-checklist.webp",
+      "alt": "ドイツのライン川沿いを荷物とともに歩く新生活を始める人"
+    },
+    {
+      "id": "C023",
+      "kind": "cover",
+      "source": "/assets/img/events/ruhr-coal-mining-history.webp",
+      "previous": "/assets/img/events/ruhr-coal-mining-history.webp",
+      "alt": "ルール地方の産業遺産を思わせる炭鉱の立坑塔と赤レンガ建築"
+    },
+    {
+      "id": "C032",
+      "kind": "cover",
+      "source": "/assets/img/events/job-notice-period-germany.webp",
+      "previous": "/assets/img/events/job-notice-period-germany.webp",
+      "alt": "オフィスで退職関係の書類を準備するビジネスパーソン"
+    },
+    {
+      "id": "E025",
+      "kind": "cover",
+      "source": "/assets/img/events/essen-motor-show-2026-guide.webp",
+      "previous": "/assets/img/events/essen-motor-show-2026-guide.webp",
+      "alt": "照明のある展示ホールでスポーツカーを眺める来場者のイメージ"
+    },
+    {
+      "id": "L054",
+      "kind": "body",
+      "source": "/assets/images/living/nrw-public-holidays-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "家族で休日の外出に備えてピクニック用具を準備する様子"
+    },
+    {
+      "id": "L074",
+      "kind": "body",
+      "source": "/assets/images/living/income-tax-return-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "税金関係の資料と電卓を机に並べて申告を準備する人"
+    },
+    {
+      "id": "E038",
+      "kind": "body",
+      "source": "/assets/images/events/duesseldorf-european-week-waste-reduction-2026-scene-20261202.webp",
+      "removed_diagrams": [
+        "duesseldorf-waste-reduction-week-2026.svg"
+      ],
+      "alt": "修理カフェの作業台で小さな照明器具を直す人の手元"
+    },
+    {
+      "id": "L052",
+      "kind": "body",
+      "source": "/assets/images/living/epa-guide-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "epa-no-app-path.svg"
+      ],
+      "alt": "診察室でタブレットを使って医療記録について説明する医師"
+    },
+    {
+      "id": "G011",
+      "kind": "body",
+      "source": "/assets/images/learn-german/telephone-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "電話で話しながらノートにメモをとる人"
+    },
+    {
+      "id": "L075",
+      "kind": "body",
+      "source": "/assets/images/living/permanent-residence-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "permanent-residence-checklist.svg"
+      ],
+      "alt": "滞在について行政窓口の担当者に相談する夫婦"
+    },
+    {
+      "id": "L064",
+      "kind": "cover",
+      "source": "/assets/img/living/schools-germany-japanese-families.webp",
+      "previous": "/assets/img/living/schools-germany-japanese-families.webp",
+      "alt": "登校する子どもと見送る保護者"
+    },
+    {
+      "id": "L075",
+      "kind": "cover",
+      "source": "/assets/img/living/permanent-residence-germany.webp",
+      "previous": "/assets/img/living/permanent-residence-germany.webp",
+      "alt": "ドイツの住宅街を自宅のバルコニーから眺める夫婦"
+    },
+    {
+      "id": "L076",
+      "kind": "cover",
+      "source": "/assets/img/living/elterngeld-guide-germany.webp",
+      "previous": "/assets/img/living/elterngeld-guide-germany.webp",
+      "alt": "赤ちゃんを抱きながら家庭の収入と育児給付の書類を確認する両親"
+    },
+    {
+      "id": "L079",
+      "kind": "cover",
+      "source": "/assets/img/living/chancenkarte-germany-japanese.webp",
+      "previous": "/assets/img/living/chancenkarte-germany-japanese.webp",
+      "alt": "ドイツのオフィス街を仕事の面接に向かって歩く求職者"
+    },
+    {
+      "id": "L081",
+      "kind": "cover",
+      "source": "/assets/img/living/study-in-germany-student-visa.webp",
+      "previous": "/assets/img/living/study-in-germany-student-visa.webp",
+      "alt": "ドイツの大学図書館で学習する日本人学生"
+    },
+    {
+      "id": "L082",
+      "kind": "cover",
+      "source": "/assets/img/living/ausbildung-germany-japanese.webp",
+      "previous": "/assets/img/living/ausbildung-germany-japanese.webp",
+      "alt": "ドイツの職業訓練工房で指導を受ける若い訓練生"
+    },
+    {
+      "id": "L083",
+      "kind": "cover",
+      "source": "/assets/img/living/sick-leave-germany.webp",
+      "previous": "/assets/img/living/sick-leave-germany.webp",
+      "alt": "自宅のベッドで休みながら携帯電話を手にする人"
+    },
+    {
+      "id": "L084",
+      "kind": "cover",
+      "source": "/assets/img/living/employment-contract-germany.webp",
+      "previous": "/assets/img/living/employment-contract-germany.webp",
+      "alt": "オフィスで労働契約書を確認する二人の仕事関係者"
+    },
+    {
+      "id": "L086",
+      "kind": "cover",
+      "source": "/assets/img/living/kindergeld-application-germany.webp",
+      "previous": "/assets/img/living/kindergeld-application-germany.webp",
+      "alt": "子どもと自宅で児童手当の書類を確認する親"
+    },
+    {
+      "id": "L087",
+      "kind": "cover",
+      "source": "/assets/img/living/church-tax-germany.webp",
+      "previous": "/assets/img/living/church-tax-germany.webp",
+      "alt": "ドイツの教会が見える広場とテーブルの税金関係の書類"
+    },
+    {
+      "id": "L089",
+      "kind": "cover",
+      "source": "/assets/img/living/bicycle-rules-germany.webp",
+      "previous": "/assets/img/living/bicycle-rules-germany.webp",
+      "alt": "ドイツの市街地の自転車専用レーンを走る自転車"
+    },
+    {
+      "id": "L055",
+      "kind": "body",
+      "source": "/assets/images/living/ees-etias-germany-japan-travel-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "空港の入国審査窓口で書類を提示する旅行者"
+    },
+    {
+      "id": "L056",
+      "kind": "body",
+      "source": "/assets/images/living/minijob-grenze-2027-scene-20261202.webp",
+      "removed_diagrams": [
+        "minijob-insurance-checklist.svg"
+      ],
+      "alt": "カフェで仕事のシフト中に飲み物を提供するスタッフ"
+    },
+    {
+      "id": "L062",
+      "kind": "body",
+      "source": "/assets/images/living/mobile-phone-sim-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "mobile-plan-checkpoints.svg"
+      ],
+      "alt": "スマートフォンのSIMカードトレイを取り出す手元"
+    },
+    {
+      "id": "L076",
+      "kind": "body",
+      "source": "/assets/images/living/elterngeld-guide-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "赤ちゃんと暮らす両親が自宅で予定を確認する様子"
+    },
+    {
+      "id": "L077",
+      "kind": "body",
+      "source": "/assets/images/living/einbuergerung-germany-japanese-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツ語の学習教材を机に広げて勉強する人"
+    },
+    {
+      "id": "L086",
+      "kind": "body",
+      "source": "/assets/images/living/kindergeld-application-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "家族関係の申請書類を封筒に入れて準備する親の手元"
+    },
+    {
+      "id": "C007",
+      "kind": "body",
+      "source": "/assets/images/events/germany-sunday-rest-shops-closed-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "日曜の朝に閉じたパン屋の前を通る自転車"
+    },
+    {
+      "id": "C008",
+      "kind": "body",
+      "source": "/assets/images/events/germany-autobahn-speed-limit-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "アウトバーンの近くから眺める道路と緑豊かな風景"
+    },
+    {
+      "id": "L115",
+      "kind": "body",
+      "source": "/assets/images/living/newborn-items-checklist-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "おむつや肌着、哺乳瓶などを準備した赤ちゃんのお世話スペース"
+    },
+    {
+      "id": "L091",
+      "kind": "cover",
+      "source": "/assets/img/living/leaving-japan-before-moving-germany.webp",
+      "previous": "/assets/img/living/leaving-japan-before-moving-germany.webp",
+      "alt": "日本の住まいで渡独に向けてスーツケースと段ボールを準備する人"
+    },
+    {
+      "id": "L114",
+      "kind": "cover",
+      "source": "/assets/img/living/family-vaccination-before-birth-germany-photo-20261202.webp",
+      "previous": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
+      "alt": "診察室で予防接種を準備する医療従事者と相談する妊婦家族"
+    },
+    {
+      "id": "L115",
+      "kind": "cover",
+      "source": "/assets/img/living/newborn-items-checklist-germany-photo-20261202.webp",
+      "previous": "/assets/images/living/birth-procedures-germany.webp",
+      "alt": "新生児のために洗面用品やおむつ、衣類をそろえたベビー用品"
+    },
+    {
+      "id": "N025",
+      "kind": "cover",
+      "source": "/assets/img/events/health-insurance-zusatzbeitrag-2027.webp",
+      "previous": "/assets/img/events/health-insurance-zusatzbeitrag-2027.webp",
+      "alt": "医療保険の選択肢を自宅で比較する夫婦"
+    },
+    {
+      "id": "C025",
+      "kind": "cover",
+      "source": "/assets/img/events/berlin-wall-history.webp",
+      "previous": "/assets/img/events/berlin-wall-history.webp",
+      "alt": "ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵"
+    },
+    {
+      "id": "N030",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-rent-law-reform-furnished-2026.webp",
+      "previous": "/assets/img/events/germany-rent-law-reform-furnished-2026.webp",
+      "alt": "家具付き賃貸住宅のリビングと鍵を持つ入居者"
+    },
+    {
+      "id": "N031",
+      "kind": "cover",
+      "source": "/assets/img/events/wohngeld-reform-2027.webp",
+      "previous": "/assets/img/events/wohngeld-reform-2027.webp",
+      "alt": "冬の自宅で家賃と暖房費の書類を確認する家族"
+    },
+    {
+      "id": "N033",
+      "kind": "cover",
+      "source": "/assets/img/events/tax-refund-2022-deadline-december-2026.webp",
+      "previous": "/assets/img/events/tax-refund-2022-deadline-december-2026.webp",
+      "alt": "年末に自宅で確定申告書類を整理する人"
+    },
+    {
+      "id": "N034",
+      "kind": "cover",
+      "source": "/assets/img/events/car-insurance-switch-november-2026.webp",
+      "previous": "/assets/img/events/car-insurance-switch-november-2026.webp",
+      "alt": "車の鍵と保険の書類を確認するドライバー"
+    },
+    {
+      "id": "N035",
+      "kind": "cover",
+      "source": "/assets/img/events/sick-note-rules-germany-2026.webp",
+      "previous": "/assets/img/events/sick-note-rules-germany-2026.webp",
+      "alt": "体調不良で自宅から医師に電話する人"
+    },
+    {
+      "id": "C028",
+      "kind": "cover",
+      "source": "/assets/img/events/online-shopping-returns-germany.webp",
+      "previous": "/assets/img/events/online-shopping-returns-germany.webp",
+      "alt": "ネットで購入した衣類を返品用の段ボールに詰める人"
+    },
+    {
+      "id": "C031",
+      "kind": "cover",
+      "source": "/assets/img/events/cancel-contracts-germany.webp",
+      "previous": "/assets/img/events/cancel-contracts-germany.webp",
+      "alt": "スマートフォンで契約の見直しをする人とジムバッグ"
+    },
+    {
+      "id": "E024",
+      "kind": "cover",
+      "source": "/assets/img/events/cologne-museumsnacht-2026-guide.webp",
+      "previous": "/assets/img/events/cologne-museumsnacht-2026-guide.webp",
+      "alt": "夜の美術館で展示作品を楽しむ来場者のイメージ"
+    },
+    {
+      "id": "E026",
+      "kind": "cover",
+      "source": "/assets/img/events/boot-duesseldorf-2027-guide.webp",
+      "previous": "/assets/img/events/boot-duesseldorf-2027-guide.webp",
+      "alt": "屋内のボート展示会に並ぶ白いヨットと見学者のイメージ"
+    },
+    {
+      "id": "N036",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-inflation-october-2026.webp",
+      "previous": "/assets/img/events/germany-inflation-october-2026.webp",
+      "alt": "食料品の入ったカートと買い物レシートを確認する手元"
+    },
+    {
+      "id": "N037",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-labour-market-october-2026.webp",
+      "previous": "/assets/img/events/germany-labour-market-october-2026.webp",
+      "alt": "ドイツのオフィスへ採用面接に向かう求職者"
+    },
+    {
+      "id": "N038",
+      "kind": "cover",
+      "source": "/assets/img/events/thg-quote-2026-deadline-november-15.webp",
+      "previous": "/assets/img/events/thg-quote-2026-deadline-november-15.webp",
+      "alt": "ドイツの住宅街で充電器につながれた電気自動車"
+    },
+    {
+      "id": "E038",
+      "kind": "cover",
+      "source": "/assets/images/events/duesseldorf-waste-reduction-week-2026-hero.webp",
+      "previous": "/assets/images/events/duesseldorf-waste-reduction-week-2026-hero.webp",
+      "alt": "地域の修理カフェで家庭用品を修理する参加者のイメージ"
+    },
+    {
+      "id": "G011",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/telephone-phrases.webp",
+      "previous": "/assets/img/learn-german/telephone-phrases.webp",
+      "alt": "自宅で笑顔で電話をかける日本人女性"
+    },
+    {
+      "id": "G012",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/workplace-conversation-phrases.webp",
+      "previous": "/assets/img/learn-german/workplace-conversation-phrases.webp",
+      "alt": "ドイツのオフィスで仕事について話し合う同僚たち"
+    },
+    {
+      "id": "L001",
+      "kind": "body",
+      "source": "/assets/images/living/anmeldung-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "anmeldung-preparation.webp"
+      ],
+      "alt": "住民登録に向けてパスポートと鍵、書類を整理する住民の手元"
+    },
+    {
+      "id": "L002",
+      "kind": "body",
+      "source": "/assets/images/living/germany-first-30-days-scene-20261202.webp",
+      "removed_diagrams": [
+        "first-month-checklist.webp"
+      ],
+      "alt": "ドイツの新居で荷物をほどき手続き書類を準備する新生活の様子"
+    },
+    {
+      "id": "L003",
+      "kind": "body",
+      "source": "/assets/images/living/health-insurance-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "health-insurance-path.webp"
+      ],
+      "alt": "自宅で健康保険に関する手紙と保険証を確認する住民"
+    },
+    {
+      "id": "G002",
+      "kind": "body",
+      "source": "/assets/images/learn-german/hospital-phrases-scene-20261202.webp",
+      "removed_diagrams": [
+        "hospital-appointment-prep.webp"
+      ],
+      "alt": "ドイツの病院受付で症状や予約について説明する患者"
+    },
+    {
+      "id": "G016",
+      "kind": "body",
+      "source": "/assets/images/learn-german/parenting-german-route-scene-20261202.webp",
+      "removed_diagrams": [
+        "parenting-contact-prep.webp"
+      ],
+      "alt": "ドイツの家庭で子どもの通園や学校の準備をする親子"
+    },
+    {
+      "id": "L046",
+      "kind": "body",
+      "source": "/assets/images/living/birth-procedures-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "赤ちゃんがいる家庭で出生後の手続き書類を整理する両親"
+    },
+    {
+      "id": "L047",
+      "kind": "body",
+      "source": "/assets/images/living/dhl-packstation-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "宅配ボックスの開いた収納部から小包を取り出す手元"
+    },
+    {
+      "id": "L051",
+      "kind": "cover",
+      "source": "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp",
+      "previous": "/assets/images/living/birth-procedures-germany.webp",
+      "alt": "赤ちゃんを抱きながらスマートフォンで入金を確認する親"
+    },
+    {
+      "id": "L063",
+      "kind": "body",
+      "source": "/assets/images/living/unemployment-benefit-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "仕事探しについて相談する求職者と職業相談員"
+    },
+    {
+      "id": "L072",
+      "kind": "body",
+      "source": "/assets/images/living/eu-blue-card-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "blue-card-conditions.svg"
+      ],
+      "alt": "ドイツのオフィスで面接を受けるビジネスパーソン"
+    },
+    {
+      "id": "L045",
+      "kind": "body",
+      "source": "/assets/images/living/birth-day-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "出産のため病院の分娩施設へ持参した入院バッグと赤ちゃん用品"
+    },
+    {
+      "id": "E035",
+      "kind": "body",
+      "source": "/assets/images/events/munich-christmas-markets-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "munich-christmas-markets-2026-traditions.svg"
+      ],
+      "alt": "手工芸の飾りやホットドリンクが並ぶクリスマスの屋台のイメージ"
+    },
+    {
+      "id": "L064",
+      "kind": "body",
+      "source": "/assets/images/living/schools-germany-japanese-families-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "子どもたちの作品が飾られたドイツの小学校の教室"
+    },
+    {
+      "id": "C006",
+      "kind": "body",
+      "source": "/assets/images/events/germany-winter-mold-ventilation-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "寒い朝に窓を開けて換気する様子と室内の湿度計"
+    },
+    {
+      "id": "L071",
+      "kind": "body",
+      "source": "/assets/images/living/family-reunification-spouse-work-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "family-reunification-documents.svg"
+      ],
+      "alt": "家族の渡航に向けて書類と荷物を準備する家庭"
+    },
+    {
+      "id": "E039",
+      "kind": "body",
+      "source": "/assets/images/events/neuss-christmas-markets-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "neuss-advent-markets-2026.svg"
+      ],
+      "alt": "クリスマスマーケットの焼きソーセージやナッツ、温かい飲み物"
+    },
+    {
+      "id": "L044",
+      "kind": "body",
+      "source": "/assets/images/living/stroller-buying-guide-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "stroller-five-piece-set-ja.webp"
+      ],
+      "alt": "ベビー用品店で複数のタイプのベビーカーを比較する購入希望者"
+    },
+    {
+      "id": "L067",
+      "kind": "body",
+      "source": "/assets/images/living/japanese-speaking-doctors-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "doctor-visit-preparation.svg"
+      ],
+      "alt": "自宅から医師の受診について電話で問い合わせる人"
+    },
+    {
+      "id": "E036",
+      "kind": "body",
+      "source": "/assets/images/events/berlin-christmas-markets-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "berlin-christmas-markets-2026-five-markets.svg"
+      ],
+      "alt": "手作りのクリスマスオーナメントが並ぶ暖かな屋台のイメージ"
+    },
+    {
+      "id": "C013",
+      "kind": "body",
+      "source": "/assets/images/events/advent-wreath-calendar-origin-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "モミの枝と4本のろうそくを飾ったアドベントクランツ"
+    },
+    {
+      "id": "G027",
+      "kind": "body",
+      "source": "/assets/images/learn-german/auslaenderbehoerde-residence-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "行政の窓口で手続きについて質問する住民"
+    },
+    {
+      "id": "E037",
+      "kind": "body",
+      "source": "/assets/images/events/hamburg-christmas-markets-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "hamburg-christmas-markets-2026-three-markets.svg"
+      ],
+      "alt": "ドイツ北部の水辺をイメージした夜のクリスマスマーケット"
+    },
+    {
+      "id": "L081",
+      "kind": "body",
+      "source": "/assets/images/living/study-in-germany-student-visa-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの大学のキャンパスを歩く学生たち"
+    },
+    {
+      "id": "L048",
+      "kind": "body",
+      "source": "/assets/images/living/dhl-delivered-but-not-received-scene-20261202.webp",
+      "removed_diagrams": [
+        "dhl-missing-parcel-checks.svg"
+      ],
+      "alt": "ドイツの集合住宅の入口付近で荷物の届け先を確認する人"
+    },
+    {
+      "id": "L068",
+      "kind": "body",
+      "source": "/assets/images/living/dentist-germany-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "歯科診療室のトレーの上に歯科クリーニング用の器具を用意する医療従事者"
+    },
+    {
+      "id": "E032",
+      "kind": "body",
+      "source": "/assets/images/events/dresden-striezelmarkt-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "dresden-striezelmarkt-symbols.svg"
+      ],
+      "alt": "粉砂糖をまとったドイツのクリスマス菓子シュトレンの切り口"
+    },
+    {
+      "id": "G009",
+      "kind": "body",
+      "source": "/assets/images/learn-german/shopping-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの市場で野菜について質問する買い物客と店員"
+    },
+    {
+      "id": "E031",
+      "kind": "body",
+      "source": "/assets/images/events/stuttgart-christmas-market-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "stuttgart-christmas-market-highlights.svg"
+      ],
+      "alt": "クリスマスの飾りと明かりで彩られた屋台のイメージ"
+    },
+    {
+      "id": "L078",
+      "kind": "body",
+      "source": "/assets/images/living/germany-visa-types-japanese-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "パスポートと滞在に関する書類を整理する手元"
+    },
+    {
+      "id": "L060",
+      "kind": "body",
+      "source": "/assets/images/living/returning-to-japan-checklist-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "スーツケースのそばで本帰国の書類を確認する旅行者"
+    },
+    {
+      "id": "E034",
+      "kind": "body",
+      "source": "/assets/images/events/nrw-ice-rinks-winter-2026-27-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "夕暮れのイルミネーションの下で楽しむスケートリンクのイメージ"
+    },
+    {
+      "id": "E023",
+      "kind": "body",
+      "source": "/assets/images/events/nuremberg-christkindlesmarkt-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "nuremberg-christkindlesmarkt-specialties.svg"
+      ],
+      "alt": "クリスマスマーケットで買えるレープクーヘンやローストアーモンドなどの食品のイメージ"
+    },
+    {
+      "id": "G003",
+      "kind": "body",
+      "source": "/assets/images/learn-german/work-email-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの職場のデスクで仕事のメールを書く人"
+    },
+    {
+      "id": "L053",
+      "kind": "body",
+      "source": "/assets/images/living/nrw-school-holidays-2026-2027-scene-20261202.webp",
+      "removed_diagrams": [
+        "nrw-school-kita-closures.svg"
+      ],
+      "alt": "家族で学校の休暇に備えて外出する計画を立てる様子"
+    },
+    {
+      "id": "G001",
+      "kind": "body",
+      "source": "/assets/images/learn-german/appointment-phrase-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "スマートフォンで予約の電話をしながらメモをとる人"
+    },
+    {
+      "id": "L093",
+      "kind": "body",
+      "source": "/assets/images/living/germany-import-fees-japan-packages-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツで国際小包と関係書類を確認する人"
+    },
+    {
+      "id": "L073",
+      "kind": "body",
+      "source": "/assets/images/living/christmas-post-germany-to-japan-2026-scene-20261202.webp",
+      "removed_diagrams": [
+        "japan-parcel-checklist.svg"
+      ],
+      "alt": "クリスマスの贈り物とお菓子を小包に詰める手元"
+    },
+    {
+      "id": "L066",
+      "kind": "body",
+      "source": "/assets/images/living/japan-germany-social-security-pension-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "年金関連の書類や過去の給与明細を整理する夫婦の手元"
+    },
+    {
+      "id": "L079",
+      "kind": "body",
+      "source": "/assets/images/living/chancenkarte-germany-japanese-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの街で応募の準備を確認する求職者"
+    },
+    {
+      "id": "L080",
+      "kind": "body",
+      "source": "/assets/images/living/working-holiday-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "working-holiday-germany-work-checks.svg"
+      ],
+      "alt": "ドイツのカフェで働く若い旅行者のイメージ"
+    },
+    {
+      "id": "L092",
+      "kind": "body",
+      "source": "/assets/images/living/japanese-passport-consulate-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "パスポート更新のために書類を準備する人の手元"
+    },
+    {
+      "id": "L084",
+      "kind": "body",
+      "source": "/assets/images/living/employment-contract-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "仕事の契約書を机に広げて内容を確認する二人"
+    },
+    {
+      "id": "L083",
+      "kind": "body",
+      "source": "/assets/images/living/sick-leave-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "体調を崩して自宅で休む人と体温計、温かい飲み物"
+    },
+    {
+      "id": "L085",
+      "kind": "body",
+      "source": "/assets/images/living/werkstudent-student-jobs-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "大学図書館でノートパソコンを使って学習する学生"
+    },
+    {
+      "id": "L089",
+      "kind": "body",
+      "source": "/assets/images/living/bicycle-rules-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの自転車レーンのそばに停められたライトとベル付きの自転車"
+    },
+    {
+      "id": "L091",
+      "kind": "body",
+      "source": "/assets/images/living/leaving-japan-before-moving-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "渡独に向けてパスポートや荷物、必要書類を準備する人"
+    },
+    {
+      "id": "L082",
+      "kind": "body",
+      "source": "/assets/images/living/ausbildung-germany-japanese-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "職業訓練の工房で指導を受けながら部品を測定する手元"
+    },
+    {
+      "id": "L070",
+      "kind": "body",
+      "source": "/assets/images/living/overseas-voting-japan-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "在外選挙の手続きに向けて書類と封筒を準備する手元"
+    },
+    {
+      "id": "L087",
+      "kind": "body",
+      "source": "/assets/images/living/church-tax-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "教会の尖塔が見えるドイツの市街地と手続きに向かう人"
+    },
+    {
+      "id": "L096",
+      "kind": "body",
+      "source": "/assets/images/living/wohngeld-antrag-germany-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "住居の費用の計画を立てる机の上の電卓と鍵"
+    },
+    {
+      "id": "L094",
+      "kind": "body",
+      "source": "/assets/images/living/d-you-eudi-wallet-germany-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "窓口でスマートフォンを使って本人確認をする場面のイメージ"
+    },
+    {
+      "id": "L114",
+      "kind": "body",
+      "source": "/assets/images/living/family-vaccination-before-birth-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "出産前の予防接種について医師に相談する家族"
+    },
+    {
+      "id": "L095",
+      "kind": "body",
+      "source": "/assets/images/living/grundsicherung-buergergeld-germany-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "職業相談窓口で求職者の話を聞く相談員"
+    },
+    {
+      "id": "L111",
+      "kind": "body",
+      "source": "/assets/images/living/certified-translation-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "翻訳業務のために机に広げた書類を確認する翻訳者"
+    },
+    {
+      "id": "L113",
+      "kind": "body",
+      "source": "/assets/images/living/dental-supplementary-insurance-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "歯科医院で歯の模型を使い治療について説明する医療従事者"
+    },
+    {
+      "id": "C026",
+      "kind": "body",
+      "source": "/assets/images/events/german-school-grades-1-to-6-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの教室で学習帳や色鉛筆を広げる生徒の手元"
+    },
+    {
+      "id": "C024",
+      "kind": "body",
+      "source": "/assets/images/events/three-kings-day-sternsinger-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "三賢王の日に使う金紙の王冠や星の飾りを準備する様子"
+    },
+    {
+      "id": "N028",
+      "kind": "body",
+      "source": "/assets/images/events/altersvorsorgedepot-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "自宅で老後の貯蓄計画を確認する人の手元"
+    },
+    {
+      "id": "L110",
+      "kind": "body",
+      "source": "/assets/images/living/birth-registration-foreign-spouse-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "赤ちゃんがいる家庭で出生後の書類を整理している手元"
+    },
+    {
+      "id": "L590",
+      "kind": "body",
+      "source": "/assets/images/living/christmas-tree-disposal-nrw-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "冬の住宅街で回収に出された天然のクリスマスツリー"
+    },
+    {
+      "id": "N031",
+      "kind": "body",
+      "source": "/assets/images/events/wohngeld-reform-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "冬の集合住宅にある暖房器具と家計の請求書"
+    },
+    {
+      "id": "N033",
+      "kind": "body",
+      "source": "/assets/images/events/tax-refund-2022-deadline-december-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "年別の税金関係の書類と電卓を使って申告する手元"
+    },
+    {
+      "id": "N037",
+      "kind": "body",
+      "source": "/assets/images/events/germany-labour-market-october-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツのオフィスで採用に関する相談をする担当者と求職者"
+    },
+    {
+      "id": "C028",
+      "kind": "body",
+      "source": "/assets/images/events/online-shopping-returns-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "返品する衣類を梱包する手元と返送用の段ボール"
+    },
+    {
+      "id": "N035",
+      "kind": "body",
+      "source": "/assets/images/events/sick-note-rules-germany-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "家庭で子どもの体温を確認する親"
+    },
+    {
+      "id": "C030",
+      "kind": "body",
+      "source": "/assets/images/events/unused-vacation-days-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "休暇の旅行に向けて衣類をスーツケースに詰める人"
+    },
+    {
+      "id": "C031",
+      "kind": "body",
+      "source": "/assets/images/events/cancel-contracts-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "contract-cancel-steps.svg"
+      ],
+      "alt": "ジムの契約書とスマートフォンを確認する利用者"
+    },
+    {
+      "id": "E024",
+      "kind": "body",
+      "source": "/assets/images/events/cologne-museumsnacht-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "夜間の展示室で作品を鑑賞する人々のイメージ"
+    },
+    {
+      "id": "E026",
+      "kind": "body",
+      "source": "/assets/images/events/boot-duesseldorf-2027-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ボート展示会のヨットの磨かれたデッキとロープのイメージ"
+    },
+    {
+      "id": "E025",
+      "kind": "body",
+      "source": "/assets/images/events/essen-motor-show-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "モーターショーのクラシックな車両のホイールと展示風景のイメージ"
+    },
+    {
+      "id": "C032",
+      "kind": "body",
+      "source": "/assets/images/events/job-notice-period-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "退職関係の書類と封筒を準備し署名する手元"
+    },
+    {
+      "id": "N032",
+      "kind": "body",
+      "source": "/assets/images/events/flu-covid-vaccination-2026-27-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "冬の診療室で予防接種について相談する患者と医師"
+    },
+    {
+      "id": "N036",
+      "kind": "body",
+      "source": "/assets/images/events/germany-inflation-october-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの食品売り場でパンや果物を選ぶ買い物客"
+    },
+    {
+      "id": "N034",
+      "kind": "body",
+      "source": "/assets/images/events/car-insurance-switch-november-2026-scene-20261202.webp",
+      "removed_diagrams": [
+        "car-insurance-switch-steps.svg"
+      ],
+      "alt": "駐車した車のそばで自動車保険の書類を確認する人"
+    },
+    {
+      "id": "N040",
+      "kind": "body",
+      "source": "/assets/images/events/euro-7-germany-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "自動車整備工場で車両の検査を行う技術者"
+    },
+    {
+      "id": "E028",
+      "kind": "body",
+      "source": "/assets/images/events/duesseldorf-carnival-2026-27-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "カーニバルの車両を彩る青と白の衣装や装飾のイメージ"
+    },
+    {
+      "id": "E040",
+      "kind": "body",
+      "source": "/assets/images/events/christmas-lights-candles-safety-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "クリスマスの室内でろうそくとイルミネーションを飾ったテーブル"
+    },
+    {
+      "id": "G008",
+      "kind": "body",
+      "source": "/assets/images/learn-german/health-insurance-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "健康保険の手続きについて相談窓口で説明を聞く人"
+    },
+    {
+      "id": "N038",
+      "kind": "body",
+      "source": "/assets/images/events/thg-quote-2026-deadline-november-15-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "街中の充電器で電気自動車に充電ケーブルをつなぐ手元"
+    },
+    {
+      "id": "C034",
+      "kind": "body",
+      "source": "/assets/images/events/german-stollen-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "粉砂糖をまぶしたシュトレンの切り口とクリスマスの飾り"
+    },
+    {
+      "id": "G010",
+      "kind": "body",
+      "source": "/assets/images/learn-german/parenting-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "子どもの日々の予定を確認する家庭の様子"
+    },
+    {
+      "id": "G006",
+      "kind": "body",
+      "source": "/assets/images/learn-german/kita-school-inquiry-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの保育施設で保育者と会話する保護者"
+    },
+    {
+      "id": "L590",
+      "kind": "cover",
+      "source": "/assets/img/living/christmas-tree-disposal-nrw-photo-20261202.webp",
+      "previous": "/assets/img/living/christmas-tree-disposal-nrw.webp",
+      "alt": "冬の住宅街でクリスマスツリーを回収場所に運ぶ住民"
+    },
+    {
+      "id": "L590",
+      "kind": "archive_photo",
+      "source": "/assets/img/living/christmas-tree-disposal-nrw.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "E001",
+      "kind": "cover",
+      "source": "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp",
+      "previous": "/assets/img/events/japan-day-duesseldorf.webp",
+      "alt": "ライン川の風景をイメージした夜空を彩る華やかな花火と川面の反射"
+    },
+    {
+      "id": "E001",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/japan-day-duesseldorf.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "E004",
+      "kind": "cover",
+      "source": "/assets/img/events/christmas-markets-duesseldorf-photo-20261202.webp",
+      "previous": "/assets/img/events/christmas-markets-duesseldorf.webp",
+      "alt": "ドイツの旧市街のクリスマスマーケットをイメージした金色の照明と温かい飲み物"
+    },
+    {
+      "id": "E004",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/christmas-markets-duesseldorf.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "G015",
+      "kind": "body",
+      "source": "/assets/images/learn-german/job-seeker-german-route-scene-20261202.webp",
+      "removed_diagrams": [
+        "job-application-prep.webp"
+      ],
+      "alt": "自宅で仕事の面接に向けてドイツ語の受け答えを練習する求職者"
+    },
+    {
+      "id": "E023",
+      "kind": "cover",
+      "source": "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide-photo-20261202.webp",
+      "previous": "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp",
+      "alt": "ニュルンベルクの伝統的なクリスマスマーケットを思わせる赤と白の屋台のイメージ"
+    },
+    {
+      "id": "E023",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "E020",
+      "kind": "cover",
+      "source": "/assets/img/events/kommern-saint-martin-2026-guide-photo-20261202.webp",
+      "previous": "/assets/img/events/kommern-saint-martin-2026-guide.webp",
+      "alt": "歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ"
+    },
+    {
+      "id": "E020",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/kommern-saint-martin-2026-guide.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "N024",
+      "kind": "body",
+      "source": "/assets/images/events/europe-protests-mofa-october-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "市街地で公共交通の情報を確認する旅行者のイメージ"
+    },
+    {
+      "id": "E018",
+      "kind": "cover",
+      "source": "/assets/img/events/essen-light-festival-2026-guide-photo-20261202.webp",
+      "previous": "/assets/img/events/essen-light-festival-2026-guide.webp",
+      "alt": "ドイツの街に光のアート作品が並ぶ幻想的な夜景のイメージ"
+    },
+    {
+      "id": "E018",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/essen-light-festival-2026-guide.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "E027",
+      "kind": "body",
+      "source": "/assets/images/events/cologne-carnival-2026-27-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ラインラントのカーニバルの華やかな衣装と紙吹雪のイメージ"
+    },
+    {
+      "id": "N027",
+      "kind": "body",
+      "source": "/assets/images/events/sugar-drink-tax-germany-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "清涼飲料のボトルが並ぶ売り場のイメージ"
+    },
+    {
+      "id": "G007",
+      "kind": "body",
+      "source": "/assets/images/learn-german/bank-account-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "銀行の窓口で口座開設について相談する人"
+    },
+    {
+      "id": "L121",
+      "kind": "body",
+      "source": "/assets/images/living/bundid-eat-registration-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "スマートフォンと身分証カードを使って本人確認の準備をする人"
+    },
+    {
+      "id": "E036",
+      "kind": "cover",
+      "source": "/assets/img/events/berlin-christmas-markets-2026-guide-photo-20261202.webp",
+      "previous": "/assets/img/events/berlin-christmas-markets-2026-guide.webp",
+      "alt": "白いテントと冬の装飾が並ぶベルリンのクリスマスマーケットを思わせる広場のイメージ"
+    },
+    {
+      "id": "E036",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/berlin-christmas-markets-2026-guide.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "N025",
+      "kind": "body",
+      "source": "/assets/images/events/health-insurance-zusatzbeitrag-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "健康保険と家計の費用を比較する机の上の書類と電卓"
+    },
+    {
+      "id": "L163",
+      "kind": "body",
+      "source": "/assets/images/living/nrw-fruit-picking-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "農園で熟したいちごを摘みかごに集める手元"
+    },
+    {
+      "id": "C019",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-silvester-fireworks-rules-photo-20261202.webp",
+      "previous": "/assets/img/events/germany-silvester-fireworks-rules.webp",
+      "alt": "川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ"
+    },
+    {
+      "id": "C019",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/germany-silvester-fireworks-rules.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "E032",
+      "kind": "cover",
+      "source": "/assets/img/events/dresden-striezelmarkt-2026-guide-photo-20261202.webp",
+      "previous": "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
+      "alt": "大きな木製のクリスマスピラミッドが輝くドイツの冬の広場のイメージ"
+    },
+    {
+      "id": "E032",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "L112",
+      "kind": "body",
+      "source": "/assets/images/living/income-tax-prepayment-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "税金の通知と納付予定をカレンダーや電卓で確認する手元"
+    },
+    {
+      "id": "E021",
+      "kind": "cover",
+      "source": "/assets/img/events/cologne-christmas-markets-2026-guide-photo-20261202.webp",
+      "previous": "/assets/img/events/cologne-christmas-markets-2026-guide.webp",
+      "alt": "ケルン大聖堂を思わせるゴシック建築と華やかなクリスマスマーケットの夜景"
+    },
+    {
+      "id": "E021",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/cologne-christmas-markets-2026-guide.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "C010",
+      "kind": "body",
+      "source": "/assets/images/events/rhineland-carnival-11-11-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ラインラントのカーニバルを思わせる赤と白の帽子や色鮮やかな飾り"
+    },
+    {
+      "id": "L007",
+      "kind": "cover",
+      "source": "/assets/img/living/tax-id-steuernummer-steuerklasse.webp",
+      "previous": "/assets/img/living/tax-id-steuernummer-steuerklasse.webp",
+      "alt": "新しく届いた税務関連の通知書と給与明細を確認する会社員"
+    },
+    {
+      "id": "C023",
+      "kind": "body",
+      "source": "/assets/images/events/ruhr-coal-mining-history-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ルール地方の産業遺産を思わせる歴史的な工場内の機械"
+    },
+    {
+      "id": "L011",
+      "kind": "cover",
+      "source": "/assets/img/living/rundfunkbeitrag-guide.webp",
+      "previous": "/assets/img/living/rundfunkbeitrag-guide.webp",
+      "alt": "テレビのあるドイツのリビングで放送負担金関連の通知を確認する夫婦"
+    },
+    {
+      "id": "C016",
+      "kind": "body",
+      "source": "/assets/images/events/deutsche-bahn-delays-why-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの駅のホームで列車と荷物を待つ旅行者"
+    },
+    {
+      "id": "G022",
+      "kind": "body",
+      "source": "/assets/images/learn-german/duolingo-german-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "スマートフォンで語彙練習に取り組む学習者"
+    },
+    {
+      "id": "G005",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/landlord-housing-email-phrases.webp",
+      "previous": "/assets/img/learn-german/landlord-housing-email-phrases.webp",
+      "alt": "ドイツの住まいで大家さんと話し合う入居者のイメージ"
+    },
+    {
+      "id": "G008",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/health-insurance-phrases.webp",
+      "previous": "/assets/img/learn-german/health-insurance-phrases.webp",
+      "alt": "健康保険の手続きについて相談窓口の職員と会話する人"
+    },
+    {
+      "id": "C012",
+      "kind": "body",
+      "source": "/assets/images/events/germany-public-holidays-by-state-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "カレンダーを見ながら家族で連休の予定を立てる様子"
+    },
+    {
+      "id": "G024",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/vhs-german-course-guide.webp",
+      "previous": "/assets/img/learn-german/vhs-german-course-guide.webp",
+      "alt": "ドイツの成人向け語学講座で会話を練習する参加者たち"
+    },
+    {
+      "id": "G020",
+      "kind": "body",
+      "source": "/assets/images/learn-german/hellotalk-language-exchange-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "スマートフォンで音声メッセージを送り語学を練習する人"
+    },
+    {
+      "id": "C018",
+      "kind": "body",
+      "source": "/assets/images/events/germany-kleingarten-schrebergarten-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "クラインガルテンで収穫したトマトと園芸道具"
+    },
+    {
+      "id": "E031",
+      "kind": "cover",
+      "source": "/assets/img/events/stuttgart-christmas-market-2026-guide-photo-20261202.webp",
+      "previous": "/assets/img/events/stuttgart-christmas-market-2026-guide.webp",
+      "alt": "冬の飾りを屋台の屋根に載せたドイツのクリスマスマーケットのイメージ"
+    },
+    {
+      "id": "E031",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/stuttgart-christmas-market-2026-guide.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "G019",
+      "kind": "body",
+      "source": "/assets/images/learn-german/tandem-language-exchange-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "カフェでノートを開き語学交換を楽しむ二人"
+    },
+    {
+      "id": "E033",
+      "kind": "cover",
+      "source": "/assets/img/events/nrw-christmas-market-day-trips-2026-photo-20261202.webp",
+      "previous": "/assets/img/events/nrw-christmas-market-day-trips-2026.webp",
+      "alt": "ドイツの木組みの家が並ぶ冬の旧市街と明かりに包まれたクリスマスマーケット"
+    },
+    {
+      "id": "E033",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/nrw-christmas-market-day-trips-2026.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "C013",
+      "kind": "cover",
+      "source": "/assets/img/events/advent-wreath-calendar-origin-photo-20261202.webp",
+      "previous": "/assets/img/events/advent-wreath-calendar-origin.webp",
+      "alt": "赤いろうそくとモミの枝を美しく飾ったアドベントクランツ"
+    },
+    {
+      "id": "C013",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/advent-wreath-calendar-origin.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "G005",
+      "kind": "body",
+      "source": "/assets/images/learn-german/landlord-housing-email-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "住まいの問い合わせメールを書く人とドイツの住宅街"
+    },
+    {
+      "id": "G023",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/zdf-listening-german-guide.webp",
+      "previous": "/assets/img/learn-german/zdf-listening-german-guide.webp",
+      "alt": "自宅のソファでタブレットからドイツ語のニュースを聴く学習者"
+    },
+    {
+      "id": "G018",
+      "kind": "body",
+      "source": "/assets/images/learn-german/b2-work-german-route-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの職場の打ち合わせで発言しメモをとるビジネスパーソン"
+    },
+    {
+      "id": "L006",
+      "kind": "cover",
+      "source": "/assets/img/living/bank-account-germany.webp",
+      "previous": "/assets/img/living/bank-account-germany.webp",
+      "alt": "ドイツの銀行窓口で口座開設について相談する日本人の住民"
+    },
+    {
+      "id": "G021",
+      "kind": "body",
+      "source": "/assets/images/learn-german/dw-nicos-weg-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ノートパソコンで語学動画を見ながら学習する人"
+    },
+    {
+      "id": "C014",
+      "kind": "body",
+      "source": "/assets/images/events/germany-cash-payment-habits-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "硬貨を用意してカフェの会計をする手元"
+    },
+    {
+      "id": "L010",
+      "kind": "cover",
+      "source": "/assets/img/living/moving-checklist-germany.webp",
+      "previous": "/assets/img/living/moving-checklist-germany.webp",
+      "alt": "引っ越し先のドイツの住まいへ段ボール箱を運ぶ人"
+    },
+    {
+      "id": "L005",
+      "kind": "cover",
+      "source": "/assets/img/living/schufa-guide.webp",
+      "previous": "/assets/img/living/schufa-guide.webp",
+      "alt": "ドイツの賃貸住宅を見学し申込書類を持つ入居希望者"
+    },
+    {
+      "id": "N026",
+      "kind": "body",
+      "source": "/assets/images/events/germany-inflation-september-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツのスーパーで買ったパンや野菜、乳製品などの食料品"
+    },
+    {
+      "id": "G021",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/dw-nicos-weg-guide.webp",
+      "previous": "/assets/img/learn-german/dw-nicos-weg-guide.webp",
+      "alt": "明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人"
+    },
+    {
+      "id": "G010",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/parenting-phrases.webp",
+      "previous": "/assets/img/learn-german/parenting-phrases.webp",
+      "alt": "ドイツの保育施設で保育者と会話する日本人の親子"
+    },
+    {
+      "id": "G004",
+      "kind": "body",
+      "source": "/assets/images/learn-german/behoerde-anmeldung-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "行政の窓口で書類を手に担当者と話す日本人の住民"
+    },
+    {
+      "id": "G015",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/job-seeker-german-route.webp",
+      "previous": "/assets/img/learn-german/job-seeker-german-route.webp",
+      "alt": "仕事探しに向けて会話を練習する求職者と相談員"
+    },
+    {
+      "id": "C025",
+      "kind": "body",
+      "source": "/assets/images/events/berlin-wall-history-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ベルリンの歴史を伝えるコンクリート壁と彩色のイメージ"
+    },
+    {
+      "id": "E037",
+      "kind": "cover",
+      "source": "/assets/img/events/hamburg-christmas-markets-2026-guide-photo-20261202.webp",
+      "previous": "/assets/img/events/hamburg-christmas-markets-2026-guide.webp",
+      "alt": "北ドイツの歴史ある建物を背景にしたきらびやかな夜のクリスマスマーケットのイメージ"
+    },
+    {
+      "id": "E037",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/hamburg-christmas-markets-2026-guide.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "C035",
+      "kind": "body",
+      "source": "/assets/images/events/barbara-branches-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "barbara-branches-care.svg"
+      ],
+      "alt": "冬の日差しの入る窓辺で花を咲かせたバルバラの枝"
+    },
+    {
+      "id": "L002",
+      "kind": "cover",
+      "source": "/assets/img/living/germany-first-30-days.webp",
+      "previous": "/assets/img/living/germany-first-30-days.webp",
+      "alt": "ドイツの新居で荷物を広げ新生活を始める夫婦"
+    },
+    {
+      "id": "G014",
+      "kind": "body",
+      "source": "/assets/images/learn-german/a1-daily-life-german-route-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの家庭で朝食の準備をしながらドイツ語を学ぶ人"
+    },
+    {
+      "id": "E043",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-events-2027-photo-20261202.webp",
+      "previous": "/assets/img/events/germany-events-2027.webp",
+      "alt": "ドイツの街の広場で屋外イベントと食事を楽しむ家族のイメージ"
+    },
+    {
+      "id": "E043",
+      "kind": "archive_photo",
+      "source": "/assets/img/events/germany-events-2027.webp",
+      "credit": "Original documented photograph retained in article"
+    },
+    {
+      "id": "N029",
+      "kind": "body",
+      "source": "/assets/images/events/pflegeversicherung-reform-2027-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "自宅のテーブルで高齢者と介護者が温かい飲み物を楽しむ様子"
+    },
+    {
+      "id": "G016",
+      "kind": "cover",
+      "source": "/assets/img/learn-german/parenting-german-route.webp",
+      "previous": "/assets/img/learn-german/parenting-german-route.webp",
+      "alt": "ドイツの家庭で朝の通園や学校の準備をする親子"
+    },
+    {
+      "id": "G013",
+      "kind": "body",
+      "source": "/assets/images/learn-german/arrival-german-learning-route-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツで新生活を始めた人が自宅で単語を学ぶ様子"
+    },
+    {
+      "id": "G025",
+      "kind": "body",
+      "source": "/assets/images/learn-german/german-news-reading-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "朝食のテーブルでドイツの新聞を読む人"
+    },
+    {
+      "id": "G017",
+      "kind": "body",
+      "source": "/assets/images/learn-german/b1-daily-life-german-route-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "カフェでドイツ語の会話を練習する二人"
+    },
+    {
+      "id": "G023",
+      "kind": "body",
+      "source": "/assets/images/learn-german/zdf-listening-german-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ノートパソコンでニュース動画を聴きながらメモをとる人"
+    },
+    {
+      "id": "G030",
+      "kind": "body",
+      "source": "/assets/images/learn-german/christmas-new-year-greetings-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "クリスマスの飾りのそばで年末の挨拶カードを書く人"
+    },
+    {
+      "id": "G028",
+      "kind": "body",
+      "source": "/assets/images/learn-german/pharmacy-prescription-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの薬局で薬剤師に質問する日本人の住民"
+    },
+    {
+      "id": "N030",
+      "kind": "body",
+      "source": "/assets/images/events/germany-rent-law-reform-furnished-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "家具付きの賃貸住宅を見学する入居希望者と案内担当者"
+    },
+    {
+      "id": "G024",
+      "kind": "body",
+      "source": "/assets/images/learn-german/vhs-german-course-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "地域の成人向け語学教室で勉強する参加者"
+    },
+    {
+      "id": "G029",
+      "kind": "body",
+      "source": "/assets/images/learn-german/utilities-internet-contract-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "自宅の通信機器を確認し電話で契約について問い合わせる人"
+    },
+    {
+      "id": "G026",
+      "kind": "body",
+      "source": "/assets/images/learn-german/travel-german-phrases-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ホテルで受付担当者と会話する旅行者"
+    },
+    {
+      "id": "T021",
+      "kind": "body",
+      "source": "/assets/images/living/bad-wildungen-weekend-trip-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの保養地を思わせる木組みの建物と花のある旧市街の通り"
+    },
+    {
+      "id": "E008",
+      "kind": "body",
+      "source": "/assets/images/events/natsu-hikari-japan-festival-cologne-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "日本の夏祭りをテーマにしたドイツのイベントで屋台と提灯を楽しむ人々のイメージ"
+    },
+    {
+      "id": "N002",
+      "kind": "body",
+      "source": "/assets/images/events/world-cup-germany-basic-checks-scene-20261202.webp",
+      "removed_diagrams": [
+        "duesseldorf-family-park-rest-editorial-v1.webp"
+      ],
+      "alt": "ドイツのパブでサッカーの試合を一緒に観戦する人々"
+    },
+    {
+      "id": "E014",
+      "kind": "body",
+      "source": "/assets/images/events/duesseldorf-oktoberfest-2026-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "duesseldorf-family-park-rest-editorial-v1.webp"
+      ],
+      "alt": "オクトーバーフェストを思わせる会場でビールとプレッツェルを楽しむ人々のイメージ"
+    },
+    {
+      "id": "E002",
+      "kind": "body",
+      "source": "/assets/images/events/cologne-flea-market-scene-20261202.webp",
+      "removed_diagrams": [
+        "cologne-rheinpark-family-rest-editorial-v1.webp"
+      ],
+      "alt": "ドイツの屋外フリーマーケットで古い食器や本を選ぶ買い物客"
+    },
+    {
+      "id": "L118",
+      "kind": "body",
+      "source": "/assets/images/living/duesseldorf-relocation-guide-scene-20261202.webp",
+      "removed_diagrams": [
+        "anmeldung-preparation.webp"
+      ],
+      "alt": "デュッセルドルフで新生活を始める家族が荷物や移住の書類を整理する様子"
     }
-  ]
+  ],
+  "result": {
+    "published_articles": 290,
+    "updated_articles": 169,
+    "new_ai_cover_images": 116,
+    "new_ai_body_images": 155,
+    "preserved_archive_photos_in_body": 15,
+    "redundant_body_graphics_removed": 40,
+    "inline_image_placements_after": 978,
+    "svg_placements_after": 269,
+    "articles_with_raster_body_images": 290,
+    "articles_without_raster_body_images": [],
+    "duplicate_cover_content_groups": []
+  }
 }

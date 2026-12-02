@@ -56,6 +56,8 @@ image_credit: "J-Connect"
 - **安い標準商品**：費用を低く抑えた標準的な商品を用意する
 - **受け取り方を広げる**：一生受け取る年金に加えて、期間を決めて受け取る方法も選べる
 
+![自宅で老後の貯蓄計画を確認する人の手元](/assets/images/events/altersvorsorgedepot-2027-scene-20261202.webp "AI生成の編集イメージ。自宅で老後の貯蓄計画を確認する人の手元。")
+
 ## 国の補助は、最大で年540ユーロ
 
 これまでのリースター年金では、決まった額（年175ユーロ）の基本補助がありました。新しい制度では、**自分で積み立てた金額に応じて**補助が決まります（[連邦財務省：よくある質問](https://www.bundesfinanzministerium.de/Content/DE/FAQ/reform-der-privaten-altersvorsorge.html)）。

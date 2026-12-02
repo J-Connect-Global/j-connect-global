@@ -11,13 +11,14 @@ updated_at: "2026-11-27"
 last_verified: "2026-06-20"
 tags: ["職場","会議","A2"]
 canonical_url: "/germany/ja/learn-german/workplace-conversation-phrases/"
-image_alt: "同僚3人がノートとパソコンを置いたテーブルを囲み、仕事の内容を確認する編集イラスト"
-image_caption: "AI生成の編集イラスト。実在の人物・職場・会議を記録したものではありません。"
-image_credit: "J-Connect Global"
+image_alt: "ドイツのオフィスで仕事について話し合う同僚たち"
+image_caption: "AI生成の編集イメージ。ドイツのオフィスで仕事について話し合う同僚たち。"
+image_credit: "J-Connect"
 official_sources:
   - title: "Goethe-Institut：職場の呼びかけ du / Sie の練習（2026年11月27日確認）"
     url: "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds1.html"
 related_articles: ["work-email-phrases", "telephone-phrases", "appointment-phrase"]
+image: "/assets/img/learn-german/workplace-conversation-phrases.webp"
 ---
 
 # 職場会話で使うドイツ語
@@ -65,6 +66,8 @@ related_articles: ["work-email-phrases", "telephone-phrases", "appointment-phras
 | 優先順位 | Welche Aufgabe hat Vorrang? | どの作業を優先すればよいですか。 |
 | 復唱 | Ich soll also die Liste bis Freitag aktualisieren. Stimmt das? | つまり金曜日までにリストを更新するのですね。合っていますか。 |
 | 遅れる見込み | Ich schaffe es voraussichtlich erst bis Montag. Wäre das in Ordnung? | 完了は月曜日になる見込みです。それでも大丈夫でしょうか。 |
+
+![同僚とパソコンを見ながら相談する仕事の場面](/assets/images/learn-german/workplace-conversation-phrases-scene-20261202.webp "AI生成の編集イメージ。同僚とパソコンを見ながら相談する仕事の場面。")
 
 ## 会議での会話例
 

@@ -30,9 +30,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/car-insurance-switch-november-2026/"
 official_url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/kfzversicherung-ueberpruefen-und-mehrere-hundert-euro-sparen-11490"
 image: "/assets/img/events/car-insurance-switch-november-2026.webp"
-image_alt: "11月の住宅街に止められた車と、書類を持って歩く人を描いたイラスト"
-image_caption: "イラスト：J-Connect。自動車保険のテーマを表したもので、特定の保険会社や商品を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "車の鍵と保険の書類を確認するドライバー"
+image_caption: "AI生成の編集イメージ。車の鍵と保険の書類を確認するドライバー。"
+image_credit: "J-Connect"
 ---
 
 # 車の保険を見直すなら11月30日まで｜2026年の乗り換え期限と、値上げのときの特別解約
@@ -53,6 +53,8 @@ image_credit: "Illustration / J-Connect"
 
 ![保険の1年が1月1日に始まる契約は、11月30日までに解約の通知が保険会社に届いている必要があり、2026年の11月30日は月曜日、値上げの通知を受け取った場合は受け取ってから1か月以内に特別な解約ができることを示した図](/assets/images/events/car-insurance-switch-deadline-2026.svg "図解：J-Connect。消費者センターとADACの資料に基づく（2026年10月29日参照）。")
 
+![駐車した車のそばで自動車保険の書類を確認する人](/assets/images/events/car-insurance-switch-november-2026-scene-20261202.webp "AI生成の編集イメージ。駐車した車のそばで自動車保険の書類を確認する人。")
+
 ## 値上げの通知が来たら「特別な解約」ができる
 
 11月30日を過ぎても、乗り換えられる場合があります。保険料が上がったときの「特別な解約の権利（Sonderkündigungsrecht）」です。
@@ -72,8 +74,6 @@ ADACは、**新しい保険の契約が決まってから、古い保険を解�
 2. **比べる**：比較サイトで見積もりを取ります。保険料だけでなく、免責額（自己負担額）や、車両保険の補償の範囲も比べましょう。
 3. **新しい保険に申し込む**：契約が成立したことを確認します。多くの場合、新しい保険会社が乗り換えの手続きの一部を代わりに行ってくれます。
 4. **古い保険を解約する**：解約の通知は、文書で出すのが確実です。値上げによる特別な解約の場合は、その理由も書いておきます。届いた日を証明できるよう、書留など記録の残る方法で送りましょう。
-
-![自動車保険の乗り換えは、今の契約を確認し、見積もりを比べ、新しい保険の契約が決まってから、古い保険を文書で解約するという4つの手順を示した図](/assets/images/events/car-insurance-switch-steps.svg "図解：J-Connect。ADACの資料に基づく（2026年10月29日参照）。")
 
 ## 気をつけたいポイント
 

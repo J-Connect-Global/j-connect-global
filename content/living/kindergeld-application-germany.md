@@ -13,9 +13,9 @@ next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/kindergeld-application-germany/"
 tags: ["Kindergeld", "児童手当", "子育て", "家族手当金庫", "申請", "滞在許可", "税番号"]
 image: "/assets/img/living/kindergeld-application-germany.webp"
-image_alt: "机の上にノートパソコンと封筒、子どものおもちゃの積み木が置かれた、家族の手続きを表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。子育ての手続きを表したもので、実在の書類や人物を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "子どもと自宅で児童手当の書類を確認する親"
+image_caption: "AI生成の編集イメージ。子どもと自宅で児童手当の書類を確認する親。"
+image_credit: "J-Connect"
 related_articles: ["kindergeld-auszahlungstermine-2027", "birth-procedures-germany", "elterngeld-guide-germany", "tax-id-steuernummer-steuerklasse", "family-reunification-spouse-work-germany"]
 official_sources:
   - title: "所得税法第62条：児童手当を受け取れる人（外国人の条件）"
@@ -51,6 +51,8 @@ official_sources:
 支給日の一覧は[児童手当の2027年の支給日](/germany/ja/living/kindergeld-auszahlungstermine-2027/)にまとめています。
 
 ![日本国籍の親が児童手当を受け取れる滞在許可の図。永住許可、EUブルーカード、就労できる滞在許可、家族の滞在許可で就労できるものは対象、留学と卒業後の求職の滞在許可は働いているかで決まり、最初のチャンスカードは対象外であることを示す](/assets/images/living/seo/kindergeld-residence-permits.svg "図解：J-Connect。根拠：所得税法第62条第2項。主な種類のみです。2026年11月6日確認。")
+
+![家族関係の申請書類を封筒に入れて準備する親の手元](/assets/images/living/kindergeld-application-germany-scene-20261202.webp "AI生成の編集イメージ。家族関係の申請書類を封筒に入れて準備する親の手元。")
 
 ## 日本国籍の親が受け取れる条件
 

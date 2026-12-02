@@ -13,9 +13,9 @@ next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/ausbildung-germany-japanese/"
 tags: ["職業訓練", "Ausbildung", "アウスビルドゥング", "滞在許可", "ドイツ就職", "資格", "手当"]
 image: "/assets/img/living/ausbildung-germany-japanese.webp"
-image_alt: "工具が掛かった壁の前の作業台に、料理人の帽子とエプロン、焼きたてのパン、工具が並ぶ、職業訓練を表したイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。職業訓練を表したもので、実在の職場を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "ドイツの職業訓練工房で指導を受ける若い訓練生"
+image_caption: "AI生成の編集イメージ。ドイツの職業訓練工房で指導を受ける若い訓練生。"
+image_credit: "J-Connect"
 related_articles: ["germany-visa-types-japanese", "employment-contract-germany", "chancenkarte-germany-japanese", "permanent-residence-germany", "health-insurance-guide"]
 official_sources:
   - title: "職業訓練法第17条：訓練手当と最低額"
@@ -49,6 +49,8 @@ official_sources:
 - **修了後**：資格を生かした仕事に就けば、専門人材の滞在許可に切り替えられます。永住許可への近道にもなります
 
 ![職業訓練のしくみの図。訓練先の会社で週3〜4日働き、職業学校で週1〜2日学び、修了試験で国家資格を取るという流れと、毎月の手当を示す](/assets/images/living/seo/ausbildung-dual-system.svg "図解：J-Connect。根拠：職業訓練法。週の配分は職業や地域で異なります。2026年11月6日確認。")
+
+![職業訓練の工房で指導を受けながら部品を測定する手元](/assets/images/living/ausbildung-germany-japanese-scene-20261202.webp "AI生成の編集イメージ。職業訓練の工房で指導を受けながら部品を測定する手元。")
 
 ## 職業訓練のしくみ
 

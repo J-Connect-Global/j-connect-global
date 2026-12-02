@@ -112,6 +112,8 @@ image_credit: "J-Connect"
 
 国会でも議論は続いています。2026年4月、緑の党の会派は、すべての道路で最高速度を130km/h以下にする法案を連邦議会に提出しました。この法案は2026年7月9日の採決で、賛成137票、反対467票で否決されました（[連邦議会 審議記録](https://dip.bundestag.de/vorgang/gesetz-zur-%C3%A4nderung-des-stra%C3%9Fenverkehrsgesetzes-tempolimit/333696)）。少なくとも当面は、「推奨130km/h」の仕組みが続くことになります。
 
+![アウトバーンの近くから眺める道路と緑豊かな風景](/assets/images/events/germany-autobahn-speed-limit-scene-20261202.webp "AI生成の編集イメージ。アウトバーンの近くから眺める道路と緑豊かな風景。")
+
 ## 最初のアウトバーンは、ケルンとボンの間にあった
 
 最後に、NRWに住む人にうれしい雑学を一つ。ドイツで最初の「自動車専用の高速道路」は、ケルンとボンを結ぶ道路でした。

@@ -32,9 +32,9 @@ last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/job-notice-period-germany/"
 official_url: "https://www.gesetze-im-internet.de/bgb/__622.html"
 image: "/assets/img/events/job-notice-period-germany.webp"
-image_alt: "机で手紙に万年筆で署名する人と、私物を入れた段ボール箱を描いたイラスト"
-image_caption: "イラスト：J-Connect。退職の手続きのテーマを表したもので、特定の会社や書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "オフィスで退職関係の書類を準備するビジネスパーソン"
+image_caption: "AI生成の編集イメージ。オフィスで退職関係の書類を準備するビジネスパーソン。"
+image_credit: "J-Connect"
 ---
 
 # ドイツで仕事を辞めるときの解約の期間｜原則4週間、試用期間は2週間、退職届は「手書きの署名」が必要
@@ -54,6 +54,8 @@ image_credit: "Illustration / J-Connect"
 ### 試用期間中は「2週間」
 
 試用期間（Probezeit）中は、どちらからでも**2週間の期間**で解約できます。試用期間は最長6か月までです（[民法 第622条](https://www.gesetze-im-internet.de/bgb/__622.html)）。この場合は、「15日か月末」に合わせる必要はありません。
+
+![退職関係の書類と封筒を準備し署名する手元](/assets/images/events/job-notice-period-germany-scene-20261202.webp "AI生成の編集イメージ。退職関係の書類と封筒を準備し署名する手元。")
 
 ## 会社から解約する場合は、勤めた年数で長くなる
 

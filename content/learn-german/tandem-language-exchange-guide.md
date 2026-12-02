@@ -11,6 +11,7 @@ last_verified: "2026-07-16"
 tags: ["Tandem","言語交換","会話"]
 canonical_url: "/germany/ja/learn-german/tandem-language-exchange-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-20"
 ---
 
 # Tandemとは？ドイツ語会話練習に使える言語交換アプリ
@@ -20,6 +21,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ## これは何か
 
 Tandemは、学びたい言語と教えられる言語を交換しながら、相手とチャットや通話で練習する言語交換アプリです。ドイツ語を実際に使う練習相手を探したいときの候補になります。
+
+![カフェでノートを開き語学交換を楽しむ二人](/assets/images/learn-german/tandem-language-exchange-guide-scene-20261202.webp "AI生成の編集イメージ。カフェでノートを開き語学交換を楽しむ二人。")
 
 ## できること
 

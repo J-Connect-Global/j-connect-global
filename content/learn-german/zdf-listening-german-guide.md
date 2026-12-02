@@ -10,7 +10,11 @@ published_at: "2026-06-20"
 last_verified: "2026-07-16"
 tags: ["ZDF","リスニング","B1"]
 canonical_url: "/germany/ja/learn-german/zdf-listening-german-guide/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。自宅のソファでタブレットからドイツ語のニュースを聴く学習者。"
+image: "/assets/img/learn-german/zdf-listening-german-guide.webp"
+image_alt: "自宅のソファでタブレットからドイツ語のニュースを聴く学習者"
+image_credit: "J-Connect"
+updated_at: "2026-06-20"
 ---
 
 # ZDFでドイツ語リスニングを鍛える方法
@@ -20,6 +24,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ## これは何か
 
 ZDFはドイツの公共放送局です。ニュース、ドキュメンタリー、番組動画などを通じて、実際のドイツ語を聞く練習に使えます。
+
+![ノートパソコンでニュース動画を聴きながらメモをとる人](/assets/images/learn-german/zdf-listening-german-guide-scene-20261202.webp "AI生成の編集イメージ。ノートパソコンでニュース動画を聴きながらメモをとる人。")
 
 ## できること
 

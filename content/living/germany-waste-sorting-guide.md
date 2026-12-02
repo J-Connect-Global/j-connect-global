@@ -65,8 +65,6 @@ official_sources:
 
 ただし、電気製品、電池・充電池、ガスボンベ、薬品や塗料の付いた包装などはこの容器の対象ではありません。材質だけでは決められない物は、[AWISTAの品目別検索](https://www.awista-kommunal.de/abfall-abc)で確認します。近隣のErkrathやNeussなどでは、各市の分別案内を使ってください。
 
-![包装用の黄色い容器とデュッセルドルフの資源容器を比較した図](/assets/images/living/seo/waste-local-rules.svg "図解：J-Connect。根拠：AWISTA Kommunalの資源容器案内。黄色という色だけで全国共通と判断しない。")
-
 空の包装は、きれいに洗う必要はありません。中身を使い切り、ヨーグルト容器のアルミ蓋など外せる部分を分け、異なる素材を重ねて詰め込まないようにします。[AWISTAの対象・対象外一覧](https://www.awista-kommunal.de/wertstofftonne)から個別の条件を確認できます。
 
 ## 間違いやすい五つの品目

@@ -12,6 +12,7 @@ published_at: "2026-06-28"
 last_verified: "2026-07-16"
 canonical_url: "/germany/ja/learn-german/german-news-reading-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+updated_at: "2026-06-28"
 ---
 
 # ドイツ語ニュースを読んで語彙と読解力を伸ばす
@@ -21,6 +22,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ## まず見出しとリードだけ読む
 
 最初から本文を全部読もうとせず、見出し、写真キャプション、最初の段落だけを確認します。何についての記事か、誰に関係する話か、日付や場所はどこかをつかめれば十分です。
+
+![朝食のテーブルでドイツの新聞を読む人](/assets/images/learn-german/german-news-reading-guide-scene-20261202.webp "AI生成の編集イメージ。朝食のテーブルでドイツの新聞を読む人。")
 
 ## すべての単語を理解しようとしない
 

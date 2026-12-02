@@ -68,6 +68,7 @@ image_credit: "AI-generated editorial image / J-Connect Global"
 
 シーズンの顔は、王子・農夫・乙女の「三人組」（Dreigestirn）です。2027年の三人組には、王子マリウス1世、農夫アレックス、乙女ヨハンナが就任予定と発表されています。乙女の役は、伝統どおり男性が務めます（[祭典委員会：2027年の三人組](https://koelnerkarneval.de/koelner-dreigestirne/koelner-dreigestirn)）。
 
+![ラインラントのカーニバルの華やかな衣装と紙吹雪のイメージ](/assets/images/events/cologne-carnival-2026-27-guide-scene-20261202.webp "AI生成の編集イメージ。ラインラントのカーニバルの華やかな衣装と紙吹雪のイメージ。")
 
 ## 11月11日（水）：旧市街の広場で迎える11時11分
 

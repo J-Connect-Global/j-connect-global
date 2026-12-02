@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/germany-kleingarten-schrebergarten/"
 official_url: "https://kleingarten-bund.de/de/bundesverband/zahlen-und-fakten"
 image: "/assets/img/events/germany-kleingarten-schrebergarten.webp"
-image_alt: "小さな木の小屋と野菜の畑がある、ドイツの市民農園の区画を描いたイラスト"
-image_caption: "イラスト：J-Connect。市民農園のテーマを表したもので、特定の農園を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "花や野菜が育つドイツのクラインガルテンと小さな庭の小屋"
+image_caption: "AI生成の編集イメージ。花や野菜が育つドイツのクラインガルテンと小さな庭の小屋。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの「クラインガルテン」とは？｜線路沿いに並ぶ小さな庭と、法律で決まった小屋の大きさ

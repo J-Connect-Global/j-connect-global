@@ -8,7 +8,7 @@ tags: ["ごみ分別", "デュッセルドルフ", "NRW", "リサイクル", "�
 published: true
 status: "published"
 published_at: "2026-09-28"
-updated_at: "2026-11-25"
+updated_at: "2026-12-02"
 last_verified: "2026-09-28"
 next_review: "2027-03-28"
 canonical_url: "/germany/ja/living/germany-waste-sorting-guide/"
@@ -56,6 +56,8 @@ official_sources:
 | 一般ごみ（Restmüll） | 紙おむつ、掃きごみなど | 電池・電気製品・危険物を混ぜない |
 
 これは入口の表です。容器の色は全国統一の判断基準ではありません。特に引っ越した直後は、前の自治体の習慣をそのまま持ち込まないようにしましょう。[連邦環境庁の分別案内](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiger-muelltrennung-ressourcen-schonen-umwelt)が全国的な考え方を整理しています。
+
+![ドイツの住宅のごみ収集場所に並ぶ資源ごみの容器と分別する家庭ごみ](/assets/images/living/germany-waste-sorting-guide-scene-20261202.webp "AI生成の編集イメージ。ドイツの住宅のごみ収集場所に並ぶ資源ごみの容器と分別する家庭ごみ。")
 
 ## デュッセルドルフの黄色い容器は「包装だけ」ではない
 

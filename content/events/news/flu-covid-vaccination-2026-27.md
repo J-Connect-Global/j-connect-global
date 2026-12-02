@@ -27,14 +27,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/flu-covid-vaccination-2026-27/"
 official_url: "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfungen-A-Z/COVID-19/Impfempfehlung-Zusfassung.html"
 image: "/assets/img/events/flu-covid-vaccination-2026-27.webp"
-image_alt: "診察室で大人の腕にワクチンを接種する医師の手元を描いたイラスト"
-image_caption: "イラスト：J-Connect。予防接種のテーマを表したもので、特定のワクチンや医療機関を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "診療室でワクチン接種の準備をする医療従事者"
+image_caption: "AI生成の編集イメージ。診療室でワクチン接種の準備をする医療従事者。"
+image_credit: "J-Connect"
 ---
 
 # 【2026/27年の冬】インフルエンザとコロナのワクチン、誰が受ける？｜コロナの定期接種は75歳以上に変更

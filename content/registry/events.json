@@ -3032,7 +3032,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-21",
-    "updated_at": "2026-10-21",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-10-21",
     "canonical_url": "/germany/ja/events/news/europe-protests-mofa-october-2026/",
     "official_url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C052.html",
@@ -3051,7 +3051,9 @@
       "next_review_due": "2026-10-30"
     },
     "image": "/assets/img/events/europe-protests-mofa-october-2026.webp",
-    "image_alt": "ヨーロッパの大きな駅で、スマートフォンで安全情報を確認する旅行者を描いたイラスト"
+    "image_alt": "ヨーロッパの都市広場でプラカードを持つ人々の集会のイメージ",
+    "image_caption": "AI生成の編集イメージ。ヨーロッパの都市広場でプラカードを持つ人々の集会のイメージ。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "health-insurance-zusatzbeitrag-2027",
@@ -3250,7 +3252,7 @@
       "NRW",
       "祝日"
     ],
-    "updated_at": "2026-10-28",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "germany-winter-time-2026",
       "german-bread-culture",
@@ -3290,7 +3292,9 @@
       }
     ],
     "image": "/assets/img/events/germany-sunday-rest-shops-closed.webp",
-    "image_alt": "日曜の朝、お店が閉まった静かな歩行者天国を歩く人を描いたイラスト"
+    "image_alt": "日曜の朝、店が閉まったドイツの旧市街の通り",
+    "image_caption": "AI生成の編集イメージ。日曜の朝、店が閉まったドイツの旧市街の通り。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "germany-autobahn-speed-limit",
@@ -3328,7 +3332,7 @@
       "ボン",
       "NRW"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "winter-tires-germany-2026",
       "germany-train-travel-guide",
@@ -3365,7 +3369,9 @@
       }
     ],
     "image": "/assets/img/events/germany-autobahn-speed-limit.webp",
-    "image_alt": "緑の田園地帯を通るアウトバーンと、走る車を描いたイラスト"
+    "image_alt": "緑の丘陵地帯を通るドイツのアウトバーンと車両",
+    "image_caption": "AI生成の編集イメージ。緑の丘陵地帯を通るドイツのアウトバーンと車両。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "german-beer-purity-law",
@@ -3403,7 +3409,7 @@
       "バイエルン",
       "NRW"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "german-bread-culture",
       "cologne-city-guide",
@@ -3440,7 +3446,9 @@
       }
     ],
     "image": "/assets/img/events/german-beer-purity-law.webp",
-    "image_alt": "木のテーブルの上のビールのグラスと、大麦とホップを描いたイラスト"
+    "image_alt": "黄金色のドイツビールと大麦、ホップが並ぶ醸造所のカウンター",
+    "image_caption": "AI生成の編集イメージ。黄金色のドイツビールと大麦、ホップが並ぶ醸造所のカウンター。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "rhineland-carnival-11-11",
@@ -3556,7 +3564,7 @@
       "ケルン",
       "NRW"
     ],
-    "updated_at": "2026-10-27",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "germany-winter-mold-ventilation",
       "rent-apartment-germany",
@@ -3593,7 +3601,9 @@
       }
     ],
     "image": "/assets/img/events/germany-tap-water-drinkable.webp",
-    "image_alt": "台所の蛇口から、グラスに注がれる透明な水道水を描いたイラスト"
+    "image_alt": "透明な飲料水をコップに注ぐキッチンの水栓",
+    "image_caption": "AI生成の編集イメージ。透明な飲料水をコップに注ぐキッチンの水栓。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "germany-public-holidays-by-state",
@@ -3631,7 +3641,7 @@
       "聖体祭",
       "2027年"
     ],
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "nrw-public-holidays-2027",
       "germany-sunday-rest-shops-closed",
@@ -3670,7 +3680,9 @@
       }
     ],
     "image": "/assets/img/events/germany-public-holidays-by-state.webp",
-    "image_alt": "祝日の朝、お店が閉まった静かな旧市街の広場を歩く家族を描いたイラスト"
+    "image_alt": "休日のドイツの歴史ある街の広場を散歩する家族",
+    "image_caption": "AI生成の編集イメージ。休日のドイツの歴史ある街の広場を散歩する家族。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "advent-wreath-calendar-origin",
@@ -3786,7 +3798,7 @@
       "買い物",
       "支払い"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "bank-account-germany",
       "germany-sunday-rest-shops-closed",
@@ -3816,7 +3828,9 @@
       }
     ],
     "image": "/assets/img/events/germany-cash-payment-habits.webp",
-    "image_alt": "パン屋のカウンターで、ユーロの硬貨と紙幣で支払う手元を描いたイラスト"
+    "image_alt": "ドイツのパン屋でユーロ硬貨と紙幣を取り出して支払う手元",
+    "image_caption": "AI生成の編集イメージ。ドイツのパン屋でユーロ硬貨と紙幣を取り出して支払う手元。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "christmas-tree-origin-germany",
@@ -3927,7 +3941,7 @@
       "ドイツ生活",
       "ICE"
     ],
-    "updated_at": "2026-10-27",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "germany-train-travel-guide",
       "germany-autobahn-speed-limit",
@@ -3965,7 +3979,9 @@
       }
     ],
     "image": "/assets/img/events/deutsche-bahn-delays-why.webp",
-    "image_alt": "曇りの日、ホームに到着する赤い列車と、荷物を持って待つ乗客を描いたイラスト"
+    "image_alt": "ドイツの鉄道駅で運行状況を確認しながら待つ旅行者",
+    "image_caption": "AI生成の編集イメージ。ドイツの鉄道駅で運行状況を確認しながら待つ旅行者。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "german-wine-regions-guide",
@@ -4002,7 +4018,7 @@
       "食文化",
       "ライン川"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "german-beer-purity-law",
       "rhine-river-relax-guide",
@@ -4039,7 +4055,9 @@
       }
     ],
     "image": "/assets/img/events/german-wine-regions-guide.webp",
-    "image_alt": "秋の日差しに照らされた、川沿いの急斜面のぶどう畑を描いたイラスト"
+    "image_alt": "ライン川沿いのブドウ畑を眺めるワインのテラス",
+    "image_caption": "AI生成の編集イメージ。ライン川沿いのブドウ畑を眺めるワインのテラス。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "germany-winery-tours",
@@ -4150,7 +4168,7 @@
       "デュッセルドルフ",
       "ケルン"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "germany-autumn-forest-walk",
       "germany-sunday-rest-shops-closed",
@@ -4187,7 +4205,9 @@
       }
     ],
     "image": "/assets/img/events/germany-kleingarten-schrebergarten.webp",
-    "image_alt": "小さな木の小屋と野菜の畑がある、ドイツの市民農園の区画を描いたイラスト"
+    "image_alt": "花や野菜が育つドイツのクラインガルテンと小さな庭の小屋",
+    "image_caption": "AI生成の編集イメージ。花や野菜が育つドイツのクラインガルテンと小さな庭の小屋。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "germany-silvester-fireworks-rules",
@@ -4476,7 +4496,7 @@
       "歴史",
       "NRW"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "cologne-city-guide",
       "cologne-family-trip",
@@ -4510,7 +4530,9 @@
       }
     ],
     "image": "/assets/img/events/cologne-cathedral-632-years.webp",
-    "image_alt": "夕暮れのライン川のほとりにそびえるゴシック様式の大聖堂の2本の尖塔を描いたイラスト"
+    "image_alt": "夕日に照らされたドイツのゴシック様式の大聖堂の尖塔",
+    "image_caption": "AI生成の編集イメージ。夕日に照らされたドイツのゴシック様式の大聖堂の尖塔。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "ruhr-coal-mining-history",
@@ -4774,7 +4796,7 @@
       "ドイツ雑学",
       "NRW"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "kita-u3-tagesmutter-guide",
       "nrw-school-holidays-2026-2027",
@@ -4805,7 +4827,9 @@
       }
     ],
     "image": "/assets/img/events/german-school-grades-1-to-6.webp",
-    "image_alt": "子どもの学習机のノートを、親が指さしている手元を描いたイラスト"
+    "image_alt": "学校の机に置かれた赤ペンと採点済みの学習ノート",
+    "image_caption": "AI生成の編集イメージ。学校の机に置かれた赤ペンと採点済みの学習ノート。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "germany-inflation-september-2026",
@@ -4978,7 +5002,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "germany-january-2027-changes",
       "germany-inflation-september-2026",
@@ -5017,7 +5041,9 @@
       }
     ],
     "image": "/assets/img/events/altersvorsorgedepot-2027.webp",
-    "image_alt": "台所のテーブルで、右肩上がりのグラフが表示されたタブレットを操作する手元を描いたイラスト"
+    "image_alt": "自宅で老後資金の計画を立てる夫婦",
+    "image_caption": "AI生成の編集イメージ。自宅で老後資金の計画を立てる夫婦。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "pflegeversicherung-reform-2027",
@@ -5272,7 +5298,7 @@
       "冬",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "doctor-appointment-germany",
       "health-insurance-guide",
@@ -5306,7 +5332,9 @@
       }
     ],
     "image": "/assets/img/events/flu-covid-vaccination-2026-27.webp",
-    "image_alt": "診察室で大人の腕にワクチンを接種する医師の手元を描いたイラスト"
+    "image_alt": "診療室でワクチン接種の準備をする医療従事者",
+    "image_caption": "AI生成の編集イメージ。診療室でワクチン接種の準備をする医療従事者。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "tax-refund-2022-deadline-december-2026",
@@ -5575,7 +5603,7 @@
       "NRW",
       "ドイツ生活"
     ],
-    "updated_at": "2026-11-18",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "rent-apartment-germany",
       "winter-tires-germany-2026",
@@ -5630,9 +5658,11 @@
       }
     ],
     "image": "/assets/img/events/snow-ice-clearing-duty-germany.webp",
-    "image_alt": "朝早く、集合住宅の前の歩道の雪をスコップで片付ける人を描いたイラスト",
+    "image_alt": "雪の積もったドイツの住宅前の歩道を除雪する住民",
     "area": "NRW",
-    "next_review": "2027-02-18"
+    "next_review": "2027-02-18",
+    "image_caption": "AI生成の編集イメージ。雪の積もったドイツの住宅前の歩道を除雪する住民。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "online-shopping-returns-germany",
@@ -5746,7 +5776,7 @@
       "ドイツ雑学",
       "季節文化"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "germany-public-holidays-by-state",
       "germany-sunday-rest-shops-closed",
@@ -5767,7 +5797,9 @@
       }
     ],
     "image": "/assets/img/events/quiet-holidays-november-germany.webp",
-    "image_alt": "霧の11月の夕方、墓地に赤いろうそくの灯りが並ぶ様子を描いたイラスト"
+    "image_alt": "秋の夕暮れ、ドイツの墓地に赤い追悼用ろうそくが灯る風景",
+    "image_caption": "AI生成の編集イメージ。秋の夕暮れ、ドイツの墓地に赤い追悼用ろうそくが灯る風景。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "unused-vacation-days-germany",
@@ -6017,7 +6049,7 @@
     "summary": "聖マルティン祭は毎年11月11日。2026年のNRWの行列は11月13日までに終わりました。行列の日程の探し方、一般参加の確認方法、子どものランタンの安全を、2026年の開催例とともに整理します。",
     "published_at": "2026-11-01",
     "last_verified": "2026-11-15",
-    "updated_at": "2026-11-15",
+    "updated_at": "2026-12-02",
     "next_review": "2027-10-15",
     "canonical_url": "/germany/ja/events/columns/st-martin-day-germany/",
     "tags": [
@@ -6063,8 +6095,10 @@
     "location": "",
     "event_date": "2026-11-11 Martinstag",
     "image_url": "/assets/img/events/st-martin-day-germany.webp",
-    "image_alt": "夜の街並みに、丸・星・月の形の色とりどりの紙ランタンが棒の先で灯っている様子を描いたイラスト",
-    "image": "/assets/img/events/st-martin-day-germany.webp"
+    "image_alt": "聖マルティン祭の夕方、色とりどりのランタンを手に歩く子どもたち",
+    "image": "/assets/img/events/st-martin-day-germany.webp",
+    "image_caption": "AI生成の編集イメージ。聖マルティン祭の夕方、色とりどりのランタンを手に歩く子どもたち。",
+    "image_credit": "J-Connect"
   },
   {
     "slug": "cologne-christmas-markets-2026-guide",

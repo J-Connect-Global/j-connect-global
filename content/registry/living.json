@@ -97,7 +97,7 @@
       "引っ越し",
       "生活立ち上げ"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "germany-pfand-return-guide",
       "moving-checklist-germany",
@@ -181,7 +181,7 @@
       "返金",
       "リサイクル"
     ],
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "germany-waste-sorting-guide",
       "germany-first-30-days",
@@ -3706,7 +3706,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-20",
-    "updated_at": "2026-11-20",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-20",
     "home_visible": false,
     "home_order": 6,
@@ -3783,7 +3783,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-20",
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-10-20",
     "home_visible": false,
     "home_order": 7,
@@ -3942,16 +3942,16 @@
       "医療情報",
       "プライバシー"
     ],
-    "updated_at": "2026-10-27",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "health-insurance-guide",
       "doctor-appointment-germany",
       "pregnancy-birth-germany"
     ],
     "image_url": "/assets/images/living/health-insurance-path.webp",
-    "image_alt": "保険証、医療書類、予約カレンダー、スマートフォン、聴診器を机に準備した様子",
-    "image_caption": "AI生成イラスト：健康保険は加入手続きだけでなく、日常の受診までを支える",
-    "image_credit": "AI-generated editorial image",
+    "image_alt": "診察室でスマートフォンを使って医療記録を確認する患者",
+    "image_caption": "AI生成の編集イメージ。診察室でスマートフォンを使って医療記録を確認する患者。",
+    "image_credit": "J-Connect",
     "official_sources": [
       {
         "title": "連邦保健省：電子患者記録",
@@ -3965,7 +3965,8 @@
         "title": "連邦健康情報ポータル：電子患者記録の概要",
         "url": "https://gesund.bund.de/die-elektronische-patientenakte"
       }
-    ]
+    ],
+    "image": "/assets/img/living/epa-guide-germany-photo-20261202.webp"
   },
   {
     "id": "L053",
@@ -4061,7 +4062,7 @@
       "休暇計画",
       "学校休暇"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "nrw-school-holidays-2026-2027",
       "germany-public-holidays-by-state",
@@ -4069,9 +4070,9 @@
       "duesseldorf-family-trip"
     ],
     "image_url": "/assets/img/living/nrw-nature-relax-guide.webp",
-    "image_alt": "NRW州の公園や自然の中で休暇を過ごすイメージ",
-    "image_caption": "AI生成の編集イメージ。特定の場所や実際の休日を記録した写真ではありません。",
-    "image_credit": "AI-generated editorial image",
+    "image_alt": "晴れた休日にライン川沿いでピクニックを楽しむ家族",
+    "image_caption": "AI生成の編集イメージ。晴れた休日にライン川沿いでピクニックを楽しむ家族。",
+    "image_credit": "J-Connect",
     "official_sources": [
       {
         "title": "NRW州議会の2027年公式カレンダー",
@@ -4093,7 +4094,8 @@
         "title": "州文部大臣会議：学校休暇カレンダー",
         "url": "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
       }
-    ]
+    ],
+    "image": "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp"
   },
   {
     "id": "L055",
@@ -4130,7 +4132,7 @@
       "滞在許可",
       "2026年"
     ],
-    "updated_at": "2026-11-15",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "residence-permit-renewal-germany",
       "germany-first-30-days",
@@ -4171,8 +4173,10 @@
       }
     ],
     "image_url": "/assets/img/living/ees-etias-germany-japan-travel-2026.webp",
-    "image_alt": "パスポートと搭乗券、指紋とカメラの読み取り機がある入国審査のブース、飛び立つ飛行機を描いたイラスト",
-    "image": "/assets/img/living/ees-etias-germany-japan-travel-2026.webp"
+    "image_alt": "ヨーロッパの空港でパスポートと荷物を持って入国審査に並ぶ旅行者",
+    "image": "/assets/img/living/ees-etias-germany-japan-travel-2026.webp",
+    "image_caption": "AI生成の編集イメージ。ヨーロッパの空港でパスポートと荷物を持って入国審査に並ぶ旅行者。",
+    "image_credit": "J-Connect"
   },
   {
     "id": "L056",
@@ -4185,7 +4189,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-28",
-    "updated_at": "2026-11-05",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-05",
     "next_review": "2027-01-15",
     "home_visible": false,
@@ -4252,9 +4256,9 @@
       }
     ],
     "image_url": "/assets/img/living/minijob-grenze-2027.webp",
-    "image_alt": "小さなカフェのカウンターで働く人と、コーヒーマシンを描いたイラスト",
-    "image_caption": "J-Connect作成の模式図。実際の給与明細や特定の職場を示すものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "ドイツのカフェでショーケースにパンを並べるスタッフ",
+    "image_caption": "AI生成の編集イメージ。ドイツのカフェでショーケースにパンを並べるスタッフ。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/minijob-grenze-2027.webp"
   },
   {
@@ -4343,7 +4347,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-10-29",
     "next_review": "2027-04-30",
     "home_visible": false,
@@ -4405,9 +4409,9 @@
         "url": "https://www.mhlw.go.jp/stf/newpage_21539.html"
       }
     ],
-    "image_alt": "積み上げた段ボール箱とスーツケース、窓の外を飛ぶ飛行機を描いたイラスト",
-    "image_caption": "イラスト：J-Connect。本帰国の準備のテーマを表したもので、特定の家庭や手続きの書類を描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "ドイツの住まいで荷物を段ボール箱やスーツケースに詰める夫婦",
+    "image_caption": "AI生成の編集イメージ。ドイツの住まいで荷物を段ボール箱やスーツケースに詰める夫婦。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/returning-to-japan-checklist.webp"
   },
   {
@@ -4421,7 +4425,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-14",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -4471,9 +4475,9 @@
         "url": "https://www.gesetze-im-internet.de/bgb/__823.html"
       }
     ],
-    "image_alt": "リビングのソファの前で花びんが倒れて水がこぼれ、緑の盾のマークが部屋を守る様子を描いたイラスト",
-    "image_caption": "イラスト：J-Connect。保険のテーマを表したもので、特定の保険会社や商品を描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "自宅の床にこぼれた水を確認する夫婦",
+    "image_caption": "AI生成の編集イメージ。自宅の床にこぼれた水を確認する夫婦。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/liability-household-insurance-germany.webp"
   },
   {
@@ -4558,7 +4562,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-10-29",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -4613,9 +4617,9 @@
         "url": "https://www.arbeitsagentur.de/datei/merkblatt-fuer-arbeitslose_ba036520.pdf"
       }
     ],
-    "image_alt": "机の上のノートパソコンとカレンダー、書類とマグカップを描いたイラスト",
-    "image_caption": "イラスト：J-Connect。失業手当のテーマを表したもので、特定の窓口や人物を描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "カフェで応募書類とノートパソコンを確認する求職者",
+    "image_caption": "AI生成の編集イメージ。カフェで応募書類とノートパソコンを確認する求職者。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/unemployment-benefit-germany.webp"
   },
   {
@@ -4700,7 +4704,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-14",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -4766,9 +4770,9 @@
         "url": "https://www.npa.go.jp/bureau/traffic/menkyo/syuuseimatome.pdf"
       }
     ],
-    "image_alt": "机の上に置いた2枚の運転免許証と地図、車のキーを描いたイラスト",
-    "image_caption": "イラスト：J-Connect。運転免許のテーマを表したもので、実際の免許証を描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元",
+    "image_caption": "AI生成の編集イメージ。ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/drivers-license-japan-germany.webp"
   },
   {
@@ -4782,7 +4786,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-14",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -4840,9 +4844,9 @@
         "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/shakaihoshou.html"
       }
     ],
-    "image_alt": "積み上げた硬貨と、日本とドイツを点線で結ぶマーク、書類を描いたイラスト",
-    "image_caption": "イラスト：J-Connect。日独の年金のテーマを表したもので、実際の書類を描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "年金関係の書類を自宅で確認する夫婦",
+    "image_caption": "AI生成の編集イメージ。年金関係の書類を自宅で確認する夫婦。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/japan-germany-social-security-pension.webp"
   },
   {
@@ -4856,7 +4860,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-10-29",
     "next_review": "2027-04-30",
     "home_visible": false,
@@ -4907,9 +4911,9 @@
         "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/erste-hilfe"
       }
     ],
-    "image_alt": "診察室で医師と患者が向かい合い、吹き出しの中に日本語の文字を思わせる記号が描かれたイラスト",
-    "image_caption": "イラスト：J-Connect。日本語での受診のテーマを表したもので、特定の医療機関を描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "ドイツの診察室で医師に相談する日本人患者",
+    "image_caption": "AI生成の編集イメージ。ドイツの診察室で医師に相談する日本人患者。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/japanese-speaking-doctors-germany.webp"
   },
   {
@@ -4923,7 +4927,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-14",
     "next_review": "2027-04-30",
     "home_visible": false,
@@ -4977,9 +4981,9 @@
         "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/aerztliche-betreuung/zahnaerztliche-versorgung"
       }
     ],
-    "image_alt": "歯科の診察台とライト、歯ブラシと歯の模型を描いたイラスト",
-    "image_caption": "イラスト：J-Connect。歯科の受診のテーマを表したもので、特定の歯科医院を描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "明るい歯科診療室で定期健診を受ける患者",
+    "image_caption": "AI生成の編集イメージ。明るい歯科診療室で定期健診を受ける患者。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/dentist-germany-guide.webp"
   },
   {
@@ -4993,7 +4997,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-14",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -5056,9 +5060,9 @@
         "url": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj"
       }
     ],
-    "image_alt": "街の道路を走る車と、ナンバープレート、書類を描いたイラスト",
-    "image_caption": "イラスト：J-Connect。車の登録のテーマを表したもので、実際のナンバープレートや書類を描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "自動車整備工場で車両を点検する技術者",
+    "image_caption": "AI生成の編集イメージ。自動車整備工場で車両を点検する技術者。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/buying-registering-car-germany.webp"
   },
   {
@@ -5205,7 +5209,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-11-05",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-10-29",
     "next_review": "2027-01-15",
     "home_visible": false,
@@ -5256,9 +5260,9 @@
         "url": "https://www.bamf.de/DE/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Familie/NachzugZuDrittstaatlern/nachzug-zu-drittstaatlern-node.html"
       }
     ],
-    "image_alt": "青いカードとパスポート、ドイツの街並みのシルエットを描いたイラスト",
-    "image_caption": "イラスト：J-Connect。EUブルーカードのテーマを表したもので、実際のカードを描いたものではありません。",
-    "image_credit": "Illustration / J-Connect",
+    "image_alt": "ドイツのオフィスビルで青い身分証カードとノートパソコンを持つビジネスパーソン",
+    "image_caption": "AI生成の編集イメージ。ドイツのオフィスビルで青い身分証カードとノートパソコンを持つビジネスパーソン。",
+    "image_credit": "J-Connect",
     "image": "/assets/img/living/eu-blue-card-germany.webp"
   },
   {
@@ -5387,7 +5391,7 @@
       "在宅勤務",
       "税金"
     ],
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "tax-id-steuernummer-steuerklasse",
       "minijob-grenze-2027",
@@ -5449,7 +5453,9 @@
       }
     ],
     "image": "/assets/img/living/income-tax-return-germany.webp",
-    "image_alt": "机の上に書類の束、電卓、ノートパソコン、領収書を並べ、1年分の税金を整理する様子のイラスト"
+    "image_alt": "自宅のデスクで書類と電卓を使って確定申告を準備する人",
+    "image_caption": "AI生成の編集イメージ。自宅のデスクで書類と電卓を使って確定申告を準備する人。",
+    "image_credit": "J-Connect"
   },
   {
     "id": "L075",
@@ -6880,7 +6886,7 @@
       "贈り物",
       "2026年"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-02",
     "related_articles": [
       "christmas-post-germany-to-japan-2026",
       "dhl-delivered-but-not-received"
@@ -6920,8 +6926,9 @@
       }
     ],
     "image": "/assets/img/living/germany-import-fees-japan-packages-2026.webp",
-    "image_alt": "日本からドイツへ届く段ボール箱と税関書類を示すイラスト",
-    "image_caption": "図解：J-Connect編集部制作。制度の概要を説明するイラストです。"
+    "image_alt": "ドイツの自宅玄関で国際小包を受け取る人",
+    "image_caption": "AI生成の編集イメージ。ドイツの自宅玄関で国際小包を受け取る人。",
+    "image_credit": "J-Connect"
   },
   {
     "id": "L094",
@@ -7109,7 +7116,7 @@
     "category": "住まい",
     "summary": "ドイツの住宅手当は、家賃または自己所有住宅の負担を支える給付です。世帯人数・収入・対象家賃・自治体の家賃区分で決まる仕組み、申請先、必要書類、申請月からの支給、求職者向け基礎保障との併用制限を2026年の現行ルールに沿って解説します。",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-04",
     "tags": [
       "Wohngeld",
@@ -7161,9 +7168,9 @@
       }
     ],
     "image": "/assets/img/living/wohngeld-antrag-germany-2026.webp",
-    "image_alt": "住宅、賃貸契約書、電卓とコインを組み合わせた住宅手当のイラスト",
-    "image_caption": "住宅手当の申請と住宅費の確認をイメージしたJ-Connectオリジナル図",
-    "image_credit": "J-Connect Global制作（2026年11月4日）"
+    "image_alt": "ドイツの集合住宅を背景に家賃や生活費を確認する人",
+    "image_caption": "AI生成の編集イメージ。ドイツの集合住宅を背景に家賃や生活費を確認する人。",
+    "image_credit": "J-Connect"
   },
   {
     "id": "L110",
@@ -7188,7 +7195,7 @@
     "category": "家族・子育て",
     "summary": "配偶者が外国籍の家庭がドイツで出生届を出すときの準備を、書類の原本・翻訳者の資格・アポスティーユの要否に分けて整理します。出生地の戸籍登録所へ事前確認する項目、日本側の出生届と国籍留保の期限も解説します。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-16",
     "next_review": "2027-02-14",
     "canonical_url": "/germany/ja/living/birth-registration-foreign-spouse-germany/",
@@ -7234,8 +7241,10 @@
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",
-    "image_alt": "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_alt": "新生児のそばで出生登録の書類を確認する親",
+    "image_caption": "AI生成の編集イメージ。新生児のそばで出生登録の書類を確認する親。",
+    "image_credit": "J-Connect",
+    "image": "/assets/img/living/birth-registration-foreign-spouse-germany-photo-20261202.webp"
   },
   {
     "id": "L111",
@@ -7323,7 +7332,7 @@
     "category": "お金・税金",
     "summary": "給与から税金が引かれている会社員でも、確定申告で追加の納税が出ると、税務署から所得税の前払い（Vorauszahlung）を求められることがあります。3月・6月・9月・12月の納期、収入が減ったときにELSTERで調整を申請する流れ、そのまま使えるドイツ語を整理します。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-02",
     "last_verified": "2026-11-16",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/income-tax-prepayment-germany/",
@@ -7359,8 +7368,10 @@
       }
     ],
     "image_url": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
-    "image_alt": "机の上で税務書類を確認するイメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_alt": "税務署からの通知を開き自宅で金額を確認する人",
+    "image_caption": "AI生成の編集イメージ。税務署からの通知を開き自宅で金額を確認する人。",
+    "image_credit": "J-Connect",
+    "image": "/assets/img/living/income-tax-prepayment-germany-photo-20261202.webp"
   },
   {
     "id": "L113",

@@ -7,15 +7,15 @@ summary: "ドイツでは、他人にけがをさせたり物を壊したりし�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-11-14"
+updated_at: "2026-12-02"
 last_verified: "2026-11-14"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/liability-household-insurance-germany/"
 tags: ["保険", "個人賠償責任保険", "家財保険", "賃貸", "初渡独"]
 image: "/assets/img/living/liability-household-insurance-germany.webp"
-image_alt: "リビングのソファの前で花びんが倒れて水がこぼれ、緑の盾のマークが部屋を守る様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。保険のテーマを表したもので、特定の保険会社や商品を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "自宅の床にこぼれた水を確認する夫婦"
+image_caption: "AI生成の編集イメージ。自宅の床にこぼれた水を確認する夫婦。"
+image_credit: "J-Connect"
 related_articles: ["rent-apartment-germany", "germany-first-30-days", "car-insurance-switch-november-2026"]
 official_sources:
   - title: "消費者センター：個人賠償責任保険は全員に必須"

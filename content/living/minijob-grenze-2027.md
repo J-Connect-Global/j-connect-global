@@ -7,15 +7,15 @@ summary: "2027年1月1日からのミニジョブの月収上限は月633ユー�
 status: "published"
 published: true
 published_at: "2026-10-28"
-updated_at: "2026-11-05"
+updated_at: "2026-12-02"
 last_verified: "2026-11-05"
 next_review: "2026-12-15"
 canonical_url: "/germany/ja/living/minijob-grenze-2027/"
 tags: ["Minijob", "ミニジョブ", "最低賃金", "2027年", "副業", "税金", "社会保険"]
 image: "/assets/img/living/minijob-grenze-2027.webp"
-image_alt: "小さなカフェのカウンターで働く人と、コーヒーマシンを描いたイラスト"
-image_caption: "イラスト：J-Connect。ミニジョブのテーマを表したもので、特定の職場や給与明細を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ドイツのカフェでショーケースにパンを並べるスタッフ"
+image_caption: "AI生成の編集イメージ。ドイツのカフェでショーケースにパンを並べるスタッフ。"
+image_credit: "J-Connect"
 related_articles: ["germany-january-2027-changes", "tax-id-steuernummer-steuerklasse", "germany-first-30-days", "sugar-drink-tax-germany-2027", "pflegeversicherung-reform-2027"]
 official_sources:
   - title: "連邦労働社会省：第5次最低賃金調整令"

@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-26"
-updated_at: "2026-10-26"
+updated_at: "2026-12-02"
 last_verified: "2026-10-26"
 canonical_url: "/germany/ja/events/columns/german-beer-purity-law/"
 official_url: "https://brauer-bund.de/reinheitsgebot/fragen-und-antworten/"
 image: "/assets/img/events/german-beer-purity-law.webp"
-image_alt: "木のテーブルの上のビールのグラスと、大麦とホップを描いたイラスト"
-image_caption: "イラスト：J-Connect。ビールの材料のテーマを表したもので、特定の銘柄や醸造所を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "黄金色のドイツビールと大麦、ホップが並ぶ醸造所のカウンター"
+image_caption: "AI生成の編集イメージ。黄金色のドイツビールと大麦、ホップが並ぶ醸造所のカウンター。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの「ビール純粋令」とは？｜1516年の決まりと、ケルシュ・アルトまで広がる今のビール
@@ -62,6 +62,8 @@ image_credit: "Illustration / J-Connect"
 - **価格を管理するため**：同じ決まりの中で、ビールの値段についても定められていました。
 
 どれか一つが正解というより、食料・健康・経済をまとめて管理しようとした決まりだったと考えると分かりやすいでしょう。パンとビールが同じ穀物を分け合う関係だったことは、「[ドイツのパンは、なぜこんなに違う？](/germany/ja/events/columns/german-bread-culture/)」で紹介したパン文化ともつながっています。
+
+![醸造設備のそばで大麦を手に取るビール職人](/assets/images/events/german-beer-purity-law-scene-20261202.webp "AI生成の編集イメージ。醸造設備のそばで大麦を手に取るビール職人。")
 
 ## バイエルンの決まりから、ドイツ全体の決まりへ
 

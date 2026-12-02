@@ -7,16 +7,16 @@ summary: "ドイツの公的健康保険では、大人の歯の健診が年2回
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-11-14"
+updated_at: "2026-12-02"
 last_verified: "2026-11-14"
 article_standard: "2026-11"
 next_review: "2027-04-30"
 canonical_url: "/germany/ja/living/dentist-germany-guide/"
 tags: ["歯医者", "医療・健康", "健康保険", "予約", "費用"]
 image: "/assets/img/living/dentist-germany-guide.webp"
-image_alt: "歯科の診察台とライト、歯ブラシと歯の模型を描いたイラスト"
-image_caption: "イラスト：J-Connect。歯科の受診のテーマを表したもので、特定の歯科医院を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "明るい歯科診療室で定期健診を受ける患者"
+image_caption: "AI生成の編集イメージ。明るい歯科診療室で定期健診を受ける患者。"
+image_credit: "J-Connect"
 related_articles: ["japanese-speaking-doctors-germany", "health-insurance-guide", "doctor-appointment-germany"]
 official_sources:
   - title: "連邦保健省：歯科の治療"

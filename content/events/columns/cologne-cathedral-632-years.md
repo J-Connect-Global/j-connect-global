@@ -27,14 +27,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-11-30"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/cologne-cathedral-632-years/"
 official_url: "https://www.koelner-dom.de/erleben/geschichte"
 image: "/assets/img/events/cologne-cathedral-632-years.webp"
-image_alt: "夕暮れのライン川のほとりにそびえるゴシック様式の大聖堂の2本の尖塔を描いたイラスト"
-image_caption: "イラスト：J-Connect。大聖堂のテーマを表したもので、建物の細部を正確に再現したものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "夕日に照らされたドイツのゴシック様式の大聖堂の尖塔"
+image_caption: "AI生成の編集イメージ。夕日に照らされたドイツのゴシック様式の大聖堂の尖塔。"
+image_credit: "J-Connect"
 ---
 
 # ケルン大聖堂は完成までに632年かかった？｜300年以上止まった工事と、塔の上に残ったクレーン

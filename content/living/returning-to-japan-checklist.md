@@ -7,15 +7,15 @@ summary: "本帰国が決まったら、住まいの解約は3か月前、住民
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 next_review: "2027-04-30"
 canonical_url: "/germany/ja/living/returning-to-japan-checklist/"
 tags: ["本帰国", "帰国", "住民登録", "解約", "年金"]
 image: "/assets/img/living/returning-to-japan-checklist.webp"
-image_alt: "積み上げた段ボール箱とスーツケース、窓の外を飛ぶ飛行機を描いたイラスト"
-image_caption: "イラスト：J-Connect。本帰国の準備のテーマを表したもので、特定の家庭や手続きの書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ドイツの住まいで荷物を段ボール箱やスーツケースに詰める夫婦"
+image_caption: "AI生成の編集イメージ。ドイツの住まいで荷物を段ボール箱やスーツケースに詰める夫婦。"
+image_credit: "J-Connect"
 related_articles: ["cancel-contracts-germany", "moving-checklist-germany", "japan-germany-social-security-pension"]
 official_sources:
   - title: "連邦住民登録法 第17条（住民登録と抹消の届出）"

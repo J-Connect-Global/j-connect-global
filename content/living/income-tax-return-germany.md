@@ -7,16 +7,16 @@ summary: "ドイツで働く会社員が確定申告を出す義務があるか�
 status: "published"
 published: true
 published_at: "2026-11-05"
-updated_at: "2026-11-14"
+updated_at: "2026-12-02"
 article_standard: "2026-11"
 last_verified: "2026-11-14"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/income-tax-return-germany/"
 tags: ["確定申告", "所得税", "ELSTER", "還付", "会社員", "通勤控除", "在宅勤務", "税金"]
 image: "/assets/img/living/income-tax-return-germany.webp"
-image_alt: "机の上に書類の束、電卓、ノートパソコン、領収書を並べ、1年分の税金を整理する様子のイラスト"
-image_caption: "AIの支援でコードから描画したイラスト（J-Connect）。確定申告の準備を表したもので、実在の書類・画面・人物を描いたものではありません。"
-image_credit: "AI-assisted vector illustration / J-Connect"
+image_alt: "自宅のデスクで書類と電卓を使って確定申告を準備する人"
+image_caption: "AI生成の編集イメージ。自宅のデスクで書類と電卓を使って確定申告を準備する人。"
+image_credit: "J-Connect"
 related_articles: ["tax-id-steuernummer-steuerklasse", "minijob-grenze-2027", "returning-to-japan-checklist", "germany-first-30-days"]
 official_sources:
   - title: "所得税法第46条：給与所得者に申告義務が生じる条件"

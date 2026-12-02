@@ -396,17 +396,29 @@
     const status = page.querySelector('[data-jcr-my-status]'), taskList = page.querySelector('[data-jcr-tasks]'), savedList = page.querySelector('[data-jcr-saved]');
     const form = page.querySelector('[data-jcr-task-form]');
     const savedSearch = page.querySelector('[data-jcr-saved-search]'), savedCategory = page.querySelector('[data-jcr-saved-category]'), savedSort = page.querySelector('[data-jcr-saved-sort]');
-    let filter = 'all', index = new Map();
+    let filter = 'all', index = new Map(), deferredTaskRender = false;
+    taskList.addEventListener('focusout', () => {
+      if (deferredTaskRender) setTimeout(renderTasks, 0);
+    });
     function announce(text) { status.textContent = text; }
     function renderTasks() {
       const entries = tasks(); const completed = entries.filter(t => t.done).length;
       page.querySelector('[data-jcr-progress-text]').textContent = `${entries.length}件中 ${completed}件完了`;
       const progress = page.querySelector('[data-jcr-progress]'); progress.max = Math.max(1, entries.length); progress.value = completed;
+      // A remote refresh must not replace an uncommitted input (including Japanese IME composition).
+      const active = document.activeElement;
+      if (taskList.contains(active) && active.matches('input[type=text],input[type=date]') &&
+          active.value !== active.defaultValue && entries.some(t => t.id === active.closest('[data-task-id]')?.dataset.taskId)) {
+        deferredTaskRender = true;
+        return;
+      }
+      deferredTaskRender = false;
       const visible = entries.filter(t => filter === 'all' || (filter === 'done') === t.done);
       taskList.replaceChildren();
       if (!visible.length) { taskList.append(node('p', { class: 'jcr-empty' }, entries.length ? 'この表示のタスクはありません。' : 'タスクを追加するか、チェックリストのテンプレートを選んでください。')); return; }
       visible.forEach(t => {
         const row = node('div', { class: `jcr-task${t.done ? ' jcr-task-done' : ''}` });
+        row.dataset.taskId = t.id;
         const done = node('input', { type: 'checkbox', 'aria-label': `${t.title}を完了` }); done.checked = t.done;
         done.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { done: done.checked }))));
         const details = node('div', { class: 'jcr-task-details' });

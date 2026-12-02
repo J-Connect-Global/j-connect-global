@@ -87,6 +87,20 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     await expect(phone.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('予約する');
     await expect(phone.locator('[data-jcr-tasks] input[type=date]')).toHaveValue('2026-12-10');
     await expect(phone.locator('[data-jcr-saved] a')).toHaveAttribute('href',article);
+    // Keep an in-progress mobile title edit while the desktop saves another field.
+    const editor = phone.locator('[data-jcr-tasks] input[type=text]');
+    await editor.fill('予約の確認');
+    await pc.locator('[data-jcr-tasks] input[type=date]').fill('2026-12-12');
+    await pc.locator('[data-jcr-tasks] input[type=date]').blur();
+    await synced(pc);
+    await resume(phone);
+    await expect.poll(() => phone.evaluate(() => JSON.parse(localStorage.getItem('jcr:user:' + localStorage.getItem('jcr:owner') + ':snapshot')).items['t:task1'].fields.due)).toBe('2026-12-12');
+    await expect(editor).toBeFocused();
+    await expect(editor).toHaveValue('予約の確認');
+    await editor.blur();
+    await synced(phone);
+    await resume(pc);
+    await expect(pc.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('予約の確認');
     await phoneContext.setOffline(true);
     await phone.locator('[data-jcr-tasks] input[type=date]').fill('2026-12-18');
     await phone.locator('[data-jcr-tasks] input[type=date]').blur();

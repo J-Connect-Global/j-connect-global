@@ -273,3 +273,25 @@ test("phone Community filters wrap instead of stacking one option per line", asy
   expect(Math.abs(first.y - second.y)).toBeLessThan(4);
   await assertNoHorizontalOverflow(page);
 });
+
+test("German conversation cards remain readable in light and dark on mobile", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
+  await openRoute(page, "/germany/ja/learn-german/hospital-phrases/");
+  const dialogue = page.locator(".learn-dialogue").first();
+  await dialogue.scrollIntoViewIfNeeded();
+  await expect(dialogue.locator("[data-learn-translation]").first()).toBeVisible();
+  const other = await dialogue.locator(".learn-dialogue-turn:not(.is-own) .learn-dialogue-avatar").first().boundingBox();
+  const own = await dialogue.locator(".learn-dialogue-turn.is-own .learn-dialogue-avatar").first().boundingBox();
+  expect(own.x).toBeGreaterThan(other.x + 80);
+  await assertNoHorizontalOverflow(page);
+  await assertWcagTextContrast(page, ".learn-dialogue-german", "light German conversation");
+  await assertWcagTextContrast(page, ".learn-dialogue-japanese", "light Japanese conversation");
+  await dialogue.getByRole("button", { name: "日本語を隠す" }).click();
+  await expect(dialogue.locator("[data-learn-translation]").first()).toBeHidden();
+  await dialogue.getByRole("button", { name: "日本語を表示" }).click();
+  await activateDarkMode(page);
+  await assertWcagTextContrast(page, ".learn-dialogue-german", "dark German conversation");
+  await assertWcagTextContrast(page, ".learn-dialogue-japanese", "dark Japanese conversation");
+  await assertNoHorizontalOverflow(page);
+  await assertRouteReady(page);
+});

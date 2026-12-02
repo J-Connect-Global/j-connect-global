@@ -7,7 +7,7 @@ summary: "病院・美容室・役所の予約に使うドイツ語を、電話�
 status: "published"
 published: true
 published_at: "2026-06-09"
-updated_at: "2026-10-20"
+updated_at: "2026-12-02"
 last_verified: "2026-10-19"
 next_review: "2027-04-19"
 tags: ["予約", "電話", "メール", "キャンセル", "日時変更", "A1", "A2"]
@@ -60,23 +60,14 @@ related_articles: ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-
 
 ## 電話の会話例：美容室を予約する
 
-**受付：** Guten Tag, Salon Beispiel. Was kann ich für Sie tun?
-こんにちは、サロン・バイシュピールです。ご用件をどうぞ。
-
-**自分：** Guten Tag, mein Name ist [氏名]. Ich hätte gern einen Termin zum Haareschneiden. Haben Sie am Donnerstag noch etwas frei?
-こんにちは、[氏名]です。カットの予約を取りたいです。木曜日はまだ空きがありますか。
-
-**受付：** Am Donnerstag hätten wir um 15 Uhr einen Termin. Passt Ihnen das?
-木曜日は15時に空きがあります。ご都合はいかがですか。
-
-**自分：** Ja, das passt mir gut. Also am Donnerstag um 15 Uhr, richtig?
-はい、都合がよいです。では木曜15時ですね。
-
-**受付：** Genau. Auf welchen Namen darf ich den Termin eintragen?
-そのとおりです。どのお名前で予約を入れましょうか。
-
-**自分：** Auf den Namen [氏名]. Könnten Sie mir die Bestätigung bitte per E-Mail schicken?
-[氏名]でお願いします。メールで確認を送っていただけますか。
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 受付 | Guten Tag, Salon Beispiel. Was kann ich für Sie tun? | こんにちは、サロン・バイシュピールです。ご用件をどうぞ。 |
+| 自分 | Guten Tag, mein Name ist [氏名]. Ich hätte gern einen Termin zum Haareschneiden. Haben Sie am Donnerstag noch etwas frei? | こんにちは、[氏名]です。カットの予約を取りたいです。木曜日はまだ空きがありますか。 |
+| 受付 | Am Donnerstag hätten wir um 15 Uhr einen Termin. Passt Ihnen das? | 木曜日は15時に空きがあります。ご都合はいかがですか。 |
+| 自分 | Ja, das passt mir gut. Also am Donnerstag um 15 Uhr, richtig? | はい、都合がよいです。では木曜15時ですね。 |
+| 受付 | Genau. Auf welchen Namen darf ich den Termin eintragen? | そのとおりです。どのお名前で予約を入れましょうか。 |
+| 自分 | Auf den Namen [氏名]. Könnten Sie mir die Bestätigung bitte per E-Mail schicken? | [氏名]でお願いします。メールで確認を送っていただけますか。 |
 
 用件を入れ替えるなら、`für eine Beratung`（相談）、`zur Anmeldung`（登録）のようにします。役所の登録手続きで使う表現は[住民登録のフレーズ集](/germany/ja/learn-german/behoerde-anmeldung-phrases/)にあります。
 

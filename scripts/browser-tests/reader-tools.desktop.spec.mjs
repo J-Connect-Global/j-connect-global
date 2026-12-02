@@ -35,6 +35,7 @@ test('slow reader script never submits a native search before AI search is ready
     await search.getByRole('textbox', { name: 'ドイツ生活の疑問' }).fill('公的医療保険の選び方は？');
     release();
     await expect(submit).toBeEnabled();
+    await expect(page.locator('script[src*="/assets/js/jc-reader-tools.js"]')).toHaveCount(1);
     await submit.click();
     await expect(search.getByRole('link', { name: /ドイツの健康保険の選び方/ })).toHaveAttribute('href', health);
     expect(new URL(page.url()).pathname).toBe(home);

@@ -2477,14 +2477,14 @@ function updateHome(datasets) {
   function selection(type, slot) {
     const item = datasets[type].find((entry) => entry.slug === slot.slug && entry.published && entry.home_visible);
     if (!item) return null;
-    const src = slot.image || getArticleImageSrc(item, type);
-    const alt = slot.image_alt || getArticleImageAlt(item);
+    const src = slot.home_image || slot.image || getArticleImageSrc(item, type);
+    const alt = slot.home_image_alt || slot.image_alt || getArticleImageAlt(item);
     const headline = slot.headline || item.title;
     const attribution = renderArticlePhotoCredit(src) ||
       (slot.credit_url ? '<a href="' + escapeAttribute(slot.credit_url) + '">' + escapeHtml(slot.credit) + '</a>' :
-        escapeHtml(slot.credit || (!slot.image && (item.image_caption || item.image_credit)) || ''));
+        escapeHtml(slot.home_credit || slot.credit || (!slot.home_image && !slot.image && (item.image_caption || item.image_credit)) || ''));
     if (attribution && !credits.has(src)) credits.set(src, '<li><strong>' + escapeHtml(headline) + '</strong>　' + attribution + '</li>');
-    return { item, src, alt, headline, subtitle: slot.subtitle || item.category };
+    return { item, src, alt, headline, subtitle: slot.subtitle || item.category, mobileSrc: slot.mobile_image };
   }
 
   function image(entry, sizes, eager = false) {
@@ -2494,8 +2494,13 @@ function updateHome(datasets) {
 
   function photoLink(entry, isHero) {
     if (!entry) return '';
+    const bannerImage = image(entry, isHero ? '(max-width: 700px) 100vw, min(1380px, 96vw)' : '(max-width: 700px) 94vw, min(980px, 70vw)', isHero);
+    const mobileAttributes = isHero && entry.mobileSrc ? contentImageDimensionAttributes(entry.mobileSrc, 'home-card-image').replace(/sizes="[^"]*"/, 'sizes="100vw"') : '';
+    const media = mobileAttributes.includes('srcset=')
+      ? `<picture><source media="(max-width: 700px)"${mobileAttributes}>${bannerImage}</picture>`
+      : bannerImage;
     return `<a class="home-banner" href="${escapeAttribute(entry.item.url)}">
-      ${image(entry, isHero ? '(max-width: 700px) 100vw, min(1380px, 96vw)' : '(max-width: 700px) 94vw, min(980px, 70vw)', isHero)}
+      ${media}
       <span class="home-banner-copy"><strong>${escapeHtml(entry.headline)}</strong>${!isHero ? '<small>' + escapeHtml(entry.subtitle) + '</small>' : ''}</span>
       <span class="home-banner-next" aria-hidden="true">›</span>
     </a>`;

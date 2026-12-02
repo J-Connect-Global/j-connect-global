@@ -537,7 +537,9 @@ function validateHome(datasets) {
     for (const slot of slots) {
       const item = publishedBySlug.get(slot.slug);
       if (!item || !urls.includes(item.url)) problems.push(homePath + ' ' + marker + ' must select a published, Home-visible article: ' + slot.slug);
-      if (slot.image && (!localTargetExists(slot.image) || !panel.includes(slot.image))) problems.push(homePath + ' missing configured editorial image: ' + slot.image);
+      const homeImage = slot.home_image || slot.image;
+      if (homeImage && (!localTargetExists(homeImage) || !panel.includes(homeImage))) problems.push(homePath + ' missing configured editorial image: ' + homeImage);
+      if (slot.mobile_image && (!localTargetExists(slot.mobile_image) || !panel.includes(slot.mobile_image))) problems.push(homePath + ' missing configured mobile editorial image: ' + slot.mobile_image);
     }
     validateNoDuplicateUrls(urls, homePath + ' ' + marker);
     validateNoPlaceholderHash(panel, homePath + ' ' + marker);

@@ -41,16 +41,18 @@ const articles = fs.readdirSync(livingDir)
   })
   .filter((article) => article.meta.category === '観光');
 
-assert(articles.length === routeData.routes.length, `Tourism content (${articles.length}) and route data (${routeData.routes.length}) must match`);
-assert(articles.length === 22, `The reviewed baseline contains 22 tourism articles; found ${articles.length}`);
+const countryGuides = articles.filter(article => article.meta.guide_scope === 'country');
+const cityGuides = articles.filter(article => article.meta.guide_scope !== 'country');
+assert(cityGuides.length === routeData.routes.length, `City tourism content (${cityGuides.length}) and route data (${routeData.routes.length}) must match`);
+assert(cityGuides.length === 22, `The reviewed city baseline contains 22 tourism articles; found ${cityGuides.length}`);
 
 const registrySlugs = new Set(livingRegistry.filter((item) => item.category === '観光').map((item) => item.slug));
 const contentSlugs = new Set(articles.map((article) => article.meta.slug));
 assertSameSet(contentSlugs, registrySlugs, 'tourism content and living registry');
-assertSameSet(contentSlugs, routeSlugs, 'tourism content and route data');
+assertSameSet(new Set(cityGuides.map(article => article.meta.slug)), routeSlugs, 'city tourism content and route data');
 
 const travelHubExpectations = new Map([
-  ['area', 22],
+  ['area', articles.length],
   ['weekend', 17],
   ['family', 3],
   ['relax', 3]
@@ -68,27 +70,38 @@ for (const [slug, expectedCards] of travelHubExpectations) {
 
 for (const article of articles) {
   const { slug } = article.meta;
+  const isCountry = article.meta.guide_scope === 'country';
   const externalRouteAsset = routesBySlug.get(slug)?.asset || '';
+  if (isCountry) {
+    const countryMap = `/assets/images/living/${slug.replace(/-travel-guide$/, '')}-route-overview.svg`;
+    assert(article.body.includes(countryMap), `${slug}: country overview map missing`);
+    assert(fs.existsSync(path.join(root, normalizeRepoPath(countryMap))), `${slug}: country overview map asset missing`);
+    assert(article.body.includes('縮尺不同') && article.body.includes('https://www.google.com/maps/search/'), `${slug}: country overview disclosure or destination map links missing`);
+    assert(article.body.indexOf(countryMap) / article.body.length <= 0.25, `${slug}: country overview must be near the start`);
+  }
   const route = routesBySlug.get(slug);
   const routeSrc = externalRouteAsset || `/assets/images/living/routes/${slug}-route-overview.svg`;
-  const routeMatches = article.body.match(new RegExp(escapeRegExp(routeSrc), 'g')) || [];
-  assert(routeMatches.length === 1, `${slug}: expected one route overview in Markdown`);
-  assert(article.body.indexOf(routeSrc) / article.body.length <= 0.25, `${slug}: route overview must be within the first 25% of the body`);
-  assert(article.body.includes(`![${route.alt}](${routeSrc} "${route.caption || routeData.caption}")`), `${slug}: route overview alt text or disclosure caption is stale`);
+  if (!isCountry) {
+    const routeMatches = article.body.match(new RegExp(escapeRegExp(routeSrc), 'g')) || [];
+    assert(routeMatches.length === 1, `${slug}: expected one route overview in Markdown`);
+    assert(article.body.indexOf(routeSrc) / article.body.length <= 0.25, `${slug}: route overview must be within the first 25% of the body`);
+    assert(article.body.includes(`![${route.alt}](${routeSrc} "${route.caption || routeData.caption}")`), `${slug}: route overview alt text or disclosure caption is stale`);
 
-  if (externalRouteAsset) {
-    assert(fs.existsSync(path.join(root, normalizeRepoPath(routeSrc))), `${slug}: replacement WebP is missing`);
-  } else {
-    for (const suffix of ['-route-overview.svg', '-route-overview-mobile.svg']) {
-      const relative = `assets/images/living/routes/${slug}${suffix}`;
-      const svg = read(relative);
-      assert(/<svg\b[^>]*\bwidth="\d+"[^>]*\bheight="\d+"[^>]*\bviewBox="0 0 \d+ \d+"/i.test(svg), `${relative}: missing safe intrinsic dimensions/viewBox`);
-      assert(/<title\b[^>]*>[^<]+<\/title>/i.test(svg), `${relative}: missing title`);
-      assert(/<desc\b[^>]*>[^<]+<\/desc>/i.test(svg), `${relative}: missing desc`);
-      assert(!/<script\b|<foreignObject\b|\b(?:href|xlink:href)=["']https?:|data:image|base64/i.test(svg), `${relative}: contains prohibited active or external content`);
-      assert(svg.includes(`<image href="${route.illustration.asset}"`), `${relative}: generated background is not embedded`);
-      assert(svg.includes('AI背景') && svg.includes('OSM地点確認'), `${relative}: AI/OSM disclosure is missing`);
+    if (externalRouteAsset) {
+      assert(fs.existsSync(path.join(root, normalizeRepoPath(routeSrc))), `${slug}: replacement WebP is missing`);
+    } else {
+      for (const suffix of ['-route-overview.svg', '-route-overview-mobile.svg']) {
+        const relative = `assets/images/living/routes/${slug}${suffix}`;
+        const svg = read(relative);
+        assert(/<svg\b[^>]*\bwidth="\d+"[^>]*\bheight="\d+"[^>]*\bviewBox="0 0 \d+ \d+"/i.test(svg), `${relative}: missing safe intrinsic dimensions/viewBox`);
+        assert(/<title\b[^>]*>[^<]+<\/title>/i.test(svg), `${relative}: missing title`);
+        assert(/<desc\b[^>]*>[^<]+<\/desc>/i.test(svg), `${relative}: missing desc`);
+        assert(!/<script\b|<foreignObject\b|\b(?:href|xlink:href)=["']https?:|data:image|base64/i.test(svg), `${relative}: contains prohibited active or external content`);
+        assert(svg.includes(`<image href="${route.illustration.asset}"`), `${relative}: generated background is not embedded`);
+        assert(svg.includes('AI背景') && svg.includes('OSM地点確認'), `${relative}: AI/OSM disclosure is missing`);
+      }
     }
+
   }
 
   const headings = [...article.body.matchAll(/^##\s+(.+)$/gm)].map((match) => match[1].trim());
@@ -103,7 +116,9 @@ for (const article of articles) {
 
   const htmlRel = `germany/ja/living/${slug}/index.html`;
   const html = read(htmlRel);
-  if (externalRouteAsset) {
+  if (isCountry) {
+    assert(html.includes(`src="/assets/images/living/${slug.replace(/-travel-guide$/, '')}-route-overview.svg"`), `${slug}: rendered country overview is absent`);
+  } else if (externalRouteAsset) {
     assert(new RegExp(`<img src="${escapeRegExp(routeSrc)}"[^>]*width="${route.asset_dimensions.width}"[^>]*height="${route.asset_dimensions.height}"[^>]*loading="lazy"[^>]*decoding="async"`).test(html), `${slug}: generated HTML lacks WebP intrinsic dimensions or loading attributes`);
     assert(html.includes(routeSrc.replace(/\.webp$/i, '-480w.webp')), `${slug}: generated HTML lacks the 480px route map`);
     assert(html.includes(routeSrc.replace(/\.webp$/i, '-768w.webp')), `${slug}: generated HTML lacks the 768px route map`);
@@ -134,7 +149,7 @@ for (const relative of ['content/living/germany-train-travel-guide.md', 'content
 
 const rasterRouteCount = routeData.routes.filter((route) => route.asset).length;
 const svgRouteCount = routeData.routes.length - rasterRouteCount;
-console.log(`Tourism usability validation passed for ${articles.length} articles, ${svgRouteCount * 2} responsive SVG composites, ${rasterRouteCount} responsive WebP route ${rasterRouteCount === 1 ? 'map' : 'maps'}, and ${articles.length} illustrated backgrounds.`);
+console.log(`Tourism usability validation passed for ${articles.length} articles, ${svgRouteCount * 2} responsive SVG composites, ${rasterRouteCount} responsive WebP route ${rasterRouteCount === 1 ? 'map' : 'maps'}, and ${cityGuides.length} illustrated backgrounds, ${countryGuides.length} country guides.`);
 
 function read(relative) {
   return fs.readFileSync(path.join(root, relative), 'utf8');

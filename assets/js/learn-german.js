@@ -1,6 +1,10 @@
 const phraseCards = Array.from(document.querySelectorAll("[data-learn-article-card]"));
 const phraseSearchInput = document.getElementById("articleSearch");
-const phraseFilterFields = ["situation", "goal"];
+const phraseFilterFields = ["situation", "goal", "level", "skill"];
+const sceneFilter = document.querySelector(".scene-filter");
+const sceneControls = Array.from(sceneFilter?.querySelectorAll("select") || []);
+const sceneGrid = document.getElementById("scene-cards");
+const featuredSceneCards = Array.from(sceneGrid?.querySelectorAll(".scene-card") || []);
 const phraseFilterButtons = Array.from(document.querySelectorAll("[data-article-filter]"));
 const phraseFilterStatus = document.getElementById("articleFilterStatus");
 const phraseFilterReset = document.getElementById("articleFilterReset");
@@ -26,6 +30,8 @@ const resourceFilterGroups = Array.from(document.querySelectorAll("[data-resourc
 let phraseFilterState = {
   query: "",
   situation: "all",
+  level: "all",
+  skill: "all",
   goal: "all"
 };
 
@@ -47,8 +53,11 @@ const phraseFilterLabels = {
     "work,business-email": "職場・ビジネスメール",
     "bank,insurance": "銀行・保険",
     shopping: "買い物",
-    parenting: "子育て"
+    parenting: "子育て",
+    travel: "旅行"
   },
+  level: { A1: "A1", A2: "A2", B1: "B1", B2: "B2" },
+  skill: { speaking: "話す", listening: "聞く", reading: "読む", writing: "書く" },
   goal: {
     "new-arrival": "ドイツに来たばかり",
     employment: "仕事を探したい",
@@ -123,7 +132,9 @@ function phraseMatches(card, state) {
   return (
     (!state.query || searchText.includes(state.query)) &&
     matchesFilterValue(card.dataset.situation, state.situation) &&
-    matchesFilterValue(card.dataset.goal, state.goal)
+    matchesFilterValue(card.dataset.goal, state.goal) &&
+    matchesFilterValue(card.dataset.level, state.level) &&
+    matchesFilterValue(card.dataset.skill, state.skill)
   );
 }
 
@@ -136,6 +147,8 @@ function updatePhraseFilterState(state, visibleCount) {
       : `すべての記事（${phraseCards.length}件）を表示しています。`;
   }
 
+  for (const control of sceneControls) control.value = state[control.name] || "all";
+  updateSceneCards(hasActiveFilter);
   renderSelectedFilterChips(state);
   if (phraseEmpty) phraseEmpty.hidden = visibleCount !== 0;
   if (phraseFilterReset) phraseFilterReset.disabled = !hasActiveFilter;
@@ -147,6 +160,47 @@ function updatePhraseFilterState(state, visibleCount) {
     button.classList.toggle("is-active", active);
     button.setAttribute("aria-pressed", active ? "true" : "false");
   }
+}
+
+function updateSceneCards(hasActiveFilter) {
+  if (!sceneGrid) return;
+  if (!hasActiveFilter) {
+    sceneGrid.replaceChildren(...featuredSceneCards);
+    return;
+  }
+  const visibleCards = phraseCards.filter(card => !card.hidden);
+  if (!visibleCards.length) {
+    const message = document.createElement("p");
+    message.className = "scene-no-results";
+    message.textContent = "この条件に合うフレーズはありません。レベルまたは場面を変更してください。";
+    sceneGrid.replaceChildren(message);
+    return;
+  }
+  const sorted = [
+    ...featuredSceneCards.map(scene => visibleCards.find(card => card.href === scene.href)).filter(Boolean),
+    ...visibleCards
+  ];
+  const result = [...new Set(sorted)].map(card => {
+    const featured = featuredSceneCards.find(scene => scene.href === card.href);
+    if (featured) return featured;
+    const link = document.createElement("a");
+    link.className = "scene-card";
+    link.href = card.href;
+    const image = card.querySelector("img");
+    const media = document.createElement("div");
+    media.className = "scene-photo";
+    if (image) media.append(image.cloneNode());
+    const copy = document.createElement("div");
+    copy.className = "scene-copy";
+    const title = document.createElement("h3");
+    title.textContent = card.dataset.title;
+    const detail = document.createElement("p");
+    detail.textContent = `${card.dataset.category} · ${card.dataset.level.split(" ").join(" / ")}`;
+    copy.append(title, detail);
+    link.append(media, copy);
+    return link;
+  });
+  sceneGrid.replaceChildren(...result);
 }
 
 function updatePhraseUrl(state) {
@@ -184,6 +238,8 @@ function resetPhraseFilters() {
   phraseFilterState = {
     query: "",
     situation: "all",
+    level: "all",
+    skill: "all",
     goal: "all"
   };
   applyPhraseFilters();
@@ -498,6 +554,17 @@ phraseFilterButtons.forEach(button => {
   });
 });
 
+for (const control of sceneControls) {
+  control.addEventListener("change", () => {
+    phraseFilterState[control.name] = control.value;
+    applyPhraseFilters();
+  });
+}
+sceneFilter?.addEventListener("submit", event => {
+  event.preventDefault();
+  applyPhraseFilters();
+  window.location.hash = "phrase-library";
+});
 phraseSearchInput?.addEventListener("input", () => applyPhraseFilters());
 phraseSearchInput?.addEventListener("change", () => applyPhraseFilters());
 phraseFilterReset?.addEventListener("click", resetPhraseFilters);

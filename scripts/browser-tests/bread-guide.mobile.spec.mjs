@@ -7,8 +7,8 @@ test("bread guide keeps every photo and its attribution together on small screen
   const cards = page.locator(".bread-profile-card");
   await expect(cards).toHaveCount(12);
   const figures = page.locator(".article-content-shell figure");
-  await expect(figures).toHaveCount(16);
-  await expect(figures.locator(".article-photo-credit")).toHaveCount(15);
+  await expect(figures).toHaveCount(17);
+  await expect(figures.locator(".article-photo-credit")).toHaveCount(16);
   await expect(figures.locator(".article-editorial-photo-credit")).toHaveCount(1);
   for (const figure of await figures.all()) {
     const photo = figure.locator("img");

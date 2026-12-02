@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { headerNavigation } from './header-navigation.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
@@ -386,6 +387,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const toc = extractArticleToc(item.markdown, item.title);
   const articleBodyHtml = renderArticleBodyHtml(type, item, bodyHtml);
   const extraScripts = renderArticleExtraScripts(type, item);
+  const illustrated = item.editorial_layout === 'illustrated-guide';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
     : renderArticleHeroMedia(type, item);
@@ -405,16 +407,16 @@ ${indent(renderJaHreflang(canonicalHref), 2)}
 ${indent(ogMeta, 2)}
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=mobile-20261116">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
-  <link rel="stylesheet" href="/assets/css/social-share.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
 <body>
 ${renderHeader(type, item.url)}
-  <main id="main-content" tabindex="-1" class="container article-main">
+${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc) : `  <main id="main-content" tabindex="-1" class="container article-main">
     <div class="article-layout">
       <article class="article-content-shell">
         <header class="article-header">
@@ -440,7 +442,7 @@ ${indent(renderDisclaimer(item), 10)}
 ${indent(renderArticleSidebar(type, item, toc), 6)}
     </div>
 ${indent(renderRelatedSection(item, allItems), 4)}
-  </main>
+  </main>`}
 
 ${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js"></script>
@@ -449,6 +451,47 @@ ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/c
 </body>
 </html>
 `;
+}
+
+function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
+  const config = contentTypes[type];
+  const related = getExplicitRelatedItems(item, allItems).filter((entry) => entry.published);
+  const sidebar = related.map((entry) => `<a class="reader-related-card" href="${escapeAttribute(entry.url)}">
+    ${renderCardMedia(entry, entry.type)}
+    <div><h3>${escapeHtml(entry.title)}</h3><time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div>
+  </a>`).join('\n');
+  const tocLinks = toc.map((entry) => `<li><a href="#${escapeAttribute(entry.id)}">${escapeHtml(entry.text)}</a></li>`);
+  const contents = tocLinks.length ? `<nav class="reader-contents article-sidebar-toc" aria-label="記事内目次">
+    <h2>目次</h2><ol>${tocLinks.slice(0, 4).join('')}</ol>
+    ${tocLinks.length > 4 ? `<details><summary>残りの${tocLinks.length - 4}項目</summary><ol start="5">${tocLinks.slice(4).join('')}</ol></details>` : ''}
+  </nav>` : '';
+  const opening = bodyHtml.match(/^<p>[\s\S]*?<\/p>/);
+  const introduction = opening ? opening[0] : `<p>${escapeHtml(item.summary)}</p>`;
+  return `  <main id="main-content" tabindex="-1" class="container article-main illustrated-guide">
+    <nav class="reader-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="${escapeAttribute(config.hubUrl)}">${escapeHtml(config.label)}</a><span aria-hidden="true">›</span>${escapeHtml(item.category)}</nav>
+    <div class="reader-layout">
+      <article class="article-content-shell">
+        <header class="article-header">
+          <div class="reader-kickers"><span>${escapeHtml(item.category)}</span>${item.tags.slice(0, 2).map((tag) => `<span>${escapeHtml(tag)}</span>`).join('')}</div>
+          <h1 class="article-title">${escapeHtml(item.title)}</h1>
+          <div class="article-meta">${renderArticleFreshness(item)}</div>
+        </header>
+        ${hero}
+        <div class="reader-intro">${introduction}</div>
+        <div class="reader-text">
+          ${contents}
+          <div class="article-body">${opening ? bodyHtml.slice(opening[0].length) : bodyHtml}
+            ${renderArticleBackLink(item, config)}
+            ${[renderExperienceInvite(type, item), renderDisclaimer(item)].filter(Boolean).join('\n')}
+          </div>
+        </div>
+        ${renderLetterToolCta(type, item)}
+        ${renderArticleAiNotice()}
+        ${renderRelatedSection(item, allItems, { includeArticleLinks: false })}
+      </article>
+      ${sidebar ? `<aside class="reader-related" aria-label="関連記事"><h2>関連記事</h2>${sidebar}</aside>` : ''}
+    </div>
+  </main>`;
 }
 
 function renderArticleAiNotice() {
@@ -521,7 +564,7 @@ function renderHeaderTemplate(activeType, currentUrl) {
     active_home: active('home'),
     active_about: active('about'),
     active_community: active('community'),
-    active_living: active('living'),
+    ...headerNavigation(currentUrl, activeType),
     active_jobs: active('jobs'),
     active_events: active('events'),
     active_learn_german: active('learn-german'),
@@ -859,7 +902,7 @@ function resolveLocalInlineWebpVariant(src) {
       })
       .filter(Boolean);
 
-    return variants.length ? { ...dimensions, variants } : null;
+    return { ...dimensions, variants };
   } catch {
     return null;
   }
@@ -1522,7 +1565,7 @@ ${indent(facts.map(([label, value]) => `<div>
 </div>`).join('\n'), 2)}
 </dl>`;
 }
-function renderRelatedSection(item, allItems) {
+function renderRelatedSection(item, allItems, { includeArticleLinks = true } = {}) {
   const related = item.type === 'learn-german'
     ? getRelatedLearnGermanItems(item, allItems)
     : getExplicitRelatedItems(item, allItems);
@@ -1553,7 +1596,7 @@ ${indent(sourceLinks.join('\n'), 4)}
 </section>`);
   }
 
-  if (relatedLinks.length && !markdownHasRelatedArticles) {
+  if (includeArticleLinks && relatedLinks.length && !markdownHasRelatedArticles) {
     sections.push(`<section class="related-section">
   <h3>関連記事</h3>
   <ul>
@@ -1694,9 +1737,12 @@ function updateHub(type, items) {
 
   const config = contentTypes[type];
   const hubPath = config.hubPath;
-  const cards = sortForHub(items)
-    .filter((item) => item.published && item.hub_visible)
-    .map((item) => renderHubCard(type, item).replace(/^[ \t]+/gm, '')) // Omit generated card indentation to preserve room for image alt text.
+  const features = readJson('content/registry/living-features.json');
+  const priority = new Map(features.map((feature, index) => [feature.slug, index]));
+  const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
+  published.sort((a, b) => (priority.get(a.slug) ?? features.length) - (priority.get(b.slug) ?? features.length));
+  const cards = published
+    .map(item => renderLivingHubCard(item, features[priority.get(item.slug)]).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
 
   const html = readText(hubPath);
@@ -1708,7 +1754,120 @@ function updateHub(type, items) {
     0 // Avoid repeating outer indentation across the growing Living card inventory.
   );
 
-  writeText(hubPath, nextHtml);
+  const credits = features.filter(feature => published.some(item => item.slug === feature.slug))
+    .map(feature => {
+      const credit = renderArticlePhotoCredit(feature.image);
+      return credit ? `<li>${escapeHtml(feature.alt)}　${credit}</li>` : '';
+    }).filter(Boolean).join('\n');
+  writeText(hubPath, replaceMarkedContent(nextHtml, 'living-photo-credits', credits, 0));
+}
+
+function renderHubCrumb(label) {
+  return `<nav class="edition-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><span>${escapeHtml(label)}</span></nav>`;
+}
+
+function renderEditionHero(item, feature, label, credits) {
+  if (!item) return '';
+  const src = feature.image || item.image_src;
+  const alt = feature.image_alt || item.image_alt;
+  const headline = feature.headline ? [feature.headline, feature.subtitle].filter(Boolean).join('｜') : item.title;
+  const attribution = renderArticlePhotoCredit(src);
+  if (attribution) credits.set(src, attribution);
+  const caption = feature.image ? feature.credit : item.image_caption;
+  return `<figure class="edition-feature">
+    <a class="hub-hero-link" href="${escapeAttribute(item.url)}">
+      <img ${renderArticleImageAttributes(src, alt, 'edition-hero-image', 'eager')} fetchpriority="high">
+      <span class="edition-hero-copy"><span class="edition-label">${escapeHtml(label)}</span><strong>${escapeHtml(headline)}</strong></span>
+      <span class="edition-arrow" aria-hidden="true">›</span>
+    </a>
+    ${attribution ? '<a class="edition-photo-note" href="#edition-credits">写真の出典</a>' : caption ? `<figcaption class="edition-photo-note">${escapeHtml(caption)}</figcaption>` : ''}
+  </figure>`;
+}
+
+function renderEditionCard(item, { photo, alt, credit, meta, compact = false } = {}, credits) {
+  const src = photo || item.image_src;
+  const attribution = renderArticlePhotoCredit(src);
+  if (attribution) credits.set(src, attribution);
+  const caption = photo ? credit : /AI生成/.test(item.image_alt + item.image_caption) ? 'AI生成イメージ' : '';
+  const [name, ...description] = item.title.split('｜');
+  const subtitle = meta || description.join('｜');
+  return `<a class="hub-story-link${compact ? ' is-row' : ''}" href="${escapeAttribute(item.url)}">
+    <span class="edition-thumb"><img ${renderArticleImageAttributes(src, alt || item.image_alt, 'article-card-image')}>${caption ? `<small class="edition-thumb-credit">${escapeHtml(caption)}</small>` : ''}</span>
+    <span class="edition-card-copy"><strong>${escapeHtml(name)}</strong>${subtitle ? `<small>${escapeHtml(subtitle)}</small>` : ''}</span>
+  </a>`;
+}
+
+function renderEditionCredits(credits) {
+  if (!credits.size) return '';
+  return `<details class="edition-credits" id="edition-credits"><summary>写真の出典・利用条件</summary><ul>${[...credits.values()].map(credit => `<li>${credit}</li>`).join('')}</ul></details>`;
+}
+
+function renderNewsEdition(items) {
+  const credits = new Map();
+  const published = items.filter(item => item.published && item.hub_visible);
+  const events = published.filter(item => !['news', 'column'].includes(item.content_type));
+  const feature = readJson('content/registry/home-features.json').seasonal;
+  const preferred = events.find(item => item.slug === feature.slug);
+  const referenceDate = latestContentDate(published);
+  const upcoming = events.filter(item => item.home_visible && !getHomeEventDateInfo(item, referenceDate).past);
+  const hero = preferred || upcoming[0];
+  const previews = upcoming.filter(item => item.slug !== hero?.slug)
+    .map(item => ({ item, next: getHomeEventDateInfo(item, referenceDate).date }))
+    .filter(entry => entry.next)
+    .sort((a, b) => a.next.localeCompare(b.next) || a.item.home_order - b.item.home_order)
+    .slice(0, 3);
+  const news = homeNewsItems(published, 3);
+  const latest = news.map(item => renderEditionCard(item, { compact: true, meta: getPreferredHomeDateValue(item).slice(0, 10) }, credits)).join('\n');
+  const cards = previews.map(({ item }) => renderEditionCard(item, { meta: [item.event_date, item.city].filter(Boolean).join('・') }, credits)).join('\n');
+  return `${renderHubCrumb('ニュース・イベント')}
+    <div class="edition-intro"><div><h1>ドイツのニュース・イベント</h1><p>ドイツの最新ニュースと、日本語で読めるイベント情報をお届けします。</p></div>
+      <div class="edition-tabs" role="group" aria-label="表示する記事">${[['all','すべて'],['news','ニュース'],['events','イベント']].map(([value,label]) => `<button type="button" data-news-scope="${value}" aria-pressed="${value === 'all'}">${label}</button>`).join('')}</div>
+    </div>
+    ${renderEditionHero(hero, preferred ? feature : {}, 'イベント特集', credits)}
+    <div class="edition-news-sections">
+      <section id="hub-latest-news" aria-labelledby="editionNewsHeading"><div class="edition-heading"><h2 id="editionNewsHeading">最新ニュース</h2><a href="#news">ニュース一覧へ</a></div><div class="edition-row-list">${latest}</div></section>
+      <section id="hub-featured-events" aria-labelledby="editionEventsHeading"><div class="edition-heading"><h2 id="editionEventsHeading">注目のイベント</h2><a href="#events">イベント一覧へ</a></div><div class="edition-card-grid">${cards}</div></section>
+    </div>
+    ${renderEditionCredits(credits)}`;
+}
+
+function renderTravelEdition(items, configs) {
+  const credits = new Map();
+  const feature = readJson('content/registry/home-features.json').rhine;
+  const preferred = items.find(item => item.slug === feature.slug);
+  const hero = preferred || items[0];
+  const destinations = [...items].sort((a, b) => (a.travel?.order ?? Infinity) - (b.travel?.order ?? Infinity)).map(item => {
+    const { regions = [], themes = [], durations = [], image, image_alt, image_credit } = item.travel || {};
+    return `<div data-destination data-region="${escapeAttribute(regions.join(' '))}" data-theme="${escapeAttribute(themes.join(' '))}" data-duration="${escapeAttribute(durations.join(' '))}">${renderEditionCard(item, { photo: image, alt: image_alt, credit: image_credit }, credits)}</div>`;
+  }).join('\n');
+  const guides = configs.map(config => {
+    const guideItem = items.find(item => item.slug === ({ area: 'cologne-city-guide', weekend: 'aachen-day-trip', relax: 'rhine-river-relax-guide', family: 'cologne-family-trip' }[config.slug]));
+    if (!guideItem) return `<a href="/germany/ja/living/travel/${config.slug}/">${escapeHtml(config.title)}</a>`;
+    return renderEditionCard({ ...guideItem, title: config.title, url: `/germany/ja/living/travel/${config.slug}/` }, {
+      compact: true, photo: guideItem.travel?.image, alt: guideItem.travel?.image_alt, credit: guideItem.travel?.image_credit
+    }, credits);
+  }).join('\n');
+  const fields = [
+    ['region', '地域', [['nrw', 'NRW'], ['domestic', 'ドイツ国内（NRW以外）'], ['abroad', 'ドイツ国外']]],
+    ['theme', 'テーマ', [['culture', '街歩き・文化'], ['nature', '自然・川辺'], ['family', '家族・子連れ']]],
+    ['duration', '日程', [['day', '日帰り'], ['weekend', '1泊・週末'], ['long', '2泊以上']]]
+  ];
+  const selects = fields.map(([field, label, options]) => `<label><span class="edition-sr">${label}</span><select name="${field}"><option value="">${label}：すべて</option>${options.map(([key, text]) => `<option value="${key}">${text}</option>`).join('')}</select></label>`).join('');
+  return `<main id="main-content" tabindex="-1" class="jc-shell jc-main destination-hub travel-edition">
+    ${renderHubCrumb('観光・旅行')}
+    <div class="edition-intro"><div><h1>ドイツ観光・週末旅行</h1><p>ドイツの街、自然、世界遺産。週末に訪れたい旅先を紹介します。</p></div><a class="edition-button" href="#travel-guides">旅行ガイド一覧を見る</a></div>
+    ${renderEditionHero(hero, preferred ? feature : {}, '特集｜週末旅行', credits)}
+    <form class="edition-filter" data-destination-filter role="search" aria-label="行き先で絞り込む"><strong>行き先で絞り込む</strong>${selects}<button class="edition-button" type="submit">この条件で探す</button></form>
+    <div class="edition-travel-sections">
+      <section aria-labelledby="destination-heading"><div class="edition-heading"><h2 id="destination-heading">おすすめの旅行先</h2><span data-destination-count role="status"></span></div>
+        <div class="edition-card-grid" data-destination-results>${destinations}</div>
+        <button type="button" class="edition-more" data-destination-more hidden>旅行先をもっと見る</button>
+        <div data-destination-empty hidden><p>条件に合う旅行先がありません。</p><button class="edition-button" type="button" data-destination-reset>条件をすべて解除</button></div>
+      </section>
+      <section id="travel-guides" aria-labelledby="guide-heading"><div class="edition-heading"><h2 id="guide-heading">旅行ガイド</h2></div><div class="edition-row-list">${guides}</div></section>
+    </div>
+    ${renderEditionCredits(credits)}
+  </main>`;
 }
 
 function updateEventsHub(items) {
@@ -1716,6 +1875,7 @@ function updateEventsHub(items) {
   const hubPath = config.hubPath;
   let html = readText(hubPath);
 
+  html = replaceMarkedDivContent(html, 'events-edition', /<div id="news-edition">/, renderNewsEdition(items), 2);
   const eventCards = sortForHub(items)
     .filter((item) => item.published && item.hub_visible && !['news', 'column'].includes(item.content_type))
     .map((item) => renderHubCard('events', item))
@@ -1759,6 +1919,32 @@ function updateLearnGermanHub(items) {
   const hubPath = config.hubPath;
   let html = readText(hubPath);
   const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
+
+  const sceneItems = [
+    ['cafe-restaurant-phrases', '/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp', 'カフェで楽しむコーヒーとデザート', 'J-Connect編集部撮影', '注文から別会計まで'],
+    ['hospital-phrases', '/assets/images/living/german-clinic-reception-editorial-v1.webp', '病院の窓口で受付スタッフと話す患者のイメージ', 'AI生成イメージ', '電話での予約・聞き返し'],
+    ['workplace-conversation-phrases', '/assets/img/learn-german/b2-work-german-route.webp', 'デスクを囲んで同僚と打ち合わせをするイメージ', 'AI生成イメージ', '依頼・質問・予定の確認']
+  ];
+  const scenes = sceneItems.map(([slug, image, alt, credit, cue]) => {
+    const item = published.find((entry) => entry.slug === slug);
+    if (!item) return '';
+    return `<a class="scene-card" href="${escapeAttribute(item.url)}">
+  <div class="scene-photo"><img ${renderArticleImageAttributes(image, alt, 'article-card-image', 'eager')}><small>${escapeHtml(credit)}</small></div>
+  <div class="scene-copy"><span class="scene-tag">${escapeHtml(item.category)} · ${escapeHtml(item.level.join(' / '))}</span><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(cue)}</p></div>
+</a>`;
+  });
+  html = replaceMarkedDivContent(html, 'learn-scene-cards', /<div class="scene-cards"[^>]*>/, scenes.join('\n'), 6);
+  const levelRoutes = [
+    ['A1', 'arrival-german-learning-route', '渡独直後の会話'],
+    ['A2', 'a1-daily-life-german-route', '日常会話を広げる'],
+    ['B1', 'b1-daily-life-german-route', '暮らしの場面で使う'],
+    ['B2', 'b2-work-german-route', '仕事で使いこなす']
+  ];
+  const levels = levelRoutes.map(([level, slug, label]) => {
+    const item = published.find((entry) => entry.slug === slug);
+    return item ? `<a href="${escapeAttribute(item.url)}" class="scene-level"><b>${level}</b><span>${label}</span></a>` : '';
+  });
+  html = replaceMarkedDivContent(html, 'learn-level-routes', /<div class="scene-levels">/, levels.join('\n'), 6);
 
   const phraseCards = published
     .filter((item) => item.content_type === 'phrase')
@@ -1809,6 +1995,9 @@ function updateTravelHubs(livingItems, pages) {
   const tourismItems = livingItems.filter((item) => item.published && item.category === '観光');
   const tourismBySlug = new Map(tourismItems.map((item) => [item.slug, item]));
 
+  const parent = pages.find(entry => entry.url === '/germany/ja/living/travel/');
+  if (!parent) throw new Error('Missing travel landing page registry entry.');
+  writeText(outputPathFromUrl(parent.url), renderTravelHubPage({ title: parent.title }, parent, tourismItems.filter(item => item.hub_visible)));
   for (const config of travelHubConfigs) {
     const url = `/germany/ja/living/travel/${config.slug}/`;
     const page = pages.find((entry) => entry.url === url);
@@ -1861,11 +2050,8 @@ function renderTravelHubPage(config, page, items) {
       }
     ]
   };
-  const decisionCards = config.decisions.map(([heading, body]) => `<article class="jc-article-card living-travel-decision-card">
-  <h3>${escapeHtml(heading)}</h3>
-  <p>${escapeHtml(body)}</p>
-</article>`).join('\n');
-  const articleCards = items.map(renderTravelHubCard).join('\n\n');
+  const landing = !config.slug;
+  const main = landing ? renderTravelEdition(items, travelHubConfigs) : renderTravelGuideSections(config, items);
 
   return `<!DOCTYPE html>
 <html lang="ja">
@@ -1892,15 +2078,32 @@ ${indent(renderJaHreflang(canonicalHref), 2)}
   <meta name="twitter:image" content="${escapeAttribute(absoluteUrl(getSocialImage(DEFAULT_IMAGE).src))}">
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=mobile-20261116">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+${landing ? '  <link rel="stylesheet" href="/assets/css/destination-hubs.css">\n  <script src="/assets/js/destination-hubs.js" defer></script>' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <script src="/assets/js/cookie-consent.js" defer></script>
   <script type="application/ld+json">${escapeJsonForHtml(structuredData)}</script>
 </head>
 <body>
 ${renderHeader('living', page.url)}
-  <main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack living-subpage" data-travel-hub="${escapeAttribute(config.slug)}">
+${main}
+${renderFooter()}
+  <script src="/assets/js/common.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
+`;
+}
+
+function renderTravelGuideSections(config, items) {
+  const decisionCards = config.decisions.map(([heading, body]) => `<article class="jc-article-card living-travel-decision-card">
+  <h3>${escapeHtml(heading)}</h3>
+  <p>${escapeHtml(body)}</p>
+</article>`).join('\n');
+  const articleCards = items.map(renderTravelHubCard).join('\n\n');
+
+  return `  <main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack living-subpage" data-travel-hub="${escapeAttribute(config.slug)}">
     <section class="jc-page-hero living-subpage-hero">
       <div class="jc-eyebrow"><span class="jc-dot"></span>観光</div>
       <h1>${escapeHtml(config.title)}</h1>
@@ -1930,16 +2133,11 @@ ${indent(articleCards, 8)}
     </section>
     <section class="living-travel-nav" aria-label="生活ページ内の移動">
       <a class="jc-button" href="/germany/ja/living/">Livingトップへ戻る</a>
-      <a class="jc-button" href="/germany/ja/living/#travel">観光の入口へ戻る</a>
+      <a class="jc-button" href="/germany/ja/living/travel/">観光・週末旅行一覧へ</a>
+      <a class="jc-button" href="/germany/ja/living/#travel">生活ガイドの観光欄へ</a>
       <a class="jc-button" href="/germany/ja/living/germany-train-travel-guide/">鉄道ガイドを確認</a>
     </section>
-  </main>
-${renderFooter()}
-  <script src="/assets/js/common.js"></script>
-  <script src="/assets/js/main.js"></script>
-</body>
-</html>
-`;
+  </main>`;
 }
 
 function renderTravelHubCard(item) {
@@ -1966,23 +2164,19 @@ function renderHubCard(type, item) {
   return renderLivingHubCard(item);
 }
 
-function renderLivingHubCard(item) {
-  // The client already indexes title, summary, category and tags separately.
-  // Avoid storing an identical concatenation in every card.
-  const reviewDate = item.review?.last_reviewed_at || item.last_verified || '';
-  const media = renderCardMedia(item, 'living');
-  const mediaClass = media ? ' card--has-media' : '';
-
-  return `<article class="jc-article-card living-hub-card living-column-card${mediaClass}" data-living-card data-url="${escapeAttribute(item.url)}" data-title="${escapeAttribute(item.title)}" data-summary="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}" data-reviewed="${escapeAttribute(reviewDate)}" data-updated="${escapeAttribute(item.updated_at || '')}">
-  <button class="living-column-save" type="button" data-living-save aria-pressed="false" aria-label="${escapeAttribute(`保存: ${item.title}`)}">☆</button>
-${media ? indent(media, 2) : ''}
-  <div class="jc-card-meta">
-    <span class="jc-chip">${escapeHtml(item.category || '生活ガイド')}</span>
-${indent(item.tags.map((tag) => `<span class="jc-chip">${escapeHtml(tag)}</span>`).join('\n'), 4)}
-  </div>
-  <h3>${escapeHtml(item.title)}</h3>
-  <p>${escapeHtml(item.summary)}</p>
-  <a class="jc-read-more" href="${escapeAttribute(item.url)}">記事を読む</a>
+function renderLivingHubCard(item, feature) {
+  const media = feature
+    ? `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(feature.image, feature.alt, 'article-card-image')}></div>`
+    : renderCardMedia(item, 'living');
+  const isAi = feature ? feature.ai : /AI生成|生成AI/.test(item.image_caption || '');
+  const label = isAi ? '<small class="life-credit">AIイメージ</small>' : '';
+  const [shortTitle, subtitle] = item.title.split('｜');
+  return `<article data-living-card data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}">
+  <a class="life-card-link" href="${escapeAttribute(item.url)}" aria-label="${escapeAttribute(item.title)}">
+    <div class="life-media">${media}${label}</div>
+    <div class="life-card-copy"><h3>${escapeHtml(shortTitle)}</h3><p>${escapeHtml(subtitle || item.summary)}</p></div>
+  </a>
+  <button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="${escapeAttribute(`保存: ${shortTitle}`)}">☆</button>
 </article>`;
 }
 
@@ -2273,169 +2467,73 @@ ${media ? indent(media, 2) : ''}
 }
 
 function updateHome(datasets) {
+  const config = readJson('content/registry/home-features.json');
   const homePath = 'germany/ja/index.html';
   let html = readText(homePath);
-  html = updateHomeTopPanelChrome(html);
-  const latestDigestCards = homeLatestDigestItems(datasets).map(renderHomeLatestDigestCard).join('\n\n');
-  const livingSectionCards = homeItems(datasets.living, contentTypes.living.homeSectionLimit)
-    .map((item) => renderHomeStandardArticleCard(item, 'living', 'portal3-card-img'))
-    .join('\n\n');
-  const newsList = renderHomeNewsList(homeNewsItems(datasets.events, 3));
-  const homeEventReferenceDate = latestContentDate(Object.values(datasets).flat());
-  const eventCards = homeItems(datasets.events, contentTypes.events.homeLimit, (item) => !['news', 'column'].includes(item.content_type), (a, b) => compareHomeEventEntries(a, b, homeEventReferenceDate)).map((item, index) => renderHomeEventCard(item, index, homeEventReferenceDate)).join('\n\n');
-  const learnGermanContent = homeItems(datasets['learn-german'], contentTypes['learn-german'].homeLimit).map(renderHomeLearnGermanCard).join('\n\n');
-  const homeArticleItemsByUrl = new Map(Object.values(datasets).flatMap((items) => items).map((item) => [item.url, item]));
+  const credits = new Map();
 
-  html = replaceHomePanelContent(html, contentTypes.living.homeMarker, 'おすすめコンテンツ', latestDigestCards, 8);
-  html = replaceHomeSectionCardRow(html, 'living', livingSectionCards);
-  html = replaceHomeNewsList(html, newsList);
-  html = replaceMarkedDivContent(html, contentTypes.events.homeMarker, /<div class="portal3-event-row">/, eventCards, 10);
-  html = replaceMarkedDivContent(html, contentTypes['learn-german'].homeMarker, /<div class="portal3-learn-row">/, learnGermanContent, 8);
-  html = upgradeStaticHomeArticleCardImages(html, homeArticleItemsByUrl);
-  writeText(homePath, html);
-}
-
-function updateHomeTopPanelChrome(html) {
-  return html
-    .replace(
-      /<h2>(?:<a class="portal3-panel-title-link" href="\/germany\/ja\/community\/">)?掲示板トピック(?:<\/a>)?<\/h2>\s*<a\b[^>]*href="\/germany\/ja\/community\/"[^>]*>[^<]*<\/a>/,
-      '<h2><a class="portal3-panel-title-link" href="/germany/ja/community/">掲示板トピック</a></h2>\n          <a class="portal3-panel-more" href="/germany/ja/community/">掲示板一覧へ</a>'
-    )
-    .replace(
-      /<h2>(?:<a class="portal3-panel-title-link" href="\/germany\/ja\/living\/">)?(?:新着記事|新着コンテンツ|おすすめコンテンツ)(?:<\/a>)?<\/h2>\s*<a\b[^>]*href="\/germany\/ja\/living\/"[^>]*>[^<]*<\/a>/,
-      '<h2><a class="portal3-panel-title-link" href="/germany/ja/living/">おすすめコンテンツ</a></h2>'
-    )
-    .replace(
-      /<h2>(?:<a class="portal3-panel-title-link" href="\/germany\/ja\/living\/">)?(?:新着記事|新着コンテンツ|おすすめコンテンツ)(?:<\/a>)?<\/h2>/,
-      '<h2><a class="portal3-panel-title-link" href="/germany/ja/living/">おすすめコンテンツ</a></h2>'
-    )
-    .replace(
-      /<h2>(?:<a class="portal3-panel-title-link" href="\/germany\/ja\/jobs\/">)?求人ピックアップ(?:<\/a>)?<\/h2>\s*<a\b[^>]*href="\/germany\/ja\/jobs\/"[^>]*>[^<]*<\/a>/,
-      '<h2><a class="portal3-panel-title-link" href="/germany/ja/jobs/">求人ピックアップ</a></h2>\n          <a class="portal3-panel-more" href="/germany/ja/jobs/">求人一覧へ</a>'
-    );
-}
-
-function homeLatestDigestItems(datasets) {
-  return [
-    { item: latestHomeDigestItem(datasets.living), section: 'living', sourceLabel: '生活', thumbClass: 'thumb-laptop' },
-    { item: latestHomeDigestItem(datasets.events), section: 'events', sourceLabel: 'ニュース・イベント', thumbClass: 'thumb-office' },
-    { item: latestHomeDigestItem(datasets['learn-german']), section: 'learn-german', sourceLabel: 'ドイツ語', thumbClass: 'thumb-mountain' }
-  ].map((entry) => {
-    if (!entry.item) {
-      throw new Error(`Unable to find published Home latest digest item for ${entry.section}`);
-    }
-    return entry;
-  });
-}
-
-function latestHomeDigestItem(items) {
-  return items
-    .map((item, index) => ({ item, index }))
-    .filter(({ item }) => item.published && item.home_visible)
-    .sort(compareHomeItemEntries)
-    .map(({ item }) => item)[0];
-}
-
-function renderHomeLatestDigestCard({ item, section, sourceLabel, thumbClass }) {
-  const dateText = formatDateJa(getPreferredHomeDateValue(item));
-
-  return `<a class="portal3-mini portal3-latest-mini" href="${escapeAttribute(item.url)}" data-home-latest-source="${escapeAttribute(section)}">
-  ${renderHomeCardImage(item, section, `portal3-thumb ${thumbClass}`)}
-  <span class="portal3-latest-copy">
-    <span class="portal3-latest-meta"><em>${escapeHtml(sourceLabel)}</em>${dateText ? `<small class="portal3-latest-date">${escapeHtml(dateText)}</small>` : ''}</span>
-    <strong>${escapeHtml(item.title)}</strong>
-  </span>
-</a>`;
-}
-
-function renderHomeEventCard(item, index, referenceDate) {
-  const imageClasses = ['img-japan-day', 'img-market', 'img-movie'];
-  const badge = getHomeEventBadge(item, referenceDate);
-
-  return `<a class="portal3-event-card" href="${escapeAttribute(item.url)}">
-  <span class="event-date"><b>${escapeHtml(badge.top)}</b><strong>${escapeHtml(badge.main)}</strong><small>${escapeHtml(badge.sub)}</small></span>
-  ${renderHomeCardImage(item, 'events', `event-img ${imageClasses[index % imageClasses.length]}`)}
-  <strong>${escapeHtml(item.title)}</strong>
-  <small>${escapeHtml(item.city || item.location || '')}</small>
-  <em>${escapeHtml(item.category || 'イベント')}</em>
-</a>`;
-}
-
-function renderHomeLearnGermanCard(item) {
-  const tagText = item.tags.slice(0, 2).join('・') || item.category;
-  const imageClass = item.home_image_class || 'img-study';
-
-  return `<a class="portal3-card" href="${escapeAttribute(item.url)}">
-  ${renderHomeCardImage(item, 'learn-german', `portal3-card-img ${imageClass}`)}
-  <strong>${escapeHtml(item.title)}</strong>
-  <small>${escapeHtml(tagText)}</small>
-</a>`;
-}
-
-function renderHomeStandardArticleCard(item, section, imageClass) {
-  return `<a class="portal3-card" href="${escapeAttribute(item.url)}">
-  ${renderHomeCardImage(item, section, imageClass)}
-  <strong>${escapeHtml(item.title)}</strong>
-  <small>${escapeHtml(item.category || '')}</small>
-</a>`;
-}
-
-function renderHomeNewsList(items) {
-  const newsItems = items.map(renderHomeNewsListItem).join('\n');
-  return `<article class="portal3-news-list">
-  <h3><a class="portal3-content-heading-link" href="/germany/ja/events/#news">ニュース <span aria-hidden="true">›</span></a></h3>
-${indent(newsItems, 2)}
-</article>`;
-}
-
-function renderHomeNewsListItem(item) {
-  const dateText = formatDateJa(getPreferredHomeDateValue(item));
-  const meta = [dateText, item.category].filter(Boolean).join('・');
-  return `<a href="${escapeAttribute(item.url || '/germany/ja/events/#life-updates')}"><span>${escapeHtml(item.title)}</span><small>${escapeHtml(meta)}</small></a>`;
-}
-
-function upgradeStaticHomeArticleCardImages(html, itemsByUrl) {
-  return html.replace(
-    /(<a class="portal3-card" href="([^"]+)">\s*)<span class="([^"]*\bportal3-card-img\b[^"]*)"[^>]*>[\s\S]*?<\/span>/g,
-    (match, prefix, href, className) => {
-      const item = itemsByUrl.get(href);
-      if (!item) return match;
-      return `${prefix}${renderHomeCardImage(item, item.type, className)}`;
-    }
-  );
-}
-
-function renderHomeCardImage(item, section, className) {
-  const src = getExistingHomeArticleImageSrc(item, section);
-  const alt = getArticleImageAlt(item);
-  const classes = [...new Set(String(className || '').split(/\s+/).filter(Boolean))];
-  if (!classes.includes('has-photo')) classes.push('has-photo');
-  return `<span class="${escapeAttribute(classes.join(' '))}"><img ${renderArticleImageAttributes(src, alt, 'home-card-image')}></span>`;
-}
-
-function eventBadge(item) {
-  const date = String(item.event_date || '');
-  const isoDate = date.match(/\b(20\d{2})-(\d{2})-(\d{2})\b/);
-  if (isoDate) {
-    return {
-      top: '開催日',
-      main: `${Number(isoDate[2])}/${Number(isoDate[3])}`,
-      sub: isoDate[1]
-    };
+  function selection(type, slot) {
+    const item = datasets[type].find((entry) => entry.slug === slot.slug && entry.published && entry.home_visible);
+    if (!item) return null;
+    const src = slot.image || getArticleImageSrc(item, type);
+    const alt = slot.image_alt || getArticleImageAlt(item);
+    const headline = slot.headline || item.title;
+    const attribution = renderArticlePhotoCredit(src) ||
+      (slot.credit_url ? '<a href="' + escapeAttribute(slot.credit_url) + '">' + escapeHtml(slot.credit) + '</a>' :
+        escapeHtml(slot.credit || (!slot.image && (item.image_caption || item.image_credit)) || ''));
+    if (attribution && !credits.has(src)) credits.set(src, '<li><strong>' + escapeHtml(headline) + '</strong>　' + attribution + '</li>');
+    return { item, src, alt, headline, subtitle: slot.subtitle || item.category, illustration: /AI生成/.test(slot.credit || (!slot.image && item.image_caption) || '') };
   }
-  if (date.includes('週末')) return { top: '週末', main: 'イベント', sub: '随時' };
-  if (item.tags.includes('冬') || item.category.includes('季節')) return { top: '冬の', main: 'イベント', sub: '' };
-  if (date.includes('年') || date.includes('異なる') || date.includes('変動')) return { top: '開催時期', main: '変動制', sub: '' };
-  return { top: '公式情報', main: '確認中', sub: '' };
-}
 
-function homeItems(items, limit, predicate = () => true, compare = compareHomeItemEntries) {
-  return items
-    .map((item, index) => ({ item, index }))
-    .filter(({ item }) => item.published && item.home_visible && predicate(item))
-    .sort(compare)
-    .slice(0, limit)
-    .map(({ item }) => item);
+  function image(entry, sizes, eager = false) {
+    const attributes = renderArticleImageAttributes(entry.src, entry.alt, 'home-card-image', eager ? 'eager' : 'lazy');
+    return '<img ' + attributes.replace(/sizes="[^"]*"/, 'sizes="' + sizes + '"') + (eager ? ' fetchpriority="high"' : '') + '>';
+  }
+
+  function photoLink(entry, isHero) {
+    if (!entry) return '';
+    return `<a class="home-banner" href="${escapeAttribute(entry.item.url)}">
+      ${image(entry, isHero ? '(max-width: 700px) 100vw, min(1380px, 96vw)' : '(max-width: 700px) 94vw, min(980px, 70vw)', isHero)}
+      <span class="home-banner-copy"><strong>${escapeHtml(entry.headline)}</strong>${!isHero ? '<small>' + escapeHtml(entry.subtitle) + '</small>' : ''}</span>
+      <span class="home-banner-next" aria-hidden="true">›</span>
+    </a>`;
+  }
+
+  function card(entry) {
+    if (!entry) return '';
+    return `<a class="home-card" href="${escapeAttribute(entry.item.url)}">
+      <span class="home-card-media">${image(entry, '(max-width: 700px) 46vw, min(440px, 31vw)')}${entry.illustration ? '<small class="home-image-label">AIイメージ</small>' : ''}</span>
+      <span class="home-card-copy"><strong>${escapeHtml(entry.headline)}</strong><small>${escapeHtml(entry.subtitle)}</small></span>
+    </a>`;
+  }
+
+  const seasonal = selection('events', config.seasonal);
+  const rhine = selection('living', config.rhine);
+  const bread = selection('living', config.bread);
+  const event = selection('events', config.event);
+  const news = homeNewsItems(datasets.events, 3).map((item) => {
+    const entry = { item, src: getArticleImageSrc(item, 'events'), alt: getArticleImageAlt(item) };
+    const date = getPreferredHomeDateValue(item).slice(0, 10);
+    const attribution = renderArticlePhotoCredit(entry.src) || escapeHtml(item.image_caption || item.image_credit || '');
+    if (attribution) credits.set(entry.src, '<li><strong>' + escapeHtml(item.title) + '</strong>　' + attribution + '</li>');
+    return `<a class="home-news-item" href="${escapeAttribute(item.url)}">
+      ${image(entry, '(max-width: 700px) 23vw, 128px')}
+      <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}</time></span>
+    </a>`;
+  });
+  const panels = {
+    'home-seasonal': photoLink(seasonal, true),
+    'home-news': news.join('\n'),
+    'home-featured': [bread, rhine, event].map(card).filter(Boolean).join('\n'),
+    'home-living': config.living.map((slot) => card(selection('living', slot))).filter(Boolean).join('\n'),
+    'home-travel': photoLink(rhine, false),
+    'home-learn-german': config.language.map((slot) => card(selection('learn-german', slot))).filter(Boolean).join('\n'),
+    'home-credits': '<ul>\n' + [...credits.values()].join('\n') + '\n</ul>'
+  };
+  for (const [marker, content] of Object.entries(panels)) {
+    html = replaceMarkedContent(html, marker, content, 4, () => { throw new Error('Missing Home panel: ' + marker); });
+  }
+  writeText(homePath, html);
 }
 
 function homeNewsItems(items, limit) {
@@ -2445,22 +2543,6 @@ function homeNewsItems(items, limit) {
     .sort(compareHomeItemEntries)
     .slice(0, limit)
     .map(({ item }) => item);
-}
-
-// Upcoming events are ordered by their next scheduled date. For multi-date
-// events, an upcoming standalone date or the next range is used rather than
-// the final date in the season.
-function compareHomeEventEntries(a, b, referenceDate = '') {
-  const rank = (item) => {
-    const next = getHomeEventDateInfo(item, referenceDate).date;
-    if (!next) return [1, 0];
-    return next >= referenceDate ? [0, Date.parse(next)] : [2, -Date.parse(next)];
-  };
-  const [ra, va] = rank(a.item);
-  const [rb, vb] = rank(b.item);
-  if (ra !== rb) return ra - rb;
-  if (va !== vb) return va - vb;
-  return (a.item.home_order ?? Infinity) - (b.item.home_order ?? Infinity) || compareHomeItemEntries(a, b);
 }
 
 function latestContentDate(items) {
@@ -2662,45 +2744,6 @@ function replaceMarkedDivContent(html, marker, divPattern, content, spaces) {
     const closeStart = findMatchingTag(source, match.index, 'div');
     return `${source.slice(0, openEnd)}\n${indent(marked, spaces)}\n${source.slice(closeStart)}`;
   });
-}
-
-function replaceHomePanelContent(html, marker, heading, content, spaces) {
-  return replaceMarkedContent(html, marker, content, spaces, (source, marked) => {
-    let headingIndex = source.indexOf(`<h2>${heading}</h2>`);
-    if (headingIndex === -1) {
-      headingIndex = source.search(new RegExp(`<h2>\\s*<a\\b[^>]*>${escapeRegExp(heading)}<\\/a>\\s*<\\/h2>`));
-    }
-    if (headingIndex === -1) throw new Error(`Unable to find Home panel heading: ${heading}`);
-
-    const headStart = source.lastIndexOf('<div class="portal3-panel-head"', headingIndex);
-    const headClose = findMatchingTag(source, headStart, 'div');
-    const headEnd = source.indexOf('>', headClose) + 1;
-    const articleEnd = source.indexOf('</article>', headEnd);
-    if (headStart === -1 || articleEnd === -1) throw new Error(`Unable to find Home panel article for ${heading}`);
-
-    return `${source.slice(0, headEnd)}\n\n${indent(marked, spaces)}\n${source.slice(articleEnd)}`;
-  });
-}
-
-function replaceHomeSectionCardRow(html, sectionId, content) {
-  const sectionStart = html.search(new RegExp(`<section class="portal3-section[^"]*" id="${escapeRegExp(sectionId)}"`));
-  if (sectionStart === -1) throw new Error(`Unable to find Home section: ${sectionId}`);
-  const sectionEnd = findMatchingTag(html, sectionStart, 'section');
-  const section = html.slice(sectionStart, sectionEnd + '</section>'.length);
-  const rowMatch = section.match(/<div class="portal3-card-row">/);
-  if (!rowMatch || rowMatch.index === undefined) throw new Error(`Unable to find card row for Home section: ${sectionId}`);
-  const rowStart = sectionStart + rowMatch.index;
-  const openEnd = html.indexOf('>', rowStart) + 1;
-  const rowEnd = findMatchingTag(html, rowStart, 'div');
-  return `${html.slice(0, openEnd)}\n${indent(content, 8)}\n${html.slice(rowEnd)}`;
-}
-
-function replaceHomeNewsList(html, content) {
-  const match = html.match(/<article class="portal3-news-list">/);
-  if (!match || match.index === undefined) throw new Error('Unable to find Home news list');
-  const start = match.index;
-  const end = findMatchingTag(html, start, 'article') + '</article>'.length;
-  return `${html.slice(0, start)}${content}${html.slice(end)}`;
 }
 
 function replaceMarkedContent(html, marker, content, spaces, fallback) {
@@ -3082,7 +3125,7 @@ function renderArticleHeroMedia(type, item) {
     !photoCredit && item.image_credit ? `Credit: ${item.image_credit}` : ''
   ].filter(Boolean);
   const caption = captionParts.length || photoCredit
-    ? `\n  <figcaption class="article-image-caption">${captionParts.map(escapeHtml).join(' / ')}${photoCredit}</figcaption>`
+    ? `\n  <figcaption class="article-image-caption">${captionParts.map((part) => escapeHtml(part).replaceAll('J-Connect編集部撮影', '<strong class="article-editorial-photo-credit">J-Connect編集部撮影</strong>')).join(' / ')}${photoCredit}</figcaption>`
     : '';
 
   return `<figure class="article-hero-media">

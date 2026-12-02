@@ -1,3 +1,4 @@
+import { homeEditorialProblems } from './validate-home-editorial.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -68,15 +69,6 @@ const directoryStaticRequirements = new Map([
   ['/germany/ja/community/', ['hero-safety', '受け渡しは公共の場所推奨', '投稿内容や取引の成立をサイトが保証するものではありません', 'PUBLIC-SNAPSHOT:community-list:start', 'data-public-snapshot-item="community"']],
   ['/germany/ja/events/', ['data-events-card', 'data-news-card', 'イベント一覧']],
 ]);
-
-const staleHomeEventBadgePatterns = [
-  /<b>\s*日程\s*<\/b>\s*<strong>\s*確認\s*<\/strong>/,
-  /<b>\s*冬\s*<\/b>\s*<strong>\s*確認\s*<\/strong>/,
-  /日程\s*確認/,
-  /冬\s*確認/,
-  /æ—¥ç¨‹\s*ç¢ºèª/,
-  /å†¬\s*ç¢ºèª/,
-];
 
 const requiredPages = [
   '/',
@@ -648,14 +640,7 @@ function validateHomeStaticQuality(rel, html) {
     }
   }
 
-  const eventsMarker = extractMarkedContent(html, 'home-events');
-  if (!eventsMarker) {
-    problems.push(`${rel} missing generated Home Events marker.`);
-  } else {
-    for (const pattern of staleHomeEventBadgePatterns) {
-      if (pattern.test(eventsMarker)) problems.push(`${rel} contains stale Home event badge label: ${pattern}`);
-    }
-  }
+  problems.push(...homeEditorialProblems(html, rel));
 
   const jobsSection = extractSectionById(html, 'jobs');
   for (const text of [
@@ -665,33 +650,6 @@ function validateHomeStaticQuality(rel, html) {
     if (!jobsSection.includes(text)) problems.push(`${rel} Home Jobs section missing trust copy: ${text}`);
   }
 
-  const livingSection = extractSectionById(html, 'living');
-  const livingCards = (livingSection.match(/class="portal3-card"/g) || []).length;
-  if (livingCards < 5) problems.push(`${rel} Home Living section should contain at least 5 article cards.`);
-
-  const latestDigest = extractMarkedContent(html, 'home-living');
-  const latestRows = (latestDigest.match(/class="portal3-mini portal3-latest-mini"/g) || []).length;
-  if (latestRows !== 3) problems.push(`${rel} Home latest digest should contain exactly 3 mixed-source rows.`);
-  if (html.includes('<a class="portal3-panel-more" href="/germany/ja/living/">コンテンツ一覧へ</a>')) {
-    problems.push(`${rel} Home latest digest should not render a top-right content list button.`);
-  }
-  if (/class="portal3-latest-date"[^>]*>[^<]*・/.test(latestDigest)) {
-    problems.push(`${rel} Home latest digest date metadata should not repeat the source label.`);
-  }
-  for (const source of ['living', 'events', 'learn-german']) {
-    if (!latestDigest.includes(`data-home-latest-source="${source}"`)) {
-      problems.push(`${rel} Home latest digest missing ${source} row.`);
-    }
-  }
-}
-
-function extractMarkedContent(html, marker) {
-  const start = `<!-- CONTENT:${marker}:start -->`;
-  const end = `<!-- CONTENT:${marker}:end -->`;
-  const startIndex = html.indexOf(start);
-  const endIndex = html.indexOf(end);
-  if (startIndex === -1 || endIndex === -1 || endIndex < startIndex) return '';
-  return html.slice(startIndex + start.length, endIndex);
 }
 
 function extractSectionById(html, id) {

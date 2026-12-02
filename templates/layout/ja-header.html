@@ -3,22 +3,25 @@
   <div class="container header-inner">
     <a class="brand" href="/germany/ja/" aria-label="{{service_name}} ホーム">
       <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="{{service_logo_alt}}" width="720" height="174">
-      <span class="brand-copy">
-        <span class="brand-title">{{service_name_upper}}</span>
-        <span class="brand-sub">{{tagline}}</span>
-      </span>
+      <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
       <nav class="header-nav" aria-label="主要ナビゲーション">
-        <a href="/germany/ja/"{{active_home}}>ホーム</a>
-        <a href="/germany/ja/about/"{{active_about}}>このサイトについて</a>
+        <a href="/germany/ja/living/"{{active_living}}>生活・手続き</a>
+        <a href="/germany/ja/living/travel/"{{active_travel}}>観光・旅行</a>
+        <a href="/germany/ja/events/"{{active_events}}>ニュース・イベント</a>
+        <a href="/germany/ja/learn-german/"{{active_learn_german}}>ドイツ語</a>
+        <a href="/germany/ja/jobs/"{{active_jobs}}>求人</a>
       </nav>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
-        <summary class="header-category-trigger" aria-haspopup="true">
-          <span>カテゴリ</span>
-          <span class="header-category-chevron" aria-hidden="true">▼</span>
+        <summary class="header-category-trigger" aria-label="サイトメニュー">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </summary>
         <div class="category-dropdown">
+          <a href="/germany/ja/"{{active_home}}>ホーム</a>
+          <a href="/germany/ja/living/travel/"{{active_travel}}>観光・週末旅行</a>
+          <a href="/germany/ja/tools/">AIツール</a>
+          <a href="/germany/ja/about/"{{active_about}}>このサイトについて</a>
           <a href="/germany/ja/community/"{{active_community}}>交流・掲示板</a>
           <a href="/germany/ja/living/"{{active_living}}>生活・手続き</a>
           <a href="/germany/ja/jobs/"{{active_jobs}}>仕事・求人</a>
@@ -34,7 +37,7 @@
               <path d="M16 16l4.5 4.5"></path>
             </svg>
           </span>
-          <input type="search" name="q" placeholder="検索">
+          <input type="search" name="q" aria-label="サイト内検索" placeholder="サイト内を検索">
         </label>
         <button class="search-btn" type="submit" aria-label="検索">
           <span class="search-btn-icon" aria-hidden="true">
@@ -61,5 +64,5 @@
         </span>
       </button>
     </div>
-  </div>
+  </div>{{home_mobile_nav}}
 </header>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
+  <title id="title">ジョージア旅行の拠点と移動の位置関係</title>
+  <desc id="desc">東部のトビリシから西部のクタイシ、ズグディディ、メスティア、黒海のバトゥミへ向かう概略。縮尺不同。道路や鉄道の経路を正確に示す地図ではない。</desc>
+  <rect width="900" height="440" rx="20" fill="#f2f7f9"/>
+  <path d="M0 75H155V440H0Z" fill="#d5e9f4"/>
+  <path d="M155 145L250 66L340 145L420 35L505 145L585 68L675 145Z" fill="#dee7db"/>
+  <text x="450" y="32" font-family="sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#143c59">ジョージアの旅行拠点</text>
+  <text x="400" y="135" font-family="sans-serif" font-size="17" fill="#415b45">コーカサス山脈</text>
+  <text x="72" y="215" font-family="sans-serif" font-size="21" text-anchor="middle" fill="#315d76">黒海</text>
+  <path d="M244 315L320 253L463 275L760 302M320 253L339 164" fill="none" stroke="#1c6694" stroke-width="5" stroke-dasharray="9 7" stroke-linecap="round"/>
+  <path d="M760 302L719 213" fill="none" stroke="#81925b" stroke-width="4" stroke-dasharray="5 5"/>
+  <g font-family="sans-serif" font-size="16" fill="#173a55" text-anchor="middle">
+    <circle cx="339" cy="164" r="9" fill="#00629b"/><text x="339" y="191" font-weight="bold">メスティア</text><text x="339" y="211">Mestia</text>
+    <circle cx="320" cy="253" r="8" fill="#00629b"/><text x="285" y="236" font-weight="bold">ズグディディ</text><text x="285" y="272">Zugdidi</text>
+    <circle cx="244" cy="315" r="8" fill="#00629b"/><text x="244" y="345" font-weight="bold">バトゥミ</text><text x="244" y="365">Batumi</text>
+    <circle cx="463" cy="275" r="8" fill="#00629b"/><text x="463" y="303" font-weight="bold">クタイシ</text><text x="463" y="323">Kutaisi</text>
+    <circle cx="760" cy="302" r="11" fill="#00629b"/><text x="760" y="333" font-weight="bold">トビリシ</text><text x="760" y="353">Tbilisi</text>
+    <circle cx="719" cy="213" r="8" fill="#81925b"/><text x="719" y="189" font-weight="bold">ムツヘタ</text><text x="719" y="241">Mtskheta</text>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#526b7a"><text x="32" y="414">概略図・縮尺不同（実際の道路や鉄道路線ではありません）</text><text x="865" y="414" text-anchor="end">西 ←　→ 東</text></g>
+</svg>

@@ -281,6 +281,30 @@
     ]
   },
   {
+    "id": "page-living-travel",
+    "title": "ドイツ観光・週末旅行",
+    "url": "/germany/ja/living/travel/",
+    "type": "hub",
+    "pillar": "living",
+    "status": "published",
+    "canonical_url": "/germany/ja/living/travel/",
+    "nav_visible": false,
+    "footer_visible": false,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "legacy": false,
+    "redirect_target": "",
+    "layout": "hub",
+    "hero_type": "hub",
+    "description": "ライン川の古城やドイツ各地の街歩き、近隣国への週末旅行を、地域・テーマ・日程から選べる日本語の観光ガイドです。",
+    "tags": [
+      "ドイツ観光",
+      "週末旅行",
+      "日帰り",
+      "ライン川"
+    ]
+  },
+  {
     "id": "page-living-travel-area",
     "title": "地域・街別",
     "url": "/germany/ja/living/travel/area/",

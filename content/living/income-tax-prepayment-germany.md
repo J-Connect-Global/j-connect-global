@@ -7,14 +7,14 @@ summary: "給与から税金が引かれている会社員でも、確定申告�
 status: "published"
 published: true
 published_at: "2026-11-14"
-updated_at: "2026-11-16"
+updated_at: "2026-12-02"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/income-tax-prepayment-germany/"
 article_standard: "2026-11"
 tags: ["税金","前払い","Vorauszahlung","ELSTER","確定申告","会社員"]
 image_url: "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp"
-image_alt: "机の上で税務書類を確認するイメージ"
+image_alt: "税務署からの通知を開き自宅で金額を確認する人"
 related_articles: ["income-tax-return-germany","tax-id-steuernummer-steuerklasse","elterngeld-guide-germany"]
 official_sources:
   - title: "所得税法第37条：所得税の前払い"
@@ -25,7 +25,9 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/estg/__32b.html"
   - title: "ELSTER（税務オンライン申請）"
     url: "https://www.elster.de/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。税務署からの通知を開き自宅で金額を確認する人。"
+image: "/assets/img/living/income-tax-prepayment-germany-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # 会社員に前払い税（Vorauszahlung）の通知が来たら｜年4回の納期とELSTERで調整を申請する手順【2026年】

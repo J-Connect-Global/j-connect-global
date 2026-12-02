@@ -7,14 +7,14 @@ summary: "配偶者が外国籍の家庭がドイツで出生届を出すとき�
 status: "published"
 published: true
 published_at: "2026-11-14"
-updated_at: "2026-11-25"
+updated_at: "2026-12-02"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/birth-registration-foreign-spouse-germany/"
 article_standard: "2026-11"
 tags: ["出生届","国際結婚","外国籍の配偶者","認定翻訳","アポスティーユ","国籍留保","出産"]
 image_url: "/assets/images/living/birth-procedures-germany.webp"
-image_alt: "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ"
+image_alt: "新生児のそばで出生登録の書類を確認する親"
 related_articles: ["birth-procedures-germany","certified-translation-germany","pregnancy-birth-germany","kita-u3-tagesmutter-guide"]
 official_sources:
   - title: "戸籍法（Personenstandsgesetz）第18〜20条：出生の届出"
@@ -29,7 +29,9 @@ official_sources:
     url: "https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer"
   - title: "在デュッセルドルフ日本国総領事館：出生届"
     url: "https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "AI生成の編集イメージ。新生児のそばで出生登録の書類を確認する親。"
+image: "/assets/img/living/birth-registration-foreign-spouse-germany-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # 外国籍の配偶者がいる場合の出生届（ドイツ）｜必要書類・認定翻訳・アポスティーユの要否【2026年版】

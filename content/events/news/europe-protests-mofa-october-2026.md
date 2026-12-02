@@ -27,14 +27,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-21"
-updated_at: "2026-10-21"
+updated_at: "2026-12-02"
 last_verified: "2026-10-21"
 canonical_url: "/germany/ja/events/news/europe-protests-mofa-october-2026/"
 official_url: "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C052.html"
 image: "/assets/img/events/europe-protests-mofa-october-2026.webp"
-image_alt: "ヨーロッパの大きな駅で、スマートフォンで安全情報を確認する旅行者を描いたイラスト"
-image_caption: "イラスト：J-Connect。注意喚起のテーマを表したもので、実際の抗議の現場を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ヨーロッパの都市広場でプラカードを持つ人々の集会のイメージ"
+image_caption: "AI生成の編集イメージ。ヨーロッパの都市広場でプラカードを持つ人々の集会のイメージ。"
+image_credit: "J-Connect"
 ---
 
 # 欧州で広がる抗議活動、外務省「広域情報」をドイツ在住者目線で読む｜10月31日のデモと備え

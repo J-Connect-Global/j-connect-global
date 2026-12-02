@@ -25,14 +25,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/german-school-grades-1-to-6/"
 official_url: "https://www.schulministerium.nrw/wie-kommt-eine-zeugnisnote-zustande"
 image: "/assets/img/events/german-school-grades-1-to-6.webp"
-image_alt: "子どもの学習机のノートを、親が指さしている手元を描いたイラスト"
-image_caption: "イラスト：J-Connect。学校の成績のテーマを表したもので、実在の成績表を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "学校の机に置かれた赤ペンと採点済みの学習ノート"
+image_caption: "AI生成の編集イメージ。学校の机に置かれた赤ペンと採点済みの学習ノート。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの学校は「成績1」が一番いい？｜1〜6の成績の意味と、高校の「15点満点」

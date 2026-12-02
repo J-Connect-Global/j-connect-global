@@ -7,15 +7,15 @@ summary: "デュッセルドルフなど日本人の多い都市には、日本�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 next_review: "2027-04-30"
 canonical_url: "/germany/ja/living/japanese-speaking-doctors-germany/"
 tags: ["医療・健康", "日本語", "病院", "かかりつけ医", "デュッセルドルフ"]
 image: "/assets/img/living/japanese-speaking-doctors-germany.webp"
-image_alt: "診察室で医師と患者が向かい合い、吹き出しの中に日本語の文字を思わせる記号が描かれたイラスト"
-image_caption: "イラスト：J-Connect。日本語での受診のテーマを表したもので、特定の医療機関を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ドイツの診察室で医師に相談する日本人患者"
+image_caption: "AI生成の編集イメージ。ドイツの診察室で医師に相談する日本人患者。"
+image_credit: "J-Connect"
 related_articles: ["doctor-appointment-germany", "dentist-germany-guide", "health-insurance-guide", "christmas-holiday-medical-care-germany"]
 official_sources:
   - title: "外務省：世界の医療事情（ドイツ）"

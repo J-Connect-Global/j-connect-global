@@ -7,14 +7,14 @@ summary: "ドイツの電子患者記録について、医療機関の標準ア�
 status: "published"
 published: true
 published_at: "2026-10-27"
-updated_at: "2026-10-27"
+updated_at: "2026-12-02"
 last_verified: "2026-10-27"
 next_review: "2027-01-27"
 canonical_url: "/germany/ja/living/epa-guide-germany/"
 tags: ["電子患者記録","ePA","健康保険","医療情報","プライバシー"]
 image_url: "/assets/images/living/health-insurance-path.webp"
-image_alt: "保険証、医療書類、予約カレンダー、スマートフォン、聴診器を机に準備した様子"
-image_caption: "AI生成イラスト：健康保険は加入手続きだけでなく、日常の受診までを支える"
+image_alt: "診察室でスマートフォンを使って医療記録を確認する患者"
+image_caption: "AI生成の編集イメージ。診察室でスマートフォンを使って医療記録を確認する患者。"
 related_articles: ["health-insurance-guide","doctor-appointment-germany","pregnancy-birth-germany"]
 official_sources:
   - title: "連邦保健省：電子患者記録"
@@ -23,6 +23,8 @@ official_sources:
     url: "https://gesund.bund.de/wie-verwalte-ich-meine-epa"
   - title: "連邦健康情報ポータル：電子患者記録の概要"
     url: "https://gesund.bund.de/die-elektronische-patientenakte"
+image: "/assets/img/living/epa-guide-germany-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # ドイツの電子患者記録（ePA）入門｜閲覧権限・非表示・アプリ管理

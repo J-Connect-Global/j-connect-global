@@ -7,15 +7,15 @@ summary: "EESは2026年4月10日に全面運用。ETIASは2026年11月15日現�
 status: "published"
 published: true
 published_at: "2026-11-01"
-updated_at: "2026-11-15"
+updated_at: "2026-12-02"
 last_verified: "2026-11-15"
 next_review: "2026-11-29"
 canonical_url: "/germany/ja/living/ees-etias-germany-japan-travel-2026/"
 tags: ["EES","ETIAS","ドイツ入国","日本人旅行者","シェンゲン圏","滞在許可","2026年"]
 image: "/assets/img/living/ees-etias-germany-japan-travel-2026.webp"
-image_alt: "パスポートと搭乗券、指紋とカメラの読み取り機がある入国審査のブース、飛び立つ飛行機を描いたイラスト"
-image_caption: "イラスト：J-Connect。入国手続きのイメージで、実際の空港や機器を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ヨーロッパの空港でパスポートと荷物を持って入国審査に並ぶ旅行者"
+image_caption: "AI生成の編集イメージ。ヨーロッパの空港でパスポートと荷物を持って入国審査に並ぶ旅行者。"
+image_credit: "J-Connect"
 related_articles: ["residence-permit-renewal-germany","germany-first-30-days","germany-train-travel-guide"]
 official_sources:
   - title: "EU公式：ETIAS開始予定時期（2026年第4四半期）"

@@ -25,14 +25,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-11-25"
+updated_at: "2026-12-02"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/germany-cash-payment-habits/"
 official_url: "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
 image: "/assets/img/events/germany-cash-payment-habits.webp"
-image_alt: "パン屋のカウンターで、ユーロの硬貨と紙幣で支払う手元を描いたイラスト"
-image_caption: "イラスト：J-Connect。支払いのテーマを表したもので、実在の紙幣や特定のお店を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ドイツのパン屋でユーロ硬貨と紙幣を取り出して支払う手元"
+image_caption: "AI生成の編集イメージ。ドイツのパン屋でユーロ硬貨と紙幣を取り出して支払う手元。"
+image_credit: "J-Connect"
 ---
 
 # ドイツ人はなぜ現金が好き？｜ドイツ連邦銀行の調査で見る、支払いの「今」

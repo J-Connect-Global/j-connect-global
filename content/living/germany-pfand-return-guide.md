@@ -8,7 +8,7 @@ tags: ["Pfand", "買い物", "スーパー", "ペットボトル", "返金", "�
 published: true
 status: "published"
 published_at: "2026-09-28"
-updated_at: "2026-10-20"
+updated_at: "2026-12-02"
 last_verified: "2026-09-28"
 next_review: "2027-03-28"
 canonical_url: "/germany/ja/living/germany-pfand-return-guide/"
@@ -55,6 +55,8 @@ official_sources:
 ### 返金額の計算例
 
 DPG対象の25セント容器を8本返せば、預り金は2ユーロです。8セントのリユース瓶などが混ざれば合計は変わります。飲料代の払い戻しではなく、購入時に別途支払った容器の預り金が戻る仕組みなので、商品価格と分けて考えてください。
+
+![スーパーの返却機に空の飲料ボトルを入れる手元](/assets/images/living/germany-pfand-return-guide-scene-20261202.webp "AI生成の編集イメージ。スーパーの返却機に空の飲料ボトルを入れる手元。")
 
 ## 買った店と違う店でも返せる？
 

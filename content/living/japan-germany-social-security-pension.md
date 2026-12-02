@@ -7,15 +7,15 @@ summary: "日本とドイツの社会保障協定は、年金の制度が対象�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-11-14"
+updated_at: "2026-12-02"
 last_verified: "2026-11-14"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/japan-germany-social-security-pension/"
 tags: ["年金", "社会保障協定", "駐在", "本帰国", "社会保険"]
 image: "/assets/img/living/japan-germany-social-security-pension.webp"
-image_alt: "積み上げた硬貨と、日本とドイツを点線で結ぶマーク、書類を描いたイラスト"
-image_caption: "イラスト：J-Connect。日独の年金のテーマを表したもので、実際の書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "年金関係の書類を自宅で確認する夫婦"
+image_caption: "AI生成の編集イメージ。年金関係の書類を自宅で確認する夫婦。"
+image_credit: "J-Connect"
 related_articles: ["returning-to-japan-checklist", "health-insurance-guide", "altersvorsorgedepot-2027"]
 official_sources:
   - title: "日本年金機構：社会保障協定"

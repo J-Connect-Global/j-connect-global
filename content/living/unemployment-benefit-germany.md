@@ -7,15 +7,15 @@ summary: "ドイツの失業手当は、仕事が終わる前の30か月のう�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/unemployment-benefit-germany/"
 tags: ["失業", "失業手当", "退職", "仕事", "滞在許可"]
 image: "/assets/img/living/unemployment-benefit-germany.webp"
-image_alt: "机の上のノートパソコンとカレンダー、書類とマグカップを描いたイラスト"
-image_caption: "イラスト：J-Connect。失業手当のテーマを表したもので、特定の窓口や人物を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "カフェで応募書類とノートパソコンを確認する求職者"
+image_caption: "AI生成の編集イメージ。カフェで応募書類とノートパソコンを確認する求職者。"
+image_credit: "J-Connect"
 related_articles: ["job-notice-period-germany", "residence-permit-renewal-germany", "family-reunification-spouse-work-germany", "eu-blue-card-germany"]
 official_sources:
   - title: "連邦雇用エージェンシー：失業手当の条件・金額・期間"

@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-02"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/altersvorsorgedepot-2027/"
 official_url: "https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072"
 image: "/assets/img/events/altersvorsorgedepot-2027.webp"
-image_alt: "台所のテーブルで、右肩上がりのグラフが表示されたタブレットを操作する手元を描いたイラスト"
-image_caption: "イラスト：J-Connect。老後の資産づくりのテーマを表したもので、特定の金融商品を示すものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "自宅で老後資金の計画を立てる夫婦"
+image_caption: "AI生成の編集イメージ。自宅で老後資金の計画を立てる夫婦。"
+image_credit: "J-Connect"
 ---
 
 # 【2027年1月から】リースターに代わる「老後資金口座」スタート｜ETFも対象、国の補助は最大年540ユーロ

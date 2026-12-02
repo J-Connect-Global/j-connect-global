@@ -21,14 +21,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-11-06"
+updated_at: "2026-12-02"
 last_verified: "2026-11-06"
 canonical_url: "/germany/ja/events/columns/quiet-holidays-november-germany/"
 official_url: "https://www.duesseldorf.de/ordnungsamt/gewerbe/feiertage1"
 image: "/assets/img/events/quiet-holidays-november-germany.webp"
-image_alt: "霧の11月の夕方、墓地に赤いろうそくの灯りが並ぶ様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。11月の静かな祝日のテーマを表したもので、特定の墓地を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "秋の夕暮れ、ドイツの墓地に赤い追悼用ろうそくが灯る風景"
+image_caption: "AI生成の編集イメージ。秋の夕暮れ、ドイツの墓地に赤い追悼用ろうそくが灯る風景。"
+image_credit: "J-Connect"
 ---
 
 # 11月のドイツはなぜ静か？｜万聖節・国民哀悼の日・死者の日曜日と、ダンスが禁止される「静かな祝日」
@@ -69,8 +69,6 @@ NRWの日曜日と祝日に関する法律では、11月の次の3つの日が�
 
 決められた時間を過ぎれば、こうした特別な制限はなくなります（[デュッセルドルフ市：NRWの祝日の決まり](https://www.duesseldorf.de/ordnungsamt/gewerbe/feiertage1)）。つまり、夜のコンサートやパーティーは、多くの場合、18時以降なら開けるということです。
 
-![万聖節と死者の日曜日は朝5時から18時まで市場や娯楽の催しが禁止、国民哀悼の日は市場やスポーツの催しが13時まで、音楽や娯楽の催しとダンスは18時まで禁止されることを時間の帯で示した図](/assets/images/events/quiet-holidays-time-rules.svg "図解：J-Connect。デュッセルドルフ市の案内とNRWの祝日の法律に基づく（2026年11月6日参照）。")
-
 ## 暮らしの中で気づくこと
 
 - **子どものスポーツの試合や地域のお祭りの時間がずれる**：国民哀悼の日は、午前中の試合が午後に移されることがあります。
@@ -82,6 +80,8 @@ NRWの日曜日と祝日に関する法律では、11月の次の3つの日が�
 11月の初め、万聖節と翌日の「死者の日（Allerseelen、11月2日）」には、カトリックの家庭の多くが家族のお墓を訪れます。お墓をきれいにして、花や、赤いカバーのついたろうそく（Grablicht）を供えます。死者の日曜日には、プロテスタントの家庭がお墓を訪れます。
 
 夕暮れの早い11月、墓地いっぱいに小さな灯りが並ぶ様子は、とても静かで美しい光景です。日本のお盆にも少し似た、亡くなった家族を身近に感じる季節なのかもしれません。
+
+![赤い追悼用ろうそくを花のそばに供える手元](/assets/images/events/quiet-holidays-november-germany-scene-20261202.webp "AI生成の編集イメージ。赤い追悼用ろうそくを花のそばに供える手元。")
 
 ## 11月を過ごすヒント
 

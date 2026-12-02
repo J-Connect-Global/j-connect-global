@@ -8,16 +8,12 @@
   "rhine": {
     "slug": "rhine-river-relax-guide",
     "headline": "ライン川の休日",
-    "subtitle": "古城とワインの風景をたどる",
-    "image": "/assets/images/editorial/rhine-katz-castle.webp",
-    "image_alt": "ライン川を見下ろす山の上のカッツ城"
+    "subtitle": "古城とワインの風景をたどる"
   },
   "bread": {
     "slug": "germany-bread-guide",
     "headline": "ドイツのパン図鑑",
-    "subtitle": "定番12タイプの味と見分け方",
-    "image": "/assets/images/editorial/german-bread.webp",
-    "image_alt": "ドイツのパンの取り合わせ"
+    "subtitle": "定番12タイプの味と見分け方"
   },
   "event": {
     "slug": "dresden-striezelmarkt-2026-guide",
@@ -28,51 +24,34 @@
     {
       "slug": "anmeldung-guide",
       "headline": "住民登録（Anmeldung）の手続き",
-      "subtitle": "入居後の期限、必要書類、予約の取り方。",
-      "image": "/assets/images/editorial/buergeramt.webp",
-      "image_alt": "住民手続きの窓口を案内するBürgeramtの表示"
+      "subtitle": "入居後の期限、必要書類、予約の取り方。"
     },
     {
       "slug": "health-insurance-guide",
       "headline": "ドイツの健康保険と加入の流れ",
-      "subtitle": "公的・民間の違いと、加入手続きのポイント。",
-      "image": "/assets/img/learn-german/health-insurance-phrases.webp",
-      "image_alt": "ドイツの健康保険のイメージ",
-      "credit": "J-Connect編集部・AI生成の編集イメージ"
+      "subtitle": "公的・民間の違いと、加入手続きのポイント。"
     },
     {
       "slug": "kita-u3-tagesmutter-guide",
       "headline": "NRWでKitaと保育ママを探す",
-      "subtitle": "保育先の探し方と入園までの流れ。",
-      "image": "/assets/images/living/childcare-play-editorial-v2.webp",
-      "image_alt": "保育施設で遊ぶ子どものイメージ",
-      "credit": "J-Connect編集部・AI生成の編集イメージ"
+      "subtitle": "保育先の探し方と入園までの流れ。"
     }
   ],
   "language": [
     {
       "slug": "cafe-restaurant-phrases",
       "headline": "カフェで使えるドイツ語フレーズ",
-      "subtitle": "注文からお会計まで、カフェでのやりとり。",
-      "image": "/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp",
-      "image_alt": "カフェでいただくコーヒーとデザート",
-      "credit": "J-Connect編集部撮影"
+      "subtitle": "注文からお会計まで、カフェでのやりとり。"
     },
     {
       "slug": "hospital-phrases",
       "headline": "病院で使えるドイツ語フレーズ",
-      "subtitle": "予約、受付、診察で症状を伝える表現。",
-      "image": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
-      "image_alt": "ドイツの診療所の受付を描いたイメージ",
-      "credit": "J-Connect編集部・AI生成の編集イメージ"
+      "subtitle": "予約、受付、診察で症状を伝える表現。"
     },
     {
       "slug": "work-email-phrases",
       "headline": "職場のメールで使うドイツ語",
-      "subtitle": "依頼・確認・日程調整に使える表現。",
-      "image": "/assets/img/learn-german/b2-work-german-route.webp",
-      "image_alt": "職場でのやりとりのイメージ",
-      "credit": "J-Connect編集部・AI生成の編集イメージ"
+      "subtitle": "依頼・確認・日程調整に使える表現。"
     }
   ]
 }

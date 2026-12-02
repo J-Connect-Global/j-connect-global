@@ -2975,11 +2975,11 @@
       "last_reviewed_at": "2026-11-29",
       "next_review_due": "2026-12-15"
     },
-    "image": "/assets/img/events/germany-january-2027-changes.webp",
-    "image_alt": "ドイツの制度変更を調べるためカレンダーと書類とユーロ紙幣を整理した机のAI生成イメージ",
-    "image_caption": "AI生成の編集イメージ。公式の制度書類や金額を示すものではありません。",
+    "image": "/assets/img/events/germany-january-2027-changes-cover-v2.webp",
+    "image_alt": "ドイツの冬の街で路面電車に乗る家族（AI生成イメージ）",
+    "image_caption": "画像：J-Connect編集部。2027年の暮らしに関わる制度変更を題材にしたAI生成の編集イメージ。実際の交通機関や制度を示すものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect Global",
-    "image_url": "/assets/img/events/germany-january-2027-changes.webp"
+    "image_url": "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
   },
   {
     "slug": "europe-protests-mofa-october-2026",
@@ -7556,10 +7556,10 @@
     "location": "ドイツ全土",
     "event_date": "2026-11-08（基準日）／2026-11-09〜2026-12-08（データ送信予定）",
     "official_url": "https://www.rundfunkbeitrag.de/presse-und-aktuelles/presse/beitragsservice-startet-bundesweiten-meldedatenabgleich-2026",
-    "image": "/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026.webp",
-    "image_url": "/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026.webp",
-    "image_alt": "ドイツの自宅に届いた行政通知を読んで確認する人のAI生成イメージ",
-    "image_caption": "AI生成の編集イメージ。実際の放送負担金事務局の通知書を再現したものではありません。",
+    "image": "/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2.webp",
+    "image_url": "/assets/img/events/rundfunkbeitrag-meldedatenabgleich-2026-cover-v2.webp",
+    "image_alt": "テレビのある明るい自宅で届いた書面を開封する女性（AI生成イメージ）",
+    "image_caption": "画像：J-Connect編集部。放送負担金の通知を確認する場面のAI生成の編集イメージ。実際の通知書を再現したものではありません。",
     "source_type": "manual",
     "image_credit": "AI-generated editorial image / J-Connect Global"
   },
@@ -7622,10 +7622,10 @@
     "location": "ドイツ全土",
     "event_date": "2026-11-29 / 2027-11-29",
     "official_url": "https://www.umweltbundesamt.de/themen/verkehr/emissionsstandards/pkw-leichte-nutzfahrzeuge",
-    "image": "/assets/img/events/euro-7-germany-2026.webp",
-    "image_url": "/assets/img/events/euro-7-germany-2026.webp",
-    "image_alt": "ドイツの自動車販売店で新車の特徴を相談する二人のAI生成イメージ",
-    "image_caption": "AI生成の編集イメージ。特定の車種のEuro 7適合や認証を示すものではありません。",
+    "image": "/assets/img/events/euro-7-germany-2026-cover-v2.webp",
+    "image_url": "/assets/img/events/euro-7-germany-2026-cover-v2.webp",
+    "image_alt": "ドイツの街に停まる鮮やかなブルーの自動車（AI生成イメージ）",
+    "image_caption": "画像：J-Connect編集部。自動車を題材にしたAI生成の編集イメージ。特定の車種のEuro 7適合や認証を示すものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect Global",
     "source_type": "manual"
   },

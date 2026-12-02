@@ -2493,7 +2493,7 @@ function updateHome(datasets) {
   function photoLink(entry, isHero) {
     if (!entry) return '';
     return `<a class="home-banner" href="${escapeAttribute(entry.item.url)}">
-      ${image(entry, isHero ? '(max-width: 700px) 100vw, min(1380px, 96vw)' : '(max-width: 700px) 94vw, min(980px, 70vw)', isHero)}
+      ${image(entry, isHero ? '(max-width: 700px) 100vw, min(1380px, 96vw)' : '(max-width: 700px) 94vw, min(980px, 70vw)', isHero)}${entry.illustration ? '<small class="home-image-label">AIイメージ</small>' : ''}
       <span class="home-banner-copy"><strong>${escapeHtml(entry.headline)}</strong>${!isHero ? '<small>' + escapeHtml(entry.subtitle) + '</small>' : ''}</span>
       <span class="home-banner-next" aria-hidden="true">›</span>
     </a>`;
@@ -2515,9 +2515,10 @@ function updateHome(datasets) {
     const entry = { item, src: getArticleImageSrc(item, 'events'), alt: getArticleImageAlt(item) };
     const date = getPreferredHomeDateValue(item).slice(0, 10);
     const attribution = renderArticlePhotoCredit(entry.src) || escapeHtml(item.image_caption || item.image_credit || '');
+    const illustration = /AI生成/.test(item.image_caption || '');
     if (attribution) credits.set(entry.src, '<li><strong>' + escapeHtml(item.title) + '</strong>　' + attribution + '</li>');
     return `<a class="home-news-item" href="${escapeAttribute(item.url)}">
-      ${image(entry, '(max-width: 700px) 23vw, 128px')}
+      <span class="home-news-media">${image(entry, '(max-width: 700px) 23vw, 128px')}${illustration ? '<small class="home-image-label">AIイメージ</small>' : ''}</span>
       <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}</time></span>
     </a>`;
   });

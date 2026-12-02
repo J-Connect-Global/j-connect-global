@@ -98,17 +98,12 @@ const travelHubConfigs = [
   {
     slug: 'area',
     title: '地域・街別',
-    lead: 'NRWの近場からドイツ国内、近隣国まで、公開中の観光ガイドを地域名から比較できます。まず移動時間ではなく、現地で確保できる時間と同行者の歩行負担を決めてください。',
-    decisions: [
-      ['NRWの近場', 'デュッセルドルフ、ケルン、アーヘンは日帰り候補。帰路時刻から逆算します。'],
-      ['ドイツ国内の1泊', 'ブレーメン、ハンブルク、ベルリン、ミュンヘン、保養地のバート・ヴィルドゥンゲンは一地区に絞ると崩れにくくなります。'],
-      ['近隣国', '国境書類、現地交通、予約施設を一つずつ公式情報で確認します。']
-    ]
+    lead: 'ドイツ国内から欧州、世界各地まで。街や国を選んで、次の旅のヒントを見つけましょう。'
   },
   {
     slug: 'weekend',
     title: '週末・日帰り旅行',
-    lead: 'デュッセルドルフ・NRWからの週末旅行を、日帰り、1泊、予約負担の三点で選びます。到着から帰路30分前までの現地時間が短い場合は、目的地を増やさず近場へ切り替えます。',
+    lead: 'デュッセルドルフ・NRWを起点に、日帰りから週末の小旅行まで。',
     articleSlugs: [
       'duesseldorf-weekend-trips', 'aachen-day-trip', 'rhine-river-relax-guide', 'bremen-weekend-trip',
       'hamburg-weekend-trip', 'berlin-weekend-trip', 'munich-weekend-trip',
@@ -116,34 +111,19 @@ const travelHubConfigs = [
       'paris-weekend-trip', 'london-weekend-trip', 'copenhagen-weekend-trip',
       'prague-weekend-trip', 'krakow-weekend-trip', 'warsaw-weekend-trip',
       'bad-wildungen-weekend-trip'
-    ],
-    decisions: [
-      ['日帰り', 'アーヘンやライン川など、往復検索後も現地で6時間前後を確保できる近場に絞ります。'],
-      ['1泊', '旧市街、夕方、翌朝のうち二つ以上を望む都市は1泊を基準にします。'],
-      ['予約リスク', '長距離列車、入場枠、国境条件の順に固定し、飲食店は候補を二つだけ保存します。']
     ]
   },
   {
     slug: 'family',
     title: '家族・子連れ',
-    lead: '子連れの外出先は、名所の数より、年齢、昼寝、雨天、ベビーカー、トイレの条件から選びます。屋外一か所と屋内一施設を上限にすると、予定変更が容易です。',
-    articleSlugs: ['duesseldorf-family-trip', 'cologne-family-trip', 'nrw-nature-relax-guide'],
-    decisions: [
-      ['乳幼児', '昼寝と授乳・おむつ替え設備を先に確認し、移動区間を一つ減らします。'],
-      ['ベビーカー', '舗装、段差、混雑時の入口、公共交通のエレベーターを公式案内で確認します。'],
-      ['雨天', '屋内施設を当日探さず、前夜に一館だけ開館・予約状況を確認します。']
-    ]
+    lead: '家族で楽しめる街歩きや自然のスポットを探しましょう。',
+    articleSlugs: ['duesseldorf-family-trip', 'cologne-family-trip', 'nrw-nature-relax-guide']
   },
   {
     slug: 'relax',
     title: 'リラックス・自然',
-    lead: '自然の外出は、景色だけでなく路面、日陰、トイレ、途中短縮、雨後の状態で選びます。公共交通で戻れる地点を先に決め、歩行距離を現地で伸ばせる計画にします。',
-    articleSlugs: ['rhine-river-relax-guide', 'nrw-nature-relax-guide', 'bad-wildungen-weekend-trip'],
-    decisions: [
-      ['川沿い', '風、増水、船の季節運航を確認し、鉄道で短縮できる区間を残します。'],
-      ['公園・森・湖', '路面、日陰、トイレ、遊泳可否を施設ごとの公式情報で照合します。'],
-      ['歩行を短くする', '同じ道を往復せず、駅・停留所・入口へ戻る時刻を先に決めます。']
-    ]
+    lead: 'ライン川や森、公園、湖へ。ゆっくり景色を楽しめる旅先をご紹介します。',
+    articleSlugs: ['rhine-river-relax-guide', 'nrw-nature-relax-guide', 'bad-wildungen-weekend-trip']
   }
 ];
 
@@ -1795,7 +1775,7 @@ function renderEditionCard(item, { photo, alt, credit, meta, compact = false } =
   }
   const [name, ...description] = item.title.split('｜');
   const subtitle = meta || description.join('｜');
-  return `<a class="hub-story-link${compact ? ' is-row' : ''}" href="${escapeAttribute(item.url)}">
+  return `<a class="hub-story-link${compact ? ' is-row' : ''}" href="${escapeAttribute(item.url)}" aria-label="${escapeAttribute(item.title)}">
     <span class="edition-thumb"><img ${renderArticleImageAttributes(src, alt || item.image_alt, 'article-card-image')}>${caption ? `<small class="edition-thumb-credit">${escapeHtml(caption)}</small>` : ''}</span>
     <span class="edition-card-copy"><strong>${escapeHtml(name)}</strong>${subtitle ? `<small>${escapeHtml(subtitle)}</small>` : ''}</span>
   </a>`;
@@ -1835,43 +1815,65 @@ function renderNewsEdition(items) {
     ${renderEditionCredits(credits)}`;
 }
 
-function renderTravelEdition(items, configs) {
-  const credits = new Map();
-  const feature = readJson('content/registry/home-features.json').rhine;
-  const preferred = items.find(item => item.slug === feature.slug);
-  const hero = preferred || items[0];
+const travelRegionOptions = [
+  ['germany', 'ドイツ国内'],
+  ['europe', '欧州域内（ドイツ以外）'],
+  ['outside-europe', '欧州域外']
+];
+
+const travelHeroAlt = {
+  area: '古城とブドウ畑、川沿いの歴史ある街並み',
+  weekend: '石畳と木組みの建物が並ぶ旧市街',
+  family: '家族で散策する歴史ある街と公園',
+  relax: '森と湖が広がる穏やかな自然風景'
+};
+
+function travelHeroImage(slug) {
+  return `/assets/img/entry-heroes/travel-${slug}-hero.webp`;
+}
+
+function renderViewToggle(target) {
+  const options = [['grid', 'グリッド'], ['list', '写真付きリスト'], ['compact', '1行リスト']];
+  return `<div class="jc-view-toggle" role="group" aria-label="表示切替" data-jc-view-target="${target}">${options.map(([mode, label]) => `<button type="button" data-view-mode="${mode}" aria-pressed="${mode === 'grid'}">${label}</button>`).join('')}</div>`;
+}
+
+function renderTravelResults(items, credits, config) {
   const destinations = [...items].sort((a, b) => (a.travel?.order ?? Infinity) - (b.travel?.order ?? Infinity)).map(item => {
     const { regions = [], themes = [], durations = [], image, image_alt, image_credit } = item.travel || {};
-    return `<div data-destination data-region="${escapeAttribute(regions.join(' '))}" data-theme="${escapeAttribute(themes.join(' '))}" data-duration="${escapeAttribute(durations.join(' '))}">${renderEditionCard(item, { photo: image, alt: image_alt, credit: image_credit }, credits)}</div>`;
-  }).join('\n');
-  const guides = configs.map(config => {
-    const guideItem = items.find(item => item.slug === ({ area: 'cologne-city-guide', weekend: 'aachen-day-trip', relax: 'rhine-river-relax-guide', family: 'cologne-family-trip' }[config.slug]));
-    if (!guideItem) return `<a href="/germany/ja/living/travel/${config.slug}/">${escapeHtml(config.title)}</a>`;
-    return renderEditionCard({ ...guideItem, title: config.title, url: `/germany/ja/living/travel/${config.slug}/` }, {
-      compact: true, photo: guideItem.travel?.image, alt: guideItem.travel?.image_alt, credit: guideItem.travel?.image_credit
-    }, credits);
+    return `<div data-destination${config.slug ? ' data-travel-hub-card' : ''} data-region="${escapeAttribute(regions.join(' '))}" data-theme="${escapeAttribute(themes.join(' '))}" data-duration="${escapeAttribute(durations.join(' '))}">${renderEditionCard(item, { photo: image, alt: image_alt, credit: image_credit }, credits)}</div>`;
   }).join('\n');
   const fields = [
-    ['region', '地域', [['nrw', 'NRW'], ['domestic', 'ドイツ国内（NRW以外）'], ['abroad', 'ドイツ国外']]],
+    ['region', '地域', travelRegionOptions],
     ['theme', 'テーマ', [['culture', '街歩き・文化'], ['nature', '自然・川辺'], ['family', '家族・子連れ']]],
     ['duration', '日程', [['day', '日帰り'], ['weekend', '1泊・週末'], ['long', '2泊以上']]]
   ];
   const selects = fields.map(([field, label, options]) => `<label><span class="edition-sr">${label}</span><select name="${field}"><option value="">${label}：すべて</option>${options.map(([key, text]) => `<option value="${key}">${text}</option>`).join('')}</select></label>`).join('');
-  return `<main id="main-content" tabindex="-1" class="jc-shell jc-main destination-hub travel-edition">
-    ${renderHubCrumb('観光・旅行')}
-    <div class="edition-intro"><div><h1>ドイツ観光・週末旅行</h1><p>ドイツの街、自然、世界遺産。週末に訪れたい旅先を紹介します。</p></div><a class="edition-button" href="#travel-guides">旅行ガイド一覧を見る</a></div>
-    ${renderEditionHero(hero, preferred ? feature : {}, '特集｜週末旅行', credits)}
-    <form class="edition-filter" data-destination-filter role="search" aria-label="行き先で絞り込む"><strong>行き先で絞り込む</strong>${selects}<button class="edition-button" type="submit">この条件で探す</button></form>
-    <div class="edition-travel-sections">
-      <section aria-labelledby="destination-heading"><div class="edition-heading"><h2 id="destination-heading">おすすめの旅行先</h2><span data-destination-count role="status"></span></div>
-        <div class="edition-card-grid" data-destination-results>${destinations}</div>
-        <button type="button" class="edition-more" data-destination-more hidden>旅行先をもっと見る</button>
-        <div data-destination-empty hidden><p>条件に合う旅行先がありません。</p><button class="edition-button" type="button" data-destination-reset>条件をすべて解除</button></div>
-      </section>
-      <section id="travel-guides" aria-labelledby="guide-heading"><div class="edition-heading"><h2 id="guide-heading">旅行ガイド</h2></div><div class="edition-row-list">${guides}</div></section>
-    </div>
+  return `<section class="edition-travel-sections" aria-labelledby="destination-heading">
+    <form class="edition-filter" data-destination-filter role="search" aria-label="行き先で絞り込む"><strong>行き先で絞り込む</strong>${selects}</form>
+    <div class="edition-heading travel-results-heading"><h2 id="destination-heading">${config.slug ? '観光ガイド' : 'おすすめの旅行先'}</h2><span data-destination-count role="status">${items.length}件</span>${renderViewToggle('destination-results')}</div>
+    <div class="edition-card-grid" id="destination-results" data-destination-results>${destinations}</div>
+    <div data-destination-empty hidden><p>条件に合う旅行先がありません。</p><button class="edition-button" type="button" data-destination-reset>条件をすべて解除</button></div>
+  </section>`;
+}
+
+function renderTravelEdition(items, config) {
+  const credits = new Map();
+  const feature = readJson('content/registry/home-features.json').rhine;
+  const preferred = items.find(item => item.slug === feature.slug);
+  const hero = preferred || items[0];
+  const title = config.slug ? config.title : 'ドイツ観光・週末旅行';
+  const lead = config.lead || 'ドイツの街、自然、世界遺産。欧州から世界各地まで、次に訪れたい旅先を紹介します。';
+  const banner = config.slug ? `<figure class="edition-feature travel-entry-hero">
+    <img ${renderArticleImageAttributes(travelHeroImage(config.slug), travelHeroAlt[config.slug], 'edition-hero-image', 'eager')} fetchpriority="high">
+    <figcaption class="edition-photo-note">AI生成イメージ</figcaption>
+  </figure>` : renderEditionHero(hero, preferred ? feature : {}, '特集｜週末旅行', credits);
+  return `<main id="main-content" tabindex="-1" class="jc-shell jc-main destination-hub travel-edition"${config.slug ? ` data-travel-hub="${config.slug}"` : ''}>
+    ${config.slug ? `<nav class="edition-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="/germany/ja/living/travel/">観光・旅行</a><span aria-hidden="true">›</span><span>${escapeHtml(title)}</span></nav>` : renderHubCrumb('観光・旅行')}
+    <div class="edition-intro"><div><h1>${escapeHtml(title)}</h1><p>${escapeHtml(lead)}</p></div></div>
+    ${banner}
+    ${renderTravelResults(items, credits, config)}
     ${renderEditionCredits(credits)}
-  </main>`;
+${config.slug ? '    <p class="travel-back"><a href="/germany/ja/living/travel/">観光・旅行の全ガイドを見る</a></p>\n' : ''}  </main>`;
 }
 
 function updateEventsHub(items) {
@@ -1973,7 +1975,7 @@ function updateLearnGermanHub(items) {
   html = replaceMarkedDivContent(
     html,
     'learn-german-route-grid',
-    /<div class="learn-route-grid" id="learningRouteGrid"[^>]*>/,
+    /<div class="learn-route-grid[^"]*" id="learningRouteGrid"[^>]*>/,
     routeCards,
     8
   );
@@ -2055,7 +2057,8 @@ function renderTravelHubPage(config, page, items) {
     ]
   };
   const landing = !config.slug;
-  const main = landing ? renderTravelEdition(items, travelHubConfigs) : renderTravelGuideSections(config, items);
+  const main = renderTravelEdition(items, config);
+  const socialImage = landing ? readJson('content/registry/home-features.json').rhine.image : travelHeroImage(config.slug);
 
   return `<!DOCTYPE html>
 <html lang="ja">
@@ -2064,6 +2067,7 @@ function renderTravelHubPage(config, page, items) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ${THEME_INIT_SCRIPT}
   <script src="/assets/js/site-identity.js"></script>
+  <script src="/assets/js/list-views.js"></script>
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeAttribute(description)}">
   <meta name="robots" content="index, follow">
@@ -2072,19 +2076,20 @@ ${indent(renderJaHreflang(canonicalHref), 2)}
   <meta property="og:title" content="${escapeAttribute(title)}">
   <meta property="og:description" content="${escapeAttribute(description)}">
   <meta property="og:url" content="${escapeAttribute(canonicalHref)}">
-  <meta property="og:image" content="${escapeAttribute(absoluteUrl(getSocialImage(DEFAULT_IMAGE).src))}">
+  <meta property="og:image" content="${escapeAttribute(absoluteUrl(getSocialImage(socialImage).src))}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="${escapeAttribute(SITE_NAME)}">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeAttribute(title)}">
   <meta name="twitter:description" content="${escapeAttribute(description)}">
-  <meta name="twitter:image" content="${escapeAttribute(absoluteUrl(getSocialImage(DEFAULT_IMAGE).src))}">
+  <meta name="twitter:image" content="${escapeAttribute(absoluteUrl(getSocialImage(socialImage).src))}">
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
-${landing ? '  <link rel="stylesheet" href="/assets/css/destination-hubs.css">\n  <script src="/assets/js/destination-hubs.js" defer></script>' : ''}
+  <link rel="stylesheet" href="/assets/css/destination-hubs.css">
+  <script src="/assets/js/destination-hubs.js" defer></script>
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <script src="/assets/js/cookie-consent.js" defer></script>
   <script type="application/ld+json">${escapeJsonForHtml(structuredData)}</script>
@@ -2098,68 +2103,6 @@ ${renderFooter()}
 </body>
 </html>
 `;
-}
-
-function renderTravelGuideSections(config, items) {
-  const decisionCards = config.decisions.map(([heading, body]) => `<article class="jc-article-card living-travel-decision-card">
-  <h3>${escapeHtml(heading)}</h3>
-  <p>${escapeHtml(body)}</p>
-</article>`).join('\n');
-  const articleCards = items.map(renderTravelHubCard).join('\n\n');
-
-  return `  <main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack living-subpage" data-travel-hub="${escapeAttribute(config.slug)}">
-    <section class="jc-page-hero living-subpage-hero">
-      <div class="jc-eyebrow"><span class="jc-dot"></span>観光</div>
-      <h1>${escapeHtml(config.title)}</h1>
-      <p>${escapeHtml(config.lead)}</p>
-    </section>
-    <section class="jc-section living-subpage-section" aria-labelledby="${escapeAttribute(config.slug)}DecisionTitle">
-      <div class="jc-section-head">
-        <div>
-          <h2 id="${escapeAttribute(config.slug)}DecisionTitle">先に決める3つの条件</h2>
-          <p>候補を開く前に、同行者と優先条件を一つずつ共有します。</p>
-        </div>
-      </div>
-      <div class="jc-article-grid living-travel-decision-grid">
-${indent(decisionCards, 8)}
-      </div>
-    </section>
-    <section class="jc-section living-subpage-section living-travel-related" aria-labelledby="${escapeAttribute(config.slug)}ArticlesTitle">
-      <div class="jc-section-head">
-        <div>
-          <h2 id="${escapeAttribute(config.slug)}ArticlesTitle">比較できる観光ガイド</h2>
-          <p>${items.length}本の公開記事から、現地時間、移動方法、天候時の短縮方法を比較できます。</p>
-        </div>
-      </div>
-      <div class="jc-article-grid living-hub-grid" data-travel-hub-results>
-${indent(articleCards, 8)}
-      </div>
-    </section>
-    <section class="living-travel-nav" aria-label="生活ページ内の移動">
-      <a class="jc-button" href="/germany/ja/living/">Livingトップへ戻る</a>
-      <a class="jc-button" href="/germany/ja/living/travel/">観光・週末旅行一覧へ</a>
-      <a class="jc-button" href="/germany/ja/living/#travel">生活ガイドの観光欄へ</a>
-      <a class="jc-button" href="/germany/ja/living/germany-train-travel-guide/">鉄道ガイドを確認</a>
-    </section>
-  </main>`;
-}
-
-function renderTravelHubCard(item) {
-  const media = renderCardMedia(item, 'living');
-  const mediaClass = media ? ' card--has-media' : '';
-  const chips = [item.category || '観光', ...item.tags.slice(0, 3)]
-    .map((tag) => `<span class="jc-chip">${escapeHtml(tag)}</span>`)
-    .join('\n');
-
-  return `<article class="jc-article-card living-column-card${mediaClass}" data-travel-hub-card data-slug="${escapeAttribute(item.slug)}">
-${media ? indent(media, 2) : ''}
-  <div class="jc-card-meta">
-${indent(chips, 4)}
-  </div>
-  <h3>${escapeHtml(item.title)}</h3>
-  <p>${escapeHtml(item.summary)}</p>
-  <a class="jc-read-more" href="${escapeAttribute(item.url)}">ガイドを読む</a>
-</article>`;
 }
 
 function renderHubCard(type, item) {
@@ -2607,6 +2550,7 @@ function updateSearchIndex(allItems, pages) {
       description: item.summary,
       url: item.url,
       category: contentTypes[item.type].label,
+      ...searchEntryImage(item),
       headings: extractSearchHeadings(item.markdown),
       tags: item.type === 'learn-german'
         ? uniqueArray([
@@ -2660,6 +2604,17 @@ function extractSearchHeadings(markdown) {
     if (text && text !== '関連記事' && !headings.includes(text)) headings.push(text);
   }
   return headings.slice(0, 40);
+}
+
+function searchEntryImage(item) {
+  const src = getArticleImageSrc(item, item.type);
+  if (!src || src === DEFAULT_IMAGE || !src.startsWith('/assets/')) return {};
+  const thumbnail = src.replace(/\.webp$/, '-480w.webp');
+  const credit = articlePhotoCredits.get(src);
+  return {
+    image: fs.existsSync(path.join(root, trimLeadingSlash(thumbnail))) ? thumbnail : src,
+    ...(credit ? { image_credit: `${credit.source_name} / ${credit.author} / ${credit.license}` } : {})
+  };
 }
 
 function pageToSearchEntry(page) {

@@ -19,6 +19,7 @@
   })();
   </script>
 <script src="/assets/js/site-identity.js"></script>
+  <script src="/assets/js/list-views.js"></script>
   <title>家族・子連れ | 生活・手続き | J-Connect Germany</title>
   <meta name="description" content="子連れ旅行を、年齢、雨天、ベビーカー、トイレ、休憩の条件から選べる観光ガイドです。">
   <meta name="robots" content="index, follow">
@@ -43,7 +44,8 @@
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
-
+  <link rel="stylesheet" href="/assets/css/destination-hubs.css">
+  <script src="/assets/js/destination-hubs.js" defer></script>
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <script src="/assets/js/cookie-consent.js" defer></script>
@@ -126,88 +128,32 @@
     </div>
   </header>
   <!-- LAYOUT:ja-header:end -->
-  <main id="main-content" tabindex="-1" class="jc-shell jc-main jc-stack living-subpage" data-travel-hub="family">
-    <section class="jc-page-hero living-subpage-hero">
-      <div class="jc-eyebrow"><span class="jc-dot"></span>観光</div>
-      <h1>家族・子連れ</h1>
-      <p>子連れの外出先は、名所の数より、年齢、昼寝、雨天、ベビーカー、トイレの条件から選びます。屋外一か所と屋内一施設を上限にすると、予定変更が容易です。</p>
-    </section>
-    <section class="jc-section living-subpage-section" aria-labelledby="familyDecisionTitle">
-      <div class="jc-section-head">
-        <div>
-          <h2 id="familyDecisionTitle">先に決める3つの条件</h2>
-          <p>候補を開く前に、同行者と優先条件を一つずつ共有します。</p>
-        </div>
-      </div>
-      <div class="jc-article-grid living-travel-decision-grid">
-        <article class="jc-article-card living-travel-decision-card">
-          <h3>乳幼児</h3>
-          <p>昼寝と授乳・おむつ替え設備を先に確認し、移動区間を一つ減らします。</p>
-        </article>
-        <article class="jc-article-card living-travel-decision-card">
-          <h3>ベビーカー</h3>
-          <p>舗装、段差、混雑時の入口、公共交通のエレベーターを公式案内で確認します。</p>
-        </article>
-        <article class="jc-article-card living-travel-decision-card">
-          <h3>雨天</h3>
-          <p>屋内施設を当日探さず、前夜に一館だけ開館・予約状況を確認します。</p>
-        </article>
-      </div>
-    </section>
-    <section class="jc-section living-subpage-section living-travel-related" aria-labelledby="familyArticlesTitle">
-      <div class="jc-section-head">
-        <div>
-          <h2 id="familyArticlesTitle">比較できる観光ガイド</h2>
-          <p>3本の公開記事から、現地時間、移動方法、天候時の短縮方法を比較できます。</p>
-        </div>
-      </div>
-      <div class="jc-article-grid living-hub-grid" data-travel-hub-results>
-        <article class="jc-article-card living-column-card card--has-media" data-travel-hub-card data-slug="duesseldorf-family-trip">
-          <div class="article-card-media card-media"><img src="/assets/img/living/duesseldorf-family-trip.webp" alt="子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/duesseldorf-family-trip-768w.webp 768w, /assets/img/living/duesseldorf-family-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
-          <div class="jc-card-meta">
-            <span class="jc-chip">観光</span>
-            <span class="jc-chip">子連れ</span>
-            <span class="jc-chip">デュッセルドルフ</span>
-            <span class="jc-chip">Nordpark</span>
-          </div>
-          <h3>子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ</h3>
-          <p>子どもとデュッセルドルフを訪れる家庭向けに、北公園、日本庭園、水族館・自然博物館の文化的な魅力を紹介。年齢や天候に合う楽しみ方を案内します。</p>
-          <a class="jc-read-more" href="/germany/ja/living/duesseldorf-family-trip/">ガイドを読む</a>
-        </article>
-
-        <article class="jc-article-card living-column-card card--has-media" data-travel-hub-card data-slug="cologne-family-trip">
-          <div class="article-card-media card-media"><img src="/assets/img/living/cologne-family-trip.webp" alt="子連れケルン｜ライン公園と屋内施設で街を楽しむ のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/cologne-family-trip-768w.webp 768w, /assets/img/living/cologne-family-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
-          <div class="jc-card-meta">
-            <span class="jc-chip">観光</span>
-            <span class="jc-chip">子連れ</span>
-            <span class="jc-chip">ケルン</span>
-            <span class="jc-chip">Rheinpark</span>
-          </div>
-          <h3>子連れケルン｜ライン公園と屋内施設で街を楽しむ</h3>
-          <p>子どもとケルンを訪れる家庭向けに、ライン公園、動物園、市立博物館を遊びと文化の両面から紹介。年齢や天候に合う一日の考え方を案内します。</p>
-          <a class="jc-read-more" href="/germany/ja/living/cologne-family-trip/">ガイドを読む</a>
-        </article>
-
-        <article class="jc-article-card living-column-card card--has-media" data-travel-hub-card data-slug="nrw-nature-relax-guide">
-          <div class="article-card-media card-media"><img src="/assets/img/living/nrw-nature-relax-guide.webp" alt="ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場 のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/nrw-nature-relax-guide-768w.webp 768w, /assets/img/living/nrw-nature-relax-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
-          <div class="jc-card-meta">
-            <span class="jc-chip">観光</span>
-            <span class="jc-chip">NRW</span>
-            <span class="jc-chip">自然</span>
-            <span class="jc-chip">公園</span>
-          </div>
-          <h3>ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場</h3>
-          <p>州内の公園、人工湖、国立公園、文化的な森、奇岩を、景観が生まれた歴史とともに紹介。自然を消費せず、地域との関係を味わう日帰りガイドです。</p>
-          <a class="jc-read-more" href="/germany/ja/living/nrw-nature-relax-guide/">ガイドを読む</a>
-        </article>
-      </div>
-    </section>
-    <section class="living-travel-nav" aria-label="生活ページ内の移動">
-      <a class="jc-button" href="/germany/ja/living/">Livingトップへ戻る</a>
-      <a class="jc-button" href="/germany/ja/living/travel/">観光・週末旅行一覧へ</a>
-      <a class="jc-button" href="/germany/ja/living/#travel">生活ガイドの観光欄へ</a>
-      <a class="jc-button" href="/germany/ja/living/germany-train-travel-guide/">鉄道ガイドを確認</a>
-    </section>
+<main id="main-content" tabindex="-1" class="jc-shell jc-main destination-hub travel-edition" data-travel-hub="family">
+    <nav class="edition-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="/germany/ja/living/travel/">観光・旅行</a><span aria-hidden="true">›</span><span>家族・子連れ</span></nav>
+    <div class="edition-intro"><div><h1>家族・子連れ</h1><p>家族で楽しめる街歩きや自然のスポットを探しましょう。</p></div></div>
+    <figure class="edition-feature travel-entry-hero">
+    <img src="/assets/img/entry-heroes/travel-family-hero.webp" alt="家族で散策する歴史ある街と公園" class="edition-hero-image" width="1200" height="675" srcset="/assets/img/entry-heroes/travel-family-hero-480w.webp 480w, /assets/img/entry-heroes/travel-family-hero-768w.webp 768w, /assets/img/entry-heroes/travel-family-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), min(960px, 100vw - 64px)" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}" fetchpriority="high">
+    <figcaption class="edition-photo-note">AI生成イメージ</figcaption>
+  </figure>
+    <section class="edition-travel-sections" aria-labelledby="destination-heading">
+    <form class="edition-filter" data-destination-filter role="search" aria-label="行き先で絞り込む"><strong>行き先で絞り込む</strong><label><span class="edition-sr">地域</span><select name="region"><option value="">地域：すべて</option><option value="germany">ドイツ国内</option><option value="europe">欧州域内（ドイツ以外）</option><option value="outside-europe">欧州域外</option></select></label><label><span class="edition-sr">テーマ</span><select name="theme"><option value="">テーマ：すべて</option><option value="culture">街歩き・文化</option><option value="nature">自然・川辺</option><option value="family">家族・子連れ</option></select></label><label><span class="edition-sr">日程</span><select name="duration"><option value="">日程：すべて</option><option value="day">日帰り</option><option value="weekend">1泊・週末</option><option value="long">2泊以上</option></select></label></form>
+    <div class="edition-heading travel-results-heading"><h2 id="destination-heading">観光ガイド</h2><span data-destination-count role="status">3件</span><div class="jc-view-toggle" role="group" aria-label="表示切替" data-jc-view-target="destination-results"><button type="button" data-view-mode="grid" aria-pressed="true">グリッド</button><button type="button" data-view-mode="list" aria-pressed="false">写真付きリスト</button><button type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button></div></div>
+    <div class="edition-card-grid" id="destination-results" data-destination-results><div data-destination data-travel-hub-card data-region="germany" data-theme="culture family" data-duration="day"><a class="hub-story-link" href="/germany/ja/living/duesseldorf-family-trip/" aria-label="子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ">
+    <span class="edition-thumb"><img src="/assets/img/living/duesseldorf-family-trip.webp" alt="子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ のイメージ" class="article-card-image" width="1440" height="810" srcset="/assets/img/living/duesseldorf-family-trip-768w.webp 768w, /assets/img/living/duesseldorf-family-trip.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+    <span class="edition-card-copy"><strong>子連れデュッセルドルフ</strong><small>北公園と水族館・自然博物館を楽しむ</small></span>
+  </a></div>
+<div data-destination data-travel-hub-card data-region="germany" data-theme="culture family" data-duration="day"><a class="hub-story-link" href="/germany/ja/living/cologne-family-trip/" aria-label="子連れケルン｜ライン公園と屋内施設で街を楽しむ">
+    <span class="edition-thumb"><img src="/assets/img/living/cologne-family-trip.webp" alt="子連れケルン｜ライン公園と屋内施設で街を楽しむ のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/cologne-family-trip-768w.webp 768w, /assets/img/living/cologne-family-trip.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+    <span class="edition-card-copy"><strong>子連れケルン</strong><small>ライン公園と屋内施設で街を楽しむ</small></span>
+  </a></div>
+<div data-destination data-travel-hub-card data-region="germany" data-theme="nature family" data-duration="day"><a class="hub-story-link" href="/germany/ja/living/nrw-nature-relax-guide/" aria-label="ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場">
+    <span class="edition-thumb"><img src="/assets/img/living/nrw-nature-relax-guide.webp" alt="ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場 のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/living/nrw-nature-relax-guide-768w.webp 768w, /assets/img/living/nrw-nature-relax-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></span>
+    <span class="edition-card-copy"><strong>ノルトライン＝ヴェストファーレン州の自然5選</strong><small>公園・湖・森・岩場</small></span>
+  </a></div></div>
+    <div data-destination-empty hidden><p>条件に合う旅行先がありません。</p><button class="edition-button" type="button" data-destination-reset>条件をすべて解除</button></div>
+  </section>
+    <details class="edition-credits" id="edition-credits"><summary>写真の出典・利用条件</summary><ul><li>子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ　画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。</li><li>子連れケルン｜ライン公園と屋内施設で街を楽しむ　画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。</li><li>ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場　画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。</li></ul></details>
+    <p class="travel-back"><a href="/germany/ja/living/travel/">観光・旅行の全ガイドを見る</a></p>
   </main>
   <!-- LAYOUT:ja-footer:start -->
   <footer class="page-footer">

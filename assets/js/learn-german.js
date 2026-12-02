@@ -443,31 +443,12 @@ function initializeResponsiveFilters() {
   mobileQuery.addEventListener?.("change", sync);
 }
 
-function setViewMode(toggle, mode) {
-  const targetId = toggle?.dataset.viewTarget;
-  const container = targetId ? document.getElementById(targetId) : null;
-  if (!toggle || !container || !["grid", "list"].includes(mode)) return;
-
-  container.classList.toggle("is-grid-view", mode === "grid");
-  container.classList.toggle("is-list-view", mode === "list");
-
-  const buttons = Array.from(toggle.querySelectorAll("[data-view-mode]"));
-  for (const button of buttons) {
-    const active = button.dataset.viewMode === mode;
-    button.classList.toggle("is-active", active);
-    button.setAttribute("aria-pressed", active ? "true" : "false");
-  }
-}
-
 function initializeViewToggles() {
   for (const toggle of learnViewToggles) {
-    const activeButton = toggle.querySelector("[data-view-mode].is-active") || toggle.querySelector("[data-view-mode='grid']");
-    setViewMode(toggle, activeButton?.dataset.viewMode || "grid");
-    toggle.addEventListener("click", event => {
-      const button = event.target.closest("[data-view-mode]");
-      if (!button || !toggle.contains(button)) return;
-      setViewMode(toggle, button.dataset.viewMode || "grid");
-    });
+    const container = document.getElementById(toggle.dataset.viewTarget);
+    if (!container) continue;
+    const active = toggle.querySelector('[aria-pressed="true"]');
+    window.JConnectListViews.bind(toggle, container, active?.dataset.viewMode);
   }
 }
 

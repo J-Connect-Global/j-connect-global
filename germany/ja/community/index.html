@@ -19,6 +19,7 @@
   })();
   </script>
 <script src="/assets/js/site-identity.js"></script>
+<script src="/assets/js/list-views.js"></script>
 <title>ドイツ掲示板｜在住日本人の売ります・譲ります・質問・部屋探し | J-Connect Germany</title>
   <meta name="description" content="ドイツ在住日本人が日本語で使えるドイツ掲示板。売ります・譲ります、部屋探し、質問・相談、友達募集、イベント告知を、会員登録なしで投稿・検索できます。" />
   <meta name="theme-color" content="#f4f8fc" />
@@ -144,6 +145,7 @@
 
   <main id="main-content" tabindex="-1" class="community-shell jc-directory-page">
     <section class="community-hero jc-directory-hero" aria-labelledby="communityTitle">
+      <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-community-hero.webp" alt="ドイツの街角で交流する人々" width="1200" height="600" srcset="/assets/img/entry-heroes/entry-community-hero-480w.webp 480w, /assets/img/entry-heroes/entry-community-hero-768w.webp 768w, /assets/img/entry-heroes/entry-community-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI生成イメージ</figcaption></figure>
       <div class="hero-grid">
         <div class="hero-copy jc-directory-hero-copy">
           <div class="jc-directory-breadcrumb"><a href="/germany/ja/community/">交流・掲示板</a><span>投稿一覧</span></div>
@@ -276,8 +278,9 @@
           </div>
           <div class="content-tools">
             <div class="view-segment" id="viewSegment" role="group" aria-label="表示形式">
-              <button class="view-button active" type="button" data-view="list">リスト</button>
-              <button class="view-button" type="button" data-view="grid">グリッド</button>
+              <button class="view-button active" type="button" data-view="list" aria-pressed="true">写真付きリスト</button>
+              <button class="view-button" type="button" data-view="grid" aria-pressed="false">グリッド</button>
+              <button class="view-button" type="button" data-view="compact" aria-pressed="false">1行リスト</button>
             </div>
             <div class="active-filters jc-active-chips" id="activeFilters" role="group" aria-label="適用中の条件"></div>
           </div>
@@ -635,7 +638,7 @@
       statusFilter: readStatusFilter(),
       hideClosed: readHideClosed(),
       saved: new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]")),
-      viewMode: localStorage.getItem(VIEW_STORAGE_KEY) === "grid" ? "grid" : "list",
+      viewMode: window.JConnectListViews.normalize(localStorage.getItem(VIEW_STORAGE_KEY), "list"),
       loading: true,
       filtersReady: false,
       evaluationComplete: false,
@@ -1132,11 +1135,7 @@
     }
 
     function renderViewButtons() {
-      els.viewSegment.querySelectorAll("[data-view]").forEach((button) => {
-        const active = button.dataset.view === state.viewMode;
-        button.classList.toggle("active", active);
-        button.setAttribute("aria-pressed", String(active));
-      });
+      window.JConnectListViews.setButtons(els.viewSegment.querySelectorAll("[data-view]"), state.viewMode, button => button.dataset.view);
     }
 
     function renderStatusControls() {
@@ -1313,8 +1312,9 @@
         renderSkeletons();
         return;
       }
+      els.cards.classList.toggle("grid-mode", state.viewMode === "grid");
+      els.cards.classList.toggle("is-compact-view", state.viewMode === "compact");
       if (!state.filtered.length) {
-        els.cards.classList.toggle("grid-mode", state.viewMode === "grid");
         els.cards.innerHTML = "";
         const noPublicPosts = state.posts.length === 0;
         const emptyTitle = noPublicPosts
@@ -1330,7 +1330,6 @@
       }
 
       setEmptyStateVisible(false);
-      els.cards.classList.toggle("grid-mode", state.viewMode === "grid");
       els.cards.innerHTML = state.filtered.map((post) => {
         const thumbnailSrc = getCommunityThumbnail(post);
         const postType = post._postType || "質問";
@@ -1856,7 +1855,7 @@
     });
     els.viewSegment.querySelectorAll("[data-view]").forEach((button) => {
       button.addEventListener("click", () => {
-        state.viewMode = button.dataset.view === "grid" ? "grid" : "list";
+        state.viewMode = window.JConnectListViews.normalize(button.dataset.view, "list");
         localStorage.setItem(VIEW_STORAGE_KEY, state.viewMode);
         renderViewButtons();
         renderCards();

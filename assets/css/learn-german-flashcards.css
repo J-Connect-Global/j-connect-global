@@ -1561,3 +1561,12 @@
     font-size: 12px;
   }
 }
+
+.learn-original-deck-grid.is-compact-view .learn-deck-card {
+  display:grid; grid-template-areas:none; grid-template-columns:minmax(0,1fr) auto;
+  align-items:center; gap:8px; padding:7px 10px;
+}
+.learn-original-deck-grid.is-compact-view .learn-deck-card > * { grid-area:auto; }
+.learn-original-deck-grid.is-compact-view .learn-deck-card > :is(.learn-deck-card__head,p,.learn-deck-card__meta,.learn-deck-card__progress) { display:none; }
+.learn-original-deck-grid.is-compact-view .learn-deck-card h3 { overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:.92rem; margin:0; }
+.learn-original-deck-grid.is-compact-view .learn-deck-card__action { min-height:32px; padding:5px 9px; font-size:.82rem; }

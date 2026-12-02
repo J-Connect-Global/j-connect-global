@@ -70,7 +70,7 @@
     const params = new URLSearchParams(location.search);
     for (const field of [q, category, audience, region, tag, sort]) field.value = params.get(field.name) || '';
     saved.checked = params.get('saved') === '1';
-    mode = (params.get('view') || readStorage('jconnectLivingColumnView')) === 'list' ? 'list' : 'grid';
+    mode = window.JConnectListViews.normalize(params.get('view') || readStorage('jconnectLivingColumnView'));
     limit = Math.max(pageSize(), Number(history.state?.livingLimit) || 0);
   }
   function writeLocation() {
@@ -79,7 +79,7 @@
       if (field.value) url.searchParams.set(field.name, field.value); else url.searchParams.delete(field.name);
     }
     if (saved.checked) url.searchParams.set('saved', '1'); else url.searchParams.delete('saved');
-    if (mode === 'list') url.searchParams.set('view', 'list'); else url.searchParams.delete('view');
+    if (mode !== 'grid') url.searchParams.set('view', mode); else url.searchParams.delete('view');
     history.replaceState({ ...history.state, livingLimit: limit }, '', url);
   }
   function show() {
@@ -105,10 +105,8 @@
     more.hidden = matched <= limit;
     more.textContent = `もっと見る（残り${Math.max(0, matched - limit)}件）`;
     hub.dataset.view = mode;
-    grid.classList.toggle('is-grid-view', mode === 'grid');
-    grid.classList.toggle('is-list-view', mode === 'list');
+    window.JConnectListViews.apply(grid, mode, views, button => button.dataset.livingView);
     sidebar.hidden = mode !== 'list';
-    views.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.livingView === mode)));
     sidebar.querySelectorAll('[data-shortcut]').forEach(button => button.setAttribute('aria-pressed', String(form.elements[button.dataset.shortcut].value === button.value)));
     filterToggle.textContent = `絞り込み${[category, audience, region].some(field => field.value) ? '（選択中）' : ''}`;
   }

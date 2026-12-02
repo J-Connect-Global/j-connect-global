@@ -902,7 +902,7 @@ function resolveLocalInlineWebpVariant(src) {
       })
       .filter(Boolean);
 
-    return variants.length ? { ...dimensions, variants } : null;
+    return { ...dimensions, variants };
   } catch {
     return null;
   }

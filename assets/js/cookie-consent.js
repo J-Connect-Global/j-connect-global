@@ -50,6 +50,11 @@
       allow_ad_personalization_signals: false,
       allow_google_signals: false
     });
+
+    const articleAnalytics = document.createElement("script");
+    articleAnalytics.src = "/assets/js/article-analytics.js";
+    articleAnalytics.async = true;
+    document.head.appendChild(articleAnalytics);
   }
 
   function denyGA() {
@@ -93,7 +98,7 @@
       <div class="cookie-inner">
         <div class="cookie-text">
           <h2 class="cookie-title" id="cookie-consent-title">Cookie設定</h2>
-          <p id="cookie-consent-description">このサイトでは、サイト改善のためにCookieを使用しています。</p>
+          <p id="cookie-consent-description">このサイトでは、閲覧状況や記事カードの表示・クリック、本文の到達度を集計し、サイトを改善するためにCookieを使用しています。</p>
         </div>
         <div class="cookie-actions" role="group" aria-label="Cookieの選択">
           <button id="cookie-accept" type="button">同意する</button>

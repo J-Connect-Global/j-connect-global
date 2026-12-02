@@ -91,7 +91,11 @@ test("Christmas follows the Home film controls and only appears with the shared 
       await expect(dialog).toBeVisible();
       expect(page.url()).toBe(url);
       expect(await video.evaluate(v => v.volume)).toBe(0.5);
+      expect(await video.evaluate(v => v.muted)).toBe(false);
+      await expect.poll(() => video.evaluate(v => Math.round(v.duration))).toBe(40);
+      await expect.poll(() => video.evaluate(v => v.currentTime)).toBeGreaterThan(0);
       await expect(dialog.getByText('40秒 · AI生成映像')).toBeVisible();
+      await assertNoHorizontalOverflow(page);
       await page.keyboard.press('Escape');
       await expect(dialog).toBeHidden();
       expect(await video.evaluate(v => v.paused)).toBe(true);

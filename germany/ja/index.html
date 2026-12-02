@@ -178,15 +178,21 @@
     <p>ドイツの暮らしを、もっと豊かに。 <span>40秒 · AI生成映像</span></p>
   </dialog>
   <!-- CONTENT:home-seasonal-film-dialog:start -->
-
+    <dialog class="home-film-dialog" id="jc004-christmas-film-dialog" aria-labelledby="jc004-christmas-film-title">
+      <div class="home-film-dialog-heading"><h2 id="jc004-christmas-film-title">ドイツのクリスマス特集</h2><button type="button" class="home-film-close" aria-label="動画を閉じる">×</button></div>
+      <video controls playsinline preload="none" width="1280" height="720" poster="/assets/img/brand/jc004-christmas-in-germany-poster.webp" aria-label="ドイツのクリスマス特集（40秒）"><source src="/assets/video/jc004-christmas-in-germany-720p.mp4" type="video/mp4"></video>
+      <p>ドイツの暮らしを、もっと豊かに。 <span>40秒 · AI生成映像</span></p>
+    </dialog>
     <!-- CONTENT:home-seasonal-film-dialog:end -->
   <div class="home-seasonal">
     <!-- CONTENT:home-seasonal:start -->
-    <a class="home-banner" href="/germany/ja/events/cologne-christmas-markets-2026-guide/">
+    <div class="home-seasonal-film"><a class="home-banner" href="/germany/ja/events/cologne-christmas-markets-2026-guide/">
           <picture><source media="(max-width: 700px)" width="960" height="475" srcset="/assets/img/events/cologne-christmas-market-hero-mobile-20261202-480w.webp 480w, /assets/img/events/cologne-christmas-market-hero-mobile-20261202-768w.webp 768w, /assets/img/events/cologne-christmas-market-hero-mobile-20261202.webp 960w" sizes="100vw"><img src="/assets/img/events/cologne-christmas-market-hero-20261202.webp" alt="ケルン大聖堂と華やかなクリスマスマーケットを描いた夜景のイメージ" class="home-card-image" width="1440" height="310" srcset="/assets/img/events/cologne-christmas-market-hero-20261202-480w.webp 480w, /assets/img/events/cologne-christmas-market-hero-20261202-768w.webp 768w, /assets/img/events/cologne-christmas-market-hero-20261202.webp 1440w" sizes="(max-width: 700px) 100vw, min(1380px, 96vw)" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}" fetchpriority="high"></picture>
           <span class="home-banner-copy"><strong>ケルンのクリスマスマーケット</strong></span>
           <span class="home-banner-next" aria-hidden="true">›</span>
         </a>
+      <a class="jc-film-trigger" data-video-dialog="jc004-christmas-film-dialog" aria-controls="jc004-christmas-film-dialog" href="/assets/video/jc004-christmas-in-germany-720p.mp4"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path class="home-film-play" d="m10 7.5 6 4.5-6 4.5z"/></svg><span>クリスマス特集</span><small>40秒</small><span aria-hidden="true">›</span></a>
+    </div>
     <!-- CONTENT:home-seasonal:end -->
   </div>
   <section class="jcr-search" data-jc-ai-search aria-busy="true" aria-labelledby="jcr-search-title">

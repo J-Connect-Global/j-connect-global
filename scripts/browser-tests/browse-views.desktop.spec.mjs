@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 import { assertNoHorizontalOverflow, openRoute } from "./support.mjs";
 
@@ -70,6 +71,36 @@ test("Home plays the brand film in place at medium volume and stops when closed"
   await expect(dialog).toBeHidden();
   expect(await video.evaluate(v => v.paused)).toBe(true);
   await expect(trigger).toBeFocused();
+});
+
+test("Christmas follows the Home film controls and only appears with the shared final assets", async ({ page }) => {
+  const files = ["../../assets/video/jc004-christmas-in-germany-720p.mp4", "../../assets/img/brand/jc004-christmas-in-germany-poster.webp"];
+  const available = files.every(file => existsSync(new URL(file, import.meta.url)));
+  const selector = '[data-video-dialog="jc004-christmas-film-dialog"]';
+  for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
+    await page.setViewportSize(viewport);
+    for (const route of ['/germany/ja/', '/germany/ja/events/cologne-christmas-markets-2026-guide/', '/germany/ja/learn-german/christmas-new-year-greetings/']) {
+      await openRoute(page, route);
+      const trigger = page.locator(selector);
+      await expect(trigger).toHaveCount(available ? 1 : 0);
+      if (!available) continue;
+      const url = page.url();
+      await trigger.click();
+      const dialog = page.locator('#jc004-christmas-film-dialog');
+      const video = dialog.locator('video');
+      await expect(dialog).toBeVisible();
+      expect(page.url()).toBe(url);
+      expect(await video.evaluate(v => v.volume)).toBe(0.5);
+      await expect(dialog.getByText('40秒 · AI生成映像')).toBeVisible();
+      await page.keyboard.press('Escape');
+      await expect(dialog).toBeHidden();
+      expect(await video.evaluate(v => v.paused)).toBe(true);
+      await expect(trigger).toBeFocused();
+      await assertNoHorizontalOverflow(page);
+    }
+  }
+  await openRoute(page, '/germany/ja/living/anmeldung-guide/');
+  await expect(page.locator(selector)).toHaveCount(0);
 });
 
 test("travel articles belong to the separate travel category and retain original URLs", async ({ page }) => {

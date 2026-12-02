@@ -21,6 +21,33 @@ const articlePhotoCredits = loadArticlePhotoCredits(root);
 const SITE_NAME = SERVICE_NAME;
 const PAGE_REGISTRY_PATH = 'content/registry/pages.json';
 const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
+const CHRISTMAS_FILM = {
+  video: '/assets/video/jc004-christmas-in-germany-720p.mp4',
+  poster: '/assets/img/brand/jc004-christmas-in-germany-poster.webp'
+};
+// Only publish the shared player when both final media files are included.
+const christmasFilmAvailable = Object.values(CHRISTMAS_FILM).every(file => fs.existsSync(path.join(root, file)));
+
+function isChristmasFilmArticle(item) {
+  return christmasFilmAvailable && item.published && /クリスマス|アドベント|シュトレン|シュトーレン|聖ニコラウス|バルバラの枝|グリューワイン|レープクーヘン|三賢王|Weihnachten/i.test(item.title);
+}
+
+function renderChristmasFilmTrigger() {
+  return `<a class="jc-film-trigger" data-video-dialog="jc004-christmas-film-dialog" aria-controls="jc004-christmas-film-dialog" href="${CHRISTMAS_FILM.video}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path class="home-film-play" d="m10 7.5 6 4.5-6 4.5z"/></svg><span>クリスマス特集</span><small>40秒</small><span aria-hidden="true">›</span></a>`;
+}
+
+function renderChristmasFilmDialog() {
+  return `<dialog class="home-film-dialog" id="jc004-christmas-film-dialog" aria-labelledby="jc004-christmas-film-title">
+  <div class="home-film-dialog-heading"><h2 id="jc004-christmas-film-title">ドイツのクリスマス特集</h2><button type="button" class="home-film-close" aria-label="動画を閉じる">×</button></div>
+  <video controls playsinline preload="none" width="1280" height="720" poster="${CHRISTMAS_FILM.poster}" aria-label="ドイツのクリスマス特集（40秒）"><source src="${CHRISTMAS_FILM.video}" type="video/mp4"></video>
+  <p>ドイツの暮らしを、もっと豊かに。 <span>40秒 · AI生成映像</span></p>
+</dialog>`;
+}
+
+function renderArticleChristmasFilm(item) {
+  return isChristmasFilmArticle(item) ? `<div class="article-film-action">${renderChristmasFilmTrigger()}</div>` : '';
+}
+
 const THEME_INIT_SCRIPT = `  <script data-jconnect-theme-init>
   (function () {
     try {
@@ -372,6 +399,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const toc = extractArticleToc(item.markdown, item.title);
   const articleBodyHtml = renderArticleBodyHtml(type, item, bodyHtml);
   const extraScripts = renderArticleExtraScripts(type, item);
+  const christmasFilm = isChristmasFilmArticle(item);
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
@@ -395,7 +423,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
-  <link rel="stylesheet" href="/assets/css/social-share.css">${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -407,7 +435,7 @@ ${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, pr
         <header class="article-header">
           <span class="article-kicker">${escapeHtml(item.category || config.label)}</span>
           <h1 class="article-title">${escapeHtml(item.title)}</h1>
-          <p class="article-summary">${escapeHtml(item.summary)}</p>
+          <p class="article-summary">${escapeHtml(item.summary)}</p>${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
           <div class="article-meta">
             ${item.tags.map((tag) => `<span class="article-chip">${escapeHtml(tag)}</span>`).join('\n          ')}
 ${indent(renderArticleFreshness(item), 12)}${metaBlock}
@@ -429,7 +457,7 @@ ${indent(renderArticleSidebar(type, item, toc), 6)}
 ${indent(renderRelatedSection(item, allItems), 4)}
   </main>`}
 
-${renderFooter()}
+${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js"></script>
   <script src="/assets/js/main.js"></script>
   <script src="/assets/js/social-share.js"></script>
@@ -459,7 +487,7 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
         <header class="article-header">
           <div class="reader-kickers"><span>${escapeHtml(item.category)}</span>${item.tags.slice(0, 2).map((tag) => `<span>${escapeHtml(tag)}</span>`).join('')}</div>
           <h1 class="article-title">${escapeHtml(item.title)}</h1>
-          <div class="article-meta">${renderArticleFreshness(item)}</div>
+          <div class="article-meta">${renderArticleFreshness(item)}</div>${isChristmasFilmArticle(item) ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
         </header>
         ${hero}
         <div class="reader-intro">${introduction}</div>
@@ -2489,8 +2517,11 @@ function updateHome(datasets) {
       <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}</time></span>
     </a>`;
   });
+  const seasonalFilm = seasonal && isChristmasFilmArticle(seasonal.item);
+  const seasonalBanner = photoLink(seasonal, true);
   const panels = {
-    'home-seasonal': photoLink(seasonal, true),
+    'home-seasonal': seasonalFilm ? `<div class="home-seasonal-film">${seasonalBanner}\n  ${renderChristmasFilmTrigger()}\n</div>` : seasonalBanner,
+    'home-seasonal-film-dialog': seasonalFilm ? renderChristmasFilmDialog() : '',
     'home-news': news.join('\n'),
     'home-featured': [bread, rhine, event].map(card).filter(Boolean).join('\n'),
     'home-living': config.living.map((slot) => card(selection('living', slot))).filter(Boolean).join('\n'),

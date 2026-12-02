@@ -12,11 +12,11 @@ updated_at: "2026-11-30"
 last_verified: "2026-09-21"
 next_review: "2027-03-21"
 canonical_url: "/germany/ja/living/germany-bread-guide/"
-image: "/assets/img/living/germany-bread-guide/bread-basket.webp"
-hero_image: "/assets/img/living/germany-bread-guide/bread-basket.webp"
-image_alt: "小型パンや種入りパンなど、形と焼き色の異なるパンを盛ったかご"
-image_caption: "ドイツのパンの盛り合わせ。掲載写真は各タイプの一例で、当サイトの撮影ではありません。"
-related_articles: ["german-bread-culture", "germany-wild-birds-guide", "cologne-city-guide"]
+image: "/assets/images/editorial/german-bread.webp"
+hero_image: "/assets/images/editorial/german-bread.webp"
+image_alt: "ドイツのパン店で、種類ごとの札を添えて籠に並べたパン"
+image_caption: "籠に並ぶドイツのパン。形や焼き色とともに、札に書かれた名前を見比べられます。"
+related_articles: ["german-bread-culture", "germany-hands-on-experiences", "cafe-restaurant-phrases"]
 official_sources:
   - title: "ドイツ食品典委員会：パン・小型パンの表示指針（2026年3月改訂版PDF）"
     url: "https://www.deutsche-lebensmittelbuch-kommission.de/fileadmin/Dokumente/LS/leitsaetze_fuer_brot_und_kleingebaeck_barrierefrei_maerz_2026.pdf"
@@ -61,6 +61,8 @@ official_sources:
 | 噛む楽しさや地域の味 | 07 全粒パン、10 種入りパン、11 プンパーニッケル | 少量から、何も付けない一口と具をのせた一口を比べる。 |
 
 写真は、そのタイプの姿を知るための一例です。同じ名前でも形・焼き色・配合は店によって異なり、見た目だけで穀物の比率や酸味は判断できません。以下の味と食感は傾向、食べ合わせは楽しみ方の提案として読んでください。
+
+![種類の違うパンを盛ったかご](/assets/img/living/germany-bread-guide/bread-basket.webp "穀物や焼き方によって、同じ棚に並ぶパンでも切り口や焼き色が変わります。")
 
 ## 朝食や外出にうれしい、小さなパン
 

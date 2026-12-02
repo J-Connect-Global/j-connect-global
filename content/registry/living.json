@@ -206,6 +206,7 @@
     "id": "L041",
     "title": "ドイツのパン図鑑｜定番12タイプの味・見分け方・楽しみ方",
     "slug": "germany-bread-guide",
+    "editorial_layout": "illustrated-guide",
     "category": "暮らし・買い物",
     "summary": "ブレートヒェンからプンパーニッケルまで、ドイツで出会う12タイプのパンを写真で紹介。小麦・ライ麦・全粒粉の違い、味と食感、食べ合わせ、パン屋での選び方と保存を日本語で案内します。",
     "url": "/germany/ja/living/germany-bread-guide/",
@@ -239,8 +240,8 @@
     "updated_at": "2026-11-30",
     "related_articles": [
       "german-bread-culture",
-      "germany-wild-birds-guide",
-      "cologne-city-guide"
+      "germany-hands-on-experiences",
+      "cafe-restaurant-phrases"
     ],
     "official_sources": [
       {
@@ -268,9 +269,9 @@
         "url": "https://celiac.org/what-is-gluten/"
       }
     ],
-    "image": "/assets/img/living/germany-bread-guide/bread-basket.webp",
-    "hero_image": "/assets/img/living/germany-bread-guide/bread-basket.webp",
-    "image_alt": "小型パンや種入りパンなど、形と焼き色の異なるパンを盛ったかご"
+    "image": "/assets/images/editorial/german-bread.webp",
+    "hero_image": "/assets/images/editorial/german-bread.webp",
+    "image_alt": "ドイツのパン店で、種類ごとの札を添えて籠に並べたパン"
   },
   {
     "id": "L140",
@@ -398,7 +399,18 @@
       "next_review_due": "2026-10-01"
     },
     "image_alt": "デュッセルドルフ観光ガイドの記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "nrw"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "day"
+      ]
+    }
   },
   {
     "id": "T002",
@@ -466,7 +478,22 @@
       "next_review_due": "2026-09-15"
     },
     "image_alt": "ケルン観光ガイドの記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "nrw"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "day"
+      ],
+      "order": 2,
+      "image": "/assets/images/living/cologne-gross-st-martin-old-town-editorial-photo.webp",
+      "image_alt": "ケルン旧市街のグロース・ザンクト・マルティン教会",
+      "image_credit": "J-Connect編集部撮影"
+    }
   },
   {
     "id": "T003",
@@ -533,7 +560,22 @@
       "next_review_due": "2026-10-15"
     },
     "image_alt": "アーヘン日帰り旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "nrw"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "day"
+      ],
+      "order": 1,
+      "image": "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp",
+      "image_alt": "アーヘンの旧市街から見上げる大聖堂",
+      "image_credit": "J-Connect編集部撮影"
+    }
   },
   {
     "id": "T-THERME",
@@ -706,7 +748,22 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-09-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ],
+      "order": 3,
+      "image": "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp",
+      "image_alt": "ストラスブールの運河と木組みの建物",
+      "image_credit": "J-Connect編集部撮影"
+    }
   },
   {
     "id": "T005",
@@ -776,7 +833,24 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-09-01"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "nrw",
+        "domestic"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "day"
+      ],
+      "order": 4,
+      "image": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp",
+      "image_alt": "ぶどう畑の高台から眺めるライン川",
+      "image_credit": "J-Connect編集部撮影"
+    }
   },
   {
     "id": "T006",
@@ -846,7 +920,19 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-09-30"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "nrw"
+      ],
+      "themes": [
+        "nature",
+        "family"
+      ],
+      "durations": [
+        "day"
+      ]
+    }
   },
   {
     "id": "T007",
@@ -912,7 +998,19 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-01"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "nrw"
+      ],
+      "themes": [
+        "culture",
+        "family"
+      ],
+      "durations": [
+        "day"
+      ]
+    }
   },
   {
     "id": "T008",
@@ -978,7 +1076,19 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-09-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "nrw"
+      ],
+      "themes": [
+        "culture",
+        "family"
+      ],
+      "durations": [
+        "day"
+      ]
+    }
   },
   {
     "id": "T009",
@@ -1049,7 +1159,18 @@
       "next_review_due": "2026-10-01"
     },
     "image_alt": "アムステルダム週末旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T010",
@@ -1110,7 +1231,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "domestic"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T011",
@@ -1184,7 +1316,18 @@
     "hero_image_alt": "Berlin HbfからMitte主要スポットを回る週末旅行ルート図",
     "hero_image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "image_alt": "ベルリン週末旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "domestic"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T012",
@@ -1265,7 +1408,18 @@
       "last_reviewed_at": "2026-07-22",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "domestic"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T013",
@@ -1322,7 +1476,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T014",
@@ -1383,7 +1548,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T015",
@@ -1444,7 +1620,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "domestic"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T016",
@@ -1505,7 +1692,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T017",
@@ -1566,7 +1764,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T018",
@@ -1627,7 +1836,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T019",
@@ -1688,7 +1908,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T020",
@@ -1749,7 +1980,18 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T021",
@@ -1823,7 +2065,19 @@
       "next_review_due": "2027-03-15"
     },
     "image_alt": "南側から眺めたバート・ヴィルドゥンゲンの旧市街とフリードリヒシュタイン城（2017年撮影）",
-    "image": "/assets/img/living/bad-wildungen-weekend-trip.webp"
+    "image": "/assets/img/living/bad-wildungen-weekend-trip.webp",
+    "travel": {
+      "regions": [
+        "domestic"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "weekend"
+      ]
+    }
   },
   {
     "id": "T022",
@@ -1888,7 +2142,24 @@
       "next_review_due": "2027-03-01"
     },
     "image": "/assets/img/living/duesseldorf-weekend-trips.webp",
-    "image_alt": "川沿いの町とブドウ畑を見下ろす高台の古城"
+    "image_alt": "川沿いの町とブドウ畑を見下ろす高台の古城",
+    "travel": {
+      "regions": [
+        "nrw",
+        "domestic",
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature",
+        "family"
+      ],
+      "durations": [
+        "day",
+        "weekend",
+        "long"
+      ]
+    }
   },
   {
     "id": "L011",
@@ -9017,6 +9288,18 @@
       "last_reviewed_at": "2026-12-01",
       "next_review_due": "2027-03-01"
     },
-    "guide_scope": "country"
+    "guide_scope": "country",
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
   }
 ]

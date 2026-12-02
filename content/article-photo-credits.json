@@ -1656,6 +1656,72 @@
         "/assets/images/events/weckmann-bread.webp",
         "/assets/images/events/weckmann-bread-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Burg_Katz_bei_Sankt_Goarshausen_in_Rheinland-Pfalz_2H1A7563WI.jpg",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "トリミング・縮小・WebP変換（同一ライセンスで公開）",
+      "files": [
+        "/assets/images/editorial/rhine-katz-castle.webp",
+        "/assets/images/editorial/rhine-katz-castle-768w.webp",
+        "/assets/images/editorial/rhine-katz-castle-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%BCrgerb%C3%BCro_Konstanz_(2023).jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "トリミング・縮小・WebP変換（同一ライセンスで公開）",
+      "files": [
+        "/assets/images/editorial/buergeramt.webp",
+        "/assets/images/editorial/buergeramt-768w.webp",
+        "/assets/images/editorial/buergeramt-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022_Koeln_Komponistenviertel_Haendelstrasse_Altbauten.jpg",
+      "author": "KlausMiniwolf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "トリミング・縮小・WebP変換（同一ライセンスで公開）",
+      "files": [
+        "/assets/images/editorial/german-housing.webp",
+        "/assets/images/editorial/german-housing-768w.webp",
+        "/assets/images/editorial/german-housing-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Selection_of_bread_in_German_bakery.jpg",
+      "author": "Maksym Kozlenko",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "トリミング・縮小・WebP/JPEG変換（同一ライセンスで公開）。",
+      "files": [
+        "/assets/images/editorial/german-bread.webp",
+        "/assets/images/editorial/german-bread-768w.webp",
+        "/assets/images/editorial/german-bread-480w.webp",
+        "/assets/images/editorial/german-bread-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_-_Cologne,_Germany_-_DSC00428.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "トリミング・縮小・WebP変換。",
+      "files": [
+        "/assets/images/editorial/cologne-christmas-market.webp",
+        "/assets/images/editorial/cologne-christmas-market-768w.webp",
+        "/assets/images/editorial/cologne-christmas-market-480w.webp"
+      ]
     }
   ]
 }

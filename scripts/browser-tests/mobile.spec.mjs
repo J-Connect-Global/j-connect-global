@@ -27,40 +27,25 @@ test.afterEach(async ({ page }) => {
 });
 
 test("mobile Home has no overflow and can activate dark mode", async ({ page }) => {
-  const heroWidth = (page.viewportSize()?.width || 360) <= 480 ? 480 : 768;
-  const heroRequests = [];
-  page.on("request", (request) => {
-    if (request.resourceType() === "image" && /\/assets\/images\/hero\/home-portal-hero/.test(request.url())) {
-      heroRequests.push(request.url());
-    }
-  });
   await openDataRoute(page, "/germany/ja/", [
     "/assets/data/community/posts.json",
     "/assets/data/jobs/jobs.json"
   ]);
   await expect(page.locator("main h1")).toBeVisible();
-  await expect.poll(() => heroRequests.length, { message: "mobile Home must request its hero" }).toBeGreaterThan(0);
-  expect(heroRequests).toHaveLength(1);
-  expect(heroRequests[0]).toMatch(new RegExp(`home-portal-hero-${heroWidth}w\\.(?:avif|webp)$`));
+  const hero = page.locator(".home-seasonal img");
+  await expect(hero).toBeVisible();
+  await expect(hero).toHaveAttribute("srcset", /480w.*768w/);
+  await expect.poll(() => hero.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+  const heroUrl = await hero.evaluate(img => img.currentSrc);
   await activateDarkMode(page);
-  await expect.poll(() => heroRequests.length, { message: "dark mode must request its dark hero" }).toBe(2);
-  expect(heroRequests[1]).toMatch(new RegExp(`home-portal-hero-dark-${heroWidth}w\\.(?:avif|webp)$`));
-  // On phones the top "掲示板トピック" and "求人ピックアップ" panels repeat sections ① and ③, so they are hidden there.
-  const phone = (page.viewportSize()?.width || 360) <= 720;
-  for (const duplicate of [".portal3-top-grid .portal3-panel:nth-child(1)", ".portal3-top-grid .portal3-panel:nth-child(3)"]) {
-    if (phone) await expect(page.locator(duplicate)).toBeHidden();
-    else await expect(page.locator(`${duplicate} h2`)).toBeVisible();
-  }
-  for (const section of [
-    ".portal3-top-grid .portal3-panel:nth-child(2)",
-    "#community",
-    "#living",
-    "#jobs",
-    "#news-events",
-    "#learn-german"
-  ]) {
+  expect(await hero.evaluate(img => img.currentSrc)).toBe(heroUrl);
+  const phone = page.viewportSize().width <= 700;
+  await expect(page.locator(".home-featured .home-card:visible")).toHaveCount(phone ? 2 : 3);
+  await expect(page.locator(".home-news-item:visible")).toHaveCount(phone ? 2 : 3);
+  await expect(page.locator("#living .home-primary")).toHaveAccessibleName("生活・手続きの記事一覧へ");
+  for (const section of ["#community", "#living", "#jobs", "#news-events", "#travel", "#learn-german"]) {
     await page.locator(section).scrollIntoViewIfNeeded();
-    await expect(page.locator(`${section} h2`)).toBeVisible();
+    await expect(page.locator(section + " h2")).toBeVisible();
   }
   await assertRouteReady(page);
 });
@@ -202,10 +187,12 @@ test("phone filters start collapsed, keep keyword search open and report selecti
   await assertNoHorizontalOverflow(page);
 });
 
-test("phone article lists start as compact lists and reveal more in steps", async ({ page }) => {
+test("phone living guide switches from cards to a compact list and reveals more in steps", async ({ page }) => {
   test.skip((page.viewportSize()?.width || 360) >= 760, "phone layout only");
   await openRoute(page, "/germany/ja/living/");
   const grid = page.locator(".living-column-grid");
+  await expect(grid).toHaveClass(/is-grid-view/);
+  await page.locator('[data-living-view="list"]').click();
   await expect(grid).toHaveClass(/is-list-view/);
   const visibleCards = grid.locator(":scope > [data-living-card]:visible");
   await expect(visibleCards).toHaveCount(12);

@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { headerNavigation } from './header-navigation.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -17,7 +18,7 @@ const DEFAULT_SOCIAL_IMAGE = '/assets/img/placeholders/jconnect-default-card.web
 const SOCIAL_SHARE_CSS = '/assets/css/social-share.css';
 const SOCIAL_SHARE_JS = '/assets/js/social-share.js';
 const SITE_IDENTITY_JS = '/assets/js/site-identity.js';
-const CHAT_WIDGET_JS = '/assets/js/jc-chat-widget.js?v=20261116m';
+const CHAT_WIDGET_JS = '/assets/js/jc-chat-widget.js?v=20261202a';
 
 function main() {
   writeBrowserSiteIdentity();
@@ -142,7 +143,7 @@ function ensureThemeInitScript(html) {
 }
 
 function ensureHeaderFooterStylesheet(html) {
-  const stylesheetHref = '/assets/css/ja-header-footer.css?v=mobile-20261116';
+  const stylesheetHref = '/assets/css/ja-header-footer.css?v=editorial-20261202';
   const stylesheetLink = `  <link rel="stylesheet" href="${stylesheetHref}">`;
 
   // Remove any existing ja-header-footer.css link first, regardless of position/version.
@@ -561,7 +562,7 @@ function renderHeader(activeType, currentUrl) {
     active_home: active('home'),
     active_about: active('about'),
     active_community: active('community'),
-    active_living: active('living'),
+    ...headerNavigation(currentUrl, activeType),
     active_jobs: active('jobs'),
     active_events: active('events'),
     active_learn_german: active('learn-german'),

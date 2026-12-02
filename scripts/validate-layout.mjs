@@ -39,8 +39,11 @@ const allowedTypes = new Set(['home', 'hub', 'article', 'directory', 'listing', 
 const allowedPillars = new Set(['home', 'community', 'living', 'jobs', 'events', 'learn-german', 'utility', 'legacy']);
 const allowedStatuses = new Set(['published', 'legacy', 'redirect', 'draft']);
 const requiredPrimaryNavLinks = [
-  '/germany/ja/',
-  '/germany/ja/about/'
+  '/germany/ja/living/',
+  '/germany/ja/living/travel/',
+  '/germany/ja/events/',
+  '/germany/ja/learn-german/',
+  '/germany/ja/jobs/'
 ];
 const requiredCategoryMainLinks = [
   '/germany/ja/community/',
@@ -55,7 +58,11 @@ const requiredLivingSecondaryLinks = [
   '/germany/ja/medical/'
 ];
 const requiredCategoryLinks = [
-  ...requiredCategoryMainLinks
+  ...requiredCategoryMainLinks,
+  '/germany/ja/',
+  '/germany/ja/living/travel/',
+  '/germany/ja/about/',
+  '/germany/ja/tools/'
 ];
 const requiredFooterLinks = [
   '/germany/ja/',
@@ -70,11 +77,9 @@ const requiredFooterLinks = [
 ];
 const forbiddenCategoryLinks = [
   ...requiredLivingSecondaryLinks,
-  '/germany/ja/news/',
-  '/germany/ja/about/'
+  '/germany/ja/news/'
 ];
 const forbiddenPrimaryHeaderLinks = [
-  ...requiredCategoryMainLinks,
   ...requiredLivingSecondaryLinks,
   '/germany/ja/news/'
 ];

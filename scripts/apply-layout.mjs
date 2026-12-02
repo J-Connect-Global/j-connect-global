@@ -559,6 +559,8 @@ function renderHeader(activeType, currentUrl) {
   const active = (type) => activeType === type ? ' class="active" aria-current="page"' : '';
   return fillTemplate(readLayoutTemplate('ja-header'), {
     ...identityTemplateValues(),
+    edition_link: fs.existsSync(path.join(root, 'content/english', (currentUrl.slice(PRIMARY_JA_PATH.length).replace(/\/$/, '') || 'index') + '.json'))
+      ? '\n      <a class="edition-link" data-edition href="' + escapeAttribute(currentUrl.replace('/ja/', '/en/')) + '" lang="en" hreflang="en">English</a>' : '',
     active_home: active('home'),
     active_about: active('about'),
     active_community: active('community'),

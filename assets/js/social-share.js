@@ -11,16 +11,20 @@
   state.initialized = true;
   window[GLOBAL_KEY] = state;
 
+  const english = document.documentElement.lang === "en";
   const SITE_NAME = window.JCONNECT_SITE_IDENTITY.serviceName;
-  const DEFAULT_TEXT = "\u004a\u002d\u0043\u006f\u006e\u006e\u0065\u0063\u0074\u0020\u0047\u0065\u0072\u006d\u0061\u006e\u0079\u306e\u8a18\u4e8b\u3092\u5171\u6709\u3057\u307e\u3059\u3002";
-  const INSTAGRAM_COPY_MESSAGE = "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\u3002\u0049\u006e\u0073\u0074\u0061\u0067\u0072\u0061\u006d\u306e\u0044\u004d\u30fb\u30b9\u30c8\u30fc\u30ea\u30fc\u30ba\u30fb\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\u7b49\u306b\u8cbc\u308a\u4ed8\u3051\u3066\u5171\u6709\u3067\u304d\u307e\u3059\u3002";
-  const COPY_SUCCESS_MESSAGE = "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\u3002";
-  const COPY_ERROR_MESSAGE = "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3067\u304d\u307e\u305b\u3093\u3067\u3057\u305f\u3002\u0055\u0052\u004c\u3092\u9078\u629e\u3057\u3066\u30b3\u30d4\u30fc\u3057\u3066\u304f\u3060\u3055\u3044\u3002";
+  const DEFAULT_TEXT = english ? "An article from J-Connect Germany." : "\u004a\u002d\u0043\u006f\u006e\u006e\u0065\u0063\u0074\u0020\u0047\u0065\u0072\u006d\u0061\u006e\u0079\u306e\u8a18\u4e8b\u3092\u5171\u6709\u3057\u307e\u3059\u3002";
+  const INSTAGRAM_COPY_MESSAGE = english ? "Link copied. Paste it into an Instagram message, story or profile." : "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\u3002\u0049\u006e\u0073\u0074\u0061\u0067\u0072\u0061\u006d\u306e\u0044\u004d\u30fb\u30b9\u30c8\u30fc\u30ea\u30fc\u30ba\u30fb\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\u7b49\u306b\u8cbc\u308a\u4ed8\u3051\u3066\u5171\u6709\u3067\u304d\u307e\u3059\u3002";
+  const COPY_SUCCESS_MESSAGE = english ? "Link copied." : "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\u3002";
+  const COPY_ERROR_MESSAGE = english ? "Could not copy the link. Select and copy the URL instead." : "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3067\u304d\u307e\u305b\u3093\u3067\u3057\u305f\u3002\u0055\u0052\u004c\u3092\u9078\u629e\u3057\u3066\u30b3\u30d4\u30fc\u3057\u3066\u304f\u3060\u3055\u3044\u3002";
   const SHARE_SELECTOR = "[data-social-share]";
   const AUTO_SHARE_SELECTOR = '[data-social-share="auto"]';
   const DIALOG_SELECTOR = "[data-social-share-dialog]";
   const MOBILE_NATIVE_QUERY = "(max-width: 720px)";
-  const LABELS = {
+  const LABELS = english ? {
+    trigger: "Share this page", triggerShort: "Share", dialogTitle: "Share this page",
+    close: "Close", native: "Share", email: "Email", copy: "Copy link", instagram: "Instagram"
+  } : {
     trigger: "\u30b7\u30a7\u30a2\u3059\u308b",
     triggerShort: "\u30b7\u30a7\u30a2",
     dialogTitle: "\u3053\u306e\u30da\u30fc\u30b8\u3092\u30b7\u30a7\u30a2",
@@ -41,6 +45,13 @@
     ["copy", LABELS.copy, "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc"],
     ["instagram", LABELS.instagram, "Instagram\u7528\u306b\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc"]
   ];
+
+  if (english) {
+    for (const service of SERVICES) {
+      service[2] = { native: "Share this page", copy: "Copy link", instagram: "Copy link for Instagram" }[service[0]]
+        || "Share via " + service[1];
+    }
+  }
 
   let toastTimer = 0;
   let refreshTimer = 0;

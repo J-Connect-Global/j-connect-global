@@ -136,8 +136,9 @@
 window.JCONNECT_THEME = (function () {
   const STORAGE_KEY = "jconnect-theme";
   const THEMES = new Set(["light", "dark"]);
-  const DARK_LABEL = "ダークモードに切り替え";
-  const LIGHT_LABEL = "ライトモードに切り替え";
+  const english = document.documentElement.lang === "en";
+  const DARK_LABEL = english ? "Switch to dark mode" : "ダークモードに切り替え";
+  const LIGHT_LABEL = english ? "Switch to light mode" : "ライトモードに切り替え";
 
   function defaultTheme() {
     return "light";

@@ -51,9 +51,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ヴォーバン堰と橋の塔は、水運だけでなく都市防衛を伝えます。川の流れを利用し、場合によっては周辺を冠水させて敵を防ぐ仕組みがありました。穏やかな遊覧船の風景の背後に、国境都市の緊張が残ります。
 
-![ストラスブールの川沿いに建つ木組みの建物](/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp "プティット・フランス地区の川と伝統的な木組み家屋（撮影：J-Connect編集部）")
+![ストラスブールの川沿いに建つ木組みの建物](/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp "プティット・フランス地区の川と伝統的な木組み家屋（2026年撮影）（撮影：J-Connect編集部）")
 
-![プティット・フランス地区の花で飾られた木組み家屋](/assets/images/living/petite-france-flowers-editorial-photo.webp "プティット・フランス地区の花で飾られた木組み家屋（撮影：J-Connect編集部）")
+![プティット・フランス地区の花で飾られた木組み家屋](/assets/images/living/petite-france-flowers-editorial-photo.webp "プティット・フランス地区の花で飾られた木組み家屋（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 大聖堂は市民が見上げた宇宙
 
@@ -63,9 +63,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 周辺の広場には商人の家や旧薬局などが並び、教会と日常の商業が近接します。大聖堂を孤立した名所としてではなく、職人、巡礼者、市場、政治を集めた都市の中心として眺めると、巨大さの意味が分かります。
 
-![ストラスブール大聖堂の彫刻が並ぶ正面とバラ窓](/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp "ストラスブール大聖堂の正面に見える精緻な彫刻とバラ窓（撮影：J-Connect編集部）")
+![ストラスブール大聖堂の彫刻が並ぶ正面とバラ窓](/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp "ストラスブール大聖堂の正面に見える精緻な彫刻とバラ窓（2026年撮影）（撮影：J-Connect編集部）")
 
-![木組みの建物の向こうに見えるストラスブール大聖堂](/assets/images/living/cathedral-square-street-editorial-photo.webp "木組みの建物の向こうに見えるストラスブール大聖堂（撮影：J-Connect編集部）")
+![木組みの建物の向こうに見えるストラスブール大聖堂](/assets/images/living/cathedral-square-street-editorial-photo.webp "木組みの建物の向こうに見えるストラスブール大聖堂（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 所属が変わるたび、街は建て足された
 
@@ -87,9 +87,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 欧州地区の現代建築は、中世の旧市街とは大きく異なります。しかし、川、橋、国境を越える路面電車まで含めると、街が閉じた要塞から越境協力の拠点へ変化したことが見えます。制度に詳しくなくても、「なぜこの街なのか」という問いから欧州の歴史へ入れます。
 
-![ストラスブールの欧州議会議事堂と加盟国旗](/assets/images/living/strasbourg-european-parliament-flags-editorial-photo.webp "ストラスブールの欧州議会の外観（撮影：J-Connect編集部）")
+![ストラスブールの欧州議会議事堂と加盟国旗](/assets/images/living/strasbourg-european-parliament-flags-editorial-photo.webp "ストラスブールの欧州議会の外観（2026年撮影）（撮影：J-Connect編集部）")
 
-![欧州議会議事堂の円形の中庭](/assets/images/living/parliament-circular-courtyard-editorial-photo.webp "欧州議会議事堂の円形の中庭（撮影：J-Connect編集部）")
+![欧州議会議事堂の円形の中庭](/assets/images/living/parliament-circular-courtyard-editorial-photo.webp "欧州議会議事堂の円形の中庭（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 路面電車で歴史地区をつなぐ
 

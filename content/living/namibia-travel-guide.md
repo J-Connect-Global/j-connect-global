@@ -15,8 +15,8 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/namibia-travel-guide/"
 image: "/assets/images/living/namibia-editorial-088.webp"
 image_alt: "光と影が分かれる砂丘の稜線"
-image_caption: "光と影が分かれる砂丘の稜線。ナミビアで撮影。詳細な撮影地点は未確認｜J-Connect編集部撮影"
-related_articles: ["kenya-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips"]
+image_caption: "光と影が分かれる砂丘の稜線。ナミビアで撮影｜J-Connect編集部撮影"
+related_articles: ["kenya-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips", "botswana-travel-guide"]
 official_sources:
   - title: "日本外務省：入国条件（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/m/mbimmigration_143.html"
@@ -47,7 +47,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/namibia-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/namibia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## まず結論｜砂漠とサファリを1週間に詰め込まない
 
@@ -73,17 +73,17 @@ official_sources:
 
 [ソススフレイの地図](https://www.google.com/maps/search/?api=1&query=Sossusvlei+Namibia)・[セスリムの地図](https://www.google.com/maps/search/?api=1&query=Sesriem+Namibia)
 
-![乾いた平原の奥にそびえる赤い砂丘](/assets/images/living/namibia-editorial-069.webp "乾いた平原の奥にそびえる赤い砂丘。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![乾いた平原の奥にそびえる赤い砂丘](/assets/images/living/namibia-editorial-069.webp "乾いた平原の奥にそびえる赤い砂丘。ナミビアで撮影（撮影：J-Connect編集部）")
 
-![低い太陽に照らされる砂丘](/assets/images/living/namibia-editorial-119.webp "低い太陽に照らされる砂丘。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![低い太陽に照らされる砂丘](/assets/images/living/namibia-editorial-119.webp "低い太陽に照らされる砂丘。ナミビアで撮影（撮影：J-Connect編集部）")
 
-![乾燥地の岩肌と谷底に続く砂地](/assets/images/living/namibia-editorial-147.webp "乾燥地の岩肌と谷底に続く砂地。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![乾燥地の岩肌と谷底に続く砂地](/assets/images/living/namibia-editorial-147.webp "乾燥地の岩肌と谷底に続く砂地。ナミビアで撮影（撮影：J-Connect編集部）")
 
 ## エトーシャ｜「何頭見られるか」より滞在時間を確保
 
 エトーシャでは水場周辺の動物観察が旅の中心になります。NWRのオカウクエジョは照明付きの水場で知られますが、動物の出現を保証する施設ではありません。1泊だけで移動を繰り返すより、同じ拠点に連泊して朝夕の観察時間を確保する方が、旅を組み立てやすいでしょう。
 
-サファリでは車内からの観察と、公園が認める場所での降車を区別します。動物の進路をふさがず、近づきすぎないことが基本です。キャンプ場の周囲でも野生動物との距離を保ち、食べ物を放置しないでください。掲載写真の動物について、撮影位置を確認できない場合は公園名を付けていません。
+サファリでは車内からの観察と、公園が認める場所での降車を区別します。動物の進路をふさがず、近づきすぎないことが基本です。キャンプ場の周囲でも野生動物との距離を保ち、食べ物を放置しないでください。
 
 [エトーシャ国立公園の地図](https://www.google.com/maps/search/?api=1&query=Etosha+National+Park)・[オカウクエジョの地図](https://www.google.com/maps/search/?api=1&query=Okaukuejo+Namibia)
 
@@ -95,13 +95,13 @@ official_sources:
 
 [スワコップムントの地図](https://www.google.com/maps/search/?api=1&query=Swakopmund+Namibia)・[ウォルビスベイの地図](https://www.google.com/maps/search/?api=1&query=Walvis+Bay+Namibia)
 
-![浅い水辺に立つ二羽のフラミンゴ](/assets/images/living/namibia-editorial-151.webp "浅い水辺に立つ二羽のフラミンゴ。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![浅い水辺に立つ二羽のフラミンゴ](/assets/images/living/namibia-editorial-151.webp "浅い水辺に立つ二羽のフラミンゴ。ナミビアで撮影（撮影：J-Connect編集部）")
 
-![海岸の岩場に集まるオットセイ](/assets/images/living/namibia-editorial-169.webp "海岸の岩場に集まるオットセイ。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![海岸の岩場に集まるオットセイ](/assets/images/living/namibia-editorial-169.webp "海岸の岩場に集まるオットセイ。ナミビアで撮影（撮影：J-Connect編集部）")
 
-![海を背景に立つ十字架の記念碑](/assets/images/living/namibia-editorial-173.webp "海を背景に立つ十字架の記念碑。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![海を背景に立つ十字架の記念碑](/assets/images/living/namibia-editorial-173.webp "海を背景に立つ十字架の記念碑。ナミビアで撮影（撮影：J-Connect編集部）")
 
-![波の中に残る船体](/assets/images/living/namibia-editorial-177.webp "波の中に残る船体。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![波の中に残る船体](/assets/images/living/namibia-editorial-177.webp "波の中に残る船体。ナミビアで撮影（撮影：J-Connect編集部）")
 
 ## 12日間のモデルコースと現地交通
 
@@ -117,9 +117,9 @@ official_sources:
 
 左側通行と未舗装路に不慣れなら、運転手付き周遊や少人数ツアーも候補です。レンタカーでは砂利道、タイヤ、下回り、単独事故が補償対象かを確認し、予備タイヤと緊急連絡方法を受取時に点検します。地図の最短時間で走り切る前提にせず、給油、水、休憩、日没前の到着を優先します。
 
-![南回帰線を示す道路脇の標識](/assets/images/living/namibia-editorial-143.webp "南回帰線を示す道路脇の標識。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![南回帰線を示す道路脇の標識](/assets/images/living/namibia-editorial-143.webp "南回帰線を示す道路脇の標識。ナミビアで撮影（撮影：J-Connect編集部）")
 
-![起伏が連なる乾燥した岩石地形](/assets/images/living/namibia-editorial-178.webp "起伏が連なる乾燥した岩石地形。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![起伏が連なる乾燥した岩石地形](/assets/images/living/namibia-editorial-178.webp "起伏が連なる乾燥した岩石地形。ナミビアで撮影（撮影：J-Connect編集部）")
 
 ## 費用と季節｜車と宿を先に見積もる
 
@@ -137,9 +137,9 @@ official_sources:
 
 公園内の宿泊費と入園料は同じものではありません。NWRの公式料金・予約窓口から条件を確認し、夕食やゲームドライブが含まれるかも比較します。通貨はナミビアドル（NAD）。カード利用可否と、通信が不安定な場所の支払い方法を宿に確認しておきましょう。
 
-![青空を背景に咲く赤い花](/assets/images/living/namibia-editorial-034.webp "青空を背景に咲く赤い花。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![青空を背景に咲く赤い花](/assets/images/living/namibia-editorial-034.webp "青空を背景に咲く赤い花。ナミビアで撮影（撮影：J-Connect編集部）")
 
-![砂地に広がるウェルウィッチアの帯状の葉](/assets/images/living/namibia-editorial-182.webp "砂地に広がるウェルウィッチアの帯状の葉。ナミビアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![砂地に広がるウェルウィッチアの帯状の葉](/assets/images/living/namibia-editorial-182.webp "砂地に広がるウェルウィッチアの帯状の葉。ナミビアで撮影（撮影：J-Connect編集部）")
 
 ## 食文化とドイツとの関わり
 
@@ -147,7 +147,6 @@ official_sources:
 
 街に残るドイツ語や建築だけで、ナミビアを「アフリカのドイツ」と捉えるのは不十分です。ドイツ外務省は、旧ドイツ領南西アフリカの植民地支配と1904〜1908年のヘレロ・ナマに対するジェノサイドの検証・和解を、両国関係の中心課題に挙げています。建築や博物館を見る際は、誰が築き、誰が支配され、現在どう説明されているかにも目を向けたいところです。現在は文化交流、研究、開発協力、グリーン水素などにも関係が広がっています。
 
-![ヴィントフックのクリストゥス教会の時計塔](/assets/images/living/namibia-editorial-044.webp "ヴィントフックのクリストゥス教会の時計塔（撮影：J-Connect編集部）")
 
 ## 日本の旅券での入国と出発前確認
 

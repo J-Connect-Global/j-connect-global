@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/tanzania-travel-guide/"
 image: "/assets/images/living/tanzania-editorial-021.webp"
 image_alt: "白い砂浜と浅い青色の海、岸に並ぶヤシ"
-image_caption: "タンザニアの海岸で撮影した白砂の浜（ビーチ名は未確認）｜J-Connect編集部撮影"
+image_caption: "タンザニアの海岸で撮影した白砂の浜｜J-Connect編集部撮影"
 related_articles: ["kenya-travel-guide", "south-africa-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
   - title: "日本外務省（2026年12月2日確認）"
@@ -46,7 +46,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/tanzania-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/tanzania-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 到着空港を旅の目的で決める
 
@@ -58,9 +58,9 @@ official_sources:
 
 Discover Airlinesはフランクフルト発ザンジバル・キリマンジャロの路線案内を掲載しています。ただし「直行」という案内でも途中寄港がある便とノンストップ便を区別して、予約画面の停車地と便名を確認してください。NRWからはフランクフルトまでの陸路も含め、乗継便との総所要時間を比較します。サファリ後に海へ移動するなら、JRO着・ZNZ発の周遊券と往復券＋国内便の差額が判断材料になります。
 
-![低い屋根とヤシの向こうに並ぶ近代的な建物](/assets/images/living/tanzania-editorial-106.webp "タンザニアの都市風景（都市・建物名は未確認）（撮影：J-Connect編集部）")
+![低い屋根とヤシの向こうに並ぶ近代的な建物](/assets/images/living/tanzania-editorial-106.webp "タンザニアの都市風景（撮影：J-Connect編集部）")
 
-![緑の木々とヤシに挟まれた舗装道路](/assets/images/living/tanzania-editorial-133.webp "タンザニアで撮影した道路の風景（道路名は未確認）（撮影：J-Connect編集部）")
+![緑の木々とヤシに挟まれた舗装道路](/assets/images/living/tanzania-editorial-133.webp "タンザニアで撮影した道路の風景（撮影：J-Connect編集部）")
 
 ## セレンゲティ｜大移動を確約しない旅の組み方
 
@@ -74,7 +74,7 @@ Discover Airlinesはフランクフルト発ザンジバル・キリマンジャ
 
 キリマンジャロは「麓を見る旅行」と「登頂を目指す旅行」を分けてください。登山は高度順応や救援体制を含む別の計画が必要で、サファリの空き日に付け足す活動として扱いません。[キリマンジャロ](https://www.google.com/maps/search/?api=1&query=Kilimanjaro+National+Park)
 
-![雲に一部を覆われた雪のある山頂](/assets/images/living/tanzania-editorial-091.webp "タンザニア旅行中に撮影した雪山（山名・撮影位置は未確認）（撮影：J-Connect編集部）")
+![雲に一部を覆われた雪のある山頂](/assets/images/living/tanzania-editorial-091.webp "タンザニア旅行中に撮影した雪山（撮影：J-Connect編集部）")
 
 ## ストーンタウン｜海の交易がつくった都市
 
@@ -82,9 +82,9 @@ Discover Airlinesはフランクフルト発ザンジバル・キリマンジャ
 
 海岸のホテルと旧市街の宿では、毎日の過ごし方が変わります。旧市街で文化散策の日、海岸で休息の日を分けると、毎回の長距離送迎を減らせます。海での活動は潮・風・船の安全設備を現地事業者に確認し、宗教施設や住宅地では服装と撮影許可に配慮します。
 
-![白砂の海岸に寄せる波と屋根のある建物](/assets/images/living/tanzania-editorial-029.webp "タンザニアの海岸風景（ビーチ・施設名は未確認）（撮影：J-Connect編集部）")
+![白砂の海岸に寄せる波と屋根のある建物](/assets/images/living/tanzania-editorial-029.webp "タンザニアの海岸風景（撮影：J-Connect編集部）")
 
-![夕焼けの海に浮かぶ木造船](/assets/images/living/tanzania-editorial-038.webp "タンザニアで撮影した海と船の夕景（地点未確認）（撮影：J-Connect編集部）")
+![夕焼けの海に浮かぶ木造船](/assets/images/living/tanzania-editorial-038.webp "タンザニアで撮影した海と船の夕景（撮影：J-Connect編集部）")
 
 ![石造の城壁と丸い塔、風に揺れるヤシ](/assets/images/living/tanzania-editorial-043.webp "ストーンタウンのオールド・フォート（撮影：J-Connect編集部）")
 
@@ -92,7 +92,7 @@ Discover Airlinesはフランクフルト発ザンジバル・キリマンジャ
 
 ![明るい浅瀬に停泊する複数の木舟](/assets/images/living/tanzania-editorial-064.webp "タンザニアの浅瀬と木舟の景色（撮影：J-Connect編集部）")
 
-![水辺に並ぶ歴史的な建物と停泊する船](/assets/images/living/tanzania-editorial-118.webp "ストーンタウンの水辺の街並み。撮影当時の記録（撮影：J-Connect編集部）")
+![水辺に並ぶ歴史的な建物と停泊する船](/assets/images/living/tanzania-editorial-118.webp "ストーンタウンの水辺の街並み（撮影：J-Connect編集部）")
 
 ## 季節・食事・ドイツとの関係
 
@@ -106,7 +106,7 @@ Discover Airlinesはフランクフルト発ザンジバル・キリマンジャ
 
 ![市場の台に並ぶトマトやピーマン、タマネギ](/assets/images/living/tanzania-editorial-095.webp "タンザニアの市場で撮影した野菜（撮影：J-Connect編集部）")
 
-![トウガラシの入った籠と瓶が並ぶ市場の棚](/assets/images/living/tanzania-editorial-097.webp "タンザニアの市場のトウガラシと瓶詰め（内容物の詳細は未確認）（撮影：J-Connect編集部）")
+![トウガラシの入った籠と瓶が並ぶ市場の棚](/assets/images/living/tanzania-editorial-097.webp "タンザニアの市場のトウガラシと瓶詰め（撮影：J-Connect編集部）")
 
 ## 12日間のモデルと予算の作り方
 

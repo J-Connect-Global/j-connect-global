@@ -12,10 +12,10 @@ updated_at: "2026-11-30"
 last_verified: "2026-09-21"
 next_review: "2027-03-21"
 canonical_url: "/germany/ja/living/germany-bread-guide/"
-image: "/assets/images/editorial/german-bread.webp"
-hero_image: "/assets/images/editorial/german-bread.webp"
-image_alt: "ドイツのパン店で、種類ごとの札を添えて籠に並べたパン"
-image_caption: "籠に並ぶドイツのパン。形や焼き色とともに、札に書かれた名前を見比べられます。"
+image: "/assets/img/living/germany-bread-guide-cover-v2.webp"
+hero_image: "/assets/img/living/germany-bread-guide-cover-v2.webp"
+image_alt: "焼きたてのドイツパン、プレッツェル、ライ麦パン、種入りの小型パンが並ぶ明るいパン店（AI生成イメージ）"
+image_caption: "画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。"
 related_articles: ["german-bread-culture", "germany-hands-on-experiences", "cafe-restaurant-phrases"]
 official_sources:
   - title: "ドイツ食品典委員会：パン・小型パンの表示指針（2026年3月改訂版PDF）"
@@ -30,6 +30,7 @@ official_sources:
     url: "https://baeckerei-merzenich.de/produkt/koelner-roeggelchen-3er-pack/"
   - title: "セリアック病財団：グルテンを含む穀物（スペルト小麦を含む）"
     url: "https://celiac.org/what-is-gluten/"
+image_url: "/assets/img/living/germany-bread-guide-cover-v2.webp"
 ---
 
 # ドイツのパン図鑑｜定番12タイプの味・見分け方・楽しみ方
@@ -37,6 +38,8 @@ official_sources:
 パン屋の棚に並ぶ、つやのある小さなパン、粉をまとった丸いパン、ずっしり黒い四角いパン。ドイツで暮らし始めた人や旅先でパン屋に立ち寄る人に向けて、よく出会う12タイプを、写真・味・食感・食べ合わせから紹介します。名前を全部覚えなくても、穀物と切り口に目を向ければ、朝食に食べたい一つや、今夜のチーズに合わせたい一切れが選びやすくなります。
 
 ## 棚を読む鍵は、穀物・挽き方・焼き方
+
+![ドイツのパン店で種類ごとの札を添えて籠に並べたパン](/assets/images/editorial/german-bread.webp "パン屋の実際の売り場。形や焼き色、札に書かれた名前を見比べられます。")
 
 ドイツのパンの名前は、必ずしも一つの分類でできていません。「ライ麦」は穀物の種類、「全粒粉」は穀物のどの部分を使うか、「種入り」は加える材料を表します。一つのパンが「ライ麦の全粒粉で作った、ヒマワリの種入りパン」であることもあります。この図鑑の12タイプも、互いに重なる特徴を含んでいます。
 
@@ -94,7 +97,7 @@ pairing: そのまま、またはバターを薄く挟んで。太い部分を�
 note: 同じ製法の丸いパンや棒形もあります。結び目の形だけでは、甘いブレーツェルとの区別はできません。
 :::
 
-![いろいろな形の小型パンの一例](/assets/images/living/small-bread-rolls-example-editorial-photo.webp "いろいろな形の小型パンの一例（撮影地・種類未確定）（撮影：J-Connect編集部）")
+![いろいろな形の小型パンの一例](/assets/images/living/small-bread-rolls-example-editorial-photo.webp "いろいろな形の小型パンの一例（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 毎日の食卓を支える、小麦とライ麦のパン
 

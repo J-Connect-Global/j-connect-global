@@ -15,8 +15,8 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/turkey-travel-guide/"
 image: "/assets/images/living/turkey-editorial-472.webp"
 image_alt: "カッパドキアの岩の地形の上を飛ぶ熱気球"
-image_caption: "カッパドキアの岩の地形の上を飛ぶ熱気球｜J-Connect編集部撮影"
-related_articles: ["armenia-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips"]
+image_caption: "カッパドキアの岩の地形の上を飛ぶ熱気球（2023年撮影）｜J-Connect編集部撮影"
+related_articles: ["armenia-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips", "iran-culture-guide"]
 official_sources:
   - title: "日本外務省：トルコ安全対策基礎データ（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_052.html"
@@ -55,7 +55,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/turkey-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/turkey-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 最初に決めること｜都市、奇岩、古代遺跡のどれを主役にする？
 
@@ -96,9 +96,8 @@ Turkish Airlinesの公式ドイツ語ページでは、デュッセルドルフ�
 
 ![スルタンアフメト・モスクの中庭から見上げるドームとミナレット](/assets/images/living/turkey-editorial-023.webp "スルタンアフメト・モスクの中庭から見上げるドームとミナレット（撮影：J-Connect編集部）")
 
-![色とりどりの階段に座る猫](/assets/images/living/turkey-editorial-028.webp "色とりどりの階段に座る猫。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![色とりどりの階段に座る猫](/assets/images/living/turkey-editorial-028.webp "色とりどりの階段に座る猫。トルコで撮影（撮影：J-Connect編集部）")
 
-![青と赤の建物が並ぶ石畳の路地](/assets/images/living/turkey-editorial-130.webp "青と赤の建物が並ぶ石畳の路地。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
 
 ## カッパドキア｜気球だけで終わらせない岩の景観
 
@@ -108,11 +107,11 @@ Turkish Airlinesの公式ドイツ語ページでは、デュッセルドルフ�
 
 気球は天候判断によって中止される体験です。「滞在最後の朝に1回だけ」と固定せず、変更条件と返金条件を読んで予約します。飛べなくても楽しめるよう、陶器、岩窟建築、料理を含む代替案を用意しておくと旅全体の満足度を保ちやすくなります。夕景を見る際も崖際や立入禁止区域には近づきません。
 
-![赤く染まる空に浮かぶ熱気球のシルエット](/assets/images/living/turkey-editorial-044.webp "赤く染まる空に浮かぶ熱気球のシルエット。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![赤く染まる空に浮かぶ熱気球のシルエット](/assets/images/living/turkey-editorial-044.webp "赤く染まる空に浮かぶ熱気球のシルエット。トルコで撮影（撮影：J-Connect編集部）")
 
-![波打つような形に侵食された淡い色の岩肌](/assets/images/living/turkey-editorial-052.webp "波打つような形に侵食された淡い色の岩肌。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![波打つような形に侵食された淡い色の岩肌](/assets/images/living/turkey-editorial-052.webp "波打つような形に侵食された淡い色の岩肌。トルコで撮影（撮影：J-Connect編集部）")
 
-![斜めの光を受ける岩の谷](/assets/images/living/turkey-editorial-057.webp "斜めの光を受ける岩の谷。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![斜めの光を受ける岩の谷](/assets/images/living/turkey-editorial-057.webp "斜めの光を受ける岩の谷。トルコで撮影（撮影：J-Connect編集部）")
 
 ## エフェソスとパムッカレ｜別の目的地として日数を確保
 
@@ -122,23 +121,23 @@ Turkish Airlinesの公式ドイツ語ページでは、デュッセルドルフ�
 
 ![パムッカレの白い石灰棚と淡い青の水面](/assets/images/living/turkey-editorial-033.webp "パムッカレの白い石灰棚と淡い青の水面（撮影：J-Connect編集部）")
 
-![海沿いに広がる赤い屋根の街並み](/assets/images/living/turkey-editorial-062.webp "海沿いに広がる赤い屋根の街並み。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![海沿いに広がる赤い屋根の街並み](/assets/images/living/turkey-editorial-062.webp "海沿いに広がる赤い屋根の街並み。トルコで撮影（撮影：J-Connect編集部）")
 
 ## 食文化｜ドイツで知っている料理の先へ
 
-ドイツのトルコ系飲食店で親しんだ料理も、現地では地域の素材や食べる場面と結び付いています。カッパドキアでは壺で肉や野菜を煮込むテスティ・ケバブ、ヨーグルトと組み合わせる小さな包み料理マントゥなどが候補です。料理写真だけで料理名を断定せず、注文した名称やメニューを確認して記録することも大切です。
+ドイツのトルコ系飲食店で親しんだ料理も、現地では地域の素材や食べる場面と結び付いています。カッパドキアでは壺で肉や野菜を煮込むテスティ・ケバブ、ヨーグルトと組み合わせる小さな包み料理マントゥなどが候補です。
 
 量の分からない店では、最初から人数分の大皿をそろえるより少なめに頼み、足りなければ追加する方法が使えます。ナッツ、乳製品、小麦などのアレルギーがある場合は、見た目で判断せず店に確認してください。ワインの試飲と車の運転は組み合わせません。
 
-![肉とナスの串焼きに野菜を添えた一皿](/assets/images/living/turkey-editorial-070.webp "肉とナスの串焼きに野菜を添えた一皿。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![肉とナスの串焼きに野菜を添えた一皿](/assets/images/living/turkey-editorial-070.webp "肉とナスの串焼きに野菜を添えた一皿。トルコで撮影（撮影：J-Connect編集部）")
 
-![刻んだ緑色のナッツを添えた細い生地の菓子](/assets/images/living/turkey-editorial-077.webp "刻んだ緑色のナッツを添えた細い生地の菓子。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![刻んだ緑色のナッツを添えた細い生地の菓子](/assets/images/living/turkey-editorial-077.webp "刻んだ緑色のナッツを添えた細い生地の菓子。トルコで撮影（撮影：J-Connect編集部）")
 
-![二杯の紅茶と小さな焼き菓子](/assets/images/living/turkey-editorial-080.webp "二杯の紅茶と小さな焼き菓子。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![二杯の紅茶と小さな焼き菓子](/assets/images/living/turkey-editorial-080.webp "二杯の紅茶と小さな焼き菓子。トルコで撮影（撮影：J-Connect編集部）")
 
-![店頭に並ぶつやのある焼き菓子](/assets/images/living/turkey-editorial-187.webp "店頭に並ぶつやのある焼き菓子。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![店頭に並ぶつやのある焼き菓子](/assets/images/living/turkey-editorial-187.webp "店頭に並ぶつやのある焼き菓子。トルコで撮影（2023年撮影）（撮影：J-Connect編集部）")
 
-![陶器の器で出された料理とパンのふた](/assets/images/living/turkey-editorial-561.webp "陶器の器で出された料理とパンのふた。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![陶器の器で出された料理とパンのふた](/assets/images/living/turkey-editorial-561.webp "陶器の器で出された料理とパンのふた。トルコで撮影（2023年撮影）（撮影：J-Connect編集部）")
 
 ## 季節・現地交通・費用
 

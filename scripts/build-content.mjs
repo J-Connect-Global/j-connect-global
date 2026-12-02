@@ -1788,7 +1788,11 @@ function renderEditionCard(item, { photo, alt, credit, meta, compact = false } =
   const src = photo || item.image_src;
   const attribution = renderArticlePhotoCredit(src);
   if (attribution) credits.set(src, attribution);
-  const caption = photo ? credit : /AI生成/.test(item.image_alt + item.image_caption) ? 'AI生成イメージ' : '';
+  const isAi = /AI生成|生成AI|AIイメージ/.test(photo ? credit || '' : item.image_alt + item.image_caption);
+  const caption = photo && !isAi ? credit : '';
+  if (isAi && !attribution) {
+    credits.set(src, escapeHtml(item.title) + '　' + escapeHtml(photo ? credit : item.image_caption || 'AI生成イメージ'));
+  }
   const [name, ...description] = item.title.split('｜');
   const subtitle = meta || description.join('｜');
   return `<a class="hub-story-link${compact ? ' is-row' : ''}" href="${escapeAttribute(item.url)}">
@@ -1922,14 +1926,14 @@ function updateLearnGermanHub(items) {
 
   const sceneItems = [
     ['cafe-restaurant-phrases', '/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp', 'カフェで楽しむコーヒーとデザート', 'J-Connect編集部撮影', '注文から別会計まで'],
-    ['hospital-phrases', '/assets/images/living/german-clinic-reception-editorial-v1.webp', '病院の窓口で受付スタッフと話す患者のイメージ', 'AI生成イメージ', '電話での予約・聞き返し'],
-    ['workplace-conversation-phrases', '/assets/img/learn-german/b2-work-german-route.webp', 'デスクを囲んで同僚と打ち合わせをするイメージ', 'AI生成イメージ', '依頼・質問・予定の確認']
+    ['hospital-phrases', '/assets/images/living/german-clinic-reception-editorial-v1.webp', '病院の窓口で受付スタッフと話す患者のイメージ（AI生成）', '', '電話での予約・聞き返し'],
+    ['workplace-conversation-phrases', '/assets/img/learn-german/b2-work-german-route.webp', 'デスクを囲んで同僚と打ち合わせをするイメージ（AI生成）', '', '依頼・質問・予定の確認']
   ];
   const scenes = sceneItems.map(([slug, image, alt, credit, cue]) => {
     const item = published.find((entry) => entry.slug === slug);
     if (!item) return '';
     return `<a class="scene-card" href="${escapeAttribute(item.url)}">
-  <div class="scene-photo"><img ${renderArticleImageAttributes(image, alt, 'article-card-image', 'eager')}><small>${escapeHtml(credit)}</small></div>
+  <div class="scene-photo"><img ${renderArticleImageAttributes(image, alt, 'article-card-image', 'eager')}>${credit ? `<small>${escapeHtml(credit)}</small>` : ''}</div>
   <div class="scene-copy"><span class="scene-tag">${escapeHtml(item.category)} · ${escapeHtml(item.level.join(' / '))}</span><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(cue)}</p></div>
 </a>`;
   });
@@ -2168,12 +2172,10 @@ function renderLivingHubCard(item, feature) {
   const media = feature
     ? `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(feature.image, feature.alt, 'article-card-image')}></div>`
     : renderCardMedia(item, 'living');
-  const isAi = feature ? feature.ai : /AI生成|生成AI/.test(item.image_caption || '');
-  const label = isAi ? '<small class="life-credit">AIイメージ</small>' : '';
   const [shortTitle, subtitle] = item.title.split('｜');
   return `<article data-living-card data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}">
   <a class="life-card-link" href="${escapeAttribute(item.url)}" aria-label="${escapeAttribute(item.title)}">
-    <div class="life-media">${media}${label}</div>
+    <div class="life-media">${media}</div>
     <div class="life-card-copy"><h3>${escapeHtml(shortTitle)}</h3><p>${escapeHtml(subtitle || item.summary)}</p></div>
   </a>
   <button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="${escapeAttribute(`保存: ${shortTitle}`)}">☆</button>
@@ -2482,7 +2484,7 @@ function updateHome(datasets) {
       (slot.credit_url ? '<a href="' + escapeAttribute(slot.credit_url) + '">' + escapeHtml(slot.credit) + '</a>' :
         escapeHtml(slot.credit || (!slot.image && (item.image_caption || item.image_credit)) || ''));
     if (attribution && !credits.has(src)) credits.set(src, '<li><strong>' + escapeHtml(headline) + '</strong>　' + attribution + '</li>');
-    return { item, src, alt, headline, subtitle: slot.subtitle || item.category, illustration: /AI生成/.test(slot.credit || (!slot.image && item.image_caption) || '') };
+    return { item, src, alt, headline, subtitle: slot.subtitle || item.category };
   }
 
   function image(entry, sizes, eager = false) {
@@ -2502,7 +2504,7 @@ function updateHome(datasets) {
   function card(entry) {
     if (!entry) return '';
     return `<a class="home-card" href="${escapeAttribute(entry.item.url)}">
-      <span class="home-card-media">${image(entry, '(max-width: 700px) 46vw, min(440px, 31vw)')}${entry.illustration ? '<small class="home-image-label">AIイメージ</small>' : ''}</span>
+      <span class="home-card-media">${image(entry, '(max-width: 700px) 46vw, min(440px, 31vw)')}</span>
       <span class="home-card-copy"><strong>${escapeHtml(entry.headline)}</strong><small>${escapeHtml(entry.subtitle)}</small></span>
     </a>`;
   }
@@ -2517,7 +2519,7 @@ function updateHome(datasets) {
     const attribution = renderArticlePhotoCredit(entry.src) || escapeHtml(item.image_caption || item.image_credit || '');
     if (attribution) credits.set(entry.src, '<li><strong>' + escapeHtml(item.title) + '</strong>　' + attribution + '</li>');
     return `<a class="home-news-item" href="${escapeAttribute(item.url)}">
-      ${image(entry, '(max-width: 700px) 23vw, 128px')}
+      <span class="home-news-media">${image(entry, '(max-width: 700px) 23vw, 128px')}</span>
       <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}</time></span>
     </a>`;
   });

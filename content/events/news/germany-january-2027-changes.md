@@ -19,9 +19,9 @@ published: true
 source_type: "manual"
 canonical_url: "/germany/ja/events/news/germany-january-2027-changes/"
 official_url: ""
-image: "/assets/img/events/germany-january-2027-changes.webp"
-image_alt: "ドイツの制度変更を調べるためカレンダーと書類とユーロ紙幣を整理した机のAI生成イメージ"
-image_caption: "AI生成の編集イメージ。公式の制度書類や金額を示すものではありません。"
+image: "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
+image_alt: "ドイツの冬の街で路面電車に乗る家族（AI生成イメージ）"
+image_caption: "画像：J-Connect編集部。2027年の暮らしに関わる制度変更を題材にしたAI生成の編集イメージ。実際の交通機関や制度を示すものではありません。"
 image_credit: "AI-generated editorial image / J-Connect Global"
 related_articles: ["deutschlandticket-2027-price-consent", "db-2027-timetable-family-ticket", "kindergeld-auszahlungstermine-2027", "minijob-grenze-2027", "tax-refund-2022-deadline-december-2026", "japan-germany-social-security-pension", "eu-blue-card-germany", "rundfunkbeitrag-guide"]
 official_sources:
@@ -54,6 +54,7 @@ official_sources:
   - title: "連邦議会資料管理システム：社会保険計算値令2027（BR-Drs 576/26）"
     url: "https://dip.bundestag.de/vorgang/verordnung-%C3%BCber-ma%C3%9Fgebende-rechengr%C3%B6%C3%9Fen-der-sozialversicherung-f%C3%BCr-2027-sozialversicherungsrechengr%C3%B6%C3%9Fen-verordnung-2027/340097"
 
+image_url: "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
 ---
 
 # 【2027年1月から】ドイツで何が変わる？ 最低賃金・ドイツチケット・社会保険・児童手当まとめ

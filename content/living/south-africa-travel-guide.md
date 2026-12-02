@@ -15,8 +15,8 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/south-africa-travel-guide/"
 image: "/assets/images/living/south-africa-editorial-097.webp"
 image_alt: "青い湾の向こうにそびえる岩山"
-image_caption: "ケープ半島の湾と山並み（撮影地点の詳細は未確認）｜J-Connect編集部撮影"
-related_articles: ["namibia-travel-guide", "tanzania-travel-guide", "duesseldorf-weekend-trips"]
+image_caption: "ケープ半島の湾と山並み｜J-Connect編集部撮影"
+related_articles: ["namibia-travel-guide", "tanzania-travel-guide", "duesseldorf-weekend-trips", "lesotho-travel-guide", "botswana-travel-guide", "zimbabwe-travel-guide"]
 official_sources:
   - title: "日本外務省（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_122.html"
@@ -52,7 +52,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/south-africa-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/south-africa-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 最初に知っておきたい安全上の条件
 
@@ -74,19 +74,19 @@ official_sources:
 
 ロベン島は、政治犯の収容施設などを通じて、人種隔離政策と民主化の歴史を学ぶ場所です。美しい港の風景と同じ旅の中で、社会の背景を理解する時間を設けると南アフリカの見え方が変わります。訪問可否・船便・見学条件は運営者の当日案内を確認してください。[ロベン島](https://www.google.com/maps/search/?api=1&query=Robben+Island)
 
-![低い草むらから顔を出す2羽のペンギン](/assets/images/living/south-africa-editorial-003.webp "南アフリカで撮影したペンギン（写真に2013年9月18日の表示）（撮影：J-Connect編集部）")
+![低い草むらから顔を出す2羽のペンギン](/assets/images/living/south-africa-editorial-003.webp "南アフリカで撮影したペンギン（2013年撮影）（撮影：J-Connect編集部）")
 
-![岬の展望地点から見下ろす海岸と白波](/assets/images/living/south-africa-editorial-008.webp "ケープ半島の海岸風景（写真に2013年9月18日の表示）（撮影：J-Connect編集部）")
+![岬の展望地点から見下ろす海岸と白波](/assets/images/living/south-africa-editorial-008.webp "ケープ半島の海岸風景（2013年撮影）（撮影：J-Connect編集部）")
 
-![ケープ・ポイントと緯度経度を示す木製看板](/assets/images/living/south-africa-editorial-065.webp "ケープ・ポイントの案内看板。撮影当時の記録（撮影：J-Connect編集部）")
+![ケープ・ポイントと緯度経度を示す木製看板](/assets/images/living/south-africa-editorial-065.webp "ケープ・ポイントの案内看板（撮影：J-Connect編集部）")
 
 ![海へ突き出した岩の岬と打ち寄せる白波](/assets/images/living/south-africa-editorial-068.webp "ケープ・ポイント周辺の岩の海岸（撮影：J-Connect編集部）")
 
-![砂浜に集まるペンギンと青い海](/assets/images/living/south-africa-editorial-083.webp "南アフリカの海岸で撮影したペンギン（ビーチ名は未確認）（撮影：J-Connect編集部）")
+![砂浜に集まるペンギンと青い海](/assets/images/living/south-africa-editorial-083.webp "南アフリカの海岸で撮影したペンギン（撮影：J-Connect編集部）")
 
-![砂浜に多数集まった白黒のペンギン](/assets/images/living/south-africa-editorial-088.webp "南アフリカで撮影したペンギンの群れ（撮影地点の詳細は未確認）（撮影：J-Connect編集部）")
+![砂浜に多数集まった白黒のペンギン](/assets/images/living/south-africa-editorial-088.webp "南アフリカで撮影したペンギンの群れ（撮影：J-Connect編集部）")
 
-![山を背にした港に並ぶ帆船とボート](/assets/images/living/south-africa-editorial-101.webp "ケープ半島で撮影した港の風景（港名は未確認）（撮影：J-Connect編集部）")
+![山を背にした港に並ぶ帆船とボート](/assets/images/living/south-africa-editorial-101.webp "ケープ半島で撮影した港の風景（撮影：J-Connect編集部）")
 
 ![港の水面と停泊船、その背後の街並み](/assets/images/living/south-africa-editorial-123.webp "ケープタウンのウォーターフロントの過去の景観（撮影：J-Connect編集部）")
 
@@ -110,7 +110,7 @@ SANParksは4〜9月を乾季として案内し、植生が薄くなり水場に�
 
 ドイツとは貿易、企業進出、職業教育、エネルギー転換などで関係が深く、文化面ではゲーテ・インスティトゥートや大学間の交流があります。ドイツ在住者には、旅先を自然観光だけでなく、日常で目にする製品やエネルギー政策とのつながりから理解できる国でもあります。
 
-![ショーケースに並ぶ小さなロールケーキと菓子](/assets/images/living/south-africa-editorial-111.webp "南アフリカの店頭で撮影した菓子。特定の郷土菓子とは断定していません（撮影：J-Connect編集部）")
+![ショーケースに並ぶ小さなロールケーキと菓子](/assets/images/living/south-africa-editorial-111.webp "南アフリカの店頭に並ぶ菓子（撮影：J-Connect編集部）")
 
 ## 8日と14日のモデルコース
 
@@ -125,9 +125,9 @@ SANParksは4〜9月を乾季として案内し、植生が薄くなり水場に�
 
 費用はサファリの泊数で大きく変わります。仮に2人・7泊で航空券1人900€、1室100€×7泊、食事1人35€×8日、車・燃料・見学500€を置くと計3,560€です。これは相場ではなく予算表の作例で、サファリロッジ、国内便、保険、NRWから空港までの交通は別に見積もります。
 
-![芝生の上でピンク色の花を咲かせる木](/assets/images/living/south-africa-editorial-025.webp "南アフリカで撮影した花木（植物名・庭園名は未確認）（撮影：J-Connect編集部）")
+![芝生の上でピンク色の花を咲かせる木](/assets/images/living/south-africa-editorial-025.webp "南アフリカで撮影した花木（撮影：J-Connect編集部）")
 
-![星形の薄紫色の花が密集して咲く枝](/assets/images/living/south-africa-editorial-028.webp "南アフリカで撮影した紫色の花（植物名は未確認）（撮影：J-Connect編集部）")
+![星形の薄紫色の花が密集して咲く枝](/assets/images/living/south-africa-editorial-028.webp "南アフリカで撮影した紫色の花（撮影：J-Connect編集部）")
 
 ![橙色と青紫色の花弁が伸びる極楽鳥花](/assets/images/living/south-africa-editorial-080.webp "南アフリカで撮影したストレリチアの花（撮影：J-Connect編集部）")
 
@@ -138,8 +138,6 @@ SANParksは4〜9月を乾季として案内し、植生が薄くなり水場に�
 2026年7月1日からは、南アフリカへの入国・出国時にオンライン旅行者税関申告が必要です。SARSの案内では出発前24時間以内に提出し、乗継がある場合は南アフリカへ直行する最終区間の出発前24時間以内が基準です。子どもを含め全員が対象ですが、指定トランジット区域から出ない通過客は除外されます。確認書を携帯してください。接続障害などで事前提出できない場合は国境で係員の支援を受けられ、未提出だけで入出国を拒否される制度ではありません。
 
 ## 写真で見る風景と暮らし
-
-写真は撮影当時の記録です。詳細な場所を確認できないものはキャプションに明記しています。
 
 ![整えられた庭園の先に広がる都市の建物](/assets/images/living/south-africa-editorial-016.webp "プレトリアの庭園と市街地の景観（撮影：J-Connect編集部）")
 

@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/morocco-travel-guide/"
 image: "/assets/images/living/morocco-editorial-018.webp"
 image_alt: "丘の斜面に重なる土色の城塞集落"
-image_caption: "アイット・ベン・ハドゥの集落を望む景観｜J-Connect編集部撮影"
+image_caption: "アイット・ベン・ハドゥの集落を望む景観（2024年撮影）｜J-Connect編集部撮影"
 related_articles: ["egypt-travel-guide", "turkey-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
   - title: "日本外務省（2026年12月2日確認）"
@@ -46,7 +46,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/morocco-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/morocco-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## ドイツからの便と空港
 
@@ -72,17 +72,17 @@ official_sources:
 
 ドイツ外務省はアルジェリア国境周辺と西サハラへの旅行を強く控えるよう案内し、山岳・砂漠の活動には登録された土地勘のあるガイドとグループを勧めています。自由な単独オフロード走行は旅程に含めません。冬の山越え、雨による道路状況、朝晩の寒暖差も確認します。
 
-![乾燥した山々と斜面を曲がる舗装道路](/assets/images/living/morocco-editorial-014.webp "モロッコの山岳道路（峠名は未確認）（撮影：J-Connect編集部）")
+![乾燥した山々と斜面を曲がる舗装道路](/assets/images/living/morocco-editorial-014.webp "モロッコの山岳道路（2024年撮影）（撮影：J-Connect編集部）")
 
-![川と橋の向こうに広がる土色の家並み](/assets/images/living/morocco-editorial-023.webp "アイット・ベン・ハドゥ周辺の川と集落（撮影：J-Connect編集部）")
+![川と橋の向こうに広がる土色の家並み](/assets/images/living/morocco-editorial-023.webp "アイット・ベン・ハドゥ周辺の川と集落（2024年撮影）（撮影：J-Connect編集部）")
 
-![赤い岩山の麓に広がるヤシの緑](/assets/images/living/morocco-editorial-031.webp "モロッコの岩山とヤシ林（峡谷名は未確認）（撮影：J-Connect編集部）")
+![赤い岩山の麓に広がるヤシの緑](/assets/images/living/morocco-editorial-031.webp "モロッコの岩山とヤシ林（2024年撮影）（撮影：J-Connect編集部）")
 
-![青空の下に波打つ砂丘と車輪の跡](/assets/images/living/morocco-editorial-035.webp "モロッコの砂丘の風景（砂丘名は未確認）（撮影：J-Connect編集部）")
+![青空の下に波打つ砂丘と車輪の跡](/assets/images/living/morocco-editorial-035.webp "モロッコの砂丘の風景（2024年撮影）（撮影：J-Connect編集部）")
 
-![斜光に照らされた砂丘の尾根と足跡](/assets/images/living/morocco-editorial-067.webp "夕方の砂丘の尾根。モロッコで撮影（撮影：J-Connect編集部）")
+![斜光に照らされた砂丘の尾根と足跡](/assets/images/living/morocco-editorial-067.webp "夕方の砂丘の尾根。モロッコで撮影（2024年撮影）（撮影：J-Connect編集部）")
 
-![夕日に染まる砂丘と遠くまで続く砂漠](/assets/images/living/morocco-editorial-077.webp "モロッコの砂丘から見た夕景（地点未確認）（撮影：J-Connect編集部）")
+![夕日に染まる砂丘と遠くまで続く砂漠](/assets/images/living/morocco-editorial-077.webp "モロッコの砂丘から見た夕景（2024年撮影）（撮影：J-Connect編集部）")
 
 ## 食文化を旅のテーマにする
 
@@ -90,11 +90,11 @@ official_sources:
 
 料理名が同じでも内容は店によって違うので、ナッツ、乳製品、卵、肉の種類は注文時に確認します。メニューに写真がなくても、具材と調理法を一つずつ尋ねる方が、自分に合う食事を選びやすくなります。
 
-![魚料理と肉・野菜の串焼きを盛った皿](/assets/images/living/morocco-editorial-011.webp "モロッコで撮影した魚料理と串焼きの食卓（撮影：J-Connect編集部）")
+![魚料理と肉・野菜の串焼きを盛った皿](/assets/images/living/morocco-editorial-011.webp "モロッコで撮影した魚料理と串焼きの食卓（2024年撮影）（撮影：J-Connect編集部）")
 
-![トマト色のソースと卵が入った土鍋料理](/assets/images/living/morocco-editorial-017.webp "モロッコで撮影したタジン鍋の料理。具材の詳細は未確認（撮影：J-Connect編集部）")
+![トマト色のソースと卵が入った土鍋料理](/assets/images/living/morocco-editorial-017.webp "モロッコで撮影したタジン鍋の料理（2024年撮影）（撮影：J-Connect編集部）")
 
-![鶏肉とレモンを盛ったタジン鍋](/assets/images/living/morocco-editorial-030.webp "モロッコで撮影した鶏肉のタジン料理（撮影：J-Connect編集部）")
+![鶏肉とレモンを盛ったタジン鍋](/assets/images/living/morocco-editorial-030.webp "モロッコで撮影した鶏肉のタジン料理（2024年撮影）（撮影：J-Connect編集部）")
 
 ## 日数・季節・鉄道と予算
 
@@ -108,7 +108,7 @@ official_sources:
 
 2人・5泊の予算作例として、航空券1人300€、1室90€×5泊、食事1人25€×6日、移動・入場250€を置くと計1,600€です。実売価格の平均ではありません。砂漠ツアー、空港送迎、ガイド、保険は契約内容に応じて追加し、現地払いと前払いを分けて管理しましょう。
 
-![夜の川沿いに続く街灯と遊歩道](/assets/images/living/morocco-editorial-137.webp "モロッコの水辺の夕景（都市・撮影地点は未確認）（撮影：J-Connect編集部）")
+![夜の川沿いに続く街灯と遊歩道](/assets/images/living/morocco-editorial-137.webp "モロッコの水辺の夕景（2024年撮影）（撮影：J-Connect編集部）")
 
 ## 入国条件とドイツとの関係
 
@@ -118,11 +118,9 @@ official_sources:
 
 ## 写真で見る風景と暮らし
 
-写真は撮影当時の記録です。詳細な場所を確認できないものはキャプションに明記しています。
+![コウノトリが巣を構える装飾的な塔](/assets/images/living/morocco-editorial-108.webp "モロッコで撮影した塔とコウノトリ（2024年撮影）（撮影：J-Connect編集部）")
 
-![コウノトリが巣を構える装飾的な塔](/assets/images/living/morocco-editorial-108.webp "モロッコで撮影した塔とコウノトリ（遺跡名は未確認）（撮影：J-Connect編集部）")
-
-![木々に囲まれた石積みの遺跡](/assets/images/living/morocco-editorial-120.webp "モロッコで撮影した遺跡の石積み（遺跡名は未確認）（撮影：J-Connect編集部）")
+![木々に囲まれた石積みの遺跡](/assets/images/living/morocco-editorial-120.webp "モロッコで撮影した遺跡の石積み（2024年撮影）（撮影：J-Connect編集部）")
 
 ## 公式情報・確認日
 

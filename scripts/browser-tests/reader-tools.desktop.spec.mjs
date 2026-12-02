@@ -93,6 +93,8 @@ test('header bookmark menu and My J-Connect find saved articles by category or k
   await page.getByLabel('カテゴリで絞り込み').selectOption('生活・手続き');
   await expect(page.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(2);
   await page.setViewportSize({ width: 360, height: 800 });
+  expect(await page.locator('.site-header .header-actions').evaluate(el => el.getBoundingClientRect().right)).toBeLessThanOrEqual(352);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
   await trigger.click();
   await expect(panel).toBeVisible();
   const bounds = await panel.boundingBox();

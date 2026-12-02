@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse, serialize } from 'parse5';
+import { buildEnglishScripts, englishScriptUrl } from './english-ui.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const catalogDir = path.join(root, 'content/english');
@@ -30,7 +31,8 @@ function englishUrl(value) {
   return value.startsWith('/') ? url.pathname + url.search + url.hash : url.href;
 }
 
-function render(source, catalog, missing) {
+function render(source, catalog, missing, home) {
+  const listingLabels = {};
   const tree = parse(source);
   function translate(text) {
     const key = text.trim();
@@ -59,9 +61,11 @@ function render(source, catalog, missing) {
     return value;
   }
 
-  function visit(node) {
+  function visit(node, live = false) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
     if (node.tagName === 'script') {
+      const src = attr('src');
+      if (src) src.value = englishScriptUrl(src.value);
       if (attr('type')?.value === 'application/ld+json') {
         const text = node.childNodes[0];
         text.value = JSON.stringify(schema(JSON.parse(text.value))).replaceAll('<', '\\u003c');
@@ -69,10 +73,16 @@ function render(source, catalog, missing) {
       return;
     }
     if (node.tagName === 'style') return;
-    if (node.nodeName === '#text') node.value = translate(node.value);
+    live ||= ['homeCommunityMini', 'homeCommunityCards', 'homeJobsMini', 'homeJobsCards'].includes(attr('id')?.value);
+    function copy(value) {
+      const translated = translate(value);
+      if (live && translated !== value) listingLabels[value.trim()] = translated.trim();
+      return translated;
+    }
+    if (node.nodeName === '#text') node.value = copy(node.value);
     const isSwitch = attr('data-edition') !== undefined;
     for (const item of node.attrs || []) {
-      if (attributes.has(item.name)) item.value = translate(item.value);
+      if (attributes.has(item.name)) item.value = copy(item.value);
       if (['href', 'action', 'data-share-url'].includes(item.name) && !isSwitch && !attr('hreflang')) item.value = englishUrl(item.value);
       if (node.tagName === 'html' && item.name === 'lang') item.value = 'en';
       if (node.tagName === 'meta' && item.name === 'content') {
@@ -83,14 +93,20 @@ function render(source, catalog, missing) {
     }
     if (isSwitch) {
       attr('href').value = attr('href').value.replace('/germany/en/', '/germany/ja/');
-      attr('lang').value = attr('hreflang').value = 'ja';
+      attr('lang').value = 'ja';
       node.childNodes[0].value = '日本語';
       return;
     }
-    for (const child of node.childNodes || []) visit(child);
+    for (const child of node.childNodes || []) visit(child, live);
   }
   visit(tree);
-  return serialize(tree) + '\n';
+  let html = serialize(tree);
+  if (home) {
+    Object.assign(listingLabels, readCatalog('../english-ui/home-listing-states'));
+    const data = JSON.stringify({labels: listingLabels, routes: [...routes]}).replaceAll('<', '\\u003c');
+    html = html.replace('</body>', () => `<script type="application/json" id="edition-listing-labels">${data}</script>\n<script src="/assets/js/english-home-listings.js" defer></script>\n</body>`);
+  }
+  return html + '\n';
 }
 
 const catalogs = walk(catalogDir).filter(f => f.endsWith('.json') && f !== path.join(catalogDir, 'shared.json'));
@@ -102,6 +118,7 @@ for (const file of catalogs) {
 // Inventory is also usable against the final Pages artifact, including generated detail routes.
 const inventory = process.argv.includes('--inventory');
 const fullCoverage = process.argv.includes('--check-coverage');
+if (!inventory && !fullCoverage && !process.argv.includes('--missing')) buildEnglishScripts(root, englishUrl);
 const sourceRoot = process.argv.includes('--site-dir')
   ? path.resolve(process.argv[process.argv.indexOf('--site-dir') + 1]) : root;
 const expected = walk(path.join(sourceRoot, 'germany/ja')).filter(file => file.endsWith('/index.html'))
@@ -118,7 +135,7 @@ for (const route of (inventory ? expected : routes)) {
   const key = route.slice('/germany/ja/'.length, -1) || 'index';
   const missing = new Set();
   const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
-  const result = render(source, routes.has(route) ? readCatalog(key) : {}, missing);
+  const result = render(source, routes.has(route) ? readCatalog(key) : {}, missing, key === 'index');
   if (inventory) {
     console.log(JSON.stringify({key, missing: [...missing]}));
     continue;

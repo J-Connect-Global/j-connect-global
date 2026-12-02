@@ -19,9 +19,7 @@ const oldHomeMarkers = [
   '今日のフレーズ',
   '毎日のフレーズ',
   'languageSelect',
-  '/en/',
   '/de/',
-  '/germany/en/',
   '/germany/de/',
 ];
 
@@ -95,6 +93,10 @@ function validateHomeMarkers(html, label) {
     if (html.includes(staleLanguageUi)) {
       fail(`${label} contains language switcher UI in the Japanese-only site: ${staleLanguageUi}`);
     }
+  }
+
+  if (!/<a\b[^>]*data-edition[^>]*href="\/germany\/en\/"[^>]*>English<\/a>/.test(html)) {
+    fail(`${label} is missing the English home edition link.`);
   }
 
   for (const issue of homeEditorialProblems(html, label)) fail(issue);

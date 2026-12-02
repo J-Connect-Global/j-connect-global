@@ -335,16 +335,3 @@ body.portal3-home .page-footer .footer-links a:hover{
   .footer-logo{height:52px}
   .page-footer .footer-links .footer-group:last-child{grid-column:1 / -1}
 }
-
-body .site-header .edition-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding-inline: .4rem;
-  color: var(--header-text);
-  font-size: .875rem;
-  font-weight: 650;
-  white-space: nowrap;
-  text-underline-offset: .2em;
-}

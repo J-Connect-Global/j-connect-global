@@ -198,12 +198,6 @@ window.JCONNECT_THEME = (function () {
 document.addEventListener("DOMContentLoaded", () => {
   window.JCONNECT_THEME?.init();
 
-  const s = document.getElementById("languageSelect");
-  if (s) {
-    s.addEventListener("change", (e) => {
-      if (e.target.value) location.href = e.target.value;
-    });
-  }
   document.querySelectorAll("img[data-fallback-src]").forEach((img) => {
     window.JCONNECT_IMAGE_FALLBACK?.applyFallbackImage(img);
   });

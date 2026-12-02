@@ -64,6 +64,10 @@ function applyCanonicalLayout(html, url, page) {
   next = ensureMainScript(next);
   next = isHomeRoute ? removeHomePerformanceDependencies(next) : ensureSocialShareScript(next);
   next = ensureChatWidgetScript(next);
+  const editionAssets = '  <link rel="stylesheet" href="/assets/css/edition-link.css">\n  <script defer src="/assets/js/edition-link.js"></script>\n';
+  next = next.replace(/^[ \t]*<link rel="stylesheet" href="\/assets\/css\/edition-link\.css">[ \t]*\n/gm, '');
+  next = next.replace(/^[ \t]*<script defer src="\/assets\/js\/edition-link\.js"><\/script>[ \t]*\n/gm, '');
+  if (next.includes(' data-edition href=')) next = next.replace('</head>', editionAssets + '</head>');
   return next;
 }
 
@@ -560,7 +564,7 @@ function renderHeader(activeType, currentUrl) {
   return fillTemplate(readLayoutTemplate('ja-header'), {
     ...identityTemplateValues(),
     edition_link: fs.existsSync(path.join(root, 'content/english', (currentUrl.slice(PRIMARY_JA_PATH.length).replace(/\/$/, '') || 'index') + '.json'))
-      ? '\n      <a class="edition-link" data-edition href="' + escapeAttribute(currentUrl.replace('/ja/', '/en/')) + '" lang="en" hreflang="en">English</a>' : '',
+      ? '\n      <a class="edition-link" data-edition href="' + escapeAttribute(currentUrl.replace('/ja/', '/en/')) + '" lang="en">English</a>' : '',
     active_home: active('home'),
     active_about: active('about'),
     active_community: active('community'),

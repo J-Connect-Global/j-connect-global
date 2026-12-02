@@ -1,0 +1,53 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { parse } from 'acorn';
+
+const root = new URL('../', import.meta.url);
+const assets = JSON.parse(fs.readFileSync(new URL('content/english-ui/scripts.json', root), 'utf8'));
+const labels = JSON.parse(fs.readFileSync(new URL('content/english-ui/labels.json', root), 'utf8'));
+const published = new Set(assets.map(name => '/assets/js/' + name));
+
+export function englishScriptUrl(url) {
+  const [pathname] = url.split('?');
+  return published.has(pathname) ? url.replace('/assets/js/', '/assets/js/en/') : url;
+}
+
+// Only string literals are replaced. JavaScript expressions, regular expressions and user input remain intact.
+export function localizeScript(source, translate) {
+  const tree = parse(source, { ecmaVersion: 'latest', allowReturnOutsideFunction: true });
+  const edits = [];
+  function visit(node) {
+    if (!node || typeof node !== 'object') return;
+    if (node.type === 'Literal' && typeof node.value === 'string') {
+      const replacement = translate(englishScriptUrl(node.value));
+      if (replacement !== node.value) edits.push([node.start, node.end, JSON.stringify(replacement).replaceAll('<', '\\u003c')]);
+    } else {
+      for (const child of Object.values(node)) {
+        if (Array.isArray(child)) child.forEach(visit);
+        else if (child && typeof child === 'object') visit(child);
+      }
+    }
+  }
+  visit(tree);
+  for (const [start, end, value] of edits.reverse()) source = source.slice(0, start) + value + source.slice(end);
+  return source;
+}
+
+export function buildEnglishScripts(output, rewriteUrl, inventory = false) {
+  const missing = new Set();
+  for (const name of assets) {
+    const source = fs.readFileSync(new URL('assets/js/' + name, root), 'utf8');
+    const result = localizeScript(source, value => {
+      if (Object.hasOwn(labels, value)) return labels[value];
+      if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(value)) missing.add(value);
+      return rewriteUrl(value);
+    });
+    if (!inventory && !missing.size) {
+      const file = path.join(output, 'assets/js/en', name);
+      fs.mkdirSync(path.dirname(file), {recursive: true});
+      fs.writeFileSync(file, result);
+    }
+  }
+  if (inventory) return [...missing];
+  if (missing.size) throw new Error('Untranslated script labels: ' + JSON.stringify([...missing]));
+}

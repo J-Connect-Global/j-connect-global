@@ -31,3 +31,16 @@ test('a shared English article opens in a fresh browser and switches back to the
     await recipient.close();
   }
 });
+
+test('English Home keeps refreshed public cards in English and the mobile menu within the viewport', async ({ page }) => {
+  await page.goto('/germany/en/');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.locator('#homeJobsMini')).toContainText('Accounting assistant');
+  await expect(page.locator('#homeCommunityMini')).toContainText('Partner wanted');
+  const menu = page.locator('.site-header .header-category-trigger');
+  await expect(menu).toBeInViewport({ratio: 1});
+  await menu.click();
+  await page.locator('.category-dropdown').getByRole('link', {name:'About J-Connect'}).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/en/about/');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

@@ -442,7 +442,7 @@ function validateProductionFixPage(url, html, rel) {
   if (normalizedUrl.startsWith('/germany/ja/') && languageTriggerCount !== 0) {
     problems.push(`${rel} exposes a language switcher while only Japanese is active.`);
   }
-  if (normalizedUrl.startsWith('/germany/ja/') && /<link\b[^>]*hreflang=["'](?:en|de)["']/i.test(html)) {
+  if (normalizedUrl.startsWith('/germany/ja/') && /hreflang=["'](?:en|de)["']/i.test(html)) {
     problems.push(`${rel} exposes inactive English/German hreflang alternates.`);
   }
 

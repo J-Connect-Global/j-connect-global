@@ -62,7 +62,19 @@ DHLは、国際小包をオンラインで送料支払いした場合、電子�
 
 根拠：[Deutsche Postのクリスマス案内](https://www.deutschepost.de/de/w/weihnachtspost.html)、[DHLのクリスマス案内](https://www.dhl.de/de/privatkunden/kampagnenseiten/weihnachten.html)（2026年11月25日確認）。
 
-![ドイツから日本へ、手紙・はがきは11月25日、小包は11月26日、Expressは12月18日が2026年の最終差出日であることを示したカレンダー図](/assets/images/living/seo/japan-post-deadlines-2026.svg "図解：J-Connect。根拠：Deutsche Post・DHLの2026年クリスマス最終差出日（ヨーロッパ以外あて）。2026年11月18日確認。")
+:::article-info
+**ドイツ→日本　クリスマスの最終差出日 2026**
+
+- 日本は「ヨーロッパ以外」の区分。オンライン支払いの小包は1〜2日遅くても可
+- **手紙・はがき** — 11/25 ／ 水曜日 ／ クリスマスカード
+- **小包** — 11/26 ／ 木曜日 ／ Päckchen・Paket
+- **Express** — 12/18 ／ 金曜日 ／ 各窓口の締め時刻まで
+- 目安であり配達日の保証ではありません。元日着の別締切は公表されていません。
+
+整理：J-Connect  ｜  根拠：Deutsche Post・DHL  ｜  2026-11-01
+
+整理：J-Connect。根拠：Deutsche Post・DHLの2026年クリスマス最終差出日（ヨーロッパ以外あて）。2026年11月18日確認。
+:::
 
 年末に自分で日本へ持ち帰る予定なら、[一時帰国向けのドイツ土産7選](/germany/ja/living/germany-souvenirs-for-japan/)で、配る人数に合う品と、空港・日本到着時の注意点を確認できます。
 

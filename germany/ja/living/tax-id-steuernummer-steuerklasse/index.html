@@ -53,6 +53,7 @@
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/article-info.css">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -214,10 +215,24 @@
             </div>
           </div>
           <p>一つ目は「誰か」、二つ目は「どの税務案件か」、三つ目は「給与から今いくら差し引くか」を表します。三つ目は番号ではなく分類で、最終的な一年分の所得税率を決めるものではありません。</p>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/living/tax-number-map.svg" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く"><img src="/assets/images/living/tax-number-map.svg" alt="個人の税務識別番号、税務署の管理番号、給与税区分を役割で区別する図" width="820" height="420" loading="lazy" decoding="async"></a>
-            <figcaption>個人、税務署の案件、給与計算という三つの役割で分ける</figcaption>
-          </figure>
+          <div class="article-info-block">
+            <p><strong>3つの税務用語</strong></p>
+            <p>会社から番号を求められたら、まずSteuer-IDか確認。</p>
+            <div class="jc-table-region">
+              <p class="jc-table-scroll-hint" id="tax-id-steuernummer-steuerklasse-table-2-scroll-hint">この表は横にスクロールできます。表にフォーカスした後、左右の矢印キーでも内容を確認できます。</p>
+              <div class="jc-table-wrap" role="region" aria-label="記事内の情報表（横スクロール可能）" aria-describedby="tax-id-steuernummer-steuerklasse-table-2-scroll-hint" tabindex="0">
+                <table class="jc-info-table" role="table">
+                  <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">用語</th><th role="columnheader" scope="col">意味・用途</th></tr></thead>
+                  <tbody role="rowgroup">
+                    <tr role="row"><td role="cell" data-label="用語">Tax ID / IdNr</td><td role="cell" data-label="意味・用途">個人を識別する11桁。原則生涯同じで、勤務先へ提出。</td></tr>
+                    <tr role="row"><td role="cell" data-label="用語">Steuernummer</td><td role="cell" data-label="意味・用途">税務署の案件番号。申告・事業で使用し、変更されることがある。</td></tr>
+                    <tr role="row"><td role="cell" data-label="用語">Steuerklasse</td><td role="cell" data-label="意味・用途">給与税の計算区分。結婚・副業等で変化し、最終税額そのものではない。</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <p>個人、税務署の案件、給与計算という三つの役割で分ける</p>
+          </div>
           <h2 id="個人の税務識別番号">個人の税務識別番号</h2>
           <p>個人の税務識別番号は十一桁で、原則として一生変わりません。引っ越し、結婚、転職、出国後の再入国があっても同じ番号を使います。ドイツで出生した子どもにも付与されます。</p>
           <p>ドイツへ移住した人は、住民登録の情報を基に連邦中央税務庁から通知が郵送されます。発行のために通常は別の申請をする必要はありません。勤務先の給与計算、確定申告、児童手当、銀行の税務確認などで使います。</p>
@@ -226,8 +241,8 @@
           <p>通知を紛失した場合は、過去の給与税証明や税額決定通知を確認します。見つからなければ、連邦中央税務庁のオンライン手続きで再通知を依頼できます。個人情報保護のため、番号は登録住所へ郵送され、通常は電話やメールだけでは教えてもらえません。</p>
           <h3 id="未着-紛失-給与計算を急ぐ場合の確認先">未着・紛失・給与計算を急ぐ場合の確認先</h3>
           <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="tax-id-steuernummer-steuerklasse-table-2-scroll-hint">この表は横にスクロールできます。表にフォーカスした後、左右の矢印キーでも内容を確認できます。</p>
-            <div class="jc-table-wrap" role="region" aria-label="記事内の情報表（横スクロール可能）" aria-describedby="tax-id-steuernummer-steuerklasse-table-2-scroll-hint" tabindex="0">
+            <p class="jc-table-scroll-hint" id="tax-id-steuernummer-steuerklasse-table-3-scroll-hint">この表は横にスクロールできます。表にフォーカスした後、左右の矢印キーでも内容を確認できます。</p>
+            <div class="jc-table-wrap" role="region" aria-label="記事内の情報表（横スクロール可能）" aria-describedby="tax-id-steuernummer-steuerklasse-table-3-scroll-hint" tabindex="0">
               <table class="jc-info-table" role="table">
                 <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">状況</th><th role="columnheader" scope="col">先に確認すること</th><th role="columnheader" scope="col">連絡・提出先</th></tr></thead>
                 <tbody role="rowgroup">
@@ -250,8 +265,8 @@
           <h2 id="給与税区分は-毎月の前払い方法">給与税区分は「毎月の前払い方法」</h2>
           <p>給与税区分は、毎月の給与から差し引く所得税の計算に使います。一年間の本当の所得税は、総所得、控除、家族状況などを基に決まるため、区分を変えただけで世帯の最終税額が必ず減るわけではありません。</p>
           <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="tax-id-steuernummer-steuerklasse-table-3-scroll-hint">この表は横にスクロールできます。表にフォーカスした後、左右の矢印キーでも内容を確認できます。</p>
-            <div class="jc-table-wrap" role="region" aria-label="記事内の情報表（横スクロール可能）" aria-describedby="tax-id-steuernummer-steuerklasse-table-3-scroll-hint" tabindex="0">
+            <p class="jc-table-scroll-hint" id="tax-id-steuernummer-steuerklasse-table-4-scroll-hint">この表は横にスクロールできます。表にフォーカスした後、左右の矢印キーでも内容を確認できます。</p>
+            <div class="jc-table-wrap" role="region" aria-label="記事内の情報表（横スクロール可能）" aria-describedby="tax-id-steuernummer-steuerklasse-table-4-scroll-hint" tabindex="0">
               <table class="jc-info-table" role="table">
                 <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">区分</th><th role="columnheader" scope="col">一般的な対象</th></tr></thead>
                 <tbody role="rowgroup">

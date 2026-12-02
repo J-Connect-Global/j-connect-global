@@ -115,7 +115,14 @@ official_sources:
 
 すでに泳げてクロールを習いたい方には、同クラブの成人技術講座があります。4〜7週間の少人数コースで、会員・一般とも各期開始の6週間前から専用フォームで登録します。事前の待機名簿はありません。料金とプールは選んだ回の表示を確認してください。[クロール講座の募集フォーム](https://www.tv-ratingen.de/de/sportarten/wassersport/schwimmen/kraul-kurs-fuer-erwachsene/)
 
-![成人水泳の予約開始時期の例。ラーティンゲンのクロールは開始6週間前、市営プールの初心者コースは4週間前。](/assets/images/living/nrw-hobbies-swim-booking.svg "両運営団体の案内をもとにJ-Connect編集部作図。")
+:::article-info
+**水泳の予約はいつから？**
+
+- **ラーティンゲン｜成人クロール** — 開始の6週間前 ／ クラブ公式サイトのフォームで登録
+- **デュッセルドルフ｜初心者水泳** — 開始の4週間前 ／ 希望のプールのオンラインショップで予約
+
+両運営団体の案内をもとにJ-Connect編集部作図。
+:::
 
 **Fijnwerk tonstudio**（Oberstraße 56, 40878 Ratingen）では、手で粘土から器を形づくる体験ができます。3時間99ユーロに粘土2kg、道具と2回の焼成を含みます。自分で色釉をかける追加回は20ユーロ。作品を持ち帰れるのは約6週間後で、遠方なら有料配送も選べます。予約ページで日時を選択。車なら工房が案内するParkhaus Arkadenhofから徒歩約2分です。[体験内容・日程・予約](https://www.fijnwerk.de/products/schnupper-topeferkurs-ratingen) ／ [工房へのアクセス](https://www.fijnwerk.de/pages/toepferstudio-ratingen)
 
@@ -129,7 +136,14 @@ official_sources:
 
 **料理**の例は2027年1月12日18時〜21時45分の南仏風ベジタリアン料理（262G622303）。RomaNEumの調理室E.19で4品を作ります。44.25ユーロに食材費18ユーロが含まれます。エプロン、まな板、ふきん、飲み物、持ち帰り容器などを用意。満席なら待機登録か、料理一覧から別の日を選べます。[南仏料理の募集ページ](https://www.vhs-neuss.de/kochkurse/kurs/Franzoesische-Kueche-Vegetarische-Gerichte-aus-dem-Sueden/262G622303) ／ [次の料理講座を探す](https://www.vhs-neuss.de/kochkurse)
 
-![ノイス市民大学の料金表示の例。南仏料理は食材費込み、卵テンペラ絵画は材料費を現地で別払い。](/assets/images/living/nrw-hobbies-course-costs.svg "両講座の募集要項をもとにJ-Connect編集部作図。")
+:::article-info
+**材料費は料金に含まれる？**
+
+- **ノイス｜南仏料理・全1回** — 44.25 € ／ 食材費18 €を含む
+- **ノイス｜卵テンペラ絵画・全5回** — 105 € ＋ 材料費20 € ／ 材料費は当日支払い。紙・キャンバス等は持参
+
+両講座の募集要項をもとにJ-Connect編集部作図。
+:::
 
 ノイスで経路検索をするときは、料理なら市中心部のRomaNEum、洋裁ならGymnasium Norfと、**講座に記載された会場（Kursort）**を指定しましょう。夜の洋裁なら、ミシンを持って21時30分以降に帰れる経路かどうかも判断材料になります。[ラインバーンの経路検索](https://www.rheinbahn.de/fahrplan)
 

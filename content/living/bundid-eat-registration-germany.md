@@ -67,7 +67,19 @@ BundIDは、ドイツの行政オンライン申請で本人確認や役所か�
 
 ![スマートフォンと電子滞在許可証のカードをNFCで読み取り、行政サービスへ本人確認する仕組み](/assets/images/living/bundid-eat-registration-germany.svg "J-Connectのオリジナル図解。実際の身分証や行政画面を再現したものではありません。")
 
-![電子滞在許可証、6桁PIN、NFC端末、BundIDアカウントの4段階を示す図](/assets/images/living/bundid-eat-registration-germany-flow.svg "登録前に確認する4つの要素を示すJ-Connectのオリジナル図解。")
+:::article-info
+**BundID登録前の4ステップ**
+
+電子滞在許可証を使用する場合
+
+- **1. eATを準備** — 有効なカード ／ を用意
+- **2. PINを確認** — オンライン機能 ／ と6桁PIN
+- **3. アプリと端末** — AusweisApp ／ NFCまたは読取機
+- **4. BundIDを登録** — オンライン身分証 ／ を選ぶ
+- PINを忘れた場合は推測せず担当窓口へ。公式情報：BundID・AusweisApp
+
+登録前に確認する4つの要素を示すJ-Connectのオリジナル整理。
+:::
 
 ## BundIDでできること
 

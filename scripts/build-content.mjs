@@ -393,7 +393,7 @@ ${indent(ogMeta, 2)}
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
-  <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -629,6 +629,15 @@ function markdownToHtml(markdown, context) {
     if (/^(-{3,}|\*{3,})$/.test(trimmed)) {
       html.push('<hr>');
       index += 1;
+      continue;
+    }
+
+    if (trimmed === ':::article-info') {
+      const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
+      if (end < 0) throw new Error(`Unclosed article-info block: ${context.item.slug}`);
+      const content = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
+      html.push(`<div class="article-info-block">\n${indent(content, 2)}\n</div>`);
+      index = end + 1;
       continue;
     }
 
@@ -1068,6 +1077,7 @@ function isBlockStart(lines, index) {
     || /^>\s?/.test(trimmed)
     || /^\s*[-*]\s+/.test(lines[index])
     || /^\s*\d+\.\s+/.test(lines[index])
+    || trimmed === ':::article-info'
     || isBirdGridStart(lines, index)
     || isBreadGridStart(lines, index)
     || isTableStart(lines, index);

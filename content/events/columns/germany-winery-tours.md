@@ -53,7 +53,16 @@ official_sources:
 
 金額は各施設が公表した参加料金です。交通費・宿泊費は別に見積もってください。試飲でよく聞く「辛口」と「カビネット」の違いは、[ドイツワインの産地とラベルの読み方](/germany/ja/events/columns/german-wine-regions-guide/)で予習できます。
 
-![デュッセルドルフ発の乗換検索で使う4産地の駅と停留所](/assets/images/events/winery-transit.svg "編集部作図。4つの独立した旅先の検索用地点です。すべての停車駅・乗換を示す路線図ではありません。")
+:::article-info
+**Düsseldorf Hbf からの4つの旅先**
+
+- **Ahr** — Remagen → Mayschoß ／ マイショスの木樽蔵
+- **Mosel** — Koblenz → Bullay → Traben-Trarbach ／ ブライから支線RB85
+- **Rheingau** — Eltville → Kloster Eberbach ／ 駅から172番バス、セラーへ徒歩
+- **Pfalz** — Neustadt (Weinstr.) → Deidesheim ／ ダイデスハイムから街道の町歩き
+
+編集部作図。4つの独立した旅先の検索用地点です。すべての停車駅・乗換を示す路線図ではありません。
+:::
 
 ## アール｜木樽の地下蔵で、赤ワインを1杯から
 
@@ -83,7 +92,14 @@ official_sources:
 
 ### ブドウを自分で摘みたい人へ
 
-![ブドウの木を借りる契約と、畑の収穫協力者として参加する方法の違い](/assets/images/events/winery-harvest.svg "編集部作図。Langguthの契約条件とIMI Wineryの収穫協力者募集をもとに作成。")
+:::article-info
+**収穫に参加する2つの方法**
+
+- **モーゼル｜木を借りる** — 3株・2年間の契約に収穫体験1回 ／ 申込前に参加人数と期間を確認
+- **プファルツ｜収穫を手伝う** — 畑の熟度に合わせて作業日が決まる ／ 連絡先を伝え、集合場所を確認
+
+編集部作図。Langguthの契約条件とIMI Wineryの収穫協力者募集をもとに作成。
+:::
 
 Langguthには、ブドウの木を借りる「Rebstockpacht」があります。申込書の最小プランは3株を2年間、年72€、契約総額144€（発送時は送料別）。収穫とその後の試飲への参加が1回含まれ、自分の名前を入れたラベルのワインを受け取れます。通常の試飲・セラー見学とは別契約です。申込前に、その年の収穫予定と何人が参加できるかを確認してください。[醸造所の申込書・料金表（PDF）](https://weingut-langguth.de/wp-content/uploads/2025/11/WUL-Rebstockpacht-Antrag_-Aktuell-2025-2.pdf)
 

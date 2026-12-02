@@ -54,11 +54,90 @@ test('AI search retrieves actual articles, obtains consent, and marks validated 
   expect(requests).toHaveLength(0);
   await search.getByRole('button', { name: '同意してAIを使う' }).click();
   await expect(search.locator('.jcr-answer-text')).toHaveText('記事に基づくAI回答です。');
+  await expect(page.locator('.jcr-chat-greeting')).toHaveCount(0);
   await expect(search.locator('.jcr-result').first()).toContainText('回答の根拠');
+  await expect(search.locator('.jcr-result').first().locator('img')).toBeVisible();
+  await expect.poll(() => search.locator('.jcr-result').first().locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
   expect(requests).toHaveLength(1);
   expect(requests[0]).toContain(health);
   await search.locator('.jcr-result').first().getByRole('button', { name: '記事を保存する' }).click();
   await expect(search.locator('.jcr-result').first().getByRole('button', { name: '記事の保存を解除する' })).toBeVisible();
+});
+
+test('header bookmark menu and My J-Connect find saved articles by category or keyword', async ({ page }) => {
+  await mockEndpoint(page);
+  await page.addInitScript(({ a, b }) => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([a, b])), { a: registration, b: health });
+  await page.goto('/germany/ja/living/');
+  const trigger = page.getByRole('button', { name: /保存した記事を開く/ });
+  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（2件）');
+  const unsavedIndex = await page.locator('[data-living-save]').evaluateAll(buttons => buttons.findIndex(button => button.getAttribute('aria-pressed') === 'false' && button.offsetWidth > 0));
+  const unsaved = page.locator('[data-living-save]').nth(unsavedIndex);
+  await unsaved.click();
+  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（3件）');
+  await unsaved.click();
+  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（2件）');
+  await trigger.click();
+  const panel = page.getByRole('dialog', { name: '保存した記事', exact: true });
+  await expect(panel.getByRole('link', { name: /健康保険/ })).toBeVisible();
+  await expect(panel.locator('.jcr-article-thumbnail')).toHaveCount(2);
+  await panel.getByRole('link', { name: /My J-Connectで管理/ }).click();
+  const sections = page.locator('.jcr-my-grid > section');
+  await expect(sections.first()).toHaveAttribute('aria-labelledby', 'jcr-saved-title');
+  await expect(page.locator('[data-jcr-saved] .jcr-article-thumbnail')).toHaveCount(2);
+  await page.getByRole('searchbox', { name: '保存した記事を検索' }).fill('健康保険');
+  await expect(page.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(1);
+  await expect(page.locator('[data-jcr-saved] a')).toHaveAttribute('href', health);
+  await page.getByRole('searchbox', { name: '保存した記事を検索' }).fill('');
+  await page.getByLabel('並べ替え', { exact: true }).selectOption('oldest');
+  await expect(page.locator('[data-jcr-saved] a').first()).toHaveAttribute('href', registration);
+  await page.getByLabel('カテゴリで絞り込み').selectOption('生活・手続き');
+  await expect(page.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(2);
+  await page.setViewportSize({ width: 360, height: 800 });
+  expect(await page.locator('.site-header .header-actions').evaluate(el => el.getBoundingClientRect().right)).toBeLessThanOrEqual(352);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+  await trigger.click();
+  await expect(panel).toBeVisible();
+  const bounds = await panel.boundingBox();
+  expect(bounds.x).toBeGreaterThanOrEqual(0);
+  expect(bounds.x + bounds.width).toBeLessThanOrEqual(360);
+});
+
+test('home introduces the chatbot, offers themed questions and plays voice only on request', async ({ page }) => {
+  await mockEndpoint(page);
+  await page.addInitScript(() => {
+    window.__greetingSpeech = [];
+    Object.defineProperty(window, 'speechSynthesis', { value: { cancel() {}, speak(utterance) { window.__greetingSpeech.push(utterance.text); } } });
+  });
+  await page.goto(home);
+  await expect(page.locator('[data-jc-ai-search] [data-query]')).toHaveCount(13);
+  const greeting = page.getByRole('region', { name: 'AIチャットのご案内' });
+  await expect(greeting).toBeVisible();
+  expect(await page.evaluate(() => window.__greetingSpeech.length)).toBe(0);
+  await greeting.getByRole('button', { name: 'AIの案内を音声で聞く' }).click();
+  expect(await page.evaluate(() => window.__greetingSpeech.length)).toBe(1);
+  await greeting.getByRole('button', { name: 'AIに質問する' }).click();
+  await expect(page.locator('#jcwPanel')).toBeVisible();
+  await expect(greeting).toHaveCount(0);
+  await page.getByRole('button', { name: '最小化する', exact: true }).click();
+  await page.reload();
+  await expect(page.locator('.jcw-launcher')).toBeVisible();
+  await expect(greeting).toHaveCount(0);
+});
+
+test('share dialog uses colorful platform SVG logos instead of abbreviations', async ({ page }) => {
+  await mockEndpoint(page);
+  await page.goto(health);
+  await page.getByRole('button', { name: 'シェアする', exact: true }).click();
+  const dialog = page.locator('[data-social-share-dialog]');
+  await expect(dialog).toBeVisible();
+  for (const service of ['whatsapp', 'line', 'x', 'facebook', 'linkedin', 'instagram', 'email', 'copy']) {
+    const icon = dialog.locator(`[data-share-service="${service}"] .social-share-option__icon img`);
+    await expect(icon).toHaveAttribute('src', `/assets/images/social-share/${service}.svg`);
+    await expect.poll(() => icon.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+    await expect(dialog.locator(`[data-share-service="${service}"] .social-share-option__icon`)).toHaveText('');
+  }
+  const whatsapp = await page.request.get('/assets/images/social-share/whatsapp.svg');
+  expect(await whatsapp.text()).toContain('fill="#128c4b"');
 });
 
 test('selecting an article term opens a contextual explanation after one explicit click', async ({ page }) => {

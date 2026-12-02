@@ -31,15 +31,15 @@
     instagram: "Instagram\u7528"
   };
   const SERVICES = [
-    ["native", LABELS.native, "\u3053\u306e\u30da\u30fc\u30b8\u3092\u5171\u6709", "share"],
-    ["whatsapp", "WhatsApp", "WhatsApp\u3067\u5171\u6709", "wa"],
-    ["line", "LINE", "LINE\u3067\u5171\u6709", "ln"],
-    ["x", "X", "X\u3067\u5171\u6709", "x"],
-    ["facebook", "Facebook", "Facebook\u3067\u5171\u6709", "f"],
-    ["linkedin", "LinkedIn", "LinkedIn\u3067\u5171\u6709", "in"],
-    ["email", LABELS.email, "\u30e1\u30fc\u30eb\u3067\u5171\u6709", "@"],
-    ["copy", LABELS.copy, "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc", "link"],
-    ["instagram", LABELS.instagram, "Instagram\u7528\u306b\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc", "ig"]
+    ["native", LABELS.native, "\u3053\u306e\u30da\u30fc\u30b8\u3092\u5171\u6709"],
+    ["whatsapp", "WhatsApp", "WhatsApp\u3067\u5171\u6709"],
+    ["line", "LINE", "LINE\u3067\u5171\u6709"],
+    ["x", "X", "X\u3067\u5171\u6709"],
+    ["facebook", "Facebook", "Facebook\u3067\u5171\u6709"],
+    ["linkedin", "LinkedIn", "LinkedIn\u3067\u5171\u6709"],
+    ["email", LABELS.email, "\u30e1\u30fc\u30eb\u3067\u5171\u6709"],
+    ["copy", LABELS.copy, "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc"],
+    ["instagram", LABELS.instagram, "Instagram\u7528\u306b\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc"]
   ];
 
   let toastTimer = 0;
@@ -238,8 +238,8 @@
     const grid = document.createElement("div");
     grid.className = "social-share-dialog__grid";
 
-    SERVICES.forEach(([service, label, ariaLabel, icon]) => {
-      grid.append(createServiceControl(service, label, ariaLabel, icon));
+    SERVICES.forEach(([service, label, ariaLabel]) => {
+      grid.append(createServiceControl(service, label, ariaLabel));
     });
 
     header.append(title, close);
@@ -249,7 +249,7 @@
     return layer;
   }
 
-  function createServiceControl(service, label, ariaLabel, icon) {
+  function createServiceControl(service, label, ariaLabel) {
     const element = ["whatsapp", "line", "x", "facebook", "linkedin", "email"].includes(service)
       ? document.createElement("a")
       : document.createElement("button");
@@ -268,7 +268,11 @@
     const mark = document.createElement("span");
     mark.className = "social-share-option__icon";
     mark.setAttribute("aria-hidden", "true");
-    mark.textContent = icon;
+    const image = document.createElement("img");
+    image.src = `/assets/images/social-share/${service}.svg`;
+    image.alt = "";
+    image.width = image.height = 40;
+    mark.append(image);
 
     const text = document.createElement("span");
     text.className = "social-share-option__label";

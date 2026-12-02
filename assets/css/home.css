@@ -61,6 +61,7 @@ main.home-editorial {
 .home-card-media { position: relative; display: block; aspect-ratio: 2.9; overflow: hidden; }
 .home-featured .home-card-media { aspect-ratio: 1.72; }
 .home-image-label { position: absolute; bottom: 4px; right: 5px; padding: 1px 5px; border-radius: 3px; font-size: .65rem; color: white; background: #1d283cc7; }
+.home-banner > .home-image-label { z-index: 1; bottom: auto; top: 6px; right: 6px; }
 .home-card-copy { display: block; position: relative; padding: 8px 26px 10px 12px; }
 .home-card-copy strong, .home-news-item strong { display: block; line-height: 1.38; font-size: clamp(.98rem, 1.2vw, 1.12rem); font-weight: 780; }
 .home-card-copy > small, .home-news-item time { display: block; margin-top: 3px; color: var(--home-muted); font-size: .825rem; line-height: 1.45; }
@@ -70,6 +71,8 @@ main.home-editorial {
 .home-card-copy::after, .home-news-item::after { position: absolute; right: 12px; top: 50%; margin-top: -.25em; }
 .home-news-item { display: grid; position: relative; grid-template-columns: 31% minmax(0,1fr); align-items: center; gap: 12px; padding: 7px 21px 7px 0; border-top: 1px solid var(--home-rule); }
 .home-news-item:first-child { padding-top: 0; border: 0; }
+.home-news-media { position: relative; display: block; min-width: 0; }
+.home-news-media .home-image-label { font-size: .58rem; bottom: 3px; right: 3px; padding: 0 3px; }
 .home-news-item img { aspect-ratio: 1.85; border-radius: 6px; height: auto; }
 .home-news-item strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: clamp(.9rem, 1.15vw, 1.06rem); }
 .home-news-item::after { right: 4px; }

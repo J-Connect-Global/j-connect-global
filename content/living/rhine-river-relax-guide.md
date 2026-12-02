@@ -28,7 +28,9 @@ official_sources:
     url: "https://www.romantischer-rhein.de/service/unterwegs-im-tal-oepnv"
   - title: "Rheinsteig：Siebengebirge区間"
     url: "https://www.rheinsteig.de/rheinsteig/rheinsteig-etappen/rheinsteig-etappen-siebengebirge"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "画像：J-Connect編集部。ライン川中流域の文化景観を題材にしたAI生成の編集イメージ。特定の城や町の実景ではありません。"
+image_url: "/assets/img/living/rhine-river-relax-guide-cover-v2.webp"
+image_alt: "ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）"
 ---
 
 # ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる
@@ -64,6 +66,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ナポレオン戦争後、ライン川はドイツの民族意識や領土を語る象徴にもなりました。景色の美しさが「ドイツらしさ」と結び付けられた過程を見ると、自然景観が政治的な意味を持つことが分かります。
 
 山頂へ行くことだけが目的ではありません。麓の町、斜面のぶどう畑、鉄道、対岸の景色を一緒に見ると、自然、観光、産業が近い距離で成り立つ地域だと理解できます。
+
+![ザンクト・ゴアールスハウゼン付近のライン川とカッツ城](/assets/images/editorial/rhine-katz-castle.webp "ライン川沿いに立つ実際のカッツ城と船の風景。")
 
 ## ワインの斜面は人が維持する文化景観
 

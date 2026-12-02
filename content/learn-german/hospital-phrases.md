@@ -10,7 +10,9 @@ published_at: "2026-06-08"
 last_verified: "2026-07-16"
 tags: ["病院","症状説明","電話"]
 canonical_url: "/germany/ja/learn-german/hospital-phrases/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+image_caption: "画像：J-Connect編集部。診察での会話を描いたAI生成の編集イメージ。実在の人物や医療施設を撮影したものではありません。"
+image_url: "/assets/img/learn-german/hospital-phrases-cover-v2.webp"
+image_alt: "明るい診察室で医師に症状を伝える日本人の患者（AI生成イメージ）"
 ---
 
 # 病院予約の電話で使うドイツ語

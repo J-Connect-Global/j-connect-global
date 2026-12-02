@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-02",
+  "method": "全290公開記事のHTMLから主画像と本文画像を取得し、縮小コンタクトシートで主画像290点、本文の重複除外768点を確認。画像生成は写真調のオリジナル編集イメージ。正確な数値・地図・公式情報・実写真の出典は維持。",
+  "audit": {
+    "published_articles": 290,
+    "inline_image_placements": 848,
+    "unique_inline_images": 768,
+    "svg_placements": 298,
+    "cover_candidates": 86,
+    "completed_covers": 35,
+    "completed_inline_photos": 12
+  },
+  "replacements": [
+    {
+      "id": "C014",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-cash-payment-habits.webp",
+      "previous": "/assets/img/events/germany-cash-payment-habits.webp",
+      "alt": "ドイツのパン屋でユーロ硬貨と紙幣を取り出して支払う手元"
+    },
+    {
+      "id": "C007",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-sunday-rest-shops-closed.webp",
+      "previous": "/assets/img/events/germany-sunday-rest-shops-closed.webp",
+      "alt": "日曜の朝、店が閉まったドイツの旧市街の通り"
+    },
+    {
+      "id": "C008",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-autobahn-speed-limit.webp",
+      "previous": "/assets/img/events/germany-autobahn-speed-limit.webp",
+      "alt": "緑の丘陵地帯を通るドイツのアウトバーンと車両"
+    },
+    {
+      "id": "C017",
+      "kind": "cover",
+      "source": "/assets/img/events/german-wine-regions-guide.webp",
+      "previous": "/assets/img/events/german-wine-regions-guide.webp",
+      "alt": "ライン川沿いのブドウ畑を眺めるワインのテラス"
+    },
+    {
+      "id": "C029",
+      "kind": "cover",
+      "source": "/assets/img/events/quiet-holidays-november-germany.webp",
+      "previous": "/assets/img/events/quiet-holidays-november-germany.webp",
+      "alt": "秋の夕暮れ、ドイツの墓地に赤い追悼用ろうそくが灯る風景"
+    },
+    {
+      "id": "C016",
+      "kind": "cover",
+      "source": "/assets/img/events/deutsche-bahn-delays-why.webp",
+      "previous": "/assets/img/events/deutsche-bahn-delays-why.webp",
+      "alt": "ドイツの鉄道駅で運行状況を確認しながら待つ旅行者"
+    },
+    {
+      "id": "C009",
+      "kind": "cover",
+      "source": "/assets/img/events/german-beer-purity-law.webp",
+      "previous": "/assets/img/events/german-beer-purity-law.webp",
+      "alt": "黄金色のドイツビールと大麦、ホップが並ぶ醸造所のカウンター"
+    },
+    {
+      "id": "L052",
+      "kind": "cover",
+      "source": "/assets/img/living/epa-guide-germany-photo-20261202.webp",
+      "previous": "/assets/images/living/health-insurance-path.webp",
+      "alt": "診察室でスマートフォンを使って医療記録を確認する患者"
+    },
+    {
+      "id": "L054",
+      "kind": "cover",
+      "source": "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp",
+      "previous": "/assets/img/living/nrw-nature-relax-guide.webp",
+      "alt": "晴れた休日にライン川沿いでピクニックを楽しむ家族"
+    },
+    {
+      "id": "L067",
+      "kind": "cover",
+      "source": "/assets/img/living/japanese-speaking-doctors-germany.webp",
+      "previous": "/assets/img/living/japanese-speaking-doctors-germany.webp",
+      "alt": "ドイツの診察室で医師に相談する日本人患者"
+    },
+    {
+      "id": "L063",
+      "kind": "cover",
+      "source": "/assets/img/living/unemployment-benefit-germany.webp",
+      "previous": "/assets/img/living/unemployment-benefit-germany.webp",
+      "alt": "カフェで応募書類とノートパソコンを確認する求職者"
+    },
+    {
+      "id": "L065",
+      "kind": "cover",
+      "source": "/assets/img/living/drivers-license-japan-germany.webp",
+      "previous": "/assets/img/living/drivers-license-japan-germany.webp",
+      "alt": "ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元"
+    },
+    {
+      "id": "L060",
+      "kind": "cover",
+      "source": "/assets/img/living/returning-to-japan-checklist.webp",
+      "previous": "/assets/img/living/returning-to-japan-checklist.webp",
+      "alt": "ドイツの住まいで荷物を段ボール箱やスーツケースに詰める夫婦"
+    },
+    {
+      "id": "C027",
+      "kind": "cover",
+      "source": "/assets/img/events/snow-ice-clearing-duty-germany.webp",
+      "previous": "/assets/img/events/snow-ice-clearing-duty-germany.webp",
+      "alt": "雪の積もったドイツの住宅前の歩道を除雪する住民"
+    },
+    {
+      "id": "C029",
+      "kind": "body",
+      "source": "/assets/images/events/quiet-holidays-november-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "quiet-holidays-time-rules.svg"
+      ],
+      "alt": "赤い追悼用ろうそくを花のそばに供える手元"
+    },
+    {
+      "id": "C011",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-tap-water-drinkable.webp",
+      "previous": "/assets/img/events/germany-tap-water-drinkable.webp",
+      "alt": "透明な飲料水をコップに注ぐキッチンの水栓"
+    },
+    {
+      "id": "C018",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-kleingarten-schrebergarten.webp",
+      "previous": "/assets/img/events/germany-kleingarten-schrebergarten.webp",
+      "alt": "花や野菜が育つドイツのクラインガルテンと小さな庭の小屋"
+    },
+    {
+      "id": "C033",
+      "kind": "cover",
+      "source": "/assets/img/events/st-martin-day-germany.webp",
+      "previous": "/assets/img/events/st-martin-day-germany.webp",
+      "alt": "聖マルティン祭の夕方、色とりどりのランタンを手に歩く子どもたち"
+    },
+    {
+      "id": "L055",
+      "kind": "cover",
+      "source": "/assets/img/living/ees-etias-germany-japan-travel-2026.webp",
+      "previous": "/assets/img/living/ees-etias-germany-japan-travel-2026.webp",
+      "alt": "ヨーロッパの空港でパスポートと荷物を持って入国審査に並ぶ旅行者"
+    },
+    {
+      "id": "L072",
+      "kind": "cover",
+      "source": "/assets/img/living/eu-blue-card-germany.webp",
+      "previous": "/assets/img/living/eu-blue-card-germany.webp",
+      "alt": "ドイツのオフィスビルで青い身分証カードとノートパソコンを持つビジネスパーソン"
+    },
+    {
+      "id": "L056",
+      "kind": "cover",
+      "source": "/assets/img/living/minijob-grenze-2027.webp",
+      "previous": "/assets/img/living/minijob-grenze-2027.webp",
+      "alt": "ドイツのカフェでショーケースにパンを並べるスタッフ"
+    },
+    {
+      "id": "L068",
+      "kind": "cover",
+      "source": "/assets/img/living/dentist-germany-guide.webp",
+      "previous": "/assets/img/living/dentist-germany-guide.webp",
+      "alt": "明るい歯科診療室で定期健診を受ける患者"
+    },
+    {
+      "id": "L069",
+      "kind": "cover",
+      "source": "/assets/img/living/buying-registering-car-germany.webp",
+      "previous": "/assets/img/living/buying-registering-car-germany.webp",
+      "alt": "自動車整備工場で車両を点検する技術者"
+    },
+    {
+      "id": "L066",
+      "kind": "cover",
+      "source": "/assets/img/living/japan-germany-social-security-pension.webp",
+      "previous": "/assets/img/living/japan-germany-social-security-pension.webp",
+      "alt": "年金関係の書類を自宅で確認する夫婦"
+    },
+    {
+      "id": "L074",
+      "kind": "cover",
+      "source": "/assets/img/living/income-tax-return-germany.webp",
+      "previous": "/assets/img/living/income-tax-return-germany.webp",
+      "alt": "自宅のデスクで書類と電卓を使って確定申告を準備する人"
+    },
+    {
+      "id": "L061",
+      "kind": "cover",
+      "source": "/assets/img/living/liability-household-insurance-germany.webp",
+      "previous": "/assets/img/living/liability-household-insurance-germany.webp",
+      "alt": "自宅の床にこぼれた水を確認する夫婦"
+    },
+    {
+      "id": "C012",
+      "kind": "cover",
+      "source": "/assets/img/events/germany-public-holidays-by-state.webp",
+      "previous": "/assets/img/events/germany-public-holidays-by-state.webp",
+      "alt": "休日のドイツの歴史ある街の広場を散歩する家族"
+    },
+    {
+      "id": "C022",
+      "kind": "cover",
+      "source": "/assets/img/events/cologne-cathedral-632-years.webp",
+      "previous": "/assets/img/events/cologne-cathedral-632-years.webp",
+      "alt": "夕日に照らされたドイツのゴシック様式の大聖堂の尖塔"
+    },
+    {
+      "id": "L112",
+      "kind": "cover",
+      "source": "/assets/img/living/income-tax-prepayment-germany-photo-20261202.webp",
+      "previous": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
+      "alt": "税務署からの通知を開き自宅で金額を確認する人"
+    },
+    {
+      "id": "N024",
+      "kind": "cover",
+      "source": "/assets/img/events/europe-protests-mofa-october-2026.webp",
+      "previous": "/assets/img/events/europe-protests-mofa-october-2026.webp",
+      "alt": "ヨーロッパの都市広場でプラカードを持つ人々の集会のイメージ"
+    },
+    {
+      "id": "L093",
+      "kind": "cover",
+      "source": "/assets/img/living/germany-import-fees-japan-packages-2026.webp",
+      "previous": "/assets/img/living/germany-import-fees-japan-packages-2026.webp",
+      "alt": "ドイツの自宅玄関で国際小包を受け取る人"
+    },
+    {
+      "id": "C026",
+      "kind": "cover",
+      "source": "/assets/img/events/german-school-grades-1-to-6.webp",
+      "previous": "/assets/img/events/german-school-grades-1-to-6.webp",
+      "alt": "学校の机に置かれた赤ペンと採点済みの学習ノート"
+    },
+    {
+      "id": "N032",
+      "kind": "cover",
+      "source": "/assets/img/events/flu-covid-vaccination-2026-27.webp",
+      "previous": "/assets/img/events/flu-covid-vaccination-2026-27.webp",
+      "alt": "診療室でワクチン接種の準備をする医療従事者"
+    },
+    {
+      "id": "N028",
+      "kind": "cover",
+      "source": "/assets/img/events/altersvorsorgedepot-2027.webp",
+      "previous": "/assets/img/events/altersvorsorgedepot-2027.webp",
+      "alt": "自宅で老後資金の計画を立てる夫婦"
+    },
+    {
+      "id": "L096",
+      "kind": "cover",
+      "source": "/assets/img/living/wohngeld-antrag-germany-2026.webp",
+      "previous": "/assets/img/living/wohngeld-antrag-germany-2026.webp",
+      "alt": "ドイツの集合住宅を背景に家賃や生活費を確認する人"
+    },
+    {
+      "id": "L110",
+      "kind": "cover",
+      "source": "/assets/img/living/birth-registration-foreign-spouse-germany-photo-20261202.webp",
+      "previous": "/assets/images/living/birth-procedures-germany.webp",
+      "alt": "新生児のそばで出生登録の書類を確認する親"
+    },
+    {
+      "id": "C009",
+      "kind": "body",
+      "source": "/assets/images/events/german-beer-purity-law-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "醸造設備のそばで大麦を手に取るビール職人"
+    },
+    {
+      "id": "C011",
+      "kind": "body",
+      "source": "/assets/images/events/germany-tap-water-drinkable-scene-20261202.webp",
+      "removed_diagrams": [
+        "tap-water-safe-habits.svg"
+      ],
+      "alt": "湯沸かし器の口に付いた水垢と飲料水のグラス"
+    },
+    {
+      "id": "L042",
+      "kind": "body",
+      "source": "/assets/images/living/germany-waste-sorting-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "ドイツの住宅のごみ収集場所に並ぶ資源ごみの容器と分別する家庭ごみ"
+    },
+    {
+      "id": "L043",
+      "kind": "body",
+      "source": "/assets/images/living/germany-pfand-return-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "スーパーの返却機に空の飲料ボトルを入れる手元"
+    },
+    {
+      "id": "C017",
+      "kind": "body",
+      "source": "/assets/images/events/german-wine-regions-guide-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "色合いの異なる白ワインと赤ワインのテイスティンググラス"
+    },
+    {
+      "id": "L049",
+      "kind": "body",
+      "source": "/assets/images/living/winter-tires-germany-2026-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "冬用タイヤの溝や状態を確認する整備士の手元"
+    },
+    {
+      "id": "L069",
+      "kind": "body",
+      "source": "/assets/images/living/buying-registering-car-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "工場で自動車のタイヤとブレーキを点検する整備士"
+    },
+    {
+      "id": "C027",
+      "kind": "body",
+      "source": "/assets/images/events/snow-ice-clearing-duty-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "除雪した歩道に滑り止めをまく住民と雪かき用の道具"
+    },
+    {
+      "id": "L065",
+      "kind": "body",
+      "source": "/assets/images/living/drivers-license-japan-germany-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "行政の窓口で運転免許関連の書類を提示する人"
+    },
+    {
+      "id": "L050",
+      "kind": "body",
+      "source": "/assets/images/living/nebenkostenabrechnung-2025-deadline-scene-20261202.webp",
+      "removed_diagrams": [],
+      "alt": "暖房のある自宅で共益費の明細と電卓を確認する住民"
+    },
+    {
+      "id": "C033",
+      "kind": "body",
+      "source": "/assets/images/events/st-martin-day-germany-scene-20261202.webp",
+      "removed_diagrams": [
+        "st-martin-day-germany-checklist.svg"
+      ],
+      "alt": "聖マルティン祭の星形のランタンを手作りする親子の手元"
+    }
+  ]
+}

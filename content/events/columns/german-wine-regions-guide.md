@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-11-30"
+updated_at: "2026-12-02"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/german-wine-regions-guide/"
 official_url: "https://www.deutscheweine.de/regionen"
 image: "/assets/img/events/german-wine-regions-guide.webp"
-image_alt: "秋の日差しに照らされた、川沿いの急斜面のぶどう畑を描いたイラスト"
-image_caption: "イラスト：J-Connect。ドイツのぶどう畑のテーマを表したもので、特定の産地や醸造所を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ライン川沿いのブドウ畑を眺めるワインのテラス"
+image_caption: "AI生成の編集イメージ。ライン川沿いのブドウ畑を眺めるワインのテラス。"
+image_credit: "J-Connect"
 ---
 
 # ドイツワインは「白」の国？｜13の産地、リースリング、ラベルの「カビネット」「シュペートレーゼ」の読み方
@@ -76,6 +76,8 @@ NRWに住む人にとって身近なのは、ライン川を南へさかのぼ�
 ドイツのワイン産地は、ぶどう栽培ができる地域としてはヨーロッパの中でも北にあります。夏の昼は暖かく、夜は涼しい気候の中で、ぶどうはゆっくりと熟し、酸味が残ります。これが、ドイツの白ワインのすっきりした味わいを生んでいます。
 
 赤ワインでは、ピノ・ノワールにあたるシュペートブルグンダー（Spätburgunder）がよく知られています。
+
+![色合いの異なる白ワインと赤ワインのテイスティンググラス](/assets/images/events/german-wine-regions-guide-scene-20261202.webp "AI生成の編集イメージ。色合いの異なる白ワインと赤ワインのテイスティンググラス。")
 
 ## ラベルの読み方（1）：熟し方を表す「プレディカート」
 

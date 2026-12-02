@@ -7,14 +7,14 @@ summary: "ドイツの住宅手当は、家賃または自己所有住宅の負�
 status: "published"
 published: true
 published_at: "2026-11-07"
-updated_at: "2026-11-07"
+updated_at: "2026-12-02"
 last_verified: "2026-11-04"
 next_review: "2026-11-18"
 canonical_url: "/germany/ja/living/wohngeld-antrag-germany-2026/"
 image: "/assets/img/living/wohngeld-antrag-germany-2026.webp"
-image_alt: "住宅、賃貸契約書、電卓とコインを組み合わせた住宅手当のイラスト"
-image_caption: "住宅手当の申請と住宅費の確認をイメージしたJ-Connectオリジナル図"
-image_credit: "J-Connect Global制作（2026年11月4日）"
+image_alt: "ドイツの集合住宅を背景に家賃や生活費を確認する人"
+image_caption: "AI生成の編集イメージ。ドイツの集合住宅を背景に家賃や生活費を確認する人。"
+image_credit: "J-Connect"
 tags: ["Wohngeld", "住宅手当", "家賃", "低所得", "申請", "住まい", "Lastenzuschuss", "Mietzuschuss"]
 related_articles: ["grundsicherung-buergergeld-germany-2026", "wohngeld-reform-2027", "unemployment-benefit-germany"]
 official_sources:

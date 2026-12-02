@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-10-27"
+updated_at: "2026-12-02"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/germany-tap-water-drinkable/"
 official_url: "https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet"
 image: "/assets/img/events/germany-tap-water-drinkable.webp"
-image_alt: "台所の蛇口から、グラスに注がれる透明な水道水を描いたイラスト"
-image_caption: "イラスト：J-Connect。水道水のテーマを表したもので、特定の住宅を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "透明な飲料水をコップに注ぐキッチンの水栓"
+image_caption: "AI生成の編集イメージ。透明な飲料水をコップに注ぐキッチンの水栓。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの水道水はそのまま飲める？｜「硬水」の正体と、古い建物で気をつけたいこと
@@ -99,6 +99,8 @@ NRWの大きな街の水は、どちらも「硬い」区分です。
 - **洗濯**：洗剤の箱に書かれた、硬さの区分ごとの量を目安にする。入れすぎは環境にも財布にも負担です。
 - **緑茶や日本茶**：硬水で入れると、味や色が日本で飲むのと違って感じることがあります。気になる場合は、家庭用の浄水ポットを試す人もいます。
 
+![湯沸かし器の口に付いた水垢と飲料水のグラス](/assets/images/events/germany-tap-water-drinkable-scene-20261202.webp "AI生成の編集イメージ。湯沸かし器の口に付いた水垢と飲料水のグラス。")
+
 ## 古い建物では「鉛管」と「朝いちばんの水」に注意
 
 ドイツの水道水が安全なのは、水道事業者が家の手前まで届ける水の話です。建物の中の配管は、建物の持ち主の責任で、古い建物では配管が原因で水の質が下がることがあります。
@@ -116,8 +118,6 @@ NRWの大きな街の水は、どちらも「硬い」区分です。
 鉛管があるかどうかに関係なく、連邦環境庁がすべての家庭に勧めている習慣があります。それは、**配管の中に4時間以上たまっていた水は、飲んだり料理に使ったりしない**ことです（[連邦環境庁](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/bleirohre-blei-im-trinkwasser-ist)）。
 
 朝起きたときや、旅行から帰ったときは、水が冷たく感じられるようになるまで少し流してから使いましょう。流した水は、植物の水やりや掃除に使えば無駄になりません。
-
-![朝いちばんや旅行の後は、水が冷たくなるまで流してから飲む。古い建物では鉛管の有無を大家さんに確認する、という手順を示した図](/assets/images/events/tap-water-safe-habits.svg "図解：J-Connect。連邦環境庁と消費者センターの資料に基づく（2026年10月27日参照）。")
 
 ## 赤ちゃんのミルクに使うときは
 

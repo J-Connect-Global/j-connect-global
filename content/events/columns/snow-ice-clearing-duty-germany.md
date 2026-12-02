@@ -37,14 +37,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-11-18"
+updated_at: "2026-12-02"
 last_verified: "2026-11-18"
 canonical_url: "/germany/ja/events/columns/snow-ice-clearing-duty-germany/"
 official_url: "https://www.erkrath.de/system/files/2026-01/66.3-Satzung%20Stra%C3%9Fenreinigung%20und%20Stra%C3%9Fenreinigungsgeb%C3%BChren.pdf"
 image: "/assets/img/events/snow-ice-clearing-duty-germany.webp"
-image_alt: "朝早く、集合住宅の前の歩道の雪をスコップで片付ける人を描いたイラスト"
-image_caption: "イラスト：J-Connect。冬の雪かきのテーマを表したもので、特定の場所や人物を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "雪の積もったドイツの住宅前の歩道を除雪する住民"
+image_caption: "AI生成の編集イメージ。雪の積もったドイツの住宅前の歩道を除雪する住民。"
+image_credit: "J-Connect"
 ---
 
 # 雪の朝、家の前の歩道は誰が掃除する？｜ドイツの「雪かき・凍結対策の義務」と時間のルール
@@ -118,6 +118,8 @@ NRW州の道路清掃法第1条第2項は冬季管理を道路清掃の一部と
 エルクラートの条例では、排水口や消火栓を雪でふさがないこと、緑地に塩をまかないことも確認できます。塩の例外や使える材料は自治体ごとに異なるため、近所の人のやり方だけで判断しないでください。
 
 ![デュッセルドルフ、ケルン、エルクラートの歩道幅・作業時間・塩の扱いを比較した図](/assets/images/events/snow-clearing-rules.svg "図解：J-Connect。各市の公式案内とエルクラート市の2026年1月版条例に基づく（2026年11月18日確認）。")
+
+![除雪した歩道に滑り止めをまく住民と雪かき用の道具](/assets/images/events/snow-ice-clearing-duty-germany-scene-20261202.webp "AI生成の編集イメージ。除雪した歩道に滑り止めをまく住民と雪かき用の道具。")
 
 ## 冬の前に確認するチェックリスト
 

@@ -7,15 +7,15 @@ summary: "日本の運転免許は、ドイツで試験を受けずにドイツ�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-11-14"
+updated_at: "2026-12-02"
 last_verified: "2026-11-14"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/drivers-license-japan-germany/"
 tags: ["運転免許", "免許", "車", "切り替え", "一時帰国"]
 image: "/assets/img/living/drivers-license-japan-germany.webp"
-image_alt: "机の上に置いた2枚の運転免許証と地図、車のキーを描いたイラスト"
-image_caption: "イラスト：J-Connect。運転免許のテーマを表したもので、実際の免許証を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元"
+image_caption: "AI生成の編集イメージ。ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元。"
+image_credit: "J-Connect"
 related_articles: ["buying-registering-car-germany", "winter-tires-germany-2026", "returning-to-japan-checklist"]
 official_sources:
   - title: "運転免許規則 別表11（試験を免除する国の一覧）"
@@ -72,6 +72,8 @@ official_sources:
 - **日本の免許は返ってこないことがある**：切り替えのとき、日本の免許はドイツ側に提出し、日本に返されることがあります。手元に戻るまで時間がかかる場合があります。
 - **住民登録の後に日本で免許を取ったり更新したりした場合**：在ミュンヘン日本国総領事館は、ドイツに住民登録した後に日本で免許を取得・更新すると、原則としてドイツの免許に切り替えられなくなると注意を呼びかけています（[在ミュンヘン日本国総領事館](https://www.muenchen.de.emb-japan.go.jp/itpr_ja/menkyokakikae.html)）。
 - **一時帰国で日本を運転するとき**：ドイツの免許で日本を運転するには、ドイツの免許の日本語訳が必要です。日本の免許も持っているかどうかで、方法が変わります。
+
+![行政の窓口で運転免許関連の書類を提示する人](/assets/images/living/drivers-license-japan-germany-scene-20261202.webp "AI生成の編集イメージ。行政の窓口で運転免許関連の書類を提示する人。")
 
 ## ドイツにいる間に、日本の免許の期限が切れそうなとき
 

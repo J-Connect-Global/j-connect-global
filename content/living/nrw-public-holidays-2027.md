@@ -7,14 +7,14 @@ summary: "NRWの2027年の法定祝日11日を曜日つきで一覧化。休暇�
 status: "published"
 published: true
 published_at: "2026-10-27"
-updated_at: "2026-11-29"
+updated_at: "2026-12-02"
 last_verified: "2026-11-29"
 next_review: "2027-01-27"
 canonical_url: "/germany/ja/living/nrw-public-holidays-2027/"
 tags: ["NRW","祝日","2027年","連休","休暇計画","学校休暇"]
 image_url: "/assets/img/living/nrw-nature-relax-guide.webp"
-image_alt: "NRW州の公園や自然の中で休暇を過ごすイメージ"
-image_caption: "AI生成の編集イメージ。特定の場所や実際の休日を記録した写真ではありません。"
+image_alt: "晴れた休日にライン川沿いでピクニックを楽しむ家族"
+image_caption: "AI生成の編集イメージ。晴れた休日にライン川沿いでピクニックを楽しむ家族。"
 related_articles: ["nrw-school-holidays-2026-2027","germany-public-holidays-by-state","kita-u3-tagesmutter-guide","duesseldorf-family-trip"]
 official_sources:
   - title: "NRW州議会の2027年公式カレンダー"
@@ -27,6 +27,8 @@ official_sources:
     url: "https://www.land.nrw/schulferien-nordrhein-westfalen"
   - title: "州文部大臣会議：学校休暇カレンダー"
     url: "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
+image: "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp"
+image_credit: "J-Connect"
 ---
 
 # NRWの祝日2027年一覧｜連休・ブリッジデー・学校休暇との違い

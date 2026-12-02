@@ -7,7 +7,7 @@ summary: "ドイツの冬タイヤ義務は日付ではなく路面状況で決�
 status: "published"
 published: true
 published_at: "2026-10-20"
-updated_at: "2026-11-20"
+updated_at: "2026-12-02"
 last_verified: "2026-11-20"
 next_review: "2027-09-01"
 canonical_url: "/germany/ja/living/winter-tires-germany-2026/"
@@ -66,6 +66,8 @@ image_credit: "AI-generated editorial image / J-Connect"
 はい。**オールシーズンタイヤでもAlpineマークがあれば**、冬季対応タイヤとしての表示要件を満たします。ただし「法律上使える」ことと「雪道で十分に性能を発揮する」ことは別です。雪が多い地域や山道を頻繁に走る場合は、タイヤの性能試験や用途を確認し、専用冬タイヤも検討してください。
 
 車を購入したばかりの人は、販売時の説明が「Allwetterreifen（全天候タイヤ）」だったというだけで安心せず、**実際の四輪の表示**を目で確認します。
+
+![冬用タイヤの溝や状態を確認する整備士の手元](/assets/images/living/winter-tires-germany-2026-scene-20261202.webp "AI生成の編集イメージ。冬用タイヤの溝や状態を確認する整備士の手元。")
 
 ## 溝の深さは1.6ミリが法定最低、4ミリは安全上の推奨
 

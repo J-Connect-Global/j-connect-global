@@ -7,7 +7,7 @@ summary: "ドイツの2025年分の共益費・暖房費精算はいつ届く？
 status: "published"
 published: true
 published_at: "2026-10-20"
-updated_at: "2026-10-20"
+updated_at: "2026-12-02"
 last_verified: "2026-10-20"
 next_review: "2027-01-10"
 canonical_url: "/germany/ja/living/nebenkostenabrechnung-2025-deadline/"
@@ -81,6 +81,8 @@ image_credit: "AI-generated editorial image / J-Connect"
 6. **差額と支払期限：** 追加請求か返金か、いつまでに対応が必要か。
 
 建物の総額が正しくても、自分の住戸の面積や配分比率が違えば差額が変わります。ドイツ民法第556a条は、契約に別の定めがない場合の原則的な配分方法を定めています。暖房費には使用量による配分の特別ルールがあるため、すべてを床面積だけで割るわけではありません。
+
+![暖房のある自宅で共益費の明細と電卓を確認する住民](/assets/images/living/nebenkostenabrechnung-2025-deadline-scene-20261202.webp "AI生成の編集イメージ。暖房のある自宅で共益費の明細と電卓を確認する住民。")
 
 ## 間違いが起きやすい費用
 

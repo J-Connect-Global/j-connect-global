@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-26"
-updated_at: "2026-10-28"
+updated_at: "2026-12-02"
 last_verified: "2026-10-26"
 canonical_url: "/germany/ja/events/columns/germany-sunday-rest-shops-closed/"
 official_url: "https://www.gesetze-im-internet.de/gg/art_140.html"
 image: "/assets/img/events/germany-sunday-rest-shops-closed.webp"
-image_alt: "日曜の朝、お店が閉まった静かな歩行者天国を歩く人を描いたイラスト"
-image_caption: "イラスト：J-Connect。日曜日の街のテーマを表したもので、特定の場所を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "日曜の朝、店が閉まったドイツの旧市街の通り"
+image_caption: "AI生成の編集イメージ。日曜の朝、店が閉まったドイツの旧市街の通り。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの日曜日はなぜこんなに静か？｜お店が閉まる理由と、日曜に開いている場所

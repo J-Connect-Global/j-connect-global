@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-10-27"
+updated_at: "2026-12-02"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/deutsche-bahn-delays-why/"
 official_url: "https://www.bahn.de/faq/pk/service/buchung/fahrgastrechte"
 image: "/assets/img/events/deutsche-bahn-delays-why.webp"
-image_alt: "曇りの日、ホームに到着する赤い列車と、荷物を持って待つ乗客を描いたイラスト"
-image_caption: "イラスト：J-Connect。鉄道の遅れのテーマを表したもので、特定の駅や列車を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "ドイツの鉄道駅で運行状況を確認しながら待つ旅行者"
+image_caption: "AI生成の編集イメージ。ドイツの鉄道駅で運行状況を確認しながら待つ旅行者。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの鉄道はなぜ遅れる？｜長距離列車の定時率60%の意味と、遅れたときにお金が戻るしくみ

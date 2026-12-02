@@ -7,15 +7,15 @@ summary: "ドイツで車を使うには、自動車保険に入って番号（e
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-11-14"
+updated_at: "2026-12-02"
 last_verified: "2026-11-14"
 next_review: "2027-05-29"
 canonical_url: "/germany/ja/living/buying-registering-car-germany/"
 tags: ["車", "TÜV", "自動車保険", "登録", "運転免許"]
 image: "/assets/img/living/buying-registering-car-germany.webp"
-image_alt: "街の道路を走る車と、ナンバープレート、書類を描いたイラスト"
-image_caption: "イラスト：J-Connect。車の登録のテーマを表したもので、実際のナンバープレートや書類を描いたものではありません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "自動車整備工場で車両を点検する技術者"
+image_caption: "AI生成の編集イメージ。自動車整備工場で車両を点検する技術者。"
+image_credit: "J-Connect"
 related_articles: ["euro-7-germany-2026", "drivers-license-japan-germany", "car-insurance-switch-november-2026", "winter-tires-germany-2026"]
 official_sources:
   - title: "ADAC：車の登録と抹消のしかた"
@@ -92,6 +92,8 @@ ADACによると、乗用車の車検は、**新車は最初の登録から3年�
 期限を過ぎると、過料がかかります。乗用車の場合、期限から2か月以内は過料の対象外で、2〜4か月の超過で15ユーロ、4〜8か月で25ユーロ、8か月を超えると60ユーロです（[過料の一覧（BKatV）付表 番号186.2](https://www.gesetze-im-internet.de/bkatv_2013/anlage.html)、2026年11月14日確認）。ADACは、期限を2か月以上過ぎると追加の検査が必要になり費用が上がると案内しています（検査の指針の原典は未確認）。
 
 ![乗用車の車検は新車が最初の登録から3年後、その後は2年ごとで、ナンバープレートのステッカーで次の年と月が分かり、期限から2か月を超えると細かい検査が必要になることを示した図](/assets/images/living/car-inspection-intervals.svg "図解：J-Connect。ADACの資料に基づく（2026年10月29日参照）。")
+
+![工場で自動車のタイヤとブレーキを点検する整備士](/assets/images/living/buying-registering-car-germany-scene-20261202.webp "AI生成の編集イメージ。工場で自動車のタイヤとブレーキを点検する整備士。")
 
 ## Euro 7の適用日程と新車購入への影響
 

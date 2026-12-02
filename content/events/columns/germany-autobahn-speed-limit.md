@@ -29,14 +29,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-26"
-updated_at: "2026-10-26"
+updated_at: "2026-12-02"
 last_verified: "2026-10-26"
 canonical_url: "/germany/ja/events/columns/germany-autobahn-speed-limit/"
 official_url: "https://www.gesetze-im-internet.de/babrigeschwv_1978/BJNR018240978.html"
 image: "/assets/img/events/germany-autobahn-speed-limit.webp"
-image_alt: "緑の田園地帯を通るアウトバーンと、走る車を描いたイラスト"
-image_caption: "イラスト：J-Connect。アウトバーンのテーマを表したもので、特定の区間を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "緑の丘陵地帯を通るドイツのアウトバーンと車両"
+image_caption: "AI生成の編集イメージ。緑の丘陵地帯を通るドイツのアウトバーンと車両。"
+image_credit: "J-Connect"
 ---
 
 # アウトバーンは本当に速度無制限？｜「推奨130km/h」の意味と、最初のアウトバーンがケルンにあった話

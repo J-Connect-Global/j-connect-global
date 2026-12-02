@@ -27,14 +27,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-15"
+updated_at: "2026-12-02"
 last_verified: "2026-11-15"
 canonical_url: "/germany/ja/events/columns/st-martin-day-germany/"
 official_url: "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Sankt-Martin-Braeuche-zum-Martinsfest-mit-Laternen-Liedern-und-Gaensen/"
 image: "/assets/img/events/st-martin-day-germany.webp"
-image_alt: "夜の街並みに、丸・星・月の形の色とりどりの紙ランタンが棒の先で灯っている様子を描いたイラスト"
-image_caption: "イラスト：J-Connect。ランタン行列のイメージで、特定の行事や場所を再現していません。"
-image_credit: "Illustration / J-Connect"
+image_alt: "聖マルティン祭の夕方、色とりどりのランタンを手に歩く子どもたち"
+image_caption: "AI生成の編集イメージ。聖マルティン祭の夕方、色とりどりのランタンを手に歩く子どもたち。"
+image_credit: "J-Connect"
 ---
 
 # ドイツの聖マルティン祭とは？｜11月11日のランタン行列と参加前の確認
@@ -74,8 +74,6 @@ image_credit: "Illustration / J-Connect"
 3. **教会や地域団体の予定を見る**：教会の掲示、地域団体の告知、自治体の行事カレンダーも確認先になります。
 4. **直前の変更を確認する**：天候、工事、交通規制などで集合場所やルートが変わる場合があります。開催日だけでなく、当日の案内も見てください。
 
-![初めてランタン行列に参加する前に確認したい5項目を示す図](/assets/images/events/st-martin-day-germany-checklist.svg "図解：J-Connect作成。参加前の確認事項を整理したものです。")
-
 ## 子どものランタンと夜道の安全
 
 - **LEDライトは火を使わない選択肢**：紙のランタンでも、LEDのランタン棒ならろうそくの火を扱わずに済みます。
@@ -83,6 +81,8 @@ image_credit: "Illustration / J-Connect"
 - **ランタンに火が付いたら持ち歩かない**：消防の案内は、燃えたランタンを不燃性の場所に置き、周囲の安全を確保するよう勧めています。
 - **帰り道も見える服装にする**：反射材の付いた上着や反射バンドがあると、暗い道で車や自転車から見つけてもらいやすくなります。
 - **大きな火は主催者の管理に従う**：柵や案内の外から近づかず、子どもだけで火に近寄らせないでください。
+
+![聖マルティン祭の星形のランタンを手作りする親子の手元](/assets/images/events/st-martin-day-germany-scene-20261202.webp "AI生成の編集イメージ。聖マルティン祭の星形のランタンを手作りする親子の手元。")
 
 ## 初めて参加する人の確認リスト
 

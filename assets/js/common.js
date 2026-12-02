@@ -221,8 +221,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css;
     document.head.append(link);
   }
+  if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/jc-reader-tools.js?v=20261202a';
+  reader.src = '/assets/js/jc-reader-tools.js?v=20261202b';
+  reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);
 });

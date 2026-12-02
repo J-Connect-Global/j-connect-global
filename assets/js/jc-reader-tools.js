@@ -1,6 +1,8 @@
 /* J-Connect reader tools. All personal data stays in this browser. */
 (() => {
   'use strict';
+  if (window.__jcReaderTools) return;
+  window.__jcReaderTools = true;
   const MY_URL = '/germany/ja/my/';
   const SAVED_KEY = 'jconnectLivingSavedArticles';
   const TASKS_KEY = 'jconnectMyTasksV1';
@@ -190,6 +192,8 @@
       } catch (error) { if (ticket === generation) output.replaceChildren(node('p', { class: 'jcr-status' }, error.message || '検索に失敗しました。'), node('a', { href: `/germany/ja/search/?q=${encodeURIComponent(question)}` }, '通常のサイト内検索を使う')); }
       finally { if (ticket === generation) submit.disabled = false; }
     });
+    section.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });
+    section.removeAttribute('aria-busy');
   }
 
   function initArticle(articleBody) {
@@ -365,6 +369,8 @@
     window.addEventListener('storage', event => { if (event.key === SAVED_KEY || event.key === TASKS_KEY) render(); });
     window.addEventListener('pageshow', render);
     render();
+    page.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });
+    page.removeAttribute('aria-busy');
     articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); renderSaved(); });
   }
   const search = document.querySelector('[data-jc-ai-search]'); if (search) initSearch(search);

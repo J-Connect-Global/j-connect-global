@@ -50,9 +50,9 @@ image_credit: "Wikimedia Commons / Amel / CC BY-SA 3.0"
 
 昼間に大聖堂の八角形の礼拝堂を見学してから、夕方に灯りのともった市へ出ると、同じ広場の表情が大きく変わるのが分かります。歴史の重い建物と、温かい飲み物を手にした人のにぎわいが同じ場所にあることが、アーヘンの市の個性です。
 
-![青い夕空の下のアーヘン市庁舎とクリスマスマーケットの飾り](/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp "過去のアーヘン・クリスマスマーケットの夕景。開催年によって会場の装飾や配置は異なります。（撮影：J-Connect編集部）")
+![青い夕空の下のアーヘン市庁舎とクリスマスマーケットの飾り](/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp "過去のアーヘン・クリスマスマーケットの夕景。開催年によって会場の装飾や配置は異なります（2023年撮影）（撮影：J-Connect編集部）")
 
-![アーヘン市庁舎の外壁と過去のクリスマスマーケットのイルミネーション](/assets/images/events/market-rathaus-facade-editorial-photo.webp "アーヘン市庁舎の外壁と過去のクリスマスマーケットのイルミネーション（撮影：J-Connect編集部）")
+![アーヘン市庁舎の外壁と過去のクリスマスマーケットのイルミネーション](/assets/images/events/market-rathaus-facade-editorial-photo.webp "アーヘン市庁舎の外壁と過去のクリスマスマーケットのイルミネーション（2023年撮影）（撮影：J-Connect編集部）")
 
 ## プリンテンの市から始まった
 

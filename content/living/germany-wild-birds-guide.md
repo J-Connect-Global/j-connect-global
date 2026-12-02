@@ -130,7 +130,7 @@ note: 動きが速いため、色より体形と群れ方が分かりやすい�
 
 ## ライン川と池で見る水鳥
 
-![水面を泳ぐカンムリカイツブリ](/assets/images/living/great-crested-grebe-water-editorial-photo.webp "水面を泳ぐカンムリカイツブリ（撮影地未確定）（撮影：J-Connect編集部）")
+![水面を泳ぐカンムリカイツブリ](/assets/images/living/great-crested-grebe-water-editorial-photo.webp "水面を泳ぐカンムリカイツブリ（2026年撮影）（撮影：J-Connect編集部）")
 
 ### マガモ
 
@@ -144,13 +144,13 @@ note: 動きが速いため、色より体形と群れ方が分かりやすい�
 
 黒く細長い体で、水面に低く浮かび、長く潜ります。岸や杭の上で翼を広げて乾かす姿が印象的です。ライン川では、飛ぶと首を伸ばした黒いシルエットになります。
 
-![翼を広げて水辺で羽を乾かすカワウ](/assets/images/living/cormorant-wings-drying-editorial-photo.webp "水辺で翼を広げるカワウ（撮影：J-Connect編集部）")
+![翼を広げて水辺で羽を乾かすカワウ](/assets/images/living/cormorant-wings-drying-editorial-photo.webp "水辺で翼を広げるカワウ（2023年撮影）（撮影：J-Connect編集部）")
 
 ### アオサギ
 
 灰色の大きな体、長い脚とくちばしを持ち、水辺でほとんど動かず魚を待ちます。飛ぶときは首を縮めるため、首を伸ばして飛ぶコウノトリ類と見分けられます。大都市の小さな池にも現れ、都市の水辺が魚や両生類を支えていることを教えてくれます。
 
-![水辺に立つ長い首のアオサギ](/assets/images/living/grey-heron-waterside-editorial-photo.webp "水辺で静かに立っているアオサギ（撮影：J-Connect編集部）")
+![水辺に立つ長い首のアオサギ](/assets/images/living/grey-heron-waterside-editorial-photo.webp "水辺で静かに立っているアオサギ（2022年撮影）（撮影：J-Connect編集部）")
 
 ### カワセミ
 
@@ -248,11 +248,11 @@ note: 飼育個体に由来する都市の個体群です。
 
 ![NRWの湖畔で自然を観察する人々](/assets/images/living/nrw-lakeside-short-loop-editorial-v1.webp "AI生成の編集イメージ。実在の公園、観察者、鳥ではありません。")
 
-![ナイルガンの親鳥の下に集まるひな](/assets/images/living/egyptian-goose-goslings-editorial-photo.webp "ひなが親鳥の体の下に集まる様子（撮影：J-Connect編集部）")
+![ナイルガンの親鳥の下に集まるひな](/assets/images/living/egyptian-goose-goslings-editorial-photo.webp "ひなが親鳥の体の下に集まる様子（2022年撮影）（撮影：J-Connect編集部）")
 
-![独特の目の周りの模様を持つナイルガンのつがい](/assets/images/living/egyptian-goose-pair-editorial-photo.webp "独特の目の周りの模様を持つナイルガンのつがい（撮影地未確定）（撮影：J-Connect編集部）")
+![独特の目の周りの模様を持つナイルガンのつがい](/assets/images/living/egyptian-goose-pair-editorial-photo.webp "独特の目の周りの模様を持つナイルガンのつがい（2022年撮影）（撮影：J-Connect編集部）")
 
-![黒い首と白い頬のカナダガンとひな](/assets/images/living/canada-geese-goslings-editorial-photo.webp "黒い首と白い頬のカナダガンとひな（撮影地未確定）（撮影：J-Connect編集部）")
+![黒い首と白い頬のカナダガンとひな](/assets/images/living/canada-geese-goslings-editorial-photo.webp "黒い首と白い頬のカナダガンとひな（2022年撮影）（撮影：J-Connect編集部）")
 
 ## 観察するときに大切なこと
 

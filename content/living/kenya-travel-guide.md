@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/kenya-travel-guide/"
 image: "/assets/images/living/kenya-editorial-006.webp"
 image_alt: "草原を歩く大きなゾウと小さなゾウ"
-image_caption: "草原を歩く大きなゾウと小さなゾウ。ケニアで撮影。詳細な撮影地点は未確認｜J-Connect編集部撮影"
+image_caption: "草原を歩く大きなゾウと小さなゾウ。ケニアで撮影｜J-Connect編集部撮影"
 related_articles: ["namibia-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips", "tanzania-travel-guide"]
 official_sources:
   - title: "日本外務省：危険情報（2026年12月2日確認）"
@@ -51,7 +51,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/kenya-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/kenya-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 最初に確認｜安全・感染症・入国保険
 
@@ -65,7 +65,7 @@ official_sources:
 
 沿岸中心ならモンバサ（MBA）も検索候補ですが、サファリ拠点との位置関係を先に考えましょう。ナイロビ周辺の小型機はウィルソン空港（WIL）を利用する便があり、NBOと同じ空港ではありません。国際線から小型機へ乗り換える場合、空港間移動と渋滞、荷物重量の上限を予約前に確認します。料金表の安さだけで、別空港間の短い乗継を組まないようにしてください。
 
-![円筒形の高層建築と街路樹](/assets/images/living/kenya-editorial-012.webp "円筒形の高層建築と街路樹。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![円筒形の高層建築と街路樹](/assets/images/living/kenya-editorial-012.webp "円筒形の高層建築と街路樹。ケニアで撮影（撮影：J-Connect編集部）")
 
 ## サファリの行き先を選ぶ
 
@@ -84,31 +84,31 @@ official_sources:
 
 ### アンボセリと湖｜動物を景色の中で見る
 
-アンボセリでは湿地と草原を行き来する動物の姿に注目できます。遠景のキリマンジャロはタンザニアにあり、「山が見えるケニアの公園」と「登山の出発地」を混同しないことも大切です。ナクル、ボゴリア、エレメンタイタの湖群は世界遺産に登録されていますが、訪問先と道路の警戒状況は個別に判断します。本記事の出所が国単位までしか確認できない動物写真には、公園名を付けていません。
+アンボセリでは湿地と草原を行き来する動物の姿に注目できます。遠景のキリマンジャロはタンザニアにあり、「山が見えるケニアの公園」と「登山の出発地」を混同しないことも大切です。ナクル、ボゴリア、エレメンタイタの湖群は世界遺産に登録されていますが、訪問先と道路の警戒状況は個別に判断します。
 
 [アンボセリ国立公園](https://www.google.com/maps/search/?api=1&query=Amboseli+National+Park)・[ナクル湖](https://www.google.com/maps/search/?api=1&query=Lake+Nakuru+Kenya)
 
-![乾いた草むらで横を向くチーター](/assets/images/living/kenya-editorial-002.webp "乾いた草むらで横を向くチーター。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![乾いた草むらで横を向くチーター](/assets/images/living/kenya-editorial-002.webp "乾いた草むらで横を向くチーター。ケニアで撮影（撮影：J-Connect編集部）")
 
-![草原に立つ大小二頭のレイヨウ](/assets/images/living/kenya-editorial-011.webp "草原に立つ大小二頭のレイヨウ。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![草原に立つ大小二頭のレイヨウ](/assets/images/living/kenya-editorial-011.webp "草原に立つ大小二頭のレイヨウ。ケニアで撮影（撮影：J-Connect編集部）")
 
-![草原の間を流れる川](/assets/images/living/kenya-editorial-020.webp "草原の間を流れる川。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![草原の間を流れる川](/assets/images/living/kenya-editorial-020.webp "草原の間を流れる川。ケニアで撮影（撮影：J-Connect編集部）")
 
-![草原で寄り添う二頭のシマウマ](/assets/images/living/kenya-editorial-033.webp "草原で寄り添う二頭のシマウマ。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![草原で寄り添う二頭のシマウマ](/assets/images/living/kenya-editorial-033.webp "草原で寄り添う二頭のシマウマ。ケニアで撮影（撮影：J-Connect編集部）")
 
-![草木の間に立つゾウ](/assets/images/living/kenya-editorial-056.webp "草木の間に立つゾウ。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![草木の間に立つゾウ](/assets/images/living/kenya-editorial-056.webp "草木の間に立つゾウ。ケニアで撮影（撮影：J-Connect編集部）")
 
-![草原を歩くダチョウ](/assets/images/living/kenya-editorial-062.webp "草原を歩くダチョウ。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![草原を歩くダチョウ](/assets/images/living/kenya-editorial-062.webp "草原を歩くダチョウ。ケニアで撮影（撮影：J-Connect編集部）")
 
-![川岸と浅瀬に集まるカバ](/assets/images/living/kenya-editorial-067.webp "川岸と浅瀬に集まるカバ。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![川岸と浅瀬に集まるカバ](/assets/images/living/kenya-editorial-067.webp "川岸と浅瀬に集まるカバ。ケニアで撮影（撮影：J-Connect編集部）")
 
-![草原で後ろを振り向くチーター](/assets/images/living/kenya-editorial-075.webp "草原で後ろを振り向くチーター。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![草原で後ろを振り向くチーター](/assets/images/living/kenya-editorial-075.webp "草原で後ろを振り向くチーター。ケニアで撮影（撮影：J-Connect編集部）")
 
-![暗い雲と明るい空を背景にした一本の木](/assets/images/living/kenya-editorial-113.webp "暗い雲と明るい空を背景にした一本の木。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![暗い雲と明るい空を背景にした一本の木](/assets/images/living/kenya-editorial-113.webp "暗い雲と明るい空を背景にした一本の木。ケニアで撮影（撮影：J-Connect編集部）")
 
-![空を背景にしたキリンの首と顔](/assets/images/living/kenya-editorial-122.webp "空を背景にしたキリンの首と顔。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![空を背景にしたキリンの首と顔](/assets/images/living/kenya-editorial-122.webp "空を背景にしたキリンの首と顔。ケニアで撮影（撮影：J-Connect編集部）")
 
-![背の高い草に囲まれたバッファローの群れ](/assets/images/living/kenya-editorial-165.webp "背の高い草に囲まれたバッファローの群れ。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![背の高い草に囲まれたバッファローの群れ](/assets/images/living/kenya-editorial-165.webp "背の高い草に囲まれたバッファローの群れ。ケニアで撮影（撮影：J-Connect編集部）")
 
 ## 7〜9日間のモデルコース
 
@@ -148,11 +148,11 @@ official_sources:
 
 地域文化の訪問は、住民側が主体的に運営し、撮影や謝礼のルールが明確なものを選びたいところです。子どもや個人を観光の被写体として無断撮影せず、動物にも餌を与えないことを徹底します。
 
-![野菜のソースをかけたご飯と飲み物](/assets/images/living/kenya-editorial-014.webp "野菜のソースをかけたご飯と飲み物。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![野菜のソースをかけたご飯と飲み物](/assets/images/living/kenya-editorial-014.webp "野菜のソースをかけたご飯と飲み物。ケニアで撮影（撮影：J-Connect編集部）")
 
-![皿に盛られた焼いた肉と米料理](/assets/images/living/kenya-editorial-029.webp "皿に盛られた焼いた肉と米料理。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![皿に盛られた焼いた肉と米料理](/assets/images/living/kenya-editorial-029.webp "皿に盛られた焼いた肉と米料理。ケニアで撮影（撮影：J-Connect編集部）")
 
-![ご飯と肉と野菜を盛り合わせた一皿](/assets/images/living/kenya-editorial-130.webp "ご飯と肉と野菜を盛り合わせた一皿。ケニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![ご飯と肉と野菜を盛り合わせた一皿](/assets/images/living/kenya-editorial-130.webp "ご飯と肉と野菜を盛り合わせた一皿。ケニアで撮影（撮影：J-Connect編集部）")
 
 ## ドイツとの関連｜自然保護だけではない関係
 

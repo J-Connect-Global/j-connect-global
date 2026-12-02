@@ -47,7 +47,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/armenia-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/armenia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## まず結論｜エレバン連泊で近郊を選ぶ
 
@@ -73,7 +73,7 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 [共和国広場](https://www.google.com/maps/search/?api=1&query=Republic+Square+Yerevan)・[カスケード](https://www.google.com/maps/search/?api=1&query=Cascade+Yerevan)
 
-![赤や青の照明を受ける夜の噴水](/assets/images/living/armenia-editorial-066.webp "赤や青の照明を受ける夜の噴水。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![赤や青の照明を受ける夜の噴水](/assets/images/living/armenia-editorial-066.webp "赤や青の照明を受ける夜の噴水。アルメニアで撮影（撮影：J-Connect編集部）")
 
 ## ガルニとゲガルド｜異なる建築文化を見比べる
 
@@ -83,15 +83,15 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 [ガルニ神殿](https://www.google.com/maps/search/?api=1&query=Garni+Temple+Armenia)・[ゲガルド修道院](https://www.google.com/maps/search/?api=1&query=Geghard+Monastery)
 
-![木々に囲まれた険しい岩壁](/assets/images/living/armenia-editorial-025.webp "木々に囲まれた険しい岩壁。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![木々に囲まれた険しい岩壁](/assets/images/living/armenia-editorial-025.webp "木々に囲まれた険しい岩壁。アルメニアで撮影（撮影：J-Connect編集部）")
 
-![石の台にともる細いろうそく](/assets/images/living/armenia-editorial-027.webp "石の台にともる細いろうそく。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![石の台にともる細いろうそく](/assets/images/living/armenia-editorial-027.webp "石の台にともる細いろうそく。アルメニアで撮影（撮影：J-Connect編集部）")
 
-![石造空間に刻まれた装飾的な十字架](/assets/images/living/armenia-editorial-028.webp "石造空間に刻まれた装飾的な十字架。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![石造空間に刻まれた装飾的な十字架](/assets/images/living/armenia-editorial-028.webp "石造空間に刻まれた装飾的な十字架。アルメニアで撮影（撮影：J-Connect編集部）")
 
-![岩壁に彫られた複数の十字架](/assets/images/living/armenia-editorial-029.webp "岩壁に彫られた複数の十字架。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![岩壁に彫られた複数の十字架](/assets/images/living/armenia-editorial-029.webp "岩壁に彫られた複数の十字架。アルメニアで撮影（撮影：J-Connect編集部）")
 
-![縦方向の柱状節理が見える岩壁](/assets/images/living/armenia-editorial-040.webp "縦方向の柱状節理が見える岩壁。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![縦方向の柱状節理が見える岩壁](/assets/images/living/armenia-editorial-040.webp "縦方向の柱状節理が見える岩壁。アルメニアで撮影（撮影：J-Connect編集部）")
 
 ## セヴァン湖｜「湖一周」を前提にしない
 
@@ -101,9 +101,9 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 [セヴァナヴァンクの位置](https://www.google.com/maps/search/?api=1&query=Sevanavank+Armenia)
 
-![緑の平原の向こうにかすむ山並み](/assets/images/living/armenia-editorial-001.webp "緑の平原の向こうにかすむ山並み。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![緑の平原の向こうにかすむ山並み](/assets/images/living/armenia-editorial-001.webp "緑の平原の向こうにかすむ山並み。アルメニアで撮影（撮影：J-Connect編集部）")
 
-![木々の間を流れる岩の多い小川](/assets/images/living/armenia-editorial-035.webp "木々の間を流れる岩の多い小川。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![木々の間を流れる岩の多い小川](/assets/images/living/armenia-editorial-035.webp "木々の間を流れる岩の多い小川。アルメニアで撮影（撮影：J-Connect編集部）")
 
 ## 食文化｜ラヴァシュ、香草、煮込み、甘い焼き菓子
 
@@ -117,11 +117,11 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 野菜、香草、ナッツ、乳製品を使う料理も多く、アレルギーがあれば料理名だけで判断せず材料を尋ねます。市場で買った肉や乳製品、植物などをドイツへ持ち帰る際は税関規則を確認してください。食文化を楽しむことと輸入できることは別です。
 
-![屋台に並ぶ果実の加工品と串状の菓子](/assets/images/living/armenia-editorial-022.webp "屋台に並ぶ果実の加工品と串状の菓子。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![屋台に並ぶ果実の加工品と串状の菓子](/assets/images/living/armenia-editorial-022.webp "屋台に並ぶ果実の加工品と串状の菓子。アルメニアで撮影（撮影：J-Connect編集部）")
 
-![色鮮やかなドライフルーツ](/assets/images/living/armenia-editorial-023.webp "色鮮やかなドライフルーツ。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![色鮮やかなドライフルーツ](/assets/images/living/armenia-editorial-023.webp "色鮮やかなドライフルーツ。アルメニアで撮影（撮影：J-Connect編集部）")
 
-![皿に盛られたゆでザリガニ](/assets/images/living/armenia-editorial-036.webp "皿に盛られたゆでザリガニ。アルメニアで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![皿に盛られたゆでザリガニ](/assets/images/living/armenia-editorial-036.webp "皿に盛られたゆでザリガニ。アルメニアで撮影（撮影：J-Connect編集部）")
 
 ## 5日間のモデルコースと現地の足
 

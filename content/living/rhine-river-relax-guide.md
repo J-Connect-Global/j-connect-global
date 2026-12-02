@@ -57,7 +57,7 @@ image_alt: "ライン川、古城、ぶどう畑、川辺の町をイメージ�
 
 都市河岸には祭りや市場も集まり、川は日常と祝祭をつなぐ公共空間です。ただし、増水時には同じ場所が閉鎖されます。川を完全に制御した広場ではなく、水位に応じて使い方が変わる場所であることも重要です。
 
-![デュッセルドルフのライン川岸、遠くのライン塔と市街地](/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp "デュッセルドルフのライン川沿いの風景（撮影：J-Connect編集部）")
+![デュッセルドルフのライン川岸、遠くのライン塔と市街地](/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp "デュッセルドルフのライン川沿いの風景（2025年撮影）（撮影：J-Connect編集部）")
 
 ## ジーベンゲビルゲで伝説と国民像を見る
 
@@ -77,9 +77,9 @@ image_alt: "ライン川、古城、ぶどう畑、川辺の町をイメージ�
 
 ワインを飲まない人でも、ぶどう畑の季節、石垣、収穫道、地域料理から文化を味わえます。試飲を旅の目的にせず、土地と仕事の関係を見る選択肢もあります。
 
-![ライン川を見下ろす斜面に並ぶ葡萄畑](/assets/images/living/rhine-vineyards-slope-editorial-photo.webp "ライン川沿いの斜面に広がる葡萄畑（撮影：J-Connect編集部）")
+![ライン川を見下ろす斜面に並ぶ葡萄畑](/assets/images/living/rhine-vineyards-slope-editorial-photo.webp "ライン川沿いの斜面に広がる葡萄畑（2024年撮影）（撮影：J-Connect編集部）")
 
-![ライン川の岸辺とぶどう畑の広がる斜面](/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp "ライン川の岸辺とぶどう畑の広がる斜面（撮影：J-Connect編集部）")
+![ライン川の岸辺とぶどう畑の広がる斜面](/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp "ライン川の岸辺とぶどう畑の広がる斜面（2024年撮影）（撮影：J-Connect編集部）")
 
 ## ロマン主義がつくったラインのイメージ
 

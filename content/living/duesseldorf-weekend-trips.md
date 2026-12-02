@@ -136,9 +136,9 @@ official_sources:
 - **現地予算と予約**　大人1人1日€20〜40。大人€5、18歳未満は証明書提示で無料。通常シーズンは4〜11月、入場枠は正時。10人以上は事前連絡。
 - **現地の目印**　Museum Rotes Haus、Laufenstraße 10、Monschau。[施設・観光局の公式案内](https://rotes-haus-monschau.de/besucherinfos/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20Rotes%20Haus%E3%80%81Laufenstra%C3%9Fe%2010%E3%80%81Monschau%20%E3%83%89%E3%82%A4%E3%83%84)
 
-![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（撮影：J-Connect編集部）")
+![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
 
-![丘の上から見下ろすモンシャウの町並み](/assets/images/living/monschau-hillside-overview-editorial-photo.webp "丘の上から見下ろすモンシャウの町並み（撮影：J-Connect編集部）")
+![丘の上から見下ろすモンシャウの町並み](/assets/images/living/monschau-hillside-overview-editorial-photo.webp "丘の上から見下ろすモンシャウの町並み（2025年撮影）（撮影：J-Connect編集部）")
 
 ### フェンロー（Venlo）
 
@@ -231,13 +231,13 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **現地予算と予約**　大人1人1日€25〜55。通常の城内ガイドは約40分、予約不要。大人は2026年€10、2027年€12。冬季・催事日は最終見学時刻や実施言語を確認。
 - **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
 
-![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（撮影：J-Connect編集部）")
+![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（2025年撮影）（撮影：J-Connect編集部）")
 
-![コッヘム旧市街の木組み家屋と教会の塔](/assets/images/living/cochem-old-town-timber-editorial-photo.webp "コッヘム旧市街の木組み家屋と教会の塔（撮影：J-Connect編集部）")
+![コッヘム旧市街の木組み家屋と教会の塔](/assets/images/living/cochem-old-town-timber-editorial-photo.webp "コッヘム旧市街の木組み家屋と教会の塔（2025年撮影）（撮影：J-Connect編集部）")
 
-![ライヒスブルク城を見上げる花壇と石垣](/assets/images/living/cochem-reichsburg-garden-editorial-photo.webp "ライヒスブルク城を見上げる花壇と石垣（撮影：J-Connect編集部）")
+![ライヒスブルク城を見上げる花壇と石垣](/assets/images/living/cochem-reichsburg-garden-editorial-photo.webp "ライヒスブルク城を見上げる花壇と石垣（2025年撮影）（撮影：J-Connect編集部）")
 
-![モーゼル川とコッヘムの家並み、斜面のぶどう畑](/assets/images/living/cochem-moselle-vineyard-town-editorial-photo.webp "モーゼル川とコッヘムの家並み、斜面のぶどう畑（撮影：J-Connect編集部）")
+![モーゼル川とコッヘムの家並み、斜面のぶどう畑](/assets/images/living/cochem-moselle-vineyard-town-editorial-photo.webp "モーゼル川とコッヘムの家並み、斜面のぶどう畑（2025年撮影）（撮影：J-Connect編集部）")
 
 ### ベルンカステル＝クース｜モーゼルのワイン産地
 
@@ -266,7 +266,7 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **現地予算と予約**　大人1人1日€25～60。博物館公式のTicketsへ。中央駅からの列車はNSで別途乗車券と時刻を確認。
 - **現地の目印**　Spoorwegmuseum, Maliebaanstation 16, Utrecht。[施設・観光局の公式案内](https://www.spoorwegmuseum.nl/en/visit/visitor-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Spoorwegmuseum%2C%20Maliebaanstation%2016%2C%20Utrecht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
-![ユトレヒトの運河沿いにある水辺の低いテラスと建物](/assets/images/living/utrecht-oudegracht-canal-editorial-photo.webp "ユトレヒトの旧運河オウデグラハト（撮影：J-Connect編集部）")
+![ユトレヒトの運河沿いにある水辺の低いテラスと建物](/assets/images/living/utrecht-oudegracht-canal-editorial-photo.webp "ユトレヒトの旧運河オウデグラハト（2026年撮影）（撮影：J-Connect編集部）")
 
 ### デルフト（Delft）
 
@@ -277,11 +277,11 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **現地予算と予約**　大人1人1日€25～55。公式Book your ticketから購入。通常の見学は大人€17.50。体験は別枠で空きと料金を確認。
 - **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
-![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（撮影：J-Connect編集部）")
+![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（2026年撮影）（撮影：J-Connect編集部）")
 
-![デルフトのマルクト広場と市庁舎](/assets/images/living/delft-markt-stadhuis-editorial-photo.webp "デルフトのマルクト広場と市庁舎（撮影：J-Connect編集部）")
+![デルフトのマルクト広場と市庁舎](/assets/images/living/delft-markt-stadhuis-editorial-photo.webp "デルフトのマルクト広場と市庁舎（2026年撮影）（撮影：J-Connect編集部）")
 
-![デルフトの街路から望む旧教会の塔](/assets/images/living/delft-oude-kerk-street-editorial-photo.webp "デルフトの街路から望む旧教会の塔（撮影：J-Connect編集部）")
+![デルフトの街路から望む旧教会の塔](/assets/images/living/delft-oude-kerk-street-editorial-photo.webp "デルフトの街路から望む旧教会の塔（2026年撮影）（撮影：J-Connect編集部）")
 
 ### ブリュッセル（Bruxelles / Brussel）
 

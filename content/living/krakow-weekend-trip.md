@@ -49,7 +49,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![クラクフの中央市場広場に建つ織物会館](/assets/images/living/krakow-cloth-hall-market-editorial-photo.webp "中央市場広場にある織物会館（撮影：J-Connect編集部）")
 
-![夜の中央市場広場から望む織物会館](/assets/images/living/cloth-hall-night-editorial-photo.webp "夜の中央市場広場から望む織物会館（撮影：J-Connect編集部）")
+![夜の中央市場広場から望む織物会館](/assets/images/living/cloth-hall-night-editorial-photo.webp "夜の中央市場広場から望む織物会館（2023年撮影）（撮影：J-Connect編集部）")
 
 ![中央市場広場に面する聖マリア教会](/assets/images/living/st-mary-basilica-market-editorial-photo.webp "中央市場広場に面する聖マリア教会（撮影：J-Connect編集部）")
 
@@ -63,9 +63,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![花壇越しに見えるクラクフのヴァヴェル城と聖堂](/assets/images/living/krakow-wawel-castle-garden-editorial-photo.webp "庭園から望むヴァヴェルの建物群（撮影：J-Connect編集部）")
 
-![ヴィスワ川の向こうに立つヴァヴェル城と丘](/assets/images/living/krakow-wawel-vistula-editorial-photo.webp "ヴィスワ川から望むヴァヴェル城（撮影：J-Connect編集部）")
+![ヴィスワ川の向こうに立つヴァヴェル城と丘](/assets/images/living/krakow-wawel-vistula-editorial-photo.webp "ヴィスワ川から望むヴァヴェル城（2023年撮影）（撮影：J-Connect編集部）")
 
-![ヴァヴェル城のレンガの城壁と宮殿](/assets/images/living/wawel-castle-brick-walls-editorial-photo.webp "ヴァヴェル城のレンガの城壁と宮殿（撮影：J-Connect編集部）")
+![ヴァヴェル城のレンガの城壁と宮殿](/assets/images/living/wawel-castle-brick-walls-editorial-photo.webp "ヴァヴェル城のレンガの城壁と宮殿（2023年撮影）（撮影：J-Connect編集部）")
 
 ## カジミエシュを「雰囲気」で消費しない
 
@@ -95,7 +95,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 二日目はカジミエシュを歩き、シナゴーグまたは歴史展示を一つ選びます。その後にヴィスワ川沿いで街の輪郭を眺め、重い歴史を自分の中で整理する時間を取ります。
 
-![クラクフのヴィスワ川とアーチ形の歩道橋](/assets/images/living/vistula-pedestrian-bridge-editorial-photo.webp "クラクフのヴィスワ川とアーチ形の歩道橋（撮影：J-Connect編集部）")
+![クラクフのヴィスワ川とアーチ形の歩道橋](/assets/images/living/vistula-pedestrian-bridge-editorial-photo.webp "クラクフのヴィスワ川とアーチ形の歩道橋（2023年撮影）（撮影：J-Connect編集部）")
 
 ## 交通・予約で必要なこと
 

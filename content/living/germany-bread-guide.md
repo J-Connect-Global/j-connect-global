@@ -97,7 +97,7 @@ pairing: そのまま、またはバターを薄く挟んで。太い部分を�
 note: 同じ製法の丸いパンや棒形もあります。結び目の形だけでは、甘いブレーツェルとの区別はできません。
 :::
 
-![いろいろな形の小型パンの一例](/assets/images/living/small-bread-rolls-example-editorial-photo.webp "いろいろな形の小型パンの一例（撮影地・種類未確定）（撮影：J-Connect編集部）")
+![いろいろな形の小型パンの一例](/assets/images/living/small-bread-rolls-example-editorial-photo.webp "いろいろな形の小型パンの一例（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 毎日の食卓を支える、小麦とライ麦のパン
 

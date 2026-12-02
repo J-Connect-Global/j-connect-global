@@ -33,10 +33,12 @@ for (const file of walk(path.join(root, 'germany', 'ja'))) {
   let creditedFigures = 0;
   for (const [, figure] of article.matchAll(/<figure\b[^>]*>([\s\S]*?)<\/figure>/g)) {
     const src = figure.match(/<img\b[^>]*?\ssrc="([^"]+)"/)?.[1];
-    if (src?.endsWith('-editorial-photo.webp')) {
-      assert.match(figure, /<figcaption\b[^>]*>[\s\S]*?<strong class="article-editorial-photo-credit">J-Connect編集部撮影<\/strong>[\s\S]*?<\/figcaption>/,
+    if (src?.endsWith('-editorial-photo.webp') || /-editorial-\d{3}\.webp$/.test(src || '')) {
+      const editorialCaption = figure.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/)?.[1] || '';
+      assert.match(editorialCaption, /<strong class="article-editorial-photo-credit">J-Connect編集部撮影<\/strong>/,
         `${label}: ${src} needs a visible editorial photography credit directly below the photo.`);
       assert.ok(fs.existsSync(path.join(root, src)), `${label}: missing editorial photograph ${src}.`);
+      assert.doesNotMatch(editorialCaption, /未確認|未確定|とは断定していません|同定はしていない|特定していない/, `${label}: editorial photograph ${src} must describe confirmed subjects without unresolved editorial notes.`);
       editorialPhotoCount += 1;
     }
     const credit = credits.get(src);

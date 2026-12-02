@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/uae-travel-guide/"
 image: "/assets/images/living/uae-editorial-024.webp"
 image_alt: "ヤシの間にそびえるブルジュ・ハリファ"
-image_caption: "ドバイのブルジュ・ハリファ｜J-Connect編集部撮影"
+image_caption: "ドバイのブルジュ・ハリファ（2025年撮影）｜J-Connect編集部撮影"
 related_articles: ["jordan-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
   - title: "日本外務省危険情報（2026年12月2日確認）"
@@ -48,7 +48,7 @@ UAEには、高層建築だけでなく、交易の町、風を取り込む建�
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/uae-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/uae-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## ドバイとアブダビを区別する
 
@@ -60,19 +60,21 @@ UAEには、高層建築だけでなく、交易の町、風を取り込む建�
 
 UAEは七つの首長国からなり、ドバイは国名ではありません。都市間の距離を考慮せず、ドバイのホテルから全国の名所へ簡単に歩いて行けるような構成は避けましょう。文化を読む際も、港町・砂漠・オアシスそれぞれの環境が生活をどう形づくったかを分けて見ると理解しやすくなります。
 
-![水面の向こうに並ぶドバイ中心部の建物](/assets/images/living/uae-editorial-038.webp "ドバイのダウンタウンの水辺（撮影：J-Connect編集部）")
+![水面の向こうに並ぶドバイ中心部の建物](/assets/images/living/uae-editorial-038.webp "ドバイのダウンタウンの水辺（2025年撮影）（撮影：J-Connect編集部）")
 
-![ブルジュ・ハリファの前で高く上がる噴水](/assets/images/living/uae-editorial-047.webp "ドバイの噴水と高層建築の夕景。撮影当時の記録（撮影：J-Connect編集部）")
+![ブルジュ・ハリファの前で高く上がる噴水](/assets/images/living/uae-editorial-047.webp "ドバイの噴水と高層建築の夕景（2025年撮影）（撮影：J-Connect編集部）")
 
 ![ヤシと芝生の向こうに立つピンク色のホテル](/assets/images/living/uae-editorial-150.webp "ドバイのアトランティス・ザ・パームの外観（撮影：J-Connect編集部）")
+
+![水辺に並ぶ砂色の建物とアーチ窓](/assets/images/living/uae-editorial-142.webp "ドバイ中心部の水辺に並ぶアラブ風の建築（撮影：J-Connect編集部）")
 
 ## アル・ファヒディとクリーク｜高層ビル以前の都市
 
 アル・ファヒディ歴史地区は、クリーク沿いの古いドバイを知る入口です。風の塔、狭い路地、中庭などに注目すると、冷房が普及する前に熱と風にどう対応していたかという視点が生まれます。観光局はこの地区を19世紀半ばの暮らしを知る文化地区として紹介しています。[アル・ファヒディ](https://www.google.com/maps/search/?api=1&query=Al+Fahidi+Historical+Neighbourhood)・[ドバイ・クリーク](https://www.google.com/maps/search/?api=1&query=Dubai+Creek)
 
-市場を背景にした写真では、商品や建築だけでなく撮影された人のプライバシーにも注意が必要です。昔の写真が現在の営業状況や通行可能性を証明するわけではありません。記事の写真は撮影当時の記録として読み、展示内容や施設の現況は運営者の案内と分けて扱います。
+市場で人物を撮影する際は、本人の許可を取るようにしましょう。展示内容や営業時間は運営者の案内で確認できます。
 
-![砂色の建物に設けられた風を取り込む塔](/assets/images/living/uae-editorial-112.webp "UAEで撮影した風塔のある建築（施設名は未確認）（撮影：J-Connect編集部）")
+![砂色の建物に設けられた風を取り込む塔](/assets/images/living/uae-editorial-112.webp "UAEで撮影した風塔のある建築（撮影：J-Connect編集部）")
 
 ## アブダビ｜宗教建築と美術を読む
 
@@ -83,6 +85,8 @@ UAEは七つの首長国からなり、ドバイは国名ではありません�
 ## アル・アインと砂漠｜水と暮らしの関係
 
 アル・アインのオアシスやアル・ジャヒリ砦は、海沿いの大都市とは異なる内陸の文化を知る場所です。乾燥地の風景を見るときは、緑が維持される仕組みや集落と水の位置関係にも注目できます。[アル・アイン・オアシス](https://www.google.com/maps/search/?api=1&query=Al+Ain+Oasis)
+
+![飛行機の窓から見渡す赤みがかった砂漠](/assets/images/living/uae-editorial-203.webp "機窓から見渡す広大な砂漠（撮影：J-Connect編集部）")
 
 ## エミラティ料理と多文化の食卓
 
@@ -96,9 +100,9 @@ Emiratesの公式ページにはデュッセルドルフ〜ドバイの便が掲
 
 UAEを経由する他国旅行でも、空港から出るか、別切り券か、荷物を一度受け取るかで必要な手続きが変わります。代替経路と航空会社の変更条件を確認することが、ドイツ在住者にとって実用的な備えです。
 
-![高架に連なる流線形の駅舎](/assets/images/living/uae-editorial-113.webp "ドバイの都市鉄道の駅舎（駅名は未確認）（撮影：J-Connect編集部）")
+![高架に連なる流線形の駅舎](/assets/images/living/uae-editorial-113.webp "ドバイの都市鉄道の駅舎（撮影：J-Connect編集部）")
 
-![飛行機から見下ろす沿岸の市街地](/assets/images/living/uae-editorial-197.webp "UAEの沿岸都市の空撮風景（都市の詳細は未確認）（撮影：J-Connect編集部）")
+![飛行機から見下ろす沿岸の市街地](/assets/images/living/uae-editorial-197.webp "UAEの沿岸都市の空撮風景（撮影：J-Connect編集部）")
 
 ![海に広がる人工島群と飛行機のエンジン](/assets/images/living/uae-editorial-201.webp "ドバイ沖の人工島群を飛行機から望む景観（撮影：J-Connect編集部）")
 

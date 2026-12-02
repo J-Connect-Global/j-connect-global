@@ -90,7 +90,7 @@ official_sources:
 
 30日間の最低価格表示には、個別の値引きや、傷みやすい商品の期限接近を明示して行う割引などの例外があります。期限が迫った商品のシールには、値引きの大きさよりも、使える日までに食べ切れる量かをまず確認しましょう。[ドイツ価格表示令第11条](https://www.gesetze-im-internet.de/pangv_2022/__11.html)
 
-![Dauertiefpreis（通常の低価格）と書かれた過去の店頭値札の例。現在の価格ではありません](/assets/images/living/retail-dauertiefpreis-label-editorial-photo.webp "Dauertiefpreis（通常の低価格）と書かれた過去の店頭値札の例。現在の価格ではありません。（撮影：J-Connect編集部）")
+![Dauertiefpreis（通常の低価格）と書かれた過去の店頭値札の例。現在の価格ではありません](/assets/images/living/retail-dauertiefpreis-label-editorial-photo.webp "Dauertiefpreis（通常の低価格）と書かれた過去の店頭値札の例。現在の価格ではありません（2023年撮影）（撮影：J-Connect編集部）")
 
 ## 手順｜年末の買い物を、支店別チラシからレシートまで確認する
 

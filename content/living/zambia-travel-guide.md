@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/zambia-travel-guide/"
 image: "/assets/images/living/zambia-editorial-004.webp"
 image_alt: "深い峡谷の崖から流れ落ちる滝"
-image_caption: "ビクトリアの滝の峡谷と水流。厳密な撮影地点は未確認｜J-Connect編集部撮影"
+image_caption: "ビクトリアの滝の峡谷と水流｜J-Connect編集部撮影"
 related_articles: ["botswana-travel-guide", "zimbabwe-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
   - title: "日本外務省（2026年12月2日確認）"
@@ -45,7 +45,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/zambia-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/zambia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 滝の旅とサファリの旅を分けて考える
 
@@ -57,11 +57,11 @@ official_sources:
 
 日数は移動・休養も含む編集部の提案です。公園を増やすより、同じ場所に数泊して朝夕の自然の変化を見る方が、移動中心の旅になるのを防げます。
 
-![草むらで寄り添う大きなヒヒと子どものヒヒ](/assets/images/living/zambia-editorial-008.webp "草むらで見られたヒヒ。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![草むらで寄り添う大きなヒヒと子どものヒヒ](/assets/images/living/zambia-editorial-008.webp "草むらで見られたヒヒ（撮影：J-Connect編集部）")
 
-![岩が透けて見える穏やかな水辺と緑の岸](/assets/images/living/zambia-editorial-052.webp "岩のある穏やかな水辺。詳細な河川名と撮影地は未確認（撮影：J-Connect編集部）")
+![岩が透けて見える穏やかな水辺と緑の岸](/assets/images/living/zambia-editorial-052.webp "岩のある穏やかな水辺（撮影：J-Connect編集部）")
 
-![水辺の岩に止まる赤いトンボ](/assets/images/living/zambia-editorial-110.webp "水辺で撮影した赤いトンボ。種名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![水辺の岩に止まる赤いトンボ](/assets/images/living/zambia-editorial-110.webp "水辺で撮影した赤いトンボ（撮影：J-Connect編集部）")
 
 ## ドイツからのアクセス｜ルサカとリビングストン
 
@@ -77,13 +77,13 @@ official_sources:
 
 水量が多い日の散策にはカメラ・携帯電話の防水と滑りにくい靴を用意します。滝の縁や川への立入りは、写真に写っている人がいるから安全と判断しないこと。遊泳や急流を使う体験は、当日の実施許可、保険の対象、事業者の判断を必ず確認します。
 
-![峡谷の下から見上げた鋼鉄のアーチ橋](/assets/images/living/zambia-editorial-075.webp "ビクトリアフォールズ橋の構造。厳密な撮影地点は未確認（撮影：J-Connect編集部）")
+![峡谷の下から見上げた鋼鉄のアーチ橋](/assets/images/living/zambia-editorial-075.webp "ビクトリアフォールズ橋の構造（撮影：J-Connect編集部）")
 
-![深い峡谷と川をまたぐアーチ橋](/assets/images/living/zambia-editorial-088.webp "ビクトリアフォールズ橋と峡谷。厳密な撮影地点は未確認（撮影：J-Connect編集部）")
+![深い峡谷と川をまたぐアーチ橋](/assets/images/living/zambia-editorial-088.webp "ビクトリアフォールズ橋と峡谷（撮影：J-Connect編集部）")
 
-![暗い岩の間を勢いよく流れ落ちる白い水](/assets/images/living/zambia-editorial-099.webp "岩の間を落ちる水流の近景。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![暗い岩の間を勢いよく流れ落ちる白い水](/assets/images/living/zambia-editorial-099.webp "岩の間を落ちる水流の近景（撮影：J-Connect編集部）")
 
-![岩の間を白く流れる水と周囲の緑](/assets/images/living/zambia-editorial-104.webp "岩場を流れる水。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
+![岩の間を白く流れる水と周囲の緑](/assets/images/living/zambia-editorial-104.webp "岩場を流れる水（撮影：J-Connect編集部）")
 
 ## 南ルアングワ｜川と生態系をじっくり観察
 
@@ -113,7 +113,7 @@ official_sources:
 
 野生動物の観察と滝の水量では、適期の考え方が異なります。公園の雨季営業・道路条件は宿に照会し、航空券だけを先に確定しない方が計画しやすくなります。
 
-![庭に並ぶ三角屋根の木造コテージ](/assets/images/living/zambia-editorial-115.webp "庭に並ぶ木造の建物。施設名・営業状況は未確認（撮影：J-Connect編集部）")
+![庭に並ぶ三角屋根の木造コテージ](/assets/images/living/zambia-editorial-115.webp "庭に並ぶ木造の建物（撮影：J-Connect編集部）")
 
 ## 食文化・歴史・ドイツとの関係
 
@@ -121,7 +121,7 @@ official_sources:
 
 ドイツとの外交関係はザンビア独立の1964年から続きます。現在の協力には水資源、再生可能エネルギー、農業・食料、行政制度の分野が含まれます。水量の変化や干ばつの影響を旅の背景として考えると、滝とサファリの国という印象に加え、暮らしと自然がどうつながるかも見えてきます。
 
-![テーブルに置かれたパンと果物と鍋の食事](/assets/images/living/zambia-editorial-040.webp "旅先の食卓を記録した写真。パン、果物、鍋料理が写る。ザンビアの伝統料理としての同定はしていない。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![テーブルに置かれたパンと果物と鍋の食事](/assets/images/living/zambia-editorial-040.webp "旅先の食卓に並ぶパン、果物、鍋料理（撮影：J-Connect編集部）")
 
 ## 日本旅券の入国条件と安全
 
@@ -133,11 +133,9 @@ official_sources:
 
 ## 写真で見る風景と暮らし
 
-写真は撮影当時の記録です。詳細な場所を確認できないものはキャプションに明記しています。
+![紫の花を咲かせるジャカランダの枝](/assets/images/living/zambia-editorial-017.webp "紫の花が広がる木（撮影：J-Connect編集部）")
 
-![紫の花を咲かせるジャカランダの枝](/assets/images/living/zambia-editorial-017.webp "紫の花が広がる木。撮影場所・撮影月は未確認（撮影：J-Connect編集部）")
-
-![木漏れ日が差す緑豊かな木立](/assets/images/living/zambia-editorial-118.webp "緑の葉と木漏れ日。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![木漏れ日が差す緑豊かな木立](/assets/images/living/zambia-editorial-118.webp "緑の葉と木漏れ日（撮影：J-Connect編集部）")
 
 ## 公式情報・確認日
 

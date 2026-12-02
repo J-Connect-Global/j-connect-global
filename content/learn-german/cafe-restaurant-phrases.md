@@ -68,7 +68,7 @@ image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
 
 `ein stilles Wasser`だけでは容器・量・料金までは決まりません。必要なら`Welche Größen haben Sie?`（どのサイズがありますか）や`Wie viel kostet das?`（いくらですか）と確認します。
 
-![カップに入ったコーヒーとデザートの一例](/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp "カップに入ったコーヒーとデザートの一例（撮影地未確定）（撮影：J-Connect編集部）")
+![カップに入ったコーヒーとデザートの一例](/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp "カップに入ったコーヒーとデザートの一例（2023年撮影）（撮影：J-Connect編集部）")
 
 ### 相手から聞かれたら
 
@@ -93,7 +93,7 @@ image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
 
 この例ではカード払いができますが、すべての店で使えるという意味ではありません。利用したい支払い方法がある場合は、注文前に確認する文としても使えます。
 
-![コーヒーとチョコレートケーキの組み合わせの一例](/assets/images/learn-german/coffee-chocolate-cake-example-editorial-photo.webp "コーヒーとチョコレートケーキの組み合わせの一例（撮影地未確定）（撮影：J-Connect編集部）")
+![コーヒーとチョコレートケーキの組み合わせの一例](/assets/images/learn-german/coffee-chocolate-cake-example-editorial-photo.webp "コーヒーとチョコレートケーキの組み合わせの一例（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 聞き取れない・注文が違うとき
 

@@ -15,7 +15,7 @@ next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/lesotho-travel-guide/"
 image: "/assets/images/living/lesotho-editorial-001.webp"
 image_alt: "円すい形の屋根が特徴的な大きな建物"
-image_caption: "レソトで撮影した円すい形屋根の建物。施設名と所在地の詳細は未確認｜J-Connect編集部撮影"
+image_caption: "レソトで撮影した円すい形屋根の建物｜J-Connect編集部撮影"
 related_articles: ["south-africa-travel-guide", "namibia-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
   - title: "日本外務省（2026年12月2日確認）"
@@ -49,7 +49,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
-![主な拠点の位置関係](/assets/images/living/lesotho-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/lesotho-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 日帰りより、目的を絞って数泊
 
@@ -61,11 +61,11 @@ official_sources:
 
 「国境を越えた」という記録だけを目的にせず、地域の説明を聞く時間を確保すると、風景の背景が分かります。移動の難易度に自信がない場合は、登録されたガイドや送迎付きの手配を比較します。
 
-![石の台座に置かれたワニの彫像](/assets/images/living/lesotho-editorial-007.webp "ワニをかたどった彫像。施設名と所在地の詳細は未確認（撮影：J-Connect編集部）")
+![石の台座に置かれたワニの彫像](/assets/images/living/lesotho-editorial-007.webp "ワニをかたどった彫像（撮影：J-Connect編集部）")
 
-![長い青緑色の羽を引くクジャク](/assets/images/living/lesotho-editorial-013.webp "地面を歩くクジャク。詳細な撮影地は未確認。野生の固有種を示す写真ではない（撮影：J-Connect編集部）")
+![長い青緑色の羽を引くクジャク](/assets/images/living/lesotho-editorial-013.webp "地面を歩くクジャク（撮影：J-Connect編集部）")
 
-![赤い窓枠と円すい形の草ぶき屋根を持つ丸い建物](/assets/images/living/lesotho-editorial-053.webp "円形の建物と草ぶき屋根。施設名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![赤い窓枠と円すい形の草ぶき屋根を持つ丸い建物](/assets/images/living/lesotho-editorial-053.webp "円形の建物と草ぶき屋根（撮影：J-Connect編集部）")
 
 ## ドイツからの空路と南アフリカからの陸路
 
@@ -73,7 +73,7 @@ official_sources:
 
 南アフリカで借りた車を使うなら、レンタカー会社がレソトへの越境を認めているか、書面・追加料・保険・車種条件を確認します。国境の営業時間と峠道の状態は別々に確認が必要です。距離が短くても、山道を平地と同じ速度で走れるとは考えないようにします。
 
-![木立と家々の前で道路を横切る牛](/assets/images/living/lesotho-editorial-060.webp "道路を横切る牛。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![木立と家々の前で道路を横切る牛](/assets/images/living/lesotho-editorial-060.webp "道路を横切る牛（撮影：J-Connect編集部）")
 
 ## タバ・ボシウ｜国の成り立ちを知る
 
@@ -91,11 +91,11 @@ official_sources:
 
 現地のガイドと歩くことは、道案内だけでなく土地の利用や文化を知る機会にもなります。道路から見える家や人を勝手に撮影して、一般的な「伝統生活」の説明に結び付けないことも大切です。
 
-![山に囲まれた谷と乾いた草地](/assets/images/living/lesotho-editorial-017.webp "レソトの山間の谷。具体的な山名・村名は未確認（撮影：J-Connect編集部）")
+![山に囲まれた谷と乾いた草地](/assets/images/living/lesotho-editorial-017.webp "レソトの山間の谷（撮影：J-Connect編集部）")
 
-![小さな雲が広がる空と山あいの地形](/assets/images/living/lesotho-editorial-026.webp "レソトの山間の空。詳細な撮影地点・季節は未確認（撮影：J-Connect編集部）")
+![小さな雲が広がる空と山あいの地形](/assets/images/living/lesotho-editorial-026.webp "レソトの山間の空（撮影：J-Connect編集部）")
 
-![大きな岩の間にできた浅い水たまり](/assets/images/living/lesotho-editorial-038.webp "岩場の水辺。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![大きな岩の間にできた浅い水たまり](/assets/images/living/lesotho-editorial-038.webp "岩場の水辺（撮影：J-Connect編集部）")
 
 ## セアラバセベ国立公園とカッツェ・ダム
 
@@ -103,9 +103,9 @@ official_sources:
 
 [カッツェ・ダム](https://www.google.com/maps/search/?api=1&query=Katse+Dam+Lesotho)は、山岳地帯の水資源と大規模な土木事業を考える場所です。訪問施設の見学可否、撮影可能範囲、アクセス道路を確認し、地図上で近く見える地点を同じ日に無理につながないようにします。
 
-![青空の下に広がる草地と岩の丘](/assets/images/living/lesotho-editorial-021.webp "レソトで撮影した岩の丘と草地。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![青空の下に広がる草地と岩の丘](/assets/images/living/lesotho-editorial-021.webp "レソトで撮影した岩の丘と草地（撮影：J-Connect編集部）")
 
-![岩の丘に囲まれた畑と谷](/assets/images/living/lesotho-editorial-035.webp "レソトの谷と畑。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![岩の丘に囲まれた畑と谷](/assets/images/living/lesotho-editorial-035.webp "レソトの谷と畑（撮影：J-Connect編集部）")
 
 ## 食文化とドイツとの関わり
 

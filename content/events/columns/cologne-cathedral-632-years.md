@@ -96,7 +96,7 @@ image_credit: "Illustration / J-Connect"
 
 ケルンの街歩きは「[ケルン 街歩きガイド](/germany/ja/living/cologne-city-guide/)」、家族での楽しみ方は「[ケルン 家族旅行](/germany/ja/living/cologne-family-trip/)」で紹介しています。600年以上かけて完成し、今も修復が続く大聖堂。その前に立つと、ケルンの人々が何世代にもわたって受け継いできた思いを感じられるはずです。
 
-![ケルン旧市街の建物の間から見える大聖堂の尖塔](/assets/images/events/cologne-cathedral-from-old-town-editorial-photo.webp "旧市街から見上げたケルン大聖堂（撮影：J-Connect編集部）")
+![ケルン旧市街の建物の間から見える大聖堂の尖塔](/assets/images/events/cologne-cathedral-from-old-town-editorial-photo.webp "旧市街から見上げたケルン大聖堂（2025年撮影）（撮影：J-Connect編集部）")
 
 ## 参考情報（2026年10月29日参照）
 

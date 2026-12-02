@@ -45,7 +45,7 @@ official_sources:
 
 この図は記事で扱う地域の大まかな位置を整理したものです。各節の地図から、都市や遺跡がイランのどの地域にあるかを確認できます。
 
-![主な拠点の位置関係](/assets/images/living/iran-culture-guide-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。移動経路や現在の安全性を示すものではありません。")
+![主な拠点の位置関係](/assets/images/living/iran-culture-guide-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 最初に｜文化を知ることと、今旅行することを分ける
 
@@ -63,9 +63,9 @@ official_sources:
 
 古代ペルシアの遺産を現在の政治体制と同一視することも避けたいところです。長い歴史の中で異なる王朝、言語、宗教、地域文化が重なってきた場所として見ると、一枚の写真から読み取れる情報が増えます。
 
-![ペルセポリス遺跡に残る動物をかたどった大きな石彫](/assets/images/living/iran-editorial-095.webp "ペルセポリスの石彫。個々の彫刻の名称・年代はこの写真だけでは特定していない（撮影：J-Connect編集部）")
+![ペルセポリス遺跡に残る動物をかたどった大きな石彫](/assets/images/living/iran-editorial-095.webp "ペルセポリスの石彫（撮影：J-Connect編集部）")
 
-![二つの動物の頭を左右に配した古代の石彫](/assets/images/living/iran-editorial-106.webp "ペルセポリスの双頭の動物をかたどった石彫。個々の彫刻の年代は未確認（撮影：J-Connect編集部）")
+![二つの動物の頭を左右に配した古代の石彫](/assets/images/living/iran-editorial-106.webp "ペルセポリスの双頭の動物をかたどった石彫（撮影：J-Connect編集部）")
 
 ## イスファハン｜広場と青い装飾がつくる都市
 
@@ -89,7 +89,7 @@ official_sources:
 
 ドイツに暮らしながらペルシア料理を知る場合も、料理名だけで一つの国全体を代表させず、店の地域性や調理法を尋ねると理解が広がります。
 
-![丸い缶に並べられたナッツ入りの菓子](/assets/images/living/iran-editorial-016.webp "イランの店頭で撮影した菓子。菓子名・店舗所在地は未確認。表示価格は撮影当時のもの（撮影：J-Connect編集部）")
+![丸い缶に並べられたナッツ入りの菓子](/assets/images/living/iran-editorial-016.webp "イランの店頭で撮影した菓子。表示価格は撮影当時のもの（撮影：J-Connect編集部）")
 
 ## ドイツとの文化的な接点｜ゲーテとハーフェズ
 
@@ -116,23 +116,21 @@ official_sources:
 
 ## 写真で見る風景と暮らし
 
-写真は撮影当時の記録です。詳細な場所を確認できないものはキャプションに明記しています。
+![連続したアーチの建物が囲む広い石畳の広場](/assets/images/living/iran-editorial-028.webp "アーチが連なる広場（撮影：J-Connect編集部）")
 
-![連続したアーチの建物が囲む広い石畳の広場](/assets/images/living/iran-editorial-028.webp "アーチが連なる広場。広場名と都市名は未確認（撮影：J-Connect編集部）")
+![土壁の開口部から見渡す町と山々](/assets/images/living/iran-editorial-036.webp "土壁の開口部越しに見える町と山（撮影：J-Connect編集部）")
 
-![土壁の開口部から見渡す町と山々](/assets/images/living/iran-editorial-036.webp "土壁の開口部越しに見える町と山。詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![細かな幾何学模様で覆われた金色と青のドーム内側](/assets/images/living/iran-editorial-051.webp "イランで撮影したドームの装飾（撮影：J-Connect編集部）")
 
-![細かな幾何学模様で覆われた金色と青のドーム内側](/assets/images/living/iran-editorial-051.webp "イランで撮影したドームの装飾。施設名は未確認（撮影：J-Connect編集部）")
+![土色の壁とアーチが続く無人の細い路地](/assets/images/living/iran-editorial-063.webp "土色の壁とアーチが続く路地（撮影：J-Connect編集部）")
 
-![土色の壁とアーチが続く無人の細い路地](/assets/images/living/iran-editorial-063.webp "土色の壁とアーチが続く路地。都市名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![乾いた丘の上に立つ円形の建造物と遠くの町](/assets/images/living/iran-editorial-068.webp "丘上の円形建造物と町の眺め（撮影：J-Connect編集部）")
 
-![乾いた丘の上に立つ円形の建造物と遠くの町](/assets/images/living/iran-editorial-068.webp "丘上の円形建造物と町の眺め。遺構の名称と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![らせん模様の石柱とアーチが並ぶ建物内部](/assets/images/living/iran-editorial-077.webp "ねじれた模様の石柱とアーチ（撮影：J-Connect編集部）")
 
-![らせん模様の石柱とアーチが並ぶ建物内部](/assets/images/living/iran-editorial-077.webp "ねじれた模様の石柱とアーチ。施設名は未確認（撮影：J-Connect編集部）")
+![花と葉の模様が描かれた多色の装飾タイル](/assets/images/living/iran-editorial-079.webp "花模様の装飾タイル（撮影：J-Connect編集部）")
 
-![花と葉の模様が描かれた多色の装飾タイル](/assets/images/living/iran-editorial-079.webp "花模様の装飾タイル。施設名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
-
-![木々に挟まれた細長い池と奥の建物](/assets/images/living/iran-editorial-084.webp "庭園の水路と緑。庭園名と詳細な撮影地は未確認（撮影：J-Connect編集部）")
+![木々に挟まれた細長い池と奥の建物](/assets/images/living/iran-editorial-084.webp "庭園の水路と緑（撮影：J-Connect編集部）")
 
 ![色ガラスの光がじゅうたんに差し込むモスク内部](/assets/images/living/iran-editorial-112.webp "ナスィーロル・モルク・モスクの色ガラスと光。撮影時の室内の眺め（撮影：J-Connect編集部）")
 

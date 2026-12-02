@@ -75,7 +75,7 @@ official_sources:
 
 ## 位置関係と基本ルート
 
-![ジョージアの西部・東部の旅行拠点の位置関係](/assets/images/living/georgia-route-overview.svg "概略図・縮尺不同。制作：J-Connect編集部。主要拠点の位置関係を簡略化しています。")
+![ジョージアの西部・東部の旅行拠点の位置関係](/assets/images/living/georgia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 西部の黒海岸から、コーカサスの山岳地方、東部の首都へ。移動の拠点を先に選び、旅程に合わせて組み合わせます。
 
@@ -139,7 +139,7 @@ official_sources:
 
 ジョージア西部の山岳地方スヴァネティでは、石造りの塔が住宅の間に建ち、山々が村を囲みます。塔には住居と防衛を兼ねた歴史があり、集落そのものが地域の文化を伝えています。メスティアは周辺を知る拠点の一つです。山からの冷たい風や季節による温度差を想定し、防寒着を携行しましょう。[地図で見る](https://www.google.com/maps/search/?api=1&query=Mestia+Georgia)
 
-![住宅の間に建つ石造の塔](/assets/images/living/georgia-svaneti-towers-editorial-photo.webp "スヴァネティの村に残る石造りの塔（撮影：J-Connect編集部）")
+![住宅の間に建つ石造の塔](/assets/images/living/georgia-svaneti-towers-editorial-photo.webp "スヴァネティの村に残る石造りの塔（2024年撮影）（撮影：J-Connect編集部）")
 
 ![石造りの塔と石積みの小道](/assets/images/living/georgia-svaneti-tower-lane-editorial-photo.webp "スヴァネティの石造建築と小道（2014年）（撮影：J-Connect編集部）")
 
@@ -152,7 +152,7 @@ official_sources:
 
 ![雪山を背にしたコーカサスの山村](/assets/images/living/georgia-svaneti-village-valley-editorial-photo.webp "スヴァネティ地方の山村と周囲の山並み（2014年）（撮影：J-Connect編集部）")
 
-![斜面に石造りの建物が集まる村](/assets/images/living/georgia-svaneti-stone-village-editorial-photo.webp "コーカサス山麓の石造集落（撮影：J-Connect編集部）")
+![斜面に石造りの建物が集まる村](/assets/images/living/georgia-svaneti-stone-village-editorial-photo.webp "コーカサス山麓の石造集落（2024年撮影）（撮影：J-Connect編集部）")
 
 
 ### 緑の谷、雪山、秋の紅葉
@@ -163,9 +163,9 @@ official_sources:
 
 ![雪山の下の緑の峡谷と川](/assets/images/living/georgia-svaneti-river-valley-editorial-photo.webp "山の谷を流れる川と高峰（2014年）（撮影：J-Connect編集部）")
 
-![山岳地帯のゴンドラと紅葉した木々](/assets/images/living/georgia-svaneti-gondola-editorial-photo.webp "山岳リフトから眺めるコーカサスの山並み（撮影：J-Connect編集部）")
+![山岳地帯のゴンドラと紅葉した木々](/assets/images/living/georgia-svaneti-gondola-editorial-photo.webp "山岳リフトから眺めるコーカサスの山並み（2024年撮影）（撮影：J-Connect編集部）")
 
-![色づく山の斜面と谷を流れる川](/assets/images/living/georgia-svaneti-autumn-river-editorial-photo.webp "秋のコーカサスの谷と雪山（撮影：J-Connect編集部）")
+![色づく山の斜面と谷を流れる川](/assets/images/living/georgia-svaneti-autumn-river-editorial-photo.webp "秋のコーカサスの谷と雪山（2024年撮影）（撮影：J-Connect編集部）")
 
 ![夕方の赤い光を浴びる雪山](/assets/images/living/georgia-svaneti-sunset-editorial-photo.webp "スヴァネティ地方の山岳夕景（2014年）（撮影：J-Connect編集部）")
 
@@ -187,7 +187,7 @@ official_sources:
 
 クタイシ近郊には、カルスト地形を見学できるプロメテウス洞窟（Prometheus Cave）もあります。峡谷と合わせて巡る場合は移動手段と入場時間を確認し、洞窟内の歩行に備えて滑りにくい靴を用意しましょう。[地図で見る](https://www.google.com/maps/search/?api=1&query=Prometheus+Cave+Georgia)
 
-![照明に照らされたジョージアの鍾乳洞の岩壁](/assets/images/living/georgia-western-georgia-cave-2024-editorial-photo.webp "ジョージア西部で撮影した鍾乳洞（2024年、詳細な洞窟名は未確認）（撮影：J-Connect編集部）")
+![照明に照らされたジョージアの鍾乳洞の岩壁](/assets/images/living/georgia-western-georgia-cave-2024-editorial-photo.webp "ジョージア西部で撮影した鍾乳洞（2024年撮影）（撮影：J-Connect編集部）")
 
 
 ## バトゥミ（Batumi）｜黒海に面する港町
@@ -225,7 +225,7 @@ official_sources:
 
 ![ひだを寄せたジョージアの包み料理ヒンカリ](/assets/images/living/georgia-khinkali-2024-editorial-photo.webp "ヒンカリ（2024年）（撮影：J-Connect編集部）")
 
-![クリームソースで煮込んだ鶏肉料理](/assets/images/living/georgia-georgia-chicken-cream-editorial-photo.webp "ジョージアで撮影した鶏肉のクリームソース料理（撮影：J-Connect編集部）")
+![クリームソースで煮込んだ鶏肉料理](/assets/images/living/georgia-georgia-chicken-cream-editorial-photo.webp "ジョージアで撮影した鶏肉のクリームソース料理（2024年撮影）（撮影：J-Connect編集部）")
 
 ![籠に入った焼きパン](/assets/images/living/georgia-georgia-bread-editorial-photo.webp "ジョージアの食卓のパンの一例（撮影：J-Connect編集部）")
 

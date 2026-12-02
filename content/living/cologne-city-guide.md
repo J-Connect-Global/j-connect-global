@@ -46,9 +46,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 塔へ上る体験、内部の静かな見学、宗教美術を見る体験はそれぞれ異なります。行列の長さで決めるのではなく、建築、眺望、信仰のどれを主役にするかを一つ選ぶ方が、短い訪問でも記憶に残ります。
 
-![ケルン大聖堂のゴシック様式の西正面](/assets/images/living/cologne-cathedral-facade-editorial-photo.webp "ケルン大聖堂の西正面（撮影：J-Connect編集部）")
+![ケルン大聖堂のゴシック様式の西正面](/assets/images/living/cologne-cathedral-facade-editorial-photo.webp "ケルン大聖堂の西正面（2022年撮影）（撮影：J-Connect編集部）")
 
-![ケルン大聖堂の尖塔と南側の外観](/assets/images/living/cathedral-south-spires-editorial-photo.webp "ケルン大聖堂の尖塔と南側の外観（撮影：J-Connect編集部）")
+![ケルン大聖堂の尖塔と南側の外観](/assets/images/living/cathedral-south-spires-editorial-photo.webp "ケルン大聖堂の尖塔と南側の外観（2025年撮影）（撮影：J-Connect編集部）")
 
 ## ローマ都市から中世の交易都市へ
 
@@ -64,7 +64,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![小さなデイパックでケルンのライン川沿いを歩く旅行者](/assets/images/living/cologne-rhine-handsfree-walk-editorial-v1.webp "大聖堂から旧市街、ライン川へ歩くと、都市と水運の関係が見えてくる。AI生成の編集イメージ。実際の現地写真ではありません。")
 
-![ケルン旧市街のカラフルな家屋と聖マルティン教会](/assets/images/living/cologne-gross-st-martin-old-town-editorial-photo.webp "旧市街の色彩豊かな家屋と大聖マルティン教会（撮影：J-Connect編集部）")
+![ケルン旧市街のカラフルな家屋と聖マルティン教会](/assets/images/living/cologne-gross-st-martin-old-town-editorial-photo.webp "旧市街の色彩豊かな家屋と大聖マルティン教会（2022年撮影）（撮影：J-Connect編集部）")
 
 ## ライン川の対岸から街を見る
 

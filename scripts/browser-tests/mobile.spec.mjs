@@ -33,6 +33,9 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
     "/assets/data/jobs/jobs.json"
   ]);
   await expect(page.locator("main h1")).toBeVisible();
+  await expect(page.locator(".header-navigation .header-nav a")).toHaveCount(7);
+  await expect(page.locator(".home-crumb, .header-quick-nav")).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /公式ブランドムービー.*40秒/ })).toBeVisible();
   const hero = page.locator(".home-seasonal img");
   await expect(hero).toBeVisible();
   await expect(hero).toHaveAttribute("srcset", /480w.*768w/);

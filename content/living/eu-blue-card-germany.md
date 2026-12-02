@@ -45,7 +45,19 @@ Make it in Germanyによると、2026年のEUブルーカードの年収（額�
 
 年収の条件は毎年変わります。年収が原則の条件を超える場合は、連邦雇用エージェンシーの同意が不要です（[連邦経済エネルギー省](https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/BMWE_Fragen_und_Antworten_zur_Blauen_Karte_EU_DE.pdf)）。
 
-![2026年のEUブルーカードの年収の条件は原則5万700ユーロ以上、人手が足りない職業と卒業から3年以内の人は4万5,934.20ユーロ以上で、条件は毎年変わることを示した図](/assets/images/living/blue-card-salary-2026.svg "図解：J-Connect。Make it in Germanyの資料に基づく（2026年10月29日参照）。")
+:::article-info
+**EUブルーカード：2026年の年収の条件**
+
+年収（額面）・毎年変わる
+
+- **原則** — 50,700ユーロ ／ 以上
+- **人手が足りない職業・卒業3年以内** — 45,934.20ユーロ ／ 以上
+- **原則の条件を超える場合** — 連邦雇用エージェンシーの同意は不要です
+
+出典：Make it in Germany、連邦経済エネルギー省（2026年10月29日参照）
+
+整理：J-Connect。Make it in Germanyの資料に基づく（2026年10月29日参照）。
+:::
 
 ### 2027年の年収の条件はいつ決まる？
 

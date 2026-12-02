@@ -57,7 +57,17 @@ image: "/assets/img/learn-german/workplace-conversation-phrases.webp"
 
 「分かりました」で終わらせず、何をいつまでに仕上げるか確認します。間に合わない場合は、分かった時点で相談しましょう。
 
-![作業内容、期限、優先順位の順に、職場で確認したい3つの質問](/assets/images/learn-german/workplace-task-confirmation.svg "J-Connect編集部の学習用図解。実際の会議記録ではありません。")
+:::article-info
+**仕事を始める前に、3つ確認**
+
+内容 → 期限 → 優先順位
+
+- **1. 作業内容** — Was genau soll ich vorbereiten?
+- **2. 期限** — Bis wann brauchen Sie die Unterlagen?
+- **3. 優先順位** — Welche Aufgabe hat Vorrang?
+
+J-Connect編集部の学習用整理。実際の会議記録ではありません。
+:::
 
 | 目的 | ドイツ語 | 日本語 |
 | --- | --- | --- |

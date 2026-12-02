@@ -39,7 +39,19 @@ official_sources:
 
 実際のDPGマークは[運営団体DPGの公式FAQ](https://dpg-pfandsystem.de/de/faq-verbraucherfragen-umwelt.html)で確認できます。DPGマークがないことだけを理由に、リユース瓶まで「預り金なし」と判断しないようにしましょう。
 
-![使い捨て、リユース、預り金なしの容器を三つに分けた図](/assets/images/living/seo/pfand-types.svg "図解：J-Connect。根拠：DPG公式FAQ。金額だけで容器の種類を判断せず、表示を確認する。")
+:::article-info
+**飲料容器の３つの行き先**
+
+素材だけでなく、表示を確認
+
+- **DPG対象の使い捨て容器** — １本 25セント ／ 同素材を扱う店へ ※小規模店に例外
+- **リユース瓶** — 一般的な瓶は 8・15セントなど ／ 同じ種類の瓶を扱う店を確認
+- **預り金なしの容器** — 返金はなし ／ 紙・包装・ガラスなどに分別
+
+J-Connect作成｜根拠・条件は本文参照
+
+整理：J-Connect。根拠：DPG公式FAQ。金額だけで容器の種類を判断せず、表示を確認する。
+:::
 
 飲料用の紙パックは、DPGの使い捨て預り金制度の対象外です。空にした後の行き先は[ごみ分別ガイド](/germany/ja/living/germany-waste-sorting-guide/)で確認してください。
 

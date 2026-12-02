@@ -51,7 +51,19 @@ image_credit: "J-Connect"
 
 ただし、消費者センターは、最近は1月1日以外の日を契約の区切りにしている保険会社も増えていると注意しています（[消費者センター](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/kfzversicherung-ueberpruefen-und-mehrere-hundert-euro-sparen-11490)）。まず、手元の保険証券（Versicherungsschein）で、契約の期間を確認してください。
 
-![保険の1年が1月1日に始まる契約は、11月30日までに解約の通知が保険会社に届いている必要があり、2026年の11月30日は月曜日、値上げの通知を受け取った場合は受け取ってから1か月以内に特別な解約ができることを示した図](/assets/images/events/car-insurance-switch-deadline-2026.svg "図解：J-Connect。消費者センターとADACの資料に基づく（2026年10月29日参照）。")
+:::article-info
+**自動車保険の乗り換え：2026年の期限**
+
+保険の1年が1月1日に始まる契約の場合
+
+- **ふつうの解約の期限** — 11月30日（月） ／ 保険会社に「届いている」こと
+- **値上げの通知が来たら** — 受け取ってから1か月 ／ 特別な解約ができる
+- **特別な解約にならない値上げ** — 事故で無事故の等級が下がった ／ 走行距離の申告を増やした ／ ※契約の区切りが1月1日でない保険もあります
+
+出典：消費者センター、ADAC（2026年10月29日参照）
+
+整理：J-Connect。消費者センターとADACの資料に基づく（2026年10月29日参照）。
+:::
 
 ![駐車した車のそばで自動車保険の書類を確認する人](/assets/images/events/car-insurance-switch-november-2026-scene-20261202.webp "AI生成の編集イメージ。駐車した車のそばで自動車保険の書類を確認する人。")
 

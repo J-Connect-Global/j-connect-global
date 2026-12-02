@@ -28,10 +28,10 @@ updated_at: "2026-11-30"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/frankfurt-christmas-market-2026-guide/"
 official_url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
-image: "/assets/img/events/frankfurt-christmas-market-2026-guide.webp"
-image_alt: "2024年撮影のフランクフルトのクリスマスマーケットの実写真"
-image_caption: "2024年に撮影されたフランクフルトの会場風景。2026年の日程・営業時間は本文でご確認ください。"
-image_credit: "Wikimedia Commons / Matti Blume / CC BY-SA 4.0"
+image: "/assets/img/events/frankfurt-christmas-market-2026-guide-cover-20261202.webp"
+image_alt: "焼き菓子と温かい飲み物、旧市街のクリスマスマーケットをイメージした冬景色"
+image_caption: "フランクフルトの冬の市と名物の焼き菓子をイメージしたAI生成画像。"
+image_credit: "J-Connect編集部（AI生成画像）"
 ---
 
 # フランクフルト クリスマスマーケット2026｜11月23日〜12月22日・営業時間・会場
@@ -48,10 +48,25 @@ image_credit: "Wikimedia Commons / Matti Blume / CC BY-SA 4.0"
 
 高層ビルが並ぶ現在のフランクフルトで、木組みの家並みと教会に囲まれた広場に屋台が立つ光景は、この街が見本市と市場の街として歩んできた長い時間を思い出させてくれます。
 
-![1393年の最初の記録、地元の商人だけが出店した時代、19世紀に広まったクリスマスツリー、1838年の焼き菓子ベートマンヒェンの言い伝え、19世紀後半まで続いたおもちゃの買い物、2026年11月23日の開幕を並べた年表](/assets/images/events/frankfurt-christmas-market-history.svg "図解：J-Connect。フランクフルト市と観光局の資料に基づく（2026年10月31日参照）。")
+:::article-info
+**フランクフルトの市の歩み**
+
+| 時期 | 出来事 |
+| --- | --- |
+| 1393年 | クリスマス時期の市が文書に登場 |
+| 中世〜近世 | 出店は地元の商人と職人だけ |
+| 19世紀初め | モミの木を飾る習慣が街に定着 |
+| 1838年 | ベートマンヒェン誕生の言い伝え |
+| 19世紀後半まで | 子どものおもちゃはこの市で買う |
+| 2026年 | 11月23日〜12月22日 |
+
+整理：J-Connect。フランクフルト市と観光局の資料に基づく（2026年10月31日参照）。
+:::
 
 
 ## レーマーベルク広場から川沿いまで、街をつなぐ市
+
+![2024年のフランクフルトのクリスマスマーケット](/assets/img/events/frankfurt-christmas-market-2026-guide.webp "2024年撮影のレーマーベルク広場のクリスマスマーケット。")
 
 市の中心は、旧市庁舎「レーマー」と、三角屋根の木組みの家並みに囲まれたレーマーベルク広場です。広場には毎年大きなクリスマスツリーが立ち、開幕の夕方に初めて明かりがともります。
 

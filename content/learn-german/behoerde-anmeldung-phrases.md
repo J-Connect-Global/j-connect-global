@@ -23,7 +23,20 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 このページはドイツ語表現のサポートです。手続き条件、必要書類、予約方法、期限は自治体によって異なります。実際に行く前に、必ず居住地の Bürgeramt / Einwohnermeldeamt / Meldebehörde の公式サイトで最新情報を確認してください。
 
-![用件、書類、不足、次の行動の順に役所で確認する4つのドイツ語フレーズ](/assets/images/learn-german/behoerde-dialogue-route.svg "役所では短い4段階の質問で次の行動まで確認する")
+:::article-info
+**役所で使う4つの質問**
+
+分からない回答は「Bitte schreiben Sie das auf.」で書いてもらいます。
+
+| 目的 | ドイツ語 |
+| --- | --- |
+| 用件 | Ich möchte meinen Wohnsitz anmelden. |
+| 書類 | Sind diese Unterlagen vollständig? |
+| 不足 | Welches Dokument fehlt noch? |
+| 次の行動 | Was muss ich als Nächstes tun? |
+
+役所では短い4段階の質問で次の行動まで確認する
+:::
 
 ![行政の窓口で書類を手に担当者と話す日本人の住民](/assets/images/learn-german/behoerde-anmeldung-phrases-scene-20261202.webp "AI生成の編集イメージ。行政の窓口で書類を手に担当者と話す日本人の住民。")
 

@@ -10716,5 +10716,74 @@
         "long"
       ]
     }
+  },
+  {
+    "id": "L590",
+    "slug": "christmas-tree-disposal-nrw",
+    "url": "/germany/ja/living/christmas-tree-disposal-nrw/",
+    "markdown_path": "/content/living/christmas-tree-disposal-nrw.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "living",
+    "title": "ドイツのクリスマスツリーの捨て方｜NRWの3都市で回収日を探す方法と2027年1月の準備",
+    "category": "暮らし・買い物",
+    "summary": "生木のクリスマスツリーはどこへ出す？ NRWの3都市の回収条件、2mの長さ制限、飾りの外し方と持込先を公式情報で比較。ケルンは2027年1月7〜22日に無料回収、住所別の日程は公式カレンダーで確認します。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2026-12-15",
+    "canonical_url": "/germany/ja/living/christmas-tree-disposal-nrw/",
+    "tags": [
+      "クリスマスツリー",
+      "生木",
+      "ゴミ分別",
+      "回収日",
+      "NRW",
+      "年末年始"
+    ],
+    "image": "/assets/img/living/christmas-tree-disposal-nrw.webp",
+    "image_alt": "ハノーファーの住宅街で回収を待つ、飾りを外したクリスマスツリー",
+    "related_articles": [
+      "germany-waste-sorting-guide",
+      "nrw-christmas-opening-hours-2026"
+    ],
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2026-12-15"
+    },
+    "official_sources": [
+      {
+        "title": "AWISTA Kommunal｜クリスマスツリーの分別・回収条件",
+        "url": "https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum"
+      },
+      {
+        "title": "AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）",
+        "url": "https://www.awista-kommunal.de/weihnachtsbaum"
+      },
+      {
+        "title": "AWB Köln｜クリスマスツリーの回収・持込方法",
+        "url": "https://www.awbkoeln.de/entsorgung-von-abfaellen/weihnachtsbaum"
+      },
+      {
+        "title": "AWB Köln｜住所別回収カレンダー",
+        "url": "https://www.awbkoeln.de/abfuhrkalender"
+      },
+      {
+        "title": "bonnorange｜クリスマスツリーの回収条件",
+        "url": "https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum"
+      },
+      {
+        "title": "bonnorange｜住所別回収日",
+        "url": "https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine"
+      }
+    ],
+    "image_caption": "ドイツの回収風景。ハノーファー、2021年1月撮影。"
   }
 ]

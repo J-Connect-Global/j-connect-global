@@ -1722,6 +1722,20 @@
         "/assets/images/editorial/cologne-christmas-market-768w.webp",
         "/assets/images/editorial/cologne-christmas-market-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2021-01-20_Weihnachtb%C3%A4ume_Im_Moore_in_der_Nordstadt_von_Hannover.jpg",
+      "author": "Bernd Schwabe in Hannover",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同ライセンスで掲載",
+      "files": [
+        "/assets/img/living/christmas-tree-disposal-nrw.webp",
+        "/assets/img/living/christmas-tree-disposal-nrw-480w.webp",
+        "/assets/img/living/christmas-tree-disposal-nrw-768w.webp",
+        "/assets/img/living/christmas-tree-disposal-nrw-og.jpg"
+      ]
     }
   ]
 }

@@ -143,7 +143,7 @@ function ensureThemeInitScript(html) {
 }
 
 function ensureHeaderFooterStylesheet(html) {
-  const stylesheetHref = '/assets/css/ja-header-footer.css?v=editorial-20261202';
+  const stylesheetHref = '/assets/css/ja-header-footer.css?v=c3-20261202';
   const stylesheetLink = `  <link rel="stylesheet" href="${stylesheetHref}">`;
 
   // Remove any existing ja-header-footer.css link first, regardless of position/version.

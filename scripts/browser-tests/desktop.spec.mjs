@@ -387,6 +387,12 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
     "/assets/data/jobs/jobs.json"
   ]);
 
+  const ribbon = page.locator(".header-navigation .header-nav");
+  await expect(ribbon.locator("a")).toHaveCount(7);
+  await expect(ribbon.locator('a[aria-current="page"]')).toHaveAccessibleName("ホーム");
+  await expect(page.locator(".home-crumb, .header-quick-nav")).toHaveCount(0);
+  await expect(page.locator(".home-brand-film")).toHaveAttribute("href", "/germany/ja/about/#brand-film");
+
   await expect(page.locator('link[href*="fonts.googleapis.com"]')).toHaveCount(0);
   await expect(page.locator('link[href*="jconnect-ui.css"]')).toHaveCount(0);
   await expect(page.locator('link[href*="social-share.css"]')).toHaveCount(0);

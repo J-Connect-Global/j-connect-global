@@ -16,7 +16,7 @@ canonical_url: "/germany/ja/living/armenia-travel-guide/"
 image: "/assets/images/living/armenia-editorial-038.webp"
 image_alt: "エレバンのブルーモスクの青いドーム"
 image_caption: "エレバンのブルーモスクの青いドーム｜J-Connect編集部撮影"
-related_articles: ["turkey-travel-guide", "georgia-travel-guide", "duesseldorf-weekend-trips"]
+related_articles: ["turkey-travel-guide", "georgia-travel-guide", "duesseldorf-weekend-trips", "iran-culture-guide"]
 official_sources:
   - title: "日本外務省：入国条件（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/m/mbimmigration_199.html"

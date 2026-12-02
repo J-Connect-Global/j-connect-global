@@ -16,7 +16,7 @@ canonical_url: "/germany/ja/living/turkey-travel-guide/"
 image: "/assets/images/living/turkey-editorial-472.webp"
 image_alt: "カッパドキアの岩の地形の上を飛ぶ熱気球"
 image_caption: "カッパドキアの岩の地形の上を飛ぶ熱気球｜J-Connect編集部撮影"
-related_articles: ["armenia-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips"]
+related_articles: ["armenia-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips", "iran-culture-guide"]
 official_sources:
   - title: "日本外務省：トルコ安全対策基礎データ（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_052.html"

@@ -16,7 +16,7 @@ canonical_url: "/germany/ja/living/namibia-travel-guide/"
 image: "/assets/images/living/namibia-editorial-088.webp"
 image_alt: "光と影が分かれる砂丘の稜線"
 image_caption: "光と影が分かれる砂丘の稜線。ナミビアで撮影。詳細な撮影地点は未確認｜J-Connect編集部撮影"
-related_articles: ["kenya-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips"]
+related_articles: ["kenya-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips", "botswana-travel-guide"]
 official_sources:
   - title: "日本外務省：入国条件（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/m/mbimmigration_143.html"

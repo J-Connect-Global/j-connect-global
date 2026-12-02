@@ -98,7 +98,6 @@ Turkish Airlinesの公式ドイツ語ページでは、デュッセルドルフ�
 
 ![色とりどりの階段に座る猫](/assets/images/living/turkey-editorial-028.webp "色とりどりの階段に座る猫。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
 
-![青と赤の建物が並ぶ石畳の路地](/assets/images/living/turkey-editorial-130.webp "青と赤の建物が並ぶ石畳の路地。トルコで撮影。詳細な撮影地点は未確認（撮影：J-Connect編集部）")
 
 ## カッパドキア｜気球だけで終わらせない岩の景観
 

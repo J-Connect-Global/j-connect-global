@@ -902,7 +902,7 @@ function resolveLocalInlineWebpVariant(src) {
       })
       .filter(Boolean);
 
-    return variants.length ? { ...dimensions, variants } : null;
+    return { ...dimensions, variants };
   } catch {
     return null;
   }
@@ -3126,7 +3126,7 @@ function renderArticleHeroMedia(type, item) {
     !photoCredit && item.image_credit ? `Credit: ${item.image_credit}` : ''
   ].filter(Boolean);
   const caption = captionParts.length || photoCredit
-    ? `\n  <figcaption class="article-image-caption">${captionParts.map(escapeHtml).join(' / ')}${photoCredit}</figcaption>`
+    ? `\n  <figcaption class="article-image-caption">${captionParts.map((part) => escapeHtml(part).replaceAll('J-Connect編集部撮影', '<strong class="article-editorial-photo-credit">J-Connect編集部撮影</strong>')).join(' / ')}${photoCredit}</figcaption>`
     : '';
 
   return `<figure class="article-hero-media">

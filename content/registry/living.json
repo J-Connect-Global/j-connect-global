@@ -9305,5 +9305,959 @@
         "long"
       ]
     }
+  },
+  {
+    "id": "T024",
+    "title": "ドイツから行くナミビア旅行ガイド｜砂丘・エトーシャ・大西洋を巡る計画",
+    "slug": "namibia-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "ナミビア",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "ドイツからナミビアへ。砂丘・エトーシャ・大西洋の組み合わせ、10〜14日の旅程、車と宿の予算、日本旅券の査証、植民地史と現在のドイツとの関係を実写真で解説。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/namibia-travel-guide/",
+    "image": "/assets/images/living/namibia-editorial-088.webp",
+    "image_alt": "光と影が分かれる砂丘の稜線",
+    "image_caption": "光と影が分かれる砂丘の稜線。ナミビアで撮影。詳細な撮影地点は未確認｜J-Connect編集部撮影",
+    "related_articles": [
+      "kenya-travel-guide",
+      "egypt-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省：入国条件（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/m/mbimmigration_143.html"
+      },
+      {
+        "title": "日本外務省：危険情報（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_143.html"
+      },
+      {
+        "title": "ドイツ外務省：渡航・安全情報（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/namibiasicherheit-208314"
+      },
+      {
+        "title": "Discover Airlines：フランクフルト〜ウィントフック（2026年12月2日確認）",
+        "url": "https://www.discover-airlines.com/lhg/de/de/o-d/cy-cy/frankfurt-windhoek"
+      },
+      {
+        "title": "UNESCO：ナミブ砂海（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/1430/"
+      },
+      {
+        "title": "NWR：セスリム（2026年12月2日確認）",
+        "url": "https://www.nwr.com.na/resorts/sesriem-campsite/"
+      },
+      {
+        "title": "NWR：オカウクエジョ（2026年12月2日確認）",
+        "url": "https://www.nwr.com.na/resorts/okaukuejo-resort/"
+      },
+      {
+        "title": "ドイツ外務省：ナミビアとの関係（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/bilateral-208320"
+      }
+    ],
+    "url": "/germany/ja/living/namibia-travel-guide/",
+    "markdown_path": "/content/living/namibia-travel-guide.md",
+    "home_visible": false,
+    "home_order": 260,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T025",
+    "title": "ドイツから行くアルメニア旅行ガイド｜エレバン・修道院・湖と食文化",
+    "slug": "armenia-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "アルメニア",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "エレバンを拠点にアルメニアの修道院、湖、食文化を知る旅。ドイツからの航空便、4〜6日の計画、日本旅券の入国条件と仮滞在証明書での帰路の注意をまとめます。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/armenia-travel-guide/",
+    "image": "/assets/images/living/armenia-editorial-038.webp",
+    "image_alt": "エレバンのブルーモスクの青いドーム",
+    "image_caption": "エレバンのブルーモスクの青いドーム｜J-Connect編集部撮影",
+    "related_articles": [
+      "turkey-travel-guide",
+      "georgia-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省：入国条件（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/m/mbimmigration_199.html"
+      },
+      {
+        "title": "日本外務省：危険情報（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_199.html"
+      },
+      {
+        "title": "ドイツ外務省：安全・帰国書類（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/armeniensicherheit-201872"
+      },
+      {
+        "title": "Eurowings：ドイツ〜アルメニア（2026年12月2日確認）",
+        "url": "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/nach/AM.html"
+      },
+      {
+        "title": "アルメニア観光局：近郊の見どころ（2026年12月2日確認）",
+        "url": "https://armenia.travel/articles/short-sweet-3-4-day-itinerary-for-first-time-visitors/"
+      },
+      {
+        "title": "UNESCO：ゲガルド修道院（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/960/"
+      },
+      {
+        "title": "アルメニア観光局：食文化（2026年12月2日確認）",
+        "url": "https://armenia.travel/things-to-do/armenian-cuisine/"
+      },
+      {
+        "title": "ドイツ外務省：二国間関係（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/201878-201878"
+      }
+    ],
+    "url": "/germany/ja/living/armenia-travel-guide/",
+    "markdown_path": "/content/living/armenia-travel-guide.md",
+    "home_visible": false,
+    "home_order": 261,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T026",
+    "title": "ドイツから行くケニア旅行ガイド｜サファリの選び方・日数・eTAと保険",
+    "slug": "kenya-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "ケニア",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "ケニアのサファリを公園選びから計画。ドイツ発のアクセス、7〜10日の旅程、見積もりの比較、eTAと指定保険、安全情報を編集部の野生動物写真とともに紹介。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/kenya-travel-guide/",
+    "image": "/assets/images/living/kenya-editorial-006.webp",
+    "image_alt": "草原を歩く大きなゾウと小さなゾウ",
+    "image_caption": "草原を歩く大きなゾウと小さなゾウ。ケニアで撮影。詳細な撮影地点は未確認｜J-Connect編集部撮影",
+    "related_articles": [
+      "namibia-travel-guide",
+      "egypt-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省：危険情報（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2025T046.html"
+      },
+      {
+        "title": "ドイツ外務省：安全・健康・入国情報（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/kenia-node/keniasicherheit-208058"
+      },
+      {
+        "title": "在ケニア日本大使館：eTA（2026年12月2日確認）",
+        "url": "https://www.ke.emb-japan.go.jp/itpr_ja/11_000001_01152.html"
+      },
+      {
+        "title": "駐日ケニア大使館：eTA・保険の案内（2026年12月2日確認）",
+        "url": "https://www.kenyarep-jp.com/eta/"
+      },
+      {
+        "title": "指定保険FAQ（日本大使館掲載）（2026年12月2日確認）",
+        "url": "https://www.ke.emb-japan.go.jp/files/101108395.pdf"
+      },
+      {
+        "title": "Lufthansa：フランクフルト〜ナイロビ（2026年12月2日確認）",
+        "url": "https://www.lufthansa.com/lhg/ke/en/o-d/cy-cy/frankfurt-nairobi"
+      },
+      {
+        "title": "UNESCO：大地溝帯の湖群（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/1060/"
+      },
+      {
+        "title": "ケニア観光局：サファリ地域（2026年12月2日確認）",
+        "url": "https://app.magicalkenya.com/"
+      },
+      {
+        "title": "Kibabii大学：ケニアの食事（公式検索本文で確認）（2026年12月2日確認）",
+        "url": "https://kibu.ac.ke/global/meals/"
+      },
+      {
+        "title": "ドイツ外務省：ケニアとの関係（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/kenia-node/bilateral-208048"
+      }
+    ],
+    "url": "/germany/ja/living/kenya-travel-guide/",
+    "markdown_path": "/content/living/kenya-travel-guide.md",
+    "home_visible": false,
+    "home_order": 262,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T027",
+    "title": "ドイツから行くトルコ旅行完全ガイド｜イスタンブール・カッパドキア・エーゲ海の遺跡を選ぶ",
+    "slug": "turkey-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "トルコ",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "ドイツから行くトルコ旅行をイスタンブール、カッパドキア、エーゲ海の遺跡から選ぶガイド。食文化、空港の違い、日数と予算、日本旅券の入国条件を実写真で整理。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/turkey-travel-guide/",
+    "image": "/assets/images/living/turkey-editorial-472.webp",
+    "image_alt": "カッパドキアの岩の地形の上を飛ぶ熱気球",
+    "image_caption": "カッパドキアの岩の地形の上を飛ぶ熱気球｜J-Connect編集部撮影",
+    "related_articles": [
+      "armenia-travel-guide",
+      "egypt-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省：トルコ安全対策基礎データ（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_052.html"
+      },
+      {
+        "title": "日本外務省：トルコ危険情報（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_052.html"
+      },
+      {
+        "title": "ドイツ外務省：トルコ渡航情報（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tuerkeisicherheit-201962"
+      },
+      {
+        "title": "Turkish Airlines：デュッセルドルフ〜イスタンブール（2026年12月2日確認）",
+        "url": "https://www.turkishairlines.com/de/flights-from-dusseldorf-to-istanbul"
+      },
+      {
+        "title": "UNESCO：イスタンブール歴史地区（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/356/"
+      },
+      {
+        "title": "UNESCO：ギョレメとカッパドキア（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/357/"
+      },
+      {
+        "title": "UNESCO：エフェソス（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/1018/"
+      },
+      {
+        "title": "UNESCO：ヒエラポリス・パムッカレ（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/485/"
+      },
+      {
+        "title": "GoTürkiye：カッパドキアの料理（2026年12月2日確認）",
+        "url": "https://goturkiye.com/cappadocia/taste-cappadocia"
+      },
+      {
+        "title": "GoTürkiye：カッパドキアの秋（2026年12月2日確認）",
+        "url": "https://goturkiye.com/branding/press-releases/autumn-brings-out-the-best-of-cappadocia"
+      },
+      {
+        "title": "Visit Istanbul：イスタンブールカード（2026年12月2日確認）",
+        "url": "https://visit.istanbul/en/istanbul-card"
+      },
+      {
+        "title": "ドイツ外務省：1961年労働者受入協定（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/anwerbeabkommen-2493338"
+      }
+    ],
+    "url": "/germany/ja/living/turkey-travel-guide/",
+    "markdown_path": "/content/living/turkey-travel-guide.md",
+    "home_visible": false,
+    "home_order": 263,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T028",
+    "title": "ドイツから行くエジプト旅行完全ガイド｜カイロ・ルクソール・アスワンの選び方と準備",
+    "slug": "egypt-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "エジプト",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "カイロ・ギザ、ルクソール、アスワンの違いからエジプトの旅を計画。ドイツ発便、日数、費用、eVisaと安全情報、博物館の選び方を現地写真とともに解説。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/egypt-travel-guide/",
+    "image": "/assets/images/living/egypt-editorial-031.webp",
+    "image_alt": "砂地の道の向こうに並ぶギザのピラミッド群",
+    "image_caption": "砂地の道の向こうに並ぶギザのピラミッド群｜J-Connect編集部撮影",
+    "related_articles": [
+      "turkey-travel-guide",
+      "kenya-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省：エジプト危険情報（2026年9月11日更新）（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T082.html"
+      },
+      {
+        "title": "日本外務省：エジプト安全対策基礎データ（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_094.html"
+      },
+      {
+        "title": "ドイツ外務省：エジプト渡航情報（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/aegypten-node/aegyptensicherheit/212622"
+      },
+      {
+        "title": "エジプト政府：eVisa公式FAQ・料金（2026年12月2日確認）",
+        "url": "https://visa2egypt.gov.eg/eVisa/FAQ"
+      },
+      {
+        "title": "Lufthansa：フランクフルト〜カイロ（2026年12月2日確認）",
+        "url": "https://www.lufthansa.com/lhg/de/en/o-d/cy-cy/frankfurt-cairo"
+      },
+      {
+        "title": "UNESCO：メンフィスとピラミッド地帯（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/86/"
+      },
+      {
+        "title": "UNESCO：古代テーベ（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/87/"
+      },
+      {
+        "title": "UNESCO：アブシンベルからフィラエのヌビア遺跡（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/88/"
+      },
+      {
+        "title": "エジプト観光・考古省：NMEC（2026年12月2日確認）",
+        "url": "https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec/"
+      },
+      {
+        "title": "Experience Egypt：ルクソール（2026年12月2日確認）",
+        "url": "https://www.experienceegypt.eg/en/city/22/luxor-"
+      },
+      {
+        "title": "Experience Egypt：アスワンとアブシンベル（2026年12月2日確認）",
+        "url": "https://www.experienceegypt.eg/en/city/9/aswan-abu-simbel"
+      },
+      {
+        "title": "Experience Egypt：文化と食（2026年12月2日確認）",
+        "url": "https://www.experienceegypt.eg/en/home/culture"
+      },
+      {
+        "title": "Experience Egypt：旅行準備・気候（2026年12月2日確認）",
+        "url": "https://www.experienceegypt.eg/en/UsefulInfo"
+      },
+      {
+        "title": "DAI：エレファンティネ調査（2026年12月2日確認）",
+        "url": "https://www.dainst.org/forschung/projekte/elephantine/5234"
+      }
+    ],
+    "url": "/germany/ja/living/egypt-travel-guide/",
+    "markdown_path": "/content/living/egypt-travel-guide.md",
+    "home_visible": false,
+    "home_order": 264,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T029",
+    "title": "ドイツからの南アフリカ旅行ガイド｜ケープタウン・ガーデンルート・サファリの選び方",
+    "slug": "south-africa-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "南アフリカ",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "南アフリカのケープタウン、ケープ半島、サファリをどう組み合わせる？ドイツ発の空路、移動と予算、日本旅券の条件、防犯、文化と食を過去の実写真で紹介。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/south-africa-travel-guide/",
+    "image": "/assets/images/living/south-africa-editorial-097.webp",
+    "image_alt": "青い湾の向こうにそびえる岩山",
+    "image_caption": "ケープ半島の湾と山並み（撮影地点の詳細は未確認）｜J-Connect編集部撮影",
+    "related_articles": [
+      "namibia-travel-guide",
+      "tanzania-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_122.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/suedafrikasicherheit-208400"
+      },
+      {
+        "title": "Lufthansa CPT（2026年12月2日確認）",
+        "url": "https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/frankfurt-kapstadt"
+      },
+      {
+        "title": "Lufthansa JNB（2026年12月2日確認）",
+        "url": "https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/frankfurt-johannesburg"
+      },
+      {
+        "title": "SARS税関申告（2026年12月2日確認）",
+        "url": "https://www.sars.gov.za/travellerdeclaration/faqs-for-the-required-online-traveller-declarations-from-1-july-2026/"
+      },
+      {
+        "title": "SANParksケープ半島（2026年12月2日確認）",
+        "url": "https://www.sanparks.org/wp-content/uploads/2024/02/tmnp-visitors-map.pdf"
+      },
+      {
+        "title": "SANParks気候（2026年12月2日確認）",
+        "url": "https://www.sanparks.org/parks/kruger/explore/climate"
+      },
+      {
+        "title": "南アフリカ観光局（2026年12月2日確認）",
+        "url": "https://www.southafrica.net/za/en/travel/article/discover-the-garden-route"
+      },
+      {
+        "title": "食文化（2026年12月2日確認）",
+        "url": "https://www.southafrica.net/gl/en/travel/article/iconic-south-african-foods-taste-all-the-flavours-of-the-rainbow-nation"
+      },
+      {
+        "title": "UNESCO（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/916/"
+      },
+      {
+        "title": "独南ア関係（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/suedafrika-node/bilateral-208386"
+      }
+    ],
+    "url": "/germany/ja/living/south-africa-travel-guide/",
+    "markdown_path": "/content/living/south-africa-travel-guide.md",
+    "home_visible": false,
+    "home_order": 265,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T030",
+    "title": "ドイツからのタンザニア旅行ガイド｜サファリとザンジバルをどう組み合わせる？",
+    "slug": "tanzania-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "タンザニア",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "タンザニア本土とザンジバルの違いを解説。サファリ・山・海の旅程、ドイツからのアクセス、査証と入国保険、季節、安全情報を実写真とともに整理します。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/tanzania-travel-guide/",
+    "image": "/assets/images/living/tanzania-editorial-021.webp",
+    "image_alt": "白い砂浜と浅い青色の海、岸に並ぶヤシ",
+    "image_caption": "タンザニアの海岸で撮影した白砂の浜（ビーチ名は未確認）｜J-Connect編集部撮影",
+    "related_articles": [
+      "kenya-travel-guide",
+      "south-africa-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_111.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/tansaniasicherheit/208662"
+      },
+      {
+        "title": "Discover ZNZ（2026年12月2日確認）",
+        "url": "https://www.discover-airlines.com/lhg/de/en/o-d/cy-cy/frankfurt-zanzibar"
+      },
+      {
+        "title": "Discover JRO（2026年12月2日確認）",
+        "url": "https://www.discover-airlines.com/lhg/de/en/o-d/cy-cy/frankfurt-kilimanjaro"
+      },
+      {
+        "title": "UNESCOセレンゲティ（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/156/"
+      },
+      {
+        "title": "UNESCOストーンタウン（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/173/"
+      },
+      {
+        "title": "タンザニア観光局・季節（2026年12月2日確認）",
+        "url": "https://www.visittanzania.org/tanzania-fast-facts/faq/"
+      },
+      {
+        "title": "独タンザニア関係（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/tansania-node/bilateral/208668"
+      }
+    ],
+    "url": "/germany/ja/living/tanzania-travel-guide/",
+    "markdown_path": "/content/living/tanzania-travel-guide.md",
+    "home_visible": false,
+    "home_order": 266,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T031",
+    "title": "ドイツからのモロッコ旅行ガイド｜マラケシュ・フェズ・砂漠を無理なく選ぶ",
+    "slug": "morocco-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "モロッコ",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "ドイツからモロッコへ。マラケシュ、歴史都市、アトラス、砂漠の距離感、日数と予算、交通、タジンなどの食文化、入国条件と安全を写真で紹介します。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/morocco-travel-guide/",
+    "image": "/assets/images/living/morocco-editorial-018.webp",
+    "image_alt": "丘の斜面に重なる土色の城塞集落",
+    "image_caption": "アイット・ベン・ハドゥの集落を望む景観｜J-Connect編集部撮影",
+    "related_articles": [
+      "egypt-travel-guide",
+      "turkey-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_124.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080"
+      },
+      {
+        "title": "Eurowings（2026年12月2日確認）",
+        "url": "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/DUS/nach/MA/RAK.html"
+      },
+      {
+        "title": "観光局マラケシュ（2026年12月2日確認）",
+        "url": "https://www.visitmorocco.com/en/travel/marrakesh"
+      },
+      {
+        "title": "観光局フェズ（2026年12月2日確認）",
+        "url": "https://www.visitmorocco.com/en/travel/fez"
+      },
+      {
+        "title": "食文化（2026年12月2日確認）",
+        "url": "https://www.visitmorocco.com/en/travel-info/food-drinks"
+      },
+      {
+        "title": "ONCF（2026年12月2日確認）",
+        "url": "https://www.oncf-voyages.ma/media/static/ar/images/Marrakech-fes.pdf"
+      },
+      {
+        "title": "独モロッコ関係（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/bilaterale-beziehungen/224064"
+      }
+    ],
+    "url": "/germany/ja/living/morocco-travel-guide/",
+    "markdown_path": "/content/living/morocco-travel-guide.md",
+    "home_visible": false,
+    "home_order": 267,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T032",
+    "title": "UAE文化ガイド｜ドバイ旧市街・アブダビ・砂漠の暮らしを写真で知る",
+    "slug": "uae-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "UAE",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "UAEのドバイとアブダビを歴史・建築・食文化から知る写真特集。不要不急の渡航を控える現行勧告、日本旅券の条件、空港と交通、ドイツとの関係も整理。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/uae-travel-guide/",
+    "image": "/assets/images/living/uae-editorial-024.webp",
+    "image_alt": "ヤシの間にそびえるブルジュ・ハリファ",
+    "image_caption": "ドバイのブルジュ・ハリファ｜J-Connect編集部撮影",
+    "related_articles": [
+      "jordan-travel-guide",
+      "egypt-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省危険情報（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T066.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/vereinigtearabischeemiratesicherheit-202332"
+      },
+      {
+        "title": "日本外務省査証発表（2026年12月2日確認）",
+        "url": "https://www.mofa.go.jp/press/release/pressite_000001_01332.html"
+      },
+      {
+        "title": "Emirates（2026年12月2日確認）",
+        "url": "https://www.emirates.com/de/german/destinations/dus/dxb/flights-from-dusseldorf-to-dubai/"
+      },
+      {
+        "title": "Visit Dubai（2026年12月2日確認）",
+        "url": "https://www.visitdubai.com/en/places-to-visit/al-fahidi-historical-neighbourhood"
+      },
+      {
+        "title": "食文化（2026年12月2日確認）",
+        "url": "https://www.visitdubai.com/en/articles/emirati-food-in-dubai"
+      },
+      {
+        "title": "アブダビ観光局（2026年12月2日確認）",
+        "url": "https://visitabudhabi.ae/en/things-to-do/itineraries/one-day-abu-dhabi-landmark-architecture-tour"
+      },
+      {
+        "title": "アル・アインを含む公式紹介（2026年12月2日確認）",
+        "url": "https://visitabudhabi.ae/en/things-to-do/itineraries/5-day-itinerary-abu-dhabi"
+      },
+      {
+        "title": "独UAE関係（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/bilaterale-beziehungen/202320"
+      }
+    ],
+    "url": "/germany/ja/living/uae-travel-guide/",
+    "markdown_path": "/content/living/uae-travel-guide.md",
+    "home_visible": false,
+    "home_order": 268,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
+  },
+  {
+    "id": "T033",
+    "title": "ヨルダン文化ガイド｜ペトラ・ワディラムと交易の歴史を知る",
+    "slug": "jordan-travel-guide",
+    "category": "観光",
+    "guide_scope": "country",
+    "tags": [
+      "ヨルダン",
+      "ドイツ発旅行",
+      "海外旅行",
+      "文化"
+    ],
+    "summary": "ペトラ、ジェラシュ、アンマンを実写真で知るヨルダン文化特集。現在の渡航勧告を最初に確認し、入国制度、地理、食文化、ドイツとのつながりを解説します。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "last_verified": "2026-12-02",
+    "next_review": "2027-01-02",
+    "canonical_url": "/germany/ja/living/jordan-travel-guide/",
+    "image": "/assets/images/living/jordan-editorial-054.webp",
+    "image_alt": "岩山と一体になったエド・ディルの正面",
+    "image_caption": "ペトラのエド・ディル｜J-Connect編集部撮影",
+    "related_articles": [
+      "uae-travel-guide",
+      "turkey-travel-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "official_sources": [
+      {
+        "title": "日本外務省危険情報（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T073.html"
+      },
+      {
+        "title": "日本外務省入国（2026年12月2日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_054.html"
+      },
+      {
+        "title": "ドイツ外務省（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/jordaniensicherheit-218008"
+      },
+      {
+        "title": "フランクフルト空港（2026年12月2日確認）",
+        "url": "https://www.fra-airport.com/de/departures/RJ126-flight-status"
+      },
+      {
+        "title": "UNESCOペトラ（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/326/"
+      },
+      {
+        "title": "UNESCOワディラム（2026年12月2日確認）",
+        "url": "https://whc.unesco.org/en/list/1377/"
+      },
+      {
+        "title": "ヨルダン観光局・文化とマンサフ（2026年12月2日確認）",
+        "url": "https://international.visitjordan.com/unesco/"
+      },
+      {
+        "title": "独ヨルダン関係（2026年12月2日確認）",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/bilaterale-beziehungen-218014"
+      }
+    ],
+    "url": "/germany/ja/living/jordan-travel-guide/",
+    "markdown_path": "/content/living/jordan-travel-guide.md",
+    "home_visible": false,
+    "home_order": 269,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "tourism",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial: official sources and photography reviewed",
+      "last_reviewed_at": "2026-12-02",
+      "next_review_due": "2027-01-02"
+    },
+    "travel": {
+      "regions": [
+        "abroad"
+      ],
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "durations": [
+        "long"
+      ]
+    }
   }
 ]

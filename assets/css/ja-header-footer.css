@@ -71,7 +71,7 @@ body .site-header .brand-region { font: 800 17px/1 system-ui,sans-serif; letter-
 body .site-header .header-actions { display: flex; align-items: center; flex-wrap: nowrap; justify-content: flex-end; gap: 12px; min-width: 0; }
 body .site-header .header-navigation { background: #062b52; color: #fff; }
 body .site-header .header-nav {
-  display: flex; align-items: stretch; justify-content: space-between;
+  display: flex; flex-wrap: nowrap; gap: 0; align-items: stretch; justify-content: space-between;
   width: min(1320px, calc(100% - 48px)); margin: 0 auto; padding: 0;
   overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }

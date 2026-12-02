@@ -83,6 +83,7 @@
   document.head.appendChild(js);
 })();
 </script>
+  <link rel="stylesheet" href="/assets/css/jc-reader-tools.css?v=20261202a">
 </head>
 
 <body class="portal3-home">
@@ -178,6 +179,12 @@
         </a>
     <!-- CONTENT:home-seasonal:end -->
   </div>
+  <section class="jcr-search" data-jc-ai-search aria-labelledby="jcr-search-title">
+    <div class="jcr-search-heading"><div><h2 id="jcr-search-title"><span aria-hidden="true">✦</span> AIでドイツ生活を検索</h2><p>気になることを日本語で入力すると、関連する記事とAIによる回答を表示します。</p></div><a class="jcr-my-link" href="/germany/ja/my/">My J-Connect <span aria-hidden="true">›</span></a></div>
+    <form class="jcr-search-form" action="/germany/ja/search/" method="get"><label class="jcr-sr" for="jcr-search-input">ドイツ生活の疑問</label><textarea id="jcr-search-input" name="q" rows="2" maxlength="600" required placeholder="例：ドイツで引っ越したら、どんな手続きをすればいい？"></textarea><button type="submit" class="jcr-primary"><span aria-hidden="true">✦</span> AIで探す</button></form>
+    <div class="jcr-examples" aria-label="質問の例"><button type="button" data-query="ドイツに引っ越したら最初に何をする？">渡独・引越し</button><button type="button" data-query="公的医療保険の選び方は？">健康保険</button><button type="button" data-query="デュッセルドルフから子連れで週末旅行に行きたい">週末のお出かけ</button></div>
+    <div class="jcr-search-results" data-jcr-results hidden aria-live="polite"></div>
+  </section>
   <div class="home-top-grid">
     <section class="home-news" id="news-events" aria-labelledby="home-news-title">
       <div class="home-news-heading home-heading-row"><h2 id="home-news-title"><a href="/germany/ja/events/">最新ニュース</a></h2><a class="home-more" href="/germany/ja/events/">すべて見る</a></div>

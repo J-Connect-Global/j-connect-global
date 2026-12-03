@@ -317,3 +317,23 @@ test("German conversation cards remain readable in light and dark on mobile", as
   await assertNoHorizontalOverflow(page);
   await assertRouteReady(page);
 });
+
+test('German conversation library has both responsive views', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await openRoute(page, '/germany/ja/learn-german/conversations/');
+  const library = page.locator('[data-conversation-library]');
+  await expect(library).toHaveAttribute('data-view', 'gallery');
+  await assertNoHorizontalOverflow(page);
+  const card = library.locator('[data-conversation-id]').first();
+  await card.getByRole('button', { name: '会話を開く' }).click();
+  await expect(library).toHaveAttribute('data-view', 'player');
+  const dialogue = library.locator('[data-learn-dialogue]');
+  await expect(dialogue).toBeVisible();
+  await expect(dialogue.locator('[data-character]')).toHaveCount(2);
+  await assertNoHorizontalOverflow(page);
+  await dialogue.getByRole('button', { name: '日本語を隠す' }).click();
+  await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  await library.getByRole('button', { name: 'カード一覧に戻る' }).click();
+  await expect(library).toHaveAttribute('data-view', 'gallery');
+  await assertNoHorizontalOverflow(page);
+});

@@ -210,6 +210,7 @@ try {
   result = await validateProductionSeo({ siteDir });
   assert.deepEqual(result.errors, []);
   assert.equal(result.indexable_pages, 6);
+  assert.match(await readFile(path.join(siteDir, 'index.html'), 'utf8'), /<a href="\/germany\/en\/">/);
   const releasedSitemap = await readFile(path.join(siteDir, 'sitemap.xml'), 'utf8');
   assert.ok(!releasedSitemap.includes('/germany/en/unlisted/'));
   assert.ok((await readFile(path.join(siteDir, 'germany/en/unlisted/index.html'), 'utf8')).includes('noindex, follow'));

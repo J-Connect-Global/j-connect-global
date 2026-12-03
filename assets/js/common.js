@@ -53,6 +53,9 @@
   function contentImageAlt(item) {
     const title = cleanImageValue(item && (item.title || item._title || item.name || item.position_title || item.company_name));
     const usesFallback = resolveContentImage(item) === DEFAULT_IMAGE;
+    if (document.documentElement.lang === "en") {
+      return usesFallback ? `Illustration for ${title || SITE_NAME}` : `Image for ${title || SITE_NAME}`;
+    }
     if (usesFallback) return title ? `${title} の案内用イメージ` : `${SITE_NAME} の案内用イメージ`;
     return title ? `${title} の画像` : `${SITE_NAME} のコンテンツ画像`;
   }
@@ -80,7 +83,14 @@
 })(window);
 
 (function (window) {
-  const COPY = Object.freeze({
+  const COPY = Object.freeze(document.documentElement.lang === "en" ? {
+    loading: Object.freeze({ title: "Loading", body: "Please wait while we load the listings." }),
+    empty: Object.freeze({ title: "No listings yet", body: "New listings will appear here once they are published." }),
+    "not-available": Object.freeze({ title: "Listings are being prepared", body: "You can use the guide while we prepare the listings." }),
+    error: Object.freeze({ title: "Could not load the listings", body: "Try again later. Contact J-Connect if the problem persists." }),
+    invalid: Object.freeze({ title: "Listing not found", body: "Check the link. The listing may no longer be public." }),
+    inactive: Object.freeze({ title: "This listing is no longer available", body: "It may have closed, expired, been withdrawn or been removed." })
+  } : {
     loading: Object.freeze({ title: "読み込み中です", body: "公開データを確認しています。しばらくお待ちください。" }),
     empty: Object.freeze({ title: "公開中の情報はありません", body: "公開できる情報が追加されると、ここに表示されます。" }),
     "not-available": Object.freeze({ title: "公開データを準備しています", body: "現在は基本ガイドをご利用ください。公開データは準備でき次第表示します。" }),

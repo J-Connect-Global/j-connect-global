@@ -7,7 +7,10 @@
   "newly_integrated_reviewed_routes": 39,
   "reviewed_routes": 359,
   "remaining_route_translations_at_source_main": 0,
-  "draft_runs": [46999236024, 47190864942],
+  "draft_runs": [
+    46999236024,
+    47190864942
+  ],
   "review_method": "Six disjoint route groups. Previously reviewed catalogues recovered from the prior working trees only after exact current source-inventory comparison; unresolved drafts were manually reviewed against the Japanese original and primary sources. The consolidated English catalogues, not the initial drafts, are the source of the generated edition.",
   "groups": [
     {
@@ -128,9 +131,9 @@
     "notes": "German and Japanese checked side by side. SHA-256 for each original variant prevents stale or duplicated output; German text, role ownership, scene IDs and audio identifiers are unchanged. Locale-specific loader uses the generated English dataset and reviewed display labels. Alternate dialogue search is loaded on demand, avoiding excess inline HTML."
   },
   "illustrations": {
-    "reviewed_referenced_svg_count": 70,
+    "reviewed_referenced_svg_count": 72,
     "new_reviewed_label_catalogues": 6,
-    "newly_localized_illustrations": 54,
+    "newly_localized_illustrations": 56,
     "existing_reviewed_tourism_maps_reconnected": 16,
     "notes": "All referenced SVG text, titles, descriptions, accessible labels and zoom links use the English asset. Checked exact source labels, XML entities, viewBox bounds and new label intersections with Inkscape. Corrected discovered layout and source-alignment issues. Coverage check rejects Japanese labels in referenced SVGs."
   },
@@ -138,13 +141,18 @@
     "static_inventory": "348/348; no missing English passages",
     "artifact_routes": "348 static plus 7 Community and 4 Jobs public details; 359 total",
     "standard_build": "PASS",
-    "standard_validate": "PASS; 724 total HTML files, 592 sitemap URLs, crawl depth 4, canonical/robots/hreflang/accessibility and budget checks; 359/359 English routes, 70/70 SVGs",
+    "standard_validate": "PASS; 724 total HTML files, 592 sitemap URLs, crawl depth 4, canonical/robots/hreflang/accessibility and budget checks; 359/359 English routes, 72/72 SVGs",
     "metadata_regression_base": "f6c2dbbe3716ad1bd2af7fd88ec4fba907160cf9",
-    "browser_tests": "The local Chromium executable is unavailable; the mandatory GitHub Actions desktop, mobile, and tablet smoke suite must pass on the final PR head. No manual publication until then.",
+    "browser_tests": "Desktop, mobile and tablet Chromium local regression pass on the release candidate (298 passed, 3 skipped). The final commit requires the GitHub Actions run to pass before merging.",
     "next": "Verify final build and artifact coverage, all validation contracts, latest main and head CI. If green, merge this approved PR under branch protection and verify the production manifest SHA, English route URLs and hreflang. If main changes, review only the source delta and regenerate."
   },
   "release": {
     "owner_approval": "Explicit approval for one complete publication after all coverage, quality checks and latest-head CI pass.",
     "approval_does_not_skip_checks": true
-  }
+  },
+  "final_editorial_checks": [
+    "Reviewed the keyed translations against their current source, including residence permit renewal, dental cover and rent application requirements.",
+    "Checked English error messages, images and language switching across the paired edition.",
+    "Visually checked 44 event illustrations for label clipping and overlaps in Chromium."
+  ]
 }

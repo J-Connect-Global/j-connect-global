@@ -82,6 +82,10 @@ export function publishEnglishEdition({ siteDir, catalogDir, enabled }) {
   }
   for (const ja of indexed.keys()) if (!byJa.has(ja)) throw new Error(`Sitemap lacks a verified edition pair: ${ja}`);
 
+  const redirectFile = path.join(siteDir, 'index.html');
+  const redirect = fs.readFileSync(redirectFile, 'utf8');
+  if (!redirect.includes('</main>')) throw new Error('English release requires the root redirect fallback.');
+
   const additional = [];
   for (const [ja, block] of indexed) {
     const pair = byJa.get(ja);
@@ -92,5 +96,7 @@ export function publishEnglishEdition({ siteDir, catalogDir, enabled }) {
     additional.push(block.replace(ja, pair.en));
   }
   fs.writeFileSync(sitemapFile, sitemap.replace('</urlset>', `${additional.join('\n')}\n</urlset>`));
+  const fallback = '<p lang="en"><a href="/germany/en/">Open the English edition of J-Connect Germany</a></p>';
+  fs.writeFileSync(redirectFile, redirect.replace('</main>', fallback + '\n  </main>'));
   return { enabled: true, routes: pairs.length, indexed: indexed.size };
 }

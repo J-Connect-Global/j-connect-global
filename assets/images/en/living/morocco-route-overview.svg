@@ -21,7 +21,7 @@
 <text x="379.0" y="591.0" text-anchor="middle" font-size="19" font-weight="500" fill="#66766e" paint-order="stroke" stroke="#f1eee5" stroke-width="4">Mauritania</text>
 <text x="589.0" y="591.0" text-anchor="middle" font-size="19" font-weight="500" fill="#66766e" paint-order="stroke" stroke="#f1eee5" stroke-width="4">Mali</text>
 <text x="693.6" y="404.1" text-anchor="middle" font-size="19" font-weight="500" fill="#66766e" paint-order="stroke" stroke="#f1eee5" stroke-width="4">Algeria</text>
-<text x="361.2" y="259.9" text-anchor="middle" fill="#527d94" font-size="21" font-style="italic">Atlantic</text>
+<text transform="translate(-32 0)" x="361.2" y="259.9" text-anchor="middle" fill="#527d94" font-size="21" font-style="italic">Atlantic Ocean</text>
 <path d="M426.1,284.5 L426.1,244.5" stroke="#07598c" stroke-width="2.5" fill="none"/><circle cx="426.1" cy="284.5" r="5" fill="#07598c" stroke="#fff" stroke-width="1.5"/>
 <path d="M447.2,301.0 L487.2,301.0" stroke="#07598c" stroke-width="2.5" fill="none"/><circle cx="447.2" cy="301.0" r="5" fill="#07598c" stroke="#fff" stroke-width="1.5"/>
 <path d="M524.5,300.0 L524.5,260.0" stroke="#07598c" stroke-width="2.5" fill="none"/><circle cx="524.5" cy="300.0" r="5" fill="#07598c" stroke="#fff" stroke-width="1.5"/>

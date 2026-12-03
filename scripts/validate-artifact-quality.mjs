@@ -126,6 +126,7 @@ function classifyTemplate(localizedRoute, staticHtml) {
   const route = localizedRoute.replace(/^\/germany\/en\//, "/germany/ja/");
   if (route === "/") return "redirect";
   if (route === "/germany/ja/") return "portal";
+  if (route === "/germany/ja/learn-german/conversations/") return "hub";
   if (
     /data-generated-public-detail/i.test(staticHtml)
     || /^\/germany\/ja\/community\/posts\/[^/]+\/$/.test(route)

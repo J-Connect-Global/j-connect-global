@@ -6,18 +6,32 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const directory = 'assets/images/living/';
 const maps = fs.readdirSync(path.join(root, directory)).filter(name => name.endsWith('-route-overview.svg'));
 const labels = JSON.parse(fs.readFileSync(path.join(root, 'content/english-ui/map-labels.json'), 'utf8'));
+const catalogueDir = path.join(root, 'content/english-ui');
+const diagramByUrl = new Map();
+for (const filename of fs.readdirSync(catalogueDir).filter(name => /^illustration-labels-\d+\.json$/.test(name))) {
+  const catalogue = JSON.parse(fs.readFileSync(path.join(catalogueDir, filename), 'utf8'));
+  for (const [file, entries] of Object.entries(catalogue)) {
+    const url = '/' + file;
+    if (diagramByUrl.has(url)) throw new Error('Duplicate illustration catalogue: ' + url);
+    diagramByUrl.set(url, entries);
+  }
+}
+const sources = new Set(maps.map(name => '/' + directory + name));
+for (const [url, translations] of [...diagramByUrl]) {
+  sources.add(url);
+  const mobile = url.replace(/\.svg$/, '-mobile.svg');
+  if (fs.existsSync(path.join(root, mobile))) {
+    sources.add(mobile);
+    diagramByUrl.set(mobile, translations);
+  }
+}
 const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
-const catalogue = Object.assign({}, ...fs.readdirSync(path.join(root, 'content/english-ui'))
-  .filter(name => /^illustration-labels-\d+\.json$/.test(name))
-  .map(name => JSON.parse(fs.readFileSync(path.join(root, 'content/english-ui', name), 'utf8'))));
-const originals = new Set([...maps.map(name => directory + name), ...Object.keys(catalogue)]);
 
 export function englishIllustrationUrl(value) {
   const prefix = 'https://j-connect-global.com';
   const relative = value.startsWith(prefix + '/') ? value.slice(prefix.length) : value;
   const pathname = relative.split(/[?#]/, 1)[0];
-  if (!originals.has(pathname.slice(1))) return value;
-  return value.replace('/assets/images/', '/assets/images/en/');
+  return sources.has(pathname) ? value.replace(/\/assets\/(images|img)\//, '/assets/$1/en/') : value;
 }
 
 function mapLabel(text) {
@@ -40,35 +54,40 @@ function mapLabel(text) {
 }
 
 export function buildEnglishIllustrations() {
-  for (const file of originals) {
-    const original = '/' + file;
+  const usedByCatalogue = new Map();
+  for (const original of sources) {
+    const name = path.basename(original);
     const svg = fs.readFileSync(path.join(root, original), 'utf8');
-    const entries = catalogue[file];
-    const used = new Set();
-    const translated = svg.replace('<svg ', '<svg lang="en" xml:lang="en" ')
-      .replace(/>([^<>]+)</gu, (_, content) => {
-        if (!entries) return '>' + mapLabel(content) + '<';
-        if (!japanese.test(content) && !Object.hasOwn(entries, content)) return '>' + content + '<';
-        if (!Object.hasOwn(entries, content)) throw new Error('Untranslated illustration label in ' + file + ': ' + content);
-        const english = entries[content];
-        if (!english || japanese.test(english) || /[<>]|&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-f]+;)/i.test(english)) {
-          throw new Error('Invalid English illustration label in ' + file + ': ' + english);
-        }
-        used.add(content);
-        return '>' + english + '<';
-      }).replace(/\baria-label="([^"]*)"/gu, (attribute, content) => {
-        if (!japanese.test(content)) return attribute;
-        const english = entries ? entries[content] : mapLabel(content);
-        if (!english || japanese.test(english) || english.includes('"')) throw new Error('Untranslated illustration aria-label in ' + file + ': ' + content);
-        used.add(content);
-        return 'aria-label="' + english + '"';
-      });
-    if (entries) for (const key of Object.keys(entries)) {
-      if (!used.has(key)) throw new Error('Stale illustration label in ' + file + ': ' + key);
+    const diagram = diagramByUrl.get(original);
+    function translate(content) {
+      if (!japanese.test(content) && !(diagram && Object.hasOwn(diagram, content))) return content;
+      if (diagram) {
+        if (!usedByCatalogue.has(diagram)) usedByCatalogue.set(diagram, new Set());
+        usedByCatalogue.get(diagram).add(content);
+      }
+      const label = diagram ? diagram[content] : mapLabel(content);
+      if (!label || japanese.test(label)) throw new Error('Untranslated illustration text in ' + name + ': ' + content);
+      return label.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+    }
+    let translated = svg.replace(/<svg\b[^>]*>/u, tag => tag.replace(/\s+(?:xml:)?lang="[^"]*"/gu, '').replace('<svg', '<svg lang="en" xml:lang="en"'))
+      .replace(/>([^<>]+)</gu, (_, content) => '>' + translate(content) + '<')
+      .replace(/aria-label="([^"]+)"/gu, (_, content) => 'aria-label="' + translate(content) + '"');
+    // Keep the longer English sea label clear of the Marrakesh marker.
+    if (name === 'morocco-route-overview.svg') {
+      translated = translated.replace(/<text (?=[^>]+>Atlantic Ocean<)/, '<text transform="translate(-32 0)" ');
+    }
+    if (name === 'berlin-weekend-route.svg') {
+      translated = translated.replace('<text x="34" y="8">Hackescher Markt',
+        '<text x="-28" y="8" text-anchor="end">Hackescher Markt');
     }
     const output = path.join(root, englishIllustrationUrl(original));
     fs.mkdirSync(path.dirname(output), {recursive: true});
     fs.writeFileSync(output, translated);
+  }
+  for (const [url, entries] of diagramByUrl) {
+    for (const key of Object.keys(entries)) {
+      if (!usedByCatalogue.get(entries)?.has(key)) throw new Error('Stale illustration label in ' + url + ': ' + key);
+    }
   }
 }
 
@@ -79,8 +98,9 @@ export function checkEnglishIllustrations(siteDir) {
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) walk(file);
       else if (file.endsWith('.html')) {
-        for (const [, url] of fs.readFileSync(file, 'utf8').matchAll(/\b(?:src|href)="(?:https:\/\/j-connect-global\.com)?(\/assets\/images\/[^"?#]+\.svg)(?:[^" ]*)"/g)) {
-          found.add(url);
+        const html = fs.readFileSync(file, 'utf8');
+        for (const [, value] of html.matchAll(/\b(?:src|srcset|href)="([^"]+)"/g)) {
+          for (const [, url] of value.matchAll(/(?:^|,\s*)(?:https:\/\/j-connect-global\.com)?(\/assets\/(?:images|img)\/[^"?#,\s]+\.svg)(?=$|[,\s?#])/g)) found.add(url);
         }
       }
     }
@@ -89,7 +109,7 @@ export function checkEnglishIllustrations(siteDir) {
   const untranslated = [];
   for (const url of found) {
     const file = path.join(siteDir, url);
-    if (!fs.existsSync(file)) continue; // Existing link validation reports absent files.
+    if (!fs.existsSync(file)) throw new Error('Missing English illustration: ' + url);
     const svg = fs.readFileSync(file, 'utf8');
     if ([...svg.matchAll(/>([^<>]+)</gu)].some(([, value]) => japanese.test(value)) ||
         [...svg.matchAll(/\baria-label="([^"]*)"/gu)].some(([, value]) => japanese.test(value))) untranslated.push(url);

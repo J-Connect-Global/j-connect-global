@@ -172,6 +172,7 @@ function render(source, catalog, missing, home) {
       if (item.name === 'data-icon' && catalog[item.value]) item.value = copy(item.value);
       if (['href', 'action', 'data-share-url'].includes(item.name) && !isSwitch && !attr('hreflang')) item.value = englishUrl(item.value);
       if (['href', 'src'].includes(item.name)) item.value = englishIllustrationUrl(item.value);
+      if (item.name === 'srcset') item.value = item.value.replace(/[^,\s]+\.svg\b/g, englishIllustrationUrl);
       if (node.tagName === 'html' && item.name === 'lang') item.value = 'en';
       if (node.tagName === 'meta' && item.name === 'content') {
         if (attr('property')?.value === 'og:locale') item.value = 'en_GB';

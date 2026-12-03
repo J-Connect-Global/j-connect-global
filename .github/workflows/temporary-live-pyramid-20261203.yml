@@ -1,0 +1,37 @@
+name: Temporary live Christmas pyramid verification
+on:
+  push:
+    branches: [qa/verify-pyramid-20261203]
+    paths: [.github/workflows/temporary-live-pyramid-20261203.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/qa/verify-pyramid-20261203'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Confirm production manifest SHA
+        run: node scripts/verify-deployment-sha.mjs --expected-sha d7e42b9e7fbaace507897eaef5cc020e651b3315 --url https://j-connect-global.com/deployment-manifest.json --attempts 24 --delay-ms 5000
+      - name: Verify live article and all five image bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://j-connect-global.com
+          page=/germany/ja/events/columns/german-christmas-pyramid-erzgebirge/
+          curl -fsSL --retry 3 --max-time 25 -o /tmp/pyramid.html -w "Article HTTP %{http_code}\n" "$base$page"
+          grep -Fq "ドイツのクリスマスピラミッドとは？" /tmp/pyramid.html
+          grep -Fq "$base$page" /tmp/pyramid.html
+          grep -Fq 'CC BY-SA 3.0' /tmp/pyramid.html
+          grep -Fq '/germany/ja/learn-german/shopping-phrases/' /tmp/pyramid.html
+          for p in assets/img/events/german-christmas-pyramid-erzgebirge.webp assets/img/events/german-christmas-pyramid-erzgebirge-480w.webp assets/img/events/german-christmas-pyramid-erzgebirge-768w.webp assets/img/events/german-christmas-pyramid-erzgebirge-og.jpg assets/images/events/german-christmas-pyramid-historic.webp; do
+            grep -Fq "/$p" /tmp/pyramid.html
+            curl -fsSL --retry 3 --max-time 25 -o /tmp/pyramid-image -w "$p HTTP %{http_code}\n" "$base/$p"
+            cmp "$p" /tmp/pyramid-image
+            sha256sum "$p"
+          done
+          echo "Live article and all five image bytes verified."

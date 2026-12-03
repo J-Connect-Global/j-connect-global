@@ -32,6 +32,7 @@ class ArticlePhrases(HTMLParser):
         self.phrases = []
         self.end_tag = None
         self.own = False
+        self.voice_role = None
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -40,6 +41,7 @@ class ArticlePhrases(HTMLParser):
         if "data-learn-de" in attrs:
             self.end_tag = tag
             self.parts = []
+            self.voice_role = attrs.get("data-learn-voice")
 
     def handle_data(self, data):
         if self.end_tag:
@@ -47,8 +49,10 @@ class ArticlePhrases(HTMLParser):
 
     def handle_endtag(self, tag):
         if self.end_tag == tag:
-            self.phrases.append(("dialogue" if self.own else "standard", "".join(self.parts)))
+            role = self.voice_role if self.voice_role in VOICES else ("dialogue" if self.own else "standard")
+            self.phrases.append((role, "".join(self.parts)))
             self.end_tag = None
+            self.voice_role = None
         if tag == "li":
             self.own = False
 

@@ -127,13 +127,21 @@
     });
     return control;
   }
+  function dialogueSpeechEntry(element) {
+    const text = element.textContent.trim();
+    const turn = element.closest('.learn-dialogue-turn');
+    if (!turn) return text;
+    // Explicit voice slots keep the generated audio aligned with the portrait.
+    const voice = element.dataset.learnVoice;
+    const own = voice ? voice === 'dialogue' : turn.classList.contains('is-own');
+    return { text, own, turn };
+  }
   article.querySelectorAll('[data-learn-de]').forEach(element => {
     const text = element.textContent.trim();
     if (!text) return;
     const actions = document.createElement('div');
     actions.className = 'learn-inline-actions';
-    const turn = element.closest('.learn-dialogue-turn');
-    const speechEntry = turn ? { text, own: turn.classList.contains('is-own'), turn } : text;
+    const speechEntry = dialogueSpeechEntry(element);
     if (speechAvailable) actions.append(speechButton('ドイツ語を聞く', 'speech', [speechEntry], true));
     actions.append(copyButton(text));
     const container = element.closest('.learn-dialogue-bubble') || element.parentElement;
@@ -141,11 +149,7 @@
   });
   article.querySelectorAll('[data-learn-dialogue]').forEach(dialogue => {
     const toolbar = dialogue.querySelector('[data-learn-dialogue-toolbar]');
-    const phrases = [...dialogue.querySelectorAll('[data-learn-de]')].map(element => ({
-      text: element.textContent.trim(),
-      own: Boolean(element.closest('.learn-dialogue-turn.is-own')),
-      turn: element.closest('.learn-dialogue-turn')
-    }));
+    const phrases = [...dialogue.querySelectorAll('[data-learn-de]')].map(dialogueSpeechEntry);
     if (speechAvailable) toolbar.append(speechButton('会話を通して聞く', 'play', phrases));
     const toggle = button('日本語を隠す', 'eye');
     toggle.setAttribute('aria-pressed', 'false');

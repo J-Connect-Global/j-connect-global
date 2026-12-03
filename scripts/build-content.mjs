@@ -402,6 +402,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const christmasFilm = isChristmasFilmArticle(item);
   const interactiveLearn = /data-learn-(?:de|dialogue|mail)/.test(bodyHtml);
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
+  const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
@@ -425,7 +426,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -447,9 +448,9 @@ ${indent(renderArticleAiNotice(type), 10)}
 
 ${indent(primaryHeroMedia, 8)}
 ${indent(renderArticleToc(toc), 8)}
-${(() => { const cta = renderLetterToolCta(type, item); return cta ? `${indent(cta, 8)}\n` : ''; })()}        <div class="article-body">
+${learnToolLinks ? `${indent(renderLearnToolLinks('start'), 8)}\n` : ''}${(() => { const cta = renderLetterToolCta(type, item); return cta ? `${indent(cta, 8)}\n` : ''; })()}        <div class="article-body">
 ${indent(articleBodyHtml, 10)}
-${indent(renderArticleBackLink(item, config), 10)}
+${learnToolLinks ? `${indent(renderLearnToolLinks('end'), 10)}\n` : ''}${indent(renderArticleBackLink(item, config), 10)}
 ${indent(renderExperienceInvite(type, item), 10)}
 ${indent(renderDisclaimer(item), 10)}
         </div>
@@ -492,11 +493,11 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
           <div class="article-meta">${renderArticleFreshness(item)}</div>${isChristmasFilmArticle(item) ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
         </header>
         ${hero}
-        <div class="reader-intro">${introduction}</div>
+        <div class="reader-intro">${introduction}</div>${type === 'learn-german' ? `\n        ${renderLearnToolLinks('start')}` : ''}
         <div class="reader-text">
           ${contents}
           <div class="article-body">${opening ? bodyHtml.slice(opening[0].length) : bodyHtml}
-            ${renderArticleBackLink(item, config)}
+            ${type === 'learn-german' ? `${renderLearnToolLinks('end')}\n            ` : ''}${renderArticleBackLink(item, config)}
             ${[renderExperienceInvite(type, item), renderDisclaimer(item)].filter(Boolean).join('\n')}
           </div>
         </div>
@@ -1062,7 +1063,7 @@ function renderLearnDialogue(rows, context) {
 ${photoRoleplay ? '' : `  ${learnDialogueAvatar(role, own, context)}\n`}  <div class="learn-dialogue-message">
     <span class="learn-dialogue-role">${renderInline(role, context)}</span>
     <div class="learn-dialogue-bubble">
-      <p class="learn-dialogue-german" lang="de" data-learn-de>${renderInline(german, context)}</p>
+      <p class="learn-dialogue-german" lang="de" data-learn-de${photoRoleplay ? ` data-learn-voice="${own ? 'standard' : 'dialogue'}"` : ''}>${renderInline(german, context)}</p>
       <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(japanese, context)}</p>
     </div>
   </div>
@@ -1085,7 +1086,7 @@ ${indent(messages, 4)}
   <div class="learn-dialogue-stage">
     <div class="learn-dialogue-cast">
       ${portrait('other', inPerson ? 'doctor' : 'receptionist', otherRole)}
-      ${portrait('own', inPerson ? 'patient' : 'caller', ownRole)}
+      ${portrait('own', inPerson ? 'patient-male' : 'caller-male', ownRole)}
     </div>
     <div class="learn-dialogue-script">
       <div class="learn-dialogue-connection" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${inPerson ? '<path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/>' : '<path d="M4 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c-9 1-17-7-16-16Z"/>'}</svg></div>
@@ -1526,6 +1527,23 @@ const AI_TOOL_CTAS = {
     icon: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5"/><path d="M12 16h.01"/>'
   }
 };
+
+function renderLearnToolLinks(position) {
+  const heading = position === 'start' ? 'この記事と一緒に練習' : '次の学習に進む';
+  return `<nav class="learn-tool-links" data-learn-tools="${position}" aria-label="${heading}">
+  <p class="learn-tool-links__heading">${heading}</p>
+  <div class="learn-tool-links__grid">
+    <a class="learn-tool-card learn-tool-card--conversation" href="/germany/ja/tools/conversation/">
+      <span class="learn-tool-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/></svg></span>
+      <span class="learn-tool-card__copy"><span class="learn-tool-card__title">AI会話練習</span><span class="learn-tool-card__detail">場面を選んでドイツ語で会話。添削付き</span><span class="learn-tool-card__action">会話を始める <span aria-hidden="true">›</span></span></span>
+    </a>
+    <a class="learn-tool-card learn-tool-card--vocabulary" href="/germany/ja/learn-german/flashcards/?deck=all-levels-4000">
+      <span class="learn-tool-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="13" height="16" rx="2"/><path d="M10 8h4m-6 4h7m-7 4h5M21 7v11"/></svg></span>
+      <span class="learn-tool-card__copy"><span class="learn-tool-card__title">ドイツ語単語カード</span><span class="learn-tool-card__detail">A1〜C2の語彙・例文を検索して復習</span><span class="learn-tool-card__action">単語を学ぶ <span aria-hidden="true">›</span></span></span>
+    </a>
+  </div>
+</nav>`;
+}
 
 function renderLetterToolCta(type, item) {
   if (type !== 'living') return '';

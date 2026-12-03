@@ -1,0 +1,94 @@
+/* Practice tools linked from German-learning articles. */
+.learn-tool-links {
+  margin: 20px 0 24px;
+  min-width: 0;
+}
+.article-content-shell .learn-tool-links__heading {
+  margin: 0 0 9px;
+  font-size: .92rem;
+  font-weight: 750;
+  color: #233f5c;
+  line-height: 1.5;
+}
+.learn-tool-links__grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.article-content-shell .learn-tool-card {
+  --tool-ink: #144f8e;
+  --tool-border: #b6d3ee;
+  --tool-bg: #eff7ff;
+  --tool-end: #e1efff;
+  --tool-detail: #334d69;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 13px;
+  align-items: start;
+  padding: 18px 16px;
+  min-width: 0;
+  border: 1px solid var(--tool-border);
+  border-radius: 12px;
+  background-color: var(--tool-bg);
+  background-image: linear-gradient(125deg, var(--tool-bg), var(--tool-end));
+  color: var(--tool-ink);
+  text-decoration: none;
+  box-shadow: 0 3px 10px #1234510b;
+  transition: box-shadow .18s, border-color .18s, transform .18s;
+}
+.article-content-shell .learn-tool-card--vocabulary {
+  --tool-ink: #076660;
+  --tool-border: #add4cb;
+  --tool-bg: #f0faf7;
+  --tool-end: #def1eb;
+  --tool-detail: #345b54;
+}
+.article-content-shell .learn-tool-card:hover,
+.article-content-shell .learn-tool-card:focus-visible {
+  color: var(--tool-ink);
+  text-decoration: none;
+  border-color: var(--tool-ink);
+  box-shadow: 0 6px 16px #1139521a;
+  transform: translateY(-2px);
+}
+.learn-tool-card:focus-visible { outline: 3px solid var(--tool-ink); outline-offset: 3px; }
+.learn-tool-card__icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--tool-ink);
+  color: #fff;
+}
+.learn-tool-card__icon svg { width: 25px; height: 25px; }
+.learn-tool-card__copy { display: grid; min-width: 0; gap: 6px; }
+.learn-tool-card__title { font-size: 1.05rem; font-weight: 800; line-height: 1.4; }
+.learn-tool-card__detail { font-size: .83rem; font-weight: 500; line-height: 1.5; color: var(--tool-detail); }
+.learn-tool-card__action { display: flex; justify-content: space-between; gap: 8px; align-items: center; margin-top: 3px; font-size: .86rem; font-weight: 800; }
+.learn-tool-card__action span { font-size: 1.4rem; line-height: 1; }
+:root[data-theme="dark"] body .article-content-shell .learn-tool-links__heading { color: #d7e5f5; }
+:root[data-theme="dark"] body .article-content-shell .learn-tool-card {
+  --tool-ink: #b7dcff;
+  --tool-border: #416d95;
+  --tool-bg: #182b44;
+  --tool-end: #173853;
+  --tool-detail: #d5e5f6;
+}
+:root[data-theme="dark"] body .article-content-shell .learn-tool-card--vocabulary {
+  --tool-ink: #a7e8d6;
+  --tool-border: #477a6e;
+  --tool-bg: #19322e;
+  --tool-end: #19433b;
+  --tool-detail: #d3efe8;
+}
+:root[data-theme="dark"] body .learn-tool-card__icon { color: #14283a; }
+@media (max-width: 520px) {
+  .learn-tool-links__grid { grid-template-columns: 1fr; gap: 9px; }
+  .article-content-shell .learn-tool-card { padding: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .article-content-shell .learn-tool-card { transition: none; }
+  .article-content-shell .learn-tool-card:hover,
+  .article-content-shell .learn-tool-card:focus-visible { transform: none; }
+}

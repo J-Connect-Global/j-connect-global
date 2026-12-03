@@ -121,7 +121,6 @@
     isFlipped: false,
     isRating: false,
     activeSpeechButton: null,
-    speechUtterance: null,
     autoSpeak: false,
     toastTimer: null
   };
@@ -680,13 +679,13 @@
     elements.setup.scrollIntoView({ block: "start" });
   }
 
-  function speechSupported() {
-    return typeof window.speechSynthesis?.speak === "function" && typeof window.SpeechSynthesisUtterance === "function";
+  function speechSupported(text = currentCard()?.display_de) {
+    return window.JCGermanAudio.available(text);
   }
 
   function updateExampleSpeechButton() {
     const hasExample = Boolean(currentCard()?.example_de?.trim());
-    const available = speechSupported() && hasExample;
+    const available = speechSupported(currentCard()?.example_de) && hasExample;
     elements.speakExample.hidden = !available;
     elements.speakExample.disabled = !available || !state.isFlipped;
     elements.speakExample.tabIndex = available && state.isFlipped ? 0 : -1;
@@ -703,12 +702,11 @@
   function resetSpeechState() {
     [elements.speak, elements.speakExample].forEach(button => setSpeechButtonState(button, false));
     state.activeSpeechButton = null;
-    state.speechUtterance = null;
   }
 
   function stopSpeech() {
     resetSpeechState();
-    try { window.speechSynthesis?.cancel(); } catch {}
+    window.JCGermanAudio.stop();
   }
 
   function configureSpeech() {
@@ -732,45 +730,27 @@
   }
 
   function speakGerman(text, button) {
-    if (!text?.trim() || !speechSupported()) return;
+    if (!text?.trim() || !speechSupported(text)) return;
     if (state.activeSpeechButton === button) {
       stopSpeech();
       showToast("再生を停止しました。");
       return;
     }
     stopSpeech();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "de-DE";
-    utterance.rate = 0.9;
-    const voices = typeof window.speechSynthesis.getVoices === "function" ? window.speechSynthesis.getVoices() : [];
-    utterance.voice = voices.find(voice => String(voice.lang).toLowerCase().startsWith("de")) || null;
     state.activeSpeechButton = button;
-    state.speechUtterance = utterance;
     setSpeechButtonState(button, true);
-    const finish = () => {
-      if (state.speechUtterance === utterance) resetSpeechState();
-    };
-    utterance.onend = () => {
-      const isCurrent = state.speechUtterance === utterance;
-      finish();
-      if (isCurrent) showToast("音声の再生が完了しました。");
-    };
-    utterance.onerror = event => {
-      const isCurrent = state.speechUtterance === utterance;
-      finish();
-      if (!isCurrent) return;
-      if (!["canceled", "interrupted"].includes(event.error)) {
-        speechFailed();
-      } else {
-        showToast("再生を停止しました。");
-      }
-    };
     showToast("音声再生を要求しました。");
-    try {
-      window.speechSynthesis.speak(utterance);
-    } catch {
-      speechFailed();
-    }
+    window.JCGermanAudio.play(text, {
+      ended() {
+        resetSpeechState();
+        showToast("音声の再生が完了しました。");
+      },
+      failed(event) {
+        resetSpeechState();
+        if (["canceled", "interrupted"].includes(event?.error)) showToast("再生を停止しました。");
+        else speechFailed();
+      }
+    });
   }
 
   function speakCurrentCard() {

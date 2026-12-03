@@ -277,9 +277,20 @@ test("phone Community filters wrap instead of stacking one option per line", asy
 test("German conversation cards remain readable in light and dark on mobile", async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
   await openRoute(page, "/germany/ja/learn-german/hospital-phrases/");
+  const links = page.locator('[data-learn-tools="start"] .learn-tool-card');
+  await expect(links).toHaveCount(2);
+  const firstLink = await links.nth(0).boundingBox();
+  const secondLink = await links.nth(1).boundingBox();
+  if (page.viewportSize().width < 520) expect(secondLink.y).toBeGreaterThan(firstLink.y + firstLink.height - 1);
+  else expect(secondLink.x).toBeGreaterThan(firstLink.x + firstLink.width - 1);
+  await assertWcagTextContrast(page, ".learn-tool-card__detail", "light practice link detail");
   const dialogue = page.locator(".learn-dialogue").first();
   await dialogue.evaluate(element => window.scrollTo({ top: window.scrollY + element.getBoundingClientRect().top - 120, behavior: "instant" }));
   await expect(dialogue.locator("[data-learn-translation]").first()).toBeVisible();
+  const speed = dialogue.getByRole('slider', { name: '再生速度' });
+  await expect(speed).toBeVisible();
+  await speed.evaluate(el => { el.value = '0.7'; el.dispatchEvent(new Event('input', { bubbles: true })); });
+  await expect(page.locator('.learn-playback-settings input[type="range"]')).toHaveValue('0.7');
   const other = await dialogue.locator('[data-character="other"]').boundingBox();
   const own = await dialogue.locator('[data-character="own"]').boundingBox();
   const script = await dialogue.locator('.learn-dialogue-script').boundingBox();
@@ -299,7 +310,9 @@ test("German conversation cards remain readable in light and dark on mobile", as
   await expect(dialogue.locator("[data-learn-translation]").first()).toBeHidden();
   await dialogue.getByRole("button", { name: "日本語を表示" }).click();
   await activateDarkMode(page);
+  await assertWcagTextContrast(page, ".learn-tool-card__detail", "dark practice link detail");
   await assertWcagTextContrast(page, ".learn-dialogue-german", "dark German conversation");
+  await assertWcagTextContrast(page, ".learn-playback-speed", "dark playback speed");
   await assertWcagTextContrast(page, ".learn-dialogue-japanese", "dark Japanese conversation");
   await assertNoHorizontalOverflow(page);
   await assertRouteReady(page);

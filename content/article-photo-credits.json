@@ -1736,6 +1736,42 @@
         "/assets/img/living/christmas-tree-disposal-nrw-768w.webp",
         "/assets/img/living/christmas-tree-disposal-nrw-og.jpg"
       ]
+    },
+    {
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/festive-christmas-market-in-frankfurt-germany-29730960/",
+      "author": "Masood Aslami",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/christmas-market-frankfurt-square.webp",
+        "/assets/images/events/christmas-market-frankfurt-square-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Unsplash",
+      "source_url": "https://unsplash.com/photos/stuttgart-christmas-market-with-illuminated-windmill-tower-at-night-477n9OJWQqc",
+      "author": "Anvit Priyam",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "modifications": "トリミング・縮小・WebP変換",
+      "files": [
+        "/assets/images/events/christmas-market-stuttgart-square.webp",
+        "/assets/images/events/christmas-market-stuttgart-square-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/magical-evening-at-hamburg-christmas-market-29570545/",
+      "author": "Frank Rietsch",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/christmas-market-hamburg-square.webp",
+        "/assets/images/events/christmas-market-hamburg-square-480w.webp"
+      ]
     }
   ]
 }

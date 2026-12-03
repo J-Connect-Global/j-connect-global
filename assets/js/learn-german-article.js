@@ -3,8 +3,54 @@
   const article = document.querySelector('.article-body');
   if (!article) return;
 
-  const speechAvailable = typeof window.speechSynthesis?.speak === 'function'
-    && typeof window.SpeechSynthesisUtterance === 'function';
+  const audio = window.JCGermanAudio;
+  const speechAvailable = audio.hasClips || audio.available();
+  const speedKey = 'jconnect-learn-playback-rate';
+  const speedControls = [];
+  let speed = 1;
+  try { speed = Number(localStorage.getItem(speedKey) || 1); } catch {}
+  speed = audio.setRate(speed);
+  function playbackSpeedControl() {
+    const label = document.createElement('label');
+    label.className = 'learn-playback-speed';
+    const text = document.createElement('span');
+    text.textContent = '再生速度';
+    const input = document.createElement('input');
+    input.type = 'range';
+    input.min = '0.6';
+    input.max = '1.5';
+    input.step = '0.1';
+    input.value = String(speed);
+    input.setAttribute('aria-label', '再生速度');
+    const value = document.createElement('output');
+    value.textContent = `${speed.toFixed(1)}倍`;
+    function update() {
+      input.value = String(speed);
+      value.textContent = `${speed.toFixed(1)}倍`;
+      input.setAttribute('aria-valuetext', value.textContent);
+    }
+    update();
+    speedControls.push(update);
+    input.addEventListener('input', () => {
+      speed = audio.setRate(input.value);
+      try { localStorage.setItem(speedKey, String(speed)); } catch {}
+      speedControls.forEach(sync => sync());
+    });
+    label.append(text, input, value);
+    return label;
+  }
+  if (speechAvailable) {
+    const controls = document.createElement('div');
+    controls.className = 'learn-playback-settings';
+    controls.append(playbackSpeedControl());
+    if (article.querySelector('[data-learn-spoken]')) {
+      const note = document.createElement('span');
+      note.className = 'learn-playback-note';
+      note.textContent = '仮の名前・日時で読み上げます。差し替え用の文例も確認できます。';
+      controls.append(note);
+    }
+    article.prepend(controls);
+  }
   const icons = {
     speech: '<path d="M3 9v6h4l5 4V5L7 9H3Zm13 0a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10"/>',
     copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',
@@ -58,7 +104,7 @@
   let generation = 0;
   function stopReading() {
     generation += 1;
-    if (speechAvailable) window.speechSynthesis.cancel();
+    audio.stop();
     if (activeControl) setPlaybackButton(activeControl, false);
     activeControl = null;
     setActiveTurn(null);
@@ -77,7 +123,6 @@
       const token = generation;
       activeControl = control;
       setPlaybackButton(control, true);
-      const voices = (window.speechSynthesis.getVoices?.() || []).filter(entry => /^de(?:[-_]|$)/i.test(entry.lang));
       function speak(index) {
         if (token !== generation) return;
         if (index >= texts.length) {
@@ -87,19 +132,15 @@
         const entry = texts[index];
         setActiveTurn(typeof entry === 'string' ? null : entry.turn);
         const phrase = typeof entry === 'string' ? entry : entry.text;
-        const utterance = new SpeechSynthesisUtterance(phrase.replace(/\[[^\]]+\]/g, '…'));
-        const voice = voices[typeof entry === 'string' || !entry.own ? 0 : 1] || voices[0];
-        utterance.lang = 'de-DE';
-        utterance.rate = 0.9;
-        if (voice) utterance.voice = voice;
-        utterance.onend = () => speak(index + 1);
-        utterance.onerror = () => {
-          if (token !== generation) return;
-          stopReading();
-          announce('音声を再生できませんでした。端末の音声設定を確認してください。');
-        };
-        try { window.speechSynthesis.speak(utterance); }
-        catch { stopReading(); announce('音声を再生できませんでした。'); }
+        audio.play(phrase, {
+          own: typeof entry !== 'string' && entry.own,
+          ended: () => speak(index + 1),
+          failed: () => {
+            if (token !== generation) return;
+            stopReading();
+            announce('音声を再生できませんでした。');
+          }
+        });
       }
       speak(0);
     });
@@ -132,25 +173,42 @@
     });
     return control;
   }
+  function dialogueSpeechEntry(element) {
+    const text = element.dataset.learnSpoken || element.textContent.trim();
+    const turn = element.closest('.learn-dialogue-turn');
+    if (!turn) return text;
+    // Explicit voice slots keep the generated audio aligned with the portrait.
+    const voice = element.dataset.learnVoice;
+    const own = voice ? voice === 'dialogue' : turn.classList.contains('is-own');
+    return { text, own, turn };
+  }
   article.querySelectorAll('[data-learn-de]').forEach(element => {
     const text = element.textContent.trim();
     if (!text) return;
     const actions = document.createElement('div');
     actions.className = 'learn-inline-actions';
-    const turn = element.closest('.learn-dialogue-turn');
-    const speechEntry = turn ? { text, own: turn.classList.contains('is-own'), turn } : text;
+    const speechEntry = dialogueSpeechEntry(element);
     if (speechAvailable) actions.append(speechButton('ドイツ語を聞く', 'speech', [speechEntry], true));
     actions.append(copyButton(text));
     const container = element.closest('.learn-dialogue-bubble') || element.parentElement;
+    if (speechAvailable && element.dataset.learnSpoken) {
+      const example = document.createElement('details');
+      example.className = 'learn-spoken-example';
+      const summary = document.createElement('summary');
+      const template = element.dataset.learnTemplate;
+      summary.textContent = template ? '差し替え用の文例を見る' : '読み上げ例を見る';
+      const phrase = document.createElement('p');
+      phrase.lang = 'de';
+      phrase.textContent = template || element.dataset.learnSpoken;
+      example.append(summary, phrase);
+      if (template) example.append(copyButton(template, 'テンプレートをコピー', false));
+      container.append(example);
+    }
     container.append(actions);
   });
   article.querySelectorAll('[data-learn-dialogue]').forEach(dialogue => {
     const toolbar = dialogue.querySelector('[data-learn-dialogue-toolbar]');
-    const phrases = [...dialogue.querySelectorAll('[data-learn-de]')].map(element => ({
-      text: element.textContent.trim(),
-      own: Boolean(element.closest('.learn-dialogue-turn.is-own')),
-      turn: element.closest('.learn-dialogue-turn')
-    }));
+    const phrases = [...dialogue.querySelectorAll('[data-learn-de]')].map(dialogueSpeechEntry);
     if (speechAvailable) toolbar.append(speechButton('会話を通して聞く', 'play', phrases));
     const toggle = button('日本語を隠す', 'eye');
     toggle.setAttribute('aria-pressed', 'false');
@@ -164,6 +222,7 @@
       toggle.querySelector('span').textContent = label;
     });
     toolbar.append(toggle);
+    if (speechAvailable) toolbar.append(playbackSpeedControl());
   });
   article.querySelectorAll('[data-learn-mail]').forEach(template => {
     const lines = [...template.querySelectorAll('.article-quote-line')].map(line => line.textContent);

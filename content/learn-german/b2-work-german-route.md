@@ -54,12 +54,12 @@ updated_at: "2026-06-20"
 
 **2週目:** その型で、依頼・進捗確認・日程変更を各一通ずつ下書きします。
 
-**3週目:** 会議で使う確認文を三つ決めます。`Habe ich richtig verstanden, dass …?`、`Können wir das bis ___ festhalten?`、`Ich brauche dazu noch ___.` のように短くします。
+**3週目:** 会議で使う確認文を三つ決めます。`Habe ich richtig verstanden, dass der Termin am Mittwoch ist?`、`Können wir das bis Freitag schriftlich festhalten?`、`Ich brauche dazu noch die Zahlen vom Vertrieb.` のように短くします。
 
 **4週目:** 上司・同僚との実際のやり取りで一つ使い、必要なら自然な言い換えを記録します。
 
 ## B2で増やすべき「理由」の部分
 
-初級の「できます／できません」から一歩進み、理由・影響・代案まで一続きにします。例えば *Ich kann den Termin am Dienstag nicht wahrnehmen, weil ___. Wäre Mittwochvormittag eine Alternative?* のように、断りだけで終わらせません。自分の業務で頻出する名詞、数字、期限を入れて10文作ると、会議・メール・電話で同じ語彙を使い回せます。
+初級の「できます／できません」から一歩進み、理由・影響・代案まで一続きにします。例えば *Ich kann den Termin am Dienstag nicht wahrnehmen, weil ich bei einem Kunden bin. Wäre Mittwochvormittag eine Alternative?* のように、断りだけで終わらせません。自分の業務で頻出する名詞、数字、期限を入れて10文作ると、会議・メール・電話で同じ語彙を使い回せます。
 
 発音や聞き取りは、[Goethe-Institut の B1–B2 練習教材](https://www.goethe.de/prj/mwd/en/deu.html)のような公式教材で補えます。資格・職種ごとの語学要件は雇用主や認定機関の案内を確認し、一般的な学習ルートだけで判断しないでください。

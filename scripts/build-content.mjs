@@ -748,7 +748,7 @@ function markdownToHtml(markdown, context) {
       paragraph.push(lines[index].trim());
       index += 1;
     }
-    html.push(`<p>${renderInline(paragraph.join(' '), context)}</p>`);
+    html.push(`<p>${renderInline(paragraph.join(' '), context, true)}</p>`);
   }
 
   return html.join('\n');
@@ -970,7 +970,7 @@ function collectList(lines, start, ordered, context) {
     };
   }
 
-  const items = rawItems.map((item) => `<li>${renderInline(item, context)}</li>`);
+  const items = rawItems.map((item) => `<li>${renderInline(item, context, true)}</li>`);
 
   return {
     html: `<${tag}>\n${indent(items.join('\n'), 2)}\n</${tag}>`,
@@ -1246,12 +1246,18 @@ function isBlockStart(lines, index) {
     || isTableStart(lines, index);
 }
 
-function renderInline(value, context) {
+function formatPracticeText(value, tag, practice) {
+  const spoken = practice && /^[\p{Script=Latin}\d][\p{Script=Latin}\d ,.:;!?()'’…–-]*$/u.test(value.trim());
+  return `<${tag}${spoken ? ' lang="de" data-learn-de data-learn-inline' : ''}>${value}</${tag}>`;
+}
+
+function renderInline(value, context, practice = false) {
+  practice = practice && context.type === 'learn-german';
   const codeTokens = [];
   const linkTokens = [];
   let text = String(value || '').replace(/`([^`]+)`/g, (_, code) => {
     const token = `\u0000CODE${codeTokens.length}\u0000`;
-    codeTokens.push(`<code>${escapeHtml(code)}</code>`);
+    codeTokens.push(formatPracticeText(escapeHtml(code), 'code', practice));
     return token;
   });
 
@@ -1264,7 +1270,11 @@ function renderInline(value, context) {
     return token;
   });
   text = text.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-  text = text.replace(/(^|[\s（(])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+  if (practice) {
+    text = text.replace(/(?<!\*)\*([^*\n]+)\*(?!\*)/gu, (_, phrase) => formatPracticeText(phrase, 'em', true));
+  } else {
+    text = text.replace(/(^|[\s（(])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+  }
   text = text.replace(/(^|[\s（(])((?:https?:\/\/)[^\s<>"）)]+[^\s<>"）).,!?])/g, (_, prefix, url) => {
     return `${prefix}<a href="${escapeAttribute(url)}">${url}</a>`;
   });

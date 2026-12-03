@@ -26,6 +26,8 @@ updated_at: "2026-06-20"
 
 ![ドイツで新生活を始めた人が自宅で単語を学ぶ様子](/assets/images/learn-german/arrival-german-learning-route-scene-20261202.webp "AI生成の編集イメージ。ドイツで新生活を始めた人が自宅で単語を学ぶ様子。")
 
+窓口で早口の説明を聞き取れなかったときは、*Könnten Sie das bitte etwas langsamer wiederholen?*（もう少しゆっくり繰り返していただけますか）と頼めます。
+
 ## 読む順番
 
 1. [役所・Anmeldungで使うドイツ語フレーズ](/germany/ja/learn-german/behoerde-anmeldung-phrases/)

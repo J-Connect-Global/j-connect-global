@@ -19,8 +19,9 @@ function readPage(file) {
   const html = tree.childNodes.find(node => node.tagName === 'html');
   const head = html?.childNodes.find(node => node.tagName === 'head');
   const canonical = head?.childNodes.find(node => node.tagName === 'link' && attr(node, 'rel') === 'canonical');
-  const robots = head?.childNodes.find(node => node.tagName === 'meta' && attr(node, 'name') === 'robots');
-  if (!head || !robots || !canonical) throw new Error(`Missing basic edition metadata: ${file}`);
+  const robotsTags = head?.childNodes.filter(node => node.tagName === 'meta' && attr(node, 'name')?.toLowerCase() === 'robots') || [];
+  if (!head || !canonical || robotsTags.length !== 1) throw new Error(`Edition metadata requires exactly one robots tag and a canonical: ${file}`);
+  const [robots] = robotsTags;
   return { tree, html, head, canonical, robots, file };
 }
 

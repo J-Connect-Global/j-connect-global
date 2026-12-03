@@ -361,6 +361,11 @@ for (const file of htmlFiles) {
   const html = fs.readFileSync(file, 'utf8');
   const url = fileToUrl(rel);
 
+  if (url === '/' || url.startsWith('/germany/ja/') || url.startsWith('/germany/en/')) {
+    const robotsCount = (html.match(/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/gi) || []).length;
+    if (robotsCount !== 1) problems.push(`${rel} must have exactly one robots meta tag; found ${robotsCount}.`);
+  }
+
   const faviconLinks = html.match(/<link\b[^>]*rel=["']icon["'][^>]*href=["']\/assets\/images\/brand\/favicon\.png["'][^>]*>/gi) || [];
   for (const link of faviconLinks) {
     if (!/\btype=["']image\/png["']/i.test(link)) {

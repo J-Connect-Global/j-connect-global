@@ -105,10 +105,30 @@ test('English seasonal and food columns preserve terminology and a sample vacanc
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 
   await page.goto('/germany/en/jobs/sales-assistant-japanese-duesseldorf/');
+  await expect(page.locator('meta[name="robots"]')).toHaveCount(1);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
   await expect(page.locator('main')).toContainText('Example listing – unverified');
   await expect(page.locator('main')).toContainText('Japanese and English; German is an advantage');
   await expect(page.locator('main')).toContainText('No application contact is provided for this example');
+});
+
+test('English woodland article preserves image provenance, dates and the corresponding section', async ({ page }) => {
+  await page.goto('/germany/en/events/columns/germany-autumn-forest-walk/#写真の出典');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.locator('main h1')).toContainText('Walking the same German woodland path through autumn');
+  await expect(page.locator('.article-meta')).toContainText('Published: 18 September 2026');
+  await expect(page.locator('main')).toContainText('Düppeler Forst');
+  await expect(page.locator('main')).toContainText('Baumberge');
+  await expect(page.locator('main')).toContainText('Gehrden');
+  await expect(page.locator('main')).toContainText('Alexander Grams');
+  await expect(page.locator('main')).toContainText('ArtJanny');
+  await expect(page.locator('main')).toContainText('Axel Hindemith');
+  await expect(page.locator('main')).toContainText('CC BY-SA 4.0');
+  await expect(page.locator('main')).toContainText('CC BY 3.0');
+  await expect(page.locator('main')).toContainText('cannot tell you whether one is edible');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.getByRole('link', { name: '日本語', exact: true }).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/events/columns/germany-autumn-forest-walk/' && decodeURIComponent(url.hash) === '#写真の出典');
 });
 
 test('English family and healthcare routes preserve medical boundaries, attribution and paired navigation', async ({ page }) => {

@@ -283,8 +283,13 @@ function ensureRobotsMeta(html, page) {
   const content = shouldIndexPage(page) ? 'index, follow' : 'noindex, follow';
   const tag = `<meta name="robots" content="${content}">`;
 
-  if (/<meta\b(?=[^>]*name=["']robots["'])[^>]*>/i.test(html)) {
-    return html.replace(/<meta\b(?=[^>]*name=["']robots["'])[^>]*>/i, tag);
+  if (/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/i.test(html)) {
+    let replaced = false;
+    return html.replace(/[ \t]*<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/gi, match => {
+      if (replaced) return '';
+      replaced = true;
+      return match.match(/^[ \t]*/)[0] + tag;
+    });
   }
 
   return html.replace(/<meta\b[^>]*name=["']description["'][^>]*>/i, (match) => `${match}\n  ${tag}`);

@@ -196,6 +196,11 @@ try {
     await mkdir(path.dirname(file), { recursive: true });
     await writeFile(file, '{}', 'utf8');
   }
+  const duplicateRobots = indexedPage(staticUrl.replace('/ja/', '/en/'), 'noindex, follow').replace('lang="ja"', 'lang="en"');
+  await writePage(siteDir, '/germany/en/in-sitemap/', duplicateRobots.replace('</head>', '<meta name="robots" content="noindex, follow"></head>'));
+  assert.throws(() => publishEnglishEdition({ siteDir, catalogDir, enabled: true }), /exactly one robots tag/);
+  assert.equal(await readFile(path.join(siteDir, 'sitemap.xml'), 'utf8'), originalSitemap);
+  await writePage(siteDir, '/germany/en/in-sitemap/', duplicateRobots);
   assert.deepEqual(publishEnglishEdition({ siteDir, catalogDir, enabled: true }), { enabled: true, routes: 4, indexed: 3 });
   result = await validateProductionSeo({ siteDir });
   assert.deepEqual(result.errors, []);

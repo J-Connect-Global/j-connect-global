@@ -1,0 +1,37 @@
+name: Temporary Christmas pyramid photo acquisition
+on:
+  push:
+    branches: [content/christmas-pyramid-20261203]
+    paths: [.github/workflows/temporary-pyramid-photo-20261203.yml]
+permissions:
+  contents: write
+jobs:
+  photos:
+    if: github.ref == 'refs/heads/content/christmas-pyramid-20261203'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch verified Commons photographs and create web derivatives
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 1 --max-time 60 -A 'J-Connect editorial image acquisition/1.0 (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/b/b6/Moderne_Weihnachtspyramide_mit_Krippe.jpg' -o /tmp/pyramid-modern.jpg
+          curl -fL --retry 1 --max-time 60 -A 'J-Connect editorial image acquisition/1.0 (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/3/3f/Weihnachtspyramide_aus_Sch%C3%B6nheide_im_Erzgebirge.jpg' -o /tmp/pyramid-historic.jpg
+          mkdir -p assets/img/events assets/images/events
+          command -v convert
+          identify /tmp/pyramid-modern.jpg /tmp/pyramid-historic.jpg
+          for width in 480 768 1200; do
+            height=$((width*9/16))
+            suffix="-${width}w"
+            if [ "$width" = 1200 ]; then suffix=""; fi
+            convert /tmp/pyramid-modern.jpg -auto-orient -resize "${width}x${height}" -background '#e4d3bb' -gravity center -extent "${width}x${height}" -strip -quality 83 "assets/img/events/german-christmas-pyramid-erzgebirge${suffix}.webp"
+          done
+          convert /tmp/pyramid-modern.jpg -auto-orient -resize 1200x630 -background '#e4d3bb' -gravity center -extent 1200x630 -strip -quality 85 assets/img/events/german-christmas-pyramid-erzgebirge-og.jpg
+          convert /tmp/pyramid-historic.jpg -auto-orient -resize '960x960>' -strip -quality 83 assets/images/events/german-christmas-pyramid-historic.webp
+          identify assets/img/events/german-christmas-pyramid-erzgebirge* assets/images/events/german-christmas-pyramid-historic.webp
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/img/events/german-christmas-pyramid-erzgebirge* assets/images/events/german-christmas-pyramid-historic.webp
+          git commit -m 'Add licensed Christmas pyramid photo derivatives'
+          git push origin HEAD:refs/heads/content/christmas-pyramid-20261203

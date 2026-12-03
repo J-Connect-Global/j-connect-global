@@ -18,8 +18,10 @@ official_sources:
     url: "https://www.dresdnerstollen.com/en/dresden-christmas-stollen/"
   - title: "ドレスデン・シュトレン保護協会：第31回シュトレン祭り（2026年12月5日）"
     url: "https://www.dresdnerstollen.com/herzlich-willkommen-ruth-liebscher/"
-  - title: "ドレスデン・シュトレン保護協会：2026年シュトレン祭りプログラム（11月30日確認）"
+  - title: "ドレスデン・シュトレン保護協会：2026年シュトレン祭りプログラム（2026年12月3日確認）"
     url: "https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/"
+  - title: "ドレスデン・シュトレン保護協会：2026年の市の日程・営業時間と実演工房（2026年12月3日確認）"
+    url: "https://www.dresdnerstollen.com/dresden-so-romantisch/"
   - title: "ドレスデン市：市内のほかのクリスマスマーケット"
     url: "https://www.dresden.de/de/tourismus/sehen/weihnachtszeit/weitere-weihnachtsmaerkte.php"
 related_articles: ["germany-bread-guide", "german-bread-culture", "gluehwein-christmas-market-guide", "advent-wreath-calendar-origin", "frankfurt-christmas-market-2026-guide", "stuttgart-christmas-market-2026-guide", "nuremberg-christkindlesmarkt-2026-guide"]
@@ -32,7 +34,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-01"
+updated_at: "2026-12-03"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/dresden-striezelmarkt-2026-guide/"
 official_url: "https://striezelmarkt.dresden.de/de/"
@@ -84,7 +86,7 @@ image_credit: "J-Connect"
 
 シュトレンの街らしい行事が、毎年アドベント第2日曜日の前の土曜日に開かれる「シュトレン祭り」です。18世紀の君主アウグスト強王がつくらせた巨大なシュトレンにちなみ、1994年から保護協会が開いています。2026年は第31回として12月5日（土）に行われ、旧市街を進む行列のあと、巨大なシュトレンが切り分けられます。[保護協会のお知らせ](https://www.dresdnerstollen.com/herzlich-willkommen-ruth-liebscher/)
 
-保護協会が発表した2026年12月5日（土）のプログラムは次のとおりです（2026年12月1日再確認）。
+保護協会が発表した2026年12月5日（土）のプログラムは次のとおりです（2026年12月3日再確認）。
 
 | 時刻（現地時間・予定） | 内容 |
 | --- | --- |
@@ -96,11 +98,11 @@ image_credit: "J-Connect"
 | 12:15頃 | 販売・音楽プログラム |
 | 15:30頃 | 終了 |
 
-時刻・内容は変更される場合があります。[主催者の最新プログラム](https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/)を当日も確認してください。市のマーケット公式サイトは11月30日に再取得できなかったため、通常営業時間などは前回確認情報のままです。
+時刻・内容は変更される場合があります。[主催者の最新プログラム](https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/)を当日も確認してください。市の公式サイトは12月3日に再取得できませんでしたが、保護協会の案内で市の開催期間と営業時間も再確認しました。
 
 ## 世界最大級の木のピラミッドと、プラムの煙突掃除人
 
-アルトマルクト広場でひときわ目を引くのが、ザクセン州の山地エルツ地方の伝統工芸をかたどった、多段式の木のピラミッドです。ろうそくの熱で羽根車が回る「クリスマスピラミッド」を巨大にしたもので、高さは約14.6メートル。1999年には「世界最大のエルツ地方式の多段ピラミッド」としてギネス世界記録に認められました。
+アルトマルクト広場でひときわ目を引くのが、ザクセン州の山地エルツ地方の伝統工芸をかたどった、多段式の木のピラミッドです。ろうそくの熱で羽根車が回る「クリスマスピラミッド」を巨大にしたもので、高さは約14.6メートル。1999年には「世界最大のエルツ地方式の多段ピラミッド」としてギネス世界記録に認められました。家庭用の仕組みやエルツ山地の木工文化については、[クリスマスピラミッドの由来](/germany/ja/events/columns/german-christmas-pyramid-erzgebirge/)で詳しく紹介しています。
 
 市のもう一つの象徴が、干しプラムでつくる煙突掃除人の小さな人形「プラウメントッフェル」です。幸運のお守りとされ、ドレスデンのクリスマスとこの市を代表する存在として親しまれています。市では毎年、いちばん美しく飾られた屋台に、ろくろで木を削ってつくった高さ約35センチのプラウメントッフェル像が贈られます。
 
@@ -117,9 +119,11 @@ image_credit: "J-Connect"
 | シュトレン祭り | 12月5日（土） |
 | 場所 | 旧市街のアルトマルクト広場（市の募集要項では216区画） |
 
-日程と通常営業時間はドレスデン市の2026年募集要項と公式サイトに基づきます。開幕日の開始時刻だけは、4月の出店者向け募集要項が16:30、10月30日更新の来場者向け公式ページが16:00と異なります。来場者向けの最新案内を優先し、この記事では16:00を記載しています。開幕に合わせて訪れる場合は、当日も[公式サイト](https://striezelmarkt.dresden.de/de/)を確認してください。
+日程と通常営業時間はドレスデン市の2026年募集要項と公式サイトに基づきます。開幕日の開始時刻だけは、4月の出店者向け募集要項が16:30、10月30日更新の来場者向け公式ページが16:00と異なります。来場者向けの最新案内を優先し、この記事では16:00を記載しています。2026年12月3日に、[シュトレン保護協会の来場案内](https://www.dresdnerstollen.com/dresden-so-romantisch/)でも開催期間・通常営業時間・開幕日と24日の時間が一致することを確認しました。出発前には[市の公式サイト](https://striezelmarkt.dresden.de/de/)で変更がないか確認してください。
 
 ドレスデン市内では、シュトリーツェルマルクトのほかにも雰囲気の違うクリスマスマーケットがいくつも開かれます。会場の一覧は[ドレスデン市の案内](https://www.dresden.de/de/tourismus/sehen/weihnachtszeit/weitere-weihnachtsmaerkte.php)で確認できます。NRW州からは長距離列車で半日ほどかかるため、1泊以上の旅行として計画するのが現実的です。列車の選び方は[ドイツの鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/)を参考にしてください。
+
+市内でシュトレン作りを見るなら、保護協会が案内する実演工房（Schaubackstube）も候補です。会場の大きなアーチ飾りの近くにあり、十字架教会前には子どもがクッキーを焼ける工房もあります。案内上の工房の通常時間は10〜18時ですが、市自体の終了が早い12月24日などは現地の掲示を優先してください。料金・予約条件は未確認です。
 
 ## 誰に向いている？
 

@@ -16,6 +16,7 @@ import { renderPublicListSnapshots } from './render-public-list-snapshots.mjs';
 import { loadArticlePhotoCredits } from './article-photo-credits.mjs';
 import { getHomeEventBadge, getHomeEventDateInfo } from './home-event-dates.mjs';
 import { dialogueJapaneseExample, spokenGermanExample } from './german-spoken-examples.mjs';
+import { renderConversationLibrary, CONVERSATION_LIBRARY_URL } from './render-conversation-library.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const articlePhotoCredits = loadArticlePhotoCredits(root);
@@ -241,14 +242,20 @@ function main() {
   );
   const allItems = Object.values(datasets).flatMap((items) => items);
   const pages = loadPagesRegistry();
+  const conversations = [];
 
   for (const [type, items] of Object.entries(datasets)) {
     for (const item of items.filter((entry) => entry.published)) {
-      writeArticlePage(type, item, allItems);
+      writeArticlePage(type, item, allItems, conversations);
     }
     updateHub(type, items);
   }
 
+  const libraryPage = pages.find(page => page.url === CONVERSATION_LIBRARY_URL);
+  writeText(outputPathFromUrl(libraryPage.url), renderConversationLibrary(conversations, libraryPage, {
+    themeInit: THEME_INIT_SCRIPT, header: renderHeader('learn-german', libraryPage.url), footer: renderFooter(),
+    siteName: SITE_NAME, origin: SITE_ORIGIN, escape: escapeAttribute
+  }));
   updateTravelHubs(datasets.living, pages);
   updateHome(datasets);
   updateSearchIndex(allItems, pages);
@@ -382,10 +389,10 @@ function normalizeLearnGermanItem(item) {
   return normalized;
 }
 
-function writeArticlePage(type, item, allItems) {
+function writeArticlePage(type, item, allItems, conversations) {
   const config = contentTypes[type];
   const publicPath = outputPathFromUrl(item.url || `/${config.publicBase}/${item.slug}/`);
-  const bodyHtml = markdownToHtml(item.markdown, { type, item });
+  const bodyHtml = markdownToHtml(item.markdown, { type, item, conversations, dialogueIndex: 0 });
   const html = renderArticlePage(type, item, bodyHtml, allItems);
   writeText(publicPath, html);
 }
@@ -653,6 +660,7 @@ function markdownToHtml(markdown, context) {
       }
       const level = Math.min(heading[1].length + (heading[1].length === 1 ? 1 : 0), 3);
       const headingId = createUniqueHeadingId(headingText, headingIdCounts);
+      context.headingId = headingId;
       let classAttribute = context.item.slug === 'berlin-weekend-trip' && /^公式情報/.test(headingText)
         ? ' class="official-source-section"'
         : '';
@@ -1083,6 +1091,23 @@ function renderLearnDialogue(rows, context) {
   const ownRoles = [...new Set(rows.filter(([role]) => OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
   const otherRoles = [...new Set(rows.filter(([role]) => !OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
   const photoRoleplay = ownRoles.length === 1 && otherRoles.length === 1;
+  const scene = photoRoleplay ? roleplayScene(context, otherRoles[0]) : null;
+  if (context.conversations && context.item.search_visible && context.item.sitemap_visible) {
+    const index = context.dialogueIndex++;
+    const heading = context.headingText || context.item.title;
+    const anchor = context.headingId || '';
+    const baseId = `${context.item.slug}--${anchor || 'dialogue'}`;
+    const id = context.conversations.some(entry => entry.id === baseId) ? `${baseId}--${index + 1}` : baseId;
+    context.conversations.push({
+      id, index, title: heading.replace(/^会話例\s*\d*\s*[：:]\s*/u, ''),
+      sourceTitle: context.item.title, sourceUrl: context.item.url,
+      sourceLink: `${context.item.url}${anchor ? `#${encodeURIComponent(anchor)}` : ''}`,
+      levels: context.item.level, situations: context.item.situation,
+      category: context.item.category, scene, ownRoles, otherRoles,
+      turns: rows.length, searchText: rows.map(row => row.slice(1).map(stripInlineMarkdown).join(' ')).join(' '),
+      image: context.item.image_src
+    });
+  }
   const messages = rows.map(([role, german, japanese]) => {
     const own = OWN_DIALOGUE_ROLES.test(role);
     const template = stripInlineMarkdown(german);
@@ -1105,7 +1130,6 @@ ${indent(messages, 4)}
   if (photoRoleplay) {
     const [otherRole] = otherRoles;
     const [ownRole] = ownRoles;
-    const scene = roleplayScene(context, otherRole);
     const portrait = (side, image, role) => `<figure class="learn-dialogue-character" data-character="${side}">
       <img src="/assets/images/learn-german/${image}.webp" width="336" height="504" loading="lazy" decoding="async" alt="${escapeAttribute(role)}の学習用人物イメージ">
       <figcaption>${escapeHtml(role)}</figcaption>

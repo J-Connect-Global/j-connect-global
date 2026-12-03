@@ -5151,14 +5151,14 @@
     "slug": "family-reunification-spouse-work-germany",
     "title": "家族をドイツに呼び寄せるとき｜配偶者・子どもの滞在許可、ドイツ語の条件、配偶者の仕事",
     "category": "役所・滞在",
-    "summary": "ドイツで働く人の配偶者や子どもは、家族の呼び寄せ（Familiennachzug）の滞在許可でドイツに住めます。日本国籍の配偶者は、入国前にドイツ語の証明を出す必要がなく、ビザなしで入国してから滞在許可を申請できます。家族の滞在許可で働けるかどうかも整理しました。",
+    "summary": "ドイツで働く人が配偶者や子どもを呼び寄せるときの手続きを解説します。ビザなしで入国できるかは来独する人の国籍、配偶者のドイツ語要件の免除は呼び寄せる人の国籍・滞在資格などで判定します。就労の可否と必要書類も確認できます。",
     "url": "/germany/ja/living/family-reunification-spouse-work-germany/",
     "markdown_path": "/content/living/family-reunification-spouse-work-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "updated_at": "2026-12-03",
+    "last_verified": "2026-12-03",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 122,
@@ -5169,8 +5169,8 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：滞在法第30条第1項（ビザなしで長期滞在できる国籍は入国前のドイツ語証明が不要）、第4a条（就労）、BAMFの配偶者呼び寄せの資料を確認",
-      "last_reviewed_at": "2026-10-29",
+      "reviewed_by": "J-Connect編集部（AI照合）2026-12-03：滞在法第30条第1項第3文第4・5号・滞在令第41条第1項・BAMF資料を確認。国籍によるA1免除は呼び寄せる側、ビザなし入国は来独する側。",
+      "last_reviewed_at": "2026-12-03",
       "next_review_due": "2027-10-29"
     },
     "tags": [

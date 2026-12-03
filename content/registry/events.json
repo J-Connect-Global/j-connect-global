@@ -4335,14 +4335,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-03",
       "next_review_due": "2027-11-01"
     },
     "title": "クリスマスマーケットのグリューワインとは？｜EUの法律で決まった「定義」と、ラベルに材料が書かれない理由",
     "category": "季節・文化",
-    "summary": "クリスマスマーケットの屋台で湯気を立てるグリューワイン（Glühwein）。実はEUの規則で、材料やアルコール度数が決まっています。シナモンやクローブで香りをつけること、アルコール7%以上、水を加えてはいけないこと、2026年の改正でロゼも使えるようになったこと、材料表示がない理由、子ども向けの飲み物の選び方までを紹介します。",
+    "summary": "グリューワインのアルコール度数は7%以上。2026年改正後のロゼの表示、瓶の原材料をラベルやQRコードで確認する方法、旧在庫の例外、子ども向けの飲み物を紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-03",
     "tags": [
       "グリューワイン",
       "クリスマスマーケット",
@@ -4352,7 +4352,7 @@
       "食文化",
       "冬"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-03",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "german-wine-regions-guide",
@@ -4372,8 +4372,12 @@
         "url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32026R0471"
       },
       {
-        "title": "消費者センター（Lebensmittelklarheit）：グリューワインの材料表示",
-        "url": "https://www.lebensmittelklarheit.de/informationen/erlaubt-kein-zutatenverzeichnis-bei-gluehwein"
+        "title": "EU規則 第251/2014号 第6a条（原材料・栄養表示）",
+        "url": "https://eur-lex.europa.eu/eli/reg/2014/251/2023-12-08/eng"
+      },
+      {
+        "title": "EU規則 第2021/2117号 第5条第8項（従来品の経過措置）",
+        "url": "https://eur-lex.europa.eu/eli/reg/2021/2117/2021-12-06/eng"
       },
       {
         "title": "消費者センター（Lebensmittelklarheit）：グリューワインの材料と表示の調査",

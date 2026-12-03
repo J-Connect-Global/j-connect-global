@@ -22,6 +22,7 @@
 <title>投稿を管理 | 掲示板 | J-Connect Germany</title>
 <meta name="description" content="J-Connect Germanyの掲示板投稿を編集、募集終了、再開、非公開化する投稿者向けページです。">
 <meta name="robots" content="noindex, follow">
+<meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://j-connect-global.com/germany/ja/community/manage/">
   <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/community/manage/">
   <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/community/manage/">
@@ -49,6 +50,7 @@
 <link rel="stylesheet" href="/assets/css/community.css">
 <style>
 .manage-page-shell{width:min(100% - 32px,960px);margin:0 auto;padding:24px 0 46px}
+.manage-page-shell [hidden]{display:none!important}
 .manage-hero{gap:10px;padding:22px}
 .manage-hero h1{font-size:clamp(28px,3.6vw,40px)}
 .manage-form label{font-weight:900;color:#24313d}
@@ -76,6 +78,8 @@
 :root[data-theme="dark"] .manage-form input::placeholder,
 :root[data-theme="dark"] .manage-form textarea::placeholder{color:var(--color-text-muted, #a8bad0)}
 </style>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 
 <body>
@@ -88,6 +92,7 @@
       <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
+      <a class="edition-link" data-edition href="/germany/en/community/manage/" lang="en">English</a>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
         <summary class="header-category-trigger" aria-label="サイトメニュー">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -160,8 +165,8 @@
       <h1 id="page-title">投稿を管理</h1>
       <p class="hero-desc">投稿後にメールで届く管理用URLから、投稿内容の編集、募集終了、再開、非公開化ができます。</p>
       <div class="jc-hero-actions">
-        <a class="jc-button is-primary" href="../">掲示板一覧へ戻る</a>
-        <a class="jc-button" href="../post/">新しく投稿する</a>
+        <a class="jc-button is-primary" href="/germany/ja/community/">掲示板一覧へ戻る</a>
+        <a class="jc-button" href="/germany/ja/community/post/">新しく投稿する</a>
       </div>
     </section>
 
@@ -194,7 +199,7 @@
           <div class="status-line">
             <span id="statusBadge" class="status-badge">募集中</span>
             <span id="lastModified" class="last-updated-badge"></span>
-            <a id="publicLink" class="jc-button" href="../" target="_blank" rel="noopener noreferrer">公開ページを開く</a>
+            <a id="publicLink" class="jc-button" href="/germany/ja/community/" target="_blank" rel="noopener noreferrer">公開ページを開く</a>
           </div>
         </div>
 
@@ -297,7 +302,7 @@
 
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
-<script>
+<script data-english-localize>
 (function() {
   const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
   const GAS_URL = DATA_SOURCES.communityDataEndpoint;
@@ -332,6 +337,7 @@
     statusBadge: document.getElementById('statusBadge'),
     lastModified: document.getElementById('lastModified'),
     publicLink: document.getElementById('publicLink'),
+    saveButton: document.getElementById('saveButton'),
     closeButton: document.getElementById('closeButton'),
     reopenButton: document.getElementById('reopenButton'),
     deleteButton: document.getElementById('deleteButton')
@@ -353,7 +359,7 @@
   function formatDateTime(value) {
     const date = value ? new Date(value) : null;
     if (!date || Number.isNaN(date.getTime())) return '';
-    return date.toLocaleString('ja-JP', {
+    return date.toLocaleString(document.documentElement.lang === 'en' ? 'en-GB' : 'ja-JP', {
       year: 'numeric',
       month: '2-digit',
       day: '2-digit',
@@ -373,8 +379,20 @@
     const response = await fetch(GAS_URL, { method: 'POST', body });
     if (!response.ok) throw new Error('HTTP ' + response.status);
     const data = await response.json();
-    if (!data || data.ok !== true) throw new Error((data && data.error) || '操作に失敗しました。');
+    if (!data || data.ok !== true) throw new Error(managementFailureMessage(data, action));
     return data;
+  }
+
+  function managementFailureMessage(data, action) {
+    const fallback = '操作に失敗しました。';
+    if (document.documentElement.lang !== 'en') return (data && data.error) || fallback;
+    const messages = {
+      POST_LOCKED: 'この投稿は現在、管理用リンクから変更できません。お問い合わせからご連絡ください。',
+      MISSING_REQUIRED_FIELD: '必須項目を入力してください。'
+    };
+    if (data && Object.hasOwn(messages, data.code)) return messages[data.code];
+    if (action === 'verifyManageAccess') return '投稿ID、または管理用リンクを確認してください。';
+    return fallback;
   }
 
   function publicUrl(post) {
@@ -394,12 +412,16 @@
 
     const status = String(state.post.status || 'active').toLowerCase();
     const isClosed = status === 'closed';
-    els.statusBadge.textContent = isClosed ? '募集終了' : '募集中';
+    const isPublic = status === 'active' || isClosed;
+    els.statusBadge.textContent = !isPublic ? '非公開' : isClosed ? '募集終了' : '募集中';
     els.statusBadge.classList.toggle('is-closed', isClosed);
     els.lastModified.textContent = state.post.last_modified_at ? '最終更新 ' + formatDateTime(state.post.last_modified_at) : '';
     els.publicLink.href = publicUrl(state.post);
-    els.closeButton.hidden = isClosed;
-    els.reopenButton.hidden = !isClosed;
+    els.publicLink.hidden = !isPublic;
+    els.saveButton.disabled = !isPublic;
+    els.closeButton.hidden = !isPublic || isClosed;
+    els.reopenButton.hidden = !isPublic || !isClosed;
+    els.deleteButton.hidden = !isPublic;
     els.editorPanel.classList.remove('hidden');
   }
 

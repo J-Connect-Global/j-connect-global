@@ -96,6 +96,7 @@
 .report-target{margin-top:18px;padding:18px}
 .report-target h2{margin:0;color:var(--site-navy);font-size:18px}
 .report-target-grid{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px 14px;margin:14px 0 0}
+.report-target-grid[hidden]{display:none!important}
 .report-target-grid dt{font-weight:900;color:var(--muted)}
 .report-target-grid dd{margin:0;overflow-wrap:anywhere;font-weight:700}
 .report-target-grid a{color:var(--site-navy);text-decoration:underline;text-underline-offset:3px}
@@ -190,6 +191,8 @@
   document.head.appendChild(js);
 })();
 </script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
   <!-- LAYOUT:ja-header:start -->
@@ -201,6 +204,7 @@
         <span class="brand-region" lang="en">GERMANY</span>
       </a>
       <div class="header-actions">
+        <a class="edition-link" data-edition href="/germany/en/community/report/" lang="en">English</a>
         <details class="header-category header-category-menu" aria-label="カテゴリ選択">
           <summary class="header-category-trigger" aria-label="サイトメニュー">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -268,7 +272,7 @@
   <!-- LAYOUT:ja-header:end -->
 
   <main id="main-content" tabindex="-1" class="report-shell">
-    <a class="report-back" href="../">← 掲示板一覧へ戻る</a>
+    <a class="report-back" href="/germany/ja/community/">← 掲示板一覧へ戻る</a>
     <h1>投稿を通報する</h1>
     <p class="report-intro">通報対象の投稿を確認してから、内容をお知らせください。</p>
     <section id="reportTarget" class="panel report-target" aria-labelledby="reportTargetTitle" aria-busy="true">
@@ -286,17 +290,17 @@
       <input name="post_id" id="post_id" type="hidden">
       <input name="form_started_at" id="form_started_at" type="hidden">
       <label class="report-honeypot" aria-hidden="true">Webサイト<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
-      <label>理由</label>
-      <select name="reason" required disabled>
+      <label for="reportReason">理由</label>
+      <select id="reportReason" name="reason" required disabled>
       <option value="">選択してください</option>
-      <option>スパム</option>
-      <option>不適切な内容</option>
-      <option>詐欺の疑い</option>
-      <option>重複投稿</option>
-      <option>その他</option>
+      <option value="スパム">スパム</option>
+      <option value="不適切な内容">不適切な内容</option>
+      <option value="詐欺の疑い">詐欺の疑い</option>
+      <option value="重複投稿">重複投稿</option>
+      <option value="その他">その他</option>
     </select>
-      <label>詳細</label><textarea name="detail" maxlength="6000" disabled></textarea>
-      <label>あなたのメール（任意）</label><input name="reporter_email" type="email" maxlength="254" disabled>
+      <label for="reportDetail">詳細</label><textarea id="reportDetail" name="detail" maxlength="6000" disabled></textarea>
+      <label for="reportEmail">あなたのメール（任意）</label><input id="reportEmail" name="reporter_email" type="email" maxlength="254" disabled>
       <p class="form-privacy-notice">通報内容と任意の連絡先は、投稿の確認と対応のために処理します。詳しくは <a href="/germany/ja/privacy/">プライバシーポリシー</a> をご確認ください。</p>
       <button type="submit" disabled>送信する</button>
       <p id="reportFormStatus" class="report-form-status" role="alert"></p>
@@ -304,7 +308,7 @@
   </main>
   <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
-  <script>
+  <script data-english-localize>
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const GAS_URL = DATA_SOURCES.communityDataEndpoint;
     const COMMUNITY_STATIC_POSTS_URL = DATA_SOURCES.staticData?.communityPosts || '/assets/data/community/posts.json';
@@ -315,6 +319,23 @@
     const reportFormStatus = document.getElementById('reportFormStatus');
     const postId = new URLSearchParams(location.search).get('post_id') || '';
     let validTarget = false;
+    let submitting = false;
+
+    function reportFailureMessage(data) {
+      const fallback = '送信に失敗しました。入力内容を確認して、もう一度お試しください。';
+      if (document.documentElement.lang !== 'en') return data.error || fallback;
+      const messages = {
+        MISSING_REQUIRED_FIELD: '必須項目を入力してください。',
+        POST_NOT_FOUND: '通報対象の投稿が見つかりません。投稿詳細ページから、もう一度お試しください。',
+        INVALID_EMAIL: 'メールアドレスをご確認ください。',
+        FIELD_TOO_LONG: '入力内容が長すぎます。',
+        RATE_LIMITED: '短時間に複数回送信されています。しばらくしてから再度お試しください。',
+        FORM_TIMING: '送信を完了できませんでした。しばらくしてから再度お試しください。',
+        ZOHO_AUTH_FAILED: '現在送信を受け付けられません。時間をおいて再度お試しください。',
+        ZOHO_SEND_FAILED: '現在送信を受け付けられません。時間をおいて再度お試しください。'
+      };
+      return Object.hasOwn(messages, data.code) ? messages[data.code] : fallback;
+    }
 
     function setFormEnabled(enabled) {
       reportForm.querySelectorAll('select, textarea, input[type="email"], button[type="submit"]').forEach((field) => {
@@ -365,22 +386,29 @@
 
     reportForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      if (!validTarget) return;
-      reportFormStatus.textContent = '';
+      if (!validTarget || submitting) return;
       const fd = new FormData(e.target);
+      submitting = true;
+      setFormEnabled(false);
+      reportFormStatus.textContent = '送信中...';
       try {
         const res = await fetch(GAS_URL, { method:'POST', body: fd });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
-        if (data.ok) location.assign(`./complete/?post_id=${encodeURIComponent(document.getElementById('post_id').value)}`);
+        if (data.ok) {
+          location.assign(`./complete/?post_id=${encodeURIComponent(document.getElementById('post_id').value)}`);
+          return;
+        }
         else {
           console.error('Community report submit failed:', GAS_URL, data.error || data);
-          reportFormStatus.textContent = data.error || '送信に失敗しました。入力内容を確認して、もう一度お試しください。';
+          reportFormStatus.textContent = reportFailureMessage(data);
         }
       } catch (error) {
         console.error('Community report submit failed:', GAS_URL, error);
         reportFormStatus.textContent = '送信に失敗しました。時間をおいて、もう一度お試しください。';
       }
+      submitting = false;
+      setFormEnabled(true);
     });
     loadTargetPost();
   </script>

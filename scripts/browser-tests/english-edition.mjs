@@ -1,5 +1,125 @@
 import { expect, test } from '@playwright/test';
 
+test('English Community report preserves the selected post and API values through error and confirmation', async ({page}) => {
+  const postId = 'post-english-report-fixture';
+  const reportUrl = '/germany/en/community/report/';
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('**/assets/data/community/posts.json', route => route.fulfill({
+    json: {items: [{post_id: postId, title: 'Original post title', country: 'Germany', city: 'Düsseldorf'}]}
+  }));
+  let submissions = 0;
+  let release;
+  const waiting = new Promise(resolve => { release = resolve; });
+  await page.route('https://script.google.com/**', async route => {
+    const request = route.request();
+    const body = request.postData() || '';
+    expect(request.method()).toBe('POST');
+    expect(body).toContain('submitReport');
+    expect(body).toContain(postId);
+    expect(body).toContain('スパム');
+    submissions++;
+    if (submissions === 1) {
+      await waiting;
+      return route.fulfill({json:{ok:false, code:'RATE_LIMITED', error:'日本語のサーバーメッセージ'}, headers:{'access-control-allow-origin':'*'}});
+    }
+    return route.fulfill({json:{ok:true}, headers:{'access-control-allow-origin':'*'}});
+  });
+  await page.goto(reportUrl);
+  const submit = page.getByRole('button', {name:'Submit report'});
+  await expect(page.locator('#reportTargetStatus')).toContainText('No post was selected');
+  await expect(submit).toBeDisabled();
+  await page.goto(reportUrl + '?post_id=' + postId);
+  await expect(page.locator('#targetPostTitle')).toHaveText('Original post title');
+  await expect(page.locator('#targetPostId')).toHaveText(postId);
+  await expect(page.locator('#reportTargetStatus')).toHaveText('Your report will be submitted for this post.');
+  await expect(page.getByRole('link', {name:'日本語', exact:true})).toHaveAttribute('href', new RegExp('/germany/ja/community/report/\\?post_id=' + postId + '$'));
+  await page.getByLabel('Reason').selectOption({label:'Spam'});
+  await expect(page.getByLabel('Reason')).toHaveValue('スパム');
+  await submit.click();
+  await expect(page.locator('#reportFormStatus')).toHaveText('Submitting…');
+  await expect(submit).toBeDisabled();
+  release();
+  await expect(page.locator('#reportFormStatus')).toContainText('Please wait a while and try again');
+  await expect(submit).toBeEnabled();
+  await submit.click();
+  await expect(page).toHaveURL(url => url.pathname === reportUrl + 'complete/' && url.searchParams.get('post_id') === postId);
+  await expect(page.locator('main h1')).toHaveText('We have received your report');
+  await expect(page.locator('#reportedPostLink')).toHaveAttribute('href', new RegExp('id=' + postId + '$'));
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  expect(submissions).toBe(2);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('English Community management shows verification, save and status transitions without changing post data', async ({page}) => {
+  const postId = 'post-english-manage-fixture';
+  const token = 'browser-fixture-only';
+  const manageUrl = '/germany/en/community/manage/';
+  const params = '?post=' + postId + '&token=' + token;
+  const post = {post_id:postId, title:'投稿の題名', body:'投稿の本文', status:'active', country:'Germany'};
+  const actions = [];
+  let failVerification = true;
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('https://script.google.com/**', async route => {
+    const request = route.request();
+    expect(request.method()).toBe('POST');
+    const values = new URLSearchParams(request.postData());
+    expect(values.get('post_id')).toBe(postId);
+    expect(values.get('token')).toBe(token);
+    const action = values.get('action');
+    actions.push(action);
+    let data;
+    if (action === 'verifyManageAccess' && failVerification) {
+      data = {ok:false, error:'投稿ID、または管理用リンクを確認してください。'};
+    } else if (action === 'updatePost') {
+      expect(values.get('title')).toBe('投稿の題名');
+      expect(values.get('body')).toBe('Edited in the browser fixture');
+      post.body = values.get('body');
+      data = {ok:true, post};
+    } else if (action === 'closePost' || action === 'reopenPost' || action === 'deletePost') {
+      post.status = {closePost:'closed', reopenPost:'active', deletePost:'hidden'}[action];
+      data = {ok:true};
+    } else {
+      data = {ok:true, post};
+    }
+    return route.fulfill({json:data, headers:{'access-control-allow-origin':'*'}});
+  });
+  await page.goto(manageUrl);
+  await page.getByLabel('Post ID').fill(postId);
+  await page.getByRole('button', {name:'Open post'}).click();
+  await expect(page.locator('#authMessage')).toContainText('Your management token is required');
+  expect(actions).toEqual([]);
+  await page.goto(manageUrl + params);
+  await expect(page.locator('#authMessage')).toHaveText('Please check your post ID and management link.');
+  failVerification = false;
+  await page.getByRole('button', {name:'Open post'}).click();
+  await expect(page.locator('#authMessage')).toHaveText('Your post is open for editing.');
+  await expect(page.getByLabel('Title', {exact:true})).toHaveValue('投稿の題名');
+  await expect(page.locator('meta[name="referrer"]')).toHaveAttribute('content', 'no-referrer');
+  await expect(page.locator('link[rel="canonical"]')).not.toHaveAttribute('href', new RegExp(token));
+  await page.getByRole('link', {name:'日本語', exact:true}).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/community/manage/' && url.search === params);
+  await page.getByRole('link', {name:'English', exact:true}).click();
+  await expect(page).toHaveURL(url => url.pathname === manageUrl && url.search === params);
+  await expect(page.locator('#authMessage')).toHaveText('Your post is open for editing.');
+  await page.getByLabel('Post text', {exact:true}).fill('Edited in the browser fixture');
+  await page.getByRole('button', {name:'Save changes'}).click();
+  await expect(page.locator('#editMessage')).toHaveText('Your changes have been saved.');
+  page.once('dialog', async dialog => {expect(dialog.message()).toBe('Close this post?'); await dialog.accept();});
+  await page.getByRole('button', {name:'Close post', exact:true}).click();
+  await expect(page.locator('#statusBadge')).toHaveText('Closed');
+  await expect(page.locator('#editMessage')).toHaveText('Your post has been closed.');
+  page.once('dialog', async dialog => {expect(dialog.message()).toBe('Reopen this post?'); await dialog.accept();});
+  await page.getByRole('button', {name:'Reopen post'}).click();
+  await expect(page.locator('#statusBadge')).toHaveText('Open');
+  page.once('dialog', async dialog => {expect(dialog.message()).toContain('Hide this post from public view?'); await dialog.accept();});
+  await page.getByRole('button', {name:'Hide post from public view'}).click();
+  await expect(page.locator('#statusBadge')).toHaveText('Not public');
+  await expect(page.locator('#editMessage')).toHaveText('Your post is no longer public.');
+  await expect(page.getByRole('button', {name:'Save changes'})).toBeDisabled();
+  await expect(page.locator('#publicLink')).toBeHidden();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
 test('English cultural event guides retain dates, German venue names, image credits and the paired anchor', async ({page}) => {
   await page.goto('/germany/en/events/japan-day-duesseldorf/#main-content');
   await page.getByRole('button', { name: 'Decline' }).click();

@@ -8,13 +8,17 @@
       "key": "community/manage",
       "draft_sha256": "1ccdcbf1f0a8d557a87fd9cb9a09fcaf1194d550552471e3e89fc276632555de",
       "passages": 32,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reviewed all 32 static passages and 23 additional runtime labels, including verification, editing, errors and confirmation prompts. Preserved post ID, token, editable fields, and backend actions; English error text uses the existing response contract without backend changes. Added no-referrer and corrected the non-public status display. User-authored text remains unchanged. Links to the board and public post lookup fall back to the existing Japanese routes until their English editions are reviewed."
     },
     {
       "key": "community/report",
       "draft_sha256": "2f8d69240f2992ea1e8ba93ca3eb00a717667ce13381a57806486504a9b714f0",
       "passages": 25,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reviewed 25 static passages and 16 runtime labels. Report reason labels are translated but their submitted values, post ID, optional email, form timing and moderation actions are unchanged. Added disabled in-flight state, existing error-code localisation, and an English confirmation route. User-authored titles remain unchanged. No live reports or edits were submitted during verification."
     },
     {
       "key": "events/cologne-east-asian-art-museum-2026",

@@ -16,6 +16,12 @@
       "passages": 27,
       "notes": "Verified 112 versus 116117 and clarified urgent out-of-hours care, risk of permanent injury and German-language service from KBV. Preserved the 2026/27 and 2027 link labels, ePA, Zusatzbeitrag, insurance distinctions and AI illustration attribution. Linked articles require their own reviews.",
       "official_sources_checked": ["https://www.116117.de/de/englisch.php"]
+    },
+    {
+      "key": "community/report/complete",
+      "status": "reviewed",
+      "passages": 6,
+      "notes": "Translated the acknowledgement, limits of individual follow-up, urgent safety guidance and privacy wording directly from the current Japanese confirmation page. The selected post ID is preserved; public-post and board links intentionally fall back to Japanese until those routes receive a reviewed English edition. Remains noindex."
     }
   ]
 }

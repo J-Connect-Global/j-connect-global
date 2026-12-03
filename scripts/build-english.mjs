@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse, serialize } from 'parse5';
 import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
-import { buildEnglishScripts, englishScriptUrl } from './english-ui.mjs';
+import { buildEnglishScripts, englishScriptUrl, localizeScript } from './english-ui.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const catalogDir = path.join(root, 'content/english');
@@ -69,6 +69,11 @@ function render(source, catalog, missing, home) {
       if (attr('data-edition-search')) {
         const script = node.childNodes[0];
         script.value = englishSearchScript(script.value, englishUrl);
+        return;
+      }
+      if (attr('data-english-localize')) {
+        const script = node.childNodes[0];
+        script.value = localizeScript(script.value, value => translate(englishUrl(value)));
         return;
       }
       const alternative = attr('data-english-src');

@@ -9025,5 +9025,69 @@
     ],
     "image": "/assets/img/events/barbara-branches-germany.webp",
     "image_alt": "2014年12月24日にオーストリアで撮影されたバルバラの枝に咲く白い花"
+  },
+  {
+    "slug": "german-christmas-pyramid-erzgebirge",
+    "id": "C036",
+    "content_type": "column",
+    "url": "/germany/ja/events/columns/german-christmas-pyramid-erzgebirge/",
+    "markdown_path": "/content/events/columns/german-christmas-pyramid-erzgebirge.md",
+    "canonical_url": "/germany/ja/events/columns/german-christmas-pyramid-erzgebirge/",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "editorial_column",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（資料照合・写真ライセンス確認）",
+      "last_reviewed_at": "2026-12-03",
+      "next_review_due": "2027-11-15"
+    },
+    "title": "ドイツのクリスマスピラミッドとは？｜ろうそくで回る木の飾りとエルツ山地の伝統",
+    "category": "季節・文化",
+    "summary": "クリスマスマーケットで回る木の塔、Weihnachtspyramide。ろうそくの熱で回る仕組み、エルツ山地の鉱山文化、家庭用と広場の大型飾りの違い、買うときの確認点を紹介します。",
+    "last_verified": "2026-12-03",
+    "updated_at": "2026-12-03",
+    "tags": [
+      "クリスマスピラミッド",
+      "Weihnachtspyramide",
+      "エルツ山地",
+      "ザイフェン",
+      "ドイツ文化",
+      "クリスマス"
+    ],
+    "related_articles": [
+      "dresden-striezelmarkt-2026-guide",
+      "christmas-tree-origin-germany",
+      "advent-wreath-calendar-origin",
+      "christmas-lights-candles-safety-germany"
+    ],
+    "city": "ドイツ全土",
+    "location": "",
+    "event_date": "",
+    "official_url": "https://www.spielzeugmuseum-seiffen.de/weihnacht_im_museum.cfm",
+    "official_sources": [
+      {
+        "title": "ザイフェン木のおもちゃ博物館：クリスマス展示（2026年12月3日確認）",
+        "url": "https://www.spielzeugmuseum-seiffen.de/weihnacht_im_museum.cfm"
+      },
+      {
+        "title": "ザイフェン木のおもちゃ博物館：博物館の歴史（2026年12月3日確認）",
+        "url": "https://spielzeugmuseum-seiffen.de/spielzeugmuseum_geschichte.cfm"
+      },
+      {
+        "title": "エルツ山地観光協会：クリスマス文化と世界遺産（2019年11月26日発表、2026年12月3日確認）",
+        "url": "https://news.erzgebirge-tourismus.de/pressreleases/weihnachtsland-erzgebirge-feiert-welterbe-2946678"
+      }
+    ],
+    "published_at": "2026-12-03",
+    "image": "/assets/img/events/german-christmas-pyramid-erzgebirge.webp",
+    "image_alt": "木製の羽根車とキリスト降誕の人形を備えた家庭用クリスマスピラミッド",
+    "image_caption": "2010年11月撮影のザクセンの家庭用木製ピラミッド。縮小・横長の余白追加・圧縮。",
+    "image_credit": "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
   }
 ]

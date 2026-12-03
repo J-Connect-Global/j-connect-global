@@ -2028,15 +2028,15 @@ function updateEventsHub(items) {
   html = replaceMarkedDivContent(html, 'events-edition', /<div id="news-edition">/, renderNewsEdition(items), 2);
   const eventCards = sortForHub(items)
     .filter((item) => item.published && item.hub_visible && !['news', 'column'].includes(item.content_type))
-    .map((item) => renderHubCard('events', item))
+    .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const newsCards = sortForHub(items)
     .filter((item) => item.published && item.content_type === 'news')
-    .map(renderManualNewsHubCard)
+    .map(item => renderManualNewsHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const columnCards = sortForHub(items)
     .filter((item) => item.published && item.hub_visible && item.content_type === 'column')
-    .map(renderColumnHubCard)
+    .map(item => renderColumnHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
 
   html = replaceMarkedDivContent(
@@ -2044,7 +2044,7 @@ function updateEventsHub(items) {
     config.gridMarker,
     hubGridPattern('events'),
     eventCards,
-    8
+    0 // Match the Living hub: avoid repeated outer indentation per card.
   );
   html = replaceMarkedDivContent(
     html,

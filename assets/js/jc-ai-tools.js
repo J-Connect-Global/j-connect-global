@@ -440,18 +440,39 @@
     return { reset: function () { history = []; log.textContent = ''; input.value = ''; status(box, '', ''); } };
   }
 
-  // ---------- ドイツ語の読み上げ（端末の音声合成を使う。追加費用なし） ----------
-  var ttsSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  // Conversation clips stay in this page's memory. Public study clips use the static catalogue.
+  var audio = window.JCGermanAudio;
+  var cloudEndpoint = window.JCGermanAudioEndpoint;
+  var sessionClips = new Map();
+  var ttsSupported = Boolean(audio && (audio.available() || audio.hasClips || cloudEndpoint));
+  async function conversationClip(text, signal) {
+    if (sessionClips.has(text)) return sessionClips.get(text);
+    var consent = document.getElementById('consent');
+    if (!consent || !consent.checked || !cloudEndpoint) throw new Error('Unavailable');
+    var body = new URLSearchParams({ mode: 'conversation', consent: 'yes', text: text });
+    var response = await fetch(cloudEndpoint, { method: 'POST', body: body, signal: signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' });
+    var result = await response.json();
+    if (!response.ok || !result.ok || !result.audio?.[0] || signal.aborted) throw new Error('Unavailable');
+    var source = 'data:audio/mpeg;base64,' + result.audio[0];
+    if (sessionClips.size >= 24) sessionClips.delete(sessionClips.keys().next().value);
+    sessionClips.set(text, source);
+    return source;
+  }
   function speak(text) {
     if (!ttsSupported || !text) return;
-    window.speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(text);
-    u.lang = 'de-DE';
-    u.rate = 0.92;
-    var voice = window.speechSynthesis.getVoices().filter(function (v) { return /^de(-|_|$)/i.test(v.lang); })[0];
-    if (voice) u.voice = voice;
-    window.speechSynthesis.speak(u);
+    audio.play(text, {
+      remote: cloudEndpoint ? conversationClip : null,
+      failed: function () {
+        var note = document.getElementById('cvVoiceNote');
+        if (note) note.textContent = '音声を再生できませんでした。';
+      }
+    });
   }
+  function clearSpeech() {
+    if (audio) audio.stop();
+    sessionClips.clear();
+  }
+  window.addEventListener('pagehide', clearSpeech);
   function speakButton(text) {
     var b = el('button', { type: 'button', class: 'jcai-speak jcai-noprint', 'aria-label': 'ドイツ語を再生', title: 'ドイツ語を再生' });
     b.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
@@ -502,6 +523,6 @@
     searchArticles: searchArticles, articleText: articleText, loadIndex: loadIndex,
     fileFields: fileFields, feedback: feedback, renderProse: renderProse,
     enterToSend: enterToSend, related: related, toolbar: toolbar, followUp: followUp,
-    speak: speak, speakButton: speakButton, ttsSupported: ttsSupported
+    speak: speak, clearSpeech: clearSpeech, speakButton: speakButton, ttsSupported: ttsSupported
   };
 })(window, document);

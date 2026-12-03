@@ -400,7 +400,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const articleBodyHtml = renderArticleBodyHtml(type, item, bodyHtml);
   const extraScripts = renderArticleExtraScripts(type, item);
   const christmasFilm = isChristmasFilmArticle(item);
-  const interactiveLearn = type === 'learn-german' && /data-learn-(?:de|dialogue|mail)/.test(bodyHtml);
+  const interactiveLearn = /data-learn-(?:de|dialogue|mail)/.test(bodyHtml);
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
@@ -462,7 +462,7 @@ ${indent(renderRelatedSection(item, allItems), 4)}
 ${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js"></script>
   <script src="/assets/js/main.js"></script>
-  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? '\n  <script src="/assets/js/learn-german-article.js" defer></script>' : ''}
+  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? '\n  <script src="/assets/audio/de/catalog.js" defer></script>\n  <script src="/assets/js/german-audio.js" defer></script>\n  <script src="/assets/js/learn-german-article.js" defer></script>' : ''}
 </body>
 </html>
 `;
@@ -700,8 +700,8 @@ function markdownToHtml(markdown, context) {
         .filter((entry) => !/^\[![A-Z]+\]/.test(entry))
         .map((entry) => `<span class="article-quote-line">${renderInline(entry, context)}</span>`)
         .join('\n');
-      const mail = context.type === 'learn-german' && isGermanMailTemplate(quoteLines);
-      html.push(`<blockquote${mail ? ' class="learn-mail-template" data-learn-mail lang="de"' : ''}><p>\n${indent(quote, 2)}\n</p></blockquote>`);
+      const mail = isGermanMailTemplate(quoteLines);
+      html.push(`<blockquote${mail ? ' class="learn-mail-template" data-learn-mail lang="de"' : ''}><p${mail ? ' data-learn-de' : ''}>\n${indent(quote, 2)}\n</p></blockquote>`);
       continue;
     }
 
@@ -991,19 +991,24 @@ function collectTable(lines, start, context) {
     index += 1;
   }
 
-  const isLearn = context.type === 'learn-german';
-  if (isLearn && header.join('|') === '話す人|ドイツ語|日本語' && rows.every(row => row.length === 3 && row.every(Boolean))) {
+  if (header.join('|') === '話す人|ドイツ語|日本語' && rows.every(row => row.length === 3 && row.every(Boolean))) {
     return { html: renderLearnDialogue(rows, context), nextIndex: index };
   }
 
   // Explicit roles keep table semantics for screen readers when mobile CSS stacks rows as cards.
   const head = `<thead role="rowgroup"><tr role="row">${header.map((cell) => `<th role="columnheader" scope="col">${renderInline(cell, context)}</th>`).join('')}</tr></thead>`;
   const headerLabels = header.map((cell) => renderInline(cell, context).replace(/<[^>]+>/g, '').trim());
-  const germanColumn = isLearn ? headerLabels.indexOf('ドイツ語') : -1;
+  const learningColumns = new Set([
+    '使う文', '自分が言う文', '店員の質問', '返答例', '元の文', '置き換え', '文型', '例',
+    'Sieで話す場合', 'duで話す場合', '返し方', '相手の言い方', '宛名', '結び', '資料を依頼する場合',
+    '改善例', '受付の質問', '店員の表現', '答え方', '表示・質問'
+  ]);
+  const germanColumns = headerLabels.map(label => label === 'ドイツ語'
+    || (context.type === 'learn-german' && learningColumns.has(label)));
   const translationColumn = headerLabels.findIndex(label => ['日本語', '意味', '日本語の感覚'].includes(label));
-  const phraseTable = germanColumn >= 0 && translationColumn >= 0;
+  const phraseTable = germanColumns.some(Boolean);
   const bodyRows = rows.map((row) => `<tr role="row">${row.map((cell, cellIndex) => {
-    const german = phraseTable && cellIndex === germanColumn && cell;
+    const german = germanColumns[cellIndex] && /[a-zäöüß]/iu.test(cell) && !/[ぁ-ゟ゠-ヿ一-鿿]/u.test(cell.replace(/\[[^\]]+\]/g, ''));
     const translation = phraseTable && cellIndex === translationColumn;
     const content = german ? `<span class="learn-de-text" lang="de" data-learn-de>${renderInline(cell, context)}</span>` : renderInline(cell, context);
     return `<td role="cell" data-label="${escapeAttribute(headerLabels[cellIndex] || '')}"${german ? ' class="learn-de-cell"' : translation ? ' class="learn-translation-cell"' : ''}>${content}</td>`;
@@ -1012,7 +1017,7 @@ function collectTable(lines, start, context) {
   const tableId = `${context.item.slug}-table-${context.tableIndex}`;
   const hintId = `${tableId}-scroll-hint`;
 
-  if (phraseTable) {
+  if (context.type === 'learn-german' && headerLabels.includes('ドイツ語') && translationColumn >= 0) {
     return {
       html: `<div class="jc-table-region learn-phrase-region">\n  <div class="jc-table-wrap" role="region" aria-label="ドイツ語フレーズ表">\n    <table class="jc-info-table learn-phrase-table" role="table">\n      ${head}\n      <tbody role="rowgroup">\n${indent(bodyRows, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`,
       nextIndex: index

@@ -2,6 +2,7 @@ name: Validate content
 
 on:
   push:
+    branches-ignore: [german-audio-store]
   pull_request:
   workflow_dispatch:
 

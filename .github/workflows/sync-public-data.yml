@@ -89,9 +89,11 @@ jobs:
     if: github.ref == 'refs/heads/main' && (needs.sync-public-data.outputs.changes_detected == 'true' || github.event_name == 'workflow_dispatch')
     needs: sync-public-data
     permissions:
-      contents: read
+      contents: write
       pages: write
       id-token: write
     uses: ./.github/workflows/pages-build-deploy.yml
+    secrets:
+      GERMAN_AUDIO_EDITORIAL_TOKEN: ${{ secrets.GERMAN_AUDIO_EDITORIAL_TOKEN }}
     with:
       commit_sha: ${{ needs.sync-public-data.outputs.deployment_sha }}

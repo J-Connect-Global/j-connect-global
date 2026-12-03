@@ -14,6 +14,7 @@ const steps = [
   ["Article image sequence", "scripts/validate-article-images.mjs"],
   ["Content metadata policy", "scripts/test-content-metadata.mjs"],
   ["Learn German flashcard data", "scripts/test-learn-german-flashcards.mjs"],
+  ["German audio playback and budget", "scripts/test-german-audio.mjs"],
   ["News fetcher contract", "scripts/test-news-fetcher.mjs"],
   ["Deployment manifest contract", "scripts/test-deployment-manifest.mjs"],
   ["IndexNow submission", "scripts/test-indexnow.mjs"],

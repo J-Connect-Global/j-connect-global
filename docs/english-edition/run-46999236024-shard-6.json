@@ -1,0 +1,123 @@
+{
+  "run": 46999236024,
+  "artifact": 15716931199,
+  "artifact_sha256": "b5ffa5439843cb4f80eef56076b8e03faa308062a9f9dbb7fa714bd87032e65c",
+  "source_main": "d7e42b9e7fbaace507897eaef5cc020e651b3315",
+  "pages": [
+    {
+      "key": "community/posts/post_23baeb1d-3d92-4438-9350-e04029bd3add",
+      "draft_sha256": "23845bad454068a8257b47ac64933dcd14fa8f4620ad0906fd11558d913d7503",
+      "passages": 29,
+      "status": "pending"
+    },
+    {
+      "key": "events/columns/berlin-wall-history",
+      "draft_sha256": "211024c3b097e56f2e66f5554ac01642a5623924965281c086b43988bee31759",
+      "passages": 96,
+      "status": "pending"
+    },
+    {
+      "key": "events/columns/german-christmas-supermarket-sweets",
+      "draft_sha256": "c2f1cc0dc6aa082112ed927fcfd6c00c10ae12548d842c74539a724bcd80e494",
+      "passages": 113,
+      "status": "pending"
+    },
+    {
+      "key": "events/dresden-striezelmarkt-2026-guide",
+      "draft_sha256": "866e6fe26abc0ab5c0e92e36240fb4c894db66d01f4b549b71b65a1642877fe5",
+      "passages": 135,
+      "status": "pending"
+    },
+    {
+      "key": "events/kommern-saint-martin-2026-guide",
+      "draft_sha256": "f9a355fc4c30c78caf5e8a7ab6c3139ad701d066bdbbcd39ea7792a69426d9a5",
+      "passages": 77,
+      "status": "pending"
+    },
+    {
+      "key": "events/news/altersvorsorgedepot-2027",
+      "draft_sha256": "2877e85a85c88c67bca8fbd8fbe842fae53aa502b5452d48bc3f70db4735fe16",
+      "passages": 116,
+      "status": "pending"
+    },
+    {
+      "key": "events/news/ganztag-primary-school-nrw-2026",
+      "draft_sha256": "abafad840c33e11e22a18cf698efd660371e1e6491b96f1183d5a8390a826455",
+      "passages": 70,
+      "status": "pending"
+    },
+    {
+      "key": "events/news/germany-january-2027-changes",
+      "draft_sha256": "b26ac79f91dda6e2db4d9a0516024dc27a08d62affba631da60b009c1c4918c3",
+      "passages": 197,
+      "status": "pending"
+    },
+    {
+      "key": "events/nrw-christmas-market-day-trips-2026",
+      "draft_sha256": "ac19b8d98e83d653fc996e447eafc335ab624c5874f35c4ea6ed860ff597e0d0",
+      "passages": 238,
+      "status": "pending"
+    },
+    {
+      "key": "jobs/sales-assistant-japanese-duesseldorf",
+      "draft_sha256": "f33ef02ed58f7ed3c7779cf6f1f07c4036c26263a3b86ad667e052009e1fc2f3",
+      "passages": 33,
+      "status": "pending"
+    },
+    {
+      "key": "learn-german/arrival-german-learning-route",
+      "draft_sha256": "c8050cb42ed3617f13b89f7fd3538b9dcecabcbe948d6620562770416fc6ea79",
+      "passages": 59,
+      "status": "pending"
+    },
+    {
+      "key": "living/dentist-germany-guide",
+      "draft_sha256": "9713998ea2c9c372c046065b70f2d434e4a82f8bc0069e0766664f0f98a068b3",
+      "passages": 163,
+      "status": "pending"
+    },
+    {
+      "key": "living/europe-christmas-cities-from-nrw",
+      "draft_sha256": "5f8f1a48d00945b0303c1144e8bca25c99e0996526aa03deb553ce3d6c62a217",
+      "passages": 117,
+      "status": "pending"
+    },
+    {
+      "key": "living/minijob-grenze-2027",
+      "draft_sha256": "bdf5ef4ac1aa1f377440a0ea4f2dd2b9fd1b7654de5a09f81069adaec12d3e56",
+      "passages": 116,
+      "status": "pending"
+    },
+    {
+      "key": "living/prague-weekend-trip",
+      "draft_sha256": "9f8854934d3058ad359bd52c14b456d6b0783b2f06b4b73a325601d5f62dc49b",
+      "passages": 72,
+      "status": "pending"
+    },
+    {
+      "key": "living/schools-germany-japanese-families",
+      "draft_sha256": "a010bf9244693088e725ed63408476e4d490bbaefa32412bed48cc3ce5366a08",
+      "passages": 111,
+      "status": "pending"
+    },
+    {
+      "key": "living/travel/family",
+      "draft_sha256": "9c3736112cb4fc43917a3374450b10c55aeef5b74c967d5ae88f06bb5c0e363d",
+      "passages": 52,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
+    },
+    {
+      "key": "living/zambia-travel-guide",
+      "draft_sha256": "81f79c5789e42253788db236f1f966d546d4d99460e7d6e19928602dc5bc738e",
+      "passages": 128,
+      "status": "pending"
+    },
+    {
+      "key": "medical",
+      "draft_sha256": "b7e894029a336a45e1bcb64f8d4a6a6c4295d4b376088fbee04b924eae131b03",
+      "passages": 56,
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+  "review_date": "2026-12-03",
+  "method": "Direct full translation and review against the current Japanese route. These routes were not imported from the machine-generated drafts.",
+  "pages": [
+    {
+      "key": "living/routes/family",
+      "status": "reviewed",
+      "passages": 29,
+      "notes": "Verified stage sequencing, Standesamt jurisdiction, Japanese diplomatic mission, certified translations, apostilles, childcare terminology, maternity versus childcare terminology, the August admission and one-year-old link label, and AI illustration attribution. Kept individual medical advice paramount. Linked articles require their own reviews.",
+      "official_sources_checked": ["https://familienportal.de/familienportal/lebenslagen/schwangerschaft-geburt/anmeldung-standesamt/anmeldung-kind-standesamt--190402"]
+    },
+    {
+      "key": "living/routes/health",
+      "status": "reviewed",
+      "passages": 27,
+      "notes": "Verified 112 versus 116117 and clarified urgent out-of-hours care, risk of permanent injury and German-language service from KBV. Preserved the 2026/27 and 2027 link labels, ePA, Zusatzbeitrag, insurance distinctions and AI illustration attribution. Linked articles require their own reviews.",
+      "official_sources_checked": ["https://www.116117.de/de/englisch.php"]
+    }
+  ]
+}

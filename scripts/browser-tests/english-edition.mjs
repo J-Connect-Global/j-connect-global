@@ -86,3 +86,43 @@ test('English vacancy lookup opens the matching generated English record', async
   await page.goto('/germany/en/jobs/detail/?id=no-such-vacancy');
   await expect(page.locator('main h1')).toHaveText('Vacancy unavailable');
 });
+
+test('English family and healthcare routes preserve medical boundaries, attribution and paired navigation', async ({ page }) => {
+  await page.goto('/germany/en/living/routes/health/#main-content');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.locator('main h1')).toHaveText('Illness, injuries and healthcare procedures');
+  await expect(page.locator('main')).toContainText('call 112');
+  await expect(page.locator('main')).toContainText('116117 (available in German)');
+  await expect(page.locator('main figcaption')).toHaveText('AI-generated illustration');
+  await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/living\/routes\/health\/$/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/germany/en/living/routes/family/#main-content');
+  await expect(page.locator('main h1')).toHaveText('Family and childcare procedures');
+  await expect(page.locator('main')).toContainText('Follow the individual advice from your hospital or midwife');
+  await expect(page.locator('main figcaption')).toHaveText('AI-generated illustration');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.getByRole('link', { name: '日本語', exact: true }).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/living/routes/family/' && url.hash === '#main-content');
+});
+
+test('English travel filters retain English counts, location names, image credits and the paired query', async ({ page }) => {
+  await page.goto('/germany/en/living/travel/family/?theme=nature#main-content');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  const count = page.locator('[data-destination-count]');
+  await expect(count).toHaveText('1 result');
+  await expect(page.locator('[data-destination]:visible')).toHaveCount(1);
+  await page.locator('select[name="region"]').selectOption('europe');
+  await expect(count).toHaveText('0 results');
+  await expect(page.getByText('No destinations match your filters.')).toBeVisible();
+  await page.getByRole('button', { name: 'Clear all filters' }).click();
+  await expect(count).toHaveText('3 results');
+  await expect(page.locator('[data-destination]:visible')).toHaveCount(3);
+  await page.getByText('Image credits and usage terms').click();
+  await expect(page.locator('#edition-credits')).toContainText('Aquazoo Löbbecke Museum');
+  await expect(page.locator('#edition-credits')).toContainText('Not a photograph of the actual location');
+  await page.locator('select[name="theme"]').selectOption('nature');
+  await page.getByRole('link', { name: '日本語', exact: true }).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/living/travel/family/' && url.searchParams.get('theme') === 'nature');
+  await expect(page.locator('[data-destination-count]')).toHaveText('1件');
+});

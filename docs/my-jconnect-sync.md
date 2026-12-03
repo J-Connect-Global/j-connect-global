@@ -10,6 +10,8 @@
 4. SupabaseのSite URLに検証サイトのオリジン、Redirect URLsにそのオリジンの `/assets/my-jconnect-auth.html` を正確に登録する。本番用は `https://j-connect-global.com/assets/my-jconnect-auth.html`。コールバックは解析なし、PKCEを使用する。
 5. 検証サイトの `assets/data/my-sync.json` にプロジェクトURLと**公開用**キーを設定する。形式は `{"url":"https://<project-ref>.supabase.co","publishableKey":"sb_publishable_..."}`。secret、service_role、DBパスワード、Google Client Secretは配布しない。`{}` の場合は端末内保存のみ有効になる。公開前にデータ処理条件、処理地域、国外移転、運営者連絡先、ログ・バックアップ保持の実設定をプライバシー案内と照合する。
 
+本番配信では、GitHub Actions のリポジトリ変数 `MY_JCONNECT_PUBLISHABLE_KEY` に専用プロジェクトの公開用キーを設定し、Pages を再デプロイする。生成時に本番配信用の設定ファイルに書き込まれる。変数が空の場合はゲスト利用のみになる。
+
 ## データの扱い
 
 - 第1回の連携で、そのブラウザにあるゲストの2種類の配列を非破壊で取り込む。同じタスクID・記事URLは重複させない。同期済みの同一項目と削除記録を優先する。元の配列はログアウト後も使え、同じブラウザで別アカウントに自動転送しない。

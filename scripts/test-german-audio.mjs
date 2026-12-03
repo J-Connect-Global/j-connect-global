@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
+import { spokenGermanExample } from './german-spoken-examples.mjs';
 
 const source = path => readFileSync(new URL(path, import.meta.url), 'utf8');
 const played = [];
@@ -18,9 +19,19 @@ assert.equal(player.available('der Termin'), true);
 assert.equal(player.available('unknown'), false);
 player.play(' der  Termin ');
 assert.equal(played[0].url, '/assets/audio/de/word.mp3');
+assert.equal(played[0].playbackRate, 1);
+assert.equal(player.setRate(0.7), 0.7);
+assert.equal(played[0].playbackRate, 0.7);
 player.play('Hallo', { own: true });
 assert.ok(played[0].paused);
 assert.equal(played[1].url, '/assets/audio/de/own.mp3');
+assert.equal(played[1].playbackRate, 0.7);
+assert.equal(player.setRate(2), 1.5);
+assert.equal(played[1].playbackRate, 1.5);
+assert.equal(spokenGermanExample('Arztpraxis [Name], guten Morgen.', 'hospital-phrases'), 'Arztpraxis Dr. Weber, guten Morgen.');
+assert.equal(spokenGermanExample('Passt Ihnen [Datum] um [Uhrzeit]?'), 'Passt Ihnen der 11. August um 10 Uhr?');
+assert.equal(spokenGermanExample('Ich bin seit [Datum] krank.'), 'Ich bin seit dem 11. August krank.');
+assert.equal(spokenGermanExample('Guten Morgen.'), null);
 let resolve;
 player.play('dynamic', { remote: () => new Promise(settle => { resolve = settle; }) });
 player.stop();

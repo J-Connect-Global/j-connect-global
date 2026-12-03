@@ -23,10 +23,9 @@
     input.value = String(speed);
     input.setAttribute('aria-label', '再生速度');
     const value = document.createElement('output');
-    value.textContent = `${speed.toFixed(1)}倍`;
     function update() {
       input.value = String(speed);
-      value.textContent = `${speed.toFixed(1)}倍`;
+      value.textContent = speed.toFixed(1) + '倍';
       input.setAttribute('aria-valuetext', value.textContent);
     }
     update();
@@ -73,7 +72,7 @@
   function button(label, symbol, iconOnly = false) {
     const control = document.createElement('button');
     control.type = 'button';
-    control.lang = 'ja';
+    control.lang = document.documentElement.lang;
     control.className = `learn-action${iconOnly ? ' learn-action--icon' : ''}`;
     control.setAttribute('aria-label', label);
     control.title = label;

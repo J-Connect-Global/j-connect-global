@@ -16,6 +16,7 @@
     }
   })();
   </script>
+  <meta name="referrer" content="no-referrer">
 <script src="/assets/js/site-identity.js"></script>
 <title>投稿削除 | J-Connect Germany</title>
   <meta name="description" content="掲示板投稿の削除手続きに使う確認ページです。投稿者本人の削除リンクから操作できます。">
@@ -110,6 +111,8 @@
   .main > .container > p#msg{border-radius:18px;padding:18px}
 }
 </style>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
   <!-- LAYOUT:ja-header:start -->
@@ -121,6 +124,7 @@
         <span class="brand-region" lang="en">GERMANY</span>
       </a>
       <div class="header-actions">
+        <a class="edition-link" data-edition href="/germany/en/community/delete/" lang="en">English</a>
         <details class="header-category header-category-menu" aria-label="カテゴリ選択">
           <summary class="header-category-trigger" aria-label="サイトメニュー">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -192,7 +196,7 @@
   <p id="msg">処理中...</p>
   <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
-  <script>
+  <script data-english-localize>
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     (async function() {
       const token = new URLSearchParams(location.search).get('token') || '';
@@ -208,8 +212,8 @@
       try {
         const data = await DATA_SOURCES.fetchJsonWithTimeout(deleteUrl, 12000);
         el.textContent = data.ok ? '投稿を削除しました。' : '削除に失敗しました。';
-      } catch (e) {
-        console.error('Community delete failed:', deleteUrl, e);
+      } catch {
+        console.error('Community delete failed.');
         el.textContent = '削除に失敗しました。';
       }
     })();

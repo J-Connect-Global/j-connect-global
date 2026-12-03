@@ -19,12 +19,12 @@
   var DAILY_MAX = 30;                    // 1つのブラウザで1日に送れる質問の数
   var TOOLS_URL = "/germany/en/tools/";
   var TOOLS = [
-    { url: '/germany/ja/tools/letter-explainer/', icon: '✉️', name: "Explain a letter", re: /手紙|書類|通知書|郵便|Brief|請求書|督促|Mahnung|Bescheid|届いた/i },
-    { url: '/germany/ja/tools/ask/', icon: '💬', name: "Ask J-Connect", re: null },
-    { url: '/germany/ja/tools/write/', icon: '✍️', name: "Write a letter or email", re: /メール|返信|文面|書いてほしい|書き方を教えて|連絡したい|キャンセルしたい/ },
-    { url: '/germany/ja/tools/navi/', icon: '🧭', name: "Paperwork guide", re: /手続き|引っ越し|引越|出産|やること|チェックリスト|到着|帰国/ },
-    { url: '/germany/ja/tools/form-helper/', icon: '📝', name: "Fill in a form", re: /申請書|記入|フォーム|Formular|Antrag|用紙/i },
-    { url: '/germany/ja/tools/conversation/', icon: '🗣️', name: "Conversation practice", re: /練習|会話|電話で|話す|発音/ }
+    { url: "/germany/en/tools/letter-explainer/", icon: '✉️', name: "Explain a letter", re: /手紙|書類|通知書|郵便|Brief|請求書|督促|Mahnung|Bescheid|届いた/i },
+    { url: "/germany/en/tools/ask/", icon: '💬', name: "Ask J-Connect", re: null },
+    { url: "/germany/en/tools/write/", icon: '✍️', name: "Write a letter or email", re: /メール|返信|文面|書いてほしい|書き方を教えて|連絡したい|キャンセルしたい/ },
+    { url: "/germany/en/tools/navi/", icon: '🧭', name: "Paperwork guide", re: /手続き|引っ越し|引越|出産|やること|チェックリスト|到着|帰国/ },
+    { url: "/germany/en/tools/form-helper/", icon: '📝', name: "Fill in a form", re: /申請書|記入|フォーム|Formular|Antrag|用紙/i },
+    { url: "/germany/en/tools/conversation/", icon: '🗣️', name: "Conversation practice", re: /練習|会話|電話で|話す|発音/ }
   ];
   var GENERAL_CHIPS = [
     "How do I register my address (Anmeldung)?",
@@ -98,7 +98,7 @@
     if (window.JCAI) return Promise.resolve(window.JCAI);
     if (!jcaiPromise) {
       jcaiPromise = (window.JCONNECT_DATA_SOURCES ? Promise.resolve() : loadScript('/assets/js/data-sources.js'))
-        .then(function () { return window.JCAI ? null : loadScript('/assets/js/jc-ai-tools.js?v=20261116d'); })
+        .then(function () { return window.JCAI ? null : loadScript("/assets/js/en/jc-ai-tools.js?v=20261116d"); })
         .then(function () { return window.JCAI; })
         .catch(function () { jcaiPromise = null; return null; });
     }
@@ -422,10 +422,10 @@
   // よくある依頼は、AIを呼ばずにツールを案内する
   function localAnswer(q) {
     if (q === "I received a letter in German") {
-      return { role: 'ai', local: true, text: "Upload a photo or PDF of the letter for an explanation in Japanese of what it means, any deadlines and what to do next. Cover your name and address first.", tool: '/germany/ja/tools/letter-explainer/', follow: ["What should I do if I receive a payment reminder (Mahnung)?", "What happens if I ignore a letter from a public authority?"] };
+      return { role: 'ai', local: true, text: "Upload a photo or PDF of the letter for an explanation in Japanese of what it means, any deadlines and what to do next. Cover your name and address first.", tool: "/germany/en/tools/letter-explainer/", follow: ["What should I do if I receive a payment reminder (Mahnung)?", "What happens if I ignore a letter from a public authority?"] };
     }
     if (q === "I’d like to practise German") {
-      return { role: 'ai', local: true, text: "Practise a call with a doctor’s office, a public authority or your landlord. The AI gives feedback on your wording and can read it aloud. For vocabulary and phrases, explore Learning German.", tool: '/germany/ja/tools/conversation/', sources: [{ title: "Learn German with J-Connect", url: '/germany/ja/learn-german/' }], follow: ["What German phrases are useful at a medical appointment?"] };
+      return { role: 'ai', local: true, text: "Practise a call with a doctor’s office, a public authority or your landlord. The AI gives feedback on your wording and can read it aloud. For vocabulary and phrases, explore Learning German.", tool: "/germany/en/tools/conversation/", sources: [{ title: "Learn German with J-Connect", url: '/germany/ja/learn-german/' }], follow: ["What German phrases are useful at a medical appointment?"] };
     }
     return null;
   }

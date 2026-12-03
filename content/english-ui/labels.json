@@ -337,5 +337,15 @@
   "対応するバックアップファイルを選んでください。": "Please choose a supported backup file.",
   "タスクの保存上限を超えています。": "This would exceed the task limit.",
   "既存データを保持してバックアップを読み込みました。": "Backup restored. Your existing data has been kept.",
-  "バックアップを読み込めませんでした。": "Could not restore the backup."
+  "バックアップを読み込めませんでした。": "Could not restore the backup.",
+  "聞く": "Listen",
+  "会話を選ぶ": "Choose a conversation",
+  "読み込み中": "Loading",
+  "会話を読み込んでいます…": "Loading the conversation…",
+  "停止": "Stop",
+  "音声利用不可": "Audio unavailable",
+  "会話を読み込めませんでした。元の記事から再度お試しください。": "Could not load the conversation. Open the source article to try again.",
+  "再試行": "Try again",
+  " 件の会話": " conversations",
+  "1 件の会話": "1 conversation"
 }

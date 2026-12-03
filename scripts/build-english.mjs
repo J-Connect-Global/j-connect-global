@@ -133,6 +133,20 @@ function render(source, catalog, missing, home) {
     }
     if (node.nodeName === '#text') node.value = copy(node.value);
     const isSwitch = attr('data-edition') !== undefined;
+    if (attr('data-conversation-id') && attr('data-source') && attr('data-search')) {
+      const source = attr('data-source');
+      const search = attr('data-search');
+      if (routes.has(source.value)) {
+        const key = source.value.slice('/germany/ja/'.length, -1);
+        const passages = {...catalog, ...readCatalog(key)};
+        const words = ' ' + search.value + ' ';
+        const english = Object.entries(passages)
+          .filter(([japanese]) => words.includes(' ' + japanese + ' '))
+          .map(([, translation]) => translation);
+        search.value += ' ' + english.join(' ');
+        source.value = englishUrl(source.value);
+      }
+    }
     for (const item of node.attrs || []) {
       if (attributes.has(item.name)) item.value = copy(item.value);
       if (item.name === 'data-icon' && catalog[item.value]) item.value = copy(item.value);

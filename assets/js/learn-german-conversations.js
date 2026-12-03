@@ -167,7 +167,7 @@
       card.hidden = !matches;
       return matches;
     });
-    count.textContent = `${visibleCards.length} 件の会話`;
+    count.textContent = visibleCards.length === 1 ? '1 件の会話' : visibleCards.length + ' 件の会話';
     empty.hidden = visibleCards.length > 0;
     if (selected && !visibleCards.includes(selected)) {
       select(view === 'player' ? visibleCards[0] : undefined);

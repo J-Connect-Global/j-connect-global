@@ -446,3 +446,38 @@ test('German news practice keeps the source in German and all feed states in Eng
   await page.reload();
   await expect(panel).toContainText('German news articles could not be loaded');
 });
+
+test('community post sharing retains the public ID and drops private parameters', async ({page}) => {
+  // Exercise the query-based post URL without contacting the live Community service.
+  await page.route('**/germany/en/community/post/', route => route.fulfill({
+    contentType: 'text/html',
+    body: '<html lang="en"><main><article class="article-content"><header class="article-header"><h1>Community listing</h1></header></article></main><script src="/assets/js/site-identity.js"></script><script src="/assets/js/social-share.js"></script></html>'
+  }));
+  await page.goto('/germany/en/community/post/');
+  await page.evaluate(() => {
+    history.replaceState(null, '', '?id=public-example&token=private-test#draft');
+    Object.defineProperty(navigator, 'share', {configurable: true, value: undefined});
+  });
+  await page.locator('[data-share-trigger]').click();
+  const link = page.locator('[data-share-service="facebook"]');
+  const shared = new URL(new URL(await link.getAttribute('href')).searchParams.get('u'));
+  expect(shared.pathname).toBe('/germany/en/community/post/');
+  expect(shared.search).toBe('?id=public-example');
+  expect(shared.hash).toBe('');
+});
+
+test('reviewed guides preserve the example salary, German dialogue and Hamburg map credit', async ({page}) => {
+  await page.goto('/germany/en/jobs/accounting-staff-munich/');
+  await page.getByRole('button', {name: 'Decline'}).click();
+  await expect(page.locator('main')).toContainText('€40,000–48,000 per year');
+  await expect(page.locator('main')).toContainText('Example listing – unverified');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await page.goto('/germany/en/learn-german/b1-daily-life-german-route/');
+  await expect(page.locator('main')).toContainText('Könnten wir einen neuen Termin vereinbaren?');
+  await expect(page.getByRole('link', {name:'official Goethe-Institut practice materials'})).toHaveAttribute('href', /goethe\.de\//);
+  await page.goto('/germany/en/living/london-weekend-trip/');
+  await page.locator('main a[href="/germany/en/living/hamburg-weekend-trip/"]').first().click();
+  await expect(page.locator('main h1')).toContainText('Two days in Hamburg');
+  await expect(page.locator('main')).toContainText('© OpenStreetMap contributors');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

@@ -67,15 +67,14 @@
 
   function pageUrl() {
     const current = new URL(window.location.href);
-    current.hash = "";
-
-    if (current.pathname === "/germany/ja/community/post/" && current.searchParams.get("id")) {
-      return current.href;
+    const publicUrl = new URL(current.pathname, current.origin);
+    const postId = current.searchParams.get("id");
+    if (postId && ["/germany/ja/community/post/", "/germany/en/community/post/"].includes(current.pathname)) {
+      publicUrl.searchParams.set("id", postId);
+      return publicUrl.href;
     }
 
-    const canonical = document.querySelector('link[rel="canonical"]')?.href;
-    if (canonical) return canonical;
-    return current.href;
+    return document.querySelector('link[rel="canonical"]')?.href || publicUrl.href;
   }
 
   function cleanTitle(value) {

@@ -211,14 +211,16 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("img[data-fallback-src]").forEach((img) => {
     window.JCONNECT_IMAGE_FALLBACK?.applyFallbackImage(img);
   });
-  if (!location.pathname.startsWith('/germany/ja/')) return;
+  const edition = location.pathname.startsWith('/germany/en/') ? 'en' : location.pathname.startsWith('/germany/ja/') ? 'ja' : '';
+  if (!edition) return;
+  const editionRoot = '/germany/' + edition + '/';
   const menu = document.querySelector('.category-dropdown');
-  if (menu && !menu.querySelector('a[href="/germany/ja/my/"]')) {
+  if (menu && !menu.querySelector(`a[href="${editionRoot}my/"]`)) {
     const link = document.createElement('a');
-    link.href = '/germany/ja/my/';
+    link.href = editionRoot + 'my/';
     link.textContent = 'My J-Connect';
-    if (location.pathname === '/germany/ja/my/') link.setAttribute('aria-current', 'page');
-    menu.querySelector('a[href="/germany/ja/tools/"]')?.after(link);
+    if (location.pathname === editionRoot + 'my/') link.setAttribute('aria-current', 'page');
+    menu.querySelector(`a[href="${editionRoot}tools/"]`)?.after(link);
   }
   if (!document.querySelector('.site-header .header-actions, [data-jc-ai-search], [data-jc-my], main .article-body')) return;
   const css = '/assets/css/jc-reader-tools.css?v=20261202b';
@@ -228,7 +230,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/jc-reader-tools.js?v=20261202c';
+  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261203a';
   reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);

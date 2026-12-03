@@ -324,7 +324,8 @@
       window.addEventListener('storage', e => { if (e.key === TASKS_KEY) refresh(); });
       window.addEventListener('pageshow', refresh); refresh();
     }
-    initSelection(articleBody, { title, url });
+    // Keep saved-article identity shared between editions, but cite the page the reader is viewing.
+    initSelection(articleBody, { title, url: displayArticlePath(url) });
   }
   function initSelection(articleBody, article) {
     const launch = button('✦ AIで解説', 'jcr-selection-trigger');

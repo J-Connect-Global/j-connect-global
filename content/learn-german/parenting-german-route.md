@@ -55,11 +55,11 @@ image_credit: "J-Connect"
 
 ## 毎週使える3つの型
 
-**欠席連絡:** *Mein Kind kann heute leider nicht kommen, weil ___. *
+**欠席連絡:** *Mein Kind kann heute leider nicht kommen, weil sie Fieber hat.*
 
 **確認:** *Können Sie mir bitte sagen, ob ich noch etwas mitbringen muss?*
 
-**共有:** *Ich möchte kurz Bescheid geben, dass ___.*
+**共有:** *Ich möchte kurz Bescheid geben, dass ich meine Tochter heute früher abhole.*
 
 この三つを、Kita、学校、習い事、診療所の場面に入れ替えて練習します。子どもの病状や家庭状況を必要以上に詳しく書かず、欠席日・迎えの時間・必要な対応だけを明確にする方が伝わります。
 

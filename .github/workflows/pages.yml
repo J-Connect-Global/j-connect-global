@@ -9,15 +9,37 @@ on:
       migration_limit:
         description: Maximum additional historical audio characters
         type: number
-        default: 10000
+        default: 65000
   schedule:
-    - cron: "30 12 8,15,22 * *"
+    - cron: "25 10 * * *"
 
 permissions: {}
 
 jobs:
+  migration-window:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      open: ${{ steps.check.outputs.open }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERIFIED_MONTH: ${{ vars.GERMAN_AUDIO_MIGRATION_MONTH }}
+        run: |
+          set -eu
+          # A month is enabled only after checking other projects sharing the billing account.
+          [[ "$VERIFIED_MONTH" == "$(TZ=America/Los_Angeles date +%Y-%m)" ]] || exit 0
+          tree=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/german-audio-store" --jq '[.tree[].path] | index(".advanced-migration-complete") == null')
+          echo "open=$tree" >> "$GITHUB_OUTPUT"
+
   deploy-pages:
-    if: github.ref == 'refs/heads/main'
+    needs: migration-window
+    if: >-
+      always() && !cancelled() && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || needs.migration-window.outputs.open == 'true')
     permissions:
       contents: write
       pages: write
@@ -27,4 +49,4 @@ jobs:
       GERMAN_AUDIO_EDITORIAL_TOKEN: ${{ secrets.GERMAN_AUDIO_EDITORIAL_TOKEN }}
     with:
       commit_sha: ${{ github.sha }}
-      migration_limit: ${{ fromJSON(format('{0}', github.event_name == 'schedule' && 35000 || inputs.migration_limit || 0)) }}
+      migration_limit: ${{ fromJSON(format('{0}', github.event_name == 'schedule' && 65000 || inputs.migration_limit || 0)) }}

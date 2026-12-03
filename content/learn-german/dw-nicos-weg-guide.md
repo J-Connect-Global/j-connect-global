@@ -57,6 +57,8 @@ DW・Nicos Wegで基礎表現を確認し、J-Connectでは実際の場面で使
 
 Nicos Weg の提供レベルや画面構成は変わることがあるため、開始前に [DW Learn German / Nicos Weg](https://learngerman.dw.com/en/nicos-weg/c-36519789) の公式ページで利用できる教材を確認してください。
 
+自己紹介の場面を見たら、動画を止めて *Ich lerne Deutsch und wohne seit Kurzem in Düsseldorf.*（ドイツ語を勉強していて、最近デュッセルドルフに住み始めました）と声に出し、地名を自分の住む街に替えてみましょう。
+
 ## 関連する実用フレーズ
 
 - [買い物で使うドイツ語](/germany/ja/learn-german/shopping-phrases/)

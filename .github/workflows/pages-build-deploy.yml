@@ -256,7 +256,7 @@ jobs:
           GERMAN_AUDIO_EDITORIAL_TOKEN: ${{ secrets.GERMAN_AUDIO_EDITORIAL_TOKEN }}
           MIGRATION_LIMIT: ${{ inputs.migration_limit }}
         run: |
-          python3 scripts/german-audio.py generate --store "$RUNNER_TEMP/german-audio-store" --limit 200000 --migration-limit "$MIGRATION_LIMIT"
+          python3 scripts/german-audio.py generate --store "$RUNNER_TEMP/german-audio-store" --checkpoint --limit 1000000 --migration-limit "$MIGRATION_LIMIT"
 
       - name: Keep completed clips for the next run
         if: ${{ !cancelled() }}
@@ -270,10 +270,28 @@ jobs:
             git -C "$store" push origin HEAD:refs/heads/german-audio-store
           fi
 
+      - name: Ensure the MP3 decoder is available
+        run: |
+          if ! command -v ffmpeg > /dev/null; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install --no-install-recommends ffmpeg
+          fi
+
       - name: Verify all required clips and package their catalogue
         env:
           GERMAN_AUDIO_ENDPOINT: ${{ vars.GERMAN_AUDIO_ENDPOINT }}
         run: python3 scripts/german-audio.py publish --store "$RUNNER_TEMP/german-audio-store"
+
+      - name: Record fully verified migration
+        shell: bash
+        run: |
+          store="$RUNNER_TEMP/german-audio-store"
+          if [[ ! -e "$store/.advanced-migration-complete" ]] && python3 scripts/german-audio.py plan --store "$store" | tail -1 | jq -e '.missing == 0' > /dev/null; then
+            touch "$store/.advanced-migration-complete"
+            git -C "$store" add .advanced-migration-complete
+            git -C "$store" -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Require full coverage of advanced German audio"
+            git -C "$store" push origin HEAD:refs/heads/german-audio-store
+          fi
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

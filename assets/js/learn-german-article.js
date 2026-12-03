@@ -185,6 +185,10 @@
     article.querySelectorAll('[data-learn-de]').forEach(element => {
       const text = element.textContent.trim();
       if (!text) return;
+      if (element.hasAttribute('data-learn-inline')) {
+        if (speechAvailable) element.after(speechButton(`「${text}」を聞く`, 'speech', [text], true));
+        return;
+      }
       const actions = document.createElement('div');
       actions.className = 'learn-inline-actions';
       const speechEntry = dialogueSpeechEntry(element);

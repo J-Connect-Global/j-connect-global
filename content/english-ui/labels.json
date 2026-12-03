@@ -68,5 +68,17 @@
   "「": "Tell me about “",
   "）": ")",
   "）。": ").",
-  "？": "?"
+  "？": "?",
+  "ドイツ語ニュース素材を読み込んでいます": "Loading German news articles",
+  "外部ニュースの公開データを確認しています。": "Checking the latest articles from the publisher.",
+  "現在利用できるドイツ語ニュース素材はありません": "No German news articles are available at the moment",
+  "このページの読解手順や、ほかの教材・リソースも学習に利用できます。": "Try the reading exercise on this page or explore the other learning resources.",
+  "ドイツ語ニュース素材を一時的に表示できません": "German news articles could not be loaded",
+  "時間をおいて再読み込みしてください。このページの読解手順は引き続き利用できます。": "Try reloading the page later. You can still use the reading exercise above.",
+  "外部ニュース": "External news",
+  "ドイツ語ニュース素材": "German reading practice",
+  "読解": "Reading",
+  "語彙": "Vocabulary",
+  "外部記事で読む": "Read on the publisher’s website",
+  "ドイツ語ニュースを読む練習素材です。": "Use this article to practise reading German."
 }

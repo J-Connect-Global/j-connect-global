@@ -9,7 +9,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const catalogDir = path.join(root, 'content/english');
 const origin = 'https://j-connect-global.com';
 const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
-const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-share-title', 'data-share-text']);
+const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text']);
 const shared = readCatalog('shared');
 const routes = new Set();
 
@@ -38,6 +38,7 @@ function render(source, catalog, missing, home) {
   function translate(text) {
     const key = text.trim();
     if (key === '）' && text.trim() === '）') return text.replace('）', '.');
+    if (key === '。') return text.replace('。', '.');
     if (!japanese.test(key)) return text;
     let result = catalog[key] ?? shared[key];
     if (!result) {

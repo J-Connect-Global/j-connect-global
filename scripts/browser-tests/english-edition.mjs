@@ -93,6 +93,7 @@ test('English seasonal and food columns preserve terminology and a sample vacanc
   await expect(page.locator('main h1')).toContainText('St Barbara’s branches');
   await expect(page.locator('main')).toContainText('Forsythia');
   await expect(page.locator('main')).toContainText('Flowering quince');
+  await expect(page.getByRole('cell', {name:'Forsythia', exact:true})).toHaveAttribute('data-label', await page.locator('th').first().innerText());
   await expect(page.locator('main')).toContainText('CC BY-SA 4.0');
   await page.getByRole('link', {name: '日本語', exact: true}).click();
   await expect(page).toHaveURL(url => url.pathname === '/germany/ja/events/columns/barbara-branches-germany/');
@@ -118,7 +119,7 @@ test('English family and healthcare routes preserve medical boundaries, attribut
   await expect(page.locator('main')).toContainText('call 112');
   await expect(page.locator('main')).toContainText('116117 (available in German)');
   await expect(page.locator('main figcaption')).toHaveText('AI-generated illustration');
-  await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/living\/routes\/health\/$/);
+  await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/living\/routes\/health\/#main-content$/);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.goto('/germany/en/living/routes/family/#main-content');
   await expect(page.locator('main h1')).toHaveText('Family and childcare procedures');
@@ -148,4 +149,34 @@ test('English travel filters retain English counts, location names, image credit
   await page.getByRole('link', { name: '日本語', exact: true }).click();
   await expect(page).toHaveURL(url => url.pathname === '/germany/ja/living/travel/family/' && url.searchParams.get('theme') === 'nature');
   await expect(page.locator('[data-destination-count]')).toHaveText('1件');
+});
+
+test('German news practice keeps the source in German and all feed states in English', async ({page}) => {
+  const url = '/germany/en/learn-german/german-news-reading-guide/';
+  const feed = '**/assets/data/news.json';
+  let release;
+  const waiting = new Promise(resolve => { release = resolve; });
+  await page.route(feed, async route => {
+    await waiting;
+    await route.fulfill({json: [{language: 'de', url: 'https://www.dw.com/de/', title: 'Nachrichten auf Deutsch', source_name: 'Deutsche Welle'}]});
+  });
+  await page.goto(url, {waitUntil: 'domcontentloaded'});
+  const panel = page.locator('[data-german-news-list]');
+  try {
+    await expect(panel).toContainText('Loading German news articles');
+  } finally {
+    release();
+  }
+  await expect(panel.getByRole('link')).toContainText('Nachrichten auf Deutsch');
+  await expect(panel).toContainText('Read on the publisher’s website');
+  await expect(panel).toContainText('Use this article to practise reading German.');
+  await expect(page.locator('main')).toContainText('Die Stadt teilte mit, dass die Straße bis Freitag gesperrt bleibt.');
+  await page.unroute(feed);
+  await page.route(feed, route => route.fulfill({json: []}));
+  await page.reload();
+  await expect(panel).toContainText('No German news articles are available');
+  await page.unroute(feed);
+  await page.route(feed, route => route.fulfill({status: 503, body: ''}));
+  await page.reload();
+  await expect(panel).toContainText('German news articles could not be loaded');
 });

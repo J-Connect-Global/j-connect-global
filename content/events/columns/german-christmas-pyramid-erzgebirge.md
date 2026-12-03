@@ -88,16 +88,9 @@ image_credit: "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
 
 価格はサイズ、素材、作り手によって変わります。今回は商品ごとの在庫や価格は調査対象外です。見た目だけで選ばず、使用方法が明確な商品を選びましょう。回転しないときに指定外のろうそくを追加するのは避け、製品の説明書を確認してください。
 
-## お店で使えるドイツ語
+## 贈り物に選ぶなら
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Ist das eine Weihnachtspyramide? | これはクリスマスピラミッドですか？ |
-| Dreht sie sich mit Kerzenwärme oder elektrisch? | ろうそくの熱で回りますか、それとも電気式ですか？ |
-| Welche Kerzen sind dafür geeignet? | どのろうそくが使えますか？ |
-| Gibt es eine Anleitung dazu? | 取扱説明書はありますか？ |
-
-贈り物にするなら、飾る場所や火を使える環境かどうかも相手に合わせて選びたいところです。
+贈り物にするなら、飾る場所や火を使える環境かどうかも相手に合わせて選びたいところです。お店で商品について尋ねる表現は、[ドイツ語の買い物フレーズ](/germany/ja/learn-german/shopping-phrases/)で紹介しています。
 
 ## 次にマーケットへ行ったら
 

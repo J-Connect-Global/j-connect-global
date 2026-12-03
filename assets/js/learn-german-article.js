@@ -184,6 +184,10 @@
     article.querySelectorAll('[data-learn-de]').forEach(element => {
       const text = element.textContent.trim();
       if (!text) return;
+      if (element.hasAttribute('data-learn-inline')) {
+        if (speechAvailable) element.after(speechButton(`「${text}」を聞く`, 'speech', [text], true));
+        return;
+      }
       const actions = document.createElement('div');
       actions.className = 'learn-inline-actions';
       const speechEntry = dialogueSpeechEntry(element);
@@ -230,7 +234,7 @@
     article.querySelectorAll('[data-learn-mail]').forEach(template => {
       const lines = [...template.querySelectorAll('.article-quote-line')].map(line => line.textContent);
       const preceding = template.previousElementSibling;
-      const subject = preceding?.textContent?.match(/^(?:件名[：:]|Betreff[：:])\s*(.+)$/u)?.[1];
+      const subject = preceding?.textContent?.match(/^(?:件名|Betreff|Subject)[：:]\s*(.+)$/u)?.[1];
       const text = `${subject ? `Betreff: ${subject}\n\n` : ''}${lines.join('\n')}`;
       const actions = document.createElement('div');
       actions.className = 'learn-inline-actions';

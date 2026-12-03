@@ -612,7 +612,7 @@ textarea:focus{
       var picked = Array.prototype.map.call(document.querySelectorAll('#situations .jcai-chip[aria-pressed="true"]'), function (c) { return c.textContent; });
       var extra = document.getElementById('extra').value.trim();
       if (!picked.length && extra.length < 5) { JCAI.status(box, 'error', "Choose at least one situation or describe it in the additional context field."); return; }
-      var situation = "Situation:  " + (picked.join('、') || "(None selected)") + "\nHousehold:  " + document.getElementById('household').value + "\nEmployment:  " + document.getElementById('work').value + (extra ? "\nAdditional context:  " + extra : '');
+      var situation = "Situation:  " + (picked.join(", ") || "(None selected)") + "\nHousehold:  " + document.getElementById('household').value + "\nEmployment:  " + document.getElementById('work').value + (extra ? "\nAdditional context:  " + extra : '');
       btn.disabled = true; btn.textContent = "Preparing your checklist (20–40 seconds)…";
       JCAI.status(box, 'success', "Finding related articles and building your checklist.");
       var articles = [], seen = {};

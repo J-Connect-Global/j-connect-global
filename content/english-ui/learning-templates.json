@@ -33,5 +33,6 @@
   "{0}項目の一覧CSVを保存しました。": "Saved a CSV with {0} entries.",
   "{0}項目": "{0} entries",
   "{0} {1}項目から{2}枚を、{3}・{4}で出題します。": "Selection: {0}. Available: {1} entries. Study {2} cards. Order: {3}. Direction: {4}.",
-  "{0}に該当するカードはまだありません。別の条件を選んでください。": "No cards available for {0}. Choose a different filter."
+  "{0}に該当するカードはまだありません。別の条件を選んでください。": "No cards available for {0}. Choose a different filter.",
+  "「{0}」を聞く": "Listen to “{0}”"
 }

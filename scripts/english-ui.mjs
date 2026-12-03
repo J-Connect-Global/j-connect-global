@@ -40,7 +40,7 @@ export function localizeScript(source, translate, translateTemplate) {
 export function buildEnglishScripts(output, rewriteUrl, inventory = false) {
   const missing = new Set();
   for (const name of assets) {
-    const learning = /^learn-german(?:\.js|-original-tools\.js|-flashcards(?:-[a-z]+)?\.js)$/.test(name);
+    const learning = /^learn-german(?:\.js|-article\.js|-original-tools\.js|-flashcards(?:-[a-z]+)?\.js)$/.test(name);
     const source = fs.readFileSync(new URL('assets/js/' + name, root), 'utf8');
     const result = localizeScript(source, value => {
       if (learning && learningLabel(value) !== undefined) return learningLabel(value);

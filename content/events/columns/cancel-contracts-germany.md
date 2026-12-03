@@ -53,7 +53,7 @@ image_credit: "J-Connect"
 
 ### 古い契約（2022年2月までに結んだもの）は注意
 
-2022年2月28日までに結んだ契約は、以前のルールのままです。この場合は、自動で最長1年延長され、解約の通知は最長3か月前まで、という決まりも有効です（[消費者センター](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gesetz-fuer-fairere-vertraege-mehr-schutz-bei-kosten-und-laufzeiten-55274)）。まずは、自分の契約をいつ結んだかを確認しましょう。
+2022年2月28日までに結んだジム契約などには、以前のルールが適用される場合があります。この場合は、自動で最長1年延長され、解約の通知は最長3か月前まで、という決まりも有効です（[消費者センター](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gesetz-fuer-fairere-vertraege-mehr-schutz-bei-kosten-und-laufzeiten-55274)）。まずは、自分の契約をいつ結んだかを確認しましょう。
 
 :::article-info
 **契約を結んだのはいつ？**
@@ -61,7 +61,7 @@ image_credit: "J-Connect"
 解約のルールが変わる境目は2022年3月1日
 
 - **2022年3月1日以降の契約** — 最初の契約期間は最長2年 ／ 期間が過ぎたら ／ 1か月前の通知でいつでも解約 ／ 「自動で1年延長」は無効
-- **2022年2月までの古い契約** — 以前のルールのまま ／ 自動で最長1年延長されることも ／ 解約の通知は最長3か月前 ／ まず契約書で日付を確認
+- **2022年2月までの古い契約** — ジムなどは最長1年の自動延長・最長3か月前の通知の場合あり ／ 通信契約は旧契約も初回期間後の自動更新なら1か月前の通知で解約可
 
 出典：消費者センター、連邦司法・消費者保護省（2026年10月29日参照）
 
@@ -80,7 +80,7 @@ image_credit: "J-Connect"
 
 ## スマホ・インターネットの契約
 
-スマホや固定のインターネットの契約も、最初の契約期間（多くは24か月）が終わった後は、1か月前の通知で解約できます（[消費者センター：電話・スマホ・インターネットの契約](https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879)）。
+通信契約には2021年12月1日から別のルールが適用されます。それ以前に結んだスマホや固定インターネットの契約でも、最初の期間（多くは24か月）が終わり自動更新された場合は、1か月前の通知で解約できます（[連邦ネットワーク庁](https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/artikel.html)、[消費者センター：電話・スマホ・インターネットの契約](https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879)）。
 
 ドイツの中で引っ越して、新しい住所で同じサービスが使えない場合なども、特別に解約できることがあります。電気やインターネットの契約の基本は「[ドイツの電気・インターネットの契約](/germany/ja/living/electricity-internet-contracts-germany/)」で紹介しています。
 

@@ -1743,7 +1743,7 @@ function showValidationSummary(items) {
   box.setAttribute('tabindex', '-1');
   box.innerHTML = "\u003cp class=\"message-title\">" + escapeHtml(FORM_REQUIRED_MESSAGE) + "\u003c/p>"
     + (labels.length
-      ? "\u003cp class=\"message-list\">Missing fields: " + escapeHtml(labels.join('、')) + "\u003c/p>"
+      ? "\u003cp class=\"message-list\">Missing fields: " + escapeHtml(labels.join(", ")) + "\u003c/p>"
       : '');
 }
 

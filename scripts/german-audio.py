@@ -1,5 +1,7 @@
 """Plan German learning audio and generate only missing, content-addressed MP3s."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
+from itertools import zip_longest
 import hashlib
 from html.parser import HTMLParser
 import json
@@ -60,7 +62,7 @@ class ArticlePhrases(HTMLParser):
             self.own = False
 
 
-def inventory(include_existing_advanced=False):
+def inventory(include_existing_advanced=False, levels=("a1", "a2", "b1", "b2", "c1", "c2"), articles=True):
     entries = {}
     def add(role, text):
         text = normalize(text)
@@ -70,14 +72,14 @@ def inventory(include_existing_advanced=False):
             key = hashlib.sha256((voice + "\0" + spoken).encode()).hexdigest()[:32]
             entries[role + ":" + text] = (key, voice, spoken)
 
-    for page in sorted((ROOT / "germany").rglob("index.html")):
+    for page in sorted((ROOT / "germany").rglob("index.html")) if articles else ():
         html = page.read_text()
         if "data-learn-de" in html:
             parser = ArticlePhrases()
             parser.feed(html)
             for role, phrase in parser.phrases:
                 add(role, phrase)
-    for level in ("a1", "a2", "b1", "b2", "c1", "c2"):
+    for level in levels:
         path = DECKS / f"cards-{level}.json"
         baseline = {}
         if not include_existing_advanced and level in ("b2", "c1", "c2"):
@@ -98,8 +100,42 @@ def atomic(path, data):
 
 
 def verify_mp3(data):
-    if len(data) < 100 or not (data.startswith(b"ID3") or data[0] == 255 and data[1] & 224 == 224):
-        raise ValueError("TTS returned invalid MP3 data")
+    # Google returns raw Layer III frames. Check every frame boundary, including the tail.
+    pos = 0
+    frames = 0
+    if data.startswith(b"ID3") and len(data) >= 10:
+        if any(byte > 127 for byte in data[6:10]):
+            raise ValueError("Invalid ID3 length")
+        pos = 10 + sum(byte << shift for byte, shift in zip(data[6:10], (21, 14, 7, 0)))
+    while pos < len(data):
+        header = data[pos:pos + 4]
+        if len(header) != 4 or header[0] != 255 or header[1] & 0xE6 != 0xE2:
+            raise ValueError("Invalid MPEG Layer III frame")
+        version = (header[1] >> 3) & 3
+        rate_index = (header[2] >> 2) & 3
+        bitrate_index = header[2] >> 4
+        if version == 1 or rate_index == 3 or bitrate_index in (0, 15):
+            raise ValueError("Invalid MP3 sample rate or bitrate")
+        rates = (0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320) if version == 3 else (
+            0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160)
+        hz = (44100, 48000, 32000)[rate_index] // {3: 1, 2: 2, 0: 4}[version]
+        pos += (144000 if version == 3 else 72000) * rates[bitrate_index] // hz + ((header[2] >> 1) & 1)
+        frames += 1
+    if frames < 2 or pos != len(data):
+        raise ValueError("Truncated or empty MP3")
+
+
+def decode_group(paths):
+    # Small groups amortize decoder startup. Isolate an offending file on failure.
+    result = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-f", "mp3", "-i",
+                             "pipe:0", "-f", "null", "-"], input=b"".join(p.read_bytes() for p in paths),
+                            stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    if result.returncode or result.stderr:
+        if len(paths) == 1:
+            raise ValueError(f"Undecodable MP3: {paths[0].name}")
+        mid = len(paths) // 2
+        decode_group(paths[:mid])
+        decode_group(paths[mid:])
 
 
 def endpoint():
@@ -133,12 +169,56 @@ def generate_batch(items, store):
         raise RuntimeError("Incomplete audio batch; successful clips have been kept")
 
 
+def checkpoint(store):
+    subprocess.run(["git", "-C", store, "add", "--", "*.mp3"], check=True)
+    if subprocess.run(["git", "-C", store, "diff", "--cached", "--quiet"]).returncode == 1:
+        subprocess.run(["git", "-C", store, "-c", "user.name=github-actions", "-c",
+                        "user.email=github-actions@users.noreply.github.com", "commit", "-qm",
+                        "Checkpoint German learning audio"], check=True)
+        subprocess.run(["git", "-C", store, "push", "origin", "HEAD:refs/heads/german-audio-store"], check=True)
+
+
+def generate(jobs, store, persist):
+    # Each Apps Script request fans out to ten clips. Share a single pace across three requests.
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        last_save = time.monotonic()
+        for start in range(0, len(jobs), 30):
+            begin = time.monotonic()
+            wave = jobs[start:start + 30]
+            futures = [pool.submit(generate_batch, wave[i:i + 10], store) for i in range(0, len(wave), 10)]
+            for future in futures:
+                future.result()
+            if persist and time.monotonic() - last_save >= 90:
+                checkpoint(store)
+                last_save = time.monotonic()
+            if start + 30 < len(jobs):
+                time.sleep(max(0, 11 - (time.monotonic() - begin)))
+
+
+def advanced_jobs(missing, required_keys, allowance):
+    levels = [inventory(True, (level,), False).values() for level in ("b2", "c1", "c2")]
+    jobs = []
+    used = set(required_keys)
+    for row in zip_longest(*levels):
+        for clip in row:
+            if not clip:
+                continue
+            key, _, spoken = clip
+            if key not in missing or key in used or len(spoken) > allowance:
+                continue
+            jobs.append((key, missing[key]))
+            used.add(key)
+            allowance -= len(spoken)
+    return jobs
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["plan", "generate", "publish"])
     parser.add_argument("--store", type=Path, default=ROOT / "assets/audio/de")
     parser.add_argument("--limit", type=int, default=0, help="Pre-reserved character allowance for this invocation")
     parser.add_argument("--migration-limit", type=int, default=0, help="Additional character allowance for existing B2–C2 audio")
+    parser.add_argument("--checkpoint", action="store_true", help="Push durable progress to the audio store during generation")
     args = parser.parse_args()
     required = inventory()
     entries = inventory(include_existing_advanced=True)
@@ -148,9 +228,15 @@ def main():
     for key, item in unique.items():
         path = args.store / (key + ".mp3")
         if path.exists():
-            verify_mp3(path.read_bytes())
-        else:
-            missing[key] = item
+            try:
+                verify_mp3(path.read_bytes())
+                continue
+            except ValueError:
+                print(f"Damaged clip requires regeneration: {key}", flush=True)
+        missing[key] = item
+    completed = args.store / ".advanced-migration-complete"
+    if completed.exists():
+        required_keys.update(unique)
     required_missing = {key: item for key, item in missing.items() if key in required_keys}
     count = sum(len(text) for _, text in required_missing.values())
     optional_count = sum(len(text) for key, (_, text) in missing.items() if key not in required_keys)
@@ -161,35 +247,22 @@ def main():
         if count > args.limit:
             parser.error("Missing clips exceed the reserved character allowance")
         args.store.mkdir(parents=True, exist_ok=True)
-        jobs = list(required_missing.items())
-        for start in range(0, len(jobs), 10):
-            generate_batch(jobs[start:start + 10], args.store)
-            if start + 10 < len(jobs):
-                time.sleep(3)  # Keep the initial migration below 200 requests/minute.
-        # Historical cards migrate in batches; ordinary content keeps its mandatory publication gate.
-        allowance = min(args.migration_limit, args.limit - count)
-        pending = []
-        for key, item in missing.items():
-            if key in required_keys:
-                continue
-            size = len(item[1])
-            if size > allowance:
-                break
-            pending.append((key, item))
-            allowance -= size
-        for start in range(0, len(pending), 10):
-            try:
-                generate_batch(pending[start:start + 10], args.store)
-            except MonthlyLimitReached:
-                print("Historical migration paused at monthly allowance.", flush=True)
-                break
-            if start + 10 < len(pending):
-                time.sleep(3)
+        generate(list(required_missing.items()), args.store, args.checkpoint)
+        pending = advanced_jobs(missing, required_keys, min(args.migration_limit, args.limit - count))
+        try:
+            generate(pending, args.store, args.checkpoint)
+        except MonthlyLimitReached:
+            print("Historical migration paused at the server allowance.", flush=True)
+        if args.checkpoint and (pending or required_missing):
+            checkpoint(args.store)
         return
     if required_missing:
         parser.error("Publication requires a playable MP3 for every target")
     dest = ROOT / "assets/audio/de"
-    for key in unique.keys() - missing.keys():
+    ready = sorted(unique.keys() - missing.keys())
+    for i in range(0, len(ready), 128):
+        decode_group([args.store / (key + ".mp3") for key in ready[i:i + 128]])
+    for key in ready:
         source = args.store / (key + ".mp3")
         if source.resolve().parent != dest.resolve():
             shutil.copyfile(source, dest / source.name)

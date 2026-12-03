@@ -43,6 +43,7 @@ function render(source, catalog, missing, home) {
     const key = text.trim();
     if (key === '）' && text.trim() === '）') return text.replace('）', '.');
     if (key === '。') return text.replace('。', '.');
+    if (key === '、') return text.replace('、', ', ');
     if (!japanese.test(key)) return text;
     let result = catalog[key] ?? shared[key];
     if (!result) {

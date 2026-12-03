@@ -2,6 +2,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from itertools import zip_longest
+from http.client import IncompleteRead, RemoteDisconnected
 import hashlib
 from html.parser import HTMLParser
 import json
@@ -11,6 +12,7 @@ import re
 import subprocess
 import tempfile
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import shutil
@@ -149,12 +151,25 @@ class MonthlyLimitReached(RuntimeError):
     pass
 
 
+class TemporaryAudioError(RuntimeError):
+    pass
+
+
 def generate_batch(items, store):
     body = {"mode": "editorial", "token": os.environ["GERMAN_AUDIO_EDITORIAL_TOKEN"],
             "items": json.dumps([{"voice": voice, "text": text} for _, (voice, text) in items])}
     request = urllib.request.Request(endpoint(), urllib.parse.urlencode(body).encode())
-    with urllib.request.urlopen(request, timeout=90) as reply:
-        result = json.load(reply)
+    try:
+        with urllib.request.urlopen(request, timeout=90) as reply:
+            result = json.load(reply)
+    except urllib.error.HTTPError as error:
+        if error.code not in (408, 429) and not 500 <= error.code < 600:
+            raise
+        raise TemporaryAudioError(f"Audio endpoint returned HTTP {error.code}") from error
+    except (urllib.error.URLError, TimeoutError, IncompleteRead, RemoteDisconnected, json.JSONDecodeError) as error:
+        raise TemporaryAudioError("Audio response was interrupted") from error
+    if result.get("code") == "UNAVAILABLE":
+        raise TemporaryAudioError("Audio service unavailable")
     if result.get("code") == "LIMIT":
         raise MonthlyLimitReached("Monthly audio allowance reached")
     responses = result.get("audio", [])
@@ -165,8 +180,8 @@ def generate_batch(items, store):
             data = base64.b64decode(encoded, validate=True)
             verify_mp3(data)
             atomic(store / (key + ".mp3"), data)
-    if not result.get("ok"):
-        raise RuntimeError("Incomplete audio batch; successful clips have been kept")
+    if not result.get("ok") or not all(responses):
+        raise TemporaryAudioError("Incomplete audio batch; successful clips have been kept")
 
 
 def checkpoint(store):
@@ -178,6 +193,29 @@ def checkpoint(store):
         subprocess.run(["git", "-C", store, "push", "origin", "HEAD:refs/heads/german-audio-store"], check=True)
 
 
+def generate_with_retries(items, store):
+    pending = items
+    for attempt in range(4):
+        try:
+            generate_batch(pending, store)
+            return attempt > 0
+        except TemporaryAudioError:
+            if attempt == 3:
+                raise
+            missing = []
+            for item in pending:
+                try:
+                    verify_mp3((store / (item[0] + ".mp3")).read_bytes())
+                except (FileNotFoundError, ValueError):
+                    missing.append(item)
+            if not missing:
+                return True
+            pending = missing
+            delay = 15 * 2 ** attempt
+            print(f"Retrying {len(pending)} missing clips in {delay}s.", flush=True)
+            time.sleep(delay)
+
+
 def generate(jobs, store, persist):
     # Each Apps Script request fans out to ten clips. Share a single pace across three requests.
     with ThreadPoolExecutor(max_workers=3) as pool:
@@ -185,14 +223,14 @@ def generate(jobs, store, persist):
         for start in range(0, len(jobs), 30):
             begin = time.monotonic()
             wave = jobs[start:start + 30]
-            futures = [pool.submit(generate_batch, wave[i:i + 10], store) for i in range(0, len(wave), 10)]
-            for future in futures:
-                future.result()
+            futures = [pool.submit(generate_with_retries, wave[i:i + 10], store) for i in range(0, len(wave), 10)]
+            retried = [future.result() for future in futures]
             if persist and time.monotonic() - last_save >= 90:
                 checkpoint(store)
                 last_save = time.monotonic()
             if start + 30 < len(jobs):
-                time.sleep(max(0, 11 - (time.monotonic() - begin)))
+                elapsed = 0 if any(retried) else time.monotonic() - begin
+                time.sleep(max(0, 11 - elapsed))
 
 
 def advanced_jobs(missing, required_keys, allowance):
@@ -253,6 +291,8 @@ def main():
             generate(pending, args.store, args.checkpoint)
         except MonthlyLimitReached:
             print("Historical migration paused at the server allowance.", flush=True)
+        except TemporaryAudioError:
+            print("Historical migration paused after retries; saved clips will be published.", flush=True)
         if args.checkpoint and (pending or required_missing):
             checkpoint(args.store)
         return

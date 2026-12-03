@@ -1,5 +1,6 @@
 // Fragments keep search terms in the browser, including searches started in the site header.
 document.addEventListener('submit', event => {
+  if (event.defaultPrevented) return;
   const form = event.target;
   if (!(form instanceof HTMLFormElement)) return;
   const action = form.getAttribute('action');

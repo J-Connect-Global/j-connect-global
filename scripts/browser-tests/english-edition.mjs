@@ -502,3 +502,40 @@ test('reviewed guides preserve the example salary, German dialogue and Hamburg m
   await expect(page.locator('main')).toContainText('© OpenStreetMap contributors');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test('housing questions in either language return the English rental guide and cite it', async ({page}) => {
+  const guide = '/germany/en/living/rent-apartment-germany/';
+  const japanese = 'ドイツの賃貸住宅を探すときに注意することは？';
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    localStorage.setItem('jcChatWidgetConsent', 'yes');
+  });
+  const calls = [];
+  await page.route('https://script.google.com/**', async route => {
+    if (route.request().method() !== 'POST') return route.abort();
+    const form = await new Response(route.request().postDataBuffer(), {
+      headers: {'Content-Type': route.request().headers()['content-type']}
+    }).formData();
+    calls.push({locale: form.get('locale'), sources: JSON.parse(form.get('sources'))});
+    await route.fulfill({json:{ok:true,result:{answer:'Check the total rent and deposit.',sources:[{url:guide}]}}});
+  });
+  await page.goto('/germany/en/');
+  const search = page.locator('[data-jc-ai-search]');
+  for (const [i, query] of ['What should I check before renting an apartment in Germany?', japanese].entries()) {
+    if (i === 0) await search.getByRole('button', {name:'Finding a home'}).click();
+    else {
+      await search.getByRole('textbox').fill(query);
+      await search.locator('button[type=submit]').click();
+    }
+    await expect(search.getByRole('textbox')).toHaveValue(query);
+    await expect(search.locator('.jcr-answer-text')).toHaveText('Check the total rent and deposit.');
+    await expect(search.locator('.jcr-result').first().locator('.jcr-cited')).toBeVisible();
+    await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href',guide);
+    expect(calls[i].locale).toBe('en');
+    expect(calls[i].sources[0].url).toBe('https://j-connect-global.com'+guide);
+    expect(calls[i].sources[0].text.length).toBeGreaterThan(100);
+  }
+  await search.locator('a[href*="/search/#q="]').click();
+  await expect(page.locator('#searchInput')).toHaveValue(japanese);
+  await expect(page.locator('#searchResults a').filter({hasText:/Renting a home in Germany/i}).first()).toHaveAttribute('href',guide);
+});

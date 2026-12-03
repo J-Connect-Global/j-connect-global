@@ -502,12 +502,20 @@
     }
 
     function tokensFor(query) {
-      return normalizeText(query).split(/[\s　]+/).filter(Boolean);
+      const text = normalizeText(query);
+      if (document.documentElement.lang !== 'en') return text.split(/[\s　]+/).filter(Boolean);
+      const common = new Set('a an the i to in on for or of and how do can should what when before my is germany german'.split(' '));
+      const words = !/[ぁ-ヿ一-鿿]/.test(text) ? text.split(/[^\p{L}\p{N}-]+/u) : typeof Intl.Segmenter === 'function'
+        ? Array.from(new Intl.Segmenter('ja', {granularity: 'word'}).segment(text)).filter(s => s.isWordLike).map(s => s.segment)
+        : text.match(/[\p{Script=Han}]+|[\p{Script=Katakana}ー]+|[\p{Script=Latin}\p{N}]+/gu) || [];
+      const phrases = (text.match(/[一-鿿]{3,}/g) || []).concat(synonymGroups.flat().filter(word => word.length >= 3 && text.includes(word)));
+      const meaningful = [...new Set(phrases.concat(words).filter(w => w.length >= 2 && !common.has(w) && !/^(?:ドイツ|注意|探す|確認|[ぁ-ゖー]+)$/.test(w)))];
+      return meaningful.length ? meaningful : [text];
     }
 
     function itemText(item) {
       return normalizeText([
-        item.title,
+        item.title, item.jaTitle, item.jaHeadings,
         item.description,
         item.category,
         item.url,
@@ -528,10 +536,9 @@
       return [...extra];
     }
 
-    function scoreItem(item, query) {
+    function scoreItem(item, query, tokens) {
       const normalizedQuery = normalizeText(query);
-      const tokens = tokensFor(query);
-      const title = normalizeText(item.title);
+      const title = normalizeText([item.title, item.jaTitle].filter(Boolean).join(' '));
       const description = normalizeText(item.description);
       const category = normalizeText(item.category);
       const url = normalizeText(item.url);
@@ -551,14 +558,16 @@
 
       for (const token of tokens) {
         // A token matches directly, or through a word that means the same.
-        const variants = [token, ...synonymsFor(token)];
+        const compound = document.documentElement.lang === 'en' && /^[一-鿿]{3,}$/.test(token);
+        const variants = compound ? [token] : [token, ...synonymsFor(token)];
         let best = 0;
         variants.forEach((word, index) => {
           if (!allText.includes(word)) return;
-          let s = 4;
+          let s = compound ? 42 : 4;
           if (title.includes(word)) s += 22;
           if (category.includes(word)) s += 12;
           if (tags.includes(word)) s += 10;
+          if (item.jaTitle && index === 0 && (item.tags || []).some(tag => normalizeText(tag) === word)) s += 28;
           if (headings.includes(word)) s += 6;
           if (description.includes(word)) s += 6;
           if (url.includes(word)) s += 3;
@@ -572,8 +581,9 @@
     }
 
     function search(searchIndex, query) {
+      const tokens = tokensFor(query);
       return searchIndex
-        .map((item) => ({ item, score: scoreItem(item, query) }))
+        .map((item) => ({ item, score: scoreItem(item, query, tokens) }))
         .filter((entry) => entry.score > 0)
         .sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, "ja"))
         .map((entry) => entry.item);

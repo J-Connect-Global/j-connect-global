@@ -270,6 +270,13 @@ jobs:
             git -C "$store" push origin HEAD:refs/heads/german-audio-store
           fi
 
+      - name: Ensure the MP3 decoder is available
+        run: |
+          if ! command -v ffmpeg > /dev/null; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install --no-install-recommends ffmpeg
+          fi
+
       - name: Verify all required clips and package their catalogue
         env:
           GERMAN_AUDIO_ENDPOINT: ${{ vars.GERMAN_AUDIO_ENDPOINT }}

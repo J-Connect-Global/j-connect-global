@@ -8,6 +8,11 @@ on:
         required: true
         type: string
 
+      migration_limit:
+        description: Character allowance for historical advanced cards
+        type: number
+        default: 0
+
     secrets:
       GERMAN_AUDIO_EDITORIAL_TOKEN:
         required: true
@@ -249,8 +254,9 @@ jobs:
         env:
           GERMAN_AUDIO_ENDPOINT: ${{ vars.GERMAN_AUDIO_ENDPOINT }}
           GERMAN_AUDIO_EDITORIAL_TOKEN: ${{ secrets.GERMAN_AUDIO_EDITORIAL_TOKEN }}
+          MIGRATION_LIMIT: ${{ inputs.migration_limit }}
         run: |
-          python3 scripts/german-audio.py generate --store "$RUNNER_TEMP/german-audio-store" --limit 200000
+          python3 scripts/german-audio.py generate --store "$RUNNER_TEMP/german-audio-store" --limit 200000 --migration-limit "$MIGRATION_LIMIT"
 
       - name: Keep completed clips for the next run
         if: ${{ !cancelled() }}

@@ -60,7 +60,7 @@ class ArticlePhrases(HTMLParser):
             self.own = False
 
 
-def inventory():
+def inventory(include_existing_advanced=False):
     entries = {}
     def add(role, text):
         text = normalize(text)
@@ -80,7 +80,7 @@ def inventory():
     for level in ("a1", "a2", "b1", "b2", "c1", "c2"):
         path = DECKS / f"cards-{level}.json"
         baseline = {}
-        if level in ("b2", "c1", "c2"):
+        if not include_existing_advanced and level in ("b2", "c1", "c2"):
             data = subprocess.check_output(["git", "show", f"{BASE}:{path.as_posix()}"], cwd=ROOT)
             baseline = {card["card_id"]: card for card in json.loads(data)["cards"]}
         for card in json.loads((ROOT / path).read_text())["cards"]:
@@ -109,12 +109,18 @@ def endpoint():
     return url
 
 
+class MonthlyLimitReached(RuntimeError):
+    pass
+
+
 def generate_batch(items, store):
     body = {"mode": "editorial", "token": os.environ["GERMAN_AUDIO_EDITORIAL_TOKEN"],
             "items": json.dumps([{"voice": voice, "text": text} for _, (voice, text) in items])}
     request = urllib.request.Request(endpoint(), urllib.parse.urlencode(body).encode())
     with urllib.request.urlopen(request, timeout=90) as reply:
         result = json.load(reply)
+    if result.get("code") == "LIMIT":
+        raise MonthlyLimitReached("Monthly audio allowance reached")
     responses = result.get("audio", [])
     if len(responses) != len(items):
         raise RuntimeError("Audio service declined batch: " + str(result.get("code", "unknown")))
@@ -132,9 +138,12 @@ def main():
     parser.add_argument("action", choices=["plan", "generate", "publish"])
     parser.add_argument("--store", type=Path, default=ROOT / "assets/audio/de")
     parser.add_argument("--limit", type=int, default=0, help="Pre-reserved character allowance for this invocation")
+    parser.add_argument("--migration-limit", type=int, default=0, help="Additional character allowance for existing B2–C2 audio")
     args = parser.parse_args()
-    entries = inventory()
+    required = inventory()
+    entries = inventory(include_existing_advanced=True)
     unique = {key: (voice, spoken) for key, voice, spoken in entries.values()}
+    required_keys = {key for key, _, _ in required.values()}
     missing = {}
     for key, item in unique.items():
         path = args.store / (key + ".mp3")
@@ -142,28 +151,49 @@ def main():
             verify_mp3(path.read_bytes())
         else:
             missing[key] = item
-    count = sum(len(text) for _, text in missing.values())
-    print(json.dumps({"clips": len(unique), "missing": len(missing), "characters": count}), flush=True)
+    required_missing = {key: item for key, item in missing.items() if key in required_keys}
+    count = sum(len(text) for _, text in required_missing.values())
+    optional_count = sum(len(text) for key, (_, text) in missing.items() if key not in required_keys)
+    print(json.dumps({"clips": len(unique), "missing": len(missing), "characters": count, "migration_characters": optional_count}), flush=True)
     if args.action == "plan":
         return
     if args.action == "generate":
         if count > args.limit:
             parser.error("Missing clips exceed the reserved character allowance")
         args.store.mkdir(parents=True, exist_ok=True)
-        jobs = list(missing.items())
+        jobs = list(required_missing.items())
         for start in range(0, len(jobs), 10):
             generate_batch(jobs[start:start + 10], args.store)
             if start + 10 < len(jobs):
                 time.sleep(3)  # Keep the initial migration below 200 requests/minute.
+        # Historical cards migrate in batches; ordinary content keeps its mandatory publication gate.
+        allowance = min(args.migration_limit, args.limit - count)
+        pending = []
+        for key, item in missing.items():
+            if key in required_keys:
+                continue
+            size = len(item[1])
+            if size > allowance:
+                break
+            pending.append((key, item))
+            allowance -= size
+        for start in range(0, len(pending), 10):
+            try:
+                generate_batch(pending[start:start + 10], args.store)
+            except MonthlyLimitReached:
+                print("Historical migration paused at monthly allowance.", flush=True)
+                break
+            if start + 10 < len(pending):
+                time.sleep(3)
         return
-    if missing:
+    if required_missing:
         parser.error("Publication requires a playable MP3 for every target")
     dest = ROOT / "assets/audio/de"
-    for key in unique:
+    for key in unique.keys() - missing.keys():
         source = args.store / (key + ".mp3")
         if source.resolve().parent != dest.resolve():
             shutil.copyfile(source, dest / source.name)
-    files = {text: clip[0] for text, clip in entries.items()}
+    files = {text: clip[0] for text, clip in entries.items() if clip[0] not in missing}
     atomic(dest / "catalog.js", ("window.JCGermanClips = " + json.dumps(files, ensure_ascii=False) + ";\nwindow.JCGermanAudioEndpoint = " + json.dumps(endpoint()) + ";\n").encode())
 
 

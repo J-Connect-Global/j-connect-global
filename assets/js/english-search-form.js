@@ -1,6 +1,5 @@
 // Fragments keep search terms in the browser, including searches started in the site header.
 document.addEventListener('submit', event => {
-  // The reader's AI search handles its own submit, consent and local article lookup.
   if (event.defaultPrevented) return;
   const form = event.target;
   if (!(form instanceof HTMLFormElement)) return;

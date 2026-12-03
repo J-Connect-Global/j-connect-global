@@ -164,6 +164,47 @@ test("mobile article hero frame remains a readable 16:9 crop", async ({ page }) 
   await assertRouteReady(page);
 });
 
+test("mobile English article reader tools retain the shared Japanese article identity", async ({ page }) => {
+  const ja = "/germany/ja/living/health-insurance-guide/";
+  const en = ja.replace("/ja/", "/en/");
+  await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
+  // Reader toolbar, bookmark and checklist are entirely local. Never call the live AI API.
+  await page.route(/https:\/\/script\.google(?:usercontent)?\.com\//, route => route.abort());
+
+  await openRoute(page, en);
+  const toolbar = page.locator(".jcr-article-actions");
+  await expect(toolbar).toHaveCount(1);
+  const bookmark = toolbar.getByRole("button", { name: "Save this article", exact: true });
+  await expect(bookmark).toHaveAttribute("data-jcr-bookmark", ja);
+  await expect(bookmark).toHaveAttribute("aria-pressed", "false");
+  await expect(toolbar.getByRole("link", { name: /My J-Connect/ })).toHaveAttribute("href", "/germany/en/my/");
+  await bookmark.tap();
+  await expect(toolbar.getByRole("button", { name: "Remove from saved articles" })).toHaveAttribute("aria-pressed", "true");
+  await toolbar.getByRole("button", { name: "Add to checklist", exact: true }).tap();
+  await expect(toolbar.getByRole("button", { name: "Added to checklist", exact: true })).toBeDisabled();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectLivingSavedArticles")))).toEqual([ja]);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectMyTasksV1")).map(({ id, url }) => ({ id, url })))).toEqual([{ id: `article:${ja}`, url: ja }]);
+  await assertNoHorizontalOverflow(page);
+
+  await page.locator(".header-category-trigger").tap();
+  const menu = page.locator(".category-dropdown");
+  await expect(menu.locator('a[href="/germany/en/my/"]')).toBeVisible();
+  await expect(menu.locator('a[href="/germany/ja/my/"]')).toHaveCount(0);
+  await assertNoHorizontalOverflow(page);
+
+  await openRoute(page, ja);
+  await expect(toolbar).toHaveCount(1);
+  const jaBookmark = toolbar.getByRole("button", { name: "記事の保存を解除する" });
+  await expect(jaBookmark).toHaveAttribute("aria-pressed", "true");
+  await expect(toolbar.getByRole("button", { name: "チェックリストに追加済み" })).toBeDisabled();
+  await jaBookmark.tap();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectLivingSavedArticles")))).toEqual([]);
+
+  await openRoute(page, en);
+  await expect(bookmark).toHaveAttribute("aria-pressed", "false");
+  await assertNoHorizontalOverflow(page);
+});
+
 test("mobile root 404 keeps every recovery destination reachable without overflow", async ({ page }) => {
   const response = await page.goto("/mobile-missing-route/", { waitUntil: "load" });
   expect(response, "missing route returned no main-document response").not.toBeNull();

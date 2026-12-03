@@ -117,7 +117,7 @@
     if (!claimQuota()) throw new Error('今日のAI質問回数の上限に達しました。明日またご利用ください。');
     const api = await getAI();
     if (!api) throw new Error('AIを読み込めませんでした。');
-    const response = await api.post('chat', { question, sources, history: [], language: isEnglish ? 'en' : 'ja' });
+    const response = await api.post('chat', { question, sources, history: [] });
     if (!response?.ok || !response.result?.answer) throw new Error(response?.error || 'AIの回答を取得できませんでした。');
     return response.result;
   }
@@ -263,6 +263,7 @@
       const question = input.value.trim();
       if (question.length < 3) { input.focus(); return; }
       const ticket = ++generation;
+      const searchUrl = (isEnglish ? '/germany/en/search/#q=' : '/germany/ja/search/?q=') + encodeURIComponent(question);
       output.hidden = false;
       output.replaceChildren(node('p', { class: 'jcr-status' }, '関連する記事を探しています…'));
       submit.disabled = true;
@@ -279,7 +280,7 @@
           const ordered = [...found].sort((a, b) => Number(preferred.has(localArticlePath(b.url))) - Number(preferred.has(localArticlePath(a.url))));
           list.replaceChildren(...ordered.map(item => resultCard(item, preferred.has(localArticlePath(item.url)))));
         }
-        const fallback = node('a', { class: 'jcr-secondary', href: '/germany/ja/search/' + '?q=' + encodeURIComponent(question) }, '通常のサイト内検索で探す');
+        const fallback = node('a', { class: 'jcr-secondary', href: searchUrl }, '通常のサイト内検索で探す');
         output.replaceChildren(aiBox, heading, list, fallback);
         showResults();
         if (!found.length) { aiBox.append(node('p', {}, '関連する記事が見つかりませんでした。短い語句や別の表現で検索してください。')); return; }
@@ -295,7 +296,7 @@
             showResults(Array.isArray(answer.sources) ? answer.sources : []);
           } catch (error) { if (ticket === generation) aiBox.replaceChildren(node('p', { class: 'jcr-status' }, error.message || 'AI回答を取得できませんでした。関連記事は下から確認できます。')); }
         });
-      } catch (error) { if (ticket === generation) output.replaceChildren(node('p', { class: 'jcr-status' }, error.message || '検索に失敗しました。'), node('a', { href: '/germany/ja/search/' + '?q=' + encodeURIComponent(question) }, '通常のサイト内検索を使う')); }
+      } catch (error) { if (ticket === generation) output.replaceChildren(node('p', { class: 'jcr-status' }, error.message || '検索に失敗しました。'), node('a', { href: searchUrl }, '通常のサイト内検索を使う')); }
       finally { if (ticket === generation) submit.disabled = false; }
     });
     section.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });

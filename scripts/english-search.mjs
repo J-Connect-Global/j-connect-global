@@ -44,6 +44,10 @@ export function buildEnglishSearchIndex(site, rewriteUrl) {
       for (const child of node.childNodes || []) visit(child);
     }
     visit(parse(fs.readFileSync(file, 'utf8')));
+    // Search in either language while displaying the English article.
+    index.jaTitle = item.title;
+    index.tags = item.tags || [];
+    index.jaHeadings = (item.headings || []).join(' ');
     if (item.image) index.image = item.image;
     if (item.image_credit) index.image_credit = indexLabels[item.image_credit] || item.image_credit;
     entries.push(index);

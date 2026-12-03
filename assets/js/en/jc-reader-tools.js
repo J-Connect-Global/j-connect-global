@@ -117,7 +117,7 @@
     if (!claimQuota()) throw new Error("You have reached today’s AI question limit. Please try again tomorrow.");
     const api = await getAI();
     if (!api) throw new Error("Could not load the AI tool.");
-    const response = await api.post('chat', { question, sources, history: [], language: isEnglish ? 'en' : 'ja' });
+    const response = await api.post('chat', { question, sources, history: [] });
     if (!response?.ok || !response.result?.answer) throw new Error(response?.error || "Could not retrieve the AI answer.");
     return response.result;
   }
@@ -263,6 +263,7 @@
       const question = input.value.trim();
       if (question.length < 3) { input.focus(); return; }
       const ticket = ++generation;
+      const searchUrl = (isEnglish ? '/germany/en/search/#q=' : "/germany/en/search/?q=") + encodeURIComponent(question);
       output.hidden = false;
       output.replaceChildren(node('p', { class: 'jcr-status' }, "Finding related articles…"));
       submit.disabled = true;
@@ -279,7 +280,7 @@
           const ordered = [...found].sort((a, b) => Number(preferred.has(localArticlePath(b.url))) - Number(preferred.has(localArticlePath(a.url))));
           list.replaceChildren(...ordered.map(item => resultCard(item, preferred.has(localArticlePath(item.url)))));
         }
-        const fallback = node('a', { class: 'jcr-secondary', href: "/germany/en/search/" + '?q=' + encodeURIComponent(question) }, "Use site search");
+        const fallback = node('a', { class: 'jcr-secondary', href: searchUrl }, "Use site search");
         output.replaceChildren(aiBox, heading, list, fallback);
         showResults();
         if (!found.length) { aiBox.append(node('p', {}, "No related articles found. Try a shorter search or different wording.")); return; }
@@ -295,7 +296,7 @@
             showResults(Array.isArray(answer.sources) ? answer.sources : []);
           } catch (error) { if (ticket === generation) aiBox.replaceChildren(node('p', { class: 'jcr-status' }, error.message || "Could not retrieve the AI answer. You can still read the related articles below.")); }
         });
-      } catch (error) { if (ticket === generation) output.replaceChildren(node('p', { class: 'jcr-status' }, error.message || "Search failed."), node('a', { href: "/germany/en/search/" + '?q=' + encodeURIComponent(question) }, "Use site search")); }
+      } catch (error) { if (ticket === generation) output.replaceChildren(node('p', { class: 'jcr-status' }, error.message || "Search failed."), node('a', { href: searchUrl }, "Use site search")); }
       finally { if (ticket === generation) submit.disabled = false; }
     });
     section.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });

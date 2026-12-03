@@ -14,13 +14,15 @@
       "key": "learn-german/duolingo-german-guide",
       "draft_sha256": "ee5e4a2f8d36f97864f0151c109da84ce91f76758b62cfbdb72dd592239fba48",
       "passages": 69,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "dc9629c2a3a5a688f21a9c94f87317ae124f072f"
     },
     {
       "key": "learn-german/zdf-listening-german-guide",
       "draft_sha256": "5d07433ed788e61cef09622fd4ca19eef0b8b95509bbeae7603a1bcb5b7cafa8",
       "passages": 72,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "dc9629c2a3a5a688f21a9c94f87317ae124f072f"
     },
     {
       "key": "living/employment-contract-germany",

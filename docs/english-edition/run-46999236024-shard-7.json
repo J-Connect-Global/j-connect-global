@@ -26,7 +26,8 @@
       "key": "events/columns/german-bread-culture",
       "draft_sha256": "e06c8e929ed314100d423f14d8569da1960b113a9e7f6721da6558cee3cfaeb7",
       "passages": 71,
-      "status": "pending"
+      "status": "reviewed",
+      "notes": "Compared every passage with the current Japanese article. Corrected Tecklenburg and Kommern, German Commission for UNESCO, food descriptions, and image credits. Preserved dates and the distinction between intangible cultural heritage and product certification."
     },
     {
       "key": "events/columns/german-japanese-christmas-traditions",

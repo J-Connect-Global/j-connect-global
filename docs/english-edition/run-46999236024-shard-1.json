@@ -20,7 +20,8 @@
       "key": "events/columns/barbara-branches-germany",
       "draft_sha256": "6099ad4a2c7f611e7af0b6744638adbe98cd658cc7ebc9bf87617f9a90743895",
       "passages": 83,
-      "status": "pending"
+      "status": "reviewed",
+      "notes": "Compared every passage with the current Japanese route. Corrected cherry, forsythia, flowering quince, St Barbara’s branch terminology, Rhineland Weckmann and attributions. Preserved dates, legend qualification, photo licence and AI image credits."
     },
     {
       "key": "events/columns/christmas-eve-in-germany",

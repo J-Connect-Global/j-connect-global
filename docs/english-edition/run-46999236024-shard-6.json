@@ -62,7 +62,8 @@
       "key": "jobs/sales-assistant-japanese-duesseldorf",
       "draft_sha256": "f33ef02ed58f7ed3c7779cf6f1f07c4036c26263a3b86ad667e052009e1fc2f3",
       "passages": 33,
-      "status": "pending"
+      "status": "reviewed",
+      "notes": "Compared all passages with the current Japanese example vacancy. Corrected the language requirements and distinction between an illustrative listing and a real application contact. The example remains excluded from indexing."
     },
     {
       "key": "learn-german/arrival-german-learning-route",

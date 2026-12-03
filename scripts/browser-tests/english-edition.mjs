@@ -87,6 +87,29 @@ test('English vacancy lookup opens the matching generated English record', async
   await expect(page.locator('main h1')).toHaveText('Vacancy unavailable');
 });
 
+test('English seasonal and food columns preserve terminology and a sample vacancy remains non-indexable', async ({page}) => {
+  await page.goto('/germany/en/events/columns/barbara-branches-germany/');
+  await page.getByRole('button', {name: 'Decline'}).click();
+  await expect(page.locator('main h1')).toContainText('St Barbara’s branches');
+  await expect(page.locator('main')).toContainText('Forsythia');
+  await expect(page.locator('main')).toContainText('Flowering quince');
+  await expect(page.locator('main')).toContainText('CC BY-SA 4.0');
+  await page.getByRole('link', {name: '日本語', exact: true}).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/events/columns/barbara-branches-germany/');
+
+  await page.goto('/germany/en/events/columns/german-bread-culture/');
+  await expect(page.locator('main')).toContainText('Tecklenburg');
+  await expect(page.locator('main')).toContainText('German Commission for UNESCO');
+  await expect(page.locator('main')).toContainText('Leonhard Lenz');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+
+  await page.goto('/germany/en/jobs/sales-assistant-japanese-duesseldorf/');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await expect(page.locator('main')).toContainText('Example listing – unverified');
+  await expect(page.locator('main')).toContainText('Japanese and English; German is an advantage');
+  await expect(page.locator('main')).toContainText('No application contact is provided for this example');
+});
+
 test('English family and healthcare routes preserve medical boundaries, attribution and paired navigation', async ({ page }) => {
   await page.goto('/germany/en/living/routes/health/#main-content');
   await page.getByRole('button', { name: 'Decline' }).click();

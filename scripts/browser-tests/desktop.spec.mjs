@@ -1027,14 +1027,16 @@ test("German conversation practice offers accessible dialogue, speech and mail c
     localStorage.setItem("jconnect_cookie_consent", "denied");
     window.jconnectTestSpeech = [];
     window.jconnectTestSpeakers = [];
+    window.jconnectTestVoices = [];
     window.jconnectTestClipboard = "";
     Object.defineProperty(window, "SpeechSynthesisUtterance", { configurable: true, value: class {
       constructor(text) { this.text = text; }
     }});
     Object.defineProperty(window, "speechSynthesis", { configurable: true, value: {
-      getVoices: () => [], cancel: () => {},
+      getVoices: () => [{ lang: "de-DE", name: "Charon" }, { lang: "de-DE", name: "Kore" }], cancel: () => {},
       speak: utterance => {
         window.jconnectTestSpeech.push(utterance.text);
+        window.jconnectTestVoices.push(utterance.voice?.name);
         const turn = document.querySelector('.learn-dialogue--photo .is-speaking');
         window.jconnectTestSpeakers.push(turn?.closest('.learn-dialogue--photo').dataset.activeSpeaker);
         setTimeout(() => utterance.onend?.(), 0);
@@ -1045,6 +1047,14 @@ test("German conversation practice offers accessible dialogue, speech and mail c
     }});
   });
   await openRoute(page, "/germany/ja/learn-german/hospital-phrases/");
+  const practiceLinks = page.locator("[data-learn-tools]");
+  await expect(practiceLinks).toHaveCount(2);
+  for (const links of await practiceLinks.all()) {
+    await expect(links.getByRole("link", { name: /AI会話練習/ })).toHaveAttribute("href", "/germany/ja/tools/conversation/");
+    await expect(links.getByRole("link", { name: /ドイツ語単語カード/ })).toHaveAttribute("href", "/germany/ja/learn-german/flashcards/?deck=all-levels-4000");
+  }
+  await assertWcagTextContrast(page, ".learn-tool-card__title", "practice link title");
+  await assertWcagTextContrast(page, ".learn-tool-card__detail", "practice link detail");
   const dialogues = page.locator(".learn-dialogue");
   await expect(dialogues).toHaveCount(6);
   const dialogue = dialogues.first();
@@ -1056,10 +1066,13 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   expect(other.x + other.width).toBeLessThan(script.x);
   expect(script.x + script.width).toBeLessThan(own.x);
   await expect.poll(() => dialogue.locator('img').evaluateAll(images => images.every(image => image.complete && image.naturalWidth > 0))).toBe(true);
+  await expect(dialogue.locator('[data-character="own"] img')).toHaveAttribute('src', /hospital-roleplay-caller-male\.webp$/);
+  await expect(dialogue.locator('.learn-dialogue-turn.is-own [data-learn-de]').first()).toHaveAttribute('data-learn-voice', 'standard');
+  await expect(dialogue.locator('.learn-dialogue-turn:not(.is-own) [data-learn-de]').first()).toHaveAttribute('data-learn-voice', 'dialogue');
   const consultation = page.locator('[data-roleplay-mode="in-person"]');
   await expect(consultation).toHaveCount(1);
   await expect(consultation.locator('[data-character="other"] img')).toHaveAttribute('src', /hospital-roleplay-doctor\.webp$/);
-  await expect(consultation.locator('[data-character="own"] img')).toHaveAttribute('src', /hospital-roleplay-patient\.webp$/);
+  await expect(consultation.locator('[data-character="own"] img')).toHaveAttribute('src', /hospital-roleplay-patient-male\.webp$/);
   const translations = dialogue.locator("[data-learn-translation]");
   await expect(translations.first()).toBeVisible();
   await dialogue.getByRole("button", { name: "日本語を隠す" }).click();
@@ -1072,6 +1085,7 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   await expect(dialogue.getByRole("button", { name: "会話を通して聞く" })).toHaveAttribute("aria-pressed", "false");
   const expectedSpeakers = await dialogue.locator('.learn-dialogue-turn').evaluateAll(turns => turns.map(turn => turn.classList.contains('is-own') ? 'own' : 'other'));
   expect(await page.evaluate(() => window.jconnectTestSpeakers)).toEqual(expectedSpeakers);
+  expect(await page.evaluate(() => window.jconnectTestVoices)).toEqual(expectedSpeakers.map(role => role === "own" ? "Charon" : "Kore"));
   await expect(dialogue.locator('.is-speaking')).toHaveCount(0);
   await expect(page.locator('[data-active-speaker]')).toHaveCount(0);
   await dialogue.getByRole("button", { name: "ドイツ語をコピー" }).first().click();
@@ -1081,7 +1095,10 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   await activateDarkMode(page);
   await assertWcagTextContrast(page, ".learn-dialogue-german", "German dialogue in dark mode");
   await assertWcagTextContrast(page, ".learn-dialogue-japanese", "Japanese dialogue in dark mode");
+  await assertWcagTextContrast(page, ".learn-tool-card__title", "practice link title in dark mode");
+  await assertWcagTextContrast(page, ".learn-tool-card__detail", "practice link detail in dark mode");
   await openRoute(page, "/germany/ja/learn-german/work-email-phrases/");
+  await expect(page.locator("[data-learn-tools]")).toHaveCount(2);
   await expect(page.getByRole("button", { name: "メール文をコピー" })).toHaveCount(15);
   await page.getByRole("button", { name: "メール文をコピー" }).first().click();
   const copied = await page.evaluate(() => window.jconnectTestClipboard);

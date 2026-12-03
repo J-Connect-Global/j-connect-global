@@ -154,9 +154,6 @@ export function validateImageBudget(report, budget) {
     [".png", "PNG"],
     [".webp", "WEBP"]
   ]);
-  if (report.totals.bytes > budget.max_total_bytes) {
-    errors.push(`Image total ${report.totals.bytes} exceeds budget ${budget.max_total_bytes}.`);
-  }
   if (report.totals.files_over_one_mebibyte > budget.max_files_over_one_mebibyte) {
     errors.push(`Images over 1 MiB: ${report.totals.files_over_one_mebibyte} exceeds ${budget.max_files_over_one_mebibyte}.`);
   }

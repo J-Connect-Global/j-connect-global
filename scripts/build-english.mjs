@@ -12,6 +12,12 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const catalogDir = path.join(root, 'content/english');
 const origin = 'https://j-connect-global.com';
 const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
+const filmAssets = new Map([
+  ...['jc001-brand-film-v07-720p', 'jc004-christmas-in-germany-720p'].map(name =>
+    ['/assets/video/' + name + '.mp4', '/assets/video/' + name + '-en.mp4']),
+  ...['jc001-brand-film-poster', 'jc004-christmas-in-germany-poster'].map(name =>
+    ['/assets/img/brand/' + name + '.webp', '/assets/img/brand/' + name + '-en.webp'])
+]);
 const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-query', 'data-learn-template']);
 const shared = readCatalog('shared');
 const routes = new Set();
@@ -171,11 +177,8 @@ function render(source, catalog, missing, home) {
       if (attributes.has(item.name)) item.value = copy(item.value);
       if (item.name === 'data-icon' && catalog[item.value]) item.value = copy(item.value);
       if (['href', 'action', 'data-share-url'].includes(item.name) && !isSwitch && !attr('hreflang')) item.value = englishUrl(item.value);
-      if (['href', 'src'].includes(item.name)) {
-        item.value = englishIllustrationUrl(item.value);
-        if (['/assets/video/jc001-brand-film-v07-720p.mp4', '/assets/video/jc004-christmas-in-germany-720p.mp4'].includes(item.value)) {
-          item.value = item.value.replace('.mp4', '-en.mp4');
-        }
+      if (['href', 'src', 'poster'].includes(item.name)) {
+        item.value = filmAssets.get(item.value) || englishIllustrationUrl(item.value);
       }
       if (item.name === 'srcset') item.value = item.value.replace(/[^,\s]+\.svg\b/g, englishIllustrationUrl);
       if (node.tagName === 'html' && item.name === 'lang') item.value = 'en';

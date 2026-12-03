@@ -532,7 +532,7 @@ test('housing questions in either language return the English rental guide and c
     await expect(search.locator('.jcr-result').first().locator('.jcr-cited')).toBeVisible();
     await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href',guide);
     expect(calls[i].locale).toBe('en');
-    expect(calls[i].sources[0].url).toBe(guide);
+    expect(calls[i].sources[0].url).toBe('https://j-connect-global.com'+guide);
     expect(calls[i].sources[0].text.length).toBeGreaterThan(100);
   }
   await search.locator('a[href*="/search/#q="]').click();

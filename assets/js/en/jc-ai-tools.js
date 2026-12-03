@@ -41,6 +41,13 @@
     data.append('form_started_at', String(Math.min(pageStartedAt, Date.now() - 3000)));
     Object.keys(fields || {}).forEach(function (key) {
       var value = fields[key];
+      // The existing deployment also accepts fully qualified J-Connect citations.
+      if (action === 'chat' && key === 'sources' && Array.isArray(value) && document.documentElement.lang === 'en') {
+        value = value.map(function (source) {
+          return /^\/germany\/en\//.test(source.url)
+            ? Object.assign({}, source, {url: 'https://j-connect-global.com' + source.url}) : source;
+        });
+      }
       data.append(key, typeof value === 'string' ? value : JSON.stringify(value));
     });
     try {

@@ -2,6 +2,15 @@
 (() => {
   'use strict';
   let active;
+  let rate = 1;
+  let rateSelected = false;
+  function setRate(value) {
+    const parsed = Number(value);
+    rate = Number.isFinite(parsed) ? Math.min(1.5, Math.max(0.6, parsed)) : 1;
+    rateSelected = true;
+    if (active?.audio) active.audio.playbackRate = rate;
+    return rate;
+  }
   const catalogue = window.JCGermanClips || {};
   const normalize = text => text.normalize('NFC').replace(/\s+/gu, ' ').trim();
   const nativeSpeech = () => typeof window.speechSynthesis?.speak === 'function'
@@ -36,7 +45,7 @@
       const utterance = new SpeechSynthesisUtterance(text.replace(/\[[^\]]+\]/g, '…'));
       session.utterance = utterance;
       utterance.lang = 'de-DE';
-      utterance.rate = 0.9;
+      utterance.rate = rateSelected ? rate : 0.9;
       const voices = (window.speechSynthesis.getVoices?.() || []).filter(v => /^de(?:[-_]|$)/i.test(v.lang));
       utterance.voice = (own ? voices[1] : null) || voices[0] || null;
       utterance.onend = () => finish(ended);
@@ -51,6 +60,8 @@
         if (active !== session) return;
         const audio = new Audio(source);
         session.audio = audio;
+        audio.playbackRate = rate;
+        audio.preservesPitch = true;
         let recovered = false;
         function recover() {
           if (recovered || active !== session) return;
@@ -67,7 +78,7 @@
   }
 
   window.JCGermanAudio = {
-    play, stop, available: (text, own = false) => nativeSpeech() || Boolean(text && clip(text, own)),
+    play, stop, setRate, available: (text, own = false) => nativeSpeech() || Boolean(text && clip(text, own)),
     hasClips: Object.keys(catalogue).length > 0
   };
   window.addEventListener('pagehide', stop);

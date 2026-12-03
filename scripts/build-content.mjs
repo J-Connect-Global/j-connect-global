@@ -15,6 +15,7 @@ import {
 import { renderPublicListSnapshots } from './render-public-list-snapshots.mjs';
 import { loadArticlePhotoCredits } from './article-photo-credits.mjs';
 import { getHomeEventBadge, getHomeEventDateInfo } from './home-event-dates.mjs';
+import { dialogueJapaneseExample, spokenGermanExample } from './german-spoken-examples.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const articlePhotoCredits = loadArticlePhotoCredits(root);
@@ -426,7 +427,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -463,7 +464,7 @@ ${indent(renderRelatedSection(item, allItems), 4)}
 ${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js"></script>
   <script src="/assets/js/main.js"></script>
-  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? '\n  <script src="/assets/audio/de/catalog.js" defer></script>\n  <script src="/assets/js/german-audio.js" defer></script>\n  <script src="/assets/js/learn-german-article.js" defer></script>' : ''}
+  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? '\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=20261203-roleplay" defer></script>' : ''}
 </body>
 </html>
 `;
@@ -702,7 +703,7 @@ function markdownToHtml(markdown, context) {
         .map((entry) => `<span class="article-quote-line">${renderInline(entry, context)}</span>`)
         .join('\n');
       const mail = isGermanMailTemplate(quoteLines);
-      html.push(`<blockquote${mail ? ' class="learn-mail-template" data-learn-mail lang="de"' : ''}><p${mail ? ' data-learn-de' : ''}>\n${indent(quote, 2)}\n</p></blockquote>`);
+      html.push(`<blockquote${mail ? ' class="learn-mail-template" data-learn-mail lang="de"' : ''}><p${mail ? ` data-learn-de${germanSpokenAttributes(quoteLines.filter(entry => !/^\[![A-Z]+\]/.test(entry)).join(' '), context)}` : ''}>\n${indent(quote, 2)}\n</p></blockquote>`);
       continue;
     }
 
@@ -1011,7 +1012,7 @@ function collectTable(lines, start, context) {
   const bodyRows = rows.map((row) => `<tr role="row">${row.map((cell, cellIndex) => {
     const german = germanColumns[cellIndex] && /[a-zäöüß]/iu.test(cell) && !/[ぁ-ゟ゠-ヿ一-鿿]/u.test(cell.replace(/\[[^\]]+\]/g, ''));
     const translation = phraseTable && cellIndex === translationColumn;
-    const content = german ? `<span class="learn-de-text" lang="de" data-learn-de>${renderInline(cell, context)}</span>` : renderInline(cell, context);
+    const content = german ? `<span class="learn-de-text" lang="de" data-learn-de${germanSpokenAttributes(cell, context)}>${renderInline(cell, context)}</span>` : renderInline(cell, context);
     return `<td role="cell" data-label="${escapeAttribute(headerLabels[cellIndex] || '')}"${german ? ' class="learn-de-cell"' : translation ? ' class="learn-translation-cell"' : ''}>${content}</td>`;
   }).join('')}</tr>`).join('\n');
   context.tableIndex = Number(context.tableIndex || 0) + 1;
@@ -1054,17 +1055,45 @@ function learnDialogueAvatar(role, own, context) {
   return `<span class="learn-dialogue-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${paths[label]}</svg></span>`;
 }
 
+function germanSpokenAttributes(value, context) {
+  const example = spokenGermanExample(stripInlineMarkdown(value), context.item.slug);
+  return example ? ` data-learn-spoken="${escapeAttribute(example)}"` : '';
+}
+
+const OWN_DIALOGUE_ROLES = /^(自分|私|あなた|保護者|患者|親|客|利用者|申請者)$/u;
+
+function roleplayScene(context, otherRole) {
+  const slug = context.item.slug;
+  const heading = context.headingText || '';
+  const medicalReception = otherRole === '診療所' || (otherRole === '受付' && ['hospital-phrases', 'parenting-phrases'].includes(slug));
+  if (otherRole === '医師') return { other: 'hospital-roleplay-doctor', own: 'hospital-roleplay-patient-male', phone: false };
+  if (medicalReception) return { other: 'hospital-roleplay-receptionist', own: 'hospital-roleplay-caller-male', phone: true };
+  const phone = /電話|オンラインバンキング/u.test(heading) || ['appointment-phrase', 'telephone-phrases', 'health-insurance-phrases', 'landlord-housing-email-phrases', 'utilities-internet-contract-phrases'].includes(slug);
+  if (phone) return { other: 'roleplay-phone-support', own: 'hospital-roleplay-caller-male', phone: true };
+  if (otherRole === '窓口職員') return { other: 'roleplay-public-clerk', own: 'roleplay-visitor-male', phone: false };
+  if (otherRole === '店員') return { other: slug === 'cafe-restaurant-phrases' ? 'roleplay-cafe-server' : 'roleplay-shop-clerk', own: 'roleplay-customer-male', phone: false };
+  if (/保育|園の担当|学校職員/u.test(otherRole)) return { other: 'roleplay-school-staff', own: 'roleplay-visitor-male', phone: false };
+  if (otherRole === '薬剤師') return { other: 'roleplay-pharmacist', own: 'roleplay-visitor-male', phone: false };
+  if (otherRole === '駅員') return { other: 'roleplay-rail-staff', own: 'roleplay-traveler-male', phone: false };
+  if (/ホテル受付|観光案内所/u.test(otherRole)) return { other: 'roleplay-hotel-staff', own: 'roleplay-traveler-male', phone: false };
+  return { other: 'roleplay-office-advisor', own: otherRole === '同僚' ? 'roleplay-colleague-male' : 'roleplay-visitor-male', phone: false };
+}
+
 function renderLearnDialogue(rows, context) {
-  const ownRoles = /^(自分|私|あなた|保護者|患者|親|客|利用者|申請者)$/u;
-  const photoRoleplay = context.item.slug === 'hospital-phrases';
+  const ownRoles = [...new Set(rows.filter(([role]) => OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
+  const otherRoles = [...new Set(rows.filter(([role]) => !OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
+  const photoRoleplay = ownRoles.length === 1 && otherRoles.length === 1;
   const messages = rows.map(([role, german, japanese]) => {
-    const own = ownRoles.test(role);
+    const own = OWN_DIALOGUE_ROLES.test(role);
+    const template = stripInlineMarkdown(german);
+    const spoken = spokenGermanExample(template, context.item.slug);
+    const spokenAttributes = spoken ? ` data-learn-spoken="${escapeAttribute(spoken)}" data-learn-template="${escapeAttribute(template)}"` : '';
     return `<li class="learn-dialogue-turn${own ? ' is-own' : ''}">
 ${photoRoleplay ? '' : `  ${learnDialogueAvatar(role, own, context)}\n`}  <div class="learn-dialogue-message">
     <span class="learn-dialogue-role">${renderInline(role, context)}</span>
     <div class="learn-dialogue-bubble">
-      <p class="learn-dialogue-german" lang="de" data-learn-de${photoRoleplay ? ` data-learn-voice="${own ? 'standard' : 'dialogue'}"` : ''}>${renderInline(german, context)}</p>
-      <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(japanese, context)}</p>
+      <p class="learn-dialogue-german" lang="de" data-learn-de${photoRoleplay ? ` data-learn-voice="${own ? 'standard' : 'dialogue'}"` : ''}${spokenAttributes}>${spoken ? escapeHtml(spoken) : renderInline(german, context)}</p>
+      <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(spoken ? dialogueJapaneseExample(japanese, spoken) : japanese, context)}</p>
     </div>
   </div>
 </li>`;
@@ -1074,22 +1103,22 @@ ${indent(messages, 4)}
   </ol>`;
   const label = escapeAttribute(context.headingText || '会話練習');
   if (photoRoleplay) {
-    const otherRole = rows.find(([role]) => !ownRoles.test(role))?.[0] || '受付';
-    const ownRole = rows.find(([role]) => ownRoles.test(role))?.[0] || '自分';
-    const inPerson = otherRole === '医師';
+    const [otherRole] = otherRoles;
+    const [ownRole] = ownRoles;
+    const scene = roleplayScene(context, otherRole);
     const portrait = (side, image, role) => `<figure class="learn-dialogue-character" data-character="${side}">
-      <img src="/assets/images/learn-german/hospital-roleplay-${image}.webp" width="336" height="504" loading="lazy" decoding="async" alt="${escapeAttribute(role)}の学習用人物イメージ">
+      <img src="/assets/images/learn-german/${image}.webp" width="336" height="504" loading="lazy" decoding="async" alt="${escapeAttribute(role)}の学習用人物イメージ">
       <figcaption>${escapeHtml(role)}</figcaption>
     </figure>`;
-    return `<section class="learn-dialogue learn-dialogue--photo" data-learn-dialogue data-roleplay-mode="${inPerson ? 'in-person' : 'phone'}" aria-label="${label}">
+    return `<section class="learn-dialogue learn-dialogue--photo" data-learn-dialogue data-roleplay-mode="${scene.phone ? 'phone' : 'in-person'}" aria-label="${label}">
   <div class="learn-dialogue-toolbar" data-learn-dialogue-toolbar></div>
   <div class="learn-dialogue-stage">
     <div class="learn-dialogue-cast">
-      ${portrait('other', inPerson ? 'doctor' : 'receptionist', otherRole)}
-      ${portrait('own', inPerson ? 'patient-male' : 'caller-male', ownRole)}
+      ${portrait('other', scene.other, otherRole)}
+      ${portrait('own', scene.own, ownRole)}
     </div>
     <div class="learn-dialogue-script">
-      <div class="learn-dialogue-connection" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${inPerson ? '<path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/>' : '<path d="M4 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c-9 1-17-7-16-16Z"/>'}</svg></div>
+      <div class="learn-dialogue-connection" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${scene.phone ? '<path d="M4 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c-9 1-17-7-16-16Z"/>' : '<path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/>'}</svg></div>
       ${turns}
     </div>
   </div>

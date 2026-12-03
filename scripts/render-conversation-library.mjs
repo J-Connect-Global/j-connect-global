@@ -24,16 +24,14 @@ export function renderConversationLibrary(conversations, page, { themeInit, head
   const levels = [...new Set(conversations.flatMap(item => item.levels))].sort();
   const cards = conversations.map(item => {
     const matching = filters.filter(([, , tags]) => tags.some(tag => item.situations.includes(tag)));
-    const portrait = (path, role, side) => `<div class="conversation-library-portrait ${side}"><img src="/assets/images/learn-german/${esc(path)}.webp" alt="${esc(role)}の学習用人物イメージ" width="336" height="504" loading="lazy" decoding="async"><span>${esc(role)}</span></div>`;
-    const visual = item.scene
-      ? `<div class="conversation-library-pair">${portrait(item.scene.other, item.otherRoles[0], 'other')}${portrait(item.scene.own, item.ownRoles[0], 'own')}</div>`
-      : `<div class="conversation-library-pair"><img class="conversation-library-cover" src="${esc(item.image)}" alt="${esc(item.category)}の会話イメージ" loading="lazy" decoding="async"></div>`;
+    const visual = `<div class="conversation-library-pair"><img class="conversation-library-cover" src="${esc(item.image)}" alt="${esc(item.title)}の場面" loading="lazy" decoding="async" width="480" height="270"${item.imageSrcset ? ` srcset="${esc(item.imageSrcset)}" sizes="(max-width: 760px) calc(100vw - 24px), (max-width: 1020px) 50vw, 430px"` : ''}></div>`;
     return `<article class="conversation-library-card" data-conversation-id="${esc(item.id)}" data-source="${esc(item.sourceUrl)}" data-index="${item.index}" data-category="${esc(matching.map(([key]) => key).join(' '))}" data-level="${esc(item.levels.join(' '))}" data-search="${esc([item.title, item.sourceTitle, item.category, ...item.ownRoles, ...item.otherRoles, item.searchText].join(' '))}">
   <a class="conversation-library-card-link" href="${esc(item.sourceLink)}" data-open-conversation>
     ${visual}
-    <div class="conversation-library-card-body"><div class="conversation-library-meta"><span class="conversation-library-level">${esc(item.levels.join(' / ') || '全レベル')}</span><span>${esc(item.category)}</span></div><h2>${esc(item.title)}</h2><p>${esc(item.otherRoles.join('・'))} ↔ ${esc(item.ownRoles.join('・'))} · ${item.turns}フレーズ</p></div>
+    <div class="conversation-library-card-body"><div class="conversation-library-meta"><span class="conversation-library-level">${esc(item.levels.join(' / ') || '全レベル')}</span><span>${esc(item.category)}</span></div><h2>${esc(item.title)}</h2><p>${esc(item.otherRoles.join('・'))} ↔ ${esc(item.ownRoles.join('・'))} · ${item.variantCount}パターン · ${item.turns}フレーズ</p></div>
   </a>
   <div class="conversation-library-actions"><button type="button" data-preview-conversation disabled aria-pressed="false">${playIcon}<span>聞く</span></button><button type="button" data-open-conversation disabled>会話を開く <span aria-hidden="true">›</span></button></div>
+  <a class="conversation-library-card-source" href="${esc(item.sourceLink)}">掲載記事：${esc(item.sourceTitle)} <span aria-hidden="true">›</span></a>
 </article>`;
   }).join('\n');
   return `<!DOCTYPE html>
@@ -68,16 +66,16 @@ ${themeInit}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
-  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">
-  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css">
-  <link rel="stylesheet" href="/assets/css/learn-german-conversations.css">
+  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-practice-variants">
+  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">
+  <link rel="stylesheet" href="/assets/css/learn-german-conversations.css?v=20261203-practice-variants">
   <script src="/assets/js/cookie-consent.js" defer></script>
 </head>
 <body>
 ${header}
 <main id="main-content" tabindex="-1" class="conversation-library" data-conversation-library data-view="gallery">
   <nav class="conversation-library-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a> › <a href="/germany/ja/learn-german/">ドイツ語・学び</a> › 実践会話</nav>
-  <header class="conversation-library-heading"><div><h1>ドイツ語 実践会話ライブラリ</h1><p>ドイツの日常生活を想定した会話を、音声と日本語訳で練習しましょう。</p></div><div class="conversation-library-total"><strong>${conversations.length}</strong><span>会話シーン</span></div></header>
+  <header class="conversation-library-heading"><div><h1>ドイツ語 実践会話ライブラリ</h1><p>${conversations.length}の生活場面・${conversations.reduce((total, item) => total + item.variantCount, 0)}の会話セットを音声と日本語訳で練習しましょう。</p></div><div class="conversation-library-total"><strong>${conversations.length}</strong><span>会話シーン</span></div></header>
   <section class="conversation-library-controls" aria-label="会話を探す">
     <div class="conversation-library-fields"><label class="conversation-library-search">会話を検索<input type="search" data-conversation-search placeholder="病院、予約、Termin など" disabled></label><label>場面<select data-conversation-category disabled><option value="">すべての場面</option>${filters.filter(([, , tags]) => conversations.some(item => tags.some(tag => item.situations.includes(tag)))).map(([key, label]) => `<option value="${key}">${label}</option>`).join('')}</select></label><label>レベル<select data-conversation-level disabled><option value="">すべてのレベル</option>${levels.map(level => `<option>${esc(level)}</option>`).join('')}</select></label></div>
     <div class="conversation-library-control-bottom"><p data-conversation-count role="status">${conversations.length} 件の会話</p><div class="conversation-library-views" role="group" aria-label="表示形式"><button type="button" data-view-button="gallery" aria-pressed="true" disabled>${gridIcon}カード一覧</button><button type="button" data-view-button="player" aria-pressed="false" disabled>${playerIcon}学習ビュー</button></div></div>
@@ -86,7 +84,7 @@ ${header}
     <section class="conversation-library-list" aria-label="会話一覧">${cards}<p class="conversation-library-empty" data-conversation-empty hidden>該当する会話がありません。検索条件を変更してください。</p></section>
     <section class="conversation-library-selection" data-player-container hidden aria-label="会話プレーヤー"><div class="conversation-library-player-header"><div><p data-player-meta class="conversation-library-meta"></p><h2 data-player-title tabindex="-1">会話を選ぶ</h2></div><a data-player-source hidden>元の記事を読む ›</a></div><p data-player-status role="status" hidden></p><div class="article-body conversation-library-player" data-conversation-player></div><button type="button" class="conversation-library-back" data-back-to-list>カード一覧に戻る</button></section>
   </div>
-  <p class="conversation-library-credit">人物写真：AI生成の学習用イメージ</p>
+  <p class="conversation-library-credit">カード画像：掲載記事の写真・AI生成の場面イメージ。会話人物写真：AI生成。</p>
   <nav class="conversation-library-next" aria-label="さらにドイツ語を学ぶ"><a href="/germany/ja/tools/conversation/"><strong>AI会話練習</strong><span>自分の言葉で話してみる ›</span></a><a href="/germany/ja/learn-german/flashcards/?deck=all-levels-4000"><strong>ドイツ語単語カード</strong><span>語彙と例文を復習する ›</span></a></nav>
 </main>
 ${footer}
@@ -94,7 +92,7 @@ ${footer}
   <script src="/assets/js/main.js"></script>
   <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>
   <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>
-  <script src="/assets/js/learn-german-article.js?v=20261203-conversations" defer></script>
+  <script src="/assets/js/learn-german-article.js?v=20261203-practice-variants" defer></script>
   <script src="/assets/js/learn-german-conversations.js" defer></script>
 </body>
 </html>

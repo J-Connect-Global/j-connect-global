@@ -81,6 +81,12 @@ def inventory(include_existing_advanced=False, levels=("a1", "a2", "b1", "b2", "
             parser.feed(html)
             for role, phrase in parser.phrases:
                 add(role, phrase)
+    if articles:
+        variant_catalogue = ROOT / "assets/data/learn-german/conversation-variants.json"
+        for sets in json.loads(variant_catalogue.read_text()).values():
+            for variant in sets:
+                for turn in variant["turns"]:
+                    add(turn["voice"], turn["de"])
     for level in levels:
         path = DECKS / f"cards-{level}.json"
         baseline = {}

@@ -1130,3 +1130,71 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   await expect(cafe.locator('.learn-dialogue-turn.is-own [data-learn-de]').first()).toHaveAttribute('data-learn-voice', 'standard');
   await expect(cafe.getByRole('slider', { name: '再生速度' })).toHaveValue('0.8');
 });
+
+test('German conversation library switches views and reuses every published dialogue', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    window.librarySpeech = [];
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class { constructor(text) { this.text = text; } } });
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+      getVoices: () => [{ lang: 'de-DE', name: 'Male' }, { lang: 'de-DE', name: 'Female' }],
+      cancel: () => {}, speak: utterance => { window.librarySpeech.push(utterance.text); }
+    }});
+  });
+  await openRoute(page, '/germany/ja/learn-german/conversations/');
+  const library = page.locator('[data-conversation-library]');
+  const cards = library.locator('[data-conversation-id]');
+  const total = await cards.count();
+  expect(total).toBeGreaterThanOrEqual(37);
+  await expect(library).toHaveAttribute('data-view', 'gallery');
+  await expect(library.locator('[data-conversation-count]')).toHaveText(`${total} 件の会話`);
+  const inventory = await page.evaluate(async () => {
+    const entries = [...document.querySelectorAll('[data-conversation-id]')];
+    const sources = [...new Set(entries.map(card => card.dataset.source))];
+    return Promise.all(sources.map(async url => {
+      const doc = new DOMParser().parseFromString(await (await fetch(url)).text(), 'text/html');
+      const dialogues = [...doc.querySelectorAll('.article-body [data-learn-dialogue]')];
+      const references = entries.filter(card => card.dataset.source === url);
+      return { complete: references.length === dialogues.length, valid: references.every(card => {
+        const dialogue = dialogues[Number(card.dataset.index)];
+        const source = new URL(card.querySelector('a').href);
+        const heading = doc.getElementById(decodeURIComponent(source.hash.slice(1)));
+        return dialogue && heading && dialogue.getAttribute('aria-label') === heading.textContent;
+      }) };
+    }));
+  });
+  expect(inventory.every(item => item.complete && item.valid)).toBe(true);
+  await library.locator('[data-conversation-category]').selectOption('medical');
+  await library.locator('[data-conversation-level]').selectOption('A1');
+  await library.locator('[data-conversation-search]').fill('専門医に紹介状');
+  const match = cards.filter({ hasText: '専門医に紹介状について確認する' });
+  await expect(match).toBeVisible();
+  await expect(library.locator('[data-conversation-count]')).toHaveText('1 件の会話');
+  await match.getByRole('button', { name: '聞く' }).click();
+  await expect(match.getByRole('button', { name: '停止' })).toHaveAttribute('aria-pressed', 'true');
+  await expect.poll(() => page.evaluate(() => window.librarySpeech.length)).toBe(1);
+  await match.getByRole('button', { name: '停止' }).click();
+  await match.getByRole('button', { name: '会話を開く' }).click();
+  await expect(library).toHaveAttribute('data-view', 'player');
+  const dialogue = library.locator('[data-learn-dialogue]');
+  await expect(dialogue).toBeVisible();
+  await expect(dialogue).toHaveAttribute('aria-label', /専門医に紹介状/);
+  await expect(dialogue.locator('[data-character]')).toHaveCount(2);
+  await expect(library.locator('[data-player-source]')).toHaveAttribute('href', /hospital-phrases\/#/);
+  await dialogue.getByRole('button', { name: '日本語を隠す' }).click();
+  await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  await dialogue.getByRole('slider', { name: '再生速度' }).evaluate(el => { el.value = '0.8'; el.dispatchEvent(new Event('input', { bubbles: true })); });
+  await library.getByRole('button', { name: 'カード一覧', exact: true }).click();
+  await expect(library).toHaveAttribute('data-view', 'gallery');
+  await library.getByRole('button', { name: '学習ビュー' }).click();
+  await expect(dialogue.getByRole('slider', { name: '再生速度' })).toHaveValue('0.8');
+  await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  await page.reload();
+  await expect(library).toHaveAttribute('data-view', 'player');
+  await expect(dialogue).toHaveAttribute('aria-label', /専門医に紹介状/);
+  await expect(dialogue.getByRole('slider', { name: '再生速度' })).toHaveValue('0.8');
+  await assertNoHorizontalOverflow(page);
+  await library.locator('[data-conversation-search]').fill('no-matching-conversation-xyz');
+  await expect(library.locator('[data-conversation-empty]')).toBeVisible();
+  await expect(dialogue).toHaveCount(0);
+});

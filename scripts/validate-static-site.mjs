@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { parse, serialize } from 'parse5';
 import { PARENT_BRAND_NAME } from './site-identity.mjs';
 import { loadPublicSnapshotData } from './render-public-list-snapshots.mjs';
 import {
@@ -349,10 +350,24 @@ if (fs.existsSync(faviconPreviewPath)) {
 for (const file of textFiles) {
   const rel = path.relative(root, file).split(path.sep).join('/');
   const text = fs.readFileSync(file, 'utf8');
-  for (const term of blockedTerms) {
-    if (text.includes(term)) {
-      problems.push(`Forbidden text found in ${rel}: ${term}`);
+  // Language names are legitimate in English articles (e.g. Chinese art).
+  // Keep the retired language options out of navigation and language controls.
+  let controls;
+  function navigationText(node) {
+    if (['nav', 'footer', 'select'].includes(node.tagName) ||
+        (node.tagName === 'header' && !node.attrs?.some(attr => attr.name === 'class' && /article/.test(attr.value))) ||
+        node.attrs?.some(attr => attr.name === 'hreflang' || attr.name === 'data-edition')) {
+      return serialize(node);
     }
+    return (node.childNodes || []).map(navigationText).join(' ');
+  }
+  for (const term of blockedTerms) {
+    if (!text.includes(term)) continue;
+    if (rel.startsWith('germany/en/') && ['Chinese', 'Korean', 'Spanish'].includes(term)) {
+      controls ??= navigationText(parse(text));
+      if (!controls.includes(term)) continue;
+    }
+    problems.push(`Forbidden text found in ${rel}: ${term}`);
   }
 }
 

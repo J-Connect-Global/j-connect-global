@@ -17,7 +17,7 @@
   var QUOTA_KEY = 'jcChatWidgetQuota';
   var CONSENT_KEY = 'jcChatWidgetConsent';
   var DAILY_MAX = 30;                    // 1つのブラウザで1日に送れる質問の数
-  var TOOLS_URL = '/germany/ja/tools/';
+  var TOOLS_URL = "/germany/en/tools/";
   var TOOLS = [
     { url: '/germany/ja/tools/letter-explainer/', icon: '✉️', name: "Explain a letter", re: /手紙|書類|通知書|郵便|Brief|請求書|督促|Mahnung|Bescheid|届いた/i },
     { url: '/germany/ja/tools/ask/', icon: '💬', name: "Ask J-Connect", re: null },
@@ -225,7 +225,7 @@
 
     var foot = el('p', { class: 'jcw-foot' });
     foot.appendChild(document.createTextNode("AI answers are for general information. Confirm important details with the relevant authority ("));
-    foot.appendChild(el('a', { href: '/germany/ja/privacy/#p5' }, "Privacy"));
+    foot.appendChild(el('a', { href: "/germany/en/privacy/#p5" }, "Privacy"));
     foot.appendChild(document.createTextNode(")"));
     quotaNote = el('p', { class: 'jcw-quota', hidden: true });
 
@@ -447,7 +447,7 @@
     r.bubble.appendChild(el('p', { class: 'jcw-h' }, "Before you send your question"));
     var p = el('p');
     p.appendChild(document.createTextNode("Your question will be sent to OpenAI in the United States to generate an answer. J-Connect does not store it. Leave out personal details such as names, addresses and identification numbers ("));
-    p.appendChild(el('a', { href: '/germany/ja/privacy/#p5' }, "Privacy policy"));
+    p.appendChild(el('a', { href: "/germany/en/privacy/#p5" }, "Privacy policy"));
     p.appendChild(document.createTextNode(")."));
     r.bubble.appendChild(p);
     var ok = el('button', { type: 'button', class: 'jcw-tools-btn jcw-consent-btn' }, "Agree and send");

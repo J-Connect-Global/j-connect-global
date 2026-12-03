@@ -115,7 +115,9 @@ function render(source, catalog, missing, home) {
       if (node.tagName === 'meta' && item.name === 'content') {
         if (attr('property')?.value === 'og:locale') item.value = 'en_GB';
         else if (attr('name')?.value === 'robots') item.value = 'noindex,follow';
-        else item.value = translate(englishUrl(item.value));
+        else if (attr('http-equiv')?.value.toLowerCase() === 'refresh') {
+          item.value = item.value.replace(/(\burl\s*=\s*)(\/[^\s]+)$/i, (_, prefix, url) => prefix + englishUrl(url));
+        } else item.value = translate(englishUrl(item.value));
       }
     }
     if (isSwitch) {

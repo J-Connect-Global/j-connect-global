@@ -430,7 +430,7 @@ textarea:focus{
           <a href="/germany/en/about/">About J-Connect</a>
           <a href="/germany/en/community/">Community</a>
           <a href="/germany/ja/living/" class="active" aria-current="location">Everyday life &amp; paperwork</a>
-          <a href="/germany/ja/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
           <a href="/germany/ja/events/">News &amp; events</a>
           <a href="/germany/ja/learn-german/">Learning German</a>
         </div>
@@ -479,7 +479,7 @@ textarea:focus{
       <a href="/germany/ja/events/">News &amp; events</a>
       <a href="/germany/ja/learn-german/">Learn German</a>
       <a href="/germany/en/community/">Community</a>
-      <a href="/germany/ja/jobs/">Jobs</a>
+      <a href="/germany/en/jobs/">Jobs</a>
     </nav>
   </div>
 </header>
@@ -490,7 +490,7 @@ textarea:focus{
       <div class="eyebrow">AI Conversation Practice</div>
       <h1>Practise speaking German on the phone or at the counter</h1>
       <p class="lead">The AI plays the other person in everyday situations, from booking a medical appointment to contacting your landlord. It suggests corrections and phrases you could use next.</p>
-      <ol class="jcai-flow"><li><strong>1. Choose a situation</strong>Try a clinic, public office or landlord.</li><li><strong>2. Reply in German</strong>The AI responds in character.</li><li><strong>3. Get feedback</strong>See more natural ways to say it.</li><li><strong>Free, no registration required</strong>J-Connect does not save your conversation.</li></ol>
+      <ol class="jcai-flow"><li><strong>1. Choose a situation</strong> Try a clinic, public office or landlord.</li><li><strong>2. Reply in German</strong> The AI responds in character.</li><li><strong>3. Get feedback</strong> See more natural ways to say it.</li><li><strong>Free, no registration required</strong> J-Connect does not save your conversation.</li></ol>
       <div data-jcai-share="" style="margin-top:14px"></div>
     </section>
     <section class="jcai-panel jcai-form-panel">
@@ -573,7 +573,7 @@ textarea:focus{
           <div class="footer-heading">Categories</div>
           <a href="/germany/en/community/">Community</a>
           <a href="/germany/ja/living/">Everyday life &amp; paperwork</a>
-          <a href="/germany/ja/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
           <a href="/germany/ja/events/">News &amp; events</a>
           <a href="/germany/ja/learn-german/">Learning German</a>
         </div>
@@ -670,7 +670,7 @@ textarea:focus{
       btn.disabled = false; btn.textContent = "Start again";
       if (!res.ok) { JCAI.status(box, 'error', res.error || "Could not start the conversation."); return; }
       addAi(res.result); suggest(res.result);
-      JCAI.related(document.getElementById('cvRelated'), scenario + " German phrases", { prefix: /^\/germany\/ja\/learn-german\//, limit: 4, title: "More German learning resources", extra: [{ title: "Learn German home", url: '/germany/ja/learn-german/', description: "Phrases, flashcards and study guides" }] });
+      JCAI.related(document.getElementById('cvRelated'), scenario + " German phrases", { prefix: /^\/germany\/(?:ja|en)\/learn-german\//, limit: 4, title: "More German learning resources", extra: [{ title: "Learn German home", url: '/germany/ja/learn-german/', description: "Phrases, flashcards and study guides" }] });
       JCAI.reveal(result);
     });
     JCAI.enterToSend(input, replyForm);

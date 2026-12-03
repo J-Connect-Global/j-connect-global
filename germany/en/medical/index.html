@@ -101,7 +101,7 @@
             <a href="/germany/en/about/">About J-Connect</a>
             <a href="/germany/en/community/">Community</a>
             <a href="/germany/ja/living/" class="active" aria-current="location">Everyday life &amp; paperwork</a>
-            <a href="/germany/ja/jobs/">Work &amp; jobs</a>
+            <a href="/germany/en/jobs/">Work &amp; jobs</a>
             <a href="/germany/ja/events/">News &amp; events</a>
             <a href="/germany/ja/learn-german/">Learning German</a>
           </div>
@@ -150,7 +150,7 @@
         <a href="/germany/ja/events/">News &amp; events</a>
         <a href="/germany/ja/learn-german/">Learn German</a>
         <a href="/germany/en/community/">Community</a>
-        <a href="/germany/ja/jobs/">Jobs</a>
+        <a href="/germany/en/jobs/">Jobs</a>
       </nav>
     </div>
   </header>
@@ -301,7 +301,7 @@
           <div class="footer-heading">Categories</div>
           <a href="/germany/en/community/">Community</a>
           <a href="/germany/ja/living/">Everyday life &amp; paperwork</a>
-          <a href="/germany/ja/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
           <a href="/germany/ja/events/">News &amp; events</a>
           <a href="/germany/ja/learn-german/">Learning German</a>
         </div>
@@ -323,7 +323,8 @@
   <script src="/assets/js/directory-capabilities.js"></script>
   <script src="/assets/js/data-sources.js"></script>
   <script src="/assets/js/leaflet-loader.js"></script>
-  <script>
+  <script src="/assets/js/english-directory-records.js"></script>
+  <script data-english-localize="" data-directory-templates="">
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
     const UI = window.JCONNECT_UI;
@@ -331,31 +332,31 @@
     const DATA_TIMEOUT_MS = 5000;
 
     const CATEGORY_LABELS = {
-      hospital: "病院",
-      clinic: "クリニック",
-      hausarzt: "家庭医"
+      hospital: "Hospital",
+      clinic: "Clinic",
+      hausarzt: "General practice"
     };
 
     const TAG_LABELS = {
-      hospital: "病院",
-      general: "総合",
-      nursing: "看護",
-      catholic: "カトリック系",
-      community: "地域医療",
-      private: "私立",
-      acute: "急性期",
-      geriatrics: "老年医学",
-      university: "大学病院",
-      urology: "泌尿器",
-      breast: "乳腺",
-      psychiatry: "精神科",
-      diabetes: "糖尿病",
-      hausarzt: "家庭医",
-      clinic: "クリニック",
-      chronic: "慢性疾患",
-      internal: "内科",
-      "walk-in": "駅近・相談しやすい",
-      checkup: "予防・健診"
+      hospital: "Hospital",
+      general: "General",
+      nursing: "Nursing",
+      catholic: "Catholic",
+      community: "Community healthcare",
+      private: "Private",
+      acute: "Acute care",
+      geriatrics: "Geriatrics",
+      university: "University hospital",
+      urology: "Urology",
+      breast: "Breast health",
+      psychiatry: "Psychiatry",
+      diabetes: "Diabetes",
+      hausarzt: "General practice",
+      clinic: "Clinic",
+      chronic: "Chronic conditions",
+      internal: "Internal medicine",
+      "walk-in": "Near the station and easy to reach",
+      checkup: "Preventive care and check-ups"
     };
 
     const els = {
@@ -409,10 +410,10 @@
     };
 
     const RATING_OPTIONS = [
-      { value: "4.5", label: "★4.5以上" },
-      { value: "4.0", label: "★4.0以上" },
-      { value: "3.5", label: "★3.5以上" },
-      { value: "3.0", label: "★3.0以上" }
+      { value: "4.5", label: "★4.5 or above" },
+      { value: "4.0", label: "★4.0 or above" },
+      { value: "3.5", label: "★3.5 or above" },
+      { value: "3.0", label: "★3.0 or above" }
     ];
 
     function escapeHtml(value) {
@@ -432,7 +433,7 @@
     }
 
     function categoryLabel(value) {
-      return CATEGORY_LABELS[value] || value || "その他";
+      return CATEGORY_LABELS[value] || value || "Other";
     }
 
     function tagLabel(value) {
@@ -485,7 +486,7 @@
         id: getField(item, "slug", "id") || `medical-${index}`,
         nameJa,
         nameEn: getField(item, "name_en"),
-        title: title || "名称未設定",
+        title: title || "Unnamed",
         subtitle: nameJa && nameJa !== title ? nameJa : "",
         description: shortDescription,
         detailComment,
@@ -562,7 +563,7 @@
     function renderChipGroup(container, options, stateKey, hideWhenEmpty = true) {
       if (!container) return;
       const available = options.filter(option => option.value);
-      const allOptions = [{ value: "", label: "すべて" }, ...available];
+      const allOptions = [{ value: "", label: "All" }, ...available];
       container.closest(".field")?.classList.toggle("is-empty", hideWhenEmpty && available.length === 0);
       container.innerHTML = allOptions.map(option => {
         const active = filterState[stateKey] === option.value;
@@ -645,10 +646,10 @@
 
     function renderSummary() {
       if (intentionallyEmpty) {
-        els.resultsSummary.textContent = "医療機関一覧は現在準備中です";
+        els.resultsSummary.textContent = "Healthcare listings are being prepared";
         return;
       }
-      els.resultsSummary.textContent = `${filteredItems.length} 件 / 全 ${rawItems.length} 件`;
+      els.resultsSummary.textContent = `${filteredItems.length} of ${rawItems.length} listings`;
     }
 
     function setMedicalEmptyMode(enabled) {
@@ -671,13 +672,13 @@
       els.statusBox.innerHTML = `
         ${UI.dataStateHtml(isError ? "error" : kind, { title, body })}
         <div class="status-actions">
-          ${showRetry ? `<button class="btn btn-primary" type="button" data-retry-load>再読み込み</button>` : ""}
-          ${showReset ? `<button class="btn btn-secondary" type="button" data-reset-filters>条件をリセット</button>` : ""}
-          <a class="btn btn-secondary" href="/germany/ja/contact/">掲載・修正を相談</a>
+          ${showRetry ? `<button class="btn btn-primary" type="button" data-retry-load>Try again</button>` : ""}
+          ${showReset ? `<button class="btn btn-secondary" type="button" data-reset-filters>Reset filters</button>` : ""}
+          <a class="btn btn-secondary" href="/germany/ja/contact/">Request a listing or correction</a>
         </div>
         ${guidance.length ? `
-          <div class="directory-guidance" aria-label="探し方案内">
-            <div class="directory-guidance-label">探し方案内</div>
+          <div class="directory-guidance" aria-label="Search tips">
+            <div class="directory-guidance-label">Search tips</div>
             <div class="directory-guidance-grid">
               ${guidance.map(item => `<div class="directory-guidance-card">${escapeHtml(item)}</div>`).join("")}
             </div>
@@ -690,11 +691,11 @@
 
     function renderMedicalEmptyState(isError = false) {
       renderMedicalStatus({
-        title: isError ? "医療リソースを一時的に表示できません" : "現在は医療機関を探すための基本ガイドを表示しています",
+        title: isError ? "Healthcare listings are temporarily unavailable" : "Guide to finding healthcare",
         body: isError
-          ? "医療リソースデータを取得できませんでした。緊急時の案内を確認し、時間をおいて再度お試しください。"
-          : "医療リソース一覧は、公開データが利用できるときに表示されます。受診先と受付条件は公式情報で確認してください。",
-        guidance: ["Hausarzt・小児科", "歯科・専門医", "薬局・緊急時の確認先"],
+          ? "The healthcare listings could not be loaded. See the emergency information above and try again later."
+          : "Listings appear when public data is available. Check appointments and admission requirements with the provider.",
+        guidance: ["GPs and paediatricians", "Dentists and specialists", "Pharmacies and emergency contacts"],
         isError,
         showRetry: isError,
         showReset: !intentionallyEmpty
@@ -703,10 +704,10 @@
 
     function renderFilterEmptyState() {
       renderMedicalStatus({
-        title: "条件に一致する結果がありません",
-        body: "キーワードや地域、カテゴリ、言語対応を少し広げて再検索してください。",
+        title: "No results match your filters",
+        body: "Try a broader keyword, area, category or language filter.",
         kind: "empty",
-        guidance: ["地域をすべてに戻す", "カテゴリを広げる", "言語対応条件を外す"]
+        guidance: ["Show all areas", "Broaden the category", "Clear language filters"]
       });
     }
 
@@ -714,12 +715,12 @@
       const chips = [];
       const keyword = normalizeText(els.keywordInput.value);
       const ratingLabel = RATING_OPTIONS.find(option => option.value === filterState.rating)?.label;
-      if (keyword) chips.push(`検索: ${els.keywordInput.value.trim()}`);
-      if (filterState.region) chips.push(`地域: ${filterState.region}`);
-      if (filterState.category) chips.push(`カテゴリ: ${filterState.category}`);
-      if (filterState.detailCategory) chips.push(`詳細カテゴリ: ${filterState.detailCategory}`);
-      if (ratingLabel) chips.push(`評価: ${ratingLabel}`);
-      if (filterState.language) chips.push(`言語対応: ${filterState.language}`);
+      if (keyword) chips.push(`Search: ${els.keywordInput.value.trim()}`);
+      if (filterState.region) chips.push(`Area: ${filterState.region}`);
+      if (filterState.category) chips.push(`Category: ${filterState.category}`);
+      if (filterState.detailCategory) chips.push(`Subcategory: ${filterState.detailCategory}`);
+      if (ratingLabel) chips.push(`Rating: ${ratingLabel}`);
+      if (filterState.language) chips.push(`Languages: ${filterState.language}`);
 
       els.activeChips.innerHTML = chips
         .map(v => `<span class="chip">${escapeHtml(v)}</span>`)
@@ -775,22 +776,22 @@
               <div class="meta-list jc-result-meta">
                 ${categoryText ? `
                 <div class="meta-item">
-                  <div class="meta-label">カテゴリ</div>
+                  <div class="meta-label">Category</div>
                   <div class="meta-value">${escapeHtml(categoryText)}</div>
                 </div>` : ""}
                 ${regionText ? `
                 <div class="meta-item">
-                  <div class="meta-label">地域</div>
+                  <div class="meta-label">Area</div>
                   <div class="meta-value">${escapeHtml(regionText)}</div>
                 </div>` : ""}
                 ${item.rating ? `
                 <div class="meta-item">
-                  <div class="meta-label">評価</div>
+                  <div class="meta-label">Rating</div>
                   <div class="meta-value">★ ${escapeHtml(item.rating)}</div>
                 </div>` : ""}
                 ${item.languageSupport ? `
                 <div class="meta-item">
-                  <div class="meta-label">言語対応</div>
+                  <div class="meta-label">Languages</div>
                   <div class="meta-value">${escapeHtml(item.languageSupport)}</div>
                 </div>` : ""}
               </div>
@@ -798,15 +799,15 @@
               ${item.description ? `<p class="card-desc">${escapeHtml(item.description)}</p>` : ""}
 
               <div class="link-row jc-result-actions">
-                ${directoryCapabilities.capabilities.detail_modal && (item.phone || item.hours || item.languageSupport) ? `<button class="btn btn-secondary" type="button" data-detail>詳細を見る</button>` : ""}
-                ${item.website ? `<a class="btn btn-secondary" href="${escapeHtml(item.website)}" target="_blank" rel="noopener">公式サイト</a>` : ""}
-                ${mapUrl ? `<a class="btn btn-primary" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener">地図を見る</a>` : ""}
+                ${directoryCapabilities.capabilities.detail_modal && (item.phone || item.hours || item.languageSupport) ? `<button class="btn btn-secondary" type="button" data-detail>View details</button>` : ""}
+                ${item.website ? `<a class="btn btn-secondary" href="${escapeHtml(item.website)}" target="_blank" rel="noopener">Official website</a>` : ""}
+                ${mapUrl ? `<a class="btn btn-primary" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener">View map</a>` : ""}
               </div>
             </div>
 
             ${item.detailComment ? `
             <aside class="list-detail-comment">
-              <div class="detail-comment-label">詳細コメント</div>
+              <div class="detail-comment-label">Additional details</div>
               <p>${escapeHtml(item.detailComment)}</p>
             </aside>` : ""}
           </div>
@@ -851,39 +852,39 @@
         ${item.subtitle && item.subtitle !== item.title ? `<p class="listing-detail-subtitle">${escapeHtml(item.subtitle)}</p>` : ""}
 
         <div class="listing-detail-grid">
-          ${detailRow("カテゴリ", categoryText)}
-          ${detailRow("地域", regionText)}
-          ${detailRow("評価", item.rating ? `★ ${item.rating}` : "")}
-          ${detailRow("言語対応", item.languageSupport)}
-          ${detailRow("電話", item.phone)}
-          ${detailRow("営業時間", item.hours)}
-          ${detailRow("タグ", tags)}
+          ${detailRow("Category", categoryText)}
+          ${detailRow("Area", regionText)}
+          ${detailRow("Rating", item.rating ? `★ ${item.rating}` : "")}
+          ${detailRow("Languages", item.languageSupport)}
+          ${detailRow("Phone", item.phone)}
+          ${detailRow("Opening hours", item.hours)}
+          ${detailRow("Tags", tags)}
         </div>
 
         ${item.description ? `
           <section class="listing-detail-section">
-            <h4>説明</h4>
+            <h4>Description</h4>
             <p>${escapeHtml(item.description)}</p>
           </section>
         ` : ""}
 
         ${item.detailComment ? `
           <section class="listing-detail-section">
-            <h4>詳細コメント</h4>
+            <h4>Additional details</h4>
             <p>${escapeHtml(item.detailComment)}</p>
           </section>
         ` : ""}
 
         ${address ? `
           <section class="listing-detail-section">
-            <h4>所在地</h4>
+            <h4>Address</h4>
             <p>${escapeHtml(address)}</p>
           </section>
         ` : ""}
 
         <div class="listing-modal-actions">
-          ${mapUrl ? `<a class="btn btn-primary" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener">地図を見る</a>` : ""}
-          ${item.website ? `<a class="btn btn-secondary" href="${escapeHtml(item.website)}" target="_blank" rel="noopener">公式サイト</a>` : ""}
+          ${mapUrl ? `<a class="btn btn-primary" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener">View map</a>` : ""}
+          ${item.website ? `<a class="btn btn-secondary" href="${escapeHtml(item.website)}" target="_blank" rel="noopener">Official website</a>` : ""}
         </div>
       `;
     }
@@ -994,8 +995,8 @@
           <div class="map-popup-line">${escapeHtml(item.category)} / ${escapeHtml(regionText)}</div>
           <div class="map-popup-line">${escapeHtml(item.address || "-")}</div>
           <div class="map-popup-actions">
-            ${mapUrl ? `<a class="map-popup-btn" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener">地図</a>` : ""}
-            ${item.website ? `<a class="map-popup-btn" href="${escapeHtml(item.website)}" target="_blank" rel="noopener">公式</a>` : ""}
+            ${mapUrl ? `<a class="map-popup-btn" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener">Map</a>` : ""}
+            ${item.website ? `<a class="map-popup-btn" href="${escapeHtml(item.website)}" target="_blank" rel="noopener">Website</a>` : ""}
           </div>
         </div>
       `;
@@ -1117,18 +1118,19 @@
 
     async function loadMedicalData() {
       setMedicalDirectoryVisible(false);
-      setStatus("データを読み込んでいます...");
+      setStatus("Loading listings…");
 
       try {
         const payload = await fetchJsonWithTimeout(STATIC_DATA_URL);
-        const rows = normalizePayload(payload);
+        const sourceRows = normalizePayload(payload);
+        const rows = window.JConnectEnglishDirectoryRecord ? sourceRows.map(window.JConnectEnglishDirectoryRecord) : sourceRows;
         const isIntentionallyEmpty = !rows.length && payload?.validation?.intentionally_empty === true;
         if (!rows.length && !isIntentionallyEmpty) {
           throw new Error("Static Medical data unexpectedly contains zero eligible records.");
         }
 
         intentionallyEmpty = isIntentionallyEmpty;
-        rawItems = rows.map(parseItem).filter(item => item.title && item.title !== "名称未設定");
+        rawItems = rows.map(parseItem).filter(item => item.title && item.title !== "Unnamed");
         const hasDirectoryData = rawItems.length > 0;
         setMedicalDirectoryVisible(hasDirectoryData);
         setMedicalEmptyMode(!hasDirectoryData);

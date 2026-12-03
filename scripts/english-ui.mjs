@@ -13,23 +13,26 @@ export function englishScriptUrl(url) {
 }
 
 // Only string literals are replaced. JavaScript expressions, regular expressions and user input remain intact.
-export function localizeScript(source, translate) {
+export function localizeScript(source, translate, translateTemplate) {
   const tree = parse(source, { ecmaVersion: 'latest', allowReturnOutsideFunction: true });
   const edits = [];
-  function visit(node) {
+  function visit(node, parent) {
     if (!node || typeof node !== 'object') return;
     if (node.type === 'Literal' && typeof node.value === 'string') {
       const replacement = translate(englishScriptUrl(node.value));
       if (replacement !== node.value) edits.push([node.start, node.end, JSON.stringify(replacement).replaceAll('<', '\\u003c')]);
+    } else if (node.type === 'TemplateElement' && translateTemplate) {
+      const replacement = translateTemplate(node.value.raw, parent);
+      if (replacement !== node.value.raw) edits.push([node.start, node.end, replacement]);
     } else {
       for (const child of Object.values(node)) {
-        if (Array.isArray(child)) child.forEach(visit);
-        else if (child && typeof child === 'object') visit(child);
+        if (Array.isArray(child)) child.forEach(entry => visit(entry, node));
+        else if (child && typeof child === 'object') visit(child, node);
       }
     }
   }
   visit(tree);
-  for (const [start, end, value] of edits.reverse()) source = source.slice(0, start) + value + source.slice(end);
+  for (const [start, end, value] of edits.sort((a, b) => b[0] - a[0])) source = source.slice(0, start) + value + source.slice(end);
   return source;
 }
 

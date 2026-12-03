@@ -60,7 +60,7 @@
         fetch('/assets/data/search-synonyms.json').then(function (r) { return r.ok ? r.json() : { groups: [] }; }).catch(function () { return { groups: [] }; })
       ]).then(function (res) {
         return {
-          items: (Array.isArray(res[0]) ? res[0] : []).filter(function (i) { return /^\/germany\/ja\/(living|learn-german|events)\/./.test(i.url || ''); }),
+          items: (Array.isArray(res[0]) ? res[0] : []).filter(function (i) { return /^\/germany\/(?:ja|en)\/(living|learn-german|events)\/./.test(i.url || ''); }),
           groups: ((res[1] && res[1].groups) || []).map(function (g) { return g.map(normalize); })
         };
       }).catch(function () { indexPromise = null; return { items: [], groups: [] }; });

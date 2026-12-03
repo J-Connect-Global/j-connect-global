@@ -319,7 +319,8 @@
 <script src="/assets/js/data-sources.js"></script>
   <script src="/assets/js/directory-capabilities.js"></script>
   <script src="/assets/js/leaflet-loader.js"></script>
-  <script>
+  <script data-english-src="/assets/js/english-directory-records.js"></script>
+  <script data-english-localize data-directory-templates>
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const UI = window.JCONNECT_UI;
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
@@ -1181,7 +1182,8 @@ async function setViewMode(mode) {
         setLoadingStatus();
         const json = await fetchJsonWithTimeout(STATIC_DATA_URL);
 
-        const items = DATA_SOURCES.normalizePayload(json);
+        const sourceRows = DATA_SOURCES.normalizePayload(json);
+        const items = window.JConnectEnglishDirectoryRecord ? sourceRows.map(window.JConnectEnglishDirectoryRecord) : sourceRows;
         if (!items.length && json?.validation?.intentionally_empty !== true) {
           throw new Error("Static Shopping data unexpectedly contains zero eligible records.");
         }

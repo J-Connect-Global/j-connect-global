@@ -672,7 +672,7 @@ textarea:focus{
       btn.disabled = false; btn.textContent = 'もう一度はじめから';
       if (!res.ok) { JCAI.status(box, 'error', res.error || '開始できませんでした。'); return; }
       addAi(res.result); suggest(res.result);
-      JCAI.related(document.getElementById('cvRelated'), scenario + ' ドイツ語 フレーズ', { prefix: /^\/germany\/ja\/learn-german\//, limit: 4, title: 'あわせて学びたいドイツ語のページ', extra: [{ title: 'ドイツ語・学びのトップ', url: '/germany/ja/learn-german/', description: 'フレーズ、単語カード、学習ガイドなど' }] });
+      JCAI.related(document.getElementById('cvRelated'), scenario + ' ドイツ語 フレーズ', { prefix: /^\/germany\/(?:ja|en)\/learn-german\//, limit: 4, title: 'あわせて学びたいドイツ語のページ', extra: [{ title: 'ドイツ語・学びのトップ', url: '/germany/ja/learn-german/', description: 'フレーズ、単語カード、学習ガイドなど' }] });
       JCAI.reveal(result);
     });
     JCAI.enterToSend(input, replyForm);

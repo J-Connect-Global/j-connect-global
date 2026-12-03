@@ -325,7 +325,8 @@
   <script src="/assets/js/directory-capabilities.js"></script>
   <script src="/assets/js/data-sources.js"></script>
   <script src="/assets/js/leaflet-loader.js"></script>
-  <script>
+  <script data-english-src="/assets/js/english-directory-records.js"></script>
+  <script data-english-localize data-directory-templates>
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
     const UI = window.JCONNECT_UI;
@@ -1123,7 +1124,8 @@
 
       try {
         const payload = await fetchJsonWithTimeout(STATIC_DATA_URL);
-        const rows = normalizePayload(payload);
+        const sourceRows = normalizePayload(payload);
+        const rows = window.JConnectEnglishDirectoryRecord ? sourceRows.map(window.JConnectEnglishDirectoryRecord) : sourceRows;
         const isIntentionallyEmpty = !rows.length && payload?.validation?.intentionally_empty === true;
         if (!rows.length && !isIntentionallyEmpty) {
           throw new Error("Static Medical data unexpectedly contains zero eligible records.");

@@ -363,9 +363,13 @@ for (const file of textFiles) {
   }
   for (const term of blockedTerms) {
     if (!text.includes(term)) continue;
-    if (rel.startsWith('germany/en/') && ['Chinese', 'Korean', 'Spanish'].includes(term)) {
-      controls ??= navigationText(parse(text));
-      if (!controls.includes(term)) continue;
+    if (['Chinese', 'Korean', 'Spanish'].includes(term)) {
+      // The public English directory also uses these as cuisine labels.
+      if (rel === 'assets/js/english-directory-records.js') continue;
+      if (rel.startsWith('germany/en/')) {
+        controls ??= navigationText(parse(text));
+        if (!controls.includes(term)) continue;
+      }
     }
     problems.push(`Forbidden text found in ${rel}: ${term}`);
   }

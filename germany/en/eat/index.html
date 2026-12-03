@@ -100,7 +100,7 @@
             <a href="/germany/en/about/">About J-Connect</a>
             <a href="/germany/en/community/">Community</a>
             <a href="/germany/ja/living/" class="active" aria-current="location">Everyday life &amp; paperwork</a>
-            <a href="/germany/ja/jobs/">Work &amp; jobs</a>
+            <a href="/germany/en/jobs/">Work &amp; jobs</a>
             <a href="/germany/ja/events/">News &amp; events</a>
             <a href="/germany/ja/learn-german/">Learning German</a>
           </div>
@@ -149,7 +149,7 @@
         <a href="/germany/ja/events/">News &amp; events</a>
         <a href="/germany/ja/learn-german/">Learn German</a>
         <a href="/germany/en/community/">Community</a>
-        <a href="/germany/ja/jobs/">Jobs</a>
+        <a href="/germany/en/jobs/">Jobs</a>
       </nav>
     </div>
   </header>
@@ -294,7 +294,7 @@
           <div class="footer-heading">Categories</div>
           <a href="/germany/en/community/">Community</a>
           <a href="/germany/ja/living/">Everyday life &amp; paperwork</a>
-          <a href="/germany/ja/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
           <a href="/germany/ja/events/">News &amp; events</a>
           <a href="/germany/ja/learn-german/">Learning German</a>
         </div>
@@ -316,7 +316,8 @@
 <script src="/assets/js/data-sources.js"></script>
   <script src="/assets/js/directory-capabilities.js"></script>
   <script src="/assets/js/leaflet-loader.js"></script>
-  <script>
+  <script src="/assets/js/english-directory-records.js"></script>
+  <script data-english-localize="" data-directory-templates="">
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const UI = window.JCONNECT_UI;
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
@@ -332,12 +333,12 @@
     }
 
     const DEFAULT_CATEGORY_MAP = {
-      "ラーメン": ["豚骨","醤油","味噌","つけ麺","油そば","担々麺"],
-      "カフェ": ["喫茶店","コーヒー","ベーカリーカフェ","スイーツ"],
-      "日本食": ["寿司","居酒屋","丼","和食","弁当"],
-      "アジア料理": ["韓国料理","ベトナム料理","中華","タイ料理"],
-      "洋食": ["イタリアン","フレンチ","ハンバーガー","ピザ"],
-      "その他": []
+      "Ramen": ["Tonkotsu","Soy sauce","Miso","Tsukemen","Abura soba","Tantanmen"],
+      "Café": ["Coffee shop","Coffee","Bakery café","Desserts"],
+      "Japanese food": ["Sushi","Izakaya","Rice bowls","Japanese cuisine","Bento"],
+      "Asian cuisine": ["Korean","Vietnamese","Chinese","Thai"],
+      "Western-style food": ["Italian","French","Burgers","Pizza"],
+      "Other": []
     };
 
     const els = {
@@ -385,17 +386,17 @@
     };
 
     const REVIEW_OPTIONS = [
-      { value: "1000", label: "1000件以上" },
-      { value: "500", label: "500件以上" },
-      { value: "100", label: "100件以上" },
-      { value: "50", label: "50件以上" }
+      { value: "1000", label: "1,000 or more" },
+      { value: "500", label: "500 or more" },
+      { value: "100", label: "100 or more" },
+      { value: "50", label: "50 or more" }
     ];
 
     const RATING_OPTIONS = [
-      { value: "4.5", label: "★4.5以上" },
-      { value: "4.0", label: "★4.0以上" },
-      { value: "3.5", label: "★3.5以上" },
-      { value: "3.0", label: "★3.0以上" }
+      { value: "4.5", label: "★4.5 or above" },
+      { value: "4.0", label: "★4.0 or above" },
+      { value: "3.5", label: "★3.5 or above" },
+      { value: "3.0", label: "★3.0 or above" }
     ];
 
     let map = null;
@@ -471,7 +472,7 @@
 
     function formatReviews(value) {
       const n = parseNumber(value);
-      return Number.isFinite(n) ? n.toLocaleString("ja-JP") + "件" : "";
+      return Number.isFinite(n) ? n.toLocaleString("ja-JP") + " reviews" : "";
     }
 
     function preloadCoordinatesFromFields(item) {
@@ -508,11 +509,11 @@ function getLastReviewed(item) {
       if (nameJa && title && nameJa !== title) {
         return {
           title: title,
-          subtitle: `（${nameJa}）`
+          subtitle: `(${nameJa})`
         };
       }
       return {
-        title: nameJa || title || "名称未設定",
+        title: nameJa || title || "Unnamed",
         subtitle: ""
       };
     }
@@ -525,11 +526,11 @@ function getLastReviewed(item) {
 
       if (!hasScore && !hasReviews) return "";
 
-      const scoreText = hasScore ? `★${scoreNumber.toFixed(1)}` : "評価情報なし";
-      const reviewsText = hasReviews ? `${reviewsNumber.toLocaleString("ja-JP")}件` : "";
+      const scoreText = hasScore ? `★${scoreNumber.toFixed(1)}` : "No rating available";
+      const reviewsText = hasReviews ? `${reviewsNumber.toLocaleString("ja-JP")} reviews` : "";
       const ratingLabel = hasReviews
-        ? `${hasScore ? `評価 ${scoreText.replace("★", "")}` : scoreText}、レビュー ${reviewsText}`
-        : (hasScore ? `評価 ${scoreText.replace("★", "")}` : scoreText);
+        ? `${hasScore ? `Rating ${scoreText.replace("★", "")}` : scoreText}, reviews: ${reviewsText}`
+        : (hasScore ? `Rating ${scoreText.replace("★", "")}` : scoreText);
 
       return `
         <div class="card-rating" role="img" aria-label="${escapeHtml(ratingLabel)}">
@@ -540,7 +541,7 @@ function getLastReviewed(item) {
     }
 
     function getCategory1(item) {
-      return getField(item, "category", "category1", "categoryName") || "その他";
+      return getField(item, "category", "category1", "categoryName") || "Other";
     }
 
     function getCategory2(item) {
@@ -550,10 +551,10 @@ function getLastReviewed(item) {
     function normalizeCity(value) {
       const v = normalize(value);
       if (!v) return "";
-      if (["duesseldorf", "dusseldorf", "düsseldorf", "デュッセルドルフ"].includes(v)) return "duesseldorf";
-      if (["frankfurt", "フランクフルト"].includes(v)) return "frankfurt";
-      if (["muenchen", "münchen", "munchen", "ミュンヘン"].includes(v)) return "muenchen";
-      if (["berlin", "ベルリン"].includes(v)) return "berlin";
+      if (["duesseldorf", "dusseldorf", "düsseldorf", "Düsseldorf"].includes(v)) return "duesseldorf";
+      if (["frankfurt", "Frankfurt"].includes(v)) return "frankfurt";
+      if (["muenchen", "münchen", "munchen", "Munich"].includes(v)) return "muenchen";
+      if (["berlin", "Berlin"].includes(v)) return "berlin";
       return v;
     }
 
@@ -623,7 +624,7 @@ function getLastReviewed(item) {
     function renderChipGroup(container, options, stateKey, hideWhenEmpty = true) {
       if (!container) return;
       const available = options.filter(option => option.value);
-      const allOptions = [{ value: "", label: "すべて" }, ...available];
+      const allOptions = [{ value: "", label: "All" }, ...available];
       container.closest(".field")?.classList.toggle("is-empty", hideWhenEmpty && available.length === 0);
       container.innerHTML = allOptions.map(option => {
         const active = filterState[stateKey] === option.value;
@@ -671,7 +672,7 @@ function getLastReviewed(item) {
         const hasLimitation = capabilities.map_view && mapCoverage.available < mapCoverage.total;
         els.mapCoverageNote.hidden = !hasLimitation;
         els.mapCoverageNote.textContent = hasLimitation
-          ? `地図には位置情報を確認できる ${mapCoverage.available} 件 / 全 ${mapCoverage.total} 件を表示します。`
+          ? `Map shows ${mapCoverage.available} of ${mapCoverage.total} listings with coordinates.`
           : "";
       }
       if (!capabilities.map_view && currentView === "map") setViewMode("list");
@@ -740,18 +741,18 @@ function getLastReviewed(item) {
     function renderActiveChips() {
       const chips = [];
       const optionLabel = (options, value) => options.find(option => option.value === value)?.label || value;
-      if (els.keywordInput.value.trim()) chips.push(`キーワード: ${escapeHtml(els.keywordInput.value.trim())}`);
-      if (filterState.region) chips.push(`地域: ${escapeHtml(filterState.region)}`);
-      if (filterState.category) chips.push(`カテゴリ: ${escapeHtml(filterState.category)}`);
-      if (filterState.detailCategory) chips.push(`詳細カテゴリ: ${escapeHtml(filterState.detailCategory)}`);
-      if (filterState.rating) chips.push(`評価: ${escapeHtml(optionLabel(RATING_OPTIONS, filterState.rating))}`);
-      if (filterState.reviews) chips.push(`レビュー数: ${escapeHtml(optionLabel(REVIEW_OPTIONS, filterState.reviews))}`);
-      if (filterState.price) chips.push(`価格: ${escapeHtml(filterState.price)}`);
+      if (els.keywordInput.value.trim()) chips.push(`Keyword: ${escapeHtml(els.keywordInput.value.trim())}`);
+      if (filterState.region) chips.push(`Area: ${escapeHtml(filterState.region)}`);
+      if (filterState.category) chips.push(`Category: ${escapeHtml(filterState.category)}`);
+      if (filterState.detailCategory) chips.push(`Subcategory: ${escapeHtml(filterState.detailCategory)}`);
+      if (filterState.rating) chips.push(`Rating: ${escapeHtml(optionLabel(RATING_OPTIONS, filterState.rating))}`);
+      if (filterState.reviews) chips.push(`Reviews: ${escapeHtml(optionLabel(REVIEW_OPTIONS, filterState.reviews))}`);
+      if (filterState.price) chips.push(`Price: ${escapeHtml(filterState.price)}`);
       els.activeChips.innerHTML = chips.map(c => `<span class="chip">${c}</span>`).join("");
     }
 
     function renderSummary() {
-      els.resultsSummary.textContent = `${filteredItems.length}件を表示中 / 全${rawItems.length}件`;
+      els.resultsSummary.textContent = `${filteredItems.length} of ${rawItems.length} listings`;
     }
 
     function renderDirectoryStatus({ title, body, guidance = [], kind = "not-available", isError = false, showRetry = false, showReset = true }) {
@@ -761,13 +762,13 @@ function getLastReviewed(item) {
       els.statusBox.innerHTML = `
         ${UI.dataStateHtml(isError ? "error" : kind, { title, body })}
         <div class="status-actions">
-          ${showRetry ? `<button class="btn btn-primary" type="button" data-retry-load>再読み込み</button>` : ""}
-          ${showReset ? `<button class="btn btn-secondary" type="button" data-reset-filters>条件をリセット</button>` : ""}
-          <a class="btn btn-secondary" href="/germany/ja/contact/">掲載・修正を相談</a>
+          ${showRetry ? `<button class="btn btn-primary" type="button" data-retry-load>Try again</button>` : ""}
+          ${showReset ? `<button class="btn btn-secondary" type="button" data-reset-filters>Reset filters</button>` : ""}
+          <a class="btn btn-secondary" href="/germany/ja/contact/">Request a listing or correction</a>
         </div>
         ${guidance.length ? `
-          <div class="directory-guidance" aria-label="探し方案内">
-            <div class="directory-guidance-label">探し方案内</div>
+          <div class="directory-guidance" aria-label="Search tips">
+            <div class="directory-guidance-label">Search tips</div>
             <div class="directory-guidance-grid">
               ${guidance.map(item => `<div class="directory-guidance-card">${escapeHtml(item)}</div>`).join("")}
             </div>
@@ -780,11 +781,11 @@ function getLastReviewed(item) {
 
     function renderDirectoryEmptyState(isError = false) {
       renderDirectoryStatus({
-        title: isError ? "飲食店情報を一時的に表示できません" : "現在は飲食店探しの基本ガイドを表示しています",
+        title: isError ? "Restaurant listings are temporarily unavailable" : "Guide to finding restaurants",
         body: isError
-          ? "店舗データを取得できませんでした。時間をおいて再度お試しください。"
-          : "店舗一覧は、公開データが利用できるときに表示されます。営業時間、予約、支払い方法などの確認ポイントをご利用ください。",
-        guidance: ["日本食・アジア食材", "子連れで行きやすいお店", "週末に使えるカフェ・レストラン"],
+          ? "Restaurant listings could not be loaded. Please try again later."
+          : "Restaurant listings appear when public data is available. In the meantime, see what to check about opening hours, bookings and payment.",
+        guidance: ["Japanese and Asian groceries", "Child-friendly places to eat", "Cafés and restaurants for the weekend"],
         isError,
         showRetry: isError
       });
@@ -792,10 +793,10 @@ function getLastReviewed(item) {
 
     function renderFilterEmptyState() {
       renderDirectoryStatus({
-        title: "条件に一致する結果がありません",
-        body: "キーワードや地域、カテゴリを少し広げて再検索してください。",
+        title: "No results match your filters",
+        body: "Try a broader keyword, area or category.",
         kind: "empty",
-        guidance: ["地域をすべてに戻す", "カテゴリを広げる", "キーワードを短くする"]
+        guidance: ["Show all areas", "Broaden the category", "Use a shorter keyword"]
       });
     }
 
@@ -848,25 +849,25 @@ function getLastReviewed(item) {
                 </div>
 
                 <div class="meta-list jc-result-meta">
-                  ${category1 ? `<div class="meta-item"><div class="meta-label">カテゴリ</div><div class="meta-value">${escapeHtml(category1)}</div></div>` : ""}
-                  ${category2 ? `<div class="meta-item"><div class="meta-label">詳細カテゴリ</div><div class="meta-value">${escapeHtml(category2)}</div></div>` : ""}
-                  ${region ? `<div class="meta-item"><div class="meta-label">地域</div><div class="meta-value">${escapeHtml(region)}</div></div>` : ""}
-                  ${addressDiscriminator ? `<div class="meta-item"><div class="meta-label">住所の目印</div><div class="meta-value">${escapeHtml(addressDiscriminator)}</div></div>` : ""}
-                  ${price ? `<div class="meta-item"><div class="meta-label">価格</div><div class="meta-value">${escapeHtml(price)}</div></div>` : ""}
-                  ${scoreText ? `<div class="meta-item"><div class="meta-label">評価</div><div class="meta-value">${escapeHtml(scoreText)}</div></div>` : ""}
-                  ${description && showDescriptionInMeta ? `<div class="meta-item"><div class="meta-label">説明</div><div class="meta-value">${escapeHtml(description)}</div></div>` : ""}
+                  ${category1 ? `<div class="meta-item"><div class="meta-label">Category</div><div class="meta-value">${escapeHtml(category1)}</div></div>` : ""}
+                  ${category2 ? `<div class="meta-item"><div class="meta-label">Subcategory</div><div class="meta-value">${escapeHtml(category2)}</div></div>` : ""}
+                  ${region ? `<div class="meta-item"><div class="meta-label">Area</div><div class="meta-value">${escapeHtml(region)}</div></div>` : ""}
+                  ${addressDiscriminator ? `<div class="meta-item"><div class="meta-label">Address</div><div class="meta-value">${escapeHtml(addressDiscriminator)}</div></div>` : ""}
+                  ${price ? `<div class="meta-item"><div class="meta-label">Price</div><div class="meta-value">${escapeHtml(price)}</div></div>` : ""}
+                  ${scoreText ? `<div class="meta-item"><div class="meta-label">Rating</div><div class="meta-value">${escapeHtml(scoreText)}</div></div>` : ""}
+                  ${description && showDescriptionInMeta ? `<div class="meta-item"><div class="meta-label">Description</div><div class="meta-value">${escapeHtml(description)}</div></div>` : ""}
                 </div>
 
                 ${tags.length ? `<div class="eat-tags">${tags.map(tag => `<span class="eat-tag">${escapeHtml(tag)}</span>`).join("")}</div>` : ""}
 
                 <div class="link-row jc-result-actions">
-                  ${hasDetail ? `<button class="btn btn-secondary" type="button" data-detail>詳細を見る</button>` : ""}
-                  ${website ? `<a class="btn btn-primary" href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">公式サイト</a>` : ""}
-                  ${mapUrl ? `<a class="btn btn-secondary" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener noreferrer">地図を見る</a>` : ""}
+                  ${hasDetail ? `<button class="btn btn-secondary" type="button" data-detail>View details</button>` : ""}
+                  ${website ? `<a class="btn btn-primary" href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">Official website</a>` : ""}
+                  ${mapUrl ? `<a class="btn btn-secondary" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener noreferrer">View map</a>` : ""}
                 </div>
               </div>
 
-              ${detailComment ? `<aside class="list-detail-comment"><span class="detail-comment-label">詳細コメント</span>${escapeHtml(detailComment)}</aside>` : ""}
+              ${detailComment ? `<aside class="list-detail-comment"><span class="detail-comment-label">Additional details</span>${escapeHtml(detailComment)}</aside>` : ""}
             </div>
           </article>
         `;
@@ -930,33 +931,33 @@ function getLastReviewed(item) {
         ${ratingHtml}
 
         <div class="listing-detail-grid">
-          ${detailRow("カテゴリ", category1)}
-          ${detailRow("詳細カテゴリ", category2)}
-          ${detailRow("地域", region)}
-          ${detailRow("価格", price)}
-          ${detailRow("住所", address)}
-          ${detailRow("電話", phone)}
-          ${detailRow("営業時間", hours)}
-          ${detailRow("対応言語", languages)}
+          ${detailRow("Category", category1)}
+          ${detailRow("Subcategory", category2)}
+          ${detailRow("Area", region)}
+          ${detailRow("Price", price)}
+          ${detailRow("Address", address)}
+          ${detailRow("Phone", phone)}
+          ${detailRow("Opening hours", hours)}
+          ${detailRow("Languages available", languages)}
         </div>
 
         ${description ? `
           <section class="listing-detail-section">
-            <h4>説明</h4>
+            <h4>Description</h4>
             <p>${escapeHtml(description)}</p>
           </section>
         ` : ""}
 
         ${detailComment && detailComment !== description ? `
           <section class="listing-detail-section">
-            <h4>詳細コメント</h4>
+            <h4>Additional details</h4>
             <p>${escapeHtml(detailComment)}</p>
           </section>
         ` : ""}
 
         <div class="listing-modal-actions">
-          ${website ? `<a class="btn btn-primary" href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">公式サイト</a>` : ""}
-          ${mapUrl ? `<a class="btn btn-secondary" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener noreferrer">地図を見る</a>` : ""}
+          ${website ? `<a class="btn btn-primary" href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">Official website</a>` : ""}
+          ${mapUrl ? `<a class="btn btn-secondary" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener noreferrer">View map</a>` : ""}
         </div>
       `;
     }
@@ -1054,12 +1055,12 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
         <div class="map-popup">
           <div class="map-popup-title">${escapeHtml(name.title)}</div>
           ${name.subtitle ? `<div class="map-popup-sub">${escapeHtml(name.subtitle)}</div>` : ""}
-          ${score || reviews ? `<div class="map-popup-line">★ ${escapeHtml(score || "-")} ${reviews ? `・ ${escapeHtml(reviews)}` : ""}</div>` : ""}
-          ${price ? `<div class="map-popup-line">価格帯: ${escapeHtml(price)}</div>` : ""}
+          ${score || reviews ? `<div class="map-popup-line">★ ${escapeHtml(score || "-")} ${reviews ? ` ·  ${escapeHtml(reviews)}` : ""}</div>` : ""}
+          ${price ? `<div class="map-popup-line">Price range: ${escapeHtml(price)}</div>` : ""}
           ${address ? `<div class="map-popup-line">${escapeHtml(address)}</div>` : ""}
           <div class="map-popup-actions">
-            ${website ? `<a class="map-popup-btn" href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">公式サイト</a>` : ""}
-            ${mapUrl ? `<a class="map-popup-btn" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener noreferrer">地図を見る</a>` : ""}
+            ${website ? `<a class="map-popup-btn" href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">Official website</a>` : ""}
+            ${mapUrl ? `<a class="map-popup-btn" href="${escapeHtml(mapUrl)}" target="_blank" rel="noopener noreferrer">View map</a>` : ""}
           </div>
         </div>
       `;
@@ -1167,12 +1168,12 @@ async function setViewMode(mode) {
     function setLoadingStatus() {
       els.statusBox.style.display = "block";
       els.statusBox.className = "status-box jc-loading-state";
-      UI.renderDataState(els.statusBox, "loading", { title: "飲食店情報を読み込んでいます" });
-      els.resultsSummary.textContent = "読み込み中...";
+      UI.renderDataState(els.statusBox, "loading", { title: "Loading restaurant listings" });
+      els.resultsSummary.textContent = "Loading…";
     }
 
     function renderDataLoadError() {
-      els.resultsSummary.textContent = "読み込みエラー";
+      els.resultsSummary.textContent = "Could not load listings";
       renderDirectoryEmptyState(true);
     }
 
@@ -1181,7 +1182,8 @@ async function setViewMode(mode) {
         setLoadingStatus();
         const json = await fetchJsonWithTimeout(STATIC_DATA_URL);
 
-        const items = DATA_SOURCES.normalizePayload(json);
+        const sourceRows = DATA_SOURCES.normalizePayload(json);
+        const items = window.JConnectEnglishDirectoryRecord ? sourceRows.map(window.JConnectEnglishDirectoryRecord) : sourceRows;
         if (!items.length && json?.validation?.intentionally_empty !== true) {
           throw new Error("Static Eat data unexpectedly contains zero eligible records.");
         }

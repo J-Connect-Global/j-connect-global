@@ -22,7 +22,7 @@ test('English Community filters and saves by unchanged IDs and searches reviewed
   await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp(expected + '$'));
   const futureCard = page.locator('[data-post-id="' + future.post_id + '"]');
   await expect(futureCard.locator('.card-title')).toHaveText(future.title);
-  await expect(futureCard.locator('.card-link')).toHaveAttribute('href', /\/germany\/ja\/community\/post\/\?id=post-english-live-fixture$/);
+  await expect(futureCard.locator('.card-link')).toHaveAttribute('href', /\/germany\/en\/community\/post\/\?id=post-english-live-fixture$/);
   await page.locator('#communitySearch').fill(title);
   await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
   await card.getByRole('button', {name:'Save post'}).click();
@@ -47,7 +47,7 @@ test('English Community filters and saves by unchanged IDs and searches reviewed
   liveItems = liveItems.map(post => post.post_id === postId ? {...post, title:'更新された原文', body:'新しい本文'} : post);
   await page.reload();
   await expect(card.locator('.card-title')).toHaveText('更新された原文');
-  await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/ja/community/post/\\?id=' + postId + '$'));
+  await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/en/community/post/\\?id=' + postId + '$'));
   await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
 });
 
@@ -61,7 +61,7 @@ test('English Community return links use reviewed public post routes and retain 
     await page.goto('/germany/en/community/' + route + '/?post_id=' + encodeURIComponent(postId));
     await expect(page.locator(link)).toHaveAttribute('href', expected);
     await page.goto('/germany/en/community/' + route + '/?post_id=future-post-fixture');
-    await expect(page.locator(link)).toHaveAttribute('href', '/germany/ja/community/post/?id=future-post-fixture');
+    await expect(page.locator(link)).toHaveAttribute('href', '/germany/en/community/post/?id=future-post-fixture');
   }
 });
 

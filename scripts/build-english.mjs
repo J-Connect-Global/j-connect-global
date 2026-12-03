@@ -2,14 +2,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse, serialize } from 'parse5';
+import { directoryTemplate } from './english-directory-templates.mjs';
 import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
+import { localizeListingScript } from './english-jobs.mjs';
 import { buildEnglishScripts, englishScriptUrl, localizeScript } from './english-ui.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const catalogDir = path.join(root, 'content/english');
 const origin = 'https://j-connect-global.com';
 const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
-const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text']);
+const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-learn-template']);
 const shared = readCatalog('shared');
 const routes = new Set();
 
@@ -68,6 +70,29 @@ function render(source, catalog, missing, home) {
   function visit(node, live = false) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
     if (node.tagName === 'script') {
+      if (attr('data-english-job-list')) {
+        const data = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/jobs/jobs.json'), 'utf8'));
+        const jobs = {};
+        for (const row of data.items || []) {
+          if (!/^[\w-]+$/.test(row.id) || !routes.has('/germany/ja/jobs/' + row.id + '/')) continue;
+          jobs[row.id] = readCatalog('jobs/' + row.id);
+        }
+        const js = node.childNodes[0];
+        js.value = 'const reviewedVacancies = ' + JSON.stringify(jobs).replaceAll('<','\\u003c') + ';\n' +
+          localizeListingScript(js.value, s => s === 'ja-JP' ? 'en-GB' : translate(englishUrl(s)), readCatalog('../english-ui/job-list-fragments'));
+        return;
+      }
+      if (attr('data-english-community-form')) {
+        const protectedData = new Set(['SUBCATEGORY_OPTIONS','CATEGORY_ICONS','COMMUNITY_LOCATION_CONFIG','POST_TYPES','SUBCATEGORIES']);
+        const unchangedLogic = new Set(['getDisplayCategoryRaw','normalizeExplicitPostType','knownPostType','inferPostType','knownSubcategory','inferSubcategory','isFree','isUrgent','isJapaneseOk','getSubmissionCity','updateRegionFromCity']);
+        const protectedValues = new Set(['ドイツ','オンライン','その他','質問','すべて','レッスン','レッスン 教えます']);
+        const js = node.childNodes[0];
+        js.value = localizeListingScript(js.value, s => protectedValues.has(s) ? s : s === 'ja-JP' ? 'en-GB' : translate(englishUrl(s)),
+          readCatalog('../english-ui/community-post-fragments'), n =>
+            n.type === 'VariableDeclarator' && protectedData.has(n.id.name) ||
+            n.type === 'FunctionDeclaration' && unchangedLogic.has(n.id.name));
+        return;
+      }
       if (attr('data-edition-search')) {
         const script = node.childNodes[0];
         script.value = englishSearchScript(script.value, englishUrl);
@@ -75,7 +100,8 @@ function render(source, catalog, missing, home) {
       }
       if (attr('data-english-localize')) {
         const script = node.childNodes[0];
-        script.value = localizeScript(script.value, value => translate(englishUrl(value)));
+        script.value = localizeScript(script.value, value => translate(englishUrl(value)),
+          attr('data-directory-templates') ? directoryTemplate : undefined);
         return;
       }
       const alternative = attr('data-english-src');
@@ -129,6 +155,28 @@ function render(source, catalog, missing, home) {
     for (const child of node.childNodes || []) visit(child, live);
   }
   visit(tree);
+  // Japanese prose often has no spaces around inline links and emphasis.
+  // Join their translated word boundaries without altering punctuation or markup.
+  const inline = new Set(['a', 'strong', 'em', 'b', 'i']);
+  const word = /[\p{Script=Latin}\p{Nd}]/u;
+  function spaceInlineWords(node) {
+    let previous;
+    function scan(child) {
+      if (child.nodeName === '#text' && child.value) {
+        if (previous && word.test(previous.value.slice(-1)) && word.test(child.value[0])) {
+          child.value = ' ' + child.value;
+        }
+        previous = child;
+      } else if (inline.has(child.tagName)) {
+        child.childNodes.forEach(scan);
+      } else {
+        previous = undefined;
+      }
+    }
+    if (['p', 'li', 'td', 'th', 'figcaption', 'dt', 'dd'].includes(node.tagName)) node.childNodes.forEach(scan);
+    for (const child of node.childNodes || []) spaceInlineWords(child);
+  }
+  spaceInlineWords(tree);
   let html = serialize(tree);
   if (communityLinks) {
     const data = JSON.stringify(communityEditionLinks(communityListing)).replaceAll('<', '\\u003c');

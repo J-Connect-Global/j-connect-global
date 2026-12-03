@@ -4934,24 +4934,24 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-03",
       "next_review_due": "2026-12-15"
     },
-    "title": "ドイツで「砂糖入り飲料税」導入へ｜2027年7月から、コーラや甘いジュースに1リットル26〜32セント",
+    "title": "ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定",
     "category": "暮らし・買い物",
-    "summary": "ドイツ政府は2026年10月14日、砂糖を加えた飲み物に課税する法案をまとめました。100ミリリットルあたり5グラム以上の砂糖を含む飲み物が対象で、2027年7月1日からの導入を目指します。税額の2段階、対象になる飲み物とならない飲み物、税収の使い道、今後の手続きを整理します。",
+    "summary": "連邦議会は2026年11月27日、砂糖を加えた飲料への課税を可決しました。開始予定は2028年1月1日。100mlあたりの糖類が5g、7g、9gに達するごとに税額が変わります。対象商品と家計への影響を紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-03",
     "tags": [
       "砂糖入り飲料税",
       "砂糖税",
       "清涼飲料",
       "健康保険",
       "税金",
-      "2027年",
+      "2028年",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-03",
     "related_articles": [
       "health-insurance-zusatzbeitrag-2027",
       "germany-inflation-september-2026",
@@ -4959,24 +4959,24 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2027-07-01 導入予定（連邦議会の議決が必要）",
-    "official_url": "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html",
+    "event_date": "2028-01-01 導入予定",
+    "official_url": "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018",
     "official_sources": [
       {
-        "title": "連邦財務省：砂糖入り飲料税の法案を閣議決定（2026年10月14日）",
-        "url": "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html"
-      },
-      {
-        "title": "連邦政府：閣議で砂糖入り飲料への課税",
+        "title": "連邦政府：砂糖入り飲料税の対象と開始日（2026年11月27日）",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018"
       },
       {
-        "title": "連邦議会：砂糖税の計画の詳細",
-        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1185020"
+        "title": "連邦議会：2027年予算関連法案の可決内容",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-zweite-lesung-1232354"
       },
       {
-        "title": "連邦議会調査局：英国などの砂糖入り飲料税",
-        "url": "https://www.bundestag.de/resource/blob/1161518/WD-4-012-26-WD-8-014-26.pdf"
+        "title": "連邦議会資料21/9408：税率と適用除外の条文",
+        "url": "https://dserver.bundestag.de/btd/21/094/2109408.pdf"
+      },
+      {
+        "title": "連邦財務省：10月14日の当初案",
+        "url": "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html"
       }
     ],
     "image": "/assets/img/events/sugar-drink-tax-germany-2027.webp",

@@ -425,7 +425,7 @@
       return { role: 'ai', local: true, text: "Upload a photo or PDF of the letter for an explanation in Japanese of what it means, any deadlines and what to do next. Cover your name and address first.", tool: "/germany/en/tools/letter-explainer/", follow: ["What should I do if I receive a payment reminder (Mahnung)?", "What happens if I ignore a letter from a public authority?"] };
     }
     if (q === "I’d like to practise German") {
-      return { role: 'ai', local: true, text: "Practise a call with a doctor’s office, a public authority or your landlord. The AI gives feedback on your wording and can read it aloud. For vocabulary and phrases, explore Learning German.", tool: "/germany/en/tools/conversation/", sources: [{ title: "Learn German with J-Connect", url: '/germany/ja/learn-german/' }], follow: ["What German phrases are useful at a medical appointment?"] };
+      return { role: 'ai', local: true, text: "Practise a call with a doctor’s office, a public authority or your landlord. The AI gives feedback on your wording and can read it aloud. For vocabulary and phrases, explore Learning German.", tool: "/germany/en/tools/conversation/", sources: [{ title: "Learn German with J-Connect", url: "/germany/en/learn-german/" }], follow: ["What German phrases are useful at a medical appointment?"] };
     }
     return null;
   }

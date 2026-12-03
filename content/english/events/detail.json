@@ -1,0 +1,22 @@
+{
+  "イベント詳細 | ニュース・イベント | J-Connect Germany": "Event details | News and events | J-Connect Germany",
+  "イベントカードから開く動的なイベント詳細ページです。": "Dates, location and further information for the event you selected.",
+  "イベント情報を読み込んでいます": "Loading event details",
+  "指定されたイベントIDの内容を確認しています。": "Looking up the selected event.",
+  "イベント一覧へ戻る": "Back to events",
+  "イベントIDが指定されていません": "No event selected",
+  "イベントが見つかりませんでした": "Event not found",
+  "イベントカードまたはイベント一覧から詳細ページを開いてください。": "Choose an event from the events list to see its details.",
+  "指定されたIDのイベントを確認できませんでした。掲載が終了したか、URLが変更された可能性があります。": "We could not find this event. The listing may have ended or its address may have changed.",
+  "イベント詳細": "Event details",
+  "イベント情報の詳細を確認してください。": "Check the details for this event.",
+  "日付": "Date",
+  "都市": "City",
+  "場所": "Location",
+  "公開日": "Published",
+  "本文": "About this event",
+  "日付・場所・公式情報を確認してから参加してください。": "Check the date, venue and official information before attending.",
+  "アクセスメモ": "Getting there",
+  "公式・参考リンク": "Official information and further reading",
+  "公式情報を確認": "Visit the official website"
+}

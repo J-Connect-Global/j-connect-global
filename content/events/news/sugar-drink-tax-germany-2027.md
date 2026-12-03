@@ -3,133 +3,94 @@ slug: "sugar-drink-tax-germany-2027"
 id: "N027"
 content_type: "news"
 category: "暮らし・買い物"
-title: "ドイツで「砂糖入り飲料税」導入へ｜2027年7月から、コーラや甘いジュースに1リットル26〜32セント"
-summary: "ドイツ政府は2026年10月14日、砂糖を加えた飲み物に課税する法案をまとめました。100ミリリットルあたり5グラム以上の砂糖を含む飲み物が対象で、2027年7月1日からの導入を目指します。税額の2段階、対象になる飲み物とならない飲み物、税収の使い道、今後の手続きを整理します。"
+title: "ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定"
+summary: "連邦議会は2026年11月27日、砂糖を加えた飲料への課税を可決しました。開始予定は2028年1月1日。100mlあたりの糖類が5g、7g、9gに達するごとに税額が変わります。対象商品と家計への影響を紹介します。"
 official_sources:
-  - title: "連邦財務省：砂糖入り飲料税の法案を閣議決定（2026年10月14日）"
-    url: "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html"
-  - title: "連邦政府：閣議で砂糖入り飲料への課税"
+  - title: "連邦政府：砂糖入り飲料税の対象と開始日（2026年11月27日）"
     url: "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018"
-  - title: "連邦議会：砂糖税の計画の詳細"
-    url: "https://www.bundestag.de/presse/hib/kurzmeldungen-1185020"
-  - title: "連邦議会調査局：英国などの砂糖入り飲料税"
-    url: "https://www.bundestag.de/resource/blob/1161518/WD-4-012-26-WD-8-014-26.pdf"
+  - title: "連邦議会：2027年予算関連法案の可決内容"
+    url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-zweite-lesung-1232354"
+  - title: "連邦議会資料21/9408：税率と適用除外の条文"
+    url: "https://dserver.bundestag.de/btd/21/094/2109408.pdf"
+  - title: "連邦財務省：10月14日の当初案"
+    url: "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html"
 related_articles: ["health-insurance-zusatzbeitrag-2027", "germany-inflation-september-2026", "germany-january-2027-changes"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
-event_date: "2027-07-01 導入予定（連邦議会の議決が必要）"
+event_date: "2028-01-01 導入予定"
 next_review: "2026-12-15"
-tags: ["砂糖入り飲料税", "砂糖税", "清涼飲料", "健康保険", "税金", "2027年", "ドイツ生活"]
+tags: ["砂糖入り飲料税", "砂糖税", "清涼飲料", "健康保険", "税金", "2028年", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
-last_verified: "2026-10-29"
+updated_at: "2026-12-03"
+last_verified: "2026-12-03"
 canonical_url: "/germany/ja/events/news/sugar-drink-tax-germany-2027/"
-official_url: "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html"
+official_url: "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018"
 image: "/assets/img/events/sugar-drink-tax-germany-2027.webp"
 image_alt: "冷たい炭酸飲料と砂糖を並べたテーブル"
 image_caption: "AI生成の編集イメージ。冷たい炭酸飲料と砂糖を並べたテーブル。"
 image_credit: "J-Connect"
 ---
 
-# ドイツで「砂糖入り飲料税」導入へ｜2027年7月から、コーラや甘いジュースに1リットル26〜32セント
+# ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定
 
-ドイツ政府は2026年10月14日、砂糖を加えた清涼飲料に税金をかける法案をまとめました。連邦議会で可決されれば、2027年7月1日から導入される予定です。
+連邦議会は2026年11月27日、砂糖を加えた飲料への課税を可決しました。開始予定は2028年1月1日。100mlあたりの糖類が5g、7g、9gに達するごとに税額が変わります。対象商品と家計への影響を紹介します。
 
-このニュースでは、ドイツで暮らす方に向けて、どんな飲み物にいくらの税金がかかるのか、対象にならない飲み物は何か、税収は何に使われるのか、そして今後の手続きを整理します。スーパーで飲み物を選ぶときの参考になるはずです。
+## 議会で何が変わったのか
 
-## 何が決まったのか
+連邦議会は11月27日、2027年予算関連法案の一部として砂糖入り飲料税（Zuckergetränkesteuer）を可決しました。10月の当初案では2027年7月に2段階の税率で始める予定でしたが、議会が可決した内容では2028年1月1日から3段階になります。
 
-連邦財務省によると、連邦政府は2026年10月14日、砂糖入り飲料税（Zuckergetränkesteuer）の法案を閣議で取りまとめました。法案は、与党の会派が連邦議会に提出する形で進められます（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。
+## 砂糖の量ごとの税額
 
-税金がかかるのは、**100ミリリットルあたり5グラム以上の砂糖**を含む飲み物です。砂糖の量によって、税額は2段階に分かれます（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。
+砂糖を加えた対象飲料は、栄養成分表示の糖類の合計を基準に判定します。シロップや濃縮液には、飲める状態に希釈したときの基準が適用されます。
 
-| 砂糖の量（100mlあたり） | 税額（1リットルあたり） |
+| 糖類（100mlあたり） | 税額（1リットルあたり） |
 | --- | --- |
-| 5グラム以上、8グラム未満 | 26セント |
-| 8グラム以上 | 32セント |
+| 5g未満 | 課税なし |
+| 5g以上、7g未満 | 25セント |
+| 7g以上、9g未満 | 30セント |
+| 9g以上 | 35セント |
 
-たとえば、砂糖が100mlあたり8グラム以上入った1.5リットルのボトルなら、税額は約48セントになる計算です。
-
-連邦議会で法案が可決されれば、この税は**2027年7月1日**から導入される予定です（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。
+たとえば糖類が100mlあたり8gのコーラ1.5リットルなら税額は45セントです。9g以上で同じ容量なら52.5セントになります。これは税額の例です。商品の販売価格はメーカー・流通・小売が決めるため、店頭で同じ額だけ値上がりするとは限りません。
 
 :::article-info
-**砂糖入り飲料税：砂糖の量で2段階**
+**1.5リットルの飲料で比べる**
 
-100mlあたりの砂糖の量と、1リットルあたりの税額（法案）
+- 糖類6g／100mlの場合：1.5 × 25セント ＝ 37.5セント
+- 糖類8g／100mlの場合：1.5 × 30セント ＝ 45セント
+- 糖類10g／100mlの場合：1.5 × 35セント ＝ 52.5セント
 
-- **5g未満** — 課税なし
-- **5g以上〜8g未満** — 26セント ／ （1リットルあたり）
-- **8g以上** — 32セント ／ （1リットルあたり）
-- 例：8g以上の1.5リットルなら約48セント。2027年7月1日導入予定（議決が必要）。出典：連邦財務省
-
-整理：J-Connect。連邦財務省の発表に基づく（2026年10月29日参照）。
+出典：連邦議会資料21/9408。対象飲料の税額をJ-Connectが計算。税込み店頭価格の予測ではありません。
 :::
 
 ![清涼飲料のボトルが並ぶ売り場のイメージ](/assets/images/events/sugar-drink-tax-germany-2027-scene-20261202.webp "AI生成の編集イメージ。清涼飲料のボトルが並ぶ売り場のイメージ。")
 
-## 対象になる飲み物、ならない飲み物
+## コーラ、アイスティー、果汁飲料は対象？
 
-連邦財務省によると、対象になるのは、砂糖を加えた次のような飲み物です（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。
+砂糖を加え、糖類が基準に達した炭酸飲料、アイスティー、エナジードリンク、フルーツネクターなどが対象です。飲料用の加糖シロップや濃縮液も含まれます。
 
-- コーラやオレンジ味などの炭酸飲料（レモネード）
-- 砂糖を加えたフルーツの炭酸割り（Fruchtschorle）
-- アイスティー
-- エナジードリンク
-- 砂糖を加えたネクターや、ジュースの濃縮液
-- 飲み物を作るための砂糖入りのシロップや濃縮液
+牛乳、オーツ麦・米の飲料、無加糖の果汁・野菜ジュース、これを炭酸水で割った無加糖のショーレなどは対象外です。砂糖の代わりに甘味料を使った飲料も対象外です。独立した小規模メーカーには、年間の対象飲料の製造量が7万リットル以下などの条件を満たす場合に免除があります。
 
-一方、次のものは対象になりません（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。
+## 店頭で何を確認すればよい？
 
-- **甘味料で甘くした飲み物**（砂糖を使わない「ゼロ」「ライト」の飲み物など）
-- **牛乳、オーツ麦や米の飲み物**
-- **果汁100％や野菜100％のジュース**
+栄養成分表示の「davon Zucker」は糖類の合計です。加糖の有無は原材料一覧で確認してください。果汁100％のジュースのように、糖類が多くても加糖飲料税の対象外となる商品があります。家族で飲み物を比べるときは、税額だけでなく糖類と飲む量の両方を確認できます。
 
-また、年間の生産量が7万リットル以下の小さな独立した製造者は、対象から外す特例も考えられています（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。
+[ドイツの水道水と飲み物の選び方](/germany/ja/events/columns/germany-tap-water-drinkable/)
 
-:::article-info
-**対象になる飲み物・ならない飲み物**
+## 税収と健康保険への影響
 
-砂糖を「加えた」飲み物が対象（法案）
+連邦議会の資料は年約11億ユーロの税収を見込み、医療基金への連邦補助金の削減幅を当初案より小さくする財源に充てるとしています。個人の健康保険料が同じ額だけ下がる制度ではありません。
 
-- **対象になる** — ● コーラなどの炭酸飲料 ／ ● 砂糖入りフルーツの炭酸割り ／ ● アイスティー ／ ● エナジードリンク ／ ● 砂糖入りネクター・濃縮液 ／ ● 砂糖入りシロップ
-- **対象にならない** — ○ 甘味料の飲み物（ゼロ・ライト） ／ ○ 牛乳 ／ ○ オーツ麦・米の飲み物 ／ ○ 果汁100％・野菜100％ジュース ／ ○ 小規模な製造者（年7万L以下）※検討中
+[ドイツの健康保険の追加保険料](/germany/ja/events/news/health-insurance-zusatzbeitrag-2027/)
 
-出典：連邦財務省 2026年10月14日（2026年10月29日参照）
+## 公式資料（2026年12月3日確認）
 
-整理：J-Connect。連邦財務省の発表に基づく（2026年10月29日参照）。
-:::
+- [連邦政府：砂糖入り飲料税の対象と開始日（2026年11月27日）](https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018)
+- [連邦議会：2027年予算関連法案の可決内容](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-zweite-lesung-1232354)
+- [連邦議会資料21/9408：税率と適用除外の条文](https://dserver.bundestag.de/btd/21/094/2109408.pdf)
+- [連邦財務省：10月14日の当初案](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)
 
-## 税金を払うのは誰？　値段はどうなる？
-
-連邦財務省によると、税金を納めるのは、ほかの消費税と同じように、**製造者や卸売業者**です（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。買い物をする私たちが直接税金を払うわけではありませんが、税金の分が店頭の値段に上乗せされる可能性は十分にあります。
-
-イギリスなど、すでに砂糖入り飲料に課税している国もあります。連邦議会調査局は、イギリスなどの制度をまとめた資料を出しています（[連邦議会調査局](https://www.bundestag.de/resource/blob/1161518/WD-4-012-26-WD-8-014-26.pdf)）。砂糖の量で税額が変わる仕組みのため、ドイツでも、課税を避けたり税額を下げたりするために、砂糖の量を見直す商品が出てくるかもしれません。
-
-## 税収は、健康保険のために
-
-この税には、健康保険の財政を支えるという目的もあります。連邦財務省によると、税収は公的医療保険の保険料を安定させるために使われる予定です。政府の専門委員会は、税収を年間約4億5,000万ユーロと見込んでいました（[連邦財務省](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)）。
-
-2027年の健康保険の追加保険料については「[【2027年】ドイツの健康保険料は上がる？](/germany/ja/events/news/health-insurance-zusatzbeitrag-2027/)」で紹介しています。
-
-## まだ決定ではない：今後の流れ
-
-大切なのは、今回まとまったのは**法案**で、まだ法律として決まったわけではないという点です。今後、連邦議会で審議され、可決されれば2027年7月1日から導入されます。審議の中で、税額や対象の範囲が変わる可能性もあります。
-
-## 暮らしの中でできること
-
-1. **ラベルの「Zucker」を見る**：飲み物の栄養成分表示には、100mlあたりの糖類（Zucker）の量が書かれています。5グラムと8グラムが、税金の目安です。
-2. **水や無糖のお茶を選ぶ**：ドイツの水道水は基本的にそのまま飲めます。「[ドイツの水道水はそのまま飲める？](/germany/ja/events/columns/germany-tap-water-drinkable/)」もあわせてどうぞ。
-3. **子どもの飲み物を見直すきっかけに**：甘いジュースや炭酸飲料は、砂糖の量が多いものが少なくありません。税金の話題を、家族で飲み物を見直すきっかけにしてみてもよいでしょう。
-
-## 参考情報（2026年10月29日参照）
-
-- [連邦財務省：砂糖入り飲料税の法案を閣議決定（2026年10月14日）](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html)
-- [連邦政府：閣議で砂糖入り飲料への課税](https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018)
-- [連邦議会：砂糖税の計画の詳細](https://www.bundestag.de/presse/hib/kurzmeldungen-1185020)
-- [連邦議会調査局：英国などの砂糖入り飲料税](https://www.bundestag.de/resource/blob/1161518/WD-4-012-26-WD-8-014-26.pdf)
-
-本記事は2026年10月29日時点の公開情報をもとにしています。法案は連邦議会で審議中で、内容は変わる可能性があります。
+本記事は2026年12月3日に連邦議会の可決内容を確認して更新しました。開始日・税率を示す箇所は10月の当初案から更新しています。

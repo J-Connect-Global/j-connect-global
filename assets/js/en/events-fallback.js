@@ -1,0 +1,61 @@
+(function (window) {
+  window.JCONNECT_FALLBACK_EVENTS = [
+    {
+      id: "japan-day-duesseldorf",
+      slug: "japan-day-duesseldorf",
+      detail_url: "/germany/en/events/japan-day-duesseldorf/",
+      title: "Japan Day in Düsseldorf: a first-time visitor’s guide",
+      summary: "A first-time visitor’s guide to the Japanese cultural festival along the Rhine.",
+      date: "Varies by year",
+      event_date: "Varies by year",
+      location: "Around the Rhine promenade in Düsseldorf",
+      city: "Düsseldorf",
+      category: "Japanese cultural events",
+      tags: "Japanese culture,Families,NRW",
+      description: "Find out about busy times, getting there, what to bring and visiting with children.",
+      body: "Japan Day is a large festival with stalls, stage performances, cultural displays and fireworks. Travel early, use public transport and agree on a meeting point in advance.",
+      access_notes: "Take public transport from Düsseldorf Hauptbahnhof to the city centre. At busy times, consider getting off one stop early and walking.",
+      official_url: "",
+      published_at: "2026-06-12",
+      updated_at: "2026-06-12"
+    },
+    {
+      id: "cologne-flea-market",
+      slug: "cologne-flea-market",
+      detail_url: "/germany/en/events/cologne-flea-market/",
+      title: "A guide to flea markets in Cologne",
+      summary: "Browse Cologne’s markets for household goods or make them part of a weekend walk.",
+      date: "Varies by venue",
+      event_date: "Varies by venue",
+      location: "Various venues in and around Cologne",
+      city: "Köln",
+      category: "Days out",
+      tags: "Markets,Weekends,Cologne",
+      description: "How to prepare cash, plan a morning visit and look for furniture and tableware.",
+      body: "German flea markets are good places to look for household goods, used books, dishes and small furniture. Negotiate politely and think about how you will take purchases home.",
+      access_notes: "Dates vary by venue. Check the organiser’s information before setting off.",
+      official_url: "",
+      published_at: "2026-06-12",
+      updated_at: "2026-06-12"
+    },
+    {
+      id: "bonn-japanese-film-festival",
+      slug: "bonn-japanese-film-festival",
+      detail_url: "/germany/en/events/bonn-japanese-film-festival/",
+      title: "Finding Japanese and international film events around Bonn",
+      summary: "Ticketing, screening languages and directions for Japanese and international films in Germany.",
+      date: "Varies by screening programme",
+      event_date: "Varies by screening programme",
+      location: "Cinemas and cultural venues around Bonn",
+      city: "Bonn",
+      category: "Film and culture",
+      tags: "Film,Japanese culture,Bonn",
+      description: "What to check about Japanese audio, subtitles and post-screening events.",
+      body: "Check the spoken and subtitle languages before choosing a screening. Smaller venues have limited seats, so booking early is worthwhile.",
+      access_notes: "Walk or take a tram from Bonn Hauptbahnhof. Plan your journey home before an evening screening.",
+      official_url: "",
+      published_at: "2026-06-12",
+      updated_at: "2026-06-12"
+    }
+  ];
+})(window);

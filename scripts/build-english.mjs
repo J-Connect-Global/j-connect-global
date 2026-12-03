@@ -133,6 +133,20 @@ function render(source, catalog, missing, home) {
     }
     if (node.nodeName === '#text') node.value = copy(node.value);
     const isSwitch = attr('data-edition') !== undefined;
+    if (attr('data-learn-article-card') || attr('data-resource-article-card')) {
+      const english = [];
+      for (const name of ['data-title', 'data-summary', 'data-category']) {
+        const field = attr(name);
+        if (field) {
+          field.value = copy(field.value);
+          english.push(field.value);
+        }
+      }
+      const tags = attr('data-tags');
+      if (tags) english.push(...tags.value.split(/\s+/).map(tag => catalog[tag] ?? shared[tag] ?? tag));
+      const search = attr('data-search');
+      if (search) search.value += ' ' + english.join(' ');
+    }
     if (attr('data-conversation-id') && attr('data-source') && attr('data-search')) {
       const source = attr('data-source');
       const search = attr('data-search');

@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'acorn';
+import { buildEnglishDecks, learningLabel, learningTemplate } from './english-learning.mjs';
 
 const root = new URL('../', import.meta.url);
 const assets = JSON.parse(fs.readFileSync(new URL('content/english-ui/scripts.json', root), 'utf8'));
@@ -22,7 +23,7 @@ export function localizeScript(source, translate, translateTemplate) {
       const replacement = translate(englishScriptUrl(node.value));
       if (replacement !== node.value) edits.push([node.start, node.end, JSON.stringify(replacement).replaceAll('<', '\\u003c')]);
     } else if (node.type === 'TemplateElement' && translateTemplate) {
-      const replacement = translateTemplate(node.value.raw, parent);
+      const replacement = translateTemplate(node.value.raw, parent, node);
       if (replacement !== node.value.raw) edits.push([node.start, node.end, replacement]);
     } else {
       for (const child of Object.values(node)) {
@@ -39,12 +40,14 @@ export function localizeScript(source, translate, translateTemplate) {
 export function buildEnglishScripts(output, rewriteUrl, inventory = false) {
   const missing = new Set();
   for (const name of assets) {
+    const learning = /^learn-german(?:\.js|-original-tools\.js|-flashcards(?:-[a-z]+)?\.js)$/.test(name);
     const source = fs.readFileSync(new URL('assets/js/' + name, root), 'utf8');
     const result = localizeScript(source, value => {
+      if (learning && learningLabel(value) !== undefined) return learningLabel(value);
       if (Object.hasOwn(labels, value)) return labels[value];
       if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(value)) missing.add(value);
       return rewriteUrl(value);
-    });
+    }, learning ? learningTemplate : undefined);
     if (!inventory && !missing.size) {
       const file = path.join(output, 'assets/js/en', name);
       fs.mkdirSync(path.dirname(file), {recursive: true});
@@ -53,4 +56,5 @@ export function buildEnglishScripts(output, rewriteUrl, inventory = false) {
   }
   if (inventory) return [...missing];
   if (missing.size) throw new Error('Untranslated script labels: ' + JSON.stringify([...missing]));
+  buildEnglishDecks(output);
 }

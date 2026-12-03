@@ -33,7 +33,8 @@ export default defineConfig({
     },
     url: baseURL,
     reuseExistingServer: !process.env.CI,
-    timeout: 15_000
+    // The server prepares the complete bilingual Pages artifact before listening.
+    timeout: 120_000
   },
   projects: [
     {

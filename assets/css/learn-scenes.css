@@ -59,3 +59,15 @@
   .scene-photo small { right: 2px; bottom: 2px; font-size: .65rem; }
   .scene-level { padding: 6px 12px; }
 }
+
+/* Entry point for the shared conversation library. */
+.scene-conversation-banner { display: grid; grid-template-columns: minmax(160px, 30%) minmax(0, 1fr); align-items: stretch; background: var(--color-surface); }
+.scene-conversation-banner .scene-photo { aspect-ratio: auto; min-height: 146px; }
+.scene-conversation-banner .scene-photo img { position: absolute; inset: 0; }
+.scene-conversation-banner .scene-copy { padding: 18px 22px; align-self: center; }
+.scene-conversation-banner .scene-primary { margin-top: 12px; padding: 8px 18px; }
+@media (max-width: 759px) {
+  .scene-conversation-banner { grid-template-columns: 35% minmax(0, 1fr); }
+  .scene-conversation-banner .scene-copy { padding: 12px; }
+  .scene-conversation-banner .scene-primary { margin-top: 8px; padding: 7px 10px; font-size: .79rem; }
+}

@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
-import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { SITEMAP_EXCLUSIONS, validateProductionSeo } from "./validate-production-seo.mjs";
+import { publishEnglishEdition } from "./english-edition-release.mjs";
 
 const ORIGIN = "https://j-connect-global.com";
 
@@ -172,6 +173,53 @@ try {
   ]), "utf8");
   result = await validateProductionSeo({ siteDir });
   assert.ok(result.errors.some((error) => error.includes("sitemap lastmod must be 2026-07-15") && error.includes(jobUrl)));
+
+  // Verify the gated all-route English publication against a complete fixture.
+  const jaEntries = [
+    { loc: germanyUrl, lastmod: "2026-07-30" },
+    { loc: staticUrl, lastmod: "2026-07-01" },
+    { loc: jobUrl, lastmod: "2026-07-15" }
+  ];
+  const originalSitemap = sitemap(jaEntries);
+  await writeFile(path.join(siteDir, "sitemap.xml"), originalSitemap, "utf8");
+  const catalogDir = path.join(siteDir, 'catalogues');
+  await mkdir(catalogDir, { recursive: true });
+  assert.deepEqual(publishEnglishEdition({ siteDir, catalogDir, enabled: false }), { enabled: false });
+  assert.throws(() => publishEnglishEdition({ siteDir, catalogDir, enabled: true }), /4 untranslated route/);
+  assert.equal(await readFile(path.join(siteDir, 'sitemap.xml'), 'utf8'), originalSitemap);
+
+  for (const route of ['/germany/ja/', '/germany/ja/in-sitemap/', job.detail_url, '/germany/ja/unlisted/']) {
+    const en = route.replace('/ja/', '/en/');
+    await writePage(siteDir, en, indexedPage(ORIGIN + en, 'noindex, follow').replace('lang="ja"', 'lang="en"'));
+    const key = route.slice('/germany/ja/'.length).replace(/\/$/, '') || 'index';
+    const file = path.join(catalogDir, key + '.json');
+    await mkdir(path.dirname(file), { recursive: true });
+    await writeFile(file, '{}', 'utf8');
+  }
+  const duplicateRobots = indexedPage(staticUrl.replace('/ja/', '/en/'), 'noindex, follow').replace('lang="ja"', 'lang="en"');
+  await writePage(siteDir, '/germany/en/in-sitemap/', duplicateRobots.replace('</head>', '<meta name="robots" content="noindex, follow"></head>'));
+  assert.throws(() => publishEnglishEdition({ siteDir, catalogDir, enabled: true }), /exactly one robots tag/);
+  assert.equal(await readFile(path.join(siteDir, 'sitemap.xml'), 'utf8'), originalSitemap);
+  await writePage(siteDir, '/germany/en/in-sitemap/', duplicateRobots);
+  const excludedEnglish = indexedPage(unlistedUrl.replace('/ja/', '/en/'), 'noindex, follow').replace('lang="ja"', 'lang="en"');
+  await writePage(siteDir, '/germany/en/unlisted/', excludedEnglish.replace('noindex, follow', 'follow'));
+  assert.throws(() => publishEnglishEdition({ siteDir, catalogDir, enabled: true }), /must explicitly remain noindex/);
+  assert.equal(await readFile(path.join(siteDir, 'sitemap.xml'), 'utf8'), originalSitemap);
+  await writePage(siteDir, '/germany/en/unlisted/', excludedEnglish);
+  assert.deepEqual(publishEnglishEdition({ siteDir, catalogDir, enabled: true }), { enabled: true, routes: 4, indexed: 3 });
+  result = await validateProductionSeo({ siteDir });
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.indexable_pages, 6);
+  assert.match(await readFile(path.join(siteDir, 'index.html'), 'utf8'), /<a href="\/germany\/en\/">/);
+  const releasedSitemap = await readFile(path.join(siteDir, 'sitemap.xml'), 'utf8');
+  assert.ok(!releasedSitemap.includes('/germany/en/unlisted/'));
+  assert.ok((await readFile(path.join(siteDir, 'germany/en/unlisted/index.html'), 'utf8')).includes('noindex, follow'));
+
+  // If a translated sitemap page loses reciprocity or is removed, release validation fails.
+  const englishStatic = path.join(siteDir, 'germany/en/in-sitemap/index.html');
+  await writeFile(englishStatic, indexedPage(staticUrl.replace('/ja/', '/en/')).replace('lang="ja"', 'lang="en"'), 'utf8');
+  result = await validateProductionSeo({ siteDir });
+  assert.ok(result.errors.some((error) => error.includes('reciprocal hreflang is incomplete')));
 } finally {
   SITEMAP_EXCLUSIONS.clear();
   for (const [canonical, reason] of originalExclusions) SITEMAP_EXCLUSIONS.set(canonical, reason);

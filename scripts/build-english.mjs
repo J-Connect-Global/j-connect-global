@@ -1,0 +1,337 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parse, serialize } from 'parse5';
+import { directoryTemplate } from './english-directory-templates.mjs';
+import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
+import { localizeListingScript } from './english-jobs.mjs';
+import { buildEnglishScripts, englishScriptUrl, localizeScript } from './english-ui.mjs';
+import { buildEnglishIllustrations, checkEnglishIllustrations, englishIllustrationUrl } from './english-illustrations.mjs';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const catalogDir = path.join(root, 'content/english');
+const origin = 'https://j-connect-global.com';
+const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
+const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-learn-template']);
+const shared = readCatalog('shared');
+const routes = new Set();
+
+function readCatalog(name) {
+  return JSON.parse(fs.readFileSync(path.join(catalogDir, name + '.json'), 'utf8'));
+}
+
+function walk(dir) {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    const file = path.join(dir, entry.name);
+    return entry.isDirectory() ? walk(file) : [file];
+  });
+}
+
+function englishUrl(value) {
+  if (!value.startsWith('/') && !value.startsWith(origin + '/')) return value;
+  const url = new URL(value, origin);
+  if (url.origin !== origin || !routes.has(url.pathname)) return value;
+  url.pathname = url.pathname.replace('/germany/ja/', '/germany/en/');
+  return value.startsWith('/') ? url.pathname + url.search + url.hash : url.href;
+}
+
+function render(source, catalog, missing, home) {
+  const listingLabels = {};
+  let communityLinks = false;
+  let communityListing = false;
+  const tree = parse(source);
+  function translate(text) {
+    const key = text.trim();
+    if (key === '）') return text.replace('）', '.');
+    if (key === '）。') return text.replace('）。', '.');
+    if (key === '。') return text.replace('。', '.');
+    if (key === '、') return text.replace('、', ', ');
+    if (!japanese.test(key)) return text;
+    let result = catalog[key] ?? shared[key];
+    if (!result) {
+      const match = key.match(/^(.+?)( \| J-Connect Germany| のイメージ)$/);
+      if (match && catalog[match[1]]) {
+        result = catalog[match[1]] + (match[2].startsWith(' |') ? match[2] : ' — cover image');
+      }
+    }
+    if (!result) {
+      missing.add(key);
+      return text;
+    }
+    return text.replace(key, () => result);
+  }
+
+  function schema(value, key) {
+    if (typeof value === 'string') return key === 'inLanguage' && value === 'ja' ? 'en' : translate(englishUrl(value));
+    if (Array.isArray(value)) return value.map(item => schema(item));
+    if (value && typeof value === 'object') {
+      return Object.fromEntries(Object.entries(value).map(([field, item]) => [field, schema(item, field)]));
+    }
+    return value;
+  }
+
+  function visit(node, live = false) {
+    const attr = name => node.attrs?.find(entry => entry.name === name);
+    if (node.tagName === 'script') {
+      if (attr('data-english-job-list')) {
+        const data = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/jobs/jobs.json'), 'utf8'));
+        const jobs = {};
+        for (const row of data.items || []) {
+          if (!/^[\w-]+$/.test(row.id) || !routes.has('/germany/ja/jobs/' + row.id + '/')) continue;
+          jobs[row.id] = readCatalog('jobs/' + row.id);
+        }
+        const js = node.childNodes[0];
+        js.value = 'const reviewedVacancies = ' + JSON.stringify(jobs).replaceAll('<','\\u003c') + ';\n' +
+          localizeListingScript(js.value, s => s === 'ja-JP' ? 'en-GB' : translate(englishUrl(s)), readCatalog('../english-ui/job-list-fragments'));
+        return;
+      }
+      if (attr('data-english-community-form')) {
+        const protectedData = new Set(['SUBCATEGORY_OPTIONS','CATEGORY_ICONS','COMMUNITY_LOCATION_CONFIG','POST_TYPES','SUBCATEGORIES']);
+        const unchangedLogic = new Set(['getDisplayCategoryRaw','normalizeExplicitPostType','knownPostType','inferPostType','knownSubcategory','inferSubcategory','isFree','isUrgent','isJapaneseOk','getSubmissionCity','updateRegionFromCity']);
+        const protectedValues = new Set(['ドイツ','オンライン','その他','質問','すべて','レッスン','レッスン 教えます']);
+        const js = node.childNodes[0];
+        js.value = localizeListingScript(js.value, s => protectedValues.has(s) ? s : s === 'ja-JP' ? 'en-GB' : translate(englishUrl(s)),
+          readCatalog('../english-ui/community-post-fragments'), n =>
+            n.type === 'VariableDeclarator' && protectedData.has(n.id.name) ||
+            n.type === 'FunctionDeclaration' && unchangedLogic.has(n.id.name));
+        return;
+      }
+      if (attr('data-edition-search')) {
+        const script = node.childNodes[0];
+        script.value = englishSearchScript(script.value, englishUrl);
+        return;
+      }
+      if (attr('data-english-localize')) {
+        const script = node.childNodes[0];
+        script.value = localizeScript(script.value, value => translate(englishUrl(value)),
+          attr('data-directory-templates') ? directoryTemplate : undefined);
+        return;
+      }
+      const alternative = attr('data-english-src');
+      if (alternative) {
+        alternative.name = 'src';
+        node.childNodes = [];
+        return;
+      }
+      const src = attr('src');
+      if (src) {
+        if (src.value === '/assets/js/community-edition-links.js') {
+          communityLinks = true;
+          communityListing = Boolean(attr('data-community-listing'));
+        }
+        src.value = englishScriptUrl(src.value);
+      }
+      if (attr('type')?.value === 'application/ld+json') {
+        const text = node.childNodes[0];
+        text.value = JSON.stringify(schema(JSON.parse(text.value))).replaceAll('<', '\\u003c');
+      }
+      return;
+    }
+    if (node.tagName === 'style') return;
+    live ||= ['homeCommunityMini', 'homeCommunityCards', 'homeJobsMini', 'homeJobsCards'].includes(attr('id')?.value);
+    function copy(value) {
+      const translated = translate(value);
+      if (live && translated !== value) listingLabels[value.trim()] = translated.trim();
+      return translated;
+    }
+    if (node.nodeName === '#text') node.value = copy(node.value);
+    const isSwitch = attr('data-edition') !== undefined;
+    if (attr('data-learn-article-card') || attr('data-resource-article-card')) {
+      const english = [];
+      for (const name of ['data-title', 'data-summary', 'data-category']) {
+        const field = attr(name);
+        if (field) {
+          field.value = copy(field.value);
+          english.push(field.value);
+        }
+      }
+      const tags = attr('data-tags');
+      if (tags) english.push(...tags.value.split(/\s+/).map(tag => catalog[tag] ?? shared[tag] ?? tag));
+      const search = attr('data-search');
+      if (search) search.value += ' ' + english.join(' ');
+    }
+    if (attr('data-conversation-id') && attr('data-source') && attr('data-search')) {
+      const source = attr('data-source');
+      const search = attr('data-search');
+      if (routes.has(source.value)) {
+        const key = source.value.slice('/germany/ja/'.length, -1);
+        const passages = {...catalog, ...readCatalog(key)};
+        // Replace rather than duplicate the Japanese search text. The English
+        // library indexes German and reviewed English without inflating the
+        // initial HTML shell with every original and translated sentence.
+        let words = ' ' + search.value + ' ';
+        for (const [original, translation] of Object.entries(passages).sort((a, b) => b[0].length - a[0].length)) {
+          if (japanese.test(original)) words = words.replaceAll(' ' + original + ' ', ' ' + translation + ' ');
+        }
+        search.value = words.trim();
+        source.value = englishUrl(source.value);
+      }
+    }
+    for (const item of node.attrs || []) {
+      if (attributes.has(item.name)) item.value = copy(item.value);
+      if (item.name === 'data-icon' && catalog[item.value]) item.value = copy(item.value);
+      if (['href', 'action', 'data-share-url'].includes(item.name) && !isSwitch && !attr('hreflang')) item.value = englishUrl(item.value);
+      if (['href', 'src'].includes(item.name)) item.value = englishIllustrationUrl(item.value);
+      if (item.name === 'srcset') item.value = item.value.replace(/[^,\s]+\.svg\b/g, englishIllustrationUrl);
+      if (node.tagName === 'html' && item.name === 'lang') item.value = 'en';
+      if (node.tagName === 'meta' && item.name === 'content') {
+        if (attr('property')?.value === 'og:locale') item.value = 'en_GB';
+        else if (attr('name')?.value === 'robots') item.value = 'noindex,follow';
+        else if (attr('http-equiv')?.value.toLowerCase() === 'refresh') {
+          item.value = item.value.replace(/(\burl\s*=\s*)(\/[^\s]+)$/i, (_, prefix, url) => prefix + englishUrl(url));
+        } else item.value = translate(englishUrl(item.value));
+      }
+    }
+    if (isSwitch) {
+      attr('href').value = attr('href').value.replace('/germany/en/', '/germany/ja/');
+      attr('lang').value = 'ja';
+      node.childNodes[0].value = '日本語';
+      return;
+    }
+    for (const child of node.childNodes || []) visit(child, live);
+  }
+  visit(tree);
+  // Japanese prose often has no spaces around inline links and emphasis.
+  // Join their translated word boundaries without altering punctuation or markup.
+  const inline = new Set(['a', 'strong', 'em', 'b', 'i']);
+  const word = /[\p{Script=Latin}\p{Nd}]/u;
+  function spaceInlineWords(node) {
+    let previous;
+    function scan(child) {
+      if (child.nodeName === '#text' && child.value) {
+        const last = previous?.value.slice(-1);
+        const first = child.value[0];
+        if (last && ((word.test(last) && (word.test(first) || first === '(')) || (/[.!?,;:)]/.test(last) && /\p{Script=Latin}/u.test(first)))) {
+          child.value = ' ' + child.value;
+        }
+        previous = child;
+      } else if (inline.has(child.tagName)) {
+        child.childNodes.forEach(scan);
+      } else {
+        previous = undefined;
+      }
+    }
+    if (['p', 'li', 'td', 'th', 'figcaption', 'dt', 'dd'].includes(node.tagName)) node.childNodes.forEach(scan);
+    for (const child of node.childNodes || []) spaceInlineWords(child);
+  }
+  spaceInlineWords(tree);
+  let html = serialize(tree);
+  if (communityLinks) {
+    const data = JSON.stringify(communityEditionLinks(communityListing)).replaceAll('<', '\\u003c');
+    html = html.replace('</head>', () => `<script type="application/json" id="community-edition-links">${data}</script>\n</head>`);
+  }
+  if (home) {
+    Object.assign(listingLabels, readCatalog('../english-ui/home-listing-states'));
+    const data = JSON.stringify({labels: listingLabels, routes: [...routes]}).replaceAll('<', '\\u003c');
+    html = html.replace('</body>', () => `<script type="application/json" id="edition-listing-labels">${data}</script>\n<script src="/assets/js/english-home-listings.js" defer></script>\n</body>`);
+  }
+  if (routes.has('/germany/ja/search/')) {
+    html = html.replace('</body>', '<script src="/assets/js/english-search-form.js"></script>\n</body>');
+  }
+  return html + '\n';
+}
+
+const catalogs = walk(catalogDir).filter(f => f.endsWith('.json') && f !== path.join(catalogDir, 'shared.json'));
+for (const file of catalogs) {
+  const slug = path.relative(catalogDir, file).split(path.sep).join('/').slice(0, -5);
+  routes.add('/germany/ja/' + (slug === 'index' ? '' : slug + '/'));
+}
+
+function communityEditionLinks(listing = false) {
+  const snapshot = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/community/posts.json'), 'utf8'));
+  const posts = Object.fromEntries((snapshot.items || []).flatMap(post => {
+    const id = String(post.post_id || post.id || '');
+    const detail = '/germany/ja/community/posts/' + encodeURIComponent(id) + '/';
+    return id && post.detail_url === detail && routes.has(detail) ? [[id, englishUrl(detail)]] : [];
+  }));
+  const reviewed = listing ? Object.fromEntries((snapshot.items || []).flatMap(post => {
+    const id = String(post.post_id || post.id || '');
+    if (!Object.hasOwn(posts, id)) return [];
+    const catalogue = readCatalog('community/posts/' + id);
+    const fields = Object.fromEntries(['title', 'body', 'price'].flatMap(field => {
+      const source = post[field];
+      return source && catalogue[source] ? [[field, {source, english: catalogue[source]}]] : [];
+    }));
+    fields.snapshot = Object.fromEntries(['price', 'category1', 'category2', 'country', 'region', 'city', 'status', 'last_modified_at'].map(field => [field, String(post[field] ?? '')]));
+    return [[id, fields]];
+  })) : {};
+  return {
+    posts,
+    labels: {...readCatalog('../english-ui/community-taxonomy'), ...(listing ? readCatalog('../english-ui/community-listing') : {})},
+    ...(listing ? {reviewed} : {}),
+    lookup: routes.has('/germany/ja/community/post/') ? '/germany/en/community/post/' : '',
+    manage: routes.has('/germany/ja/community/manage/')
+  };
+}
+
+// These pages take their layout from the listing hub. Pair each generated record by its own URL.
+export function buildEnglishDetails(siteDir, outputPaths) {
+  for (const relative of outputPaths) {
+    const route = '/' + relative.replace(/index\.html$/, '');
+    const file = path.join(siteDir, relative);
+    let source = fs.readFileSync(file, 'utf8');
+    source = source.replace(/\s*<a class="edition-link"[^>]*>[^<]*<\/a>/g, '');
+    if (routes.has(route)) {
+      const url = englishUrl(route);
+      source = source.replace('<div class="header-actions">', `<div class="header-actions"><a class="edition-link" data-edition href="${url}" lang="en">English</a>`);
+      if (!source.includes('/assets/js/edition-link.js')) {
+        source = source.replace('</head>', '<link rel="stylesheet" href="/assets/css/edition-link.css"><script defer src="/assets/js/edition-link.js"></script></head>');
+      }
+      const missing = new Set();
+      const html = render(source, readCatalog(route.slice('/germany/ja/'.length, -1)), missing, false);
+      if (missing.size) throw new Error(route + ': untranslated public detail content: ' + JSON.stringify([...missing]));
+      const dest = path.join(siteDir, url, 'index.html');
+      fs.mkdirSync(path.dirname(dest), {recursive: true});
+      fs.writeFileSync(dest, html);
+    }
+    fs.writeFileSync(file, source);
+  }
+  buildEnglishSearchIndex(siteDir, englishUrl);
+}
+
+function main() {
+  // Inventory is also usable against the final Pages artifact, including generated detail routes.
+  const inventory = process.argv.includes('--inventory');
+  const fullCoverage = process.argv.includes('--check-coverage');
+  if (!inventory && !fullCoverage && !process.argv.includes('--missing')) {
+    buildEnglishScripts(root, englishUrl);
+    buildEnglishIllustrations();
+  }
+  const sourceRoot = process.argv.includes('--site-dir')
+    ? path.resolve(process.argv[process.argv.indexOf('--site-dir') + 1]) : root;
+  const expected = walk(path.join(sourceRoot, 'germany/ja')).filter(file => file.endsWith('/index.html'))
+    .map(file => '/' + path.relative(sourceRoot, path.dirname(file)).split(path.sep).join('/') + '/');
+  if (fullCoverage) {
+    const absent = expected.filter(route => !routes.has(route) || !fs.existsSync(path.join(sourceRoot, englishUrl(route), 'index.html')));
+    console.log(`English route coverage: ${expected.length - absent.length}/${expected.length}`);
+    if (absent.length) {
+      console.error(absent.join('\n'));
+      process.exitCode = 1;
+    }
+    checkEnglishIllustrations(sourceRoot);
+  }
+  for (const route of expected.filter(route => inventory || routes.has(route))) {
+    const key = route.slice('/germany/ja/'.length, -1) || 'index';
+    const missing = new Set();
+    const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
+    const result = render(source, routes.has(route) ? readCatalog(key) : {}, missing, key === 'index');
+    if (inventory) {
+      console.log(JSON.stringify({key, missing: [...missing]}));
+      continue;
+    }
+    if (missing.size) {
+      if (process.argv.includes('--missing')) console.log(JSON.stringify({key, missing: [...missing]}));
+      else console.error(key + ': ' + missing.size + ' untranslated passages. Run with --missing to inspect.');
+      process.exitCode = 1;
+      continue;
+    }
+    const dest = path.join(sourceRoot, route.replace('/ja/', '/en/'), 'index.html');
+    if (!process.argv.includes('--missing') && !fullCoverage) {
+      fs.mkdirSync(path.dirname(dest), {recursive: true});
+      fs.writeFileSync(dest, result);
+    }
+  }
+  if (!inventory && !fullCoverage && !process.argv.includes('--missing')) buildEnglishSearchIndex(sourceRoot, englishUrl);
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

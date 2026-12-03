@@ -1,0 +1,171 @@
+{
+  "run": 46999236024,
+  "artifact": 15759789850,
+  "artifact_sha256": "7cf030beb48e6382cc3e9e9e0087664029ec59f9280fea7f476712c648158ca1",
+  "source_main": "d7e42b9e7fbaace507897eaef5cc020e651b3315",
+  "pages": [
+    {
+      "key": "community/posts/post_61853d2d-7545-4459-b666-eff428feb32b",
+      "draft_sha256": "b30d2164d41aba0a94dcb1366e6fa8bad1f84fd8f3b719c32bc954f7ca4332ee",
+      "passages": 29,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Existing translated catalogue checked against the Japanese listing; retained without reimporting the draft."
+    },
+    {
+      "key": "events",
+      "draft_sha256": "9dac65722909a6f85a74d7ca80694370587e105786b776f8a387218f8f93db13",
+      "passages": 668,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/columns/germany-tap-water-drinkable",
+      "draft_sha256": "8dba1f934f36912be8c9e8b5019aa1307d68654e99c0b297b69e6b571cdcc569",
+      "passages": 116,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "jobs/accounting-staff-munich",
+      "draft_sha256": "0068728c96ab2a1f062f7809755202b19d63cd4b11fab17b4e107a0d0899ab8c",
+      "passages": 34,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
+    },
+    {
+      "key": "jobs/d",
+      "draft_sha256": "900e385e9547c6015665145128cd6771e291777d5eab6bf0f43fcb821dcaef01",
+      "passages": 27,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Existing translated catalogue checked against the Japanese listing; retained without reimporting the draft."
+    },
+    {
+      "key": "learn-german/b1-daily-life-german-route",
+      "draft_sha256": "be37ee44c28147323de2485c42e5207f74fa57563cfc4b2c747baad03e77f47b",
+      "passages": 63,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
+    },
+    {
+      "key": "learn-german/hellotalk-language-exchange-guide",
+      "draft_sha256": "4036a6d9627e66d0b6cb91bf5fb8632734f2401a264ec017497c1c7676d47a8f",
+      "passages": 255,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "learn-german/telephone-phrases",
+      "draft_sha256": "3f10f969e5732db1b0f0a59219ad5324ead07324d7a5d43b4d0db15ea127d59a",
+      "passages": 256,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/bank-account-germany",
+      "draft_sha256": "c49afac74d69eec964a27cf962a1b47d914ba9f3862a52fa662fcfaeebe40cd6",
+      "passages": 253,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/egypt-travel-guide",
+      "draft_sha256": "a7de9eebb04ffd099bcdc4ab33edc8d0fed2121846f571efc078bcb15f968940",
+      "passages": 164,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/germany-supermarket-frozen-food",
+      "draft_sha256": "62038aede7c9eb7b68a9440c05401b3abd081c371a4af2d2906195f0e8e5248d",
+      "passages": 146,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/germany-therme-spa-guide",
+      "draft_sha256": "4c997845681ed8ce30e0f4c0b91665256446de770a825801299c768afb7d7a84",
+      "passages": 228,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/germany-visa-types-japanese",
+      "draft_sha256": "163171b5cfa6d4a9c16f848777380c00803b9d34a5a1b6ace4873d38b9d61853",
+      "passages": 212,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/hamburg-weekend-trip",
+      "draft_sha256": "e9f3bd7340c813415ea0d33c1dbff755ff934b530027000e60cdd1280ecfc983",
+      "passages": 64,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
+    },
+    {
+      "key": "living/namibia-travel-guide",
+      "draft_sha256": "d5d0fe7710219c95273cde8b028fdd2a10a9fb180a1eb228a5e4d8a435df4c2d",
+      "passages": 163,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/newborn-items-checklist-germany",
+      "draft_sha256": "b4885736e16748b3020a82033fcee1967e9205888742ec1897afda0a65308c61",
+      "passages": 146,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/returning-to-japan-checklist",
+      "draft_sha256": "d51c7fa10a9759065f3de1017760528b3036cfa32b25590e809800c07948c87c",
+      "passages": 154,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/routes/money",
+      "draft_sha256": "9a70848d3423eb7cd8ae7ecb959a1c69e6cae8262c6b4bb260ba8ea63a5462de",
+      "passages": 30,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/werkstudent-student-jobs-germany",
+      "draft_sha256": "e36509bc614d640e3c139b38ffc30af2ef448f1d5de1624c722d9a61018a5514",
+      "passages": 160,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/working-holiday-germany",
+      "draft_sha256": "4e4a9ccfeb8807491c37d8f5e888418f32be9bdbec1234cb2e2bf69f6111304a",
+      "passages": 180,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "news",
+      "draft_sha256": "1ea75271a8660d3a827f7870e116bb47ac2e47ab3511a70f3cbf1b55b2970d8f",
+      "passages": 5,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "tools/conversation",
+      "draft_sha256": "01922242ced0365f298d2f07997033974cf041cceedea0344fb89618e61e6178",
+      "passages": 50,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "tools/letter-explainer",
+      "draft_sha256": "fca79a6588647874be8c573035a20c2343334da74b6a5a9e1d1151436bb449e0",
+      "passages": 83,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    }
+  ]
+}

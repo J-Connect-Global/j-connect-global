@@ -94,15 +94,16 @@
     banner.setAttribute("aria-labelledby", "cookie-consent-title");
     banner.setAttribute("aria-describedby", "cookie-consent-description");
 
+    const english = document.documentElement.lang === "en";
     banner.innerHTML = `
       <div class="cookie-inner">
         <div class="cookie-text">
-          <h2 class="cookie-title" id="cookie-consent-title">Cookie設定</h2>
-          <p id="cookie-consent-description">このサイトでは、閲覧状況や記事カードの表示・クリック、本文の到達度を集計し、サイトを改善するためにCookieを使用しています。</p>
+          <h2 class="cookie-title" id="cookie-consent-title">${english ? 'Cookie preferences' : 'Cookie設定'}</h2>
+          <p id="cookie-consent-description">${english ? 'With your permission, we use cookies to measure page visits, article card views and clicks, and how far readers scroll. This helps us improve J-Connect.' : 'このサイトでは、閲覧状況や記事カードの表示・クリック、本文の到達度を集計し、サイトを改善するためにCookieを使用しています。'}</p>
         </div>
-        <div class="cookie-actions" role="group" aria-label="Cookieの選択">
-          <button id="cookie-accept" type="button">同意する</button>
-          <button id="cookie-decline" type="button">拒否する</button>
+        <div class="cookie-actions" role="group" aria-label="${english ? 'Cookie choices' : 'Cookieの選択'}">
+          <button id="cookie-accept" type="button">${english ? 'Accept' : '同意する'}</button>
+          <button id="cookie-decline" type="button">${english ? 'Decline' : '拒否する'}</button>
         </div>
       </div>
     `;

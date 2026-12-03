@@ -258,6 +258,8 @@
       border-top-color:var(--color-border, #263a52);
     }
   </style>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
 <!-- LAYOUT:ja-header:start -->
@@ -269,6 +271,7 @@
       <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
+      <a class="edition-link" data-edition href="/germany/en/jobs/detail/" lang="en">English</a>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
         <summary class="header-category-trigger" aria-label="サイトメニュー">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -338,7 +341,7 @@
 <main id="main-content" tabindex="-1" class="jobs-detail-shell">
   <article class="jobs-detail-card" id="jobDetail">
     <div class="jc-status">
-      <strong>求人詳細について</strong>
+      <h1>求人詳細について</h1>
       <span>公開中の求人は、求人一覧から詳細を開いて確認できます。</span>
       <div class="jobs-detail-actions">
         <a class="jc-button is-primary" href="/germany/ja/jobs/">求人一覧を見る</a>
@@ -391,7 +394,7 @@
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
 <script src="/assets/js/jobs-shared.js"></script>
-<script>
+<script data-english-src="/assets/js/english-job-lookup.js">
 (function(){
   const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
   const JOBS_SHARED = window.JCONNECT_JOBS_SHARED;

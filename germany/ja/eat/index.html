@@ -77,6 +77,8 @@
 })();
 </script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://j-connect-global.com/germany/ja/"},{"@type":"ListItem","position":2,"name":"生活・手続き","item":"https://j-connect-global.com/germany/ja/living/"},{"@type":"ListItem","position":3,"name":"ドイツの日本食・レストラン","item":"https://j-connect-global.com/germany/ja/eat/"}]}</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
   <!-- LAYOUT:ja-header:start -->
@@ -88,6 +90,7 @@
         <span class="brand-region" lang="en">GERMANY</span>
       </a>
       <div class="header-actions">
+        <a class="edition-link" data-edition href="/germany/en/eat/" lang="en">English</a>
         <details class="header-category header-category-menu" aria-label="カテゴリ選択">
           <summary class="header-category-trigger" aria-label="サイトメニュー">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -315,7 +318,8 @@
 <script src="/assets/js/data-sources.js"></script>
   <script src="/assets/js/directory-capabilities.js"></script>
   <script src="/assets/js/leaflet-loader.js"></script>
-  <script>
+  <script data-english-src="/assets/js/english-directory-records.js"></script>
+  <script data-english-localize data-directory-templates>
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const UI = window.JCONNECT_UI;
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
@@ -1180,7 +1184,8 @@ async function setViewMode(mode) {
         setLoadingStatus();
         const json = await fetchJsonWithTimeout(STATIC_DATA_URL);
 
-        const items = DATA_SOURCES.normalizePayload(json);
+        const sourceRows = DATA_SOURCES.normalizePayload(json);
+        const items = window.JConnectEnglishDirectoryRecord ? sourceRows.map(window.JConnectEnglishDirectoryRecord) : sourceRows;
         if (!items.length && json?.validation?.intentionally_empty !== true) {
           throw new Error("Static Eat data unexpectedly contains zero eligible records.");
         }

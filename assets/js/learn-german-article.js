@@ -33,10 +33,9 @@
       input.value = String(speed);
       input.setAttribute('aria-label', '再生速度');
       const value = document.createElement('output');
-      value.textContent = `${speed.toFixed(1)}倍`;
       function update() {
         input.value = String(speed);
-        value.textContent = `${speed.toFixed(1)}倍`;
+        value.textContent = speed.toFixed(1) + '倍';
         input.setAttribute('aria-valuetext', value.textContent);
       }
       update();
@@ -84,7 +83,7 @@
     function button(label, symbol, iconOnly = false) {
       const control = document.createElement('button');
       control.type = 'button';
-      control.lang = 'ja';
+      control.lang = document.documentElement.lang;
       control.className = `learn-action${iconOnly ? ' learn-action--icon' : ''}`;
       control.setAttribute('aria-label', label);
       control.title = label;
@@ -374,7 +373,7 @@
     article.querySelectorAll('[data-learn-mail]').forEach(template => {
       const lines = [...template.querySelectorAll('.article-quote-line')].map(line => line.textContent);
       const preceding = template.previousElementSibling;
-      const subject = preceding?.textContent?.match(/^(?:件名[：:]|Betreff[：:])\s*(.+)$/u)?.[1];
+      const subject = preceding?.textContent?.match(/^(?:件名|Betreff|Subject)[：:]\s*(.+)$/u)?.[1];
       const text = `${subject ? `Betreff: ${subject}\n\n` : ''}${lines.join('\n')}`;
       const actions = document.createElement('div');
       actions.className = 'learn-inline-actions';

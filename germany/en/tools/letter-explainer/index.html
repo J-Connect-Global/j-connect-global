@@ -1,0 +1,1017 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script data-jconnect-theme-init="">
+  (function () {
+    try {
+      var saved = localStorage.getItem('jconnect-theme');
+      var theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.style.colorScheme = 'light';
+    }
+  })();
+  </script>
+<script src="/assets/js/site-identity.js"></script>
+<title>Understand German letters in Japanese with AI | J-Connect Germany</title>
+  <meta name="description" content="Upload a photo or PDF of a German letter from a public office, tax office, insurer or landlord. Get a Japanese explanation of deadlines, amounts and next steps, plus a draft reply. Free, no registration required.">
+  <meta name="theme-color" content="#f7f3ee">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://j-connect-global.com/germany/en/tools/letter-explainer/">
+  <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/tools/letter-explainer/">
+  <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/tools/letter-explainer/">
+  <meta property="og:title" content="Understand German letters in Japanese with AI | J-Connect Germany">
+  <meta property="og:description" content="Upload a photo or PDF of a German letter from a public office, tax office, insurer or landlord. Get a Japanese explanation of deadlines, amounts and next steps, plus a draft reply. Free, no registration required.">
+  <meta property="og:url" content="https://j-connect-global.com/germany/en/tools/letter-explainer/">
+  <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Connect Germany">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Understand German letters in Japanese with AI | J-Connect Germany">
+  <meta name="twitter:description" content="Upload a photo or PDF of a German letter from a public office, tax office, insurer or landlord. Get a Japanese explanation of deadlines, amounts and next steps, plus a draft reply. Free, no registration required.">
+  <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
+
+
+<link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+<link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">
+  <link rel="stylesheet" href="/assets/css/jc-ai-tools.css?v=20261116d">
+<style>
+/* Page-specific styles. Shared site styles live in the common site stylesheet. */
+:root{
+  --red:#e8002d;
+  --orange:#0067c9;
+  --yellow:#8eb6e5;
+  --teal:#00b4a6;
+  --blue:#2f6df5;
+  --purple:#7c3aed;
+  --accent-blue:#0067c9;
+  --cream:#f4f8fc;
+  --paper:#ffffff;
+  --ink:#1a1014;
+  --muted:#6b5e68;
+  --border:#ede5e0;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(26,16,20,.08);
+  --radius-xl:10px;
+  --radius-lg:9px;
+  --radius-md:16px;
+  --max:1180px;
+}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:26px 18px 60px}
+
+.hero,.content{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}
+
+.hero-main,.hero-side,.panel{
+      background:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);
+      border:1px solid var(--border);border-radius:var(--radius-xl);box-shadow:var(--shadow)
+    }
+
+.hero-main,.hero-side,.panel{padding:28px}
+
+.eyebrow{
+      display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:#fff;
+      border:1px solid var(--border);font-size:13px;color:var(--muted);margin-bottom:18px
+    }
+
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.03em;margin:0 0 16px}
+
+.lead{font-size:18px;color:#433841}
+
+.quick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px}
+
+.mini{background:#fff;border:1px solid var(--border);border-radius:18px;padding:16px}
+
+.form-wrap{margin-top:24px}
+
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+.field{display:flex;flex-direction:column;gap:8px}
+
+.field.full{grid-column:1/-1}
+
+label{font-size:14px;font-weight:700}
+
+.input,select,textarea{
+      width:100%;padding:14px 15px;border-radius:16px;border:1px solid var(--border);
+      background:#fff;font:inherit;color:var(--ink)
+    }
+
+textarea{min-height:180px;resize:vertical}
+
+.submit{
+      margin-top:16px;display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;
+      border:none;border-radius:999px;background:linear-gradient(90deg,var(--red),var(--orange));
+      color:#fff;font-weight:800;font:inherit;cursor:pointer
+    }
+
+.submit[disabled]{opacity:.7;cursor:not-allowed}
+
+.panel h2{margin:0 0 12px;font-size:28px}
+
+.panel h3{margin:20px 0 8px;font-size:20px}
+
+.panel p,.panel li{color:#314f70}
+
+.list{padding-left:20px;margin:0}
+
+.note{font-size:13px;color:var(--muted)}
+
+.status-box{
+      display:none;
+      margin-top:16px;
+      padding:14px 16px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background:#fff;
+      font-size:14px
+    }
+
+.status-box.show{display:block}
+
+.status-success{border-color:#cfe9d8;background:#f4fbf6;color:#1d5c33}
+
+.status-error{border-color:#f3d0d6;background:#f8fbff;color:#9d2235}
+
+.footer{max-width:var(--max);margin:0 auto 32px;padding:0 18px}
+
+@media (max-width:960px){
+.hero,.content,.form-grid,.quick-grid{grid-template-columns:1fr}
+}
+
+/* PR3 static/support polish: align support pages with the Community visual system. */
+.wrap{max-width:1120px;padding:24px 16px 56px}
+
+.hero,
+.content{gap:16px}
+
+.hero-main,
+.hero-side,
+.panel,
+.mini{
+  background:rgba(255,255,255,.94);
+  border-color:var(--line);
+  border-radius:9px;
+  box-shadow:0 8px 18px rgba(30,58,95,.06);
+}
+
+.hero-main{box-shadow:0 10px 24px rgba(30,58,95,.07)}
+
+.eyebrow{
+  color:var(--site-navy);
+  border-color:var(--line);
+  background:var(--site-blue-soft);
+  font-weight:900;
+}
+
+h1,
+.panel h2,
+.panel h3,
+.hero-side h2,
+.mini strong,
+label{color:var(--site-navy);letter-spacing:0}
+
+.lead,
+.panel p,
+.panel li,
+.mini{line-height:1.8;color:#34414d}
+
+.input,
+select,
+textarea{
+  border-color:var(--line);
+  border-radius:14px;
+  color:var(--text);
+}
+
+.input:focus,
+select:focus,
+textarea:focus{
+  border-color:var(--site-navy);
+  outline:none;
+  box-shadow:var(--site-focus-ring);
+}
+
+.submit{
+  min-height:44px;
+  background:var(--site-navy);
+  box-shadow:0 10px 22px rgba(30,58,95,.18);
+}
+
+:root[data-theme="dark"] .hero-main,
+:root[data-theme="dark"] .hero-side,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .mini{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+  box-shadow:var(--shadow, 0 16px 36px rgba(0,0,0,.24));
+}
+
+:root[data-theme="dark"] .eyebrow{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-primary-soft, rgba(69,151,232,.16));
+  color:var(--color-primary, #67b7ff);
+}
+
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] .panel h2,
+:root[data-theme="dark"] .panel h3,
+:root[data-theme="dark"] .hero-side h2,
+:root[data-theme="dark"] .mini strong,
+:root[data-theme="dark"] label{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] .lead,
+:root[data-theme="dark"] .panel p,
+:root[data-theme="dark"] .panel li,
+:root[data-theme="dark"] .mini,
+:root[data-theme="dark"] .note{
+  color:var(--surface-card-muted, #526170);
+}
+
+:root[data-theme="dark"] .input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-input-bg, #0f1d30);
+  color:var(--color-input-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .input::placeholder,
+:root[data-theme="dark"] textarea::placeholder{
+  color:var(--color-text-muted, #a8bad0);
+}
+
+:root[data-theme="dark"] .submit{
+  border:1px solid var(--color-primary, #67b7ff);
+  background:var(--color-primary, #67b7ff);
+  color:#061321;
+  box-shadow:none;
+}
+
+:root[data-theme="dark"] .submit:hover,
+:root[data-theme="dark"] .submit:focus-visible{
+  background:#9ccdff;
+  color:#061321;
+}
+
+:root[data-theme="dark"] .submit[disabled]{
+  border-color:var(--color-border, #263a52);
+  background:#0b1626;
+  color:#71859d;
+  opacity:1;
+}
+
+:root[data-theme="dark"] .status-box{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-chip-bg, #0f1d30);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .status-success{
+  border-color:rgba(98,218,146,.38);
+  background:rgba(22,96,61,.24);
+  color:#a9f0c5;
+}
+
+:root[data-theme="dark"] .status-error{
+  border-color:rgba(255,141,154,.42);
+  background:rgba(97,31,43,.35);
+  color:#ffc7cf;
+}
+
+:root[data-theme="dark"] body .hero-main,
+:root[data-theme="dark"] body .hero-side,
+:root[data-theme="dark"] body .panel,
+:root[data-theme="dark"] body .mini{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] body h1,
+:root[data-theme="dark"] body .panel h2,
+:root[data-theme="dark"] body .panel h3,
+:root[data-theme="dark"] body .hero-side h2,
+:root[data-theme="dark"] body .mini strong,
+:root[data-theme="dark"] body label{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] body .lead,
+:root[data-theme="dark"] body .panel p,
+:root[data-theme="dark"] body .panel li,
+:root[data-theme="dark"] body .mini,
+:root[data-theme="dark"] body .note{
+  color:var(--surface-card-muted, #526170);
+}
+
+@media (max-width:640px){
+  .wrap{padding:18px 12px 44px}
+  .hero-main,.hero-side,.panel{border-radius:18px;padding:18px}
+  h1{font-size:clamp(28px,9vw,36px)}
+  .lead{font-size:15px}
+  .hero-side h2,.panel h2{font-size:22px}
+}
+.le-result[hidden],#letterForm [hidden],#letterResult [hidden]{display:none!important}
+/* 1カラム・大きめの入力欄 */
+.hero,.content{display:block!important}
+.hero-main{margin-bottom:18px}
+.hero-main h1{font-size:clamp(28px,4vw,40px)!important;line-height:1.25}
+.quick-grid{grid-template-columns:repeat(4,1fr)!important}
+.content .panel+.panel{margin-top:16px}
+#letterForm textarea{min-height:220px;font-size:17px;line-height:1.75;padding:16px 18px;border-radius:16px}
+#letterForm .input{min-height:52px;font-size:16px}
+#letterForm .submit{min-height:56px;font-size:17px;width:100%}
+.hero-side{padding:28px 30px}
+@media (max-width:760px){.quick-grid{grid-template-columns:1fr 1fr!important}}
+.le-mode{border:0;padding:0;margin:0 0 14px;display:flex;gap:16px;flex-wrap:wrap}
+.le-mode legend{font-size:14px;font-weight:700;margin-bottom:8px}
+.le-radio,.le-consent{font-weight:400;display:flex;gap:8px;align-items:flex-start}
+.le-consent{font-size:14px;margin:14px 0}
+#fileField,#textField{margin-bottom:14px}
+.le-result{margin-top:22px;scroll-margin-top:96px}
+.le-result.is-entering .le-ai-panel{opacity:0;transform:translateY(16px)}
+.le-ai-panel{transition:opacity .6s ease,transform .6s ease;background:linear-gradient(180deg,#eef5ff 0%,#f6f9fe 100%);border:1px solid #cfe0f5;border-radius:24px;padding:24px;box-shadow:0 10px 24px rgba(30,58,95,.07)}
+.le-ai-head{display:flex;align-items:center;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.le-ai-avatar{flex:0 0 auto;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#0067c9;color:#fff}
+.le-ai-label{margin:0;font-weight:800;color:#0b3a6e;font-size:18px}
+.le-ai-sub{margin:2px 0 0;font-size:13px;color:#4f5f70}
+.le-ai-head .le-badge{margin:0 0 0 auto}
+.le-card{background:#fff;border:1px solid #dde8f5;border-radius:16px;padding:18px 20px;margin-top:14px}
+.le-card h3{margin:0 0 10px;font-size:18px;color:#0b3a6e;padding-left:10px;border-left:4px solid #0067c9}
+.le-card-main h2{margin:0 0 6px;font-size:clamp(22px,3vw,30px);color:#0b3a6e}
+.le-sender{margin:0 0 10px;font-size:13px;color:#4f5f70}
+.le-summary{margin:0;font-size:17px;line-height:1.8;color:#1f2d3d}
+.le-urgency-reason{margin:10px 0 0;font-size:14px;color:#4f5f70}
+.le-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.le-grid .le-card{margin-top:14px}
+.le-list{margin:0;padding-left:20px;line-height:1.8}
+.le-list li+li{margin-top:6px}
+.le-steps{margin:0;padding:0;list-style:none;counter-reset:step}
+.le-steps li{position:relative;padding:0 0 12px 40px;counter-increment:step;line-height:1.7}
+.le-steps li::before{content:counter(step);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#0067c9;color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
+.le-steps strong{display:block;color:#0b3a6e}
+.le-prose{margin:0;line-height:1.85;white-space:pre-wrap}
+.le-card-warn{background:#fffaf0;border-color:#f1dfb5}
+.le-card-warn h3{border-left-color:#e0a800}
+.le-feedback{background:#f3f8ff;border-color:#c9dcf3}
+.le-feedback-lead{margin:0 0 12px;line-height:1.7}
+.le-feedback-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.le-fb-btn{border:1px solid #9fc0e6;background:#fff;color:#0b3a6e;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer}
+.le-fb-btn[aria-pressed="true"]{background:#0067c9;border-color:#0067c9;color:#fff}
+.le-feedback-form{margin-top:14px;display:grid;gap:12px}
+.le-feedback-form textarea{min-height:110px}
+.le-feedback-form textarea.le-fb-small{min-height:70px}
+.le-disclaimer{margin:16px 0 0;font-size:12.5px;color:#5c6b7a;line-height:1.7}
+@media (max-width:760px){.le-grid{grid-template-columns:1fr}.le-ai-panel{padding:16px}.le-ai-head .le-badge{margin-left:0}}
+.le-badge{display:inline-block;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin-bottom:10px}
+.le-badge.high{background:#fde8eb;color:#9d2235}
+.le-badge.medium{background:#fff4dc;color:#7a5200}
+.le-badge.low{background:#e7f5ec;color:#1d5c33}
+.le-terms{display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:6px 14px;margin:0}
+.le-terms dt{font-weight:700}
+.le-terms dd{margin:0}
+.le-reply{white-space:pre-wrap;background:#f4f8fc;border:1px solid var(--border);border-radius:12px;padding:14px;font-family:inherit;font-size:15px;line-height:1.7}
+.le-copy{border:1px solid var(--border);background:#fff;border-radius:10px;padding:8px 14px;cursor:pointer}
+.le-caution{border-left:4px solid #e0a800;padding-left:14px;margin-top:16px}
+</style>
+<script>
+(function () {
+  var segments = location.pathname.split('/').filter(Boolean);
+  if (segments.length && /\.html$/i.test(segments[segments.length - 1])) segments.pop();
+
+  var localeIndex = -1;
+  for (var i = 0; i < segments.length; i++) {
+    if (segments[i] === 'ja' || segments[i] === 'de') { localeIndex = i; break; }
+  }
+
+  var depth = localeIndex >= 0 ? (segments.length - localeIndex) : Math.max(segments.length - 1, 0);
+  var prefix = depth === 0 ? './' : '../'.repeat(depth);
+
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = '/assets/css/cookie-consent.css';
+  document.head.appendChild(css);
+
+  var js = document.createElement('script');
+  js.src = '/assets/js/cookie-consent.js';
+  js.defer = true;
+  document.head.appendChild(js);
+})();
+</script>
+
+  <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"WebPage","name":"Understand a German letter","description":"Get a Japanese explanation of a German letter from a public office, tax office or insurer using a photo or PDF.","inLanguage":"en","url":"https://j-connect-global.com/germany/en/tools/letter-explainer/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
+  <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://j-connect-global.com/germany/en/"},{"@type":"ListItem","position":2,"name":"Everyday life & paperwork","item":"https://j-connect-global.com/germany/en/living/"},{"@type":"ListItem","position":3,"name":"Understand a German letter","item":"https://j-connect-global.com/germany/en/tools/letter-explainer/"}]}</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer="" src="/assets/js/edition-link.js"></script>
+</head>
+<body>
+<!-- LAYOUT:ja-header:start -->
+<a class="jc-skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/germany/en/" aria-label="J-Connect Germany home">
+      <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
+      <span class="brand-region" lang="en">GERMANY</span>
+    </a>
+    <div class="header-actions">
+      <a class="edition-link" data-edition="" href="/germany/ja/tools/letter-explainer/" lang="ja">日本語</a>
+      <details class="header-category header-category-menu" aria-label="Browse categories">
+        <summary class="header-category-trigger" aria-label="Site menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </summary>
+        <div class="category-dropdown">
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/living/travel/">Travel &amp; weekend trips</a>
+          <a href="/germany/en/tools/">AI tools</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/living/" class="active" aria-current="location">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+      </details>
+      <form class="header-search" action="/germany/en/search/" method="get" role="search">
+        <label class="search-box" aria-label="Site search">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+          <input type="search" name="q" aria-label="Site search" placeholder="Search J-Connect">
+        </label>
+        <button class="search-btn" type="submit" aria-label="Search">
+          <span class="search-btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+        </button>
+      </form>
+      <button class="theme-toggle" type="button" data-theme-toggle="" aria-pressed="false" aria-label="Switch to dark mode">
+        <span class="theme-toggle-track" aria-hidden="true">
+          <span class="theme-toggle-icon theme-toggle-sun">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle-icon theme-toggle-moon">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.4 14.6A7.7 7.7 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z"></path>
+            </svg>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+  <div class="header-navigation">
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
+      <a href="/germany/en/living/" class="active" aria-current="location">Everyday life &amp; paperwork</a>
+      <a href="/germany/en/living/travel/">Travel</a>
+      <a href="/germany/en/events/">News &amp; events</a>
+      <a href="/germany/en/learn-german/">Learn German</a>
+      <a href="/germany/en/community/">Community</a>
+      <a href="/germany/en/jobs/">Jobs</a>
+    </nav>
+  </div>
+</header>
+<!-- LAYOUT:ja-header:end -->
+
+  <main id="main-content" tabindex="-1" class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="eyebrow">AI Letter Helper</div>
+        <h1>Get a Japanese explanation of a German letter or official document</h1>
+        <p class="lead">
+          Photograph a letter from a public office, tax office, insurer, bank, landlord or Kita, or paste its text. The AI explains in Japanese what it is about, what to do and when. If you need to reply, it can also draft a response in German.
+        </p>
+        <div data-jcai-share="" style="margin:0 0 14px"></div>
+        <div class="quick-grid">
+          <div class="mini"><strong>1. Upload or paste</strong><br>Use a photo, PDF or the text of the letter.</div>
+          <div class="mini"><strong>2. Understand the details</strong><br>See the key points, deadlines, amounts, next steps and terminology in Japanese.</div>
+          <div class="mini"><strong>3. Draft a reply</strong><br>If needed, get a German reply with a Japanese translation.</div>
+          <div class="mini"><strong>Free, with no submissions stored</strong><br>J-Connect does not store what you send.</div>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+        <h2 style="margin-top:0;font-size:28px">Explain a letter</h2>
+        <form class="form-wrap" id="letterForm" novalidate="">
+          <input type="hidden" name="form_started_at" id="formStartedAt">
+          <input type="text" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden">
+
+          <fieldset class="le-mode">
+            <legend>Input method</legend>
+            <label class="le-radio"><input type="radio" name="mode" value="file" checked=""> Photo or PDF</label>
+            <label class="le-radio"><input type="radio" name="mode" value="text"> Paste the letter text</label>
+          </fieldset>
+
+          <div class="field full" id="fileField">
+            <label for="letterFile">Letter photo or PDF (up to about 5 MB)</label>
+            <input class="input" id="letterFile" type="file" accept="image/jpeg,image/png,image/webp,application/pdf">
+            <p class="note">Cover your name, address, bank account number and other personal information with a pen or an image editor. Take a straight, well-lit photo showing the whole letter.</p>
+          </div>
+
+          <div class="field full" id="textField" hidden="">
+            <label for="letterText">Letter text in German</label>
+            <textarea id="letterText" maxlength="12000" placeholder="Paste the German text here. You can remove names and addresses."></textarea>
+          </div>
+
+          <div class="field full">
+            <label for="letterNote">Additional context (optional)</label>
+            <input class="input" id="letterNote" type="text" maxlength="500" placeholder="e.g. I moved last month, or there is a second page.">
+          </div>
+
+          <label class="le-consent"><input type="checkbox" id="letterConsent"><span>I agree that my submission will be sent to the AI provider (OpenAI, United States) solely to generate an explanation, and I accept the usage notes below (see our <a href="/germany/en/privacy/#p5">privacy policy</a>.</span></label>
+
+          <button class="submit" id="submitButton" type="submit">Explain my letter</button>
+          <div class="status-box" id="formStatus" aria-live="polite"></div>
+        </form>
+      </aside>
+    </section>
+
+    <section class="le-result" id="letterResult" hidden="" aria-live="polite" tabindex="-1">
+      <div class="le-ai-panel">
+        <div class="le-ai-head">
+          <div class="le-ai-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"></rect><path d="M12 4v4"></path><circle cx="12" cy="3.5" r="1"></circle><circle cx="9" cy="13.5" r="1.3" fill="currentColor"></circle><circle cx="15" cy="13.5" r="1.3" fill="currentColor"></circle><path d="M2 12v3M22 12v3"></path></svg>
+          </div>
+          <div>
+            <p class="le-ai-label">AI explanation</p>
+            <p class="le-ai-sub">Automatically generated guidance. Always check deadlines and amounts against the original letter.</p>
+          </div>
+          <div class="le-badge" id="resUrgency"></div>
+        </div>
+
+        <div class="le-card le-card-main">
+          <h2 id="resType"></h2>
+          <p class="le-sender" id="resSender"></p>
+          <p class="le-summary" id="resSummary"></p>
+          <p class="le-urgency-reason" id="resUrgencyReason"></p>
+        </div>
+
+        <div class="le-grid">
+          <div class="le-card" id="resDeadlinesWrap"><h3>Deadline</h3><ul class="le-list" id="resDeadlines"></ul></div>
+          <div class="le-card" id="resAmountsWrap"><h3>Amount</h3><ul class="le-list" id="resAmounts"></ul></div>
+        </div>
+
+        <div class="le-card" id="resActionsWrap"><h3>What to do next</h3><ol class="le-steps" id="resActions"></ol></div>
+        <div class="le-card" id="resDetailsWrap"><h3>What the letter says</h3><p class="le-prose" id="resDetails"></p></div>
+        <div class="le-card" id="resFactsWrap"><h3>Key details identified</h3><dl class="le-terms" id="resFacts"></dl></div>
+        <div class="le-card" id="resBackgroundWrap"><h3>Background information</h3><p class="le-prose" id="resBackground"></p></div>
+        <div class="le-card" id="resDocsWrap"><h3>What to prepare</h3><ul class="le-list" id="resDocs"></ul></div>
+        <div class="le-card le-card-warn" id="resIgnoredWrap"><h3>What happens if I do not respond?</h3><p class="le-prose" id="resIgnored"></p></div>
+        <div class="le-card" id="resTermsWrap"><h3>Important German terms</h3><dl class="le-terms" id="resTerms"></dl></div>
+        <div class="le-card" id="resReplyWrap">
+          <h3>Draft reply in German</h3>
+          <pre class="le-reply" id="resReplyDe"></pre>
+          <button type="button" class="le-copy" id="copyReply">Copy German text</button>
+          <h3>Japanese translation</h3>
+          <pre class="le-reply" id="resReplyJa"></pre>
+        </div>
+        <div class="le-card le-card-warn" id="resCautionWrap"><h3>Things to check</h3><p class="le-prose" id="resCaution"></p></div>
+        <div id="leExtras"></div>
+        <div class="le-card le-feedback" id="resFeedback">
+          <h3>Did this explanation help?</h3>
+          <p class="le-feedback-lead">Tell us what you wanted to find out so we can improve the explanation. Even a short comment helps.</p>
+          <div class="le-feedback-buttons">
+            <button type="button" class="le-fb-btn" data-rating="good">Helpful</button>
+            <button type="button" class="le-fb-btn" data-rating="bad">Something was missing</button>
+          </div>
+          <form id="feedbackForm" class="le-feedback-form" hidden="" novalidate="">
+            <input type="text" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden">
+            <div class="field full">
+              <label for="fbWanted" id="fbWantedLabel">What information were you looking for?</label>
+              <textarea id="fbWanted" maxlength="3000" placeholder="e.g. Where can I find the bank details for my payment? How exactly should I word my reply?"></textarea>
+            </div>
+            <div class="field full">
+              <label for="fbComment">Other comments (optional)</label>
+              <textarea id="fbComment" maxlength="3000" class="le-fb-small" placeholder="Tell us what was unclear or incorrect."></textarea>
+            </div>
+            <div class="field full">
+              <label for="fbEmail">Email address if you would like a reply (optional). We will send an acknowledgement.</label>
+              <input class="input" id="fbEmail" type="email" maxlength="254" placeholder="example@email.com">
+            </div>
+            <label class="le-consent"><input type="checkbox" id="fbIncludeResult"><span>Include the AI’s explanation above to help improve the tool. Your letter image and original text will not be sent.</span></label>
+            <button class="submit" id="fbSubmit" type="submit">Send feedback</button>
+            <div class="status-box" id="fbStatus" aria-live="polite"></div>
+          </form>
+        </div>
+        <p class="le-disclaimer">This AI explanation may be incomplete or inaccurate. The operator accepts no liability for decisions based on it, except where liability cannot be excluded by law. For legal or tax questions, consult a qualified adviser or the issuing organisation.</p>
+      </div>
+    </section>
+
+    <section class="content" style="margin-top:22px">
+      <div class="panel">
+        <h2>Letters you can use this tool for</h2>
+        <ul class="list">
+          <li>Address registration or residence permit letters from the citizens’ office (Bürgeramt) or immigration office (Ausländerbehörde)</li>
+          <li>Tax office notices, tax assessments (Steuerbescheid) and tax number letters from the Finanzamt</li>
+          <li>Broadcasting fee (Rundfunkbeitrag) bills and registration notices</li>
+          <li>Documents from health insurers (Krankenkasse) or pension providers, and letters about child benefit or parental allowance</li>
+          <li>Annual service charge and utility statements (Nebenkostenabrechnung) from landlords or property managers</li>
+          <li>Notices from Kitas, schools, banks and mobile phone providers</li>
+        </ul>
+        <h3>More AI tools</h3>
+        <p><a href="/germany/en/tools/">All AI tools</a> (ask questions, draft German messages, plan paperwork, fill out forms and practise conversations)</p>
+        <h3>Related guides</h3>
+        <ul class="list">
+          <li><a href="/germany/en/living/rundfunkbeitrag-guide/">Guide to the broadcasting fee (Rundfunkbeitrag)</a></li>
+          <li><a href="/germany/en/living/tax-id-steuernummer-steuerklasse/">Tax numbers, Steuernummer and tax classes</a></li>
+          <li><a href="/germany/en/living/residence-permit-renewal-germany/">Renewing your residence permit</a></li>
+          <li><a href="/germany/en/living/kindergeld-application-germany/">Applying for child benefit (Kindergeld)</a></li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h2>Before you use this tool</h2>
+        <ul class="list">
+          <li>This tool helps you understand a letter. It does not provide legal or tax advice.</li>
+          <li>If you receive a payment reminder (Mahnung), court letter, fine (Bußgeld) or a letter with an objection deadline, contact the issuer, a qualified adviser or a consumer advice centre (Verbraucherzentrale) promptly.</li>
+          <li>Your submission is sent to the OpenAI API solely to generate an explanation. J-Connect does not store it.</li>
+          <li>During periods of high demand, the daily limit may be reached and the tool may become unavailable.</li>
+          <li><strong>Disclaimer: </strong>AI explanations may be inaccurate, incomplete or out of date. The operator accepts no liability for decisions or procedures based on them, or any resulting loss or disadvantage, except where liability cannot be excluded by law. Check deadlines, amounts and required procedures against the original document and with the issuer.</li>
+        </ul>
+        <h3>Frequently asked questions</h3>
+        <p><strong>Is it free?</strong><br>Yes. You can use it for free without registering.</p>
+        <p><strong>Can it read handwritten letters?</strong><br>Often, if the handwriting is clearly visible. Printed documents tend to yield more accurate results.</p>
+        <p><strong>What if my letter has several pages?</strong><br>Combine the pages into a PDF or send one page at a time.</p>
+        <p class="note">Last updated: 2026-11-15</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- LAYOUT:ja-footer:start -->
+  <footer class="page-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+        <div class="footer-copy">
+          <div class="footer-title">J-CONNECT GERMANY</div>
+          <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
+          <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
+          <div class="footer-meta">© 2026 J-Connect Global</div>
+        </div>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <div class="footer-heading">Explore</div>
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/en/living/">Guides</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Categories</div>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Help &amp; information</div>
+          <a href="/germany/en/jobs/posting/">List a job</a>
+          <a href="/germany/en/contact/">contact us</a>
+          <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
+          <a href="/germany/en/terms/">Terms of use</a>
+          <a href="/germany/en/privacy/">Privacy</a>
+          <a href="/germany/en/impressum/">Legal notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- LAYOUT:ja-footer:end -->
+
+  <script src="/assets/js/data-sources.js"></script>
+  <script src="/assets/js/en/jc-ai-tools.js?v=20261116d"></script>
+  <script data-english-localize="">
+  (function () {
+    var ENDPOINT = (window.JCONNECT_DATA_SOURCES || {}).letterExplainerEndpoint || '';
+    var form = document.getElementById('letterForm');
+    var statusBox = document.getElementById('formStatus');
+    var submitButton = document.getElementById('submitButton');
+    var fileInput = document.getElementById('letterFile');
+    var textInput = document.getElementById('letterText');
+    var resultBox = document.getElementById('letterResult');
+    var startedAt = document.getElementById('formStartedAt');
+    startedAt.value = String(Date.now());
+
+    function mode() { return form.querySelector('input[name="mode"]:checked').value; }
+    form.querySelectorAll('input[name="mode"]').forEach(function (r) {
+      r.addEventListener('change', function () {
+        document.getElementById('fileField').hidden = mode() !== 'file';
+        document.getElementById('textField').hidden = mode() !== 'text';
+      });
+    });
+
+    function showStatus(kind, message) {
+      statusBox.className = 'status-box show status-' + kind;
+      statusBox.textContent = message;
+    }
+
+    if (!ENDPOINT) {
+      showStatus('error', "This tool is being prepared. Please check back soon.");
+      submitButton.disabled = true;
+    }
+
+    // 画像は端末内で縮小して JPEG に変換する（容量を減らし、位置情報などの EXIF も落とす）
+    function imageToJpegBase64(file) {
+      return new Promise(function (resolve, reject) {
+        var url = URL.createObjectURL(file);
+        var img = new Image();
+        img.onload = function () {
+          var max = 2000;
+          var scale = Math.min(1, max / Math.max(img.width, img.height));
+          var canvas = document.createElement('canvas');
+          canvas.width = Math.round(img.width * scale);
+          canvas.height = Math.round(img.height * scale);
+          canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+          URL.revokeObjectURL(url);
+          resolve(canvas.toDataURL('image/jpeg', 0.85).split(',')[1]);
+        };
+        img.onerror = function () { URL.revokeObjectURL(url); reject(new Error('image')); };
+        img.src = url;
+      });
+    }
+
+    function fileToBase64(file) {
+      return new Promise(function (resolve, reject) {
+        var reader = new FileReader();
+        reader.onload = function () { resolve(String(reader.result).split(',')[1]); };
+        reader.onerror = function () { reject(new Error('read')); };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function fillList(id, items, render) {
+      var el = document.getElementById(id);
+      el.textContent = '';
+      (items || []).forEach(function (item) {
+        var li = document.createElement('li');
+        li.textContent = render(item);
+        el.appendChild(li);
+      });
+      el.parentElement.hidden = !(items && items.length);
+    }
+
+    function setText(id, text, wrapId) {
+      document.getElementById(id).textContent = text || '';
+      if (wrapId) document.getElementById(wrapId).hidden = !text;
+    }
+
+    function fillDl(id, items, keyA, keyB, wrapId) {
+      var dl = document.getElementById(id);
+      dl.textContent = '';
+      (items || []).forEach(function (t) {
+        var dt = document.createElement('dt'); dt.textContent = t[keyA];
+        var dd = document.createElement('dd'); dd.textContent = t[keyB];
+        dl.appendChild(dt); dl.appendChild(dd);
+      });
+      document.getElementById(wrapId).hidden = !(items && items.length);
+    }
+
+    function render(r) {
+      lastResult = r;
+      fbRating = '';
+      fbForm.hidden = true;
+      fbForm.reset();
+      fbStatus.className = 'status-box';
+      fbStatus.textContent = '';
+      document.querySelectorAll('.le-fb-btn').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+      var labels = { high: "High priority: respond promptly", medium: "Medium priority", low: "Low priority" };
+      var badge = document.getElementById('resUrgency');
+      badge.className = 'le-badge ' + r.urgency;
+      badge.textContent = labels[r.urgency] || '';
+      setText('resType', r.document_type || "Explanation");
+      setText('resSender', r.sender ? "Sender: " + r.sender : '');
+      setText('resSummary', r.summary);
+      setText('resUrgencyReason', r.urgency_reason);
+      fillList('resDeadlines', r.deadlines, function (d) { return d.date + '：' + d.what; });
+      fillList('resAmounts', r.amounts, function (a) { return a.amount + '：' + a.what; });
+      document.getElementById('resDeadlinesWrap').parentElement.hidden = !((r.deadlines || []).length || (r.amounts || []).length);
+
+      var steps = document.getElementById('resActions');
+      steps.textContent = '';
+      (r.actions || []).forEach(function (a) {
+        var li = document.createElement('li');
+        var title = document.createElement('strong');
+        title.textContent = typeof a === 'string' ? a : a.title;
+        li.appendChild(title);
+        if (a && a.detail) li.appendChild(document.createTextNode(a.detail));
+        steps.appendChild(li);
+      });
+      document.getElementById('resActionsWrap').hidden = !(r.actions && r.actions.length);
+
+      setText('resDetails', r.details, 'resDetailsWrap');
+      fillDl('resFacts', r.key_facts, 'label', 'value', 'resFactsWrap');
+      setText('resBackground', r.background, 'resBackgroundWrap');
+      fillList('resDocs', r.documents_needed, function (a) { return a; });
+      setText('resIgnored', r.if_ignored, 'resIgnoredWrap');
+      fillDl('resTerms', r.key_terms, 'de', 'ja', 'resTermsWrap');
+
+      var hasReply = r.reply_needed && r.reply_draft_de;
+      document.getElementById('resReplyWrap').hidden = !hasReply;
+      setText('resReplyDe', r.reply_draft_de);
+      setText('resReplyJa', r.reply_draft_ja);
+      setText('resCaution', r.caution, 'resCautionWrap');
+
+      if (window.JCAI) {
+        var ex = document.getElementById('leExtras'); ex.textContent = '';
+        JCAI.toolbar(ex, function () { return document.querySelector('#letterResult .le-ai-panel'); }, "Letter explanation");
+        var rel = document.createElement('div'); ex.appendChild(rel);
+        JCAI.related(rel, (r.document_type || '') + ' ' + (r.sender || '') + ' ' + (r.summary || '').slice(0, 120), { limit: 4 });
+        JCAI.followUp(ex, "Understand a German letter", function () { return r; }, "e.g. What happens if I miss the deadline? Can you make my reply more formal? What should I prepare?");
+      }
+      resultBox.classList.add('is-entering');
+      resultBox.hidden = false;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () { resultBox.classList.remove('is-entering'); });
+      });
+      setTimeout(function () {
+        resultBox.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+        resultBox.focus({ preventScroll: true });
+      }, 150);
+    }
+
+    var lastResult = null;
+    var fbRating = '';
+    var fbForm = document.getElementById('feedbackForm');
+    var FEEDBACK_ENDPOINT = (window.JCONNECT_DATA_SOURCES || {}).directoryDataEndpoint || '';
+    var fbStartedAt = Date.now();
+    var fbStatus = document.getElementById('fbStatus');
+    document.querySelectorAll('.le-fb-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        fbRating = btn.getAttribute('data-rating');
+        document.querySelectorAll('.le-fb-btn').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        document.getElementById('fbWantedLabel').textContent = fbRating === 'good'
+          ? "What else would you have liked to know? (optional)"
+          : "What information were you looking for?";
+        fbForm.hidden = false;
+        fbStartedAt = Date.now();
+        fbStatus.className = 'status-box';
+        fbStatus.textContent = '';
+        document.getElementById('fbWanted').focus();
+      });
+    });
+
+    fbForm.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      var wanted = document.getElementById('fbWanted').value.trim();
+      var comment = document.getElementById('fbComment').value.trim();
+      if (fbRating === 'bad' && !wanted && !comment) {
+        fbStatus.className = 'status-box show status-error';
+        fbStatus.textContent = "Tell us what information you were looking for.";
+        return;
+      }
+      // 既存のお問い合わせ窓口（運営者にメールで届く）へ送る。手紙の画像・本文は送らない。
+      var email = document.getElementById('fbEmail').value.trim();
+      var ratingLabel = fbRating === 'good' ? "Helpful" : "Something was missing";
+      var parts = [
+        "Rating:  " + ratingLabel,
+        "Document type:  " + ((lastResult && lastResult.document_type) || "(Unknown)"),
+        '',
+        "Information requested",
+        wanted || "(No comment)",
+        '',
+        "Other comments",
+        comment || "(No comment)",
+        '',
+        "Reply to:  " + (email || "No reply requested")
+      ];
+      if (document.getElementById('fbIncludeResult').checked && lastResult) {
+        parts.push('', "AI explanation (user agreed to attach it)", JSON.stringify(lastResult, null, 1));
+      }
+      var message = parts.join('\n');
+      if (message.length > 5900) message = message.slice(0, 5880) + "\n… (shortened)";
+      var data = new FormData();
+      data.append('action', 'submitContact');
+      data.append('website', fbForm.website.value);
+      data.append('form_started_at', String(fbStartedAt));
+      data.append('name', "Letter explainer user");
+      data.append('email', email || 'contact@j-connect-global.com');
+      data.append('inquiry_type', "Feedback on the letter explainer");
+      data.append('subject', "Letter explainer feedback (" + ratingLabel + ".");
+      data.append('page_url', "https://j-connect-global.com/germany/en/tools/letter-explainer/");
+      data.append('message', message);
+      var btn = document.getElementById('fbSubmit');
+      btn.disabled = true;
+      btn.textContent = "Sending…";
+      try {
+        var response = await fetch(FEEDBACK_ENDPOINT, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
+        var payload = await response.json().catch(function () { return {}; });
+        if (payload.ok) {
+          fbForm.reset();
+          fbForm.hidden = true;
+          fbStatus.className = 'status-box show status-success';
+          fbStatus.textContent = "Thank you. Your feedback has been sent to help us improve the tool.";
+          fbForm.parentElement.appendChild(fbStatus);
+        } else {
+          fbStatus.className = 'status-box show status-error';
+          fbStatus.textContent = payload.error || "Could not send. Please try again later.";
+        }
+      } catch (error) {
+        fbStatus.className = 'status-box show status-error';
+        fbStatus.textContent = "Connection failed. Please try again later.";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Send feedback";
+      }
+    });
+
+    document.getElementById('copyReply').addEventListener('click', function () {
+      var text = document.getElementById('resReplyDe').textContent;
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { showStatus('success', "Reply copied."); });
+    });
+
+    form.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      if (!ENDPOINT) return;
+      if (!document.getElementById('letterConsent').checked) {
+        showStatus('error', "Please agree to the terms for processing your submission.");
+        return;
+      }
+
+      var data = new FormData();
+      data.append('form_started_at', startedAt.value);
+      data.append('website', form.website.value);
+      data.append('consent', 'yes');
+      data.append('note', document.getElementById('letterNote').value);
+      data.append('mode', mode());
+
+      try {
+        if (mode() === 'file') {
+          var file = fileInput.files[0];
+          if (!file) { showStatus('error', "Choose a file."); return; }
+          if (file.type === 'application/pdf') {
+            if (file.size > 5 * 1024 * 1024) { showStatus('error', "The PDF is too large. The limit is about 5 MB."); return; }
+            data.append('media_type', 'application/pdf');
+            data.append('data', await fileToBase64(file));
+          } else if (/^image\//.test(file.type)) {
+            data.append('media_type', 'image/jpeg');
+            data.append('data', await imageToJpegBase64(file));
+          } else {
+            showStatus('error', "Choose a JPEG, PNG or WebP image, or a PDF.");
+            return;
+          }
+        } else {
+          var text = textInput.value.trim();
+          if (text.length < 20) { showStatus('error', "Please paste a longer extract from the letter."); return; }
+          data.append('text', text);
+        }
+      } catch (error) {
+        showStatus('error', "Could not read the file. Try another format.");
+        return;
+      }
+
+      submitButton.disabled = true;
+      submitButton.textContent = "Reading the letter (20–40 seconds)…";
+      showStatus('success', "The AI is reading your letter. Please wait.");
+
+      try {
+        var response = await fetch(ENDPOINT, { method: 'POST', body: data });
+        var payload = await response.json().catch(function () { return {}; });
+        if (payload.ok && payload.result) {
+          statusBox.className = 'status-box';
+          statusBox.textContent = '';
+          render(payload.result);
+        } else {
+          showStatus('error', payload.error || "Could not analyse the letter. Please try again later.");
+        }
+      } catch (error) {
+        showStatus('error', "Connection failed. Please try again later.");
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = "Explain my letter";
+        startedAt.value = String(Date.now());
+      }
+    });
+  })();
+  </script>
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/social-share.js"></script>
+<script src="/assets/js/en/jc-chat-widget.js?v=20261202b" defer=""></script>
+
+
+<script src="/assets/js/english-search-form.js"></script>
+</body></html>

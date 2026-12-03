@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { parse, serialize } from 'parse5';
 import { PARENT_BRAND_NAME } from './site-identity.mjs';
 import { loadPublicSnapshotData } from './render-public-list-snapshots.mjs';
 import {
@@ -168,7 +169,13 @@ const hiddenArticleUrls = loadHiddenArticleUrls();
 const publicSnapshotData = loadPublicSnapshotData({ root });
 const generatedPublicTargetPaths = new Set(
   [...publicSnapshotData.community, ...publicSnapshotData.jobs]
-    .map((item) => path.normalize(path.join(root, normalizeUrl(item.detail_url).slice(1))))
+    .flatMap(item => {
+      const url = normalizeUrl(item.detail_url);
+      const key = url.slice('/germany/ja/'.length).replace(/\/$/, '');
+      const editions = fs.existsSync(path.join(root, 'content/english', key + '.json'))
+        ? [url, url.replace('/ja/', '/en/')] : [url];
+      return editions.map(edition => path.normalize(path.join(root, edition.slice(1))));
+    })
 );
 
 function walk(dir) {
@@ -343,10 +350,28 @@ if (fs.existsSync(faviconPreviewPath)) {
 for (const file of textFiles) {
   const rel = path.relative(root, file).split(path.sep).join('/');
   const text = fs.readFileSync(file, 'utf8');
-  for (const term of blockedTerms) {
-    if (text.includes(term)) {
-      problems.push(`Forbidden text found in ${rel}: ${term}`);
+  // Language names are legitimate in English articles (e.g. Chinese art).
+  // Keep the retired language options out of navigation and language controls.
+  let controls;
+  function navigationText(node) {
+    if (['nav', 'footer', 'select'].includes(node.tagName) ||
+        (node.tagName === 'header' && !node.attrs?.some(attr => attr.name === 'class' && /article/.test(attr.value))) ||
+        node.attrs?.some(attr => attr.name === 'hreflang' || attr.name === 'data-edition')) {
+      return serialize(node);
     }
+    return (node.childNodes || []).map(navigationText).join(' ');
+  }
+  for (const term of blockedTerms) {
+    if (!text.includes(term)) continue;
+    if (['Chinese', 'Korean', 'Spanish'].includes(term)) {
+      // The public English directory also uses these as cuisine labels.
+      if (rel === 'assets/js/english-directory-records.js') continue;
+      if (rel.startsWith('germany/en/')) {
+        controls ??= navigationText(parse(text));
+        if (!controls.includes(term)) continue;
+      }
+    }
+    problems.push(`Forbidden text found in ${rel}: ${term}`);
   }
 }
 
@@ -354,6 +379,11 @@ for (const file of htmlFiles) {
   const rel = path.relative(root, file).split(path.sep).join('/');
   const html = fs.readFileSync(file, 'utf8');
   const url = fileToUrl(rel);
+
+  if (url === '/' || url.startsWith('/germany/ja/') || url.startsWith('/germany/en/')) {
+    const robotsCount = (html.match(/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/gi) || []).length;
+    if (robotsCount !== 1) problems.push(`${rel} must have exactly one robots meta tag; found ${robotsCount}.`);
+  }
 
   const faviconLinks = html.match(/<link\b[^>]*rel=["']icon["'][^>]*href=["']\/assets\/images\/brand\/favicon\.png["'][^>]*>/gi) || [];
   for (const link of faviconLinks) {

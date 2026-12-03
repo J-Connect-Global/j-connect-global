@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta name="referrer" content="no-referrer">
+  <script>
+  // Remove the access link secret before any other page script can observe the URL.
+  (function(){var p=new URLSearchParams(location.hash.slice(1));window.JCONNECT_PENDING_ACCESS=(p.get('access')||'').toLowerCase();window.JCONNECT_LINK_FRAGMENT=/(^|[#&])access=/.test(location.hash);if(location.hash)history.replaceState(null,'',location.pathname+location.search);})();
+  </script>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script data-jconnect-theme-init="">
+  (function () {
+    try {
+      var saved = localStorage.getItem('jconnect-theme');
+      var theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.style.colorScheme = 'light';
+    }
+  })();
+  </script>
+<script src="/assets/js/site-identity.js"></script>
+<title>Manage private conversations and replies | J-Connect Germany</title>
+  <meta name="description" content="Use the private link in your email to manage your conversation or reply.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://j-connect-global.com/germany/en/community/conversation/">
+  <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/community/conversation/">
+  <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/community/conversation/">
+  <meta property="og:title" content="Manage private conversations and replies | J-Connect Germany">
+  <meta property="og:description" content="Use the private link in your email to manage your conversation or reply.">
+  <meta property="og:url" content="https://j-connect-global.com/germany/en/community/conversation/">
+  <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Connect Germany">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manage private conversations and replies | J-Connect Germany">
+  <meta name="twitter:description" content="Use the private link in your email to manage your conversation or reply.">
+  <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+<link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">
+<style>
+/* Page-specific styles. Shared site styles live in the common site stylesheet. */
+:root{
+  --cream:#f4f8fc;
+  --ink:#1a1014;
+  --muted:#6b5e68;
+  --border:#dce4ee;
+  --card:0 10px 30px rgba(26,16,20,.07);
+}
+
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+
+.panel{background:#fff;border:1px solid var(--border);border-radius:9px;box-shadow:var(--card);padding:22px}
+
+.main > .container > p,
+    .main > .container > h1,
+    .main > .container > form{width:min(760px, calc(100% - 32px));margin-left:auto;margin-right:auto}
+
+.main > .container > p:first-of-type{margin-top:24px}
+
+.main > .container > p a{
+  display:inline-flex;
+  min-height:38px;
+  align-items:center;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:#fff;
+  color:var(--site-navy);
+  padding:0 14px;
+  font-weight:800;
+  text-decoration:none;
+}
+
+.main > .container > h1{
+  margin-top:18px;
+  color:var(--site-navy);
+  font-size:clamp(28px,5vw,42px);
+  letter-spacing:0;
+}
+
+.main > .container > form{
+  background:rgba(255,255,255,.94);
+  border:1px solid var(--line);
+  border-radius:9px;
+  box-shadow:0 8px 18px rgba(30,58,95,.06);
+  padding:22px;
+}
+
+.main > .container > form label{
+  display:block;
+  margin-top:14px;
+  color:var(--site-navy);
+  font-weight:900;
+}
+
+.main > .container > form input,
+    .main > .container > form textarea{
+  width:100%;
+  padding:12px 14px;
+  margin:8px 0 0;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:#fff;
+}
+
+.main > .container > form input:focus,
+.main > .container > form textarea:focus{
+  border-color:var(--site-navy);
+  outline:none;
+  box-shadow:var(--site-focus-ring);
+}
+
+.main > .container > form textarea{min-height:150px;resize:vertical}
+
+.main > .container > form button{
+  min-height:44px;
+  margin-top:16px;
+  padding:0 18px;
+  border:none;
+  border-radius:14px;
+  background:var(--site-navy);
+  color:#fff;
+  font-weight:900;
+}
+
+.contact-honeypot{position:absolute!important;left:-9999px!important;opacity:0!important;pointer-events:none!important}
+#contactStatus.is-error{color:#9b1c1c;font-weight:800}
+#contactStatus.is-success{color:#166534;font-weight:800}
+
+@media (max-width:640px){
+  .main > .container > p,
+  .main > .container > h1,
+  .main > .container > form{width:min(100% - 24px, 760px)}
+  .main > .container > form{border-radius:18px;padding:18px}
+}
+</style>
+
+<link rel="stylesheet" href="/assets/css/community-messaging.css?v=20261115">
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer="" src="/assets/js/edition-link.js"></script>
+</head>
+<body>
+  <!-- LAYOUT:ja-header:start -->
+  <a class="jc-skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/germany/en/" aria-label="J-Connect Germany home">
+        <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
+        <span class="brand-region" lang="en">GERMANY</span>
+      </a>
+      <div class="header-actions">
+        <a class="edition-link" data-edition="" href="/germany/ja/community/conversation/" lang="ja">日本語</a>
+        <details class="header-category header-category-menu" aria-label="Browse categories">
+          <summary class="header-category-trigger" aria-label="Site menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          </summary>
+          <div class="category-dropdown">
+            <a href="/germany/en/">Home</a>
+            <a href="/germany/en/living/travel/">Travel &amp; weekend trips</a>
+            <a href="/germany/en/tools/">AI tools</a>
+            <a href="/germany/en/about/">About J-Connect</a>
+            <a href="/germany/en/community/" class="active" aria-current="page">Community</a>
+            <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+            <a href="/germany/en/jobs/">Work &amp; jobs</a>
+            <a href="/germany/en/events/">News &amp; events</a>
+            <a href="/germany/en/learn-german/">Learning German</a>
+          </div>
+        </details>
+        <form class="header-search" action="/germany/en/search/" method="get" role="search">
+          <label class="search-box" aria-label="Site search">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="11" cy="11" r="6.5"></circle>
+                <path d="M16 16l4.5 4.5"></path>
+              </svg>
+            </span>
+            <input type="search" name="q" aria-label="Site search" placeholder="Search J-Connect">
+          </label>
+          <button class="search-btn" type="submit" aria-label="Search">
+            <span class="search-btn-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="11" cy="11" r="6.5"></circle>
+                <path d="M16 16l4.5 4.5"></path>
+              </svg>
+            </span>
+          </button>
+        </form>
+        <button class="theme-toggle" type="button" data-theme-toggle="" aria-pressed="false" aria-label="Switch to dark mode">
+          <span class="theme-toggle-track" aria-hidden="true">
+            <span class="theme-toggle-icon theme-toggle-sun">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+              </svg>
+            </span>
+            <span class="theme-toggle-icon theme-toggle-moon">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M20.4 14.6A7.7 7.7 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z"></path>
+              </svg>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <div class="header-navigation">
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
+        <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+        <a href="/germany/en/living/travel/">Travel</a>
+        <a href="/germany/en/events/">News &amp; events</a>
+        <a href="/germany/en/learn-german/">Learn German</a>
+        <a href="/germany/en/community/" class="active" aria-current="page">Community</a>
+        <a href="/germany/en/jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <!-- LAYOUT:ja-header:end -->
+
+  <main id="main-content" tabindex="-1" class="cm-shell">
+  <p><a href="../">← Back to the community board</a></p><h1 id="conversationTitle">Manage private conversations and replies</h1>
+  <p id="conversationIntro">Your private email link verifies your identity. No account is needed. Keep this link to yourself.</p>
+  <p id="conversationStatus" role="status">Checking whether replies are open…</p>
+  <section id="recoveryPanel" class="cm-panel" hidden=""><h2 id="recoveryTitle">Resend the link</h2><p id="recoveryHelp">Your email link does not expire and can be used again. If you cannot find it, enter the email address you used for this conversation.</p><p id="recoveryNoResend" hidden="">The original post has been deleted or made private. Resending the link cannot restore this conversation. Browse the board for current posts.</p>
+    <form id="recoveryForm"><label for="recoveryEmail">Email address</label><input id="recoveryEmail" name="email" type="email" maxlength="254" autocomplete="email" required="">
+      <label class="cm-honeypot" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><button type="submit">Resend the link</button></form>
+  </section>
+  <section id="conversationPanel" hidden="">
+    <h2 id="privatePostTitle"></h2><p id="conversationState"></p>
+    <div class="cm-actions"><button id="refreshMessages" type="button">Refresh conversation</button><button id="olderMessages" type="button" hidden="">Earlier messages</button><button id="leaveConversation" type="button">Close on this device</button></div>
+    <p id="conversationUpdates" class="cm-muted" role="status"></p>
+    <div id="privateMessages" role="region" aria-label="Conversation history" tabindex="0"></div>
+    <button id="showNewMessages" type="button" hidden="">Show new messages</button>
+    <form id="messageForm" class="cm-panel"><fieldset id="messageFields"><label for="messageBody">Message (visible only to the other person)</label><textarea id="messageBody" maxlength="4000" required=""></textarea><button type="submit">Reply</button></fieldset><p id="messageStatus" role="status" aria-atomic="true"></p></form>
+    <details class="cm-panel"><summary>End or report a conversation and manage your links</summary><p>Ending the conversation stops both participants from sending new messages. Blocking someone also prevents them from starting new enquiries with you.</p><div class="cm-actions"><button id="closeConversation" type="button">End conversation</button><button id="blockConversation" type="button">Block this person and end the conversation</button></div>
+    <p>If someone else has seen your link, you can revoke earlier links.</p><div class="cm-actions"><button id="revokeAccess" type="button">Revoke previous links</button></div>
+    <form id="privateReportForm"><label for="reportReason">Reason for reporting (visible only to moderators)</label><textarea id="reportReason" maxlength="1000" required=""></textarea><button type="submit">Report to moderators</button></form></details>
+  </section>
+  <section id="replyPanel" class="cm-panel" hidden=""><h2>Your public reply</h2><p id="replyState"></p><p id="replyBody" class="cm-body"></p><p><a id="replyPostLink" href="../">Back to the post</a></p><button id="deleteReply" type="button">Hide this reply</button><button id="leaveReply" type="button">Close on this device</button></section>
+  <noscript><p>Enable JavaScript to open the conversation.</p></noscript>
+  </main>
+  <script src="/assets/js/data-sources.js"></script>
+  <script src="/assets/js/en/community-messaging.js?v=20261021"></script>
+  <script src="/assets/js/en/community-conversation.js?v=2026-11-15.1"></script>
+  <!-- LAYOUT:ja-footer:start -->
+  <footer class="page-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+        <div class="footer-copy">
+          <div class="footer-title">J-CONNECT GERMANY</div>
+          <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
+          <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
+          <div class="footer-meta">© 2026 J-Connect Global</div>
+        </div>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <div class="footer-heading">Explore</div>
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/en/living/">Guides</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Categories</div>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Help &amp; information</div>
+          <a href="/germany/en/jobs/posting/">List a job</a>
+          <a href="/germany/en/contact/">contact us</a>
+          <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
+          <a href="/germany/en/terms/">Terms of use</a>
+          <a href="/germany/en/privacy/">Privacy</a>
+          <a href="/germany/en/impressum/">Legal notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- LAYOUT:ja-footer:end -->
+<script src="/assets/js/common.js"></script>
+
+<script src="/assets/js/main.js"></script>
+
+
+
+<script src="/assets/js/english-search-form.js"></script>
+</body></html>

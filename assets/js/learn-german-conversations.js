@@ -26,6 +26,24 @@
   let loading = false;
   let visibleCards = cards;
   let view = 'gallery';
+  let alternateRequest;
+  const alternateSearch = new Map();
+
+  function loadAlternateSearch() {
+    if (alternateRequest) return;
+    alternateRequest = fetch('/assets/data/learn-german/conversation-variants.json?v=20261203')
+      .then(response => {
+        if (!response.ok) throw new Error('Conversation variants unavailable');
+        return response.json();
+      }).then(catalogue => {
+        for (const [id, variants] of Object.entries(catalogue)) {
+          alternateSearch.set(id, variants.flatMap(variant => [
+            variant.title, ...variant.turns.flatMap(turn => [turn.de, turn.ja, turn.role])
+          ]).join(' ').toLocaleLowerCase());
+        }
+        applyFilters();
+      }).catch(() => { alternateRequest = undefined; });
+  }
 
   function savedView() {
     try { return localStorage.getItem(storageKey); } catch { return null; }
@@ -160,14 +178,16 @@
   }
   function applyFilters() {
     const terms = search.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+    if (terms.length) loadAlternateSearch();
     visibleCards = cards.filter(card => {
+      const searchable = card.dataset.search.toLocaleLowerCase() + ' ' + (alternateSearch.get(card.dataset.conversationId) || '');
       const matches = (!category.value || card.dataset.category.split(' ').includes(category.value))
         && (!level.value || card.dataset.level.split(' ').includes(level.value))
-        && terms.every(term => card.dataset.search.toLocaleLowerCase().includes(term));
+        && terms.every(term => searchable.includes(term));
       card.hidden = !matches;
       return matches;
     });
-    count.textContent = `${visibleCards.length} 件の会話`;
+    count.textContent = visibleCards.length === 1 ? '1 件の会話' : visibleCards.length + ' 件の会話';
     empty.hidden = visibleCards.length > 0;
     if (selected && !visibleCards.includes(selected)) {
       select(view === 'player' ? visibleCards[0] : undefined);

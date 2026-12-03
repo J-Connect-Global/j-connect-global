@@ -2259,8 +2259,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-16",
-    "last_verified": "2026-11-16",
+    "updated_at": "2026-12-03",
+    "last_verified": "2026-12-03",
     "tags": [
       "賃貸",
       "家探し",
@@ -2307,7 +2307,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-16",
+      "last_reviewed_at": "2026-12-03",
       "next_review_due": "2027-02-16"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
@@ -2864,8 +2864,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-11-06",
-    "last_verified": "2026-11-06",
+    "updated_at": "2026-12-03",
+    "last_verified": "2026-12-03",
     "tags": [
       "健康保険",
       "公的医療保険",
@@ -2893,6 +2893,10 @@
         "url": "https://www.bundesgesundheitsministerium.de/gesetzlich-versicherte/seite"
       },
       {
+        "title": "ドイツ連邦政府：2027年の社会保険の基準額",
+        "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsbemessungsgrenzen-2027-2454638"
+      },
+      {
         "title": "連邦保健省：公的保険と民間保険の変更",
         "url": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv"
       },
@@ -2913,7 +2917,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-06",
+      "last_reviewed_at": "2026-12-03",
       "next_review_due": "2027-01-15"
     },
     "image_url": "/assets/img/living/health-insurance-guide-cover-v2.webp",
@@ -5151,14 +5155,14 @@
     "slug": "family-reunification-spouse-work-germany",
     "title": "家族をドイツに呼び寄せるとき｜配偶者・子どもの滞在許可、ドイツ語の条件、配偶者の仕事",
     "category": "役所・滞在",
-    "summary": "ドイツで働く人の配偶者や子どもは、家族の呼び寄せ（Familiennachzug）の滞在許可でドイツに住めます。日本国籍の配偶者は、入国前にドイツ語の証明を出す必要がなく、ビザなしで入国してから滞在許可を申請できます。家族の滞在許可で働けるかどうかも整理しました。",
+    "summary": "ドイツで働く人が配偶者や子どもを呼び寄せるときの手続きを解説します。ビザなしで入国できるかは来独する人の国籍、配偶者のドイツ語要件の免除は呼び寄せる人の国籍・滞在資格などで判定します。就労の可否と必要書類も確認できます。",
     "url": "/germany/ja/living/family-reunification-spouse-work-germany/",
     "markdown_path": "/content/living/family-reunification-spouse-work-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "updated_at": "2026-12-03",
+    "last_verified": "2026-12-03",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 122,
@@ -5169,8 +5173,8 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：滞在法第30条第1項（ビザなしで長期滞在できる国籍は入国前のドイツ語証明が不要）、第4a条（就労）、BAMFの配偶者呼び寄せの資料を確認",
-      "last_reviewed_at": "2026-10-29",
+      "reviewed_by": "J-Connect編集部（AI照合）2026-12-03：滞在法第30条第1項第3文第4・5号・滞在令第41条第1項・BAMF資料を確認。国籍によるA1免除は呼び寄せる側、ビザなし入国は来独する側。",
+      "last_reviewed_at": "2026-12-03",
       "next_review_due": "2027-10-29"
     },
     "tags": [
@@ -5494,7 +5498,7 @@
     "canonical_url": "/germany/ja/living/permanent-residence-germany/",
     "title": "ドイツの永住許可（Niederlassungserlaubnis）｜5年・3年・21か月の条件、日本人が確認したい点、失効の注意",
     "category": "役所・滞在",
-    "summary": "ドイツの無期限の滞在許可（永住許可）は、一般的には5年・年金60か月・ドイツ語B1が目安ですが、専門人材は3年、EUブルーカードは最短21か月、ドイツ人の配偶者は3年の特例があります。日本国籍者向けの就労許可では特例が使えない場合があること、6か月以上の出国で失効する点、手数料113ユーロと申請の流れを、滞在法の条文に沿って整理します。",
+    "summary": "ドイツの無期限の滞在許可（永住許可）は、一般的には5年・年金60か月・ドイツ語B1が目安ですが、専門人材は3年、EUブルーカードは最短21か月、ドイツ人の配偶者は3年の特例があります。日本国籍者向けの就労許可では特例が使えない場合があること、原則として出国から6か月以内に戻らないと失効する点、手数料113ユーロと申請の流れを、滞在法の条文に沿って整理します。",
     "published_at": "2026-11-05",
     "last_verified": "2026-11-05",
     "tags": [
@@ -5506,7 +5510,7 @@
       "ドイツ語B1",
       "年金"
     ],
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-03",
     "related_articles": [
       "residence-permit-renewal-germany",
       "einbuergerung-germany-japanese",
@@ -6545,7 +6549,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; statutes and official sources checked)",
-      "last_reviewed_at": "2026-11-06",
+      "last_reviewed_at": "2026-12-03",
       "next_review_due": "2027-01-15"
     },
     "canonical_url": "/germany/ja/living/kindergeld-application-germany/",
@@ -6553,7 +6557,7 @@
     "category": "家族・子育て",
     "summary": "ドイツに住む家族は、子ども1人につき月259ユーロ（2026年）の児童手当を受け取れます。日本国籍の親は、就労できる滞在許可などを持っていることが条件です。留学や卒業後の求職の滞在許可は、働いていない場合などに対象外になり、最初のチャンスカードは対象外です。家族手当金庫への申請方法、税番号などの必要書類、申請が遅れたときの6か月の遡及、18歳以降の延長、日本に住む子どもの扱い、2027年からの申請なしの支給を整理します。",
     "published_at": "2026-11-06",
-    "last_verified": "2026-11-06",
+    "last_verified": "2026-12-03",
     "tags": [
       "Kindergeld",
       "児童手当",
@@ -6563,7 +6567,7 @@
       "滞在許可",
       "税番号"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-03",
     "related_articles": [
       "kindergeld-auszahlungstermine-2027",
       "birth-procedures-germany",
@@ -6603,6 +6607,18 @@
       {
         "title": "ドイツ連邦議会：2027年・2028年の児童手当の額を含む法案",
         "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1221672"
+      },
+      {
+        "title": "連邦雇用エージェンシー：児童手当の担当窓口・手続きの案内",
+        "url": "https://www.arbeitsagentur.de/datei/kg2-merkblattkindergeld_ba015394.pdf"
+      },
+      {
+        "title": "日本のこども家庭庁：児童手当の対象・海外留学の例外",
+        "url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/"
+      },
+      {
+        "title": "ドイツ連邦議会・連邦参議院：申請なしの児童手当の法律の成立・公布",
+        "url": "https://dip.bundestag.de/vorgang/gesetz-zur-einf%C3%BChrung-eines-antragslosen-kindergeldes/333136"
       }
     ],
     "image": "/assets/img/living/kindergeld-application-germany.webp",
@@ -6794,7 +6810,7 @@
       "海外赴任",
       "ドイツ移住"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-03",
     "related_articles": [
       "germany-first-30-days",
       "germany-visa-types-japanese",
@@ -6814,6 +6830,10 @@
       {
         "title": "滞在令第41条：日本国籍者のビザなし入国と国内での申請",
         "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+      },
+      {
+        "title": "在日ドイツ公館：チャンスカード",
+        "url": "https://japan.diplo.de/ja-ja/service/2661392-2661392"
       },
       {
         "title": "連邦住民登録法第17条：入居後2週間以内の住民登録",
@@ -6859,7 +6879,7 @@
       "在留証明",
       "署名証明"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-03",
     "related_articles": [
       "overseas-voting-japan",
       "birth-procedures-germany",
@@ -6889,7 +6909,11 @@
         "url": "https://www.mofa.go.jp/mofaj/toko/passport/pass_4.html"
       },
       {
-        "title": "滞在法第48条：パスポートを持つ義務",
+        "title": "滞在法第3条：旅券義務",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__3.html"
+      },
+      {
+        "title": "滞在法第48条：身分証明書に関する義務",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__48.html"
       }
     ],

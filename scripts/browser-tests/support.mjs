@@ -15,6 +15,9 @@ export const jobsFixture = await readFixture("assets/data/jobs/jobs.json");
 export const eatFixture = await readFixture("assets/data/eat/items.json");
 export const shoppingFixture = await readFixture("assets/data/shopping/items.json");
 export const medicalFixture = await readFixture("assets/data/medical/items.json");
+const englishRelease = await readFixture("content/english-edition-release.json");
+const japaneseSitemap = await readFile(new URL("../../sitemap.xml", import.meta.url), "utf8");
+const indexedJapanesePages = new Set([...japaneseSitemap.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(match => match[1]));
 
 export const activeCommunityPosts = communityFixture.items.filter((post) => post.status === "active");
 export const activeJobs = jobsFixture.items.filter((job) => {
@@ -255,10 +258,17 @@ export async function assertDocumentSemantics(page) {
     .map((heading) => heading.outerHTML));
   expect(emptyHeadings, "headings must not be empty after rendering").toEqual([]);
 
-  const hreflangs = await page.locator('link[rel="alternate"][hreflang]').evaluateAll((links) => links
-    .map((link) => link.getAttribute("hreflang"))
-    .sort());
-  expect(hreflangs).toEqual(["ja", "x-default"]);
+  const expectedAlternates = [
+    ["ja", canonicalUrl.href],
+    ["x-default", canonicalUrl.href]
+  ];
+  if (englishRelease.enabled && indexedJapanesePages.has(canonicalUrl.href)) {
+    expectedAlternates.unshift(["en", canonicalUrl.href.replace("/germany/ja/", "/germany/en/")]);
+  }
+  const alternates = await page.locator('link[rel="alternate"][hreflang]').evaluateAll(links => links
+    .map(link => [link.hreflang, link.href])
+    .sort(([a], [b]) => a.localeCompare(b)));
+  expect(alternates).toEqual(expectedAlternates);
   await expect(page.locator('a[href*="/community/detail/"]')).toHaveCount(0);
 }
 

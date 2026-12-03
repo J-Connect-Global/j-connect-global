@@ -1,0 +1,504 @@
+import { expect, test } from '@playwright/test';
+
+test('English conversation variants keep the German audio text and switch to reviewed English translations', async ({page}) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.goto('/germany/en/learn-german/appointment-phrase/');
+  const dialogue = page.locator('[data-learn-variant-key]').first();
+  await expect(dialogue.locator('[data-learn-variant="1"]')).toContainText('Discuss available appointment times');
+  const request = page.waitForRequest(url => url.url().includes('/assets/data/learn-german/conversation-variants-en.json'));
+  await dialogue.locator('[data-learn-variant="1"]').click();
+  await request;
+  await expect(dialogue.locator('.learn-dialogue-german').first()).toHaveText('Guten Tag. Haben Sie diese Woche noch einen Termin zum Haareschneiden?');
+  await expect(dialogue.locator('[data-learn-translation]').first()).toHaveText('Hello. Do you have a haircut appointment available this week?');
+  await dialogue.locator('[data-learn-variant="2"]').click();
+  await expect(dialogue.locator('[data-learn-translation]').first()).toHaveText('Salon Linden, good morning.');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/germany/en/learn-german/conversations/');
+  const search = page.locator('[data-conversation-search]');
+  await expect(search).toBeEnabled();
+  await search.fill('Hello. Do you have a haircut appointment available this week?');
+  await expect(page.locator('[data-conversation-id]:visible')).toHaveCount(1);
+  await expect(page.locator('[data-conversation-id]:visible')).toContainText('Book a haircut');
+});
+import { existsSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
+import { activeCommunityPosts } from './support.mjs';
+
+const reviewedCommunityPost = activeCommunityPosts.find(post =>
+  existsSync(new URL('../../content/english/community/posts/' + post.post_id + '.json', import.meta.url)));
+
+test('English Community filters and saves by unchanged IDs and searches reviewed English text', async ({page}) => {
+  const postId = reviewedCommunityPost.post_id;
+  const reviewedCatalogue = JSON.parse(readFileSync(new URL('../../content/english/community/posts/' + postId + '.json', import.meta.url), 'utf8'));
+  const title = reviewedCatalogue[reviewedCommunityPost.title];
+  const expected = reviewedCommunityPost.detail_url.replace('/ja/', '/en/');
+  const future = {post_id:'post-english-live-fixture', title:'未校正の投稿', body:'投稿者の原文', category1:'質問', category2:'生活一般', country:'ドイツ', city:'デュッセルドルフ周辺', status:'active', created_at:'2026-12-03T08:30:00Z'};
+  let liveItems = [...activeCommunityPosts, future];
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('https://script.google.com/**', route => route.fulfill({json:{ok:true,items:liveItems},headers:{'access-control-allow-origin':'*'}}));
+  await page.goto('/germany/en/community/');
+  await expect(page.locator('#resultText')).toHaveText('Showing ' + liveItems.length + ' of ' + liveItems.length + ' posts');
+  const card = page.locator('[data-post-id="' + postId + '"]');
+  await expect(card.locator('.card-title')).toHaveText(title);
+  await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp(expected + '$'));
+  const futureCard = page.locator('[data-post-id="' + future.post_id + '"]');
+  await expect(futureCard.locator('.card-title')).toHaveText(future.title);
+  await expect(futureCard.locator('.card-link')).toHaveAttribute('href', /\/germany\/en\/community\/post\/\?id=post-english-live-fixture$/);
+  await page.locator('#communitySearch').fill(title);
+  await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
+  await card.getByRole('button', {name:'Save post'}).click();
+  await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('ngg-community-saved-posts')))).toContain(postId);
+  await page.locator('#clearSearch').click();
+  await page.locator('#searchSuggestions [data-filter="savedOnly"]').click();
+  await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
+  await page.locator('#quickClearFilters').click();
+  const filterToggle = page.locator('aside.filter-bar .jc-filter-toggle');
+  if (await filterToggle.isVisible() && await filterToggle.getAttribute('aria-expanded') === 'false') {
+    await expect(filterToggle).toContainText('Show filters');
+    await filterToggle.click();
+  }
+  await page.locator('#postTypeRail [data-post-type="質問"]').click();
+  await expect(page.locator('#postTypeRail [data-post-type="質問"]')).toHaveText('Questions');
+  await expect(page.locator('#activeFilters')).toContainText('Post category: Questions');
+  await page.locator('#countryFilter').selectOption({label:'Germany'});
+  await expect(page.locator('#countryFilter')).toHaveValue('ドイツ');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+
+  liveItems = liveItems.map(post => post.post_id === postId ? {...post, title:'更新された原文', body:'新しい本文'} : post);
+  await page.reload();
+  await expect(card.locator('.card-title')).toHaveText('更新された原文');
+  await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/en/community/post/\\?id=' + postId + '$'));
+  await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
+});
+
+test('English Community return links use reviewed public post routes and retain the original fallback', async ({page}) => {
+  const postId = reviewedCommunityPost.post_id;
+  const expected = reviewedCommunityPost.detail_url.replace('/ja/', '/en/');
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.goto('/germany/en/community/report/?post_id=' + encodeURIComponent(postId));
+  await expect(page.locator('#targetPostUrl')).toHaveAttribute('href', 'https://j-connect-global.com' + expected);
+  for (const [route, link] of [['report/complete', '#reportedPostLink'], ['contact/complete', '#contactedPostLink']]) {
+    await page.goto('/germany/en/community/' + route + '/?post_id=' + encodeURIComponent(postId));
+    await expect(page.locator(link)).toHaveAttribute('href', expected);
+    await page.goto('/germany/en/community/' + route + '/?post_id=future-post-fixture');
+    await expect(page.locator(link)).toHaveAttribute('href', '/germany/en/community/post/?id=future-post-fixture');
+  }
+});
+
+test('English post completion displays the submitted content and preserves the private management link', async ({page}) => {
+  const postId = reviewedCommunityPost.post_id;
+  const expected = reviewedCommunityPost.detail_url.replace('/ja/', '/en/');
+  const fixture = {
+    responsePostId:postId, category1:'質問', category2:'生活一般', country:'ドイツ',
+    city:'デュッセルドルフ周辺', title:'投稿の題名', body:'投稿の本文', price:'10 €',
+    date_label:'希望期限', date_value:'2026-12-10', submittedAt:'2026-12-03T08:30:00Z',
+    nickname:'Fixture author', manageUrl:'/germany/ja/community/manage/?post=' + postId + '&token=local-fixture',
+    publicUrl:reviewedCommunityPost.detail_url, contact_email_private:'private-fixture@example.invalid'
+  };
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    Object.defineProperty(navigator, 'clipboard', {value:{writeText:async text => {window.copiedFixture = text;}}});
+  });
+  await page.goto('/germany/en/community/complete/');
+  await expect(page.locator('#submissionSummary')).toContainText('The temporary submission summary is no longer available.');
+  await page.evaluate(snapshot => sessionStorage.setItem('jconnectCommunityLastSubmission', JSON.stringify(snapshot)), fixture);
+  await page.reload();
+  await expect(page.locator('main h1')).toHaveText('Your post has been published');
+  for (const text of ['Questions','Everyday life','Germany','Düsseldorf area','Preferred deadline','2026-12-10','投稿の題名','投稿の本文','10 €']) {
+    await expect(page.locator('#submissionSummary')).toContainText(text);
+  }
+  await expect(page.locator('#submissionSummary')).not.toContainText(fixture.contact_email_private);
+  const manage = fixture.manageUrl.replace('/ja/', '/en/');
+  await expect(page.getByLabel('Management link')).toHaveValue(manage);
+  await expect(page.getByRole('link', {name:'Manage your post'})).toHaveAttribute('href', manage);
+  await expect(page.getByRole('link', {name:'Open public post'})).toHaveAttribute('href', expected);
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await expect(page.locator('meta[name="referrer"]')).toHaveAttribute('content', 'no-referrer');
+  await page.getByRole('button', {name:'Copy', exact:true}).click();
+  await expect(page.getByRole('button', {name:'Copied', exact:true})).toBeVisible();
+  expect(await page.evaluate(() => window.copiedFixture)).toBe(manage);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/germany/en/community/thanks/');
+  await expect(page.locator('main h1')).toHaveText('Your submission is complete');
+  await expect(page.locator('main').getByRole('link', {name:'Back to the community board'})).toHaveAttribute('href', '/germany/en/community/');
+});
+
+test('English Community report preserves the selected post and API values through error and confirmation', async ({page}) => {
+  const postId = 'post-english-report-fixture';
+  const reportUrl = '/germany/en/community/report/';
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('**/assets/data/community/posts.json', route => route.fulfill({
+    json: {items: [{post_id: postId, title: 'Original post title', country: 'Germany', city: 'Düsseldorf'}]}
+  }));
+  let submissions = 0;
+  let release;
+  const waiting = new Promise(resolve => { release = resolve; });
+  await page.route('https://script.google.com/**', async route => {
+    const request = route.request();
+    const body = request.postData() || '';
+    expect(request.method()).toBe('POST');
+    expect(body).toContain('submitReport');
+    expect(body).toContain(postId);
+    expect(body).toContain('スパム');
+    submissions++;
+    if (submissions === 1) {
+      await waiting;
+      return route.fulfill({json:{ok:false, code:'RATE_LIMITED', error:'日本語のサーバーメッセージ'}, headers:{'access-control-allow-origin':'*'}});
+    }
+    return route.fulfill({json:{ok:true}, headers:{'access-control-allow-origin':'*'}});
+  });
+  await page.goto(reportUrl);
+  const submit = page.getByRole('button', {name:'Submit report'});
+  await expect(page.locator('#reportTargetStatus')).toContainText('No post was selected');
+  await expect(submit).toBeDisabled();
+  await page.goto(reportUrl + '?post_id=' + postId);
+  await expect(page.locator('#targetPostTitle')).toHaveText('Original post title');
+  await expect(page.locator('#targetPostId')).toHaveText(postId);
+  await expect(page.locator('#reportTargetStatus')).toHaveText('Your report will be submitted for this post.');
+  await expect(page.getByRole('link', {name:'日本語', exact:true})).toHaveAttribute('href', new RegExp('/germany/ja/community/report/\\?post_id=' + postId + '$'));
+  await page.getByLabel('Reason').selectOption({label:'Spam'});
+  await expect(page.getByLabel('Reason')).toHaveValue('スパム');
+  await submit.click();
+  await expect(page.locator('#reportFormStatus')).toHaveText('Submitting…');
+  await expect(submit).toBeDisabled();
+  release();
+  await expect(page.locator('#reportFormStatus')).toContainText('Please wait a while and try again');
+  await expect(submit).toBeEnabled();
+  await submit.click();
+  await expect(page).toHaveURL(url => url.pathname === reportUrl + 'complete/' && url.searchParams.get('post_id') === postId);
+  await expect(page.locator('main h1')).toHaveText('We have received your report');
+  await expect(page.locator('#reportedPostLink')).toHaveAttribute('href', new RegExp('id=' + postId + '$'));
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  expect(submissions).toBe(2);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('English Community management shows verification, save and status transitions without changing post data', async ({page}) => {
+  const postId = 'post-english-manage-fixture';
+  const token = 'browser-fixture-only';
+  const manageUrl = '/germany/en/community/manage/';
+  const params = '?post=' + postId + '&token=' + token;
+  const post = {post_id:postId, title:'投稿の題名', body:'投稿の本文', status:'active', country:'Germany'};
+  const actions = [];
+  let failVerification = true;
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('https://script.google.com/**', async route => {
+    const request = route.request();
+    expect(request.method()).toBe('POST');
+    const values = new URLSearchParams(request.postData());
+    expect(values.get('post_id')).toBe(postId);
+    expect(values.get('token')).toBe(token);
+    const action = values.get('action');
+    actions.push(action);
+    let data;
+    if (action === 'verifyManageAccess' && failVerification) {
+      data = {ok:false, error:'投稿ID、または管理用リンクを確認してください。'};
+    } else if (action === 'updatePost') {
+      expect(values.get('title')).toBe('投稿の題名');
+      expect(values.get('body')).toBe('Edited in the browser fixture');
+      post.body = values.get('body');
+      data = {ok:true, post};
+    } else if (action === 'closePost' || action === 'reopenPost' || action === 'deletePost') {
+      post.status = {closePost:'closed', reopenPost:'active', deletePost:'hidden'}[action];
+      data = {ok:true};
+    } else {
+      data = {ok:true, post};
+    }
+    return route.fulfill({json:data, headers:{'access-control-allow-origin':'*'}});
+  });
+  await page.goto(manageUrl);
+  await page.getByLabel('Post ID').fill(postId);
+  await page.getByRole('button', {name:'Open post'}).click();
+  await expect(page.locator('#authMessage')).toContainText('Your management token is required');
+  expect(actions).toEqual([]);
+  await page.goto(manageUrl + params);
+  await expect(page.locator('#authMessage')).toHaveText('Please check your post ID and management link.');
+  failVerification = false;
+  await page.getByRole('button', {name:'Open post'}).click();
+  await expect(page.locator('#authMessage')).toHaveText('Your post is open for editing.');
+  await expect(page.getByLabel('Title', {exact:true})).toHaveValue('投稿の題名');
+  await expect(page.locator('meta[name="referrer"]')).toHaveAttribute('content', 'no-referrer');
+  await expect(page.locator('link[rel="canonical"]')).not.toHaveAttribute('href', new RegExp(token));
+  await page.getByRole('link', {name:'日本語', exact:true}).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/community/manage/' && url.search === params);
+  await page.getByRole('link', {name:'English', exact:true}).click();
+  await expect(page).toHaveURL(url => url.pathname === manageUrl && url.search === params);
+  await expect(page.locator('#authMessage')).toHaveText('Your post is open for editing.');
+  await page.getByLabel('Post text', {exact:true}).fill('Edited in the browser fixture');
+  await page.getByRole('button', {name:'Save changes'}).click();
+  await expect(page.locator('#editMessage')).toHaveText('Your changes have been saved.');
+  page.once('dialog', async dialog => {expect(dialog.message()).toBe('Close this post?'); await dialog.accept();});
+  await page.getByRole('button', {name:'Close post', exact:true}).click();
+  await expect(page.locator('#statusBadge')).toHaveText('Closed');
+  await expect(page.locator('#editMessage')).toHaveText('Your post has been closed.');
+  page.once('dialog', async dialog => {expect(dialog.message()).toBe('Reopen this post?'); await dialog.accept();});
+  await page.getByRole('button', {name:'Reopen post'}).click();
+  await expect(page.locator('#statusBadge')).toHaveText('Open');
+  page.once('dialog', async dialog => {expect(dialog.message()).toContain('Hide this post from public view?'); await dialog.accept();});
+  await page.getByRole('button', {name:'Hide post from public view'}).click();
+  await expect(page.locator('#statusBadge')).toHaveText('Not public');
+  await expect(page.locator('#editMessage')).toHaveText('Your post is no longer public.');
+  await expect(page.getByRole('button', {name:'Save changes'})).toBeDisabled();
+  await expect(page.locator('#publicLink')).toBeHidden();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('English cultural event guides retain dates, German venue names, image credits and the paired anchor', async ({page}) => {
+  await page.goto('/germany/en/events/japan-day-duesseldorf/#main-content');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.locator('main h1')).toContainText('Düsseldorf Japan Day');
+  await expect(page.locator('main')).toContainText('Saturday, 22 May 2027');
+  await expect(page.locator('main')).toContainText('Rheinterrasse and Rheinpark');
+  await expect(page.locator('main')).toContainText('15,000 Japanese people');
+  for (const credit of ['Anil Öztas', 'Sven Volkens', 'Kürschner', 'CC BY-SA 4.0', 'CC0 1.0']) {
+    await expect(page.locator('main')).toContainText(credit);
+  }
+  await expect(page.locator('main')).toContainText('AI-generated editorial illustration');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/germany/en/events/tag-des-offenen-denkmals-2026-guide/#main-content');
+  await expect(page.locator('main h1')).toContainText('Open Monument Day 2026');
+  await expect(page.locator('main')).toContainText('Sunday, 13 September');
+  await expect(page.locator('main')).toContainText('NetzWERKE: Denkmale & Infrastruktur');
+  await expect(page.locator('main')).toContainText('self-guided exploration');
+  await expect(page.locator('main')).toContainText('not a photograph or recreation');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.getByRole('link', {name:'日本語', exact:true}).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/events/tag-des-offenen-denkmals-2026-guide/' && url.hash === '#main-content');
+});
+
+test('a shared English article opens in a fresh browser and switches back to the same section', async ({ browser, page }) => {
+  const slug = 'events/aachen-christmas-market-2026-guide/';
+  const original = '/germany/ja/' + slug;
+  const edition = '/germany/en/' + slug;
+  await page.goto(original + '?ref=family#main-content');
+  await page.getByRole('button', { name: '拒否する' }).click();
+  const link = page.getByRole('link', { name: 'English', exact: true });
+  await expect(link).toBeInViewport();
+  await link.click();
+  await expect(page).toHaveURL(url => url.pathname === edition && url.search === '?ref=family' && url.hash === '#main-content');
+  const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+  expect(canonical).toBe('https://j-connect-global.com' + edition);
+  await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', canonical);
+
+  const recipient = await browser.newContext({ locale: 'ja-JP', viewport: page.viewportSize() });
+  try {
+    const shared = await recipient.newPage();
+    await shared.goto(new URL(new URL(canonical).pathname, page.url()).href);
+    await expect(shared.locator('html')).toHaveAttribute('lang', 'en');
+    await expect(shared.getByRole('heading', { level: 1 })).toHaveText(/Aachen Christmas Market 2026/);
+    await expect(shared.getByRole('cell', {name: 'Extended hours, 11:00–22:00'})).toHaveCount(1);
+    await shared.getByRole('button', { name: 'Decline' }).click();
+    const back = shared.getByRole('link', { name: '日本語', exact: true });
+    await expect(back).toBeInViewport();
+    await back.click();
+    await expect(shared).toHaveURL(url => url.pathname === original);
+    await expect(shared.locator('html')).toHaveAttribute('lang', 'ja');
+  } finally {
+    await recipient.close();
+  }
+});
+
+test('English Home keeps refreshed public cards in English and the mobile menu within the viewport', async ({ page }) => {
+  await page.goto('/germany/en/');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.locator('#homeJobsMini')).toContainText('Accounting assistant');
+  await expect(page.locator('#homeCommunityMini')).toContainText('Partner wanted');
+  const menu = page.locator('.site-header .header-category-trigger');
+  await expect(menu).toBeInViewport({ratio: 1});
+  await menu.click();
+  await page.locator('.category-dropdown').getByRole('link', {name:'About J-Connect'}).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/en/about/');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('a generated vacancy switches to the English version of that employer’s listing', async ({ page }) => {
+  await page.goto('/germany/ja/jobs/b/');
+  await page.getByRole('button', { name: '拒否する' }).click();
+  await page.getByRole('link', { name: 'English', exact: true }).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/en/jobs/b/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Logistics operations coordinator');
+  await expect(page.locator('main')).toContainText('€48,000–60,000 (check the pay period in the listing)');
+  await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/jobs\/b\/$/);
+});
+
+test('English search keeps the query in the browser and opens the corresponding English article', async ({page}) => {
+  const marker = 'private-test-8e534';
+  const leaks = [];
+  page.on('request', request => {
+    const transmitted = [request.url().split('#')[0], request.postData(), ...Object.values(request.headers())];
+    if (transmitted.some(value => value?.includes(marker))) leaks.push(request.method());
+  });
+  await page.goto('/germany/en/search/');
+  await page.getByRole('button', {name:'Decline'}).click();
+  const input = page.locator('#searchInput');
+  await input.fill(marker);
+  await input.press('Enter');
+  await expect(page.locator('#searchMeta')).toContainText('No results');
+  expect(new URL(page.url()).search).toBe('');
+  await input.fill('Cologne Marathon');
+  await input.press('Enter');
+  const results = page.locator('#searchResults');
+  await results.getByRole('button', {name: 'Compact list'}).click();
+  await results.locator('a[href="/germany/en/events/cologne-marathon-2026-guide/"]').click();
+  await expect(page.locator('h1')).toContainText('Cologne Marathon 2026');
+  await expect(page.locator('main')).toContainText('3.061 million');
+  expect(leaks).toEqual([]);
+});
+
+test('English vacancy lookup opens the matching generated English record', async ({page}) => {
+  await page.goto('/germany/en/jobs/detail/?id=b');
+  await expect(page).toHaveURL(url => url.pathname === '/germany/en/jobs/b/');
+  await expect(page.locator('main h1')).toHaveText('Logistics operations coordinator');
+  await page.goto('/germany/en/jobs/detail/?id=no-such-vacancy');
+  await expect(page.locator('main h1')).toHaveText('Vacancy unavailable');
+});
+
+test('English seasonal and food columns preserve terminology and a sample vacancy remains non-indexable', async ({page}) => {
+  await page.goto('/germany/en/events/columns/barbara-branches-germany/');
+  await page.getByRole('button', {name: 'Decline'}).click();
+  await expect(page.locator('main h1')).toContainText('St Barbara’s branches');
+  await expect(page.locator('main')).toContainText('Forsythia');
+  await expect(page.locator('main')).toContainText('Flowering quince');
+  await expect(page.getByRole('cell', {name:'Forsythia', exact:true})).toHaveAttribute('data-label', await page.locator('th').first().innerText());
+  await expect(page.locator('main')).toContainText('CC BY-SA 4.0');
+  await page.getByRole('link', {name: '日本語', exact: true}).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/events/columns/barbara-branches-germany/');
+
+  await page.goto('/germany/en/events/columns/german-bread-culture/');
+  await expect(page.locator('main')).toContainText('Tecklenburg');
+  await expect(page.locator('main')).toContainText('German Commission for UNESCO');
+  await expect(page.locator('main')).toContainText('Leonhard Lenz');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+
+  await page.goto('/germany/en/jobs/sales-assistant-japanese-duesseldorf/');
+  await expect(page.locator('meta[name="robots"]')).toHaveCount(1);
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await expect(page.locator('main')).toContainText('Example listing – unverified');
+  await expect(page.locator('main')).toContainText('Japanese and English; German is an advantage');
+  await expect(page.locator('main')).toContainText('No application contact is provided for this example');
+});
+
+test('English woodland article preserves image provenance, dates and the corresponding section', async ({ page }) => {
+  await page.goto('/germany/en/events/columns/germany-autumn-forest-walk/#写真の出典');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.locator('main h1')).toContainText('Walking the same German woodland path through autumn');
+  await expect(page.locator('.article-meta')).toContainText('Published: 18 September 2026');
+  await expect(page.locator('main')).toContainText('Düppeler Forst');
+  await expect(page.locator('main')).toContainText('Baumberge');
+  await expect(page.locator('main')).toContainText('Gehrden');
+  await expect(page.locator('main')).toContainText('Alexander Grams');
+  await expect(page.locator('main')).toContainText('ArtJanny');
+  await expect(page.locator('main')).toContainText('Axel Hindemith');
+  await expect(page.locator('main')).toContainText('CC BY-SA 4.0');
+  await expect(page.locator('main')).toContainText('CC BY 3.0');
+  await expect(page.locator('main')).toContainText('cannot tell you whether one is edible');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.getByRole('link', { name: '日本語', exact: true }).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/events/columns/germany-autumn-forest-walk/' && decodeURIComponent(url.hash) === '#写真の出典');
+});
+
+test('English family and healthcare routes preserve medical boundaries, attribution and paired navigation', async ({ page }) => {
+  await page.goto('/germany/en/living/routes/health/#main-content');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.locator('main h1')).toHaveText('Illness, injuries and healthcare procedures');
+  await expect(page.locator('main')).toContainText('call 112');
+  await expect(page.locator('main')).toContainText('116117 (available in German)');
+  await expect(page.locator('main figcaption')).toHaveText('AI-generated illustration');
+  await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/living\/routes\/health\/#main-content$/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/germany/en/living/routes/family/#main-content');
+  await expect(page.locator('main h1')).toHaveText('Family and childcare procedures');
+  await expect(page.locator('main')).toContainText('Follow the individual advice from your hospital or midwife');
+  await expect(page.locator('main figcaption')).toHaveText('AI-generated illustration');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.getByRole('link', { name: '日本語', exact: true }).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/living/routes/family/' && url.hash === '#main-content');
+});
+
+test('English travel filters retain English counts, location names, image credits and the paired query', async ({ page }) => {
+  await page.goto('/germany/en/living/travel/family/?theme=nature#main-content');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  const count = page.locator('[data-destination-count]');
+  await expect(count).toHaveText('1 result');
+  await expect(page.locator('[data-destination]:visible')).toHaveCount(1);
+  await page.locator('select[name="region"]').selectOption('europe');
+  await expect(count).toHaveText('0 results');
+  await expect(page.getByText('No destinations match your filters.')).toBeVisible();
+  await page.getByRole('button', { name: 'Clear all filters' }).click();
+  await expect(count).toHaveText('3 results');
+  await expect(page.locator('[data-destination]:visible')).toHaveCount(3);
+  await page.getByText('Image credits and usage terms').click();
+  await expect(page.locator('#edition-credits')).toContainText('Aquazoo Löbbecke Museum');
+  await expect(page.locator('#edition-credits')).toContainText('Not a photograph of the actual location');
+  await page.locator('select[name="theme"]').selectOption('nature');
+  await page.getByRole('link', { name: '日本語', exact: true }).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/living/travel/family/' && url.searchParams.get('theme') === 'nature');
+  await expect(page.locator('[data-destination-count]')).toHaveText('1件');
+});
+
+test('German news practice keeps the source in German and all feed states in English', async ({page}) => {
+  const url = '/germany/en/learn-german/german-news-reading-guide/';
+  const feed = '**/assets/data/news.json';
+  let release;
+  const waiting = new Promise(resolve => { release = resolve; });
+  await page.route(feed, async route => {
+    await waiting;
+    await route.fulfill({json: [{language: 'de', url: 'https://www.dw.com/de/', title: 'Nachrichten auf Deutsch', source_name: 'Deutsche Welle'}]});
+  });
+  await page.goto(url, {waitUntil: 'domcontentloaded'});
+  const panel = page.locator('[data-german-news-list]');
+  try {
+    await expect(panel).toContainText('Loading German news articles');
+  } finally {
+    release();
+  }
+  await expect(panel.getByRole('link')).toContainText('Nachrichten auf Deutsch');
+  await expect(panel).toContainText('Read on the publisher’s website');
+  await expect(panel).toContainText('Use this article to practise reading German.');
+  await expect(page.locator('main')).toContainText('Die Stadt teilte mit, dass die Straße bis Freitag gesperrt bleibt.');
+  await page.unroute(feed);
+  await page.route(feed, route => route.fulfill({json: []}));
+  await page.reload();
+  await expect(panel).toContainText('No German news articles are available');
+  await page.unroute(feed);
+  await page.route(feed, route => route.fulfill({status: 503, body: ''}));
+  await page.reload();
+  await expect(panel).toContainText('German news articles could not be loaded');
+});
+
+test('community post sharing retains the public ID and drops private parameters', async ({page}) => {
+  // Exercise the query-based post URL without contacting the live Community service.
+  await page.route('**/germany/en/community/post/', route => route.fulfill({
+    contentType: 'text/html',
+    body: '<html lang="en"><main><article class="article-content"><header class="article-header"><h1>Community listing</h1></header></article></main><script src="/assets/js/site-identity.js"></script><script src="/assets/js/social-share.js"></script></html>'
+  }));
+  await page.goto('/germany/en/community/post/');
+  await page.evaluate(() => {
+    history.replaceState(null, '', '?id=public-example&token=private-test#draft');
+    Object.defineProperty(navigator, 'share', {configurable: true, value: undefined});
+  });
+  await page.locator('[data-share-trigger]').click();
+  const link = page.locator('[data-share-service="facebook"]');
+  const shared = new URL(new URL(await link.getAttribute('href')).searchParams.get('u'));
+  expect(shared.pathname).toBe('/germany/en/community/post/');
+  expect(shared.search).toBe('?id=public-example');
+  expect(shared.hash).toBe('');
+});
+
+test('reviewed guides preserve the example salary, German dialogue and Hamburg map credit', async ({page}) => {
+  await page.goto('/germany/en/jobs/accounting-staff-munich/');
+  await page.getByRole('button', {name: 'Decline'}).click();
+  await expect(page.locator('main')).toContainText('€40,000–48,000 per year');
+  await expect(page.locator('main')).toContainText('Example listing – unverified');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await page.goto('/germany/en/learn-german/b1-daily-life-german-route/');
+  await expect(page.locator('main')).toContainText('Könnten wir einen neuen Termin vereinbaren?');
+  await expect(page.getByRole('link', {name:'official Goethe-Institut practice materials'})).toHaveAttribute('href', /goethe\.de\//);
+  await page.goto('/germany/en/living/london-weekend-trip/');
+  await page.locator('main a[href="/germany/en/living/hamburg-weekend-trip/"]').first().click();
+  await expect(page.locator('main h1')).toContainText('Two days in Hamburg');
+  await expect(page.locator('main')).toContainText('© OpenStreetMap contributors');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

@@ -1,0 +1,39 @@
+{
+  "source_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+  "review_date": "2026-12-03",
+  "method": "Direct full translation and review against the current Japanese route. These routes were not imported from the machine-generated drafts.",
+  "pages": [
+    {
+      "key": "living/routes/family",
+      "status": "reviewed",
+      "passages": 29,
+      "notes": "Verified stage sequencing, Standesamt jurisdiction, Japanese diplomatic mission, certified translations, apostilles, childcare terminology, maternity versus childcare terminology, the August admission and one-year-old link label, and AI illustration attribution. Kept individual medical advice paramount. Linked articles require their own reviews.",
+      "official_sources_checked": ["https://familienportal.de/familienportal/lebenslagen/schwangerschaft-geburt/anmeldung-standesamt/anmeldung-kind-standesamt--190402"]
+    },
+    {
+      "key": "living/routes/health",
+      "status": "reviewed",
+      "passages": 27,
+      "notes": "Verified 112 versus 116117 and clarified urgent out-of-hours care, risk of permanent injury and German-language service from KBV. Preserved the 2026/27 and 2027 link labels, ePA, Zusatzbeitrag, insurance distinctions and AI illustration attribution. Linked articles require their own reviews.",
+      "official_sources_checked": ["https://www.116117.de/de/englisch.php"]
+    },
+    {
+      "key": "community/report/complete",
+      "status": "reviewed",
+      "passages": 6,
+      "notes": "Translated the acknowledgement, limits of individual follow-up, urgent safety guidance and privacy wording directly from the current Japanese confirmation page. The selected post ID is preserved; reviewed public detail targets now use their English paths, with new/unreviewed IDs and the board retaining their Japanese fallback. Remains noindex."
+    },
+    {
+      "key": "community/complete",
+      "status": "reviewed",
+      "passages": 28,
+      "notes": "Reviewed the current Japanese publication confirmation and all runtime summary, owner-link, copy, and missing-snapshot labels. The 84-entry display-only Community taxonomy is in content/english-ui/community-taxonomy.json. Original user-entered title, post text, price and storage values remain untouched. Known reviewed public post IDs select their English detail; the owner management link retains its query and token on the corresponding English management page. Noindex and no-referrer retained or added; no live submission performed."
+    },
+    {
+      "key": "community/thanks",
+      "status": "reviewed",
+      "passages": 5,
+      "notes": "Reviewed the generic submission acknowledgement and navigation. The community board and home now link directly to the reviewed English editions. Remains noindex."
+    }
+  ]
+}

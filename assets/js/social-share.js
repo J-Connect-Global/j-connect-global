@@ -11,36 +11,47 @@
   state.initialized = true;
   window[GLOBAL_KEY] = state;
 
+  const english = document.documentElement.lang === "en";
   const SITE_NAME = window.JCONNECT_SITE_IDENTITY.serviceName;
-  const DEFAULT_TEXT = "\u004a\u002d\u0043\u006f\u006e\u006e\u0065\u0063\u0074\u0020\u0047\u0065\u0072\u006d\u0061\u006e\u0079\u306e\u8a18\u4e8b\u3092\u5171\u6709\u3057\u307e\u3059\u3002";
-  const INSTAGRAM_COPY_MESSAGE = "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\u3002\u0049\u006e\u0073\u0074\u0061\u0067\u0072\u0061\u006d\u306e\u0044\u004d\u30fb\u30b9\u30c8\u30fc\u30ea\u30fc\u30ba\u30fb\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\u7b49\u306b\u8cbc\u308a\u4ed8\u3051\u3066\u5171\u6709\u3067\u304d\u307e\u3059\u3002";
-  const COPY_SUCCESS_MESSAGE = "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\u3002";
-  const COPY_ERROR_MESSAGE = "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc\u3067\u304d\u307e\u305b\u3093\u3067\u3057\u305f\u3002\u0055\u0052\u004c\u3092\u9078\u629e\u3057\u3066\u30b3\u30d4\u30fc\u3057\u3066\u304f\u3060\u3055\u3044\u3002";
+  const DEFAULT_TEXT = english ? "An article from J-Connect Germany." : "J-Connect Germanyの記事を共有します。";
+  const INSTAGRAM_COPY_MESSAGE = english ? "Link copied. Paste it into an Instagram message, story or profile." : "リンクをコピーしました。InstagramのDM・ストーリーズ・プロフィール等に貼り付けて共有できます。";
+  const COPY_SUCCESS_MESSAGE = english ? "Link copied." : "リンクをコピーしました。";
+  const COPY_ERROR_MESSAGE = english ? "Could not copy the link. Select and copy the URL instead." : "リンクをコピーできませんでした。URLを選択してコピーしてください。";
   const SHARE_SELECTOR = "[data-social-share]";
   const AUTO_SHARE_SELECTOR = '[data-social-share="auto"]';
   const DIALOG_SELECTOR = "[data-social-share-dialog]";
   const MOBILE_NATIVE_QUERY = "(max-width: 720px)";
-  const LABELS = {
-    trigger: "\u30b7\u30a7\u30a2\u3059\u308b",
-    triggerShort: "\u30b7\u30a7\u30a2",
-    dialogTitle: "\u3053\u306e\u30da\u30fc\u30b8\u3092\u30b7\u30a7\u30a2",
-    close: "\u9589\u3058\u308b",
-    native: "\u5171\u6709",
-    email: "\u30e1\u30fc\u30eb",
-    copy: "\u30ea\u30f3\u30af\u30b3\u30d4\u30fc",
-    instagram: "Instagram\u7528"
+  const LABELS = english ? {
+    trigger: "Share this page", triggerShort: "Share", dialogTitle: "Share this page",
+    close: "Close", native: "Share", email: "Email", copy: "Copy link", instagram: "Instagram"
+  } : {
+    trigger: "シェアする",
+    triggerShort: "シェア",
+    dialogTitle: "このページをシェア",
+    close: "閉じる",
+    native: "共有",
+    email: "メール",
+    copy: "リンクコピー",
+    instagram: "Instagram用"
   };
   const SERVICES = [
-    ["native", LABELS.native, "\u3053\u306e\u30da\u30fc\u30b8\u3092\u5171\u6709"],
-    ["whatsapp", "WhatsApp", "WhatsApp\u3067\u5171\u6709"],
-    ["line", "LINE", "LINE\u3067\u5171\u6709"],
-    ["x", "X", "X\u3067\u5171\u6709"],
-    ["facebook", "Facebook", "Facebook\u3067\u5171\u6709"],
-    ["linkedin", "LinkedIn", "LinkedIn\u3067\u5171\u6709"],
-    ["email", LABELS.email, "\u30e1\u30fc\u30eb\u3067\u5171\u6709"],
-    ["copy", LABELS.copy, "\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc"],
-    ["instagram", LABELS.instagram, "Instagram\u7528\u306b\u30ea\u30f3\u30af\u3092\u30b3\u30d4\u30fc"]
+    ["native", LABELS.native, "このページを共有"],
+    ["whatsapp", "WhatsApp", "WhatsAppで共有"],
+    ["line", "LINE", "LINEで共有"],
+    ["x", "X", "Xで共有"],
+    ["facebook", "Facebook", "Facebookで共有"],
+    ["linkedin", "LinkedIn", "LinkedInで共有"],
+    ["email", LABELS.email, "メールで共有"],
+    ["copy", LABELS.copy, "リンクをコピー"],
+    ["instagram", LABELS.instagram, "Instagram用にリンクをコピー"]
   ];
+
+  if (english) {
+    for (const service of SERVICES) {
+      service[2] = { native: "Share this page", copy: "Copy link", instagram: "Copy link for Instagram" }[service[0]]
+        || "Share via " + service[1];
+    }
+  }
 
   let toastTimer = 0;
   let refreshTimer = 0;
@@ -56,15 +67,14 @@
 
   function pageUrl() {
     const current = new URL(window.location.href);
-    current.hash = "";
-
-    if (current.pathname === "/germany/ja/community/post/" && current.searchParams.get("id")) {
-      return current.href;
+    const publicUrl = new URL(current.pathname, current.origin);
+    const postId = current.searchParams.get("id");
+    if (postId && ["/germany/ja/community/post/", "/germany/en/community/post/"].includes(current.pathname)) {
+      publicUrl.searchParams.set("id", postId);
+      return publicUrl.href;
     }
 
-    const canonical = document.querySelector('link[rel="canonical"]')?.href;
-    if (canonical) return canonical;
-    return current.href;
+    return document.querySelector('link[rel="canonical"]')?.href || publicUrl.href;
   }
 
   function cleanTitle(value) {
@@ -80,8 +90,8 @@
     const h1 = cleanTitle(document.querySelector("main h1, h1")?.textContent);
     const title = cleanTitle(document.title);
     const genericTitles = [
-      "\u6295\u7a3f\u30d5\u30a9\u30fc\u30e0 | J-Connect Global",
-      "\u6295\u7a3f\u304c\u898b\u3064\u304b\u308a\u307e\u305b\u3093 | J-Connect Global"
+      "投稿フォーム | J-Connect Global",
+      "投稿が見つかりません | J-Connect Global"
     ];
 
     if (h1 && (!title || genericTitles.includes(title))) {
@@ -110,7 +120,7 @@
 
   function truncate(value, max) {
     const text = String(value || "").replace(/\s+/g, " ").trim();
-    return text.length > max ? `${text.slice(0, max - 1)}\u2026` : text;
+    return text.length > max ? `${text.slice(0, max - 1)}…` : text;
   }
 
   function shareData(source) {
@@ -233,7 +243,7 @@
     close.className = "social-share-dialog__close";
     close.dataset.shareClose = "true";
     close.setAttribute("aria-label", LABELS.close);
-    close.textContent = "\u00d7";
+    close.textContent = "×";
 
     const grid = document.createElement("div");
     grid.className = "social-share-dialog__grid";

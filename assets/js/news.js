@@ -12,6 +12,17 @@ function initNewsEventsHub() {
   initNewsEventsToc();
 }
 
+function isEnglishNewsHub() {
+  return document.documentElement.lang === 'en';
+}
+function resultCount(total, count) {
+  return isEnglishNewsHub() ? `Showing ${count} of ${total}` : `${total}件中${count}件を表示しています`;
+}
+
+function matchesHubText(card, keyword) {
+  return !keyword || normalize(card.dataset.search + ' ' + card.textContent).includes(keyword);
+}
+
 function renderSectionEmptyState(container, { show, title, body, resetAttribute, showReset }) {
   if (!container) return;
   container.hidden = !show;
@@ -33,7 +44,7 @@ function renderSectionEmptyState(container, { show, title, body, resetAttribute,
     button.className = "living-reset-button news-events-reset";
     button.type = "button";
     button.setAttribute(resetAttribute, "");
-    button.textContent = "絞り込みを解除";
+    button.textContent = isEnglishNewsHub() ? "Clear filters" : "絞り込みを解除";
     actions.append(button);
     children.push(actions);
   }
@@ -79,7 +90,7 @@ function initNewsSection() {
   }
 
   function newsMatches(card, state) {
-    return (!state.keyword || normalize(card.dataset.search).includes(state.keyword))
+    return matchesHubText(card, state.keyword)
       && matchesToken(card.dataset.newsCategory, state.category)
       && matchesToken(card.dataset.newsArea, state.area)
       && matchesToken(card.dataset.newsType, state.type)
@@ -95,8 +106,8 @@ function initNewsSection() {
     const hasFilters = hasActiveFilter(state);
     if (count) {
       count.textContent = totalCount
-        ? `${totalCount}件中${filtered.length}件を表示しています`
-        : "現在公開中のニュース解説はありません。";
+        ? resultCount(totalCount, filtered.length)
+        : isEnglishNewsHub() ? "No news articles are currently available." : "現在公開中のニュース解説はありません。";
     }
 
     const showEmpty = totalCount === 0 || filtered.length === 0;
@@ -104,11 +115,11 @@ function initNewsSection() {
     renderSectionEmptyState(empty, {
       show: showEmpty,
       title: totalCount === 0 || !hasFilters
-        ? "現在公開中のニュース解説はありません"
-        : "条件に合うニュースはありません",
+        ? (isEnglishNewsHub() ? "No news articles are currently available" : "現在公開中のニュース解説はありません")
+        : (isEnglishNewsHub() ? "No matching news articles" : "条件に合うニュースはありません"),
       body: totalCount === 0 || !hasFilters
-        ? "生活情報や注意点は、生活・手続きガイドからも確認できます。"
-        : "条件を少し広げるか、絞り込みを解除してください。",
+        ? (isEnglishNewsHub() ? "For practical advice, visit the living guides." : "生活情報や注意点は、生活・手続きガイドからも確認できます。")
+        : (isEnglishNewsHub() ? "Try a broader search or clear the filters." : "条件を少し広げるか、絞り込みを解除してください。"),
       resetAttribute: "data-news-empty-reset",
       showReset: totalCount > 0 && hasFilters
     });
@@ -168,7 +179,7 @@ function initEventSection() {
   }
 
   function eventMatches(card, state) {
-    return (!state.keyword || normalize(card.dataset.search).includes(state.keyword))
+    return matchesHubText(card, state.keyword)
       && matchesEventPeriod(card.dataset.eventDate, state.period)
       && matchesToken(card.dataset.eventArea, state.area)
       && matchesToken(card.dataset.eventCategory, state.category)
@@ -183,17 +194,17 @@ function initEventSection() {
 
     cards.forEach((card) => setCardVisibility(card, visibleCards.includes(card)));
 
-    if (count) count.textContent = `${totalCount}件中${visibleCards.length}件を表示しています`;
+    if (count) count.textContent = resultCount(totalCount, visibleCards.length);
     const hasFilters = hasActiveFilter(state);
     const showEmpty = visibleCards.length === 0;
     renderSectionEmptyState(empty, {
       show: showEmpty,
       title: totalCount === 0
-        ? "現在公開中のイベント情報はありません"
-        : "条件に合うイベントはありません",
+        ? (isEnglishNewsHub() ? "No events are currently listed" : "現在公開中のイベント情報はありません")
+        : (isEnglishNewsHub() ? "No matching events" : "条件に合うイベントはありません"),
       body: totalCount === 0
-        ? "新しいイベント情報が公開されたときに、この一覧へ追加されます。"
-        : "条件を少し広げるか、絞り込みを解除してください。",
+        ? (isEnglishNewsHub() ? "New listings appear here as they are published." : "新しいイベント情報が公開されたときに、この一覧へ追加されます。")
+        : (isEnglishNewsHub() ? "Try a broader search or clear the filters." : "条件を少し広げるか、絞り込みを解除してください。"),
       resetAttribute: "data-event-empty-reset",
       showReset: totalCount > 0 && hasFilters
     });

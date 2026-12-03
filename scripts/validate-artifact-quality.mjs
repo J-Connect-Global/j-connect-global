@@ -122,9 +122,11 @@ function textContent(value) {
   return decodeAttribute(String(value || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
 }
 
-function classifyTemplate(route, staticHtml) {
+function classifyTemplate(localizedRoute, staticHtml) {
+  const route = localizedRoute.replace(/^\/germany\/en\//, "/germany/ja/");
   if (route === "/") return "redirect";
   if (route === "/germany/ja/") return "portal";
+  if (route === "/germany/ja/learn-german/conversations/") return "hub";
   if (
     /data-generated-public-detail/i.test(staticHtml)
     || /^\/germany\/ja\/community\/posts\/[^/]+\/$/.test(route)
@@ -235,7 +237,7 @@ export function validateArtifactQuality({ siteDir, budget }) {
       .filter(Boolean);
     if (h1s.length > 1) errors.push(`${page.route}: expected at most one meaningful h1, found ${h1s.length}`);
     if (page.indexable && h1s.length !== 1) errors.push(`${page.route}: indexable page must have exactly one meaningful h1`);
-    if (!page.indexable && h1s.length === 0 && !NO_STATIC_H1_ALLOWLIST.has(page.route)) {
+    if (!page.indexable && h1s.length === 0 && !NO_STATIC_H1_ALLOWLIST.has(page.route.replace(/^\/germany\/en\//, "/germany/ja/"))) {
       errors.push(`${page.route}: noindex page has no meaningful static h1`);
     }
 

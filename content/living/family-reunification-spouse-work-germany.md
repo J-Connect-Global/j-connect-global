@@ -3,12 +3,12 @@ id: "L071"
 title: "家族をドイツに呼び寄せるとき｜配偶者・子どもの滞在許可、ドイツ語の条件、配偶者の仕事"
 slug: "family-reunification-spouse-work-germany"
 category: "役所・滞在"
-summary: "ドイツで働く人の配偶者や子どもは、家族の呼び寄せ（Familiennachzug）の滞在許可でドイツに住めます。日本国籍の配偶者は、入国前にドイツ語の証明を出す必要がなく、ビザなしで入国してから滞在許可を申請できます。家族の滞在許可で働けるかどうかも整理しました。"
+summary: "ドイツで働く人が配偶者や子どもを呼び寄せるときの手続きを解説します。ビザなしで入国できるかは来独する人の国籍、配偶者のドイツ語要件の免除は呼び寄せる人の国籍・滞在資格などで判定します。就労の可否と必要書類も確認できます。"
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
-last_verified: "2026-10-29"
+updated_at: "2026-12-03"
+last_verified: "2026-12-03"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/family-reunification-spouse-work-germany/"
 tags: ["家族", "滞在許可", "配偶者", "子連れ", "仕事"]
@@ -32,12 +32,12 @@ official_sources:
 
 # 家族をドイツに呼び寄せるとき｜配偶者・子どもの滞在許可、ドイツ語の条件、配偶者の仕事
 
-ドイツで働いている人の配偶者や子どもは、「家族の呼び寄せ（Familiennachzug）」のための滞在許可で、ドイツに一緒に住めます。日本国籍の家族には、手続きが簡単になる特例があります。
+ドイツで働く人は、条件を満たせば「家族の呼び寄せ（Familiennachzug）」で配偶者や子どもと一緒に暮らせます。まず、ドイツに来る人と、すでにドイツに住んでいて呼び寄せる人のどちらが日本国籍かを確認してください。
 
 ## 日本国籍の家族の場合のポイント
 
 - **ビザなしで入国して、ドイツで申請できる**：日本国籍の人は、家族の呼び寄せのために、ビザなしでドイツに入国し、その後で住む地域の外国人局（Ausländerbehörde）に滞在許可を申請できます（[Make it in Germany](https://www.make-it-in-germany.com/de/leben-in-deutschland/familiennachzug/zu-nicht-eu-buerger/)）。
-- **入国前のドイツ語の証明は原則不要**：配偶者の呼び寄せでは、原則として簡単なドイツ語（A1）の証明が求められます。ただし、日本は、配偶者がこの証明を出さなくてよい国の一覧に入っています（[連邦移民難民庁](https://www.bamf.de/SharedDocs/Anlagen/DE/MigrationAufenthalt/Ehegattennachzug/ehegattennachzug.pdf?__blob=publicationFile&v=18)）。
+- **ドイツ語の証明は、呼び寄せる人の国籍・滞在資格などで判定**：原則は配偶者に初級ドイツ語（A1）が必要です。ただし、ドイツに住む側が日本国籍など、国籍により長期滞在目的でもビザなし入国が認められる外国人なら、合流する配偶者はこの要件を免除されます。逆に、ドイツに来る側が日本国籍という理由だけでは、この国籍による免除には該当しません（[滞在法 第30条](https://www.gesetze-im-internet.de/aufenthg_2004/__30.html)、[滞在令 第41条](https://www.gesetze-im-internet.de/aufenthv/__41.html)）。
 
 また、EUブルーカードや企業内転勤（ICT）の滞在許可を持つ人の配偶者も、ドイツ語の証明が不要とされています（[連邦移民難民庁](https://www.bamf.de/DE/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Familie/NachzugZuDrittstaatlern/nachzug-zu-drittstaatlern-node.html)）。
 
@@ -50,11 +50,11 @@ official_sources:
 - **2. 入国する** — 日本国籍ならビザなしで入国できる
 - **3. 住民登録** — 引っ越しから2週間以内に届け出る
 - **4. 外国人局で申請** — 家族の呼び寄せの滞在許可を申請する
-- **配偶者のドイツ語の証明（A1）** — 日本国籍の配偶者は、入国前のドイツ語の証明が原則不要です
+- **配偶者のドイツ語の証明（A1）** — 来独する人の国籍だけで判断せず、ドイツに住む側の国籍・滞在資格や個別の免除理由を確認します
 
-出典：連邦移民難民庁、Make it in Germany（2026年10月29日参照）
+出典：ドイツ滞在法第30条第1項第3文第4・5号、滞在令第41条第1項（2026年12月3日確認）
 
-整理：J-Connect。連邦移民難民庁とMake it in Germanyの資料に基づく（2026年10月29日参照）。
+2026年12月3日訂正：日本国籍の配偶者が一律にA1証明を免除されると読める記載を改め、ビザなし入国と語学要件の判定対象を明確にしました。
 :::
 
 ![家族の渡航に向けて書類と荷物を準備する家庭](/assets/images/living/family-reunification-spouse-work-germany-scene-20261202.webp "AI生成の編集イメージ。家族の渡航に向けて書類と荷物を準備する家庭。")

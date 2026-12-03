@@ -1,0 +1,667 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script data-jconnect-theme-init="">
+  (function () {
+    try {
+      var saved = localStorage.getItem('jconnect-theme');
+      var theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.style.colorScheme = 'light';
+    }
+  })();
+  </script>
+<script src="/assets/js/site-identity.js"></script>
+<title>Build a personalised checklist for German paperwork | J-Connect Germany</title>
+  <meta name="description" content="Select your situation, from arriving in Germany or moving house to having a baby, finding childcare, changing jobs or returning to Japan. Get a checklist organised by timing, with related articles.">
+  <meta name="theme-color" content="#f7f3ee">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://j-connect-global.com/germany/en/tools/navi/">
+  <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/tools/navi/">
+  <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/tools/navi/">
+  <meta property="og:title" content="Build a personalised checklist for German paperwork | J-Connect Germany">
+  <meta property="og:description" content="Select your situation, from arriving in Germany or moving house to having a baby, finding childcare, changing jobs or returning to Japan. Get a checklist organised by timing, with related articles.">
+  <meta property="og:url" content="https://j-connect-global.com/germany/en/tools/navi/">
+  <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Connect Germany">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Build a personalised checklist for German paperwork | J-Connect Germany">
+  <meta name="twitter:description" content="Select your situation, from arriving in Germany or moving house to having a baby, finding childcare, changing jobs or returning to Japan. Get a checklist organised by timing, with related articles.">
+  <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
+
+
+<link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+<link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">
+  <link rel="stylesheet" href="/assets/css/jc-ai-tools.css?v=20261116d">
+<style>
+/* Page-specific styles. Shared site styles live in the common site stylesheet. */
+:root{
+  --red:#e8002d;
+  --orange:#0067c9;
+  --yellow:#8eb6e5;
+  --teal:#00b4a6;
+  --blue:#2f6df5;
+  --purple:#7c3aed;
+  --accent-blue:#0067c9;
+  --cream:#f4f8fc;
+  --paper:#ffffff;
+  --ink:#1a1014;
+  --muted:#6b5e68;
+  --border:#ede5e0;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(26,16,20,.08);
+  --radius-xl:10px;
+  --radius-lg:9px;
+  --radius-md:16px;
+  --max:1180px;
+}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:26px 18px 60px}
+
+.hero,.content{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}
+
+.hero-main,.hero-side,.panel{
+      background:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);
+      border:1px solid var(--border);border-radius:var(--radius-xl);box-shadow:var(--shadow)
+    }
+
+.hero-main,.hero-side,.panel{padding:28px}
+
+.eyebrow{
+      display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:#fff;
+      border:1px solid var(--border);font-size:13px;color:var(--muted);margin-bottom:18px
+    }
+
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.03em;margin:0 0 16px}
+
+.lead{font-size:18px;color:#433841}
+
+.quick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px}
+
+.mini{background:#fff;border:1px solid var(--border);border-radius:18px;padding:16px}
+
+.form-wrap{margin-top:24px}
+
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+.field{display:flex;flex-direction:column;gap:8px}
+
+.field.full{grid-column:1/-1}
+
+label{font-size:14px;font-weight:700}
+
+.input,select,textarea{
+      width:100%;padding:14px 15px;border-radius:16px;border:1px solid var(--border);
+      background:#fff;font:inherit;color:var(--ink)
+    }
+
+textarea{min-height:180px;resize:vertical}
+
+.submit{
+      margin-top:16px;display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;
+      border:none;border-radius:999px;background:linear-gradient(90deg,var(--red),var(--orange));
+      color:#fff;font-weight:800;font:inherit;cursor:pointer
+    }
+
+.submit[disabled]{opacity:.7;cursor:not-allowed}
+
+.panel h2{margin:0 0 12px;font-size:28px}
+
+.panel h3{margin:20px 0 8px;font-size:20px}
+
+.panel p,.panel li{color:#314f70}
+
+.list{padding-left:20px;margin:0}
+
+.note{font-size:13px;color:var(--muted)}
+
+.status-box{
+      display:none;
+      margin-top:16px;
+      padding:14px 16px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background:#fff;
+      font-size:14px
+    }
+
+.status-box.show{display:block}
+
+.status-success{border-color:#cfe9d8;background:#f4fbf6;color:#1d5c33}
+
+.status-error{border-color:#f3d0d6;background:#f8fbff;color:#9d2235}
+
+.footer{max-width:var(--max);margin:0 auto 32px;padding:0 18px}
+
+@media (max-width:960px){
+.hero,.content,.form-grid,.quick-grid{grid-template-columns:1fr}
+}
+
+/* PR3 static/support polish: align support pages with the Community visual system. */
+.wrap{max-width:1120px;padding:24px 16px 56px}
+
+.hero,
+.content{gap:16px}
+
+.hero-main,
+.hero-side,
+.panel,
+.mini{
+  background:rgba(255,255,255,.94);
+  border-color:var(--line);
+  border-radius:9px;
+  box-shadow:0 8px 18px rgba(30,58,95,.06);
+}
+
+.hero-main{box-shadow:0 10px 24px rgba(30,58,95,.07)}
+
+.eyebrow{
+  color:var(--site-navy);
+  border-color:var(--line);
+  background:var(--site-blue-soft);
+  font-weight:900;
+}
+
+h1,
+.panel h2,
+.panel h3,
+.hero-side h2,
+.mini strong,
+label{color:var(--site-navy);letter-spacing:0}
+
+.lead,
+.panel p,
+.panel li,
+.mini{line-height:1.8;color:#34414d}
+
+.input,
+select,
+textarea{
+  border-color:var(--line);
+  border-radius:14px;
+  color:var(--text);
+}
+
+.input:focus,
+select:focus,
+textarea:focus{
+  border-color:var(--site-navy);
+  outline:none;
+  box-shadow:var(--site-focus-ring);
+}
+
+.submit{
+  min-height:44px;
+  background:var(--site-navy);
+  box-shadow:0 10px 22px rgba(30,58,95,.18);
+}
+
+:root[data-theme="dark"] .hero-main,
+:root[data-theme="dark"] .hero-side,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .mini{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+  box-shadow:var(--shadow, 0 16px 36px rgba(0,0,0,.24));
+}
+
+:root[data-theme="dark"] .eyebrow{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-primary-soft, rgba(69,151,232,.16));
+  color:var(--color-primary, #67b7ff);
+}
+
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] .panel h2,
+:root[data-theme="dark"] .panel h3,
+:root[data-theme="dark"] .hero-side h2,
+:root[data-theme="dark"] .mini strong,
+:root[data-theme="dark"] label{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] .lead,
+:root[data-theme="dark"] .panel p,
+:root[data-theme="dark"] .panel li,
+:root[data-theme="dark"] .mini,
+:root[data-theme="dark"] .note{
+  color:var(--surface-card-muted, #526170);
+}
+
+:root[data-theme="dark"] .input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-input-bg, #0f1d30);
+  color:var(--color-input-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .input::placeholder,
+:root[data-theme="dark"] textarea::placeholder{
+  color:var(--color-text-muted, #a8bad0);
+}
+
+:root[data-theme="dark"] .submit{
+  border:1px solid var(--color-primary, #67b7ff);
+  background:var(--color-primary, #67b7ff);
+  color:#061321;
+  box-shadow:none;
+}
+
+:root[data-theme="dark"] .submit:hover,
+:root[data-theme="dark"] .submit:focus-visible{
+  background:#9ccdff;
+  color:#061321;
+}
+
+:root[data-theme="dark"] .submit[disabled]{
+  border-color:var(--color-border, #263a52);
+  background:#0b1626;
+  color:#71859d;
+  opacity:1;
+}
+
+:root[data-theme="dark"] .status-box{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-chip-bg, #0f1d30);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .status-success{
+  border-color:rgba(98,218,146,.38);
+  background:rgba(22,96,61,.24);
+  color:#a9f0c5;
+}
+
+:root[data-theme="dark"] .status-error{
+  border-color:rgba(255,141,154,.42);
+  background:rgba(97,31,43,.35);
+  color:#ffc7cf;
+}
+
+:root[data-theme="dark"] body .hero-main,
+:root[data-theme="dark"] body .hero-side,
+:root[data-theme="dark"] body .panel,
+:root[data-theme="dark"] body .mini{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] body h1,
+:root[data-theme="dark"] body .panel h2,
+:root[data-theme="dark"] body .panel h3,
+:root[data-theme="dark"] body .hero-side h2,
+:root[data-theme="dark"] body .mini strong,
+:root[data-theme="dark"] body label{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] body .lead,
+:root[data-theme="dark"] body .panel p,
+:root[data-theme="dark"] body .panel li,
+:root[data-theme="dark"] body .mini,
+:root[data-theme="dark"] body .note{
+  color:var(--surface-card-muted, #526170);
+}
+
+@media (max-width:640px){
+  .wrap{padding:18px 12px 44px}
+  .hero-main,.hero-side,.panel{border-radius:18px;padding:18px}
+  h1{font-size:clamp(28px,9vw,36px)}
+  .lead{font-size:15px}
+  .hero-side h2,.panel h2{font-size:22px}
+}
+.le-result[hidden],#letterForm [hidden],#letterResult [hidden]{display:none!important}
+.le-mode{border:0;padding:0;margin:0 0 14px;display:flex;gap:16px;flex-wrap:wrap}
+.le-mode legend{font-size:14px;font-weight:700;margin-bottom:8px}
+.le-radio,.le-consent{font-weight:400;display:flex;gap:8px;align-items:flex-start}
+.le-consent{font-size:14px;margin:14px 0}
+#fileField,#textField{margin-bottom:14px}
+.le-result{margin-top:22px;scroll-margin-top:96px}
+.le-result.is-entering .le-ai-panel{opacity:0;transform:translateY(16px)}
+.le-ai-panel{transition:opacity .6s ease,transform .6s ease;background:linear-gradient(180deg,#eef5ff 0%,#f6f9fe 100%);border:1px solid #cfe0f5;border-radius:24px;padding:24px;box-shadow:0 10px 24px rgba(30,58,95,.07)}
+.le-ai-head{display:flex;align-items:center;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.le-ai-avatar{flex:0 0 auto;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#0067c9;color:#fff}
+.le-ai-label{margin:0;font-weight:800;color:#0b3a6e;font-size:18px}
+.le-ai-sub{margin:2px 0 0;font-size:13px;color:#4f5f70}
+.le-ai-head .le-badge{margin:0 0 0 auto}
+.le-card{background:#fff;border:1px solid #dde8f5;border-radius:16px;padding:18px 20px;margin-top:14px}
+.le-card h3{margin:0 0 10px;font-size:18px;color:#0b3a6e;padding-left:10px;border-left:4px solid #0067c9}
+.le-card-main h2{margin:0 0 6px;font-size:clamp(22px,3vw,30px);color:#0b3a6e}
+.le-sender{margin:0 0 10px;font-size:13px;color:#4f5f70}
+.le-summary{margin:0;font-size:17px;line-height:1.8;color:#1f2d3d}
+.le-urgency-reason{margin:10px 0 0;font-size:14px;color:#4f5f70}
+.le-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.le-grid .le-card{margin-top:14px}
+.le-list{margin:0;padding-left:20px;line-height:1.8}
+.le-list li+li{margin-top:6px}
+.le-steps{margin:0;padding:0;list-style:none;counter-reset:step}
+.le-steps li{position:relative;padding:0 0 12px 40px;counter-increment:step;line-height:1.7}
+.le-steps li::before{content:counter(step);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#0067c9;color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
+.le-steps strong{display:block;color:#0b3a6e}
+.le-prose{margin:0;line-height:1.85;white-space:pre-wrap}
+.le-card-warn{background:#fffaf0;border-color:#f1dfb5}
+.le-card-warn h3{border-left-color:#e0a800}
+.le-feedback{background:#f3f8ff;border-color:#c9dcf3}
+.le-feedback-lead{margin:0 0 12px;line-height:1.7}
+.le-feedback-buttons{display:flex;gap:10px;flex-wrap:wrap}
+.le-fb-btn{border:1px solid #9fc0e6;background:#fff;color:#0b3a6e;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer}
+.le-fb-btn[aria-pressed="true"]{background:#0067c9;border-color:#0067c9;color:#fff}
+.le-feedback-form{margin-top:14px;display:grid;gap:12px}
+.le-feedback-form textarea{min-height:110px}
+.le-feedback-form textarea.le-fb-small{min-height:70px}
+.le-disclaimer{margin:16px 0 0;font-size:12.5px;color:#5c6b7a;line-height:1.7}
+@media (max-width:760px){.le-grid{grid-template-columns:1fr}.le-ai-panel{padding:16px}.le-ai-head .le-badge{margin-left:0}}
+.le-badge{display:inline-block;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin-bottom:10px}
+.le-badge.high{background:#fde8eb;color:#9d2235}
+.le-badge.medium{background:#fff4dc;color:#7a5200}
+.le-badge.low{background:#e7f5ec;color:#1d5c33}
+.le-terms{display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:6px 14px;margin:0}
+.le-terms dt{font-weight:700}
+.le-terms dd{margin:0}
+.le-reply{white-space:pre-wrap;background:#f4f8fc;border:1px solid var(--border);border-radius:12px;padding:14px;font-family:inherit;font-size:15px;line-height:1.7}
+.le-copy{border:1px solid var(--border);background:#fff;border-radius:10px;padding:8px 14px;cursor:pointer}
+.le-caution{border-left:4px solid #e0a800;padding-left:14px;margin-top:16px}
+</style>
+<script>
+(function () {
+  var segments = location.pathname.split('/').filter(Boolean);
+  if (segments.length && /\.html$/i.test(segments[segments.length - 1])) segments.pop();
+
+  var localeIndex = -1;
+  for (var i = 0; i < segments.length; i++) {
+    if (segments[i] === 'ja' || segments[i] === 'de') { localeIndex = i; break; }
+  }
+
+  var depth = localeIndex >= 0 ? (segments.length - localeIndex) : Math.max(segments.length - 1, 0);
+  var prefix = depth === 0 ? './' : '../'.repeat(depth);
+
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = '/assets/css/cookie-consent.css';
+  document.head.appendChild(css);
+
+  var js = document.createElement('script');
+  js.src = '/assets/js/cookie-consent.js';
+  js.defer = true;
+  document.head.appendChild(js);
+})();
+</script>
+
+  <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"WebPage","name":"Plan your paperwork","description":"Create a personalised checklist of administrative tasks.","inLanguage":"en","url":"https://j-connect-global.com/germany/en/tools/navi/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
+  <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://j-connect-global.com/germany/en/"},{"@type":"ListItem","position":2,"name":"Everyday life & paperwork","item":"https://j-connect-global.com/germany/en/living/"},{"@type":"ListItem","position":3,"name":"Plan your paperwork","item":"https://j-connect-global.com/germany/en/tools/navi/"}]}</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer="" src="/assets/js/edition-link.js"></script>
+</head>
+<body>
+<!-- LAYOUT:ja-header:start -->
+<a class="jc-skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/germany/en/" aria-label="J-Connect Germany home">
+      <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
+      <span class="brand-region" lang="en">GERMANY</span>
+    </a>
+    <div class="header-actions">
+      <a class="edition-link" data-edition="" href="/germany/ja/tools/navi/" lang="ja">日本語</a>
+      <details class="header-category header-category-menu" aria-label="Browse categories">
+        <summary class="header-category-trigger" aria-label="Site menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </summary>
+        <div class="category-dropdown">
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/living/travel/">Travel &amp; weekend trips</a>
+          <a href="/germany/en/tools/">AI tools</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/living/" class="active" aria-current="location">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+      </details>
+      <form class="header-search" action="/germany/en/search/" method="get" role="search">
+        <label class="search-box" aria-label="Site search">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+          <input type="search" name="q" aria-label="Site search" placeholder="Search J-Connect">
+        </label>
+        <button class="search-btn" type="submit" aria-label="Search">
+          <span class="search-btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+        </button>
+      </form>
+      <button class="theme-toggle" type="button" data-theme-toggle="" aria-pressed="false" aria-label="Switch to dark mode">
+        <span class="theme-toggle-track" aria-hidden="true">
+          <span class="theme-toggle-icon theme-toggle-sun">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle-icon theme-toggle-moon">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.4 14.6A7.7 7.7 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z"></path>
+            </svg>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+  <div class="header-navigation">
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
+      <a href="/germany/en/living/" class="active" aria-current="location">Everyday life &amp; paperwork</a>
+      <a href="/germany/en/living/travel/">Travel</a>
+      <a href="/germany/en/events/">News &amp; events</a>
+      <a href="/germany/en/learn-german/">Learn German</a>
+      <a href="/germany/en/community/">Community</a>
+      <a href="/germany/en/jobs/">Jobs</a>
+    </nav>
+  </div>
+</header>
+<!-- LAYOUT:ja-header:end -->
+
+  <main id="main-content" tabindex="-1" class="wrap jcai-main">
+    <section class="jcai-head">
+      <div class="eyebrow">AI Procedure Navi</div>
+      <h1>A paperwork checklist for your situation</h1>
+      <p class="lead">Select the situations that apply to you. The AI groups likely tasks by when you need to do them and links to relevant J-Connect guides.</p>
+      <ol class="jcai-flow"><li><strong>1. Choose your situation</strong> Arriving in Germany, having a baby, moving home and more.</li><li><strong>2. Understand the details</strong> See the steps and deadlines in order.</li><li><strong>3. Read the guides</strong> Find links to more detailed articles.</li><li><strong>Print your checklist</strong> Tick tasks off as you go.</li></ol>
+      <div data-jcai-share="" style="margin-top:14px"></div>
+    </section>
+    <section class="jcai-panel jcai-form-panel">
+      <h2>Choose your situation</h2>
+        <form class="jcai-form" id="naviForm" novalidate="">
+          <div class="field"><label>Your circumstances (select all that apply)</label>
+            <div class="jcai-chips" id="situations"><button type="button" class="jcai-chip" aria-pressed="false">I have just arrived in Germany</button><button type="button" class="jcai-chip" aria-pressed="false">I’m moving within Germany</button><button type="button" class="jcai-chip" aria-pressed="false">I’m expecting a baby</button><button type="button" class="jcai-chip" aria-pressed="false">I’m looking for a Kita place for my child</button><button type="button" class="jcai-chip" aria-pressed="false">I’m starting or changing jobs</button><button type="button" class="jcai-chip" aria-pressed="false">I’m renewing my residence permit</button><button type="button" class="jcai-chip" aria-pressed="false">I’m considering permanent residence or an EU Blue Card</button><button type="button" class="jcai-chip" aria-pressed="false">I’m buying a car or exchanging my driving licence</button><button type="button" class="jcai-chip" aria-pressed="false">I’m returning to Japan permanently</button></div></div>
+          <div class="jcai-row">
+            <div class="field"><label for="household">Household</label>
+              <select id="household"><option>Living alone</option><option>Couple or partners</option><option>Family with children</option></select></div>
+            <div class="field"><label for="work">Employment</label>
+              <select id="work"><option>Employee</option><option>Student</option><option>Self-employed or freelance</option><option>Looking for work</option><option>Accompanying a spouse</option></select></div>
+          </div>
+          <div class="field"><label for="extra">Additional context (optional)</label>
+            <textarea id="extra" maxlength="1000" style="min-height:80px" placeholder="e.g. My spouse is a foreign national, I’m expecting a baby in March or I live in NRW."></textarea></div>
+          <label class="jcai-check"><input type="checkbox" id="consent"><span>I agree that my input will be sent to the AI provider (OpenAI, United States) solely to generate a response, and I accept the usage notes below (see our <a href="/germany/en/privacy/#p5">privacy policy</a>.</span></label>
+          <button class="submit" id="naviSubmit" type="submit">Create my checklist</button>
+          <div class="status-box" id="naviStatus" aria-live="polite"></div>
+        </form>
+    </section>
+
+    <section class="jcai-result" id="naviResult" hidden="" tabindex="-1">
+      <div class="jcai-ai-panel">
+        <div class="jcai-ai-head">
+          <div class="jcai-avatar"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"></rect><path d="M12 4v4"></path><circle cx="12" cy="3.5" r="1"></circle><circle cx="9" cy="13.5" r="1.3" fill="currentColor"></circle><circle cx="15" cy="13.5" r="1.3" fill="currentColor"></circle><path d="M2 12v3M22 12v3"></path></svg></div>
+          <div><p class="jcai-ai-label">Your paperwork checklist</p><p class="jcai-ai-sub">This is general guidance. Check deadlines and required documents with the responsible office.</p></div>
+        </div>
+        <div class="jcai-card"><h3 id="nTitle"></h3><p id="nSummary" style="margin:0;line-height:1.8"></p>
+          <p style="margin:12px 0 0"><button type="button" class="jcai-btn-sub" id="printBtn">Print</button></p></div>
+        <div id="nPhases"></div>
+        <div class="jcai-card jcai-card-warn" id="nWarnWrap"><h3>Important points to check</h3><ul class="jcai-list" id="nWarn"></ul></div>
+        <div id="naviFeedbackExtras"></div>
+        <div id="naviFeedback"></div>
+        <p class="jcai-disclaimer">AI generates this checklist and it may omit required steps. The operator accepts no liability for the results of using it, except where liability cannot be excluded by law.</p>
+      </div>
+    </section>
+    <section class="jcai-info">
+      <div class="panel">
+        <h2>More AI tools</h2>
+        <div class="jcai-tool-links">
+          <a href="/germany/en/tools/">All AI tools</a>
+          <a href="/germany/en/tools/letter-explainer/">Explain a letter</a>
+          <a href="/germany/en/tools/ask/">Ask the AI</a>
+          <a href="/germany/en/tools/write/">Draft a letter or email</a>
+          <a href="/germany/en/tools/navi/">Plan your paperwork</a>
+          <a href="/germany/en/tools/form-helper/">Help with forms</a>
+          <a href="/germany/en/tools/conversation/">Conversation practice</a>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Before you use this tool</h2>
+        <ul class="list">
+          <li>AI provides general information, not legal, tax or medical advice. Confirm deadlines, amounts and matters affecting your residence status with the responsible office.</li>
+          <li>Do not enter personal information such as your name, address or bank account number. Your input is sent to the OpenAI API solely to generate an answer. J-Connect does not store it.</li>
+          <li><strong>Disclaimer: </strong>The accuracy, completeness and currency of answers are not guaranteed. The operator accepts no liability for decisions or procedures based on an answer, except where liability cannot be excluded by law.</li>
+          <li>During periods of high demand, the daily limit may be reached and the tool may become unavailable.</li>
+        </ul>
+        <p class="note">Last updated: 2026-11-15</p>
+      </div>
+    </section>
+  </main>
+  <!-- LAYOUT:ja-footer:start -->
+  <footer class="page-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+        <div class="footer-copy">
+          <div class="footer-title">J-CONNECT GERMANY</div>
+          <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
+          <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
+          <div class="footer-meta">© 2026 J-Connect Global</div>
+        </div>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <div class="footer-heading">Explore</div>
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/en/living/">Guides</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Categories</div>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Help &amp; information</div>
+          <a href="/germany/en/jobs/posting/">List a job</a>
+          <a href="/germany/en/contact/">contact us</a>
+          <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
+          <a href="/germany/en/terms/">Terms of use</a>
+          <a href="/germany/en/privacy/">Privacy</a>
+          <a href="/germany/en/impressum/">Legal notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- LAYOUT:ja-footer:end -->
+
+  <script src="/assets/js/data-sources.js"></script>
+  <script src="/assets/js/en/jc-ai-tools.js?v=20261116d"></script>
+  <script data-english-localize="">
+  (function () {
+    var form = document.getElementById('naviForm');
+    var box = document.getElementById('naviStatus');
+    var btn = document.getElementById('naviSubmit');
+    var result = document.getElementById('naviResult');
+    var last = null;
+    var fb = JCAI.feedback(document.getElementById('naviFeedback'), "Plan your paperwork", function () { return last; });
+    if (!JCAI.ready) { JCAI.status(box, 'error', "This tool is being prepared."); btn.disabled = true; }
+    document.querySelectorAll('#situations .jcai-chip').forEach(function (c) { c.addEventListener('click', function () { c.setAttribute('aria-pressed', String(c.getAttribute('aria-pressed') !== 'true')); }); });
+    document.getElementById('printBtn').addEventListener('click', function () { window.print(); });
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      if (!document.getElementById('consent').checked) { JCAI.status(box, 'error', "Please agree to the terms for processing your input."); return; }
+      var picked = Array.prototype.map.call(document.querySelectorAll('#situations .jcai-chip[aria-pressed="true"]'), function (c) { return c.textContent; });
+      var extra = document.getElementById('extra').value.trim();
+      if (!picked.length && extra.length < 5) { JCAI.status(box, 'error', "Choose at least one situation or describe it in the additional context field."); return; }
+      var situation = "Situation:  " + (picked.join(", ") || "(None selected)") + "\nHousehold:  " + document.getElementById('household').value + "\nEmployment:  " + document.getElementById('work').value + (extra ? "\nAdditional context:  " + extra : '');
+      btn.disabled = true; btn.textContent = "Preparing your checklist (20–40 seconds)…";
+      JCAI.status(box, 'success', "Finding related articles and building your checklist.");
+      var articles = [], seen = {};
+      var queries = picked.length ? picked : [extra];
+      for (var i = 0; i < queries.length; i++) {
+        (await JCAI.searchArticles(queries[i], 6)).forEach(function (a) { if (!seen[a.url] && articles.length < 25) { seen[a.url] = a; articles.push({ title: a.title, url: a.url }); } });
+      }
+      var res = await JCAI.post('navi', { situation: situation, articles: articles });
+      btn.disabled = false; btn.textContent = "Create my checklist";
+      if (!res.ok) { JCAI.status(box, 'error', res.error || "Could not generate a result."); return; }
+      JCAI.status(box, '', '');
+      var r = res.result;
+      document.getElementById('nTitle').textContent = r.title || "Your paperwork checklist";
+      document.getElementById('nSummary').textContent = r.summary;
+      var wrap = document.getElementById('nPhases'); wrap.textContent = '';
+      (r.phases || []).forEach(function (p) {
+        var card = JCAI.el('div', { class: 'jcai-card' });
+        card.appendChild(JCAI.el('h3', null, p.phase));
+        var ul = JCAI.el('ul', { class: 'jcai-steps' });
+        (p.steps || []).forEach(function (st) {
+          var li = JCAI.el('li');
+          li.appendChild(JCAI.el('strong', null, st.title));
+          li.appendChild(document.createTextNode(st.detail));
+          if (st.deadline) { li.appendChild(document.createElement('br')); li.appendChild(JCAI.el('span', { class: 'jcai-deadline' }, "Typical deadline: " + st.deadline)); }
+          if (st.article_url && seen[st.article_url]) { li.appendChild(document.createElement('br')); li.appendChild(JCAI.el('a', { href: st.article_url }, "Learn more: " + seen[st.article_url].title)); }
+          ul.appendChild(li);
+        });
+        card.appendChild(ul);
+        wrap.appendChild(card);
+      });
+      var warn = document.getElementById('nWarn'); warn.textContent = '';
+      (r.warnings || []).forEach(function (w) { warn.appendChild(JCAI.el('li', null, w)); });
+      document.getElementById('nWarnWrap').hidden = !(r.warnings || []).length;
+      last = { situation: situation, result: r };
+      fb.reset();
+      var ex = document.getElementById('naviFeedbackExtras'); ex.textContent = '';
+      JCAI.toolbar(ex, function () { return document.querySelector('#naviResult .jcai-ai-panel'); }, "Paperwork checklist");
+      var rel = JCAI.el('div'); ex.appendChild(rel);
+      JCAI.related(rel, picked.join(' ') + ' ' + extra, { limit: 4, exclude: Object.keys(seen) });
+      JCAI.followUp(ex, "Plan your paperwork", function () { return last; });
+      JCAI.reveal(result);
+    });
+  })();
+  </script>
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/social-share.js"></script>
+<script src="/assets/js/en/jc-chat-widget.js?v=20261202b" defer=""></script>
+
+
+<script src="/assets/js/english-search-form.js"></script>
+</body></html>

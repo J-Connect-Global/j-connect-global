@@ -1,4 +1,17 @@
 const GERMAN_NEWS_DATA_URL = "/assets/data/news.json";
+const GERMAN_NEWS_LABELS = {
+  loading: "ドイツ語ニュース素材を読み込んでいます",
+  loadingDetail: "外部ニュースの公開データを確認しています。",
+  empty: "現在利用できるドイツ語ニュース素材はありません",
+  emptyDetail: "このページの読解手順や、ほかの教材・リソースも学習に利用できます。",
+  error: "ドイツ語ニュース素材を一時的に表示できません",
+  errorDetail: "時間をおいて再読み込みしてください。このページの読解手順は引き続き利用できます。",
+  external: "外部ニュース",
+  material: "ドイツ語ニュース素材",
+  reading: "読解",
+  vocabulary: "語彙",
+  read: "外部記事で読む"
+};
 
 (function () {
   if (document.readyState === "loading") {
@@ -21,8 +34,8 @@ function renderGermanNewsLearningLoading(list) {
   list.setAttribute("aria-busy", "true");
   list.innerHTML = `
     <div class="news-events-empty" role="status">
-      <h3>ドイツ語ニュース素材を読み込んでいます</h3>
-      <p>外部ニュースの公開データを確認しています。</p>
+      <h3>${GERMAN_NEWS_LABELS.loading}</h3>
+      <p>${GERMAN_NEWS_LABELS.loadingDetail}</p>
     </div>
   `;
 }
@@ -47,8 +60,8 @@ function renderGermanNewsLearningItems(list, items) {
   if (!items.length) {
     list.innerHTML = `
       <div class="news-events-empty" role="status">
-        <h3>現在利用できるドイツ語ニュース素材はありません</h3>
-        <p>このページの読解手順や、ほかの教材・リソースも学習に利用できます。</p>
+        <h3>${GERMAN_NEWS_LABELS.empty}</h3>
+        <p>${GERMAN_NEWS_LABELS.emptyDetail}</p>
       </div>
     `;
     return;
@@ -61,8 +74,8 @@ function renderGermanNewsLearningError(list) {
   list.setAttribute("aria-busy", "false");
   list.innerHTML = `
     <div class="news-events-empty" role="status">
-      <h3>ドイツ語ニュース素材を一時的に表示できません</h3>
-      <p>時間をおいて再読み込みしてください。このページの読解手順は引き続き利用できます。</p>
+      <h3>${GERMAN_NEWS_LABELS.error}</h3>
+      <p>${GERMAN_NEWS_LABELS.errorDetail}</p>
     </div>
   `;
 }
@@ -74,11 +87,11 @@ function renderGermanNewsLearningCard(item) {
   const date = firstNonEmpty(item.published_at, "");
 
   return `<a class="jc-article-card learn-resource-card german-news-learning-card" href="${escapeAttribute(item.url)}" target="_blank" rel="noopener noreferrer">
-  <div class="jc-card-meta"><span>外部ニュース</span><span>ドイツ語ニュース素材</span>${date ? `<span>${escapeHtml(date)}</span>` : ""}</div>
+  <div class="jc-card-meta"><span>${GERMAN_NEWS_LABELS.external}</span><span>${GERMAN_NEWS_LABELS.material}</span>${date ? `<span>${escapeHtml(date)}</span>` : ""}</div>
   <h3>${escapeHtml(title)}</h3>
   <p>${escapeHtml(summary)}</p>
-  <div class="jc-chip-row"><span class="jc-chip">${escapeHtml(sourceName)}</span><span class="jc-chip">読解</span><span class="jc-chip">語彙</span></div>
-  <span class="jc-read-more">外部記事で読む</span>
+  <div class="jc-chip-row"><span class="jc-chip">${escapeHtml(sourceName)}</span><span class="jc-chip">${GERMAN_NEWS_LABELS.reading}</span><span class="jc-chip">${GERMAN_NEWS_LABELS.vocabulary}</span></div>
+  <span class="jc-read-more">${GERMAN_NEWS_LABELS.read}</span>
 </a>`;
 }
 

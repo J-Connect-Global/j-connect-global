@@ -1,0 +1,18 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">NRW ice rink dates, winter 2026/27</title>
+<desc id="d">Düsseldorf runs 6 November–10 January, Cologne 23 November–10 January and Essen 5 December–6 January. School holidays run 23 December–6 January. Individual rinks have closure dates and special opening hours.</desc>
+<rect width="1200" height="675" rx="28" fill="#eaf2f7"/>
+<g font-family="Noto Sans CJK JP,Noto Sans JP,sans-serif">
+<text x="56" y="68" font-size="38" font-weight="700" fill="#12334b">When can you skate during the holidays?</text>
+<text x="58" y="105" font-size="22" fill="#426274">Three NRW ice rinks, November 2026–January 2027</text>
+<rect x="40" y="140" width="1120" height="440" rx="22" fill="#fff"/>
+<rect x="856" y="165" width="147" height="375" rx="6" fill="#d8eff0"/><text x="929" y="192" text-anchor="middle" font-size="18" font-weight="700" fill="#24666f">School holidays</text><text x="929" y="217" text-anchor="middle" font-size="16" fill="#24666f">12/23〜1/6</text>
+<path d="M310 235V535" stroke="#dce4e9" stroke-width="2"/><text x="310" y="559" text-anchor="middle" font-size="19" fill="#426274">11/1</text><path d="M457 235V535" stroke="#dce4e9" stroke-width="2"/><text x="457" y="559" text-anchor="middle" font-size="19" fill="#426274">11/15</text><path d="M625 235V535" stroke="#dce4e9" stroke-width="2"/><text x="625" y="559" text-anchor="middle" font-size="19" fill="#426274">12/1</text><path d="M772 235V535" stroke="#dce4e9" stroke-width="2"/><text x="772" y="559" text-anchor="middle" font-size="19" fill="#426274">12/15</text><path d="M950.5 235V535" stroke="#dce4e9" stroke-width="2"/><text x="950.5" y="559" text-anchor="middle" font-size="19" fill="#426274">1/1</text><path d="M1097.5 235V535" stroke="#dce4e9" stroke-width="2"/><text x="1097.5" y="559" text-anchor="middle" font-size="19" fill="#426274">1/15</text>
+<g font-size="22" fill="#12334b" font-weight="700"><text x="66" y="272">Düsseldorf</text><text x="66" y="377">Cologne Old Town</text><text x="66" y="482">Essen</text></g>
+<g font-size="18" fill="#426274"><text x="66" y="304">11/6〜1/10</text><text x="66" y="409">11/23〜1/10</text><text x="66" y="514">12/5〜1/6</text></g>
+<rect x="362.5" y="253" width="693" height="48" rx="13" fill="#227b8d"/><rect x="530.5" y="253" width="10.5" height="48" fill="#fff"/><rect x="866.5" y="253" width="10.5" height="48" fill="#fff"/>
+<rect x="541" y="358" width="514.5" height="48" rx="13" fill="#405fa5"/><rect x="866.5" y="358" width="21" height="48" fill="#fff"/>
+<rect x="667" y="463" width="346.5" height="48" rx="13" fill="#ae7651"/><rect x="866.5" y="463" width="21" height="48" fill="#fff"/><rect x="940" y="463" width="10.5" height="48" fill="#fff"/>
+<text x="57" y="622" font-size="20" fill="#426274">White gaps show closures. Check the article and venue listings for holiday hours.</text>
+<text x="57" y="650" font-size="16" fill="#607a89">Sources: Kö on Ice, Heinzels Wintermärchen, Zollverein and NRW (see article).</text>
+</g></svg>

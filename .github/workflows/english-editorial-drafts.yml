@@ -1,0 +1,58 @@
+name: Prepare English editorial drafts
+on:
+  workflow_dispatch:
+  push:
+    branches: [translations/english-drafts]
+    paths:
+      - .github/workflows/english-editorial-drafts.yml
+      - scripts/draft-english.py
+
+permissions:
+  contents: read
+
+jobs:
+  translate:
+    if: github.repository == 'J-Connect-Global/j-connect-global' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - name: Inventory the published pages, including generated listings
+        run: |
+          node scripts/build-pages-artifact.mjs
+          node scripts/build-english.mjs --inventory --site-dir _site > "$RUNNER_TEMP/english.jsonl"
+      - name: Prepare the offline model
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fLsS --retry 3 'https://github.com/ggml-org/llama.cpp/releases/download/b12931/llama-b12931-bin-ubuntu-x64.tar.gz' -o inference.tar.gz
+          echo 'f4c0dab286fa2fa5a9ed515f19d518c05eaf819ff2b06a86844e71b66418a92f  inference.tar.gz' | sha256sum --check
+          tar -xzf inference.tar.gz
+          curl -fLsS --retry 3 'https://huggingface.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/resolve/ae44f08e1392f39c0e474af10c3ff8355c8b668/Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf' -o editorial.gguf
+          echo '2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e  editorial.gguf' | sha256sum --check
+      - name: Draft this part of the site
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          "$RUNNER_TEMP/llama-b12931/llama-server" -m "$RUNNER_TEMP/editorial.gguf" -ngl 0 -c 8192 -np 1 --threads "$(nproc)" --host 127.0.0.1 --port 8120 > "$RUNNER_TEMP/inference.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          python scripts/draft-english.py "$RUNNER_TEMP/english.jsonl" "$RUNNER_TEMP/editorial-drafts" --shards 24 --shard "$SHARD"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-drafts-${{ matrix.shard }}
+          path: ${{ runner.temp }}/editorial-drafts/
+          retention-days: 7
+          if-no-files-found: warn

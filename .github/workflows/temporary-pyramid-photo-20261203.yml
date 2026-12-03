@@ -1,4 +1,4 @@
-name: Temporary Christmas pyramid build sync
+name: Temporary Christmas pyramid optimized build sync
 on:
   push:
     branches: [content/christmas-pyramid-20261203]

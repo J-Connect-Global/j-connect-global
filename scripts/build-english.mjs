@@ -115,40 +115,68 @@ for (const file of catalogs) {
   routes.add('/germany/ja/' + (slug === 'index' ? '' : slug + '/'));
 }
 
-// Inventory is also usable against the final Pages artifact, including generated detail routes.
-const inventory = process.argv.includes('--inventory');
-const fullCoverage = process.argv.includes('--check-coverage');
-if (!inventory && !fullCoverage && !process.argv.includes('--missing')) buildEnglishScripts(root, englishUrl);
-const sourceRoot = process.argv.includes('--site-dir')
-  ? path.resolve(process.argv[process.argv.indexOf('--site-dir') + 1]) : root;
-const expected = walk(path.join(sourceRoot, 'germany/ja')).filter(file => file.endsWith('/index.html'))
-  .map(file => '/' + path.relative(sourceRoot, path.dirname(file)).split(path.sep).join('/') + '/');
-if (fullCoverage) {
-  const absent = expected.filter(route => !routes.has(route));
-  console.log(`English route coverage: ${expected.length - absent.length}/${expected.length}`);
-  if (absent.length) {
-    console.error(absent.join('\n'));
-    process.exitCode = 1;
+// These pages take their layout from the listing hub. Pair each generated record by its own URL.
+export function buildEnglishDetails(siteDir, outputPaths) {
+  for (const relative of outputPaths) {
+    const route = '/' + relative.replace(/index\.html$/, '');
+    const file = path.join(siteDir, relative);
+    let source = fs.readFileSync(file, 'utf8');
+    source = source.replace(/\s*<a class="edition-link"[^>]*>[^<]*<\/a>/g, '');
+    if (routes.has(route)) {
+      const url = englishUrl(route);
+      source = source.replace('<div class="header-actions">', `<div class="header-actions"><a class="edition-link" data-edition href="${url}" lang="en">English</a>`);
+      if (!source.includes('/assets/js/edition-link.js')) {
+        source = source.replace('</head>', '<link rel="stylesheet" href="/assets/css/edition-link.css"><script defer src="/assets/js/edition-link.js"></script></head>');
+      }
+      const missing = new Set();
+      const html = render(source, readCatalog(route.slice('/germany/ja/'.length, -1)), missing, false);
+      if (missing.size) throw new Error(route + ': untranslated public detail content: ' + JSON.stringify([...missing]));
+      const dest = path.join(siteDir, url, 'index.html');
+      fs.mkdirSync(path.dirname(dest), {recursive: true});
+      fs.writeFileSync(dest, html);
+    }
+    fs.writeFileSync(file, source);
   }
 }
-for (const route of (inventory ? expected : routes)) {
-  const key = route.slice('/germany/ja/'.length, -1) || 'index';
-  const missing = new Set();
-  const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
-  const result = render(source, routes.has(route) ? readCatalog(key) : {}, missing, key === 'index');
-  if (inventory) {
-    console.log(JSON.stringify({key, missing: [...missing]}));
-    continue;
+
+function main() {
+  // Inventory is also usable against the final Pages artifact, including generated detail routes.
+  const inventory = process.argv.includes('--inventory');
+  const fullCoverage = process.argv.includes('--check-coverage');
+  if (!inventory && !fullCoverage && !process.argv.includes('--missing')) buildEnglishScripts(root, englishUrl);
+  const sourceRoot = process.argv.includes('--site-dir')
+    ? path.resolve(process.argv[process.argv.indexOf('--site-dir') + 1]) : root;
+  const expected = walk(path.join(sourceRoot, 'germany/ja')).filter(file => file.endsWith('/index.html'))
+    .map(file => '/' + path.relative(sourceRoot, path.dirname(file)).split(path.sep).join('/') + '/');
+  if (fullCoverage) {
+    const absent = expected.filter(route => !routes.has(route) || !fs.existsSync(path.join(sourceRoot, englishUrl(route), 'index.html')));
+    console.log(`English route coverage: ${expected.length - absent.length}/${expected.length}`);
+    if (absent.length) {
+      console.error(absent.join('\n'));
+      process.exitCode = 1;
+    }
   }
-  if (missing.size) {
-    if (process.argv.includes('--missing')) console.log(JSON.stringify({key, missing: [...missing]}));
-    else console.error(key + ': ' + missing.size + ' untranslated passages. Run with --missing to inspect.');
-    process.exitCode = 1;
-    continue;
-  }
-  const dest = path.join(root, route.replace('/ja/', '/en/'), 'index.html');
-  if (!process.argv.includes('--missing') && !fullCoverage) {
-    fs.mkdirSync(path.dirname(dest), {recursive: true});
-    fs.writeFileSync(dest, result);
+  for (const route of expected.filter(route => inventory || routes.has(route))) {
+    const key = route.slice('/germany/ja/'.length, -1) || 'index';
+    const missing = new Set();
+    const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
+    const result = render(source, routes.has(route) ? readCatalog(key) : {}, missing, key === 'index');
+    if (inventory) {
+      console.log(JSON.stringify({key, missing: [...missing]}));
+      continue;
+    }
+    if (missing.size) {
+      if (process.argv.includes('--missing')) console.log(JSON.stringify({key, missing: [...missing]}));
+      else console.error(key + ': ' + missing.size + ' untranslated passages. Run with --missing to inspect.');
+      process.exitCode = 1;
+      continue;
+    }
+    const dest = path.join(sourceRoot, route.replace('/ja/', '/en/'), 'index.html');
+    if (!process.argv.includes('--missing') && !fullCoverage) {
+      fs.mkdirSync(path.dirname(dest), {recursive: true});
+      fs.writeFileSync(dest, result);
+    }
   }
 }
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

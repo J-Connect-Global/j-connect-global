@@ -44,3 +44,13 @@ test('English Home keeps refreshed public cards in English and the mobile menu w
   await expect(page).toHaveURL(url => url.pathname === '/germany/en/about/');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test('a generated vacancy switches to the English version of that employer’s listing', async ({ page }) => {
+  await page.goto('/germany/ja/jobs/b/');
+  await page.getByRole('button', { name: '拒否する' }).click();
+  await page.getByRole('link', { name: 'English', exact: true }).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/en/jobs/b/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Logistics operations coordinator');
+  await expect(page.locator('main')).toContainText('€48,000–60,000 (check the pay period in the listing)');
+  await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/jobs\/b\/$/);
+});

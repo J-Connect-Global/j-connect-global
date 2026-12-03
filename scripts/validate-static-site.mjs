@@ -168,7 +168,13 @@ const hiddenArticleUrls = loadHiddenArticleUrls();
 const publicSnapshotData = loadPublicSnapshotData({ root });
 const generatedPublicTargetPaths = new Set(
   [...publicSnapshotData.community, ...publicSnapshotData.jobs]
-    .map((item) => path.normalize(path.join(root, normalizeUrl(item.detail_url).slice(1))))
+    .flatMap(item => {
+      const url = normalizeUrl(item.detail_url);
+      const key = url.slice('/germany/ja/'.length).replace(/\/$/, '');
+      const editions = fs.existsSync(path.join(root, 'content/english', key + '.json'))
+        ? [url, url.replace('/ja/', '/en/')] : [url];
+      return editions.map(edition => path.normalize(path.join(root, edition.slice(1))));
+    })
 );
 
 function walk(dir) {

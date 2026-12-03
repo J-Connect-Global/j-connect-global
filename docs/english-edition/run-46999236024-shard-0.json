@@ -14,13 +14,13 @@
       "key": "events/columns/germany-belonging-three-layers",
       "draft_sha256": "eb27ee2564eaaf48a1561d0a34110cd94c21216e37a60cfd42894a4e82e836b9",
       "passages": 78,
-      "status": "pending"
+      "status": "reviewed"
     },
     {
       "key": "events/columns/germany-information-triage-guide",
       "draft_sha256": "7918899a7a642cdbe8a00935025f1a4a8b8ff7d055667c78e37dacb381564577",
       "passages": 87,
-      "status": "pending"
+      "status": "reviewed"
     },
     {
       "key": "events/duesseldorf-european-week-waste-reduction-2026",
@@ -56,7 +56,7 @@
       "key": "living/krakow-weekend-trip",
       "draft_sha256": "e5a5124e3ed7b071818bf796ffa80ff25cbfb06dbce4e381897819ae1798bf98",
       "passages": 81,
-      "status": "pending"
+      "status": "reviewed"
     },
     {
       "key": "living/overseas-voting-japan",

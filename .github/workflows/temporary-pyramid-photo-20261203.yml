@@ -19,17 +19,32 @@ jobs:
           curl -fL --retry 1 --max-time 60 -A 'J-Connect editorial image acquisition/1.0 (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/b/b6/Moderne_Weihnachtspyramide_mit_Krippe.jpg' -o /tmp/pyramid-modern.jpg
           curl -fL --retry 1 --max-time 60 -A 'J-Connect editorial image acquisition/1.0 (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/3/3f/Weihnachtspyramide_aus_Sch%C3%B6nheide_im_Erzgebirge.jpg' -o /tmp/pyramid-historic.jpg
           mkdir -p assets/img/events assets/images/events
-          command -v convert
-          identify /tmp/pyramid-modern.jpg /tmp/pyramid-historic.jpg
-          for width in 480 768 1200; do
-            height=$((width*9/16))
-            suffix="-${width}w"
-            if [ "$width" = 1200 ]; then suffix=""; fi
-            convert /tmp/pyramid-modern.jpg -auto-orient -resize "${width}x${height}" -background '#e4d3bb' -gravity center -extent "${width}x${height}" -strip -quality 83 "assets/img/events/german-christmas-pyramid-erzgebirge${suffix}.webp"
-          done
-          convert /tmp/pyramid-modern.jpg -auto-orient -resize 1200x630 -background '#e4d3bb' -gravity center -extent 1200x630 -strip -quality 85 assets/img/events/german-christmas-pyramid-erzgebirge-og.jpg
-          convert /tmp/pyramid-historic.jpg -auto-orient -resize '960x960>' -strip -quality 83 assets/images/events/german-christmas-pyramid-historic.webp
-          identify assets/img/events/german-christmas-pyramid-erzgebirge* assets/images/events/german-christmas-pyramid-historic.webp
+          python3 -m venv /tmp/pyramid-venv
+          /tmp/pyramid-venv/bin/pip install --disable-pip-version-check Pillow
+          /tmp/pyramid-venv/bin/python - <<'PY'
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          modern = ImageOps.exif_transpose(Image.open('/tmp/pyramid-modern.jpg')).convert('RGB')
+          historic = ImageOps.exif_transpose(Image.open('/tmp/pyramid-historic.jpg')).convert('RGB')
+          print('Sources', modern.size, historic.size)
+          base = Path('assets/img/events/german-christmas-pyramid-erzgebirge')
+          def framed(w,h):
+              im = ImageOps.contain(modern, (w,h), Image.Resampling.LANCZOS)
+              canvas = Image.new('RGB',(w,h),'#e4d3bb')
+              canvas.paste(im,((w-im.width)//2,(h-im.height)//2))
+              return canvas
+          for w in (480,768,1200):
+              p = Path(str(base)+(f'-{w}w' if w!=1200 else '')+'.webp')
+              framed(w,w*9//16).save(p, 'WEBP', quality=83, method=6)
+              print(p, Image.open(p).size, p.stat().st_size)
+          p = Path(str(base)+'-og.jpg')
+          framed(1200,630).save(p,'JPEG',quality=85,optimize=True)
+          print(p, Image.open(p).size, p.stat().st_size)
+          historic.thumbnail((960,960),Image.Resampling.LANCZOS)
+          p=Path('assets/images/events/german-christmas-pyramid-historic.webp')
+          historic.save(p,'WEBP',quality=83,method=6)
+          print(p,Image.open(p).size,p.stat().st_size)
+          PY
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/img/events/german-christmas-pyramid-erzgebirge* assets/images/events/german-christmas-pyramid-historic.webp

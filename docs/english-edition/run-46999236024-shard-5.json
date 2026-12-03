@@ -56,7 +56,8 @@
       "key": "living/london-weekend-trip",
       "draft_sha256": "778688db8b960b13e59cf03afaaf08d7609535601894e66c9bff9093a087db05",
       "passages": 68,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
     },
     {
       "key": "living/routes/residence",

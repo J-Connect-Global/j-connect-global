@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse, serialize } from 'parse5';
+import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
 import { buildEnglishScripts, englishScriptUrl } from './english-ui.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -64,6 +65,17 @@ function render(source, catalog, missing, home) {
   function visit(node, live = false) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
     if (node.tagName === 'script') {
+      if (attr('data-edition-search')) {
+        const script = node.childNodes[0];
+        script.value = englishSearchScript(script.value, englishUrl);
+        return;
+      }
+      const alternative = attr('data-english-src');
+      if (alternative) {
+        alternative.name = 'src';
+        node.childNodes = [];
+        return;
+      }
       const src = attr('src');
       if (src) src.value = englishScriptUrl(src.value);
       if (attr('type')?.value === 'application/ld+json') {
@@ -106,6 +118,9 @@ function render(source, catalog, missing, home) {
     const data = JSON.stringify({labels: listingLabels, routes: [...routes]}).replaceAll('<', '\\u003c');
     html = html.replace('</body>', () => `<script type="application/json" id="edition-listing-labels">${data}</script>\n<script src="/assets/js/english-home-listings.js" defer></script>\n</body>`);
   }
+  if (routes.has('/germany/ja/search/')) {
+    html = html.replace('</body>', '<script src="/assets/js/english-search-form.js"></script>\n</body>');
+  }
   return html + '\n';
 }
 
@@ -137,6 +152,7 @@ export function buildEnglishDetails(siteDir, outputPaths) {
     }
     fs.writeFileSync(file, source);
   }
+  buildEnglishSearchIndex(siteDir, englishUrl);
 }
 
 function main() {
@@ -177,6 +193,7 @@ function main() {
       fs.writeFileSync(dest, result);
     }
   }
+  if (!inventory && !fullCoverage && !process.argv.includes('--missing')) buildEnglishSearchIndex(sourceRoot, englishUrl);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

@@ -54,3 +54,35 @@ test('a generated vacancy switches to the English version of that employer’s l
   await expect(page.locator('main')).toContainText('€48,000–60,000 (check the pay period in the listing)');
   await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/jobs\/b\/$/);
 });
+
+test('English search keeps the query in the browser and opens the corresponding English article', async ({page}) => {
+  const marker = 'private-test-8e534';
+  const leaks = [];
+  page.on('request', request => {
+    const transmitted = [request.url().split('#')[0], request.postData(), ...Object.values(request.headers())];
+    if (transmitted.some(value => value?.includes(marker))) leaks.push(request.method());
+  });
+  await page.goto('/germany/en/search/');
+  await page.getByRole('button', {name:'Decline'}).click();
+  const input = page.locator('#searchInput');
+  await input.fill(marker);
+  await input.press('Enter');
+  await expect(page.locator('#searchMeta')).toContainText('No results');
+  expect(new URL(page.url()).search).toBe('');
+  await input.fill('Cologne Marathon');
+  await input.press('Enter');
+  const results = page.locator('#searchResults');
+  await results.getByRole('button', {name: 'Compact list'}).click();
+  await results.locator('a[href="/germany/en/events/cologne-marathon-2026-guide/"]').click();
+  await expect(page.locator('h1')).toContainText('Cologne Marathon 2026');
+  await expect(page.locator('main')).toContainText('3.061 million');
+  expect(leaks).toEqual([]);
+});
+
+test('English vacancy lookup opens the matching generated English record', async ({page}) => {
+  await page.goto('/germany/en/jobs/detail/?id=b');
+  await expect(page).toHaveURL(url => url.pathname === '/germany/en/jobs/b/');
+  await expect(page.locator('main h1')).toHaveText('Logistics operations coordinator');
+  await page.goto('/germany/en/jobs/detail/?id=no-such-vacancy');
+  await expect(page.locator('main h1')).toHaveText('Vacancy unavailable');
+});

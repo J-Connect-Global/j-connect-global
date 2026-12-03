@@ -401,6 +401,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const extraScripts = renderArticleExtraScripts(type, item);
   const christmasFilm = isChristmasFilmArticle(item);
   const interactiveLearn = type === 'learn-german' && /data-learn-(?:de|dialogue|mail)/.test(bodyHtml);
+  const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
@@ -424,7 +425,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -1049,11 +1050,11 @@ function learnDialogueAvatar(role, own, context) {
 
 function renderLearnDialogue(rows, context) {
   const ownRoles = /^(自分|私|あなた|保護者|患者|親|客|利用者|申請者)$/u;
+  const photoRoleplay = context.item.slug === 'hospital-phrases';
   const messages = rows.map(([role, german, japanese]) => {
     const own = ownRoles.test(role);
     return `<li class="learn-dialogue-turn${own ? ' is-own' : ''}">
-  ${learnDialogueAvatar(role, own, context)}
-  <div class="learn-dialogue-message">
+${photoRoleplay ? '' : `  ${learnDialogueAvatar(role, own, context)}\n`}  <div class="learn-dialogue-message">
     <span class="learn-dialogue-role">${renderInline(role, context)}</span>
     <div class="learn-dialogue-bubble">
       <p class="learn-dialogue-german" lang="de" data-learn-de>${renderInline(german, context)}</p>
@@ -1062,7 +1063,34 @@ function renderLearnDialogue(rows, context) {
   </div>
 </li>`;
   }).join('\n');
-  return `<section class="learn-dialogue" data-learn-dialogue aria-label="${escapeAttribute(context.headingText || '会話練習')}">
+  const turns = `<ol class="learn-dialogue-turns" role="list">
+${indent(messages, 4)}
+  </ol>`;
+  const label = escapeAttribute(context.headingText || '会話練習');
+  if (photoRoleplay) {
+    const otherRole = rows.find(([role]) => !ownRoles.test(role))?.[0] || '受付';
+    const ownRole = rows.find(([role]) => ownRoles.test(role))?.[0] || '自分';
+    const inPerson = otherRole === '医師';
+    const portrait = (side, image, role) => `<figure class="learn-dialogue-character" data-character="${side}">
+      <img src="/assets/images/learn-german/hospital-roleplay-${image}.webp" width="336" height="504" loading="lazy" decoding="async" alt="${escapeAttribute(role)}の学習用人物イメージ">
+      <figcaption>${escapeHtml(role)}</figcaption>
+    </figure>`;
+    return `<section class="learn-dialogue learn-dialogue--photo" data-learn-dialogue data-roleplay-mode="${inPerson ? 'in-person' : 'phone'}" aria-label="${label}">
+  <div class="learn-dialogue-toolbar" data-learn-dialogue-toolbar></div>
+  <div class="learn-dialogue-stage">
+    <div class="learn-dialogue-cast">
+      ${portrait('other', inPerson ? 'doctor' : 'receptionist', otherRole)}
+      ${portrait('own', inPerson ? 'patient' : 'caller', ownRole)}
+    </div>
+    <div class="learn-dialogue-script">
+      <div class="learn-dialogue-connection" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${inPerson ? '<path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/>' : '<path d="M4 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c-9 1-17-7-16-16Z"/>'}</svg></div>
+      ${turns}
+    </div>
+  </div>
+  <p class="learn-roleplay-credit">人物写真：AI生成の学習用イメージ</p>
+</section>`;
+  }
+  return `<section class="learn-dialogue" data-learn-dialogue aria-label="${label}">
   <div class="learn-dialogue-toolbar" data-learn-dialogue-toolbar></div>
   <ol class="learn-dialogue-turns" role="list">
 ${indent(messages, 4)}
@@ -2000,15 +2028,15 @@ function updateEventsHub(items) {
   html = replaceMarkedDivContent(html, 'events-edition', /<div id="news-edition">/, renderNewsEdition(items), 2);
   const eventCards = sortForHub(items)
     .filter((item) => item.published && item.hub_visible && !['news', 'column'].includes(item.content_type))
-    .map((item) => renderHubCard('events', item))
+    .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const newsCards = sortForHub(items)
     .filter((item) => item.published && item.content_type === 'news')
-    .map(renderManualNewsHubCard)
+    .map(item => renderManualNewsHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const columnCards = sortForHub(items)
     .filter((item) => item.published && item.hub_visible && item.content_type === 'column')
-    .map(renderColumnHubCard)
+    .map(item => renderColumnHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
 
   html = replaceMarkedDivContent(
@@ -2016,7 +2044,7 @@ function updateEventsHub(items) {
     config.gridMarker,
     hubGridPattern('events'),
     eventCards,
-    8
+    0 // Match the Living hub: avoid repeated outer indentation per card.
   );
   html = replaceMarkedDivContent(
     html,

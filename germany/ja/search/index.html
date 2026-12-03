@@ -298,6 +298,8 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
   <!-- LAYOUT:ja-header:start -->
@@ -309,6 +311,7 @@
         <span class="brand-region" lang="en">GERMANY</span>
       </a>
       <div class="header-actions">
+        <a class="edition-link" data-edition href="/germany/en/search/" lang="en">English</a>
         <details class="header-category header-category-menu" aria-label="カテゴリ選択">
           <summary class="header-category-trigger" aria-label="サイトメニュー">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -437,7 +440,7 @@
   </footer>
   <!-- LAYOUT:ja-footer:end -->
 
-  <script>
+  <script data-edition-search>
     // The index is fetched only when a query is present, so visiting the page
     // without a query (category overview) downloads no index at all.
     const SEARCH_INDEX_URL = "/assets/data/search-index.json";

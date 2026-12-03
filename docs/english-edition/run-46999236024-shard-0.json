@@ -1,0 +1,80 @@
+{
+  "run": 46999236024,
+  "artifact": 15672488088,
+  "artifact_sha256": "fc85a4845124d4e7c78996bf990577c1b595e8911b58f968190835a6d9be5151",
+  "source_main": "d7e42b9e7fbaace507897eaef5cc020e651b3315",
+  "pages": [
+    {
+      "key": "events/cologne-marathon-2026-guide",
+      "draft_sha256": "93eadd941888d17fdfdd894516be4e89663a1a8cc44abaeb3a85976cbe486195",
+      "passages": 70,
+      "status": "reviewed"
+    },
+    {
+      "key": "events/columns/germany-belonging-three-layers",
+      "draft_sha256": "eb27ee2564eaaf48a1561d0a34110cd94c21216e37a60cfd42894a4e82e836b9",
+      "passages": 78,
+      "status": "pending"
+    },
+    {
+      "key": "events/columns/germany-information-triage-guide",
+      "draft_sha256": "7918899a7a642cdbe8a00935025f1a4a8b8ff7d055667c78e37dacb381564577",
+      "passages": 87,
+      "status": "pending"
+    },
+    {
+      "key": "events/duesseldorf-european-week-waste-reduction-2026",
+      "draft_sha256": "f3033b646d4c0b758c6b8bbd6b0d0bf42d4e97d3766360981d55e3cc3e17b1ce",
+      "passages": 102,
+      "status": "pending"
+    },
+    {
+      "key": "events/news/deutschlandticket-2027-price-consent",
+      "draft_sha256": "acb849164c4c6c84abeb71287d80643f813769aa29fa50a15c9f447bc8c7a8b9",
+      "passages": 83,
+      "status": "pending"
+    },
+    {
+      "key": "jobs/detail",
+      "draft_sha256": "650e75a0fc8fb5db457274abb73e17cfb40a9c4ce6296529a7adf6f1d288dd78",
+      "passages": 5,
+      "status": "reviewed"
+    },
+    {
+      "key": "living/buying-registering-car-germany",
+      "draft_sha256": "dd9a64aaa6f77a8917f768f5120b792c942f133c309b7d6ccfe5591a53ac2829",
+      "passages": 115,
+      "status": "pending"
+    },
+    {
+      "key": "living/dhl-delivered-but-not-received",
+      "draft_sha256": "fc7a7c9401b9d702b3bb8d84335bc6f10f2a570295286ae93a1e17ec4f4471b3",
+      "passages": 181,
+      "status": "pending"
+    },
+    {
+      "key": "living/krakow-weekend-trip",
+      "draft_sha256": "e5a5124e3ed7b071818bf796ffa80ff25cbfb06dbce4e381897819ae1798bf98",
+      "passages": 81,
+      "status": "pending"
+    },
+    {
+      "key": "living/overseas-voting-japan",
+      "draft_sha256": "64e0378e9d7e56eef5c0f8a32a6832704482efaf92342d8f6cb6461c57278e9d",
+      "passages": 95,
+      "status": "pending"
+    },
+    {
+      "key": "living/unemployment-benefit-germany",
+      "draft_sha256": "f84153044e16ce4d165ad8d1311f5f8c3e032869102170a29ca6782c84ee3257",
+      "passages": 128,
+      "status": "pending"
+    },
+    {
+      "key": "search",
+      "draft_sha256": "cb60f44614278017277e2ef23712db14bfb380cac99196a5f5d5f74cacdeca05",
+      "passages": 5,
+      "status": "reviewed"
+    }
+  ]
+}

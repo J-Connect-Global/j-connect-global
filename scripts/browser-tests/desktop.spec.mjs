@@ -1026,6 +1026,7 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   await page.addInitScript(() => {
     localStorage.setItem("jconnect_cookie_consent", "denied");
     window.jconnectTestSpeech = [];
+    window.jconnectTestSpeakers = [];
     window.jconnectTestClipboard = "";
     Object.defineProperty(window, "SpeechSynthesisUtterance", { configurable: true, value: class {
       constructor(text) { this.text = text; }
@@ -1034,6 +1035,8 @@ test("German conversation practice offers accessible dialogue, speech and mail c
       getVoices: () => [], cancel: () => {},
       speak: utterance => {
         window.jconnectTestSpeech.push(utterance.text);
+        const turn = document.querySelector('.learn-dialogue--photo .is-speaking');
+        window.jconnectTestSpeakers.push(turn?.closest('.learn-dialogue--photo').dataset.activeSpeaker);
         setTimeout(() => utterance.onend?.(), 0);
       }
     }});
@@ -1045,9 +1048,18 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   const dialogues = page.locator(".learn-dialogue");
   await expect(dialogues).toHaveCount(6);
   const dialogue = dialogues.first();
-  const firstAvatar = await dialogue.locator(".learn-dialogue-turn:not(.is-own) .learn-dialogue-avatar").first().boundingBox();
-  const ownAvatar = await dialogue.locator(".learn-dialogue-turn.is-own .learn-dialogue-avatar").first().boundingBox();
-  expect(ownAvatar.x).toBeGreaterThan(firstAvatar.x + 100);
+  await expect(page.locator(".learn-dialogue--photo")).toHaveCount(6);
+  await dialogue.scrollIntoViewIfNeeded();
+  const other = await dialogue.locator('[data-character="other"]').boundingBox();
+  const own = await dialogue.locator('[data-character="own"]').boundingBox();
+  const script = await dialogue.locator('.learn-dialogue-script').boundingBox();
+  expect(other.x + other.width).toBeLessThan(script.x);
+  expect(script.x + script.width).toBeLessThan(own.x);
+  await expect.poll(() => dialogue.locator('img').evaluateAll(images => images.every(image => image.complete && image.naturalWidth > 0))).toBe(true);
+  const consultation = page.locator('[data-roleplay-mode="in-person"]');
+  await expect(consultation).toHaveCount(1);
+  await expect(consultation.locator('[data-character="other"] img')).toHaveAttribute('src', /hospital-roleplay-doctor\.webp$/);
+  await expect(consultation.locator('[data-character="own"] img')).toHaveAttribute('src', /hospital-roleplay-patient\.webp$/);
   const translations = dialogue.locator("[data-learn-translation]");
   await expect(translations.first()).toBeVisible();
   await dialogue.getByRole("button", { name: "日本語を隠す" }).click();
@@ -1058,6 +1070,10 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   const expectedTurns = await dialogue.locator("[data-learn-de]").count();
   await expect.poll(() => page.evaluate(() => window.jconnectTestSpeech.length)).toBe(expectedTurns);
   await expect(dialogue.getByRole("button", { name: "会話を通して聞く" })).toHaveAttribute("aria-pressed", "false");
+  const expectedSpeakers = await dialogue.locator('.learn-dialogue-turn').evaluateAll(turns => turns.map(turn => turn.classList.contains('is-own') ? 'own' : 'other'));
+  expect(await page.evaluate(() => window.jconnectTestSpeakers)).toEqual(expectedSpeakers);
+  await expect(dialogue.locator('.is-speaking')).toHaveCount(0);
+  await expect(page.locator('[data-active-speaker]')).toHaveCount(0);
   await dialogue.getByRole("button", { name: "ドイツ語をコピー" }).first().click();
   const firstGerman = await dialogue.locator("[data-learn-de]").first().textContent();
   await expect.poll(() => page.evaluate(() => window.jconnectTestClipboard)).toBe(firstGerman.trim());

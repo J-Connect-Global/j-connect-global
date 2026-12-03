@@ -278,11 +278,20 @@ test("German conversation cards remain readable in light and dark on mobile", as
   await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
   await openRoute(page, "/germany/ja/learn-german/hospital-phrases/");
   const dialogue = page.locator(".learn-dialogue").first();
-  await dialogue.scrollIntoViewIfNeeded();
+  await dialogue.evaluate(element => window.scrollTo({ top: window.scrollY + element.getBoundingClientRect().top - 120, behavior: "instant" }));
   await expect(dialogue.locator("[data-learn-translation]").first()).toBeVisible();
-  const other = await dialogue.locator(".learn-dialogue-turn:not(.is-own) .learn-dialogue-avatar").first().boundingBox();
-  const own = await dialogue.locator(".learn-dialogue-turn.is-own .learn-dialogue-avatar").first().boundingBox();
+  const other = await dialogue.locator('[data-character="other"]').boundingBox();
+  const own = await dialogue.locator('[data-character="own"]').boundingBox();
+  const script = await dialogue.locator('.learn-dialogue-script').boundingBox();
   expect(own.x).toBeGreaterThan(other.x + 80);
+  expect(Math.abs(own.y - other.y)).toBeLessThan(3);
+  if (page.viewportSize().width >= 768) {
+    expect(other.x + other.width).toBeLessThan(script.x);
+    expect(script.x + script.width).toBeLessThan(own.x);
+  } else {
+    expect(other.y + other.height).toBeLessThan(script.y);
+  }
+  await expect.poll(() => dialogue.locator('img').evaluateAll(images => images.every(image => image.complete && image.naturalWidth > 0))).toBe(true);
   await assertNoHorizontalOverflow(page);
   await assertWcagTextContrast(page, ".learn-dialogue-german", "light German conversation");
   await assertWcagTextContrast(page, ".learn-dialogue-japanese", "light Japanese conversation");

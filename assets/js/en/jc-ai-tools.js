@@ -29,8 +29,31 @@
     box.textContent = message || '';
   }
 
+  // Use public edition URLs for API citations, independent of the current host.
+  // Do not forward query strings, fragments, credentials or other origins.
+  function canonicalChatSources(items) {
+    var origin = 'https://j-connect-global.com';
+    return (Array.isArray(items) ? items : []).reduce(function (result, item) {
+      if (!item || typeof item.url !== 'string') return result;
+      if (!item.url.startsWith('/') && !item.url.startsWith(origin + '/')) return result;
+      try {
+        var url = new URL(item.url, origin);
+        if (url.origin === origin && !url.username && !url.password && /^\/germany\/(?:ja|en)\//.test(url.pathname)) {
+          result.push(Object.assign({}, item, { url: origin + url.pathname }));
+        }
+      } catch (error) { /* Ignore malformed source URLs. */ }
+      return result;
+    }, []);
+  }
+
   async function post(action, fields) {
     if (!ENDPOINT) return { ok: false, error: "This tool is being prepared." };
+    if (action === 'chat') {
+      fields = Object.assign({}, fields, {
+        language: document.documentElement.lang === 'en' ? 'en' : 'ja',
+        sources: canonicalChatSources(fields && fields.sources)
+      });
+    }
     var data = new FormData();
     data.append('action', action);
     data.append('consent', 'yes');

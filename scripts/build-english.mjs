@@ -12,7 +12,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const catalogDir = path.join(root, 'content/english');
 const origin = 'https://j-connect-global.com';
 const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
-const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-learn-template']);
+const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-learn-template', 'data-query']);
 const shared = readCatalog('shared');
 const routes = new Set();
 

@@ -117,7 +117,7 @@
     if (!claimQuota()) throw new Error("You have reached today’s AI question limit. Please try again tomorrow.");
     const api = await getAI();
     if (!api) throw new Error("Could not load the AI tool.");
-    const response = await api.post('chat', { question, sources, history: [] });
+    const response = await api.post('chat', { question, sources, history: [], language: isEnglish ? 'en' : 'ja' });
     if (!response?.ok || !response.result?.answer) throw new Error(response?.error || "Could not retrieve the AI answer.");
     return response.result;
   }
@@ -323,7 +323,8 @@
       window.addEventListener('storage', e => { if (e.key === TASKS_KEY) refresh(); });
       window.addEventListener('pageshow', refresh); refresh();
     }
-    initSelection(articleBody, { title, url });
+    // Keep saved-article identity shared between editions, but cite the page the reader is viewing.
+    initSelection(articleBody, { title, url: displayArticlePath(url) });
   }
   function initSelection(articleBody, article) {
     const launch = button("✦ Explain with AI", 'jcr-selection-trigger');

@@ -5,9 +5,15 @@ const home = '/germany/ja/';
 const health = '/germany/ja/living/health-insurance-guide/';
 const registration = '/germany/ja/living/anmeldung-guide/';
 const my = '/germany/ja/my/';
+const englishHome = '/germany/en/';
+const englishHealth = health.replace('/ja/', '/en/');
+const canonicalOrigin = 'https://j-connect-global.com';
 
-async function mockEndpoint(page, consent = false) {
+async function mockEndpoint(page, consent = false, language = 'ja') {
   const requests = [];
+  const source = language === 'en'
+    ? { title: 'Health insurance', url: canonicalOrigin + englishHealth }
+    : { title: '健康保険', url: canonicalOrigin + health };
   await page.addInitScript(({ yes }) => {
     localStorage.setItem('jconnect_cookie_consent', 'denied');
     if (yes) localStorage.setItem('jcChatWidgetConsent', 'yes');
@@ -16,9 +22,29 @@ async function mockEndpoint(page, consent = false) {
     const body = route.request().postData() || '';
     if (route.request().method() !== 'POST' || !body.includes('chat')) { await route.abort(); return; }
     requests.push(body);
-    await route.fulfill({ json: { ok: true, result: { answer: '記事に基づくAI回答です。', sources: [{ title: '健康保険', url: health }] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
+    await route.fulfill({ json: { ok: true, result: { answer: language === 'en' ? 'This answer is based on the article.' : '記事に基づくAI回答です。', sources: [source] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
   });
   return requests;
+}
+
+function formField(body, name) {
+  return body.match(new RegExp(`(?:^|\\r?\\n)Content-Disposition: form-data; name="${name}"\\r?\\n\\r?\\n([^\\r\\n]*)`, 'i'))?.[1];
+}
+
+function assertChatRequest(body, language, route) {
+  expect(formField(body, 'action')).toBe('chat');
+  expect(formField(body, 'language')).toBe(language);
+  const sources = JSON.parse(formField(body, 'sources'));
+  expect(sources).toEqual(expect.arrayContaining([
+    expect.objectContaining({ url: canonicalOrigin + route, text: expect.any(String) })
+  ]));
+  for (const source of sources) {
+    const url = new URL(source.url);
+    expect(url.origin).toBe(canonicalOrigin);
+    expect(url.pathname.startsWith(`/germany/${language}/`)).toBe(true);
+    expect(url.search + url.hash).toBe('');
+  }
+  return sources;
 }
 
 test('slow reader script never submits a native search before AI search is ready', async ({ page }) => {
@@ -59,9 +85,55 @@ test('AI search retrieves actual articles, obtains consent, and marks validated 
   await expect(search.locator('.jcr-result').first().locator('img')).toBeVisible();
   await expect.poll(() => search.locator('.jcr-result').first().locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
   expect(requests).toHaveLength(1);
-  expect(requests[0]).toContain(health);
+  assertChatRequest(requests[0], 'ja', health);
   await search.locator('.jcr-result').first().getByRole('button', { name: '記事を保存する' }).click();
   await expect(search.locator('.jcr-result').first().getByRole('button', { name: '記事の保存を解除する' })).toBeVisible();
+});
+
+test('English AI search sends English language and canonical English article references after consent', async ({ page }) => {
+  const requests = await mockEndpoint(page, false, 'en');
+  await page.goto(englishHome);
+  const search = page.locator('[data-jc-ai-search]');
+  await expect(search.locator('.jcr-search-heading')).toContainText('Ask a question in English to find related articles and get an AI-generated answer.');
+  await expect(search.locator('[data-query]').first()).toHaveAttribute('data-query', 'What should I do first after moving to Germany?');
+  await search.getByRole('textbox', { name: 'Your question about life in Germany' }).fill('statutory private health insurance');
+  await search.getByRole('button', { name: 'Ask J-Connect' }).click();
+  await expect(search.locator(`a[href="${englishHealth}"]`)).toBeVisible();
+  await expect(search.getByRole('button', { name: 'Agree and use AI' })).toBeVisible();
+  expect(requests).toHaveLength(0);
+  await search.getByRole('button', { name: 'Agree and use AI' }).click();
+  await expect(search.locator('.jcr-answer-text')).toHaveText('This answer is based on the article.');
+  await expect(search.locator('.jcr-result').first()).toContainText('Source used in the answer');
+  await expect(search.locator('.jcr-result').first().locator(`a[href="${englishHealth}"]`)).toBeVisible();
+  expect(requests).toHaveLength(1);
+  const sources = assertChatRequest(requests[0], 'en', englishHealth);
+  expect(sources.find(source => source.url === canonicalOrigin + englishHealth).text).toMatch(/statutory health insurance/i);
+});
+
+test('English chat canonicalizes internal source URLs and drops external references', async ({ page }) => {
+  const requests = await mockEndpoint(page, true, 'en');
+  await page.goto(englishHome);
+  if (!await page.evaluate(() => Boolean(window.JCAI?.post))) {
+    await page.addScriptTag({ url: '/assets/js/en/jc-ai-tools.js' });
+  }
+  await page.waitForFunction(() => window.JCAI?.post);
+  await page.evaluate(async ({ ja, en, origin }) => {
+    await window.JCAI.post('chat', {
+      question: 'Where can I learn about health insurance?',
+      history: [],
+      sources: [
+        { title: 'English source', url: en + '?tracking=1#heading', text: 'English reference' },
+        { title: 'Japanese source', url: origin + ja + '?tracking=1#heading', text: 'Japanese reference' },
+        { title: 'External source', url: 'https://example.com' + en, text: 'External reference' },
+        { title: 'Lookalike host', url: 'https://j-connect-global.com.example.com' + en, text: 'External reference' }
+      ]
+    });
+  }, { ja: health, en: englishHealth, origin: canonicalOrigin });
+  expect(requests).toHaveLength(1);
+  expect(formField(requests[0], 'language')).toBe('en');
+  const sources = JSON.parse(formField(requests[0], 'sources'));
+  expect(sources).toHaveLength(2);
+  expect(sources.map(source => source.url)).toEqual([canonicalOrigin + englishHealth, canonicalOrigin + health]);
 });
 
 test('header bookmark menu and My J-Connect find saved articles by category or keyword', async ({ page }) => {
@@ -158,9 +230,33 @@ test('selecting an article term opens a contextual explanation after one explici
   await expect(dialog.locator('.jcr-answer-text')).toHaveText('記事に基づくAI回答です。');
   expect(requests).toHaveLength(1);
   expect(requests[0]).toContain('公的医療保険（GKV）');
-  expect(requests[0]).toContain(health);
+  assertChatRequest(requests[0], 'ja', health);
   await dialog.getByRole('button', { name: '解説を閉じる' }).click();
   await expect(dialog).toHaveCount(0);
+});
+
+test('English selected-text explanation sends English language and the displayed canonical article URL', async ({ page }) => {
+  const requests = await mockEndpoint(page, true, 'en');
+  await page.goto(englishHealth);
+  await expect(page.getByRole('button', { name: 'Save this article', exact: true })).toBeVisible();
+  const term = page.locator('.article-body strong').filter({ hasText: 'statutory health insurance (GKV)' }).first();
+  await term.scrollIntoViewIfNeeded();
+  await term.evaluate(element => {
+    const range = document.createRange(); range.selectNodeContents(element);
+    const selection = window.getSelection(); selection.removeAllRanges(); selection.addRange(range);
+  });
+  const trigger = page.getByRole('button', { name: 'Get an AI explanation of the selected text' });
+  await expect(trigger).toBeVisible();
+  expect(requests).toHaveLength(0);
+  await trigger.click();
+  const dialog = page.getByRole('dialog', { name: 'AI explanation of the selected text' });
+  await expect(dialog.locator('blockquote')).toContainText('statutory health insurance (GKV)');
+  await expect(dialog.locator('.jcr-answer-text')).toHaveText('This answer is based on the article.');
+  expect(requests).toHaveLength(1);
+  expect(formField(requests[0], 'question')).toContain('statutory health insurance (GKV)');
+  const sources = assertChatRequest(requests[0], 'en', englishHealth);
+  expect(sources).toHaveLength(1);
+  expect(sources[0].text).toMatch(/statutory health insurance \(GKV\)/i);
 });
 
 test('My J-Connect preserves existing favorites, manages progress and restores backups', async ({ page }) => {

@@ -1,4 +1,25 @@
 import { expect, test } from '@playwright/test';
+
+test('English conversation variants keep the German audio text and switch to reviewed English translations', async ({page}) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.goto('/germany/en/learn-german/appointment-phrase/');
+  const dialogue = page.locator('[data-learn-variant-key]').first();
+  await expect(dialogue.locator('[data-learn-variant="1"]')).toContainText('Discuss available appointment times');
+  const request = page.waitForRequest(url => url.url().includes('/assets/data/learn-german/conversation-variants-en.json'));
+  await dialogue.locator('[data-learn-variant="1"]').click();
+  await request;
+  await expect(dialogue.locator('.learn-dialogue-german').first()).toHaveText('Guten Tag. Haben Sie diese Woche noch einen Termin zum Haareschneiden?');
+  await expect(dialogue.locator('[data-learn-translation]').first()).toHaveText('Hello. Do you have a haircut appointment available this week?');
+  await dialogue.locator('[data-learn-variant="2"]').click();
+  await expect(dialogue.locator('[data-learn-translation]').first()).toHaveText('Salon Linden, good morning.');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/germany/en/learn-german/conversations/');
+  const search = page.locator('[data-conversation-search]');
+  await expect(search).toBeEnabled();
+  await search.fill('Hello. Do you have a haircut appointment available this week?');
+  await expect(page.locator('[data-conversation-id]:visible')).toHaveCount(1);
+  await expect(page.locator('[data-conversation-id]:visible')).toContainText('Book a haircut');
+});
 import { existsSync } from 'node:fs';
 import { readFileSync } from 'node:fs';
 import { activeCommunityPosts } from './support.mjs';

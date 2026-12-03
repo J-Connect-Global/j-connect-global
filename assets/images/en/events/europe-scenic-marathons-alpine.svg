@@ -1,0 +1,47 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 458" width="440" height="458" role="img" aria-labelledby="title desc" lang="ja">
+  <title id="title">Start and finish elevations of two Swiss mountain marathons</title>
+  <desc id="desc">Jungfrau starts at 565 m and finishes at 2,320 m, with 1,953 m of total ascent. Zermatt starts at 1,116 m and finishes at 2,585 m, with 2,075 m of total ascent. The common horizontal scale shows elevation above sea level, not distance run or the course profile.</desc>
+  <metadata>Graphic by J-Connect. Data sources: https://www.interlaken.swiss/en/planning/events/top-events/international-jungfrau-marathon https://www.jungfrau-marathon.ch/de/strecke.html https://www.zermattmarathon.ch/en/our-courses/marathon </metadata>
+  <rect width="440" height="458" rx="14" fill="#f4f8f6"/>
+  <g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" fill="#15372e">
+    <text x="24" y="43" font-size="23" font-weight="700">Swiss mountain marathons</text>
+    <text x="24" y="72" font-size="16">42.195 km races: start and finish elevations</text>
+    <g font-size="15" fill="#3a514a">
+      <circle cx="31" cy="103" r="6" fill="#fff" stroke="#314a42" stroke-width="3"/>
+      <text x="45" y="108">Start</text>
+      <path d="M147 96l7 7-7 7-7-7z" fill="#314a42"/>
+      <text x="161" y="108">Finish</text>
+    </g>
+    <g font-size="13.5" fill="#3a514a" text-anchor="middle">
+      <text x="32" y="142">0 m</text><text x="157.3" y="142">1,000 m</text>
+      <text x="282.7" y="142">2,000 m</text><text x="408" y="142">3,000 m</text>
+    </g>
+    <path d="M32 152h376" stroke="#899c94"/>
+    <g fill="none" stroke="#becdc5" stroke-dasharray="3 5">
+      <path d="M32 150v206M157.3 150v206M282.7 150v206M408 150v206"/>
+    </g>
+    <rect x="21" y="168" width="398" height="30" rx="3" fill="#f4f8f6"/>
+    <text x="24" y="189" font-size="20" font-weight="700">Jungfrau</text>
+    <text x="415" y="189" font-size="17" text-anchor="end" fill="#075c53">Ascent 1,953 m</text>
+    <path d="M102.8 216H322.8" stroke="#117566" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="102.8" cy="216" r="7" fill="#fff" stroke="#117566" stroke-width="3"/>
+    <path d="M322.8 206.5l9.5 9.5-9.5 9.5-9.5-9.5z" fill="#117566"/>
+    <g font-size="18" font-weight="700" text-anchor="middle">
+      <text x="102.8" y="245">565 m</text><text x="322.8" y="245">2,320 m</text>
+    </g>
+    <g font-size="14" text-anchor="middle"><text x="102.8" y="266">Interlaken</text><text x="322.8" y="266">Eigergletscher</text></g>
+    <rect x="21" y="284" width="398" height="30" rx="3" fill="#f4f8f6"/>
+    <text x="24" y="305" font-size="20" font-weight="700">Zermatt</text>
+    <text x="415" y="305" font-size="17" text-anchor="end" fill="#784223">Ascent 2,075 m</text>
+    <path d="M171.9 332H356" stroke="#98562c" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="171.9" cy="332" r="7" fill="#fff" stroke="#98562c" stroke-width="3"/>
+    <path d="M356 322.5l9.5 9.5-9.5 9.5-9.5-9.5z" fill="#98562c"/>
+    <g font-size="18" font-weight="700" text-anchor="middle">
+      <text x="171.9" y="361">1,116 m</text><text x="356" y="361">2,585 m</text>
+    </g>
+    <g font-size="14" text-anchor="middle"><text x="171.9" y="382">St. Niklaus</text><text x="356" y="382">Riffelberg</text></g>
+    <path d="M24 401h392" stroke="#b0c1b8"/>
+    <g fill="#334c42"><text x="24" y="425" font-size="15">Axis: elevation. Ascent includes all climbs.</text>
+    <text x="24" y="446" font-size="12.5">2026 race routes; Interlaken tourism board | J-Connect</text></g>
+  </g>
+</svg>

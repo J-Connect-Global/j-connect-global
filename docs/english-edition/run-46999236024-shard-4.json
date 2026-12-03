@@ -29,19 +29,22 @@
       "key": "living/employment-contract-germany",
       "draft_sha256": "1543592ef0a6c22aed6d78f4ec76226c443e9a478f0c75a99ecf26b16361e94e",
       "passages": 211,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/rhine-river-relax-guide",
       "draft_sha256": "757cffdff7dc8894581a86f8c5ea5811b4048dc8aea52330ade1b1a4d2288f3e",
       "passages": 90,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/travel/area",
       "draft_sha256": "21318547eeaaa6fe063e3420caf4599900ec28362c12dd20b184eb52142d0a63",
       "passages": 211,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     }
   ]
 }

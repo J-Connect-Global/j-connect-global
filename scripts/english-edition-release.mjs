@@ -76,8 +76,8 @@ export function publishEnglishEdition({ siteDir, catalogDir, enabled }) {
       if (!indexable(pair.source) || attr(pair.source.canonical, 'href') !== pair.ja || attr(pair.target.canonical, 'href') !== pair.en) {
         throw new Error(`Invalid indexed edition pair: ${pair.ja}`);
       }
-    } else if (indexable(pair.target)) {
-      throw new Error(`Excluded English page may not be indexed: ${pair.en}`);
+    } else if (!attr(pair.target.robots, 'content').toLowerCase().split(/[\s,]+/).includes('noindex')) {
+      throw new Error(`Excluded English page must explicitly remain noindex: ${pair.en}`);
     }
   }
   for (const ja of indexed.keys()) if (!byJa.has(ja)) throw new Error(`Sitemap lacks a verified edition pair: ${ja}`);

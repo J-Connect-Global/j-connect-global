@@ -20,6 +20,8 @@ import { renderConversationLibrary, CONVERSATION_LIBRARY_URL } from './render-co
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const articlePhotoCredits = loadArticlePhotoCredits(root);
+const conversationVariants = readJson('content/learn-german/conversation-variants.json');
+const renderedVariantSets = {};
 const SITE_NAME = SERVICE_NAME;
 const PAGE_REGISTRY_PATH = 'content/registry/pages.json';
 const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
@@ -252,6 +254,11 @@ function main() {
   }
 
   const libraryPage = pages.find(page => page.url === CONVERSATION_LIBRARY_URL);
+  const renderedConversationIds = new Set(conversations.map(entry => entry.id));
+  for (const id of Object.keys(conversationVariants)) {
+    if (!renderedConversationIds.has(id)) throw new Error(`Unmatched conversation variant: ${id}`);
+  }
+  writeText('assets/data/learn-german/conversation-variants.json', JSON.stringify(renderedVariantSets) + '\n');
   writeText(outputPathFromUrl(libraryPage.url), renderConversationLibrary(conversations, libraryPage, {
     themeInit: THEME_INIT_SCRIPT, header: renderHeader('learn-german', libraryPage.url), footer: renderFooter(),
     siteName: SITE_NAME, origin: SITE_ORIGIN, escape: escapeAttribute
@@ -434,7 +441,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -471,7 +478,7 @@ ${indent(renderRelatedSection(item, allItems), 4)}
 ${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js"></script>
   <script src="/assets/js/main.js"></script>
-  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? '\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=20261203-roleplay" defer></script>' : ''}
+  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? `\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=${photoRoleplay ? '20261203-practice-variants' : '20261203-roleplay'}" defer></script>` : ''}
 </body>
 </html>
 `;
@@ -1087,27 +1094,57 @@ function roleplayScene(context, otherRole) {
   return { other: 'roleplay-office-advisor', own: otherRole === '同僚' ? 'roleplay-colleague-male' : 'roleplay-visitor-male', phone: false };
 }
 
+function conversationThumbnail(image) {
+  const small = ['-480w.webp', '-480.webp'].map(suffix => image.replace(/\.webp$/, suffix)).find(file => file !== image && fs.existsSync(path.join(root, file)));
+  const medium = image.replace(/\.webp$/, '-768w.webp');
+  return {
+    image: small || image,
+    imageSrcset: small && medium !== image && fs.existsSync(path.join(root, medium)) ? `${small} 480w, ${medium} 768w` : ''
+  };
+}
+
 function renderLearnDialogue(rows, context) {
   const ownRoles = [...new Set(rows.filter(([role]) => OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
   const otherRoles = [...new Set(rows.filter(([role]) => !OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
   const photoRoleplay = ownRoles.length === 1 && otherRoles.length === 1;
   const scene = photoRoleplay ? roleplayScene(context, otherRoles[0]) : null;
+  const index = context.dialogueIndex++;
+  const heading = context.headingText || context.item.title;
+  const anchor = context.headingId || '';
+  const baseId = `${context.item.slug}--${anchor || 'dialogue'}`;
+  const id = context.conversations?.some(entry => entry.id === baseId) ? `${baseId}--${index + 1}` : baseId;
+  const title = heading.replace(/^会話例\s*\d*\s*[：:]\s*/u, '');
+  const sourceLink = `${context.item.url}${anchor ? `#${encodeURIComponent(anchor)}` : ''}`;
+  const variants = conversationVariants[id];
+  const originalRows = rows;
+  const originalCount = rows.length;
+  if (variants) {
+    const allowedRoles = new Set([...ownRoles, ...otherRoles]);
+    const validRow = row => row.length === 3 && allowedRoles.has(row[0]) && row.every(value => typeof value === 'string' && value.trim());
+    const lengths = [originalCount + variants.extension.length, ...variants.alternatives.map(set => set.turns.length)];
+    if (!photoRoleplay || variants.alternatives.length !== 2 || !Number.isInteger(variants.insertAt) || variants.insertAt < 0 || variants.insertAt > originalCount ||
+        !lengths.every(length => length >= Math.ceil(originalCount * 1.5) && length <= originalCount * 2) ||
+        ![...variants.extension, ...variants.alternatives.flatMap(set => set.turns)].every(validRow) ||
+        !variants.alternatives.every(set => typeof set.title === 'string' && set.title.trim()) ||
+        !fs.existsSync(path.join(root, variants.thumbnail))) throw new Error(`Invalid conversation variants: ${id}`);
+    rows = [...rows.slice(0, variants.insertAt), ...variants.extension, ...rows.slice(variants.insertAt)];
+  }
   if (context.conversations && context.item.search_visible && context.item.sitemap_visible) {
-    const index = context.dialogueIndex++;
-    const heading = context.headingText || context.item.title;
-    const anchor = context.headingId || '';
-    const baseId = `${context.item.slug}--${anchor || 'dialogue'}`;
-    const id = context.conversations.some(entry => entry.id === baseId) ? `${baseId}--${index + 1}` : baseId;
     context.conversations.push({
-      id, index, title: heading.replace(/^会話例\s*\d*\s*[：:]\s*/u, ''),
-      sourceTitle: context.item.title, sourceUrl: context.item.url,
-      sourceLink: `${context.item.url}${anchor ? `#${encodeURIComponent(anchor)}` : ''}`,
+      id, index, title, sourceTitle: context.item.title, sourceUrl: context.item.url, sourceLink,
       levels: context.item.level, situations: context.item.situation,
       category: context.item.category, scene, ownRoles, otherRoles,
-      turns: rows.length, searchText: rows.map(row => row.slice(1).map(stripInlineMarkdown).join(' ')).join(' '),
-      image: context.item.image_src
+      turns: rows.length, variantCount: variants ? 3 : 1,
+      searchText: [...originalRows.map(row => row.slice(1).map(stripInlineMarkdown).join(' ')), ...(variants?.alternatives.map(set => set.title) || [])].join(' '),
+      ...conversationThumbnail(variants?.thumbnail || context.item.image_src)
     });
   }
+  const panelId = `learn-conversation-${context.item.slug}-${index}`;
+  const variantTitles = ['基本の会話', ...(variants?.alternatives.map(set => set.title) || [])];
+  const variantTabs = variants ? `<div class="learn-dialogue-tabs" role="tablist" aria-label="会話パターン">${variantTitles.map((label, number) => `<button type="button" role="tab" id="${panelId}-tab-${number}" aria-controls="${panelId}-panel" aria-selected="${number === 0}" tabindex="${number === 0 ? 0 : -1}" data-learn-variant="${number}"><small>パターン ${number + 1}</small><span>${escapeHtml(label)}</span></button>`).join('')}</div>` : '';
+  if (variants) renderedVariantSets[id] = variants.alternatives.map(set => ({ title: set.title, turns: set.turns.map(([role, de, ja]) => ({ role, de, ja, own: OWN_DIALOGUE_ROLES.test(role), voice: OWN_DIALOGUE_ROLES.test(role) ? 'standard' : 'dialogue' })) }));
+  const variantData = variants ? ` data-learn-variant-key="${escapeAttribute(id)}"` : '';
+  const citation = `<p class="learn-dialogue-source"><span>掲載記事</span> <a href="${escapeAttribute(sourceLink)}">${escapeHtml(context.item.title)}</a></p>`;
   const messages = rows.map(([role, german, japanese]) => {
     const own = OWN_DIALOGUE_ROLES.test(role);
     const template = stripInlineMarkdown(german);
@@ -1123,9 +1160,9 @@ ${photoRoleplay ? '' : `  ${learnDialogueAvatar(role, own, context)}\n`}  <div c
   </div>
 </li>`;
   }).join('\n');
-  const turns = `<ol class="learn-dialogue-turns" role="list">
+  const turns = `${variants ? `<div role="tabpanel" id="${panelId}-panel" aria-labelledby="${panelId}-tab-0" data-learn-variant-panel>` : ''}<ol class="learn-dialogue-turns" role="list">
 ${indent(messages, 4)}
-  </ol>`;
+  </ol>${variants ? '</div>' : ''}`;
   const label = escapeAttribute(context.headingText || '会話練習');
   if (photoRoleplay) {
     const [otherRole] = otherRoles;
@@ -1134,7 +1171,8 @@ ${indent(messages, 4)}
       <img src="/assets/images/learn-german/${image}.webp" width="336" height="504" loading="lazy" decoding="async" alt="${escapeAttribute(role)}の学習用人物イメージ">
       <figcaption>${escapeHtml(role)}</figcaption>
     </figure>`;
-    return `<section class="learn-dialogue learn-dialogue--photo" data-learn-dialogue data-roleplay-mode="${scene.phone ? 'phone' : 'in-person'}" aria-label="${label}">
+    return `<section class="learn-dialogue learn-dialogue--photo" data-learn-dialogue data-roleplay-mode="${scene.phone ? 'phone' : 'in-person'}" aria-label="${label}"${variantData}>
+  ${variantTabs}
   <div class="learn-dialogue-toolbar" data-learn-dialogue-toolbar></div>
   <div class="learn-dialogue-stage">
     <div class="learn-dialogue-cast">
@@ -1146,6 +1184,7 @@ ${indent(messages, 4)}
       ${turns}
     </div>
   </div>
+  ${citation}
   <p class="learn-roleplay-credit">人物写真：AI生成の学習用イメージ</p>
 </section>`;
   }

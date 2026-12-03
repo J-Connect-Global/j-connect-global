@@ -6,6 +6,7 @@ import { directoryTemplate } from './english-directory-templates.mjs';
 import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
 import { localizeListingScript } from './english-jobs.mjs';
 import { buildEnglishScripts, englishScriptUrl, localizeScript } from './english-ui.mjs';
+import { buildEnglishIllustrations, checkEnglishIllustrations, englishIllustrationUrl } from './english-illustrations.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const catalogDir = path.join(root, 'content/english');
@@ -41,7 +42,8 @@ function render(source, catalog, missing, home) {
   const tree = parse(source);
   function translate(text) {
     const key = text.trim();
-    if (key === '）' && text.trim() === '）') return text.replace('）', '.');
+    if (key === '）') return text.replace('）', '.');
+    if (key === '）。') return text.replace('）。', '.');
     if (key === '。') return text.replace('。', '.');
     if (key === '、') return text.replace('、', ', ');
     if (!japanese.test(key)) return text;
@@ -154,11 +156,14 @@ function render(source, catalog, missing, home) {
       if (routes.has(source.value)) {
         const key = source.value.slice('/germany/ja/'.length, -1);
         const passages = {...catalog, ...readCatalog(key)};
-        const words = ' ' + search.value + ' ';
-        const english = Object.entries(passages)
-          .filter(([japanese]) => words.includes(' ' + japanese + ' '))
-          .map(([, translation]) => translation);
-        search.value += ' ' + english.join(' ');
+        // Replace rather than duplicate the Japanese search text. The English
+        // library indexes German and reviewed English without inflating the
+        // initial HTML shell with every original and translated sentence.
+        let words = ' ' + search.value + ' ';
+        for (const [original, translation] of Object.entries(passages).sort((a, b) => b[0].length - a[0].length)) {
+          if (japanese.test(original)) words = words.replaceAll(' ' + original + ' ', ' ' + translation + ' ');
+        }
+        search.value = words.trim();
         source.value = englishUrl(source.value);
       }
     }
@@ -166,6 +171,7 @@ function render(source, catalog, missing, home) {
       if (attributes.has(item.name)) item.value = copy(item.value);
       if (item.name === 'data-icon' && catalog[item.value]) item.value = copy(item.value);
       if (['href', 'action', 'data-share-url'].includes(item.name) && !isSwitch && !attr('hreflang')) item.value = englishUrl(item.value);
+      if (['href', 'src'].includes(item.name)) item.value = englishIllustrationUrl(item.value);
       if (node.tagName === 'html' && item.name === 'lang') item.value = 'en';
       if (node.tagName === 'meta' && item.name === 'content') {
         if (attr('property')?.value === 'og:locale') item.value = 'en_GB';
@@ -192,7 +198,9 @@ function render(source, catalog, missing, home) {
     let previous;
     function scan(child) {
       if (child.nodeName === '#text' && child.value) {
-        if (previous && word.test(previous.value.slice(-1)) && word.test(child.value[0])) {
+        const last = previous?.value.slice(-1);
+        const first = child.value[0];
+        if (last && ((word.test(last) && (word.test(first) || first === '(')) || (/[.!?,;:)]/.test(last) && /\p{Script=Latin}/u.test(first)))) {
           child.value = ' ' + child.value;
         }
         previous = child;
@@ -284,7 +292,10 @@ function main() {
   // Inventory is also usable against the final Pages artifact, including generated detail routes.
   const inventory = process.argv.includes('--inventory');
   const fullCoverage = process.argv.includes('--check-coverage');
-  if (!inventory && !fullCoverage && !process.argv.includes('--missing')) buildEnglishScripts(root, englishUrl);
+  if (!inventory && !fullCoverage && !process.argv.includes('--missing')) {
+    buildEnglishScripts(root, englishUrl);
+    buildEnglishIllustrations();
+  }
   const sourceRoot = process.argv.includes('--site-dir')
     ? path.resolve(process.argv[process.argv.indexOf('--site-dir') + 1]) : root;
   const expected = walk(path.join(sourceRoot, 'germany/ja')).filter(file => file.endsWith('/index.html'))
@@ -296,6 +307,7 @@ function main() {
       console.error(absent.join('\n'));
       process.exitCode = 1;
     }
+    checkEnglishIllustrations(sourceRoot);
   }
   for (const route of expected.filter(route => inventory || routes.has(route))) {
     const key = route.slice('/germany/ja/'.length, -1) || 'index';

@@ -1,0 +1,208 @@
+{
+  "parenting-phrases--会話例3-子どもの受診を電話で予約する": [
+    {
+      "source_sha256": "1830ab8dd0868d242370d7ba4df4eebf6ee1d2ddfeb26a709e2d3a24da9e9b4f",
+      "title": "Repeating back your child's appointment time",
+      "turns": [
+        "Hello. I'm calling about my child.",
+        "Would you like to make an appointment?",
+        "Yes, please. My son is three years old.",
+        "When could you come in?",
+        "This afternoon or tomorrow morning.",
+        "Tomorrow at 9:20 a.m. would be possible.",
+        "9:20 a.m., is that right?",
+        "Yes, exactly. What's your son's name?",
+        "His name is Taro Sato.",
+        "All right, I've booked the appointment.",
+        "Thank you for your help."
+      ]
+    },
+    {
+      "source_sha256": "fa57c6f29d1ac412613b631613882c1619bdf6198e70d8fa2c98b67b57f0558a",
+      "title": "Asking what to bring to a first appointment",
+      "turns": [
+        "Good morning. I'd like to bring my child to your practice for the first time.",
+        "How old is your child?",
+        "My daughter is two years old.",
+        "I'll check whether we can offer you a first appointment.",
+        "Which documents should I bring?",
+        "Please bring the health insurance card and any documents you already have.",
+        "The vaccination record as well?",
+        "Yes, please, if you have it.",
+        "When can we come in?",
+        "I can offer you an appointment on Friday at 10 a.m.",
+        "Great, I'll make a note of it."
+      ]
+    }
+  ],
+  "telephone-phrases--会話例-予約を変更する": [
+    {
+      "source_sha256": "790641c20b254fa80026ced5f54753fb827d0b9b2cae668020e1f011476130cb",
+      "title": "Rescheduling an appointment by phone",
+      "turns": [
+        "Hello, this is Sato. I have an appointment on Monday.",
+        "What time is your appointment?",
+        "At 10 a.m. I'm sorry, but I need to reschedule it.",
+        "When would you be available?",
+        "Wednesday or Thursday afternoon.",
+        "Thursday at 3 p.m. is still available.",
+        "That works. Will my original appointment be cancelled?",
+        "Yes, I've changed your appointment.",
+        "Could you confirm the change for me?",
+        "Of course. Thursday at 3 p.m.",
+        "Thank you for your help. Goodbye."
+      ]
+    },
+    {
+      "source_sha256": "019bb324a87c1e18c14da33799aae0caddf56df77b7a206b65500117bb3f3698",
+      "title": "Checking and repeating an appointment time",
+      "turns": [
+        "Hello. Can I move tomorrow's appointment to next week?",
+        "May I have your name, please?",
+        "Tanaka, T-A-N-A-K-A.",
+        "Thank you. Next Tuesday at 11 a.m. would be possible.",
+        "Sorry, did I hear Tuesday correctly?",
+        "Yes, Tuesday.",
+        "At 11 in the morning?",
+        "Yes, that's right.",
+        "Then I'd like to take that appointment, please.",
+        "I've booked your new appointment.",
+        "Thank you very much. Have a nice day."
+      ]
+    }
+  ],
+  "telephone-phrases--会話例-担当者が不在": [
+    {
+      "source_sha256": "3d3a0756097ac4bfea85dfb8e8c3c4fb3caf4e029023518ae49d4dd463618acd",
+      "title": "Asking for a callback",
+      "turns": [
+        "Hello. May I speak to Ms Müller?",
+        "She's in a meeting at the moment.",
+        "When will she be available again?",
+        "Probably this afternoon.",
+        "Could you tell her that I called?",
+        "Of course. May I have your name?",
+        "Sato. I'd appreciate a callback.",
+        "I'll pass on your message."
+      ]
+    },
+    {
+      "source_sha256": "464c27fe768df0b7328a4a879909a5692647b2d4f13e8f7b29a6be762d1b44b6",
+      "title": "Leaving a message for someone",
+      "turns": [
+        "Good morning. I'd like to speak to Mr Klein.",
+        "He's out of the office today.",
+        "May I leave a message?",
+        "Yes. What's it about?",
+        "It's about our meeting yesterday.",
+        "Would you like him to call you back?",
+        "Yes, preferably tomorrow morning.",
+        "Certainly. I'll make a note of that."
+      ]
+    }
+  ],
+  "workplace-conversation-phrases--会議での会話例": [
+    {
+      "source_sha256": "be3105e8f0f487b2b82c8e41486878420834b36bda79feda102b42c1289653a2",
+      "title": "Arranging a meeting time and agenda",
+      "turns": [
+        "Can we move our project meeting?",
+        "Yes, of course. When would suit you?",
+        "Thursday morning.",
+        "I already have an appointment at 10. How about 11?",
+        "11 works well.",
+        "Is the agenda staying the same?",
+        "Yes, we'll discuss the current status first.",
+        "Great, I'll update the invitation.",
+        "Thank you."
+      ]
+    },
+    {
+      "source_sha256": "142cef27a773d5156f4bead2e491b751b1a9c5e08f6a5808f46c7ea3d42c00ae",
+      "title": "Clearing up a misunderstanding",
+      "turns": [
+        "We should finish the task by Friday.",
+        "Do you mean the draft or the final version?",
+        "The draft first.",
+        "I see. Who will review the draft afterwards?",
+        "I'll do the initial review.",
+        "Then I'll send you the draft on Thursday.",
+        "That works. We can discuss it on Friday.",
+        "Shall I add the updated figures beforehand?",
+        "Yes, please. That will give us a good basis for discussion."
+      ]
+    }
+  ],
+  "travel-german-phrases--会話例1-列車が運休して別の経路を探す": [
+    {
+      "source_sha256": "2d100a18e133eb5042f0bb6b9f10110228da2dacfc0176b0f73feddb4be46cb9",
+      "title": "Checking where to change trains after a cancellation",
+      "turns": [
+        "Excuse me, I'd like to get to Bonn. My train has been cancelled.",
+        "What time were you originally planning to leave?",
+        "At 12:10 p.m.",
+        "I'll look for an alternative connection.",
+        "Do I need to change trains along the way?",
+        "Yes, at Cologne Central Station.",
+        "How much time will I have to change trains?",
+        "According to the timetable, 15 minutes.",
+        "Can I take this connection with my ticket?",
+        "I'll check the conditions of your ticket.",
+        "Thank you. I'll show you my ticket."
+      ]
+    },
+    {
+      "source_sha256": "536ce2212c43a3fcb75bba4c28aad7e838315eb7663b86db334fa5f98a1cdf72",
+      "title": "Asking about delays and arrival times",
+      "turns": [
+        "Hello. My train is delayed. Will I still make my connection?",
+        "Where are you travelling to?",
+        "Aachen. My connecting train leaves from Cologne.",
+        "I'll check the latest connections.",
+        "Is there a later train to Aachen?",
+        "Yes, there's another connection.",
+        "About what time would I arrive on that one?",
+        "The current display says around 6 p.m.",
+        "Where can I find the departure information?",
+        "In the app and on the station displays.",
+        "Thank you for the information."
+      ]
+    }
+  ],
+  "travel-german-phrases--会話例2-チェックイン前に荷物を預ける": [
+    {
+      "source_sha256": "516d8cb85fd8ee95754a0ec3c82137e7415db8997f42a3accf9e099f1a27edbb",
+      "title": "Arranging luggage storage around arrival time",
+      "turns": [
+        "Good morning. We've arrived a little early.",
+        "Do you have a reservation?",
+        "Yes, under the name Tanaka.",
+        "Your room isn't ready yet.",
+        "Could we leave our two suitcases here?",
+        "Yes, we have a luggage storage room.",
+        "What time can we check in?",
+        "From 3 p.m.",
+        "Great, we'll go into town first.",
+        "I'll give you a luggage receipt for your suitcases.",
+        "Thank you. See you later!"
+      ]
+    },
+    {
+      "source_sha256": "ebc369afd40f90808224a5b481816d6362ff0d1c6ed1f3a99a4cfc9f28c76317",
+      "title": "Checking how to collect your luggage",
+      "turns": [
+        "Hello. I left my luggage here this morning.",
+        "Do you have your luggage receipt with you?",
+        "Yes, here it is.",
+        "Thank you. Was it two pieces of luggage?",
+        "That's right, a suitcase and a bag.",
+        "I'll get them for you.",
+        "Is my room ready now?",
+        "Yes, you can check in now.",
+        "Do I still need to fill in a form?",
+        "We'll go through that together during check-in.",
+        "Thank you for your help."
+      ]
+    }
+  ]
+}

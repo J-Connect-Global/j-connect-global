@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-03",
+  "previous_validated_head": "244ca71109bbcb2032cddefd1781474cfb69aada",
+  "previous_ci_run": 47198424991,
+  "source_main": "f6c2dbbe3716ad1bd2af7fd88ec4fba907160cf9",
+  "previous_reviewed_routes": 320,
+  "newly_integrated_reviewed_routes": 39,
+  "reviewed_routes": 359,
+  "remaining_route_translations_at_source_main": 0,
+  "draft_runs": [46999236024, 47190864942],
+  "review_method": "Six disjoint route groups. Previously reviewed catalogues recovered from the prior working trees only after exact current source-inventory comparison; unresolved drafts were manually reviewed against the Japanese original and primary sources. The consolidated English catalogues, not the initial drafts, are the source of the generated edition.",
+  "groups": [
+    {
+      "owner": "events-culture",
+      "routes": [
+        "events/columns/german-beer-purity-law",
+        "events/columns/german-school-grades-1-to-6",
+        "events/columns/german-stollen-guide",
+        "events/columns/germany-brewery-tours-altbier-koelsch",
+        "events/columns/germany-cash-payment-habits",
+        "events/columns/germany-winery-tours"
+      ],
+      "notes": "Five recovered catalogues audited against the current source; winery guide newly reviewed. Verified brewer, education, statistics, Stollen association, winery/tour operator sources. Conditional or changing tasting prices retained with their source qualifications."
+    },
+    {
+      "owner": "events-dates",
+      "routes": [
+        "events/christmas-lights-candles-safety-germany",
+        "events/cologne-carnival-2026-27-guide",
+        "events/duesseldorf-carnival-2026-27-guide",
+        "events/columns/rhineland-carnival-11-11",
+        "events/nrw-christmas-market-day-trips-2026",
+        "events/nrw-ice-rinks-winter-2026-27",
+        "living/nrw-christmas-opening-hours-2026"
+      ],
+      "notes": "Reviewed event dates and venues, primary organizer and city information, shopping-hours law, public safety guidance, and image credits. Corrected the Essen ice rink New Year's Day hours in Japanese and English. Corrected erroneous place names and times in the Christmas-market draft.",
+      "official_sources": [
+        "https://www.stadt-koeln.de/artikel/08212/index.html",
+        "https://www.visitduesseldorf.de/erleben/veranstaltungen/karneval",
+        "https://www.zollverein.de/app/uploads/2026/11/Flyer-Zollverein-Eisbahn-2026-2027.pdf",
+        "https://www.heinzels-wintermaerchen.de/eislaufen/",
+        "https://deg-winterwelt.de/oeffnungszeiten",
+        "https://www.monschau.de/tourismus/weihnachtsmarkt/",
+        "https://www.stadt-muenster.de/weihnachten/startseite",
+        "https://www.weihnachtsmarkt-merode.de/de/oeffnungszeitenpreise",
+        "https://www.visitmaastricht.com/nl/doen/events/magisch-maastricht/kerstmarkt"
+      ]
+    },
+    {
+      "owner": "living-culture",
+      "routes": [
+        "living/german-regional-cuisine-guide",
+        "living/germany-bread-guide",
+        "living/germany-hands-on-experiences",
+        "living/nrw-adult-hobbies-guide",
+        "living/nrw-family-day-trips",
+        "events/europe-scenic-marathons"
+      ],
+      "notes": "Regional food names, prices, attractions, family age conditions, and image provenance checked. Reused previously reviewed four complete catalogues and 235 of 593 marathon passages; translated and reviewed the remaining marathon passages against the original and race organizers. Current entry availability is distinct from the historical registration announcement."
+    },
+    {
+      "owner": "residence",
+      "routes": [
+        "living/japanese-passport-consulate-germany",
+        "living/leaving-japan-before-moving-germany",
+        "living/permanent-residence-germany",
+        "living/residence-permit-renewal-germany",
+        "living/study-in-germany-student-visa"
+      ],
+      "notes": "Verified Japanese consular jurisdiction and passport application, German residence and citizenship conditions, ICT and Opportunity Card exceptions, permit renewal and Fiktionsbescheinigung, student funding and work permissions. Material categorical claims corrected in the Japanese source before matching the English keys.",
+      "official_sources": [
+        "https://www.mofa.go.jp/mofaj/toko/passport/page22_004057.html",
+        "https://www.de.emb-japan.go.jp/itpr_ja/konsular_tesuuryo.html",
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__3.html",
+        "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+        "https://japan.diplo.de/ja-ja/service/2661392-2661392",
+        "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html",
+        "https://service.berlin.de/dienstleistung/326233/de/",
+        "https://www.duesseldorf.de/auslaenderamt/"
+      ]
+    },
+    {
+      "owner": "family-finance",
+      "routes": [
+        "living/health-insurance-guide",
+        "living/income-tax-return-germany",
+        "living/kindergeld-application-germany",
+        "living/kita-u3-tagesmutter-guide",
+        "living/pregnancy-birth-germany",
+        "living/rent-apartment-germany",
+        "living/tax-id-steuernummer-steuerklasse"
+      ],
+      "notes": "Verified tax/healthcare/family/rental conditions against the governing authorities, including 2027 social insurance thresholds, Kindergeld exceptions and automatic payment law, NRW childcare age/fees, and income tax deductions. Source changes align the Japanese and English claims rather than silently diverging.",
+      "official_sources": [
+        "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsbemessungsgrenzen-2027-2454638",
+        "https://www.gesetze-im-internet.de/sgb_8/__24.html",
+        "https://recht.nrw.de/lrgv/gesetz/01082026-gesetz-zur-fruehen-bildung-und-foerderung-von-kindern-kinderbildungsgesetz/",
+        "https://www.duesseldorf.de/familie/kinderbetreuung/kindertagespflege",
+        "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+        "https://dip.bundestag.de/vorgang/entwurf-eines-einkommensteuerreformgesetzes-2027/338787",
+        "https://dip.bundestag.de/vorgang/gesetz-zur-einf%C3%BChrung-eines-antragslosen-kindergeldes/333136"
+      ]
+    },
+    {
+      "owner": "events-other",
+      "routes": [
+        "events/columns/germany-autobahn-speed-limit",
+        "events/columns/germany-kleingarten-schrebergarten",
+        "events/columns/germany-silvester-fireworks-rules",
+        "events/columns/germany-sunday-rest-shops-closed",
+        "events/columns/germany-winter-mold-ventilation",
+        "events/germany-events-2027",
+        "events/germany-opera-ballet-classical-guide",
+        "living/wohngeld-antrag-germany-2026"
+      ],
+      "notes": "Seven recovered reviewed catalogues and one new 2027 event guide. Checked legal references and municipal guidance, all twelve event dates, ticket prices and conditions, Wohngeld legislation and current proposal status. Fireworks discussion remains legal and safety focused."
+    }
+  ],
+  "learning_update": {
+    "source": "assets/data/learn-german/conversation-variants.json",
+    "reviewed_scene_count": 37,
+    "reviewed_alternate_sets": 74,
+    "reviewed_alternate_turns": 748,
+    "total_conversation_sets_including_base": 111,
+    "static_new_passages": 297,
+    "review_files": "content/english-ui/conversation-variants-reviewed-0.json through conversation-variants-reviewed-5.json",
+    "notes": "German and Japanese checked side by side. SHA-256 for each original variant prevents stale or duplicated output; German text, role ownership, scene IDs and audio identifiers are unchanged. Locale-specific loader uses the generated English dataset and reviewed display labels. Alternate dialogue search is loaded on demand, avoiding excess inline HTML."
+  },
+  "illustrations": {
+    "reviewed_referenced_svg_count": 70,
+    "new_reviewed_label_catalogues": 6,
+    "newly_localized_illustrations": 54,
+    "existing_reviewed_tourism_maps_reconnected": 16,
+    "notes": "All referenced SVG text, titles, descriptions, accessible labels and zoom links use the English asset. Checked exact source labels, XML entities, viewBox bounds and new label intersections with Inkscape. Corrected discovered layout and source-alignment issues. Coverage check rejects Japanese labels in referenced SVGs."
+  },
+  "verification": {
+    "static_inventory": "348/348; no missing English passages",
+    "artifact_routes": "348 static plus 7 Community and 4 Jobs public details; 359 total",
+    "standard_build": "PASS",
+    "standard_validate": "PASS; 724 total HTML files, 592 sitemap URLs, crawl depth 4, canonical/robots/hreflang/accessibility and budget checks; 359/359 English routes, 70/70 SVGs",
+    "metadata_regression_base": "f6c2dbbe3716ad1bd2af7fd88ec4fba907160cf9",
+    "browser_tests": "The local Chromium executable is unavailable; the mandatory GitHub Actions desktop, mobile, and tablet smoke suite must pass on the final PR head. No manual publication until then.",
+    "next": "Verify final build and artifact coverage, all validation contracts, latest main and head CI. If green, merge this approved PR under branch protection and verify the production manifest SHA, English route URLs and hreflang. If main changes, review only the source delta and regenerate."
+  },
+  "release": {
+    "owner_approval": "Explicit approval for one complete publication after all coverage, quality checks and latest-head CI pass.",
+    "approval_does_not_skip_checks": true
+  }
+}

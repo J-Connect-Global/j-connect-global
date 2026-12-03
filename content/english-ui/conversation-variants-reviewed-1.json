@@ -1,0 +1,206 @@
+{
+  "behoerde-anmeldung-phrases--会話例1-住民登録の予約がある場合": [
+    {
+      "source_sha256": "e5b5a334004d85d5b9d70bdb89dbc870b60771802c8a827005e2c87ee5e3377b",
+      "title": "Confirming the details of your new address",
+      "turns": [
+        "Hello. I have an appointment to register my new address.",
+        "Please show me your appointment confirmation.",
+        "Here is the confirmation on my phone.",
+        "Thank you. What is your new address?",
+        "12 Lindenstraße, second floor (third storey above street level).",
+        "How long have you been living there?",
+        "Since 1 November.",
+        "Please check the details on the screen.",
+        "The address is correct. Do I still need to sign?",
+        "Yes, here, please.",
+        "Thank you. Will I receive a confirmation?"
+      ]
+    },
+    {
+      "source_sha256": "acaa26b63611c380653e02aa536b5552eabd905b96a79ece655d8fa2d1b1e9d8",
+      "title": "Checking the appointment number and registration certificate",
+      "turns": [
+        "Good morning. Do you have an appointment?",
+        "Yes, at 9:30. Here is my number.",
+        "What is your appointment for?",
+        "To register my address. I have moved to Düsseldorf.",
+        "Have you brought all the required documents?",
+        "Here are the documents. Could you check them, please?",
+        "I'll take a look.",
+        "Do I need to fill in the form myself?",
+        "I'll help you provide the details.",
+        "Thank you. I'd like a certificate of registration.",
+        "I'll explain how to obtain it in a moment."
+      ]
+    }
+  ],
+  "behoerde-anmeldung-phrases--会話例2-書類が足りない場合": [
+    {
+      "source_sha256": "d52c74e6feb88cf97e5a49fd12fd93f99a1249f947eb2b87476b2625048dfdca",
+      "title": "Asking about another way to submit a document",
+      "turns": [
+        "Sorry, I forgot one document.",
+        "Which document are you missing?",
+        "The confirmation from my landlord.",
+        "Do you have a copy of it?",
+        "Only a photo on my phone. Will that be enough for now?",
+        "I'll check which form of the document we need.",
+        "How can I submit the missing original later?",
+        "I'll give you information on submitting it later."
+      ]
+    },
+    {
+      "source_sha256": "8b019697cd8a7c4bf9c94b53c2cbd879c7d8b90254e62c2466ac11c77cb0377c",
+      "title": "Checking the deadline for missing documents",
+      "turns": [
+        "One confirmation is still missing from your documents.",
+        "Which confirmation do you mean?",
+        "The housing provider's confirmation of residence.",
+        "I expect to receive it next week. Can I submit it later?",
+        "We first need to establish the deadline for your case.",
+        "Could you write the deadline down, please?",
+        "Yes, and here are our contact details too.",
+        "Thank you very much. I'll take care of it."
+      ]
+    }
+  ],
+  "behoerde-anmeldung-phrases--会話例3-家族も一緒に登録する場合": [
+    {
+      "source_sha256": "0e93105e8d46de4914bab253cabdbbb37739913803d7a28b273b0112eba7cc55",
+      "title": "Confirming the family's address",
+      "turns": [
+        "Hello. My family moved with me.",
+        "Would you like to register everyone at the same address?",
+        "Yes, my wife and our son also live there.",
+        "Have you brought identification for everyone?",
+        "Yes, here are the passports.",
+        "Has everyone been registered in Germany before?",
+        "No, my son is new here. What else do you need?",
+        "I'll check the documents for each person individually."
+      ]
+    },
+    {
+      "source_sha256": "73a4e92ae3a4c52ccb7e191eb76dbbfe2904b87394aa5a72d39bc06937d84ae8",
+      "title": "Checking documents for a child",
+      "turns": [
+        "I have a question about registering my daughter's address.",
+        "How old is your daughter?",
+        "She's six. We moved here from abroad.",
+        "What documents have you brought for her?",
+        "Her passport and a birth certificate. Do you need a translation?",
+        "I need to check the document to find out.",
+        "Could you tell me what else is missing?",
+        "I'll give you a list for your particular case."
+      ]
+    }
+  ],
+  "landlord-housing-email-phrases--会話例1-内見を申し込む": [
+    {
+      "source_sha256": "a4103786eb3fbe4feeca73663fdea441ac1fe5d27745af02fcd2e269b25dc04c",
+      "title": "Confirming the viewing location and time",
+      "turns": [
+        "Hello. I saw your apartment listing.",
+        "Which apartment are you asking about?",
+        "The two-room apartment in Bilk.",
+        "The apartment is still available for viewing.",
+        "When are the viewings?",
+        "On Saturday, between 10 a.m. and noon.",
+        "Would 11 a.m. be possible?",
+        "Yes, I'll put you on the list.",
+        "Is there an exact address for the meeting point?",
+        "I'll send it to you by email.",
+        "Thank you very much. I'm looking forward to the viewing."
+      ]
+    },
+    {
+      "source_sha256": "c85437873b9c6ba29b324c655093585bd2367b1df515f53fcb93db420c1de1a7",
+      "title": "Explaining your preferences and requesting a viewing",
+      "turns": [
+        "Hello. I'm looking for an apartment for two people.",
+        "Are you interested in our current listing?",
+        "Yes, the apartment with the balcony sounds interesting.",
+        "When would you like to move in?",
+        "From February, if possible.",
+        "We can offer you a viewing.",
+        "Can my partner come along?",
+        "Yes, of course.",
+        "Could we also discuss the service charges during the viewing?",
+        "Yes, we'll go through the details together.",
+        "Great. Let's arrange an appointment, then."
+      ]
+    }
+  ],
+  "landlord-housing-email-phrases--会話例2-暖房の不具合について連絡する": [
+    {
+      "source_sha256": "4558dbc1f288814633d290fccbd803fa928775a34ded10964c3847f2d26271a8",
+      "title": "Arranging a visit from the repair company",
+      "turns": [
+        "Hello. The radiator in the living room stays cold.",
+        "Have you already reported the problem to us?",
+        "Yes, by email yesterday.",
+        "We've received your report.",
+        "When can someone come to repair it?",
+        "The repair company could come on Thursday.",
+        "In the morning or afternoon?",
+        "Between 1 and 3 p.m.",
+        "I'll be at home then. Do I need to prepare anything?",
+        "Please keep the area around the radiator clear so we can access it.",
+        "Understood. Thank you very much."
+      ]
+    },
+    {
+      "source_sha256": "a8aa27a0f758716b8c9d109339eca2874acaaebe95befe921efab7daf2d1a634",
+      "title": "Asking the property management company for an update",
+      "turns": [
+        "Hello. I'd like to ask about the progress of my repair request.",
+        "Which apartment is it?",
+        "10 Lindenstraße, apartment 4.",
+        "I can see the report about the heating.",
+        "The problem is still there. Has an appointment been arranged yet?",
+        "I'm still waiting to hear back from the repair company.",
+        "Could you send me a brief update today?",
+        "I'll follow up with the company.",
+        "Thank you very much. You can reach me on my usual number.",
+        "All right, we'll get in touch.",
+        "Thank you for getting back to me."
+      ]
+    }
+  ],
+  "kita-school-inquiry-phrases--会話例1-kitaに空きがあるか電話する": [
+    {
+      "source_sha256": "f4f81d95e5b7d476801357a0880d3467a4adaf1550c0de72f6d3e727765da417",
+      "title": "Explaining the desired start date and childcare hours",
+      "turns": [
+        "Hello. We're looking for a childcare place at a Kita from September.",
+        "How old will your child be then?",
+        "Three years old. We need childcare until about 3 p.m.",
+        "Have you already registered for a place?",
+        "Not yet. How does registration work?",
+        "I can send you information about it.",
+        "Is it also possible to visit the centre?",
+        "We have a viewing appointment available next week.",
+        "Can I come with my child?",
+        "Yes, please register in advance.",
+        "Thank you very much. I'm looking forward to it."
+      ]
+    },
+    {
+      "source_sha256": "b1121e731a17fe03d4edb7b518bf400b81867e9900210b05da6d640a9862960b",
+      "title": "Checking the waiting list and application process",
+      "turns": [
+        "Good morning. Do you still have any places for two-year-olds?",
+        "All our places are currently filled.",
+        "Can we still put our names down?",
+        "Yes, we'll record your enquiry.",
+        "How will we find out if a place becomes available?",
+        "We'll contact you if we can offer you a place.",
+        "Do I need to submit the application anywhere else?",
+        "I'll give you the information for your city.",
+        "Could you send me the link by email?",
+        "Yes, of course. What's your email address?",
+        "Thank you very much. I'll spell it out for you."
+      ]
+    }
+  ]
+}

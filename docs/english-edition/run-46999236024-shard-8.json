@@ -8,13 +8,15 @@
       "key": "events/art-cologne-2026-guide",
       "draft_sha256": "99635c19ec0ea5b8a673d0149a449cd71c395bf8d7b202fb51c10e25654b3f69",
       "passages": 79,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/boot-duesseldorf-2027-guide",
       "draft_sha256": "fa2504147d96e06e6837cdd96099aee8f1365b1bc70b443ebe989f4b4eeba321",
       "passages": 105,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/columns/germany-autumn-forest-walk",
@@ -27,19 +29,22 @@
       "key": "events/munich-christmas-markets-2026-guide",
       "draft_sha256": "f7c0678e678f16a561ade99f1db236d9cf29f2c5eedfecd007cbf8401a2b41f0",
       "passages": 144,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/news/europe-protests-mofa-october-2026",
       "draft_sha256": "175ac759ea53c39ac751a90e5d564cc8b5f50e71072aab33c316b550ced40ce9",
       "passages": 160,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "learn-german/behoerde-anmeldung-phrases",
       "draft_sha256": "bcf212db12d75bacec69d17c47d82fd1ab2ccd8a50b88be7f4569fd874d8e3f8",
       "passages": 194,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "learn-german/german-news-reading-guide",
@@ -52,31 +57,36 @@
       "key": "learn-german/parenting-phrases",
       "draft_sha256": "c3a792dfd26d84a2b27d25a94c466d08170a76903187c8ab979d8b5df03d5909",
       "passages": 152,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/ees-etias-germany-japan-travel-2026",
       "draft_sha256": "45e6369b778030e483047db6979860e827f6c8ae0cc83534533ad78640c6a1f5",
       "passages": 123,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/germany-year-end-sale-shopping",
       "draft_sha256": "709fc20c756f8651e5c041f42e79dec8e110569eaf01909dae0d8da2defd5c57",
       "passages": 135,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/kenya-travel-guide",
       "draft_sha256": "a18875b8648f99dbeb3665cecc4eee2a264dded8cb3d68b7d3b906a006ddd4ca",
       "passages": 176,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/nrw-fruit-picking-guide",
       "draft_sha256": "be4054288be568a45de574d97ff9aeffcdd4db95df9c86028ce1a3f04586516e",
       "passages": 202,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/routes/health",

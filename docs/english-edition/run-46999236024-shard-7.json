@@ -24,7 +24,8 @@
       "key": "events/cologne-east-asian-art-museum-2026",
       "draft_sha256": "9f42e39810ec5fb5b3835d5816d3434b5885d5f53fdcc31d1eff97ed61c275ad",
       "passages": 72,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/columns/german-bread-culture",
@@ -37,91 +38,106 @@
       "key": "events/columns/german-japanese-christmas-traditions",
       "draft_sha256": "eea52a7299eec16fb3ecc56284bee105be0859c703f1034e1b2ed48564ed4573",
       "passages": 94,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/columns/germany-silvester-fireworks-rules",
       "draft_sha256": "fcf17b3886be5a703365c92acd88ff7dff61a9a384f71b27e2ea5e07ff9f4d00",
       "passages": 165,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/columns/gluehwein-christmas-market-guide",
       "draft_sha256": "202c9012a42fac153f822b80e33c774109c0798dcce666c89fd9a347c1200d31",
       "passages": 119,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/columns/online-shopping-returns-germany",
       "draft_sha256": "fc509fe3906c0d252eab1c6f25b9cc35629e6882a242a50a5a02682f7537a3ec",
       "passages": 128,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/columns/snow-ice-clearing-duty-germany",
       "draft_sha256": "67d998fb82fd6e5501be883f06d7442c2349d41c2700a6718d01f91ae301bb64",
       "passages": 137,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/news/baucode-nrw-september-2026",
       "draft_sha256": "8a5cc1983804b8737e94d022e5e6da511fac7dddb2a971376a9d2aef367a9e83",
       "passages": 65,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/news/db-2027-timetable-family-ticket",
       "draft_sha256": "7488fe7954830f1d7040bea361b19f79362d8fa6705fa6e018756671f47f8e5a",
       "passages": 69,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/nuremberg-christkindlesmarkt-2026-guide",
       "draft_sha256": "0428d62c5e88c308e6532d4bb23fd54b43a01ac3f9dae8c4ff4d149a3caa10ed",
       "passages": 118,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/chancenkarte-germany-japanese",
       "draft_sha256": "7b85b8894475832c377e3882a26fc3df710a2aab51c6e47d6aa3e0b860c1fa66",
       "passages": 195,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/dental-supplementary-insurance-germany",
       "draft_sha256": "7f00b3e0465de51c6fbcc490ee1d5bed4c3ba259eb7be7f0151715e24128dbf1",
       "passages": 120,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/dm-action-year-end-cleaning",
       "draft_sha256": "1b2d18948047b5a9b4890edcd197acb885224c5d14e6d98091391fc23badbe50",
       "passages": 104,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/duesseldorf-relocation-guide",
       "draft_sha256": "3293366df215c7330f404b7473d4346007d072054bfcc1616982666b928ee852",
       "passages": 148,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/moving-checklist-germany",
       "draft_sha256": "b692d3e1ca8f06ac5ba6da0e8db8dd8f457636474d2881003e3f698935fdbdfd",
       "passages": 241,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/travel/weekend",
       "draft_sha256": "0c4c887ad5732433f4ca946140d6e4161c82998d978fb1a82df184ca9e534f58",
       "passages": 123,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "terms",
       "draft_sha256": "06e03cd1dfd4f49c72c8739c25da20ff0251de24e2b3ce63c0bf521f76f12a81",
       "passages": 64,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     }
   ]
 }

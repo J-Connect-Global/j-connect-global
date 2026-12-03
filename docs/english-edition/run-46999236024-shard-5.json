@@ -8,49 +8,57 @@
       "key": "events/columns/german-wine-regions-guide",
       "draft_sha256": "03b175bc4469543f63ecfaf68c235e2fd204974539dc4fe39a060665fa7560f4",
       "passages": 142,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/columns/quiet-holidays-november-germany",
       "draft_sha256": "f30b4c88a04b9270b6646d92dd82f9c974fa640c725a5adfc9dddc987532292f",
       "passages": 83,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/news/cologne-antwerp-direct-ice-2026",
       "draft_sha256": "80a2171c812a4f503db3523f02ba3bd08af57022174233c7720248f0f0dd993a",
       "passages": 83,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/news/eu-ai-act-transparency-august-2026",
       "draft_sha256": "3d4fb094fb5a04af379d9cbe9eb657c6340292ad827abafbc38d28a9ebbe9bb0",
       "passages": 80,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "events/news/germany-inflation-july-2026",
       "draft_sha256": "44222735bd34caba725ef07489c11e110ce21349fd43b1cda2873d7091160e45",
       "passages": 73,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/germany-manners-mistakes-japanese",
       "draft_sha256": "12a3fa20abd34f7217d57aaee990b4f27b1df6bee2d9c10af77f42744106be69",
       "passages": 132,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/germany-supermarket-wine",
       "draft_sha256": "f6382d5f22aafafb7082f1cf78be341c6af03c7eea656c80e66a7d26b7ea1243",
       "passages": 246,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/liability-household-insurance-germany",
       "draft_sha256": "580f265360f0fa2b717b6d98f203e8908049213d535c496e86c8d31550f7397f",
       "passages": 116,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/london-weekend-trip",
@@ -70,13 +78,15 @@
       "key": "living/sick-leave-germany",
       "draft_sha256": "3ba407207a4c8b7d08e41dd8c3735261d9d12df2a1f90d3aa6bda969f0930f38",
       "passages": 175,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/stroller-buying-guide-germany",
       "draft_sha256": "97af9c8c3d5564979c982b0816e0676b82b20efd72554cb586aea79972103748",
       "passages": 172,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     }
   ]
 }

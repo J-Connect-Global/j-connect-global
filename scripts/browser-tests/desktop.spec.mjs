@@ -1146,11 +1146,14 @@ test('German conversation library switches views and reuses every published dial
   const cards = library.locator('[data-conversation-id]');
   const total = await cards.count();
   expect(total).toBeGreaterThanOrEqual(37);
+  expect(await cards.locator('.conversation-library-cover').evaluateAll(images => new Set(images.map(image => image.getAttribute('src'))).size)).toBe(total);
+  await expect(cards.locator('.conversation-library-card-source')).toHaveCount(total);
   await expect(library).toHaveAttribute('data-view', 'gallery');
   await expect(library.locator('[data-conversation-count]')).toHaveText(`${total} 件の会話`);
   const inventory = await page.evaluate(async () => {
     const entries = [...document.querySelectorAll('[data-conversation-id]')];
     const sources = [...new Set(entries.map(card => card.dataset.source))];
+    const variants = await (await fetch('/assets/data/learn-german/conversation-variants.json')).json();
     return Promise.all(sources.map(async url => {
       const doc = new DOMParser().parseFromString(await (await fetch(url)).text(), 'text/html');
       const dialogues = [...doc.querySelectorAll('.article-body [data-learn-dialogue]')];
@@ -1159,7 +1162,10 @@ test('German conversation library switches views and reuses every published dial
         const dialogue = dialogues[Number(card.dataset.index)];
         const source = new URL(card.querySelector('a').href);
         const heading = doc.getElementById(decodeURIComponent(source.hash.slice(1)));
-        return dialogue && heading && dialogue.getAttribute('aria-label') === heading.textContent;
+        return dialogue && heading && dialogue.getAttribute('aria-label') === heading.textContent
+          && dialogue.querySelectorAll('[data-learn-variant]').length === 3
+          && variants[dialogue.dataset.learnVariantKey]?.length === 2
+          && dialogue.querySelector('.learn-dialogue-source a').getAttribute('href') === card.querySelector('a').getAttribute('href');
       }) };
     }));
   });
@@ -1182,9 +1188,24 @@ test('German conversation library switches views and reuses every published dial
   await expect(dialogue).toBeVisible();
   await expect(dialogue).toHaveAttribute('aria-label', /専門医に紹介状/);
   await expect(dialogue.locator('[data-character]')).toHaveCount(2);
+  await expect(dialogue.getByRole('tab')).toHaveCount(3);
+  await expect(dialogue.locator('.learn-dialogue-source a')).toHaveAttribute('href', /hospital-phrases\/#/);
   await expect(library.locator('[data-player-source]')).toHaveAttribute('href', /hospital-phrases\/#/);
   await dialogue.getByRole('button', { name: '日本語を隠す' }).click();
   await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  const second = dialogue.getByRole('tab').nth(1);
+  const third = dialogue.getByRole('tab').nth(2);
+  await second.click();
+  await expect(second).toHaveAttribute('aria-selected', 'true');
+  await expect(dialogue.locator('[data-learn-de]').first()).toHaveText('Guten Tag. Ich möchte einen Termin bei einem Facharzt vereinbaren.');
+  await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  await second.press('ArrowRight');
+  await expect(third).toHaveAttribute('aria-selected', 'true');
+  await expect(dialogue.locator('[data-learn-de]').first()).toHaveText('Guten Tag. Was kann ich für Sie tun?');
+  await dialogue.getByRole('button', { name: '会話を通して聞く' }).click();
+  await expect.poll(() => page.evaluate(() => window.librarySpeech.at(-1))).toBe('Guten Tag. Was kann ich für Sie tun?');
+  await dialogue.getByRole('tab').first().click();
+  await expect(dialogue.getByRole('button', { name: '会話を通して聞く' })).toHaveAttribute('aria-pressed', 'false');
   await dialogue.getByRole('slider', { name: '再生速度' }).evaluate(el => { el.value = '0.8'; el.dispatchEvent(new Event('input', { bubbles: true })); });
   await library.getByRole('button', { name: 'カード一覧', exact: true }).click();
   await expect(library).toHaveAttribute('data-view', 'gallery');
@@ -1199,4 +1220,33 @@ test('German conversation library switches views and reuses every published dial
   await library.locator('[data-conversation-search]').fill('no-matching-conversation-xyz');
   await expect(library.locator('[data-conversation-empty]')).toBeVisible();
   await expect(dialogue).toHaveCount(0);
+});
+
+
+test('German conversation automatically follows the current spoken turn without jumping on single-phrase playback', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class { constructor(text) { this.text = text; } } });
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+      getVoices: () => [{ lang: 'de-DE', name: 'Male' }, { lang: 'de-DE', name: 'Female' }],
+      cancel: () => {}, speak: utterance => { window.currentDialogueUtterance = utterance; }
+    }});
+  });
+  await openRoute(page, '/germany/ja/learn-german/conversations/');
+  await page.locator('[data-conversation-search]').fill('初めて診療所に電話する');
+  await page.locator('[data-conversation-id]:visible button[data-open-conversation]').click();
+  const dialogue = page.locator('[data-conversation-player] [data-learn-dialogue]');
+  const follow = dialogue.getByRole('button', { name: '自動スクロール' });
+  await expect(follow).toHaveAttribute('aria-pressed', 'true');
+  await dialogue.getByRole('button', { name: '会話を通して聞く' }).click();
+  const initialY = await page.evaluate(() => scrollY);
+  await page.evaluate(() => { for (let i = 0; i < 9; i++) window.currentDialogueUtterance.onend(); });
+  await expect(dialogue.locator('.learn-dialogue-turn.is-speaking')).toHaveCount(1);
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(initialY + 100);
+  await expect.poll(() => dialogue.locator('.learn-dialogue-turn.is-speaking').evaluate(el => {
+    const bounds = el.getBoundingClientRect(); return bounds.top >= 100 && bounds.bottom < innerHeight;
+  })).toBe(true);
+  await follow.click();
+  await expect(follow).toHaveAttribute('aria-pressed', 'false');
+  await dialogue.getByRole('button', { name: '読み上げを停止' }).first().click();
 });

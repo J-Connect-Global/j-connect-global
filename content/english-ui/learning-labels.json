@@ -1,4 +1,6 @@
 {
+  "自動スクロール": "Auto-scroll",
+  "会話を読み込めませんでした。もう一度お試しください。": "We couldn't load the conversation. Please try again.",
   "総合": "General",
   "/assets/data/learn-german/flashcards/decks.json": "/assets/data/learn-german/flashcards/decks-en.json",
   "ja-JP": "en-GB",

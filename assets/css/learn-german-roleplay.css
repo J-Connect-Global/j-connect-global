@@ -190,3 +190,27 @@
   .learn-dialogue--photo .learn-dialogue-character,
   .learn-dialogue--photo .learn-dialogue-message { transition: none; }
 }
+
+/* Compact bilingual turns keep controls on the speaker-label row. */
+.article-body .learn-dialogue--photo .learn-dialogue-turns { gap: 7px; }
+.learn-dialogue--photo .learn-dialogue-message { position: relative; padding: 7px 10px 8px; }
+.learn-dialogue--photo .learn-dialogue-role { display: inline-flex; align-items: center; min-height: 27px; padding: 3px 7px; margin: 0 78px 2px 0; }
+.learn-dialogue--photo .learn-dialogue-bubble > .learn-inline-actions { position: absolute; top: 5px; right: 7px; margin: 0; gap: 4px; }
+.learn-dialogue--photo .learn-dialogue-bubble > .learn-inline-actions .learn-action { min-height: 30px; min-width: 32px; padding: 4px; }
+.article-body .learn-dialogue--photo .learn-dialogue-german { line-height: 1.42; }
+.article-body .learn-dialogue--photo .learn-dialogue-japanese { margin-top: 3px; line-height: 1.45; }
+.learn-dialogue-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 0 0 11px; }
+.learn-dialogue-tabs button { display: flex; flex-direction: column; justify-content: center; gap: 3px; min-width: 0; min-height: 54px; padding: 7px 9px; border: 1px solid var(--learn-dialogue-border); border-radius: 8px; background: var(--learn-dialogue-other); color: var(--learn-dialogue-ink); font: inherit; font-size: .79rem; font-weight: 700; text-align: left; cursor: pointer; }
+.learn-dialogue-tabs button small { font-size: .68rem; color: var(--learn-dialogue-muted); }
+.learn-dialogue-tabs button[aria-selected="true"] { background: #14528b; color: white; border-color: #14528b; }
+.learn-dialogue-tabs button[aria-selected="true"] small { color: #e6f4ff; }
+.learn-dialogue-tabs button:focus-visible { outline: 3px solid #438ee9; outline-offset: 2px; }
+.article-body .learn-dialogue-source { margin: 12px 0 0; font-size: .8rem; line-height: 1.55; color: var(--learn-dialogue-muted); }
+.learn-dialogue-source span { font-weight: 750; margin-right: 4px; }
+.article-body .learn-dialogue-source a { text-decoration: underline; text-underline-offset: 2px; }
+@container (max-width: 480px) {
+  .learn-dialogue-tabs button { font-size: .72rem; padding: 6px; min-height: 62px; }
+  .learn-dialogue--photo .learn-dialogue-bubble > .learn-inline-actions .learn-action { min-height: 34px; min-width: 34px; }
+  .learn-dialogue--photo .learn-dialogue-role { min-height: 31px; }
+}
+:root[data-theme="dark"] body .article-body .learn-dialogue--photo .learn-action[aria-pressed="true"] { background: #315a82; color: #edf5ff; border-color: #80b9ff; }

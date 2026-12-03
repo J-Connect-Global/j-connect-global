@@ -32,7 +32,8 @@
       "key": "events/news/deutschlandticket-2027-price-consent",
       "draft_sha256": "acb849164c4c6c84abeb71287d80643f813769aa29fa50a15c9f447bc8c7a8b9",
       "passages": 83,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "jobs/detail",
@@ -44,13 +45,15 @@
       "key": "living/buying-registering-car-germany",
       "draft_sha256": "dd9a64aaa6f77a8917f768f5120b792c942f133c309b7d6ccfe5591a53ac2829",
       "passages": 115,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/dhl-delivered-but-not-received",
       "draft_sha256": "fc7a7c9401b9d702b3bb8d84335bc6f10f2a570295286ae93a1e17ec4f4471b3",
       "passages": 181,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/krakow-weekend-trip",
@@ -62,13 +65,15 @@
       "key": "living/overseas-voting-japan",
       "draft_sha256": "64e0378e9d7e56eef5c0f8a32a6832704482efaf92342d8f6cb6461c57278e9d",
       "passages": 95,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "living/unemployment-benefit-germany",
       "draft_sha256": "f84153044e16ce4d165ad8d1311f5f8c3e032869102170a29ca6782c84ee3257",
       "passages": 128,
-      "status": "pending"
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
     },
     {
       "key": "search",

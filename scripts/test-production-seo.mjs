@@ -201,6 +201,11 @@ try {
   assert.throws(() => publishEnglishEdition({ siteDir, catalogDir, enabled: true }), /exactly one robots tag/);
   assert.equal(await readFile(path.join(siteDir, 'sitemap.xml'), 'utf8'), originalSitemap);
   await writePage(siteDir, '/germany/en/in-sitemap/', duplicateRobots);
+  const excludedEnglish = indexedPage(unlistedUrl.replace('/ja/', '/en/'), 'noindex, follow').replace('lang="ja"', 'lang="en"');
+  await writePage(siteDir, '/germany/en/unlisted/', excludedEnglish.replace('noindex, follow', 'follow'));
+  assert.throws(() => publishEnglishEdition({ siteDir, catalogDir, enabled: true }), /must explicitly remain noindex/);
+  assert.equal(await readFile(path.join(siteDir, 'sitemap.xml'), 'utf8'), originalSitemap);
+  await writePage(siteDir, '/germany/en/unlisted/', excludedEnglish);
   assert.deepEqual(publishEnglishEdition({ siteDir, catalogDir, enabled: true }), { enabled: true, routes: 4, indexed: 3 });
   result = await validateProductionSeo({ siteDir });
   assert.deepEqual(result.errors, []);

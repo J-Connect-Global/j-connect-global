@@ -1,0 +1,198 @@
+{
+  "kita-school-inquiry-phrases--会話例2-見学時に慣らし保育について聞く": [
+    {
+      "source_sha256": "51bca7e3855d346312077cb6628abe55223de43d787b29b6a57aa8e552701ba0",
+      "title": "Discussing the first day of settling in at daycare",
+      "turns": [
+        "Roughly how long does the first day of the settling-in period last?",
+        "That depends on how your child is feeling.",
+        "Can I stay in the room at first?",
+        "We'll discuss how to get started together.",
+        "My child sometimes takes a little longer to get used to new people.",
+        "Thank you for letting us know.",
+        "What should we bring on the first day?",
+        "You'll receive a list before you start.",
+        "Great, then we can get everything ready."
+      ]
+    },
+    {
+      "source_sha256": "75ea8a0fd73482fc03d2ad59b2d1112ae5312a59988e3f1aa692026c82cba9da",
+      "title": "Explaining your child's everyday habits",
+      "turns": [
+        "Is there anything we should know about your child?",
+        "She mainly speaks Japanese at home.",
+        "Which words does she use frequently?",
+        "I can give you a short list of important words.",
+        "That would be very helpful.",
+        "How will you keep us updated on how she's settling in?",
+        "We'll have a quick chat when you pick her up.",
+        "Can we also arrange a longer meeting?",
+        "Yes, of course."
+      ]
+    }
+  ],
+  "kita-school-inquiry-phrases--会話例3-学校の事務室に必要書類を確認する": [
+    {
+      "source_sha256": "a46278b415a9b6f4ff4957684daaf14530ebfd77b54784a82042148b4dca7c00",
+      "title": "Discussing the school transfer process",
+      "turns": [
+        "Hello. We've just moved and are looking for a school for our daughter.",
+        "What grade was your daughter in before?",
+        "Third grade.",
+        "Have you brought her most recent school reports?",
+        "Yes, I have copies. Do I need translations?",
+        "The relevant office will need to check that.",
+        "Could you tell me who I should contact?",
+        "I'll give you the contact details."
+      ]
+    },
+    {
+      "source_sha256": "6fec839c0f85edde40421a5f21374312375de7d1a261f33c2373374fb21d5d5e",
+      "title": "Arranging a visit to a school",
+      "turns": [
+        "Good morning. We're interested in your school.",
+        "Is this about enrollment for the next school year?",
+        "Yes. Can we visit the school beforehand?",
+        "We'll let you know the dates of our upcoming visits.",
+        "Do I need to register for a visit?",
+        "Please send us an inquiry first.",
+        "What should I include in the inquiry?",
+        "Your child's name and your contact details."
+      ]
+    }
+  ],
+  "bank-account-phrases--会話例1-窓口で口座開設を申し込む": [
+    {
+      "source_sha256": "a93a24e07e6b469e052cfc093c8808814570a477ea55d7afe6398310858f5ae9",
+      "title": "Asking which documents are needed to open an account",
+      "turns": [
+        "Good morning. I'd like to open an account with you.",
+        "Is this your first account with us?",
+        "Yes. I recently moved to Germany.",
+        "Have you brought your documents?",
+        "Here are my passport and registration certificate.",
+        "Thank you. I'll check whether anything is missing.",
+        "Can I open the account today?",
+        "That depends on the review.",
+        "How will I know when the review is complete?",
+        "We'll notify you using the contact method we've agreed on.",
+        "I see. Thank you very much."
+      ]
+    },
+    {
+      "source_sha256": "0ad0d6589683bee26227a00027033d70ba2ec1dfa5eae2c8e777f9f82a30b0d7",
+      "title": "Applying for online banking as well",
+      "turns": [
+        "Hello. I'm interested in a current account with online banking.",
+        "Certainly. What's most important to you in a bank account?",
+        "I'd like to be able to make bank transfers online.",
+        "We offer several types of accounts.",
+        "What fees would I have to pay?",
+        "You can compare the prices here.",
+        "Can I also use the app?",
+        "I'll show you how to set up access.",
+        "Can I get a guide for that?",
+        "Yes, we'll provide you with the information.",
+        "Thank you. I'd like to read through everything."
+      ]
+    }
+  ],
+  "bank-account-phrases--会話例2-無料の条件を窓口で確認する": [
+    {
+      "source_sha256": "32c7b1994983227dced7b6fff1d6bebc48d6173a8914740555d9671590a06562",
+      "title": "Checking the conditions for a fee-free account and any extra fees",
+      "turns": [
+        "Is this current account free of charge?",
+        "The costs depend on the type of account and the applicable conditions.",
+        "What conditions do I need to meet?",
+        "I'll show you the details in our price list.",
+        "Are there any additional fees for the card?",
+        "You can find the individual fees for that here.",
+        "And how much does a bank transfer at the counter cost?",
+        "That's also listed in the price list.",
+        "Thank you. I'll compare the overall costs at home."
+      ]
+    },
+    {
+      "source_sha256": "c1be6fff8f866d2c81daf7005da9169822133fa6b7897538054ad42f7234a2ed",
+      "title": "Comparing different account plans",
+      "turns": [
+        "Would you like some advice on our account options?",
+        "Yes, I'd like to compare two offers.",
+        "Which services do you use regularly?",
+        "Card payments and online bank transfers.",
+        "Let's take a closer look at those services, then.",
+        "Is there a basic monthly fee?",
+        "The basic fee is shown here.",
+        "Can I switch to a different account plan later?",
+        "I'll also explain the conditions for switching."
+      ]
+    }
+  ],
+  "bank-account-phrases--会話例3-オンラインバンキングにログインできない": [
+    {
+      "source_sha256": "5f8846f8e18e06796c15d63ccc12e56b3c9537b29b45b2a106748a519d0b0b09",
+      "title": "Resetting your login details",
+      "turns": [
+        "Hello. I'm having trouble with my online banking.",
+        "Are you unable to log in at all?",
+        "That's right. I've forgotten my login details.",
+        "We'll help you regain access.",
+        "Do I need to visit a branch for that?",
+        "I'll check what options are available to you.",
+        "Where can I find the official instructions?",
+        "We'll direct you to the relevant help section."
+      ]
+    },
+    {
+      "source_sha256": "82a5636f63987bf14cf2e5f2474da070beabdb42c50eea0bea0168b081bf7853",
+      "title": "Checking how to authenticate the app",
+      "turns": [
+        "Good morning. I have a new phone and can no longer access the banking app.",
+        "Do you still have your old device?",
+        "Yes, but I'd like to register the new one.",
+        "We'll explain the steps for switching devices.",
+        "What documents do I need for that?",
+        "I'll check what's required for your account access.",
+        "Could you give me the official instructions?",
+        "Yes, we'd be happy to help."
+      ]
+    }
+  ],
+  "health-insurance-phrases--会話例1-保険証が届かないときに電話する": [
+    {
+      "source_sha256": "f7aa634528c73e95064e0283053a536c9f28112c7a391f5862340e5813dc51b1",
+      "title": "Checking the delivery status of a health insurance card",
+      "turns": [
+        "Hello. My health insurance card hasn't arrived yet.",
+        "How long have you been waiting for the card?",
+        "About two weeks.",
+        "Have you received confirmation that it was sent?",
+        "No. Could you please check?",
+        "I'll check the status of your request.",
+        "Could it be that you haven't received a photo yet?",
+        "We can check your records right away to find out.",
+        "If anything is missing, how can I submit it?",
+        "We'll let you know what's needed.",
+        "Thank you very much."
+      ]
+    },
+    {
+      "source_sha256": "d8a43cdf895b52dbeca823b1af993a316700b399ffa827b1ba6d07b2d83dfce4",
+      "title": "Asking for proof of coverage before a doctor's appointment",
+      "turns": [
+        "Good morning. I have a doctor's appointment next week, but I still haven't received my card.",
+        "Are you already insured with us?",
+        "Yes. I've received confirmation of my membership.",
+        "I'll check your insurance status.",
+        "Is there any proof of coverage I can show the doctor's office?",
+        "I'll find out what proof of coverage is available in your case.",
+        "Can I receive the proof of coverage digitally?",
+        "I'll explain the options we offer.",
+        "Do I also need to inform the doctor's office?",
+        "Check with the doctor's office to find out which documents they need.",
+        "Understood. Thank you very much."
+      ]
+    }
+  ]
+}

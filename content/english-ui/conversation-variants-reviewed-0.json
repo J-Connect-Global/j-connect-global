@@ -1,0 +1,252 @@
+{
+  "appointment-phrase--電話の会話例-美容室を予約する": [
+    {
+      "source_sha256": "686424c263809e628bea8040b8e617ee991bec5f80dde5dd8ed6eccfd5dccdbd",
+      "title": "Discuss available appointment times",
+      "turns": [
+        "Hello. Do you have a haircut appointment available this week?",
+        "Yes, on Friday at 11 am.",
+        "Unfortunately I'm working then. Is there anything in the afternoon?",
+        "There is still an opening at 4:30 pm.",
+        "About how long does the haircut take?",
+        "About 45 minutes.",
+        "That works well. My name is Sato.",
+        "All right, Mr Sato, Friday at 4:30 pm.",
+        "Thank you very much. See you Friday!"
+      ]
+    },
+    {
+      "source_sha256": "f4b5784628a454d4e85d574ed0fa8c54a2ceceeb8e3a864aef6ea109cfa088ad",
+      "title": "Book your preferred member of staff",
+      "turns": [
+        "Salon Linden, good morning.",
+        "Good morning. I had an appointment with Ms Klein last month. Can I book with her again?",
+        "Yes, she's working on Wednesday.",
+        "Would she have time around 10 am?",
+        "Unfortunately not at 10, but she can do noon.",
+        "That works. I'd just like the ends trimmed.",
+        "All right, I'll put that in. What's your name?",
+        "Tanaka. Can I see the appointment online?",
+        "I'll send you a confirmation. See you Wednesday!"
+      ]
+    }
+  ],
+  "hospital-phrases--会話例1-初めて診療所に電話する": [
+    {
+      "source_sha256": "12adb786c975311acfc5f530450a1f6310ae36ea3691ef8708682edf2054b557",
+      "title": "Check whether the practice accepts new patients",
+      "turns": [
+        "Hello, Arztpraxis am Markt.",
+        "Hello. I'm new to town and looking for a family doctor.",
+        "Would you like to arrange an initial appointment?",
+        "Yes, I've never been to your practice before.",
+        "Which health insurance provider are you with?",
+        "I'm covered by statutory health insurance.",
+        "I can offer you an appointment on Thursday.",
+        "At exactly what time?",
+        "At 9 am.",
+        "That works. Do I need identification?",
+        "Please bring your documents and health insurance card.",
+        "Could you repeat the address, please?",
+        "Of course. The practice is at Marktplatz 10.",
+        "Thank you. See you Thursday."
+      ]
+    },
+    {
+      "source_sha256": "789841560e018f4ee09e16d7b17973aad191f97e22063129e2189ee334aa5222",
+      "title": "Check opening hours and what to bring",
+      "turns": [
+        "Good morning. I'd like to make an appointment.",
+        "Have you been treated at our practice before?",
+        "No. I'd like to ask about my symptoms.",
+        "How long have you had the symptoms?",
+        "Since Monday. Is there an appointment available today?",
+        "Unfortunately, we're fully booked today. I'll check tomorrow.",
+        "I could come tomorrow morning.",
+        "Tomorrow at 10:30 am would work.",
+        "Great. Should I bring a list of my medication?",
+        "Yes, if you have one.",
+        "Can I also speak English at your practice?",
+        "You can discuss that with the doctor during your appointment.",
+        "Understood. So tomorrow at 10:30.",
+        "Exactly. Goodbye."
+      ]
+    }
+  ],
+  "hospital-phrases--会話例2-子どもの受診予約を取る": [
+    {
+      "source_sha256": "a86c7e3c2d9d21dc76b534092b268abc7d79cadd0b23bbdc69af835f21b19140",
+      "title": "Explain the parent's availability",
+      "turns": [
+        "Hello. My daughter has had a cough since yesterday. I'd like an appointment for her.",
+        "How old is she?",
+        "She's four.",
+        "Is your daughter already a patient at our practice?",
+        "Yes, we came in the spring.",
+        "I'll look for an appointment.",
+        "Unfortunately, I'm not available in the morning.",
+        "You could come at 3 pm.",
+        "That works. Should her mother come too?",
+        "One parent can accompany her.",
+        "Do I need to say anything at reception?",
+        "Just give your child's name and the appointment time."
+      ]
+    },
+    {
+      "source_sha256": "b43d6ef42ef40808610009a215e97eb306189d7821ec6d6de468dbb42fe1f834",
+      "title": "Book your child's first visit",
+      "turns": [
+        "Linden paediatric practice, good morning.",
+        "Good morning. My son is new to the practice. Are you accepting new children?",
+        "How old is your son?",
+        "He's five. We've just moved here.",
+        "Is it for a specific appointment or general registration?",
+        "I'd like an initial appointment to get to know the practice.",
+        "I'll check whether we can offer you an appointment.",
+        "What information do you need?",
+        "Name, date of birth and a telephone number.",
+        "Should I also bring the child's check-up booklet?",
+        "Please bring it if you have it.",
+        "Thank you. I'll wait to hear from you."
+      ]
+    }
+  ],
+  "hospital-phrases--会話例3-来週まで空きがないと言われたとき": [
+    {
+      "source_sha256": "11416f878649b7469a7092b8b291f0c2acc74203d6b5a0d74e522e521aee60c1",
+      "title": "Ask to be put on the waiting list for cancellations",
+      "turns": [
+        "Hello. I need an appointment this week.",
+        "Unfortunately, all our appointments are booked.",
+        "Would it be possible to put me on the waiting list?",
+        "Yes, I can take your details.",
+        "I can also come at short notice.",
+        "When would be the best time to reach you?",
+        "In the morning. Please call me if something becomes available.",
+        "All right, we'll contact you.",
+        "Thanks. I'll make sure I'm reachable."
+      ]
+    },
+    {
+      "source_sha256": "cd5207eaaa6cdf477275cac3d584b5b35080e4e888975f1e17f9fb3c90506422",
+      "title": "Discuss another appointment time",
+      "turns": [
+        "The earliest appointment would be next Monday.",
+        "I'm away on Monday. Is there another option?",
+        "We still have an appointment on Tuesday afternoon.",
+        "At what time?",
+        "At 4:20 pm.",
+        "That works. Can I call beforehand if my symptoms change?",
+        "Yes, in that case, please contact our practice.",
+        "Then I'll take the appointment on Tuesday.",
+        "I've entered the appointment."
+      ]
+    }
+  ],
+  "hospital-phrases--会話例4-専門医に紹介状について確認する": [
+    {
+      "source_sha256": "a9a04c8f441bb8827ac9a3cba9bf220379afeab7c18ebc8d4ed1b0f657155d7f",
+      "title": "When you don't have a referral yet",
+      "turns": [
+        "Hello. I'd like to make an appointment with a specialist.",
+        "Do you already have a referral?",
+        "Not yet. Do I need one for this appointment?",
+        "I'll check that for your enquiry.",
+        "Can I book an appointment in advance anyway?",
+        "We can offer you a provisional appointment.",
+        "When would that be?",
+        "On Wednesday at 1 pm.",
+        "All right. I'll check with my family doctor's practice.",
+        "Please let us know if you have any other questions.",
+        "Thank you for the information."
+      ]
+    },
+    {
+      "source_sha256": "ac4e258d9dddc8e38cd9eb63243ebe1c2cb9b7204c9b7bde6902258cc762056f",
+      "title": "When bringing test results",
+      "turns": [
+        "Hello. How can I help you?",
+        "I have a referral and some test results.",
+        "Would you like an initial appointment at our practice?",
+        "Yes. Should I send the reports by post in advance?",
+        "You can bring the documents to your appointment.",
+        "The images from the examination too?",
+        "Yes, if you have them.",
+        "Is there an appointment in the morning?",
+        "We have an opening on Tuesday at 10 am.",
+        "All right, I'll bring everything.",
+        "Then we'll see you on Tuesday."
+      ]
+    }
+  ],
+  "hospital-phrases--会話例5-診察で医師に質問する": [
+    {
+      "source_sha256": "d2072ee7c35a2e4dff1232c1cf3ad0fbff1fe98eebd4748e388fd93e92f24ff6",
+      "title": "Explain how things have progressed in more detail",
+      "turns": [
+        "How long have you had the symptoms?",
+        "For about a week.",
+        "Have the symptoms changed since then?",
+        "Yes, at first they were only mild.",
+        "In what situations do they occur?",
+        "Mostly in the evening. I've noted the times down.",
+        "May I see your notes?",
+        "Yes, here they are.",
+        "Thank you. I'd like to examine you now.",
+        "What will happen during the examination?",
+        "I'll explain each step to you.",
+        "Thank you, that's very helpful."
+      ]
+    },
+    {
+      "source_sha256": "1ef9c8601c16d583e641fe52287de6e402bc1c7fddc25686c29267f9ae760557",
+      "title": "Ask for clarification and confirm your understanding",
+      "turns": [
+        "Excuse me, I didn't understand the last sentence.",
+        "No problem. Which part was unclear?",
+        "What does the word Befund mean?",
+        "I mean the result of an examination.",
+        "I see. Will I receive the result in writing?",
+        "We'll discuss how you'll receive the report.",
+        "Could you also explain the next steps?",
+        "Of course. I'll explain them in order.",
+        "May I make a quick note of that?",
+        "Yes, of course.",
+        "When can I contact the practice if I have further questions?",
+        "We'll give you the contact details at reception."
+      ]
+    }
+  ],
+  "hospital-phrases--予約の変更-キャンセルとメール文例": [
+    {
+      "source_sha256": "1bfc79e906c65d94f40a022890c36aaf0dfa09499a743676b9daeed9805f2351",
+      "title": "Cancel an appointment",
+      "turns": [
+        "Hello. I have an appointment at your practice tomorrow.",
+        "What name is the appointment booked under?",
+        "Under Yamada. Unfortunately, I can't come.",
+        "Would you like to cancel or reschedule the appointment?",
+        "I'd like to cancel it for now.",
+        "All right, I'll cancel the appointment.",
+        "Do I need to do anything else?",
+        "No, the cancellation has been entered.",
+        "Thank you. I'll contact you about a new appointment."
+      ]
+    },
+    {
+      "source_sha256": "087c8c365e84407621962a5131b8170a08cdc8bd95e20226f1def8fe8239441f",
+      "title": "Reschedule to another day",
+      "turns": [
+        "Praxis am Markt, good morning.",
+        "Good morning. Can I move my Friday appointment to next week?",
+        "Are you free on Monday morning?",
+        "Unfortunately, only from noon onwards.",
+        "Then perhaps Tuesday at 2 pm?",
+        "Yes, that works. Is it with the same doctor?",
+        "Yes, the doctor will be the same.",
+        "And the Friday appointment will be cancelled?",
+        "Exactly. I'll confirm the new appointment for you."
+      ]
+    }
+  ]
+}

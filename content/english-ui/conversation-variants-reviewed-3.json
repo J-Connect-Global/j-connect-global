@@ -1,0 +1,198 @@
+{
+  "health-insurance-phrases--会話例2-子どもの加入について聞く": [
+    {
+      "source_sha256": "40d31fdc745aad35aa0bfd68359709ff7f807acecd45b356ef68f40ecaf00b3c",
+      "title": "Starting your child's insurance application",
+      "turns": [
+        "Hello. I'd like to know how I can get health insurance for my child.",
+        "Are you insured with us yourself?",
+        "Yes, I'm already a member.",
+        "We need some information about your family.",
+        "Which application form do I need to fill in?",
+        "I'll send you the information for your particular case.",
+        "Do you also need a birth certificate?",
+        "I'll check which documents are required.",
+        "Can I submit the documents online?",
+        "We'll explain the secure submission options available.",
+        "Thank you very much."
+      ]
+    },
+    {
+      "source_sha256": "967f1164cb9e6d9f2203a72fa7593a0d12b16e60f57d886070456406b9f78937",
+      "title": "Checking the required documents and how to submit them",
+      "turns": [
+        "Hello. I've already filled in the application for my child.",
+        "Would you like to know how to submit it?",
+        "Yes. I don't want to leave any documents out.",
+        "Let's go through the information we need together.",
+        "Is there any additional evidence I need to submit?",
+        "That depends on your particular case.",
+        "Could you give me a written list?",
+        "Yes, I'll send you an overview.",
+        "How can I check the progress of my application later?",
+        "I'll explain how to contact us if you have any questions as well.",
+        "All right, thank you."
+      ]
+    }
+  ],
+  "health-insurance-phrases--会話例3-受診前に補償について確認する": [
+    {
+      "source_sha256": "f774e397ef6791579cb67ae9acd55fe317979dd0e03f32b1d156c51753ad31e7",
+      "title": "Asking whether advance approval is needed",
+      "turns": [
+        "Hello. I have some questions about coverage for a planned treatment.",
+        "Do you already have information from your doctor's practice?",
+        "Yes, I have a written description.",
+        "We can check what information we need.",
+        "Do I need to submit an application in advance?",
+        "We'll work that out based on your documents.",
+        "Could I please receive the answer in writing?",
+        "Yes, we'll let you know the outcome of our review."
+      ]
+    },
+    {
+      "source_sha256": "573e47d9882b60bce0d46873ad612fb7716ff6407f833c7d9bb61f84207e0aac",
+      "title": "Checking how to submit a cost estimate",
+      "turns": [
+        "Hello. My doctor's practice has given me a cost estimate.",
+        "Would you like to know whether the costs will be covered?",
+        "Exactly. How do I submit the cost estimate?",
+        "I'll explain how to send it securely.",
+        "Do you need any other documents?",
+        "We'll get in touch if anything is missing.",
+        "Approximately how long does the review take?",
+        "I'll check what information I can give you about that."
+      ]
+    }
+  ],
+  "shopping-phrases--会計の短い会話": [
+    {
+      "source_sha256": "889471ced3dbc13d81aa57083ca2960cf69ca922335c2c8e807f3d3a63ed6b14",
+      "title": "Checking bags and payment options",
+      "turns": [
+        "Hello. That comes to twelve euros and fifty cents.",
+        "Can I pay contactless?",
+        "Yes. Please hold your card against the terminal.",
+        "Do I need to enter my PIN?",
+        "The terminal will tell you.",
+        "All right. Do you have a small bag as well?",
+        "Yes, the bags are here.",
+        "One, please, and the receipt too.",
+        "Here you go. Have a nice day!"
+      ]
+    },
+    {
+      "source_sha256": "a2a6247b33450cc6cb40c937649be44ab17c54dd826ecbd12e565ce8f24c6e4a",
+      "title": "Checking a coupon and asking for the receipt",
+      "turns": [
+        "Do you have our loyalty card or app?",
+        "Yes, I have a coupon in the app.",
+        "Please show me the code.",
+        "Here it is. Does the discount apply to this item?",
+        "I'll check at the till.",
+        "Thank you. Can I pay in cash?",
+        "Yes, of course.",
+        "Here's twenty euros.",
+        "And here are your change and receipt."
+      ]
+    }
+  ],
+  "shopping-phrases--会話例-不良品を返す": [
+    {
+      "source_sha256": "e7383dbdca0a36abf1a9da4a102dc5000552eeb65343ef466e0370b3bee91581",
+      "title": "Requesting a replacement item",
+      "turns": [
+        "Hello. I bought this lamp yesterday. Unfortunately, it doesn't work.",
+        "Did you bring the receipt?",
+        "Yes, here it is.",
+        "I'll just take a look at the item.",
+        "Can I exchange it for one that works?",
+        "I'll check if we have another one in stock.",
+        "All right. What can I do if none is available?",
+        "We can discuss the options if that happens."
+      ]
+    },
+    {
+      "source_sha256": "33e2a7ee28fd9671abb101c6d73393d46e764a43a78434849c5b0a77453efa15",
+      "title": "Checking the returns procedure and proof of receipt",
+      "turns": [
+        "Good morning. I'd like to speak to you about a faulty item.",
+        "When did you buy it?",
+        "On Saturday. I have proof of purchase with me.",
+        "What exactly is wrong with it?",
+        "The zip won't close.",
+        "I'll record your complaint.",
+        "Will I get a confirmation if I leave the item here?",
+        "I'll explain how we document the process."
+      ]
+    }
+  ],
+  "parenting-phrases--会話例1-朝の引き渡しで子どもの様子を伝える": [
+    {
+      "source_sha256": "755f48f2ba00649f8f0cdd4e1aab7f1bf548c263cc63e725188f4f77d4ee63a1",
+      "title": "Explaining breakfast and sleep",
+      "turns": [
+        "Good morning. My daughter was very tired today.",
+        "Did she sleep badly?",
+        "Yes, she woke up several times.",
+        "Did she have breakfast at home?",
+        "Only a little, but she did have something to drink.",
+        "Thank you for letting us know.",
+        "Please get in touch if she seems unwell.",
+        "We will.",
+        "Thank you very much. See you this afternoon."
+      ]
+    },
+    {
+      "source_sha256": "579a68287592208219a1997fd86ac8c196b56fe4fe3db155e0b74f5b0ccf6aa0",
+      "title": "Sharing contact details and pick-up time",
+      "turns": [
+        "Good morning. My partner will pick up our child today.",
+        "What time will she come?",
+        "Around 4 p.m.",
+        "Thank you. Is there anything else we need to know?",
+        "My child was a little restless this morning.",
+        "All right, we'll keep an eye on how they're doing.",
+        "Shall I give you my phone number again?",
+        "Yes, let's quickly check the contact details.",
+        "Thank you. See you tomorrow, then."
+      ]
+    }
+  ],
+  "parenting-phrases--会話例2-お迎えのときに今日の様子を聞く": [
+    {
+      "source_sha256": "d4043c713985a69357d069f0ac6cc025fa4fae026c4452d5e1d8c5608dfda6d5",
+      "title": "Asking about meals and the nap",
+      "turns": [
+        "Hello. Did my child eat well today?",
+        "Yes, they really enjoyed lunch.",
+        "Did they have enough to drink as well?",
+        "We offered them water several times.",
+        "And how long did they sleep?",
+        "About an hour.",
+        "Were they in a good mood when they woke up?",
+        "Yes, they played in the garden afterwards.",
+        "That's nice. Thank you very much for the update.",
+        "You're very welcome. See you tomorrow!",
+        "See you tomorrow!"
+      ]
+    },
+    {
+      "source_sha256": "e9abb092a78de7148b0ce47405a47f80a5c35dafdf0d472f9b518c3e443fb5e8",
+      "title": "Checking what to prepare for tomorrow",
+      "turns": [
+        "Hello. Is there anything new from today?",
+        "Your child joined in with the crafts today.",
+        "That sounds lovely. Did they play with the other children?",
+        "Yes, they participated well.",
+        "Do I need to bring anything in for tomorrow?",
+        "Please remember a water bottle.",
+        "Do we need weatherproof clothes, too?",
+        "We'd like to go outside tomorrow.",
+        "All right, I'll pack everything.",
+        "Thank you very much. Have a lovely afternoon!",
+        "Thank you, you too."
+      ]
+    }
+  ]
+}

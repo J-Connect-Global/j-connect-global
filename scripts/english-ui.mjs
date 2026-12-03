@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'acorn';
-import { buildEnglishDecks, learningLabel, learningTemplate } from './english-learning.mjs';
+import { buildEnglishConversationVariants, buildEnglishDecks, learningLabel, learningTemplate } from './english-learning.mjs';
 
 const root = new URL('../', import.meta.url);
 const assets = JSON.parse(fs.readFileSync(new URL('content/english-ui/scripts.json', root), 'utf8'));
@@ -43,6 +43,9 @@ export function buildEnglishScripts(output, rewriteUrl, inventory = false) {
     const learning = /^learn-german(?:\.js|-article\.js|-original-tools\.js|-flashcards(?:-[a-z]+)?\.js)$/.test(name);
     const source = fs.readFileSync(new URL('assets/js/' + name, root), 'utf8');
     const result = localizeScript(source, value => {
+      if (['learn-german-article.js', 'learn-german-conversations.js'].includes(name) && value.startsWith('/assets/data/learn-german/conversation-variants.json')) {
+        return value.replace('conversation-variants.json', 'conversation-variants-en.json');
+      }
       if (learning && learningLabel(value) !== undefined) return learningLabel(value);
       if (Object.hasOwn(labels, value)) return labels[value];
       if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(value)) missing.add(value);
@@ -57,4 +60,5 @@ export function buildEnglishScripts(output, rewriteUrl, inventory = false) {
   if (inventory) return [...missing];
   if (missing.size) throw new Error('Untranslated script labels: ' + JSON.stringify([...missing]));
   buildEnglishDecks(output);
+  buildEnglishConversationVariants(output);
 }

@@ -43,12 +43,25 @@
     control.innerHTML = `${icon(playing ? 'stop' : control.dataset.icon)}${labelVisible ? `<span>${label}</span>` : ''}`;
   }
   let activeControl;
+  let activeTurn;
+  function setActiveTurn(turn) {
+    if (activeTurn) {
+      activeTurn.classList.remove('is-speaking');
+      delete activeTurn.closest('.learn-dialogue--photo').dataset.activeSpeaker;
+    }
+    activeTurn = turn?.closest('.learn-dialogue--photo') ? turn : null;
+    if (activeTurn) {
+      activeTurn.classList.add('is-speaking');
+      activeTurn.closest('.learn-dialogue--photo').dataset.activeSpeaker = activeTurn.classList.contains('is-own') ? 'own' : 'other';
+    }
+  }
   let generation = 0;
   function stopReading() {
     generation += 1;
     audio.stop();
     if (activeControl) setPlaybackButton(activeControl, false);
     activeControl = null;
+    setActiveTurn(null);
   }
   function speechButton(label, symbol, texts, iconOnly = false) {
     const control = button(label, symbol, iconOnly);
@@ -71,6 +84,7 @@
           return;
         }
         const entry = texts[index];
+        setActiveTurn(typeof entry === 'string' ? null : entry.turn);
         const phrase = typeof entry === 'string' ? entry : entry.text;
         audio.play(phrase, {
           own: typeof entry !== 'string' && entry.own,
@@ -118,7 +132,9 @@
     if (!text) return;
     const actions = document.createElement('div');
     actions.className = 'learn-inline-actions';
-    if (speechAvailable) actions.append(speechButton('ドイツ語を聞く', 'speech', [{ text, own: Boolean(element.closest('.learn-dialogue-turn.is-own')) }], true));
+    const turn = element.closest('.learn-dialogue-turn');
+    const speechEntry = turn ? { text, own: turn.classList.contains('is-own'), turn } : text;
+    if (speechAvailable) actions.append(speechButton('ドイツ語を聞く', 'speech', [speechEntry], true));
     actions.append(copyButton(text));
     const container = element.closest('.learn-dialogue-bubble') || element.parentElement;
     container.append(actions);
@@ -127,7 +143,8 @@
     const toolbar = dialogue.querySelector('[data-learn-dialogue-toolbar]');
     const phrases = [...dialogue.querySelectorAll('[data-learn-de]')].map(element => ({
       text: element.textContent.trim(),
-      own: Boolean(element.closest('.learn-dialogue-turn.is-own'))
+      own: Boolean(element.closest('.learn-dialogue-turn.is-own')),
+      turn: element.closest('.learn-dialogue-turn')
     }));
     if (speechAvailable) toolbar.append(speechButton('会話を通して聞く', 'play', phrases));
     const toggle = button('日本語を隠す', 'eye');

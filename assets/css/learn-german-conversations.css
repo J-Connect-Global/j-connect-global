@@ -51,6 +51,8 @@
 .conversation-library[data-view="player"] .conversation-library-list { display: flex; flex-direction: column; gap: 8px; max-height: calc(100dvh - 128px); min-height: 260px; overflow-y: auto; padding: 2px 6px 6px 2px; position: sticky; top: 105px; }
 .conversation-library[data-view="player"] .conversation-library-card { flex: 0 0 auto; display: grid; grid-template-columns: minmax(0,1fr) 46px; align-items: center; border-radius: 9px; box-shadow: none; }
 .conversation-library[data-view="player"] .conversation-library-card.is-selected { border: 2px solid #438ee9; background: var(--color-primary-soft); }
+.conversation-library[data-view="player"] .conversation-library-card.is-selected .conversation-library-meta,
+.conversation-library[data-view="player"] .conversation-library-card.is-selected p { color: var(--color-text-strong); }
 .conversation-library[data-view="player"] .conversation-library-card-link { flex-direction: row; align-items: stretch; height: 100%; }
 .conversation-library[data-view="player"] .conversation-library-pair { width: 60px; height: auto; flex: 0 0 60px; min-height: 88px; }
 .conversation-library[data-view="player"] .conversation-library-portrait img { object-position: center top; }

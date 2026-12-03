@@ -1176,6 +1176,8 @@ test('German conversation library switches views and reuses every published dial
   await match.getByRole('button', { name: '停止' }).click();
   await match.getByRole('button', { name: '会話を開く' }).click();
   await expect(library).toHaveAttribute('data-view', 'player');
+  await assertWcagTextContrast(page, '.conversation-library-card.is-selected .conversation-library-meta span:nth-child(2)', 'selected conversation category');
+  await assertWcagTextContrast(page, '.conversation-library-card.is-selected p', 'selected conversation details');
   const dialogue = library.locator('[data-learn-dialogue]');
   await expect(dialogue).toBeVisible();
   await expect(dialogue).toHaveAttribute('aria-label', /専門医に紹介状/);

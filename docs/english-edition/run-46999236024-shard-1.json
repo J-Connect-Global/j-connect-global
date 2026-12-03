@@ -27,7 +27,8 @@
       "key": "events/columns/christmas-eve-in-germany",
       "draft_sha256": "e8cdf0d7343f126d6ddb0a57d9632644fddd4ac7604a159b8e4f6850123b8f72",
       "passages": 83,
-      "status": "pending"
+      "status": "reviewed",
+      "notes": "Compared every passage with the current Japanese article. Corrected gift-giving etiquette, sentence fragments around the German phrases, untranslated greeting labels, Rhineland church name and dining terminology. Rechecked Düsseldorf market special hours and NRW shop opening law on 2026-12-03. Preserved original verification dates, price qualification and image credits."
     },
     {
       "key": "events/columns/christmas-market-food-guide",

@@ -78,10 +78,10 @@ function parseSitemapEntries(xml) {
   });
 }
 
-function parseProductionSitemapUrl(value) {
+function parseProductionSitemapUrl(value, englishActive = false) {
   try {
     const url = new URL(value);
-    const allowedPath = url.pathname === "/" || url.pathname.startsWith("/germany/ja/");
+    const allowedPath = url.pathname === "/" || url.pathname.startsWith("/germany/ja/") || (englishActive && url.pathname.startsWith("/germany/en/"));
     if (url.origin !== SITE_ORIGIN || url.search || url.hash || !allowedPath) return null;
     return url;
   } catch {
@@ -146,7 +146,7 @@ function artifactProblems({ html, file, siteDir, sitemapUrls }) {
   return errors;
 }
 
-function regionalHomeProblems(html) {
+function regionalHomeProblems(html, englishActive) {
   const errors = [];
   if (canonicalValue(html) !== ROOT_REDIRECT_TARGET) {
     errors.push(`Germany home canonical must be ${ROOT_REDIRECT_TARGET}.`);
@@ -165,20 +165,20 @@ function regionalHomeProblems(html) {
     const matches = alternates.filter((entry) => entry.lang === lang && entry.href === ROOT_REDIRECT_TARGET);
     if (matches.length !== 1) errors.push(`Germany home must have exactly one ${lang} hreflang for ${ROOT_REDIRECT_TARGET}.`);
   }
-  if (alternates.some((entry) => !["ja", "x-default"].includes(entry.lang))) {
+  if (alternates.some((entry) => !(englishActive ? ["ja", "en", "x-default"] : ["ja", "x-default"]).includes(entry.lang))) {
     errors.push("Germany home contains an unsupported hreflang.");
   }
   return errors;
 }
 
-function sitemapCompletenessProblems(byUrl, sitemapUrls, siteDir) {
+function sitemapCompletenessProblems(byUrl, sitemapUrls, siteDir, englishActive) {
   const errors = [];
   const indexableCanonicalUrls = new Set();
   for (const { file, html } of byUrl.values()) {
     const route = urlForFile(siteDir, file);
-    if ((route !== "/" && !route.startsWith("/germany/ja/")) || !isIndexFollow(metaValue(html, "name", "robots"))) continue;
+    if ((route !== "/" && !route.startsWith("/germany/ja/") && !(englishActive && route.startsWith("/germany/en/"))) || !isIndexFollow(metaValue(html, "name", "robots"))) continue;
     const canonical = canonicalValue(html);
-    if (!parseProductionSitemapUrl(canonical)) {
+    if (!parseProductionSitemapUrl(canonical, englishActive)) {
       errors.push(`${path.relative(siteDir, file).split(path.sep).join("/")}: index, follow page needs an allowed production canonical URL.`);
       continue;
     }
@@ -188,12 +188,43 @@ function sitemapCompletenessProblems(byUrl, sitemapUrls, siteDir) {
     }
   }
   for (const [canonical, reason] of SITEMAP_EXCLUSIONS) {
-    if (!parseProductionSitemapUrl(canonical)) errors.push(`Sitemap exclusion has an invalid production canonical URL: ${canonical}`);
+    if (!parseProductionSitemapUrl(canonical, englishActive)) errors.push(`Sitemap exclusion has an invalid production canonical URL: ${canonical}`);
     if (!String(reason || "").trim()) errors.push(`Sitemap exclusion is missing a documented reason: ${canonical}`);
     if (sitemapUrls.has(canonical)) errors.push(`Sitemap exclusion is redundant because the URL is present in sitemap.xml: ${canonical}`);
     if (!indexableCanonicalUrls.has(canonical)) errors.push(`Sitemap exclusion is stale because no indexable canonical page uses it: ${canonical}`);
   }
   return { errors, indexableCanonicalUrls };
+}
+
+function englishEditionProblems(byUrl, entries, englishActive) {
+  const errors = [];
+  if (!englishActive) {
+    for (const [route, {html}] of byUrl) {
+      if (route.startsWith('/germany/en/') && isIndexFollow(metaValue(html, 'name', 'robots'))) errors.push(`Unreleased English route is indexable: ${route}`);
+    }
+    return errors;
+  }
+  const sitemap = new Map(entries.map(({loc, lastmod}) => [loc, lastmod]));
+  for (const [loc, lastmod] of sitemap) {
+    if (!loc.startsWith(`${SITE_ORIGIN}/germany/ja/`) && !loc.startsWith(`${SITE_ORIGIN}/germany/en/`)) continue;
+    const ja = loc.replace('/germany/en/', '/germany/ja/');
+    const en = ja.replace('/germany/ja/', '/germany/en/');
+    if (!sitemap.has(ja) || !sitemap.has(en) || sitemap.get(ja) !== sitemap.get(en)) {
+      errors.push(`English edition sitemap pair or lastmod does not match: ${loc}`);
+      continue;
+    }
+    const route = loc.slice(SITE_ORIGIN.length);
+    const page = byUrl.get(route);
+    if (!page) continue;
+    const expected = new Map([['ja', ja], ['en', en], ['x-default', ja]]);
+    const alternates = hreflangEntries(page.html);
+    if (alternates.length !== 3 || [...expected].some(([lang, href]) => alternates.filter(entry => entry.lang === lang && entry.href === href).length !== 1)) {
+      errors.push(`English edition reciprocal hreflang is incomplete: ${route}`);
+    }
+    const lang = page.html.match(/<html\b[^>]*\blang=["']([^"']+)["']/i)?.[1];
+    if (lang !== (loc === en ? 'en' : 'ja')) errors.push(`Wrong HTML language in edition pair: ${route}`);
+  }
+  return errors;
 }
 
 async function generatedJobSitemapProblems({ siteDir, sitemapEntries, byUrl }) {
@@ -288,6 +319,7 @@ export async function validateProductionSeo({ siteDir = path.join(rootDir, "_sit
   const sitemapEntries = parseSitemapEntries(sitemap);
   const sitemapUrls = sitemapEntries.map((entry) => entry.loc);
   const uniqueSitemapUrls = new Set(sitemapUrls);
+  const englishActive = uniqueSitemapUrls.has(`${SITE_ORIGIN}/germany/en/`);
   const errors = [];
   if (sitemapUrls.length !== uniqueSitemapUrls.size) errors.push("sitemap.xml contains duplicate loc values.");
   for (const [index, entry] of sitemapEntries.entries()) {
@@ -313,11 +345,11 @@ export async function validateProductionSeo({ siteDir = path.join(rootDir, "_sit
   if (!germanyEntry) {
     errors.push("Production artifact is missing the Germany Japanese homepage.");
   } else {
-    errors.push(...regionalHomeProblems(germanyEntry.html));
+    errors.push(...regionalHomeProblems(germanyEntry.html, englishActive));
   }
 
   for (const url of sitemapUrls) {
-    const parsed = parseProductionSitemapUrl(url);
+    const parsed = parseProductionSitemapUrl(url, englishActive);
     if (!parsed) {
       errors.push(`sitemap.xml contains an invalid production URL: ${url}.`);
       continue;
@@ -335,7 +367,8 @@ export async function validateProductionSeo({ siteDir = path.join(rootDir, "_sit
     errors.push(...artifactProblems({ html, file, siteDir, sitemapUrls: uniqueSitemapUrls }));
     errors.push(...await responsiveImageProblems(html, file, siteDir));
   }
-  const completeness = sitemapCompletenessProblems(byUrl, uniqueSitemapUrls, siteDir);
+  errors.push(...englishEditionProblems(byUrl, sitemapEntries, englishActive));
+  const completeness = sitemapCompletenessProblems(byUrl, uniqueSitemapUrls, siteDir, englishActive);
   errors.push(...completeness.errors);
   const jobs = await generatedJobSitemapProblems({ siteDir, sitemapEntries, byUrl });
   errors.push(...jobs.errors);

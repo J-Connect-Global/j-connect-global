@@ -1,9 +1,55 @@
 import { expect, test } from '@playwright/test';
 import { existsSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { activeCommunityPosts } from './support.mjs';
 
 const reviewedCommunityPost = activeCommunityPosts.find(post =>
   existsSync(new URL('../../content/english/community/posts/' + post.post_id + '.json', import.meta.url)));
+
+test('English Community filters and saves by unchanged IDs and searches reviewed English text', async ({page}) => {
+  const postId = reviewedCommunityPost.post_id;
+  const reviewedCatalogue = JSON.parse(readFileSync(new URL('../../content/english/community/posts/' + postId + '.json', import.meta.url), 'utf8'));
+  const title = reviewedCatalogue[reviewedCommunityPost.title];
+  const expected = reviewedCommunityPost.detail_url.replace('/ja/', '/en/');
+  const future = {post_id:'post-english-live-fixture', title:'未校正の投稿', body:'投稿者の原文', category1:'質問', category2:'生活一般', country:'ドイツ', city:'デュッセルドルフ周辺', status:'active', created_at:'2026-12-03T08:30:00Z'};
+  let liveItems = [...activeCommunityPosts, future];
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('https://script.google.com/**', route => route.fulfill({json:{ok:true,items:liveItems},headers:{'access-control-allow-origin':'*'}}));
+  await page.goto('/germany/en/community/');
+  await expect(page.locator('#resultText')).toHaveText('Showing ' + liveItems.length + ' of ' + liveItems.length + ' posts');
+  const card = page.locator('[data-post-id="' + postId + '"]');
+  await expect(card.locator('.card-title')).toHaveText(title);
+  await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp(expected + '$'));
+  const futureCard = page.locator('[data-post-id="' + future.post_id + '"]');
+  await expect(futureCard.locator('.card-title')).toHaveText(future.title);
+  await expect(futureCard.locator('.card-link')).toHaveAttribute('href', /\/germany\/ja\/community\/post\/\?id=post-english-live-fixture$/);
+  await page.locator('#communitySearch').fill(title);
+  await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
+  await card.getByRole('button', {name:'Save post'}).click();
+  await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('ngg-community-saved-posts')))).toContain(postId);
+  await page.locator('#clearSearch').click();
+  await page.locator('#searchSuggestions [data-filter="savedOnly"]').click();
+  await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
+  await page.locator('#quickClearFilters').click();
+  const filterToggle = page.locator('aside.filter-bar .jc-filter-toggle');
+  if (await filterToggle.isVisible() && await filterToggle.getAttribute('aria-expanded') === 'false') {
+    await expect(filterToggle).toContainText('Show filters');
+    await filterToggle.click();
+  }
+  await page.locator('#postTypeRail [data-post-type="質問"]').click();
+  await expect(page.locator('#postTypeRail [data-post-type="質問"]')).toHaveText('Questions');
+  await expect(page.locator('#activeFilters')).toContainText('Post category: Questions');
+  await page.locator('#countryFilter').selectOption({label:'Germany'});
+  await expect(page.locator('#countryFilter')).toHaveValue('ドイツ');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+
+  liveItems = liveItems.map(post => post.post_id === postId ? {...post, title:'更新された原文', body:'新しい本文'} : post);
+  await page.reload();
+  await expect(card.locator('.card-title')).toHaveText('更新された原文');
+  await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/ja/community/post/\\?id=' + postId + '$'));
+  await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
+});
 
 test('English Community return links use reviewed public post routes and retain the original fallback', async ({page}) => {
   const postId = reviewedCommunityPost.post_id;
@@ -54,7 +100,7 @@ test('English post completion displays the submitted content and preserves the p
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.goto('/germany/en/community/thanks/');
   await expect(page.locator('main h1')).toHaveText('Your submission is complete');
-  await expect(page.locator('main').getByRole('link', {name:'Back to the community board'})).toHaveAttribute('href', '/germany/ja/community/');
+  await expect(page.locator('main').getByRole('link', {name:'Back to the community board'})).toHaveAttribute('href', '/germany/en/community/');
 });
 
 test('English Community report preserves the selected post and API values through error and confirmation', async ({page}) => {

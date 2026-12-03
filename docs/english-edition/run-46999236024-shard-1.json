@@ -8,7 +8,9 @@
       "key": "community",
       "draft_sha256": "20fd6754588b417838331134b489c6a2a58b32590c925f45129d2775ca95b2e9",
       "passages": 162,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reviewed all 162 static passages including the seven previously reviewed post-card titles, prices, excerpts and accessibility labels, safety guidance and FAQ. The original catalogue download was unavailable (503), so the current rendered inventory and reviewed per-post catalogues were used directly. Locale-specific display labels, filters, saved-state, count, loading/cache/error messages and mobile filter toggle use the same underlying values and storage keys. English search covers both reviewed translations and original text. Public detail links are paired by ID and snapshot match; new or changed posts preserve user text and fall back to the existing lookup. English legacy query/hash links resolve to the standalone detail instead of mounting the untranslated Japanese modal. The separate post lookup/form and messaging UI remain pending."
     },
     {
       "key": "community/contact/complete",

@@ -35,6 +35,7 @@ function englishUrl(value) {
 function render(source, catalog, missing, home) {
   const listingLabels = {};
   let communityLinks = false;
+  let communityListing = false;
   const tree = parse(source);
   function translate(text) {
     const key = text.trim();
@@ -85,7 +86,10 @@ function render(source, catalog, missing, home) {
       }
       const src = attr('src');
       if (src) {
-        if (src.value === '/assets/js/community-edition-links.js') communityLinks = true;
+        if (src.value === '/assets/js/community-edition-links.js') {
+          communityLinks = true;
+          communityListing = Boolean(attr('data-community-listing'));
+        }
         src.value = englishScriptUrl(src.value);
       }
       if (attr('type')?.value === 'application/ld+json') {
@@ -105,6 +109,7 @@ function render(source, catalog, missing, home) {
     const isSwitch = attr('data-edition') !== undefined;
     for (const item of node.attrs || []) {
       if (attributes.has(item.name)) item.value = copy(item.value);
+      if (item.name === 'data-icon' && catalog[item.value]) item.value = copy(item.value);
       if (['href', 'action', 'data-share-url'].includes(item.name) && !isSwitch && !attr('hreflang')) item.value = englishUrl(item.value);
       if (node.tagName === 'html' && item.name === 'lang') item.value = 'en';
       if (node.tagName === 'meta' && item.name === 'content') {
@@ -124,7 +129,7 @@ function render(source, catalog, missing, home) {
   visit(tree);
   let html = serialize(tree);
   if (communityLinks) {
-    const data = JSON.stringify(communityEditionLinks()).replaceAll('<', '\\u003c');
+    const data = JSON.stringify(communityEditionLinks(communityListing)).replaceAll('<', '\\u003c');
     html = html.replace('</head>', () => `<script type="application/json" id="community-edition-links">${data}</script>\n</head>`);
   }
   if (home) {
@@ -144,16 +149,28 @@ for (const file of catalogs) {
   routes.add('/germany/ja/' + (slug === 'index' ? '' : slug + '/'));
 }
 
-function communityEditionLinks() {
+function communityEditionLinks(listing = false) {
   const snapshot = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/community/posts.json'), 'utf8'));
   const posts = Object.fromEntries((snapshot.items || []).flatMap(post => {
     const id = String(post.post_id || post.id || '');
     const detail = '/germany/ja/community/posts/' + encodeURIComponent(id) + '/';
     return id && post.detail_url === detail && routes.has(detail) ? [[id, englishUrl(detail)]] : [];
   }));
+  const reviewed = listing ? Object.fromEntries((snapshot.items || []).flatMap(post => {
+    const id = String(post.post_id || post.id || '');
+    if (!Object.hasOwn(posts, id)) return [];
+    const catalogue = readCatalog('community/posts/' + id);
+    const fields = Object.fromEntries(['title', 'body', 'price'].flatMap(field => {
+      const source = post[field];
+      return source && catalogue[source] ? [[field, {source, english: catalogue[source]}]] : [];
+    }));
+    fields.snapshot = Object.fromEntries(['price', 'category1', 'category2', 'country', 'region', 'city', 'status', 'last_modified_at'].map(field => [field, String(post[field] ?? '')]));
+    return [[id, fields]];
+  })) : {};
   return {
     posts,
-    labels: readCatalog('../english-ui/community-taxonomy'),
+    labels: {...readCatalog('../english-ui/community-taxonomy'), ...(listing ? readCatalog('../english-ui/community-listing') : {})},
+    ...(listing ? {reviewed} : {}),
     lookup: routes.has('/germany/ja/community/post/') ? '/germany/en/community/post/' : '',
     manage: routes.has('/germany/ja/community/manage/')
   };

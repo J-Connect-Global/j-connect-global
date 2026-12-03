@@ -31,5 +31,24 @@
     return edition && Object.hasOwn(edition.labels, value) ? edition.labels[value] : value;
   }
 
-  window.JConnectCommunityEditionLinks = Object.freeze({publicPostUrl, managementUrl, displayLabel});
+  function displayPostField(post, field, fallback) {
+    const raw = post[field] === '' || post[field] == null ? fallback ?? '' : post[field];
+    const id = String(post.post_id || post.id || post._id || '');
+    const pair = edition?.reviewed?.[id]?.[field];
+    return pair && pair.source === raw ? pair.english : raw;
+  }
+
+  function listingPostUrl(post) {
+    const id = String(post.post_id || post.id || post._id || '');
+    const pair = edition?.reviewed?.[id];
+    if (pair && pair.title?.source === post.title && pair.body?.source === post.body
+        && Object.entries(pair.snapshot || {}).every(([field, source]) => String(post[field] ?? '') === source)) return publicPostUrl(id);
+    return (edition?.lookup || jaLookup) + '?id=' + encodeURIComponent(id);
+  }
+
+  function postFormUrl() {
+    return edition?.lookup || jaLookup;
+  }
+
+  window.JConnectCommunityEditionLinks = Object.freeze({publicPostUrl, managementUrl, displayLabel, displayPostField, listingPostUrl, postFormUrl});
 })();

@@ -33,7 +33,7 @@
       "key": "community/thanks",
       "status": "reviewed",
       "passages": 5,
-      "notes": "Reviewed the generic submission acknowledgement and navigation. The board remains a Japanese fallback until its English page is reviewed; English home links directly to the English homepage. Remains noindex."
+      "notes": "Reviewed the generic submission acknowledgement and navigation. The community board and home now link directly to the reviewed English editions. Remains noindex."
     }
   ]
 }

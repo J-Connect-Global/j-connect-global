@@ -997,11 +997,17 @@ function collectTable(lines, start, context) {
   // Explicit roles keep table semantics for screen readers when mobile CSS stacks rows as cards.
   const head = `<thead role="rowgroup"><tr role="row">${header.map((cell) => `<th role="columnheader" scope="col">${renderInline(cell, context)}</th>`).join('')}</tr></thead>`;
   const headerLabels = header.map((cell) => renderInline(cell, context).replace(/<[^>]+>/g, '').trim());
-  const germanColumn = headerLabels.indexOf('ドイツ語');
+  const learningColumns = new Set([
+    '使う文', '自分が言う文', '店員の質問', '返答例', '元の文', '置き換え', '文型', '例',
+    'Sieで話す場合', 'duで話す場合', '返し方', '相手の言い方', '宛名', '結び', '資料を依頼する場合',
+    '改善例', '受付の質問', '店員の表現', '答え方', '表示・質問'
+  ]);
+  const germanColumns = headerLabels.map(label => label === 'ドイツ語'
+    || (context.type === 'learn-german' && learningColumns.has(label)));
   const translationColumn = headerLabels.findIndex(label => ['日本語', '意味', '日本語の感覚'].includes(label));
-  const phraseTable = germanColumn >= 0;
+  const phraseTable = germanColumns.some(Boolean);
   const bodyRows = rows.map((row) => `<tr role="row">${row.map((cell, cellIndex) => {
-    const german = phraseTable && cellIndex === germanColumn && /[a-zäöüß]/iu.test(cell) && !/[ぁ-ゟ゠-ヿ一-鿿]/u.test(cell.replace(/\[[^\]]+\]/g, ''));
+    const german = germanColumns[cellIndex] && /[a-zäöüß]/iu.test(cell) && !/[ぁ-ゟ゠-ヿ一-鿿]/u.test(cell.replace(/\[[^\]]+\]/g, ''));
     const translation = phraseTable && cellIndex === translationColumn;
     const content = german ? `<span class="learn-de-text" lang="de" data-learn-de>${renderInline(cell, context)}</span>` : renderInline(cell, context);
     return `<td role="cell" data-label="${escapeAttribute(headerLabels[cellIndex] || '')}"${german ? ' class="learn-de-cell"' : translation ? ' class="learn-translation-cell"' : ''}>${content}</td>`;
@@ -1010,7 +1016,7 @@ function collectTable(lines, start, context) {
   const tableId = `${context.item.slug}-table-${context.tableIndex}`;
   const hintId = `${tableId}-scroll-hint`;
 
-  if (phraseTable) {
+  if (context.type === 'learn-german' && headerLabels.includes('ドイツ語') && translationColumn >= 0) {
     return {
       html: `<div class="jc-table-region learn-phrase-region">\n  <div class="jc-table-wrap" role="region" aria-label="ドイツ語フレーズ表">\n    <table class="jc-info-table learn-phrase-table" role="table">\n      ${head}\n      <tbody role="rowgroup">\n${indent(bodyRows, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`,
       nextIndex: index

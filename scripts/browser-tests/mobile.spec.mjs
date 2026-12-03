@@ -330,6 +330,9 @@ test('German conversation library has both responsive views', async ({ page }) =
   const dialogue = library.locator('[data-learn-dialogue]');
   await expect(dialogue).toBeVisible();
   await expect(dialogue.locator('[data-character]')).toHaveCount(2);
+  await expect(dialogue.getByRole('tab')).toHaveCount(3);
+  await dialogue.getByRole('tab').nth(2).click();
+  await expect(dialogue.getByRole('tab').nth(2)).toHaveAttribute('aria-selected', 'true');
   await assertNoHorizontalOverflow(page);
   await dialogue.getByRole('button', { name: '日本語を隠す' }).click();
   await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();

@@ -116,7 +116,8 @@
       "key": "living/routes/work",
       "draft_sha256": "84f58806669f0ab6afbbe2e29c06fe196714744c691fc282101d7c72085ae703",
       "passages": 25,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
     }
   ]
 }

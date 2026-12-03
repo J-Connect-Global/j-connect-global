@@ -5,6 +5,13 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      migration_limit:
+        description: Maximum additional historical audio characters
+        type: number
+        default: 10000
+  schedule:
+    - cron: "30 12 8,15,22 * *"
 
 permissions: {}
 
@@ -20,3 +27,4 @@ jobs:
       GERMAN_AUDIO_EDITORIAL_TOKEN: ${{ secrets.GERMAN_AUDIO_EDITORIAL_TOKEN }}
     with:
       commit_sha: ${{ github.sha }}
+      migration_limit: ${{ fromJSON(format('{0}', github.event_name == 'schedule' && 35000 || inputs.migration_limit || 0)) }}

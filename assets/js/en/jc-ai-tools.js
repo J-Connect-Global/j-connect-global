@@ -33,6 +33,9 @@
     if (!ENDPOINT) return { ok: false, error: "This tool is being prepared." };
     var data = new FormData();
     data.append('action', action);
+    if (action === 'chat') {
+      data.append('locale', document.documentElement.lang === 'en' ? 'en' : 'ja');
+    }
     data.append('consent', 'yes');
     data.append('website', '');
     data.append('form_started_at', String(Math.min(pageStartedAt, Date.now() - 3000)));
@@ -82,6 +85,14 @@
   // ひらがなだけの切れ端（「いし」「しい」など）は無関係な語に当たりやすいので、同義語にあるものだけ使う。
   function termsFor(query, groups) {
     var q = normalize(query);
+    if (document.documentElement.lang === 'en' && /[ぁ-ヿ一-鿿]/.test(q)) {
+      var words = typeof Intl.Segmenter === 'function'
+        ? Array.from(new Intl.Segmenter('ja', {granularity: 'word'}).segment(q)).filter(part => part.isWordLike).map(part => part.segment)
+        : q.match(/[一-鿿]+|[ァ-ヿー]+|[a-z0-9]+/g) || [];
+      var phrases = (q.match(/[一-鿿]{3,}/g) || []).concat(groups.flat().filter(word => word.length >= 3 && q.includes(word)));
+      return Array.from(new Set(phrases.concat(words))).filter(word => word.length > 1 && !/^(?:ドイツ|注意|探す|確認|[ぁ-ゖー]+)$/.test(word))
+        .map((word, i) => ({w: word, tok: i, start: 0, end: word.length}));
+    }
     var known = {};
     (groups || []).forEach(function (g) { g.forEach(function (w) { known[w] = true; }); });
     var out = [];
@@ -112,14 +123,19 @@
     var docs = pool.map(function (item) {
       return {
         item: item,
-        title: normalize(item.title),
-        text: normalize([item.title, item.description, (item.tags || []).join(' '), (item.headings || []).join(' ')].join(' '))
+        title: normalize([item.title, item.jaTitle].filter(Boolean).join(' ')),
+        text: normalize([item.title, item.jaTitle, item.jaHeadings, item.description, (item.tags || []).join(' '), (item.headings || []).join(' ')].join(' '))
       };
     });
     var n = docs.length || 1;
     // 語ごとに「何本の記事に出てくるか」を数え、珍しい語ほど重く、どこにでも出る語（「ドイツ」など）は数えない
     terms.forEach(function (t) {
-      t.variants = variantsFor(t.w, data.groups);
+      // A full Japanese compound is more specific than a synonym of one of its parts.
+      if (document.documentElement.lang === 'en' && /[ぁ-ヿ一-鿿]/.test(t.w)) {
+        t.variants = [t.w, ...data.groups.filter(group => group.includes(t.w)).flat().filter(word => word !== t.w)];
+      } else {
+        t.variants = variantsFor(t.w, data.groups);
+      }
       var df = 0;
       docs.forEach(function (d) { if (t.variants.some(function (w) { return d.text.indexOf(w) !== -1; })) df++; });
       var idf = Math.log((n + 1) / (df + 1)) / Math.log(n + 1);
@@ -135,8 +151,10 @@
         var best = 0;
         t.variants.forEach(function (w, idx) {
           if (d.text.indexOf(w) === -1) return;
-          var s = (d.title.indexOf(w) !== -1 ? 10 : 4) * Math.min(w.length, 6) / 3;
+          var exactTag = idx === 0 && d.item.jaTitle && (d.item.tags || []).some(tag => normalize(tag) === w);
+          var s = (exactTag ? 24 : d.title.indexOf(w) !== -1 ? 10 : 4) * Math.min(w.length, 6) / 3;
           if (idx > 0) s *= 0.8;
+          if (d.item.jaTitle && idx > 0 && t.w.length >= 4 && /[ぁ-ゖ]/.test(t.w) && d.title.includes(w)) s *= 3;
           best = Math.max(best, s);
         });
         if (best) hits.push({ t: t, s: best * t.weight });

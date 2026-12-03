@@ -10,3 +10,16 @@ assert.match(source, /getProperty\('WEB_SEARCH'\) \|\| 'off'\)\.trim\(\)\.toLowe
 assert.doesNotMatch(source, /WEB_SEARCH.*既定 on|HEAVY_EFFORT.*既定 high|既定はオン/);
 
 console.log("Letter explainer cost-safe defaults passed.");
+
+const {runInNewContext} = await import('node:vm');
+const guide = '/germany/en/living/rent-apartment-germany/';
+const submitted = [{url:guide,title:'Renting a home in Germany'}];
+const chat = runInNewContext(source + '\nleChatForRequest_', {});
+const english = chat({locale:'en',sources:JSON.stringify(submitted)});
+assert.match(english.system, /Answer in clear English/);
+const result = english.sanitize({answer:'Check the deposit.',sources:[
+  {url:'https://j-connect-global.com'+guide,title:'Wrong title'}, {url:guide},
+  {url:'/germany/en/living/another-guide/'}, {url:'https://example.com/'}
+]});
+assert.deepEqual(JSON.parse(JSON.stringify(result.sources)), submitted);
+assert.match(chat({sources:[]}).system, /日本語で答えます/);

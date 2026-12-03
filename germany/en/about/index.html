@@ -1,0 +1,609 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script data-jconnect-theme-init="">
+  (function () {
+    try {
+      var saved = localStorage.getItem('jconnect-theme');
+      var theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.style.colorScheme = 'light';
+    }
+  })();
+  </script>
+<script src="/assets/js/site-identity.js"></script>
+<title>About us | J-Connect Germany</title>
+  <meta name="description" content="Who J-Connect Germany is for, how we choose what to publish and why. Our guides bring together everyday information for Japanese residents in Germany, from local events and work to learning German.">
+  <meta name="theme-color" content="#f7f3ee">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://j-connect-global.com/germany/en/about/">
+  <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/about/">
+  <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/about/">
+  <meta property="og:title" content="About us | J-Connect Germany">
+  <meta property="og:description" content="Who J-Connect Germany is for, how we choose what to publish and why. Our guides bring together everyday information for Japanese residents in Germany, from local events and work to learning German.">
+  <meta property="og:url" content="https://j-connect-global.com/germany/en/about/">
+  <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Connect Germany">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About us | J-Connect Germany">
+  <meta name="twitter:description" content="Who J-Connect Germany is for, how we choose what to publish and why. Our guides bring together everyday information for Japanese residents in Germany, from local events and work to learning German.">
+  <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
+
+
+
+
+<link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+<link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">
+<style>
+/* Page-specific styles. Shared site styles live in the common site stylesheet. */
+:root{
+  --red:#e8002d;
+  --orange:#0067c9;
+  --yellow:#8eb6e5;
+  --teal:#00b4a6;
+  --blue:#2f6df5;
+  --purple:#7c3aed;
+  --accent-blue:#0067c9;
+  --cream:#f4f8fc;
+  --paper:#ffffff;
+  --ink:#1a1014;
+  --muted:#6b5e68;
+  --border:#ede5e0;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(26,16,20,.08);
+  --radius-xl:10px;
+  --radius-lg:9px;
+  --radius-md:16px;
+  --max:1180px;
+}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:26px 18px 60px}
+
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch;margin-top:18px}
+
+.hero-main,.hero-side{background:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);border:1px solid var(--border);border-radius:var(--radius-xl);box-shadow:var(--shadow)}
+
+.hero-main{padding:34px}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--border);font-size:13px;color:var(--muted);margin-bottom:18px}
+
+h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px}
+
+.lead{font-size:18px;color:#433841;max-width:760px}
+
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:999px;font-weight:700;border:1px solid var(--border)}
+
+.btn.primary{background:linear-gradient(90deg,var(--red),var(--orange));color:#fff;border:none}
+
+.hero-side{padding:24px;display:grid;gap:14px}
+
+.mini-card{background:#fff;border:1px solid var(--border);border-radius:20px;padding:18px}
+
+.mini-card strong{display:block;font-size:15px;margin-bottom:6px}
+
+.section{margin-top:26px;background:rgba(255,255,255,.72);border:1px solid var(--border);border-radius:var(--radius-xl);padding:28px;box-shadow:var(--shadow)}
+
+.section h2{font-size:28px;line-height:1.2;margin:0 0 14px}
+
+.section h3{font-size:20px;margin:26px 0 10px}
+
+.section p{margin:0 0 14px;color:#314f70}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:9px;padding:22px}
+
+.card h3{margin-top:0}
+
+ul.clean{margin:0;padding-left:20px;color:#314f70}
+
+.category-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:16px}
+
+.category-item{background:linear-gradient(180deg,#fff 0%,#f8fbff 100%);border:1px solid var(--border);border-radius:8px;padding:16px;font-weight:700}
+
+.callout{background:linear-gradient(135deg,rgba(232,0,45,.06),rgba(255,107,43,.08));border:1px solid rgba(232,0,45,.12);border-radius:9px;padding:22px}
+
+.note{font-size:13px;color:var(--muted)}
+
+@media (max-width:960px){
+.hero,.grid-3,.grid-2,.category-grid{grid-template-columns:1fr}
+
+.hero-main,.hero-side,.section{padding:22px}
+}
+
+/* PR3 static/support polish: align static pages with the Community visual system. */
+.wrap{max-width:1120px;padding:24px 16px 56px}
+
+.hero{gap:16px}
+
+.hero-main,
+.hero-side,
+.mini-card,
+.section,
+.card,
+.category-item{
+  background:rgba(255,255,255,.94);
+  border-color:var(--line);
+  border-radius:9px;
+  box-shadow:0 8px 18px rgba(30,58,95,.06);
+}
+
+.hero-main{box-shadow:0 10px 24px rgba(30,58,95,.07)}
+
+.eyebrow{
+  color:var(--site-navy);
+  border-color:var(--line);
+  background:var(--site-blue-soft);
+  font-weight:900;
+}
+
+h1,
+.section h2,
+.section h3,
+.card h3,
+.mini-card strong{color:var(--site-navy);letter-spacing:0}
+
+.lead,
+.section p,
+.card p,
+.mini-card,
+ul.clean{line-height:1.8;color:#34414d}
+
+.btn{
+  min-height:44px;
+  border-color:var(--line);
+  color:var(--site-navy);
+  text-decoration:none;
+}
+
+.btn.primary{
+  background:var(--site-navy);
+  color:#fff;
+  box-shadow:0 10px 22px rgba(30,58,95,.18);
+}
+
+.category-item{
+  color:var(--site-navy);
+  background:#fff;
+}
+
+.callout{
+  background:var(--site-blue-soft);
+  border-color:var(--line);
+  color:#34414d;
+}
+
+:root[data-theme="dark"] .hero-main,
+:root[data-theme="dark"] .hero-side,
+:root[data-theme="dark"] .mini-card,
+:root[data-theme="dark"] .section,
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] .category-item,
+:root[data-theme="dark"] .callout{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+  box-shadow:var(--shadow, 0 16px 36px rgba(0,0,0,.24));
+}
+
+:root[data-theme="dark"] .eyebrow{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-primary-soft, rgba(69,151,232,.16));
+  color:var(--color-primary, #67b7ff);
+}
+
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] .section h2,
+:root[data-theme="dark"] .section h3,
+:root[data-theme="dark"] .card h3,
+:root[data-theme="dark"] .mini-card strong,
+:root[data-theme="dark"] .category-item{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] .lead,
+:root[data-theme="dark"] .section p,
+:root[data-theme="dark"] .section li,
+:root[data-theme="dark"] .card p,
+:root[data-theme="dark"] .mini-card,
+:root[data-theme="dark"] ul.clean,
+:root[data-theme="dark"] .callout,
+:root[data-theme="dark"] .note{
+  color:var(--surface-card-muted, #526170);
+}
+
+:root[data-theme="dark"] .btn{
+  border-color:var(--button-on-dark-border, #2b4c70);
+  background:var(--button-on-dark-bg, #122238);
+  color:var(--button-on-dark-text, #dbeeff);
+}
+
+:root[data-theme="dark"] .btn:hover,
+:root[data-theme="dark"] .btn:focus-visible{
+  border-color:rgba(103,183,255,.5);
+  background:rgba(103,183,255,.14);
+  color:var(--color-primary, #67b7ff);
+}
+
+:root[data-theme="dark"] .btn.primary{
+  border-color:var(--color-primary, #67b7ff);
+  background:var(--color-primary, #67b7ff);
+  color:#061321;
+}
+
+:root[data-theme="dark"] body .hero-main,
+:root[data-theme="dark"] body .hero-side,
+:root[data-theme="dark"] body .mini-card,
+:root[data-theme="dark"] body .section,
+:root[data-theme="dark"] body .card,
+:root[data-theme="dark"] body .category-item,
+:root[data-theme="dark"] body .callout{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] body h1,
+:root[data-theme="dark"] body .section h2,
+:root[data-theme="dark"] body .section h3,
+:root[data-theme="dark"] body .card h3,
+:root[data-theme="dark"] body .mini-card strong,
+:root[data-theme="dark"] body .category-item{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] body .lead,
+:root[data-theme="dark"] body .section p,
+:root[data-theme="dark"] body .section li,
+:root[data-theme="dark"] body .card p,
+:root[data-theme="dark"] body .mini-card,
+:root[data-theme="dark"] body ul.clean,
+:root[data-theme="dark"] body .callout,
+:root[data-theme="dark"] body .note{
+  color:var(--surface-card-muted, #526170);
+}
+
+@media (max-width:640px){
+  .wrap{padding:18px 12px 44px}
+  .hero-main,.hero-side,.section{border-radius:18px;padding:18px}
+  h1{font-size:clamp(28px,9vw,36px)}
+  .lead{font-size:15px}
+  .section h2{font-size:22px}
+}
+
+#brand-film { scroll-margin-top: 116px; }
+.about-brand-film .about-film-message { font-size: clamp(16px,2vw,20px); font-weight: 700; }
+.about-brand-film video { display: block; width: min(100%, 900px); height: auto; aspect-ratio: 16/9; margin: 0 auto; border-radius: 10px; background: #0c1930; }
+.about-brand-film .about-film-credit { width: min(100%, 900px); font-size: 13px; margin: 10px auto 0; text-align: right; }
+@media (max-width: 640px) { .about-brand-film .about-film-credit { text-align: left; } }
+</style>
+<script>
+(function () {
+  var segments = location.pathname.split('/').filter(Boolean);
+  if (segments.length && /\.html$/i.test(segments[segments.length - 1])) segments.pop();
+
+  var localeIndex = -1;
+  for (var i = 0; i < segments.length; i++) {
+    if (segments[i] === 'ja' || segments[i] === 'de') { localeIndex = i; break; }
+  }
+
+  var depth = localeIndex >= 0 ? (segments.length - localeIndex) : Math.max(segments.length - 1, 0);
+  var prefix = depth === 0 ? './' : '../'.repeat(depth);
+
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = '/assets/css/cookie-consent.css';
+  document.head.appendChild(css);
+
+  var js = document.createElement('script');
+  js.src = '/assets/js/cookie-consent.js';
+  js.defer = true;
+  document.head.appendChild(js);
+})();
+</script>
+
+  <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"WebPage","name":"About J-Connect","description":"Learn about our editorial team, what we cover and how J-Connect Germany fits into J-Connect Global.","inLanguage":"en","url":"https://j-connect-global.com/germany/en/about/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
+  <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://j-connect-global.com/germany/en/"},{"@type":"ListItem","position":2,"name":"About J-Connect","item":"https://j-connect-global.com/germany/en/about/"}]}</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer="" src="/assets/js/edition-link.js"></script>
+</head>
+<body>
+<!-- LAYOUT:ja-header:start -->
+<a class="jc-skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/germany/en/" aria-label="J-Connect Germany home">
+      <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
+      <span class="brand-region" lang="en">GERMANY</span>
+    </a>
+    <div class="header-actions">
+      <a class="edition-link" data-edition="" href="/germany/ja/about/" lang="ja">日本語</a>
+      <details class="header-category header-category-menu" aria-label="Browse categories">
+        <summary class="header-category-trigger" aria-label="Site menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </summary>
+        <div class="category-dropdown">
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/living/travel/">Travel &amp; weekend trips</a>
+          <a href="/germany/en/tools/">AI tools</a>
+          <a href="/germany/en/about/" class="active" aria-current="page">About J-Connect</a>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+      </details>
+      <form class="header-search" action="/germany/en/search/" method="get" role="search">
+        <label class="search-box" aria-label="Site search">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+          <input type="search" name="q" aria-label="Site search" placeholder="Search J-Connect">
+        </label>
+        <button class="search-btn" type="submit" aria-label="Search">
+          <span class="search-btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+        </button>
+      </form>
+      <button class="theme-toggle" type="button" data-theme-toggle="" aria-pressed="false" aria-label="Switch to dark mode">
+        <span class="theme-toggle-track" aria-hidden="true">
+          <span class="theme-toggle-icon theme-toggle-sun">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle-icon theme-toggle-moon">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.4 14.6A7.7 7.7 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z"></path>
+            </svg>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+  <div class="header-navigation">
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
+      <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+      <a href="/germany/en/living/travel/">Travel</a>
+      <a href="/germany/en/events/">News &amp; events</a>
+      <a href="/germany/en/learn-german/">Learn German</a>
+      <a href="/germany/en/community/">Community</a>
+      <a href="/germany/en/jobs/">Jobs</a>
+    </nav>
+  </div>
+</header>
+<!-- LAYOUT:ja-header:end -->
+
+  <main id="main-content" tabindex="-1" class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="eyebrow">About J-Connect Germany</div>
+        <h1>A guide to everyday life in Germany<br>for the Japanese community</h1>
+        <p class="lead">J-Connect Germany is the German edition of J-Connect Global. We bring together local recommendations, practical information, opportunities to meet people, German learning resources and jobs for Japanese residents in Germany.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="/germany/en/contact/">contact us</a>
+          <a class="btn" href="/germany/en/terms/">Read our publishing policy and terms</a>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <div class="mini-card">
+          <strong>Who it’s for</strong>
+          We write primarily for Japanese people living in Germany and anyone looking for practical information about daily life in their area.
+        </div>
+        <div class="mini-card">
+          <strong>What we cover</strong>
+          Community notices, paperwork, jobs, local news and events, and learning German.
+        </div>
+        <div class="mini-card">
+          <strong>How we keep it useful</strong>
+          We value accuracy, clear writing and information you can act on. We welcome corrections and suggestions.
+        </div>
+      </aside>
+    </section>
+
+    <section class="section about-brand-film" id="brand-film" aria-labelledby="brand-film-heading">
+      <h2 id="brand-film-heading">The J-Connect film</h2>
+      <p class="about-film-message">Discover more of life in Germany.</p>
+      <video controls="" playsinline="" preload="none" width="1280" height="720" poster="/assets/img/brand/jc001-brand-film-poster-en.webp" aria-label="The J-Connect film (40 seconds)">
+        <source src="/assets/video/jc001-brand-film-v07-720p-en.mp4" type="video/mp4">
+        <p><a href="/assets/video/jc001-brand-film-v07-720p-en.mp4">Watch the film</a></p>
+      </video>
+      <p class="about-film-credit">40 seconds. The film and soundtrack were produced with the help of AI.</p>
+    </section>
+
+    <section class="section" id="what-is-j-connect">
+      <h2>What is J-Connect Germany?</h2>
+      <p>J-Connect Germany is a Japanese-language publication for people living in Germany. Alongside practical guides, a community noticeboard, job listings, events and German lessons, you can <a href="/germany/en/tools/letter-explainer/">photograph a German letter and get an explanation in Japanese</a>. This is one of <a href="/germany/en/tools/">six free AI tools</a> that you can use without registering. The J-Connect editorial team runs the site.</p>
+    </section>
+
+    <section class="section">
+      <h2>Why we started J-Connect</h2>
+      <p>The answer to an everyday question in Germany can depend on the town you live in. Add the language barrier and information scattered across several websites, and a simple task can take longer than expected. It can be particularly hard to find a clear account in Japanese.</p>
+      <p>J-Connect Global started its German edition to make those answers easier to find. We bring together <strong>everyday life, community, learning and work</strong> so readers can find what they need in one place and get on with their day.</p>
+      <div class="callout">
+        <strong>Information should be easy to use.</strong><br>
+        We organise each page so you can understand it at a glance and find your next step.
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Our mission and vision</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Mission</h3>
+          <p>Give Japanese residents in Germany a dependable, approachable source of information about everyday life, meeting people, studying and working.</p>
+          <p>We want readers to spend less time searching and feel more confident about everyday decisions.</p>
+        </div>
+        <div class="card">
+          <h3>Vision</h3>
+          <p>Become a familiar first place to look for local information for Japanese people living in Germany.</p>
+          <p>We regularly review our articles, community noticeboard, jobs section and submission process to keep them useful and easy to navigate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Five ways into the site</h2>
+      <p>Our coverage falls into five main sections. Look under Everyday life &amp; paperwork for practical guides and directories on eating out, shopping and finding medical services.</p>
+      <div class="category-grid">
+        <div class="category-item">Community</div>
+        <div class="category-item">Everyday life &amp; paperwork</div>
+        <div class="category-item">Work &amp; jobs</div>
+        <div class="category-item">News &amp; events</div>
+        <div class="category-item">Learning German</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What matters to us</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Practical information</h3>
+          <p>Readers should be able to find the answer they need today. We pay particular attention to categories, search and clear Japanese writing.</p>
+        </div>
+        <div class="card">
+          <h3>2. A welcoming voice</h3>
+          <p>We want first-time visitors to feel at home. Everyday questions deserve a straightforward answer and an interface that is easy to navigate.</p>
+        </div>
+        <div class="card">
+          <h3>3. Listening to readers</h3>
+          <p>We revisit our articles, structure, features and design, using readers’ feedback to decide what to improve.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How we publish, edit and update information</h2>
+      <p>Our articles and listings draw on public information, research, linked sources and material submitted to us. We aim to keep details accurate and current. Opening hours, services, prices, availability and addresses may change without notice, and businesses may move or close.</p>
+      <p>We cannot guarantee that every listing is <strong>accurate, complete and up to date</strong>. Before making a decision, check the official website or social media account, or contact the business or organisation directly.</p>
+      <p>Use our contact page to report a mistake, request a correction or discuss removing a listing. We review requests and revise the material where appropriate.</p>
+    </section>
+
+    <section class="section" id="ai-policy">
+      <h2>how we use generative AI</h2>
+      <p>We use generative AI to help prepare articles on daily life, events and learning German. Our editors check official sources, but <strong>some details may still contain errors or be out of date.</strong></p>
+      <p>For decisions involving administrative procedures, residence status, tax, health or legal matters, check the latest information with the relevant office or a qualified professional.</p>
+      <p>To report an error, please <a href="/germany/en/contact/">contact us</a>. We will check the details and correct the article where necessary.</p>
+    </section>
+
+    <section class="section">
+      <h2>What you can do on J-Connect</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Available features</h3>
+          <ul class="clean">
+            <li>Contact the team, request a correction or discuss removing a listing</li>
+            <li>Save articles, posts and job listings in your browser</li>
+            <li>Post on the noticeboard, send enquiries, report a post or manage your own posts</li>
+            <li>Submit a free job listing during our pilot</li>
+            <li>Browse public directories for eating out, shopping and medical services</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Our editorial approach</h3>
+          <ul class="clean">
+            <li>Organise publicly available information and material submitted to us</li>
+            <li>Receive correction requests and enquiries from rights holders</li>
+            <li>Leave details open when we cannot verify them</li>
+            <li>Help readers find medical services. We do not diagnose conditions or give medical advice.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Submitting a listing</h2>
+      <p>We welcome general enquiries, requests for corrections or removal, community posts and submissions to our free jobs pilot. We currently offer no advertising, payments or membership services.</p>
+      <p>We decide whether and where to publish a submission, how to word it and what to check or edit in line with our terms of use and publishing policy.</p>
+    </section>
+
+    <section class="section">
+      <h2>Publisher and legal information</h2>
+      <p><strong>J-Connect Germany</strong> ’s contact details, service provider, responsible editor and relationship to J-Connect Global are listed in our <a href="/germany/en/impressum/">legal notice (Impressum)</a> .</p>
+    </section>
+  </main>
+
+  <!-- LAYOUT:ja-footer:start -->
+  <footer class="page-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+        <div class="footer-copy">
+          <div class="footer-title">J-CONNECT GERMANY</div>
+          <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
+          <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
+          <div class="footer-meta">© 2026 J-Connect Global</div>
+        </div>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <div class="footer-heading">Explore</div>
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/en/living/">Guides</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Categories</div>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Help &amp; information</div>
+          <a href="/germany/en/jobs/posting/">List a job</a>
+          <a href="/germany/en/contact/">contact us</a>
+          <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
+          <a href="/germany/en/terms/">Terms of use</a>
+          <a href="/germany/en/privacy/">Privacy</a>
+          <a href="/germany/en/impressum/">Legal notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- LAYOUT:ja-footer:end -->
+<script>
+const languageSelect = document.getElementById('languageSelect');
+if (languageSelect) {
+  languageSelect.addEventListener('change', (event) => {
+    const target = event.target.value;
+    if (target) window.location.href = target;
+  });
+}
+</script>
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/social-share.js"></script>
+<script src="/assets/js/en/jc-chat-widget.js?v=20261202b" defer=""></script>
+
+
+<script src="/assets/js/english-search-form.js"></script>
+</body></html>

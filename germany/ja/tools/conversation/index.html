@@ -407,6 +407,8 @@ textarea:focus{
 
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"WebPage","name":"ドイツ語の会話練習","description":"電話や窓口の場面のドイツ語をAIを相手に練習できます。","inLanguage":"ja","url":"https://j-connect-global.com/germany/ja/tools/conversation/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://j-connect-global.com/germany/ja/"},{"@type":"ListItem","position":2,"name":"生活・手続き","item":"https://j-connect-global.com/germany/ja/living/"},{"@type":"ListItem","position":3,"name":"ドイツ語の会話練習","item":"https://j-connect-global.com/germany/ja/tools/conversation/"}]}</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
 <!-- LAYOUT:ja-header:start -->
@@ -418,6 +420,7 @@ textarea:focus{
       <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
+      <a class="edition-link" data-edition href="/germany/en/tools/conversation/" lang="en">English</a>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
         <summary class="header-category-trigger" aria-label="サイトメニュー">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -498,7 +501,7 @@ textarea:focus{
           <div class="field"><label>練習する場面</label><div class="jcai-chips" id="scenarios"><button type="button" class="jcai-chip" aria-pressed="false">医者の予約を電話で取る</button><button type="button" class="jcai-chip" aria-pressed="false">役所（Bürgeramt）の窓口で住民登録</button><button type="button" class="jcai-chip" aria-pressed="false">大家さんに修理をお願いする</button><button type="button" class="jcai-chip" aria-pressed="false">銀行で口座を開く</button><button type="button" class="jcai-chip" aria-pressed="false">郵便局で荷物を受け取る</button><button type="button" class="jcai-chip" aria-pressed="false">レストランを電話で予約する</button><button type="button" class="jcai-chip" aria-pressed="false">Kitaの先生と子どもの様子を話す</button><button type="button" class="jcai-chip" aria-pressed="false">職場で上司に休みを相談する</button></div></div>
           <div class="field"><label for="level">レベル</label>
             <select id="level"><option>初級（A1〜A2）</option><option>中級（B1〜B2）</option></select></div>
-          <label class="jcai-check"><input type="checkbox" id="consent"><span>入力した内容が回答の作成のためだけに AI 事業者（OpenAI、米国）へ送られること、および下の「利用上の注意」に同意します（<a href="/germany/ja/privacy/#p5">プライバシーポリシー</a>）。</span></label>
+          <label class="jcai-check"><input type="checkbox" id="consent"><span>回答の作成時は入力文をOpenAIに、自然音声の再生時は読み上げる文をGoogle Cloudに送ること、および下の「利用上の注意」に同意します（<a href="/germany/ja/privacy/#p5">プライバシーポリシー</a>）。</span></label>
           <button class="submit" id="cvStart" type="submit">練習を始める</button>
           <div class="status-box" id="cvStatus" aria-live="polite"></div>
         </form>
@@ -510,7 +513,7 @@ textarea:focus{
           <div class="jcai-avatar"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.5" r="1"/><circle cx="9" cy="13.5" r="1.3" fill="currentColor"/><circle cx="15" cy="13.5" r="1.3" fill="currentColor"/><path d="M2 12v3M22 12v3"/></svg></div>
           <div><p class="jcai-ai-label">会話練習</p><p class="jcai-ai-sub">AIが相手役です。下の欄にドイツ語で返事を書いてください。</p></div>
         </div>
-        <p class="jcai-noprint" style="margin:0 0 10px"><label class="jcai-toggle"><input type="checkbox" id="cvAutoVoice" checked> 音声あり（AIの返事を自動で読み上げる）</label> <span class="jcai-note" id="cvVoiceNote"></span></p>
+        <p class="jcai-noprint" style="margin:0 0 10px"><label class="jcai-toggle"><input type="checkbox" id="cvAutoVoice"> 音声あり（AIの返事を自動で読み上げる）</label> <span class="jcai-note" id="cvVoiceNote"></span></p>
         <div class="jcai-chat" id="cvLog" aria-live="polite"></div>
         <form class="jcai-form" id="cvReply" novalidate style="margin-top:14px">
           <div class="field"><label for="cvInput">あなたの返事（ドイツ語・Enterで送信／Shift+Enterで改行）</label>
@@ -541,7 +544,7 @@ textarea:focus{
         <h2>利用上の注意</h2>
         <ul class="list">
           <li>AIが自動で作成する参考情報です。法律・税務・医療の相談ではありません。期限・金額・在留資格などは、必ず公式窓口で確認してください。</li>
-          <li>名前・住所・口座番号などの個人情報は入力しないでください。入力内容は回答の作成のためだけに OpenAI の API に送られ、J-Connect では保存しません。</li>
+          <li>名前・住所・口座番号などの個人情報は入力しないでください。回答はOpenAI、自然音声はGoogle Cloudで生成します。J-Connectは入力文や会話音声をサーバーに保存しません。</li>
           <li><strong>免責：</strong>回答の正確性・完全性・最新性は保証しません。回答をもとに行った判断や手続きの結果について、運営者は責任を負いません（法令上責任を免れない場合を除きます）。</li>
           <li>利用が集中した場合は、1日の上限に達して使えないことがあります。</li>
         </ul>
@@ -591,8 +594,10 @@ textarea:focus{
   <!-- LAYOUT:ja-footer:end -->
 
   <script src="/assets/js/data-sources.js"></script>
+  <script src="/assets/audio/de/catalog.js"></script>
+  <script src="/assets/js/german-audio.js"></script>
   <script src="/assets/js/jc-ai-tools.js?v=20261116d"></script>
-  <script>
+  <script data-english-localize>
   (function () {
     var startForm = document.getElementById('cvForm');
     var replyForm = document.getElementById('cvReply');
@@ -660,14 +665,14 @@ textarea:focus{
       var picked = document.querySelector('#scenarios .jcai-chip[aria-pressed="true"]');
       if (!picked) { JCAI.status(box, 'error', '場面を選んでください。'); return; }
       scenario = picked.textContent; level = document.getElementById('level').value; history = []; turns = 0;
-      log.textContent = ''; fb.reset();
+      JCAI.clearSpeech(); log.textContent = ''; fb.reset();
       var btn = document.getElementById('cvStart'); btn.disabled = true; btn.textContent = '準備中…';
       JCAI.status(box, '', '');
       var res = await turn('');
       btn.disabled = false; btn.textContent = 'もう一度はじめから';
       if (!res.ok) { JCAI.status(box, 'error', res.error || '開始できませんでした。'); return; }
       addAi(res.result); suggest(res.result);
-      JCAI.related(document.getElementById('cvRelated'), scenario + ' ドイツ語 フレーズ', { prefix: /^\/germany\/ja\/learn-german\//, limit: 4, title: 'あわせて学びたいドイツ語のページ', extra: [{ title: 'ドイツ語・学びのトップ', url: '/germany/ja/learn-german/', description: 'フレーズ、単語カード、学習ガイドなど' }] });
+      JCAI.related(document.getElementById('cvRelated'), scenario + ' ドイツ語 フレーズ', { prefix: /^\/germany\/(?:ja|en)\/learn-german\//, limit: 4, title: 'あわせて学びたいドイツ語のページ', extra: [{ title: 'ドイツ語・学びのトップ', url: '/germany/ja/learn-german/', description: 'フレーズ、単語カード、学習ガイドなど' }] });
       JCAI.reveal(result);
     });
     JCAI.enterToSend(input, replyForm);

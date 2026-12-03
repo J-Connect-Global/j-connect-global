@@ -292,7 +292,9 @@ document.addEventListener('DOMContentLoaded', function () {
     var count = activeCount(entry.panel);
     var open = !entry.panel.classList.contains('jc-filter-collapsed');
     entry.toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    entry.toggle.textContent = open ? '絞り込み条件を閉じる' : '絞り込み条件を開く' + (count ? '（' + count + '件を選択中）' : '');
+    entry.toggle.textContent = document.documentElement.lang === 'en'
+      ? (open ? 'Hide filters' : 'Show filters' + (count ? ' (' + count + ' selected)' : ''))
+      : (open ? '絞り込み条件を閉じる' : '絞り込み条件を開く' + (count ? '（' + count + '件を選択中）' : ''));
   }
 
   function setup(panel) {

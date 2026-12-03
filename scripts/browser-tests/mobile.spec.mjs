@@ -164,6 +164,47 @@ test("mobile article hero frame remains a readable 16:9 crop", async ({ page }) 
   await assertRouteReady(page);
 });
 
+test("mobile English article reader tools retain the shared Japanese article identity", async ({ page }) => {
+  const ja = "/germany/ja/living/health-insurance-guide/";
+  const en = ja.replace("/ja/", "/en/");
+  await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
+  // Reader toolbar, bookmark and checklist are entirely local. Never call the live AI API.
+  await page.route(/https:\/\/script\.google(?:usercontent)?\.com\//, route => route.abort());
+
+  await openRoute(page, en);
+  const toolbar = page.locator(".jcr-article-actions");
+  await expect(toolbar).toHaveCount(1);
+  const bookmark = toolbar.getByRole("button", { name: "Save this article", exact: true });
+  await expect(bookmark).toHaveAttribute("data-jcr-bookmark", ja);
+  await expect(bookmark).toHaveAttribute("aria-pressed", "false");
+  await expect(toolbar.getByRole("link", { name: /My J-Connect/ })).toHaveAttribute("href", "/germany/en/my/");
+  await bookmark.tap();
+  await expect(toolbar.getByRole("button", { name: "Remove from saved articles" })).toHaveAttribute("aria-pressed", "true");
+  await toolbar.getByRole("button", { name: "Add to checklist", exact: true }).tap();
+  await expect(toolbar.getByRole("button", { name: "Added to checklist", exact: true })).toBeDisabled();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectLivingSavedArticles")))).toEqual([ja]);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectMyTasksV1")).map(({ id, url }) => ({ id, url })))).toEqual([{ id: `article:${ja}`, url: ja }]);
+  await assertNoHorizontalOverflow(page);
+
+  await page.locator(".header-category-trigger").tap();
+  const menu = page.locator(".category-dropdown");
+  await expect(menu.locator('a[href="/germany/en/my/"]')).toBeVisible();
+  await expect(menu.locator('a[href="/germany/ja/my/"]')).toHaveCount(0);
+  await assertNoHorizontalOverflow(page);
+
+  await openRoute(page, ja);
+  await expect(toolbar).toHaveCount(1);
+  const jaBookmark = toolbar.getByRole("button", { name: "記事の保存を解除する" });
+  await expect(jaBookmark).toHaveAttribute("aria-pressed", "true");
+  await expect(toolbar.getByRole("button", { name: "チェックリストに追加済み" })).toBeDisabled();
+  await jaBookmark.tap();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectLivingSavedArticles")))).toEqual([]);
+
+  await openRoute(page, en);
+  await expect(bookmark).toHaveAttribute("aria-pressed", "false");
+  await assertNoHorizontalOverflow(page);
+});
+
 test("mobile root 404 keeps every recovery destination reachable without overflow", async ({ page }) => {
   const response = await page.goto("/mobile-missing-route/", { waitUntil: "load" });
   expect(response, "missing route returned no main-document response").not.toBeNull();
@@ -277,12 +318,32 @@ test("phone Community filters wrap instead of stacking one option per line", asy
 test("German conversation cards remain readable in light and dark on mobile", async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
   await openRoute(page, "/germany/ja/learn-german/hospital-phrases/");
+  const links = page.locator('[data-learn-tools="start"] .learn-tool-card');
+  await expect(links).toHaveCount(2);
+  const firstLink = await links.nth(0).boundingBox();
+  const secondLink = await links.nth(1).boundingBox();
+  if (page.viewportSize().width < 520) expect(secondLink.y).toBeGreaterThan(firstLink.y + firstLink.height - 1);
+  else expect(secondLink.x).toBeGreaterThan(firstLink.x + firstLink.width - 1);
+  await assertWcagTextContrast(page, ".learn-tool-card__detail", "light practice link detail");
   const dialogue = page.locator(".learn-dialogue").first();
-  await dialogue.scrollIntoViewIfNeeded();
+  await dialogue.evaluate(element => window.scrollTo({ top: window.scrollY + element.getBoundingClientRect().top - 120, behavior: "instant" }));
   await expect(dialogue.locator("[data-learn-translation]").first()).toBeVisible();
-  const other = await dialogue.locator(".learn-dialogue-turn:not(.is-own) .learn-dialogue-avatar").first().boundingBox();
-  const own = await dialogue.locator(".learn-dialogue-turn.is-own .learn-dialogue-avatar").first().boundingBox();
+  const speed = dialogue.getByRole('slider', { name: '再生速度' });
+  await expect(speed).toBeVisible();
+  await speed.evaluate(el => { el.value = '0.7'; el.dispatchEvent(new Event('input', { bubbles: true })); });
+  await expect(page.locator('.learn-playback-settings input[type="range"]')).toHaveValue('0.7');
+  const other = await dialogue.locator('[data-character="other"]').boundingBox();
+  const own = await dialogue.locator('[data-character="own"]').boundingBox();
+  const script = await dialogue.locator('.learn-dialogue-script').boundingBox();
   expect(own.x).toBeGreaterThan(other.x + 80);
+  expect(Math.abs(own.y - other.y)).toBeLessThan(3);
+  if (page.viewportSize().width >= 768) {
+    expect(other.x + other.width).toBeLessThan(script.x);
+    expect(script.x + script.width).toBeLessThan(own.x);
+  } else {
+    expect(other.y + other.height).toBeLessThan(script.y);
+  }
+  await expect.poll(() => dialogue.locator('img').evaluateAll(images => images.every(image => image.complete && image.naturalWidth > 0))).toBe(true);
   await assertNoHorizontalOverflow(page);
   await assertWcagTextContrast(page, ".learn-dialogue-german", "light German conversation");
   await assertWcagTextContrast(page, ".learn-dialogue-japanese", "light Japanese conversation");
@@ -290,8 +351,33 @@ test("German conversation cards remain readable in light and dark on mobile", as
   await expect(dialogue.locator("[data-learn-translation]").first()).toBeHidden();
   await dialogue.getByRole("button", { name: "日本語を表示" }).click();
   await activateDarkMode(page);
+  await assertWcagTextContrast(page, ".learn-tool-card__detail", "dark practice link detail");
   await assertWcagTextContrast(page, ".learn-dialogue-german", "dark German conversation");
+  await assertWcagTextContrast(page, ".learn-playback-speed", "dark playback speed");
   await assertWcagTextContrast(page, ".learn-dialogue-japanese", "dark Japanese conversation");
   await assertNoHorizontalOverflow(page);
   await assertRouteReady(page);
+});
+
+test('German conversation library has both responsive views', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await openRoute(page, '/germany/ja/learn-german/conversations/');
+  const library = page.locator('[data-conversation-library]');
+  await expect(library).toHaveAttribute('data-view', 'gallery');
+  await assertNoHorizontalOverflow(page);
+  const card = library.locator('[data-conversation-id]').first();
+  await card.getByRole('button', { name: '会話を開く' }).click();
+  await expect(library).toHaveAttribute('data-view', 'player');
+  const dialogue = library.locator('[data-learn-dialogue]');
+  await expect(dialogue).toBeVisible();
+  await expect(dialogue.locator('[data-character]')).toHaveCount(2);
+  await expect(dialogue.getByRole('tab')).toHaveCount(3);
+  await dialogue.getByRole('tab').nth(2).click();
+  await expect(dialogue.getByRole('tab').nth(2)).toHaveAttribute('aria-selected', 'true');
+  await assertNoHorizontalOverflow(page);
+  await dialogue.getByRole('button', { name: '日本語を隠す' }).click();
+  await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  await library.getByRole('button', { name: 'カード一覧に戻る' }).click();
+  await expect(library).toHaveAttribute('data-view', 'gallery');
+  await assertNoHorizontalOverflow(page);
 });

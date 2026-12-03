@@ -1,0 +1,46 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Winter humidity and temperature: five guidelines</title><desc id="desc">Typical guidance: 40–60% indoor humidity, under 50% in poorly insulated homes in winter, about 20°C in living rooms, 18°C in kitchens, 17°C in bedrooms and no more than 5°C between rooms. Conditions vary by building.</desc>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef7f7"/><stop offset="1" stop-color="#e4edf5"/></linearGradient>
+ <linearGradient id="gauge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#508bb3"/><stop offset=".5" stop-color="#50b59e"/><stop offset="1" stop-color="#bbd5a5"/></linearGradient>
+ <filter id="sh"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#203f57" flood-opacity=".11"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/><rect x="18" y="18" width="1164" height="639" rx="25" fill="none" stroke="#bacfd5" stroke-width="2"/>
+<g font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif">
+ <text x="60" y="82" font-size="44" font-weight="800" fill="#1f4353">Winter conditions at home</text>
+ <text x="62" y="126" font-size="23" fill="#557381">Use a thermo-hygrometer to monitor conditions and help prevent mould and condensation.</text>
+ <g filter="url(#sh)"><rect x="48" y="165" width="445" height="431" rx="24" fill="#ffffff"/><rect x="520" y="165" width="310" height="198" rx="22" fill="#ffffff"/><rect x="844" y="165" width="310" height="198" rx="22" fill="#ffffff"/><rect x="520" y="378" width="310" height="218" rx="22" fill="#ffffff"/><rect x="844" y="378" width="310" height="218" rx="22" fill="#ffffff"/></g>
+ <text x="78" y="211" font-size="25" font-weight="800" fill="#244f5e">Indoor humidity</text>
+ <circle cx="272" cy="374" r="120" fill="#f6fbfc" stroke="#d6e5e9" stroke-width="21"/>
+ <circle cx="272" cy="374" r="120" fill="none" stroke="url(#gauge)" stroke-width="21" stroke-linecap="round" stroke-dasharray="376 760" transform="rotate(180 272 374)"/>
+ <circle cx="272" cy="374" r="91" fill="#fff" stroke="#e8f0f1" stroke-width="2"/>
+ <text x="272" y="360" font-size="57" font-weight="800" text-anchor="middle" fill="#287d87">40–60</text>
+ <text x="272" y="397" font-size="29" font-weight="700" text-anchor="middle" fill="#287d87">%</text>
+ <text x="272" y="423" font-size="16" text-anchor="middle" fill="#657a7e">Generally suitable</text>
+ <path d="M130 503 H412" stroke="#e2edef" stroke-width="2"/>
+ <text x="272" y="529" font-size="19" font-weight="700" text-anchor="middle" fill="#345566">Poor insulation in winter</text>
+ <text x="272" y="561" font-size="25" font-weight="800" text-anchor="middle" fill="#b17a34">Aim for under 50%</text>
+ <!-- room cards: color-coded thermometers -->
+ <rect x="542" y="187" width="68" height="68" rx="17" fill="#fff2e8"/>
+ <path d="M578 202 V239" stroke="#c67449" stroke-width="9" stroke-linecap="round"/><circle cx="578" cy="241" r="13" fill="#e5a06e" stroke="#c67449" stroke-width="4"/>
+ <text x="628" y="215" font-size="24" font-weight="700" fill="#586a6f">Living room</text>
+ <text x="628" y="268" font-size="41" font-weight="800" fill="#b9683a">20℃</text>
+ <text x="543" y="320" font-size="19" fill="#617782">Balance comfort and energy use</text>
+ <rect x="866" y="187" width="68" height="68" rx="17" fill="#f3efdf"/>
+ <path d="M901 202 V239" stroke="#a3844b" stroke-width="9" stroke-linecap="round"/><circle cx="901" cy="241" r="13" fill="#cfab67" stroke="#a3844b" stroke-width="4"/>
+ <text x="951" y="215" font-size="24" font-weight="700" fill="#586a6f">Kitchen</text>
+ <text x="951" y="268" font-size="41" font-weight="800" fill="#9b793c">18℃</text>
+ <text x="866" y="320" font-size="19" fill="#617782">Ventilate briefly after cooking</text>
+ <rect x="542" y="399" width="68" height="68" rx="17" fill="#e9f1f8"/>
+ <path d="M578 414 V452" stroke="#4a83a6" stroke-width="9" stroke-linecap="round"/><circle cx="578" cy="455" r="13" fill="#8db9d2" stroke="#4a83a6" stroke-width="4"/>
+ <text x="628" y="428" font-size="24" font-weight="700" fill="#586a6f">Bedroom</text>
+ <text x="628" y="483" font-size="41" font-weight="800" fill="#3d7b9f">17℃</text>
+ <text x="542" y="527" font-size="18" fill="#617782">Below 16–18°C</text><text x="542" y="552" font-size="18" fill="#617782">Avoid excessive cooling</text>
+ <rect x="866" y="399" width="68" height="68" rx="17" fill="#e8f2ec"/>
+ <path d="M877 457 L891 438 L903 447 L924 416" fill="none" stroke="#4d9876" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="951" y="428" font-size="24" font-weight="700" fill="#586a6f">Room-to-room gap</text>
+ <text x="951" y="483" font-size="41" font-weight="800" fill="#408569">Within 5°C</text>
+ <text x="866" y="527" font-size="18" fill="#617782">Limit cold air and moisture</text><text x="866" y="552" font-size="18" fill="#617782">from spreading between rooms</text>
+ <text x="59" y="640" font-size="17" fill="#56707a">Sources: German Environment Agency and consumer advice centres, checked in 2026. Suitability depends on insulation and the building.</text>
+</g>
+</svg>

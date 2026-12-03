@@ -33,11 +33,21 @@
     if (!ENDPOINT) return { ok: false, error: 'この機能は現在準備中です。' };
     var data = new FormData();
     data.append('action', action);
+    if (action === 'chat') {
+      data.append('locale', document.documentElement.lang === 'en' ? 'en' : 'ja');
+    }
     data.append('consent', 'yes');
     data.append('website', '');
     data.append('form_started_at', String(Math.min(pageStartedAt, Date.now() - 3000)));
     Object.keys(fields || {}).forEach(function (key) {
       var value = fields[key];
+      // The existing deployment also accepts fully qualified J-Connect citations.
+      if (action === 'chat' && key === 'sources' && Array.isArray(value) && document.documentElement.lang === 'en') {
+        value = value.map(function (source) {
+          return /^\/germany\/en\//.test(source.url)
+            ? Object.assign({}, source, {url: 'https://j-connect-global.com' + source.url}) : source;
+        });
+      }
       data.append(key, typeof value === 'string' ? value : JSON.stringify(value));
     });
     try {
@@ -60,7 +70,7 @@
         fetch('/assets/data/search-synonyms.json').then(function (r) { return r.ok ? r.json() : { groups: [] }; }).catch(function () { return { groups: [] }; })
       ]).then(function (res) {
         return {
-          items: (Array.isArray(res[0]) ? res[0] : []).filter(function (i) { return /^\/germany\/ja\/(living|learn-german|events)\/./.test(i.url || ''); }),
+          items: (Array.isArray(res[0]) ? res[0] : []).filter(function (i) { return /^\/germany\/(?:ja|en)\/(living|learn-german|events)\/./.test(i.url || ''); }),
           groups: ((res[1] && res[1].groups) || []).map(function (g) { return g.map(normalize); })
         };
       }).catch(function () { indexPromise = null; return { items: [], groups: [] }; });
@@ -82,6 +92,14 @@
   // ひらがなだけの切れ端（「いし」「しい」など）は無関係な語に当たりやすいので、同義語にあるものだけ使う。
   function termsFor(query, groups) {
     var q = normalize(query);
+    if (document.documentElement.lang === 'en' && /[ぁ-ヿ一-鿿]/.test(q)) {
+      var words = typeof Intl.Segmenter === 'function'
+        ? Array.from(new Intl.Segmenter('ja', {granularity: 'word'}).segment(q)).filter(part => part.isWordLike).map(part => part.segment)
+        : q.match(/[一-鿿]+|[ァ-ヿー]+|[a-z0-9]+/g) || [];
+      var phrases = (q.match(/[一-鿿]{3,}/g) || []).concat(groups.flat().filter(word => word.length >= 3 && q.includes(word)));
+      return Array.from(new Set(phrases.concat(words))).filter(word => word.length > 1 && !/^(?:ドイツ|注意|探す|確認|[ぁ-ゖー]+)$/.test(word))
+        .map((word, i) => ({w: word, tok: i, start: 0, end: word.length}));
+    }
     var known = {};
     (groups || []).forEach(function (g) { g.forEach(function (w) { known[w] = true; }); });
     var out = [];
@@ -112,14 +130,19 @@
     var docs = pool.map(function (item) {
       return {
         item: item,
-        title: normalize(item.title),
-        text: normalize([item.title, item.description, (item.tags || []).join(' '), (item.headings || []).join(' ')].join(' '))
+        title: normalize([item.title, item.jaTitle].filter(Boolean).join(' ')),
+        text: normalize([item.title, item.jaTitle, item.jaHeadings, item.description, (item.tags || []).join(' '), (item.headings || []).join(' ')].join(' '))
       };
     });
     var n = docs.length || 1;
     // 語ごとに「何本の記事に出てくるか」を数え、珍しい語ほど重く、どこにでも出る語（「ドイツ」など）は数えない
     terms.forEach(function (t) {
-      t.variants = variantsFor(t.w, data.groups);
+      // A full Japanese compound is more specific than a synonym of one of its parts.
+      if (document.documentElement.lang === 'en' && /[ぁ-ヿ一-鿿]/.test(t.w)) {
+        t.variants = [t.w, ...data.groups.filter(group => group.includes(t.w)).flat().filter(word => word !== t.w)];
+      } else {
+        t.variants = variantsFor(t.w, data.groups);
+      }
       var df = 0;
       docs.forEach(function (d) { if (t.variants.some(function (w) { return d.text.indexOf(w) !== -1; })) df++; });
       var idf = Math.log((n + 1) / (df + 1)) / Math.log(n + 1);
@@ -135,8 +158,10 @@
         var best = 0;
         t.variants.forEach(function (w, idx) {
           if (d.text.indexOf(w) === -1) return;
-          var s = (d.title.indexOf(w) !== -1 ? 10 : 4) * Math.min(w.length, 6) / 3;
+          var exactTag = idx === 0 && d.item.jaTitle && (d.item.tags || []).some(tag => normalize(tag) === w);
+          var s = (exactTag ? 24 : d.title.indexOf(w) !== -1 ? 10 : 4) * Math.min(w.length, 6) / 3;
           if (idx > 0) s *= 0.8;
+          if (d.item.jaTitle && idx > 0 && t.w.length >= 4 && /[ぁ-ゖ]/.test(t.w) && d.title.includes(w)) s *= 3;
           best = Math.max(best, s);
         });
         if (best) hits.push({ t: t, s: best * t.weight });
@@ -440,18 +465,39 @@
     return { reset: function () { history = []; log.textContent = ''; input.value = ''; status(box, '', ''); } };
   }
 
-  // ---------- ドイツ語の読み上げ（端末の音声合成を使う。追加費用なし） ----------
-  var ttsSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  // Conversation clips stay in this page's memory. Public study clips use the static catalogue.
+  var audio = window.JCGermanAudio;
+  var cloudEndpoint = window.JCGermanAudioEndpoint;
+  var sessionClips = new Map();
+  var ttsSupported = Boolean(audio && (audio.available() || audio.hasClips || cloudEndpoint));
+  async function conversationClip(text, signal) {
+    if (sessionClips.has(text)) return sessionClips.get(text);
+    var consent = document.getElementById('consent');
+    if (!consent || !consent.checked || !cloudEndpoint) throw new Error('Unavailable');
+    var body = new URLSearchParams({ mode: 'conversation', consent: 'yes', text: text });
+    var response = await fetch(cloudEndpoint, { method: 'POST', body: body, signal: signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' });
+    var result = await response.json();
+    if (!response.ok || !result.ok || !result.audio?.[0] || signal.aborted) throw new Error('Unavailable');
+    var source = 'data:audio/mpeg;base64,' + result.audio[0];
+    if (sessionClips.size >= 24) sessionClips.delete(sessionClips.keys().next().value);
+    sessionClips.set(text, source);
+    return source;
+  }
   function speak(text) {
     if (!ttsSupported || !text) return;
-    window.speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(text);
-    u.lang = 'de-DE';
-    u.rate = 0.92;
-    var voice = window.speechSynthesis.getVoices().filter(function (v) { return /^de(-|_|$)/i.test(v.lang); })[0];
-    if (voice) u.voice = voice;
-    window.speechSynthesis.speak(u);
+    audio.play(text, {
+      remote: cloudEndpoint ? conversationClip : null,
+      failed: function () {
+        var note = document.getElementById('cvVoiceNote');
+        if (note) note.textContent = '音声を再生できませんでした。';
+      }
+    });
   }
+  function clearSpeech() {
+    if (audio) audio.stop();
+    sessionClips.clear();
+  }
+  window.addEventListener('pagehide', clearSpeech);
   function speakButton(text) {
     var b = el('button', { type: 'button', class: 'jcai-speak jcai-noprint', 'aria-label': 'ドイツ語を再生', title: 'ドイツ語を再生' });
     b.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
@@ -502,6 +548,6 @@
     searchArticles: searchArticles, articleText: articleText, loadIndex: loadIndex,
     fileFields: fileFields, feedback: feedback, renderProse: renderProse,
     enterToSend: enterToSend, related: related, toolbar: toolbar, followUp: followUp,
-    speak: speak, speakButton: speakButton, ttsSupported: ttsSupported
+    speak: speak, clearSpeech: clearSpeech, speakButton: speakButton, ttsSupported: ttsSupported
   };
 })(window, document);

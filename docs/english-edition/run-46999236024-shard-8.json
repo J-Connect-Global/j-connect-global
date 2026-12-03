@@ -1,0 +1,100 @@
+{
+  "run": 46999236024,
+  "artifact": 15740057772,
+  "artifact_sha256": "5c2ff9259ee90c4d51177cb30059d9d0551b4699ecd13c95cc4ad340aecda5b0",
+  "source_main": "d7e42b9e7fbaace507897eaef5cc020e651b3315",
+  "pages": [
+    {
+      "key": "events/art-cologne-2026-guide",
+      "draft_sha256": "99635c19ec0ea5b8a673d0149a449cd71c395bf8d7b202fb51c10e25654b3f69",
+      "passages": 79,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/boot-duesseldorf-2027-guide",
+      "draft_sha256": "fa2504147d96e06e6837cdd96099aee8f1365b1bc70b443ebe989f4b4eeba321",
+      "passages": 105,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/columns/germany-autumn-forest-walk",
+      "draft_sha256": "f1feba8f0b23079d650d59c2c28939b8d3696d0779f3eb19db300a1dfbd45a64",
+      "passages": 68,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
+    },
+    {
+      "key": "events/munich-christmas-markets-2026-guide",
+      "draft_sha256": "f7c0678e678f16a561ade99f1db236d9cf29f2c5eedfecd007cbf8401a2b41f0",
+      "passages": 144,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/news/europe-protests-mofa-october-2026",
+      "draft_sha256": "175ac759ea53c39ac751a90e5d564cc8b5f50e71072aab33c316b550ced40ce9",
+      "passages": 160,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "learn-german/behoerde-anmeldung-phrases",
+      "draft_sha256": "bcf212db12d75bacec69d17c47d82fd1ab2ccd8a50b88be7f4569fd874d8e3f8",
+      "passages": 194,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "learn-german/german-news-reading-guide",
+      "draft_sha256": "d1466f17b60aef6bf9e615601aa47ead51d29addeb6ab1a4329afa97b6c4a5fd",
+      "passages": 70,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
+    },
+    {
+      "key": "learn-german/parenting-phrases",
+      "draft_sha256": "c3a792dfd26d84a2b27d25a94c466d08170a76903187c8ab979d8b5df03d5909",
+      "passages": 152,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/ees-etias-germany-japan-travel-2026",
+      "draft_sha256": "45e6369b778030e483047db6979860e827f6c8ae0cc83534533ad78640c6a1f5",
+      "passages": 123,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/germany-year-end-sale-shopping",
+      "draft_sha256": "709fc20c756f8651e5c041f42e79dec8e110569eaf01909dae0d8da2defd5c57",
+      "passages": 135,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/kenya-travel-guide",
+      "draft_sha256": "a18875b8648f99dbeb3665cecc4eee2a264dded8cb3d68b7d3b906a006ddd4ca",
+      "passages": 176,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/nrw-fruit-picking-guide",
+      "draft_sha256": "be4054288be568a45de574d97ff9aeffcdd4db95df9c86028ce1a3f04586516e",
+      "passages": 202,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/routes/health",
+      "draft_sha256": "60d32599c83c5e662327247b8c0aa88bb3e6b3f7bb7791344a2e416bbb1a2228",
+      "passages": 27,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Already reviewed against this source in manual-review-2026-12-03.json; retained the existing catalogue."
+    }
+  ]
+}

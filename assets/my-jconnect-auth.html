@@ -17,7 +17,9 @@ try {
   const consent = await client.rpc('my_jconnect_consent', {policy:POLICY});
   if (consent.error) throw consent.error;
   sessionStorage.removeItem(INTENT);
-  location.replace('/germany/ja/my/');
+  const lang = sessionStorage.getItem('jcr-sync-language') === 'en' ? 'en' : 'ja';
+  sessionStorage.removeItem('jcr-sync-language');
+  location.replace('/germany/' + lang + '/my/');
 } catch {
   if (client) await client.auth.signOut({scope:'local'}).catch(() => {});
   document.querySelector('[role=status]').textContent = 'ログインできませんでした。開始したブラウザでMy J-Connectに戻り、もう一度お試しください。';

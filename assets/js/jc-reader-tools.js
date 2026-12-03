@@ -4,6 +4,7 @@
   if (window.__jcReaderTools) return;
   window.__jcReaderTools = true;
   const MY_URL = '/germany/ja/my/';
+  const isEnglish = document.documentElement.lang === 'en';
   const store = await import('/assets/js/my-sync-store.js');
   const {SAVED: SAVED_KEY, TASKS: TASKS_KEY} = store;
   const CONSENT_KEY = 'jcChatWidgetConsent';
@@ -26,12 +27,15 @@
     try {
       const url = new URL(value, location.origin);
       if (url.origin !== location.origin && url.origin !== 'https://j-connect-global.com') return '';
-      if (!/^\/germany\/ja\/(living|events|learn-german)\/.+\/$/.test(url.pathname)) return '';
-      return url.pathname;
+      if (!/^\/germany\/(?:ja|en)\/(living|events|learn-german)\/.+\/$/.test(url.pathname)) return '';
+      return url.pathname.replace(/^(\/germany\/)en\//, '$1ja/');
     } catch { return ''; }
   }
   function savedPaths(paths = read(SAVED_KEY, [])) {
     return Array.isArray(paths) ? [...new Set(paths.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean))] : [];
+  }
+  function displayArticlePath(path) {
+    return isEnglish ? path.replace(/^\/germany\/ja\//, '/germany/en/') : path;
   }
   function notifyChanged() { window.dispatchEvent(new Event('jcr-personal-changed')); }
   function setSaved(path, keep) {
@@ -122,7 +126,7 @@
   function updateBookmark(control) {
     const kept = savedPaths().includes(control.dataset.jcrBookmark);
     const compact = control.classList.contains('jcr-bookmark-compact');
-    control.textContent = compact ? (kept ? BOOKMARKED : BOOKMARK) : (kept ? `${BOOKMARKED} 保存済み` : `${BOOKMARK} 記事を保存`);
+    control.textContent = compact ? (kept ? BOOKMARKED : BOOKMARK) : (kept ? BOOKMARKED + ' ' + '保存済み' : BOOKMARK + ' ' + '記事を保存');
     control.setAttribute('aria-pressed', String(kept));
     control.setAttribute('aria-label', kept ? '記事の保存を解除する' : '記事を保存する');
     control.title = kept ? '記事の保存を解除する' : 'My J-Connectに記事を保存';
@@ -146,7 +150,7 @@
     const info = node('div', { class: 'jcr-result-copy' });
     if (cited) info.append(node('span', { class: 'jcr-cited' }, '回答の根拠'));
     const path = localArticlePath(item.url);
-    info.append(node('a', { href: path, class: 'jcr-result-title' }, item.title));
+    info.append(node('a', { href: displayArticlePath(path), class: 'jcr-result-title' }, item.title));
     if (item.description) info.append(node('p', {}, item.description));
     const thumbnail = articleThumbnail(item);
     if (thumbnail) row.append(thumbnail);
@@ -159,10 +163,10 @@
     if (thumbnail) row.append(thumbnail);
     const info = node('div', { class: 'jcr-saved-copy' });
     if (item?.category) info.append(node('span', { class: 'jcr-saved-category' }, item.category));
-    info.append(node('a', { href: url }, articleTitle(item, url.split('/').filter(Boolean).pop())));
+    info.append(node('a', { href: displayArticlePath(url) }, articleTitle(item, url.split('/').filter(Boolean).pop())));
     row.append(info);
     const remove = button('削除', 'jcr-remove');
-    remove.setAttribute('aria-label', `${articleTitle(item, url)}の保存を解除`);
+    remove.setAttribute('aria-label', isEnglish ? `Remove ${articleTitle(item, url)} from saved articles` : `${articleTitle(item, url)}の保存を解除`);
     remove.addEventListener('click', () => onRemove(url));
     row.append(remove);
     return row;
@@ -189,7 +193,7 @@
     let index = new Map();
     function render() {
       const entries = savedPaths();
-      trigger.setAttribute('aria-label', `保存した記事を開く（${entries.length}件）`);
+      trigger.setAttribute('aria-label', isEnglish ? `Open saved articles (${entries.length})` : `保存した記事を開く（${entries.length}件）`);
       trigger.title = '保存した記事'; count.textContent = entries.length ? String(Math.min(entries.length, 99)) : ''; count.hidden = !entries.length;
       if (panel.hidden) return;
       list.replaceChildren();
@@ -239,7 +243,7 @@
       bubble.append(dismiss, node('strong', {}, 'こんにちは！ J-Connect AIです'), node('p', {}, 'ドイツ生活の疑問をなんでも聞いてください。'), ask);
       if ('speechSynthesis' in window && typeof SpeechSynthesisUtterance === 'function') {
         const voice = button('🔊 音声', 'jcr-greeting-voice'); voice.setAttribute('aria-label', 'AIの案内を音声で聞く');
-        voice.addEventListener('click', () => { const utterance = new SpeechSynthesisUtterance(message); utterance.lang = 'ja-JP'; window.speechSynthesis.cancel(); window.speechSynthesis.speak(utterance); });
+        voice.addEventListener('click', () => { const utterance = new SpeechSynthesisUtterance(message); utterance.lang = document.documentElement.lang; window.speechSynthesis.cancel(); window.speechSynthesis.speak(utterance); });
         bubble.append(voice);
       }
       launcher.addEventListener('click', hide, { once: true });
@@ -257,6 +261,7 @@
       const question = input.value.trim();
       if (question.length < 3) { input.focus(); return; }
       const ticket = ++generation;
+      const searchUrl = (isEnglish ? '/germany/en/search/#q=' : '/germany/ja/search/?q=') + encodeURIComponent(question);
       output.hidden = false;
       output.replaceChildren(node('p', { class: 'jcr-status' }, '関連する記事を探しています…'));
       submit.disabled = true;
@@ -267,13 +272,13 @@
         if (ticket !== generation) return;
         const aiBox = node('div', { class: 'jcr-ai-answer' });
         const list = node('div', { class: 'jcr-result-list' });
-        const heading = node('h3', {}, `関連する記事（${found.length}件）`);
+        const heading = node('h3', {}, isEnglish ? `Related articles (${found.length})` : `関連する記事（${found.length}件）`);
         function showResults(cited = []) {
           const preferred = new Set(cited.map(s => localArticlePath(s.url)));
           const ordered = [...found].sort((a, b) => Number(preferred.has(localArticlePath(b.url))) - Number(preferred.has(localArticlePath(a.url))));
           list.replaceChildren(...ordered.map(item => resultCard(item, preferred.has(localArticlePath(item.url)))));
         }
-        const fallback = node('a', { class: 'jcr-secondary', href: `/germany/ja/search/?q=${encodeURIComponent(question)}` }, '通常のサイト内検索で探す');
+        const fallback = node('a', { class: 'jcr-secondary', href: searchUrl }, '通常のサイト内検索で探す');
         output.replaceChildren(aiBox, heading, list, fallback);
         showResults();
         if (!found.length) { aiBox.append(node('p', {}, '関連する記事が見つかりませんでした。短い語句や別の表現で検索してください。')); return; }
@@ -281,15 +286,15 @@
           if (ticket !== generation) return;
           aiBox.replaceChildren(node('p', { class: 'jcr-status' }, 'AIが記事を横断して回答をまとめています…'));
           try {
-            const sources = await Promise.all(found.slice(0, 4).map(async item => ({ title: item.title, url: localArticlePath(item.url), text: await api.articleText(item.url, 6000) })));
+            const sources = await Promise.all(found.slice(0, 4).map(async item => ({ title: item.title, url: item.url, text: await api.articleText(item.url, 6000) })));
             if (ticket !== generation) return;
-            const answer = await askAI(`J-Connectの参考記事を根拠に、利用者の質問への簡潔な回答と、どの記事を読むべきかを示してください。質問：${question}`, sources);
+            const answer = await askAI(isEnglish ? `Give a concise answer in English using the supplied J-Connect articles. Tell the reader which articles to read. Question: ${question}` : `J-Connectの参考記事を根拠に、利用者の質問への簡潔な回答と、どの記事を読むべきかを示してください。質問：${question}`, sources);
             if (ticket !== generation) return;
             renderAnswer(aiBox, answer.answer, 'AIによる回答');
             showResults(Array.isArray(answer.sources) ? answer.sources : []);
           } catch (error) { if (ticket === generation) aiBox.replaceChildren(node('p', { class: 'jcr-status' }, error.message || 'AI回答を取得できませんでした。関連記事は下から確認できます。')); }
         });
-      } catch (error) { if (ticket === generation) output.replaceChildren(node('p', { class: 'jcr-status' }, error.message || '検索に失敗しました。'), node('a', { href: `/germany/ja/search/?q=${encodeURIComponent(question)}` }, '通常のサイト内検索を使う')); }
+      } catch (error) { if (ticket === generation) output.replaceChildren(node('p', { class: 'jcr-status' }, error.message || '検索に失敗しました。'), node('a', { href: searchUrl }, '通常のサイト内検索を使う')); }
       finally { if (ticket === generation) submit.disabled = false; }
     });
     section.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });
@@ -317,7 +322,8 @@
       window.addEventListener('storage', e => { if (e.key === TASKS_KEY) refresh(); });
       window.addEventListener('pageshow', refresh); refresh();
     }
-    initSelection(articleBody, { title, url });
+    // Keep saved-article identity shared between editions, but cite the page the reader is viewing.
+    initSelection(articleBody, { title, url: displayArticlePath(url) });
   }
   function initSelection(articleBody, article) {
     const launch = button('✦ AIで解説', 'jcr-selection-trigger');
@@ -369,7 +375,7 @@
       withConsent(answer, async () => {
         answer.replaceChildren(node('p', { class: 'jcr-status' }, '解説を作成しています…'));
         try {
-          const result = await askAI(`選択された表現「${selection.text}」を、この記事での文脈に沿って日本語で分かりやすく短く解説してください。ドイツ語の用語なら意味と使用場面も説明してください。`, [{ title: article.title, url: article.url, text: selection.context }]);
+          const result = await askAI(isEnglish ? `Briefly explain “${selection.text}” in English in the context of this article. For German terms, include the meaning and when they are used.` : `選択された表現「${selection.text}」を、この記事での文脈に沿って日本語で分かりやすく短く解説してください。ドイツ語の用語なら意味と使用場面も説明してください。`, [{ title: article.title, url: article.url, text: selection.context }]);
           if (dialog.isConnected) { renderAnswer(answer, result.answer, '解説'); reposition(); }
         } catch (error) { if (dialog.isConnected) answer.replaceChildren(node('p', { class: 'jcr-status' }, error.message || '解説できませんでした。')); }
       });
@@ -403,7 +409,7 @@
     function announce(text) { status.textContent = text; }
     function renderTasks() {
       const entries = tasks(); const completed = entries.filter(t => t.done).length;
-      page.querySelector('[data-jcr-progress-text]').textContent = `${entries.length}件中 ${completed}件完了`;
+      page.querySelector('[data-jcr-progress-text]').textContent = isEnglish ? `${completed} of ${entries.length} complete` : `${entries.length}件中 ${completed}件完了`;
       const progress = page.querySelector('[data-jcr-progress]'); progress.max = Math.max(1, entries.length); progress.value = completed;
       // A remote refresh must not replace an uncommitted input (including Japanese IME composition).
       const active = document.activeElement;
@@ -419,16 +425,16 @@
       visible.forEach(t => {
         const row = node('div', { class: `jcr-task${t.done ? ' jcr-task-done' : ''}` });
         row.dataset.taskId = t.id;
-        const done = node('input', { type: 'checkbox', 'aria-label': `${t.title}を完了` }); done.checked = t.done;
+        const done = node('input', { type: 'checkbox', 'aria-label': isEnglish ? `Mark ${t.title} complete` : `${t.title}を完了` }); done.checked = t.done;
         done.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { done: done.checked }))));
         const details = node('div', { class: 'jcr-task-details' });
         const name = node('input', { type: 'text', value: t.title, maxlength: '150', 'aria-label': 'タスク名を編集' });
         name.addEventListener('change', () => { const value = name.value.trim(); if (!value) { name.value = t.title; return; } announce(storageStatus(changeTask(t.id, { title: value }, false))); });
-        const date = node('input', { type: 'date', value: t.due, 'aria-label': `${t.title}の期限` });
+        const date = node('input', { type: 'date', value: t.due, 'aria-label': isEnglish ? `Due date for ${t.title}` : `${t.title}の期限` });
         date.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { due: date.value }, false))));
         details.append(name, date);
-        if (t.url) details.append(node('a', { href: t.url }, '関連する記事 ›'));
-        const remove = button('削除', 'jcr-remove'); remove.setAttribute('aria-label', `${t.title}を削除`);
+        if (t.url) details.append(node('a', { href: displayArticlePath(t.url) }, '関連する記事 ›'));
+        const remove = button('削除', 'jcr-remove'); remove.setAttribute('aria-label', isEnglish ? `Delete ${t.title}` : `${t.title}を削除`);
         remove.addEventListener('click', () => announce(storageStatus(setTasks(tasks().filter(item => item.id !== t.id)))));
         row.append(done, details, remove); taskList.append(row);
       });
@@ -436,7 +442,7 @@
     function renderSaved() {
       const entries = savedPaths();
       const category = savedCategory.value;
-      const categories = [...new Set(entries.map(url => index.get(url)?.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ja'));
+      const categories = [...new Set(entries.map(url => index.get(url)?.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, document.documentElement.lang));
       savedCategory.replaceChildren(node('option', { value: '' }, 'すべてのカテゴリ'), ...categories.map(value => node('option', { value }, value)));
       savedCategory.value = categories.includes(category) ? category : '';
       const words = savedSearch.value.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -445,9 +451,9 @@
         const text = [item?.title, item?.description, ...(item?.tags || []), url].join(' ').normalize('NFKC').toLowerCase();
         return (!savedCategory.value || item?.category === savedCategory.value) && words.every(word => text.includes(word));
       });
-      if (savedSort.value === 'title') matches.sort((a, b) => articleTitle(index.get(a), a).localeCompare(articleTitle(index.get(b), b), 'ja'));
+      if (savedSort.value === 'title') matches.sort((a, b) => articleTitle(index.get(a), a).localeCompare(articleTitle(index.get(b), b), document.documentElement.lang));
       else if (savedSort.value === 'recent') matches.reverse();
-      page.querySelector('[data-jcr-saved-count]').textContent = matches.length === entries.length ? `${entries.length}件` : `${matches.length} / ${entries.length}件`;
+      page.querySelector('[data-jcr-saved-count]').textContent = isEnglish ? `${matches.length} of ${entries.length}` : matches.length === entries.length ? `${entries.length}件` : `${matches.length} / ${entries.length}件`;
       savedList.replaceChildren();
       if (!entries.length) { savedList.append(node('p', { class: 'jcr-empty' }, 'お気に入りの記事を保存すると、ここから読み返せます。')); return; }
       if (!matches.length) { savedList.append(node('p', { class: 'jcr-empty' }, '条件に一致する保存記事はありません。')); return; }
@@ -506,7 +512,7 @@
   let active = false;
   try { active = !!store.owner(); } catch { /* Guest browsing with storage disabled. */ }
   if (my || active) {
-    if (my && 'serviceWorker' in navigator) navigator.serviceWorker.register('/germany/ja/my/offline.js').catch(() => {});
+    if (my && 'serviceWorker' in navigator) navigator.serviceWorker.register(MY_URL + 'offline.js').catch(() => {});
     import('/assets/js/my-sync.js').then(({start}) => start(() => ({
       saved: savedPaths(JSON.parse(localStorage.getItem(SAVED_KEY)) || []),
       tasks: tasks(JSON.parse(localStorage.getItem(TASKS_KEY)) || [])

@@ -1,4 +1,5 @@
 import { spawnSync } from "node:child_process";
+import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -14,6 +15,7 @@ const steps = [
   ["Article image sequence", "scripts/validate-article-images.mjs"],
   ["Content metadata policy", "scripts/test-content-metadata.mjs"],
   ["Learn German flashcard data", "scripts/test-learn-german-flashcards.mjs"],
+  ["German audio playback and budget", "scripts/test-german-audio.mjs"],
   ["News fetcher contract", "scripts/test-news-fetcher.mjs"],
   ["Deployment manifest contract", "scripts/test-deployment-manifest.mjs"],
   ["IndexNow submission", "scripts/test-indexnow.mjs"],
@@ -62,6 +64,9 @@ function run(command, args, label) {
 
 if (withBuild) run(process.execPath, ["scripts/build-site.mjs"], "Build generated site files");
 for (const [label, script, ...args] of steps) run(process.execPath, [script, ...args], label);
+if (JSON.parse(fs.readFileSync(path.join(rootDir, 'content/english-edition-release.json'), 'utf8')).enabled) {
+  run(process.execPath, ['scripts/build-english.mjs', '--check-coverage', '--site-dir', '_site'], 'Complete English edition route and illustration coverage');
+}
 if (withBrowser) {
   run(
     process.execPath,

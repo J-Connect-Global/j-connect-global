@@ -4,14 +4,16 @@ id: "C020"
 content_type: "column"
 category: "季節・文化"
 title: "クリスマスマーケットのグリューワインとは？｜EUの法律で決まった「定義」と、ラベルに材料が書かれない理由"
-summary: "クリスマスマーケットの屋台で湯気を立てるグリューワイン（Glühwein）。実はEUの規則で、材料やアルコール度数が決まっています。シナモンやクローブで香りをつけること、アルコール7%以上、水を加えてはいけないこと、2026年の改正でロゼも使えるようになったこと、材料表示がない理由、子ども向けの飲み物の選び方までを紹介します。"
+summary: "グリューワインのアルコール度数は7%以上。2026年改正後のロゼの表示、瓶の原材料をラベルやQRコードで確認する方法、旧在庫の例外、子ども向けの飲み物を紹介します。"
 official_sources:
   - title: "EU規則 第251/2014号（香りをつけたワイン製品）"
     url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32014R0251"
   - title: "EU規則 第2026/471号（ワイン関連規則の改正）"
     url: "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32026R0471"
-  - title: "消費者センター（Lebensmittelklarheit）：グリューワインの材料表示"
-    url: "https://www.lebensmittelklarheit.de/informationen/erlaubt-kein-zutatenverzeichnis-bei-gluehwein"
+  - title: "EU規則 第251/2014号 第6a条（原材料・栄養表示）"
+    url: "https://eur-lex.europa.eu/eli/reg/2014/251/2023-12-08/eng"
+  - title: "EU規則 第2021/2117号 第5条第8項（従来品の経過措置）"
+    url: "https://eur-lex.europa.eu/eli/reg/2021/2117/2021-12-06/eng"
   - title: "消費者センター（Lebensmittelklarheit）：グリューワインの材料と表示の調査"
     url: "https://www.lebensmittelklarheit.de/news/zutaten-bei-gluehwein-der-kennzeichnung-hapert-es-noch"
   - title: "消費者センター：食品に隠れたアルコール"
@@ -27,8 +29,8 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-11-30"
-last_verified: "2026-10-29"
+updated_at: "2026-12-03"
+last_verified: "2026-12-03"
 canonical_url: "/germany/ja/events/columns/gluehwein-christmas-market-guide/"
 official_url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32014R0251"
 image: "/assets/img/events/gluehwein-christmas-market-guide.webp"
@@ -49,7 +51,7 @@ image_credit: "Wikimedia Commons / Basotxerri / CC BY-SA 4.0"
 
 規則によると、グリューワインは次のような飲み物です。
 
-- **ワインだけから作る**：材料のワインは、赤ワインか白ワインだけ。
+- **ワインだけから作る**：赤・白・ロゼのワイン、またはその組み合わせをベースにする。
 - **主な香りはシナモンとクローブ**：主にシナモン、クローブ（丁子）、またはその両方で香りをつける。
 - **アルコールは7%以上**：実際のアルコール度数が7%以上あること。
 - **水を加えてはいけない**：規則で認められたわずかな例外を除き、水で薄めることは禁止。
@@ -58,7 +60,7 @@ image_credit: "Wikimedia Commons / Basotxerri / CC BY-SA 4.0"
 
 ### 2026年の改正で、ロゼもOKに
 
-2026年2月には、ワインに関するEUの規則がまとめて改正されました（EU規則 第2026/471号、2026年3月18日発効）。この改正で、グリューワインの定義が見直され、赤・白に加えて**ロゼワイン**や、これらを組み合わせたワインからも作れるようになりました。ロゼを使った場合は、そのことをラベルに書く必要があります（[EU規則 第2026/471号](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32026R0471)）。
+2026年2月に成立した改正（EU規則 第2026/471号、3月18日発効）で、赤・白に加えて**ロゼワイン**や、これらを組み合わせたワインからも作れるようになりました。白だけなら「weiß」、ロゼだけなら「rosé」を販売名に加えます。異なる色のワインを混ぜた製品には「rosé」と表示できません（[EU規則 第2026/471号](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32026R0471)）。
 
 同じ改正では、アルコールを抜いたワインを使った製品の名前についてのルールも整えられています。新しい表示のルールの一部は、段階的に適用される予定です（[EU規則 第2026/471号](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32026R0471)）。
 
@@ -71,7 +73,7 @@ EUの表示ルールを、注文前に1分で確認
 - **02. 香りづけ** — 主にシナモン、クローブを使用 ／ どちらか一方、または両方
 - **03. アルコール度数** — 実際のアルコール分が 7%以上 ／ ジュース主体の飲料とは区別される
 - **04. 水を加えない** — 原則として加水は不可 ／ 規則が認める限定的な例外は除く
-- **ラベルの注意** — 白ワイン・ロゼの場合は、その種類を名前や表示で示す
+- **ラベルの注意** — 白だけなら「weiß」、ロゼだけなら「rosé」。異なる色のワインの混合品に「rosé」は使えません。
 
 出典：EU規則 251/2014 附属書II、EU規則 2026/471｜J-Connect Global 編集図解
 
@@ -82,7 +84,9 @@ EUの表示ルールを、注文前に1分で確認
 
 スーパーでグリューワインのボトルを手に取ると、ジュースやお菓子と違って、材料の一覧（原材料名）が書かれていないことに気づくかもしれません。
 
-消費者センターによると、これはEUの食品表示の規則で、アルコール度数が1.2%を超える飲み物（ビールを除く）は、材料の一覧を書かなくてもよいとされているためです（[Lebensmittelklarheit：グリューワインの材料表示](https://www.lebensmittelklarheit.de/informationen/erlaubt-kein-zutatenverzeichnis-bei-gluehwein)）。ブレーメンの消費者センターが調べた12本のグリューワインのうち、材料の一覧が書かれていたのは2本だけでした（[Lebensmittelklarheit：調査](https://www.lebensmittelklarheit.de/news/zutaten-bei-gluehwein-der-kennzeichnung-hapert-es-noch)）。
+ブドウ酒をベースにした瓶入りグリューワインは、2023年12月8日から原材料と栄養の情報提供が義務です。原材料一覧と栄養成分の詳しい内訳は、包装に示したQRコードなどで提供することもできます。エネルギー量と、亜硫酸塩など表示対象のアレルゲンは包装自体に記載します。売り場では瓶の裏を見て、原材料一覧が印刷されていなければQRコードなどの案内を探してください（[EU規則 第251/2014号 第6a条](https://eur-lex.europa.eu/eli/reg/2014/251/2023-12-08/eng)）。
+
+2023年12月8日より前に製造され、従来の表示要件を満たす製品は、在庫がなくなるまで販売できます。「アルコール1.2%超なら原材料表示は不要」という一般論を、新しく製造したブドウ酒ベースのグリューワインに当てはめることはできません（[EU規則 第2021/2117号の経過措置](https://eur-lex.europa.eu/eli/reg/2021/2117/2021-12-06/eng)）。
 
 ### 意外と多い砂糖
 
@@ -101,7 +105,7 @@ EUの表示ルールを、注文前に1分で確認
 
 材料表示・糖分・子ども向け飲料を分けて考える
 
-- **材料表示** — 表示の例外 ／ アルコール1.2%超（ビール以外）は ／ 材料一覧の義務に例外がある ／ 調査例：12本中2本だけ表示
+- **材料表示** — 瓶または包装上のQRコードなどで原材料を確認。エネルギー量と表示対象アレルゲンは包装に記載。旧在庫には経過措置あり。
 - **糖分 · 調査例** — 7.5–9.5 g ／ 100 mLあたりの糖分 ／ 200 mLなら約15–19 g相当 ／ 商品によって数値は異なる
 - **子ども向け** — 0.0% ／ アルコール分ゼロを表示で確認 ／ 「alkoholfrei」は微量を含む場合あり ／ キンダープンシュも選択肢
 
@@ -121,12 +125,13 @@ EUの表示ルールを、注文前に1分で確認
 
 ![冬の温かい飲み物に使われる赤いマグカップの一例](/assets/images/events/winter-red-mug-example-editorial-photo.webp "冬の温かい飲み物に使われる赤いマグカップの一例（撮影：J-Connect編集部）")
 
-## 参考情報（2026年10月29日参照）
+## 参考情報（2026年12月3日参照）
 
 - [EU規則 第251/2014号（香りをつけたワイン製品）](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32014R0251)
 - [EU規則 第2026/471号（ワイン関連規則の改正）](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32026R0471)
 - [EU法の要約：香りをつけたワイン製品](https://eur-lex.europa.eu/DE/legal-content/summary/aromatised-wine-products.html)
-- [Lebensmittelklarheit：グリューワインに材料の一覧がない理由](https://www.lebensmittelklarheit.de/informationen/erlaubt-kein-zutatenverzeichnis-bei-gluehwein)
+- [EU規則 第251/2014号 第6a条（原材料・栄養表示）](https://eur-lex.europa.eu/eli/reg/2014/251/2023-12-08/eng)
+- [EU規則 第2021/2117号 第5条第8項（従来品の経過措置）](https://eur-lex.europa.eu/eli/reg/2021/2117/2021-12-06/eng)
 - [Lebensmittelklarheit：グリューワインの材料と表示の調査](https://www.lebensmittelklarheit.de/news/zutaten-bei-gluehwein-der-kennzeichnung-hapert-es-noch)
 - [消費者センター：食品に隠れたアルコール](https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/alkohol-in-lebensmitteln-wie-erkenne-ich-versteckte-zutaten-59477)
 

@@ -1,0 +1,50 @@
+{
+  "run": 46999236024,
+  "artifact": 15699579835,
+  "artifact_sha256": "88094f1ce6f1d4890d4bfe2acc1f9b3affa03ed30d5f1805868820dd6419a93e",
+  "source_main": "d7e42b9e7fbaace507897eaef5cc020e651b3315",
+  "pages": [
+    {
+      "key": "jobs/a",
+      "draft_sha256": "abf63a20d8fec9e4f1b77cd37a56fbec37ea29b1eac781840f03bdb0509e0718",
+      "passages": 27,
+      "status": "reviewed",
+      "notes": "Pre-existing manually edited catalogue from 69e21dcdc17cf7d93e40bc3a171608f3f30a760b; do not overwrite with the later machine draft. Included in the approved-route build and generated-detail checks."
+    },
+    {
+      "key": "learn-german/duolingo-german-guide",
+      "draft_sha256": "ee5e4a2f8d36f97864f0151c109da84ce91f76758b62cfbdb72dd592239fba48",
+      "passages": 69,
+      "status": "reviewed",
+      "reviewed_against_main": "dc9629c2a3a5a688f21a9c94f87317ae124f072f"
+    },
+    {
+      "key": "learn-german/zdf-listening-german-guide",
+      "draft_sha256": "5d07433ed788e61cef09622fd4ca19eef0b8b95509bbeae7603a1bcb5b7cafa8",
+      "passages": 72,
+      "status": "reviewed",
+      "reviewed_against_main": "dc9629c2a3a5a688f21a9c94f87317ae124f072f"
+    },
+    {
+      "key": "living/employment-contract-germany",
+      "draft_sha256": "1543592ef0a6c22aed6d78f4ec76226c443e9a478f0c75a99ecf26b16361e94e",
+      "passages": 211,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/rhine-river-relax-guide",
+      "draft_sha256": "757cffdff7dc8894581a86f8c5ea5811b4048dc8aea52330ade1b1a4d2288f3e",
+      "passages": 90,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/travel/area",
+      "draft_sha256": "21318547eeaaa6fe063e3420caf4599900ec28362c12dd20b184eb52142d0a63",
+      "passages": 211,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    }
+  ]
+}

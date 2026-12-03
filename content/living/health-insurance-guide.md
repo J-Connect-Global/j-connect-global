@@ -8,8 +8,8 @@ summary: "ドイツの健康保険を会社員・学生・家族など立場別�
 status: "published"
 published: true
 published_at: "2026-06-07"
-updated_at: "2026-11-06"
-last_verified: "2026-11-06"
+updated_at: "2026-12-03"
+last_verified: "2026-12-03"
 next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/health-insurance-guide/"
 image_url: "/assets/img/living/health-insurance-guide-cover-v2.webp"
@@ -18,6 +18,8 @@ related_articles: ["germany-first-30-days","anmeldung-guide","doctor-appointment
 official_sources:
   - title: "連邦保健省：公的医療保険の加入者・2026年の基準"
     url: "https://www.bundesgesundheitsministerium.de/gesetzlich-versicherte/seite"
+  - title: "ドイツ連邦政府：2027年の社会保険の基準額"
+    url: "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsbemessungsgrenzen-2027-2454638"
   - title: "連邦保健省：公的保険と民間保険の変更"
     url: "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv"
   - title: "AOK：保険証が未着の場合を含む代替証明の案内"
@@ -79,9 +81,9 @@ image_caption: "画像：J-Connect編集部。健康保険証を使う場面のA
 
 会社員の公的保険料は、基本保険料と保険者ごとの追加保険料を合わせ、原則として勤務先と本人が半分ずつ負担します。追加保険料は保険者ごとに違うため、同じ収入でも負担が完全に同じとは限りません。
 
-### 2027年の予定値
+### 2027年の基準値
 
-2027年は、加入義務の年収基準が**8万4,150ユーロ**に上がる予定です。2026年12月31日時点ですでに民間保険に入っていて加入義務がない人には、別に8万550ユーロの基準が設けられる予定です。少額雇用（ミニジョブ）の上限も、最低賃金の引き上げに合わせて月633ユーロになります。基準の数値は、2026年11月6日時点で閣議決定済み・連邦参議院の同意待ちです（[テクニカー保険組合の雇用主向け案内](https://www.tk.de/firmenkunden/versicherung/jahreswechsel/jw-beitraee-und-rechengroessen/sv-rechengroessen-2027-2227000)、[2027年1月からの変更点](/germany/ja/events/news/germany-january-2027-changes/)）。
+2027年は、加入義務の年収基準が**8万4,150ユーロ**に上がります。2026年12月31日時点ですでに民間保険に入っていて加入義務がないなど、経過措置の条件を満たす会社員には別に8万550ユーロの基準が適用されます。少額雇用（ミニジョブ）の上限も、最低賃金の引き上げに合わせて月633ユーロになります。2027年の社会保険の基準額については、2026年11月20日に連邦参議院が同意しました（[ドイツ連邦政府：2027年の社会保険の基準額](https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsbemessungsgrenzen-2027-2454638)、[テクニカー保険組合の雇用主向け案内](https://www.tk.de/firmenkunden/versicherung/jahreswechsel/jw-beitraee-und-rechengroessen/sv-rechengroessen-2027-2227000)、[2027年1月からの変更点](/germany/ja/events/news/germany-january-2027-changes/)）。
 
 ## 公的保険の保険料はどう決まるか
 
@@ -105,7 +107,7 @@ image_caption: "画像：J-Connect編集部。健康保険証を使う場面のA
 
 ### 配偶者と子ども
 
-公的保険では、国内に住み、収入などの条件を満たす配偶者、登録パートナー、子どもが、追加保険料なしの家族加入の対象になる場合があります。2026年の一般的な月収上限は565ユーロで、少額雇用には別の基準があります。この上限は社会保険の基準額の7分の1で、2027年は月590ユーロになる予定です（基準額の改定は連邦参議院の同意待ち）。
+公的保険では、国内に住み、収入などの条件を満たす配偶者、登録パートナー、子どもが、追加保険料なしの家族加入の対象になる場合があります。2026年の一般的な月収上限は565ユーロで、少額雇用には別の基準があります。この上限は社会保険の基準額の7分の1で、2027年は月590ユーロになります。
 
 家族加入は自動ではありません。配偶者の収入、婚姻関係、子どもの出生、他方の親の保険状況を届け出ます。片方の親が民間保険で高収入の場合など、子どもを無料で公的保険に含められないケースもあります。
 

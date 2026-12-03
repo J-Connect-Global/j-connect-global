@@ -49,6 +49,8 @@
   <link rel="stylesheet" href="/assets/css/social-share.css">
 
   <script src="/assets/js/cookie-consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
 <!-- LAYOUT:ja-header:start -->
@@ -60,6 +62,7 @@
       <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
+      <a class="edition-link" data-edition href="/germany/en/events/detail/" lang="en">English</a>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
         <summary class="header-category-trigger" aria-label="サイトメニュー">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -173,7 +176,7 @@
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
 <script src="/assets/js/events-fallback.js"></script>
-<script>
+<script data-english-localize>
 (function(){
   const detail = document.getElementById("eventDetail");
   const queryId = new URLSearchParams(location.search).get("id") || "";
@@ -184,12 +187,14 @@
   function normalizeEvent(row, index){ const title = getValue(row,"title","event_title","name"); const id = getValue(row,"event_id","id") || getValue(row,"slug","event_slug") || `event-${index + 1}`; return { id, slug:getValue(row,"slug","event_slug"), title, summary:getValue(row,"summary","description_short","description"), date:getValue(row,"event_date","date"), city:getValue(row,"city","area","region"), location:getValue(row,"location","venue","address"), category:getValue(row,"category","event_category"), tags:getValue(row,"tags"), body:getValue(row,"body","description","full_description"), access:getValue(row,"access_notes","access","transport"), official_url:getValue(row,"official_url","source_url","url"), published_at:getValue(row,"published_at","updated_at","event_date") }; }
   function findEvent(rows){ const wanted = clean(queryId).toLowerCase(); return rows.find(event => [event.id, event.slug].some(value => clean(value).toLowerCase() === wanted)); }
   function detailItem(label, value){ return value ? `<div class="jc-detail-item"><div class="jc-detail-label">${escapeHtml(label)}</div><div>${escapeHtml(value)}</div></div>` : ""; }
-  function renderEmpty(kind){ const title = kind === "missing" ? "イベントIDが指定されていません" : "イベントが見つかりませんでした"; const body = kind === "missing" ? "イベントカードまたはイベント一覧から詳細ページを開いてください。" : "指定されたIDのイベントを確認できませんでした。掲載が終了したか、URLが変更された可能性があります。"; detail.innerHTML = `<h1>${title}</h1><p>${body}</p><div class="jc-actions"><a class="jc-button is-primary" href="/germany/ja/events/">イベント一覧へ戻る</a></div>`; }
+  const eventListUrl = "/germany/ja/events/";
+  const eventListLabel = "イベント一覧へ戻る";
+  function renderEmpty(kind){ const title = kind === "missing" ? "イベントIDが指定されていません" : "イベントが見つかりませんでした"; const body = kind === "missing" ? "イベントカードまたはイベント一覧から詳細ページを開いてください。" : "指定されたIDのイベントを確認できませんでした。掲載が終了したか、URLが変更された可能性があります。"; detail.innerHTML = `<h1>${title}</h1><p>${body}</p><div class="jc-actions"><a class="jc-button is-primary" href="${eventListUrl}">${eventListLabel}</a></div>`; }
   function renderEvent(event){
     if (!event) { renderEmpty(queryId ? "notfound" : "missing"); return; }
     document.title = `${event.title || "イベント詳細"} | J-Connect Germany`;
     const tags = splitList(event.tags);
-    detail.innerHTML = `<div class="jc-chip-row">${tags.map(tag => `<span class="jc-chip">${escapeHtml(tag)}</span>`).join("")}</div><h1>${escapeHtml(event.title || "イベント詳細")}</h1><p class="jc-lead">${escapeHtml(event.summary || "イベント情報の詳細を確認してください。")}</p><div class="jc-detail-grid">${detailItem("日付", event.date)}${detailItem("都市", event.city)}${detailItem("場所", event.location)}${detailItem("カテゴリ", event.category)}${detailItem("公開日", event.published_at)}</div><section><h2>本文</h2><p>${escapeHtml(event.body || event.summary || "日付・場所・公式情報を確認してから参加してください。")}</p></section>${event.access ? `<section><h2>アクセスメモ</h2><p>${escapeHtml(event.access)}</p></section>` : ""}<section><h2>公式・参考リンク</h2><div class="jc-actions">${event.official_url ? `<a class="jc-button is-primary" href="${escapeHtml(event.official_url)}" target="_blank" rel="noopener noreferrer">公式情報を確認</a>` : ""}<a class="jc-button" href="/germany/ja/events/">イベント一覧へ戻る</a></div></section>`;
+    detail.innerHTML = `<div class="jc-chip-row">${tags.map(tag => `<span class="jc-chip">${escapeHtml(tag)}</span>`).join("")}</div><h1>${escapeHtml(event.title || "イベント詳細")}</h1><p class="jc-lead">${escapeHtml(event.summary || "イベント情報の詳細を確認してください。")}</p><div class="jc-detail-grid">${detailItem("日付", event.date)}${detailItem("都市", event.city)}${detailItem("場所", event.location)}${detailItem("カテゴリ", event.category)}${detailItem("公開日", event.published_at)}</div><section><h2>${"本文"}</h2><p>${escapeHtml(event.body || event.summary || "日付・場所・公式情報を確認してから参加してください。")}</p></section>${event.access ? `<section><h2>${"アクセスメモ"}</h2><p>${escapeHtml(event.access)}</p></section>` : ""}<section><h2>${"公式・参考リンク"}</h2><div class="jc-actions">${event.official_url ? `<a class="jc-button is-primary" href="${escapeHtml(event.official_url)}" target="_blank" rel="noopener noreferrer">${"公式情報を確認"}</a>` : ""}<a class="jc-button" href="${eventListUrl}">${eventListLabel}</a></div></section>`;
   }
   function loadEvent(){
     if (!queryId) { renderEmpty("missing"); return; }

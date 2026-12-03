@@ -1,5 +1,5 @@
-import {OWNER, owner, queued, snapshot, apply, accept, migrate, purge} from './my-sync-store.js';
-import {AUTH_KEY, CALLBACK, INTENT, POLICY, configuration, clientFor} from './my-sync-auth.js';
+import {OWNER, owner, queued, snapshot, apply, accept, migrate, purge} from '/assets/js/my-sync-store.js';
+import {AUTH_KEY, CALLBACK, INTENT, POLICY, configuration, clientFor} from '/assets/js/my-sync-auth.js';
 
 const changed = () => window.dispatchEvent(new Event('jcr-personal-changed'));
 export async function start(guestData) {
@@ -136,6 +136,7 @@ export async function start(guestData) {
     login.disabled = true;
     try {
       sessionStorage.setItem(INTENT, POLICY);
+      sessionStorage.setItem('jcr-sync-language', document.documentElement.lang === 'en' ? 'en' : 'ja');
       await connect();
       const {error} = await client.auth.signInWithOAuth({provider:'google', options:{redirectTo:location.origin + CALLBACK, queryParams:{prompt:'select_account'}}});
       if (error) throw error;

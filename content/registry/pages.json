@@ -469,6 +469,26 @@
     ]
   },
   {
+    "id": "page-learn-german-conversations",
+    "title": "ドイツ語 実践会話ライブラリ｜場面別の音声付き会話練習",
+    "url": "/germany/ja/learn-german/conversations/",
+    "type": "utility",
+    "pillar": "learn-german",
+    "status": "published",
+    "canonical_url": "/germany/ja/learn-german/conversations/",
+    "nav_visible": false,
+    "footer_visible": false,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "legacy": false,
+    "redirect_target": "",
+    "layout": "utility",
+    "hero_type": "utility",
+    "description": "病院、役所、買い物、職場など、ドイツでの生活に役立つ音声付きのドイツ語会話を場面・レベル別に探して練習できます。",
+    "lastmod": "2026-12-03",
+    "tags": ["ドイツ語", "会話", "リスニング", "音声", "フレーズ", "A1", "A2", "B1"]
+  },
+  {
     "id": "page-learn-german-flashcards",
     "title": "ドイツ語暗記カード A1・A2・B1・B2・C1・C2｜語彙と表現練習",
     "url": "/germany/ja/learn-german/flashcards/",

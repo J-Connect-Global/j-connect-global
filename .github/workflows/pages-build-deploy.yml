@@ -8,6 +8,15 @@ on:
         required: true
         type: string
 
+      migration_limit:
+        description: Character allowance for historical advanced cards
+        type: number
+        default: 0
+
+    secrets:
+      GERMAN_AUDIO_EDITORIAL_TOKEN:
+        required: true
+
 permissions: {}
 
 # This fixed repository-wide group is shared by every caller. Deployments run
@@ -19,9 +28,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 120
     permissions:
-      contents: read
+      contents: write
       pages: write
 
     steps:
@@ -58,6 +67,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+
+      - name: Install pinned static-site build dependencies
+        run: npm ci --omit=dev --ignore-scripts
 
       - name: Verify generated site files are committed
         run: |
@@ -226,6 +238,63 @@ jobs:
             }
           }
           NODE
+
+      - name: Prepare persistent German audio store
+        shell: bash
+        run: |
+          set -eu
+          git fetch --no-tags --depth=1 origin ba0b8f29abed1f0bd99ff508779990b1c3704270
+          if git ls-remote --exit-code origin refs/heads/german-audio-store > /dev/null; then
+            git fetch --no-tags --depth=1 origin refs/heads/german-audio-store
+            git worktree add --detach "$RUNNER_TEMP/german-audio-store" FETCH_HEAD
+          else
+            code=$?
+            test "$code" -eq 2
+            git worktree add --orphan -b german-audio-store "$RUNNER_TEMP/german-audio-store"
+          fi
+
+      - name: Generate missing German audio
+        env:
+          GERMAN_AUDIO_ENDPOINT: ${{ vars.GERMAN_AUDIO_ENDPOINT }}
+          GERMAN_AUDIO_EDITORIAL_TOKEN: ${{ secrets.GERMAN_AUDIO_EDITORIAL_TOKEN }}
+          MIGRATION_LIMIT: ${{ inputs.migration_limit }}
+        run: |
+          python3 scripts/german-audio.py generate --store "$RUNNER_TEMP/german-audio-store" --checkpoint --limit 1000000 --migration-limit "$MIGRATION_LIMIT"
+
+      - name: Keep completed clips for the next run
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          store="$RUNNER_TEMP/german-audio-store"
+          if ! test -f "$store/.git"; then exit 0; fi
+          git -C "$store" add -A
+          if ! git -C "$store" diff --cached --quiet; then
+            git -C "$store" -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Store generated German study audio"
+            git -C "$store" push origin HEAD:refs/heads/german-audio-store
+          fi
+
+      - name: Ensure the MP3 decoder is available
+        run: |
+          if ! command -v ffmpeg > /dev/null; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install --no-install-recommends ffmpeg
+          fi
+
+      - name: Verify all required clips and package their catalogue
+        env:
+          GERMAN_AUDIO_ENDPOINT: ${{ vars.GERMAN_AUDIO_ENDPOINT }}
+        run: python3 scripts/german-audio.py publish --store "$RUNNER_TEMP/german-audio-store"
+
+      - name: Record fully verified migration
+        shell: bash
+        run: |
+          store="$RUNNER_TEMP/german-audio-store"
+          if [[ ! -e "$store/.advanced-migration-complete" ]] && python3 scripts/german-audio.py plan --store "$store" | tail -1 | jq -e '.missing == 0' > /dev/null; then
+            touch "$store/.advanced-migration-complete"
+            git -C "$store" add .advanced-migration-complete
+            git -C "$store" -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Require full coverage of advanced German audio"
+            git -C "$store" push origin HEAD:refs/heads/german-audio-store
+          fi
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

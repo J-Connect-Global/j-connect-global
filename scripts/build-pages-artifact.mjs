@@ -1,7 +1,9 @@
-import { cp, mkdir, readdir, rm, writeFile } from "node:fs/promises";
+import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { buildEnglishDetails } from "./build-english.mjs";
+import { publishEnglishEdition } from "./english-edition-release.mjs";
 import { generatePublicDetails } from "./generate-public-details.mjs";
 
 import { checkEditorialLanguage } from "./validate-editorial-language.mjs";
@@ -69,6 +71,9 @@ export async function buildPagesArtifact({
   await writeDeploymentManifest(resolvedSite, { commitSha: resolvedCommitSha, now });
 
   const generated = await generatePublicDetails({ siteDir: resolvedSite, now });
+  buildEnglishDetails(resolvedSite, generated.outputPaths);
+  const englishRelease = JSON.parse(await readFile(path.join(rootDir, 'content/english-edition-release.json'), 'utf8'));
+  publishEnglishEdition({ siteDir: resolvedSite, catalogDir: path.join(rootDir, 'content/english'), enabled: englishRelease.enabled });
   await checkEditorialLanguage(path.join(rootDir, "content"));
   await checkEditorialLanguage(resolvedSite);
   return { siteDir: resolvedSite, commitSha: resolvedCommitSha, ...generated };

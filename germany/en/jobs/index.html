@@ -1,0 +1,1985 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script data-jconnect-theme-init="">
+  (function () {
+    try {
+      var saved = localStorage.getItem('jconnect-theme');
+      var theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.style.colorScheme = 'light';
+    }
+  })();
+  </script>
+<script src="/assets/js/site-identity.js"></script>
+<script src="/assets/js/list-views.js"></script>
+<title>Jobs in Germany for Japanese speakers | J-Connect Germany</title>
+  <meta name="description" content="Explore jobs, career changes and part-time work in Germany for Japanese speakers. Compare working arrangements, language requirements and visa support.">
+  <meta name="theme-color" content="#f4f8fc">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://j-connect-global.com/germany/en/jobs/">
+  <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/jobs/">
+  <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/jobs/">
+  <meta property="og:title" content="Jobs in Germany for Japanese speakers | J-Connect Germany">
+  <meta property="og:description" content="Explore jobs, career changes and part-time work in Germany for Japanese speakers. Compare working arrangements, language requirements and visa support.">
+  <meta property="og:url" content="https://j-connect-global.com/germany/en/jobs/">
+  <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Connect Germany">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jobs in Germany for Japanese speakers | J-Connect Germany">
+  <meta name="twitter:description" content="Explore jobs, career changes and part-time work in Germany for Japanese speakers. Compare working arrangements, language requirements and visa support.">
+  <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
+
+<link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+<link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">
+<link rel="stylesheet" href="/assets/css/listing-pages.css">
+<style>
+  .jobs-listings-shell{
+    width:min(var(--listing-max), calc(100% - 32px));
+    margin:0 auto 12px;
+  }
+
+  .jobs-anchor{
+    scroll-margin-top:110px;
+  }
+
+  .jobs-hero-box{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 240px;
+    gap:16px;
+    align-items:center;
+  }
+
+  .jobs-hero-main{
+    min-width:0;
+  }
+
+  .jobs-hero-actions{
+    display:grid;
+    gap:8px;
+    align-self:center;
+  }
+
+  .jobs-hero-link{
+    border:1px solid var(--listing-line);
+    border-radius:8px;
+    background:#fff;
+    color:var(--listing-navy);
+    padding:10px 12px;
+    font-size:13px;
+    line-height:1.35;
+    font-weight:900;
+    box-shadow:0 8px 18px rgba(30,58,95,.08);
+  }
+
+  .jobs-hero-link:hover{
+    border-color:var(--listing-line-strong);
+    background:var(--listing-soft);
+  }
+
+  .jobs-pilot-note{
+    display:grid;
+    gap:4px;
+    border-left:3px solid var(--listing-line-strong);
+    color:var(--listing-muted);
+    padding:8px 0 8px 10px;
+    font-size:12px;
+    line-height:1.55;
+  }
+
+  .jobs-pilot-note strong{
+    color:var(--listing-ink);
+    font-size:12px;
+  }
+
+  .jobs-pilot-note a{
+    color:var(--listing-navy);
+    font-weight:800;
+    text-decoration:underline;
+    text-underline-offset:2px;
+  }
+
+  .jobs-filter-select{
+    width:100%;
+    min-height:38px;
+    border:1px solid var(--listing-line);
+    border-radius:7px;
+    background:var(--color-input-bg, #fff);
+    color:var(--color-input-text, #24313d);
+    padding:0 10px;
+    font:inherit;
+    font-size:13px;
+    font-weight:800;
+  }
+
+  .jobs-results-controls{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+    align-items:center;
+    gap:6px;
+  }
+
+  .jobs-results-controls[hidden]{
+    display:none !important;
+  }
+
+  .jobs-result-control{
+    min-height:32px;
+    border:1px solid var(--listing-line);
+    border-radius:999px;
+    background:var(--color-button-bg, #fff);
+    color:var(--color-button-text, var(--listing-navy));
+    padding:0 10px;
+    font-size:12px;
+    line-height:1;
+    font-weight:900;
+    white-space:nowrap;
+    cursor:pointer;
+  }
+
+  .jobs-result-control.active{
+    border-color:var(--listing-navy);
+    background:var(--listing-navy);
+    color:#fff;
+  }
+
+  #job-listings .layout{
+    width:100%;
+    margin:0;
+  }
+
+  #job-listings .layout.jobs-empty-mode{
+    grid-template-columns:minmax(0, 1fr);
+  }
+
+  #job-listings .layout.jobs-empty-mode .content{
+    max-width:760px;
+    margin:0 auto;
+  }
+
+  .jobs-data-updated{
+    margin:8px 0 0;
+    color:var(--listing-muted);
+    font-size:12px;
+    line-height:1.5;
+  }
+
+  .jobs-list-loading{
+    grid-column:1 / -1;
+    padding:28px;
+    border:1px solid var(--line);
+    border-radius:16px;
+    background:var(--surface-card-bg,#fff);
+    color:var(--color-text-muted,#526170);
+    font-weight:800;
+    text-align:center;
+  }
+
+  #job-listings .content{
+    scroll-margin-top:110px;
+  }
+
+  #job-listings .jobs-card{
+    overflow:hidden;
+  }
+
+  #job-listings .jobs-card .job-card-body{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(220px,.5fr) auto;
+    grid-template-areas:
+      "main meta actions";
+    align-items:center;
+    gap:8px 12px;
+    padding:12px 48px 12px 12px;
+  }
+
+  #job-listings .jobs-card .job-main{
+    grid-area:main;
+  }
+
+  #job-listings .jobs-card .job-side{
+    grid-area:meta;
+  }
+
+  #job-listings .jobs-card .job-card-actions{
+    grid-area:actions;
+    justify-content:flex-end;
+    align-items:center;
+    gap:6px;
+  }
+
+  #job-listings .jobs-card-title{
+    margin:0;
+    color:var(--listing-ink);
+    font-size:18px;
+    line-height:1.3;
+    font-weight:900;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+    word-break:normal;
+    overflow-wrap:break-word;
+  }
+
+  #job-listings .jobs-card-company{
+    margin-top:4px;
+    color:var(--listing-navy);
+    font-size:13px;
+    line-height:1.45;
+    font-weight:900;
+    word-break:normal;
+    overflow-wrap:break-word;
+  }
+
+  #job-listings .jobs-card-summary{
+    margin:6px 0 0;
+    color:var(--listing-muted);
+    font-size:13px;
+    line-height:1.55;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+  }
+
+  #job-listings .jobs-card-meta{
+    display:grid;
+    gap:5px;
+  }
+
+  #job-listings .jobs-card-meta-item{
+    display:grid;
+    grid-template-columns:64px minmax(0,1fr);
+    gap:7px;
+    color:var(--listing-ink);
+    font-size:12px;
+    line-height:1.4;
+  }
+
+  #job-listings .jobs-card-meta-label{
+    color:var(--listing-muted);
+    font-weight:900;
+  }
+
+  #job-listings .jobs-card-meta-value{
+    min-width:0;
+    font-weight:800;
+    word-break:normal;
+    overflow-wrap:break-word;
+  }
+
+  #job-listings .jobs-card-pill-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:5px;
+    margin-top:6px;
+  }
+
+  #job-listings .jobs-card-date{
+    color:var(--listing-muted);
+    font-size:12px;
+    font-weight:800;
+    margin-top:2px;
+  }
+
+  #job-listings .jobs-card .card-action{
+    min-width:max-content;
+    white-space:nowrap;
+    padding:0 10px;
+  }
+
+  #job-listings .layout.grid-mode .cards{
+    grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  }
+
+  #job-listings .layout.grid-mode .jobs-card .job-card-body{
+    grid-template-columns:1fr;
+    grid-template-areas:
+      "main"
+      "meta"
+      "actions";
+    gap:8px;
+    padding:12px;
+  }
+
+  #job-listings .layout.grid-mode .jobs-card .job-main{
+    padding-right:34px;
+  }
+
+  #job-listings .layout.list-mode .jobs-card-summary{
+    -webkit-line-clamp:2;
+    line-clamp:2;
+  }
+
+  #job-listings .layout.grid-mode .jobs-card .job-card-actions{
+    justify-content:flex-start;
+  }
+
+  #job-listings .layout.grid-mode .jobs-card-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:5px;
+  }
+
+  #job-listings .layout.grid-mode .jobs-card-meta-item{
+    display:inline-flex;
+    width:auto;
+    max-width:100%;
+    grid-template-columns:none;
+    gap:4px;
+    align-items:center;
+    border:1px solid var(--listing-line);
+    border-radius:6px;
+    background:var(--color-chip-bg, #fff);
+    padding:4px 7px;
+  }
+
+  #job-listings .layout.grid-mode .jobs-card-meta-label::after{
+    content:":";
+  }
+
+  .jobs-detail-modal .listing-modal-dialog{
+    width:min(820px, calc(100vw - 32px));
+  }
+
+  .jobs-detail-apply-note{
+    border:1px solid var(--listing-line);
+    border-radius:8px;
+    background:var(--listing-soft);
+    color:var(--listing-ink);
+    padding:10px 12px;
+    font-size:13px;
+    line-height:1.6;
+    font-weight:800;
+  }
+
+  .jobs-detail-link-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:10px;
+  }
+
+  .jobs-detail-email{
+    margin:8px 0 0;
+    color:var(--listing-ink);
+    font-size:13px;
+    line-height:1.55;
+    font-weight:800;
+  }
+
+  .jobs-detail-modal .detail-sec ul{
+    list-style-position:outside;
+    padding-left:1.35em;
+    margin:8px 0 0;
+  }
+
+  .jobs-detail-modal .detail-sec li{
+    padding-left:.15em;
+    margin:4px 0;
+  }
+
+  @media (max-width:1100px){
+    .jobs-hero-box{
+      grid-template-columns:1fr;
+    }
+  }
+
+  @media (max-width:759px){
+    .jobs-listings-shell{
+      width:min(100% - 24px, var(--listing-max));
+    }
+
+    .jobs-hero-actions{
+      grid-template-columns:1fr;
+    }
+
+    .jobs-results-controls{
+      justify-content:flex-start;
+    }
+
+    #job-listings .jobs-card .job-card-body{
+      grid-template-columns:1fr;
+      grid-template-areas:
+        "main"
+        "meta"
+        "actions";
+      padding-right:48px;
+    }
+
+    #job-listings .jobs-card-meta-item{
+      grid-template-columns:5em minmax(0,1fr);
+      gap:8px;
+      font-size:13px;
+    }
+
+    .jobs-detail-modal .listing-modal-dialog{
+      width:calc(100vw - 20px);
+    }
+  }
+
+  @media (max-width:520px){
+    #job-listings .jobs-card .job-card-body,
+    #job-listings .layout.grid-mode .jobs-card .job-card-body{
+      padding:12px;
+      padding-top:44px;
+    }
+
+    #job-listings .jobs-card .job-card-actions{
+      justify-content:flex-start;
+      align-items:stretch;
+    }
+
+    #job-listings .jobs-card .card-action{
+      flex:1 1 108px;
+      min-width:108px;
+      white-space:nowrap;
+    }
+
+    #job-listings .layout.grid-mode .jobs-card .job-main{
+      padding-right:0;
+    }
+  }
+
+  :root[data-theme="dark"] .jobs-result-control{
+    border-color:var(--color-border, #263a52);
+    background:var(--color-button-bg, #122238);
+    color:var(--color-button-text, #dbeeff);
+  }
+
+  :root[data-theme="dark"] .jobs-result-control:hover,
+  :root[data-theme="dark"] .jobs-result-control:focus-visible{
+    border-color:rgba(103,183,255,.5);
+    background:rgba(103,183,255,.14);
+    color:var(--color-primary, #67b7ff);
+  }
+
+  :root[data-theme="dark"] .jobs-result-control.active{
+    border-color:var(--color-primary, #67b7ff);
+    background:var(--color-primary, #67b7ff);
+    color:#061321;
+  }
+
+  :root[data-theme="dark"] .jobs-hero-link,
+  :root[data-theme="dark"] #job-listings .card-action,
+  :root[data-theme="dark"] #job-listings .btn,
+  :root[data-theme="dark"] #job-listings .save-button{
+    border-color:var(--color-border, #263a52);
+    background:var(--button-on-dark-bg, #122238);
+    color:var(--button-on-dark-text, #dbeeff);
+  }
+
+  :root[data-theme="dark"] .jobs-hero-link:hover,
+  :root[data-theme="dark"] .jobs-hero-link:focus-visible,
+  :root[data-theme="dark"] #job-listings .card-action:hover,
+  :root[data-theme="dark"] #job-listings .card-action:focus-visible,
+  :root[data-theme="dark"] #job-listings .btn:hover,
+  :root[data-theme="dark"] #job-listings .btn:focus-visible,
+  :root[data-theme="dark"] #job-listings .save-button:hover,
+  :root[data-theme="dark"] #job-listings .save-button:focus-visible{
+    border-color:rgba(103,183,255,.5);
+    background:rgba(103,183,255,.14);
+    color:var(--color-primary, #67b7ff);
+  }
+
+  :root[data-theme="dark"] .jobs-pilot-note{
+    border-left-color:var(--color-primary, #67b7ff);
+    color:var(--color-text-muted, #a8bad0);
+  }
+
+  :root[data-theme="dark"] .jobs-pilot-note strong{
+    color:var(--color-text-strong, #f4f8ff);
+  }
+
+  :root[data-theme="dark"] .jobs-pilot-note a{
+    color:var(--color-primary, #67b7ff);
+  }
+
+  :root[data-theme="dark"] #job-listings .card-action.primary,
+  :root[data-theme="dark"] #job-listings .btn-primary,
+  :root[data-theme="dark"] #job-listings .save-button.saved,
+  :root[data-theme="dark"] #job-listings .save-button.inline.saved{
+    border-color:var(--color-primary, #67b7ff);
+    background:var(--color-primary, #67b7ff);
+    color:#061321;
+  }
+</style>
+
+<script>
+(function () {
+  var segments = location.pathname.split('/').filter(Boolean);
+  if (segments.length && /\.html$/i.test(segments[segments.length - 1])) segments.pop();
+
+  var localeIndex = -1;
+  for (var i = 0; i < segments.length; i++) {
+    if (segments[i] === 'ja' || segments[i] === 'de') { localeIndex = i; break; }
+  }
+
+  var depth = localeIndex >= 0 ? (segments.length - localeIndex) : Math.max(segments.length - 1, 0);
+  var prefix = depth === 0 ? './' : '../'.repeat(depth);
+
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = '/assets/css/cookie-consent.css';
+  document.head.appendChild(css);
+
+  var js = document.createElement('script');
+  js.src = '/assets/js/cookie-consent.js';
+  js.defer = true;
+  document.head.appendChild(js);
+})();
+</script>
+
+  <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"Jobs in Germany","description":"Explore jobs, career changes and part-time work in Germany for Japanese speakers. Compare working arrangements, language requirements and visa support.","inLanguage":"en","url":"https://j-connect-global.com/germany/en/jobs/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
+  <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://j-connect-global.com/germany/en/"},{"@type":"ListItem","position":2,"name":"Jobs in Germany","item":"https://j-connect-global.com/germany/en/jobs/"}]}</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer="" src="/assets/js/edition-link.js"></script>
+</head>
+
+<body>
+  <!-- LAYOUT:ja-header:start -->
+  <a class="jc-skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/germany/en/" aria-label="J-Connect Germany home">
+        <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
+        <span class="brand-region" lang="en">GERMANY</span>
+      </a>
+      <div class="header-actions">
+        <a class="edition-link" data-edition="" href="/germany/ja/jobs/" lang="ja">日本語</a>
+        <details class="header-category header-category-menu" aria-label="Browse categories">
+          <summary class="header-category-trigger" aria-label="Site menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          </summary>
+          <div class="category-dropdown">
+            <a href="/germany/en/">Home</a>
+            <a href="/germany/en/living/travel/">Travel &amp; weekend trips</a>
+            <a href="/germany/en/tools/">AI tools</a>
+            <a href="/germany/en/about/">About J-Connect</a>
+            <a href="/germany/en/community/">Community</a>
+            <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+            <a href="/germany/en/jobs/" class="active" aria-current="page">Work &amp; jobs</a>
+            <a href="/germany/en/events/">News &amp; events</a>
+            <a href="/germany/en/learn-german/">Learning German</a>
+          </div>
+        </details>
+        <form class="header-search" action="/germany/en/search/" method="get" role="search">
+          <label class="search-box" aria-label="Site search">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="11" cy="11" r="6.5"></circle>
+                <path d="M16 16l4.5 4.5"></path>
+              </svg>
+            </span>
+            <input type="search" name="q" aria-label="Site search" placeholder="Search J-Connect">
+          </label>
+          <button class="search-btn" type="submit" aria-label="Search">
+            <span class="search-btn-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="11" cy="11" r="6.5"></circle>
+                <path d="M16 16l4.5 4.5"></path>
+              </svg>
+            </span>
+          </button>
+        </form>
+        <button class="theme-toggle" type="button" data-theme-toggle="" aria-pressed="false" aria-label="Switch to dark mode">
+          <span class="theme-toggle-track" aria-hidden="true">
+            <span class="theme-toggle-icon theme-toggle-sun">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+              </svg>
+            </span>
+            <span class="theme-toggle-icon theme-toggle-moon">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M20.4 14.6A7.7 7.7 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z"></path>
+              </svg>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <div class="header-navigation">
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
+        <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+        <a href="/germany/en/living/travel/">Travel</a>
+        <a href="/germany/en/events/">News &amp; events</a>
+        <a href="/germany/en/learn-german/">Learn German</a>
+        <a href="/germany/en/community/">Community</a>
+        <a href="/germany/en/jobs/" class="active" aria-current="page">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <!-- LAYOUT:ja-header:end -->
+
+  <section class="hero jc-directory-hero">
+    <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-jobs-hero.webp" alt="People working in an office overlooking the city" width="1200" height="614" srcset="/assets/img/entry-heroes/entry-jobs-hero-480w.webp 480w, /assets/img/entry-heroes/entry-jobs-hero-768w.webp 768w, /assets/img/entry-heroes/entry-jobs-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI-generated illustration</figcaption></figure>
+      <div class="hero-box jc-directory-hero-box jobs-hero-box">
+      <div class="jobs-hero-main">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          JOBS
+        </div>
+        <div class="jc-directory-breadcrumb"><a href="/germany/en/jobs/">Work &amp; jobs</a><span>Job listings</span></div>
+        <h1>Jobs in Germany</h1>
+        <p>Find vacancies in Germany by location, employment type and language requirements.</p>
+      </div>
+      <div class="jobs-hero-actions" aria-label="Job search resources">
+        <a class="jobs-hero-link" href="/germany/en/jobs/guide/">Guide for jobseekers</a>
+        <a class="jobs-hero-link" href="/germany/en/jobs/posting/">Post a vacancy for free</a>
+        <div class="jobs-pilot-note">
+          <strong>Free job listings during the pilot</strong>
+          <span>Companies and recruiters can currently list vacancies free of charge.</span>
+          <a href="/germany/en/jobs/posting/#pilotNotice">Listing terms</a>
+          <a href="/germany/en/jobs/for-employers/">Hiring Japanese nationals: residence permits and procedures</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="jc-trust-notice" aria-labelledby="jobsTrustTitle">
+    <h2 id="jobsTrustTitle">Before you apply</h2>
+    <p>Verify the employer, contract type, salary, hours, visa support and application details using official sources. Avoid vacancies that ask for upfront fees or suspicious transfers. To flag a problem,  <a href="/germany/en/contact/">contact the editorial team</a>. J-Connect Germany cannot guarantee recruitment, an employment contract or a visa.</p>
+  </aside>
+
+  <div class="view-toggle-wrap jc-filter-row" id="jobsViewToggle">
+    <div class="view-toggle" role="group" aria-label="Change view">
+      <button id="listViewBtn" class="view-btn active" type="button" aria-pressed="true">Detailed list</button>
+      <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">Grid</button>
+      <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">Compact list</button>
+    </div>
+  </div>
+
+  <section class="jobs-anchor jobs-listings-shell" id="job-listings" aria-labelledby="jobListingsTitle">
+  <span class="jc-skip-target" id="main-content" tabindex="-1"></span>
+  <main class="layout jc-directory-layout list-mode" id="mainLayout">
+    <aside class="panel filters jc-control-panel jc-directory-sidebar" id="jobsFilters">
+      <div class="panel-title-row">
+        <h2 class="panel-title">Search filters</h2>
+        <button class="reset-btn" id="resetBtn" type="button">Reset</button>
+      </div>
+
+      <div class="field">
+        <label class="label" for="keywordInput">Keyword</label>
+        <input id="keywordInput" class="input" type="text" placeholder="Company, role, description or region">
+      </div>
+
+      <div class="field">
+        <div class="label">Region</div>
+        <div class="filter-chip-group jc-chip-group" id="regionChipGroup" role="group" aria-label="Filter by region"></div>
+      </div>
+
+      <div class="field" id="salaryFilterField" hidden="">
+        <label class="label" for="salaryRange">Annual pay</label>
+        <div class="salary-range">
+          <div class="salary-range-values">
+            <span id="salaryMinLabel">€10,000</span>
+            <span id="salaryMaxLabel">€100,000</span>
+          </div>
+          <input id="salaryRange" class="salary-range-input" type="range" min="0" max="90000" step="5000" value="0">
+          <div id="salaryCurrentLabel" class="salary-range-current">All</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="label" for="positionSelect">Occupation</label>
+        <select class="jobs-filter-select" id="positionSelect" aria-label="Filter by occupation">
+          <option value="">All</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <div class="label">Employment type</div>
+        <div class="filter-chip-group jc-chip-group" id="employmentChipGroup" role="group" aria-label="Filter by employment type"></div>
+      </div>
+
+      <div class="field" id="workStyleField">
+        <div class="label">Working arrangement</div>
+        <div class="filter-chip-group jc-chip-group" id="workStyleChipGroup" role="group" aria-label="Filter by working arrangement"></div>
+      </div>
+
+      <div class="field" id="jobLanguageField">
+        <div class="label">Language</div>
+        <div class="filter-chip-group jc-chip-group" id="jobLanguageChipGroup" role="group" aria-label="Filter by language"></div>
+      </div>
+
+      <div class="field">
+        <div class="label">Visa support</div>
+        <div class="filter-chip-group jc-chip-group" id="visaChipGroup" role="group" aria-label="Filter by visa support"></div>
+      </div>
+
+      <div class="field" id="categoryField">
+        <div class="label">Category</div>
+        <div class="filter-chip-group jc-chip-group" id="categoryChipGroup" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <div class="field" id="detailCategoryField">
+        <div class="label">Subcategory</div>
+        <div class="filter-chip-group jc-chip-group" id="detailCategoryChipGroup" role="group" aria-label="Filter by subcategory"></div>
+      </div>
+    </aside>
+
+    <section class="content jc-directory-results">
+      <div class="toolbar jc-results-toolbar">
+        <div>
+          <h2 class="results-title" id="jobListingsTitle">Job listings</h2>
+          <p class="results-sub">Search by location, employment type and language requirements.</p>
+          <p class="results-sub">Newest first uses the last modified date, then the update, publication or creation date, in that order.</p>
+          <div class="results-sub" id="resultsSummary" aria-live="polite"><!-- PUBLIC-SNAPSHOT:jobs-summary:start -->
+Showing 4 current listings.
+<!-- PUBLIC-SNAPSHOT:jobs-summary:end --></div>
+          <p class="jobs-data-updated" id="jobsDataUpdated"><!-- PUBLIC-SNAPSHOT:jobs-updated:start -->
+Data last updated: 16 November 2026
+<!-- PUBLIC-SNAPSHOT:jobs-updated:end --></p>
+          <noscript><p class="jobs-data-updated">All published vacancies are shown. Enable JavaScript to search, filter and save jobs.</p></noscript>
+        </div>
+        <div class="jobs-results-controls" id="jobsResultsControls" aria-label="Job listing display options">
+          <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">Saved</button>
+          <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">Newest first</button>
+          <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">Oldest first</button>
+        </div>
+      </div>
+
+      <div id="cards" class="cards jc-result-grid" aria-live="polite">
+        <!-- PUBLIC-SNAPSHOT:jobs-list:start -->
+        <article class="card job-card jobs-card jc-result-card active" data-id="a" data-public-snapshot-item="jobs">
+          <button class="save-button" type="button" data-save-id="a" aria-label="Save">☆</button>
+          <div class="job-card-body">
+            <div class="job-main">
+              <h3 class="job-title jobs-card-title jc-result-title">Accounting assistant (Japanese Desk)</h3>
+              <div class="jobs-card-company">Company A (sample vacancy)</div>
+              <p class="job-summary jobs-card-summary">Support Japanese corporate clients with accounting, month-end processing and document translation.</p>
+            </div>
+            <div class="job-side">
+              <div class="jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">Hamburg</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">Internship</span></div>
+
+
+
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">€41,000–48,000 (check the pay period in the listing)</span></div>
+              </div>
+              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">Internship</span></div>
+              <div class="jobs-card-date">Updated 12 July 2026</div>
+            </div>
+            <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/a/" data-detail-page-link="a">View details</a></div>
+          </div>
+        </article>
+        <article class="card job-card jobs-card jc-result-card" data-id="b" data-public-snapshot-item="jobs">
+          <button class="save-button" type="button" data-save-id="b" aria-label="Save">☆</button>
+          <div class="job-card-body">
+            <div class="job-main">
+              <h3 class="job-title jobs-card-title jc-result-title">Logistics operations coordinator</h3>
+              <div class="jobs-card-company">Company B (sample vacancy)</div>
+              <p class="job-summary jobs-card-summary">Manage warehousing and transport and support Japanese corporate customers.</p>
+            </div>
+            <div class="job-side">
+              <div class="jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">Düsseldorf</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">Permanent employment</span></div>
+
+
+
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">€48,000–60,000 (check the pay period in the listing)</span></div>
+              </div>
+              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">Permanent employment</span></div>
+              <div class="jobs-card-date">Updated 12 July 2026</div>
+            </div>
+            <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/b/" data-detail-page-link="b">View details</a></div>
+          </div>
+        </article>
+        <article class="card job-card jobs-card jc-result-card" data-id="c" data-public-snapshot-item="jobs">
+          <button class="save-button" type="button" data-save-id="c" aria-label="Save">☆</button>
+          <div class="job-card-body">
+            <div class="job-main">
+              <h3 class="job-title jobs-card-title jc-result-title">Support engineer</h3>
+              <div class="jobs-card-company">Company C (sample vacancy)</div>
+              <p class="job-summary jobs-card-summary">Provide IT support.</p>
+            </div>
+            <div class="job-side">
+              <div class="jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">Düsseldorf</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">Permanent employment</span></div>
+
+
+
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">€48,000–60,000 (check the pay period in the listing)</span></div>
+              </div>
+              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">Permanent employment</span></div>
+              <div class="jobs-card-date">Updated 12 July 2026</div>
+            </div>
+            <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/c/" data-detail-page-link="c">View details</a></div>
+          </div>
+        </article>
+        <article class="card job-card jobs-card jc-result-card" data-id="d" data-public-snapshot-item="jobs">
+          <button class="save-button" type="button" data-save-id="d" aria-label="Save">☆</button>
+          <div class="job-card-body">
+            <div class="job-main">
+              <h3 class="job-title jobs-card-title jc-result-title">Sales representative (food industry)</h3>
+              <div class="jobs-card-company">Company D (sample vacancy)</div>
+              <p class="job-summary jobs-card-summary">Sales in the food industry.</p>
+            </div>
+            <div class="job-side">
+              <div class="jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">Frankfurt</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">Permanent employment</span></div>
+
+
+
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">€50,000–65,000 (check the pay period in the listing)</span></div>
+              </div>
+              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">Permanent employment</span></div>
+              <div class="jobs-card-date">Updated 12 July 2026</div>
+            </div>
+            <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/d/" data-detail-page-link="d">View details</a></div>
+          </div>
+        </article>
+<!-- PUBLIC-SNAPSHOT:jobs-list:end -->
+      </div>
+      <div id="emptyBox" class="empty-box jc-empty-state" role="status" hidden=""></div>
+    </section>
+
+  </main>
+  </section>
+
+  <div class="listing-modal jobs-detail-modal" id="listingModal" hidden="">
+    <div class="listing-modal-backdrop" data-modal-close=""></div>
+    <article class="listing-modal-dialog" role="dialog" aria-modal="true" aria-label="Vacancy details">
+      <button class="listing-modal-close" id="listingModalClose" type="button" aria-label="Close">×</button>
+      <div class="listing-modal-content" id="listingModalContent"></div>
+    </article>
+  </div>
+
+  <!-- LAYOUT:ja-footer:start -->
+  <footer class="page-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+        <div class="footer-copy">
+          <div class="footer-title">J-CONNECT GERMANY</div>
+          <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
+          <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
+          <div class="footer-meta">© 2026 J-Connect Global</div>
+        </div>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <div class="footer-heading">Explore</div>
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/en/living/">Guides</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Categories</div>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+        <div class="footer-group">
+          <div class="footer-heading">Help &amp; information</div>
+          <a href="/germany/en/jobs/posting/">List a job</a>
+          <a href="/germany/en/contact/">contact us</a>
+          <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
+          <a href="/germany/en/terms/">Terms of use</a>
+          <a href="/germany/en/privacy/">Privacy</a>
+          <a href="/germany/en/impressum/">Legal notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- LAYOUT:ja-footer:end -->
+
+  <script src="/assets/js/common.js"></script>
+<script src="/assets/js/data-sources.js"></script>
+  <script src="/assets/js/jobs-shared.js"></script>
+  <script data-english-job-list="">const reviewedVacancies = {"a":{"会計アシスタント（Japanese Desk） | A社 (求人サンプル) | J-Connect Germany":"Accounting assistant, Japanese Desk | Company A (sample vacancy) | J-Connect Germany","日系クライアント向けの会計補助、月次処理サポート、文書翻訳を担当。":"Support Japanese corporate clients with accounting, month-end processing and document translation.","パンくず":"Breadcrumb","/ 求人詳細":"/ Job details","A社 (求人サンプル)":"Company A (sample vacancy)","会計アシスタント（Japanese Desk）":"Accounting assistant (Japanese Desk)","更新日 2026-07-11":"Updated 11 July 2026","勤務地:":"Location:","ハンブルク":"Hamburg","雇用形態:":"Employment type:","インターン":"Internship","給与:":"Pay:","給与額 41,000–48,000 EUR（支給期間は各求人で確認）":"€41,000–48,000 (check the pay period in the listing)","仕事内容":"Responsibilities","日系クライアント向けの会計サポート業務を担当。日々の仕訳入力、請求書処理、支払管理を行い、月次・年次決算業務の補助を実施。会計データのチェックやレポート作成を通じて正確な財務情報の提供を支援する。日本語と英語を用いた文書翻訳やクライアント対応も行い、円滑なコミュニケーションを確保。業務効率化のためのプロセス改善やツール導入にも関与する。":"Support the accounting team serving Japanese corporate clients. Enter journal entries, process invoices, manage payments and assist with month-end and year-end closing. Check accounting data and prepare reports to help the team provide accurate financial information. Translate documents and communicate with clients in Japanese and English. Help improve processes and introduce tools that make the team’s work more efficient.","応募条件":"Requirements","会計知識、日本語必須、Excelスキル":"Accounting knowledge and Excel skills. Japanese is required.","応募方法":"How to apply","メール":"Email","応募前の安全確認":"Before applying","雇用主の実在性、契約形態、給与、勤務時間、ビザ支援、応募先を公式情報で確認してください。前払い手数料、送金、暗証情報、公的IDの不要な提出を求める求人には応じないでください。":"Check the employer’s identity, contract type, pay, working hours, visa support and application address using official sources. Avoid vacancies that ask for upfront fees, money transfers, PINs or unnecessary copies of official identification.","J-Connect Germany は採用、雇用契約、給与、ビザ取得を保証しません。不審な求人や修正依頼は":"J-Connect Germany cannot guarantee recruitment, a contract, pay or a visa. To report a suspicious vacancy or request a correction, please ","からお知らせください。":".","と":" and ","も確認できます。":" are also available.","求人一覧へ戻る":"Back to job listings","求人を通報":"Report this vacancy"},"b":{"物流オペレーション担当 | B社 (求人サンプル) | J-Connect Germany":"Logistics operations coordinator | Company B (sample vacancy) | J-Connect Germany","倉庫・輸送管理、日系顧客対応。":"Warehouse and transport operations, with responsibility for Japanese corporate clients.","パンくず":"Breadcrumb","/ 求人詳細":"/ Job details","B社 (求人サンプル)":"Company B (sample vacancy)","物流オペレーション担当":"Logistics operations coordinator","更新日 2026-07-11":"Updated 11 July 2026","勤務地:":"Location:","デュッセルドルフ":"Düsseldorf","雇用形態:":"Employment type:","正社員":"Permanent position","給与:":"Pay:","給与額 48,000–60,000 EUR（支給期間は各求人で確認）":"€48,000–60,000 (check the pay period in the listing)","仕事内容":"Responsibilities","倉庫および輸送に関する物流オペレーションを担当。出荷管理、在庫管理、配送スケジュール調整を行い、効率的なサプライチェーン運営を実現。日系顧客とのコミュニケーションを通じてニーズを把握し、サービス品質向上に貢献。業務プロセスの見直しや改善提案も積極的に行う。":"Manage warehouse and transport operations, including dispatch, inventory and delivery schedules. Work with Japanese corporate clients to understand their needs and improve service. Review existing processes and recommend changes.","応募条件":"Requirements","物流経験、英語必須、SAP経験歓迎":"Logistics experience and English are required. SAP experience is welcome.","応募方法":"How to apply","メール":"Email","応募前の安全確認":"Before applying","雇用主の実在性、契約形態、給与、勤務時間、ビザ支援、応募先を公式情報で確認してください。前払い手数料、送金、暗証情報、公的IDの不要な提出を求める求人には応じないでください。":"Check the employer’s identity, contract type, pay, working hours, visa support and application address using official sources. Avoid vacancies that ask for upfront fees, money transfers, PINs or unnecessary copies of official identification.","J-Connect Germany は採用、雇用契約、給与、ビザ取得を保証しません。不審な求人や修正依頼は":"J-Connect Germany cannot guarantee recruitment, a contract, pay or a visa. To report a suspicious vacancy or request a correction, please ","からお知らせください。":".","と":" and ","も確認できます。":" are also available.","求人一覧へ戻る":"Back to job listings","求人を通報":"Report this vacancy"},"c":{"サポートエンジニア | C社 (求人サンプル) | J-Connect Germany":"Support engineer | Company C (sample vacancy) | J-Connect Germany","ITサポート業務。":"IT support.","パンくず":"Breadcrumb","/ 求人詳細":"/ Job details","C社 (求人サンプル)":"Company C (sample vacancy)","サポートエンジニア":"Support engineer","更新日 2026-07-11":"Updated 11 July 2026","勤務地:":"Location:","デュッセルドルフ":"Düsseldorf","雇用形態:":"Employment type:","正社員":"Permanent position","給与:":"Pay:","給与額 48,000–60,000 EUR（支給期間は各求人で確認）":"€48,000–60,000 (check the pay period in the listing)","仕事内容":"Responsibilities","ITサポートとしてヘルプデスクおよびトラブル対応を担当。":"Provide helpdesk support and troubleshoot IT problems.","応募条件":"Requirements","IT知識、英語必須":"IT knowledge and English are required.","応募方法":"How to apply","メール":"Email","応募前の安全確認":"Before applying","雇用主の実在性、契約形態、給与、勤務時間、ビザ支援、応募先を公式情報で確認してください。前払い手数料、送金、暗証情報、公的IDの不要な提出を求める求人には応じないでください。":"Check the employer’s identity, contract type, pay, working hours, visa support and application address using official sources. Avoid vacancies that ask for upfront fees, money transfers, PINs or unnecessary copies of official identification.","J-Connect Germany は採用、雇用契約、給与、ビザ取得を保証しません。不審な求人や修正依頼は":"J-Connect Germany cannot guarantee recruitment, a contract, pay or a visa. To report a suspicious vacancy or request a correction, please ","からお知らせください。":".","と":" and ","も確認できます。":" are also available.","求人一覧へ戻る":"Back to job listings","求人を通報":"Report this vacancy"},"d":{"営業担当（食品） | D社 (求人サンプル) | J-Connect Germany":"Sales representative, food industry | Company D (sample vacancy) | J-Connect Germany","食品営業。":"Food sales.","パンくず":"Breadcrumb","/ 求人詳細":"/ Job details","D社 (求人サンプル)":"Company D (sample vacancy)","営業担当（食品）":"Sales representative, food industry","更新日 2026-07-11":"Updated 11 July 2026","勤務地:":"Location:","フランクフルト":"Frankfurt","雇用形態:":"Employment type:","正社員":"Permanent position","給与:":"Pay:","給与額 50,000–65,000 EUR（支給期間は各求人で確認）":"€50,000–65,000 (check the pay period in the listing)","仕事内容":"Responsibilities","食品営業として顧客対応および提案営業を担当。":"Look after customers and propose products that meet their needs.","応募条件":"Requirements","営業経験":"Sales experience","応募方法":"How to apply","メール":"Email","応募前の安全確認":"Before applying","雇用主の実在性、契約形態、給与、勤務時間、ビザ支援、応募先を公式情報で確認してください。前払い手数料、送金、暗証情報、公的IDの不要な提出を求める求人には応じないでください。":"Check the employer’s identity, contract type, pay, working hours, visa support and application address using official sources. Avoid vacancies that ask for upfront fees, money transfers, PINs or unnecessary copies of official identification.","J-Connect Germany は採用、雇用契約、給与、ビザ取得を保証しません。不審な求人や修正依頼は":"J-Connect Germany cannot guarantee recruitment, a contract, pay or a visa. To report a suspicious vacancy or request a correction, please ","からお知らせください。":".","と":" and ","も確認できます。":" are also available.","求人一覧へ戻る":"Back to job listings","求人を通報":"Report this vacancy"}};
+
+    const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
+    const jobsShared = window.JCONNECT_JOBS_SHARED;
+    const UI = window.JCONNECT_UI;
+    const JOBS_STATIC_URL = DATA_SOURCES.staticData?.jobs || '/assets/data/jobs/jobs.json';
+    const STATIC_DATA_TIMEOUT_MS = 5000;
+
+    let jobs = [];
+    let filtered = [];
+    let selectedId = null;
+    let currentView = 'list';
+    let modalReturnFocus = null;
+    let modalReturnJobId = '';
+    let showSavedOnly = false;
+    let sortDirection = 'newest';
+    let dataUpdatedLabel = '';
+    const filterState = {
+      region: '',
+      position: '',
+      category: '',
+      detailCategory: '',
+      visa: '',
+      employment: '',
+      workStyle: '',
+      language: ''
+    };
+
+    const els = {
+      keywordInput: document.getElementById('keywordInput'),
+      regionChipGroup: document.getElementById('regionChipGroup'),
+      positionSelect: document.getElementById('positionSelect'),
+      categoryChipGroup: document.getElementById('categoryChipGroup'),
+      detailCategoryChipGroup: document.getElementById('detailCategoryChipGroup'),
+      salaryFilterField: document.getElementById('salaryFilterField'),
+      salaryRange: document.getElementById('salaryRange'),
+      salaryMinLabel: document.getElementById('salaryMinLabel'),
+      salaryMaxLabel: document.getElementById('salaryMaxLabel'),
+      salaryCurrentLabel: document.getElementById('salaryCurrentLabel'),
+      visaChipGroup: document.getElementById('visaChipGroup'),
+      employmentChipGroup: document.getElementById('employmentChipGroup'),
+      workStyleChipGroup: document.getElementById('workStyleChipGroup'),
+      jobLanguageChipGroup: document.getElementById('jobLanguageChipGroup'),
+      filters: document.getElementById('jobsFilters'),
+      viewToggle: document.getElementById('jobsViewToggle'),
+      resetBtn: document.getElementById('resetBtn'),
+      cards: document.getElementById('cards'),
+      mainLayout: document.getElementById('mainLayout'),
+      listViewBtn: document.getElementById('listViewBtn'),
+      gridViewBtn: document.getElementById('gridViewBtn'),
+      listingModal: document.getElementById('listingModal'),
+      listingModalContent: document.getElementById('listingModalContent'),
+      listingModalClose: document.getElementById('listingModalClose'),
+      savedOnlyBtn: document.getElementById('savedOnlyBtn'),
+      sortNewestBtn: document.getElementById('sortNewestBtn'),
+      sortOldestBtn: document.getElementById('sortOldestBtn'),
+      resultsSummary: document.getElementById('resultsSummary'),
+      jobsDataUpdated: document.getElementById('jobsDataUpdated'),
+      jobsResultsControls: document.getElementById('jobsResultsControls'),
+      emptyBox: document.getElementById('emptyBox')
+    };
+
+    const SAVED_JOBS_KEY = 'jconnect:germany:jobs:saved';
+    const SECTOR_OPTIONS = [
+      { key: 'finance', label: "Finance (banking, securities and insurance)", terms: ['金融', '銀行', '証券', '保険', 'finance', 'bank', 'banking', 'securities', 'insurance'] },
+      { key: 'accounting', label: "Accounting, finance and audit", terms: ['経理', '会計', '財務', '監査', 'accounting', 'treasury', 'audit', 'bookkeeping'] },
+      { key: 'admin', label: "Administration and secretarial work", terms: ['事務', '秘書', 'アシスタント', '総務', 'admin', 'administration', 'assistant', 'pa', 'secretary'] },
+      { key: 'sales', label: "Sales and business development", terms: ['営業', '事業開発', '法人営業', 'sales', 'business development', 'account manager'] },
+      { key: 'customer', label: "Customer service and retail", terms: ['カスタマー', '顧客対応', '小売', '店舗', '販売', 'retail', 'customer service', 'store'] },
+      { key: 'hr', label: "Human resources, visas and immigration", terms: ['人事', '採用', 'ビザ', '移民', 'hr', 'human resources', 'recruiting', 'immigration', 'visa'] },
+      { key: 'it', label: "IT, telecommunications and engineering", terms: ['it', 'ict', '通信', 'エンジニア', 'エンジニアリング', 'ソフトウェア', 'システム', 'プロジェクトマネージャー', 'telecom', 'engineering', 'engineer', 'software', 'developer', 'support'] },
+      { key: 'hospitality', label: "Hospitality and tourism", terms: ['ホテル', '観光', '旅行', 'ホスピタリティ', 'hospitality', 'tourism', 'travel', 'hotel'] },
+      { key: 'catering', label: "Food service and chefs", terms: ['飲食', 'シェフ', '調理', 'キッチン', 'レストラン', 'catering', 'chef', 'cook', 'restaurant'] },
+      { key: 'procurement', label: "Procurement and purchasing", terms: ['調達', '購買', 'procurement', 'buying', 'buyer', 'purchasing'] },
+      { key: 'digital', label: "Digital marketing and public relations", terms: ['デジタルマーケティング', 'pr', '広報', 'sns', 'seo', 'marketing', 'digital marketing', 'public relations'] },
+      { key: 'research', label: "Research and marketing analysis", terms: ['調査', '分析', 'リサーチ', 'マーケティング分析', 'research', 'analysis', 'analyst', 'market research'] },
+      { key: 'logistics', label: "Imports, exports, logistics and supply chain", terms: ['輸出入', '物流', 'サプライチェーン', 'ロジスティクス', 'logistics', 'supply chain', 'import', 'export', 'warehouse', 'shipping'] },
+      { key: 'legal', label: "Legal and consulting", terms: ['法務', '法律', 'コンサル', 'legal', 'law', 'consulting', 'consultancy', 'consultant'] },
+      { key: 'property', label: "Real estate", terms: ['不動産', '物件', 'property', 'real estate'] },
+      { key: 'others', label: "Other", terms: [] }
+    ];
+
+    function escapeHtml(value){
+      return String(value ?? '')
+        .replace(/&/g,'&amp;')
+        .replace(/</g,'&lt;')
+        .replace(/>/g,'&gt;')
+        .replace(/"/g,'&quot;')
+        .replace(/'/g,'&#039;');
+    }
+
+    function normalize(value){
+      return String(value ?? '').trim().toLowerCase();
+    }
+
+    function clean(value){
+      return String(value ?? '').trim();
+    }
+
+    function hasDisplayValue(value){
+      const text = clean(value);
+      return Boolean(text) && !['undefined', 'null', 'nan'].includes(text.toLowerCase());
+    }
+
+    function toNumber(value){
+      if (value === null || value === undefined || value === '') return 0;
+      const cleaned = String(value).replace(/[^\d.-]/g, '');
+      const n = Number(cleaned);
+      return Number.isFinite(n) ? n : 0;
+    }
+
+    function getValue(row, ...keys){
+      for (const key of keys) {
+        if (row[key] !== undefined && row[key] !== null && String(row[key]).trim() !== '') {
+          return clean(row[key]);
+        }
+      }
+      return '';
+    }
+
+    function isSafeActionUrl(value){
+      const url = clean(value);
+      if (!url) return false;
+      try {
+        const parsed = new URL(url);
+        return parsed.protocol === 'https:' || parsed.protocol === 'http:';
+      } catch (error) {
+        return false;
+      }
+    }
+
+    function externalLinkAttrs(url){
+      return /^https?:/i.test(clean(url)) ? ' target="_blank" rel="noopener noreferrer"' : '';
+    }
+
+    function formatDisplayDate(value){
+      const text = clean(value);
+      if (!text) return '';
+      const time = Date.parse(text);
+      if (!Number.isFinite(time)) return text;
+      return new Intl.DateTimeFormat("en-GB", {
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        timeZone: 'Europe/Berlin'
+      }).format(new Date(time)).replace(/\//g, '.');
+    }
+
+    function formatJobDate(job){
+      if (hasDisplayValue(job.last_modified_at)) return `Updated ${formatDisplayDate(job.last_modified_at)}`;
+      if (hasDisplayValue(job.updated_at)) return `Updated ${formatDisplayDate(job.updated_at)}`;
+      if (hasDisplayValue(job.published_at)) return `Posted ${formatDisplayDate(job.published_at)}`;
+      if (hasDisplayValue(job.created_at)) return `Created ${formatDisplayDate(job.created_at)}`;
+      return '';
+    }
+
+    function metaItem(label, value){
+      if (!hasDisplayValue(value)) return '';
+      return `
+        <div class="jobs-card-meta-item">
+          <span class="jobs-card-meta-label">${escapeHtml(label)}</span>
+          <span class="jobs-card-meta-value">${escapeHtml(value)}</span>
+        </div>
+      `;
+    }
+
+    function uniqueSorted(values){
+      return [...new Set(values.map(clean).filter(Boolean))]
+        .sort((a,b) => a.localeCompare(b,'ja'));
+    }
+
+    function getSectorOption(key){
+      return SECTOR_OPTIONS.find(option => option.key === key) || SECTOR_OPTIONS[SECTOR_OPTIONS.length - 1];
+    }
+
+    function getSectorSearchText(job){
+      return normalize([
+        job.position_title,
+        job.category,
+        job.detail_category,
+        job.tags,
+        job.skills
+      ].join(' ')).normalize('NFKC');
+    }
+
+    function getJobSectorKey(job){
+      const text = getSectorSearchText(job);
+      const match = SECTOR_OPTIONS.find(option =>
+        option.key !== 'others' && option.terms.some(term => text.includes(normalize(term).normalize('NFKC')))
+      );
+      return (match || getSectorOption('others')).key;
+    }
+
+    function getJobSectorLabel(job){
+      return getSectorOption(getJobSectorKey(job)).label;
+    }
+
+    function splitList(value){
+      return String(value || '')
+        .split(/\n|,|、|;|；|\||\/|#/)
+        .map(v => v.trim())
+        .filter(hasDisplayValue);
+    }
+
+    function stableSlug(...parts){
+      const slug = parts
+        .map(part => String(part || '').normalize('NFKC').trim().toLowerCase())
+        .filter(Boolean)
+        .join('-')
+        .replace(/[^\p{L}\p{N}]+/gu, '-')
+        .replace(/^-+|-+$/g, '');
+      return slug || 'job';
+    }
+
+    function getSavedJobs(){
+      try {
+        const saved = JSON.parse(localStorage.getItem(SAVED_JOBS_KEY) || '[]');
+        return new Set(Array.isArray(saved) ? saved.map(String) : []);
+      } catch (error) {
+        return new Set();
+      }
+    }
+
+    function setSavedJobs(saved){
+      try {
+        localStorage.setItem(SAVED_JOBS_KEY, JSON.stringify([...saved]));
+      } catch (error) {
+        console.warn('Failed to save job bookmark state.', error);
+      }
+    }
+
+    function isJobSaved(id){
+      return getSavedJobs().has(String(id));
+    }
+
+    function getJobDetailPath(job){
+      const target = window.JCONNECT_JOBS_SHARED?.getJobDetailPath(job)
+        || `/germany/ja/jobs/detail/?id=${encodeURIComponent(job.id)}`;
+      return typeof reviewedVacancies !== 'undefined' && Object.hasOwn(reviewedVacancies, job.id)
+        ? target.replace(/^\/germany\/ja\//, '/germany/en/') : target;
+    }
+
+    function getJobDetailUrl(job){
+      return new URL(getJobDetailPath(job), location.origin).toString();
+    }
+
+    function shareExcerpt(...parts){
+      const text = parts
+        .map(part => String(part || '').replace(/\s+/g, ' ').trim())
+        .filter(Boolean)
+        .join(' / ');
+      return text.length > 120 ? `${text.slice(0, 119)}…` : text;
+    }
+
+    function jobShareText(job){
+      return shareExcerpt(
+        job.company_name,
+        job.location || job.city || job.region,
+        job.employment_type,
+        getSalaryLabel(job),
+        job.short_description || job.summary || job.description || job.job_details
+      );
+    }
+
+    function socialShareTriggerHtml({ url, title, text, type }){
+      return `
+        <div class="social-share social-share--detail" data-social-share="manual">
+          <button class="social-share__trigger" type="button" data-share-trigger="true" data-share-url="${escapeHtml(url)}" data-share-title="${escapeHtml(title)}" data-share-text="${escapeHtml(text)}" data-share-type="${escapeHtml(type)}" aria-haspopup="dialog" aria-expanded="false" aria-label="Share">
+            <svg class="social-share__trigger-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 16.1c-.76 0-1.44.3-1.96.77L8.9 12.7a3.3 3.3 0 0 0 0-1.39l7.05-4.12A2.98 2.98 0 1 0 15 5c0 .24.03.47.08.69L8.03 9.81a3 3 0 1 0 0 4.38l7.12 4.18c-.05.2-.07.42-.07.63a2.92 2.92 0 1 0 2.92-2.9Z" fill="currentColor"/></svg>
+            <span class="social-share__trigger-label">Share</span>
+            <span class="social-share__trigger-label social-share__trigger-label--short">Share</span>
+          </button>
+        </div>
+      `;
+    }
+
+    async function copyText(text){
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (error) {}
+
+      const textArea = document.createElement('textarea');
+      textArea.value = text;
+      textArea.setAttribute('readonly', '');
+      textArea.style.position = 'fixed';
+      textArea.style.left = '-9999px';
+      document.body.appendChild(textArea);
+      textArea.select();
+      textArea.setSelectionRange(0, textArea.value.length);
+      document.execCommand('copy');
+      textArea.remove();
+      return true;
+    }
+
+    function toggleJobSaved(id, options = {}){
+      const saved = getSavedJobs();
+      const key = String(id);
+      if (saved.has(key)) saved.delete(key);
+      else saved.add(key);
+      setSavedJobs(saved);
+      if (showSavedOnly && !saved.has(key)) {
+        const modalWasOpen = Boolean(els.listingModal && !els.listingModal.hidden);
+        filterJobs();
+        if (modalWasOpen) {
+          modalReturnFocus = els.savedOnlyBtn;
+          closeListingModal();
+        } else {
+          els.savedOnlyBtn?.focus({ preventScroll:true });
+        }
+        return false;
+      }
+      if (options.render !== false) renderCards();
+      syncOpenModalContent();
+      return saved.has(key);
+    }
+
+    function renderFilterChipGroup(container, values, stateKey, hideWhenEmpty = true, labels = {}){
+      if (!container) return;
+      const cleanValues = uniqueSorted(values);
+      const options = ['', ...cleanValues];
+      container.innerHTML = options
+        .map(value => {
+          const active = filterState[stateKey] === value;
+          const label = value ? (labels[value] || value) : "All";
+          return `<button class="filter-chip ${active ? 'active' : ''}" type="button" data-value="${escapeHtml(value)}" aria-pressed="${active ? 'true' : 'false'}">${escapeHtml(label)}</button>`;
+        })
+        .join('');
+
+      container.closest('.field')?.classList.toggle('is-empty', hideWhenEmpty && cleanValues.length === 0);
+      container.querySelectorAll('.filter-chip').forEach(button => {
+        button.addEventListener('click', () => {
+          filterState[stateKey] = button.dataset.value || '';
+          filterJobs();
+        });
+      });
+    }
+
+    function renderFilterSelect(select, values, stateKey){
+      if (!select) return;
+      const cleanValues = uniqueSorted(values);
+      const current = clean(filterState[stateKey]);
+      select.innerHTML = ['']
+        .concat(cleanValues)
+        .map(value => `<option value="${escapeHtml(value)}">${escapeHtml(value || "All")}</option>`)
+        .join('');
+      select.value = cleanValues.includes(current) ? current : '';
+      if (current && select.value === '') {
+        filterState[stateKey] = '';
+      }
+    }
+
+    function renderSectorSelect(){
+      if (!els.positionSelect) return;
+      const current = clean(filterState.position);
+      els.positionSelect.innerHTML = [
+        "\u003coption value=\"\">All\u003c/option>",
+        ...SECTOR_OPTIONS.map(option => `<option value="${escapeHtml(option.key)}">${escapeHtml(option.label)}</option>`)
+      ].join('');
+      els.positionSelect.value = SECTOR_OPTIONS.some(option => option.key === current) ? current : '';
+      if (current && els.positionSelect.value === '') filterState.position = '';
+    }
+
+    function renderFilterChips(){
+      renderFilterChipGroup(els.regionChipGroup, jobs.map(j => j.region || j.city), 'region', false);
+      renderSectorSelect();
+      renderFilterChipGroup(els.categoryChipGroup, jobs.map(j => j.category), 'category');
+      renderFilterChipGroup(els.detailCategoryChipGroup, jobs.map(j => j.detail_category), 'detailCategory');
+      renderFilterChipGroup(els.visaChipGroup, ['yes', 'no'], 'visa', false, { yes: "Available", no: "Unavailable" });
+      renderFilterChipGroup(els.employmentChipGroup, jobs.map(j => j.employment_type), 'employment', false);
+      renderFilterChipGroup(els.workStyleChipGroup, jobs.map(j => j.work_style), 'workStyle');
+      renderFilterChipGroup(els.jobLanguageChipGroup, jobs.map(j => j.language), 'language');
+    }
+
+    function normalizePayload(payload){
+      return DATA_SOURCES.normalizePayload(payload);
+    }
+
+    function getSalaryLabel(job){
+      return job.reviewedSalary || jobsShared.getSalaryLabel(job);
+    }
+
+    function isVisaYes(job){
+      const value = normalize(job.visa_support);
+      return value.includes('あり') ||
+             value.includes('yes') ||
+             value.includes('available') ||
+             value.includes('有') ||
+             value === 'true';
+    }
+
+    function initFilters(){
+      Object.keys(filterState).forEach(key => { filterState[key] = ''; });
+      renderFilterChips();
+    }
+
+    function getSortTimestamp(item){
+      const candidates = [
+        item.last_modified_at,
+        item.updated_at,
+        item.published_at,
+        item.posted_at,
+        item.created_at
+      ];
+      for (const value of candidates) {
+        const time = Date.parse(value);
+        if (Number.isFinite(time)) return time;
+      }
+      return 0;
+    }
+
+    function sortNewestFirst(a, b){
+      const dateDiff = getSortTimestamp(b) - getSortTimestamp(a);
+      if (dateDiff) return dateDiff;
+      if (a.priority !== b.priority) return a.priority - b.priority;
+      return String(a.company_name).localeCompare(String(b.company_name), 'ja');
+    }
+
+    function sortOldestFirst(a, b){
+      const dateDiff = getSortTimestamp(a) - getSortTimestamp(b);
+      if (dateDiff) return dateDiff;
+      if (a.priority !== b.priority) return a.priority - b.priority;
+      return String(a.company_name).localeCompare(String(b.company_name), 'ja');
+    }
+
+    function sortFilteredJobs(){
+      filtered.sort(sortDirection === 'oldest' ? sortOldestFirst : sortNewestFirst);
+    }
+
+    function showEmptyJobs(){
+      jobs = [];
+      filtered = [];
+      selectedId = null;
+      initFilters();
+      filterJobs();
+    }
+
+    function setPublicEmptyMode(isEmpty){
+      els.mainLayout.classList.toggle('jobs-empty-mode', isEmpty);
+      els.filters.hidden = isEmpty;
+      els.viewToggle.hidden = isEmpty;
+      els.jobsResultsControls.hidden = isEmpty;
+    }
+
+    function setSalaryFilterAvailability(){
+      const available = jobsShared.supportsAnnualSalaryFilter(jobs);
+      els.salaryFilterField.hidden = !available;
+      els.salaryRange.disabled = !available;
+      if (!available) els.salaryRange.value = '0';
+    }
+
+    function formatDataUpdated(value){
+      const timestamp = Date.parse(value || '');
+      if (!Number.isFinite(timestamp)) return "Unknown";
+      return new Intl.DateTimeFormat("en-GB", {
+        year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit',
+        timeZone: 'Europe/Berlin'
+      }).format(new Date(timestamp));
+    }
+
+    function scrollToCurrentHash(){
+      if (!location.hash) return;
+      const target = document.querySelector(location.hash);
+      if (!target) return;
+      requestAnimationFrame(() => {
+        target.scrollIntoView({ block: 'start' });
+      });
+    }
+
+    function setJobsLoading(){
+      setPublicEmptyMode(false);
+      const hasSnapshot = Boolean(els.cards.querySelector('[data-public-snapshot-item="jobs"]'));
+      els.cards.setAttribute('aria-busy', 'true');
+      if (hasSnapshot) {
+        els.emptyBox.hidden = true;
+        return;
+      }
+      els.resultsSummary.textContent = "Loading…";
+      els.jobsDataUpdated.textContent = "Data last updated: loading…";
+      els.emptyBox.hidden = false;
+      els.emptyBox.className = 'empty-box jc-loading-state';
+      UI.renderDataState(els.emptyBox, 'loading', {
+        title: "Loading job listings",
+        body: "Checking current vacancies and the last update."
+      });
+    }
+
+    function renderJobsLoadError(){
+      setPublicEmptyMode(false);
+      els.cards.innerHTML = '';
+      els.cards.setAttribute('aria-busy', 'false');
+      els.resultsSummary.textContent = "Loading error";
+      els.emptyBox.hidden = false;
+      els.emptyBox.className = 'empty-box jc-empty-state error';
+      UI.renderDataState(els.emptyBox, 'error', {
+        title: "Job listings could not be loaded",
+        actions: [
+          { label: "Reload", action: 'retry', primary: true },
+          { label: "Back to home", href: "/germany/en/" },
+          { label: "contact us", href: "/germany/en/contact/" }
+        ]
+      });
+      els.emptyBox.querySelector('[data-state-action="retry"]')?.addEventListener('click', loadJobs);
+    }
+
+    async function fetchJobsData(){
+      return await DATA_SOURCES.fetchJsonWithTimeout(JOBS_STATIC_URL, STATIC_DATA_TIMEOUT_MS);
+    }
+
+    async function loadJobs(){
+      setJobsLoading();
+
+      try {
+        const payload = await fetchJobsData();
+        const rows = normalizePayload(payload);
+        dataUpdatedLabel = formatDataUpdated(payload?.generated_at);
+        els.jobsDataUpdated.textContent = `Last updated: ${dataUpdatedLabel}`;
+
+        jobs = window.JCONNECT_JOBS_SHARED.activeJobs(rows).map(job => {
+          if (typeof reviewedVacancies === 'undefined' || !Object.hasOwn(reviewedVacancies, job.id)) return job;
+          const catalogue = reviewedVacancies[job.id];
+          const translated = {...job};
+          for (const key of ['company_name','position_title','summary','short_description','description','job_details','requirements','apply_method','city','region','location','employment_type','work_style','language']) {
+            if (Object.hasOwn(catalogue, job[key])) translated[key] = catalogue[job[key]];
+          }
+          const salary = jobsShared.getSalaryLabel(job);
+          if (Object.hasOwn(catalogue, salary)) translated.reviewedSalary = catalogue[salary];
+          return translated;
+        });
+        if (!jobs.length) {
+          showEmptyJobs();
+          scrollToCurrentHash();
+          return;
+        }
+
+        selectedId = jobs[0]?.id || null;
+
+        setSalaryFilterAvailability();
+        initFilters();
+        filterJobs();
+        scrollToCurrentHash();
+
+      } catch (error) {
+        console.warn('Jobs data load failed:', JOBS_STATIC_URL, error);
+
+        if (els.cards.querySelector('[data-public-snapshot-item="jobs"]')) {
+          els.cards.setAttribute('aria-busy', 'false');
+          els.resultsSummary.textContent = "Showing the saved public listings";
+          els.emptyBox.hidden = true;
+          scrollToCurrentHash();
+          return;
+        }
+
+        jobs = [];
+        filtered = [];
+        selectedId = null;
+        dataUpdatedLabel = '';
+        setSalaryFilterAvailability();
+        initFilters();
+        renderSummary();
+        renderJobsLoadError();
+        scrollToCurrentHash();
+      }
+    }
+
+    function filterJobs(){
+      const keyword = normalize(els.keywordInput.value);
+      const salaryMin = Number(els.salaryRange.value) + 10000;
+      const salaryFilterAvailable = !els.salaryFilterField.hidden;
+      const savedJobs = getSavedJobs();
+
+      filtered = jobs.filter(job => {
+        const text = normalize([
+          job.company_name,
+          job.position_title,
+          job.summary,
+          job.job_details,
+          job.requirements,
+          job.region,
+          job.city,
+          job.location,
+          job.employment_type,
+          job.work_style,
+          job.language,
+          job.category,
+          job.detail_category,
+          job.tags,
+          job.skills,
+          job.visa_support
+        ].join(' '));
+
+        const matchKeyword = !keyword || text.includes(keyword);
+        const matchCity = !filterState.region || job.region === filterState.region || job.city === filterState.region;
+        const matchPosition = !filterState.position || getJobSectorKey(job) === filterState.position;
+        const matchCategory = !filterState.category || job.category === filterState.category;
+        const matchDetailCategory = !filterState.detailCategory || job.detail_category === filterState.detailCategory;
+        const matchType = !filterState.employment || job.employment_type === filterState.employment;
+        const matchWorkStyle = !filterState.workStyle || job.work_style === filterState.workStyle;
+        const matchLanguage = !filterState.language || job.language === filterState.language;
+
+        const matchVisa =
+          !filterState.visa ||
+          (filterState.visa === 'yes' && isVisaYes(job)) ||
+          (filterState.visa === 'no' && !isVisaYes(job));
+
+        const matchSalary = !salaryFilterAvailable || Number(els.salaryRange.value) === 0 || job.salary_min_eur >= salaryMin;
+        const matchSaved = !showSavedOnly || savedJobs.has(String(job.id));
+
+        return matchKeyword && matchCity && matchPosition && matchCategory && matchDetailCategory && matchType && matchWorkStyle && matchLanguage && matchVisa && matchSalary && matchSaved;
+      });
+      sortFilteredJobs();
+
+      if (!filtered.some(j => String(j.id) === String(selectedId))) {
+        selectedId = filtered[0]?.id || null;
+      }
+
+      renderSummary();
+      setPublicEmptyMode(jobs.length === 0);
+      renderResultControls();
+      renderFilterChips();
+      renderCards();
+    }
+
+    function renderSummary(){
+      els.resultsSummary.textContent = jobs.length === 0
+        ? "No vacancies are currently listed."
+        : `${filtered.length} of ${jobs.length} listings`;
+    }
+
+    function renderResultControls(){
+      els.savedOnlyBtn?.classList.toggle('active', showSavedOnly);
+      els.savedOnlyBtn?.setAttribute('aria-pressed', String(showSavedOnly));
+      els.sortNewestBtn?.classList.toggle('active', sortDirection === 'newest');
+      els.sortNewestBtn?.setAttribute('aria-pressed', String(sortDirection === 'newest'));
+      els.sortOldestBtn?.classList.toggle('active', sortDirection === 'oldest');
+      els.sortOldestBtn?.setAttribute('aria-pressed', String(sortDirection === 'oldest'));
+    }
+
+    function renderCards(){
+      els.cards.setAttribute('aria-busy', 'false');
+      if (!filtered.length) {
+        els.cards.innerHTML = '';
+        els.emptyBox.hidden = false;
+        els.emptyBox.className = 'empty-box jc-empty-state';
+        const noPublicJobs = jobs.length === 0;
+        const emptyTitle = noPublicJobs
+          ? "No vacancies are currently listed."
+          : showSavedOnly ? "No saved vacancies to display." : "No vacancies match your filters.";
+        const emptyBody = noPublicJobs
+          ? "New vacancies appear here when available. Employers can use the free listing form to submit a vacancy."
+          : showSavedOnly
+          ? "If you have saved jobs, reset your filters or turn off the saved-only filter."
+          : "Try broadening your search or clearing the filters.";
+        UI.renderDataState(els.emptyBox, noPublicJobs ? 'not-available' : 'empty', {
+          title: emptyTitle,
+          body: emptyBody,
+          actions: noPublicJobs ? [
+            { label: "Post a vacancy for free", href: "/germany/en/jobs/posting/", primary: true },
+            { label: "Finding work in Germany", href: "/germany/en/jobs/guide/" },
+            { label: "Guide to settling in Germany", href: "/germany/en/living/germany-first-30-days/" }
+          ] : showSavedOnly ? [
+            { label: "View all vacancies", action: 'clear-saved', primary: true }
+          ] : [
+            { label: "Reset filters", action: 'reset' }
+          ]
+        });
+        if (noPublicJobs) {
+          els.emptyBox.querySelector('.jc-data-state')?.insertAdjacentHTML('beforeend', `<p class="jobs-data-updated">Last updated: ${escapeHtml(dataUpdatedLabel || "Unknown")}</p>`);
+        }
+        els.emptyBox.querySelector('[data-state-action="reset"]')?.addEventListener('click', resetFilters);
+        els.emptyBox.querySelector('[data-state-action="clear-saved"]')?.addEventListener('click', () => {
+          showSavedOnly = false;
+          filterJobs();
+        });
+        return;
+      }
+
+      els.emptyBox.hidden = true;
+      els.emptyBox.className = 'empty-box jc-empty-state';
+
+      els.cards.innerHTML = filtered.map(job => {
+        const company = job.company_name;
+        const position = job.position_title || "Job title not provided";
+        const salary = getSalaryLabel(job);
+        const region = job.location || job.city || job.region;
+        const summary = job.short_description || job.summary || job.description || job.job_details;
+        const saved = isJobSaved(job.id);
+        const dateLabel = formatJobDate(job);
+        const detailPath = getJobDetailPath(job);
+        const chipValues = [job.employment_type, job.work_style, job.language, job.visa_support]
+          .filter(hasDisplayValue);
+        const tags = splitList(job.tags || job.skills).slice(0, 3);
+        return `
+          <article class="card job-card jobs-card jc-result-card ${String(job.id) === String(selectedId) ? 'active' : ''}" data-id="${escapeHtml(job.id)}">
+            <button class="save-button ${saved ? 'saved' : ''}" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="${saved ? "Remove from saved jobs" : "Save"}">${saved ? '★' : '☆'}</button>
+            <div class="job-card-body">
+              <div class="job-main">
+                <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(position)}</h3>
+                ${hasDisplayValue(company) ? `<div class="jobs-card-company">${escapeHtml(company)}</div>` : ''}
+                ${hasDisplayValue(summary) ? `<p class="job-summary jobs-card-summary">${escapeHtml(summary)}</p>` : ''}
+              </div>
+
+              <div class="job-side">
+                <div class="jobs-card-meta jc-result-meta">
+                  ${metaItem("Location", region)}
+                  ${metaItem("Employment type", job.employment_type)}
+                  ${metaItem("Working arrangement", job.work_style)}
+                  ${metaItem("Language", job.language)}
+                  ${metaItem("Visa", job.visa_support)}
+                  ${metaItem("Occupation", getJobSectorLabel(job))}
+                  ${metaItem("Pay", salary)}
+                </div>
+                <div class="job-chip-row jobs-card-pill-row">
+                  ${chipValues.map((chip, index) => `<span class="job-chip ${index === 0 ? 'primary' : ''}">${escapeHtml(chip)}</span>`).join('')}
+                  ${tags.map(tag => `<span class="job-chip">${escapeHtml(tag)}</span>`).join('')}
+                </div>
+                ${hasDisplayValue(dateLabel) ? `<div class="jobs-card-date">${escapeHtml(dateLabel)}</div>` : ''}
+              </div>
+
+              <div class="job-card-actions jc-result-actions">
+                <a class="card-action primary" href="${escapeHtml(detailPath)}" data-detail-page-link="${escapeHtml(job.id)}">View details</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      els.cards.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('click', event => {
+          if (event.target.closest('a, button')) return;
+          openListingModal(card.dataset.id, card.querySelector('[data-detail-page-link]'));
+        });
+      });
+
+      els.cards.querySelectorAll('[data-save-id]').forEach(button => {
+        button.addEventListener('click', event => {
+          event.stopPropagation();
+          const isSaved = toggleJobSaved(button.dataset.saveId, { render: showSavedOnly });
+          button.classList.toggle('saved', isSaved);
+          button.textContent = isSaved ? '★' : '☆';
+          button.setAttribute('aria-label', isSaved ? "Remove from saved jobs" : "Save");
+          renderResultControls();
+        });
+      });
+    }
+
+    function splitRequirements(value){
+      return String(value || '')
+        .split(/\/|、|,|;|；|\n/)
+        .map(v => v.trim())
+        .filter(hasDisplayValue);
+    }
+
+    function detailItem(label, value){
+      if (!hasDisplayValue(value)) return '';
+      return `
+        <div class="detail-item">
+          <div class="k">${escapeHtml(label)}</div>
+          <div>${escapeHtml(value)}</div>
+        </div>
+      `;
+    }
+
+    function detailSection(title, value){
+      if (!hasDisplayValue(value)) return '';
+      return `
+        <section class="detail-sec">
+          <h4>${escapeHtml(title)}</h4>
+          <p>${escapeHtml(value)}</p>
+        </section>
+      `;
+    }
+
+    function buildApplicationSection(job){
+      const rawApplyUrl = job.apply_url || job.application_url || job.apply_link;
+      const applyUrl = isSafeActionUrl(rawApplyUrl) ? rawApplyUrl : '';
+      const companyUrl = isSafeActionUrl(job.company_url) ? job.company_url : '';
+      const sourceUrl = isSafeActionUrl(job.source_url) ? job.source_url : '';
+      const applyMethod = job.apply_method;
+      const hasApplication = applyUrl || hasDisplayValue(applyMethod);
+
+      return `
+        <section class="detail-sec">
+          <h4>How to apply</h4>
+          ${
+            applyUrl
+              ? `<div class="jobs-detail-link-list"><a class="card-action primary" href="${escapeHtml(applyUrl)}"${externalLinkAttrs(applyUrl)}>Open application page</a></div>`
+              : ''
+          }
+          ${hasDisplayValue(applyMethod) ? `<p>${escapeHtml(applyMethod)}</p>` : ''}
+          ${!hasApplication ? "\u003cp>No public application link is available. Check the original listing or the employer's website for instructions.\u003c/p>" : ''}
+          ${
+            companyUrl || sourceUrl
+              ? `
+                <div class="jobs-detail-link-list">
+                  ${companyUrl ? `<a class="card-action" href="${escapeHtml(companyUrl)}"${externalLinkAttrs(companyUrl)}>Company website</a>` : ''}
+                  ${sourceUrl && sourceUrl !== companyUrl ? `<a class="card-action" href="${escapeHtml(sourceUrl)}"${externalLinkAttrs(sourceUrl)}>Listing source</a>` : ''}
+                </div>
+              `
+              : ''
+          }
+        </section>
+      `;
+    }
+
+    function renderSalaryRangeLabel(){
+      const min = 10000;
+      const max = 100000;
+      const current = Number(els.salaryRange.value) + min;
+      els.salaryMinLabel.textContent = `€${min.toLocaleString()}`;
+      els.salaryMaxLabel.textContent = `€${max.toLocaleString()}`;
+      els.salaryCurrentLabel.textContent = Number(els.salaryRange.value) === 0
+        ? "All"
+        : `Annual pay: ${current.toLocaleString()}€ or more`;
+    }
+
+    function buildJobDetailHtml(job){
+      if (!job){
+        return `
+          <h3>Select a vacancy</h3>
+          <p class="sub">Select a listing to view details.</p>
+        `;
+      }
+
+      const company = job.company_name;
+      const position = job.position_title || "Job title not provided";
+      const salary = getSalaryLabel(job);
+      const region = job.location || job.city || job.region;
+      const summary = job.short_description || job.summary;
+      const details = job.description || job.job_details;
+      const requirementsRaw = job.requirements || '';
+      const requirements = splitRequirements(requirementsRaw);
+      const logoUrl = window.JCONNECT_IMAGE_FALLBACK?.resolveContentImage(job) || '/assets/img/placeholders/jconnect-default-card.webp';
+      const saved = isJobSaved(job.id);
+      const detailPath = getJobDetailPath(job);
+      const tags = splitList(job.tags || job.skills);
+      const chips = [
+        job.employment_type,
+        job.work_style,
+        job.language,
+        job.category,
+        job.detail_category,
+        ...tags
+      ].filter(hasDisplayValue);
+      return `
+        <div class="job-detail-head">
+          ${hasDisplayValue(company) ? `<div class="job-detail-company">${escapeHtml(company)}</div>` : ''}
+          <h3 class="job-detail-title">${escapeHtml(position)}</h3>
+          ${hasDisplayValue(summary) ? `<p class="job-detail-summary">${escapeHtml(summary)}</p>` : ''}
+
+          ${chips.length ? `<div class="detail-chip-row">${chips.map(chip => `<span class="job-chip">${escapeHtml(chip)}</span>`).join('')}</div>` : ''}
+
+          ${socialShareTriggerHtml({
+            url: getJobDetailUrl(job),
+            title: position,
+            text: jobShareText(job),
+            type: 'job'
+          })}
+
+          <div class="detail-actions">
+            <button class="card-action" type="button" data-detail-copy-id="${escapeHtml(job.id)}">Copy link</button>
+            <a class="card-action primary" href="${escapeHtml(detailPath)}">View details</a>
+            <button class="save-button inline ${saved ? 'saved' : ''}" type="button" data-detail-save-id="${escapeHtml(job.id)}">${saved ? "★ Saved" : "☆ Save"}</button>
+          </div>
+        </div>
+        <div class="detail-logo">
+          <img src="${escapeHtml(logoUrl)}" alt="${escapeHtml(position)} — illustration" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
+        </div>
+
+        <div class="detail-grid">
+          ${detailItem("Region", region)}
+          ${detailItem("Employment type", job.employment_type)}
+          ${detailItem("Working arrangement", job.work_style)}
+          ${detailItem("Pay", salary)}
+          ${detailItem("Language", job.language)}
+          ${detailItem("Category", job.category)}
+          ${detailItem("Subcategory", job.detail_category)}
+          ${detailItem("Visa support", job.visa_support)}
+          ${detailItem("Publication date", formatDisplayDate(job.published_at))}
+          ${detailItem("Application deadline", formatDisplayDate(job.expires_at))}
+          ${detailItem("Last modified", formatDisplayDate(job.last_modified_at))}
+          ${detailItem("Updated", formatDisplayDate(job.updated_at))}
+          ${detailItem("Created", formatDisplayDate(job.created_at))}
+          ${detailItem("Listing source", job.source_name)}
+          ${detailItem('Job ID', job.id)}
+        </div>
+
+        ${detailSection("Job details", details)}
+
+        ${requirements.length ? `
+          <section class="detail-sec">
+            <h4>Requirements and desirable skills</h4>
+            <ul>${requirements.map(r => `<li>${escapeHtml(r)}</li>`).join('')}</ul>
+          </section>
+        ` : ''}
+
+        ${buildApplicationSection(job)}
+
+      `;
+    }
+
+    function setViewMode(mode){
+      currentView = window.JConnectListViews.normalize(mode, 'list');
+      const isGrid = currentView === 'grid';
+      els.mainLayout.classList.toggle('grid-mode', isGrid);
+      els.mainLayout.classList.toggle('list-mode', !isGrid);
+      els.mainLayout.classList.toggle('is-compact-view', currentView === 'compact');
+      const compact = document.getElementById('compactViewBtn');
+      const modes = new Map([[els.listViewBtn,'list'],[els.gridViewBtn,'grid'],[compact,'compact']]);
+      window.JConnectListViews.setButtons([...modes.keys()], currentView, button => modes.get(button));
+    }
+
+    function openListingModal(jobId, returnFocusEl){
+      if (!els.listingModal || !els.listingModalContent) return;
+      if (jobId) selectedId = jobId;
+      const job = filtered.find(j => String(j.id) === String(selectedId));
+      if (!job) return;
+      modalReturnFocus = returnFocusEl || document.activeElement;
+      modalReturnJobId = String(job.id || '');
+      els.listingModalContent.innerHTML = buildJobDetailHtml(job);
+      bindDetailActions(els.listingModalContent);
+      els.listingModal.hidden = false;
+      document.body.classList.add('modal-open');
+      els.listingModalClose.focus({ preventScroll:true });
+    }
+
+    function syncOpenModalContent(){
+      if (!els.listingModal || els.listingModal.hidden || !els.listingModalContent) return;
+      const job = filtered.find(j => String(j.id) === String(selectedId));
+      const focusedSaveId = els.listingModalContent.contains(document.activeElement)
+        ? String(document.activeElement?.getAttribute?.('data-detail-save-id') || '')
+        : '';
+      els.listingModalContent.innerHTML = buildJobDetailHtml(job);
+      bindDetailActions(els.listingModalContent);
+      if (focusedSaveId) {
+        const replacement = [...els.listingModalContent.querySelectorAll('[data-detail-save-id]')]
+          .find(button => String(button.dataset.detailSaveId || '') === focusedSaveId);
+        replacement?.focus({ preventScroll:true });
+      }
+    }
+
+    function bindDetailActions(scope){
+      scope.querySelectorAll('[data-detail-save-id]').forEach(button => {
+        button.addEventListener('click', () => {
+          toggleJobSaved(button.dataset.detailSaveId);
+        });
+      });
+
+      scope.querySelectorAll('[data-detail-copy-id]').forEach(button => {
+        button.addEventListener('click', async () => {
+          const job = filtered.find(j => String(j.id) === String(button.dataset.detailCopyId));
+          if (!job) return;
+          const copied = await copyText(getJobDetailUrl(job));
+          button.textContent = copied ? "Copied" : "Select the URL and copy it";
+          setTimeout(() => { button.textContent = "Copy link"; }, 1800);
+        });
+      });
+    }
+
+    function closeListingModal(){
+      if (!els.listingModal || els.listingModal.hidden) return;
+      els.listingModal.hidden = true;
+      document.body.classList.remove('modal-open');
+      let returnTarget = modalReturnFocus?.isConnected ? modalReturnFocus : null;
+      if (!returnTarget && modalReturnJobId) {
+        const replacementCard = [...els.cards.querySelectorAll('[data-id]')]
+          .find(card => String(card.dataset.id || '') === modalReturnJobId);
+        returnTarget = replacementCard?.querySelector('[data-detail-page-link]') || els.keywordInput;
+      }
+      returnTarget?.focus({ preventScroll:true });
+      modalReturnFocus = null;
+      modalReturnJobId = '';
+    }
+
+    function getModalFocusableElements(){
+      const dialog = els.listingModal?.querySelector('[role="dialog"][aria-modal="true"]');
+      if (!dialog) return [];
+      return Array.from(dialog.querySelectorAll(
+        'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"]), [contenteditable="true"]'
+      )).filter(element => element.getAttribute('aria-hidden') !== 'true' && !element.hasAttribute('hidden'));
+    }
+
+    function handleListingModalKeydown(event){
+      if (!els.listingModal || els.listingModal.hidden) return;
+
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        closeListingModal();
+        return;
+      }
+
+      if (event.key !== 'Tab') return;
+      const focusable = getModalFocusableElements();
+      if (!focusable.length) {
+        event.preventDefault();
+        return;
+      }
+
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const dialog = els.listingModal.querySelector('[role="dialog"][aria-modal="true"]');
+      const focusIsOutside = !dialog?.contains(document.activeElement);
+
+      if (event.shiftKey && (document.activeElement === first || focusIsOutside)) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (document.activeElement === last || focusIsOutside)) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+
+    function resetFilters(){
+      els.keywordInput.value = '';
+      Object.keys(filterState).forEach(key => { filterState[key] = ''; });
+      els.salaryRange.value = '0';
+      if (els.positionSelect) els.positionSelect.value = '';
+      showSavedOnly = false;
+      renderSalaryRangeLabel();
+      filterJobs();
+    }
+
+    function attachEvents(){
+      els.keywordInput.addEventListener('input', filterJobs);
+      els.salaryRange.addEventListener('input', () => {
+        renderSalaryRangeLabel();
+        filterJobs();
+      });
+      els.positionSelect?.addEventListener('change', () => {
+        filterState.position = els.positionSelect.value || '';
+        filterJobs();
+      });
+      els.savedOnlyBtn?.addEventListener('click', () => {
+        showSavedOnly = !showSavedOnly;
+        filterJobs();
+      });
+      els.sortNewestBtn?.addEventListener('click', () => {
+        sortDirection = 'newest';
+        filterJobs();
+      });
+      els.sortOldestBtn?.addEventListener('click', () => {
+        sortDirection = 'oldest';
+        filterJobs();
+      });
+
+      els.resetBtn.addEventListener('click', resetFilters);
+
+      els.listViewBtn.addEventListener('click', () => setViewMode('list'));
+      els.gridViewBtn.addEventListener('click', () => setViewMode('grid'));
+      document.getElementById('compactViewBtn').addEventListener('click', () => setViewMode('compact'));
+      els.listingModalClose.addEventListener('click', closeListingModal);
+      els.listingModal.addEventListener('click', event => {
+        if (event.target.matches('[data-modal-close]')) closeListingModal();
+      });
+      document.addEventListener('keydown', handleListingModalKeydown);
+    }
+
+    attachEvents();
+    setViewMode(currentView);
+    renderSalaryRangeLabel();
+    loadJobs();
+  </script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/social-share.js"></script>
+<script src="/assets/js/en/jc-chat-widget.js?v=20261202b" defer=""></script>
+
+
+<script src="/assets/js/english-search-form.js"></script>
+</body></html>

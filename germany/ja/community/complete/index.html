@@ -22,6 +22,7 @@
 <title>投稿完了 | 掲示板 | J-Connect Germany</title>
 <meta name="description" content="J-Connect Germanyの掲示板投稿完了ページです。管理用URLと投稿内容を確認できます。">
 <meta name="robots" content="noindex, follow">
+<meta name="referrer" content="no-referrer">
   <link rel="canonical" href="https://j-connect-global.com/germany/ja/community/complete/">
   <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/community/complete/">
   <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/community/complete/">
@@ -310,6 +311,8 @@
   document.head.appendChild(js);
 })();
 </script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 
 <body>
@@ -323,6 +326,7 @@
       <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
+      <a class="edition-link" data-edition href="/germany/en/community/complete/" lang="en">English</a>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
         <summary class="header-category-trigger" aria-label="サイトメニュー">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -399,8 +403,8 @@
         投稿は掲示板に掲載されました。編集・募集終了・非公開にする場合は、下の管理用リンク（メールにも記載）から行えます。
       </p>
       <div class="thanks-actions">
-        <a class="jc-button is-primary" href="../">掲示板に戻る</a>
-        <a class="jc-button" href="../post/">別の投稿を作成する</a>
+        <a class="jc-button is-primary" href="/germany/ja/community/">掲示板に戻る</a>
+        <a class="jc-button" href="/germany/ja/community/post/">別の投稿を作成する</a>
       </div>
     </section>
 
@@ -413,8 +417,8 @@
         </div>
         <div id="submissionSummary"></div>
         <div class="thanks-actions bottom-actions">
-          <a class="jc-button is-primary" href="../">掲示板に戻る</a>
-          <a class="jc-button" href="../post/">別の投稿を作成する</a>
+          <a class="jc-button is-primary" href="/germany/ja/community/">掲示板に戻る</a>
+          <a class="jc-button" href="/germany/ja/community/post/">別の投稿を作成する</a>
         </div>
       </div>
     </section>
@@ -465,7 +469,8 @@
 
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
-<script>
+<script src="/assets/js/community-edition-links.js"></script>
+<script data-english-localize>
 (function() {
   const LAST_SUBMISSION_KEY = 'jconnectCommunityLastSubmission';
 
@@ -496,7 +501,7 @@
   function formatDateTime(value) {
     const date = value ? new Date(value) : null;
     if (!date || Number.isNaN(date.getTime())) return '';
-    return date.toLocaleString('ja-JP', {
+    return date.toLocaleString(document.documentElement.lang === 'en' ? 'en-GB' : 'ja-JP', {
       year: 'numeric',
       month: '2-digit',
       day: '2-digit',
@@ -515,41 +520,45 @@
     `;
   }
 
-  function safeCommunityUrl(value, fallback) {
+  function safeCommunityUrl(value, postId) {
     const raw = String(value || '').trim();
-    if (!raw) return fallback || '';
+    if (!raw) return '';
     try {
       const url = new URL(raw, location.origin);
-      if (url.origin === location.origin && url.pathname.startsWith('/germany/ja/community/')) {
-        return url.pathname + url.search + url.hash;
+      if (url.origin !== location.origin) return '';
+      if (/^\/germany\/(?:ja|en)\/community\/post\/$/.test(url.pathname)) {
+        const id = url.searchParams.get('id');
+        if (id && (!postId || id === String(postId))) return url.pathname + '?id=' + encodeURIComponent(id) + url.hash;
       }
+      const detail = url.pathname.match(/^\/germany\/(?:ja|en)\/community\/posts\/([^/]+)\/$/);
+      if (detail && (!postId || decodeURIComponent(detail[1]) === String(postId))) return url.pathname + url.hash;
     } catch (error) {}
-    return fallback || '';
+    return '';
   }
 
   function linkPanel(snapshot) {
     if (!snapshot) return '';
-    const fallbackPublicUrl = snapshot.responsePostId ? '/germany/ja/community/post/?id=' + encodeURIComponent(snapshot.responsePostId) : '';
-    const publicUrl = safeCommunityUrl(snapshot.publicUrl, fallbackPublicUrl);
-    const manageUrl = safeCommunityUrl(snapshot.manageUrl, '');
+    const links = window.JConnectCommunityEditionLinks;
+    const publicUrl = links.publicPostUrl(snapshot.responsePostId, safeCommunityUrl(snapshot.publicUrl, snapshot.responsePostId));
+    const manageUrl = links.managementUrl(snapshot.manageUrl);
     return `
       <div class="completion-panel" style="margin-top:14px">
         <div class="thanks-card-head">
           <p class="section-kicker">OWNER ACCESS</p>
-          <h2>投稿の編集・募集終了</h2>
-          <p>管理用URLは投稿者だけが使うリンクです。メールでも同じ管理用リンクをお送りします。</p>
+          <h2>${escapeHtml('投稿の編集・募集終了')}</h2>
+          <p>${escapeHtml('管理用URLは投稿者だけが使うリンクです。メールでも同じ管理用リンクをお送りします。')}</p>
         </div>
         ${manageUrl ? `
           <div class="completion-copy-row">
-            <input id="manageUrlField" readonly value="${escapeHtml(manageUrl)}" aria-label="管理用URL">
-            <button class="jc-button" type="button" data-copy-target="manageUrlField">コピー</button>
+            <input id="manageUrlField" readonly value="${escapeHtml(manageUrl)}" aria-label="${escapeHtml('管理用URL')}">
+            <button class="jc-button" type="button" data-copy-target="manageUrlField">${escapeHtml('コピー')}</button>
           </div>
           <div class="thanks-actions" style="margin-top:10px">
-            <a class="jc-button is-primary" href="${escapeHtml(manageUrl)}">投稿を管理する</a>
-            ${publicUrl ? `<a class="jc-button" href="${escapeHtml(publicUrl)}">公開ページを開く</a>` : ''}
+            <a class="jc-button is-primary" href="${escapeHtml(manageUrl)}">${escapeHtml('投稿を管理する')}</a>
+            ${publicUrl ? `<a class="jc-button" href="${escapeHtml(publicUrl)}">${escapeHtml('公開ページを開く')}</a>` : ''}
           </div>
         ` : `
-          <p class="fallback-message">管理用URLは投稿時の非公開メールアドレス宛に送信されます。メール内の管理用リンクから操作してください。</p>
+          <p class="fallback-message">${escapeHtml('管理用URLは投稿時の非公開メールアドレス宛に送信されます。メール内の管理用リンクから操作してください。')}</p>
         `}
       </div>
     `;
@@ -560,20 +569,21 @@
     if (!container) return;
 
     if (!snapshot) {
-      container.innerHTML = '<div class="fallback-message">送信内容の一時表示データが見つかりませんでした。投稿は掲示板に掲載されています。管理用リンクは投稿完了メールをご確認ください。</div>';
+      container.innerHTML = `<div class="fallback-message">${escapeHtml('送信内容の一時表示データが見つかりませんでした。投稿は掲示板に掲載されています。管理用リンクは投稿完了メールをご確認ください。')}</div>`;
       return;
     }
 
+    const displayLabel = window.JConnectCommunityEditionLinks.displayLabel;
     container.innerHTML = `
       <div class="summary-grid">
-        ${summaryItem('投稿カテゴリ', snapshot.category1)}
-        ${summaryItem('投稿の種類', snapshot.category2)}
+        ${summaryItem('投稿カテゴリ', displayLabel(snapshot.category1))}
+        ${summaryItem('投稿の種類', displayLabel(snapshot.category2))}
         ${summaryItem('タイトル', snapshot.title, true)}
         ${summaryItem('本文', snapshot.body, true)}
-        ${summaryItem('国', snapshot.country)}
-        ${summaryItem('都市', snapshot.city)}
+        ${summaryItem('国', displayLabel(snapshot.country))}
+        ${summaryItem('都市', displayLabel(snapshot.city))}
         ${summaryItem('価格', snapshot.price)}
-        ${summaryItem(snapshot.date_label || '目安日', snapshot.date_value || snapshot.availability_date)}
+        ${summaryItem(displayLabel(snapshot.date_label) || '目安日', snapshot.date_value || snapshot.availability_date)}
         ${summaryItem('ニックネーム', snapshot.nickname)}
         ${summaryItem('送信日時', formatDateTime(snapshot.submittedAt))}
       </div>

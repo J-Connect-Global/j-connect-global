@@ -1,0 +1,87 @@
+{
+  "run": 46999236024,
+  "artifact": 15690080052,
+  "artifact_sha256": "d286b6d93b7fec414dff1638153135cb3c13ddd1993db6d1d3def0cf17382b98",
+  "source_main": "d7e42b9e7fbaace507897eaef5cc020e651b3315",
+  "pages": [
+    {
+      "key": "events/frankfurt-book-fair-2026-guide",
+      "draft_sha256": "a96ce6929acc86e9e74a285d79963a5d1731ee0b4cf641270f3b868e8a855444",
+      "passages": 74,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/germany-christmas-markets-2026",
+      "draft_sha256": "05359e6e124b8428466c5ad12278c746533855849f84ea87b5eb661b4752148c",
+      "passages": 125,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/japan-day-duesseldorf",
+      "draft_sha256": "1d4e40901fb061c547570a1f4adba7af3d9578572ab5287e6641f7a9fae5655e",
+      "passages": 66,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reviewed each passage against the current Japanese article and rendered inventory. Verified 24th edition, Saturday 22 May 2027, named venues, approximate 15,000 residents, and all three attributed photographs and licences. Corrected cosplay, multiple expressions of Japan, time-of-day guidance, inline link fragments and photographer credits.",
+      "official_sources_checked": ["https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e", "https://www.visitduesseldorf.de/en/experience/sights/little-tokyo", "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_(DE),_Japan-Tag,_Feuerwerk_--_2022_--_0156.jpg", "https://commons.wikimedia.org/wiki/File:Japan-Tag_2016_04.jpg", "https://commons.wikimedia.org/wiki/File:Japantag_in_D%C3%BCsseldorf,_2024_(04).jpg"]
+    },
+    {
+      "key": "events/news/building-modernisation-law-germany-2026",
+      "draft_sha256": "c0aaf8e3b2d02b2eac7c29d2c7cf6e075cb7ac57e7c90b1b2f3cf8108bf598a7",
+      "passages": 74,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/news/germany-inflation-september-2026",
+      "draft_sha256": "9038871d0cdb97d63dfd6cf354f29ae0738de4dd98544276070b1cb232b2202e",
+      "passages": 102,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "jobs/c",
+      "draft_sha256": "77d2e79de644a6ccc9401ae791e75783e60186e0b936849dabd4437b051672ab",
+      "passages": 27,
+      "status": "reviewed",
+      "notes": "Pre-existing manually edited catalogue from 69e21dcdc17cf7d93e40bc3a171608f3f30a760b; do not overwrite with the later machine draft. Included in the approved-route build and generated-detail checks."
+    },
+    {
+      "key": "jobs/posting",
+      "draft_sha256": "6bfb4d43faf67c38f9afeaf38a8ee0a97322a5b8ac06bd29cc008f0bc57c92ce",
+      "passages": 116,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "learn-german/travel-german-phrases",
+      "draft_sha256": "b52ceb5601335ba70c25e4d549e8e633c5b1eef76230d05feca9946837c690f4",
+      "passages": 168,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/amsterdam-weekend-trip",
+      "draft_sha256": "db381e3f7007dfc0d769598973a45ab9db64d472a0ad377dc124ad6143c334d4",
+      "passages": 80,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/iran-culture-guide",
+      "draft_sha256": "3f9de91c05bcfbc39e501a827c2886a0b68a3956df935f9d95816b2a9cfd8689",
+      "passages": 121,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/nrw-public-holidays-2027",
+      "draft_sha256": "6874d943838ad7bdb5f546964e1cc92de3a6c28423c4d150b3aa203cdc8d4e8e",
+      "passages": 153,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    }
+  ]
+}

@@ -18,6 +18,7 @@ const contentTypes = new Map([
   [".js", "text/javascript; charset=utf-8"],
   [".json", "application/json; charset=utf-8"],
   [".mjs", "text/javascript; charset=utf-8"],
+  [".mp4", "video/mp4"],
   [".png", "image/png"],
   [".svg", "image/svg+xml"],
   [".txt", "text/plain; charset=utf-8"],
@@ -34,8 +35,29 @@ function sendText(response, statusCode, body, method = "GET") {
   response.end(method === "HEAD" ? undefined : body);
 }
 
-function sendFile(response, resolved, statusCode, method) {
+function sendFile(response, resolved, statusCode, method, rangeHeader) {
   const type = contentTypes.get(path.extname(resolved.filePath).toLowerCase()) || "application/octet-stream";
+  if (statusCode === 200 && type === "video/mp4" && rangeHeader) {
+    const size = resolved.fileStat.size;
+    const match = /^bytes=(\d*)-(\d*)$/.exec(rangeHeader);
+    const start = match?.[1] ? Number(match[1]) : Math.max(0, size - Number(match?.[2] || 0));
+    const end = match?.[1] && match[2] ? Math.min(Number(match[2]), size - 1) : size - 1;
+    if (!match || !Number.isSafeInteger(start) || !Number.isSafeInteger(end) || start > end || start >= size) {
+      response.writeHead(416, { "content-range": `bytes */${size}` });
+      response.end();
+      return;
+    }
+    response.writeHead(206, {
+      "cache-control": "no-store",
+      "content-type": type,
+      "content-range": `bytes ${start}-${end}/${size}`,
+      "content-length": end - start + 1,
+      "accept-ranges": "bytes"
+    });
+    if (method === "HEAD") response.end();
+    else createReadStream(resolved.filePath, {start, end}).pipe(response);
+    return;
+  }
   response.writeHead(statusCode, {
     "cache-control": "no-store",
     "content-length": resolved.fileStat.size,
@@ -100,7 +122,7 @@ const server = createServer(async (request, response) => {
       return;
     }
 
-    sendFile(response, resolved, 200, request.method);
+    sendFile(response, resolved, 200, request.method, request.headers.range);
   } catch (error) {
     if (error?.code === "ENOENT" || error?.code === "ENOTDIR") {
       await sendNotFound(response, request.method);

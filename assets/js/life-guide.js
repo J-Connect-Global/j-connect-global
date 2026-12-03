@@ -22,20 +22,40 @@
     'バイエルン': /バイエルン|ミュンヘン/,
     'ハンブルク': /ハンブルク/
   };
+  const english = document.documentElement.lang === 'en';
+  const labels = {
+    '住民登録': 'Address registration', '初渡独': 'New arrivals', '引っ越し': 'Moving home',
+    '賃貸': 'Renting', 'デュッセルドルフ': 'Düsseldorf', '健康保険': 'Health insurance', '医療': 'Healthcare',
+    '買い物': 'Shopping', '年末年始': 'Christmas and New Year', 'クリスマス': 'Christmas',
+    '子連れ': 'With children', 'スーパー': 'Supermarkets', '本帰国': 'Returning to Japan',
+    '出生届': 'Birth registration', '国籍留保': 'Retaining Japanese nationality', '出産': 'Childbirth',
+    '税金': 'Tax', 'かかりつけ医': 'Family doctors', '2026年': '2026', '2027年': '2027',
+    '滞在許可': 'Residence permits', 'ビザ': 'Visas', '外国人局': 'Immigration office',
+    'ドイツ就職': 'Finding a job', 'アルバイト': 'Part-time jobs', '解約': 'Ending contracts',
+    '社会保険': 'Social insurance', '育児給付': 'Parental allowance', '児童手当': 'Child benefit',
+    '子育て': 'Raising children', '在留届': 'Japanese consular registration', '年金': 'Pensions',
+    '仕事': 'Work', '役所・滞在': 'Authorities and residence', '行政・滞在': 'Administration and residence',
+    '季節・文化': 'Seasons and culture', '医療・健康': 'Health and healthcare',
+    '家族・子育て': 'Families and children', '仕事・お金': 'Work and money', '交通・車': 'Transport and driving',
+    '暮らし・買い物': 'Daily life and shopping', 'お金・税金': 'Money and tax', '住まい': 'Housing',
+    '留学生': 'International students', '働く人': 'Working people', 'ベルリン': 'Berlin',
+    'バイエルン': 'Bavaria', 'ハンブルク': 'Hamburg'
+  };
+  const displayLabel = value => english ? (labels[value] || value) : value;
   const cards = Array.from(grid.children, node => {
     const link = node.querySelector('a.life-card-link');
     const title = link.getAttribute('aria-label');
     const fields = node.dataset;
     const tags = fields.tags.split(/\s+/).filter(Boolean);
-    const text = `${title} ${node.querySelector('p').textContent} ${fields.search || ''} ${fields.category} ${tags.join(' ')}`.normalize('NFKC').toLowerCase();
-    const topics = `${title} ${fields.category} ${tags.join(' ')}`;
+    const text = `${title} ${node.querySelector('p').textContent} ${fields.search || ''} ${displayLabel(fields.category)} ${tags.map(displayLabel).join(' ')}`.normalize('NFKC').toLowerCase();
+    const topics = `${fields.search || ''} ${title} ${fields.category} ${tags.join(' ')}`;
     const matching = patterns => Object.keys(patterns).filter(key => patterns[key].test(topics));
-    return { node, link, title, url: link.getAttribute('href'), category: fields.category, tags, published: fields.published, text, audience: matching(topicPatterns), region: matching(regionPatterns) };
+    return { node, link, title, url: link.getAttribute('href').replace('/germany/en/', '/germany/ja/'), category: fields.category, tags, published: fields.published, text, audience: matching(topicPatterns), region: matching(regionPatterns) };
   });
   const tagCounts = new Map();
   cards.forEach(card => new Set(card.tags).forEach(value => tagCounts.set(value, (tagCounts.get(value) || 0) + 1)));
   function addOptions(select, values) {
-    for (const value of [...new Set(values)].sort((a, b) => a.localeCompare(b, 'ja'))) select.add(new Option(value, value));
+    for (const value of [...new Set(values)].sort((a, b) => displayLabel(a).localeCompare(displayLabel(b), english ? 'en' : 'ja'))) select.add(new Option(displayLabel(value), value));
   }
   addOptions(category, cards.map(card => card.category));
   addOptions(audience, cards.flatMap(card => card.audience));
@@ -49,7 +69,7 @@
     for (const value of [...keys.filter(key => [...select.options].some(option => option.value === key)), '']) {
       const button = document.createElement('button');
       button.type = 'button';
-      button.textContent = value || 'すべて';
+      button.textContent = displayLabel(value) || (english ? 'All' : 'すべて');
       button.dataset.shortcut = select.name;
       button.value = value;
       group.append(button);
@@ -101,18 +121,19 @@
       const button = card.node.querySelector('[data-living-save]');
       button.textContent = kept ? '★' : '☆';
       button.setAttribute('aria-pressed', String(kept));
-      button.setAttribute('aria-label', `${kept ? '保存を解除' : '保存'}：${card.title}`);
+      button.setAttribute('aria-label', english ? `${kept ? 'Remove bookmark' : 'Save'}: ${card.title}` : `${kept ? '保存を解除' : '保存'}：${card.title}`);
     });
     const hasFilter = !!(q.value || category.value || tag.value || audience.value || region.value || saved.checked);
-    status.textContent = hasFilter ? `${matched}件の記事が見つかりました` : '';
+    status.textContent = hasFilter ? (english ? `${matched} ${matched === 1 ? 'article' : 'articles'} found` : `${matched}件の記事が見つかりました`) : '';
     empty.hidden = matched !== 0;
     more.hidden = matched <= limit;
-    more.textContent = `もっと見る（残り${Math.max(0, matched - limit)}件）`;
+    more.textContent = english ? `Show more (${Math.max(0, matched - limit)} remaining)` : `もっと見る（残り${Math.max(0, matched - limit)}件）`;
     hub.dataset.view = mode;
     window.JConnectListViews.apply(grid, mode, views, button => button.dataset.livingView);
     sidebar.hidden = mode !== 'list';
     sidebar.querySelectorAll('[data-shortcut]').forEach(button => button.setAttribute('aria-pressed', String(form.elements[button.dataset.shortcut].value === button.value)));
-    filterToggle.textContent = `絞り込み${[category, audience, region].some(field => field.value) ? '（選択中）' : ''}`;
+    const filtered = [category, audience, region].some(field => field.value);
+    filterToggle.textContent = english ? (filtered ? 'Filters (active)' : 'Filters') : `絞り込み${filtered ? '（選択中）' : ''}`;
   }
   function apply() { limit = pageSize(); writeLocation(); show(); }
   form.addEventListener('submit', event => { event.preventDefault(); apply(); });

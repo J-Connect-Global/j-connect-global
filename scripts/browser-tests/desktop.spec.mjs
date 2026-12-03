@@ -1026,14 +1026,21 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   await page.addInitScript(() => {
     localStorage.setItem("jconnect_cookie_consent", "denied");
     window.jconnectTestSpeech = [];
+    window.jconnectTestSpeakers = [];
+    window.jconnectTestVoices = [];
+    window.jconnectTestRates = [];
     window.jconnectTestClipboard = "";
     Object.defineProperty(window, "SpeechSynthesisUtterance", { configurable: true, value: class {
       constructor(text) { this.text = text; }
     }});
     Object.defineProperty(window, "speechSynthesis", { configurable: true, value: {
-      getVoices: () => [], cancel: () => {},
+      getVoices: () => [{ lang: "de-DE", name: "Charon" }, { lang: "de-DE", name: "Kore" }], cancel: () => {},
       speak: utterance => {
         window.jconnectTestSpeech.push(utterance.text);
+        window.jconnectTestVoices.push(utterance.voice?.name);
+        window.jconnectTestRates.push(utterance.rate);
+        const turn = document.querySelector('.learn-dialogue--photo .is-speaking');
+        window.jconnectTestSpeakers.push(turn?.closest('.learn-dialogue--photo').dataset.activeSpeaker);
         setTimeout(() => utterance.onend?.(), 0);
       }
     }});
@@ -1042,12 +1049,45 @@ test("German conversation practice offers accessible dialogue, speech and mail c
     }});
   });
   await openRoute(page, "/germany/ja/learn-german/hospital-phrases/");
+  const practiceLinks = page.locator("[data-learn-tools]");
+  await expect(practiceLinks).toHaveCount(2);
+  for (const links of await practiceLinks.all()) {
+    await expect(links.getByRole("link", { name: /AI会話練習/ })).toHaveAttribute("href", "/germany/ja/tools/conversation/");
+    await expect(links.getByRole("link", { name: /ドイツ語単語カード/ })).toHaveAttribute("href", "/germany/ja/learn-german/flashcards/?deck=all-levels-4000");
+  }
+  await assertWcagTextContrast(page, ".learn-tool-card__title", "practice link title");
+  await assertWcagTextContrast(page, ".learn-tool-card__detail", "practice link detail");
   const dialogues = page.locator(".learn-dialogue");
   await expect(dialogues).toHaveCount(6);
   const dialogue = dialogues.first();
-  const firstAvatar = await dialogue.locator(".learn-dialogue-turn:not(.is-own) .learn-dialogue-avatar").first().boundingBox();
-  const ownAvatar = await dialogue.locator(".learn-dialogue-turn.is-own .learn-dialogue-avatar").first().boundingBox();
-  expect(ownAvatar.x).toBeGreaterThan(firstAvatar.x + 100);
+  await expect(page.locator(".learn-dialogue--photo")).toHaveCount(6);
+  await dialogue.scrollIntoViewIfNeeded();
+  const other = await dialogue.locator('[data-character="other"]').boundingBox();
+  const own = await dialogue.locator('[data-character="own"]').boundingBox();
+  const script = await dialogue.locator('.learn-dialogue-script').boundingBox();
+  expect(other.x + other.width).toBeLessThan(script.x);
+  expect(script.x + script.width).toBeLessThan(own.x);
+  await expect.poll(() => dialogue.locator('img').evaluateAll(images => images.every(image => image.complete && image.naturalWidth > 0))).toBe(true);
+  await expect(dialogue.locator('[data-character="own"] img')).toHaveAttribute('src', /hospital-roleplay-caller-male\.webp$/);
+  await expect(dialogue.locator('.learn-dialogue-turn.is-own [data-learn-de]').first()).toHaveAttribute('data-learn-voice', 'standard');
+  await expect(dialogue.locator('.learn-dialogue-turn:not(.is-own) [data-learn-de]').first()).toHaveAttribute('data-learn-voice', 'dialogue');
+  const consultation = page.locator('[data-roleplay-mode="in-person"]');
+  await expect(consultation).toHaveCount(1);
+  await expect(consultation.locator('[data-character="other"] img')).toHaveAttribute('src', /hospital-roleplay-doctor\.webp$/);
+  await expect(consultation.locator('[data-character="own"] img')).toHaveAttribute('src', /hospital-roleplay-patient-male\.webp$/);
+  const speed = dialogue.getByRole("slider", { name: "再生速度" });
+  await expect(speed).toHaveValue("1");
+  await speed.press("ArrowLeft");
+  await speed.press("ArrowLeft");
+  await expect(speed).toHaveValue("0.8");
+  await expect(page.locator('.learn-playback-settings input[type="range"]')).toHaveValue("0.8");
+  const sample = dialogue.locator('.learn-spoken-example').first();
+  await sample.locator('summary').click();
+  await expect(dialogue.locator('[data-learn-de]').first()).toHaveText('Arztpraxis Dr. Weber, guten Morgen.');
+  await expect(sample.locator('p')).toHaveText('Arztpraxis [Name], guten Morgen.');
+  await sample.getByRole('button', { name: 'テンプレートをコピー' }).click();
+  await expect.poll(() => page.evaluate(() => window.jconnectTestClipboard)).toBe('Arztpraxis [Name], guten Morgen.');
+  await sample.locator('summary').click();
   const translations = dialogue.locator("[data-learn-translation]");
   await expect(translations.first()).toBeVisible();
   await dialogue.getByRole("button", { name: "日本語を隠す" }).click();
@@ -1058,6 +1098,13 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   const expectedTurns = await dialogue.locator("[data-learn-de]").count();
   await expect.poll(() => page.evaluate(() => window.jconnectTestSpeech.length)).toBe(expectedTurns);
   await expect(dialogue.getByRole("button", { name: "会話を通して聞く" })).toHaveAttribute("aria-pressed", "false");
+  const expectedSpeakers = await dialogue.locator('.learn-dialogue-turn').evaluateAll(turns => turns.map(turn => turn.classList.contains('is-own') ? 'own' : 'other'));
+  expect(await page.evaluate(() => window.jconnectTestSpeakers)).toEqual(expectedSpeakers);
+  expect(await page.evaluate(() => window.jconnectTestSpeech[0])).toBe('Arztpraxis Dr. Weber, guten Morgen.');
+  expect(await page.evaluate(() => window.jconnectTestRates)).toEqual(expectedSpeakers.map(() => 0.8));
+  expect(await page.evaluate(() => window.jconnectTestVoices)).toEqual(expectedSpeakers.map(role => role === "own" ? "Charon" : "Kore"));
+  await expect(dialogue.locator('.is-speaking')).toHaveCount(0);
+  await expect(page.locator('[data-active-speaker]')).toHaveCount(0);
   await dialogue.getByRole("button", { name: "ドイツ語をコピー" }).first().click();
   const firstGerman = await dialogue.locator("[data-learn-de]").first().textContent();
   await expect.poll(() => page.evaluate(() => window.jconnectTestClipboard)).toBe(firstGerman.trim());
@@ -1065,10 +1112,141 @@ test("German conversation practice offers accessible dialogue, speech and mail c
   await activateDarkMode(page);
   await assertWcagTextContrast(page, ".learn-dialogue-german", "German dialogue in dark mode");
   await assertWcagTextContrast(page, ".learn-dialogue-japanese", "Japanese dialogue in dark mode");
+  await assertWcagTextContrast(page, ".learn-tool-card__title", "practice link title in dark mode");
+  await assertWcagTextContrast(page, ".learn-tool-card__detail", "practice link detail in dark mode");
   await openRoute(page, "/germany/ja/learn-german/work-email-phrases/");
+  await expect(page.locator("[data-learn-tools]")).toHaveCount(2);
+  await expect(page.locator('.learn-playback-settings input[type="range"]')).toHaveValue("0.8");
   await expect(page.getByRole("button", { name: "メール文をコピー" })).toHaveCount(15);
   await page.getByRole("button", { name: "メール文をコピー" }).first().click();
   const copied = await page.evaluate(() => window.jconnectTestClipboard);
   expect(copied).toContain("Betreff:");
   expect(copied).toContain("Mit freundlichen Grüßen");
+  await openRoute(page, "/germany/ja/learn-german/cafe-restaurant-phrases/");
+  await expect(page.locator('.learn-dialogue--photo')).toHaveCount(2);
+  const cafe = page.locator('.learn-dialogue--photo').first();
+  await expect(cafe.locator('[data-character="other"] img')).toHaveAttribute('src', /roleplay-cafe-server\.webp$/);
+  await expect(cafe.locator('[data-character="own"] img')).toHaveAttribute('src', /roleplay-customer-male\.webp$/);
+  await expect(cafe.locator('.learn-dialogue-turn.is-own [data-learn-de]').first()).toHaveAttribute('data-learn-voice', 'standard');
+  await expect(cafe.getByRole('slider', { name: '再生速度' })).toHaveValue('0.8');
+});
+
+test('German conversation library switches views and reuses every published dialogue', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    window.librarySpeech = [];
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class { constructor(text) { this.text = text; } } });
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+      getVoices: () => [{ lang: 'de-DE', name: 'Male' }, { lang: 'de-DE', name: 'Female' }],
+      cancel: () => {}, speak: utterance => { window.librarySpeech.push(utterance.text); }
+    }});
+  });
+  await openRoute(page, '/germany/ja/learn-german/conversations/');
+  const library = page.locator('[data-conversation-library]');
+  const cards = library.locator('[data-conversation-id]');
+  const total = await cards.count();
+  expect(total).toBeGreaterThanOrEqual(37);
+  expect(await cards.locator('.conversation-library-cover').evaluateAll(images => new Set(images.map(image => image.getAttribute('src'))).size)).toBe(total);
+  await expect(cards.locator('.conversation-library-card-source')).toHaveCount(total);
+  await expect(library).toHaveAttribute('data-view', 'gallery');
+  await expect(library.locator('[data-conversation-count]')).toHaveText(`${total} 件の会話`);
+  const inventory = await page.evaluate(async () => {
+    const entries = [...document.querySelectorAll('[data-conversation-id]')];
+    const sources = [...new Set(entries.map(card => card.dataset.source))];
+    const variants = await (await fetch('/assets/data/learn-german/conversation-variants.json')).json();
+    return Promise.all(sources.map(async url => {
+      const doc = new DOMParser().parseFromString(await (await fetch(url)).text(), 'text/html');
+      const dialogues = [...doc.querySelectorAll('.article-body [data-learn-dialogue]')];
+      const references = entries.filter(card => card.dataset.source === url);
+      return { complete: references.length === dialogues.length, valid: references.every(card => {
+        const dialogue = dialogues[Number(card.dataset.index)];
+        const source = new URL(card.querySelector('a').href);
+        const heading = doc.getElementById(decodeURIComponent(source.hash.slice(1)));
+        return dialogue && heading && dialogue.getAttribute('aria-label') === heading.textContent
+          && dialogue.querySelectorAll('[data-learn-variant]').length === 3
+          && variants[dialogue.dataset.learnVariantKey]?.length === 2
+          && dialogue.querySelector('.learn-dialogue-source a').getAttribute('href') === card.querySelector('a').getAttribute('href');
+      }) };
+    }));
+  });
+  expect(inventory.every(item => item.complete && item.valid)).toBe(true);
+  await library.locator('[data-conversation-category]').selectOption('medical');
+  await library.locator('[data-conversation-level]').selectOption('A1');
+  await library.locator('[data-conversation-search]').fill('専門医に紹介状');
+  const match = cards.filter({ hasText: '専門医に紹介状について確認する' });
+  await expect(match).toBeVisible();
+  await expect(library.locator('[data-conversation-count]')).toHaveText('1 件の会話');
+  await match.getByRole('button', { name: '聞く' }).click();
+  await expect(match.getByRole('button', { name: '停止' })).toHaveAttribute('aria-pressed', 'true');
+  await expect.poll(() => page.evaluate(() => window.librarySpeech.length)).toBe(1);
+  await match.getByRole('button', { name: '停止' }).click();
+  await match.getByRole('button', { name: '会話を開く' }).click();
+  await expect(library).toHaveAttribute('data-view', 'player');
+  await assertWcagTextContrast(page, '.conversation-library-card.is-selected .conversation-library-meta span:nth-child(2)', 'selected conversation category');
+  await assertWcagTextContrast(page, '.conversation-library-card.is-selected p', 'selected conversation details');
+  const dialogue = library.locator('[data-learn-dialogue]');
+  await expect(dialogue).toBeVisible();
+  await expect(dialogue).toHaveAttribute('aria-label', /専門医に紹介状/);
+  await expect(dialogue.locator('[data-character]')).toHaveCount(2);
+  await expect(dialogue.getByRole('tab')).toHaveCount(3);
+  await expect(dialogue.locator('.learn-dialogue-source a')).toHaveAttribute('href', /hospital-phrases\/#/);
+  await expect(library.locator('[data-player-source]')).toHaveAttribute('href', /hospital-phrases\/#/);
+  await dialogue.getByRole('button', { name: '日本語を隠す' }).click();
+  await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  const second = dialogue.getByRole('tab').nth(1);
+  const third = dialogue.getByRole('tab').nth(2);
+  await second.click();
+  await expect(second).toHaveAttribute('aria-selected', 'true');
+  await expect(dialogue.locator('[data-learn-de]').first()).toHaveText('Guten Tag. Ich möchte einen Termin bei einem Facharzt vereinbaren.');
+  await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  await second.press('ArrowRight');
+  await expect(third).toHaveAttribute('aria-selected', 'true');
+  await expect(dialogue.locator('[data-learn-de]').first()).toHaveText('Guten Tag. Was kann ich für Sie tun?');
+  await dialogue.getByRole('button', { name: '会話を通して聞く' }).click();
+  await expect.poll(() => page.evaluate(() => window.librarySpeech.at(-1))).toBe('Guten Tag. Was kann ich für Sie tun?');
+  await dialogue.getByRole('tab').first().click();
+  await expect(dialogue.getByRole('button', { name: '会話を通して聞く' })).toHaveAttribute('aria-pressed', 'false');
+  await dialogue.getByRole('slider', { name: '再生速度' }).evaluate(el => { el.value = '0.8'; el.dispatchEvent(new Event('input', { bubbles: true })); });
+  await library.getByRole('button', { name: 'カード一覧', exact: true }).click();
+  await expect(library).toHaveAttribute('data-view', 'gallery');
+  await library.getByRole('button', { name: '学習ビュー' }).click();
+  await expect(dialogue.getByRole('slider', { name: '再生速度' })).toHaveValue('0.8');
+  await expect(dialogue.locator('[data-learn-translation]').first()).toBeHidden();
+  await page.reload();
+  await expect(library).toHaveAttribute('data-view', 'player');
+  await expect(dialogue).toHaveAttribute('aria-label', /専門医に紹介状/);
+  await expect(dialogue.getByRole('slider', { name: '再生速度' })).toHaveValue('0.8');
+  await assertNoHorizontalOverflow(page);
+  await library.locator('[data-conversation-search]').fill('no-matching-conversation-xyz');
+  await expect(library.locator('[data-conversation-empty]')).toBeVisible();
+  await expect(dialogue).toHaveCount(0);
+});
+
+
+test('German conversation automatically follows the current spoken turn without jumping on single-phrase playback', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class { constructor(text) { this.text = text; } } });
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+      getVoices: () => [{ lang: 'de-DE', name: 'Male' }, { lang: 'de-DE', name: 'Female' }],
+      cancel: () => {}, speak: utterance => { window.currentDialogueUtterance = utterance; }
+    }});
+  });
+  await openRoute(page, '/germany/ja/learn-german/conversations/');
+  await page.locator('[data-conversation-search]').fill('初めて診療所に電話する');
+  await page.locator('[data-conversation-id]:visible button[data-open-conversation]').click();
+  const dialogue = page.locator('[data-conversation-player] [data-learn-dialogue]');
+  const follow = dialogue.getByRole('button', { name: '自動スクロール' });
+  await expect(follow).toHaveAttribute('aria-pressed', 'true');
+  await dialogue.getByRole('button', { name: '会話を通して聞く' }).click();
+  const initialY = await page.evaluate(() => scrollY);
+  await page.evaluate(() => { for (let i = 0; i < 9; i++) window.currentDialogueUtterance.onend(); });
+  await expect(dialogue.locator('.learn-dialogue-turn.is-speaking')).toHaveCount(1);
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(initialY + 100);
+  await expect.poll(() => dialogue.locator('.learn-dialogue-turn.is-speaking').evaluate(el => {
+    const bounds = el.getBoundingClientRect(); return bounds.top >= 100 && bounds.bottom < innerHeight;
+  })).toBe(true);
+  await follow.click();
+  await expect(follow).toHaveAttribute('aria-pressed', 'false');
+  await dialogue.getByRole('button', { name: '読み上げを停止' }).first().click();
 });

@@ -355,6 +355,8 @@ textarea:focus{
 
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"WebPage","name":"お問い合わせ","description":"J-Connect Germany へのお問い合わせ、掲載相談、運営への連絡に使うページです。","inLanguage":"ja","url":"https://j-connect-global.com/germany/ja/contact/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://j-connect-global.com/germany/ja/"},{"@type":"ListItem","position":2,"name":"このサイトについて","item":"https://j-connect-global.com/germany/ja/about/"},{"@type":"ListItem","position":3,"name":"お問い合わせ","item":"https://j-connect-global.com/germany/ja/contact/"}]}</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
 <!-- LAYOUT:ja-header:start -->
@@ -366,6 +368,7 @@ textarea:focus{
       <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
+      <a class="edition-link" data-edition href="/germany/en/contact/" lang="en">English</a>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
         <summary class="header-category-trigger" aria-label="サイトメニュー">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -475,14 +478,14 @@ textarea:focus{
               <label for="type">お問い合わせ種別</label>
               <select id="type" name="inquiry_type" required>
                 <option value="">選択してください</option>
-                <option>一般のお問い合わせ</option>
-                <option>掲載内容の修正依頼</option>
-                <option>新規掲載のご相談</option>
-                <option>広告・提携のご相談</option>
-                <option>求人掲載のご相談</option>
-                <option>不具合報告</option>
-                <option value="体験談の投稿">体験談の投稿（記事への掲載）</option>
-                <option>その他</option>
+                <option value="一般のお問い合わせ">一般のお問い合わせ</option>
+                <option value="掲載内容の修正依頼">掲載内容の修正依頼</option>
+                <option value="新規掲載のご相談">新規掲載のご相談</option>
+                <option value="広告・提携のご相談">広告・提携のご相談</option>
+                <option value="求人掲載のご相談">求人掲載のご相談</option>
+                <option value="不具合報告">不具合報告</option>
+                <option data-experience value="体験談の投稿">体験談の投稿（記事への掲載）</option>
+                <option value="その他">その他</option>
               </select>
             </div>
 
@@ -582,7 +585,7 @@ textarea:focus{
   <!-- LAYOUT:ja-footer:end -->
 
   <script src="/assets/js/data-sources.js"></script>
-  <script>
+  <script data-english-localize>
     const form = document.getElementById('contactForm');
     const statusBox = document.getElementById('formStatus');
     const submitButton = document.getElementById('submitButton');
@@ -595,7 +598,7 @@ textarea:focus{
       const params = new URLSearchParams(window.location.search);
       if (params.get('type') !== 'experience') return;
       const typeSelect = document.getElementById('type');
-      typeSelect.value = '体験談の投稿';
+      typeSelect.value = typeSelect.querySelector('[data-experience]').value;
       const page = params.get('page') || '';
       if (/^https:\/\/j-connect-global\.com\//.test(page)) document.getElementById('page_url').value = page;
       const subject = document.getElementById('subject');

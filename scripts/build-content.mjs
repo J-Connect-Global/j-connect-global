@@ -15,12 +15,43 @@ import {
 import { renderPublicListSnapshots } from './render-public-list-snapshots.mjs';
 import { loadArticlePhotoCredits } from './article-photo-credits.mjs';
 import { getHomeEventBadge, getHomeEventDateInfo } from './home-event-dates.mjs';
+import { dialogueJapaneseExample, spokenGermanExample } from './german-spoken-examples.mjs';
+import { renderConversationLibrary, CONVERSATION_LIBRARY_URL } from './render-conversation-library.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const articlePhotoCredits = loadArticlePhotoCredits(root);
+const conversationVariants = readJson('content/learn-german/conversation-variants.json');
+const renderedVariantSets = {};
 const SITE_NAME = SERVICE_NAME;
 const PAGE_REGISTRY_PATH = 'content/registry/pages.json';
 const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
+const CHRISTMAS_FILM = {
+  video: '/assets/video/jc004-christmas-in-germany-720p.mp4',
+  poster: '/assets/img/brand/jc004-christmas-in-germany-poster.webp'
+};
+// Only publish the shared player when both final media files are included.
+const christmasFilmAvailable = Object.values(CHRISTMAS_FILM).every(file => fs.existsSync(path.join(root, file)));
+
+function isChristmasFilmArticle(item) {
+  return christmasFilmAvailable && item.published && /クリスマス|アドベント|シュトレン|シュトーレン|聖ニコラウス|バルバラの枝|グリューワイン|レープクーヘン|三賢王|Weihnachten/i.test(item.title);
+}
+
+function renderChristmasFilmTrigger() {
+  return `<a class="jc-film-trigger" data-video-dialog="jc004-christmas-film-dialog" aria-controls="jc004-christmas-film-dialog" href="${CHRISTMAS_FILM.video}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path class="home-film-play" d="m10 7.5 6 4.5-6 4.5z"/></svg><span>クリスマス特集</span><small>40秒</small><span aria-hidden="true">›</span></a>`;
+}
+
+function renderChristmasFilmDialog() {
+  return `<dialog class="home-film-dialog" id="jc004-christmas-film-dialog" aria-labelledby="jc004-christmas-film-title">
+  <div class="home-film-dialog-heading"><h2 id="jc004-christmas-film-title">ドイツのクリスマス特集</h2><button type="button" class="home-film-close" aria-label="動画を閉じる">×</button></div>
+  <video controls playsinline preload="none" width="1280" height="720" poster="${CHRISTMAS_FILM.poster}" aria-label="ドイツのクリスマス特集（40秒）"><source src="${CHRISTMAS_FILM.video}" type="video/mp4"></video>
+  <p>ドイツの暮らしを、もっと豊かに。 <span>40秒 · AI生成映像</span></p>
+</dialog>`;
+}
+
+function renderArticleChristmasFilm(item) {
+  return isChristmasFilmArticle(item) ? `<div class="article-film-action">${renderChristmasFilmTrigger()}</div>` : '';
+}
+
 const THEME_INIT_SCRIPT = `  <script data-jconnect-theme-init>
   (function () {
     try {
@@ -213,14 +244,25 @@ function main() {
   );
   const allItems = Object.values(datasets).flatMap((items) => items);
   const pages = loadPagesRegistry();
+  const conversations = [];
 
   for (const [type, items] of Object.entries(datasets)) {
     for (const item of items.filter((entry) => entry.published)) {
-      writeArticlePage(type, item, allItems);
+      writeArticlePage(type, item, allItems, conversations);
     }
     updateHub(type, items);
   }
 
+  const libraryPage = pages.find(page => page.url === CONVERSATION_LIBRARY_URL);
+  const renderedConversationIds = new Set(conversations.map(entry => entry.id));
+  for (const id of Object.keys(conversationVariants)) {
+    if (!renderedConversationIds.has(id)) throw new Error(`Unmatched conversation variant: ${id}`);
+  }
+  writeText('assets/data/learn-german/conversation-variants.json', JSON.stringify(renderedVariantSets) + '\n');
+  writeText(outputPathFromUrl(libraryPage.url), renderConversationLibrary(conversations, libraryPage, {
+    themeInit: THEME_INIT_SCRIPT, header: renderHeader('learn-german', libraryPage.url), footer: renderFooter(),
+    siteName: SITE_NAME, origin: SITE_ORIGIN, escape: escapeAttribute
+  }));
   updateTravelHubs(datasets.living, pages);
   updateHome(datasets);
   updateSearchIndex(allItems, pages);
@@ -354,10 +396,10 @@ function normalizeLearnGermanItem(item) {
   return normalized;
 }
 
-function writeArticlePage(type, item, allItems) {
+function writeArticlePage(type, item, allItems, conversations) {
   const config = contentTypes[type];
   const publicPath = outputPathFromUrl(item.url || `/${config.publicBase}/${item.slug}/`);
-  const bodyHtml = markdownToHtml(item.markdown, { type, item });
+  const bodyHtml = markdownToHtml(item.markdown, { type, item, conversations, dialogueIndex: 0 });
   const html = renderArticlePage(type, item, bodyHtml, allItems);
   writeText(publicPath, html);
 }
@@ -372,7 +414,10 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const toc = extractArticleToc(item.markdown, item.title);
   const articleBodyHtml = renderArticleBodyHtml(type, item, bodyHtml);
   const extraScripts = renderArticleExtraScripts(type, item);
-  const interactiveLearn = type === 'learn-german' && /data-learn-(?:de|dialogue|mail)/.test(bodyHtml);
+  const christmasFilm = isChristmasFilmArticle(item);
+  const interactiveLearn = /data-learn-(?:de|dialogue|mail)/.test(bodyHtml);
+  const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
+  const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
@@ -396,7 +441,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -408,7 +453,7 @@ ${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, pr
         <header class="article-header">
           <span class="article-kicker">${escapeHtml(item.category || config.label)}</span>
           <h1 class="article-title">${escapeHtml(item.title)}</h1>
-          <p class="article-summary">${escapeHtml(item.summary)}</p>
+          <p class="article-summary">${escapeHtml(item.summary)}</p>${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
           <div class="article-meta">
             ${item.tags.map((tag) => `<span class="article-chip">${escapeHtml(tag)}</span>`).join('\n          ')}
 ${indent(renderArticleFreshness(item), 12)}${metaBlock}
@@ -418,9 +463,9 @@ ${indent(renderArticleAiNotice(type), 10)}
 
 ${indent(primaryHeroMedia, 8)}
 ${indent(renderArticleToc(toc), 8)}
-${(() => { const cta = renderLetterToolCta(type, item); return cta ? `${indent(cta, 8)}\n` : ''; })()}        <div class="article-body">
+${learnToolLinks ? `${indent(renderLearnToolLinks('start'), 8)}\n` : ''}${(() => { const cta = renderLetterToolCta(type, item); return cta ? `${indent(cta, 8)}\n` : ''; })()}        <div class="article-body">
 ${indent(articleBodyHtml, 10)}
-${indent(renderArticleBackLink(item, config), 10)}
+${learnToolLinks ? `${indent(renderLearnToolLinks('end'), 10)}\n` : ''}${indent(renderArticleBackLink(item, config), 10)}
 ${indent(renderExperienceInvite(type, item), 10)}
 ${indent(renderDisclaimer(item), 10)}
         </div>
@@ -430,10 +475,10 @@ ${indent(renderArticleSidebar(type, item, toc), 6)}
 ${indent(renderRelatedSection(item, allItems), 4)}
   </main>`}
 
-${renderFooter()}
+${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js"></script>
   <script src="/assets/js/main.js"></script>
-  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? '\n  <script src="/assets/js/learn-german-article.js" defer></script>' : ''}
+  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? `\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=${photoRoleplay ? '20261203-practice-variants' : '20261203-roleplay'}" defer></script>` : ''}
 </body>
 </html>
 `;
@@ -460,14 +505,14 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
         <header class="article-header">
           <div class="reader-kickers"><span>${escapeHtml(item.category)}</span>${item.tags.slice(0, 2).map((tag) => `<span>${escapeHtml(tag)}</span>`).join('')}</div>
           <h1 class="article-title">${escapeHtml(item.title)}</h1>
-          <div class="article-meta">${renderArticleFreshness(item)}</div>
+          <div class="article-meta">${renderArticleFreshness(item)}</div>${isChristmasFilmArticle(item) ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
         </header>
         ${hero}
-        <div class="reader-intro">${introduction}</div>
+        <div class="reader-intro">${introduction}</div>${type === 'learn-german' ? `\n        ${renderLearnToolLinks('start')}` : ''}
         <div class="reader-text">
           ${contents}
           <div class="article-body">${opening ? bodyHtml.slice(opening[0].length) : bodyHtml}
-            ${renderArticleBackLink(item, config)}
+            ${type === 'learn-german' ? `${renderLearnToolLinks('end')}\n            ` : ''}${renderArticleBackLink(item, config)}
             ${[renderExperienceInvite(type, item), renderDisclaimer(item)].filter(Boolean).join('\n')}
           </div>
         </div>
@@ -622,6 +667,7 @@ function markdownToHtml(markdown, context) {
       }
       const level = Math.min(heading[1].length + (heading[1].length === 1 ? 1 : 0), 3);
       const headingId = createUniqueHeadingId(headingText, headingIdCounts);
+      context.headingId = headingId;
       let classAttribute = context.item.slug === 'berlin-weekend-trip' && /^公式情報/.test(headingText)
         ? ' class="official-source-section"'
         : '';
@@ -671,8 +717,8 @@ function markdownToHtml(markdown, context) {
         .filter((entry) => !/^\[![A-Z]+\]/.test(entry))
         .map((entry) => `<span class="article-quote-line">${renderInline(entry, context)}</span>`)
         .join('\n');
-      const mail = context.type === 'learn-german' && isGermanMailTemplate(quoteLines);
-      html.push(`<blockquote${mail ? ' class="learn-mail-template" data-learn-mail lang="de"' : ''}><p>\n${indent(quote, 2)}\n</p></blockquote>`);
+      const mail = isGermanMailTemplate(quoteLines);
+      html.push(`<blockquote${mail ? ' class="learn-mail-template" data-learn-mail lang="de"' : ''}><p${mail ? ` data-learn-de${germanSpokenAttributes(quoteLines.filter(entry => !/^\[![A-Z]+\]/.test(entry)).join(' '), context)}` : ''}>\n${indent(quote, 2)}\n</p></blockquote>`);
       continue;
     }
 
@@ -717,7 +763,7 @@ function markdownToHtml(markdown, context) {
       paragraph.push(lines[index].trim());
       index += 1;
     }
-    html.push(`<p>${renderInline(paragraph.join(' '), context)}</p>`);
+    html.push(`<p>${renderInline(paragraph.join(' '), context, true)}</p>`);
   }
 
   return html.join('\n');
@@ -939,7 +985,7 @@ function collectList(lines, start, ordered, context) {
     };
   }
 
-  const items = rawItems.map((item) => `<li>${renderInline(item, context)}</li>`);
+  const items = rawItems.map((item) => `<li>${renderInline(item, context, true)}</li>`);
 
   return {
     html: `<${tag}>\n${indent(items.join('\n'), 2)}\n</${tag}>`,
@@ -962,28 +1008,33 @@ function collectTable(lines, start, context) {
     index += 1;
   }
 
-  const isLearn = context.type === 'learn-german';
-  if (isLearn && header.join('|') === '話す人|ドイツ語|日本語' && rows.every(row => row.length === 3 && row.every(Boolean))) {
+  if (header.join('|') === '話す人|ドイツ語|日本語' && rows.every(row => row.length === 3 && row.every(Boolean))) {
     return { html: renderLearnDialogue(rows, context), nextIndex: index };
   }
 
   // Explicit roles keep table semantics for screen readers when mobile CSS stacks rows as cards.
   const head = `<thead role="rowgroup"><tr role="row">${header.map((cell) => `<th role="columnheader" scope="col">${renderInline(cell, context)}</th>`).join('')}</tr></thead>`;
   const headerLabels = header.map((cell) => renderInline(cell, context).replace(/<[^>]+>/g, '').trim());
-  const germanColumn = isLearn ? headerLabels.indexOf('ドイツ語') : -1;
+  const learningColumns = new Set([
+    '使う文', '自分が言う文', '店員の質問', '返答例', '元の文', '置き換え', '文型', '例',
+    'Sieで話す場合', 'duで話す場合', '返し方', '相手の言い方', '宛名', '結び', '資料を依頼する場合',
+    '改善例', '受付の質問', '店員の表現', '答え方', '表示・質問'
+  ]);
+  const germanColumns = headerLabels.map(label => label === 'ドイツ語'
+    || (context.type === 'learn-german' && learningColumns.has(label)));
   const translationColumn = headerLabels.findIndex(label => ['日本語', '意味', '日本語の感覚'].includes(label));
-  const phraseTable = germanColumn >= 0 && translationColumn >= 0;
+  const phraseTable = germanColumns.some(Boolean);
   const bodyRows = rows.map((row) => `<tr role="row">${row.map((cell, cellIndex) => {
-    const german = phraseTable && cellIndex === germanColumn && cell;
+    const german = germanColumns[cellIndex] && /[a-zäöüß]/iu.test(cell) && !/[ぁ-ゟ゠-ヿ一-鿿]/u.test(cell.replace(/\[[^\]]+\]/g, ''));
     const translation = phraseTable && cellIndex === translationColumn;
-    const content = german ? `<span class="learn-de-text" lang="de" data-learn-de>${renderInline(cell, context)}</span>` : renderInline(cell, context);
+    const content = german ? `<span class="learn-de-text" lang="de" data-learn-de${germanSpokenAttributes(cell, context)}>${renderInline(cell, context)}</span>` : renderInline(cell, context);
     return `<td role="cell" data-label="${escapeAttribute(headerLabels[cellIndex] || '')}"${german ? ' class="learn-de-cell"' : translation ? ' class="learn-translation-cell"' : ''}>${content}</td>`;
   }).join('')}</tr>`).join('\n');
   context.tableIndex = Number(context.tableIndex || 0) + 1;
   const tableId = `${context.item.slug}-table-${context.tableIndex}`;
   const hintId = `${tableId}-scroll-hint`;
 
-  if (phraseTable) {
+  if (context.type === 'learn-german' && headerLabels.includes('ドイツ語') && translationColumn >= 0) {
     return {
       html: `<div class="jc-table-region learn-phrase-region">\n  <div class="jc-table-wrap" role="region" aria-label="ドイツ語フレーズ表">\n    <table class="jc-info-table learn-phrase-table" role="table">\n      ${head}\n      <tbody role="rowgroup">\n${indent(bodyRows, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`,
       nextIndex: index
@@ -1019,22 +1070,125 @@ function learnDialogueAvatar(role, own, context) {
   return `<span class="learn-dialogue-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${paths[label]}</svg></span>`;
 }
 
+function germanSpokenAttributes(value, context) {
+  const example = spokenGermanExample(stripInlineMarkdown(value), context.item.slug);
+  return example ? ` data-learn-spoken="${escapeAttribute(example)}"` : '';
+}
+
+const OWN_DIALOGUE_ROLES = /^(自分|私|あなた|保護者|患者|親|客|利用者|申請者)$/u;
+
+function roleplayScene(context, otherRole) {
+  const slug = context.item.slug;
+  const heading = context.headingText || '';
+  const medicalReception = otherRole === '診療所' || (otherRole === '受付' && ['hospital-phrases', 'parenting-phrases'].includes(slug));
+  if (otherRole === '医師') return { other: 'hospital-roleplay-doctor', own: 'hospital-roleplay-patient-male', phone: false };
+  if (medicalReception) return { other: 'hospital-roleplay-receptionist', own: 'hospital-roleplay-caller-male', phone: true };
+  const phone = /電話|オンラインバンキング/u.test(heading) || ['appointment-phrase', 'telephone-phrases', 'health-insurance-phrases', 'landlord-housing-email-phrases', 'utilities-internet-contract-phrases'].includes(slug);
+  if (phone) return { other: 'roleplay-phone-support', own: 'hospital-roleplay-caller-male', phone: true };
+  if (otherRole === '窓口職員') return { other: 'roleplay-public-clerk', own: 'roleplay-visitor-male', phone: false };
+  if (otherRole === '店員') return { other: slug === 'cafe-restaurant-phrases' ? 'roleplay-cafe-server' : 'roleplay-shop-clerk', own: 'roleplay-customer-male', phone: false };
+  if (/保育|園の担当|学校職員/u.test(otherRole)) return { other: 'roleplay-school-staff', own: 'roleplay-visitor-male', phone: false };
+  if (otherRole === '薬剤師') return { other: 'roleplay-pharmacist', own: 'roleplay-visitor-male', phone: false };
+  if (otherRole === '駅員') return { other: 'roleplay-rail-staff', own: 'roleplay-traveler-male', phone: false };
+  if (/ホテル受付|観光案内所/u.test(otherRole)) return { other: 'roleplay-hotel-staff', own: 'roleplay-traveler-male', phone: false };
+  return { other: 'roleplay-office-advisor', own: otherRole === '同僚' ? 'roleplay-colleague-male' : 'roleplay-visitor-male', phone: false };
+}
+
+function conversationThumbnail(image) {
+  const small = ['-480w.webp', '-480.webp'].map(suffix => image.replace(/\.webp$/, suffix)).find(file => file !== image && fs.existsSync(path.join(root, file)));
+  const medium = image.replace(/\.webp$/, '-768w.webp');
+  return {
+    image: small || image,
+    imageSrcset: small && medium !== image && fs.existsSync(path.join(root, medium)) ? `${small} 480w, ${medium} 768w` : ''
+  };
+}
+
 function renderLearnDialogue(rows, context) {
-  const ownRoles = /^(自分|私|あなた|保護者|患者|親|客|利用者|申請者)$/u;
+  const ownRoles = [...new Set(rows.filter(([role]) => OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
+  const otherRoles = [...new Set(rows.filter(([role]) => !OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
+  const photoRoleplay = ownRoles.length === 1 && otherRoles.length === 1;
+  const scene = photoRoleplay ? roleplayScene(context, otherRoles[0]) : null;
+  const index = context.dialogueIndex++;
+  const heading = context.headingText || context.item.title;
+  const anchor = context.headingId || '';
+  const baseId = `${context.item.slug}--${anchor || 'dialogue'}`;
+  const id = context.conversations?.some(entry => entry.id === baseId) ? `${baseId}--${index + 1}` : baseId;
+  const title = heading.replace(/^会話例\s*\d*\s*[：:]\s*/u, '');
+  const sourceLink = `${context.item.url}${anchor ? `#${encodeURIComponent(anchor)}` : ''}`;
+  const variants = conversationVariants[id];
+  const originalRows = rows;
+  const originalCount = rows.length;
+  if (variants) {
+    const allowedRoles = new Set([...ownRoles, ...otherRoles]);
+    const validRow = row => row.length === 3 && allowedRoles.has(row[0]) && row.every(value => typeof value === 'string' && value.trim());
+    const lengths = [originalCount + variants.extension.length, ...variants.alternatives.map(set => set.turns.length)];
+    if (!photoRoleplay || variants.alternatives.length !== 2 || !Number.isInteger(variants.insertAt) || variants.insertAt < 0 || variants.insertAt > originalCount ||
+        !lengths.every(length => length >= Math.ceil(originalCount * 1.5) && length <= originalCount * 2) ||
+        ![...variants.extension, ...variants.alternatives.flatMap(set => set.turns)].every(validRow) ||
+        !variants.alternatives.every(set => typeof set.title === 'string' && set.title.trim()) ||
+        !fs.existsSync(path.join(root, variants.thumbnail))) throw new Error(`Invalid conversation variants: ${id}`);
+    rows = [...rows.slice(0, variants.insertAt), ...variants.extension, ...rows.slice(variants.insertAt)];
+  }
+  if (context.conversations && context.item.search_visible && context.item.sitemap_visible) {
+    context.conversations.push({
+      id, index, title, sourceTitle: context.item.title, sourceUrl: context.item.url, sourceLink,
+      levels: context.item.level, situations: context.item.situation,
+      category: context.item.category, scene, ownRoles, otherRoles,
+      turns: rows.length, variantCount: variants ? 3 : 1,
+      searchText: [...originalRows.map(row => row.slice(1).map(stripInlineMarkdown).join(' ')), ...(variants?.alternatives.map(set => set.title) || [])].join(' '),
+      ...conversationThumbnail(variants?.thumbnail || context.item.image_src)
+    });
+  }
+  const panelId = `learn-conversation-${context.item.slug}-${index}`;
+  const variantTitles = ['基本の会話', ...(variants?.alternatives.map(set => set.title) || [])];
+  const variantTabs = variants ? `<div class="learn-dialogue-tabs" role="tablist" aria-label="会話パターン">${variantTitles.map((label, number) => `<button type="button" role="tab" id="${panelId}-tab-${number}" aria-controls="${panelId}-panel" aria-selected="${number === 0}" tabindex="${number === 0 ? 0 : -1}" data-learn-variant="${number}"><small>パターン ${number + 1}</small><span>${escapeHtml(label)}</span></button>`).join('')}</div>` : '';
+  if (variants) renderedVariantSets[id] = variants.alternatives.map(set => ({ title: set.title, turns: set.turns.map(([role, de, ja]) => ({ role, de, ja, own: OWN_DIALOGUE_ROLES.test(role), voice: OWN_DIALOGUE_ROLES.test(role) ? 'standard' : 'dialogue' })) }));
+  const variantData = variants ? ` data-learn-variant-key="${escapeAttribute(id)}"` : '';
+  const citation = `<p class="learn-dialogue-source"><span>掲載記事</span> <a href="${escapeAttribute(sourceLink)}">${escapeHtml(context.item.title)}</a></p>`;
   const messages = rows.map(([role, german, japanese]) => {
-    const own = ownRoles.test(role);
+    const own = OWN_DIALOGUE_ROLES.test(role);
+    const template = stripInlineMarkdown(german);
+    const spoken = spokenGermanExample(template, context.item.slug);
+    const spokenAttributes = spoken ? ` data-learn-spoken="${escapeAttribute(spoken)}" data-learn-template="${escapeAttribute(template)}"` : '';
     return `<li class="learn-dialogue-turn${own ? ' is-own' : ''}">
-  ${learnDialogueAvatar(role, own, context)}
-  <div class="learn-dialogue-message">
+${photoRoleplay ? '' : `  ${learnDialogueAvatar(role, own, context)}\n`}  <div class="learn-dialogue-message">
     <span class="learn-dialogue-role">${renderInline(role, context)}</span>
     <div class="learn-dialogue-bubble">
-      <p class="learn-dialogue-german" lang="de" data-learn-de>${renderInline(german, context)}</p>
-      <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(japanese, context)}</p>
+      <p class="learn-dialogue-german" lang="de" data-learn-de${photoRoleplay ? ` data-learn-voice="${own ? 'standard' : 'dialogue'}"` : ''}${spokenAttributes}>${spoken ? escapeHtml(spoken) : renderInline(german, context)}</p>
+      <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(spoken ? dialogueJapaneseExample(japanese, spoken) : japanese, context)}</p>
     </div>
   </div>
 </li>`;
   }).join('\n');
-  return `<section class="learn-dialogue" data-learn-dialogue aria-label="${escapeAttribute(context.headingText || '会話練習')}">
+  const turns = `${variants ? `<div role="tabpanel" id="${panelId}-panel" aria-labelledby="${panelId}-tab-0" data-learn-variant-panel>` : ''}<ol class="learn-dialogue-turns" role="list">
+${indent(messages, 4)}
+  </ol>${variants ? '</div>' : ''}`;
+  const label = escapeAttribute(context.headingText || '会話練習');
+  if (photoRoleplay) {
+    const [otherRole] = otherRoles;
+    const [ownRole] = ownRoles;
+    const portrait = (side, image, role) => `<figure class="learn-dialogue-character" data-character="${side}">
+      <img src="/assets/images/learn-german/${image}.webp" width="336" height="504" loading="lazy" decoding="async" alt="${escapeAttribute(role)}の学習用人物イメージ">
+      <figcaption>${escapeHtml(role)}</figcaption>
+    </figure>`;
+    return `<section class="learn-dialogue learn-dialogue--photo" data-learn-dialogue data-roleplay-mode="${scene.phone ? 'phone' : 'in-person'}" aria-label="${label}"${variantData}>
+  ${variantTabs}
+  <div class="learn-dialogue-toolbar" data-learn-dialogue-toolbar></div>
+  <div class="learn-dialogue-stage">
+    <div class="learn-dialogue-cast">
+      ${portrait('other', scene.other, otherRole)}
+      ${portrait('own', scene.own, ownRole)}
+    </div>
+    <div class="learn-dialogue-script">
+      <div class="learn-dialogue-connection" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${scene.phone ? '<path d="M4 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c-9 1-17-7-16-16Z"/>' : '<path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/>'}</svg></div>
+      ${turns}
+    </div>
+  </div>
+  ${citation}
+  <p class="learn-roleplay-credit">人物写真：AI生成の学習用イメージ</p>
+</section>`;
+  }
+  return `<section class="learn-dialogue" data-learn-dialogue aria-label="${label}">
   <div class="learn-dialogue-toolbar" data-learn-dialogue-toolbar></div>
   <ol class="learn-dialogue-turns" role="list">
 ${indent(messages, 4)}
@@ -1155,12 +1309,18 @@ function isBlockStart(lines, index) {
     || isTableStart(lines, index);
 }
 
-function renderInline(value, context) {
+function formatPracticeText(value, tag, practice) {
+  const spoken = practice && /^[\p{Script=Latin}\d][\p{Script=Latin}\d ,.:;!?()'’…–-]*$/u.test(value.trim());
+  return `<${tag}${spoken ? ' lang="de" data-learn-de data-learn-inline' : ''}>${value}</${tag}>`;
+}
+
+function renderInline(value, context, practice = false) {
+  practice = practice && context.type === 'learn-german';
   const codeTokens = [];
   const linkTokens = [];
   let text = String(value || '').replace(/`([^`]+)`/g, (_, code) => {
     const token = `\u0000CODE${codeTokens.length}\u0000`;
-    codeTokens.push(`<code>${escapeHtml(code)}</code>`);
+    codeTokens.push(formatPracticeText(escapeHtml(code), 'code', practice));
     return token;
   });
 
@@ -1173,7 +1333,11 @@ function renderInline(value, context) {
     return token;
   });
   text = text.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-  text = text.replace(/(^|[\s（(])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+  if (practice) {
+    text = text.replace(/(?<!\*)\*([^*\n]+)\*(?!\*)/gu, (_, phrase) => formatPracticeText(phrase, 'em', true));
+  } else {
+    text = text.replace(/(^|[\s（(])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+  }
   text = text.replace(/(^|[\s（(])((?:https?:\/\/)[^\s<>"）)]+[^\s<>"）).,!?])/g, (_, prefix, url) => {
     return `${prefix}<a href="${escapeAttribute(url)}">${url}</a>`;
   });
@@ -1465,6 +1629,23 @@ const AI_TOOL_CTAS = {
     icon: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5"/><path d="M12 16h.01"/>'
   }
 };
+
+function renderLearnToolLinks(position) {
+  const heading = position === 'start' ? 'この記事と一緒に練習' : '次の学習に進む';
+  return `<nav class="learn-tool-links" data-learn-tools="${position}" aria-label="${heading}">
+  <p class="learn-tool-links__heading">${heading}</p>
+  <div class="learn-tool-links__grid">
+    <a class="learn-tool-card learn-tool-card--conversation" href="/germany/ja/tools/conversation/">
+      <span class="learn-tool-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/></svg></span>
+      <span class="learn-tool-card__copy"><span class="learn-tool-card__title">AI会話練習</span><span class="learn-tool-card__detail">場面を選んでドイツ語で会話。添削付き</span><span class="learn-tool-card__action">会話を始める <span aria-hidden="true">›</span></span></span>
+    </a>
+    <a class="learn-tool-card learn-tool-card--vocabulary" href="/germany/ja/learn-german/flashcards/?deck=all-levels-4000">
+      <span class="learn-tool-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="13" height="16" rx="2"/><path d="M10 8h4m-6 4h7m-7 4h5M21 7v11"/></svg></span>
+      <span class="learn-tool-card__copy"><span class="learn-tool-card__title">ドイツ語単語カード</span><span class="learn-tool-card__detail">A1〜C2の語彙・例文を検索して復習</span><span class="learn-tool-card__action">単語を学ぶ <span aria-hidden="true">›</span></span></span>
+    </a>
+  </div>
+</nav>`;
+}
 
 function renderLetterToolCta(type, item) {
   if (type !== 'living') return '';
@@ -1972,15 +2153,15 @@ function updateEventsHub(items) {
   html = replaceMarkedDivContent(html, 'events-edition', /<div id="news-edition">/, renderNewsEdition(items), 2);
   const eventCards = sortForHub(items)
     .filter((item) => item.published && item.hub_visible && !['news', 'column'].includes(item.content_type))
-    .map((item) => renderHubCard('events', item))
+    .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const newsCards = sortForHub(items)
     .filter((item) => item.published && item.content_type === 'news')
-    .map(renderManualNewsHubCard)
+    .map(item => renderManualNewsHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const columnCards = sortForHub(items)
     .filter((item) => item.published && item.hub_visible && item.content_type === 'column')
-    .map(renderColumnHubCard)
+    .map(item => renderColumnHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
 
   html = replaceMarkedDivContent(
@@ -1988,7 +2169,7 @@ function updateEventsHub(items) {
     config.gridMarker,
     hubGridPattern('events'),
     eventCards,
-    8
+    0 // Match the Living hub: avoid repeated outer indentation per card.
   );
   html = replaceMarkedDivContent(
     html,
@@ -2561,8 +2742,11 @@ function updateHome(datasets) {
       <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}</time></span>
     </a>`;
   });
+  const seasonalFilm = seasonal && isChristmasFilmArticle(seasonal.item);
+  const seasonalBanner = photoLink(seasonal, true);
   const panels = {
-    'home-seasonal': photoLink(seasonal, true),
+    'home-seasonal': seasonalFilm ? `<div class="home-seasonal-film">${seasonalBanner}\n  ${renderChristmasFilmTrigger()}\n</div>` : seasonalBanner,
+    'home-seasonal-film-dialog': seasonalFilm ? renderChristmasFilmDialog() : '',
     'home-news': news.join('\n'),
     'home-featured': [bread, rhine, event].map(card).filter(Boolean).join('\n'),
     'home-living': config.living.map((slot) => card(selection('living', slot))).filter(Boolean).join('\n'),

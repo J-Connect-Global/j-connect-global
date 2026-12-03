@@ -1,0 +1,526 @@
+/* J-Connect reader tools. Guest storage and optional account sync share these entry points. */
+(async () => {
+  'use strict';
+  if (window.__jcReaderTools) return;
+  window.__jcReaderTools = true;
+  const MY_URL = "/germany/en/my/";
+  const isEnglish = document.documentElement.lang === 'en';
+  const store = await import('/assets/js/my-sync-store.js');
+  const {SAVED: SAVED_KEY, TASKS: TASKS_KEY} = store;
+  const CONSENT_KEY = 'jcChatWidgetConsent';
+  const QUOTA_KEY = 'jcChatWidgetQuota';
+  const MAX_DAILY = 30;
+  const BOOKMARK = '☆';
+  const BOOKMARKED = '★';
+  let indexPromise, aiPromise;
+
+  function node(tag, attrs = {}, text) {
+    const result = document.createElement(tag);
+    Object.entries(attrs).forEach(([key, value]) => result.setAttribute(key, value));
+    if (text !== undefined) result.textContent = text;
+    return result;
+  }
+  function button(text, className = 'jcr-secondary') { return node('button', { type: 'button', class: className }, text); }
+  function read(key, fallback) { try { return key === SAVED_KEY || key === TASKS_KEY ? store.readItems(key) : JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
+  function write(key, value) { try { if (key === SAVED_KEY || key === TASKS_KEY) store.writeItems(key, value); else localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } }
+  function localArticlePath(value) {
+    try {
+      const url = new URL(value, location.origin);
+      if (url.origin !== location.origin && url.origin !== 'https://j-connect-global.com') return '';
+      if (!/^\/germany\/(?:ja|en)\/(living|events|learn-german)\/.+\/$/.test(url.pathname)) return '';
+      return url.pathname.replace(/^(\/germany\/)en\//, '$1ja/');
+    } catch { return ''; }
+  }
+  function savedPaths(paths = read(SAVED_KEY, [])) {
+    return Array.isArray(paths) ? [...new Set(paths.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean))] : [];
+  }
+  function displayArticlePath(path) {
+    return isEnglish ? path.replace(/^\/germany\/ja\//, '/germany/en/') : path;
+  }
+  function notifyChanged() { window.dispatchEvent(new Event('jcr-personal-changed')); }
+  function setSaved(path, keep) {
+    const paths = new Set(savedPaths());
+    if (keep) paths.add(path); else paths.delete(path);
+    const ok = write(SAVED_KEY, [...paths]);
+    if (ok) notifyChanged();
+    return ok;
+  }
+  function cleanTask(raw) {
+    if (!raw || typeof raw !== 'object' || typeof raw.id !== 'string' || !raw.id || typeof raw.title !== 'string' || !raw.title.trim()) return null;
+    return { id: raw.id.slice(0, 100), title: raw.title.trim().slice(0, 150), url: typeof raw.url === 'string' ? localArticlePath(raw.url) : '', due: typeof raw.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.due) && !Number.isNaN(Date.parse(raw.due)) ? raw.due : '', done: raw.done === true };
+  }
+  function tasks(raw = read(TASKS_KEY, [])) {
+    if (!Array.isArray(raw)) return [];
+    return raw.map(cleanTask).filter(Boolean);
+  }
+  function setTasks(items) { const ok = write(TASKS_KEY, items); if (ok) notifyChanged(); return ok; }
+  function taskId() { return globalThis.crypto?.randomUUID?.() || `task-${Date.now()}-${Math.random().toString(36).slice(2)}`; }
+  function addTasks(newTasks) {
+    const existing = tasks();
+    const ids = new Set(existing.map(t => t.id));
+    const unique = newTasks.filter(t => !ids.has(t.id));
+    if (!unique.length) return 'exists';
+    if (existing.length + unique.length > 1000) return 'full';
+    return setTasks(existing.concat(unique)) ? 'added' : 'error';
+  }
+  function changeTask(id, update, refresh = true) {
+    const next = tasks().map(t => t.id === id ? { ...t, ...update } : t);
+    return refresh ? setTasks(next) : write(TASKS_KEY, next);
+  }
+  function storageStatus(ok) { return ok ? "Saved." : "Could not save to this browser. Please check your settings."; }
+  function articleIndex() {
+    if (!indexPromise) indexPromise = fetch("/assets/data/search-index-en.json").then(r => { if (!r.ok) throw new Error('index'); return r.json(); }).then(items => Array.isArray(items) ? items : []).catch(() => { indexPromise = null; return []; });
+    return indexPromise;
+  }
+  function articleTitle(item, fallback) { return item?.title || fallback || "Saved articles"; }
+  function articleThumbnail(item, className = 'jcr-article-thumbnail') {
+    if (typeof item?.image !== 'string' || !/^\/assets\/(?:img|images)\//.test(item.image)) return null;
+    const img = node('img', { class: className, src: item.image, alt: '', loading: 'lazy', decoding: 'async', width: '120', height: '80' });
+    img.addEventListener('error', () => img.remove(), { once: true });
+    return img;
+  }
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const script = node('script', { src });
+      script.onload = resolve; script.onerror = reject; document.head.append(script);
+    });
+  }
+  function getAI() {
+    if (window.JCAI) return Promise.resolve(window.JCAI);
+    if (!aiPromise) aiPromise = (window.JCONNECT_DATA_SOURCES ? Promise.resolve() : loadScript('/assets/js/data-sources.js'))
+      .then(() => window.JCAI ? null : loadScript("/assets/js/en/jc-ai-tools.js?v=20261116d"))
+      .then(() => window.JCAI).catch(error => { aiPromise = null; throw error; });
+    return aiPromise;
+  }
+  function consented() { try { return localStorage.getItem(CONSENT_KEY) === 'yes'; } catch { return false; } }
+  function withConsent(target, action) {
+    if (consented()) { action(); return; }
+    const box = node('div', { class: 'jcr-consent' });
+    const text = node('p', {}, "Your question will be sent to OpenAI in the United States to generate an answer. Do not include your name, address or other personal details.");
+    text.append(' ', node('a', { href: "/germany/en/privacy/#p5" }, "Privacy policy"));
+    const allow = button("Agree and use AI", 'jcr-primary');
+    allow.addEventListener('click', () => { try { localStorage.setItem(CONSENT_KEY, 'yes'); } catch { /* consent for this request */ } box.remove(); action(); }, { once: true });
+    box.append(text, allow); target.replaceChildren(box);
+  }
+  function claimQuota() {
+    const date = new Date();
+    const key = `${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}`;
+    const stored = read(QUOTA_KEY, {});
+    const count = stored?.d === key && Number.isFinite(stored.n) ? stored.n : 0;
+    if (count >= MAX_DAILY) return false;
+    write(QUOTA_KEY, { d: key, n: count + 1 });
+    return true;
+  }
+  async function askAI(question, sources) {
+    if (!claimQuota()) throw new Error("You have reached today’s AI question limit. Please try again tomorrow.");
+    const api = await getAI();
+    if (!api) throw new Error("Could not load the AI tool.");
+    const response = await api.post('chat', { question, sources, history: [] });
+    if (!response?.ok || !response.result?.answer) throw new Error(response?.error || "Could not retrieve the AI answer.");
+    return response.result;
+  }
+  function renderAnswer(target, answer, title) {
+    target.replaceChildren(node('h3', {}, title), node('div', { class: 'jcr-answer-text' }, answer));
+    target.append(node('p', { class: 'jcr-muted' }, "This AI-generated information is for guidance. Check official sources for rules and procedures."));
+  }
+  function updateBookmark(control) {
+    const kept = savedPaths().includes(control.dataset.jcrBookmark);
+    const compact = control.classList.contains('jcr-bookmark-compact');
+    control.textContent = compact ? (kept ? BOOKMARKED : BOOKMARK) : (kept ? BOOKMARKED + ' ' + "Saved" : BOOKMARK + ' ' + "Save article");
+    control.setAttribute('aria-pressed', String(kept));
+    control.setAttribute('aria-label', kept ? "Remove from saved articles" : "Save this article");
+    control.title = kept ? "Remove from saved articles" : "Save to My J-Connect";
+  }
+  function refreshBookmarks() { document.querySelectorAll('[data-jcr-bookmark]').forEach(updateBookmark); }
+  window.addEventListener('jcr-personal-changed', refreshBookmarks);
+  window.addEventListener('storage', e => { if (e.key === SAVED_KEY) refreshBookmarks(); });
+  window.addEventListener('pageshow', refreshBookmarks);
+  function bookmarkControl(path, compact = false) {
+    const control = button('', compact ? 'jcr-bookmark jcr-bookmark-compact' : 'jcr-bookmark');
+    control.dataset.jcrBookmark = path;
+    control.addEventListener('click', () => {
+      if (!setSaved(path, !savedPaths().includes(path))) { control.textContent = "Could not save"; return; }
+      updateBookmark(control);
+    });
+    updateBookmark(control);
+    return control;
+  }
+  function resultCard(item, cited) {
+    const row = node('article', { class: 'jcr-result' });
+    const info = node('div', { class: 'jcr-result-copy' });
+    if (cited) info.append(node('span', { class: 'jcr-cited' }, "Source used in the answer"));
+    const path = localArticlePath(item.url);
+    info.append(node('a', { href: displayArticlePath(path), class: 'jcr-result-title' }, item.title));
+    if (item.description) info.append(node('p', {}, item.description));
+    const thumbnail = articleThumbnail(item);
+    if (thumbnail) row.append(thumbnail);
+    row.append(info, bookmarkControl(path, true));
+    return row;
+  }
+  function savedArticleRow(url, item, onRemove) {
+    const row = node('article', { class: 'jcr-saved-row' });
+    const thumbnail = articleThumbnail(item);
+    if (thumbnail) row.append(thumbnail);
+    const info = node('div', { class: 'jcr-saved-copy' });
+    if (item?.category) info.append(node('span', { class: 'jcr-saved-category' }, item.category));
+    info.append(node('a', { href: displayArticlePath(url) }, articleTitle(item, url.split('/').filter(Boolean).pop())));
+    row.append(info);
+    const remove = button("Delete", 'jcr-remove');
+    remove.setAttribute('aria-label', isEnglish ? `Remove ${articleTitle(item, url)} from saved articles` : `${articleTitle(item, url)}の保存を解除`);
+    remove.addEventListener('click', () => onRemove(url));
+    row.append(remove);
+    return row;
+  }
+  function initHeaderBookmarks() {
+    const actions = document.querySelector('.site-header .header-actions');
+    if (!actions || actions.querySelector('[data-jcr-header-bookmarks]')) return;
+    const trigger = button('', 'jcr-header-bookmarks');
+    trigger.dataset.jcrHeaderBookmarks = 'true';
+    trigger.setAttribute('aria-haspopup', 'dialog');
+    trigger.setAttribute('aria-expanded', 'false');
+    trigger.setAttribute('aria-controls', 'jcr-header-bookmark-panel');
+    const icon = node('span', { 'aria-hidden': 'true' }, '★');
+    const count = node('span', { class: 'jcr-header-bookmark-count', 'aria-hidden': 'true' });
+    trigger.append(icon, count);
+    const panel = node('section', { class: 'jcr-header-bookmark-panel', id: 'jcr-header-bookmark-panel', role: 'dialog', 'aria-label': "Saved articles", hidden: '' });
+    const header = node('header'); header.append(node('h2', {}, "Saved articles"));
+    const close = button('×', 'jcr-dialog-close'); close.setAttribute('aria-label', "Close saved articles"); header.append(close);
+    const list = node('div', { class: 'jcr-header-bookmark-list', 'aria-live': 'polite' });
+    panel.append(header, list, node('a', { href: MY_URL, class: 'jcr-primary jcr-header-my-link' }, "Manage in My J-Connect ›"));
+    (actions.querySelector('[data-theme-toggle]') || actions.firstChild)?.before(trigger);
+    if (!trigger.isConnected) actions.append(trigger);
+    document.body.append(panel);
+    let index = new Map();
+    function render() {
+      const entries = savedPaths();
+      trigger.setAttribute('aria-label', isEnglish ? `Open saved articles (${entries.length})` : `保存した記事を開く（${entries.length}件）`);
+      trigger.title = "Saved articles"; count.textContent = entries.length ? String(Math.min(entries.length, 99)) : ''; count.hidden = !entries.length;
+      if (panel.hidden) return;
+      list.replaceChildren();
+      if (!entries.length) list.append(node('p', { class: 'jcr-empty' }, "Select the star on an article to save it here."));
+      else [...entries].reverse().forEach(url => list.append(savedArticleRow(url, index.get(url), path => { setSaved(path, false); })));
+    }
+    function place() {
+      const rect = trigger.getBoundingClientRect();
+      panel.style.top = `${Math.max(8, rect.bottom + 8)}px`;
+      panel.style.left = `${Math.max(8, Math.min(rect.right - panel.offsetWidth, innerWidth - panel.offsetWidth - 8))}px`;
+    }
+    function setOpen(open, restore = false) {
+      panel.hidden = !open; trigger.setAttribute('aria-expanded', String(open));
+      if (!open) { if (restore) trigger.focus(); return; }
+      render(); place(); close.focus();
+      articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); render(); });
+    }
+    trigger.addEventListener('click', () => setOpen(panel.hidden));
+    close.addEventListener('click', () => setOpen(false, true));
+    document.addEventListener('pointerdown', event => { if (!panel.hidden && !panel.contains(event.target) && !trigger.contains(event.target)) setOpen(false); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && !panel.hidden) { event.preventDefault(); setOpen(false, true); } });
+    window.addEventListener('resize', () => { if (!panel.hidden) place(); });
+    window.addEventListener('jcr-personal-changed', render);
+    window.addEventListener('storage', event => { if (event.key === SAVED_KEY) render(); });
+    window.addEventListener('pageshow', render);
+    render();
+  }
+  function initChatGreeting(searchSection) {
+    const key = 'jconnectChatGreetingDismissedV1';
+    if (read(key, false)) return;
+    const message = "Hello! Have a question about life in Germany? J-Connect AI can help.";
+    let observer, bubble, dismissed = false;
+    function hide() { dismissed = true; bubble?.remove(); observer?.disconnect(); write(key, true); }
+    searchSection.querySelector('form')?.addEventListener('submit', hide, { once: true });
+    function attach() {
+      if (dismissed) return;
+      const widget = document.querySelector('#jcChatWidget');
+      const launcher = widget?.querySelector('.jcw-launcher');
+      if (!launcher) return;
+      observer?.disconnect();
+      if (launcher.getAttribute('aria-expanded') === 'true') return;
+      bubble = node('div', { class: 'jcr-chat-greeting', role: 'region', 'aria-label': "About AI chat" });
+      const dismiss = button('×', 'jcr-greeting-dismiss'); dismiss.setAttribute('aria-label', "Dismiss the AI chat introduction");
+      const ask = button("Ask the AI", 'jcr-greeting-ask');
+      ask.addEventListener('click', () => { hide(); if (launcher.getAttribute('aria-expanded') !== 'true') launcher.click(); });
+      dismiss.addEventListener('click', hide);
+      bubble.append(dismiss, node('strong', {}, "Hello from J-Connect AI"), node('p', {}, "Ask a question about life in Germany."), ask);
+      if ('speechSynthesis' in window && typeof SpeechSynthesisUtterance === 'function') {
+        const voice = button("🔊 Audio", 'jcr-greeting-voice'); voice.setAttribute('aria-label', "Listen to the AI chat introduction");
+        voice.addEventListener('click', () => { const utterance = new SpeechSynthesisUtterance(message); utterance.lang = document.documentElement.lang; window.speechSynthesis.cancel(); window.speechSynthesis.speak(utterance); });
+        bubble.append(voice);
+      }
+      launcher.addEventListener('click', hide, { once: true });
+      widget.append(bubble);
+    }
+    observer = new MutationObserver(attach); observer.observe(document.body, { childList: true, subtree: true }); attach(); setTimeout(() => observer.disconnect(), 20000);
+  }
+  function initSearch(section) {
+    const form = section.querySelector('form'), input = form.elements.q, submit = form.querySelector('button[type="submit"]');
+    const output = section.querySelector('[data-jcr-results]');
+    let generation = 0;
+    section.querySelectorAll('[data-query]').forEach(control => control.addEventListener('click', () => { input.value = control.dataset.query; form.requestSubmit(); }));
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      const question = input.value.trim();
+      if (question.length < 3) { input.focus(); return; }
+      const ticket = ++generation;
+      const searchUrl = (isEnglish ? '/germany/en/search/#q=' : "/germany/en/search/?q=") + encodeURIComponent(question);
+      output.hidden = false;
+      output.replaceChildren(node('p', { class: 'jcr-status' }, "Finding related articles…"));
+      submit.disabled = true;
+      try {
+        const api = await getAI();
+        if (!api) throw new Error("Could not search the articles.");
+        const found = (await api.searchArticles(question, 6)).filter(item => localArticlePath(item.url));
+        if (ticket !== generation) return;
+        const aiBox = node('div', { class: 'jcr-ai-answer' });
+        const list = node('div', { class: 'jcr-result-list' });
+        const heading = node('h3', {}, isEnglish ? `Related articles (${found.length})` : `関連する記事（${found.length}件）`);
+        function showResults(cited = []) {
+          const preferred = new Set(cited.map(s => localArticlePath(s.url)));
+          const ordered = [...found].sort((a, b) => Number(preferred.has(localArticlePath(b.url))) - Number(preferred.has(localArticlePath(a.url))));
+          list.replaceChildren(...ordered.map(item => resultCard(item, preferred.has(localArticlePath(item.url)))));
+        }
+        const fallback = node('a', { class: 'jcr-secondary', href: searchUrl }, "Use site search");
+        output.replaceChildren(aiBox, heading, list, fallback);
+        showResults();
+        if (!found.length) { aiBox.append(node('p', {}, "No related articles found. Try a shorter search or different wording.")); return; }
+        withConsent(aiBox, async () => {
+          if (ticket !== generation) return;
+          aiBox.replaceChildren(node('p', { class: 'jcr-status' }, "The AI is preparing an answer using the articles…"));
+          try {
+            const sources = await Promise.all(found.slice(0, 4).map(async item => ({ title: item.title, url: item.url, text: await api.articleText(item.url, 6000) })));
+            if (ticket !== generation) return;
+            const answer = await askAI(isEnglish ? `Give a concise answer in English using the supplied J-Connect articles. Tell the reader which articles to read. Question: ${question}` : `J-Connectの参考記事を根拠に、利用者の質問への簡潔な回答と、どの記事を読むべきかを示してください。質問：${question}`, sources);
+            if (ticket !== generation) return;
+            renderAnswer(aiBox, answer.answer, "AI answer");
+            showResults(Array.isArray(answer.sources) ? answer.sources : []);
+          } catch (error) { if (ticket === generation) aiBox.replaceChildren(node('p', { class: 'jcr-status' }, error.message || "Could not retrieve the AI answer. You can still read the related articles below.")); }
+        });
+      } catch (error) { if (ticket === generation) output.replaceChildren(node('p', { class: 'jcr-status' }, error.message || "Search failed."), node('a', { href: searchUrl }, "Use site search")); }
+      finally { if (ticket === generation) submit.disabled = false; }
+    });
+    section.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });
+    section.removeAttribute('aria-busy');
+  }
+
+  function initArticle(articleBody) {
+    const title = document.querySelector('main h1')?.textContent.trim() || document.title;
+    const url = localArticlePath(location.pathname);
+    if (!url) return;
+    const header = document.querySelector('main .article-header') || document.querySelector('main h1')?.parentElement;
+    if (header) {
+      const toolbar = node('div', { class: 'jcr-article-actions' });
+      const add = button("Add to checklist");
+      const status = node('span', { class: 'jcr-muted', role: 'status' });
+      const reference = node('a', { href: MY_URL, class: 'jcr-my-inline' }, 'My J-Connect ›');
+      function refresh() { const kept = tasks().some(t => t.id === `article:${url}`); add.textContent = kept ? "Added to checklist" : "Add to checklist"; add.disabled = kept; }
+      add.addEventListener('click', () => {
+        const outcome = addTasks([{ id: `article:${url}`, title: title.slice(0, 150), url, due: '', done: false }]);
+        status.textContent = outcome === 'added' || outcome === 'exists' ? "Added to My J-Connect." : "Could not save."; refresh();
+      });
+      toolbar.append(bookmarkControl(url), add, reference, status);
+      const meta = header.querySelector('.article-meta');
+      if (meta) meta.after(toolbar); else header.append(toolbar);
+      window.addEventListener('storage', e => { if (e.key === TASKS_KEY) refresh(); });
+      window.addEventListener('pageshow', refresh); refresh();
+    }
+    // Keep saved-article identity shared between editions, but cite the page the reader is viewing.
+    initSelection(articleBody, { title, url: displayArticlePath(url) });
+  }
+  function initSelection(articleBody, article) {
+    const launch = button("✦ Explain with AI", 'jcr-selection-trigger');
+    launch.hidden = true;
+    launch.setAttribute('aria-label', "Get an AI explanation of the selected text");
+    document.body.append(launch);
+    let selected, timer, overlay;
+    function hideTrigger() { launch.hidden = true; }
+    function place(element, x, y) {
+      const rect = element.getBoundingClientRect();
+      element.style.left = `${Math.max(8, Math.min(x, innerWidth - rect.width - 8))}px`;
+      element.style.top = `${Math.max(8, Math.min(y, innerHeight - rect.height - 8))}px`;
+    }
+    function inspectSelection() {
+      const selection = window.getSelection();
+      if (!selection || selection.rangeCount !== 1 || selection.isCollapsed) { hideTrigger(); return; }
+      const range = selection.getRangeAt(0);
+      const text = selection.toString().trim();
+      if (!articleBody.contains(range.startContainer) || !articleBody.contains(range.endContainer) || text.length < 2 || text.length > 240) { hideTrigger(); return; }
+      const block = range.startContainer.parentElement?.closest('p,li,td,th,h2,h3,h4');
+      const rect = range.getBoundingClientRect();
+      if (!rect.width || rect.bottom < 0 || rect.top > innerHeight) { hideTrigger(); return; }
+      selected = { text, context: (block?.textContent || text).trim().slice(0, 1400), x: rect.left, y: rect.bottom + 8 };
+      launch.hidden = false;
+      place(launch, rect.left + rect.width / 2 - launch.offsetWidth / 2, rect.top > 52 ? rect.top - launch.offsetHeight - 7 : rect.bottom + 8);
+    }
+    document.addEventListener('selectionchange', () => { clearTimeout(timer); timer = setTimeout(inspectSelection, 100); });
+    window.addEventListener('scroll', hideTrigger, { passive: true });
+    window.addEventListener('resize', hideTrigger);
+    launch.addEventListener('pointerdown', event => event.preventDefault());
+    function close() { overlay?.remove(); overlay = null; }
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') { close(); hideTrigger(); } });
+    document.addEventListener('pointerdown', event => { if (overlay && !overlay.contains(event.target) && event.target !== launch) close(); });
+    launch.addEventListener('click', () => {
+      if (!selected) return;
+      const selection = { ...selected };
+      close(); hideTrigger();
+      window.getSelection()?.removeAllRanges();
+      const dialog = node('section', { class: 'jcr-selection-dialog', role: 'dialog', 'aria-label': "AI explanation of the selected text" });
+      const head = node('header'); const dismiss = button('×', 'jcr-dialog-close'); dismiss.setAttribute('aria-label', "Close explanation");
+      head.append(node('strong', {}, "✦ AI explanation"), dismiss);
+      const answer = node('div', { class: 'jcr-selection-answer', 'aria-live': 'polite' });
+      dialog.append(head, node('blockquote', {}, selection.text), answer);
+      document.body.append(dialog); overlay = dialog;
+      dismiss.addEventListener('click', close);
+      function reposition() { if (innerWidth > 760) place(dialog, selection.x, selection.y); }
+      reposition();
+      dismiss.focus({ preventScroll: true });
+      withConsent(answer, async () => {
+        answer.replaceChildren(node('p', { class: 'jcr-status' }, "Preparing your explanation…"));
+        try {
+          const result = await askAI(isEnglish ? `Briefly explain “${selection.text}” in English in the context of this article. For German terms, include the meaning and when they are used.` : `選択された表現「${selection.text}」を、この記事での文脈に沿って日本語で分かりやすく短く解説してください。ドイツ語の用語なら意味と使用場面も説明してください。`, [{ title: article.title, url: article.url, text: selection.context }]);
+          if (dialog.isConnected) { renderAnswer(answer, result.answer, "Explanation"); reposition(); }
+        } catch (error) { if (dialog.isConnected) answer.replaceChildren(node('p', { class: 'jcr-status' }, error.message || "Could not generate an explanation.")); }
+      });
+      reposition();
+    });
+  }
+
+  const TEMPLATES = {
+    arrival: [
+      ["Check how to register your address (Anmeldung)", 'anmeldung-guide'],
+      ["Check how to arrange or change health insurance", 'health-insurance-guide'],
+      ["Check your tax identification number", 'tax-id-steuernummer-steuerklasse'],
+      ["Prepare to open a bank account", 'bank-account-germany'],
+      ["Check what to do in your first 30 days in Germany", 'germany-first-30-days']
+    ],
+    birth: [
+      ["Review preparations for pregnancy and birth", 'pregnancy-birth-germany'],
+      ["Check birth registration and other steps after birth", 'birth-procedures-germany'],
+      ["Check how to apply for child benefit (Kindergeld)", 'kindergeld-application-germany'],
+      ["Check how to apply for parental allowance (Elterngeld)", 'elterngeld-guide-germany']
+    ]
+  };
+  function initMy(page) {
+    const status = page.querySelector('[data-jcr-my-status]'), taskList = page.querySelector('[data-jcr-tasks]'), savedList = page.querySelector('[data-jcr-saved]');
+    const form = page.querySelector('[data-jcr-task-form]');
+    const savedSearch = page.querySelector('[data-jcr-saved-search]'), savedCategory = page.querySelector('[data-jcr-saved-category]'), savedSort = page.querySelector('[data-jcr-saved-sort]');
+    let filter = 'all', index = new Map(), deferredTaskRender = false;
+    taskList.addEventListener('focusout', () => {
+      if (deferredTaskRender) setTimeout(renderTasks, 0);
+    });
+    function announce(text) { status.textContent = text; }
+    function renderTasks() {
+      const entries = tasks(); const completed = entries.filter(t => t.done).length;
+      page.querySelector('[data-jcr-progress-text]').textContent = isEnglish ? `${completed} of ${entries.length} complete` : `${entries.length}件中 ${completed}件完了`;
+      const progress = page.querySelector('[data-jcr-progress]'); progress.max = Math.max(1, entries.length); progress.value = completed;
+      // A remote refresh must not replace an uncommitted input (including Japanese IME composition).
+      const active = document.activeElement;
+      if (taskList.contains(active) && active.matches('input[type=text],input[type=date]') &&
+          active.value !== active.defaultValue && entries.some(t => t.id === active.closest('[data-task-id]')?.dataset.taskId)) {
+        deferredTaskRender = true;
+        return;
+      }
+      deferredTaskRender = false;
+      const visible = entries.filter(t => filter === 'all' || (filter === 'done') === t.done);
+      taskList.replaceChildren();
+      if (!visible.length) { taskList.append(node('p', { class: 'jcr-empty' }, entries.length ? "No tasks match this view." : "Add a task or choose a checklist template.")); return; }
+      visible.forEach(t => {
+        const row = node('div', { class: `jcr-task${t.done ? ' jcr-task-done' : ''}` });
+        row.dataset.taskId = t.id;
+        const done = node('input', { type: 'checkbox', 'aria-label': isEnglish ? `Mark ${t.title} complete` : `${t.title}を完了` }); done.checked = t.done;
+        done.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { done: done.checked }))));
+        const details = node('div', { class: 'jcr-task-details' });
+        const name = node('input', { type: 'text', value: t.title, maxlength: '150', 'aria-label': "Edit task name" });
+        name.addEventListener('change', () => { const value = name.value.trim(); if (!value) { name.value = t.title; return; } announce(storageStatus(changeTask(t.id, { title: value }, false))); });
+        const date = node('input', { type: 'date', value: t.due, 'aria-label': isEnglish ? `Due date for ${t.title}` : `${t.title}の期限` });
+        date.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { due: date.value }, false))));
+        details.append(name, date);
+        if (t.url) details.append(node('a', { href: displayArticlePath(t.url) }, "Related article ›"));
+        const remove = button("Delete", 'jcr-remove'); remove.setAttribute('aria-label', isEnglish ? `Delete ${t.title}` : `${t.title}を削除`);
+        remove.addEventListener('click', () => announce(storageStatus(setTasks(tasks().filter(item => item.id !== t.id)))));
+        row.append(done, details, remove); taskList.append(row);
+      });
+    }
+    function renderSaved() {
+      const entries = savedPaths();
+      const category = savedCategory.value;
+      const categories = [...new Set(entries.map(url => index.get(url)?.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, document.documentElement.lang));
+      savedCategory.replaceChildren(node('option', { value: '' }, "All categories"), ...categories.map(value => node('option', { value }, value)));
+      savedCategory.value = categories.includes(category) ? category : '';
+      const words = savedSearch.value.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
+      const matches = entries.filter(url => {
+        const item = index.get(url);
+        const text = [item?.title, item?.description, ...(item?.tags || []), url].join(' ').normalize('NFKC').toLowerCase();
+        return (!savedCategory.value || item?.category === savedCategory.value) && words.every(word => text.includes(word));
+      });
+      if (savedSort.value === 'title') matches.sort((a, b) => articleTitle(index.get(a), a).localeCompare(articleTitle(index.get(b), b), document.documentElement.lang));
+      else if (savedSort.value === 'recent') matches.reverse();
+      page.querySelector('[data-jcr-saved-count]').textContent = isEnglish ? `${matches.length} of ${entries.length}` : matches.length === entries.length ? `${entries.length}件` : `${matches.length} / ${entries.length}件`;
+      savedList.replaceChildren();
+      if (!entries.length) { savedList.append(node('p', { class: 'jcr-empty' }, "Save your favourite articles to read them here later.")); return; }
+      if (!matches.length) { savedList.append(node('p', { class: 'jcr-empty' }, "No saved articles match these filters.")); return; }
+      matches.forEach(url => { savedList.append(savedArticleRow(url, index.get(url), path => announce(storageStatus(setSaved(path, false))))); });
+    }
+    function render() { renderTasks(); renderSaved(); }
+    form.addEventListener('submit', event => {
+      event.preventDefault(); const title = form.elements.title.value.trim(); if (!title) return;
+      const outcome = addTasks([{ id: taskId(), title, due: form.elements.due.value, done: false, url: '' }]);
+      if (outcome === 'added') { form.reset(); announce("Task added."); } else announce("Could not add the item.");
+    });
+    page.querySelectorAll('[data-filter]').forEach(control => control.addEventListener('click', () => { filter = control.dataset.filter; page.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', String(b === control))); renderTasks(); }));
+    page.querySelectorAll('[data-template]').forEach(control => control.addEventListener('click', () => {
+      const template = control.dataset.template;
+      const items = TEMPLATES[template].map(([title, slug], i) => ({ id: `${template}:${i}`, title, url: `/germany/ja/living/${slug}/`, due: '', done: false }));
+      const outcome = addTasks(items); announce(outcome === 'added' ? "Checklist added." : outcome === 'exists' ? "Already added." : "Could not add the item.");
+    }));
+    page.querySelector('[data-jcr-export]').addEventListener('click', () => {
+      const file = new Blob([JSON.stringify({ version: 1, saved: savedPaths(), tasks: tasks() }, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(file), a = node('a', { href: url, download: 'my-jconnect-backup.json' });
+      document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000); announce("Backup created.");
+    });
+    page.querySelector('[data-jcr-import]').addEventListener('change', async event => {
+      const input = event.target, file = input.files[0]; if (!file) return;
+      try {
+        if (file.size > 1000000) throw new Error("The file is too large.");
+        const data = JSON.parse(await file.text());
+        if (data.version !== 1 || !Array.isArray(data.saved) || !Array.isArray(data.tasks)) throw new Error("Please choose a supported backup file.");
+        const restored = data.tasks.map(cleanTask).filter(Boolean);
+        const paths = data.saved.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean);
+        const existing = tasks(), ids = new Set(existing.map(t => t.id));
+        const merged = existing.concat(restored.filter(t => { if (ids.has(t.id)) return false; ids.add(t.id); return true; }));
+        if (merged.length > 1000) throw new Error("This would exceed the task limit.");
+        if (!write(SAVED_KEY, [...new Set([...savedPaths(), ...paths])]) || !write(TASKS_KEY, merged)) throw new Error("Could not save.");
+        notifyChanged(); announce("Backup restored. Your existing data has been kept.");
+      } catch (error) { announce(error.message || "Could not restore the backup."); }
+      finally { input.value = ''; }
+    });
+    window.addEventListener('jcr-personal-changed', render);
+    window.addEventListener('storage', event => { if (event.key === SAVED_KEY || event.key === TASKS_KEY) render(); });
+    window.addEventListener('pageshow', render);
+    savedSearch.addEventListener('input', renderSaved);
+    savedCategory.addEventListener('change', renderSaved);
+    savedSort.addEventListener('change', renderSaved);
+    render();
+    page.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });
+    page.removeAttribute('aria-busy');
+    articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); renderSaved(); });
+  }
+  window.JConnectBookmarks = {savedPaths, setSaved};
+  notifyChanged();
+  const search = document.querySelector('[data-jc-ai-search]'); if (search) initSearch(search);
+  const article = document.querySelector('main .article-body'); if (article) initArticle(article);
+  const my = document.querySelector('[data-jc-my]'); if (my) initMy(my);
+  initHeaderBookmarks();
+  let active = false;
+  try { active = !!store.owner(); } catch { /* Guest browsing with storage disabled. */ }
+  if (my || active) {
+    if (my && 'serviceWorker' in navigator) navigator.serviceWorker.register(MY_URL + 'offline.js').catch(() => {});
+    import("/assets/js/en/my-sync.js").then(({start}) => start(() => ({
+      saved: savedPaths(JSON.parse(localStorage.getItem(SAVED_KEY)) || []),
+      tasks: tasks(JSON.parse(localStorage.getItem(TASKS_KEY)) || [])
+    }))).catch(() => {
+      const status = my?.querySelector('[data-jcr-account] [role=status]');
+      if (status) status.textContent = "Sync is unavailable. You can still use the data saved on this device.";
+    });
+  }
+  window.addEventListener('storage', e => { if (e.key === store.OWNER) location.reload(); });
+  if (search && location.pathname === "/germany/en/") initChatGreeting(search);
+})();

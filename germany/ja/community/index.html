@@ -64,6 +64,8 @@
 
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"ドイツ掲示板｜在住日本人の交流・生活掲示板","description":"ドイツ在住日本人が日本語で使えるドイツ掲示板。売ります・譲ります、部屋探し、質問・相談、友達募集、イベント告知を、会員登録なしで投稿・検索できます。","inLanguage":"ja","url":"https://j-connect-global.com/germany/ja/community/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://j-connect-global.com/germany/ja/"},{"@type":"ListItem","position":2,"name":"ドイツ掲示板｜在住日本人の交流・生活掲示板","item":"https://j-connect-global.com/germany/ja/community/"}]}</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#communityBoard">掲示板へ移動</a>
@@ -77,6 +79,7 @@
         <span class="brand-region" lang="en">GERMANY</span>
       </a>
       <div class="header-actions">
+        <a class="edition-link" data-edition href="/germany/en/community/" lang="en">English</a>
         <details class="header-category header-category-menu" aria-label="カテゴリ選択">
           <summary class="header-category-trigger" aria-label="サイトメニュー">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -157,7 +160,7 @@
               <input id="communitySearch" type="search" autocomplete="off" placeholder="家具、売ります、Berlin、ドイツ語" aria-label="投稿を検索" />
               <button class="search-clear" id="clearSearch" type="button" aria-label="検索をクリア">×</button>
             </div>
-            <a class="btn btn-primary" href="./post/">投稿する</a>
+            <a class="btn btn-primary" href="/germany/ja/community/post/">投稿する</a>
             <p class="community-cta-helper">
               J-Connect Germanyはログイン情報、銀行情報、公的ID番号を求めません。メールアドレスは公開されず、投稿連絡・管理連絡のためにのみ使用されます。
               <a href="/germany/ja/privacy/">プライバシー</a>・<a href="/germany/ja/terms/">利用規約</a>・<a href="/germany/ja/impressum/">運営者情報</a>
@@ -486,7 +489,7 @@
 
   <div class="mobile-action-bar" aria-label="主要アクション">
     <a class="btn btn-secondary" href="#communityBoard">探す</a>
-    <a class="btn btn-primary" href="./post/">投稿</a>
+    <a class="btn btn-primary" href="/germany/ja/community/post/">投稿</a>
     <button class="btn btn-secondary" type="button" id="mobileSavedButton" aria-pressed="false" aria-label="保存済みの投稿だけを表示">保存</button>
   </div>
 
@@ -535,9 +538,22 @@
 <script src="/assets/js/data-sources.js"></script>
 <script src="/assets/js/community-messaging.js"></script>
   <script src="/assets/js/community-shared.js"></script>
+  <script src="/assets/js/community-edition-links.js" data-community-listing></script>
   <script>
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const UI = window.JCONNECT_UI;
+    const editionLinks = window.JConnectCommunityEditionLinks;
+    const englishEdition = document.documentElement.lang === "en";
+    const t = editionLinks.displayLabel;
+    const homeHref = englishEdition ? "/germany/en/" : "/germany/ja/";
+    const reportFormHref = englishEdition ? "/germany/en/community/report/" : "/germany/ja/community/report/";
+    const postFormHref = editionLinks.postFormUrl();
+    const titleFor = post => englishEdition ? editionLinks.displayPostField(post, "title", t(post._title)) : post._title;
+    const bodyFor = post => englishEdition ? editionLinks.displayPostField(post, "body", post._body) : post._body;
+    const priceFor = post => post._free ? t("無料") : englishEdition ? editionLinks.displayPostField(post, "price", post._price) : post._price;
+    const placeFor = value => englishEdition
+      ? String(value || "").split(" / ").filter(part => part && part !== "-").map(t).join(" / ")
+      : String(value || "");
     const COMMUNITY_STATIC_POSTS_URL = DATA_SOURCES.staticData?.communityPosts || "/assets/data/community/posts.json";
     const DATA_TIMEOUT_MS = 12000;
     const STATIC_DATA_TIMEOUT_MS = 5000;
@@ -685,6 +701,7 @@
     }
 
     function detailUrl(post) {
+      if (englishEdition) return new URL(editionLinks.listingPostUrl(post), location.href).href;
       const shared = window.JCONNECT_COMMUNITY_SHARED;
       if (shared?.communityStandaloneDetailHref || shared?.communityDetailHref) {
         const href = (shared.communityStandaloneDetailHref || shared.communityDetailHref)(post, "/germany/ja/community/post/");
@@ -813,7 +830,7 @@
 
     function formatDate(value) {
       const date = new Date(value);
-      if (Number.isNaN(date.getTime())) return "日付未設定";
+      if (Number.isNaN(date.getTime())) return t("日付未設定");
       return `${date.getFullYear()}.${String(date.getMonth() + 1).padStart(2, "0")}.${String(date.getDate()).padStart(2, "0")}`;
     }
 
@@ -1072,13 +1089,13 @@
         state.subcategory = "すべて";
       }
       const postTypeHtml = POST_TYPES.map((postType) => (
-        `<button class="chip-button ${state.postType === postType ? "active" : ""}" type="button" data-post-type="${escapeHtml(postType)}" aria-pressed="${state.postType === postType ? "true" : "false"}">${escapeHtml(postType)}</button>`
+        `<button class="chip-button ${state.postType === postType ? "active" : ""}" type="button" data-post-type="${escapeHtml(postType)}" aria-pressed="${state.postType === postType ? "true" : "false"}">${escapeHtml(t(postType))}</button>`
       )).join("");
       const subcategoryHtml = items.length
         ? items.map((subcategory) => (
-          `<button class="chip-button ${state.subcategory === subcategory ? "active" : ""}" type="button" data-subcategory="${escapeHtml(subcategory)}" aria-pressed="${state.subcategory === subcategory ? "true" : "false"}">${escapeHtml(subcategory)}</button>`
+          `<button class="chip-button ${state.subcategory === subcategory ? "active" : ""}" type="button" data-subcategory="${escapeHtml(subcategory)}" aria-pressed="${state.subcategory === subcategory ? "true" : "false"}">${escapeHtml(t(subcategory))}</button>`
         )).join("")
-        : `<button class="chip-button" type="button" disabled>投稿の種類を選択すると表示されます</button>`;
+        : `<button class="chip-button" type="button" disabled>${escapeHtml(t("投稿の種類を選択すると表示されます"))}</button>`;
       els.postTypeRail.innerHTML = postTypeHtml;
       els.subcategoryRail.innerHTML = subcategoryHtml;
       state.filtersReady = true;
@@ -1109,7 +1126,7 @@
       els.searchSuggestions.innerHTML = chips.map((chip) => {
         const data = chip.filter ? `data-filter="${chip.filter}"` : `data-sort="${chip.sort}"`;
         const typeClass = chip.filter ? "community-quick-chip is-filter" : "community-quick-chip is-sort";
-        return `<button class="chip-button ${typeClass} ${chip.active ? "active" : ""}" type="button" ${data} aria-pressed="${chip.active ? "true" : "false"}">${escapeHtml(chip.label)}</button>`;
+        return `<button class="chip-button ${typeClass} ${chip.active ? "active" : ""}" type="button" ${data} aria-pressed="${chip.active ? "true" : "false"}">${escapeHtml(t(chip.label))}</button>`;
       }).join("");
       els.searchSuggestions.querySelectorAll("[data-filter]").forEach((button) => {
         button.addEventListener("click", () => {
@@ -1128,9 +1145,9 @@
       if (mobileSavedButton) {
         mobileSavedButton.classList.toggle("active", state.savedOnly);
         mobileSavedButton.setAttribute("aria-pressed", String(state.savedOnly));
-        mobileSavedButton.setAttribute("aria-label", state.savedOnly
+        mobileSavedButton.setAttribute("aria-label", t(state.savedOnly
           ? "保存済み投稿の絞り込みを解除"
-          : "保存済みの投稿だけを表示");
+          : "保存済みの投稿だけを表示"));
       }
     }
 
@@ -1180,7 +1197,7 @@
 
     function renderCountryOptions() {
       const countries = communityLocationConfig().countries || [];
-      els.countryFilter.innerHTML = `<option value="">すべての国</option>${countries.map((country) => `<option value="${escapeHtml(country)}">${escapeHtml(country)}</option>`).join("")}`;
+      els.countryFilter.innerHTML = `<option value="">${escapeHtml(t("すべての国"))}</option>${countries.map((country) => `<option value="${escapeHtml(country)}">${escapeHtml(t(country))}</option>`).join("")}`;
       els.countryFilter.value = state.country;
     }
 
@@ -1192,8 +1209,8 @@
       els.regionFilter.value = "";
       if (regions.length) {
         els.regionFilter.disabled = false;
-        els.regionFilter.innerHTML = `<option value="">すべての地域</option>${regions.map((region) => `<option value="${escapeHtml(region)}">${escapeHtml(region)}</option>`).join("")}`;
-        if (hint) hint.textContent = "地域を選択できます";
+        els.regionFilter.innerHTML = `<option value="">${escapeHtml(t("すべての地域"))}</option>${regions.map((region) => `<option value="${escapeHtml(region)}">${escapeHtml(t(region))}</option>`).join("")}`;
+        if (hint) hint.textContent = t("地域を選択できます");
         return;
       }
       els.regionFilter.disabled = true;
@@ -1202,8 +1219,8 @@
         : country === "その他"
           ? "個別入力地域のため指定不可"
           : "先に国を選択してください";
-      els.regionFilter.innerHTML = `<option value="">${escapeHtml(message)}</option>`;
-      if (hint) hint.textContent = message;
+      els.regionFilter.innerHTML = `<option value="">${escapeHtml(t(message))}</option>`;
+      if (hint) hint.textContent = t(message);
     }
 
     function renderSkeletons() {
@@ -1234,6 +1251,8 @@
     }
 
     function showEmptyState(title, body, mode) {
+      title = t(title);
+      body = t(body);
       UI.renderDataState(els.emptyState, mode === "public-empty" ? "not-available" : mode === "error" ? "error" : "empty", {
         title,
         body,
@@ -1272,7 +1291,7 @@
 
       const query = normalize(state.query);
       const list = state.posts.filter((post) => {
-        const searchable = normalize([post._title, post._body, post._postTypeSearch, post._subcategory, post._categoryRaw, post._location, post._price, post.nickname, post.tags, post.city, post.region].join(" "));
+        const searchable = normalize([post._title, post._body, post._postTypeSearch, post._subcategory, post._categoryRaw, post._location, post._price, post.nickname, post.tags, post.city, post.region, titleFor(post), bodyFor(post), t(post._postType), t(post._subcategory), placeFor(post._location), priceFor(post)].join(" "));
         const postTypeOk = state.postType === "すべて" || post._postType === state.postType;
         const subcategoryOk = state.subcategory === "すべて" || post._subcategory === state.subcategory;
         const postCountry = normalizeCommunityCountry(post.country);
@@ -1334,45 +1353,50 @@
         const thumbnailSrc = getCommunityThumbnail(post);
         const postType = post._postType || "質問";
         const subcategory = post._subcategory || "その他";
-        const priceText = post._free ? "無料" : post._price;
-        const locationText = hasDisplayValue(post._location, ["地域未設定"]) ? post._location : "";
+        const priceText = priceFor(post);
+        const locationText = hasDisplayValue(post._location, ["地域未設定"]) ? placeFor(post._location) : "";
+        const title = titleFor(post);
+        const body = bodyFor(post);
+        const detailsLabel = englishEdition ? "Open details for: " + title : title + "の詳細ページを開く";
+        const imageLabel = englishEdition ? "Image for " + title : title + " のイメージ";
+        const tabLabel = englishEdition ? "View details in a new tab: " + title : title + "を新しいタブで詳しく見る";
         const contactDate = formatDate(post._date);
         const saved = isSaved(post._id);
         const shareHref = detailUrl(post);
-        const closedLabel = post._isClosed ? `<span class="closed-ribbon">募集終了</span>` : "";
-        const closedInlineLabel = post._isClosed ? `<span class="closed-inline-label">この投稿は募集終了しました</span>` : "";
+        const closedLabel = post._isClosed ? `<span class="closed-ribbon">${escapeHtml(t("募集終了"))}</span>` : "";
+        const closedInlineLabel = post._isClosed ? `<span class="closed-inline-label">${escapeHtml(t("この投稿は募集終了しました"))}</span>` : "";
         const cardFlags = [
-          post._urgent ? `<span class="trust-badge urgent">急ぎ</span>` : "",
-          post._japaneseOk ? `<span class="trust-badge japanese">日本語OK</span>` : ""
+          post._urgent ? `<span class="trust-badge urgent">${escapeHtml(t("急ぎ"))}</span>` : "",
+          post._japaneseOk ? `<span class="trust-badge japanese">${escapeHtml(t("日本語OK"))}</span>` : ""
         ].filter(Boolean).join("");
         return `
           <article class="card jc-result-card ${post._isClosed ? "is-closed" : ""}" data-post-id="${escapeHtml(post._id)}" data-status="${escapeHtml(post._status)}" data-photo-count="${post._images.length}" data-free="${post._free ? "true" : "false"}">
-            <button class="save-button ${saved ? "saved" : ""}" type="button" data-save-id="${escapeHtml(post._id)}" aria-pressed="${saved ? "true" : "false"}" aria-label="${saved ? "保存を解除" : "保存する"}">${saved ? "★" : "☆"}</button>
-            <a class="card-link" href="${escapeHtml(detailUrl(post))}" aria-label="${escapeHtml(post._title)}の詳細ページを開く">
+            <button class="save-button ${saved ? "saved" : ""}" type="button" data-save-id="${escapeHtml(post._id)}" aria-pressed="${saved ? "true" : "false"}" aria-label="${escapeHtml(t(saved ? "保存を解除" : "保存する"))}">${saved ? "★" : "☆"}</button>
+            <a class="card-link" href="${escapeHtml(detailUrl(post))}" aria-label="${escapeHtml(detailsLabel)}">
               <div class="card-media">
-                <div class="placeholder-art" data-icon="${escapeHtml(CATEGORY_ICONS[subcategory] || CATEGORY_ICONS[postType] || CATEGORY_ICONS["その他"])}"></div>
-                <img src="${escapeHtml(thumbnailSrc)}" alt="${escapeHtml(post._title)} のイメージ" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
+                <div class="placeholder-art" data-icon="${escapeHtml(englishEdition ? "C" : CATEGORY_ICONS[subcategory] || CATEGORY_ICONS[postType] || CATEGORY_ICONS["その他"])}"></div>
+                <img src="${escapeHtml(thumbnailSrc)}" alt="${escapeHtml(imageLabel)}" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
                 ${closedLabel}
-                ${post._images.length ? `<span class="image-count">写真 ${post._images.length}</span>` : ""}
+                ${post._images.length ? `<span class="image-count">${englishEdition ? post._images.length + (post._images.length === 1 ? " photo" : " photos") : "写真 " + post._images.length}</span>` : ""}
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta">
-                  <span class="category-badge ${postType === "譲ります" ? "give" : ""} ${postType === "売ります" ? "sell" : ""}">${escapeHtml(postType)}</span>
-                  <span class="subcategory-badge">${escapeHtml(subcategory)}</span>
+                  <span class="category-badge ${postType === "譲ります" ? "give" : ""} ${postType === "売ります" ? "sell" : ""}">${escapeHtml(t(postType))}</span>
+                  <span class="subcategory-badge">${escapeHtml(t(subcategory))}</span>
                 </div>
                 ${closedInlineLabel}
-                <h3 class="card-title jc-result-title">${escapeHtml(post._title)}</h3>
+                <h3 class="card-title jc-result-title">${escapeHtml(title)}</h3>
                 ${priceText ? `<div class="card-price ${post._free ? "free" : ""}">${escapeHtml(priceText)}</div>` : ""}
                 <div class="card-meta jc-result-meta">
                   ${locationText ? `<span>${escapeHtml(locationText)}</span>` : ""}
                   <span>${escapeHtml(contactDate)}</span>
                 </div>
-                <p class="card-excerpt">${escapeHtml(post._body || "詳細は投稿ページで確認してください。")}</p>
+                <p class="card-excerpt">${escapeHtml(body || t("詳細は投稿ページで確認してください。"))}</p>
                 ${cardFlags ? `<div class="trust-row">${cardFlags}</div>` : ""}
               </div>
             </a>
             <div class="card-actions jc-result-actions">
-              <a class="detail-open-link" href="${escapeHtml(shareHref)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(post._title)}を新しいタブで詳しく見る">詳細を見る</a>
+              <a class="detail-open-link" href="${escapeHtml(shareHref)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(tabLabel)}">${escapeHtml(t("詳細を見る"))}</a>
             </div>
           </article>
         `;
@@ -1392,25 +1416,27 @@
 
     function renderSummary() {
       els.resultText.classList.remove("loading-lines");
-      els.resultText.textContent = `${state.posts.length}件中 ${state.filtered.length}件を表示${state.sourceNotice ? `・${state.sourceNotice}` : ""}`;
+      els.resultText.textContent = englishEdition
+        ? `Showing ${state.filtered.length} of ${state.posts.length} post${state.posts.length === 1 ? "" : "s"}${state.sourceNotice ? " · " + t(state.sourceNotice) : ""}`
+        : `${state.posts.length}件中 ${state.filtered.length}件を表示${state.sourceNotice ? `・${state.sourceNotice}` : ""}`;
       persistSaved();
       renderQuickChips();
     }
 
     function renderActiveFilters() {
       const filters = [];
-      if (state.query) filters.push(`検索: ${state.query}`);
-      if (state.postType !== "すべて") filters.push(`投稿の種類: ${state.postType}`);
-      if (state.subcategory !== "すべて") filters.push(`詳しい内容: ${state.subcategory}`);
-      if (state.country) filters.push(`国: ${state.country}`);
-      if (state.region) filters.push(`地域: ${state.region}`);
+      if (state.query) filters.push(`${t("検索")}: ${state.query}`);
+      if (state.postType !== "すべて") filters.push(`${t("投稿の種類")}: ${t(state.postType)}`);
+      if (state.subcategory !== "すべて") filters.push(`${t("詳しい内容")}: ${t(state.subcategory)}`);
+      if (state.country) filters.push(`${t("国")}: ${t(state.country)}`);
+      if (state.region) filters.push(`${t("地域")}: ${t(state.region)}`);
       if (state.statusFilter === "active") filters.push("募集状況: 募集中");
       if (state.statusFilter === "closed") filters.push("募集状況: 募集終了");
       if (state.hideClosed) filters.push("募集終了を非表示");
       if (state.freeOnly) filters.push("無料");
       if (state.photoOnly) filters.push("写真あり");
       if (state.savedOnly) filters.push("保存済");
-      els.activeFilters.innerHTML = filters.map((filter) => `<span class="active-pill">${escapeHtml(filter)}</span>`).join("");
+      els.activeFilters.innerHTML = filters.map((filter) => `<span class="active-pill">${escapeHtml(t(filter))}</span>`).join("");
     }
 
     function countBy(items, key) {
@@ -1491,6 +1517,11 @@
 
     function syncHashDetail() {
       const post = postByHash();
+      if (englishEdition && currentDetailPostId()) {
+        const destination = post ? detailUrl(post) : editionLinks.listingPostUrl({post_id: currentDetailPostId()});
+        location.replace(destination);
+        return;
+      }
       if (post) openDetail(post);
       else closeDetail(false);
     }
@@ -1713,25 +1744,25 @@
 
       if (mode === "error") {
         actions.innerHTML = `
-          <button class="btn btn-primary" type="button" data-retry-load>再読み込み</button>
-          <a class="btn btn-secondary" href="/germany/ja/">トップページへ戻る</a>
-          <a class="btn btn-secondary" href="./post/">投稿する</a>
-          <a class="btn btn-soft" href="./report/">投稿を通報</a>
+          <button class="btn btn-primary" type="button" data-retry-load>${escapeHtml(t("再読み込み"))}</button>
+          <a class="btn btn-secondary" href="${homeHref}">${escapeHtml(t("トップページへ戻る"))}</a>
+          <a class="btn btn-secondary" href="${postFormHref}">${escapeHtml(t("投稿する"))}</a>
+          <a class="btn btn-soft" href="${reportFormHref}">${escapeHtml(t("投稿を通報"))}</a>
         `;
         return;
       }
 
       if (mode === "public-empty") {
         actions.innerHTML = `
-          <a class="btn btn-primary" href="./post/">最初の投稿を作成する</a>
-          <a class="btn btn-secondary" href="/germany/ja/">トップページへ戻る</a>
+          <a class="btn btn-primary" href="${postFormHref}">${escapeHtml(t("最初の投稿を作成する"))}</a>
+          <a class="btn btn-secondary" href="${homeHref}">${escapeHtml(t("トップページへ戻る"))}</a>
         `;
         return;
       }
 
       actions.innerHTML = `
-        <button class="btn btn-primary" type="button" data-clear-empty>絞り込みを解除</button>
-        <a class="btn btn-secondary" href="./post/">投稿する</a>
+        <button class="btn btn-primary" type="button" data-clear-empty>${escapeHtml(t("絞り込みを解除"))}</button>
+        <a class="btn btn-secondary" href="${postFormHref}">${escapeHtml(t("投稿する"))}</a>
       `;
     }
 
@@ -1779,7 +1810,7 @@
           state.loadError = false;
           state.sourceNotice = "保存済みデータを表示中";
           if (els.cacheWarning) {
-            els.cacheWarning.textContent = "最新データを取得できないため、保存済みの投稿を表示しています。";
+            els.cacheWarning.textContent = t("最新データを取得できないため、保存済みの投稿を表示しています。");
             els.cacheWarning.hidden = false;
           }
           applyFilters();
@@ -1790,7 +1821,7 @@
           state.loadError = true;
           state.evaluationComplete = true;
           els.resultText.classList.remove("loading-lines");
-          els.resultText.textContent = "保存済みの公開データを表示中";
+          els.resultText.textContent = t("保存済みの公開データを表示中");
           setEmptyStateVisible(false);
           return;
         }
@@ -1801,7 +1832,7 @@
         state.evaluationComplete = true;
         els.cards.innerHTML = "";
         els.resultText.classList.remove("loading-lines");
-        els.resultText.textContent = "現在、投稿を表示できません";
+        els.resultText.textContent = t("現在、投稿を表示できません");
         renderQuickChips();
         showEmptyState(
           "掲示板データを取得できませんでした。",

@@ -1,0 +1,5078 @@
+{
+  "appointment-phrase--電話の会話例-美容室を予約する": {
+    "thumbnail": "/assets/images/learn-german/conversation-salon-call.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "受付",
+        "Natürlich. Wie lautet Ihre E-Mail-Adresse?",
+        "もちろんです。メールアドレスを教えてください。"
+      ],
+      [
+        "自分",
+        "Ich buchstabiere sie Ihnen gern.",
+        "一文字ずつお伝えしますね。"
+      ],
+      [
+        "受付",
+        "Vielen Dank. Dann bis Donnerstag!",
+        "ありがとうございます。それでは木曜日に！"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "時間帯を相談する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Haben Sie diese Woche noch einen Termin zum Haareschneiden?",
+            "こんにちは。今週、カットの空きはありますか。"
+          ],
+          [
+            "受付",
+            "Ja, am Freitag um elf Uhr.",
+            "はい、金曜11時です。"
+          ],
+          [
+            "自分",
+            "Leider muss ich da arbeiten. Gibt es etwas am Nachmittag?",
+            "残念ですが仕事があります。午後に空きはありますか。"
+          ],
+          [
+            "受付",
+            "Um halb fünf wäre noch etwas frei.",
+            "4時半なら空きがあります。"
+          ],
+          [
+            "自分",
+            "Wie lange dauert der Haarschnitt ungefähr?",
+            "カットはだいたい何分かかりますか。"
+          ],
+          [
+            "受付",
+            "Etwa fünfundvierzig Minuten.",
+            "約45分です。"
+          ],
+          [
+            "自分",
+            "Das passt gut. Ich heiße Sato.",
+            "都合がよいです。佐藤と申します。"
+          ],
+          [
+            "受付",
+            "Gut, Herr Sato, Freitag um halb fünf.",
+            "では佐藤さん、金曜4時半です。"
+          ],
+          [
+            "自分",
+            "Vielen Dank. Bis Freitag!",
+            "ありがとうございます。また金曜日に！"
+          ]
+        ]
+      },
+      {
+        "title": "希望の担当者を予約する",
+        "turns": [
+          [
+            "受付",
+            "Salon Linden, guten Morgen.",
+            "リンドンサロンです、おはようございます。"
+          ],
+          [
+            "自分",
+            "Guten Morgen. Ich war letzten Monat bei Frau Klein. Kann ich wieder bei ihr buchen?",
+            "おはようございます。先月クラインさんにお願いしました。また彼女に予約できますか。"
+          ],
+          [
+            "受付",
+            "Ja, sie ist am Mittwoch da.",
+            "はい、水曜に出勤しています。"
+          ],
+          [
+            "自分",
+            "Hätte sie gegen zehn Uhr Zeit?",
+            "10時ごろ空きはありますか。"
+          ],
+          [
+            "受付",
+            "Um zehn Uhr leider nicht, aber um zwölf.",
+            "10時は難しいですが12時なら可能です。"
+          ],
+          [
+            "自分",
+            "Das geht. Ich möchte nur die Spitzen schneiden lassen.",
+            "大丈夫です。毛先だけ切りたいです。"
+          ],
+          [
+            "受付",
+            "Gut, ich trage das ein. Wie ist Ihr Name?",
+            "承知しました。登録します。お名前は？"
+          ],
+          [
+            "自分",
+            "Tanaka. Kann ich den Termin online sehen?",
+            "田中です。予約をオンラインで確認できますか。"
+          ],
+          [
+            "受付",
+            "Ich sende Ihnen eine Bestätigung. Bis Mittwoch!",
+            "確認をお送りします。また水曜日に！"
+          ]
+        ]
+      }
+    ]
+  },
+  "hospital-phrases--会話例1-初めて診療所に電話する": {
+    "thumbnail": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
+    "insertAt": 9,
+    "extension": [
+      [
+        "自分",
+        "Wo genau befindet sich Ihre Praxis?",
+        "診療所は正確にどこにありますか。"
+      ],
+      [
+        "受付",
+        "Im ersten Stock, der Eingang ist neben der Apotheke.",
+        "日本でいう2階です。入口は薬局の隣です。"
+      ],
+      [
+        "自分",
+        "Soll ich vorher schon etwas ausfüllen?",
+        "事前に記入するものはありますか。"
+      ],
+      [
+        "受付",
+        "Das erklären wir Ihnen bei der Anmeldung.",
+        "受付時にご説明します。"
+      ],
+      [
+        "自分",
+        "Vielen Dank. Bis morgen.",
+        "ありがとうございます。明日伺います。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "新規患者の受け付けを確認する",
+        "turns": [
+          [
+            "受付",
+            "Arztpraxis am Markt, guten Tag.",
+            "マルクト診療所です、こんにちは。"
+          ],
+          [
+            "自分",
+            "Guten Tag. Ich bin neu in der Stadt und suche einen Hausarzt.",
+            "こんにちは。最近引っ越してきて、かかりつけ医を探しています。"
+          ],
+          [
+            "受付",
+            "Möchten Sie einen ersten Termin vereinbaren?",
+            "初回の予約をご希望ですか。"
+          ],
+          [
+            "自分",
+            "Ja, ich war noch nie bei Ihnen.",
+            "はい、まだそちらを受診したことがありません。"
+          ],
+          [
+            "受付",
+            "Wie heißt Ihre Krankenkasse?",
+            "健康保険会社はどちらですか。"
+          ],
+          [
+            "自分",
+            "Ich bin gesetzlich versichert.",
+            "公的健康保険に加入しています。"
+          ],
+          [
+            "受付",
+            "Ich kann Ihnen am Donnerstag einen Termin anbieten.",
+            "木曜日に予約をお取りできます。"
+          ],
+          [
+            "自分",
+            "Wann genau?",
+            "正確には何時ですか。"
+          ],
+          [
+            "受付",
+            "Um neun Uhr morgens.",
+            "朝9時です。"
+          ],
+          [
+            "自分",
+            "Das passt. Brauche ich einen Ausweis?",
+            "都合がよいです。身分証は必要ですか。"
+          ],
+          [
+            "受付",
+            "Bringen Sie bitte Ihre Unterlagen und die Gesundheitskarte mit.",
+            "書類と健康保険証を持参してください。"
+          ],
+          [
+            "自分",
+            "Könnten Sie bitte die Adresse wiederholen?",
+            "住所をもう一度お願いします。"
+          ],
+          [
+            "受付",
+            "Natürlich, die Praxis ist am Marktplatz zehn.",
+            "もちろんです。マルクト広場10番地です。"
+          ],
+          [
+            "自分",
+            "Vielen Dank. Dann bis Donnerstag.",
+            "ありがとうございます。それでは木曜日に。"
+          ]
+        ]
+      },
+      {
+        "title": "診療時間と持ち物を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Morgen. Ich möchte einen Termin machen.",
+            "おはようございます。予約を取りたいです。"
+          ],
+          [
+            "受付",
+            "Waren Sie schon bei uns in Behandlung?",
+            "以前、当院で受診されましたか。"
+          ],
+          [
+            "自分",
+            "Nein. Ich habe eine Frage zu meinen Beschwerden.",
+            "いいえ。症状について相談したいです。"
+          ],
+          [
+            "受付",
+            "Seit wann haben Sie die Beschwerden?",
+            "いつから症状がありますか。"
+          ],
+          [
+            "自分",
+            "Seit Montag. Gibt es heute noch einen Termin?",
+            "月曜日からです。今日の空きはありますか。"
+          ],
+          [
+            "受付",
+            "Heute ist leider alles belegt. Ich prüfe morgen.",
+            "本日は埋まっています。明日を確認します。"
+          ],
+          [
+            "自分",
+            "Morgen Vormittag könnte ich kommen.",
+            "明日の午前中なら伺えます。"
+          ],
+          [
+            "受付",
+            "Morgen um halb elf wäre möglich.",
+            "明日の10時半なら可能です。"
+          ],
+          [
+            "自分",
+            "Gut. Soll ich eine Liste meiner Medikamente mitbringen?",
+            "よかったです。服用薬の一覧を持参しましょうか。"
+          ],
+          [
+            "受付",
+            "Wenn Sie eine haben, gern.",
+            "お持ちでしたらぜひ。"
+          ],
+          [
+            "自分",
+            "Kann ich bei Ihnen auch auf Englisch sprechen?",
+            "英語で話すこともできますか。"
+          ],
+          [
+            "受付",
+            "Das können Sie beim Termin mit der Ärztin besprechen.",
+            "受診時に医師に相談してください。"
+          ],
+          [
+            "自分",
+            "Alles klar. Also morgen um zehn Uhr dreißig.",
+            "分かりました。明日10時半ですね。"
+          ],
+          [
+            "受付",
+            "Genau. Auf Wiederhören.",
+            "そのとおりです。失礼します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "hospital-phrases--会話例2-子どもの受診予約を取る": {
+    "thumbnail": "/assets/images/living/holiday-medical-child-editorial.webp",
+    "insertAt": 8,
+    "extension": [
+      [
+        "受付",
+        "Heute um vierzehn Uhr wäre noch ein Termin frei.",
+        "今日14時に空きがあります。"
+      ],
+      [
+        "保護者",
+        "Das schaffen wir. Wo sollen wir uns melden?",
+        "間に合います。どこで受付をすればよいですか。"
+      ],
+      [
+        "受付",
+        "Bitte kommen Sie zuerst zur Anmeldung.",
+        "まず受付にお越しください。"
+      ],
+      [
+        "保護者",
+        "Danke für Ihre Hilfe. Bis heute Nachmittag.",
+        "ご対応ありがとうございます。今日の午後に伺います。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "保護者の予定を伝える",
+        "turns": [
+          [
+            "保護者",
+            "Guten Tag. Meine Tochter hat seit gestern Husten. Ich möchte einen Termin für sie.",
+            "こんにちは。娘は昨日から咳が出ています。予約を取りたいです。"
+          ],
+          [
+            "受付",
+            "Wie alt ist sie?",
+            "何歳ですか。"
+          ],
+          [
+            "保護者",
+            "Sie ist vier Jahre alt.",
+            "4歳です。"
+          ],
+          [
+            "受付",
+            "Ist Ihre Tochter bereits Patientin bei uns?",
+            "娘さんは当院にかかっていますか。"
+          ],
+          [
+            "保護者",
+            "Ja, wir waren im Frühjahr bei Ihnen.",
+            "はい、春に受診しました。"
+          ],
+          [
+            "受付",
+            "Ich schaue nach einem Termin.",
+            "予約枠を確認します。"
+          ],
+          [
+            "保護者",
+            "Am Vormittag bin ich leider nicht frei.",
+            "残念ながら午前中は都合が悪いです。"
+          ],
+          [
+            "受付",
+            "Um fünfzehn Uhr könnten Sie kommen.",
+            "15時に来ていただけます。"
+          ],
+          [
+            "保護者",
+            "Das passt. Soll ihre Mutter auch mitkommen?",
+            "都合がよいです。母親も一緒に行ったほうがよいですか。"
+          ],
+          [
+            "受付",
+            "Ein Elternteil kann sie begleiten.",
+            "保護者一人が付き添えます。"
+          ],
+          [
+            "保護者",
+            "Muss ich am Empfang etwas sagen?",
+            "受付で何か伝える必要がありますか。"
+          ],
+          [
+            "受付",
+            "Nennen Sie einfach den Namen Ihres Kindes und die Uhrzeit.",
+            "お子さんのお名前と予約時刻を伝えてください。"
+          ]
+        ]
+      },
+      {
+        "title": "子どもの初診を予約する",
+        "turns": [
+          [
+            "受付",
+            "Kinderarztpraxis Linden, guten Morgen.",
+            "リンデン小児科です、おはようございます。"
+          ],
+          [
+            "保護者",
+            "Guten Morgen. Mein Sohn ist neu in der Praxis. Nehmen Sie neue Kinder auf?",
+            "おはようございます。息子は初診です。新規の子どもを受け付けていますか。"
+          ],
+          [
+            "受付",
+            "Wie alt ist Ihr Sohn?",
+            "息子さんは何歳ですか。"
+          ],
+          [
+            "保護者",
+            "Er ist fünf. Wir sind gerade umgezogen.",
+            "5歳です。最近引っ越してきました。"
+          ],
+          [
+            "受付",
+            "Geht es um einen bestimmten Termin oder um eine allgemeine Anmeldung?",
+            "特定の受診ですか、それとも一般的な登録ですか。"
+          ],
+          [
+            "保護者",
+            "Ich möchte zuerst einen Termin zum Kennenlernen.",
+            "まず顔合わせの予約を取りたいです。"
+          ],
+          [
+            "受付",
+            "Ich prüfe, ob wir einen Termin anbieten können.",
+            "予約が取れるか確認します。"
+          ],
+          [
+            "保護者",
+            "Welche Angaben brauchen Sie?",
+            "どの情報が必要ですか。"
+          ],
+          [
+            "受付",
+            "Den Namen, das Geburtsdatum und eine Telefonnummer.",
+            "氏名、生年月日、電話番号です。"
+          ],
+          [
+            "保護者",
+            "Soll ich auch das Untersuchungsheft mitbringen?",
+            "健診手帳も持参しましょうか。"
+          ],
+          [
+            "受付",
+            "Bringen Sie es gern mit, wenn Sie es haben.",
+            "お持ちであれば持参してください。"
+          ],
+          [
+            "保護者",
+            "Vielen Dank. Ich warte auf Ihre Rückmeldung.",
+            "ありがとうございます。ご連絡をお待ちしています。"
+          ]
+        ]
+      }
+    ]
+  },
+  "hospital-phrases--会話例3-来週まで空きがないと言われたとき": {
+    "thumbnail": "/assets/images/learn-german/hospital-appointment-prep.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "受付",
+        "Ich notiere Ihre Telefonnummer.",
+        "電話番号を控えます。"
+      ],
+      [
+        "自分",
+        "Vielen Dank. Bis wann kann ich mit einer Rückmeldung rechnen?",
+        "ありがとうございます。いつごろ返事をいただけますか。"
+      ],
+      [
+        "受付",
+        "Wir melden uns, sobald wir etwas wissen.",
+        "分かり次第、ご連絡します。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "キャンセル待ちを希望する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich brauche einen Termin für diese Woche.",
+            "こんにちは。今週中に予約を取りたいです。"
+          ],
+          [
+            "受付",
+            "Leider sind alle Termine vergeben.",
+            "申し訳ありませんが、すべて埋まっています。"
+          ],
+          [
+            "自分",
+            "Wäre es möglich, mich auf die Warteliste zu setzen?",
+            "待機リストに入れていただけますか。"
+          ],
+          [
+            "受付",
+            "Ja, ich kann Ihre Daten aufnehmen.",
+            "はい、情報を登録できます。"
+          ],
+          [
+            "自分",
+            "Ich kann auch kurzfristig kommen.",
+            "急な連絡でも伺えます。"
+          ],
+          [
+            "受付",
+            "Wann wären Sie am besten erreichbar?",
+            "いつが一番連絡がつきやすいですか。"
+          ],
+          [
+            "自分",
+            "Vormittags. Bitte rufen Sie mich an, wenn etwas frei wird.",
+            "午前中です。空きが出たら電話してください。"
+          ],
+          [
+            "受付",
+            "Gut, wir melden uns bei Ihnen.",
+            "承知しました。ご連絡します。"
+          ],
+          [
+            "自分",
+            "Danke. Ich bleibe erreichbar.",
+            "ありがとうございます。連絡が取れるようにしておきます。"
+          ]
+        ]
+      },
+      {
+        "title": "別の診療時間を相談する",
+        "turns": [
+          [
+            "受付",
+            "Der früheste Termin wäre am kommenden Montag.",
+            "最も早い予約は来週月曜です。"
+          ],
+          [
+            "自分",
+            "Montag bin ich unterwegs. Gibt es eine andere Möglichkeit?",
+            "月曜は外出しています。他に方法はありますか。"
+          ],
+          [
+            "受付",
+            "Am Dienstag haben wir nachmittags noch einen Termin.",
+            "火曜午後にまだ空きがあります。"
+          ],
+          [
+            "自分",
+            "Um wie viel Uhr?",
+            "何時ですか。"
+          ],
+          [
+            "受付",
+            "Um sechzehn Uhr zwanzig.",
+            "16時20分です。"
+          ],
+          [
+            "自分",
+            "Das passt. Kann ich vorher bei Ihnen anrufen, wenn sich meine Beschwerden ändern?",
+            "都合がよいです。症状が変化したら事前に電話してもよいですか。"
+          ],
+          [
+            "受付",
+            "Ja, nehmen Sie in diesem Fall Kontakt mit unserer Praxis auf.",
+            "はい、その場合は当院にご連絡ください。"
+          ],
+          [
+            "自分",
+            "Dann nehme ich den Termin am Dienstag.",
+            "では火曜の予約を取ります。"
+          ],
+          [
+            "受付",
+            "Ich habe den Termin eingetragen.",
+            "予約を登録しました。"
+          ]
+        ]
+      }
+    ]
+  },
+  "hospital-phrases--会話例4-専門医に紹介状について確認する": {
+    "thumbnail": "/assets/img/living/doctor-appointment-germany.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "受付",
+        "Nächsten Freitag um neun Uhr ist etwas frei.",
+        "来週金曜9時に空きがあります。"
+      ],
+      [
+        "自分",
+        "Das passt. Wo soll ich mich anmelden?",
+        "大丈夫です。どこで受付をすればよいですか。"
+      ],
+      [
+        "受付",
+        "Direkt an unserer Rezeption.",
+        "当院の受付でお願いします。"
+      ],
+      [
+        "自分",
+        "Vielen Dank. Bis Freitag.",
+        "ありがとうございます。それでは金曜日に。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "紹介状がまだない場合",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich möchte einen Termin bei einem Facharzt vereinbaren.",
+            "こんにちは。専門医の予約を取りたいです。"
+          ],
+          [
+            "受付",
+            "Haben Sie bereits eine Überweisung?",
+            "すでに紹介状をお持ちですか。"
+          ],
+          [
+            "自分",
+            "Noch nicht. Brauche ich für diesen Termin eine?",
+            "まだです。この予約には必要ですか。"
+          ],
+          [
+            "受付",
+            "Ich kläre das für Ihre Anfrage.",
+            "お問い合わせの内容を確認します。"
+          ],
+          [
+            "自分",
+            "Kann ich trotzdem schon einen Termin reservieren?",
+            "先に予約だけ取ることはできますか。"
+          ],
+          [
+            "受付",
+            "Wir können Ihnen einen vorläufigen Termin anbieten.",
+            "仮の予約をお取りできます。"
+          ],
+          [
+            "自分",
+            "Wann wäre das?",
+            "いつになりますか。"
+          ],
+          [
+            "受付",
+            "Am Mittwoch um dreizehn Uhr.",
+            "水曜13時です。"
+          ],
+          [
+            "自分",
+            "Gut. Ich frage bei meiner Hausarztpraxis nach.",
+            "分かりました。かかりつけ医の診療所に確認します。"
+          ],
+          [
+            "受付",
+            "Bitte teilen Sie uns mit, falls Sie noch Fragen haben.",
+            "ご不明な点がありましたらご連絡ください。"
+          ],
+          [
+            "自分",
+            "Vielen Dank für die Auskunft.",
+            "ご案内ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "検査結果を持参する場合",
+        "turns": [
+          [
+            "受付",
+            "Guten Tag. Was kann ich für Sie tun?",
+            "こんにちは。ご用件は何でしょうか。"
+          ],
+          [
+            "自分",
+            "Ich habe eine Überweisung und einige Untersuchungsergebnisse.",
+            "紹介状といくつかの検査結果を持っています。"
+          ],
+          [
+            "受付",
+            "Möchten Sie einen ersten Termin bei uns?",
+            "当院の初回予約をご希望ですか。"
+          ],
+          [
+            "自分",
+            "Ja. Soll ich die Befunde vorab per Post schicken?",
+            "はい。検査結果を事前に郵送しましょうか。"
+          ],
+          [
+            "受付",
+            "Sie können die Unterlagen zum Termin mitbringen.",
+            "受診時に書類を持参できます。"
+          ],
+          [
+            "自分",
+            "Auch die Bilder von der Untersuchung?",
+            "検査の画像もですか。"
+          ],
+          [
+            "受付",
+            "Ja, wenn Sie diese haben.",
+            "はい、お持ちでしたら。"
+          ],
+          [
+            "自分",
+            "Gibt es einen Termin am Vormittag?",
+            "午前中の空きはありますか。"
+          ],
+          [
+            "受付",
+            "Am Dienstag um zehn Uhr wäre ein Termin frei.",
+            "火曜10時に空きがあります。"
+          ],
+          [
+            "自分",
+            "Gut, ich bringe alles mit.",
+            "分かりました。すべて持参します。"
+          ],
+          [
+            "受付",
+            "Dann sehen wir uns am Dienstag.",
+            "それでは火曜日にお会いしましょう。"
+          ]
+        ]
+      }
+    ]
+  },
+  "hospital-phrases--会話例5-診察で医師に質問する": {
+    "thumbnail": "/assets/img/learn-german/hospital-phrases-cover-v2.webp",
+    "insertAt": 8,
+    "extension": [
+      [
+        "医師",
+        "Ich schreibe Ihnen die wichtigsten Punkte auf.",
+        "重要な点を書き留めます。"
+      ],
+      [
+        "患者",
+        "Danke. Gibt es etwas, das ich beim nächsten Termin mitbringen soll?",
+        "ありがとうございます。次回、持参するものはありますか。"
+      ],
+      [
+        "医師",
+        "Bringen Sie bitte die Unterlagen von heute mit.",
+        "今日の書類を持参してください。"
+      ],
+      [
+        "患者",
+        "Alles klar. Vielen Dank für die Erklärung.",
+        "分かりました。ご説明ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "経過を詳しく説明する",
+        "turns": [
+          [
+            "医師",
+            "Seit wann haben Sie die Beschwerden?",
+            "いつから症状がありますか。"
+          ],
+          [
+            "患者",
+            "Seit ungefähr einer Woche.",
+            "1週間ほど前からです。"
+          ],
+          [
+            "医師",
+            "Haben sich die Beschwerden seitdem verändert?",
+            "その後、症状は変化しましたか。"
+          ],
+          [
+            "患者",
+            "Ja, am Anfang waren sie nur leicht.",
+            "はい、最初は軽い症状だけでした。"
+          ],
+          [
+            "医師",
+            "In welchen Situationen treten sie auf?",
+            "どのような状況で症状が出ますか。"
+          ],
+          [
+            "患者",
+            "Meistens am Abend. Ich habe mir die Zeiten notiert.",
+            "主に夕方です。時間をメモしました。"
+          ],
+          [
+            "医師",
+            "Darf ich Ihre Notizen sehen?",
+            "メモを見せていただけますか。"
+          ],
+          [
+            "患者",
+            "Ja, hier sind sie.",
+            "はい、こちらです。"
+          ],
+          [
+            "医師",
+            "Danke. Ich möchte Sie jetzt untersuchen.",
+            "ありがとうございます。これから診察します。"
+          ],
+          [
+            "患者",
+            "Was wird bei der Untersuchung gemacht?",
+            "診察では何をしますか。"
+          ],
+          [
+            "医師",
+            "Ich erkläre Ihnen jeden Schritt.",
+            "一つずつ説明します。"
+          ],
+          [
+            "患者",
+            "Danke, das hilft mir sehr.",
+            "ありがとうございます。とても助かります。"
+          ]
+        ]
+      },
+      {
+        "title": "説明を聞き返して確認する",
+        "turns": [
+          [
+            "患者",
+            "Entschuldigen Sie, ich habe den letzten Satz nicht verstanden.",
+            "すみません、最後の文が理解できませんでした。"
+          ],
+          [
+            "医師",
+            "Kein Problem. Welche Stelle war unklar?",
+            "大丈夫です。どこが不明でしたか。"
+          ],
+          [
+            "患者",
+            "Was bedeutet das Wort Befund?",
+            "「Befund」という言葉はどういう意味ですか。"
+          ],
+          [
+            "医師",
+            "Damit meine ich das Ergebnis einer Untersuchung.",
+            "検査の結果のことです。"
+          ],
+          [
+            "患者",
+            "Verstehe. Bekomme ich das Ergebnis schriftlich?",
+            "分かりました。結果を書面でいただけますか。"
+          ],
+          [
+            "医師",
+            "Wir besprechen, wie Sie den Befund erhalten.",
+            "結果の受け取り方を相談しましょう。"
+          ],
+          [
+            "患者",
+            "Können Sie auch die nächsten Schritte erklären?",
+            "今後の流れも説明していただけますか。"
+          ],
+          [
+            "医師",
+            "Natürlich. Ich erkläre sie Ihnen der Reihe nach.",
+            "もちろんです。順番に説明します。"
+          ],
+          [
+            "患者",
+            "Darf ich mir das kurz notieren?",
+            "少しメモしてもよいですか。"
+          ],
+          [
+            "医師",
+            "Ja, gerne.",
+            "はい、どうぞ。"
+          ],
+          [
+            "患者",
+            "Wann kann ich mich bei Rückfragen an die Praxis wenden?",
+            "質問がある場合、いつ診療所に連絡できますか。"
+          ],
+          [
+            "医師",
+            "Wir geben Ihnen die Kontaktdaten am Empfang.",
+            "受付で連絡先をお渡しします。"
+          ]
+        ]
+      }
+    ]
+  },
+  "hospital-phrases--予約の変更-キャンセルとメール文例": {
+    "thumbnail": "/assets/images/learn-german/conversation-clinic-rescheduling.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "自分",
+        "Könnten Sie mir die neue Uhrzeit noch einmal bestätigen?",
+        "新しい時刻をもう一度確認していただけますか。"
+      ],
+      [
+        "受付",
+        "Mittwoch um elf Uhr.",
+        "水曜日11時です。"
+      ],
+      [
+        "自分",
+        "Vielen Dank für Ihre Hilfe.",
+        "ご対応ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "予約を取り消す",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich habe morgen einen Termin bei Ihnen.",
+            "こんにちは。明日、そちらで予約があります。"
+          ],
+          [
+            "受付",
+            "Auf welchen Namen ist der Termin gebucht?",
+            "どのお名前で予約されていますか。"
+          ],
+          [
+            "自分",
+            "Auf den Namen Yamada. Leider kann ich nicht kommen.",
+            "山田です。残念ながら伺えません。"
+          ],
+          [
+            "受付",
+            "Möchten Sie den Termin absagen oder verschieben?",
+            "取り消しますか、それとも変更しますか。"
+          ],
+          [
+            "自分",
+            "Ich möchte ihn zunächst absagen.",
+            "ひとまず取り消したいです。"
+          ],
+          [
+            "受付",
+            "Gut, ich storniere den Termin.",
+            "承知しました。予約を取り消します。"
+          ],
+          [
+            "自分",
+            "Muss ich noch etwas tun?",
+            "ほかに何かする必要はありますか。"
+          ],
+          [
+            "受付",
+            "Nein, die Absage ist eingetragen.",
+            "いいえ、取り消しを登録しました。"
+          ],
+          [
+            "自分",
+            "Vielen Dank. Ich melde mich wegen eines neuen Termins.",
+            "ありがとうございます。新しい予約について改めて連絡します。"
+          ]
+        ]
+      },
+      {
+        "title": "別の日に変更する",
+        "turns": [
+          [
+            "受付",
+            "Praxis am Markt, guten Morgen.",
+            "マルクト診療所です、おはようございます。"
+          ],
+          [
+            "自分",
+            "Guten Morgen. Kann ich meinen Termin von Freitag auf nächste Woche verlegen?",
+            "おはようございます。金曜の予約を来週に変更できますか。"
+          ],
+          [
+            "受付",
+            "Sind Sie am Montagvormittag frei?",
+            "月曜午前は空いていますか。"
+          ],
+          [
+            "自分",
+            "Leider erst ab zwölf Uhr.",
+            "残念ながら12時以降しか空いていません。"
+          ],
+          [
+            "受付",
+            "Dann vielleicht Dienstag um vierzehn Uhr?",
+            "では火曜14時はいかがですか。"
+          ],
+          [
+            "自分",
+            "Ja, das passt. Ist das beim gleichen Arzt?",
+            "はい、大丈夫です。同じ医師ですか。"
+          ],
+          [
+            "受付",
+            "Ja, der Arzt bleibt derselbe.",
+            "はい、同じ医師です。"
+          ],
+          [
+            "自分",
+            "Und der Termin am Freitag entfällt?",
+            "金曜の予約はなくなりますか。"
+          ],
+          [
+            "受付",
+            "Genau. Ich bestätige Ihnen den neuen Termin.",
+            "そのとおりです。新しい予約を確認します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "behoerde-anmeldung-phrases--会話例1-住民登録の予約がある場合": {
+    "thumbnail": "/assets/images/living/anmeldung-guide-scene-20261202.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "窓口職員",
+        "Ja, ich drucke sie Ihnen gleich aus.",
+        "はい、すぐ印刷します。"
+      ],
+      [
+        "自分",
+        "Darf ich die Angaben kurz prüfen?",
+        "記載事項を確認してもよいですか。"
+      ],
+      [
+        "窓口職員",
+        "Natürlich. Prüfen Sie bitte besonders die Adresse.",
+        "もちろんです。特に住所をご確認ください。"
+      ],
+      [
+        "自分",
+        "Alles stimmt. Vielen Dank.",
+        "すべて合っています。ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "新住所の記載を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich habe einen Termin zur Anmeldung meiner neuen Wohnung.",
+            "こんにちは。新居の住民登録の予約があります。"
+          ],
+          [
+            "窓口職員",
+            "Bitte zeigen Sie mir Ihre Terminbestätigung.",
+            "予約確認を見せてください。"
+          ],
+          [
+            "自分",
+            "Hier ist die Bestätigung auf meinem Handy.",
+            "スマートフォンに確認があります。"
+          ],
+          [
+            "窓口職員",
+            "Danke. Wie lautet Ihre neue Adresse?",
+            "ありがとうございます。新住所はどちらですか。"
+          ],
+          [
+            "自分",
+            "Lindenstraße zwölf, zweite Etage.",
+            "リンデン通り12番地、日本でいう3階です。"
+          ],
+          [
+            "窓口職員",
+            "Seit wann wohnen Sie dort?",
+            "いつから住んでいますか。"
+          ],
+          [
+            "自分",
+            "Seit dem ersten November.",
+            "11月1日からです。"
+          ],
+          [
+            "窓口職員",
+            "Bitte prüfen Sie die Angaben auf dem Bildschirm.",
+            "画面の情報を確認してください。"
+          ],
+          [
+            "自分",
+            "Die Adresse stimmt. Muss ich noch unterschreiben?",
+            "住所は合っています。署名は必要ですか。"
+          ],
+          [
+            "窓口職員",
+            "Ja, hier bitte.",
+            "はい、こちらにお願いします。"
+          ],
+          [
+            "自分",
+            "Danke schön. Bekomme ich eine Bestätigung?",
+            "ありがとうございます。証明書をいただけますか。"
+          ]
+        ]
+      },
+      {
+        "title": "予約番号と証明書を確認する",
+        "turns": [
+          [
+            "窓口職員",
+            "Guten Morgen. Haben Sie einen Termin?",
+            "おはようございます。予約はありますか。"
+          ],
+          [
+            "自分",
+            "Ja, um neun Uhr dreißig. Hier ist meine Nummer.",
+            "はい、9時半です。こちらが番号です。"
+          ],
+          [
+            "窓口職員",
+            "Worum geht es bei Ihrem Termin?",
+            "何の手続きですか。"
+          ],
+          [
+            "自分",
+            "Um meine Anmeldung. Ich bin nach Düsseldorf gezogen.",
+            "住民登録です。デュッセルドルフへ引っ越しました。"
+          ],
+          [
+            "窓口職員",
+            "Haben Sie alle erforderlichen Dokumente dabei?",
+            "必要書類を持参しましたか。"
+          ],
+          [
+            "自分",
+            "Hier sind die Unterlagen. Können Sie sie bitte prüfen?",
+            "こちらが書類です。確認していただけますか。"
+          ],
+          [
+            "窓口職員",
+            "Ich schaue sie mir an.",
+            "確認します。"
+          ],
+          [
+            "自分",
+            "Muss ich das Formular selbst ausfüllen?",
+            "用紙は自分で記入する必要がありますか。"
+          ],
+          [
+            "窓口職員",
+            "Ich helfe Ihnen bei den Angaben.",
+            "記入事項をお手伝いします。"
+          ],
+          [
+            "自分",
+            "Danke. Ich hätte gern eine Meldebescheinigung.",
+            "ありがとうございます。住民登録証明書をいただきたいです。"
+          ],
+          [
+            "窓口職員",
+            "Ich erkläre Ihnen gleich, wie Sie sie erhalten.",
+            "受け取り方をすぐご説明します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "behoerde-anmeldung-phrases--会話例2-書類が足りない場合": {
+    "thumbnail": "/assets/images/living/anmeldung-preparation.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "窓口職員",
+        "Ja, ich gebe Ihnen einen Zettel mit den Angaben.",
+        "はい、情報を書いた紙をお渡しします。"
+      ],
+      [
+        "自分",
+        "Vielen Dank. An welche Stelle sende ich die Unterlagen?",
+        "ありがとうございます。どの窓口に書類を送りますか。"
+      ],
+      [
+        "窓口職員",
+        "Die Kontaktdaten stehen auf dem Zettel.",
+        "連絡先は紙に記載しています。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "別の提出方法を相談する",
+        "turns": [
+          [
+            "自分",
+            "Entschuldigung, ich habe ein Dokument vergessen.",
+            "すみません、書類を一つ忘れました。"
+          ],
+          [
+            "窓口職員",
+            "Welches Dokument fehlt Ihnen?",
+            "どの書類が不足していますか。"
+          ],
+          [
+            "自分",
+            "Die Bestätigung meines Vermieters.",
+            "大家さんの入居証明書です。"
+          ],
+          [
+            "窓口職員",
+            "Haben Sie eine Kopie davon?",
+            "コピーはありますか。"
+          ],
+          [
+            "自分",
+            "Nur ein Foto auf meinem Handy. Reicht das zunächst?",
+            "スマートフォンに写真だけあります。ひとまず足りますか。"
+          ],
+          [
+            "窓口職員",
+            "Ich prüfe, welche Form wir benötigen.",
+            "どの形式が必要か確認します。"
+          ],
+          [
+            "自分",
+            "Wie kann ich das fehlende Original nachreichen?",
+            "不足する原本をどうやって追加提出できますか。"
+          ],
+          [
+            "窓口職員",
+            "Ich gebe Ihnen die Informationen zur Nachreichung.",
+            "追加提出についてご案内します。"
+          ]
+        ]
+      },
+      {
+        "title": "不足書類の期限を確認する",
+        "turns": [
+          [
+            "窓口職員",
+            "Hier in Ihren Unterlagen fehlt noch eine Bestätigung.",
+            "書類に証明書がもう一つ不足しています。"
+          ],
+          [
+            "自分",
+            "Welche Bestätigung meinen Sie?",
+            "どの証明書のことですか。"
+          ],
+          [
+            "窓口職員",
+            "Die Wohnungsgeberbestätigung.",
+            "入居証明書です。"
+          ],
+          [
+            "自分",
+            "Ich bekomme sie voraussichtlich nächste Woche. Kann ich sie später abgeben?",
+            "おそらく来週受け取れます。後から提出できますか。"
+          ],
+          [
+            "窓口職員",
+            "Wir müssen zunächst die Frist für Ihren Fall klären.",
+            "まずあなたの場合の期限を確認する必要があります。"
+          ],
+          [
+            "自分",
+            "Könnten Sie die Frist bitte aufschreiben?",
+            "期限を書き留めていただけますか。"
+          ],
+          [
+            "窓口職員",
+            "Ja, hier sind auch unsere Kontaktdaten.",
+            "はい、こちらに連絡先もあります。"
+          ],
+          [
+            "自分",
+            "Vielen Dank. Ich werde mich darum kümmern.",
+            "ありがとうございます。対応します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "behoerde-anmeldung-phrases--会話例3-家族も一緒に登録する場合": {
+    "thumbnail": "/assets/img/living/anmeldung-guide-cover-v2.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "窓口職員",
+        "Ich prüfe, welche Nachweise wir für Ihr Kind brauchen.",
+        "お子さんに必要な証明書を確認します。"
+      ],
+      [
+        "自分",
+        "Könnten Sie mir die Angaben bitte schriftlich geben?",
+        "書面で教えていただけますか。"
+      ],
+      [
+        "窓口職員",
+        "Ja, ich stelle Ihnen die Informationen zusammen.",
+        "はい、情報をまとめます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "家族の住所を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Meine Familie ist mit mir umgezogen.",
+            "こんにちは。家族も私と一緒に引っ越しました。"
+          ],
+          [
+            "窓口職員",
+            "Möchten Sie alle an derselben Adresse anmelden?",
+            "全員を同じ住所に登録しますか。"
+          ],
+          [
+            "自分",
+            "Ja, meine Frau und unser Sohn wohnen auch dort.",
+            "はい、妻と息子もそこに住んでいます。"
+          ],
+          [
+            "窓口職員",
+            "Haben Sie die Ausweise aller Personen dabei?",
+            "全員の身分証を持参しましたか。"
+          ],
+          [
+            "自分",
+            "Ja, hier sind die Reisepässe.",
+            "はい、こちらがパスポートです。"
+          ],
+          [
+            "窓口職員",
+            "Waren alle Personen schon in Deutschland angemeldet?",
+            "全員、以前ドイツで登録していましたか。"
+          ],
+          [
+            "自分",
+            "Nein, mein Sohn ist neu hier. Was brauchen Sie zusätzlich?",
+            "いいえ、息子は初めてです。追加で何が必要ですか。"
+          ],
+          [
+            "窓口職員",
+            "Ich prüfe die Unterlagen für jede Person einzeln.",
+            "一人ずつ書類を確認します。"
+          ]
+        ]
+      },
+      {
+        "title": "子どもの書類を確認する",
+        "turns": [
+          [
+            "自分",
+            "Ich habe eine Frage zur Anmeldung meiner Tochter.",
+            "娘の住民登録について質問があります。"
+          ],
+          [
+            "窓口職員",
+            "Wie alt ist Ihre Tochter?",
+            "娘さんは何歳ですか。"
+          ],
+          [
+            "自分",
+            "Sie ist sechs Jahre alt. Wir sind aus dem Ausland zugezogen.",
+            "6歳です。海外から引っ越してきました。"
+          ],
+          [
+            "窓口職員",
+            "Welche Dokumente haben Sie für sie mitgebracht?",
+            "娘さんの書類は何を持参しましたか。"
+          ],
+          [
+            "自分",
+            "Ihren Pass und eine Geburtsurkunde. Benötigen Sie eine Übersetzung?",
+            "パスポートと出生証明書です。翻訳は必要ですか。"
+          ],
+          [
+            "窓口職員",
+            "Das muss ich anhand des Dokuments prüfen.",
+            "書類を見て確認する必要があります。"
+          ],
+          [
+            "自分",
+            "Können Sie mir sagen, was noch fehlt?",
+            "ほかに不足しているものを教えていただけますか。"
+          ],
+          [
+            "窓口職員",
+            "Ich gebe Ihnen eine Liste für Ihren Fall.",
+            "あなたの場合の一覧をお渡しします。"
+          ]
+        ]
+      }
+    ]
+  },
+  "landlord-housing-email-phrases--会話例1-内見を申し込む": {
+    "thumbnail": "/assets/img/living/rent-apartment-germany.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "自分",
+        "Wo genau treffen wir uns?",
+        "正確にはどこで待ち合わせますか。"
+      ],
+      [
+        "管理会社",
+        "Vor dem Hauseingang in der Lindenstraße.",
+        "リンデン通りの建物の入口前です。"
+      ],
+      [
+        "自分",
+        "Soll ich mich melden, wenn ich angekommen bin?",
+        "到着したら連絡しましょうか。"
+      ],
+      [
+        "管理会社",
+        "Ja, rufen Sie uns dann kurz an.",
+        "はい、そのときお電話ください。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "内見場所と時間を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich habe Ihre Wohnungsanzeige gesehen.",
+            "こんにちは。物件広告を見ました。"
+          ],
+          [
+            "管理会社",
+            "Um welche Wohnung geht es?",
+            "どの物件についてですか。"
+          ],
+          [
+            "自分",
+            "Um die Zwei-Zimmer-Wohnung in Bilk.",
+            "ビルクの2部屋の物件です。"
+          ],
+          [
+            "管理会社",
+            "Die Wohnung kann noch besichtigt werden.",
+            "まだ内見できます。"
+          ],
+          [
+            "自分",
+            "Wann finden Besichtigungen statt?",
+            "内見はいつ行われますか。"
+          ],
+          [
+            "管理会社",
+            "Am Samstag zwischen zehn und zwölf Uhr.",
+            "土曜10時から12時です。"
+          ],
+          [
+            "自分",
+            "Wäre elf Uhr möglich?",
+            "11時は可能ですか。"
+          ],
+          [
+            "管理会社",
+            "Ja, ich trage Sie ein.",
+            "はい、登録します。"
+          ],
+          [
+            "自分",
+            "Gibt es eine genaue Adresse für den Treffpunkt?",
+            "集合場所の正確な住所はありますか。"
+          ],
+          [
+            "管理会社",
+            "Ich sende sie Ihnen per E-Mail.",
+            "メールでお送りします。"
+          ],
+          [
+            "自分",
+            "Vielen Dank. Ich freue mich auf die Besichtigung.",
+            "ありがとうございます。内見を楽しみにしています。"
+          ]
+        ]
+      },
+      {
+        "title": "希望条件を伝えて申し込む",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich suche eine Wohnung für zwei Personen.",
+            "こんにちは。2人用の住居を探しています。"
+          ],
+          [
+            "管理会社",
+            "Interessieren Sie sich für unser aktuelles Angebot?",
+            "現在の物件に興味がありますか。"
+          ],
+          [
+            "自分",
+            "Ja, die Wohnung mit Balkon klingt interessant.",
+            "はい、バルコニー付きの住居に興味があります。"
+          ],
+          [
+            "管理会社",
+            "Ab wann möchten Sie einziehen?",
+            "いつから入居希望ですか。"
+          ],
+          [
+            "自分",
+            "Ab Februar, wenn möglich.",
+            "可能であれば2月からです。"
+          ],
+          [
+            "管理会社",
+            "Wir können Ihnen eine Besichtigung anbieten.",
+            "内見をご案内できます。"
+          ],
+          [
+            "自分",
+            "Kann meine Partnerin mitkommen?",
+            "配偶者も一緒に行けますか。"
+          ],
+          [
+            "管理会社",
+            "Ja, natürlich.",
+            "はい、もちろんです。"
+          ],
+          [
+            "自分",
+            "Können wir bei der Besichtigung auch die Nebenkosten besprechen?",
+            "内見時に共益費についても相談できますか。"
+          ],
+          [
+            "管理会社",
+            "Ja, wir gehen die Angaben gemeinsam durch.",
+            "はい、一緒に情報を確認しましょう。"
+          ],
+          [
+            "自分",
+            "Prima. Dann vereinbaren wir einen Termin.",
+            "よかったです。では予約しましょう。"
+          ]
+        ]
+      }
+    ]
+  },
+  "landlord-housing-email-phrases--会話例2-暖房の不具合について連絡する": {
+    "thumbnail": "/assets/images/learn-german/conversation-radiator-repair.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "管理会社",
+        "Wir informieren Sie per E-Mail.",
+        "メールでお知らせします。"
+      ],
+      [
+        "自分",
+        "Könnten Sie auch den Namen der Firma nennen?",
+        "業者名も教えていただけますか。"
+      ],
+      [
+        "管理会社",
+        "Ja, das teilen wir bei der Bestätigung mit.",
+        "はい、確認時にお伝えします。"
+      ],
+      [
+        "自分",
+        "Vielen Dank.",
+        "ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "修理業者の訪問を調整する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Der Heizkörper im Wohnzimmer bleibt kalt.",
+            "こんにちは。リビングの暖房が冷たいままです。"
+          ],
+          [
+            "管理会社",
+            "Haben Sie uns das Problem schon gemeldet?",
+            "すでにその問題を連絡しましたか。"
+          ],
+          [
+            "自分",
+            "Ja, gestern per E-Mail.",
+            "はい、昨日メールで連絡しました。"
+          ],
+          [
+            "管理会社",
+            "Wir haben die Meldung erhalten.",
+            "連絡は届いています。"
+          ],
+          [
+            "自分",
+            "Wann kann jemand zur Reparatur kommen?",
+            "いつ修理に来てもらえますか。"
+          ],
+          [
+            "管理会社",
+            "Die Firma hätte am Donnerstag einen Termin.",
+            "業者は木曜日に空きがあります。"
+          ],
+          [
+            "自分",
+            "Vormittags oder nachmittags?",
+            "午前ですか、午後ですか。"
+          ],
+          [
+            "管理会社",
+            "Zwischen dreizehn und fünfzehn Uhr.",
+            "13時から15時の間です。"
+          ],
+          [
+            "自分",
+            "Ich bin dann zu Hause. Soll ich etwas vorbereiten?",
+            "その時間は在宅します。何か準備するものはありますか。"
+          ],
+          [
+            "管理会社",
+            "Bitte halten Sie den Zugang zum Heizkörper frei.",
+            "暖房器具に近づけるようにしておいてください。"
+          ],
+          [
+            "自分",
+            "Alles klar. Vielen Dank.",
+            "分かりました。ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "管理会社に進捗を聞く",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich möchte nach dem Stand meiner Reparaturanfrage fragen.",
+            "こんにちは。修理依頼の進捗を確認したいです。"
+          ],
+          [
+            "管理会社",
+            "Um welche Wohnung handelt es sich?",
+            "どの住居ですか。"
+          ],
+          [
+            "自分",
+            "Lindenstraße zehn, Wohnung vier.",
+            "リンデン通り10番地、4号室です。"
+          ],
+          [
+            "管理会社",
+            "Ich sehe die Meldung zur Heizung.",
+            "暖房についての届け出を確認できます。"
+          ],
+          [
+            "自分",
+            "Das Problem besteht weiterhin. Gibt es schon einen Termin?",
+            "問題が続いています。修理予約はもう決まりましたか。"
+          ],
+          [
+            "管理会社",
+            "Ich warte noch auf die Rückmeldung der Firma.",
+            "業者からの返事を待っています。"
+          ],
+          [
+            "自分",
+            "Könnten Sie mir heute ein kurzes Update schicken?",
+            "今日、簡単な進捗を送っていただけますか。"
+          ],
+          [
+            "管理会社",
+            "Ich frage bei der Firma nach.",
+            "業者に確認します。"
+          ],
+          [
+            "自分",
+            "Vielen Dank. Ich bin unter meiner bisherigen Nummer erreichbar.",
+            "ありがとうございます。これまでの番号で連絡が取れます。"
+          ],
+          [
+            "管理会社",
+            "Gut, wir melden uns.",
+            "承知しました。ご連絡します。"
+          ],
+          [
+            "自分",
+            "Danke für die Rückmeldung.",
+            "ご連絡ありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "kita-school-inquiry-phrases--会話例1-kitaに空きがあるか電話する": {
+    "thumbnail": "/assets/img/living/kita-u3-tagesmutter-guide-cover-v2.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "保育園",
+        "Bitte nennen Sie das Geburtsdatum und den gewünschten Betreuungsbeginn.",
+        "生年月日と希望する保育開始時期をお知らせください。"
+      ],
+      [
+        "保護者",
+        "Sollen wir auch unsere Kontaktdaten angeben?",
+        "連絡先も記載しましょうか。"
+      ],
+      [
+        "保育園",
+        "Ja, bitte, und Ihre gewünschte Betreuungszeit.",
+        "はい、希望する保育時間もお願いします。"
+      ],
+      [
+        "保護者",
+        "Gut, wir schicken Ihnen eine E-Mail.",
+        "分かりました。メールをお送りします。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "希望時期と保育時間を伝える",
+        "turns": [
+          [
+            "保護者",
+            "Guten Tag. Wir suchen einen Kita-Platz ab September.",
+            "こんにちは。9月からの保育枠を探しています。"
+          ],
+          [
+            "保育園",
+            "Wie alt ist Ihr Kind dann?",
+            "その時点でお子さんは何歳ですか。"
+          ],
+          [
+            "保護者",
+            "Drei Jahre. Wir brauchen Betreuung bis etwa fünfzehn Uhr.",
+            "3歳です。15時ごろまでの保育が必要です。"
+          ],
+          [
+            "保育園",
+            "Haben Sie sich schon für einen Platz angemeldet?",
+            "すでに保育枠の登録をしましたか。"
+          ],
+          [
+            "保護者",
+            "Noch nicht. Wie funktioniert die Anmeldung?",
+            "まだです。どのように登録しますか。"
+          ],
+          [
+            "保育園",
+            "Ich kann Ihnen die Informationen dazu zusenden.",
+            "登録についての情報をお送りできます。"
+          ],
+          [
+            "保護者",
+            "Ist auch eine Besichtigung möglich?",
+            "見学も可能ですか。"
+          ],
+          [
+            "保育園",
+            "Wir bieten nächste Woche einen Besichtigungstermin an.",
+            "来週、見学日を設けています。"
+          ],
+          [
+            "保護者",
+            "Kann ich mit meinem Kind kommen?",
+            "子どもと一緒に行けますか。"
+          ],
+          [
+            "保育園",
+            "Ja, bitte melden Sie sich vorher an.",
+            "はい、事前にお申し込みください。"
+          ],
+          [
+            "保護者",
+            "Vielen Dank. Ich freue mich darauf.",
+            "ありがとうございます。楽しみにしています。"
+          ]
+        ]
+      },
+      {
+        "title": "待機リストと登録方法を確認する",
+        "turns": [
+          [
+            "保護者",
+            "Guten Morgen. Gibt es für Zweijährige noch freie Plätze?",
+            "おはようございます。2歳児の枠はまだ空いていますか。"
+          ],
+          [
+            "保育園",
+            "Im Moment sind unsere Plätze belegt.",
+            "現在、枠は埋まっています。"
+          ],
+          [
+            "保護者",
+            "Können wir uns trotzdem vormerken lassen?",
+            "それでも仮登録はできますか。"
+          ],
+          [
+            "保育園",
+            "Ja, wir nehmen Ihre Anfrage auf.",
+            "はい、お問い合わせを受け付けます。"
+          ],
+          [
+            "保護者",
+            "Wie erfahren wir, wenn ein Platz frei wird?",
+            "空きが出たらどうやって分かりますか。"
+          ],
+          [
+            "保育園",
+            "Wir melden uns bei Ihnen, wenn wir etwas anbieten können.",
+            "ご案内できる枠があればご連絡します。"
+          ],
+          [
+            "保護者",
+            "Soll ich die Anmeldung noch irgendwo anders einreichen?",
+            "別の窓口にも申請を提出する必要がありますか。"
+          ],
+          [
+            "保育園",
+            "Ich gebe Ihnen die Informationen für Ihre Stadt.",
+            "お住まいの市の情報をご案内します。"
+          ],
+          [
+            "保護者",
+            "Könnten Sie mir den Link per E-Mail schicken?",
+            "リンクをメールで送っていただけますか。"
+          ],
+          [
+            "保育園",
+            "Ja, gern. Wie lautet Ihre E-Mail-Adresse?",
+            "はい、もちろんです。メールアドレスは？"
+          ],
+          [
+            "保護者",
+            "Vielen Dank. Ich buchstabiere sie.",
+            "ありがとうございます。一文字ずつお伝えします。"
+          ]
+        ]
+      }
+    ]
+  },
+  "kita-school-inquiry-phrases--会話例2-見学時に慣らし保育について聞く": {
+    "thumbnail": "/assets/images/learn-german/kita-school-inquiry-phrases-scene-20261202.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "園の担当者",
+        "Ja, wir geben Ihnen unsere Informationen mit.",
+        "はい、資料をお渡しします。"
+      ],
+      [
+        "保護者",
+        "Wann können wir den ersten Tag besprechen?",
+        "初日はいつ相談できますか。"
+      ],
+      [
+        "園の担当者",
+        "Wir vereinbaren vor der Eingewöhnung ein Gespräch.",
+        "慣らし保育の前に面談を設定します。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "慣らし保育の初日を相談する",
+        "turns": [
+          [
+            "保護者",
+            "Wie lange dauert der erste Tag der Eingewöhnung ungefähr?",
+            "慣らし保育の初日はだいたい何時間ですか。"
+          ],
+          [
+            "園の担当者",
+            "Das hängt davon ab, wie Ihr Kind sich fühlt.",
+            "お子さんの様子によります。"
+          ],
+          [
+            "保護者",
+            "Kann ich am Anfang im Raum bleiben?",
+            "最初は部屋に残ってもよいですか。"
+          ],
+          [
+            "園の担当者",
+            "Wir besprechen gemeinsam, wie wir beginnen.",
+            "どのように始めるか一緒に相談します。"
+          ],
+          [
+            "保護者",
+            "Mein Kind braucht manchmal länger, um sich an neue Menschen zu gewöhnen.",
+            "子どもは新しい人に慣れるまで時間がかかることがあります。"
+          ],
+          [
+            "園の担当者",
+            "Danke für die Information.",
+            "教えていただきありがとうございます。"
+          ],
+          [
+            "保護者",
+            "Was sollen wir zum ersten Tag mitbringen?",
+            "初日に何を持参すればよいですか。"
+          ],
+          [
+            "園の担当者",
+            "Sie erhalten eine Liste vor dem Start.",
+            "開始前に一覧をお渡しします。"
+          ],
+          [
+            "保護者",
+            "Gut, dann können wir alles vorbereiten.",
+            "分かりました。すべて準備できますね。"
+          ]
+        ]
+      },
+      {
+        "title": "子どもの生活習慣を伝える",
+        "turns": [
+          [
+            "園の担当者",
+            "Gibt es etwas, das wir über Ihr Kind wissen sollten?",
+            "お子さんについて知っておくべきことはありますか。"
+          ],
+          [
+            "保護者",
+            "Sie spricht zu Hause vor allem Japanisch.",
+            "家では主に日本語を話します。"
+          ],
+          [
+            "園の担当者",
+            "Welche Wörter benutzt sie häufig?",
+            "よく使う言葉は何ですか。"
+          ],
+          [
+            "保護者",
+            "Ich kann Ihnen eine kleine Liste mit wichtigen Wörtern geben.",
+            "大切な言葉の一覧をお渡しできます。"
+          ],
+          [
+            "園の担当者",
+            "Das wäre sehr hilfreich.",
+            "とても助かります。"
+          ],
+          [
+            "保護者",
+            "Wie informieren Sie uns über die Eingewöhnung?",
+            "慣らし保育の様子はどのように連絡されますか。"
+          ],
+          [
+            "園の担当者",
+            "Wir sprechen beim Abholen kurz miteinander.",
+            "お迎えの際に短くお話します。"
+          ],
+          [
+            "保護者",
+            "Können wir auch einen längeren Gesprächstermin vereinbaren?",
+            "長めの面談予約もできますか。"
+          ],
+          [
+            "園の担当者",
+            "Ja, natürlich.",
+            "はい、もちろんです。"
+          ]
+        ]
+      }
+    ]
+  },
+  "kita-school-inquiry-phrases--会話例3-学校の事務室に必要書類を確認する": {
+    "thumbnail": "/assets/images/living/schools-germany-japanese-families-scene-20261202.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "学校職員",
+        "Ich gebe Ihnen eine Liste und die Kontaktdaten.",
+        "一覧と連絡先をお渡しします。"
+      ],
+      [
+        "保護者",
+        "Können wir einen Termin für ein persönliches Gespräch vereinbaren?",
+        "対面で相談する予約は取れますか。"
+      ],
+      [
+        "学校職員",
+        "Bitte wenden Sie sich zunächst an die genannte Stelle.",
+        "まず記載の窓口にお問い合わせください。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "転入時の手続きを相談する",
+        "turns": [
+          [
+            "保護者",
+            "Guten Tag. Wir sind gerade umgezogen und suchen eine Schule für unsere Tochter.",
+            "こんにちは。最近引っ越し、娘の学校を探しています。"
+          ],
+          [
+            "学校職員",
+            "In welche Klasse ging Ihre Tochter bisher?",
+            "娘さんはこれまで何年生でしたか。"
+          ],
+          [
+            "保護者",
+            "In die dritte Klasse.",
+            "3年生です。"
+          ],
+          [
+            "学校職員",
+            "Haben Sie die letzten Schulzeugnisse dabei?",
+            "直近の成績表を持参しましたか。"
+          ],
+          [
+            "保護者",
+            "Ja, ich habe Kopien. Brauche ich Übersetzungen?",
+            "はい、コピーがあります。翻訳は必要ですか。"
+          ],
+          [
+            "学校職員",
+            "Das muss die zuständige Stelle prüfen.",
+            "担当窓口で確認する必要があります。"
+          ],
+          [
+            "保護者",
+            "Können Sie mir sagen, an wen ich mich wenden soll?",
+            "どなたに問い合わせればよいですか。"
+          ],
+          [
+            "学校職員",
+            "Ich gebe Ihnen die Kontaktdaten.",
+            "連絡先をお渡しします。"
+          ]
+        ]
+      },
+      {
+        "title": "学校の見学を申し込む",
+        "turns": [
+          [
+            "保護者",
+            "Guten Morgen. Wir interessieren uns für Ihre Schule.",
+            "おはようございます。そちらの学校に興味があります。"
+          ],
+          [
+            "学校職員",
+            "Geht es um die Anmeldung für das nächste Schuljahr?",
+            "次年度の入学手続きについてですか。"
+          ],
+          [
+            "保護者",
+            "Ja. Können wir die Schule vorher besichtigen?",
+            "はい。事前に見学できますか。"
+          ],
+          [
+            "学校職員",
+            "Wir informieren Sie über unsere nächsten Termine.",
+            "今後の日程をご案内します。"
+          ],
+          [
+            "保護者",
+            "Muss ich mich dafür anmelden?",
+            "申し込みは必要ですか。"
+          ],
+          [
+            "学校職員",
+            "Bitte schicken Sie uns zunächst eine Anfrage.",
+            "まずお問い合わせを送ってください。"
+          ],
+          [
+            "保護者",
+            "Was soll ich in die Anfrage schreiben?",
+            "問い合わせには何を書けばよいですか。"
+          ],
+          [
+            "学校職員",
+            "Den Namen Ihres Kindes und Ihre Kontaktdaten.",
+            "お子さんのお名前と連絡先です。"
+          ]
+        ]
+      }
+    ]
+  },
+  "bank-account-phrases--会話例1-窓口で口座開設を申し込む": {
+    "thumbnail": "/assets/images/learn-german/bank-account-phrases-scene-20261202.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "銀行担当者",
+        "Hier ist die Übersicht mit den Gebühren.",
+        "こちらが手数料の一覧です。"
+      ],
+      [
+        "自分",
+        "Kann ich die Unterlagen erst in Ruhe lesen?",
+        "まず書類をゆっくり読んでもよいですか。"
+      ],
+      [
+        "銀行担当者",
+        "Natürlich. Wenn Sie Fragen haben, helfe ich Ihnen.",
+        "もちろんです。質問があればお手伝いします。"
+      ],
+      [
+        "自分",
+        "Danke für die Beratung.",
+        "ご案内ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "口座開設に必要な書類を聞く",
+        "turns": [
+          [
+            "自分",
+            "Guten Morgen. Ich möchte bei Ihnen ein Konto eröffnen.",
+            "おはようございます。そちらで口座を開設したいです。"
+          ],
+          [
+            "銀行担当者",
+            "Ist es Ihr erstes Konto bei uns?",
+            "当行で最初の口座ですか。"
+          ],
+          [
+            "自分",
+            "Ja. Ich bin vor Kurzem nach Deutschland gezogen.",
+            "はい。最近ドイツに引っ越しました。"
+          ],
+          [
+            "銀行担当者",
+            "Haben Sie Ihre Unterlagen mitgebracht?",
+            "書類は持参しましたか。"
+          ],
+          [
+            "自分",
+            "Mein Pass und meine Meldebescheinigung sind hier.",
+            "パスポートと住民登録証明書はこちらです。"
+          ],
+          [
+            "銀行担当者",
+            "Danke. Ich prüfe, ob noch etwas fehlt.",
+            "ありがとうございます。不足がないか確認します。"
+          ],
+          [
+            "自分",
+            "Kann ich das Konto heute eröffnen?",
+            "今日口座開設できますか。"
+          ],
+          [
+            "銀行担当者",
+            "Das hängt von der Prüfung ab.",
+            "審査によります。"
+          ],
+          [
+            "自分",
+            "Wie erfahre ich, wenn die Prüfung abgeschlossen ist?",
+            "審査完了はどうやって分かりますか。"
+          ],
+          [
+            "銀行担当者",
+            "Wir informieren Sie über den vereinbarten Kontaktweg.",
+            "合意した連絡方法でお知らせします。"
+          ],
+          [
+            "自分",
+            "Gut, vielen Dank.",
+            "分かりました。ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "オンラインバンキングも申し込む",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich interessiere mich für ein Girokonto mit Online-Banking.",
+            "こんにちは。オンラインバンキング付きの普通口座に興味があります。"
+          ],
+          [
+            "銀行担当者",
+            "Gerne. Was ist Ihnen bei einem Konto besonders wichtig?",
+            "承知しました。口座で特に重視する点は何ですか。"
+          ],
+          [
+            "自分",
+            "Ich möchte Überweisungen online machen können.",
+            "オンラインで振り込みができることです。"
+          ],
+          [
+            "銀行担当者",
+            "Wir haben verschiedene Kontomodelle.",
+            "複数の口座プランがあります。"
+          ],
+          [
+            "自分",
+            "Welche Gebühren fallen dafür an?",
+            "その場合、どんな手数料がかかりますか。"
+          ],
+          [
+            "銀行担当者",
+            "Hier können Sie die Preise vergleichen.",
+            "こちらで料金を比較できます。"
+          ],
+          [
+            "自分",
+            "Kann ich auch die App nutzen?",
+            "アプリも使えますか。"
+          ],
+          [
+            "銀行担当者",
+            "Ich zeige Ihnen, wie Sie den Zugang einrichten.",
+            "アクセスの設定方法をお見せします。"
+          ],
+          [
+            "自分",
+            "Bekomme ich eine Anleitung dazu?",
+            "手順書をいただけますか。"
+          ],
+          [
+            "銀行担当者",
+            "Ja, wir stellen Ihnen die Informationen zur Verfügung.",
+            "はい、情報をお渡しします。"
+          ],
+          [
+            "自分",
+            "Danke. Ich möchte alles durchlesen.",
+            "ありがとうございます。すべて読みたいです。"
+          ]
+        ]
+      }
+    ]
+  },
+  "bank-account-phrases--会話例2-無料の条件を窓口で確認する": {
+    "thumbnail": "/assets/img/living/bank-account-germany.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "銀行担当者",
+        "Natürlich. Nehmen Sie die Übersicht gern mit.",
+        "もちろんです。持ち帰ってください。"
+      ],
+      [
+        "自分",
+        "Wo stehen die Bedingungen für die kostenlose Kontoführung?",
+        "無料で口座を維持する条件はどこに記載されていますか。"
+      ],
+      [
+        "銀行担当者",
+        "Hier in der Preisübersicht finden Sie die Bedingungen.",
+        "こちらの料金一覧に条件があります。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "無料条件と追加料金を確認する",
+        "turns": [
+          [
+            "自分",
+            "Ist dieses Girokonto kostenlos?",
+            "この普通口座は無料ですか。"
+          ],
+          [
+            "銀行担当者",
+            "Die Kosten hängen vom Kontomodell und den Bedingungen ab.",
+            "費用は口座プランと条件によります。"
+          ],
+          [
+            "自分",
+            "Welche Bedingungen muss ich erfüllen?",
+            "どんな条件を満たす必要がありますか。"
+          ],
+          [
+            "銀行担当者",
+            "Ich zeige Ihnen die Angaben in der Preisübersicht.",
+            "料金一覧の記載をお見せします。"
+          ],
+          [
+            "自分",
+            "Gibt es zusätzliche Kosten für die Karte?",
+            "カードの追加費用はありますか。"
+          ],
+          [
+            "銀行担当者",
+            "Dazu finden Sie hier die einzelnen Gebühren.",
+            "それについてはここの個別料金をご覧ください。"
+          ],
+          [
+            "自分",
+            "Und was kostet eine Überweisung am Schalter?",
+            "窓口での振り込みはいくらですか。"
+          ],
+          [
+            "銀行担当者",
+            "Das steht ebenfalls in der Übersicht.",
+            "それも一覧に記載されています。"
+          ],
+          [
+            "自分",
+            "Danke. Ich vergleiche die Gesamtkosten zu Hause.",
+            "ありがとうございます。自宅で費用全体を比較します。"
+          ]
+        ]
+      },
+      {
+        "title": "複数プランを比較する",
+        "turns": [
+          [
+            "銀行担当者",
+            "Möchten Sie sich zu unseren Kontomodellen beraten lassen?",
+            "口座プランのご案内をご希望ですか。"
+          ],
+          [
+            "自分",
+            "Ja, ich möchte zwei Angebote miteinander vergleichen.",
+            "はい、2つのプランを比較したいです。"
+          ],
+          [
+            "銀行担当者",
+            "Welche Leistungen benötigen Sie regelmäßig?",
+            "普段、どのサービスを利用しますか。"
+          ],
+          [
+            "自分",
+            "Kartenzahlungen und Online-Überweisungen.",
+            "カード決済とオンライン振込です。"
+          ],
+          [
+            "銀行担当者",
+            "Dann schauen wir uns diese Leistungen genauer an.",
+            "ではそのサービスを詳しく確認しましょう。"
+          ],
+          [
+            "自分",
+            "Gibt es eine monatliche Grundgebühr?",
+            "月額の基本料金はありますか。"
+          ],
+          [
+            "銀行担当者",
+            "Die Grundgebühr ist hier angegeben.",
+            "基本料金はこちらに記載されています。"
+          ],
+          [
+            "自分",
+            "Kann ich später das Kontomodell wechseln?",
+            "後からプラン変更できますか。"
+          ],
+          [
+            "銀行担当者",
+            "Ich erkläre Ihnen auch die Wechselbedingungen.",
+            "変更条件もご説明します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "bank-account-phrases--会話例3-オンラインバンキングにログインできない": {
+    "thumbnail": "/assets/images/learn-german/conversation-online-banking.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "銀行担当者",
+        "Ja, ich zeige Ihnen, wo Sie die Hilfe finden.",
+        "はい、ヘルプの場所を案内します。"
+      ],
+      [
+        "自分",
+        "Kann ich auch persönlich in die Filiale kommen, wenn es nicht klappt?",
+        "うまくいかない場合、支店に直接行けますか。"
+      ],
+      [
+        "銀行担当者",
+        "Ja, vereinbaren Sie dafür gerne einen Termin.",
+        "はい、その際は予約をお取りください。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "ログイン情報を再設定する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich habe Probleme mit meinem Online-Banking.",
+            "こんにちは。オンラインバンキングで問題があります。"
+          ],
+          [
+            "銀行担当者",
+            "Können Sie sich gar nicht anmelden?",
+            "まったくログインできませんか。"
+          ],
+          [
+            "自分",
+            "Ja, ich habe meine Zugangsdaten vergessen.",
+            "はい、ログイン情報を忘れました。"
+          ],
+          [
+            "銀行担当者",
+            "Wir helfen Ihnen bei der Wiederherstellung des Zugangs.",
+            "アクセスを回復するお手伝いをします。"
+          ],
+          [
+            "自分",
+            "Muss ich dafür in eine Filiale kommen?",
+            "そのために支店へ行く必要がありますか。"
+          ],
+          [
+            "銀行担当者",
+            "Ich prüfe, welche Möglichkeiten für Sie bestehen.",
+            "利用可能な方法を確認します。"
+          ],
+          [
+            "自分",
+            "Wo finde ich die offizielle Anleitung?",
+            "公式の手順はどこで確認できますか。"
+          ],
+          [
+            "銀行担当者",
+            "Wir zeigen Ihnen den entsprechenden Hilfebereich.",
+            "該当のヘルプページをご案内します。"
+          ]
+        ]
+      },
+      {
+        "title": "アプリの認証方法を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Morgen. Ich habe ein neues Handy und komme nicht mehr in die Banking-App.",
+            "おはようございます。携帯を買い替え、銀行アプリに入れなくなりました。"
+          ],
+          [
+            "銀行担当者",
+            "Haben Sie das alte Gerät noch?",
+            "以前の端末はまだお持ちですか。"
+          ],
+          [
+            "自分",
+            "Ja, aber ich möchte das neue Gerät registrieren.",
+            "はい、新しい端末を登録したいです。"
+          ],
+          [
+            "銀行担当者",
+            "Wir erklären Ihnen das Vorgehen für einen Gerätewechsel.",
+            "端末変更の手順をご説明します。"
+          ],
+          [
+            "自分",
+            "Welche Unterlagen brauche ich dafür?",
+            "そのためにどんな書類が必要ですか。"
+          ],
+          [
+            "銀行担当者",
+            "Ich prüfe das für Ihren Zugang.",
+            "お客様のアクセスについて確認します。"
+          ],
+          [
+            "自分",
+            "Können Sie mir eine offizielle Anleitung geben?",
+            "公式手順を教えていただけますか。"
+          ],
+          [
+            "銀行担当者",
+            "Ja, wir helfen Ihnen gern weiter.",
+            "はい、喜んでお手伝いします。"
+          ]
+        ]
+      }
+    ]
+  },
+  "health-insurance-phrases--会話例1-保険証が届かないときに電話する": {
+    "thumbnail": "/assets/images/learn-german/health-insurance-phrases-scene-20261202.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "保険担当者",
+        "Ich prüfe, welchen Nachweis wir Ihnen ausstellen können.",
+        "発行できる証明書を確認します。"
+      ],
+      [
+        "自分",
+        "Können Sie mir sagen, wie ich ihn erhalten kann?",
+        "受け取り方を教えていただけますか。"
+      ],
+      [
+        "保険担当者",
+        "Ich erkläre Ihnen die verfügbaren Möglichkeiten.",
+        "利用可能な方法をご説明します。"
+      ],
+      [
+        "自分",
+        "Vielen Dank, das hilft mir sehr.",
+        "ありがとうございます。とても助かります。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "配送状況を問い合わせる",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Meine Gesundheitskarte ist noch nicht angekommen.",
+            "こんにちは。健康保険証がまだ届いていません。"
+          ],
+          [
+            "保険担当者",
+            "Seit wann warten Sie auf die Karte?",
+            "いつから待っていますか。"
+          ],
+          [
+            "自分",
+            "Seit etwa zwei Wochen.",
+            "約2週間です。"
+          ],
+          [
+            "保険担当者",
+            "Haben Sie eine Bestätigung über den Versand bekommen?",
+            "発送の確認を受け取りましたか。"
+          ],
+          [
+            "自分",
+            "Nein. Können Sie bitte nachsehen?",
+            "いいえ。確認していただけますか。"
+          ],
+          [
+            "保険担当者",
+            "Ich prüfe den Vorgang.",
+            "手続き状況を確認します。"
+          ],
+          [
+            "自分",
+            "Kann es sein, dass noch ein Foto fehlt?",
+            "写真がまだ不足している可能性はありますか。"
+          ],
+          [
+            "保険担当者",
+            "Das sehen wir gleich anhand Ihrer Unterlagen.",
+            "書類を見てすぐ確認します。"
+          ],
+          [
+            "自分",
+            "Falls etwas fehlt, wie kann ich es nachreichen?",
+            "不足があればどうやって追加提出できますか。"
+          ],
+          [
+            "保険担当者",
+            "Wir teilen Ihnen mit, was benötigt wird.",
+            "必要なものをお知らせします。"
+          ],
+          [
+            "自分",
+            "Danke schön.",
+            "ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "受診前の証明書を相談する",
+        "turns": [
+          [
+            "自分",
+            "Guten Morgen. Ich habe nächste Woche einen Arzttermin, aber meine Karte fehlt noch.",
+            "おはようございます。来週受診予定ですが、保険証がまだありません。"
+          ],
+          [
+            "保険担当者",
+            "Sind Sie bereits bei uns versichert?",
+            "すでに当社で保険に加入していますか。"
+          ],
+          [
+            "自分",
+            "Ja. Ich habe eine Mitgliedsbestätigung erhalten.",
+            "はい、加入証明書を受け取っています。"
+          ],
+          [
+            "保険担当者",
+            "Ich prüfe Ihren Versicherungsstatus.",
+            "加入状況を確認します。"
+          ],
+          [
+            "自分",
+            "Gibt es einen Nachweis, den ich der Praxis vorlegen kann?",
+            "診療所に提示できる証明書はありますか。"
+          ],
+          [
+            "保険担当者",
+            "Ich kläre, welcher Nachweis in Ihrem Fall möglich ist.",
+            "あなたの場合に可能な証明書を確認します。"
+          ],
+          [
+            "自分",
+            "Kann ich den Nachweis digital erhalten?",
+            "証明書をデジタルで受け取れますか。"
+          ],
+          [
+            "保険担当者",
+            "Ich erkläre Ihnen, welche Wege wir anbieten.",
+            "ご用意している方法をご説明します。"
+          ],
+          [
+            "自分",
+            "Muss ich auch die Praxis informieren?",
+            "診療所にも連絡する必要がありますか。"
+          ],
+          [
+            "保険担当者",
+            "Besprechen Sie mit der Praxis, welche Unterlagen sie benötigt.",
+            "診療所に必要書類をご確認ください。"
+          ],
+          [
+            "自分",
+            "Alles klar. Vielen Dank.",
+            "分かりました。ありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "health-insurance-phrases--会話例2-子どもの加入について聞く": {
+    "thumbnail": "/assets/images/living/health-insurance-guide-scene-20261202.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "保険担当者",
+        "Bitte nutzen Sie den von uns genannten sicheren Übermittlungsweg.",
+        "当社がご案内する安全な提出方法を使用してください。"
+      ],
+      [
+        "自分",
+        "Bekomme ich eine Bestätigung, wenn der Antrag eingegangen ist?",
+        "申請が届いたら確認を受け取れますか。"
+      ],
+      [
+        "保険担当者",
+        "Ich erkläre Ihnen, wie Sie den Eingang prüfen können.",
+        "受領を確認する方法をご説明します。"
+      ],
+      [
+        "自分",
+        "Vielen Dank für Ihre Hilfe.",
+        "ご対応ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "子どもの加入申請を始める",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich möchte wissen, wie ich mein Kind versichern kann.",
+            "こんにちは。子どもを保険に加入させる方法を知りたいです。"
+          ],
+          [
+            "保険担当者",
+            "Sind Sie selbst bei uns versichert?",
+            "ご自身は当社に加入していますか。"
+          ],
+          [
+            "自分",
+            "Ja, ich bin bereits Mitglied.",
+            "はい、すでに加入しています。"
+          ],
+          [
+            "保険担当者",
+            "Wir benötigen einige Angaben zu Ihrer Familie.",
+            "ご家族についていくつか情報が必要です。"
+          ],
+          [
+            "自分",
+            "Welches Formular muss ich ausfüllen?",
+            "どの申請書を記入する必要がありますか。"
+          ],
+          [
+            "保険担当者",
+            "Ich sende Ihnen die Informationen für Ihren Fall.",
+            "あなたの場合の情報を送ります。"
+          ],
+          [
+            "自分",
+            "Benötigen Sie auch eine Geburtsurkunde?",
+            "出生証明書も必要ですか。"
+          ],
+          [
+            "保険担当者",
+            "Ich prüfe, welche Dokumente erforderlich sind.",
+            "必要な書類を確認します。"
+          ],
+          [
+            "自分",
+            "Kann ich die Unterlagen online einreichen?",
+            "書類をオンラインで提出できますか。"
+          ],
+          [
+            "保険担当者",
+            "Wir erklären Ihnen die verfügbaren sicheren Wege.",
+            "利用可能な安全な方法をご説明します。"
+          ],
+          [
+            "自分",
+            "Vielen Dank.",
+            "ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "必要書類と提出方法を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich habe den Antrag für mein Kind bereits ausgefüllt.",
+            "こんにちは。子どもの申請書をすでに記入しました。"
+          ],
+          [
+            "保険担当者",
+            "Möchten Sie wissen, wie Sie ihn einreichen können?",
+            "提出方法を知りたいですか。"
+          ],
+          [
+            "自分",
+            "Ja. Ich möchte keine Unterlagen vergessen.",
+            "はい。書類を忘れないようにしたいです。"
+          ],
+          [
+            "保険担当者",
+            "Wir gehen die erforderlichen Angaben gemeinsam durch.",
+            "必要な情報を一緒に確認しましょう。"
+          ],
+          [
+            "自分",
+            "Gibt es noch Nachweise, die ich einreichen muss?",
+            "追加提出が必要な証明書はありますか。"
+          ],
+          [
+            "保険担当者",
+            "Das hängt von Ihrem Fall ab.",
+            "あなたの場合によります。"
+          ],
+          [
+            "自分",
+            "Können Sie mir eine schriftliche Liste geben?",
+            "書面の一覧をいただけますか。"
+          ],
+          [
+            "保険担当者",
+            "Ja, ich sende Ihnen eine Übersicht.",
+            "はい、一覧を送ります。"
+          ],
+          [
+            "自分",
+            "Wie kann ich später den Stand der Bearbeitung erfahren?",
+            "後から処理状況をどう確認できますか。"
+          ],
+          [
+            "保険担当者",
+            "Ich erkläre Ihnen auch den Kontaktweg für Rückfragen.",
+            "問い合わせの連絡方法もご説明します。"
+          ],
+          [
+            "自分",
+            "Gut, danke.",
+            "分かりました。ありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "health-insurance-phrases--会話例3-受診前に補償について確認する": {
+    "thumbnail": "/assets/img/living/health-insurance-guide-cover-v2.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "保険担当者",
+        "Ja, wir schicken Ihnen die Anforderungen schriftlich.",
+        "はい、必要な情報を書面でお送りします。"
+      ],
+      [
+        "自分",
+        "Soll ich mit der Behandlung warten, bis ich eine Rückmeldung habe?",
+        "返答があるまで治療を待つべきですか。"
+      ],
+      [
+        "保険担当者",
+        "Besprechen Sie den Zeitpunkt der Behandlung mit Ihrem Arzt; wir klären die Kostenfrage.",
+        "治療時期は医師に相談してください。当社は費用について確認します。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "事前申請の有無を聞く",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich habe Fragen zur Kostenübernahme einer geplanten Behandlung.",
+            "こんにちは。予定している治療の費用負担について質問があります。"
+          ],
+          [
+            "保険担当者",
+            "Haben Sie bereits Angaben von Ihrer Arztpraxis?",
+            "診療所からの情報はお持ちですか。"
+          ],
+          [
+            "自分",
+            "Ja, ich habe eine schriftliche Beschreibung.",
+            "はい、書面の説明があります。"
+          ],
+          [
+            "保険担当者",
+            "Wir können prüfen, welche Informationen wir benötigen.",
+            "必要な情報を確認できます。"
+          ],
+          [
+            "自分",
+            "Muss ich vorher einen Antrag stellen?",
+            "事前に申請が必要ですか。"
+          ],
+          [
+            "保険担当者",
+            "Das klären wir anhand Ihrer Unterlagen.",
+            "書類を基に確認します。"
+          ],
+          [
+            "自分",
+            "Könnte ich die Antwort bitte schriftlich erhalten?",
+            "回答を書面でいただけますか。"
+          ],
+          [
+            "保険担当者",
+            "Ja, wir informieren Sie über das Ergebnis der Prüfung.",
+            "はい、確認結果をお知らせします。"
+          ]
+        ]
+      },
+      {
+        "title": "見積書の提出方法を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Meine Praxis hat mir einen Kostenvoranschlag gegeben.",
+            "こんにちは。診療所から見積書を受け取りました。"
+          ],
+          [
+            "保険担当者",
+            "Möchten Sie wissen, ob die Kosten übernommen werden?",
+            "費用が負担されるか知りたいですか。"
+          ],
+          [
+            "自分",
+            "Genau. Wie reiche ich den Kostenvoranschlag ein?",
+            "そのとおりです。見積書をどう提出しますか。"
+          ],
+          [
+            "保険担当者",
+            "Ich erkläre Ihnen den sicheren Übermittlungsweg.",
+            "安全な提出方法をご説明します。"
+          ],
+          [
+            "自分",
+            "Brauchen Sie noch weitere Unterlagen?",
+            "他の書類も必要ですか。"
+          ],
+          [
+            "保険担当者",
+            "Wir melden uns, falls etwas fehlt.",
+            "不足があればご連絡します。"
+          ],
+          [
+            "自分",
+            "Wie lange dauert die Prüfung ungefähr?",
+            "確認はだいたいどのくらいかかりますか。"
+          ],
+          [
+            "保険担当者",
+            "Ich prüfe, welche Informationen ich Ihnen dazu geben kann.",
+            "それについてお伝えできる情報を確認します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "shopping-phrases--会計の短い会話": {
+    "thumbnail": "/assets/images/learn-german/conversation-supermarket-checkout.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "店員",
+        "Natürlich. Möchten Sie den Bon ausgedruckt?",
+        "もちろんです。レシートを印刷しますか。"
+      ],
+      [
+        "自分",
+        "Ja, bitte. Vielen Dank.",
+        "はい、お願いします。ありがとうございます。"
+      ],
+      [
+        "店員",
+        "Schönen Tag noch!",
+        "よい一日を！"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "袋と支払い方法を確認する",
+        "turns": [
+          [
+            "店員",
+            "Guten Tag. Das macht zwölf Euro fünfzig.",
+            "こんにちは。12ユーロ50セントです。"
+          ],
+          [
+            "自分",
+            "Kann ich kontaktlos bezahlen?",
+            "タッチ決済できますか。"
+          ],
+          [
+            "店員",
+            "Ja. Halten Sie die Karte bitte an das Gerät.",
+            "はい。カードを端末にかざしてください。"
+          ],
+          [
+            "自分",
+            "Brauche ich die PIN?",
+            "暗証番号は必要ですか。"
+          ],
+          [
+            "店員",
+            "Das Gerät zeigt es Ihnen an.",
+            "端末の表示をご確認ください。"
+          ],
+          [
+            "自分",
+            "Gut. Haben Sie auch eine kleine Tüte?",
+            "分かりました。小さな袋もありますか。"
+          ],
+          [
+            "店員",
+            "Ja, die Tüten liegen hier.",
+            "はい、袋はこちらです。"
+          ],
+          [
+            "自分",
+            "Eine bitte, und den Bon auch.",
+            "一つお願いします。レシートもください。"
+          ],
+          [
+            "店員",
+            "Hier bitte. Schönen Tag!",
+            "どうぞ。よい一日を！"
+          ]
+        ]
+      },
+      {
+        "title": "クーポンとレシートを確認する",
+        "turns": [
+          [
+            "店員",
+            "Haben Sie unsere Kundenkarte oder App?",
+            "会員カードかアプリはありますか。"
+          ],
+          [
+            "自分",
+            "Ja, ich habe einen Coupon in der App.",
+            "はい、アプリにクーポンがあります。"
+          ],
+          [
+            "店員",
+            "Zeigen Sie mir bitte den Code.",
+            "コードを見せてください。"
+          ],
+          [
+            "自分",
+            "Hier ist er. Gilt der Rabatt für diesen Artikel?",
+            "こちらです。この商品に割引は適用されますか。"
+          ],
+          [
+            "店員",
+            "Ich prüfe das an der Kasse.",
+            "レジで確認します。"
+          ],
+          [
+            "自分",
+            "Danke. Kann ich bar bezahlen?",
+            "ありがとうございます。現金で払えますか。"
+          ],
+          [
+            "店員",
+            "Ja, gern.",
+            "はい、どうぞ。"
+          ],
+          [
+            "自分",
+            "Hier sind zwanzig Euro.",
+            "20ユーロです。"
+          ],
+          [
+            "店員",
+            "Und hier ist Ihr Wechselgeld mit dem Kassenbon.",
+            "お釣りとレシートです。"
+          ]
+        ]
+      }
+    ]
+  },
+  "shopping-phrases--会話例-不良品を返す": {
+    "thumbnail": "/assets/images/events/online-shopping-returns-germany-scene-20261202.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "店員",
+        "Ich prüfe, ob wir den Artikel noch vorrätig haben.",
+        "その商品がまだ在庫にあるか確認します。"
+      ],
+      [
+        "自分",
+        "Vielen Dank. Können Sie mir sagen, wie es weitergeht?",
+        "ありがとうございます。次にどうなるか教えていただけますか。"
+      ],
+      [
+        "店員",
+        "Ich erkläre Ihnen die Möglichkeiten für diesen Fall.",
+        "この場合の方法をご説明します。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "交換品を希望する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich habe diese Lampe gestern gekauft. Sie funktioniert leider nicht.",
+            "こんにちは。このランプを昨日購入しました。残念ながら動きません。"
+          ],
+          [
+            "店員",
+            "Haben Sie den Kassenbon dabei?",
+            "レシートはお持ちですか。"
+          ],
+          [
+            "自分",
+            "Ja, hier ist er.",
+            "はい、こちらです。"
+          ],
+          [
+            "店員",
+            "Ich sehe mir den Artikel kurz an.",
+            "商品を少し確認します。"
+          ],
+          [
+            "自分",
+            "Kann ich ihn gegen einen funktionierenden Artikel tauschen?",
+            "正常に動く商品と交換できますか。"
+          ],
+          [
+            "店員",
+            "Ich prüfe, ob wir noch einen auf Lager haben.",
+            "在庫があるか確認します。"
+          ],
+          [
+            "自分",
+            "Gut. Was kann ich tun, wenn keiner verfügbar ist?",
+            "分かりました。在庫がない場合はどうすればよいですか。"
+          ],
+          [
+            "店員",
+            "Wir besprechen dann die Möglichkeiten.",
+            "その場合の方法を相談しましょう。"
+          ]
+        ]
+      },
+      {
+        "title": "返品の手続きと受領を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Morgen. Ich möchte wegen eines defekten Artikels mit Ihnen sprechen.",
+            "おはようございます。不良品について相談したいです。"
+          ],
+          [
+            "店員",
+            "Wann haben Sie ihn gekauft?",
+            "いつ購入しましたか。"
+          ],
+          [
+            "自分",
+            "Am Samstag. Ich habe den Beleg dabei.",
+            "土曜日です。購入証明を持っています。"
+          ],
+          [
+            "店員",
+            "Was genau ist kaputt?",
+            "具体的にどこが壊れていますか。"
+          ],
+          [
+            "自分",
+            "Der Reißverschluss lässt sich nicht schließen.",
+            "ファスナーが閉まりません。"
+          ],
+          [
+            "店員",
+            "Ich nehme die Reklamation auf.",
+            "苦情の内容を登録します。"
+          ],
+          [
+            "自分",
+            "Bekomme ich eine Bestätigung, wenn ich den Artikel hierlasse?",
+            "商品を預けたら確認書をいただけますか。"
+          ],
+          [
+            "店員",
+            "Ich erkläre Ihnen, wie wir den Vorgang dokumentieren.",
+            "手続きをどのように記録するか説明します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "parenting-phrases--会話例1-朝の引き渡しで子どもの様子を伝える": {
+    "thumbnail": "/assets/images/learn-german/parenting-phrases-scene-20261202.webp",
+    "insertAt": 4,
+    "extension": [
+      [
+        "保護者",
+        "Er hat heute auch weniger gegessen als sonst.",
+        "今日はいつもより少ししか食べていません。"
+      ],
+      [
+        "保育士",
+        "Danke für die Information. Wir achten darauf.",
+        "教えていただきありがとうございます。気をつけて見ておきます。"
+      ],
+      [
+        "保護者",
+        "Ich bin heute den ganzen Vormittag erreichbar.",
+        "今日は午前中ずっと連絡が取れます。"
+      ],
+      [
+        "保育士",
+        "Gut, wir melden uns bei Bedarf.",
+        "分かりました。必要があればご連絡します。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "朝食と睡眠について伝える",
+        "turns": [
+          [
+            "保護者",
+            "Guten Morgen. Meine Tochter war heute sehr müde.",
+            "おはようございます。娘は今日とても眠そうでした。"
+          ],
+          [
+            "保育士",
+            "Hat sie schlecht geschlafen?",
+            "あまり眠れませんでしたか。"
+          ],
+          [
+            "保護者",
+            "Ja, sie ist mehrmals aufgewacht.",
+            "はい、何度か目を覚ましました。"
+          ],
+          [
+            "保育士",
+            "Hat sie zu Hause gefrühstückt?",
+            "家で朝食を食べましたか。"
+          ],
+          [
+            "保護者",
+            "Nur ein bisschen. Sie hat aber etwas getrunken.",
+            "少しだけです。でも水分は取りました。"
+          ],
+          [
+            "保育士",
+            "Danke, dass Sie uns das sagen.",
+            "お知らせありがとうございます。"
+          ],
+          [
+            "保護者",
+            "Bitte melden Sie sich, wenn sie sich nicht wohlfühlt.",
+            "体調が悪そうなら連絡してください。"
+          ],
+          [
+            "保育士",
+            "Das machen wir.",
+            "そうします。"
+          ],
+          [
+            "保護者",
+            "Vielen Dank. Bis heute Nachmittag.",
+            "ありがとうございます。今日の午後に。"
+          ]
+        ]
+      },
+      {
+        "title": "連絡先とお迎え時刻を共有する",
+        "turns": [
+          [
+            "保護者",
+            "Guten Morgen. Heute holt meine Partnerin unser Kind ab.",
+            "おはようございます。今日は配偶者が子どもを迎えに来ます。"
+          ],
+          [
+            "保育士",
+            "Um wie viel Uhr kommt sie?",
+            "何時に来ますか。"
+          ],
+          [
+            "保護者",
+            "Gegen sechzehn Uhr.",
+            "16時ごろです。"
+          ],
+          [
+            "保育士",
+            "Danke. Gibt es sonst etwas Wichtiges?",
+            "ありがとうございます。他に大切なことはありますか。"
+          ],
+          [
+            "保護者",
+            "Mein Kind war heute Morgen etwas unruhig.",
+            "今朝は子どもが少し落ち着かない様子でした。"
+          ],
+          [
+            "保育士",
+            "Gut, wir beobachten, wie es ihm geht.",
+            "分かりました。様子を見ておきます。"
+          ],
+          [
+            "保護者",
+            "Soll ich Ihnen meine Telefonnummer noch einmal geben?",
+            "電話番号をもう一度お伝えしましょうか。"
+          ],
+          [
+            "保育士",
+            "Ja, bitte prüfen wir kurz die Kontaktdaten.",
+            "はい、連絡先を簡単に確認しましょう。"
+          ],
+          [
+            "保護者",
+            "Danke. Dann bis morgen.",
+            "ありがとうございます。それではまた明日。"
+          ]
+        ]
+      }
+    ]
+  },
+  "parenting-phrases--会話例2-お迎えのときに今日の様子を聞く": {
+    "thumbnail": "/assets/images/learn-german/parenting-contact-prep.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "保護者",
+        "Braucht es auch neue Hausschuhe?",
+        "新しい室内履きも必要ですか。"
+      ],
+      [
+        "保育士",
+        "Nein, die bisherigen passen noch.",
+        "いいえ、今のものがまだ合っています。"
+      ],
+      [
+        "保護者",
+        "Gut. Wie war seine Stimmung heute?",
+        "分かりました。今日はどんな機嫌でしたか。"
+      ],
+      [
+        "保育士",
+        "Er war fröhlich und hat schön mit anderen Kindern gespielt.",
+        "機嫌がよく、他の子と楽しく遊んでいました。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "食事と昼寝の様子を聞く",
+        "turns": [
+          [
+            "保護者",
+            "Hallo. Hat mein Kind heute gut gegessen?",
+            "こんにちは。今日は子どもはよく食べましたか。"
+          ],
+          [
+            "保育士",
+            "Ja, das Mittagessen hat ihm gut geschmeckt.",
+            "はい、昼食が気に入ったようです。"
+          ],
+          [
+            "保護者",
+            "Hat es auch ausreichend getrunken?",
+            "水分も十分取りましたか。"
+          ],
+          [
+            "保育士",
+            "Wir haben ihm mehrmals Wasser angeboten.",
+            "何度か水を勧めました。"
+          ],
+          [
+            "保護者",
+            "Und wie lange hat es geschlafen?",
+            "それから、何時間ほど眠りましたか。"
+          ],
+          [
+            "保育士",
+            "Etwa eine Stunde.",
+            "約1時間です。"
+          ],
+          [
+            "保護者",
+            "War es nach dem Schlafen gut gelaunt?",
+            "起きた後は機嫌がよかったですか。"
+          ],
+          [
+            "保育士",
+            "Ja, danach hat es im Garten gespielt.",
+            "はい、その後庭で遊びました。"
+          ],
+          [
+            "保護者",
+            "Schön. Vielen Dank für die Rückmeldung.",
+            "よかったです。ご報告ありがとうございます。"
+          ],
+          [
+            "保育士",
+            "Sehr gern. Bis morgen!",
+            "どういたしまして。また明日！"
+          ],
+          [
+            "保護者",
+            "Bis morgen!",
+            "また明日！"
+          ]
+        ]
+      },
+      {
+        "title": "明日の準備を確認する",
+        "turns": [
+          [
+            "保護者",
+            "Guten Tag. Gibt es etwas Neues von heute?",
+            "こんにちは。今日何か変わったことはありましたか。"
+          ],
+          [
+            "保育士",
+            "Ihr Kind hat heute beim Basteln mitgemacht.",
+            "今日は工作に参加しました。"
+          ],
+          [
+            "保護者",
+            "Das klingt schön. Hat es mit den anderen Kindern gespielt?",
+            "楽しそうですね。他の子と遊びましたか。"
+          ],
+          [
+            "保育士",
+            "Ja, es hat sich gut beteiligt.",
+            "はい、よく参加していました。"
+          ],
+          [
+            "保護者",
+            "Muss ich für morgen etwas mitbringen?",
+            "明日、何か持ってくる必要はありますか。"
+          ],
+          [
+            "保育士",
+            "Bitte denken Sie an eine Trinkflasche.",
+            "水筒を忘れずにお願いします。"
+          ],
+          [
+            "保護者",
+            "Brauchen wir auch wetterfeste Kleidung?",
+            "雨などに対応した服も必要ですか。"
+          ],
+          [
+            "保育士",
+            "Wir möchten morgen nach draußen gehen.",
+            "明日は外に出たいと思っています。"
+          ],
+          [
+            "保護者",
+            "Gut, ich packe alles ein.",
+            "分かりました。すべて準備します。"
+          ],
+          [
+            "保育士",
+            "Vielen Dank. Einen schönen Nachmittag!",
+            "ありがとうございます。よい午後を！"
+          ],
+          [
+            "保護者",
+            "Danke, ebenfalls.",
+            "ありがとうございます。そちらも。"
+          ]
+        ]
+      }
+    ]
+  },
+  "parenting-phrases--会話例3-子どもの受診を電話で予約する": {
+    "thumbnail": "/assets/img/living/christmas-holiday-medical-care-germany.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "受付",
+        "Am Donnerstag um vierzehn Uhr dreißig.",
+        "木曜日14時半です。"
+      ],
+      [
+        "保護者",
+        "Also Donnerstag um halb drei. Habe ich das richtig verstanden?",
+        "木曜日2時半ですね。合っていますか。"
+      ],
+      [
+        "受付",
+        "Ja, genau.",
+        "はい、そのとおりです。"
+      ],
+      [
+        "保護者",
+        "Vielen Dank. Dann bis Donnerstag.",
+        "ありがとうございます。それでは木曜日に。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "子どもの予約日時を復唱する",
+        "turns": [
+          [
+            "保護者",
+            "Guten Tag. Ich rufe wegen meines Kindes an.",
+            "こんにちは。子どものことで電話しています。"
+          ],
+          [
+            "受付",
+            "Möchten Sie einen Termin vereinbaren?",
+            "予約を取りますか。"
+          ],
+          [
+            "保護者",
+            "Ja, bitte. Mein Sohn ist drei Jahre alt.",
+            "はい。息子は3歳です。"
+          ],
+          [
+            "受付",
+            "Wann könnten Sie kommen?",
+            "いつ来られますか。"
+          ],
+          [
+            "保護者",
+            "Heute Nachmittag oder morgen Vormittag.",
+            "今日の午後か明日の午前です。"
+          ],
+          [
+            "受付",
+            "Morgen um neun Uhr zwanzig wäre möglich.",
+            "明日9時20分なら可能です。"
+          ],
+          [
+            "保護者",
+            "Neun Uhr zwanzig, richtig?",
+            "9時20分ですね。"
+          ],
+          [
+            "受付",
+            "Ja, genau. Wie heißt Ihr Sohn?",
+            "はい、そのとおりです。息子さんのお名前は？"
+          ],
+          [
+            "保護者",
+            "Er heißt Taro Sato.",
+            "佐藤太郎です。"
+          ],
+          [
+            "受付",
+            "Gut, der Termin ist eingetragen.",
+            "承知しました。予約を登録しました。"
+          ],
+          [
+            "保護者",
+            "Vielen Dank für Ihre Hilfe.",
+            "ご対応ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "初診時の持ち物を聞く",
+        "turns": [
+          [
+            "保護者",
+            "Guten Morgen. Ich möchte zum ersten Mal mit meinem Kind zu Ihnen kommen.",
+            "おはようございます。初めて子どもをそちらに連れて行きたいです。"
+          ],
+          [
+            "受付",
+            "Wie alt ist Ihr Kind?",
+            "お子さんは何歳ですか。"
+          ],
+          [
+            "保護者",
+            "Meine Tochter ist zwei Jahre alt.",
+            "娘は2歳です。"
+          ],
+          [
+            "受付",
+            "Ich prüfe, ob wir einen ersten Termin anbieten können.",
+            "初回予約が取れるか確認します。"
+          ],
+          [
+            "保護者",
+            "Welche Dokumente soll ich mitbringen?",
+            "どの書類を持参しましょうか。"
+          ],
+          [
+            "受付",
+            "Bitte bringen Sie die Gesundheitskarte und vorhandene Unterlagen mit.",
+            "健康保険証とお持ちの書類を持参してください。"
+          ],
+          [
+            "保護者",
+            "Auch den Impfpass?",
+            "予防接種手帳もですか。"
+          ],
+          [
+            "受付",
+            "Gern, wenn Sie ihn haben.",
+            "お持ちであればぜひ。"
+          ],
+          [
+            "保護者",
+            "Wann können wir kommen?",
+            "いつ伺えますか。"
+          ],
+          [
+            "受付",
+            "Ich kann Ihnen am Freitag um zehn Uhr einen Termin anbieten.",
+            "金曜10時の予約をご案内できます。"
+          ],
+          [
+            "保護者",
+            "Gut, ich notiere mir den Termin.",
+            "分かりました。日時をメモします。"
+          ]
+        ]
+      }
+    ]
+  },
+  "telephone-phrases--会話例-予約を変更する": {
+    "thumbnail": "/assets/img/learn-german/telephone-phrases.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "診療所",
+        "Bitte bringen Sie Ihre Gesundheitskarte mit.",
+        "健康保険証を持参してください。"
+      ],
+      [
+        "私",
+        "Gut. Soll ich etwas früher da sein?",
+        "分かりました。少し早く着いたほうがよいですか。"
+      ],
+      [
+        "診療所",
+        "Kommen Sie bitte zehn Minuten vor dem Termin.",
+        "予約の10分前に来てください。"
+      ],
+      [
+        "私",
+        "Alles klar. Danke, auf Wiederhören.",
+        "分かりました。ありがとうございます、失礼します。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "電話で予約を変更する",
+        "turns": [
+          [
+            "私",
+            "Guten Tag, hier spricht Sato. Ich habe am Montag einen Termin.",
+            "こんにちは、佐藤です。月曜に予約があります。"
+          ],
+          [
+            "診療所",
+            "Um wie viel Uhr ist der Termin?",
+            "何時の予約ですか。"
+          ],
+          [
+            "私",
+            "Um zehn Uhr. Leider muss ich ihn verschieben.",
+            "10時です。申し訳ありませんが変更が必要です。"
+          ],
+          [
+            "診療所",
+            "Wann hätten Sie Zeit?",
+            "いつなら都合がよいですか。"
+          ],
+          [
+            "私",
+            "Mittwoch oder Donnerstag am Nachmittag.",
+            "水曜か木曜の午後です。"
+          ],
+          [
+            "診療所",
+            "Donnerstag um fünfzehn Uhr ist noch frei.",
+            "木曜15時が空いています。"
+          ],
+          [
+            "私",
+            "Das passt. Ist der alte Termin dann gelöscht?",
+            "大丈夫です。元の予約は取り消されますか。"
+          ],
+          [
+            "診療所",
+            "Ja, ich habe den Termin geändert.",
+            "はい、予約を変更しました。"
+          ],
+          [
+            "私",
+            "Könnten Sie mir die Änderung bestätigen?",
+            "変更を確認していただけますか。"
+          ],
+          [
+            "診療所",
+            "Natürlich, Donnerstag um fünfzehn Uhr.",
+            "もちろんです。木曜15時です。"
+          ],
+          [
+            "私",
+            "Danke für die Hilfe. Auf Wiederhören.",
+            "ご対応ありがとうございます。失礼します。"
+          ]
+        ]
+      },
+      {
+        "title": "時間を聞き返して復唱する",
+        "turns": [
+          [
+            "私",
+            "Guten Tag. Kann ich meinen Termin von morgen auf nächste Woche verschieben?",
+            "こんにちは。明日の予約を来週に変更できますか。"
+          ],
+          [
+            "診療所",
+            "Wie ist Ihr Name bitte?",
+            "お名前をお願いします。"
+          ],
+          [
+            "私",
+            "Tanaka, T-A-N-A-K-A.",
+            "田中、T-A-N-A-K-Aです。"
+          ],
+          [
+            "診療所",
+            "Danke. Nächsten Dienstag um elf Uhr wäre möglich.",
+            "ありがとうございます。来週火曜11時なら可能です。"
+          ],
+          [
+            "私",
+            "Entschuldigung, habe ich Dienstag verstanden?",
+            "すみません、火曜と聞こえましたが合っていますか。"
+          ],
+          [
+            "診療所",
+            "Ja, Dienstag.",
+            "はい、火曜日です。"
+          ],
+          [
+            "私",
+            "Um elf Uhr morgens?",
+            "午前11時ですか。"
+          ],
+          [
+            "診療所",
+            "Ja, genau.",
+            "はい、そのとおりです。"
+          ],
+          [
+            "私",
+            "Dann nehme ich den Termin gern.",
+            "ではその予約でお願いします。"
+          ],
+          [
+            "診療所",
+            "Ich habe den neuen Termin eingetragen.",
+            "新しい予約を登録しました。"
+          ],
+          [
+            "私",
+            "Vielen Dank, schönen Tag noch.",
+            "ありがとうございます、よい一日を。"
+          ]
+        ]
+      }
+    ]
+  },
+  "telephone-phrases--会話例-担当者が不在": {
+    "thumbnail": "/assets/images/learn-german/conversation-office-reception-call.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "受付",
+        "Ja, ich lese Ihnen die Nummer noch einmal vor.",
+        "はい、番号をもう一度読み上げます。"
+      ],
+      [
+        "私",
+        "Das ist richtig. Vielen Dank.",
+        "合っています。ありがとうございます。"
+      ],
+      [
+        "受付",
+        "Ich richte Herrn Weber Ihre Nachricht aus.",
+        "ウェーバーさんに伝えておきます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "折り返しをお願いする",
+        "turns": [
+          [
+            "私",
+            "Guten Tag. Kann ich Frau Müller sprechen?",
+            "こんにちは。ミュラーさんと話せますか。"
+          ],
+          [
+            "受付",
+            "Sie ist gerade in einer Besprechung.",
+            "ただいま会議中です。"
+          ],
+          [
+            "私",
+            "Wann ist sie wieder erreichbar?",
+            "いつまた連絡できますか。"
+          ],
+          [
+            "受付",
+            "Voraussichtlich heute Nachmittag.",
+            "おそらく今日の午後です。"
+          ],
+          [
+            "私",
+            "Könnten Sie ihr sagen, dass ich angerufen habe?",
+            "私が電話したことを伝えていただけますか。"
+          ],
+          [
+            "受付",
+            "Gern. Wie ist Ihr Name?",
+            "承知しました。お名前は？"
+          ],
+          [
+            "私",
+            "Sato. Ich würde mich über einen Rückruf freuen.",
+            "佐藤です。折り返しいただけると助かります。"
+          ],
+          [
+            "受付",
+            "Ich gebe ihr die Nachricht weiter.",
+            "伝言を渡します。"
+          ]
+        ]
+      },
+      {
+        "title": "担当者への伝言を残す",
+        "turns": [
+          [
+            "私",
+            "Guten Morgen. Ich würde gern mit Herrn Klein sprechen.",
+            "おはようございます。クラインさんと話したいです。"
+          ],
+          [
+            "受付",
+            "Er ist heute außer Haus.",
+            "本日は外出しています。"
+          ],
+          [
+            "私",
+            "Kann ich eine Nachricht hinterlassen?",
+            "伝言を残してもよいですか。"
+          ],
+          [
+            "受付",
+            "Ja. Worum geht es?",
+            "はい。ご用件は何ですか。"
+          ],
+          [
+            "私",
+            "Es geht um unsere Besprechung von gestern.",
+            "昨日の打ち合わせについてです。"
+          ],
+          [
+            "受付",
+            "Soll er Sie zurückrufen?",
+            "折り返し電話してもらいましょうか。"
+          ],
+          [
+            "私",
+            "Ja, am besten morgen Vormittag.",
+            "はい、できれば明日の午前中に。"
+          ],
+          [
+            "受付",
+            "Alles klar. Ich notiere das.",
+            "承知しました。控えます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "workplace-conversation-phrases--会議での会話例": {
+    "thumbnail": "/assets/images/learn-german/workplace-conversation-phrases-scene-20261202.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "同僚",
+        "Könnten Sie auch die Einladung im Kalender aktualisieren?",
+        "カレンダーの招待も更新していただけますか。"
+      ],
+      [
+        "私",
+        "Natürlich. Soll ich die Tagesordnung anhängen?",
+        "もちろんです。議題も添付しましょうか。"
+      ],
+      [
+        "同僚",
+        "Ja, das wäre hilfreich. Vielen Dank.",
+        "はい、助かります。ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "会議日時と議題を調整する",
+        "turns": [
+          [
+            "同僚",
+            "Können wir den Termin für unser Projekt verschieben?",
+            "プロジェクトの予定を変更できますか。"
+          ],
+          [
+            "私",
+            "Ja, gern. Wann würde es Ihnen passen?",
+            "はい。いつなら都合がよいですか。"
+          ],
+          [
+            "同僚",
+            "Am Donnerstagvormittag.",
+            "木曜の午前です。"
+          ],
+          [
+            "私",
+            "Um zehn Uhr habe ich schon einen Termin. Wie wäre es um elf?",
+            "10時は別の予定があります。11時はいかがですか。"
+          ],
+          [
+            "同僚",
+            "Elf Uhr passt gut.",
+            "11時で大丈夫です。"
+          ],
+          [
+            "私",
+            "Bleibt die Tagesordnung gleich?",
+            "議題は同じですか。"
+          ],
+          [
+            "同僚",
+            "Ja, wir sprechen zuerst über den aktuellen Stand.",
+            "はい、最初に現状について話します。"
+          ],
+          [
+            "私",
+            "Gut, ich passe die Einladung an.",
+            "分かりました。招待を変更します。"
+          ],
+          [
+            "同僚",
+            "Vielen Dank.",
+            "ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "認識のずれを確認する",
+        "turns": [
+          [
+            "同僚",
+            "Wir sollten die Aufgabe bis Freitag abschließen.",
+            "金曜までにこの作業を終えたほうがよいです。"
+          ],
+          [
+            "私",
+            "Meinen Sie den Entwurf oder die endgültige Version?",
+            "下書きのことですか、それとも最終版ですか。"
+          ],
+          [
+            "同僚",
+            "Zunächst den Entwurf.",
+            "まずは下書きです。"
+          ],
+          [
+            "私",
+            "Verstehe. Wer prüft den Entwurf anschließend?",
+            "分かりました。その後誰が下書きを確認しますか。"
+          ],
+          [
+            "同僚",
+            "Ich übernehme die erste Prüfung.",
+            "私が最初の確認を担当します。"
+          ],
+          [
+            "私",
+            "Dann sende ich Ihnen den Entwurf am Donnerstag.",
+            "では木曜に下書きをお送りします。"
+          ],
+          [
+            "同僚",
+            "Das passt. Wir können am Freitag darüber sprechen.",
+            "大丈夫です。金曜にそれについて話しましょう。"
+          ],
+          [
+            "私",
+            "Soll ich vorher noch die aktualisierten Zahlen ergänzen?",
+            "事前に最新の数値も追加しましょうか。"
+          ],
+          [
+            "同僚",
+            "Ja, bitte. Dann haben wir eine gute Grundlage.",
+            "はい、お願いします。それでよい検討材料になります。"
+          ]
+        ]
+      }
+    ]
+  },
+  "travel-german-phrases--会話例1-列車が運休して別の経路を探す": {
+    "thumbnail": "/assets/images/living/german-regional-train-editorial-v1.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "駅員",
+        "Gern, hier sehen Sie die Abfahrt und den Umstieg.",
+        "もちろんです。こちらに出発と乗り換えが表示されています。"
+      ],
+      [
+        "自分",
+        "Muss ich für diese Verbindung umsteigen?",
+        "この経路では乗り換えが必要ですか。"
+      ],
+      [
+        "駅員",
+        "Ja, einmal. Achten Sie auf die aktuellen Anzeigen.",
+        "はい、1回です。最新の表示をご確認ください。"
+      ],
+      [
+        "自分",
+        "Vielen Dank, das hilft mir sehr.",
+        "ありがとうございます。とても助かります。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "運休時の乗り換えを確認する",
+        "turns": [
+          [
+            "自分",
+            "Entschuldigung, ich möchte nach Bonn. Mein Zug fällt aus.",
+            "すみません。ボンに行きたいのですが、列車が運休です。"
+          ],
+          [
+            "駅員",
+            "Wann wollten Sie ursprünglich fahren?",
+            "本来は何時に出発予定でしたか。"
+          ],
+          [
+            "自分",
+            "Um zwölf Uhr zehn.",
+            "12時10分です。"
+          ],
+          [
+            "駅員",
+            "Ich schaue nach einer anderen Verbindung.",
+            "別の経路を確認します。"
+          ],
+          [
+            "自分",
+            "Muss ich unterwegs umsteigen?",
+            "途中で乗り換えが必要ですか。"
+          ],
+          [
+            "駅員",
+            "Ja, am Hauptbahnhof in Köln.",
+            "はい、ケルン中央駅で。"
+          ],
+          [
+            "自分",
+            "Wie viel Zeit habe ich zum Umsteigen?",
+            "乗り換え時間は何分ですか。"
+          ],
+          [
+            "駅員",
+            "Laut Plan fünfzehn Minuten.",
+            "予定では15分です。"
+          ],
+          [
+            "自分",
+            "Darf ich mit meiner Fahrkarte diese Verbindung nehmen?",
+            "私の乗車券でこの経路を利用できますか。"
+          ],
+          [
+            "駅員",
+            "Ich prüfe die Bedingungen für Ihre Fahrkarte.",
+            "乗車券の条件を確認します。"
+          ],
+          [
+            "自分",
+            "Danke. Ich zeige Ihnen mein Ticket.",
+            "ありがとうございます。乗車券をお見せします。"
+          ]
+        ]
+      },
+      {
+        "title": "遅延と到着時刻を相談する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Mein Zug hat Verspätung. Erreiche ich meinen Anschluss noch?",
+            "こんにちは。列車が遅れています。乗り継ぎに間に合いますか。"
+          ],
+          [
+            "駅員",
+            "Wohin möchten Sie fahren?",
+            "どちらまで行きますか。"
+          ],
+          [
+            "自分",
+            "Nach Aachen. Mein Anschluss fährt in Köln ab.",
+            "アーヘンです。乗り継ぎ列車はケルン発です。"
+          ],
+          [
+            "駅員",
+            "Ich sehe mir die aktuellen Verbindungen an.",
+            "最新の経路を確認します。"
+          ],
+          [
+            "自分",
+            "Gibt es einen späteren Zug nach Aachen?",
+            "アーヘン行きの後の列車はありますか。"
+          ],
+          [
+            "駅員",
+            "Ja, es gibt noch eine Verbindung.",
+            "はい、別の経路があります。"
+          ],
+          [
+            "自分",
+            "Wann komme ich damit ungefähr an?",
+            "それだとだいたい何時に着きますか。"
+          ],
+          [
+            "駅員",
+            "Laut aktueller Anzeige gegen achtzehn Uhr.",
+            "現在の表示では18時ごろです。"
+          ],
+          [
+            "自分",
+            "Wo finde ich die Abfahrtsinformationen?",
+            "出発情報はどこで確認できますか。"
+          ],
+          [
+            "駅員",
+            "In der App und auf den Anzeigen am Bahnhof.",
+            "アプリと駅の案内表示です。"
+          ],
+          [
+            "自分",
+            "Vielen Dank für Ihre Auskunft.",
+            "ご案内ありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "travel-german-phrases--会話例2-チェックイン前に荷物を預ける": {
+    "thumbnail": "/assets/images/learn-german/conversation-hotel-luggage.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "自分",
+        "Bekommen wir eine Nummer für unser Gepäck?",
+        "荷物の番号を受け取れますか。"
+      ],
+      [
+        "ホテル受付",
+        "Ja, hier ist Ihr Gepäckschein.",
+        "はい、こちらがお荷物の控えです。"
+      ],
+      [
+        "自分",
+        "Bis wann ist die Rezeption besetzt?",
+        "フロントは何時まで人がいますか。"
+      ],
+      [
+        "ホテル受付",
+        "Heute bis spät am Abend.",
+        "今日は夜遅くまでです。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "到着前後の荷物預かりを相談する",
+        "turns": [
+          [
+            "自分",
+            "Guten Morgen. Wir sind etwas früher angekommen.",
+            "おはようございます。予定より少し早く到着しました。"
+          ],
+          [
+            "ホテル受付",
+            "Haben Sie eine Reservierung?",
+            "ご予約はありますか。"
+          ],
+          [
+            "自分",
+            "Ja, auf den Namen Tanaka.",
+            "はい、田中です。"
+          ],
+          [
+            "ホテル受付",
+            "Ihr Zimmer ist noch nicht verfügbar.",
+            "お部屋はまだご利用いただけません。"
+          ],
+          [
+            "自分",
+            "Können wir unsere zwei Koffer hier lassen?",
+            "スーツケース2つを預けられますか。"
+          ],
+          [
+            "ホテル受付",
+            "Ja, wir haben einen Raum für Gepäck.",
+            "はい、荷物預かり室があります。"
+          ],
+          [
+            "自分",
+            "Ab wann können wir einchecken?",
+            "何時からチェックインできますか。"
+          ],
+          [
+            "ホテル受付",
+            "Ab fünfzehn Uhr.",
+            "15時からです。"
+          ],
+          [
+            "自分",
+            "Gut, wir gehen erst in die Stadt.",
+            "分かりました。先に街へ行きます。"
+          ],
+          [
+            "ホテル受付",
+            "Ich gebe Ihnen einen Beleg für Ihre Koffer.",
+            "スーツケースの控えをお渡しします。"
+          ],
+          [
+            "自分",
+            "Vielen Dank. Bis später!",
+            "ありがとうございます。また後ほど！"
+          ]
+        ]
+      },
+      {
+        "title": "荷物の受け取り方を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich habe heute Morgen mein Gepäck hier abgegeben.",
+            "こんにちは。今朝こちらに荷物を預けました。"
+          ],
+          [
+            "ホテル受付",
+            "Haben Sie den Gepäckschein dabei?",
+            "荷物の控えをお持ちですか。"
+          ],
+          [
+            "自分",
+            "Ja, hier ist er.",
+            "はい、こちらです。"
+          ],
+          [
+            "ホテル受付",
+            "Danke. Waren es zwei Gepäckstücke?",
+            "ありがとうございます。荷物は2個でしたか。"
+          ],
+          [
+            "自分",
+            "Genau, ein Koffer und eine Tasche.",
+            "そのとおりです。スーツケースとバッグです。"
+          ],
+          [
+            "ホテル受付",
+            "Ich hole sie für Sie.",
+            "お持ちします。"
+          ],
+          [
+            "自分",
+            "Ist mein Zimmer inzwischen fertig?",
+            "その間に部屋は準備できましたか。"
+          ],
+          [
+            "ホテル受付",
+            "Ja, Sie können jetzt einchecken.",
+            "はい、今チェックインできます。"
+          ],
+          [
+            "自分",
+            "Muss ich noch ein Formular ausfüllen?",
+            "他に記入する用紙はありますか。"
+          ],
+          [
+            "ホテル受付",
+            "Wir gehen das beim Check-in gemeinsam durch.",
+            "チェックインの際に一緒に確認します。"
+          ],
+          [
+            "自分",
+            "Vielen Dank für Ihre Hilfe.",
+            "ご対応ありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "travel-german-phrases--会話例3-観光案内所でツアーの空きと集合場所を確認する": {
+    "thumbnail": "/assets/images/learn-german/conversation-tourist-information.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "観光案内所",
+        "Ja, hier. Der Eingang ist direkt neben dem Museum.",
+        "はい、こちらです。入口は博物館の隣です。"
+      ],
+      [
+        "自分",
+        "Wie früh sollten wir dort sein?",
+        "何分前に到着すればよいですか。"
+      ],
+      [
+        "観光案内所",
+        "Am besten zehn Minuten vor Beginn.",
+        "開始の10分前がよいです。"
+      ],
+      [
+        "自分",
+        "Danke. Dann buchen wir zwei Plätze.",
+        "ありがとうございます。では2名分予約します。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "ツアーの予約と料金を確認する",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Bieten Sie heute eine Stadtführung an?",
+            "こんにちは。今日は街歩きツアーがありますか。"
+          ],
+          [
+            "観光案内所",
+            "Ja, am Nachmittag gibt es noch eine Führung.",
+            "はい、午後にまだツアーがあります。"
+          ],
+          [
+            "自分",
+            "Wie lange dauert die Führung?",
+            "ツアーは何時間ですか。"
+          ],
+          [
+            "観光案内所",
+            "Ungefähr neunzig Minuten.",
+            "約90分です。"
+          ],
+          [
+            "自分",
+            "Gibt es eine Führung auf Englisch?",
+            "英語のツアーはありますか。"
+          ],
+          [
+            "観光案内所",
+            "Ich prüfe unser heutiges Angebot.",
+            "本日のプログラムを確認します。"
+          ],
+          [
+            "自分",
+            "Was kostet die Teilnahme für zwei Erwachsene?",
+            "大人2人の参加費はいくらですか。"
+          ],
+          [
+            "観光案内所",
+            "Hier ist die Übersicht mit den Preisen.",
+            "こちらが料金一覧です。"
+          ],
+          [
+            "自分",
+            "Können wir direkt bei Ihnen buchen?",
+            "こちらで直接予約できますか。"
+          ],
+          [
+            "観光案内所",
+            "Ja, wenn noch Plätze frei sind.",
+            "はい、空きがあれば可能です。"
+          ],
+          [
+            "自分",
+            "Gut, bitte prüfen Sie das für uns.",
+            "分かりました。確認をお願いします。"
+          ]
+        ]
+      },
+      {
+        "title": "集合場所と出発時間を聞く",
+        "turns": [
+          [
+            "自分",
+            "Entschuldigung, ich habe eine Führung für heute gebucht.",
+            "すみません、今日のツアーを予約しました。"
+          ],
+          [
+            "観光案内所",
+            "Welche Uhrzeit steht auf Ihrer Bestätigung?",
+            "確認書に何時とありますか。"
+          ],
+          [
+            "自分",
+            "Vierzehn Uhr. Wo ist der Treffpunkt?",
+            "14時です。集合場所はどこですか。"
+          ],
+          [
+            "観光案内所",
+            "Auf dem Platz vor dem Rathaus.",
+            "市庁舎の前の広場です。"
+          ],
+          [
+            "自分",
+            "Ist das weit von hier entfernt?",
+            "ここから遠いですか。"
+          ],
+          [
+            "観光案内所",
+            "Zu Fuß etwa fünf Minuten.",
+            "徒歩で約5分です。"
+          ],
+          [
+            "自分",
+            "Können Sie mir den Weg auf dieser Karte zeigen?",
+            "この地図で道を教えていただけますか。"
+          ],
+          [
+            "観光案内所",
+            "Natürlich. Gehen Sie hier geradeaus.",
+            "もちろんです。ここを直進してください。"
+          ],
+          [
+            "自分",
+            "Woran erkenne ich die Reiseleitung?",
+            "ガイドさんはどう見分けられますか。"
+          ],
+          [
+            "観光案内所",
+            "Sie hält ein Schild mit dem Namen der Führung.",
+            "ツアー名の書かれた看板を持っています。"
+          ],
+          [
+            "自分",
+            "Vielen Dank für die genaue Erklärung.",
+            "詳しくご説明いただきありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "auslaenderbehoerde-residence-phrases--実践会話-申請の受領と審査状況を確認する": {
+    "thumbnail": "/assets/images/learn-german/auslaenderbehoerde-residence-phrases-scene-20261202.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "窓口職員",
+        "Ich prüfe, welche Bestätigung wir Ihnen geben können.",
+        "どの確認書をご用意できるか確認します。"
+      ],
+      [
+        "申請者",
+        "An wen kann ich mich bei weiteren Fragen wenden?",
+        "追加の質問は誰に問い合わせればよいですか。"
+      ],
+      [
+        "窓口職員",
+        "Bitte nutzen Sie die Kontaktdaten in unserer Rückmeldung.",
+        "返答に記載する連絡先をご利用ください。"
+      ],
+      [
+        "申請者",
+        "Vielen Dank für Ihre Auskunft.",
+        "ご案内ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "申請書類の到着状況を聞く",
+        "turns": [
+          [
+            "申請者",
+            "Guten Tag. Ich habe vor einigen Wochen einen Antrag eingereicht.",
+            "こんにちは。数週間前に申請を提出しました。"
+          ],
+          [
+            "窓口職員",
+            "Um welchen Antrag geht es?",
+            "どの申請ですか。"
+          ],
+          [
+            "申請者",
+            "Um die Verlängerung meines Aufenthaltstitels.",
+            "滞在許可の更新です。"
+          ],
+          [
+            "窓口職員",
+            "Können Sie mir das Aktenzeichen nennen?",
+            "案件番号を教えていただけますか。"
+          ],
+          [
+            "申請者",
+            "Ja, ich habe es in Ihrer letzten Nachricht gefunden.",
+            "はい、前回の連絡に記載されていました。"
+          ],
+          [
+            "窓口職員",
+            "Ich prüfe den Vorgang.",
+            "手続き状況を確認します。"
+          ],
+          [
+            "申請者",
+            "Sind meine Unterlagen vollständig eingegangen?",
+            "私の書類はすべて届いていますか。"
+          ],
+          [
+            "窓口職員",
+            "Ich sehe nach, ob uns alle bisher angeforderten Dokumente vorliegen.",
+            "これまでに依頼した書類がすべて届いているか確認します。"
+          ],
+          [
+            "申請者",
+            "Kann ich eine schriftliche Rückmeldung erhalten?",
+            "書面で返答をいただけますか。"
+          ],
+          [
+            "窓口職員",
+            "Wir teilen Ihnen die Informationen über den vereinbarten Kontaktweg mit.",
+            "合意した連絡方法で情報をお知らせします。"
+          ],
+          [
+            "申請者",
+            "Gut, vielen Dank.",
+            "分かりました。ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "追加提出の方法を確認する",
+        "turns": [
+          [
+            "申請者",
+            "Guten Tag. Ich habe eine Nachricht zu meinem Antrag erhalten.",
+            "こんにちは。申請について連絡を受け取りました。"
+          ],
+          [
+            "窓口職員",
+            "Was steht in der Nachricht?",
+            "連絡には何と書いてありますか。"
+          ],
+          [
+            "申請者",
+            "Ich soll weitere Unterlagen einreichen.",
+            "追加書類を提出するよう記載されています。"
+          ],
+          [
+            "窓口職員",
+            "Welche Unterlagen wurden angefordert?",
+            "どの書類を求められましたか。"
+          ],
+          [
+            "申請者",
+            "Ein aktueller Nachweis. Brauche ich das Original oder eine Kopie?",
+            "最新の証明書です。原本かコピーのどちらが必要ですか。"
+          ],
+          [
+            "窓口職員",
+            "Ich prüfe die Anforderung in Ihrem Vorgang.",
+            "あなたの手続きの要件を確認します。"
+          ],
+          [
+            "申請者",
+            "Gibt es eine Frist für die Nachreichung?",
+            "追加提出の期限はありますか。"
+          ],
+          [
+            "窓口職員",
+            "Ich teile Ihnen mit, welche Frist für Ihren Fall gilt.",
+            "あなたの場合の期限をお知らせします。"
+          ],
+          [
+            "申請者",
+            "Über welchen Weg soll ich die Unterlagen einreichen?",
+            "どの方法で書類を提出すればよいですか。"
+          ],
+          [
+            "窓口職員",
+            "Sie erhalten die Angaben zum vorgesehenen Übermittlungsweg.",
+            "指定の提出方法をご案内します。"
+          ],
+          [
+            "申請者",
+            "Vielen Dank. Ich bereite die Unterlagen vor.",
+            "ありがとうございます。書類を準備します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "pharmacy-prescription-phrases--会話例-e-rezeptの薬が在庫切れ": {
+    "thumbnail": "/assets/images/learn-german/pharmacy-prescription-phrases-scene-20261202.webp",
+    "insertAt": 8,
+    "extension": [
+      [
+        "患者",
+        "Können Sie mir die Einnahmehinweise bitte auch schriftlich geben?",
+        "服用方法を書面でもいただけますか。"
+      ],
+      [
+        "薬剤師",
+        "Ja, wir gehen die Hinweise mit Ihnen durch.",
+        "はい、服用時の注意点を一緒に確認しましょう。"
+      ],
+      [
+        "患者",
+        "Muss ich morgen die Karte erneut mitbringen?",
+        "明日もう一度保険証を持ってきますか。"
+      ],
+      [
+        "薬剤師",
+        "Ich sage Ihnen, was Sie bei der Abholung brauchen.",
+        "受け取り時に必要なものをお伝えします。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "薬の取り寄せをお願いする",
+        "turns": [
+          [
+            "患者",
+            "Guten Tag. Ist das Medikament auf meinem Rezept verfügbar?",
+            "こんにちは。処方箋にある薬は在庫がありますか。"
+          ],
+          [
+            "薬剤師",
+            "Ich prüfe den Bestand.",
+            "在庫を確認します。"
+          ],
+          [
+            "患者",
+            "Danke, ich kann es auch morgen abholen.",
+            "ありがとうございます。明日取りに来ることもできます。"
+          ],
+          [
+            "薬剤師",
+            "Wir haben es derzeit leider nicht auf Lager.",
+            "残念ながら現在、在庫がありません。"
+          ],
+          [
+            "患者",
+            "Können Sie es für mich bestellen?",
+            "取り寄せていただけますか。"
+          ],
+          [
+            "薬剤師",
+            "Ich prüfe, wann es lieferbar ist.",
+            "いつ入荷できるか確認します。"
+          ],
+          [
+            "患者",
+            "Kann ich eine Nachricht bekommen, wenn es da ist?",
+            "入荷したら連絡をいただけますか。"
+          ],
+          [
+            "薬剤師",
+            "Ja, wir können Ihre Kontaktdaten aufnehmen.",
+            "はい、連絡先を登録できます。"
+          ],
+          [
+            "患者",
+            "Was muss ich bei der Abholung mitbringen?",
+            "受け取り時は何を持参しましょうか。"
+          ],
+          [
+            "薬剤師",
+            "Ich gebe Ihnen die Informationen zur Abholung.",
+            "受け取りについての情報をお渡しします。"
+          ],
+          [
+            "患者",
+            "Danke. Darf ich morgen vorher anrufen?",
+            "ありがとうございます。明日事前に電話してもよいですか。"
+          ],
+          [
+            "薬剤師",
+            "Ja, natürlich.",
+            "はい、もちろんです。"
+          ]
+        ]
+      },
+      {
+        "title": "受け取り時の確認事項を聞く",
+        "turns": [
+          [
+            "患者",
+            "Guten Tag. Ich komme, um mein bestelltes Medikament abzuholen.",
+            "こんにちは。注文した薬を受け取りに来ました。"
+          ],
+          [
+            "薬剤師",
+            "Auf welchen Namen wurde es bestellt?",
+            "どのお名前で注文しましたか。"
+          ],
+          [
+            "患者",
+            "Auf den Namen Sato.",
+            "佐藤です。"
+          ],
+          [
+            "薬剤師",
+            "Ich schaue nach. Einen Moment, bitte.",
+            "確認します。少々お待ちください。"
+          ],
+          [
+            "患者",
+            "Könnten Sie mir die Packung und die Hinweise erklären?",
+            "箱と注意事項について説明していただけますか。"
+          ],
+          [
+            "薬剤師",
+            "Gerne. Wir besprechen die verordneten Angaben gemeinsam.",
+            "もちろんです。処方された内容を一緒に確認します。"
+          ],
+          [
+            "患者",
+            "Kann ich die Hinweise auch schriftlich lesen?",
+            "注意事項を書面でも読めますか。"
+          ],
+          [
+            "薬剤師",
+            "Hier sind die Informationen zu diesem Medikament.",
+            "こちらがこの薬に関する情報です。"
+          ],
+          [
+            "患者",
+            "Was kann ich tun, wenn ich später eine Frage habe?",
+            "後から質問がある場合はどうすればよいですか。"
+          ],
+          [
+            "薬剤師",
+            "Wenden Sie sich gern an uns oder Ihre behandelnde Praxis.",
+            "当薬局かかかりつけの診療所にご相談ください。"
+          ],
+          [
+            "患者",
+            "Danke für die Beratung.",
+            "ご案内ありがとうございます。"
+          ],
+          [
+            "薬剤師",
+            "Sehr gern. Alles Gute.",
+            "どういたしまして。お大事に。"
+          ]
+        ]
+      }
+    ]
+  },
+  "utilities-internet-contract-phrases--実践会話-インターネット障害をサポートへ連絡する": {
+    "thumbnail": "/assets/images/learn-german/utilities-internet-contract-phrases-scene-20261202.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "サポート担当者",
+        "Wir informieren Sie über den vereinbarten Kontaktweg.",
+        "合意した連絡方法でお知らせします。"
+      ],
+      [
+        "自分",
+        "Kann ich den Status auch online einsehen?",
+        "状況をオンラインでも確認できますか。"
+      ],
+      [
+        "サポート担当者",
+        "Ich zeige Ihnen, wo Sie die Meldung finden.",
+        "障害情報の場所をご案内します。"
+      ],
+      [
+        "自分",
+        "Danke für Ihre Hilfe.",
+        "ご対応ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "障害の状況を伝える",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Meine Internetverbindung bricht ständig ab.",
+            "こんにちは。インターネット接続がたびたび切れます。"
+          ],
+          [
+            "サポート担当者",
+            "Seit wann tritt das Problem auf?",
+            "いつから問題が起きていますか。"
+          ],
+          [
+            "自分",
+            "Seit dem Wochenende. Es passiert mehrmals am Tag.",
+            "週末からです。一日に何度も起きます。"
+          ],
+          [
+            "サポート担当者",
+            "Sind alle Geräte betroffen?",
+            "すべての端末で起きますか。"
+          ],
+          [
+            "自分",
+            "Ja, sowohl mein Laptop als auch mein Handy.",
+            "はい、パソコンもスマートフォンもです。"
+          ],
+          [
+            "サポート担当者",
+            "Ich prüfe Ihre Störungsmeldung.",
+            "障害情報を確認します。"
+          ],
+          [
+            "自分",
+            "Können Sie mir eine Vorgangsnummer geben?",
+            "受付番号を教えていただけますか。"
+          ],
+          [
+            "サポート担当者",
+            "Ich nehme die Meldung auf und gebe Ihnen eine Nummer.",
+            "障害を登録して番号をお伝えします。"
+          ],
+          [
+            "自分",
+            "Wie kann ich den Stand später prüfen?",
+            "後から状況をどう確認できますか。"
+          ],
+          [
+            "サポート担当者",
+            "Wir erklären Ihnen den Kontaktweg für Rückfragen.",
+            "問い合わせの連絡方法をご説明します。"
+          ],
+          [
+            "自分",
+            "Vielen Dank.",
+            "ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "訪問修理の予約を取る",
+        "turns": [
+          [
+            "自分",
+            "Guten Tag. Ich rufe wegen meiner Internetstörung an.",
+            "こんにちは。インターネット障害について電話しています。"
+          ],
+          [
+            "サポート担当者",
+            "Haben Sie die Störungsnummer zur Hand?",
+            "障害受付番号はお手元にありますか。"
+          ],
+          [
+            "自分",
+            "Ja, ich habe die Bestätigung geöffnet.",
+            "はい、確認通知を開いています。"
+          ],
+          [
+            "サポート担当者",
+            "Für Ihren Anschluss ist ein Technikertermin vorgesehen.",
+            "お客様の回線には技術者の訪問が予定されています。"
+          ],
+          [
+            "自分",
+            "Wann kann ein Techniker kommen?",
+            "技術者はいつ来られますか。"
+          ],
+          [
+            "サポート担当者",
+            "Wir können einen Termin am Donnerstag anbieten.",
+            "木曜に予約をご案内できます。"
+          ],
+          [
+            "自分",
+            "Um welche Uhrzeit ungefähr?",
+            "だいたい何時ですか。"
+          ],
+          [
+            "サポート担当者",
+            "Zwischen acht und zwölf Uhr.",
+            "8時から12時の間です。"
+          ],
+          [
+            "自分",
+            "Gut. Muss ich für den Besuch etwas vorbereiten?",
+            "大丈夫です。訪問に備えて何か準備する必要がありますか。"
+          ],
+          [
+            "サポート担当者",
+            "Ich sende Ihnen die Informationen zum Termin.",
+            "訪問予約についての情報をお送りします。"
+          ],
+          [
+            "自分",
+            "Danke. Ich warte auf die Bestätigung.",
+            "ありがとうございます。確認をお待ちしています。"
+          ]
+        ]
+      }
+    ]
+  },
+  "cafe-restaurant-phrases--会話例1-カウンターで注文する": {
+    "thumbnail": "/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp",
+    "insertAt": 7,
+    "extension": [
+      [
+        "客",
+        "Danke. Bekomme ich bitte auch ein Glas Wasser?",
+        "ありがとうございます。水も1杯いただけますか。"
+      ],
+      [
+        "店員",
+        "Gerne. Möchten Sie sonst noch etwas?",
+        "もちろんです。他にご注文はありますか。"
+      ],
+      [
+        "客",
+        "Nein, das ist alles. Vielen Dank.",
+        "いいえ、以上です。ありがとうございます。"
+      ],
+      [
+        "店員",
+        "Sehr gern. Einen schönen Tag!",
+        "喜んで。よい一日を！"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "ミルクの種類と注文を伝える",
+        "turns": [
+          [
+            "店員",
+            "Hallo! Was darf es sein?",
+            "こんにちは！何になさいますか。"
+          ],
+          [
+            "客",
+            "Einen Milchkaffee, bitte. Gibt es Hafermilch?",
+            "ミルクコーヒーを1杯お願いします。オーツミルクはありますか。"
+          ],
+          [
+            "店員",
+            "Ja, die haben wir.",
+            "はい、ご用意しています。"
+          ],
+          [
+            "客",
+            "Dann bitte mit Hafermilch.",
+            "ではオーツミルクでお願いします。"
+          ],
+          [
+            "店員",
+            "Möchten Sie noch etwas dazu essen?",
+            "何か一緒に召し上がりますか。"
+          ],
+          [
+            "客",
+            "Ein Stück Käsekuchen, bitte.",
+            "チーズケーキを1切れお願いします。"
+          ],
+          [
+            "店員",
+            "Zum Mitnehmen oder hier?",
+            "持ち帰りですか、店内ですか。"
+          ],
+          [
+            "客",
+            "Hier, bitte. Wie viel kostet das zusammen?",
+            "店内でお願いします。合計いくらですか。"
+          ],
+          [
+            "店員",
+            "Sieben Euro achtzig.",
+            "7ユーロ80セントです。"
+          ],
+          [
+            "客",
+            "Mit Karte, bitte.",
+            "カードでお願いします。"
+          ],
+          [
+            "店員",
+            "Vielen Dank. Ihre Bestellung kommt gleich.",
+            "ありがとうございます。すぐにご注文をご用意します。"
+          ]
+        ]
+      },
+      {
+        "title": "持ち帰りを注文する",
+        "turns": [
+          [
+            "店員",
+            "Guten Morgen. Was möchten Sie?",
+            "おはようございます。何にしますか。"
+          ],
+          [
+            "客",
+            "Zwei Cappuccinos zum Mitnehmen, bitte.",
+            "カプチーノ2杯を持ち帰りでお願いします。"
+          ],
+          [
+            "店員",
+            "Klein oder groß?",
+            "小さいサイズですか、大きいサイズですか。"
+          ],
+          [
+            "客",
+            "Einmal klein und einmal groß.",
+            "小を1つ、大を1つです。"
+          ],
+          [
+            "店員",
+            "Möchten Sie Zucker dazu?",
+            "砂糖は必要ですか。"
+          ],
+          [
+            "客",
+            "Nein, danke. Können Sie mir auch zwei Servietten geben?",
+            "いいえ、結構です。ナプキンも2枚いただけますか。"
+          ],
+          [
+            "店員",
+            "Natürlich. Sonst noch etwas?",
+            "もちろんです。他には？"
+          ],
+          [
+            "客",
+            "Ein Croissant, bitte.",
+            "クロワッサンを1つお願いします。"
+          ],
+          [
+            "店員",
+            "Gut, das macht zusammen neun Euro.",
+            "承知しました。合計9ユーロです。"
+          ],
+          [
+            "客",
+            "Hier bitte. Stimmt so.",
+            "どうぞ。お釣りは結構です。"
+          ],
+          [
+            "店員",
+            "Vielen Dank und einen schönen Tag!",
+            "ありがとうございます。よい一日を！"
+          ]
+        ]
+      }
+    ]
+  },
+  "cafe-restaurant-phrases--会話例2-2人で別々に払う": {
+    "thumbnail": "/assets/images/learn-german/conversation-separate-bills.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "客",
+        "Mein Freund hatte den Kaffee und den Schokoladenkuchen.",
+        "友人はコーヒーとチョコレートケーキです。"
+      ],
+      [
+        "店員",
+        "Dann sind es für ihn acht Euro fünfzig.",
+        "では友人の分は8ユーロ50セントです。"
+      ],
+      [
+        "客",
+        "Vielen Dank. Einen schönen Tag noch!",
+        "ありがとうございます。よい一日を！"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "別会計で注文内容を確認する",
+        "turns": [
+          [
+            "客",
+            "Entschuldigung, könnten wir bitte die Rechnung bekommen?",
+            "すみません、お会計をお願いできますか。"
+          ],
+          [
+            "店員",
+            "Möchten Sie zusammen bezahlen?",
+            "一緒にお支払いしますか。"
+          ],
+          [
+            "客",
+            "Nein, getrennt, bitte.",
+            "いいえ、別々でお願いします。"
+          ],
+          [
+            "店員",
+            "Was hatten Sie?",
+            "何を召し上がりましたか。"
+          ],
+          [
+            "客",
+            "Ich hatte die Suppe und eine Apfelschorle.",
+            "私はスープとりんごジュースの炭酸割りです。"
+          ],
+          [
+            "店員",
+            "Für Sie sind es zwölf Euro.",
+            "お客様の分は12ユーロです。"
+          ],
+          [
+            "客",
+            "Kann ich bitte mit Karte zahlen?",
+            "カードで払えますか。"
+          ],
+          [
+            "店員",
+            "Ja, gerne. Hier ist das Gerät.",
+            "はい、どうぞ。端末はこちらです。"
+          ],
+          [
+            "客",
+            "Danke. Könnten wir die Belege getrennt bekommen?",
+            "ありがとうございます。レシートも別々にいただけますか。"
+          ]
+        ]
+      },
+      {
+        "title": "カードと現金で別々に払う",
+        "turns": [
+          [
+            "客",
+            "Wir würden gerne bezahlen, und zwar getrennt.",
+            "別々に会計をお願いします。"
+          ],
+          [
+            "店員",
+            "Gerne. Welche Bestellung gehört Ihnen?",
+            "承知しました。どの注文がお客様のものですか。"
+          ],
+          [
+            "客",
+            "Der Cappuccino und das Sandwich.",
+            "カプチーノとサンドイッチです。"
+          ],
+          [
+            "店員",
+            "Das sind neun Euro fünfzig.",
+            "9ユーロ50セントです。"
+          ],
+          [
+            "客",
+            "Mit Karte, bitte. Die andere Person bezahlt bar.",
+            "カードでお願いします。もう一人は現金で支払います。"
+          ],
+          [
+            "店員",
+            "Kein Problem. Hatten Sie beide noch Wasser bestellt?",
+            "大丈夫です。お二人とも水も注文しましたか。"
+          ],
+          [
+            "客",
+            "Ja, teilen Sie das Wasser bitte auf beide Rechnungen auf.",
+            "はい、水は両方の会計に分けてください。"
+          ],
+          [
+            "店員",
+            "Gut, ich rechne es noch einmal aus.",
+            "承知しました。もう一度計算します。"
+          ],
+          [
+            "客",
+            "Vielen Dank für Ihre Mühe.",
+            "お手数おかけしました。ありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  }
+}

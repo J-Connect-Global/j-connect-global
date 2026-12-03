@@ -2,6 +2,7 @@ name: Validate content
 
 on:
   push:
+    branches-ignore: [german-audio-store]
   pull_request:
   workflow_dispatch:
 
@@ -37,6 +38,9 @@ jobs:
 
       - name: Check generated files are committed
         run: git diff --exit-code
+
+      - name: Verify partial German audio retries
+        run: python3 scripts/test-german-audio-retries.py
 
       - name: Run deterministic validation contract
         run: npm run validate

@@ -1,0 +1,144 @@
+{
+  "run": 46999236024,
+  "artifact": 15686230953,
+  "artifact_sha256": "4426dc4c196605bc0f9c901f4e4064da41b4c15af75886b7524601c06d8f556c",
+  "source_main": "d7e42b9e7fbaace507897eaef5cc020e651b3315",
+  "pages": [
+    {
+      "key": "community",
+      "draft_sha256": "20fd6754588b417838331134b489c6a2a58b32590c925f45129d2775ca95b2e9",
+      "passages": 162,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reviewed all 162 static passages including the seven previously reviewed post-card titles, prices, excerpts and accessibility labels, safety guidance and FAQ. The original catalogue download was unavailable (503), so the current rendered inventory and reviewed per-post catalogues were used directly. Locale-specific display labels, filters, saved-state, count, loading/cache/error messages and mobile filter toggle use the same underlying values and storage keys. English search covers both reviewed translations and original text. Public detail links are paired by ID and snapshot match; new or changed posts preserve user text and fall back to the existing lookup. English legacy query/hash links resolve to the standalone detail instead of mounting the untranslated Japanese modal. The separate post lookup/form and messaging UI remain pending."
+    },
+    {
+      "key": "community/contact/complete",
+      "draft_sha256": "4094e2ec499cceed4089614db6d7ddf17f54780fe97d31c1d703a0b30d3271b3",
+      "passages": 6,
+      "status": "reviewed",
+      "notes": "Existing reviewed translation retained. Dynamic post return uses the corresponding English public detail when reviewed and published; unreviewed IDs retain the Japanese lookup."
+    },
+    {
+      "key": "events/columns/barbara-branches-germany",
+      "draft_sha256": "6099ad4a2c7f611e7af0b6744638adbe98cd658cc7ebc9bf87617f9a90743895",
+      "passages": 83,
+      "status": "reviewed",
+      "notes": "Compared every passage with the current Japanese route. Corrected cherry, forsythia, flowering quince, St Barbara’s branch terminology, Rhineland Weckmann and attributions. Preserved dates, legend qualification, photo licence and AI image credits."
+    },
+    {
+      "key": "events/columns/christmas-eve-in-germany",
+      "draft_sha256": "e8cdf0d7343f126d6ddb0a57d9632644fddd4ac7604a159b8e4f6850123b8f72",
+      "passages": 83,
+      "status": "reviewed",
+      "notes": "Compared every passage with the current Japanese article. Corrected gift-giving etiquette, sentence fragments around the German phrases, untranslated greeting labels, Rhineland church name and dining terminology. Rechecked Düsseldorf market special hours and NRW shop opening law on 2026-12-03. Preserved original verification dates, price qualification and image credits."
+    },
+    {
+      "key": "events/columns/christmas-market-food-guide",
+      "draft_sha256": "aacabf1f2eba9fa55d159cd8429e2f0d418e46bdff0658197f8f897d76176963",
+      "passages": 109,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/columns/three-kings-day-sternsinger",
+      "draft_sha256": "1e12d8192072f9ceba4b31a6d07de38efe9117974e6e606af7c1afac35965b11",
+      "passages": 112,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/frankfurt-christmas-market-2026-guide",
+      "draft_sha256": "f49a72e7d3d784b2661eb67df4085fa24b78771851c63ebed6edae042c87cd65",
+      "passages": 115,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/germany-opera-ballet-classical-guide",
+      "draft_sha256": "595872ae2021713c682517c6d82a283f2526c783fe6636fde3cca57502564aa6",
+      "passages": 201,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/news/health-insurance-zusatzbeitrag-2027",
+      "draft_sha256": "d4cd3038f58e67a54d785309a7d5e016770804d10d37f789874c9b4263b820bf",
+      "passages": 205,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/news/pflegeversicherung-reform-2027",
+      "draft_sha256": "b5cc1c080701248e89ad7dd0239bf58c7ab1cc2900499f1e230e2161efc99ae3",
+      "passages": 128,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/tag-des-offenen-denkmals-2026-guide",
+      "draft_sha256": "8b5be45d40d82f6899037782d9cfeb6c0a3ceea6ae1c8a6a9ba47e1012bdf157",
+      "passages": 67,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reviewed each passage against the current Japanese article and rendered inventory. Corrected the event name, singular date, official German theme, self-guided versus free admission distinction, Rhine spelling and image disclaimers. The 2026 event has already taken place.",
+      "official_sources_checked": ["https://www.denkmalschutz.de/denkmale-erleben/tag-des-offenen-denkmals/tag-des-offenen-denkmals-2026.html", "https://www.denkmalschutz.de/pressemitteilung/netzwerke-denkmale-infrastruktur.html"]
+    },
+    {
+      "key": "learn-german",
+      "draft_sha256": "6a7309bea64201484c8f3b1a31cf6420363e88bf31c7f3c4ddd1b453d7ec4b45",
+      "passages": 334,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/doctor-appointment-germany",
+      "draft_sha256": "43d0f24ea886e64dc4feb8d7c10b4c14e6452838ef63eb4e69ba820bae9c10ba",
+      "passages": 130,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/georgia-travel-guide",
+      "draft_sha256": "8c4504de94aef8e31e5d6f49d34d8bd8c4a5f7ac7b2051fe31933b2c4586eaf6",
+      "passages": 263,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/germany-import-fees-japan-packages-2026",
+      "draft_sha256": "cba81fa5aea85e27affcd55eeaa5ace274ff740f96606c604fd2e77478cd119b",
+      "passages": 132,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/grundsicherung-buergergeld-germany-2026",
+      "draft_sha256": "65d1c62fa54949e1a40801ac8e41e56ea925b9ca1900e4afa0e1b096f537e36d",
+      "passages": 157,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/income-tax-prepayment-germany",
+      "draft_sha256": "fc1461b1d6b136d1093c28462a6c5d5cbeed63a332f885bbd9cd17268735aa9c",
+      "passages": 129,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/kindergeld-auszahlungstermine-2027",
+      "draft_sha256": "d09be89f604a6200deae1c25ff4d188d6106036e5086b590224b1fe4f8ff6063",
+      "passages": 128,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/routes/work",
+      "draft_sha256": "84f58806669f0ab6afbbe2e29c06fe196714744c691fc282101d7c72085ae703",
+      "passages": 25,
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536"
+    }
+  ]
+}

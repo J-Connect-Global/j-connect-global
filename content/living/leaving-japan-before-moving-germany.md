@@ -7,7 +7,7 @@ summary: "日本からドイツへ1年以上引っ越すときは、出国の14�
 status: "published"
 published: true
 published_at: "2026-11-06"
-updated_at: "2026-11-06"
+updated_at: "2026-12-03"
 last_verified: "2026-11-06"
 next_review: "2027-05-01"
 canonical_url: "/germany/ja/living/leaving-japan-before-moving-germany/"
@@ -24,6 +24,8 @@ official_sources:
     url: "https://www.kojinbango-card.go.jp/faq_other9/"
   - title: "滞在令第41条：日本国籍者のビザなし入国と国内での申請"
     url: "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+  - title: "在日ドイツ公館：チャンスカード"
+    url: "https://japan.diplo.de/ja-ja/service/2661392-2661392"
   - title: "連邦住民登録法第17条：入居後2週間以内の住民登録"
     url: "https://www.gesetze-im-internet.de/bmg/__17.html"
 ---
@@ -65,7 +67,7 @@ official_sources:
 
 ### ドイツの滞在許可を確認する
 
-日本国籍の人は、ビザなしでドイツに入国し、入国から90日以内にドイツ国内で滞在許可を申請できます（滞在令第41条）。ただし、企業内転勤のICTカードやチャンスカードのように、日本でビザを取る必要があるものもあります。自分の目的に合った滞在許可と、日本で用意する書類（卒業証明書や在職証明書の英訳など）を確認しましょう。[ドイツのビザ・滞在許可の種類](/germany/ja/living/germany-visa-types-japanese/)で比べられます。
+日本国籍の人は、原則としてビザなしでドイツに入国し、入国から90日以内にドイツ国内で滞在許可を申請できます（滞在令第41条）。ただし、企業内転勤のICTカードは渡独前のビザ申請が必要です。チャンスカードは要件を満たす日本国籍の人であれば入国後に申請できます。ビザなし入国だけで就労できるわけではありません。自分の目的に合った滞在許可と、日本で用意する書類（卒業証明書や在職証明書の英訳など）を確認しましょう。[ドイツのビザ・滞在許可の種類](/germany/ja/living/germany-visa-types-japanese/)で比べられます。
 
 ### パスポートの有効期限
 
@@ -193,6 +195,7 @@ official_sources:
 - [日本学生支援機構：海外留学の前にする役所の手続き](https://ryugaku.jasso.go.jp/oversea_info/basic/simulation/yakusyo.html)
 - [マイナンバーカード総合サイト：国外転出をする場合の手続き](https://www.kojinbango-card.go.jp/faq_other9/)
 - [滞在令第41条：日本国籍者のビザなし入国と国内での申請](https://www.gesetze-im-internet.de/aufenthv/__41.html)
+- [在日ドイツ公館：チャンスカード](https://japan.diplo.de/ja-ja/service/2661392-2661392)
 - [連邦住民登録法第17条：入居後2週間以内の住民登録](https://www.gesetze-im-internet.de/bmg/__17.html)
 
-**参照日：2026年11月6日。** 日本の手続きは、市区町村や勤め先によって異なります。この記事は一般的な情報で、個別の助言ではありません。具体的な扱いは、市区町村の窓口、年金事務所、税務署、勤め先の人事担当に確認してください。
+**参照日：2026年11月6日。滞在許可などの手続きの要件は2026年12月3日に再確認。** 日本の手続きは、市区町村や勤め先によって異なります。この記事は一般的な情報で、個別の助言ではありません。具体的な扱いは、市区町村の窓口、年金事務所、税務署、勤め先の人事担当に確認してください。

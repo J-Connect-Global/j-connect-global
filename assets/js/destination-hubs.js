@@ -64,7 +64,9 @@
     const visible = new Set(matches);
     cards.forEach(card => { card.hidden = !visible.has(card); });
     document.querySelector('[data-destination-empty]').hidden = matches.length > 0;
-    document.querySelector('[data-destination-count]').textContent = matches.length + '件';
+    document.querySelector('[data-destination-count]').textContent = document.documentElement.lang === 'en'
+      ? `${matches.length} ${matches.length === 1 ? 'result' : 'results'}`
+      : matches.length + '件';
     mode = window.JConnectListViews.normalize(params.get('view'), 'list');
     window.JConnectListViews.apply(container, mode, buttons);
     if (location.hash === '#edition-credits') document.getElementById('edition-credits')?.setAttribute('open', '');

@@ -1,0 +1,64 @@
+{
+  "run": 46999236024,
+  "artifact": 15697341155,
+  "artifact_sha256": "7b0f6583cb7a493b12a6206d06c3460d71d7fbf294b54a9c8f7138d2d0c75499",
+  "source_main": "d7e42b9e7fbaace507897eaef5cc020e651b3315",
+  "pages": [
+    {
+      "key": "events/columns/ruhr-coal-mining-history",
+      "draft_sha256": "9b48125ff6f57fe193c84e7b23aee17820c98f041d1001aed99a18cec62abe38",
+      "passages": 101,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "events/news/thg-quote-2026-deadline-november-15",
+      "draft_sha256": "119a5fec1d1876e70b7db2e01765b6f62b0ede59e248212a5cd34c9dd63f14da",
+      "passages": 133,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "learn-german/cafe-restaurant-phrases",
+      "draft_sha256": "e99eaf3efd0644c7e9fe8a4534eac943cc069139b5dfaf5d63300fa014555e60",
+      "passages": 212,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/anmeldung-guide",
+      "draft_sha256": "204882c2642b63511ac74b680bcb0058aeb2b4fd26bfa0060bfe155d0c43e379",
+      "passages": 233,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/duesseldorf-weekend-trips",
+      "draft_sha256": "12cd97d848e6c1acf35d9475610f337d495d43c938f9f6882d30e5668b34b55a",
+      "passages": 361,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/germany-wild-birds-guide",
+      "draft_sha256": "c01fa00d7e13ea5a4ae2f939b1dd81e881eb57a009dd237dacf89b07ff13e2ae",
+      "passages": 171,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/south-africa-travel-guide",
+      "draft_sha256": "026ea001ff7e6c69a2d7a5163f2ba92cc6c8edf636971585075e0f1e97fa8048",
+      "passages": 152,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    },
+    {
+      "key": "living/world-cup-2026-watch-germany",
+      "draft_sha256": "7ea9990051198b42d869d9ae2cb1808539fa2d8c2d3985b8c212e3fa35730279",
+      "passages": 61,
+      "status": "reviewed",
+      "review_checkpoint": "2026-12-03 consolidated reviewed catalogue; see parallel-review-2026-12-03-2211.json"
+    }
+  ]
+}

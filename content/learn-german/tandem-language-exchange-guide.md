@@ -48,7 +48,7 @@ Tandemは、学びたい言語と教えられる言語を交換しながら、�
 
 ## 最初の20分を学習にする型
 
-最初のメッセージは、自己紹介に加えて「日本語を何分、ドイツ語を何分」「今日は何を練習するか」を提案します。例は *Ich lerne Deutsch auf A2-Niveau. Hättest du Zeit für 15 Minuten Deutsch und 15 Minuten Japanisch? Heute möchte ich Termine vereinbaren üben.* です。相手の訂正は一度に全部ではなく、毎回二つまで頼むと会話が止まりにくくなります。
+最初のメッセージは、自己紹介に加えて「日本語を何分、ドイツ語を何分」「今日は何を練習するか」を提案します。例は *Ich lerne Deutsch auf A2-Niveau. Hättest du Zeit für 15 Minuten Deutsch und 15 Minuten Japanisch? Heute möchte ich üben, wie man einen Termin vereinbart.* です。相手の訂正は一度に全部ではなく、毎回二つまで頼むと会話が止まりにくくなります。
 
 通話後は、直された文を二つだけ保存し、翌日に自分で言い直します。会話相手は先生や公的窓口の代わりではないため、契約、医療、在留手続きなどの重要な内容は公式情報で確認します。
 

@@ -1,0 +1,3349 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script data-jconnect-theme-init="">
+  (function () {
+    try {
+      var saved = localStorage.getItem('jconnect-theme');
+      var theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.style.colorScheme = 'light';
+    }
+  })();
+  </script>
+<script src="/assets/js/site-identity.js"></script>
+<title>Create a community post | J-Connect Germany</title>
+<meta name="description" content="Use this form to post on the J-Connect Germany community board. Posts appear immediately after submission.">
+<meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://j-connect-global.com/germany/en/community/post/">
+  <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/community/post/">
+  <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/community/post/">
+  <meta property="og:title" content="Community post | J-Connect Germany">
+  <meta property="og:description" content="A post on the community board for Japanese residents in Germany. The details appear when the page loads.">
+  <meta property="og:url" content="https://j-connect-global.com/germany/en/community/post/">
+  <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Connect Germany">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Community post | J-Connect Germany">
+  <meta name="twitter:description" content="A post on the community board for Japanese residents in Germany. The details appear when the page loads.">
+  <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+<link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
+
+<link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+<link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+<link rel="stylesheet" href="/assets/css/cookie-consent.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">
+<link rel="stylesheet" href="/assets/css/community.css">
+<script src="/assets/js/cookie-consent.js" defer=""></script>
+
+<style>
+/* Page-specific styles. Shared site styles live in the common site stylesheet. */
+:root{
+  --surface:#ffffff;
+  --community-line:#cfe0f2;
+  --community-line-strong:#b8d0eb;
+  --community-navy:#00366d;
+  --community-navy-hover:#004f98;
+  --community-accent-soft:#eaf4ff;
+  --community-muted:#60748c;
+}
+
+.post-hero{
+  gap:11px;
+  padding:22px;
+}
+
+.post-hero h1{
+  font-size:clamp(28px,3.6vw,40px);
+}
+
+.post-hero p{
+  max-width:92ch;
+}
+
+.hero-safety-note{
+  font-size:13px;
+  line-height:1.65;
+}
+
+.hero-safety-note a{
+  color:inherit;
+  font-weight:800;
+}
+
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:4px;
+}
+
+.pill-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:42px;
+  padding:0 14px;
+  border-radius:999px;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:700;
+  border:1px solid #dce4ee;
+  background:rgba(255,255,255,.78);
+  color:#34414d;
+  transition:all .18s ease;
+}
+
+.pill-link:hover{
+  color:var(--brand);
+  border-color:var(--hover-blue);
+  background:var(--hover-blue-bg);
+  transform:translateY(-1px);
+}
+
+#postFormMode{
+  display:grid;
+  gap:12px;
+}
+
+.section{margin-top:0}
+
+.section-head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:10px;
+}
+
+.section-kicker{
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.08em;
+  color:var(--brand);
+  text-transform:uppercase;
+}
+
+.section-title{
+  font-size:24px;
+  line-height:1.2;
+  font-weight:800;
+}
+
+.section-desc{
+  font-size:14px;
+  color:var(--muted);
+}
+
+.panel{
+  background:rgba(255,255,255,.92);
+  border:1px solid var(--line);
+  border-radius:9px;
+  box-shadow:var(--shadow);
+  padding:18px;
+  backdrop-filter:blur(6px);
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+}
+
+.full{grid-column:1/-1}
+.form-field{grid-column:span 2}
+.compact-field{grid-column:span 1}
+.hidden{display:none!important}
+
+.form-field label,
+.agree-label{
+  display:block;
+  margin:0 0 6px;
+  font-size:.92rem;
+  font-weight:800;
+  color:#24313d;
+}
+
+.required-mark{
+  color:#e11d48;
+  font-weight:900;
+  margin-left:4px;
+}
+
+.required-note{
+  margin-top:6px;
+  font-size:13px;
+  color:var(--muted);
+}
+
+.required-note .required-mark{
+  margin-left:0;
+  margin-right:4px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea{
+  width:100%;
+  border:1.5px solid var(--line-strong);
+  background:#fff;
+  border-radius:14px;
+  padding:12px 13px;
+  color:var(--text);
+  outline:none;
+  transition:all .18s ease;
+}
+
+.form-field textarea{
+  min-height:150px;
+  resize:vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus{
+  border-color:var(--brand);
+  box-shadow:0 0 0 4px rgba(0, 79, 152,.12);
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder{
+  color:#9aa4af;
+}
+
+.form-field.has-error label,
+.full.has-error .agree-label{
+  color:#991b1b;
+}
+
+.form-field.has-error input,
+.form-field.has-error select,
+.form-field.has-error textarea,
+.full.has-error input[type="checkbox"]{
+  border-color:#dc2626;
+  box-shadow:0 0 0 3px rgba(220,38,38,.12);
+}
+
+.field-error{
+  margin:6px 0 0;
+  color:#991b1b;
+  font-size:12px;
+  font-weight:800;
+  line-height:1.45;
+}
+
+.file-note{
+  margin-top:6px;
+  font-size:12px;
+  color:var(--muted);
+}
+
+.field-note{
+  grid-column:1/-1;
+  margin:2px 0 0;
+  border:1px solid #dce8f5;
+  border-radius:9px;
+  background:#f8fbff;
+  padding:10px 12px;
+  color:#526170;
+  font-size:13px;
+  line-height:1.65;
+}
+
+.form-field .field-note{
+  border:0;
+  background:transparent;
+  padding:0;
+  margin-top:6px;
+  font-size:12px;
+  line-height:1.55;
+  font-weight:600;
+}
+
+.image-upload-field{max-width:620px}
+
+.image-dropzone{
+  border:1.5px dashed var(--community-line-strong);
+  border-radius:12px;
+  background:#f8fbff;
+  min-height:96px;
+  display:grid;
+  place-items:center;
+  padding:16px;
+  color:#34414d;
+  text-align:center;
+  transition:border-color .18s ease, background .18s ease, box-shadow .18s ease;
+}
+
+.image-dropzone strong,
+.image-dropzone span{display:block}
+
+.image-dropzone strong{font-size:14px;font-weight:900}
+
+.image-dropzone span{margin-top:3px;color:var(--community-muted);font-size:12px;font-weight:700}
+
+.image-dropzone.is-dragover,
+.image-dropzone:focus-visible{
+  border-color:var(--community-navy);
+  background:#eef7ff;
+  box-shadow:0 0 0 4px rgba(0,54,109,.1);
+  outline:0;
+}
+
+.image-preview-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:8px;
+}
+
+.image-preview-item{
+  width:96px;
+  border:1px solid #dce4ee;
+  border-radius:9px;
+  background:#fff;
+  overflow:hidden;
+}
+
+.image-preview-item img{
+  display:block;
+  width:100%;
+  aspect-ratio:1;
+  object-fit:cover;
+  background:#eef3f6;
+}
+
+.image-preview-item button{
+  width:100%;
+  border:0;
+  border-top:1px solid #dce4ee;
+  background:#fff;
+  color:#9b1c1c;
+  min-height:30px;
+  font-size:12px;
+  font-weight:900;
+}
+
+.message{
+  display:none;
+  grid-column:1/-1;
+  border-radius:14px;
+  padding:12px 14px;
+  font-weight:700;
+  font-size:14px;
+}
+
+.message.success{
+  display:block;
+  color:#166534;
+  background:#ecfdf3;
+  border:1px solid #bbf7d0;
+}
+
+.message.error{
+  display:block;
+  color:#991b1b;
+  background:#fff1f2;
+  border:1px solid #fecdd3;
+}
+
+.message-title{
+  margin:0;
+  font-weight:900;
+}
+
+.message-list{
+  margin:6px 0 0;
+  padding-left:1.2em;
+  font-weight:800;
+}
+
+.btn{
+  border:none;
+  border-radius:14px;
+  min-height:48px;
+  padding:0 20px;
+  font-weight:800;
+  cursor:pointer;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  transition:.18s ease;
+  background:var(--accent);
+  color:#fff;
+  box-shadow:0 10px 22px rgba(47,128,237,.18);
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  filter:brightness(.97);
+}
+
+.btn[disabled]{
+  opacity:.65;
+  cursor:not-allowed;
+  transform:none;
+}
+
+.button-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+}
+
+.btn-secondary{
+  background:#fff;
+  color:var(--brand);
+  border:1px solid var(--line-strong);
+  box-shadow:none;
+}
+
+.btn-secondary:hover{
+  background:var(--hover-blue-bg);
+  border-color:var(--hover-blue);
+}
+
+.subtle{
+  font-size:.84rem;
+  color:var(--muted);
+  margin-top:14px;
+  line-height:1.7;
+}
+
+.skeleton-block,
+.skeleton-line{
+  display:block;
+  border-radius:999px;
+  background:linear-gradient(90deg,#edf2f7 0%,#f8fafc 46%,#edf2f7 92%);
+  background-size:220% 100%;
+  animation:skeleton 1.15s linear infinite;
+}
+
+.skeleton-line{
+  height:14px;
+  margin-top:10px;
+}
+
+.skeleton-line.title{
+  height:28px;
+  width:min(100%,520px);
+  margin-top:0;
+}
+
+.skeleton-line.short{width:42%}
+.skeleton-line.medium{width:68%}
+.skeleton-line.long{width:88%}
+
+.skeleton-badges{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:14px 0;
+}
+
+.skeleton-badge{
+  width:76px;
+  height:28px;
+}
+
+@keyframes skeleton{
+  to{background-position:-220% 0}
+}
+
+.detail-page{
+  display:grid;
+  gap:18px;
+}
+
+.detail-loading,
+.detail-not-found{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:9px;
+  box-shadow:var(--shadow);
+  padding:28px;
+}
+
+.detail-loading{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);
+  gap:18px;
+  min-height:520px;
+}
+
+.detail-loading-media{
+  min-height:360px;
+  border-radius:18px;
+}
+
+.detail-loading-content{
+  align-self:start;
+}
+
+.detail-loading-actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.detail-shell{
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);
+  gap:18px;
+  align-items:start;
+}
+
+.detail-shell.no-image{
+  display:block;
+  max-width:860px;
+}
+
+.detail-gallery,
+.detail-panel,
+.related-panel{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:9px;
+  box-shadow:var(--shadow);
+}
+
+.detail-gallery{
+  padding:14px;
+  display:grid;
+  gap:10px;
+}
+
+.detail-main-image{
+  position:relative;
+  aspect-ratio:4/3;
+  border-radius:18px;
+  overflow:hidden;
+  background:linear-gradient(135deg,#f7fbff,#eef5f0);
+  display:grid;
+  place-items:center;
+}
+
+.detail-main-image img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.detail-placeholder{
+  width:min(156px,42%);
+  aspect-ratio:1;
+  border-radius:10px;
+  background:#fff;
+  border:1px solid #d9e2ec;
+  box-shadow:0 16px 32px rgba(25,39,52,.08);
+  display:grid;
+  place-items:center;
+  font-size:44px;
+  font-weight:800;
+  color:#3d4a56;
+}
+
+.detail-compact-marker{
+  width:64px;
+  height:64px;
+  border-radius:20px;
+  background:#f7fafc;
+  border:1px solid var(--line);
+  box-shadow:0 12px 24px rgba(25,39,52,.07);
+  display:grid;
+  place-items:center;
+  font-size:28px;
+  font-weight:800;
+  color:#3d4a56;
+  margin-bottom:14px;
+}
+
+.detail-thumbs{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  scrollbar-width:thin;
+  padding:2px;
+}
+
+.detail-thumb-button{
+  flex:0 0 78px;
+  border:2px solid transparent;
+  border-radius:13px;
+  padding:0;
+  background:transparent;
+  overflow:hidden;
+}
+
+.detail-thumb-button.active{border-color:#17202a}
+
+.detail-thumb-button img{
+  display:block;
+  width:100%;
+  aspect-ratio:1;
+  object-fit:cover;
+  border-radius:10px;
+  background:#e9eff5;
+}
+
+.detail-thumbs[hidden]{display:none}
+
+.detail-panel{
+  padding:24px;
+}
+
+.detail-kicker{
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.08em;
+  color:var(--brand);
+  text-transform:uppercase;
+}
+
+.detail-title{
+  margin-top:8px;
+  font-size:clamp(28px,3.6vw,42px);
+  line-height:1.16;
+  letter-spacing:-.02em;
+  font-weight:800;
+}
+
+.detail-price{
+  margin-top:8px;
+  color:#0f2f57;
+  font-size:22px;
+  line-height:1.2;
+  font-weight:900;
+}
+
+.detail-price.free{color:#0f6a3d}
+
+.badge-row,
+.fact-row,
+.detail-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:14px;
+}
+
+.badge,
+.fact{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  border-radius:999px;
+  border:1px solid #dfe6ee;
+  background:#f7fafc;
+  color:#34414d;
+  padding:7px 10px;
+  font-size:13px;
+  font-weight:800;
+}
+
+.badge.category{background:#17202a;color:#fff}
+.badge.subcategory{background:#edf7f5;color:#067366}
+.badge.free{background:#def7e8;color:#0f6a3d;border-color:#bde9cd}
+.badge.urgent{background:#fff0e7;color:#a54912;border-color:#ffd5bb}
+.badge.japanese{background:#eaf4ff;color:#a83252}
+.badge.is-active{background:#eafaf1;color:#11643a;border-color:#bde9cd}
+.badge.is-closed{background:#f1f5f9;color:#475569;border-color:#cbd5e1}
+
+.closed-detail-notice{
+  display:grid;
+  gap:3px;
+  border:1px solid #efb8b8;
+  border-left:5px solid #b91c1c;
+  border-radius:8px;
+  background:#fff1f1;
+  color:#9b1c1c;
+  padding:12px 14px;
+  margin-bottom:16px;
+}
+
+.closed-detail-notice strong{
+  font-size:16px;
+  line-height:1.35;
+}
+
+.closed-detail-notice span{
+  color:#7f1d1d;
+  font-size:13px;
+  line-height:1.55;
+  font-weight:800;
+}
+
+.detail-body{
+  white-space:pre-wrap;
+  color:#394653;
+  line-height:1.85;
+  margin-top:18px;
+}
+
+.detail-actions .btn{
+  box-shadow:none;
+}
+
+.btn.is-disabled,
+.btn[aria-disabled="true"]{
+  opacity:.62;
+  cursor:not-allowed;
+  pointer-events:none;
+  filter:saturate(.75);
+}
+
+.related-panel{
+  padding:18px;
+}
+
+.related-list{
+  display:grid;
+  gap:8px;
+  margin-top:10px;
+}
+
+.related-link{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:11px 12px;
+  color:#263442;
+  background:#fff;
+  font-size:14px;
+  font-weight:800;
+  text-decoration:none;
+}
+
+.safety-list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  margin-top:10px;
+}
+
+.safety-list li{
+  list-style:none;
+  background:#f7fafc;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:9px 10px;
+  color:#44515e;
+  font-size:13px;
+  font-weight:700;
+}
+
+.detail-mode-active #postFormMode{display:none}
+
+.agree-label{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin:4px 0 0;
+}
+
+.agree-label input{
+  width:auto;
+  accent-color:var(--brand);
+}
+
+.modal-shell{
+  position:fixed;
+  inset:0;
+  z-index:300;
+  display:none;
+}
+
+.modal-shell.open{display:block}
+
+.modal-backdrop{
+  position:absolute;
+  inset:0;
+  background:rgba(13,23,32,.48);
+}
+
+.modal-card{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:min(940px, calc(100% - 32px));
+  max-height:min(88vh, 780px);
+  overflow:auto;
+  background:#fff;
+  border:1px solid var(--community-line);
+  border-radius:10px;
+  box-shadow:0 24px 70px rgba(13,23,32,.28);
+}
+
+.modal-close{
+  position:sticky;
+  top:12px;
+  float:right;
+  margin:12px 12px 0 0;
+  z-index:2;
+  width:40px;
+  height:40px;
+  border-radius:999px;
+  border:1px solid var(--community-line);
+  background:#fff;
+  font-size:24px;
+  line-height:1;
+  color:#293541;
+}
+
+.modal-close:focus-visible,
+.btn:focus-visible{
+  outline:3px solid rgba(30,58,95,.22);
+  outline-offset:2px;
+}
+
+.preview-detail-layout{
+  display:grid;
+  grid-template-columns:minmax(0,.75fr) minmax(320px,1fr);
+  gap:0;
+  clear:both;
+}
+
+.preview-detail-media{
+  background:linear-gradient(180deg,#f8fafc 0%,#eef3f6 100%);
+  min-height:100%;
+  padding:16px;
+  display:grid;
+  align-content:start;
+  gap:10px;
+}
+
+.preview-detail-placeholder{
+  aspect-ratio:4/3;
+  border-radius:8px;
+  background:#dfe7ef;
+  display:grid;
+  place-items:center;
+}
+
+.preview-selected-images{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:8px;
+}
+
+.preview-selected-image{
+  margin:0;
+  min-width:0;
+}
+
+.preview-selected-image img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  border-radius:8px;
+  background:#dfe7ef;
+}
+
+.preview-default-image{
+  display:block;
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  border-radius:8px;
+  background:#dfe7ef;
+}
+
+.preview-selected-image figcaption{
+  margin-top:5px;
+  color:var(--community-muted);
+  font-size:11px;
+  font-weight:700;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.preview-detail-marker{
+  width:min(150px,42%);
+  aspect-ratio:1;
+  border-radius:10px;
+  display:grid;
+  place-items:center;
+  background:#fff;
+  border:1px solid rgba(205,216,227,.95);
+  box-shadow:0 10px 22px rgba(25,39,52,.08);
+  font-size:42px;
+  font-weight:900;
+  color:#3d4a56;
+}
+
+.preview-image-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.preview-image-name,
+.category-badge,
+.subcategory-badge,
+.price-badge,
+.trust-badge{
+  display:inline-flex;
+  align-items:center;
+  border-radius:6px;
+  font-size:11px;
+  font-weight:900;
+  line-height:1;
+  padding:6px 8px;
+  max-width:100%;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+.category-badge{background:var(--community-navy);color:#fff}
+.subcategory-badge{background:var(--community-accent-soft);color:var(--community-navy)}
+.price-badge{background:#f8fbff;color:var(--community-navy);border:1px solid var(--community-line)}
+.trust-badge{background:#f2f5f8;color:#536170}
+.preview-image-name{background:#fff;border:1px solid var(--community-line);color:#34414d}
+
+.preview-detail-content{
+  padding:30px 24px 24px;
+  min-width:0;
+}
+
+.preview-detail-content h2{
+  margin-top:12px;
+  font-size:clamp(24px,3.4vw,36px);
+  line-height:1.18;
+  font-weight:900;
+  letter-spacing:0;
+}
+
+.preview-detail-meta,
+.preview-detail-facts{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:14px;
+}
+
+.preview-detail-body{
+  white-space:pre-wrap;
+  color:#394653;
+  line-height:1.8;
+  margin-top:14px;
+}
+
+.preview-empty-message{
+  color:#526170;
+  background:#f8fbff;
+  border:1px solid var(--community-line);
+  border-radius:8px;
+  padding:12px;
+  font-weight:800;
+}
+
+.preview-note{
+  margin-top:16px;
+  color:var(--community-muted);
+  font-size:13px;
+  line-height:1.7;
+  border-top:1px solid var(--community-line);
+  padding-top:12px;
+}
+
+:root[data-theme="dark"] .post-hero,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .detail-panel,
+:root[data-theme="dark"] .related-panel,
+:root[data-theme="dark"] .modal-card,
+:root[data-theme="dark"] .detail-not-found,
+:root[data-theme="dark"] .preview-card,
+:root[data-theme="dark"] .preview-empty-message{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+  box-shadow:var(--shadow, 0 16px 36px rgba(0,0,0,.24));
+}
+
+:root[data-theme="dark"] .post-hero h1,
+:root[data-theme="dark"] .section-title,
+:root[data-theme="dark"] .panel h2,
+:root[data-theme="dark"] .panel h3,
+:root[data-theme="dark"] .form-field label,
+:root[data-theme="dark"] .agree-label,
+:root[data-theme="dark"] .detail-title,
+:root[data-theme="dark"] .detail-content h2,
+:root[data-theme="dark"] .detail-price,
+:root[data-theme="dark"] .related-panel h3,
+:root[data-theme="dark"] .preview-title,
+:root[data-theme="dark"] .preview-detail-title,
+:root[data-theme="dark"] .preview-card h3{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] .post-hero p,
+:root[data-theme="dark"] .section-desc,
+:root[data-theme="dark"] .panel p,
+:root[data-theme="dark"] .panel li,
+:root[data-theme="dark"] .required-note,
+:root[data-theme="dark"] .file-note,
+:root[data-theme="dark"] .field-note,
+:root[data-theme="dark"] .subtle,
+:root[data-theme="dark"] .detail-body,
+:root[data-theme="dark"] .preview-detail-body,
+:root[data-theme="dark"] .preview-empty-message,
+:root[data-theme="dark"] .preview-note{
+  color:var(--surface-card-muted, #526170);
+}
+
+:root[data-theme="dark"] .form-field input,
+:root[data-theme="dark"] .form-field select,
+:root[data-theme="dark"] .form-field textarea{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-input-bg, #0f1d30);
+  color:var(--color-input-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .form-field input::placeholder,
+:root[data-theme="dark"] .form-field textarea::placeholder{
+  color:var(--color-text-muted, #a8bad0);
+}
+
+:root[data-theme="dark"] .form-field.has-error label,
+:root[data-theme="dark"] .full.has-error .agree-label,
+:root[data-theme="dark"] .field-error{
+  color:#ffc7cf;
+}
+
+:root[data-theme="dark"] .form-field.has-error input,
+:root[data-theme="dark"] .form-field.has-error select,
+:root[data-theme="dark"] .form-field.has-error textarea,
+:root[data-theme="dark"] .full.has-error input[type="checkbox"]{
+  border-color:#ff8d9a;
+  box-shadow:0 0 0 3px rgba(255,141,154,.18);
+}
+
+:root[data-theme="dark"] .detail-gallery,
+:root[data-theme="dark"] .detail-compact-marker,
+:root[data-theme="dark"] .detail-main-image,
+:root[data-theme="dark"] .detail-placeholder,
+:root[data-theme="dark"] .fact,
+:root[data-theme="dark"] .related-link,
+:root[data-theme="dark"] .preview-fact,
+:root[data-theme="dark"] .preview-image-name{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-dark-bg, #101f33);
+  color:var(--surface-dark-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .fact-label,
+:root[data-theme="dark"] .preview-fact-label{
+  color:var(--surface-dark-muted, #a8bad0);
+}
+
+:root[data-theme="dark"] .fact-value,
+:root[data-theme="dark"] .preview-fact-value,
+:root[data-theme="dark"] .related-link{
+  color:var(--surface-dark-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .badge,
+:root[data-theme="dark"] .category-badge,
+:root[data-theme="dark"] .subcategory-badge,
+:root[data-theme="dark"] .trust-badge{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-primary-soft, rgba(69,151,232,.16));
+  color:var(--color-primary, #67b7ff);
+}
+
+:root[data-theme="dark"] .btn,
+:root[data-theme="dark"] .btn-secondary,
+:root[data-theme="dark"] .modal-close{
+  border:1px solid var(--color-border, #263a52);
+  background:var(--button-on-dark-bg, #122238);
+  color:var(--button-on-dark-text, #dbeeff);
+  box-shadow:none;
+}
+
+:root[data-theme="dark"] .btn:hover,
+:root[data-theme="dark"] .btn:focus-visible,
+:root[data-theme="dark"] .modal-close:hover,
+:root[data-theme="dark"] .modal-close:focus-visible{
+  border-color:rgba(103,183,255,.5);
+  background:rgba(103,183,255,.14);
+  color:var(--color-primary, #67b7ff);
+}
+
+:root[data-theme="dark"] .btn[disabled],
+:root[data-theme="dark"] .btn.is-disabled,
+:root[data-theme="dark"] .btn[aria-disabled="true"]{
+  border-color:var(--color-border, #263a52);
+  background:#0b1626;
+  color:#71859d;
+  opacity:1;
+}
+
+:root[data-theme="dark"] .detail-actions .btn-primary{
+  border-color:var(--color-primary,#67b7ff);
+  background:var(--color-primary,#67b7ff);
+  color:#061321;
+}
+
+:root[data-theme="dark"] .detail-actions .btn-secondary,
+:root[data-theme="dark"] .detail-actions .btn-soft,
+:root[data-theme="dark"] .detail-actions .save-button.inline{
+  border-color:var(--color-border,#263a52);
+  background:var(--color-chip-bg,#0f1d30);
+  color:var(--color-button-text,#dbeeff);
+  box-shadow:none;
+}
+
+:root[data-theme="dark"] .detail-actions .save-button.inline.saved{
+  border-color:var(--color-primary,#67b7ff);
+  background:var(--color-primary,#67b7ff);
+  color:#061321;
+}
+
+:root[data-theme="dark"] .message.success{
+  border-color:rgba(98,218,146,.38);
+  background:rgba(22,96,61,.24);
+  color:#a9f0c5;
+}
+
+:root[data-theme="dark"] .message.error{
+  border-color:rgba(255,141,154,.42);
+  background:rgba(97,31,43,.35);
+  color:#ffc7cf;
+}
+
+:root[data-theme="dark"] body .post-hero,
+:root[data-theme="dark"] body .panel,
+:root[data-theme="dark"] body .detail-panel,
+:root[data-theme="dark"] body .related-panel,
+:root[data-theme="dark"] body .modal-card,
+:root[data-theme="dark"] body .detail-not-found,
+:root[data-theme="dark"] body .preview-card,
+:root[data-theme="dark"] body .preview-empty-message{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] body .post-hero h1,
+:root[data-theme="dark"] body .section-title,
+:root[data-theme="dark"] body .panel h2,
+:root[data-theme="dark"] body .panel h3,
+:root[data-theme="dark"] body .form-field label,
+:root[data-theme="dark"] body .agree-label,
+:root[data-theme="dark"] body .detail-title,
+:root[data-theme="dark"] body .detail-content h2,
+:root[data-theme="dark"] body .detail-price,
+:root[data-theme="dark"] body .related-panel h3,
+:root[data-theme="dark"] body .preview-title,
+:root[data-theme="dark"] body .preview-detail-title,
+:root[data-theme="dark"] body .preview-card h3,
+:root[data-theme="dark"] body .image-dropzone strong{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] body .post-hero p,
+:root[data-theme="dark"] body .section-desc,
+:root[data-theme="dark"] body .panel p,
+:root[data-theme="dark"] body .panel li,
+:root[data-theme="dark"] body .required-note,
+:root[data-theme="dark"] body .file-note,
+:root[data-theme="dark"] body .field-note,
+:root[data-theme="dark"] body .subtle,
+:root[data-theme="dark"] body .detail-body,
+:root[data-theme="dark"] body .preview-detail-body,
+:root[data-theme="dark"] body .preview-empty-message,
+:root[data-theme="dark"] body .preview-note,
+:root[data-theme="dark"] body .image-dropzone span{
+  color:var(--surface-card-muted, #526170);
+}
+
+:root[data-theme="dark"] body .image-dropzone{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-surface, #0d1a2b);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] body .section > .section-head .section-title{
+  color:var(--color-text-strong, #f4f8ff);
+}
+
+:root[data-theme="dark"] body .section > .section-head .section-desc,
+:root[data-theme="dark"] body .section > .section-head .required-note{
+  color:var(--color-text-muted, #a8bad0);
+}
+
+:root[data-theme="dark"] body .section > .section-head .required-mark{
+  color:#ffb4c0;
+}
+
+:root[data-theme="dark"] body .form-field.has-error label,
+:root[data-theme="dark"] body .full.has-error .agree-label,
+:root[data-theme="dark"] body .form-field .field-error,
+:root[data-theme="dark"] body .full .field-error{
+  color:#ffc7cf;
+}
+
+:root[data-theme="dark"] body .form-field.has-error input,
+:root[data-theme="dark"] body .form-field.has-error select,
+:root[data-theme="dark"] body .form-field.has-error textarea,
+:root[data-theme="dark"] body .full.has-error input[type="checkbox"]{
+  border-color:#ff8d9a;
+  box-shadow:0 0 0 3px rgba(255,141,154,.18);
+}
+
+@media(max-width:780px){
+.post-hero{padding:18px}
+
+.section-title{font-size:21px}
+
+.form-grid{grid-template-columns:1fr}
+
+.detail-shell{grid-template-columns:1fr}
+
+.detail-loading{grid-template-columns:1fr}
+
+.detail-loading-media{min-height:220px}
+
+.detail-panel{padding:20px}
+
+.safety-list{grid-template-columns:1fr}
+
+.preview-detail-layout{grid-template-columns:1fr}
+
+.modal-card{
+    inset:auto 0 0 0;
+    left:0;
+    top:auto;
+    transform:none;
+    width:100%;
+    max-height:94vh;
+    border-radius:10px 10px 0 0;
+  }
+}
+
+</style>
+<link rel="stylesheet" href="/assets/css/community-messaging.css?v=20261115">
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer="" src="/assets/js/edition-link.js"></script>
+<script type="application/json" id="community-edition-links">{"posts":{"post_61853d2d-7545-4459-b666-eff428feb32b":"/germany/en/community/posts/post_61853d2d-7545-4459-b666-eff428feb32b/","post_6a3a2ebd-71fd-4209-898d-6ac5947b5842":"/germany/en/community/posts/post_6a3a2ebd-71fd-4209-898d-6ac5947b5842/","post_cd6cadde-3221-4de3-8f8d-935d66331457":"/germany/en/community/posts/post_cd6cadde-3221-4de3-8f8d-935d66331457/","post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe":"/germany/en/community/posts/post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe/","post_361ec368-085b-42da-86e4-2c6d3dd2c28a":"/germany/en/community/posts/post_361ec368-085b-42da-86e4-2c6d3dd2c28a/","post_23baeb1d-3d92-4438-9350-e04029bd3add":"/germany/en/community/posts/post_23baeb1d-3d92-4438-9350-e04029bd3add/","post_807cffe7-b1af-41c0-89ee-c54b57ce44c5":"/germany/en/community/posts/post_807cffe7-b1af-41c0-89ee-c54b57ce44c5/"},"labels":{"売ります":"For sale","買います":"Wanted to buy","譲ります":"Giving away","探しています":"Looking for","友達募集":"Looking for friends","イベント":"Events","レッスン":"Lessons","質問":"Questions","アルバイト":"Part-time work","帰国売り":"Moving-back sale","家具・家電":"Furniture and appliances","生活用品":"Household items","子ども用品":"Children's items","本・教材":"Books and learning materials","車・自転車":"Cars and bicycles","食品・日用品":"Food and everyday essentials","部屋・住まい":"Rooms and housing","引っ越し・運搬":"Moving and transport","人・サービス":"People and services","情報":"Information","友達":"Friends","ママ友・パパ友":"Other parents","言語交換":"Language exchange","趣味仲間":"Shared interests","地域交流":"Local meetups","交流会":"Meetups","食事会":"Dining meetups","子ども向け":"For children","勉強会":"Study groups","オンライン":"Online","ドイツ語":"German","日本語":"Japanese","英語":"English","音楽":"Music","スポーツ":"Sports","家庭教師":"Tutoring","ビザ・滞在許可":"Visas and residence permits","住民登録・役所":"Address registration and local authorities","保険":"Insurance","税金":"Taxes","病院・医療":"Hospitals and healthcare","妊娠・出産":"Pregnancy and childbirth","Kita・学校":"Childcare and schools","生活一般":"Everyday life","飲食":"Food service","販売":"Retail","ベビーシッター":"Babysitting","通訳・翻訳":"Interpreting and translation","単発":"One-off work","リモート":"Remote","その他":"Other","ドイツ":"Germany","オーストリア":"Austria","スイス":"Switzerland","デュッセルドルフ周辺":"Düsseldorf area","ケルン・ボン周辺":"Cologne and Bonn area","フランクフルト周辺":"Frankfurt area","ベルリン周辺":"Berlin area","ハンブルク周辺":"Hamburg area","ミュンヘン周辺":"Munich area","シュトゥットガルト周辺":"Stuttgart area","ハノーファー周辺":"Hanover area","ライプツィヒ・ドレスデン周辺":"Leipzig and Dresden area","ウィーン周辺":"Vienna area","グラーツ周辺":"Graz area","リンツ周辺":"Linz area","ザルツブルク周辺":"Salzburg area","インスブルック周辺":"Innsbruck area","チューリッヒ周辺":"Zurich area","ジュネーブ周辺":"Geneva area","バーゼル周辺":"Basel area","ベルン周辺":"Bern area","ローザンヌ周辺":"Lausanne area","ドイツ国内全地域":"All of Germany","受け渡し可能日":"Available handover date","希望期限":"Preferred deadline","引き渡し可能日":"Available collection date","探している期限":"Needed by","希望時期":"Preferred timeframe","開催日":"Event date","希望日時/開催日":"Preferred or scheduled date and time","解決したい時期":"Preferred resolution timeframe","勤務日/期間":"Work date or period","目安日":"Approximate date","すべて":"All","日付未設定":"Date not specified","地域未設定":"Location not specified","タイトル未設定":"Untitled post","投稿の種類を選択すると表示されます":"Choose a post category to see subcategories","保存済":"Saved","写真あり":"With photos","無料":"Free","新しい順":"Newest first","古い順":"Oldest first","保存済み投稿の絞り込みを解除":"Show all posts","保存済みの投稿だけを表示":"Show only saved posts","すべての国":"All countries","すべての地域":"All areas","地域を選択できます":"Select an area","地域指定なし":"No area required","個別入力地域のため指定不可":"Area filter unavailable for other locations","先に国を選択してください":"Choose a country first","現在公開中の投稿はありません":"There are no public posts","保存済みの投稿はまだありません。":"You have not saved any posts yet.","条件に合う投稿はありません":"No posts match your filters","現在公開中の投稿はありません。最初の投稿を作成できます。":"There are no public posts yet. You can create the first one.","気になる投稿を保存すると、ここからすぐに見返せます。":"Save a post you are interested in so you can find it here later.","条件を少し広げるか、絞り込みを解除してください。投稿したい場合は、上部の「投稿する」から作成できます。":"Try broadening or clearing your filters. To create a post, select Create a post above.","募集終了":"Closed","この投稿は募集終了しました":"This post is closed","急ぎ":"Urgent","日本語OK":"Japanese spoken","保存を解除":"Remove from saved posts","保存する":"Save post","詳細は投稿ページで確認してください。":"See the post details for more information.","詳細を見る":"View details","検索":"Search","投稿の種類":"Post category","詳しい内容":"Subcategory","国":"Country","地域":"Area","募集状況: 募集中":"Status: Open","募集状況: 募集終了":"Status: Closed","募集終了を非表示":"Hide closed posts","再読み込み":"Reload","トップページへ戻る":"Back to home","投稿する":"Create a post","投稿を通報":"Report a post","最初の投稿を作成する":"Create the first post","絞り込みを解除":"Clear filters","保存済みデータを表示中":"Showing saved data","保存済みの古いデータを表示中":"Showing older saved data","最新データを取得できないため、保存済みの投稿を表示しています。":"The latest data is unavailable, so we are showing saved posts.","保存済みの公開データを表示中":"Showing the saved public data","現在、投稿を表示できません":"Posts are currently unavailable","掲示板データを取得できませんでした。":"We could not load the community posts.","時間をおいて再読み込みしてください。投稿フォームと通報フォームは利用できます。":"Please reload later. The post and report forms are still available."},"reviewed":{"post_61853d2d-7545-4459-b666-eff428feb32b":{"title":{"source":"現地在住の方へ：荷物の受け取り・日本への発送パートナー募集","english":"Partner wanted in Germany to receive parcels and forward them to Japan"},"body":{"source":"日本でBUYMAの販売をしています。現地のECサイトで買い付けた商品をご自宅で受け取り、検品をして、購入されたお客様へ発送していただくお仕事です。\n\n【仕事内容】\n・取り扱いはスニーカーや衣類が中心です\n・商品はご自宅へ直送されます。お金の立て替えは一切ありません\n・届いた商品を開封・検品し、写真を撮って報告してください\n・こちらがデータでお渡しする配送ラベルを印刷して貼ってください\n・商品を1個ずつエアパッキンで梱包し、日本の購入者へ発送してください（集荷も可能なので、郵便局へ出向く必要がありません）\n・原則は1個ごとの個別発送ですが、同じ購入者の複数注文や、かなり小さいアイテム同士は、まとめて発送をお願いする場合があります\n・保管は不要です。検品したらそのまま発送してください\n・間違った商品が届いた場合は、返送をお願いすることがあります（返品ラベルはこちらで用意します。申し訳ございませんが、返送対応は無償でお願いすることとなります）\n\n【報酬】\n・報酬は1パッケージ発送完了につき1,500円です。商品の受け取りから、検品、梱包、発送作業までお願いします。\n・お支払いは月末締めでまとめてお支払いします（方法はご相談ください）\n\n【件数の目安】\n・開始直後は1日1〜2個程度から。軌道に乗れば増えていく見込みです\n\n【条件】\n・プリンターをお持ちの方（配送ラベルの印刷をお願いします）\n・連絡への返信を24時間以内にできる方\n・ご自宅で荷物の受け取りが可能な方\n・長期の不在が少ない方\n\nご応募・ご質問は、この掲示板の連絡機能からお願いします。","english":"I sell on BUYMA in Japan. I’m looking for someone to receive goods bought from local online shops at home, check them and send them on to the customers who ordered them.\n\nThe work\n• The goods are mostly trainers and clothing. They are sent directly to your home. You do not advance any money for them.\n• Open each parcel, inspect the item, photograph it and send me a report. Print and attach the shipping label I provide.\n• Wrap each item in bubble wrap and send it to the buyer in Japan. Collection is available, so you need not go to a post office.\n• Items usually ship individually. Orders for the same buyer or very small items may sometimes be combined. No storage is required: send each item on after checking it.\n• If the wrong item arrives, I may ask you to return it. I supply the return label, but the return handling itself is unpaid.\n\nPay\n¥1,500 per parcel dispatched, covering receipt, inspection, packing and shipping. Payments are calculated at the end of each month and paid together. We can agree on the payment method.\n\nVolume\nInitially about one or two parcels per day, with more expected if the business grows.\n\nRequirements\nYou need a printer for the labels, must be able to respond within 24 hours and receive parcels at home, and should rarely be away for long periods. Please use the noticeboard’s contact feature for questions and applications."},"price":{"source":"1パッケージ発送完了につき1,500円","english":"¥1,500 per parcel dispatched"},"snapshot":{"price":"1パッケージ発送完了につき1,500円","category1":"アルバイト","category2":"その他","country":"ドイツ","region":"ドイツ","city":"ドイツ国内全地域","status":"active","last_modified_at":""}},"post_6a3a2ebd-71fd-4209-898d-6ac5947b5842":{"title":{"source":"美容健康に興味がある女性のビジネスパートナー募集","english":"Female business partner sought for a beauty and wellness venture"},"body":{"source":"【パートナー募集】\n新規事業立ち上げのため、\n🇩🇪に在住女性ビジネスパートナーを3名探しています！\n・本気で自分自身変わりたい方\n・フリーランスの働き方に興味がある方\n・時間と場所に捉われたくない方\n・旅行が好きな方\n・女性として自立されたい方\n・駐在生活中も、自分の未来につながる何かを始めたい人\nお人柄重視します\n気になる方はご連絡をお待ちしています🍀","english":"I’m looking for three women based in Germany to join me as business partners in a new venture.\n\nI’d like to hear from people who are ready for a change, are interested in freelancing, want flexibility over where and when they work, enjoy travel or want more independence. If you’re in Germany on an overseas assignment and want to start something for your own future, I’d love to hear from you too.\n\nGetting on well as people matters to me. Please get in touch if you’re interested. 🍀"},"price":{"source":"要相談","english":"By arrangement"},"snapshot":{"price":"要相談","category1":"アルバイト","category2":"リモート","country":"ドイツ","region":"ドイツ","city":"ドイツ国内全地域","status":"active","last_modified_at":""}},"post_cd6cadde-3221-4de3-8f8d-935d66331457":{"title":{"source":"Fiktionsbescheinigung中の一時帰国・再入国について","english":"Visiting Japan and returning to Germany with a Fiktionsbescheinigung"},"body":{"source":"こんにちは。\nドイツで滞在許可の延長申請中なのですが、外国人局の予約がなかなか取れず、現在はFiktionsbescheinigungで待っている状態です。 同じような経験をされた方がいれば教えていただきたいです。\n\n  特に気になっているのは以下の点です。\n ・Fiktionsbescheinigungの状態で日本へ一時帰国した方はいますか？ \n・ドイツへ再入国するときに空港で何か確認されましたか？\n・職場、保険、銀行などで困ったことはありましたか？ \n\n外国人局から返事がもらえずどうしようか悩んでいます。 \nよろしくお願いいたします。","english":"Hello! I’ve applied to extend my residence permit in Germany. Getting an appointment at the immigration office has been difficult and I currently have a Fiktionsbescheinigung while I wait. I’d be grateful to hear from others who have been in this situation.\n\nHas anyone visited Japan while holding this document? What did airport staff check when you returned to Germany? Did you run into any problems at work, with your insurer or at the bank?\n\nI haven’t heard back from the immigration office and I’m unsure what to do. Thank you for sharing your experience."},"snapshot":{"price":"","category1":"質問","category2":"ビザ・滞在許可","country":"ドイツ","region":"ドイツ","city":"デュッセルドルフ周辺","status":"active","last_modified_at":""}},"post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe":{"title":{"source":"キッチン用水栓・高圧式タイプ（中古）をお譲りします","english":"Second-hand high-pressure kitchen tap available"},"body":{"source":"キッチン用の水栓（高圧式）をお譲りします。\n自宅のキッチンがNiederdruck（低圧式）のため、この水栓は不要になりました。\n当方では約2か月間、冷水のみで使用していました。中古品のため、細かい使用感はありますが、まだ使える状態です。\n\n参考商品はこちらです：(シンクはついておりません)\nhttps://www.amazon.de/dp/B0CS312CMP?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1\n\n※ご自宅のキッチンがHochdruck（高圧式）対応か、事前にご確認ください。中古品のため、返品はご遠慮ください。","english":"I’m giving away a high-pressure kitchen tap. My kitchen has a low-pressure (Niederdruck) system, so I no longer need it. I used it for about two months with cold water only. It shows minor signs of use but is still usable.\n\nHere is the product for reference (sink not included): https://www.amazon.de/dp/B0CS312CMP?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1\n\nPlease check that your kitchen is compatible with a high-pressure (Hochdruck) tap. As this is a used item, I can’t accept returns."},"price":{"source":"無料","english":"Free"},"snapshot":{"price":"無料","category1":"譲ります","category2":"家具・家電","country":"ドイツ","region":"ドイツ","city":"デュッセルドルフ周辺","status":"active","last_modified_at":""}},"post_361ec368-085b-42da-86e4-2c6d3dd2c28a":{"title":{"source":"【新品未使用】キッチン用水栓・高圧式","english":"New, unused high-pressure kitchen tap"},"body":{"source":"キッチン用の高圧式水栓を購入しましたが、自宅のキッチンがNiederdruck（低圧式）だったため、取り付けできませんでした。\n\n箱は一度開封しましたが、未使用・未設置です。\nHochdruck（高圧式）対応のキッチンで使用できるタイプです。\n\n商品の詳細はこちらです：\nhttps://www.ebay.de/itm/187150957910\n\nDüsseldorf近郊であれば相談可能です。\n\n必要な方がいらっしゃいましたら、お気軽にご連絡ください。\n※購入前に、ご自宅のキッチンがHochdruck（高圧式）対応かご確認ください。","english":"I bought a high-pressure kitchen tap, but I couldn’t fit it because my kitchen has a low-pressure (Niederdruck) system.\n\nI opened the box once. The tap has never been fitted or used and is suitable for a high-pressure (Hochdruck) system.\n\nProduct details: https://www.ebay.de/itm/187150957910\n\nIf you’re near Düsseldorf, we can discuss arrangements. Please get in touch if you can use it, and check that your kitchen is compatible with a Hochdruck tap before buying."},"price":{"source":"無料","english":"Free"},"snapshot":{"price":"無料","category1":"譲ります","category2":"家具・家電","country":"ドイツ","region":"ドイツ","city":"デュッセルドルフ周辺","status":"active","last_modified_at":""}},"post_23baeb1d-3d92-4438-9350-e04029bd3add":{"title":{"source":"ドイツの家事代行サービスを探しています","english":"Looking for a home cleaning service in Germany"},"body":{"source":"こんにちは。\n\n自宅の掃除などをお願いできる家事代行の方を探しています。\nドイツ語は少しできるので現地のサービスを探していますが、適切なポータルをご存じの方、ご経験がある方がいらっしゃれば教えていただけますと幸いです。\n\nまた、デュッセルドルフ周辺で信頼できる方をご存じの方がいれば、ぜひご連絡いただけますと嬉しいです。\n\nよろしくお願いいたします。","english":"Hello!\n\nI’m looking for someone to help with cleaning at home. I speak a little German, so I’m happy to use a local service. Does anyone know a good platform or have experience of booking a cleaner?\n\nI’d also love to hear from anyone who can recommend someone reliable in the Düsseldorf area. Many thanks!"},"price":{"source":"相談可","english":"Negotiable"},"snapshot":{"price":"相談可","category1":"質問","category2":"生活一般","country":"ドイツ","region":"ドイツ","city":"デュッセルドルフ周辺","status":"active","last_modified_at":""}},"post_807cffe7-b1af-41c0-89ee-c54b57ce44c5":{"title":{"source":"日本の運転免許証がもうすぐ期限切れになります。","english":"My Japanese driving licence is about to expire"},"body":{"source":"こんにちは。\n\n現在ドイツ在住で、しばらく日本へ帰国する予定がないのですが、日本の運転免許証の有効期限がそろそろ切れそうです。\n\n同じように海外在住中に日本の免許証が期限切れになった方、または期限が近づいた方がいらっしゃいましたら、どのように対応されたか教えていただけないでしょうか。\n\n特に、以下の点について経験談があれば知りたいです。\n・帰国せずに更新できる方法があるのか\n・期限が切れた後の一時帰国のタイミングで更新できるのか\n・期限切れ後に再取得・更新する場合の流れ\n\n都道府県によって対応が違う可能性もあると思いますので、実際に経験された方の情報を伺えたら助かります。\n\nよろしくお願いいたします。","english":"Hello! I live in Germany and don’t plan to visit Japan for a while, but my Japanese driving licence is nearly out of date. If yours expired or came close to expiring while you were overseas, what did you do?\n\nI’m particularly interested in whether you could renew without returning to Japan, whether you could renew on a visit after the expiry date, and what it took to renew or regain your licence once it had expired.\n\nI realise the process may differ from one prefecture to another. I’d appreciate hearing from anyone with first-hand experience. Thank you!"},"snapshot":{"price":"","category1":"質問","category2":"生活一般","country":"ドイツ","region":"ドイツ","city":"-","status":"active","last_modified_at":""}}},"lookup":"/germany/en/community/post/","manage":true}</script>
+</head>
+
+<body>
+<!-- LAYOUT:ja-header:start -->
+<a class="jc-skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/germany/en/" aria-label="J-Connect Germany home">
+      <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
+      <span class="brand-region" lang="en">GERMANY</span>
+    </a>
+    <div class="header-actions">
+      <a class="edition-link" data-edition="" href="/germany/ja/community/post/" lang="ja">日本語</a>
+      <details class="header-category header-category-menu" aria-label="Browse categories">
+        <summary class="header-category-trigger" aria-label="Site menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </summary>
+        <div class="category-dropdown">
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/en/living/travel/">Travel &amp; weekend trips</a>
+          <a href="/germany/en/tools/">AI tools</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/en/community/" class="active" aria-current="page">Community</a>
+          <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/events/">News &amp; events</a>
+          <a href="/germany/en/learn-german/">Learning German</a>
+        </div>
+      </details>
+      <form class="header-search" action="/germany/en/search/" method="get" role="search">
+        <label class="search-box" aria-label="Site search">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+          <input type="search" name="q" aria-label="Site search" placeholder="Search J-Connect">
+        </label>
+        <button class="search-btn" type="submit" aria-label="Search">
+          <span class="search-btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+        </button>
+      </form>
+      <button class="theme-toggle" type="button" data-theme-toggle="" aria-pressed="false" aria-label="Switch to dark mode">
+        <span class="theme-toggle-track" aria-hidden="true">
+          <span class="theme-toggle-icon theme-toggle-sun">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle-icon theme-toggle-moon">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.4 14.6A7.7 7.7 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z"></path>
+            </svg>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+  <div class="header-navigation">
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
+      <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+      <a href="/germany/en/living/travel/">Travel</a>
+      <a href="/germany/en/events/">News &amp; events</a>
+      <a href="/germany/en/learn-german/">Learn German</a>
+      <a href="/germany/en/community/" class="active" aria-current="page">Community</a>
+      <a href="/germany/en/jobs/">Jobs</a>
+    </nav>
+  </div>
+</header>
+<!-- LAYOUT:ja-header:end -->
+
+<main id="main-content" tabindex="-1" class="main">
+  <div class="container">
+    <section id="detailMode" class="detail-page" aria-live="polite" hidden=""></section>
+
+    <div id="postFormMode">
+    <section class="post-hero jc-page-hero" aria-labelledby="page-title">
+        <div class="jc-eyebrow"><span class="jc-dot"></span>COMMUNITY BOARD</div>
+        <h1 id="page-title">Create a community post</h1>
+        <p class="hero-desc">
+          Post about life in Germany, from items for sale or wanted and housing to events, questions and meeting people. Your post appears on the board as soon as you submit it.
+        </p>
+        <p class="hero-desc hero-safety-note">
+          Avoid giving your full address, phone number, employer or other personal details in the post. J-Connect Germany will never ask for login credentials, bank details or official ID numbers. Your email stays private and is used only for correspondence about your post and its management.
+          <a href="/germany/en/privacy/">Privacy</a>・<a href="/germany/en/terms/">Terms of use</a>・<a href="/germany/en/impressum/">Legal notice</a>
+        </p>
+        <div class="jc-hero-actions">
+          <a class="jc-button is-primary" href="../">Back to the community board</a>
+          <a class="jc-button" href="../../">Back to home</a>
+        </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">POST FORM</p>
+          <h2 id="form-title" class="section-title">Post details</h2>
+          <p class="section-desc">Be specific about the item or topic, location and terms so people can see whether the post is relevant to them.</p>
+          <p class="required-note"><span class="required-mark">*</span> marks required fields.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <p class="form-privacy-notice">Readers of any public post can choose a public reply (the default) or a private reply. A public reply shows the writer's nickname and message to everyone. Private replies open a conversation with the selected person. Email addresses are kept private.</p>
+        <form id="postForm" class="form-grid" novalidate="">
+          <input type="hidden" name="action" value="submitPost">
+
+          <div id="messageBox" class="message"></div>
+
+          <input type="hidden" id="region" name="region" value="">
+
+          <div class="form-field" id="category1Field">
+            <label for="category1">Post category<span class="required-mark">*</span></label>
+            <select name="category1" id="category1" required="">
+              <option value="">Choose a post category</option>
+            </select>
+          </div>
+
+          <div class="form-field" id="category2Field">
+            <label for="category2">Subcategory<span class="required-mark">*</span></label>
+            <select name="category2" id="category2" required="">
+              <option value="">Choose a category first</option>
+            </select>
+          </div>
+
+          <div class="form-field full" id="titleField">
+            <label for="title">Title<span class="required-mark">*</span></label>
+            <input id="title" name="title" required="" placeholder="e.g. IKEA shelves to give away in Düsseldorf / Question about applying for a Kita place">
+          </div>
+
+          <div class="form-field full" id="bodyField">
+            <label for="body">Description<span class="required-mark">*</span></label>
+            <textarea id="body" name="body" required="" placeholder="Describe the item's condition, price, location and collection arrangements, or explain your question and what you are looking for."></textarea>
+          </div>
+
+          <div class="form-field" id="countryField">
+            <label for="country" id="countryLabel">Country<span class="required-mark">*</span></label>
+            <select id="country" name="country">
+              <option value="ドイツ" selected="">Germany</option>
+            </select>
+          </div>
+
+          <div class="form-field" id="cityField">
+            <label for="city" id="cityLabel">Region<span class="required-mark" id="cityRequiredMark">*</span></label>
+            <select id="city" name="city" required="">
+              <option value="">Select an option</option>
+            </select>
+          </div>
+
+          <div class="form-field hidden" id="customLocationField">
+            <label for="custom_location" id="customLocationLabel">Area or city<span class="required-mark">*</span></label>
+            <input id="custom_location" name="custom_location" placeholder="e.g. near Erlangen or Bremen">
+          </div>
+
+          <div class="form-field" id="nicknameField">
+            <label for="nickname" id="nicknameLabel">Nickname</label>
+            <input id="nickname" name="nickname">
+          </div>
+
+          <div class="form-field" id="contactEmailPrivateField">
+            <label for="contact_email_private" id="contactEmailPrivateLabel">Private email address<span class="required-mark">*</span></label>
+            <input id="contact_email_private" name="contact_email_private" type="email" required="">
+          </div>
+
+          <div class="form-field">
+            <p class="field-note">After you post, we will email you a management link. Use it to edit, close, reopen or hide your post.</p>
+          </div>
+
+          <div class="form-field compact-field" id="priceField">
+            <label for="price" id="priceLabel">Price (if applicable)</label>
+            <input id="price" name="price" placeholder="e.g. free, €10, negotiable">
+          </div>
+
+          <div class="form-field compact-field" id="availabilityDateField">
+            <label id="dateFieldLabel" for="date_value">Approximate date</label>
+            <input id="date_value" name="date_value" type="date">
+            <p class="field-note">Leave blank if you are unsure. You can mention a timeframe such as “around the end of June” or “weekends only” in the description.</p>
+          </div>
+
+          <div class="form-field full image-upload-field">
+            <label for="imageUpload">Photos</label>
+            <div class="image-dropzone" id="imageDropzone" tabindex="0" role="button" aria-describedby="imageUploadHelp">
+              <input id="imageUpload" type="file" accept="image/jpeg,image/png,image/webp" multiple="" hidden="">
+              <div>
+                <strong>Choose photos</strong>
+                <span> or drag and drop them here</span>
+              </div>
+            </div>
+            <p id="imageUploadHelp" class="file-note">Up to 3 photos in JPG, PNG or WebP format, 5 MB per file.</p>
+            <div class="image-preview-list" id="imagePreviewList" aria-live="polite"></div>
+          </div>
+
+          <div class="full" id="agreementField">
+            <label class="agree-label">
+              <input id="agreement" type="checkbox" required="">
+              I agree to the posting rules<span class="required-mark">*</span>
+            </label>
+          </div>
+
+          <p class="form-privacy-notice">Some posts may be reviewed before publication. We use your private email address and management information to verify and manage your post and to contact you. See our  <a href="/germany/en/privacy/">privacy policy</a>  for details.</p>
+
+          <div class="full button-row">
+            <button id="previewButton" class="btn btn-secondary" type="button">Preview post</button>
+            <button id="submitButton" class="btn" type="submit">Submit post</button>
+          </div>
+        </form>
+
+        <p class="subtle">
+          Your post appears on the board immediately after submission. Use the management link in your confirmation email to edit, close or hide it. Moderators may hide inappropriate posts after publication and may contact you at the email address you provide.
+        </p>
+      </div>
+    </section>
+    </div>
+
+    <div class="modal-shell" id="postPreviewModal" role="dialog" aria-modal="true" aria-label="Preview post" hidden="">
+      <div class="modal-backdrop" data-close-preview=""></div>
+      <article class="modal-card" tabindex="-1">
+        <button class="modal-close" type="button" aria-label="Close preview" data-close-preview="">×</button>
+        <div id="postPreviewContent"></div>
+      </article>
+    </div>
+
+  </div>
+</main>
+
+<!-- LAYOUT:ja-footer:start -->
+<footer class="page-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+      <div class="footer-copy">
+        <div class="footer-title">J-CONNECT GERMANY</div>
+        <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
+        <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
+        <div class="footer-meta">© 2026 J-Connect Global</div>
+      </div>
+    </div>
+    <div class="footer-links" aria-label="Footer navigation">
+      <div class="footer-group">
+        <div class="footer-heading">Explore</div>
+        <a href="/germany/en/">Home</a>
+        <a href="/germany/en/about/">About J-Connect</a>
+        <a href="/germany/en/living/">Guides</a>
+      </div>
+      <div class="footer-group">
+        <div class="footer-heading">Categories</div>
+        <a href="/germany/en/community/">Community</a>
+        <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+        <a href="/germany/en/jobs/">Work &amp; jobs</a>
+        <a href="/germany/en/events/">News &amp; events</a>
+        <a href="/germany/en/learn-german/">Learning German</a>
+      </div>
+      <div class="footer-group">
+        <div class="footer-heading">Help &amp; information</div>
+        <a href="/germany/en/jobs/posting/">List a job</a>
+        <a href="/germany/en/contact/">contact us</a>
+        <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
+        <a href="/germany/en/terms/">Terms of use</a>
+        <a href="/germany/en/privacy/">Privacy</a>
+        <a href="/germany/en/impressum/">Legal notice</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- LAYOUT:ja-footer:end -->
+
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/data-sources.js"></script>
+<script src="/assets/js/en/community-messaging.js"></script>
+<script src="/assets/js/community-shared.js"></script>
+<script src="/assets/js/community-edition-links.js" data-community-listing=""></script>
+<script data-english-community-form="">
+const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
+const postEdition = window.JConnectCommunityEditionLinks;
+const GAS_URL = DATA_SOURCES.communityDataEndpoint;
+const COMMUNITY_STATIC_POSTS_URL = DATA_SOURCES.staticData?.communityPosts || '/assets/data/community/posts.json';
+const STATIC_DATA_TIMEOUT_MS = 5000;
+const DEFAULT_IMAGE = window.JCONNECT_IMAGE_FALLBACK?.DEFAULT_IMAGE || "/assets/img/placeholders/jconnect-default-card.webp";
+const MAX_FILE_SIZE = 5 * 1024 * 1024;
+const detailPostId = new URLSearchParams(location.search).get('id');
+const DETAIL_STORAGE_KEY = 'ngg-community-saved-posts';
+const LAST_SUBMISSION_KEY = 'jconnectCommunityLastSubmission';
+const COMPLETE_URL = "/germany/en/community/complete/";
+const COMMUNITY_LOCATION_CONFIG = window.JCONNECT_COMMUNITY_SHARED?.communityLocationConfig || { countries: ['ドイツ'], regionsByCountry: {} };
+const SUBCATEGORY_OPTIONS = {
+  '売ります': ['帰国売り', '家具・家電', '生活用品', '子ども用品', '本・教材', '車・自転車', 'その他'],
+  '買います': ['家具・家電', '生活用品', '子ども用品', '本・教材', '車・自転車', 'その他'],
+  '譲ります': ['家具・家電', '生活用品', '子ども用品', '食品・日用品', '本・教材', 'その他'],
+  '探しています': ['部屋・住まい', '引っ越し・運搬', '家具・家電', '人・サービス', '情報', 'その他'],
+  '友達募集': ['友達', 'ママ友・パパ友', '言語交換', '趣味仲間', '地域交流', 'その他'],
+  'イベント': ['交流会', '食事会', '子ども向け', '勉強会', 'オンライン', 'その他'],
+  'レッスン': ['ドイツ語', '日本語', '英語', '音楽', 'スポーツ', '家庭教師', 'その他'],
+  '質問': ['ビザ・滞在許可', '住民登録・役所', '保険', '税金', '病院・医療', '妊娠・出産', 'Kita・学校', '生活一般', 'その他'],
+  'アルバイト': ['飲食', '販売', 'ベビーシッター', '家庭教師', '通訳・翻訳', '単発', 'リモート', 'その他']
+};
+const CATEGORY_FORM_CONFIG = {
+  '売ります': {
+    locationRequired: true,
+    fields: {
+      price: { visible: true, label: "Price", required: true, placeholder: "e.g. €10, free, negotiable" },
+      availability_date: { visible: true, label: "Earliest handover date", required: false }
+    },
+  },
+  '買います': {
+    locationRequired: true,
+    fields: {
+      price: { visible: true, label: "Budget", required: false, placeholder: "e.g. around €30, negotiable" },
+      availability_date: { visible: true, label: "Needed by", required: false }
+    },
+  },
+  '譲ります': {
+    locationRequired: true,
+    fields: {
+      price: { visible: true, label: "Price or conditions for collection", required: false, placeholder: "e.g. free, €5, preference for collection" },
+      availability_date: { visible: true, label: "Available for collection from", required: false }
+    },
+  },
+  '探しています': {
+    locationRequired: true,
+    fields: {
+      price: { visible: true, label: "Budget or reward", required: false, placeholder: "e.g. budget up to €50, reward negotiable" },
+      availability_date: { visible: true, label: "Needed by", required: false }
+    },
+  },
+  '友達募集': {
+    locationRequired: true,
+    fields: {
+      price: { visible: false, label: "Price", required: false },
+      availability_date: { visible: true, label: "Preferred timeframe", required: false }
+    },
+  },
+  'イベント': {
+    locationRequired: true,
+    fields: {
+      price: { visible: true, label: "Participation fee", required: false, placeholder: "e.g. free, €5, expenses only" },
+      availability_date: { visible: true, label: "Event date", required: true }
+    },
+  },
+  'レッスン': {
+    locationRequired: true,
+    fields: {
+      price: { visible: true, label: "Fee or budget", required: false, placeholder: "e.g. €20 per session, negotiable, budget up to €30" },
+      availability_date: { visible: true, label: "Preferred or scheduled date and time", required: false }
+    },
+  },
+  '質問': {
+    locationRequired: false,
+    fields: {
+      price: { visible: false, label: "Price", required: false },
+      availability_date: { visible: true, label: "Preferred resolution date", required: false }
+    },
+  },
+  'アルバイト': {
+    locationRequired: true,
+    fields: {
+      price: { visible: true, label: "Pay or hourly rate", required: true, placeholder: "e.g. €15 per hour, €30 for two hours, negotiable" },
+      availability_date: { visible: true, label: "Work date or period", required: true }
+    },
+  }
+};
+
+const BASE_FORM_FIELD_CONFIG = {
+  category1: { visible: true, label: "Post category", required: true, inputId: 'category1', fieldId: 'category1Field' },
+  category2: { visible: true, label: "Subcategory", required: true, inputId: 'category2', fieldId: 'category2Field' },
+  title: { visible: true, label: "Title", required: true, inputId: 'title', fieldId: 'titleField' },
+  body: { visible: true, label: "Description", required: true, inputId: 'body', fieldId: 'bodyField' },
+  country: { visible: true, label: "Country", required: true, inputId: 'country', labelId: 'countryLabel', fieldId: 'countryField' },
+  city: { visible: true, label: "Region", required: true, inputId: 'city', labelId: 'cityLabel', fieldId: 'cityField' },
+  custom_location: { visible: true, label: "Area or city", required: true, inputId: 'custom_location', labelId: 'customLocationLabel', fieldId: 'customLocationField' },
+  price: { visible: true, label: "Price (if applicable)", required: false, inputId: 'price', labelId: 'priceLabel', fieldId: 'priceField', placeholder: "e.g. free, €10, negotiable" },
+  availability_date: { visible: true, label: "Approximate date", required: false, inputId: 'date_value', labelId: 'dateFieldLabel', fieldId: 'availabilityDateField' },
+  image: { visible: true, label: "Photos", required: false, inputId: 'imageUpload' },
+  nickname: { visible: true, label: "Nickname", required: false, inputId: 'nickname', labelId: 'nicknameLabel', fieldId: 'nicknameField' },
+  contact_email_private: { visible: true, label: "Private email address", required: true, inputId: 'contact_email_private', labelId: 'contactEmailPrivateLabel', fieldId: 'contactEmailPrivateField' },
+  consent: { visible: true, label: "Agreement to the posting rules", required: true, inputId: 'agreement', fieldId: 'agreementField' }
+};
+
+const FORM_FIELD_ORDER = [
+  'category1',
+  'category2',
+  'title',
+  'body',
+  'country',
+  'city',
+  'custom_location',
+  'price',
+  'availability_date',
+  'image',
+  'nickname',
+  'contact_email_private',
+  'consent'
+];
+
+const FIELD_ALIASES = {
+  date_value: 'availability_date',
+  agreement: 'consent'
+};
+
+const QUESTION_REQUIRED_FIELDS = [
+  'category1',
+  'category2',
+  'title',
+  'body',
+  'contact_email_private',
+  'consent'
+];
+
+function normalizeFieldName(fieldName) {
+  return FIELD_ALIASES[fieldName] || fieldName;
+}
+
+const POST_TYPES = ['すべて', ...Object.keys(SUBCATEGORY_OPTIONS)];
+const SUBCATEGORIES = ['すべて', ...new Set(Object.values(SUBCATEGORY_OPTIONS).flat())];
+const CATEGORY_ICONS = {
+  '帰国売り': '帰',
+  '家具・家電': '具',
+  '生活用品': '暮',
+  '子ども用品': '子',
+  '本・教材': '本',
+  '車・自転車': '車',
+  '食品・日用品': '食',
+  '部屋・住まい': '室',
+  '引っ越し・運搬': '運',
+  '人・サービス': '人',
+  '情報': '情',
+  '友達': '友',
+  'ママ友・パパ友': '親',
+  '言語交換': '話',
+  '趣味仲間': '趣',
+  '地域交流': '街',
+  '交流会': '会',
+  '食事会': '食',
+  '子ども向け': '子',
+  '勉強会': '学',
+  'オンライン': '網',
+  'ドイツ語': '独',
+  '日本語': '日',
+  '英語': '英',
+  '音楽': '音',
+  'スポーツ': '運',
+  '家庭教師': '教',
+  'ビザ・滞在許可': '在',
+  '住民登録・役所': '役',
+  '保険': '保',
+  '税金': '税',
+  '病院・医療': '医',
+  '妊娠・出産': '産',
+  'Kita・学校': '校',
+  '生活一般': '暮',
+  '飲食': '飲',
+  '販売': '販',
+  'ベビーシッター': '守',
+  '通訳・翻訳': '訳',
+  '単発': '短',
+  'リモート': '宅',
+  '売ります': '売',
+  '譲ります': '譲',
+  'イベント': '会',
+  'レッスン': '学',
+  '質問': '問',
+  'アルバイト': '働',
+  'その他': '街'
+};
+
+let categoryMap = SUBCATEGORY_OPTIONS;
+let selectedImageFiles = [];
+const selectedImageObjectUrls = new Map();
+const previewModalImageObjectUrls = new Map();
+const REQUIRED_FIELD_MESSAGE = "This field is required.";
+const INVALID_FIELD_MESSAGE = "Check your entry.";
+const FORM_REQUIRED_MESSAGE = "Some required fields are missing. Check the fields marked in red.";
+
+function showMessage(type, text) {
+  const box = document.getElementById('messageBox');
+  box.className = 'message ' + type;
+  box.textContent = text;
+}
+
+function showValidationSummary(items) {
+  const box = document.getElementById('messageBox');
+  const labels = items.map(function(item) { return item.label; }).filter(Boolean);
+  box.className = 'message error';
+  box.setAttribute('role', 'alert');
+  box.setAttribute('tabindex', '-1');
+  box.innerHTML = "\u003cp class=\"message-title\">" + escapeHtml(FORM_REQUIRED_MESSAGE) + "\u003c/p>"
+    + (labels.length
+      ? "\u003cp class=\"message-list\">Missing fields: " + escapeHtml(labels.join(", ")) + "\u003c/p>"
+      : '');
+}
+
+function normalizeBackendMissingFields(response) {
+  const raw = []
+    .concat(response && Array.isArray(response.missing_fields) ? response.missing_fields : [])
+    .concat(response && Array.isArray(response.missingFields) ? response.missingFields : [])
+    .concat(response && response.data && Array.isArray(response.data.missing_fields) ? response.data.missing_fields : [])
+    .concat(response && response.data && Array.isArray(response.data.missingFields) ? response.data.missingFields : []);
+  const fields = getActiveValidationFields ? getActiveValidationFields() : getCategoryFormConfig(getValue('category1')).fields;
+  return raw.map(function(item) {
+    const key = normalizeFieldName(String(item || '').trim());
+    const field = fields[key] || BASE_FORM_FIELD_CONFIG[key];
+    return {
+      fieldName: key,
+      label: field && field.label ? field.label : String(item || '').trim(),
+      control: field ? getFieldControl(field) : null,
+      message: REQUIRED_FIELD_MESSAGE
+    };
+  }).filter(function(item) {
+    return item.label;
+  });
+}
+
+function showBackendRequiredError(response) {
+  const items = normalizeBackendMissingFields(response);
+  if (items.length) {
+    items.forEach(function(item) {
+      const field = getActiveValidationFields()[item.fieldName] || BASE_FORM_FIELD_CONFIG[item.fieldName];
+      if (field && isFieldVisibleForValidation(field)) {
+        setFieldError(item.fieldName, field, item.message);
+      }
+    });
+    showValidationSummary(items);
+    return;
+  }
+
+  const box = document.getElementById('messageBox');
+  box.className = 'message error';
+  box.setAttribute('role', 'alert');
+  box.setAttribute('tabindex', '-1');
+  box.innerHTML = "\u003cp class=\"message-title\">" + escapeHtml(FORM_REQUIRED_MESSAGE) + "\u003c/p>"
+    + "\u003cp class=\"message-list\">The server could not accept the required fields. Reload the page and try again.\u003c/p>";
+}
+
+
+function clearMessage() {
+  const box = document.getElementById('messageBox');
+  box.className = 'message';
+  box.textContent = '';
+  box.removeAttribute('role');
+  box.removeAttribute('tabindex');
+}
+
+async function fetchJson(url, options) {
+  if (!options) {
+    return DATA_SOURCES.fetchJsonWithTimeout(url, 12000);
+  }
+
+  const res = await fetch(url, options || {});
+  if (!res.ok) {
+    throw new Error('Network error for ' + url);
+  }
+  return await res.json();
+}
+
+async function fetchCommunityPostsData() {
+  return await DATA_SOURCES.fetchJsonWithTimeout(COMMUNITY_STATIC_POSTS_URL, STATIC_DATA_TIMEOUT_MS);
+}
+
+function buildCategoryMap(rows) {
+  categoryMap = SUBCATEGORY_OPTIONS;
+}
+
+function renderCategory1() {
+  const cat1 = document.getElementById('category1');
+  const values = Object.keys(SUBCATEGORY_OPTIONS);
+
+  cat1.innerHTML =
+    "\u003coption value=\"\">Choose a post category\u003c/option>" +
+    values.map(function(value) {
+      return "\u003coption value=\"" + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + "\u003c/option>";
+    }).join('');
+}
+
+function renderCategory2(selectedCategory1) {
+  const cat2 = document.getElementById('category2');
+  const values = SUBCATEGORY_OPTIONS[selectedCategory1] || [];
+  const placeholder = selectedCategory1 ? "Choose a subcategory" : "Choose a category first";
+
+  cat2.innerHTML =
+    "\u003coption value=\"\">" + escapeHtml(placeholder) + "\u003c/option>" +
+    values.map(function(value) {
+      return "\u003coption value=\"" + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + "\u003c/option>";
+    }).join('');
+}
+
+async function loadCategories() {
+  buildCategoryMap();
+  renderCategory1();
+  renderCategory2('');
+  updateCategoryForm('');
+}
+
+function getCategoryFormConfig(category1) {
+  const categoryConfig = CATEGORY_FORM_CONFIG[category1] || {};
+  const fields = {};
+  Object.keys(BASE_FORM_FIELD_CONFIG).forEach(function(fieldName) {
+    fields[fieldName] = Object.assign(
+      {},
+      BASE_FORM_FIELD_CONFIG[fieldName],
+      categoryConfig.fields && categoryConfig.fields[fieldName] ? categoryConfig.fields[fieldName] : {}
+    );
+  });
+
+  const locationRequired = categoryConfig.locationRequired !== undefined
+    ? categoryConfig.locationRequired
+    : true;
+  fields.country.required = locationRequired;
+  fields.city.required = locationRequired;
+  fields.custom_location.required = locationRequired;
+
+  return {
+    locationRequired,
+    fields
+  };
+}
+
+function getFieldControl(fieldConfig) {
+  return fieldConfig && fieldConfig.inputId ? document.getElementById(fieldConfig.inputId) : null;
+}
+
+function getFieldLabel(fieldConfig) {
+  if (!fieldConfig) return null;
+  if (fieldConfig.labelId) return document.getElementById(fieldConfig.labelId);
+  if (fieldConfig.inputId) return document.querySelector('label[for="' + fieldConfig.inputId + '"]');
+  return null;
+}
+
+function getFieldWrapper(fieldConfig) {
+  if (!fieldConfig) return null;
+  if (fieldConfig.fieldId) return document.getElementById(fieldConfig.fieldId);
+  const control = getFieldControl(fieldConfig);
+  return control ? control.closest('.form-field, .full') : null;
+}
+
+function setLabelText(label, text, required) {
+  if (!label) return;
+  label.textContent = text;
+  if (required) {
+    const mark = document.createElement('span');
+    mark.className = 'required-mark';
+    mark.textContent = '*';
+    label.appendChild(mark);
+  }
+}
+
+function clearControlValue(control) {
+  if (!control) return;
+  if (control.type === 'checkbox' || control.type === 'radio') {
+    control.checked = false;
+    return;
+  }
+  if (control.type === 'file') {
+    control.value = '';
+    return;
+  }
+  control.value = '';
+}
+
+function syncDescribedBy(control, errorId, shouldInclude) {
+  if (!control || !errorId) return;
+  const values = (control.getAttribute('aria-describedby') || '')
+    .split(/\s+/)
+    .filter(Boolean)
+    .filter(function(value) { return value !== errorId; });
+  if (shouldInclude) values.push(errorId);
+  if (values.length) control.setAttribute('aria-describedby', values.join(' '));
+  else control.removeAttribute('aria-describedby');
+}
+
+function clearFieldError(fieldName) {
+  const normalizedFieldName = normalizeFieldName(fieldName);
+  const baseConfig = BASE_FORM_FIELD_CONFIG[normalizedFieldName];
+  if (!baseConfig) return;
+
+  const wrapper = getFieldWrapper(baseConfig);
+  const control = getFieldControl(baseConfig);
+  if (wrapper) {
+    wrapper.classList.remove('has-error');
+    wrapper.querySelectorAll('.field-error[data-field-error]').forEach(function(error) {
+      syncDescribedBy(control, error.id, false);
+      error.remove();
+    });
+  }
+  if (control) {
+    control.removeAttribute('aria-invalid');
+  }
+}
+
+function clearAllFieldErrors() {
+  FORM_FIELD_ORDER.forEach(clearFieldError);
+}
+
+function clearMessageIfNoFieldErrors() {
+  if (!document.querySelector('.has-error')) {
+    clearMessage();
+  }
+}
+
+function setFieldError(fieldName, fieldConfig, message) {
+  const wrapper = getFieldWrapper(fieldConfig);
+  const control = getFieldControl(fieldConfig);
+  if (!wrapper || !control) return;
+  const errorId = (fieldConfig.inputId || fieldName) + 'Error';
+  let error = wrapper.querySelector('#' + errorId);
+  if (!error) {
+    error = document.createElement('p');
+    error.id = errorId;
+    error.className = 'field-error';
+    error.dataset.fieldError = 'true';
+    wrapper.appendChild(error);
+  }
+  error.textContent = message || REQUIRED_FIELD_MESSAGE;
+  wrapper.classList.add('has-error');
+  control.setAttribute('aria-invalid', 'true');
+  syncDescribedBy(control, errorId, true);
+}
+
+function resetControlValidationState(fieldName, fieldConfig) {
+  const field = fieldConfig || BASE_FORM_FIELD_CONFIG[normalizeFieldName(fieldName)];
+  const control = getFieldControl(field);
+  if (!field) return;
+  clearFieldError(fieldName);
+  if (control) {
+    control.required = false;
+    control.removeAttribute('aria-invalid');
+    if (control.setCustomValidity) control.setCustomValidity('');
+  }
+}
+
+function applyFieldConfig(fieldName, fieldConfig) {
+  const field = fieldConfig || {};
+  const control = getFieldControl(field);
+  const label = getFieldLabel(field);
+  const wrapper = field.fieldId ? document.getElementById(field.fieldId) : null;
+  const visible = field.visible !== false;
+  const required = visible && field.required === true;
+
+  resetControlValidationState(fieldName, field);
+
+  if (wrapper) {
+    wrapper.classList.toggle('hidden', !visible);
+    wrapper.setAttribute('aria-hidden', visible ? 'false' : 'true');
+  }
+
+  if (label && field.label) {
+    setLabelText(label, field.label, required);
+  }
+
+  if (control) {
+    control.disabled = !visible;
+    control.required = required;
+    if (field.placeholder !== undefined && 'placeholder' in control) {
+      control.placeholder = field.placeholder;
+    }
+    if (!visible) {
+      clearControlValue(control);
+    }
+  }
+}
+
+function updateLocationRequiredState(config) {
+  const locationRequired = Boolean(config && config.locationRequired);
+  const countryField = config.fields.country;
+  const cityFieldConfig = config.fields.city;
+  const customFieldConfig = config.fields.custom_location;
+  const country = getFieldControl(countryField);
+  const city = getFieldControl(cityFieldConfig);
+  const customInput = getFieldControl(customFieldConfig);
+  const cityWrapper = document.getElementById('cityField');
+  const customWrapper = document.getElementById('customLocationField');
+  const needsCustom = customWrapper && !customWrapper.classList.contains('hidden');
+
+  if (country) country.required = locationRequired;
+  setLabelText(getFieldLabel(countryField), countryField.label, locationRequired);
+  if (!locationRequired) clearFieldError('country');
+
+  if (city) {
+    city.required = locationRequired && !city.disabled && !(cityWrapper && cityWrapper.classList.contains('hidden'));
+  }
+  setLabelText(getFieldLabel(cityFieldConfig), cityFieldConfig.label, locationRequired && city && !city.disabled && !(cityWrapper && cityWrapper.classList.contains('hidden')));
+  if (!(city && city.required)) clearFieldError('city');
+
+  if (customInput) {
+    customInput.required = locationRequired && needsCustom;
+  }
+  setLabelText(getFieldLabel(customFieldConfig), customFieldConfig.label, locationRequired && needsCustom);
+  if (!(customInput && customInput.required)) clearFieldError('custom_location');
+}
+
+function updateCategoryForm(selectedCategory1) {
+  const config = getCategoryFormConfig(selectedCategory1);
+
+  FORM_FIELD_ORDER.forEach(function(fieldName) {
+    resetControlValidationState(fieldName, config.fields[fieldName]);
+  });
+
+  FORM_FIELD_ORDER.forEach(function(fieldName) {
+    applyFieldConfig(fieldName, config.fields[fieldName]);
+  });
+
+  updateCustomLocationVisibility();
+  updateLocationRequiredState(config);
+
+  if (selectedCategory1 === '質問') {
+    ['country', 'city', 'custom_location', 'price', 'availability_date', 'nickname'].forEach(function(fieldName) {
+      const field = config.fields[fieldName];
+      const control = getFieldControl(field);
+      if (control) {
+        control.required = false;
+        control.removeAttribute('aria-invalid');
+      }
+      clearFieldError(fieldName);
+    });
+  }
+}
+
+function isWrapperHidden(fieldConfig) {
+  const wrapper = getFieldWrapper(fieldConfig);
+  return Boolean(wrapper && wrapper.classList.contains('hidden'));
+}
+
+function clearHiddenConfiguredFields() {
+  const config = getCategoryFormConfig(getValue('category1'));
+  FORM_FIELD_ORDER.forEach(function(fieldName) {
+    const field = config.fields[fieldName];
+    const control = getFieldControl(field);
+    const shouldClear = field && (field.visible === false || isWrapperHidden(field) || (control && control.disabled));
+    if (!shouldClear) return;
+    if (control) {
+      clearControlValue(control);
+      control.required = false;
+      control.removeAttribute('aria-invalid');
+    }
+    clearFieldError(fieldName);
+  });
+}
+
+function dateLabelForCategory(category1, category2) {
+  return getCategoryFormConfig(category1).fields.availability_date.label || "Approximate date";
+}
+
+function updateDateFieldLabel() {
+  const config = getCategoryFormConfig(getValue('category1'));
+  applyFieldConfig('availability_date', config.fields.availability_date);
+}
+
+function renderCountryOptions() {
+  const country = document.getElementById('country');
+  if (!country) return;
+  const current = country.value || 'ドイツ';
+  const countries = COMMUNITY_LOCATION_CONFIG.countries || [];
+  country.innerHTML = countries.map(function(value) {
+    return "\u003coption value=\"" + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + "\u003c/option>";
+  }).join('');
+  country.value = countries.includes(current) ? current : 'ドイツ';
+}
+
+function renderCityOptions() {
+  const country = getValue('country') || 'ドイツ';
+  const city = document.getElementById('city');
+  const cityField = document.getElementById('cityField');
+  const customField = document.getElementById('customLocationField');
+  const customInput = document.getElementById('custom_location');
+  if (!city || !cityField || !customField || !customInput) return;
+
+  const options = COMMUNITY_LOCATION_CONFIG.regionsByCountry[country] || [];
+  const usesCitySelect = options.length > 0;
+  const formConfig = getCategoryFormConfig(getValue('category1'));
+  cityField.classList.toggle('hidden', !usesCitySelect);
+  city.disabled = !usesCitySelect;
+  city.required = usesCitySelect && formConfig.locationRequired;
+  if (!usesCitySelect) clearFieldError('city');
+
+  if (usesCitySelect) {
+    const current = city.value;
+    city.innerHTML = "\u003coption value=\"\">Select an option\u003c/option>" + options.map(function(value) {
+      return "\u003coption value=\"" + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + "\u003c/option>";
+    }).join('');
+    if (options.includes(current)) city.value = current;
+  } else {
+    city.innerHTML = "\u003coption value=\"\">\u003c/option>";
+    city.value = country === 'オンライン' ? 'オンライン' : '';
+  }
+
+  updateCustomLocationVisibility();
+  updateLocationRequiredState(formConfig);
+  updateRegionFromCity();
+}
+
+function updateCustomLocationVisibility() {
+  const country = getValue('country');
+  const city = document.getElementById('city');
+  const customField = document.getElementById('customLocationField');
+  const customInput = document.getElementById('custom_location');
+  if (!city || !customField || !customInput) return;
+
+  const needsCustom = country === 'その他' || city.value === 'その他';
+  const formConfig = getCategoryFormConfig(getValue('category1'));
+  customField.classList.toggle('hidden', !needsCustom);
+  customField.setAttribute('aria-hidden', needsCustom ? 'false' : 'true');
+  customInput.required = needsCustom && formConfig.locationRequired;
+  customInput.placeholder = country === 'その他'
+    ? "e.g. near Paris, near London or mainly online"
+    : "e.g. near Erlangen or Bremen";
+  if (!needsCustom) {
+    customInput.value = '';
+    clearFieldError('custom_location');
+  }
+  updateLocationRequiredState(formConfig);
+}
+
+function getSubmissionCity() {
+  const country = getValue('country');
+  const city = document.getElementById('city');
+  const custom = getValue('custom_location');
+  if (country === 'オンライン') return 'オンライン';
+  if (country === 'その他') return custom;
+  if (city && city.value === 'その他') return custom;
+  return city ? city.value.trim() : '';
+}
+
+function updateRegionFromCity() {
+  const region = document.getElementById('region');
+  if (!region) return;
+  const country = getValue('country');
+  if (country === 'オンライン') {
+    region.value = 'オンライン';
+    return;
+  }
+  region.value = country || '';
+}
+
+function isElementHidden(element) {
+  if (!element) return true;
+  if (element.hidden) return true;
+  const style = window.getComputedStyle ? window.getComputedStyle(element) : null;
+  return Boolean(style && (style.display === 'none' || style.visibility === 'hidden'));
+}
+
+function isFieldVisibleForValidation(fieldConfig) {
+  if (!fieldConfig || fieldConfig.visible === false) return false;
+  const control = getFieldControl(fieldConfig);
+  if (!control || control.disabled) return false;
+  const wrapper = getFieldWrapper(fieldConfig);
+  if (wrapper && (wrapper.classList.contains('hidden') || wrapper.getAttribute('aria-hidden') === 'true' || isElementHidden(wrapper))) {
+    return false;
+  }
+  return !isElementHidden(control);
+}
+
+function isFieldRequiredForActiveCategory(fieldName, fieldConfig) {
+  if (!fieldConfig || fieldConfig.required !== true) return false;
+  if (getValue('category1') === '質問') {
+    return QUESTION_REQUIRED_FIELDS.includes(fieldName);
+  }
+  return isFieldVisibleForValidation(fieldConfig);
+}
+
+function isFieldEmpty(control) {
+  if (!control) return true;
+  if (control.type === 'checkbox' || control.type === 'radio') return !control.checked;
+  if (control.type === 'file') return !selectedImageFiles.length;
+  return !String(control.value || '').trim();
+}
+
+function getActiveValidationFields() {
+  return getCategoryFormConfig(getValue('category1')).fields;
+}
+
+function validatePostForm() {
+  const config = getCategoryFormConfig(getValue('category1'));
+  const invalidItems = [];
+  clearAllFieldErrors();
+  clearHiddenConfiguredFields();
+
+  FORM_FIELD_ORDER.forEach(function(fieldName) {
+    const field = config.fields[fieldName];
+    const control = getFieldControl(field);
+    if (!field || !control) return;
+    if (!isFieldVisibleForValidation(field)) return;
+
+    const required = isFieldRequiredForActiveCategory(fieldName, field);
+    if (required && isFieldEmpty(control)) {
+      invalidItems.push({ fieldName: fieldName, label: field.label, control: control, message: REQUIRED_FIELD_MESSAGE });
+      setFieldError(fieldName, field, REQUIRED_FIELD_MESSAGE);
+      return;
+    }
+
+    if (!isFieldEmpty(control) && typeof control.checkValidity === 'function' && !control.checkValidity()) {
+      invalidItems.push({ fieldName: fieldName, label: field.label, control: control, message: INVALID_FIELD_MESSAGE });
+      setFieldError(fieldName, field, INVALID_FIELD_MESSAGE);
+    }
+  });
+
+  if (invalidItems.length) {
+    showValidationSummary(invalidItems);
+    const first = invalidItems[0].control;
+    const target = getFieldWrapper(config.fields[invalidItems[0].fieldName]) || first;
+    requestAnimationFrame(function() {
+      (target || document.getElementById('messageBox')).scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (first && typeof first.focus === 'function') first.focus({ preventScroll: true });
+    });
+    return false;
+  }
+
+  return true;
+}
+
+function getSubmissionFieldValue(fieldName) {
+  const config = getCategoryFormConfig(getValue('category1'));
+  const field = config.fields[fieldName];
+  if (!isFieldVisibleForValidation(field)) {
+    clearControlValue(getFieldControl(field));
+    return '';
+  }
+  if (fieldName === 'availability_date') return getValue('date_value');
+  return getValue(field.inputId || fieldName);
+}
+
+function escapeHtml(value) {
+  return String(value || '')
+    .replaceAll('&', '&amp;')
+    .replaceAll("\u003c", '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#039;');
+}
+
+function getSelectedLabel(name) {
+  const element = document.querySelector('[name="' + name + '"]');
+  if (!element) return '';
+  if (element.tagName === 'SELECT') {
+    const option = element.selectedOptions && element.selectedOptions[0];
+    return option && option.value ? option.textContent.trim() : '';
+  }
+  return element.value.trim();
+}
+
+function getImageNamesFromInputs() {
+  return selectedImageFiles.map(function(file) {
+    return file.name;
+  });
+}
+
+function getImageObjectUrl(file) {
+  if (!selectedImageObjectUrls.has(file)) {
+    selectedImageObjectUrls.set(file, URL.createObjectURL(file));
+  }
+  return selectedImageObjectUrls.get(file);
+}
+
+function revokeImageObjectUrl(file) {
+  const url = selectedImageObjectUrls.get(file);
+  if (url) URL.revokeObjectURL(url);
+  selectedImageObjectUrls.delete(file);
+}
+
+function revokeAllImageObjectUrls() {
+  selectedImageObjectUrls.forEach(function(url) { URL.revokeObjectURL(url); });
+  selectedImageObjectUrls.clear();
+}
+
+function getPreviewModalImageObjectUrl(file) {
+  if (!previewModalImageObjectUrls.has(file)) {
+    previewModalImageObjectUrls.set(file, URL.createObjectURL(file));
+  }
+  return previewModalImageObjectUrls.get(file);
+}
+
+function revokePreviewModalImageObjectUrl(file) {
+  const url = previewModalImageObjectUrls.get(file);
+  if (url) URL.revokeObjectURL(url);
+  previewModalImageObjectUrls.delete(file);
+}
+
+function revokeAllPreviewModalImageObjectUrls() {
+  previewModalImageObjectUrls.forEach(function(url) { URL.revokeObjectURL(url); });
+  previewModalImageObjectUrls.clear();
+}
+
+function renderImagePreviews() {
+  const list = document.getElementById('imagePreviewList');
+  if (!list) return;
+  list.innerHTML = selectedImageFiles.map(function(file, index) {
+    const url = getImageObjectUrl(file);
+    return `
+      <div class="image-preview-item">
+        <img src="${escapeHtml(url)}" alt="${escapeHtml(file.name)}">
+        <button type="button" data-remove-image="${index}">Remove</button>
+      </div>
+    `;
+  }).join('');
+
+  list.querySelectorAll('[data-remove-image]').forEach(function(button) {
+    button.addEventListener('click', function() {
+      const removed = selectedImageFiles.splice(Number(button.dataset.removeImage), 1)[0];
+      if (removed) {
+        revokeImageObjectUrl(removed);
+        revokePreviewModalImageObjectUrl(removed);
+      }
+      renderImagePreviews();
+    });
+  });
+}
+
+function addImageFiles(files) {
+  const providedFiles = Array.from(files || []);
+  const nextFiles = providedFiles.filter(function(file) {
+    return ['image/jpeg', 'image/png', 'image/webp'].includes(file.type);
+  });
+  if (!nextFiles.length) {
+    if (providedFiles.length) showMessage('error', "Choose an image in JPG, PNG or WebP format.");
+    return;
+  }
+  const availableSlots = Math.max(0, 3 - selectedImageFiles.length);
+  const accepted = nextFiles.slice(0, availableSlots);
+  selectedImageFiles = selectedImageFiles.concat(accepted);
+  renderImagePreviews();
+  if (nextFiles.length > availableSlots) {
+    showMessage('error', "You can select up to three images.");
+  }
+}
+
+function getResponsePostId(response) {
+  if (!response || typeof response !== 'object') return '';
+  const direct = response.post_id || response.postId || response.id || response._id;
+  if (direct) return String(direct);
+  const nested = response.data || response.item || response.post;
+  if (nested && typeof nested === 'object') {
+    return String(nested.post_id || nested.postId || nested.id || nested._id || '');
+  }
+  return '';
+}
+
+function getResponseValue(response, keys) {
+  if (!response || typeof response !== 'object') return '';
+  for (const key of keys) {
+    if (response[key]) return String(response[key]);
+  }
+  const nested = response.data || response.item || response.post;
+  if (nested && typeof nested === 'object') {
+    for (const key of keys) {
+      if (nested[key]) return String(nested[key]);
+    }
+  }
+  return '';
+}
+
+function buildSubmissionSnapshot(response, imageNames) {
+  clearHiddenConfiguredFields();
+  updateRegionFromCity();
+  const responsePostId = getResponsePostId(response);
+  const dateLabel = dateLabelForCategory(getValue('category1'), getValue('category2'));
+  return {
+    submittedAt: new Date().toISOString(),
+    category1: getValue('category1'),
+    category2: getValue('category2'),
+    title: getValue('title'),
+    body: getValue('body'),
+    country: getValue('country'),
+    city: getSubmissionCity(),
+    price: getValue('price'),
+    availability_date: getValue('date_value'),
+    date_label: dateLabel,
+    date_value: getValue('date_value'),
+    nickname: getValue('nickname'),
+    responsePostId,
+    publicUrl: getResponseValue(response, ['public_url', 'publicUrl']) || (responsePostId ? "/germany/en/community/post/?id=" + encodeURIComponent(responsePostId) : ''),
+    manageUrl: getResponseValue(response, ['manage_url', 'manageUrl']),
+    emailSent: getResponseValue(response, ['email_sent', 'emailSent']),
+    imageNames: imageNames || getImageNamesFromInputs(),
+    cancellationRequested: false
+  };
+}
+
+function saveLastSubmission(snapshot) {
+  const value = JSON.stringify(snapshot);
+  try {
+    sessionStorage.setItem(LAST_SUBMISSION_KEY, value);
+    return;
+  } catch (error) {
+    try {
+      localStorage.setItem(LAST_SUBMISSION_KEY, value);
+    } catch (storageError) {
+      console.warn('Could not store community submission snapshot:', storageError);
+    }
+  }
+}
+
+function previewFact(label, value) {
+  if (!value) return '';
+  return "\u003cdiv class=\"fact\">\u003cdiv class=\"fact-label\">" + escapeHtml(label) + "\u003c/div>\u003cdiv class=\"fact-value\">" + escapeHtml(value) + "\u003c/div>\u003c/div>";
+}
+
+function renderPostPreview() {
+  const content = document.getElementById('postPreviewContent');
+  if (!content) return;
+
+  const snapshot = buildSubmissionSnapshot(null, getImageNamesFromInputs());
+  const title = snapshot.title || "Preview post";
+  const hasTitleAndBody = Boolean(snapshot.title && snapshot.body);
+  const imageNames = snapshot.imageNames || [];
+  const previewMedia = selectedImageFiles.length
+    ? "\u003cdiv class=\"preview-selected-images\">" + selectedImageFiles.map(function(file) {
+        return "\u003cfigure class=\"preview-selected-image\">\u003cimg src=\"" + escapeHtml(getPreviewModalImageObjectUrl(file)) + "\" alt=\"Selected image " + escapeHtml(file.name) + "\">\u003cfigcaption>" + escapeHtml(file.name) + "\u003c/figcaption>\u003c/figure>";
+      }).join('') + "\u003c/div>"
+    : "\u003cimg class=\"preview-default-image\" src=\"" + escapeHtml(DEFAULT_IMAGE) + "\" alt=\"Default card when no image is provided\">\u003cspan class=\"trust-badge\">No image\u003c/span>";
+
+  content.innerHTML = `
+    <div class="preview-detail-layout">
+      <div class="preview-detail-media">
+        ${previewMedia}
+      </div>
+      <div class="preview-detail-content">
+        <span class="category-badge">${escapeHtml(postEdition.displayLabel(snapshot.category1) || "No category selected")}</span>
+        <span class="subcategory-badge">${escapeHtml(postEdition.displayLabel(snapshot.category2) || "No subcategory selected")}</span>
+        <h2 id="postPreviewTitle">${escapeHtml(title)}</h2>
+        <div class="preview-detail-meta">
+          ${snapshot.price ? `<span class="price-badge">${escapeHtml(snapshot.price)}</span>` : ''}
+          ${imageNames.length ? `<span class="trust-badge">Photos: ${imageNames.length}</span>` : ''}
+        </div>
+        <div class="preview-detail-facts">
+          ${previewFact("Country", postEdition.displayLabel(snapshot.country))}
+          ${previewFact("City", postEdition.displayLabel(snapshot.city))}
+          ${previewFact(snapshot.date_label, snapshot.date_value)}
+          ${previewFact("Nickname", snapshot.nickname)}
+        </div>
+        ${hasTitleAndBody
+          ? `<p class="preview-detail-body">${escapeHtml(snapshot.body)}</p>`
+          : "\u003cp class=\"preview-detail-body preview-empty-message\">Enter a title and description to preview your post.\u003c/p>"}
+        <p class="preview-note">Your private email address does not appear in the public preview.</p>
+      </div>
+    </div>
+  `;
+}
+
+let previewLastFocused = null;
+const PREVIEW_FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
+function openPostPreview(event) {
+  const modal = document.getElementById('postPreviewModal');
+  const card = modal ? modal.querySelector('.modal-card') : null;
+  if (!modal || !card) return;
+  revokeAllPreviewModalImageObjectUrls();
+  renderPostPreview();
+  previewLastFocused = event?.currentTarget instanceof HTMLElement
+    ? event.currentTarget
+    : document.activeElement;
+  modal.hidden = false;
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  card.focus({ preventScroll: true });
+}
+
+function closePostPreview() {
+  const modal = document.getElementById('postPreviewModal');
+  if (!modal || !modal.classList.contains('open')) return;
+  modal.classList.remove('open');
+  modal.hidden = true;
+  document.body.style.overflow = '';
+  revokeAllPreviewModalImageObjectUrls();
+  if (previewLastFocused?.isConnected && typeof previewLastFocused.focus === 'function') {
+    previewLastFocused.focus({ preventScroll: true });
+  }
+  previewLastFocused = null;
+}
+
+function trapPostPreviewFocus(event) {
+  const modal = document.getElementById('postPreviewModal');
+  if (event.key !== 'Tab' || !modal || !modal.classList.contains('open')) return;
+  const card = modal.querySelector('.modal-card');
+  const focusable = [...modal.querySelectorAll(PREVIEW_FOCUSABLE)].filter(function(element) {
+    return element instanceof HTMLElement
+      && !element.hidden
+      && element.getAttribute('aria-hidden') !== 'true'
+      && element.getClientRects().length > 0;
+  });
+  if (!focusable.length) {
+    event.preventDefault();
+    card?.focus({ preventScroll: true });
+    return;
+  }
+  const currentIndex = focusable.indexOf(document.activeElement);
+  if (event.shiftKey && currentIndex <= 0) {
+    event.preventDefault();
+    focusable[focusable.length - 1].focus({ preventScroll: true });
+  } else if (!event.shiftKey && (currentIndex === -1 || currentIndex === focusable.length - 1)) {
+    event.preventDefault();
+    focusable[0].focus({ preventScroll: true });
+  }
+}
+
+function normalize(value) {
+  return String(value || '').trim().toLowerCase();
+}
+
+function field(post, names) {
+  for (const name of names) {
+    if (post && post[name] !== undefined && post[name] !== null && String(post[name]).trim() !== '') return post[name];
+  }
+  return '';
+}
+
+function splitMediaValue(value) {
+  if (!value) return [];
+  if (Array.isArray(value)) return value.flatMap(splitMediaValue);
+  if (typeof value === 'object') return Object.values(value).flatMap(splitMediaValue);
+  const text = String(value).trim();
+  if (!text || ['#', 'n/a', 'null', 'undefined'].includes(text.toLowerCase())) return [];
+  if (/^\s*[\[{]/.test(text)) {
+    try {
+      return splitMediaValue(JSON.parse(text));
+    } catch (error) {
+      return [text];
+    }
+  }
+  return text.split(/[\n,;]/).map(function(item) { return item.trim(); }).filter(function(item) {
+    return item && !['#', 'n/a', 'null', 'undefined'].includes(item.toLowerCase());
+  });
+}
+
+function normalizeImageSrc(src) {
+  const shared = window.JCONNECT_COMMUNITY_SHARED;
+  if (shared && typeof shared.normalizeImageSrc === 'function') {
+    return shared.normalizeImageSrc(src);
+  }
+  const value = String(src || '').trim();
+  if (!value) return '';
+  try {
+    const url = new URL(value, location.href);
+    if (url.hostname.includes('drive.google.com')) {
+      const fileMatch = url.pathname.match(/\/file\/d\/([^/]+)/);
+      const id = fileMatch && fileMatch[1] ? fileMatch[1] : url.searchParams.get('id');
+      if (id) return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w1200';
+    }
+    return url.href;
+  } catch (error) {
+    return value;
+  }
+}
+
+function getImages(post) {
+  const shared = window.JCONNECT_COMMUNITY_SHARED;
+  if (shared && typeof shared.getCommunityPostImages === 'function') {
+    return shared.getCommunityPostImages(post);
+  }
+  const values = [
+    post.images,
+    post._images,
+    post.image_url_1,
+    post.image_url_2,
+    post.image_url_3,
+    field(post, ['image']),
+    field(post, ['image_url']),
+    field(post, ['imageUrl']),
+    post.image_urls,
+    post.photos,
+    field(post, ['thumbnail', 'thumbnail_url', 'photo', 'photoUrl', 'photo_url', 'first_image']),
+    post.image1,
+    post.image2,
+    post.image3
+  ];
+
+  return Array.from(new Set(values.flatMap(splitMediaValue).map(normalizeImageSrc).filter(function(src) {
+    const isDefault = src === DEFAULT_IMAGE || (function() {
+      try {
+        return new URL(src, location.href).pathname === DEFAULT_IMAGE;
+      } catch (error) {
+        return false;
+      }
+    })();
+    if (isDefault) return false;
+    return shared && typeof shared.isAllowedCommunityImageUrl === 'function'
+      ? shared.isAllowedCommunityImageUrl(src)
+      : /^\/assets\//.test(src);
+  })));
+}
+
+function getCommunityThumbnail(post) {
+  const shared = window.JCONNECT_COMMUNITY_SHARED;
+  if (shared && typeof shared.getCommunityThumbnail === 'function') {
+    return shared.getCommunityThumbnail(post);
+  }
+  return getImages(post)[0] || DEFAULT_IMAGE;
+}
+
+function getPostId(post, index) {
+  return String(field(post, ['post_id', 'postId', 'id', '_id']) || 'community-' + (index + 1));
+}
+
+function getDisplayCategoryRaw(post) {
+  return [post.category1, post.category2]
+    .filter(Boolean)
+    .join(' / ')
+    .replace(/教えます/g, 'レッスン');
+}
+
+function getLocation(post) {
+  return [field(post, ['city', 'town']), field(post, ['region', 'state', 'area'])].filter(Boolean).join(' / ') || "Location not specified";
+}
+
+function getPrice(post) {
+  return String(field(post, ['price', 'amount', 'fee']) || '').trim();
+}
+
+function isFree(post) {
+  const price = normalize(getPrice(post));
+  const text = normalize([post.title, post.body, post.category1, post.category2].join(' '));
+  return (!price && text.includes('譲')) || ['0', '0円', '0 eur', '0€', 'free', 'gratis', 'kostenlos', '無料'].some(function(word) { return price.includes(word); }) || text.includes('無料');
+}
+
+function isUrgent(post) {
+  return normalize([post.title, post.body, post.category1, post.category2, post.tags].join(' ')).match(/急募|急ぎ|至急|urgent|asap/) !== null;
+}
+
+function isJapaneseOk(post) {
+  return normalize([post.title, post.body, post.category1, post.category2, post.tags].join(' ')).match(/日本語|japanese|日本人/) !== null;
+}
+
+function normalizeExplicitPostType(value) {
+  const text = String(value || '').trim();
+  if (!text) return '';
+  return text === '教えます' ? 'レッスン' : text;
+}
+
+function validPostType(value) {
+  const text = normalizeExplicitPostType(value);
+  return Object.keys(SUBCATEGORY_OPTIONS).filter(function(type) { return type !== 'すべて'; }).includes(text) ? text : '';
+}
+
+function inferPostType(post) {
+  const explicit = ['category1', 'postType', 'type', 'purpose']
+    .map(function(name) { return validPostType(post && post[name]); })
+    .find(Boolean);
+  if (explicit) return explicit;
+
+  const text = normalize([post.title, post.body, post.tags].join(' '));
+  if (text.includes('売ります') || text.includes('売り') || text.includes('販売')) return '売ります';
+  if (text.includes('買います') || text.includes('買いたい') || text.includes('購入')) return '買います';
+  if (text.includes('譲') || text.includes('無料') || text.includes('差し上げ')) return '譲ります';
+  if (text.includes('探しています') || text.includes('探し') || text.includes('募集')) {
+    if (text.includes('友達') || text.includes('仲間')) return '友達募集';
+    return '探しています';
+  }
+  if (text.includes('友達') || text.includes('仲間') || text.includes('カフェ')) return '友達募集';
+  if (text.includes('教えます') || text.includes('レッスン') || text.includes('講座')) return 'レッスン';
+  if (text.includes('イベント') || text.includes('交流会')) return 'イベント';
+  if (text.includes('アルバイト') || text.includes('求人') || text.includes('仕事') || text.includes('バイト')) return 'アルバイト';
+  if (text.includes('質問') || text.includes('相談') || text.includes('教えて')) return '質問';
+  return '質問';
+}
+
+function knownSubcategory(value) {
+  const text = String(value || '').trim();
+  if (!text) return '';
+  return SUBCATEGORIES.includes(text) ? text : '';
+}
+
+function inferSubcategory(post) {
+  const explicit = field(post, ['subcategory', 'topic']);
+  const explicitCategory = knownSubcategory(explicit) || knownSubcategory(post.category2);
+  if (explicitCategory) return explicitCategory;
+  const text = normalize([explicit, post.category1, post.category2, post.title, post.body, post.tags].join(' '));
+  if (text.includes('帰国売り')) return '帰国売り';
+  if (text.includes('家電') || text.includes('家具') || text.includes('冷蔵庫') || text.includes('洗濯機') || text.includes('電子レンジ') || text.includes('ソファ') || text.includes('ベッド')) return '家具・家電';
+  if (text.includes('生活用品') || text.includes('日用品') || text.includes('暮らし')) return '生活用品';
+  if (text.includes('子ども用品') || text.includes('子育て') || text.includes('幼稚園')) return '子ども用品';
+  if (text.includes('本') || text.includes('教材')) return '本・教材';
+  if (text.includes('車') || text.includes('自転車') || text.includes('交通')) return '車・自転車';
+  if (text.includes('部屋') || text.includes('住まい') || text.includes('wg') || text.includes('家探し') || text.includes('物件')) return '部屋・住まい';
+  if (text.includes('引っ越し') || text.includes('引越') || text.includes('運搬')) return '引っ越し・運搬';
+  if (text.includes('サービス') || text.includes('人探し')) return '人・サービス';
+  if (text.includes('情報')) return '情報';
+  if (text.includes('ママ友') || text.includes('パパ友')) return 'ママ友・パパ友';
+  if (text.includes('言語交換')) return '言語交換';
+  if (text.includes('趣味')) return '趣味仲間';
+  if (text.includes('地域交流')) return '地域交流';
+  if (text.includes('友達') || text.includes('仲間')) return '友達';
+  if (text.includes('交流会')) return '交流会';
+  if (text.includes('食事会')) return '食事会';
+  if (text.includes('子ども向け')) return '子ども向け';
+  if (text.includes('勉強会')) return '勉強会';
+  if (text.includes('オンライン')) return 'オンライン';
+  if (text.includes('ドイツ語') || text.includes('deutsch') || text.includes('german')) return 'ドイツ語';
+  if (text.includes('日本語') || text.includes('japanese')) return '日本語';
+  if (text.includes('英語') || text.includes('english')) return '英語';
+  if (text.includes('音楽')) return '音楽';
+  if (text.includes('スポーツ')) return 'スポーツ';
+  if (text.includes('家庭教師')) return '家庭教師';
+  if (text.includes('ビザ') || text.includes('滞在許可')) return 'ビザ・滞在許可';
+  if (text.includes('住民登録') || text.includes('役所')) return '住民登録・役所';
+  if (text.includes('保険')) return '保険';
+  if (text.includes('税金')) return '税金';
+  if (text.includes('病院') || text.includes('医療')) return '病院・医療';
+  if (text.includes('妊娠') || text.includes('出産')) return '妊娠・出産';
+  if (text.includes('kita') || text.includes('学校')) return 'Kita・学校';
+  if (text.includes('生活') || text.includes('手続')) return '生活一般';
+  if (text.includes('飲食') || text.includes('レストラン') || text.includes('カフェ')) return '飲食';
+  if (text.includes('販売')) return '販売';
+  if (text.includes('ベビーシッター')) return 'ベビーシッター';
+  if (text.includes('通訳') || text.includes('翻訳')) return '通訳・翻訳';
+  if (text.includes('単発')) return '単発';
+  if (text.includes('リモート')) return 'リモート';
+  return SUBCATEGORIES.includes(explicit) ? explicit : 'その他';
+}
+
+function dateValue(value) {
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? 0 : date.getTime();
+}
+
+function formatDate(value) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return "Date not specified";
+  return date.getFullYear() + '.' + String(date.getMonth() + 1).padStart(2, '0') + '.' + String(date.getDate()).padStart(2, '0');
+}
+
+function formatDateTime(value) {
+  const date = value ? new Date(value) : null;
+  if (!date || Number.isNaN(date.getTime())) return '';
+  return date.toLocaleString("en-GB", {
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit'
+  });
+}
+
+function normalizeStatus(value) {
+  const text = String(value || '').trim().toLowerCase();
+  if (!text) return 'active';
+  if (['active', 'closed', 'hidden', 'pending', 'deleted', 'inactive', 'expired'].includes(text)) return text;
+  return text;
+}
+
+function isExpired(post) {
+  const raw = field(post, ['expires_at', 'expiresAt']);
+  if (!raw) return false;
+  const time = new Date(raw).getTime();
+  return Number.isFinite(time) && time < Date.now();
+}
+
+function isPublicBoardPost(post) {
+  const shared = window.JCONNECT_COMMUNITY_SHARED;
+  if (typeof shared?.isPubliclyVisible === 'function') return shared.isPubliclyVisible(post, false);
+  return post._status === 'active' && !post._isExpired;
+}
+
+function normalizePost(post, index) {
+  const postType = inferPostType(post);
+  const subcategory = inferSubcategory(post);
+  const status = normalizeStatus(post.status);
+  const lastModifiedAt = field(post, ['last_modified_at', 'lastModifiedAt']);
+  const publicationDate = window.JCONNECT_COMMUNITY_SHARED?.communityPublicationDate?.(post)
+    || field(post, ['published_at', 'publishedAt', 'created_at', 'createdAt', 'date', 'timestamp']);
+  const updatedDate = window.JCONNECT_COMMUNITY_SHARED?.communityUpdatedDate?.(post) || '';
+  const images = getImages(post);
+  return {
+    id: post.id,
+    post_id: post.post_id,
+    detail_url: post.detail_url,
+    title: post.title,
+    body: post.body,
+    category1: post.category1,
+    category2: post.category2,
+    country: post.country,
+    region: post.region,
+    city: post.city,
+    nickname: post.nickname,
+    image_url_1: post.image_url_1,
+    image_url_2: post.image_url_2,
+    image_url_3: post.image_url_3,
+    images: post.images,
+    price: post.price,
+    availability_date: post.availability_date,
+    created_at: post.created_at,
+    updated_at: post.updated_at,
+    published_at: post.published_at,
+    last_modified_at: post.last_modified_at,
+    last_modified_action: post.last_modified_action,
+    status: post.status,
+    closed_at: post.closed_at,
+    _id: getPostId(post, index),
+    _title: field(post, ['title', 'name', 'subject']) || "Untitled post",
+    _body: field(post, ['body', 'description', 'message', 'content']) || '',
+    _postType: postType,
+    _postTypeSearch: postType === 'レッスン' ? 'レッスン 教えます' : postType,
+    _subcategory: subcategory,
+    _category: subcategory,
+    _categoryRaw: getDisplayCategoryRaw(post),
+    _location: getLocation(post),
+    _date: publicationDate,
+    _publicationDate: publicationDate,
+    _updatedDate: updatedDate,
+    _createdAt: field(post, ['created_at', 'createdAt', 'date', 'timestamp']),
+    _lastModifiedAt: lastModifiedAt,
+    _lastModifiedAction: field(post, ['last_modified_action', 'lastModifiedAction']),
+    _status: status,
+    _isActive: status === 'active',
+    _isClosed: status === 'closed',
+    _isExpired: isExpired(post),
+    _price: getPrice(post),
+    _images: images,
+    _contentImage: images[0] || DEFAULT_IMAGE,
+    _free: isFree(post),
+    _urgent: isUrgent(post),
+    _japaneseOk: isJapaneseOk(post)
+  };
+}
+
+function detailUrl(post) {
+  const url = new URL(location.pathname, location.origin);
+  url.searchParams.set('id', String(post._id));
+  return url.href;
+}
+
+function isSaved(postId) {
+  const saved = new Set(JSON.parse(localStorage.getItem(DETAIL_STORAGE_KEY) || '[]'));
+  return saved.has(String(postId));
+}
+
+function toggleDetailSaved(postId) {
+  const saved = new Set(JSON.parse(localStorage.getItem(DETAIL_STORAGE_KEY) || '[]'));
+  const id = String(postId);
+  if (saved.has(id)) saved.delete(id);
+  else saved.add(id);
+  localStorage.setItem(DETAIL_STORAGE_KEY, JSON.stringify(Array.from(saved)));
+  return saved.has(id);
+}
+
+function relationBucket(post, current) {
+  const sameType = post._postType === current._postType;
+  const sameSubcategory = post._subcategory === current._subcategory;
+  const sameRegion = post._location === current._location;
+  if (sameType && sameSubcategory && sameRegion) return 7;
+  if (sameType && sameSubcategory) return 6;
+  if (sameType && sameRegion) return 5;
+  if (sameSubcategory && sameRegion) return 4;
+  if (sameType) return 3;
+  if (sameSubcategory) return 2;
+  return 1;
+}
+
+function comparablePosts(posts, current, limit) {
+  const ranked = posts
+    .filter(function(item) { return item._id !== current._id; })
+    .map(function(item) {
+      return {
+        item: item,
+        bucket: relationBucket(item, current),
+        date: dateValue(item._date)
+      };
+    })
+    .sort(function(a, b) { return (b.bucket - a.bucket) || (b.date - a.date); })
+    .slice(0, limit);
+  return {
+    items: ranked.map(function(entry) { return entry.item; }),
+    label: ranked.some(function(entry) { return entry.bucket >= 2; }) ? "Related posts" : "Recent posts"
+  };
+}
+
+function renderDetailLoading() {
+  const detailMode = document.getElementById('detailMode');
+  detailMode.innerHTML = `
+    <section class="detail-loading" aria-label="Loading post">
+      <div class="skeleton-block detail-loading-media"></div>
+      <div class="detail-loading-content">
+        <span class="skeleton-line short"></span>
+        <span class="skeleton-line title"></span>
+        <div class="skeleton-badges">
+          <span class="skeleton-block skeleton-badge"></span>
+          <span class="skeleton-block skeleton-badge"></span>
+          <span class="skeleton-block skeleton-badge"></span>
+        </div>
+        <span class="skeleton-line long"></span>
+        <span class="skeleton-line long"></span>
+        <span class="skeleton-line medium"></span>
+        <div class="detail-loading-actions">
+          <span class="skeleton-block skeleton-badge"></span>
+          <span class="skeleton-block skeleton-badge"></span>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+function renderDetailError() {
+  const detailMode = document.getElementById('detailMode');
+  detailMode.innerHTML = `
+    <section class="detail-not-found">
+      <p class="section-kicker">LOAD ERROR</p>
+      <h1 class="section-title">The post could not be loaded</h1>
+      <p class="section-desc">The post could not be loaded. Please try again later.</p>
+      <div class="hero-actions">
+        <button class="pill-link" type="button" id="retryDetailLoad">Reload</button>
+        <a class="pill-link" href="../">Back to the community board</a>
+      </div>
+    </section>
+  `;
+  document.getElementById('retryDetailLoad')?.addEventListener('click', function() {
+    location.reload();
+  });
+}
+
+function renderNotFound() {
+  document.title = "Post not found | J-Connect Germany";
+  document.getElementById('detailMode').innerHTML = `
+    <section class="detail-not-found">
+      <p class="section-kicker">POST NOT FOUND</p>
+      <h1 class="section-title">Post not found</h1>
+      <p class="section-desc">This post could not be found or is no longer public.</p>
+      <div class="hero-actions">
+        <a class="pill-link" href="../">Back to the community board</a>
+        <a class="pill-link" href="./">Create a post</a>
+      </div>
+    </section>
+  `;
+}
+
+function renderStandaloneDetail(post, posts) {
+  const detailMode = document.getElementById('detailMode');
+  const images = post._images || [];
+  const mainImage = images[0] || getCommunityThumbnail(post);
+  const hasImages = images.length > 0;
+  const priceText = post._free ? "Free" : post._price;
+  const saved = isSaved(post._id);
+  const contactHref = '../contact/?post_id=' + encodeURIComponent(post._id);
+  const reportHref = '../report/?post_id=' + encodeURIComponent(post._id);
+  const shareHref = detailUrl(post);
+  const manageHref = '../manage/?post=' + encodeURIComponent(post._id);
+  const statusLabel = post._isClosed ? "Closed" : "Open";
+  const updatedText = post._updatedDate ? formatDate(post._updatedDate) : '';
+  const closedNotice = post._isClosed
+    ? "\u003cdiv class=\"closed-detail-notice\" role=\"status\">\u003cstrong>This post is closed.\u003c/strong>\u003cspan>It is no longer accepting new enquiries.\u003c/span>\u003c/div>"
+    : '';
+  const relatedGroup = comparablePosts(posts, post, 4);
+  const related = relatedGroup.items;
+  const marker = escapeHtml(CATEGORY_ICONS[post._subcategory] || CATEGORY_ICONS[post._postType] || CATEGORY_ICONS['その他']);
+  const galleryHtml = `
+      <div class="detail-gallery">
+        <div class="detail-main-image" id="detailMainImage">
+          <img id="detailMainPhoto" src="${escapeHtml(mainImage)}" alt="${escapeHtml(post._title)} — illustration" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
+          </div>
+        <div class="detail-thumbs" id="detailThumbs" ${images.length <= 1 ? 'hidden' : ''}>
+          ${images.map(function(src, index) {
+            return `<button class="detail-thumb-button ${index === 0 ? 'active' : ''}" type="button" data-image-src="${escapeHtml(src)}" aria-label="Show photo ${index + 1}">
+              <img src="${escapeHtml(src)}" alt="${escapeHtml(post._title)} — illustration" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
+            </button>`;
+          }).join('')}
+        </div>
+      </div>`;
+
+  document.title = post._title + ' | J-Connect Germany';
+  detailMode.innerHTML = `
+    <div class="hero-actions">
+      <a class="pill-link" href="../">← Back to the community board</a>
+      <a class="pill-link" href="./">Create a post</a>
+    </div>
+    <section class="detail-shell" aria-labelledby="detailTitle">
+      ${galleryHtml}
+
+      <article class="detail-panel">
+        ${closedNotice}
+        <p class="detail-kicker">COMMUNITY POST</p>
+        <h1 id="detailTitle" class="detail-title">${escapeHtml(post._title)}</h1>
+        <div class="social-share social-share--detail" data-social-share="manual">
+          <button class="social-share__trigger" type="button" data-share-trigger="true" data-share-url="${escapeHtml(shareHref)}" data-share-title="${escapeHtml(post._title)}" data-share-text="${escapeHtml(post._body || post._title)}" data-share-type="community" aria-haspopup="dialog" aria-expanded="false" aria-label="Share">
+            <svg class="social-share__trigger-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 16.1c-.76 0-1.44.3-1.96.77L8.9 12.7a3.3 3.3 0 0 0 0-1.39l7.05-4.12A2.98 2.98 0 1 0 15 5c0 .24.03.47.08.69L8.03 9.81a3 3 0 1 0 0 4.38l7.12 4.18c-.05.2-.07.42-.07.63a2.92 2.92 0 1 0 2.92-2.9Z" fill="currentColor"/></svg>
+            <span class="social-share__trigger-label">Share</span>
+            <span class="social-share__trigger-label social-share__trigger-label--short">Share</span>
+          </button>
+        </div>
+        ${priceText ? `<div class="detail-price ${post._free ? 'free' : ''}">${escapeHtml(priceText)}</div>` : ''}
+        <div class="badge-row">
+          <span class="badge category">${escapeHtml(postEdition.displayLabel(post._postType))}</span>
+          <span class="badge subcategory">${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>
+          <span class="badge ${post._isClosed ? 'is-closed' : 'is-active'}">${escapeHtml(statusLabel)}</span>
+          ${post._urgent ? "\u003cspan class=\"badge urgent\">Urgent\u003c/span>" : ''}
+          ${post._japaneseOk ? "\u003cspan class=\"badge japanese\">Japanese spoken\u003c/span>" : ''}
+          ${images.length ? "\u003cspan class=\"badge\">Photos available\u003c/span>" : ''}
+        </div>
+        <div class="fact-row">
+          <span class="fact">Area: ${escapeHtml(post._location.split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
+          <span class="fact">Posted: ${escapeHtml(formatDate(post._date))}</span>
+          <span class="fact">Post type: ${escapeHtml(postEdition.displayLabel(post._postType))}</span>
+          <span class="fact">Subcategory: ${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>
+          <span class="fact">Original category: ${escapeHtml((post._categoryRaw || "Not specified").split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
+          ${updatedText ? `<span class="fact">Updated: ${escapeHtml(updatedText)}</span>` : ''}
+        </div>
+        <p class="detail-body">${escapeHtml(post._body || "No further details provided.")}</p>
+        <div data-cm-dynamic></div>
+        <div class="detail-actions community-detail-actions">
+          <a class="btn btn-secondary" href="${escapeHtml(manageHref)}">Manage your post</a>
+          <button class="save-button inline ${saved ? 'saved' : ''}" type="button" id="saveDetailPost" aria-pressed="${saved ? 'true' : 'false'}" aria-label="${saved ? "Remove from saved posts" : "Save"}">${saved ? "★ Saved" : "☆ Save"}</button>
+          <a class="btn btn-soft" href="${escapeHtml(reportHref)}">Report</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="related-panel" aria-labelledby="relatedTitle">
+      <h2 id="relatedTitle" class="section-title">${escapeHtml(relatedGroup.label)}</h2>
+      <div class="related-list">
+        ${related.length ? related.map(function(item) {
+          return `<a class="related-link" href="${escapeHtml(detailUrl(item))}"><span>${escapeHtml(item._title)}</span><span>${escapeHtml(item._location.split(' / ').map(postEdition.displayLabel).join(' / '))}</span></a>`;
+        }).join('') : "\u003cp class=\"section-desc\">No similar posts yet.\u003c/p>"}
+      </div>
+    </section>
+
+  `;
+
+  window.JConnectMessaging?.mount(detailMode.querySelector("[data-cm-dynamic]"), post);
+  detailMode.querySelectorAll('.detail-thumb-button').forEach(function(button) {
+    button.addEventListener('click', function() {
+      const img = document.getElementById('detailMainPhoto');
+      const placeholder = document.getElementById('detailMainPlaceholder');
+      if (img) {
+        img.src = button.dataset.imageSrc || '';
+        img.hidden = false;
+      }
+      if (placeholder) placeholder.hidden = true;
+      detailMode.querySelectorAll('.detail-thumb-button').forEach(function(item) {
+        item.classList.toggle('active', item === button);
+      });
+    });
+  });
+
+  document.getElementById('saveDetailPost').addEventListener('click', function() {
+    const nowSaved = toggleDetailSaved(post._id);
+    this.textContent = nowSaved ? "★ Saved" : "☆ Save";
+    this.classList.toggle('saved', nowSaved);
+    this.setAttribute('aria-pressed', String(nowSaved));
+    this.setAttribute('aria-label', nowSaved ? "Remove from saved posts" : "Save");
+  });
+}
+
+async function loadStandaloneDetail(id) {
+  document.body.classList.add('detail-mode-active');
+  document.getElementById('detailMode').hidden = false;
+  renderDetailLoading();
+
+  try {
+    const data = await fetchCommunityPostsData().catch(function() { return null; });
+    let posts = data ? DATA_SOURCES.normalizePayload(data).map(normalizePost).filter(isPublicBoardPost) : [];
+    let post = posts.find(function(item) { return String(item._id) === String(id); });
+    if (!post) {
+      // Posts are published on submission; a new post is not in the snapshot yet.
+      // When the snapshot loaded, a slow or unreachable live list means "not found".
+      try {
+        const live = await DATA_SOURCES.fetchLiveCommunityPosts(data, 8000);
+        posts = DATA_SOURCES.normalizePayload(live).map(normalizePost).filter(isPublicBoardPost);
+        post = posts.find(function(item) { return String(item._id) === String(id); });
+      } catch (liveError) {
+        if (!data) throw liveError;
+        console.warn('Live community posts unavailable; using the published snapshot.', liveError);
+      }
+    }
+    if (!post) {
+      renderNotFound();
+      return;
+    }
+    const canonicalDetail = window.JCONNECT_COMMUNITY_SHARED?.communityStandaloneDetailHref(post);
+    if (canonicalDetail && canonicalDetail.startsWith('/germany/ja/community/posts/')) {
+      const target = document.documentElement.lang === 'en' ? postEdition.listingPostUrl(post) : canonicalDetail;
+      if (new URL(target, location.href).pathname !== location.pathname) {
+        location.replace(target + location.hash);
+        return;
+      }
+      renderStandaloneDetail(post, posts);
+      return;
+    }
+    renderStandaloneDetail(post, posts);
+  } catch (error) {
+    console.error('Community detail load failed:', COMMUNITY_STATIC_POSTS_URL, error);
+    renderDetailError();
+  }
+}
+
+function getValue(name) {
+  const element = document.querySelector('[name="' + name + '"]');
+  return element ? element.value.trim() : '';
+}
+
+function fileToBase64(file) {
+  return new Promise(function(resolve, reject) {
+    if (!file) {
+      resolve({
+        base64: '',
+        name: ''
+      });
+      return;
+    }
+
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) {
+      reject(new Error("Use JPG, PNG or WebP images only."));
+      return;
+    }
+
+    if (file.size > MAX_FILE_SIZE) {
+      reject(new Error("Each image must be 5 MB or smaller."));
+      return;
+    }
+
+    const reader = new FileReader();
+
+    reader.onload = function() {
+      resolve({
+        base64: String(reader.result || ''),
+        name: file.name
+      });
+    };
+
+    reader.onerror = function() {
+      reject(new Error("The image could not be processed."));
+    };
+
+    reader.readAsDataURL(file);
+  });
+}
+
+async function submitForm(event) {
+  event.preventDefault();
+  clearMessage();
+  clearHiddenConfiguredFields();
+
+  if (!validatePostForm()) {
+    return;
+  }
+
+  const submitButton = document.getElementById('submitButton');
+  submitButton.disabled = true;
+  submitButton.textContent = "Sending…";
+
+  try {
+    const formConfig = getCategoryFormConfig(getValue('category1'));
+    const country = getValue('country');
+    const cityValue = getSubmissionCity();
+    if (formConfig.locationRequired && country !== 'オンライン' && !cityValue) {
+      throw new Error("Select or enter a location.");
+    }
+
+    const image1 = await fileToBase64(selectedImageFiles[0]);
+    const image2 = await fileToBase64(selectedImageFiles[1]);
+    const image3 = await fileToBase64(selectedImageFiles[2]);
+
+    const body = new URLSearchParams();
+
+    body.append('action', 'submitPost');
+    updateRegionFromCity();
+
+    body.append('category1', getValue('category1'));
+    body.append('category2', getValue('category2'));
+    body.append('title', getValue('title'));
+    body.append('body', getValue('body'));
+    body.append('country', country);
+    body.append('region', getValue('region'));
+    body.append('city', cityValue);
+    body.append('nickname', getValue('nickname'));
+    body.append('contact_email_private', getValue('contact_email_private'));
+    // GAS should generate manage_token/manage_url server-side and email the private
+    // management link to contact_email_private. Do not collect or send a public
+    // user-entered credential from this form.
+    body.append('price', getSubmissionFieldValue('price'));
+    body.append('availability_date', getSubmissionFieldValue('availability_date'));
+
+    body.append('image1_base64', image1.base64);
+    body.append('image1_name', image1.name);
+    body.append('image2_base64', image2.base64);
+    body.append('image2_name', image2.name);
+    body.append('image3_base64', image3.base64);
+    body.append('image3_name', image3.name);
+
+    const response = await fetchJson(GAS_URL, {
+      method: 'POST',
+      body: body
+    });
+
+    if (!response.ok) {
+      const backendMessage = String(response.error || '');
+      if (/password/i.test(backendMessage)) {
+        throw new Error("Your post could not be accepted while the submission settings are being updated. An administrator will check that the management-link process is available before you try again.");
+      }
+      if (/Required post fields are missing/i.test(backendMessage)) {
+        showBackendRequiredError(response);
+        return;
+      }
+      throw new Error(response.error || "Your post could not be sent.");
+    }
+
+    saveLastSubmission(buildSubmissionSnapshot(response, [image1.name, image2.name, image3.name].filter(Boolean)));
+    location.assign(COMPLETE_URL);
+
+  } catch (error) {
+    console.error('Community post submit failed:', GAS_URL, error);
+    showMessage('error', error.message || "Your post could not be sent. Please try again later.");
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = "Submit post";
+  }
+}
+
+if (detailPostId) {
+  loadStandaloneDetail(detailPostId);
+} else {
+  document.getElementById('category1').addEventListener('change', function() {
+    renderCategory2(this.value);
+    updateCategoryForm(this.value);
+    clearAllFieldErrors();
+  });
+  document.getElementById('category2').addEventListener('change', function() {
+    updateCategoryForm(getValue('category1'));
+  });
+  document.getElementById('country').addEventListener('change', renderCityOptions);
+  document.getElementById('city').addEventListener('change', function() {
+    updateCustomLocationVisibility();
+    updateRegionFromCity();
+  });
+  document.getElementById('custom_location').addEventListener('input', updateRegionFromCity);
+
+  document.getElementById('postForm').addEventListener('submit', submitForm);
+  document.getElementById('postForm').addEventListener('input', function(event) {
+    const fieldName = event.target && (event.target.name || event.target.id);
+    clearFieldError(normalizeFieldName(fieldName));
+    clearMessageIfNoFieldErrors();
+  });
+  document.getElementById('postForm').addEventListener('change', function(event) {
+    const fieldName = event.target && (event.target.name || event.target.id);
+    clearFieldError(normalizeFieldName(fieldName));
+    clearMessageIfNoFieldErrors();
+  });
+  document.getElementById('previewButton').addEventListener('click', openPostPreview);
+  const imageUpload = document.getElementById('imageUpload');
+  const imageDropzone = document.getElementById('imageDropzone');
+  imageUpload.addEventListener('change', function() {
+    addImageFiles(imageUpload.files);
+    imageUpload.value = '';
+  });
+  imageDropzone.addEventListener('click', function() {
+    imageUpload.click();
+  });
+  imageDropzone.addEventListener('keydown', function(event) {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      imageUpload.click();
+    }
+  });
+  ['dragenter', 'dragover'].forEach(function(type) {
+    imageDropzone.addEventListener(type, function(event) {
+      event.preventDefault();
+      imageDropzone.classList.add('is-dragover');
+    });
+  });
+  ['dragleave', 'drop'].forEach(function(type) {
+    imageDropzone.addEventListener(type, function(event) {
+      event.preventDefault();
+      imageDropzone.classList.remove('is-dragover');
+    });
+  });
+  imageDropzone.addEventListener('drop', function(event) {
+    addImageFiles(event.dataTransfer && event.dataTransfer.files);
+  });
+  document.querySelectorAll('[data-close-preview]').forEach(function(item) {
+    item.addEventListener('click', closePostPreview);
+  });
+  window.addEventListener('keydown', function(event) {
+    const modal = document.getElementById('postPreviewModal');
+    if (event.key === 'Escape' && modal && modal.classList.contains('open')) {
+      event.preventDefault();
+      closePostPreview();
+    } else {
+      trapPostPreviewFocus(event);
+    }
+  });
+  window.addEventListener('pagehide', function() {
+    revokeAllImageObjectUrls();
+    revokeAllPreviewModalImageObjectUrls();
+  }, { once: true });
+
+  loadCategories();
+  renderCountryOptions();
+  renderCityOptions();
+  updateDateFieldLabel();
+}
+</script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/social-share.js"></script>
+<script src="/assets/js/en/jc-chat-widget.js?v=20261202b" defer=""></script>
+
+
+<script src="/assets/js/english-search-form.js"></script>
+</body></html>

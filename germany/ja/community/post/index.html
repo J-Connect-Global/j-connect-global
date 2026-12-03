@@ -1248,6 +1248,8 @@
 
 </style>
 <link rel="stylesheet" href="/assets/css/community-messaging.css?v=20261115">
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer src="/assets/js/edition-link.js"></script>
 </head>
 
 <body>
@@ -1260,6 +1262,7 @@
       <span class="brand-region" lang="en">GERMANY</span>
     </a>
     <div class="header-actions">
+      <a class="edition-link" data-edition href="/germany/en/community/post/" lang="en">English</a>
       <details class="header-category header-category-menu" aria-label="カテゴリ選択">
         <summary class="header-category-trigger" aria-label="サイトメニュー">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -1528,8 +1531,10 @@
 <script src="/assets/js/data-sources.js"></script>
 <script src="/assets/js/community-messaging.js"></script>
 <script src="/assets/js/community-shared.js"></script>
-<script>
+<script src="/assets/js/community-edition-links.js" data-community-listing></script>
+<script data-english-community-form>
 const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
+const postEdition = window.JConnectCommunityEditionLinks;
 const GAS_URL = DATA_SOURCES.communityDataEndpoint;
 const COMMUNITY_STATIC_POSTS_URL = DATA_SOURCES.staticData?.communityPosts || '/assets/data/community/posts.json';
 const STATIC_DATA_TIMEOUT_MS = 5000;
@@ -1824,7 +1829,7 @@ function renderCategory1() {
   cat1.innerHTML =
     '<option value="">投稿の種類を選択してください</option>' +
     values.map(function(value) {
-      return '<option value="' + escapeHtml(value) + '">' + escapeHtml(value) + '</option>';
+      return '<option value="' + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + '</option>';
     }).join('');
 }
 
@@ -1836,7 +1841,7 @@ function renderCategory2(selectedCategory1) {
   cat2.innerHTML =
     '<option value="">' + escapeHtml(placeholder) + '</option>' +
     values.map(function(value) {
-      return '<option value="' + escapeHtml(value) + '">' + escapeHtml(value) + '</option>';
+      return '<option value="' + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + '</option>';
     }).join('');
 }
 
@@ -2107,7 +2112,7 @@ function renderCountryOptions() {
   const current = country.value || 'ドイツ';
   const countries = COMMUNITY_LOCATION_CONFIG.countries || [];
   country.innerHTML = countries.map(function(value) {
-    return '<option value="' + escapeHtml(value) + '">' + escapeHtml(value) + '</option>';
+    return '<option value="' + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + '</option>';
   }).join('');
   country.value = countries.includes(current) ? current : 'ドイツ';
 }
@@ -2131,7 +2136,7 @@ function renderCityOptions() {
   if (usesCitySelect) {
     const current = city.value;
     city.innerHTML = '<option value="">選択してください</option>' + options.map(function(value) {
-      return '<option value="' + escapeHtml(value) + '">' + escapeHtml(value) + '</option>';
+      return '<option value="' + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + '</option>';
     }).join('');
     if (options.includes(current)) city.value = current;
   } else {
@@ -2410,11 +2415,11 @@ function buildSubmissionSnapshot(response, imageNames) {
   const dateLabel = dateLabelForCategory(getValue('category1'), getValue('category2'));
   return {
     submittedAt: new Date().toISOString(),
-    category1: getSelectedLabel('category1'),
-    category2: getSelectedLabel('category2'),
+    category1: getValue('category1'),
+    category2: getValue('category2'),
     title: getValue('title'),
     body: getValue('body'),
-    country: getSelectedLabel('country') || getValue('country'),
+    country: getValue('country'),
     city: getSubmissionCity(),
     price: getValue('price'),
     availability_date: getValue('date_value'),
@@ -2469,16 +2474,16 @@ function renderPostPreview() {
         ${previewMedia}
       </div>
       <div class="preview-detail-content">
-        <span class="category-badge">${escapeHtml(snapshot.category1 || '投稿カテゴリ未選択')}</span>
-        <span class="subcategory-badge">${escapeHtml(snapshot.category2 || '投稿の種類未選択')}</span>
+        <span class="category-badge">${escapeHtml(postEdition.displayLabel(snapshot.category1) || '投稿カテゴリ未選択')}</span>
+        <span class="subcategory-badge">${escapeHtml(postEdition.displayLabel(snapshot.category2) || '投稿の種類未選択')}</span>
         <h2 id="postPreviewTitle">${escapeHtml(title)}</h2>
         <div class="preview-detail-meta">
           ${snapshot.price ? `<span class="price-badge">${escapeHtml(snapshot.price)}</span>` : ''}
           ${imageNames.length ? `<span class="trust-badge">写真 ${imageNames.length}</span>` : ''}
         </div>
         <div class="preview-detail-facts">
-          ${previewFact('国', snapshot.country)}
-          ${previewFact('都市', snapshot.city)}
+          ${previewFact('国', postEdition.displayLabel(snapshot.country))}
+          ${previewFact('都市', postEdition.displayLabel(snapshot.city))}
           ${previewFact(snapshot.date_label, snapshot.date_value)}
           ${previewFact('ニックネーム', snapshot.nickname)}
         </div>
@@ -3030,19 +3035,19 @@ function renderStandaloneDetail(post, posts) {
         </div>
         ${priceText ? `<div class="detail-price ${post._free ? 'free' : ''}">${escapeHtml(priceText)}</div>` : ''}
         <div class="badge-row">
-          <span class="badge category">${escapeHtml(post._postType)}</span>
-          <span class="badge subcategory">${escapeHtml(post._subcategory)}</span>
+          <span class="badge category">${escapeHtml(postEdition.displayLabel(post._postType))}</span>
+          <span class="badge subcategory">${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>
           <span class="badge ${post._isClosed ? 'is-closed' : 'is-active'}">${escapeHtml(statusLabel)}</span>
           ${post._urgent ? '<span class="badge urgent">急募</span>' : ''}
           ${post._japaneseOk ? '<span class="badge japanese">日本語OK</span>' : ''}
           ${images.length ? '<span class="badge">写真あり</span>' : ''}
         </div>
         <div class="fact-row">
-          <span class="fact">地域: ${escapeHtml(post._location)}</span>
+          <span class="fact">地域: ${escapeHtml(post._location.split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
           <span class="fact">投稿日: ${escapeHtml(formatDate(post._date))}</span>
-          <span class="fact">投稿の種類: ${escapeHtml(post._postType)}</span>
-          <span class="fact">詳しい内容: ${escapeHtml(post._subcategory)}</span>
-          <span class="fact">元カテゴリ: ${escapeHtml(post._categoryRaw || '未設定')}</span>
+          <span class="fact">投稿の種類: ${escapeHtml(postEdition.displayLabel(post._postType))}</span>
+          <span class="fact">詳しい内容: ${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>
+          <span class="fact">元カテゴリ: ${escapeHtml((post._categoryRaw || '未設定').split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
           ${updatedText ? `<span class="fact">更新日: ${escapeHtml(updatedText)}</span>` : ''}
         </div>
         <p class="detail-body">${escapeHtml(post._body || '詳細本文は未設定です。')}</p>
@@ -3059,7 +3064,7 @@ function renderStandaloneDetail(post, posts) {
       <h2 id="relatedTitle" class="section-title">${escapeHtml(relatedGroup.label)}</h2>
       <div class="related-list">
         ${related.length ? related.map(function(item) {
-          return `<a class="related-link" href="${escapeHtml(detailUrl(item))}"><span>${escapeHtml(item._title)}</span><span>${escapeHtml(item._location)}</span></a>`;
+          return `<a class="related-link" href="${escapeHtml(detailUrl(item))}"><span>${escapeHtml(item._title)}</span><span>${escapeHtml(item._location.split(' / ').map(postEdition.displayLabel).join(' / '))}</span></a>`;
         }).join('') : '<p class="section-desc">近い条件の投稿はまだありません。</p>'}
       </div>
     </section>
@@ -3118,7 +3123,12 @@ async function loadStandaloneDetail(id) {
     }
     const canonicalDetail = window.JCONNECT_COMMUNITY_SHARED?.communityStandaloneDetailHref(post);
     if (canonicalDetail && canonicalDetail.startsWith('/germany/ja/community/posts/')) {
-      location.replace(canonicalDetail);
+      const target = document.documentElement.lang === 'en' ? postEdition.listingPostUrl(post) : canonicalDetail;
+      if (new URL(target, location.href).pathname !== location.pathname) {
+        location.replace(target + location.hash);
+        return;
+      }
+      renderStandaloneDetail(post, posts);
       return;
     }
     renderStandaloneDetail(post, posts);

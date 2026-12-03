@@ -70,7 +70,10 @@
       "key": "events/tag-des-offenen-denkmals-2026-guide",
       "draft_sha256": "8b5be45d40d82f6899037782d9cfeb6c0a3ceea6ae1c8a6a9ba47e1012bdf157",
       "passages": 67,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reviewed each passage against the current Japanese article and rendered inventory. Corrected the event name, singular date, official German theme, self-guided versus free admission distinction, Rhine spelling and image disclaimers. The 2026 event has already taken place.",
+      "official_sources_checked": ["https://www.denkmalschutz.de/denkmale-erleben/tag-des-offenen-denkmals/tag-des-offenen-denkmals-2026.html", "https://www.denkmalschutz.de/pressemitteilung/netzwerke-denkmale-infrastruktur.html"]
     },
     {
       "key": "learn-german",

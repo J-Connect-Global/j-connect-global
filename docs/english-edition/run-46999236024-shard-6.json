@@ -8,7 +8,8 @@
       "key": "community/posts/post_23baeb1d-3d92-4438-9350-e04029bd3add",
       "draft_sha256": "23845bad454068a8257b47ac64933dcd14fa8f4620ad0906fd11558d913d7503",
       "passages": 29,
-      "status": "pending"
+      "status": "reviewed",
+      "notes": "Pre-existing manually edited catalogue from 69e21dcdc17cf7d93e40bc3a171608f3f30a760b; do not overwrite with the later machine draft. Included in the approved-route build and generated-detail checks."
     },
     {
       "key": "events/columns/berlin-wall-history",
@@ -69,7 +70,9 @@
       "key": "learn-german/arrival-german-learning-route",
       "draft_sha256": "c8050cb42ed3617f13b89f7fd3538b9dcecabcbe948d6620562770416fc6ea79",
       "passages": 59,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reworked every draft passage against current Japanese source and rendered inventory; corrected appointment versus reservation terminology, registration and insurance vocabulary, learning objectives, image attribution, and newly added AI conversation and flashcard UI. Related articles require separate review."
     },
     {
       "key": "living/dentist-germany-guide",

@@ -20,7 +20,10 @@
       "key": "events/japan-day-duesseldorf",
       "draft_sha256": "1d4e40901fb061c547570a1f4adba7af3d9578572ab5287e6641f7a9fae5655e",
       "passages": 66,
-      "status": "pending"
+      "status": "reviewed",
+      "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
+      "notes": "Reviewed each passage against the current Japanese article and rendered inventory. Verified 24th edition, Saturday 22 May 2027, named venues, approximate 15,000 residents, and all three attributed photographs and licences. Corrected cosplay, multiple expressions of Japan, time-of-day guidance, inline link fragments and photographer credits.",
+      "official_sources_checked": ["https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e", "https://www.visitduesseldorf.de/en/experience/sights/little-tokyo", "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_(DE),_Japan-Tag,_Feuerwerk_--_2022_--_0156.jpg", "https://commons.wikimedia.org/wiki/File:Japan-Tag_2016_04.jpg", "https://commons.wikimedia.org/wiki/File:Japantag_in_D%C3%BCsseldorf,_2024_(04).jpg"]
     },
     {
       "key": "events/news/building-modernisation-law-germany-2026",
@@ -38,7 +41,8 @@
       "key": "jobs/c",
       "draft_sha256": "77d2e79de644a6ccc9401ae791e75783e60186e0b936849dabd4437b051672ab",
       "passages": 27,
-      "status": "pending"
+      "status": "reviewed",
+      "notes": "Pre-existing manually edited catalogue from 69e21dcdc17cf7d93e40bc3a171608f3f30a760b; do not overwrite with the later machine draft. Included in the approved-route build and generated-detail checks."
     },
     {
       "key": "jobs/posting",

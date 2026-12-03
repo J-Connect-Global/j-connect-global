@@ -1,5 +1,28 @@
 import { expect, test } from '@playwright/test';
 
+test('English cultural event guides retain dates, German venue names, image credits and the paired anchor', async ({page}) => {
+  await page.goto('/germany/en/events/japan-day-duesseldorf/#main-content');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.locator('main h1')).toContainText('Düsseldorf Japan Day');
+  await expect(page.locator('main')).toContainText('Saturday, 22 May 2027');
+  await expect(page.locator('main')).toContainText('Rheinterrasse and Rheinpark');
+  await expect(page.locator('main')).toContainText('15,000 Japanese people');
+  for (const credit of ['Anil Öztas', 'Sven Volkens', 'Kürschner', 'CC BY-SA 4.0', 'CC0 1.0']) {
+    await expect(page.locator('main')).toContainText(credit);
+  }
+  await expect(page.locator('main')).toContainText('AI-generated editorial illustration');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/germany/en/events/tag-des-offenen-denkmals-2026-guide/#main-content');
+  await expect(page.locator('main h1')).toContainText('Open Monument Day 2026');
+  await expect(page.locator('main')).toContainText('Sunday, 13 September');
+  await expect(page.locator('main')).toContainText('NetzWERKE: Denkmale & Infrastruktur');
+  await expect(page.locator('main')).toContainText('self-guided exploration');
+  await expect(page.locator('main')).toContainText('not a photograph or recreation');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.getByRole('link', {name:'日本語', exact:true}).click();
+  await expect(page).toHaveURL(url => url.pathname === '/germany/ja/events/tag-des-offenen-denkmals-2026-guide/' && url.hash === '#main-content');
+});
+
 test('a shared English article opens in a fresh browser and switches back to the same section', async ({ browser, page }) => {
   const slug = 'events/aachen-christmas-market-2026-guide/';
   const original = '/germany/ja/' + slug;

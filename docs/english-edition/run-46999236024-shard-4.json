@@ -8,7 +8,8 @@
       "key": "jobs/a",
       "draft_sha256": "abf63a20d8fec9e4f1b77cd37a56fbec37ea29b1eac781840f03bdb0509e0718",
       "passages": 27,
-      "status": "pending"
+      "status": "reviewed",
+      "notes": "Pre-existing manually edited catalogue from 69e21dcdc17cf7d93e40bc3a171608f3f30a760b; do not overwrite with the later machine draft. Included in the approved-route build and generated-detail checks."
     },
     {
       "key": "learn-german/duolingo-german-guide",

@@ -1,0 +1,616 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script data-jconnect-theme-init="">
+  (function () {
+    try {
+      var saved = localStorage.getItem('jconnect-theme');
+      var theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.style.colorScheme = 'light';
+    }
+  })();
+  </script>
+<script src="/assets/js/site-identity.js"></script>
+<title>Post published | Community board | J-Connect Germany</title>
+<meta name="description" content="Your J-Connect Germany community post has been submitted. Review your post and find your management link.">
+<meta name="robots" content="noindex,follow">
+<meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://j-connect-global.com/germany/en/community/complete/">
+  <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/community/complete/">
+  <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/community/complete/">
+  <meta property="og:title" content="Post published | Community board | J-Connect Germany">
+  <meta property="og:description" content="Your J-Connect Germany community post has been submitted. Review your post and find your management link.">
+  <meta property="og:url" content="https://j-connect-global.com/germany/en/community/complete/">
+  <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Connect Germany">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Post published | Community board | J-Connect Germany">
+  <meta name="twitter:description" content="Your J-Connect Germany community post has been submitted. Review your post and find your management link.">
+  <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
+
+<link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
+
+<link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+<link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/social-share.css">
+<link rel="stylesheet" href="/assets/css/community.css">
+<style>
+/* Page-specific styles. Shared site styles live in the common site stylesheet. */
+:root{
+  --surface:#ffffff;
+  --thanks-line:#dce4ee;
+  --thanks-soft:#f8fbff;
+  --thanks-muted:#596875;
+  --thanks-navy:#00366d;
+  --thanks-danger:#a54912;
+}
+
+.thanks-hero{
+  gap:11px;
+  padding:22px;
+}
+
+.thanks-hero h1{
+  font-size:clamp(28px,3.6vw,40px);
+}
+
+.thanks-hero p{
+  max-width:86ch;
+}
+
+.thanks-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:6px;
+}
+
+.section{
+  margin-top:18px;
+}
+
+.thanks-card{
+  background:rgba(255,255,255,.92);
+  border:1px solid var(--line);
+  border-radius:9px;
+  box-shadow:var(--shadow);
+  padding:20px;
+}
+
+.thanks-card-head{
+  display:grid;
+  gap:6px;
+  margin-bottom:14px;
+}
+
+.section-kicker{
+  margin:0;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.08em;
+  color:var(--brand);
+  text-transform:uppercase;
+}
+
+.thanks-card h2{
+  margin:0;
+  font-size:24px;
+  line-height:1.25;
+  font-weight:800;
+}
+
+.thanks-card p{
+  margin:0;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.8;
+}
+
+.summary-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+
+.summary-item{
+  min-width:0;
+  border:1px solid var(--thanks-line);
+  border-radius:8px;
+  background:#fff;
+  padding:10px 12px;
+}
+
+.summary-item.is-full{grid-column:1/-1}
+
+.summary-label{
+  color:var(--thanks-muted);
+  font-size:12px;
+  font-weight:800;
+}
+
+.summary-value{
+  margin-top:4px;
+  color:#24313d;
+  font-size:14px;
+  font-weight:800;
+  line-height:1.65;
+  overflow-wrap:anywhere;
+  white-space:pre-wrap;
+}
+
+.fallback-message{
+  border:1px solid var(--thanks-line);
+  border-radius:8px;
+  background:var(--thanks-soft);
+  color:#526170;
+  padding:12px;
+  font-size:14px;
+  font-weight:700;
+  line-height:1.8;
+}
+
+.cancel-panel{
+  margin-top:14px;
+  border-top:1px solid var(--thanks-line);
+  padding-top:14px;
+  display:grid;
+  gap:10px;
+}
+
+.cancel-button{
+  justify-self:start;
+  border:1px solid #ffd5bb;
+  background:#fff7ed;
+  color:var(--thanks-danger);
+}
+
+.cancel-button:hover{
+  background:#fff0e7;
+  border-color:#f6b780;
+}
+
+.cancel-button[disabled]{
+  opacity:.72;
+  cursor:not-allowed;
+}
+
+.cancel-status{
+  color:var(--thanks-muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
+.bottom-actions{
+  margin-top:16px;
+}
+
+:root[data-theme="dark"] .thanks-hero,
+:root[data-theme="dark"] .thanks-card,
+:root[data-theme="dark"] .completion-panel{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+  box-shadow:var(--shadow, 0 16px 36px rgba(0,0,0,.24));
+}
+
+:root[data-theme="dark"] .thanks-hero h1,
+:root[data-theme="dark"] .thanks-card h2,
+:root[data-theme="dark"] .section-kicker{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] .thanks-hero p,
+:root[data-theme="dark"] .thanks-card p,
+:root[data-theme="dark"] .fallback-message,
+:root[data-theme="dark"] .cancel-status{
+  color:var(--surface-card-muted, #526170);
+}
+
+:root[data-theme="dark"] .summary-item,
+:root[data-theme="dark"] .fallback-message{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-surface, #0d1a2b);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .summary-label{
+  color:var(--surface-card-muted, #a8bad0);
+}
+
+:root[data-theme="dark"] .summary-value{
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] .cancel-panel{
+  border-top-color:var(--color-border, #263a52);
+}
+
+:root[data-theme="dark"] .cancel-button{
+  border-color:rgba(251,191,36,.4);
+  background:rgba(120,73,15,.28);
+  color:#ffd78a;
+}
+
+:root[data-theme="dark"] .cancel-button:hover,
+:root[data-theme="dark"] .cancel-button:focus-visible{
+  background:rgba(120,73,15,.4);
+  border-color:rgba(251,191,36,.62);
+}
+
+:root[data-theme="dark"] #manageUrlField{
+  border-color:var(--color-border, #263a52);
+  background:var(--color-input-bg, #0f1d30);
+  color:var(--color-input-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] body .thanks-hero,
+:root[data-theme="dark"] body .thanks-card,
+:root[data-theme="dark"] body .completion-panel{
+  border-color:var(--color-border, #263a52);
+  background:var(--surface-card-bg, #101f33);
+  color:var(--surface-card-text, #e8f1fb);
+}
+
+:root[data-theme="dark"] body .thanks-hero h1,
+:root[data-theme="dark"] body .thanks-card h2,
+:root[data-theme="dark"] body .section-kicker{
+  color:var(--surface-card-heading, #07315f);
+}
+
+:root[data-theme="dark"] body .thanks-hero p,
+:root[data-theme="dark"] body .thanks-card p,
+:root[data-theme="dark"] body .fallback-message,
+:root[data-theme="dark"] body .cancel-status{
+  color:var(--surface-card-muted, #526170);
+}
+
+@media (max-width:780px){
+.thanks-hero{padding:18px}
+
+.summary-grid{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+
+<script>
+(function () {
+  var segments = location.pathname.split('/').filter(Boolean);
+  if (segments.length && /\.html$/i.test(segments[segments.length - 1])) segments.pop();
+
+  var localeIndex = -1;
+  for (var i = 0; i < segments.length; i++) {
+    if (segments[i] === 'ja' || segments[i] === 'de') { localeIndex = i; break; }
+  }
+
+  var depth = localeIndex >= 0 ? (segments.length - localeIndex) : Math.max(segments.length - 1, 0);
+  var prefix = depth === 0 ? './' : '../'.repeat(depth);
+
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = '/assets/css/cookie-consent.css';
+  document.head.appendChild(css);
+
+  var js = document.createElement('script');
+  js.src = '/assets/js/cookie-consent.js';
+  js.defer = true;
+  document.head.appendChild(js);
+})();
+</script>
+  <link rel="stylesheet" href="/assets/css/edition-link.css">
+  <script defer="" src="/assets/js/edition-link.js"></script>
+<script type="application/json" id="community-edition-links">{"posts":{"post_61853d2d-7545-4459-b666-eff428feb32b":"/germany/en/community/posts/post_61853d2d-7545-4459-b666-eff428feb32b/","post_6a3a2ebd-71fd-4209-898d-6ac5947b5842":"/germany/en/community/posts/post_6a3a2ebd-71fd-4209-898d-6ac5947b5842/","post_cd6cadde-3221-4de3-8f8d-935d66331457":"/germany/en/community/posts/post_cd6cadde-3221-4de3-8f8d-935d66331457/","post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe":"/germany/en/community/posts/post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe/","post_361ec368-085b-42da-86e4-2c6d3dd2c28a":"/germany/en/community/posts/post_361ec368-085b-42da-86e4-2c6d3dd2c28a/","post_23baeb1d-3d92-4438-9350-e04029bd3add":"/germany/en/community/posts/post_23baeb1d-3d92-4438-9350-e04029bd3add/","post_807cffe7-b1af-41c0-89ee-c54b57ce44c5":"/germany/en/community/posts/post_807cffe7-b1af-41c0-89ee-c54b57ce44c5/"},"labels":{"売ります":"For sale","買います":"Wanted to buy","譲ります":"Giving away","探しています":"Looking for","友達募集":"Looking for friends","イベント":"Events","レッスン":"Lessons","質問":"Questions","アルバイト":"Part-time work","帰国売り":"Moving-back sale","家具・家電":"Furniture and appliances","生活用品":"Household items","子ども用品":"Children's items","本・教材":"Books and learning materials","車・自転車":"Cars and bicycles","食品・日用品":"Food and everyday essentials","部屋・住まい":"Rooms and housing","引っ越し・運搬":"Moving and transport","人・サービス":"People and services","情報":"Information","友達":"Friends","ママ友・パパ友":"Other parents","言語交換":"Language exchange","趣味仲間":"Shared interests","地域交流":"Local meetups","交流会":"Meetups","食事会":"Dining meetups","子ども向け":"For children","勉強会":"Study groups","オンライン":"Online","ドイツ語":"German","日本語":"Japanese","英語":"English","音楽":"Music","スポーツ":"Sports","家庭教師":"Tutoring","ビザ・滞在許可":"Visas and residence permits","住民登録・役所":"Address registration and local authorities","保険":"Insurance","税金":"Taxes","病院・医療":"Hospitals and healthcare","妊娠・出産":"Pregnancy and childbirth","Kita・学校":"Childcare and schools","生活一般":"Everyday life","飲食":"Food service","販売":"Retail","ベビーシッター":"Babysitting","通訳・翻訳":"Interpreting and translation","単発":"One-off work","リモート":"Remote","その他":"Other","ドイツ":"Germany","オーストリア":"Austria","スイス":"Switzerland","デュッセルドルフ周辺":"Düsseldorf area","ケルン・ボン周辺":"Cologne and Bonn area","フランクフルト周辺":"Frankfurt area","ベルリン周辺":"Berlin area","ハンブルク周辺":"Hamburg area","ミュンヘン周辺":"Munich area","シュトゥットガルト周辺":"Stuttgart area","ハノーファー周辺":"Hanover area","ライプツィヒ・ドレスデン周辺":"Leipzig and Dresden area","ウィーン周辺":"Vienna area","グラーツ周辺":"Graz area","リンツ周辺":"Linz area","ザルツブルク周辺":"Salzburg area","インスブルック周辺":"Innsbruck area","チューリッヒ周辺":"Zurich area","ジュネーブ周辺":"Geneva area","バーゼル周辺":"Basel area","ベルン周辺":"Bern area","ローザンヌ周辺":"Lausanne area","ドイツ国内全地域":"All of Germany","受け渡し可能日":"Available handover date","希望期限":"Preferred deadline","引き渡し可能日":"Available collection date","探している期限":"Needed by","希望時期":"Preferred timeframe","開催日":"Event date","希望日時/開催日":"Preferred or scheduled date and time","解決したい時期":"Preferred resolution timeframe","勤務日/期間":"Work date or period","目安日":"Approximate date"},"lookup":"","manage":true}</script>
+</head>
+
+<body>
+
+<!-- LAYOUT:ja-header:start -->
+<a class="jc-skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/germany/en/" aria-label="J-Connect Germany home">
+      <img class="brand-logo" src="/assets/images/brand/logo_header.png" alt="J-Connect Germany（J-Connect Global）" width="720" height="174">
+      <span class="brand-region" lang="en">GERMANY</span>
+    </a>
+    <div class="header-actions">
+      <a class="edition-link" data-edition="" href="/germany/ja/community/complete/" lang="ja">日本語</a>
+      <details class="header-category header-category-menu" aria-label="Browse categories">
+        <summary class="header-category-trigger" aria-label="Site menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </summary>
+        <div class="category-dropdown">
+          <a href="/germany/en/">Home</a>
+          <a href="/germany/ja/living/travel/">Travel &amp; weekend trips</a>
+          <a href="/germany/ja/tools/">AI tools</a>
+          <a href="/germany/en/about/">About J-Connect</a>
+          <a href="/germany/ja/community/" class="active" aria-current="page">Community</a>
+          <a href="/germany/ja/living/">Everyday life &amp; paperwork</a>
+          <a href="/germany/ja/jobs/">Work &amp; jobs</a>
+          <a href="/germany/ja/events/">News &amp; events</a>
+          <a href="/germany/ja/learn-german/">Learning German</a>
+        </div>
+      </details>
+      <form class="header-search" action="/germany/en/search/" method="get" role="search">
+        <label class="search-box" aria-label="Site search">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+          <input type="search" name="q" aria-label="Site search" placeholder="Search J-Connect">
+        </label>
+        <button class="search-btn" type="submit" aria-label="Search">
+          <span class="search-btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="M16 16l4.5 4.5"></path>
+            </svg>
+          </span>
+        </button>
+      </form>
+      <button class="theme-toggle" type="button" data-theme-toggle="" aria-pressed="false" aria-label="Switch to dark mode">
+        <span class="theme-toggle-track" aria-hidden="true">
+          <span class="theme-toggle-icon theme-toggle-sun">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle-icon theme-toggle-moon">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.4 14.6A7.7 7.7 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z"></path>
+            </svg>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+  <div class="header-navigation">
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
+      <a href="/germany/ja/living/">Everyday life &amp; paperwork</a>
+      <a href="/germany/ja/living/travel/">Travel</a>
+      <a href="/germany/ja/events/">News &amp; events</a>
+      <a href="/germany/ja/learn-german/">Learn German</a>
+      <a href="/germany/ja/community/" class="active" aria-current="page">Community</a>
+      <a href="/germany/ja/jobs/">Jobs</a>
+    </nav>
+  </div>
+</header>
+<!-- LAYOUT:ja-header:end -->
+
+<main id="main-content" tabindex="-1" class="main">
+  <div class="container">
+
+    <section class="thanks-hero jc-page-hero" aria-labelledby="page-title">
+      <div class="jc-eyebrow"><span class="jc-dot"></span>COMMUNITY BOARD</div>
+      <h1 id="page-title">Your post has been published</h1>
+      <p class="hero-desc">
+        Your post has been published on the community board. Use the management link below (also sent by email) to edit, close or hide your post.
+      </p>
+      <div class="thanks-actions">
+        <a class="jc-button is-primary" href="/germany/ja/community/">Back to the community board</a>
+        <a class="jc-button" href="/germany/ja/community/post/">Create another post</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="submitted-title">
+      <div class="thanks-card">
+        <div class="thanks-card-head">
+          <p class="section-kicker">SUBMITTED CONTENT</p>
+          <h2 id="submitted-title">Submitted details</h2>
+          <p>This summary is available immediately after submission so you can check your post. Your private email address and internal fields are not displayed.</p>
+        </div>
+        <div id="submissionSummary"></div>
+        <div class="thanks-actions bottom-actions">
+          <a class="jc-button is-primary" href="/germany/ja/community/">Back to the community board</a>
+          <a class="jc-button" href="/germany/ja/community/post/">Create another post</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- LAYOUT:ja-footer:start -->
+<footer class="page-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+      <div class="footer-copy">
+        <div class="footer-title">J-CONNECT GERMANY</div>
+        <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
+        <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
+        <div class="footer-meta">© 2026 J-Connect Global</div>
+      </div>
+    </div>
+    <div class="footer-links" aria-label="Footer navigation">
+      <div class="footer-group">
+        <div class="footer-heading">Explore</div>
+        <a href="/germany/en/">Home</a>
+        <a href="/germany/en/about/">About J-Connect</a>
+        <a href="/germany/ja/living/">Guides</a>
+      </div>
+      <div class="footer-group">
+        <div class="footer-heading">Categories</div>
+        <a href="/germany/ja/community/">Community</a>
+        <a href="/germany/ja/living/">Everyday life &amp; paperwork</a>
+        <a href="/germany/ja/jobs/">Work &amp; jobs</a>
+        <a href="/germany/ja/events/">News &amp; events</a>
+        <a href="/germany/ja/learn-german/">Learning German</a>
+      </div>
+      <div class="footer-group">
+        <div class="footer-heading">Help &amp; information</div>
+        <a href="/germany/ja/jobs/posting/">List a job</a>
+        <a href="/germany/ja/contact/">contact us</a>
+        <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
+        <a href="/germany/ja/terms/">Terms of use</a>
+        <a href="/germany/ja/privacy/">Privacy</a>
+        <a href="/germany/ja/impressum/">Legal notice</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- LAYOUT:ja-footer:end -->
+
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/data-sources.js"></script>
+<script src="/assets/js/community-edition-links.js"></script>
+<script data-english-localize="">
+(function() {
+  const LAST_SUBMISSION_KEY = 'jconnectCommunityLastSubmission';
+
+  function escapeHtml(value) {
+    return String(value || '')
+      .replaceAll('&', '&amp;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;')
+      .replaceAll('"', '&quot;')
+      .replaceAll("'", '&#039;');
+  }
+
+  function readStoredSnapshot() {
+    const sources = [sessionStorage, localStorage];
+    for (const storage of sources) {
+      try {
+        const raw = storage.getItem(LAST_SUBMISSION_KEY);
+        if (!raw) continue;
+        const parsed = JSON.parse(raw);
+        return parsed && typeof parsed === 'object' ? parsed : null;
+      } catch (error) {
+        continue;
+      }
+    }
+    return null;
+  }
+
+  function formatDateTime(value) {
+    const date = value ? new Date(value) : null;
+    if (!date || Number.isNaN(date.getTime())) return '';
+    return date.toLocaleString(document.documentElement.lang === 'en' ? 'en-GB' : 'ja-JP', {
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit'
+    });
+  }
+
+  function summaryItem(label, value, isFull) {
+    if (!value) return '';
+    return `
+      <div class="summary-item ${isFull ? 'is-full' : ''}">
+        <div class="summary-label">${escapeHtml(label)}</div>
+        <div class="summary-value">${escapeHtml(value)}</div>
+      </div>
+    `;
+  }
+
+  function safeCommunityUrl(value, postId) {
+    const raw = String(value || '').trim();
+    if (!raw) return '';
+    try {
+      const url = new URL(raw, location.origin);
+      if (url.origin !== location.origin) return '';
+      if (/^\/germany\/(?:ja|en)\/community\/post\/$/.test(url.pathname)) {
+        const id = url.searchParams.get('id');
+        if (id && (!postId || id === String(postId))) return url.pathname + '?id=' + encodeURIComponent(id) + url.hash;
+      }
+      const detail = url.pathname.match(/^\/germany\/(?:ja|en)\/community\/posts\/([^/]+)\/$/);
+      if (detail && (!postId || decodeURIComponent(detail[1]) === String(postId))) return url.pathname + url.hash;
+    } catch (error) {}
+    return '';
+  }
+
+  function linkPanel(snapshot) {
+    if (!snapshot) return '';
+    const links = window.JConnectCommunityEditionLinks;
+    const publicUrl = links.publicPostUrl(snapshot.responsePostId, safeCommunityUrl(snapshot.publicUrl, snapshot.responsePostId));
+    const manageUrl = links.managementUrl(snapshot.manageUrl);
+    return `
+      <div class="completion-panel" style="margin-top:14px">
+        <div class="thanks-card-head">
+          <p class="section-kicker">OWNER ACCESS</p>
+          <h2>${escapeHtml("Edit or close your post")}</h2>
+          <p>${escapeHtml("The management link is for the author only. We will also send you the same link by email.")}</p>
+        </div>
+        ${manageUrl ? `
+          <div class="completion-copy-row">
+            <input id="manageUrlField" readonly value="${escapeHtml(manageUrl)}" aria-label="${escapeHtml("Management link")}">
+            <button class="jc-button" type="button" data-copy-target="manageUrlField">${escapeHtml("Copy")}</button>
+          </div>
+          <div class="thanks-actions" style="margin-top:10px">
+            <a class="jc-button is-primary" href="${escapeHtml(manageUrl)}">${escapeHtml("Manage your post")}</a>
+            ${publicUrl ? `<a class="jc-button" href="${escapeHtml(publicUrl)}">${escapeHtml("Open public post")}</a>` : ''}
+          </div>
+        ` : `
+          <p class="fallback-message">${escapeHtml("The management link is sent to the private email address you provided when posting. Use the link in that email to manage your post.")}</p>
+        `}
+      </div>
+    `;
+  }
+
+  function renderSummary(snapshot) {
+    const container = document.getElementById('submissionSummary');
+    if (!container) return;
+
+    if (!snapshot) {
+      container.innerHTML = `<div class="fallback-message">${escapeHtml("The temporary submission summary is no longer available. Your post has been published on the community board. Check your confirmation email for the management link.")}</div>`;
+      return;
+    }
+
+    const displayLabel = window.JConnectCommunityEditionLinks.displayLabel;
+    container.innerHTML = `
+      <div class="summary-grid">
+        ${summaryItem("Post category", displayLabel(snapshot.category1))}
+        ${summaryItem("Post type", displayLabel(snapshot.category2))}
+        ${summaryItem("Title", snapshot.title, true)}
+        ${summaryItem("Post text", snapshot.body, true)}
+        ${summaryItem("Country", displayLabel(snapshot.country))}
+        ${summaryItem("City or area", displayLabel(snapshot.city))}
+        ${summaryItem("Price", snapshot.price)}
+        ${summaryItem(displayLabel(snapshot.date_label) || "Approximate date", snapshot.date_value || snapshot.availability_date)}
+        ${summaryItem("Nickname", snapshot.nickname)}
+        ${summaryItem("Submitted", formatDateTime(snapshot.submittedAt))}
+      </div>
+      ${linkPanel(snapshot)}
+    `;
+  }
+
+  const snapshot = readStoredSnapshot();
+  renderSummary(snapshot);
+  document.querySelectorAll('[data-copy-target]').forEach(function(button) {
+    button.addEventListener('click', async function() {
+      const target = document.getElementById(button.dataset.copyTarget || '');
+      if (!target) return;
+      try {
+        await navigator.clipboard.writeText(target.value || target.textContent || '');
+        button.textContent = "Copied";
+      } catch (error) {
+        target.select?.();
+        button.textContent = "Select to copy";
+      }
+    });
+  });
+})();
+</script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/social-share.js"></script>
+<script src="/assets/js/en/jc-chat-widget.js?v=20261202b" defer=""></script>
+
+
+<script src="/assets/js/english-search-form.js"></script>
+</body></html>

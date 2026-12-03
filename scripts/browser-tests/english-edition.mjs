@@ -1,4 +1,61 @@
 import { expect, test } from '@playwright/test';
+import { existsSync } from 'node:fs';
+import { activeCommunityPosts } from './support.mjs';
+
+const reviewedCommunityPost = activeCommunityPosts.find(post =>
+  existsSync(new URL('../../content/english/community/posts/' + post.post_id + '.json', import.meta.url)));
+
+test('English Community return links use reviewed public post routes and retain the original fallback', async ({page}) => {
+  const postId = reviewedCommunityPost.post_id;
+  const expected = reviewedCommunityPost.detail_url.replace('/ja/', '/en/');
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.goto('/germany/en/community/report/?post_id=' + encodeURIComponent(postId));
+  await expect(page.locator('#targetPostUrl')).toHaveAttribute('href', 'https://j-connect-global.com' + expected);
+  for (const [route, link] of [['report/complete', '#reportedPostLink'], ['contact/complete', '#contactedPostLink']]) {
+    await page.goto('/germany/en/community/' + route + '/?post_id=' + encodeURIComponent(postId));
+    await expect(page.locator(link)).toHaveAttribute('href', expected);
+    await page.goto('/germany/en/community/' + route + '/?post_id=future-post-fixture');
+    await expect(page.locator(link)).toHaveAttribute('href', '/germany/ja/community/post/?id=future-post-fixture');
+  }
+});
+
+test('English post completion displays the submitted content and preserves the private management link', async ({page}) => {
+  const postId = reviewedCommunityPost.post_id;
+  const expected = reviewedCommunityPost.detail_url.replace('/ja/', '/en/');
+  const fixture = {
+    responsePostId:postId, category1:'質問', category2:'生活一般', country:'ドイツ',
+    city:'デュッセルドルフ周辺', title:'投稿の題名', body:'投稿の本文', price:'10 €',
+    date_label:'希望期限', date_value:'2026-12-10', submittedAt:'2026-12-03T08:30:00Z',
+    nickname:'Fixture author', manageUrl:'/germany/ja/community/manage/?post=' + postId + '&token=local-fixture',
+    publicUrl:reviewedCommunityPost.detail_url, contact_email_private:'private-fixture@example.invalid'
+  };
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    Object.defineProperty(navigator, 'clipboard', {value:{writeText:async text => {window.copiedFixture = text;}}});
+  });
+  await page.goto('/germany/en/community/complete/');
+  await expect(page.locator('#submissionSummary')).toContainText('The temporary submission summary is no longer available.');
+  await page.evaluate(snapshot => sessionStorage.setItem('jconnectCommunityLastSubmission', JSON.stringify(snapshot)), fixture);
+  await page.reload();
+  await expect(page.locator('main h1')).toHaveText('Your post has been published');
+  for (const text of ['Questions','Everyday life','Germany','Düsseldorf area','Preferred deadline','2026-12-10','投稿の題名','投稿の本文','10 €']) {
+    await expect(page.locator('#submissionSummary')).toContainText(text);
+  }
+  await expect(page.locator('#submissionSummary')).not.toContainText(fixture.contact_email_private);
+  const manage = fixture.manageUrl.replace('/ja/', '/en/');
+  await expect(page.getByLabel('Management link')).toHaveValue(manage);
+  await expect(page.getByRole('link', {name:'Manage your post'})).toHaveAttribute('href', manage);
+  await expect(page.getByRole('link', {name:'Open public post'})).toHaveAttribute('href', expected);
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await expect(page.locator('meta[name="referrer"]')).toHaveAttribute('content', 'no-referrer');
+  await page.getByRole('button', {name:'Copy', exact:true}).click();
+  await expect(page.getByRole('button', {name:'Copied', exact:true})).toBeVisible();
+  expect(await page.evaluate(() => window.copiedFixture)).toBe(manage);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/germany/en/community/thanks/');
+  await expect(page.locator('main h1')).toHaveText('Your submission is complete');
+  await expect(page.locator('main').getByRole('link', {name:'Back to the community board'})).toHaveAttribute('href', '/germany/ja/community/');
+});
 
 test('English Community report preserves the selected post and API values through error and confirmation', async ({page}) => {
   const postId = 'post-english-report-fixture';

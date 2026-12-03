@@ -34,6 +34,7 @@ function englishUrl(value) {
 
 function render(source, catalog, missing, home) {
   const listingLabels = {};
+  let communityLinks = false;
   const tree = parse(source);
   function translate(text) {
     const key = text.trim();
@@ -83,7 +84,10 @@ function render(source, catalog, missing, home) {
         return;
       }
       const src = attr('src');
-      if (src) src.value = englishScriptUrl(src.value);
+      if (src) {
+        if (src.value === '/assets/js/community-edition-links.js') communityLinks = true;
+        src.value = englishScriptUrl(src.value);
+      }
       if (attr('type')?.value === 'application/ld+json') {
         const text = node.childNodes[0];
         text.value = JSON.stringify(schema(JSON.parse(text.value))).replaceAll('<', '\\u003c');
@@ -119,6 +123,10 @@ function render(source, catalog, missing, home) {
   }
   visit(tree);
   let html = serialize(tree);
+  if (communityLinks) {
+    const data = JSON.stringify(communityEditionLinks()).replaceAll('<', '\\u003c');
+    html = html.replace('</head>', () => `<script type="application/json" id="community-edition-links">${data}</script>\n</head>`);
+  }
   if (home) {
     Object.assign(listingLabels, readCatalog('../english-ui/home-listing-states'));
     const data = JSON.stringify({labels: listingLabels, routes: [...routes]}).replaceAll('<', '\\u003c');
@@ -134,6 +142,21 @@ const catalogs = walk(catalogDir).filter(f => f.endsWith('.json') && f !== path.
 for (const file of catalogs) {
   const slug = path.relative(catalogDir, file).split(path.sep).join('/').slice(0, -5);
   routes.add('/germany/ja/' + (slug === 'index' ? '' : slug + '/'));
+}
+
+function communityEditionLinks() {
+  const snapshot = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/community/posts.json'), 'utf8'));
+  const posts = Object.fromEntries((snapshot.items || []).flatMap(post => {
+    const id = String(post.post_id || post.id || '');
+    const detail = '/germany/ja/community/posts/' + encodeURIComponent(id) + '/';
+    return id && post.detail_url === detail && routes.has(detail) ? [[id, englishUrl(detail)]] : [];
+  }));
+  return {
+    posts,
+    labels: readCatalog('../english-ui/community-taxonomy'),
+    lookup: routes.has('/germany/ja/community/post/') ? '/germany/en/community/post/' : '',
+    manage: routes.has('/germany/ja/community/manage/')
+  };
 }
 
 // These pages take their layout from the listing hub. Pair each generated record by its own URL.

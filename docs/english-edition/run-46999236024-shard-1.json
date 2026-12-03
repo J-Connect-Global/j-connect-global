@@ -14,7 +14,8 @@
       "key": "community/contact/complete",
       "draft_sha256": "4094e2ec499cceed4089614db6d7ddf17f54780fe97d31c1d703a0b30d3271b3",
       "passages": 6,
-      "status": "reviewed"
+      "status": "reviewed",
+      "notes": "Existing reviewed translation retained. Dynamic post return uses the corresponding English public detail when reviewed and published; unreviewed IDs retain the Japanese lookup."
     },
     {
       "key": "events/columns/barbara-branches-germany",

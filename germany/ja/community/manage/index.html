@@ -302,6 +302,7 @@
 
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
+<script src="/assets/js/community-edition-links.js"></script>
 <script data-english-localize>
 (function() {
   const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
@@ -397,7 +398,7 @@
 
   function publicUrl(post) {
     const id = post && (post.post_id || post.id || state.postId);
-    return '/germany/ja/community/post/?id=' + encodeURIComponent(id || '');
+    return window.JConnectCommunityEditionLinks.publicPostUrl(id);
   }
 
   function renderPost(post) {

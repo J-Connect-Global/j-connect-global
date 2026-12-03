@@ -10,7 +10,7 @@
       "passages": 32,
       "status": "reviewed",
       "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
-      "notes": "Reviewed all 32 static passages and 23 additional runtime labels, including verification, editing, errors and confirmation prompts. Preserved post ID, token, editable fields, and backend actions; English error text uses the existing response contract without backend changes. Added no-referrer and corrected the non-public status display. User-authored text remains unchanged. Links to the board and public post lookup fall back to the existing Japanese routes until their English editions are reviewed."
+      "notes": "Reviewed all 32 static passages and 23 additional runtime labels, including verification, editing, errors and confirmation prompts. Preserved post ID, token, editable fields, and backend actions; English error text uses the existing response contract without backend changes. Added no-referrer and corrected the non-public status display. User-authored text remains unchanged. Published, reviewed post IDs now select the corresponding English details; the board and unreviewed lookup retain their Japanese fallback."
     },
     {
       "key": "community/report",
@@ -18,7 +18,7 @@
       "passages": 25,
       "status": "reviewed",
       "reviewed_against_main": "f49f4e9da1670576db0dfdf008fbbc4562cd5536",
-      "notes": "Reviewed 25 static passages and 16 runtime labels. Report reason labels are translated but their submitted values, post ID, optional email, form timing and moderation actions are unchanged. Added disabled in-flight state, existing error-code localisation, and an English confirmation route. User-authored titles remain unchanged. No live reports or edits were submitted during verification."
+      "notes": "Reviewed 25 static passages and 16 runtime labels. Report reason labels are translated but their submitted values, post ID, optional email, form timing and moderation actions are unchanged. Added disabled in-flight state, existing error-code localisation, and an English confirmation route. User-authored titles remain unchanged. Published, reviewed detail URLs and controlled location labels are now shown in English. No live reports or edits were submitted during verification."
     },
     {
       "key": "events/cologne-east-asian-art-museum-2026",

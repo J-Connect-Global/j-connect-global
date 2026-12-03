@@ -176,14 +176,13 @@
   </div>
 </footer>
 <!-- LAYOUT:ja-footer:end -->
+<script src="/assets/js/community-edition-links.js"></script>
 <script>
   (function () {
     const postId = new URLSearchParams(location.search).get('post_id');
     const link = document.getElementById('contactedPostLink');
     if (!postId || !link) return;
-    const target = new URL(link.href);
-    target.searchParams.set('id', postId);
-    link.href = target.href;
+    link.href = window.JConnectCommunityEditionLinks.publicPostUrl(postId);
     link.hidden = false;
   })();
 </script>

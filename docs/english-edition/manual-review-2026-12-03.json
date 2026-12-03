@@ -21,7 +21,19 @@
       "key": "community/report/complete",
       "status": "reviewed",
       "passages": 6,
-      "notes": "Translated the acknowledgement, limits of individual follow-up, urgent safety guidance and privacy wording directly from the current Japanese confirmation page. The selected post ID is preserved; public-post and board links intentionally fall back to Japanese until those routes receive a reviewed English edition. Remains noindex."
+      "notes": "Translated the acknowledgement, limits of individual follow-up, urgent safety guidance and privacy wording directly from the current Japanese confirmation page. The selected post ID is preserved; reviewed public detail targets now use their English paths, with new/unreviewed IDs and the board retaining their Japanese fallback. Remains noindex."
+    },
+    {
+      "key": "community/complete",
+      "status": "reviewed",
+      "passages": 28,
+      "notes": "Reviewed the current Japanese publication confirmation and all runtime summary, owner-link, copy, and missing-snapshot labels. The 84-entry display-only Community taxonomy is in content/english-ui/community-taxonomy.json. Original user-entered title, post text, price and storage values remain untouched. Known reviewed public post IDs select their English detail; the owner management link retains its query and token on the corresponding English management page. Noindex and no-referrer retained or added; no live submission performed."
+    },
+    {
+      "key": "community/thanks",
+      "status": "reviewed",
+      "passages": 5,
+      "notes": "Reviewed the generic submission acknowledgement and navigation. The board remains a Japanese fallback until its English page is reviewed; English home links directly to the English homepage. Remains noindex."
     }
   ]
 }

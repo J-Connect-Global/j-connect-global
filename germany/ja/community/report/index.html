@@ -308,6 +308,7 @@
   </main>
   <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
+  <script src="/assets/js/community-edition-links.js"></script>
   <script data-english-localize>
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const GAS_URL = DATA_SOURCES.communityDataEndpoint;
@@ -363,8 +364,9 @@
         if (!post || !String(post.post_id || post.id || '').trim()) throw new Error('POST_NOT_FOUND');
 
         const canonicalId = String(post.post_id || post.id).trim();
-        const postLocation = [post.country, post.region, post.city].map((value) => String(value || '').trim()).filter(Boolean).join(' / ') || '未設定';
-        const publicUrl = `https://j-connect-global.com/germany/ja/community/post/?id=${encodeURIComponent(canonicalId)}`;
+        const postLocation = [post.country, post.region, post.city].map((value) => String(value || '').trim()).filter(Boolean)
+          .map(window.JConnectCommunityEditionLinks.displayLabel).join(' / ') || '未設定';
+        const publicUrl = new URL(window.JConnectCommunityEditionLinks.publicPostUrl(canonicalId), 'https://j-connect-global.com').href;
         document.getElementById('post_id').value = canonicalId;
         document.getElementById('targetPostTitle').textContent = String(post.title || '無題の投稿');
         document.getElementById('targetPostId').textContent = canonicalId;

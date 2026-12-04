@@ -1,7 +1,7 @@
 // Only the public My page shell is cached. Auth responses and user data never enter Cache Storage.
 const HOME = new URL(self.registration.scope).pathname;
 const english = HOME === '/germany/en/my/';
-const CACHE = 'jcr-my-shell-' + (english ? 'en' : 'ja') + '-v6';
+const CACHE = 'jcr-my-shell-' + (english ? 'en' : 'ja') + '-v7';
 const shell = [HOME, '/assets/js/jc-reader-tools.js', '/assets/js/my-sync-store.js',
   '/assets/js/my-sync.js', '/assets/js/jc-profile.js', '/assets/js/my-sync-auth.js', '/assets/js/vendor/supabase-2.120.0/supabase.js',
   '/assets/data/my-sync.json', '/assets/data/search-index.json', '/assets/js/common.js',
@@ -9,7 +9,7 @@ const shell = [HOME, '/assets/js/jc-reader-tools.js', '/assets/js/my-sync-store.
   '/assets/css/site.css', '/assets/css/jc-reader-tools.css', '/assets/css/ja-header-footer.css',
   '/assets/css/cookie-consent.css', '/assets/css/jconnect-ui.css', '/assets/css/jc-appearance.css',
   '/assets/css/seasonal-wallpapers.css',
-  ...['settings','personalization','wallpaper-gallery','seasonal-wallpapers','click-effects','hover-effects','cursor-style','visual-cursor','preset-picker','cursor-art'].map(name=>'/assets/js/appearance/'+name+'.mjs')];
+  ...['settings','personalization','playful-settings','wallpaper-gallery','seasonal-wallpapers','click-effects','hover-effects','cursor-style','visual-cursor','preset-picker','cursor-art'].map(name=>'/assets/js/appearance/'+name+'.mjs')];
 if (english) shell.push('/assets/js/en/jc-reader-tools.js', '/assets/js/en/my-sync.js', '/assets/data/search-index-en.json');
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);

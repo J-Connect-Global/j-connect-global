@@ -1,3 +1,4 @@
+import {SEASONAL_GROUP,SEASONAL_WALLPAPERS} from './seasonal-wallpapers.mjs';
 // Curated appearance-only sources. Unsplash photos load only when a user
 // explicitly opens the Real Photos tab or selects a photo background.
 // No photos, identities or app records are ever uploaded.
@@ -443,6 +444,8 @@ for (const id of Object.keys(PHOTO_WALLPAPERS)) {
  if (PHOTO_WALLPAPERS[id].page.includes('/s/photos/')) delete PHOTO_WALLPAPERS[id];
 }
 WALLPAPER_GROUPS.find(g=>g.id==='photo').ids = Object.keys(PHOTO_WALLPAPERS);
+WALLPAPER_GROUPS.push(SEASONAL_GROUP);
+EXTRA_WALLPAPER_OPTIONS.push(...SEASONAL_WALLPAPERS);
 export function wallpaperGroup(id){return WALLPAPER_GROUPS.find(g=>g.ids.includes(id))?.id||'pattern'}
 export function photoWallpaperURL(id,width=1400){
  const record=PHOTO_WALLPAPERS[id];if(!record)return null;

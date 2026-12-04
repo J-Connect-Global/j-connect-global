@@ -178,6 +178,26 @@
 .jcr-wallpaper-layer{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:var(--jcr-wallpaper-image,none);background-size:cover;background-position:center;opacity:var(--jcr-wallpaper-opacity,.5)}
 .jcr-wallpaper-layer img{width:100%;height:100%;object-fit:cover}.jcr-wallpaper-layer img[hidden]{display:none}
 body:has(.jcr-wallpaper-layer){isolation:isolate}
+/* A wallpaper is decoration, never the reading surface. At any intensity
+   the centered content has a stable, theme-aware contrast floor. */
+:root[data-wallpaper]:not([data-wallpaper="none"]) body main {
+  background-color:color-mix(in srgb,var(--jcr-surface) 94%,transparent);
+  border-radius:12px;
+}
+:root[data-wallpaper]:not([data-wallpaper="none"]) body .public-detail-page {
+  background:transparent;
+}
+:root[data-wallpaper]:not([data-wallpaper="none"]) body :is(.public-detail-breadcrumbs,.public-detail-shell) {
+  background-color:color-mix(in srgb,var(--jcr-surface) 94%,transparent);
+  border-radius:12px;
+}
+:root[data-wallpaper]:not([data-wallpaper="none"]) body .public-detail-breadcrumbs {padding:.6rem .8rem}
+:root:is([data-wallpaper^="christmas-"],[data-wallpaper^="newyear-"]) {
+  --jcr-wallpaper-image:var(--seasonal-wallpaper,none);
+}
+:root:is([data-wallpaper^="christmas-"],[data-wallpaper^="newyear-"]) :is(.jcr-wallpaper-layer,.settings-live-stage::before){
+  background-size:auto,cover;
+}
 :root[data-jcr-density=compact] :is(.news-card,.article-card,.jcr-result,.jcr-my-card){padding:8px;gap:6px}
 :root[data-jcr-icons=minimal] :is(.category-dropdown,.jcr-profile-menu) a>span[aria-hidden],:root[data-jcr-icons=minimal] .jcr-profile-menu button>span[aria-hidden]{display:none}
 .jcr-brand-mark{font-size:16px;color:var(--jcr-blue);line-height:1;margin-inline-start:5px}

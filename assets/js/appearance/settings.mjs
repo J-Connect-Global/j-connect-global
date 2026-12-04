@@ -33,6 +33,7 @@ const accents={mint:['#08734d','#7de6bd'],violet:['#6941bb','#b7a4ff'],rose:['#a
 const paths={home:'',my:'my/',living:'living/',travel:'living/travel/',german:'learn-german/',events:'events/'};
 const el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x};
 const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/css/jc-appearance.css';document.head.append(css);
+const seasonalCSS=document.createElement('link');seasonalCSS.rel='stylesheet';seasonalCSS.href='/assets/css/seasonal-wallpapers.css';document.head.append(seasonalCSS);
 const backdrop=el('div','jcr-wallpaper-layer');backdrop.setAttribute('aria-hidden','true');
 const photo=el('img');photo.alt='';photo.referrerPolicy='no-referrer';photo.hidden=true;backdrop.append(photo);
 document.body.prepend(backdrop);

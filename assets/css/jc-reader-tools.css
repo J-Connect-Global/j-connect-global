@@ -128,7 +128,13 @@ body .site-header .jcr-profile{position:relative;order:4;flex:none;display:flex;
 .jcr-profile-identity strong,.jcr-profile-identity small{display:block}
 .jcr-profile-identity small{color:var(--jcr-muted);font-size:12px}
 .jcr-profile-dialog{color:var(--jcr-text);background:var(--jcr-surface);border:1px solid var(--jcr-border);border-radius:16px;padding:22px;width:min(560px,calc(100vw - 24px));max-width:100%;max-height:calc(100dvh - 24px);box-sizing:border-box;box-shadow:0 18px 64px rgba(13,36,64,.25);overflow:auto;overscroll-behavior:contain}
+.jcr-profile-dialog{position:fixed;inset:0;margin:auto;height:fit-content}
 .jcr-profile-dialog::backdrop{background:rgba(7,22,42,.55)}
+.jcr-otp-divider{border-top:1px solid var(--jcr-border);padding-top:12px;margin:12px 0 5px;font-weight:700}
+[data-email-otp] label{display:block;font-weight:600;margin:10px 0 4px}
+[data-email-otp] input{display:block;width:100%;min-height:42px;padding:8px 10px;margin-bottom:8px;border:1px solid var(--jcr-border);border-radius:8px;background:var(--jcr-surface);color:var(--jcr-text);font:inherit}
+[data-otp-code]{letter-spacing:.25em;font-variant-numeric:tabular-nums}
+[data-otp-code-fields] button{margin:4px 5px 0 0}
 .jcr-profile-dialog>header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--jcr-border)}
 .jcr-profile-dialog h2{color:var(--jcr-text);font-size:21px;margin:0}
 .jcr-profile-dialog h3{color:var(--jcr-text);font-size:16px;margin:0 0 12px}

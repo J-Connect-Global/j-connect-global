@@ -2,7 +2,7 @@ import {OWNER, owner, queued, snapshot, apply, accept, migrate, purge} from '/as
 import {AUTH_KEY, CALLBACK, INTENT, POLICY, configuration, clientFor} from '/assets/js/my-sync-auth.js';
 
 const changed = () => window.dispatchEvent(new Event('jcr-personal-changed'));
-export async function start(guestData) {
+export async function start(guestData, setProfileSession = () => {}) {
   const box = document.querySelector('[data-jcr-account]');
   const status = box?.querySelector('[role=status]');
   const login = box?.querySelector('[data-login]');
@@ -13,10 +13,11 @@ export async function start(guestData) {
   if (!config) return;
   let client, timer, retry = 1000, nextAttempt = 0, lastDisplay, stopping = false;
   function showUser(session) {
+    setProfileSession(session);
     if (!box) return;
     box.querySelector('[data-signin]').hidden = !!session;
     controls.hidden = !session;
-    heading.textContent = session ? "Cross-device sync" : "Saved in this browser";
+    heading.textContent = session ? "Google account and cross-device sync" : "Saved in this browser";
     box.querySelector('[data-account-info]').textContent = session
       ? (session.user.email || "Signed in with Google")
       : "Sign in with Google to sync saved articles, tasks, due dates and progress. Items already in this browser will be imported into the first account you sync.";
@@ -143,11 +144,11 @@ export async function start(guestData) {
     } catch { message("Sign-in could not start. Check your connection and try again."); }
     finally { login.disabled = !consent.checked; }
   });
-  controls?.querySelector('[data-logout]').addEventListener('click', async () => {
+  document.querySelectorAll('[data-logout]').forEach(button => button.addEventListener('click', async () => {
     const uid = owner();
     if (!uid || (queued(uid).length && !confirm("There are unsynced changes. Remove them from this device and sign out without a backup?"))) return;
     await localExit(uid);
-  });
+  }));
   controls?.querySelector('[data-delete]').addEventListener('click', async event => {
     const uid = owner();
     if (!uid || !confirm("Delete your My J-Connect account and all synced data? This is permanent. You can still use your Google account.")) return;

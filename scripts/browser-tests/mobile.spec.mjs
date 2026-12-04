@@ -188,8 +188,10 @@ test("mobile English article reader tools retain the shared Japanese article ide
 
   await page.locator(".header-category-trigger").tap();
   const menu = page.locator(".category-dropdown");
-  await expect(menu.locator('a[href="/germany/en/my/"]')).toBeVisible();
+  await expect(menu.locator('a[href="/germany/en/my/"]')).toHaveCount(0);
   await expect(menu.locator('a[href="/germany/ja/my/"]')).toHaveCount(0);
+  await page.getByRole('button',{name:'Profile · sign in',exact:true}).tap();
+  await expect(page.locator('.jcr-profile-menu a[href="/germany/en/my/"]')).toBeVisible();
   await assertNoHorizontalOverflow(page);
 
   await openRoute(page, ja);

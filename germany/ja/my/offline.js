@@ -1,9 +1,9 @@
 // Only the public My page shell is cached. Auth responses and user data never enter Cache Storage.
 const HOME = new URL(self.registration.scope).pathname;
 const english = HOME === '/germany/en/my/';
-const CACHE = 'jcr-my-shell-' + (english ? 'en' : 'ja') + '-v2';
+const CACHE = 'jcr-my-shell-' + (english ? 'en' : 'ja') + '-v3';
 const shell = [HOME, '/assets/js/jc-reader-tools.js', '/assets/js/my-sync-store.js',
-  '/assets/js/my-sync.js', '/assets/js/my-sync-auth.js', '/assets/js/vendor/supabase-2.120.0/supabase.js',
+  '/assets/js/my-sync.js', '/assets/js/jc-profile.js', '/assets/js/my-sync-auth.js', '/assets/js/vendor/supabase-2.120.0/supabase.js',
   '/assets/data/my-sync.json', '/assets/data/search-index.json', '/assets/js/common.js',
   '/assets/js/cookie-consent.js', '/assets/js/site-identity.js', '/assets/js/main.js',
   '/assets/css/site.css', '/assets/css/jc-reader-tools.css', '/assets/css/ja-header-footer.css',

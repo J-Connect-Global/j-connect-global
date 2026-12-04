@@ -2,7 +2,7 @@ import {OWNER, owner, queued, snapshot, apply, accept, migrate, purge} from '/as
 import {AUTH_KEY, CALLBACK, INTENT, POLICY, configuration, clientFor} from '/assets/js/my-sync-auth.js';
 
 const changed = () => window.dispatchEvent(new Event('jcr-personal-changed'));
-export async function start(guestData) {
+export async function start(guestData, setProfileSession = () => {}) {
   const box = document.querySelector('[data-jcr-account]');
   const status = box?.querySelector('[role=status]');
   const login = box?.querySelector('[data-login]');
@@ -13,10 +13,11 @@ export async function start(guestData) {
   if (!config) return;
   let client, timer, retry = 1000, nextAttempt = 0, lastDisplay, stopping = false;
   function showUser(session) {
+    setProfileSession(session);
     if (!box) return;
     box.querySelector('[data-signin]').hidden = !!session;
     controls.hidden = !session;
-    heading.textContent = session ? '端末間の同期' : 'このブラウザに保存';
+    heading.textContent = session ? 'Googleアカウント・端末間同期' : 'このブラウザに保存';
     box.querySelector('[data-account-info]').textContent = session
       ? (session.user.email || 'Googleでログイン中')
       : 'Googleでログインすると、保存記事・手続き・期限・進捗を同期できます。このブラウザの既存データは、最初に同期するアカウントに取り込みます。';
@@ -143,11 +144,11 @@ export async function start(guestData) {
     } catch { message('ログインを開始できませんでした。接続を確認してください。'); }
     finally { login.disabled = !consent.checked; }
   });
-  controls?.querySelector('[data-logout]').addEventListener('click', async () => {
+  document.querySelectorAll('[data-logout]').forEach(button => button.addEventListener('click', async () => {
     const uid = owner();
     if (!uid || (queued(uid).length && !confirm('未同期の変更があります。バックアップせずにこの端末から削除してログアウトしますか？'))) return;
     await localExit(uid);
-  });
+  }));
   controls?.querySelector('[data-delete]').addEventListener('click', async event => {
     const uid = owner();
     if (!uid || !confirm('My J-Connectアカウントと同期したすべてのデータを削除しますか？ 元に戻せません。Googleアカウントは引き続き利用できます。')) return;

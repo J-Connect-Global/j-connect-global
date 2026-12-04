@@ -471,27 +471,6 @@
       const items = TEMPLATES[template].map(([title, slug], i) => ({ id: `${template}:${i}`, title, url: `/germany/ja/living/${slug}/`, due: '', done: false }));
       const outcome = addTasks(items); announce(outcome === 'added' ? 'チェックリストを追加しました。' : outcome === 'exists' ? 'すでに追加されています。' : '追加できませんでした。');
     }));
-    page.querySelector('[data-jcr-export]').addEventListener('click', () => {
-      const file = new Blob([JSON.stringify({ version: 1, saved: savedPaths(), tasks: tasks() }, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(file), a = node('a', { href: url, download: 'my-jconnect-backup.json' });
-      document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000); announce('バックアップを作成しました。');
-    });
-    page.querySelector('[data-jcr-import]').addEventListener('change', async event => {
-      const input = event.target, file = input.files[0]; if (!file) return;
-      try {
-        if (file.size > 1000000) throw new Error('ファイルが大きすぎます。');
-        const data = JSON.parse(await file.text());
-        if (data.version !== 1 || !Array.isArray(data.saved) || !Array.isArray(data.tasks)) throw new Error('対応するバックアップファイルを選んでください。');
-        const restored = data.tasks.map(cleanTask).filter(Boolean);
-        const paths = data.saved.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean);
-        const existing = tasks(), ids = new Set(existing.map(t => t.id));
-        const merged = existing.concat(restored.filter(t => { if (ids.has(t.id)) return false; ids.add(t.id); return true; }));
-        if (merged.length > 1000) throw new Error('タスクの保存上限を超えています。');
-        if (!write(SAVED_KEY, [...new Set([...savedPaths(), ...paths])]) || !write(TASKS_KEY, merged)) throw new Error('保存できませんでした。');
-        notifyChanged(); announce('既存データを保持してバックアップを読み込みました。');
-      } catch (error) { announce(error.message || 'バックアップを読み込めませんでした。'); }
-      finally { input.value = ''; }
-    });
     window.addEventListener('jcr-personal-changed', render);
     window.addEventListener('storage', event => { if (event.key === SAVED_KEY || event.key === TASKS_KEY) render(); });
     window.addEventListener('pageshow', render);
@@ -503,24 +482,53 @@
     page.removeAttribute('aria-busy');
     articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); renderSaved(); });
   }
+  function exportData(announce) {
+    const file = new Blob([JSON.stringify({version:1, saved:savedPaths(), tasks:tasks(), photo:store.readPhoto()}, null, 2)], {type:'application/json'});
+    const url = URL.createObjectURL(file), a = node('a', {href:url, download:'my-jconnect-data.json'});
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000); announce('データをダウンロードしました。');
+  }
+  async function importData(input, announce) {
+    const file = input.files[0]; if (!file) return;
+    try {
+      const uid = store.owner();
+      if (file.size > 1000000) throw new Error('ファイルが大きすぎます。');
+      const data = JSON.parse(await file.text());
+      if (store.owner() !== uid) throw new Error('アカウントが切り替わりました。');
+      if (data.version !== 1 || !Array.isArray(data.saved) || !Array.isArray(data.tasks)) throw new Error('対応するバックアップファイルを選んでください。');
+      const restored = data.tasks.map(cleanTask).filter(Boolean);
+      const paths = data.saved.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean);
+      const existing = tasks(), ids = new Set(existing.map(t => t.id));
+      const merged = existing.concat(restored.filter(t => { if (ids.has(t.id)) return false; ids.add(t.id); return true; }));
+      if (merged.length > 1000) throw new Error('タスクの保存上限を超えています。');
+      if (!write(SAVED_KEY, [...new Set([...savedPaths(), ...paths])]) || !write(TASKS_KEY, merged)) throw new Error('保存できませんでした。');
+      notifyChanged(); announce('既存データを保持してバックアップを読み込みました。');
+    } catch (error) { announce(error.message || 'バックアップを読み込めませんでした。'); }
+    finally { input.value = ''; }
+  }
   window.JConnectBookmarks = {savedPaths, setSaved};
   notifyChanged();
   const search = document.querySelector('[data-jc-ai-search]'); if (search) initSearch(search);
   const article = document.querySelector('main .article-body'); if (article) initArticle(article);
   const my = document.querySelector('[data-jc-my]'); if (my) initMy(my);
   initHeaderBookmarks();
-  let active = false;
+  let active = false, started;
   try { active = !!store.owner(); } catch { /* Guest browsing with storage disabled. */ }
-  if (my || active) {
-    if (my && 'serviceWorker' in navigator) navigator.serviceWorker.register(MY_URL + 'offline.js').catch(() => {});
-    import('/assets/js/my-sync.js').then(({start}) => start(() => ({
+  const {initProfile} = await import('/assets/js/jc-profile.js');
+  const setProfileSession = initProfile({myUrl:MY_URL, ensureSync, exportData, importData});
+  function ensureSync() {
+    if (started) return started;
+    started = import('/assets/js/my-sync.js').then(({start}) => start(() => ({
       saved: savedPaths(JSON.parse(localStorage.getItem(SAVED_KEY)) || []),
       tasks: tasks(JSON.parse(localStorage.getItem(TASKS_KEY)) || [])
-    }))).catch(() => {
-      const status = my?.querySelector('[data-jcr-account] [role=status]');
+    }), setProfileSession)).catch(() => {
+      started = null;
+      const status = document.querySelector('[data-jcr-account] [role=status]');
       if (status) status.textContent = '同期の接続を確認できません。端末内のデータは引き続き利用できます。';
     });
+    return started;
   }
+  if (my && 'serviceWorker' in navigator) navigator.serviceWorker.register(MY_URL + 'offline.js').catch(() => {});
+  if (my || active) ensureSync();
   window.addEventListener('storage', e => { if (e.key === store.OWNER) location.reload(); });
   if (search && location.pathname === '/germany/ja/') initChatGreeting(search);
 })();

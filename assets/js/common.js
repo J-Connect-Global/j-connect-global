@@ -213,24 +213,38 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   const edition = location.pathname.startsWith('/germany/en/') ? 'en' : location.pathname.startsWith('/germany/ja/') ? 'ja' : '';
   if (!edition) return;
-  const editionRoot = '/germany/' + edition + '/';
-  const menu = document.querySelector('.category-dropdown');
-  if (menu && !menu.querySelector(`a[href="${editionRoot}my/"]`)) {
-    const link = document.createElement('a');
-    link.href = editionRoot + 'my/';
-    link.textContent = 'My J-Connect';
-    if (location.pathname === editionRoot + 'my/') link.setAttribute('aria-current', 'page');
-    menu.querySelector(`a[href="${editionRoot}tools/"]`)?.after(link);
+  const menu = document.querySelector('.site-header .category-dropdown');
+  const ribbon = [...document.querySelectorAll('.site-header .header-nav a')];
+  if (menu && ribbon.length) {
+    const root = '/germany/' + edition + '/';
+    const links = [...menu.querySelectorAll('a')];
+    const tools = links.find(link => link.pathname === root + 'tools/');
+    const about = links.find(link => link.pathname === root + 'about/');
+    const icons = new Map([
+      ['tools/','✨'], ['', '🏠'], ['living/','📋'], ['living/travel/','🧳'],
+      ['events/','📰'], ['learn-german/','📚'], ['community/','💬'], ['jobs/','💼'], ['about/','ℹ️']
+    ]);
+    function decorate(link) {
+      const emoji = document.createElement('span');
+      emoji.setAttribute('aria-hidden', 'true');
+      emoji.textContent = icons.get(link.pathname.slice(root.length)) || '•';
+      const label = document.createElement('span');
+      label.textContent = link.textContent.trim();
+      const copy = link.cloneNode(false);
+      copy.append(emoji, label);
+      return copy;
+    }
+    menu.replaceChildren(...[tools, ...ribbon, about].filter(Boolean).map(decorate));
   }
   if (!document.querySelector('.site-header .header-actions, [data-jc-ai-search], [data-jc-my], main .article-body')) return;
-  const css = '/assets/css/jc-reader-tools.css?v=20261202b';
+  const css = '/assets/css/jc-reader-tools.css?v=20261204-profile';
   if (!document.querySelector('link[href="' + css + '"]')) {
     const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css;
     document.head.append(link);
   }
   if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261203a';
+  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261204-profile';
   reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);

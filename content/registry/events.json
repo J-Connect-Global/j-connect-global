@@ -6143,32 +6143,52 @@
     "id": "E021",
     "content_type": "event",
     "category": "季節行事",
-    "title": "ケルン クリスマスマーケット2026｜日程・営業時間・大聖堂前と旧市街",
-    "summary": "大聖堂前と天使の市場は11月16日〜12月23日、11月22日は休業。旧市街は11月23日開幕、ホイマルクトは2027年1月10日まで。会場別の日程・営業時間・最寄り駅を紹介します。",
+    "title": "ケルンのクリスマスマーケット2026完全ガイド｜開催日程・営業時間・地図・おすすめの回り方",
+    "summary": "ケルンのクリスマスマーケット2026を9会場比較。大聖堂前、天使の市場、旧市街、港の営業時間・地図・モデルコース・予算・子連れ情報と、2027年1月までの開催会場を紹介。",
     "official_sources": [
       {
-        "title": "大聖堂前のクリスマスマーケット：営業時間・休業日",
-        "url": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/"
+        "title": "大聖堂前：主催者公式案内",
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/"
       },
       {
-        "title": "大聖堂前のクリスマスマーケット：2026年の舞台プログラム",
-        "url": "https://www.koelnerweihnachtsmarkt.com/de/buehnenprogramm/"
+        "title": "天使の市場：主催者公式案内",
+        "url": "https://www.markt-der-engel.de/"
       },
       {
-        "title": "ケルン観光局：大聖堂前のクリスマスマーケット2026",
-        "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/weihnachtsmarkt-am-koelner-dom"
-      },
-      {
-        "title": "koeln.de：ノイマルクトの天使の市場2026",
-        "url": "https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-neumarkt/"
-      },
-      {
-        "title": "koeln.de：旧市街のクリスマスマーケット2026",
-        "url": "https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-altstadt/"
-      },
-      {
-        "title": "旧市街の主催者：開催時間とアクセス",
+        "title": "旧市街：日程・地図・アクセス",
         "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+      },
+      {
+        "title": "旧市街：スケート料金・営業時間",
+        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/"
+      },
+      {
+        "title": "ニコラウス村：主催者公式案内",
+        "url": "https://nikolausdorf.com/"
+      },
+      {
+        "title": "港マーケット：日程・設備・アクセス",
+        "url": "https://hafen-weihnachtsmarkt.de/de/besuch"
+      },
+      {
+        "title": "シュタットガルテン：主催者公式案内",
+        "url": "https://www.weihnachtsmarkt-stadtgarten.de/"
+      },
+      {
+        "title": "HEAVENUE：主催者公式案内",
+        "url": "https://www.heavenue.de/"
+      },
+      {
+        "title": "ケルン観光局：MediaParkのサンタ市場",
+        "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt"
+      },
+      {
+        "title": "ケルン観光局：シュタットガルテン・HEAVENUEなど",
+        "url": "https://magazin.koelntourismus.de/koelle/weihnachtsmaerkte-koeln-2026/"
+      },
+      {
+        "title": "KVB：Park & Rideの利用条件",
+        "url": "https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html"
       }
     ],
     "related_articles": [
@@ -6178,11 +6198,13 @@
       "gluehwein-christmas-market-guide",
       "cologne-cathedral-632-years",
       "nrw-christmas-opening-hours-2026",
-      "nuremberg-christkindlesmarkt-2026-guide"
+      "nuremberg-christkindlesmarkt-2026-guide",
+      "christmas-market-food-guide",
+      "nrw-ice-rinks-winter-2026-27"
     ],
     "city": "ケルン",
     "location": "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか",
-    "event_date": "2026-11-16〜2026-12-23",
+    "event_date": "2026-11-13〜2027-01-10",
     "next_review": "2026-11-15",
     "tags": [
       "クリスマスマーケット",
@@ -6196,8 +6218,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-11-21",
+    "updated_at": "2026-12-04",
+    "last_verified": "2026-12-04",
     "canonical_url": "/germany/ja/events/cologne-christmas-markets-2026-guide/",
     "official_url": "https://www.koelnerweihnachtsmarkt.com/de/",
     "image": "/assets/img/events/cologne-christmas-markets-2026-guide-photo-20261202.webp",
@@ -6216,8 +6238,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-28"
+      "last_reviewed_at": "2026-12-04",
+      "next_review_due": "2026-12-23"
     }
   },
   {

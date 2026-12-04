@@ -5,10 +5,12 @@ import {activateHoverEffects} from './hover-effects.mjs';
 import {cursorCSS,cursorImageURI} from './cursor-style.mjs';
 import {activateVisualCursor} from './visual-cursor.mjs';
 import {photoWallpaperURL,photoWallpaperCredit} from './wallpaper-gallery.mjs';
+import {PLAYFUL_KEYS,playfulText,randomizePlayful,resetPlayful} from './playful-settings.mjs';
 
 const root=document.documentElement, lang=root.lang==='en'?'en':'ja';
 const t=(ja,en)=>lang==='ja'?ja:en;
 const words=personalizationText(lang);
+const playful=playfulText(lang);
 const key='jcr-appearance-v1';
 const quick={
  accent:[['blue','青','Blue'],['mint','ミント','Mint'],['violet','紫','Violet'],['rose','ローズ','Rose'],['gold','ゴールド','Gold']],
@@ -17,12 +19,13 @@ const quick={
  brand:[['circle','◉','◉'],['star','★','★'],['leaf','❋','❋'],['diamond','◆','◆'],['infinity','∞','∞']],
  home:[['home','ホーム','Home'],['my','My J-Connect','My J-Connect'],['living','生活・手続き','Living'],['travel','観光・旅行','Travel'],['german','ドイツ語','German'],['events','ニュース・イベント','News & events']]
 };
-const defaults={accent:'blue',density:'comfortable',icons:'emoji',brand:'circle',home:'home',clickPower:65,hoverPower:50,wallpaperPower:50,cardPower:50,navPower:50,typePower:50,cursorPower:55};
+const defaults={accent:'blue',density:'comfortable',icons:'emoji',brand:'circle',home:'home',clickPower:65,hoverPower:50,wallpaperPower:50,wallpaperOpacity:100,cardPower:50,navPower:50,typePower:50,cursorPower:55};
 for(const f of PERSONALIZATION_FAMILIES){defaults[f.key]='none';defaults[f.enabled]=false}
 let prefs={...defaults};
 try {
  const saved=JSON.parse(localStorage.getItem(key)||'{}');
  for(const [k,options] of Object.entries(quick)) if(options.some(([id])=>id===saved[k])) prefs[k]=saved[k];
+ if(Number.isFinite(saved.wallpaperOpacity))prefs.wallpaperOpacity=Math.min(100,Math.max(0,saved.wallpaperOpacity));
  for(const f of PERSONALIZATION_FAMILIES){
   if(validPersonalPreset(f.key,saved[f.key])) prefs[f.key]=saved[f.key];
   if(Number.isFinite(saved[f.strength])) prefs[f.strength]=Math.min(100,Math.max(0,saved[f.strength]));
@@ -54,7 +57,7 @@ function apply(save=true){
   else root.dataset[f.key]=active;
  }
  const set=(name,value)=>root.style.setProperty(name,value);
- set('--jcr-wallpaper-opacity',prefs.wallpaperPower/100);
+ set('--jcr-wallpaper-opacity',prefs.wallpaperPower*prefs.wallpaperOpacity/10000);
  set('--wp-tone','100%');
  set('--surface-impact',prefs.cardPower*.45+'%');
  set('--surface-blur',prefs.cardPower*.18+'px');
@@ -114,27 +117,32 @@ export function mountAppearance(panel){
  stage.append(preview,nav,card,cursor);row.append(stage,replay);
  const credit=el('a','settings-photo-credit',t('写真出典：Unsplash（写真を開く）','Photo: Unsplash (view source)'));credit.target='_blank';credit.rel='noopener noreferrer';credit.hidden=true;
  top.append(title,row,credit);
- const basic=el('section','jcr-appearance-section');basic.append(el('h3','',t('外観','Appearance')),el('p','jcr-muted',t('この端末に自動保存されます。','Automatically saved on this device.')));
+ const basic=el('section','jcr-appearance-section');basic.append(el('h3','',playful.basic),el('p','jcr-muted',t('この端末に自動保存されます。','Automatically saved on this device.')));
  const grid=el('div','jcr-appearance-quick');
  const controls={};
- function select(k,label,options,value,change){
+ function select(k,label,options,value,change,parent=grid){
   const wrap=el('label','',label),input=el('select');input.dataset.settingsKey=k;
   for(const [id,ja,en] of options){const option=el('option','',t(ja,en));option.value=id;input.append(option)}
-  input.value=value;input.onchange=()=>change(input.value);wrap.append(input);grid.append(wrap);controls[k]=input;
+  input.value=value;input.onchange=()=>change(input.value);wrap.append(input);parent.append(wrap);controls[k]=input;
  }
  select('lang',t('言語','Language'),[['ja','日本語','Japanese'],['en','英語','English']],lang,v=>{
   if(v!==lang)location.href=document.querySelector('.edition-link[data-edition]')?.href||'/germany/'+v+'/';
  });
  select('theme',t('テーマ','Theme'),[['light','ライト','Light'],['dark','ダーク','Dark'],['system','システム','System']],theme(),v=>window.JCONNECT_THEME?.applyTheme(v,true));
  const names={accent:t('アクセントカラー','Accent color'),density:t('表示密度','Density'),icons:t('アイコンスタイル','Icon style'),brand:t('アプリマーク','App mark'),home:t('ホーム','Home')};
- for(const k of Object.keys(quick))select(k,names[k],quick[k],prefs[k],v=>{prefs[k]=v;apply()});
- const reset=el('button','jcr-secondary',t('外観を初期化','Reset appearance'));reset.type='button';reset.onclick=()=>{
-  for(const k of Object.keys(quick)){prefs[k]=defaults[k];controls[k].value=defaults[k]}
-  window.JCONNECT_THEME?.applyTheme('light',true);apply();
- };
- basic.append(grid,reset);
+ for(const k of ['density','icons'])select(k,names[k],quick[k],prefs[k],v=>{prefs[k]=v;apply()});
+ basic.append(grid);
  const fun=el('section','jcr-appearance-section');
- fun.append(el('h3','',words.title),el('p','jcr-muted',t('7種類の演出をいつでも変更できます。「なし」で無効にできます。変更はこのブラウザに保存されます。','Change seven visual categories at any time. Choose None to disable an effect. Saved in this browser.')));
+ const funHead=el('div','settings-playful-heading');
+ const actions=el('div','settings-playful-actions');
+ const random=el('button','jcr-primary',playful.random),clear=el('button','jcr-secondary',playful.reset);
+ random.type=clear.type='button';
+ random.dataset.settingsKey='randomPlayful';clear.dataset.settingsKey='resetPlayful';
+ actions.append(random,clear);funHead.append(el('h3','',words.title),actions);
+ fun.append(funHead,el('p','jcr-muted',playful.intro));
+ const funQuick=el('div','jcr-appearance-quick settings-playful-quick');
+ for(const k of PLAYFUL_KEYS)select(k,names[k],quick[k],prefs[k],v=>{prefs[k]=v;apply()},funQuick);
+ fun.append(funQuick);
  const features=el('div','settings-feature-grid');
  const drawFamily=(f,target)=>{
   const wrap=el('div','settings-feature-item');wrap.append(el('h4','',f.icon+' '+words[f.id]));
@@ -144,13 +152,22 @@ export function mountAppearance(panel){
   }});
   const label=el('label','',words.strength),bar=el('div','settings-strength'),range=el('input');range.type='range';range.min='0';range.max='100';range.value=prefs[f.strength];range.setAttribute('aria-label',words[f.id]+' '+words.strength);const output=el('output','',range.value+'%');
   range.oninput=()=>{prefs[f.strength]=Number(range.value);output.textContent=range.value+'%';apply()};bar.append(range,output);label.append(bar);wrap.append(picker,label);
+  if(f.id==='wallpaper'){
+   const opacityLabel=el('label','',playful.opacity),opacityBar=el('div','settings-strength'),opacity=el('input');opacity.type='range';opacity.min='0';opacity.max='100';opacity.value=prefs.wallpaperOpacity;opacity.dataset.settingsKey='wallpaperOpacity';opacity.setAttribute('aria-label',playful.opacity);
+   const opacityOutput=el('output','',opacity.value+'%');
+   opacity.oninput=()=>{prefs.wallpaperOpacity=Number(opacity.value);opacityOutput.textContent=opacity.value+'%';apply()};
+   opacityBar.append(opacity,opacityOutput);opacityLabel.append(opacityBar);wrap.append(opacityLabel);
+  }
   if(target)target.replaceWith(wrap);else features.append(wrap);
  };
  for(const f of PERSONALIZATION_FAMILIES)drawFamily(f);
- const clear=el('button','jcr-secondary',words.reset);clear.type='button';clear.onclick=()=>{
-  features.replaceChildren();for(const f of PERSONALIZATION_FAMILIES){prefs[f.key]=defaults[f.key];prefs[f.enabled]=false;prefs[f.strength]=defaults[f.strength];drawFamily(f)}apply();
- };
- fun.append(features,el('p','jcr-muted',words.desktopOnly),clear);
+ function refreshPlayful(next){
+  prefs=next;for(const k of PLAYFUL_KEYS)controls[k].value=prefs[k];
+  features.replaceChildren();for(const f of PERSONALIZATION_FAMILIES)drawFamily(f);apply();
+ }
+ random.onclick=()=>refreshPlayful(randomizePlayful(prefs,Object.fromEntries(PLAYFUL_KEYS.map(k=>[k,quick[k].map(row=>row[0])]))));
+ clear.onclick=()=>refreshPlayful(resetPlayful(prefs,defaults));
+ fun.append(features,el('p','jcr-muted',words.desktopOnly));
  panel.append(top,basic,fun);
  refreshPreview=()=>{
   controls.theme.value=theme();

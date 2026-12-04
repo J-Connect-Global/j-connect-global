@@ -68,3 +68,23 @@
 @media(max-width:900px){
   :root[data-wallpaper-active="true"]:is([data-wallpaper^="christmas-"],[data-wallpaper^="newyear-"]) body{background-attachment:scroll}
 }
+/* Shared settings action layout; the buttons always remain adjacent. */
+.settings-playful-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.settings-playful-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.settings-playful-actions button{margin:0}
+.settings-grid .settings-basic-card{grid-column:1/-1}
+.settings-grid .settings-basic-card .settings-quick-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.settings-grid .settings-playful-quick{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:680px){
+  .settings-grid .settings-basic-card .settings-quick-grid,
+  .settings-grid .settings-playful-quick{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* Univita paints backgrounds on body rather than on a separate wallpaper
+   layer. This neutral overlay interpolates the background only, preserving
+   all foreground text, cards and interaction hit targets. */
+:root[data-wallpaper-active="true"]:not([data-wallpaper="none"]) :is(body,.settings-live-stage){isolation:isolate}
+:root[data-wallpaper-active="true"]:not([data-wallpaper="none"]) :is(body,.settings-live-stage)::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-color:var(--bg);opacity:calc(1 - var(--univita-wallpaper-opacity,1));
+}
+:root[data-wallpaper-active="true"]:not([data-wallpaper="none"]) body::before{position:fixed}

@@ -129,7 +129,7 @@ test('invalid, truncated and closed links explain the cause and offer a resend w
   await page.goto('/germany/ja/community/conversation/?kind=reply&id=reply-revoked#access='+'f'.repeat(64));
   await expect(page.locator('#conversationStatus')).toContainText('取り消された');
   await expect(page.locator('#recoveryPanel')).toBeVisible();
-  await page.getByLabel('メールアドレス',{exact:true}).fill('unknown@example.com');
+  await page.locator('#recoveryPanel').getByLabel('メールアドレス',{exact:true}).fill('unknown@example.com');
   await page.getByRole('button',{name:'リンクを再送する',exact:true}).click();
   await expect(page.locator('#conversationStatus')).toContainText('登録内容が一致した場合');
   await page.goto('/germany/ja/community/conversation/?kind=conversation&id=conversation-cut#access=abc123');

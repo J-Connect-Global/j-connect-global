@@ -9132,9 +9132,9 @@
       "ドイツ文化",
       "アドベント"
     ],
-    "published": false,
-    "status": "draft",
-    "published_at": "",
+    "published": true,
+    "status": "published",
+    "published_at": "2026-12-04",
     "updated_at": "2026-12-04",
     "last_verified": "2026-12-04",
     "canonical_url": "/germany/ja/events/columns/german-schwibbogen-christmas-arch/",
@@ -9147,14 +9147,14 @@
     "markdown_path": "/content/events/columns/german-schwibbogen-christmas-arch.md",
     "home_visible": false,
     "home_order": 999,
-    "hub_visible": false,
-    "search_visible": false,
-    "sitemap_visible": false,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
     "disclaimer_type": "editorial_column",
     "review": {
-      "status": "needs_review",
-      "reviewed_by": "",
-      "last_reviewed_at": "",
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（資料照合・写真ライセンス確認）",
+      "last_reviewed_at": "2026-12-04",
       "next_review_due": "2027-11-15"
     }
   }

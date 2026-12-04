@@ -19,9 +19,9 @@ location: ""
 event_date: ""
 next_review: "2027-11-15"
 tags: ["シュヴィップボーゲン","Schwibbogen","クリスマス飾り","エルツ山地","ドイツ文化","アドベント"]
-published: false
-status: "draft"
-published_at: ""
+published: true
+status: "published"
+published_at: "2026-12-04"
 source_type: "manual"
 updated_at: "2026-12-04"
 last_verified: "2026-12-04"

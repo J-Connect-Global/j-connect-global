@@ -9,6 +9,7 @@ for (const edition of ['ja', 'en']) {
     await expect(article).toContainText('2027');
     await expect(article).toContainText('Heumarkt');
     await expect(article.locator('table').first().locator('tbody tr')).toHaveCount(9);
+    await expect(article.locator('[data-learn-de]')).toHaveCount(0);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://j-connect-global.com${url}`);
     for (const asset of ['cologne-angel-market-20261204', 'cologne-harbor-market-20261204', 'cologne-christmas-market-orientation-20261204']) {
       const image = article.locator(`img[src*="${asset}"]`);

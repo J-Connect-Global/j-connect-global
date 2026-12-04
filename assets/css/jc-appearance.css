@@ -192,6 +192,12 @@ body:has(.jcr-wallpaper-layer){isolation:isolate}
   border-radius:12px;
 }
 :root[data-wallpaper]:not([data-wallpaper="none"]) body .public-detail-breadcrumbs {padding:.6rem .8rem}
+/* The mobile homepage normally bleeds its seasonal hero to both edges.
+   In wallpaper mode the hero stays inside the new reading-panel padding. */
+@media(max-width:680px){
+  :root[data-wallpaper]:not([data-wallpaper="none"]) body .home-seasonal{margin-inline:0}
+  :root[data-wallpaper]:not([data-wallpaper="none"]) body .home-seasonal .home-banner{border-radius:10px}
+}
 :root:is([data-wallpaper^="christmas-"],[data-wallpaper^="newyear-"]) {
   --jcr-wallpaper-image:var(--seasonal-wallpaper,none);
 }

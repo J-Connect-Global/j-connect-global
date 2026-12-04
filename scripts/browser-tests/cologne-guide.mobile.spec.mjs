@@ -16,6 +16,8 @@ for (const edition of ['ja', 'en']) {
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    await expect(article.locator('a[href*="christmas-market-food-guide"]').first()).toHaveAttribute('href', new RegExp(`/germany/${edition}/`));
+    const relatedGuide = article.locator(`a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
+    await expect(relatedGuide).toBeVisible();
+    expect((await page.request.get(`/germany/${edition}/events/columns/christmas-market-food-guide/`)).ok()).toBe(true);
   });
 }

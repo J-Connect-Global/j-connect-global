@@ -8,6 +8,29 @@
 import {configuration, clientFor, INTENT, POLICY} from '/assets/js/my-sync-auth.js';
 const code = new URL(location.href).searchParams.get('code');
 history.replaceState(null, '', location.pathname);
+let lang = 'ja';
+try {
+  if (sessionStorage.getItem('jcr-sync-language') === 'en') lang = 'en';
+} catch {}
+const copy = lang === 'en' ? {
+  title: 'Google sign-in | My J-Connect',
+  status: 'Checking your Google sign-in…',
+  back: 'Return to My J-Connect',
+  error: 'We couldn’t sign you in. Return to My J-Connect in the browser you used to start signing in, then try again.'
+} : {
+  title: 'Googleログイン | My J-Connect',
+  status: 'Googleログインを確認しています…',
+  back: 'My J-Connectに戻る',
+  error: 'ログインできませんでした。開始したブラウザでMy J-Connectに戻り、もう一度お試しください。'
+};
+const returnTo = '/germany/' + lang + '/my/';
+document.documentElement.lang = lang;
+document.title = copy.title;
+const status = document.querySelector('[role=status]');
+status.textContent = copy.status;
+const back = document.querySelector('main a');
+back.textContent = copy.back;
+back.href = returnTo;
 let client;
 try {
   if (!code || sessionStorage.getItem(INTENT) !== POLICY) throw new Error('missing');
@@ -17,11 +40,10 @@ try {
   const consent = await client.rpc('my_jconnect_consent', {policy:POLICY});
   if (consent.error) throw consent.error;
   sessionStorage.removeItem(INTENT);
-  const lang = sessionStorage.getItem('jcr-sync-language') === 'en' ? 'en' : 'ja';
   sessionStorage.removeItem('jcr-sync-language');
-  location.replace('/germany/' + lang + '/my/');
+  location.replace(returnTo);
 } catch {
   if (client) await client.auth.signOut({scope:'local'}).catch(() => {});
-  document.querySelector('[role=status]').textContent = 'ログインできませんでした。開始したブラウザでMy J-Connectに戻り、もう一度お試しください。';
+  status.textContent = copy.error;
 }
 </script></body></html>

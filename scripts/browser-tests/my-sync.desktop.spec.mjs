@@ -150,3 +150,120 @@ test('previously visited My page reopens offline and retains guest edits', async
   await page.reload({waitUntil:'domcontentloaded'});
   await expect(page.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('オフラインの手続き');
 });
+
+const callbackPath = '/assets/my-jconnect-auth.html';
+const callbackLocaleKey = 'jcr-sync-language';
+const callbackIntentKey = 'jcr-sync-policy';
+const callbackPolicy = '2026-12-03';
+const callbackCode = 'mock-authorization-code';
+const callbackTrace = 'test-my-jconnect-callback-calls';
+const callbackCopy = {
+  en: {
+    title: 'Google sign-in | My J-Connect',
+    pending: 'Checking your Google sign-in…',
+    back: 'Return to My J-Connect',
+    error: 'We couldn’t sign you in. Return to My J-Connect in the browser you used to start signing in, then try again.'
+  },
+  ja: {
+    title: 'Googleログイン | My J-Connect',
+    pending: 'Googleログインを確認しています…',
+    back: 'My J-Connectに戻る',
+    error: 'ログインできませんでした。開始したブラウザでMy J-Connectに戻り、もう一度お試しください。'
+  }
+};
+
+// Test the shared callback with a deterministic local module, never a real
+// Google/Supabase sign-in or a request that could mutate an account.
+async function mockCallback(page, {locale, intent = false}) {
+  await page.addInitScript(({path, locale, intent, localeKey, intentKey, policy}) => {
+    if (location.pathname !== path) return;
+    if (locale !== null) sessionStorage.setItem(localeKey, locale);
+    if (intent) sessionStorage.setItem(intentKey, policy);
+  }, {path:callbackPath, locale, intent, localeKey:callbackLocaleKey, intentKey:callbackIntentKey, policy:callbackPolicy});
+  await page.route('**/assets/js/my-sync-auth.js', route => route.fulfill({
+    contentType: 'application/javascript',
+    body: `
+      export const INTENT = ${JSON.stringify(callbackIntentKey)};
+      export const POLICY = ${JSON.stringify(callbackPolicy)};
+      function record(...call) {
+        const key = ${JSON.stringify(callbackTrace)};
+        const calls = JSON.parse(sessionStorage.getItem(key) || '[]');
+        calls.push(call);
+        sessionStorage.setItem(key, JSON.stringify(calls));
+      }
+      export async function configuration() { record('configuration'); return {}; }
+      export async function clientFor() {
+        record('clientFor');
+        return {
+          auth: {
+            exchangeCodeForSession(code) {
+              record('exchange', code);
+              return new Promise(resolve => { window.completeCallbackMock = resolve; });
+            },
+            async signOut(options) { record('signOut', options); return {}; }
+          },
+          async rpc(name, payload) { record('rpc', name, payload); return {error:null}; }
+        };
+      }
+    `
+  }));
+  // The destination is stubbed so no account page, SDK or cloud service is
+  // contacted as a side effect of exercising the redirect.
+  await page.route('**/germany/*/my/', route => route.fulfill({contentType:'text/html', body:'<!doctype html><title>My J-Connect</title>'}));
+  await page.goto(`${callbackPath}?code=${callbackCode}&state=mock-state#mock-fragment`, {waitUntil:'commit'});
+}
+
+async function expectCallbackCopy(page, locale, status) {
+  const copy = callbackCopy[locale];
+  await expect(page).toHaveURL(/\/assets\/my-jconnect-auth\.html$/);
+  await expect(page.locator('html')).toHaveAttribute('lang', locale);
+  await expect(page).toHaveTitle(copy.title);
+  await expect(page.getByRole('status')).toHaveText(copy[status]);
+  await expect(page.getByRole('link',{name:copy.back})).toHaveAttribute('href', `/germany/${locale}/my/`);
+  await expect(page.locator('meta[name=robots]')).toHaveAttribute('content','noindex,nofollow');
+  await expect(page.locator('meta[name=referrer]')).toHaveAttribute('content','no-referrer');
+}
+
+for (const {locale, expected, label} of [
+  {locale:'en',expected:'en',label:'English'},
+  {locale:'ja',expected:'ja',label:'Japanese'},
+  {locale:null,expected:'ja',label:'missing locale'},
+  {locale:'fr',expected:'ja',label:'unsupported locale'}
+]) {
+  test(`shared My J-Connect callback localizes a missing sign-in intent for ${label}`, async ({page}) => {
+    await mockCallback(page,{locale});
+    await expectCallbackCopy(page,expected,'error');
+    expect(await page.evaluate(key => sessionStorage.getItem(key),callbackTrace)).toBeNull();
+  });
+}
+
+for (const locale of ['en','ja']) {
+  test(`shared My J-Connect callback keeps ${locale} through a pending sign-in and successful return`, async ({page}) => {
+    await mockCallback(page,{locale,intent:true});
+    await page.waitForFunction(() => typeof window.completeCallbackMock === 'function');
+    await expectCallbackCopy(page,locale,'pending');
+    // The chosen language is captured before waiting for the sign-in result.
+    await page.evaluate(({key,locale}) => {
+      sessionStorage.setItem(key,locale === 'en' ? 'ja' : 'en');
+      window.completeCallbackMock({error:null});
+    }, {key:callbackLocaleKey,locale});
+    await expect(page).toHaveURL(new RegExp(`/germany/${locale}/my/$`));
+    const stored = await page.evaluate(({intent,locale,trace}) => ({
+      intent:sessionStorage.getItem(intent), locale:sessionStorage.getItem(locale), calls:JSON.parse(sessionStorage.getItem(trace))
+    }),{intent:callbackIntentKey,locale:callbackLocaleKey,trace:callbackTrace});
+    expect(stored).toEqual({intent:null,locale:null,calls:[
+      ['configuration'],['clientFor'],['exchange',callbackCode],['rpc','my_jconnect_consent',{policy:callbackPolicy}]
+    ]});
+  });
+}
+
+test('English My J-Connect callback localizes an unsuccessful provider exchange and signs out locally', async ({page}) => {
+  await mockCallback(page,{locale:'en',intent:true});
+  await page.waitForFunction(() => typeof window.completeCallbackMock === 'function');
+  await expectCallbackCopy(page,'en','pending');
+  await page.evaluate(() => window.completeCallbackMock({error:{message:'mock failure'}}));
+  await expectCallbackCopy(page,'en','error');
+  expect(await page.evaluate(key => JSON.parse(sessionStorage.getItem(key)),callbackTrace)).toEqual([
+    ['configuration'],['clientFor'],['exchange',callbackCode],['signOut',{scope:'local'}]
+  ]);
+});

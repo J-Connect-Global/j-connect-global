@@ -5,7 +5,6 @@
 <body><main><h1>My J-Connect</h1><p role="status">Googleログインを確認しています…</p>
 <a href="/germany/ja/my/">My J-Connectに戻る</a></main>
 <script type="module">
-import {configuration, clientFor, INTENT, POLICY} from '/assets/js/my-sync-auth.js';
 const code = new URL(location.href).searchParams.get('code');
 history.replaceState(null, '', location.pathname);
 let lang = 'ja';
@@ -33,7 +32,9 @@ back.textContent = copy.back;
 back.href = returnTo;
 let client;
 try {
-  if (!code || sessionStorage.getItem(INTENT) !== POLICY) throw new Error('missing');
+  if (!code) throw new Error('missing');
+  const {configuration, clientFor, INTENT, POLICY} = await import('/assets/js/my-sync-auth.js');
+  if (sessionStorage.getItem(INTENT) !== POLICY) throw new Error('missing');
   client = await clientFor(await configuration());
   const {error} = await client.auth.exchangeCodeForSession(code);
   if (error) throw error;

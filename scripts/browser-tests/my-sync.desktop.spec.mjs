@@ -267,3 +267,33 @@ test('English My J-Connect callback localizes an unsuccessful provider exchange 
     ['configuration'],['clientFor'],['exchange',callbackCode],['signOut',{scope:'local'}]
   ]);
 });
+
+test('English My J-Connect callback localizes and strips the URL before a delayed auth module loads', async ({page,baseURL}) => {
+  await page.addInitScript(({path,localeKey,intentKey,policy}) => {
+    if (location.pathname !== path) return;
+    sessionStorage.setItem(localeKey,'en');
+    sessionStorage.setItem(intentKey,policy);
+  },{path:callbackPath,localeKey:callbackLocaleKey,intentKey:callbackIntentKey,policy:callbackPolicy});
+  const unexpected = [];
+  await page.route(url => url.origin !== new URL(baseURL).origin || url.pathname === '/assets/data/my-sync.json' || url.pathname.startsWith('/assets/js/vendor/supabase-'), route => {
+    unexpected.push(route.request().url());
+    return route.abort();
+  });
+  let releaseModule;
+  const moduleGate = new Promise(resolve => { releaseModule = resolve; });
+  let moduleRequested = false;
+  await page.route('**/assets/js/my-sync-auth.js', async route => {
+    moduleRequested = true;
+    await moduleGate;
+    await route.abort();
+  });
+  try {
+    await page.goto(`${callbackPath}?code=${callbackCode}&state=mock-state#mock-fragment`,{waitUntil:'commit'});
+    await expect.poll(() => moduleRequested).toBe(true);
+    // Both the localized UI and URL cleanup must precede auth module loading.
+    await expectCallbackCopy(page,'en','pending');
+    expect(await page.evaluate(key => sessionStorage.getItem(key),callbackTrace)).toBeNull();
+  } finally { releaseModule(); }
+  await expectCallbackCopy(page,'en','error');
+  expect(unexpected).toEqual([]);
+});

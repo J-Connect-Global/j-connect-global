@@ -9093,5 +9093,69 @@
     "image_alt": "木製の羽根車とキリスト降誕の人形を備えた家庭用クリスマスピラミッド",
     "image_caption": "2010年11月撮影のザクセンの家庭用木製ピラミッド。縮小・横長の余白追加・圧縮。",
     "image_credit": "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
+  },
+  {
+    "slug": "german-schwibbogen-christmas-arch",
+    "id": "C037",
+    "content_type": "column",
+    "category": "季節・文化",
+    "title": "ドイツのシュヴィップボーゲンとは？｜窓辺の光に込められたエルツ山地のクリスマス文化",
+    "summary": "ドイツの冬、窓辺で輝くアーチ型のクリスマス飾り、Schwibbogen。鉱山文化とのつながり、木製と金属製の違い、絵柄の意味や家庭で選ぶときのポイントを紹介します。",
+    "official_sources": [
+      {
+        "title": "ヨハンゲオルゲンシュタット市：街の紹介とシュヴィップボーゲン（2026年12月4日確認）",
+        "url": "https://www.johanngeorgenstadt.de/startseite/unsere-stadt/informationen/herzlich-willkommen/"
+      },
+      {
+        "title": "褐炭鉱業博物館：シュヴィップボーゲンの展示資料解説（2026年12月4日確認）",
+        "url": "https://www.braunkohle-bergbaumuseum.de/veranstaltungen/besondere-ausstellungsstuecke/schwibbogen/"
+      },
+      {
+        "title": "エルツ山地観光協会：世界遺産地域のクリスマス文化（2026年12月4日確認）",
+        "url": "https://www.erzgebirge-tourismus.de/welterbe/welterbe-magazin/weihnachtstradition"
+      }
+    ],
+    "related_articles": [
+      "german-christmas-pyramid-erzgebirge",
+      "advent-wreath-calendar-origin",
+      "dresden-striezelmarkt-2026-guide",
+      "christmas-lights-candles-safety-germany"
+    ],
+    "city": "ドイツ全土",
+    "location": "",
+    "event_date": "",
+    "tags": [
+      "シュヴィップボーゲン",
+      "Schwibbogen",
+      "クリスマス飾り",
+      "エルツ山地",
+      "ドイツ文化",
+      "アドベント"
+    ],
+    "published": false,
+    "status": "draft",
+    "published_at": "",
+    "updated_at": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "canonical_url": "/germany/ja/events/columns/german-schwibbogen-christmas-arch/",
+    "official_url": "https://www.johanngeorgenstadt.de/startseite/unsere-stadt/informationen/herzlich-willkommen/",
+    "image": "/assets/img/events/german-schwibbogen-christmas-arch.webp",
+    "image_alt": "雪の積もった建物の窓に並ぶ、光をともしたアーチ型のクリスマス飾り",
+    "image_caption": "2009年12月撮影。窓辺に飾られたシュヴィップボーゲン。横長の余白追加・縮小・圧縮。",
+    "image_credit": "Wikimedia Commons / Devilsanddust / CC BY-SA 3.0",
+    "url": "/germany/ja/events/columns/german-schwibbogen-christmas-arch/",
+    "markdown_path": "/content/events/columns/german-schwibbogen-christmas-arch.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "disclaimer_type": "editorial_column",
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "",
+      "last_reviewed_at": "",
+      "next_review_due": "2027-11-15"
+    }
   }
 ]

@@ -32,6 +32,39 @@
   background-color:color-mix(in srgb,var(--bg) 94%,transparent);
   border-radius:12px;
 }
+/* Shared wallpaper reading surface. The soft shadow is a blurred transition
+   outside the panel, not a filter on editorial images or text. Keep the 94%
+   contrast floor, and leave the default, wallpaper-off layout unchanged. */
+:root[data-wallpaper]:not([data-wallpaper="none"]):not([data-wallpaper-active]) {
+  --wallpaper-panel-surface:var(--jcr-surface);
+}
+:root[data-wallpaper-active="true"]:not([data-wallpaper="none"]) {
+  --wallpaper-panel-surface:var(--bg);
+}
+:root[data-wallpaper]:not([data-wallpaper="none"]):not([data-wallpaper-active]) body :is(main:not(.public-detail-page),.public-detail-shell),
+:root[data-wallpaper-active="true"]:not([data-wallpaper="none"]) body > main {
+  box-sizing:border-box;
+  padding-inline:clamp(14px,2.1vw,32px);
+  border-radius:20px;
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--wallpaper-panel-surface) 65%,transparent),
+    0 0 26px 8px color-mix(in srgb,var(--wallpaper-panel-surface) 32%,transparent),
+    0 12px 32px rgb(0 0 0 / 12%);
+}
+:root[data-wallpaper]:not([data-wallpaper="none"]):not([data-wallpaper-active]) body :is(main.home-editorial,.public-detail-shell) {
+  padding-block-start:clamp(12px,1.3vw,20px);
+}
+:root[data-wallpaper]:not([data-wallpaper="none"]):not([data-wallpaper-active]) body .public-detail-shell {
+  padding-block-end:clamp(12px,1.3vw,20px);
+}
+@media(max-width:680px){
+  :root[data-wallpaper]:not([data-wallpaper="none"]):not([data-wallpaper-active]) body :is(main:not(.public-detail-page),.public-detail-shell),
+  :root[data-wallpaper-active="true"]:not([data-wallpaper="none"]) body > main {
+    padding-inline:clamp(10px,3vw,16px);
+    border-radius:14px;
+    box-shadow:0 0 0 1px color-mix(in srgb,var(--wallpaper-panel-surface) 55%,transparent),
+      0 0 14px 3px color-mix(in srgb,var(--wallpaper-panel-surface) 26%,transparent);
+  }
+}
 @media(max-width:900px){
   :root[data-wallpaper-active="true"]:is([data-wallpaper^="christmas-"],[data-wallpaper^="newyear-"]) body{background-attachment:scroll}
 }

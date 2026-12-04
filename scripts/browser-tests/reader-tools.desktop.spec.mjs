@@ -305,6 +305,10 @@ test('seasonal backgrounds preserve contrast and persist on public detail pages 
     }else{
       await expect.poll(()=>page.locator('main').first().evaluate(el=>getComputedStyle(el).backgroundColor)).toContain('0.94');
     }
+    const surface=page.locator(detail?'.public-detail-shell':'main').first();
+    await expect.poll(()=>surface.evaluate(el=>parseFloat(getComputedStyle(el).paddingLeft))).toBeGreaterThanOrEqual(10);
+    await expect.poll(()=>surface.evaluate(el=>getComputedStyle(el).boxShadow)).not.toBe('none');
+    await expect(surface).toHaveCSS('filter','none');
   };
   await check(home);
   await check('/germany/ja/learn-german/cafe-restaurant-phrases/');
@@ -318,6 +322,15 @@ test('seasonal backgrounds preserve contrast and persist on public detail pages 
   await page.setViewportSize({width:360,height:800});
   await check('/germany/ja/learn-german/cafe-restaurant-phrases/');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  await check(home);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  // With the background disabled, the original desktop home layout is unchanged.
+  await page.setViewportSize({width:1440,height:960});
+  await page.evaluate(()=>localStorage.removeItem('jcr-appearance-v1'));
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-wallpaper','none');
+  await expect(page.locator('main.home-editorial')).toHaveCSS('padding-left','0px');
+  await expect(page.locator('main.home-editorial')).toHaveCSS('box-shadow','none');
 });
 
 test('reader tools fit a narrow dark-mode viewport', async ({ page }) => {

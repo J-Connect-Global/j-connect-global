@@ -10,3 +10,7 @@
 - assets/img/events/german-schwibbogen-christmas-arch.webp (1200, 675) 28738
 - assets/img/events/german-schwibbogen-christmas-arch-og.jpg (1200, 630) 61482
 - assets/images/events/german-schwibbogen-christmas-arch-interior.webp (1200, 900) 76496
+
+## 日英公開候補の検証
+
+Actions 47257452217：npm run build、npm run validate 成功。新規日英HTML・イベント一覧・検索インデックス・サイトマップを 8941c919e78be3b11459487137ab57a3295172a3 に同期。英語本文・写真クレジット・関連リンクを生成HTMLで確認。臨時の同期workflowを削除する。最終headの標準CI、必要なレビュー、本番デプロイとURL実測は未完了。

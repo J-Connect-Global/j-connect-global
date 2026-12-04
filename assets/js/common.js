@@ -145,7 +145,8 @@
 
 window.JCONNECT_THEME = (function () {
   const STORAGE_KEY = "jconnect-theme";
-  const THEMES = new Set(["light", "dark"]);
+  const THEMES = new Set(["light", "dark", "system"]);
+  const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
   const english = document.documentElement.lang === "en";
   const DARK_LABEL = english ? "Switch to dark mode" : "ダークモードに切り替え";
   const LIGHT_LABEL = english ? "Switch to light mode" : "ライトモードに切り替え";
@@ -177,22 +178,25 @@ window.JCONNECT_THEME = (function () {
   }
 
   function applyTheme(theme, persist) {
-    const nextTheme = THEMES.has(theme) ? theme : "light";
+    const preference = THEMES.has(theme) ? theme : "light";
+    const nextTheme = preference === "system" ? (systemTheme.matches ? "dark" : "light") : preference;
     document.documentElement.dataset.theme = nextTheme;
     document.documentElement.style.colorScheme = nextTheme;
     if (persist) {
       try {
-        window.localStorage.setItem(STORAGE_KEY, nextTheme);
+        window.localStorage.setItem(STORAGE_KEY, preference);
       } catch {
         /* localStorage can be unavailable in restrictive browser modes. */
       }
     }
     updateButtons(nextTheme);
+    window.dispatchEvent(new Event('jcr-theme-changed'));
     return nextTheme;
   }
 
   function init() {
-    applyTheme(currentTheme(), false);
+    applyTheme(savedTheme() || currentTheme(), false);
+    systemTheme.addEventListener('change', () => { if(savedTheme()==='system') applyTheme('system',false); });
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       if (button.dataset.themeToggleBound === "true") return;
       button.dataset.themeToggleBound = "true";
@@ -237,7 +241,7 @@ document.addEventListener("DOMContentLoaded", () => {
     menu.replaceChildren(...[tools, ...ribbon, about].filter(Boolean).map(decorate));
   }
   if (!document.querySelector('.site-header .header-actions, [data-jc-ai-search], [data-jc-my], main .article-body')) return;
-  const css = '/assets/css/jc-reader-tools.css?v=20261204-profile';
+  const css = '/assets/css/jc-reader-tools.css?v=20261204-otp-appearance';
   if (!document.querySelector('link[href="' + css + '"]')) {
     const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css;
     document.head.append(link);

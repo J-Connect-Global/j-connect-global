@@ -1,4 +1,5 @@
 import {owner, readPhoto, writePhoto} from '/assets/js/my-sync-store.js';
+import {mountAppearance} from '/assets/js/appearance/settings.mjs';
 
 const english = document.documentElement.lang === 'en';
 const t = (ja, en) => english ? en : ja;
@@ -90,7 +91,18 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   const consent = make('label');
   consent.append(make('input', {type:'checkbox', 'data-sync-consent':''}), document.createTextNode(t(' 医療・妊娠に関する保存項目を含め、自分のデータの端末間同期に同意します。',' I agree to sync my data across devices, including saved items about health or pregnancy.')));
   const google = button(t('Googleでログイン','Sign in with Google'), {class:'jcr-primary', 'data-login':'', disabled:''});
-  signin.append(consent, google);
+  const emailForm = make('form', {'data-email-otp':'', hidden:''});
+  const emailLabel = make('label', {for:'jcr-otp-email'}, t('メールアドレス','Email address'));
+  const email = make('input', {id:'jcr-otp-email', type:'email', autocomplete:'email', required:'', maxlength:'254', 'data-otp-email':''});
+  const send = make('button', {type:'submit', class:'jcr-primary', 'data-otp-send':'', disabled:''}, t('確認コードを送信','Send verification code'));
+  const codeFields = make('div', {'data-otp-code-fields':'',hidden:''});
+  const code = make('input', {id:'jcr-otp-code', type:'text', inputmode:'numeric', autocomplete:'one-time-code', pattern:'[0-9]{6}', maxlength:'6', 'data-otp-code':''});
+  codeFields.append(make('p', {class:'jcr-muted'}, t('メールに届いた6桁の確認コードを入力してください。','Enter the six-digit code sent to your email.')), make('label', {for:'jcr-otp-code'}, t('確認コード','Verification code')), code,
+    make('button', {type:'submit',class:'jcr-primary','data-otp-verify':'',disabled:''},t('確認してログイン','Verify and sign in')),
+    button(t('再送信','Resend code'), {class:'jcr-secondary','data-otp-resend':'',disabled:''}),
+    button(t('メールアドレスを変更','Change email address'), {class:'jcr-secondary','data-otp-change':''}));
+  emailForm.append(make('p', {class:'jcr-otp-divider'}, t('またはメールアドレスでログイン・新規登録','Or sign in / create an account with email')), make('p',{class:'jcr-muted'},t('パスワードは不要です。','No password required.')), emailLabel, email, send, codeFields);
+  signin.append(consent, google, emailForm);
   const controls = make('div', {'data-account-controls':'', hidden:''});
   controls.append(button(t('ログアウト','Sign out'), {class:'jcr-secondary', 'data-logout':''}),
     button(t('アカウント削除','Delete account'), {class:'jcr-remove', 'data-delete':''}));
@@ -107,17 +119,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   accountPanel.append(photoPanel, box, data);
 
   const appearancePanel = make('section', {class:'jcr-profile-panel', 'data-appearance-panel':'', hidden:''});
-  const choices = make('div', {class:'jcr-profile-themes', role:'group', 'aria-label':t('テーマ','Theme')});
-  for (const [theme, label] of [['light',t('☀️ ライト','☀️ Light')], ['dark',t('🌙 ダーク','🌙 Dark')]]) {
-    const choice = button(label, {class:'jcr-secondary', 'data-profile-theme':theme, 'aria-pressed':'false'});
-    choice.addEventListener('click', () => { window.JCONNECT_THEME?.applyTheme(theme, true); refreshTheme(); });
-    choices.append(choice);
-  }
-  appearancePanel.append(make('h3', {}, t('テーマ','Theme')), choices, make('p', {class:'jcr-muted'}, t('この端末の表示設定として保存します。','Saved as the appearance preference on this device.')));
-  function refreshTheme() {
-    const theme = window.JCONNECT_THEME?.currentTheme() || 'light';
-    choices.querySelectorAll('button').forEach(choice => choice.setAttribute('aria-pressed', String(choice.dataset.profileTheme === theme)));
-  }
+  const refreshTheme = mountAppearance(appearancePanel);
   dialog.append(head, accountPanel, appearancePanel);
   document.body.append(dialog);
   let session = null;
@@ -155,6 +157,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
     setOpen(false);
     title.textContent = isAppearance ? t('外観設定','Appearance') : t('プロフィール設定','Profile settings');
     appearancePanel.hidden = !isAppearance;
+    dialog.classList.toggle('jcr-appearance-dialog',isAppearance);
     accountPanel.hidden = isAppearance;
     if (isAppearance) refreshTheme(); else ensureSync();
     dialog.showModal();

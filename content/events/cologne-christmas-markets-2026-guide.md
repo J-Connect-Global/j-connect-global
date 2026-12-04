@@ -207,7 +207,7 @@ image_credit: "J-Connect"
 
 ![クリスマスマーケットの屋台で焼くライベクーヘン](/assets/img/events/christmas-market-food-guide.webp "エアフルトのクリスマスマーケットでライベクーヘンを焼く屋台（2025年）。")
 
-| ドイツ語 | 何を食べる？ | 予算目安 |
+| 屋台の看板（ドイツ語） | 何を食べる？ | 予算目安 |
 | --- | --- | --- |
 | Glühwein | スパイス入りのホットワイン | 4〜6 €＋Pfand |
 | Kinderpunsch | ノンアルコールの温かい飲み物 | 3〜5 €＋Pfand |

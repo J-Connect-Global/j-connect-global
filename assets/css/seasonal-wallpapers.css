@@ -1,0 +1,37 @@
+/* Shared original seasonal artwork. Keep this catalog identical in both apps. */
+:root[data-wallpaper="christmas-evergreen"],.settings-preset-swatch[data-sample-style="christmas-evergreen"]{
+  --seasonal-wallpaper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='300' viewBox='0 0 480 300'%3E%3Cg fill='%237db59a' opacity='.45'%3E%3Cpath d='M70 18 26 94h26L15 153h35L0 225h140L90 153h35L88 94h26ZM305 0l-37 63h22l-35 60h30l-48 72h136l-48-72h30l-35-60h22Z'/%3E%3C/g%3E%3Cg fill='%23f6d380'%3E%3Cpath d='m187 45 4 11 12 1-9 7 3 12-10-7-10 7 3-12-9-7 12-1ZM414 154l3 9 10 1-8 6 3 9-8-6-8 6 3-9-8-6 10-1Z'/%3E%3Ccircle cx='145' cy='244' r='3'/%3E%3Ccircle cx='360' cy='240' r='4'/%3E%3Ccircle cx='233' cy='152' r='3'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(145deg,#073b2e,#12674c 60%,#092c2b);
+}
+:root[data-wallpaper="christmas-ornaments"],.settings-preset-swatch[data-sample-style="christmas-ornaments"]{
+  --seasonal-wallpaper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='300' viewBox='0 0 480 300'%3E%3Cg stroke='%23f5c46d' stroke-width='2' fill='none'%3E%3Cpath d='M100 0V70M280 0V125M410 0V43'/%3E%3Ccircle cx='100' cy='100' r='30' fill='%23d6464c'/%3E%3Ccircle cx='280' cy='165' r='40' fill='%23d9ae52'/%3E%3Ccircle cx='410' cy='68' r='25' fill='%239e353c'/%3E%3Cpath d='M78 91q22-20 44 0M260 151q20-18 40 0M386 60q24-18 48 0' stroke='%23fff2cb'/%3E%3C/g%3E%3Cg fill='%23f8deb4'%3E%3Ccircle cx='29' cy='210' r='4'/%3E%3Ccircle cx='202' cy='69' r='3'/%3E%3Ccircle cx='389' cy='253' r='4'/%3E%3Ccircle cx='156' cy='252' r='2'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#4d0c20,#94253d 55%,#5b1427);
+}
+:root[data-wallpaper="christmas-snow"],.settings-preset-swatch[data-sample-style="christmas-snow"]{
+  --seasonal-wallpaper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'%3E%3Cdefs%3E%3Cg id='f' fill='none' stroke='%23dceeff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M0-19V19M-16-9 16 9M-16 9 16-9M-5-14 0-9 5-14M-5 14 0 9 5 14'/%3E%3C/g%3E%3C/defs%3E%3Cg opacity='.8'%3E%3Cuse href='%23f' x='55' y='42'/%3E%3Cuse href='%23f' x='284' y='132'/%3E%3Cuse href='%23f' x='125' y='220'/%3E%3C/g%3E%3Cg fill='%23e4f6ff' opacity='.7'%3E%3Ccircle cx='155' cy='40' r='3'/%3E%3Ccircle cx='354' cy='32' r='4'/%3E%3Ccircle cx='52' cy='178' r='2'/%3E%3Ccircle cx='212' cy='190' r='4'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(150deg,#10264e,#285c82 60%,#92b9d1);
+}
+:root[data-wallpaper="newyear-hatsuhinode"],.settings-preset-swatch[data-sample-style="newyear-hatsuhinode"]{
+  --seasonal-wallpaper:radial-gradient(circle at 75% 30%,#e9684d 0 11%,#f8bc6f 11.5% 13%,transparent 13.5%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='260' viewBox='0 0 500 260'%3E%3Cg fill='none' stroke='%23c29a58' stroke-width='1.5' opacity='.55'%3E%3Cpath d='M0 250Q25 210 50 250T100 250T150 250T200 250T250 250T300 250T350 250T400 250T450 250T500 250M0 220Q25 180 50 220T100 220T150 220T200 220T250 220T300 220T350 220T400 220T450 220T500 220'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(140deg,#f7edda,#f1d8ae 60%,#e3b681);
+}
+:root[data-wallpaper="newyear-ume"],.settings-preset-swatch[data-sample-style="newyear-ume"]{
+  --seasonal-wallpaper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='290' viewBox='0 0 420 290'%3E%3Cdefs%3E%3Cg id='p' fill='%23dc5363'%3E%3Ccircle cy='-13' r='12'/%3E%3Ccircle cx='12' cy='-4' r='12'/%3E%3Ccircle cx='8' cy='10' r='12'/%3E%3Ccircle cx='-8' cy='10' r='12'/%3E%3Ccircle cx='-12' cy='-4' r='12'/%3E%3Ccircle r='6' fill='%23f6bf55'/%3E%3C/g%3E%3C/defs%3E%3Cpath d='M0 290Q120 210 170 120T400 20M140 160Q95 100 40 80M245 75Q290 125 365 138' stroke='%23956546' stroke-width='4' fill='none'/%3E%3Cuse href='%23p' x='42' y='80'/%3E%3Cuse href='%23p' x='170' y='120'/%3E%3Cuse href='%23p' x='365' y='138'/%3E%3Cuse href='%23p' x='398' y='20'/%3E%3C/svg%3E"),linear-gradient(140deg,#fff1db,#f7dbd5 70%,#e9b3a5);
+}
+:root[data-wallpaper="newyear-fireworks"],.settings-preset-swatch[data-sample-style="newyear-fireworks"]{
+  --seasonal-wallpaper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='330' viewBox='0 0 520 330'%3E%3Cdefs%3E%3Cg id='b' stroke-width='2.5' stroke-linecap='round' fill='none'%3E%3Cpath d='M0-16V-59M0 16V59M-16 0H-59M16 0H59M-11-11-42-42M11 11 42 42M-11 11-42 42M11-11 42-42'/%3E%3Ccircle r='72' stroke-dasharray='1 16' opacity='.65'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23b' x='125' y='105' stroke='%23ffd576'/%3E%3Cuse href='%23b' x='400' y='215' stroke='%23ef86ad'/%3E%3Ccircle cx='315' cy='66' r='3' fill='%23c6e4ff'/%3E%3Ccircle cx='230' cy='275' r='4' fill='%23ffd576'/%3E%3C/svg%3E"),linear-gradient(150deg,#161836,#30244c 65%,#131c3a);
+}
+.settings-preset-swatch:is([data-sample-style^="christmas-"],[data-sample-style^="newyear-"]){
+  background-image:var(--seasonal-wallpaper);background-size:auto 78px,cover; background-position:center;
+  color:#fff;text-shadow:0 1px 3px #000;
+}
+/* Univita uses a body background and its own intensity token. This adapter
+   is inactive in J-Connect, which uses a separate fixed wallpaper layer. */
+:root[data-wallpaper-active="true"]:is([data-wallpaper^="christmas-"],[data-wallpaper^="newyear-"]) body {
+  background-image:linear-gradient(color-mix(in srgb,var(--bg) calc(100% - var(--wp-tone,35%)),transparent),color-mix(in srgb,var(--bg) calc(100% - var(--wp-tone,35%)),transparent)),var(--seasonal-wallpaper)!important;
+  background-size:cover,auto,cover;
+  background-attachment:fixed;
+}
+:root[data-wallpaper-active="true"]:not([data-wallpaper="none"]) body > main {
+  background-color:color-mix(in srgb,var(--bg) 94%,transparent);
+  border-radius:12px;
+}
+@media(max-width:900px){
+  :root[data-wallpaper-active="true"]:is([data-wallpaper^="christmas-"],[data-wallpaper^="newyear-"]) body{background-attachment:scroll}
+}

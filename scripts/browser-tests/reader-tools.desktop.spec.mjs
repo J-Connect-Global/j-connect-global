@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
+import { fixtureCommunityDetailPath, activeJobs } from './support.mjs';
 
 const home = '/germany/ja/';
 const health = '/germany/ja/living/health-insurance-guide/';
@@ -280,6 +281,43 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await page.getByRole('button', {name:'閉じる',exact:true}).click();
   await expect(page.getByRole('checkbox', { name: '移行したタスクを完了' })).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a')).toHaveCount(2);
+});
+
+test('seasonal backgrounds preserve contrast and persist on public detail pages in both themes', async ({ page }) => {
+  await mockEndpoint(page);
+  await page.goto(home);
+  await page.getByRole('button',{name:'プロフィール・ログイン',exact:true}).click();
+  await page.getByRole('button',{name:'外観設定',exact:true}).click();
+  const picker=page.locator('[data-settings-key=wallpaper]');
+  await picker.locator('summary').click();
+  await picker.locator('[data-wallpaper-group=seasonal]').click();
+  await expect(picker.locator('[data-style-option]')).toHaveCount(6);
+  await picker.locator('[data-style-option=newyear-fireworks]').click();
+  await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
+  await page.getByRole('button',{name:'閉じる',exact:true}).click();
+  const check=async (target,detail=false)=>{
+    await page.goto(target);
+    await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
+    await expect.poll(()=>page.locator('.jcr-wallpaper-layer').evaluate(el=>getComputedStyle(el).backgroundImage)).toContain('data:image/svg+xml');
+    if(detail){
+      await expect(page.locator('main.public-detail-page')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+      await expect.poll(()=>page.locator('.public-detail-shell').evaluate(el=>getComputedStyle(el).backgroundColor)).toContain('0.94');
+    }else{
+      await expect.poll(()=>page.locator('main').first().evaluate(el=>getComputedStyle(el).backgroundColor)).toContain('0.94');
+    }
+  };
+  await check(home);
+  await check('/germany/ja/learn-german/cafe-restaurant-phrases/');
+  await check(fixtureCommunityDetailPath,true);
+  const job=activeJobs[0];
+  if(job) await check(job.detail_url||'/germany/ja/jobs/detail/?id='+encodeURIComponent(job.id),true);
+  await page.getByRole('button',{name:'ダークモードに切り替え'}).click();
+  await check(home);
+  await check(fixtureCommunityDetailPath,true);
+  await check('/germany/en/learn-german/cafe-restaurant-phrases/');
+  await page.setViewportSize({width:360,height:800});
+  await check('/germany/ja/learn-german/cafe-restaurant-phrases/');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
 });
 
 test('reader tools fit a narrow dark-mode viewport', async ({ page }) => {

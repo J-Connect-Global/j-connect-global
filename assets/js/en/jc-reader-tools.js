@@ -1,12 +1,12 @@
-/* J-Connect reader tools. All personal data stays in this browser. */
-(() => {
+/* J-Connect reader tools. Guest storage and optional account sync share these entry points. */
+(async () => {
   'use strict';
   if (window.__jcReaderTools) return;
   window.__jcReaderTools = true;
   const MY_URL = "/germany/en/my/";
   const isEnglish = document.documentElement.lang === 'en';
-  const SAVED_KEY = 'jconnectLivingSavedArticles';
-  const TASKS_KEY = 'jconnectMyTasksV1';
+  const store = await import('/assets/js/my-sync-store.js');
+  const {SAVED: SAVED_KEY, TASKS: TASKS_KEY} = store;
   const CONSENT_KEY = 'jcChatWidgetConsent';
   const QUOTA_KEY = 'jcChatWidgetQuota';
   const MAX_DAILY = 30;
@@ -21,8 +21,8 @@
     return result;
   }
   function button(text, className = 'jcr-secondary') { return node('button', { type: 'button', class: className }, text); }
-  function read(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
-  function write(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } }
+  function read(key, fallback) { try { return key === SAVED_KEY || key === TASKS_KEY ? store.readItems(key) : JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
+  function write(key, value) { try { if (key === SAVED_KEY || key === TASKS_KEY) store.writeItems(key, value); else localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } }
   function localArticlePath(value) {
     try {
       const url = new URL(value, location.origin);
@@ -31,8 +31,7 @@
       return url.pathname.replace(/^(\/germany\/)en\//, '$1ja/');
     } catch { return ''; }
   }
-  function savedPaths() {
-    const paths = read(SAVED_KEY, []);
+  function savedPaths(paths = read(SAVED_KEY, [])) {
     return Array.isArray(paths) ? [...new Set(paths.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean))] : [];
   }
   function displayArticlePath(path) {
@@ -50,10 +49,9 @@
     if (!raw || typeof raw !== 'object' || typeof raw.id !== 'string' || !raw.id || typeof raw.title !== 'string' || !raw.title.trim()) return null;
     return { id: raw.id.slice(0, 100), title: raw.title.trim().slice(0, 150), url: typeof raw.url === 'string' ? localArticlePath(raw.url) : '', due: typeof raw.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.due) && !Number.isNaN(Date.parse(raw.due)) ? raw.due : '', done: raw.done === true };
   }
-  function tasks() {
-    const raw = read(TASKS_KEY, []);
+  function tasks(raw = read(TASKS_KEY, [])) {
     if (!Array.isArray(raw)) return [];
-    return raw.map(cleanTask).filter(Boolean).slice(0, 1000);
+    return raw.map(cleanTask).filter(Boolean);
   }
   function setTasks(items) { const ok = write(TASKS_KEY, items); if (ok) notifyChanged(); return ok; }
   function taskId() { return globalThis.crypto?.randomUUID?.() || `task-${Date.now()}-${Math.random().toString(36).slice(2)}`; }
@@ -404,17 +402,29 @@
     const status = page.querySelector('[data-jcr-my-status]'), taskList = page.querySelector('[data-jcr-tasks]'), savedList = page.querySelector('[data-jcr-saved]');
     const form = page.querySelector('[data-jcr-task-form]');
     const savedSearch = page.querySelector('[data-jcr-saved-search]'), savedCategory = page.querySelector('[data-jcr-saved-category]'), savedSort = page.querySelector('[data-jcr-saved-sort]');
-    let filter = 'all', index = new Map();
+    let filter = 'all', index = new Map(), deferredTaskRender = false;
+    taskList.addEventListener('focusout', () => {
+      if (deferredTaskRender) setTimeout(renderTasks, 0);
+    });
     function announce(text) { status.textContent = text; }
     function renderTasks() {
       const entries = tasks(); const completed = entries.filter(t => t.done).length;
       page.querySelector('[data-jcr-progress-text]').textContent = isEnglish ? `${completed} of ${entries.length} complete` : `${entries.length}件中 ${completed}件完了`;
       const progress = page.querySelector('[data-jcr-progress]'); progress.max = Math.max(1, entries.length); progress.value = completed;
+      // A remote refresh must not replace an uncommitted input (including Japanese IME composition).
+      const active = document.activeElement;
+      if (taskList.contains(active) && active.matches('input[type=text],input[type=date]') &&
+          active.value !== active.defaultValue && entries.some(t => t.id === active.closest('[data-task-id]')?.dataset.taskId)) {
+        deferredTaskRender = true;
+        return;
+      }
+      deferredTaskRender = false;
       const visible = entries.filter(t => filter === 'all' || (filter === 'done') === t.done);
       taskList.replaceChildren();
       if (!visible.length) { taskList.append(node('p', { class: 'jcr-empty' }, entries.length ? "No tasks match this view." : "Add a task or choose a checklist template.")); return; }
       visible.forEach(t => {
         const row = node('div', { class: `jcr-task${t.done ? ' jcr-task-done' : ''}` });
+        row.dataset.taskId = t.id;
         const done = node('input', { type: 'checkbox', 'aria-label': isEnglish ? `Mark ${t.title} complete` : `${t.title}を完了` }); done.checked = t.done;
         done.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { done: done.checked }))));
         const details = node('div', { class: 'jcr-task-details' });
@@ -493,9 +503,24 @@
     page.removeAttribute('aria-busy');
     articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); renderSaved(); });
   }
+  window.JConnectBookmarks = {savedPaths, setSaved};
+  notifyChanged();
   const search = document.querySelector('[data-jc-ai-search]'); if (search) initSearch(search);
   const article = document.querySelector('main .article-body'); if (article) initArticle(article);
   const my = document.querySelector('[data-jc-my]'); if (my) initMy(my);
   initHeaderBookmarks();
+  let active = false;
+  try { active = !!store.owner(); } catch { /* Guest browsing with storage disabled. */ }
+  if (my || active) {
+    if (my && 'serviceWorker' in navigator) navigator.serviceWorker.register(MY_URL + 'offline.js').catch(() => {});
+    import("/assets/js/en/my-sync.js").then(({start}) => start(() => ({
+      saved: savedPaths(JSON.parse(localStorage.getItem(SAVED_KEY)) || []),
+      tasks: tasks(JSON.parse(localStorage.getItem(TASKS_KEY)) || [])
+    }))).catch(() => {
+      const status = my?.querySelector('[data-jcr-account] [role=status]');
+      if (status) status.textContent = "Sync is unavailable. You can still use the data saved on this device.";
+    });
+  }
+  window.addEventListener('storage', e => { if (e.key === store.OWNER) location.reload(); });
   if (search && location.pathname === "/germany/en/") initChatGreeting(search);
 })();

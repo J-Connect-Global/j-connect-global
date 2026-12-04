@@ -66,6 +66,12 @@ export async function buildPagesArtifact({
   for (const entry of await readdir(rootDir, { withFileTypes: true })) {
     if (entry.isFile() && rootImagePattern.test(entry.name)) await cp(path.join(rootDir, entry.name), path.join(resolvedSite, entry.name));
   }
+  const publishableKey = process.env.MY_JCONNECT_PUBLISHABLE_KEY;
+  if (publishableKey) {
+    if (!/^sb_publishable_[\w-]+$/.test(publishableKey)) throw new Error('Expected a Supabase publishable key for My J-Connect.');
+    const config = { url: 'https://jbexprjfnwubwcfrtefn.supabase.co', publishableKey };
+    await writeFile(path.join(resolvedSite, 'assets/data/my-sync.json'), JSON.stringify(config) + '\n', 'utf8');
+  }
   await removeHiddenEntries(resolvedSite);
   const resolvedCommitSha = resolveCommitSha(commitSha);
   await writeDeploymentManifest(resolvedSite, { commitSha: resolvedCommitSha, now });

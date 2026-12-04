@@ -33,5 +33,12 @@
   "端末変更に備え、保存記事とチェックリストを1つのファイルにまとめられます。": "Save your articles and checklists in a single file so you can move them to another device.",
   "バックアップを保存": "Save a backup",
   "バックアップを読み込む": "Restore a backup",
-  "<p>My J-Connectを利用するにはJavaScriptを有効にしてください。</p>": "<p>Enable JavaScript to use My J-Connect.</p>"
+  "<p>My J-Connectを利用するにはJavaScriptを有効にしてください。</p>": "<p>Enable JavaScript to use My J-Connect.</p>",
+  "保存と同期": "Storage and sync",
+  "登録不要で保存記事とチェックリストを管理できます。端末を変更するときはバックアップを利用できます。": "Save articles and manage checklists without registering. You can use a backup when moving to another device.",
+  "データの取り扱い": "How we use your data",
+  "医療・妊娠に関する保存項目を含め、自分のデータの端末間同期に同意します。": "I agree to sync my data across devices, including saved items about health or pregnancy.",
+  "Googleでログイン": "Sign in with Google",
+  "ログアウト": "Sign out",
+  "アカウント削除": "Delete account"
 }

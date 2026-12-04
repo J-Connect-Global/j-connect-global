@@ -127,7 +127,14 @@
 <!-- LAYOUT:ja-header:end -->
 <main id="main-content" tabindex="-1" class="container jcr-my-page" data-jc-my="" aria-busy="true">
   <header class="jcr-my-header"><div><h1>My J-Connect</h1><p>Organise the paperwork you need for life in Germany and save articles for later.</p></div><a href="/germany/en/living/" class="jcr-secondary">Go to living and paperwork guides</a></header>
-  <aside class="jcr-storage-note"><strong>Saved in this browser</strong><span>No registration required. Saved articles and checklists stay on this device. Use a backup to move them to another device.</span></aside>
+  <aside class="jcr-storage-note jcr-account" data-jcr-account="" aria-label="Storage and sync">
+    <div><strong>Saved in this browser</strong><p data-account-info="">Save articles and manage checklists without registering. You can use a backup when moving to another device.</p>
+      <a href="/germany/en/privacy/#my-sync">How we use your data</a><p role="status" aria-live="polite"></p></div>
+    <div data-signin="" hidden=""><label><input type="checkbox" data-sync-consent=""> I agree to sync my data across devices, including saved items about health or pregnancy.</label>
+      <button class="jcr-primary" type="button" data-login="" disabled="">Sign in with Google</button></div>
+    <div data-account-controls="" hidden=""><button class="jcr-secondary" type="button" data-logout="">Sign out</button>
+      <button class="jcr-remove" type="button" data-delete="">Delete account</button></div>
+  </aside>
   <div class="jcr-my-grid">
     <section class="jcr-my-card jcr-my-saved" aria-labelledby="jcr-saved-title">
       <header><h2 id="jcr-saved-title">Saved articles</h2><p data-jcr-saved-count="">0 items</p></header>

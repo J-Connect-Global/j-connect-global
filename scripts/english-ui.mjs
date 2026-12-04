@@ -15,7 +15,7 @@ export function englishScriptUrl(url) {
 
 // Only string literals are replaced. JavaScript expressions, regular expressions and user input remain intact.
 export function localizeScript(source, translate, translateTemplate) {
-  const tree = parse(source, { ecmaVersion: 'latest', allowReturnOutsideFunction: true });
+  const tree = parse(source, { ecmaVersion: 'latest', sourceType: 'module', allowReturnOutsideFunction: true });
   const edits = [];
   function visit(node, parent) {
     if (!node || typeof node !== 'object') return;

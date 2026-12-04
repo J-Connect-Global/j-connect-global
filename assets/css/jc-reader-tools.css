@@ -100,3 +100,11 @@
 /* Reserve room for the four header controls even with wider mobile fonts. */
 @media(max-width:440px){body .site-header .brand{gap:5px;flex-shrink:1;min-width:0}body .site-header .brand-logo{width:84px;flex-shrink:0}body .site-header .brand-region{font-size:13px;white-space:nowrap}}
 @media(max-width:350px){body .site-header .brand-logo{width:72px}body .site-header .brand-region{font-size:12px}body .site-header .header-actions{gap:1px}body .site-header .header-category-trigger{width:38px;min-width:38px}body .site-header .theme-toggle{width:36px;min-width:36px}body .site-header .header-search .search-btn{width:32px;min-width:32px}.jcr-header-bookmarks{width:27px}}
+
+.jcr-account {justify-content:space-between;align-items:center;flex-wrap:wrap;font-size:.95rem}
+.jcr-account p {margin:.3rem 0}
+.jcr-account p:empty,.jcr-account [hidden] {display:none!important}
+.jcr-account [data-account-info] {overflow-wrap:anywhere}
+.jcr-account [data-account-controls] {display:flex;flex-wrap:wrap;gap:.5rem}
+@media(max-width:600px){.jcr-account {align-items:stretch}}
+.jcr-account [data-signin] {display:grid;justify-items:start;gap:.45rem}

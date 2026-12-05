@@ -18,7 +18,17 @@ for (const edition of ['ja', 'en']) {
     }
     const map = article.locator('img[src="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp"]');
     await expect(map).toHaveCount(1);
-    expect(await map.evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual({ width: 1440, height: 960 });
+    // With a width-descriptor srcset, naturalWidth is density-corrected to
+    // the selected layout slot. Decode the actual original separately without srcset.
+    await expect(map).toHaveAttribute('width', '1440');
+    await expect(map).toHaveAttribute('height', '960');
+    const originalDimensions = await map.evaluate(async node => {
+      const original = new Image();
+      original.src = node.src;
+      await original.decode();
+      return { width: original.naturalWidth, height: original.naturalHeight };
+    });
+    expect(originalDimensions).toEqual({ width: 1440, height: 960 });
     await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     const relatedGuide = article.locator(`a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);

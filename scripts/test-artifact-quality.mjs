@@ -54,6 +54,28 @@ try {
   const valid = validateArtifactQuality({ siteDir: validRoot, budget: budgetWith() });
   assert.deepEqual(valid.errors, [], `clean fixture should pass:\n${valid.errors.join("\n")}`);
 
+
+  const mediaRoot = path.join(fixtureRoot, "media");
+  const articleRoute = "/germany/ja/events/fixture/";
+  const withCommon = html => html.replace("</body>", '<script src="/assets/js/common.js"></script></body>');
+  write(mediaRoot, "index.html", redirectPage());
+  write(mediaRoot, "germany/ja/index.html", withCommon(page({title:"Germany", links:'<a href="/germany/ja/events/fixture/">Article</a>'})));
+  write(mediaRoot, "germany/ja/events/fixture/index.html", withCommon(page({title:"Article", body:'<div class="article-body">Content</div>'})));
+  write(mediaRoot, "assets/js/common.js", "/* shared loader */");
+  write(mediaRoot, "assets/js/article-image-lightbox.js", "/* article viewer */");
+  write(mediaRoot, "assets/css/article-image-lightbox.css", "/* article viewer style */");
+  write(mediaRoot, "sitemap.xml", sitemap(["/germany/ja/",articleRoute]));
+  const media = validateArtifactQuality({siteDir:mediaRoot,budget:budgetWith()});
+  assert.deepEqual(media.errors, [], media.errors.join("\n"));
+  const homePage = media.pages.find(p=>p.route==="/germany/ja/");
+  const articlePage = media.pages.find(p=>p.route===articleRoute);
+  assert.equal(homePage.jsBytes, Buffer.byteLength("/* shared loader */"));
+  assert.equal(homePage.cssBytes, 0);
+  assert.equal(articlePage.jsBytes, Buffer.byteLength("/* shared loader *//* article viewer */"));
+  assert.equal(articlePage.cssBytes, Buffer.byteLength("/* article viewer style */"));
+  fs.unlinkSync(path.join(mediaRoot,"assets/js/article-image-lightbox.js"));
+  assert.match(validateArtifactQuality({siteDir:mediaRoot,budget:budgetWith()}).errors.join("\n"), /missing local script \/assets\/js\/article-image-lightbox.js/);
+
   const brokenRoot = path.join(fixtureRoot, "broken");
   write(brokenRoot, "index.html", page({ title: "Global", links: '<a href="/germany/ja/">Germany</a>' }));
   write(

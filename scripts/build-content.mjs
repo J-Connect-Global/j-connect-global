@@ -419,6 +419,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
+  const compactHeader = item.slug === 'cologne-christmas-markets-2026-guide';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
     : renderArticleHeroMedia(type, item);
@@ -440,7 +441,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/cookie-consent.css">
+  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? '\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css">' : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
@@ -450,15 +451,14 @@ ${renderHeader(type, item.url)}
 ${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc) : `  <main id="main-content" tabindex="-1" class="container article-main">
     <div class="article-layout">
       <article class="article-content-shell">
-        <header class="article-header">
-          <span class="article-kicker">${escapeHtml(item.category || config.label)}</span>
-          <h1 class="article-title">${escapeHtml(item.title)}</h1>
-          <p class="article-summary">${escapeHtml(item.summary)}</p>${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
+        <header class="article-header${compactHeader ? ' article-header--compact' : ''}">
+          ${compactHeader ? '<div class="article-header-tools" data-article-actions>' : ''}<span class="article-kicker">${escapeHtml(item.category || config.label)}</span>${compactHeader ? '</div>' : ''}
+          <h1 class="article-title">${escapeHtml(item.title)}</h1>${compactHeader ? '' : `\n          <p class="article-summary">${escapeHtml(item.summary)}</p>`}${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
           <div class="article-meta">
             ${item.tags.map((tag) => `<span class="article-chip">${escapeHtml(tag)}</span>`).join('\n          ')}
-${indent(renderArticleFreshness(item), 12)}${metaBlock}
+${compactHeader ? '' : `${indent(renderArticleFreshness(item), 12)}${metaBlock}`}
           </div>
-${indent(renderArticleAiNotice(type), 10)}
+${indent(renderArticleAiNotice(type, { compact: compactHeader }), 10)}
         </header>
 
 ${indent(primaryHeroMedia, 8)}
@@ -525,7 +525,10 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
   </main>`;
 }
 
-function renderArticleAiNotice(type) {
+function renderArticleAiNotice(type, { compact = false } = {}) {
+  if (compact) {
+    return '<p class="article-ai-notice">AIを活用して制作しています。<a href="/germany/ja/about/#ai-policy">生成AIの利用について</a></p>';
+  }
   if (type === 'learn-german') {
     return `<p class="article-ai-notice">J-Connect編集部はAIを活用して制作しています。<a href="/germany/ja/about/#ai-policy">編集・AI利用方針</a> · <a href="/germany/ja/contact/">内容の訂正・お問い合わせ</a></p>`;
   }
@@ -672,6 +675,7 @@ function markdownToHtml(markdown, context) {
         ? ' class="official-source-section"'
         : '';
       if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
+      if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^[①-⑧]\s/.test(headingText)) classAttribute = ' class="venue-heading"';
       html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${renderInline(heading[2], context)}</h${level}>`);
       index += 1;
       continue;
@@ -1012,6 +1016,11 @@ function collectTable(lines, start, context) {
     return { html: renderLearnDialogue(rows, context), nextIndex: index };
   }
 
+  if (header.join('|') === 'イラスト|ドイツ語名|日本語名|ひとこと'
+    && rows.length && rows.every(row => row.length === 4 && parseInlineArticleImage(row[0]))) {
+    return { html: renderIllustratedFoodTable(header, rows, context), nextIndex: index };
+  }
+
   // Explicit roles keep table semantics for screen readers when mobile CSS stacks rows as cards.
   const head = `<thead role="rowgroup"><tr role="row">${header.map((cell) => `<th role="columnheader" scope="col">${renderInline(cell, context)}</th>`).join('')}</tr></thead>`;
   const headerLabels = header.map((cell) => renderInline(cell, context).replace(/<[^>]+>/g, '').trim());
@@ -1045,6 +1054,18 @@ function collectTable(lines, start, context) {
     html: `<div class="jc-table-region">\n  <p class="jc-table-scroll-hint" id="${escapeAttribute(hintId)}">この表は横にスクロールできます。表にフォーカスした後、左右の矢印キーでも内容を確認できます。</p>\n  <div class="jc-table-wrap" role="region" aria-label="記事内の情報表（横スクロール可能）" aria-describedby="${escapeAttribute(hintId)}" tabindex="0">\n    <table class="jc-info-table" role="table">\n      ${head}\n      <tbody role="rowgroup">\n${indent(bodyRows, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`,
     nextIndex: index
   };
+}
+
+function renderIllustratedFoodTable(header, rows, context) {
+  const cellClasses = ['media', 'name', 'local-name', 'description'];
+  const head = `<thead role="rowgroup"><tr role="row">${header.map(label => `<th role="columnheader" scope="col">${renderInline(label, context)}</th>`).join('')}</tr></thead>`;
+  const body = rows.map(row => `<tr role="row">${row.map((cell, index) => {
+    const content = index === 0
+      ? renderInlineArticleFigure(parseInlineArticleImage(cell), context, true)
+      : index === 1 ? `<span lang="de">${renderInline(cell, context)}</span>` : renderInline(cell, context);
+    return `<td role="cell" class="article-illustrated-table-${cellClasses[index]}" data-label="${escapeAttribute(header[index])}">${content}</td>`;
+  }).join('')}</tr>`).join('\n');
+  return `<div class="jc-table-region">\n  <div class="jc-table-wrap article-illustrated-table-wrap">\n    <table class="jc-info-table article-illustrated-table" role="table">\n      ${head}\n      <tbody role="rowgroup">\n${indent(body, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`;
 }
 
 function isGermanMailTemplate(lines) {

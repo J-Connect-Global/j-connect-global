@@ -35,7 +35,7 @@ official_sources:
 
 ## まず結論
 
-家庭でまず1袋を買うなら、お菓子や料理のとろみ付けには Weizenmehl Type 405（小麦粉405番）が便利です。パン作りには550番を出発点にし、全粒粉や色の濃いパンを作りたい場合は1050番なども検討します。ドイツの番号は主にミネラル分の指標で、日本の薄力粉・強力粉の区分と一対一には対応しません。
+家庭でまず1袋を買うなら、お菓子や料理のとろみ付けには Weizenmehl Type 405（小麦粉405番）が便利です。パン作りには550番を出発点にし、色の濃い混合パンには1050番、全粒粉パンにはVollkornmehlを使うレシピを検討します。ドイツの番号は主にミネラル分の指標で、日本の薄力粉・強力粉の区分と一対一には対応しません。
 
 買い物前にレシピを確認し、棚では穀物の種類・Type・たんぱく質表示の3点を順番に見ると迷いにくくなります。価格は店舗や容量、製品で異なるため、一律の金額ではなく店頭の1kg当たりの価格を比較しましょう。
 
@@ -73,7 +73,7 @@ official_sources:
 
 ![ガラスのボウルに入った白い小麦粉](/assets/images/living/german-flour-types-guide-baking.webp "米国の汎用小麦粉の写真。ドイツの特定のTypeの製品ではありません。")
 
-写真：[Veganbaking.net / Wikimedia Commons（原画像）](https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg)、[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)、2009年9月7日撮影。縮小・WebP変換し、同じライセンスで掲載。
+写真：[Veganbaking.net / Wikimedia Commons（原画像）](https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_%284107895947%29.jpg)、[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)、2009年9月7日撮影。縮小・WebP変換し、同じライセンスで掲載。
 
 ## 袋に書いてあるドイツ語
 

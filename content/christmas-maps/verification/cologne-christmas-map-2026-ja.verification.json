@@ -175,10 +175,10 @@
       "w": 296.4100036621094,
       "h": 75,
       "cost": 44.300521772886285,
-      "title_text": "大聖堂前",
+      "title_text": "ケルン大聖堂前",
       "place_text": "Weihnachtsmarkt am Kölner Dom",
       "title_lines": [
-        "大聖堂前"
+        "ケルン大聖堂前"
       ],
       "place_lines": [
         "Weihnachtsmarkt am Kölner Dom"
@@ -188,13 +188,13 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "大聖堂前",
+          "text": "ケルン大聖堂前",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 88,
-          "ascent": 19,
-          "descent": 3,
+          "width": 152.35000610351562,
+          "ascent": 18,
+          "descent": 2,
           "max_width": 238.41000366210938,
           "baseline_y": 622.9499680062634
         },
@@ -392,13 +392,13 @@
       "number": 4,
       "x": 1042.047823103632,
       "y": 887,
-      "w": 234,
+      "w": 277.3399963378906,
       "h": 75,
-      "cost": 28.146480840520795,
-      "title_text": "港マーケット",
+      "cost": 31.94845126743047,
+      "title_text": "チョコレート博物館前",
       "place_text": "Hafen-Weihnachtsmarkt",
       "title_lines": [
-        "港マーケット"
+        "チョコレート博物館前"
       ],
       "place_lines": [
         "Hafen-Weihnachtsmarkt"
@@ -408,14 +408,14 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "港マーケット",
+          "text": "チョコレート博物館前",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 130.89999389648438,
-          "ascent": 19,
+          "width": 219.33999633789062,
+          "ascent": 18,
           "descent": 3,
-          "max_width": 176,
+          "max_width": 219.33999633789062,
           "baseline_y": 915
         },
         {
@@ -427,7 +427,7 @@
           "width": 171.32000732421875,
           "ascent": 11,
           "descent": 0,
-          "max_width": 176,
+          "max_width": 219.33999633789062,
           "baseline_y": 943
         }
       ]
@@ -479,14 +479,15 @@
     {
       "number": 8,
       "x": 581.5993231038256,
-      "y": 205.69824639941498,
+      "y": 193.19824639941498,
       "w": 319.989990234375,
-      "h": 75,
+      "h": 100,
       "cost": 36.70427011601933,
-      "title_text": "メディアパーク",
+      "title_text": "メディアパーク（サンタ市場）",
       "place_text": "Santas Weihnachtsmarkt · MediaPark",
       "title_lines": [
-        "メディアパーク"
+        "メディアパーク",
+        "（サンタ市場）"
       ],
       "place_lines": [
         "Santas Weihnachtsmarkt · MediaPark"
@@ -504,7 +505,19 @@
           "ascent": 18,
           "descent": 3,
           "max_width": 261.989990234375,
-          "baseline_y": 233.69824639941498
+          "baseline_y": 221.19824639941498
+        },
+        {
+          "kind": "title",
+          "text": "（サンタ市場）",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 152.02000427246094,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 261.989990234375,
+          "baseline_y": 246.19824639941498
         },
         {
           "kind": "place",
@@ -516,7 +529,7 @@
           "ascent": 11,
           "descent": 0,
           "max_width": 261.989990234375,
-          "baseline_y": 261.698246399415
+          "baseline_y": 274.198246399415
         }
       ]
     }
@@ -526,8 +539,8 @@
   "overlaps": [],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-ja.webp",
-    "sha256": "1e12b1ffab1cc5469287c36174f7191cc7069b01423e921b0303e94a92d357f6",
-    "bytes": 442780,
+    "sha256": "0a08f791c1e06fc3acd5827e1ef0c821e8b0bd20f3179526f6b267ca11e3f1c3",
+    "bytes": 440286,
     "width": 1440,
     "height": 1100
   }

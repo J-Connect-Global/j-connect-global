@@ -419,6 +419,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
+  const compactHeader = item.slug === 'cologne-christmas-markets-2026-guide';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
     : renderArticleHeroMedia(type, item);
@@ -440,7 +441,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/cookie-consent.css">
+  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? '\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css">' : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
@@ -450,15 +451,14 @@ ${renderHeader(type, item.url)}
 ${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc) : `  <main id="main-content" tabindex="-1" class="container article-main">
     <div class="article-layout">
       <article class="article-content-shell">
-        <header class="article-header">
-          <span class="article-kicker">${escapeHtml(item.category || config.label)}</span>
-          <h1 class="article-title">${escapeHtml(item.title)}</h1>
-          <p class="article-summary">${escapeHtml(item.summary)}</p>${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
+        <header class="article-header${compactHeader ? ' article-header--compact' : ''}">
+          ${compactHeader ? '<div class="article-header-tools" data-article-actions>' : ''}<span class="article-kicker">${escapeHtml(item.category || config.label)}</span>${compactHeader ? '</div>' : ''}
+          <h1 class="article-title">${escapeHtml(item.title)}</h1>${compactHeader ? '' : `\n          <p class="article-summary">${escapeHtml(item.summary)}</p>`}${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
           <div class="article-meta">
             ${item.tags.map((tag) => `<span class="article-chip">${escapeHtml(tag)}</span>`).join('\n          ')}
-${indent(renderArticleFreshness(item), 12)}${metaBlock}
+${compactHeader ? '' : `${indent(renderArticleFreshness(item), 12)}${metaBlock}`}
           </div>
-${indent(renderArticleAiNotice(type), 10)}
+${indent(renderArticleAiNotice(type, { compact: compactHeader }), 10)}
         </header>
 
 ${indent(primaryHeroMedia, 8)}
@@ -525,7 +525,10 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
   </main>`;
 }
 
-function renderArticleAiNotice(type) {
+function renderArticleAiNotice(type, { compact = false } = {}) {
+  if (compact) {
+    return '<p class="article-ai-notice">AIを活用して制作しています。<a href="/germany/ja/about/#ai-policy">生成AIの利用について</a></p>';
+  }
   if (type === 'learn-german') {
     return `<p class="article-ai-notice">J-Connect編集部はAIを活用して制作しています。<a href="/germany/ja/about/#ai-policy">編集・AI利用方針</a> · <a href="/germany/ja/contact/">内容の訂正・お問い合わせ</a></p>`;
   }
@@ -659,20 +662,35 @@ function markdownToHtml(markdown, context) {
 
     const heading = trimmed.match(/^(#{1,3})\s+(.+)$/);
     if (heading) {
-      const headingText = stripInlineMarkdown(heading[2]).trim();
+      const headingParts = splitHeadingMapLink(heading[2]);
+      const headingText = stripInlineMarkdown(headingParts.markdown).trim();
       context.headingText = headingText;
       if (heading[1].length === 1 && headingText === context.item.title) {
         index += 1;
         continue;
       }
       const level = Math.min(heading[1].length + (heading[1].length === 1 ? 1 : 0), 3);
-      const headingId = createUniqueHeadingId(headingText, headingIdCounts);
+      // Adding the German place name and map control must not break saved links
+      // to the existing Cologne venue and activity headings.
+      const anchorText = headingParts.mapHref && context.item.slug === 'cologne-christmas-markets-2026-guide'
+        ? headingText.replace(/（[A-Za-zÀ-ž][^）]*）/gu, '')
+        : headingText;
+      const headingId = createUniqueHeadingId(anchorText, headingIdCounts);
       context.headingId = headingId;
       let classAttribute = context.item.slug === 'berlin-weekend-trip' && /^公式情報/.test(headingText)
         ? ' class="official-source-section"'
         : '';
       if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
-      html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${renderInline(heading[2], context)}</h${level}>`);
+      if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^[①-⑧]\s/.test(headingText)) classAttribute = ' class="venue-heading"';
+      let headingContent = renderInline(headingParts.markdown, context);
+      if (headingParts.mapHref) {
+        classAttribute = classAttribute
+          ? classAttribute.replace(/"$/, ' article-heading-with-map"')
+          : ' class="article-heading-with-map"';
+        const labelId = `${headingId}-label`;
+        headingContent = `<span class="article-heading-label" id="${escapeAttribute(labelId)}">${headingContent}</span>${renderHeadingMapLink(headingParts.mapHref, labelId)}`;
+      }
+      html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${headingContent}</h${level}>`);
       index += 1;
       continue;
     }
@@ -1012,6 +1030,11 @@ function collectTable(lines, start, context) {
     return { html: renderLearnDialogue(rows, context), nextIndex: index };
   }
 
+  if (header.join('|') === 'イラスト|ドイツ語名|日本語名|ひとこと'
+    && rows.length && rows.every(row => row.length === 4 && parseInlineArticleImage(row[0]))) {
+    return { html: renderIllustratedFoodTable(header, rows, context), nextIndex: index };
+  }
+
   // Explicit roles keep table semantics for screen readers when mobile CSS stacks rows as cards.
   const head = `<thead role="rowgroup"><tr role="row">${header.map((cell) => `<th role="columnheader" scope="col">${renderInline(cell, context)}</th>`).join('')}</tr></thead>`;
   const headerLabels = header.map((cell) => renderInline(cell, context).replace(/<[^>]+>/g, '').trim());
@@ -1045,6 +1068,18 @@ function collectTable(lines, start, context) {
     html: `<div class="jc-table-region">\n  <p class="jc-table-scroll-hint" id="${escapeAttribute(hintId)}">この表は横にスクロールできます。表にフォーカスした後、左右の矢印キーでも内容を確認できます。</p>\n  <div class="jc-table-wrap" role="region" aria-label="記事内の情報表（横スクロール可能）" aria-describedby="${escapeAttribute(hintId)}" tabindex="0">\n    <table class="jc-info-table" role="table">\n      ${head}\n      <tbody role="rowgroup">\n${indent(bodyRows, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`,
     nextIndex: index
   };
+}
+
+function renderIllustratedFoodTable(header, rows, context) {
+  const cellClasses = ['media', 'name', 'local-name', 'description'];
+  const head = `<thead role="rowgroup"><tr role="row">${header.map(label => `<th role="columnheader" scope="col">${renderInline(label, context)}</th>`).join('')}</tr></thead>`;
+  const body = rows.map(row => `<tr role="row">${row.map((cell, index) => {
+    const content = index === 0
+      ? renderInlineArticleFigure(parseInlineArticleImage(cell), context, true)
+      : index === 1 ? `<span lang="de">${renderInline(cell, context)}</span>` : renderInline(cell, context);
+    return `<td role="cell" class="article-illustrated-table-${cellClasses[index]}" data-label="${escapeAttribute(header[index])}">${content}</td>`;
+  }).join('')}</tr>`).join('\n');
+  return `<div class="jc-table-region">\n  <div class="jc-table-wrap article-illustrated-table-wrap">\n    <table class="jc-info-table article-illustrated-table" role="table">\n      ${head}\n      <tbody role="rowgroup">\n${indent(body, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`;
 }
 
 function isGermanMailTemplate(lines) {
@@ -1380,6 +1415,20 @@ function stripInlineMarkdown(value) {
   return String(value || '')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/[*_`]/g, '');
+}
+
+// Keep the map destination in the article source alongside its heading. Only
+// this explicit Google Maps suffix becomes an icon; ordinary heading links stay intact.
+function splitHeadingMapLink(value) {
+  const markdown = String(value || '');
+  const match = markdown.match(/\s+\[Google マップ\]\((https:\/\/www\.google\.com\/maps\/search\/\?[^\s)]+)\)\s*$/u);
+  return match
+    ? { markdown: markdown.slice(0, match.index), mapHref: match[1] }
+    : { markdown, mapHref: '' };
+}
+
+function renderHeadingMapLink(href, labelId) {
+  return `<a class="article-heading-map" href="${escapeAttribute(href)}" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="${escapeAttribute(labelId)}" title="Google マップで開く"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></a>`;
 }
 
 function renderArticleFreshness(item) {
@@ -1753,7 +1802,7 @@ function extractArticleToc(markdown, title) {
   for (const line of source.split('\n')) {
     const match = line.trim().match(/^(#{1,3})\s+(.+)$/);
     if (!match) continue;
-    const text = stripInlineMarkdown(match[2]).trim();
+    const text = stripInlineMarkdown(splitHeadingMapLink(match[2]).markdown).trim();
     if (!text || (match[1].length === 1 && text === title)) continue;
     const id = createUniqueHeadingId(text, counts);
     if (match[1].length === 2 && text !== '関連記事') toc.push({ id, text });
@@ -2882,7 +2931,7 @@ function extractSearchHeadings(markdown) {
   for (const line of stripFrontMatter(markdown).replace(/\r\n/g, '\n').split('\n')) {
     const match = line.trim().match(/^#{2,3}\s+(.+)$/);
     if (!match) continue;
-    const text = stripInlineMarkdown(match[1]).trim();
+    const text = stripInlineMarkdown(splitHeadingMapLink(match[1]).markdown).trim();
     if (text && text !== '関連記事' && !headings.includes(text)) headings.push(text);
   }
   return headings.slice(0, 40);

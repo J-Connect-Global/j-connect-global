@@ -13,6 +13,8 @@
 2. **Illustrations:** recognizable landmark illustrations are anchored at checked building coordinates. Snow, trees, market huts, lighting and restrained building height effects are decorative. These do not redefine road geometry or the coordinates of numbered markers. Landmark illustration sizes and the decorative building heights are symbolic.
 3. **Labels:** numbered pins are projected directly from the venue coordinates. Labels may move to avoid collisions; their leader lines point back to the fixed pins. Japanese and English maps share the same base geography. German place names remain available in both versions.
 
+Optional `title_lines_ja` / `title_lines_en` arrays specify readable line breaks for an individual label; the renderer and map contract require them to reproduce the complete display name without omitted text, and they never change a geographic coordinate.
+
 Berlin uses a city-wide overview of main roads, water and parks, with selected building footprints around the five mapped venues. This is deliberate at the larger city scale; minor roads are consistently omitted from the overview. The complete base geometry is included in its compressed snapshot.
 
 Munich explicitly uses `rendering.min_extrusion_area_px: 12`: smaller buildings retain their exact ground footprints as flat shapes, avoiding subpixel decorative walls. Closely spaced venue markers keep their exact positions and use smaller numbered discs, with radius, stroke and font size recorded in verification. Their label cards retain the full-size numbers.

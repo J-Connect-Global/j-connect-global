@@ -201,7 +201,9 @@ function layoutLabels(pins,language,obstacles=[]){
   });
   for(const pin of ordered){
     const name=language==='ja'?(pin.short_ja??pin.name_ja):(pin.short_en??pin.name_en??pin.name_de);
-    const lines=wrapPixels(name,264,22);
+    const explicitLines=pin[`title_lines_${language}`];
+    if(explicitLines&&(!Array.isArray(explicitLines)||!explicitLines.length||explicitLines.some(s=>typeof s!=='string'||!s.trim()||textWidth(s,22)>264)||explicitLines.join('').normalize('NFC').replace(/\s/gu,'')!==String(name).normalize('NFC').replace(/\s/gu,'')))throw new Error('Invalid explicit title line breaks: '+pin.id+' '+language);
+    const lines=explicitLines??wrapPixels(name,264,22);
     const de=wrapPixels(pin.short_de??pin.name_de,264,15);
     const w=Math.max(234,Math.min(332,Math.max(...lines.map(s=>textWidth(s,22)),...de.map(s=>textWidth(s,15)))+58));
     const h=32+lines.length*25+de.length*18;

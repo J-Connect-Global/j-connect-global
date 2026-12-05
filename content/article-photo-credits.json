@@ -1903,6 +1903,45 @@
         "/assets/images/events/cologne-engel-real-20261205-768w.webp",
         "/assets/images/events/cologne-engel-real-20261205-480w.webp"
       ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-skating-real-20261205.webp",
+        "/assets/images/events/cologne-skating-real-20261205-768w.webp",
+        "/assets/images/events/cologne-skating-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-ferris-wheel-real-20261205.webp",
+        "/assets/images/events/cologne-ferris-wheel-real-20261205-768w.webp",
+        "/assets/images/events/cologne-ferris-wheel-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schokoladenmuseum Köln",
+      "source_url": "https://www.schokoladenmuseum.de/presse/",
+      "author": "Schokoladenmuseum Köln",
+      "license": "博物館プレス写真（報道利用）",
+      "license_url": "https://www.schokoladenmuseum.de/presse/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/cologne-chocolate-museum-real-20261205.webp",
+        "/assets/images/events/cologne-chocolate-museum-real-20261205-768w.webp",
+        "/assets/images/events/cologne-chocolate-museum-real-20261205-480w.webp"
+      ]
     }
   ]
 }

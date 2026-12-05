@@ -2865,9 +2865,9 @@
         {
           "id": "cologne-1",
           "number": 1,
-          "name_ja": "大聖堂前",
+          "name_ja": "ケルン大聖堂前",
           "name_de": "Weihnachtsmarkt am Kölner Dom",
-          "name_en": "Cathedral market",
+          "name_en": "Cologne Cathedral",
           "venue_area": "Roncalliplatz",
           "latitude": 50.9405028,
           "longitude": 6.9580078,
@@ -2964,9 +2964,9 @@
         {
           "id": "cologne-4",
           "number": 4,
-          "name_ja": "港マーケット",
+          "name_ja": "チョコレート博物館前",
           "name_de": "Hafen-Weihnachtsmarkt",
-          "name_en": "Harbour market",
+          "name_en": "Outside the Chocolate Museum",
           "venue_area": "Am Schokoladenmuseum",
           "latitude": 50.9318753,
           "longitude": 6.9639858,
@@ -3001,7 +3001,7 @@
           "number": 5,
           "name_ja": "天使の市場",
           "name_de": "Markt der Engel",
-          "name_en": "Market of Angels",
+          "name_en": "Angels’ Market",
           "venue_area": "Neumarkt",
           "latitude": 50.9360434,
           "longitude": 6.9476443,
@@ -3034,7 +3034,7 @@
           "number": 6,
           "name_ja": "ニコラウス村",
           "name_de": "Nikolausdorf",
-          "name_en": "St. Nicholas Village",
+          "name_en": "St Nicholas Village",
           "venue_area": "Rudolfplatz",
           "latitude": 50.9365571,
           "longitude": 6.9400767,
@@ -3067,7 +3067,7 @@
           "number": 7,
           "name_ja": "シュタットガルテン",
           "name_de": "Weihnachtsmarkt im Stadtgarten",
-          "name_en": "Stadtgarten market",
+          "name_en": "Stadtgarten",
           "venue_area": "Venloer Straße 40",
           "latitude": 50.942956,
           "longitude": 6.93515,
@@ -3101,9 +3101,9 @@
         {
           "id": "cologne-8",
           "number": 8,
-          "name_ja": "メディアパーク",
+          "name_ja": "メディアパーク（サンタ市場）",
           "name_de": "Santas Weihnachtsmarkt · MediaPark",
-          "name_en": "Santa’s · MediaPark",
+          "name_en": "MediaPark (Santa’s market)",
           "venue_area": "Im Mediapark",
           "latitude": 50.947876,
           "longitude": 6.9439663,
@@ -3131,7 +3131,11 @@
             "Derived from Im Mediapark pedestrian forecourt polygon in front of Kölnturm, matching organizer venue description; not entire MediaPark campus centroid."
           ],
           "approved_image_number": 8,
-          "supplementary_to_approved_image": false
+          "supplementary_to_approved_image": false,
+          "title_lines_ja": [
+            "メディアパーク",
+            "（サンタ市場）"
+          ]
         }
       ],
       "landmarks": [

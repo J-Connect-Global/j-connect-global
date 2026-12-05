@@ -175,10 +175,10 @@
       "w": 296.4100036621094,
       "h": 75,
       "cost": 44.300521772886285,
-      "title_text": "Cathedral market",
+      "title_text": "Cologne Cathedral",
       "place_text": "Weihnachtsmarkt am Kölner Dom",
       "title_lines": [
-        "Cathedral market"
+        "Cologne Cathedral"
       ],
       "place_lines": [
         "Weihnachtsmarkt am Kölner Dom"
@@ -188,13 +188,13 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "Cathedral market",
+          "text": "Cologne Cathedral",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 196.4600067138672,
-          "ascent": 19,
-          "descent": 0,
+          "width": 207.22000122070312,
+          "ascent": 18,
+          "descent": 6,
           "max_width": 238.41000366210938,
           "baseline_y": 622.9499680062634
         },
@@ -304,13 +304,13 @@
       "number": 5,
       "x": 666.1933231037891,
       "y": 757.7128278375445,
-      "w": 246.9600067138672,
+      "w": 234,
       "h": 75,
-      "cost": 30.484575666066583,
-      "title_text": "Market of Angels",
+      "cost": 29.39687317342549,
+      "title_text": "Angels’ Market",
       "place_text": "Markt der Engel",
       "title_lines": [
-        "Market of Angels"
+        "Angels’ Market"
       ],
       "place_lines": [
         "Markt der Engel"
@@ -320,14 +320,14 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "Market of Angels",
+          "text": "Angels’ Market",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 188.9600067138672,
+          "width": 165.99000549316406,
           "ascent": 19,
           "descent": 6,
-          "max_width": 188.9600067138672,
+          "max_width": 176,
           "baseline_y": 785.7128278375445
         },
         {
@@ -339,22 +339,22 @@
           "width": 112.48999786376953,
           "ascent": 11,
           "descent": 4,
-          "max_width": 188.9600067138672,
+          "max_width": 176,
           "baseline_y": 813.7128278375445
         }
       ]
     },
     {
       "number": 6,
-      "x": 150.45968422058866,
+      "x": 157.82967933777616,
       "y": 738.9641769409686,
-      "w": 271.92999267578125,
+      "w": 264.55999755859375,
       "h": 75,
-      "cost": 32.595594764587155,
-      "title_text": "St. Nicholas Village",
+      "cost": 31.970586295873705,
+      "title_text": "St Nicholas Village",
       "place_text": "Nikolausdorf",
       "title_lines": [
-        "St. Nicholas Village"
+        "St Nicholas Village"
       ],
       "place_lines": [
         "Nikolausdorf"
@@ -364,14 +364,14 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "St. Nicholas Village",
+          "text": "St Nicholas Village",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 213.92999267578125,
+          "width": 206.55999755859375,
           "ascent": 18,
           "descent": 6,
-          "max_width": 213.92999267578125,
+          "max_width": 206.55999755859375,
           "baseline_y": 766.9641769409686
         },
         {
@@ -383,22 +383,23 @@
           "width": 90.75,
           "ascent": 11,
           "descent": 0,
-          "max_width": 213.92999267578125,
+          "max_width": 206.55999755859375,
           "baseline_y": 794.9641769409686
         }
       ]
     },
     {
       "number": 4,
-      "x": 1042.047823103632,
-      "y": 887,
-      "w": 240.47000122070312,
-      "h": 75,
-      "cost": 28.712377029721722,
-      "title_text": "Harbour market",
+      "x": 626.1537962842527,
+      "y": 862,
+      "w": 304.0500030517578,
+      "h": 100,
+      "cost": 41.45855242127554,
+      "title_text": "Outside the Chocolate Museum",
       "place_text": "Hafen-Weihnachtsmarkt",
       "title_lines": [
-        "Harbour market"
+        "Outside the Chocolate",
+        "Museum"
       ],
       "place_lines": [
         "Hafen-Weihnachtsmarkt"
@@ -408,14 +409,26 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "Harbour market",
+          "text": "Outside the Chocolate",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 182.47000122070312,
-          "ascent": 19,
+          "width": 246.0500030517578,
+          "ascent": 18,
           "descent": 0,
-          "max_width": 182.47000122070312,
+          "max_width": 246.0500030517578,
+          "baseline_y": 890
+        },
+        {
+          "kind": "title",
+          "text": "Museum",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 96.93000030517578,
+          "ascent": 17,
+          "descent": 0,
+          "max_width": 246.0500030517578,
           "baseline_y": 915
         },
         {
@@ -427,7 +440,7 @@
           "width": 171.32000732421875,
           "ascent": 11,
           "descent": 0,
-          "max_width": 182.47000122070312,
+          "max_width": 246.0500030517578,
           "baseline_y": 943
         }
       ]
@@ -439,10 +452,10 @@
       "w": 291.4499969482422,
       "h": 75,
       "cost": 30.77023586687726,
-      "title_text": "Stadtgarten market",
+      "title_text": "Stadtgarten",
       "place_text": "Weihnachtsmarkt im Stadtgarten",
       "title_lines": [
-        "Stadtgarten market"
+        "Stadtgarten"
       ],
       "place_lines": [
         "Weihnachtsmarkt im Stadtgarten"
@@ -452,12 +465,12 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "Stadtgarten market",
+          "text": "Stadtgarten",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 216.77000427246094,
-          "ascent": 19,
+          "width": 130.66000366210938,
+          "ascent": 18,
           "descent": 6,
           "max_width": 233.4499969482422,
           "baseline_y": 395.57047917020105
@@ -479,14 +492,15 @@
     {
       "number": 8,
       "x": 581.5993231038256,
-      "y": 205.69824639941498,
+      "y": 193.19824639941498,
       "w": 319.989990234375,
-      "h": 75,
+      "h": 100,
       "cost": 36.70427011601933,
-      "title_text": "Santa’s · MediaPark",
+      "title_text": "MediaPark (Santa’s market)",
       "place_text": "Santas Weihnachtsmarkt · MediaPark",
       "title_lines": [
-        "Santa’s · MediaPark"
+        "MediaPark (Santa’s",
+        "market)"
       ],
       "place_lines": [
         "Santas Weihnachtsmarkt · MediaPark"
@@ -496,15 +510,27 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "Santa’s · MediaPark",
+          "text": "MediaPark (Santa’s",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 215.50999450683594,
+          "width": 211.11000061035156,
           "ascent": 19,
-          "descent": 0,
+          "descent": 5,
           "max_width": 261.989990234375,
-          "baseline_y": 233.69824639941498
+          "baseline_y": 221.19824639941498
+        },
+        {
+          "kind": "title",
+          "text": "market)",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 89.41000366210938,
+          "ascent": 19,
+          "descent": 5,
+          "max_width": 261.989990234375,
+          "baseline_y": 246.19824639941498
         },
         {
           "kind": "place",
@@ -516,7 +542,7 @@
           "ascent": 11,
           "descent": 0,
           "max_width": 261.989990234375,
-          "baseline_y": 261.698246399415
+          "baseline_y": 274.198246399415
         }
       ]
     }
@@ -526,8 +552,8 @@
   "overlaps": [],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-en.webp",
-    "sha256": "e8219ad0541b47659b0c7283d727926c6e2657fe80b7c50a51ca9bffca27defa",
-    "bytes": 449582,
+    "sha256": "ac3c43fc571133f232dec698991b13a7d1c5fff25611c77c923152e36f74b3d6",
+    "bytes": 440680,
     "width": 1440,
     "height": 1100
   }

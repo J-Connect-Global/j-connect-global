@@ -1,0 +1,164 @@
+/* Cologne Christmas guide: compact header, numbered venues and illustrated food table. */
+  .article-header-tools{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:8px;
+  }
+
+  .article-header-tools .jcr-article-actions{
+    display:contents;
+  }
+
+  .article-header-tools .jcr-muted:empty{
+    position:absolute;
+    width:1px;
+    height:1px;
+    overflow:hidden;
+    clip-path:inset(50%);
+    white-space:nowrap;
+  }
+
+  .article-body h3.venue-heading{
+    margin:32px 0 14px;
+    padding:12px 15px;
+    border-inline-start:3px solid var(--jc-blue);
+    border-radius:0 6px 6px 0;
+    background:var(--jc-soft-2);
+    font-size:clamp(18px, 1.05rem + .4vw, 22px);
+    font-weight:800;
+    line-height:1.5;
+    scroll-margin-top:110px;
+  }
+
+  .article-body .article-heading-with-map{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+
+  .article-heading-label{
+    flex:1 1 auto;
+    min-width:0;
+    overflow-wrap:anywhere;
+  }
+
+  .article-body a.article-heading-map{
+    display:inline-flex;
+    flex:0 0 44px;
+    align-items:center;
+    justify-content:center;
+    width:44px;
+    height:44px;
+    margin-inline-start:auto;
+    border:1px solid var(--jc-blue);
+    border-radius:50%;
+    background:var(--jc-bg, #fff);
+    color:var(--jc-blue);
+    text-decoration:none;
+  }
+
+  .article-heading-map svg{
+    width:24px;
+    height:24px;
+    flex:none;
+  }
+
+  .article-body a.article-heading-map:hover{
+    background:var(--jc-soft-2);
+  }
+
+  .article-body a.article-heading-map:focus-visible{
+    outline:3px solid var(--jc-blue);
+    outline-offset:3px;
+  }
+
+  .article-header--compact .article-ai-notice{
+    margin:4px 0 6px;
+    padding:0;
+    border:0;
+    background:transparent;
+  }
+
+  .article-header--compact .article-ai-notice a{
+    margin-inline-start:.5em;
+  }
+
+/* Food illustrations keep real text beside each image, including on narrow screens. */
+.jc-info-table.article-illustrated-table{
+  min-width:0;
+  table-layout:fixed;
+}
+
+.article-illustrated-table th:nth-child(1){width:19%}
+.article-illustrated-table th:nth-child(2){width:24%}
+.article-illustrated-table th:nth-child(3){width:23%}
+.article-illustrated-table th:nth-child(4){width:34%}
+
+.article-illustrated-table td{
+  padding:12px;
+  vertical-align:middle;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+
+.article-illustrated-table td.article-illustrated-table-media{
+  min-width:0;
+}
+
+.article-illustrated-table .article-illustrated-table-name{
+  font-weight:800;
+}
+
+.article-illustrated-table .article-inline-figure{
+  margin:0;
+}
+
+.article-illustrated-table .article-inline-image-zoom::after{
+  display:none;
+}
+
+@media (max-width:640px){
+  .article-illustrated-table tbody tr{
+    display:grid;
+    grid-template-columns:104px minmax(0, 1fr);
+    column-gap:12px;
+    row-gap:4px;
+    padding:12px;
+  }
+
+  .article-illustrated-table td{
+    min-width:0;
+    padding:0;
+    border:0;
+  }
+
+  .article-illustrated-table td[data-label]:not([data-label=""])::before{
+    display:none;
+  }
+
+  .article-illustrated-table td.article-illustrated-table-media{
+    grid-column:1;
+    grid-row:1 / span 3;
+    align-self:center;
+    background:transparent;
+  }
+
+  .article-illustrated-table-name{
+    grid-column:2;
+    grid-row:1;
+    line-height:1.4;
+  }
+
+  .article-illustrated-table-local-name{
+    grid-column:2;
+    grid-row:2;
+    font-size:14px;
+  }
+
+  .article-illustrated-table-description{
+    grid-column:2;
+    grid-row:3;
+    font-size:13px;
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "city": "cologne",
+  "language": "en",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 6.9215,
+    "south": 50.92906041642286,
+    "east": 6.9815,
+    "north": 50.951936769734566
+  },
+  "source_geographic_bounds": {
+    "west": 6.9205,
+    "south": 50.9235,
+    "east": 6.9825,
+    "north": 50.9575
+  },
+  "uniform_scale_px_per_mercator_m": 0.20661251534740888,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "OSM map API, losslessly merged bbox tiles",
+    "urls": [
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.9205,50.9235,6.936,50.932",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.9205,50.932,6.936,50.9405",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.936,50.9235,6.951499999999999,50.932",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.936,50.932,6.951499999999999,50.9405",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.9205,50.9405,6.936,50.949",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.9205,50.949,6.936,50.9575",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.936,50.9405,6.951499999999999,50.949",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.936,50.949,6.951499999999999,50.9575",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.951499999999999,50.9235,6.967,50.932",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.951499999999999,50.932,6.967,50.9405",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.967,50.9235,6.9825,50.932",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.967,50.932,6.9825,50.9405",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.951499999999999,50.9405,6.967,50.949",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.951499999999999,50.949,6.967,50.9575",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.967,50.9405,6.9825,50.949",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.967,50.949,6.9825,50.9575",
+      "https://api.openstreetmap.org/api/0.6/relation/2087378/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/7515413/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/11283740/full.json"
+    ],
+    "query": null,
+    "retrieved_at": "2026-12-05T21:58:14.605682+00:00",
+    "element_count": 318784,
+    "derived_feature_count": 37106,
+    "derived_sha256": "a2400731ec511aa29a0e1d08463e80bc83dc2359592f9ab0f40c2af7e101ac7b"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "rendering": {
+    "viewport_bounds": {
+      "west": 6.9215,
+      "south": 50.92906041642286,
+      "east": 6.9815,
+      "north": 50.951936769734566
+    }
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "cologne-1",
+      "lat": 50.9405028,
+      "lon": 6.9580078,
+      "x": 869.6793999999734,
+      "y": 572.3977983930297,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 2,
+      "id": "cologne-2",
+      "lat": 50.938497,
+      "lon": 6.9599964,
+      "x": 915.4171999999309,
+      "y": 645.609072905944,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 3,
+      "id": "cologne-3",
+      "lat": 50.936708,
+      "lon": 6.9606322,
+      "x": 930.040599999933,
+      "y": 710.9045289612025,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 4,
+      "id": "cologne-4",
+      "lat": 50.9318753,
+      "lon": 6.9639858,
+      "x": 1007.1733999999012,
+      "y": 887.2772989377175,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 5,
+      "id": "cologne-5",
+      "lat": 50.9360434,
+      "lon": 6.9476443,
+      "x": 631.3189000000583,
+      "y": 735.1606582243109,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 6,
+      "id": "cologne-6",
+      "lat": 50.9365571,
+      "lon": 6.9400767,
+      "x": 457.2641000001007,
+      "y": 716.412007327735,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 7,
+      "id": "cologne-7",
+      "lat": 50.942956,
+      "lon": 6.93515,
+      "x": 343.95000000017393,
+      "y": 482.8522251007213,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 8,
+      "id": "cologne-8",
+      "lat": 50.947876,
+      "lon": 6.9439663,
+      "x": 546.7249000000947,
+      "y": 303.2504160126486,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 538.3949732341332,
+      "y": 594.9499680062634,
+      "w": 296.4100036621094,
+      "h": 75,
+      "cost": 44.300521772886285,
+      "title_text": "Cologne Cathedral",
+      "place_text": "Weihnachtsmarkt am Kölner Dom",
+      "title_lines": [
+        "Cologne Cathedral"
+      ],
+      "place_lines": [
+        "Weihnachtsmarkt am Kölner Dom"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Cologne Cathedral",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 207.22000122070312,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 238.41000366210938,
+          "baseline_y": 622.9499680062634
+        },
+        {
+          "kind": "place",
+          "text": "Weihnachtsmarkt am Kölner Dom",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 238.41000366210938,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 238.41000366210938,
+          "baseline_y": 650.9499680062634
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 950.2916231036617,
+      "y": 548.0569032927103,
+      "w": 234,
+      "h": 75,
+      "cost": 29.396873173425462,
+      "title_text": "Alter Markt",
+      "place_text": "Heinzels · Alter Markt",
+      "title_lines": [
+        "Alter Markt"
+      ],
+      "place_lines": [
+        "Heinzels · Alter Markt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Alter Markt",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 129.77999877929688,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 576.0569032927103
+        },
+        {
+          "kind": "place",
+          "text": "Heinzels · Alter Markt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 150.1699981689453,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 604.0569032927103
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 1000.0927696131666,
+      "y": 648.5301058574715,
+      "w": 234,
+      "h": 75,
+      "cost": 33.96579065838256,
+      "title_text": "Heumarkt",
+      "place_text": "Heinzels · Heumarkt",
+      "title_lines": [
+        "Heumarkt"
+      ],
+      "place_lines": [
+        "Heinzels · Heumarkt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Heumarkt",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 114.22000122070312,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 676.5301058574715
+        },
+        {
+          "kind": "place",
+          "text": "Heinzels · Heumarkt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 142.00999450683594,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 704.5301058574715
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 666.1933231037891,
+      "y": 757.7128278375445,
+      "w": 234,
+      "h": 75,
+      "cost": 29.39687317342549,
+      "title_text": "Angels’ Market",
+      "place_text": "Markt der Engel",
+      "title_lines": [
+        "Angels’ Market"
+      ],
+      "place_lines": [
+        "Markt der Engel"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Angels’ Market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 165.99000549316406,
+          "ascent": 19,
+          "descent": 6,
+          "max_width": 176,
+          "baseline_y": 785.7128278375445
+        },
+        {
+          "kind": "place",
+          "text": "Markt der Engel",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 112.48999786376953,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 813.7128278375445
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "x": 157.82967933777616,
+      "y": 738.9641769409686,
+      "w": 264.55999755859375,
+      "h": 75,
+      "cost": 31.970586295873705,
+      "title_text": "St Nicholas Village",
+      "place_text": "Nikolausdorf",
+      "title_lines": [
+        "St Nicholas Village"
+      ],
+      "place_lines": [
+        "Nikolausdorf"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "St Nicholas Village",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 206.55999755859375,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 206.55999755859375,
+          "baseline_y": 766.9641769409686
+        },
+        {
+          "kind": "place",
+          "text": "Nikolausdorf",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 90.75,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 206.55999755859375,
+          "baseline_y": 794.9641769409686
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 626.1537962842527,
+      "y": 862,
+      "w": 304.0500030517578,
+      "h": 100,
+      "cost": 41.45855242127554,
+      "title_text": "Outside the Chocolate Museum",
+      "place_text": "Hafen-Weihnachtsmarkt",
+      "title_lines": [
+        "Outside the Chocolate",
+        "Museum"
+      ],
+      "place_lines": [
+        "Hafen-Weihnachtsmarkt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Outside the Chocolate",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 246.0500030517578,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 246.0500030517578,
+          "baseline_y": 890
+        },
+        {
+          "kind": "title",
+          "text": "Museum",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 96.93000030517578,
+          "ascent": 17,
+          "descent": 0,
+          "max_width": 246.0500030517578,
+          "baseline_y": 915
+        },
+        {
+          "kind": "place",
+          "text": "Hafen-Weihnachtsmarkt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 171.32000732421875,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 246.0500030517578,
+          "baseline_y": 943
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "x": 46,
+      "y": 367.57047917020105,
+      "w": 291.4499969482422,
+      "h": 75,
+      "cost": 30.77023586687726,
+      "title_text": "Stadtgarten",
+      "place_text": "Weihnachtsmarkt im Stadtgarten",
+      "title_lines": [
+        "Stadtgarten"
+      ],
+      "place_lines": [
+        "Weihnachtsmarkt im Stadtgarten"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Stadtgarten",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 130.66000366210938,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 233.4499969482422,
+          "baseline_y": 395.57047917020105
+        },
+        {
+          "kind": "place",
+          "text": "Weihnachtsmarkt im Stadtgarten",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 233.4499969482422,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 233.4499969482422,
+          "baseline_y": 423.57047917020105
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "x": 581.5993231038256,
+      "y": 193.19824639941498,
+      "w": 319.989990234375,
+      "h": 100,
+      "cost": 36.70427011601933,
+      "title_text": "MediaPark (Santa’s market)",
+      "place_text": "Santas Weihnachtsmarkt · MediaPark",
+      "title_lines": [
+        "MediaPark (Santa’s",
+        "market)"
+      ],
+      "place_lines": [
+        "Santas Weihnachtsmarkt · MediaPark"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "MediaPark (Santa’s",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 211.11000061035156,
+          "ascent": 19,
+          "descent": 5,
+          "max_width": 261.989990234375,
+          "baseline_y": 221.19824639941498
+        },
+        {
+          "kind": "title",
+          "text": "market)",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 89.41000366210938,
+          "ascent": 19,
+          "descent": 5,
+          "max_width": 261.989990234375,
+          "baseline_y": 246.19824639941498
+        },
+        {
+          "kind": "place",
+          "text": "Santas Weihnachtsmarkt · MediaPark",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 261.989990234375,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 261.989990234375,
+          "baseline_y": 274.198246399415
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-en.webp",
+    "sha256": "ac3c43fc571133f232dec698991b13a7d1c5fff25611c77c923152e36f74b3d6",
+    "bytes": 440680,
+    "width": 1440,
+    "height": 1100
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "city": "hamburg",
+  "language": "ja",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 9.95435,
+    "south": 53.5419808,
+    "east": 10.00715,
+    "north": 53.560961
+  },
+  "uniform_scale_px_per_mercator_m": 0.23478694925850857,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "Overpass out geom",
+    "urls": [
+      "https://lz4.overpass-api.de/api/interpreter",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=9.962,53.5485,9.9675,53.5506",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=9.984,53.548,9.9983,53.5542",
+      "https://api.openstreetmap.org/api/0.6/relation/1691564/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/6693624/full.json"
+    ],
+    "query": "[out:json][timeout:85][maxsize:268435456];(way[\"highway\"](53.5419808,9.95435,53.560961,10.00715);way[\"building\"](53.5419808,9.95435,53.560961,10.00715);relation[\"building\"](53.5419808,9.95435,53.560961,10.00715);way[\"natural\"=\"water\"](53.5419808,9.95435,53.560961,10.00715);relation[\"natural\"=\"water\"](53.5419808,9.95435,53.560961,10.00715);way[\"waterway\"~\"^(river|canal|stream)$\"](53.5419808,9.95435,53.560961,10.00715);way[\"leisure\"=\"park\"](53.5419808,9.95435,53.560961,10.00715);relation[\"leisure\"=\"park\"](53.5419808,9.95435,53.560961,10.00715);way[\"natural\"=\"wood\"](53.5419808,9.95435,53.560961,10.00715);way[\"landuse\"~\"^(grass|forest|recreation_ground)$\"](53.5419808,9.95435,53.560961,10.00715);way[\"railway\"~\"^(rail|tram)$\"](53.5419808,9.95435,53.560961,10.00715);node[\"place\"=\"square\"](53.5419808,9.95435,53.560961,10.00715);node[\"historic\"](53.5419808,9.95435,53.560961,10.00715););out geom;",
+    "retrieved_at": "2026-12-05T21:59:42.450695+00:00",
+    "element_count": 15743,
+    "derived_feature_count": 15215,
+    "derived_sha256": "bd2caf3ce05c5fb7945d8a862b97baa9fad4ebb13e19cb476099f31f10cea7eb"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "hamburg-1",
+      "lat": 53.5508612,
+      "lon": 9.9930174,
+      "x": 1040.6252272727477,
+      "y": 599.3692604143143
+    },
+    {
+      "number": 2,
+      "id": "hamburg-2",
+      "lat": 53.55338,
+      "lon": 9.99349,
+      "x": 1052.9772727273228,
+      "y": 488.5575489701529
+    },
+    {
+      "number": 3,
+      "id": "hamburg-3",
+      "lat": 53.5495639,
+      "lon": 9.96475,
+      "x": 301.8181818181992,
+      "y": 656.4399097563692
+    },
+    {
+      "number": 4,
+      "id": "hamburg-4",
+      "lat": 53.55034,
+      "lon": 9.99675,
+      "x": 1138.1818181818555,
+      "y": 622.2980318552878
+    },
+    {
+      "number": 5,
+      "id": "hamburg-5",
+      "lat": 53.5492266,
+      "lon": 9.985266,
+      "x": 838.0318181818438,
+      "y": 671.2780800007163
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 1050.6252272727477,
+      "y": 671.8692604143143,
+      "w": 254.89999389648438,
+      "h": 75,
+      "cost": 31.68843722588297,
+      "title_text": "市庁舎前マーケット",
+      "place_text": "Rathausmarkt",
+      "title_lines": [
+        "市庁舎前マーケット"
+      ],
+      "place_lines": [
+        "Rathausmarkt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "市庁舎前マーケット",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 196.89999389648438,
+          "ascent": 19,
+          "descent": 3,
+          "max_width": 196.89999389648438,
+          "baseline_y": 699.8692604143143
+        },
+        {
+          "kind": "place",
+          "text": "Rathausmarkt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 99.36000061035156,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 196.89999389648438,
+          "baseline_y": 727.8692604143143
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 723.3972861550571,
+      "y": 341.0575489701529,
+      "w": 319.5799865722656,
+      "h": 75,
+      "cost": 36.415491140054705,
+      "title_text": "白いクリスマスマーケット",
+      "place_text": "Jungfernstieg",
+      "title_lines": [
+        "白いクリスマスマーケット"
+      ],
+      "place_lines": [
+        "Jungfernstieg"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "白いクリスマスマーケット",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 261.5799865722656,
+          "ascent": 19,
+          "descent": 3,
+          "max_width": 261.5799865722656,
+          "baseline_y": 369.0575489701529
+        },
+        {
+          "kind": "place",
+          "text": "Jungfernstieg",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 95.0999984741211,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 261.5799865722656,
+          "baseline_y": 397.0575489701529
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 1148.1818181818555,
+      "y": 759.7980318552878,
+      "w": 234,
+      "h": 75,
+      "cost": 38.92081191342236,
+      "title_text": "聖ペトリ教会前",
+      "place_text": "St. Petri",
+      "title_lines": [
+        "聖ペトリ教会前"
+      ],
+      "place_lines": [
+        "St. Petri"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "聖ペトリ教会前",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 154,
+          "ascent": 19,
+          "descent": 2,
+          "max_width": 176,
+          "baseline_y": 787.7980318552878
+        },
+        {
+          "kind": "place",
+          "text": "St. Petri",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 54.59000015258789,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 815.7980318552878
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 46,
+      "y": 678.9920793696028,
+      "w": 234,
+      "h": 75,
+      "cost": 27.225111973793187,
+      "title_text": "サンタ・パウリ",
+      "place_text": "Spielbudenplatz",
+      "title_lines": [
+        "サンタ・パウリ"
+      ],
+      "place_lines": [
+        "Spielbudenplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "サンタ・パウリ",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 152.02000427246094,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 176,
+          "baseline_y": 706.9920793696028
+        },
+        {
+          "kind": "place",
+          "text": "Spielbudenplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 113.08999633789062,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 734.9920793696028
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 551.936640621684,
+      "y": 735.4048285769578,
+      "w": 234,
+      "h": 75,
+      "cost": 35.51121052919897,
+      "title_text": "フレートインゼル",
+      "place_text": "Fleetinsel",
+      "title_lines": [
+        "フレートインゼル"
+      ],
+      "place_lines": [
+        "Fleetinsel"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "フレートインゼル",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 174.02000427246094,
+          "ascent": 18,
+          "descent": 2,
+          "max_width": 176,
+          "baseline_y": 763.4048285769578
+        },
+        {
+          "kind": "place",
+          "text": "Fleetinsel",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 66.6500015258789,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 791.4048285769578
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/hamburg-christmas-map-2026-ja.webp",
+    "sha256": "c0df5117415c02780a86b9ad9ecc9d5a124a4a7bad1bb6d2f78eb1ae2f6c1b87",
+    "bytes": 425214,
+    "width": 1440,
+    "height": 1100
+  }
+}

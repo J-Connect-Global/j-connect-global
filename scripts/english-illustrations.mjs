@@ -6,6 +6,17 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const directory = 'assets/images/living/';
 const maps = fs.readdirSync(path.join(root, directory)).filter(name => name.endsWith('-route-overview.svg'));
 const labels = JSON.parse(fs.readFileSync(path.join(root, 'content/english-ui/map-labels.json'), 'utf8'));
+// Rendered bilingual maps already contain their labels. Keep them out of the
+// SVG source catalogue, whose contents are parsed and translated as XML below.
+const rasterImages = new Map(Object.entries(JSON.parse(fs.readFileSync(
+  path.join(root, 'content/christmas-maps/image-localizations.json'), 'utf8'))));
+const rasterPath = /^\/assets\/(?:images|img)\/[a-z0-9._/-]+\.(?:webp|png|jpe?g|avif|gif)$/i;
+for (const [original, english] of rasterImages) {
+  if (!rasterPath.test(original) || typeof english !== 'string' || !rasterPath.test(english)) {
+    throw new Error('Invalid raster image localization: ' + original);
+  }
+}
+const englishRasterImages = new Set(rasterImages.values());
 const catalogueDir = path.join(root, 'content/english-ui');
 const diagramByUrl = new Map();
 for (const filename of fs.readdirSync(catalogueDir).filter(name => /^illustration-labels-\d+\.json$/.test(name))) {
@@ -31,7 +42,41 @@ export function englishIllustrationUrl(value) {
   const prefix = 'https://j-connect-global.com';
   const relative = value.startsWith(prefix + '/') ? value.slice(prefix.length) : value;
   const pathname = relative.split(/[?#]/, 1)[0];
+  const raster = rasterImages.get(pathname);
+  if (raster) return (relative === value ? '' : prefix) + raster + relative.slice(pathname.length);
   return sources.has(pathname) ? value.replace(/\/assets\/(images|img)\//, '/assets/$1/en/') : value;
+}
+
+function mapSrcsetUrls(value, transform) {
+  // Preserve candidate boundaries and all formatting. Commas inside a URL
+  // belong to its data/query suffix; only trailing commas delimit bare URLs.
+  const space = /[\t\n\f\r ]/;
+  let result = '', cursor = 0;
+  while (cursor < value.length) {
+    let start = cursor;
+    while (cursor < value.length && (space.test(value[cursor]) || value[cursor] === ',')) cursor++;
+    result += value.slice(start, cursor);
+    start = cursor;
+    while (cursor < value.length && !space.test(value[cursor])) cursor++;
+    let end = cursor;
+    while (end > start && value[end - 1] === ',') end--;
+    result += transform(value.slice(start, end)) + value.slice(end, cursor);
+    if (end < cursor) continue;
+    start = cursor;
+    let parentheses = 0;
+    while (cursor < value.length) {
+      const character = value[cursor++];
+      if (character === '(') parentheses++;
+      else if (character === ')') parentheses = Math.max(0, parentheses - 1);
+      else if (character === ',' && !parentheses) break;
+    }
+    result += value.slice(start, cursor);
+  }
+  return result;
+}
+
+export function englishIllustrationSrcset(value) {
+  return mapSrcsetUrls(value, englishIllustrationUrl);
 }
 
 function mapLabel(text) {
@@ -93,14 +138,24 @@ export function buildEnglishIllustrations() {
 
 export function checkEnglishIllustrations(siteDir) {
   const found = new Set();
+  const foundRaster = new Set();
+  function collect(value) {
+    const prefix = 'https://j-connect-global.com';
+    const relative = value.startsWith(prefix + '/') ? value.slice(prefix.length) : value;
+    const url = relative.split(/[?#]/, 1)[0];
+    if (/^\/assets\/(?:images|img)\/[^\s]+\.svg$/.test(url)) found.add(url);
+    else if (rasterImages.has(url) || englishRasterImages.has(url)) foundRaster.add(url);
+    return value;
+  }
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) walk(file);
       else if (file.endsWith('.html')) {
         const html = fs.readFileSync(file, 'utf8');
-        for (const [, value] of html.matchAll(/\b(?:src|srcset|href)="([^"]+)"/g)) {
-          for (const [, url] of value.matchAll(/(?:^|,\s*)(?:https:\/\/j-connect-global\.com)?(\/assets\/(?:images|img)\/[^"?#,\s]+\.svg)(?=$|[,\s?#])/g)) found.add(url);
+        for (const [, attribute, value] of html.matchAll(/\b(src|srcset|href)="([^"]+)"/g)) {
+          if (attribute === 'srcset') mapSrcsetUrls(value, collect);
+          else collect(value);
         }
       }
     }
@@ -116,4 +171,10 @@ export function checkEnglishIllustrations(siteDir) {
   }
   console.log(`English SVG illustration coverage: ${found.size - untranslated.length}/${found.size}`);
   if (untranslated.length) throw new Error('Untranslated illustrations:\n' + untranslated.sort().join('\n'));
+  const untranslatedRaster = [...foundRaster].filter(url => rasterImages.has(url));
+  if (untranslatedRaster.length) throw new Error('Untranslated raster illustrations:\n' + untranslatedRaster.sort().join('\n'));
+  for (const url of foundRaster) {
+    if (!fs.existsSync(path.join(siteDir, url))) throw new Error('Missing English raster illustration: ' + url);
+  }
+  console.log(`English raster illustration coverage: ${foundRaster.size}/${foundRaster.size}`);
 }

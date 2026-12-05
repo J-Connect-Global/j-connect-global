@@ -1,0 +1,349 @@
+{
+  "city": "neuss",
+  "language": "en",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 6.6394879,
+    "south": 51.1919336,
+    "east": 6.7226806,
+    "north": 51.22347
+  },
+  "uniform_scale_px_per_mercator_m": 0.14901248451906612,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "OSM map API, losslessly merged bbox tiles",
+    "urls": [
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.6394879,51.1919336,6.68108425,51.207701799999995",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.6394879,51.207701799999995,6.68108425,51.22347",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.68108425,51.1919336,6.701882425,51.1998177",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.68108425,51.1998177,6.701882425,51.207701799999995",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.701882425,51.1919336,6.7226806,51.1998177",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.701882425,51.1998177,6.7226806,51.207701799999995",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=6.68108425,51.207701799999995,6.7226806,51.22347",
+      "https://api.openstreetmap.org/api/0.6/relation/1138532/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/4041132/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/13897550/full.json"
+    ],
+    "query": null,
+    "retrieved_at": "2026-12-05T21:57:35.790042+00:00",
+    "element_count": 209933,
+    "derived_feature_count": 26405,
+    "derived_sha256": "153e217fd96794d9cdd21fe43a5a81c610fb85173dd5ded5ca361b456faaf372"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "neuss-1",
+      "lat": 51.1991611,
+      "lon": 6.6925194,
+      "x": 909.686198428459,
+      "y": 798.6850570675515
+    },
+    {
+      "number": 2,
+      "id": "neuss-2",
+      "lat": 51.2001129,
+      "lon": 6.6902299,
+      "x": 871.7079863978358,
+      "y": 773.4883890959705
+    },
+    {
+      "number": 3,
+      "id": "neuss-3",
+      "lat": 51.19888,
+      "lon": 6.69406,
+      "x": 935.241661828485,
+      "y": 806.1264193173452
+    },
+    {
+      "number": 4,
+      "id": "neuss-4",
+      "lat": 51.21726,
+      "lon": 6.66303,
+      "x": 420.51621115793375,
+      "y": 319.4700183776404
+    },
+    {
+      "number": 5,
+      "id": "neuss-5",
+      "lat": 51.1974153,
+      "lon": 6.6993397,
+      "x": 1022.8212932144196,
+      "y": 844.8996558025796
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 640.8117753247282,
+      "y": 821.2372266807852,
+      "w": 234,
+      "h": 75,
+      "cost": 29.39687317342549,
+      "title_text": "Münsterplatz",
+      "place_text": "Münsterplatz",
+      "title_lines": [
+        "Münsterplatz"
+      ],
+      "place_lines": [
+        "Münsterplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Münsterplatz",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 149.77999877929688,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 176,
+          "baseline_y": 849.2372266807852
+        },
+        {
+          "kind": "place",
+          "text": "Münsterplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 93.37999725341797,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 877.2372266807852
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 602.8335632941049,
+      "y": 675.9362194827369,
+      "w": 234,
+      "h": 75,
+      "cost": 29.396873173425504,
+      "title_text": "Am Konvent",
+      "place_text": "Am Konvent",
+      "title_lines": [
+        "Am Konvent"
+      ],
+      "place_lines": [
+        "Am Konvent"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Am Konvent",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 136.92999267578125,
+          "ascent": 17,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 703.9362194827369
+        },
+        {
+          "kind": "place",
+          "text": "Am Konvent",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 85.91000366210938,
+          "ascent": 10,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 731.9362194827369
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 1023.0234077590052,
+      "y": 690.8446733868249,
+      "w": 319.8399963378906,
+      "h": 75,
+      "cost": 46.73285129937307,
+      "title_text": "Freithof (ended 29 Nov)",
+      "place_text": "Freithof",
+      "title_lines": [
+        "Freithof (ended 29 Nov)"
+      ],
+      "place_lines": [
+        "Freithof"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Freithof (ended 29 Nov)",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 261.8399963378906,
+          "ascent": 19,
+          "descent": 5,
+          "max_width": 261.8399963378906,
+          "baseline_y": 718.8446733868249
+        },
+        {
+          "kind": "place",
+          "text": "Freithof",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 54.93000030517578,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 261.8399963378906,
+          "baseline_y": 746.8446733868249
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 1078.783233991545,
+      "y": 840.8615965797052,
+      "w": 307.8300018310547,
+      "h": 100,
+      "cost": 38.67312908465079,
+      "title_text": "Rennbahn Christmas · Wetthalle",
+      "place_text": "Rennbahn-Weihnacht · Wetthalle",
+      "title_lines": [
+        "Rennbahn Christmas ·",
+        "Wetthalle"
+      ],
+      "place_lines": [
+        "Rennbahn-Weihnacht · Wetthalle"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Rennbahn Christmas ·",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 249.8300018310547,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 249.8300018310547,
+          "baseline_y": 868.8615965797052
+        },
+        {
+          "kind": "title",
+          "text": "Wetthalle",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 107.94999694824219,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 249.8300018310547,
+          "baseline_y": 893.8615965797052
+        },
+        {
+          "kind": "place",
+          "text": "Rennbahn-Weihnacht · Wetthalle",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 230.80999755859375,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 249.8300018310547,
+          "baseline_y": 921.8615965797052
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 430.51621115793375,
+      "y": 382.9700183776404,
+      "w": 317.92999267578125,
+      "h": 93,
+      "cost": 36.290950767289274,
+      "title_text": "Further Nikolausmarkt",
+      "place_text": "Further Nikolausmarkt · Neusser Weyhe",
+      "title_lines": [
+        "Further Nikolausmarkt"
+      ],
+      "place_lines": [
+        "Further Nikolausmarkt · Neusser",
+        "Weyhe"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Further Nikolausmarkt",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 259.92999267578125,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 259.92999267578125,
+          "baseline_y": 410.9700183776404
+        },
+        {
+          "kind": "place",
+          "text": "Further Nikolausmarkt · Neusser",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 229.6199951171875,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 259.92999267578125,
+          "baseline_y": 438.9700183776404
+        },
+        {
+          "kind": "place",
+          "text": "Weyhe",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 47.189998626708984,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 259.92999267578125,
+          "baseline_y": 456.9700183776404
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/neuss-christmas-map-2026-en.webp",
+    "sha256": "16f248e93652d116f45397b0f80706954c649520b8f2be7626ea47026b876331",
+    "bytes": 432128,
+    "width": 1440,
+    "height": 1100
+  }
+}

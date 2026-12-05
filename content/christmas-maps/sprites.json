@@ -1,0 +1,906 @@
+{
+  "license": "AI-generated original illustrations / J-Connect",
+  "grid": {
+    "columns": 4,
+    "rows": 3
+  },
+  "sprites": {
+    "duesseldorf-rathaus": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 19,
+        "top": 2,
+        "width": 341,
+        "height": 318
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "duesseldorf-schlossturm": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 418,
+        "top": 2,
+        "width": 276,
+        "height": 318
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "ferris-wheel": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 735,
+        "top": 34,
+        "width": 286,
+        "height": 286
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "historic-houses": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 1080,
+        "top": 108,
+        "width": 350,
+        "height": 212
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "market-huts": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 6,
+        "top": 404,
+        "width": 354,
+        "height": 236
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "christmas-tree": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 404,
+        "top": 356,
+        "width": 305,
+        "height": 284
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "carousel": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 734,
+        "top": 368,
+        "width": 289,
+        "height": 272
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "ice-rink": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 1080,
+        "top": 385,
+        "width": 357,
+        "height": 255
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "duesseldorf-koebogen": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 9,
+        "top": 687,
+        "width": 351,
+        "height": 242
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "duesseldorf-koebogen-two": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 402,
+        "top": 690,
+        "width": 318,
+        "height": 239
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "winter-village": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 747,
+        "top": 706,
+        "width": 333,
+        "height": 224
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "snow-pines": {
+      "atlas": "assets/images/events/christmas-map-art/winter-duesseldorf-atlas-2026.webp",
+      "crop": {
+        "left": 1168,
+        "top": 670,
+        "width": 263,
+        "height": 266
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "aachen-rathaus": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 14,
+        "top": 7,
+        "width": 334,
+        "height": 302
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "aachen-dom": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 365,
+        "top": 0,
+        "width": 344,
+        "height": 303
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "aachen-elisenbrunnen": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 722,
+        "top": 119,
+        "width": 355,
+        "height": 173
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "neuss-quirinus": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 1098,
+        "top": 2,
+        "width": 342,
+        "height": 302
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "neuss-obertor": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 11,
+        "top": 320,
+        "width": 339,
+        "height": 302
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "neuss-josef": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 389,
+        "top": 320,
+        "width": 311,
+        "height": 299
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "frankfurt-roemer": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 721,
+        "top": 336,
+        "width": 355,
+        "height": 283
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "frankfurt-paulskirche": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 1108,
+        "top": 320,
+        "width": 318,
+        "height": 303
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "frankfurt-hauptwache": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 21,
+        "top": 640,
+        "width": 326,
+        "height": 314
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "nuremberg-frauenkirche": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 373,
+        "top": 640,
+        "width": 323,
+        "height": 315
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "nuremberg-sebald": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 731,
+        "top": 640,
+        "width": 316,
+        "height": 315
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "nuremberg-rathaus": {
+      "atlas": "assets/images/events/christmas-map-art/winter-west-atlas-2026.webp",
+      "crop": {
+        "left": 1080,
+        "top": 640,
+        "width": 360,
+        "height": 312
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "dresden-frauenkirche": {
+      "path": "assets/images/events/christmas-map-art/dresden-frauenkirche-2026.webp",
+      "anchor": "bottom-center"
+    },
+    "dresden-semperoper": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 368,
+        "top": 45,
+        "width": 350,
+        "height": 263
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "dresden-pyramid": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 763,
+        "top": 14,
+        "width": 272,
+        "height": 306
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "stuttgart-neues-schloss": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 1080,
+        "top": 100,
+        "width": 360,
+        "height": 190
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "stuttgart-altes-schloss": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 23,
+        "top": 360,
+        "width": 337,
+        "height": 265
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "stuttgart-stiftskirche": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 395,
+        "top": 321,
+        "width": 300,
+        "height": 314
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "munich-rathaus": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 731,
+        "top": 320,
+        "width": 339,
+        "height": 316
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "munich-frauenkirche": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 1107,
+        "top": 322,
+        "width": 320,
+        "height": 313
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "munich-residenz": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 0,
+        "top": 728,
+        "width": 360,
+        "height": 207
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "cologne-dom": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 379,
+        "top": 640,
+        "width": 328,
+        "height": 312
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "cologne-chocolate-museum": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 720,
+        "top": 738,
+        "width": 355,
+        "height": 195
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "cologne-hahnentor": {
+      "atlas": "assets/images/events/christmas-map-art/winter-south-atlas-2026.webp",
+      "crop": {
+        "left": 1095,
+        "top": 652,
+        "width": 326,
+        "height": 297
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "berlin-konzerthaus": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 4,
+        "top": 31,
+        "width": 356,
+        "height": 276
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "berlin-charlottenburg": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 363,
+        "top": 12,
+        "width": 357,
+        "height": 287
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "berlin-rotes-rathaus": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 730,
+        "top": 0,
+        "width": 350,
+        "height": 307
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "berlin-memorial-church": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 1098,
+        "top": 12,
+        "width": 323,
+        "height": 293
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 0,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "berlin-kulturbrauerei": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 2,
+        "top": 328,
+        "width": 358,
+        "height": 285
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "berlin-tv-tower": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 454,
+        "top": 320,
+        "width": 179,
+        "height": 300
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "hamburg-rathaus": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 720,
+        "top": 320,
+        "width": 360,
+        "height": 300
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "hamburg-petri": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 1142,
+        "top": 320,
+        "width": 267,
+        "height": 301
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 320,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "hamburg-michel": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 25,
+        "top": 640,
+        "width": 329,
+        "height": 310
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 0,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "hamburg-jungfernstieg": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 361,
+        "top": 730,
+        "width": 359,
+        "height": 213
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 360,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "hamburg-elbphilharmonie": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 721,
+        "top": 646,
+        "width": 344,
+        "height": 294
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 720,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    },
+    "hamburg-speicherstadt": {
+      "atlas": "assets/images/events/christmas-map-art/winter-north-atlas-2026.webp",
+      "crop": {
+        "left": 1080,
+        "top": 680,
+        "width": 354,
+        "height": 259
+      },
+      "anchor": "bottom-center",
+      "original_cell": {
+        "left": 1080,
+        "top": 640,
+        "width": 360,
+        "height": 320
+      },
+      "atlas_width": 1440,
+      "atlas_height": 960,
+      "normalization": "Dominant connected alpha component and adjacent substantial components; 5px padding"
+    }
+  }
+}

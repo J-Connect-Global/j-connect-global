@@ -22,7 +22,7 @@ tags: ["クリスマスマーケット", "デュッセルドルフ", "2026年11�
 published: true
 status: "published"
 source_type: "manual"
-updated_at: "2026-11-30"
+updated_at: "2026-12-05"
 last_verified: "2026-11-25"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
@@ -39,6 +39,25 @@ image_credit: "J-Connect"
 **2026年の要点**：期間は11月19日（木）〜12月30日（水）。営業時間は日曜〜木曜が11:00〜20:00、金曜・土曜が11:00〜21:00です。11月22日（日）と12月25日（金）は休業、12月24日は15:00まで、12月26日は14:00からです。詳しくは[日程・営業時間の表](#2026年の日程-営業時間-アクセス)を見てください。
 
 最寄り駅は Heinrich-Heine-Allee（ハインリヒ・ハイネ・アレー）。市庁舎前から旧市街、川沿い、ケーニヒスアレー方面へ徒歩で回れます。日程と通常営業時間は[観光局の公式FAQ](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf/faq)と公式案内で2026年11月25日に再確認しました。個別会場・出店者の時間は当日の案内も確認してください。
+
+## 会場マップと番号一覧
+
+2026年は主催者の6つのテーマ区分で整理しています。ライン川沿いから旧市街、東側のシャドー通り・ケーボーゲン、ケーニヒスアレーへと位置関係を確認できます。同じ番号が2か所にある場合は、一つのマーケットが複数の広場・通りに広がることを示します。
+
+![デュッセルドルフのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/duesseldorf-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | ロンカリの川沿いマーケット | Rheinuferpromenade: Burgplatz–Alter Hafen | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.226923,6.771376) |
+| 2 | 旧市街マーケット | Marktplatz + Flinger Straße | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.225808,6.772028) |
+| 3 | メルヘンマーケット | Schadowplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.22633,6.78037) |
+| 4 | ケーボーゲンのマーケット | Kö-Bogen, Jan-Wellem-Platz + Gustaf-Gründgens-Platz | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.2276,6.7834) |
+| 5 | シャドー通りマーケット | Schadowstraße | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.22664,6.7835) |
+| 6 | ウィンター・ヴィレッジ | Königsallee: Corneliusplatz–Girardetbrücke | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.22528,6.77929) |
+
+会場の位置・2026年の区分は[公式会場案内](https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## クリスマスの「当日」までを楽しむ文化
 

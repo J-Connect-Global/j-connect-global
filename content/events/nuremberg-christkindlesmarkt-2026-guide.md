@@ -26,7 +26,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-11-25"
+updated_at: "2026-12-05"
 last_verified: "2026-10-30"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
@@ -39,6 +39,24 @@ image_credit: "J-Connect"
 # ニュルンベルクのクリスマスマーケット2026｜クリストキントの言葉で始まる、旧市街の4週間
 
 バイエルン州ニュルンベルクの「クリストキンドレスマルクト」は、ドイツで最もよく知られたクリスマスマーケットの一つです。2026年は11月27日から12月24日まで、旧市街の中央広場で開かれます。NRW州から週末旅行で訪れたい人や、ドイツのクリスマスの伝統を深く知りたい人に向け、開幕の儀式、市の歴史、名物の味わい方と2026年の開催情報を紹介します。
+
+## 会場マップと番号一覧
+
+中央広場のメイン会場、北側の姉妹都市・地域産品の市、東側のハンス・ザックス広場にある子ども向け会場を区別して表示しています。フォイヤーツァンゲンボウレの会場は、中央広場の南西にあるフライシュ橋付近のペグニッツ川沿いです。
+
+![ニュルンベルクのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | 中央広場・メイン会場 | Hauptmarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.45369,11.07735) |
+| 2 | 子どものクリスマス市 | Hans-Sachs-Platz | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.45361,11.08006) |
+| 3 | 姉妹都市のマーケット | Rathausplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.45466,11.07741) |
+| 4 | 地域産品マーケット | Original Regional · St. Sebald | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.4552303,11.0770971) |
+| 5 | フォイヤーツァンゲンボウレ | Feuerzangenbowle · Fleischbrücke | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.4530101,11.0763508) |
+
+会場の位置・2026年の区分は[公式会場案内](https://tourismus.nuernberg.de/erleben/christkindlesmarkt/)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## 「クリストキント」とは誰か
 

@@ -1772,6 +1772,137 @@
         "/assets/images/events/christmas-market-hamburg-square.webp",
         "/assets/images/events/christmas-market-hamburg-square-480w.webp"
       ]
+    },
+    {
+      "source_name": "KölnTourismus / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-koelner-dom",
+      "author": "KölnTourismus GmbH, Dieter Jacobi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "16:9トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/cologne-christmas-markets-real-20261205.webp",
+        "/assets/img/events/cologne-christmas-markets-real-20261205-768w.webp",
+        "/assets/img/events/cologne-christmas-markets-real-20261205-480w.webp",
+        "/assets/img/events/cologne-christmas-markets-real-20261205-og.jpg"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/weihnachtsmarkt-am-koelner-dom",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-dom-real-20261205.webp",
+        "/assets/images/events/cologne-dom-real-20261205-768w.webp",
+        "/assets/images/events/cologne-dom-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-alter-markt-real-20261205.webp",
+        "/assets/images/events/cologne-alter-markt-real-20261205-768w.webp",
+        "/assets/images/events/cologne-alter-markt-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-heumarkt-real-20261205.webp",
+        "/assets/images/events/cologne-heumarkt-real-20261205-768w.webp",
+        "/assets/images/events/cologne-heumarkt-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-harbour-real-20261205.webp",
+        "/assets/images/events/cologne-harbour-real-20261205-768w.webp",
+        "/assets/images/events/cologne-harbour-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/nikolausdorf",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-nikolausdorf-real-20261205.webp",
+        "/assets/images/events/cologne-nikolausdorf-real-20261205-768w.webp",
+        "/assets/images/events/cologne-nikolausdorf-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-stadtgarten-koeln",
+      "author": "KölnTourismus GmbH, Dieter Jacobi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-stadtgarten-real-20261205.webp",
+        "/assets/images/events/cologne-stadtgarten-real-20261205-768w.webp",
+        "/assets/images/events/cologne-stadtgarten-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "MVP Weihnachtsmarkt GmbH / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/183483/40000293",
+      "author": "© MVP Weihnachtsmarkt GmbH, Foto: Jannik Czauderna, Visual Excellence",
+      "license": "主催者プレス写真（編集記事への無償利用）",
+      "license_url": "https://www.presseportal.de/api/image_info.htx?id=75bf7e7f-848d-4beb-a70c-241f6c8092c9&story_id=40000293&render=html",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/cologne-mediapark-real-20261205.webp",
+        "/assets/images/events/cologne-mediapark-real-20261205-768w.webp",
+        "/assets/images/events/cologne-mediapark-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-heavenue-cologne",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-heavenue-real-20261205.webp",
+        "/assets/images/events/cologne-heavenue-real-20261205-768w.webp",
+        "/assets/images/events/cologne-heavenue-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Weihnachtszeit, Winterzeit (40)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtszeit,_Winterzeit_(40).jpg",
+      "author": "Pavel Eremeev (Eremeev), © upashi.livejournal.com",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-engel-real-20261205.webp",
+        "/assets/images/events/cologne-engel-real-20261205-768w.webp",
+        "/assets/images/events/cologne-engel-real-20261205-480w.webp"
+      ]
     }
   ]
 }

@@ -64,7 +64,7 @@ jobs:
         shell: bash
         run: |
           git add -u
-          git diff --cached --check
+          git diff --cached --check origin/main
           git diff --name-only origin/main
           unexpected="$(git diff --name-only origin/main | grep -v -E '^(.github/workflows/dresden-build-sync-20261205.yml|content/events/dresden-striezelmarkt-2026-guide.md|content/english/events/dresden-striezelmarkt-2026-guide.json|content/registry/events.json|docs/content-reviews/2026-12-04-dresden-stollen.md|germany/(ja|en)/events/dresden-striezelmarkt-2026-guide/index.html|sitemap.xml)$' || true)"
           test -z "$unexpected" || { echo "Unrelated diff detected: $unexpected"; exit 1; }

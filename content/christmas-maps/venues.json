@@ -1,0 +1,3251 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-05",
+  "timezone": "Europe/Berlin",
+  "method": "Official 2026 venue/address sources and actual OSM objects checked separately. Audited anchors are projected without visual adjustment. Buildings and decorative stalls are illustrative, not entrances or measured footprints.",
+  "collected_source_row_count": 54,
+  "original_numbered_count": 52,
+  "scope": {
+    "individual_city_guides": 11,
+    "ledger_city_count": 10,
+    "cologne_handled_separately": false,
+    "cologne_slug": "cologne-christmas-markets-2026-guide",
+    "cologne_venue_count": 9
+  },
+  "cities": [
+    {
+      "city": "duesseldorf",
+      "article_slug": "christmas-markets-duesseldorf",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/christmas-markets-duesseldorf/",
+      "official_sources": [
+        "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026",
+        "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/",
+        "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+        "https://thewintervillage-dus.de/besucherinfo/"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "ロンカリの川沿いマーケット",
+          "name_de": "Roncalli’s Weihnachtspromenade",
+          "latitude": 51.226923,
+          "longitude": 6.771376,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（Wikidata Burgplatz）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.226923&mlon=6.771376#map=18/51.226923/6.771376",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/7360802"
+          ],
+          "notes": [
+            "Burgplatz point is the northern anchor of a riverside market; extent continues south to Alter Hafen."
+          ],
+          "venue_area": "Rheinuferpromenade: Burgplatz–Alter Hafen",
+          "season_start": "2026-11-19",
+          "season_end": "2026-12-30",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026",
+            "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/",
+            "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+            "https://thewintervillage-dus.de/besucherinfo/"
+          ],
+          "id": "duesseldorf-1",
+          "name_en": "Roncalli’s riverside market",
+          "lat": 51.226923,
+          "lon": 6.771376,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/7360802",
+            "feature_name": "Burgplatz",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained point lies within Burgplatz pedestrian area, the northern anchor of the official Roncalli riverside extent."
+          },
+          "short_ja": "ロンカリ川沿い"
+        },
+        {
+          "number": 2,
+          "name_ja": "旧市街マーケット",
+          "name_de": "Altstadt-Markt",
+          "latitude": 51.225808,
+          "longitude": 6.772028,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（Wikidata Marktplatz）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.225808&mlon=6.772028#map=18/51.225808/6.772028",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/1978678"
+          ],
+          "notes": [
+            "2026 organizer merges old Handwerker-Markt / Marktplatz and Flinger Straße under Altstadt-Markt."
+          ],
+          "venue_area": "Marktplatz + Flinger Straße",
+          "secondary_anchors": [
+            {
+              "number": null,
+              "name_ja": "旧市街マーケット",
+              "name_de": "Flinger Straße",
+              "latitude": 51.2253208,
+              "longitude": 6.7745501,
+              "coordinate_status": "osm_street_geometry_representative_point",
+              "coordinate_role": "secondary_area_anchor",
+              "baseline_anchor_source": "通りの代表地点 Flinger Straße 36（OSM/Mapcarta）",
+              "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.22543&mlon=6.77451#map=18/51.22543/6.77451",
+              "coordinate_sources": [
+                "https://www.openstreetmap.org/way/32011205"
+              ],
+              "notes": [],
+              "lat": 51.2253208,
+              "lon": 6.7745501,
+              "coordinate_review": {
+                "checked_on": "2026-12-05",
+                "osm_feature": "way/32011205",
+                "feature_name": "Flinger Straße",
+                "method": "nearest_point_on_osm_pedestrian_way",
+                "baseline_lon_lat": [
+                  6.77451,
+                  51.22543
+                ],
+                "baseline_distance_to_feature_m": 12.5,
+                "movement_m": 12.5,
+                "changed": true,
+                "explanation": "The baseline was inside Haus zum Kurfürsten, Flinger Straße 36 (OSM way 45685166), 12.5m north of the pedestrian path. Projected onto the actual Flinger Straße pedestrian way as a representative secondary market-area point, not an entrance."
+              }
+            }
+          ],
+          "season_start": "2026-11-19",
+          "season_end": "2026-12-30",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026",
+            "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/",
+            "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+            "https://thewintervillage-dus.de/besucherinfo/"
+          ],
+          "id": "duesseldorf-2",
+          "name_en": "Old Town market",
+          "lat": 51.225808,
+          "lon": 6.772028,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/1978678",
+            "feature_name": "Marktplatz",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained representative point lies within Marktplatz pedestrian area. Market also includes Flinger Straße."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "メルヘンマーケット",
+          "name_de": "Märchen-Markt",
+          "latitude": 51.22633,
+          "longitude": 6.78037,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（OSM/Mapcarta）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.22633&mlon=6.78037#map=18/51.22633/6.78037",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/142783051"
+          ],
+          "notes": [],
+          "venue_area": "Schadowplatz",
+          "season_start": "2026-11-19",
+          "season_end": "2026-12-30",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026",
+            "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/",
+            "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+            "https://thewintervillage-dus.de/besucherinfo/"
+          ],
+          "id": "duesseldorf-3",
+          "name_en": "Fairy-tale market",
+          "lat": 51.22633,
+          "lon": 6.78037,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/142783051",
+            "feature_name": "Schadowplatz",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained point lies inside Schadowplatz pedestrian square."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "ケーボーゲンのマーケット",
+          "name_de": "Kö-Bogen-Markt",
+          "latitude": 51.2276,
+          "longitude": 6.7834,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（OSM/Mapcarta）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.2276&mlon=6.7834#map=18/51.2276/6.7834",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/143672616"
+          ],
+          "notes": [
+            "Single representative point at Gustaf-Gründgens-Platz does not describe the whole Kö-Bogen market. Add Jan-Wellem-Platz from OSM as secondary anchor if showing extent."
+          ],
+          "venue_area": "Kö-Bogen, Jan-Wellem-Platz + Gustaf-Gründgens-Platz",
+          "season_start": "2026-11-19",
+          "season_end": "2026-12-30",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026",
+            "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/",
+            "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+            "https://thewintervillage-dus.de/besucherinfo/"
+          ],
+          "id": "duesseldorf-4",
+          "name_en": "Kö-Bogen market",
+          "lat": 51.2276,
+          "lon": 6.7834,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/143672616",
+            "feature_name": "Gustaf-Gründgens-Platz",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained point lies inside Gustaf-Gründgens-Platz pedestrian square. Official event includes Jan-Wellem-Platz too."
+          },
+          "secondary_anchors": [
+            {
+              "name_de": "Jan-Wellem-Platz",
+              "name_ja": "ヤン・ヴェレム広場",
+              "name_en": "Jan-Wellem-Platz",
+              "latitude": 51.2274851,
+              "longitude": 6.7814212,
+              "lat": 51.2274851,
+              "lon": 6.7814212,
+              "coordinate_status": "osm_polygon_centroid",
+              "coordinate_role": "secondary_area_anchor",
+              "coordinate_sources": [
+                "https://www.openstreetmap.org/way/243553848"
+              ]
+            }
+          ],
+          "short_ja": "ケーボーゲン"
+        },
+        {
+          "number": 5,
+          "name_ja": "シャドー通りマーケット",
+          "name_de": "Schadow-Markt",
+          "latitude": 51.22664,
+          "longitude": 6.7835,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "通り付近の駅（OSM/Mapcarta）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.22664&mlon=6.7835#map=18/51.22664/6.7835",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/338437079"
+          ],
+          "notes": [],
+          "venue_area": "Schadowstraße",
+          "season_start": "2026-11-19",
+          "season_end": "2026-12-30",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026",
+            "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/",
+            "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+            "https://thewintervillage-dus.de/besucherinfo/"
+          ],
+          "id": "duesseldorf-5",
+          "name_en": "Schadowstraße market",
+          "lat": 51.22664,
+          "lon": 6.7835,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/338437079",
+            "feature_name": "Schadowstraße",
+            "method": "retain",
+            "baseline_lon_lat": [
+              6.7835,
+              51.22664
+            ],
+            "baseline_distance_to_feature_m": 2.9,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Baseline point is2.9m from named Schadowstraße pedestrian path; retained as market-area locator."
+          }
+        },
+        {
+          "number": 6,
+          "name_ja": "ウィンター・ヴィレッジ",
+          "name_de": "The Winter Village",
+          "latitude": 51.22528,
+          "longitude": 6.77929,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場付近（OSM/Mapcarta のタクシー乗り場）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.22528&mlon=6.77929#map=18/51.22528/6.77929",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/1092566006"
+          ],
+          "notes": [],
+          "venue_area": "Königsallee: Corneliusplatz–Girardetbrücke",
+          "season_start": "2026-11-19",
+          "season_end": "2026-12-30",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026",
+            "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/",
+            "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+            "https://thewintervillage-dus.de/besucherinfo/"
+          ],
+          "id": "duesseldorf-6",
+          "name_en": "The Winter Village",
+          "lat": 51.22528,
+          "lon": 6.77929,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/1092566006",
+            "feature_name": "Königsallee",
+            "distance_to_feature_m": 3.4,
+            "changed": false,
+            "explanation": "Retained point is 3.4m from Königsallee road, just south of Corneliusplatz and within the official north-south Winter Village corridor. It is an area locator, not an entrance."
+          }
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Altes Rathaus",
+          "sprite": "duesseldorf-rathaus",
+          "lat": 51.2261324,
+          "lon": 6.7718973,
+          "w": 180,
+          "h": 150,
+          "coordinate_source": "https://www.openstreetmap.org/way/331961681",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Schlossturm",
+          "sprite": "duesseldorf-schlossturm",
+          "lat": 51.2273939,
+          "lon": 6.7710863,
+          "w": 110,
+          "h": 145,
+          "coordinate_source": "https://www.openstreetmap.org/way/45774488",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Kö-Bogen I",
+          "sprite": "duesseldorf-koebogen",
+          "lat": 51.2269941,
+          "lon": 6.7807234,
+          "w": 190,
+          "h": 130,
+          "coordinate_source": "https://www.openstreetmap.org/relation/6817636",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Kö-Bogen II",
+          "sprite": "duesseldorf-koebogen-two",
+          "lat": 51.2270435,
+          "lon": 6.7832774,
+          "w": 185,
+          "h": 120,
+          "coordinate_source": "https://www.openstreetmap.org/way/901964447",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Rhine is west of all six markets.",
+        "Roncalli follows the east Rhine bank from Burgplatz south to Alter Hafen.",
+        "Altstadt groups Marktplatz and Flinger Straße into one theme.",
+        "Märchen-Markt is Schadowplatz, west of Schadowstraße.",
+        "Kö-Bogen includes both Jan-Wellem-Platz and Gustaf-Gründgens-Platz.",
+        "Winter Village follows Königsallee from Corneliusplatz south to Girardetbrücke; it is not solely the ice rink."
+      ],
+      "id": "duesseldorf",
+      "name_ja": "デュッセルドルフ",
+      "name_de": "Düsseldorf",
+      "name_en": "Düsseldorf",
+      "article_path": "content/events/christmas-markets-duesseldorf.md",
+      "article_path_en": "content/english/events/christmas-markets-duesseldorf.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/christmas-markets-duesseldorf/",
+      "supplemental_places": [
+        {
+          "id": "duesseldorf-wheel-of-vision",
+          "name_ja": "ブルク広場・観覧車",
+          "name_en": "Burgplatz · Ferris wheel",
+          "name_de": "Wheel of Vision",
+          "lat": 51.227027358533,
+          "lon": 6.7712849378586,
+          "sprite": "ferris-wheel",
+          "w": 88,
+          "h": 88,
+          "coordinate_sources": [
+            "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
+            "https://www.openstreetmap.org/relation/7360802"
+          ],
+          "coordinate_role": "official_attraction_point_within_named_osm_square",
+          "illustration_scale": "symbolic",
+          "coordinate_evidence": {
+            "method": "Official Visit Düsseldorf attraction geocoordinates, verified inside the closed OSM Burgplatz pedestrian polygon.",
+            "feature_name": "Burgplatz",
+            "feature_url": "https://www.openstreetmap.org/relation/7360802",
+            "point_inside": true,
+            "checked_on": "2026-12-05"
+          },
+          "event_sources": [
+            "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
+            "https://www.duesseldorf.riesenrad.info/"
+          ]
+        },
+        {
+          "id": "duesseldorf-koe-on-ice",
+          "name_ja": "コルネリウス広場・スケート",
+          "name_en": "Corneliusplatz · Ice skating",
+          "name_de": "Kö on Ice",
+          "lat": 51.225811242451,
+          "lon": 6.7789077758789,
+          "sprite": "ice-rink",
+          "w": 125,
+          "h": 90,
+          "coordinate_sources": [
+            "https://www.visitduesseldorf.de/attraktionen/eisbahn-koe-on-ice-2900b3b21a",
+            "https://www.openstreetmap.org/relation/10449798"
+          ],
+          "coordinate_role": "official_attraction_point_within_named_osm_square",
+          "illustration_scale": "symbolic",
+          "coordinate_evidence": {
+            "method": "Official Visit Düsseldorf attraction geocoordinates, verified inside the closed OSM Corneliusplatz pedestrian polygon.",
+            "feature_name": "Corneliusplatz",
+            "feature_url": "https://www.openstreetmap.org/relation/10449798",
+            "point_inside": true,
+            "checked_on": "2026-12-05"
+          },
+          "event_sources": [
+            "https://www.visitduesseldorf.de/attraktionen/eisbahn-koe-on-ice-2900b3b21a",
+            "https://www.visitduesseldorf.de/event/deg-winterwelt-koe-on-ice-c9fac27531"
+          ]
+        },
+        {
+          "id": "duesseldorf-girardetbruecke",
+          "name_ja": "ジラルデ橋",
+          "name_en": "Girardet bridge",
+          "name_de": "Girardetbrücke",
+          "lat": 51.22437263553278,
+          "lon": 6.778863701380333,
+          "coordinate_source": "https://www.openstreetmap.org/way/277447988",
+          "coordinate_role": "bridge_segment_length_midpoint",
+          "coordinate_evidence": {
+            "method": "Length-weighted midpoint of the bridge=yes Girardetbrücke road segment in the committed OSM snapshot.",
+            "feature_name": "Girardetbrücke",
+            "feature_id": "w277447988",
+            "checked_on": "2026-12-05"
+          },
+          "event_sources": [
+            "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "aachen",
+      "article_slug": "aachen-christmas-market-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/aachen-christmas-market-2026-guide/",
+      "official_sources": [
+        "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+        "https://www.aachen-tourismus.de/service/faq/"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "市庁舎前広場",
+          "name_de": "Markt",
+          "latitude": 50.7763889,
+          "longitude": 6.0836944,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "カール大帝の噴水（Wikidata Karlsbrunnen Q1733907）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.7763889&mlon=6.0836944#map=18/50.7763889/6.0836944",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/553328095"
+          ],
+          "notes": [],
+          "season_start": "2026-11-20",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://www.aachen-tourismus.de/service/faq/"
+          ],
+          "id": "aachen-1",
+          "name_en": "Town Hall square",
+          "lat": 50.7763889,
+          "lon": 6.0836944,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/553328095",
+            "feature_name": "Markt",
+            "method": "retain",
+            "baseline_lon_lat": [
+              6.0836944,
+              50.7763889
+            ],
+            "baseline_distance_to_feature_m": 9.7,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Baseline Karlsbrunnen point lies within10m of named Markt pedestrian route north of Rathaus; retained square locator."
+          }
+        },
+        {
+          "number": 2,
+          "name_ja": "カッチュホーフ",
+          "name_de": "Katschhof",
+          "latitude": 50.77543,
+          "longitude": 6.08386,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（OSM/Mapcarta）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.77543&mlon=6.08386#map=18/50.77543/6.08386",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/86973801"
+          ],
+          "notes": [],
+          "season_start": "2026-11-20",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://www.aachen-tourismus.de/service/faq/"
+          ],
+          "id": "aachen-2",
+          "name_en": "Katschhof",
+          "lat": 50.77543,
+          "lon": 6.08386,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/86973801",
+            "feature_name": "Katschhof",
+            "method": "retain",
+            "baseline_lon_lat": [
+              6.08386,
+              50.77543
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Katschhof pedestrian polygon."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "ミュンスター広場",
+          "name_de": "Münsterplatz",
+          "latitude": 50.77448,
+          "longitude": 6.08406,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（OSM/Mapcarta）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.77448&mlon=6.08406#map=18/50.77448/6.08406",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/20031677"
+          ],
+          "notes": [],
+          "season_start": "2026-11-20",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://www.aachen-tourismus.de/service/faq/"
+          ],
+          "id": "aachen-3",
+          "name_en": "Münsterplatz",
+          "lat": 50.77448,
+          "lon": 6.08406,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/20031677",
+            "feature_name": "Münsterplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              6.08406,
+              50.77448
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Münsterplatz pedestrian polygon."
+          }
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Aachener Rathaus",
+          "sprite": "aachen-rathaus",
+          "lat": 50.7761299,
+          "lon": 6.0837021,
+          "w": 205,
+          "h": 155,
+          "coordinate_source": "https://www.openstreetmap.org/way/8068434",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Aachener Dom",
+          "sprite": "aachen-dom",
+          "lat": 50.7747445,
+          "lon": 6.0839568,
+          "w": 195,
+          "h": 190,
+          "coordinate_source": "https://www.openstreetmap.org/way/20470246",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Elisenbrunnen",
+          "sprite": "aachen-elisenbrunnen",
+          "lat": 50.7741491,
+          "lon": 6.0868959,
+          "w": 190,
+          "h": 100,
+          "coordinate_source": "https://www.openstreetmap.org/way/80716477",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Markt is north of Rathaus.",
+        "Katschhof is between Rathaus and cathedral.",
+        "Münsterplatz is south of the cathedral."
+      ],
+      "id": "aachen",
+      "name_ja": "アーヘン",
+      "name_de": "Aachen",
+      "name_en": "Aachen",
+      "article_path": "content/events/aachen-christmas-market-2026-guide.md",
+      "article_path_en": "content/english/events/aachen-christmas-market-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/aachen-christmas-market-2026-guide/"
+    },
+    {
+      "city": "neuss",
+      "article_slug": "neuss-christmas-markets-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/neuss-christmas-markets-2026-guide/",
+      "official_sources": [
+        "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026",
+        "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss",
+        "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/veranstaltungen/2026/rennbahn-weihnacht/"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "ミュンスター広場",
+          "name_de": "Münsterplatz",
+          "latitude": 51.1991611,
+          "longitude": 6.6925194,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場の代表位置（Wikimedia Commons）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.1991611&mlon=6.6925194#map=18/51.1991611/6.6925194",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/672520229"
+          ],
+          "notes": [],
+          "season_start": "2026-11-18",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026"
+          ],
+          "id": "neuss-1",
+          "name_en": "Münsterplatz",
+          "lat": 51.1991611,
+          "lon": 6.6925194,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/672520229",
+            "feature_name": "Münsterplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              6.6925194,
+              51.1991611
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Münsterplatz pedestrian square."
+          }
+        },
+        {
+          "number": 2,
+          "name_ja": "アム・コンヴェント",
+          "name_de": "Am Konvent",
+          "latitude": 51.2001129,
+          "longitude": 6.6902299,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "市イベント案内の代表地点",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.2001129&mlon=6.6902299#map=18/51.2001129/6.6902299",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/28588754"
+          ],
+          "notes": [],
+          "season_start": "2026-11-14",
+          "season_end": "2027-01-06",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026"
+          ],
+          "id": "neuss-2",
+          "name_en": "Am Konvent",
+          "lat": 51.2001129,
+          "lon": 6.6902299,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/28588754",
+            "feature_name": "Am Konvent",
+            "method": "retain",
+            "baseline_lon_lat": [
+              6.6902299,
+              51.2001129
+            ],
+            "baseline_distance_to_feature_m": 0.6,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Within1m of Am Konvent pedestrian way."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "フライトホーフ（11月29日終了）",
+          "name_de": "Freithof",
+          "latitude": 51.19888,
+          "longitude": 6.69406,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（Wikidata）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.19888&mlon=6.69406#map=18/51.19888/6.69406",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/173829445"
+          ],
+          "notes": [
+            "Ended. Do not style as an upcoming/current market."
+          ],
+          "season_start": "2026-11-29",
+          "season_end": "2026-11-29",
+          "season_status_on_checked_date": "ended",
+          "event_sources": [
+            "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026"
+          ],
+          "id": "neuss-3",
+          "name_en": "Freithof (ended 29 Nov)",
+          "lat": 51.19888,
+          "lon": 6.69406,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/173829445",
+            "feature_name": "Freithof",
+            "method": "retain",
+            "baseline_lon_lat": [
+              6.69406,
+              51.19888
+            ],
+            "baseline_distance_to_feature_m": 9.1,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Within10m of Freithof public-square polygon; ended event locator retained."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "北部・ニコラウス市",
+          "name_de": "Further Nikolausmarkt · Neusser Weyhe",
+          "latitude": 51.21726,
+          "longitude": 6.66303,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "聖ヨゼフ教会付近（Wikivoyage）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.21726&mlon=6.66303#map=18/51.21726/6.66303",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/28341083"
+          ],
+          "notes": [
+            "Municipal source updated 4 Dec 2026: Thu16–21, Fri15–21, Sat14–21, Sun11–20. Existing article has obsolete Friday/Saturday/Sunday times."
+          ],
+          "season_start": "2026-12-03",
+          "season_end": "2026-12-06",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026",
+            "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss"
+          ],
+          "id": "neuss-4",
+          "name_en": "Further Nikolausmarkt",
+          "lat": 51.21726,
+          "lon": 6.66303,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/28341083",
+            "feature_name": "Sankt Josef",
+            "method": "retain",
+            "baseline_lon_lat": [
+              6.66303,
+              51.21726
+            ],
+            "baseline_distance_to_feature_m": 13.0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Baseline is13m from Sankt Josef church and on its parish-office area, matching district official description rund um St.Josef. Do not confuse St.Josef kindergarten farther north."
+          }
+        },
+        {
+          "number": 5,
+          "name_ja": "ヴェットハレのクリスマス市",
+          "name_de": "Rennbahn-Weihnacht · Wetthalle",
+          "latitude": 51.1974153,
+          "longitude": 6.6993397,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "会場住所 Am Rennbahnpark 1（Messeninfo GPS）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.198147&mlon=6.69913846#map=18/51.198147/6.69913846",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/48173032"
+          ],
+          "notes": [],
+          "season_start": "2026-12-05",
+          "season_end": "2026-12-20",
+          "season_status_on_checked_date": "in_season_weekends_only",
+          "event_sources": [
+            "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026",
+            "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/veranstaltungen/2026/rennbahn-weihnacht/"
+          ],
+          "venue_address": "Am Rennbahnpark 1, Neuss",
+          "opening_dates": [
+            "2026-12-05",
+            "2026-12-06",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-19",
+            "2026-12-20"
+          ],
+          "id": "neuss-5",
+          "name_en": "Rennbahn Christmas · Wetthalle",
+          "lat": 51.1974153,
+          "lon": 6.6993397,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/48173032",
+            "feature_name": "Wetthalle",
+            "method": "centroid",
+            "baseline_lon_lat": [
+              6.6991385,
+              51.198147
+            ],
+            "baseline_distance_to_feature_m": 65.4,
+            "movement_m": 82.7,
+            "changed": true,
+            "explanation": "Corrected old address GPS north of venue to actual Wetthalle building locator; official market is directly at Wetthalle."
+          },
+          "short_ja": "ヴェットハレの市"
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Quirinus-Münster",
+          "sprite": "neuss-quirinus",
+          "lat": 51.1990471,
+          "lon": 6.6933427,
+          "w": 165,
+          "h": 170,
+          "coordinate_source": "https://www.openstreetmap.org/way/28562993",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Sankt Josef",
+          "sprite": "neuss-josef",
+          "lat": 51.2173217,
+          "lon": 6.6633841,
+          "w": 145,
+          "h": 155,
+          "coordinate_source": "https://www.openstreetmap.org/way/28341083",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Obertor",
+          "sprite": "neuss-obertor",
+          "lat": 51.1943775,
+          "lon": 6.6986808,
+          "w": 130,
+          "h": 120,
+          "coordinate_source": "https://www.openstreetmap.org/way/23895602",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Further Nikolausmarkt is northwest of the old town, requiring citywide scale or a labelled inset.",
+        "Wetthalle Am Rennbahnpark 1 is east of the old town, not a generic Rennbahnpark centroid.",
+        "Freithof had ended on 29 November; use ended styling and date."
+      ],
+      "id": "neuss",
+      "name_ja": "ノイス",
+      "name_de": "Neuss",
+      "name_en": "Neuss",
+      "article_path": "content/events/neuss-christmas-markets-2026-guide.md",
+      "article_path_en": "content/english/events/neuss-christmas-markets-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/neuss-christmas-markets-2026-guide/"
+    },
+    {
+      "city": "frankfurt",
+      "article_slug": "frankfurt-christmas-market-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/frankfurt-christmas-market-2026-guide/",
+      "official_sources": [
+        "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "レーマーベルク広場",
+          "name_de": "Römerberg",
+          "latitude": 50.11028,
+          "longitude": 8.6822,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（GeoNames）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.11028&mlon=8.6822#map=18/50.11028/8.6822",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/2341721"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+          ],
+          "id": "frankfurt-1",
+          "name_en": "Römerberg",
+          "lat": 50.11028,
+          "lon": 8.6822,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/2341721",
+            "feature_name": "Römerberg",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained point lies inside Römerberg pedestrian area."
+          }
+        },
+        {
+          "number": 2,
+          "name_ja": "パウルス広場",
+          "name_de": "Paulsplatz",
+          "latitude": 50.111111,
+          "longitude": 8.681389,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（Wikidata）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.111111&mlon=8.681389#map=18/50.111111/8.681389",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/236941"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+          ],
+          "id": "frankfurt-2",
+          "name_en": "Paulsplatz",
+          "lat": 50.111111,
+          "lon": 8.681389,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/236941",
+            "feature_name": "Paulsplatz",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained point lies inside Paulsplatz pedestrian area."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "ハウプトヴァッヘ",
+          "name_de": "Hauptwache",
+          "latitude": 50.11349,
+          "longitude": 8.67873,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場付近（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.11349&mlon=8.67873#map=18/50.11349/8.67873",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/27769650"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+          ],
+          "id": "frankfurt-3",
+          "name_en": "Hauptwache",
+          "lat": 50.11349,
+          "lon": 8.67873,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/27769650",
+            "feature_name": "Hauptwache",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained point identifies the Hauptwache building, around which the official Hauptwache market area is located. This is a landmark locator, not a stall or entrance."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "ロスマルクト広場",
+          "name_de": "Roßmarkt",
+          "latitude": 50.11228,
+          "longitude": 8.67669,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.11228&mlon=8.67669#map=18/50.11228/8.67669",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/5069388"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+          ],
+          "id": "frankfurt-4",
+          "name_en": "Roßmarkt",
+          "lat": 50.11228,
+          "lon": 8.67669,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/5069388",
+            "feature_name": "Roßmarkt",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained point lies inside Roßmarkt pedestrian square."
+          }
+        },
+        {
+          "number": 5,
+          "name_ja": "シュトルツェ広場",
+          "name_de": "Rosa Weihnacht · Friedrich-Stoltze-Platz",
+          "latitude": 50.11274,
+          "longitude": 8.67975,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.11274&mlon=8.67975#map=18/50.11274/8.67975",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/22757189"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+          ],
+          "id": "frankfurt-5",
+          "name_en": "Rosa Weihnacht",
+          "lat": 50.11274,
+          "lon": 8.67975,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/22757189",
+            "feature_name": "Friedrich-Stoltze-Platz",
+            "distance_to_feature_m": 0,
+            "changed": false,
+            "explanation": "Retained point lies inside Friedrich-Stoltze-Platz, official Rosa Weihnacht location."
+          }
+        },
+        {
+          "number": 6,
+          "name_ja": "マイン川沿い",
+          "name_de": "Mainkai / Fahrtor",
+          "latitude": 50.10934,
+          "longitude": 8.68191,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "Fahrtor の歩行者区域（OSM/Mapcarta）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=50.10934&mlon=8.68191#map=18/50.10934/8.68191",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/669598076"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+          ],
+          "id": "frankfurt-6",
+          "name_en": "Mainkai riverfront",
+          "lat": 50.10934,
+          "lon": 8.68191,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/669598076",
+            "feature_name": "Fahrtor",
+            "distance_to_feature_m": 1.5,
+            "changed": false,
+            "explanation": "Retained point is 1.5m from Fahrtor pedestrian polygon at Mainkai approach; representative riverfront market-area anchor."
+          }
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Haus zum Römer",
+          "sprite": "frankfurt-roemer",
+          "lat": 50.1104594,
+          "lon": 8.6815413,
+          "w": 185,
+          "h": 130,
+          "coordinate_source": "https://www.openstreetmap.org/way/72449466",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Paulskirche",
+          "sprite": "frankfurt-paulskirche",
+          "lat": 50.1111957,
+          "lon": 8.6807167,
+          "w": 150,
+          "h": 150,
+          "coordinate_source": "https://www.openstreetmap.org/way/11526375",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Hauptwache",
+          "sprite": "frankfurt-hauptwache",
+          "lat": 50.1134702,
+          "lon": 8.6787484,
+          "w": 150,
+          "h": 115,
+          "coordinate_source": "https://www.openstreetmap.org/way/27769650",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Mainkai is south of Römerberg on the north bank of the Main.",
+        "Paulsplatz is northwest of Römerberg.",
+        "Hauptwache, Roßmarkt and Friedrich-Stoltze-Platz form the northern group."
+      ],
+      "id": "frankfurt",
+      "name_ja": "フランクフルト",
+      "name_de": "Frankfurt am Main",
+      "name_en": "Frankfurt",
+      "article_path": "content/events/frankfurt-christmas-market-2026-guide.md",
+      "article_path_en": "content/english/events/frankfurt-christmas-market-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/frankfurt-christmas-market-2026-guide/"
+    },
+    {
+      "city": "stuttgart",
+      "article_slug": "stuttgart-christmas-market-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/stuttgart-christmas-market-2026-guide/",
+      "official_sources": [
+        "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf",
+        "https://www.stuttgarter-weihnachtsmarkt.de/en/general/interesting-facts/"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "マルクト広場",
+          "name_de": "Marktplatz",
+          "latitude": 48.77516,
+          "longitude": 9.17843,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.77516&mlon=9.17843#map=18/48.77516/9.17843",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/5627470"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf",
+            "https://www.stuttgarter-weihnachtsmarkt.de/en/general/interesting-facts/"
+          ],
+          "id": "stuttgart-1",
+          "name_en": "Marktplatz",
+          "lat": 48.77516,
+          "lon": 9.17843,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/5627470",
+            "feature_name": "Marktplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              9.17843,
+              48.77516
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Retained point lies inside corresponding named public-square footprint."
+          }
+        },
+        {
+          "number": 2,
+          "name_ja": "シラー広場",
+          "name_de": "Schillerplatz",
+          "latitude": 48.77715,
+          "longitude": 9.1785,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.77715&mlon=9.1785#map=18/48.77715/9.1785",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/5356638"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf",
+            "https://www.stuttgarter-weihnachtsmarkt.de/en/general/interesting-facts/"
+          ],
+          "id": "stuttgart-2",
+          "name_en": "Schillerplatz",
+          "lat": 48.77715,
+          "lon": 9.1785,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/5356638",
+            "feature_name": "Schillerplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              9.1785,
+              48.77715
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Retained point lies inside corresponding named public-square footprint."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "シュロス広場",
+          "name_de": "Schlossplatz",
+          "latitude": 48.77847,
+          "longitude": 9.17976,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.77847&mlon=9.17976#map=18/48.77847/9.17976",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/3933618"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf",
+            "https://www.stuttgarter-weihnachtsmarkt.de/en/general/interesting-facts/"
+          ],
+          "id": "stuttgart-3",
+          "name_en": "Schlossplatz",
+          "lat": 48.77847,
+          "lon": 9.17976,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/3933618",
+            "feature_name": "Schlossplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              9.17976,
+              48.77847
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Retained point lies inside corresponding named public-square footprint."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "カール広場・骨董市",
+          "name_de": "Karlsplatz",
+          "latitude": 48.77657,
+          "longitude": 9.18093,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.77657&mlon=9.18093#map=18/48.77657/9.18093",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/5576902"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf",
+            "https://www.stuttgarter-weihnachtsmarkt.de/en/general/interesting-facts/"
+          ],
+          "id": "stuttgart-4",
+          "name_en": "Karlsplatz",
+          "lat": 48.77657,
+          "lon": 9.18093,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/5576902",
+            "feature_name": "Karlsplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              9.18093,
+              48.77657
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Retained point lies inside corresponding named public-square footprint."
+          }
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Neues Schloss",
+          "sprite": "stuttgart-neues-schloss",
+          "lat": 48.7780447,
+          "lon": 9.1814389,
+          "w": 220,
+          "h": 140,
+          "coordinate_source": "https://www.openstreetmap.org/way/246115202",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Altes Schloss",
+          "sprite": "stuttgart-altes-schloss",
+          "lat": 48.7768899,
+          "lon": 9.1794399,
+          "w": 190,
+          "h": 150,
+          "coordinate_source": "https://www.openstreetmap.org/relation/22988",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Stiftskirche",
+          "sprite": "stuttgart-stiftskirche",
+          "lat": 48.7767019,
+          "lon": 9.1779102,
+          "w": 140,
+          "h": 165,
+          "coordinate_source": "https://www.openstreetmap.org/way/9727140",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Schlossplatz is north of the other three squares.",
+        "Schillerplatz is southwest of Schlossplatz.",
+        "Marktplatz is south of Schillerplatz.",
+        "Karlsplatz is east of Schillerplatz."
+      ],
+      "id": "stuttgart",
+      "name_ja": "シュトゥットガルト",
+      "name_de": "Stuttgart",
+      "name_en": "Stuttgart",
+      "article_path": "content/events/stuttgart-christmas-market-2026-guide.md",
+      "article_path_en": "content/english/events/stuttgart-christmas-market-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/stuttgart-christmas-market-2026-guide/"
+    },
+    {
+      "city": "nuremberg",
+      "article_slug": "nuremberg-christkindlesmarkt-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
+      "official_sources": [
+        "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/",
+        "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html",
+        "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258",
+        "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/veranstaltungen/60197/",
+        "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt",
+        "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "中央広場・メイン会場",
+          "name_de": "Hauptmarkt",
+          "latitude": 49.45369,
+          "longitude": 11.07735,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=49.45369&mlon=11.07735#map=18/49.45369/11.07735",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/136698909"
+          ],
+          "notes": [],
+          "season_start": "2026-11-27",
+          "season_end": "2026-12-24",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/",
+            "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html",
+            "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258",
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/veranstaltungen/60197/",
+            "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt",
+            "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf"
+          ],
+          "id": "nuremberg-1",
+          "name_en": "Main market · Hauptmarkt",
+          "lat": 49.45369,
+          "lon": 11.07735,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/136698909",
+            "feature_name": "Hauptmarkt",
+            "method": "retain",
+            "baseline_lon_lat": [
+              11.07735,
+              49.45369
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Hauptmarkt pedestrian area."
+          }
+        },
+        {
+          "number": 2,
+          "name_ja": "子どものクリスマス市",
+          "name_de": "Hans-Sachs-Platz",
+          "latitude": 49.45361,
+          "longitude": 11.08006,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場中心（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=49.45361&mlon=11.08006#map=18/49.45361/11.08006",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/26556452"
+          ],
+          "notes": [],
+          "season_start": "2026-11-27",
+          "season_end": "2026-12-30",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/",
+            "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html",
+            "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258",
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/veranstaltungen/60197/",
+            "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt",
+            "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf"
+          ],
+          "id": "nuremberg-2",
+          "name_en": "Children’s Christmas",
+          "lat": 49.45361,
+          "lon": 11.08006,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/26556452",
+            "feature_name": "Hans-Sachs-Platz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              11.08006,
+              49.45361
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Hans-Sachs-Platz pedestrian area."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "姉妹都市のマーケット",
+          "name_de": "Rathausplatz",
+          "latitude": 49.45466,
+          "longitude": 11.07741,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=49.45466&mlon=11.07741#map=18/49.45466/11.07741",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/136660399"
+          ],
+          "notes": [],
+          "season_start": "2026-11-27",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/",
+            "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html",
+            "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258",
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/veranstaltungen/60197/",
+            "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt",
+            "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf"
+          ],
+          "id": "nuremberg-3",
+          "name_en": "Sister Cities market",
+          "lat": 49.45466,
+          "lon": 11.07741,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/136660399",
+            "feature_name": "Rathausplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              11.07741,
+              49.45466
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Rathausplatz square area near Gänsemännchenbrunnen, matching official partner-city market map."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "地域産品マーケット",
+          "name_de": "Original Regional · St. Sebald",
+          "latitude": 49.4552303,
+          "longitude": 11.0770971,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "聖ゼーバルト教会の代表位置（会場付近）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=49.45528&mlon=11.07644#map=18/49.45528/11.07644",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/136660403"
+          ],
+          "notes": [],
+          "season_start": "2026-11-27",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/",
+            "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html",
+            "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258",
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/veranstaltungen/60197/",
+            "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt",
+            "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf"
+          ],
+          "id": "nuremberg-4",
+          "name_en": "Original Regional",
+          "lat": 49.4552303,
+          "lon": 11.0770971,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/136660403",
+            "feature_name": "Rathausplatz",
+            "method": "centroid",
+            "baseline_lon_lat": [
+              11.07644,
+              49.45528
+            ],
+            "baseline_distance_to_feature_m": 46.9,
+            "movement_m": 47.9,
+            "changed": true,
+            "explanation": "Moved church-centre locator to Rathausplatz pedestrian space east of St.Sebald choir, opposite Altes Rathaus, as specified by official Original Regional venue text. Representative nearby public-space anchor; no stall entrance implied."
+          }
+        },
+        {
+          "number": 5,
+          "name_ja": "フォイヤーツァンゲンボウレ",
+          "name_de": "Feuerzangenbowle · Fleischbrücke",
+          "latitude": 49.4530101,
+          "longitude": 11.0763508,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "橋の代表位置（会場付近）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=49.45291&mlon=11.07679#map=18/49.45291/11.07679",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/5998724"
+          ],
+          "notes": [],
+          "season_start": "2026-11-27",
+          "season_end": "2026-12-31",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/",
+            "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html",
+            "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258",
+            "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/veranstaltungen/60197/",
+            "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt",
+            "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf"
+          ],
+          "venue_address": "Zwischen den Fleischbänken / An der Fleischbrücke",
+          "id": "nuremberg-5",
+          "name_en": "Feuerzangenbowle",
+          "lat": 49.4530101,
+          "lon": 11.0763508,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/5998724",
+            "feature_name": "Zwischen den Fleischbänken",
+            "method": "nearest",
+            "baseline_lon_lat": [
+              11.07679,
+              49.45291
+            ],
+            "baseline_distance_to_feature_m": 33.7,
+            "movement_m": 33.7,
+            "changed": true,
+            "explanation": "Moved bridge-centre locator to adjacent named Zwischen den Fleischbänken pedestrian space on north bank; official Feuerzangenbowle venue address and2026 organizer map place event beside bridge, not on its deck."
+          },
+          "short_ja": "ホットワインの大鍋"
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Frauenkirche",
+          "sprite": "nuremberg-frauenkirche",
+          "lat": 49.454053,
+          "lon": 11.0782205,
+          "w": 170,
+          "h": 175,
+          "coordinate_source": "https://www.openstreetmap.org/way/143415043",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "St. Sebald",
+          "sprite": "nuremberg-sebald",
+          "lat": 49.455272,
+          "lon": 11.0764056,
+          "w": 185,
+          "h": 165,
+          "coordinate_source": "https://www.openstreetmap.org/way/139460727",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Partner-city market is north of Hauptmarkt at Rathausplatz / Gänsemännchenbrunnen.",
+        "Original Regional stalls stand at the east choir/niches of Sebalduskirche opposite Altes Rathaus; do not pin the church centre as a precise entrance.",
+        "Children’s market is east of Hauptmarkt at Hans-Sachs-Platz.",
+        "Feuerzangenbowle is by Fleischbrücke / Zwischen den Fleischbänken, southwest of Hauptmarkt."
+      ],
+      "id": "nuremberg",
+      "name_ja": "ニュルンベルク",
+      "name_de": "Nürnberg",
+      "name_en": "Nuremberg",
+      "article_path": "content/events/nuremberg-christkindlesmarkt-2026-guide.md",
+      "article_path_en": "content/english/events/nuremberg-christkindlesmarkt-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/nuremberg-christkindlesmarkt-2026-guide/"
+    },
+    {
+      "city": "dresden",
+      "article_slug": "dresden-striezelmarkt-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/dresden-striezelmarkt-2026-guide/",
+      "official_sources": [
+        "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "シュトリーツェルマルクト",
+          "name_de": "Striezelmarkt · Altmarkt",
+          "latitude": 51.049904,
+          "longitude": 13.738056,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（Dresden Elbland/Outdooractive）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.049904&mlon=13.738056#map=18/51.049904/13.738056",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/19111301"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2026-12-24",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
+          ],
+          "id": "dresden-1",
+          "name_en": "Striezelmarkt",
+          "lat": 51.049904,
+          "lon": 13.738056,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/19111301",
+            "feature_name": "Altmarkt",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.738056,
+              51.049904
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Altmarkt public-square polygon."
+          },
+          "short_ja": "シュトリーツェル市"
+        },
+        {
+          "number": 2,
+          "name_ja": "ノイマルクトの市",
+          "name_de": "Advent auf dem Neumarkt",
+          "latitude": 51.05128,
+          "longitude": 13.74076,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（OSM/Mapcarta）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.05128&mlon=13.74076#map=18/51.05128/13.74076",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/247571347"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2027-01-03",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
+          ],
+          "id": "dresden-2",
+          "name_en": "Advent at Neumarkt",
+          "lat": 51.05128,
+          "lon": 13.74076,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/247571347",
+            "feature_name": "Neumarkt",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.74076,
+              51.05128
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Neumarkt pedestrian square."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "中世のクリスマス市",
+          "name_de": "Adventsspektakel · Stallhof",
+          "latitude": 51.05261,
+          "longitude": 13.73893,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "中庭代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.05261&mlon=13.73893#map=18/51.05261/13.73893",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/249577973"
+          ],
+          "notes": [
+            "Season range includes changing Advent/after-Christmas programming and possible closures. Do not imply daily opening throughout."
+          ],
+          "season_start": "2026-11-25",
+          "season_end": "2027-01-06",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
+          ],
+          "id": "dresden-3",
+          "name_en": "Medieval Advent · Stallhof",
+          "lat": 51.05261,
+          "lon": 13.73893,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/249577973",
+            "feature_name": "Stallhof",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.73893,
+              51.05261
+            ],
+            "baseline_distance_to_feature_m": 1.3,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Within2m of named Stallhof pedestrian way in courtyard."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "アウグストゥスの市",
+          "name_de": "Augustusmarkt · Hauptstraße",
+          "latitude": 51.05811,
+          "longitude": 13.74131,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "通り南端・騎馬像付近（会場入口側）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.05811&mlon=13.74131#map=18/51.05811/13.74131",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/235261037"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2027-01-03",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
+          ],
+          "id": "dresden-4",
+          "name_en": "Augustusmarkt",
+          "lat": 51.05811,
+          "lon": 13.74131,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/235261037",
+            "feature_name": "Goldener Reiter",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.74131,
+              51.05811
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Goldener Reiter statue position confirmed; retained southern entrance-side anchor for Hauptstraße Augustusmarkt."
+          }
+        },
+        {
+          "number": 5,
+          "name_ja": "冬のイルミネーション",
+          "name_de": "Dresdner Winterlichter · Prager Straße",
+          "latitude": 51.0458531,
+          "longitude": 13.7364725,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "会場沿いの商業施設（Wikipedia Centrum-Galerie）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=51.0460278&mlon=13.7355278#map=18/51.0460278/13.7355278",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/4811392"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
+          ],
+          "id": "dresden-5",
+          "name_en": "Winterlichter · Prager Straße",
+          "lat": 51.0458531,
+          "lon": 13.7364725,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/4811392",
+            "feature_name": "Prager Straße",
+            "method": "nearest",
+            "baseline_lon_lat": [
+              13.7355278,
+              51.0460278
+            ],
+            "baseline_distance_to_feature_m": 68.9,
+            "movement_m": 68.9,
+            "changed": true,
+            "explanation": "Moved baseline Centrum-Galerie building position onto actual Prager Straße pedestrian way, the official Winterlichter venue. Representative street point, not gallery or exact entrance."
+          }
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Frauenkirche",
+          "sprite": "dresden-frauenkirche",
+          "lat": 51.051931,
+          "lon": 13.7416496,
+          "w": 155,
+          "h": 195,
+          "coordinate_source": "https://www.openstreetmap.org/way/23040893",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Semperoper",
+          "sprite": "dresden-semperoper",
+          "lat": 51.0545023,
+          "lon": 13.735173,
+          "w": 195,
+          "h": 145,
+          "coordinate_source": "https://www.openstreetmap.org/way/242305584",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Augustusmarkt is north of the Elbe along Hauptstraße, entering from Goldener Reiter.",
+        "Altmarkt, Neumarkt and Stallhof are south of the Elbe.",
+        "Winterlichter follows Prager Straße south of Altmarkt; Centrum-Galerie is a landmark, not the event name."
+      ],
+      "id": "dresden",
+      "name_ja": "ドレスデン",
+      "name_de": "Dresden",
+      "name_en": "Dresden",
+      "article_path": "content/events/dresden-striezelmarkt-2026-guide.md",
+      "article_path_en": "content/english/events/dresden-striezelmarkt-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/dresden-striezelmarkt-2026-guide/"
+    },
+    {
+      "city": "munich",
+      "article_slug": "munich-christmas-markets-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/munich-christmas-markets-2026-guide/",
+      "official_sources": [
+        "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
+        "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+        "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
+        "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+        "https://www.tollwood.de/tollwood-winterfestival/",
+        "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+        "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt",
+        "https://www.schwabingerweihnachtsmarkt.de/besucher-info/anreise/",
+        "https://www.schwabingerweihnachtsmarkt.de/der-markt/budenplan/"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "マリエン広場",
+          "name_de": "Marienplatz",
+          "latitude": 48.13712,
+          "longitude": 11.57557,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "駅・広場付近（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.13712&mlon=11.57557#map=18/48.13712/11.57557",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/35829389"
+          ],
+          "notes": [],
+          "season_start": "2026-11-20",
+          "season_end": "2026-12-24",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
+            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+            "https://www.tollwood.de/tollwood-winterfestival/",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+          ],
+          "id": "munich-1",
+          "name_en": "Marienplatz",
+          "lat": 48.13712,
+          "lon": 11.57557,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/35829389",
+            "feature_name": "Marienplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              11.57557,
+              48.13712
+            ],
+            "baseline_distance_to_feature_m": 1.1,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Within2m of Marienplatz pedestrian way; retained square locator."
+          }
+        },
+        {
+          "number": 2,
+          "name_ja": "クリッペ市",
+          "name_de": "Petersplatz",
+          "latitude": 48.13617,
+          "longitude": 11.575908,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "市の歴史地名資料の代表位置",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.13617&mlon=11.575908#map=18/48.13617/11.575908",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/46506591"
+          ],
+          "notes": [],
+          "season_start": "2026-11-20",
+          "season_end": "2026-12-24",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
+            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+            "https://www.tollwood.de/tollwood-winterfestival/",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+          ],
+          "id": "munich-2",
+          "name_en": "Nativity market",
+          "lat": 48.13617,
+          "lon": 11.575908,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/46506591",
+            "feature_name": "Petersplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              11.575908,
+              48.13617
+            ],
+            "baseline_distance_to_feature_m": 11.3,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Within12m of Petersplatz pedestrian way by Alter Peter, matching official Kripperlmarkt location."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "レジデンツの村",
+          "name_de": "Residenz / Kaiserhof",
+          "latitude": 48.1415961,
+          "longitude": 11.5784129,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "会場代表位置（クリスマスマーケット位置情報）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.141448&mlon=11.577832#map=18/48.141448/11.577832",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/node/3876064203"
+          ],
+          "notes": [],
+          "season_start": "2026-11-16",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
+            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+            "https://www.tollwood.de/tollwood-winterfestival/",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+          ],
+          "id": "munich-3",
+          "name_en": "Residenz Christmas village",
+          "lat": 48.1415961,
+          "lon": 11.5784129,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "node/3876064203",
+            "feature_name": "Weihnachtsdorf in der Residenz",
+            "method": "node",
+            "baseline_lon_lat": [
+              11.577832,
+              48.141448
+            ],
+            "baseline_distance_to_feature_m": 46.2,
+            "movement_m": 46.2,
+            "changed": true,
+            "explanation": "Corrected west-of-courtyard point to explicit OSM Weihnachtsdorf in der Residenz event POI within Kaiserhof; official Munich source confirms Kaiserhof."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "中世風マーケット",
+          "name_de": "Wittelsbacherplatz",
+          "latitude": 48.14342,
+          "longitude": 11.57612,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.14342&mlon=11.57612#map=18/48.14342/11.57612",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/3812120"
+          ],
+          "notes": [],
+          "season_start": "2026-11-20",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
+            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+            "https://www.tollwood.de/tollwood-winterfestival/",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+          ],
+          "id": "munich-4",
+          "name_en": "Medieval market",
+          "lat": 48.14342,
+          "lon": 11.57612,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/3812120",
+            "feature_name": "Wittelsbacherplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              11.57612,
+              48.14342
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Wittelsbacherplatz pedestrian square."
+          }
+        },
+        {
+          "number": 5,
+          "name_ja": "トールウッド冬祭り",
+          "name_de": "Theresienwiese",
+          "latitude": 48.13485,
+          "longitude": 11.55114,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "主入口付近の撮影座標（Wikimedia Commons）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.13485&mlon=11.55114#map=18/48.13485/11.55114",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/23655360"
+          ],
+          "notes": [
+            "Tollwood market ends23Dec. 31Dec party is a separate event; do not imply daily market through31Dec."
+          ],
+          "season_start": "2026-11-24",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
+            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+            "https://www.tollwood.de/tollwood-winterfestival/",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+          ],
+          "id": "munich-5",
+          "name_en": "Tollwood Winter Festival",
+          "lat": 48.13485,
+          "lon": 11.55114,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/23655360",
+            "feature_name": "Theresienwiese",
+            "method": "retain",
+            "baseline_lon_lat": [
+              11.55114,
+              48.13485
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Theresienwiese near northern entrance, consistent with Tollwood winter venue; not whole-field centroid."
+          }
+        },
+        {
+          "number": 6,
+          "name_ja": "ピンク・クリスマス",
+          "name_de": "Stephansplatz",
+          "latitude": 48.13098,
+          "longitude": 11.56665,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.13098&mlon=11.56665#map=18/48.13098/11.56665",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/30244690"
+          ],
+          "notes": [],
+          "season_start": "2026-11-20",
+          "season_end": "2026-12-20",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
+            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+            "https://www.tollwood.de/tollwood-winterfestival/",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+          ],
+          "id": "munich-6",
+          "name_en": "Pink Christmas",
+          "lat": 48.13098,
+          "lon": 11.56665,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/30244690",
+            "feature_name": "Stephansplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              11.56665,
+              48.13098
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Stephansplatz pedestrian square."
+          }
+        },
+        {
+          "number": 7,
+          "name_ja": "シュヴァービングの市",
+          "name_de": "Münchner Freiheit",
+          "latitude": 48.1628785,
+          "longitude": 11.5870169,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=48.16214&mlon=11.58435#map=18/48.16214/11.58435",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/node/13103603167"
+          ],
+          "notes": [],
+          "season_start": "2026-11-25",
+          "season_end": "2026-12-24",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
+            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+            "https://www.tollwood.de/tollwood-winterfestival/",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt",
+            "https://www.schwabingerweihnachtsmarkt.de/besucher-info/anreise/",
+            "https://www.schwabingerweihnachtsmarkt.de/der-markt/budenplan/"
+          ],
+          "id": "munich-7",
+          "name_en": "Schwabing Christmas market",
+          "lat": 48.1628785,
+          "lon": 11.5870169,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "node/13103603167",
+            "feature_name": "Forum Münchner Freiheit",
+            "method": "node",
+            "baseline_lon_lat": [
+              11.58435,
+              48.16214
+            ],
+            "baseline_distance_to_feature_m": 214.4,
+            "movement_m": 214.4,
+            "changed": true,
+            "explanation": "Corrected baseline west of Leopoldstraße to actual Forum Münchner Freiheit square north of U-Bahn/bus station. Organizer directions explicitly use northern station exits."
+          }
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Neues Rathaus",
+          "sprite": "munich-rathaus",
+          "lat": 48.1376354,
+          "lon": 11.5757642,
+          "w": 195,
+          "h": 155,
+          "coordinate_source": "https://www.openstreetmap.org/relation/147095",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Frauenkirche",
+          "sprite": "munich-frauenkirche",
+          "lat": 48.1385958,
+          "lon": 11.573426,
+          "w": 165,
+          "h": 170,
+          "coordinate_source": "https://www.openstreetmap.org/way/225698612",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Münchner Freiheit is well north of the centre.",
+        "Theresienwiese is west/southwest of Marienplatz.",
+        "Stephansplatz is south/southwest of Marienplatz.",
+        "Residenz Christmas village is specifically Kaiserhof, not the whole palace.",
+        "Wittelsbacherplatz is west/northwest of Residenz."
+      ],
+      "id": "munich",
+      "name_ja": "ミュンヘン",
+      "name_de": "München",
+      "name_en": "Munich",
+      "article_path": "content/events/munich-christmas-markets-2026-guide.md",
+      "article_path_en": "content/english/events/munich-christmas-markets-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/munich-christmas-markets-2026-guide/",
+      "rendering": {
+        "min_extrusion_area_px": 12
+      }
+    },
+    {
+      "city": "berlin",
+      "article_slug": "berlin-christmas-markets-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/berlin-christmas-markets-2026-guide/",
+      "official_sources": [
+        "https://www.berlin.de/events/jahresuebersicht/dezember/",
+        "https://www.berlin.de/weihnachtsmarkt/",
+        "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
+        "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "ジャンダルメンマルクト",
+          "name_de": "Gendarmenmarkt",
+          "latitude": 52.51361,
+          "longitude": 13.39229,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=52.51361&mlon=13.39229#map=18/52.51361/13.39229",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/3573535"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-31",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.berlin.de/events/jahresuebersicht/dezember/",
+            "https://www.berlin.de/weihnachtsmarkt/",
+            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
+            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+          ],
+          "id": "berlin-1",
+          "name_en": "Gendarmenmarkt",
+          "lat": 52.51361,
+          "lon": 13.39229,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/3573535",
+            "feature_name": "Gendarmenmarkt",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.39229,
+              52.51361
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Gendarmenmarkt pedestrian square; official2026 WeihnachtsZauber venue."
+          }
+        },
+        {
+          "number": 2,
+          "name_ja": "シャルロッテンブルク宮殿前",
+          "name_de": "Schloss Charlottenburg",
+          "latitude": 52.52006,
+          "longitude": 13.29526,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "宮殿前庭付近（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=52.52006&mlon=13.29526#map=18/52.52006/13.29526",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/186517395"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-27",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.berlin.de/events/jahresuebersicht/dezember/",
+            "https://www.berlin.de/weihnachtsmarkt/",
+            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
+            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+          ],
+          "id": "berlin-2",
+          "name_en": "Charlottenburg Palace",
+          "lat": 52.52006,
+          "lon": 13.29526,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/186517395",
+            "feature_name": "Schloss Charlottenburg",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.29526,
+              52.52006
+            ],
+            "baseline_distance_to_feature_m": 15.9,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Retained point is in front of southern palace frontage, within16m of Schloss Charlottenburg footprint. This is a forecourt market-area locator, not palace centre or stall entrance."
+          },
+          "short_ja": "シャルロッテンブルク宮殿"
+        },
+        {
+          "number": 3,
+          "name_ja": "赤の市庁舎前",
+          "name_de": "Rotes Rathaus / Neptunbrunnen",
+          "latitude": 52.5196,
+          "longitude": 13.40684,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "会場内のネプチューンの噴水（OSM/Mapcarta）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=52.5196&mlon=13.40684#map=18/52.5196/13.40684",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/23813204"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2027-01-03",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.berlin.de/events/jahresuebersicht/dezember/",
+            "https://www.berlin.de/weihnachtsmarkt/",
+            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
+            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+          ],
+          "id": "berlin-3",
+          "name_en": "Rotes Rathaus",
+          "lat": 52.5196,
+          "lon": 13.40684,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/23813204",
+            "feature_name": "Neptunbrunnen",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.40684,
+              52.5196
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Neptunbrunnen fountain footprint, a central landmark within Berliner Weihnachtszeit market."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "記念教会前",
+          "name_de": "Breitscheidplatz",
+          "latitude": 52.50488,
+          "longitude": 13.33524,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=52.50488&mlon=13.33524#map=18/52.50488/13.33524",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/491328295"
+          ],
+          "notes": [
+            "Organizer and Berlin.de English page both say13Nov2026–1Jan2027; a visitBerlin event feed said3Jan, so organizer takes priority."
+          ],
+          "season_start": "2026-11-13",
+          "season_end": "2027-01-01",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.berlin.de/events/jahresuebersicht/dezember/",
+            "https://www.berlin.de/weihnachtsmarkt/",
+            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
+            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+          ],
+          "id": "berlin-4",
+          "name_en": "Memorial Church",
+          "lat": 52.50488,
+          "lon": 13.33524,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/491328295",
+            "feature_name": "Breitscheidplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.33524,
+              52.50488
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Breitscheidplatz public-square polygon."
+          }
+        },
+        {
+          "number": 5,
+          "name_ja": "ルチア・クリスマス市",
+          "name_de": "Kulturbrauerei",
+          "latitude": 52.53929,
+          "longitude": 13.41371,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "会場施設代表位置（地理データ）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=52.53929&mlon=13.41371#map=18/52.53929/13.41371",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/32294784"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.berlin.de/events/jahresuebersicht/dezember/",
+            "https://www.berlin.de/weihnachtsmarkt/",
+            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
+            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+          ],
+          "id": "berlin-5",
+          "name_en": "Lucia · Kulturbrauerei",
+          "lat": 52.53929,
+          "lon": 13.41371,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/32294784",
+            "feature_name": "Kulturbrauerei",
+            "method": "retain",
+            "baseline_lon_lat": [
+              13.41371,
+              52.53929
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Kulturbrauerei venue polygon, matching Lucia Christmas market location."
+          }
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Konzerthaus Berlin",
+          "sprite": "berlin-konzerthaus",
+          "lat": 52.5135826,
+          "lon": 13.3918081,
+          "w": 180,
+          "h": 145,
+          "coordinate_source": "https://www.openstreetmap.org/way/217512230",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Schloss Charlottenburg",
+          "sprite": "berlin-charlottenburg",
+          "lat": 52.520822,
+          "lon": 13.2953787,
+          "w": 220,
+          "h": 160,
+          "coordinate_source": "https://www.openstreetmap.org/way/186517395",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Rotes Rathaus",
+          "sprite": "berlin-rotes-rathaus",
+          "lat": 52.5183064,
+          "lon": 13.4085259,
+          "w": 165,
+          "h": 155,
+          "coordinate_source": "https://www.openstreetmap.org/relation/4211905",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Kaiser-Wilhelm-Gedächtniskirche",
+          "sprite": "berlin-memorial-church",
+          "lat": 52.5047914,
+          "lon": 13.3351715,
+          "w": 140,
+          "h": 175,
+          "coordinate_source": "https://www.openstreetmap.org/way/15218373",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Kulturbrauerei",
+          "sprite": "berlin-kulturbrauerei",
+          "lat": 52.5393126,
+          "lon": 13.4132872,
+          "w": 180,
+          "h": 150,
+          "coordinate_source": "https://www.openstreetmap.org/way/32294784",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Charlottenburg Palace is the far western market.",
+        "Breitscheidplatz is southeast of the palace but west of central Berlin.",
+        "Rotes Rathaus is northeast of Gendarmenmarkt.",
+        "Kulturbrauerei is north/northeast of Rotes Rathaus.",
+        "Large citywide distances require a consistent projection; do not imply a walkable compact cluster."
+      ],
+      "id": "berlin",
+      "name_ja": "ベルリン",
+      "name_de": "Berlin",
+      "name_en": "Berlin",
+      "article_path": "content/events/berlin-christmas-markets-2026-guide.md",
+      "article_path_en": "content/english/events/berlin-christmas-markets-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/berlin-christmas-markets-2026-guide/"
+    },
+    {
+      "city": "hamburg",
+      "article_slug": "hamburg-christmas-markets-2026-guide",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/hamburg-christmas-markets-2026-guide/",
+      "official_sources": [
+        "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+        "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
+        "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062",
+        "https://www.fleetinsel-weihnachtsmarkt.de/"
+      ],
+      "venues": [
+        {
+          "number": 1,
+          "name_ja": "市庁舎前マーケット",
+          "name_de": "Rathausmarkt",
+          "latitude": 53.5508612,
+          "longitude": 9.9930174,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "会場代表位置（InsideHamburg）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=53.5503&mlon=9.9925#map=18/53.5503/9.9925",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/456925"
+          ],
+          "notes": [],
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
+          ],
+          "id": "hamburg-1",
+          "name_en": "Town Hall market",
+          "lat": 53.5508612,
+          "lon": 9.9930174,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/456925",
+            "feature_name": "Rathausmarkt",
+            "method": "centroid",
+            "baseline_lon_lat": [
+              9.9925,
+              53.5503
+            ],
+            "baseline_distance_to_feature_m": 22.8,
+            "movement_m": 71.2,
+            "changed": true,
+            "explanation": "Moved baseline on town-hall side outside public square to actual Rathausmarkt pedestrian square centroid."
+          }
+        },
+        {
+          "number": 2,
+          "name_ja": "白いクリスマスマーケット",
+          "name_de": "Jungfernstieg",
+          "latitude": 53.55338,
+          "longitude": 9.99349,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "船着場付近（会場沿い）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=53.55338&mlon=9.99349#map=18/53.55338/9.99349",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/9718566"
+          ],
+          "notes": [],
+          "season_start": "2026-11-18",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
+          ],
+          "id": "hamburg-2",
+          "name_en": "White Magic · Jungfernstieg",
+          "lat": 53.55338,
+          "lon": 9.99349,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/9718566",
+            "feature_name": "Jungfernstieg",
+            "method": "retain",
+            "baseline_lon_lat": [
+              9.99349,
+              53.55338
+            ],
+            "baseline_distance_to_feature_m": 0.1,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Baseline is within0.1m of Jungfernstieg promenade polygon edge. It is not in open water; retained shoreline market-area locator."
+          }
+        },
+        {
+          "number": 3,
+          "name_ja": "サンタ・パウリ",
+          "name_de": "Spielbudenplatz",
+          "latitude": 53.5495639,
+          "longitude": 9.96475,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "広場代表位置（NearbyWiki）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=53.5495639&mlon=9.96475#map=18/53.5495639/9.96475",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/546470026"
+          ],
+          "notes": [],
+          "season_start": "2026-11-09",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
+          ],
+          "id": "hamburg-3",
+          "name_en": "Santa Pauli",
+          "lat": 53.5495639,
+          "lon": 9.96475,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/546470026",
+            "feature_name": "Spielbudenplatz",
+            "method": "retain",
+            "baseline_lon_lat": [
+              9.96475,
+              53.5495639
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside Spielbudenplatz festival-grounds polygon."
+          }
+        },
+        {
+          "number": 4,
+          "name_ja": "聖ペトリ教会前",
+          "name_de": "St. Petri",
+          "latitude": 53.55034,
+          "longitude": 9.99675,
+          "coordinate_status": "osm_feature_checked_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "教会の代表位置（会場付近）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=53.55034&mlon=9.99675#map=18/53.55034/9.99675",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/34322749"
+          ],
+          "notes": [],
+          "season_start": "2026-11-18",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
+          ],
+          "venue_address": "Bei der Petrikirche 2, Hamburg",
+          "id": "hamburg-4",
+          "name_en": "St. Petri church",
+          "lat": 53.55034,
+          "lon": 9.99675,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/34322749",
+            "feature_name": "Hauptkirche St. Petri",
+            "method": "retain",
+            "baseline_lon_lat": [
+              9.99675,
+              53.55034
+            ],
+            "baseline_distance_to_feature_m": 0,
+            "movement_m": 0.0,
+            "changed": false,
+            "explanation": "Inside St.Petri church footprint; retained landmark-centre locator for official Bei der Petrikirche market surrounding church. Not an entrance."
+          }
+        },
+        {
+          "number": 5,
+          "name_ja": "フレートインゼル",
+          "name_de": "Fleetinsel",
+          "latitude": 53.5492266,
+          "longitude": 9.985266,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "baseline_anchor_source": "会場代表位置（クリスマスマーケット位置情報）",
+          "baseline_coordinate_view_url": "https://www.openstreetmap.org/?mlat=53.5496&mlon=9.9864#map=18/53.5496/9.9864",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/11759896"
+          ],
+          "notes": [],
+          "season_start": "2026-11-19",
+          "season_end": "2026-12-22",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
+            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062",
+            "https://www.fleetinsel-weihnachtsmarkt.de/"
+          ],
+          "venue_address": "Michaelisbrücke / Heiligengeistbrücke, 20459 Hamburg",
+          "id": "hamburg-5",
+          "name_en": "Fleetinsel",
+          "lat": 53.5492266,
+          "lon": 9.985266,
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/11759896",
+            "feature_name": "Michaelisbrücke",
+            "method": "east_endpoint",
+            "baseline_lon_lat": [
+              9.9864,
+              53.5496
+            ],
+            "baseline_distance_to_feature_m": 85.7,
+            "movement_m": 85.7,
+            "changed": true,
+            "explanation": "Corrected generic Fleetinsel point to eastern Michaelisbrücke approach by Steigenberger / Admiralitätstraße. Organizer explicitly locates market directly at Michaelisbrücke; exact path endpoint used as representative public-space anchor."
+          },
+          "source_discrepancy": {
+            "organizer": "https://www.fleetinsel-weihnachtsmarkt.de/",
+            "organizer_dates": "2026-11-19/2026-12-22",
+            "municipal": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
+            "municipal_dates": "2026-11-23/2026-12-23",
+            "resolution": "Use operator RSW Veranstaltungs GmbH current website; mention differing municipal listing in article update note."
+          }
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Rathaus",
+          "sprite": "hamburg-rathaus",
+          "lat": 53.550364,
+          "lon": 9.9923462,
+          "w": 200,
+          "h": 175,
+          "coordinate_source": "https://www.openstreetmap.org/way/142944431",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Hauptkirche St. Petri",
+          "sprite": "hamburg-petri",
+          "lat": 53.5503522,
+          "lon": 9.9967369,
+          "w": 135,
+          "h": 175,
+          "coordinate_source": "https://www.openstreetmap.org/way/34322749",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Hauptkirche St. Michaelis",
+          "sprite": "hamburg-michel",
+          "lat": 53.5484158,
+          "lon": 9.9789039,
+          "w": 145,
+          "h": 170,
+          "coordinate_source": "https://www.openstreetmap.org/way/22731336",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "Santa Pauli is the far western market.",
+        "Fleetinsel is west of Rathausmarkt.",
+        "Jungfernstieg is north of Rathausmarkt beside Binnenalster.",
+        "St. Petri is east of Rathausmarkt."
+      ],
+      "id": "hamburg",
+      "name_ja": "ハンブルク",
+      "name_de": "Hamburg",
+      "name_en": "Hamburg",
+      "article_path": "content/events/hamburg-christmas-markets-2026-guide.md",
+      "article_path_en": "content/english/events/hamburg-christmas-markets-2026-guide.json",
+      "article_url_en": "https://j-connect-global.com/germany/en/events/hamburg-christmas-markets-2026-guide/"
+    },
+    {
+      "id": "cologne",
+      "city": "cologne",
+      "name_ja": "ケルン",
+      "name_de": "Köln",
+      "name_en": "Cologne",
+      "article_slug": "cologne-christmas-markets-2026-guide",
+      "article_path": "content/events/cologne-christmas-markets-2026-guide.md",
+      "article_path_en": "content/english/events/cologne-christmas-markets-2026-guide.json",
+      "article_url_ja": "https://j-connect-global.com/germany/ja/events/cologne-christmas-markets-2026-guide/",
+      "official_sources": [
+        "https://www.koelnerweihnachtsmarkt.com/de/",
+        "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/",
+        "https://hafen-weihnachtsmarkt.de/de/besuch",
+        "https://www.markt-der-engel.de/",
+        "https://nikolausdorf.com/",
+        "https://www.weihnachtsmarkt-stadtgarten.de/startseite/",
+        "https://www.weihnachtsmarkt-stadtgarten.de/anfahrt/",
+        "https://santas-weihnachtsmarkt.de/",
+        "https://www.heavenue.de/"
+      ],
+      "venues": [
+        {
+          "id": "cologne-1",
+          "number": 1,
+          "name_ja": "大聖堂前",
+          "name_de": "Weihnachtsmarkt am Kölner Dom",
+          "name_en": "Cathedral market",
+          "venue_area": "Roncalliplatz",
+          "latitude": 50.9405028,
+          "longitude": 6.9580078,
+          "lat": 50.9405028,
+          "lon": 6.9580078,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/10154138"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/10154138",
+            "feature_name": "Roncalliplatz",
+            "method": "geometry_centroid",
+            "changed": null
+          },
+          "season_start": "2026-11-16",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.koelnerweihnachtsmarkt.com/de/"
+          ],
+          "notes": [],
+          "approved_image_number": 1,
+          "supplementary_to_approved_image": false
+        },
+        {
+          "id": "cologne-2",
+          "number": 2,
+          "name_ja": "アルター・マルクト",
+          "name_de": "Heinzels · Alter Markt",
+          "name_en": "Alter Markt",
+          "venue_area": "Alter Markt",
+          "latitude": 50.938497,
+          "longitude": 6.9599964,
+          "lat": 50.938497,
+          "lon": 6.9599964,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/7843382"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/7843382",
+            "feature_name": "Alter Markt",
+            "method": "geometry_centroid",
+            "changed": null
+          },
+          "season_start": "2026-11-23",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+          ],
+          "notes": [],
+          "approved_image_number": 2,
+          "supplementary_to_approved_image": false
+        },
+        {
+          "id": "cologne-3",
+          "number": 3,
+          "name_ja": "ホイマルクト",
+          "name_de": "Heinzels · Heumarkt",
+          "name_en": "Heumarkt",
+          "venue_area": "Heumarkt",
+          "latitude": 50.936708,
+          "longitude": 6.9606322,
+          "lat": 50.936708,
+          "lon": 6.9606322,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/3538248"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/3538248",
+            "feature_name": "Heumarkt",
+            "method": "geometry_centroid",
+            "changed": null
+          },
+          "season_start": "2026-11-23",
+          "season_end": "2027-01-10",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+          ],
+          "notes": [],
+          "approved_image_number": 3,
+          "supplementary_to_approved_image": false
+        },
+        {
+          "id": "cologne-4",
+          "number": 4,
+          "name_ja": "港マーケット",
+          "name_de": "Hafen-Weihnachtsmarkt",
+          "name_en": "Harbour market",
+          "venue_area": "Am Schokoladenmuseum",
+          "latitude": 50.9318753,
+          "longitude": 6.9639858,
+          "lat": 50.9318753,
+          "lon": 6.9639858,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/23482331"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/23482331",
+            "feature_name": "Am Schokoladenmuseum",
+            "method": "geometry_centroid",
+            "changed": null
+          },
+          "season_start": "2026-11-13",
+          "season_end": "2027-01-03",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://hafen-weihnachtsmarkt.de/de/besuch"
+          ],
+          "notes": [
+            "Representative point on named pedestrian approach in front of Schokoladenmuseum, not the museum centre or a precise stall entrance. Official site confirms market in front of museum."
+          ],
+          "approved_image_number": 4,
+          "supplementary_to_approved_image": false
+        },
+        {
+          "id": "cologne-5",
+          "number": 5,
+          "name_ja": "天使の市場",
+          "name_de": "Markt der Engel",
+          "name_en": "Market of Angels",
+          "venue_area": "Neumarkt",
+          "latitude": 50.9360434,
+          "longitude": 6.9476443,
+          "lat": 50.9360434,
+          "lon": 6.9476443,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/10807067"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/10807067",
+            "feature_name": "Neumarkt",
+            "method": "geometry_centroid",
+            "changed": null
+          },
+          "season_start": "2026-11-16",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.markt-der-engel.de/"
+          ],
+          "notes": [],
+          "approved_image_number": 5,
+          "supplementary_to_approved_image": false
+        },
+        {
+          "id": "cologne-6",
+          "number": 6,
+          "name_ja": "ニコラウス村",
+          "name_de": "Nikolausdorf",
+          "name_en": "St. Nicholas Village",
+          "venue_area": "Rudolfplatz",
+          "latitude": 50.9365571,
+          "longitude": 6.9400767,
+          "lat": 50.9365571,
+          "lon": 6.9400767,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/2090666"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/2090666",
+            "feature_name": "Rudolfplatz",
+            "method": "geometry_centroid",
+            "changed": null
+          },
+          "season_start": "2026-11-16",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://nikolausdorf.com/"
+          ],
+          "notes": [],
+          "approved_image_number": 6,
+          "supplementary_to_approved_image": false
+        },
+        {
+          "id": "cologne-7",
+          "number": 7,
+          "name_ja": "シュタットガルテン",
+          "name_de": "Weihnachtsmarkt im Stadtgarten",
+          "name_en": "Stadtgarten market",
+          "venue_area": "Venloer Straße 40",
+          "latitude": 50.942956,
+          "longitude": 6.93515,
+          "lat": 50.942956,
+          "lon": 6.93515,
+          "coordinate_status": "official_map_and_osm_checked",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/87638259"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/87638259",
+            "feature_name": "Stadtgarten",
+            "method": "official_iframe_center",
+            "changed": null
+          },
+          "season_start": "2026-11-13",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.weihnachtsmarkt-stadtgarten.de/startseite/",
+            "https://www.weihnachtsmarkt-stadtgarten.de/anfahrt/"
+          ],
+          "notes": [
+            "Organizer location iframe explicitly provides 50.942956,6.93515 at Venloer Straße 40. Representative facility anchor, not whole Stadtgarten park centroid."
+          ],
+          "approved_image_number": 7,
+          "supplementary_to_approved_image": false
+        },
+        {
+          "id": "cologne-8",
+          "number": 8,
+          "name_ja": "メディアパーク",
+          "name_de": "Santas Weihnachtsmarkt · MediaPark",
+          "name_en": "Santa’s · MediaPark",
+          "venue_area": "Im Mediapark",
+          "latitude": 50.947876,
+          "longitude": 6.9439663,
+          "lat": 50.947876,
+          "lon": 6.9439663,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/relation/2035967"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "relation/2035967",
+            "feature_name": "Im Mediapark",
+            "method": "geometry_centroid",
+            "changed": null
+          },
+          "season_start": "2026-11-19",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://santas-weihnachtsmarkt.de/"
+          ],
+          "notes": [
+            "Derived from Im Mediapark pedestrian forecourt polygon in front of Kölnturm, matching organizer venue description; not entire MediaPark campus centroid."
+          ],
+          "approved_image_number": 8,
+          "supplementary_to_approved_image": false
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Kölner Dom",
+          "sprite": "cologne-dom",
+          "lat": 50.9413196,
+          "lon": 6.9579545,
+          "w": 185,
+          "h": 220,
+          "coordinate_source": "https://www.openstreetmap.org/way/4532022",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Schokoladenmuseum",
+          "sprite": "cologne-chocolate-museum",
+          "lat": 50.9319445,
+          "lon": 6.9643743,
+          "w": 165,
+          "h": 115,
+          "coordinate_source": "https://www.openstreetmap.org/way/334606061",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        },
+        {
+          "name": "Hahnentorburg",
+          "sprite": "cologne-hahnentor",
+          "lat": 50.9364168,
+          "lon": 6.9401418,
+          "w": 160,
+          "h": 130,
+          "coordinate_source": "https://www.openstreetmap.org/way/50997849",
+          "coordinate_role": "representative_building_anchor",
+          "illustration_scale": "symbolic"
+        }
+      ],
+      "topology_checks": [
+        "All nine markets are west of the Rhine.",
+        "Roncalliplatz is immediately south of the cathedral; Alter Markt and Heumarkt lie farther south.",
+        "Harbour market is south of Heumarkt by Schokoladenmuseum on the west bank.",
+        "Neumarkt and Rudolfplatz form the westward cluster.",
+        "Stadtgarten lies northwest of Rudolfplatz; its Christmas venue is at Venloer Straße40 on the southern edge of the park.",
+        "MediaPark is northeast of Stadtgarten and northwest of the cathedral.",
+        "HEAVENUE is at Friesenplatz, south of Stadtgarten; preserve approved numbers1–8 and show as additional venue only."
+      ],
+      "supplementary_venues": [
+        {
+          "id": "cologne-9",
+          "number": 9,
+          "name_ja": "ヘブニュー",
+          "name_de": "HEAVENUE · Friesenplatz",
+          "name_en": "HEAVENUE",
+          "venue_area": "Friesenplatz",
+          "latitude": 50.9405601,
+          "longitude": 6.9383736,
+          "lat": 50.9405601,
+          "lon": 6.9383736,
+          "coordinate_status": "osm_feature_derived_representative_area",
+          "coordinate_role": "representative_anchor_not_entrance",
+          "coordinate_sources": [
+            "https://www.openstreetmap.org/way/15984554"
+          ],
+          "coordinate_review": {
+            "checked_on": "2026-12-05",
+            "osm_feature": "way/15984554",
+            "feature_name": "Friesenplatz",
+            "method": "geometry_centroid",
+            "changed": null
+          },
+          "season_start": "2026-11-16",
+          "season_end": "2026-12-23",
+          "season_status_on_checked_date": "in_season",
+          "event_sources": [
+            "https://www.heavenue.de/"
+          ],
+          "notes": [
+            "Supplementary venue excluded from the already approved 8-number illustration. Keep existing numbers1–8 unchanged; do not silently renumber article sections handled in another chat."
+          ],
+          "approved_image_number": null,
+          "supplementary_to_approved_image": true
+        }
+      ],
+      "article_url_en": "https://j-connect-global.com/germany/en/events/cologne-christmas-markets-2026-guide/",
+      "rendering": {
+        "viewport_bounds": {
+          "west": 6.9215,
+          "south": 50.92906041642286,
+          "east": 6.9815,
+          "north": 50.951936769734566
+        }
+      }
+    }
+  ],
+  "numbered_count": 60,
+  "landmark_count": 2,
+  "coordinate_audit_summary": {
+    "checked_count": 62,
+    "pending_ids": [],
+    "corrected_baseline_ids": [
+      "neuss-5",
+      "nuremberg-4",
+      "nuremberg-5",
+      "dresden-5",
+      "munich-3",
+      "munich-7",
+      "hamburg-1",
+      "hamburg-5"
+    ],
+    "interpretation": "Coordinates identify representative market areas or nearby official landmarks, not exact stall entrances, surveyed event boundaries, or walking routes."
+  },
+  "license": {
+    "geographic_database": "Open Database License 1.0; © OpenStreetMap contributors",
+    "geographic_license_url": "https://www.openstreetmap.org/copyright",
+    "illustrations": "AI-generated illustrations / J-Connect; separate from geographic database"
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "city": "munich",
+  "language": "en",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 11.5040698,
+    "south": 48.1208489,
+    "east": 11.6314202,
+    "north": 48.1722629
+  },
+  "uniform_scale_px_per_mercator_m": 0.09734363551939504,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "Overpass out geom",
+    "urls": [
+      "https://lz4.overpass-api.de/api/interpreter",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=11.5825,48.16,11.5884,48.164",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=11.577,48.1408,11.5802,48.1425",
+      "https://api.openstreetmap.org/api/0.6/relation/20948/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/4867158/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/18270627/full.json"
+    ],
+    "query": "[out:json][timeout:85][maxsize:268435456];(way[\"highway\"](48.1208489,11.5040698,48.1722629,11.6314202);way[\"building\"](48.1208489,11.5040698,48.1722629,11.6314202);relation[\"building\"](48.1208489,11.5040698,48.1722629,11.6314202);way[\"natural\"=\"water\"](48.1208489,11.5040698,48.1722629,11.6314202);relation[\"natural\"=\"water\"](48.1208489,11.5040698,48.1722629,11.6314202);way[\"waterway\"~\"^(river|canal|stream)$\"](48.1208489,11.5040698,48.1722629,11.6314202);way[\"leisure\"=\"park\"](48.1208489,11.5040698,48.1722629,11.6314202);relation[\"leisure\"=\"park\"](48.1208489,11.5040698,48.1722629,11.6314202);way[\"natural\"=\"wood\"](48.1208489,11.5040698,48.1722629,11.6314202);way[\"landuse\"~\"^(grass|forest|recreation_ground)$\"](48.1208489,11.5040698,48.1722629,11.6314202);way[\"railway\"~\"^(rail|tram)$\"](48.1208489,11.5040698,48.1722629,11.6314202);node[\"place\"=\"square\"](48.1208489,11.5040698,48.1722629,11.6314202);node[\"historic\"](48.1208489,11.5040698,48.1722629,11.6314202););out geom;",
+    "retrieved_at": "2026-12-05T21:58:52.208518+00:00",
+    "element_count": 92839,
+    "derived_feature_count": 92140,
+    "derived_sha256": "870585f373000a41fc5e9b7df9be4be361b2bdf613e42097576af45fb092b300"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "rendering": {
+    "min_extrusion_area_px": 12
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "munich-1",
+      "lat": 48.13712,
+      "lon": 11.57557,
+      "x": 804.7936088147428,
+      "y": 725.8361160100847,
+      "radius": 6.927276996438827,
+      "stroke_width": 1.2,
+      "halo_radius": 7.427276996438827,
+      "font_size": 9
+    },
+    {
+      "number": 2,
+      "id": "munich-2",
+      "lat": 48.13617,
+      "lon": 11.575908,
+      "x": 808.4562592657546,
+      "y": 741.2618047787191,
+      "radius": 6.927276996438827,
+      "stroke_width": 1.2,
+      "halo_radius": 7.427276996438827,
+      "font_size": 9
+    },
+    {
+      "number": 3,
+      "id": "munich-3",
+      "lat": 48.1415961,
+      "lon": 11.5784129,
+      "x": 835.5999667060407,
+      "y": 653.1513008298774,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 4,
+      "id": "munich-4",
+      "lat": 48.14342,
+      "lon": 11.57612,
+      "x": 810.753542980624,
+      "y": 623.5322196421969,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 5,
+      "id": "munich-5",
+      "lat": 48.13485,
+      "lon": 11.55114,
+      "x": 540.0641694097746,
+      "y": 762.6949195786225,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 6,
+      "id": "munich-6",
+      "lat": 48.13098,
+      "lon": 11.56665,
+      "x": 708.1343128878975,
+      "y": 825.5297396112766,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 7,
+      "id": "munich-7",
+      "lat": 48.1628785,
+      "lon": 11.5870169,
+      "x": 928.8350095484415,
+      "y": 307.47190240298187,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 839.6680319184736,
+      "y": 748.3882856233183,
+      "w": 234,
+      "h": 75,
+      "cost": 29.39687317342549,
+      "title_text": "Marienplatz",
+      "place_text": "Marienplatz",
+      "title_lines": [
+        "Marienplatz"
+      ],
+      "place_lines": [
+        "Marienplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Marienplatz",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 135.72000122070312,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 176,
+          "baseline_y": 776.3882856233183
+        },
+        {
+          "kind": "place",
+          "text": "Marienplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 83.79000091552734,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 804.3882856233183
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 818.4562592657546,
+      "y": 878.7618047787191,
+      "w": 234,
+      "h": 75,
+      "cost": 38.92081191342236,
+      "title_text": "Nativity market",
+      "place_text": "Petersplatz",
+      "title_lines": [
+        "Nativity market"
+      ],
+      "place_lines": [
+        "Petersplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Nativity market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 174.11000061035156,
+          "ascent": 19,
+          "descent": 6,
+          "max_width": 176,
+          "baseline_y": 906.7618047787191
+        },
+        {
+          "kind": "place",
+          "text": "Petersplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 78.7699966430664,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 934.7618047787191
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 905.6521363192744,
+      "y": 628.0257239336082,
+      "w": 279.22999572753906,
+      "h": 100,
+      "cost": 38.00475602578405,
+      "title_text": "Residenz Christmas village",
+      "place_text": "Residenz / Kaiserhof",
+      "title_lines": [
+        "Residenz Christmas",
+        "village"
+      ],
+      "place_lines": [
+        "Residenz / Kaiserhof"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Residenz Christmas",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 221.22999572753906,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 221.22999572753906,
+          "baseline_y": 656.0257239336082
+        },
+        {
+          "kind": "title",
+          "text": "village",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 73.98999786376953,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 221.22999572753906,
+          "baseline_y": 681.0257239336082
+        },
+        {
+          "kind": "place",
+          "text": "Residenz / Kaiserhof",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 143.14999389648438,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 221.22999572753906,
+          "baseline_y": 709.0257239336082
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 555.1335478634365,
+      "y": 411.0322196421969,
+      "w": 245.6199951171875,
+      "h": 75,
+      "cost": 39.544117800616604,
+      "title_text": "Medieval market",
+      "place_text": "Wittelsbacherplatz",
+      "title_lines": [
+        "Medieval market"
+      ],
+      "place_lines": [
+        "Wittelsbacherplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Medieval market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 187.6199951171875,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 187.6199951171875,
+          "baseline_y": 439.0322196421969
+        },
+        {
+          "kind": "place",
+          "text": "Wittelsbacherplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 130.91000366210938,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 187.6199951171875,
+          "baseline_y": 467.0322196421969
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "x": 439.2598897841667,
+      "y": 848.0819092245102,
+      "w": 234,
+      "h": 75,
+      "cost": 29.39687317342549,
+      "title_text": "Pink Christmas",
+      "place_text": "Stephansplatz",
+      "title_lines": [
+        "Pink Christmas"
+      ],
+      "place_lines": [
+        "Stephansplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Pink Christmas",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 172.1699981689453,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 876.0819092245102
+        },
+        {
+          "kind": "place",
+          "text": "Stephansplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 99.44999694824219,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 904.0819092245102
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 260.18974630604373,
+      "y": 652.6427499653888,
+      "w": 245,
+      "h": 100,
+      "cost": 30.31970146239296,
+      "title_text": "Tollwood Winter Festival",
+      "place_text": "Theresienwiese",
+      "title_lines": [
+        "Tollwood Winter",
+        "Festival"
+      ],
+      "place_lines": [
+        "Theresienwiese"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Tollwood Winter",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 187,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 187,
+          "baseline_y": 680.6427499653888
+        },
+        {
+          "kind": "title",
+          "text": "Festival",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 85.55999755859375,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 187,
+          "baseline_y": 705.6427499653888
+        },
+        {
+          "kind": "place",
+          "text": "Theresienwiese",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 108.9800033569336,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 187,
+          "baseline_y": 733.6427499653888
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "x": 938.8350095484415,
+      "y": 367.47190240298187,
+      "w": 300.11000061035156,
+      "h": 100,
+      "cost": 34.95783662035097,
+      "title_text": "Schwabing Christmas market",
+      "place_text": "Münchner Freiheit",
+      "title_lines": [
+        "Schwabing Christmas",
+        "market"
+      ],
+      "place_lines": [
+        "Münchner Freiheit"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Schwabing Christmas",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 242.11000061035156,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 242.11000061035156,
+          "baseline_y": 395.47190240298187
+        },
+        {
+          "kind": "title",
+          "text": "market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 80.61000061035156,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 242.11000061035156,
+          "baseline_y": 420.47190240298187
+        },
+        {
+          "kind": "place",
+          "text": "Münchner Freiheit",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 129.47000122070312,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 242.11000061035156,
+          "baseline_y": 448.47190240298187
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/munich-christmas-map-2026-en.webp",
+    "sha256": "84b4c889bd1b7af2d5763f4c62c1346dd974e211d339a949ec44bd3059045d25",
+    "bytes": 552058,
+    "width": 1440,
+    "height": 1100
+  }
+}

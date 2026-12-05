@@ -20,20 +20,22 @@ official_sources:
     url: "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
   - title: "ハンブルク市：フレートインゼルのクリスマスマーケット"
     url: "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114"
+  - title: "フレートインゼル主催者：2026年の開催日・営業時間"
+    url: "https://www.fleetinsel-weihnachtsmarkt.de/"
   - title: "ハンブルク市：ハンブルガー・ドーム（冬のドーム2026）"
     url: "https://www.hamburg.de/freizeit/dom"
 related_articles: ["christmas-post-germany-to-japan-2026", "hamburg-weekend-trip", "berlin-christmas-markets-2026-guide", "gluehwein-christmas-market-guide", "saint-nicholas-day-germany", "christmas-markets-duesseldorf", "germany-train-travel-guide"]
 city: "ハンブルク"
 location: "市庁舎前広場、ユングフェルンシュティーク、ザンクト・パウリのシュピールブーデン広場ほか"
 event_date: "2026-11-09〜2026-12-23"
-next_review: "2026-12-24"
+next_review: "2026-12-07"
 tags: ["クリスマスマーケット", "ハンブルク", "北ドイツ", "2026年11月", "2026年12月", "アドベント"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-23"
-last_verified: "2026-11-21"
+updated_at: "2026-12-05"
+last_verified: "2026-12-05"
 canonical_url: "/germany/ja/events/hamburg-christmas-markets-2026-guide/"
 official_url: "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
 image: "/assets/img/events/hamburg-christmas-markets-2026-guide-photo-20261202.webp"
@@ -44,9 +46,27 @@ image_credit: "J-Connect"
 
 # ハンブルクのクリスマスマーケット2026｜日程・営業時間・空飛ぶサンタと会場の選び方
 
-港町ハンブルクでは、アドベントの時期に20を超えるクリスマスマーケットが開かれます。中心となる市庁舎前の市は2026年11月23日（月）から12月23日（水）まで、湖に面したユングフェルンシュティークの市はひと足早く11月18日（水）に開幕します。北ドイツで暮らす人や、年末に港町を訪れたい人に向けて、主な市がどんな物語や雰囲気を持っているのかを紹介し、2026年の日程と営業時間をまとめました。
+港町ハンブルクでは、アドベントの時期に20を超えるクリスマスマーケットが開かれます。中心となる市庁舎前の市は2026年11月23日（月）から12月23日（水）まで、湖に面したユングフェルンシュティークの市は11月18日（水）から12月23日（水）までの開催です。北ドイツで暮らす人や、年末に港町を訪れたい人に向けて、主な市がどんな物語や雰囲気を持っているのかを紹介し、2026年の日程と営業時間をまとめました。
 
-**11月22日（日）に訪れる方へ：** ユングフェルンシュティークと聖ペトリ教会前の市は休業です。[市の特別営業時間案内](https://www.hamburg.de/freizeit/jahreszeiten/winter/winterdeck-305620)によると、サンタ・パウリは17時から開場予定。市庁舎前とフレートインゼルは翌23日に開幕します。出発前に各会場の公式案内を確認してください（2026年11月21日確認）。
+**2026年12月5日更新：** フレートインゼルの開催期間を、主催者の最新案内に合わせて11月19日〜12月22日に修正しました。物販と飲食で終了時刻が異なるため、下の表で確認してください。
+
+## 会場マップと番号一覧
+
+市庁舎前と内アルスター湖畔、東側の聖ペトリ教会前、西側のフレートインゼルとサンタ・パウリを区別しています。湖と運河の位置を目印に、中心街だけを歩くか、西側の会場も組み合わせるかを決められます。
+
+![ハンブルクのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/hamburg-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | 市庁舎前マーケット | Rathausmarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=53.5508612,9.9930174) |
+| 2 | 白いクリスマスマーケット | Jungfernstieg | [地図を開く](https://www.google.com/maps/search/?api=1&query=53.55338,9.99349) |
+| 3 | サンタ・パウリ | Spielbudenplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=53.5495639,9.96475) |
+| 4 | 聖ペトリ教会前 | St. Petri | [地図を開く](https://www.google.com/maps/search/?api=1&query=53.55034,9.99675) |
+| 5 | フレートインゼル | Fleetinsel | [地図を開く](https://www.google.com/maps/search/?api=1&query=53.5492266,9.985266) |
+
+会場の位置・2026年の区分は[公式会場案内](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## 市庁舎の前で「商売より芸術を」
 
@@ -72,7 +92,7 @@ image_credit: "J-Connect"
 
 この市の名物は、1899年に造られた歴史ある観覧車です。上からは、冬のハンブルクの街並みとアルスター湖、光のツリーを見渡せます。湖岸には、昔話をテーマに飾られた「メルヒェン船」が係留され、2026年は11月26日から12月23日まで公開されます。12月6日の16時30分からは聖ニコラウスが市を訪れ、詩や歌を披露した子どもにお菓子を配ります。
 
-2026年は11月18日11時に開幕し、11月22日の死者の日曜日は休業します。この日がドイツで静かに過ごす日とされる理由は[11月の「静かな祝日」のコラム](/germany/ja/events/columns/quiet-holidays-november-germany/)で説明しています。
+2026年は11月18日11時に開幕し、11月22日の死者の日曜日は休業しました。この日がドイツで静かに過ごす日とされる理由は[11月の「静かな祝日」のコラム](/germany/ja/events/columns/quiet-holidays-november-germany/)で説明しています。
 
 ## ザンクト・パウリ：歓楽街の大人の市
 
@@ -84,7 +104,9 @@ image_credit: "J-Connect"
 
 市の中心部には、ほかにも性格の違う市があります。ハンブルクに現存する最も古い教会である聖ペトリ教会の前では、本物のもみの木に囲まれた家族的な雰囲気の市が開かれ、おもちゃや工芸品が並びます。アルスター湖とエルベ川の間の運河沿いに立つフレートインゼルの市は、運河と港に近い海の街らしい雰囲気で、屋根のある場所もあります。
 
-聖ペトリ教会前の市は11月18日〜12月23日。市の案内本文では毎日11〜21時、飲食は23時まで、11月22日は休業です。フレートインゼルは11月23日〜12月23日、月〜木・日曜は12〜21時、金・土曜は12〜22時です。聖ペトリ教会のページ下部の自動営業時間欄は本文と一致しないため、訪問当日は[聖ペトリ教会の市](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062)と[フレートインゼルの市](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114)の最新案内を確認してください。
+聖ペトリ教会前の市は11月18日〜12月23日。市の案内本文では毎日11〜21時、飲食は23時までで、11月22日は休業でした。ページ下部の自動営業時間欄は本文と一致しないため、訪問当日は[聖ペトリ教会の市](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062)の最新案内を確認してください。
+
+フレートインゼルは、[主催者の2026年案内](https://www.fleetinsel-weihnachtsmarkt.de/)で11月19日〜12月22日と確認できます。物販は日〜木曜12〜21時、金・土曜12〜22時。飲食はそれぞれ1時間長く、日〜木曜12〜22時、金・土曜12〜23時です。市の会場ページには11月23日〜12月23日という異なる日程が残っているため、この記事では主催者の案内を採用しています（2026年12月5日確認）。
 
 なお、11月6日から12月6日まではハイリゲンガイストフェルトで、北ドイツ最大の民衆祭とされる移動遊園地「ハンブルガー・ドーム」の冬の開催があります。クリスマスマーケットではありませんが、同じ時期の楽しみとして知っておくと便利です。[ハンブルク市の案内](https://www.hamburg.de/freizeit/dom)
 
@@ -96,7 +118,7 @@ image_credit: "J-Connect"
 | ユングフェルンシュティーク | 2026年11月18日（水）〜12月23日（水） | 月〜木・日11〜21時、金・土11〜22時。11月22日は休業 |
 | サンタ・パウリ（シュピールブーデン広場） | 2026年11月9日（月）〜12月23日（水） | 月〜水16〜23時、木16〜24時、金16〜翌1時、土13〜翌1時、日13〜23時。11月22日は17時から |
 | 聖ペトリ教会 | 2026年11月18日（水）〜12月23日（水） | 毎日11〜21時、飲食は23時まで。11月22日は休業 |
-| フレートインゼル | 2026年11月23日（月）〜12月23日（水） | 月〜木・日12〜21時、金・土12〜22時 |
+| フレートインゼル | 2026年11月19日（木）〜12月22日（火） | 物販：日〜木12〜21時、金・土12〜22時。飲食：日〜木12〜22時、金・土12〜23時。11月22日は休業 |
 
 ユングフェルンシュティークの市は、ハンブルク市の市場一覧では「12月29日まで」とも記載されています。個別の案内（12月23日まで）と異なるため、12月24日以降に訪れたい場合は直前に確認してください。
 

@@ -10,6 +10,8 @@ const summaryArgs = process.env.GITHUB_STEP_SUMMARY ? ["--github-summary"] : [];
 
 const steps = [
   ["Selective browser CI policy", "scripts/test-select-browser-scope.mjs"],
+  ["English illustration localization", "scripts/test-english-illustrations.mjs"],
+  ["Christmas map geographic/artifact contracts", "scripts/test-christmas-maps.mjs"],
   ["Front-matter synchronization", "scripts/sync-content-frontmatter.mjs"],
   ["Editorial content quality", "scripts/validate-editorial-content.mjs"],
   ["Article photo credits", "scripts/validate-article-photo-credits.mjs"],

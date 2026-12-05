@@ -1,0 +1,382 @@
+{
+  "city": "frankfurt",
+  "language": "en",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 8.6706216,
+    "south": 50.1079912,
+    "east": 8.6882684,
+    "north": 50.1148387
+  },
+  "uniform_scale_px_per_mercator_m": 0.7024928554100168,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "OSM map API, losslessly merged bbox tiles",
+    "urls": [
+      "https://api.openstreetmap.org/api/0.6/map?bbox=8.6706216,50.1079912,8.6882684,50.1148387",
+      "https://api.openstreetmap.org/api/0.6/relation/3893485/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/6551446/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/9645846/full.json"
+    ],
+    "query": null,
+    "retrieved_at": "2026-12-05T21:56:43.534153+00:00",
+    "element_count": 26212,
+    "derived_feature_count": 3172,
+    "derived_sha256": "552ac69f508be171a529a7224e8cdda08d038383dbc1d74b613c2dbebd29ee50"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "frankfurt-1",
+      "lat": 50.11028,
+      "lon": 8.6822,
+      "x": 935.4441598476137,
+      "y": 710.9115970758935
+    },
+    {
+      "number": 2,
+      "id": "frankfurt-2",
+      "lat": 50.111111,
+      "lon": 8.681389,
+      "x": 872.0230296709713,
+      "y": 609.5791421624617
+    },
+    {
+      "number": 3,
+      "id": "frankfurt-3",
+      "lat": 50.11349,
+      "lon": 8.67873,
+      "x": 664.086179930615,
+      "y": 319.47325744690886
+    },
+    {
+      "number": 4,
+      "id": "frankfurt-4",
+      "lat": 50.11228,
+      "lon": 8.67669,
+      "x": 504.55584015230454,
+      "y": 467.0278624061366
+    },
+    {
+      "number": 5,
+      "id": "frankfurt-5",
+      "lat": 50.11274,
+      "lon": 8.67975,
+      "x": 743.851349819811,
+      "y": 410.93316262614906
+    },
+    {
+      "number": 6,
+      "id": "frankfurt-6",
+      "lat": 50.10934,
+      "lon": 8.68191,
+      "x": 912.7658272320195,
+      "y": 825.5334338545412
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 970.3185829513445,
+      "y": 733.4637666891272,
+      "w": 234,
+      "h": 75,
+      "cost": 29.39687317342549,
+      "title_text": "Römerberg",
+      "place_text": "Römerberg",
+      "title_lines": [
+        "Römerberg"
+      ],
+      "place_lines": [
+        "Römerberg"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Römerberg",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 126.37000274658203,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 176,
+          "baseline_y": 761.4637666891272
+        },
+        {
+          "kind": "place",
+          "text": "Römerberg",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 80.04000091552734,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 789.4637666891272
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 924.1182072311311,
+      "y": 470.4523935862202,
+      "w": 234,
+      "h": 75,
+      "cost": 35.51121052919898,
+      "title_text": "Paulsplatz",
+      "place_text": "Paulsplatz",
+      "title_lines": [
+        "Paulsplatz"
+      ],
+      "place_lines": [
+        "Paulsplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Paulsplatz",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 116.01000213623047,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 176,
+          "baseline_y": 498.4523935862202
+        },
+        {
+          "kind": "place",
+          "text": "Paulsplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 71.79000091552734,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 526.4523935862202
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 395.2117568268842,
+      "y": 342.0254270601425,
+      "w": 234,
+      "h": 75,
+      "cost": 29.39687317342548,
+      "title_text": "Hauptwache",
+      "place_text": "Hauptwache",
+      "title_lines": [
+        "Hauptwache"
+      ],
+      "place_lines": [
+        "Hauptwache"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Hauptwache",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 140.6699981689453,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 176,
+          "baseline_y": 370.0254270601425
+        },
+        {
+          "kind": "place",
+          "text": "Hauptwache",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 88.58000183105469,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 398.0254270601425
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 778.7257729235419,
+      "y": 304.38099301291544,
+      "w": 238,
+      "h": 93,
+      "cost": 29.731947087412664,
+      "title_text": "Rosa Weihnacht",
+      "place_text": "Rosa Weihnacht · Friedrich-Stoltze-Platz",
+      "title_lines": [
+        "Rosa Weihnacht"
+      ],
+      "place_lines": [
+        "Rosa Weihnacht ·",
+        "Friedrich-Stoltze-Platz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Rosa Weihnacht",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 180,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 180,
+          "baseline_y": 332.38099301291544
+        },
+        {
+          "kind": "place",
+          "text": "Rosa Weihnacht ·",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 120.6500015258789,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 180,
+          "baseline_y": 360.38099301291544
+        },
+        {
+          "kind": "place",
+          "text": "Friedrich-Stoltze-Platz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 153.0800018310547,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 180,
+          "baseline_y": 378.38099301291544
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "x": 922.7658272320195,
+      "y": 887,
+      "w": 266.52000427246094,
+      "h": 75,
+      "cost": 31.341618104765395,
+      "title_text": "Mainkai riverfront",
+      "place_text": "Mainkai / Fahrtor",
+      "title_lines": [
+        "Mainkai riverfront"
+      ],
+      "place_lines": [
+        "Mainkai / Fahrtor"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Mainkai riverfront",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 208.52000427246094,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 208.52000427246094,
+          "baseline_y": 915
+        },
+        {
+          "kind": "place",
+          "text": "Mainkai / Fahrtor",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 121.19000244140625,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 208.52000427246094,
+          "baseline_y": 943
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 235.68141704857373,
+      "y": 489.58003201937026,
+      "w": 234,
+      "h": 75,
+      "cost": 29.39687317342549,
+      "title_text": "Roßmarkt",
+      "place_text": "Roßmarkt",
+      "title_lines": [
+        "Roßmarkt"
+      ],
+      "place_lines": [
+        "Roßmarkt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Roßmarkt",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 113.8499984741211,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 517.5800320193703
+        },
+        {
+          "kind": "place",
+          "text": "Roßmarkt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 69.93000030517578,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 545.5800320193703
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/frankfurt-christmas-map-2026-en.webp",
+    "sha256": "ff3b70f3a8b2d1a13d34e305a32d1ccec486839815f573744cffc485fbe030a5",
+    "bytes": 350186,
+    "width": 1440,
+    "height": 1100
+  }
+}

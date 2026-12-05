@@ -38,25 +38,26 @@ for (const edition of ['ja', 'en']) {
     const timetableLabels = await article.locator('table').first().locator('tbody tr td:first-child').allTextContents();
     expect(timetableLabels.slice(0, 8).map(label => label.trim()[0])).toEqual(['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧']);
     expect(timetableLabels[8]).toContain('HEAVENUE');
-    for (const asset of [...venues.map(venue => `cologne-${venue}-real-20261205`), 'cologne-heavenue-real-20261205', 'cologne-christmas-market-3d-winter-20261205']) {
+    const mapAsset = `/assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-${edition}.webp`;
+    for (const asset of [...venues.map(venue => `cologne-${venue}-real-20261205`), 'cologne-heavenue-real-20261205', mapAsset]) {
       const image = article.locator(`img[src*="${asset}"]`);
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
     }
-    const map = article.locator('img[src="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp"]');
+    const map = article.locator(`img[src="${mapAsset}"]`);
     await expect(map).toHaveCount(1);
     // With a width-descriptor srcset, naturalWidth is density-corrected to
     // the selected layout slot. Decode the actual original separately without srcset.
     await expect(map).toHaveAttribute('width', '1440');
-    await expect(map).toHaveAttribute('height', '960');
+    await expect(map).toHaveAttribute('height', '1100');
     const originalDimensions = await map.evaluate(async node => {
       const original = new Image();
       original.src = node.src;
       await original.decode();
       return { width: original.naturalWidth, height: original.naturalHeight };
     });
-    expect(originalDimensions).toEqual({ width: 1440, height: 960 });
-    await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp');
+    expect(originalDimensions).toEqual({ width: 1440, height: 1100 });
+    await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', mapAsset);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     const relatedGuide = article.locator(`a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
     await expect(relatedGuide).toBeVisible();

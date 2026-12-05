@@ -86,7 +86,25 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。
 
-![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ（会場の位置は概略で、縮尺・道路・建物は実際と異なります）。図は8会場を表示し、HEAVENUE（Friesenplatz）は図に含まれていません。全9会場の正確な経路は下表の地図リンクをご利用ください。")
+![ケルンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+図中の1〜8は主要8会場です。HEAVENUEは番号を増やさず、表の「9（図外）」として案内しています。
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | 大聖堂前 | Roncalliplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.9405028,6.9580078) |
+| 2 | アルター・マルクト | Alter Markt | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.938497,6.9599964) |
+| 3 | ホイマルクト | Heumarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.936708,6.9606322) |
+| 4 | 港マーケット | Am Schokoladenmuseum | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.9318753,6.9639858) |
+| 5 | 天使の市場 | Neumarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.9360434,6.9476443) |
+| 6 | ニコラウス村 | Rudolfplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.9365571,6.9400767) |
+| 7 | シュタットガルテン | Venloer Straße 40 | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.942956,6.93515) |
+| 8 | メディアパーク | Im Mediapark | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.947876,6.9439663) |
+| 9（図外） | ヘブニュー | Friesenplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.9405601,6.9383736) |
+
+会場の位置・2026年の区分は[公式会場案内](https://www.koelnerweihnachtsmarkt.com/de/)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 | 行き先 | 最寄り駅・地図 | 中央駅からの目安 |
 | --- | --- | --- |

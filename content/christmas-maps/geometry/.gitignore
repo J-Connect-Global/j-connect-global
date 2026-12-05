@@ -1,0 +1,2 @@
+# Human-readable working copies; the exact gzipped snapshots are versioned.
+*.osm.json

@@ -8,6 +8,16 @@ for (const edition of ['ja', 'en']) {
     const article = page.locator('.article-body');
     await expect(page.locator('.article-hero-image')).toHaveAttribute('src', '/assets/img/events/cologne-christmas-markets-real-20261205.webp');
     await expect(page.locator('.article-hero-media .article-photo-credit')).toContainText('Dieter Jacobi');
+    const socialDimensions = await page.evaluate(async () => {
+      const source = document.querySelector('meta[property="og:image"]').content;
+      const image = new Image();
+      image.src = new URL(source).pathname;
+      await image.decode();
+      return { width: image.naturalWidth, height: image.naturalHeight };
+    });
+    expect(socialDimensions).toEqual({ width: 1200, height: 630 });
+    await expect(page.locator('meta[property="og:image:width"]')).toHaveAttribute('content', '1200');
+    await expect(page.locator('meta[property="og:image:height"]')).toHaveAttribute('content', '630');
     await expect(article).toContainText('2027');
     await expect(article).toContainText('Heumarkt');
     await expect(article.locator('table').first().locator('tbody tr')).toHaveCount(9);

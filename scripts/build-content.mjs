@@ -441,24 +441,24 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? '\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? '\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-compact">' : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
 <body>
 ${renderHeader(type, item.url)}
-${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc) : `  <main id="main-content" tabindex="-1" class="container article-main">
+${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc) : `  <main id="main-content" tabindex="-1" class="container article-main${compactHeader ? ' article-main--compact' : ''}">
     <div class="article-layout">
       <article class="article-content-shell">
         <header class="article-header${compactHeader ? ' article-header--compact' : ''}">
-          ${compactHeader ? '<div class="article-header-tools" data-article-actions>' : ''}<span class="article-kicker">${escapeHtml(item.category || config.label)}</span>${compactHeader ? '</div>' : ''}
-          <h1 class="article-title">${escapeHtml(item.title)}</h1>${compactHeader ? '' : `\n          <p class="article-summary">${escapeHtml(item.summary)}</p>`}${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
+          ${compactHeader ? '<div class="article-header-tools"><div class="article-header-meta">' : ''}<span class="article-kicker">${escapeHtml(item.category || config.label)}</span>${compactHeader ? `<span class="article-edition">2026年12月版</span></div>${renderArticleAiNotice(type, { compact: true })}</div>` : ''}
+          <h1 class="article-title">${escapeHtml(item.title)}</h1>${compactHeader ? '\n          <div class="article-header-details">' : `\n          <p class="article-summary">${escapeHtml(item.summary)}</p>`}${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
           <div class="article-meta">
             ${item.tags.map((tag) => `<span class="article-chip">${escapeHtml(tag)}</span>`).join('\n          ')}
 ${compactHeader ? '' : `${indent(renderArticleFreshness(item), 12)}${metaBlock}`}
           </div>
-${indent(renderArticleAiNotice(type, { compact: compactHeader }), 10)}
+${compactHeader ? '          </div>\n          <div class="article-header-actions" data-article-actions></div>' : indent(renderArticleAiNotice(type), 10)}
         </header>
 
 ${indent(primaryHeroMedia, 8)}
@@ -476,9 +476,9 @@ ${indent(renderRelatedSection(item, allItems), 4)}
   </main>`}
 
 ${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
-${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js"></script>
+${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js${compactHeader ? '?v=20261206-compact' : ''}"></script>
   <script src="/assets/js/main.js"></script>
-  <script src="/assets/js/social-share.js"></script>${interactiveLearn ? `\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=${photoRoleplay ? '20261203-practice-variants' : '20261203-roleplay'}" defer></script>` : ''}
+  <script src="/assets/js/social-share.js${compactHeader ? '?v=20261206-compact' : ''}"></script>${interactiveLearn ? `\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=${photoRoleplay ? '20261203-practice-variants' : '20261203-roleplay'}" defer></script>` : ''}
 </body>
 </html>
 `;
@@ -527,7 +527,7 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
 
 function renderArticleAiNotice(type, { compact = false } = {}) {
   if (compact) {
-    return '<p class="article-ai-notice">AIを活用して制作しています。<a href="/germany/ja/about/#ai-policy">生成AIの利用について</a></p>';
+    return '<a class="article-ai-link" href="/germany/ja/about/#ai-policy">AIを活用して制作</a>';
   }
   if (type === 'learn-german') {
     return `<p class="article-ai-notice">J-Connect編集部はAIを活用して制作しています。<a href="/germany/ja/about/#ai-policy">編集・AI利用方針</a> · <a href="/germany/ja/contact/">内容の訂正・お問い合わせ</a></p>`;
@@ -1058,6 +1058,8 @@ function collectTable(lines, start, context) {
 
 function renderIllustratedFoodTable(header, rows, context) {
   const cellClasses = ['media', 'name', 'local-name', 'description'];
+  const caption = context.item.slug === 'cologne-christmas-markets-2026-guide'
+    ? '\n      <caption class="article-illustrated-table-note">料理イラスト：AI生成。</caption>' : '';
   const head = `<thead role="rowgroup"><tr role="row">${header.map(label => `<th role="columnheader" scope="col">${renderInline(label, context)}</th>`).join('')}</tr></thead>`;
   const body = rows.map(row => `<tr role="row">${row.map((cell, index) => {
     const content = index === 0
@@ -1065,7 +1067,7 @@ function renderIllustratedFoodTable(header, rows, context) {
       : index === 1 ? `<span lang="de">${renderInline(cell, context)}</span>` : renderInline(cell, context);
     return `<td role="cell" class="article-illustrated-table-${cellClasses[index]}" data-label="${escapeAttribute(header[index])}">${content}</td>`;
   }).join('')}</tr>`).join('\n');
-  return `<div class="jc-table-region">\n  <div class="jc-table-wrap article-illustrated-table-wrap">\n    <table class="jc-info-table article-illustrated-table" role="table">\n      ${head}\n      <tbody role="rowgroup">\n${indent(body, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`;
+  return `<div class="jc-table-region">\n  <div class="jc-table-wrap article-illustrated-table-wrap">\n    <table class="jc-info-table article-illustrated-table" role="table">${caption}\n      ${head}\n      <tbody role="rowgroup">\n${indent(body, 8)}\n      </tbody>\n    </table>\n  </div>\n</div>`;
 }
 
 function isGermanMailTemplate(lines) {

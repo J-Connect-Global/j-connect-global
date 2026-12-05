@@ -1,22 +1,93 @@
 /* Cologne Christmas guide: compact header, numbered venues and illustrated food table. */
+  .article-main.article-main--compact{
+    padding-top:22px;
+  }
+
+  .article-header--compact{
+    gap:8px;
+  }
+
   .article-header-tools{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+  }
+
+  .article-header-meta,
+  .article-header-details,
+  .article-header-actions{
     display:flex;
     flex-wrap:wrap;
     align-items:center;
     gap:8px;
   }
 
-  .article-header-tools .jcr-article-actions{
+  .article-header--compact .article-edition,
+  .article-header--compact .article-ai-link{
+    color:var(--article-muted);
+    font-size:12px;
+    line-height:1.5;
+  }
+
+  .article-header--compact .article-ai-link{
+    flex:none;
+    text-underline-offset:3px;
+    white-space:nowrap;
+  }
+
+  .article-header--compact .article-title{
+    text-wrap:balance;
+  }
+
+  .article-header--compact .article-film-action{
+    margin:0;
+  }
+
+  .article-header--compact .jc-film-trigger{
+    min-height:34px;
+    padding:6px 11px;
+    font-size:12.5px;
+    gap:6px;
+  }
+
+  .article-header--compact .article-meta,
+  .article-header-actions .jcr-article-actions{
     display:contents;
   }
 
-  .article-header-tools .jcr-muted:empty{
+  .article-header-actions .social-share{
+    width:auto;
+    margin:0;
+  }
+
+  .article-header-actions .social-share__trigger{
+    min-height:36px;
+    padding:6px 11px;
+    border-radius:8px;
+    font-size:12.5px;
+    box-shadow:none;
+  }
+
+  .article-header-actions .jcr-my-inline{
+    white-space:nowrap;
+  }
+
+  .article-header-actions .jcr-muted:empty{
     position:absolute;
     width:1px;
     height:1px;
     overflow:hidden;
     clip-path:inset(50%);
     white-space:nowrap;
+  }
+
+  .article-header-actions .jcr-muted:not(:empty){
+    flex-basis:100%;
+  }
+
+  .article-header--compact + .article-hero-figure{
+    margin-top:0;
   }
 
   .article-body h3.venue-heading{
@@ -31,17 +102,6 @@
     scroll-margin-top:110px;
   }
 
-  .article-header--compact .article-ai-notice{
-    margin:4px 0 6px;
-    padding:0;
-    border:0;
-    background:transparent;
-  }
-
-  .article-header--compact .article-ai-notice a{
-    margin-inline-start:.5em;
-  }
-
 /* Food illustrations keep real text beside each image, including on narrow screens. */
 .jc-info-table.article-illustrated-table{
   min-width:0;
@@ -52,6 +112,15 @@
 .article-illustrated-table th:nth-child(2){width:24%}
 .article-illustrated-table th:nth-child(3){width:23%}
 .article-illustrated-table th:nth-child(4){width:34%}
+
+.article-illustrated-table-note{
+  caption-side:bottom;
+  padding:7px 12px;
+  color:var(--article-muted);
+  font-size:11px;
+  line-height:1.5;
+  text-align:right;
+}
 
 .article-illustrated-table td{
   padding:12px;
@@ -77,6 +146,19 @@
 }
 
 @media (max-width:640px){
+  .article-header-tools{
+    gap:8px;
+  }
+
+  .article-header--compact .article-edition,
+  .article-header--compact .article-ai-link{
+    font-size:11px;
+  }
+
+  .jc-info-table.article-illustrated-table{
+    display:table;
+  }
+
   .article-illustrated-table tbody tr{
     display:grid;
     grid-template-columns:104px minmax(0, 1fr);

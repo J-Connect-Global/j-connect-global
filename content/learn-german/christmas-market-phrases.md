@@ -47,63 +47,63 @@ image_url: "/assets/img/events/gluehwein-christmas-market-guide.webp"
 
 ## 会場に着いたら：案内板・営業時間・列
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| der Weihnachtsmarkt / die Weihnachtsmärkte | クリスマスマーケット |
-| der Stand / die Stände | 屋台・出店 |
-| die Bude / die Buden | 小さな屋台（口語的） |
-| die Schlange / die Schlangen | 行列 |
-| der Eingang / die Eingänge | 入口 |
-| der Ausgang / die Ausgänge | 出口 |
-| die Öffnungszeiten (Plural) | 営業時間 |
-| der Stehtisch / die Stehtische | 立ち飲み用テーブル |
-| der Lageplan / die Lagepläne | 会場案内図 |
-| der Treffpunkt / die Treffpunkte | 集合場所 |
-| die Bühne / die Bühnen | ステージ |
+**語彙・看板表現**
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Wo ist der Eingang zum Weihnachtsmarkt? | マーケットの入口はどこですか？ |
-| Bis wann hat der Markt heute geöffnet? | 今日は何時まで開いていますか？ |
-| Wo gibt es einen Lageplan? | 会場案内図はどこにありますか？ |
-| Ist das die Schlange für den Glühwein? | これはグリューワインの列ですか？ |
-| Muss man hier anstehen? | ここに並ぶ必要がありますか？ |
-| Bin ich jetzt dran? | 私の番ですか？ |
-| Wir gehören zusammen. | 私たちは一緒です。 |
-| Dürfen wir uns hier dazustellen? | ここに一緒に立ってもいいですか？ |
-| Wo findet das Konzert statt? | コンサートはどこで行われますか？ |
+- `der Weihnachtsmarkt` / `die Weihnachtsmärkte` クリスマスマーケット
+- `der Stand` / `die Stände` 屋台・出店
+- `die Bude` / `die Buden` 小さな屋台（口語的）
+- `die Schlange` / `die Schlangen` 行列
+- `der Eingang` / `die Eingänge` 入口
+- `der Ausgang` / `die Ausgänge` 出口
+- `die Öffnungszeiten (Plural)` 営業時間
+- `der Stehtisch` / `die Stehtische` 立ち飲み用テーブル
+- `der Lageplan` / `die Lagepläne` 会場案内図
+- `der Treffpunkt` / `die Treffpunkte` 集合場所
+- `die Bühne` / `die Bühnen` ステージ
+
+**実践フレーズ**
+
+- `Wo ist der Eingang zum Weihnachtsmarkt?` マーケットの入口はどこですか？
+- `Bis wann hat der Markt heute geöffnet?` 今日は何時まで開いていますか？
+- `Wo gibt es einen Lageplan?` 会場案内図はどこにありますか？
+- `Ist das die Schlange für den Glühwein?` これはグリューワインの列ですか？
+- `Muss man hier anstehen?` ここに並ぶ必要がありますか？
+- `Bin ich jetzt dran?` 私の番ですか？
+- `Wir gehören zusammen.` 私たちは一緒です。
+- `Dürfen wir uns hier dazustellen?` ここに一緒に立ってもいいですか？
+- `Wo findet das Konzert statt?` コンサートはどこで行われますか？
 
 ## 飲み物の注文：Glühwein・Punsch・mit Schuss
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| der Glühwein | 温めたスパイス入りワイン |
-| der rote Glühwein | 赤のグリューワイン |
-| der weiße Glühwein | 白のグリューワイン |
-| der Kinderpunsch | 子ども向けのノンアルコールの温かいプンシュ |
-| der Apfelpunsch | りんごのプンシュ（アルコールの有無は要確認） |
-| die heiße Schokolade | ホットチョコレート |
-| die Feuerzangenbowle | 砂糖とラム酒を使う温かいワイン系の飲み物 |
-| der Eierpunsch | 卵を使う温かいプンシュ（通常はアルコール入り） |
-| der Schuss | 追加する少量のお酒 |
-| die Sahne | クリーム |
-| die Tasse / die Tassen | 持ち手付きカップ |
-| der Becher / die Becher | カップ・容器 |
+**語彙・看板表現**
+
+- `der Glühwein` 温めたスパイス入りワイン
+- `der rote Glühwein` 赤のグリューワイン
+- `der weiße Glühwein` 白のグリューワイン
+- `der Kinderpunsch` 子ども向けのノンアルコールの温かいプンシュ
+- `der Apfelpunsch` りんごのプンシュ（アルコールの有無は要確認）
+- `die heiße Schokolade` ホットチョコレート
+- `die Feuerzangenbowle` 砂糖とラム酒を使う温かいワイン系の飲み物
+- `der Eierpunsch` 卵を使う温かいプンシュ（通常はアルコール入り）
+- `der Schuss` 追加する少量のお酒
+- `die Sahne` クリーム
+- `die Tasse` / `die Tassen` 持ち手付きカップ
+- `der Becher` / `die Becher` カップ・容器
 
 Mit Schuss? は、ラム酒やアマレットなどを追加するか尋ねる表現です。Ohne Schuss は追加しないという意味で、元のグリューワインがノンアルコールになるわけではありません。アルコールを避ける必要がある場合は飲み物そのものの原材料を確認し、分からなければ別の飲み物を選びましょう。
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Zweimal Glühwein und einmal Kinderpunsch, bitte. | グリューワイン2杯とキンダープンシュ1杯をお願いします。 |
-| Für mich einen weißen Glühwein, bitte. | 私は白のグリューワインをお願いします。 |
-| Was ist der Unterschied zwischen dem roten und dem weißen Glühwein? | 赤と白のグリューワインはどう違いますか？ |
-| Welchen Punsch können Sie empfehlen? | どのプンシュがおすすめですか？ |
-| Haben Sie auch etwas Heißes ohne Alkohol? | アルコールなしの温かい飲み物もありますか？ |
-| Ist da Rum drin? | ラム酒は入っていますか？ |
-| Eine heiße Schokolade ohne Sahne, bitte. | クリームなしのホットチョコレートをお願いします。 |
-| Ist der Punsch sehr süß? | プンシュはとても甘いですか？ |
-| Kann ich einen kleinen Schluck probieren? | 少しだけ試飲できますか？ |
-| Noch einen Kinderpunsch, bitte. | キンダープンシュをもう1杯お願いします。 |
+**実践フレーズ**
+
+- `Zweimal Glühwein und einmal Kinderpunsch, bitte.` グリューワイン2杯とキンダープンシュ1杯をお願いします。
+- `Für mich einen weißen Glühwein, bitte.` 私は白のグリューワインをお願いします。
+- `Was ist der Unterschied zwischen dem roten und dem weißen Glühwein?` 赤と白のグリューワインはどう違いますか？
+- `Welchen Punsch können Sie empfehlen?` どのプンシュがおすすめですか？
+- `Haben Sie auch etwas Heißes ohne Alkohol?` アルコールなしの温かい飲み物もありますか？
+- `Ist da Rum drin?` ラム酒は入っていますか？
+- `Eine heiße Schokolade ohne Sahne, bitte.` クリームなしのホットチョコレートをお願いします。
+- `Ist der Punsch sehr süß?` プンシュはとても甘いですか？
+- `Kann ich einen kleinen Schluck probieren?` 少しだけ試飲できますか？
+- `Noch einen Kinderpunsch, bitte.` キンダープンシュをもう1杯お願いします。
 
 | 店員の質問 | 日本語 | 返答例 |
 | --- | --- | --- |
@@ -143,29 +143,29 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 :::
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| das Pfand | デポジット・預かり金 |
-| die Pfandmarke / die Pfandmarken | 返却用の目印・トークン |
-| die Pfandrückgabe | デポジット返却 |
-| die Rückgabestelle / die Rückgabestellen | 返却場所 |
-| das Andenken / die Andenken | 記念品 |
-| das Wechselgeld | お釣り |
+**語彙・看板表現**
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Kommt das Pfand noch dazu? | デポジットは別にかかりますか？ |
-| Ist das mit oder ohne Pfand? | これはデポジット込みですか、別ですか？ |
-| Gilt das Pfand pro Tasse? | デポジットはカップ1個ごとですか？ |
-| Brauche ich die Pfandmarke für die Rückgabe? | 返却にはトークンが必要ですか？ |
-| Kann ich die Tasse an einem anderen Stand zurückgeben? | 別の屋台でもカップを返せますか？ |
-| Muss ich die Tasse hier zurückgeben? | この屋台に返さなければなりませんか？ |
-| Ich möchte diese beiden Tassen zurückgeben. | このカップ2個を返したいです。 |
-| Bekomme ich das Pfand zurück? | デポジットは返金されますか？ |
-| Ich habe die Pfandmarke leider verloren. | 残念ながらトークンをなくしました。 |
-| Kann ich die Tasse auch ohne Getränk kaufen? | 飲み物なしでカップだけ買えますか？ |
-| Gibt es die Tasse auch in einer anderen Farbe? | このカップの別の色もありますか？ |
-| Kann ich eine neue, unbenutzte Tasse bekommen? | 新品の未使用カップをいただけますか？ |
+- `das Pfand` デポジット・預かり金
+- `die Pfandmarke` / `die Pfandmarken` 返却用の目印・トークン
+- `die Pfandrückgabe` デポジット返却
+- `die Rückgabestelle` / `die Rückgabestellen` 返却場所
+- `das Andenken` / `die Andenken` 記念品
+- `das Wechselgeld` お釣り
+
+**実践フレーズ**
+
+- `Kommt das Pfand noch dazu?` デポジットは別にかかりますか？
+- `Ist das mit oder ohne Pfand?` これはデポジット込みですか、別ですか？
+- `Gilt das Pfand pro Tasse?` デポジットはカップ1個ごとですか？
+- `Brauche ich die Pfandmarke für die Rückgabe?` 返却にはトークンが必要ですか？
+- `Kann ich die Tasse an einem anderen Stand zurückgeben?` 別の屋台でもカップを返せますか？
+- `Muss ich die Tasse hier zurückgeben?` この屋台に返さなければなりませんか？
+- `Ich möchte diese beiden Tassen zurückgeben.` このカップ2個を返したいです。
+- `Bekomme ich das Pfand zurück?` デポジットは返金されますか？
+- `Ich habe die Pfandmarke leider verloren.` 残念ながらトークンをなくしました。
+- `Kann ich die Tasse auch ohne Getränk kaufen?` 飲み物なしでカップだけ買えますか？
+- `Gibt es die Tasse auch in einer anderen Farbe?` このカップの別の色もありますか？
+- `Kann ich eine neue, unbenutzte Tasse bekommen?` 新品の未使用カップをいただけますか？
 
 ### 会話例3：料金とPfandを確認する
 
@@ -190,53 +190,53 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 屋台グルメ：看板で読める料理名と注文
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| die Bratwurst / die Bratwürste | 焼きソーセージ |
-| die Currywurst | カレー風味のソースをかけたソーセージ |
-| das Brötchen / die Brötchen | 小型パン |
-| der Reibekuchen / die Reibekuchen | じゃがいもの揚げ焼き |
-| der Kartoffelpuffer / die Kartoffelpuffer | じゃがいもの揚げ焼き（別の呼び方） |
-| das Apfelmus | りんごのピューレ |
-| der Flammkuchen | 薄い生地の焼き料理 |
-| der Flammlachs | 火で炙ったサーモン |
-| die Champignons (Plural) | マッシュルーム |
-| der Lángos | ハンガリー風揚げパン |
-| die Brezel / die Brezeln | プレッツェル |
-| die gebrannten Mandeln (Plural) | 砂糖がけローストアーモンド |
-| der Lebkuchen / die Lebkuchen | 香辛料入りの焼き菓子 |
-| das Lebkuchenherz / die Lebkuchenherzen | ハート形のレープクーヘン |
-| der Stollen / die Stollen | シュトレン |
-| die Printen (Plural) | アーヘン名物の香辛料菓子 |
-| die Maronen (Plural) | 食用の栗 |
-| die Waffel / die Waffeln | ワッフル |
-| der Crêpe / die Crêpes | クレープ |
-| der Baumstriezel | 筒状に焼いた甘い菓子 |
-| die Schokofrucht / die Schokofrüchte | チョコレートがけ果物 |
-| der Senf | マスタード |
-| der Speck | ベーコン類 |
-| die Portion / die Portionen | 1人前・一皿分 |
-| die Tüte / die Tüten | 袋 |
+**語彙・看板表現**
+
+- `die Bratwurst` / `die Bratwürste` 焼きソーセージ
+- `die Currywurst` カレー風味のソースをかけたソーセージ
+- `das Brötchen` / `die Brötchen` 小型パン
+- `der Reibekuchen` / `die Reibekuchen` じゃがいもの揚げ焼き
+- `der Kartoffelpuffer` / `die Kartoffelpuffer` じゃがいもの揚げ焼き（別の呼び方）
+- `das Apfelmus` りんごのピューレ
+- `der Flammkuchen` 薄い生地の焼き料理
+- `der Flammlachs` 火で炙ったサーモン
+- `die Champignons (Plural)` マッシュルーム
+- `der Lángos` ハンガリー風揚げパン
+- `die Brezel` / `die Brezeln` プレッツェル
+- `die gebrannten Mandeln (Plural)` 砂糖がけローストアーモンド
+- `der Lebkuchen` / `die Lebkuchen` 香辛料入りの焼き菓子
+- `das Lebkuchenherz` / `die Lebkuchenherzen` ハート形のレープクーヘン
+- `der Stollen` / `die Stollen` シュトレン
+- `die Printen (Plural)` アーヘン名物の香辛料菓子
+- `die Maronen (Plural)` 食用の栗
+- `die Waffel` / `die Waffeln` ワッフル
+- `der Crêpe` / `die Crêpes` クレープ
+- `der Baumstriezel` 筒状に焼いた甘い菓子
+- `die Schokofrucht` / `die Schokofrüchte` チョコレートがけ果物
+- `der Senf` マスタード
+- `der Speck` ベーコン類
+- `die Portion` / `die Portionen` 1人前・一皿分
+- `die Tüte` / `die Tüten` 袋
 
 ![ハンブルクのクリスマスマーケットで焼かれるブラートヴルスト（2025年）](/assets/images/events/christmas-market-food-guide-1.webp "ハンブルクのクリスマスマーケットで焼かれるブラートヴルスト（2025年）。")
 
 写真：Fidan Masimova / FoodTour.info / Wikimedia Commons / CC BY 4.0。元画像は縮小・WebP変換済みです。
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Eine Bratwurst im Brötchen mit Senf, bitte. | パンにはさんだソーセージをマスタード付きでお願いします。 |
-| Eine Portion Reibekuchen mit Apfelmus, bitte. | ライベクーヘン1人前をりんごのピューレ付きでお願いします。 |
-| Einen Flammlachs im Brötchen, bitte. | 炙りサーモンのサンドを1つお願いします。 |
-| Einmal Champignons mit Knoblauchsoße, bitte. | マッシュルーム1人前をにんにくソース付きでお願いします。 |
-| Einen Crêpe mit Zimt und Zucker, bitte. | シナモンと砂糖のクレープを1つお願いします。 |
-| Hundert Gramm gebrannte Mandeln, bitte. | 砂糖がけアーモンドを100グラムお願いします。 |
-| Wie viele Stücke sind in einer Portion? | 1人前には何個入っていますか？ |
-| Kann man das zu zweit teilen? | 2人で分けられますか？ |
-| Könnten Sie die Soße separat dazugeben? | ソースを別添えにしてもらえますか？ |
-| Bitte ohne Zwiebeln. | 玉ねぎなしでお願いします。 |
-| Ist das frisch gemacht? | これは作りたてですか？ |
-| Wie lange dauert es ungefähr? | だいたいどのくらいかかりますか？ |
-| Bekomme ich noch eine Serviette? | ナプキンをもう1枚いただけますか？ |
+**実践フレーズ**
+
+- `Eine Bratwurst im Brötchen mit Senf, bitte.` パンにはさんだソーセージをマスタード付きでお願いします。
+- `Eine Portion Reibekuchen mit Apfelmus, bitte.` ライベクーヘン1人前をりんごのピューレ付きでお願いします。
+- `Einen Flammlachs im Brötchen, bitte.` 炙りサーモンのサンドを1つお願いします。
+- `Einmal Champignons mit Knoblauchsoße, bitte.` マッシュルーム1人前をにんにくソース付きでお願いします。
+- `Einen Crêpe mit Zimt und Zucker, bitte.` シナモンと砂糖のクレープを1つお願いします。
+- `Hundert Gramm gebrannte Mandeln, bitte.` 砂糖がけアーモンドを100グラムお願いします。
+- `Wie viele Stücke sind in einer Portion?` 1人前には何個入っていますか？
+- `Kann man das zu zweit teilen?` 2人で分けられますか？
+- `Könnten Sie die Soße separat dazugeben?` ソースを別添えにしてもらえますか？
+- `Bitte ohne Zwiebeln.` 玉ねぎなしでお願いします。
+- `Ist das frisch gemacht?` これは作りたてですか？
+- `Wie lange dauert es ungefähr?` だいたいどのくらいかかりますか？
+- `Bekomme ich noch eine Serviette?` ナプキンをもう1枚いただけますか？
 
 | 店員の質問 | 日本語 | 返答例 |
 | --- | --- | --- |
@@ -260,21 +260,21 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 アレルギーがある場合は、料理名や見た目だけで判断しないでください。食材だけでなく共用の調理器具や油も確認し、店員が確実に答えられない場合は注文を見送るのが安全です。Vegetarisch、vegan、glutenfrei はそれぞれ異なる意味で、相互に代用できません。
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Ist das vegetarisch? | これはベジタリアン向けですか？ |
-| Haben Sie eine vegane Variante? | ヴィーガン向けのものはありますか？ |
-| Ist das glutenfrei? | これはグルテンフリーですか？ |
-| Ist da Schweinefleisch drin? | 豚肉は入っていますか？ |
-| Ist die Wurst aus Rind oder Schwein? | このソーセージは牛肉ですか、豚肉ですか？ |
-| Enthält die Soße Milch oder Sahne? | ソースには牛乳やクリームが入っていますか？ |
-| Sind da Eier drin? | 卵は入っていますか？ |
-| Ich bin allergisch gegen Erdnüsse. | 私はピーナッツアレルギーがあります。 |
-| Ich habe eine Nussallergie. | 私はナッツアレルギーがあります。 |
-| Kann ich die Allergeninformationen sehen? | アレルゲン情報を見せてもらえますか？ |
-| Wird das in demselben Öl wie die anderen Speisen frittiert? | ほかの料理と同じ油で揚げていますか？ |
-| Können Sie Kreuzkontakt mit Nüssen ausschließen? | ナッツとの交差接触がないことを確認できますか？ |
-| Dann verzichte ich lieber darauf, danke. | それならやめておきます。ありがとうございます。 |
+**実践フレーズ**
+
+- `Ist das vegetarisch?` これはベジタリアン向けですか？
+- `Haben Sie eine vegane Variante?` ヴィーガン向けのものはありますか？
+- `Ist das glutenfrei?` これはグルテンフリーですか？
+- `Ist da Schweinefleisch drin?` 豚肉は入っていますか？
+- `Ist die Wurst aus Rind oder Schwein?` このソーセージは牛肉ですか、豚肉ですか？
+- `Enthält die Soße Milch oder Sahne?` ソースには牛乳やクリームが入っていますか？
+- `Sind da Eier drin?` 卵は入っていますか？
+- `Ich bin allergisch gegen Erdnüsse.` 私はピーナッツアレルギーがあります。
+- `Ich habe eine Nussallergie.` 私はナッツアレルギーがあります。
+- `Kann ich die Allergeninformationen sehen?` アレルゲン情報を見せてもらえますか？
+- `Wird das in demselben Öl wie die anderen Speisen frittiert?` ほかの料理と同じ油で揚げていますか？
+- `Können Sie Kreuzkontakt mit Nüssen ausschließen?` ナッツとの交差接触がないことを確認できますか？
+- `Dann verzichte ich lieber darauf, danke.` それならやめておきます。ありがとうございます。
 
 ### 会話例6：アレルゲンと共用器具について質問する
 
@@ -288,68 +288,68 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 支払い・値札・聞き返し
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| bar | 現金で |
-| nur Barzahlung | 現金払いのみ |
-| Kartenzahlung möglich | カード払い可 |
-| pro Stück | 1個あたり |
-| pro 100 g | 100グラムあたり |
-| inklusive Pfand | デポジット込み |
-| zzgl. Pfand (zuzüglich Pfand) | デポジット別 |
-| ausverkauft | 売り切れ |
-| der Kassenbon / die Kassenbons | レシート |
+**語彙・看板表現**
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Nehmen Sie auch Kreditkarten? | クレジットカードも使えますか？ |
-| Kann ich kontaktlos bezahlen? | タッチ決済できますか？ |
-| Zahlen wir hier oder an der anderen Kasse? | ここで払いますか、別のレジで払いますか？ |
-| Zusammen, bitte. | まとめてお願いします。 |
-| Könnten wir getrennt bezahlen? | 別々に払えますか？ |
-| Haben Sie Wechselgeld für einen Zwanzigeuroschein? | 20ユーロ札のお釣りはありますか？ |
-| Könnte ich bitte einen Kassenbon bekommen? | レシートをいただけますか？ |
-| Wie viel war das insgesamt? | 全部でいくらでしたか？ |
-| Meinen Sie fünfzehn oder fünfzig Euro? | 15ユーロですか、50ユーロですか？ |
-| Könnten Sie etwas langsamer sprechen? | もう少しゆっくり話していただけますか？ |
-| Können Sie mir das auf dem Schild zeigen? | 看板のどこか示していただけますか？ |
-| Entschuldigung, ich hatte zwei Portionen bestellt. | すみません、2人前注文しました。 |
+- `bar` 現金で
+- `nur Barzahlung` 現金払いのみ
+- `Kartenzahlung möglich` カード払い可
+- `pro Stück` 1個あたり
+- `pro 100 g` 100グラムあたり
+- `inklusive Pfand` デポジット込み
+- `zzgl. Pfand (zuzüglich Pfand)` デポジット別
+- `ausverkauft` 売り切れ
+- `der Kassenbon` / `die Kassenbons` レシート
+
+**実践フレーズ**
+
+- `Nehmen Sie auch Kreditkarten?` クレジットカードも使えますか？
+- `Kann ich kontaktlos bezahlen?` タッチ決済できますか？
+- `Zahlen wir hier oder an der anderen Kasse?` ここで払いますか、別のレジで払いますか？
+- `Zusammen, bitte.` まとめてお願いします。
+- `Könnten wir getrennt bezahlen?` 別々に払えますか？
+- `Haben Sie Wechselgeld für einen Zwanzigeuroschein?` 20ユーロ札のお釣りはありますか？
+- `Könnte ich bitte einen Kassenbon bekommen?` レシートをいただけますか？
+- `Wie viel war das insgesamt?` 全部でいくらでしたか？
+- `Meinen Sie fünfzehn oder fünfzig Euro?` 15ユーロですか、50ユーロですか？
+- `Könnten Sie etwas langsamer sprechen?` もう少しゆっくり話していただけますか？
+- `Können Sie mir das auf dem Schild zeigen?` 看板のどこか示していただけますか？
+- `Entschuldigung, ich hatte zwei Portionen bestellt.` すみません、2人前注文しました。
 
 価格の聞き取り例：4,50 € は vier Euro fünfzig、13 € は dreizehn Euro、30 € は dreißig Euro。数字の聞き違いが気になる場合は、表示された価格を指して確認してください。
 
 ## お土産・クリスマス雑貨・手工芸品
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| das Kunsthandwerk | 手工芸品 |
-| der Weihnachtsbaumschmuck | クリスマスツリーの飾り |
-| die Christbaumkugel / die Christbaumkugeln | クリスマスツリー用の球形飾り |
-| der Nussknacker / die Nussknacker | くるみ割り人形 |
-| das Räuchermännchen / die Räuchermännchen | お香を焚く伝統人形 |
-| die Weihnachtspyramide / die Weihnachtspyramiden | ろうそくなどで回るクリスマス飾り |
-| der Schwibbogen / die Schwibbögen | 弧状の照明飾り |
-| die Schneekugel / die Schneekugeln | スノードーム |
-| die Kerze / die Kerzen | ろうそく |
-| der Adventskranz / die Adventskränze | アドベントのリース |
-| die Krippe / die Krippen | キリスト降誕の飾り |
-| das Geschenk / die Geschenke | プレゼント |
-| die Geschenkverpackung | 贈り物用包装 |
+**語彙・看板表現**
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Ich suche ein kleines Geschenk aus Deutschland. | ドイツのちょっとしたお土産を探しています。 |
-| Ist das handgemacht? | これは手作りですか？ |
-| Wo wurde das hergestellt? | これはどこで作られましたか？ |
-| Ist das aus Holz oder aus Kunststoff? | 木製ですか、プラスチック製ですか？ |
-| Haben Sie das auch in einer kleineren Größe? | これの小さいサイズもありますか？ |
-| Darf ich mir das genauer ansehen? | もう少し近くで見てもいいですか？ |
-| Darf ich das anfassen? | 触ってもいいですか？ |
-| Gibt es das auch in Rot? | 赤色のものもありますか？ |
-| Ich nehme dieses hier. | これを買います。 |
-| Ich schaue mich noch ein bisschen um, danke. | もう少し見て回ります。ありがとうございます。 |
-| Können Sie das als Geschenk verpacken? | プレゼント用に包装していただけますか？ |
-| Können Sie es bruchsicher einpacken? | 割れないように包装していただけますか？ |
-| Kann ich zwei davon bekommen? | これを2ついただけますか？ |
+- `das Kunsthandwerk` 手工芸品
+- `der Weihnachtsbaumschmuck` クリスマスツリーの飾り
+- `die Christbaumkugel` / `die Christbaumkugeln` クリスマスツリー用の球形飾り
+- `der Nussknacker` / `die Nussknacker` くるみ割り人形
+- `das Räuchermännchen` / `die Räuchermännchen` お香を焚く伝統人形
+- `die Weihnachtspyramide` / `die Weihnachtspyramiden` ろうそくなどで回るクリスマス飾り
+- `der Schwibbogen` / `die Schwibbögen` 弧状の照明飾り
+- `die Schneekugel` / `die Schneekugeln` スノードーム
+- `die Kerze` / `die Kerzen` ろうそく
+- `der Adventskranz` / `die Adventskränze` アドベントのリース
+- `die Krippe` / `die Krippen` キリスト降誕の飾り
+- `das Geschenk` / `die Geschenke` プレゼント
+- `die Geschenkverpackung` 贈り物用包装
+
+**実践フレーズ**
+
+- `Ich suche ein kleines Geschenk aus Deutschland.` ドイツのちょっとしたお土産を探しています。
+- `Ist das handgemacht?` これは手作りですか？
+- `Wo wurde das hergestellt?` これはどこで作られましたか？
+- `Ist das aus Holz oder aus Kunststoff?` 木製ですか、プラスチック製ですか？
+- `Haben Sie das auch in einer kleineren Größe?` これの小さいサイズもありますか？
+- `Darf ich mir das genauer ansehen?` もう少し近くで見てもいいですか？
+- `Darf ich das anfassen?` 触ってもいいですか？
+- `Gibt es das auch in Rot?` 赤色のものもありますか？
+- `Ich nehme dieses hier.` これを買います。
+- `Ich schaue mich noch ein bisschen um, danke.` もう少し見て回ります。ありがとうございます。
+- `Können Sie das als Geschenk verpacken?` プレゼント用に包装していただけますか？
+- `Können Sie es bruchsicher einpacken?` 割れないように包装していただけますか？
+- `Kann ich zwei davon bekommen?` これを2ついただけますか？
 
 ### 会話例7：手工芸品を選んで贈り物にする
 
@@ -364,30 +364,30 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 家族・子ども連れ：遊び・設備・困ったとき
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| das Kinderkarussell / die Kinderkarussells | 子ども向けメリーゴーラウンド |
-| das Riesenrad / die Riesenräder | 観覧車 |
-| die Eisbahn / die Eisbahnen | アイススケートリンク |
-| der Kinderwagen / die Kinderwagen | ベビーカー |
-| der Wickelraum / die Wickelräume | おむつ替え室 |
-| die Toilette / die Toiletten | トイレ |
-| der Sicherheitsdienst | 警備スタッフ |
-| die Information | 案内所 |
-| das Fundbüro / die Fundbüros | 遺失物取扱所 |
+**語彙・看板表現**
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Was kostet eine Fahrt mit dem Karussell? | メリーゴーラウンドは1回いくらですか？ |
-| Ab welchem Alter dürfen Kinder mitfahren? | 何歳から子どもは乗れますか？ |
-| Darf ein Elternteil mitfahren? | 親も一緒に乗れますか？ |
-| Gibt es hier eine Toilette mit Wickelmöglichkeit? | おむつ替えのできるトイレはありますか？ |
-| Kommen wir mit dem Kinderwagen hier durch? | ここはベビーカーで通れますか？ |
-| Gibt es einen ruhigeren Bereich? | もう少し静かな場所はありますか？ |
-| Wo können wir uns kurz aufwärmen? | どこか少し暖まれる場所はありますか？ |
-| Entschuldigung, können Sie uns kurz helfen? | すみません、少し助けていただけますか？ |
-| Ich finde mein Kind nicht. Können Sie den Sicherheitsdienst rufen? | 子どもが見つかりません。警備員を呼んでもらえますか？ |
-| Ich habe meine Tasche verloren. Wo ist das Fundbüro? | かばんをなくしました。遺失物取扱所はどこですか？ |
+- `das Kinderkarussell` / `die Kinderkarussells` 子ども向けメリーゴーラウンド
+- `das Riesenrad` / `die Riesenräder` 観覧車
+- `die Eisbahn` / `die Eisbahnen` アイススケートリンク
+- `der Kinderwagen` / `die Kinderwagen` ベビーカー
+- `der Wickelraum` / `die Wickelräume` おむつ替え室
+- `die Toilette` / `die Toiletten` トイレ
+- `der Sicherheitsdienst` 警備スタッフ
+- `die Information` 案内所
+- `das Fundbüro` / `die Fundbüros` 遺失物取扱所
+
+**実践フレーズ**
+
+- `Was kostet eine Fahrt mit dem Karussell?` メリーゴーラウンドは1回いくらですか？
+- `Ab welchem Alter dürfen Kinder mitfahren?` 何歳から子どもは乗れますか？
+- `Darf ein Elternteil mitfahren?` 親も一緒に乗れますか？
+- `Gibt es hier eine Toilette mit Wickelmöglichkeit?` おむつ替えのできるトイレはありますか？
+- `Kommen wir mit dem Kinderwagen hier durch?` ここはベビーカーで通れますか？
+- `Gibt es einen ruhigeren Bereich?` もう少し静かな場所はありますか？
+- `Wo können wir uns kurz aufwärmen?` どこか少し暖まれる場所はありますか？
+- `Entschuldigung, können Sie uns kurz helfen?` すみません、少し助けていただけますか？
+- `Ich finde mein Kind nicht. Können Sie den Sicherheitsdienst rufen?` 子どもが見つかりません。警備員を呼んでもらえますか？
+- `Ich habe meine Tasche verloren. Wo ist das Fundbüro?` かばんをなくしました。遺失物取扱所はどこですか？
 
 ### 会話例8：子ども向けの乗り物を確認する
 
@@ -404,24 +404,24 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 店員や初対面の大人には Sie が無難です。親しい友人や、普段から du で話す同僚には du や ihr を使います。クリスマスマーケットでは一言で誘い、曜日・時刻・集合場所まで具体化すると予定を立てやすくなります。
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Hast du Lust, auf den Weihnachtsmarkt zu gehen? | クリスマスマーケットに行かない？ |
-| Wollen wir nach der Arbeit einen Glühwein trinken gehen? | 仕事の後にグリューワインを飲みに行かない？ |
-| Passt dir Samstag gegen fünf? | 土曜日の5時頃は都合がいい？ |
-| Treffen wir uns vor dem Eingang? | 入口の前で待ち合わせる？ |
-| Ich bin schon am Glühweinstand. | もうグリューワインの屋台にいるよ。 |
-| Ich komme etwa zehn Minuten später. | 10分くらい遅れて着くよ。 |
-| Der Markt ist richtig schön beleuchtet. | マーケットのイルミネーションが本当にきれいだね。 |
-| Es ist ziemlich voll heute. | 今日はかなり混んでいるね。 |
-| Hier ist es viel gemütlicher. | こっちの方がずっと居心地がいいね。 |
-| Das riecht unglaublich gut! | すごくいい匂い！ |
-| Wollen wir uns eine Portion teilen? | 1人前を分けようか？ |
-| Lass uns noch eine Runde drehen. | もう一周しよう。 |
-| Darf ich ein Foto machen? | 写真を撮ってもいいですか？ |
-| Schönen Abend noch! | よい夜を！ |
-| Eine schöne Adventszeit! | 素敵なアドベントの時期をお過ごしください！ |
-| Frohe Weihnachten! | メリークリスマス！ |
+**実践フレーズ**
+
+- `Hast du Lust, auf den Weihnachtsmarkt zu gehen?` クリスマスマーケットに行かない？
+- `Wollen wir nach der Arbeit einen Glühwein trinken gehen?` 仕事の後にグリューワインを飲みに行かない？
+- `Passt dir Samstag gegen fünf?` 土曜日の5時頃は都合がいい？
+- `Treffen wir uns vor dem Eingang?` 入口の前で待ち合わせる？
+- `Ich bin schon am Glühweinstand.` もうグリューワインの屋台にいるよ。
+- `Ich komme etwa zehn Minuten später.` 10分くらい遅れて着くよ。
+- `Der Markt ist richtig schön beleuchtet.` マーケットのイルミネーションが本当にきれいだね。
+- `Es ist ziemlich voll heute.` 今日はかなり混んでいるね。
+- `Hier ist es viel gemütlicher.` こっちの方がずっと居心地がいいね。
+- `Das riecht unglaublich gut!` すごくいい匂い！
+- `Wollen wir uns eine Portion teilen?` 1人前を分けようか？
+- `Lass uns noch eine Runde drehen.` もう一周しよう。
+- `Darf ich ein Foto machen?` 写真を撮ってもいいですか？
+- `Schönen Abend noch!` よい夜を！
+- `Eine schöne Adventszeit!` 素敵なアドベントの時期をお過ごしください！
+- `Frohe Weihnachten!` メリークリスマス！
 
 ### 会話例9：友人と待ち合わせて市場を歩く
 

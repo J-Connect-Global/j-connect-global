@@ -47,7 +47,7 @@ image_url: "/assets/img/events/gluehwein-christmas-market-guide.webp"
 
 ## 会場に着いたら：案内板・営業時間・列
 
-| ドイツ語（冠詞付き） | 日本語 |
+| ドイツ語 | 日本語 |
 | --- | --- |
 | der Weihnachtsmarkt / die Weihnachtsmärkte | クリスマスマーケット |
 | der Stand / die Stände | 屋台・出店 |
@@ -75,7 +75,7 @@ image_url: "/assets/img/events/gluehwein-christmas-market-guide.webp"
 
 ## 飲み物の注文：Glühwein・Punsch・mit Schuss
 
-| ドイツ語（冠詞付き） | 日本語 |
+| ドイツ語 | 日本語 |
 | --- | --- |
 | der Glühwein | 温めたスパイス入りワイン |
 | der rote Glühwein | 赤のグリューワイン |
@@ -143,7 +143,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 :::
 
-| ドイツ語（冠詞付き） | 日本語 |
+| ドイツ語 | 日本語 |
 | --- | --- |
 | das Pfand | デポジット・預かり金 |
 | die Pfandmarke / die Pfandmarken | 返却用の目印・トークン |
@@ -190,7 +190,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 屋台グルメ：看板で読める料理名と注文
 
-| ドイツ語（冠詞付き） | 日本語 |
+| ドイツ語 | 日本語 |
 | --- | --- |
 | die Bratwurst / die Bratwürste | 焼きソーセージ |
 | die Currywurst | カレー風味のソースをかけたソーセージ |
@@ -230,7 +230,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 | Einmal Champignons mit Knoblauchsoße, bitte. | マッシュルーム1人前をにんにくソース付きでお願いします。 |
 | Einen Crêpe mit Zimt und Zucker, bitte. | シナモンと砂糖のクレープを1つお願いします。 |
 | Hundert Gramm gebrannte Mandeln, bitte. | 砂糖がけアーモンドを100グラムお願いします。 |
-| Wie viele Stück sind in einer Portion? | 1人前には何個入っていますか？ |
+| Wie viele Stücke sind in einer Portion? | 1人前には何個入っていますか？ |
 | Kann man das zu zweit teilen? | 2人で分けられますか？ |
 | Könnten Sie die Soße separat dazugeben? | ソースを別添えにしてもらえますか？ |
 | Bitte ohne Zwiebeln. | 玉ねぎなしでお願いします。 |
@@ -288,7 +288,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 支払い・値札・聞き返し
 
-| ドイツ語（冠詞付き） | 日本語 |
+| ドイツ語 | 日本語 |
 | --- | --- |
 | bar | 現金で |
 | nur Barzahlung | 現金払いのみ |
@@ -319,7 +319,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## お土産・クリスマス雑貨・手工芸品
 
-| ドイツ語（冠詞付き） | 日本語 |
+| ドイツ語 | 日本語 |
 | --- | --- |
 | das Kunsthandwerk | 手工芸品 |
 | der Weihnachtsbaumschmuck | クリスマスツリーの飾り |
@@ -364,7 +364,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 家族・子ども連れ：遊び・設備・困ったとき
 
-| ドイツ語（冠詞付き） | 日本語 |
+| ドイツ語 | 日本語 |
 | --- | --- |
 | das Kinderkarussell / die Kinderkarussells | 子ども向けメリーゴーラウンド |
 | das Riesenrad / die Riesenräder | 観覧車 |
@@ -452,7 +452,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 | Pfand | /pfant/ | 語頭の pf は一続きに、語末 d は t のように発音。 |
 | Bratwurst | /ˈbʁaːtˌvʊʁst/ | Brat の a を長く、w は v に近く発音。 |
 | Schuss | /ʃʊs/ | sch は「シュ」に近く、u は短め。 |
-| Gemütlich | /ɡəˈmyːtlɪç/ | 強勢は müt。語末の ch は ich と同じ音。 |
+| gemütlich | /ɡəˈmyːtlɪç/ | 強勢は müt。語末の ch は ich と同じ音。 |
 
 ## 実践クイズ：現地に行く前に練習
 

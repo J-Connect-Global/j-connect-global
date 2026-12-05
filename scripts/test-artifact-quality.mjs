@@ -49,7 +49,7 @@ const fixtureRoot = fs.mkdtempSync(path.join(os.tmpdir(), "jconnect-artifact-qua
 try {
   const validRoot = path.join(fixtureRoot, "valid");
   write(validRoot, "index.html", redirectPage());
-  write(validRoot, "germany/ja/index.html", page({ title: "Germany", links: '<a href="/germany/ja/">Germany home</a>' }));
+  write(validRoot, "germany/ja/index.html", page({ title: "Germany", links: '<a href="/germany/ja/">Germany home</a><a href="https://www.google.com/maps/search/?api=1&amp;query=K%C3%B6ln">Map</a>' }));
   write(validRoot, "sitemap.xml", sitemap(["/germany/ja/"]));
   const valid = validateArtifactQuality({ siteDir: validRoot, budget: budgetWith() });
   assert.deepEqual(valid.errors, [], `clean fixture should pass:\n${valid.errors.join("\n")}`);
@@ -61,7 +61,7 @@ try {
     "germany/ja/index.html",
     page({
       title: "Germany",
-      links: '<a href="/missing/">Missing</a><a href="#absent">Fragment</a>',
+      links: '<a href="/missing/">Missing</a><a href="#absent">Fragment</a><a href="https://www.google.com/maps/search/?api=1&amp;amp;query=K%C3%B6ln">Map</a>',
       body: '<div id="duplicate"></div><span id="duplicate"></span><button aria-controls="missing-control">Open</button><img src="/pixel.svg" alt="">'
     })
   );
@@ -74,6 +74,7 @@ try {
   for (const expected of [
     /broken internal target/,
     /broken fragment/,
+    /double-escaped query parameter/,
     /duplicate id values/,
     /aria-controls references missing id/,
     /image lacks intrinsic dimensions/,

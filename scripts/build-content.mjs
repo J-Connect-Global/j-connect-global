@@ -1326,7 +1326,7 @@ function renderInline(value, context, practice = false) {
 
   text = escapeHtml(text);
   text = text.replace(/\[([^\]]+)\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g, (_, label, href) => {
-    const normalized = normalizeHref(href, context);
+    const normalized = normalizeHref(unescapeInlineHref(href), context);
     if (normalized === '#') return label;
     const token = `\u0000LINK${linkTokens.length}\u0000`;
     linkTokens.push(`<a href="${escapeAttribute(normalized)}">${label}</a>`);
@@ -1339,7 +1339,7 @@ function renderInline(value, context, practice = false) {
     text = text.replace(/(^|[\s（(])\*([^*\n]+)\*/g, '$1<em>$2</em>');
   }
   text = text.replace(/(^|[\s（(])((?:https?:\/\/)[^\s<>"）)]+[^\s<>"）).,!?])/g, (_, prefix, url) => {
-    return `${prefix}<a href="${escapeAttribute(url)}">${url}</a>`;
+    return `${prefix}<a href="${escapeAttribute(unescapeInlineHref(url))}">${url}</a>`;
   });
 
   for (const [index, html] of codeTokens.entries()) {
@@ -1351,6 +1351,14 @@ function renderInline(value, context, practice = false) {
   }
 
   return text;
+}
+
+// renderInline escapes the entire input before extracting links. Recover exactly
+// that one layer for href processing; escapeAttribute will encode the raw URL.
+function unescapeInlineHref(value) {
+  return value.replace(/&(?:amp|lt|gt|quot|#039);/g, (entity) => ({
+    '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#039;': "'"
+  })[entity]);
 }
 
 function normalizeHref(href, context) {

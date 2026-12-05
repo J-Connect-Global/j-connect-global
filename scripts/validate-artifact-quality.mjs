@@ -259,6 +259,11 @@ export function validateArtifactQuality({ siteDir, budget }) {
     for (const { attributes } of openingTags(page.staticHtml, "a")) {
       if (!attributes.has("href")) continue;
       const rawHref = attributes.get("href");
+      // parseAttributes has already decoded HTML once, as a browser would.
+      // A remaining amp; prefix on query parameters indicates double escaping.
+      if (/[?&]amp;[^&=#]+=/i.test(rawHref)) {
+        errors.push(`${page.route}: double-escaped query parameter in link URL "${rawHref}"`);
+      }
       const url = resolveUrl(rawHref, page.route);
       if (url === false) {
         errors.push(`${page.route}: malformed link URL "${rawHref}"`);

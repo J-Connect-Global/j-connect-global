@@ -211,6 +211,10 @@ window.JCONNECT_THEME = (function () {
 
 document.addEventListener("DOMContentLoaded", () => {
   window.JCONNECT_THEME?.init();
+  if (document.querySelector('.article-body,.article-hero-image')) {
+    const zoom=import('/assets/js/article-image-lightbox.js').catch(()=>{});
+    document.addEventListener('click',e=>{const a=e.target.closest?.('a.article-inline-image-zoom[target]');if(!a)return;e.preventDefault();a.removeAttribute('target');zoom.then(()=>a.click());},true);
+  }
 
   document.querySelectorAll("img[data-fallback-src]").forEach((img) => {
     window.JCONNECT_IMAGE_FALLBACK?.applyFallbackImage(img);
@@ -253,133 +257,3 @@ document.addEventListener("DOMContentLoaded", () => {
   reader.async = true;
   document.head.append(reader);
 });
-
-// Keep article image enlargement on the current page; retain the href as a fallback.
-(function () {
-  'use strict';
-
-  function initArticleLightbox() {
-    const triggers = Array.from(document.querySelectorAll('a.article-inline-image-zoom[href]'));
-    if (!triggers.length) return;
-    const english = document.documentElement.lang === 'en';
-    const copy = english ? {
-      preview: 'Enlarge image', fit: 'Fit to screen', actual: 'Actual size', close: 'Close image',
-      viewport: 'Scrollable image preview', loading: 'Loading image…', error: 'Could not load the image.'
-    } : {
-      preview: '画像を拡大', fit: '全体表示', actual: '原寸表示', close: '画像を閉じる',
-      viewport: '拡大画像の表示領域', loading: '画像を読み込んでいます…', error: '画像を読み込めませんでした。'
-    };
-    // Even in older browsers without dialog support, the original link stays in this tab.
-    triggers.forEach(link => {
-      link.removeAttribute('target');
-      link.title = copy.preview;
-      link.setAttribute('aria-label', copy.preview + (link.querySelector('img')?.alt ? ': ' + link.querySelector('img').alt : ''));
-    });
-    const dialog = document.createElement('dialog');
-    if (typeof dialog.showModal !== 'function') return;
-    dialog.id = 'jc-article-image-dialog';
-    dialog.className = 'jc-article-lightbox';
-    dialog.setAttribute('aria-label', copy.preview);
-
-    const toolbar = document.createElement('div');
-    toolbar.className = 'jc-article-lightbox-toolbar';
-    const makeButton = (label, text = label) => {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = text;
-      button.setAttribute('aria-label', label);
-      button.title = label;
-      return button;
-    };
-    const fit = makeButton(copy.fit);
-    const actual = makeButton(copy.actual);
-    const close = makeButton(copy.close, '×');
-    close.className = 'jc-article-lightbox-close';
-    toolbar.append(fit, actual, close);
-    const viewport = document.createElement('div');
-    viewport.className = 'jc-article-lightbox-viewport';
-    viewport.setAttribute('role', 'region');
-    viewport.setAttribute('aria-label', copy.viewport);
-    viewport.tabIndex = 0;
-    const canvas = document.createElement('div');
-    canvas.className = 'jc-article-lightbox-canvas';
-    const status = document.createElement('p');
-    status.className = 'jc-article-lightbox-status';
-    status.setAttribute('role', 'status');
-    viewport.append(canvas);
-    dialog.append(toolbar, viewport, status);
-    document.body.append(dialog);
-
-    let lastTrigger = null;
-    let lastScroll = null;
-    let currentImage = null;
-    function setActualSize(enabled) {
-      dialog.classList.toggle('is-actual-size', enabled);
-      fit.setAttribute('aria-pressed', String(!enabled));
-      actual.setAttribute('aria-pressed', String(enabled));
-      viewport.scrollLeft = 0;
-      viewport.scrollTop = 0;
-    }
-    function openImage(link) {
-      if (dialog.open) return true;
-      const source = new URL(link.href, location.href);
-      if (source.origin !== location.origin || !/^\/assets\/(?:img|images)\/.+\.(?:svg|webp|png|jpe?g)$/i.test(source.pathname)) return false;
-      const image = document.createElement('img');
-      image.alt = link.querySelector('img')?.alt || '';
-      image.hidden = true;
-      currentImage = image;
-      canvas.replaceChildren(image);
-      status.hidden = false;
-      status.textContent = copy.loading;
-      fit.disabled = actual.disabled = true;
-      setActualSize(false);
-      lastScroll = { left: window.scrollX, top: window.scrollY };
-      try { dialog.showModal(); }
-      catch { canvas.replaceChildren(); currentImage = null; lastScroll = null; return false; }
-      lastTrigger = link;
-      document.documentElement.classList.add('jc-article-lightbox-open');
-      close.focus({ preventScroll: true });
-      image.addEventListener('load', () => {
-        if (currentImage !== image || !dialog.open) return;
-        image.hidden = false;
-        status.hidden = true;
-        fit.disabled = actual.disabled = false;
-      }, { once: true });
-      image.addEventListener('error', () => {
-        if (currentImage !== image || !dialog.open) return;
-        status.textContent = copy.error;
-      }, { once: true });
-      // Do not use currentSrc: responsive thumbnails can be smaller than the original.
-      image.src = source.href;
-      return true;
-    }
-    triggers.forEach(link => {
-      link.setAttribute('role', 'button');
-      link.setAttribute('aria-haspopup', 'dialog');
-      link.setAttribute('aria-controls', dialog.id);
-      link.addEventListener('click', event => {
-        if (!event.defaultPrevented && event.button === 0 && openImage(link)) event.preventDefault();
-      });
-      link.addEventListener('keydown', event => {
-        if (event.key === ' ') { event.preventDefault(); link.click(); }
-      });
-    });
-    fit.addEventListener('click', () => setActualSize(false));
-    actual.addEventListener('click', () => setActualSize(true));
-    close.addEventListener('click', () => dialog.close());
-    dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-    dialog.addEventListener('close', () => {
-      if (dialog.open) return;
-      document.documentElement.classList.remove('jc-article-lightbox-open');
-      currentImage = null;
-      canvas.replaceChildren();
-      if (lastTrigger?.isConnected) lastTrigger.focus({ preventScroll: true });
-      if (lastScroll) window.scrollTo({ ...lastScroll, behavior: 'instant' });
-      lastTrigger = null;
-      lastScroll = null;
-    });
-  }
-
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initArticleLightbox);
-  else initArticleLightbox();
-})();

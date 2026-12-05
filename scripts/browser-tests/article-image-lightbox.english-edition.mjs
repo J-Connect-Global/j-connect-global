@@ -89,3 +89,39 @@ for (const edition of ['ja', 'en']) {
     expect(context.pages().length).toBe(pages);
   });
 }
+
+for (const edition of ['ja','en']) {
+  for (const article of ['living/anmeldung-guide','learn-german/appointment-phrase','events/cologne-christmas-markets-2026-guide']) {
+    test('Article hero opens in place: '+edition+' '+article, async ({page,context}) => {
+      await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+      const response=await page.goto('/germany/'+edition+'/'+article+'/');
+      expect(response.ok()).toBe(true);
+      const hero=page.locator('img.article-hero-image').first();
+      await expect(hero).toHaveAttribute('aria-haspopup','dialog');
+      await expect(hero).toHaveAttribute('tabindex','0');
+      const src=await hero.getAttribute('src'), url=page.url(), tabs=context.pages().length;
+      await hero.press('Enter');
+      const modal=page.locator('#jc-article-image-dialog');
+      await expect(modal).toBeVisible();
+      await expect(modal.locator('img')).toHaveAttribute('src',new URL(src,url).href);
+      await expect(modal.locator('img')).toBeVisible();
+      await page.keyboard.press('Escape');
+      await expect(modal).not.toBeVisible();
+      await expect(hero).toBeFocused();
+      expect(page.url()).toBe(url);
+      expect(context.pages().length).toBe(tabs);
+      await expect(page.locator('.brand-logo')).not.toHaveAttribute('aria-haspopup','dialog');
+      const bare=page.locator('.article-body img.jc-article-image-trigger').first();
+      if(await bare.count()) await expect(bare).toHaveAttribute('role','button');
+    });
+  }
+}
+test('Article viewer assets are not loaded by the events listing', async ({page})=>{
+  const viewerRequests=[];
+  page.on('request',req=>{if(/\/article-image-lightbox\.(?:js|css)(?:\?|$)/.test(req.url()))viewerRequests.push(req.url());});
+  await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+  const response=await page.goto('/germany/ja/events/');
+  expect(response.ok()).toBe(true);
+  await expect(page.locator('#jc-article-image-dialog')).toHaveCount(0);
+  expect(viewerRequests).toEqual([]);
+});

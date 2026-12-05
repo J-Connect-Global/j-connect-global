@@ -80,11 +80,14 @@ for (const edition of ['ja', 'en']) {
     // Simulate an unavailable original without touching the actual asset or thumbnail.
     await link.evaluate(node => node.setAttribute('href', '/assets/images/living/nonexistent-lightbox-test.webp'));
     await page.route('**/nonexistent-lightbox-test.webp', route => route.fulfill({ status: 404, body: '' }));
-    await link.click();
+    // Locators are resolved on every action, so the original href no longer matches.
+    const unavailableLink = page.locator('a.article-inline-image-zoom[href="/assets/images/living/nonexistent-lightbox-test.webp"]');
+    await unavailableLink.click();
     await expect(dialog.getByRole('status')).toHaveText(edition === 'ja' ? '画像を読み込めませんでした。' : 'Could not load the image.');
     await expect(dialog.getByRole('button', { name: edition === 'ja' ? '原寸表示' : 'Actual size' })).toBeDisabled();
     await close.click();
     await expect(dialog).not.toBeVisible();
+    await expect(unavailableLink).toBeFocused();
     expect(page.url()).toBe(originalUrl);
     expect(context.pages().length).toBe(pages);
   });

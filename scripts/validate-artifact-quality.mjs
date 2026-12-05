@@ -324,6 +324,16 @@ export function validateArtifactQuality({ siteDir, budget }) {
       scriptUrls.push(url.pathname);
     }
 
+    // common.js loads the viewer only on article-content pages. Account for
+    // these initial, conditional assets as well as static HTML references.
+    const hasArticleMedia = /class\s*=\s*["'](?:[^"']*?\s)?(?:article-body|article-hero-image)(?=\s|["'])/i.test(page.staticHtml);
+    if (hasArticleMedia && scriptUrls.includes("/assets/js/common.js")) {
+      if (!stylesheetUrls.includes("/assets/css/article-image-lightbox.css")) stylesheetUrls.push("/assets/css/article-image-lightbox.css");
+      if (!scriptUrls.includes("/assets/js/article-image-lightbox.js")) scriptUrls.push("/assets/js/article-image-lightbox.js");
+    } else if (hasArticleMedia && page.template === "article") {
+      errors.push(page.route + ": article image viewer requires common.js");
+    }
+
     for (const duplicate of duplicateValues(stylesheetUrls)) {
       errors.push(`${page.route}: duplicate stylesheet reference ${duplicate}`);
     }

@@ -1,5 +1,14 @@
 import { test, expect } from '@playwright/test';
 
+async function scrollToTop(page) {
+  // Cookie-dialog focus restoration can leave an in-flight smooth scroll.
+  // Measure the initial viewport only after an instant reset has reached zero.
+  await page.evaluate(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }));
+  await expect.poll(() => page.evaluate(() => window.scrollY), {
+    message: 'The page must be at the top before opening-layout checks or screenshots',
+  }).toBe(0);
+}
+
 for (const edition of ['ja', 'en']) {
   test(`Cologne Christmas guide is readable and its venue assets load (${edition})`, async ({ page }, testInfo) => {
     test.setTimeout(60_000);
@@ -48,7 +57,7 @@ for (const edition of ['ja', 'en']) {
       });
       for (const overlap of overlaps) expect(overlap, 'Share, save, checklist and My J-Connect should share a row').toBeGreaterThan(0);
     }
-    await page.evaluate(() => window.scrollTo(0, 0));
+    await scrollToTop(page);
     const openingLayout = await page.evaluate(() => {
       const siteHeader = document.querySelector('.site-header').getBoundingClientRect();
       const articleHeader = document.querySelector('.article-header').getBoundingClientRect();
@@ -56,12 +65,14 @@ for (const edition of ['ja', 'en']) {
       const heading = document.querySelector('.article-header h1').getBoundingClientRect();
       const hero = document.querySelector('.article-hero-image').getBoundingClientRect();
       return {
+        scrollY: window.scrollY,
         leadingGap: articleHeader.top - siteHeader.bottom,
         heroGap: hero.top - articleHeader.bottom,
         toolsBeforeTitle: tools.bottom <= heading.top + 1,
         visibleHero: Math.min(hero.bottom, innerHeight) - Math.max(hero.top, siteHeader.bottom),
       };
     });
+    expect(openingLayout.scrollY).toBe(0);
     expect(openingLayout.toolsBeforeTitle).toBe(true);
     expect(openingLayout.leadingGap).toBeGreaterThanOrEqual(-1);
     expect(openingLayout.leadingGap).toBeLessThanOrEqual(48);
@@ -203,6 +214,7 @@ for (const edition of ['ja', 'en']) {
     const relatedGuide = article.locator(`a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
     await expect(relatedGuide).toBeVisible();
     expect((await page.request.get(`/germany/${edition}/events/columns/christmas-market-food-guide/`)).ok()).toBe(true);
+    await scrollToTop(page);
     await page.screenshot({ path: testInfo.outputPath(`cologne-${edition}-${testInfo.project.name}.png`), fullPage: true });
   });
 }

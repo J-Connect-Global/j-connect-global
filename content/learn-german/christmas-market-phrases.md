@@ -105,12 +105,12 @@ Mit Schuss? は、ラム酒やアマレットなどを追加するか尋ねる�
 - `Kann ich einen kleinen Schluck probieren?` 少しだけ試飲できますか？
 - `Noch einen Kinderpunsch, bitte.` キンダープンシュをもう1杯お願いします。
 
-| 店員の質問 | 日本語 | 返答例 |
-| --- | --- | --- |
-| Rot oder weiß? | 赤ですか、白ですか？ | Rot, bitte.（赤でお願いします。） |
-| Mit oder ohne Schuss? | 追加のお酒はありですか、なしですか？ | Ohne, bitte.（なしでお願いします。） |
-| Mit Sahne? | クリームをのせますか？ | Ja, gerne.（はい、お願いします。） |
-| Sonst noch etwas? | ほかにも何かいかがですか？ | Nein, danke. Das ist alles.（いいえ、以上です。） |
+**店員からの質問と返答**
+
+- `Rot oder weiß?` 赤ですか、白ですか？ **→** `Rot, bitte.` 赤でお願いします。
+- `Mit oder ohne Schuss?` 追加のお酒はありですか、なしですか？ **→** `Ohne, bitte.` なしでお願いします。
+- `Mit Sahne?` クリームをのせますか？ **→** `Ja, gerne.` はい、お願いします。
+- `Sonst noch etwas?` ほかにも何かいかがですか？ **→** `Nein, danke. Das ist alles.` いいえ、以上です。
 
 ### 会話例1：グリューワインを2種類頼む
 
@@ -238,12 +238,12 @@ Pfand はカップなどを返したときに返金される預かり金です�
 - `Wie lange dauert es ungefähr?` だいたいどのくらいかかりますか？
 - `Bekomme ich noch eine Serviette?` ナプキンをもう1枚いただけますか？
 
-| 店員の質問 | 日本語 | 返答例 |
-| --- | --- | --- |
-| Mit Senf oder Ketchup? | マスタードですか、ケチャップですか？ | Mit Senf, bitte.（マスタードでお願いします。） |
-| Mit Apfelmus? | りんごのピューレをつけますか？ | Ja, bitte.（はい、お願いします。） |
-| Wie viel darf es sein? | 量はどのくらいにしますか？ | Hundert Gramm, bitte.（100グラムお願いします。） |
-| Ist es zum Mitnehmen? | 持ち帰りですか？ | Ja, bitte.（はい、お願いします。） |
+**店員からの質問と返答**
+
+- `Mit Senf oder Ketchup?` マスタードですか、ケチャップですか？ **→** `Mit Senf, bitte.` マスタードでお願いします。
+- `Mit Apfelmus?` りんごのピューレをつけますか？ **→** `Ja, bitte.` はい、お願いします。
+- `Wie viel darf es sein?` 量はどのくらいにしますか？ **→** `Hundert Gramm, bitte.` 100グラムお願いします。
+- `Ist es zum Mitnehmen?` 持ち帰りですか？ **→** `Ja, bitte.` はい、お願いします。
 
 ### 会話例5：料理の量とトッピングを指定する
 
@@ -436,40 +436,34 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 文法・発音：丸暗記から応用へ
 
-| 文法の型 | 例文 | 使い方 |
-| --- | --- | --- |
-| 男性名詞：対格 | Ich hätte gern einen Glühwein. | der Glühwein は注文の目的語になると einen Glühwein。 |
-| 女性・中性名詞：対格 | Eine Bratwurst und ein Brötchen, bitte. | 女性の eine、中性の ein はこの形のままです。 |
-| 回数・個数の指定 | Zweimal Kinderpunsch, bitte. | einmal、zweimal は屋台の注文で便利な言い方です。 |
-| mit と ohne | Mit einem Schuss, ohne einen Schuss. | mit は3格（与格）、ohne は4格（対格）を取ります。 |
-| 丁寧な依頼 | Könnten Sie mir bitte helfen? | Könnten Sie ...? で相手に丁寧にお願いできます。 |
-| 条件の確認 | Ist das wirklich alkoholfrei? | wirklich や komplett を加えると、条件をより明確に確認できます。 |
+- **男性名詞：対格** `Ich hätte gern einen Glühwein.` der Glühwein は注文の目的語になると einen Glühwein。
+- **女性・中性名詞：対格** `Eine Bratwurst und ein Brötchen, bitte.` 女性の eine、中性の ein はこの形のままです。
+- **回数・個数の指定** `Zweimal Kinderpunsch, bitte.` einmal、zweimal は屋台の注文で便利な言い方です。
+- **mit と ohne** `Mit einem Schuss, ohne einen Schuss.` mit は3格（与格）、ohne は4格（対格）を取ります。
+- **丁寧な依頼** `Könnten Sie mir bitte helfen?` Könnten Sie ...? で相手に丁寧にお願いできます。
+- **条件の確認** `Ist das wirklich alkoholfrei?` wirklich や komplett を加えると、条件をより明確に確認できます。
 
-| 単語 | IPA | 発音のポイント |
-| --- | --- | --- |
-| Weihnachtsmarkt | /ˈvaɪ̯naxtsˌmaʁkt/ | W は英語の v に近く、ei は「アイ」に近い音。 |
-| Glühwein | /ˈɡlyːˌvaɪ̯n/ | ü は「イ」の舌の位置で唇を丸め、長めに発音。 |
-| Pfand | /pfant/ | 語頭の pf は一続きに、語末 d は t のように発音。 |
-| Bratwurst | /ˈbʁaːtˌvʊʁst/ | Brat の a を長く、w は v に近く発音。 |
-| Schuss | /ʃʊs/ | sch は「シュ」に近く、u は短め。 |
-| gemütlich | /ɡəˈmyːtlɪç/ | 強勢は müt。語末の ch は ich と同じ音。 |
+- **Weihnachtsmarkt** `/ˈvaɪ̯naxtsˌmaʁkt/` W は英語の v に近く、ei は「アイ」に近い音。
+- **Glühwein** `/ˈɡlyːˌvaɪ̯n/` ü は「イ」の舌の位置で唇を丸め、長めに発音。
+- **Pfand** `/pfant/` 語頭の pf は一続きに、語末 d は t のように発音。
+- **Bratwurst** `/ˈbʁaːtˌvʊʁst/` Brat の a を長く、w は v に近く発音。
+- **Schuss** `/ʃʊs/` sch は「シュ」に近く、u は短め。
+- **gemütlich** `/ɡəˈmyːtlɪç/` 強勢は müt。語末の ch は ich と同じ音。
 
 ## 実践クイズ：現地に行く前に練習
 
-| 日本語 | 空欄 |
-| --- | --- |
-| グリューワインを1杯お願いします。 | ___ Glühwein, bitte. |
-| 追加のお酒なしでお願いします。 | Ohne ___, bitte. |
-| デポジットはいくらですか？ | Wie hoch ist das ___? |
-| このカップを返したいです。 | Ich möchte diese Tasse ___. |
-| カードで払えますか？ | Kann ich mit ___ bezahlen? |
-| ソーセージをマスタード付きでお願いします。 | Eine Bratwurst mit ___, bitte. |
-| これは完全にアルコールなしですか？ | Ist das komplett ___? |
-| 100グラムの砂糖がけアーモンドをお願いします。 | Hundert Gramm gebrannte ___, bitte. |
-| これは手作りですか？ | Ist das ___? |
-| もう少しゆっくり話していただけますか？ | Könnten Sie etwas ___ sprechen? |
-| どこにおむつ替え室がありますか？ | Wo gibt es einen ___? |
-| 入口の前で待ち合わせようか？ | Treffen wir uns vor dem ___? |
+- **グリューワインを1杯お願いします。** `___ Glühwein, bitte.`
+- **追加のお酒なしでお願いします。** `Ohne ___, bitte.`
+- **デポジットはいくらですか？** `Wie hoch ist das ___?`
+- **このカップを返したいです。** `Ich möchte diese Tasse ___.`
+- **カードで払えますか？** `Kann ich mit ___ bezahlen?`
+- **ソーセージをマスタード付きでお願いします。** `Eine Bratwurst mit ___, bitte.`
+- **これは完全にアルコールなしですか？** `Ist das komplett ___?`
+- **100グラムの砂糖がけアーモンドをお願いします。** `Hundert Gramm gebrannte ___, bitte.`
+- **これは手作りですか？** `Ist das ___?`
+- **もう少しゆっくり話していただけますか？** `Könnten Sie etwas ___ sprechen?`
+- **どこにおむつ替え室がありますか？** `Wo gibt es einen ___?`
+- **入口の前で待ち合わせようか？** `Treffen wir uns vor dem ___?`
 
 解答（上から順番）：Einen / Schuss / Pfand / zurückgeben / Karte / Senf / alkoholfrei / Mandeln / handgemacht / langsamer / Wickelraum / Eingang
 

@@ -64,10 +64,10 @@ image_credit: "J-Connect"
 | 旧市街（Alter Markt） | 11/23〜12/23 | 毎日11:00–22:00 |
 | 旧市街（Heumarkt） | 11/23〜2027/1/10 | 11:00–22:00、12/26以降11:00–21:00。12/24・25休業 |
 | ニコラウス村（Rudolfplatz） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 |
-| 港（Schokoladenmuseum前） | 11/13〜12/23、12/26〜2027/1/3 | 日〜木11:00–21:00、金・土11:00–22:00。12/31は20:00まで |
+| 港（Schokoladenmuseum前） | 11/13〜12/23、12/26〜2027/1/3 | 日〜木11:00–21:00、金・土11:00–22:00。11/15は13時、11/22は18時開場。12/24・25休業、12/31は20:00まで |
 | Stadtgarten | 11/13〜12/23 | 月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場 |
-| HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00 |
-| Santas Weihnachtsmarkt（MediaPark） | 11/19〜12/23 | 観光局掲載の12月日程は通常11:00〜20:00または21:00。日別の案内を確認 |
+| HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業 |
+| Santas Weihnachtsmarkt（MediaPark） | 11/19〜12/23 | 月〜土12:00–22:00、日12:00–21:00（主催者発表）。観光局の日別案内とは異なる場合があるため、主催者の最新情報を優先。 |
 :::
 
 天使の市場とニコラウス村では通常、グリューワインの屋台が1時間長く営業します。11月22日のTotensonntagは会場によって休業・短縮営業が異なります。
@@ -86,7 +86,7 @@ image_credit: "J-Connect"
 
 主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。
 
-![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-orientation-20261204.svg "会場位置の概略図（縮尺・道路は実際と異なります）。各会場への地図リンクは下表から。")
+![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ（会場の位置は概略で、縮尺・道路・建物は実際と異なります）。図は8会場を表示し、HEAVENUE（Friesenplatz）は図に含まれていません。全9会場の正確な経路は下表の地図リンクをご利用ください。")
 
 | 行き先 | 最寄り駅・地図 | 中央駅からの目安 |
 | --- | --- | --- |
@@ -170,7 +170,7 @@ image_credit: "J-Connect"
 
 ケルンタワーの前にギフトボックス風の屋台と屋根付きの休憩場所が登場。アイスシュトックやグループ向け体験もあります。空中のサンタそり体験「Santa in the Sky」は観光局によるとチケット販売ではなく抽選方式です。
 
-[観光局の最新日別案内](https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt) ／ [MediaPark公式案内](https://www.mediapark.de/en/veranstaltungen/santas-weihnachtsmarkt/)
+[主催者の営業時間](https://santas-weihnachtsmarkt.de/oeffnungszeiten/) ／ [MediaPark公式案内](https://www.mediapark.de/en/veranstaltungen/santas-weihnachtsmarkt/)
 
 ## 会場比較：雰囲気・写真映え・子連れ
 
@@ -285,7 +285,7 @@ Heumarktの屋外リンクは11月23日〜2027年1月10日、12月24・25日は�
 
 ### ケルンのクリスマスマーケットは何時から何時まで？
 
-多くの主要会場は11時から21時または22時まで。Stadtgartenは平日16時、HEAVENUEは平日14時からです。
+多くの主要会場は11時から21時または22時まで。Stadtgartenは平日16時、HEAVENUEは月〜木14時、金〜日12時からです。
 
 ### 一番おすすめの会場は？
 

@@ -145,7 +145,8 @@
 
 window.JCONNECT_THEME = (function () {
   const STORAGE_KEY = "jconnect-theme";
-  const THEMES = new Set(["light", "dark"]);
+  const THEMES = new Set(["light", "dark", "system"]);
+  const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
   const english = document.documentElement.lang === "en";
   const DARK_LABEL = english ? "Switch to dark mode" : "ダークモードに切り替え";
   const LIGHT_LABEL = english ? "Switch to light mode" : "ライトモードに切り替え";
@@ -177,22 +178,25 @@ window.JCONNECT_THEME = (function () {
   }
 
   function applyTheme(theme, persist) {
-    const nextTheme = THEMES.has(theme) ? theme : "light";
+    const preference = THEMES.has(theme) ? theme : "light";
+    const nextTheme = preference === "system" ? (systemTheme.matches ? "dark" : "light") : preference;
     document.documentElement.dataset.theme = nextTheme;
     document.documentElement.style.colorScheme = nextTheme;
     if (persist) {
       try {
-        window.localStorage.setItem(STORAGE_KEY, nextTheme);
+        window.localStorage.setItem(STORAGE_KEY, preference);
       } catch {
         /* localStorage can be unavailable in restrictive browser modes. */
       }
     }
     updateButtons(nextTheme);
+    window.dispatchEvent(new Event('jcr-theme-changed'));
     return nextTheme;
   }
 
   function init() {
-    applyTheme(currentTheme(), false);
+    applyTheme(savedTheme() || currentTheme(), false);
+    systemTheme.addEventListener('change', () => { if(savedTheme()==='system') applyTheme('system',false); });
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       if (button.dataset.themeToggleBound === "true") return;
       button.dataset.themeToggleBound = "true";
@@ -213,24 +217,38 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   const edition = location.pathname.startsWith('/germany/en/') ? 'en' : location.pathname.startsWith('/germany/ja/') ? 'ja' : '';
   if (!edition) return;
-  const editionRoot = '/germany/' + edition + '/';
-  const menu = document.querySelector('.category-dropdown');
-  if (menu && !menu.querySelector(`a[href="${editionRoot}my/"]`)) {
-    const link = document.createElement('a');
-    link.href = editionRoot + 'my/';
-    link.textContent = 'My J-Connect';
-    if (location.pathname === editionRoot + 'my/') link.setAttribute('aria-current', 'page');
-    menu.querySelector(`a[href="${editionRoot}tools/"]`)?.after(link);
+  const menu = document.querySelector('.site-header .category-dropdown');
+  const ribbon = [...document.querySelectorAll('.site-header .header-nav a')];
+  if (menu && ribbon.length) {
+    const root = '/germany/' + edition + '/';
+    const links = [...menu.querySelectorAll('a')];
+    const tools = links.find(link => link.pathname === root + 'tools/');
+    const about = links.find(link => link.pathname === root + 'about/');
+    const icons = new Map([
+      ['tools/','✨'], ['', '🏠'], ['living/','📋'], ['living/travel/','🧳'],
+      ['events/','📰'], ['learn-german/','📚'], ['community/','💬'], ['jobs/','💼'], ['about/','ℹ️']
+    ]);
+    function decorate(link) {
+      const emoji = document.createElement('span');
+      emoji.setAttribute('aria-hidden', 'true');
+      emoji.textContent = icons.get(link.pathname.slice(root.length)) || '•';
+      const label = document.createElement('span');
+      label.textContent = link.textContent.trim();
+      const copy = link.cloneNode(false);
+      copy.append(emoji, label);
+      return copy;
+    }
+    menu.replaceChildren(...[tools, ...ribbon, about].filter(Boolean).map(decorate));
   }
   if (!document.querySelector('.site-header .header-actions, [data-jc-ai-search], [data-jc-my], main .article-body')) return;
-  const css = '/assets/css/jc-reader-tools.css?v=20261202b';
+  const css = '/assets/css/jc-reader-tools.css?v=20261204-otp-appearance';
   if (!document.querySelector('link[href="' + css + '"]')) {
     const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css;
     document.head.append(link);
   }
   if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261203a';
+  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261204-profile';
   reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);

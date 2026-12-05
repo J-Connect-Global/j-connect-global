@@ -5,7 +5,7 @@ import {database} from '../test-support/my-sync-db.mjs';
 const my = '/germany/ja/my/';
 const article = '/germany/ja/living/anmeldung-guide/';
 const provider = 'https://jctesting.supabase.co';
-const config = {url:provider, publishableKey:'sb_publishable_testonly'};
+const config = {url:provider, publishableKey:'sb_publishable_testonly',emailOtp:true};
 const savedKey = 'jconnectLivingSavedArticles';
 const tasksKey = 'jconnectMyTasksV1';
 
@@ -32,10 +32,19 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
         codes.set(code,url.searchParams.get('code_challenge'));
         return route.fulfill({status:302,headers:{location:url.searchParams.get('redirect_to')+'?code='+code}});
       }
-      if (url.pathname === '/auth/v1/token') {
-        const {auth_code,code_verifier} = req.postDataJSON();
-        expect(createHash('sha256').update(code_verifier).digest('base64url')).toBe(codes.get(auth_code));
-        codes.delete(auth_code);
+      if (url.pathname === '/auth/v1/otp') {
+        expect(req.postDataJSON().email).toBe('reader@example.invalid');
+        return route.fulfill({headers,json:{}});
+      }
+      if (url.pathname === '/auth/v1/verify' && req.postDataJSON().token !== '123456') {
+        return route.fulfill({status:403,headers,json:{message:'Invalid code',code:'otp_expired'}});
+      }
+      if (url.pathname === '/auth/v1/token' || url.pathname === '/auth/v1/verify') {
+        if(url.pathname === '/auth/v1/token'){
+          const {auth_code,code_verifier} = req.postDataJSON();
+          expect(createHash('sha256').update(code_verifier).digest('base64url')).toBe(codes.get(auth_code));
+          codes.delete(auth_code);
+        }
         const claims = await backend.session(uid);
         const exp = Math.floor(Date.now()/1000)+3600;
         const token = ['eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9',Buffer.from(JSON.stringify({...claims,exp})).toString('base64url'),'dGVzdA'].join('.');
@@ -45,6 +54,7 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
       }
       if (url.pathname === '/auth/v1/logout') return route.fulfill({status:204,headers});
       const who = users.get(req.headers().authorization?.replace('Bearer ',''));
+      if (url.pathname === '/auth/v1/user' && who) return route.fulfill({headers,json:{id:uid,email:'reader@example.invalid',aud:'authenticated',role:'authenticated',app_metadata:{provider:'email'},user_metadata:{},identities:[]}});
       try {
         if (url.pathname.endsWith('/my_jconnect_consent')) {
           await backend.as(who,'select public.my_jconnect_consent($1)',[req.postDataJSON().policy]);
@@ -67,9 +77,26 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     return {context,page};
   }
   async function login(page) {
+    await page.getByRole('button',{name:'プロフィール・ログイン',exact:true}).click();
+    await page.getByRole('button',{name:'ログイン・新規登録',exact:true}).click();
     await page.locator('[data-sync-consent]').check();
     await page.getByRole('button',{name:'Googleでログイン'}).click();
     await expect(page.locator('[data-jcr-account] [role=status]')).toHaveText('同期済み');
+  }
+  async function emailLogin(page) {
+    await page.getByRole('button',{name:'プロフィール・ログイン',exact:true}).click();
+    await page.getByRole('button',{name:'ログイン・新規登録',exact:true}).click();
+    await page.locator('[data-sync-consent]').check();
+    await page.getByLabel('メールアドレス',{exact:true}).fill('reader@example.invalid');
+    await page.getByRole('button',{name:'確認コードを送信',exact:true}).click();
+    await page.getByLabel('確認コード',{exact:true}).fill('000000');
+    await page.getByRole('button',{name:'確認してログイン',exact:true}).click();
+    await expect(page.locator('[data-jcr-account] [role=status]')).toContainText('ログインできませんでした');
+    expect(await page.evaluate(()=>localStorage.getItem('jcr-auth-v1'))).toBeNull();
+    await page.getByLabel('確認コード',{exact:true}).fill('123456');
+    await page.getByRole('button',{name:'確認してログイン',exact:true}).click();
+    await expect(page.locator('[data-jcr-account] [role=status]')).toHaveText('同期済み');
+    await page.getByRole('button',{name:'閉じる',exact:true}).click();
   }
   // Focus/visibility is a normal automatic refresh entry point, in addition to the poll timer.
   const resume = p => p.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
@@ -83,10 +110,20 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     await login(pc);
     await expect(pc.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(1);
     const {context:phoneContext,page:phone} = await device(true);
-    await login(phone);
+    await emailLogin(phone);
     await expect(phone.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('予約する');
     await expect(phone.locator('[data-jcr-tasks] input[type=date]')).toHaveValue('2026-12-10');
     await expect(phone.locator('[data-jcr-saved] a')).toHaveAttribute('href',article);
+    // A user-selected image is resized and synchronized in the existing account document.
+    await pc.getByRole('button',{name:'プロフィール・ログイン中',exact:true}).click();
+    await pc.getByRole('button',{name:'プロフィール設定',exact:true}).click();
+    const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWNgYGD4DwABBAEAHnOcQAAAAABJRU5ErkJggg==','base64');
+    await pc.locator('#jcr-profile-photo').setInputFiles({name:'avatar.png',mimeType:'image/png',buffer:png});
+    await expect(pc.locator('.jcr-profile-avatar img')).toHaveAttribute('src',/^data:image\/jpeg;base64,/);
+    await synced(pc);
+    await pc.getByRole('button',{name:'閉じる',exact:true}).click();
+    await resume(phone);
+    await expect(phone.locator('.jcr-profile-avatar img')).toHaveAttribute('src',/^data:image\/jpeg;base64,/);
     // Keep an in-progress mobile title edit while the desktop saves another field.
     const editor = phone.locator('[data-jcr-tasks] input[type=text]');
     await editor.fill('予約の確認');
@@ -123,17 +160,21 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     await synced(phone);
     await resume(pc);
     await expect(pc.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(0);
-    await phone.getByRole('button',{name:'ログアウト',exact:true}).click();
-    await expect(phone.getByRole('button',{name:'Googleでログイン'})).toBeVisible();
+    await phone.getByRole('button',{name:'プロフィール・ログイン中',exact:true}).click();
+    await phone.locator('.jcr-profile-menu').getByRole('button',{name:'ログアウト',exact:true}).click();
+    await expect(phone.getByRole('button',{name:'プロフィール・ログイン',exact:true})).toBeVisible();
+    await expect(phone.locator('.jcr-profile-avatar img')).toHaveCount(0);
     await login(phone);
     await expect(phone.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(0);
+    await pc.getByRole('button',{name:'プロフィール・ログイン中',exact:true}).click();
+    await pc.getByRole('button',{name:'プロフィール設定',exact:true}).click();
     pc.once('dialog',d => d.accept());
     await pc.getByRole('button',{name:'アカウント削除'}).click();
-    await expect(pc.getByRole('button',{name:'Googleでログイン'})).toBeVisible();
+    await expect(pc.getByRole('button',{name:'プロフィール・ログイン',exact:true})).toBeVisible();
     // Original guest data was never overwritten by the cloud projection.
     await expect(pc.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('予約する');
     await resume(phone);
-    await expect(phone.getByRole('button',{name:'Googleでログイン'})).toBeVisible();
+    await expect(phone.getByRole('button',{name:'プロフィール・ログイン',exact:true})).toBeVisible();
     expect((await backend.db.query('select count(*)::int as n from auth.users')).rows[0].n).toBe(0);
     expect(await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   } finally { await Promise.all(contexts.map(c=>c.close())); await backend.db.close(); }

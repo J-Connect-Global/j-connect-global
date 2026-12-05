@@ -10,3 +10,7 @@
 
 - 保護協会の2026年プログラムとKulturkalender Dresden（https://www.kulturkalender-dresden.de/veranstaltung/dresdner-stollenfest）を再取得。後者は14:00終了、保護協会は15:30頃終了。出典別に区別し、10:00開会と11:00頃の行列を共通案内とする。旧年の経路は流用しない。
 - 最新mainに原稿差分を再適用。レジストリの他記事と新しい共通HTMLを保持。標準ビルド・最終CI・レビュー・本番確認は未実施。
+
+## 2026年12月5日再確認
+
+- 主催者とKulturkalender Dresdenの開催日・10:00開会・11:00頃行列・14:00/15:30頃の終了案内の相違を再確認。最新mainのE032以外の全レジストリ項目を保持して統合。

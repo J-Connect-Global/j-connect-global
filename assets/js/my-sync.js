@@ -1,8 +1,8 @@
 import {OWNER, owner, queued, snapshot, apply, accept, migrate, purge} from '/assets/js/my-sync-store.js';
-import {AUTH_KEY, CALLBACK, INTENT, POLICY, configuration, clientFor} from '/assets/js/my-sync-auth.js';
+import {AUTH_KEY, CALLBACK, INTENT, POLICY, configuration, clientFor, otpClientFor} from '/assets/js/my-sync-auth.js';
 
 const changed = () => window.dispatchEvent(new Event('jcr-personal-changed'));
-export async function start(guestData) {
+export async function start(guestData, setProfileSession = () => {}) {
   const box = document.querySelector('[data-jcr-account]');
   const status = box?.querySelector('[role=status]');
   const login = box?.querySelector('[data-login]');
@@ -13,13 +13,14 @@ export async function start(guestData) {
   if (!config) return;
   let client, timer, retry = 1000, nextAttempt = 0, lastDisplay, stopping = false;
   function showUser(session) {
+    setProfileSession(session);
     if (!box) return;
     box.querySelector('[data-signin]').hidden = !!session;
     controls.hidden = !session;
-    heading.textContent = session ? '端末間の同期' : 'このブラウザに保存';
+    heading.textContent = session ? 'アカウント・端末間同期' : 'このブラウザに保存';
     box.querySelector('[data-account-info]').textContent = session
-      ? (session.user.email || 'Googleでログイン中')
-      : 'Googleでログインすると、保存記事・手続き・期限・進捗を同期できます。このブラウザの既存データは、最初に同期するアカウントに取り込みます。';
+      ? (session.user.email || 'ログイン中')
+      : 'ログインすると、保存記事・手続き・期限・進捗を同期できます。このブラウザの既存データは、最初に同期するアカウントに取り込みます。';
   }
   function schedule(delay = 200) {
     clearTimeout(timer);
@@ -124,13 +125,75 @@ export async function start(guestData) {
         }
         if (previous) { localStorage.removeItem(OWNER); if (!queued(previous).length) purge(previous); changed(); }
         lastDisplay = null; showUser(null);
-        if (event === 'SIGNED_OUT') message('同期を再開するには、同じGoogleアカウントでログインしてください。');
+        if (event === 'SIGNED_OUT') message('同期を再開するには、同じアカウントでログインしてください。');
       }
     });
   }
   showUser(null);
   const consent = box?.querySelector('[data-sync-consent]');
   consent?.addEventListener('change', () => { login.disabled = !consent.checked; });
+  const form = box?.querySelector('[data-email-otp]');
+  if (config.emailOtp && form) {
+    form.hidden = false;
+    const email = form.querySelector('[data-otp-email]'), code = form.querySelector('[data-otp-code]');
+    const send = form.querySelector('[data-otp-send]'), verify = form.querySelector('[data-otp-verify]');
+    const resend = form.querySelector('[data-otp-resend]'), change = form.querySelector('[data-otp-change]');
+    const fields = form.querySelector('[data-otp-code-fields]');
+    let address = '', busy = false, cooldown = 0, ephemeral;
+    function update() {
+      send.hidden = !!address;
+      fields.hidden = !address;
+      email.readOnly = !!address || busy;
+      code.required = !!address;
+      send.disabled = busy || !consent.checked || Date.now() < cooldown;
+      verify.disabled = busy || !consent.checked;
+      resend.disabled = busy || !consent.checked || Date.now() < cooldown;
+      change.disabled = busy;
+    }
+    async function requestCode() {
+      if (busy || !consent.checked || Date.now() < cooldown || !email.reportValidity()) return;
+      busy = true; update();
+      try {
+        ephemeral = await otpClientFor(config);
+        const target = email.value.trim();
+        const {error} = await ephemeral.auth.signInWithOtp({email:target,options:{shouldCreateUser:true}});
+        if (error) throw error;
+        address = target;
+        code.value = '';
+        cooldown = Date.now()+60000;
+        setTimeout(update,60010);
+        message('確認コードを送信しました。メールをご確認ください。');
+      } catch {
+        cooldown = Date.now()+60000;
+        setTimeout(update,60010);
+        message('確認コードを送信できませんでした。時間をおいて再試行してください。');
+      } finally { busy = false; update(); if (address) code.focus(); }
+    }
+    form.addEventListener('submit',async event => {
+      event.preventDefault();
+      if (!address) { await requestCode(); return; }
+      if (busy || !consent.checked || !/^[0-9]{6}$/.test(code.value)) return;
+      busy = true; update();
+      try {
+        const {data,error} = await ephemeral.auth.verifyOtp({email:address,token:code.value,type:'email'});
+        if (error || !data.session || !consent.checked) throw new Error('verify');
+        // Only adopt a persistent session after the authenticated consent RPC succeeds.
+        const recorded = await ephemeral.rpc('my_jconnect_consent',{policy:POLICY});
+        if (recorded.error || !consent.checked) throw new Error('consent');
+        await connect();
+        const {error:sessionError} = await client.auth.setSession({access_token:data.session.access_token,refresh_token:data.session.refresh_token});
+        if (sessionError) throw sessionError;
+        code.value = ''; email.value = ''; address = ''; ephemeral = undefined;
+      } catch { code.value = ''; message('ログインできませんでした。確認コードと有効期限を確認し、必要なら再送信してください。'); }
+      finally { busy = false; update(); }
+    });
+    resend.addEventListener('click',requestCode);
+    change.addEventListener('click',() => {
+      address = ''; code.value = ''; ephemeral = undefined; update(); email.focus();
+    });
+    consent.addEventListener('change',update);
+    update();
+  }
   login?.addEventListener('click', async () => {
     if (!consent.checked) return;
     login.disabled = true;
@@ -143,14 +206,14 @@ export async function start(guestData) {
     } catch { message('ログインを開始できませんでした。接続を確認してください。'); }
     finally { login.disabled = !consent.checked; }
   });
-  controls?.querySelector('[data-logout]').addEventListener('click', async () => {
+  document.querySelectorAll('[data-logout]').forEach(button => button.addEventListener('click', async () => {
     const uid = owner();
     if (!uid || (queued(uid).length && !confirm('未同期の変更があります。バックアップせずにこの端末から削除してログアウトしますか？'))) return;
     await localExit(uid);
-  });
+  }));
   controls?.querySelector('[data-delete]').addEventListener('click', async event => {
     const uid = owner();
-    if (!uid || !confirm('My J-Connectアカウントと同期したすべてのデータを削除しますか？ 元に戻せません。Googleアカウントは引き続き利用できます。')) return;
+    if (!uid || !confirm('My J-Connectアカウントと同期したすべてのデータを削除しますか？ 元に戻せません。')) return;
     const button = event.currentTarget;
     button.disabled = true;
     stopping = true;

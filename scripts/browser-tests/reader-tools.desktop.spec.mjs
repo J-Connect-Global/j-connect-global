@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
+import { fixtureCommunityDetailPath, activeJobs } from './support.mjs';
 
 const home = '/germany/ja/';
 const health = '/germany/ja/living/health-insurance-guide/';
@@ -222,7 +223,7 @@ test('English reader tools share saved articles and cite the displayed English a
   await expect(page.getByRole('button', { name: '記事の保存を解除する', exact: true })).toHaveAttribute('aria-pressed', 'true');
 });
 
-test('My J-Connect preserves existing favorites, manages progress and restores backups', async ({ page }) => {
+test('My J-Connect preserves favorites and progress with data management in profile settings', async ({ page }) => {
   await mockEndpoint(page);
   await page.goto(health);
   await page.evaluate(path => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([path])), registration);
@@ -234,8 +235,44 @@ test('My J-Connect preserves existing favorites, manages progress and restores b
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toContainText('健康保険');
   await page.locator('.header-category-trigger').click();
-  await expect(page.locator('.category-dropdown a[href="' + my + '"]')).toBeVisible();
+  await expect(page.locator('.category-dropdown a[href="' + my + '"]')).toHaveCount(0);
+  const ribbon = await page.locator('.header-nav a').allTextContents();
+  const menu = await page.locator('.category-dropdown a span:not([aria-hidden])').allTextContents();
+  expect(menu).toEqual(['AIツール', ...ribbon.map(text => text.trim()), 'このサイトについて']);
   await page.locator('.header-category-trigger').click();
+  await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
+  await expect(page.locator('.jcr-profile-menu a[href="' + my + '"]')).toBeVisible();
+  await page.getByRole('button', {name:'外観設定',exact:true}).click();
+  await page.locator('select[data-settings-key=theme]').selectOption('dark');
+  await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
+  await page.locator('select[data-settings-key=theme]').selectOption('light');
+  await expect(page.locator('.settings-feature-item')).toHaveCount(7);
+  await page.locator('select[data-settings-key=accent]').selectOption('violet');
+  await expect(page.locator('html')).toHaveAttribute('data-jcr-accent','violet');
+  await page.locator('[data-settings-key=wallpaper] summary').click();
+  await page.locator('[data-settings-key=wallpaper] [data-style-option=forest]').click();
+  await expect(page.locator('html')).toHaveAttribute('data-wallpaper','forest');
+  const basic=page.locator('.jcr-appearance-section').filter({has:page.getByRole('heading',{name:'基本設定',exact:true})});
+  await expect(basic.locator('select')).toHaveCount(4);
+  const playful=page.locator('.jcr-appearance-section').filter({has:page.getByRole('heading',{name:'遊び心のカスタマイズ',exact:true})});
+  await expect(playful.locator('.settings-playful-quick select')).toHaveCount(3);
+  const opacity=playful.locator('[data-settings-key=wallpaperOpacity]');
+  await opacity.fill('25');
+  await expect.poll(()=>page.locator('.jcr-wallpaper-layer').evaluate(el=>getComputedStyle(el).opacity)).toBe('0.125');
+  await opacity.fill('100');
+  await page.locator('select[data-settings-key=density]').selectOption('compact');
+  await page.getByRole('button',{name:'🎲 ランダム',exact:true}).click();
+  await expect(playful.locator('[data-settings-key=wallpaper] summary')).not.toContainText('なし');
+  await expect(page.locator('select[data-settings-key=density]')).toHaveValue('compact');
+  await expect(page.locator('select[data-settings-key=theme]')).toHaveValue('light');
+  await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('jcr-appearance-v1')).wallpaperOpacity)).toBeGreaterThanOrEqual(40);
+  await page.getByRole('button',{name:'↺ 初期化',exact:true}).click();
+  await expect(page.locator('html')).toHaveAttribute('data-wallpaper','none');
+  await expect(page.locator('select[data-settings-key=accent]')).toHaveValue('blue');
+  await expect(page.locator('select[data-settings-key=density]')).toHaveValue('compact');
+  await expect(opacity).toHaveValue('100');
+  await page.locator('select[data-settings-key=density]').selectOption('comfortable');
+  await page.getByRole('button', {name:'閉じる',exact:true}).click();
   await page.getByRole('button', { name: '渡独・引越し準備' }).click();
   await page.getByRole('button', { name: '渡独・引越し準備' }).click();
   await expect(page.locator('.jcr-task')).toHaveCount(6);
@@ -247,16 +284,71 @@ test('My J-Connect preserves existing favorites, manages progress and restores b
   await page.reload();
   await expect(page.getByRole('checkbox', { name: '予約を確認するを完了' })).toBeChecked();
   await expect(page.getByLabel('予約を確認するの期限')).toHaveValue('2026-12-10');
+  await expect(page.getByRole('heading', {name:'バックアップ',exact:true})).toHaveCount(0);
+  await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
+  await page.getByRole('button', {name:'ログイン・新規登録',exact:true}).click();
+  await page.getByText('データ管理',{exact:true}).click();
   const downloadPromise = page.waitForEvent('download');
-  await page.getByRole('button', { name: 'バックアップを保存' }).click();
+  await page.getByRole('button', { name: 'データをダウンロード' }).click();
   const download = await downloadPromise;
   const backup = JSON.parse(await readFile(await download.path(), 'utf8'));
   expect(backup.saved).toContain(health);
   expect(backup.tasks.find(task => task.title === '予約を確認する').done).toBe(true);
   await page.locator('[data-jcr-import]').setInputFiles({ name: 'restore.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({version: 1, saved: [health,'https://example.com/unsafe/'], tasks: [{id:'restored',title:'移行したタスク',done:false,due:'',url:''}]})) });
-  await expect(page.locator('[data-jcr-my-status]')).toContainText('既存データを保持');
+  await expect(page.locator('.jcr-profile-data [role=status]')).toContainText('既存データを保持');
+  await page.getByRole('button', {name:'閉じる',exact:true}).click();
   await expect(page.getByRole('checkbox', { name: '移行したタスクを完了' })).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a')).toHaveCount(2);
+});
+
+test('seasonal backgrounds preserve contrast and persist on public detail pages in both themes', async ({ page }) => {
+  await mockEndpoint(page);
+  await page.goto(home);
+  await page.getByRole('button',{name:'プロフィール・ログイン',exact:true}).click();
+  await page.getByRole('button',{name:'外観設定',exact:true}).click();
+  const picker=page.locator('[data-settings-key=wallpaper]');
+  await picker.locator('summary').click();
+  await picker.locator('[data-wallpaper-group=seasonal]').click();
+  await expect(picker.locator('[data-style-option]')).toHaveCount(6);
+  await picker.locator('[data-style-option=newyear-fireworks]').click();
+  await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
+  await page.getByRole('button',{name:'閉じる',exact:true}).click();
+  const check=async (target,detail=false)=>{
+    await page.goto(target);
+    await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
+    await expect.poll(()=>page.locator('.jcr-wallpaper-layer').evaluate(el=>getComputedStyle(el).backgroundImage)).toContain('data:image/svg+xml');
+    if(detail){
+      await expect(page.locator('main.public-detail-page')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+      await expect.poll(()=>page.locator('.public-detail-shell').evaluate(el=>getComputedStyle(el).backgroundColor)).toContain('0.94');
+    }else{
+      await expect.poll(()=>page.locator('main').first().evaluate(el=>getComputedStyle(el).backgroundColor)).toContain('0.94');
+    }
+    const surface=page.locator(detail?'.public-detail-shell':'main').first();
+    await expect.poll(()=>surface.evaluate(el=>parseFloat(getComputedStyle(el).paddingLeft))).toBeGreaterThanOrEqual(10);
+    await expect.poll(()=>surface.evaluate(el=>getComputedStyle(el).boxShadow)).not.toBe('none');
+    await expect(surface).toHaveCSS('filter','none');
+  };
+  await check(home);
+  await check('/germany/ja/learn-german/cafe-restaurant-phrases/');
+  await check(fixtureCommunityDetailPath,true);
+  const job=activeJobs[0];
+  if(job) await check(job.detail_url||'/germany/ja/jobs/detail/?id='+encodeURIComponent(job.id),true);
+  await page.getByRole('button',{name:'ダークモードに切り替え'}).click();
+  await check(home);
+  await check(fixtureCommunityDetailPath,true);
+  await check('/germany/en/learn-german/cafe-restaurant-phrases/');
+  await page.setViewportSize({width:360,height:800});
+  await check('/germany/ja/learn-german/cafe-restaurant-phrases/');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  await check(home);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  // With the background disabled, the original desktop home layout is unchanged.
+  await page.setViewportSize({width:1440,height:960});
+  await page.evaluate(()=>localStorage.removeItem('jcr-appearance-v1'));
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-wallpaper','none');
+  await expect(page.locator('main.home-editorial')).toHaveCSS('padding-left','0px');
+  await expect(page.locator('main.home-editorial')).toHaveCSS('box-shadow','none');
 });
 
 test('reader tools fit a narrow dark-mode viewport', async ({ page }) => {
@@ -271,7 +363,13 @@ test('reader tools fit a narrow dark-mode viewport', async ({ page }) => {
   await page.getByRole('button', { name: '妊娠・出産後の手続き' }).click();
   await expect(page.locator('.jcr-task')).toHaveCount(4);
   expect(await page.locator('[data-jc-my]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
-  await expect(page.getByRole('button', { name: 'バックアップを保存' })).toBeVisible();
+  await expect(page.getByRole('button', {name:'プロフィール・ログイン',exact:true})).toBeInViewport({ratio:1});
+  await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
+  await page.getByRole('button', {name:'外観設定',exact:true}).click();
+  const profileDialog = page.getByRole('dialog',{name:'外観設定'});
+  await expect(profileDialog).toBeVisible();
+  expect(await profileDialog.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  await page.getByRole('button',{name:'閉じる',exact:true}).click();
   await page.goto(health);
   await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
   const term = page.locator('.article-body strong').filter({ hasText: '公的医療保険（GKV）' }).first();

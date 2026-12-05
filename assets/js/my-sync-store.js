@@ -27,7 +27,7 @@ export function apply(items, batches) {
   for (const {batch} of batches) {
     for (const op of batch.ops) {
       // Only our prefixed entity keys can address the document.
-      if (!op.key.startsWith('s:') && !op.key.startsWith('t:')) continue;
+      if (!op.key.startsWith('s:') && !op.key.startsWith('t:') && op.key !== 'p:profile') continue;
       let row = result[op.key];
       if (op.create) {
         if (op.seed && row) continue;
@@ -41,7 +41,7 @@ export function apply(items, batches) {
         result[op.key] = {generation: row.generation, deleted: true};
       } else {
         for (const [field, value] of Object.entries(op.fields)) {
-          if (!['title','due','done','url'].includes(field)) continue;
+          if (!(op.key === 'p:profile' ? field === 'photo' : ['title','due','done','url'].includes(field))) continue;
           if (!row.clocks[field] || row.clocks[field] < batch.stamp) {
             row.fields[field] = value;
             row.clocks[field] = batch.stamp;
@@ -53,6 +53,22 @@ export function apply(items, batches) {
   return result;
 }
 function current(uid) { return apply(snapshot(uid).items, queued(uid)); }
+export function readPhoto() {
+  const uid = owner();
+  if (!uid) return '';
+  const photo = current(uid)['p:profile']?.fields?.photo;
+  return typeof photo === 'string' && photo.length <= 64000 && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(photo) ? photo : '';
+}
+export function writePhoto(photo) {
+  const uid = owner();
+  if (!uid) throw new Error('No account');
+  if (photo !== '' && (typeof photo !== 'string' || photo.length > 64000 || !/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(photo))) throw new Error('Invalid photo');
+  const items = current(uid), version = stamp(items);
+  const row = items['p:profile'];
+  const change = row ? {key:'p:profile', generation:row.generation, fields:{photo}}
+    : {key:'p:profile', create:true, generation:'initial', order:version, fields:{photo}};
+  enqueue(uid, version, [change]);
+}
 function rows(items, key) {
   const type = key === SAVED ? 's:' : 't:';
   return Object.entries(items).filter(([id, row]) => id.startsWith(type) && !row.deleted)

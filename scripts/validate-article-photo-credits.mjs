@@ -70,10 +70,12 @@ for (const relative of ['index.html', 'living/index.html', 'events/index.html', 
 }
 
 function verifyAttribution(attribution, credit, label) {
-  const links = new Map([...attribution.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)]
-    .map(([, href, text]) => [href, text]));
-  assert.equal(links.get(escapeHtml(credit.source_url)), escapeHtml(credit.source_name), `${label}: incorrect photo source link.`);
-  assert.equal(links.get(escapeHtml(credit.license_url)), escapeHtml(credit.license), `${label}: incorrect photo license link.`);
+  // Official press pages can provide both the photograph and its permission terms.
+  const links = [...attribution.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)]
+    .map(([, href, text]) => [href, text]);
+  const hasLink = (url, text) => links.some(([href, label]) => href === escapeHtml(url) && label === escapeHtml(text));
+  assert.ok(hasLink(credit.source_url, credit.source_name), `${label}: incorrect photo source link.`);
+  assert.ok(hasLink(credit.license_url, credit.license), `${label}: incorrect photo license link.`);
   assert.ok(attribution.includes(`作者：${escapeHtml(credit.author)}`), `${label}: missing photo author.`);
   assert.ok(attribution.includes(`加工：${escapeHtml(credit.modifications)}`), `${label}: missing photo modification disclosure.`);
 }

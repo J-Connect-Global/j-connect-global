@@ -430,21 +430,39 @@ function visibleArticleFreshnessEntries(item) {
 
 function validateVisibleArticleFreshness(html, item, relPath) {
   const freshness = html.match(/<span\b[^>]*\bclass=["']article-freshness["'][^>]*>[\s\S]*?<\/span>/i)?.[0] || '';
-  const expected = visibleArticleFreshnessEntries(item);
-  if (!freshness) {
-    problems.push(`${relPath} missing visible article freshness metadata.`);
-    return;
-  }
+  // This guide intentionally keeps dates in machine metadata and its detailed
+  // timetable, while presenting a shorter header. Other articles retain the
+  // existing visible publication/update-date requirement.
+  const compactCologneHeader = item.slug === 'cologne-christmas-markets-2026-guide'
+    && item.url === '/germany/ja/events/cologne-christmas-markets-2026-guide/';
+  if (compactCologneHeader) {
+    const header = html.match(/<header\b[^>]*\bclass=["'][^"']*\barticle-header\b[^"']*["'][^>]*>[\s\S]*?<\/header>/i)?.[0] || '';
+    if (!/\barticle-header--compact\b/.test(header)) {
+      problems.push(`${relPath} missing the compact Cologne article header.`);
+    }
+    if (/\barticle-(?:summary|freshness)\b|<time\b|(?:公開|最終更新|日程|地域|会場)[:：]/.test(header)) {
+      problems.push(`${relPath} compact header exposes removed summary or date/event labels.`);
+    }
+    if (!html.includes(`"datePublished":"${item.published_at}"`)) {
+      problems.push(`${relPath} compact header must retain JSON-LD datePublished: ${item.published_at}.`);
+    }
+  } else {
+    const expected = visibleArticleFreshnessEntries(item);
+    if (!freshness) {
+      problems.push(`${relPath} missing visible article freshness metadata.`);
+      return;
+    }
 
-  const actualTimeCount = (freshness.match(/<time\b/gi) || []).length;
-  if (actualTimeCount !== expected.length) {
-    problems.push(`${relPath} emits ${actualTimeCount} visible freshness dates; expected ${expected.length}.`);
-  }
+    const actualTimeCount = (freshness.match(/<time\b/gi) || []).length;
+    if (actualTimeCount !== expected.length) {
+      problems.push(`${relPath} emits ${actualTimeCount} visible freshness dates; expected ${expected.length}.`);
+    }
 
-  for (const entry of expected) {
-    const expectedTime = `<time class="article-date article-date--${entry.kind}" datetime="${entry.value}">${entry.label}: ${entry.value}</time>`;
-    if (!freshness.includes(expectedTime)) {
-      problems.push(`${relPath} missing visible ${entry.label} date: ${entry.value}.`);
+    for (const entry of expected) {
+      const expectedTime = `<time class="article-date article-date--${entry.kind}" datetime="${entry.value}">${entry.label}: ${entry.value}</time>`;
+      if (!freshness.includes(expectedTime)) {
+        problems.push(`${relPath} missing visible ${entry.label} date: ${entry.value}.`);
+      }
     }
   }
 

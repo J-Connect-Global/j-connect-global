@@ -32,7 +32,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-01"
+updated_at: "2026-12-05"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/dresden-striezelmarkt-2026-guide/"
 official_url: "https://striezelmarkt.dresden.de/de/"
@@ -45,6 +45,24 @@ image_credit: "J-Connect"
 # ドレスデンのシュトリーツェルマルクト2026｜シュトレンの名を持つ、1434年からのクリスマス市
 
 ザクセン州ドレスデンの「シュトリーツェルマルクト」は、1434年に始まったとされる、ドイツで最も古いクリスマスマーケットの一つです。2026年は第592回を数え、11月25日（水）から12月24日（木）まで旧市街のアルトマルクト広場で開かれます。日本でも知られるようになった焼き菓子シュトレンの本場を訪ねたい人や、東ドイツの冬の旅を考えている人に向けて、市の歴史と名物、2026年の日程と営業時間を紹介します。
+
+## 会場マップと番号一覧
+
+エルベ川の南側に旧市街の会場が集まり、アウグストゥスの市は北岸にあります。アルトマルクトから南のプラーガー通りへも会場が続くため、川の両岸と南北の位置関係を見て計画できます。
+
+![ドレスデンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/dresden-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | シュトリーツェルマルクト | Striezelmarkt · Altmarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.049904,13.738056) |
+| 2 | ノイマルクトの市 | Advent auf dem Neumarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.05128,13.74076) |
+| 3 | 中世のクリスマス市 | Adventsspektakel · Stallhof | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.05261,13.73893) |
+| 4 | アウグストゥスの市 | Augustusmarkt · Hauptstraße | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.05811,13.74131) |
+| 5 | 冬のイルミネーション | Dresdner Winterlichter · Prager Straße | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.0458531,13.7364725) |
+
+会場の位置・2026年の区分は[公式会場案内](https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## 名前の由来は、焼き菓子「シュトリーツェル」
 

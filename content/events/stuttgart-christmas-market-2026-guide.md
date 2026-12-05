@@ -28,7 +28,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-25"
+updated_at: "2026-12-05"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/stuttgart-christmas-market-2026-guide/"
 official_url: "https://www.stuttgarter-weihnachtsmarkt.de/"
@@ -41,6 +41,23 @@ image_credit: "J-Connect"
 # シュトゥットガルトのクリスマスマーケット2026｜屋根の上の小さな冬景色を見上げる市
 
 バーデン＝ヴュルテンベルク州の州都シュトゥットガルトのクリスマスマーケットは、屋台の屋根に手づくりの冬景色を飾ることで知られる、南ドイツを代表する冬の市です。2026年は11月25日（水）から12月23日（水）まで、旧宮殿を囲む広場で開かれます。南ドイツへの旅行を考えている人や、ほかの街とは一味違うマーケットを探している人に向けて、市の歴史と見どころ、2026年の営業時間を紹介します。
+
+## 会場マップと番号一覧
+
+マルクト広場、シラー広場、シュロス広場、カール広場を同じ縮尺で示しています。旧宮殿と新宮殿の位置を目印に、中心部の会場を回る順番を考えられます。
+
+![シュトゥットガルトのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/stuttgart-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | マルクト広場 | Marktplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.77516,9.17843) |
+| 2 | シラー広場 | Schillerplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.77715,9.1785) |
+| 3 | シュロス広場 | Schlossplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.77847,9.17976) |
+| 4 | カール広場・骨董市 | Karlsplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.77657,9.18093) |
+
+会場の位置・2026年の区分は[公式会場案内](https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## 1692年の記録と、それより古いルーツ
 

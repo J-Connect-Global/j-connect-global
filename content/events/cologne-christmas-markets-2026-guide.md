@@ -42,7 +42,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-05"
+updated_at: "2026-12-06"
 last_verified: "2026-12-04"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -90,7 +90,13 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。
 
-![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ（会場の位置は概略で、縮尺・道路・建物は実際と異なります）。図は8会場を表示し、HEAVENUE（Friesenplatz）は図に含まれていません。全9会場の正確な経路は下表の地図リンクをご利用ください。")
+![ケルンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+図中の1〜8は主要8会場で、下表・本文の①〜⑧と対応しています。HEAVENUEは「地図外」の追加スポットとして案内しています。
+
+ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+会場の位置・2026年の区分は[公式会場案内](https://www.koelnerweihnachtsmarkt.com/de/)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 | 行き先 | 最寄り駅・地図 | 中央駅からの目安 |
 | --- | --- | --- |
@@ -108,7 +114,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 地図の①〜⑧に沿って、会場ごとの景色と楽しみ方を紹介します。
 
-### ① ケルン大聖堂前：ケルンならではの王道の夜景
+### ① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景 [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln)
 
 ![大聖堂のゴシック建築を背景に輝くクリスマスツリーと市場の入口](/assets/images/events/cologne-dom-real-20261205.webp "① ケルン大聖堂前（ロンカリ広場）。星の飾りとツリーの向こうに、大聖堂の繊細な外観が迫ります。")
 
@@ -118,7 +124,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [公式サイト・舞台プログラム](https://www.koelnerweihnachtsmarkt.com/de/) ／ [ケルン大聖堂の歴史](/germany/ja/events/columns/cologne-cathedral-632-years/)
 
-### ② アルター・マルクト：小人の物語と手仕事
+### ② アルター・マルクト（Alter Markt）：小人の物語と手仕事 [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln)
 
 ![青くライトアップされた木々とハインツェルの冬物語の華やかな入口](/assets/images/events/cologne-alter-markt-real-20261205.webp "② アルター・マルクトの「ハインツェルの冬物語」。小人の飾りや木造の屋台が、昔話のような雰囲気をつくります。")
 
@@ -130,7 +136,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [主催者の会場図・開催情報](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
 
-### ③ ホイマルクト：屋外スケートと冬のにぎわい
+### ③ ホイマルクト（Heumarkt）：屋外スケートと冬のにぎわい [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln)
 
 ![ケルン旧市街の屋台の間を巡るホイマルクトのスケートリンク](/assets/images/events/cologne-heumarkt-real-20261205.webp "③ ホイマルクトの屋外スケートリンク。木造の屋台と旧市街の建物に囲まれて滑る景色が、この会場の魅力です。")
 
@@ -142,7 +148,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [スケートの料金・予約](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [主催者の会場図・開催情報](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
 
-### ④ チョコレート博物館前：ライン川と大観覧車
+### ④ チョコレート博物館前（Schokoladenmuseum）：ライン川と大観覧車 [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
 
 ![マラコフ塔と港の水面を彩るクリスマスマーケットの灯り](/assets/images/events/cologne-harbour-real-20261205.webp "④ チョコレート博物館前の港マーケット。マラコフ塔や水面に映る灯りを楽しめます。")
 
@@ -152,7 +158,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [会場図・トイレ・アクセス](https://hafen-weihnachtsmarkt.de/de/besuch) ／ [乗り物の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/attraktionen)
 
-### ⑤ 天使の市場：白い星の灯りに包まれる
+### ⑤ 天使の市場（Markt der Engel）：白い星の灯りに包まれる [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln)
 
 ![ノイマルクトの天使の市場に輝く星の照明と屋台](/assets/images/events/cologne-engel-real-20261205.webp "⑤ 天使の市場（ノイマルクト）を彩る星のイルミネーション（2013年撮影）。白い屋台の上に、幾重もの星が輝きます。")
 
@@ -162,7 +168,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [主催者公式サイト](https://www.markt-der-engel.de/)
 
-### ⑥ ニコラウス村：ルドルフ広場の小さな村
+### ⑥ ニコラウス村（Nikolausdorf）：ルドルフ広場（Rudolfplatz）の小さな村 [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln)
 
 ![ニコラウス村の入口と光に包まれた木組み風の屋台](/assets/images/events/cologne-nikolausdorf-real-20261205.webp "⑥ ニコラウス村（ルドルフ広場）。木組み風の屋台と、色鮮やかな入口の飾りが迎えてくれます。")
 
@@ -172,7 +178,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [主催者公式サイト](https://nikolausdorf.com/)
 
-### ⑦ シュタットガルテン：地元のデザインと手工芸
+### ⑦ シュタットガルテン（Stadtgarten）：地元のデザインと手工芸 [Google マップ](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln)
 
 ![シュタットガルテンのマーケットで輝く赤や青の星形ランタン](/assets/images/events/cologne-stadtgarten-real-20261205.webp "⑦ シュタットガルテンのマーケットで撮影された星形ランタン。色や模様の違いも、贈り物探しの楽しみです。")
 
@@ -182,7 +188,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [主催者公式サイト](https://www.weihnachtsmarkt-stadtgarten.de/)
 
-### ⑧ メディアパーク：2026年に新登場したサンタ市場
+### ⑧ メディアパーク（MediaPark）：2026年に新登場したサンタ市場 [Google マップ](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln)
 
 ![メディアパークの池と建物の間に広がるサンタ市場の夜景](/assets/images/events/cologne-mediapark-real-20261205.webp "⑧ メディアパークのサンタ市場。池のそばに、色鮮やかな屋台と照明が広がります。")
 
@@ -192,7 +198,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [主催者の営業時間](https://santas-weihnachtsmarkt.de/oeffnungszeiten/) ／ [MediaPark公式案内](https://www.mediapark.de/en/veranstaltungen/santas-weihnachtsmarkt/)
 
-## 地図外の追加スポット：HEAVENUE
+## 地図外の追加スポット：HEAVENUE [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln)
 
 ![HEAVENUEのピンクの照明と緑色に光る噴水](/assets/images/events/cologne-heavenue-real-20261205.webp "HEAVENUEのパステル色の屋台とカラフルな照明。")
 
@@ -260,9 +266,11 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 お土産には木製オーナメント、キャンドル、陶器、焼き菓子、会場ごとに異なるデザインのマグカップなどがおすすめです。[グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)も出発前にチェックしてみてください。
 
+屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Wo ist die Toilette?**（トイレはどこですか？）
+
 ## スケートリンク・観覧車・体験
 
-### スケート：③ ホイマルクト
+### スケート：③ ホイマルクト（Heumarkt） [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln)
 
 ![ホイマルクトの屋外スケートリンク](/assets/images/events/cologne-skating-real-20261205.webp "③ ホイマルクトの屋外スケートリンク（2023年撮影）。")
 
@@ -278,7 +286,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 オンライン購入には手数料がかかります。月曜日は5〜12歳の子ども料金が5 €。混雑時は事前購入を検討してください。[料金・予約の公式案内](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [NRWのスケートリンク一覧](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)
 
-### 観覧車：④ チョコレート博物館前
+### 観覧車：④ チョコレート博物館前（Schokoladenmuseum） [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
 
 ![チョコレート博物館前の大観覧車](/assets/images/events/cologne-ferris-wheel-real-20261205.webp "④ チョコレート博物館前の観覧車。")
 
@@ -286,7 +294,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [観覧車・子ども向け体験の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten)
 
-### チョコレート博物館で製造見学・試食
+### チョコレート博物館（Schokoladenmuseum）で製造見学・試食 [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
 
 ![チョコレート博物館の噴水前での試食](/assets/images/events/cologne-chocolate-museum-real-20261205.webp "チョコレートの噴水前での試食（2020年撮影）。")
 
@@ -312,8 +320,6 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 - **支払い：** カード対応は屋台ごとに異なります。小額の現金とカードの両方を持ち、マグカップの保証金も計算に入れましょう。
 - **迷子・貴重品：** 混雑した通路ではバッグを前に持ち、家族とは広場の目立つ場所で待ち合わせを決めましょう。
 :::
-
-屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Wo ist die Toilette?**（トイレはどこですか？）
 
 ## 12月24日以降・年末年始に開いている会場
 

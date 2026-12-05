@@ -1,0 +1,320 @@
+{
+  "city": "berlin",
+  "language": "en",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 13.2567638,
+    "south": 52.4860966,
+    "east": 13.4522062,
+    "north": 52.5580507
+  },
+  "uniform_scale_px_per_mercator_m": 0.06342910516303656,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "Overpass city-wide overview with OSM API venue-area footprints",
+    "urls": [
+      "https://lz4.overpass-api.de/api/interpreter",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=13.40484,52.5181,13.40884,52.5211",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=13.29326,52.51856,13.29726,52.52156",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=13.33324,52.50338,13.33724,52.50638",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=13.41171,52.53779,13.41571,52.54079",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=13.39029,52.51211,13.39429,52.51511"
+    ],
+    "query": "[out:json][timeout:60][maxsize:134217728];(way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|pedestrian)$\"](52.4860966,13.2567638,52.5580507,13.4522062);way[\"natural\"=\"water\"](52.4860966,13.2567638,52.5580507,13.4522062);relation[\"natural\"=\"water\"](52.4860966,13.2567638,52.5580507,13.4522062);way[\"waterway\"~\"^(river|canal)$\"](52.4860966,13.2567638,52.5580507,13.4522062);way[\"leisure\"=\"park\"](52.4860966,13.2567638,52.5580507,13.4522062);relation[\"leisure\"=\"park\"](52.4860966,13.2567638,52.5580507,13.4522062););out geom;",
+    "retrieved_at": "2026-12-05T22:12:52.379179+00:00",
+    "element_count": 11431,
+    "scope": "Complete city-wide major roads, water and parks; selected building footprints and plazas around mapped venues. Minor roads omitted consistently.",
+    "derived_feature_count": 11702,
+    "derived_sha256": "2e784dfa306bec6d2badf18a0822c457d699c7e5ef2eeda912a564a69a5e9daf"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "berlin-1",
+      "lat": 52.51361,
+      "lon": 13.39229,
+      "x": 986.9371614932519,
+      "y": 670.8789155364777
+    },
+    {
+      "number": 2,
+      "id": "berlin-2",
+      "lat": 52.52006,
+      "lon": 13.29526,
+      "x": 301.81845286506075,
+      "y": 596.0380614832102
+    },
+    {
+      "number": 3,
+      "id": "berlin-3",
+      "lat": 52.5196,
+      "lon": 13.40684,
+      "x": 1089.6731937568968,
+      "y": 601.3759125958582
+    },
+    {
+      "number": 4,
+      "id": "berlin-4",
+      "lat": 52.50488,
+      "lon": 13.33524,
+      "x": 584.1130624801702,
+      "y": 772.1576470488144
+    },
+    {
+      "number": 5,
+      "id": "berlin-5",
+      "lat": 52.53929,
+      "lon": 13.41371,
+      "x": 1138.1815471349687,
+      "y": 372.8426530097331
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 693.3827457137398,
+      "y": 693.4310851497114,
+      "w": 258.67999267578125,
+      "h": 75,
+      "cost": 31.473059774049517,
+      "title_text": "Gendarmenmarkt",
+      "place_text": "Gendarmenmarkt",
+      "title_lines": [
+        "Gendarmenmarkt"
+      ],
+      "place_lines": [
+        "Gendarmenmarkt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Gendarmenmarkt",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 200.67999267578125,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 200.67999267578125,
+          "baseline_y": 721.4310851497114
+        },
+        {
+          "kind": "place",
+          "text": "Gendarmenmarkt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 126.30000305175781,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 200.67999267578125,
+          "baseline_y": 749.4310851497114
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 1107.9499969482422,
+      "y": 630.8455132597488,
+      "w": 286.0500030517578,
+      "h": 75,
+      "cost": 31.437297396991863,
+      "title_text": "Rotes Rathaus",
+      "place_text": "Rotes Rathaus / Neptunbrunnen",
+      "title_lines": [
+        "Rotes Rathaus"
+      ],
+      "place_lines": [
+        "Rotes Rathaus / Neptunbrunnen"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Rotes Rathaus",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 159.2100067138672,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 228.0500030517578,
+          "baseline_y": 658.8455132597488
+        },
+        {
+          "kind": "place",
+          "text": "Rotes Rathaus / Neptunbrunnen",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 228.0500030517578,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 228.0500030517578,
+          "baseline_y": 686.8455132597488
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 46,
+      "y": 636.3198074137304,
+      "w": 309.9199981689453,
+      "h": 75,
+      "cost": 22.92611300347176,
+      "title_text": "Charlottenburg Palace",
+      "place_text": "Schloss Charlottenburg",
+      "title_lines": [
+        "Charlottenburg Palace"
+      ],
+      "place_lines": [
+        "Schloss Charlottenburg"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Charlottenburg Palace",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 251.9199981689453,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 251.9199981689453,
+          "baseline_y": 664.3198074137304
+        },
+        {
+          "kind": "place",
+          "text": "Schloss Charlottenburg",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 164.5500030517578,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 251.9199981689453,
+          "baseline_y": 692.3198074137304
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 618.987485583901,
+      "y": 794.7098166620481,
+      "w": 255.75999450683594,
+      "h": 75,
+      "cost": 31.226376146488043,
+      "title_text": "Memorial Church",
+      "place_text": "Breitscheidplatz",
+      "title_lines": [
+        "Memorial Church"
+      ],
+      "place_lines": [
+        "Breitscheidplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Memorial Church",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 197.75999450683594,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 197.75999450683594,
+          "baseline_y": 822.7098166620481
+        },
+        {
+          "kind": "place",
+          "text": "Breitscheidplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 112.58000183105469,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 197.75999450683594,
+          "baseline_y": 850.7098166620481
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 774.99960513714,
+      "y": 381.30459378685873,
+      "w": 307.2200012207031,
+      "h": 75,
+      "cost": 38.61950174702004,
+      "title_text": "Lucia · Kulturbrauerei",
+      "place_text": "Kulturbrauerei",
+      "title_lines": [
+        "Lucia · Kulturbrauerei"
+      ],
+      "place_lines": [
+        "Kulturbrauerei"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Lucia · Kulturbrauerei",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 249.22000122070312,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 249.22000122070312,
+          "baseline_y": 409.30459378685873
+        },
+        {
+          "kind": "place",
+          "text": "Kulturbrauerei",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 102.80000305175781,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 249.22000122070312,
+          "baseline_y": 437.30459378685873
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/berlin-christmas-map-2026-en.webp",
+    "sha256": "609719a2cac9000d1c3ca205f80ff6b9009e24e602f944611d861d22cb1e5c00",
+    "bytes": 289902,
+    "width": 1440,
+    "height": 1100
+  }
+}

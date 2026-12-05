@@ -1,0 +1,269 @@
+{
+  "city": "stuttgart",
+  "language": "ja",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 9.1728315,
+    "south": 48.7740842,
+    "east": 9.1865285,
+    "north": 48.7795457
+  },
+  "uniform_scale_px_per_mercator_m": 0.9050705206139348,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "OSM map API, losslessly merged bbox tiles",
+    "urls": [
+      "https://api.openstreetmap.org/api/0.6/map?bbox=9.1728315,48.7740842,9.1865285,48.7795457",
+      "https://api.openstreetmap.org/api/0.6/relation/1338820/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/1553282/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/1580415/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/6699110/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/2899521/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/5470351/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/5470353/full.json"
+    ],
+    "query": null,
+    "retrieved_at": "2026-12-05T21:56:55.144820+00:00",
+    "element_count": 18909,
+    "derived_feature_count": 1874,
+    "derived_sha256": "218039f85d753c42d67741769cef04ba43b03962fcdcd23ab0cc1f4afdfe89a2"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "stuttgart-1",
+      "lat": 48.77516,
+      "lon": 9.17843,
+      "x": 594.0600131416418,
+      "y": 825.5285122931575
+    },
+    {
+      "number": 2,
+      "id": "stuttgart-2",
+      "lat": 48.77715,
+      "lon": 9.1785,
+      "x": 601.1126524056058,
+      "y": 521.2861954128643
+    },
+    {
+      "number": 3,
+      "id": "stuttgart-3",
+      "lat": 48.77847,
+      "lon": 9.17976,
+      "x": 728.0601591588536,
+      "y": 319.47056796022207
+    },
+    {
+      "number": 4,
+      "id": "stuttgart-4",
+      "lat": 48.77657,
+      "lon": 9.18093,
+      "x": 845.9399868583582,
+      "y": 609.961080816405
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 604.0600131416418,
+      "y": 887,
+      "w": 234,
+      "h": 75,
+      "cost": 28.98187561695315,
+      "title_text": "マルクト広場",
+      "place_text": "Marktplatz",
+      "title_lines": [
+        "マルクト広場"
+      ],
+      "place_lines": [
+        "Marktplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "マルクト広場",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 131.55999755859375,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 176,
+          "baseline_y": 915
+        },
+        {
+          "kind": "place",
+          "text": "Marktplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 75.62000274658203,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 943
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 611.1126524056058,
+      "y": 658.7861954128643,
+      "w": 234,
+      "h": 75,
+      "cost": 38.92081191342236,
+      "title_text": "シラー広場",
+      "place_text": "Schillerplatz",
+      "title_lines": [
+        "シラー広場"
+      ],
+      "place_lines": [
+        "Schillerplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "シラー広場",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 110,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 176,
+          "baseline_y": 686.7861954128643
+        },
+        {
+          "kind": "place",
+          "text": "Schillerplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 84.94999694824219,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 714.7861954128643
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 459.1857360551227,
+      "y": 221.91839834698845,
+      "w": 234,
+      "h": 75,
+      "cost": 29.396873173425504,
+      "title_text": "シュロス広場",
+      "place_text": "Schlossplatz",
+      "title_lines": [
+        "シュロス広場"
+      ],
+      "place_lines": [
+        "Schlossplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "シュロス広場",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 131.55999755859375,
+          "ascent": 16,
+          "descent": 1,
+          "max_width": 176,
+          "baseline_y": 249.91839834698845
+        },
+        {
+          "kind": "place",
+          "text": "Schlossplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 86,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 277.91839834698845
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 880.814409962089,
+      "y": 632.5132504296387,
+      "w": 255.55999755859375,
+      "h": 75,
+      "cost": 31.209489881778214,
+      "title_text": "カール広場・骨董市",
+      "place_text": "Karlsplatz",
+      "title_lines": [
+        "カール広場・骨董市"
+      ],
+      "place_lines": [
+        "Karlsplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "カール広場・骨董市",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 197.55999755859375,
+          "ascent": 18,
+          "descent": 2,
+          "max_width": 197.55999755859375,
+          "baseline_y": 660.5132504296387
+        },
+        {
+          "kind": "place",
+          "text": "Karlsplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 68.93000030517578,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 197.55999755859375,
+          "baseline_y": 688.5132504296387
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/stuttgart-christmas-map-2026-ja.webp",
+    "sha256": "2f17c3c9bc4986c4fb84516734f6813c202889f7f2f5919ff8f46649e7725e62",
+    "bytes": 347882,
+    "width": 1440,
+    "height": 1100
+  }
+}

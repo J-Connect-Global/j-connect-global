@@ -10877,5 +10877,64 @@
     ],
     "image_caption": "AI生成の編集イメージ。冬の住宅街でクリスマスツリーを回収場所に運ぶ住民。",
     "image_credit": "J-Connect"
+  },
+  {
+    "id": "L591",
+    "slug": "german-flour-types-guide",
+    "url": "/germany/ja/living/german-flour-types-guide/",
+    "markdown_path": "/content/living/german-flour-types-guide.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "disclaimer_type": "living",
+    "title": "ドイツの小麦粉の選び方｜Type 405・550・1050と日本の薄力粉・強力粉の違い",
+    "category": "暮らし・買い物",
+    "summary": "ドイツのスーパーで小麦粉を選ぶときに迷うType 405・550・1050。薄力粉や強力粉との違い、クッキー・パン・和食の用途別の選び方、袋のドイツ語を解説します。",
+    "status": "draft",
+    "published": false,
+    "published_at": "",
+    "updated_at": "2026-12-05",
+    "last_verified": "2026-12-05",
+    "next_review": "2027-06-05",
+    "canonical_url": "/germany/ja/living/german-flour-types-guide/",
+    "tags": [
+      "小麦粉",
+      "スーパー",
+      "ドイツの食材",
+      "お菓子作り",
+      "パン",
+      "クリスマス"
+    ],
+    "image": "/assets/img/living/german-flour-types-guide.webp",
+    "image_alt": "粉を振った台でクッキー生地を型抜きする手元",
+    "image_caption": "家庭でクッキー生地を型抜きする手元。粉の銘柄や種類を特定する写真ではありません。",
+    "image_credit": "Shixart1985, Wikimedia Commons, CC BY 2.0（2024年12月1日撮影、トリミング・縮小）",
+    "related_articles": [
+      "germany-bread-guide",
+      "german-stollen-guide",
+      "german-christmas-supermarket-sweets"
+    ],
+    "official_sources": [
+      {
+        "title": "ドイツ連邦栄養センター（BZfE）｜製粉とパンの原料（2026年12月5日確認）",
+        "url": "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-von-der-ernte-in-den-handel"
+      },
+      {
+        "title": "ドイツ製粉協会｜Mehltypen（2026年12月5日確認）",
+        "url": "https://www.muehlen.org/produkte/mehltypen/"
+      },
+      {
+        "title": "農林水産省｜小麦粉の種類について（2026年12月5日確認）",
+        "url": "https://www.maff.go.jp/j/heya/sodan/1106/02.html"
+      }
+    ],
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "J-Connect編集部：独日3件の一次資料を照合。独立公開レビュー未実施",
+      "last_reviewed_at": "2026-12-05",
+      "next_review_due": "2027-06-05"
+    }
   }
 ]

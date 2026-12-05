@@ -1415,42 +1415,18 @@
     "published_at": "2026-12-06",
     "updated_at": "2026-12-06",
     "last_verified": "2026-12-06",
-    "tags": [
-      "クリスマスマーケット",
-      "グリューワイン",
-      "Pfand",
-      "屋台グルメ",
-      "買い物",
-      "A1",
-      "A2",
-      "B1"
-    ],
+    "tags": ["クリスマスマーケット", "グリューワイン", "Pfand", "屋台グルメ", "買い物", "A1", "A2", "B1"],
     "home_visible": false,
     "home_order": 1,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/christmas-market-phrases/",
-    "situation": [
-      "shopping"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["shopping"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2", "B1"],
+    "skill": ["speaking", "listening", "reading"],
+    "duration": ["30min"],
     "official_sources": [
       {
         "title": "ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）",
@@ -1470,12 +1446,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "cafe-restaurant-phrases",
-      "christmas-new-year-greetings",
-      "travel-german-phrases",
-      "shopping-phrases"
-    ],
+    "related_articles": ["cafe-restaurant-phrases", "christmas-new-year-greetings", "travel-german-phrases", "shopping-phrases"],
     "related_living_guides": [],
     "review": {
       "status": "needs_review",

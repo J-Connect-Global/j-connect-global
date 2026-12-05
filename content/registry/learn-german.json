@@ -15,55 +15,22 @@
     "published_at": "2026-06-09",
     "updated_at": "2026-12-02",
     "last_verified": "2026-10-19",
-    "tags": [
-      "予約",
-      "電話",
-      "メール",
-      "キャンセル",
-      "日時変更",
-      "A1",
-      "A2"
-    ],
+    "tags": ["予約", "電話", "メール", "キャンセル", "日時変更", "A1", "A2"],
     "home_visible": true,
     "home_order": 10,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/appointment-phrase/",
-    "situation": [
-      "phone",
-      "appointment"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing"
-    ],
-    "duration": [
-      "10min"
-    ],
+    "situation": ["phone", "appointment"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "writing"],
+    "duration": ["10min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "telephone-phrases",
-      "hospital-phrases",
-      "behoerde-anmeldung-phrases",
-      "work-email-phrases",
-      "pharmacy-prescription-phrases"
-    ],
-    "related_living_guides": [
-      "doctor-appointment-germany",
-      "anmeldung-guide",
-      "health-insurance-guide"
-    ],
+    "related_articles": ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-phrases", "work-email-phrases", "pharmacy-prescription-phrases"],
+    "related_living_guides": ["doctor-appointment-germany", "anmeldung-guide", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -91,41 +58,18 @@
     "published_at": "2026-06-08",
     "updated_at": "2026-12-02",
     "last_verified": "2026-12-02",
-    "tags": [
-      "病院",
-      "小児科",
-      "症状説明",
-      "予約",
-      "電話",
-      "A1",
-      "A2"
-    ],
+    "tags": ["病院", "小児科", "症状説明", "予約", "電話", "A1", "A2"],
     "home_visible": true,
     "home_order": 20,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/hospital-phrases/",
-    "situation": [
-      "medical",
-      "phone",
-      "appointment"
-    ],
-    "goal": [
-      "healthcare"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["medical", "phone", "appointment"],
+    "goal": ["healthcare"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "writing"],
+    "duration": ["30min"],
     "official_sources": [
       {
         "title": "116117：医師当番サービス（2026年12月2日確認）",
@@ -137,15 +81,8 @@
       }
     ],
     "disclaimer_type": "medical_language",
-    "related_articles": [
-      "appointment-phrase",
-      "telephone-phrases",
-      "health-insurance-phrases"
-    ],
-    "related_living_guides": [
-      "health-insurance-guide",
-      "pregnancy-birth-germany"
-    ],
+    "related_articles": ["appointment-phrase", "telephone-phrases", "health-insurance-phrases"],
+    "related_living_guides": ["health-insurance-guide", "pregnancy-birth-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -171,39 +108,18 @@
     "published_at": "2026-06-07",
     "updated_at": "2026-12-02",
     "last_verified": "2026-12-02",
-    "tags": [
-      "仕事",
-      "メール",
-      "ビジネスドイツ語",
-      "A2",
-      "B1",
-      "B2"
-    ],
+    "tags": ["仕事", "メール", "ビジネスドイツ語", "A2", "B1", "B2"],
     "home_visible": true,
     "home_order": 30,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/work-email-phrases/",
-    "situation": [
-      "work",
-      "business-email"
-    ],
-    "goal": [
-      "employment"
-    ],
-    "level": [
-      "A2",
-      "B1",
-      "B2"
-    ],
-    "skill": [
-      "writing",
-      "reading"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["work", "business-email"],
+    "goal": ["employment"],
+    "level": ["A2", "B1", "B2"],
+    "skill": ["writing", "reading"],
+    "duration": ["30min"],
     "official_sources": [
       {
         "title": "Goethe-Institut：Deutsch Online A1（第12章・フォーマルなメールの構成、2026年12月2日確認）",
@@ -211,16 +127,8 @@
       }
     ],
     "disclaimer_type": "business_language",
-    "related_articles": [
-      "workplace-conversation-phrases",
-      "telephone-phrases",
-      "appointment-phrase",
-      "job-seeker-german-route"
-    ],
-    "related_living_guides": [
-      "tax-id-steuernummer-steuerklasse",
-      "bank-account-germany"
-    ],
+    "related_articles": ["workplace-conversation-phrases", "telephone-phrases", "appointment-phrase", "job-seeker-german-route"],
+    "related_living_guides": ["tax-id-steuernummer-steuerklasse", "bank-account-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -246,48 +154,22 @@
     "published_at": "2026-06-19",
     "updated_at": "2026-12-02",
     "last_verified": "2026-07-19",
-    "tags": [
-      "役所",
-      "Anmeldung",
-      "A1"
-    ],
+    "tags": ["役所", "Anmeldung", "A1"],
     "home_visible": true,
     "home_order": 40,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/behoerde-anmeldung-phrases/",
-    "situation": [
-      "administration",
-      "anmeldung",
-      "appointment"
-    ],
-    "goal": [
-      "new-arrival",
-      "daily-life"
-    ],
-    "level": [
-      "A1"
-    ],
-    "skill": [
-      "speaking",
-      "reading"
-    ],
-    "duration": [
-      "15min"
-    ],
+    "situation": ["administration", "anmeldung", "appointment"],
+    "goal": ["new-arrival", "daily-life"],
+    "level": ["A1"],
+    "skill": ["speaking", "reading"],
+    "duration": ["15min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "appointment-phrase",
-      "bank-account-phrases",
-      "telephone-phrases"
-    ],
-    "related_living_guides": [
-      "anmeldung-guide",
-      "germany-first-30-days",
-      "moving-checklist-germany"
-    ],
+    "related_articles": ["appointment-phrase", "bank-account-phrases", "telephone-phrases"],
+    "related_living_guides": ["anmeldung-guide", "germany-first-30-days", "moving-checklist-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -315,51 +197,22 @@
     "published_at": "2026-06-19",
     "updated_at": "2026-12-02",
     "last_verified": "2026-06-19",
-    "tags": [
-      "住まい",
-      "大家",
-      "メール"
-    ],
+    "tags": ["住まい", "大家", "メール"],
     "home_visible": true,
     "home_order": 50,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/landlord-housing-email-phrases/",
-    "situation": [
-      "housing",
-      "landlord",
-      "business-email"
-    ],
-    "goal": [
-      "housing-contract"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing",
-      "reading"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["housing", "landlord", "business-email"],
+    "goal": ["housing-contract"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "listening", "writing", "reading"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "work-email-phrases",
-      "telephone-phrases",
-      "appointment-phrase"
-    ],
-    "related_living_guides": [
-      "rent-apartment-germany",
-      "schufa-guide",
-      "moving-checklist-germany",
-      "rundfunkbeitrag-guide"
-    ],
+    "related_articles": ["work-email-phrases", "telephone-phrases", "appointment-phrase"],
+    "related_living_guides": ["rent-apartment-germany", "schufa-guide", "moving-checklist-germany", "rundfunkbeitrag-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -390,51 +243,22 @@
     "published_at": "2026-06-19",
     "updated_at": "2026-12-02",
     "last_verified": "2026-06-19",
-    "tags": [
-      "Kita",
-      "学校",
-      "メール"
-    ],
+    "tags": ["Kita", "学校", "メール"],
     "home_visible": true,
     "home_order": 60,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/kita-school-inquiry-phrases/",
-    "situation": [
-      "kita",
-      "school",
-      "parenting"
-    ],
-    "goal": [
-      "school-kita",
-      "parenting"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing",
-      "reading"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["kita", "school", "parenting"],
+    "goal": ["school-kita", "parenting"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "listening", "writing", "reading"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "parenting-phrases",
-      "telephone-phrases",
-      "appointment-phrase"
-    ],
-    "related_living_guides": [
-      "kita-u3-tagesmutter-guide",
-      "pregnancy-birth-germany",
-      "health-insurance-guide"
-    ],
+    "related_articles": ["parenting-phrases", "telephone-phrases", "appointment-phrase"],
+    "related_living_guides": ["kita-u3-tagesmutter-guide", "pregnancy-birth-germany", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -462,39 +286,18 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-02",
     "last_verified": "2026-06-20",
-    "tags": [
-      "銀行口座",
-      "本人確認",
-      "A1"
-    ],
+    "tags": ["銀行口座", "本人確認", "A1"],
     "home_visible": false,
     "home_order": 70,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/bank-account-phrases/",
-    "situation": [
-      "bank",
-      "appointment",
-      "administration"
-    ],
-    "goal": [
-      "new-arrival",
-      "daily-life"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing",
-      "reading"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["bank", "appointment", "administration"],
+    "goal": ["new-arrival", "daily-life"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "writing", "reading"],
+    "duration": ["30min"],
     "official_sources": [
       {
         "title": "Verbraucherzentrale：Goldene Regeln für sicheres Onlinebanking（2026年12月2日確認）",
@@ -502,16 +305,8 @@
       }
     ],
     "disclaimer_type": "finance_language",
-    "related_articles": [
-      "behoerde-anmeldung-phrases",
-      "health-insurance-phrases",
-      "telephone-phrases"
-    ],
-    "related_living_guides": [
-      "bank-account-germany",
-      "germany-first-30-days",
-      "schufa-guide"
-    ],
+    "related_articles": ["behoerde-anmeldung-phrases", "health-insurance-phrases", "telephone-phrases"],
+    "related_living_guides": ["bank-account-germany", "germany-first-30-days", "schufa-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -534,51 +329,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-02",
     "last_verified": "2026-06-20",
-    "tags": [
-      "健康保険",
-      "保険証",
-      "A1"
-    ],
+    "tags": ["健康保険", "保険証", "A1"],
     "home_visible": false,
     "home_order": 80,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/health-insurance-phrases/",
-    "situation": [
-      "insurance",
-      "medical",
-      "phone"
-    ],
-    "goal": [
-      "healthcare",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing",
-      "reading"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["insurance", "medical", "phone"],
+    "goal": ["healthcare", "new-arrival"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "writing", "reading"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "medical_language",
-    "related_articles": [
-      "hospital-phrases",
-      "bank-account-phrases",
-      "telephone-phrases"
-    ],
-    "related_living_guides": [
-      "health-insurance-guide",
-      "germany-first-30-days",
-      "pregnancy-birth-germany"
-    ],
+    "related_articles": ["hospital-phrases", "bank-account-phrases", "telephone-phrases"],
+    "related_living_guides": ["health-insurance-guide", "germany-first-30-days", "pregnancy-birth-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -604,52 +370,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-02",
     "last_verified": "2026-08-01",
-    "tags": [
-      "買い物",
-      "スーパー",
-      "レジ",
-      "Pfand",
-      "返品",
-      "A1",
-      "A2"
-    ],
+    "tags": ["買い物", "スーパー", "レジ", "Pfand", "返品", "A1", "A2"],
     "home_visible": false,
     "home_order": 90,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/shopping-phrases/",
-    "situation": [
-      "shopping"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing"
-    ],
-    "duration": [
-      "5min"
-    ],
+    "situation": ["shopping"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "writing"],
+    "duration": ["5min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "telephone-phrases",
-      "appointment-phrase",
-      "pharmacy-prescription-phrases"
-    ],
-    "related_living_guides": [
-      "dhl-delivered-but-not-received",
-      "dhl-packstation-guide",
-      "germany-pfand-return-guide"
-    ],
+    "related_articles": ["telephone-phrases", "appointment-phrase", "pharmacy-prescription-phrases"],
+    "related_living_guides": ["dhl-delivered-but-not-received", "dhl-packstation-guide", "germany-pfand-return-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -673,53 +409,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-02",
     "last_verified": "2026-06-20",
-    "tags": [
-      "子育て",
-      "Kita",
-      "A1"
-    ],
+    "tags": ["子育て", "Kita", "A1"],
     "home_visible": false,
     "home_order": 100,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/parenting-phrases/",
-    "situation": [
-      "parenting",
-      "kita",
-      "medical",
-      "school"
-    ],
-    "goal": [
-      "parenting",
-      "school-kita",
-      "healthcare"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing",
-      "reading"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["parenting", "kita", "medical", "school"],
+    "goal": ["parenting", "school-kita", "healthcare"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "writing", "reading"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "family_language",
-    "related_articles": [
-      "kita-school-inquiry-phrases",
-      "hospital-phrases",
-      "telephone-phrases"
-    ],
-    "related_living_guides": [
-      "kita-u3-tagesmutter-guide",
-      "pregnancy-birth-germany",
-      "health-insurance-guide"
-    ],
+    "related_articles": ["kita-school-inquiry-phrases", "hospital-phrases", "telephone-phrases"],
+    "related_living_guides": ["kita-u3-tagesmutter-guide", "pregnancy-birth-germany", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -745,40 +450,18 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-02",
     "last_verified": "2026-08-01",
-    "tags": [
-      "電話",
-      "予約",
-      "聞き返し",
-      "留守番電話",
-      "A1",
-      "A2"
-    ],
+    "tags": ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"],
     "home_visible": false,
     "home_order": 110,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/telephone-phrases/",
-    "situation": [
-      "phone",
-      "appointment"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival",
-      "employment",
-      "healthcare"
-    ],
-    "level": [
-      "A1"
-    ],
-    "skill": [
-      "speaking",
-      "listening"
-    ],
-    "duration": [
-      "5min"
-    ],
+    "situation": ["phone", "appointment"],
+    "goal": ["daily-life", "new-arrival", "employment", "healthcare"],
+    "level": ["A1"],
+    "skill": ["speaking", "listening"],
+    "duration": ["5min"],
     "official_sources": [
       {
         "title": "DIN：都市名を使う綴り用語表と任意の利用（2026年11月27日確認）",
@@ -786,17 +469,8 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "appointment-phrase",
-      "hospital-phrases",
-      "work-email-phrases",
-      "auslaenderbehoerde-residence-phrases"
-    ],
-    "related_living_guides": [
-      "anmeldung-guide",
-      "health-insurance-guide",
-      "bank-account-germany"
-    ],
+    "related_articles": ["appointment-phrase", "hospital-phrases", "work-email-phrases", "auslaenderbehoerde-residence-phrases"],
+    "related_living_guides": ["anmeldung-guide", "health-insurance-guide", "bank-account-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -822,34 +496,18 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-02",
     "last_verified": "2026-06-20",
-    "tags": [
-      "職場",
-      "会議",
-      "A2"
-    ],
+    "tags": ["職場", "会議", "A2"],
     "home_visible": false,
     "home_order": 120,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/workplace-conversation-phrases/",
-    "situation": [
-      "work"
-    ],
-    "goal": [
-      "employment"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening"
-    ],
-    "duration": [
-      "15min"
-    ],
+    "situation": ["work"],
+    "goal": ["employment"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "listening"],
+    "duration": ["15min"],
     "official_sources": [
       {
         "title": "Goethe-Institut：職場の呼びかけ du / Sie の練習（2026年11月27日確認）",
@@ -857,15 +515,8 @@
       }
     ],
     "disclaimer_type": "business_language",
-    "related_articles": [
-      "work-email-phrases",
-      "telephone-phrases",
-      "appointment-phrase"
-    ],
-    "related_living_guides": [
-      "tax-id-steuernummer-steuerklasse",
-      "bank-account-germany"
-    ],
+    "related_articles": ["work-email-phrases", "telephone-phrases", "appointment-phrase"],
+    "related_living_guides": ["tax-id-steuernummer-steuerklasse", "bank-account-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -893,63 +544,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-06-20",
-    "tags": [
-      "到着直後",
-      "Anmeldung",
-      "A1"
-    ],
+    "tags": ["到着直後", "Anmeldung", "A1"],
     "home_visible": false,
     "home_order": 130,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/arrival-german-learning-route/",
-    "situation": [
-      "administration",
-      "anmeldung",
-      "phone",
-      "appointment",
-      "bank",
-      "insurance",
-      "housing"
-    ],
-    "goal": [
-      "new-arrival",
-      "daily-life",
-      "housing-contract"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["administration", "anmeldung", "phone", "appointment", "bank", "insurance", "housing"],
+    "goal": ["new-arrival", "daily-life", "housing-contract"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "behoerde-anmeldung-phrases",
-      "telephone-phrases",
-      "appointment-phrase",
-      "bank-account-phrases",
-      "health-insurance-phrases",
-      "landlord-housing-email-phrases",
-      "dw-nicos-weg-guide",
-      "duolingo-german-guide"
-    ],
-    "related_living_guides": [
-      "germany-first-30-days",
-      "anmeldung-guide",
-      "bank-account-germany",
-      "health-insurance-guide",
-      "rent-apartment-germany"
-    ],
+    "related_articles": ["behoerde-anmeldung-phrases", "telephone-phrases", "appointment-phrase", "bank-account-phrases", "health-insurance-phrases", "landlord-housing-email-phrases", "dw-nicos-weg-guide", "duolingo-german-guide"],
+    "related_living_guides": ["germany-first-30-days", "anmeldung-guide", "bank-account-germany", "health-insurance-guide", "rent-apartment-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -972,59 +582,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-28",
     "last_verified": "2026-06-28",
-    "tags": [
-      "A1",
-      "生活ドイツ語",
-      "初心者",
-      "新生活"
-    ],
+    "tags": ["A1", "生活ドイツ語", "初心者", "新生活"],
     "home_visible": false,
     "home_order": 140,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/a1-daily-life-german-route/",
-    "situation": [
-      "shopping",
-      "phone",
-      "appointment",
-      "medical",
-      "administration"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival",
-      "healthcare"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["shopping", "phone", "appointment", "medical", "administration"],
+    "goal": ["daily-life", "new-arrival", "healthcare"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "shopping-phrases",
-      "telephone-phrases",
-      "appointment-phrase",
-      "hospital-phrases",
-      "behoerde-anmeldung-phrases",
-      "dw-nicos-weg-guide",
-      "duolingo-german-guide"
-    ],
-    "related_living_guides": [
-      "germany-first-30-days",
-      "anmeldung-guide",
-      "health-insurance-guide"
-    ],
+    "related_articles": ["shopping-phrases", "telephone-phrases", "appointment-phrase", "hospital-phrases", "behoerde-anmeldung-phrases", "dw-nicos-weg-guide", "duolingo-german-guide"],
+    "related_living_guides": ["germany-first-30-days", "anmeldung-guide", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -1047,52 +620,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-07-16",
-    "tags": [
-      "仕事探し",
-      "メール",
-      "B1"
-    ],
+    "tags": ["仕事探し", "メール", "B1"],
     "home_visible": false,
     "home_order": 150,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/job-seeker-german-route/",
-    "situation": [
-      "work",
-      "business-email",
-      "phone"
-    ],
-    "goal": [
-      "employment"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["work", "business-email", "phone"],
+    "goal": ["employment"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "business_language",
-    "related_articles": [
-      "work-email-phrases",
-      "telephone-phrases",
-      "workplace-conversation-phrases",
-      "tandem-language-exchange-guide",
-      "hellotalk-language-exchange-guide",
-      "b2-work-german-route"
-    ],
-    "related_living_guides": [
-      "tax-id-steuernummer-steuerklasse",
-      "bank-account-germany"
-    ],
+    "related_articles": ["work-email-phrases", "telephone-phrases", "workplace-conversation-phrases", "tandem-language-exchange-guide", "hellotalk-language-exchange-guide", "b2-work-german-route"],
+    "related_living_guides": ["tax-id-steuernummer-steuerklasse", "bank-account-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -1118,59 +661,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-07-16",
-    "tags": [
-      "子育て",
-      "Kita",
-      "A2"
-    ],
+    "tags": ["子育て", "Kita", "A2"],
     "home_visible": false,
     "home_order": 160,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/parenting-german-route/",
-    "situation": [
-      "parenting",
-      "kita",
-      "school",
-      "medical",
-      "phone"
-    ],
-    "goal": [
-      "parenting",
-      "school-kita",
-      "healthcare"
-    ],
-    "level": [
-      "A1",
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["parenting", "kita", "school", "medical", "phone"],
+    "goal": ["parenting", "school-kita", "healthcare"],
+    "level": ["A1", "A2", "B1"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "family_language",
-    "related_articles": [
-      "kita-school-inquiry-phrases",
-      "parenting-phrases",
-      "hospital-phrases",
-      "telephone-phrases",
-      "appointment-phrase",
-      "hellotalk-language-exchange-guide",
-      "dw-nicos-weg-guide"
-    ],
-    "related_living_guides": [
-      "kita-u3-tagesmutter-guide",
-      "pregnancy-birth-germany",
-      "health-insurance-guide"
-    ],
+    "related_articles": ["kita-school-inquiry-phrases", "parenting-phrases", "hospital-phrases", "telephone-phrases", "appointment-phrase", "hellotalk-language-exchange-guide", "dw-nicos-weg-guide"],
+    "related_living_guides": ["kita-u3-tagesmutter-guide", "pregnancy-birth-germany", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -1196,59 +702,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-07-16",
-    "tags": [
-      "B1",
-      "生活ドイツ語",
-      "説明力"
-    ],
+    "tags": ["B1", "生活ドイツ語", "説明力"],
     "home_visible": false,
     "home_order": 170,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/b1-daily-life-german-route/",
-    "situation": [
-      "administration",
-      "medical",
-      "housing",
-      "business-email",
-      "work"
-    ],
-    "goal": [
-      "daily-life",
-      "healthcare",
-      "housing-contract",
-      "employment"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["administration", "medical", "housing", "business-email", "work"],
+    "goal": ["daily-life", "healthcare", "housing-contract", "employment"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "work-email-phrases",
-      "landlord-housing-email-phrases",
-      "health-insurance-phrases",
-      "workplace-conversation-phrases",
-      "zdf-listening-german-guide",
-      "dw-nicos-weg-guide",
-      "vhs-german-course-guide"
-    ],
-    "related_living_guides": [
-      "rent-apartment-germany",
-      "health-insurance-guide",
-      "tax-id-steuernummer-steuerklasse"
-    ],
+    "related_articles": ["work-email-phrases", "landlord-housing-email-phrases", "health-insurance-phrases", "workplace-conversation-phrases", "zdf-listening-german-guide", "dw-nicos-weg-guide", "vhs-german-course-guide"],
+    "related_living_guides": ["rent-apartment-germany", "health-insurance-guide", "tax-id-steuernummer-steuerklasse"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -1271,51 +740,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-07-16",
-    "tags": [
-      "B2",
-      "仕事",
-      "職場"
-    ],
+    "tags": ["B2", "仕事", "職場"],
     "home_visible": false,
     "home_order": 180,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/b2-work-german-route/",
-    "situation": [
-      "work",
-      "business-email",
-      "phone"
-    ],
-    "goal": [
-      "employment"
-    ],
-    "level": [
-      "B1",
-      "B2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["work", "business-email", "phone"],
+    "goal": ["employment"],
+    "level": ["B1", "B2"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [],
     "disclaimer_type": "business_language",
-    "related_articles": [
-      "work-email-phrases",
-      "workplace-conversation-phrases",
-      "telephone-phrases",
-      "zdf-listening-german-guide",
-      "tandem-language-exchange-guide",
-      "vhs-german-course-guide"
-    ],
-    "related_living_guides": [
-      "tax-id-steuernummer-steuerklasse"
-    ],
+    "related_articles": ["work-email-phrases", "workplace-conversation-phrases", "telephone-phrases", "zdf-listening-german-guide", "tandem-language-exchange-guide", "vhs-german-course-guide"],
+    "related_living_guides": ["tax-id-steuernummer-steuerklasse"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -1340,52 +780,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-07-16",
-    "tags": [
-      "Tandem",
-      "言語交換",
-      "会話"
-    ],
+    "tags": ["Tandem", "言語交換", "会話"],
     "home_visible": false,
     "home_order": 190,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/tandem-language-exchange-guide/",
-    "situation": [
-      "work",
-      "phone"
-    ],
-    "goal": [
-      "daily-life",
-      "employment"
-    ],
-    "level": [
-      "A2",
-      "B1",
-      "B2"
-    ],
-    "skill": [
-      "speaking",
-      "writing"
-    ],
-    "duration": [
-      "15min"
-    ],
-    "resource_skills": [
-      "speaking",
-      "writing"
-    ],
-    "resource_format": [
-      "app"
-    ],
-    "resource_level": [
-      "A2",
-      "B1",
-      "B2plus"
-    ],
-    "resource_price_type": [
-      "freemium"
-    ],
+    "situation": ["work", "phone"],
+    "goal": ["daily-life", "employment"],
+    "level": ["A2", "B1", "B2"],
+    "skill": ["speaking", "writing"],
+    "duration": ["15min"],
+    "resource_skills": ["speaking", "writing"],
+    "resource_format": ["app"],
+    "resource_level": ["A2", "B1", "B2plus"],
+    "resource_price_type": ["freemium"],
     "official_sources": [
       {
         "title": "Tandem 公式サイト",
@@ -1393,12 +803,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "workplace-conversation-phrases",
-      "telephone-phrases",
-      "job-seeker-german-route",
-      "b2-work-german-route"
-    ],
+    "related_articles": ["workplace-conversation-phrases", "telephone-phrases", "job-seeker-german-route", "b2-work-german-route"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
@@ -1422,59 +827,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-28",
     "last_verified": "2026-06-28",
-    "tags": [
-      "HelloTalk",
-      "言語交換",
-      "チャット",
-      "会話練習"
-    ],
+    "tags": ["HelloTalk", "言語交換", "チャット", "会話練習"],
     "home_visible": false,
     "home_order": 200,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/hellotalk-language-exchange-guide/",
-    "situation": [
-      "phone",
-      "parenting",
-      "work"
-    ],
-    "goal": [
-      "daily-life",
-      "parenting",
-      "employment"
-    ],
-    "level": [
-      "A1",
-      "A2",
-      "B1",
-      "B2"
-    ],
-    "skill": [
-      "speaking",
-      "writing",
-      "reading"
-    ],
-    "duration": [
-      "15min"
-    ],
-    "resource_skills": [
-      "speaking",
-      "writing",
-      "reading"
-    ],
-    "resource_format": [
-      "app"
-    ],
-    "resource_level": [
-      "A1",
-      "A2",
-      "B1",
-      "B2plus"
-    ],
-    "resource_price_type": [
-      "freemium"
-    ],
+    "situation": ["phone", "parenting", "work"],
+    "goal": ["daily-life", "parenting", "employment"],
+    "level": ["A1", "A2", "B1", "B2"],
+    "skill": ["speaking", "writing", "reading"],
+    "duration": ["15min"],
+    "resource_skills": ["speaking", "writing", "reading"],
+    "resource_format": ["app"],
+    "resource_level": ["A1", "A2", "B1", "B2plus"],
+    "resource_price_type": ["freemium"],
     "official_sources": [
       {
         "title": "HelloTalk 公式サイト",
@@ -1482,13 +850,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "parenting-phrases",
-      "workplace-conversation-phrases",
-      "telephone-phrases",
-      "parenting-german-route",
-      "job-seeker-german-route"
-    ],
+    "related_articles": ["parenting-phrases", "workplace-conversation-phrases", "telephone-phrases", "parenting-german-route", "job-seeker-german-route"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
@@ -1512,55 +874,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-07-16",
-    "tags": [
-      "DW",
-      "Nicos Weg",
-      "無料教材"
-    ],
+    "tags": ["DW", "Nicos Weg", "無料教材"],
     "home_visible": false,
     "home_order": 210,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/dw-nicos-weg-guide/",
-    "situation": [
-      "shopping",
-      "phone",
-      "medical",
-      "administration"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "listening",
-      "reading"
-    ],
-    "duration": [
-      "15min"
-    ],
-    "resource_skills": [
-      "listening",
-      "reading"
-    ],
-    "resource_format": [
-      "video",
-      "website"
-    ],
-    "resource_level": [
-      "A1",
-      "A2",
-      "B1"
-    ],
-    "resource_price_type": [
-      "free"
-    ],
+    "situation": ["shopping", "phone", "medical", "administration"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2", "B1"],
+    "skill": ["listening", "reading"],
+    "duration": ["15min"],
+    "resource_skills": ["listening", "reading"],
+    "resource_format": ["video", "website"],
+    "resource_level": ["A1", "A2", "B1"],
+    "resource_price_type": ["free"],
     "official_sources": [
       {
         "title": "DW Learn German",
@@ -1568,13 +897,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "shopping-phrases",
-      "telephone-phrases",
-      "appointment-phrase",
-      "a1-daily-life-german-route",
-      "b1-daily-life-german-route"
-    ],
+    "related_articles": ["shopping-phrases", "telephone-phrases", "appointment-phrase", "a1-daily-life-german-route", "b1-daily-life-german-route"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
@@ -1601,52 +924,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-07-16",
-    "tags": [
-      "Duolingo",
-      "アプリ",
-      "A1"
-    ],
+    "tags": ["Duolingo", "アプリ", "A1"],
     "home_visible": false,
     "home_order": 220,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/duolingo-german-guide/",
-    "situation": [
-      "shopping",
-      "phone"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "reading",
-      "writing",
-      "listening"
-    ],
-    "duration": [
-      "5min"
-    ],
-    "resource_skills": [
-      "reading",
-      "writing",
-      "listening"
-    ],
-    "resource_format": [
-      "app"
-    ],
-    "resource_level": [
-      "A1",
-      "A2"
-    ],
-    "resource_price_type": [
-      "freemium"
-    ],
+    "situation": ["shopping", "phone"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2"],
+    "skill": ["reading", "writing", "listening"],
+    "duration": ["5min"],
+    "resource_skills": ["reading", "writing", "listening"],
+    "resource_format": ["app"],
+    "resource_level": ["A1", "A2"],
+    "resource_price_type": ["freemium"],
     "official_sources": [
       {
         "title": "Duolingo German course",
@@ -1654,12 +947,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "shopping-phrases",
-      "appointment-phrase",
-      "a1-daily-life-german-route",
-      "arrival-german-learning-route"
-    ],
+    "related_articles": ["shopping-phrases", "appointment-phrase", "a1-daily-life-german-route", "arrival-german-learning-route"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
@@ -1683,52 +971,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-20",
     "last_verified": "2026-07-16",
-    "tags": [
-      "ZDF",
-      "リスニング",
-      "B1"
-    ],
+    "tags": ["ZDF", "リスニング", "B1"],
     "home_visible": false,
     "home_order": 230,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/zdf-listening-german-guide/",
-    "situation": [
-      "work",
-      "medical",
-      "administration"
-    ],
-    "goal": [
-      "daily-life",
-      "employment"
-    ],
-    "level": [
-      "B1",
-      "B2"
-    ],
-    "skill": [
-      "listening",
-      "reading"
-    ],
-    "duration": [
-      "15min"
-    ],
-    "resource_skills": [
-      "listening",
-      "reading"
-    ],
-    "resource_format": [
-      "video",
-      "website"
-    ],
-    "resource_level": [
-      "B1",
-      "B2plus"
-    ],
-    "resource_price_type": [
-      "free"
-    ],
+    "situation": ["work", "medical", "administration"],
+    "goal": ["daily-life", "employment"],
+    "level": ["B1", "B2"],
+    "skill": ["listening", "reading"],
+    "duration": ["15min"],
+    "resource_skills": ["listening", "reading"],
+    "resource_format": ["video", "website"],
+    "resource_level": ["B1", "B2plus"],
+    "resource_price_type": ["free"],
     "official_sources": [
       {
         "title": "ZDF 公式サイト",
@@ -1736,12 +994,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "workplace-conversation-phrases",
-      "work-email-phrases",
-      "b1-daily-life-german-route",
-      "b2-work-german-route"
-    ],
+    "related_articles": ["workplace-conversation-phrases", "work-email-phrases", "b1-daily-life-german-route", "b2-work-german-route"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
@@ -1768,62 +1021,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-06-28",
     "last_verified": "2026-06-28",
-    "tags": [
-      "VHS",
-      "講座",
-      "A1-B2",
-      "統合コース"
-    ],
+    "tags": ["VHS", "講座", "A1-B2", "統合コース"],
     "home_visible": false,
     "home_order": 240,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/vhs-german-course-guide/",
-    "situation": [
-      "administration",
-      "work",
-      "medical",
-      "housing"
-    ],
-    "goal": [
-      "daily-life",
-      "employment",
-      "healthcare"
-    ],
-    "level": [
-      "A1",
-      "A2",
-      "B1",
-      "B2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
-    "resource_skills": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "resource_format": [
-      "course"
-    ],
-    "resource_level": [
-      "A1",
-      "A2",
-      "B1",
-      "B2plus"
-    ],
-    "resource_price_type": [
-      "paid"
-    ],
+    "situation": ["administration", "work", "medical", "housing"],
+    "goal": ["daily-life", "employment", "healthcare"],
+    "level": ["A1", "A2", "B1", "B2"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
+    "resource_skills": ["speaking", "listening", "reading", "writing"],
+    "resource_format": ["course"],
+    "resource_level": ["A1", "A2", "B1", "B2plus"],
+    "resource_price_type": ["paid"],
     "official_sources": [
       {
         "title": "Volkshochschule 公式ポータル",
@@ -1831,12 +1044,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "b1-daily-life-german-route",
-      "b2-work-german-route",
-      "a1-daily-life-german-route",
-      "workplace-conversation-phrases"
-    ],
+    "related_articles": ["b1-daily-life-german-route", "b2-work-german-route", "a1-daily-life-german-route", "workplace-conversation-phrases"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
@@ -1865,11 +1073,7 @@
     "published_at": "2026-06-28",
     "updated_at": "2026-06-28",
     "last_verified": "2026-07-16",
-    "tags": [
-      "ニュース",
-      "読解",
-      "B1-B2"
-    ],
+    "tags": ["ニュース", "読解", "B1-B2"],
     "home_visible": false,
     "home_order": 250,
     "hub_visible": true,
@@ -1877,40 +1081,15 @@
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/german-news-reading-guide/",
-    "situation": [
-      "administration",
-      "work",
-      "medical"
-    ],
-    "goal": [
-      "daily-life",
-      "employment"
-    ],
-    "level": [
-      "B1",
-      "B2"
-    ],
-    "skill": [
-      "reading",
-      "listening"
-    ],
-    "duration": [
-      "15min"
-    ],
-    "resource_skills": [
-      "reading",
-      "listening"
-    ],
-    "resource_format": [
-      "website"
-    ],
-    "resource_level": [
-      "B1",
-      "B2plus"
-    ],
-    "resource_price_type": [
-      "free"
-    ],
+    "situation": ["administration", "work", "medical"],
+    "goal": ["daily-life", "employment"],
+    "level": ["B1", "B2"],
+    "skill": ["reading", "listening"],
+    "duration": ["15min"],
+    "resource_skills": ["reading", "listening"],
+    "resource_format": ["website"],
+    "resource_level": ["B1", "B2plus"],
+    "resource_price_type": ["free"],
     "official_sources": [
       {
         "title": "Deutsche Welle",
@@ -1918,11 +1097,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "b1-daily-life-german-route",
-      "b2-work-german-route",
-      "zdf-listening-german-guide"
-    ],
+    "related_articles": ["b1-daily-life-german-route", "b2-work-german-route", "zdf-listening-german-guide"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
@@ -1950,45 +1125,18 @@
     "published_at": "2026-07-19",
     "last_verified": "2026-07-19",
     "canonical_url": "/germany/ja/learn-german/travel-german-phrases/",
-    "tags": [
-      "旅行",
-      "駅",
-      "ホテル",
-      "観光案内所",
-      "ドイツ語フレーズ"
-    ],
+    "tags": ["旅行", "駅", "ホテル", "観光案内所", "ドイツ語フレーズ"],
     "updated_at": "2026-12-02",
     "content_type": "phrase",
-    "situation": [
-      "travel",
-      "transport",
-      "hotel"
-    ],
-    "goal": [
-      "daily-life",
-      "travel"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening"
-    ],
-    "duration": [
-      "10min"
-    ],
+    "situation": ["travel", "transport", "hotel"],
+    "goal": ["daily-life", "travel"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening"],
+    "duration": ["10min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "appointment-phrase",
-      "telephone-phrases",
-      "shopping-phrases"
-    ],
-    "related_living_guides": [
-      "germany-train-travel-guide"
-    ],
+    "related_articles": ["appointment-phrase", "telephone-phrases", "shopping-phrases"],
+    "related_living_guides": ["germany-train-travel-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -2012,40 +1160,18 @@
     "published_at": "2026-08-01",
     "updated_at": "2026-12-02",
     "last_verified": "2026-08-01",
-    "tags": [
-      "外国人局",
-      "滞在許可",
-      "Fiktionsbescheinigung",
-      "eAT",
-      "A2",
-      "B1"
-    ],
+    "tags": ["外国人局", "滞在許可", "Fiktionsbescheinigung", "eAT", "A2", "B1"],
     "home_visible": true,
     "home_order": 5,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/auslaenderbehoerde-residence-phrases/",
-    "situation": [
-      "administration",
-      "appointment"
-    ],
-    "goal": [
-      "new-arrival",
-      "employment"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "15min"
-    ],
+    "situation": ["administration", "appointment"],
+    "goal": ["new-arrival", "employment"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "reading", "writing"],
+    "duration": ["15min"],
     "official_sources": [
       {
         "title": "BAMF：電子滞在許可証（eAT）",
@@ -2057,16 +1183,8 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "behoerde-anmeldung-phrases",
-      "telephone-phrases",
-      "work-email-phrases"
-    ],
-    "related_living_guides": [
-      "residence-permit-renewal-germany",
-      "anmeldung-guide",
-      "germany-first-30-days"
-    ],
+    "related_articles": ["behoerde-anmeldung-phrases", "telephone-phrases", "work-email-phrases"],
+    "related_living_guides": ["residence-permit-renewal-germany", "anmeldung-guide", "germany-first-30-days"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -2094,40 +1212,18 @@
     "published_at": "2026-08-01",
     "updated_at": "2026-12-02",
     "last_verified": "2026-08-01",
-    "tags": [
-      "薬局",
-      "処方箋",
-      "E-Rezept",
-      "薬",
-      "A1",
-      "A2"
-    ],
+    "tags": ["薬局", "処方箋", "E-Rezept", "薬", "A1", "A2"],
     "home_visible": true,
     "home_order": 6,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/pharmacy-prescription-phrases/",
-    "situation": [
-      "medical",
-      "pharmacy"
-    ],
-    "goal": [
-      "healthcare",
-      "daily-life"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading"
-    ],
-    "duration": [
-      "15min"
-    ],
+    "situation": ["medical", "pharmacy"],
+    "goal": ["healthcare", "daily-life"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "reading"],
+    "duration": ["15min"],
     "official_sources": [
       {
         "title": "gesund.bund.de：ドイツの薬局",
@@ -2143,15 +1239,8 @@
       }
     ],
     "disclaimer_type": "medical_language",
-    "related_articles": [
-      "hospital-phrases",
-      "health-insurance-phrases",
-      "telephone-phrases"
-    ],
-    "related_living_guides": [
-      "doctor-appointment-germany",
-      "health-insurance-guide"
-    ],
+    "related_articles": ["hospital-phrases", "health-insurance-phrases", "telephone-phrases"],
+    "related_living_guides": ["doctor-appointment-germany", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -2179,42 +1268,18 @@
     "published_at": "2026-08-01",
     "updated_at": "2026-12-02",
     "last_verified": "2026-08-01",
-    "tags": [
-      "電気",
-      "インターネット",
-      "引っ越し",
-      "解約",
-      "Zählerstand",
-      "A2",
-      "B1"
-    ],
+    "tags": ["電気", "インターネット", "引っ越し", "解約", "Zählerstand", "A2", "B1"],
     "home_visible": true,
     "home_order": 7,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/utilities-internet-contract-phrases/",
-    "situation": [
-      "housing",
-      "phone",
-      "business-email"
-    ],
-    "goal": [
-      "housing-contract",
-      "daily-life"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "15min"
-    ],
+    "situation": ["housing", "phone", "business-email"],
+    "goal": ["housing-contract", "daily-life"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "reading", "writing"],
+    "duration": ["15min"],
     "official_sources": [
       {
         "title": "Bundesnetzagentur：Grundversorgung",
@@ -2230,16 +1295,8 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "telephone-phrases",
-      "landlord-housing-email-phrases",
-      "work-email-phrases"
-    ],
-    "related_living_guides": [
-      "electricity-internet-contracts-germany",
-      "moving-checklist-germany",
-      "rent-apartment-germany"
-    ],
+    "related_articles": ["telephone-phrases", "landlord-housing-email-phrases", "work-email-phrases"],
+    "related_living_guides": ["electricity-internet-contracts-germany", "moving-checklist-germany", "rent-apartment-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -2267,52 +1324,22 @@
     "published_at": "2026-11-05",
     "updated_at": "2026-11-22",
     "last_verified": "2026-11-05",
-    "tags": [
-      "クリスマス",
-      "年末年始",
-      "あいさつ",
-      "カード",
-      "メール",
-      "A1",
-      "A2"
-    ],
+    "tags": ["クリスマス", "年末年始", "あいさつ", "カード", "メール", "A1", "A2"],
     "home_visible": true,
     "home_order": 1,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/christmas-new-year-greetings/",
-    "situation": [
-      "work",
-      "business-email"
-    ],
-    "goal": [
-      "daily-life",
-      "employment"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "writing"
-    ],
-    "duration": [
-      "15min"
-    ],
+    "situation": ["work", "business-email"],
+    "goal": ["daily-life", "employment"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "writing"],
+    "duration": ["15min"],
     "official_sources": [],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "work-email-phrases",
-      "workplace-conversation-phrases",
-      "kita-school-inquiry-phrases",
-      "landlord-housing-email-phrases"
-    ],
-    "related_living_guides": [
-      "christmas-post-germany-to-japan-2026",
-      "nrw-christmas-opening-hours-2026"
-    ],
+    "related_articles": ["work-email-phrases", "workplace-conversation-phrases", "kita-school-inquiry-phrases", "landlord-housing-email-phrases"],
+    "related_living_guides": ["christmas-post-germany-to-japan-2026", "nrw-christmas-opening-hours-2026"],
     "review": {
       "status": "needs_review",
       "reviewed_by": "AI draft; native-speaker review pending",
@@ -2338,39 +1365,18 @@
     "published_at": "2026-11-28",
     "updated_at": "2026-11-30",
     "last_verified": "2026-11-28",
-    "tags": [
-      "カフェ",
-      "レストラン",
-      "注文",
-      "会計",
-      "A1",
-      "A2"
-    ],
+    "tags": ["カフェ", "レストラン", "注文", "会計", "A1", "A2"],
     "home_visible": true,
     "home_order": 1,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/cafe-restaurant-phrases/",
-    "situation": [
-      "shopping"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading"
-    ],
-    "duration": [
-      "15min"
-    ],
+    "situation": ["shopping"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "reading"],
+    "duration": ["15min"],
     "official_sources": [
       {
         "title": "Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年11月28日確認）",
@@ -2378,11 +1384,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "shopping-phrases",
-      "travel-german-phrases",
-      "telephone-phrases"
-    ],
+    "related_articles": ["shopping-phrases", "travel-german-phrases", "telephone-phrases"],
     "review": {
       "status": "needs_review",
       "reviewed_by": "AI-assisted editorial draft; independent review pending",

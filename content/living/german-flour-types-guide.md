@@ -17,7 +17,7 @@ image: "/assets/img/living/german-flour-types-guide.webp"
 image_alt: "粉を振った台でクッキー生地を型抜きする手元"
 image_caption: "家庭でクッキー生地を型抜きする手元。粉の銘柄や種類を特定する写真ではありません。"
 image_credit: "Shixart1985, Wikimedia Commons, CC BY 2.0（2024年12月1日撮影、トリミング・縮小）"
-related_articles: ["germany-bread-guide","germany-supermarket-frozen-foods","german-stollen-guide"]
+related_articles: ["germany-bread-guide","german-stollen-guide","german-christmas-supermarket-sweets"]
 official_sources:
   - title: "ドイツ連邦栄養センター（BZfE）｜製粉とパンの原料（2026年12月5日確認）"
     url: "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-von-der-ernte-in-den-handel"
@@ -30,6 +30,8 @@ official_sources:
 # ドイツの小麦粉の選び方｜Type 405・550・1050と日本の薄力粉・強力粉の違い
 
 クリスマス前にクッキーを焼こうとドイツのスーパーへ行くと、袋には「Type 405」「Type 550」などの数字が並びます。日本のレシピの「薄力粉」「強力粉」を、そのままドイツの番号に置き換えてよいのでしょうか。実は日独では分類の基準が異なります。用途と袋の表示を組み合わせて、今日の料理に合う粉を選びましょう。
+
+カバー写真：[Shixart1985 / Wikimedia Commons（原画像）](https://commons.wikimedia.org/wiki/File:Two_children%27s_hands_press_colorful_cookie_cutters_into_rolled_dough_on_a_flour-dusted_countertop.jpg)、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)、2024年12月1日撮影。掲載用に縮小・トリミング。
 
 ## まず結論
 
@@ -69,9 +71,9 @@ official_sources:
 4. **用途の説明を読む。** 「für Kuchen und Gebäck」はケーキ・焼き菓子向け、「für Brot und Brötchen」はパン向け。製品に使い方が記載されていれば、まずそれに従います。
 5. **初めは小さな分量で試す。** 日本のレシピで代用するときは少量の生地から試し、液体はレシピに合わせて様子を見ながら加えます。気に入った銘柄と使用量をメモしておくと、次回も同じ仕上がりに近づけやすくなります。
 
-![粉を振った台の上でクッキー生地を型抜きする手元](/assets/images/living/german-flour-types-guide-baking.webp "家庭でクッキー生地を型抜きする手元。粉の銘柄や種類を特定する写真ではありません。")
+![ガラスのボウルに入った白い小麦粉](/assets/images/living/german-flour-types-guide-baking.webp "米国の汎用小麦粉の写真。ドイツの特定のTypeの製品ではありません。")
 
-写真：[Shixart1985 / Wikimedia Commons（原画像）](https://commons.wikimedia.org/wiki/File:Two_children%27s_hands_press_colorful_cookie_cutters_into_rolled_dough_on_a_flour-dusted_countertop.jpg)、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)、2024年12月1日撮影。掲載用に縮小・トリミング。
+写真：[Veganbaking.net / Wikimedia Commons（原画像）](https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg)、[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)、2009年9月7日撮影。縮小・WebP変換し、同じライセンスで掲載。
 
 ## 袋に書いてあるドイツ語
 

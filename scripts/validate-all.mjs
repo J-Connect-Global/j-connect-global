@@ -9,6 +9,7 @@ const withBrowser = process.argv.includes("--with-browser");
 const summaryArgs = process.env.GITHUB_STEP_SUMMARY ? ["--github-summary"] : [];
 
 const steps = [
+  ["Selective browser CI policy", "scripts/test-select-browser-scope.mjs"],
   ["Front-matter synchronization", "scripts/sync-content-frontmatter.mjs"],
   ["Editorial content quality", "scripts/validate-editorial-content.mjs"],
   ["Article photo credits", "scripts/validate-article-photo-credits.mjs"],

@@ -90,6 +90,33 @@
     margin-top:0;
   }
 
+/* Preserve the complete editorial photograph in the eight December city guides.
+   Keep the established hero treatment of the three reference cities unchanged. */
+.article-main--compact .article-hero-frame:has(> img:is(
+  [src*="/neuss-"], [src*="/nuremberg-"], [src*="/frankfurt-"],
+  [src*="/stuttgart-"], [src*="/dresden-"], [src*="/munich-"],
+  [src*="/berlin-"], [src*="/hamburg-"]
+)){
+  aspect-ratio:auto;
+}
+
+.article-main--compact .article-hero-frame > img:is(
+  [src*="/neuss-"], [src*="/nuremberg-"], [src*="/frankfurt-"],
+  [src*="/stuttgart-"], [src*="/dresden-"], [src*="/munich-"],
+  [src*="/berlin-"], [src*="/hamburg-"]
+){
+  min-height:0;
+  height:auto;
+  object-fit:contain;
+}
+
+@media (min-width:760px) and (max-width:960px){
+  .article-main--compact:has(.article-hero-image:is([src*="/frankfurt-"], [src*="/dresden-"]))
+  .jc-info-table{
+    min-width:0;
+  }
+}
+
   .article-body h3.venue-heading{
     margin:32px 0 14px;
     padding:12px 15px;

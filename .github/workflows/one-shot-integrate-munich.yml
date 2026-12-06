@@ -54,6 +54,13 @@ jobs:
       - name: Selectively merge E035 source, 7 map pins and credits only
         working-directory: site
         run: python3 ../helper/scripts/one-shot-integrate-munich.py ../source
+      - name: Stage newly added Munich-only images before tracked-file-aware build
+        working-directory: site
+        shell: bash
+        run: |
+          git add -- assets/images/events/munich-*20261206*.webp
+          git add -- assets/img/events/munich-christmas-market-hero-20261206*
+          echo "TRACKED_MUNICH_PHOTO_COUNT=$(git diff --cached --name-only -- assets/images/events/munich-* assets/img/events/munich-* | wc -l)"
       - name: Install Node 24
         uses: actions/setup-node@v4
         with:

@@ -1,4 +1,5 @@
 name: One-shot Munich E035 original photo restoration
+# Retry after preserving the existing bilingual image-modification translation.
 
 on:
   push:

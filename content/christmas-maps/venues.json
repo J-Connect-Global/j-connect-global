@@ -1201,7 +1201,24 @@
       "name_en": "Frankfurt",
       "article_path": "content/events/frankfurt-christmas-market-2026-guide.md",
       "article_path_en": "content/english/events/frankfurt-christmas-market-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/frankfurt-christmas-market-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/frankfurt-christmas-market-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 665494,
+        "sha256": "0a2f0c6492f4b9b8551c78fbed011ee0968730d5f76236652442bbca66cd20a2",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/frankfurt-christmas-market-3d-winter-en-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 663140,
+            "sha256": "94a124483bdbe480eaf26040ee2b5568e07da40b1c3ad58a1a9c6caf8a055df0"
+          }
+        }
+      }
     },
     {
       "city": "stuttgart",
@@ -2014,6 +2031,23 @@
       "article_path": "content/events/dresden-striezelmarkt-2026-guide.md",
       "article_path_en": "content/english/events/dresden-striezelmarkt-2026-guide.json",
       "article_url_en": "https://j-connect-global.com/germany/en/events/dresden-striezelmarkt-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/dresden-christmas-market-3d-winter-ja-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 661410,
+        "sha256": "0232dff1fa470895d79c7f3caa72e549d711d9c227f5f22d0513e88ff9509bff",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/dresden-christmas-market-3d-winter-en-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 655718,
+            "sha256": "109cd4461db56dcb7e248ddc1a05384ab307dadfdc29444c202edee3e74ac290"
+          }
+        }
+      },
       "map_revision_date": "2026-12-06"
     },
     {
@@ -2050,13 +2084,7 @@
           "season_end": "2026-12-24",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
-            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
-            "https://www.tollwood.de/tollwood-winterfestival/",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+            "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise"
           ],
           "id": "munich-1",
           "name_en": "Marienplatz",
@@ -2072,10 +2100,11 @@
               48.13712
             ],
             "baseline_distance_to_feature_m": 1.1,
-            "movement_m": 0,
+            "movement_m": 0.0,
             "changed": false,
             "explanation": "Within2m of Marienplatz pedestrian way; retained square locator."
-          }
+          },
+          "event_sources_checked_on": "2026-12-06"
         },
         {
           "number": 2,
@@ -2095,13 +2124,7 @@
           "season_end": "2026-12-24",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
-            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
-            "https://www.tollwood.de/tollwood-winterfestival/",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+            "https://www.christkindlmarkt-muenchen.de/attraktionen/kripperlmarkt/der-grosse-kripperlmarkt-am-muenchner-christkindlmarkt"
           ],
           "id": "munich-2",
           "name_en": "Nativity market",
@@ -2117,10 +2140,11 @@
               48.13617
             ],
             "baseline_distance_to_feature_m": 11.3,
-            "movement_m": 0,
+            "movement_m": 0.0,
             "changed": false,
             "explanation": "Within12m of Petersplatz pedestrian way by Alter Peter, matching official Kripperlmarkt location."
-          }
+          },
+          "event_sources_checked_on": "2026-12-06"
         },
         {
           "number": 3,
@@ -2140,13 +2164,7 @@
           "season_end": "2026-12-22",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
-            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
-            "https://www.tollwood.de/tollwood-winterfestival/",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+            "https://www.dasweihnachtsdorf.de/"
           ],
           "id": "munich-3",
           "name_en": "Residenz Christmas village",
@@ -2165,7 +2183,8 @@
             "movement_m": 46.2,
             "changed": true,
             "explanation": "Corrected west-of-courtyard point to explicit OSM Weihnachtsdorf in der Residenz event POI within Kaiserhof; official Munich source confirms Kaiserhof."
-          }
+          },
+          "event_sources_checked_on": "2026-12-06"
         },
         {
           "number": 4,
@@ -2185,13 +2204,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
-            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
-            "https://www.tollwood.de/tollwood-winterfestival/",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+            "https://www.mittelaltermarkt-muenchen.de/"
           ],
           "id": "munich-4",
           "name_en": "Medieval market",
@@ -2207,10 +2220,11 @@
               48.14342
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0,
+            "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside Wittelsbacherplatz pedestrian square."
-          }
+          },
+          "event_sources_checked_on": "2026-12-06"
         },
         {
           "number": 5,
@@ -2226,19 +2240,14 @@
             "https://www.openstreetmap.org/way/23655360"
           ],
           "notes": [
-            "Tollwood market ends23Dec. 31Dec party is a separate event; do not imply daily market through31Dec."
+            "Tollwood market ends on 23 December at 22:00. The ticketed 31 December party is a separate event; the market does not run daily through 31 December."
           ],
           "season_start": "2026-11-24",
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
-            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
-            "https://www.tollwood.de/tollwood-winterfestival/",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+            "https://www.tollwood.de/rund-um-ihren-besuch/",
+            "https://www.tollwood.de/wp-content/uploads/2026/11/twwi26-pressemappe-tollwood-winterfestival.pdf"
           ],
           "id": "munich-5",
           "name_en": "Tollwood Winter Festival",
@@ -2254,10 +2263,11 @@
               48.13485
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0,
+            "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside Theresienwiese near northern entrance, consistent with Tollwood winter venue; not whole-field centroid."
-          }
+          },
+          "event_sources_checked_on": "2026-12-06"
         },
         {
           "number": 6,
@@ -2277,13 +2287,7 @@
           "season_end": "2026-12-20",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
-            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
-            "https://www.tollwood.de/tollwood-winterfestival/",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+            "https://www.pink-christmas.de/"
           ],
           "id": "munich-6",
           "name_en": "Pink Christmas",
@@ -2299,10 +2303,11 @@
               48.13098
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0,
+            "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside Stephansplatz pedestrian square."
-          }
+          },
+          "event_sources_checked_on": "2026-12-06"
         },
         {
           "number": 7,
@@ -2317,20 +2322,15 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/node/13103603167"
           ],
-          "notes": [],
+          "notes": [
+            "The market ends on 24 December at 14:00; Kunstzelt closes separately on 23 December at 20:00."
+          ],
           "season_start": "2026-11-25",
           "season_end": "2026-12-24",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
-            "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
-            "https://www.tollwood.de/tollwood-winterfestival/",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
-            "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt",
             "https://www.schwabingerweihnachtsmarkt.de/besucher-info/anreise/",
-            "https://www.schwabingerweihnachtsmarkt.de/der-markt/budenplan/"
+            "https://www.schwabingerweihnachtsmarkt.de/der-markt/kunstzelt/"
           ],
           "id": "munich-7",
           "name_en": "Schwabing Christmas market",
@@ -2349,7 +2349,8 @@
             "movement_m": 214.4,
             "changed": true,
             "explanation": "Corrected baseline west of Leopoldstraße to actual Forum Münchner Freiheit square north of U-Bahn/bus station. Organizer directions explicitly use northern station exits."
-          }
+          },
+          "event_sources_checked_on": "2026-12-06"
         }
       ],
       "landmarks": [
@@ -2392,6 +2393,11 @@
       "article_url_en": "https://j-connect-global.com/germany/en/events/munich-christmas-markets-2026-guide/",
       "rendering": {
         "min_extrusion_area_px": 12
+      },
+      "event_information_review": {
+        "checked_on": "2026-12-06",
+        "scope": "Individual 2026 market dates and opening-hour sources; original bodies read. Coordinate review remains 2026-12-05.",
+        "admission_scope": "No blanket free-admission claim for all venues; medieval market and Pink Christmas entry price not explicitly verified."
       }
     },
     {

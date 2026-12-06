@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 const slug = 'dresden-striezelmarkt-2026-guide';
 const heroAsset = '/assets/img/events/dresden-christmas-markets-real-20261206.webp';
-const mapDimensions = { width: 1440, height: 1100 };
+const mapDimensions = { width: 1440, height: 960 };
 const venues = [
   { ja: 'シュトリーツェルマルクト', de: 'Striezelmarkt', photo: 'striezelmarkt', query: '51.049904,13.738056' },
   { ja: 'ノイマルクトの市', de: 'Advent auf dem Neumarkt', photo: 'neumarkt', query: '51.05128,13.74076' },
@@ -18,7 +18,7 @@ const foods = [
   ['Glühwein', '/assets/images/events/cologne-food-gluehwein-ai-20261205.webp'],
   ['Gebrannte Mandeln', '/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp']
 ];
-const mapAsset = edition => `/assets/images/events/christmas-maps-2026/dresden-christmas-map-2026-${edition}.webp`;
+const mapAsset = edition => `/assets/images/events/dresden-christmas-market-3d-winter-${edition}-20261206.webp`;
 const photoAsset = venue => `/assets/images/events/dresden-${venue.photo}-real-20261206.webp`;
 
 async function openGuide(page, edition) {
@@ -189,6 +189,9 @@ for (const edition of ['ja', 'en']) {
     const mapFigure = map.locator('xpath=ancestor::figure[1]');
     await expect(mapFigure.locator('figcaption')).toContainText('OpenStreetMap');
     await expect(mapFigure.locator('figcaption')).toContainText(/AI/);
+    await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
+    await expect(article.locator(`img[src="${mapAsset(edition === 'ja' ? 'en' : 'ja')}"]`)).toHaveCount(0);
     await expect(article.locator('a[href="https://www.openstreetmap.org/copyright"]')).toHaveCount(1);
 
     const foodTable = article.locator('table.article-illustrated-table');

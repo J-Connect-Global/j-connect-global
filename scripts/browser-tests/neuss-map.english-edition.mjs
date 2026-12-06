@@ -1,0 +1,74 @@
+import { test, expect } from '@playwright/test';
+
+const slug = 'neuss-christmas-markets-2026-guide';
+const locations = ['Münsterplatz', 'Am Konvent', 'Freithof', 'Further Nikolausmarkt', 'Wetthalle'];
+
+for (const edition of ['ja', 'en']) {
+  test(`Neuss bilingual map, five venues and 2026 opening hours (${edition})`, async ({ page }, testInfo) => {
+    test.setTimeout(75_000);
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+    const route = `/germany/${edition}/events/${slug}/`;
+    const response = await page.goto(route);
+    expect(response.ok()).toBe(true);
+    await expect(page.locator('html')).toHaveAttribute('lang', edition);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://j-connect-global.com${route}`);
+    const main = page.locator('main.article-main');
+    await expect(main).toBeVisible();
+    const hero = main.locator('.article-hero-image');
+    await expect(hero).toHaveCount(1);
+
+    const imagePath = `/assets/images/events/christmas-maps-2026/neuss-christmas-map-2026-${edition}.webp`;
+    const map = main.locator(`img[src="${imagePath}"]`);
+    await expect(map).toHaveCount(1);
+    await map.scrollIntoViewIfNeeded();
+    await expect(map).toBeVisible();
+    // Responsive srcset width descriptors may report a density-corrected naturalWidth.
+    // Check that the rendered image actually loaded, then decode the original URL
+    // without srcset to assert the source raster's native dimensions.
+    await expect.poll(() => map.evaluate(img => img.complete && img.naturalWidth > 0 && img.naturalHeight > 0)).toBe(true);
+    const decodedDimensions = await page.evaluate(async src => {
+      const probe = new Image();
+      probe.src = src;
+      await probe.decode();
+      return { width: probe.naturalWidth, height: probe.naturalHeight };
+    }, imagePath);
+    expect(decodedDimensions).toEqual({ width: 1440, height: 1100 });
+    await expect(map.locator('xpath=ancestor::figure[1]').locator('figcaption')).toContainText('OpenStreetMap');
+
+    const mapTable = main.locator('table').first();
+    const rows = mapTable.locator('tbody tr');
+    await expect(rows).toHaveCount(5);
+    for (const [index, place] of locations.entries()) {
+      const row = rows.nth(index);
+      await expect(row).toContainText(place);
+      await expect(row.locator('a[href*="google.com/maps/search/"]')).toHaveCount(1);
+    }
+    await expect(rows.nth(2)).toContainText(edition === 'ja' ? '終了' : 'ended');
+
+    const entireArticle = await main.innerText();
+    expect(entireArticle).toContain('2026');
+    expect(entireArticle).toContain('2027');
+    if (edition === 'en') {
+      expect(entireArticle).toContain('Saturday 2–9 pm');
+      expect(entireArticle).toContain('Sunday 11 am–8 pm');
+    } else {
+      expect(entireArticle).toContain('土14〜21時');
+      expect(entireArticle).toContain('日11〜20時');
+    }
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 2),
+      'No horizontal page overflow on this viewport').toBe(true);
+    expect(errors).toEqual([]);
+
+    const capture = async (target, key) => {
+      const pathname = testInfo.outputPath(`neuss-${edition}-${testInfo.project.name}-${key}.png`);
+      await target.screenshot({ path: pathname, animations: 'disabled' });
+      await testInfo.attach(`neuss-${edition}-${testInfo.project.name}-${key}`, { path: pathname, contentType: 'image/png' });
+    };
+    await capture(map.locator('xpath=ancestor::figure[1]'), 'map');
+    await capture(mapTable, 'locations');
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    await capture(page, 'header');
+  });
+}

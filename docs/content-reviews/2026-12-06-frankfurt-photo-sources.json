@@ -1,0 +1,495 @@
+{
+  "article_id": "E030",
+  "slug": "frankfurt-christmas-market-2026-guide",
+  "city": "frankfurt",
+  "reviewed_on": "2026-12-06",
+  "scope": "新規実写真6点＋hero OG。記事の事実確認日とは別の画像・権利確認日。",
+  "photos": [
+    {
+      "key": "hero",
+      "venue": "冒頭／Römerberg",
+      "filename": "frankfurt-christmas-hero-20261206",
+      "original": "hero.jpg",
+      "title": "Frankfurt_Weihnachtsmarkt_DSC_0725",
+      "source_name": "#visitfrankfurt",
+      "source_url": "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt",
+      "original_url": "https://dam.destination.one/2494949/23dc7f65aeb37b2891c4e4c0fd9ed407735b5fda6ab35da7046d406265e9fa8c/frankfurt-weihnachtsmarkt.jpg",
+      "author": "#visitfrankfurt, Holger Ullmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "2022-11-27T16:46:55",
+      "capture_date_evidence": "元JPEGのEXIF DateTimeOriginal=2022:11:27 16:46:55。編集日時DateTime=2022:12:22は撮影日として使わない。",
+      "license_evidence": "公式イベントページの画像ID2494949のdata-copyrightにHolger UllmannとCC BY-SA 4.0 deed.deへのリンク。同ページ内の当該画像単位で確認。",
+      "visual_check": "青い夕空のレーマーベルク全景。旧ニコライ教会、回転木馬、屋台、ツリーとレーマーの切妻屋根。",
+      "caption_ja": "ツリーと屋台の灯りが広がるレーマーベルク（2022年撮影）。",
+      "original_sha256": "23dc7f65aeb37b2891c4e4c0fd9ed407735b5fda6ab35da7046d406265e9fa8c",
+      "original_dimensions": {
+        "width": 7430,
+        "height": 4954
+      },
+      "photograph": true,
+      "visually_reviewed_on": "2026-12-06",
+      "rights_checked_on": "2026-12-06",
+      "published_files": [
+        {
+          "path": "/assets/images/events/frankfurt-christmas-hero-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 40096,
+          "sha256": "cbdb38150ebec66d87cc0f0dcd5c62f2ce3d3c493f449b23b93c55851c45ab3b"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-christmas-hero-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 90554,
+          "sha256": "fc0092b6488139bc9acfc3c02da063766bcc4db3dda7af558e0257a4d19bceeb"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-christmas-hero-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 259772,
+          "sha256": "b1cac67a623a79ae6c7629c5479bc66cbbd805e42924d84d51cf38629555e11d"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-christmas-hero-20261206-og.jpg",
+          "width": 1200,
+          "height": 630,
+          "bytes": 235436,
+          "sha256": "809d4ac1d7504b3acb2ef1e34cdc9b6336bdddbc49ec7fbed0aff55a7ae89ca1"
+        }
+      ],
+      "modifications": "原比率のまま縮小・WebP変換。OGのみ1200×630pxへトリミング・JPEG変換。同じCC BY-SA 4.0で掲載。"
+    },
+    {
+      "key": "paulsplatz",
+      "venue": "② Paulsplatz",
+      "filename": "frankfurt-paulsplatz-20261206",
+      "original": "pauls.jpg",
+      "title": "Frankfurt am Main - Frankfurter Weihnachtsmarkt (2025) 3",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_3.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_%282025%29_3.jpg",
+      "author": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "2025-11-24T18:03:35",
+      "capture_date_evidence": "作者のCommons原典Taken onと元JPEGのEXIF DateTimeOriginal=2025:11:24 18:03:35が一致。",
+      "license_evidence": "作者のOwn work、CC BY-SA 4.0を個別ファイルのLicensing節で確認。",
+      "visual_check": "パウルス教会を左に、カラフルな屋台と夜のにぎわい。IPTC Sublocation=Paulsplatz。",
+      "caption_ja": "パウルス教会を背景に屋台の灯りを楽しむパウルス広場（2025年撮影）。",
+      "original_sha256": "9cf56628af93c8da4b61133cc8c38187af903b7228cca5df819557a0aa487e00",
+      "original_dimensions": {
+        "width": 5929,
+        "height": 3953
+      },
+      "photograph": true,
+      "visually_reviewed_on": "2026-12-06",
+      "rights_checked_on": "2026-12-06",
+      "published_files": [
+        {
+          "path": "/assets/images/events/frankfurt-paulsplatz-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 39834,
+          "sha256": "91909565ca2462ca7dce07945d6b8fe98cb8750fd412fc2f62b6ecde5176ff44"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-paulsplatz-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 89370,
+          "sha256": "3c333ead2ede0aadff0928939dcdbbfb777cd94c3eadbf94c6fc4601469f964c"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-paulsplatz-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 246320,
+          "sha256": "0ce6b1014384a956d3f31c6fae2b3cd18ce1238931953519351590c98c4d6518"
+        }
+      ],
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。"
+    },
+    {
+      "key": "hauptwache",
+      "venue": "③ Hauptwache",
+      "filename": "frankfurt-hauptwache-20261206",
+      "original": "haupt.jpg",
+      "title": "Frankfurt - Weihnachtsmarkt an der Hauptwache",
+      "source_name": "Wikimedia Commons / Flickr",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_-_Weihnachtsmarkt_an_der_Hauptwache.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Frankfurt_-_Weihnachtsmarkt_an_der_Hauptwache.jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "captured_at": "2025-11-24T19:20:22",
+      "capture_date_evidence": "Commons原典Taken onと元JPEGのEXIF DateTimeOriginal=2025:11:24 19:20:22。",
+      "license_evidence": "Commons個別Licensing節のCC BY 4.0。Flickr原典https://www.flickr.com/photos/46191841@N00/54959213999/からの転載はFlickreviewRが2025-12-03に検証済み。",
+      "visual_check": "星形の照明、屋台と通行する人々。背景の高層ビルとハウプトヴァッヘの屋根が都市中心の雰囲気を示す。",
+      "caption_ja": "星の照明と高層ビルが重なるハウプトヴァッヘ（2025年撮影）。",
+      "original_sha256": "c2f43674e140d68af892eed26f2349016647ab61f8f4c4fc4a241625a8692f84",
+      "original_dimensions": {
+        "width": 5686,
+        "height": 3412
+      },
+      "photograph": true,
+      "visually_reviewed_on": "2026-12-06",
+      "rights_checked_on": "2026-12-06",
+      "published_files": [
+        {
+          "path": "/assets/images/events/frankfurt-hauptwache-20261206-480w.webp",
+          "width": 480,
+          "height": 288,
+          "bytes": 31574,
+          "sha256": "ec2d70c56fac3e233817d5a56da31b145235c9fc351cf8f23587314180bc7db4"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-hauptwache-20261206-768w.webp",
+          "width": 768,
+          "height": 461,
+          "bytes": 70736,
+          "sha256": "7b7c4cf113043bc9328206d3f4a37ec69031a139be46b2fe6d0e02f745cb054a"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-hauptwache-20261206.webp",
+          "width": 1440,
+          "height": 864,
+          "bytes": 202318,
+          "sha256": "7cbcc64fdda627678fe36eb641c20d76aa843b267d3060e66f713974d9e551af"
+        }
+      ],
+      "modifications": "原比率のまま縮小・WebP変換。"
+    },
+    {
+      "key": "rossmarkt",
+      "venue": "④ Roßmarkt",
+      "filename": "frankfurt-rossmarkt-20261206",
+      "original": "ross.jpg",
+      "title": "Frankfurter Weihnachtsmarkt 2026 (Roßmarkt)",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurter_Weihnachtsmarkt_2026_(Roßmarkt).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Frankfurter_Weihnachtsmarkt_2026_%28Ro%C3%9Fmarkt%29.jpg",
+      "author": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "2026-11-25T16:52:19",
+      "capture_date_evidence": "作者のCommons原典Taken on、元JPEGのEXIF DateTimeOriginal=2026:11:25 16:52:19、GPS日付が一致。",
+      "license_evidence": "作者のOwn work、CC BY-SA 4.0を個別ファイルのLicensing節で確認。",
+      "visual_check": "夕空と高層ビルの間に立つ明るいクリスマスピラミッド。IPTC Sublocation=Roßmarkt。縦構図を維持。",
+      "caption_ja": "クリスマスピラミッドが目印のロスマルクト広場（2026年撮影）。",
+      "original_sha256": "bd6020559f3c4389ed25ce054210a547670c4d4de4e7b210620fc3eb77212650",
+      "original_dimensions": {
+        "width": 3521,
+        "height": 5282
+      },
+      "photograph": true,
+      "visually_reviewed_on": "2026-12-06",
+      "rights_checked_on": "2026-12-06",
+      "published_files": [
+        {
+          "path": "/assets/images/events/frankfurt-rossmarkt-20261206-480w.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 75606,
+          "sha256": "71a43bceeb7d8121705c5725a5c85770330b672c2dbfa2d45f5ba60116cbdd61"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-rossmarkt-20261206-768w.webp",
+          "width": 768,
+          "height": 1152,
+          "bytes": 155234,
+          "sha256": "621be70fdd7c0df7ff7991d423a6c9ca410a42f7c9b7f4cb6da61c5410fa58ae"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-rossmarkt-20261206.webp",
+          "width": 1440,
+          "height": 2160,
+          "bytes": 385930,
+          "sha256": "1552cde1bf9449608de80b42c8917615392927e90b52d64f6a43b3ca7178db7f"
+        }
+      ],
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。"
+    },
+    {
+      "key": "rosa",
+      "venue": "⑤ Rosa Weihnacht / Friedrich-Stoltze-Platz",
+      "filename": "frankfurt-rosa-weihnacht-20261206",
+      "original": "rosa-original.jpg",
+      "title": "Pink Christmas tree",
+      "source_name": "Flickr — Pink Christmas tree",
+      "source_url": "https://www.flickr.com/photos/7c0/54169997060",
+      "original_url": "https://live.staticflickr.com/65535/54169997060_4273edf359_o.jpg",
+      "author": "conceptphoto.info",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "captured_at": "2024-11-26",
+      "capture_date_evidence": "作者FlickrページTaken on November 26, 2024。公開日はNovember 28, 2024。取得JPEGに撮影日時EXIFはない。",
+      "license_evidence": "作者Flickrページとsizes/oの個別ライセンスリンクがCC BY 2.0。CC 2.0で必要な作品名Pink Christmas treeを掲載クレジットにも保存。",
+      "visual_check": "ピンク色のツリー、木造屋台の装飾。作者の説明がFrankfurt, Christmas market, Friedrich-Stoltze-Platzを明記。",
+      "caption_ja": "ピンク色のツリーが目を引くRosa Weihnacht（2024年撮影）。",
+      "original_sha256": "e18ce44298c331df8dbf8b7e640724be655edc320d83f4af86148447e538c452",
+      "original_dimensions": {
+        "width": 1024,
+        "height": 684
+      },
+      "photograph": true,
+      "visually_reviewed_on": "2026-12-06",
+      "rights_checked_on": "2026-12-06",
+      "published_files": [
+        {
+          "path": "/assets/images/events/frankfurt-rosa-weihnacht-20261206-480w.webp",
+          "width": 480,
+          "height": 321,
+          "bytes": 45188,
+          "sha256": "ef950bcb8de0c537bc2e24c96d5fa64cce8e25e462555fbc987dec9d9e2b5bfb"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-rosa-weihnacht-20261206-768w.webp",
+          "width": 768,
+          "height": 513,
+          "bytes": 96472,
+          "sha256": "3ed6dc4e673046877ca5cce35268ea161d516e3c8d4acbbd45fd4f6b86480083"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-rosa-weihnacht-20261206.webp",
+          "width": 1024,
+          "height": 684,
+          "bytes": 157366,
+          "sha256": "0fce227dec637bd601366446857befc6babe33df9161b8eecbb90ff582720f4c"
+        }
+      ],
+      "modifications": "原比率のまま縮小・WebP変換。"
+    },
+    {
+      "key": "mainkai",
+      "venue": "⑥ Mainkai / Fahrtor — 会期外の場所写真",
+      "filename": "frankfurt-mainkai-20261206",
+      "original": "mainkai-river-flickr.jpg",
+      "title": "Frankfurt",
+      "source_name": "Flickr — Frankfurt",
+      "source_url": "https://www.flickr.com/photos/franganillo/49846268963/",
+      "original_url": "https://live.staticflickr.com/65535/49846268963_7ff8218d5e_o.jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "captured_at": "2020-02-28",
+      "capture_date_evidence": "作者FlickrページTaken on February 28, 2020。Commonsの同一作品も元EXIF 2020-02-28 18:24と記録。取得したFlickr JPEGには撮影日時EXIFはない。公開日は2020-05-02。",
+      "license_evidence": "作者Flickrページとsizes/oの個別リンクがCC BY 2.0。同一画像CommonsはFlickreviewR 2が2022-07-30に検証済み。作品名Frankfurtをクレジットに保存。",
+      "visual_check": "南岸から北岸のMainkai、川沿いの船着場とEiserner Stegを写す青い時間の景色。マーケットも2026子どもエリアも写っていない。",
+      "caption_ja": "対岸から見るマインカイとアイゼルナー・シュテーク（2020年2月、マーケット会期外）。",
+      "secondary_source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_(49846268963).jpg",
+      "original_sha256": "40514dd692ec0f4c141826683f569c9cc22af49a323d736cee44fc20f4a31fb6",
+      "original_dimensions": {
+        "width": 1023,
+        "height": 614
+      },
+      "photograph": true,
+      "visually_reviewed_on": "2026-12-06",
+      "rights_checked_on": "2026-12-06",
+      "published_files": [
+        {
+          "path": "/assets/images/events/frankfurt-mainkai-20261206-480w.webp",
+          "width": 480,
+          "height": 288,
+          "bytes": 28754,
+          "sha256": "0d1cebf7c7e10bbd0998c3448bba249c0cb425a3dc200e30286df1f94249e736"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-mainkai-20261206-768w.webp",
+          "width": 768,
+          "height": 461,
+          "bytes": 68816,
+          "sha256": "a266b88d1be1c452d6f9bca29ca51a280e59f2e4688bdb7bb141d0e1ba1698fd"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-mainkai-20261206.webp",
+          "width": 1023,
+          "height": 614,
+          "bytes": 120032,
+          "sha256": "e2c47632f35ee471d6c5c8b23db115335b74de109ee7d3a0f179e78542555aea"
+        }
+      ],
+      "modifications": "原比率のまま縮小・WebP変換。"
+    },
+    {
+      "key": "alte-nikolaikirche",
+      "venue": "① Römerberg — Alte Nikolaikirche building for brass-music section",
+      "filename": "frankfurt-alte-nikolaikirche-20261206",
+      "original": "nikolaikirche2025-chabe.jpg",
+      "title": "Ancienne Église Saint Nicolas - Francfort-sur-le-Main (DE71) - 2025-11-29 - 4",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ancienne_%C3%89glise_Saint_Nicolas_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_4.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ancienne_%C3%89glise_Saint_Nicolas_-_Francfort-sur-le-Main_%28DE71%29_-_2025-11-29_-_4.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "2025-11-29T12:24:52",
+      "capture_date_evidence": "Commons個別原典のDateと元JPEGのEXIF DateTimeOriginal=2025:11:29 12:24:52が一致。アップロード日は翌11月30日であり区別した。",
+      "license_evidence": "作者Chabe01のOwn work、個別ファイルLicensing節のCC BY-SA 4.0を確認。",
+      "visual_check": "旧ニコライ教会の赤い屋上回廊、緑の尖塔、足元の市場屋台を目視確認。演奏者は写っていない。夏景色、反射像、塔を切った夜景、樹木で回廊が隠れた候補と比較して選定。",
+      "caption_ja": "屋台越しに見上げる旧ニコライ教会の屋上回廊と尖塔（2025年撮影）。",
+      "caption_en": "The rooftop gallery and spire of Alte Nikolaikirche above the market stalls (photographed in 2025).",
+      "original_sha256": "1e367233f8eea8a51435f1e59efa23f02a3820635094bc48e8ea77bdc3190f75",
+      "original_dimensions": {
+        "width": 4284,
+        "height": 4550
+      },
+      "source_html_sha256": "069903466e5bc569a3e50d6f50d850ad9562a362739f8c043388d64c3bfe6419",
+      "photograph": true,
+      "visually_reviewed_on": "2026-12-06",
+      "rights_checked_on": "2026-12-06",
+      "published_files": [
+        {
+          "path": "/assets/images/events/frankfurt-alte-nikolaikirche-20261206-480w.webp",
+          "width": 480,
+          "height": 510,
+          "bytes": 42046,
+          "sha256": "533d1b0260cfec9c3040a3f2718210420e90c397858e613d5859f3728037a96e"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-alte-nikolaikirche-20261206-768w.webp",
+          "width": 768,
+          "height": 816,
+          "bytes": 96316,
+          "sha256": "3d66b5b37d65534e9236379cf0422a3f9b062ad94ea8689d08828add7546015c"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp",
+          "width": 1440,
+          "height": 1529,
+          "bytes": 276258,
+          "sha256": "549abca64a9c6f46435fd63c61ef43232b8c8b6944b092ba72b3fb008210a7b8"
+        }
+      ],
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。"
+    }
+  ],
+  "retained_existing_photo": {
+    "file": "/assets/img/events/frankfurt-christmas-market-2026-guide.webp",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market%2C_Frankfurt_am_Main_(LRM_20241212_205503-2).jpg",
+    "captured_year": 2024,
+    "note": "①本文で再利用する既存写真。既存台帳は保持。"
+  },
+  "limitations": [
+    "Mainkaiの2026子ども向け工作・遊具・船上イベントを写す掲載可能な記録写真は確保できなかった。⑥は会期外の場所写真と明示する。",
+    "金管演奏中の利用可能な記録写真は確保できなかった。heroと追加の旧ニコライ教会写真は建物を写した実景で、演奏写真とは呼ばない。",
+    "Flickr原サイズ配信は⑤1024×684、⑥1023×614で取得。1440pxへ拡大しない。"
+  ],
+  "rejected_candidates": [
+    {
+      "source_url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
+      "candidate": "Mainkaiの100 Weihnachtsbäume（Holger Ullmann）、遊具IMG_5173、Märchen写真Angela Behrs",
+      "decision": "不採用。画像ごとの©表示を確認したが再利用条件との紐づけ未確認。公式公開だけで転載許可と扱わない。"
+    },
+    {
+      "source_url": "https://www.visitfrankfurt.travel/presse/pressebilder",
+      "candidate": "観光局プレス写真庫／新pixxio portal",
+      "decision": "新メディアポータルへ移行。旧AGBの登録条件と個別画像の対応を確認できず、今回の©家族写真の許諾根拠にはしない。"
+    },
+    {
+      "source_url": "https://www.primus-linie.de/de/fahrten/weihnachtsschiff-auf-dem-kinderweihnachtsmarkt-193",
+      "candidate": "Weihnachtsschiff公式写真",
+      "decision": "2026企画の一次資料としては有用。写真の転載許諾は確認できず不採用。"
+    },
+    {
+      "source_url": "https://www.flickr.com/photos/33784579@N05/32342106718/",
+      "candidate": "2018 Fahrtor屋台／S. Ruehlow",
+      "decision": "All rights reservedのため不採用。"
+    },
+    {
+      "source_url": "https://www.flickr.com/photos/wallacefsk/49979789613/",
+      "candidate": "2019 Fahrtor屋台／Wallace",
+      "decision": "All rights reservedのため不採用。"
+    },
+    {
+      "source_url": "https://www.flickr.com/photos/matthiasrabiller/54973546692/",
+      "candidate": "2025 Saturday Christmas Market／Matthias Rabiller",
+      "decision": "All rights reservedのため不採用。"
+    },
+    {
+      "source_url": "https://www.regenbogenevents.de/rosa-weihnacht",
+      "candidate": "Rosa Weihnacht公式ギャラリー",
+      "decision": "転載条件を確認できず不採用。同じ会場の個別CC BY 2.0実写真を採用。"
+    },
+    {
+      "source_url": "https://www.visitfrankfurt.travel/poi/mainufer",
+      "candidate": "MainuferのCC BY-SA写真2点",
+      "decision": "個別写真名と構図の対象がNizza Park。今回の⑥Mainkai/Fahrtorの場所を直接示す写真として採用しない。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tiefkai_mit_Schiffen_auf_dem_Main_bei_Nacht,_Uferpromenade_Mainkai_in_Frankfurt_von_der_Untermainbr%C3%BCcke,_2019-08-13.jpg",
+      "candidate": "2019 Mainkai夜景／LudwigSebastianMicheler CC BY-SA 4.0",
+      "decision": "個別ライセンス確認済みだが原画像の取得がHTTP403でできず不採用。実際に取得・目視できたFlickr写真を採用。"
+    }
+  ],
+  "validation": {
+    "date": "2026-12-06",
+    "new_output_files": 22,
+    "largest_output_bytes": 385930,
+    "credit_catalog_loader": "PASS: scripts/article-photo-credits.mjs loadArticlePhotoCredits, 487 paths (after latest-main catalog integration and Alte Nikolaikirche append)",
+    "existing_credit_entries_unchanged": 158,
+    "dimensions_bytes_no_upscaling": "PASS: all widths <=1440px, each file <750KiB, output widths <= original widths",
+    "visual_review": "PASS: source photo contact sheet, final 6-photo contact sheet, hero 1200x630 OG individually viewed; added Alte Nikolaikirche source and final WebP individually viewed",
+    "page_screenshots": "記事担当が別途実施。写真担当は当該6画面未実施。",
+    "additional_photo_credit_entries_preserved": 167,
+    "additional_photo_source": "Alte Nikolaikirche: Chabe01 / CC BY-SA 4.0, EXIF capture 2025-11-29; source HTML archived"
+  },
+  "ai_illustrations": [
+    {
+      "asset_type": "AI-generated illustration (not photograph)",
+      "id": "frankfurt-mainkai-family-illustration-ai-20261206",
+      "generated_on": "2026-12-06",
+      "tool": "built-in image_gen.imagegen",
+      "mode": "new image; no reference images",
+      "purpose": "Mainkaiの2026公式企画に含まれるクリスマスカード・王冠栓マグネットの工作を伝える補助イラスト。実際の現地写真・会場配置の再現ではない。",
+      "factual_basis": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
+      "prompt": "Use case: illustration-story\nAsset type: supplementary editorial illustration for a Japanese and English travel guide to Frankfurt Christmas Market, December 2026.\nPrimary request: a warm and inviting children's Christmas craft table illustrating two verified activities: making Christmas cards and decorating bottle-cap magnets.\nScene/backdrop: a generic indoor craft workshop represented only by a light oak wooden tabletop and a softly suggested warm background; it must not claim to depict the actual Mainkai venue or its layout.\nSubject: a few handmade folded paper cards with simple cut-paper stars and snowflakes, several clearly recognizable metal crown bottle caps decorated with small red, green and gold paper circles, a small plain round magnet beside one upturned bottle cap, colored paper scraps, colored pencils, an unbranded glue stick and child-safe round-tipped scissors. Two small illustrated hands with cozy winter sweater cuffs work on a paper card near the edge; no faces or complete people.\nStyle/medium: unmistakably hand-painted editorial gouache and watercolor illustration, visible soft brush texture, simplified crafted shapes and warm natural colors. Attractive and polished, but clearly drawn rather than photographic.\nComposition/framing: landscape 3:2, an oblique overhead view of the table, spacious and readable arrangement, main craft objects fully inside the frame, no collage or divided panels.\nLighting/mood: gentle warm winter light, calm, creative, welcoming family activity.\nConstraints: no lettering, no printed labels, no numerals, no signs, no logos, no brands, no watermark, no identifiable faces, no specific architecture, no riverboat, no rides, no implication of an actual recorded workshop. Keep it a clear illustration; no photorealism. Opaque background.",
+      "original_sha256": "788e635ad4094166dba55c57ed61dba4ad11e4006549c049f1e378a7d7faa840",
+      "original_dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "modifications": "生成PNGを原比率3:2のまま1440px・768px・480pxへ縮小、WebP変換。描画内容の合成・写真との合成なし。",
+      "published_files": [
+        {
+          "path": "/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 319444,
+          "sha256": "0e4d3f356a097a2029acd14490ab6af93bea402145de5babd7f8a0067429ff08"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 104390,
+          "sha256": "ba1bcd699dff6a7f9b7c51034990370b70eb29309815d9fbd4261f9770b6bfca"
+        },
+        {
+          "path": "/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 43544,
+          "sha256": "bebc2e6977ebf57ae1458e1d017a544709dc21268afa8b672f4315c7904db935"
+        }
+      ],
+      "visual_review": "2026-12-06: original and 1440px WebP visually inspected. Clearly painted style; wooden table, cards and crown bottle-cap magnets; no text, brands, faces or site geometry.",
+      "caption_ja": "カードや王冠栓マグネットづくりのイメージ（AI生成イラスト）。",
+      "caption_en": "Christmas card and bottle-cap magnet crafts, illustrated with AI.",
+      "alt_ja": "木の机でクリスマスカードと王冠栓マグネットを作る様子を描いたイラスト",
+      "alt_en": "Illustration of Christmas cards and decorated bottle-cap magnets on a wooden craft table",
+      "real_photo_search_outcome": "観光局の100 Weihnachtsbäume・遊具・Märchen写真、Primusの船上プログラム写真は個別再利用条件との紐づけ未確認。FahrtorのFlickr写真はAll rights reserved。写真担当・公式情報担当とも追加探索し、2026家族企画の転載可能写真を確保できなかったため、明示したAIイラストで補助。",
+      "photo_credit_catalog": "Not registered as photograph; no changes to content/article-photo-credits.json.",
+      "factual_basis_evidence": {
+        "source": "Official 2026 main event page HTML, section Kreative Weihnachtsbastelstube",
+        "verified_text": "Weihnachtskarten und Kronkorkenmagnete; kostenlos",
+        "source_html_sha256": "cc54baeec8bd1b17e3727e959e72dc47e384a2b0cc5016e634726ec190d5cc99",
+        "checked_on": "2026-12-06"
+      }
+    }
+  ]
+}

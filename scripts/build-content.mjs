@@ -31,12 +31,17 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'aachen-christmas-market-2026-guide',
   'berlin-christmas-markets-2026-guide',
   'hamburg-christmas-markets-2026-guide',
-  'stuttgart-christmas-market-2026-guide'
+  'stuttgart-christmas-market-2026-guide',
+  'frankfurt-christmas-market-2026-guide'
 ]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['christmas-markets-duesseldorf', new Map([
     ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
     ['2026年の開催日程・営業時間早見表', '2026年の日程-営業時間-アクセス']
+  ])],
+  ['frankfurt-christmas-market-2026-guide', new Map([
+    ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
+    ['2026年の開催日程・営業時間早見表', '2026年の開催情報']
   ])],
   ['aachen-christmas-market-2026-guide', new Map([
     ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
@@ -458,6 +463,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
+  const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
     : renderArticleHeroMedia(type, item);
@@ -479,7 +485,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? '\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-berlin-aachen-rich">' : ''}
+  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}

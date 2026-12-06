@@ -1,0 +1,29 @@
+# E039 Neuss photograph provenance and publication gate (2026-12-06)
+
+STATE: REVIEW_REQUIRED
+SOURCE_PR: #677
+INTEGRATION: #678 / isolated map PR #680
+
+All photographs below are historic **location reference photos**, except the 2007 Christmas market photograph. They must not be labelled as photographs taken at the 2026 market. Local names are repository asset names, not proof of copyright provenance. Before publishing each photo, visually verify the derivative against the source, license/credit, crop and caption in both language editions.
+
+| Local image family | Candidate original / factual date | License evidence | Publication decision |
+| --- | --- | --- | --- |
+| `neuss-muensterplatz-market-2007*.webp` | [Neuss, Weihnachtsmarkt (2007).jpg](https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_(2007).jpg); December 2007, author Helmut Wessels (user Confessio) | Wikimedia Commons file page: public domain dedication, includes 2007 camera EXIF | **Candidate acceptable** after source/derivative visual comparison; caption explicitly 2007 |
+| `neuss-quirinusmuenster-2025*.webp` | [2025 Quirinusmünster Neuss.jpg](https://commons.wikimedia.org/wiki/File:2025_Quirinusm%C3%BCnster_Neuss.jpg); 16 March 2025, Chris06 | CC BY-SA 4.0 with required credit, license link and modification notice | **Candidate**; source/derivative match and compliant captions required; not market scene |
+| `neuss-racecourse-tribune-2023*.webp` | [Neuss-Rennbahn-Tribuene.jpg](https://commons.wikimedia.org/wiki/File:Neuss-Rennbahn-Tribuene.jpg); 6 June 2023, Solches | CC BY-SA 4.0 with required credit, license link and modification notice | **Candidate**; not evidence of 2026 Wetthalle Christmas market, especially not a photo of that event |
+| `neuss-freithof-square-2025*.webp` | Candidate [2025 Freithof photograph](https://commons.wikimedia.org/wiki/Category:2025_in_Neuss) | Exact file page and terms still to be verified | **HOLD** pending author, license and derivative match |
+| `neuss-furth-st-josef-2015*.webp` | Candidate [St Josef, Neuss](https://commons.wikimedia.org/wiki/Category:St._Josef_(Neuss)) | Exact file page and actual capture date still to be verified | **HOLD** pending author, license and derivative match |
+| `neuss-am-konvent-street-2023*.webp` | Candidate Neuss street photograph (2023) | No exact documented original verified yet | **HOLD** pending origin and use rights |
+| `neuss-family-experiences-ai-20261206*.webp` | Editorial AI-generated illustration, not photography | Editorial generated asset; verify no real-event claim | Can be used only with explicit AI-illustration label |
+
+The new map files `neuss-christmas-map-2026-ja/en.webp` are OpenStreetMap-derived geography with illustrative AI elements. Attribution is embedded in the raster and the article already credits OSM under ODbL. The exact byte SHA-256 verification was corrected in the Neuss source branch on 2026-12-06; coordinates unchanged. Both maps visually show 1–5 and grey ended #3.
+
+## Official primary sources verified 2026-12-06
+
+- [City of Neuss 2026 listing (updated 2026-12-04)](https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026): all five calendar entries, locations and hours, including 3–6 December Nikolausmarkt and 5–6/12–13/19–20 December Wetthalle.
+- [ZIN Advent am Konvent](https://neuss-city.de/veranstaltung/advent-am-konvent/): 14 Nov to 6 Jan and carousel/food.
+- [Wetthalle organiser](https://www.neussfeiert.de/rennbahn-weihnacht): weekend dates, free entry, family programme, Eisstock, raclette and Reibekuchen.
+
+## Publication guardrail
+
+Do not publish the uncredited historic photo families by simply moving them into article HTML. Preserve their original capture year and differentiate an *older photograph of a place* from a verified *photograph of the 2026 market*. User-visible fully enhanced JA and EN guides require build output and 6-screen QA. The isolated #680 map-only branch deliberately excludes these unapproved photos.

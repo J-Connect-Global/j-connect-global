@@ -9,6 +9,12 @@
     "east": 13.4522062,
     "north": 52.5580507
   },
+  "source_geographic_bounds": {
+    "west": 13.2567638,
+    "south": 52.4860966,
+    "east": 13.4522062,
+    "north": 52.5580507
+  },
   "uniform_scale_px_per_mercator_m": 0.06342910516303656,
   "geography_source": {
     "name": "OpenStreetMap",
@@ -42,6 +48,8 @@
     "height": 1100
   },
   "rendering": {},
+  "legend_text": "主要会場の位置関係",
+  "revision_date": "2026-12-05",
   "pins": [
     {
       "number": 1,
@@ -198,14 +206,15 @@
     {
       "number": 2,
       "x": 46,
-      "y": 636.3198074137304,
-      "w": 318.70001220703125,
-      "h": 75,
-      "cost": 22.305596238320014,
-      "title_text": "シャルロッテンブルク宮殿",
+      "y": 641.7089195744827,
+      "w": 274.6999969482422,
+      "h": 100,
+      "cost": 27.409507180316705,
+      "title_text": "シャルロッテンブルク宮殿前",
       "place_text": "Schloss Charlottenburg",
       "title_lines": [
-        "シャルロッテンブルク宮殿"
+        "シャルロッテンブルク",
+        "宮殿前"
       ],
       "place_lines": [
         "Schloss Charlottenburg"
@@ -215,15 +224,27 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "シャルロッテンブルク宮殿",
+          "text": "シャルロッテンブルク",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 260.70001220703125,
+          "width": 216.6999969482422,
           "ascent": 19,
           "descent": 3,
-          "max_width": 260.70001220703125,
-          "baseline_y": 664.3198074137304
+          "max_width": 216.6999969482422,
+          "baseline_y": 669.7089195744827
+        },
+        {
+          "kind": "title",
+          "text": "宮殿前",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 66,
+          "ascent": 19,
+          "descent": 3,
+          "max_width": 216.6999969482422,
+          "baseline_y": 694.7089195744827
         },
         {
           "kind": "place",
@@ -234,8 +255,8 @@
           "width": 164.5500030517578,
           "ascent": 11,
           "descent": 4,
-          "max_width": 260.70001220703125,
-          "baseline_y": 692.3198074137304
+          "max_width": 216.6999969482422,
+          "baseline_y": 722.7089195744827
         }
       ]
     },
@@ -333,8 +354,8 @@
   "overlaps": [],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/berlin-christmas-map-2026-ja.webp",
-    "sha256": "b8a20c73bd9159d01362b1e1f6148f88efebb20f8248372bd5d0f46f7f158e18",
-    "bytes": 289668,
+    "sha256": "3fd47efe3ca5bfece62cafa7f7432e7f6598c71fb3365a428af41556cb3b2be7",
+    "bytes": 283846,
     "width": 1440,
     "height": 1100
   }

@@ -306,7 +306,7 @@
               51.22664
             ],
             "baseline_distance_to_feature_m": 2.9,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Baseline point is2.9m from named Schadowstraße pedestrian path; retained as market-area locator."
           },
@@ -526,7 +526,7 @@
               50.7763889
             ],
             "baseline_distance_to_feature_m": 9.7,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Baseline Karlsbrunnen point lies within10m of named Markt pedestrian route north of Rathaus; retained square locator."
           }
@@ -566,7 +566,7 @@
               50.77543
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Katschhof pedestrian polygon."
           }
@@ -606,7 +606,7 @@
               50.77448
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Münsterplatz pedestrian polygon."
           }
@@ -722,7 +722,7 @@
               51.1991611
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Münsterplatz pedestrian square."
           }
@@ -761,7 +761,7 @@
               51.2001129
             ],
             "baseline_distance_to_feature_m": 0.6,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Within1m of Am Konvent pedestrian way."
           }
@@ -802,7 +802,7 @@
               51.19888
             ],
             "baseline_distance_to_feature_m": 9.1,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Within10m of Freithof public-square polygon; ended event locator retained."
           }
@@ -843,8 +843,8 @@
               6.66303,
               51.21726
             ],
-            "baseline_distance_to_feature_m": 13.0,
-            "movement_m": 0.0,
+            "baseline_distance_to_feature_m": 13,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Baseline is13m from Sankt Josef church and on its parish-office area, matching district official description rund um St.Josef. Do not confuse St.Josef kindergarten farther north."
           }
@@ -1247,7 +1247,7 @@
               48.77516
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Retained point lies inside corresponding named public-square footprint."
           }
@@ -1287,7 +1287,7 @@
               48.77715
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Retained point lies inside corresponding named public-square footprint."
           }
@@ -1327,7 +1327,7 @@
               48.77847
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Retained point lies inside corresponding named public-square footprint."
           }
@@ -1367,7 +1367,7 @@
               48.77657
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Retained point lies inside corresponding named public-square footprint."
           }
@@ -1474,7 +1474,7 @@
               49.45369
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Hauptmarkt pedestrian area."
           }
@@ -1518,7 +1518,7 @@
               49.45361
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Hans-Sachs-Platz pedestrian area."
           }
@@ -1562,7 +1562,7 @@
               49.45466
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Rathausplatz square area near Gänsemännchenbrunnen, matching official partner-city market map."
           }
@@ -1738,7 +1738,7 @@
               51.049904
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Altmarkt public-square polygon."
           },
@@ -1778,7 +1778,7 @@
               51.05128
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Neumarkt pedestrian square."
           }
@@ -1819,7 +1819,7 @@
               51.05261
             ],
             "baseline_distance_to_feature_m": 1.3,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Within2m of named Stallhof pedestrian way in courtyard."
           }
@@ -1858,7 +1858,7 @@
               51.05811
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Goldener Reiter statue position confirmed; retained southern entrance-side anchor for Hauptstraße Augustusmarkt."
           }
@@ -1996,7 +1996,7 @@
               48.13712
             ],
             "baseline_distance_to_feature_m": 1.1,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Within2m of Marienplatz pedestrian way; retained square locator."
           }
@@ -2041,7 +2041,7 @@
               48.13617
             ],
             "baseline_distance_to_feature_m": 11.3,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Within12m of Petersplatz pedestrian way by Alter Peter, matching official Kripperlmarkt location."
           }
@@ -2131,7 +2131,7 @@
               48.14342
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Wittelsbacherplatz pedestrian square."
           }
@@ -2178,7 +2178,7 @@
               48.13485
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Theresienwiese near northern entrance, consistent with Tollwood winter venue; not whole-field centroid."
           }
@@ -2223,7 +2223,7 @@
               48.13098
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Stephansplatz pedestrian square."
           }
@@ -2323,10 +2323,16 @@
       "article_slug": "berlin-christmas-markets-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/berlin-christmas-markets-2026-guide/",
       "official_sources": [
-        "https://www.berlin.de/events/jahresuebersicht/dezember/",
-        "https://www.berlin.de/weihnachtsmarkt/",
+        "https://www.weihnachtsmarkt-berlin.de/faq/",
+        "https://www.weihnachtsmarkt-berlin.de/silvester/",
+        "https://www.schloss-weihnachtsmarkt.de/",
+        "https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin",
+        "https://www.berlinerweihnachtszeit.de/oeffnungszeiten/",
+        "https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf",
         "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-        "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+        "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html",
+        "https://www.lucia-weihnachtsmarkt.de/",
+        "https://www.lucia-weihnachtsmarkt.de/programm/"
       ],
       "venues": [
         {
@@ -2342,15 +2348,15 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/relation/3573535"
           ],
-          "notes": [],
+          "notes": [
+            "2026-12-06: organiser gives 24 December 11:00–18:00; visitBerlin gives 12:00 start. Use organiser. Free weekday 11:00–14:00 entry excludes 24/25/26/31 December. New Year event after 20:00 requires separate ticket."
+          ],
           "season_start": "2026-11-23",
           "season_end": "2026-12-31",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
-            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+            "https://www.weihnachtsmarkt-berlin.de/faq/",
+            "https://www.weihnachtsmarkt-berlin.de/silvester/"
           ],
           "id": "berlin-1",
           "name_en": "Gendarmenmarkt",
@@ -2366,10 +2372,11 @@
               52.51361
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Gendarmenmarkt pedestrian square; official2026 WeihnachtsZauber venue."
-          }
+          },
+          "event_checked_on": "2026-12-06"
         },
         {
           "number": 2,
@@ -2389,10 +2396,8 @@
           "season_end": "2026-12-27",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
-            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+            "https://www.schloss-weihnachtsmarkt.de/",
+            "https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin"
           ],
           "id": "berlin-2",
           "name_en": "Charlottenburg Palace",
@@ -2408,11 +2413,16 @@
               52.52006
             ],
             "baseline_distance_to_feature_m": 15.9,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Retained point is in front of southern palace frontage, within16m of Schloss Charlottenburg footprint. This is a forecourt market-area locator, not palace centre or stall entrance."
           },
-          "short_ja": "シャルロッテンブルク宮殿"
+          "short_ja": "シャルロッテンブルク宮殿前",
+          "title_lines_ja": [
+            "シャルロッテンブルク",
+            "宮殿前"
+          ],
+          "event_checked_on": "2026-12-06"
         },
         {
           "number": 3,
@@ -2427,15 +2437,15 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/way/23813204"
           ],
-          "notes": [],
+          "notes": [
+            "2026-12-06: organiser page and 2026 visitor PDF confirm closed 24 and 31 December; final 3 January 12:00–20:00. visitBerlin lists 11:00 start on final day; use organiser."
+          ],
           "season_start": "2026-11-23",
           "season_end": "2027-01-03",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
-            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+            "https://www.berlinerweihnachtszeit.de/oeffnungszeiten/",
+            "https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf"
           ],
           "id": "berlin-3",
           "name_en": "Rotes Rathaus",
@@ -2451,10 +2461,11 @@
               52.5196
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Neptunbrunnen fountain footprint, a central landmark within Berliner Weihnachtszeit market."
-          }
+          },
+          "event_checked_on": "2026-12-06"
         },
         {
           "number": 4,
@@ -2470,14 +2481,12 @@
             "https://www.openstreetmap.org/way/491328295"
           ],
           "notes": [
-            "Organizer and Berlin.de English page both say13Nov2026–1Jan2027; a visitBerlin event feed said3Jan, so organizer takes priority."
+            "2026-12-06: organiser, Berlin.de and current visitBerlin listing agree on 13 November 2026–1 January 2027; earlier 3 January discrepancy resolved."
           ],
           "season_start": "2026-11-13",
           "season_end": "2027-01-01",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
             "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
             "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
           ],
@@ -2495,10 +2504,11 @@
               52.50488
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Breitscheidplatz public-square polygon."
-          }
+          },
+          "event_checked_on": "2026-12-06"
         },
         {
           "number": 5,
@@ -2518,10 +2528,8 @@
           "season_end": "2026-12-22",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
-            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+            "https://www.lucia-weihnachtsmarkt.de/",
+            "https://www.lucia-weihnachtsmarkt.de/programm/"
           ],
           "id": "berlin-5",
           "name_en": "Lucia · Kulturbrauerei",
@@ -2537,10 +2545,11 @@
               52.53929
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Kulturbrauerei venue polygon, matching Lucia Christmas market location."
-          }
+          },
+          "event_checked_on": "2026-12-06"
         }
       ],
       "landmarks": [
@@ -2703,7 +2712,7 @@
               53.55338
             ],
             "baseline_distance_to_feature_m": 0.1,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Baseline is within0.1m of Jungfernstieg promenade polygon edge. It is not in open water; retained shoreline market-area locator."
           }
@@ -2744,7 +2753,7 @@
               53.5495639
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Spielbudenplatz festival-grounds polygon."
           }
@@ -2786,7 +2795,7 @@
               53.55034
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside St.Petri church footprint; retained landmark-centre locator for official Bei der Petrikirche market surrounding church. Not an entrance."
           }

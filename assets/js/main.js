@@ -215,48 +215,59 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  function observerActiveHeadingId(passedHeadingIds, visibleHeadingIds) {
+  function activeHeadingId(passedIds) {
     var activeIndex = 0;
     headings.forEach(function (heading, index) {
-      if (passedHeadingIds.has(heading.id)) activeIndex = index;
+      if (passedIds.has(heading.id)) activeIndex = index;
     });
-    for (var index = activeIndex; index < headings.length; index += 1) {
-      if (visibleHeadingIds.has(headings[index].id)) {
-        activeIndex = index;
-        break;
-      }
-    }
     return headings[activeIndex].id;
   }
 
   setActiveLink(headings[0].id);
 
   if ('IntersectionObserver' in window) {
-    var passedHeadingIds = new Set();
-    var visibleHeadingIds = new Set();
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        var rootTop = entry.rootBounds ? entry.rootBounds.top : 130;
-        if (entry.isIntersecting) {
-          visibleHeadingIds.add(entry.target.id);
-        } else {
-          visibleHeadingIds.delete(entry.target.id);
-        }
-        if (!entry.isIntersecting && entry.boundingClientRect.top < rootTop) {
-          passedHeadingIds.add(entry.target.id);
-        } else {
-          passedHeadingIds.delete(entry.target.id);
-        }
-      });
-      setActiveLink(observerActiveHeadingId(passedHeadingIds, visibleHeadingIds));
-    }, {
-      rootMargin: '-130px 0px -55% 0px',
-      threshold: 0
-    });
+    var passedIds = new Set();
+    var observer;
+    var lastMargin = '';
+    var frame = 0;
 
-    headings.forEach(function (heading) {
-      observer.observe(heading);
-    });
+    function observeHeadings() {
+      frame = 0;
+      var pageHeight = document.documentElement.scrollHeight;
+      var activationLine = Math.min(130, window.innerHeight - 1);
+      var rootMargin = pageHeight + 'px 0px ' + (activationLine - window.innerHeight) + 'px 0px';
+      if (rootMargin === lastMargin) return;
+      lastMargin = rootMargin;
+      if (observer) observer.disconnect();
+      passedIds.clear();
+
+      // Observe every heading above the reading line, including after a jump.
+      observer = new IntersectionObserver(function (entries, sourceObserver) {
+        if (sourceObserver !== observer) return;
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            passedIds.add(entry.target.id);
+          } else {
+            passedIds.delete(entry.target.id);
+          }
+        });
+        setActiveLink(activeHeadingId(passedIds));
+      }, { rootMargin: rootMargin, threshold: 0 });
+
+      headings.forEach(function (heading) {
+        observer.observe(heading);
+      });
+    }
+
+    function queueObserver() {
+      if (!frame) frame = window.requestAnimationFrame(observeHeadings);
+    }
+
+    observeHeadings();
+    window.addEventListener('resize', queueObserver);
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(queueObserver).observe(document.body);
+    }
   }
 });
 

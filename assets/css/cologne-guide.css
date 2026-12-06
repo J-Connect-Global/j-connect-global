@@ -110,6 +110,13 @@
   object-fit:contain;
 }
 
+@media (min-width:760px) and (max-width:960px){
+  .article-main--compact:has(.article-hero-image:is([src*="/frankfurt-"], [src*="/dresden-"]))
+  .jc-info-table{
+    min-width:0;
+  }
+}
+
   .article-body h3.venue-heading{
     margin:32px 0 14px;
     padding:12px 15px;

@@ -74,6 +74,7 @@ BATCH: XMAS-CITIES-20261206
 | Frankfurt | db3c7f9d46929393d9c1beef8e3e5572d55e73e7 | 重点事実・日英・写真7種とAIを含む29出力を照合。heroの「木組み」は写った建物と異なるため「歴史ある建物」へ。自都市以外を旧CSS版へ戻す分岐は採用せず最終共通版へ統一。 |
 | Dresden | a8b94984d8bc351abe6bc83adbeef961e605abe4 | 重点事実・日英・実写真7種とAIを含む28出力を照合。16時開幕・終了済み祭り・元公開日を維持。旧地図・開催情報anchorを統合側で保持。 |
 | Nuremberg | ed08518e73a02f1eca2112095e5aa53394d70d50 | 事実・日英の条件を照合。新実写真5種・AIを含む25出力と既存天使写真を目視・条件確認。旧地図・開催情報anchorを保持し、heroと⑤の撮影年不明を個別に明示する。 |
+| Munich | a55dffd6fca5a755878590c07a5acb7e12bffaed | 重点事実・日英325項目と写真10種・AIを含む40出力を照合。②を同じ作者・ライセンスの初版写真へ差し替え、Pinkの指定creditを英語でも保持。撮影年不明と12/8再確認を個別に明示する。 |
 | Neuss | 138efccd44d6ba89b1091ff6bb8853c3173849fd | 素材復旧途中のhead。原稿・日英・写真台帳の完成版ではなく、地図2枚とverificationのSHA不一致もあるため受入不可。旧base由来のAachen差は採用せず最新mainを保持する。 |
 
 Stuttgartのプレス写真は編集用途限定の無償利用であり、CC写真とは区別する。BerlinのLucia写真は会場の正式名とJim Kroft／Jochen Lochの指定creditを日英で維持。既存Berlin写真は全国記事での掲載があるため登録を削除しない。
@@ -112,3 +113,26 @@ HamburgのSanta Pauli写真はC. Suthornの追加credit段落を日英で保持�
 - Neuss 138efccd：上記のrasterとverification不一致。作業途中のため新しい完成headで再確認する。
 - 以上は2026-12-06 13時台（Europe/Berlin）の観測。修正版の到着後は古いfailureを新headの判定に持ち越さず、当該headの差分とCIを確認する。
 
+### 隔離プレビューでの表示確認
+
+都市担当の作業中headに、統合担当の写真比率CSSなどを重ねた隔離プレビュー。Munichは以下に記録した素材・credit・再確認日の補正も含む。以下は候補の採用・最終統合headの検証ではない。最終版はREADYの宣言、TESTED_HEAD一致、当該headのCIと統合後の再検証が必要。
+
+| 都市 | プレビューhead | 事前確認 |
+| --- | --- | --- |
+| Berlin | b8aaf1cab3349209f75e031bad945d5020a74a01 | 日英×desktop/mobile/tabletの6版が自動検証成功。hero全景、⑤、地図、料理、年末表の36枚を目視。最初のEN中断は検証用aliasの「Red Town Hall」漏れで、補正後のEN3版も全成功。 |
+| Frankfurt | 9068c243cadaebcdc960c11383440141f032da42 | 日英×3画面幅が自動検証成功。初回のsource URLはßのブラウザー標準エンコード差を正規化して再検証。①〜④・⑥の同一営業時間行は番号範囲を厳密に展開し、⑤の個別行と6会場の個別アクセス行も検査する。 |
+| Dresden | 7d4e7724f714c274c3ed9fada5be2f99c9173eda | 日英×3画面幅の6版が自動検証成功。写真、地図、料理、年末表はviewport単位で収集。 |
+
+BerlinとFrankfurtでは、大きく上方向へ移動すると目次の選択色だけが前の位置に残る現象を観測した。Berlin日英で1秒待機後にも再現し、狭いIntersectionObserver帯域を飛び越す場合の状態通知漏れと切り分けた。読書位置より上の全見出しをobserverの対象領域へ含める修正案では、末尾・⑤・地図の途中・先頭への移動を日英8ケースすべて正しく追従した。スクロールごとの座標計測を加えず、本文の高さと画面サイズの変化時だけobserver領域を更新する。既存のアクセシビリティ・性能契約は成功し、大ジャンプ・遅れて増える本文・画面サイズ変更の回帰検査を追加した。
+
+
+
+### 事前確認の追補
+
+- Nuremberg `bf4a8c1426a60a5280c78ab02a402eb3be2722de`、Stuttgart `8756c0e48d803d6e3c5122ba2aa90867c9c976aa`、Hamburg `0e1be8e7494ff5273c8e3c3517a51a4b1cfb0b82` は、それぞれ日英3幅の6ケースが成功。主会場写真・地図・料理・年末条件を含む72枚／66枚／62枚を目視し、新たな重大な表示問題はない。
+- Frankfurtでは2列、Dresdenでは4列の年末表の右端が768pxで少し隠れた。本文744pxに対するtable最小幅760pxが原因だったため、この2都市の760〜960pxだけtableの最小幅を解除した。新previewはFrankfurt `a68160bf8bd7c65d742d07883398d88872631a5a`、Dresden `bdbc6e27162154c40bbe39082fa72aafd776aa46`。各JA/EN tablet2ケースが成功し、全tableの実幅が表示枠内に収まることも計測した。通常営業時間表とアクセス表も追加撮影した。前の6画面確認と新headのtablet2画面確認を区別する。
+- Munichは②を星空追加前の2025-12-17アップロード初版へ差し替え、写真台帳・元画像SHA・寸法・容量を同期。Pinkの撮影年不明と指定credit、再確認日12/8も同期した。JAはpreview `30423b6341a69134fe522d67f9a02125b85b317a` の3ケースが成功。さらに⑦のEN creditも「© Schwabinger Weihnachtsmarkt · Foto: Thomas Gießner」を保持するよう補正し、EN辞書・ENHTMLだけ変更した `d6e845b9d7a7786e5aa52e2cae17611e82ae952d` のEN3ケースが成功した。後者を同一head全6ケースの実行と表現しない。
+- 料理AI注記の英訳「Food illustrations: AI-generated.」と「Food illustrations: generated with AI.」は同じ意味の明示であり、検証はこの2種類の完全一致を許容する。AIの明示を消した表記は許容しない。
+- 目次の修正はローカル統合commit `00b3ca1bc8914e4a5f5d71e2ea98cca256f977a5` で既存の実記事テストと、大ジャンプ・遅れて増える本文・viewport変更の回帰テストが両方成功。標準build/validateも成功した。初回の共有JS容量超過は実装の整理で解消し、容量上限を緩めていない。
+
+これらは受け渡し前の調査と表示確認であり、未完成のNeuss、補助写真や未撮影範囲の全表示確認、最終統合headの日英48画面、本番公開確認は完了扱いにしない。2026-12-06の再確認時点で8PRすべてWORKINGのため、都市候補はまだ本統合へ採用していない。

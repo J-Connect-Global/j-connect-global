@@ -122,6 +122,39 @@ test("Article TOC uses observer state and tables expose scroll instructions", as
   await assertRouteReady(page);
 });
 
+test("Article TOC follows large jumps into long sections in both directions", async ({ page }) => {
+  const sectionIds = ["first", "second", "third", "fourth", "fifth", "sixth"];
+  await page.route("**/toc-jump-fixture/", route => route.fulfill({
+    contentType: "text/html",
+    body: `<!doctype html><meta charset="utf-8"><title>Article TOC jump regression</title>
+      <style>body{margin:0}section{min-height:1800px}h2{margin:0;font:24px sans-serif}
+      .article-sidebar-toc{position:fixed;right:0;top:0;background:white}</style>
+      <nav class="article-sidebar-toc">${sectionIds.map(id => `<a href="#${id}">${id}</a>`).join(" ")}</nav>
+      <article>${sectionIds.map(id => `<section><h2 id="${id}">${id}</h2><p>Long illustrated section.</p></section>`).join("")}</article>
+      <script src="/assets/js/main.js"></script>`,
+  }));
+  await page.goto("/toc-jump-fixture/");
+  const active = page.locator('.article-sidebar-toc a[aria-current="location"]');
+  await expect(active).toHaveText("first");
+
+  for (const id of ["sixth", "second", "fifth", "first", "fourth"]) {
+    await page.locator(`#${id}`).evaluate(heading => {
+      window.scrollTo({ top: heading.offsetTop + 500, behavior: "instant" });
+    });
+    await expect(active).toHaveText(id);
+  }
+
+  // Late content growth and a viewport change must retain the same reading line.
+  await page.locator("section").first().evaluate(section => { section.style.minHeight = "22000px"; });
+  await page.setViewportSize({ width: 1440, height: 800 });
+  for (const id of ["sixth", "first", "third"]) {
+    await page.locator(`#${id}`).evaluate(heading => {
+      window.scrollTo({ top: heading.offsetTop + 500, behavior: "instant" });
+    });
+    await expect(active).toHaveText(id);
+  }
+});
+
 test("Learn German phrases use readable type and unclipped compact controls", async ({ page }) => {
   await openRoute(page, "/germany/ja/learn-german/");
 

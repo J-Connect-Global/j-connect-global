@@ -21,18 +21,18 @@ STATE: COLLECTING
 
 ## 都市別受け渡し台帳
 
-以下のheadは着手確認時点の観測値であり、受入済みSHAではない。`TESTED_HEAD`、最終headのCI、日英6画面、公式情報と画像の根拠がそろった後に受入結果を更新する。
+以下のheadは2026-12-06に再確認した観測値であり、受入済みSHAではない。`TESTED_HEAD`、最終headのCI、日英6画面、公式情報と画像の根拠がそろった後に受入結果を更新する。
 
 | CITY | ID | 担当PR | 観測head | 担当状態 | 受入TESTED_HEAD | 統合・6画面・公開 |
 | --- | --- | --- | --- | --- | --- | --- |
-| neuss | E039 | [#677](https://github.com/J-Connect-Global/j-connect-global/pull/677) | `4af2a847a9821fdc7c06f317d5a45dd225b87c71` | WORKING | 未確定 | 未実施 |
-| nuremberg | E023 | [#674](https://github.com/J-Connect-Global/j-connect-global/pull/674) | `1016e12a9de1358d460844e1820b2e12501a97d6` | WORKING | 未確定 | 未実施 |
-| frankfurt | E030 | [#673](https://github.com/J-Connect-Global/j-connect-global/pull/673) | `a3d49e3baaea0470935ff459153b1b771406b297` | WORKING | 未確定 | 未実施 |
-| stuttgart | E031 | [#671](https://github.com/J-Connect-Global/j-connect-global/pull/671) | `9be60e37f8d70c1febd614248cd9fc17f91939dc` | WORKING | 未確定 | 未実施 |
-| dresden | E032 | [#641](https://github.com/J-Connect-Global/j-connect-global/pull/641) | `b023b6ca4071add57986cbccb8205a3f03748ebc` | WORKING | 未確定 | 未実施 |
-| munich | E035 | [#672](https://github.com/J-Connect-Global/j-connect-global/pull/672) | `58613e058fc1cfe4537ecc6733fcdbbe948387ac` | WORKING | 未確定 | 未実施 |
-| berlin | E036 | [#675](https://github.com/J-Connect-Global/j-connect-global/pull/675) | `91d60088725a7bcfad8984dbb9e56351a3aa97bd` | WORKING | 未確定 | 未実施 |
-| hamburg | E037 | [#676](https://github.com/J-Connect-Global/j-connect-global/pull/676) | `af6bb40a5d4ec3d4447206ce9577b350d37346f3` | WORKING | 未確定 | 未実施 |
+| neuss | E039 | [#677](https://github.com/J-Connect-Global/j-connect-global/pull/677) | `138efccd44d6ba89b1091ff6bb8853c3173849fd` | WORKING | 未確定 | 未実施 |
+| nuremberg | E023 | [#674](https://github.com/J-Connect-Global/j-connect-global/pull/674) | `ed08518e73a02f1eca2112095e5aa53394d70d50` | WORKING | 未確定 | 未実施 |
+| frankfurt | E030 | [#673](https://github.com/J-Connect-Global/j-connect-global/pull/673) | `db3c7f9d46929393d9c1beef8e3e5572d55e73e7` | WORKING | 未確定 | 未実施 |
+| stuttgart | E031 | [#671](https://github.com/J-Connect-Global/j-connect-global/pull/671) | `4d5ee24b1b0e165e7428d907673d2244eaec38b8` | WORKING | 未確定 | 未実施 |
+| dresden | E032 | [#641](https://github.com/J-Connect-Global/j-connect-global/pull/641) | `a8b94984d8bc351abe6bc83adbeef961e605abe4` | WORKING | 未確定 | 未実施 |
+| munich | E035 | [#672](https://github.com/J-Connect-Global/j-connect-global/pull/672) | `a55dffd6fca5a755878590c07a5acb7e12bffaed` | WORKING | 未確定 | 未実施 |
+| berlin | E036 | [#675](https://github.com/J-Connect-Global/j-connect-global/pull/675) | `c307e17f295bbbc43e9b1ae835acb69428578135` | WORKING | 未確定 | 未実施 |
+| hamburg | E037 | [#676](https://github.com/J-Connect-Global/j-connect-global/pull/676) | `3e766ac12ebe9ba35940a9bdad6789a073a477d8` | WORKING | 未確定 | 未実施 |
 
 ## 受入と競合解消
 
@@ -56,3 +56,15 @@ STATE: COLLECTING
 成功deploymentと本番 `deployment-manifest.json` のSHAを照合し、各対象の日英URL、地図・写真・CSS、改修内容が実際に配信されることを確認する。後続の別PRが公開済みなら、最新公開SHAに本統合mergeが祖先として含まれ、対象内容が保持されていることを確認する。古いSHAへ巻き戻す再公開は行わない。
 
 現時点では8都市とも担当作業中。内容・権利・CIの実在するブロッカーが出た場合は対象と理由を記録し、公開可能な成果から統合を完了する。関連PR・Issueの完了整理は、自分が内容と公開を確認した対象だけに行う。
+
+
+## 受け渡し前に完了した作業
+
+- 最新main `14529cd652f4049d43ef2f6bb49e488aaf08220e` のAachen #667と #670を統合基盤へ取り込み済み。統合checkpoint `98507dbed07ac25d51ec504bd1a4a8153687bc78` のValidate contentはsuccess。
+- 7都市の一次情報・日英・写真条件を独立照合し、作業中候補に表示補正を重ねた隔離プレビューを作成。結果と補正事項は[独立レビュー記録](2026-12-06-christmas-city-integration-source-review.md)へ記載した。
+- 統合側の実装はhero全景保持、目次の大きな上下移動への追従、Frankfurt/Dresdenのtablet表幅。標準build/validateと目次の既存・追加回帰検査は成功。検証基準・容量上限は変更していない。
+- Munich②の初版写真3サイズ、日英credit、撮影年不明、再確認日を反映した隔離プレビューも用意した。候補の採用前なので都市原稿として本統合ブランチへは取り込んでいない。
+- 8都市とも担当PRはWORKINGで、READY_FOR_INTEGRATIONと確定TESTED_HEADは未到着。受入都市0件、mainへの都市mergeと新規公開は未実施。
+- StuttgartとHamburgは担当headのCI検査に修正が必要。Neussは本文等が未完成で地図verification不一致もある。これらの具体的な箇所は独立レビュー記録へ残した。
+
+受入可能な完成版が届いたら、当該headの差分とCIを照合し、上記の共有変更・旧anchorを統合してから最終headの検証と本番確認を行う。

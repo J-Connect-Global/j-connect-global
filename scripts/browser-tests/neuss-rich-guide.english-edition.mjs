@@ -24,10 +24,18 @@ for (const edition of ['ja','en']) {
     for(const title of (edition==='ja'?['会場別ガイド','モデルコース','よくある質問','食べ物・飲み物']:['Venue-by-venue','itineraries','Frequently asked','Food and drinks']))expect(text).toContain(title);
     if(edition==='en')expect(text).toContain('weekends only');
     else expect(text).toContain('12月6日');
+    const zoom=main.locator('a.article-inline-image-zoom[href="/assets/images/events/neuss-muensterplatz-market-2007.webp"]');
+    await expect(zoom).toHaveAttribute('aria-haspopup','dialog');
+    await zoom.click();
+    const modal=page.locator('#jc-article-image-dialog');
+    await expect(modal).toBeVisible();
+    await expect(modal.locator('img')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(modal).not.toBeVisible();
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBe(true);
     expect(errors).toEqual([]);
     const names=['article-header','first-venue','food','end'];
     const targets=[page,main.locator('img[src*="neuss-muensterplatz-market-2007.webp"]'),main.locator('img[src*="cologne-food-gluehwein-ai-20261205.webp"]'),main.locator('h2').last()];
-    for(let i=0;i<targets.length;i++){await targets[i].scrollIntoViewIfNeeded().catch(()=>{}); const path=testInfo.outputPath('neuss-rich-'+edition+'-'+testInfo.project.name+'-'+names[i]+'.png'); await page.screenshot({path,animations:'disabled'});await testInfo.attach('neuss-rich-'+edition+'-'+testInfo.project.name+'-'+names[i],{path,contentType:'image/png'});}
+    for(let i=0;i<targets.length;i++){if(i===0)await page.evaluate(()=>window.scrollTo(0,0));else await targets[i].scrollIntoViewIfNeeded(); const path=testInfo.outputPath('neuss-rich-'+edition+'-'+testInfo.project.name+'-'+names[i]+'.png'); await page.screenshot({path,animations:'disabled'});await testInfo.attach('neuss-rich-'+edition+'-'+testInfo.project.name+'-'+names[i],{path,contentType:'image/png'});}
   });
 }

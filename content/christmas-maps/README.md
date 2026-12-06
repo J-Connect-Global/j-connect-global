@@ -27,6 +27,8 @@ Düsseldorf also retains the approved Burgplatz **Wheel of Vision**, Corneliuspl
 
 `image-localizations.json` explicitly maps each Japanese raster URL to its English counterpart.
 
+Since 6 December 2026, the Cologne article displays the previously approved 3D illustration again, selected by `article_display_image` in `venues.json`. Both article editions use that original Japanese/German-labelled image with a translated caption explaining its approximate geography. Cologne's geographic data, both coordinate-map images and their verification records remain stored and fully validated with the other cities; the article selection does not replace or alter them.
+
 ## Regenerate the published images
 
 Generation requires Node.js, `sharp`, `@napi-rs/canvas` and the Noto Sans / Noto Serif CJK JP fonts. They are provided by the editing runtime; no production site dependency or paid service is added. Normal site builds consume the committed WebP images and never regenerate or purchase illustrations.

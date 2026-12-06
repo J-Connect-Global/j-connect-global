@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 for (const edition of ['ja', 'en']) {
-  const asset = '/assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-' + edition + '.webp';
+  const asset = '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp';
   test('Article images enlarge without leaving the current page (' + edition + ')', async ({ page, context }) => {
     test.setTimeout(60_000);
     await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
@@ -21,7 +21,7 @@ for (const edition of ['ja', 'en']) {
     await expect(dialog).toBeVisible();
     await expect(dialog).toHaveAttribute('open', '');
     await expect(image).toBeVisible();
-    await expect.poll(() => image.evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual({ width: 1440, height: 1100 });
+    await expect.poll(() => image.evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual({ width: 1440, height: 960 });
     await expect(image).toHaveAttribute('src', new URL(asset, originalUrl).href);
     expect(page.url()).toBe(originalUrl);
     expect(context.pages().length).toBe(pages);

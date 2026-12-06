@@ -129,10 +129,17 @@
     text-decoration:none;
   }
 
-  .article-heading-map svg{
-    width:24px;
-    height:24px;
+  .article-heading-map .article-map-icon{
+    width:32px;
+    height:32px;
     flex:none;
+    object-fit:contain;
+    border:0;
+    border-radius:0;
+  }
+
+  .article-anchor-alias{
+    scroll-margin-top:110px;
   }
 
   .article-body a.article-heading-map:hover{

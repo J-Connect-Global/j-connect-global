@@ -101,7 +101,7 @@ function checkArticleMap(city, markdown) {
     assert.equal(selected.length, 1, `${cid}: selected illustration must appear exactly once in the article`);
     const caption = selected[0][2] ?? '';
     check(caption.includes('AI生成の鳥瞰イラストマップ') && caption.includes('会場の位置は概略') && caption.includes('縮尺・道路・建物は実際と異なります'), `${cid}: illustration caption must disclose its approximate geography`);
-    check(caption.includes('図は8会場を表示') && caption.includes('HEAVENUE（Friesenplatz）は図に含まれていません') && caption.includes('正確な経路は下表の地図リンク'), `${cid}: illustration caption must explain venue coverage and accurate directions`);
+    check(caption.includes('正確な経路は下表の地図リンクをご利用ください'), `${cid}: illustration caption must direct readers to the map links for accurate routes`);
   } catch (error) { errors.push(`${cid}: ${error.message}`); }
 }
 

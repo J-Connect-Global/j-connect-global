@@ -90,7 +90,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。
 
-![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ（会場の位置は概略で、縮尺・道路・建物は実際と異なります）。図は8会場を表示し、HEAVENUE（Friesenplatz）は図に含まれていません。全9会場の正確な経路は下表の地図リンクをご利用ください。")
+![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は下表の地図リンクをご利用ください。")
 
 | 行き先 | 最寄り駅・地図 | 中央駅からの目安 |
 | --- | --- | --- |
@@ -104,10 +104,6 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ⑧ メディアパーク | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) | 徒歩20〜25分 |
 | 地図外：HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) | 徒歩20〜25分 |
 
-## 地図①〜⑧の会場を写真で紹介
-
-地図の①〜⑧に沿って、会場ごとの景色と楽しみ方を紹介します。
-
 ### ① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景 [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln)
 
 ![大聖堂のゴシック建築を背景に輝くクリスマスツリーと市場の入口](/assets/images/events/cologne-dom-real-20261205.webp "① ケルン大聖堂前（ロンカリ広場）。星の飾りとツリーの向こうに、大聖堂の繊細な外観が迫ります（2023年撮影）。")
@@ -116,7 +112,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ゴシック建築の足元にツリーと屋台が並ぶ代表的な会場。2026年は展望テラス「Sternwarte」やミニチュア市場、子ども用メリーゴーランドなども主催者が案内しています。夕暮れは特に撮影向きですが、週末の混雑に注意。ソーセージやワッフル、工芸品を楽しめます。
 
-[公式サイト・舞台プログラム](https://www.koelnerweihnachtsmarkt.com/de/) ／ [ケルン大聖堂の歴史](/germany/ja/events/columns/cologne-cathedral-632-years/)
+[公式サイト・舞台プログラム](https://www.koelnerweihnachtsmarkt.com/de/) ／ [関連記事：ケルン大聖堂の歴史](/germany/ja/events/columns/cologne-cathedral-632-years/)
 
 ### ② アルター・マルクト（Alter Markt）：小人の物語と手仕事 [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln)
 

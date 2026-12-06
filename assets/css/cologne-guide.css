@@ -158,6 +158,12 @@
   margin-inline:auto;
 }
 
+/* Preserve the Frankfurt pyramid's portrait composition without an oversized frame. */
+.article-inline-figure:has(img[src$="/frankfurt-rossmarkt-20261206.webp"]){
+  max-width:520px;
+  margin-inline:auto;
+}
+
 /* Food illustrations keep real text beside each image, including on narrow screens. */
 .jc-info-table.article-illustrated-table{
   min-width:0;

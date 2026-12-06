@@ -27,7 +27,12 @@ jobs:
       - name: Install pinned dependencies
         run: npm ci
       - name: Regenerate from authoring sources
-        run: npm run build
+        shell: bash
+        run: |
+          if ! npm run build; then
+            node scripts/build-english.mjs --missing || true
+            exit 1
+          fi
       - name: Commit tracked generated pages, search and metadata
         shell: bash
         run: |

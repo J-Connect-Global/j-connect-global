@@ -1,0 +1,401 @@
+{
+  "article_id": "E023",
+  "slug": "nuremberg-christkindlesmarkt-2026-guide",
+  "checked_at": "2026-12-06",
+  "image_budget": {
+    "max_width_px": 1440,
+    "max_bytes_each": 750000
+  },
+  "editorial_note": "今回採用の実写真5枚（hero、①、②、③、⑤）。④Original Regionalは利用可能な現地実写を確保できず、root担当によるAIイラスト補完の対象。本文WebPは全画像、元画像の広がりと縦横比を維持。①②③はCC BY-SA 4.0、heroと⑤は用途限定のプレス素材でありCC素材と区別。ファイル名の日付は最適化日で撮影日ではない。既存のRauschgoldengel（箔飾りの天使）写真は歴史・伝統の節で引き続き利用するため台帳を保持。",
+  "images": [
+    {
+      "venue_number": "hero",
+      "source_name": "CTZ Nürnberg / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/113984/6165083",
+      "original_url": "https://cache.pressmailing.net/content/81617837-054a-4ae6-a84b-60902677fcfb/nuernberger_christki~orian_trykowski.jpg",
+      "download_url": "https://www.presseportal.de/download/image/692340e1270000fd2c0ebcaf-nuernberger-christkindlesmarkt-1754695-foto-florian-trykowski.jpg",
+      "author": "Florian Trykowski",
+      "license": "Presseportal: royalty-free editorial use with image credit",
+      "license_url": "https://www.presseportal.de/nutzungsbedingungen",
+      "captured_at": null,
+      "capture_date_evidence": "個別写真に撮影日なし。元JPEGにExif DateTimeOriginalなし。IPTC DateCreated=20251124は同日付プレス配信のメタデータであり、撮影日と認定しない。2025/2026年撮影とは表示しない。",
+      "rights_basis": "CTZのPresseportal配信に添付された当該写真の個別画像情報で、条件を守った編集用途の無償利用と画像権利表記を明示。一般規約も編集利用を認め、画像固有の制限の遵守を要求。CTZ Mediathekの会員向け画像から取得したものではない。",
+      "source_credit_text": "Florian Trykowski",
+      "source_permission_text": "Die Verwendung dieses Bildes für redaktionelle Zwecke ist unter Beachtung aller mitgeteilten Nutzungsbedingungen zulässig und dann auch honorarfrei. Veröffentlichung ausschließlich mit Bildrechte-Hinweis.",
+      "usage_restrictions": [
+        "ニュルンベルクについての編集記事用。CC素材ではない。",
+        "広告・商品化などの非編集用途へ権利を広げない。",
+        "写真の近くに © Florian Trykowski と出典リンクを表示。"
+      ],
+      "selection_note": "実写真を目視確認。Frauenkircheの塔の先端、赤白の屋根、路地、来場者を保った夜景全景。本文用WebPは縦横比維持・トリミングなし。OGのみ1200×800へ縮小後に上55px・下115pxを除く1200×630切り抜きで教会の頭を保持。OGには独立表示時のため作者クレジットを追加。",
+      "alt_ja": "フラウエン教会を背に、赤白の屋根と屋台の灯りが広がる夜のハウプトマルクト",
+      "caption_ja": "赤白の屋根が埋めるハウプトマルクトと、ライトアップされたフラウエン教会。",
+      "alt_en": "Red-and-white market roofs and glowing stalls fill Hauptmarkt beneath the illuminated Frauenkirche at night",
+      "caption_en": "Hauptmarkt filled with striped market roofs beneath the illuminated Frauenkirche.",
+      "source_dimensions": [
+        5375,
+        3583
+      ],
+      "source_sha256": "dbbf853ad12921c6ba80af1156e6cd660af9bbe1e5b76bd2b8b64f837dc87b7a",
+      "source_html_sha256": "a2a883c458eb2db456dd25280b440a3fd40f793384581cfc9e9eda31896f5a8e",
+      "source_snapshot": "/workspace/scratch/009220c01556/photo-candidates/ctz-presseportal-2025.html",
+      "rights_verified": "2026-12-06",
+      "files": [
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-768w.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-480w.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-og.jpg"
+      ],
+      "outputs": [
+        {
+          "path": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 325720,
+          "sha256": "7ffa416ff12cc3fccf94d63123ad7ce242ced233be85f0b02a7fc48d07853aae"
+        },
+        {
+          "path": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 96744,
+          "sha256": "7bd920f51edba72050fb6379cb7ead4f96a6179fb72245ec0f17d10313169f09"
+        },
+        {
+          "path": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 41702,
+          "sha256": "8fa1d774d5a4a87814466da5bf79c986b5db98b73d26afedbaa46b28ce265238"
+        },
+        {
+          "path": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-og.jpg",
+          "width": 1200,
+          "height": 630,
+          "bytes": 241745,
+          "sha256": "8e205a83930a2cf189d7da6106d85a4acf5434c03d5e48b1103e913d91738f59"
+        }
+      ],
+      "modifications": "本文WebPは縦横比を保持して縮小。OGのみ1200×630へトリミング・JPEG変換、作者クレジット追加。",
+      "evidence_files": [
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/ctz-presseportal-2025.html",
+          "sha256": "a2a883c458eb2db456dd25280b440a3fd40f793384581cfc9e9eda31896f5a8e"
+        },
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-main-ctz-presseportal-original.jpg.metadata.json",
+          "sha256": "f3772d07f401ad7ca4e34b490843bf2d2ff0488a7a6e2d61f570ac38def7f431"
+        },
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/ctz-presseportal-image-info.html",
+          "sha256": "7ee17d3db3a56ae80958c52919924a46b16ec125642fcd9114f49ec54ac830c3"
+        },
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/presseportal-terms.html",
+          "sha256": "f846cc78dc99529c7cec396f6fea5b18206d5e31a4406538d0fe02bdadb1106c"
+        }
+      ]
+    },
+    {
+      "venue_number": "1",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christkindlesmarkt_2023_N%C3%BCrnberg_007.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Christkindlesmarkt_2023_N%C3%BCrnberg_007.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "2023-12-05",
+      "capture_date_evidence": "個別ファイルのSummaryに5 December 2023, 16:31:04。元JPEGのExif DateTimeOriginal=2023:12:05 16:31:04が一致。アップロード日は翌12月6日で撮影日と区別。",
+      "rights_basis": "個別ファイルのLicensing節で著作権者DALIBRIがCC BY-SA 4.0で公開。作者・作品ページ・ライセンスリンク・縮小/WebP変換を表示し、同じCC BY-SA 4.0で配布する。",
+      "source_credit_text": "DALIBRI / Wikimedia Commons / CC BY-SA 4.0",
+      "usage_restrictions": [
+        "作者・作品ページ・CC BY-SA 4.0へのリンク・変更内容の表示。派生画像は同じCC BY-SA 4.0。"
+      ],
+      "selection_note": "Hauptmarktの屋台内の実写真。ハート形の焼き菓子、丸いLebkuchen、店員、石畳の通路が写る。装飾品屋台とは表記しない。heroの夜景全景と構図を分け、本文写真は元の3:2を維持。",
+      "alt_ja": "ハウプトマルクトの屋台に積まれたレープクーヘンとハート形の焼き菓子、横を歩く来場者",
+      "caption_ja": "① ハウプトマルクトのレープクーヘン屋台。焼き菓子が積み上がり、甘い香りに足を止めたくなる（2023年撮影）。",
+      "alt_en": "Stacks of Lebkuchen and heart-shaped gingerbread at a Hauptmarkt stall, with visitors walking past",
+      "caption_en": "① A Lebkuchen stall at Hauptmarkt, lined with round cakes and decorated gingerbread hearts (photographed in 2023).",
+      "source_dimensions": [
+        7728,
+        5152
+      ],
+      "source_sha256": "6ae0c91b5a99de56faff581ed100ba54fdf01fe0c42b116cc93734b49cba702d",
+      "source_html_sha256": "9233d3f15784c761996842a63759ff0f2c82763679b72caa414e38f0f09045f4",
+      "source_snapshot": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-hauptmarkt-2023-007-source.html",
+      "rights_verified": "2026-12-06",
+      "files": [
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206.webp",
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206-480w.webp"
+      ],
+      "outputs": [
+        {
+          "path": "/assets/images/events/nuremberg-hauptmarkt-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 392134,
+          "sha256": "66351093d290817ee2ce40a235145f115cc709e4cfb93911fce82a3d0bc7bf7b"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-hauptmarkt-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 138802,
+          "sha256": "27c72edada028b7ee14a27af1b22cc3b7883aa52953dc44ef450137f4ee78588"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-hauptmarkt-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 61190,
+          "sha256": "028d7ac904bc7f57633c1f113a12325eca1a54f5036206918790985cde4e5eee"
+        }
+      ],
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "evidence_files": [
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-hauptmarkt-2023-007-source.html",
+          "sha256": "9233d3f15784c761996842a63759ff0f2c82763679b72caa414e38f0f09045f4"
+        },
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-hauptmarkt-2023-007-original.jpg.metadata.json",
+          "sha256": "7564f633bdcda6287225884acbf9e8854c419d91ea4a91a21f0b77b5b38f7bea"
+        }
+      ],
+      "source_evidence_excerpt": "Date 5 December 2023, 16:31:04; Source Own work; Author DALIBRI; Attribution-Share Alike 4.0 International."
+    },
+    {
+      "venue_number": "2",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Kinderweihnacht_2022_015.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/N%C3%BCrnberger_Kinderweihnacht_2022_015.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "2022-12-12",
+      "capture_date_evidence": "個別ファイルSummaryの12 December 2022, 15:45:02と元JPEGのExif DateTimeOriginal=2022:12:12 15:45:02が一致。",
+      "rights_basis": "個別ファイルのLicensing節で著作権者DALIBRIがCC BY-SA 4.0で公開。作者・作品ページ・ライセンスリンク・縮小/WebP変換を表示し、同じCC BY-SA 4.0で配布する。",
+      "source_credit_text": "DALIBRI / Wikimedia Commons / CC BY-SA 4.0",
+      "usage_restrictions": [
+        "作者・作品ページ・CC BY-SA 4.0へのリンク・変更内容の表示。派生画像は同じCC BY-SA 4.0。"
+      ],
+      "selection_note": "Hans-Sachs-PlatzのKinderweihnachtにある二層の回転木馬の実写真。白馬、金色の装飾、赤白のひさしを目視。個別原典の撮影座標49.453527,11.079327で会場と照合。元画像上端で既にひさし頂部がフレーム外だが、追加トリミングなし。",
+      "alt_ja": "ハンス・ザックス広場の子どものクリスマス市にある、白馬と金色の装飾が並ぶ二層の回転木馬",
+      "caption_ja": "② 子どもの市の回転木馬。白馬と華やかな二層の装飾が、広場をおとぎ話のように彩る（2022年撮影）。",
+      "alt_en": "White carousel horses and ornate gold decoration on the two-tier carousel at Kinderweihnacht in Hans-Sachs-Platz",
+      "caption_en": "② White horses and ornate decoration on the two-tier carousel at Kinderweihnacht (photographed in 2022).",
+      "source_dimensions": [
+        6000,
+        4000
+      ],
+      "source_sha256": "421e1a038286d6e719c8a3ff6d2a35e9acc48feae2e813d82d3369d6a036389c",
+      "source_html_sha256": "67c9210cd25efa100fb2b8b81919a5ebaea32e62987dae254a6148a5942874b4",
+      "source_snapshot": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-kinderweihnacht-2022-015-source.html",
+      "rights_verified": "2026-12-06",
+      "files": [
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206.webp",
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206-480w.webp"
+      ],
+      "outputs": [
+        {
+          "path": "/assets/images/events/nuremberg-kinderweihnacht-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 365402,
+          "sha256": "58442912847eeac3a297f83502d0687d75f19382f026706b429299b7886c2f87"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-kinderweihnacht-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 141678,
+          "sha256": "f72adca0031bbd5cc2f6f39c3c0ebc095baf3778c1bfba8669804fc90a823c9c"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-kinderweihnacht-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 66030,
+          "sha256": "0d5ad0c6215278b14309345bfb06306d2562584c5d71c4921759226577bcd7eb"
+        }
+      ],
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "evidence_files": [
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-kinderweihnacht-2022-015-source.html",
+          "sha256": "67c9210cd25efa100fb2b8b81919a5ebaea32e62987dae254a6148a5942874b4"
+        },
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-kinderweihnacht-2022-015-original.jpg.metadata.json",
+          "sha256": "13750370fef73d40c41b6f3e4d8552f23c17c83c93d56e54226ff3dc037cee96"
+        }
+      ],
+      "source_evidence_excerpt": "Date 12 December 2022, 15:45:02; Source Own work; Author DALIBRI; Attribution-Share Alike 4.0 International."
+    },
+    {
+      "venue_number": "3",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_2023_-_Markt_der_Partnerst%C3%A4dte_003.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/N%C3%BCrnberg_2023_-_Markt_der_Partnerst%C3%A4dte_003.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "2023-12-05",
+      "capture_date_evidence": "個別ファイルSummaryの5 December 2023, 17:38:22と元JPEGのExif DateTimeOriginal=2023:12:05 17:38:22が一致。",
+      "rights_basis": "個別ファイルのLicensing節で著作権者DALIBRIがCC BY-SA 4.0で公開。作者・作品ページ・ライセンスリンク・縮小/WebP変換を表示し、同じCC BY-SA 4.0で配布する。",
+      "source_credit_text": "DALIBRI / Wikimedia Commons / CC BY-SA 4.0",
+      "usage_restrictions": [
+        "作者・作品ページ・CC BY-SA 4.0へのリンク・変更内容の表示。派生画像は同じCC BY-SA 4.0。"
+      ],
+      "selection_note": "Rathausplatzの姉妹都市市場を目視確認。Hadera、Córdoba、Prag等の都市名、赤白屋根、歩行空間、周辺建物と夕方の来場者が写る。2023年の会場記録であり、看板の都市が2026年も同じ出店位置にあるとは示さない。",
+      "alt_ja": "ラートハウス広場の姉妹都市マーケットで、都市名を掲げた赤白屋根の屋台を巡る来場者",
+      "caption_ja": "③ 都市名の看板を目印に歩く姉妹都市マーケット。小さな屋台巡りで各地の味に出会える（2023年撮影）。",
+      "alt_en": "Visitors browse red-and-white stalls carrying partner-city names at the market on Rathausplatz",
+      "caption_en": "③ The partner-cities market on Rathausplatz, where city-name signs guide a walk between the stalls (photographed in 2023).",
+      "source_dimensions": [
+        7728,
+        5152
+      ],
+      "source_sha256": "838fc0d7441df56c5b3d8ba42ee53f724749d70d68d4f5387d5e03300426528b",
+      "source_html_sha256": "295892867cbf8c9a917b5262640c4413b39ad7d6b1bdd32980f2978a9d998cbe",
+      "source_snapshot": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-partnerstaedte-2023-003-source.html",
+      "rights_verified": "2026-12-06",
+      "files": [
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206.webp",
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206-480w.webp"
+      ],
+      "outputs": [
+        {
+          "path": "/assets/images/events/nuremberg-partnerstaedte-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 293820,
+          "sha256": "2a31162dc553c380df101064b51647e3b5af2e7101e24f232818502c46aa8bff"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-partnerstaedte-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 113094,
+          "sha256": "b096fa15131c87d277e0e274f6a61d143f68ceb2bb900074a0e612496bed4a85"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-partnerstaedte-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 52822,
+          "sha256": "e4d145af3f35bb0ecc6a67ec63f03453078eacda8e7e7a406536da91a28644de"
+        }
+      ],
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "evidence_files": [
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-partnerstaedte-2023-003-source.html",
+          "sha256": "295892867cbf8c9a917b5262640c4413b39ad7d6b1bdd32980f2978a9d998cbe"
+        },
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-partnerstaedte-2023-003-original.jpg.metadata.json",
+          "sha256": "d9659ab32f646804d2bf4b1d29cb22a4764d9b5788407a535cdbe472e5a51696"
+        }
+      ],
+      "source_evidence_excerpt": "Date 5 December 2023, 17:38:22; Source Own work; Author DALIBRI; Attribution-Share Alike 4.0 International."
+    },
+    {
+      "venue_number": "5",
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "original_url": "https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2823%29.jpg",
+      "author": "Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "captured_at": null,
+      "capture_date_evidence": "元JPEGにExif DateTimeOriginal/DateTimeDigitizedなし。IPTCも著作権表示のみで撮影年なし。原ファイル名の2023だけを撮影年の証拠にしない。撮影年不明。",
+      "rights_basis": "主催者Die Kessel GbRの公開Presseページで、プレス本文に続く画像ダウンロードギャラリー直前に無償転載と見本誌の依頼を表示。掲載した7点の同ギャラリーからこの原JPEGを取得。原画像右下とIPTCにCTZ Nürnberg / Kristof Göttling。公式掲載のみでなく、この掲載条件を今回の編集記事利用の根拠とした。",
+      "source_credit_text": "© CTZ Nürnberg / Kristof Göttling",
+      "source_permission_text": "Abdruck honorarfrei – Belegexemplar erbeten",
+      "usage_restrictions": [
+        "主催者が公開するプレス素材の編集利用に限定。CC素材ではない。",
+        "見本誌のerbetenは依頼表現であり、許諾前提の義務語verpflichtet/muss等の表記はない。外部連絡・見本送付は行っていない。",
+        "Web利用を独立に列挙したライセンスではなく、同一ページのプレス用原画像公開と無償転載表示に基づく採用判断。広告・再販売・自由素材として配布する許諾は含めない。",
+        "右下の元画像内クレジットを消さず、写真の近くにも © CTZ Nürnberg / Kristof Göttling を表示。"
+      ],
+      "selection_note": "Fleischbrücke脇の実際の飲み物会場を目視確認。川、川辺の赤い屋台、炎が上がる大鍋、来場者が写る。縦横比を維持して縮小し、原画像右下の写真権利表示を保持。",
+      "alt_ja": "フライシュ橋脇の川辺で炎が上がるフォイヤーツァンゲンボウレの大鍋と、赤く照らされた屋台や来場者",
+      "caption_ja": "⑤ 川辺の大鍋に炎が上がるフォイヤーツァンゲンボウレ。赤い灯りに包まれた屋台に人が集まる。",
+      "alt_en": "Flames rise from the Feuerzangenbowle cauldron beside the Fleischbrücke, with red-lit stalls and visitors along the river",
+      "caption_en": "⑤ The flaming cauldron at the riverside Feuerzangenbowle venue beside the Fleischbrücke.",
+      "source_dimensions": [
+        1900,
+        1267
+      ],
+      "source_sha256": "5ad527fe42b21b3a815f31170b2276df880fcbac9bee27b00ead5a94de9d852a",
+      "source_html_sha256": "8db90ea01ed69a79f780ef05fb9738df58b19bdfd39354b92fd00684bc51bd08",
+      "source_snapshot": "/workspace/scratch/009220c01556/photo-candidates/feuerzangenbowle-press.html",
+      "rights_verified": "2026-12-06",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-480w.webp"
+      ],
+      "outputs": [
+        {
+          "path": "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 227972,
+          "sha256": "2e211aa1ab7cd825b9c27d20ce4371b500f438fda23281f4001e802f1f3fe3b4"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 77634,
+          "sha256": "befc1c82fbea9db3bff229076968baf9297dfc3232f896758b6a052346502443"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 36120,
+          "sha256": "0a8bcecbb70e12ccec641f5c2a7eefc1ecf43e7a9193fe213a75463081e08b91"
+        }
+      ],
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "evidence_files": [
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/feuerzangenbowle-press.html",
+          "sha256": "8db90ea01ed69a79f780ef05fb9738df58b19bdfd39354b92fd00684bc51bd08"
+        },
+        {
+          "file": "/workspace/scratch/009220c01556/photo-candidates/nuremberg-feuerzangenbowle-press-23-original.jpg.metadata.json",
+          "sha256": "3777651fc55bfa1d5eecc736b852154ff05c754bb1de72b46a4f63856712fa9f"
+        }
+      ]
+    }
+  ],
+  "rejected_or_unresolved": [
+    {
+      "venue_number": "4",
+      "source_url": "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt",
+      "terms_url": "https://www.metropolregionnuernberg.de/service/impressum",
+      "reason": "現地屋台の公式実写は存在するが、EMNの権利条項では著作権者の事前承諾が必要。個別写真へのCC等の例外を確認できず不採用。",
+      "source_snapshot": "/workspace/scratch/009220c01556/photo-candidates/original-regional-page.html",
+      "terms_snapshot": "/workspace/scratch/009220c01556/photo-candidates/emn-imprint.html"
+    },
+    {
+      "source_url": "https://mediathek.nuernberg.de/agb/",
+      "reason": "CTZ Mediathek一般規約§2(1)は利用通知義務、§2(5)はデジタル写真利用の事前許諾を要求。このデータベースの写真を単に公式・無料であるという理由で採用しない。heroは個別の編集利用許諾を持つPresseportal版から取得。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Die_gr%C3%B6%C3%9Fte_Feuerzangenbowle_der_Welt.png",
+      "reason": "ミュンヘンIsartorの別会場のため⑤に流用しない。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christkindlesmarkt_N%C3%BCrnberg_Fleischbr%C3%BCcke.jpg",
+      "reason": "Fleischbrücke近辺の街路と市場の写真だが、Feuerzangenbowleの会場・大鍋を写していないため⑤の代替にしない。"
+    }
+  ]
+}

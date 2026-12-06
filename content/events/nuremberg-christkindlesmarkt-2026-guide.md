@@ -3,146 +3,253 @@ slug: "nuremberg-christkindlesmarkt-2026-guide"
 id: "E023"
 content_type: "event"
 category: "季節行事"
-title: "ニュルンベルクのクリスマスマーケット2026｜クリストキントの言葉で始まる、旧市街の4週間"
-summary: "2026年11月27日〜12月24日のニュルンベルク・クリストキンドレスマルクトを案内。11月27日17時30分の開幕の口上、赤白の屋根が並ぶ約180の屋台、1678年までさかのぼる歴史、名物の焼き菓子とソーセージ、子ども向けの市を紹介します。"
+title: "ニュルンベルクのクリスマスマーケット完全ガイド"
+summary: "ニュルンベルクのクリストキンドレスマルクト2026を5会場の地図と写真で紹介。中央広場、子どもの市、姉妹都市、地域産品、フォイヤーツァンゲンボウレの会期・営業時間、名物、徒歩コース、子連れの体験と年末の営業を案内します。"
 official_sources:
-  - title: "ニュルンベルク・クリストキンドレスマルクト公式サイト"
+  - title: "メイン市：2026年の会期・営業時間（2026年12月6日確認）"
     url: "https://www.christkindlesmarkt.de/"
-  - title: "ニュルンベルク市：クリストキンドレスマルクト2026の案内"
+  - title: "子どもの市：2026年の通常・年末営業時間（2026年12月6日確認）"
+    url: "https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273"
+  - title: "ニュルンベルク市：姉妹都市の市・2026年プログラム（2026年12月6日確認）"
+    url: "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html"
+  - title: "観光局：姉妹都市の市の営業時間（2026年12月6日確認）"
+    url: "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/"
+  - title: "Original Regional：2026年の出店者・会期（2026年12月6日確認）"
+    url: "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt"
+  - title: "観光局：地域産品の市の営業時間（2026年12月6日確認）"
+    url: "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/"
+  - title: "フォイヤーツァンゲンボウレ：主催者の2026年営業案内（2026年12月6日確認）"
+    url: "https://www.nuernberger-feuerzangenbowle.de/"
+  - title: "観光局：2026年公式プログラム・会場案内（2026年12月6日確認）"
+    url: "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf"
+  - title: "2026年の公式屋台配置図（2026年12月6日確認）"
+    url: "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf"
+  - title: "ニュルンベルク市：専用コインと交通案内（2026年12月6日確認）"
     url: "https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html"
-  - title: "ニュルンベルク市：2026年の開催概要（PDF）"
-    url: "https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_26_ausblick.pdf"
-  - title: "公式サイト：市の歴史に関する新たな調査結果"
+  - title: "公式アクセス：駅・工事中の経路（2026年12月6日確認）"
+    url: "https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233"
+  - title: "公式調査：最古の記録は1678年（2026年12月6日確認）"
     url: "https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745"
-  - title: "公式サイト：子どものクリスマス市"
-    url: "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258"
-related_articles: ["munich-weekend-trip", "cologne-christmas-markets-2026-guide", "advent-wreath-calendar-origin", "germany-train-travel-guide", "aachen-christmas-market-2026-guide"]
+related_articles: ["christmas-market-phrases", "christmas-market-food-guide", "gluehwein-christmas-market-guide", "germany-train-travel-guide", "cologne-christmas-markets-2026-guide", "aachen-christmas-market-2026-guide", "munich-weekend-trip"]
 city: "ニュルンベルク"
-location: "旧市街の中央広場（ハウプトマルクト）"
+location: "中央広場（Hauptmarkt）、Hans-Sachs-Platz、Rathausplatz、St. Sebald、Fleischbrücke周辺"
 event_date: "2026-11-27〜2026-12-24"
-next_review: "2026-11-26"
-tags: ["クリスマスマーケット", "ニュルンベルク", "バイエルン", "2026年11月", "2026年12月", "アドベント"]
+next_review: "2026-12-23"
+tags: ["クリスマスマーケット", "ニュルンベルク", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-05"
-last_verified: "2026-10-30"
+updated_at: "2026-12-06"
+last_verified: "2026-12-06"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
-image: "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide-photo-20261202.webp"
-image_alt: "ニュルンベルクの伝統的なクリスマスマーケットを思わせる赤と白の屋台のイメージ"
-image_caption: "AI生成の編集イメージ。ニュルンベルクの伝統的なクリスマスマーケットを思わせる赤と白の屋台のイメージ。"
-image_credit: "J-Connect"
+image: "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp"
+image_alt: "ニュルンベルク中央広場に並ぶ赤白の屋根と聖母教会のクリスマスマーケット"
+image_caption: "赤白の屋根が連なるニュルンベルクのクリストキンドレスマルクト。"
+image_credit: "© Florian Trykowski"
 ---
 
-# ニュルンベルクのクリスマスマーケット2026｜クリストキントの言葉で始まる、旧市街の4週間
+# ニュルンベルクのクリスマスマーケット完全ガイド
 
-バイエルン州ニュルンベルクの「クリストキンドレスマルクト」は、ドイツで最もよく知られたクリスマスマーケットの一つです。2026年は11月27日から12月24日まで、旧市街の中央広場で開かれます。NRW州から週末旅行で訪れたい人や、ドイツのクリスマスの伝統を深く知りたい人に向け、開幕の儀式、市の歴史、名物の味わい方と2026年の開催情報を紹介します。
+赤と白の屋根の間にレープクーヘンの香りが漂う、ニュルンベルクのクリスマスマーケット（クリストキンドレスマルクト）。2026年の中央広場の市は11月27日〜12月24日ですが、周囲の子どもの市や飲み物会場は、それぞれ違う日程で続きます。初めての旧市街散策から子連れの週末旅行まで、5つの立ち寄り先の魅力、名物、歩き方と12月後半の営業をまとめました。
 
-## 会場マップと番号一覧
+## 2026年の開催日程・営業時間
 
-中央広場のメイン会場、北側の姉妹都市・地域産品の市、東側のハンス・ザックス広場にある子ども向け会場を区別して表示しています。フォイヤーツァンゲンボウレの会場は、中央広場の南西にあるフライシュ橋付近のペグニッツ川沿いです。
+**開催情報は2026年12月6日に確認。** ①がメインのクリストキンドレスマルクト、②〜④が周辺の市、⑤が独立した飲み物中心の冬イベントです。すべてが同じ条件で営業するわけではありません。
 
-![ニュルンベルクのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
-
-番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
-
-| 番号 | 会場 | 現地名・エリア | 地図 |
+| 会場 | 2026年の会期 | 通常営業時間 | 例外・終了日の注意 |
 | --- | --- | --- | --- |
-| 1 | 中央広場・メイン会場 | Hauptmarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.45369,11.07735) |
-| 2 | 子どものクリスマス市 | Hans-Sachs-Platz | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.45361,11.08006) |
-| 3 | 姉妹都市のマーケット | Rathausplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.45466,11.07741) |
-| 4 | 地域産品マーケット | Original Regional · St. Sebald | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.4552303,11.0770971) |
-| 5 | フォイヤーツァンゲンボウレ | Feuerzangenbowle · Fleischbrücke | [地図を開く](https://www.google.com/maps/search/?api=1&query=49.4530101,11.0763508) |
+| ① 中央広場・メイン会場 | 11月27日〜12月24日 | 毎日10:00〜21:00 | 12月24日は10:00〜14:00で終了 |
+| ② 子どものクリスマス市 | 11月27日〜12月30日 | 12月23日までは10:00〜21:00 | 12月24日10:00〜14:00、25日休業、26〜30日11:00〜20:00 |
+| ③ 姉妹都市のマーケット | 11月27日〜12月23日 | 毎日10:00〜21:00 | メイン会場より1日早く終了 |
+| ④ 地域産品マーケット | 11月27日〜12月23日 | 毎日10:00〜21:00 | 出店者は期間中に交代 |
+| ⑤ フォイヤーツァンゲンボウレ | 11月27日〜12月31日 | 日〜水11:00〜21:00、木11:00〜22:00、金・土11:00〜23:00 | 12月24日以降は特別時間。年末の表を参照 |
 
-会場の位置・2026年の区分は[公式会場案内](https://tourismus.nuernberg.de/erleben/christkindlesmarkt/)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
+出典：[①主催者](https://www.christkindlesmarkt.de/)、[②公式営業時間](https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273)、[③観光局](https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/)、[④観光局](https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/)、[⑤主催者](https://www.nuernberger-feuerzangenbowle.de/)。
 
-## 「クリストキント」とは誰か
+開幕日の11月27日は①②とも22:00まで営業しました。現在の訪問には上表の通常時間と12月後半の例外を参照してください。
 
-市の名前にある「クリストキント」は、直訳すると「幼子キリスト」です。ただし、ニュルンベルクの市で人々の前に現れるのは、金色の衣装と冠を身に着け、長い巻き髪の天使のような姿をした若い女性です。
+**料金・予約：** 公式の一般来場案内に入場チケット・入場予約の案内はありません。飲食・買い物・乗り物・工作・屋内公演などには、利用内容に応じて料金がかかります。工作や特別プログラムの参加方法は各案内で確認してください。2026年の統一料金として確認できないものは、現地の表示を優先します。
 
-もともとドイツでは、子どもへの贈り物は12月6日の聖ニコラウスの日や新年に渡すものでした。16世紀の宗教改革以降、聖人を祝う習慣から距離を置いたプロテスタントの地域で、贈り物はクリスマスイブに「クリストキント」が届けるものになっていきます。イブに向けて贈り物を買い求める人が増え、その前の数週間に開かれる市が育っていった――ニュルンベルク市は、市の成り立ちをそう説明しています。
+## 会場マップと徒歩アクセス
 
-今もドイツ南部やオーストリアなどでは、子どもたちはサンタクロースではなく、クリストキントが贈り物を運んでくると教わることがあります。聖ニコラウスの日の習慣は[聖ニコラウスの日のコラム](/germany/ja/events/columns/saint-nicholas-day-germany/)で紹介しています。
+①を中心に、③④は北、②は東、⑤は南西の川沿いにあります。聖母教会と聖ゼーバルト教会は目印となる建物で、別の番号のマーケットとしては数えません。
 
-![クリスマスマーケットで買えるレープクーヘンやローストアーモンドなどの食品のイメージ](/assets/images/events/nuremberg-christkindlesmarkt-2026-guide-scene-20261202.webp "AI生成の編集イメージ。クリスマスマーケットで買えるレープクーヘンやローストアーモンドなどの食品のイメージ。")
+![ニュルンベルクのクリスマスマーケット2026、①〜⑤の会場と位置関係](/assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
 
-![2023年撮影のニュルンベルクのクリストキントレスマルクトの実写真](/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp "2023年撮影のニュルンベルクの過去の会場風景。2026年の出店状況を再現したものではありません。")
+| 番号・会場 | 現地の目印 | ①からの徒歩目安 | 正確な経路 |
+| --- | --- | --- | --- |
+| ① 中央広場・メイン会場 | Hauptmarkt・聖母教会前 | 起点 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45369,11.07735) |
+| ② 子どものクリスマス市 | Hans-Sachs-Platz | 約4〜6分 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45361,11.08006) |
+| ③ 姉妹都市のマーケット | Rathausplatz | 約2〜4分 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45466,11.07741) |
+| ④ 地域産品マーケット | 聖ゼーバルト教会の東側、旧市庁舎の向かい | 約4〜6分 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4552303,11.0770971) |
+| ⑤ フォイヤーツァンゲンボウレ | Fleischbrücke・Zwischen den Fleischbänken | 約3〜5分 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4530101,11.0763508) |
 
-## 11月27日、教会のバルコニーから始まる
+徒歩時間は会場代表地点を結ぶ編集部の目安で、屋台での滞在・混雑・信号待ちは含みません。地図のピンは入口を指定するものではありません。[2026年の公式屋台配置図](https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf)と各会場への経路を併用してください。地理データの利用条件：[OpenStreetMap](https://www.openstreetmap.org/copyright)。
 
-ニュルンベルクの市は、毎年アドベント第1日曜日の前の金曜日に、儀式とともに幕を開けます。2026年は11月27日（金）17時30分、中央広場に面した聖母教会のバルコニーにクリストキントが立ち、広場を埋めた人々へ開幕の口上を述べます。この間、市の営業は一時止まり、広場全体がその言葉に耳を傾けます。[ニュルンベルク市の案内](https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html)
+### ① 中央広場・メイン会場（Hauptmarkt） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45369,11.07735)
 
-クリストキントの役は、1969年から2年ごとにニュルンベルクの若者の中から選ばれています。期間中は市だけでなく、病院や高齢者施設、幼稚園なども訪ね、クリスマスの使者として街の人に会いに行きます。華やかな衣装の役というより、街を代表して季節の始まりを告げる、責任の重い役目です。
+![中央広場の市に並ぶレープクーヘンの屋台](/assets/images/events/nuremberg-hauptmarkt-real-20261206.webp "中央広場の市で、丸いレープクーヘンや飾り菓子が並ぶ屋台。2023年撮影。")
 
-開幕の夜は特に混み合います。口上を間近で聞きたいなら早めに広場へ。混雑が苦手な人は、翌日以降に訪れて、屋台の並びや教会の外観をゆっくり眺めるのも良い選択です。
+まず訪れたいのは、聖母教会を正面に赤白の屋根が連なる中央広場です。木の屋台が続く列を歩き、レープクーヘン、ガラスの飾り、金色の天使を見比べるのが楽しみ。昼は細かな手仕事、夕方以降は屋台と教会の灯りに目が向きます。
 
-## 赤白の屋根と、350年の歴史
+**初めて・写真・伝統の雰囲気を楽しみたい人向け。滞在目安45〜75分。** 食事をするなら、小さなパンに地元のソーセージを3本挟む名物から。聖母教会前の舞台では11月28日〜12月24日に合唱や金管楽器などの公演があり、訪問日の演目は[公式舞台プログラム](https://www.christkindlesmarkt.de/das-programm-auf-der-christkindlesmarkt-buhne-1.13842567)と現地の掲示で確認できます。
 
-中央広場には約180の木造の屋台が並び、伝統的に赤と白の縞模様の布で屋根が飾られます。統一された屋台の姿が、旧市街の石造りの建物と相まって、ほかの街の市とは違うまとまった景色をつくっています。
+### ② 子どものクリスマス市（Hans-Sachs-Platz） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45361,11.08006)
 
-市の歴史を示す最も古い記録は、長く1628年とされてきました。ところが近年、ニュルンベルク市立公文書館とゲルマン国立博物館の調査で、記録が残る木箱の年号の読み方が見直され、最も古い記録は1678年のものだと結論づけられました。このため、2028年に「350周年」を迎えることになります。[公式サイトの解説](https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745)
+![ハンス・ザックス広場の子どものクリスマス市と回転木馬](/assets/images/events/nuremberg-kinderweihnacht-real-20261206.webp "白い馬と華やかな装飾が目を引く、子どもの市の回転木馬。2022年撮影。")
 
-:::article-info
-**ニュルンベルクの市の歩み**
+①から東へ歩くと、回転木馬や小さな列車、手作り体験の屋台が集まります。買い物の合間に子どもが参加できる場所を探すなら、ここを旅の中心に。ろうそく作り、焼き菓子作りなどは[体験屋台の案内](https://www.christkindlesmarkt.de/fuer-kinder/mitmachbuden-fur-kleine-handwerker-und-hobbykunstler-1.3224776)で内容と参加方法を確認できます。
 
-最古の記録は長く1628年とされていたものの、近年の調査では1678年とされています。
+**子連れ・工作・乗り物向け。滞在目安45〜90分、順番待ちは別。** ②の「子どもの郵便局」は、通信博物館が運営する屋台です。[2026年の博物館公式案内](https://www.mfk-nuernberg.de/christkindlesmarkt/)では、訪問とクリストキントへの願い事の手紙の発送は無料とされています。回転木馬やほかの工作まで一律無料ではありません。
 
-| 時期 | 出来事 |
-| --- | --- |
-| 1530年ごろ | 宗教改革後、贈り物をイブに渡す習慣へ |
-| 1678年 | 市の最も古い記録（木箱の銘） |
-| 1898年 | 中央広場を離れ、中洲の島へ移転 |
-| 1933年 | 中央広場へ戻る |
-| 1969年 | クリストキントを2年ごとに選ぶ形に |
-| 2026年 | 11月27日〜12月24日 |
-| 2028年 | 350周年 |
+クリストキントの定例来場は**12月1〜23日の火〜金、②14:30・①15:00**。子どもの市の営業は30日までですが、来場予定まで延長されるわけではありません。[2026年公式プログラム](https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf)で当日の変更も確認しましょう。
 
-整理：J-Connect。ニュルンベルク市と公式サイトの資料に基づく（2026年10月30日参照）。
-:::
+### ③ 姉妹都市のマーケット（Rathausplatz） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45466,11.07741)
 
-市はずっと同じ場所にあったわけではありません。1898年には中央広場を離れて川の中洲へ移され、中央広場に戻ったのは1933年のことです。
+![市庁舎広場に集まる姉妹都市のマーケットの屋台](/assets/images/events/nuremberg-partnerstaedte-real-20261206.webp "都市名を掲げた赤白の屋台が並ぶ姉妹都市のマーケット。2023年撮影。")
 
-歴史の数字が新しい調査で書き換えられたこと自体、この市が街の人にとって大切な記憶であることを物語っています。伝統は昔のまま残っているものではなく、確かめ、語り直しながら受け継がれていくものなのです。
+①の北、市庁舎広場にはニュルンベルクとつながりのある都市が、それぞれの食べ物や工芸品を持ち寄ります。赤白の屋根という共通の景色の中で、屋台ごとに国や地域が変わるのが面白いところ。中央広場とは違う贈り物や軽食を探すのに向いています。
 
-## 名物は、焼き菓子と小さなソーセージ
+**海外の食文化・少し違う土産探し向け。滞在目安25〜40分。** 2026年の案内には、さいたまのうどんや焼き芋、抹茶、ようかんも登場します。出店や商品は日程で替わるため、お目当てがある場合は[当年の出店紹介](https://www.christkindlesmarkt.de/der-markt/markt-der-partnerstaedte/internationales-flair-am-markt-der-partnerstadte-1.11544587)を確認してください。[市のプログラム](https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html)には各都市の演奏なども掲載されています。**12月23日が最終日**です。
 
-ニュルンベルクの名物として必ず名前が挙がるのが、スパイスやナッツを使った焼き菓子「レープクーヘン」です。ニュルンベルクのレープクーヘンもEUの地理的表示保護を受けた名産品で、薄いウエハースの上に焼いた柔らかいタイプなど、ほかの街のものとは違う食感を楽しめます。
+### ④ 地域産品マーケット（Original Regional・St. Sebald） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4552303,11.0770971)
 
-もう一つが、指ほどの細さの焼きソーセージです。小さなパンに3本挟んだ食べ方が定番で、立ったまま片手で食べられるため、屋台の間を歩きながら味わう人がたくさんいます。干しプラムとナッツで作られた素朴な人形も、この市ならではの工芸品として並びます。
+![聖ゼーバルト教会沿いの地域産品の屋台をイメージしたAIイラスト](/assets/images/events/nuremberg-original-regional-ai-20261206.webp "教会沿いに並ぶ地域産品の屋台のイメージ（AI生成）。実際の出店配置を記録した写真ではありません。")
 
-## 子どもと行くなら
+③のすぐ北、聖ゼーバルト教会の壁のくぼみに並ぶ4つの屋台が「オリジナル・レギオナール」です。フランケン地方やオーバープファルツ地方の作り手が交代で出店し、蜂蜜、蜜ろう、ジャム、地域の飲み物、木や羊毛の手仕事などを紹介します。
 
-中央広場の近くには、子ども向けの「子どものクリスマス市」も開かれます。メリーゴーラウンドや工作など、子どもが参加できる催しが中心で、2026年は11月27日から12月30日まで、本体の市とは異なる時間で営業します。[公式サイトの子ども向け案内](https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258)
+**地域の味・小さな贈り物・作り手の違いを楽しみたい人向け。滞在目安15〜25分。** 大きな広場全体の市ではなく、教会の東側、旧市庁舎の向かいを目指してください。見たい生産者や商品がある場合は[2026年の出店日程](https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt)を確認すると効率的です。ここも**12月23日で終了**します。
 
-また、ニュルンベルクと姉妹都市の関係にある世界各地の街が、それぞれの名物を出す市も近くに立ちます。終了日などは公式サイトで確認してください。
+### ⑤ フォイヤーツァンゲンボウレ（Feuerzangenbowle・Fleischbrücke） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4530101,11.0763508)
 
-## 2026年の開催情報
+![フライシュ橋近くの川沿いにあるフォイヤーツァンゲンボウレの会場](/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp "川沿いの大鍋と灯りが目印の、飲み物を主役にした冬イベント。")
 
-| 項目 | 内容 |
-| --- | --- |
-| 期間 | 2026年11月27日（金）〜12月24日（木） |
-| 開幕の口上 | 11月27日17時30分、聖母教会のバルコニーから（17時30分〜18時は営業を中断） |
-| 通常の時間 | 毎日10〜21時 |
-| 12月24日 | 10〜14時 |
-| 場所 | 旧市街の中央広場（ハウプトマルクト） |
-| 子どものクリスマス市 | 2026年11月27日〜12月30日（時間は別に設定） |
+①から南西へ、フライシュ橋の北岸に下ると、大鍋を囲む冬のイベントがあります。フォイヤーツァンゲンボウレは、スパイス入りの温かいワインの上で、ラム酒を含ませた砂糖を燃やして溶かし入れる飲み物。大鍋の炎や川沿いの灯りに、中央広場とは違う雰囲気があります。
 
-会場では現金・カードに加え、額面5ユーロの専用コイン（Christkindlesmarkt-Taler）も使えます。中央広場、姉妹都市の市、子どもの市、地域産品の区画で利用できます。11月28日〜12月24日には聖母教会前の舞台で合唱などの公演も予定されています。[主催者の案内](https://www.christkindlesmarkt.de/)（2026年11月25日確認）。
+**夜景・温かい飲み物・12月24日以降の立ち寄り向け。滞在目安30〜45分。** 買い物が主役の市とは性格が異なり、通常も金・土は23時まで営業します。アルコール入りの飲み物なので、飲まない人は[主催者が案内するノンアルコールのキンダープンシュ](https://www.nuernberger-feuerzangenbowle.de/b2b-gutscheine.html)などを選べます。**会期は12月31日まで**。特別営業時間は[主催者の当年案内](https://www.nuernberger-feuerzangenbowle.de/)を基準にしています。
 
-主催者の[公式営業時間](https://www.christkindlesmarkt.de/)では、11月27日の開幕日は10〜22時、通常日は10〜21時、12月24日は10〜14時です（2026年11月25日確認）。
+## 目的別の回り方・モデルコース
 
-ニュルンベルク中央駅から中央広場までは、旧市街を抜けて徒歩15分ほどです。NRW州からは長距離列車で数時間かかるため、日帰りより1泊以上の旅行として計画するのが現実的です。週末の混雑期はホテルが早く埋まるので、宿は早めに押さえておくと安心です。列車の選び方は[ドイツの鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/)、バイエルン州の旅は[ミュンヘン週末旅行ガイド](/germany/ja/living/munich-weekend-trip/)も参考にしてください。
+会場でゆっくり過ごす時間と、歩くだけの時間は別に考えましょう。以下は編集部が組み合わせた目安で、列車の時刻や体験の予約枠を保証するものではありません。
 
-## 誰に向いている？
+| 目的 | 回る順番 | 滞在の目安 | 会場間を歩く目安 |
+| --- | --- | --- | --- |
+| 初めて・全体の雰囲気 | ①中央広場 → ③姉妹都市 → ④地域産品 → ②子どもの市 → ⑤フォイヤーツァンゲンボウレ | 合計3〜4時間 | 合計20〜30分、滞在時間とは別 |
+| 90分ほどで名物と夜景 | ①中央広場 → ⑤フォイヤーツァンゲンボウレ | ①45〜60分、⑤20〜30分 | 約3〜5分 |
+| 子連れ・体験中心 | ②子どもの市 → ①中央広場 | ②60〜90分、①30〜45分 | 約4〜6分。屋内休憩も追加 |
+| 旧市街観光と買い物 | カイザーブルク周辺散策 → ④地域産品 → ③姉妹都市 → ①中央広場 | 半日。城内見学を加える場合は別枠 | 城周辺から④まで約10〜15分、③①へ各数分 |
 
-- 「ドイツのクリスマスマーケット」の原型に近い姿を一度見てみたい人
-- 開幕の儀式など、その土地でしか体験できない伝統に触れたい人
-- 週末旅行を兼ねて、バイエルンの冬の旧市街を歩きたい人
+全5か所を回るなら③④が営業する**12月23日まで**に。夜景を重視する場合は、日中に③④の品を見てから①⑤へ向かう組み方もできます。カイザーブルクの内部見学は市の営業とは別の施設利用で、[城の公式案内](https://www.kaiserburg-nuernberg.de/)で当日の開館・料金を確認してください。
 
-NRW州内で気軽に楽しむなら[ケルンのクリスマスマーケット2026](/germany/ja/events/cologne-christmas-markets-2026-guide/)もおすすめです。アドベントの時期に家庭で楽しむ習慣は[アドベントのリースとカレンダーのコラム](/germany/ja/events/columns/advent-wreath-calendar-origin/)で紹介しています。
+## 食べ物・飲み物・お土産
 
-## 贈り物を待つ季節の、街の記憶
+まず試したい名物は、地元の小さなソーセージ3本をパンに挟んだものと、ナッツやスパイスを使うレープクーヘンです。下の温かい飲み物やアーモンドは、ほかの街のクリスマスマーケットでも親しまれています。
 
-ニュルンベルクの市は、贈り物をクリスマスイブに届けるという習慣の変化から生まれ、何百年も街の冬の中心にありました。開幕の言葉に耳を傾け、赤白の屋根の下を歩くと、クリスマスが「当日」だけでなく、それを待つ4週間ごと大切にされてきたことが感じられます。
+| イラスト | ドイツ語名 | 日本語名 | ひとこと |
+| --- | --- | --- | --- |
+| ![小さなパンに細い焼きソーセージが3本入ったニュルンベルク名物](/assets/images/events/nuremberg-food-drei-im-weggla-ai-20261206.webp) | Drei im Weggla | ソーセージ3本入りのパン | 指ほどの小さな焼きソーセージ3本を、小ぶりの丸パンに挟む地元の定番。 |
+| ![薄いウエハースにのった丸いレープクーヘン](/assets/images/events/nuremberg-food-lebkuchen-ai-20261206.webp) | Nürnberger Lebkuchen | ニュルンベルクのレープクーヘン | ナッツやスパイスを使う焼き菓子で、チョコ・砂糖がけなどを選べる。 |
+| ![赤いマグに入ったスパイス入りの温かいワイン](/assets/images/events/cologne-food-gluehwein-ai-20261205.webp) | Glühwein | グリューワイン | ワインにスパイスを加えて温めた、屋台の定番ドリンク。 |
+| ![砂糖を燃やしてワインに溶かし入れるフォイヤーツァンゲンボウレ](/assets/images/events/nuremberg-food-feuerzangenbowle-ai-20261206.webp) | Feuerzangenbowle | フォイヤーツァンゲンボウレ | ラム酒を含ませた砂糖を燃やして溶かし入れる、ワインベースの温かい飲み物。 |
+| ![果実とスパイスの温かいノンアルコールパンチ](/assets/images/events/cologne-food-kinderpunsch-ai-20261205.webp) | Kinderpunsch | キンダープンシュ | 果汁などを使うノンアルコールの温かいパンチで、子どもや飲まない人にも。 |
+| ![砂糖がけのローストアーモンド](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | 砂糖がけアーモンド | 砂糖で香ばしく包んだアーモンドを、散策のおやつや小さな土産に。 |
+
+料理の根拠：[地元ソーセージ](https://www.christkindlesmarkt.de/nurnberger-bratwurste-tradition-seit-uber-700-jahren-1.4814421)、[レープクーヘン](https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/nurnberger-lebkuchen-viel-kostliches-auf-einer-oblate-1.2233589)、[ワインとノンアルコールの案内](https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706)、[フォイヤーツァンゲンボウレの作り方](https://www.nuernberger-feuerzangenbowle.de/bowle.html)、[2026年の屋台配置図](https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf)。
+
+### 持ち帰るなら、焼き菓子と小さな手仕事
+
+レープクーヘンは缶や箱に入ったものなら贈り物に選びやすく、原材料や日持ちは商品ごとに確認できます。飾りなら、金色に輝く天使の飾り「ラウシュゴルトエンゲル」や、干しプラム・イチジク・クルミで作る「ツヴェチュゲンメンレ」が特徴的です。後者は食品に見えても**食べるための人形ではありません**。[公式の人形紹介](https://www.christkindlesmarkt.de/die-welt-der-zwetschgenmannle-1.1686043)も、飾りとして扱うよう説明しています。④では地域の蜂蜜や蜜ろう製品、③では各都市の手工芸品も候補になります。
+
+屋台で3本入りのパンを頼むなら「**Drei im Weggla, bitte.**」、アルコールの有無を聞くなら「**Ist das ohne Alkohol?**」。カップの返却は「**Wo kann ich die Tasse zurückgeben?**」で尋ねられます。注文、返事の聞き取り、支払い、カップ返却まで練習したい場合は、**関連記事：[クリスマスマーケットで使うドイツ語](/germany/ja/learn-german/christmas-market-phrases/)**へ。
+
+## 予算・カップのデポジット・専用コイン
+
+次は**旅行を計画するための予算例**です。大人の飲食は1人あたり、子どもの体験は家族の予定に応じた追加枠として考えています。確認済みの屋台価格表ではなく、注文量や飲み物に合わせて余裕を持たせた予算例です。交通費・宿泊費・土産・返却前のデポジットは別に考えてください。
+
+| 過ごし方 | 飲食・体験の予算目安 | 想定 |
+| --- | --- | --- |
+| 軽く立ち寄る | €15〜25 | 軽食1つ、飲み物1杯、小さなおやつ |
+| 食べ歩き中心 | €25〜40 | 軽食と甘い物、飲み物を複数回 |
+| 子どもの体験を加える | 家族の飲食代に追加枠 | 乗り物・工作の種類と回数で変わるため、現地価格を確認 |
+
+**カップのデポジット（Pfand）：** 飲み物代とは別に預り金が必要な場合があります。返却できる場所と金額は購入した屋台で確認し、カップを記念に持ち帰る場合はその分を費用に含めます。全会場共通の2026年の金額としては案内していません。カードの可否も屋台ごとに確認し、少額の現金を用意すると支払いを選びやすくなります。
+
+**専用コイン（Christkindlesmarkt-Taler）：** [市の2026年案内](https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html)では、額面€5のコイン10枚を€45で販売。①②③④で使えますが、⑤は利用可能な会場の一覧に含まれていません。販売はルートヴィヒ広場のWöhrl店頭で在庫限りです。入場券ではなく任意の支払手段なので、€50分を使う予定がある場合に検討しましょう。
+
+## 電車・車・ベビーカーでのアクセス
+
+**鉄道ならニュルンベルク中央駅（Nürnberg Hbf）を起点に。** 中央広場までは、旧市街を通って徒歩約15〜20分をみておくと計画しやすくなります。途中で店に寄ったり、週末の人波で止まったりする時間は別です。NRWからは長距離移動になるため、列車と宿を組み合わせて1泊する選択肢も比較してください。
+
+| 移動手段 | 基本の行き方 | 2026年の注意 |
+| --- | --- | --- |
+| 中央駅から徒歩 | Königstraße・旧市街を経て①へ | 約15〜20分＋混雑。②や⑤に先に寄るルートも選べる |
+| 地下鉄U1 | Lorenzkirche駅から①まで徒歩約5分 | 地下通路の工事あり。段差なしの地上経路には制約 |
+| バス | 36番のHauptmarkt、46・47番のRathausが会場周辺 | Rathaus停留所はTetzelgasseの仮停留所を確認 |
+| 車 | 周辺のP+Rから公共交通へ | アドベントの週末は旧市街周辺の混雑と満車を見込む |
+
+**ベビーカー・車いすでは、Lorenzkirche駅からの経路に注意。** 工事により、駅のエレベーターだけでは地上まで上がれません。Galeria店内のエレベーターを利用できるのは月〜土9:30〜20:00と案内されています。その時間外などは、地上へのエレベーターがある中央駅やWeißer Turm駅からの徒歩経路を検討してください。通路の閉鎖・変更は[公式の公共交通案内](https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233)と[市の最新案内](https://www.nuernberg.de/internet/stadtportal/christkindlesmarkt.html)を出発前に確認しましょう。
+
+車の置き場所は[VAGのP+R案内](https://www.vag.de/mit-uns-unterwegs/park-ride)で駐車場と接続路線を確認できます。**関連記事：[ドイツの鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/)**。
+
+## 混雑・防寒・子連れの過ごし方
+
+- **ゆっくり見比べたいなら平日の午前〜午後早めを候補に。** 夕方や週末の混み方は天候・公演でも変わります。全5か所を回り切るより、①と目的に合う1〜2か所に絞ると過ごしやすくなります。
+- **歩く時間より、立ち止まる時間を暖かく。** 石畳での散策に合う滑りにくい靴と、防風の上着・手袋を。屋台を見ながら長く立つため、屋内で座る休憩を組み込みましょう。
+- **子どもの体験は待ち時間を別に確保。** ②の乗り物・工作と食事を同じ短い枠に詰めず、疲れたら①の全周回を省くくらいが無理のない組み方です。混雑時に離れた場合の集合場所も決めておけます。
+- **石畳・段差・人の密度を見込む。** 地図の最短ルートが、いつもベビーカーや車いすに最も通りやすい道とは限りません。会場の通路幅を見ながら移動し、⑤へは川沿いの現地経路も確認してください。
+- **トイレは広場周辺に。** 市庁舎側と聖母教会の裏のObstmarkt側に案内があります。有料設備もあるため、[公式FAQ](https://www.christkindlesmarkt.de/service/faq-haufig-gestellte-fragen-1.8005963)と現地標識を目印にしてください。
+
+## 12月24日以降・年末年始はどこへ？
+
+中央広場の赤白の屋台を目的にするなら12月24日14時まで。クリスマス後の訪問は、②と⑤の違いを見て計画します。
+
+| 日付 | ①中央広場 | ②子どもの市 | ③姉妹都市・④地域産品 | ⑤フォイヤーツァンゲンボウレ |
+| --- | --- | --- | --- | --- |
+| 12月24日 | 10:00〜14:00、最終日 | 10:00〜14:00 | 終了済み | 10:00〜16:00 |
+| 12月25日 | 終了済み | 休業 | 終了済み | 15:00〜23:00 |
+| 12月26日 | 終了済み | 11:00〜20:00 | 終了済み | 15:00〜23:00 |
+| 12月27〜30日 | 終了済み | 11:00〜20:00、30日が最終日 | 終了済み | 11:00〜21:00 |
+| 12月31日 | 終了済み | 終了済み | 終了済み | 18:00から、終了時刻は固定せず案内 |
+
+⑤の12月31日は主催者が「Open End」としています。翌年1月に通常営業するという意味ではなく、**2027年1月の継続開催は案内されていません**。当日の変更や特別な参加条件は[主催者サイト](https://www.nuernberger-feuerzangenbowle.de/)で確認してください。
+
+## 赤白の屋根とクリストキントの伝統
+
+![2023年の市場への道に飾られた金色のラウシュゴルトエンゲル](/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp "市場への道を飾るラウシュゴルトエンゲル。2023年撮影。")
+
+「クリストキント」は直訳すると「幼子キリスト」。ニュルンベルクでは、金色の衣装と冠をまとった使者が、開幕の口上や子どもたちとの交流を担います。2026年の開幕口上は**11月27日17:30に行われ、すでに終了しています**。今から訪れる人は、②での来場時間や①の音楽プログラムを旅に組み込むと、この伝統に触れられます。[公式サイト](https://www.christkindlesmarkt.de/)には今年の口上の映像も公開されています。
+
+この市の最古の記録は、長く1628年と紹介されていました。しかし、市立公文書館とゲルマン国立博物館が木箱の銘と記された人物の生没年を調べ直し、**現存する最古の記録は1678年**と確認しました。これは創設年を確定したという意味ではありません。公式では**2028年に350周年**を迎えると説明しており、古い「400周年」の情報と混同しないようにしましょう。[公式の調査解説](https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745)。
+
+赤白の布の屋根、手仕事の飾り、贈り物を選ぶ時間。このまとまった景色を味わいながら、周囲の子どもの市や地域の作り手の屋台にも足を延ばすと、広場だけでは見えないニュルンベルクのクリスマスが見えてきます。
+
+## よくある質問
+
+### 初めてなら何時間必要？
+
+①中央広場だけでも45〜75分ほど、名物を食べて⑤へ寄るなら1時間半〜2時間が目安です。②の工作や全5か所の散策を入れる場合は半日をみて、屋内休憩も確保すると予定に余裕ができます。時間は編集部のモデルで、混雑時はさらにかかります。
+
+### 12月25日でもメインの市を見られる？
+
+①は12月24日14時で終了し、③④は23日で終了します。②は25日休業、26日から再開。25日に営業する掲載会場は⑤で、15:00〜23:00です。中央広場のクリスマスマーケット全体が続くわけではありません。
+
+### 子どもの市は予約が必要？
+
+一般来場の予約案内はありませんが、工作や屋内公演、特定のプレゼント企画は参加方法が異なります。②の体験屋台や主催者のプログラムで、対象年齢・料金・時間・予約の有無を確認してください。
+
+### フォイヤーツァンゲンボウレとグリューワインは同じ？
+
+どちらも温かいワイン系の飲み物ですが、前者はラム酒を含ませた砂糖を燃やして溶かし入れるのが特徴です。⑤はその飲み物を中心にした独立イベントで、メインの市とは会期・営業時間も異なります。
+
+### 写真はすべて2026年のもの？
+
+過去に撮影された実写真も、会場の景色や特徴を伝えるために使用しています。確認できた撮影年は写真に記載していますが、2026年の出店配置をそのまま示す記録ではありません。料理と④の会場イメージはAIイラスト、地図は地理データとAIの建物イラストを組み合わせた編集図です。
+
+## あわせて読みたい関連記事
+
+- **関連記事：[クリスマスマーケットで使うドイツ語](/germany/ja/learn-german/christmas-market-phrases/)** — 注文、支払い、デポジット返却を会話で練習。
+- **関連記事：[クリスマスマーケットの食べ物ガイド](/germany/ja/events/columns/christmas-market-food-guide/)** — ほかの街でも見かける屋台料理を選ぶときに。
+- **関連記事：[ケルンのクリスマスマーケット完全ガイド](/germany/ja/events/cologne-christmas-markets-2026-guide/)** — NRWで複数会場を回る旅に。
+- **関連記事：[ミュンヘン週末旅行ガイド](/germany/ja/living/munich-weekend-trip/)** — バイエルンで別の街も訪れたいときに。

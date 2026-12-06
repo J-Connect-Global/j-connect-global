@@ -3220,6 +3220,14 @@
         }
       ],
       "article_url_en": "https://j-connect-global.com/germany/en/events/cologne-christmas-markets-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 640052,
+        "sha256": "79a5bf1836f789b4824f157de82e94d785e8ad09c4a225046a83c8e02f3e41e9"
+      },
       "rendering": {
         "viewport_bounds": {
           "west": 6.9215,

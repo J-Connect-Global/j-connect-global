@@ -174,20 +174,20 @@ for (const edition of ['ja', 'en']) {
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);
     }
-    const mapAsset = `/assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-${edition}.webp`;
+    const mapAsset = '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp';
     const map = article.locator(`img[src="${mapAsset}"]`);
     await expect(map).toHaveCount(1);
     // With a width-descriptor srcset, naturalWidth is density-corrected to
     // the selected layout slot. Decode the actual original separately without srcset.
     await expect(map).toHaveAttribute('width', '1440');
-    await expect(map).toHaveAttribute('height', '1100');
+    await expect(map).toHaveAttribute('height', '960');
     const originalDimensions = await map.evaluate(async node => {
       const original = new Image();
       original.src = node.src;
       await original.decode();
       return { width: original.naturalWidth, height: original.naturalHeight };
     });
-    expect(originalDimensions).toEqual({ width: 1440, height: 1100 });
+    expect(originalDimensions).toEqual({ width: 1440, height: 960 });
     await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', mapAsset);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     const relatedGuide = article.locator(`a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);

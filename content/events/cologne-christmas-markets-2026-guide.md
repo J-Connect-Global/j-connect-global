@@ -90,13 +90,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。
 
-![ケルンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
-
-図中の1〜8は主要8会場で、下表・本文の①〜⑧と対応しています。HEAVENUEは「地図外」の追加スポットとして案内しています。
-
-ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
-
-会場の位置・2026年の区分は[公式会場案内](https://www.koelnerweihnachtsmarkt.com/de/)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
+![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ（会場の位置は概略で、縮尺・道路・建物は実際と異なります）。図は8会場を表示し、HEAVENUE（Friesenplatz）は図に含まれていません。全9会場の正確な経路は下表の地図リンクをご利用ください。")
 
 | 行き先 | 最寄り駅・地図 | 中央駅からの目安 |
 | --- | --- | --- |

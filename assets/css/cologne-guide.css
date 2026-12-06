@@ -151,6 +151,13 @@
     outline-offset:3px;
   }
 
+/* Preserve this portrait's full composition without making the treasury section
+   taller than a desktop viewport. The lightbox still opens its original file. */
+.article-main--compact .article-inline-image-zoom[href="/assets/images/events/aachen-charlemagne-bust-real-20261206.webp"]{
+  max-width:390px;
+  margin-inline:auto;
+}
+
 /* Food illustrations keep real text beside each image, including on narrow screens. */
 .jc-info-table.article-illustrated-table{
   min-width:0;

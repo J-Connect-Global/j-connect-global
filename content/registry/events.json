@@ -6294,48 +6294,94 @@
     "id": "E022",
     "content_type": "event",
     "category": "季節行事",
-    "title": "アーヘン・クリスマスマーケット2026｜カール大帝の都で、プリンテンの香りに包まれる",
-    "summary": "2026年11月20日〜12月23日のアーヘン・クリスマスマーケットを案内。大聖堂と市庁舎の間の歴史、名物プリンテン、120超の屋台、入場無料・バリアフリー・ベビーカー対応、P+R（最大5人で往復5ユーロ）と特別営業時間を整理します。",
+    "title": "アーヘンのクリスマスマーケット完全ガイド",
+    "summary": "アーヘンのクリスマスマーケット2026を写真と地図で案内。11月20日〜12月23日の営業時間、3つの広場、プリンテン、徒歩コース、中央駅・P+R、観光施設と休館日を整理。",
     "official_sources": [
       {
-        "title": "アーヘン観光局：アーヘン・クリスマスマーケット",
+        "title": "主催者MAC：2026年の開催期間・特別営業時間（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/"
+      },
+      {
+        "title": "主催者：2026年公式会場・屋台案内PDF（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf"
+      },
+      {
+        "title": "アーヘン観光局：来場・支払いFAQ（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/service/faq/"
+      },
+      {
+        "title": "アーヘン観光局：クリスマスマーケット（2026年12月6日確認）",
         "url": "https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/"
       },
       {
-        "title": "アーヘン市：2026年の開催案内、特別営業時間、P+R駐車場（2026年11月21日確認）",
-        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
+        "title": "アーヘン市：P+R駐車場・乗車券（2026年12月6日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/mobilitaet-verkehr/parken/park-ride-p-r/"
       },
       {
-        "title": "主催団体MAC：アーヘン・クリスマスマーケット",
-        "url": "https://www.mac-aachen.de/aachener-weihnachtsmarkt/"
+        "title": "アーヘン市：環境ゾーン・2026年P+R案内（2026年12月6日確認）",
+        "url": "https://www.aachen.de/services/presse/pressemitteilungen/2026/november/191126-weihnachtsmarkt-p-r-mobilitaet/"
       },
       {
-        "title": "アーヘン観光局：カール大帝の宮廷跡カッチュホーフ",
+        "title": "ASEAG：2026年クリスマスマーケットのP+R案内（2026年12月6日確認）",
+        "url": "https://www.aseag.de/aktuelles/detail/entspannt-mit-dem-bus-zum-aachener-weihnachtsmarkt"
+      },
+      {
+        "title": "主催者：Tivoliの閉鎖日・アクセス（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/de/seiten/anfahrt/"
+      },
+      {
+        "title": "Centre Charlemagne：中央駅・バスからのアクセス（2026年12月6日確認）",
+        "url": "https://centre-charlemagne.eu/besuch/anfahrt/"
+      },
+      {
+        "title": "アーヘン大聖堂：通常・特別見学時間（2026年12月6日確認）",
+        "url": "https://www.aachenerdom.de/oeffnungszeiten/"
+      },
+      {
+        "title": "アーヘン大聖堂：見学・有料ツアー・予約（2026年12月6日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-besichtigung/"
+      },
+      {
+        "title": "大聖堂宝物館：開館時間・休館日（2026年12月6日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/"
+      },
+      {
+        "title": "大聖堂宝物館：2026年9月改定後の料金（2026年12月6日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/"
+      },
+      {
+        "title": "アーヘン市庁舎：見学・入場料（2026年12月6日確認）",
+        "url": "https://rathaus-aachen.de/besuch/besucherinformationen/"
+      },
+      {
+        "title": "アーヘン市：市庁舎の閉館・利用制限（2026年12月6日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/"
+      },
+      {
+        "title": "アーヘン観光局：カッチュホーフの歴史（2026年12月6日確認）",
         "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/"
       },
       {
-        "title": "アーヘン市：プリンテンと旧市街",
-        "url": "https://www.aachen.de/aachen-entdecken/typisch-aachen/printen-bend-und-altstadtflair/"
+        "title": "アーヘン観光局：プリンテンの種類・郷土菓子（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/aachener-spezialitaeten/"
       }
     ],
     "related_articles": [
-      "christmas-post-germany-to-japan-2026",
-      "nrw-christmas-opening-hours-2026",
       "aachen-day-trip",
       "cologne-christmas-markets-2026-guide",
       "christmas-markets-duesseldorf",
+      "christmas-market-phrases",
+      "christmas-market-food-guide",
       "gluehwein-christmas-market-guide",
-      "nuremberg-christkindlesmarkt-2026-guide",
-      "essen-motor-show-2026-guide"
+      "nrw-christmas-opening-hours-2026"
     ],
     "city": "アーヘン",
-    "location": "市庁舎前のマルクト広場、カッチュホーフ、大聖堂周辺",
+    "location": "①市庁舎前広場（Markt）、②カッチュホーフ、③ミュンスター広場と周辺の通り",
     "event_date": "2026-11-20〜2026-12-23",
-    "next_review": "2026-11-19",
+    "next_review": "2026-12-12",
     "tags": [
       "クリスマスマーケット",
       "アーヘン",
-      "2026年11月",
       "2026年12月",
       "アドベント",
       "冬"
@@ -6344,17 +6390,17 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-05",
-    "last_verified": "2026-11-21",
+    "updated_at": "2026-12-06",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
-    "official_url": "https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/",
-    "image": "/assets/img/events/aachen-christmas-market-2026-guide.webp",
-    "image_alt": "2008年撮影のアーヘンのクリスマスマーケットの実写真",
-    "image_caption": "2008年12月撮影のアーヘンの過去の会場風景。2026年の実際の屋台配置とは異なる場合があります。",
-    "image_credit": "Wikimedia Commons / Amel / CC BY-SA 3.0",
+    "official_url": "https://aachenweihnachtsmarkt.de/",
+    "image": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+    "image_alt": "大きなプリンテン人形と看板が迎えるアーヘン・クリスマスマーケットの入口",
+    "image_caption": "市庁舎前広場のクリスマスマーケット入口（2026年撮影）。",
+    "image_credit": "Grunpfnul / CC BY-SA 4.0",
     "url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "markdown_path": "/content/events/aachen-christmas-market-2026-guide.md",
-    "image_url": "/assets/img/events/aachen-christmas-market-2026-guide.webp",
+    "image_url": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
     "home_visible": true,
     "home_order": 6,
     "hub_visible": true,
@@ -6363,9 +6409,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-26"
+      "reviewed_by": "J-Connect editorial — organiser, tourism, city, ASEAG and attraction primary sources checked",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-12"
     }
   },
   {
@@ -7546,7 +7592,7 @@
     "id": "E037",
     "url": "/germany/ja/events/hamburg-christmas-markets-2026-guide/",
     "markdown_path": "/content/events/hamburg-christmas-markets-2026-guide.md",
-    "image_url": "/assets/img/events/hamburg-christmas-markets-2026-guide.webp",
+    "image_url": "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp",
     "home_visible": true,
     "home_order": 16,
     "hub_visible": true,
@@ -7556,84 +7602,87 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-05",
+      "last_reviewed_at": "2026-12-06",
       "next_review_due": "2026-12-07"
     },
     "published": true,
     "status": "published",
-    "title": "ハンブルクのクリスマスマーケット2026｜日程・営業時間・空飛ぶサンタと会場の選び方",
+    "title": "ハンブルクのクリスマスマーケット完全ガイド",
     "category": "季節行事",
-    "summary": "2026年のハンブルクのクリスマスマーケットを、市庁舎前の歴史的な市、湖畔のユングフェルンシュティーク、ザンクト・パウリの大人の市から案内。11月23日〜12月23日の市庁舎前の市と1日3回の空飛ぶサンタ、11月18日開幕の湖畔の市など、2026年の日程と営業時間を整理します。",
+    "summary": "ハンブルクのクリスマスマーケット2026を地図①〜⑤の番号順に紹介。市庁舎前の空飛ぶサンタ、アルスター湖畔、サンタ・パウリ、聖ペトリ教会前、フレートインゼルの開催日・営業時間・写真・食べ物・交通・家族向けコースをまとめました。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-05",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/hamburg-christmas-markets-2026-guide/",
     "tags": [
       "クリスマスマーケット",
       "ハンブルク",
-      "北ドイツ",
-      "2026年11月",
       "2026年12月",
-      "アドベント"
+      "アドベント",
+      "冬"
     ],
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "related_articles": [
-      "christmas-post-germany-to-japan-2026",
       "hamburg-weekend-trip",
-      "berlin-christmas-markets-2026-guide",
+      "christmas-market-phrases",
       "gluehwein-christmas-market-guide",
       "saint-nicholas-day-germany",
+      "berlin-christmas-markets-2026-guide",
       "christmas-markets-duesseldorf",
       "germany-train-travel-guide"
     ],
     "content_type": "event",
     "city": "ハンブルク",
-    "location": "市庁舎前広場、ユングフェルンシュティーク、ザンクト・パウリのシュピールブーデン広場ほか",
+    "location": "Rathausmarkt、Jungfernstieg、Spielbudenplatz、St. Petri、Fleetinsel",
     "event_date": "2026-11-09〜2026-12-23",
-    "official_url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+    "official_url": "https://www.hamburger-weihnachtsmarkt.com/",
     "official_sources": [
       {
-        "title": "ハンブルク市：ハンブルクのクリスマスマーケット一覧2026",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg"
+        "title": "市庁舎前：主催者の2026年日程・体験・料理",
+        "url": "https://www.hamburger-weihnachtsmarkt.com/"
       },
       {
-        "title": "ハンブルク市：市庁舎前の歴史的クリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+        "title": "白いクリスマスマーケット：主催者の2026年案内・屋台一覧",
+        "url": "https://www.weisserzauber-jungfernstieg.de/"
       },
       {
-        "title": "ハンブルク市：ユングフェルンシュティークのクリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-jungfernstieg-301080"
+        "title": "サンタ・パウリ：主催者の2026年営業時間・音楽プログラム",
+        "url": "https://spielbudenplatz.eu/erleben/events/santa-pauli-hamburgs-geilster-weihnachtsmarkt"
       },
       {
-        "title": "ハンブルク市：ザンクト・パウリのクリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/santa-pauli-weihnachtsmarkt-307258"
+        "title": "サンタ・パウリ：主催者FAQ・年齢・支払い・アクセシビリティ",
+        "url": "https://spielbudenplatz.eu/santa-pauli-news/santa-pauli-faqs"
       },
       {
-        "title": "ハンブルク市：Winterdeckと11月22日のサンタ・パウリ特別営業時間",
-        "url": "https://www.hamburg.de/freizeit/jahreszeiten/winter/winterdeck-305620"
+        "title": "聖ペトリ教会前：主催者の2026年日程・営業時間",
+        "url": "https://www.weihnachtsmaerkte-hamburg.de/st-petri/"
       },
       {
-        "title": "ハンブルク市：聖ペトリ教会のクリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
-      },
-      {
-        "title": "ハンブルク市：フレートインゼルのクリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114"
-      },
-      {
-        "title": "フレートインゼル主催者：2026年の開催日・営業時間",
+        "title": "フレートインゼル：主催者の2026年日程・営業時間・アクセス",
         "url": "https://www.fleetinsel-weihnachtsmarkt.de/"
       },
       {
-        "title": "ハンブルク市：ハンブルガー・ドーム（冬のドーム2026）",
-        "url": "https://www.hamburg.de/freizeit/dom"
+        "title": "City Management：2026年のメルヒェン船・チケット",
+        "url": "https://citymanagement-hamburg.de/maerchenschiffe/"
+      },
+      {
+        "title": "ハンブルク市：2026年のクリスマスパレード",
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsparade-307962"
+      },
+      {
+        "title": "ハンブルク市：2026年のクリスマスマーケット一覧",
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg"
+      },
+      {
+        "title": "hvv：公共交通の経路・運行情報",
+        "url": "https://www.hvv.de/"
       }
     ],
-    "image": "/assets/img/events/hamburg-christmas-markets-2026-guide-photo-20261202.webp",
-    "image_alt": "北ドイツの歴史ある建物を背景にしたきらびやかな夜のクリスマスマーケットのイメージ",
-    "next_review": "2026-11-17",
+    "image": "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp",
+    "image_alt": "ハンブルク市庁舎前のクリスマスマーケットを彩る灯りと歴史ある建物",
+    "next_review": "2026-12-07",
     "source_type": "manual",
-    "image_caption": "AI生成の編集イメージ。北ドイツの歴史ある建物を背景にしたきらびやかな夜のクリスマスマーケットのイメージ。",
-    "image_credit": "J-Connect"
+    "image_caption": "市庁舎と市場の入口を彩る冬の灯り（2024年撮影）。",
+    "image_credit": "Frank Rietsch / Pexels License"
   },
   {
     "id": "N039",

@@ -487,7 +487,7 @@
       "article_slug": "aachen-christmas-market-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/aachen-christmas-market-2026-guide/",
       "official_sources": [
-        "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+        "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
         "https://www.aachen-tourismus.de/service/faq/"
       ],
       "venues": [
@@ -509,7 +509,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-1",
@@ -549,7 +549,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-2",
@@ -589,7 +589,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-3",
@@ -658,7 +658,8 @@
       "name_en": "Aachen",
       "article_path": "content/events/aachen-christmas-market-2026-guide.md",
       "article_path_en": "content/english/events/aachen-christmas-market-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/aachen-christmas-market-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/aachen-christmas-market-2026-guide/",
+      "event_information_verified_on": "2026-12-06"
     },
     {
       "city": "neuss",
@@ -2602,9 +2603,10 @@
       "article_slug": "hamburg-christmas-markets-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/hamburg-christmas-markets-2026-guide/",
       "official_sources": [
-        "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
-        "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
-        "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062",
+        "https://www.hamburger-weihnachtsmarkt.com/",
+        "https://www.weisserzauber-jungfernstieg.de/",
+        "https://spielbudenplatz.eu/erleben/events/santa-pauli-hamburgs-geilster-weihnachtsmarkt",
+        "https://www.weihnachtsmaerkte-hamburg.de/st-petri/",
         "https://www.fleetinsel-weihnachtsmarkt.de/"
       ],
       "venues": [
@@ -2626,9 +2628,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
+            "https://www.hamburger-weihnachtsmarkt.com/"
           ],
           "id": "hamburg-1",
           "name_en": "Town Hall market",
@@ -2647,7 +2647,8 @@
             "movement_m": 71.2,
             "changed": true,
             "explanation": "Moved baseline on town-hall side outside public square to actual Rathausmarkt pedestrian square centroid."
-          }
+          },
+          "event_information_checked_on": "2026-12-06"
         },
         {
           "number": 2,
@@ -2667,9 +2668,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
+            "https://www.weisserzauber-jungfernstieg.de/"
           ],
           "id": "hamburg-2",
           "name_en": "White Magic · Jungfernstieg",
@@ -2688,7 +2687,8 @@
             "movement_m": 0.0,
             "changed": false,
             "explanation": "Baseline is within0.1m of Jungfernstieg promenade polygon edge. It is not in open water; retained shoreline market-area locator."
-          }
+          },
+          "event_information_checked_on": "2026-12-06"
         },
         {
           "number": 3,
@@ -2708,9 +2708,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
+            "https://spielbudenplatz.eu/erleben/events/santa-pauli-hamburgs-geilster-weihnachtsmarkt"
           ],
           "id": "hamburg-3",
           "name_en": "Santa Pauli",
@@ -2729,7 +2727,8 @@
             "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside Spielbudenplatz festival-grounds polygon."
-          }
+          },
+          "event_information_checked_on": "2026-12-06"
         },
         {
           "number": 4,
@@ -2749,9 +2748,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
+            "https://www.weihnachtsmaerkte-hamburg.de/st-petri/"
           ],
           "venue_address": "Bei der Petrikirche 2, Hamburg",
           "id": "hamburg-4",
@@ -2771,7 +2768,8 @@
             "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside St.Petri church footprint; retained landmark-centre locator for official Bei der Petrikirche market surrounding church. Not an entrance."
-          }
+          },
+          "event_information_checked_on": "2026-12-06"
         },
         {
           "number": 5,
@@ -2791,9 +2789,6 @@
           "season_end": "2026-12-22",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
-            "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062",
             "https://www.fleetinsel-weihnachtsmarkt.de/"
           ],
           "venue_address": "Michaelisbrücke / Heiligengeistbrücke, 20459 Hamburg",
@@ -2821,7 +2816,8 @@
             "municipal": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114",
             "municipal_dates": "2026-11-23/2026-12-23",
             "resolution": "Use operator RSW Veranstaltungs GmbH current website; mention differing municipal listing in article update note."
-          }
+          },
+          "event_information_checked_on": "2026-12-06"
         }
       ],
       "landmarks": [
@@ -2871,7 +2867,8 @@
       "name_en": "Hamburg",
       "article_path": "content/events/hamburg-christmas-markets-2026-guide.md",
       "article_path_en": "content/english/events/hamburg-christmas-markets-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/hamburg-christmas-markets-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/hamburg-christmas-markets-2026-guide/",
+      "event_information_checked_on": "2026-12-06"
     },
     {
       "id": "cologne",

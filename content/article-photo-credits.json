@@ -679,19 +679,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Aachen_(Markt).jpg",
-      "author": "Amel",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
-      "files": [
-        "/assets/img/events/aachen-christmas-market-2026-guide.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-768w.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Advent_wreath_01.jpg",
       "author": "Eugenio Hansen, OFS",
       "license": "CC BY-SA 3.0",
@@ -1742,10 +1729,14 @@
       "author": "Frank Rietsch",
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
-      "modifications": "縮小・WebP変換",
+      "modifications": "縮小・WebP変換。OG画像のみ横長トリミング・JPEG変換。",
       "files": [
         "/assets/images/events/christmas-market-hamburg-square.webp",
-        "/assets/images/events/christmas-market-hamburg-square-480w.webp"
+        "/assets/images/events/christmas-market-hamburg-square-480w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-768w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-480w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-og.jpg"
       ]
     },
     {
@@ -2034,6 +2025,124 @@
         "/assets/images/events/duesseldorf-ice-real-20261206.webp",
         "/assets/images/events/duesseldorf-ice-real-20261206-768w.webp",
         "/assets/images/events/duesseldorf-ice-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_2026.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_Katschhof_I.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-real-20261206.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_-_Innenansicht.jpg",
+      "author": "Hermann.Kl2019",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-cathedral-interior-real-20261206.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-768w.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Charlemagne.png",
+      "author": "Florian B. Gutsch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-768w.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_jarmark_1.jpg",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206.webp",
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_Weihnachtsmarkt.jpg",
+      "author": "Soluvo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206.webp",
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Pauli_2024-12-23_45.jpg",
+      "author": "C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-santa-pauli-real-20261206.webp",
+        "/assets/images/events/hamburg-santa-pauli-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-santa-pauli-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Hamburg, Christmas market on the Fleethof, image 1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg,_Christmas_market_on_the_Fleethof,_image_1.jpg",
+      "author": "Dguendel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-fleetinsel-real-20261206.webp",
+        "/assets/images/events/hamburg-fleetinsel-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-fleetinsel-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/people-walking-on-street-during-night-time-10549018/",
+      "author": "Niklas Jeromin",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp",
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206-480w.webp"
       ]
     }
   ]

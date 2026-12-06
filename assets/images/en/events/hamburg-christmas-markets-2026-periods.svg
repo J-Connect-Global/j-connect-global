@@ -1,1 +1,48 @@
-<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d"><title id="t">Hamburg Christmas markets and Winter DOM in 2026</title><desc id="d">Santa Pauli opens on 9 November, Jungfernstieg on 18 November and the Rathausmarkt on 23 November. All three end on 23 December. The Winter DOM runs 6 November–6 December.</desc><rect width="1200" height="675" rx="28" fill="#f7f1ea"/><g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif"><text x="60" y="88" font-size="38" font-weight="700" fill="#153452">Hamburg market dates in 2026</text><text x="60" y="134" font-size="22" fill="#405a71">All three Christmas markets end on 23 December</text><rect x="60" y="170" width="1080" height="440" rx="16" fill="white"/><line x1="468" y1="190" x2="468" y2="566" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/><text x="468" y="594" font-size="18" fill="#405a71" text-anchor="middle">11/9</text><line x1="591" y1="190" x2="591" y2="566" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/><text x="591" y="594" font-size="18" fill="#405a71" text-anchor="middle">11/18</text><line x1="659" y1="190" x2="659" y2="566" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/><text x="659" y="594" font-size="18" fill="#405a71" text-anchor="middle">11/23</text><line x1="837" y1="190" x2="837" y2="566" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/><text x="837" y="594" font-size="18" fill="#405a71" text-anchor="middle">12/6</text><line x1="1069" y1="190" x2="1069" y2="566" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/><text x="1069" y="594" font-size="18" fill="#405a71" text-anchor="middle">12/23</text><text x="84" y="235" font-size="24" font-weight="700" fill="#153452">Rathausmarkt</text><text x="84" y="259" font-size="16" fill="#405a71">Historic Christmas market</text><rect x="659" y="214" width="423" height="34" rx="8" fill="#b5473a"/><text x="84" y="329" font-size="24" font-weight="700" fill="#153452">Jungfern-</text><text x="84" y="353" font-size="16" fill="#405a71">stieg</text><rect x="591" y="308" width="492" height="34" rx="8" fill="#2b5c8a"/><rect x="646" y="304" width="14" height="42" fill="white"/><text x="1093" y="362" font-size="15" fill="#7a3b2e" text-anchor="end">Closed 22 Nov</text><text x="84" y="423" font-size="24" font-weight="700" fill="#153452">Santa Pauli</text><text x="84" y="447" font-size="16" fill="#405a71">Spielbudenplatz</text><rect x="468" y="402" width="614" height="34" rx="8" fill="#4a2f4f"/><text x="84" y="517" font-size="24" font-weight="700" fill="#153452">Winter DOM</text><text x="84" y="541" font-size="16" fill="#405a71">Travelling funfair</text><rect x="427" y="496" width="423" height="34" rx="8" fill="#2f6a40"/><text x="60" y="645" font-size="18" fill="#405a71">Source: City of Hamburg (accessed 1 November 2026).</text></g></svg>
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="t d">
+  <title id="t">Dates of five Hamburg Christmas markets in 2026</title>
+  <desc id="d">Rathausmarkt runs 23 November–23 December, Jungfernstieg 18 November–23 December, Santa Pauli 9 November–23 December, St. Petri 18 November–23 December, and Fleetinsel 19 November–22 December. Jungfernstieg, St. Petri and Fleetinsel are closed on 22 November.</desc>
+  <rect width="1200" height="700" rx="28" fill="#f7f1ea"/>
+  <g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif">
+    <text x="60" y="78" font-size="36" font-weight="700" fill="#153452">Hamburg: five market dates in 2026</text>
+    <text x="60" y="124" font-size="22" fill="#405a71">Fleetinsel ends on 22 December; the other four markets end on 23 December.</text>
+    <rect x="60" y="174" width="1080" height="425" rx="16" fill="white"/>
+    <line x1="467.22" y1="194" x2="467.22" y2="553" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="467.22" y="579" font-size="18" fill="#405a71" text-anchor="middle">9 Nov</text>
+    <line x1="669.44" y1="194" x2="669.44" y2="553" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="669.44" y="579" font-size="18" fill="#405a71" text-anchor="middle">23 Nov</text>
+    <line x1="857.22" y1="194" x2="857.22" y2="553" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="857.22" y="579" font-size="18" fill="#405a71" text-anchor="middle">6 Dec</text>
+    <line x1="1102.78" y1="194" x2="1102.78" y2="553" stroke="#d9cfc3" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="1102.78" y="579" font-size="18" fill="#405a71" text-anchor="middle">23 Dec</text>
+    <g data-venue="hamburg-1" data-start="2026-11-23" data-end="2026-12-23">
+      <text x="84" y="226" font-size="22" font-weight="700" fill="#153452">① Town Hall market</text>
+      <text x="84" y="250" font-size="17" fill="#405a71">Rathausmarkt · 23 Nov–23 Dec</text>
+      <rect x="662.22" y="215" width="447.78" height="33" rx="8" fill="#b5473a"/>
+    </g>
+    <g data-venue="hamburg-2" data-start="2026-11-18" data-end="2026-12-23">
+      <text x="84" y="298" font-size="22" font-weight="700" fill="#153452">② White Magic · Jungfernstieg</text>
+      <text x="84" y="322" font-size="17" fill="#405a71">Jungfernstieg · 18 Nov–23 Dec</text>
+      <rect x="590.00" y="287" width="520.00" height="33" rx="8" fill="#2b5c8a"/>
+      <rect x="647.78" y="286" width="14.44" height="35" fill="white"/>
+    </g>
+    <g data-venue="hamburg-3" data-start="2026-11-09" data-end="2026-12-23">
+      <text x="84" y="370" font-size="22" font-weight="700" fill="#153452">③ Santa Pauli</text>
+      <text x="84" y="394" font-size="17" fill="#405a71">Spielbudenplatz · 9 Nov–23 Dec</text>
+      <rect x="460.00" y="359" width="650.00" height="33" rx="8" fill="#644270"/>
+    </g>
+    <g data-venue="hamburg-4" data-start="2026-11-18" data-end="2026-12-23">
+      <text x="84" y="442" font-size="22" font-weight="700" fill="#153452">④ St. Petri church</text>
+      <text x="84" y="466" font-size="17" fill="#405a71">St. Petri · 18 Nov–23 Dec</text>
+      <rect x="590.00" y="431" width="520.00" height="33" rx="8" fill="#2e7165"/>
+      <rect x="647.78" y="430" width="14.44" height="35" fill="white"/>
+    </g>
+    <g data-venue="hamburg-5" data-start="2026-11-19" data-end="2026-12-22">
+      <text x="84" y="514" font-size="22" font-weight="700" fill="#153452">⑤ Fleetinsel</text>
+      <text x="84" y="538" font-size="17" fill="#405a71">Fleetinsel · 19 Nov–22 Dec</text>
+      <rect x="604.44" y="503" width="491.11" height="33" rx="8" fill="#9c651e"/>
+      <rect x="647.78" y="502" width="14.44" height="35" fill="white"/>
+    </g>
+    <text x="60" y="637" font-size="18" fill="#405a71">On 22 Nov, ②④⑤ are closed and ③ opens at 17:00. See the guide for hours and exceptions.</text>
+    <text x="60" y="674" font-size="17" fill="#405a71">Checked against organisers and City of Hamburg sources on 6 December 2026.</text>
+  </g>
+</svg>

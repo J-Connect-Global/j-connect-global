@@ -1,0 +1,210 @@
+{
+  "city": "aachen",
+  "language": "ja",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 6.0774795,
+    "south": 50.7729865,
+    "east": 6.0902749,
+    "north": 50.7778823
+  },
+  "uniform_scale_px_per_mercator_m": 0.968844344127531,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "Overpass out geom",
+    "urls": [
+      "https://lz4.overpass-api.de/api/interpreter"
+    ],
+    "query": "[out:json][timeout:85][maxsize:268435456];(way[\"highway\"](50.7729865,6.0774795,50.7778823,6.0902749);way[\"building\"](50.7729865,6.0774795,50.7778823,6.0902749);relation[\"building\"](50.7729865,6.0774795,50.7778823,6.0902749);way[\"natural\"=\"water\"](50.7729865,6.0774795,50.7778823,6.0902749);relation[\"natural\"=\"water\"](50.7729865,6.0774795,50.7778823,6.0902749);way[\"waterway\"~\"^(river|canal|stream)$\"](50.7729865,6.0774795,50.7778823,6.0902749);way[\"leisure\"=\"park\"](50.7729865,6.0774795,50.7778823,6.0902749);relation[\"leisure\"=\"park\"](50.7729865,6.0774795,50.7778823,6.0902749);way[\"natural\"=\"wood\"](50.7729865,6.0774795,50.7778823,6.0902749);way[\"landuse\"~\"^(grass|forest|recreation_ground)$\"](50.7729865,6.0774795,50.7778823,6.0902749);way[\"railway\"~\"^(rail|tram)$\"](50.7729865,6.0774795,50.7778823,6.0902749);node[\"place\"=\"square\"](50.7729865,6.0774795,50.7778823,6.0902749);node[\"historic\"](50.7729865,6.0774795,50.7778823,6.0902749););out geom;",
+    "retrieved_at": "2026-12-05T21:56:30.085358+00:00",
+    "element_count": 1907,
+    "derived_feature_count": 1871,
+    "derived_sha256": "6d2d73384b9ce8ab0ef4bdc84a4e4e39482da96f5b6218bfc105c89a4a6f99c7"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "aachen-1",
+      "lat": 50.7763889,
+      "lon": 6.0836944,
+      "x": 700.2847898462331,
+      "y": 409.71626338504984
+    },
+    {
+      "number": 2,
+      "id": "aachen-2",
+      "lat": 50.77543,
+      "lon": 6.08386,
+      "x": 718.1449583443867,
+      "y": 573.2613595786781
+    },
+    {
+      "number": 3,
+      "id": "aachen-3",
+      "lat": 50.77448,
+      "lon": 6.08406,
+      "x": 739.7152101536541,
+      "y": 735.2852106455844
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 2,
+      "x": 396.36321241386656,
+      "y": 613.5431055091983,
+      "w": 234,
+      "h": 75,
+      "cost": 39.430093283047256,
+      "title_text": "カッチュホーフ",
+      "place_text": "Katschhof",
+      "title_lines": [
+        "カッチュホーフ"
+      ],
+      "place_lines": [
+        "Katschhof"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "カッチュホーフ",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 152.02000427246094,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 176,
+          "baseline_y": 641.5431055091983
+        },
+        {
+          "kind": "place",
+          "text": "Katschhof",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 70.27999877929688,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 669.5431055091983
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "x": 456.28478984623314,
+      "y": 197.21626338504984,
+      "w": 234,
+      "h": 75,
+      "cost": 38.92081191342236,
+      "title_text": "市庁舎前広場",
+      "place_text": "Markt",
+      "title_lines": [
+        "市庁舎前広場"
+      ],
+      "place_lines": [
+        "Markt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "市庁舎前広場",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 132,
+          "ascent": 19,
+          "descent": 5,
+          "max_width": 176,
+          "baseline_y": 225.21626338504984
+        },
+        {
+          "kind": "place",
+          "text": "Markt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 41.63999938964844,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 176,
+          "baseline_y": 253.21626338504984
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 470.8407870499233,
+      "y": 757.837380258818,
+      "w": 234,
+      "h": 75,
+      "cost": 29.39687317342549,
+      "title_text": "ミュンスター広場",
+      "place_text": "Münsterplatz",
+      "title_lines": [
+        "ミュンスター広場"
+      ],
+      "place_lines": [
+        "Münsterplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "ミュンスター広場",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 174.89999389648438,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 176,
+          "baseline_y": 785.837380258818
+        },
+        {
+          "kind": "place",
+          "text": "Münsterplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 93.37999725341797,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 176,
+          "baseline_y": 813.837380258818
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/aachen-christmas-map-2026-ja.webp",
+    "sha256": "02b0f45c51f8b0ad998f73d485c80e5439031f44c3968382d41688521a7e8d71",
+    "bytes": 329180,
+    "width": 1440,
+    "height": 1100
+  }
+}

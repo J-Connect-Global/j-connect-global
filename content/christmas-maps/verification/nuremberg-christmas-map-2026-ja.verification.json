@@ -1,0 +1,316 @@
+{
+  "city": "nuremberg",
+  "language": "ja",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 11.0720265,
+    "south": 49.451647,
+    "east": 11.0844735,
+    "north": 49.4565429
+  },
+  "uniform_scale_px_per_mercator_m": 0.9959423798796391,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "Overpass out geom",
+    "urls": [
+      "https://lz4.overpass-api.de/api/interpreter",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=11.0753,49.4543,11.0794,49.4562",
+      "https://api.openstreetmap.org/api/0.6/relation/6317767/full.json"
+    ],
+    "query": "[out:json][timeout:85][maxsize:268435456];(way[\"highway\"](49.451647,11.0720265,49.4565429,11.0844735);way[\"building\"](49.451647,11.0720265,49.4565429,11.0844735);relation[\"building\"](49.451647,11.0720265,49.4565429,11.0844735);way[\"natural\"=\"water\"](49.451647,11.0720265,49.4565429,11.0844735);relation[\"natural\"=\"water\"](49.451647,11.0720265,49.4565429,11.0844735);way[\"waterway\"~\"^(river|canal|stream)$\"](49.451647,11.0720265,49.4565429,11.0844735);way[\"leisure\"=\"park\"](49.451647,11.0720265,49.4565429,11.0844735);relation[\"leisure\"=\"park\"](49.451647,11.0720265,49.4565429,11.0844735);way[\"natural\"=\"wood\"](49.451647,11.0720265,49.4565429,11.0844735);way[\"landuse\"~\"^(grass|forest|recreation_ground)$\"](49.451647,11.0720265,49.4565429,11.0844735);way[\"railway\"~\"^(rail|tram)$\"](49.451647,11.0720265,49.4565429,11.0844735);node[\"place\"=\"square\"](49.451647,11.0720265,49.4565429,11.0844735);node[\"historic\"](49.451647,11.0720265,49.4565429,11.0844735););out geom;",
+    "retrieved_at": "2026-12-05T21:57:39.657236+00:00",
+    "element_count": 1392,
+    "derived_feature_count": 1341,
+    "derived_sha256": "3234ae77311db9dbb4fca43dd4e18217416814e08d39a25fd32be597cbd3e8dd"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "pins": [
+    {
+      "number": 1,
+      "id": "nuremberg-1",
+      "lat": 49.45369,
+      "lon": 11.07735,
+      "x": 620.218981270898,
+      "y": 641.5747147081524
+    },
+    {
+      "number": 2,
+      "id": "nuremberg-2",
+      "lat": 49.45361,
+      "lon": 11.08006,
+      "x": 920.6707154434672,
+      "y": 655.2186603647531
+    },
+    {
+      "number": 3,
+      "id": "nuremberg-3",
+      "lat": 49.45466,
+      "lon": 11.07741,
+      "x": 626.8710491864189,
+      "y": 476.14010168346437
+    },
+    {
+      "number": 4,
+      "id": "nuremberg-4",
+      "lat": 49.4552303,
+      "lon": 11.0770971,
+      "x": 592.1805150080781,
+      "y": 378.87325396501996
+    },
+    {
+      "number": 5,
+      "id": "nuremberg-5",
+      "lat": 49.4530101,
+      "lon": 11.0763508,
+      "x": 509.43987692226284,
+      "y": 757.5304882535286
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 307.7845606085733,
+      "y": 544.0225450949188,
+      "w": 277.55999755859375,
+      "h": 75,
+      "cost": 33.074049201738816,
+      "title_text": "中央広場・メイン会場",
+      "place_text": "Hauptmarkt",
+      "title_lines": [
+        "中央広場・メイン会場"
+      ],
+      "place_lines": [
+        "Hauptmarkt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "中央広場・メイン会場",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 219.55999755859375,
+          "ascent": 19,
+          "descent": 5,
+          "max_width": 219.55999755859375,
+          "baseline_y": 572.0225450949188
+        },
+        {
+          "kind": "place",
+          "text": "Hauptmarkt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 85.5,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 219.55999755859375,
+          "baseline_y": 600.0225450949188
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 279.9188856767008,
+      "y": 413.76567857973356,
+      "w": 276.8999938964844,
+      "h": 75,
+      "cost": 37.79652429116413,
+      "title_text": "姉妹都市のマーケット",
+      "place_text": "Rathausplatz",
+      "title_lines": [
+        "姉妹都市のマーケット"
+      ],
+      "place_lines": [
+        "Rathausplatz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "姉妹都市のマーケット",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 218.89999389648438,
+          "ascent": 19,
+          "descent": 3,
+          "max_width": 218.89999389648438,
+          "baseline_y": 441.76567857973356
+        },
+        {
+          "kind": "place",
+          "text": "Rathausplatz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 91.27999877929688,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 218.89999389648438,
+          "baseline_y": 469.76567857973356
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 627.054938111809,
+      "y": 281.32108435178634,
+      "w": 260.6699981689453,
+      "h": 75,
+      "cost": 31.6413256148117,
+      "title_text": "地域産品マーケット",
+      "place_text": "Original Regional · St. Sebald",
+      "title_lines": [
+        "地域産品マーケット"
+      ],
+      "place_lines": [
+        "Original Regional · St. Sebald"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "地域産品マーケット",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 196.89999389648438,
+          "ascent": 20,
+          "descent": 4,
+          "max_width": 202.6699981689453,
+          "baseline_y": 309.32108435178634
+        },
+        {
+          "kind": "place",
+          "text": "Original Regional · St. Sebald",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 202.6699981689453,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 202.6699981689453,
+          "baseline_y": 337.32108435178634
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 519.4398769222628,
+      "y": 830.0304882535286,
+      "w": 299.8000030517578,
+      "h": 75,
+      "cost": 34.934847070087834,
+      "title_text": "ホットワインの大鍋",
+      "place_text": "Feuerzangenbowle · Fleischbrücke",
+      "title_lines": [
+        "ホットワインの大鍋"
+      ],
+      "place_lines": [
+        "Feuerzangenbowle · Fleischbrücke"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "ホットワインの大鍋",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 197.33999633789062,
+          "ascent": 18,
+          "descent": 2,
+          "max_width": 241.8000030517578,
+          "baseline_y": 858.0304882535286
+        },
+        {
+          "kind": "place",
+          "text": "Feuerzangenbowle · Fleischbrücke",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 241.8000030517578,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 241.8000030517578,
+          "baseline_y": 886.0304882535286
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 955.545138547198,
+      "y": 677.7708299779868,
+      "w": 277.1199951171875,
+      "h": 75,
+      "cost": 33.036626153433694,
+      "title_text": "子どものクリスマス市",
+      "place_text": "Hans-Sachs-Platz",
+      "title_lines": [
+        "子どものクリスマス市"
+      ],
+      "place_lines": [
+        "Hans-Sachs-Platz"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "子どものクリスマス市",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 219.1199951171875,
+          "ascent": 19,
+          "descent": 3,
+          "max_width": 219.1199951171875,
+          "baseline_y": 705.7708299779868
+        },
+        {
+          "kind": "place",
+          "text": "Hans-Sachs-Platz",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 119.77999877929688,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 219.1199951171875,
+          "baseline_y": 733.7708299779868
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-ja.webp",
+    "sha256": "4230f1693fb0e50a729b782e7083ca1032abd1ac5727a16150bc8dbb904be4af",
+    "bytes": 299384,
+    "width": 1440,
+    "height": 1100
+  }
+}

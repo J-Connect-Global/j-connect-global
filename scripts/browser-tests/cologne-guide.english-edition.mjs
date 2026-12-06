@@ -116,6 +116,8 @@ for (const edition of ['ja', 'en']) {
       ? ['ケルン大聖堂前', 'アルター・マルクト', 'ホイマルクト', 'チョコレート博物館前', '天使の市場', 'ニコラウス村', 'シュタットガルテン', 'メディアパーク']
       : [/Cathedral/i, /Alter Markt/i, /Heumarkt/i, /Chocolate Museum/i, /Angels?[’']? Market/i, /Nicholas|Nikolausdorf/i, /Stadtgarten/i, /MediaPark/i];
     const numberedHeadings = article.locator('h3.venue-heading');
+    const germanVenueNames = ['Kölner Dom', 'Alter Markt', 'Heumarkt', 'Schokoladenmuseum', 'Markt der Engel', 'Nikolausdorf', 'Stadtgarten', 'MediaPark'];
+    const venueMapQueries = ['Roncalliplatz Köln', 'Alter Markt Köln', 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Neumarkt Köln', 'Rudolfplatz Köln', 'Stadtgarten Köln', 'MediaPark Köln'];
     await expect(numberedHeadings).toHaveCount(8);
     await expect(article.locator('h3').filter({ hasText: /^[①-⑧]/ })).toHaveCount(8);
     for (const [index, venue] of venues.entries()) {
@@ -133,6 +135,37 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('img')).toHaveAttribute('src', `/assets/images/events/cologne-${venue}-real-20261205.webp`);
       // Credits belong to the photo they license and stay visible in both editions.
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
+    }
+    // Include HEAVENUE and all three activity headings, as well as venues ①–⑧.
+    const mappedHeadings = article.locator('h2.article-heading-with-map, h3.article-heading-with-map');
+    const germanHeadingNames = [...germanVenueNames, 'HEAVENUE', 'Heumarkt', 'Schokoladenmuseum', 'Schokoladenmuseum'];
+    const headingMapQueries = [...venueMapQueries, 'Friesenplatz Köln', 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Schokoladenmuseum Köln'];
+    await expect(mappedHeadings).toHaveCount(12);
+    await expect(article.locator('a.article-heading-map')).toHaveCount(12);
+    for (const [index, germanName] of germanHeadingNames.entries()) {
+      const heading = mappedHeadings.nth(index);
+      await expect(heading).toHaveJSProperty('tagName', index === 8 ? 'H2' : 'H3');
+      const label = heading.locator('.article-heading-label');
+      await expect(label).toHaveCount(1);
+      await expect(label).toContainText(germanName);
+      const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
+      await expect(mapLink).toBeVisible();
+      await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
+      const destination = new URL(await mapLink.getAttribute('href'));
+      expect(destination.origin).toBe('https://www.google.com');
+      expect(destination.pathname).toBe('/maps/search/');
+      expect(destination.searchParams.get('api')).toBe('1');
+      expect(destination.searchParams.get('query')).toBe(headingMapQueries[index]);
+      expect(await heading.evaluate(node => {
+        const text = node.querySelector('.article-heading-label').getBoundingClientRect();
+        const link = node.querySelector('.article-heading-map').getBoundingClientRect();
+        const heading = node.getBoundingClientRect();
+        const padding = Number.parseFloat(getComputedStyle(node).paddingRight);
+        return link.width >= 44 && link.height >= 44
+          && link.left >= text.right
+          && Math.abs(heading.right - padding - link.right) <= 2
+          && Math.min(text.bottom, link.bottom) > Math.max(text.top, link.top);
+      }), 'Map control should remain on the right of the heading without overlap').toBe(true);
     }
     const timetableLabels = await article.locator('table').first().locator('tbody tr td:first-child').allTextContents();
     expect(timetableLabels.slice(0, 8).map(label => label.trim()[0])).toEqual(['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧']);
@@ -180,6 +213,15 @@ for (const edition of ['ja', 'en']) {
       return text;
     });
     expect((foodSectionText.match(/\bAI\b/g) || []).length, 'Disclose AI food illustrations once for the food section').toBe(1);
+    const stallPhrases = ['Kann ich mit Karte zahlen?', 'Wie viel Pfand kostet der Becher?', 'Wo ist die Toilette?'];
+    for (const phrase of stallPhrases) {
+      expect(foodSectionText).toContain(phrase);
+      await expect(article.locator('p').filter({ hasText: phrase })).toHaveCount(1);
+    }
+    const phraseParagraph = article.locator('p').filter({ hasText: stallPhrases[0] });
+    await expect(phraseParagraph.locator('xpath=following-sibling::*[1]')).toHaveText(edition === 'ja'
+      ? 'スケートリンク・観覧車・体験'
+      : 'Ice skating, Ferris wheel and experiences');
     for (const activity of ['skating', 'ferris-wheel', 'chocolate-museum']) {
       const activityImage = article.locator(`img[src="/assets/images/events/cologne-${activity}-real-20261205.webp"]`);
       await expect(activityImage).toHaveCount(1);
@@ -196,20 +238,21 @@ for (const edition of ['ja', 'en']) {
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);
     }
-    const map = article.locator('img[src="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp"]');
+    const mapAsset = `/assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-${edition}.webp`;
+    const map = article.locator(`img[src="${mapAsset}"]`);
     await expect(map).toHaveCount(1);
     // With a width-descriptor srcset, naturalWidth is density-corrected to
     // the selected layout slot. Decode the actual original separately without srcset.
     await expect(map).toHaveAttribute('width', '1440');
-    await expect(map).toHaveAttribute('height', '960');
+    await expect(map).toHaveAttribute('height', '1100');
     const originalDimensions = await map.evaluate(async node => {
       const original = new Image();
       original.src = node.src;
       await original.decode();
       return { width: original.naturalWidth, height: original.naturalHeight };
     });
-    expect(originalDimensions).toEqual({ width: 1440, height: 960 });
-    await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp');
+    expect(originalDimensions).toEqual({ width: 1440, height: 1100 });
+    await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', mapAsset);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     const relatedGuide = article.locator(`a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
     await expect(relatedGuide).toBeVisible();

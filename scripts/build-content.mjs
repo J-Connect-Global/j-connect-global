@@ -662,21 +662,35 @@ function markdownToHtml(markdown, context) {
 
     const heading = trimmed.match(/^(#{1,3})\s+(.+)$/);
     if (heading) {
-      const headingText = stripInlineMarkdown(heading[2]).trim();
+      const headingParts = splitHeadingMapLink(heading[2]);
+      const headingText = stripInlineMarkdown(headingParts.markdown).trim();
       context.headingText = headingText;
       if (heading[1].length === 1 && headingText === context.item.title) {
         index += 1;
         continue;
       }
       const level = Math.min(heading[1].length + (heading[1].length === 1 ? 1 : 0), 3);
-      const headingId = createUniqueHeadingId(headingText, headingIdCounts);
+      // Adding the German place name and map control must not break saved links
+      // to the existing Cologne venue and activity headings.
+      const anchorText = headingParts.mapHref && context.item.slug === 'cologne-christmas-markets-2026-guide'
+        ? headingText.replace(/（[A-Za-zÀ-ž][^）]*）/gu, '')
+        : headingText;
+      const headingId = createUniqueHeadingId(anchorText, headingIdCounts);
       context.headingId = headingId;
       let classAttribute = context.item.slug === 'berlin-weekend-trip' && /^公式情報/.test(headingText)
         ? ' class="official-source-section"'
         : '';
       if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
       if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^[①-⑧]\s/.test(headingText)) classAttribute = ' class="venue-heading"';
-      html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${renderInline(heading[2], context)}</h${level}>`);
+      let headingContent = renderInline(headingParts.markdown, context);
+      if (headingParts.mapHref) {
+        classAttribute = classAttribute
+          ? classAttribute.replace(/"$/, ' article-heading-with-map"')
+          : ' class="article-heading-with-map"';
+        const labelId = `${headingId}-label`;
+        headingContent = `<span class="article-heading-label" id="${escapeAttribute(labelId)}">${headingContent}</span>${renderHeadingMapLink(headingParts.mapHref, labelId)}`;
+      }
+      html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${headingContent}</h${level}>`);
       index += 1;
       continue;
     }
@@ -1405,6 +1419,20 @@ function stripInlineMarkdown(value) {
     .replace(/[*_`]/g, '');
 }
 
+// Keep the map destination in the article source alongside its heading. Only
+// this explicit Google Maps suffix becomes an icon; ordinary heading links stay intact.
+function splitHeadingMapLink(value) {
+  const markdown = String(value || '');
+  const match = markdown.match(/\s+\[Google マップ\]\((https:\/\/www\.google\.com\/maps\/search\/\?[^\s)]+)\)\s*$/u);
+  return match
+    ? { markdown: markdown.slice(0, match.index), mapHref: match[1] }
+    : { markdown, mapHref: '' };
+}
+
+function renderHeadingMapLink(href, labelId) {
+  return `<a class="article-heading-map" href="${escapeAttribute(href)}" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="${escapeAttribute(labelId)}" title="Google マップで開く"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></a>`;
+}
+
 function renderArticleFreshness(item) {
   const publishedAt = firstNonEmpty(item.published_at);
   const updatedAt = firstNonEmpty(item.source_updated_at);
@@ -1776,7 +1804,7 @@ function extractArticleToc(markdown, title) {
   for (const line of source.split('\n')) {
     const match = line.trim().match(/^(#{1,3})\s+(.+)$/);
     if (!match) continue;
-    const text = stripInlineMarkdown(match[2]).trim();
+    const text = stripInlineMarkdown(splitHeadingMapLink(match[2]).markdown).trim();
     if (!text || (match[1].length === 1 && text === title)) continue;
     const id = createUniqueHeadingId(text, counts);
     if (match[1].length === 2 && text !== '関連記事') toc.push({ id, text });
@@ -2905,7 +2933,7 @@ function extractSearchHeadings(markdown) {
   for (const line of stripFrontMatter(markdown).replace(/\r\n/g, '\n').split('\n')) {
     const match = line.trim().match(/^#{2,3}\s+(.+)$/);
     if (!match) continue;
-    const text = stripInlineMarkdown(match[1]).trim();
+    const text = stripInlineMarkdown(splitHeadingMapLink(match[1]).markdown).trim();
     if (text && text !== '関連記事' && !headings.includes(text)) headings.push(text);
   }
   return headings.slice(0, 40);

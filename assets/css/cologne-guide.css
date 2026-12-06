@@ -102,6 +102,48 @@
     scroll-margin-top:110px;
   }
 
+  .article-body .article-heading-with-map{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+
+  .article-heading-label{
+    flex:1 1 auto;
+    min-width:0;
+    overflow-wrap:anywhere;
+  }
+
+  .article-body a.article-heading-map{
+    display:inline-flex;
+    flex:0 0 44px;
+    align-items:center;
+    justify-content:center;
+    width:44px;
+    height:44px;
+    margin-inline-start:auto;
+    border:1px solid var(--jc-blue);
+    border-radius:50%;
+    background:var(--jc-bg, #fff);
+    color:var(--jc-blue);
+    text-decoration:none;
+  }
+
+  .article-heading-map svg{
+    width:24px;
+    height:24px;
+    flex:none;
+  }
+
+  .article-body a.article-heading-map:hover{
+    background:var(--jc-soft-2);
+  }
+
+  .article-body a.article-heading-map:focus-visible{
+    outline:3px solid var(--jc-blue);
+    outline-offset:3px;
+  }
+
 /* Food illustrations keep real text beside each image, including on narrow screens. */
 .jc-info-table.article-illustrated-table{
   min-width:0;

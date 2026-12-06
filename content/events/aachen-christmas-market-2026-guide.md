@@ -26,7 +26,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-11-30"
+updated_at: "2026-12-05"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/aachen-christmas-market-2026-guide/"
 official_url: "https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/"
@@ -39,6 +39,22 @@ image_credit: "Wikimedia Commons / Amel / CC BY-SA 3.0"
 # アーヘン・クリスマスマーケット2026｜カール大帝の都で、プリンテンの香りに包まれる
 
 ドイツ最西端の街アーヘンでは、2026年11月20日から12月23日まで、大聖堂と市庁舎のまわりにクリスマスマーケットが開かれます。NRW州に住む人の日帰りの行き先として、またオランダやベルギーとの国境に近い街の冬を知りたい人に向けて、この市が立つ場所の歴史と、名物の焼き菓子プリンテンの楽しみ方を紹介します。2026年の営業時間、特別日、車で行く場合のP+Rも確認しました。
+
+## 会場マップと番号一覧
+
+市庁舎の北側がマルクト広場、南側がカッチュホーフです。大聖堂を挟んで南のミュンスター広場へと会場が続きます。市庁舎と大聖堂のイラストを目印に、広場の位置を確認してください。
+
+![アーヘンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/aachen-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | 市庁舎前広場 | Markt | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.7763889,6.0836944) |
+| 2 | カッチュホーフ | Katschhof | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.77543,6.08386) |
+| 3 | ミュンスター広場 | Münsterplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.77448,6.08406) |
+
+会場の位置・2026年の区分は[公式会場案内](https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## 1200年前の宮廷の中庭に、屋台が並ぶ
 

@@ -44,7 +44,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-26"
+updated_at: "2026-12-05"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/munich-christmas-markets-2026-guide/"
 official_url: "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
@@ -59,6 +59,26 @@ image_credit: "J-Connect編集部（AI生成画像）"
 バイエルン州の州都ミュンヘンでは、市庁舎の前のマリエン広場を中心に、街のあちこちでクリスマスマーケットが開かれます。2026年のマリエン広場の市は11月20日（金）に始まり、12月24日（木）まで続きます。南ドイツで冬を過ごす人や、週末旅行でバイエルンのクリスマスを味わいたい人に向けて、市の歴史、名物のツリーや降誕の人形の市、アルプスの風習を伝える行列を紹介し、2026年の日程と営業時間をまとめました。
 
 **中心会場の開催情報**：マリエン広場は11月20日〜12月24日、月〜土曜10:00〜21:00・日曜10:00〜20:00。11月22日は休業、12月24日は14時までです。11月27日・12月12日は一部屋台の延長営業が予定されています。会場ごとに日程・時間が異なるので、本文の比較表と公式案内をご確認ください。
+
+## 会場マップと番号一覧
+
+旧市街の会場に加え、西側のトールウッドと北側のシュヴァービングも同じ縮尺で表示しています。中心街の会場だけを回る場合と、離れた会場へ公共交通で移動する場合を分けて計画してください。
+
+![ミュンヘンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/munich-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | マリエン広場 | Marienplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.13712,11.57557) |
+| 2 | クリッペ市 | Petersplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.13617,11.575908) |
+| 3 | レジデンツの村 | Residenz / Kaiserhof | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.1415961,11.5784129) |
+| 4 | 中世風マーケット | Wittelsbacherplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.14342,11.57612) |
+| 5 | トールウッド冬祭り | Theresienwiese | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.13485,11.55114) |
+| 6 | ピンク・クリスマス | Stephansplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.13098,11.56665) |
+| 7 | シュヴァービングの市 | Münchner Freiheit | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.1628785,11.5870169) |
+
+会場の位置・2026年の区分は[公式会場案内](https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## 14世紀にさかのぼる、市庁舎前の冬の市
 

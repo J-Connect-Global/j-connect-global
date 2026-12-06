@@ -6,7 +6,7 @@ import { directoryTemplate } from './english-directory-templates.mjs';
 import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
 import { localizeListingScript } from './english-jobs.mjs';
 import { buildEnglishScripts, englishScriptUrl, localizeScript } from './english-ui.mjs';
-import { buildEnglishIllustrations, checkEnglishIllustrations, englishIllustrationUrl } from './english-illustrations.mjs';
+import { buildEnglishIllustrations, checkEnglishIllustrations, englishIllustrationUrl, englishIllustrationSrcset } from './english-illustrations.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const catalogDir = path.join(root, 'content/english');
@@ -180,7 +180,7 @@ function render(source, catalog, missing, home) {
       if (['href', 'src', 'poster'].includes(item.name)) {
         item.value = filmAssets.get(item.value) || englishIllustrationUrl(item.value);
       }
-      if (item.name === 'srcset') item.value = item.value.replace(/[^,\s]+\.svg\b/g, englishIllustrationUrl);
+      if (item.name === 'srcset') item.value = englishIllustrationSrcset(item.value);
       if (node.tagName === 'html' && item.name === 'lang') item.value = 'en';
       if (node.tagName === 'meta' && item.name === 'content') {
         if (attr('property')?.value === 'og:locale') item.value = 'en_GB';

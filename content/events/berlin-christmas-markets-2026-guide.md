@@ -34,7 +34,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-29"
+updated_at: "2026-12-05"
 last_verified: "2026-11-21"
 canonical_url: "/germany/ja/events/berlin-christmas-markets-2026-guide/"
 official_url: "https://www.visitberlin.de/de/weihnachtsmaerkte-berlin"
@@ -49,6 +49,24 @@ image_credit: "J-Connect"
 **開催中：** 主要4会場は11月23日から開幕しました。記念教会前の終了日は主催者によると2027年1月1日で、市・観光案内の1月3日と異なるため主催者の案内を優先してください。
 
 ベルリンでは毎年、街のあちこちで大小さまざまなクリスマスマーケットが開かれます。ベルリン観光局によると、本格的なシーズンは死者の日曜日（2026年は11月22日）の後に始まり、主な市の多くが11月23日（月）に開幕します。ベルリンに住む人や年末に首都を訪れる人に向けて、代表的な五つの市を、それぞれの場所が持つ歴史や雰囲気とともに紹介し、2026年の日程、営業時間、入場料を整理しました。
+
+## 会場マップと番号一覧
+
+西のシャルロッテンブルク宮殿前から、中心部のジャンダルメンマルクト・赤の市庁舎、北東側のルチア市までを同じ縮尺で示しています。市内全体に分散しているため、会場間は公共交通の経路も確認してください。
+
+![ベルリンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/berlin-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | ジャンダルメンマルクト | Gendarmenmarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=52.51361,13.39229) |
+| 2 | シャルロッテンブルク宮殿前 | Schloss Charlottenburg | [地図を開く](https://www.google.com/maps/search/?api=1&query=52.52006,13.29526) |
+| 3 | 赤の市庁舎前 | Rotes Rathaus / Neptunbrunnen | [地図を開く](https://www.google.com/maps/search/?api=1&query=52.5196,13.40684) |
+| 4 | 記念教会前 | Breitscheidplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=52.50488,13.33524) |
+| 5 | ルチア・クリスマス市 | Kulturbrauerei | [地図を開く](https://www.google.com/maps/search/?api=1&query=52.53929,13.41371) |
+
+会場の位置・2026年の区分は[公式会場案内](https://www.berlin.de/events/jahresuebersicht/dezember/)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## 首都の市は、場所の物語を映す
 

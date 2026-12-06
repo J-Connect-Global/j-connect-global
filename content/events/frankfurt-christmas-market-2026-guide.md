@@ -81,7 +81,7 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 ①〜⑥は、中心市街地に広がるフランクフルト・クリスマスマーケットの会場エリアです。六つすべてが別主催の独立イベントではありません。すべてマイン川の北側にあり、③・④の繁華街から⑤を通り、②・①の旧市街、⑥の川辺へ歩けます。
 
-![フランクフルトのクリスマスマーケット、6エリアの位置と番号を示す地図](/assets/images/events/christmas-maps-2026/frankfurt-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+![雪景色のフランクフルトを描いた立体イラストマップ。①〜⑥のクリスマスマーケット6エリア](/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 
 | 番号・主名称 | 現地名 | 最寄り駅の候補 | 地図 |
 | --- | --- | --- | --- |

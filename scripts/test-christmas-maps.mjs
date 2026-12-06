@@ -17,6 +17,7 @@ const expectedCities = ['aachen', 'berlin', 'cologne', 'dresden', 'duesseldorf',
 const approvedIllustrations = {
   aachen: '/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp',
   berlin: '/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp',
+  frankfurt: '/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp',
   cologne: '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp',
   duesseldorf: '/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp'
 };

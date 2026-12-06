@@ -90,6 +90,26 @@
     margin-top:0;
   }
 
+/* Preserve the complete editorial photograph in the eight December city guides.
+   Keep the established hero treatment of the three reference cities unchanged. */
+.article-main--compact .article-hero-frame:has(> img:is(
+  [src*="/neuss-"], [src*="/nuremberg-"], [src*="/frankfurt-"],
+  [src*="/stuttgart-"], [src*="/dresden-"], [src*="/munich-"],
+  [src*="/berlin-"], [src*="/hamburg-"]
+)){
+  aspect-ratio:auto;
+}
+
+.article-main--compact .article-hero-frame > img:is(
+  [src*="/neuss-"], [src*="/nuremberg-"], [src*="/frankfurt-"],
+  [src*="/stuttgart-"], [src*="/dresden-"], [src*="/munich-"],
+  [src*="/berlin-"], [src*="/hamburg-"]
+){
+  min-height:0;
+  height:auto;
+  object-fit:contain;
+}
+
   .article-body h3.venue-heading{
     margin:32px 0 14px;
     padding:12px 15px;
@@ -150,6 +170,13 @@
     outline:3px solid var(--jc-blue);
     outline-offset:3px;
   }
+
+/* Preserve this portrait's full composition without making the treasury section
+   taller than a desktop viewport. The lightbox still opens its original file. */
+.article-main--compact .article-inline-image-zoom[href="/assets/images/events/aachen-charlemagne-bust-real-20261206.webp"]{
+  max-width:390px;
+  margin-inline:auto;
+}
 
 /* Food illustrations keep real text beside each image, including on narrow screens. */
 .jc-info-table.article-illustrated-table{

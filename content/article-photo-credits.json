@@ -679,19 +679,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Aachen_(Markt).jpg",
-      "author": "Amel",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
-      "files": [
-        "/assets/img/events/aachen-christmas-market-2026-guide.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-768w.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Advent_wreath_01.jpg",
       "author": "Eugenio Hansen, OFS",
       "license": "CC BY-SA 3.0",
@@ -2034,6 +2021,59 @@
         "/assets/images/events/duesseldorf-ice-real-20261206.webp",
         "/assets/images/events/duesseldorf-ice-real-20261206-768w.webp",
         "/assets/images/events/duesseldorf-ice-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_2026.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_Katschhof_I.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-real-20261206.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_-_Innenansicht.jpg",
+      "author": "Hermann.Kl2019",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-cathedral-interior-real-20261206.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-768w.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Charlemagne.png",
+      "author": "Florian B. Gutsch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-768w.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-480w.webp"
       ]
     }
   ]

@@ -6,10 +6,20 @@ const slug = 'aachen-christmas-market-2026-guide';
 const venueNames = ['Markt', 'Katschhof', 'Münsterplatz'];
 const japaneseNames = ['市庁舎前広場', 'カッチュホーフ', 'ミュンスター広場'];
 const venueCoordinates = ['50.7763889,6.0836944', '50.77543,6.08386', '50.77448,6.08406'];
-const mapAsset = edition => `/assets/images/events/christmas-maps-2026/aachen-christmas-map-2026-${edition}.webp`;
-const mapDimensions = { width: 1440, height: 1100 };
+const mapAsset = edition => `/assets/images/events/aachen-christmas-market-3d-winter-${edition}-20261206.webp`;
+const mapDimensions = { width: 1440, height: 960 };
 const portraitAsset = '/assets/images/events/aachen-charlemagne-bust-real-20261206.webp';
 const portraitDimensions = { width: 960, height: 1394 };
+const richPhotos = [
+  ['markt-night', '2025', 'ArthurMcGill'],
+  ['katschhof-panorama', '2013', 'Thomas Hummel'],
+  ['muensterplatz-christmas', '2013', 'Thomas Hummel'],
+  ['printen-shop', '2008', 'Amel'],
+  ['rathaus-coronation-hall', '2015', 'HOWI'],
+  ['elisenbrunnen-blue-hour', '2019', 'Sascha Faber']
+].map(([name, year, author]) => ({ path: `/assets/images/events/aachen-${name}-rich-20261206.webp`, year, author }));
+const muensterAsset = richPhotos[2].path;
+const muensterDimensions = { width: 1440, height: 2174 };
 
 async function openGuide(page, edition) {
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
@@ -168,6 +178,28 @@ for (const edition of ['ja', 'en']) {
     await expect(mapFigure.locator('figcaption')).toContainText(/AI/);
     await expect(article.locator(`img[src="${mapAsset(edition === 'ja' ? 'en' : 'ja')}"]`)).toHaveCount(0);
 
+    for (const photo of richPhotos) {
+      const image = article.locator(`img[src="${photo.path}"]`);
+      await expect(image).toHaveCount(1);
+      await expect(image).toHaveAttribute('srcset', /-480w\.webp 480w/);
+      await expect(image).toHaveAttribute('srcset', /-768w\.webp 768w/);
+      const figure = image.locator('xpath=ancestor::figure[1]');
+      await expect(figure.locator('figcaption')).toContainText(photo.year);
+      await expect(figure.locator('.article-photo-credit')).toContainText(photo.author);
+      await expect(figure.locator('.article-photo-credit')).toContainText('CC BY-SA');
+      await expect(figure.locator('.article-photo-credit a')).toHaveCount(2);
+    }
+    const muenster = article.locator(`img[src="${muensterAsset}"]`);
+    const muensterFigure = muenster.locator('xpath=ancestor::figure[1]');
+    const muensterLayout = await muenster.evaluate(image => {
+      const box = image.getBoundingClientRect();
+      const style = getComputedStyle(image);
+      return { ratio: box.width / box.height, fit: style.objectFit, position: style.objectPosition };
+    });
+    expect(muensterLayout.ratio, 'The article focuses on the Christmas stalls without an excessively tall image').toBeCloseTo(4 / 3, 2);
+    expect(muensterLayout.fit).toBe('cover');
+    expect(muensterLayout.position).toBe('50% 100%');
+
     const foodTable = article.locator('table.article-illustrated-table');
     await expect(foodTable).toHaveCount(1);
     await expect(foodTable.locator('thead th')).toHaveCount(4);
@@ -224,6 +256,7 @@ for (const edition of ['ja', 'en']) {
     await saveScreenshot(mapFigure, testInfo, edition, 'map');
     await saveScreenshot(foodTable, testInfo, edition, 'food');
     await saveScreenshot(portraitFigure, testInfo, edition, 'treasury');
+    await saveScreenshot(muensterFigure, testInfo, edition, 'muensterplatz');
     await scrollToTop(page);
     await saveScreenshot(page, testInfo, edition, 'full', { fullPage: true });
   });
@@ -237,7 +270,8 @@ for (const edition of ['ja', 'en']) {
       page.locator(`a.article-inline-image-zoom[href="${mapAsset(edition)}"]`),
       page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
       page.locator(`a.article-inline-image-zoom[href="${portraitAsset}"]`),
-      page.locator('table.article-illustrated-table a.article-inline-image-zoom').first()
+      page.locator('table.article-illustrated-table a.article-inline-image-zoom').first(),
+      page.locator(`a.article-inline-image-zoom[href="${muensterAsset}"]`)
     ];
     const dialog = page.locator('#jc-article-image-dialog');
     for (const [index, target] of targets.entries()) {
@@ -277,6 +311,20 @@ for (const edition of ['ja', 'en']) {
         if (index === 2) {
           await expect.poll(() => dialog.locator('img').evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual(portraitDimensions);
           await saveScreenshot(page, testInfo, edition, 'treasury-lightbox');
+        }
+        if (index === 4) {
+          await expect.poll(() => dialog.locator('img').evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual(muensterDimensions);
+          expect(await dialog.locator('img').evaluate(image => {
+            const box = image.getBoundingClientRect();
+            return box.width / box.height;
+          }), 'Enlargement preserves the complete vertical composition').toBeCloseTo(muensterDimensions.width / muensterDimensions.height, 2);
+          expect(await dialog.locator('img').evaluate(image => {
+            const box = image.getBoundingClientRect();
+            const viewport = image.closest('.jc-article-lightbox-viewport').getBoundingClientRect();
+            return box.left >= viewport.left - 1 && box.top >= viewport.top - 1
+              && box.right <= viewport.right + 1 && box.bottom <= viewport.bottom + 1;
+          }), 'The full photograph fits inside the lightbox viewport').toBe(true);
+          await saveScreenshot(page, testInfo, edition, 'muensterplatz-lightbox');
         }
         await page.keyboard.press('Escape');
       }

@@ -6295,7 +6295,7 @@
     "content_type": "event",
     "category": "季節行事",
     "title": "アーヘンのクリスマスマーケット完全ガイド",
-    "summary": "アーヘンのクリスマスマーケット2026を写真と地図で案内。11月20日〜12月23日の営業時間、3つの広場、プリンテン、徒歩コース、中央駅・P+R、観光施設と休館日を整理。",
+    "summary": "アーヘンのクリスマスマーケット2026を写真と地図で案内。3つの広場の見どころ、大聖堂・市庁舎の歴史、プリンテンの背景、11月20日〜12月23日の営業時間、徒歩コースとP+Rを紹介。",
     "official_sources": [
       {
         "title": "主催者MAC：2026年の開催期間・特別営業時間（2026年12月6日確認）",
@@ -6359,11 +6359,67 @@
       },
       {
         "title": "アーヘン観光局：カッチュホーフの歴史（2026年12月6日確認）",
-        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/"
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/details/poi/katschhof/"
       },
       {
         "title": "アーヘン観光局：プリンテンの種類・郷土菓子（2026年12月6日確認）",
         "url": "https://www.aachen-tourismus.de/aachen-entdecken/aachener-spezialitaeten/"
+      },
+      {
+        "title": "アーヘン市：2026年の開催回数・出店者（2026年12月6日確認）",
+        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
+      },
+      {
+        "title": "アーヘン観光局：マーケットの歴史（プレス資料）（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Aachener-Weihnachtsmarkt.pdf"
+      },
+      {
+        "title": "アーヘン市庁舎：宮殿跡と建築の歴史（2026年12月6日確認）",
+        "url": "https://rathaus-aachen.de/en/town-hall/"
+      },
+      {
+        "title": "アーヘン市庁舎：グラヌス塔の建築年代（2026年12月6日確認）",
+        "url": "https://rathaus-aachen.de/rundgang/granusturm/"
+      },
+      {
+        "title": "UNESCO：アーヘン大聖堂と旧宮殿（2026年12月6日確認）",
+        "url": "https://whc.unesco.org/en/list/00003/"
+      },
+      {
+        "title": "アーヘン大聖堂：建築・モザイク装飾の歴史（2026年12月6日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/"
+      },
+      {
+        "title": "大聖堂宝物館：カール大帝の胸像（2026年12月6日確認）",
+        "url": "https://www.aachener-domschatz.de/karlsbueste/"
+      },
+      {
+        "title": "大聖堂宝物館：ロタールの十字架（2026年12月6日確認）",
+        "url": "https://www.aachener-domschatz.de/lotharkreuz/"
+      },
+      {
+        "title": "アーヘン市庁舎：戴冠の間と展示品（2026年12月6日確認）",
+        "url": "https://rathaus-aachen.de/rundgang/kronungssaal/"
+      },
+      {
+        "title": "アーヘン観光局：シュピッツゲスヒェン（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/spitzgaesschen/"
+      },
+      {
+        "title": "アーヘン観光局：「お金の循環」の噴水（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/details/poi/kreislauf-des-geldes/"
+      },
+      {
+        "title": "アーヘン観光局：エリーゼンブルンネン（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/"
+      },
+      {
+        "title": "アーヘン市の文化財台帳：エリーゼンブルンネン（2026年12月6日確認）",
+        "url": "https://geoserver.aachen.de/DenkmalDetail/Info?id=4248"
+      },
+      {
+        "title": "Centre Charlemagne：プリンテンの歴史（2021年展覧会の解説）（2026年12月6日確認）",
+        "url": "https://centre-charlemagne.eu/ausstellungen/much-more-than-a-christmas-treat-the-printe-of-aachen/"
       }
     ],
     "related_articles": [
@@ -6409,7 +6465,7 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial — organiser, tourism, city, ASEAG and attraction primary sources checked",
+      "reviewed_by": "J-Connect編集部：主催者・観光局・市・ASEAG・各施設の2026年情報と、歴史・文化の一次資料、写真の権利・撮影年を照合",
       "last_reviewed_at": "2026-12-06",
       "next_review_due": "2026-12-12"
     }

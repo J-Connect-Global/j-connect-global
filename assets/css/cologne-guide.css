@@ -158,6 +158,15 @@
   margin-inline:auto;
 }
 
+/* Show the Christmas stalls at the foot of this tall city panorama in the
+   article; the same-page lightbox preserves the complete portrait photograph. */
+.article-main--compact .article-inline-image-zoom[href="/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp"] img{
+  width:100%;
+  aspect-ratio:4 / 3;
+  object-fit:cover;
+  object-position:center bottom;
+}
+
 /* Food illustrations keep real text beside each image, including on narrow screens. */
 .jc-info-table.article-illustrated-table{
   min-width:0;

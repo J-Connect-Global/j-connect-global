@@ -17,7 +17,9 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
-      - run: npm run build
+      - name: Build and reveal missing English keys if required
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing || true; exit 1; }
       - name: Commit only tracked generated artifacts
         run: |
           git add -u -- assets/data germany/ja germany/en sitemap.xml

@@ -1729,10 +1729,14 @@
       "author": "Frank Rietsch",
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
-      "modifications": "縮小・WebP変換",
+      "modifications": "縮小・WebP変換。OG画像のみ横長トリミング・JPEG変換。",
       "files": [
         "/assets/images/events/christmas-market-hamburg-square.webp",
-        "/assets/images/events/christmas-market-hamburg-square-480w.webp"
+        "/assets/images/events/christmas-market-hamburg-square-480w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-768w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-480w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-og.jpg"
       ]
     },
     {
@@ -2152,6 +2156,71 @@
         "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206.webp",
         "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-768w.webp",
         "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_jarmark_1.jpg",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206.webp",
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_Weihnachtsmarkt.jpg",
+      "author": "Soluvo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206.webp",
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Pauli_2024-12-23_45.jpg",
+      "author": "C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-santa-pauli-real-20261206.webp",
+        "/assets/images/events/hamburg-santa-pauli-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-santa-pauli-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Hamburg, Christmas market on the Fleethof, image 1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg,_Christmas_market_on_the_Fleethof,_image_1.jpg",
+      "author": "Dguendel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-fleetinsel-real-20261206.webp",
+        "/assets/images/events/hamburg-fleetinsel-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-fleetinsel-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/people-walking-on-street-during-night-time-10549018/",
+      "author": "Niklas Jeromin",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp",
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206-480w.webp"
       ]
     }
   ]

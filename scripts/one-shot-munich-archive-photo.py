@@ -87,8 +87,8 @@ photo["capture_date_basis"] = (
     "not the capture date."
 )
 photo["modifications"] = (
-    "2025年12月17日公開の原版から縦横比を保って縮小・WebP変換のみ。"
-    "背景・人物・照明の創作や色調改変なし。CC BY-SA 3.0を継承。"
+    "縮小・WebP変換。元の縦横比を保持。"
+    "CC BY-SAの派生画像は同じライセンスで掲載。"
 )
 photo["license_url"] = LICENSE
 

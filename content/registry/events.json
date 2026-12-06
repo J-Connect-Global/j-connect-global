@@ -6475,64 +6475,93 @@
     "id": "E023",
     "content_type": "event",
     "category": "季節行事",
-    "title": "ニュルンベルクのクリスマスマーケット2026｜クリストキントの言葉で始まる、旧市街の4週間",
-    "summary": "2026年11月27日〜12月24日のニュルンベルク・クリストキンドレスマルクトを案内。11月27日17時30分の開幕の口上、赤白の屋根が並ぶ約180の屋台、1678年までさかのぼる歴史、名物の焼き菓子とソーセージ、子ども向けの市を紹介します。",
+    "title": "ニュルンベルクのクリスマスマーケット完全ガイド",
+    "summary": "ニュルンベルクのクリストキンドレスマルクト2026を5会場の地図と写真で紹介。中央広場、子どもの市、姉妹都市、地域産品、フォイヤーツァンゲンボウレの会期・営業時間、名物、徒歩コース、子連れの体験と年末の営業を案内します。",
     "official_sources": [
       {
-        "title": "ニュルンベルク・クリストキンドレスマルクト公式サイト",
+        "title": "メイン市：2026年の会期・営業時間（2026年12月6日確認）",
         "url": "https://www.christkindlesmarkt.de/"
       },
       {
-        "title": "ニュルンベルク市：クリストキンドレスマルクト2026の案内",
+        "title": "子どもの市：2026年の通常・年末営業時間（2026年12月6日確認）",
+        "url": "https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273"
+      },
+      {
+        "title": "ニュルンベルク市：姉妹都市の市・2026年プログラム（2026年12月6日確認）",
+        "url": "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html"
+      },
+      {
+        "title": "観光局：姉妹都市の市の営業時間（2026年12月6日確認）",
+        "url": "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/"
+      },
+      {
+        "title": "Original Regional：2026年の出店者・会期（2026年12月6日確認）",
+        "url": "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt"
+      },
+      {
+        "title": "観光局：地域産品の市の営業時間（2026年12月6日確認）",
+        "url": "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/"
+      },
+      {
+        "title": "フォイヤーツァンゲンボウレ：主催者の2026年営業案内（2026年12月6日確認）",
+        "url": "https://www.nuernberger-feuerzangenbowle.de/"
+      },
+      {
+        "title": "観光局：2026年公式プログラム・会場案内（2026年12月6日確認）",
+        "url": "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf"
+      },
+      {
+        "title": "2026年の公式屋台配置図（2026年12月6日確認）",
+        "url": "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf"
+      },
+      {
+        "title": "ニュルンベルク市：専用コインと交通案内（2026年12月6日確認）",
         "url": "https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html"
       },
       {
-        "title": "ニュルンベルク市：2026年の開催概要（PDF）",
-        "url": "https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_26_ausblick.pdf"
+        "title": "公式アクセス：駅・工事中の経路（2026年12月6日確認）",
+        "url": "https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233"
       },
       {
-        "title": "公式サイト：市の歴史に関する新たな調査結果",
+        "title": "公式調査：最古の記録は1678年（2026年12月6日確認）",
         "url": "https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745"
-      },
-      {
-        "title": "公式サイト：子どものクリスマス市",
-        "url": "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258"
       }
     ],
     "related_articles": [
-      "munich-weekend-trip",
-      "cologne-christmas-markets-2026-guide",
-      "advent-wreath-calendar-origin",
+      "christmas-market-phrases",
+      "christmas-market-food-guide",
+      "gluehwein-christmas-market-guide",
       "germany-train-travel-guide",
-      "aachen-christmas-market-2026-guide"
+      "cologne-christmas-markets-2026-guide",
+      "aachen-christmas-market-2026-guide",
+      "munich-weekend-trip"
     ],
     "city": "ニュルンベルク",
-    "location": "旧市街の中央広場（ハウプトマルクト）",
+    "location": "中央広場（Hauptmarkt）、Hans-Sachs-Platz、Rathausplatz、St. Sebald、Fleischbrücke周辺",
     "event_date": "2026-11-27〜2026-12-24",
-    "next_review": "2026-11-26",
+    "next_review": "2026-12-23",
     "tags": [
       "クリスマスマーケット",
       "ニュルンベルク",
-      "バイエルン",
-      "2026年11月",
       "2026年12月",
-      "アドベント"
+      "アドベント",
+      "冬"
     ],
     "published": true,
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-05",
-    "last_verified": "2026-10-30",
+    "updated_at": "2026-12-06",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
     "official_url": "https://www.christkindlesmarkt.de/",
-    "image": "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide-photo-20261202.webp",
-    "image_alt": "ニュルンベルクの伝統的なクリスマスマーケットを思わせる赤と白の屋台のイメージ",
-    "image_caption": "AI生成の編集イメージ。ニュルンベルクの伝統的なクリスマスマーケットを思わせる赤と白の屋台のイメージ。",
-    "image_credit": "J-Connect",
+    "image": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
+    "image_alt": "ニュルンベルク中央広場に並ぶ赤白の屋根と聖母教会のクリスマスマーケット",
+    "image_caption": "赤白の屋根が連なるニュルンベルクのクリストキンドレスマルクト。",
+    "image_credit": "© Florian Trykowski",
     "url": "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
     "markdown_path": "/content/events/nuremberg-christkindlesmarkt-2026-guide.md",
-    "image_url": "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp",
+    "image_url": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
     "home_visible": true,
     "home_order": 7,
     "hub_visible": true,
@@ -6541,9 +6570,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-30",
-      "next_review_due": "2026-11-26"
+      "reviewed_by": "J-Connect editorial — 2026 venue schedules, programme, transport works and historical source checked; photo review recorded separately",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-23"
     }
   },
   {

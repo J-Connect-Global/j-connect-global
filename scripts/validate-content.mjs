@@ -20,7 +20,8 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'hamburg-christmas-markets-2026-guide',
   'stuttgart-christmas-market-2026-guide',
   'frankfurt-christmas-market-2026-guide',
-  'dresden-striezelmarkt-2026-guide'
+  'dresden-striezelmarkt-2026-guide',
+  'nuremberg-christkindlesmarkt-2026-guide'
 ]);
 
 const contentTypes = {

@@ -1,0 +1,108 @@
+{
+  "city": "nuremberg",
+  "article_id": "E023",
+  "created_on": "2026-12-06",
+  "method": "Built-in image generation; individual realistic food illustrations, not documentary photographs",
+  "items": [
+    {
+      "key": "drei-im-weggla",
+      "prompt": "Use case: product-mockup. Asset type: square realistic AI food illustration for the J-Connect Nuremberg Christmas guide, one separate dish, consistent with existing Christmas food illustrations. Primary subject: A typical Nuremberg 'Drei im Weggla': precisely THREE short slender grilled Nürnberger Rostbratwürste sausages side by side, clearly countable, tucked into ONE small round pale-golden crusty bread roll sliced open horizontally. Each sausage is finger-thin and only a little longer than the small roll. Subtle dark grill marks, a tiny dab of mustard visible. NO large single hotdog sausage, no fourth sausage, no ketchup, no salad. Style: beautifully detailed photorealistic editorial food still life with believable scale and textures. Background: continuous plain warm pale cream / light beige surface and backdrop, very soft contact shadows. Lighting: diffused warm daylight from upper left, restrained winter warmth. Composition: centered main dish fills about 70 percent of a square 1:1 canvas, slight three-quarter view from above, generous clean margins. No words, no lettering, no logo, no labels, no border, no watermark, no hands. Show entire dish uncropped.",
+      "files": [
+        "/assets/images/events/nuremberg-food-drei-im-weggla-ai-20261206.webp",
+        "/assets/images/events/nuremberg-food-drei-im-weggla-ai-20261206-480w.webp"
+      ],
+      "source_sha256": "50db7dd8ee78eac9553a0117b4aa1b32c5e764cdccddc6ae1a2a3a9896664f0d",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "original_filename": "exec-6beffb68-68d8-4a2f-bc0f-b5d1b3666a89.png",
+      "outputs": [
+        {
+          "path": "/assets/images/events/nuremberg-food-drei-im-weggla-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 67936,
+          "sha256": "07c79b228e9fd56fe69b033aba140ff2f0afaee42094d34500b4fc18dbcbf691"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-food-drei-im-weggla-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 28870,
+          "sha256": "f3464607b28985640cda5bfeb57febbc90e61dbbf594a46d34e4994ab5ec514a"
+        }
+      ]
+    },
+    {
+      "key": "lebkuchen",
+      "prompt": "Use case: product-mockup. Asset type: square realistic AI food illustration for the J-Connect Nuremberg Christmas guide, one separate dish, consistent with existing Christmas food illustrations. Primary subject: Three authentic Nuremberg round Elisenlebkuchen gingerbread pastries on a small plain ivory ceramic plate: one thin dark chocolate coated, one lightly translucent sugar glazed with three blanched almond halves, one plain golden brown revealing textured nut-rich crumb and thin round off-white wafer base. Neat natural arrangement with no cutlery and only a few crumbs. NOT a gingerbread man, NOT a decorated heart, NO icing lettering. Style: beautifully detailed photorealistic editorial food still life with believable scale and textures. Background: continuous plain warm pale cream / light beige surface and backdrop, very soft contact shadows. Lighting: diffused warm daylight from upper left, restrained winter warmth. Composition: centered main dish fills about 70 percent of a square 1:1 canvas, slight three-quarter view from above, generous clean margins. No words, no lettering, no logo, no labels, no border, no watermark, no hands. Show entire dish uncropped.",
+      "files": [
+        "/assets/images/events/nuremberg-food-lebkuchen-ai-20261206.webp",
+        "/assets/images/events/nuremberg-food-lebkuchen-ai-20261206-480w.webp"
+      ],
+      "source_sha256": "b5a59abb6f377fd557892e30cdceb3e63e1cfed0fd723cf2a45465ce4ad1cc7a",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "original_filename": "exec-8c5880a3-de8d-4e2a-8c6c-70ee0ccd3aa7.png",
+      "outputs": [
+        {
+          "path": "/assets/images/events/nuremberg-food-lebkuchen-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 72816,
+          "sha256": "b8321ee0503d0de9253d7c828ad8377a1f6ced20588af2939e4f635a4e65dca2"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-food-lebkuchen-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 32586,
+          "sha256": "52d0145fbfa8bbfc188c7b008453f12e58ebd779c36151858a2c4b7398d38bc4"
+        }
+      ]
+    },
+    {
+      "key": "feuerzangenbowle",
+      "prompt": "Use case: product-mockup. Asset type: square realistic AI food illustration for the J-Connect Nuremberg Christmas guide, one separate dish, consistent with existing Christmas food illustrations. Primary subject: A small authentic Feuerzangenbowle serving still life: a clear heatproof glass bowl filled with deep ruby spiced hot wine, one cinnamon stick and an orange slice in the liquid. A simple small stainless steel sugar support bridges the top of the bowl; a single white conical sugar loaf sits horizontally securely on it, with a gentle tiny blue-orange flame melting caramel drops into the wine. This is a FOOD ILLUSTRATION explaining the rum-soaked burning sugar over mulled wine; no venue or crowds. Delicate steam, natural glass reflections. No exaggerated fire, no text. Style: beautifully detailed photorealistic editorial food still life with believable scale and textures. Background: continuous plain warm pale cream / light beige surface and backdrop, very soft contact shadows. Lighting: diffused warm daylight from upper left, restrained winter warmth. Composition: centered main dish fills about 70 percent of a square 1:1 canvas, slight three-quarter view from above, generous clean margins. No words, no lettering, no logo, no labels, no border, no watermark, no hands. Show entire dish uncropped.",
+      "files": [
+        "/assets/images/events/nuremberg-food-feuerzangenbowle-ai-20261206.webp",
+        "/assets/images/events/nuremberg-food-feuerzangenbowle-ai-20261206-480w.webp"
+      ],
+      "source_sha256": "8bba7055a4dc194603452c8357fc0c75dd8b4c4809daa4978daeb3f5a6527eda",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "original_filename": "exec-5418a0a0-1371-424c-996e-cd3d15579f7e.png",
+      "outputs": [
+        {
+          "path": "/assets/images/events/nuremberg-food-feuerzangenbowle-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 46902,
+          "sha256": "41f70708c50f014f96dc319d9a0f506fe7318a1b6d6f1d0a890ef2f63911fb4b"
+        },
+        {
+          "path": "/assets/images/events/nuremberg-food-feuerzangenbowle-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 21634,
+          "sha256": "b28af006d6dd34414a6b2a34da4c9f039a0101114cf9438e7fb56351ccf08a81"
+        }
+      ]
+    }
+  ],
+  "reused_common_assets": [
+    "/assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+    "/assets/images/events/cologne-food-kinderpunsch-ai-20261205.webp",
+    "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp"
+  ],
+  "verification": {
+    "drei_im_weggla": "Exactly three thin short sausages in one small bread roll, reviewed visually",
+    "lebkuchen": "Round wafer-based nut-rich gingerbread; not generic heart-shaped cookie, reviewed visually",
+    "feuerzangenbowle": "Wine bowl with rum-soaked sugar burning on a support; illustration of preparation, not venue or serving size guarantee, reviewed visually"
+  }
+}

@@ -9,6 +9,12 @@
     "east": 11.0844735,
     "north": 49.4565429
   },
+  "source_geographic_bounds": {
+    "west": 11.0720265,
+    "south": 49.451647,
+    "east": 11.0844735,
+    "north": 49.4565429
+  },
   "uniform_scale_px_per_mercator_m": 0.9959423798796391,
   "geography_source": {
     "name": "OpenStreetMap",
@@ -37,6 +43,9 @@
     "width": 1440,
     "height": 1100
   },
+  "rendering": {},
+  "legend_text": "Main market locations",
+  "revision_date": "2026-12-06",
   "pins": [
     {
       "number": 1,
@@ -44,7 +53,11 @@
       "lat": 49.45369,
       "lon": 11.07735,
       "x": 620.218981270898,
-      "y": 641.5747147081524
+      "y": 641.5747147081524,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 2,
@@ -52,7 +65,11 @@
       "lat": 49.45361,
       "lon": 11.08006,
       "x": 920.6707154434672,
-      "y": 655.2186603647531
+      "y": 655.2186603647531,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 3,
@@ -60,7 +77,11 @@
       "lat": 49.45466,
       "lon": 11.07741,
       "x": 626.8710491864189,
-      "y": 476.14010168346437
+      "y": 476.14010168346437,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 4,
@@ -68,7 +89,11 @@
       "lat": 49.4552303,
       "lon": 11.0770971,
       "x": 592.1805150080781,
-      "y": 378.87325396501996
+      "y": 378.87325396501996,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 5,
@@ -76,7 +101,11 @@
       "lat": 49.4530101,
       "lon": 11.0763508,
       "x": 509.43987692226284,
-      "y": 757.5304882535286
+      "y": 757.5304882535286,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     }
   ],
   "secondary_pins": [],
@@ -321,8 +350,8 @@
   "overlaps": [],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-en.webp",
-    "sha256": "033c6c98bcbe1aa6a800a0389dcf9ed58ab920d49067f86c68b0bab0557af35b",
-    "bytes": 302468,
+    "sha256": "be7d1263b73001c71d10b7995200b518dcd11b08991f9be3a2083bd758dfa904",
+    "bytes": 302478,
     "width": 1440,
     "height": 1100
   }

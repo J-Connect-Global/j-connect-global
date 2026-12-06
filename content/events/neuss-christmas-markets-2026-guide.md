@@ -134,12 +134,12 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 
 下の画像はAI生成の一般的な料理イラストです。ノイスの2026年出店写真ではありません。会場ごとに売っている品目が異なるため、①③④での販売を保証するものではありません。②と⑤のメニューは各主催者の案内で確認しました。
 
-| 料理イラスト | ドイツ語 | 味・楽しみ方 | 2026年の確認先 |
+| イラスト | ドイツ語名 | 日本語名 | ひとこと |
 | --- | --- | --- | --- |
-| ![グリューワインのAIイラスト](/assets/images/events/cologne-food-gluehwein-ai-20261205.webp) | Glühwein | スパイスで温めたワイン。カップのPfand（保証金）を確認 | ②・⑤ |
-| ![ライベクーヘンのAIイラスト](/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp) | Reibekuchen | じゃがいもを香ばしく焼く郷土料理 | ②・⑤ |
-| ![ブラートヴルストのAIイラスト](/assets/images/events/cologne-food-bratwurst-ai-20261205.webp) | Bratwurst | パンと一緒に食べやすい焼きソーセージ | ②・⑤ |
-| ![砂糖がけアーモンドのAIイラスト](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | 砂糖の衣をまとった香ばしいお菓子 | ②・⑤ |
+| ![グリューワインのAIイラスト](/assets/images/events/cologne-food-gluehwein-ai-20261205.webp) | Glühwein | グリューワイン | スパイス入りの温かいワイン。②・⑤で案内あり。カップの保証金（Pfand）に注意。 |
+| ![ライベクーヘンのAIイラスト](/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp) | Reibekuchen | ライベクーヘン | 香ばしいじゃがいもの揚げ焼き。②・⑤で案内あり。 |
+| ![ブラートヴルストのAIイラスト](/assets/images/events/cologne-food-bratwurst-ai-20261205.webp) | Bratwurst | ブラートヴルスト | パンとも相性の良い焼きソーセージ。②・⑤で案内あり。 |
+| ![砂糖がけアーモンドのAIイラスト](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | ゲブランテ・マンデルン | 砂糖がけの香ばしいアーモンド。②・⑤で案内あり。 |
 
 メニューの価格は店ごとに変わります。⑤の体験料金とは別に飲食費を考え、現金・カード両方を準備すると安心です。
 

@@ -1638,7 +1638,10 @@
             "changed": true,
             "explanation": "Moved bridge-centre locator to adjacent named Zwischen den Fleischbänken pedestrian space on north bank; official Feuerzangenbowle venue address and2026 organizer map place event beside bridge, not on its deck."
           },
-          "short_ja": "ホットワインの大鍋"
+          "title_lines_ja": [
+            "フォイヤーツァンゲン",
+            "ボウレ"
+          ]
         }
       ],
       "landmarks": [
@@ -1677,7 +1680,8 @@
       "name_en": "Nuremberg",
       "article_path": "content/events/nuremberg-christkindlesmarkt-2026-guide.md",
       "article_path_en": "content/english/events/nuremberg-christkindlesmarkt-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/nuremberg-christkindlesmarkt-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/nuremberg-christkindlesmarkt-2026-guide/",
+      "map_revision_date": "2026-12-06"
     },
     {
       "city": "dresden",

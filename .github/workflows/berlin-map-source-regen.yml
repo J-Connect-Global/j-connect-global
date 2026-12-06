@@ -1,0 +1,33 @@
+name: Berlin map source regeneration
+on:
+  push:
+    branches:
+      - integration/berlin-map-3d-style-20261206
+    paths:
+      - content/events/berlin-christmas-markets-2026-guide.md
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staging branch
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install dependencies
+        run: npm ci
+      - name: Generate site and validate
+        run: |
+          npm run build
+          npm run validate
+      - name: Commit generated site output
+        run: |
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'build: regenerate Berlin 3D illustrated map in bilingual pages'
+          git push origin HEAD:refs/heads/integration/berlin-map-3d-style-20261206

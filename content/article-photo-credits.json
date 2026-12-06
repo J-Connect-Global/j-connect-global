@@ -679,19 +679,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Aachen_(Markt).jpg",
-      "author": "Amel",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
-      "files": [
-        "/assets/img/events/aachen-christmas-market-2026-guide.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-768w.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Advent_wreath_01.jpg",
       "author": "Eugenio Hansen, OFS",
       "license": "CC BY-SA 3.0",
@@ -2034,6 +2021,125 @@
         "/assets/images/events/duesseldorf-ice-real-20261206.webp",
         "/assets/images/events/duesseldorf-ice-real-20261206-768w.webp",
         "/assets/images/events/duesseldorf-ice-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_2026.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_Katschhof_I.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-real-20261206.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_-_Innenansicht.jpg",
+      "author": "Hermann.Kl2019",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-cathedral-interior-real-20261206.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-768w.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Charlemagne.png",
+      "author": "Florian B. Gutsch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-768w.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "CTZ Nürnberg / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/113984/6165083",
+      "author": "© Florian Trykowski",
+      "license": "Presseportal: royalty-free editorial use with image credit",
+      "license_url": "https://www.presseportal.de/nutzungsbedingungen",
+      "modifications": "本文WebPは縦横比を保持して縮小。OGのみ1200×630へトリミング・JPEG変換、作者クレジット追加。",
+      "files": [
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-768w.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-480w.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christkindlesmarkt_2023_N%C3%BCrnberg_007.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206.webp",
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Kinderweihnacht_2022_015.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206.webp",
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_2023_-_Markt_der_Partnerst%C3%A4dte_003.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206.webp",
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "author": "© CTZ Nürnberg / Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-480w.webp"
       ]
     }
   ]

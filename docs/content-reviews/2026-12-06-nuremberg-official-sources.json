@@ -1,0 +1,1290 @@
+{
+  "schema_version": 1,
+  "batch": "XMAS-CITIES-20261206",
+  "article_id": "E023",
+  "city": "nuremberg",
+  "slug": "nuremberg-christkindlesmarkt-2026-guide",
+  "season_year": 2026,
+  "verified_on": "2026-12-06",
+  "timezone": "Europe/Berlin",
+  "verification_method": {
+    "primary_source_bodies_opened_and_read": true,
+    "search_snippets_used_only_for_discovery": true,
+    "source_year_checked_per_item": true,
+    "summaries_are_paraphrases": true,
+    "scope": "Venue schedules, exceptions, visitor activities, local transport restrictions, history and food/souvenir descriptions. Photo rights and image provenance are audited separately.",
+    "not_a_blanket_fact_reverification": "Undated activity prices, general admission terms, deposits and future changes remain qualified below."
+  },
+  "venues": [
+    {
+      "number": 1,
+      "name_ja": "中央広場・メイン会場",
+      "name_de": "Hauptmarkt / Nürnberger Christkindlesmarkt",
+      "kind": "main_christmas_market",
+      "location": "Hauptmarkt, before Frauenkirche",
+      "period": {
+        "starts": "2026-11-27",
+        "ends": "2026-12-24"
+      },
+      "regular_hours": [
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        }
+      ],
+      "exceptions": [
+        {
+          "date": "2026-11-27",
+          "status": "open",
+          "opens": "10:00",
+          "closes": "22:00",
+          "trading_interruption": {
+            "starts": "17:30",
+            "ends": "18:00"
+          },
+          "event_status_as_of_verification": "past"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "open",
+          "opens": "10:00",
+          "closes": "14:00",
+          "final_day": true
+        }
+      ],
+      "closed_for_season_from": "2026-12-25",
+      "verification_status": "verified",
+      "source_ids": [
+        "main-market",
+        "city-press-20261123",
+        "city-details-2026"
+      ]
+    },
+    {
+      "number": 2,
+      "name_ja": "子どものクリスマス市",
+      "name_de": "Kinderweihnacht / Hans-Sachs-Platz",
+      "kind": "separate_children_market",
+      "location": "Hans-Sachs-Platz",
+      "period": {
+        "starts": "2026-11-27",
+        "ends": "2026-12-30"
+      },
+      "regular_hours": [
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        }
+      ],
+      "exceptions": [
+        {
+          "date": "2026-11-27",
+          "status": "open",
+          "opens": "10:00",
+          "closes": "22:00",
+          "source_ids": [
+            "programme-2026"
+          ],
+          "event_status_as_of_verification": "past"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "open",
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "date": "2026-12-25",
+          "status": "closed"
+        },
+        {
+          "from": "2026-12-26",
+          "through": "2026-12-30",
+          "status": "open",
+          "opens": "11:00",
+          "closes": "20:00"
+        }
+      ],
+      "closed_for_season_from": "2026-12-31",
+      "verification_status": "verified",
+      "source_ids": [
+        "children-hours",
+        "children-english",
+        "programme-2026"
+      ],
+      "scope_note": "Market opening until 30 December does not extend the Christkind visit programme past 23 December."
+    },
+    {
+      "number": 3,
+      "name_ja": "姉妹都市のマーケット",
+      "name_de": "Markt der Partnerstädte / Rathausplatz",
+      "kind": "separate_partner_cities_market",
+      "location": "Rathausplatz, north of Hauptmarkt",
+      "period": {
+        "starts": "2026-11-27",
+        "ends": "2026-12-23"
+      },
+      "regular_hours": [
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        }
+      ],
+      "exceptions": [],
+      "closed_for_season_from": "2026-12-24",
+      "verification_status": "verified",
+      "source_ids": [
+        "sister-cities-city",
+        "sister-cities-hours"
+      ],
+      "scope_note": "Do not apply Hauptmarkt Christmas Eve hours. Operators/products can change during the season."
+    },
+    {
+      "number": 4,
+      "name_ja": "地域産品マーケット",
+      "name_de": "Original Regional / St. Sebald",
+      "kind": "regional_producer_stalls",
+      "location": "Four stalls in niches of St. Sebald opposite the old town hall",
+      "period": {
+        "starts": "2026-11-27",
+        "ends": "2026-12-23"
+      },
+      "regular_hours": [
+        {
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        }
+      ],
+      "exceptions": [],
+      "closed_for_season_from": "2026-12-24",
+      "verification_status": "verified",
+      "source_ids": [
+        "regional-organizer",
+        "regional-hours",
+        "regional-market-site"
+      ],
+      "scope_note": "Rotating exhibitors; St. Sebald church is a landmark, not an additional numbered market."
+    },
+    {
+      "number": 5,
+      "name_ja": "フォイヤーツァンゲンボウレ",
+      "name_de": "Nürnberger Feuerzangenbowle / Fleischbrücke",
+      "kind": "independent_drink_focused_winter_event",
+      "location": "Zwischen den Fleischbänken, beside Fleischbrücke",
+      "period": {
+        "starts": "2026-11-27",
+        "ends": "2026-12-31"
+      },
+      "regular_hours": [
+        {
+          "days": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday"
+          ],
+          "opens": "11:00",
+          "closes": "21:00"
+        },
+        {
+          "days": [
+            "Thursday"
+          ],
+          "opens": "11:00",
+          "closes": "22:00"
+        },
+        {
+          "days": [
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "11:00",
+          "closes": "23:00"
+        }
+      ],
+      "exceptions": [
+        {
+          "date": "2026-12-24",
+          "status": "open",
+          "opens": "10:00",
+          "closes": "16:00"
+        },
+        {
+          "from": "2026-12-25",
+          "through": "2026-12-26",
+          "status": "open",
+          "opens": "15:00",
+          "closes": "23:00"
+        },
+        {
+          "from": "2026-12-27",
+          "through": "2026-12-30",
+          "status": "open",
+          "opens": "11:00",
+          "closes": "21:00"
+        },
+        {
+          "date": "2026-12-31",
+          "status": "open",
+          "opens": "18:00",
+          "closing_time_fixed": false,
+          "organizer_term": "Open End"
+        }
+      ],
+      "january_2027_regular_operation": "not_announced_in_checked_sources",
+      "verification_status": "verified_with_resolved_source_conflict",
+      "source_ids": [
+        "feuer-organizer",
+        "feuer-market-site",
+        "programme-2026"
+      ],
+      "scope_note": "A late final celebration does not establish a regular January season; no fixed last closing time is asserted."
+    }
+  ],
+  "christkind_and_programme": {
+    "regular_visits": {
+      "from": "2026-12-01",
+      "through": "2026-12-23",
+      "days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "stops": [
+        {
+          "venue_number": 2,
+          "time": "14:30"
+        },
+        {
+          "venue_number": 1,
+          "time": "15:00",
+          "time_approximate": true
+        }
+      ],
+      "source_ids": [
+        "programme-2026",
+        "christkind-visits"
+      ]
+    },
+    "opening_prologue": {
+      "date": "2026-11-27",
+      "time": "17:30",
+      "venue_number": 1,
+      "status_as_of_verification": "already_held",
+      "source_ids": [
+        "main-market",
+        "city-press-20261123"
+      ]
+    },
+    "main_stage": {
+      "from": "2026-11-28",
+      "through": "2026-12-24",
+      "location": "Podium before Frauenkirche",
+      "frequency": "Several performances per day; consult date-specific official programme and on-site display",
+      "source_ids": [
+        "stage-programme"
+      ]
+    },
+    "limits": [
+      "The Christkind programme does not continue through the full Kinderweihnacht period.",
+      "Frauenkirche and its stage are not an additional numbered market.",
+      "An occasional free carousel ride during the Christkind visit does not mean all rides are free."
+    ]
+  },
+  "taler": {
+    "name": "Christkindlesmarkt-Taler",
+    "verification_status": "verified_2026",
+    "currency": "EUR",
+    "face_value_per_token": 5,
+    "tokens_per_pack": 10,
+    "pack_purchase_price": 45,
+    "pack_face_value": 50,
+    "sales_from": "2026-11-12",
+    "sales_location": "Wöhrl, Ludwigsplatz, during normal shop opening hours",
+    "availability": "While stocks last",
+    "maximum_tokens_per_person": 100,
+    "accepted_venue_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "other_listed_locations": [
+      "Stalls in front of Wöhrl on Ludwigsplatz"
+    ],
+    "venue_5_acceptance": "Not on the official participating-location list; acceptance not asserted",
+    "not_an_admission_ticket": true,
+    "unverified": [
+      "Unused-token refund",
+      "Cash change or partial-redemption details",
+      "Carryover validity beyond 2026"
+    ],
+    "source_ids": [
+      "tokens-and-market"
+    ]
+  },
+  "transport": {
+    "verification_status": "current_official_market_and_city_guidance_checked",
+    "main_station": "Nürnberg Hauptbahnhof",
+    "walks": [
+      {
+        "from": "Lorenzkirche U1 station",
+        "to": "Hauptmarkt",
+        "official_approximate_minutes": "Under 5",
+        "source_ids": [
+          "official-transport"
+        ]
+      },
+      {
+        "from": "Hauptbahnhof or Weißer Turm",
+        "to": "Hauptmarkt",
+        "official_approximate_minutes": "About 15",
+        "article_planning_allowance_minutes": "15–20 from Hauptbahnhof, plus crowd/stop time",
+        "source_ids": [
+          "official-transport"
+        ]
+      }
+    ],
+    "lorenzkirche_works": {
+      "closed_exit_direction": [
+        "Museumsbrücke",
+        "Stangengässchen"
+      ],
+      "use_signed_exit_direction": [
+        "Karolinenstraße",
+        "Königstraße"
+      ],
+      "station_lift_reaches_street": false,
+      "station_lift_scope": "Platform to passage only",
+      "alternative_lift": "Inside Galeria Karstadt",
+      "alternative_lift_hours": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:30",
+        "closes": "20:00"
+      },
+      "alternative_access_stations": [
+        "Hauptbahnhof",
+        "Weißer Turm"
+      ],
+      "source_ids": [
+        "official-transport",
+        "city-current-market",
+        "programme-2026"
+      ]
+    },
+    "buses": [
+      {
+        "line": "36",
+        "stop": "Hauptmarkt"
+      },
+      {
+        "lines": [
+          "46",
+          "47"
+        ],
+        "normal_stop": "Rathaus",
+        "temporary_stop": "Tetzelgasse",
+        "source_ids": [
+          "tokens-and-market",
+          "city-current-market"
+        ]
+      }
+    ],
+    "park_and_ride": {
+      "recommendation": "Official market guidance recommends P+R and public transport on Advent weekends",
+      "availability_source": "https://www.vag.de/mit-uns-unterwegs/park-ride",
+      "guaranteed_parking_availability": false,
+      "blanket_free_parking_claim": false,
+      "source_ids": [
+        "official-transport",
+        "vag-park-ride"
+      ]
+    },
+    "direct_vag_arrival_page_check": {
+      "url": "https://www.vag.de/freizeit-erlebnis/mit-bus-bahn-zum-christkindlesmarkt",
+      "result": "not_accessible_via_research_tool",
+      "fallback_source_ids": [
+        "official-transport",
+        "city-current-market"
+      ]
+    },
+    "toilets": {
+      "locations": [
+        "Town hall side / Rathausplatz access",
+        "Behind Frauenkirche on Obstmarkt"
+      ],
+      "paid_facilities_present": true,
+      "uniform_price_claim": false,
+      "source_ids": [
+        "official-faq",
+        "city-current-market"
+      ]
+    }
+  },
+  "history": {
+    "earliest_surviving_record_year": 1678,
+    "earlier_reading_rejected": 1628,
+    "evidence_summary": "City Archives and Germanisches Nationalmuseum re-examined the wooden-box inscription and the life dates of the named people. The earlier reading predates their lives.",
+    "not_a_proven_founding_date": true,
+    "official_anniversary": {
+      "year": 2028,
+      "years": 350
+    },
+    "source_ids": [
+      "history-research"
+    ],
+    "rauschgoldengel": {
+      "classification": "Golden angel decoration; distinct from the live Christkind role",
+      "large_suspended_examples": "Official source describes three large figures guiding visitors towards the markets",
+      "materials_caution": "Do not imply all contemporary souvenirs use metal foil; paper versions exist",
+      "source_ids": [
+        "gold-angels"
+      ]
+    }
+  },
+  "food_and_souvenirs": [
+    {
+      "name": "Drei im Weggla",
+      "category": "food",
+      "description": "Three small Nürnberger grilled sausages inside one bread roll",
+      "illustration_requirement": "Exactly three short thin sausages, not one long generic sausage",
+      "current_season_offering_confirmed": true,
+      "source_ids": [
+        "sausage",
+        "programme-2026",
+        "stall-plan-2026"
+      ]
+    },
+    {
+      "name": "Nürnberger Lebkuchen",
+      "category": "food",
+      "description": "Local nut-and-spice gingerbread, including wafer-based and glazed varieties",
+      "illustration_requirement": "Use the described local form; do not identify a generic fairground heart cookie as Elisenlebkuchen",
+      "current_season_offering_confirmed": true,
+      "source_ids": [
+        "lebkuchen",
+        "programme-2026",
+        "stall-plan-2026"
+      ]
+    },
+    {
+      "name": "Glühwein",
+      "category": "alcoholic_drink",
+      "description": "Warm spiced wine; local markets also offer variations",
+      "exclusive_to_nuremberg": false,
+      "current_season_offering_confirmed": true,
+      "source_ids": [
+        "mulled-wine",
+        "stall-plan-2026"
+      ]
+    },
+    {
+      "name": "Feuerzangenbowle",
+      "category": "alcoholic_drink",
+      "description": "Rum-soaked sugar is burned above wine and melts into it",
+      "difference_from_gluehwein": "The rum-soaked burning sugar is the defining method described by the organizer",
+      "current_season_offering_confirmed": true,
+      "source_ids": [
+        "feuer-organizer",
+        "feuer-drink",
+        "feuer-market-site"
+      ]
+    },
+    {
+      "name": "Kinderpunsch",
+      "category": "nonalcoholic_drink",
+      "description": "Warm alcohol-free punch; an alternative for children and people avoiding alcohol",
+      "venue_5_offering_confirmed_2026": true,
+      "retail_price_not_inferred_from_b2b_voucher": true,
+      "source_ids": [
+        "mulled-wine",
+        "feuer-kinderpunsch"
+      ]
+    },
+    {
+      "name": "Gebrannte Mandeln",
+      "category": "food",
+      "description": "Sugar-roasted almonds",
+      "exclusive_to_nuremberg": false,
+      "current_season_offering_confirmed": true,
+      "source_ids": [
+        "stall-plan-2026"
+      ]
+    },
+    {
+      "name": "Zwetschgenmännle",
+      "category": "craft_souvenir",
+      "description": "Decorative figures using dried plums, figs and walnuts",
+      "edible": false,
+      "not_counted_as_a_meal": true,
+      "source_ids": [
+        "prune-figures",
+        "stall-plan-2026"
+      ]
+    },
+    {
+      "name": "Rauschgoldengel",
+      "category": "decoration_souvenir",
+      "description": "Golden angel decoration",
+      "not_food": true,
+      "source_ids": [
+        "gold-angels"
+      ]
+    }
+  ],
+  "free_children_post_office": {
+    "name": "Museums-Kinderpost",
+    "venue_number": 2,
+    "booth_number": 10,
+    "provider": "Museum für Kommunikation Nürnberg with DB Museum",
+    "verified_2026": true,
+    "free": [
+      "Visit to the children post office",
+      "Posting a wish letter addressed to the Christkind"
+    ],
+    "extra_charge": "Ordinary postage for personal letters to friends or relatives",
+    "not_generalized_to": [
+      "All activities",
+      "All crafts",
+      "All carousel rides",
+      "Admission terms for all five venues"
+    ],
+    "source_ids": [
+      "children-post-office"
+    ]
+  },
+  "resolved_source_conflicts": [
+    {
+      "topic": "Venue 5 opening hours",
+      "adopted_source_ids": [
+        "feuer-organizer",
+        "feuer-market-site",
+        "programme-2026"
+      ],
+      "conflicting_source_id": "feuer-tourism-location",
+      "conflicting_values": {
+        "Sunday_to_Friday_regular_start": "12:00",
+        "Christmas_Eve_start": "11:00",
+        "December_25_to_30_start": "11:00",
+        "New_Years_Eve_start": "13:00"
+      },
+      "decision": "Use the organizer’s explicit 2026 schedule. The official market advertisement and 2026 tourism brochure independently match it. Do not mix the tourism location page times into the adopted schedule."
+    },
+    {
+      "topic": "Opening day main market hours",
+      "adopted_source_ids": [
+        "main-market",
+        "city-press-20261123",
+        "city-details-2026"
+      ],
+      "superseded_source_id": "city-outlook-2026",
+      "decision": "Use 22:00 closing on 27 November from later official information, not the earlier normal 21:00 outlook. Treat the opening as a past event on the verification date."
+    },
+    {
+      "topic": "Children post-office calendar",
+      "adopted_source_ids": [
+        "children-hours",
+        "programme-2026"
+      ],
+      "limited_source_id": "children-post-office",
+      "decision": "Use the museum page only for the specifically free postal activity. Do not copy its inconsistent post-Christmas hours or erroneous Sunday/date pair."
+    },
+    {
+      "topic": "Market stall totals",
+      "decision": "Avoid a single unnecessary exact count: official sources use different scopes and dates, including stall-unit versus vendor counts. Preserve red-and-white-roof description instead."
+    }
+  ],
+  "unresolved_or_intentionally_qualified": [
+    {
+      "topic": "General admission and entry booking",
+      "status": "no_explicit_blanket_terms_found",
+      "scope": "All five venues, including venue 5 New Year’s Eve",
+      "checks": "Primary official market, city, tourism and organizer pages opened; searches in German and English; organizer home, press, contact and B2B pages examined.",
+      "article_treatment": "Say the official general-visit information does not announce admission tickets or entry booking. Do not assert a newly verified universal free-admission/no-booking guarantee. Food, shopping, rides, crafts and indoor programmes may have their own charges or participation conditions.",
+      "source_ids": [
+        "main-market",
+        "children-hours",
+        "sister-cities-city",
+        "regional-organizer",
+        "feuer-organizer",
+        "official-faq"
+      ]
+    },
+    {
+      "topic": "Activity prices",
+      "status": "not_verified_as_2026_tariffs",
+      "details": "The current crafts page lists example charges but has no explicit 2026 year. Ride prices and all-workshop pricing were not verified.",
+      "article_treatment": "Refer readers to the specific activity and on-site price display; do not publish those amounts as established 2026 prices.",
+      "source_ids": [
+        "children-crafts"
+      ]
+    },
+    {
+      "topic": "Feuerzangenbowle New Year’s Eve participation",
+      "status": "specific_ticket_or_reservation_condition_not_found",
+      "verified_fact": "Starts at 18:00 on 31 December, open end",
+      "article_treatment": "No invented ticket, reservation obligation or fixed closing time. Consult organizer for changes.",
+      "source_ids": [
+        "feuer-organizer"
+      ]
+    },
+    {
+      "topic": "Cup deposits and card acceptance",
+      "status": "no_uniform_2026_amount_or_rules_verified",
+      "article_treatment": "Deposit can be separate from drink cost; ask the stall for amount and return location. Do not guarantee universal card acceptance or cup interchangeability."
+    },
+    {
+      "topic": "January 2027",
+      "status": "regular_continuation_not_announced",
+      "article_treatment": "Open-end New Year’s Eve is not evidence of continuing normal January operations.",
+      "source_ids": [
+        "feuer-organizer"
+      ]
+    }
+  ],
+  "editorial_estimates": {
+    "not_official_tariffs_or_promises": true,
+    "adult_food_drink_budgets_eur": [
+      {
+        "plan": "Short stop",
+        "range": [
+          15,
+          25
+        ]
+      },
+      {
+        "plan": "Multiple food/drink stops",
+        "range": [
+          25,
+          40
+        ]
+      }
+    ],
+    "excluded_costs": [
+      "Transport",
+      "Accommodation",
+      "Souvenirs",
+      "Deposits not yet returned"
+    ],
+    "children_activities": "Extra household allowance depending on activities and number of rides; no fixed price invented",
+    "walking_and_stay_times": "Editor planning estimates; walking separated from time spent at venues, with crowd and queue time additional",
+    "source_status": "Editorial planning judgement, clearly labelled in the article rather than presented as organizer-confirmed prices"
+  },
+  "metadata_scope": {
+    "factual_verification_date": "2026-12-06",
+    "visual_edit_date_separate": true,
+    "can_update_for_checked_facts": [
+      "Venue schedules and exceptions",
+      "Venue identification",
+      "Christkind programme",
+      "Taler conditions",
+      "Current transport construction guidance",
+      "History correction",
+      "Food description and current offering",
+      "Free children post-office activity"
+    ],
+    "cannot_infer_verified_from_edit_date": [
+      "Uniform admission conditions",
+      "Undated activity prices",
+      "Uniform deposits",
+      "Unannounced future opening",
+      "Photography capture year or rights"
+    ]
+  },
+  "sources": [
+    {
+      "id": "main-market",
+      "url": "https://www.christkindlesmarkt.de/",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "2026 market dates and hours",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Main market period",
+        "Normal opening hours",
+        "Opening-day extended hours",
+        "Christmas Eve closing time",
+        "Opening prologue already held"
+      ]
+    },
+    {
+      "id": "city-press-20261123",
+      "url": "https://www.nuernberg.de/presse/mitteilungen/pm_28559.html",
+      "publisher": "Stadt Nürnberg",
+      "title": "Der Nürnberger Christkindlesmarkt 2026",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Press release dated 23 November 2026",
+        "Opening day until 22:00",
+        "Subsequent normal hours and final day",
+        "Christkind visits"
+      ]
+    },
+    {
+      "id": "city-details-2026",
+      "url": "https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/26_ckm_details.pdf",
+      "publisher": "Stadt Nürnberg",
+      "title": "Nürnberger Christkindlesmarkt 2026: Daten und Fakten",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Document dated 23 November 2026",
+        "Opening ceremony trading interruption",
+        "Main market and Sister Cities final days"
+      ]
+    },
+    {
+      "id": "city-outlook-2026",
+      "url": "https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_26_ausblick.pdf",
+      "publisher": "Stadt Nürnberg",
+      "title": "Ausblick auf den Nürnberger Christkindlesmarkt 2026",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Season dates",
+        "Historical setting and products"
+      ],
+      "limitations": [
+        "Opening-day hours are superseded by the 23 November press release and current official homepage."
+      ]
+    },
+    {
+      "id": "children-hours",
+      "url": "https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Öffnungszeiten Nürnberger Kinderweihnacht",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Children market period",
+        "Christmas Eve hours",
+        "25 December closure",
+        "26–30 December reduced hours"
+      ]
+    },
+    {
+      "id": "children-english",
+      "url": "https://www.christkindlesmarkt.de/en/for-children/children-s-christmas-market-kinderweihnacht-1.2373258",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Children’s Christmas Market Kinderweihnacht",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Children market setting and activities",
+        "English holiday schedule",
+        "Christkind invites children for a free carousel ride during its visit"
+      ],
+      "limitations": [
+        "This free ride must not be generalized to all carousel rides."
+      ]
+    },
+    {
+      "id": "sister-cities-city",
+      "url": "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html",
+      "publisher": "Stadt Nürnberg, Internationale Beziehungen",
+      "title": "Markt der Partnerstädte 2026",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Rathausplatz location",
+        "27 November–23 December period",
+        "2026 performances and participating cities"
+      ],
+      "limitations": [
+        "The linked English PDF is dated 2023; it was not used for 2026 dates or hours."
+      ]
+    },
+    {
+      "id": "sister-cities-hours",
+      "url": "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/",
+      "publisher": "Congress- und Tourismus-Zentrale Nürnberg",
+      "title": "Markt der Partnerstädte",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Venue period",
+        "Daily 10:00–21:00"
+      ],
+      "limitations": [
+        "A link label refers to a 2025 stall map; the separate 2026 official plan was used instead."
+      ]
+    },
+    {
+      "id": "sister-cities-offerings",
+      "url": "https://www.christkindlesmarkt.de/der-markt/markt-der-partnerstaedte/internationales-flair-am-markt-der-partnerstadte-1.11544587",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Internationales Flair am Markt der Partnerstädte",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "2026 international foods and crafts",
+        "Saitama examples",
+        "Changes in stall products and operators during the season"
+      ]
+    },
+    {
+      "id": "regional-organizer",
+      "url": "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt",
+      "publisher": "Europäische Metropolregion Nürnberg, Original Regional",
+      "title": "Original Regional auf dem Nürnberger Christkindlesmarkt",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "2026 rotating exhibitors",
+        "Regional foods, drinks and crafts",
+        "Niches at St. Sebald opposite the old town hall"
+      ]
+    },
+    {
+      "id": "regional-hours",
+      "url": "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/",
+      "publisher": "Congress- und Tourismus-Zentrale Nürnberg",
+      "title": "Original Regional",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "27 November–23 December period",
+        "Daily 10:00–21:00"
+      ]
+    },
+    {
+      "id": "regional-market-site",
+      "url": "https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/original-regional-genuss-aus-der-region-1.2425789",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Original Regional: Genuss aus der Region",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Four booths",
+        "Niches of St. Sebald",
+        "2026 period and changing suppliers"
+      ]
+    },
+    {
+      "id": "feuer-organizer",
+      "url": "https://www.nuernberger-feuerzangenbowle.de/",
+      "publisher": "Die Kessel GbR",
+      "title": "Nürnberger Feuerzangenbowle 2026",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "27 November–31 December period",
+        "Weekday opening patterns",
+        "24–31 December exceptions",
+        "Zwischen den Fleischbänken location"
+      ],
+      "limitations": [
+        "No general-entry fee, admission booking or New Year’s Eve ticket condition was explicitly published in the opened page."
+      ]
+    },
+    {
+      "id": "feuer-market-site",
+      "url": "https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/die-grosste-feuerzangenbowle-der-welt-1.2242934",
+      "publisher": "Nürnberger Christkindlesmarkt official website; organizer advertisement",
+      "title": "Die größte Feuerzangenbowle der Welt",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Schedule matching the organizer",
+        "2026 weekday/date references for Christmas and New Year",
+        "Rum-soaked sugar method",
+        "Riverside event setting"
+      ]
+    },
+    {
+      "id": "feuer-tourism-location",
+      "url": "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/die-groesste-feuerzangenbowle-der-welt/",
+      "publisher": "Congress- und Tourismus-Zentrale Nürnberg",
+      "title": "Die Nürnberger Feuerzangenbowle",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Venue location",
+        "Drink ingredients and preparation",
+        "Season period"
+      ],
+      "limitations": [
+        "Published hours conflict with the organizer and the 2026 brochure. This page was not adopted as the scheduling authority."
+      ]
+    },
+    {
+      "id": "feuer-tourism-event",
+      "url": "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/veranstaltungen/60197/",
+      "publisher": "Congress- und Tourismus-Zentrale Nürnberg",
+      "title": "Nürnberger Feuerzangenbowle 2026",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "27 November–31 December dates",
+        "Organizer and location",
+        "Film shown around the stalls"
+      ]
+    },
+    {
+      "id": "programme-2026",
+      "url": "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf",
+      "publisher": "Congress- und Tourismus-Zentrale Nürnberg",
+      "title": "2026 official Christmas programme brochure",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Christkind visits only 1–23 December",
+        "Opening day of children market until 22:00",
+        "Children market holiday hours",
+        "Drei im Weggla serving",
+        "Feuerzangenbowle hours matching organizer",
+        "Food and souvenir context"
+      ],
+      "limitations": [
+        "PDF page numbers used in this audit are zero-based: Christkind p3, Kinderweihnacht p7, sausage p10, Feuerzangenbowle p12."
+      ]
+    },
+    {
+      "id": "stall-plan-2026",
+      "url": "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf",
+      "publisher": "Congress- und Tourismus-Zentrale Nürnberg",
+      "title": "2026 official stall plan",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Current-season stall locations and product categories",
+        "Sausages, gingerbread, roasted almonds, punch and hot apple drinks"
+      ],
+      "limitations": [
+        "The plan states October 2026 and that changes may occur. It is not evidence that every product is available at every time."
+      ]
+    },
+    {
+      "id": "christkind-visits",
+      "url": "https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/das-christkind-auf-der-kinderweihnacht-1.8337339",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Das Christkind auf der Kinderweihnacht",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Visits begin 1 December 2026",
+        "Tuesday–Friday at 14:30 on the children market and around 15:00 on Hauptmarkt"
+      ],
+      "limitations": [
+        "The explicit 23 December end date is corroborated by the 2026 brochure."
+      ]
+    },
+    {
+      "id": "stage-programme",
+      "url": "https://www.christkindlesmarkt.de/das-programm-auf-der-christkindlesmarkt-buhne-1.13842567",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Das Programm auf der Christkindlesmarkt-Bühne",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "28 November–24 December performances before Frauenkirche",
+        "Performances several times per day",
+        "Link to 2026 programme and on-site schedule"
+      ]
+    },
+    {
+      "id": "tokens-and-market",
+      "url": "https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html",
+      "publisher": "Stadt Nürnberg, Nürnberger Märkte",
+      "title": "Nürnberger Christkindlesmarkt 2026 and Christkindlesmarkt-Taler",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Token denomination, pack price and participating venues",
+        "Wöhrl sales start and availability",
+        "Temporary bus stops"
+      ]
+    },
+    {
+      "id": "official-transport",
+      "url": "https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Mit dem ÖPNV vor Ort unterwegs",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Station-to-market approximate walk times",
+        "Lorenzer Passage works",
+        "Restricted lift access and Galeria hours",
+        "Alternative stations",
+        "P+R recommendation"
+      ],
+      "limitations": [
+        "Current page read on the verification date; transport section does not carry an explicit 2026 year. Corroborated with the current 2026 municipal page and brochure."
+      ]
+    },
+    {
+      "id": "city-current-market",
+      "url": "https://www.nuernberg.de/internet/stadtportal/christkindlesmarkt.html",
+      "publisher": "Stadt Nürnberg",
+      "title": "Nürnberger Christkindlesmarkt: current city information",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "2026 main market information",
+        "U1 construction routes and lift limits",
+        "Bus 46/47 temporary Rathaus stop in Tetzelgasse",
+        "Public toilet locations"
+      ]
+    },
+    {
+      "id": "vag-park-ride",
+      "url": "https://www.vag.de/mit-uns-unterwegs/park-ride",
+      "publisher": "VAG Verkehrs-Aktiengesellschaft",
+      "title": "Park & Ride",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Official current P+R information page available"
+      ],
+      "limitations": [
+        "No blanket parking price or guaranteed space availability verified. The VAG Christmas-market arrival page could not be opened; municipal and official-market transport pages were used instead."
+      ]
+    },
+    {
+      "id": "history-research",
+      "url": "https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745",
+      "publisher": "Nürnberger Christkindlesmarkt official website, reporting Stadtarchiv Nürnberg and Germanisches Nationalmuseum research",
+      "title": "Neue Erkenntnisse zur Geschichte des Nürnberger Christkindlesmarkts",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Earliest surviving evidence reassessed as 1678",
+        "1628 excluded after checking inscription and named persons’ life dates",
+        "2028 described as 350th anniversary"
+      ],
+      "limitations": [
+        "The source discusses 2028 explicitly but does not state a 2026 publication date. Evidence date is not a proven founding date."
+      ]
+    },
+    {
+      "id": "sausage",
+      "url": "https://www.christkindlesmarkt.de/nurnberger-bratwurste-tradition-seit-uber-700-jahren-1.4814421",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Nürnberger Bratwürste",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Small, finger-sized local sausages",
+        "Drei im Weggla ordering and market serving"
+      ],
+      "limitations": [
+        "Current offering corroborated by the 2026 brochure and stall plan."
+      ]
+    },
+    {
+      "id": "lebkuchen",
+      "url": "https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/nurnberger-lebkuchen-viel-kostliches-auf-einer-oblate-1.2233589",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Nürnberger Lebkuchen: Viel Köstliches auf einer Oblate",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Wafer-based local spiced gingerbread tradition"
+      ],
+      "limitations": [
+        "No health claims from this page were adopted. Current offering corroborated by the 2026 stall plan."
+      ]
+    },
+    {
+      "id": "mulled-wine",
+      "url": "https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Wärmender Glühwein schön verpackt",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Mulled-wine varieties",
+        "Alcohol-free alternatives",
+        "2026 cup context"
+      ],
+      "limitations": [
+        "No uniform 2026 cup-deposit amount or universal return rule verified."
+      ]
+    },
+    {
+      "id": "feuer-drink",
+      "url": "https://www.nuernberger-feuerzangenbowle.de/bowle.html",
+      "publisher": "Die Kessel GbR",
+      "title": "Unsere Bowle und der Kessel",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Rum-soaked sugar burns above wine and melts into it"
+      ],
+      "limitations": [
+        "Recipe explanation is not dated to 2026; it is the current organizer description."
+      ]
+    },
+    {
+      "id": "feuer-kinderpunsch",
+      "url": "https://www.nuernberger-feuerzangenbowle.de/b2b-gutscheine.html",
+      "publisher": "Die Kessel GbR",
+      "title": "B2B-Gutscheine für Feuerzangenbowle und Kinderpunsch",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Kinderpunsch offered",
+        "Voucher validity expressly limited to 2026"
+      ],
+      "limitations": [
+        "B2B drink vouchers are not admission tickets or reservations. Their prices were not treated as guaranteed retail stall prices."
+      ]
+    },
+    {
+      "id": "prune-figures",
+      "url": "https://www.christkindlesmarkt.de/die-welt-der-zwetschgenmannle-1.1686043",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Die Welt der Zwetschgenmännle",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Decorative figures made using prunes, figs and walnuts",
+        "Modern figures are unsuitable for eating"
+      ],
+      "limitations": [
+        "Souvenir/craft classification only; undated prices were not adopted."
+      ]
+    },
+    {
+      "id": "gold-angels",
+      "url": "https://www.christkindlesmarkt.de/ihr-besuch/shoppen-schenken/ein-goldener-himmelsbote-der-nurnberger-rauschgoldengel-1.2235837",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Der Nürnberger Rauschgoldengel",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Large suspended Rauschgoldengel guide visitors toward the markets",
+        "Decoration is distinct from the Christkind performer",
+        "Modern souvenirs can use paper rather than metal"
+      ]
+    },
+    {
+      "id": "children-post-office",
+      "url": "https://www.mfk-nuernberg.de/christkindlesmarkt/",
+      "publisher": "Museum für Kommunikation Nürnberg",
+      "title": "Das Museum rund um den Christkindlesmarkt",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Museums-Kinderpost at Hans-Sachs-Platz, booth 10",
+        "Free visit and free mailing of wish letters to the Christkind",
+        "Normal postage for personal mail to others"
+      ],
+      "limitations": [
+        "Its opening-hour summary does not match the dedicated market page for 26–30 December, and an event lists Sunday 14 December although that date is Monday in 2026. Neither conflicting timetable was copied."
+      ]
+    },
+    {
+      "id": "children-crafts",
+      "url": "https://www.christkindlesmarkt.de/fuer-kinder/mitmachbuden-fur-kleine-handwerker-und-hobbykunstler-1.3224776",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "Mitmachbuden für kleine Handwerker und Hobbykünstler",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": null,
+      "verified_scope": [
+        "Baking, candle-making and other hands-on activities",
+        "Specific Nikolaus gift presentation by appointment"
+      ],
+      "limitations": [
+        "Page publishes activity prices without an explicit 2026 year; these were not adopted as verified 2026 tariffs. Appointment requirements must not be generalized to all activities."
+      ]
+    },
+    {
+      "id": "official-faq",
+      "url": "https://www.christkindlesmarkt.de/service/faq-haufig-gestellte-fragen-1.8005963",
+      "publisher": "Nürnberger Christkindlesmarkt official website",
+      "title": "FAQ: Häufig gestellte Fragen",
+      "checked_on": "2026-12-06",
+      "body_opened_and_read": true,
+      "explicit_event_year_in_relevant_body": 2026,
+      "verified_scope": [
+        "Toilets by town hall and behind Frauenkirche",
+        "Children market 2026 period",
+        "Christkind visit information"
+      ],
+      "limitations": [
+        "No explicit blanket free-admission or no-booking statement found."
+      ]
+    }
+  ]
+}

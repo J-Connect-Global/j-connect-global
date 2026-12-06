@@ -3,3 +3,4 @@ RELEASE_SCOPE=E035_ONLY
 BATCH_TRACKING_PR=678
 SOURCE_PR=672
 RETRY_REASON=diagnose_main_photo_catalog_reference
+RETRY_REASON=stage_untracked_hero_and_venues_before_build

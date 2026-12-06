@@ -601,19 +601,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden%2C_Striezelmarkt_--_2023_--_9362.jpg",
-      "author": "Dietmar Rabich",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
-      "files": [
-        "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
-        "/assets/img/events/dresden-striezelmarkt-2026-guide-768w.webp",
-        "/assets/img/events/dresden-striezelmarkt-2026-guide-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market%2C_Frankfurt_am_Main_(LRM_20241212_205503-2).jpg",
       "author": "Matti Blume",
       "license": "CC BY-SA 4.0",

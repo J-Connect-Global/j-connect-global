@@ -1179,7 +1179,7 @@ function renderLearnDialogue(rows, context) {
   const variantTabs = variants ? `<div class="learn-dialogue-tabs" role="tablist" aria-label="会話パターン">${variantTitles.map((label, number) => `<button type="button" role="tab" id="${panelId}-tab-${number}" aria-controls="${panelId}-panel" aria-selected="${number === 0}" tabindex="${number === 0 ? 0 : -1}" data-learn-variant="${number}"><small>パターン ${number + 1}</small><span>${escapeHtml(label)}</span></button>`).join('')}</div>` : '';
   if (variants) renderedVariantSets[id] = variants.alternatives.map(set => ({ title: set.title, turns: set.turns.map(([role, de, ja]) => ({ role, de, ja, own: OWN_DIALOGUE_ROLES.test(role), voice: OWN_DIALOGUE_ROLES.test(role) ? 'standard' : 'dialogue' })) }));
   const variantData = variants ? ` data-learn-variant-key="${escapeAttribute(id)}"` : '';
-  const citation = `<p class="learn-dialogue-source"><span>掲載記事</span> <a href="${escapeAttribute(sourceLink)}">${escapeHtml(context.item.title)}</a></p>`;
+  const citation = `<p class="learn-dialogue-source"><span>掲載記事</span> <a href="${escapeAttribute(sourceLink)}">${escapeHtml(context.item.slug === 'christmas-market-phrases' ? 'クリスマスマーケットのドイツ語' : context.item.title)}</a></p>`;
   const messages = rows.map(([role, german, japanese]) => {
     const own = OWN_DIALOGUE_ROLES.test(role);
     const template = stripInlineMarkdown(german);

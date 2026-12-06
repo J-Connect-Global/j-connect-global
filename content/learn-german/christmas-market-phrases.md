@@ -30,36 +30,34 @@ image_url: "/assets/img/events/gluehwein-christmas-market-guide.webp"
 
 ## まず覚える12のフレーズ
 
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Einen Glühwein, bitte. | グリューワインを1杯お願いします。 |
-| Einen Kinderpunsch, bitte. | キンダープンシュを1杯お願いします。 |
-| Ohne Schuss, bitte. | 追加のお酒なしでお願いします。 |
-| Ist das wirklich komplett alkoholfrei? | 本当に完全にアルコールなしですか？ |
-| Wie viel kostet das? | これはいくらですか？ |
-| Wie hoch ist das Pfand? | デポジットはいくらですか？ |
-| Kann ich mit Karte bezahlen? | カードで払えますか？ |
-| Wo kann ich die Tasse zurückgeben? | カップはどこで返却できますか？ |
-| Darf ich die Tasse als Andenken behalten? | カップを記念品として持ち帰ってもいいですか？ |
-| Eine Portion Reibekuchen, bitte. | ライベクーヘンを1人前お願いします。 |
-| Ist hier noch frei? | ここは空いていますか？ |
-| Könnten Sie das bitte wiederholen? | もう一度言っていただけますか？ |
+- `Einen Glühwein, bitte.` グリューワインを1杯お願いします。
+- `Einen Kinderpunsch, bitte.` キンダープンシュを1杯お願いします。
+- `Ohne Schuss, bitte.` 追加のお酒なしでお願いします。
+- `Ist das wirklich komplett alkoholfrei?` 本当に完全にアルコールなしですか？
+- `Wie viel kostet das?` これはいくらですか？
+- `Wie hoch ist das Pfand?` デポジットはいくらですか？
+- `Kann ich mit Karte bezahlen?` カードで払えますか？
+- `Wo kann ich die Tasse zurückgeben?` カップはどこで返却できますか？
+- `Darf ich die Tasse als Andenken behalten?` カップを記念品として持ち帰ってもいいですか？
+- `Eine Portion Reibekuchen, bitte.` ライベクーヘンを1人前お願いします。
+- `Ist hier noch frei?` ここは空いていますか？
+- `Könnten Sie das bitte wiederholen?` もう一度言っていただけますか？
 
 ## 会場に着いたら：案内板・営業時間・列
 
 **語彙・看板表現**
 
-- `der Weihnachtsmarkt` / `die Weihnachtsmärkte` クリスマスマーケット
-- `der Stand` / `die Stände` 屋台・出店
-- `die Bude` / `die Buden` 小さな屋台（口語的）
-- `die Schlange` / `die Schlangen` 行列
-- `der Eingang` / `die Eingänge` 入口
-- `der Ausgang` / `die Ausgänge` 出口
+- `der Weihnachtsmarkt, die Weihnachtsmärkte` クリスマスマーケット
+- `der Stand, die Stände` 屋台・出店
+- `die Bude, die Buden` 小さな屋台（口語的）
+- `die Schlange, die Schlangen` 行列
+- `der Eingang, die Eingänge` 入口
+- `der Ausgang, die Ausgänge` 出口
 - `die Öffnungszeiten (Plural)` 営業時間
-- `der Stehtisch` / `die Stehtische` 立ち飲み用テーブル
-- `der Lageplan` / `die Lagepläne` 会場案内図
-- `der Treffpunkt` / `die Treffpunkte` 集合場所
-- `die Bühne` / `die Bühnen` ステージ
+- `der Stehtisch, die Stehtische` 立ち飲み用テーブル
+- `der Lageplan, die Lagepläne` 会場案内図
+- `der Treffpunkt, die Treffpunkte` 集合場所
+- `die Bühne, die Bühnen` ステージ
 
 **実践フレーズ**
 
@@ -87,8 +85,8 @@ image_url: "/assets/img/events/gluehwein-christmas-market-guide.webp"
 - `der Eierpunsch` 卵を使う温かいプンシュ（通常はアルコール入り）
 - `der Schuss` 追加する少量のお酒
 - `die Sahne` クリーム
-- `die Tasse` / `die Tassen` 持ち手付きカップ
-- `der Becher` / `die Becher` カップ・容器
+- `die Tasse, die Tassen` 持ち手付きカップ
+- `der Becher, die Becher` カップ・容器
 
 Mit Schuss? は、ラム酒やアマレットなどを追加するか尋ねる表現です。Ohne Schuss は追加しないという意味で、元のグリューワインがノンアルコールになるわけではありません。アルコールを避ける必要がある場合は飲み物そのものの原材料を確認し、分からなければ別の飲み物を選びましょう。
 
@@ -146,10 +144,10 @@ Pfand はカップなどを返したときに返金される預かり金です�
 **語彙・看板表現**
 
 - `das Pfand` デポジット・預かり金
-- `die Pfandmarke` / `die Pfandmarken` 返却用の目印・トークン
+- `die Pfandmarke, die Pfandmarken` 返却用の目印・トークン
 - `die Pfandrückgabe` デポジット返却
-- `die Rückgabestelle` / `die Rückgabestellen` 返却場所
-- `das Andenken` / `die Andenken` 記念品
+- `die Rückgabestelle, die Rückgabestellen` 返却場所
+- `das Andenken, die Andenken` 記念品
 - `das Wechselgeld` お釣り
 
 **実践フレーズ**
@@ -192,31 +190,31 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 **語彙・看板表現**
 
-- `die Bratwurst` / `die Bratwürste` 焼きソーセージ
+- `die Bratwurst, die Bratwürste` 焼きソーセージ
 - `die Currywurst` カレー風味のソースをかけたソーセージ
-- `das Brötchen` / `die Brötchen` 小型パン
-- `der Reibekuchen` / `die Reibekuchen` じゃがいもの揚げ焼き
-- `der Kartoffelpuffer` / `die Kartoffelpuffer` じゃがいもの揚げ焼き（別の呼び方）
+- `das Brötchen, die Brötchen` 小型パン
+- `der Reibekuchen, die Reibekuchen` じゃがいもの揚げ焼き
+- `der Kartoffelpuffer, die Kartoffelpuffer` じゃがいもの揚げ焼き（別の呼び方）
 - `das Apfelmus` りんごのピューレ
 - `der Flammkuchen` 薄い生地の焼き料理
 - `der Flammlachs` 火で炙ったサーモン
 - `die Champignons (Plural)` マッシュルーム
 - `der Lángos` ハンガリー風揚げパン
-- `die Brezel` / `die Brezeln` プレッツェル
+- `die Brezel, die Brezeln` プレッツェル
 - `die gebrannten Mandeln (Plural)` 砂糖がけローストアーモンド
-- `der Lebkuchen` / `die Lebkuchen` 香辛料入りの焼き菓子
-- `das Lebkuchenherz` / `die Lebkuchenherzen` ハート形のレープクーヘン
-- `der Stollen` / `die Stollen` シュトレン
+- `der Lebkuchen, die Lebkuchen` 香辛料入りの焼き菓子
+- `das Lebkuchenherz, die Lebkuchenherzen` ハート形のレープクーヘン
+- `der Stollen, die Stollen` シュトレン
 - `die Printen (Plural)` アーヘン名物の香辛料菓子
 - `die Maronen (Plural)` 食用の栗
-- `die Waffel` / `die Waffeln` ワッフル
-- `der Crêpe` / `die Crêpes` クレープ
+- `die Waffel, die Waffeln` ワッフル
+- `der Crêpe, die Crêpes` クレープ
 - `der Baumstriezel` 筒状に焼いた甘い菓子
-- `die Schokofrucht` / `die Schokofrüchte` チョコレートがけ果物
+- `die Schokofrucht, die Schokofrüchte` チョコレートがけ果物
 - `der Senf` マスタード
 - `der Speck` ベーコン類
-- `die Portion` / `die Portionen` 1人前・一皿分
-- `die Tüte` / `die Tüten` 袋
+- `die Portion, die Portionen` 1人前・一皿分
+- `die Tüte, die Tüten` 袋
 
 ![ハンブルクのクリスマスマーケットで焼かれるブラートヴルスト（2025年）](/assets/images/events/christmas-market-food-guide-1.webp "ハンブルクのクリスマスマーケットで焼かれるブラートヴルスト（2025年）。")
 
@@ -298,7 +296,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 - `inklusive Pfand` デポジット込み
 - `zzgl. Pfand (zuzüglich Pfand)` デポジット別
 - `ausverkauft` 売り切れ
-- `der Kassenbon` / `die Kassenbons` レシート
+- `der Kassenbon, die Kassenbons` レシート
 
 **実践フレーズ**
 
@@ -323,16 +321,16 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 - `das Kunsthandwerk` 手工芸品
 - `der Weihnachtsbaumschmuck` クリスマスツリーの飾り
-- `die Christbaumkugel` / `die Christbaumkugeln` クリスマスツリー用の球形飾り
-- `der Nussknacker` / `die Nussknacker` くるみ割り人形
-- `das Räuchermännchen` / `die Räuchermännchen` お香を焚く伝統人形
-- `die Weihnachtspyramide` / `die Weihnachtspyramiden` ろうそくなどで回るクリスマス飾り
-- `der Schwibbogen` / `die Schwibbögen` 弧状の照明飾り
-- `die Schneekugel` / `die Schneekugeln` スノードーム
-- `die Kerze` / `die Kerzen` ろうそく
-- `der Adventskranz` / `die Adventskränze` アドベントのリース
-- `die Krippe` / `die Krippen` キリスト降誕の飾り
-- `das Geschenk` / `die Geschenke` プレゼント
+- `die Christbaumkugel, die Christbaumkugeln` クリスマスツリー用の球形飾り
+- `der Nussknacker, die Nussknacker` くるみ割り人形
+- `das Räuchermännchen, die Räuchermännchen` お香を焚く伝統人形
+- `die Weihnachtspyramide, die Weihnachtspyramiden` ろうそくなどで回るクリスマス飾り
+- `der Schwibbogen, die Schwibbögen` 弧状の照明飾り
+- `die Schneekugel, die Schneekugeln` スノードーム
+- `die Kerze, die Kerzen` ろうそく
+- `der Adventskranz, die Adventskränze` アドベントのリース
+- `die Krippe, die Krippen` キリスト降誕の飾り
+- `das Geschenk, die Geschenke` プレゼント
 - `die Geschenkverpackung` 贈り物用包装
 
 **実践フレーズ**
@@ -366,15 +364,15 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 **語彙・看板表現**
 
-- `das Kinderkarussell` / `die Kinderkarussells` 子ども向けメリーゴーラウンド
-- `das Riesenrad` / `die Riesenräder` 観覧車
-- `die Eisbahn` / `die Eisbahnen` アイススケートリンク
-- `der Kinderwagen` / `die Kinderwagen` ベビーカー
-- `der Wickelraum` / `die Wickelräume` おむつ替え室
-- `die Toilette` / `die Toiletten` トイレ
+- `das Kinderkarussell, die Kinderkarussells` 子ども向けメリーゴーラウンド
+- `das Riesenrad, die Riesenräder` 観覧車
+- `die Eisbahn, die Eisbahnen` アイススケートリンク
+- `der Kinderwagen, die Kinderwagen` ベビーカー
+- `der Wickelraum, die Wickelräume` おむつ替え室
+- `die Toilette, die Toiletten` トイレ
 - `der Sicherheitsdienst` 警備スタッフ
 - `die Information` 案内所
-- `das Fundbüro` / `die Fundbüros` 遺失物取扱所
+- `das Fundbüro, die Fundbüros` 遺失物取扱所
 
 **実践フレーズ**
 

@@ -64,6 +64,8 @@ jobs:
           git add docs/content-reviews/2026-12-06-munich-photo-sources.json
           git add docs/content-reviews/2026-12-06-munich-december-guide.md
           git add content/article-photo-credits.json
+          git add germany/ja/events/munich-christmas-markets-2026-guide/index.html
+          git add germany/en/events/munich-christmas-markets-2026-guide/index.html
           git diff --exit-code
           git diff --cached --stat
           git config user.name 'J-Connect E035 Release Robot'

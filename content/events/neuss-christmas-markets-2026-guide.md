@@ -178,11 +178,11 @@ Neuss Hbfを起点に①②の中心街へ移動し、④Neusser Weyheと⑤Am R
 
 掲載した実写真は2007年の①市場風景、2025年の③周辺の教会、2015年の④周辺の教会、2023年の⑤旧競馬場施設です。どの写真も2026年の開催を撮影したものではありません。ウェブ用にトリミング・縮小・WebP変換を行った写真と、会場の実景ではないAIイラストを明確に区別しています。
 
-- ① [Neuss, Weihnachtsmarkt (2007) — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_(2007).jpg) — Helmut Wessels（Confessio）、Public Domain。
+- ① [Neuss, Weihnachtsmarkt (2007) — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_%282007%29.jpg) — Helmut Wessels（Confessio）、Public Domain。
 
 - ③ [2025 Quirinusmünster Neuss — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2025_Quirinusm%C3%BCnster_Neuss.jpg) — Chris06、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
-- ④ [St. Josef (Neuss) (3) — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St._Josef_(Neuss)_(3).jpg) — Chris06、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+- ④ [St. Josef (Neuss) (3) — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St._Josef_%28Neuss%29_%283%29.jpg) — Chris06、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
 - ⑤ [Neuss-Rennbahn-Tribuene — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neuss-Rennbahn-Tribuene.jpg) — Solches、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 

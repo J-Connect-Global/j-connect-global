@@ -19,6 +19,7 @@ const approvedIllustrations = {
   berlin: '/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp',
   frankfurt: '/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp',
   cologne: '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp',
+  dresden: '/assets/images/events/dresden-christmas-market-3d-winter-ja-20261206.webp',
   duesseldorf: '/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp'
 };
 const errors = [];

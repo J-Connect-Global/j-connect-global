@@ -2031,6 +2031,23 @@
       "article_path": "content/events/dresden-striezelmarkt-2026-guide.md",
       "article_path_en": "content/english/events/dresden-striezelmarkt-2026-guide.json",
       "article_url_en": "https://j-connect-global.com/germany/en/events/dresden-striezelmarkt-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/dresden-christmas-market-3d-winter-ja-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 661410,
+        "sha256": "0232dff1fa470895d79c7f3caa72e549d711d9c227f5f22d0513e88ff9509bff",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/dresden-christmas-market-3d-winter-en-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 655718,
+            "sha256": "109cd4461db56dcb7e248ddc1a05384ab307dadfdc29444c202edee3e74ac290"
+          }
+        }
+      },
       "map_revision_date": "2026-12-06"
     },
     {

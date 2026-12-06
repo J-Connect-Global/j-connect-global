@@ -32,7 +32,8 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'berlin-christmas-markets-2026-guide',
   'hamburg-christmas-markets-2026-guide',
   'stuttgart-christmas-market-2026-guide',
-  'frankfurt-christmas-market-2026-guide'
+  'frankfurt-christmas-market-2026-guide',
+  'munich-christmas-markets-2026-guide'
 ]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['christmas-markets-duesseldorf', new Map([
@@ -46,6 +47,10 @@ const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['aachen-christmas-market-2026-guide', new Map([
     ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
     ['2026年の開催日程・営業時間早見表', '2026年の開催情報']
+  ])],
+  ['munich-christmas-markets-2026-guide', new Map([
+    ['会場マップとアクセス', '会場マップと番号一覧'],
+    ['開催日程・営業時間の早見表', '2026年の開催情報']
   ])],
   ['berlin-christmas-markets-2026-guide', new Map([
     ['会場マップと公共交通アクセス', '会場マップと番号一覧'],

@@ -2662,6 +2662,16 @@
     .article-hero-frame:has(> img[src$="/german-regional-cuisine-guide/regional-table.webp"]){aspect-ratio:2 / 1;}
   }
 
+  /* Keep the Munich tree and the stalls below it in the complete night view. */
+  .article-hero-frame:has(> img[src$="/munich-christmas-market-hero-20261206.webp"]){
+    aspect-ratio:auto;
+  }
+
+  .article-hero-frame > img[src$="/munich-christmas-market-hero-20261206.webp"]{
+    min-height:0;
+    height:auto;
+  }
+
   .article-image-caption{
     margin:0;
     color:var(--article-muted, #4f5f70);

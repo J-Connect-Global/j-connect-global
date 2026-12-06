@@ -1,0 +1,60 @@
+name: Batch 1 live production map verification
+on:
+  push:
+    branches:
+      - qa/xmas-map-batch1-live-20261206
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '36882939d0659f0ec1d5c995ff8b6efeb382e95c'
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Confirm exact deployed manifest SHA
+        run: node scripts/verify-deployment-sha.mjs --expected-sha '36882939d0659f0ec1d5c995ff8b6efeb382e95c' --attempts 60 --delay-ms 5000
+      - name: Verify all four public localized HTML pages and exact WebP bytes
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {createHash} from 'node:crypto';
+          import {readFileSync} from 'node:fs';
+          const origin='https://j-connect-global.com';
+          const expected='36882939d0659f0ec1d5c995ff8b6efeb382e95c';
+          const data=JSON.parse(readFileSync('content/christmas-maps/venues.json','utf8'));
+          async function get(path) {
+            const url=new URL(path,origin);
+            url.searchParams.set('deployment_check',expected);
+            const res=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(20000),headers:{'user-agent':'J-Connect release verification'}});
+            assert.equal(res.status,200,url.href);
+            return res;
+          }
+          for (const id of ['frankfurt','dresden']) {
+            const city=data.cities.find(c=>c.city===id);
+            for (const lang of ['ja','en']) {
+              const asset=lang==='ja'?city.article_display_image:city.article_display_image.localized.en;
+              const page='/germany/'+lang+'/events/'+city.article_slug+'/';
+              const html=await (await get(page)).text();
+              assert.ok(html.includes('src="'+asset.path+'"'),page+' localized map missing');
+              assert.ok(html.includes('href="'+asset.path+'"'),page+' map zoom link missing');
+              assert.ok(html.includes('OpenStreetMap contributors'),page+' OSM attribution missing');
+              assert.ok(html.includes('google.com/maps/search/'),page+' Google Maps links missing');
+              const res=await get(asset.path);
+              assert.ok((res.headers.get('content-type')||'').includes('image/webp'),asset.path+' invalid MIME');
+              const bytes=Buffer.from(await res.arrayBuffer());
+              assert.equal(bytes.length,asset.bytes,asset.path+' byte count');
+              assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256,asset.path+' SHA256');
+              console.log('PASS HTTP 200, localized HTML + zoom + OSM + links + exact WebP SHA256: '+origin+page+' => '+asset.path);
+            }
+          }
+          const manifest=await (await get('/deployment-manifest.json')).json();
+          assert.equal(manifest.commit_sha,expected,'Deployment SHA changed during verification');
+          console.log('LIVE VERIFIED '+expected+' — 4 pages and 4 exact map assets');
+          NODE

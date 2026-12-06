@@ -21,7 +21,8 @@ const approvedIllustrations = {
   cologne: '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp',
   dresden: '/assets/images/events/dresden-christmas-market-3d-winter-ja-20261206.webp',
   duesseldorf: '/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp',
-  stuttgart: '/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp'
+  stuttgart: '/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp',
+  hamburg: '/assets/images/events/hamburg-christmas-market-3d-winter-ja-20261206.webp'
 };
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); return Boolean(condition); };

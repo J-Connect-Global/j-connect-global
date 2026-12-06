@@ -1,0 +1,40 @@
+{
+  "article_id": "E022",
+  "edited_on": "2026-12-06",
+  "asset_type": "AI-generated food illustration",
+  "tool": "Built-in image_gen",
+  "prompt": "Use case: product-mockup\nAsset type: individual square food illustration for J-Connect's Aachen Christmas market food table, clearly disclosed in the website as AI-generated.\nPrimary request: A highly photorealistic food illustration of traditional Aachener Kräuter-Printen: six narrow oblong rectangular brown spiced biscuit bars, about three times longer than wide and about 1 cm thick. Show simple uncoated traditional Printen, with the characteristic smooth slightly glazed caramel-brown top, gently uneven baked edges, small darker embedded sugar/spice flecks and dense brown crumb on one naturally broken end. Arrange five whole bars and one broken bar in a relaxed compact overlapping pile on a small unprinted sheet of natural parchment. These are rectangular Aachen Printen, not gingerbread men, round cookies, cake slices, bread or biscotti. Do not copy any brand packaging.\nScene/backdrop: Seamless plain pale cream background and matching pale cream surface, with a subtle natural contact shadow.\nComposition/framing: 1:1 square image, 1024 by 1024; centered complete group at a three-quarter view slightly above the subject. Entire subject fits fully inside the image with moderate comfortable empty margins on all sides. Group occupies about 70 percent of frame, legible at thumbnail size.\nLighting/mood: Soft warm studio light, inviting and realistic; restrained natural colors and detailed baked textures. Match the coherent food-photography-like style of a simple cream-background Christmas-market food catalog.\nConstraints: no people, no hands, no brand names, no logos, no lettering, no printed labels, no price signs, no watermarks, no borders, no decorative frame, no tableware, no Christmas props, no busy scenery. No cartoon style.",
+  "visual_reference": {
+    "url": "https://printen.de/Printenshop/Cellophanbeutel/Die-Originalen-font-color000000knusprig-hart/440/Kraeuter-Schnitt-Printen",
+    "checked_on": "2026-12-06",
+    "purpose": "Visual fact check of the characteristic oblong rectangular shape, caramel-brown glazed surface and biscuit thickness. Product photograph not republished, copied into the illustration or used as an image input."
+  },
+  "outputs": [
+    "/assets/images/events/aachen-food-printen-ai-20261206.webp",
+    "/assets/images/events/aachen-food-printen-ai-20261206-480w.webp"
+  ],
+  "disclosure": "料理イラスト：AI生成。",
+  "reused_images": [
+    "cologne-food-reibekuchen-ai-20261205.webp",
+    "cologne-food-bratwurst-ai-20261205.webp",
+    "cologne-food-gebrannte-mandeln-ai-20261205.webp",
+    "cologne-food-gluehwein-ai-20261205.webp",
+    "cologne-food-kinderpunsch-ai-20261205.webp"
+  ],
+  "output_metadata": [
+    {
+      "file": "/assets/images/events/aachen-food-printen-ai-20261206.webp",
+      "width": 768,
+      "height": 768,
+      "bytes": 79090,
+      "sha256": "f0eea8badd10c126a56f839d1a3c3dd1a2d63ec05b109a381e57547377ca5e1d"
+    },
+    {
+      "file": "/assets/images/events/aachen-food-printen-ai-20261206-480w.webp",
+      "width": 480,
+      "height": 480,
+      "bytes": 32264,
+      "sha256": "58c8df53171e497d2aa50ec4fb7243ba2565adf7ad1c70989972b59a0ef124ab"
+    }
+  ]
+}

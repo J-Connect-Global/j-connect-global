@@ -15,6 +15,8 @@ const localizations = readJson(`${dataDir}/image-localizations.json`);
 const cities = document.cities;
 const expectedCities = ['aachen', 'berlin', 'cologne', 'dresden', 'duesseldorf', 'frankfurt', 'hamburg', 'munich', 'neuss', 'nuremberg', 'stuttgart'];
 const approvedIllustrations = {
+  aachen: '/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp',
+  berlin: '/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp',
   cologne: '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp',
   duesseldorf: '/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp'
 };
@@ -100,6 +102,17 @@ function checkArticleMap(city, markdown) {
     check(bytes.length <= 750000 && dimensions.width <= 1440, `${cid}: selected illustration exceeds 750 KB / 1440 px`);
     assert.match(display.sha256, /^[0-9a-f]{64}$/, `${cid}: missing selected illustration hash`);
     assert.equal(createHash('sha256').update(bytes).digest('hex'), display.sha256, `${cid}: selected illustration differs from the approved asset`);
+    if (display.localized) {
+      assert.deepEqual(Object.keys(display.localized), ['en'], `${cid}: the selected illustration must have one English edition`);
+      const english = display.localized.en;
+      assert.equal(localizations[display.path], english.path, `${cid}: article illustration localization differs from its metadata`);
+      const englishBytes = fs.readFileSync(path.join(root, english.path));
+      assert.deepEqual(rasterDimensions(englishBytes, english.path), { width: english.width, height: english.height }, `${cid}: English illustration dimensions differ from metadata`);
+      assert.deepEqual({ width: english.width, height: english.height }, dimensions, `${cid}: localized illustrations must share dimensions`);
+      assert.equal(englishBytes.length, english.bytes, `${cid}: English illustration size differs from metadata`);
+      check(englishBytes.length <= 750000, `${cid}: English illustration exceeds 750 KB`);
+      assert.equal(createHash('sha256').update(englishBytes).digest('hex'), english.sha256, `${cid}: English illustration differs from the approved asset`);
+    }
     const images = [...markdown.matchAll(/^!\[[^\]\n]*\]\((\S+?)(?:\s+"([^"\n]*)")?\)\s*$/gm)];
     const selected = images.filter(match => match[1] === display.path);
     assert.equal(selected.length, 1, `${cid}: selected illustration must appear exactly once in the article`);
@@ -259,7 +272,8 @@ check(document.numbered_count === cities.reduce((sum, city) => sum + city.venues
 check(Array.isArray(document.coordinate_audit_summary.pending_ids) && document.coordinate_audit_summary.pending_ids.length === 0, 'Coordinate audit still has pending entries');
 check(/OpenStreetMap contributors/.test(document.license.geographic_database) && document.license.geographic_license_url === 'https://www.openstreetmap.org/copyright', 'Geographic attribution/license is missing');
 rejectPending(document);
-assert.deepEqual(Object.keys(localizations).sort(), cities.map(city => urlPath(city.id, 'ja')).sort(), 'English localization catalogue must cover each city exactly once');
+const localizedArticleMaps = cities.filter(city => city.article_display_image?.localized).map(city => city.article_display_image.path);
+assert.deepEqual(Object.keys(localizations).sort(), [...cities.map(city => urlPath(city.id, 'ja')), ...localizedArticleMaps].sort(), 'English localization catalogue must cover every coordinate map and localized article illustration exactly once');
 assert.deepEqual(cities.filter(city => city.article_display_image).map(city => city.id).sort(), Object.keys(approvedIllustrations).sort(), 'The approved article illustration selections must remain explicit');
 
 let verifiedMaps = 0, checkedPins = 0, largestAsset = 0;

@@ -286,8 +286,11 @@ test('a shared English article opens in a fresh browser and switches back to the
     const shared = await recipient.newPage();
     await shared.goto(new URL(new URL(canonical).pathname, page.url()).href);
     await expect(shared.locator('html')).toHaveAttribute('lang', 'en');
-    await expect(shared.getByRole('heading', { level: 1 })).toHaveText(/Aachen Christmas Market 2026/);
-    await expect(shared.getByRole('cell', {name: 'Extended hours, 11:00–22:00'})).toHaveCount(1);
+    await expect(shared.getByRole('heading', { level: 1 })).toHaveText('Aachen Christmas Market: complete guide');
+    await expect(shared.locator('.article-edition')).toHaveText('December 2026 edition');
+    const extendedHours = shared.getByRole('row').filter({ hasText: 'Saturday 12 December' });
+    await expect(extendedHours).toHaveCount(1);
+    await expect(extendedHours).toContainText('11:00–22:00: open one hour later than usual');
     await shared.getByRole('button', { name: 'Decline' }).click();
     const back = shared.getByRole('link', { name: '日本語', exact: true });
     await expect(back).toBeInViewport();

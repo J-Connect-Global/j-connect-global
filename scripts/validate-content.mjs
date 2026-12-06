@@ -14,7 +14,14 @@ const problems = [];
 // Match the compact Christmas-guide layout selected by build-content.mjs.
 const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
-  'christmas-markets-duesseldorf'
+  'christmas-markets-duesseldorf',
+  'aachen-christmas-market-2026-guide',
+  'berlin-christmas-markets-2026-guide',
+  'hamburg-christmas-markets-2026-guide',
+  'stuttgart-christmas-market-2026-guide',
+  'frankfurt-christmas-market-2026-guide',
+  'dresden-striezelmarkt-2026-guide',
+  'nuremberg-christkindlesmarkt-2026-guide'
 ]);
 
 const contentTypes = {

@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-06",
+  "generator": "Built-in image_gen.imagegen",
+  "food_images": [
+    {
+      "key": "dresden-stollen",
+      "prompt": "Use case: product-mockup. Asset type: square realistic AI food illustration for a Dresden Christmas market guide, part of a coherent food table. Primary request: a traditional Dresden Christstollen, a dense irregular oval loaf richly coated in white powdered sugar, with two thick slices angled in front showing pale buttery crumb packed with many dark raisins, small candied orange and lemon peel pieces, and almonds. No marzipan core. Present on a small neutral cream ceramic plate. Background: seamless warm pale cream/beige tabletop and backdrop, very minimal, no props, no decorations. Composition: entire food centered, natural three-quarter slightly elevated view, generous margins, square 1:1, fills 75 percent of canvas, similar to a clean premium cookbook product illustration. Lighting: soft warm studio illumination from upper left, subtle contact shadow, detailed believable crumb and sugar texture. No people, hands, labels, text, logo, watermark, packaging or scenery. This is explicitly illustrative, not a document of an actual market vendor or certification label.",
+      "provider_sources": [
+        "https://www.dresdnerstollen.com/en/dresden-christmas-stollen/",
+        "https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Essen-und-Trinken.php"
+      ],
+      "outputs": [
+        {
+          "path": "/assets/images/events/dresden-food-stollen-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 101642,
+          "sha256": "80fd5b583ece4c41f58c13c52ab1745514ef8a98a29924ffbb2bb08b8e1ba91f"
+        },
+        {
+          "path": "/assets/images/events/dresden-food-stollen-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 43236,
+          "sha256": "72a3f41dac1e1cad99075dbd2c106cd809af1bd1f257be37cfca154f7affab1b"
+        }
+      ]
+    },
+    {
+      "key": "dresden-handbrot",
+      "prompt": "Use case: product-mockup. Asset type: square realistic AI food illustration for a Dresden Christmas market guide, part of a coherent food table. Primary request: traditional Dresdner Handbrot, a substantial rustic baked bread pocket made as a thick softly rectangular golden-brown bread roll with lightly flour-dusted crackled crust, filled inside with melted cheese and sliced mushrooms, the bread torn open slightly at the front to reveal the filling, topped with one generous dollop of thick white sour cream and finely chopped fresh green chives. It must look like an oven-baked yeast bread pocket, NOT flat pizza, a pancake, sandwich of sliced bread, or flammkuchen. Present one serving on a small neutral cream ceramic plate. Background: seamless warm pale cream/beige tabletop and backdrop, very minimal, no props, no decorations. Composition: entire food centered, natural three-quarter slightly elevated view, generous margins, square 1:1, fills 75 percent of canvas, clean premium cookbook product illustration. Lighting: soft warm studio illumination from upper left, subtle contact shadow, realistic bread and cream texture. No people, hands, labels, text, logo, watermark, packaging or scenery. This is an illustrative serving, not an actual vendor photograph.",
+      "provider_sources": [
+        "https://www.dresdner-winterlichter.de/"
+      ],
+      "outputs": [
+        {
+          "path": "/assets/images/events/dresden-food-handbrot-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 82740,
+          "sha256": "af19b16b806c95a476461da6fd3d6d66448a644829afde9183a4615bcb7d3b2f"
+        },
+        {
+          "path": "/assets/images/events/dresden-food-handbrot-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 35204,
+          "sha256": "0a22cf6d10e842ea5a38663518a712409003aa4b5418ef414d69b6e86bf8f2fb"
+        }
+      ]
+    },
+    {
+      "key": "dresden-kraeppelchen",
+      "prompt": "Use case: product-mockup. Asset type: square realistic AI food illustration for a Dresden Christmas market guide. Primary request: Kräppelchen, a small serving of bite-size irregular pillowy pieces of fried yeast dough, golden brown with gently puffed corners and a generous fine dusting of white powdered sugar, served in a shallow plain kraft-paper food tray on a warm cream surface. Small pieces about 2–3 cm, some rounded square and some irregular, NOT large round filled doughnuts, no jam filling, no chocolate or sauce. Backdrop: seamless pale warm cream/beige studio background, minimal and uncluttered. Composition: entire serving centered, natural three-quarter slightly elevated view, generous margins, square 1:1, fills 75 percent of canvas, matching a premium realistic cookbook food illustration series. Lighting: soft warm studio illumination from upper left, subtle contact shadow, believable crisp fried dough and powder texture. No people, hands, labels, text, logo, watermark, packaging branding or scenery. This is illustrative, not a document of an actual market vendor.",
+      "provider_sources": [
+        "https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Essen-und-Trinken.php"
+      ],
+      "outputs": [
+        {
+          "path": "/assets/images/events/dresden-food-kraeppelchen-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 79382,
+          "sha256": "76b7eb6b4aa75a7802abaf89234ee3044cefbe1cc7f277684f60b89628a391e6"
+        },
+        {
+          "path": "/assets/images/events/dresden-food-kraeppelchen-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 33328,
+          "sha256": "e9c1ddf63255906c08d1c441c1f5901857c4aba3b5eed0c2b5a6cf791ae03926"
+        }
+      ]
+    }
+  ],
+  "reviewed_at": "2026-12-06",
+  "usage": "Illustrations only; one AI disclosure below the six-row food table. No image represents a specific vendor or an actual market visit.",
+  "reused_common_illustrations": [
+    {
+      "food": "Thüringer Bratwurst",
+      "path": "/assets/images/events/cologne-food-bratwurst-ai-20261205.webp",
+      "provider_source": "https://augustusmarkt.de/de/der-markt.html"
+    },
+    {
+      "food": "Glühwein",
+      "path": "/assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+      "provider_source": "https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Essen-und-Trinken.php"
+    },
+    {
+      "food": "Gebrannte Mandeln",
+      "path": "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp",
+      "provider_source": "https://www.dresdner-winterlichter.de/"
+    }
+  ]
+}

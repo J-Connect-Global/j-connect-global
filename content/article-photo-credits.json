@@ -601,19 +601,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden%2C_Striezelmarkt_--_2023_--_9362.jpg",
-      "author": "Dietmar Rabich",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
-      "files": [
-        "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
-        "/assets/img/events/dresden-striezelmarkt-2026-guide-768w.webp",
-        "/assets/img/events/dresden-striezelmarkt-2026-guide-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market%2C_Frankfurt_am_Main_(LRM_20241212_205503-2).jpg",
       "author": "Matti Blume",
       "license": "CC BY-SA 4.0",
@@ -675,19 +662,6 @@
         "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp",
         "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide-768w.webp",
         "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Aachen_(Markt).jpg",
-      "author": "Amel",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
-      "files": [
-        "/assets/img/events/aachen-christmas-market-2026-guide.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-768w.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-480w.webp"
       ]
     },
     {
@@ -1742,10 +1716,14 @@
       "author": "Frank Rietsch",
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
-      "modifications": "縮小・WebP変換",
+      "modifications": "縮小・WebP変換。OG画像のみ横長トリミング・JPEG変換。",
       "files": [
         "/assets/images/events/christmas-market-hamburg-square.webp",
-        "/assets/images/events/christmas-market-hamburg-square-480w.webp"
+        "/assets/images/events/christmas-market-hamburg-square-480w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-768w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-480w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-og.jpg"
       ]
     },
     {
@@ -2034,6 +2012,662 @@
         "/assets/images/events/duesseldorf-ice-real-20261206.webp",
         "/assets/images/events/duesseldorf-ice-real-20261206-768w.webp",
         "/assets/images/events/duesseldorf-ice-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_2026.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_Katschhof_I.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-real-20261206.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_-_Innenansicht.jpg",
+      "author": "Hermann.Kl2019",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-cathedral-interior-real-20261206.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-768w.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Charlemagne.png",
+      "author": "Florian B. Gutsch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-768w.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Weihnachtsmarkt_2025.jpg",
+      "author": "ArthurMcGill",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-markt-night-rich-20261206.webp",
+        "/assets/images/events/aachen-markt-night-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-markt-night-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_12.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206.webp",
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_15.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp",
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Printenladen_zur_Weihnachtszeit.jpg",
+      "author": "Amel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-printen-shop-rich-20261206.webp",
+        "/assets/images/events/aachen-printen-shop-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-printen-shop-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_city_hall,_Nordseite_mit_Podium_des_Kr%C3%B6nungssaales._.jpg",
+      "author": "HOWI (Willy Horsch)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206.webp",
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elisenbrunnen_Aachen_zur_blauen_Stunde.jpg",
+      "author": "Sascha Faber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206.webp",
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Rotes_Rathaus_Berlin-Mitte_at_night_2025-12-12_04.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "本文は縦横比を保持してWebP変換。OGは横長トリミング・JPEG変換",
+      "files": [
+        "/assets/img/events/berlin-christmas-markets-real-20261206.webp",
+        "/assets/img/events/berlin-christmas-markets-real-20261206-480w.webp",
+        "/assets/img/events/berlin-christmas-markets-real-20261206-768w.webp",
+        "/assets/img/events/berlin-christmas-markets-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "2016-11-22 Christmas market on Gendarmenmarkt, Berlin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin.jpg",
+      "author": "Sergey Galyonkin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 2.0で掲載",
+      "files": [
+        "/assets/images/events/berlin-gendarmenmarkt-real-20261206.webp",
+        "/assets/images/events/berlin-gendarmenmarkt-real-20261206-480w.webp",
+        "/assets/images/events/berlin-gendarmenmarkt-real-20261206-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_07.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換",
+      "files": [
+        "/assets/images/events/berlin-charlottenburg-real-20261206.webp",
+        "/assets/images/events/berlin-charlottenburg-real-20261206-480w.webp",
+        "/assets/images/events/berlin-charlottenburg-real-20261206-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Rotes_Rathaus_Berlin-Mitte_2024-12-22_08.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換",
+      "files": [
+        "/assets/images/events/berlin-rotes-rathaus-real-20261206.webp",
+        "/assets/images/events/berlin-rotes-rathaus-real-20261206-480w.webp",
+        "/assets/images/events/berlin-rotes-rathaus-real-20261206-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Breitscheidplatz_christmas_market_20261130_09.jpg",
+      "author": "NutzerAusBerlin",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換",
+      "files": [
+        "/assets/images/events/berlin-breitscheidplatz-real-20261206.webp",
+        "/assets/images/events/berlin-breitscheidplatz-real-20261206-480w.webp",
+        "/assets/images/events/berlin-breitscheidplatz-real-20261206-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Lucia Weihnachtsmarkt",
+      "source_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+      "author": "Lucia Weihnachtsmarkt in der Kulturbrauerei, Berlin-Prenzlauer Berg / Foto: Jim Kroft",
+      "license": "公式プレス写真（編集・報道用途）",
+      "license_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+      "modifications": "縦横比を保持して縮小・WebP変換",
+      "files": [
+        "/assets/images/events/berlin-lucia-real-20261206.webp",
+        "/assets/images/events/berlin-lucia-real-20261206-480w.webp",
+        "/assets/images/events/berlin-lucia-real-20261206-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Lucia Weihnachtsmarkt",
+      "source_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+      "author": "Lucia Weihnachtsmarkt in der Kulturbrauerei, Berlin-Prenzlauer Berg / Foto: Jochen Loch",
+      "license": "公式プレス写真（編集・報道用途）",
+      "license_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+      "modifications": "縦横比を保持して縮小・WebP変換",
+      "files": [
+        "/assets/images/events/berlin-lucia-mantelheizung-real-20261206.webp",
+        "/assets/images/events/berlin-lucia-mantelheizung-real-20261206-480w.webp",
+        "/assets/images/events/berlin-lucia-mantelheizung-real-20261206-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Weihnachtsmarkt Berliner Weihnachtszeit am Roten Rathaus (44554579880).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Berliner_Weihnachtszeit_am_Roten_Rathaus_(44554579880).jpg",
+      "author": "Pascal Volk, © 2018 Pascal Volk",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 2.0で掲載",
+      "files": [
+        "/assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206.webp",
+        "/assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206-480w.webp",
+        "/assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_jarmark_1.jpg",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206.webp",
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_Weihnachtsmarkt.jpg",
+      "author": "Soluvo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206.webp",
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Pauli_2024-12-23_45.jpg",
+      "author": "C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-santa-pauli-real-20261206.webp",
+        "/assets/images/events/hamburg-santa-pauli-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-santa-pauli-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Hamburg, Christmas market on the Fleethof, image 1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg,_Christmas_market_on_the_Fleethof,_image_1.jpg",
+      "author": "Dguendel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換（元画像と同じライセンスで掲載）",
+      "files": [
+        "/assets/images/events/hamburg-fleetinsel-real-20261206.webp",
+        "/assets/images/events/hamburg-fleetinsel-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-fleetinsel-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/people-walking-on-street-during-night-time-10549018/",
+      "author": "Niklas Jeromin",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp",
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。OG画像のみ1200×630へ上下トリミング・JPEG変換。",
+      "files": [
+        "/assets/img/events/stuttgart-rooftops-real-20261206.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-480w.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-marktplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-marktplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-marktplatz-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Flohmarkt Karlsplatz Stuttgart 2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flohmarkt_Karlsplatz_Stuttgart_2.jpg",
+      "author": "Jedesto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "files": [
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-childrens-train-real-20261206.webp",
+        "/assets/img/events/stuttgart-childrens-train-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-childrens-train-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206.webp",
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-roof-award-real-20261206.webp",
+        "/assets/img/events/stuttgart-roof-award-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-roof-award-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "#visitfrankfurt",
+      "source_url": "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt",
+      "author": "#visitfrankfurt, Holger Ullmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。OGのみ1200×630pxへトリミング・JPEG変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-christmas-hero-20261206-480w.webp",
+        "/assets/images/events/frankfurt-christmas-hero-20261206-768w.webp",
+        "/assets/images/events/frankfurt-christmas-hero-20261206.webp",
+        "/assets/images/events/frankfurt-christmas-hero-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_3.jpg",
+      "author": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-paulsplatz-20261206-480w.webp",
+        "/assets/images/events/frankfurt-paulsplatz-20261206-768w.webp",
+        "/assets/images/events/frankfurt-paulsplatz-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Flickr",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_-_Weihnachtsmarkt_an_der_Hauptwache.jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/frankfurt-hauptwache-20261206-480w.webp",
+        "/assets/images/events/frankfurt-hauptwache-20261206-768w.webp",
+        "/assets/images/events/frankfurt-hauptwache-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurter_Weihnachtsmarkt_2026_(Roßmarkt).jpg",
+      "author": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-rossmarkt-20261206-480w.webp",
+        "/assets/images/events/frankfurt-rossmarkt-20261206-768w.webp",
+        "/assets/images/events/frankfurt-rossmarkt-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Flickr — Pink Christmas tree",
+      "source_url": "https://www.flickr.com/photos/7c0/54169997060",
+      "author": "conceptphoto.info",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "原比率のまま縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/frankfurt-rosa-weihnacht-20261206-480w.webp",
+        "/assets/images/events/frankfurt-rosa-weihnacht-20261206-768w.webp",
+        "/assets/images/events/frankfurt-rosa-weihnacht-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Flickr — Frankfurt",
+      "source_url": "https://www.flickr.com/photos/franganillo/49846268963/",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "原比率のまま縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/frankfurt-mainkai-20261206-480w.webp",
+        "/assets/images/events/frankfurt-mainkai-20261206-768w.webp",
+        "/assets/images/events/frankfurt-mainkai-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ancienne_%C3%89glise_Saint_Nicolas_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_4.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-alte-nikolaikirche-20261206-480w.webp",
+        "/assets/images/events/frankfurt-alte-nikolaikirche-20261206-768w.webp",
+        "/assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Dresden, Striezelmarkt -- 2023 -- 9362",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden,_Striezelmarkt_--_2023_--_9362.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換（旧版は横長トリミング）。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/dresden-striezelmarkt-real-20261206.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Striezelmarkt 2009 00950",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Striezelmarkt_2009_00950.jpg",
+      "author": "LH DD/Dittrich (Sylvio Dittrich), © LHD/Dittrich",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP/JPEG変換。OG画像のみ横長トリミング。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-768w.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-480w.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Neumarkt_Dresden_2025-12-04_13.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-neumarkt-real-20261206.webp",
+        "/assets/images/events/dresden-neumarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-neumarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Stallhof_Dresden_2025-12-04_01.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-stallhof-real-20261206.webp",
+        "/assets/images/events/dresden-stallhof-real-20261206-768w.webp",
+        "/assets/images/events/dresden-stallhof-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20261204.Augustusmarkt_auf_der_Hauptstra%C3%9Fe_(Dresden).-014.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/dresden-augustusmarkt-real-20261206.webp",
+        "/assets/images/events/dresden-augustusmarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-augustusmarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251201.Dresdner_Winterlichter_(Weihnachtsmarkt).-011.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/dresden-winterlichter-real-20261206.webp",
+        "/assets/images/events/dresden-winterlichter-real-20261206-768w.webp",
+        "/assets/images/events/dresden-winterlichter-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231204.Dresdner_Winterlichter.-011.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206.webp",
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206-768w.webp",
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "CTZ Nürnberg / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/113984/6165083",
+      "author": "© Florian Trykowski",
+      "license": "Presseportal: royalty-free editorial use with image credit",
+      "license_url": "https://www.presseportal.de/nutzungsbedingungen",
+      "modifications": "本文WebPは縦横比を保持して縮小。OGのみ1200×630へトリミング・JPEG変換、作者クレジット追加。",
+      "files": [
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-768w.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-480w.webp",
+        "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christkindlesmarkt_2023_N%C3%BCrnberg_007.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206.webp",
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-hauptmarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Kinderweihnacht_2022_015.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206.webp",
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-kinderweihnacht-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_2023_-_Markt_der_Partnerst%C3%A4dte_003.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206.webp",
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-partnerstaedte-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "author": "© CTZ Nürnberg / Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "modifications": "縦横比を保持して縮小・WebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-768w.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-480w.webp"
       ]
     }
   ]

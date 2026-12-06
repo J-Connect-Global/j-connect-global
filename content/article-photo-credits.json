@@ -2327,6 +2327,98 @@
         "/assets/images/events/hamburg-rathaus-carousel-real-20261206-768w.webp",
         "/assets/images/events/hamburg-rathaus-carousel-real-20261206-480w.webp"
       ]
+    },
+    {
+      "source_name": "#visitfrankfurt",
+      "source_url": "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt",
+      "author": "#visitfrankfurt, Holger Ullmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。OGのみ1200×630pxへトリミング・JPEG変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-christmas-hero-20261206-480w.webp",
+        "/assets/images/events/frankfurt-christmas-hero-20261206-768w.webp",
+        "/assets/images/events/frankfurt-christmas-hero-20261206.webp",
+        "/assets/images/events/frankfurt-christmas-hero-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_3.jpg",
+      "author": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-paulsplatz-20261206-480w.webp",
+        "/assets/images/events/frankfurt-paulsplatz-20261206-768w.webp",
+        "/assets/images/events/frankfurt-paulsplatz-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Flickr",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_-_Weihnachtsmarkt_an_der_Hauptwache.jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/frankfurt-hauptwache-20261206-480w.webp",
+        "/assets/images/events/frankfurt-hauptwache-20261206-768w.webp",
+        "/assets/images/events/frankfurt-hauptwache-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurter_Weihnachtsmarkt_2026_(Roßmarkt).jpg",
+      "author": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-rossmarkt-20261206-480w.webp",
+        "/assets/images/events/frankfurt-rossmarkt-20261206-768w.webp",
+        "/assets/images/events/frankfurt-rossmarkt-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Flickr — Pink Christmas tree",
+      "source_url": "https://www.flickr.com/photos/7c0/54169997060",
+      "author": "conceptphoto.info",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "原比率のまま縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/frankfurt-rosa-weihnacht-20261206-480w.webp",
+        "/assets/images/events/frankfurt-rosa-weihnacht-20261206-768w.webp",
+        "/assets/images/events/frankfurt-rosa-weihnacht-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Flickr — Frankfurt",
+      "source_url": "https://www.flickr.com/photos/franganillo/49846268963/",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "原比率のまま縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/frankfurt-mainkai-20261206-480w.webp",
+        "/assets/images/events/frankfurt-mainkai-20261206-768w.webp",
+        "/assets/images/events/frankfurt-mainkai-20261206.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ancienne_%C3%89glise_Saint_Nicolas_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_4.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-alte-nikolaikirche-20261206-480w.webp",
+        "/assets/images/events/frankfurt-alte-nikolaikirche-20261206-768w.webp",
+        "/assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp"
+      ]
     }
   ]
 }

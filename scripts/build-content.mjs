@@ -29,6 +29,7 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
   'christmas-markets-duesseldorf',
   'aachen-christmas-market-2026-guide',
+  'frankfurt-christmas-market-2026-guide',
   'berlin-christmas-markets-2026-guide',
   'hamburg-christmas-markets-2026-guide'
 ]);
@@ -36,6 +37,10 @@ const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['christmas-markets-duesseldorf', new Map([
     ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
     ['2026年の開催日程・営業時間早見表', '2026年の日程-営業時間-アクセス']
+  ])],
+  ['frankfurt-christmas-market-2026-guide', new Map([
+    ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
+    ['2026年の開催日程・営業時間早見表', '2026年の開催情報']
   ])],
   ['aachen-christmas-market-2026-guide', new Map([
     ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
@@ -457,6 +462,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
+  const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : '20261206-aachen';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
     : renderArticleHeroMedia(type, item);

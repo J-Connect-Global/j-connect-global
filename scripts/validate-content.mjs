@@ -16,6 +16,7 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
   'christmas-markets-duesseldorf',
   'aachen-christmas-market-2026-guide',
+  'frankfurt-christmas-market-2026-guide',
   'berlin-christmas-markets-2026-guide',
   'hamburg-christmas-markets-2026-guide'
 ]);

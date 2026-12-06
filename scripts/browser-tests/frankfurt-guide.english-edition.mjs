@@ -3,7 +3,7 @@ import { writeFile } from 'node:fs/promises';
 
 const slug = 'frankfurt-christmas-market-2026-guide';
 const mapIcon = '/assets/icons/google-maps-pin.png';
-const mapDimensions = { width: 1440, height: 1100 };
+const mapDimensions = { width: 1440, height: 960 };
 // The six editorial areas are fixed independently of the order of the walking route.
 const venues = [
   { ja: 'レーマーベルク広場', de: 'Römerberg', query: '50.11028,8.6822' },
@@ -47,7 +47,7 @@ async function checkImage(image) {
 }
 
 for (const edition of ['ja', 'en']) {
-  const mapAsset = `/assets/images/events/christmas-maps-2026/frankfurt-christmas-map-2026-${edition}.webp`;
+  const mapAsset = `/assets/images/events/frankfurt-christmas-market-3d-winter-${edition}-20261206.webp`;
 
   test(`Frankfurt guide keeps six mapped areas, compact controls and illustrated food (${edition})`, async ({ page }, testInfo) => {
     test.setTimeout(60_000);
@@ -199,10 +199,11 @@ for (const edition of ['ja', 'en']) {
     await expect(map).toHaveCount(1);
     await expect(map).toHaveAttribute('width', String(mapDimensions.width));
     await expect(map).toHaveAttribute('height', String(mapDimensions.height));
-    await expect(article.locator(`img[src*="frankfurt-christmas-map-2026-${edition === 'ja' ? 'en' : 'ja'}"]`)).toHaveCount(0);
+    await expect(article.locator(`img[src*="frankfurt-christmas-market-3d-winter-${edition === 'ja' ? 'en' : 'ja'}-20261206"]`)).toHaveCount(0);
     const mapFigure = map.locator('xpath=ancestor::figure[1]');
     await expect(mapFigure.locator('figcaption')).toContainText('OpenStreetMap');
     await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
 
     const foodTable = article.locator('table.article-illustrated-table');
     await expect(foodTable).toHaveCount(1);

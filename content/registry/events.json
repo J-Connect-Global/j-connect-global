@@ -7582,7 +7582,7 @@
     "id": "E035",
     "url": "/germany/ja/events/munich-christmas-markets-2026-guide/",
     "markdown_path": "/content/events/munich-christmas-markets-2026-guide.md",
-    "image_url": "/assets/img/events/munich-christmas-markets-2026-guide-cover-20261202.webp",
+    "image_url": "/assets/img/events/munich-christmas-market-hero-20261206.webp",
     "home_visible": true,
     "home_order": 14,
     "hub_visible": true,
@@ -7591,29 +7591,29 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-26"
+      "reviewed_by": "J-Connect Global editorial — 2026 official schedules, experiences, venue-specific photo rights and bilingual December guide",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-12"
     },
     "published": true,
     "status": "published",
-    "title": "ミュンヘン クリスマスマーケット2026｜日程・営業時間・会場比較",
+    "title": "ミュンヘンのクリスマスマーケット完全ガイド",
     "category": "季節行事",
-    "summary": "マリエン広場は2026年11月20日〜12月24日、月〜土10〜21時・日10〜20時（休業日・特別営業時間あり）。クリッペ市、トールウッド、ピンク・クリスマスなどの会場別日程と、12月13日のクランプス行列を紹介します。",
+    "summary": "ミュンヘンのクリスマスマーケット2026を7会場の実写真と番号地図で紹介。マリエン広場・クリッペ市・レジデンツ・中世市場・Tollwood・Pink Christmas・Schwabingの営業時間、料理、徒歩と地下鉄のモデルコース、トラム予約、子連れの注意をまとめました。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/munich-christmas-markets-2026-guide/",
     "tags": [
       "クリスマスマーケット",
       "ミュンヘン",
-      "バイエルン",
-      "2026年11月",
       "2026年12月",
-      "アドベント"
+      "アドベント",
+      "冬"
     ],
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "related_articles": [
       "munich-weekend-trip",
+      "christmas-market-phrases",
       "nuremberg-christkindlesmarkt-2026-guide",
       "stuttgart-christmas-market-2026-guide",
       "gluehwein-christmas-market-guide",
@@ -7622,73 +7622,81 @@
     ],
     "content_type": "event",
     "city": "ミュンヘン",
-    "location": "マリエン広場とリンダーマルクト、聖ペーター教会前ほか",
+    "location": "マリエン広場、Petersplatz、レジデンツほか市内7会場",
     "event_date": "2026-11-20〜2026-12-24",
     "official_url": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
     "official_sources": [
       {
-        "title": "ミュンヘン市：2026年11月18日付・マリエン広場のクリスマスマーケット（138屋台、開幕・催し）",
+        "title": "ミュンヘン市：2026年の会期・催し・トラム時刻",
         "url": "https://ru.muenchen.de/2026/222/Der-Muenchner-Christkindlmarkt-2026-127097"
       },
       {
-        "title": "主催者：2026年の営業時間、休業日、アクセス、ショッピングナイト",
+        "title": "主催者：マリエン広場の2026年営業時間・例外日",
         "url": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise"
       },
       {
-        "title": "主催者：MVGクリスマストラム2026の運行情報",
-        "url": "https://www.christkindlmarkt-muenchen.de/attraktionen/christkindltram"
+        "title": "主催者：クリッペ市の場所・工芸・営業時間",
+        "url": "https://www.christkindlmarkt-muenchen.de/attraktionen/kripperlmarkt/der-grosse-kripperlmarkt-am-muenchner-christkindlmarkt"
       },
       {
-        "title": "主催者：マリエン広場のツリー2026（高さ・点灯時間）",
-        "url": "https://www.christkindlmarkt-muenchen.de/attraktionen/christbaum"
+        "title": "レジデンツの村：2026年の開催・子供プログラム",
+        "url": "https://www.dasweihnachtsdorf.de/"
       },
       {
-        "title": "主催者：子ども向け工作教室2026",
-        "url": "https://www.christkindlmarkt-muenchen.de/himmelswerkstatt"
+        "title": "中世市場：2026年日程・週末プログラム",
+        "url": "https://www.mittelaltermarkt-muenchen.de/"
       },
       {
-        "title": "ミュンヘン市：マリエン広場のクリスマスマーケット2026",
-        "url": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
+        "title": "中世市場：料理と工芸の出店者一覧",
+        "url": "https://www.mittelaltermarkt-muenchen.de/kaufleute"
       },
       {
-        "title": "ミュンヘン市：マリエン広場のツリー2026",
-        "url": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt/christbaum-am-marienplatz-2026"
+        "title": "Tollwood：2026年の会期・営業時間・最終日・有料体験",
+        "url": "https://www.tollwood.de/rund-um-ihren-besuch/"
       },
       {
-        "title": "ミュンヘン市：聖ペーター教会前のクリッペ市2026",
-        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/kripperlmarkt-muenchner-christkindlmarkt-2026"
+        "title": "Tollwood：2026年冬祭り公式プレス資料（料理・公演）",
+        "url": "https://www.tollwood.de/wp-content/uploads/2026/11/twwi26-pressemappe-tollwood-winterfestival.pdf"
       },
       {
-        "title": "ミュンヘン市：市内のクリスマスマーケット一覧2026",
-        "url": "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026"
+        "title": "Pink Christmas：2026年日程・営業時間・舞台",
+        "url": "https://www.pink-christmas.de/"
       },
       {
-        "title": "ミュンヘン市：レジデンツのクリスマス村2026",
-        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz"
+        "title": "Schwabing：2026年営業時間・アクセス・バリアフリー",
+        "url": "https://www.schwabingerweihnachtsmarkt.de/besucher-info/anreise/"
       },
       {
-        "title": "ミュンヘン市：ヴィッテルスバッハー広場の中世風の市2026",
-        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel"
+        "title": "Schwabing：芸術テントの会期・入場",
+        "url": "https://www.schwabingerweihnachtsmarkt.de/der-markt/kunstzelt/"
       },
       {
-        "title": "ミュンヘン市：トールウッド冬祭り2026",
-        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwood-winterfestival-2026"
+        "title": "主催者：2026年のクランプス行進と新ルート",
+        "url": "https://www.christkindlmarkt-muenchen.de/programm/krampuslauf"
       },
       {
-        "title": "ミュンヘン市：ピンク・クリスマス2026",
-        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas"
+        "title": "MVG：2026年クリスマストラムの料金・乗降・予約状況",
+        "url": "https://www.mvg.de/news/christkindltram.html"
       },
       {
-        "title": "ミュンヘン市：シュヴァービングのクリスマスマーケット2026",
-        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/schwabinger-weihnachtsmarkt"
+        "title": "Kindermuseum：Himmelswerkstatt 2026の年齢・予約条件",
+        "url": "https://www.kindermuseum-muenchen.de/himmelswerkstatt/"
+      },
+      {
+        "title": "主催者：市庁舎バルコニーの音楽プログラム",
+        "url": "https://www.christkindlmarkt-muenchen.de/programm/adventsmusik"
+      },
+      {
+        "title": "主催者：2026年のツリーと寄贈元",
+        "url": "https://www.christkindlmarkt-muenchen.de/attraktionen/der-christbaum-am-marienplatz-alle-infos-zum-neuen-baum"
       }
     ],
-    "image": "/assets/img/events/munich-christmas-markets-2026-guide-cover-20261202.webp",
-    "image_alt": "星形の手工芸品、巨大なクリスマスツリーと歴史的な市庁舎をイメージした冬景色",
-    "next_review": "2026-11-19",
+    "image": "/assets/img/events/munich-christmas-market-hero-20261206.webp",
+    "image_alt": "新市庁舎とクリスマスツリーを背景に明かりが広がるミュンヘンのマリエン広場",
+    "next_review": "2026-12-12",
     "source_type": "manual",
-    "image_caption": "ミュンヘンの冬の市と手工芸品をイメージしたAI生成画像。",
-    "image_credit": "J-Connect編集部（AI生成画像）"
+    "image_caption": "新市庁舎の前に広がるマリエン広場の夜景（2024年撮影）。",
+    "image_credit": "Tanja Wolff（CC BY-SA 4.0）"
   },
   {
     "slug": "berlin-christmas-markets-2026-guide",

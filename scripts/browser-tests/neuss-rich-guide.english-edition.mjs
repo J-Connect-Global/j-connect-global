@@ -35,7 +35,11 @@ for (const edition of ['ja','en']) {
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBe(true);
     expect(errors).toEqual([]);
     const names=['article-header','first-venue','food','end'];
-    const targets=[page,main.locator('img[src*="neuss-muensterplatz-market-2007.webp"]'),main.locator('img[src*="cologne-food-gluehwein-ai-20261205.webp"]'),main.locator('h2').last()];
+    const targets=[page,main.locator('img[src*="neuss-muensterplatz-market-2007.webp"]'),main.locator('img[src*="cologne-food-gluehwein-ai-20261205.webp"]')];
     for(let i=0;i<targets.length;i++){if(i===0)await page.evaluate(()=>window.scrollTo(0,0));else await targets[i].scrollIntoViewIfNeeded(); const path=testInfo.outputPath('neuss-rich-'+edition+'-'+testInfo.project.name+'-'+names[i]+'.png'); await page.screenshot({path,animations:'disabled'});await testInfo.attach('neuss-rich-'+edition+'-'+testInfo.project.name+'-'+names[i],{path,contentType:'image/png'});}
+    await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
+    const endPath=testInfo.outputPath('neuss-rich-'+edition+'-'+testInfo.project.name+'-end.png');
+    await page.screenshot({path:endPath,animations:'disabled'});
+    await testInfo.attach('neuss-rich-'+edition+'-'+testInfo.project.name+'-end',{path:endPath,contentType:'image/png'});
   });
 }

@@ -67,6 +67,20 @@ jobs:
       - name: Validate full site with all existing city content intact
         working-directory: site
         run: npm run validate
+      - name: Identify any obsolete or unreferenced photo catalog entry
+        if: failure()
+        working-directory: site
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          path = Path('scripts/validate-article-photo-credits.mjs')
+          s = path.read_text(encoding='utf-8')
+          needle = "assert.equal(seen.size, photos.size, 'Some registered photos have no credited article or collection placement.');"
+          fix = "for (const credit of photos) if (!seen.has(credit)) console.error('UNREFERENCED_PHOTO', JSON.stringify(credit));\n" + needle
+          if needle not in s: raise SystemExit('Validator diagnostic injection point not found')
+          path.write_text(s.replace(needle, fix), encoding='utf-8')
+          PY
+          node scripts/validate-article-photo-credits.mjs || true
       - name: Run Chromium six-viewport acceptance and photo-map-lightbox tests
         working-directory: site
         env:

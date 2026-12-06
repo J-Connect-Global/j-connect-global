@@ -14,6 +14,10 @@ const document = readJson(`${dataDir}/venues.json`);
 const localizations = readJson(`${dataDir}/image-localizations.json`);
 const cities = document.cities;
 const expectedCities = ['aachen', 'berlin', 'cologne', 'dresden', 'duesseldorf', 'frankfurt', 'hamburg', 'munich', 'neuss', 'nuremberg', 'stuttgart'];
+const approvedIllustrations = {
+  cologne: '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp',
+  duesseldorf: '/assets/images/events/duesseldorf-christmas-market-3d-winter-20261206.webp'
+};
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); return Boolean(condition); };
 const finite = value => typeof value === 'number' && Number.isFinite(value);
@@ -82,12 +86,12 @@ function checkArticleMap(city, markdown) {
     return;
   }
 
-  // Cologne explicitly restores its previously approved illustration. This
-  // changes only the article selection; all geographic assets are checked below.
+  // The explicitly approved artwork changes only the article selection;
+  // all stored coordinate maps and their geographic evidence are checked below.
   try {
-    assert.equal(cid, 'cologne', 'Only Cologne selects the restored illustration');
+    assert.ok(Object.hasOwn(approvedIllustrations, cid), `${cid}: no approved article illustration`);
     assert.equal(display.kind, 'illustration', `${cid}: unexpected article display kind`);
-    assert.equal(display.path, '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp', `${cid}: article must select the approved 3D illustration`);
+    assert.equal(display.path, approvedIllustrations[cid], `${cid}: article must select the approved 3D illustration`);
     const bytes = fs.readFileSync(path.join(root, display.path));
     const dimensions = rasterDimensions(bytes, display.path);
     assert.deepEqual(dimensions, { width: display.width, height: display.height }, `${cid}: selected illustration dimensions differ from its metadata`);
@@ -226,7 +230,7 @@ check(Array.isArray(document.coordinate_audit_summary.pending_ids) && document.c
 check(/OpenStreetMap contributors/.test(document.license.geographic_database) && document.license.geographic_license_url === 'https://www.openstreetmap.org/copyright', 'Geographic attribution/license is missing');
 rejectPending(document);
 assert.deepEqual(Object.keys(localizations).sort(), cities.map(city => urlPath(city.id, 'ja')).sort(), 'English localization catalogue must cover each city exactly once');
-assert.deepEqual(cities.filter(city => city.article_display_image).map(city => city.id).sort(), ['cologne'], 'The approved Cologne illustration selection must remain explicit');
+assert.deepEqual(cities.filter(city => city.article_display_image).map(city => city.id).sort(), Object.keys(approvedIllustrations).sort(), 'The approved article illustration selections must remain explicit');
 
 let verifiedMaps = 0, checkedPins = 0, largestAsset = 0;
 for (const city of cities) {
@@ -319,5 +323,5 @@ if (errors.length) {
   console.error(`Christmas map contract failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exitCode = 1;
 } else {
-  console.log(`Christmas map contract passed: ${verifiedMaps} stored localized coordinate rasters, 1 selected article illustration, ${checkedPins} recorded marker placements, rendering drift from audited coordinates <= 0.1 m; no label overlap/clipping; largest coordinate asset ${largestAsset} bytes.`);
+  console.log(`Christmas map contract passed: ${verifiedMaps} stored localized coordinate rasters, ${Object.keys(approvedIllustrations).length} selected article illustrations, ${checkedPins} recorded marker placements, rendering drift from audited coordinates <= 0.1 m; no label overlap/clipping; largest coordinate asset ${largestAsset} bytes.`);
 }

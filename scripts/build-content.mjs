@@ -25,6 +25,14 @@ const renderedVariantSets = {};
 const SITE_NAME = SERVICE_NAME;
 const PAGE_REGISTRY_PATH = 'content/registry/pages.json';
 const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
+const COMPACT_CHRISTMAS_GUIDES = new Set([
+  'cologne-christmas-markets-2026-guide',
+  'christmas-markets-duesseldorf'
+]);
+const DUESSELDORF_SECTION_ALIASES = new Map([
+  ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
+  ['2026年の開催日程・営業時間早見表', '2026年の日程-営業時間-アクセス']
+]);
 const CHRISTMAS_FILM = {
   video: '/assets/video/jc004-christmas-in-germany-720p.mp4',
   poster: '/assets/img/brand/jc004-christmas-in-germany-poster.webp'
@@ -419,7 +427,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
-  const compactHeader = item.slug === 'cologne-christmas-markets-2026-guide';
+  const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
     : renderArticleHeroMedia(type, item);
@@ -681,8 +689,16 @@ function markdownToHtml(markdown, context) {
         ? ' class="official-source-section"'
         : '';
       if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
-      if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^[①-⑧]\s/.test(headingText)) classAttribute = ' class="venue-heading"';
+      if (level === 3 && COMPACT_CHRISTMAS_GUIDES.has(context.item.slug) && /^[①-⑧]\s/.test(headingText)) classAttribute = ' class="venue-heading"';
       let headingContent = renderInline(headingParts.markdown, context);
+      // Keep the two primary saved Düsseldorf section links after the rewrite.
+      if (level === 2 && context.item.slug === 'christmas-markets-duesseldorf') {
+        const aliasId = DUESSELDORF_SECTION_ALIASES.get(headingText);
+        if (aliasId && !headingIdCounts.has(aliasId)) {
+          headingIdCounts.set(aliasId, 1);
+          headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
+        }
+      }
       // The removed photo-guide introduction remains a valid bookmark target.
       if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^①\s/.test(headingText)) {
         const aliasId = createHeadingId('地図①〜⑧の会場を写真で紹介');
@@ -1080,7 +1096,7 @@ function collectTable(lines, start, context) {
 
 function renderIllustratedFoodTable(header, rows, context) {
   const cellClasses = ['media', 'name', 'local-name', 'description'];
-  const caption = context.item.slug === 'cologne-christmas-markets-2026-guide'
+  const caption = COMPACT_CHRISTMAS_GUIDES.has(context.item.slug)
     ? '\n      <caption class="article-illustrated-table-note">料理イラスト：AI生成。</caption>' : '';
   const head = `<thead role="rowgroup"><tr role="row">${header.map(label => `<th role="columnheader" scope="col">${renderInline(label, context)}</th>`).join('')}</tr></thead>`;
   const body = rows.map(row => `<tr role="row">${row.map((cell, index) => {

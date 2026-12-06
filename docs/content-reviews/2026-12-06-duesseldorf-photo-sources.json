@@ -1,0 +1,515 @@
+{
+  "article_id": "E004",
+  "checked_at": "2026-12-06",
+  "image_budget": {
+    "max_width_px": 1440,
+    "max_bytes_each": 750000
+  },
+  "editorial_note": "9枚すべて公的観光機関がCC-BY-SAで公開している実写真。撮影年を確認できないため全captionで撮影年不明と明示。画像ファイル名の日付は編集・最適化日であり撮影日ではない。",
+  "images": [
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-altstadt-duesseldorf",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-768w.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-480w.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-og.jpg"
+      ],
+      "venue_number": "hero",
+      "original_url": "https://dam.destination.one/2658460/45a579f0fb3b0f023d055950ce52bf7499f409b84bbb5b24edb1aa840e3265e3/altstadt-markt-pyramide.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/B02Ref4DbWs/cb:/gravity:fp:1:0.388/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzI2NTg0NjAvNDVhNTc5ZjBmYjNiMGYwMjNkMDU1OTUwY2U1MmJmNzQ5OWY0MDliODRiYmI1YjI0ZWRiMWFhODQwZTMyNjVlMy9hbHRzdGFkdC1tYXJrdC1weXJhbWlkZS5qcGc",
+      "source_dimensions": [
+        1500,
+        1000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Düsseldorf Tourismus, Altstadt-Markt in Düsseldorf mit beleuchteter Weihnachtskarussell-Pyramide in einer belebten Einkaufsstraße bei Dämmerung. CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/en/calendar-of-events/altstadt-old-town-market-f783b700ca",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "source_sha256": "6d33b1a724cbec03366992e139a0da0bb564d4da8de6542c3acb1f8b4056b3bd",
+      "source_html_sha256": "de760500675643180debbb0088ca6f4adff365ff1c309f9384694aa56be6aa79",
+      "selection_note": "実写真。公式ページに記載された会場・被写体と画像を目視照合。ピラミッドと屋台・来場者を保つため、元画像の下端を維持して上部をトリミング。生成による補完や写り込みの削除は行わない。",
+      "alt_ja": "デュッセルドルフのフリンガー通りに立つクリスマスピラミッドと夕暮れの屋台",
+      "caption_ja": "フリンガー通りのクリスマスピラミッド。観光局の公式写真（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 329510,
+          "sha256": "b91ba199595e276689222b92b9f207feca2096827faa6421234cbb6efed44d2c"
+        },
+        {
+          "path": "/assets/img/events/duesseldorf-christmas-markets-real-20261206-768w.webp",
+          "width": 768,
+          "height": 432,
+          "bytes": 101626,
+          "sha256": "2308abb9bd836259f73d10318c785a9b5c4552815967037d34913dc13b6249ff"
+        },
+        {
+          "path": "/assets/img/events/duesseldorf-christmas-markets-real-20261206-480w.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 40442,
+          "sha256": "a49bcd880bc71f39496cff44184aacbe67a7bc25b25423b1aa4acb16e0f0cc4e"
+        },
+        {
+          "path": "/assets/img/events/duesseldorf-christmas-markets-real-20261206-og.jpg",
+          "width": 1200,
+          "height": 630,
+          "bytes": 235677,
+          "sha256": "0d0610493d17048e5e306b86dc2a93d9475ec50b20e85303b1929ed1fe460467"
+        }
+      ],
+      "crop_focus": "bottom center"
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-weihnachtspromenade",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-roncalli-real-20261206.webp",
+        "/assets/images/events/duesseldorf-roncalli-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-roncalli-real-20261206-480w.webp"
+      ],
+      "venue_number": "1",
+      "original_url": "https://dam.destination.one/3282086/066d070ec04f866f24701babd9f35f65cd0720017064f1cfafcee186e9da5ce8/roncallis-weihnachtspromenade.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/9yR0Uwk-z8w/cb:/g:ce/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzMyODIwODYvMDY2ZDA3MGVjMDRmODY2ZjI0NzAxYmFiZDlmMzVmNjVjZDA3MjAwMTcwNjRmMWNmYWZjZWUxODZlOWRhNWNlOC9yb25jYWxsaXMtd2VpaG5hY2h0c3Byb21lbmFkZS5qcGc",
+      "source_dimensions": [
+        1500,
+        1000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Visit Düsseldorf CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/en/calendar-of-events/christmas-promenade-1a4065da1a",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "source_sha256": "ab5ec7261af0699e860fce6faae50bc7d9754f4f4b2483b439a149fa451e12ad",
+      "source_html_sha256": "7d7e856e3661a050b096bacfd1d3293c486a5da260415e7c4e5f089afb6e7aee",
+      "selection_note": "実写真。公式ページに記載された会場・被写体と画像を目視照合。",
+      "alt_ja": "ロンカリの川沿いマーケットに並ぶガラス張りの屋台とイルミネーション",
+      "caption_ja": "① ロンカリのヴァイナハツプロムナーデ。ガラス張りの屋台と川沿いの灯り（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/images/events/duesseldorf-roncalli-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 434768,
+          "sha256": "7440279333364f810c1999917fa7e31069df47180288f953252a4b21712eebc7"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-roncalli-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 135274,
+          "sha256": "feb40f70cf3985a1d165bcd589347f05cee2eca9748e4381f33dfcd1fa0b1554"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-roncalli-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 56234,
+          "sha256": "02ed08a9f8f9240ff0188af302541e8f400654e5fd791b2e55eecdb73878f887"
+        }
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-altstadt-duesseldorf",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-altstadt-real-20261206.webp",
+        "/assets/images/events/duesseldorf-altstadt-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-altstadt-real-20261206-480w.webp"
+      ],
+      "venue_number": "2",
+      "original_url": "https://dam.destination.one/2658461/be2d8dc087bb0539e9abb56af358cffc5e1fb683a618d4270c99f442cc233455/altstadt-weihnachtsmarkt-st-nde.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/VqovHfPmsQ8/cb:/g:ce/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzI2NTg0NjEvYmUyZDhkYzA4N2JiMDUzOWU5YWJiNTZhZjM1OGNmZmM1ZTFmYjY4M2E2MThkNDI3MGM5OWY0NDJjYzIzMzQ1NS9hbHRzdGFkdC13ZWlobmFjaHRzbWFya3Qtc3QtbmRlLmpwZw",
+      "source_dimensions": [
+        1500,
+        1000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Düsseldorf Tourismus CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/en/calendar-of-events/altstadt-old-town-market-f783b700ca",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "source_sha256": "978a8df86a3276295657c59ecee23f14d7681b41af9ed332401040c6f2ae3a7b",
+      "source_html_sha256": "de760500675643180debbb0088ca6f4adff365ff1c309f9384694aa56be6aa79",
+      "selection_note": "実写真。公式ページに記載された会場・被写体と画像を目視照合。",
+      "alt_ja": "旧市街マーケットの歴史的な家並みを模した屋台とクリスマスの飾り",
+      "caption_ja": "② 旧市街マーケット。デュッセルドルフの家並みを模した屋台（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/images/events/duesseldorf-altstadt-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 386584,
+          "sha256": "d0baf5440272a94016427d46c500ce8c6300bf279b3b0fd231f7d8482da1edb6"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-altstadt-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 119634,
+          "sha256": "6be51c6839137da1670569c4676abd9a3d420079552e989a711f3b6dd7bc58d7"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-altstadt-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 49350,
+          "sha256": "18192da31eb98a1a0d4c13e48dd7ee0dc00ee8f45d9f6535649d0b1f07d97c96"
+        }
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-maerchen-markt",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-maerchen-real-20261206.webp",
+        "/assets/images/events/duesseldorf-maerchen-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-maerchen-real-20261206-480w.webp"
+      ],
+      "venue_number": "3",
+      "original_url": "https://dam.destination.one/2658458/e32198749ff65f4d484b7960ba1854e8783796850ac2d67b64f76418b2d52ef8/m-rchen-markt-karussel.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/bz9oG-lvr0Q/cb:/g:ce/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzI2NTg0NTgvZTMyMTk4NzQ5ZmY2NWY0ZDQ4NGI3OTYwYmExODU0ZTg3ODM3OTY4NTBhYzJkNjdiNjRmNzY0MThiMmQ1MmVmOC9tLXJjaGVuLW1hcmt0LWthcnVzc2VsLmpwZw",
+      "source_dimensions": [
+        1500,
+        1000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Düsseldorf Tourismus, Ein Karussell auf dem Märchen-Markt in Düsseldorf lädt zum Vergnügen ein. CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/en/calendar-of-events/fairytale-market-2ca98067af",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "source_sha256": "3eb033dda5adf045ff550aed2897a0b1b7e59a649f082b74be612d1c446570f6",
+      "source_html_sha256": "9319d9adfe5399ec4931777b5520a1e70d8980a4685c39c09149f56fc91e6087",
+      "selection_note": "実写真。公式ページに記載された会場・被写体と画像を目視照合。",
+      "alt_ja": "シャドー広場のメルヘンマーケットに並ぶ白い屋台と回転木馬",
+      "caption_ja": "③ シャドー広場のメルヘンマーケット。白い屋台と回転木馬（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/images/events/duesseldorf-maerchen-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 473140,
+          "sha256": "b9d3d7f26ee9851a17afa076929cedbf32681206851e540c22b29dd2226b96f7"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-maerchen-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 142368,
+          "sha256": "271743019e4b3491a242d3e1b6d71414081fa429b9ad7ea6d556d1755026d54d"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-maerchen-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 54346,
+          "sha256": "ab5a992ef745daee08aa159230eaee340318786e69d635dd08027f443c514597"
+        }
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-koe-bogen-markt",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-koebogen-real-20261206.webp",
+        "/assets/images/events/duesseldorf-koebogen-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-koebogen-real-20261206-480w.webp"
+      ],
+      "venue_number": "4",
+      "original_url": "https://dam.destination.one/2658471/a8e41200e19b21ec951d70f255b40dfbdbfb509a5ace0328282049c32b737898/k-bogen-markt-gl-ht-rmchen.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/tsHOcuxjKxk/cb:/g:ce/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzI2NTg0NzEvYThlNDEyMDBlMTliMjFlYzk1MWQ3MGYyNTViNDBkZmJkYmZiNTA5YTVhY2UwMzI4MjgyMDQ5YzMyYjczNzg5OC9rLWJvZ2VuLW1hcmt0LWdsLWh0LXJtY2hlbi5qcGc",
+      "source_dimensions": [
+        1500,
+        1000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Düsseldorf Tourismus, Die festlich beleuchtete Holzhütte lädt Dich zum Verweilen ein. CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/en/calendar-of-events/koe-bogen-market-9aba1610fd",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "source_sha256": "4249de10039d613cf33ec7e42eb0faab99ff9676ded072e0b94ba10fa382ed88",
+      "source_html_sha256": "90a54761a011bcde0d241a31fca65c81f2581966c2ecfaf533fdba9a22c3d39c",
+      "selection_note": "実写真。公式ページに記載された会場・被写体と画像を目視照合。",
+      "alt_ja": "ケーボーゲンマーケットで灯りに包まれた二階建てのグリュートゥルムヒェン",
+      "caption_ja": "④ ケーボーゲンマーケットのグリュートゥルムヒェン（GlühTürmchen）。灯りをまとった二階建ての屋台（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/images/events/duesseldorf-koebogen-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 493926,
+          "sha256": "93716b6178f5a83fc3330738cb95e767dafd47de71af5f71874be283d518bcda"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-koebogen-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 141024,
+          "sha256": "68c0e28efc25025e4680abc76292f6417acf0e026fc9b4f993d9b4d83e13e58f"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-koebogen-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 51738,
+          "sha256": "68da7647cdfaceaa6dd5c952944bd75405167275060b553a9961db0781473af0"
+        }
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-schadow-markt",
+      "author": "Schadow-Markt Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-schadow-real-20261206.webp",
+        "/assets/images/events/duesseldorf-schadow-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-schadow-real-20261206-480w.webp"
+      ],
+      "venue_number": "5",
+      "original_url": "https://dam.destination.one/1196094/faf56fc4cef2588a62917ba0b5a91664bfb710f983818ce4c64a76850a82ab53/schadow-markt-d-sseldorf.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/wHmcP2Eu5ns/cb:/g:ce/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzExOTYwOTQvZmFmNTZmYzRjZWYyNTg4YTYyOTE3YmEwYjVhOTE2NjRiZmI3MTBmOTgzODE4Y2U0YzY0YTc2ODUwYTgyYWI1My9zY2hhZG93LW1hcmt0LWQtc3NlbGRvcmYuanBn",
+      "source_dimensions": [
+        1500,
+        1000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Schadow-Markt Düsseldorf, Zahlreiche bunte Weihnachtsdekorationen hängen an Ständen auf dem Schadow-Markt in Düsseldorf und tragen zu einer verspielten Stimmung bei. CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/en/calendar-of-events/schadow-market-409ca669dc",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "source_sha256": "48066bea4a99fb842625fc0d71b7a6d4570de92f1cc9a527b5f8105bf6446b66",
+      "source_html_sha256": "93fcdbaeff8ca6cac9fcb3533fb77fbcc55d03a449976ddd133f5d11e9bbf4a7",
+      "selection_note": "実写真。公式ページに記載された会場・被写体と画像を目視照合。",
+      "alt_ja": "シャドー通りのマーケットで売られる車や動物をかたどったカラフルなクリスマスオーナメント",
+      "caption_ja": "⑤ シャドー通りのマーケットに並ぶクリスマスオーナメント（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/images/events/duesseldorf-schadow-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 219824,
+          "sha256": "6311d3bfe236a8de7f05004611dac374edd6efb3c0093d310f7da5370968f921"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-schadow-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 64994,
+          "sha256": "2f4b474b5b47c1cfddbc4d9920deb8b32a691adea03d7bc576cd7149edf88a61"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-schadow-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 30056,
+          "sha256": "f537702224aeb9916c821f7d03f13db4f50bdcb1dfeeae4d91f5fd8dfc2bdf0e"
+        }
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+      "author": "Visit Düsseldorf, Eugen Shkolnikov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-winter-village-real-20261206.webp",
+        "/assets/images/events/duesseldorf-winter-village-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-winter-village-real-20261206-480w.webp"
+      ],
+      "venue_number": "6",
+      "original_url": "https://dam.destination.one/4222611/69fe45e2efb33293c73906facadec2127a8d506be5814719917b7573dede799c/the-winter-village.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/uHBZhMTHRMA/cb:/g:ce/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzQyMjI2MTEvNjlmZTQ1ZTJlZmIzMzI5M2M3MzkwNmZhY2FkZWMyMTI3YThkNTA2YmU1ODE0NzE5OTE3Yjc1NzNkZWRlNzk5Yy90aGUtd2ludGVyLXZpbGxhZ2UuanBn",
+      "source_dimensions": [
+        1500,
+        1000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Visit Düsseldorf, Eugen Shkolnikov, The Winter Village Düsseldorf CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/en/calendar-of-events/the-winter-village-e4618917b7",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "source_sha256": "182a2cf25125c61dbbacb042f1b0d3ebe7c0bdbded76a4d323a4b1ea3023d1f3",
+      "source_html_sha256": "fcb0d1e0141fe4358588f07da66eb0493f0e9fef70f8be36b1179879eba18c4d",
+      "selection_note": "実写真。公式ページに記載された会場・被写体と画像を目視照合。",
+      "alt_ja": "ケーニヒスアレーのウィンターヴィレッジの看板と灯りを写真に収める来場者",
+      "caption_ja": "⑥ ケーニヒスアレーのウィンター・ヴィレッジ。会場の灯りを楽しむ来場者（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/images/events/duesseldorf-winter-village-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 177932,
+          "sha256": "a804cf7ebd757fee3115074c073433d90007d6d3ec0d76b64a6ded4612585cee"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-winter-village-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 60524,
+          "sha256": "73ae73d86c5bd6c6a328db6bd827cae50976e541924a2fd40361a01caa27b698"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-winter-village-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 27268,
+          "sha256": "1fd0070650ec33566a9dbc515d8539864ccaf3d025ef4e8bd8aed52d599d6c2a"
+        }
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-weihnachtspromenade",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-wheel-real-20261206.webp",
+        "/assets/images/events/duesseldorf-wheel-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-wheel-real-20261206-480w.webp"
+      ],
+      "venue_number": "experience-wheel",
+      "original_url": "https://dam.destination.one/3282087/a78a86fed088ca713d80f3bbc045c69cf62a5660e7c4584eea03691a834b90ad/roncallis-weihnachtspromenade-mit-blick-auf-das-riesenrad-am-burgplatz.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/Xss3g4RCSTw/cb:/g:ce/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzMyODIwODcvYTc4YTg2ZmVkMDg4Y2E3MTNkODBmM2JiYzA0NWM2OWNmNjJhNTY2MGU3YzQ1ODRlZWEwMzY5MWE4MzRiOTBhZC9yb25jYWxsaXMtd2VpaG5hY2h0c3Byb21lbmFkZS1taXQtYmxpY2stYXVmLWRhcy1yaWVzZW5yYWQtYW0tYnVyZ3BsYXR6LmpwZw",
+      "source_dimensions": [
+        1500,
+        1248
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Visit Düsseldorf, Auf der Weihnachtspromenade in Düsseldorf befindet sich ein Riesenrad, welches von geschmückten Bäumen und Ständen umgeben ist. CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/en/calendar-of-events/christmas-promenade-1a4065da1a",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "source_sha256": "58783c7494eb2046efdb7a24ca37e2646dcde9123e32769da39f2e9ababe8134",
+      "source_html_sha256": "7d7e856e3661a050b096bacfd1d3293c486a5da260415e7c4e5f089afb6e7aee",
+      "selection_note": "実写真。公式ページに記載された会場・被写体と画像を目視照合。",
+      "alt_ja": "ブルク広場の観覧車Wheel of Visionと手前に続くクリスマスマーケットの灯り",
+      "caption_ja": "ブルク広場の観覧車「Wheel of Vision」と周囲の灯り（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/images/events/duesseldorf-wheel-real-20261206.webp",
+          "width": 1440,
+          "height": 1198,
+          "bytes": 604472,
+          "sha256": "b2951699cdc47c9bd0bc8383c00bc2f8d16051b1979ba45faf021eae674b72c0"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-wheel-real-20261206-768w.webp",
+          "width": 768,
+          "height": 639,
+          "bytes": 175102,
+          "sha256": "44f2c5dfc692483e6549cfe8ca06e46fb602ed844c03a36b78322703b2473ed0"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-wheel-real-20261206-480w.webp",
+          "width": 480,
+          "height": 399,
+          "bytes": 66946,
+          "sha256": "b6358e56e2e7944cfcd18519499d89d61536ad2a72e0274df727585b500e0fda"
+        }
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winterwelt-koe-on-ice",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-ice-real-20261206.webp",
+        "/assets/images/events/duesseldorf-ice-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-ice-real-20261206-480w.webp"
+      ],
+      "venue_number": "experience-ice",
+      "original_url": "https://dam.destination.one/2860659/146ca24d2c3c84032c749682f3b6ca82990de4c952cd22c99e1142d76228927d/eislaufbahn-k-on-ice.jpg",
+      "download_url": "https://www.nrw-tourismus.de/images/CfBQ5naaRQQ/cb:/g:ce/aHR0cHM6Ly9kYW0uZGVzdGluYXRpb24ub25lLzI4NjA2NTkvMTQ2Y2EyNGQyYzNjODQwMzJjNzQ5NjgyZjNiNmNhODI5OTBkZTRjOTUyY2QyMmM5OWUxMTQyZDc2MjI4OTI3ZC9laXNsYXVmYmFobi1rLW9uLWljZS5qcGc",
+      "source_dimensions": [
+        1500,
+        1000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": null,
+      "capture_date_evidence": "公式画像キャプションに撮影年の記載なし。配信JPEGにDateTimeOriginal・DateTimeDigitizedなし。2026年撮影とは表示しない。",
+      "rights_basis": "Tourismus NRWの当該画像横にCC-BY-SAと権利者表示。対応するVisit Düsseldorfの公式観光データページのCC BY-SAリンク先は4.0。一般の要許諾プレス写真アーカイブとは別のOpen Data写真として採用。",
+      "source_credit_text": "Visit Düsseldorf, Die Winterwelt Corneliusplatz in Düsseldorf ist mit zahlreichen festlichen Lichterketten geschmückt. CC-BY-SA",
+      "license_version_evidence_url": "https://www.visitduesseldorf.de/attraktionen/eisbahn-koe-on-ice-2900b3b21a",
+      "license_version_evidence_target": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.de",
+      "source_sha256": "a32a549d670670f3d1d4bd6e8b0179e3937ff8713951a5f6ee1cdba1a601c43b",
+      "source_html_sha256": "cc7214add74fe7b4c669c8e9113f4722a86bf7817517b651492080e7fb27e559",
+      "selection_note": "実写真。CorneliusplatzのKö on Ice周辺を撮影した公式写真。氷面や滑走場面を写していないため、本文キャプションはリンク周辺の屋台・照明の写真と明記する。",
+      "alt_ja": "ケー・オン・アイスが開かれるコルネリウス広場の冬の屋台と照明",
+      "caption_ja": "「Kö on Ice」が開かれるコルネリウス広場。リンク周辺の屋台と照明を写した公式写真（撮影年不明）。",
+      "outputs": [
+        {
+          "path": "/assets/images/events/duesseldorf-ice-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 476492,
+          "sha256": "b0732eb93ef89f8c3e028c669f716001701d32e5071e45d946136a809106ebe4"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-ice-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 134306,
+          "sha256": "8cd49d4271d51723df087b726b7f9e5a54ed1bb9edf2faf4e16b7f20bce1a6d1"
+        },
+        {
+          "path": "/assets/images/events/duesseldorf-ice-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 50818,
+          "sha256": "3570c9f5f09b2de952db183cc2bc55ded93d097167a49a33b518d973161e4b1a"
+        }
+      ]
+    }
+  ]
+}

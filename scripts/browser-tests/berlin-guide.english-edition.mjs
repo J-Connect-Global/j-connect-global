@@ -160,10 +160,13 @@ for (const edition of ['ja', 'en']) {
     for (let index = 0; index < venues.length; index += 1) {
       await expect(timetableRows.nth(index).locator('td').first()).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
     }
-    const map = article.locator(`img[src="/assets/images/events/christmas-maps-2026/berlin-christmas-map-2026-${edition}.webp"]`);
+    const map = article.locator(`img[src="/assets/images/events/berlin-christmas-market-3d-winter-${edition}-20261206.webp"]`);
     await expect(map).toHaveCount(1);
     const mapFigure = map.locator('xpath=ancestor::figure[1]');
     await expect(mapFigure.locator('figcaption')).toContainText(/OpenStreetMap/);
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '縮尺・道路・建物は実際と異なります' : 'scale, roads and buildings differ from reality');
+    await expect(map).toHaveAttribute('width', '1440');
+    await expect(map).toHaveAttribute('height', '960');
     const tocLinks = page.locator('.article-mobile-toc a, .article-sidebar-toc-list a');
     expect(await tocLinks.evaluateAll(links => links.every(link => document.getElementById(decodeURIComponent(link.hash.slice(1)))))).toBe(true);
     await expect(page.locator('.article-mobile-toc')).not.toContainText(/Google マップ|Google Maps/);
@@ -230,7 +233,7 @@ for (const edition of ['ja', 'en']) {
     await openGuide(page, edition);
     const route = page.url();
     const tabCount = context.pages().length;
-    const mapAsset = `/assets/images/events/christmas-maps-2026/berlin-christmas-map-2026-${edition}.webp`;
+    const mapAsset = `/assets/images/events/berlin-christmas-market-3d-winter-${edition}-20261206.webp`;
     const targets = [
       page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`),
       page.locator('h2.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),

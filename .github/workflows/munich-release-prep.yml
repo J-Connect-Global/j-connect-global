@@ -1,0 +1,108 @@
+name: Prepare Munich E035 release assets (temporary)
+
+on:
+  push:
+    branches:
+      - integration/xmas-20261206-munich-publication
+
+permissions:
+  contents: write
+
+jobs:
+  prepare:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Fetch and verify the authentic 2025 photo revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_file="$RUNNER_TEMP/munich-kripperlmarkt-original-2025.jpg"
+          url='https://upload.wikimedia.org/wikipedia/commons/archive/4/4b/20260330210742%21Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg'
+          curl --fail --location --retry 4 --retry-all-errors --connect-timeout 20 --max-time 150 -A 'JConnectEditorial/1.0 (licensed Commons attribution)' "$url" -o "$source_file"
+          echo 'd1f29144fef0b24cb266c8d20ae63bb73b2759808d79fc94b308b8687cc9a6d2' " $source_file" | sha256sum --check
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install --no-install-recommends ffmpeg
+          fi
+          for width in 1104 768 480; do
+            case "$width" in
+              1104) target='assets/images/events/munich-kripperlmarkt-20261206.webp' ;;
+              768) target='assets/images/events/munich-kripperlmarkt-20261206-768w.webp' ;;
+              480) target='assets/images/events/munich-kripperlmarkt-20261206-480w.webp' ;;
+            esac
+            ffmpeg -hide_banner -loglevel error -y -i "$source_file" -frames:v 1 -vf "scale=$width:-2" -c:v libwebp -quality 83 -compression_level 6 "$target"
+            test -s "$target"
+            test "$(stat -c%s "$target")" -le 768000
+          done
+      - name: Correct authentic-photo provenance and organizer credits
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, hashlib, subprocess
+          source_url = "https://upload.wikimedia.org/wikipedia/commons/archive/4/4b/20260330210742%21Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg"
+          source_sha = "d1f29144fef0b24cb266c8d20ae63bb73b2759808d79fc94b308b8687cc9a6d2"
+          photo_path = Path("docs/content-reviews/2026-12-06-munich-photo-sources.json")
+          data = json.loads(photo_path.read_text(encoding="utf-8"))
+          for item in data["images"]:
+              if item["role"] == "venue_2":
+                  item["original_image_url"] = source_url
+                  item["downloaded_image_url"] = source_url
+                  item["downloaded_dimensions"] = [1848, 3454]
+                  item["source_sha256"] = source_sha
+                  item["capture_date"] = "2025-12-13"
+                  item["capture_date_basis"] = "Commons history: initial file upload 2025-12-17; photographed 2025-12-13. Uses original revision before March 2026 creative enhancements."
+                  item["visual_review"] = "Authentic early revision depicting Alter Peter and 2025 nativity stalls, without the later artificially enhanced starry sky. Original portrait framing retained; no scene edits."
+                  item["revision_used"] = "2025-12-17 initial upload (pre-2026 enhancements)"
+                  for var in item["variants"]:
+                      path=Path(var["file"].lstrip("/"))
+                      out=subprocess.check_output(["ffprobe","-v","error","-select_streams","v:0","-show_entries","stream=width,height","-of","csv=p=0",str(path)],text=True).strip().split(",")
+                      var["width"],var["height"]=map(int,out)
+                      var["bytes"]=path.stat().st_size
+              if item["role"] == "venue_6":
+                  item["capture_date"] = None
+                  item["capture_date_basis"] = "Organizer press image does not publish an actual capture year; unknown, not claimed as 2026."
+                  item["visual_review"] += " Capture year is unknown."
+          photo_path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          article=Path("content/events/munich-christmas-markets-2026-guide.md")
+          body=article.read_text(encoding="utf-8")
+          old="⑥ ピンク・クリスマス。色鮮やかな灯りと舞台が、広場の夜を明るく彩ります。"
+          new="⑥ ピンク・クリスマス。色鮮やかな灯りと舞台が、広場の夜を明るく彩ります（撮影年不明）。"
+          assert old in body, "Expected Pink photo caption not found"
+          article.write_text(body.replace(old,new),encoding="utf-8")
+          en=Path("content/english/events/munich-christmas-markets-2026-guide.json")
+          tr=json.loads(en.read_text(encoding="utf-8"))
+          tr[new]="⑥ Pink Christmas. Colourful lights and a stage brighten the square after dark (photograph year unknown)."
+          tr["／ 作者：Foto: Pink Christmas ／ 利用条件："]=" / Author: Foto: Pink Christmas / Licence: "
+          tr["／ 作者：© Schwabinger Weihnachtsmarkt · Foto: Thomas Gießner ／ 利用条件："]=" / Credit: © Schwabinger Weihnachtsmarkt · Foto: Thomas Gießner / Licence: "
+          en.write_text(json.dumps(tr,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          review=Path("docs/content-reviews/2026-12-06-munich-december-guide.md")
+          doc=review.read_text(encoding="utf-8")
+          doc += "\n## 原写真への差し替え（2026-12-06、独立公開ブランチ）\n\n②の画像3サイズをRichard Huberによる2025-12-17の初版から再生成。CC BY-SA 3.0、撮影日2025-12-13、原写真SHA-256 "+source_sha+"。加工された2026年版ではなく当時の実写を使用。⑥写真の撮影年は不明と表示し、指定クレジットは日英で維持。最終CIと6画面確認は別途実施。\n"
+          review.write_text(doc,encoding="utf-8")
+          PY
+      - name: Rebuild all committed website outputs
+        run: |
+          npm ci --omit=dev --ignore-scripts
+          npm run build
+          npm run validate
+      - name: Commit only the generated release changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          if ! git diff --cached --quiet; then
+            git commit -m "Finalize Munich photo authenticity, press credits and reproducible site outputs"
+            git push origin HEAD:refs/heads/integration/xmas-20261206-munich-publication
+          fi

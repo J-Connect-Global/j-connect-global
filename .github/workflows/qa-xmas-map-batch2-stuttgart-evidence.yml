@@ -1,0 +1,57 @@
+name: Stuttgart map supplemental visual evidence
+on:
+  push:
+    branches:
+      - qa/xmas-map-style-batch2-stuttgart-20261206
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '1b28be1061c51c659d859ed4cfb63ecd8500c65c'
+          fetch-depth: 2
+      - name: Verify exact candidate SHA and parent base
+        run: |
+          test "$(git rev-parse HEAD)" = "1b28be1061c51c659d859ed4cfb63ecd8500c65c"
+          test "$(git rev-parse HEAD^1)" = "36882939d0659f0ec1d5c995ff8b6efeb382e95c"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Standard metadata checks
+        run: |
+          git fetch --no-tags --depth=1 origin 36882939d0659f0ec1d5c995ff8b6efeb382e95c
+          node scripts/check-content-metadata-regression.mjs --base-ref "36882939d0659f0ec1d5c995ff8b6efeb382e95c"
+      - name: Standard build and committed output parity
+        run: |
+          npm run build
+          git diff --exit-code
+      - name: Standard deterministic validation
+        run: npm run validate
+      - run: npx playwright install --with-deps chromium
+      - name: Run existing Stuttgart suite across all three viewport projects
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/stuttgart-results
+        run: npx playwright test --config=playwright.config.mjs 'stuttgart-guide.english-edition.mjs'
+      - name: Collect only map and lightbox screenshots (12 expected)
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p "${RUNNER_TEMP}/stuttgart-evidence"
+          find "${RUNNER_TEMP}/stuttgart-results" -type f \( -name '*-map.png' -o -name '*-map-lightbox.png' \) -exec cp '{}' "${RUNNER_TEMP}/stuttgart-evidence/" \;
+          find "${RUNNER_TEMP}/stuttgart-evidence" -type f -name '*.png' -printf '%f\n' | sort
+          test "$(find "${RUNNER_TEMP}/stuttgart-evidence" -type f -name '*.png' | wc -l)" -eq 12
+          printf '%s\n' "1b28be1061c51c659d859ed4cfb63ecd8500c65c" > "${RUNNER_TEMP}/stuttgart-evidence/tested-candidate-sha.txt"
+      - name: Upload compact map screenshot evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stuttgart-map-visual-evidence
+          path: ${{ runner.temp }}/stuttgart-evidence
+          if-no-files-found: error
+          retention-days: 7

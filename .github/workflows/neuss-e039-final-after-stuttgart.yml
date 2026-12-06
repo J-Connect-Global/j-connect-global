@@ -1,0 +1,45 @@
+name: Neuss E039 final acceptance on latest main
+on:
+  push:
+    branches:
+      - qa/neuss-e039-final-after-stuttgart
+permissions:
+  contents: read
+jobs:
+  final-acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout exact release candidate
+        uses: actions/checkout@v4
+        with:
+          ref: 31af9b2166703101611a5d7879ff9f01cf23d91e
+          fetch-depth: 1
+      - name: Guard exact tested head
+        run: test "$(git rev-parse HEAD)" = "31af9b2166703101611a5d7879ff9f01cf23d91e"
+      - name: Use Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned dependencies
+        run: npm ci
+      - name: Build all site output
+        run: npm run build
+      - name: Check committed generator output
+        run: git diff --exit-code
+      - name: Run full deterministic validation
+        run: npm run validate
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run complete browser regression across three viewports
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/neuss-e039-final-test-results
+        run: npx playwright test --config=playwright.config.mjs --workers=4 --reporter=line --retries=1
+      - name: Upload final screen evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: neuss-e039-final-test-results
+          path: ${{ runner.temp }}/neuss-e039-final-test-results
+          if-no-files-found: ignore
+          retention-days: 3

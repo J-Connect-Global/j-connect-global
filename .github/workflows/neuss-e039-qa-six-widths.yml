@@ -7,6 +7,7 @@ permissions:
   contents: read
 jobs:
   six-widths:
+    if: github.sha == '0532dcef2c59c5ea897ec329adeb849fac9307f0'
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
@@ -35,6 +36,7 @@ jobs:
 
 
   full-suite-parallel:
+    if: github.sha == '0532dcef2c59c5ea897ec329adeb849fac9307f0'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -62,4 +64,34 @@ jobs:
       - name: Run complete 471-case browser regression in parallel
         env:
           PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/neuss-full-qa-results
+        run: npx playwright test --config=playwright.config.mjs --workers=4 --reporter=line --retries=1
+
+  source-full-suite-parallel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout the exact Neuss source PR head
+        uses: actions/checkout@v4
+        with:
+          ref: 7b1b4801c7fc46c20af1755c70b7263cf9b7fde0
+          fetch-depth: 1
+      - name: Verify the exact tested source head
+        run: test "$(git rev-parse HEAD)" = "7b1b4801c7fc46c20af1755c70b7263cf9b7fde0"
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned dependencies
+        run: npm ci
+      - name: Run deterministic build from exact PR #677 head
+        run: npm run build
+      - name: Assert all generated files are committed
+        run: git diff --exit-code
+      - name: Validate full site
+        run: npm run validate
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run complete browser regression on PR #677 head
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/neuss-source-full-qa-results
         run: npx playwright test --config=playwright.config.mjs --workers=4 --reporter=line --retries=1

@@ -177,6 +177,18 @@ for (const edition of ['ja', 'en']) {
     await expect(mapFigure.locator('figcaption')).toContainText(/OpenStreetMap/);
     await expect(mapFigure.locator('figcaption')).toContainText(/AI/);
     await expect(article.locator(`img[src="${mapAsset(edition === 'ja' ? 'en' : 'ja')}"]`)).toHaveCount(0);
+    const mapPrompt = await map.evaluate(image => {
+      const link = image.closest('a');
+      const badge = getComputedStyle(link, '::after');
+      const number = value => Number.parseFloat(value) || 0;
+      return { position: badge.position,
+        belowImage: link.getBoundingClientRect().bottom - image.getBoundingClientRect().bottom,
+        height: number(badge.height) + (badge.boxSizing === 'border-box' ? 0
+          : number(badge.paddingTop) + number(badge.paddingBottom)
+            + number(badge.borderTopWidth) + number(badge.borderBottomWidth)) };
+    });
+    expect(mapPrompt.position, 'The zoom prompt stays in the flow below the map artwork').toBe('static');
+    expect(mapPrompt.belowImage, 'Map labels remain unobscured by the zoom prompt').toBeGreaterThan(mapPrompt.height + 8);
 
     for (const photo of richPhotos) {
       const image = article.locator(`img[src="${photo.path}"]`);

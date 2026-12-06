@@ -1,0 +1,42 @@
+{
+  "city": "nuremberg",
+  "article_id": "E023",
+  "created_on": "2026-12-06",
+  "method": "Built-in image generation: clearly painted editorial impression",
+  "prompt": "Use case: illustration-story. Asset type: wide 3:2 editorial illustration for the Original Regional section of a Nuremberg Christmas market guide. Create a beautiful, realistic but unmistakably hand-painted digital travel illustration, NOT a documentary photograph. Scene: four modest traditional wooden market stalls with red-and-white striped awnings set into the sheltered exterior niches between sandstone buttresses along the east Gothic choir wall of St. Sebald church in Nuremberg. Tall pointed Gothic church windows above, warm earthy sandstone, no extra church towers invented. A few winter-clothed visitors browse honey jars, beeswax candles, jam jars, handmade wooden ornaments and wool crafts. The four stalls form a small intimate regional-produce stop, not an enormous square or a giant market. Three-quarter wide street-level view, complete architecture fragments and stalls visible, sensible scale, evening blue hour, warm golden stall lights, subtly textured painterly brushwork, restrained detail, charming and inviting, no heavy snow, no giant trees, no extraneous river. No words, labels, signs, numbers, watermarks or logos. The image is an illustrative impression, not intended to document the exact current arrangement.",
+  "reason": "No venue-specific real photograph with verified permission was secured after checking official media galleries and Commons candidates. The article explicitly identifies this as AI-generated and not a documentary view of the current stall arrangement.",
+  "files": [
+    "/assets/images/events/nuremberg-original-regional-ai-20261206.webp",
+    "/assets/images/events/nuremberg-original-regional-ai-20261206-768w.webp",
+    "/assets/images/events/nuremberg-original-regional-ai-20261206-480w.webp"
+  ],
+  "original_filename": "exec-5ea6cbec-2ebc-4e8c-922f-83a62191bdd1.png",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "source_sha256": "2167c84f68ec6b9c81ef723042fe4b5ad9c6aa612f4ea5015cab59301fe3a3f9",
+  "outputs": [
+    {
+      "path": "/assets/images/events/nuremberg-original-regional-ai-20261206.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 381904,
+      "sha256": "61516e0231906cb061239b9e098d969c7ae0bd27fa1a23728113c234fd500bc0"
+    },
+    {
+      "path": "/assets/images/events/nuremberg-original-regional-ai-20261206-768w.webp",
+      "width": 768,
+      "height": 512,
+      "bytes": 127494,
+      "sha256": "d8879e0258bdad058f818f43c33890a63fc5a62bcef2c0e3eabc409b5b5d6076"
+    },
+    {
+      "path": "/assets/images/events/nuremberg-original-regional-ai-20261206-480w.webp",
+      "width": 480,
+      "height": 320,
+      "bytes": 51700,
+      "sha256": "0b319a4de0d5b272824039caa433268b0e6be61b968b924665b57a40a010b627"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ id: "E004"
 content_type: "event"
 category: "季節行事"
 title: "デュッセルドルフのクリスマスマーケット完全ガイド"
-summary: "デュッセルドルフのクリスマスマーケットを地図①〜⑥と実写真で紹介。2026年の会場別営業時間、観覧車・スケートの料金、子連れ・デートのモデルコース、屋台グルメ、予算、年末年始の営業をまとめました。"
+summary: "デュッセルドルフのクリスマスマーケット6会場を地図と実写真で紹介。2026年の営業時間、観覧車・スケートの料金、モデルコース、屋台グルメ、予算、年末年始の営業をまとめました。"
 official_sources:
   - title: "D.LIVE：2026年の6会場・開催日・営業時間（2026年12月6日確認）"
     url: "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026"

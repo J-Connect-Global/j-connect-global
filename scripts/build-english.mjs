@@ -329,7 +329,7 @@ function main() {
     }
     if (missing.size) {
       if (process.argv.includes('--missing')) console.log(JSON.stringify({key, missing: [...missing]}));
-      else console.error(key + ': ' + missing.size + ' untranslated passages. Run with --missing to inspect.');
+      else console.error(JSON.stringify({key, missing: [...missing]}));
       process.exitCode = 1;
       continue;
     }

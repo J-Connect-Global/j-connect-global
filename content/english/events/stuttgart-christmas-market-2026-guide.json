@@ -348,5 +348,7 @@
   "／ 加工：縮小・WebP変換。元の縦横比を保持。OG画像のみ1200×630へ上下トリミング・JPEG変換。": " / Edits: resized and converted to WebP; original aspect ratio retained. Only the social preview was cropped vertically to 1200×630 and converted to JPEG.",
   "フランクフルトのクリスマスマーケット2026": "Frankfurt Christmas market 2026",
   "フランクフルトのクリスマスマーケット完全ガイド": "Frankfurt Christmas market: complete guide",
-  "ドレスデンのクリスマスマーケット完全ガイド": "A Complete Guide to Dresden’s Christmas Markets"
+  "ドレスデンのクリスマスマーケット完全ガイド": "A Complete Guide to Dresden’s Christmas Markets",
+  "雪景色のシュトゥットガルトを描いた立体イラストマップ。クリスマスマーケットの4広場と宮殿・教会": "Snowy three-dimensional illustration of Stuttgart showing its four numbered Christmas market squares, palaces and church",
+  "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。": "AI-generated bird’s-eye illustration. Venue locations are approximate; scale, roads and buildings differ from reality. Snow and decorations are illustrative. Use the map links in the table below for accurate directions. Geographic cross-check: © OpenStreetMap contributors (ODbL)."
 }

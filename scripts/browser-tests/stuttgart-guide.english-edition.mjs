@@ -7,7 +7,7 @@ const venues = [
   { ja: 'シュロス広場', de: 'Schlossplatz', query: '48.77847,9.17976', photo: 'schlossplatz' },
   { ja: 'カール広場・骨董市', de: 'Karlsplatz', query: '48.77657,9.18093', photo: 'karlsplatz' }
 ];
-const mapAsset = edition => `/assets/images/events/christmas-maps-2026/stuttgart-christmas-map-2026-${edition}.webp`;
+const mapAsset = edition => `/assets/images/events/stuttgart-christmas-market-3d-winter-${edition}-20261206.webp`;
 
 async function openGuide(page, edition) {
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
@@ -126,8 +126,13 @@ for (const edition of ['ja', 'en']) {
     expect(new Set(photoSources).size, 'Each square needs its own identified photograph').toBe(4);
     const map = article.locator(`img[src="${mapAsset(edition)}"]`);
     await expect(map).toHaveCount(1);
+    await expect(map).toHaveAttribute('width', '1440');
+    await expect(map).toHaveAttribute('height', '960');
+    await expect(article.locator(`img[src="${mapAsset(edition === 'ja' ? 'en' : 'ja')}"]`)).toHaveCount(0);
     const mapFigure = map.locator('xpath=ancestor::figure[1]');
     await expect(mapFigure.locator('figcaption')).toContainText('OpenStreetMap');
+    await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
     const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
     await expect(directions).toHaveCount(1);
     await expect(directions.locator('tbody tr')).toHaveCount(4);
@@ -209,6 +214,7 @@ for (const edition of ['ja', 'en']) {
       await expect(close).toBeFocused();
       expect(await image.evaluate(node => node.getBoundingClientRect().width)).toBeLessThanOrEqual(page.viewportSize().width);
       if (index === 0) {
+        expect(await image.evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual({ width: 1440, height: 960 });
         await saveScreenshot(page, testInfo, edition, 'map-lightbox');
         const actual = dialog.getByRole('button', { name: edition === 'ja' ? '原寸表示' : 'Actual size' });
         await actual.click();

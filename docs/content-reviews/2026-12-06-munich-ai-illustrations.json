@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "city": "munich",
+  "article_id": "E035",
+  "generated_on": "2026-12-06",
+  "method": "built-in image_gen; each distinct image generated separately",
+  "new_food": [
+    {
+      "id": "schupfnudeln",
+      "prompt": "Use case: photorealistic-natural. Asset type: a single square food illustration for the Munich Christmas market guide. A polished highly realistic editorial food illustration, one isolated serving photographed at a three-quarter angle, centered with generous breathing room on a seamless light warm ivory/cream background and surface. Soft upper-left daylight, gentle contact shadow, warm natural appetizing colors and detailed food texture. Match a consistent catalogue series; no people, no venue, no lettering, no numbers, no logos, no labels, no border. This is a food illustration, not a purported photograph from a real market. Subject: Schupfnudeln, southern German potato noodles; finger-shaped irregular pale golden noodles with tapered ends, pan-fried browned patches, in a small low unbranded cream ceramic bowl, with a modest amount of pale sauerkraut and a little parsley. Show clearly the elongated tapered shapes, not ridged Italian gnocchi, not pasta tubes. No meat toppings. All of the bowl and food visible. Square composition.",
+      "file": "/assets/images/events/munich-food-schupfnudeln-ai-20261206.webp"
+    },
+    {
+      "id": "kaesspatzn",
+      "prompt": "Use case: photorealistic-natural. Asset type: a single square food illustration for the Munich Christmas market guide. A polished highly realistic editorial food illustration, one isolated serving photographed at a three-quarter angle, centered with generous breathing room on a seamless light warm ivory/cream background and surface. Soft upper-left daylight, gentle contact shadow, warm natural appetizing colors and detailed food texture. Match a consistent catalogue series; no people, no venue, no lettering, no numbers, no logos, no labels, no border. This is a food illustration, not a purported photograph from a real market. Subject: Bavarian/Swabian Kässpatzn (Käsespätzle), a small low unbranded cream ceramic bowl filled with short irregular soft egg noodle pieces coated in melted golden cheese, topped with a restrained portion of golden-brown crispy onion rings and a few tiny chives. Noodles should be handmade and irregular, not macaroni tubes and not long spaghetti. Rich but not dripping sauce. All of bowl and food visible. Square composition.",
+      "file": "/assets/images/events/munich-food-kaesspatzn-ai-20261206.webp"
+    },
+    {
+      "id": "baumstriezel",
+      "prompt": "Use case: photorealistic-natural. Asset type: a single square food illustration for the Munich Christmas market guide. A polished highly realistic editorial food illustration, one isolated serving photographed at a three-quarter angle, centered with generous breathing room on a seamless light warm ivory/cream background and surface. Soft upper-left daylight, gentle contact shadow, warm natural appetizing colors and detailed food texture. Match a consistent catalogue series; no people, no venue, no lettering, no numbers, no logos, no labels, no border. This is a food illustration, not a purported photograph from a real market. Subject: one authentic Baumstriezel chimney cake, a hollow cylindrical spiral of golden baked dough with a fine cinnamon-sugar crust. Stand the unfilled cylinder at a slight diagonal on a small plain cream plate so both its tall spiral bands and dark hollow open center are visible. Delicate sugar crystals, crisp golden outside and soft pale interior. Not a solid layer cake, no cream, no chocolate, no ice cream or fruit filling. All food and plate visible. Square composition.",
+      "file": "/assets/images/events/munich-food-baumstriezel-ai-20261206.webp"
+    }
+  ],
+  "workshop": {
+    "file": "/assets/images/events/munich-himmelswerkstatt-ai-20261206.webp",
+    "prompt": "Use case: illustration-story. Asset type: a tasteful editorial illustration for a Munich Christmas guide explaining a booked craft workshop for schoolchildren aged 6 to 12. Primary request: close-up of three pairs of children's hands creating small Christmas gifts at a warm wooden work table; show simple white and red candles, a small smooth stone partly covered in gold leaf, a handmade paper Christmas card and modest art supplies. No faces. Composition: horizontal 4:3 crop, the hands and crafts are the focal point, soft blurred generic room beyond. Style: warm realistic painterly editorial illustration with visible subtle brush texture, soft winter daylight and warm indoor light, restrained ivory, red and gold. This is a clearly illustrative imagined activity, not a purported photograph of the real Himmelswerkstatt or its interior. No text, no labels, no logos, no watermark, no claims of a specific room or event. Age-appropriate hand proportions, ordinary safe crafting, no flames or exposed knives.",
+    "label": "Illustrative craft activity; not a record photograph of Himmelswerkstatt."
+  },
+  "reused_food": [
+    "/assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+    "/assets/images/events/cologne-food-bratwurst-ai-20261205.webp",
+    "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp"
+  ],
+  "food_offer_sources": [
+    "https://www.mittelaltermarkt-muenchen.de/kaufleute",
+    "https://www.christkindlmarkt-muenchen.de/ausstellersuche/weber-sieb"
+  ],
+  "editing": "Only proportional downscaling and WebP encoding; no text embedded. Generic servings and toppings are illustrative and are not represented as a particular vendor's product.",
+  "output_assets": [
+    {
+      "file": "exec-bc76b223-7640-4a3d-a345-bc745d606fde.png",
+      "original_sha256": "848047fce09ed3ba965d7f6b6c440a8b52b29d722760a4a5f88536fd50c2e0d6",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-food-baumstriezel-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 79728
+        },
+        {
+          "file": "/assets/images/events/munich-food-baumstriezel-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 31754
+        }
+      ]
+    },
+    {
+      "file": "exec-b2f29006-2243-4f1d-b93f-6639d37e7695.png",
+      "original_sha256": "94515aac427bc1347d5d0a146861823a2b32964810ffd9dcb253466e9a732d80",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-food-kaesspatzn-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 57844
+        },
+        {
+          "file": "/assets/images/events/munich-food-kaesspatzn-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 25182
+        }
+      ]
+    },
+    {
+      "file": "exec-f83da86b-b6eb-4d1b-bb5c-736fcc3a692e.png",
+      "original_sha256": "69e1515c83c992d71ecefc388fb3d948606af158ed87700dcf7cb8b70a509fb4",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-food-schupfnudeln-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 60590
+        },
+        {
+          "file": "/assets/images/events/munich-food-schupfnudeln-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 24946
+        }
+      ]
+    },
+    {
+      "file": "exec-57c6a550-d933-4355-9bf8-6cdd102704ce.png",
+      "original_sha256": "56cec6e9508b35887dc7bbd1095e2fc866b878e5f400c31c456d926779367193",
+      "original_dimensions": [
+        1448,
+        1086
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-himmelswerkstatt-ai-20261206.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 263908
+        },
+        {
+          "file": "/assets/images/events/munich-himmelswerkstatt-ai-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 102474
+        },
+        {
+          "file": "/assets/images/events/munich-himmelswerkstatt-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 45590
+        }
+      ]
+    }
+  ]
+}

@@ -2669,6 +2669,137 @@
         "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-768w.webp",
         "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MR_B3A7817.jpg",
+      "author": "Tanja Wolff",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。OG画像のみ1200×630pxへトリミング。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/munich-christmas-market-hero-20261206.webp",
+        "/assets/img/events/munich-christmas-market-hero-20261206-768w.webp",
+        "/assets/img/events/munich-christmas-market-hero-20261206-480w.webp",
+        "/assets/img/events/munich-christmas-market-hero-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Kripperlmarkt 2025 vor dem Alten Peter",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
+      "author": "Richard Huber",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/munich-kripperlmarkt-20261206.webp",
+        "/assets/images/events/munich-kripperlmarkt-20261206-768w.webp",
+        "/assets/images/events/munich-kripperlmarkt-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Residenz_M%C3%BCnchen_Weihnachtsdorf_09.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/munich-residenz-courtyard-20261206.webp",
+        "/assets/images/events/munich-residenz-courtyard-20261206-768w.webp",
+        "/assets/images/events/munich-residenz-courtyard-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mittelalterliches_Adventsspektakel_M%C3%BCnchen_2018_-_1.jpg",
+      "author": "Ricardalovesmonuments",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/munich-medieval-market-20261206.webp",
+        "/assets/images/events/munich-medieval-market-20261206-768w.webp",
+        "/assets/images/events/munich-medieval-market-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tollwood_M%C3%BCnchen.jpg",
+      "author": "Edelmauswaldgeist",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-tollwood-20261206.webp",
+        "/assets/images/events/munich-tollwood-20261206-768w.webp",
+        "/assets/images/events/munich-tollwood-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kasperltheater_im_Weihnachtsdorf_der_Residenz_2024-12-05.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/munich-residenz-puppet-theatre-20261206.webp",
+        "/assets/images/events/munich-residenz-puppet-theatre-20261206-768w.webp",
+        "/assets/images/events/munich-residenz-puppet-theatre-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Christkindl-tram",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christkindl-tram.jpg",
+      "author": "Heidi Bauer",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/munich-christkindltram-20261206.webp",
+        "/assets/images/events/munich-christkindltram-20261206-768w.webp",
+        "/assets/images/events/munich-christkindltram-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Krampuslauf am Münchner Marienplatz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Krampuslauf_am_M%C3%BCnchner_Marienplatz.jpg",
+      "author": "Alessandro Caproni",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-krampus-20261206.webp",
+        "/assets/images/events/munich-krampus-20261206-768w.webp",
+        "/assets/images/events/munich-krampus-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Pink Christmas · official press photos",
+      "source_url": "https://www.pink-christmas.de/#presse",
+      "author": "Foto: Pink Christmas",
+      "license": "Official press photo; credit required",
+      "license_url": "https://www.pink-christmas.de/#presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-pink-christmas-20261206.webp",
+        "/assets/images/events/munich-pink-christmas-20261206-768w.webp",
+        "/assets/images/events/munich-pink-christmas-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schwabinger Weihnachtsmarkt · official press photos",
+      "source_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "author": "© Schwabinger Weihnachtsmarkt · Foto: Thomas Gießner",
+      "license": "Official press photo; royalty-free with source credit",
+      "license_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-schwabing-20261206.webp",
+        "/assets/images/events/munich-schwabing-20261206-768w.webp",
+        "/assets/images/events/munich-schwabing-20261206-480w.webp"
+      ]
     }
   ]
 }

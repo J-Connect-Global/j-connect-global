@@ -1,0 +1,55 @@
+{
+  "checked_date": "2026-12-06",
+  "retrieval": "Public original HTTP GET, standard browser User-Agent, no authentication",
+  "sources": [
+    {
+      "url": "https://www.tollwood.de/rund-um-ihren-besuch/",
+      "http_status": 200,
+      "scratch_file": "source-rund-um-ihren-besuch.html",
+      "sha256": "4093f2ec46a683c66c3db1f9aacf57b7ccb8d75a1ca98430a283447cfeeae141",
+      "finding": "2026 opening-hours section explicitly gives entire festival closure on 23 Dec at 22:00."
+    },
+    {
+      "url": "https://www.tollwood.de/faqs-winterfestival/",
+      "http_status": 200,
+      "scratch_file": "source-faqs-winterfestival.html",
+      "sha256": "0a0f4de19c717a3bc1a0606696b731a17f153dac59f1f0dc4c24d9b66e4e9a2c",
+      "finding": "Market of Ideas ends 23 December at 22:00."
+    },
+    {
+      "url": "https://www.tollwood.de/rund-um-ihren-besuch/anfahrt/",
+      "http_status": 200,
+      "scratch_file": "source-tollwood-access.html",
+      "sha256": "0b0b246a7ebef0f8c0ab2f12caa2358632f9839933d8e7142888ed0d2a960fa8",
+      "finding": "U4/U5 Theresienwiese; U3/U6 Goetheplatz. Detailed construction notices partly stale; do not copy."
+    },
+    {
+      "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwood-winterfestival-2026",
+      "http_status": 200,
+      "scratch_file": "source-tollwood-city.html",
+      "sha256": "d5d1ad6d87582537d9df66133f0e63b35fab4fabce185d63b3a39c27382daf1c",
+      "finding": "2026 city article confirms 23 Dec market/festival closure 22:00 and U4/U5 Theresienwiese, U3/U6 Goetheplatz."
+    },
+    {
+      "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel",
+      "http_status": 200,
+      "scratch_file": "source-mittelalter-city.html",
+      "sha256": "38d97966e504ed0a0440e7e1ad894c74b3761bcdbc36ed40026cff57ec81ea83",
+      "finding": "2026 city event: no explicit admission-price statement in body or Event JSON-LD."
+    },
+    {
+      "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas",
+      "http_status": 200,
+      "scratch_file": "source-pink-christmas.html",
+      "sha256": "f2731a53c5773515fdb220830fdad2f10673c992ad007cacaf74378967f9cef9",
+      "finding": "2026 city event: no explicit admission-price statement in body or Event JSON-LD."
+    },
+    {
+      "url": "https://www.pink-christmas.de/",
+      "http_status": 200,
+      "scratch_file": "source-pink-organizer.html",
+      "sha256": "d54a233feddc60ffed4a4766dfec2cb2760a82177af6ae6aacfd7dd136c7fc1d",
+      "finding": "2026 organizer site: no explicit admission-price statement."
+    }
+  ]
+}

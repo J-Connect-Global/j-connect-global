@@ -321,6 +321,12 @@
     root.className = `social-share social-share--${target.type}`;
     applyTriggerData(root.querySelector("[data-share-trigger]"), target);
 
+    const actions = target.type === "article" && target.root.querySelector("[data-article-actions]");
+    if (actions) {
+      if (actions.firstElementChild !== root) actions.prepend(root);
+      return;
+    }
+
     const anchor = findAnchor(target);
     if (anchor?.parentElement) {
       if (root.previousElementSibling !== anchor || root.parentElement !== anchor.parentElement) {

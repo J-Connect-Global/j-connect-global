@@ -252,7 +252,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261204-profile';
+  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261206-article-actions';
   reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);

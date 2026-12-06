@@ -1,5 +1,14 @@
 import { test, expect } from '@playwright/test';
 
+async function scrollToTop(page) {
+  // Cookie-dialog focus restoration can leave an in-flight smooth scroll.
+  // Measure the initial viewport only after an instant reset has reached zero.
+  await page.evaluate(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }));
+  await expect.poll(() => page.evaluate(() => window.scrollY), {
+    message: 'The page must be at the top before opening-layout checks or screenshots',
+  }).toBe(0);
+}
+
 for (const edition of ['ja', 'en']) {
   test(`Cologne Christmas guide is readable and its venue assets load (${edition})`, async ({ page }, testInfo) => {
     test.setTimeout(60_000);
@@ -9,39 +18,72 @@ for (const edition of ['ja', 'en']) {
     const article = page.locator('.article-body');
     const header = page.locator('header.article-header');
     await expect(header).toHaveClass(/article-header--compact/);
-    await expect(header.locator('.article-summary, .article-freshness, time')).toHaveCount(0);
+    await expect(header.locator('.article-summary, .article-freshness, .article-ai-notice, time')).toHaveCount(0);
     await expect(header.locator('.article-meta > span:not(.article-chip)')).toHaveCount(0);
     await expect(header).not.toContainText(edition === 'ja'
       ? /(?:公開|最終更新|日程|地域|会場)[:：]/
       : /(?:Published|Updated|Dates?|Area|Venue):/i);
     const title = header.locator('h1');
     if (edition === 'ja') {
-      await expect(title).toHaveText('ケルンのクリスマスマーケット2026完全ガイド');
+      await expect(title).toHaveText('ケルンのクリスマスマーケット完全ガイド');
     } else {
-      await expect(title).toHaveText('Cologne Christmas markets 2026: complete guide');
+      await expect(title).toHaveText('Cologne Christmas markets: complete guide');
     }
-    const actionsRow = header.locator('.article-header-tools[data-article-actions]');
-    await expect(actionsRow.locator('.article-kicker')).toBeVisible();
+    const headerTools = header.locator('.article-header-tools');
+    await expect(headerTools.locator('.article-kicker')).toBeVisible();
+    await expect(headerTools.locator('.article-edition')).toHaveText(edition === 'ja' ? '2026年12月版' : 'December 2026 edition');
+    const aiLink = headerTools.locator('a.article-ai-link');
+    await expect(aiLink).toHaveText(edition === 'ja' ? 'AIを活用して制作' : 'Made with AI assistance');
+    await expect(aiLink).toHaveAttribute('href', `/germany/${edition}/about/#ai-policy`);
+    await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /11月/ : /November/i })).toHaveCount(0);
+    await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /^2026年12月$/ : /^December 2026$/ })).toHaveCount(1);
+    const actionsRow = header.locator('.article-header-actions[data-article-actions]');
     await expect(actionsRow.locator('.jcr-article-actions')).toHaveCount(1);
     await expect(actionsRow.locator('.jcr-article-actions button')).toHaveCount(2);
+    await expect(actionsRow.locator('[data-share-trigger]')).toBeVisible();
+    await expect(header.locator('[data-share-trigger]')).toHaveCount(1);
     for (const button of await actionsRow.locator('.jcr-article-actions button').all()) await expect(button).toBeVisible();
     await expect(actionsRow.getByRole('link', { name: /My J-Connect/ })).toBeVisible();
     await expect(actionsRow.getByRole('link', { name: /My J-Connect/ })).toHaveAttribute('href', `/germany/${edition}/my/`);
+    const actionControls = actionsRow.locator('[data-share-trigger], .jcr-article-actions button, .jcr-article-actions a');
+    await expect(actionControls).toHaveCount(4);
     if (page.viewportSize().width >= 768) {
       const overlaps = await actionsRow.evaluate(node => {
-        const label = node.querySelector('.article-kicker').getBoundingClientRect();
+        const first = node.querySelector('[data-share-trigger]').getBoundingClientRect();
         return [...node.querySelectorAll('.jcr-article-actions button, .jcr-article-actions a')].map(control => {
           const box = control.getBoundingClientRect();
-          return Math.min(label.bottom, box.bottom) - Math.max(label.top, box.top);
+          return Math.min(first.bottom, box.bottom) - Math.max(first.top, box.top);
         });
       });
-      for (const overlap of overlaps) expect(overlap, 'The category tag and reader actions should share a row').toBeGreaterThan(0);
+      for (const overlap of overlaps) expect(overlap, 'Share, save, checklist and My J-Connect should share a row').toBeGreaterThan(0);
     }
-    const aiNotice = header.locator('.article-ai-notice');
-    await expect(aiNotice.locator('a')).toHaveCount(1);
-    await expect(aiNotice.locator('a')).toHaveAttribute('href', `/germany/${edition}/about/#ai-policy`);
-    if (edition === 'ja') await expect(aiNotice).toContainText('AIを活用して制作しています。');
-    expect((await aiNotice.innerText()).trim().length).toBeLessThan(160);
+    await scrollToTop(page);
+    const openingLayout = await page.evaluate(() => {
+      const siteHeader = document.querySelector('.site-header').getBoundingClientRect();
+      const articleHeader = document.querySelector('.article-header').getBoundingClientRect();
+      const tools = document.querySelector('.article-header-tools').getBoundingClientRect();
+      const heading = document.querySelector('.article-header h1').getBoundingClientRect();
+      const hero = document.querySelector('.article-hero-image').getBoundingClientRect();
+      return {
+        scrollY: window.scrollY,
+        leadingGap: articleHeader.top - siteHeader.bottom,
+        heroGap: hero.top - articleHeader.bottom,
+        toolsBeforeTitle: tools.bottom <= heading.top + 1,
+        visibleHero: Math.min(hero.bottom, innerHeight) - Math.max(hero.top, siteHeader.bottom),
+      };
+    });
+    expect(openingLayout.scrollY).toBe(0);
+    expect(openingLayout.toolsBeforeTitle).toBe(true);
+    expect(openingLayout.leadingGap).toBeGreaterThanOrEqual(-1);
+    expect(openingLayout.leadingGap).toBeLessThanOrEqual(48);
+    expect(openingLayout.heroGap).toBeGreaterThanOrEqual(-1);
+    expect(openingLayout.heroGap).toBeLessThanOrEqual(48);
+    expect(openingLayout.visibleHero, 'The compact opening should show a useful portion of the hero in the first viewport').toBeGreaterThanOrEqual(96);
+    for (const asset of ['common.js', 'social-share.js']) {
+      const script = page.locator(`script[src^="/assets/js/${asset}?"]`);
+      await expect(script).toHaveCount(1);
+      expect(new URL(await script.getAttribute('src'), page.url()).searchParams.get('v')).toBe('20261206-compact');
+    }
     const articleSchema = await page.locator('script[type="application/ld+json"]').evaluateAll(nodes =>
       nodes.flatMap(node => {
         const value = JSON.parse(node.textContent);
@@ -82,23 +124,6 @@ for (const edition of ['ja', 'en']) {
       const heading = numberedHeadings.nth(index);
       await expect(heading).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
       await expect(heading).toContainText(venueNames[index]);
-      await expect(heading).toContainText(germanVenueNames[index]);
-      const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
-      await expect(mapLink).toBeVisible();
-      const destination = new URL(await mapLink.getAttribute('href'));
-      expect(destination.origin).toBe('https://www.google.com');
-      expect(destination.searchParams.get('api')).toBe('1');
-      expect(destination.searchParams.get('query')).toBe(venueMapQueries[index]);
-      expect(await heading.evaluate(node => {
-        const text = node.querySelector('.article-heading-label').getBoundingClientRect();
-        const link = node.querySelector('.article-heading-map').getBoundingClientRect();
-        const heading = node.getBoundingClientRect();
-        const padding = Number.parseFloat(getComputedStyle(node).paddingRight);
-        return link.width >= 44 && link.height >= 44
-          && link.left >= text.right
-          && Math.abs(heading.right - padding - link.right) <= 2
-          && Math.min(text.bottom, link.bottom) > Math.max(text.top, link.top);
-      }), 'Map control should remain on the right of the heading without overlap').toBe(true);
       expect(await heading.evaluate(node => {
         const style = getComputedStyle(node);
         return Number.parseFloat(style.borderLeftWidth) >= 3
@@ -110,6 +135,37 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('img')).toHaveAttribute('src', `/assets/images/events/cologne-${venue}-real-20261205.webp`);
       // Credits belong to the photo they license and stay visible in both editions.
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
+    }
+    // Include HEAVENUE and all three activity headings, as well as venues ①–⑧.
+    const mappedHeadings = article.locator('h2.article-heading-with-map, h3.article-heading-with-map');
+    const germanHeadingNames = [...germanVenueNames, 'HEAVENUE', 'Heumarkt', 'Schokoladenmuseum', 'Schokoladenmuseum'];
+    const headingMapQueries = [...venueMapQueries, 'Friesenplatz Köln', 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Schokoladenmuseum Köln'];
+    await expect(mappedHeadings).toHaveCount(12);
+    await expect(article.locator('a.article-heading-map')).toHaveCount(12);
+    for (const [index, germanName] of germanHeadingNames.entries()) {
+      const heading = mappedHeadings.nth(index);
+      await expect(heading).toHaveJSProperty('tagName', index === 8 ? 'H2' : 'H3');
+      const label = heading.locator('.article-heading-label');
+      await expect(label).toHaveCount(1);
+      await expect(label).toContainText(germanName);
+      const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
+      await expect(mapLink).toBeVisible();
+      await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
+      const destination = new URL(await mapLink.getAttribute('href'));
+      expect(destination.origin).toBe('https://www.google.com');
+      expect(destination.pathname).toBe('/maps/search/');
+      expect(destination.searchParams.get('api')).toBe('1');
+      expect(destination.searchParams.get('query')).toBe(headingMapQueries[index]);
+      expect(await heading.evaluate(node => {
+        const text = node.querySelector('.article-heading-label').getBoundingClientRect();
+        const link = node.querySelector('.article-heading-map').getBoundingClientRect();
+        const heading = node.getBoundingClientRect();
+        const padding = Number.parseFloat(getComputedStyle(node).paddingRight);
+        return link.width >= 44 && link.height >= 44
+          && link.left >= text.right
+          && Math.abs(heading.right - padding - link.right) <= 2
+          && Math.min(text.bottom, link.bottom) > Math.max(text.top, link.top);
+      }), 'Map control should remain on the right of the heading without overlap').toBe(true);
     }
     const timetableLabels = await article.locator('table').first().locator('tbody tr td:first-child').allTextContents();
     expect(timetableLabels.slice(0, 8).map(label => label.trim()[0])).toEqual(['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧']);
@@ -124,6 +180,9 @@ for (const edition of ['ja', 'en']) {
     }
     const foodTable = article.locator('table.article-illustrated-table');
     await expect(foodTable).toHaveCount(1);
+    const foodNote = foodTable.locator('caption.article-illustrated-table-note');
+    await expect(foodNote).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
+    await expect(foodNote).toHaveCSS('caption-side', 'bottom');
     await expect(foodTable.locator('thead th')).toHaveCount(4);
     if (edition === 'ja') await expect(foodTable.locator('thead th')).toHaveText(['イラスト', 'ドイツ語名', '日本語名', 'ひとこと']);
     const foods = ['gluehwein', 'kinderpunsch', 'bratwurst', 'reibekuchen', 'flammlachs-broetchen', 'gebrannte-mandeln'];
@@ -138,7 +197,12 @@ for (const edition of ['ja', 'en']) {
       await expect(cells.nth(2)).not.toBeEmpty();
       await expect(cells.nth(3)).not.toBeEmpty();
     }
-    await expect(foodTable).not.toContainText(/€|\bEUR\b|ユーロ|価格|\bprice\b|\bAI\b/i);
+    await expect(foodTable.locator('tbody')).not.toContainText(/€|\bEUR\b|ユーロ|価格|\bprice\b|\bAI\b/i);
+    expect(await foodTable.evaluate(table => {
+      const note = table.querySelector('caption').getBoundingClientRect();
+      const rows = [...table.querySelectorAll('tbody tr')];
+      return note.top >= rows.at(-1).getBoundingClientRect().bottom - 1;
+    }), 'The food illustration disclosure should appear below all six food rows').toBe(true);
     const foodSectionText = await foodTable.evaluate(table => {
       let block = table;
       while (block.parentElement && !block.parentElement.classList.contains('article-body')) block = block.parentElement;
@@ -193,6 +257,7 @@ for (const edition of ['ja', 'en']) {
     const relatedGuide = article.locator(`a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
     await expect(relatedGuide).toBeVisible();
     expect((await page.request.get(`/germany/${edition}/events/columns/christmas-market-food-guide/`)).ok()).toBe(true);
+    await scrollToTop(page);
     await page.screenshot({ path: testInfo.outputPath(`cologne-${edition}-${testInfo.project.name}.png`), fullPage: true });
   });
 }

@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "article_id": "E021",
+  "article_slug": "cologne-christmas-markets-2026-guide",
+  "checked_at": "2026-12-05",
+  "processing": {
+    "tool": "sharp",
+    "operations": [
+      "aspect-ratio-preserving resize",
+      "WebP encoding"
+    ],
+    "crop": false,
+    "visual_retouching": false,
+    "webp_quality": 86,
+    "webp_effort": 6,
+    "max_file_bytes": 750000
+  },
+  "real_photographs": [
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-skating-real-20261205.webp",
+        "/assets/images/events/cologne-skating-real-20261205-768w.webp",
+        "/assets/images/events/cologne-skating-real-20261205-480w.webp"
+      ],
+      "key": "skating",
+      "asset_type": "real_photograph",
+      "ai_generated": false,
+      "original_url": "https://dam.destination.one/2244123/40f450d0815f9859979be062f47310168efacfb44d4549af7b76bd7eecaa065a/heinzels-winterm-rchen.jpg",
+      "source_title": "Heinzels Wintermärchen",
+      "source_dimensions": [
+        2560,
+        1707
+      ],
+      "original_sha256": "40f450d0815f9859979be062f47310168efacfb44d4549af7b76bd7eecaa065a",
+      "captured_at": "2023-12-06",
+      "captured_at_evidence": "EXIF DateTimeOriginal: 2023:12:06 16:46:19",
+      "rights_verified": "2026-12-05",
+      "rights_basis": "公式観光局のギャラリーで、この画像に対応するdata-copyright属性に作者とCC BY-SA 4.0へのリンクを確認。ギャラリー全体の一括許諾とは扱わず、画像単位で照合。",
+      "asset_license_evidence": "KölnTourismus, Foto: Christoph Seelbach&ensp;|&nbsp;<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.de\" title=\"CC-BY-SA\" target=\"_blank\" rel=\"nofollow\">CC-BY-SA</a>",
+      "rights_evidence_html_sha256": "ea9b672e25c4975486b41400d05e08316a909f94ec9a50d305535543ace375cf",
+      "location": "Heumarkt, Cologne; Heinzels Wintermärchen ice rink around the equestrian monument",
+      "visual_review": "Heumarkt ice skating rink at dusk, broad foreground ice with skaters, central illuminated equestrian monument, wooden stalls and Christmas lights. Distinct from existing panoramic Heumarkt photo asset 2244124; this asset 2244123 faces the equestrian monument.",
+      "verification_sources": [
+        "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-skating-real-20261205.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 294578,
+          "sha256": "4810757ee52f395f739e443c2457464a1afa3bbc173cb5271cbcfad442920b73"
+        },
+        {
+          "file": "/assets/images/events/cologne-skating-real-20261205-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 98932,
+          "sha256": "d30dc9116a92a54b92b17b4f18eb7f08b067903a8472f786e01a4ee0b49aafba"
+        },
+        {
+          "file": "/assets/images/events/cologne-skating-real-20261205-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 40616,
+          "sha256": "b47ba60f083257c4de326b025ebcf9aa6dd3acb5e2d109c7241cf21f4959155b"
+        }
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-ferris-wheel-real-20261205.webp",
+        "/assets/images/events/cologne-ferris-wheel-real-20261205-768w.webp",
+        "/assets/images/events/cologne-ferris-wheel-real-20261205-480w.webp"
+      ],
+      "key": "ferris-wheel",
+      "asset_type": "real_photograph",
+      "ai_generated": false,
+      "original_url": "https://dam.destination.one/4381874/cf18c7b20c514e43ae2780b146e90b86cab396d6b725b0e2d71aec69b6dca486/koelner-hafen-weihnachtsmarkt-koelntourismus-seelbach-7661-jpg.jpg",
+      "source_title": "Koelner-Hafen-Weihnachtsmarkt--KoelnTourismus-Seelbach-7661.jpg",
+      "source_dimensions": [
+        2560,
+        1707
+      ],
+      "original_sha256": "cf18c7b20c514e43ae2780b146e90b86cab396d6b725b0e2d71aec69b6dca486",
+      "captured_at": null,
+      "captured_at_evidence": "原典と画像のEXIF/IPTCに撮影日の記載なし。",
+      "rights_verified": "2026-12-05",
+      "rights_basis": "公式観光局のギャラリーで、この画像に対応するdata-copyright属性に作者とCC BY-SA 4.0へのリンクを確認。ギャラリー全体の一括許諾とは扱わず、画像単位で照合。",
+      "asset_license_evidence": "KölnTourismus, Foto: Christoph Seelbach&ensp;|&nbsp;<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.de\" title=\"CC-BY-SA\" target=\"_blank\" rel=\"nofollow\">CC-BY-SA</a>",
+      "rights_evidence_html_sha256": "0986681a00956ce7f6e77af3de63ea0ea4330278d97f3ea8af8cf013938a4fc9",
+      "location": "Am Schokoladenmuseum, Cologne harbour Christmas market; Das Kölner Riesenrad",
+      "visual_review": "観覧車の全体とゴンドラ、博物館、木製屋台が鮮明に見える。港の観覧車の説明に最適。",
+      "verification_sources": [
+        "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-ferris-wheel-real-20261205.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 245956,
+          "sha256": "067291b92994b31e98ef8ba54ed729f918b977cee18a50c41a6a2ba236c66f61"
+        },
+        {
+          "file": "/assets/images/events/cologne-ferris-wheel-real-20261205-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 79810,
+          "sha256": "15ef6b89a02b443f7a7bce738349991dcb9acc6a16f875bb096f28dcdfbec4f8"
+        },
+        {
+          "file": "/assets/images/events/cologne-ferris-wheel-real-20261205-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 33852,
+          "sha256": "8cf2e370a8df44902f631c014076265ca42768b287df1a982fbcf6c565d327f6"
+        }
+      ]
+    },
+    {
+      "source_name": "Schokoladenmuseum Köln",
+      "source_url": "https://www.schokoladenmuseum.de/presse/",
+      "author": "Schokoladenmuseum Köln",
+      "license": "博物館プレス写真（報道利用）",
+      "license_url": "https://www.schokoladenmuseum.de/presse/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/cologne-chocolate-museum-real-20261205.webp",
+        "/assets/images/events/cologne-chocolate-museum-real-20261205-768w.webp",
+        "/assets/images/events/cologne-chocolate-museum-real-20261205-480w.webp"
+      ],
+      "key": "chocolate-museum",
+      "asset_type": "real_photograph",
+      "ai_generated": false,
+      "original_url": "https://www.schokoladenmuseum.de/fileadmin/website/Presse/Schokoladenmuseum_Schokoladenfabrik_presse.jpg",
+      "source_title": "Schokoladenmuseumkoeln_Führungen_1",
+      "source_dimensions": [
+        1200,
+        800
+      ],
+      "original_sha256": "d8633b279fb37dca92a95dd5f3eb2f42acf8df636b77dd0c9c3c6b2888c49f77",
+      "captured_at": "2020-02-26",
+      "captured_at_evidence": "EXIF DateTimeOriginal: 2020:02:26 16:46:45; IPTC DateCreated: 20200226",
+      "rights_verified": "2026-12-05",
+      "rights_basis": "公式プレスページの「Gläserne Schokoladenfabrik」第1写真。ダウンロード提供画像の現在の報道利用を許諾し、Schokoladenmuseum Kölnの出典表示を指定。個人撮影者の指定なし。献本は歓迎する表現で、利用の前提条件ではない。",
+      "asset_license_evidence": null,
+      "rights_evidence_html_sha256": "49f61d845ef45618b281e9d632bf98b4233a350d77a6cc1aaaf74ca41824a93a",
+      "location": "Schokoladenmuseum Köln, golden chocolate fountain in the glass hall facing the Rhine",
+      "visual_review": "Real photograph of a museum employee offering chocolate samples to a family, with the golden cacao-pod fountain and Rhine backdrop. Best of four factory press photographs.",
+      "verification_sources": [
+        "https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/",
+        "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-chocolate-museum-real-20261205.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 234278,
+          "sha256": "7d1fcd7ea098fc296968f93adba8679d9e3c99a3a6ceaf93e68f041c1a563ef7"
+        },
+        {
+          "file": "/assets/images/events/cologne-chocolate-museum-real-20261205-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 89996,
+          "sha256": "45a0bf29fbcb439ecb96fbd72c2c00d5a238406a60880e6f98404121e3fc7756"
+        },
+        {
+          "file": "/assets/images/events/cologne-chocolate-museum-real-20261205-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 37482,
+          "sha256": "d99e439b7c3ff885e9c07c7f27f5df0f94ddd9125066b3fe2f08d6adc0f3f8f9"
+        }
+      ]
+    }
+  ],
+  "ai_food_illustrations": [
+    {
+      "key": "gluehwein",
+      "asset_type": "ai_generated_food_illustration",
+      "ai_generated": true,
+      "generation_tool": "OpenAI built-in image_gen.imagegen",
+      "generated_at": "2026-12-05",
+      "prompt": "Use case: product-mockup.\nAsset type: individual square food illustration for a Japanese travel article's Christmas-market food table.\nStyle/medium: highly photorealistic AI food illustration with the natural appetizing detail and believable textures of professional studio food photography; not a cartoon.\nScene/backdrop: seamless plain pale cream background and matching pale cream surface, with a subtle natural contact shadow.\nComposition/framing: 1:1 square image, 1024 by 1024; one centered complete food or drink subject, photographed at a three-quarter view slightly above the subject. Entire subject and any small garnish fit fully inside the image, with moderate comfortable empty margins on all sides. Camera close enough to make it legible in a small website table.\nLighting/mood: soft warm studio light, inviting and realistic; restrained natural colors.\nConstraints: no people, no hands, no brand names, no logos, no lettering, no printed labels, no price signs, no watermarks, no borders, no decorative frame. No busy scenery or Christmas props.\nPrimary request: A steaming mug of German Glühwein, hot mulled red wine, in a deep burgundy-red ceramic mug with a simple rounded handle. The dark ruby-red liquid should be visible from above, with a delicate wisp of steam. A small thin orange slice and one short cinnamon stick rest neatly beside the mug as restrained garnish. Show the complete mug and handle. Realistic glazed ceramic, translucent deep red liquid, and natural orange texture. No bottle or extra tableware.",
+      "source_file_name": "gluehwein-ai-source.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "ff268ff45d40c04bdbf5f191097d08a287b727d9b1a6ae379db5b7266d203696",
+      "source_format": "png",
+      "intended_use": "食品の見た目を説明する参考イメージ。実際の会場・店舗・提供商品の写真ではない。",
+      "disclosure": "記事内でAI生成イメージと明記する。",
+      "external_photo_credit": false,
+      "modifications": "縦横比を保持した縮小・WebP変換のみ",
+      "files": [
+        "/assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+        "/assets/images/events/cologne-food-gluehwein-ai-20261205-480w.webp"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 40978,
+          "sha256": "608ae650da6e4b95a244b79655f0a4a04bcbf26cd694d201b2e1a719bded2482"
+        },
+        {
+          "file": "/assets/images/events/cologne-food-gluehwein-ai-20261205-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 18070,
+          "sha256": "687d642f27b8a642de87c7c330b23841a0606c84bb314f10bda910a253c983c0"
+        }
+      ]
+    },
+    {
+      "key": "kinderpunsch",
+      "asset_type": "ai_generated_food_illustration",
+      "ai_generated": true,
+      "generation_tool": "OpenAI built-in image_gen.imagegen",
+      "generated_at": "2026-12-05",
+      "prompt": "Use case: product-mockup.\nAsset type: individual square food illustration for a Japanese travel article's Christmas-market food table.\nStyle/medium: highly photorealistic AI food illustration with the natural appetizing detail and believable textures of professional studio food photography; not a cartoon.\nScene/backdrop: seamless plain pale cream background and matching pale cream surface, with a subtle natural contact shadow.\nComposition/framing: 1:1 square image, 1024 by 1024; one centered complete food or drink subject, photographed at a three-quarter view slightly above the subject. Entire subject and any small garnish fit fully inside the image, with moderate comfortable empty margins on all sides. Camera close enough to make it legible in a small website table.\nLighting/mood: soft warm studio light, inviting and realistic; restrained natural colors.\nConstraints: no people, no hands, no brand names, no logos, no lettering, no printed labels, no price signs, no watermarks, no borders, no decorative frame. No busy scenery or Christmas props.\nPrimary request: A steaming mug of German Kinderpunsch, a warm nonalcoholic red fruit-juice drink, in a plain pale blue ceramic mug with a simple rounded handle. The clear rich red fruit drink should be visible from above, with a delicate wisp of steam. A small orange wedge and a small red-skinned apple wedge rest neatly beside the mug to suggest fruit juice. Show the complete mug and handle. Realistic softly glazed ceramic and fresh fruit texture. No bottles, no alcoholic beverage packaging, no wine imagery, no extra tableware.",
+      "source_file_name": "kinderpunsch-ai-source.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "a280db5c2bd1194c3da3ff501fa698d49abea9bd5f432366dcaed9a7d90f5ae3",
+      "source_format": "png",
+      "intended_use": "食品の見た目を説明する参考イメージ。実際の会場・店舗・提供商品の写真ではない。",
+      "disclosure": "記事内でAI生成イメージと明記する。",
+      "external_photo_credit": false,
+      "modifications": "縦横比を保持した縮小・WebP変換のみ",
+      "files": [
+        "/assets/images/events/cologne-food-kinderpunsch-ai-20261205.webp",
+        "/assets/images/events/cologne-food-kinderpunsch-ai-20261205-480w.webp"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-food-kinderpunsch-ai-20261205.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 28492,
+          "sha256": "fadc8a0327702d7fdecd70de3b5ea12b930a09b0824e7ed9043b4b26c3a303b8"
+        },
+        {
+          "file": "/assets/images/events/cologne-food-kinderpunsch-ai-20261205-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13668,
+          "sha256": "8929147ac0f749153b1b16f3f6e4b76be6d7076d180da11e0c462132ecf57025"
+        }
+      ]
+    },
+    {
+      "key": "bratwurst",
+      "asset_type": "ai_generated_food_illustration",
+      "ai_generated": true,
+      "generation_tool": "OpenAI built-in image_gen.imagegen",
+      "generated_at": "2026-12-05",
+      "prompt": "Use case: product-mockup.\nAsset type: individual square food illustration for a Japanese travel article's Christmas-market food table.\nStyle/medium: highly photorealistic AI food illustration with the natural appetizing detail and believable textures of professional studio food photography; not a cartoon.\nScene/backdrop: seamless plain pale cream background and matching pale cream surface, with a subtle natural contact shadow.\nComposition/framing: 1:1 square image, 1024 by 1024; one centered complete food or drink subject, photographed at a three-quarter view slightly above the subject. Entire subject and any small garnish fit fully inside the image, with moderate comfortable empty margins on all sides. Camera close enough to make it legible in a small website table.\nLighting/mood: soft warm studio light, inviting and realistic; restrained natural colors.\nConstraints: no people, no hands, no brand names, no logos, no lettering, no printed labels, no price signs, no watermarks, no borders, no decorative frame. No busy scenery or Christmas props.\nPrimary request: A real-looking German Christmas-market Bratwurst in a small rustic crusty bread roll. One appetizing grilled sausage, with natural brown seared marks and a slight sheen, nestled lengthwise in a freshly split small golden-brown roll, with a modest thin line of yellow mustard. The sausage may protrude naturally beyond the ends of the bread, but the entire sausage and whole roll must be visible. Believable simple street-food proportions and irregular bread crust texture. No plate, no fries, no cutlery, no wrapping or extra side dishes.",
+      "source_file_name": "bratwurst-ai-source.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "90eafb5d9858544a7fbb2c76bc46c3e2f3d8a0953165cf731c06a59e7f6e94a5",
+      "source_format": "png",
+      "intended_use": "食品の見た目を説明する参考イメージ。実際の会場・店舗・提供商品の写真ではない。",
+      "disclosure": "記事内でAI生成イメージと明記する。",
+      "external_photo_credit": false,
+      "modifications": "縦横比を保持した縮小・WebP変換のみ",
+      "files": [
+        "/assets/images/events/cologne-food-bratwurst-ai-20261205.webp",
+        "/assets/images/events/cologne-food-bratwurst-ai-20261205-480w.webp"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-food-bratwurst-ai-20261205.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 82270,
+          "sha256": "d0130e30b5775d5d9db121b23f5d6937325f624853559264fbe773753e13786a"
+        },
+        {
+          "file": "/assets/images/events/cologne-food-bratwurst-ai-20261205-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 33036,
+          "sha256": "3a897618f791b0ec64f2742269f1bcbcbc16b9d61e2b4657e3d1eaa055786ca3"
+        }
+      ]
+    },
+    {
+      "key": "reibekuchen",
+      "asset_type": "ai_generated_food_illustration",
+      "ai_generated": true,
+      "generation_tool": "OpenAI built-in image_gen.imagegen",
+      "generated_at": "2026-12-05",
+      "prompt": "Use case: product-mockup\nAsset type: square food illustration for a travel article's food reference table, clearly presented in the article as AI-generated.\nPrimary request: A highly realistic food illustration with the texture and detail of professional food photography, showing exactly three German Reibekuchen potato pancakes. The pancakes are thin, golden brown, with visibly grated potato texture and crisp, uneven, delicately frilled edges; arranged in a small overlapping group. Include a small plain white bowl containing smooth pale golden apple sauce beside the pancakes.\nScene/backdrop: Seamless plain pale cream background and matching surface.\nComposition/framing: 1:1 square; three-quarter food photography view; the entire group and bowl fully visible, centered with moderate clean breathing room around all edges; subject occupies about 70 percent of the frame.\nLighting/mood: Soft warm studio light, natural appetizing color, subtle contact shadows, realistic crispy texture; refined and uncluttered.\nConstraints: Only the three pancakes and the small white bowl of apple sauce. No text, names, labels, prices, brands, logos, packaging, hands, people, border, watermarks, or decorative props. No extra food. No cartoon style.",
+      "source_file_name": "reibekuchen-ai.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "64407fed5f63908a6d515fb9c412fad2a77a7db7a680b2a65e077c269aa51f9f",
+      "source_format": "png",
+      "intended_use": "食品の見た目を説明する参考イメージ。実際の会場・店舗・提供商品の写真ではない。",
+      "disclosure": "記事内でAI生成イメージと明記する。",
+      "external_photo_credit": false,
+      "modifications": "縦横比を保持した縮小・WebP変換のみ",
+      "files": [
+        "/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp",
+        "/assets/images/events/cologne-food-reibekuchen-ai-20261205-480w.webp"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 90388,
+          "sha256": "811a0c2346f910dd805d9985a3f04c4c7883eaae1bf10d94f7924b16bb661a29"
+        },
+        {
+          "file": "/assets/images/events/cologne-food-reibekuchen-ai-20261205-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 36930,
+          "sha256": "6aa5e8f9878bb64cde439c5d5d320c8e56a27042fa8a5e1ce2c40b080ad080c2"
+        }
+      ]
+    },
+    {
+      "key": "flammlachs-broetchen",
+      "asset_type": "ai_generated_food_illustration",
+      "ai_generated": true,
+      "generation_tool": "OpenAI built-in image_gen.imagegen",
+      "generated_at": "2026-12-05",
+      "prompt": "Use case: product-mockup\nAsset type: square food illustration for a travel article's food reference table, clearly presented in the article as AI-generated.\nPrimary request: A highly realistic food illustration with the texture and detail of professional food photography, showing one German Flammlachs-Brötchen: a rustic crusty bread roll split and filled with generous large flaky pieces of fully cooked flame-roasted salmon. The salmon has an opaque warm coral interior, browned lightly charred roasted edges, and clearly separated cooked flakes. Add only a small amount of leafy greens and creamy pale sauce inside the roll. This is cooked fire-roasted salmon, not raw salmon or sushi.\nScene/backdrop: Seamless plain pale cream background and matching surface.\nComposition/framing: 1:1 square; three-quarter food photography view that clearly shows the salmon filling; whole sandwich fully visible, centered with moderate clean breathing room around all edges; subject occupies about 70 percent of the frame.\nLighting/mood: Soft warm studio light, natural appetizing color, subtle contact shadows, realistic bread crust and cooked salmon texture; refined and uncluttered.\nConstraints: Only one filled bread roll. No plate, extra food, lemon, garnish outside the sandwich, text, names, labels, prices, brands, logos, packaging, hands, people, border, watermarks, or decorative props. No cartoon style. No raw or translucent salmon.",
+      "source_file_name": "flammlachs-broetchen-ai.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "e98e207ec0b3c26a4a46b60ac6b1bd9dc1286f7ec7fa961c0dbc5dc74fe7aaf6",
+      "source_format": "png",
+      "intended_use": "食品の見た目を説明する参考イメージ。実際の会場・店舗・提供商品の写真ではない。",
+      "disclosure": "記事内でAI生成イメージと明記する。",
+      "external_photo_credit": false,
+      "modifications": "縦横比を保持した縮小・WebP変換のみ",
+      "files": [
+        "/assets/images/events/cologne-food-flammlachs-broetchen-ai-20261205.webp",
+        "/assets/images/events/cologne-food-flammlachs-broetchen-ai-20261205-480w.webp"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-food-flammlachs-broetchen-ai-20261205.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 89606,
+          "sha256": "ab3cd1bc3cef132234aaa4a3ec7278e4db59254bca9de01a090a78b21ef5ee6e"
+        },
+        {
+          "file": "/assets/images/events/cologne-food-flammlachs-broetchen-ai-20261205-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 39084,
+          "sha256": "f05906c7b7bf51f534be7307da7078fd5dc43aacb9b57c4246d61a4829f9cc9c"
+        }
+      ]
+    },
+    {
+      "key": "gebrannte-mandeln",
+      "asset_type": "ai_generated_food_illustration",
+      "ai_generated": true,
+      "generation_tool": "OpenAI built-in image_gen.imagegen",
+      "generated_at": "2026-12-05",
+      "prompt": "Use case: product-mockup\nAsset type: square food illustration for a travel article's food reference table, clearly presented in the article as AI-generated.\nPrimary request: A highly realistic food illustration with the texture and detail of professional food photography, showing German Gebrannte Mandeln: brown almonds covered in a rough granular caramelized sugar coating, packed into one plain unprinted kraft-paper cone. The almond shapes remain recognizable beneath the coarse sugar crust. Place a few individual coated almonds naturally in front of the cone. Almonds only; no other types of nuts.\nScene/backdrop: Seamless plain pale cream background and matching surface.\nComposition/framing: 1:1 square; three-quarter food photography view; the cone rests at a natural slight angle with its open mouth showing the almonds; entire cone and scattered almonds fully visible, centered with moderate clean breathing room around all edges; subject occupies about 70 percent of the frame.\nLighting/mood: Soft warm studio light, natural appetizing brown sugar tones, subtle contact shadows, crisp realistic paper and sugar textures; refined and uncluttered.\nConstraints: Only the plain kraft-paper cone and sugared almonds. No plate, other food, other nuts, text, names, labels, prices, brands, logos, prints on the paper, hands, people, border, watermarks, or decorative props. No cartoon style.",
+      "source_file_name": "gebrannte-mandeln-ai.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "38e57136c15c0324167f20f4f7d59e60caa5d5f6485c9cee8762d3ea685962ab",
+      "source_format": "png",
+      "intended_use": "食品の見た目を説明する参考イメージ。実際の会場・店舗・提供商品の写真ではない。",
+      "disclosure": "記事内でAI生成イメージと明記する。",
+      "external_photo_credit": false,
+      "modifications": "縦横比を保持した縮小・WebP変換のみ",
+      "files": [
+        "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp",
+        "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205-480w.webp"
+      ],
+      "outputs": [
+        {
+          "file": "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 87120,
+          "sha256": "e7b8e9ca1e973db87ba6bf30bbead292cfee2f48ba290c1a75dacc46148ffcf2"
+        },
+        {
+          "file": "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 36770,
+          "sha256": "4e05ba72c3a8d00423cfd9c145cef06df079544030b6dda83f736460a5bdac11"
+        }
+      ]
+    }
+  ]
+}

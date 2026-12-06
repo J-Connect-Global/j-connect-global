@@ -317,8 +317,11 @@
         status.textContent = outcome === 'added' || outcome === 'exists' ? 'My J-Connectに追加しました。' : '保存できませんでした。'; refresh();
       });
       toolbar.append(bookmarkControl(url), add, reference, status);
+      const actionRow = header.querySelector('[data-article-actions]');
       const meta = header.querySelector('.article-meta');
-      if (meta) meta.after(toolbar); else header.append(toolbar);
+      if (actionRow) actionRow.append(toolbar);
+      else if (meta) meta.after(toolbar);
+      else header.append(toolbar);
       window.addEventListener('storage', e => { if (e.key === TASKS_KEY) refresh(); });
       window.addEventListener('pageshow', refresh); refresh();
     }

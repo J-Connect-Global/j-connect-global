@@ -74,7 +74,12 @@ test("article thumbnails omit AI badges while article image credits remain", asy
       hasText: /AI生成|生成AI|AIイメージ/
     })).toHaveCount(0);
   }
-  await expect(page.locator(".scene-photo small").filter({ hasText: "J-Connect編集部撮影" })).toHaveCount(1);
+  const featuredPhrase = page.locator("#scene-cards .scene-card").first();
+  await expect(featuredPhrase).toHaveAttribute("href", "/germany/ja/learn-german/christmas-market-phrases/");
+  await expect(featuredPhrase.locator(".scene-photo img")).toHaveAttribute("src", "/assets/img/events/gluehwein-christmas-market-guide.webp");
+  const photoCredit = featuredPhrase.locator(".scene-photo small");
+  await expect(photoCredit).toHaveText("Wikimedia Commons / Basotxerri / CC BY-SA 4.0");
+  await expect(photoCredit).toBeVisible();
   await openRoute(page, "/germany/ja/living/germany-bread-guide/");
   await expect(page.locator(".article-hero-media figcaption")).toContainText("AI生成");
 });

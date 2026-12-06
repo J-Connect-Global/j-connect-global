@@ -2,9 +2,17 @@ name: Validate content
 
 on:
   push:
-    branches-ignore: [german-audio-store]
+    branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: '15 3 * * 0'
+
+# Different PRs remain independent. Only a newer run for the same PR cancels
+# obsolete validation; non-PR runs use their own group and do not serialize main.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
@@ -16,6 +24,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -63,7 +73,9 @@ jobs:
       - name: Run browser runtime smoke tests
         env:
           PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/j-connect-browser-results
-        run: npm run test:browser
+          JCONNECT_CI_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || '' }}
+          JCONNECT_CI_FORCED: ${{ github.event.forced || false }}
+        run: node scripts/run-selective-browser-ci.mjs
 
       - name: Save browser screenshots and failure traces
         if: always()

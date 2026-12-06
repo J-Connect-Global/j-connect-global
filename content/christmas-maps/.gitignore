@@ -1,0 +1,3 @@
+# Keep the compact reproducible geographic snapshots; omit intermediates.
+geometry/*.osm.json
+rendered/

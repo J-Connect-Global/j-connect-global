@@ -49,10 +49,32 @@ const fixtureRoot = fs.mkdtempSync(path.join(os.tmpdir(), "jconnect-artifact-qua
 try {
   const validRoot = path.join(fixtureRoot, "valid");
   write(validRoot, "index.html", redirectPage());
-  write(validRoot, "germany/ja/index.html", page({ title: "Germany", links: '<a href="/germany/ja/">Germany home</a>' }));
+  write(validRoot, "germany/ja/index.html", page({ title: "Germany", links: '<a href="/germany/ja/">Germany home</a><a href="https://www.google.com/maps/search/?api=1&amp;query=K%C3%B6ln">Map</a>' }));
   write(validRoot, "sitemap.xml", sitemap(["/germany/ja/"]));
   const valid = validateArtifactQuality({ siteDir: validRoot, budget: budgetWith() });
   assert.deepEqual(valid.errors, [], `clean fixture should pass:\n${valid.errors.join("\n")}`);
+
+
+  const mediaRoot = path.join(fixtureRoot, "media");
+  const articleRoute = "/germany/ja/events/fixture/";
+  const withCommon = html => html.replace("</body>", '<script src="/assets/js/common.js"></script></body>');
+  write(mediaRoot, "index.html", redirectPage());
+  write(mediaRoot, "germany/ja/index.html", withCommon(page({title:"Germany", links:'<a href="/germany/ja/events/fixture/">Article</a>'})));
+  write(mediaRoot, "germany/ja/events/fixture/index.html", withCommon(page({title:"Article", body:'<div class="article-body">Content</div>'})));
+  write(mediaRoot, "assets/js/common.js", "/* shared loader */");
+  write(mediaRoot, "assets/js/article-image-lightbox.js", "/* article viewer */");
+  write(mediaRoot, "assets/css/article-image-lightbox.css", "/* article viewer style */");
+  write(mediaRoot, "sitemap.xml", sitemap(["/germany/ja/",articleRoute]));
+  const media = validateArtifactQuality({siteDir:mediaRoot,budget:budgetWith()});
+  assert.deepEqual(media.errors, [], media.errors.join("\n"));
+  const homePage = media.pages.find(p=>p.route==="/germany/ja/");
+  const articlePage = media.pages.find(p=>p.route===articleRoute);
+  assert.equal(homePage.jsBytes, Buffer.byteLength("/* shared loader */"));
+  assert.equal(homePage.cssBytes, 0);
+  assert.equal(articlePage.jsBytes, Buffer.byteLength("/* shared loader *//* article viewer */"));
+  assert.equal(articlePage.cssBytes, Buffer.byteLength("/* article viewer style */"));
+  fs.unlinkSync(path.join(mediaRoot,"assets/js/article-image-lightbox.js"));
+  assert.match(validateArtifactQuality({siteDir:mediaRoot,budget:budgetWith()}).errors.join("\n"), /missing local script \/assets\/js\/article-image-lightbox.js/);
 
   const brokenRoot = path.join(fixtureRoot, "broken");
   write(brokenRoot, "index.html", page({ title: "Global", links: '<a href="/germany/ja/">Germany</a>' }));
@@ -61,7 +83,7 @@ try {
     "germany/ja/index.html",
     page({
       title: "Germany",
-      links: '<a href="/missing/">Missing</a><a href="#absent">Fragment</a>',
+      links: '<a href="/missing/">Missing</a><a href="#absent">Fragment</a><a href="https://www.google.com/maps/search/?api=1&amp;amp;query=K%C3%B6ln">Map</a>',
       body: '<div id="duplicate"></div><span id="duplicate"></span><button aria-controls="missing-control">Open</button><img src="/pixel.svg" alt="">'
     })
   );
@@ -74,6 +96,7 @@ try {
   for (const expected of [
     /broken internal target/,
     /broken fragment/,
+    /double-escaped query parameter/,
     /duplicate id values/,
     /aria-controls references missing id/,
     /image lacks intrinsic dimensions/,

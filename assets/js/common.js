@@ -211,6 +211,10 @@ window.JCONNECT_THEME = (function () {
 
 document.addEventListener("DOMContentLoaded", () => {
   window.JCONNECT_THEME?.init();
+  if (document.querySelector('.article-body,.article-hero-image')) {
+    const zoom=import('/assets/js/article-image-lightbox.js').catch(()=>{});
+    document.addEventListener('click',e=>{const a=e.target.closest?.('a.article-inline-image-zoom[target]');if(!a)return;e.preventDefault();a.removeAttribute('target');zoom.then(()=>a.click());},true);
+  }
 
   document.querySelectorAll("img[data-fallback-src]").forEach((img) => {
     window.JCONNECT_IMAGE_FALLBACK?.applyFallbackImage(img);
@@ -248,7 +252,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261204-profile';
+  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261206-article-actions';
   reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);

@@ -1,0 +1,615 @@
+{
+  "city": "duesseldorf",
+  "language": "en",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 6.7674357,
+    "south": 51.2226498,
+    "east": 6.7874403,
+    "north": 51.23023
+  },
+  "source_geographic_bounds": {
+    "west": 6.7674357,
+    "south": 51.2226498,
+    "east": 6.7874403,
+    "north": 51.23023
+  },
+  "uniform_scale_px_per_mercator_m": 0.6196950161887813,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "Overpass out geom",
+    "urls": [
+      "https://lz4.overpass-api.de/api/interpreter"
+    ],
+    "query": "[out:json][timeout:85][maxsize:268435456];(way[\"highway\"](51.2226498,6.7674357,51.23023,6.7874403);way[\"building\"](51.2226498,6.7674357,51.23023,6.7874403);relation[\"building\"](51.2226498,6.7674357,51.23023,6.7874403);way[\"natural\"=\"water\"](51.2226498,6.7674357,51.23023,6.7874403);relation[\"natural\"=\"water\"](51.2226498,6.7674357,51.23023,6.7874403);way[\"waterway\"~\"^(river|canal|stream)$\"](51.2226498,6.7674357,51.23023,6.7874403);way[\"leisure\"=\"park\"](51.2226498,6.7674357,51.23023,6.7874403);relation[\"leisure\"=\"park\"](51.2226498,6.7674357,51.23023,6.7874403);way[\"natural\"=\"wood\"](51.2226498,6.7674357,51.23023,6.7874403);way[\"landuse\"~\"^(grass|forest|recreation_ground)$\"](51.2226498,6.7674357,51.23023,6.7874403);way[\"railway\"~\"^(rail|tram)$\"](51.2226498,6.7674357,51.23023,6.7874403);node[\"place\"=\"square\"](51.2226498,6.7674357,51.23023,6.7874403);node[\"historic\"](51.2226498,6.7674357,51.23023,6.7874403););out geom;",
+    "retrieved_at": "2026-12-05T21:56:30.492931+00:00",
+    "element_count": 3915,
+    "derived_feature_count": 3855,
+    "derived_sha256": "0f66dadbbebdd43035870fc6bbb1bf2587afdb8b2fb47d68abeaa0d324082656"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "rendering": {},
+  "legend_text": "1: Ferris wheel · 2–7: six market themes",
+  "revision_date": "2026-12-06",
+  "pins": [
+    {
+      "number": 1,
+      "id": "duesseldorf-wheel-of-vision",
+      "lat": 51.227027358533,
+      "lon": 6.7712849378586,
+      "x": 295.53633888549166,
+      "y": 507.80508254892754,
+      "radius": 5.550087591728214,
+      "stroke_width": 1.2,
+      "halo_radius": 6.050087591728214,
+      "font_size": 9
+    },
+    {
+      "number": 2,
+      "id": "duesseldorf-1",
+      "lat": 51.226923,
+      "lon": 6.771376,
+      "x": 301.81818181815777,
+      "y": 519.3008660892766,
+      "radius": 5.550087591728214,
+      "stroke_width": 1.2,
+      "halo_radius": 6.050087591728214,
+      "font_size": 9
+    },
+    {
+      "number": 3,
+      "id": "duesseldorf-2",
+      "lat": 51.225808,
+      "lon": 6.772028,
+      "x": 346.7958369573855,
+      "y": 642.1238732871693,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 4,
+      "id": "duesseldorf-3",
+      "lat": 51.22633,
+      "lon": 6.78037,
+      "x": 922.2614798596201,
+      "y": 584.6232484285725,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 5,
+      "id": "duesseldorf-4",
+      "lat": 51.2276,
+      "lon": 6.7834,
+      "x": 1131.2834048169084,
+      "y": 444.72436857968654,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 6,
+      "id": "duesseldorf-5",
+      "lat": 51.22664,
+      "lon": 6.7835,
+      "x": 1138.1818181818423,
+      "y": 550.4750591093914,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 7,
+      "id": "duesseldorf-6",
+      "lat": 51.22528,
+      "lon": 6.77929,
+      "x": 847.7586155184348,
+      "y": 700.2847614283717,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    }
+  ],
+  "secondary_pins": [
+    {
+      "number": 3,
+      "id": "duesseldorf-2-secondary-1",
+      "lat": 51.2253208,
+      "lon": 6.7745501,
+      "x": 520.780720434201,
+      "y": 695.7905347664307,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 5,
+      "id": "duesseldorf-4-secondary-1",
+      "lat": 51.2274851,
+      "lon": 6.7814212,
+      "x": 994.7776011517204,
+      "y": 457.38152056258906,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    }
+  ],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 46,
+      "y": 619.4840007384028,
+      "w": 251.8000030517578,
+      "h": 100,
+      "cost": 36.636087873637045,
+      "title_text": "Burgplatz · Ferris wheel",
+      "place_text": "Wheel of Vision",
+      "title_lines": [
+        "Burgplatz · Ferris",
+        "wheel"
+      ],
+      "place_lines": [
+        "Wheel of Vision"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Burgplatz · Ferris",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 193.8000030517578,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 193.8000030517578,
+          "baseline_y": 647.4840007384028
+        },
+        {
+          "kind": "title",
+          "text": "wheel",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 66.41999816894531,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 193.8000030517578,
+          "baseline_y": 672.4840007384028
+        },
+        {
+          "kind": "place",
+          "text": "Wheel of Vision",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 108.31999969482422,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 193.8000030517578,
+          "baseline_y": 700.4840007384028
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 46,
+      "y": 219.3008660892766,
+      "w": 290.2200012207031,
+      "h": 100,
+      "cost": 49.214877475387766,
+      "title_text": "Roncalli’s riverside market",
+      "place_text": "Roncalli’s Weihnachtspromenade",
+      "title_lines": [
+        "Roncalli’s riverside",
+        "market"
+      ],
+      "place_lines": [
+        "Roncalli’s Weihnachtspromenade"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Roncalli’s riverside",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 213.13999938964844,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 232.22000122070312,
+          "baseline_y": 247.3008660892766
+        },
+        {
+          "kind": "title",
+          "text": "market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 80.61000061035156,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 232.22000122070312,
+          "baseline_y": 272.3008660892766
+        },
+        {
+          "kind": "place",
+          "text": "Roncalli’s Weihnachtspromenade",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 232.22000122070312,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 232.22000122070312,
+          "baseline_y": 300.3008660892766
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 356.7958369573855,
+      "y": 779.6238732871693,
+      "w": 250.52000427246094,
+      "h": 75,
+      "cost": 39.8122680710825,
+      "title_text": "Old Town market",
+      "place_text": "Altstadt-Markt",
+      "title_lines": [
+        "Old Town market"
+      ],
+      "place_lines": [
+        "Altstadt-Markt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Old Town market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 192.52000427246094,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 192.52000427246094,
+          "baseline_y": 807.6238732871693
+        },
+        {
+          "kind": "place",
+          "text": "Altstadt-Markt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 101,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 192.52000427246094,
+          "baseline_y": 835.6238732871693
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 957.1359029633509,
+      "y": 607.1754180418062,
+      "w": 251.30999755859375,
+      "h": 75,
+      "cost": 30.85094894873614,
+      "title_text": "Fairy-tale market",
+      "place_text": "Märchen-Markt",
+      "title_lines": [
+        "Fairy-tale market"
+      ],
+      "place_lines": [
+        "Märchen-Markt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Fairy-tale market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 193.30999755859375,
+          "ascent": 19,
+          "descent": 6,
+          "max_width": 193.30999755859375,
+          "baseline_y": 635.1754180418062
+        },
+        {
+          "kind": "place",
+          "text": "Märchen-Markt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 108.58999633789062,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 193.30999755859375,
+          "baseline_y": 663.1754180418062
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 1141.759994506836,
+      "y": 305.597620003445,
+      "w": 252.24000549316406,
+      "h": 75,
+      "cost": 30.64582602839744,
+      "title_text": "Kö-Bogen market",
+      "place_text": "Kö-Bogen-Markt",
+      "title_lines": [
+        "Kö-Bogen market"
+      ],
+      "place_lines": [
+        "Kö-Bogen-Markt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Kö-Bogen market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 194.24000549316406,
+          "ascent": 19,
+          "descent": 6,
+          "max_width": 194.24000549316406,
+          "baseline_y": 333.597620003445
+        },
+        {
+          "kind": "place",
+          "text": "Kö-Bogen-Markt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 115.44000244140625,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 194.24000549316406,
+          "baseline_y": 361.597620003445
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "x": 1078.6900024414062,
+      "y": 743.9449422372131,
+      "w": 315.30999755859375,
+      "h": 75,
+      "cost": 45.173580290822386,
+      "title_text": "Schadowstraße market",
+      "place_text": "Schadow-Markt",
+      "title_lines": [
+        "Schadowstraße market"
+      ],
+      "place_lines": [
+        "Schadow-Markt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Schadowstraße market",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 257.30999755859375,
+          "ascent": 19,
+          "descent": 0,
+          "max_width": 257.30999755859375,
+          "baseline_y": 771.9449422372131
+        },
+        {
+          "kind": "place",
+          "text": "Schadow-Markt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 109.37999725341797,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 257.30999755859375,
+          "baseline_y": 799.9449422372131
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "x": 857.7586155184348,
+      "y": 837.7847614283717,
+      "w": 266.82000732421875,
+      "h": 75,
+      "cost": 40.72594141909878,
+      "title_text": "The Winter Village",
+      "place_text": "The Winter Village",
+      "title_lines": [
+        "The Winter Village"
+      ],
+      "place_lines": [
+        "The Winter Village"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "The Winter Village",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 208.82000732421875,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 208.82000732421875,
+          "baseline_y": 865.7847614283717
+        },
+        {
+          "kind": "place",
+          "text": "The Winter Village",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 127.73999786376953,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 208.82000732421875,
+          "baseline_y": 893.7847614283717
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "supplemental_places": [
+    {
+      "id": "duesseldorf-koe-on-ice",
+      "lat": 51.225811242451,
+      "lon": 6.7789077758789,
+      "x": 821.3912156645712,
+      "y": 641.7667048817063,
+      "coordinate_sources": [
+        "https://www.visitduesseldorf.de/attraktionen/eisbahn-koe-on-ice-2900b3b21a",
+        "https://www.openstreetmap.org/relation/10449798"
+      ],
+      "sprite": "ice-rink",
+      "box": {
+        "x": 560.3872949214415,
+        "y": 648.1024885196014,
+        "w": 239.61000061035156,
+        "h": 52
+      },
+      "title_text": "Corneliusplatz · Ice skating",
+      "place_text": "Kö on Ice",
+      "title_lines": [
+        "Corneliusplatz · Ice skating"
+      ],
+      "place_lines": [
+        "Kö on Ice"
+      ],
+      "text_padding_left": 12,
+      "text_padding_right": 12,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Corneliusplatz · Ice skating",
+          "font_size": 17,
+          "font_family": "Noto Sans CJK JP",
+          "font_weight": 400,
+          "width": 215.61000061035156,
+          "ascent": 15,
+          "descent": 4,
+          "max_width": 215.61000061035156,
+          "baseline_y": 669.1024885196014
+        },
+        {
+          "kind": "place",
+          "text": "Kö on Ice",
+          "font_size": 13,
+          "font_family": "Noto Sans CJK JP",
+          "font_weight": 400,
+          "width": 55.130001068115234,
+          "ascent": 10,
+          "descent": 0,
+          "max_width": 215.61000061035156,
+          "baseline_y": 691.1024885196014
+        }
+      ]
+    },
+    {
+      "id": "duesseldorf-girardetbruecke",
+      "lat": 51.22437263553278,
+      "lon": 6.778863701380333,
+      "x": 818.3507745648349,
+      "y": 800.2323000380406,
+      "coordinate_sources": [
+        "https://www.openstreetmap.org/way/277447988"
+      ],
+      "sprite": null,
+      "box": {
+        "x": 636.9568544320567,
+        "y": 806.5680836759357,
+        "w": 160,
+        "h": 52
+      },
+      "title_text": "Girardet bridge",
+      "place_text": "Girardetbrücke",
+      "title_lines": [
+        "Girardet bridge"
+      ],
+      "place_lines": [
+        "Girardetbrücke"
+      ],
+      "text_padding_left": 12,
+      "text_padding_right": 12,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Girardet bridge",
+          "font_size": 17,
+          "font_family": "Noto Sans CJK JP",
+          "font_weight": 400,
+          "width": 119.55999755859375,
+          "ascent": 15,
+          "descent": 4,
+          "max_width": 136,
+          "baseline_y": 827.5680836759357
+        },
+        {
+          "kind": "place",
+          "text": "Girardetbrücke",
+          "font_size": 13,
+          "font_family": "Noto Sans CJK JP",
+          "font_weight": 400,
+          "width": 91.18000030517578,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 136,
+          "baseline_y": 849.5680836759357
+        }
+      ]
+    }
+  ],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/duesseldorf-christmas-map-2026-en.webp",
+    "sha256": "53be57b9bfa4a2f8fca9b810529d690738b74d8328ab8131c98e68a52dcd0855",
+    "bytes": 342114,
+    "width": 1440,
+    "height": 1100
+  }
+}

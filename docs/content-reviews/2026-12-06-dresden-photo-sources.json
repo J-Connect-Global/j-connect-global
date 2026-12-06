@@ -1,0 +1,804 @@
+{
+  "article_id": "E032",
+  "slug": "dresden-striezelmarkt-2026-guide",
+  "city": "dresden",
+  "verified_on": "2026-12-06",
+  "scope": "Seven real photographs: hero, the five numbered venues, and the actual Winterlichter skating experience. The illustrated map and AI food illustrations are outside this real-photo record.",
+  "status": "Assets processed; per-file licence and capture-date evidence verified. Final article/EN/viewport validation is performed by the parent integration task.",
+  "selection_principles": [
+    "Existing editorial/photo catalogue inspected first; the Dietmar Rabich Striezelmarkt detail is retained from the existing article with a new uncropped derivative.",
+    "Official tourism and organiser press sources researched and image compositions inspected before the clearly licensed Commons alternatives were chosen.",
+    "All seven original photographs were downloaded and visually inspected at full composition; no AI material is labelled as a photograph.",
+    "Each venue photograph depicts that exact venue. The Altmarkt image is not reused as Neumarkt, Stallhof, Hauptstraße or Prager Straße.",
+    "Capture years come from original EXIF DateTimeOriginal and matching author descriptions, not filenames, 2026 article dates, media publication dates or edit timestamps.",
+    "All numbered photographs and the main hero preserve full source aspect; only the social preview uses a crop."
+  ],
+  "licence_primary_sources": [
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "photos": [
+    {
+      "id": "dresden-hero-real-20261206",
+      "placement": "hero",
+      "venue_number": 1,
+      "output_base": "/assets/img/events/dresden-christmas-markets-real-20261206",
+      "author": "LH DD/Dittrich (Sylvio Dittrich), © LHD/Dittrich",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_name": "Wikimedia Commons / Striezelmarkt 2009 00950",
+      "modifications": "縮小・WebP/JPEG変換。OG画像のみ横長トリミング。同じCC BY-SA 3.0で掲載",
+      "alt_ja": "灯りがともるアルトマルクトのシュトリーツェルマルクトを見下ろす夕景",
+      "alt_en": "An elevated evening view of the illuminated Striezelmarkt on Dresden’s Altmarkt",
+      "caption_ja": "アルトマルクトを埋める屋台の灯り。シュトリーツェルマルクトの夕景（2009年撮影）。",
+      "caption_en": "Stall lights fill the Altmarkt at dusk. The Striezelmarkt, photographed in 2009.",
+      "visual_verification": "Full original composition inspected: an elevated view over the Altmarkt market, decorated stalls, visitors, Christmas tree, pyramid and Dresden skyline. Selected as a broad establishing view distinct from the stall detail in venue 1. This is a historical photograph and must not be labelled as a view of the 2026 layout.",
+      "photograph_type": "real photograph",
+      "source_title": "Striezelmarkt 2009 00950.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Striezelmarkt_2009_00950.jpg",
+      "source_revision_id": 1120510775,
+      "source_revision_timestamp": "2025-11-23T23:02:24Z",
+      "source_permanent_url": "https://commons.wikimedia.org/w/index.php?title=File:Striezelmarkt_2009_00950.jpg&oldid=1120510775",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Striezelmarkt_2009_00950.jpg",
+      "original_dimensions": {
+        "width": 2362,
+        "height": 1575
+      },
+      "original_bytes": 4040789,
+      "original_sha256": "f5fee4f4fdb340d535c04cf8d858948c12801eb3c043c0fa9bc5f800e1ea99c4",
+      "captured_at": "2009-12-02 17:50:29",
+      "captured_year": 2009,
+      "capture_date_evidence": {
+        "method": "Downloaded original JPEG EXIF DateTimeOriginal, independently matched against the author’s Commons description",
+        "exif_DateTimeOriginal": "2009:12:02 17:50:29",
+        "exif_DateTimeDigitized": "2009:12:02 17:50:29",
+        "source_description_date": "2009-12-02",
+        "source_upload_timestamp": "2010-10-07 09:19:56",
+        "exif_edit_DateTime_not_used_as_capture_date": "2010:04:26 18:21:10"
+      },
+      "rights_evidence": {
+        "method": "Individual Commons file page and author’s own-work licence declaration; Creative Commons primary licence text",
+        "source_author": "LH DD/Dittrich",
+        "source_license": "CC BY-SA 3.0",
+        "source_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "licence_template": "{{self|cc-by-sa-3.0}}",
+        "commercial_reuse": true,
+        "required_contact_or_notification": false,
+        "attribution_delivery": "Visible author, source link, exact licence/version link and modification statement immediately beneath each photograph. File title and original copyright notice retained for the CC BY-SA 3.0 hero.",
+        "derivative_license": "CC BY-SA 3.0",
+        "exif_artist": "Sylvio Dittrich",
+        "original_copyright_notice": "LHD/Dittrich"
+      },
+      "files": [
+        "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-768w.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-480w.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-og.jpg"
+      ],
+      "processing": {
+        "tool": "Pillow",
+        "webp_quality": 84,
+        "webp_widths": [
+          1440,
+          768,
+          480
+        ],
+        "resampling": "Lanczos",
+        "source_composition_retained": true,
+        "cropping": "Only the 1200x630 social preview is cropped; article hero and every numbered photograph preserve the full source composition.",
+        "color_or_content_edit": false,
+        "upscaling": false
+      },
+      "outputs": [
+        {
+          "file": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 273852,
+          "sha256": "e7b68ce4372b12c0756b44c79e9239ef5e11c960363140e03e1094c2832c8eed",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/img/events/dresden-christmas-markets-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 88000,
+          "sha256": "150c03fd6dc5c6d7e1ad3a73cd26d7f08e7fda1ff215b93cebd8d96ff8d63578",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/img/events/dresden-christmas-markets-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 37838,
+          "sha256": "e7ab1f25ac4de8e783df89b4ed99d343fa9c88ea0c4f974088030b8219ef534f",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/img/events/dresden-christmas-markets-real-20261206-og.jpg",
+          "width": 1200,
+          "height": 630,
+          "bytes": 230713,
+          "sha256": "bfb588474ce63d0f940a61a414be6077e0f7697ae632ab014a14ab98f6471967",
+          "crop": true,
+          "centering": [
+            0.5,
+            0.3
+          ],
+          "upscaled": false
+        }
+      ]
+    },
+    {
+      "id": "dresden-striezelmarkt-real-20261206",
+      "placement": "venue-1",
+      "venue_number": 1,
+      "output_base": "/assets/images/events/dresden-striezelmarkt-real-20261206",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_name": "Wikimedia Commons / Dresden, Striezelmarkt -- 2023 -- 9362",
+      "modifications": "縮小・WebP変換（旧版は横長トリミング）。同じCC BY-SA 4.0で掲載",
+      "alt_ja": "シュトリーツェルマルクトのグリューワイン屋台を飾る雪、樽、針葉樹の枝",
+      "alt_en": "Snow, a wooden barrel and evergreen decorations on a mulled-wine stall at the Striezelmarkt",
+      "caption_ja": "① シュトリーツェルマルクトの、雪をまとったグリューワイン屋台。ひとつひとつの飾りも散策の楽しみです（2023年撮影）。",
+      "caption_en": "① A snow-dusted mulled-wine stall at the Striezelmarkt. The individual decorations reward a closer look (photographed in 2023).",
+      "visual_verification": "Full original composition inspected: a close view of the Punsch-Glühwein sign, barrel, snow and evergreen stall decoration, with the Kreuzkirche behind. It is not a market overview and no wooden Christmas pyramid is visible. The same source was already in the repository; new derivatives retain the source’s full 3:2 composition.",
+      "photograph_type": "real photograph",
+      "source_title": "Dresden, Striezelmarkt -- 2023 -- 9362.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden,_Striezelmarkt_--_2023_--_9362.jpg",
+      "source_revision_id": 1310336796,
+      "source_revision_timestamp": "2026-12-04T09:48:40Z",
+      "source_permanent_url": "https://commons.wikimedia.org/w/index.php?title=File:Dresden,_Striezelmarkt_--_2023_--_9362.jpg&oldid=1310336796",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Dresden%2C_Striezelmarkt_--_2023_--_9362.jpg",
+      "original_dimensions": {
+        "width": 6720,
+        "height": 4480
+      },
+      "original_bytes": 15699170,
+      "original_sha256": "8fcaa1b9b0aae747454302a6b8b11f57d6843fa9e58c335479f811798f59a012",
+      "captured_at": "2023-12-02 15:18:54",
+      "captured_year": 2023,
+      "capture_date_evidence": {
+        "method": "Downloaded original JPEG EXIF DateTimeOriginal, independently matched against the author’s Commons description",
+        "exif_DateTimeOriginal": "2023:12:02 15:18:54",
+        "exif_DateTimeDigitized": "2023:12:02 15:18:54",
+        "source_description_date": "Taken on 2 December 2023, 15:18",
+        "source_upload_timestamp": "2023-12-06 11:35:31",
+        "exif_edit_DateTime_not_used_as_capture_date": "2023:12:06 12:35:24"
+      },
+      "rights_evidence": {
+        "method": "Individual Commons file page and author’s own-work licence declaration; Creative Commons primary licence text",
+        "source_author": "Dietmar Rabich",
+        "source_license": "CC BY-SA 4.0",
+        "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licence_template": "{{self|author={{User:XRay/Templates/Author}}|cc-by-sa-4.0}}",
+        "commercial_reuse": true,
+        "required_contact_or_notification": false,
+        "attribution_delivery": "Visible author, source link, exact licence/version link and modification statement immediately beneath each photograph. File title and original copyright notice retained for the CC BY-SA 3.0 hero.",
+        "derivative_license": "CC BY-SA 4.0",
+        "author_specific_note": "Author requests Dietmar Rabich / Wikimedia Commons / file title / CC BY-SA 4.0 attribution. A thank-you copy for print use is explicitly voluntary, not a condition. No external contact made."
+      },
+      "files": [
+        "/assets/images/events/dresden-striezelmarkt-real-20261206.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206-480w.webp"
+      ],
+      "processing": {
+        "tool": "Pillow",
+        "webp_quality": 84,
+        "webp_widths": [
+          1440,
+          768,
+          480
+        ],
+        "resampling": "Lanczos",
+        "source_composition_retained": true,
+        "cropping": "Only the 1200x630 social preview is cropped; article hero and every numbered photograph preserve the full source composition.",
+        "color_or_content_edit": false,
+        "upscaling": false
+      },
+      "outputs": [
+        {
+          "file": "/assets/images/events/dresden-striezelmarkt-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 240690,
+          "sha256": "80a95478c810aa62386283af93f4a193b7091370ff3d02ded95a9d9132f0281e",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-striezelmarkt-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 89604,
+          "sha256": "cff6072affaa12bc49791c3cff524f2aec88caf28761ed8c64bd4f66b7e51626",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-striezelmarkt-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 41644,
+          "sha256": "7a84a56572a21251676d6fc10353c6e644b462601f198e1d3ca84940256b04e4",
+          "crop": false,
+          "upscaled": false
+        }
+      ],
+      "legacy_derivatives": {
+        "files": [
+          "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
+          "/assets/img/events/dresden-striezelmarkt-2026-guide-768w.webp",
+          "/assets/img/events/dresden-striezelmarkt-2026-guide-480w.webp"
+        ],
+        "previous_modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
+        "unchanged": true,
+        "registration": "Existing credit entry extended to include the uncropped 2026-12-06 derivatives, avoiding an orphaned duplicate source entry."
+      }
+    },
+    {
+      "id": "dresden-neumarkt-real-20261206",
+      "placement": "venue-2",
+      "venue_number": 2,
+      "output_base": "/assets/images/events/dresden-neumarkt-real-20261206",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_name": "Wikimedia Commons",
+      "modifications": "縮小・WebP変換",
+      "alt_ja": "聖母教会を背にしたノイマルクトの屋台と星飾りのクリスマスツリー",
+      "alt_en": "Market stalls and a Christmas tree decorated with stars in front of the Frauenkirche on Neumarkt",
+      "caption_ja": "② 星飾りのツリーと屋台の向こうに聖母教会が見えるノイマルクト（2025年撮影）。",
+      "caption_en": "② Stars on the Christmas tree and the illuminated Frauenkirche above the Neumarkt stalls (photographed in 2025).",
+      "visual_verification": "Full original composition inspected: Neumarkt square, Frauenkirche, historic-style stalls, Christmas tree with stars and market visitors. The image is on the square itself, not the separate Münzgasse Christmas market.",
+      "photograph_type": "real photograph",
+      "source_title": "Christmas market Neumarkt Dresden 2025-12-04 13.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Neumarkt_Dresden_2025-12-04_13.jpg",
+      "source_revision_id": 1197701972,
+      "source_revision_timestamp": "2026-04-15T09:03:33Z",
+      "source_permanent_url": "https://commons.wikimedia.org/w/index.php?title=File:Christmas_market_Neumarkt_Dresden_2025-12-04_13.jpg&oldid=1197701972",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Christmas_market_Neumarkt_Dresden_2025-12-04_13.jpg",
+      "original_dimensions": {
+        "width": 8144,
+        "height": 5424
+      },
+      "original_bytes": 29180814,
+      "original_sha256": "01178bf4465dcc39b4259a88a1bbddce4d9867131c59f75650caa29ead382295",
+      "captured_at": "2025-12-04 16:49:43",
+      "captured_year": 2025,
+      "capture_date_evidence": {
+        "method": "Downloaded original JPEG EXIF DateTimeOriginal, independently matched against the author’s Commons description",
+        "exif_DateTimeOriginal": "2025:12:04 16:49:43",
+        "exif_DateTimeDigitized": "2025:12:04 16:49:43",
+        "source_description_date": "2025-12-04 16:49:43",
+        "source_upload_timestamp": "2026-02-21 19:20:15",
+        "exif_edit_DateTime_not_used_as_capture_date": "2026:02:21 17:08:49"
+      },
+      "rights_evidence": {
+        "method": "Individual Commons file page and author’s own-work licence declaration; Creative Commons primary licence text",
+        "source_author": "Leonhard Lenz",
+        "source_license": "CC0",
+        "source_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "licence_template": "{{self|cc-zero}} {{User:GPSLeo/raw}}",
+        "commercial_reuse": true,
+        "required_contact_or_notification": false,
+        "attribution_delivery": "Visible author, source link, exact licence/version link and modification statement immediately beneath each photograph. File title and original copyright notice retained for the CC BY-SA 3.0 hero.",
+        "derivative_license": "CC0 1.0",
+        "author_specific_note": "Author dedicates the photograph through CC0 1.0; the optional offer to contact the author for RAW files is not a condition of using the downloaded JPEG. Provenance credit is retained voluntarily."
+      },
+      "files": [
+        "/assets/images/events/dresden-neumarkt-real-20261206.webp",
+        "/assets/images/events/dresden-neumarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-neumarkt-real-20261206-480w.webp"
+      ],
+      "processing": {
+        "tool": "Pillow",
+        "webp_quality": 84,
+        "webp_widths": [
+          1440,
+          768,
+          480
+        ],
+        "resampling": "Lanczos",
+        "source_composition_retained": true,
+        "cropping": "Only the 1200x630 social preview is cropped; article hero and every numbered photograph preserve the full source composition.",
+        "color_or_content_edit": false,
+        "upscaling": false
+      },
+      "outputs": [
+        {
+          "file": "/assets/images/events/dresden-neumarkt-real-20261206.webp",
+          "width": 1440,
+          "height": 959,
+          "bytes": 195306,
+          "sha256": "34818b233bd7414ce509cfe9b612d70c931f4845fd421c4367d2b2a5ca3aad38",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-neumarkt-real-20261206-768w.webp",
+          "width": 768,
+          "height": 511,
+          "bytes": 70316,
+          "sha256": "2166c9a37b56480a3bb7bc1b48a8805ffe376b148e83774c5ecfb21210785efb",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-neumarkt-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 31448,
+          "sha256": "f45c6b357a56f50dcb64fb1a4f6722304d69a5e7758a4238b9f2ebe6dad3ebe5",
+          "crop": false,
+          "upscaled": false
+        }
+      ]
+    },
+    {
+      "id": "dresden-stallhof-real-20261206",
+      "placement": "venue-3",
+      "venue_number": 3,
+      "output_base": "/assets/images/events/dresden-stallhof-real-20261206",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_name": "Wikimedia Commons",
+      "modifications": "縮小・WebP変換",
+      "alt_ja": "夕暮れのシュタルホーフ中庭で歴史的な回廊と木組みの屋台を歩く人々",
+      "alt_en": "Visitors among timber-framed market stalls and the historic arcades of the Stallhof courtyard at dusk",
+      "caption_ja": "③ 歴史的な中庭を歩くシュタルホーフの市。回廊と木組みの屋台が夕暮れに浮かびます（2025年撮影）。",
+      "caption_en": "③ The Stallhof market at dusk, with timber-framed stalls and the courtyard’s historic arcades (photographed in 2025).",
+      "visual_verification": "Full original composition inspected: market stalls and people within the distinctive Stallhof courtyard, with the arcades on the right, blue-hour sky and surrounding historic façades.",
+      "photograph_type": "real photograph",
+      "source_title": "Christmas market Stallhof Dresden 2025-12-04 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Stallhof_Dresden_2025-12-04_01.jpg",
+      "source_revision_id": 1194471388,
+      "source_revision_timestamp": "2026-04-09T19:08:02Z",
+      "source_permanent_url": "https://commons.wikimedia.org/w/index.php?title=File:Christmas_market_Stallhof_Dresden_2025-12-04_01.jpg&oldid=1194471388",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Christmas_market_Stallhof_Dresden_2025-12-04_01.jpg",
+      "original_dimensions": {
+        "width": 8144,
+        "height": 5424
+      },
+      "original_bytes": 26975684,
+      "original_sha256": "e64567dfba7126a84517a748afe42cc2df2d4e25cad134af90a73ba566057b8f",
+      "captured_at": "2025-12-04 16:37:44",
+      "captured_year": 2025,
+      "capture_date_evidence": {
+        "method": "Downloaded original JPEG EXIF DateTimeOriginal, independently matched against the author’s Commons description",
+        "exif_DateTimeOriginal": "2025:12:04 16:37:44",
+        "exif_DateTimeDigitized": "2025:12:04 16:37:44",
+        "source_description_date": "2025-12-04 16:37:44",
+        "source_upload_timestamp": "2026-02-21 19:27:13",
+        "exif_edit_DateTime_not_used_as_capture_date": "2026:02:21 17:07:48"
+      },
+      "rights_evidence": {
+        "method": "Individual Commons file page and author’s own-work licence declaration; Creative Commons primary licence text",
+        "source_author": "Leonhard Lenz",
+        "source_license": "CC0",
+        "source_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "licence_template": "{{self|cc-zero}} {{User:GPSLeo/raw}}",
+        "commercial_reuse": true,
+        "required_contact_or_notification": false,
+        "attribution_delivery": "Visible author, source link, exact licence/version link and modification statement immediately beneath each photograph. File title and original copyright notice retained for the CC BY-SA 3.0 hero.",
+        "derivative_license": "CC0 1.0",
+        "author_specific_note": "Author dedicates the photograph through CC0 1.0; the optional offer to contact the author for RAW files is not a condition of using the downloaded JPEG. Provenance credit is retained voluntarily."
+      },
+      "files": [
+        "/assets/images/events/dresden-stallhof-real-20261206.webp",
+        "/assets/images/events/dresden-stallhof-real-20261206-768w.webp",
+        "/assets/images/events/dresden-stallhof-real-20261206-480w.webp"
+      ],
+      "processing": {
+        "tool": "Pillow",
+        "webp_quality": 84,
+        "webp_widths": [
+          1440,
+          768,
+          480
+        ],
+        "resampling": "Lanczos",
+        "source_composition_retained": true,
+        "cropping": "Only the 1200x630 social preview is cropped; article hero and every numbered photograph preserve the full source composition.",
+        "color_or_content_edit": false,
+        "upscaling": false
+      },
+      "outputs": [
+        {
+          "file": "/assets/images/events/dresden-stallhof-real-20261206.webp",
+          "width": 1440,
+          "height": 959,
+          "bytes": 165986,
+          "sha256": "52aa5caa927e0687746ec493761078de6c6b4269d61ddf369d41f0f5e1b9a785",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-stallhof-real-20261206-768w.webp",
+          "width": 768,
+          "height": 511,
+          "bytes": 68142,
+          "sha256": "0dde8caa74e9e9190ecbc517e6331601ee7947ec3230ed0ded358931a514d41c",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-stallhof-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 34012,
+          "sha256": "537e1f231465236ba85f349b1438104ba3f567f57cbd60838c2a1355f9332cef",
+          "crop": false,
+          "upscaled": false
+        }
+      ]
+    },
+    {
+      "id": "dresden-augustusmarkt-real-20261206",
+      "placement": "venue-4",
+      "venue_number": 4,
+      "output_base": "/assets/images/events/dresden-augustusmarkt-real-20261206",
+      "author": "Bybbisch94",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_name": "Wikimedia Commons",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "alt_ja": "ハウプト通りに白いとんがり屋根の屋台とイルミネーションが続くアウグストゥスマルクト",
+      "alt_en": "White pointed market tents and festive lights lining the Augustusmarkt on Hauptstraße",
+      "caption_ja": "④ 白いとんがり屋根の屋台とイルミネーションが並ぶハウプト通り（2026年撮影）。",
+      "caption_en": "④ White pointed tents and festive lights along Hauptstraße at the Augustusmarkt (photographed in 2026).",
+      "visual_verification": "Full original composition inspected: the Augustusmarkt’s distinctive white pointed tents in two rows on tree-lined Hauptstraße, market visitors and hanging lights. Source coordinates place the photograph on Hauptstraße north of the Elbe; it is not an Altmarkt photograph.",
+      "photograph_type": "real photograph",
+      "source_title": "20261204.Augustusmarkt auf der Hauptstraße (Dresden).-014.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20261204.Augustusmarkt_auf_der_Hauptstra%C3%9Fe_(Dresden).-014.jpg",
+      "source_revision_id": 1311033228,
+      "source_revision_timestamp": "2026-12-06T02:31:10Z",
+      "source_permanent_url": "https://commons.wikimedia.org/w/index.php?title=File:20261204.Augustusmarkt_auf_der_Hauptstra%C3%9Fe_(Dresden).-014.jpg&oldid=1311033228",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/20261204.Augustusmarkt_auf_der_Hauptstra%C3%9Fe_%28Dresden%29.-014.jpg",
+      "original_dimensions": {
+        "width": 8160,
+        "height": 4592
+      },
+      "original_bytes": 9022517,
+      "original_sha256": "dbf2356b62f9fc31776c8517bed0d898d9850fb356d33fb6ae1548ef08fa6c37",
+      "captured_at": "2026-12-04 17:02:37",
+      "captured_year": 2026,
+      "capture_date_evidence": {
+        "method": "Downloaded original JPEG EXIF DateTimeOriginal, independently matched against the author’s Commons description",
+        "exif_DateTimeOriginal": "2026:12:04 17:02:37",
+        "exif_DateTimeDigitized": "2026:12:04 17:02:37",
+        "source_description_date": "2026-12-04 17:02:37",
+        "source_upload_timestamp": "2026-12-06 02:31:08",
+        "exif_edit_DateTime_not_used_as_capture_date": "2026:12:04 17:02:37"
+      },
+      "rights_evidence": {
+        "method": "Individual Commons file page and author’s own-work licence declaration; Creative Commons primary licence text",
+        "source_author": "Bybbisch94",
+        "source_license": "CC BY-SA 4.0",
+        "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licence_template": "{{self|cc-by-sa-4.0}}",
+        "commercial_reuse": true,
+        "required_contact_or_notification": false,
+        "attribution_delivery": "Visible author, source link, exact licence/version link and modification statement immediately beneath each photograph. File title and original copyright notice retained for the CC BY-SA 3.0 hero.",
+        "derivative_license": "CC BY-SA 4.0",
+        "non_copyright_rights_note": "The source carries a personality-rights notice. The chosen whole scene depicts visitors as part of a public market, not an isolated portrait. No model release or endorsement is claimed; no individual was isolated through cropping."
+      },
+      "files": [
+        "/assets/images/events/dresden-augustusmarkt-real-20261206.webp",
+        "/assets/images/events/dresden-augustusmarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-augustusmarkt-real-20261206-480w.webp"
+      ],
+      "processing": {
+        "tool": "Pillow",
+        "webp_quality": 84,
+        "webp_widths": [
+          1440,
+          768,
+          480
+        ],
+        "resampling": "Lanczos",
+        "source_composition_retained": true,
+        "cropping": "Only the 1200x630 social preview is cropped; article hero and every numbered photograph preserve the full source composition.",
+        "color_or_content_edit": false,
+        "upscaling": false
+      },
+      "outputs": [
+        {
+          "file": "/assets/images/events/dresden-augustusmarkt-real-20261206.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 255130,
+          "sha256": "f7a00311f319d91bbe5af9d4627420bd12a971823ab11589290c15946825c51f",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-augustusmarkt-real-20261206-768w.webp",
+          "width": 768,
+          "height": 432,
+          "bytes": 90486,
+          "sha256": "a142e7b8404ddc828e8243abc2027d61324becc742d6f241a233b8603f9d707f",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-augustusmarkt-real-20261206-480w.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 39342,
+          "sha256": "fd84beca50931672ba5ab0b80d14c27ab64ced3a1d689e402a1bf722a03df6b0",
+          "crop": false,
+          "upscaled": false
+        }
+      ]
+    },
+    {
+      "id": "dresden-winterlichter-real-20261206",
+      "placement": "venue-5",
+      "venue_number": 5,
+      "output_base": "/assets/images/events/dresden-winterlichter-real-20261206",
+      "author": "Bybbisch94",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_name": "Wikimedia Commons",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "alt_ja": "プラーガー通りのヴィンターリヒターで灯るメリーゴーラウンドと観覧車、屋台",
+      "alt_en": "An illuminated carousel, Ferris wheel and market stalls at Dresdner Winterlichter on Prager Straße",
+      "caption_ja": "⑤ プラーガー通りに灯るメリーゴーラウンドと屋台。中央駅側で楽しむヴィンターリヒター（2025年撮影）。",
+      "caption_en": "⑤ A carousel and market stalls glow on Prager Straße at Dresdner Winterlichter, on the side of the centre nearest the main station (photographed in 2025).",
+      "visual_verification": "Full original composition inspected: illuminated carousel, Ferris wheel, blue decorative tree, food stalls and the recognisable modern buildings along Prager Straße. This image shows the market attractions, not an ice rink. The source description mentions the event’s rink generically; the caption follows the visible subject.",
+      "photograph_type": "real photograph",
+      "source_title": "20251201.Dresdner Winterlichter (Weihnachtsmarkt).-011.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251201.Dresdner_Winterlichter_(Weihnachtsmarkt).-011.jpg",
+      "source_revision_id": 1155987636,
+      "source_revision_timestamp": "2026-01-29T16:51:46Z",
+      "source_permanent_url": "https://commons.wikimedia.org/w/index.php?title=File:20251201.Dresdner_Winterlichter_(Weihnachtsmarkt).-011.jpg&oldid=1155987636",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/20251201.Dresdner_Winterlichter_%28Weihnachtsmarkt%29.-011.jpg",
+      "original_dimensions": {
+        "width": 9248,
+        "height": 6936
+      },
+      "original_bytes": 23287732,
+      "original_sha256": "8c146cd4b4b53a43aeee5fc2d3879eb002d1fee26d6ef43060257af79dcce4d5",
+      "captured_at": "2025-12-01 16:22:57",
+      "captured_year": 2025,
+      "capture_date_evidence": {
+        "method": "Downloaded original JPEG EXIF DateTimeOriginal, independently matched against the author’s Commons description",
+        "exif_DateTimeOriginal": "2025:12:01 16:22:57",
+        "exif_DateTimeDigitized": "2025:12:01 16:22:57",
+        "source_description_date": "2025-12-01 16:22:57",
+        "source_upload_timestamp": "2025-12-03 11:14:26",
+        "exif_edit_DateTime_not_used_as_capture_date": "2025:12:01 16:22:57"
+      },
+      "rights_evidence": {
+        "method": "Individual Commons file page and author’s own-work licence declaration; Creative Commons primary licence text",
+        "source_author": "Bybbisch94",
+        "source_license": "CC BY-SA 4.0",
+        "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "licence_template": "{{self|cc-by-sa-4.0}}",
+        "commercial_reuse": true,
+        "required_contact_or_notification": false,
+        "attribution_delivery": "Visible author, source link, exact licence/version link and modification statement immediately beneath each photograph. File title and original copyright notice retained for the CC BY-SA 3.0 hero.",
+        "derivative_license": "CC BY-SA 4.0",
+        "non_copyright_rights_note": "The source carries a personality-rights notice. The chosen whole scene depicts visitors as part of a public market, not an isolated portrait. No model release or endorsement is claimed; no individual was isolated through cropping."
+      },
+      "files": [
+        "/assets/images/events/dresden-winterlichter-real-20261206.webp",
+        "/assets/images/events/dresden-winterlichter-real-20261206-768w.webp",
+        "/assets/images/events/dresden-winterlichter-real-20261206-480w.webp"
+      ],
+      "processing": {
+        "tool": "Pillow",
+        "webp_quality": 84,
+        "webp_widths": [
+          1440,
+          768,
+          480
+        ],
+        "resampling": "Lanczos",
+        "source_composition_retained": true,
+        "cropping": "Only the 1200x630 social preview is cropped; article hero and every numbered photograph preserve the full source composition.",
+        "color_or_content_edit": false,
+        "upscaling": false
+      },
+      "outputs": [
+        {
+          "file": "/assets/images/events/dresden-winterlichter-real-20261206.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 351394,
+          "sha256": "a49b3c5029934c3421cb4fa4f268aff5857bafbb10dab074b34f3b3702c4e95a",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-winterlichter-real-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 98350,
+          "sha256": "de868ee619efdc6aad3a80fe17c62247d738d13a8705c0f5475185f6c0107b91",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-winterlichter-real-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 39736,
+          "sha256": "956e8645a2df1e906a38c2031251464192f0a2e7ad62d461ee765dcb66440436",
+          "crop": false,
+          "upscaled": false
+        }
+      ]
+    },
+    {
+      "id": "dresden-winterlichter-ice-real-20261206",
+      "placement": "venue-5-ice-skating-experience",
+      "venue_number": 5,
+      "output_base": "/assets/images/events/dresden-winterlichter-ice-real-20261206",
+      "author": "Bybbisch94",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_name": "Wikimedia Commons",
+      "modifications": "縮小・WebP変換",
+      "alt_ja": "プラーガー通りのヴィンターリヒターでスケートを楽しむ人とリンクのイルミネーション",
+      "alt_en": "People skating under festive lights at the Dresdner Winterlichter ice rink on Prager Straße",
+      "caption_ja": "⑤ ヴィンターリヒターのスケートリンク。屋台散策に、氷の上の体験を組み合わせられます（2023年撮影）。",
+      "caption_en": "⑤ The Winterlichter ice rink, where a market visit can be combined with skating (photographed in 2023).",
+      "visual_verification": "Full original composition inspected: the actual outdoor ice rink on Prager Straße with skaters, ice surface, surrounding spectators and overhead Christmas lights. This is not a generic skating illustration or another venue’s rink.",
+      "photograph_type": "real photograph",
+      "source_title": "20231204.Dresdner Winterlichter.-011.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231204.Dresdner_Winterlichter.-011.jpg",
+      "source_revision_id": 967879099,
+      "source_revision_timestamp": "2024-12-09T01:14:35Z",
+      "source_permanent_url": "https://commons.wikimedia.org/w/index.php?title=File:20231204.Dresdner_Winterlichter.-011.jpg&oldid=967879099",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/20231204.Dresdner_Winterlichter.-011.jpg",
+      "original_dimensions": {
+        "width": 9248,
+        "height": 6936
+      },
+      "original_bytes": 14822040,
+      "original_sha256": "2ebf59ddad03662f705e1041f3866c54917b7b55077bd87f15acf322ec05a122",
+      "captured_at": "2023-12-04 18:23:17",
+      "captured_year": 2023,
+      "capture_date_evidence": {
+        "method": "Downloaded original JPEG EXIF DateTimeOriginal, independently matched against the author’s Commons description",
+        "exif_DateTimeOriginal": "2023:12:04 18:23:17",
+        "exif_DateTimeDigitized": "2023:12:04 18:23:17",
+        "source_description_date": "2023-12-04 18:23:17",
+        "source_upload_timestamp": "2023-12-11 12:58:13",
+        "exif_edit_DateTime_not_used_as_capture_date": "2023:12:04 18:23:17"
+      },
+      "rights_evidence": {
+        "method": "Individual Commons file page and author’s own-work licence declaration; Creative Commons primary licence text",
+        "source_author": "Bybbisch94",
+        "source_license": "CC BY 4.0",
+        "source_license_url": "https://creativecommons.org/licenses/by/4.0",
+        "licence_template": "{{self|cc-by-4.0}}",
+        "commercial_reuse": true,
+        "required_contact_or_notification": false,
+        "attribution_delivery": "Visible author, source link, exact licence/version link and modification statement immediately beneath each photograph. File title and original copyright notice retained for the CC BY-SA 3.0 hero.",
+        "derivative_license": "CC BY 4.0"
+      },
+      "files": [
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206.webp",
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206-768w.webp",
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206-480w.webp"
+      ],
+      "processing": {
+        "tool": "Pillow",
+        "webp_quality": 84,
+        "webp_widths": [
+          1440,
+          768,
+          480
+        ],
+        "resampling": "Lanczos",
+        "source_composition_retained": true,
+        "cropping": "Only the 1200x630 social preview is cropped; article hero and every numbered photograph preserve the full source composition.",
+        "color_or_content_edit": false,
+        "upscaling": false
+      },
+      "outputs": [
+        {
+          "file": "/assets/images/events/dresden-winterlichter-ice-real-20261206.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 334782,
+          "sha256": "0f804aa6a4e5aa3376541d97ffe6606b63b7a0ba7f91d1cb5bc3c3a1af6ad337",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-winterlichter-ice-real-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 108000,
+          "sha256": "556d88b45b748aec1b4a99b91d764da6a60a7773b6d13d08691e29f26046ba37",
+          "crop": false,
+          "upscaled": false
+        },
+        {
+          "file": "/assets/images/events/dresden-winterlichter-ice-real-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 44870,
+          "sha256": "ed444a1bc493e5002b659f828e5723847183eec19cf459625284ca88ffbc463b",
+          "crop": false,
+          "upscaled": false
+        }
+      ]
+    }
+  ],
+  "official_sources_considered_but_not_adopted": [
+    {
+      "source_url": "https://www.visit-dresden-elbland.com/de/presse-service/",
+      "media_portal": "https://dresden.px.media",
+      "finding": "Tourism press page describes a free media service, but the portal displayed sign-in. No account was used, created or contacted. The full primary DML-BY terms for the individual candidates could not be verified."
+    },
+    {
+      "source_url": "https://dresden-magazin.com/dresden-mittendrin/weihnachtsmaerkte-dresden/",
+      "photo": "Neumarkt zur Weihnachtszeit",
+      "author": "Sebastian Weingart",
+      "displayed_label": "DML-BY",
+      "download_url": "https://dresden-magazin.com/wp-content/uploads/2026/09/Weihnachtsmaerkte_Neumarkt-zur-Weihnachtszeit-in-Dresden_klein.jpg",
+      "reason_not_adopted": "Attractive snowy Neumarkt composition inspected, but a page credit and licence abbreviation alone do not establish the full use conditions. Original capture year was not established; upload path 2026/09 is not a capture date."
+    },
+    {
+      "source_url": "https://dresden-magazin.com/dresden-mittendrin/weihnachtsmaerkte-dresden/",
+      "photo": "Mittelalter-Weihnacht",
+      "author": "Sylvio Dittrich",
+      "displayed_label": "DML-BY",
+      "download_url": "https://dresden-magazin.com/wp-content/uploads/2022/10/Mittelalter-Weihnacht.jpg",
+      "captured_at_from_exif": "2009-12-20 17:23:02",
+      "reason_not_adopted": "Attractive Stallhof composition inspected, but complete primary DML-BY use conditions were unresolved. The 2022 upload directory does not indicate the 2009 capture date. A clearly licensed CC0 2025 Stallhof photograph was selected instead."
+    },
+    {
+      "source_url": "https://dresden-magazin.com/dresden-mittendrin/weihnachtsmaerkte-dresden/",
+      "photo": "588. Dresdner Striezelmarkt",
+      "author": "Michael Bader",
+      "displayed_label": "DML-BY",
+      "download_url": "https://dresden-magazin.com/wp-content/uploads/2026/09/Weihnachtsmaerkte_-588.-Dresdner-Striezelmarkt_Michael-Bader-DML-BY_klein.jpg",
+      "reason_not_adopted": "Snowy Altmarkt overview inspected, but complete primary DML-BY terms remained unresolved. Conflicting capture hints were not used to invent a year: the 588th season implies 2022, while EXIF reported March 2022 and the upload directory says 2026."
+    },
+    {
+      "source_url": "https://dresden-magazin.com/dresden-mittendrin/weihnachtsmaerkte-dresden/",
+      "photos": [
+        {
+          "subject": "Augustusmarkt",
+          "author": "André Stegert",
+          "url": "https://dresden-magazin.com/wp-content/uploads/2023/12/Augustusmarkt-1.jpg"
+        },
+        {
+          "subject": "Winterlichter",
+          "author": "Michael Schmidt",
+          "url": "https://dresden-magazin.com/wp-content/uploads/2023/12/Winterlichter-Prager-Strasse.jpg"
+        }
+      ],
+      "reason_not_adopted": "Article attribution by itself was not treated as a reuse licence; no per-image permission suitable for republication was confirmed."
+    }
+  ],
+  "ai_assets_excluded_from_real_photo_selection": [
+    "/assets/img/events/dresden-striezelmarkt-2026-guide-photo-20261202.webp",
+    "/assets/images/events/dresden-striezelmarkt-2026-guide-scene-20261202.webp"
+  ],
+  "verification": {
+    "all_originals_downloaded": true,
+    "all_selected_full_compositions_visually_inspected": true,
+    "all_captures_have_original_exif_and_source_description": true,
+    "all_generated_webp_widths_at_most_1440": true,
+    "all_generated_files_at_most_750000_bytes": true,
+    "all_article_images_uncropped": true,
+    "no_upscaling": true,
+    "other_city_credit_entries_preserved": true,
+    "external_messages_or_paid_services": false
+  }
+}

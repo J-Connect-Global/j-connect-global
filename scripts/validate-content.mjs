@@ -11,6 +11,13 @@ import { getHomeEventBadge, getHomeEventDateInfo } from './home-event-dates.mjs'
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE_ORIGIN = 'https://j-connect-global.com';
 const problems = [];
+// Match the compact Christmas-guide layout selected by build-content.mjs.
+const COMPACT_CHRISTMAS_GUIDES = new Set([
+  'cologne-christmas-markets-2026-guide',
+  'christmas-markets-duesseldorf',
+  'aachen-christmas-market-2026-guide',
+  'dresden-striezelmarkt-2026-guide'
+]);
 
 const contentTypes = {
   living: {
@@ -430,21 +437,42 @@ function visibleArticleFreshnessEntries(item) {
 
 function validateVisibleArticleFreshness(html, item, relPath) {
   const freshness = html.match(/<span\b[^>]*\bclass=["']article-freshness["'][^>]*>[\s\S]*?<\/span>/i)?.[0] || '';
-  const expected = visibleArticleFreshnessEntries(item);
-  if (!freshness) {
-    problems.push(`${relPath} missing visible article freshness metadata.`);
-    return;
-  }
+  // These guides intentionally keep dates in machine metadata and their detailed
+  // timetable, while presenting a shorter header. Other articles retain the
+  // existing visible publication/update-date requirement.
+  const compactGuideHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug)
+    && item.url === `/germany/ja/events/${item.slug}/`;
+  if (compactGuideHeader) {
+    const header = html.match(/<header\b[^>]*\bclass=["'][^"']*\barticle-header\b[^"']*["'][^>]*>[\s\S]*?<\/header>/i)?.[0] || '';
+    if (!/\barticle-header--compact\b/.test(header)) {
+      problems.push(`${relPath} missing the compact Christmas guide article header.`);
+    }
+    if (!/<span\b[^>]*\bclass=["'][^"']*\barticle-edition\b[^"']*["'][^>]*>2026年12月版<\/span>/i.test(header)) {
+      problems.push(`${relPath} compact header must show the December 2026 edition label.`);
+    }
+    if (/\barticle-(?:summary|freshness)\b|<time\b|(?:公開|最終更新|日程|地域|会場)[:：]/.test(header)) {
+      problems.push(`${relPath} compact header exposes removed summary or date/event labels.`);
+    }
+    if (!html.includes(`"datePublished":"${item.published_at}"`)) {
+      problems.push(`${relPath} compact header must retain JSON-LD datePublished: ${item.published_at}.`);
+    }
+  } else {
+    const expected = visibleArticleFreshnessEntries(item);
+    if (!freshness) {
+      problems.push(`${relPath} missing visible article freshness metadata.`);
+      return;
+    }
 
-  const actualTimeCount = (freshness.match(/<time\b/gi) || []).length;
-  if (actualTimeCount !== expected.length) {
-    problems.push(`${relPath} emits ${actualTimeCount} visible freshness dates; expected ${expected.length}.`);
-  }
+    const actualTimeCount = (freshness.match(/<time\b/gi) || []).length;
+    if (actualTimeCount !== expected.length) {
+      problems.push(`${relPath} emits ${actualTimeCount} visible freshness dates; expected ${expected.length}.`);
+    }
 
-  for (const entry of expected) {
-    const expectedTime = `<time class="article-date article-date--${entry.kind}" datetime="${entry.value}">${entry.label}: ${entry.value}</time>`;
-    if (!freshness.includes(expectedTime)) {
-      problems.push(`${relPath} missing visible ${entry.label} date: ${entry.value}.`);
+    for (const entry of expected) {
+      const expectedTime = `<time class="article-date article-date--${entry.kind}" datetime="${entry.value}">${entry.label}: ${entry.value}</time>`;
+      if (!freshness.includes(expectedTime)) {
+        problems.push(`${relPath} missing visible ${entry.label} date: ${entry.value}.`);
+      }
     }
   }
 

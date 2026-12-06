@@ -14,6 +14,10 @@ npm run validate:all
 
 If `git diff --exit-code` fails after build/layout, commit the generated output or fix the nondeterministic generator.
 
+### Selective CI (browser tests)
+
+GitHub Actions always runs the full deterministic build, generated-file equality check, validation contract and artifact inventory. Only browser test selection is optimized. Existing published Events/Living articles and raster images referenced by their generated article HTML may take the article scope. Both editions, affected pages, local image decoding and existing matching regression specs run on their configured desktop/mobile/tablet projects. Generated search index changes are accepted only for existing affected rows in unchanged order. Unresolved assets, new or deleted articles, registry changes, shared code, CI/test changes, large diffs and unknown paths always run the full browser suite. Missing/unverifiable git bases also fall back to full. Manual dispatch and the weekly scheduled validation always run full. `npm run validate:all` and `npm run test:browser` remain full locally; no deployment gates or mandatory checks are removed. Check the Actions job summary for scope and reasons. A selective run must succeed before merging; do not override failures.
+
 ## Post-Merge GitHub Pages Check
 
 1. Open the repository Actions page.

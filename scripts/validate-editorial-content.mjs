@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { hasUntranslatedHeadingTerm } from "./japanese-heading-terms.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const contentRoots = [
@@ -163,9 +164,8 @@ function validateJapaneseHeadings(relative, body) {
   const headingLines = body
     .split(/\r?\n/)
     .filter((line) => /^#{2,3}\s+/.test(line));
-  const untranslated = /\b(?:Hbf|HVV|Kö|Rheinpark|Nordpark|Aquazoo|Marais|Westminster|South Bank|Rynek|Wawel|Kazimierz|Christianshavn|Schnoor)\b/iu;
   for (const heading of headingLines) {
-    if (untranslated.test(heading)) {
+    if (hasUntranslatedHeadingTerm(heading)) {
       fail(relative, `見出しは日本語を先にしてください: ${heading.replace(/^#{2,3}\s+/, "")}`);
     }
   }

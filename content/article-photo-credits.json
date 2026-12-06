@@ -209,31 +209,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Weihnachtsmarkt_2018,_vor_dem_Rathaus_(1).jpg",
-      "author": "Kürschner",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Weihnachtsmarkt_2018,_vor_dem_Rathaus_(1).jpg#Summary",
-      "modifications": "縮小・WebP変換",
-      "files": [
-        "/assets/images/events/october2026-christmas2-1.webp",
-        "/assets/images/events/october2026-christmas2-1-480w.webp",
-        "/assets/images/events/october2026-christmas2-1-768w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_D%C3%BCsseldorf,_November_2025_(06).jpg",
-      "author": "Kürschner",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "modifications": "縮小・WebP変換",
-      "files": [
-        "/assets/images/events/october2026-christmas2-6.webp",
-        "/assets/images/events/october2026-christmas2-6-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Edeka_in_der_Rindermarkthalle_2014.jpg",
       "author": "Andrea Lang",
       "license": "CC BY-SA 4.0",
@@ -625,16 +600,19 @@
       ]
     },
     {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden%2C_Striezelmarkt_--_2023_--_9362.jpg",
+      "source_name": "Wikimedia Commons / Dresden, Striezelmarkt -- 2023 -- 9362",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden,_Striezelmarkt_--_2023_--_9362.jpg",
       "author": "Dietmar Rabich",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
+      "modifications": "縮小・WebP変換（旧版は横長トリミング）。同じCC BY-SA 4.0で掲載",
       "files": [
         "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
         "/assets/img/events/dresden-striezelmarkt-2026-guide-768w.webp",
-        "/assets/img/events/dresden-striezelmarkt-2026-guide-480w.webp"
+        "/assets/img/events/dresden-striezelmarkt-2026-guide-480w.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206-480w.webp"
       ]
     },
     {
@@ -700,19 +678,6 @@
         "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp",
         "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide-768w.webp",
         "/assets/img/events/nuremberg-christkindlesmarkt-2026-guide-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Aachen_(Markt).jpg",
-      "author": "Amel",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
-      "files": [
-        "/assets/img/events/aachen-christmas-market-2026-guide.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-768w.webp",
-        "/assets/img/events/aachen-christmas-market-2026-guide-480w.webp"
       ]
     },
     {
@@ -1771,6 +1736,426 @@
       "files": [
         "/assets/images/events/christmas-market-hamburg-square.webp",
         "/assets/images/events/christmas-market-hamburg-square-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-koelner-dom",
+      "author": "KölnTourismus GmbH, Dieter Jacobi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/cologne-christmas-markets-real-20261205.webp",
+        "/assets/img/events/cologne-christmas-markets-real-20261205-768w.webp",
+        "/assets/img/events/cologne-christmas-markets-real-20261205-480w.webp",
+        "/assets/img/events/cologne-christmas-markets-real-20261205-og.jpg"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/weihnachtsmarkt-am-koelner-dom",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-dom-real-20261205.webp",
+        "/assets/images/events/cologne-dom-real-20261205-768w.webp",
+        "/assets/images/events/cologne-dom-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-alter-markt-real-20261205.webp",
+        "/assets/images/events/cologne-alter-markt-real-20261205-768w.webp",
+        "/assets/images/events/cologne-alter-markt-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-heumarkt-real-20261205.webp",
+        "/assets/images/events/cologne-heumarkt-real-20261205-768w.webp",
+        "/assets/images/events/cologne-heumarkt-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-harbour-real-20261205.webp",
+        "/assets/images/events/cologne-harbour-real-20261205-768w.webp",
+        "/assets/images/events/cologne-harbour-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/nikolausdorf",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-nikolausdorf-real-20261205.webp",
+        "/assets/images/events/cologne-nikolausdorf-real-20261205-768w.webp",
+        "/assets/images/events/cologne-nikolausdorf-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-stadtgarten-koeln",
+      "author": "KölnTourismus GmbH, Dieter Jacobi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-stadtgarten-real-20261205.webp",
+        "/assets/images/events/cologne-stadtgarten-real-20261205-768w.webp",
+        "/assets/images/events/cologne-stadtgarten-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "MVP Weihnachtsmarkt GmbH / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/183483/40000293",
+      "author": "© MVP Weihnachtsmarkt GmbH, Foto: Jannik Czauderna, Visual Excellence",
+      "license": "主催者プレス写真（編集記事への無償利用）",
+      "license_url": "https://www.presseportal.de/api/image_info.htx?id=75bf7e7f-848d-4beb-a70c-241f6c8092c9&story_id=40000293&render=html",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/cologne-mediapark-real-20261205.webp",
+        "/assets/images/events/cologne-mediapark-real-20261205-768w.webp",
+        "/assets/images/events/cologne-mediapark-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-heavenue-cologne",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-heavenue-real-20261205.webp",
+        "/assets/images/events/cologne-heavenue-real-20261205-768w.webp",
+        "/assets/images/events/cologne-heavenue-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Weihnachtszeit, Winterzeit (40)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtszeit,_Winterzeit_(40).jpg",
+      "author": "Pavel Eremeev (Eremeev), © upashi.livejournal.com",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-engel-real-20261205.webp",
+        "/assets/images/events/cologne-engel-real-20261205-768w.webp",
+        "/assets/images/events/cologne-engel-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-skating-real-20261205.webp",
+        "/assets/images/events/cologne-skating-real-20261205-768w.webp",
+        "/assets/images/events/cologne-skating-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-ferris-wheel-real-20261205.webp",
+        "/assets/images/events/cologne-ferris-wheel-real-20261205-768w.webp",
+        "/assets/images/events/cologne-ferris-wheel-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schokoladenmuseum Köln",
+      "source_url": "https://www.schokoladenmuseum.de/presse/",
+      "author": "Schokoladenmuseum Köln",
+      "license": "博物館プレス写真（報道利用）",
+      "license_url": "https://www.schokoladenmuseum.de/presse/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/cologne-chocolate-museum-real-20261205.webp",
+        "/assets/images/events/cologne-chocolate-museum-real-20261205-768w.webp",
+        "/assets/images/events/cologne-chocolate-museum-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-altstadt-duesseldorf",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-768w.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-480w.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-weihnachtspromenade",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-roncalli-real-20261206.webp",
+        "/assets/images/events/duesseldorf-roncalli-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-roncalli-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_christmas_market_at_Marktplatz.jpg",
+      "author": "Supercarwaar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-altstadt-wide-real-20261206.webp",
+        "/assets/images/events/duesseldorf-altstadt-wide-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-altstadt-wide-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-maerchen-markt",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-maerchen-real-20261206.webp",
+        "/assets/images/events/duesseldorf-maerchen-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-maerchen-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-koe-bogen-markt",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-koebogen-real-20261206.webp",
+        "/assets/images/events/duesseldorf-koebogen-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-koebogen-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-schadow-markt",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp",
+        "/assets/images/events/duesseldorf-schadow-wide-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-schadow-wide-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf",
+      "source_url": "https://www.visitduesseldorf.de/en/calendar-of-events/the-winter-village-e4618917b7",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-winter-village-wide-real-20261206.webp",
+        "/assets/images/events/duesseldorf-winter-village-wide-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-winter-village-wide-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-weihnachtspromenade",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-wheel-real-20261206.webp",
+        "/assets/images/events/duesseldorf-wheel-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-wheel-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winterwelt-koe-on-ice",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-ice-real-20261206.webp",
+        "/assets/images/events/duesseldorf-ice-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-ice-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_2026.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_Katschhof_I.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-real-20261206.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_-_Innenansicht.jpg",
+      "author": "Hermann.Kl2019",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-cathedral-interior-real-20261206.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-768w.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Charlemagne.png",
+      "author": "Florian B. Gutsch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-768w.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Striezelmarkt 2009 00950",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Striezelmarkt_2009_00950.jpg",
+      "author": "LH DD/Dittrich (Sylvio Dittrich), © LHD/Dittrich",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP/JPEG変換。OG画像のみ横長トリミング。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-768w.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-480w.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Neumarkt_Dresden_2025-12-04_13.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-neumarkt-real-20261206.webp",
+        "/assets/images/events/dresden-neumarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-neumarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Stallhof_Dresden_2025-12-04_01.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-stallhof-real-20261206.webp",
+        "/assets/images/events/dresden-stallhof-real-20261206-768w.webp",
+        "/assets/images/events/dresden-stallhof-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20261204.Augustusmarkt_auf_der_Hauptstra%C3%9Fe_(Dresden).-014.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/dresden-augustusmarkt-real-20261206.webp",
+        "/assets/images/events/dresden-augustusmarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-augustusmarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251201.Dresdner_Winterlichter_(Weihnachtsmarkt).-011.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/dresden-winterlichter-real-20261206.webp",
+        "/assets/images/events/dresden-winterlichter-real-20261206-768w.webp",
+        "/assets/images/events/dresden-winterlichter-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231204.Dresdner_Winterlichter.-011.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206.webp",
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206-768w.webp",
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206-480w.webp"
       ]
     }
   ]

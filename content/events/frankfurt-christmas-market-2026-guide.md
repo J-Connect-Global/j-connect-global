@@ -24,7 +24,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-11-30"
+updated_at: "2026-12-05"
 last_verified: "2026-11-01"
 canonical_url: "/germany/ja/events/frankfurt-christmas-market-2026-guide/"
 official_url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
@@ -39,6 +39,25 @@ image_credit: "J-Connect編集部（AI生成画像）"
 ヘッセン州フランクフルトのクリスマスマーケットは、1393年までさかのぼる記録を持つ、ドイツでも指折りの古い冬の市です。2026年は11月23日（月）から12月22日（火）まで、旧市庁舎「レーマー」の前の広場を中心に開かれます。空港や中央駅を使う機会の多い人、週末に少し足を延ばして本場のマーケットを見たい人に向けて、市の歴史と名物、2026年の日程と営業時間を紹介します。
 
 **2026年の開催情報**：11月23日（月）〜12月22日（火）、月〜土曜10:00〜21:00・日曜11:00〜21:00。入場無料です。中心会場はレーマーベルク広場。詳しくは本文の「2026年の開催情報」をご覧ください。時間は当日の公式案内も確認してください。
+
+## 会場マップと番号一覧
+
+レーマーベルク広場とパウルス広場を中心に、北へハウプトヴァッヘ、南へマイン川沿いの会場が広がります。シュトルツェ広場のピンク・クリスマスは、ハウプトヴァッヘの南東、パウルス広場の北西にあります。
+
+![フランクフルトのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/frankfurt-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+
+番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+
+| 番号 | 会場 | 現地名・エリア | 地図 |
+| --- | --- | --- | --- |
+| 1 | レーマーベルク広場 | Römerberg | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.11028,8.6822) |
+| 2 | パウルス広場 | Paulsplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.111111,8.681389) |
+| 3 | ハウプトヴァッヘ | Hauptwache | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.11349,8.67873) |
+| 4 | ロスマルクト広場 | Roßmarkt | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.11228,8.67669) |
+| 5 | シュトルツェ広場 | Rosa Weihnacht · Friedrich-Stoltze-Platz | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.11274,8.67975) |
+| 6 | マイン川沿い | Mainkai / Fahrtor | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.10934,8.68191) |
+
+会場の位置・2026年の区分は[公式会場案内](https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
 ## 金融の街に残る、600年以上の市の記憶
 

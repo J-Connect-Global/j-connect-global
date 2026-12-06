@@ -5074,5 +5074,1092 @@
         ]
       }
     ]
+  },
+  "christmas-market-phrases--会話例1-グリューワインを2種類頼む": {
+    "thumbnail": "/assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "店員",
+        "Für beide Tassen kommt noch Pfand dazu.",
+        "両方のカップに追加でデポジットがかかります。"
+      ],
+      [
+        "客",
+        "Wie hoch ist das Pfand pro Tasse?",
+        "カップ1個あたりのデポジットはいくらですか？"
+      ],
+      [
+        "店員",
+        "Drei Euro pro Tasse.",
+        "カップ1個につき3ユーロです。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "白ワインとスパイスを確認する",
+        "turns": [
+          [
+            "店員",
+            "Guten Abend! Was darf es sein?",
+            "こんばんは！何にしますか？"
+          ],
+          [
+            "客",
+            "Haben Sie weißen Glühwein?",
+            "白のグリューワインはありますか？"
+          ],
+          [
+            "店員",
+            "Ja, mit Zimt und Orange.",
+            "はい、シナモンとオレンジ入りです。"
+          ],
+          [
+            "客",
+            "Dann bitte zwei davon, ohne Schuss.",
+            "ではそれを2杯、追加のお酒なしでお願いします。"
+          ],
+          [
+            "店員",
+            "Möchten Sie sonst noch etwas?",
+            "ほかに何かいかがですか？"
+          ],
+          [
+            "客",
+            "Nein, danke. Das reicht.",
+            "いいえ、結構です。それで十分です。"
+          ],
+          [
+            "店員",
+            "Für beide Tassen kommt noch Pfand dazu.",
+            "両方のカップに追加でデポジットがかかります。"
+          ],
+          [
+            "客",
+            "Wie hoch ist das Pfand pro Tasse?",
+            "カップ1個あたりのデポジットはいくらですか？"
+          ],
+          [
+            "店員",
+            "Drei Euro pro Tasse.",
+            "カップ1個につき3ユーロです。"
+          ]
+        ]
+      },
+      {
+        "title": "赤とロゼの違いを聞く",
+        "turns": [
+          [
+            "店員",
+            "Hallo! Wir haben roten und Rosé-Glühwein.",
+            "こんにちは！赤とロゼのグリューワインがあります。"
+          ],
+          [
+            "客",
+            "Welcher ist weniger süß?",
+            "どちらが甘さ控えめですか？"
+          ],
+          [
+            "店員",
+            "Der Rosé ist bei uns etwas weniger süß.",
+            "当店ではロゼが少し甘さ控えめです。"
+          ],
+          [
+            "客",
+            "Dann nehme ich einen Rosé und einen roten.",
+            "ではロゼと赤を1杯ずつお願いします。"
+          ],
+          [
+            "店員",
+            "Mit Schuss oder ohne?",
+            "追加のお酒はありですか、なしですか？"
+          ],
+          [
+            "客",
+            "Beide ohne, bitte.",
+            "両方ともなしでお願いします。"
+          ],
+          [
+            "店員",
+            "Für beide Tassen kommt noch Pfand dazu.",
+            "両方のカップに追加でデポジットがかかります。"
+          ],
+          [
+            "客",
+            "Wie hoch ist das Pfand pro Tasse?",
+            "カップ1個あたりのデポジットはいくらですか？"
+          ],
+          [
+            "店員",
+            "Drei Euro pro Tasse.",
+            "カップ1個につき3ユーロです。"
+          ]
+        ]
+      }
+    ]
+  },
+  "christmas-market-phrases--会話例2-アルコールなしの飲み物を確認する": {
+    "thumbnail": "/assets/images/events/cologne-food-kinderpunsch-ai-20261205.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "客",
+        "Ist die Tasse sehr heiß?",
+        "カップはとても熱いですか？"
+      ],
+      [
+        "店員",
+        "Ja, bitte seien Sie vorsichtig.",
+        "はい、お気をつけください。"
+      ],
+      [
+        "客",
+        "Vielen Dank für den Hinweis.",
+        "教えてくださりありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "ホットチョコレートを選ぶ",
+        "turns": [
+          [
+            "客",
+            "Haben Sie heiße Schokolade ohne Alkohol?",
+            "アルコールなしのホットチョコレートはありますか？"
+          ],
+          [
+            "店員",
+            "Ja, die normale Schokolade ist ohne Alkohol.",
+            "はい、普通のホットチョコレートはアルコールなしです。"
+          ],
+          [
+            "客",
+            "Kann ich sie ohne Sahne bekommen?",
+            "クリームなしにしてもらえますか？"
+          ],
+          [
+            "店員",
+            "Natürlich. Möchten Sie Zimt dazu?",
+            "もちろんです。シナモンはお付けしますか？"
+          ],
+          [
+            "客",
+            "Nein, danke. Nur die Schokolade.",
+            "いいえ、結構です。チョコレートだけでお願いします。"
+          ],
+          [
+            "店員",
+            "Sehr gerne.",
+            "かしこまりました。"
+          ],
+          [
+            "客",
+            "Ist die Tasse sehr heiß?",
+            "カップはとても熱いですか？"
+          ],
+          [
+            "店員",
+            "Ja, bitte seien Sie vorsichtig.",
+            "はい、お気をつけください。"
+          ],
+          [
+            "客",
+            "Vielen Dank für den Hinweis.",
+            "教えてくださりありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "プンシュの原材料を確認する",
+        "turns": [
+          [
+            "客",
+            "Ist dieser Apfelpunsch komplett alkoholfrei?",
+            "このりんごのプンシュは完全にアルコールなしですか？"
+          ],
+          [
+            "店員",
+            "Ja, wir verwenden Apfelsaft und Gewürze.",
+            "はい、りんごジュースと香辛料を使っています。"
+          ],
+          [
+            "客",
+            "Ist auch kein Rum darin?",
+            "ラム酒も入っていませんか？"
+          ],
+          [
+            "店員",
+            "Nein, es ist kein Rum darin.",
+            "いいえ、ラム酒は入っていません。"
+          ],
+          [
+            "客",
+            "Gut, dann einen Apfelpunsch, bitte.",
+            "分かりました。それではりんごのプンシュを1杯お願いします。"
+          ],
+          [
+            "店員",
+            "Gerne, einen Moment bitte.",
+            "かしこまりました。少々お待ちください。"
+          ],
+          [
+            "客",
+            "Ist die Tasse sehr heiß?",
+            "カップはとても熱いですか？"
+          ],
+          [
+            "店員",
+            "Ja, bitte seien Sie vorsichtig.",
+            "はい、お気をつけください。"
+          ],
+          [
+            "客",
+            "Vielen Dank für den Hinweis.",
+            "教えてくださりありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "christmas-market-phrases--会話例3-料金とpfandを確認する": {
+    "thumbnail": "/assets/img/events/christmas-markets-duesseldorf-photo-20261202.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "客",
+        "Kann ich mit Karte bezahlen?",
+        "カードで払えますか？"
+      ],
+      [
+        "店員",
+        "Ja, das ist hier möglich.",
+        "はい、ここでは可能です。"
+      ],
+      [
+        "客",
+        "Gut, vielen Dank.",
+        "分かりました。ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "値札のinklusiveとzuzüglichを読む",
+        "turns": [
+          [
+            "客",
+            "Hier steht sechs Euro inklusive Pfand. Stimmt das?",
+            "ここにはデポジット込み6ユーロとあります。合っていますか？"
+          ],
+          [
+            "店員",
+            "Ja, vier Euro für den Punsch und zwei Euro Pfand.",
+            "はい、プンシュ4ユーロとデポジット2ユーロです。"
+          ],
+          [
+            "客",
+            "Wie viel bekomme ich bei der Rückgabe zurück?",
+            "返却時にはいくら戻りますか？"
+          ],
+          [
+            "店員",
+            "Zwei Euro pro Tasse.",
+            "カップ1個につき2ユーロです。"
+          ],
+          [
+            "客",
+            "Dann bitte einen Punsch.",
+            "ではプンシュを1杯お願いします。"
+          ],
+          [
+            "店員",
+            "Gerne, das macht sechs Euro.",
+            "かしこまりました。6ユーロです。"
+          ],
+          [
+            "客",
+            "Kann ich mit Karte bezahlen?",
+            "カードで払えますか？"
+          ],
+          [
+            "店員",
+            "Ja, das ist hier möglich.",
+            "はい、ここでは可能です。"
+          ],
+          [
+            "客",
+            "Gut, vielen Dank.",
+            "分かりました。ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "2杯分の合計を確認する",
+        "turns": [
+          [
+            "客",
+            "Wir hätten gern zwei Glühwein. Was kostet das zusammen?",
+            "グリューワインを2杯お願いします。合計いくらですか？"
+          ],
+          [
+            "店員",
+            "Je fünf Euro, plus drei Euro Pfand pro Tasse.",
+            "1杯5ユーロ、さらにカップ1個につき3ユーロのデポジットです。"
+          ],
+          [
+            "客",
+            "Also sechzehn Euro für beide?",
+            "つまり2杯で16ユーロですか？"
+          ],
+          [
+            "店員",
+            "Genau, davon sind sechs Euro Pfand.",
+            "そのとおりです。そのうち6ユーロがデポジットです。"
+          ],
+          [
+            "客",
+            "Bekommen wir das Pfand bei diesem Stand zurück?",
+            "この屋台でデポジットを返してもらえますか？"
+          ],
+          [
+            "店員",
+            "Ja, geben Sie uns einfach beide Tassen zurück.",
+            "はい、両方のカップをお返しください。"
+          ],
+          [
+            "客",
+            "Kann ich mit Karte bezahlen?",
+            "カードで払えますか？"
+          ],
+          [
+            "店員",
+            "Ja, das ist hier möglich.",
+            "はい、ここでは可能です。"
+          ],
+          [
+            "客",
+            "Gut, vielen Dank.",
+            "分かりました。ありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "christmas-market-phrases--会話例4-カップを返却して記念品の扱いを聞く": {
+    "thumbnail": "/assets/images/events/winter-red-mug-example-editorial-photo.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "店員",
+        "Sehr gerne. Haben Sie noch eine Frage?",
+        "どういたしまして。ほかに質問はありますか？"
+      ],
+      [
+        "客",
+        "Kann ich auch eine unbenutzte Tasse kaufen?",
+        "未使用のカップを買うこともできますか？"
+      ],
+      [
+        "店員",
+        "Ja, fragen Sie bitte vorne an der Kasse.",
+        "はい、前方のレジでお尋ねください。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "トークンをなくしたとき",
+        "turns": [
+          [
+            "客",
+            "Ich habe meine Pfandmarke leider verloren.",
+            "返却用トークンをなくしてしまいました。"
+          ],
+          [
+            "店員",
+            "Haben Sie die Tasse noch?",
+            "カップはまだお持ちですか？"
+          ],
+          [
+            "客",
+            "Ja. Kann ich sie trotzdem zurückgeben?",
+            "はい。それでも返却できますか？"
+          ],
+          [
+            "店員",
+            "Ohne Marke können wir das Pfand hier leider nicht erstatten.",
+            "当店では残念ながらトークンなしでは返金できません。"
+          ],
+          [
+            "客",
+            "Verstehe. Danke für die Auskunft.",
+            "分かりました。教えてくださりありがとうございます。"
+          ],
+          [
+            "店員",
+            "Sehr gerne. Haben Sie noch eine Frage?",
+            "どういたしまして。ほかに質問はありますか？"
+          ],
+          [
+            "客",
+            "Kann ich auch eine unbenutzte Tasse kaufen?",
+            "未使用のカップを買うこともできますか？"
+          ],
+          [
+            "店員",
+            "Ja, fragen Sie bitte vorne an der Kasse.",
+            "はい、前方のレジでお尋ねください。"
+          ]
+        ]
+      },
+      {
+        "title": "別の屋台で返却できるか確認する",
+        "turns": [
+          [
+            "客",
+            "Kann ich diese Tasse bei Ihnen zurückgeben?",
+            "このカップをこちらで返却できますか？"
+          ],
+          [
+            "店員",
+            "Von welchem Stand ist sie?",
+            "どの屋台のカップですか？"
+          ],
+          [
+            "客",
+            "Von dem Stand neben der Bühne.",
+            "ステージの横の屋台です。"
+          ],
+          [
+            "店員",
+            "Dann gehen Sie bitte dorthin zurück.",
+            "それならそちらにお戻りください。"
+          ],
+          [
+            "客",
+            "Alles klar, vielen Dank für Ihre Hilfe.",
+            "分かりました。助かりました、ありがとうございます。"
+          ],
+          [
+            "店員",
+            "Sehr gerne. Haben Sie noch eine Frage?",
+            "どういたしまして。ほかに質問はありますか？"
+          ],
+          [
+            "客",
+            "Kann ich auch eine unbenutzte Tasse kaufen?",
+            "未使用のカップを買うこともできますか？"
+          ],
+          [
+            "店員",
+            "Ja, fragen Sie bitte vorne an der Kasse.",
+            "はい、前方のレジでお尋ねください。"
+          ]
+        ]
+      }
+    ]
+  },
+  "christmas-market-phrases--会話例5-料理の量とトッピングを指定する": {
+    "thumbnail": "/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "客",
+        "Bekomme ich bitte noch eine Serviette?",
+        "ナプキンもいただけますか？"
+      ],
+      [
+        "店員",
+        "Natürlich, hier bitte.",
+        "もちろんです。どうぞ。"
+      ],
+      [
+        "客",
+        "Vielen Dank und einen schönen Abend!",
+        "ありがとうございます。よい夜を！"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "ブラートヴルストのトッピングを選ぶ",
+        "turns": [
+          [
+            "客",
+            "Eine Bratwurst im Brötchen, bitte.",
+            "パンにはさんだソーセージを1つお願いします。"
+          ],
+          [
+            "店員",
+            "Mit Senf oder Ketchup?",
+            "マスタードですか、ケチャップですか？"
+          ],
+          [
+            "客",
+            "Mit Senf, bitte. Ist die Wurst scharf?",
+            "マスタードでお願いします。ソーセージは辛いですか？"
+          ],
+          [
+            "店員",
+            "Nein, sie ist mild.",
+            "いいえ、辛くありません。"
+          ],
+          [
+            "客",
+            "Gut. Kann ich gleich bezahlen?",
+            "分かりました。今払えますか？"
+          ],
+          [
+            "店員",
+            "Ja, gerne.",
+            "はい、どうぞ。"
+          ],
+          [
+            "客",
+            "Bekomme ich bitte noch eine Serviette?",
+            "ナプキンもいただけますか？"
+          ],
+          [
+            "店員",
+            "Natürlich, hier bitte.",
+            "もちろんです。どうぞ。"
+          ],
+          [
+            "客",
+            "Vielen Dank und einen schönen Abend!",
+            "ありがとうございます。よい夜を！"
+          ]
+        ]
+      },
+      {
+        "title": "揚げパンを二人で分ける",
+        "turns": [
+          [
+            "客",
+            "Wir möchten einen Lángos teilen. Was empfehlen Sie?",
+            "ラーンゴシュを2人で分けたいです。何がおすすめですか？"
+          ],
+          [
+            "店員",
+            "Den mit Käse und Knoblauch.",
+            "チーズとにんにく付きのものです。"
+          ],
+          [
+            "客",
+            "Bitte ohne Knoblauch. Können Sie ihn halbieren?",
+            "にんにくなしでお願いします。半分に切ってもらえますか？"
+          ],
+          [
+            "店員",
+            "Ja, kein Problem.",
+            "はい、大丈夫です。"
+          ],
+          [
+            "客",
+            "Wie lange müssen wir warten?",
+            "どのくらい待ちますか？"
+          ],
+          [
+            "店員",
+            "Etwa drei Minuten.",
+            "3分ほどです。"
+          ],
+          [
+            "客",
+            "Bekomme ich bitte noch eine Serviette?",
+            "ナプキンもいただけますか？"
+          ],
+          [
+            "店員",
+            "Natürlich, hier bitte.",
+            "もちろんです。どうぞ。"
+          ],
+          [
+            "客",
+            "Vielen Dank und einen schönen Abend!",
+            "ありがとうございます。よい夜を！"
+          ]
+        ]
+      }
+    ]
+  },
+  "christmas-market-phrases--会話例6-アレルゲンと共用器具について質問する": {
+    "thumbnail": "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "店員",
+        "Sie können gerne unsere Zutatenliste ansehen.",
+        "よろしければ原材料一覧をご覧ください。"
+      ],
+      [
+        "客",
+        "Danke, ich prüfe sie lieber selbst.",
+        "ありがとうございます。自分でも確認します。"
+      ],
+      [
+        "店員",
+        "Natürlich, nehmen Sie sich Zeit.",
+        "もちろんです。ゆっくりどうぞ。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "乳製品と共用器具を確認する",
+        "turns": [
+          [
+            "客",
+            "Ich bin allergisch gegen Milch. Enthält die Soße Milch?",
+            "牛乳アレルギーがあります。ソースに牛乳は入っていますか？"
+          ],
+          [
+            "店員",
+            "Ja, sie enthält Sahne.",
+            "はい、クリームが入っています。"
+          ],
+          [
+            "客",
+            "Wird das Gericht ohne Soße mit denselben Geräten zubereitet?",
+            "ソースなしの料理も同じ器具で調理しますか？"
+          ],
+          [
+            "店員",
+            "Ja, leider können wir Kreuzkontakt nicht ausschließen.",
+            "はい、残念ながら交差接触を否定できません。"
+          ],
+          [
+            "客",
+            "Dann bestelle ich lieber nichts.",
+            "それなら注文はやめておきます。"
+          ],
+          [
+            "店員",
+            "Sie können gerne unsere Zutatenliste ansehen.",
+            "よろしければ原材料一覧をご覧ください。"
+          ],
+          [
+            "客",
+            "Danke, ich prüfe sie lieber selbst.",
+            "ありがとうございます。自分でも確認します。"
+          ],
+          [
+            "店員",
+            "Natürlich, nehmen Sie sich Zeit.",
+            "もちろんです。ゆっくりどうぞ。"
+          ]
+        ]
+      },
+      {
+        "title": "グルテンと共用の揚げ油を確認する",
+        "turns": [
+          [
+            "客",
+            "Ist dieses Gericht glutenfrei?",
+            "この料理はグルテンフリーですか？"
+          ],
+          [
+            "店員",
+            "Die Zutaten sind glutenfrei, aber wir nutzen dieselbe Fritteuse.",
+            "原材料はグルテンフリーですが、同じフライヤーを使用しています。"
+          ],
+          [
+            "客",
+            "Können Sie eine Kontamination mit Gluten ausschließen?",
+            "グルテンの混入を否定できますか？"
+          ],
+          [
+            "店員",
+            "Nein, das können wir nicht garantieren.",
+            "いいえ、保証できません。"
+          ],
+          [
+            "客",
+            "Danke. Dann verzichte ich darauf.",
+            "ありがとうございます。それならやめておきます。"
+          ],
+          [
+            "店員",
+            "Sie können gerne unsere Zutatenliste ansehen.",
+            "よろしければ原材料一覧をご覧ください。"
+          ],
+          [
+            "客",
+            "Danke, ich prüfe sie lieber selbst.",
+            "ありがとうございます。自分でも確認します。"
+          ],
+          [
+            "店員",
+            "Natürlich, nehmen Sie sich Zeit.",
+            "もちろんです。ゆっくりどうぞ。"
+          ]
+        ]
+      }
+    ]
+  },
+  "christmas-market-phrases--会話例7-手工芸品を選んで贈り物にする": {
+    "thumbnail": "/assets/img/living/christmas-gifts-germany.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "客",
+        "Können Sie es bruchsicher einpacken?",
+        "壊れないように包装していただけますか？"
+      ],
+      [
+        "店員",
+        "Ja, wir haben dafür Papier und einen Karton.",
+        "はい、そのための紙と箱があります。"
+      ],
+      [
+        "客",
+        "Perfekt, vielen Dank.",
+        "完璧です。ありがとうございます。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "木製のくるみ割り人形を選ぶ",
+        "turns": [
+          [
+            "客",
+            "Ich suche einen kleinen Nussknacker. Ist dieser aus Holz?",
+            "小さなくるみ割り人形を探しています。これは木製ですか？"
+          ],
+          [
+            "店員",
+            "Ja, er ist aus Holz.",
+            "はい、木製です。"
+          ],
+          [
+            "客",
+            "Wo wurde er hergestellt?",
+            "どこで作られましたか？"
+          ],
+          [
+            "店員",
+            "In einer Werkstatt im Erzgebirge.",
+            "エルツ山地の工房です。"
+          ],
+          [
+            "客",
+            "Den nehme ich. Bitte als Geschenk.",
+            "これを買います。贈り物用でお願いします。"
+          ],
+          [
+            "店員",
+            "Sehr gern.",
+            "かしこまりました。"
+          ],
+          [
+            "客",
+            "Können Sie es bruchsicher einpacken?",
+            "壊れないように包装していただけますか？"
+          ],
+          [
+            "店員",
+            "Ja, wir haben dafür Papier und einen Karton.",
+            "はい、そのための紙と箱があります。"
+          ],
+          [
+            "客",
+            "Perfekt, vielen Dank.",
+            "完璧です。ありがとうございます。"
+          ]
+        ]
+      },
+      {
+        "title": "手作りの飾りを2つ買う",
+        "turns": [
+          [
+            "客",
+            "Sind diese kleinen Sterne handgemacht?",
+            "この小さな星形飾りは手作りですか？"
+          ],
+          [
+            "店員",
+            "Ja, sie sind aus Glas.",
+            "はい、ガラス製です。"
+          ],
+          [
+            "客",
+            "Haben Sie sie auch in Gold?",
+            "金色のものもありますか？"
+          ],
+          [
+            "店員",
+            "Ja, hier sind zwei goldene.",
+            "はい、こちらに金色が2つあります。"
+          ],
+          [
+            "客",
+            "Ich hätte gern beide.",
+            "両方お願いします。"
+          ],
+          [
+            "店員",
+            "Gerne, ich packe sie einzeln ein.",
+            "かしこまりました。1つずつ包装します。"
+          ],
+          [
+            "客",
+            "Können Sie es bruchsicher einpacken?",
+            "壊れないように包装していただけますか？"
+          ],
+          [
+            "店員",
+            "Ja, wir haben dafür Papier und einen Karton.",
+            "はい、そのための紙と箱があります。"
+          ],
+          [
+            "客",
+            "Perfekt, vielen Dank.",
+            "完璧です。ありがとうございます。"
+          ]
+        ]
+      }
+    ]
+  },
+  "christmas-market-phrases--会話例8-子ども向けの乗り物を確認する": {
+    "thumbnail": "/assets/images/events/duesseldorf-burgplatz-ferris-wheel-editorial-photo.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "客",
+        "Wie lange dauert eine Fahrt ungefähr?",
+        "1回はだいたい何分ですか？"
+      ],
+      [
+        "係員",
+        "Das steht auf dem Schild an der Kasse.",
+        "レジの看板に書いてあります。"
+      ],
+      [
+        "客",
+        "Danke, dann schauen wir dort nach.",
+        "ありがとうございます。ではそこで確認します。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "乗車料金と身長制限を確認する",
+        "turns": [
+          [
+            "客",
+            "Was kostet eine Fahrt mit dem Riesenrad?",
+            "観覧車は1回いくらですか？"
+          ],
+          [
+            "係員",
+            "Die Preise stehen an der Kasse.",
+            "料金はレジに表示されています。"
+          ],
+          [
+            "客",
+            "Gibt es eine Mindestgröße für Kinder?",
+            "子どもの最低身長の制限はありますか？"
+          ],
+          [
+            "係員",
+            "Bitte lesen Sie die Hinweise am Eingang.",
+            "入口の注意事項をお読みください。"
+          ],
+          [
+            "客",
+            "Kann ein Elternteil das Kind begleiten?",
+            "親が子どもに付き添えますか？"
+          ],
+          [
+            "係員",
+            "Ja, bei diesem Riesenrad ist das möglich.",
+            "はい、この観覧車では可能です。"
+          ],
+          [
+            "客",
+            "Wie lange dauert eine Fahrt ungefähr?",
+            "1回はだいたい何分ですか？"
+          ],
+          [
+            "係員",
+            "Das steht auf dem Schild an der Kasse.",
+            "レジの看板に書いてあります。"
+          ],
+          [
+            "客",
+            "Danke, dann schauen wir dort nach.",
+            "ありがとうございます。ではそこで確認します。"
+          ]
+        ]
+      },
+      {
+        "title": "ベビーカーと待機場所を尋ねる",
+        "turns": [
+          [
+            "客",
+            "Können wir den Kinderwagen hier abstellen?",
+            "ここにベビーカーを置けますか？"
+          ],
+          [
+            "係員",
+            "Bitte fragen Sie zuerst an der Kasse.",
+            "まずレジでお尋ねください。"
+          ],
+          [
+            "客",
+            "Wo beginnt die Warteschlange?",
+            "待ち列はどこから始まりますか？"
+          ],
+          [
+            "係員",
+            "Dort rechts neben dem Eingang.",
+            "あちらの入口の右側です。"
+          ],
+          [
+            "客",
+            "Können wir dort zusammen warten?",
+            "そこで一緒に待てますか？"
+          ],
+          [
+            "係員",
+            "Ja, bitte halten Sie den Durchgang frei.",
+            "はい、通路をふさがないようにしてください。"
+          ],
+          [
+            "客",
+            "Wie lange dauert eine Fahrt ungefähr?",
+            "1回はだいたい何分ですか？"
+          ],
+          [
+            "係員",
+            "Das steht auf dem Schild an der Kasse.",
+            "レジの看板に書いてあります。"
+          ],
+          [
+            "客",
+            "Danke, dann schauen wir dort nach.",
+            "ありがとうございます。ではそこで確認します。"
+          ]
+        ]
+      }
+    ]
+  },
+  "christmas-market-phrases--会話例9-友人と待ち合わせて市場を歩く": {
+    "thumbnail": "/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp",
+    "insertAt": 6,
+    "extension": [
+      [
+        "自分",
+        "Ach, und falls es regnet?",
+        "そうだ、雨が降ったら？"
+      ],
+      [
+        "友人",
+        "Dann schreiben wir uns kurz vorher.",
+        "その場合は直前に連絡し合おう。"
+      ],
+      [
+        "自分",
+        "Gute Idee. Bis dann!",
+        "いい考えだね。またね！"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "仕事帰りの待ち合わせを決める",
+        "turns": [
+          [
+            "自分",
+            "Wollen wir nach der Arbeit auf den Weihnachtsmarkt?",
+            "仕事の後にクリスマスマーケットに行かない？"
+          ],
+          [
+            "友人",
+            "Gerne. Wann bist du fertig?",
+            "いいね。何時に仕事が終わる？"
+          ],
+          [
+            "自分",
+            "Gegen sechs. Treffen wir uns am Eingang?",
+            "6時頃。入口で待ち合わせようか？"
+          ],
+          [
+            "友人",
+            "Ja, ich schicke dir meinen Standort.",
+            "うん、現在地を送るね。"
+          ],
+          [
+            "自分",
+            "Super, dann essen wir dort etwas.",
+            "いいね、そこで何か食べよう。"
+          ],
+          [
+            "友人",
+            "Klingt gut, bis später!",
+            "いいね。また後で！"
+          ],
+          [
+            "自分",
+            "Ach, und falls es regnet?",
+            "そうだ、雨が降ったら？"
+          ],
+          [
+            "友人",
+            "Dann schreiben wir uns kurz vorher.",
+            "その場合は直前に連絡し合おう。"
+          ],
+          [
+            "自分",
+            "Gute Idee. Bis dann!",
+            "いい考えだね。またね！"
+          ]
+        ]
+      },
+      {
+        "title": "混雑を避けて別の会場にする",
+        "turns": [
+          [
+            "自分",
+            "Hier ist es ziemlich voll. Wollen wir woanders hin?",
+            "ここはかなり混んでいるね。別の場所に行かない？"
+          ],
+          [
+            "友人",
+            "Ja, der kleinere Markt ist bestimmt gemütlicher.",
+            "うん、小さいマーケットの方がきっと居心地がいいよ。"
+          ],
+          [
+            "自分",
+            "Wie kommen wir dorthin?",
+            "そこへどうやって行く？"
+          ],
+          [
+            "友人",
+            "Zu Fuß, das ist nicht weit.",
+            "歩いて行こう、遠くないよ。"
+          ],
+          [
+            "自分",
+            "Gut, dort trinken wir einen Kinderpunsch.",
+            "いいね、そこでキンダープンシュを飲もう。"
+          ],
+          [
+            "友人",
+            "Sehr gerne. Gehen wir!",
+            "ぜひ。行こう！"
+          ],
+          [
+            "自分",
+            "Ach, und falls es regnet?",
+            "そうだ、雨が降ったら？"
+          ],
+          [
+            "友人",
+            "Dann schreiben wir uns kurz vorher.",
+            "その場合は直前に連絡し合おう。"
+          ],
+          [
+            "自分",
+            "Gute Idee. Bis dann!",
+            "いい考えだね。またね！"
+          ]
+        ]
+      }
+    ]
   }
 }

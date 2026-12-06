@@ -1,0 +1,364 @@
+{
+  "city": "dresden",
+  "language": "ja",
+  "projection": "EPSG:3857",
+  "north_up": true,
+  "geographic_bounds": {
+    "west": 13.7122124,
+    "south": 51.0421004,
+    "east": 13.7646254,
+    "north": 51.062036
+  },
+  "source_geographic_bounds": {
+    "west": 13.7122124,
+    "south": 51.0421004,
+    "east": 13.7646254,
+    "north": 51.062036
+  },
+  "uniform_scale_px_per_mercator_m": 0.2365205372874902,
+  "geography_source": {
+    "name": "OpenStreetMap",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "method": "Overpass out geom",
+    "urls": [
+      "https://lz4.overpass-api.de/api/interpreter",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=13.7397,51.0573,13.7438,51.06",
+      "https://api.openstreetmap.org/api/0.6/map?bbox=13.7358,51.0487,13.7396,51.0512",
+      "https://api.openstreetmap.org/api/0.6/relation/5801/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/6168/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/3162398/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/3162565/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/10141024/full.json",
+      "https://api.openstreetmap.org/api/0.6/relation/10141042/full.json"
+    ],
+    "query": "[out:json][timeout:85][maxsize:268435456];(way[\"highway\"](51.0421004,13.7122124,51.062036,13.7646254);way[\"building\"](51.0421004,13.7122124,51.062036,13.7646254);relation[\"building\"](51.0421004,13.7122124,51.062036,13.7646254);way[\"natural\"=\"water\"](51.0421004,13.7122124,51.062036,13.7646254);relation[\"natural\"=\"water\"](51.0421004,13.7122124,51.062036,13.7646254);way[\"waterway\"~\"^(river|canal|stream)$\"](51.0421004,13.7122124,51.062036,13.7646254);way[\"leisure\"=\"park\"](51.0421004,13.7122124,51.062036,13.7646254);relation[\"leisure\"=\"park\"](51.0421004,13.7122124,51.062036,13.7646254);way[\"natural\"=\"wood\"](51.0421004,13.7122124,51.062036,13.7646254);way[\"landuse\"~\"^(grass|forest|recreation_ground)$\"](51.0421004,13.7122124,51.062036,13.7646254);way[\"railway\"~\"^(rail|tram)$\"](51.0421004,13.7122124,51.062036,13.7646254);node[\"place\"=\"square\"](51.0421004,13.7122124,51.062036,13.7646254);node[\"historic\"](51.0421004,13.7122124,51.062036,13.7646254););out geom;",
+    "retrieved_at": "2026-12-05T21:58:26.404636+00:00",
+    "element_count": 12384,
+    "derived_feature_count": 12152,
+    "derived_sha256": "310e42318f4358e3ce1e8176a5346086d726599dba6aa8ac2494c769f9a09bd4"
+  },
+  "viewport": {
+    "x": 30,
+    "y": 155,
+    "width": 1380,
+    "height": 835
+  },
+  "canvas": {
+    "width": 1440,
+    "height": 1100
+  },
+  "rendering": {},
+  "legend_text": "主要会場の位置関係",
+  "revision_date": "2026-12-06",
+  "pins": [
+    {
+      "number": 1,
+      "id": "dresden-1",
+      "lat": 51.049904,
+      "lon": 13.738056,
+      "x": 710.4450804190392,
+      "y": 663.1898231494429,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 2,
+      "id": "dresden-2",
+      "lat": 51.05128,
+      "lon": 13.74076,
+      "x": 781.6396313891313,
+      "y": 605.558222057402,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 3,
+      "id": "dresden-3",
+      "lat": 51.05261,
+      "lon": 13.73893,
+      "x": 733.4569286245509,
+      "y": 549.8516313682577,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 4,
+      "id": "dresden-4",
+      "lat": 51.05811,
+      "lon": 13.74131,
+      "x": 796.1207715643629,
+      "y": 319.4690415758895,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    },
+    {
+      "number": 5,
+      "id": "dresden-5",
+      "lat": 51.0458531,
+      "lon": 13.7364725,
+      "x": 668.7525613874003,
+      "y": 832.8454742997499,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
+    }
+  ],
+  "secondary_pins": [],
+  "text_measurement_method": "Skia font metrics / @napi-rs/canvas",
+  "labels": [
+    {
+      "number": 1,
+      "x": 720.4450804190392,
+      "y": 735.6898231494429,
+      "w": 319.3599853515625,
+      "h": 75,
+      "cost": 36.39887521927405,
+      "title_text": "シュトリーツェルマルクト",
+      "place_text": "Striezelmarkt · Altmarkt",
+      "title_lines": [
+        "シュトリーツェルマルクト"
+      ],
+      "place_lines": [
+        "Striezelmarkt · Altmarkt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "シュトリーツェルマルクト",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 261.3599853515625,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 261.3599853515625,
+          "baseline_y": 763.6898231494429
+        },
+        {
+          "kind": "place",
+          "text": "Striezelmarkt · Altmarkt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 166.22000122070312,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 261.3599853515625,
+          "baseline_y": 791.6898231494429
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 816.5140544928621,
+      "y": 628.1103916706356,
+      "w": 245.02000427246094,
+      "h": 75,
+      "cost": 30.321383550576538,
+      "title_text": "ノイマルクトの市",
+      "place_text": "Advent auf dem Neumarkt",
+      "title_lines": [
+        "ノイマルクトの市"
+      ],
+      "place_lines": [
+        "Advent auf dem Neumarkt"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "ノイマルクトの市",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 173.5800018310547,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 187.02000427246094,
+          "baseline_y": 656.1103916706356
+        },
+        {
+          "kind": "place",
+          "text": "Advent auf dem Neumarkt",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 187.02000427246094,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 187.02000427246094,
+          "baseline_y": 684.1103916706356
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "x": 422.37499273023775,
+      "y": 558.3135721453833,
+      "w": 255.1199951171875,
+      "h": 75,
+      "cost": 34.05417419283848,
+      "title_text": "中世のクリスマス市",
+      "place_text": "Adventsspektakel · Stallhof",
+      "title_lines": [
+        "中世のクリスマス市"
+      ],
+      "place_lines": [
+        "Adventsspektakel · Stallhof"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "中世のクリスマス市",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 197.1199951171875,
+          "ascent": 19,
+          "descent": 3,
+          "max_width": 197.1199951171875,
+          "baseline_y": 586.3135721453833
+        },
+        {
+          "kind": "place",
+          "text": "Adventsspektakel · Stallhof",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 188.94000244140625,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 197.1199951171875,
+          "baseline_y": 614.3135721453833
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "x": 678.7525613874003,
+      "y": 869,
+      "w": 278.07000732421875,
+      "h": 93,
+      "cost": 30.675719634650193,
+      "title_text": "冬のイルミネーション",
+      "place_text": "Dresdner Winterlichter · Prager Straße",
+      "title_lines": [
+        "冬のイルミネーション"
+      ],
+      "place_lines": [
+        "Dresdner Winterlichter · Prager",
+        "Straße"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "冬のイルミネーション",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 219.1199951171875,
+          "ascent": 19,
+          "descent": 4,
+          "max_width": 220.07000732421875,
+          "baseline_y": 897
+        },
+        {
+          "kind": "place",
+          "text": "Dresdner Winterlichter · Prager",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 220.07000732421875,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 220.07000732421875,
+          "baseline_y": 925
+        },
+        {
+          "kind": "place",
+          "text": "Straße",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 45.88999938964844,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 220.07000732421875,
+          "baseline_y": 943
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "x": 830.9951946680937,
+      "y": 221.91687196265588,
+      "w": 266.55999755859375,
+      "h": 75,
+      "cost": 32.140043476011776,
+      "title_text": "アウグストゥスの市",
+      "place_text": "Augustusmarkt · Hauptstraße",
+      "title_lines": [
+        "アウグストゥスの市"
+      ],
+      "place_lines": [
+        "Augustusmarkt · Hauptstraße"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "アウグストゥスの市",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 197.22999572753906,
+          "ascent": 19,
+          "descent": 3,
+          "max_width": 208.55999755859375,
+          "baseline_y": 249.91687196265588
+        },
+        {
+          "kind": "place",
+          "text": "Augustusmarkt · Hauptstraße",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 208.55999755859375,
+          "ascent": 11,
+          "descent": 4,
+          "max_width": 208.55999755859375,
+          "baseline_y": 277.9168719626559
+        }
+      ]
+    }
+  ],
+  "labels_outside_field": [],
+  "text_overflows": [],
+  "overlaps": [],
+  "asset": {
+    "path": "assets/images/events/christmas-maps-2026/dresden-christmas-map-2026-ja.webp",
+    "sha256": "a9a587c33b41cc36da840c3d697d6e342adb83d75780898531d76d233e92e60b",
+    "bytes": 446256,
+    "width": 1440,
+    "height": 1100
+  }
+}

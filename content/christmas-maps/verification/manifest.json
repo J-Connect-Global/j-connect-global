@@ -1,0 +1,222 @@
+[
+  {
+    "city": "duesseldorf",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/duesseldorf-christmas-map-2026-ja.webp",
+    "bytes": 334168,
+    "width": 1440,
+    "height": 1100,
+    "pins": 7,
+    "quality": 88
+  },
+  {
+    "city": "duesseldorf",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/duesseldorf-christmas-map-2026-en.webp",
+    "bytes": 342114,
+    "width": 1440,
+    "height": 1100,
+    "pins": 7,
+    "quality": 88
+  },
+  {
+    "city": "aachen",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/aachen-christmas-map-2026-ja.webp",
+    "bytes": 329180,
+    "width": 1440,
+    "height": 1100,
+    "pins": 3,
+    "quality": 88
+  },
+  {
+    "city": "aachen",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/aachen-christmas-map-2026-en.webp",
+    "bytes": 331848,
+    "width": 1440,
+    "height": 1100,
+    "pins": 3,
+    "quality": 88
+  },
+  {
+    "city": "neuss",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/neuss-christmas-map-2026-ja.webp",
+    "bytes": 431508,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "neuss",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/neuss-christmas-map-2026-en.webp",
+    "bytes": 432128,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "frankfurt",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/frankfurt-christmas-map-2026-ja.webp",
+    "bytes": 348604,
+    "width": 1440,
+    "height": 1100,
+    "pins": 6,
+    "quality": 88
+  },
+  {
+    "city": "frankfurt",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/frankfurt-christmas-map-2026-en.webp",
+    "bytes": 350186,
+    "width": 1440,
+    "height": 1100,
+    "pins": 6,
+    "quality": 88
+  },
+  {
+    "city": "stuttgart",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/stuttgart-christmas-map-2026-ja.webp",
+    "bytes": 347882,
+    "width": 1440,
+    "height": 1100,
+    "pins": 4,
+    "quality": 88
+  },
+  {
+    "city": "stuttgart",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/stuttgart-christmas-map-2026-en.webp",
+    "bytes": 348904,
+    "width": 1440,
+    "height": 1100,
+    "pins": 4,
+    "quality": 88
+  },
+  {
+    "city": "nuremberg",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-ja.webp",
+    "bytes": 299384,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "nuremberg",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-en.webp",
+    "bytes": 302468,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "dresden",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/dresden-christmas-map-2026-ja.webp",
+    "bytes": 446256,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "dresden",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/dresden-christmas-map-2026-en.webp",
+    "bytes": 447570,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "munich",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/munich-christmas-map-2026-ja.webp",
+    "bytes": 559470,
+    "width": 1440,
+    "height": 1100,
+    "pins": 7,
+    "quality": 88
+  },
+  {
+    "city": "munich",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/munich-christmas-map-2026-en.webp",
+    "bytes": 552058,
+    "width": 1440,
+    "height": 1100,
+    "pins": 7,
+    "quality": 88
+  },
+  {
+    "city": "berlin",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/berlin-christmas-map-2026-ja.webp",
+    "bytes": 289668,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "berlin",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/berlin-christmas-map-2026-en.webp",
+    "bytes": 289902,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "hamburg",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/hamburg-christmas-map-2026-ja.webp",
+    "bytes": 425214,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "hamburg",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/hamburg-christmas-map-2026-en.webp",
+    "bytes": 428738,
+    "width": 1440,
+    "height": 1100,
+    "pins": 5,
+    "quality": 88
+  },
+  {
+    "city": "cologne",
+    "language": "ja",
+    "path": "assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-ja.webp",
+    "bytes": 440286,
+    "width": 1440,
+    "height": 1100,
+    "pins": 8,
+    "quality": 88
+  },
+  {
+    "city": "cologne",
+    "language": "en",
+    "path": "assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-en.webp",
+    "bytes": 440680,
+    "width": 1440,
+    "height": 1100,
+    "pins": 8,
+    "quality": 88
+  }
+]

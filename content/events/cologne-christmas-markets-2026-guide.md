@@ -3,8 +3,8 @@ slug: "cologne-christmas-markets-2026-guide"
 id: "E021"
 content_type: "event"
 category: "季節行事"
-title: "ケルンのクリスマスマーケット2026完全ガイド｜開催日程・営業時間・地図・おすすめの回り方"
-summary: "ケルンのクリスマスマーケット2026を9会場比較。大聖堂前、天使の市場、旧市街、港の営業時間・地図・モデルコース・予算・子連れ情報と、2027年1月までの開催会場を紹介。"
+title: "ケルンのクリスマスマーケット完全ガイド"
+summary: "ケルンのクリスマスマーケット2026を地図①〜⑧の番号順に実写真で紹介。大聖堂前・旧市街・港・天使の市場など8会場とHEAVENUEの営業時間、アクセス、モデルコース、予算、年末年始の開催情報を比較。"
 official_sources:
   - title: "大聖堂前：主催者公式案内"
     url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -18,6 +18,10 @@ official_sources:
     url: "https://nikolausdorf.com/"
   - title: "港マーケット：日程・設備・アクセス"
     url: "https://hafen-weihnachtsmarkt.de/de/besuch"
+  - title: "港マーケット：観覧車・子ども向け体験（2026年12月5日確認）"
+    url: "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
+  - title: "チョコレート博物館：製造見学・試食（2026年12月5日確認）"
+    url: "https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/"
   - title: "シュタットガルテン：主催者公式案内"
     url: "https://www.weihnachtsmarkt-stadtgarten.de/"
   - title: "HEAVENUE：主催者公式案内"
@@ -33,22 +37,22 @@ city: "ケルン"
 location: "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか"
 event_date: "2026-11-13〜2027-01-10"
 next_review: "2026-12-23"
-tags: ["クリスマスマーケット", "ケルン", "2026年11月", "2026年12月", "アドベント", "冬"]
+tags: ["クリスマスマーケット", "ケルン", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-04"
+updated_at: "2026-12-06"
 last_verified: "2026-12-04"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
-image: "/assets/img/events/cologne-christmas-markets-2026-guide-photo-20261202.webp"
-image_alt: "ケルン大聖堂を思わせるゴシック建築と華やかなクリスマスマーケットの夜景"
-image_caption: "AI生成の編集イメージ。ケルン大聖堂を思わせるゴシック建築と華やかなクリスマスマーケットの夜景。"
-image_credit: "J-Connect"
+image: "/assets/img/events/cologne-christmas-markets-real-20261205.webp"
+image_alt: "ケルン大聖堂とロンカリ広場に広がる赤い屋台、光の天幕の夜景"
+image_caption: "ケルン大聖堂前のクリスマスマーケット。"
+image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ---
 
-# ケルンのクリスマスマーケット2026完全ガイド｜開催日程・営業時間・地図・おすすめの回り方
+# ケルンのクリスマスマーケット完全ガイド
 
 2026年のケルンでは11月13日〜12月23日を中心に、各所でクリスマスマーケットが開催されます。大聖堂前は11月16日開幕。初めてなら中央駅から大聖堂前、旧市街、天使の市場への徒歩ルートがおすすめです。クリスマス後も港は2027年1月3日、ホイマルクトは1月10日まで楽しめます（12月24・25日は休業）。
 
@@ -59,15 +63,15 @@ image_credit: "J-Connect"
 :::article-info
 | 会場 | 開催期間 | 通常営業時間・例外 |
 | --- | --- | --- |
-| 大聖堂前（Roncalliplatz） | 11/16〜12/23 | 日〜水11:00–21:00、木・金11:00–22:00、土10:00–22:00。11/22休業 |
-| 天使の市場（Neumarkt） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 |
-| 旧市街（Alter Markt） | 11/23〜12/23 | 毎日11:00–22:00 |
-| 旧市街（Heumarkt） | 11/23〜2027/1/10 | 11:00–22:00、12/26以降11:00–21:00。12/24・25休業 |
-| ニコラウス村（Rudolfplatz） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 |
-| 港（Schokoladenmuseum前） | 11/13〜12/23、12/26〜2027/1/3 | 日〜木11:00–21:00、金・土11:00–22:00。12/31は20:00まで |
-| Stadtgarten | 11/13〜12/23 | 月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場 |
-| HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00 |
-| Santas Weihnachtsmarkt（MediaPark） | 11/19〜12/23 | 観光局掲載の12月日程は通常11:00〜20:00または21:00。日別の案内を確認 |
+| ① ケルン大聖堂前（Roncalliplatz） | 11/16〜12/23 | 日〜水11:00–21:00、木・金11:00–22:00、土10:00–22:00。11/22休業 |
+| ② アルター・マルクト（Alter Markt） | 11/23〜12/23 | 毎日11:00–22:00 |
+| ③ ホイマルクト（Heumarkt） | 11/23〜2027/1/10 | 11:00–22:00、12/26以降11:00–21:00。12/24・25休業 |
+| ④ チョコレート博物館前（港マーケット） | 11/13〜12/23、12/26〜2027/1/3 | 日〜木11:00–21:00、金・土11:00–22:00。11/15は13時、11/22は18時開場。12/24・25休業、12/31は20:00まで |
+| ⑤ 天使の市場（Neumarkt） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 |
+| ⑥ ニコラウス村（Rudolfplatz） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 |
+| ⑦ シュタットガルテン（Stadtgarten） | 11/13〜12/23 | 月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場 |
+| ⑧ メディアパーク（サンタ市場） | 11/19〜12/23 | 月〜土12:00–22:00、日12:00–21:00（主催者発表）。観光局の日別案内とは異なる場合があるため、主催者の最新情報を優先。 |
+| 地図外：HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業 |
 :::
 
 天使の市場とニコラウス村では通常、グリューワインの屋台が1時間長く営業します。11月22日のTotensonntagは会場によって休業・短縮営業が異なります。
@@ -75,62 +79,88 @@ image_credit: "J-Connect"
 ## どの会場に行くべき？目的別おすすめ
 
 :::article-info
-- **初めて・写真重視：** 大聖堂前。駅のすぐ近くでケルンらしい景色を楽しめます。
-- **デート：** 天使の市場から旧市街、または夕暮れのライン川沿いの港へ。
-- **子ども連れ：** ニコラウス村や港。旧市街では小人探しやスケートも。
-- **プレゼント探し：** 天使の市場・Stadtgarten。地元の作家や工芸品を見比べられます。
-- **年末・年始：** ホイマルクトと港を優先。12月24・25日はどちらも休業です。
+- **初めて・写真重視：** ① ケルン大聖堂前。駅のすぐ近くでケルンらしい景色を楽しめます。
+- **デート：** ⑤ 天使の市場から② アルター・マルクトと③ ホイマルクト、または夕暮れのライン川沿いの④ チョコレート博物館前へ。
+- **子ども連れ：** ⑥ ニコラウス村や④ チョコレート博物館前。② アルター・マルクトでは小人探し、③ ホイマルクトではスケートも。
+- **プレゼント探し：** ⑤ 天使の市場・⑦ シュタットガルテン。地元の作家や工芸品を見比べられます。
+- **年末・年始：** ③ ホイマルクトと④ チョコレート博物館前を優先。12月24・25日はどちらも休業です。
 :::
 
 ## 会場マップと徒歩アクセス
 
-主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。
+主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。
 
-![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-orientation-20261204.svg "会場位置の概略図（縮尺・道路は実際と異なります）。各会場への地図リンクは下表から。")
+![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は下表の地図リンクをご利用ください。")
 
 | 行き先 | 最寄り駅・地図 | 中央駅からの目安 |
 | --- | --- | --- |
-| 大聖堂前 | [Dom/Hbf](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln) | 徒歩3分 |
-| Alter Markt | [Rathaus](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln) | 徒歩7〜10分 |
-| Heumarkt | [Heumarkt](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln) | 徒歩12〜15分 |
-| 天使の市場 | [Neumarkt](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) | 徒歩15〜20分 |
-| ニコラウス村 | [Rudolfplatz](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) | 徒歩25〜30分 |
-| 港 | [Schokoladenmuseum](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) | 徒歩20〜25分 |
-| Stadtgarten | [Hans-Böckler-Platz/Bf West](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) | 徒歩25〜30分 |
-| HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) | 徒歩20〜25分 |
-| MediaPark | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) | 徒歩20〜25分 |
+| ① ケルン大聖堂前 | [Dom/Hbf](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln) | 徒歩3分 |
+| ② アルター・マルクト | [Rathaus](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln) | 徒歩7〜10分 |
+| ③ ホイマルクト | [Heumarkt](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln) | 徒歩12〜15分 |
+| ④ チョコレート博物館前 | [Schokoladenmuseum](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) | 徒歩20〜25分 |
+| ⑤ 天使の市場 | [Neumarkt](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) | 徒歩15〜20分 |
+| ⑥ ニコラウス村 | [Rudolfplatz](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) | 徒歩25〜30分 |
+| ⑦ シュタットガルテン | [Hans-Böckler-Platz/Bf West](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) | 徒歩25〜30分 |
+| ⑧ メディアパーク | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) | 徒歩20〜25分 |
+| 地図外：HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) | 徒歩20〜25分 |
 
-## 主要9会場を詳しく紹介
+### ① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景 [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln)
 
-### 大聖堂前：ケルンならではの王道の夜景
+![大聖堂のゴシック建築を背景に輝くクリスマスツリーと市場の入口](/assets/images/events/cologne-dom-real-20261205.webp "① ケルン大聖堂前（ロンカリ広場）。星の飾りとツリーの向こうに、大聖堂の繊細な外観が迫ります（2023年撮影）。")
 
 **初めて・写真・観光｜滞在目安：60〜90分**
 
 ゴシック建築の足元にツリーと屋台が並ぶ代表的な会場。2026年は展望テラス「Sternwarte」やミニチュア市場、子ども用メリーゴーランドなども主催者が案内しています。夕暮れは特に撮影向きですが、週末の混雑に注意。ソーセージやワッフル、工芸品を楽しめます。
 
-[公式サイト・舞台プログラム](https://www.koelnerweihnachtsmarkt.com/de/) ／ [ケルン大聖堂の歴史](/germany/ja/events/columns/cologne-cathedral-632-years/)
+[公式サイト・舞台プログラム](https://www.koelnerweihnachtsmarkt.com/de/) ／ [関連記事：ケルン大聖堂の歴史](/germany/ja/events/columns/cologne-cathedral-632-years/)
 
-### 天使の市場：白い星の灯りに包まれる
+### ② アルター・マルクト（Alter Markt）：小人の物語と手仕事 [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln)
+
+![青くライトアップされた木々とハインツェルの冬物語の華やかな入口](/assets/images/events/cologne-alter-markt-real-20261205.webp "② アルター・マルクトの「ハインツェルの冬物語」。小人の飾りや木造の屋台が、昔話のような雰囲気をつくります（2023年撮影）。")
+
+**初めて・家族・工芸品｜滞在目安：45〜60分**
+
+職人の仕事を夜中に手伝ったというケルンの小人の伝説がテーマです。アルター・マルクト（Alter Markt）は、物語を楽しみながら手工芸品を探すのに向く広場。屋台の看板や屋根の上の装飾にも目を向けると、小人の世界をより楽しめます。
+
+③ ホイマルクトとは同じ「ハインツェルの冬物語」の会場で、徒歩数分の距離です。アルター・マルクトは12月23日で終了するため、年末年始の訪問では③と区別しましょう。石畳と人混みでは、ベビーカーの移動に余裕を。
+
+[主催者の会場図・開催情報](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
+
+### ③ ホイマルクト（Heumarkt）：屋外スケートと冬のにぎわい [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln)
+
+![ケルン旧市街の屋台の間を巡るホイマルクトのスケートリンク](/assets/images/events/cologne-heumarkt-real-20261205.webp "③ ホイマルクトの屋外スケートリンク。木造の屋台と旧市街の建物に囲まれて滑る景色が、この会場の魅力です（2023年撮影）。")
+
+**家族・スケート・年末年始｜滞在目安：45〜90分**
+
+ホイマルクト（Heumarkt）は、②と合わせて巡りたい旧市街のもう一つの広場。スケートリンクを囲むにぎやかな雰囲気が特徴で、滑らない人も屋台で食事をしながら冬の景色を楽しめます。ライベクーヘンやフラムラックスなど、温かい屋台料理を目当てに立ち寄るのもおすすめです。
+
+こちらは2027年1月10日まで続きます（12月24・25日は休業）。スケートは別料金なので、料金・貸し靴・営業時間は下の体験案内と公式サイトを確認してください。②・③を合わせるなら90〜150分が目安です。
+
+[スケートの料金・予約](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [主催者の会場図・開催情報](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
+
+### ④ チョコレート博物館前（Schokoladenmuseum）：ライン川と大観覧車 [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
+
+![マラコフ塔と港の水面を彩るクリスマスマーケットの灯り](/assets/images/events/cologne-harbour-real-20261205.webp "④ チョコレート博物館前の港マーケット。マラコフ塔や水面に映る灯りを楽しめます。")
+
+**デート・子連れ・年末｜滞在目安：60〜90分（博物館を除く）**
+
+チョコレート博物館前の会場。2026年は従来のテントから約70の木製屋台へ刷新。高さ48mの観覧車、子ども向けの乗り物、フラムラックスや魚のサンドイッチなどが特徴です。博物館で暖まり、夕暮れに川沿いを歩くのもおすすめ。川風には防寒をしっかりと。
+
+[会場図・トイレ・アクセス](https://hafen-weihnachtsmarkt.de/de/besuch) ／ [乗り物の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/attraktionen)
+
+### ⑤ 天使の市場（Markt der Engel）：白い星の灯りに包まれる [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln)
+
+![ノイマルクトの天使の市場に輝く星の照明と屋台](/assets/images/events/cologne-engel-real-20261205.webp "⑤ 天使の市場（ノイマルクト）を彩る星のイルミネーション（2013年撮影）。白い屋台の上に、幾重もの星が輝きます。")
 
 **デート・贈り物・写真｜滞在目安：45〜75分**
-
-![白い屋台と木々に輝く星の照明](/assets/images/events/cologne-angel-market-20261204.webp "AI生成の編集イメージ：天使の市場の雰囲気。実際の2026年の会場写真ではありません。")
 
 ノイマルクト広場の木々に白い星形の照明が輝きます。天使や幻想的な装飾、手仕事の品を見て回りたい人にぴったり。昼間はショッピングと合わせ、夕暮れ以降は灯りそのものを楽しめます。
 
 [主催者公式サイト](https://www.markt-der-engel.de/)
 
-### 旧市街：Alter MarktとHeumarktはセットで
+### ⑥ ニコラウス村（Nikolausdorf）：ルドルフ広場（Rudolfplatz）の小さな村 [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln)
 
-**初めて・家族・スケート｜合計90〜150分**
-
-![ケルン旧市街のハインツェルのクリスマスマーケット入口](/assets/images/events/cologne-heinzels-wintermaerchen-editorial-photo.webp "ケルンの旧市街にあるハインツェルのクリスマスマーケットの過去の装飾（2023年撮影）（撮影：J-Connect編集部）")
-
-職人の仕事を夜中に手伝ったというケルンの小人の伝説がテーマです。Alter Marktは物語を楽しみながら手工芸品を探すのに向き、Heumarktには屋外スケートリンクがあります。二つの広場は徒歩数分。ライベクーヘンやフラムラックスなども楽しめます。石畳と人混みではベビーカーの移動に余裕を。
-
-[主催者の会場図・開催情報](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
-
-### Rudolfplatz：ニコラウス村
+![ニコラウス村の入口と光に包まれた木組み風の屋台](/assets/images/events/cologne-nikolausdorf-real-20261205.webp "⑥ ニコラウス村（ルドルフ広場）。木組み風の屋台と、色鮮やかな入口の飾りが迎えてくれます（2023年撮影）。")
 
 **子連れ・家族写真｜滞在目安：45〜75分**
 
@@ -138,17 +168,9 @@ image_credit: "J-Connect"
 
 [主催者公式サイト](https://nikolausdorf.com/)
 
-### 港マーケット：ライン川と大観覧車
+### ⑦ シュタットガルテン（Stadtgarten）：地元のデザインと手工芸 [Google マップ](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln)
 
-**デート・子連れ・年末｜滞在目安：60〜90分（博物館を除く）**
-
-![ライン川のほとりに明かりがともる木製屋台と観覧車](/assets/images/events/cologne-harbor-market-20261204.webp "AI生成の編集イメージ：港マーケットの雰囲気。実際の2026年の会場写真・配置ではありません。")
-
-チョコレート博物館前の会場。2026年は従来のテントから約70の木製屋台へ刷新。高さ48mの観覧車、子ども向けの乗り物、フラムラックスや魚のサンドイッチなどが特徴です。博物館で暖まり、夕暮れに川沿いを歩くのもおすすめ。川風には防寒をしっかりと。
-
-[会場図・トイレ・アクセス](https://hafen-weihnachtsmarkt.de/de/besuch) ／ [乗り物の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/attraktionen)
-
-### Stadtgarten：地元のデザインと手工芸
+![シュタットガルテンのマーケットで輝く赤や青の星形ランタン](/assets/images/events/cologne-stadtgarten-real-20261205.webp "⑦ シュタットガルテンのマーケットで撮影された星形ランタン。色や模様の違いも、贈り物探しの楽しみです。")
 
 **プレゼント探し・リピーター｜滞在目安：45〜75分**
 
@@ -156,21 +178,25 @@ image_credit: "J-Connect"
 
 [主催者公式サイト](https://www.weihnachtsmarkt-stadtgarten.de/)
 
-### HEAVENUE：華やかなピンクのナイトマーケット
+### ⑧ メディアパーク（MediaPark）：2026年に新登場したサンタ市場 [Google マップ](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln)
 
-**友人・デート・ショー｜滞在目安：45〜90分**
-
-フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。
-
-[主催者公式サイト](https://www.heavenue.de/)
-
-### MediaPark：2026年に新登場したサンタ市場
+![メディアパークの池と建物の間に広がるサンタ市場の夜景](/assets/images/events/cologne-mediapark-real-20261205.webp "⑧ メディアパークのサンタ市場。池のそばに、色鮮やかな屋台と照明が広がります。")
 
 **体験・グループ・家族｜滞在目安：60〜90分**
 
 ケルンタワーの前にギフトボックス風の屋台と屋根付きの休憩場所が登場。アイスシュトックやグループ向け体験もあります。空中のサンタそり体験「Santa in the Sky」は観光局によるとチケット販売ではなく抽選方式です。
 
-[観光局の最新日別案内](https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt) ／ [MediaPark公式案内](https://www.mediapark.de/en/veranstaltungen/santas-weihnachtsmarkt/)
+[主催者の営業時間](https://santas-weihnachtsmarkt.de/oeffnungszeiten/) ／ [MediaPark公式案内](https://www.mediapark.de/en/veranstaltungen/santas-weihnachtsmarkt/)
+
+## 地図外の追加スポット：HEAVENUE [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln)
+
+![HEAVENUEのピンクの照明と緑色に光る噴水](/assets/images/events/cologne-heavenue-real-20261205.webp "HEAVENUEのパステル色の屋台とカラフルな照明。")
+
+**友人・デート・ショー｜滞在目安：45〜90分**
+
+フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。上の地図①〜⑧には描かれていない追加スポットなので、アクセス表のFriesenplatzの地図リンクを利用してください。
+
+[主催者公式サイト](https://www.heavenue.de/)
 
 ## 会場比較：雰囲気・写真映え・子連れ
 
@@ -178,45 +204,43 @@ image_credit: "J-Connect"
 
 | 会場 | 特徴 | 初めて | 子連れ | デート・写真 |
 | --- | --- | --- | --- | --- |
-| 大聖堂前 | 王道の夜景 | ◎ | ○ | ◎ |
-| 天使の市場 | 白い照明・手工芸 | ◎ | ○ | ◎ |
-| Alter Markt | 小人と昔話の世界 | ◎ | ◎ | ◎ |
-| Heumarkt | 屋外スケート | ◎ | ◎ | ◎ |
-| ニコラウス村 | 城門・子ども向け | ○ | ◎ | ○ |
-| 港 | 川辺・観覧車 | ○ | ◎ | ◎ |
-| Stadtgarten | 地元のデザイン | ○ | ○ | ○ |
-| HEAVENUE | ピンクの照明・ショー | ○ | △ | ◎ |
-| MediaPark | 2026年の新体験 | ○ | ○ | ○ |
+| ① ケルン大聖堂前 | 王道の夜景 | ◎ | ○ | ◎ |
+| ② アルター・マルクト | 小人と昔話の世界 | ◎ | ◎ | ◎ |
+| ③ ホイマルクト | 屋外スケート | ◎ | ◎ | ◎ |
+| ④ チョコレート博物館前 | 川辺・観覧車 | ○ | ◎ | ◎ |
+| ⑤ 天使の市場 | 白い照明・手工芸 | ◎ | ○ | ◎ |
+| ⑥ ニコラウス村 | 城門・子ども向け | ○ | ◎ | ○ |
+| ⑦ シュタットガルテン | 地元のデザイン | ○ | ○ | ○ |
+| ⑧ メディアパーク | 2026年の新体験 | ○ | ○ | ○ |
+| 地図外：HEAVENUE | ピンクの照明・ショー | ○ | △ | ◎ |
 
 ## 迷わないモデルコース6選
 
 :::article-info
 | 所要時間・目的 | おすすめの順番 |
 | --- | --- |
-| 3時間・初めて | 中央駅 → 大聖堂前（60分）→ Alter Markt（35分）→ Heumarkt（45分）→ 中央駅 |
-| 半日 | 13時 大聖堂前 → 旧市街 → 16時 天使の市場 → 夕食・帰路 |
-| 1日 | 11時 大聖堂前 → 旧市街で昼食・スケート → 港・博物館 → 天使の市場 → Rudolfplatz |
-| 子連れ | 昼のニコラウス村 → 地下鉄でHeumarkt → 港の乗り物。休憩を優先し2〜3会場まで |
-| デート | 夕暮れの天使の市場 → 旧市街で温かい飲み物 → 港の観覧車・ライン川夜景 |
-| 12/26以降 | Heumarktで昼食・スケート → ライン川沿いを港へ（港は1/3まで） |
+| 3時間・初めて | 中央駅 → ① ケルン大聖堂前（60分）→ ② アルター・マルクト（35分）→ ③ ホイマルクト（45分）→ 中央駅 |
+| 半日 | 13時 ① ケルン大聖堂前 → ② アルター・マルクト → ③ ホイマルクト → 16時 ⑤ 天使の市場 → 夕食・帰路 |
+| 1日 | 11時 ① ケルン大聖堂前 → ② アルター・マルクト → ③ ホイマルクトで昼食・スケート → ④ チョコレート博物館前 → ⑤ 天使の市場 → ⑥ ニコラウス村 |
+| 子連れ | 昼の⑥ ニコラウス村 → 地下鉄で③ ホイマルクト → ④ チョコレート博物館前の乗り物。休憩を優先し2〜3会場まで |
+| デート | 夕暮れの⑤ 天使の市場 → ② アルター・マルクト・③ ホイマルクトで温かい飲み物 → ④ チョコレート博物館前の観覧車・ライン川夜景 |
+| 12/26以降 | ③ ホイマルクトで昼食・スケート → ライン川沿いを④ チョコレート博物館前へ（1/3まで） |
 :::
 
 1日ですべて巡る必要はありません。各広場で飲食や買い物をするなら、3〜4会場が無理のない目安です。StadtgartenとHEAVENUEは午後のプランに。
 
 ## 食べ物・飲み物・お土産と予算
 
-![クリスマスマーケットの屋台で焼くライベクーヘン](/assets/img/events/christmas-market-food-guide.webp "エアフルトのクリスマスマーケットでライベクーヘンを焼く屋台（2025年）。")
+| イラスト | ドイツ語名 | 日本語名 | ひとこと |
+| --- | --- | --- | --- |
+| ![グリューワイン](/assets/images/events/cologne-food-gluehwein-ai-20261205.webp) | Glühwein | ホットワイン | ワインにスパイスを加えて温めた冬の定番。 |
+| ![キンダープンシュ](/assets/images/events/cologne-food-kinderpunsch-ai-20261205.webp) | Kinderpunsch | ホットフルーツパンチ | 果汁などを温めたノンアルコールの一杯。 |
+| ![ブラートヴルスト](/assets/images/events/cologne-food-bratwurst-ai-20261205.webp) | Bratwurst | 焼きソーセージ | 焼きたてのソーセージをパンに挟んで食べます。 |
+| ![ライベクーヘン](/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp) | Reibekuchen | じゃがいもの揚げ焼き | カリッとした食感で、リンゴソースとも好相性。 |
+| ![フラムラックス・ブレートヒェン](/assets/images/events/cologne-food-flammlachs-broetchen-ai-20261205.webp) | Flammlachs-Brötchen | 炙りサーモンのパン | 直火で香ばしく焼いたサーモンを挟んだ一品。 |
+| ![ゲブランテ・マンデルン](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | 砂糖がけアーモンド | カリッとした砂糖の衣と香ばしさを楽しめます。 |
 
-| 屋台の看板（ドイツ語） | 何を食べる？ | 予算目安 |
-| --- | --- | --- |
-| Glühwein | スパイス入りのホットワイン | 4〜6 €＋Pfand |
-| Kinderpunsch | ノンアルコールの温かい飲み物 | 3〜5 €＋Pfand |
-| Bratwurst | 焼きソーセージのパンはさみ | 5〜7 € |
-| Reibekuchen | じゃがいもの揚げ焼き | 5〜8 € |
-| Flammlachs-Brötchen | 炙りサーモンのサンド | 10〜12 € |
-| Gebrannte Mandeln | 砂糖がけアーモンド | 4〜6 €／100g |
-
-価格は予算を立てるための編集部目安で、会場共通の公式料金ではありません。港のソーセージ5 €、サーモンサンド10 €などの2026年取材例と料理の写真は[屋台グルメ10選](/germany/ja/events/columns/christmas-market-food-guide/)で紹介しています。
+[屋台グルメ10選](/germany/ja/events/columns/christmas-market-food-guide/)
 
 **Pfand（プファント）とは？** 飲み物の代金とは別のカップ保証金です。例えばワイン5 €、Pfand 4 €なら最初に9 €を払い、カップを返すと4 €が戻ります。記念に持ち帰る場合は返金されません。金額や返却場所は注文時に確認しましょう。
 
@@ -230,11 +254,19 @@ image_credit: "J-Connect"
 
 お土産には木製オーナメント、キャンドル、陶器、焼き菓子、会場ごとに異なるデザインのマグカップなどがおすすめです。[グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)も出発前にチェックしてみてください。
 
+屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Wo ist die Toilette?**（トイレはどこですか？）
+
+グリューワインの注文やカップの返却、お土産を買うときのやり取りは、[クリスマスマーケットで使えるドイツ語](/germany/ja/learn-german/christmas-market-phrases/)で練習できます。音声付きの実践会話を、出発前の準備に役立ててください。
+
 ## スケートリンク・観覧車・体験
 
-Heumarktの屋外リンクは11月23日〜2027年1月10日、12月24・25日は休業。通常11:00〜21:45、12月26日以降は20:45までです。
+### スケート：③ ホイマルクト（Heumarkt） [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln)
 
-| Heumarktスケート料金（2026年公式） | 金額 |
+![ホイマルクトの屋外スケートリンク](/assets/images/events/cologne-skating-real-20261205.webp "③ ホイマルクトの屋外スケートリンク（2023年撮影）。")
+
+③ ホイマルクトの屋外リンクは11月23日〜2027年1月10日、12月24・25日は休業。通常11:00〜21:45、12月26日以降は20:45までです。
+
+| ホイマルクトのスケート料金（2026年公式） | 金額 |
 | --- | --- |
 | 大人・平日 | 9.50 € |
 | 大人・土日祝 | 11.50 € |
@@ -244,7 +276,21 @@ Heumarktの屋外リンクは11月23日〜2027年1月10日、12月24・25日は�
 
 オンライン購入には手数料がかかります。月曜日は5〜12歳の子ども料金が5 €。混雑時は事前購入を検討してください。[料金・予約の公式案内](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [NRWのスケートリンク一覧](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)
 
-港では観覧車や子ども用メリーゴーランドも楽しめます。乗り物・博物館は別料金です。利用条件や当日運行は主催者に確認してください。
+### 観覧車：④ チョコレート博物館前（Schokoladenmuseum） [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
+
+![チョコレート博物館前の大観覧車](/assets/images/events/cologne-ferris-wheel-real-20261205.webp "④ チョコレート博物館前の観覧車。")
+
+高さ48mの観覧車から、ライン川や港の風景を見渡せます。周辺には子ども用メリーゴーランドやミニ列車もあり、家族で立ち寄りやすいスポットです。乗り物は別料金で、運行状況は当日の案内をご確認ください。
+
+[観覧車・子ども向け体験の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten)
+
+### チョコレート博物館（Schokoladenmuseum）で製造見学・試食 [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
+
+![チョコレート博物館の噴水前での試食](/assets/images/events/cologne-chocolate-museum-real-20261205.webp "チョコレートの噴水前での試食（2020年撮影）。")
+
+ガラス越しにチョコレートの製造工程を見学し、チョコレートの噴水で試食を楽しめます。④ チョコレート博物館前のマーケット散策の前後に、屋内でゆっくり過ごしたい人にも向いています。博物館の入場は別料金です。
+
+[製造見学・試食の公式案内](https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/)
 
 ## 電車・車・駐車場でのアクセス
 
@@ -265,12 +311,10 @@ Heumarktの屋外リンクは11月23日〜2027年1月10日、12月24・25日は�
 - **迷子・貴重品：** 混雑した通路ではバッグを前に持ち、家族とは広場の目立つ場所で待ち合わせを決めましょう。
 :::
 
-屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Wo ist die Toilette?**（トイレはどこですか？）
-
 ## 12月24日以降・年末年始に開いている会場
 
 :::article-info
-| 日付 | Heumarkt | 港 |
+| 日付 | ③ ホイマルクト | ④ チョコレート博物館前 |
 | --- | --- | --- |
 | 12/24・25 | 休業 | 休業 |
 | 12/26〜30 | 11:00–21:00 | 通常営業時間 |
@@ -285,7 +329,7 @@ Heumarktの屋外リンクは11月23日〜2027年1月10日、12月24・25日は�
 
 ### ケルンのクリスマスマーケットは何時から何時まで？
 
-多くの主要会場は11時から21時または22時まで。Stadtgartenは平日16時、HEAVENUEは平日14時からです。
+多くの主要会場は11時から21時または22時まで。Stadtgartenは平日16時、HEAVENUEは月〜木14時、金〜日12時からです。
 
 ### 一番おすすめの会場は？
 

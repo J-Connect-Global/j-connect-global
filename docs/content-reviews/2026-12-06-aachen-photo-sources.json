@@ -1,0 +1,409 @@
+{
+  "article_id": "E022",
+  "checked_at": "2026-12-06",
+  "display_edition": "2026-12",
+  "image_budget": {
+    "max_width_px": 1440,
+    "max_bytes_each": 750000
+  },
+  "editorial_note": "新規4点は作者の原典でCC BY-SA 4.0を確認した実写真。既存の編集部写真3点も再利用。ファイル名の20261206は編集・最適化日で、撮影日ではない。撮影日は原典のDate欄・EXIFで根拠を確認できた写真だけに表示し、既存編集部写真に残っていた未確認の2023年表記は使わない。",
+  "images": [
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_2026.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
+        "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
+      ],
+      "venue_number": "hero",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/AC_SO_Weihnachtsmarkt_2026.jpg",
+      "source_dimensions": [
+        5469,
+        3646
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": "2026-11-30",
+      "capture_date_evidence": {
+        "source_summary_date": "2026-11-30",
+        "exif_date_time_original": "2026:11:30 17:24:34",
+        "note": "作者による原典Date欄と元ファイルのEXIF DateTimeOriginalが同じ日を示す。"
+      },
+      "rights_basis": "作者自身が公開した原典の個別画像ライセンスを確認。著者名・原典・CC BY-SA 4.0リンク・加工表示を本文クレジットに掲載し、派生画像もCC BY-SA 4.0で提供する。用途限定のプレス素材ではない。",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?title=File:AC_SO_Weihnachtsmarkt_2026.jpg&oldid=1309085650",
+      "source_sha256": "b5707f6e3089c3919abbfad4d459c3abba3e944fdb1f174f3428803ba7d09dca",
+      "source_html_sha256": "5f38e0e48276489acd8a17146a3d5e1469a8bb229ecb38eb17bb4a8930f7f20f",
+      "selection_note": "市庁舎北側のMarkt入口。プリンテン人形・市場看板・市庁舎の特徴を目視確認。本文の広い市庁舎正面とは構図を変え、近景の人形と灯りを主役にした。",
+      "processing": {
+        "crop_box_original_px": [
+          0,
+          285,
+          5469,
+          3361
+        ],
+        "og_crop_focus": "top center",
+        "icc_converted_to_srgb": false,
+        "resampling": "Lanczos",
+        "webp_quality": 84,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "市庁舎前広場のクリスマスマーケット入口に立つプリンテン人形と灯り",
+      "caption_ja": "市庁舎前広場の入口を飾るプリンテン人形と市場の看板（2026年11月30日撮影）。",
+      "alt_en": "Printen figures and illuminated sign at the Christmas market entrance on Markt",
+      "caption_en": "Printen figures at the Markt entrance, photographed on 30 November 2026.",
+      "outputs": [
+        {
+          "path": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 351152,
+          "sha256": "10abfa83276f28aaba7b192be92b8c01f9e0f9db0fd574d657bb1efbcbaba4d6"
+        },
+        {
+          "path": "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
+          "width": 768,
+          "height": 432,
+          "bytes": 110716,
+          "sha256": "ff34cd296a790fb73e635096c1363c45190927947da624cffa529c705362de6c"
+        },
+        {
+          "path": "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 50460,
+          "sha256": "9b39ac64cb6b14764651ada1e4677f7f9a7c2c72482e9881f42eee1b95bb62a4"
+        },
+        {
+          "path": "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg",
+          "width": 1200,
+          "height": 630,
+          "bytes": 286201,
+          "sha256": "0e0ff3476a53c6f136a454796c84cbd073d217b30256d8e3a636cc8ae799b796"
+        }
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Weihnachtsmarkt_Katschhof_I.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-real-20261206.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-real-20261206-480w.webp"
+      ],
+      "venue_number": "2",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/AC_SO_Weihnachtsmarkt_Katschhof_I.jpg",
+      "source_dimensions": [
+        5560,
+        3707
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": "2026-11-30",
+      "capture_date_evidence": {
+        "source_summary_date": "2026-11-30",
+        "exif_date_time_original": "2026:11:30 17:33:03",
+        "note": "作者による原典Date欄と元ファイルのEXIF DateTimeOriginalが同じ日を示す。"
+      },
+      "rights_basis": "作者自身が公開した原典の個別画像ライセンスを確認。著者名・原典・CC BY-SA 4.0リンク・加工表示を本文クレジットに掲載し、派生画像もCC BY-SA 4.0で提供する。用途限定のプレス素材ではない。",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?title=File:AC_SO_Weihnachtsmarkt_Katschhof_I.jpg&oldid=1310790665",
+      "source_sha256": "0cd64f26cec6e1d20c1663ee5668a739be6808044ab5784c67fda9cc84deb0fc",
+      "source_html_sha256": "d8af842385d6a1cf4dbf2f80187ce72d918094d8f3c1d92f5410d4c72d6eb769",
+      "selection_note": "原典のKatschhof表記と、背後の大聖堂の北側外観を照合。菓子屋台と来場者を近景に置く夜景で、Marktの市庁舎写真と区別できる。",
+      "processing": {
+        "crop_box_original_px": null,
+        "og_crop_focus": null,
+        "icc_converted_to_srgb": false,
+        "resampling": "Lanczos",
+        "webp_quality": 84,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "カッチュホーフの明るい菓子屋台と背後のアーヘン大聖堂",
+      "caption_ja": "大聖堂を背に、灯りのともる屋台が並ぶカッチュホーフ（2026年11月30日撮影）。",
+      "alt_en": "A brightly lit confectionery stall on Katschhof with Aachen Cathedral behind it",
+      "caption_en": "Stalls on Katschhof with the cathedral behind them, photographed on 30 November 2026.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-katschhof-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 305858,
+          "sha256": "52a3b6bb51662c0dc31a27f89b25de086bafd3822ec9c914744143b9e0b37eaa"
+        },
+        {
+          "path": "/assets/images/events/aachen-katschhof-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 108924,
+          "sha256": "1923a71f8424c07845ef79b713cb679a812e284323150c694e856afce510ab43"
+        },
+        {
+          "path": "/assets/images/events/aachen-katschhof-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 47554,
+          "sha256": "be9e4d701d6a30b1a84f7550db39ce0fc1f1d13cb2846b2da5a058c6d81b086b"
+        }
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_-_Innenansicht.jpg",
+      "author": "Hermann.Kl2019",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-cathedral-interior-real-20261206.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-768w.webp",
+        "/assets/images/events/aachen-cathedral-interior-real-20261206-480w.webp"
+      ],
+      "venue_number": "cathedral",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Aachener_Dom_-_Innenansicht.jpg",
+      "source_dimensions": [
+        6000,
+        4000
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": "2019-08-22",
+      "capture_date_evidence": {
+        "source_summary_date": "2019-08-22",
+        "exif_date_time_original": "2019:08:22 11:13:40",
+        "note": "作者による原典Date欄と元ファイルのEXIF DateTimeOriginalが同じ日を示す。"
+      },
+      "rights_basis": "作者自身が公開した原典の個別画像ライセンスを確認。著者名・原典・CC BY-SA 4.0リンク・加工表示を本文クレジットに掲載し、派生画像もCC BY-SA 4.0で提供する。用途限定のプレス素材ではない。",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?title=File:Aachener_Dom_-_Innenansicht.jpg&oldid=779232425",
+      "source_sha256": "6ef038e3fff30e1d06293810897c8fa5bfff7a338d68813569162fad82a108bf",
+      "source_html_sha256": "3c90450efabec9d83c08f2d7dbc44686f8bcab58cdcf7c6ba7891663d7ceb421",
+      "selection_note": "大聖堂内部の聖歌隊席方向。八角礼拝堂の全景とは呼ばず、写真に写るモザイクとステンドグラスを説明する。",
+      "processing": {
+        "crop_box_original_px": null,
+        "og_crop_focus": null,
+        "icc_converted_to_srgb": true,
+        "resampling": "Lanczos",
+        "webp_quality": 84,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "アーヘン大聖堂内部のモザイク天井と聖歌隊席方向のステンドグラス",
+      "caption_ja": "大聖堂内部のモザイクとステンドグラス（2019年8月22日撮影）。",
+      "alt_en": "Mosaic vaults and stained-glass windows towards the choir inside Aachen Cathedral",
+      "caption_en": "Mosaics and stained glass inside the cathedral, photographed on 22 August 2019.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-cathedral-interior-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 481422,
+          "sha256": "c5117bb8f1e185fe0f08b8a9dc0529b7b26b4f069993d9d5c31085c353cedc4f"
+        },
+        {
+          "path": "/assets/images/events/aachen-cathedral-interior-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 139956,
+          "sha256": "164d85c0b3e4052494f5a315002041a29e6cbf735431cc259f3f73f3b656ac2e"
+        },
+        {
+          "path": "/assets/images/events/aachen-cathedral-interior-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 54702,
+          "sha256": "38da6bc793f0befe3319702926203ea499655828bf5781ffbb48e89343b2c000"
+        }
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Charlemagne.png",
+      "author": "Florian B. Gutsch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-768w.webp",
+        "/assets/images/events/aachen-charlemagne-bust-real-20261206-480w.webp"
+      ],
+      "venue_number": "treasury",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bust_of_Charlemagne.png",
+      "source_dimensions": [
+        2528,
+        3672
+      ],
+      "rights_verified": "2026-12-06",
+      "captured_at": "2022-09-17",
+      "capture_date_evidence": {
+        "source_summary_date": "2022-09-17",
+        "exif_date_time_original": null,
+        "note": "作者による原典Date欄・構造化データの撮影日は2022-09-17。元PNGにDateTimeOriginalはない。2023-03-19はアップロード／編集日で、撮影年に使わない。"
+      },
+      "rights_basis": "作者自身が公開した原典の個別画像ライセンスを確認。著者名・原典・CC BY-SA 4.0リンク・加工表示を本文クレジットに掲載し、派生画像もCC BY-SA 4.0で提供する。用途限定のプレス素材ではない。",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?title=File:Bust_of_Charlemagne.png&oldid=1298465434",
+      "source_sha256": "8b0c9322698eb4bfd636e28b1424a86d5c8d459fcd9a47b675d573cb11f79a11",
+      "source_html_sha256": "5feb30f9f3da504b989c655956d0480a2860df87d8058822628b28f09fba19eb",
+      "selection_note": "原典のDomschatzkammer表示と被写体を確認。縦構図の王冠から台座まで残すため、横長に切り取らず原比率で掲載する。",
+      "processing": {
+        "crop_box_original_px": null,
+        "og_crop_focus": null,
+        "icc_converted_to_srgb": true,
+        "resampling": "Lanczos",
+        "webp_quality": 84,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "アーヘン大聖堂宝物館の王冠をかぶったカール大帝の胸像",
+      "caption_ja": "宝物館のカール大帝胸像（2022年9月17日撮影）。",
+      "alt_en": "The crowned Bust of Charlemagne in Aachen Cathedral Treasury",
+      "caption_en": "The Bust of Charlemagne in the treasury, photographed on 17 September 2022.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-charlemagne-bust-real-20261206.webp",
+          "width": 960,
+          "height": 1394,
+          "bytes": 197446,
+          "sha256": "ef398459304c7156ef9581cdd2079eded4d146e06b83fd2c6edbf50ba194cb39"
+        },
+        {
+          "path": "/assets/images/events/aachen-charlemagne-bust-real-20261206-768w.webp",
+          "width": 768,
+          "height": 1116,
+          "bytes": 139616,
+          "sha256": "00b3f4632390c8f185d4b250641c4a6a4078b00be9f1b6ce10eae671af3843dc"
+        },
+        {
+          "path": "/assets/images/events/aachen-charlemagne-bust-real-20261206-480w.webp",
+          "width": 480,
+          "height": 697,
+          "bytes": 63922,
+          "sha256": "051a193a14c81a5d552fbfb522849579eb17503e67a1087fb7db76ede7c64a97"
+        }
+      ]
+    }
+  ],
+  "editorial_reuse": [
+    {
+      "venue_number": "1",
+      "path": "/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp",
+      "author": "J-Connect編集部",
+      "rights_basis": "既存の編集部撮影素材を同サイト内で継続利用。外部CC素材ではない。",
+      "captured_at": null,
+      "capture_date_evidence": "リポジトリ内に原画像・撮影日を示すEXIF等の根拠を確認できない。記事の旧2023年表記を撮影年の根拠にしない。",
+      "place_evidence": "装飾彫刻が並ぶ市庁舎北正面とMarktの市場看板・クリスマスツリーを目視確認。KatschhofやMünsterplatzの写真に転用しない。",
+      "caption_ja": "市庁舎前広場の夕景。過去のクリスマスマーケット（撮影：J-Connect編集部）。",
+      "caption_en": "An earlier Christmas market at dusk on Markt (photo: J-Connect editorial team).",
+      "width": 1200,
+      "height": 711,
+      "bytes": 85332,
+      "sha256": "59751428acf57ffd5be77d95444c2c031abf5d7bbe877747eb4e03988eb4ef17",
+      "processing": "今回の再加工なし。既存WebPとサイズ別画像を継続利用。"
+    },
+    {
+      "venue_number": "3",
+      "path": "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp",
+      "author": "J-Connect編集部",
+      "rights_basis": "既存の編集部撮影素材を同サイト内で継続利用。外部CC素材ではない。",
+      "captured_at": null,
+      "capture_date_evidence": "リポジトリ内に原画像・撮影日を示すEXIF等の根拠を確認できない。記事の旧2023年表記を撮影年の根拠にしない。",
+      "place_evidence": "画面左のMünsterplatz街路標識、右のNobis店舗、大聖堂南東側外観を目視確認。市場開催期以外の風景として掲載。",
+      "caption_ja": "ミュンスター広場と大聖堂。市場開催期以外の風景（撮影：J-Connect編集部）。",
+      "caption_en": "Münsterplatz and the cathedral outside the Christmas market season (photo: J-Connect editorial team).",
+      "width": 1200,
+      "height": 648,
+      "bytes": 121964,
+      "sha256": "9eadc52137dbf14cd62ba9338cecb27673d0089e28a2ae20fff6603278679189",
+      "processing": "今回の再加工なし。既存WebPとサイズ別画像を継続利用。"
+    },
+    {
+      "venue_number": "town_hall",
+      "path": "/assets/images/living/aachen-rathaus-fountain-editorial-photo.webp",
+      "author": "J-Connect編集部",
+      "rights_basis": "既存の編集部撮影素材を同サイト内で継続利用。外部CC素材ではない。",
+      "captured_at": null,
+      "capture_date_evidence": "リポジトリ内に原画像・撮影日を示すEXIF等の根拠を確認できない。記事の旧2023年表記を撮影年の根拠にしない。",
+      "place_evidence": "Markt側の市庁舎北正面とKarlsbrunnenを目視確認。冬の開催風景とはしない。",
+      "caption_ja": "市庁舎の正面とカール大帝の噴水。市場開催期以外の風景（撮影：J-Connect編集部）。",
+      "caption_en": "The town hall façade and Charlemagne fountain outside the Christmas market season (photo: J-Connect editorial team).",
+      "width": 1200,
+      "height": 675,
+      "bytes": 134630,
+      "sha256": "7ed5fe149528009fffd6566f597e2510183c69fd66990d15813fe8260641f2df",
+      "processing": "今回の再加工なし。既存WebPとサイズ別画像を継続利用。"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-aachen",
+      "author": "Johannes Höhn / Tourismus NRW e.V.",
+      "reason": "Katschhofの青い夕景として魅力的だが、この画像に対応する再利用ライセンスを確認できなかったため不採用。公式掲載・著者名表示だけでは転載可能と判断しない。"
+    },
+    {
+      "source_url": "https://www.aachen-tourismus.de/service/presse/",
+      "source_name": "Aachen Tourist Service press library",
+      "reason": "登録と利用条件への同意を要する用途限定プレス素材。目的制限およびSNS利用禁止があり、CC画像とは区別する。登録・許諾依頼・外部連絡は行っていない。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_01.jpg",
+      "author": "Thomas Hummel",
+      "reason": "Münsterplatzを見下ろす実写真だが屋根と暗部の比率が高い。編集部の明るいMünsterplatz写真を優先。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_15.jpg",
+      "author": "Thomas Hummel",
+      "reason": "縦型の高所写真。市場部分を切り出しても屋根が主役に重なりスマートフォンでは分かりにくい。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_16.jpg",
+      "author": "Thomas Hummel",
+      "reason": "Münsterplatzの夜景。暗部・屋根が大きく、今回の場所紹介写真としては既存編集部写真が明瞭。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Münsterplatz_Aachen_at_Night.jpg",
+      "author": "Amel",
+      "reason": "2008年の夜景で屋台が閉まっており、場所も暗い。開催中の雰囲気写真として選ばない。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Domschatz_Bueste1.jpg",
+      "author": "Beckstet",
+      "reason": "同じ胸像の2011年写真と2022年写真を比較。後者は色・王冠と台座の描写が明瞭でCC BY-SA 4.0に揃うため2022年写真を採用。"
+    }
+  ],
+  "map_review": {
+    "files": [
+      "/assets/images/events/christmas-maps-2026/aachen-christmas-map-2026-ja.webp",
+      "/assets/images/events/christmas-maps-2026/aachen-christmas-map-2026-en.webp"
+    ],
+    "checked_at": "2026-12-06",
+    "result": "日本語・英語の両画像を実見。番号・名称・位置関係・視認性・OSM帰属を確認し、既存地図を維持。",
+    "numbering": [
+      {
+        "number": 1,
+        "name_ja": "市庁舎前広場",
+        "name_de": "Markt",
+        "lat": 50.7763889,
+        "lon": 6.0836944
+      },
+      {
+        "number": 2,
+        "name_ja": "カッチュホーフ",
+        "name_de": "Katschhof",
+        "lat": 50.77543,
+        "lon": 6.08386
+      },
+      {
+        "number": 3,
+        "name_ja": "ミュンスター広場",
+        "name_de": "Münsterplatz",
+        "lat": 50.77448,
+        "lon": 6.08406
+      }
+    ],
+    "geographic_basis": "既存content/christmas-maps配下の地理データと検証記録。Marktが市庁舎の北側、Katschhofが市庁舎と大聖堂の間、Münsterplatzが大聖堂南東側となる位置関係を、写真の建物・街路標識とも照合。AIの見た目だけを位置根拠にしない。",
+    "modifications": "なし。既存の地理データ＋AIランドマークのハイブリッド画像と帰属表示を維持。"
+  }
+}

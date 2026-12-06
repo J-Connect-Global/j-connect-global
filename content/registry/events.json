@@ -6294,48 +6294,94 @@
     "id": "E022",
     "content_type": "event",
     "category": "季節行事",
-    "title": "アーヘン・クリスマスマーケット2026｜カール大帝の都で、プリンテンの香りに包まれる",
-    "summary": "2026年11月20日〜12月23日のアーヘン・クリスマスマーケットを案内。大聖堂と市庁舎の間の歴史、名物プリンテン、120超の屋台、入場無料・バリアフリー・ベビーカー対応、P+R（最大5人で往復5ユーロ）と特別営業時間を整理します。",
+    "title": "アーヘンのクリスマスマーケット完全ガイド",
+    "summary": "アーヘンのクリスマスマーケット2026を写真と地図で案内。11月20日〜12月23日の営業時間、3つの広場、プリンテン、徒歩コース、中央駅・P+R、観光施設と休館日を整理。",
     "official_sources": [
       {
-        "title": "アーヘン観光局：アーヘン・クリスマスマーケット",
+        "title": "主催者MAC：2026年の開催期間・特別営業時間（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/"
+      },
+      {
+        "title": "主催者：2026年公式会場・屋台案内PDF（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf"
+      },
+      {
+        "title": "アーヘン観光局：来場・支払いFAQ（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/service/faq/"
+      },
+      {
+        "title": "アーヘン観光局：クリスマスマーケット（2026年12月6日確認）",
         "url": "https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/"
       },
       {
-        "title": "アーヘン市：2026年の開催案内、特別営業時間、P+R駐車場（2026年11月21日確認）",
-        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
+        "title": "アーヘン市：P+R駐車場・乗車券（2026年12月6日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/mobilitaet-verkehr/parken/park-ride-p-r/"
       },
       {
-        "title": "主催団体MAC：アーヘン・クリスマスマーケット",
-        "url": "https://www.mac-aachen.de/aachener-weihnachtsmarkt/"
+        "title": "アーヘン市：環境ゾーン・2026年P+R案内（2026年12月6日確認）",
+        "url": "https://www.aachen.de/services/presse/pressemitteilungen/2026/november/191126-weihnachtsmarkt-p-r-mobilitaet/"
       },
       {
-        "title": "アーヘン観光局：カール大帝の宮廷跡カッチュホーフ",
+        "title": "ASEAG：2026年クリスマスマーケットのP+R案内（2026年12月6日確認）",
+        "url": "https://www.aseag.de/aktuelles/detail/entspannt-mit-dem-bus-zum-aachener-weihnachtsmarkt"
+      },
+      {
+        "title": "主催者：Tivoliの閉鎖日・アクセス（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/de/seiten/anfahrt/"
+      },
+      {
+        "title": "Centre Charlemagne：中央駅・バスからのアクセス（2026年12月6日確認）",
+        "url": "https://centre-charlemagne.eu/besuch/anfahrt/"
+      },
+      {
+        "title": "アーヘン大聖堂：通常・特別見学時間（2026年12月6日確認）",
+        "url": "https://www.aachenerdom.de/oeffnungszeiten/"
+      },
+      {
+        "title": "アーヘン大聖堂：見学・有料ツアー・予約（2026年12月6日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-besichtigung/"
+      },
+      {
+        "title": "大聖堂宝物館：開館時間・休館日（2026年12月6日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/"
+      },
+      {
+        "title": "大聖堂宝物館：2026年9月改定後の料金（2026年12月6日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/"
+      },
+      {
+        "title": "アーヘン市庁舎：見学・入場料（2026年12月6日確認）",
+        "url": "https://rathaus-aachen.de/besuch/besucherinformationen/"
+      },
+      {
+        "title": "アーヘン市：市庁舎の閉館・利用制限（2026年12月6日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/"
+      },
+      {
+        "title": "アーヘン観光局：カッチュホーフの歴史（2026年12月6日確認）",
         "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/"
       },
       {
-        "title": "アーヘン市：プリンテンと旧市街",
-        "url": "https://www.aachen.de/aachen-entdecken/typisch-aachen/printen-bend-und-altstadtflair/"
+        "title": "アーヘン観光局：プリンテンの種類・郷土菓子（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/aachener-spezialitaeten/"
       }
     ],
     "related_articles": [
-      "christmas-post-germany-to-japan-2026",
-      "nrw-christmas-opening-hours-2026",
       "aachen-day-trip",
       "cologne-christmas-markets-2026-guide",
       "christmas-markets-duesseldorf",
+      "christmas-market-phrases",
+      "christmas-market-food-guide",
       "gluehwein-christmas-market-guide",
-      "nuremberg-christkindlesmarkt-2026-guide",
-      "essen-motor-show-2026-guide"
+      "nrw-christmas-opening-hours-2026"
     ],
     "city": "アーヘン",
-    "location": "市庁舎前のマルクト広場、カッチュホーフ、大聖堂周辺",
+    "location": "①市庁舎前広場（Markt）、②カッチュホーフ、③ミュンスター広場と周辺の通り",
     "event_date": "2026-11-20〜2026-12-23",
-    "next_review": "2026-11-19",
+    "next_review": "2026-12-12",
     "tags": [
       "クリスマスマーケット",
       "アーヘン",
-      "2026年11月",
       "2026年12月",
       "アドベント",
       "冬"
@@ -6344,17 +6390,17 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-05",
-    "last_verified": "2026-11-21",
+    "updated_at": "2026-12-06",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
-    "official_url": "https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/",
-    "image": "/assets/img/events/aachen-christmas-market-2026-guide.webp",
-    "image_alt": "2008年撮影のアーヘンのクリスマスマーケットの実写真",
-    "image_caption": "2008年12月撮影のアーヘンの過去の会場風景。2026年の実際の屋台配置とは異なる場合があります。",
-    "image_credit": "Wikimedia Commons / Amel / CC BY-SA 3.0",
+    "official_url": "https://aachenweihnachtsmarkt.de/",
+    "image": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+    "image_alt": "大きなプリンテン人形と看板が迎えるアーヘン・クリスマスマーケットの入口",
+    "image_caption": "市庁舎前広場のクリスマスマーケット入口（2026年撮影）。",
+    "image_credit": "Grunpfnul / CC BY-SA 4.0",
     "url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "markdown_path": "/content/events/aachen-christmas-market-2026-guide.md",
-    "image_url": "/assets/img/events/aachen-christmas-market-2026-guide.webp",
+    "image_url": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
     "home_visible": true,
     "home_order": 6,
     "hub_visible": true,
@@ -6363,9 +6409,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-26"
+      "reviewed_by": "J-Connect editorial — organiser, tourism, city, ASEAG and attraction primary sources checked",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-12"
     }
   },
   {
@@ -6959,7 +7005,7 @@
     "id": "E031",
     "url": "/germany/ja/events/stuttgart-christmas-market-2026-guide/",
     "markdown_path": "/content/events/stuttgart-christmas-market-2026-guide.md",
-    "image_url": "/assets/img/events/stuttgart-christmas-market-2026-guide.webp",
+    "image_url": "/assets/img/events/stuttgart-rooftops-real-20261206.webp",
     "home_visible": true,
     "home_order": 12,
     "hub_visible": true,
@@ -6968,30 +7014,30 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_due": "2026-11-24"
+      "reviewed_by": "J-Connect Global editorial: 2026 official sources, four venues, photo rights and bilingual guide review",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-12"
     },
     "published": true,
-    "title": "シュトゥットガルトのクリスマスマーケット2026｜屋根の上の小さな冬景色を見上げる市",
+    "title": "シュトゥットガルトのクリスマスマーケット完全ガイド",
     "category": "季節行事",
-    "summary": "2026年11月25日〜12月23日のシュトゥットガルト・クリスマスマーケットを案内。1692年に記録が残る歴史、屋台の屋根を飾る冬景色、開幕式と営業時間を紹介します。",
+    "summary": "シュトゥットガルトのクリスマスマーケットを、屋根飾りの実写真と4広場の地図で紹介。2026年11月25日〜12月23日の営業時間、骨董市、子どもの乗り物と飾り付け体験、郷土料理、徒歩コース、年末年始の観覧車まで案内します。",
     "status": "published",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/stuttgart-christmas-market-2026-guide/",
     "tags": [
       "クリスマスマーケット",
       "シュトゥットガルト",
-      "バーデン＝ヴュルテンベルク",
-      "2026年11月",
       "2026年12月",
-      "アドベント"
+      "アドベント",
+      "冬"
     ],
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "related_articles": [
+      "christmas-market-phrases",
+      "christmas-market-food-guide",
       "gluehwein-christmas-market-guide",
-      "christmas-tree-origin-germany",
       "frankfurt-christmas-market-2026-guide",
       "dresden-striezelmarkt-2026-guide",
       "nuremberg-christkindlesmarkt-2026-guide",
@@ -6999,41 +7045,85 @@
     ],
     "content_type": "event",
     "city": "シュトゥットガルト",
-    "location": "旧宮殿周辺のシラー広場、マルクト広場、シュロス広場、カール広場",
+    "location": "マルクト広場、シラー広場、シュロス広場、カール広場",
     "event_date": "2026-11-25〜2026-12-23",
     "official_url": "https://www.stuttgarter-weihnachtsmarkt.de/",
     "official_sources": [
       {
-        "title": "シュトゥットガルト・クリスマスマーケット公式サイト（2026年の日程）",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/"
+        "title": "主催者：2026年の会期・営業時間（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/"
       },
       {
-        "title": "公式サイト：開幕式の案内",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/general/official-opening-ceremony"
+        "title": "主催者：2026年の会場図（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf"
       },
       {
-        "title": "公式サイト：営業時間・案内所",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/service"
+        "title": "主催者：2026年の公式フライヤー・開幕特例（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2026/Flyer/WM_26_Flyer.pdf"
       },
       {
-        "title": "公式サイト：市の歴史",
+        "title": "主催者：屋台の屋根飾り（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/budenzauber/"
+      },
+      {
+        "title": "主催者：いちばん美しい屋台の投票（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/schoenster-stand"
+      },
+      {
+        "title": "Märkte Stuttgart：2026年の骨董・工芸市（2026年12月6日確認）",
+        "url": "https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt/"
+      },
+      {
+        "title": "主催者：子どものメルヘンランド（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/fuer-kinder/kinder-maerchenland"
+      },
+      {
+        "title": "主催者：2026年の体験・見どころ資料（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2026/Pinfos/26_11_20_Pinfo_Stuttgarter_Weihnachtsmarkt_Highlights.pdf"
+      },
+      {
+        "title": "主催者：2026年の出店一覧（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/interaktiver-lageplan/"
+      },
+      {
+        "title": "主催者：2026年のベジタリアン・ヴィーガン料理一覧（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Liste_Vegan-vegetarisch.pdf"
+      },
+      {
+        "title": "主催者：旧宮殿中庭の日別コンサート（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/konzerte/innenhof-des-alten-schlosses"
+      },
+      {
+        "title": "主催者：大観覧車の2026/27年日程・料金（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/riesenrad-auf-dem-schlossplatz"
+      },
+      {
+        "title": "主催者：市の歴史（2026年12月6日確認）",
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/general/history"
       },
       {
-        "title": "公式サイト：数字で見るクリスマスマーケット",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/general/interesting-facts/"
+        "title": "主催者：市場案内所（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/service"
       },
       {
-        "title": "公式サイト：屋台の屋根飾り",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/budenzauber/"
+        "title": "観光局：観光案内所の場所・2026年特別時間（2026年12月6日確認）",
+        "url": "https://www.stuttgart-tourist.de/a-tourist-information-i-punkt-stuttgart"
+      },
+      {
+        "title": "シュトゥットガルト市：2026年の交通規制・P+R（2026年12月6日確認）",
+        "url": "https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/verkehrshinweise-zum-stuttgarter-weihnachtsmarkt"
+      },
+      {
+        "title": "主催者：段差・バリアフリートイレ（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/service/infos-fuer-menschen-mit-behinderung"
       }
     ],
-    "image": "/assets/img/events/stuttgart-christmas-market-2026-guide-photo-20261202.webp",
-    "image_alt": "冬の飾りを屋台の屋根に載せたドイツのクリスマスマーケットのイメージ",
-    "next_review": "2026-11-24",
+    "image": "/assets/img/events/stuttgart-rooftops-real-20261206.webp",
+    "image_alt": "人形や光るトナカイが屋根を飾る、シュトゥットガルトのクリスマスマーケットの屋台",
+    "next_review": "2026-12-12",
     "source_type": "manual",
-    "image_caption": "AI生成の編集イメージ。冬の飾りを屋台の屋根に載せたドイツのクリスマスマーケットのイメージ。",
-    "image_credit": "J-Connect"
+    "image_caption": "屋根の上にも小さな冬景色が続く、シュトゥットガルトの屋台。",
+    "image_credit": "in.Stuttgart / Thomas Niedermüller"
   },
   {
     "slug": "dresden-striezelmarkt-2026-guide",

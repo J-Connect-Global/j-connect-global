@@ -487,7 +487,7 @@
       "article_slug": "aachen-christmas-market-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/aachen-christmas-market-2026-guide/",
       "official_sources": [
-        "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+        "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
         "https://www.aachen-tourismus.de/service/faq/"
       ],
       "venues": [
@@ -509,7 +509,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-1",
@@ -549,7 +549,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-2",
@@ -589,7 +589,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-3",
@@ -658,7 +658,8 @@
       "name_en": "Aachen",
       "article_path": "content/events/aachen-christmas-market-2026-guide.md",
       "article_path_en": "content/english/events/aachen-christmas-market-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/aachen-christmas-market-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/aachen-christmas-market-2026-guide/",
+      "event_information_verified_on": "2026-12-06"
     },
     {
       "city": "neuss",

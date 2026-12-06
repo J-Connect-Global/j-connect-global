@@ -53,7 +53,7 @@ for (const edition of ['ja', 'en']) {
     await expect(header.locator('.article-edition')).toHaveText(edition === 'ja' ? '2026年12月版' : 'December 2026 edition');
     await expect(header.locator('.article-summary, .article-freshness, .article-ai-notice, time')).toHaveCount(0);
     await expect(header.locator('a.article-ai-link')).toHaveAttribute('href', `/germany/${edition}/about/#ai-policy`);
-    await expect(header.locator('a.article-ai-link')).toHaveText(edition === 'ja' ? 'AIを活用して制作' : 'Created with AI assistance');
+    await expect(header.locator('a.article-ai-link')).toHaveText(edition === 'ja' ? 'AIを活用して制作' : 'Made with AI assistance');
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /11月/ : /November/i })).toHaveCount(0);
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /^2026年12月$/ : /^December 2026$/ })).toHaveCount(1);
     await expect(page.locator('link[rel="stylesheet"][href^="/assets/css/cologne-guide.css?"]')).toHaveCount(1);

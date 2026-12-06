@@ -2,11 +2,17 @@ name: Validate content
 
 on:
   push:
-    branches-ignore: [german-audio-store]
+    branches: [main]
   pull_request:
   workflow_dispatch:
   schedule:
     - cron: '15 3 * * 0'
+
+# Different PRs remain independent. Only a newer run for the same PR cancels
+# obsolete validation; non-PR runs use their own group and do not serialize main.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read

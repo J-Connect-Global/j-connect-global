@@ -256,6 +256,8 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Wo ist die Toilette?**（トイレはどこですか？）
 
+グリューワインの注文やカップの返却、お土産を買うときのやり取りは、[クリスマスマーケットで使えるドイツ語](/germany/ja/learn-german/christmas-market-phrases/)で練習できます。音声付きの実践会話を、出発前の準備に役立ててください。
+
 ## スケートリンク・観覧車・体験
 
 ### スケート：③ ホイマルクト（Heumarkt） [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln)

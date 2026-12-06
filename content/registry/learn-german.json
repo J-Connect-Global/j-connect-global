@@ -1400,5 +1400,68 @@
       "ja": "コーヒーを1杯お願いします。"
     },
     "image_url": "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
+  },
+  {
+    "id": "G032",
+    "title": "ドイツのクリスマスマーケットで使えるドイツ語｜グリューワインの注文・Pfand・屋台グルメ・お土産の実践会話",
+    "slug": "christmas-market-phrases",
+    "category": "季節・あいさつ",
+    "content_type": "phrase",
+    "summary": "クリスマスマーケットで使えるドイツ語をA1〜B1向けに解説。グリューワイン、Pfandの返却、屋台料理、食材確認、手工芸品、子連れの訪問、誘い方を日独対訳のフレーズ・語彙・実践会話・練習問題で学びます。",
+    "url": "/germany/ja/learn-german/christmas-market-phrases/",
+    "markdown_path": "/content/learn-german/christmas-market-phrases.md",
+    "published": true,
+    "status": "published",
+    "published_at": "2026-12-06",
+    "updated_at": "2026-12-06",
+    "last_verified": "2026-12-06",
+    "tags": ["クリスマスマーケット", "グリューワイン", "Pfand", "屋台グルメ", "買い物", "A1", "A2", "B1"],
+    "home_visible": false,
+    "home_order": 1,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "canonical_url": "/germany/ja/learn-german/christmas-market-phrases/",
+    "situation": ["shopping"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2", "B1"],
+    "skill": ["speaking", "listening", "reading"],
+    "duration": ["30min"],
+    "official_sources": [
+      {
+        "title": "ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"
+      },
+      {
+        "title": "ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/"
+      },
+      {
+        "title": "Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）",
+        "url": "https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html"
+      },
+      {
+        "title": "Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）",
+        "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit"
+      }
+    ],
+    "disclaimer_type": "language_learning",
+    "related_articles": ["cafe-restaurant-phrases", "christmas-new-year-greetings", "travel-german-phrases", "shopping-phrases"],
+    "related_living_guides": [],
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "AI-assisted editorial draft; independent review pending",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-11-01"
+    },
+    "image": "/assets/img/events/gluehwein-christmas-market-guide.webp",
+    "image_alt": "オスナブリュックのクリスマスマーケットのグリューワイン（2015年撮影）",
+    "image_caption": "2015年のクリスマスマーケットの参考写真。撮影：Basotxerri / Wikimedia Commons / CC BY-SA 4.0。",
+    "image_credit": "Wikimedia Commons / Basotxerri / CC BY-SA 4.0",
+    "image_url": "/assets/img/events/gluehwein-christmas-market-guide.webp",
+    "home_phrase": {
+      "de": "Einen Glühwein, bitte.",
+      "ja": "グリューワインを1杯お願いします。"
+    }
   }
 ]

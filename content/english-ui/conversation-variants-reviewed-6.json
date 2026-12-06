@@ -1,0 +1,286 @@
+{
+  "christmas-market-phrases--会話例1-グリューワインを2種類頼む": [
+    {
+      "source_sha256": "44abdf0f32b1c951b49abcc55e04febce4136289a9489fa1fc562d06b4c0a1e7",
+      "title": "Ask about white mulled wine and spices",
+      "turns": [
+        "Good evening! What can I get you?",
+        "Do you have white mulled wine?",
+        "Yes, with cinnamon and orange.",
+        "Two of those, please, without an extra shot.",
+        "Would you like anything else?",
+        "No, thanks. That's enough.",
+        "There is also a deposit on both mugs.",
+        "How much is the deposit per mug?",
+        "Three euros per mug."
+      ]
+    },
+    {
+      "source_sha256": "6ccc1ff7fba5b6996b28b0f2ee011384aec10159cd2c0864b42ebc0c54096499",
+      "title": "Ask about red and rosé mulled wine",
+      "turns": [
+        "Hello! We have red and rosé mulled wine.",
+        "Which one is less sweet?",
+        "Our rosé is a little less sweet.",
+        "I'll take one rosé and one red.",
+        "With or without an extra shot?",
+        "Both without, please.",
+        "There is also a deposit on both mugs.",
+        "How much is the deposit per mug?",
+        "Three euros per mug."
+      ]
+    }
+  ],
+  "christmas-market-phrases--会話例2-アルコールなしの飲み物を確認する": [
+    {
+      "source_sha256": "289ae653313918f8abf5b81d70ca06fcf0570edb11665d89f03b64e7a7578d2b",
+      "title": "Choose hot chocolate",
+      "turns": [
+        "Do you have hot chocolate without alcohol?",
+        "Yes, the regular hot chocolate contains no alcohol.",
+        "Can I get it without cream?",
+        "Of course. Would you like cinnamon?",
+        "No, thanks. Just the chocolate.",
+        "Certainly.",
+        "Is the mug very hot?",
+        "Yes, please be careful.",
+        "Thanks for the warning."
+      ]
+    },
+    {
+      "source_sha256": "727aeb07b1651b92a7592ad1a002fd0e1728754caf4b20e7188f55a32efd8a15",
+      "title": "Check the punch ingredients",
+      "turns": [
+        "Is this apple punch completely alcohol-free?",
+        "Yes, we use apple juice and spices.",
+        "Does it contain no rum either?",
+        "No, there is no rum in it.",
+        "Great, one apple punch, please.",
+        "Certainly, one moment please.",
+        "Is the mug very hot?",
+        "Yes, please be careful.",
+        "Thanks for the warning."
+      ]
+    }
+  ],
+  "christmas-market-phrases--会話例3-料金とpfandを確認する": [
+    {
+      "source_sha256": "b7da2ba29c59952acd1cebb641938de4c815dfa97181a1d9bfe638329c2614b1",
+      "title": "Understand included and extra deposits",
+      "turns": [
+        "This says six euros including the deposit. Is that right?",
+        "Yes, four euros for the punch and two euros deposit.",
+        "How much do I get back on return?",
+        "Two euros per mug.",
+        "One punch, then, please.",
+        "Certainly, that's six euros.",
+        "Can I pay by card?",
+        "Yes, you can here.",
+        "Great, thank you."
+      ]
+    },
+    {
+      "source_sha256": "1168dde150ecc9ac5fe153ce28d6a76aefb9758add2dbf0e34f800bb5036f3e1",
+      "title": "Check the total for two drinks",
+      "turns": [
+        "We'd like two mulled wines. How much altogether?",
+        "Five euros each, plus a three-euro deposit per mug.",
+        "So sixteen euros for both?",
+        "Exactly, six euros of that is the deposit.",
+        "Do we get the deposit back at this stall?",
+        "Yes, just return both mugs to us.",
+        "Can I pay by card?",
+        "Yes, you can here.",
+        "Great, thank you."
+      ]
+    }
+  ],
+  "christmas-market-phrases--会話例4-カップを返却して記念品の扱いを聞く": [
+    {
+      "source_sha256": "549783a1f78dcd7403ca1b57b443c0729fd241ad7f1f496b1f8a7bb8646905f2",
+      "title": "When you have lost the deposit token",
+      "turns": [
+        "Unfortunately, I've lost my deposit token.",
+        "Do you still have the mug?",
+        "Yes. Can I still return it?",
+        "Unfortunately, we cannot refund the deposit without the token here.",
+        "I understand. Thanks for the information.",
+        "You're welcome. Do you have another question?",
+        "Can I buy an unused mug as well?",
+        "Yes, please ask at the till at the front."
+      ]
+    },
+    {
+      "source_sha256": "9b8d5337b6b4d4493ac8ce8e25257faa070e507f6bb446b94f5ee1dd5a1c1aeb",
+      "title": "Ask whether another stall accepts returns",
+      "turns": [
+        "Can I return this mug to you?",
+        "Which stall is it from?",
+        "From the stall next to the stage.",
+        "Then please go back there.",
+        "Understood, thank you for your help.",
+        "You're welcome. Do you have another question?",
+        "Can I buy an unused mug as well?",
+        "Yes, please ask at the till at the front."
+      ]
+    }
+  ],
+  "christmas-market-phrases--会話例5-料理の量とトッピングを指定する": [
+    {
+      "source_sha256": "2ec2930405bd7461f050ce2cba7988d5581dada3f7ba075628591d44202d8f6d",
+      "title": "Choose toppings for bratwurst",
+      "turns": [
+        "One bratwurst in a roll, please.",
+        "Mustard or ketchup?",
+        "Mustard, please. Is the sausage spicy?",
+        "No, it is mild.",
+        "Good. Can I pay now?",
+        "Yes, certainly.",
+        "May I have a napkin as well?",
+        "Of course, here you are.",
+        "Thank you, have a lovely evening!"
+      ]
+    },
+    {
+      "source_sha256": "c3043d2c4868cab16ba1748f8bdd35b2b108191fd629bbeb677c32b00e7c95ea",
+      "title": "Share a fried flatbread",
+      "turns": [
+        "We'd like to share a lángos. What do you recommend?",
+        "The one with cheese and garlic.",
+        "Without garlic, please. Could you cut it in half?",
+        "Yes, no problem.",
+        "How long do we have to wait?",
+        "About three minutes.",
+        "May I have a napkin as well?",
+        "Of course, here you are.",
+        "Thank you, have a lovely evening!"
+      ]
+    }
+  ],
+  "christmas-market-phrases--会話例6-アレルゲンと共用器具について質問する": [
+    {
+      "source_sha256": "54206bff110258de56110171e75c504075a9db3e79151ceb8299490848ce23eb",
+      "title": "Check dairy and shared equipment",
+      "turns": [
+        "I am allergic to milk. Does the sauce contain milk?",
+        "Yes, it contains cream.",
+        "Is the dish without sauce prepared using the same equipment?",
+        "Yes, unfortunately we cannot rule out cross-contact.",
+        "Then I'd rather not order anything.",
+        "You're welcome to look at our ingredients list.",
+        "Thank you, I'd rather check it myself.",
+        "Of course, take your time."
+      ]
+    },
+    {
+      "source_sha256": "bf80f18b286bde6c1f64cbd7eabcd09246ecf7eb6370c8da8da65a34f811f7a0",
+      "title": "Check gluten and shared frying oil",
+      "turns": [
+        "Is this dish gluten-free?",
+        "The ingredients are gluten-free, but we use the same fryer.",
+        "Can you rule out gluten contamination?",
+        "No, we cannot guarantee that.",
+        "Thank you. Then I'll skip it.",
+        "You're welcome to look at our ingredients list.",
+        "Thank you, I'd rather check it myself.",
+        "Of course, take your time."
+      ]
+    }
+  ],
+  "christmas-market-phrases--会話例7-手工芸品を選んで贈り物にする": [
+    {
+      "source_sha256": "6a57d11332eb8a604430057515e24b150979bee2996ff7ee773fbbecbcce49e4",
+      "title": "Choose a wooden nutcracker",
+      "turns": [
+        "I'm looking for a small nutcracker. Is this one made of wood?",
+        "Yes, it's made of wood.",
+        "Where was it made?",
+        "In a workshop in the Ore Mountains.",
+        "I'll take it. As a gift, please.",
+        "Certainly.",
+        "Could you wrap it securely so it won't break?",
+        "Yes, we have paper and a box for that.",
+        "Perfect, thank you."
+      ]
+    },
+    {
+      "source_sha256": "8d8b15be4d591bcf816eab7c01e6fc177b9fb0e340fbf9ccbde913c4ba147959",
+      "title": "Buy two handmade decorations",
+      "turns": [
+        "Are these small stars handmade?",
+        "Yes, they're made of glass.",
+        "Do you also have them in gold?",
+        "Yes, here are two gold ones.",
+        "I'd like both, please.",
+        "Certainly, I'll wrap them individually.",
+        "Could you wrap it securely so it won't break?",
+        "Yes, we have paper and a box for that.",
+        "Perfect, thank you."
+      ]
+    }
+  ],
+  "christmas-market-phrases--会話例8-子ども向けの乗り物を確認する": [
+    {
+      "source_sha256": "f36b55001edc4338da6c103e1d8941accdaece3ba590f9cb5e2dfb7e1ebdb43c",
+      "title": "Ask about the price and height restrictions",
+      "turns": [
+        "How much is one Ferris wheel ride?",
+        "The prices are displayed at the ticket booth.",
+        "Is there a minimum height for children?",
+        "Please read the instructions at the entrance.",
+        "Can a parent accompany the child?",
+        "Yes, that's possible on this Ferris wheel.",
+        "Roughly how long does one ride last?",
+        "It's on the sign at the ticket booth.",
+        "Thanks, we'll check there."
+      ]
+    },
+    {
+      "source_sha256": "f7b094ddc3b613e8066a8da794b574eea2d6e4c7f233a1016a7340e12dfb3e38",
+      "title": "Ask about a stroller and a waiting area",
+      "turns": [
+        "Can we leave the stroller here?",
+        "Please ask at the ticket booth first.",
+        "Where does the queue start?",
+        "Over there, to the right of the entrance.",
+        "Can we wait there together?",
+        "Yes, please keep the passage clear.",
+        "Roughly how long does one ride last?",
+        "It's on the sign at the ticket booth.",
+        "Thanks, we'll check there."
+      ]
+    }
+  ],
+  "christmas-market-phrases--会話例9-友人と待ち合わせて市場を歩く": [
+    {
+      "source_sha256": "9a5f0986ee7d8eefe0c2b19b1faf8b80f9384583691914fc0cf9e2881d91d0c2",
+      "title": "Arrange to meet after work",
+      "turns": [
+        "Shall we go to the Christmas market after work?",
+        "Sure. When do you finish?",
+        "Around six. Shall we meet at the entrance?",
+        "Yes, I'll send you my location.",
+        "Great, then let's get something to eat there.",
+        "Sounds good, see you later!",
+        "Oh, and what if it rains?",
+        "Then we'll message each other shortly beforehand.",
+        "Good idea. See you then!"
+      ]
+    },
+    {
+      "source_sha256": "f08d94dad30484df803b4e08deee63b2af2d13c951daec9e70c741bcf4c03cdc",
+      "title": "Choose a quieter market",
+      "turns": [
+        "It's quite crowded here. Shall we go somewhere else?",
+        "Yes, the smaller market is probably cosier.",
+        "How do we get there?",
+        "On foot, it's not far.",
+        "Great, let's have a children's punch there.",
+        "I'd love to. Let's go!",
+        "Oh, and what if it rains?",
+        "Then we'll message each other shortly beforehand.",
+        "Good idea. See you then!"
+      ]
+    }
+  ]
+}

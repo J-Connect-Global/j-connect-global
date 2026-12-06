@@ -42,21 +42,35 @@
     "height": 1100
   },
   "rendering": {},
+  "legend_text": "①観覧車／②〜⑦は主催者の6市場",
+  "revision_date": "2026-12-06",
   "pins": [
     {
       "number": 1,
+      "id": "duesseldorf-wheel-of-vision",
+      "lat": 51.227027358533,
+      "lon": 6.7712849378586,
+      "x": 295.53633888549166,
+      "y": 507.80508254892754,
+      "radius": 5.550087591728214,
+      "stroke_width": 1.2,
+      "halo_radius": 6.050087591728214,
+      "font_size": 9
+    },
+    {
+      "number": 2,
       "id": "duesseldorf-1",
       "lat": 51.226923,
       "lon": 6.771376,
       "x": 301.81818181815777,
       "y": 519.3008660892766,
-      "radius": 12,
-      "stroke_width": 2.3,
-      "halo_radius": 16,
-      "font_size": 15
+      "radius": 5.550087591728214,
+      "stroke_width": 1.2,
+      "halo_radius": 6.050087591728214,
+      "font_size": 9
     },
     {
-      "number": 2,
+      "number": 3,
       "id": "duesseldorf-2",
       "lat": 51.225808,
       "lon": 6.772028,
@@ -68,7 +82,7 @@
       "font_size": 15
     },
     {
-      "number": 3,
+      "number": 4,
       "id": "duesseldorf-3",
       "lat": 51.22633,
       "lon": 6.78037,
@@ -80,7 +94,7 @@
       "font_size": 15
     },
     {
-      "number": 4,
+      "number": 5,
       "id": "duesseldorf-4",
       "lat": 51.2276,
       "lon": 6.7834,
@@ -92,7 +106,7 @@
       "font_size": 15
     },
     {
-      "number": 5,
+      "number": 6,
       "id": "duesseldorf-5",
       "lat": 51.22664,
       "lon": 6.7835,
@@ -104,7 +118,7 @@
       "font_size": 15
     },
     {
-      "number": 6,
+      "number": 7,
       "id": "duesseldorf-6",
       "lat": 51.22528,
       "lon": 6.77929,
@@ -118,7 +132,7 @@
   ],
   "secondary_pins": [
     {
-      "number": 2,
+      "number": 3,
       "id": "duesseldorf-2-secondary-1",
       "lat": 51.2253208,
       "lon": 6.7745501,
@@ -130,7 +144,7 @@
       "font_size": 15
     },
     {
-      "number": 4,
+      "number": 5,
       "id": "duesseldorf-4-secondary-1",
       "lat": 51.2274851,
       "lon": 6.7814212,
@@ -146,6 +160,50 @@
   "labels": [
     {
       "number": 1,
+      "x": 46,
+      "y": 631.9840007384028,
+      "w": 254.67999267578125,
+      "h": 75,
+      "cost": 36.47921883063453,
+      "title_text": "ブルク広場・観覧車",
+      "place_text": "Wheel of Vision",
+      "title_lines": [
+        "ブルク広場・観覧車"
+      ],
+      "place_lines": [
+        "Wheel of Vision"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "ブルク広場・観覧車",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 196.67999267578125,
+          "ascent": 19,
+          "descent": 3,
+          "max_width": 196.67999267578125,
+          "baseline_y": 659.9840007384028
+        },
+        {
+          "kind": "place",
+          "text": "Wheel of Vision",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 108.31999969482422,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 196.67999267578125,
+          "baseline_y": 687.9840007384028
+        }
+      ]
+    },
+    {
+      "number": 2,
       "x": 353.9133593783177,
       "y": 380.17411751303507,
       "w": 290.2200012207031,
@@ -189,12 +247,12 @@
       ]
     },
     {
-      "number": 2,
-      "x": 77.92141385365471,
-      "y": 664.676042900403,
+      "number": 3,
+      "x": 356.7958369573855,
+      "y": 779.6238732871693,
       "w": 234,
       "h": 75,
-      "cost": 29.39687317342549,
+      "cost": 38.92081191342236,
       "title_text": "旧市街マーケット",
       "place_text": "Altstadt-Markt",
       "title_lines": [
@@ -216,7 +274,7 @@
           "ascent": 19,
           "descent": 3,
           "max_width": 176,
-          "baseline_y": 692.676042900403
+          "baseline_y": 807.6238732871693
         },
         {
           "kind": "place",
@@ -228,12 +286,12 @@
           "ascent": 11,
           "descent": 0,
           "max_width": 176,
-          "baseline_y": 720.676042900403
+          "baseline_y": 835.6238732871693
         }
       ]
     },
     {
-      "number": 3,
+      "number": 4,
       "x": 957.1359029633509,
       "y": 607.1754180418062,
       "w": 254.89999389648438,
@@ -277,7 +335,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 5,
       "x": 887.2834048169084,
       "y": 297.22436857968654,
       "w": 234,
@@ -321,7 +379,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 6,
       "x": 1095.5399932861328,
       "y": 743.9449422372131,
       "w": 298.4600067138672,
@@ -365,12 +423,12 @@
       ]
     },
     {
-      "number": 6,
-      "x": 499.403443451439,
-      "y": 764.4115100046132,
+      "number": 7,
+      "x": 857.7586155184348,
+      "y": 837.7847614283717,
       "w": 296.25999450683594,
       "h": 75,
-      "cost": 40.417161944301924,
+      "cost": 42.454859691397616,
       "title_text": "ウィンター・ヴィレッジ",
       "place_text": "The Winter Village",
       "title_lines": [
@@ -392,7 +450,7 @@
           "ascent": 19,
           "descent": 3,
           "max_width": 238.25999450683594,
-          "baseline_y": 792.4115100046132
+          "baseline_y": 865.7847614283717
         },
         {
           "kind": "place",
@@ -404,7 +462,7 @@
           "ascent": 11,
           "descent": 4,
           "max_width": 238.25999450683594,
-          "baseline_y": 820.4115100046132
+          "baseline_y": 893.7847614283717
         }
       ]
     }
@@ -413,60 +471,6 @@
   "text_overflows": [],
   "overlaps": [],
   "supplemental_places": [
-    {
-      "id": "duesseldorf-wheel-of-vision",
-      "lat": 51.227027358533,
-      "lon": 6.7712849378586,
-      "x": 295.53633888549166,
-      "y": 507.80508254892754,
-      "coordinate_sources": [
-        "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
-        "https://www.openstreetmap.org/relation/7360802"
-      ],
-      "sprite": "ferris-wheel",
-      "box": {
-        "x": 64.57439810836607,
-        "y": 527.7670233260532,
-        "w": 177,
-        "h": 52
-      },
-      "title_text": "ブルク広場・観覧車",
-      "place_text": "Wheel of Vision",
-      "title_lines": [
-        "ブルク広場・観覧車"
-      ],
-      "place_lines": [
-        "Wheel of Vision"
-      ],
-      "text_padding_left": 12,
-      "text_padding_right": 12,
-      "text_measurements": [
-        {
-          "kind": "title",
-          "text": "ブルク広場・観覧車",
-          "font_size": 17,
-          "font_family": "Noto Sans CJK JP",
-          "font_weight": 400,
-          "width": 153,
-          "ascent": 16,
-          "descent": 2,
-          "max_width": 153,
-          "baseline_y": 548.7670233260532
-        },
-        {
-          "kind": "place",
-          "text": "Wheel of Vision",
-          "font_size": 13,
-          "font_family": "Noto Sans CJK JP",
-          "font_weight": 400,
-          "width": 91.8499984741211,
-          "ascent": 11,
-          "descent": 0,
-          "max_width": 153,
-          "baseline_y": 570.7670233260532
-        }
-      ]
-    },
     {
       "id": "duesseldorf-koe-on-ice",
       "lat": 51.225811242451,
@@ -532,7 +536,7 @@
       ],
       "sprite": null,
       "box": {
-        "x": 839.744694697613,
+        "x": 636.9568544320567,
         "y": 806.5680836759357,
         "w": 160,
         "h": 52
@@ -577,8 +581,8 @@
   ],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/duesseldorf-christmas-map-2026-ja.webp",
-    "sha256": "8ac88e540973bbf996fb2714be4cec126ee40087904a5938d55c625560aac836",
-    "bytes": 337052,
+    "sha256": "5cfbe29aa1c63e2b361fda159bea7cdada8e6c9518bf636f94c4060939388d33",
+    "bytes": 334168,
     "width": 1440,
     "height": 1100
   }

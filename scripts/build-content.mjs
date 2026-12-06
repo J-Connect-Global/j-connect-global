@@ -33,6 +33,17 @@ const DUESSELDORF_SECTION_ALIASES = new Map([
   ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
   ['2026年の開催日程・営業時間早見表', '2026年の日程-営業時間-アクセス']
 ]);
+// Keep published venue bookmarks when Burgplatz becomes the first numbered stop.
+// Coordinate queries identify the same place independently of its display number.
+const DUESSELDORF_VENUE_ALIASES = new Map([
+  ['51.227027358533,6.7712849378586', '観覧車-ブルク広場-burgplatz-のwheel-of-vision'],
+  ['51.226923,6.771376', '1-ロンカリの川沿いマーケット-roncalli-s-weihnachtspromenade-川辺の灯りとサーカスの世界'],
+  ['51.225808,6.772028', '2-旧市街マーケット-altstadt-markt-市庁舎とフリンガー通りの冬景色'],
+  ['51.22633,6.78037', '3-メルヘンマーケット-märchen-markt-お話と甘い香りを楽しむ広場'],
+  ['51.2276,6.7834', '4-ケーボーゲンのマーケット-kö-bogen-markt-街の建築と手仕事-子どもの体験'],
+  ['51.22664,6.7835', '5-シャドー通りマーケット-schadow-markt-買い物の通りで見つける小さな贈り物'],
+  ['51.22528,6.77929', '6-ウィンター-ヴィレッジ-the-winter-village-ケーニヒスアレーの光と食をゆっくり']
+]);
 const CHRISTMAS_FILM = {
   video: '/assets/video/jc004-christmas-in-germany-720p.mp4',
   poster: '/assets/img/brand/jc004-christmas-in-germany-poster.webp'
@@ -694,6 +705,14 @@ function markdownToHtml(markdown, context) {
       // Keep the two primary saved Düsseldorf section links after the rewrite.
       if (level === 2 && context.item.slug === 'christmas-markets-duesseldorf') {
         const aliasId = DUESSELDORF_SECTION_ALIASES.get(headingText);
+        if (aliasId && !headingIdCounts.has(aliasId)) {
+          headingIdCounts.set(aliasId, 1);
+          headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
+        }
+      }
+      if (level === 3 && headingParts.mapHref && context.item.slug === 'christmas-markets-duesseldorf') {
+        const query = new URL(headingParts.mapHref).searchParams.get('query');
+        const aliasId = DUESSELDORF_VENUE_ALIASES.get(query);
         if (aliasId && !headingIdCounts.has(aliasId)) {
           headingIdCounts.set(aliasId, 1);
           headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;

@@ -42,21 +42,35 @@
     "height": 1100
   },
   "rendering": {},
+  "legend_text": "1: Ferris wheel · 2–7: six market themes",
+  "revision_date": "2026-12-06",
   "pins": [
     {
       "number": 1,
+      "id": "duesseldorf-wheel-of-vision",
+      "lat": 51.227027358533,
+      "lon": 6.7712849378586,
+      "x": 295.53633888549166,
+      "y": 507.80508254892754,
+      "radius": 5.550087591728214,
+      "stroke_width": 1.2,
+      "halo_radius": 6.050087591728214,
+      "font_size": 9
+    },
+    {
+      "number": 2,
       "id": "duesseldorf-1",
       "lat": 51.226923,
       "lon": 6.771376,
       "x": 301.81818181815777,
       "y": 519.3008660892766,
-      "radius": 12,
-      "stroke_width": 2.3,
-      "halo_radius": 16,
-      "font_size": 15
+      "radius": 5.550087591728214,
+      "stroke_width": 1.2,
+      "halo_radius": 6.050087591728214,
+      "font_size": 9
     },
     {
-      "number": 2,
+      "number": 3,
       "id": "duesseldorf-2",
       "lat": 51.225808,
       "lon": 6.772028,
@@ -68,7 +82,7 @@
       "font_size": 15
     },
     {
-      "number": 3,
+      "number": 4,
       "id": "duesseldorf-3",
       "lat": 51.22633,
       "lon": 6.78037,
@@ -80,7 +94,7 @@
       "font_size": 15
     },
     {
-      "number": 4,
+      "number": 5,
       "id": "duesseldorf-4",
       "lat": 51.2276,
       "lon": 6.7834,
@@ -92,7 +106,7 @@
       "font_size": 15
     },
     {
-      "number": 5,
+      "number": 6,
       "id": "duesseldorf-5",
       "lat": 51.22664,
       "lon": 6.7835,
@@ -104,7 +118,7 @@
       "font_size": 15
     },
     {
-      "number": 6,
+      "number": 7,
       "id": "duesseldorf-6",
       "lat": 51.22528,
       "lon": 6.77929,
@@ -118,7 +132,7 @@
   ],
   "secondary_pins": [
     {
-      "number": 2,
+      "number": 3,
       "id": "duesseldorf-2-secondary-1",
       "lat": 51.2253208,
       "lon": 6.7745501,
@@ -130,7 +144,7 @@
       "font_size": 15
     },
     {
-      "number": 4,
+      "number": 5,
       "id": "duesseldorf-4-secondary-1",
       "lat": 51.2274851,
       "lon": 6.7814212,
@@ -147,10 +161,67 @@
     {
       "number": 1,
       "x": 46,
-      "y": 700.2707492170982,
+      "y": 619.4840007384028,
+      "w": 251.8000030517578,
+      "h": 100,
+      "cost": 36.636087873637045,
+      "title_text": "Burgplatz · Ferris wheel",
+      "place_text": "Wheel of Vision",
+      "title_lines": [
+        "Burgplatz · Ferris",
+        "wheel"
+      ],
+      "place_lines": [
+        "Wheel of Vision"
+      ],
+      "text_padding_left": 48,
+      "text_padding_right": 10,
+      "text_measurements": [
+        {
+          "kind": "title",
+          "text": "Burgplatz · Ferris",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 193.8000030517578,
+          "ascent": 18,
+          "descent": 6,
+          "max_width": 193.8000030517578,
+          "baseline_y": 647.4840007384028
+        },
+        {
+          "kind": "title",
+          "text": "wheel",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 66.41999816894531,
+          "ascent": 18,
+          "descent": 0,
+          "max_width": 193.8000030517578,
+          "baseline_y": 672.4840007384028
+        },
+        {
+          "kind": "place",
+          "text": "Wheel of Vision",
+          "font_size": 15,
+          "font_family": "Noto Sans",
+          "font_weight": 400,
+          "width": 108.31999969482422,
+          "ascent": 11,
+          "descent": 0,
+          "max_width": 193.8000030517578,
+          "baseline_y": 700.4840007384028
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "x": 46,
+      "y": 219.3008660892766,
       "w": 290.2200012207031,
       "h": 100,
-      "cost": 46.10368511159177,
+      "cost": 49.214877475387766,
       "title_text": "Roncalli’s riverside market",
       "place_text": "Roncalli’s Weihnachtspromenade",
       "title_lines": [
@@ -173,7 +244,7 @@
           "ascent": 18,
           "descent": 0,
           "max_width": 232.22000122070312,
-          "baseline_y": 728.2707492170982
+          "baseline_y": 247.3008660892766
         },
         {
           "kind": "title",
@@ -185,7 +256,7 @@
           "ascent": 19,
           "descent": 0,
           "max_width": 232.22000122070312,
-          "baseline_y": 753.2707492170982
+          "baseline_y": 272.3008660892766
         },
         {
           "kind": "place",
@@ -197,12 +268,12 @@
           "ascent": 11,
           "descent": 4,
           "max_width": 232.22000122070312,
-          "baseline_y": 781.2707492170982
+          "baseline_y": 300.3008660892766
         }
       ]
     },
     {
-      "number": 2,
+      "number": 3,
       "x": 356.7958369573855,
       "y": 779.6238732871693,
       "w": 250.52000427246094,
@@ -246,7 +317,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 4,
       "x": 957.1359029633509,
       "y": 607.1754180418062,
       "w": 251.30999755859375,
@@ -290,7 +361,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 5,
       "x": 1141.759994506836,
       "y": 305.597620003445,
       "w": 252.24000549316406,
@@ -334,7 +405,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 6,
       "x": 1078.6900024414062,
       "y": 743.9449422372131,
       "w": 315.30999755859375,
@@ -378,7 +449,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 7,
       "x": 857.7586155184348,
       "y": 837.7847614283717,
       "w": 266.82000732421875,
@@ -426,60 +497,6 @@
   "text_overflows": [],
   "overlaps": [],
   "supplemental_places": [
-    {
-      "id": "duesseldorf-wheel-of-vision",
-      "lat": 51.227027358533,
-      "lon": 6.7712849378586,
-      "x": 295.53633888549166,
-      "y": 507.80508254892754,
-      "coordinate_sources": [
-        "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
-        "https://www.openstreetmap.org/relation/7360802"
-      ],
-      "sprite": "ferris-wheel",
-      "box": {
-        "x": 341.80468212200066,
-        "y": 389.41712929779885,
-        "w": 213.60000610351562,
-        "h": 52
-      },
-      "title_text": "Burgplatz · Ferris wheel",
-      "place_text": "Wheel of Vision",
-      "title_lines": [
-        "Burgplatz · Ferris wheel"
-      ],
-      "place_lines": [
-        "Wheel of Vision"
-      ],
-      "text_padding_left": 12,
-      "text_padding_right": 12,
-      "text_measurements": [
-        {
-          "kind": "title",
-          "text": "Burgplatz · Ferris wheel",
-          "font_size": 17,
-          "font_family": "Noto Sans CJK JP",
-          "font_weight": 400,
-          "width": 189.60000610351562,
-          "ascent": 15,
-          "descent": 4,
-          "max_width": 189.60000610351562,
-          "baseline_y": 410.41712929779885
-        },
-        {
-          "kind": "place",
-          "text": "Wheel of Vision",
-          "font_size": 13,
-          "font_family": "Noto Sans CJK JP",
-          "font_weight": 400,
-          "width": 91.8499984741211,
-          "ascent": 11,
-          "descent": 0,
-          "max_width": 189.60000610351562,
-          "baseline_y": 432.41712929779885
-        }
-      ]
-    },
     {
       "id": "duesseldorf-koe-on-ice",
       "lat": 51.225811242451,
@@ -590,8 +607,8 @@
   ],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/duesseldorf-christmas-map-2026-en.webp",
-    "sha256": "2940bc98bb08804bc34a4f4269ebd726bf1e8a44bc3b99d08c2766d2e7e9ee18",
-    "bytes": 338584,
+    "sha256": "53be57b9bfa4a2f8fca9b810529d690738b74d8328ab8131c98e68a52dcd0855",
+    "bytes": 342114,
     "width": 1440,
     "height": 1100
   }

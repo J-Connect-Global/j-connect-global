@@ -1946,16 +1946,16 @@
       ]
     },
     {
-      "source_name": "Visit Düsseldorf / Tourismus NRW",
-      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-altstadt-duesseldorf",
-      "author": "Düsseldorf Tourismus",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_christmas_market_at_Marktplatz.jpg",
+      "author": "Supercarwaar",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
       "files": [
-        "/assets/images/events/duesseldorf-altstadt-real-20261206.webp",
-        "/assets/images/events/duesseldorf-altstadt-real-20261206-768w.webp",
-        "/assets/images/events/duesseldorf-altstadt-real-20261206-480w.webp"
+        "/assets/images/events/duesseldorf-altstadt-wide-real-20261206.webp",
+        "/assets/images/events/duesseldorf-altstadt-wide-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-altstadt-wide-real-20261206-480w.webp"
       ]
     },
     {
@@ -1987,27 +1987,27 @@
     {
       "source_name": "Visit Düsseldorf / Tourismus NRW",
       "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-schadow-markt",
-      "author": "Schadow-Markt Düsseldorf",
+      "author": "Düsseldorf Tourismus",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
       "files": [
-        "/assets/images/events/duesseldorf-schadow-real-20261206.webp",
-        "/assets/images/events/duesseldorf-schadow-real-20261206-768w.webp",
-        "/assets/images/events/duesseldorf-schadow-real-20261206-480w.webp"
+        "/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp",
+        "/assets/images/events/duesseldorf-schadow-wide-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-schadow-wide-real-20261206-480w.webp"
       ]
     },
     {
-      "source_name": "Visit Düsseldorf / Tourismus NRW",
-      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
-      "author": "Visit Düsseldorf, Eugen Shkolnikov",
+      "source_name": "Visit Düsseldorf",
+      "source_url": "https://www.visitduesseldorf.de/en/calendar-of-events/the-winter-village-e4618917b7",
+      "author": "Visit Düsseldorf",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
       "files": [
-        "/assets/images/events/duesseldorf-winter-village-real-20261206.webp",
-        "/assets/images/events/duesseldorf-winter-village-real-20261206-768w.webp",
-        "/assets/images/events/duesseldorf-winter-village-real-20261206-480w.webp"
+        "/assets/images/events/duesseldorf-winter-village-wide-real-20261206.webp",
+        "/assets/images/events/duesseldorf-winter-village-wide-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-winter-village-wide-real-20261206-480w.webp"
       ]
     },
     {

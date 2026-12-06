@@ -1,0 +1,687 @@
+{
+  "schema_version": 1,
+  "city": "munich",
+  "article_id": "E035",
+  "reviewed_on": "2026-12-06",
+  "purpose": "Photo selection, licensing and asset provenance for the Munich Christmas-markets guide. Capture years describe individual archive images, not the 2026 event.",
+  "existing_image_reused": {
+    "role": "venue_1",
+    "file": "/assets/img/events/munich-christmas-markets-2026-guide.webp",
+    "source_name": "Wikimedia Commons — München Marienplatz Weihnachtsmarkt 2013",
+    "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Marienplatz_Weihnachtsmarkt_2013.jpg",
+    "author": "Usien",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "capture_year": 2013,
+    "capture_date_basis": "Existing article and credit ledger; original Commons source supplied and reused.",
+    "visual_review": "Existing asset visually inspected: street-level craft stall with straw ornaments, garlands and market visitors. Distinct from the elevated nighttime hero. Retain existing credit record and do not call it a Town Hall panorama.",
+    "caption_ja": "麦わらの星やオーナメントが並ぶマリエン広場の屋台。2013年撮影。",
+    "caption_en": "Straw stars and ornaments at a Marienplatz stall, photographed in 2013."
+  },
+  "images": [
+    {
+      "role": "hero",
+      "capture_date": "2024-11-25",
+      "caption_ja": "新市庁舎の灯りに包まれるマリエン広場。2024年撮影。",
+      "caption_en": "Marienplatz and the illuminated New Town Hall, photographed in 2024.",
+      "visual_review": "Nighttime elevated view, detailed Town Hall, tree, stalls and visitors. Native 3:2 framing retained; tower tip is outside the original photo. Hero differs from the street-level ornament detail used for venue 1.",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MR_B3A7817.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/MR_B3A7817.jpg",
+      "downloaded_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/MR_B3A7817.jpg/1920px-MR_B3A7817.jpg",
+      "author": "Tanja Wolff",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_verified": true,
+      "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+      "media_type": "photograph",
+      "license_type": "open_license",
+      "downloaded_dimensions": [
+        1920,
+        1281
+      ],
+      "source_sha256": "86d337e1a63e1b212c6790502d24e7709ec5553273fc0bd5363a9f45c7a7c4ed",
+      "files": [
+        "/assets/img/events/munich-christmas-market-hero-20261206.webp",
+        "/assets/img/events/munich-christmas-market-hero-20261206-768w.webp",
+        "/assets/img/events/munich-christmas-market-hero-20261206-480w.webp",
+        "/assets/img/events/munich-christmas-market-hero-20261206-og.jpg"
+      ],
+      "variants": [
+        {
+          "file": "/assets/img/events/munich-christmas-market-hero-20261206.webp",
+          "width": 1440,
+          "height": 961,
+          "bytes": 449380,
+          "quality": 85
+        },
+        {
+          "file": "/assets/img/events/munich-christmas-market-hero-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 126588,
+          "quality": 85
+        },
+        {
+          "file": "/assets/img/events/munich-christmas-market-hero-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 52150,
+          "quality": 85
+        },
+        {
+          "file": "/assets/img/events/munich-christmas-market-hero-20261206-og.jpg",
+          "width": 1200,
+          "height": 630,
+          "bytes": 313577,
+          "quality": 88
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。OG画像のみ1200×630pxへトリミング。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "venue_2",
+      "capture_date": "2025-12-13",
+      "caption_ja": "アルター・ペーターの足元に並ぶクリッペ市の屋台。2025年撮影。",
+      "caption_en": "Nativity-market stalls below the Alter Peter church, photographed in 2025.",
+      "visual_review": "Confirmed Petersplatz/Alter Peter location, distinct tall church and illuminated stalls. Portrait 1104:2088 preserved; do not crop into a landscape image.",
+      "source_name": "Wikimedia Commons — Kripperlmarkt 2025 vor dem Alten Peter",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
+      "downloaded_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
+      "author": "Richard Huber",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rights_verified": true,
+      "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+      "media_type": "photograph",
+      "license_type": "open_license",
+      "downloaded_dimensions": [
+        1104,
+        2088
+      ],
+      "source_sha256": "8e32d4a4ee3d5e31cfbf8ba5295b375dfc943938fe61edfbcb55082bbb865ce7",
+      "files": [
+        "/assets/images/events/munich-kripperlmarkt-20261206.webp",
+        "/assets/images/events/munich-kripperlmarkt-20261206-768w.webp",
+        "/assets/images/events/munich-kripperlmarkt-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-kripperlmarkt-20261206.webp",
+          "width": 1104,
+          "height": 2088,
+          "bytes": 256812,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-kripperlmarkt-20261206-768w.webp",
+          "width": 768,
+          "height": 1453,
+          "bytes": 172114,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-kripperlmarkt-20261206-480w.webp",
+          "width": 480,
+          "height": 908,
+          "bytes": 96828,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "venue_3",
+      "capture_date": "2022-11-24",
+      "caption_ja": "レジデンツの宮殿を背景に、焼きアーモンドやレープクーヘンの屋台が並ぶ。2022年撮影。",
+      "caption_en": "Roasted almonds and gingerbread at a stall in the Residenz courtyard, photographed in 2022.",
+      "visual_review": "Well-exposed close view of warmly lit confectionery stall with palace facade visible at right and a second market hut in the courtyard beyond. No sky-dominated frame; native 4:3 retained with no exposure edits, generated content or crop. Selected after review to replace the darker 2024 wide view.",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Residenz_M%C3%BCnchen_Weihnachtsdorf_09.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Residenz_M%C3%BCnchen_Weihnachtsdorf_09.jpg",
+      "downloaded_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Residenz_M%C3%BCnchen_Weihnachtsdorf_09.jpg/1920px-Residenz_M%C3%BCnchen_Weihnachtsdorf_09.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_verified": true,
+      "capture_date_basis": "Commons file description states 24 November 2022, 11:24:28; the file page EXIF DateTimeOriginal agrees. The 2022-11-27 category name is not the capture date.",
+      "media_type": "photograph",
+      "license_type": "open_license",
+      "downloaded_dimensions": [
+        1920,
+        1440
+      ],
+      "source_sha256": "f7d7995a57533b0673b4fce93d819fad73d99e79e9e72b7c389cd893dffc90cf",
+      "files": [
+        "/assets/images/events/munich-residenz-courtyard-20261206.webp",
+        "/assets/images/events/munich-residenz-courtyard-20261206-768w.webp",
+        "/assets/images/events/munich-residenz-courtyard-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-residenz-courtyard-20261206.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 431312,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-residenz-courtyard-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 140568,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-residenz-courtyard-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 60524,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "venue_4",
+      "capture_date": "2018-12-07",
+      "caption_ja": "木組みの屋台と騎馬像が囲むヴィッテルスバッハ広場。2018年撮影。",
+      "caption_en": "Timber stalls and the equestrian monument on Wittelsbacherplatz, photographed in 2018.",
+      "visual_review": "Whole crowd and timber structures at Wittelsbacherplatz, native 16:9 preserved. Actual market rather than a generic medieval scene.",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mittelalterliches_Adventsspektakel_M%C3%BCnchen_2018_-_1.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mittelalterliches_Adventsspektakel_M%C3%BCnchen_2018_-_1.jpg",
+      "downloaded_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mittelalterliches_Adventsspektakel_M%C3%BCnchen_2018_-_1.jpg",
+      "author": "Ricardalovesmonuments",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_verified": true,
+      "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+      "media_type": "photograph",
+      "license_type": "open_license",
+      "downloaded_dimensions": [
+        4032,
+        2268
+      ],
+      "source_sha256": "918b316ebdfed8b252ad4b910392c7479d0f0c05a3c588f095b7d09c134e044f",
+      "files": [
+        "/assets/images/events/munich-medieval-market-20261206.webp",
+        "/assets/images/events/munich-medieval-market-20261206-768w.webp",
+        "/assets/images/events/munich-medieval-market-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-medieval-market-20261206.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 162302,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-medieval-market-20261206-768w.webp",
+          "width": 768,
+          "height": 432,
+          "bytes": 56978,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-medieval-market-20261206-480w.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 25786,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "venue_5",
+      "capture_date": "2023-12-03",
+      "caption_ja": "雪の日のTollwood。大きなテントとアートが会場を彩る。2023年撮影。",
+      "caption_en": "Tollwood on a snowy day, with festival tents and an art installation, photographed in 2023.",
+      "visual_review": "Clear blue-sky winter view with festival tents, art and St Paul background; native 3:2 retained. Caption dates snow to 2023 and makes no current-weather claim.",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tollwood_M%C3%BCnchen.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Tollwood_M%C3%BCnchen.jpg",
+      "downloaded_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tollwood_M%C3%BCnchen.jpg/1920px-Tollwood_M%C3%BCnchen.jpg",
+      "author": "Edelmauswaldgeist",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "rights_verified": true,
+      "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+      "media_type": "photograph",
+      "license_type": "open_license",
+      "downloaded_dimensions": [
+        1920,
+        1280
+      ],
+      "source_sha256": "9ecb7ec27899c1ba6077246de1e31ccf014dcf8accc38a6ad51daeb1148501cd",
+      "files": [
+        "/assets/images/events/munich-tollwood-20261206.webp",
+        "/assets/images/events/munich-tollwood-20261206-768w.webp",
+        "/assets/images/events/munich-tollwood-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-tollwood-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 187612,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-tollwood-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 61564,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-tollwood-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 26790,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "experience_residenz_puppet",
+      "capture_date": "2024-12-05",
+      "caption_ja": "レジデンツの村の人形劇に集まる家族。2024年撮影。",
+      "caption_en": "Families watching the puppet theatre at the Residenz village, photographed in 2024.",
+      "visual_review": "Puppet-theatre hut, gathered families and decorated palace wall shown together; context retained with no crop. Do not describe this photograph as a 2026 performance record.",
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kasperltheater_im_Weihnachtsdorf_der_Residenz_2024-12-05.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kasperltheater_im_Weihnachtsdorf_der_Residenz_2024-12-05.jpg",
+      "downloaded_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kasperltheater_im_Weihnachtsdorf_der_Residenz_2024-12-05.jpg/1920px-Kasperltheater_im_Weihnachtsdorf_der_Residenz_2024-12-05.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights_verified": true,
+      "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+      "media_type": "photograph",
+      "license_type": "open_license",
+      "downloaded_dimensions": [
+        1920,
+        1280
+      ],
+      "source_sha256": "91607dfe03d2c8c582830530b5a61cfde8aceb7e90861e3a91b9f4cc9c62c8a4",
+      "files": [
+        "/assets/images/events/munich-residenz-puppet-theatre-20261206.webp",
+        "/assets/images/events/munich-residenz-puppet-theatre-20261206-768w.webp",
+        "/assets/images/events/munich-residenz-puppet-theatre-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-residenz-puppet-theatre-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 419872,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-residenz-puppet-theatre-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 127298,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-residenz-puppet-theatre-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 53532,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "experience_tram",
+      "capture_date": "2005-12-13",
+      "caption_ja": "クリスマスの灯りをまとったChristkindltramの歴史写真。2005年撮影。",
+      "caption_en": "A historical photograph of the decorated Christkindltram, taken in 2005.",
+      "visual_review": "Decorated historic tram with passengers, clear recognizable Christkindltram signage. Native 4:3 retained. Historical image does not establish 2026 vehicle, route, fare or timetable.",
+      "source_name": "Wikimedia Commons — Christkindl-tram",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christkindl-tram.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Christkindl-tram.jpg",
+      "downloaded_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Christkindl-tram.jpg",
+      "author": "Heidi Bauer",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "rights_verified": true,
+      "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+      "media_type": "photograph",
+      "license_type": "open_license",
+      "downloaded_dimensions": [
+        1600,
+        1200
+      ],
+      "source_sha256": "e17301455af4cfab327d1665efbc0a24caa4ed98dda46213a6b291f61b196a3a",
+      "files": [
+        "/assets/images/events/munich-christkindltram-20261206.webp",
+        "/assets/images/events/munich-christkindltram-20261206-768w.webp",
+        "/assets/images/events/munich-christkindltram-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-christkindltram-20261206.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 308920,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-christkindltram-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 91502,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-christkindltram-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 42656,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "experience_krampus",
+      "capture_date": "2014-12-14",
+      "caption_ja": "ミュンヘンのKrampus行進で見られる迫力ある仮面。2014年撮影。",
+      "caption_en": "An elaborate mask at Munich’s Krampus procession, photographed in 2014.",
+      "visual_review": "Sharp close-up of masked procession participant with other masks behind. Image is at historical Marienplatz route; do not use image as evidence for current route.",
+      "source_name": "Wikimedia Commons — Krampuslauf am Münchner Marienplatz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Krampuslauf_am_M%C3%BCnchner_Marienplatz.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Krampuslauf_am_M%C3%BCnchner_Marienplatz.jpg",
+      "downloaded_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Krampuslauf_am_M%C3%BCnchner_Marienplatz.jpg/1920px-Krampuslauf_am_M%C3%BCnchner_Marienplatz.jpg",
+      "author": "Alessandro Caproni",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "rights_verified": true,
+      "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+      "media_type": "photograph",
+      "license_type": "open_license",
+      "downloaded_dimensions": [
+        1920,
+        1478
+      ],
+      "source_sha256": "2fb6090e6620dc469f714f2d56aae01a6b458ff520fb3ae446bf8b9b03f52d7c",
+      "files": [
+        "/assets/images/events/munich-krampus-20261206.webp",
+        "/assets/images/events/munich-krampus-20261206-768w.webp",
+        "/assets/images/events/munich-krampus-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-krampus-20261206.webp",
+          "width": 1440,
+          "height": 1108,
+          "bytes": 324720,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-krampus-20261206-768w.webp",
+          "width": 768,
+          "height": 591,
+          "bytes": 94118,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-krampus-20261206-480w.webp",
+          "width": 480,
+          "height": 370,
+          "bytes": 39650,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "venue_6",
+      "source_name": "Pink Christmas · official press photos",
+      "source_url": "https://www.pink-christmas.de/#presse",
+      "original_image_url": "https://www.pink-christmas.de/assets/presse/Pink-Christmas_Foto-Pink-Christmas_02.jpg",
+      "author": "Pink Christmas",
+      "license": "Official press photo; credit required",
+      "license_url": "https://www.pink-christmas.de/#presse",
+      "license_type": "editorial_press_use",
+      "required_credit": "Foto: Pink Christmas",
+      "rights_verified": true,
+      "rights_summary": "Public press-image download explicitly offered for coverage of Pink Christmas. Rights belong to Pink Christmas; publication requires the exact credit Foto: Pink Christmas. This is not a Creative Commons grant.",
+      "capture_date": null,
+      "capture_date_basis": "No capture date stated for this individual press image and no DateTimeOriginal in downloaded JPEG. Current event year and download date are not used as the shooting year.",
+      "caption_ja": "ピンクの光が満ちるシュテファン広場の夜。",
+      "caption_en": "Stephansplatz filled with pink light after dark.",
+      "visual_review": "Whole avenue of illuminated white booths and crowd under pink tree lights. This is the linked official press photograph #02; no AI-styled hero from the current site was substituted.",
+      "media_type": "photograph",
+      "downloaded_dimensions": [
+        3504,
+        2336
+      ],
+      "source_sha256": "a1b8e2ae9c2b74e36a9abdde2856303fd735ff8beb497e5fdeb3b5f8d6945385",
+      "files": [
+        "/assets/images/events/munich-pink-christmas-20261206.webp",
+        "/assets/images/events/munich-pink-christmas-20261206-768w.webp",
+        "/assets/images/events/munich-pink-christmas-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-pink-christmas-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 163838,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-pink-christmas-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 65258,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-pink-christmas-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 30400,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "role": "venue_7",
+      "source_name": "Schwabinger Weihnachtsmarkt · official press photos",
+      "source_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "original_image_url": "https://www.schwabingerweihnachtsmarkt.de/wp-content/gallery/pressefotos-2020/Schwabinger-Weihnachtsmarkt-Foto-Thomas-Giessner-6318.jpg",
+      "author": "Thomas Gießner / Schwabinger Weihnachtsmarkt",
+      "license": "Official press photo; royalty-free with source credit",
+      "license_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "license_type": "editorial_press_use",
+      "required_credit": "© Schwabinger Weihnachtsmarkt · Foto: Thomas Gießner",
+      "rights_verified": true,
+      "rights_summary": "The public press-photo page offers its print-ready images for royalty-free use and requires the source credit © Schwabinger Weihnachtsmarkt. Photographer credit retained as well. This is not a Creative Commons grant.",
+      "capture_date": "2018-12-06",
+      "capture_date_basis": "Downloaded original JPEG EXIF DateTimeOriginal=2018:12:06 16:49:34. The gallery directory pressefotos-2020 is not the capture date.",
+      "caption_ja": "色とりどりの灯りが屋台を照らすシュヴァービングの市。2018年撮影。",
+      "caption_en": "Colourful lights above the Schwabing market stalls, photographed in 2018.",
+      "visual_review": "Elevated blue-hour view of actual market with city-square surroundings, stalls and hand-crafted colourful lamps. Native ratio retained and full context preserved.",
+      "media_type": "photograph",
+      "downloaded_dimensions": [
+        2048,
+        1367
+      ],
+      "source_sha256": "d22ed6b306b7a8275d423bfb9032cd71496540d39439039c0981a71f8a601116",
+      "files": [
+        "/assets/images/events/munich-schwabing-20261206.webp",
+        "/assets/images/events/munich-schwabing-20261206-768w.webp",
+        "/assets/images/events/munich-schwabing-20261206-480w.webp"
+      ],
+      "variants": [
+        {
+          "file": "/assets/images/events/munich-schwabing-20261206.webp",
+          "width": 1440,
+          "height": 961,
+          "bytes": 374050,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-schwabing-20261206-768w.webp",
+          "width": 768,
+          "height": 513,
+          "bytes": 121416,
+          "quality": 85
+        },
+        {
+          "file": "/assets/images/events/munich-schwabing-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 49300,
+          "quality": 85
+        }
+      ],
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "reviewed_on": "2026-12-06"
+    }
+  ],
+  "not_used": [
+    {
+      "source": "Existing hero cover-20261202 and body scene-20261202",
+      "reason": "Known AI imagery. Not reused as real photographs."
+    },
+    {
+      "source": "https://www.munich.travel/en/topics/b2b/news/film-and-photo-service",
+      "reason": "Official Munich Tourism image library was checked; download and item-specific terms require registration. No new account or external contact made."
+    },
+    {
+      "source": "https://www.christkindlmarkt-muenchen.de/himmelswerkstatt",
+      "reason": "Official workshop images credit RAW / Moritz Röder, but no individual reuse grant was found. Site copyright terms require express consent beyond private use."
+    },
+    {
+      "source": "https://www.kindermuseum-muenchen.de/presse/",
+      "reason": "Press images must be requested by email/form. No external message sent. No unlicensed Himmelswerkstatt photo downloaded or published."
+    },
+    {
+      "source": "https://www.mittelaltermarkt-muenchen.de/impressum",
+      "reason": "Official photos have named photographers; use outside statutory limits requires written permission. A verified Commons image is used instead."
+    },
+    {
+      "source": "https://www.tollwood.de/presse/impressionen-winterfestivals/",
+      "reason": "Official media service and editorial-use terms were found, but direct image downloads returned HTTP403. No rights inference from public listing; usable CC0 winter image selected instead."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Stand_am_Kripperlmarkt_am_Rindermarkt.JPG",
+      "reason": "Historical Rindermarkt location does not match the guide current Petersplatz location. Rejected in favour of explicit Petersplatz/Alter Peter 2025 photo."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Tollwood-Zelte.jpg",
+      "reason": "Verified file description says summer 2001 / Olympiapark, so rejected for winter Theresienwiese venue."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Muc_ResidenzWeihnachtsdorf.jpg",
+      "reason": "Download returned HTTP429; no immediate retry or credential changes. Other verified photos provided adequate coverage."
+    },
+    {
+      "source": "https://www.flickr.com/photos/heatheronhertravels/4199142023/",
+      "reason": "Attractive night stall photo downloaded and viewed, but individual CC BY 2.0/commercial-use statement conflicts with current creator profile requesting non-commercial use and email notification; a clear Commons alternative avoids the conflicting terms."
+    },
+    {
+      "source": "https://www.flickr.com/photos/heatheronhertravels/4192261791/",
+      "reason": "Downloaded and viewed; softer older crowded daytime shot, and creator-profile terms conflict with the individual CC BY 2.0 statement. Not used."
+    },
+    {
+      "source": "https://www.dasweihnachtsdorf.de/",
+      "reason": "Official current images examined as possible sources, but site states all rights reserved and offers no public photo reuse grant. No contact made."
+    }
+  ],
+  "all_selected_images_visually_inspected": true,
+  "responsive_checks": {
+    "main_width_max": 1440,
+    "byte_limit": 750000,
+    "webp_480_and_768": true,
+    "no_upscaling": true,
+    "portrait_location_2_ratio_retained": true
+  },
+  "notes": [
+    "Press-photo licenses for Pink Christmas and Schwabinger Weihnachtsmarkt apply to editorial illustration; never label those images CC.",
+    "Retain full market/architecture context. Hero and numbered venue 1 deliberately use different perspectives.",
+    "For portrait venue 2, use contain/height:auto with an appropriate desktop maximum height rather than landscape cropping.",
+    "Photographer names are publicly required attribution; no private user details were included."
+  ],
+  "superseded_images": [
+    {
+      "role": "venue_3",
+      "reason": "Dark market stalls in the previous wide courtyard photo; replaced with a clearer, warmly lit actual stall and palace setting.",
+      "previous": {
+        "role": "venue_3",
+        "capture_date": "2024-12-05",
+        "caption_ja": "レジデンツの中庭に屋台とクリスマスピラミッドが集まる。2024年撮影。",
+        "caption_en": "Market stalls and a Christmas pyramid in the Residenz courtyard, photographed in 2024.",
+        "visual_review": "Wide courtyard, palace facades, Christmas pyramid, stalls and visitors. Native 3:2 ratio maintained; no artificial brightening or reconstruction.",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stehpl%C3%A4tze_und_Buden_vom_Weihnachtsdorf_der_Residenz_2024-12-05.jpg",
+        "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Stehpl%C3%A4tze_und_Buden_vom_Weihnachtsdorf_der_Residenz_2024-12-05.jpg",
+        "downloaded_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Stehpl%C3%A4tze_und_Buden_vom_Weihnachtsdorf_der_Residenz_2024-12-05.jpg",
+        "author": "Strubbl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "rights_verified": true,
+        "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+        "media_type": "photograph",
+        "license_type": "open_license",
+        "downloaded_dimensions": [
+          5472,
+          3648
+        ],
+        "source_sha256": "26f0169f06548aad86079dfd9a1d2917ed01d146adb013c1a841081ac183e09c",
+        "files": [
+          "/assets/images/events/munich-residenz-courtyard-20261206.webp",
+          "/assets/images/events/munich-residenz-courtyard-20261206-768w.webp",
+          "/assets/images/events/munich-residenz-courtyard-20261206-480w.webp"
+        ],
+        "variants": [
+          {
+            "file": "/assets/images/events/munich-residenz-courtyard-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 186476,
+            "quality": 85
+          },
+          {
+            "file": "/assets/images/events/munich-residenz-courtyard-20261206-768w.webp",
+            "width": 768,
+            "height": 512,
+            "bytes": 62474,
+            "quality": 85
+          },
+          {
+            "file": "/assets/images/events/munich-residenz-courtyard-20261206-480w.webp",
+            "width": 480,
+            "height": 320,
+            "bytes": 28012,
+            "quality": 85
+          }
+        ],
+        "local_source_path": "munich-residenz-2024.jpg",
+        "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
+        "reviewed_on": "2026-12-06"
+      }
+    }
+  ]
+}

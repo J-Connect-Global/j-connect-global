@@ -1,0 +1,94 @@
+name: One-shot Munich E035 original photo restoration
+
+on:
+  push:
+    branches:
+      - automation/munich-e035-archive-photo-20261206
+    paths:
+      - .github/workflows/one-shot-munich-archive-photo.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: one-shot-munich-e035-source
+  cancel-in-progress: false
+
+jobs:
+  restore-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout isolated helper, not destined for main
+        uses: actions/checkout@v4
+        with:
+          ref: automation/munich-e035-archive-photo-20261206
+          path: helper
+      - name: Checkout existing Munich PR branch
+        uses: actions/checkout@v4
+        with:
+          ref: editorial/xmas-20261206-munich
+          path: site
+          fetch-depth: 5
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install free image conversion library
+        run: python -m pip install Pillow==11.3.0
+      - name: Restore original historical photo and press credits
+        working-directory: site
+        run: python ../helper/scripts/one-shot-munich-archive-photo.py
+      - name: Set up Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install pinned dependencies
+        working-directory: site
+        run: npm ci
+      - name: Regenerate all HTML and search indexes using standard build
+        working-directory: site
+        run: npm run build
+      - name: Validate rebuilt site
+        working-directory: site
+        run: npm run validate
+      - name: Stage only Munich original-photo and credit corrections
+        working-directory: site
+        shell: bash
+        run: |
+          git add assets/images/events/munich-kripperlmarkt-20261206.webp
+          git add assets/images/events/munich-kripperlmarkt-20261206-768w.webp
+          git add assets/images/events/munich-kripperlmarkt-20261206-480w.webp
+          git add docs/content-reviews/2026-12-06-munich-photo-sources.json
+          git add docs/content-reviews/2026-12-06-munich-december-guide.md
+          git add content/article-photo-credits.json
+          git diff --exit-code
+          git diff --cached --stat
+          git config user.name 'J-Connect E035 Release Robot'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'fix(munich): restore Richard Huber archival Kripperlmarkt photo and credits'
+          echo "TESTED_SOURCE_HEAD=$(git rev-parse HEAD)"
+      - name: Install Chromium
+        working-directory: site
+        run: npx playwright install --with-deps chromium
+      - name: Verify JA/EN desktop tablet and mobile, image zoom, map, layout
+        working-directory: site
+        env:
+          CI: 'true'
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/munich-e035-screens
+        run: npx playwright test scripts/browser-tests/munich-guide.english-edition.mjs --config=playwright.config.mjs
+      - name: Upload six viewport screenshot evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: munich-e035-original-photo-six-viewport-evidence
+          path: ${{ runner.temp }}/munich-e035-screens
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Push only validated source-branch commit; never directly merge to main
+        working-directory: site
+        shell: bash
+        run: |
+          git push origin HEAD:refs/heads/editorial/xmas-20261206-munich
+          echo "PUSHED_TESTED_HEAD=$(git rev-parse HEAD)"

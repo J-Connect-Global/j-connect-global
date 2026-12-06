@@ -158,6 +158,28 @@
   margin-inline:auto;
 }
 
+/* Show the Christmas stalls at the foot of this tall city panorama in the
+   article; the same-page lightbox preserves the complete portrait photograph. */
+.article-main--compact .article-inline-image-zoom[href="/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp"] img{
+  width:100%;
+  aspect-ratio:4 / 3;
+  object-fit:cover;
+  object-position:center bottom;
+}
+
+/* Keep the zoom prompt below the Aachen artwork so it cannot hide a map label
+   or the approximation note, especially in the narrow phone view. */
+.article-main--compact .article-inline-image-zoom:is(
+  [href="/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp"],
+  [href="/assets/images/events/aachen-christmas-market-3d-winter-en-20261206.webp"]
+)::after{
+  position:static;
+  display:block;
+  width:max-content;
+  margin:6px 11px 6px auto;
+  opacity:1;
+}
+
 /* Food illustrations keep real text beside each image, including on narrow screens. */
 .jc-info-table.article-illustrated-table{
   min-width:0;

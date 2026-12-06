@@ -4,7 +4,7 @@ id: "E022"
 content_type: "event"
 category: "季節行事"
 title: "アーヘンのクリスマスマーケット完全ガイド"
-summary: "アーヘンのクリスマスマーケット2026を写真と地図で案内。11月20日〜12月23日の営業時間、3つの広場、プリンテン、徒歩コース、中央駅・P+R、観光施設と休館日を整理。"
+summary: "アーヘンのクリスマスマーケット2026を写真と地図で案内。3つの広場の見どころ、大聖堂・市庁舎の歴史、プリンテンの背景、11月20日〜12月23日の営業時間、徒歩コースとP+Rを紹介。"
 official_sources:
   - title: "主催者MAC：2026年の開催期間・特別営業時間（2026年12月6日確認）"
     url: "https://aachenweihnachtsmarkt.de/"
@@ -37,9 +37,37 @@ official_sources:
   - title: "アーヘン市：市庁舎の閉館・利用制限（2026年12月6日確認）"
     url: "https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/"
   - title: "アーヘン観光局：カッチュホーフの歴史（2026年12月6日確認）"
-    url: "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/"
+    url: "https://www.aachen-tourismus.de/aachen-entdecken/details/poi/katschhof/"
   - title: "アーヘン観光局：プリンテンの種類・郷土菓子（2026年12月6日確認）"
     url: "https://www.aachen-tourismus.de/aachen-entdecken/aachener-spezialitaeten/"
+  - title: "アーヘン市：2026年の開催回数・出店者（2026年12月6日確認）"
+    url: "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
+  - title: "アーヘン観光局：マーケットの歴史（プレス資料）（2026年12月6日確認）"
+    url: "https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Aachener-Weihnachtsmarkt.pdf"
+  - title: "アーヘン市庁舎：宮殿跡と建築の歴史（2026年12月6日確認）"
+    url: "https://rathaus-aachen.de/en/town-hall/"
+  - title: "アーヘン市庁舎：グラヌス塔の建築年代（2026年12月6日確認）"
+    url: "https://rathaus-aachen.de/rundgang/granusturm/"
+  - title: "UNESCO：アーヘン大聖堂と旧宮殿（2026年12月6日確認）"
+    url: "https://whc.unesco.org/en/list/00003/"
+  - title: "アーヘン大聖堂：建築・モザイク装飾の歴史（2026年12月6日確認）"
+    url: "https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/"
+  - title: "大聖堂宝物館：カール大帝の胸像（2026年12月6日確認）"
+    url: "https://www.aachener-domschatz.de/karlsbueste/"
+  - title: "大聖堂宝物館：ロタールの十字架（2026年12月6日確認）"
+    url: "https://www.aachener-domschatz.de/lotharkreuz/"
+  - title: "アーヘン市庁舎：戴冠の間と展示品（2026年12月6日確認）"
+    url: "https://rathaus-aachen.de/rundgang/kronungssaal/"
+  - title: "アーヘン観光局：シュピッツゲスヒェン（2026年12月6日確認）"
+    url: "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/spitzgaesschen/"
+  - title: "アーヘン観光局：「お金の循環」の噴水（2026年12月6日確認）"
+    url: "https://www.aachen-tourismus.de/aachen-entdecken/details/poi/kreislauf-des-geldes/"
+  - title: "アーヘン観光局：エリーゼンブルンネン（2026年12月6日確認）"
+    url: "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/"
+  - title: "アーヘン市の文化財台帳：エリーゼンブルンネン（2026年12月6日確認）"
+    url: "https://geoserver.aachen.de/DenkmalDetail/Info?id=4248"
+  - title: "Centre Charlemagne：プリンテンの歴史（2021年展覧会の解説）（2026年12月6日確認）"
+    url: "https://centre-charlemagne.eu/ausstellungen/much-more-than-a-christmas-treat-the-printe-of-aachen/"
 related_articles: ["aachen-day-trip", "cologne-christmas-markets-2026-guide", "christmas-markets-duesseldorf", "christmas-market-phrases", "christmas-market-food-guide", "gluehwein-christmas-market-guide", "nrw-christmas-opening-hours-2026"]
 city: "アーヘン"
 location: "①市庁舎前広場（Markt）、②カッチュホーフ、③ミュンスター広場と周辺の通り"
@@ -85,11 +113,19 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 
 **12月24日以降は、このマーケットは開催されません。** クリスマス当日や年末に訪れる場合は、後半の施設休館日も確認してください。
 
+## プリンテンの市から始まった冬の風景
+
+歴史的な建物の間に広がるため、何百年も前から続く市場のように感じられますが、現在のクリスマスマーケットの歩みは1970年代から。エリーゼンブルンネン周辺の小さなプリンテンの市が、Markt・Katschhof・Münsterplatzへと発展してきました。古い宮殿や大聖堂の歴史と、市民が育ててきた比較的新しい冬の習慣が重なるところに、アーヘンの魅力があります。
+
+市の2026年案内では、今年は53回目の開催で、販売店・職人・アーティスト・飲食店など120を超える出店者が参加します。食べ歩きに加えて、クリスマスの飾りや手仕事の品を探す時間も取りたい市場です。
+
+[観光局：マーケットの歴史](https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Aachener-Weihnachtsmarkt.pdf) ／ [市公式：2026年の開催規模](https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/)
+
 ## 会場マップと徒歩アクセス
 
 ①〜③の広場が、中心部の一つのクリスマスマーケットを形作っています。市庁舎の北側が①、南側の大聖堂との間が②、大聖堂の南東側が③で、周辺の路地にも屋台が続きます。市庁舎・大聖堂は位置をつかむランドマーク、エリーゼンブルンネンは駅から向かう際の目印です。
 
-![市庁舎と大聖堂を目印に、①市庁舎前広場、②カッチュホーフ、③ミュンスター広場を示すアーヘンの会場地図](/assets/images/events/christmas-maps-2026/aachen-christmas-map-2026-ja.webp "地理データとAIイラストを組み合わせた会場マップ。建物・屋台は模式表現です。正確な経路は下表の地図リンクをご利用ください。地図データ：© OpenStreetMap contributors（ODbL）。")
+![市庁舎と大聖堂を目印に、①市庁舎前広場、②カッチュホーフ、③ミュンスター広場を示すアーヘンの会場地図](/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 
 | エリア | 特徴・位置 | 中央駅からの徒歩目安 | 地図 |
 | --- | --- | --- | --- |
@@ -97,39 +133,63 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 | ② カッチュホーフ（Katschhof） | 市庁舎と大聖堂に挟まれた広場 | 約20分 | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.77543,6.08386) |
 | ③ ミュンスター広場（Münsterplatz） | 大聖堂の南東側。駅方面から入りやすい | 約15〜20分 | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.77448,6.08406) |
 
-徒歩時間は移動だけの目安で、買い物・飲食・混雑待ちは含みません。地図のピンは各エリアの代表地点で、専用の入口ではありません。[2026年公式会場案内](https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf)と照合し、既存の地理データを利用しています。[OpenStreetMapの出典・利用条件](https://www.openstreetmap.org/copyright)
+徒歩時間は移動だけの目安で、買い物・飲食・混雑待ちは含みません。地図のピンは各エリアの代表地点で、専用の入口ではありません。[2026年公式会場案内](https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf)と既存の地理データで会場同士の位置関係を照合し、イラストとして再構成しています。[OpenStreetMapの出典・利用条件](https://www.openstreetmap.org/copyright)
 
 ### ① 市庁舎前広場（Markt） [Google マップ](https://www.google.com/maps/search/?api=1&query=50.7763889,6.0836944)
 
 ![青い夕空の下のアーヘン市庁舎とクリスマスマーケットの飾り](/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp "① 市庁舎前広場。過去のクリスマスマーケットの夕景（撮影：J-Connect編集部）")
 
-**建築と灯りを楽しむ｜立ち寄り目安20〜40分**
+**市庁舎の正面と屋台の灯りを一緒に楽しむ｜立ち寄り目安20〜40分**
 
-市庁舎の正面に面した広場で、壁面の彫像や二つの塔と、木造の屋台を一緒に眺められます。昼は建築の細部、夕方は屋台の灯りを主役にすると、同じ場所でも印象が変わります。広場の中央寄りでは建物全体を、近くでは屋台の飾りを見比べてみてください。
+市庁舎前広場は、アーヘンの冬らしい一枚を撮るなら最初に見たい場所。建物の正面を少し離れて眺めると、二つの塔と彫刻の並ぶ壁面、その手前に集まる木造屋台を一つの風景として楽しめます。明るいうちは石の細工を、夕方は屋台の光と青く残る空を見比べてみてください。全景を撮ったあとで屋台の飾りに近づくと、同じ広場でも写真に変化がつきます。
 
-館内も見学するなら、マーケットより早い18時閉館を意識して先に入場します。①から市庁舎の脇の通りを抜けると②へ進めます。正面階段を、②へ抜ける通路と取り違えないようにしましょう。
+![夜の市庁舎とクリスマスツリー、屋台が集まるマルクト広場](/assets/images/events/aachen-markt-night-rich-20261206.webp "マルクト広場のクリスマスツリーと市庁舎北側。2025年12月18日撮影。")
+
+**この市庁舎は、行政のためだけの建物ではありませんでした。** カール大帝の宮殿にあった王の広間の跡を利用し、1350年頃に完成した建物は、市の行政と国王戴冠後の祝宴という二つの役割を担いました。大聖堂での式のあと、王たちが祝宴に向かった場所を、いまはクリスマスの買い物をしながら歩いているわけです。
+
+両端の塔のうち、グラヌス塔の下部には8世紀末から9世紀初頭の宮殿の構造が残ります。一方で、現在の尖塔は1979年に造られたもの。古い建物の輪郭の中にも、火災や戦争のあとに直した部分が重なっています。すべてを同じ時代の建築として眺めず、石の壁と屋根の違いに目を向けると、写真にも背景の物語が生まれます。
+
+館内の戴冠の間まで見学するなら、マーケットより早い閉館時間を意識して先に入場を。①から②へは市庁舎の脇の屋外の道を使い、正面の階段を通り抜けの道と取り違えないようにしましょう。
+
+[公式：市庁舎の建築と歴史](https://rathaus-aachen.de/en/town-hall/) ／ [公式：グラヌス塔](https://rathaus-aachen.de/rundgang/granusturm/)
 
 ### ② カッチュホーフ（Katschhof） [Google マップ](https://www.google.com/maps/search/?api=1&query=50.77543,6.08386)
 
 ![アーヘン大聖堂と屋台を望むカッチュホーフのクリスマスマーケット](/assets/images/events/aachen-katschhof-real-20261206.webp "② カッチュホーフ。大聖堂と市庁舎の間に屋台が集まります（2026年撮影）。")
 
-**二つの歴史建築を見渡す｜立ち寄り目安30〜45分**
+**大聖堂と市庁舎、二つの景色を往復する｜立ち寄り目安30〜45分**
 
-カッチュホーフは、カール大帝の宮殿で王の広間と礼拝堂を結んでいた中庭にあたります。今は市庁舎と大聖堂に挟まれた広場なので、振り返るだけで背景の建築が変わるのが魅力。温かい飲み物を選び、少し立ち止まって両側の景色を楽しみたい場所です。
+カッチュホーフでは、一度見た方向を振り返ってみてください。片側には大聖堂、反対側には市庁舎があり、同じ屋台の列でも背景を変えるだけで印象が違います。大きな建築に包まれた広場なので、飲み物を一杯選んで少し立ち止まり、屋台の屋根の向こうまで視線を伸ばしたくなる場所です。
 
-主催者の屋台案内には、カッチュホーフで販売するキンダープンシュやアルコールなしのグリューワインもあります。お酒を飲まない人も選びやすい一方、夕方の飲食屋台付近は人が滞留しやすいため、集合場所は屋台の列から離れた分かりやすい場所に決めておくと安心です。
+![大聖堂の屋根から見下ろす、灯りに包まれたカッチュホーフの屋台と市庁舎](/assets/images/events/aachen-katschhof-panorama-rich-20261206.webp "大聖堂の屋根から望むカッチュホーフと市庁舎。2013年12月1日のクリスマスマーケット。")
 
-[公式：カッチュホーフの歴史](https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/) ／ [公式：屋台・飲み物の案内](https://aachenweihnachtsmarkt.de/)
+この距離感には理由があります。大聖堂の核になったのはカール大帝の宮廷礼拝堂で、市庁舎の場所には王の広間がありました。カッチュホーフは、その二つの建物の間にある旧宮殿の空間です。現代の地図で別々の観光名所に見える二つが、かつては一つの宮殿の役割を分けていたと知ると、広場全体が歴史の見取り図になります。
+
+大聖堂側では、中央の八角堂と、その周りに加わった異なる形の建築にも注目を。現在の姿は一度に完成したものではなく、巡礼者を迎えるための拡張など、時代ごとの工事が重なったものです。北側から南側へ歩き、今度は市庁舎を背景に振り返ると、①で見た正面とは別の表情も楽しめます。
+
+「Katschhof」という地名は、かつてここにあった中世の晒し台に由来すると観光局は説明しています。華やかな季節の装飾の下に、宮廷や市民の生活の歴史が隠れているのもこの広場の面白さ。写真は通路をふさがない位置で撮り、同行者との集合場所も飲食の行列から離れた所に決めておくと過ごしやすくなります。
+
+主催者の屋台案内には、カッチュホーフで販売するキンダープンシュやアルコールなしのグリューワインもあります。
+
+[公式：カッチュホーフの歴史](https://www.aachen-tourismus.de/aachen-entdecken/details/poi/katschhof/) ／ [UNESCO：大聖堂と旧宮殿](https://whc.unesco.org/en/list/00003/) ／ [公式：屋台・飲み物の案内](https://aachenweihnachtsmarkt.de/)
 
 ### ③ ミュンスター広場（Münsterplatz） [Google マップ](https://www.google.com/maps/search/?api=1&query=50.77448,6.08406)
 
 ![ミュンスター広場の案内板、アーヘン大聖堂と周辺の街並み](/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp "③ ミュンスター広場と大聖堂。市場開催期以外の風景（撮影：J-Connect編集部）")
 
-**駅からの散策の入口に｜立ち寄り目安15〜30分**
+**大聖堂のすぐそばで、屋台と小さな路地を楽しむ｜立ち寄り目安15〜30分**
 
-エリーゼンブルンネンや中央駅の方向から来ると立ち寄りやすい、大聖堂の南東側の広場です。まずここで屋台や通りの位置をつかみ、その後に大聖堂の外周を回って②へ進むと、往復を減らせます。大聖堂の壁面が近く、広い正面の景色を楽しむ①とは違う街路の雰囲気があります。
+中央駅やエリーゼンブルンネンの方向から来ると、旧市街の散策の入口にしやすい広場です。①のように建物の正面を大きく眺める景色に対して、ここでは大聖堂の壁面や周囲の家並みが近く感じられます。まず屋台の位置をつかみ、広場の外周も歩いてみると、建築の大きさと細い通りの対比が楽しめます。
 
-大聖堂を見学したい場合は、屋台の営業時間ではなく見学時間を先に確認してください。大聖堂内を②への近道として通り抜ける前提にはせず、屋外の道を利用します。
+![クリスマスの灯りがともるミュンスター広場を大聖堂の屋根から見下ろした縦写真](/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp "大聖堂の屋根から見たミュンスター広場とハルトマン通り。2013年12月1日、クリスマスの灯りがともる夕景。 拡大すると写真全体を表示します。")
+
+大聖堂は、丸みのある八角堂だけでできているわけではありません。東側に伸びるゴシック様式の聖歌隊席は1414年に完成しました。石の壁の存在感と、高い窓を多く使う部分の軽やかさを見比べると、数世紀かけて建物が育ったことが分かります。屋台を手前に入れる写真と、窓や石組みを近くから見る写真を分けると、見どころを記録しやすくなります。
+
+少し寄り道するなら、ミュンスター広場とフィッシュマルクトを結ぶ細い路地、シュピッツゲスヒェン（Spitzgässchen）へ。広場から路地へ視界が切り替わる、旧市街らしい一角です。また、近くのウルズリーネン通りには「お金の循環」を題材にした噴水があります。金銭に対するさまざまな態度を表す人物像と、温泉水が循環する仕組みを見れば、アーヘンが温泉の街でもあることに気づけます。
+
+大聖堂の館内見学を予定している場合は、屋台と教会の見学時間を分けて確認してください。②への移動は屋外の道で計画し、礼拝の場を通り抜けの近道にする前提にはしないようにしましょう。
+
+[公式：大聖堂の建築](https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/) ／ [公式：シュピッツゲスヒェン](https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/spitzgaesschen/) ／ [公式：「お金の循環」の噴水](https://www.aachen-tourismus.de/aachen-entdecken/details/poi/kreislauf-des-geldes/)
 
 ## 目的に合わせた回り方
 
@@ -165,9 +225,13 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 
 昔ながらの硬めのタイプのほか、柔らかいヴァイヒプリンテン（Weichprinten）、チョコレートやナッツを加えたものもあります。全種類が硬いわけではありません。最初は小袋を選び、食感を気に入ったらお土産用を買い足すと選びやすくなります。贈る相手に合わせて、原材料・アレルゲン・賞味期限を包装で確認してください。
 
-観光局の歴史案内では、1970年代にエリーゼンブルンネン周辺で開かれたプリンテンの市が、現在の旧市街のマーケットへ発展したと説明されています。菓子を選んでから③〜①の歴史建築を歩くと、この街らしい冬の楽しみ方になります。
+![クリスマス飾りに彩られたプリンテン店の暖かなショーウィンドー](/assets/images/events/aachen-printen-shop-rich-20261206.webp "クリスマスの飾りが灯るミュンスター広場のプリンテン店。2008年12月撮影。")
 
-[公式：アーヘンの郷土菓子・プリンテン](https://www.aachen-tourismus.de/aachen-entdecken/aachener-spezialitaeten/) ／ [観光局：マーケットの歴史（PDF）](https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Aachener-Weihnachtsmarkt.pdf)
+細長いプリンテンと、人や動物をかたどったプリンテン。見た目の違いには、かつて生地を型に押し込んで模様を付けた菓子の歴史が残っています。名前も、その「押して絵を写す」作り方に結びついています。
+
+カール大帝にまつわる伝説もありますが、市立博物館の解説では、今日のアーヘンのプリンテンが生まれたのは1820年頃とされています。19世紀に甘味料や製法が変わり、砂糖衣やチョコレートをかけた種類が増え、戦後には柔らかいヴァイヒプリンテンも登場しました。「昔から全部同じ硬い菓子」というわけではなく、街の好みに合わせて変化してきたお菓子なのです。
+
+[市立博物館：プリンテンの歴史](https://centre-charlemagne.eu/ausstellungen/much-more-than-a-christmas-treat-the-printe-of-aachen/) ／ [観光局：種類と郷土菓子](https://www.aachen-tourismus.de/aachen-entdecken/aachener-spezialitaeten/)
 
 ### カップの保証金と滞在全体の予算
 
@@ -195,6 +259,12 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 
 ![アーヘン大聖堂内部のモザイク天井とステンドグラス](/assets/images/events/aachen-cathedral-interior-real-20261206.webp "大聖堂内部のモザイクと、聖歌隊席方向のステンドグラス（2019年撮影）。")
 
+1978年に世界遺産へ登録された大聖堂では、まず中央の八角形の空間を確かめてみてください。カール大帝の時代に始まった宮廷礼拝堂が、いまも建物の核になっています。その後に加わったゴシック様式の聖歌隊席と比べると、空間の形も光の入り方も違います。
+
+館内の華やかなモザイクにも、別の時代の物語があります。いま見えるドームのモザイクは1881年に整えられ、壁面の大理石や回廊などのモザイク装飾は1900〜1913年の仕事です。古い建物を守りながら、後の時代の人たちが理想とする美しさを加えてきたことが分かります。写真を撮るだけでなく、建築の骨組みと表面の装飾を分けて眺めると、短い見学でも印象が深まります。
+
+[UNESCO：アーヘン大聖堂](https://whc.unesco.org/en/list/00003/) ／ [公式：建築と装飾の年代](https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/)
+
 八角形の礼拝堂を核とする大聖堂は、外から眺めるだけでも②と③の間の位置関係が分かる目印です。館内の自由見学は無料ですが、玉座のある上階や聖歌隊席の見学は有料ガイドツアーに参加します。建築をゆっくり見たいなら、自由見学に20〜40分、ツアーなら約45分を見込みましょう。
 
 | 大聖堂の見学 | 時間・料金・条件 |
@@ -211,6 +281,12 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 
 ![アーヘン大聖堂宝物館のカール大帝の胸像](/assets/images/events/aachen-charlemagne-bust-real-20261206.webp "大聖堂宝物館のカール大帝の胸像（2022年撮影）。")
 
+有名なカール大帝の胸像は、本人の生前に作られた肖像ではなく、1349年以降に生まれた後世の理想像です。頭部に聖遺物を収める容器でもあり、きらびやかな人物像には信仰と政治の両方の意味が込められています。八角形の台座にはフランスを表すユリ、胸にはドイツの帝国を表す鷲。両方がカール大帝を自分たちの祖として重んじてきたことが、一つの作品に表れています。
+
+もう一つ見たいのが1000年頃の「ロタールの十字架」。宝石をちりばめた面と、キリストの姿を線で刻んだ面で表現が大きく異なります。古代の皇帝アウグストゥスを描いたカメオも再利用されており、新しい時代の作品の中にさらに古い時代が組み込まれています。金や宝石の量だけでなく、表裏や素材の由来を見比べると、宝物館を歩く楽しみが増します。
+
+[公式：カール大帝の胸像](https://www.aachener-domschatz.de/karlsbueste/) ／ [公式：ロタールの十字架](https://www.aachener-domschatz.de/lotharkreuz/)
+
 大聖堂宝物館（Domschatzkammer）は、大聖堂の無料見学とは別の施設です。金工品などを落ち着いて見たい人に向き、45〜60分ほどを別枠で考えると余裕を持てます。券はDominformationで購入します。
 
 - **開館時間：** 4〜12月の通常案内は月曜10:00〜14:00、火〜日10:00〜18:00。
@@ -225,13 +301,31 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 
 ![カール大帝の噴水とアーヘン市庁舎の正面](/assets/images/living/aachen-rathaus-fountain-editorial-photo.webp "①の市庁舎とカール大帝の噴水。市場開催期以外の風景（撮影：J-Connect編集部）")
 
-①から見上げた市庁舎は、館内にも入れます。外観だけで終わらせず、歴史的なホールや装飾を見たい人に向きます。自由見学は30〜60分ほどを目安にしてください。
+市庁舎の中心的な見どころは、交差する石のアーチが大きな天井を支える「戴冠の間」です。中世には、大聖堂で戴冠した国王を迎える祝宴がここで開かれました。現在も国際カール大帝賞と関わる空間で、アーヘンがヨーロッパの歴史を語る街であることを感じられます。
+
+![ゴシック様式のヴォールトが広がるアーヘン市庁舎の戴冠の間](/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206.webp "市庁舎「戴冠の間」のリブ・ヴォールトと壇。2015年3月撮影。")
+
+館内では、19世紀の画家アルフレート・レーテルによるカール大帝を題材にした壁画や、帝国宝物の複製も見どころ。宝物の原品はウィーンにあるため、ここでは「実際の原品を見た」と取り違えず、当時の権威をどのような形で表したかを楽しみます。①で外観を撮ってから館内に入り、最後に②側へ回ると、一つの建物を街の景色と歴史の両方から味わえます。
+
+[公式：戴冠の間と展示品](https://rathaus-aachen.de/rundgang/kronungssaal/)
+
+自由見学は30〜60分ほどを目安にしてください。
 
 - **通常開館：** 毎日10:00〜18:00。
 - **料金：** 大人10 €、割引6 €。一般見学とガイドツアーは別条件です。
 - **休館・制限：** 12月24〜26日・31日、1月1日は全館休館。現役の市庁舎なので、それ以外の日も式典などで一部の部屋が見られないことがあります。
 
 [公式：市庁舎の入場・見学案内](https://rathaus-aachen.de/besuch/besucherinformationen/) ／ [市公式：閉館・利用制限の日程](https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/)
+
+### エリーゼンブルンネン：駅からの途中で温泉の街に触れる
+
+![青い夕空の下でライトアップされたエリーゼンブルンネンの柱廊](/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206.webp "青い夕空と温かな照明に包まれるエリーゼンブルンネン。2019年8月20日撮影（夏の風景）。")
+
+駅から旧市街へ向かう途中のエリーゼンブルンネンは、白い列柱と中央の円形部分が目印。19世紀に建てられ、戦後に再建された古典主義の建築で、アーヘンの長い温泉文化を伝えます。大聖堂や市庁舎の重厚な石造建築と違う、明るく水平に広がる姿も見比べたいところです。
+
+回廊では温泉特有のにおいを感じることもあります。クリスマスの飾りを追いかける途中で、街の成り立ちが温かい水とも結びついていることを実感できる小さな寄り道です。ここを市場の集合場所と混同せず、③ミュンスター広場へ向かう途中の目印・立ち寄り先として組み込めます。
+
+[公式：エリーゼンブルンネン](https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/) ／ [市の文化財台帳](https://geoserver.aachen.de/DenkmalDetail/Info?id=4248)
 
 ## 中央駅・車・P+Rでのアクセス
 
@@ -316,6 +410,11 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 - [大聖堂：通常・特別見学時間](https://www.aachenerdom.de/oeffnungszeiten/)
 - [宝物館：開館日](https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/) ／ [宝物館：料金](https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/)
 - [市庁舎：見学・料金](https://rathaus-aachen.de/besuch/besucherinformationen/) ／ [市庁舎：閉館日](https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/)
+
+- [市公式：2026年の開催規模](https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/) ／ [観光局：マーケットの歴史](https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Aachener-Weihnachtsmarkt.pdf)
+- [UNESCO：アーヘン大聖堂](https://whc.unesco.org/en/list/00003/) ／ [公式：建築と装飾の年代](https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/)
+- [公式：市庁舎の建築と歴史](https://rathaus-aachen.de/en/town-hall/) ／ [公式：戴冠の間と展示品](https://rathaus-aachen.de/rundgang/kronungssaal/)
+- [市立博物館：プリンテンの歴史](https://centre-charlemagne.eu/ausstellungen/much-more-than-a-christmas-treat-the-printe-of-aachen/)
 
 ## 次に行きたい街・関連記事
 

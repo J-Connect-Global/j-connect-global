@@ -2327,6 +2327,111 @@
         "/assets/images/events/hamburg-rathaus-carousel-real-20261206-768w.webp",
         "/assets/images/events/hamburg-rathaus-carousel-real-20261206-480w.webp"
       ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。OG画像のみ1200×630へ上下トリミング・JPEG変換。",
+      "files": [
+        "/assets/img/events/stuttgart-rooftops-real-20261206.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-480w.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-marktplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-marktplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-marktplatz-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Flohmarkt Karlsplatz Stuttgart 2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flohmarkt_Karlsplatz_Stuttgart_2.jpg",
+      "author": "Jedesto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "files": [
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-childrens-train-real-20261206.webp",
+        "/assets/img/events/stuttgart-childrens-train-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-childrens-train-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206.webp",
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/img/events/stuttgart-roof-award-real-20261206.webp",
+        "/assets/img/events/stuttgart-roof-award-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-roof-award-real-20261206-480w.webp"
+      ]
     }
   ]
 }

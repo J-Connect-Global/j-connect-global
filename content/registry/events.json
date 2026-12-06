@@ -7061,7 +7061,7 @@
     "id": "E031",
     "url": "/germany/ja/events/stuttgart-christmas-market-2026-guide/",
     "markdown_path": "/content/events/stuttgart-christmas-market-2026-guide.md",
-    "image_url": "/assets/img/events/stuttgart-christmas-market-2026-guide.webp",
+    "image_url": "/assets/img/events/stuttgart-rooftops-real-20261206.webp",
     "home_visible": true,
     "home_order": 12,
     "hub_visible": true,
@@ -7070,30 +7070,30 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_due": "2026-11-24"
+      "reviewed_by": "J-Connect Global editorial: 2026 official sources, four venues, photo rights and bilingual guide review",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-12"
     },
     "published": true,
-    "title": "シュトゥットガルトのクリスマスマーケット2026｜屋根の上の小さな冬景色を見上げる市",
+    "title": "シュトゥットガルトのクリスマスマーケット完全ガイド",
     "category": "季節行事",
-    "summary": "2026年11月25日〜12月23日のシュトゥットガルト・クリスマスマーケットを案内。1692年に記録が残る歴史、屋台の屋根を飾る冬景色、開幕式と営業時間を紹介します。",
+    "summary": "シュトゥットガルトのクリスマスマーケットを、屋根飾りの実写真と4広場の地図で紹介。2026年11月25日〜12月23日の営業時間、骨董市、子どもの乗り物と飾り付け体験、郷土料理、徒歩コース、年末年始の観覧車まで案内します。",
     "status": "published",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/stuttgart-christmas-market-2026-guide/",
     "tags": [
       "クリスマスマーケット",
       "シュトゥットガルト",
-      "バーデン＝ヴュルテンベルク",
-      "2026年11月",
       "2026年12月",
-      "アドベント"
+      "アドベント",
+      "冬"
     ],
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "related_articles": [
+      "christmas-market-phrases",
+      "christmas-market-food-guide",
       "gluehwein-christmas-market-guide",
-      "christmas-tree-origin-germany",
       "frankfurt-christmas-market-2026-guide",
       "dresden-striezelmarkt-2026-guide",
       "nuremberg-christkindlesmarkt-2026-guide",
@@ -7101,41 +7101,85 @@
     ],
     "content_type": "event",
     "city": "シュトゥットガルト",
-    "location": "旧宮殿周辺のシラー広場、マルクト広場、シュロス広場、カール広場",
+    "location": "マルクト広場、シラー広場、シュロス広場、カール広場",
     "event_date": "2026-11-25〜2026-12-23",
     "official_url": "https://www.stuttgarter-weihnachtsmarkt.de/",
     "official_sources": [
       {
-        "title": "シュトゥットガルト・クリスマスマーケット公式サイト（2026年の日程）",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/"
+        "title": "主催者：2026年の会期・営業時間（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/"
       },
       {
-        "title": "公式サイト：開幕式の案内",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/general/official-opening-ceremony"
+        "title": "主催者：2026年の会場図（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf"
       },
       {
-        "title": "公式サイト：営業時間・案内所",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/service"
+        "title": "主催者：2026年の公式フライヤー・開幕特例（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2026/Flyer/WM_26_Flyer.pdf"
       },
       {
-        "title": "公式サイト：市の歴史",
+        "title": "主催者：屋台の屋根飾り（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/budenzauber/"
+      },
+      {
+        "title": "主催者：いちばん美しい屋台の投票（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/schoenster-stand"
+      },
+      {
+        "title": "Märkte Stuttgart：2026年の骨董・工芸市（2026年12月6日確認）",
+        "url": "https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt/"
+      },
+      {
+        "title": "主催者：子どものメルヘンランド（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/fuer-kinder/kinder-maerchenland"
+      },
+      {
+        "title": "主催者：2026年の体験・見どころ資料（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2026/Pinfos/26_11_20_Pinfo_Stuttgarter_Weihnachtsmarkt_Highlights.pdf"
+      },
+      {
+        "title": "主催者：2026年の出店一覧（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/interaktiver-lageplan/"
+      },
+      {
+        "title": "主催者：2026年のベジタリアン・ヴィーガン料理一覧（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Liste_Vegan-vegetarisch.pdf"
+      },
+      {
+        "title": "主催者：旧宮殿中庭の日別コンサート（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/konzerte/innenhof-des-alten-schlosses"
+      },
+      {
+        "title": "主催者：大観覧車の2026/27年日程・料金（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/riesenrad-auf-dem-schlossplatz"
+      },
+      {
+        "title": "主催者：市の歴史（2026年12月6日確認）",
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/general/history"
       },
       {
-        "title": "公式サイト：数字で見るクリスマスマーケット",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/general/interesting-facts/"
+        "title": "主催者：市場案内所（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/service"
       },
       {
-        "title": "公式サイト：屋台の屋根飾り",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/budenzauber/"
+        "title": "観光局：観光案内所の場所・2026年特別時間（2026年12月6日確認）",
+        "url": "https://www.stuttgart-tourist.de/a-tourist-information-i-punkt-stuttgart"
+      },
+      {
+        "title": "シュトゥットガルト市：2026年の交通規制・P+R（2026年12月6日確認）",
+        "url": "https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/verkehrshinweise-zum-stuttgarter-weihnachtsmarkt"
+      },
+      {
+        "title": "主催者：段差・バリアフリートイレ（2026年12月6日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/service/infos-fuer-menschen-mit-behinderung"
       }
     ],
-    "image": "/assets/img/events/stuttgart-christmas-market-2026-guide-photo-20261202.webp",
-    "image_alt": "冬の飾りを屋台の屋根に載せたドイツのクリスマスマーケットのイメージ",
-    "next_review": "2026-11-24",
+    "image": "/assets/img/events/stuttgart-rooftops-real-20261206.webp",
+    "image_alt": "人形や光るトナカイが屋根を飾る、シュトゥットガルトのクリスマスマーケットの屋台",
+    "next_review": "2026-12-12",
     "source_type": "manual",
-    "image_caption": "AI生成の編集イメージ。冬の飾りを屋台の屋根に載せたドイツのクリスマスマーケットのイメージ。",
-    "image_credit": "J-Connect"
+    "image_caption": "屋根の上にも小さな冬景色が続く、シュトゥットガルトの屋台。",
+    "image_credit": "in.Stuttgart / Thomas Niedermüller"
   },
   {
     "slug": "dresden-striezelmarkt-2026-guide",

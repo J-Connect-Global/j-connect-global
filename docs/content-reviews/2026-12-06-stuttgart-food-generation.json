@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-06",
+  "mode": "built-in image_gen",
+  "purpose": "E031 food illustrations (generic dishes, not stall documentary photos)",
+  "source_verification": [
+    "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/interaktiver-lageplan/",
+    "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Liste_Vegan-vegetarisch.pdf",
+    "https://www.buerger.de/rezepte/krautschupfnudeln",
+    "https://www.buerger.de/produkte/maultaschen-traditionell-schwaebisch-360g",
+    "https://www.kuehne.de/rezepte/alle-rezepte/kaesspaetzle-mit-roestzwiebeln"
+  ],
+  "reference_style": "assets/images/events/cologne-food-reibekuchen-ai-20261205.webp inspected visually; cream background and soft light",
+  "requests": [
+    {
+      "dish": "maultaschen",
+      "prompt": "Use case: photorealistic-natural. Asset type: square food illustration for the Stuttgart Christmas market guide. A polished, realistic editorial studio food illustration, matching an existing series: seamless warm pale cream backdrop (#fff1e0), soft natural light from upper left, subtle shadow, inviting true food colors, finely detailed appetizing texture. Camera at a three-quarter view around 35 degrees above the food. Centered single serving occupying about 78 percent of the square, with comfortable clean margins. A plain small ivory ceramic plate, no patterns or branding. No hands, people, packaging, text, letters, labels, logos or watermark. No props. Not documentary photography of a particular stall; generic accurate dish illustration. Subject: traditional Swabian Maultaschen: three generous rectangular pasta parcels made of pale golden egg-pasta dough, lightly browned in butter, soft neatly pressed straight edges rather than ornate ravioli crimps. One parcel is cut in half with the cut face toward the viewer, revealing compact cooked minced meat and finely chopped dark green spinach/herb filling. Natural irregularity, moist filling, tender slightly glossy dough. Whole parcels lie flat on the shallow plate, distinct and recognizable. No tomato sauce, no cheese topping, no gravy, no soup, no extra side dishes. Square 1:1 composition.",
+      "generated_source": "/workspace/scratch/07ccb1e5eddd/generated_images/exec-7ff316b0-b494-4221-a169-92d5e3faf38e.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "files": [
+        {
+          "path": "assets/images/events/stuttgart-food-maultaschen-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 52122,
+          "sha256": "cc9d922e7d5f5860929a226bec260817ddd927d7871274ea49dbba58eca8f9be"
+        },
+        {
+          "path": "assets/images/events/stuttgart-food-maultaschen-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 23980,
+          "sha256": "852ea9cad44ddc6440f665ec19a206ba8491dba44e95d7feeee120f003537e94"
+        }
+      ],
+      "visual_review": "Passed: dish shape, ingredients, pale cream backdrop, square framing, no labels/logos. Generic illustration, not an actual stall serving."
+    },
+    {
+      "dish": "schupfnudeln",
+      "prompt": "Use case: photorealistic-natural. Asset type: square food illustration for the Stuttgart Christmas market guide. A polished, realistic editorial studio food illustration, matching an existing series: seamless warm pale cream backdrop (#fff1e0), soft natural light from upper left, subtle shadow, inviting true food colors, finely detailed appetizing texture. Camera at a three-quarter view around 35 degrees above the food. Centered single serving occupying about 78 percent of the square, with comfortable clean margins. A plain small ivory ceramic plate, no patterns or branding. No hands, people, packaging, text, letters, labels, logos or watermark. No props. Not documentary photography of a particular stall; generic accurate dish illustration. Subject: Schupfnudeln mit Sauerkraut, a serving of roughly twenty traditional Swabian finger-shaped potato noodles, elongated plump spindle shapes, EACH noodle tapers naturally to pointed ends, lightly golden with irregular pan-browned areas. They are gently mixed with a visible modest amount of fine pale golden shredded sauerkraut. The noodles dominate and remain individually identifiable. No bacon, sausage, meat, cheese, tomato sauce or extra side dishes. Not gnocchi: no ridges, no round dumplings, no macaroni. Square 1:1 composition.",
+      "generated_source": "/workspace/scratch/07ccb1e5eddd/generated_images/exec-bef7bfb1-9056-4380-a686-f0b4805a931a.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "files": [
+        {
+          "path": "assets/images/events/stuttgart-food-schupfnudeln-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 61562,
+          "sha256": "2a2201dfbcb0d6a4fa5d26ff75c6807bb51391ba0024e66334adb61019d1f584"
+        },
+        {
+          "path": "assets/images/events/stuttgart-food-schupfnudeln-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 27868,
+          "sha256": "f88e0597fbfe0f9c4a172f7a3bec15cbf6246b3f382b933b4bf6e9169f64bddb"
+        }
+      ],
+      "visual_review": "Passed: dish shape, ingredients, pale cream backdrop, square framing, no labels/logos. Generic illustration, not an actual stall serving."
+    },
+    {
+      "dish": "kaesespaetzle",
+      "prompt": "Use case: photorealistic-natural. Asset type: square food illustration for the Stuttgart Christmas market guide. A polished, realistic editorial studio food illustration, matching an existing series: seamless warm pale cream backdrop (#fff1e0), soft natural light from upper left, subtle shadow, inviting true food colors, finely detailed appetizing texture. Camera at a three-quarter view around 35 degrees above the food. Centered single serving occupying about 78 percent of the square, with comfortable clean margins. A plain small ivory ceramic plate, no patterns or branding. No hands, people, packaging, text, letters, labels, logos or watermark. No props. Not documentary photography of a particular stall; generic accurate dish illustration. Subject: Käsespätzle, a generous small mound of authentic Swabian irregular short egg noodles, soft uneven elongated little noodle strands and knots, coated in melted pale golden mountain cheese, topped with a modest cluster of delicate crisp browned onion curls and strands. The individual irregular Spätzle pieces remain readable beneath the lightly creamy cheese, slight natural cheese stretch in a couple places only. No macaroni holes, no tubular pasta, no spaghetti, no bacon, no meat, no tomato sauce or extra side dishes. Square 1:1 composition.",
+      "generated_source": "/workspace/scratch/07ccb1e5eddd/generated_images/exec-5062bfd0-a98a-4286-ba1c-2492653b9bb8.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "files": [
+        {
+          "path": "assets/images/events/stuttgart-food-kaesespaetzle-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 56690,
+          "sha256": "c78f90c206bce0aafde5121e55b49fb14be9c082842c75a646eb2f954f6aa3e0"
+        },
+        {
+          "path": "assets/images/events/stuttgart-food-kaesespaetzle-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 26370,
+          "sha256": "16cb4e1555db167f7c2c3e95caab4513eac5b4aa276de89605ab70eb440ce719"
+        }
+      ],
+      "visual_review": "Passed: dish shape, ingredients, pale cream backdrop, square framing, no labels/logos. Generic illustration, not an actual stall serving."
+    }
+  ],
+  "status": "complete",
+  "source_images_examined": [
+    "https://images.prismic.io/buerger/aDW7nSdWJ-7kSlOJ_008_krautschupfnudeln.webp?auto=format,compress",
+    "https://images.prismic.io/buerger/aE_nTbNJEFaPX-_7_04075600055039A0040101_web.png?auto=format,compress",
+    "https://www.kuehne.de/migration/products/1213/image-thumb__1213__recipe-detail-stage-mood/header-rezept-kaesspaetzle-roestzwiebeln.689539f5.jpg"
+  ],
+  "source_image_usage": "Read/viewed for food identity only. No source pixels included in generated assets; no primary-source photographs reproduced.",
+  "processing": "Resized from generated square raster to 768px and 480px; WebP quality84. No crop, no color/subject edits."
+}

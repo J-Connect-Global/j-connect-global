@@ -30,7 +30,8 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'christmas-markets-duesseldorf',
   'aachen-christmas-market-2026-guide',
   'berlin-christmas-markets-2026-guide',
-  'hamburg-christmas-markets-2026-guide'
+  'hamburg-christmas-markets-2026-guide',
+  'stuttgart-christmas-market-2026-guide'
 ]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['christmas-markets-duesseldorf', new Map([

@@ -27,7 +27,7 @@ Düsseldorf also retains the approved Burgplatz **Wheel of Vision**, Corneliuspl
 
 `image-localizations.json` explicitly maps each Japanese raster URL to its English counterpart.
 
-Since 6 December 2026, the Cologne article displays the previously approved 3D illustration again, selected by `article_display_image` in `venues.json`. Both article editions use that original Japanese/German-labelled image with a translated caption explaining its approximate geography. Cologne's geographic data, both coordinate-map images and their verification records remain stored and fully validated with the other cities; the article selection does not replace or alter them.
+Since 6 December 2026, the Cologne and Düsseldorf articles display their approved 3D illustrations, selected by `article_display_image` in `venues.json`. Cologne restores its original artwork; Düsseldorf uses the new artwork approved for the same visual series. Both language editions use each city's Japanese/German-labelled image with translated alternative text and a short caption explaining its approximate geography and linking readers to accurate directions. The original geographic data, all 22 coordinate-map images and their verification records remain stored and fully validated; article selections do not replace or alter them. Illustration checks verify the selected filename, dimensions, byte size, hash and disclosure independently from the geographic map checks. The six Düsseldorf market numbers remain aligned with the organiser's six themes; the Ferris wheel and ice rink are separate attractions.
 
 ## Regenerate the published images
 
@@ -57,4 +57,4 @@ python scripts/christmas-map-fetch.py --venues content/christmas-maps/venues.jso
 
 ## Attribution
 
-Every exported map visibly credits **© OpenStreetMap contributors (ODbL)** and identifies the AI illustration layer. OSM license: <https://www.openstreetmap.org/copyright>. The derived geographic snapshots in this directory are distributed under the Open Database License 1.0. The attribution applies to the geographic data; the AI illustration assets are original J-Connect artwork. Official event source links and precise coordinate evidence remain in `venues.json` and the article sources.
+Every exported coordinate map visibly credits **© OpenStreetMap contributors (ODbL)** and identifies the AI illustration layer. OSM license: <https://www.openstreetmap.org/copyright>. The derived geographic snapshots in this directory are distributed under the Open Database License 1.0. The attribution applies to the geographic data; the AI illustration assets are original J-Connect artwork. Official event source links and precise coordinate evidence remain in `venues.json` and the article sources. The separately approved scenic illustrations are not coordinate-map exports and disclose their approximate positions in their article captions.

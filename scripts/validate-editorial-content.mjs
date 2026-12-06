@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { hasUntranslatedHeadingTerm } from "./japanese-heading-terms.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const contentRoots = [
@@ -163,11 +164,8 @@ function validateJapaneseHeadings(relative, body) {
   const headingLines = body
     .split(/\r?\n/)
     .filter((line) => /^#{2,3}\s+/.test(line));
-  // JavaScript's ASCII word boundary treats the ö in Kölner as a boundary,
-  // incorrectly matching the separate Düsseldorf abbreviation "Kö".
-  const untranslated = /(?<![\p{Script=Latin}\p{N}\p{M}_])(?:Hbf|HVV|Kö|Rheinpark|Nordpark|Aquazoo|Marais|Westminster|South Bank|Rynek|Wawel|Kazimierz|Christianshavn|Schnoor)(?![\p{Script=Latin}\p{N}\p{M}_])/iu;
   for (const heading of headingLines) {
-    if (untranslated.test(heading)) {
+    if (hasUntranslatedHeadingTerm(heading)) {
       fail(relative, `見出しは日本語を先にしてください: ${heading.replace(/^#{2,3}\s+/, "")}`);
     }
   }

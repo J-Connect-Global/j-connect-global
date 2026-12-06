@@ -209,31 +209,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Weihnachtsmarkt_2018,_vor_dem_Rathaus_(1).jpg",
-      "author": "Kürschner",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Weihnachtsmarkt_2018,_vor_dem_Rathaus_(1).jpg#Summary",
-      "modifications": "縮小・WebP変換",
-      "files": [
-        "/assets/images/events/october2026-christmas2-1.webp",
-        "/assets/images/events/october2026-christmas2-1-480w.webp",
-        "/assets/images/events/october2026-christmas2-1-768w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_D%C3%BCsseldorf,_November_2025_(06).jpg",
-      "author": "Kürschner",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "modifications": "縮小・WebP変換",
-      "files": [
-        "/assets/images/events/october2026-christmas2-6.webp",
-        "/assets/images/events/october2026-christmas2-6-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Edeka_in_der_Rindermarkthalle_2014.jpg",
       "author": "Andrea Lang",
       "license": "CC BY-SA 4.0",
@@ -1941,6 +1916,124 @@
         "/assets/images/events/cologne-chocolate-museum-real-20261205.webp",
         "/assets/images/events/cologne-chocolate-museum-real-20261205-768w.webp",
         "/assets/images/events/cologne-chocolate-museum-real-20261205-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-altstadt-duesseldorf",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-768w.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-480w.webp",
+        "/assets/img/events/duesseldorf-christmas-markets-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-weihnachtspromenade",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-roncalli-real-20261206.webp",
+        "/assets/images/events/duesseldorf-roncalli-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-roncalli-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-altstadt-duesseldorf",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-altstadt-real-20261206.webp",
+        "/assets/images/events/duesseldorf-altstadt-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-altstadt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-maerchen-markt",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-maerchen-real-20261206.webp",
+        "/assets/images/events/duesseldorf-maerchen-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-maerchen-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-koe-bogen-markt",
+      "author": "Düsseldorf Tourismus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-koebogen-real-20261206.webp",
+        "/assets/images/events/duesseldorf-koebogen-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-koebogen-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-schadow-markt",
+      "author": "Schadow-Markt Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-schadow-real-20261206.webp",
+        "/assets/images/events/duesseldorf-schadow-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-schadow-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+      "author": "Visit Düsseldorf, Eugen Shkolnikov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-winter-village-real-20261206.webp",
+        "/assets/images/events/duesseldorf-winter-village-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-winter-village-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-weihnachtspromenade",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-wheel-real-20261206.webp",
+        "/assets/images/events/duesseldorf-wheel-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-wheel-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Visit Düsseldorf / Tourismus NRW",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winterwelt-koe-on-ice",
+      "author": "Visit Düsseldorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-ice-real-20261206.webp",
+        "/assets/images/events/duesseldorf-ice-real-20261206-768w.webp",
+        "/assets/images/events/duesseldorf-ice-real-20261206-480w.webp"
       ]
     }
   ]

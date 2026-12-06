@@ -447,7 +447,15 @@
             "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village"
           ]
         }
-      ]
+      ],
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/duesseldorf-christmas-market-3d-winter-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 718950,
+        "sha256": "8287f55ffc1ce634136d44fd05f8bfcd943f1e2fce795c49df46f5df31454176"
+      }
     },
     {
       "city": "aachen",

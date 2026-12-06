@@ -2082,6 +2082,84 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Weihnachtsmarkt_2025.jpg",
+      "author": "ArthurMcGill",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-markt-night-rich-20261206.webp",
+        "/assets/images/events/aachen-markt-night-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-markt-night-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_12.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206.webp",
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_15.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp",
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Printenladen_zur_Weihnachtszeit.jpg",
+      "author": "Amel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-printen-shop-rich-20261206.webp",
+        "/assets/images/events/aachen-printen-shop-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-printen-shop-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_city_hall,_Nordseite_mit_Podium_des_Kr%C3%B6nungssaales._.jpg",
+      "author": "HOWI (Willy Horsch)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206.webp",
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elisenbrunnen_Aachen_zur_blauen_Stunde.jpg",
+      "author": "Sascha Faber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206.webp",
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_jarmark_1.jpg",
       "author": "Andrzej Otrębski",
       "license": "CC BY-SA 4.0",

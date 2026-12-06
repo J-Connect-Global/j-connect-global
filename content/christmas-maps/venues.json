@@ -659,7 +659,24 @@
       "article_path": "content/events/aachen-christmas-market-2026-guide.md",
       "article_path_en": "content/english/events/aachen-christmas-market-2026-guide.json",
       "article_url_en": "https://j-connect-global.com/germany/en/events/aachen-christmas-market-2026-guide/",
-      "event_information_verified_on": "2026-12-06"
+      "event_information_verified_on": "2026-12-06",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 726192,
+        "sha256": "af0fdc94db3eb1ee4cb30af3dbf4d80a13fc8c4e7bb66122ee70e11f505c1393",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/aachen-christmas-market-3d-winter-en-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 728266,
+            "sha256": "42110fba9711699a5e47b05dd691bcdc519cb19743e703ce2e6114d3a4932c4d"
+          }
+        }
+      }
     },
     {
       "city": "neuss",

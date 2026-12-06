@@ -1,0 +1,464 @@
+{
+  "article_id": "E022",
+  "checked_at": "2026-12-06",
+  "display_edition": "2026-12",
+  "image_budget": {
+    "max_width_px": 1440,
+    "responsive_widths_px": [
+      768,
+      480
+    ],
+    "max_file_bytes": 750000,
+    "actual_max_file_bytes": 488058,
+    "new_image_count": 6,
+    "new_file_count": 18,
+    "total_bytes": 2682226
+  },
+  "editorial_note": "写真6点を追加採用。ファイル名の20261206は編集・最適化日で、撮影日ではない。全画像は原比率を保持し、生成加工・切り抜きなし。過去のクリスマス写真は撮影年を明記し、Elisenbrunnenは夏の補助写真と表示。",
+  "images": [
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Weihnachtsmarkt_2025.jpg",
+      "author": "ArthurMcGill",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-markt-night-rich-20261206.webp",
+        "/assets/images/events/aachen-markt-night-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-markt-night-rich-20261206-480w.webp"
+      ],
+      "venue_number": "1",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Aachener_Weihnachtsmarkt_2025.jpg",
+      "source_page_id": 180543992,
+      "source_title": "File:Aachener Weihnachtsmarkt 2025.jpg",
+      "source_dimensions": [
+        2396,
+        1782
+      ],
+      "source_bytes": 1826263,
+      "rights_verified": "2026-12-06",
+      "captured_at": "2025-12-18",
+      "capture_date_evidence": {
+        "source_summary_date": "2025-12-18",
+        "precision": "day",
+        "time_zone": null,
+        "note": "原典のDate欄／Commons imageinfoのDateTimeOriginal値を保持。撮影日の精度を補完・推測しない。時刻にタイムゾーンを付加しない。"
+      },
+      "rights_basis": "作者が公開した原典の個別画像ライセンスCC BY-SA 4.0を確認。作者名・原典・ライセンスリンク・縮小/WebP変換表示を掲載し、画像を同ライセンスで提供する。",
+      "place": "① Markt / マルクト広場",
+      "place_evidence": "Aachener Weihnachtsmarkt 2025",
+      "selection_note": "写真内の市庁舎北側ファサードとツリーでMarktを確認。スマートフォン夜景で粒状感あり。2026年の現在写真とは表示しない。",
+      "processing": {
+        "input": "原典に由来する未クロップの1440px選定版",
+        "input_sha256": "b2f7359be3463e981d308b438bf47070754d19669b73e0b412bf702bb08144ee",
+        "input_original_or_thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Aachener_Weihnachtsmarkt_2025.jpg",
+        "main_image": "1440px選定版をバイト一致でコピーし、再圧縮なし",
+        "responsive_images": "同じ1440px画像から原典の縦横比に従いLanczos縮小、WebP quality 84",
+        "main_webp_quality": 88,
+        "crop_box_original_px": null,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "夜の市庁舎とクリスマスツリー、屋台が集まるマルクト広場",
+      "caption_ja": "マルクト広場のクリスマスツリーと市庁舎北側。2025年12月18日撮影。",
+      "alt_en": "Aachen Town Hall and a Christmas tree above the market stalls on Markt at night",
+      "caption_en": "Christmas tree and the north facade of Aachen Town Hall on Markt, photographed on 18 December 2025.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-markt-night-rich-20261206.webp",
+          "width": 1440,
+          "height": 1071,
+          "bytes": 478524,
+          "sha256": "b2f7359be3463e981d308b438bf47070754d19669b73e0b412bf702bb08144ee"
+        },
+        {
+          "path": "/assets/images/events/aachen-markt-night-rich-20261206-768w.webp",
+          "width": 768,
+          "height": 571,
+          "bytes": 92956,
+          "sha256": "58ae85da458389d983a5b7e0dfd2b8b0155f29b5960d8e9cc24a9df80a337903"
+        },
+        {
+          "path": "/assets/images/events/aachen-markt-night-rich-20261206-480w.webp",
+          "width": 480,
+          "height": 357,
+          "bytes": 39930,
+          "sha256": "aa6f664a48df9139eb9528a642d2d6bf56791ff985352abc82f30a0db0fbdfae"
+        }
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_12.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206.webp",
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-katschhof-panorama-rich-20261206-480w.webp"
+      ],
+      "venue_number": "2",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/2013_Weihnachtsmarkt_%28Aachen%29_12.jpg",
+      "source_page_id": 146524945,
+      "source_title": "File:2013 Weihnachtsmarkt (Aachen) 12.jpg",
+      "source_dimensions": [
+        4928,
+        3264
+      ],
+      "source_bytes": 3021930,
+      "rights_verified": "2026-12-06",
+      "captured_at": "2013-12-01 18:13:40",
+      "capture_date_evidence": {
+        "source_summary_date": "2013-12-01 18:13:40",
+        "precision": "second",
+        "time_zone": null,
+        "note": "原典のDate欄／Commons imageinfoのDateTimeOriginal値を保持。撮影日の精度を補完・推測しない。時刻にタイムゾーンを付加しない。"
+      },
+      "rights_basis": "作者が公開した原典の個別画像ライセンスCC BY-SA 4.0を確認。作者名・原典・ライセンスリンク・縮小/WebP変換表示を掲載し、画像を同ライセンスで提供する。",
+      "place": "② Katschhof / カッチュホーフ",
+      "place_evidence": "Aachen, Weihnachtsmarkt 2013, Blick vom Domdach, Katschhof und Rathaus, Nordpanorama",
+      "selection_note": "12コマが夕刻02より市場全体と灯りが見える。2013年当時の修復足場あり。2026年の会場配置資料としては使わない。",
+      "processing": {
+        "input": "原典に由来する未クロップの1440px選定版",
+        "input_sha256": "79d0411b249b5bd66d1d3ee7ebcc5338e5fdda48512a3aa12fd6cd19bb894b1c",
+        "input_original_or_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2013_Weihnachtsmarkt_%28Aachen%29_12.jpg/1920px-2013_Weihnachtsmarkt_%28Aachen%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "main_image": "1440px選定版をバイト一致でコピーし、再圧縮なし",
+        "responsive_images": "同じ1440px画像から原典の縦横比に従いLanczos縮小、WebP quality 84",
+        "main_webp_quality": 88,
+        "crop_box_original_px": null,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "大聖堂の屋根から見下ろす、灯りに包まれたカッチュホーフの屋台と市庁舎",
+      "caption_ja": "大聖堂の屋根から望むカッチュホーフと市庁舎。2013年12月1日のクリスマスマーケット。",
+      "alt_en": "Illuminated Christmas stalls on Katschhof and Aachen Town Hall viewed from the cathedral roof",
+      "caption_en": "Katschhof and Aachen Town Hall seen from the cathedral roof during the Christmas market on 1 December 2013.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-katschhof-panorama-rich-20261206.webp",
+          "width": 1440,
+          "height": 954,
+          "bytes": 315724,
+          "sha256": "79d0411b249b5bd66d1d3ee7ebcc5338e5fdda48512a3aa12fd6cd19bb894b1c"
+        },
+        {
+          "path": "/assets/images/events/aachen-katschhof-panorama-rich-20261206-768w.webp",
+          "width": 768,
+          "height": 509,
+          "bytes": 72388,
+          "sha256": "903dc6d325a097b91031757c0607d538f39e627bf2840997b1daf119917eaf9a"
+        },
+        {
+          "path": "/assets/images/events/aachen-katschhof-panorama-rich-20261206-480w.webp",
+          "width": 480,
+          "height": 318,
+          "bytes": 32940,
+          "sha256": "96f5ebb9fbe51739a6d34bdc43424a3ed7305ffefd248e787bb689179c0c9d03"
+        }
+      ],
+      "access_note": "作者の屋根上からの撮影記録。読者が自由に同じ位置へ立ち入れるという案内・保証はしない。"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_15.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp",
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206-480w.webp"
+      ],
+      "venue_number": "3",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2013_Weihnachtsmarkt_%28Aachen%29_15.jpg",
+      "source_page_id": 146524950,
+      "source_title": "File:2013 Weihnachtsmarkt (Aachen) 15.jpg",
+      "source_dimensions": [
+        3264,
+        4928
+      ],
+      "source_bytes": 3475323,
+      "rights_verified": "2026-12-06",
+      "captured_at": "2013-12-01 18:16:04",
+      "capture_date_evidence": {
+        "source_summary_date": "2013-12-01 18:16:04",
+        "precision": "second",
+        "time_zone": null,
+        "note": "原典のDate欄／Commons imageinfoのDateTimeOriginal値を保持。撮影日の精度を補完・推測しない。時刻にタイムゾーンを付加しない。"
+      },
+      "rights_basis": "作者が公開した原典の個別画像ライセンスCC BY-SA 4.0を確認。作者名・原典・ライセンスリンク・縮小/WebP変換表示を掲載し、画像を同ライセンスで提供する。",
+      "place": "③ Münsterplatz / ミュンスター広場とHartmannstraße",
+      "place_evidence": "Aachen, Weihnachtsmarkt 2013, Blick vom Domdach auf Münsterplatz und Hartmannstraße",
+      "selection_note": "最優先のMünsterplatz季節画像。原典明記で場所確定。縦構図3264×4928、季節装飾は下半分。全体保持なら縦表示、横長カードなら下寄せで鑑賞し、拡大では全図保持。現段階は縮小のみでクロップなし。",
+      "processing": {
+        "input": "原典に由来する未クロップの1440px選定版",
+        "input_sha256": "8f50afae887dedc2e162a235fd4c11961692b2cb16f51d3d5cc19a10ce27af0f",
+        "input_original_or_thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2013_Weihnachtsmarkt_%28Aachen%29_15.jpg",
+        "main_image": "1440px選定版をバイト一致でコピーし、再圧縮なし",
+        "responsive_images": "同じ1440px画像から原典の縦横比に従いLanczos縮小、WebP quality 84",
+        "main_webp_quality": 88,
+        "crop_box_original_px": null,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "クリスマスの灯りがともるミュンスター広場を大聖堂の屋根から見下ろした縦写真",
+      "caption_ja": "大聖堂の屋根から見たミュンスター広場とハルトマン通り。2013年12月1日、クリスマスの灯りがともる夕景。",
+      "alt_en": "A vertical view of Christmas lights on Münsterplatz from the cathedral roof",
+      "caption_en": "Münsterplatz and Hartmannstraße seen from the cathedral roof, with Christmas lights on 1 December 2013.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp",
+          "width": 1440,
+          "height": 2174,
+          "bytes": 488058,
+          "sha256": "8f50afae887dedc2e162a235fd4c11961692b2cb16f51d3d5cc19a10ce27af0f"
+        },
+        {
+          "path": "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206-768w.webp",
+          "width": 768,
+          "height": 1160,
+          "bytes": 144444,
+          "sha256": "06f143869cd575c520df906f5edb78c3c84020cc8831065f400b4f397de1f8b4"
+        },
+        {
+          "path": "/assets/images/events/aachen-muensterplatz-christmas-rich-20261206-480w.webp",
+          "width": 480,
+          "height": 725,
+          "bytes": 71048,
+          "sha256": "98847121298c9d50806559e04be8ae9bc1164354c8c6ba2fcab30678ada9aebf"
+        }
+      ],
+      "access_note": "作者の屋根上からの撮影記録。読者が自由に同じ位置へ立ち入れるという案内・保証はしない。",
+      "display_note": "元の縦構図を画像ファイルに保持。本文での下寄せはCSS表示のみで行い、拡大時は全体を表示。"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Printenladen_zur_Weihnachtszeit.jpg",
+      "author": "Amel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-printen-shop-rich-20261206.webp",
+        "/assets/images/events/aachen-printen-shop-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-printen-shop-rich-20261206-480w.webp"
+      ],
+      "venue_number": "printen",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Printenladen_zur_Weihnachtszeit.jpg",
+      "source_page_id": 5587373,
+      "source_title": "File:Printenladen zur Weihnachtszeit.jpg",
+      "source_dimensions": [
+        1600,
+        1200
+      ],
+      "source_bytes": 629550,
+      "rights_verified": "2026-12-06",
+      "captured_at": "2008-12",
+      "capture_date_evidence": {
+        "source_summary_date": "2008-12",
+        "precision": "month",
+        "time_zone": null,
+        "note": "原典のDate欄／Commons imageinfoのDateTimeOriginal値を保持。撮影日の精度を補完・推測しない。時刻にタイムゾーンを付加しない。 原典はDecember 2008。日付・時刻は記載しない。"
+      },
+      "rights_basis": "作者が公開した原典の個別画像ライセンスCC BY-SA 3.0を確認。作者名・原典・ライセンスリンク・縮小/WebP変換表示を掲載し、画像を同ライセンスで提供する。",
+      "place": "Printen / MünsterplatzのNobis店舗",
+      "place_evidence": "A \"Aachener Printen\" store at night in Aachen",
+      "selection_note": "Nobis/Münsterplatzカテゴリと現地看板で確認。写真自体は暖色で鮮明。2008年の店舗・装飾の記録であり、現在の店構えとは断定しない。",
+      "processing": {
+        "input": "原典に由来する未クロップの1440px選定版",
+        "input_sha256": "9de2e3eb36e71adb99cb6c8e614ea7785be26be0afdd789dbfc3add2bd637659",
+        "input_original_or_thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Printenladen_zur_Weihnachtszeit.jpg",
+        "main_image": "1440px選定版をバイト一致でコピーし、再圧縮なし",
+        "responsive_images": "同じ1440px画像から原典の縦横比に従いLanczos縮小、WebP quality 84",
+        "main_webp_quality": 88,
+        "crop_box_original_px": null,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "クリスマス飾りに彩られたプリンテン店の暖かなショーウィンドー",
+      "caption_ja": "クリスマスの飾りが灯るミュンスター広場のプリンテン店。2008年12月撮影。",
+      "alt_en": "Warmly lit Christmas display windows of a Printen shop in Aachen",
+      "caption_en": "A Printen shop on Münsterplatz decorated for Christmas, photographed in December 2008.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-printen-shop-rich-20261206.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 247300,
+          "sha256": "9de2e3eb36e71adb99cb6c8e614ea7785be26be0afdd789dbfc3add2bd637659"
+        },
+        {
+          "path": "/assets/images/events/aachen-printen-shop-rich-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 76786,
+          "sha256": "3de07aacf79c085ed0088f945ae2f72517d58d11a172d345417dacb9d82beeda"
+        },
+        {
+          "path": "/assets/images/events/aachen-printen-shop-rich-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 35978,
+          "sha256": "4a88aea50b26c01befc24a2ad69db5710fb6e743f71ff676a7af8e6fc42ee18c"
+        }
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_city_hall,_Nordseite_mit_Podium_des_Kr%C3%B6nungssaales._.jpg",
+      "author": "HOWI (Willy Horsch)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206.webp",
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206-480w.webp"
+      ],
+      "venue_number": "town_hall",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Aachen_city_hall%2C_Nordseite_mit_Podium_des_Kr%C3%B6nungssaales._.jpg",
+      "source_page_id": 39265835,
+      "source_title": "File:Aachen city hall, Nordseite mit Podium des Krönungssaales. .jpg",
+      "source_dimensions": [
+        5568,
+        3748
+      ],
+      "source_bytes": 10641563,
+      "rights_verified": "2026-12-06",
+      "captured_at": "2015-03",
+      "capture_date_evidence": {
+        "source_summary_date": "2015-03",
+        "precision": "month",
+        "time_zone": null,
+        "note": "原典のDate欄／Commons imageinfoのDateTimeOriginal値を保持。撮影日の精度を補完・推測しない。時刻にタイムゾーンを付加しない。 原典のDate欄はMarch 2015。ページ掲載EXIFには2015-03-24 12:18もあるが、本記録・本文はDate欄の月精度を維持。"
+      },
+      "rights_basis": "作者が公開した原典の個別画像ライセンスCC BY-SA 3.0を確認。作者名・原典・ライセンスリンク・縮小/WebP変換表示を掲載し、画像を同ライセンスで提供する。",
+      "place": "Rathaus / 市庁舎の戴冠の間",
+      "place_evidence": "The Gothic Aachen Rathaus, Interior of Coronation Hall",
+      "selection_note": "施設史の補助に適切。Commons説明の撮影日は2015-03、EXIFは2015-03-24 12:18。季節性なし。作者表記HOWI / Willy Horsch。",
+      "processing": {
+        "input": "原典に由来する未クロップの1440px選定版",
+        "input_sha256": "19ab5c29369c1141a8c91c3dbb43760925a7c3e3667b5bd1b820f956e7c3d838",
+        "input_original_or_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aachen_city_hall%2C_Nordseite_mit_Podium_des_Kr%C3%B6nungssaales._.jpg/1920px-Aachen_city_hall%2C_Nordseite_mit_Podium_des_Kr%C3%B6nungssaales._.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "main_image": "1440px選定版をバイト一致でコピーし、再圧縮なし",
+        "responsive_images": "同じ1440px画像から原典の縦横比に従いLanczos縮小、WebP quality 84",
+        "main_webp_quality": 88,
+        "crop_box_original_px": null,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "ゴシック様式のヴォールトが広がるアーヘン市庁舎の戴冠の間",
+      "caption_ja": "市庁舎「戴冠の間」のリブ・ヴォールトと壇。2015年3月撮影。",
+      "alt_en": "Gothic ribbed vaulting in the Coronation Hall of Aachen Town Hall",
+      "caption_en": "Ribbed vaulting and the podium in Aachen Town Hall’s Coronation Hall, photographed in March 2015.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206.webp",
+          "width": 1440,
+          "height": 969,
+          "bytes": 245742,
+          "sha256": "19ab5c29369c1141a8c91c3dbb43760925a7c3e3667b5bd1b820f956e7c3d838"
+        },
+        {
+          "path": "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206-768w.webp",
+          "width": 768,
+          "height": 517,
+          "bytes": 63114,
+          "sha256": "133c8b5efab87a537414d338ad6963d4bde7a064f663dbb1d3c177b83cf42d8a"
+        },
+        {
+          "path": "/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206-480w.webp",
+          "width": 480,
+          "height": 323,
+          "bytes": 27486,
+          "sha256": "e2658cbedceabe964756c2da875f87b1e285838b5c10579f42062f0f9ac793ce"
+        }
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elisenbrunnen_Aachen_zur_blauen_Stunde.jpg",
+      "author": "Sascha Faber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206.webp",
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-768w.webp",
+        "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-480w.webp"
+      ],
+      "venue_number": "elisenbrunnen",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Elisenbrunnen_Aachen_zur_blauen_Stunde.jpg",
+      "source_page_id": 126442106,
+      "source_title": "File:Elisenbrunnen Aachen zur blauen Stunde.jpg",
+      "source_dimensions": [
+        5278,
+        2969
+      ],
+      "source_bytes": 11038567,
+      "rights_verified": "2026-12-06",
+      "captured_at": "2019-08-20 20:19:10",
+      "capture_date_evidence": {
+        "source_summary_date": "2019-08-20 20:19:10",
+        "precision": "second",
+        "time_zone": null,
+        "note": "原典のDate欄／Commons imageinfoのDateTimeOriginal値を保持。撮影日の精度を補完・推測しない。時刻にタイムゾーンを付加しない。"
+      },
+      "rights_basis": "作者が公開した原典の個別画像ライセンスCC BY-SA 4.0を確認。作者名・原典・ライセンスリンク・縮小/WebP変換表示を掲載し、画像を同ライセンスで提供する。",
+      "place": "Elisenbrunnen / エリゼンブルンネン",
+      "place_evidence": "Elisenbrunnen of Aachen at dawn",
+      "selection_note": "Commons Quality Image。夏の写真なのでクリスマス会場写真として扱わない。ドイツ語題は青の時間、撮影時刻20:19なので夕景（英語説明のdawnは使用しない）。",
+      "processing": {
+        "input": "原典に由来する未クロップの1440px選定版",
+        "input_sha256": "cc52d42e753d8c766756cadff0539b2780d894751ca7c5399512b5f80f391cf5",
+        "input_original_or_thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Elisenbrunnen_Aachen_zur_blauen_Stunde.jpg/1920px-Elisenbrunnen_Aachen_zur_blauen_Stunde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "main_image": "1440px選定版をバイト一致でコピーし、再圧縮なし",
+        "responsive_images": "同じ1440px画像から原典の縦横比に従いLanczos縮小、WebP quality 84",
+        "main_webp_quality": 88,
+        "crop_box_original_px": null,
+        "generated_or_removed_content": false
+      },
+      "alt_ja": "青い夕空の下でライトアップされたエリゼンブルンネンの柱廊",
+      "caption_ja": "青い夕空と温かな照明に包まれるエリゼンブルンネン。2019年8月20日撮影の夏の補助写真。",
+      "alt_en": "The illuminated colonnade of Elisenbrunnen under a blue evening sky",
+      "caption_en": "Elisenbrunnen illuminated against the blue evening sky. A supplementary summer photograph taken on 20 August 2019.",
+      "outputs": [
+        {
+          "path": "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 187648,
+          "sha256": "cc52d42e753d8c766756cadff0539b2780d894751ca7c5399512b5f80f391cf5"
+        },
+        {
+          "path": "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-768w.webp",
+          "width": 768,
+          "height": 432,
+          "bytes": 43084,
+          "sha256": "c6f05025510a331d05042a897536898892cd295dd56e9f8d0e2929a35059a5f2"
+        },
+        {
+          "path": "/assets/images/events/aachen-elisenbrunnen-blue-hour-rich-20261206-480w.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 19076,
+          "sha256": "589c45bdc332ac543cd2d827287cfe8ee8d1d688014caf834f40ae7abedd988f"
+        }
+      ],
+      "season_note": "2019年8月の夏の補助写真。クリスマスマーケットや2026年当日の写真とは表示しない。"
+    }
+  ],
+  "official_press_images": {
+    "source_url": "https://www.aachen-tourismus.de/service/presse/",
+    "checked_at": "2026-12-06",
+    "decision": "不採用。公式観光局は登録と利用条件への同意、直接商業目的の制限、指定クレジット、SNS利用禁止を明記。外部連絡・登録なし。原典でCCライセンスを確認した写真を採用。",
+    "availability_note": "同URLの取得表示に差があり、画像DBの稼働状況は今回の採用判断の根拠に含めない。"
+  },
+  "review": {
+    "visual_review_complete": true,
+    "venue_identity_checked": true,
+    "existing_credit_records_preserved": 161,
+    "new_credit_records": 6,
+    "pr_blockers_found": [],
+    "integration_build": "写真担当の範囲は新規画像・クレジット・写真台帳のみ。本文統合後のbuild/validate/ブラウザ検証は統合担当が実施。"
+  }
+}

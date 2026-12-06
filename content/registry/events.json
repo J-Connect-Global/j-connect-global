@@ -8392,14 +8392,6 @@
         "url": "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026"
       },
       {
-        "title": "ノイス・マーケティング：イベントカレンダー",
-        "url": "https://www.neuss-marketing.de/veranstaltungskalender/"
-      },
-      {
-        "title": "ライン・ノイス郡：郡内のクリスマスマーケット",
-        "url": "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/"
-      },
-      {
         "title": "② ZIN：Advent am Konvent（2026）",
         "url": "https://neuss-city.de/veranstaltung/advent-am-konvent/"
       },
@@ -8410,6 +8402,14 @@
       {
         "title": "ノイス市：クィリヌス教会の建築史",
         "url": "https://www.neuss.de/erleben/geschichte/neuss-historisch/quirinus-muenster"
+      },
+      {
+        "title": "ノイス・マーケティング：イベントカレンダー",
+        "url": "https://www.neuss-marketing.de/veranstaltungskalender/"
+      },
+      {
+        "title": "ライン・ノイス郡：郡内のクリスマスマーケット",
+        "url": "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/"
       }
     ],
     "disclaimer_type": "event",

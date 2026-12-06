@@ -7186,7 +7186,7 @@
     "id": "E032",
     "url": "/germany/ja/events/dresden-striezelmarkt-2026-guide/",
     "markdown_path": "/content/events/dresden-striezelmarkt-2026-guide.md",
-    "image_url": "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
+    "image_url": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
     "home_visible": true,
     "home_order": 13,
     "hub_visible": true,
@@ -7196,81 +7196,116 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_due": "2026-12-04"
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-23"
     },
     "published": true,
-    "title": "ドレスデンのシュトリーツェルマルクト2026｜シュトレンの名を持つ、1434年からのクリスマス市",
+    "title": "ドレスデンのクリスマスマーケット完全ガイド",
     "category": "季節行事",
-    "summary": "2026年11月25日〜12月24日の第592回ドレスデン・シュトリーツェルマルクトを案内。1434年からの歴史、名物シュトレン、12月5日のシュトレン祭り、営業時間を紹介します。",
+    "summary": "2026年のドレスデンのクリスマスマーケット5会場を実写真と地図で紹介。シュトリーツェルマルクト、シュトレンと伝統工芸、営業時間・休業日・料金、徒歩コース、年末年始の営業をまとめました。",
     "status": "published",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/dresden-striezelmarkt-2026-guide/",
     "tags": [
       "クリスマスマーケット",
       "ドレスデン",
-      "ザクセン",
-      "シュトレン",
-      "2026年11月",
       "2026年12月",
-      "アドベント"
+      "アドベント",
+      "冬"
     ],
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "related_articles": [
+      "german-stollen-guide",
+      "german-christmas-pyramid-erzgebirge",
+      "christmas-market-phrases",
       "germany-bread-guide",
-      "german-bread-culture",
       "gluehwein-christmas-market-guide",
-      "advent-wreath-calendar-origin",
-      "frankfurt-christmas-market-2026-guide",
-      "stuttgart-christmas-market-2026-guide",
+      "germany-train-travel-guide",
+      "germany-christmas-markets-2026",
       "nuremberg-christkindlesmarkt-2026-guide"
     ],
     "content_type": "event",
     "city": "ドレスデン",
-    "location": "旧市街のアルトマルクト広場",
+    "location": "アルトマルクト・ノイマルクト・シュタルホーフ・ハウプト通り・プラーガー通り",
     "event_date": "2026-11-25〜2026-12-24",
     "official_url": "https://striezelmarkt.dresden.de/de/",
     "official_sources": [
       {
-        "title": "ドレスデン・シュトリーツェルマルクト公式サイト（2026年の日程）",
+        "title": "ドレスデン市：シュトリーツェルマルクトの2026年日程・営業時間（2026年12月6日確認）",
         "url": "https://striezelmarkt.dresden.de/de/"
       },
       {
-        "title": "ドレスデン市：第592回シュトリーツェルマルクト2026の募集要項（日程・営業時間）",
-        "url": "https://www.dresden.de/media/pdf/wirtschaft/markte/STM-2026-Ausschreibungstext.pdf"
+        "title": "ドレスデン市：市内のクリスマスマーケット（2026年12月6日確認）",
+        "url": "https://www.dresden.de/de/tourismus/sehen/weihnachtszeit/weitere-weihnachtsmaerkte.php"
       },
       {
-        "title": "公式サイト：シュトリーツェルマルクトの歴史と伝統",
+        "title": "ノイマルクト：主催者の2026/27年日程・会場図（2026年12月6日確認）",
+        "url": "https://www.weihnachtsmarkt-dresden-neumarkt.de/advent-auf-dem-neumarkt"
+      },
+      {
+        "title": "シュタルホーフ：主催者の営業時間・入場料（2026年12月6日確認）",
+        "url": "https://www.mittelalter-weihnacht.de/oeffnungszeiten"
+      },
+      {
+        "title": "シュタルホーフ：中世の市とラウネヒテ（2026年12月6日確認）",
+        "url": "https://www.mittelalter-weihnacht.de/"
+      },
+      {
+        "title": "アウグストゥスマルクト：主催者の2026/27年案内（2026年12月6日確認）",
+        "url": "https://augustusmarkt.de/"
+      },
+      {
+        "title": "冬のイルミネーション：主催者の会期・出店者・スケート料金（2026年12月6日確認）",
+        "url": "https://www.dresdner-winterlichter.de/"
+      },
+      {
+        "title": "ドレスデン市：シュトリーツェルマルクトの歴史（2026年12月6日確認）",
         "url": "https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Geschichte-Tradition.php"
       },
       {
-        "title": "ドレスデン市：2026年のシュトリーツェルマルクトのツリー",
-        "url": "https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/10/pm_077.php"
-      },
-      {
-        "title": "ドレスデン・シュトレン保護協会：ドレスデンのシュトレンの歴史と認証",
+        "title": "シュトレン保護協会：ドレスデンのシュトレンの歴史（2026年12月6日確認）",
         "url": "https://www.dresdnerstollen.com/en/dresden-christmas-stollen/"
       },
       {
-        "title": "ドレスデン・シュトレン保護協会：第31回シュトレン祭り（2026年12月5日）",
-        "url": "https://www.dresdnerstollen.com/herzlich-willkommen-ruth-liebscher/"
+        "title": "シュトレン保護協会：金色の品質シール（2026年12月6日確認）",
+        "url": "https://www.dresdnerstollen.com/en/quality-seal/"
       },
       {
-        "title": "ドレスデン・シュトレン保護協会：2026年シュトレン祭りプログラム（11月30日確認）",
+        "title": "シュトレン保護協会：12月5日のシュトレン祭り・終了済み（2026年12月6日確認）",
         "url": "https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/"
       },
       {
-        "title": "ドレスデン市：市内のほかのクリスマスマーケット",
-        "url": "https://www.dresden.de/de/tourismus/sehen/weihnachtszeit/weitere-weihnachtsmaerkte.php"
+        "title": "ドレスデン市：エルツ山地の工芸とピラミッド（2026年12月6日確認）",
+        "url": "https://striezelmarkt.dresden.de/de/markttreiben/erzgebirgische-handwerkskunst.php"
+      },
+      {
+        "title": "ドレスデン市：2026年のツリー・23mのノルドマンモミ（2026年12月6日確認）",
+        "url": "https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/10/pm_077.php"
+      },
+      {
+        "title": "ドレスデン市：2026年の工房・テーマ日・マグの保証金（2026年12月6日確認）",
+        "url": "https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/11/pm_038.php"
+      },
+      {
+        "title": "ドレスデン市：シュトリーツェルマルクトの食（2026年12月6日確認）",
+        "url": "https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Essen-und-Trinken.php"
+      },
+      {
+        "title": "ドレスデン市：クリスマス時期の交通・P+R（2026年12月6日確認）",
+        "url": "https://www.dresden.de/de/stadtraum/verkehr/adventsverkehr.php"
+      },
+      {
+        "title": "DVB：2026年アドベント期間の公共交通（2026年12月6日確認）",
+        "url": "https://www.dvb.de/de-de/meta/aktuelle-meldungen/adventsverkehr-2026"
       }
     ],
-    "image": "/assets/img/events/dresden-striezelmarkt-2026-guide-photo-20261202.webp",
-    "image_alt": "大きな木製のクリスマスピラミッドが輝くドイツの冬の広場のイメージ",
-    "next_review": "2026-11-24",
+    "image": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+    "image_alt": "灯りがともるアルトマルクトのシュトリーツェルマルクトを見下ろす夕景",
+    "next_review": "2026-12-23",
     "source_type": "manual",
-    "image_caption": "AI生成の編集イメージ。大きな木製のクリスマスピラミッドが輝くドイツの冬の広場のイメージ。",
-    "image_credit": "J-Connect"
+    "image_caption": "灯りが広がるアルトマルクト。シュトレンと木工の伝統が息づくシュトリーツェルマルクトを、広場の全景で眺めます（2009年撮影）。",
+    "image_credit": "Striezelmarkt 2009 00950 — LH DD/Dittrich (© LHD/Dittrich), CC BY-SA 3.0"
   },
   {
     "slug": "nrw-christmas-market-day-trips-2026",

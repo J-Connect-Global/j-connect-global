@@ -2432,6 +2432,101 @@
         "/assets/img/events/stuttgart-roof-award-real-20261206-768w.webp",
         "/assets/img/events/stuttgart-roof-award-real-20261206-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Dresden, Striezelmarkt -- 2023 -- 9362",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden,_Striezelmarkt_--_2023_--_9362.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換（旧版は横長トリミング）。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/dresden-striezelmarkt-2026-guide.webp",
+        "/assets/img/events/dresden-striezelmarkt-2026-guide-768w.webp",
+        "/assets/img/events/dresden-striezelmarkt-2026-guide-480w.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-striezelmarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Striezelmarkt 2009 00950",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Striezelmarkt_2009_00950.jpg",
+      "author": "LH DD/Dittrich (Sylvio Dittrich), © LHD/Dittrich",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP/JPEG変換。OG画像のみ横長トリミング。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-768w.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-480w.webp",
+        "/assets/img/events/dresden-christmas-markets-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Neumarkt_Dresden_2025-12-04_13.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-neumarkt-real-20261206.webp",
+        "/assets/images/events/dresden-neumarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-neumarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Stallhof_Dresden_2025-12-04_01.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-stallhof-real-20261206.webp",
+        "/assets/images/events/dresden-stallhof-real-20261206-768w.webp",
+        "/assets/images/events/dresden-stallhof-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20261204.Augustusmarkt_auf_der_Hauptstra%C3%9Fe_(Dresden).-014.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/dresden-augustusmarkt-real-20261206.webp",
+        "/assets/images/events/dresden-augustusmarkt-real-20261206-768w.webp",
+        "/assets/images/events/dresden-augustusmarkt-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251201.Dresdner_Winterlichter_(Weihnachtsmarkt).-011.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/dresden-winterlichter-real-20261206.webp",
+        "/assets/images/events/dresden-winterlichter-real-20261206-768w.webp",
+        "/assets/images/events/dresden-winterlichter-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231204.Dresdner_Winterlichter.-011.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206.webp",
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206-768w.webp",
+        "/assets/images/events/dresden-winterlichter-ice-real-20261206-480w.webp"
+      ]
     }
   ]
 }

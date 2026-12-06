@@ -1701,13 +1701,7 @@
       "article_slug": "dresden-striezelmarkt-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/dresden-striezelmarkt-2026-guide/",
       "official_sources": [
-        "https://striezelmarkt.dresden.de/de/",
-        "https://www.weihnachtsmarkt-dresden-neumarkt.de/advent-auf-dem-neumarkt",
-        "https://www.mittelalter-weihnacht.de/oeffnungszeiten",
-        "https://www.mittelalter-weihnacht.de/",
-        "https://augustusmarkt.de/",
-        "https://augustusmarkt.de/de/der-markt.html",
-        "https://www.dresdner-winterlichter.de/"
+        "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
       ],
       "venues": [
         {
@@ -1723,14 +1717,12 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/relation/19111301"
           ],
-          "notes": [
-            "Current visitor information gives opening day 16:00–21:00, regular 26 November–23 December 10:00–21:00, and 24 December 10:00–14:00; do not restore the older exhibitor PDF start time of 16:30."
-          ],
+          "notes": [],
           "season_start": "2026-11-25",
           "season_end": "2026-12-24",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://striezelmarkt.dresden.de/de/"
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
           ],
           "id": "dresden-1",
           "name_en": "Striezelmarkt",
@@ -1750,7 +1742,7 @@
             "changed": false,
             "explanation": "Inside Altmarkt public-square polygon."
           },
-          "event_information_verified_on": "2026-12-06"
+          "short_ja": "シュトリーツェル市"
         },
         {
           "number": 2,
@@ -1765,16 +1757,12 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/way/247571347"
           ],
-          "notes": [
-            "Neumarkt in front of Frauenkirche; distinct from the separate market on Münzgasse.",
-            "The end date does not imply continuous daily opening: closed 24–26 December and 1 January.",
-            "31 December: food/drink and stage 13:00–00:30 next day, retail/crafts 13:00–20:00. Final day 3 January closes at 16:00. Organizer schedule takes priority over conflicting tourism summaries."
-          ],
+          "notes": [],
           "season_start": "2026-11-25",
           "season_end": "2027-01-03",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.weihnachtsmarkt-dresden-neumarkt.de/advent-auf-dem-neumarkt"
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
           ],
           "id": "dresden-2",
           "name_en": "Advent at Neumarkt",
@@ -1793,14 +1781,7 @@
             "movement_m": 0,
             "changed": false,
             "explanation": "Inside Neumarkt pedestrian square."
-          },
-          "event_information_verified_on": "2026-12-06",
-          "closed_dates": [
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-26",
-            "2027-01-01"
-          ]
+          }
         },
         {
           "number": 3,
@@ -1816,16 +1797,13 @@
             "https://www.openstreetmap.org/way/249577973"
           ],
           "notes": [
-            "Mittelalter-Weihnacht runs 25 November–23 December; Rauhnächte is a separate after-Christmas programme on 27–30 December and 2–6 January.",
-            "Closed 24–26 December, 31 December and 1 January; the overall season range is not a continuous daily programme.",
-            "Paid Advent weekend days and 27–30 December: adults EUR 5, children EUR 3, preschool children free. Organizer pages differ on when the Friday charge begins; verify the exact start locally."
+            "Season range includes changing Advent/after-Christmas programming and possible closures. Do not imply daily opening throughout."
           ],
           "season_start": "2026-11-25",
           "season_end": "2027-01-06",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.mittelalter-weihnacht.de/oeffnungszeiten",
-            "https://www.mittelalter-weihnacht.de/"
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
           ],
           "id": "dresden-3",
           "name_en": "Medieval Advent · Stallhof",
@@ -1844,41 +1822,7 @@
             "movement_m": 0,
             "changed": false,
             "explanation": "Within2m of named Stallhof pedestrian way in courtyard."
-          },
-          "event_information_verified_on": "2026-12-06",
-          "closed_dates": [
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-31",
-            "2027-01-01"
-          ],
-          "programme_periods": [
-            {
-              "name_de": "Mittelalter-Weihnacht",
-              "start": "2026-11-25",
-              "end": "2026-12-23",
-              "hours": "11:00–21:30"
-            },
-            {
-              "name_de": "Rauhnächte",
-              "start": "2026-12-27",
-              "end": "2026-12-30",
-              "hours": "11:00–21:30"
-            },
-            {
-              "name_de": "Rauhnächte",
-              "start": "2027-01-02",
-              "end": "2027-01-05",
-              "hours": "11:00–20:00"
-            },
-            {
-              "name_de": "Rauhnächte",
-              "start": "2027-01-06",
-              "end": "2027-01-06",
-              "hours": "11:00–18:00"
-            }
-          ]
+          }
         },
         {
           "number": 4,
@@ -1893,16 +1837,12 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/way/235261037"
           ],
-          "notes": [
-            "Hauptstraße on the north bank, approached from the Old Town across Augustusbrücke.",
-            "Closed 24–26 December and 1 January; 31 December continues until 02:00 the following day."
-          ],
+          "notes": [],
           "season_start": "2026-11-25",
           "season_end": "2027-01-03",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://augustusmarkt.de/",
-            "https://augustusmarkt.de/de/der-markt.html"
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
           ],
           "id": "dresden-4",
           "name_en": "Augustusmarkt",
@@ -1921,14 +1861,7 @@
             "movement_m": 0,
             "changed": false,
             "explanation": "Goldener Reiter statue position confirmed; retained southern entrance-side anchor for Hauptstraße Augustusmarkt."
-          },
-          "event_information_verified_on": "2026-12-06",
-          "closed_dates": [
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-26",
-            "2027-01-01"
-          ]
+          }
         },
         {
           "number": 5,
@@ -1943,15 +1876,12 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/way/4811392"
           ],
-          "notes": [
-            "Prager Straße winter market, with food stalls, rides and a separately charged ice rink, rather than a standalone lighting-only attraction.",
-            "Ends on 23 December; does not continue through New Year. Regular hours Sunday–Thursday 11:00–20:00, Friday–Saturday 10:00–21:00."
-          ],
+          "notes": [],
           "season_start": "2026-11-25",
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.dresdner-winterlichter.de/"
+            "https://weihnachten-dresden.de/weihnachtsmaerkte-in-dresden/"
           ],
           "id": "dresden-5",
           "name_en": "Winterlichter · Prager Straße",
@@ -1970,8 +1900,7 @@
             "movement_m": 68.9,
             "changed": true,
             "explanation": "Moved baseline Centrum-Galerie building position onto actual Prager Straße pedestrian way, the official Winterlichter venue. Representative street point, not gallery or exact entrance."
-          },
-          "event_information_verified_on": "2026-12-06"
+          }
         }
       ],
       "landmarks": [
@@ -2009,8 +1938,7 @@
       "name_en": "Dresden",
       "article_path": "content/events/dresden-striezelmarkt-2026-guide.md",
       "article_path_en": "content/english/events/dresden-striezelmarkt-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/dresden-striezelmarkt-2026-guide/",
-      "map_revision_date": "2026-12-06"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/dresden-striezelmarkt-2026-guide/"
     },
     {
       "city": "munich",
@@ -2694,7 +2622,24 @@
       "name_en": "Berlin",
       "article_path": "content/events/berlin-christmas-markets-2026-guide.md",
       "article_path_en": "content/english/events/berlin-christmas-markets-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/berlin-christmas-markets-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/berlin-christmas-markets-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 374288,
+        "sha256": "f24ffe560aab74e7516d38a105bacc1bdcd662cb2da0e5256a59a4e1f00428ae",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/berlin-christmas-market-3d-winter-en-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 388692,
+            "sha256": "43517b3700897f9d6b40c575d8c6bf7b562f090500f6b9c1d2eec4b943611e75"
+          }
+        }
+      }
     },
     {
       "city": "hamburg",

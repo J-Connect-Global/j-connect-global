@@ -1,0 +1,68 @@
+name: One-shot Munich E035 live JA EN and historic-photo proof
+
+on:
+  push:
+    branches:
+      - automation/munich-e035-archive-photo-20261206
+    paths:
+      - scripts/trigger-munich-e035-production-check.release
+
+permissions:
+  contents: read
+
+jobs:
+  confirm-live-pages-and-photo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout helper with expected Pages release SHA
+        uses: actions/checkout@v4
+        with:
+          ref: automation/munich-e035-archive-photo-20261206
+          path: helper
+      - name: Checkout exact tested source files for binary comparison
+        uses: actions/checkout@v4
+        with:
+          ref: 7ff2f15ddf1048e20de77cba03f30e0dec3977c9
+          path: source
+          persist-credentials: false
+      - name: Verify live manifest, bilingual E035, and original image binaries
+        shell: bash
+        run: |
+          set -euo pipefail
+          expected="$(sed -n 's/^DEPLOYED_MAIN_SHA=//p' helper/scripts/trigger-munich-e035-production-check.release)"
+          [[ "$expected" =~ ^[0-9a-f]{40}$ ]]
+          base='https://j-connect-global.com'
+          manifest="$base/deployment-manifest.json"
+          for i in $(seq 1 24); do
+            actual="$(curl -fLSs --connect-timeout 8 --max-time 25 -H 'Cache-Control: no-cache' "$manifest?check=$i" | python3 -c 'import json,sys; print(json.load(sys.stdin)["commit_sha"])')" || true
+            if [ "$actual" = "$expected" ]; then break; fi
+            echo "Production manifest attempt $i: got $actual expected $expected"
+            sleep 5
+          done
+          test "${actual:-}" = "$expected"
+          echo "PASS_LIVE_MANIFEST=$expected"
+          mkdir -p /tmp/e035-live
+          for edition in ja en; do
+            url="$base/germany/$edition/events/munich-christmas-markets-2026-guide/"
+            curl -fLSs --connect-timeout 8 --max-time 40 "$url?e035_verify=$expected" -o "/tmp/e035-live/$edition.html"
+            grep -q 'munich-kripperlmarkt-20261206.webp' "/tmp/e035-live/$edition.html"
+            grep -q 'munich-christmas-market-hero-20261206.webp' "/tmp/e035-live/$edition.html"
+            grep -q 'munich-pink-christmas-20261206.webp' "/tmp/e035-live/$edition.html"
+            grep -q 'munich-schwabing-20261206.webp' "/tmp/e035-live/$edition.html"
+            grep -q 'creativecommons.org/licenses/by-sa/3.0' "/tmp/e035-live/$edition.html"
+            grep -q 'Richard Huber' "/tmp/e035-live/$edition.html"
+            if [ "$edition" = ja ]; then
+              grep -q 'クリッペ市' "/tmp/e035-live/$edition.html"
+            else
+              grep -q 'Pink Christmas' "/tmp/e035-live/$edition.html"
+            fi
+            echo "PASS_LIVE_${edition}_E035=$url"
+          done
+          cd /tmp/e035-live
+          for size in '' '-768w' '-480w'; do
+            file="munich-kripperlmarkt-20261206${size}.webp"
+            curl -fLSs --connect-timeout 8 --max-time 40 "$base/assets/images/events/$file?release=$expected" -o "$file"
+            cmp "$file" "$GITHUB_WORKSPACE/source/assets/images/events/$file"
+            echo "PASS_LIVE_IMAGE_EXACT_MATCH=$file sha256=$(sha256sum "$file" | cut -d' ' -f1)"
+          done

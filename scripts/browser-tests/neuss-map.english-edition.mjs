@@ -24,7 +24,17 @@ for (const edition of ['ja', 'en']) {
     await expect(map).toHaveCount(1);
     await map.scrollIntoViewIfNeeded();
     await expect(map).toBeVisible();
-    await expect.poll(() => map.evaluate(img => img.complete && img.naturalWidth === 1440 && img.naturalHeight === 1100)).toBe(true);
+    // Responsive srcset width descriptors may report a density-corrected naturalWidth.
+    // Check that the rendered image actually loaded, then decode the original URL
+    // without srcset to assert the source raster's native dimensions.
+    await expect.poll(() => map.evaluate(img => img.complete && img.naturalWidth > 0 && img.naturalHeight > 0)).toBe(true);
+    const decodedDimensions = await page.evaluate(async src => {
+      const probe = new Image();
+      probe.src = src;
+      await probe.decode();
+      return { width: probe.naturalWidth, height: probe.naturalHeight };
+    }, imagePath);
+    expect(decodedDimensions).toEqual({ width: 1440, height: 1100 });
     await expect(map.locator('xpath=ancestor::figure[1]').locator('figcaption')).toContainText('OpenStreetMap');
 
     const mapTable = main.locator('table').first();

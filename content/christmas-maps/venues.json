@@ -1437,7 +1437,24 @@
       "name_en": "Stuttgart",
       "article_path": "content/events/stuttgart-christmas-market-2026-guide.md",
       "article_path_en": "content/english/events/stuttgart-christmas-market-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/stuttgart-christmas-market-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/stuttgart-christmas-market-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 703014,
+        "sha256": "8de987a927d9871d83f7da4d9ec69be0a6781b65bb90f7f4d7535f797c4bff95",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/stuttgart-christmas-market-3d-winter-en-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 714346,
+            "sha256": "c4920094bc59685a1cafc1c7e140b3df17e6c972dad397ccc27b7f7f7e826d81"
+          }
+        }
+      }
     },
     {
       "city": "nuremberg",

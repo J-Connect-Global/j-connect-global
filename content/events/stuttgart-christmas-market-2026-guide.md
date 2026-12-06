@@ -86,7 +86,7 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 
 4つの広場は中心部にまとまっています。北の③シュロス広場から南西へ②シラー広場、その南へ①マルクト広場、東側へ④カール広場という位置関係です。旧宮殿・新宮殿・シュティフト教会は街歩きの目印で、別の市場として数えていません。
 
-![シュトゥットガルトのクリスマスマーケット、4広場と宮殿・教会の位置を示す番号付き地図](/assets/images/events/christmas-maps-2026/stuttgart-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。正確な経路は下表から。")
+![雪景色のシュトゥットガルトを描いた立体イラストマップ。クリスマスマーケットの4広場と宮殿・教会](/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 
 | 番号・広場 | 現地名 | 最寄り駅の候補 | 地図 |
 | --- | --- | --- | --- |

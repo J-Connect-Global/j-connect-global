@@ -1,0 +1,136 @@
+{
+  "article_id": "E036",
+  "city": "berlin",
+  "generated_on": "2026-12-06",
+  "method": "Built-in image_gen tool; no external API or paid CLI fallback",
+  "sale_evidence": "https://www.lucia-weihnachtsmarkt.de/staende/",
+  "disclosure": "料理イラスト：AI生成。",
+  "editorial_note": "Illustrations are representative servings; exact waffle shape, toppings and meatball accompaniments were not specified in the 2026 vendor list. No image is presented as an actual stall photograph. Reuse existing Cologne Glühwein illustration for the common drink.",
+  "reused": "assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+  "images": [
+    {
+      "key": "glogi",
+      "subject": "One plain dark burgundy ceramic mug filled with steaming dark red Nordic spiced berry wine (Finnish glögi / Scandinavian gløgg). No orange wedge in the drink. A small cinnamon stick and a few dark berries beside the cup; beverage is the subject.",
+      "prompt": "Use case: photorealistic-natural\nAsset type: square food illustration for a Berlin Christmas-market guide's comparison table. Generate one image only, one dish, no collage.\nSubject: One plain dark burgundy ceramic mug filled with steaming dark red Nordic spiced berry wine (Finnish glögi / Scandinavian gløgg). No orange wedge in the drink. A small cinnamon stick and a few dark berries beside the cup; beverage is the subject.\nStyle: highly realistic editorial food illustration matching a clean food catalogue. Centered isolated complete serving, generous safe margin, natural three-quarter view from slightly above. Background and tabletop a seamless warm pale cream/beige, matte, softly lit from upper left, subtle natural shadow. Restrained color, appetizing real textures, quiet background, entire plate or mug visible. Square 1:1 composition. The object occupies about 70 percent of the square.\nConstraints: no people, no hands, no typography, no logo, no text, no watermark, no Christmas decorations, no extra food. This will be visibly labelled AI-generated in HTML. Save the finished image for integration into the project.",
+      "publication_base": "assets/images/events/berlin-food-glogi-ai-20261206",
+      "generation_sha256": "53ee2602a79e2155edae1b0f0c3826ac6d82e0091bfa2c7819047ba768e3064a",
+      "generation_dimensions": [
+        1254,
+        1254
+      ],
+      "files": [
+        {
+          "path": "assets/images/events/berlin-food-glogi-ai-20261206.webp",
+          "dimensions": [
+            768,
+            768
+          ],
+          "bytes": 31090,
+          "sha256": "ccfdb768ecd768eca7c0308d058cd16b0f6fb4b2f02ddf7e5a2dca7fe06018f9"
+        },
+        {
+          "path": "assets/images/events/berlin-food-glogi-ai-20261206-480w.webp",
+          "dimensions": [
+            480,
+            480
+          ],
+          "bytes": 14806,
+          "sha256": "1ede3c03c956d2a0ae8515c1a48f678df63cf3fdb7cfe3d5c5fde09589aa8061"
+        }
+      ]
+    },
+    {
+      "key": "elchbratwurst",
+      "subject": "One grilled elk bratwurst sausage in a simple split German bread roll, light mustard, in a small unprinted kraft paper serving tray. Realistic browned natural casing and grill marks, appropriate German Christmas-market serving illustration. No animal illustration.",
+      "prompt": "Use case: photorealistic-natural\nAsset type: square food illustration for a Berlin Christmas-market guide's comparison table. Generate one image only, one dish, no collage.\nSubject: One grilled elk bratwurst sausage in a simple split German bread roll, light mustard, in a small unprinted kraft paper serving tray. Realistic browned natural casing and grill marks, appropriate German Christmas-market serving illustration. No animal illustration.\nStyle: highly realistic editorial food illustration matching a clean food catalogue. Centered isolated complete serving, generous safe margin, natural three-quarter view from slightly above. Background and tabletop a seamless warm pale cream/beige, matte, softly lit from upper left, subtle natural shadow. Restrained color, appetizing real textures, quiet background, entire plate or mug visible. Square 1:1 composition. The object occupies about 70 percent of the square.\nConstraints: no people, no hands, no typography, no logo, no text, no watermark, no Christmas decorations, no extra food. This will be visibly labelled AI-generated in HTML. Save the finished image for integration into the project.",
+      "publication_base": "assets/images/events/berlin-food-elchbratwurst-ai-20261206",
+      "generation_sha256": "23927630e5921d7784fe22442c5b712868e8f86da7b91558cfddf99d23c56651",
+      "generation_dimensions": [
+        1254,
+        1254
+      ],
+      "files": [
+        {
+          "path": "assets/images/events/berlin-food-elchbratwurst-ai-20261206.webp",
+          "dimensions": [
+            768,
+            768
+          ],
+          "bytes": 67960,
+          "sha256": "fc76d7c3b5502b8c434094d3511b87aeacbc70c596182f2e72fd6f540156a638"
+        },
+        {
+          "path": "assets/images/events/berlin-food-elchbratwurst-ai-20261206-480w.webp",
+          "dimensions": [
+            480,
+            480
+          ],
+          "bytes": 26780,
+          "sha256": "ec8874f7efee3f45f76ab32b1b70e485e7b7a81f08cf73e556b7e964b4b970a8"
+        }
+      ]
+    },
+    {
+      "key": "vegane-koettbullar",
+      "subject": "Five golden-brown small round Swedish-style plant-based meatballs (vegane Köttbullar), on a small plain ivory plate with a modest spoonful of brown vegan gravy. No meat cut open, no dairy, no garnishes or side dishes. Food serving illustration, not a particular vendor's recipe.",
+      "prompt": "Use case: photorealistic-natural\nAsset type: square food illustration for a Berlin Christmas-market guide's comparison table. Generate one image only, one dish, no collage.\nSubject: Five golden-brown small round Swedish-style plant-based meatballs (vegane Köttbullar), on a small plain ivory plate with a modest spoonful of brown vegan gravy. No meat cut open, no dairy, no garnishes or side dishes. Food serving illustration, not a particular vendor's recipe.\nStyle: highly realistic editorial food illustration matching a clean food catalogue. Centered isolated complete serving, generous safe margin, natural three-quarter view from slightly above. Background and tabletop a seamless warm pale cream/beige, matte, softly lit from upper left, subtle natural shadow. Restrained color, appetizing real textures, quiet background, entire plate or mug visible. Square 1:1 composition. The object occupies about 70 percent of the square.\nConstraints: no people, no hands, no typography, no logo, no text, no watermark, no Christmas decorations, no extra food. This will be visibly labelled AI-generated in HTML. Save the finished image for integration into the project.",
+      "publication_base": "assets/images/events/berlin-food-vegane-koettbullar-ai-20261206",
+      "generation_sha256": "1cf07df306b646cedcaddbd922e93964eb72414e07a1c6a8987d5f93100c41fc",
+      "generation_dimensions": [
+        1254,
+        1254
+      ],
+      "files": [
+        {
+          "path": "assets/images/events/berlin-food-vegane-koettbullar-ai-20261206.webp",
+          "dimensions": [
+            768,
+            768
+          ],
+          "bytes": 47566,
+          "sha256": "0b46875d3c0ccdd9ecc8e770f87039b997b6901a3eebf96e38515ce398e6d90a"
+        },
+        {
+          "path": "assets/images/events/berlin-food-vegane-koettbullar-ai-20261206-480w.webp",
+          "dimensions": [
+            480,
+            480
+          ],
+          "bytes": 20154,
+          "sha256": "3bbbf13c3fddbf2dca32cca317ce1cb9f0d8a6ab5420874bde7e5d52afd955f5"
+        }
+      ]
+    },
+    {
+      "key": "finnische-waffel",
+      "subject": "One freshly baked golden Scandinavian-style thin round waffle composed of five heart-shaped segments on a small plain ivory plate, lightly dusted with icing sugar. Crisp shallow square lattice. No thick Belgian square waffle, no ice cream or fruit topping. A representative Nordic waffle serving, no specific vendor packaging.",
+      "prompt": "Use case: photorealistic-natural\nAsset type: square food illustration for a Berlin Christmas-market guide's comparison table. Generate one image only, one dish, no collage.\nSubject: One freshly baked golden Scandinavian-style thin round waffle composed of five heart-shaped segments on a small plain ivory plate, lightly dusted with icing sugar. Crisp shallow square lattice. No thick Belgian square waffle, no ice cream or fruit topping. A representative Nordic waffle serving, no specific vendor packaging.\nStyle: highly realistic editorial food illustration matching a clean food catalogue. Centered isolated complete serving, generous safe margin, natural three-quarter view from slightly above. Background and tabletop a seamless warm pale cream/beige, matte, softly lit from upper left, subtle natural shadow. Restrained color, appetizing real textures, quiet background, entire plate or mug visible. Square 1:1 composition. The object occupies about 70 percent of the square.\nConstraints: no people, no hands, no typography, no logo, no text, no watermark, no Christmas decorations, no extra food. This will be visibly labelled AI-generated in HTML. Save the finished image for integration into the project.",
+      "publication_base": "assets/images/events/berlin-food-finnische-waffel-ai-20261206",
+      "generation_sha256": "e5442d77d94a634cf45411b70e31331b46e7c1a42a1c8059af3971897f5cb0f4",
+      "generation_dimensions": [
+        1254,
+        1254
+      ],
+      "files": [
+        {
+          "path": "assets/images/events/berlin-food-finnische-waffel-ai-20261206.webp",
+          "dimensions": [
+            768,
+            768
+          ],
+          "bytes": 95614,
+          "sha256": "6e2357baf59a2bb7b71eb712d87796a8238625ed9ec691a964e1a41a93991ee4"
+        },
+        {
+          "path": "assets/images/events/berlin-food-finnische-waffel-ai-20261206-480w.webp",
+          "dimensions": [
+            480,
+            480
+          ],
+          "bytes": 39442,
+          "sha256": "f9f9cc3a59272e3bcb8054abdbe20aa637df29cae123ce9aceeb442b733636ad"
+        }
+      ]
+    }
+  ]
+}

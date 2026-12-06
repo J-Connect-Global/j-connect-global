@@ -6294,48 +6294,94 @@
     "id": "E022",
     "content_type": "event",
     "category": "季節行事",
-    "title": "アーヘン・クリスマスマーケット2026｜カール大帝の都で、プリンテンの香りに包まれる",
-    "summary": "2026年11月20日〜12月23日のアーヘン・クリスマスマーケットを案内。大聖堂と市庁舎の間の歴史、名物プリンテン、120超の屋台、入場無料・バリアフリー・ベビーカー対応、P+R（最大5人で往復5ユーロ）と特別営業時間を整理します。",
+    "title": "アーヘンのクリスマスマーケット完全ガイド",
+    "summary": "アーヘンのクリスマスマーケット2026を写真と地図で案内。11月20日〜12月23日の営業時間、3つの広場、プリンテン、徒歩コース、中央駅・P+R、観光施設と休館日を整理。",
     "official_sources": [
       {
-        "title": "アーヘン観光局：アーヘン・クリスマスマーケット",
+        "title": "主催者MAC：2026年の開催期間・特別営業時間（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/"
+      },
+      {
+        "title": "主催者：2026年公式会場・屋台案内PDF（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf"
+      },
+      {
+        "title": "アーヘン観光局：来場・支払いFAQ（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/service/faq/"
+      },
+      {
+        "title": "アーヘン観光局：クリスマスマーケット（2026年12月6日確認）",
         "url": "https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/"
       },
       {
-        "title": "アーヘン市：2026年の開催案内、特別営業時間、P+R駐車場（2026年11月21日確認）",
-        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
+        "title": "アーヘン市：P+R駐車場・乗車券（2026年12月6日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/mobilitaet-verkehr/parken/park-ride-p-r/"
       },
       {
-        "title": "主催団体MAC：アーヘン・クリスマスマーケット",
-        "url": "https://www.mac-aachen.de/aachener-weihnachtsmarkt/"
+        "title": "アーヘン市：環境ゾーン・2026年P+R案内（2026年12月6日確認）",
+        "url": "https://www.aachen.de/services/presse/pressemitteilungen/2026/november/191126-weihnachtsmarkt-p-r-mobilitaet/"
       },
       {
-        "title": "アーヘン観光局：カール大帝の宮廷跡カッチュホーフ",
+        "title": "ASEAG：2026年クリスマスマーケットのP+R案内（2026年12月6日確認）",
+        "url": "https://www.aseag.de/aktuelles/detail/entspannt-mit-dem-bus-zum-aachener-weihnachtsmarkt"
+      },
+      {
+        "title": "主催者：Tivoliの閉鎖日・アクセス（2026年12月6日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/de/seiten/anfahrt/"
+      },
+      {
+        "title": "Centre Charlemagne：中央駅・バスからのアクセス（2026年12月6日確認）",
+        "url": "https://centre-charlemagne.eu/besuch/anfahrt/"
+      },
+      {
+        "title": "アーヘン大聖堂：通常・特別見学時間（2026年12月6日確認）",
+        "url": "https://www.aachenerdom.de/oeffnungszeiten/"
+      },
+      {
+        "title": "アーヘン大聖堂：見学・有料ツアー・予約（2026年12月6日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-besichtigung/"
+      },
+      {
+        "title": "大聖堂宝物館：開館時間・休館日（2026年12月6日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/"
+      },
+      {
+        "title": "大聖堂宝物館：2026年9月改定後の料金（2026年12月6日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/"
+      },
+      {
+        "title": "アーヘン市庁舎：見学・入場料（2026年12月6日確認）",
+        "url": "https://rathaus-aachen.de/besuch/besucherinformationen/"
+      },
+      {
+        "title": "アーヘン市：市庁舎の閉館・利用制限（2026年12月6日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/"
+      },
+      {
+        "title": "アーヘン観光局：カッチュホーフの歴史（2026年12月6日確認）",
         "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/"
       },
       {
-        "title": "アーヘン市：プリンテンと旧市街",
-        "url": "https://www.aachen.de/aachen-entdecken/typisch-aachen/printen-bend-und-altstadtflair/"
+        "title": "アーヘン観光局：プリンテンの種類・郷土菓子（2026年12月6日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/aachener-spezialitaeten/"
       }
     ],
     "related_articles": [
-      "christmas-post-germany-to-japan-2026",
-      "nrw-christmas-opening-hours-2026",
       "aachen-day-trip",
       "cologne-christmas-markets-2026-guide",
       "christmas-markets-duesseldorf",
+      "christmas-market-phrases",
+      "christmas-market-food-guide",
       "gluehwein-christmas-market-guide",
-      "nuremberg-christkindlesmarkt-2026-guide",
-      "essen-motor-show-2026-guide"
+      "nrw-christmas-opening-hours-2026"
     ],
     "city": "アーヘン",
-    "location": "市庁舎前のマルクト広場、カッチュホーフ、大聖堂周辺",
+    "location": "①市庁舎前広場（Markt）、②カッチュホーフ、③ミュンスター広場と周辺の通り",
     "event_date": "2026-11-20〜2026-12-23",
-    "next_review": "2026-11-19",
+    "next_review": "2026-12-12",
     "tags": [
       "クリスマスマーケット",
       "アーヘン",
-      "2026年11月",
       "2026年12月",
       "アドベント",
       "冬"
@@ -6344,17 +6390,17 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-05",
-    "last_verified": "2026-11-21",
+    "updated_at": "2026-12-06",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
-    "official_url": "https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/",
-    "image": "/assets/img/events/aachen-christmas-market-2026-guide.webp",
-    "image_alt": "2008年撮影のアーヘンのクリスマスマーケットの実写真",
-    "image_caption": "2008年12月撮影のアーヘンの過去の会場風景。2026年の実際の屋台配置とは異なる場合があります。",
-    "image_credit": "Wikimedia Commons / Amel / CC BY-SA 3.0",
+    "official_url": "https://aachenweihnachtsmarkt.de/",
+    "image": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+    "image_alt": "大きなプリンテン人形と看板が迎えるアーヘン・クリスマスマーケットの入口",
+    "image_caption": "市庁舎前広場のクリスマスマーケット入口（2026年撮影）。",
+    "image_credit": "Grunpfnul / CC BY-SA 4.0",
     "url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "markdown_path": "/content/events/aachen-christmas-market-2026-guide.md",
-    "image_url": "/assets/img/events/aachen-christmas-market-2026-guide.webp",
+    "image_url": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
     "home_visible": true,
     "home_order": 6,
     "hub_visible": true,
@@ -6363,9 +6409,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-26"
+      "reviewed_by": "J-Connect editorial — organiser, tourism, city, ASEAG and attraction primary sources checked",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-12"
     }
   },
   {
@@ -7453,7 +7499,7 @@
     "id": "E036",
     "url": "/germany/ja/events/berlin-christmas-markets-2026-guide/",
     "markdown_path": "/content/events/berlin-christmas-markets-2026-guide.md",
-    "image_url": "/assets/img/events/berlin-christmas-markets-2026-guide.webp",
+    "image_url": "/assets/img/events/berlin-christmas-markets-real-20261206.webp",
     "home_visible": true,
     "home_order": 15,
     "hub_visible": true,
@@ -7462,84 +7508,119 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-28"
+      "reviewed_by": "J-Connect Global editorial — 2026年12月6日に5会場の会期・例外日・料金・催し・公共交通を原典照合",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-23"
     },
     "published": true,
     "status": "published",
-    "title": "ベルリン クリスマスマーケット2026｜日程・営業時間・入場料と5会場",
+    "title": "ベルリンのクリスマスマーケット完全ガイド",
     "category": "季節行事",
-    "summary": "2026年のベルリンのクリスマスマーケットを、ジャンダルメンマルクトの白いテントの市、シャルロッテンブルク宮殿前、赤の市庁舎、記念教会の広場、北欧風のルチア市から案内。11月23日に始まる主な市の日程、営業時間、入場料と、それぞれの場所が持つ歴史を整理します。",
+    "summary": "ベルリンのクリスマスマーケット2026を5会場の実写真と番号付き地図で比較。ジャンダルメンマルクト、宮殿前、赤の市庁舎、記念教会、ルチア市の会期・料金・北欧料理と、公共交通で回るモデルコース、クリスマス後の営業を案内。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/berlin-christmas-markets-2026-guide/",
     "tags": [
       "クリスマスマーケット",
       "ベルリン",
-      "2026年11月",
       "2026年12月",
       "アドベント",
       "冬"
     ],
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "related_articles": [
       "berlin-weekend-trip",
+      "christmas-market-phrases",
       "dresden-striezelmarkt-2026-guide",
       "berlin-wall-history",
       "gluehwein-christmas-market-guide",
-      "saint-nicholas-day-germany",
-      "advent-wreath-calendar-origin"
+      "christmas-market-food-guide"
     ],
     "content_type": "event",
     "city": "ベルリン",
-    "location": "ジャンダルメンマルクト、シャルロッテンブルク宮殿前、赤の市庁舎前、ブライトシャイト広場、クルトゥーアブラウエライほか",
+    "location": "ジャンダルメンマルクト、シャルロッテンブルク宮殿前、赤の市庁舎前、記念教会前、クルトゥーアブラウエライ",
     "event_date": "2026-11-13〜2027-01-03",
     "official_url": "https://www.visitberlin.de/de/weihnachtsmaerkte-berlin",
     "official_sources": [
       {
-        "title": "ベルリン観光局：ベルリンのクリスマスマーケット2026",
-        "url": "https://www.visitberlin.de/de/weihnachtsmaerkte-berlin"
+        "title": "① 主催者：2026年の会期・営業時間・入場条件（2026年12月6日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/faq/"
       },
       {
-        "title": "ベルリン観光局：ジャンダルメンマルクトのクリスマスマーケット",
-        "url": "https://www.visitberlin.de/de/weihnachtsmarkt-weihnachtszauber-gendarmenmarkt-berlin"
+        "title": "① 主催者：大晦日の別料金イベント（2026年12月6日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/silvester/"
       },
       {
-        "title": "ベルリン観光局：シャルロッテンブルク宮殿前のクリスマスマーケット",
+        "title": "① 主催者：工芸テントと実演（2026年12月6日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/kunsthandwerk/"
+      },
+      {
+        "title": "② 主催者：シャルロッテンブルク宮殿前（2026年12月6日確認）",
+        "url": "https://www.schloss-weihnachtsmarkt.de/"
+      },
+      {
+        "title": "② ベルリン観光局：宮殿前の乗り物・祝日時間（2026年12月6日確認）",
         "url": "https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin"
       },
       {
-        "title": "ベルリン観光局：赤の市庁舎前のクリスマスマーケット",
-        "url": "https://www.visitberlin.de/de/weihnachtsmarkt-berliner-weihnachtszeit-berlin"
+        "title": "② SPSG：旧宮殿の開館日・入場料（2026年12月6日確認）",
+        "url": "https://www.spsg.de/schloesser-gaerten/objekt/schloss-charlottenburg-altes-schloss/"
       },
       {
-        "title": "ベルリン市：記念教会前のクリスマスマーケット2026",
-        "url": "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+        "title": "② SPSG：季節の特別プログラム（2026年12月6日確認）",
+        "url": "https://www.spsg.de/aktuelles/weihnachtsprogramm"
       },
       {
-        "title": "記念教会前の主催者：2026年の開催日と営業時間",
+        "title": "③ 主催者：営業時間・休業日（2026年12月6日確認）",
+        "url": "https://www.berlinerweihnachtszeit.de/oeffnungszeiten/"
+      },
+      {
+        "title": "③ 主催者：2026年の会場図・スケート・サンタ（2026年12月6日確認）",
+        "url": "https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf"
+      },
+      {
+        "title": "③ 主催者：乗り物・スケート料金（2026年12月6日確認）",
+        "url": "https://www.berlinerweihnachtszeit.de/uebersicht/"
+      },
+      {
+        "title": "④ 主催者：記念教会前の会期・営業時間（2026年12月6日確認）",
         "url": "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html"
       },
       {
-        "title": "ベルリン市：ブライトシャイト広場の追悼の場「金色の亀裂」",
+        "title": "④ ベルリン市：金色の亀裂の記念碑（2026年12月6日確認）",
         "url": "https://www.berlin.de/en/attractions-and-sights/4999992-3104052-golden-crack-memorial-victims-terrorist-.en.html"
       },
       {
-        "title": "ベルリン市：クルトゥーアブラウエライのルチア・クリスマスマーケット",
-        "url": "https://www.berlin.de/en/christmas-markets/3240367-3230598-lucia-christmas-market-at-kulturbrauerei.en.html"
+        "title": "⑤ 主催者：ルチア市の会期・通常時間（2026年12月6日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/"
       },
       {
-        "title": "ルチア・クリスマスマーケット公式サイト（2026年の営業時間）",
-        "url": "https://www.lucia-weihnachtsmarkt.de/"
+        "title": "⑤ 主催者：2026年の出店者・料理（2026年12月6日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/staende/"
+      },
+      {
+        "title": "⑤ 主催者：2026年の行事・子ども向け公演（2026年12月6日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/programm/"
+      },
+      {
+        "title": "⑤ 主催者：交通・入口・設備（2026年12月6日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/anfahrt/"
+      },
+      {
+        "title": "BVG：U2の停車駅・乗車時間（2026年12月6日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/u2"
+      },
+      {
+        "title": "BVG：M45の停留所・乗車時間（2026年12月6日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/m45"
       }
     ],
-    "image": "/assets/img/events/berlin-christmas-markets-2026-guide-photo-20261202.webp",
-    "image_alt": "白いテントと冬の装飾が並ぶベルリンのクリスマスマーケットを思わせる広場のイメージ",
-    "next_review": "2026-11-12",
+    "image": "/assets/img/events/berlin-christmas-markets-real-20261206.webp",
+    "image_alt": "青く照らされたネプチューンの噴水へ続くベルリンのクリスマスマーケットの屋台通り",
+    "next_review": "2026-12-23",
     "source_type": "manual",
-    "image_caption": "AI生成の編集イメージ。白いテントと冬の装飾が並ぶベルリンのクリスマスマーケットを思わせる広場のイメージ。",
-    "image_credit": "J-Connect"
+    "image_caption": "赤の市庁舎前の市場。ネプチューンの噴水へ続く屋台通り（2025年撮影）。",
+    "image_credit": "Leonhard Lenz"
   },
   {
     "slug": "hamburg-christmas-markets-2026-guide",

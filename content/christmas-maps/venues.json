@@ -487,7 +487,7 @@
       "article_slug": "aachen-christmas-market-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/aachen-christmas-market-2026-guide/",
       "official_sources": [
-        "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+        "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
         "https://www.aachen-tourismus.de/service/faq/"
       ],
       "venues": [
@@ -509,7 +509,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-1",
@@ -549,7 +549,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-2",
@@ -589,7 +589,7 @@
           "season_end": "2026-12-23",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf",
+            "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf",
             "https://www.aachen-tourismus.de/service/faq/"
           ],
           "id": "aachen-3",
@@ -658,7 +658,8 @@
       "name_en": "Aachen",
       "article_path": "content/events/aachen-christmas-market-2026-guide.md",
       "article_path_en": "content/english/events/aachen-christmas-market-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/aachen-christmas-market-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/aachen-christmas-market-2026-guide/",
+      "event_information_verified_on": "2026-12-06"
     },
     {
       "city": "neuss",
@@ -2305,10 +2306,16 @@
       "article_slug": "berlin-christmas-markets-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/berlin-christmas-markets-2026-guide/",
       "official_sources": [
-        "https://www.berlin.de/events/jahresuebersicht/dezember/",
-        "https://www.berlin.de/weihnachtsmarkt/",
+        "https://www.weihnachtsmarkt-berlin.de/faq/",
+        "https://www.weihnachtsmarkt-berlin.de/silvester/",
+        "https://www.schloss-weihnachtsmarkt.de/",
+        "https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin",
+        "https://www.berlinerweihnachtszeit.de/oeffnungszeiten/",
+        "https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf",
         "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-        "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+        "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html",
+        "https://www.lucia-weihnachtsmarkt.de/",
+        "https://www.lucia-weihnachtsmarkt.de/programm/"
       ],
       "venues": [
         {
@@ -2324,15 +2331,15 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/relation/3573535"
           ],
-          "notes": [],
+          "notes": [
+            "2026-12-06: organiser gives 24 December 11:00–18:00; visitBerlin gives 12:00 start. Use organiser. Free weekday 11:00–14:00 entry excludes 24/25/26/31 December. New Year event after 20:00 requires separate ticket."
+          ],
           "season_start": "2026-11-23",
           "season_end": "2026-12-31",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
-            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+            "https://www.weihnachtsmarkt-berlin.de/faq/",
+            "https://www.weihnachtsmarkt-berlin.de/silvester/"
           ],
           "id": "berlin-1",
           "name_en": "Gendarmenmarkt",
@@ -2351,7 +2358,8 @@
             "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside Gendarmenmarkt pedestrian square; official2026 WeihnachtsZauber venue."
-          }
+          },
+          "event_checked_on": "2026-12-06"
         },
         {
           "number": 2,
@@ -2371,10 +2379,8 @@
           "season_end": "2026-12-27",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
-            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+            "https://www.schloss-weihnachtsmarkt.de/",
+            "https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin"
           ],
           "id": "berlin-2",
           "name_en": "Charlottenburg Palace",
@@ -2394,7 +2400,12 @@
             "changed": false,
             "explanation": "Retained point is in front of southern palace frontage, within16m of Schloss Charlottenburg footprint. This is a forecourt market-area locator, not palace centre or stall entrance."
           },
-          "short_ja": "シャルロッテンブルク宮殿"
+      "short_ja": "シャルロッテンブルク宮殿前",
+      "title_lines_ja": [
+        "シャルロッテンブルク",
+        "宮殿前"
+      ],
+          "event_checked_on": "2026-12-06"
         },
         {
           "number": 3,
@@ -2409,15 +2420,15 @@
           "coordinate_sources": [
             "https://www.openstreetmap.org/way/23813204"
           ],
-          "notes": [],
+          "notes": [
+            "2026-12-06: organiser page and 2026 visitor PDF confirm closed 24 and 31 December; final 3 January 12:00–20:00. visitBerlin lists 11:00 start on final day; use organiser."
+          ],
           "season_start": "2026-11-23",
           "season_end": "2027-01-03",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
-            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+            "https://www.berlinerweihnachtszeit.de/oeffnungszeiten/",
+            "https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf"
           ],
           "id": "berlin-3",
           "name_en": "Rotes Rathaus",
@@ -2436,7 +2447,8 @@
             "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside Neptunbrunnen fountain footprint, a central landmark within Berliner Weihnachtszeit market."
-          }
+          },
+          "event_checked_on": "2026-12-06"
         },
         {
           "number": 4,
@@ -2452,14 +2464,12 @@
             "https://www.openstreetmap.org/way/491328295"
           ],
           "notes": [
-            "Organizer and Berlin.de English page both say13Nov2026–1Jan2027; a visitBerlin event feed said3Jan, so organizer takes priority."
+            "2026-12-06: organiser, Berlin.de and current visitBerlin listing agree on 13 November 2026–1 January 2027; earlier 3 January discrepancy resolved."
           ],
           "season_start": "2026-11-13",
           "season_end": "2027-01-01",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
             "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
             "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
           ],
@@ -2480,7 +2490,8 @@
             "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside Breitscheidplatz public-square polygon."
-          }
+          },
+          "event_checked_on": "2026-12-06"
         },
         {
           "number": 5,
@@ -2500,10 +2511,8 @@
           "season_end": "2026-12-22",
           "season_status_on_checked_date": "in_season",
           "event_sources": [
-            "https://www.berlin.de/events/jahresuebersicht/dezember/",
-            "https://www.berlin.de/weihnachtsmarkt/",
-            "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html",
-            "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+            "https://www.lucia-weihnachtsmarkt.de/",
+            "https://www.lucia-weihnachtsmarkt.de/programm/"
           ],
           "id": "berlin-5",
           "name_en": "Lucia · Kulturbrauerei",
@@ -2522,7 +2531,8 @@
             "movement_m": 0.0,
             "changed": false,
             "explanation": "Inside Kulturbrauerei venue polygon, matching Lucia Christmas market location."
-          }
+          },
+          "event_checked_on": "2026-12-06"
         }
       ],
       "landmarks": [

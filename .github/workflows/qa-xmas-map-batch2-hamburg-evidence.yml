@@ -1,0 +1,57 @@
+name: Hamburg map supplemental visual evidence
+on:
+  push:
+    branches:
+      - qa/xmas-map-style-batch2-hamburg-20261206
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '55f73c24bab3654ee8cebc0160165e69cd916d10'
+          fetch-depth: 2
+      - name: Verify exact candidate SHA and parent base
+        run: |
+          test "$(git rev-parse HEAD)" = "55f73c24bab3654ee8cebc0160165e69cd916d10"
+          test "$(git rev-parse HEAD^1)" = "e6c58d467e15a46cbafde15a651a59b585dd0509"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Standard metadata checks
+        run: |
+          git fetch --no-tags --depth=1 origin e6c58d467e15a46cbafde15a651a59b585dd0509
+          node scripts/check-content-metadata-regression.mjs --base-ref "e6c58d467e15a46cbafde15a651a59b585dd0509"
+      - name: Standard build and committed output parity
+        run: |
+          npm run build
+          git diff --exit-code
+      - name: Standard deterministic validation
+        run: npm run validate
+      - run: npx playwright install --with-deps chromium
+      - name: Run existing Hamburg suite across all three viewport projects
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/hamburg-results
+        run: npx playwright test --config=playwright.config.mjs 'hamburg-guide.english-edition.mjs'
+      - name: Collect only map and lightbox screenshots (12 expected)
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p "${RUNNER_TEMP}/hamburg-evidence"
+          find "${RUNNER_TEMP}/hamburg-results" -type f \( -name '*-map.png' -o -name '*-map-lightbox.png' \) -exec cp '{}' "${RUNNER_TEMP}/hamburg-evidence/" \;
+          find "${RUNNER_TEMP}/hamburg-evidence" -type f -name '*.png' -printf '%f\n' | sort
+          test "$(find "${RUNNER_TEMP}/hamburg-evidence" -type f -name '*.png' | wc -l)" -eq 12
+          printf '%s\n' "55f73c24bab3654ee8cebc0160165e69cd916d10" > "${RUNNER_TEMP}/hamburg-evidence/tested-candidate-sha.txt"
+      - name: Upload compact map screenshot evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hamburg-map-visual-evidence
+          path: ${{ runner.temp }}/hamburg-evidence
+          if-no-files-found: error
+          retention-days: 7

@@ -179,8 +179,11 @@ for (const edition of ['ja', 'en']) {
       const cells = row.locator('td');
       await expect(cells).toHaveCount(4);
       await expect(cells.nth(0).locator('img')).toHaveCount(1);
+      await expect(cells.nth(0).locator('img')).toBeVisible();
       await expect(cells.nth(1).locator('[lang="de"]')).toHaveCount(1);
-      for (const cell of await cells.all()) await expect(cell).not.toBeEmpty();
+      // toBeEmpty tests text content; the illustration cell intentionally has none.
+      // Its image is asserted here and decoded with the other article images below.
+      for (const cell of (await cells.all()).slice(1)) await expect(cell).not.toBeEmpty();
     }
     await expect(foodTable.locator('tbody')).not.toContainText(/€|\bEUR\b|ユーロ|\bAI\b/i);
     const note = foodTable.locator('caption.article-illustrated-table-note');
@@ -246,8 +249,26 @@ for (const edition of ['ja', 'en']) {
       await expect(dialog).toBeVisible();
       await expect(dialog.locator('img')).toHaveAttribute('src', new URL(source, url).href);
       await expect(dialog.locator('img')).toBeVisible();
+      await dialog.locator('img').evaluate(async image => {
+        await image.decode();
+        await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      });
       const close = dialog.getByRole('button', { name: edition === 'ja' ? '画像を閉じる' : 'Close image' });
       await expect(close).toBeFocused();
+      const geometry = await dialog.evaluate(node => {
+        const bounds = element => {
+          const box = element.getBoundingClientRect();
+          return { top: box.top, right: box.right, bottom: box.bottom, left: box.left, width: box.width, height: box.height };
+        };
+        return { dialog: bounds(node), close: bounds(node.querySelector('.jc-article-lightbox-close')),
+          viewport: { width: innerWidth, height: innerHeight, offsetTop: visualViewport?.offsetTop || 0 }, scrollY };
+      });
+      await testInfo.attach(`lightbox-geometry-${edition}-${index}`, { body: JSON.stringify(geometry), contentType: 'application/json' });
+      expect(geometry.close.top, 'The entire close button stays inside the viewport').toBeGreaterThanOrEqual(0);
+      expect(geometry.close.bottom).toBeLessThanOrEqual(geometry.viewport.height);
+      expect(geometry.close.left).toBeGreaterThanOrEqual(0);
+      expect(geometry.close.right).toBeLessThanOrEqual(geometry.viewport.width);
+      expect(geometry.close.height).toBeGreaterThanOrEqual(44);
       if (index === 0) {
         await expect.poll(() => dialog.locator('img').evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual(mapDimensions);
         await saveScreenshot(page, testInfo, edition, 'map-lightbox');

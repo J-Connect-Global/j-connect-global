@@ -21,11 +21,46 @@
         "https://www.d-live.de/artikel/das-ist-der-duesseldorfer-weihnachtsmarkt-2026",
         "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/",
         "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
-        "https://thewintervillage-dus.de/besucherinfo/"
+        "https://thewintervillage-dus.de/besucherinfo/",
+        "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
+        "https://www.duesseldorf.riesenrad.info/"
       ],
       "venues": [
         {
           "number": 1,
+          "kind": "attraction",
+          "id": "duesseldorf-wheel-of-vision",
+          "name_ja": "ブルク広場・観覧車",
+          "name_en": "Burgplatz · Ferris wheel",
+          "name_de": "Wheel of Vision",
+          "lat": 51.227027358533,
+          "lon": 6.7712849378586,
+          "sprite": "ferris-wheel",
+          "w": 88,
+          "h": 88,
+          "coordinate_sources": [
+            "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
+            "https://www.openstreetmap.org/relation/7360802"
+          ],
+          "coordinate_role": "official_attraction_point_within_named_osm_square",
+          "illustration_scale": "symbolic",
+          "coordinate_evidence": {
+            "method": "Official Visit Düsseldorf attraction geocoordinates, verified inside the closed OSM Burgplatz pedestrian polygon.",
+            "feature_name": "Burgplatz",
+            "feature_url": "https://www.openstreetmap.org/relation/7360802",
+            "point_inside": true,
+            "checked_on": "2026-12-05"
+          },
+          "event_sources": [
+            "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
+            "https://www.duesseldorf.riesenrad.info/"
+          ],
+          "season_start": "2026-10-23",
+          "season_end": "2027-01-03",
+          "season_status_on_checked_date": "in_season"
+        },
+        {
+          "number": 2,
           "name_ja": "ロンカリの川沿いマーケット",
           "name_de": "Roncalli’s Weihnachtspromenade",
           "latitude": 51.226923,
@@ -62,10 +97,11 @@
             "changed": false,
             "explanation": "Retained point lies within Burgplatz pedestrian area, the northern anchor of the official Roncalli riverside extent."
           },
-          "short_ja": "ロンカリ川沿い"
+          "short_ja": "ロンカリ川沿い",
+          "kind": "market"
         },
         {
-          "number": 2,
+          "number": 3,
           "name_ja": "旧市街マーケット",
           "name_de": "Altstadt-Markt",
           "latitude": 51.225808,
@@ -134,10 +170,11 @@
             "distance_to_feature_m": 0,
             "changed": false,
             "explanation": "Retained representative point lies within Marktplatz pedestrian area. Market also includes Flinger Straße."
-          }
+          },
+          "kind": "market"
         },
         {
-          "number": 3,
+          "number": 4,
           "name_ja": "メルヘンマーケット",
           "name_de": "Märchen-Markt",
           "latitude": 51.22633,
@@ -171,10 +208,11 @@
             "distance_to_feature_m": 0,
             "changed": false,
             "explanation": "Retained point lies inside Schadowplatz pedestrian square."
-          }
+          },
+          "kind": "market"
         },
         {
-          "number": 4,
+          "number": 5,
           "name_ja": "ケーボーゲンのマーケット",
           "name_de": "Kö-Bogen-Markt",
           "latitude": 51.2276,
@@ -227,10 +265,11 @@
               ]
             }
           ],
-          "short_ja": "ケーボーゲン"
+          "short_ja": "ケーボーゲン",
+          "kind": "market"
         },
         {
-          "number": 5,
+          "number": 6,
           "name_ja": "シャドー通りマーケット",
           "name_de": "Schadow-Markt",
           "latitude": 51.22664,
@@ -270,10 +309,11 @@
             "movement_m": 0.0,
             "changed": false,
             "explanation": "Baseline point is2.9m from named Schadowstraße pedestrian path; retained as market-area locator."
-          }
+          },
+          "kind": "market"
         },
         {
-          "number": 6,
+          "number": 7,
           "name_ja": "ウィンター・ヴィレッジ",
           "name_de": "The Winter Village",
           "latitude": 51.22528,
@@ -307,7 +347,8 @@
             "distance_to_feature_m": 3.4,
             "changed": false,
             "explanation": "Retained point is 3.4m from Königsallee road, just south of Corneliusplatz and within the official north-south Winter Village corridor. It is an area locator, not an entrance."
-          }
+          },
+          "kind": "market"
         }
       ],
       "landmarks": [
@@ -357,7 +398,7 @@
         }
       ],
       "topology_checks": [
-        "Rhine is west of all six markets.",
+        "Rhine is west of all seven numbered stops: one Ferris wheel and the six official markets.",
         "Roncalli follows the east Rhine bank from Burgplatz south to Alter Hafen.",
         "Altstadt groups Marktplatz and Flinger Straße into one theme.",
         "Märchen-Markt is Schadowplatz, west of Schadowstraße.",
@@ -372,34 +413,6 @@
       "article_path_en": "content/english/events/christmas-markets-duesseldorf.json",
       "article_url_en": "https://j-connect-global.com/germany/en/events/christmas-markets-duesseldorf/",
       "supplemental_places": [
-        {
-          "id": "duesseldorf-wheel-of-vision",
-          "name_ja": "ブルク広場・観覧車",
-          "name_en": "Burgplatz · Ferris wheel",
-          "name_de": "Wheel of Vision",
-          "lat": 51.227027358533,
-          "lon": 6.7712849378586,
-          "sprite": "ferris-wheel",
-          "w": 88,
-          "h": 88,
-          "coordinate_sources": [
-            "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
-            "https://www.openstreetmap.org/relation/7360802"
-          ],
-          "coordinate_role": "official_attraction_point_within_named_osm_square",
-          "illustration_scale": "symbolic",
-          "coordinate_evidence": {
-            "method": "Official Visit Düsseldorf attraction geocoordinates, verified inside the closed OSM Burgplatz pedestrian polygon.",
-            "feature_name": "Burgplatz",
-            "feature_url": "https://www.openstreetmap.org/relation/7360802",
-            "point_inside": true,
-            "checked_on": "2026-12-05"
-          },
-          "event_sources": [
-            "https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7",
-            "https://www.duesseldorf.riesenrad.info/"
-          ]
-        },
         {
           "id": "duesseldorf-koe-on-ice",
           "name_ja": "コルネリウス広場・スケート",
@@ -450,12 +463,24 @@
       ],
       "article_display_image": {
         "kind": "illustration",
-        "path": "/assets/images/events/duesseldorf-christmas-market-3d-winter-20261206.webp",
+        "path": "/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp",
         "width": 1440,
         "height": 960,
-        "bytes": 718950,
-        "sha256": "8287f55ffc1ce634136d44fd05f8bfcd943f1e2fce795c49df46f5df31454176"
-      }
+        "bytes": 586686,
+        "sha256": "6d881977a7136cca027f300619b28d1498fab0060955964809f55d77b84a59c1"
+      },
+      "numbering": {
+        "scope": "article_visit_stops",
+        "official_market_count": 6,
+        "numbered_attraction_ids": [
+          "duesseldorf-wheel-of-vision"
+        ],
+        "checked_on": "2026-12-06",
+        "note": "Stop 1 is the Burgplatz Wheel of Vision attraction; stops 2–7 are the organiser’s six market themes. Kö on Ice and Girardetbrücke remain unnumbered. Source IDs and checked geographic anchors are unchanged."
+      },
+      "map_legend_ja": "①観覧車／②〜⑦は主催者の6市場",
+      "map_legend_en": "1: Ferris wheel · 2–7: six market themes",
+      "map_revision_date": "2026-12-06"
     },
     {
       "city": "aachen",
@@ -3247,10 +3272,10 @@
       }
     }
   ],
-  "numbered_count": 60,
+  "numbered_count": 61,
   "landmark_count": 2,
   "coordinate_audit_summary": {
-    "checked_count": 62,
+    "checked_count": 63,
     "pending_ids": [],
     "corrected_baseline_ids": [
       "neuss-5",

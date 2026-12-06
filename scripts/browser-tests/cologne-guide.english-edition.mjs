@@ -225,7 +225,14 @@ for (const edition of ['ja', 'en']) {
       await expect(article.locator('p').filter({ hasText: phrase })).toHaveCount(1);
     }
     const phraseParagraph = article.locator('p').filter({ hasText: stallPhrases[0] });
-    await expect(phraseParagraph.locator('xpath=following-sibling::*[1]')).toHaveText(edition === 'ja'
+    const practiceParagraph = phraseParagraph.locator('xpath=following-sibling::*[1]');
+    await expect(practiceParagraph).toHaveJSProperty('tagName', 'P');
+    await expect(practiceParagraph.getByRole('link', {
+      name: edition === 'ja' ? 'クリスマスマーケットで使えるドイツ語' : 'German for Christmas markets',
+      exact: true
+    })).toHaveAttribute('href', `/germany/${edition}/learn-german/christmas-market-phrases/`);
+    await expect(practiceParagraph).toContainText(edition === 'ja' ? '音声付きの実践会話' : 'practice dialogues');
+    await expect(practiceParagraph.locator('xpath=following-sibling::*[1]')).toHaveText(edition === 'ja'
       ? 'スケートリンク・観覧車・体験'
       : 'Ice skating, Ferris wheel and experiences');
     for (const activity of ['skating', 'ferris-wheel', 'chocolate-museum']) {

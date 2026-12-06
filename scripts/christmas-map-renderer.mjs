@@ -367,7 +367,8 @@ export function renderMap(city,geometry,sprites={},language='ja',embedded=false)
   const title=language==='ja'?(city.name_ja??cid):(city.name_en??city.name_de??cid);
   const subtitle=language==='ja'?'クリスマスマーケット マップ 2026':'Christmas Markets · 2026';
   const titleDe=city.name_de??city.name_en??cid;
-  const legend=language==='ja'?'主要会場の位置関係':'Main market locations';
+  const legend=city[`map_legend_${language}`]??(language==='ja'?'主要会場の位置関係':'Main market locations');
+  const revisionDate=city.map_revision_date??'2026-12-05';
   const foot=language==='ja'?'地理：© OpenStreetMap contributors（ODbL）  |  AI生成イラスト素材＋編集制作':'Geography: © OpenStreetMap contributors (ODbL)  |  AI-generated illustrations + editorial composition';
   const foot2=language==='ja'?'会場の範囲・出入口・最新の営業状況は、記事内の公式案内をご確認ください。':'Venue areas, entrances and current opening information: see the official sources linked in the guide.';
   const metersPerPx=Math.cos(city.center_lat*Math.PI/180)/proj.scale;
@@ -388,10 +389,11 @@ ${definitions()}${spriteDefinitions(sprites,embedded,usedSprites)}<rect width="1
 <g id="atmosphere" pointer-events="none">${snow.join('')}</g>
 <rect x="${FIELD.x}" y="${FIELD.y}" width="${FIELD.width}" height="${FIELD.height}" rx="12" fill="none" stroke="#e7bc6c" stroke-width="1.5"/>
 <rect x="${barX-10}" y="${barY-28}" width="${Math.max(98,barW+20)}" height="42" rx="5" fill="#081c2e" opacity=".9"/><path d="M${barX} ${barY-3}v6m0-3h${fmt(barW)}m0-3v6" stroke="#f7edce" stroke-width="2"/><text x="${fmt(barX+barW/2)}" y="${barY-11}" text-anchor="middle" font-size="12" font-family="Noto Sans,sans-serif" fill="#f7edce">${formatScale(scaleMeters)}</text>
-<text x="40" y="1024" font-family="Noto Sans CJK JP,Noto Sans,sans-serif" font-size="15" fill="#edf0e9">${xml(foot)}</text><text x="40" y="1050" font-family="Noto Sans CJK JP,Noto Sans,sans-serif" font-size="14" fill="#b9cbd6">${xml(foot2)}</text><text x="1390" y="1070" text-anchor="end" font-family="Noto Sans,sans-serif" font-size="12" fill="#e4c990">2026.12.05</text>
+<text x="40" y="1024" font-family="Noto Sans CJK JP,Noto Sans,sans-serif" font-size="15" fill="#edf0e9">${xml(foot)}</text><text x="40" y="1050" font-family="Noto Sans CJK JP,Noto Sans,sans-serif" font-size="14" fill="#b9cbd6">${xml(foot2)}</text><text x="1390" y="1070" text-anchor="end" font-family="Noto Sans,sans-serif" font-size="12" fill="#e4c990">${xml(revisionDate.replaceAll('-','.'))}</text>
 </svg>`;
   const verification={city:cid,language,projection:'EPSG:3857',north_up:true,geographic_bounds:viewBounds,source_geographic_bounds:sourceBounds,uniform_scale_px_per_mercator_m:proj.scale,geography_source:geometry.source,
     viewport:FIELD,canvas:SIZE,rendering:city.rendering??{},
+    legend_text:legend,revision_date:revisionDate,
     pins:pins.map(p=>({number:p.number,id:p.id,lat:p.lat,lon:p.lon,x:p.x,y:p.y,radius:p.radius,stroke_width:p.stroke_width,halo_radius:p.halo_radius,font_size:p.font_size})),secondary_pins:secondaryPins.map(p=>({number:p.number,id:p.id,lat:p.lat,lon:p.lon,x:p.x,y:p.y,radius:p.radius,stroke_width:p.stroke_width,halo_radius:p.halo_radius,font_size:p.font_size})),
     text_measurement_method:fontMeasure?'Skia font metrics / @napi-rs/canvas':'estimated (SVG inspection only)',
     labels:labels.map(l=>({number:l.pin.number,...l.box,cost:l.cost,title_text:language==='ja'?(l.pin.short_ja??l.pin.name_ja):(l.pin.short_en??l.pin.name_en??l.pin.name_de),place_text:l.pin.short_de??l.pin.name_de,title_lines:l.lines,place_lines:l.de,

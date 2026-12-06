@@ -40,6 +40,17 @@ const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
     ['2026年の開催日程・営業時間早見表', '2026年の開催情報']
   ])]
 ]);
+// Keep published venue bookmarks when Burgplatz becomes the first numbered stop.
+// Coordinate queries identify the same place independently of its display number.
+const DUESSELDORF_VENUE_ALIASES = new Map([
+  ['51.227027358533,6.7712849378586', '観覧車-ブルク広場-burgplatz-のwheel-of-vision'],
+  ['51.226923,6.771376', '1-ロンカリの川沿いマーケット-roncalli-s-weihnachtspromenade-川辺の灯りとサーカスの世界'],
+  ['51.225808,6.772028', '2-旧市街マーケット-altstadt-markt-市庁舎とフリンガー通りの冬景色'],
+  ['51.22633,6.78037', '3-メルヘンマーケット-märchen-markt-お話と甘い香りを楽しむ広場'],
+  ['51.2276,6.7834', '4-ケーボーゲンのマーケット-kö-bogen-markt-街の建築と手仕事-子どもの体験'],
+  ['51.22664,6.7835', '5-シャドー通りマーケット-schadow-markt-買い物の通りで見つける小さな贈り物'],
+  ['51.22528,6.77929', '6-ウィンター-ヴィレッジ-the-winter-village-ケーニヒスアレーの光と食をゆっくり']
+]);
 const CHRISTMAS_FILM = {
   video: '/assets/video/jc004-christmas-in-germany-720p.mp4',
   poster: '/assets/img/brand/jc004-christmas-in-germany-poster.webp'
@@ -702,6 +713,14 @@ function markdownToHtml(markdown, context) {
       const sectionAliases = CHRISTMAS_GUIDE_SECTION_ALIASES.get(context.item.slug);
       if (level === 2 && sectionAliases) {
         const aliasId = sectionAliases.get(headingText);
+        if (aliasId && !headingIdCounts.has(aliasId)) {
+          headingIdCounts.set(aliasId, 1);
+          headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
+        }
+      }
+      if (level === 3 && headingParts.mapHref && context.item.slug === 'christmas-markets-duesseldorf') {
+        const query = new URL(headingParts.mapHref).searchParams.get('query');
+        const aliasId = DUESSELDORF_VENUE_ALIASES.get(query);
         if (aliasId && !headingIdCounts.has(aliasId)) {
           headingIdCounts.set(aliasId, 1);
           headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
@@ -2287,7 +2306,7 @@ function updateLearnGermanHub(items) {
   const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
 
   const sceneItems = [
-    ['cafe-restaurant-phrases', '/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp', 'カフェで楽しむコーヒーとデザート', 'J-Connect編集部撮影', '注文から別会計まで'],
+    ['christmas-market-phrases', '/assets/img/events/gluehwein-christmas-market-guide.webp', 'オスナブリュックのクリスマスマーケットのグリューワイン（2015年撮影）', 'Wikimedia Commons / Basotxerri / CC BY-SA 4.0', '注文・カップ返却・お土産選び'],
     ['hospital-phrases', '/assets/images/living/german-clinic-reception-editorial-v1.webp', '病院の窓口で受付スタッフと話す患者のイメージ（AI生成）', '', '電話での予約・聞き返し'],
     ['workplace-conversation-phrases', '/assets/img/learn-german/b2-work-german-route.webp', 'デスクを囲んで同僚と打ち合わせをするイメージ（AI生成）', '', '依頼・質問・予定の確認']
   ];

@@ -1,19 +1,39 @@
 import { test, expect } from '@playwright/test';
 
 const slug = 'christmas-markets-duesseldorf';
-const mapAsset = '/assets/images/events/duesseldorf-christmas-market-3d-winter-20261206.webp';
+const mapAsset = '/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp';
 const mapDimensions = { width: 1440, height: 960 };
 const mapIcon = '/assets/icons/google-maps-pin.png';
-const venuePhotoNames = ['roncalli', 'altstadt', 'maerchen', 'koebogen', 'schadow', 'winter-village'];
-const germanVenueNames = [
-  /Roncalli.?s Weihnachtspromenade/, 'Altstadt-Markt', 'Märchen-Markt',
+const spotPhotoAssets = [
+  '/assets/images/events/duesseldorf-wheel-real-20261206.webp',
+  '/assets/images/events/duesseldorf-roncalli-real-20261206.webp',
+  '/assets/images/events/duesseldorf-altstadt-wide-real-20261206.webp',
+  '/assets/images/events/duesseldorf-maerchen-real-20261206.webp',
+  '/assets/images/events/duesseldorf-koebogen-real-20261206.webp',
+  '/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp',
+  '/assets/images/events/duesseldorf-winter-village-wide-real-20261206.webp',
+  '/assets/images/events/duesseldorf-ice-real-20261206.webp'
+];
+const germanStopNames = [
+  'Wheel of Vision', /Roncalli.?s Weihnachtspromenade/, 'Altstadt-Markt', 'Märchen-Markt',
   'Kö-Bogen-Markt', 'Schadow-Markt', 'The Winter Village'
 ];
-const germanActivityNames = ['Wheel of Vision', 'Kö on Ice'];
+const germanActivityNames = ['Kö on Ice'];
 const headingMapQueries = [
+  '51.227027358533,6.7712849378586',
   '51.226923,6.771376', '51.225808,6.772028', '51.22633,6.78037',
   '51.2276,6.7834', '51.22664,6.7835', '51.22528,6.77929',
-  '51.227027358533,6.7712849378586', '51.225811242451,6.7789077758789'
+  '51.225811242451,6.7789077758789'
+];
+// Published IDs from the pre-renumbering article, kept independently of the renderer.
+const legacyVenueIds = [
+  '観覧車-ブルク広場-burgplatz-のwheel-of-vision',
+  '1-ロンカリの川沿いマーケット-roncalli-s-weihnachtspromenade-川辺の灯りとサーカスの世界',
+  '2-旧市街マーケット-altstadt-markt-市庁舎とフリンガー通りの冬景色',
+  '3-メルヘンマーケット-märchen-markt-お話と甘い香りを楽しむ広場',
+  '4-ケーボーゲンのマーケット-kö-bogen-markt-街の建築と手仕事-子どもの体験',
+  '5-シャドー通りマーケット-schadow-markt-買い物の通りで見つける小さな贈り物',
+  '6-ウィンター-ヴィレッジ-the-winter-village-ケーニヒスアレーの光と食をゆっくり'
 ];
 const foods = [
   ['gluehwein', 'Glühwein'], ['kinderpunsch', 'Kinderpunsch'],
@@ -122,30 +142,40 @@ for (const edition of ['ja', 'en']) {
     await expect(page.locator('.article-hero-media .article-photo-credit a')).toHaveCount(2);
 
     const venues = article.locator('h3.venue-heading');
-    await expect(venues).toHaveCount(6);
-    await expect(article.locator('h3').filter({ hasText: /^[①-⑧]/ })).toHaveCount(6);
+    await expect(venues).toHaveCount(7);
+    await expect(article.locator('h3').filter({ hasText: /^[①-⑧]/ })).toHaveCount(7);
     const mappedHeadings = article.locator('h2.article-heading-with-map, h3.article-heading-with-map');
     await expect(mappedHeadings).toHaveCount(8);
     await expect(article.locator('a.article-heading-map')).toHaveCount(8);
-    for (const [index, germanName] of [...germanVenueNames, ...germanActivityNames].entries()) {
+    for (const [index, germanName] of [...germanStopNames, ...germanActivityNames].entries()) {
       const heading = mappedHeadings.nth(index);
       await expect(heading).toHaveJSProperty('tagName', 'H3');
       const label = heading.locator('.article-heading-label');
       await expect(label).toContainText(germanName);
-      if (index < 6) {
+      if (index < 7) {
         await expect(heading).toHaveClass(/venue-heading/);
         await expect(label).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
+        const legacyAlias = article.locator(`[id="${legacyVenueIds[index]}"]`);
+        await expect(legacyAlias).toHaveCount(1);
+        await expect(legacyAlias).toHaveClass('article-anchor-alias');
+        await expect(legacyAlias).toHaveAttribute('aria-hidden', 'true');
+        await expect(legacyAlias).toBeEmpty();
+        await expect(legacyAlias.locator('xpath=ancestor::h3[1]')).toHaveAttribute('id', await heading.getAttribute('id'));
         expect(await heading.evaluate(node => {
           const style = getComputedStyle(node);
           return Number.parseFloat(style.borderLeftWidth) >= 3 && style.borderLeftStyle !== 'none'
             && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
         }), 'Numbered venues should have the shared accent and background').toBe(true);
-        const figure = heading.locator('xpath=following-sibling::*[1]');
-        await expect(figure).toHaveClass(/article-inline-figure/);
-        await expect(figure.locator('img')).toHaveAttribute('src', `/assets/images/events/duesseldorf-${venuePhotoNames[index]}-real-20261206.webp`);
-        await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
-        if (edition === 'ja') await expect(figure.locator('figcaption')).toContainText('撮影年不明');
+      } else {
+        await expect(heading).not.toHaveClass(/venue-heading/);
+        await expect(label).not.toHaveText(/^[①-⑳]/);
       }
+      const figure = heading.locator('xpath=following-sibling::*[1]');
+      await expect(figure).toHaveClass(/article-inline-figure/);
+      await expect(figure.locator('img')).toHaveAttribute('src', spotPhotoAssets[index]);
+      await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
+      await expect(figure.locator('figcaption')).toContainText(index === 2 ? '2014'
+        : edition === 'ja' ? '撮影年不明' : /year(?: of photograph| taken)? unknown/i);
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
       await expect(mapLink).toHaveAttribute('target', '_blank');
@@ -189,11 +219,11 @@ for (const edition of ['ja', 'en']) {
     await expect(page.locator('.article-mobile-toc')).not.toContainText(/Google マップ|Google Maps/);
     await expect(article.locator('h2').filter({ hasText: /地図①〜⑥の会場を写真で紹介/ })).toHaveCount(0);
     const timetableRows = article.locator('table').first().locator('tbody tr');
-    await expect(timetableRows).toHaveCount(6);
+    await expect(timetableRows).toHaveCount(7);
     const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
     await expect(directions).toHaveCount(1);
-    await expect(directions.locator('tbody tr')).toHaveCount(6);
-    for (let index = 0; index < germanVenueNames.length; index += 1) {
+    await expect(directions.locator('tbody tr')).toHaveCount(7);
+    for (let index = 0; index < germanStopNames.length; index += 1) {
       const number = new RegExp(`^${String.fromCharCode(0x2460 + index)} `);
       await expect(timetableRows.nth(index).locator('td').first()).toHaveText(number);
       const row = directions.locator('tbody tr').nth(index);
@@ -201,13 +231,10 @@ for (const edition of ['ja', 'en']) {
       const destination = new URL(await row.locator('a').getAttribute('href'));
       expect(destination.searchParams.get('query')).toBe(headingMapQueries[index]);
     }
-    for (const activity of ['wheel', 'ice']) {
-      const photo = article.locator(`img[src="/assets/images/events/duesseldorf-${activity}-real-20261206.webp"]`);
-      await expect(photo).toHaveCount(1);
-      const figure = photo.locator('xpath=ancestor::figure[1]');
-      await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
-      await expect(figure.locator('xpath=preceding-sibling::*[1]')).toHaveJSProperty('tagName', 'H3');
-    }
+    expect(await article.locator('figure img').evaluateAll((images, approvedMap) => images
+      .map(image => image.getAttribute('src'))
+      .filter(source => source?.startsWith('/assets/images/events/duesseldorf-') && source !== approvedMap), mapAsset),
+    'Photographs must follow the numbered route once each, then the unnumbered ice rink').toEqual(spotPhotoAssets);
 
     const map = article.locator(`img[src="${mapAsset}"]`);
     await expect(map).toHaveCount(1);

@@ -31,7 +31,7 @@
 
 新規実写候補10点と①の既存実写を使用し、原典・作者・撮影年・条件・加工・掲載パスを `2026-12-06-munich-photo-sources.json` と写真台帳へ記録した。表紙はTanja Wolffの2024年夜景（CC BY-SA 4.0）、①はUsienの2013年屋台の細部（CC BY-SA 3.0）。③はBurkhard Mückeの2022年写真に差し替え済み。Pink ChristmasとSchwabingは主催者の編集利用条件と指定クレジットを保持する。
 
-**②は差し替え作業中。** 最終目視でRichard Huber作品の現行更新版に強い星空・人物加工が見られたため、記録写真としては採用しない。旧版の正規取得または利用条件の明確な別の実写を確認して差し替える。現在の作業版を最終写真承認済みとは扱わない。
+**②の写真差し替え済み。** Richard Huberが2025年12月13日に撮影し、2025年12月17日22:02 UTCにアップロードした初版（1848×3454）をWikimedia Commonsの履歴から取得。2026年3月30日の強い加工がある更新版は破棄。人工的な星空や人物追加を行わず、元の縦横比のまま1440／768／480pxへ縮小・WebP変換のみ。元版SHA-256、各寸法と容量、原典、CC BY-SA 3.0のクレジット・改変情報は写真台帳に記録。主催者写真はPink Christmasの指定表記「Foto: Pink Christmas」（EN: 「Photo: Pink Christmas」）とSchwabingの「© Schwabinger Weihnachtsmarkt · Foto: Thomas Gießner」を保持。Pinkの撮影年は未確認のままで、2026年とは表示しない。最終HEADのCI・6画面検証は別途実行してからREADYとする。
 
 料理は共通AI3点を再利用し、不足3品とHimmelswerkstattの工作イラスト1点を生成。実際の記録写真と区別してAI生成と明示した。プロンプト・出力寸法・ハッシュ・再利用対応は `2026-12-06-munich-ai-illustrations.json` に記録。承認済み日英地図は番号・位置・文字を目視して継続使用し、OSM帰属を保持した。
 

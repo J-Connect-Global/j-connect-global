@@ -85,23 +85,23 @@
       "capture_date": "2025-12-13",
       "caption_ja": "アルター・ペーターの足元に並ぶクリッペ市の屋台。2025年撮影。",
       "caption_en": "Nativity-market stalls below the Alter Peter church, photographed in 2025.",
-      "visual_review": "Confirmed Petersplatz/Alter Peter location, distinct tall church and illuminated stalls. Portrait 1104:2088 preserved; do not crop into a landscape image.",
+      "visual_review": "Photographic first revision of 2025-12-17: genuine Petersplatz nativity stalls beside St Peter's church under the unaltered dark night sky; no synthetic stars, new objects, colour grading or scene recreation. Portrait orientation retained.",
       "source_name": "Wikimedia Commons — Kripperlmarkt 2025 vor dem Alten Peter",
       "source_url": "https://commons.wikimedia.org/wiki/File:Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
-      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
-      "downloaded_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/archive/4/4b/20260330210742%21Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
+      "downloaded_image_url": "https://upload.wikimedia.org/wikipedia/commons/archive/4/4b/20260330210742%21Kripperlmarkt_2025_vor_dem_Alten_Peter.jpg",
       "author": "Richard Huber",
       "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "rights_verified": true,
-      "capture_date_basis": "Commons file description and/or camera DateTimeOriginal displayed on the file page; not the upload date.",
+      "capture_date_basis": "The Wikimedia Commons history for this photograph explicitly states 13 December 2025 as capture date; 17 Dec 2025 is the first upload date, not the capture date.",
       "media_type": "photograph",
       "license_type": "open_license",
       "downloaded_dimensions": [
-        1104,
-        2088
+        1848,
+        3454
       ],
-      "source_sha256": "8e32d4a4ee3d5e31cfbf8ba5295b375dfc943938fe61edfbcb55082bbb865ce7",
+      "source_sha256": "d1f29144fef0b24cb266c8d20ae63bb73b2759808d79fc94b308b8687cc9a6d2",
       "files": [
         "/assets/images/events/munich-kripperlmarkt-20261206.webp",
         "/assets/images/events/munich-kripperlmarkt-20261206-768w.webp",
@@ -110,28 +110,30 @@
       "variants": [
         {
           "file": "/assets/images/events/munich-kripperlmarkt-20261206.webp",
-          "width": 1104,
-          "height": 2088,
-          "bytes": 256812,
+          "width": 1440,
+          "height": 2691,
+          "bytes": 476184,
           "quality": 85
         },
         {
           "file": "/assets/images/events/munich-kripperlmarkt-20261206-768w.webp",
           "width": 768,
-          "height": 1453,
-          "bytes": 172114,
+          "height": 1435,
+          "bytes": 185904,
           "quality": 85
         },
         {
           "file": "/assets/images/events/munich-kripperlmarkt-20261206-480w.webp",
           "width": 480,
-          "height": 908,
-          "bytes": 96828,
+          "height": 897,
+          "bytes": 85910,
           "quality": 85
         }
       ],
       "modifications": "縮小・WebP変換。元の縦横比を保持。CC BY-SAの派生画像は同じライセンスで掲載。",
-      "reviewed_on": "2026-12-06"
+      "reviewed_on": "2026-12-06",
+      "archive_upload_timestamp_utc": "2025-12-17T22:02:00Z",
+      "archive_revision_note": "First Commons revision, uploaded 2025-12-17 22:02 UTC, before the 2026-03-30 Verbesserungen edit. The historical 1848x3454 photo shows an ordinary dark sky, not a composited star field."
     },
     {
       "role": "venue_3",
@@ -464,7 +466,7 @@
       "rights_verified": true,
       "rights_summary": "Public press-image download explicitly offered for coverage of Pink Christmas. Rights belong to Pink Christmas; publication requires the exact credit Foto: Pink Christmas. This is not a Creative Commons grant.",
       "capture_date": null,
-      "capture_date_basis": "No capture date stated for this individual press image and no DateTimeOriginal in downloaded JPEG. Current event year and download date are not used as the shooting year.",
+      "capture_date_basis": "No date for this individual photograph is published by the rights holder; the 2026 event year and the file download date are NOT capture dates.",
       "caption_ja": "ピンクの光が満ちるシュテファン広場の夜。",
       "caption_en": "Stephansplatz filled with pink light after dark.",
       "visual_review": "Whole avenue of illuminated white booths and crowd under pink tree lights. This is the linked official press photograph #02; no AI-styled hero from the current site was substituted.",
@@ -503,7 +505,8 @@
         }
       ],
       "modifications": "縮小・WebP変換。元の縦横比を保持。",
-      "reviewed_on": "2026-12-06"
+      "reviewed_on": "2026-12-06",
+      "required_credit_en": "Photo: Pink Christmas"
     },
     {
       "role": "venue_7",
@@ -557,7 +560,8 @@
         }
       ],
       "modifications": "縮小・WebP変換。元の縦横比を保持。",
-      "reviewed_on": "2026-12-06"
+      "reviewed_on": "2026-12-06",
+      "required_credit_en": "© Schwabinger Weihnachtsmarkt · Photo: Thomas Gießner"
     }
   ],
   "not_used": [

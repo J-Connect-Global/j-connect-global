@@ -9,6 +9,12 @@
     "east": 13.7646254,
     "north": 51.062036
   },
+  "source_geographic_bounds": {
+    "west": 13.7122124,
+    "south": 51.0421004,
+    "east": 13.7646254,
+    "north": 51.062036
+  },
   "uniform_scale_px_per_mercator_m": 0.2365205372874902,
   "geography_source": {
     "name": "OpenStreetMap",
@@ -43,6 +49,9 @@
     "width": 1440,
     "height": 1100
   },
+  "rendering": {},
+  "legend_text": "Main market locations",
+  "revision_date": "2026-12-06",
   "pins": [
     {
       "number": 1,
@@ -50,7 +59,11 @@
       "lat": 51.049904,
       "lon": 13.738056,
       "x": 710.4450804190392,
-      "y": 663.1898231494429
+      "y": 663.1898231494429,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 2,
@@ -58,7 +71,11 @@
       "lat": 51.05128,
       "lon": 13.74076,
       "x": 781.6396313891313,
-      "y": 605.558222057402
+      "y": 605.558222057402,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 3,
@@ -66,7 +83,11 @@
       "lat": 51.05261,
       "lon": 13.73893,
       "x": 733.4569286245509,
-      "y": 549.8516313682577
+      "y": 549.8516313682577,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 4,
@@ -74,7 +95,11 @@
       "lat": 51.05811,
       "lon": 13.74131,
       "x": 796.1207715643629,
-      "y": 319.4690415758895
+      "y": 319.4690415758895,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 5,
@@ -82,7 +107,11 @@
       "lat": 51.0458531,
       "lon": 13.7364725,
       "x": 668.7525613874003,
-      "y": 832.8454742997499
+      "y": 832.8454742997499,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     }
   ],
   "secondary_pins": [],
@@ -353,8 +382,8 @@
   "overlaps": [],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/dresden-christmas-map-2026-en.webp",
-    "sha256": "883e1bd859a1eda4c25158ab4d20c48d7b74467b371bcd0f4ba0eb2242bf5dbb",
-    "bytes": 447560,
+    "sha256": "44298018ef3f59745fe7981a77a4df29a60f2d8ddfdb890a2310c055151c11b8",
+    "bytes": 447570,
     "width": 1440,
     "height": 1100
   }

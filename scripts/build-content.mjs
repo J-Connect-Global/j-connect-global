@@ -32,7 +32,8 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'berlin-christmas-markets-2026-guide',
   'hamburg-christmas-markets-2026-guide',
   'stuttgart-christmas-market-2026-guide',
-  'frankfurt-christmas-market-2026-guide'
+  'frankfurt-christmas-market-2026-guide',
+  'dresden-striezelmarkt-2026-guide'
 ]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['christmas-markets-duesseldorf', new Map([
@@ -463,7 +464,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
-  const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : '20261206-berlin-aachen-rich';
+  const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
     : renderArticleHeroMedia(type, item);

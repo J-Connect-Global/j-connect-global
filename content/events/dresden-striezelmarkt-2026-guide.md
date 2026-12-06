@@ -94,7 +94,7 @@ image_credit: "Striezelmarkt 2009 00950 — LH DD/Dittrich (© LHD/Dittrich), CC
 
 ①②③は**エルベ川の南岸にある旧市街**、④は橋を渡った**北岸のハウプト通り**、⑤は旧市街から南へ下った**中央駅側のプラーガー通り**です。中央駅からは⑤→①→②→③→④の順に進むと、同じ道を何度も戻らずに巡れます。
 
-![ドレスデンのクリスマスマーケット5会場、エルベ川とアウグストゥス橋の位置関係](/assets/images/events/christmas-maps-2026/dresden-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。正確な経路は下表の地図リンクをご利用ください。")
+![雪景色のドレスデンを描いた立体イラストマップ。クリスマスマーケット5会場、エルベ川とアウグストゥス橋の位置関係](/assets/images/events/dresden-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 
 | 会場 | 最寄り停留所の候補 | 駅からの徒歩目安・地図 |
 | --- | --- | --- |

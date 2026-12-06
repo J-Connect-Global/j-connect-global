@@ -7599,7 +7599,7 @@
     "id": "E036",
     "url": "/germany/ja/events/berlin-christmas-markets-2026-guide/",
     "markdown_path": "/content/events/berlin-christmas-markets-2026-guide.md",
-    "image_url": "/assets/img/events/berlin-christmas-markets-2026-guide.webp",
+    "image_url": "/assets/img/events/berlin-christmas-markets-real-20261206.webp",
     "home_visible": true,
     "home_order": 15,
     "hub_visible": true,
@@ -7608,91 +7608,126 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-28"
+      "reviewed_by": "J-Connect Global editorial — 2026年12月6日に5会場の会期・例外日・料金・催し・公共交通を原典照合",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-23"
     },
     "published": true,
     "status": "published",
-    "title": "ベルリン クリスマスマーケット2026｜日程・営業時間・入場料と5会場",
+    "title": "ベルリンのクリスマスマーケット完全ガイド",
     "category": "季節行事",
-    "summary": "2026年のベルリンのクリスマスマーケットを、ジャンダルメンマルクトの白いテントの市、シャルロッテンブルク宮殿前、赤の市庁舎、記念教会の広場、北欧風のルチア市から案内。11月23日に始まる主な市の日程、営業時間、入場料と、それぞれの場所が持つ歴史を整理します。",
+    "summary": "ベルリンのクリスマスマーケット2026を5会場の実写真と番号付き地図で比較。ジャンダルメンマルクト、宮殿前、赤の市庁舎、記念教会、ルチア市の会期・料金・北欧料理と、公共交通で回るモデルコース、クリスマス後の営業を案内。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/berlin-christmas-markets-2026-guide/",
     "tags": [
       "クリスマスマーケット",
       "ベルリン",
-      "2026年11月",
       "2026年12月",
       "アドベント",
       "冬"
     ],
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "related_articles": [
       "berlin-weekend-trip",
+      "christmas-market-phrases",
       "dresden-striezelmarkt-2026-guide",
       "berlin-wall-history",
       "gluehwein-christmas-market-guide",
-      "saint-nicholas-day-germany",
-      "advent-wreath-calendar-origin"
+      "christmas-market-food-guide"
     ],
     "content_type": "event",
     "city": "ベルリン",
-    "location": "ジャンダルメンマルクト、シャルロッテンブルク宮殿前、赤の市庁舎前、ブライトシャイト広場、クルトゥーアブラウエライほか",
+    "location": "ジャンダルメンマルクト、シャルロッテンブルク宮殿前、赤の市庁舎前、記念教会前、クルトゥーアブラウエライ",
     "event_date": "2026-11-13〜2027-01-03",
     "official_url": "https://www.visitberlin.de/de/weihnachtsmaerkte-berlin",
     "official_sources": [
       {
-        "title": "ベルリン観光局：ベルリンのクリスマスマーケット2026",
-        "url": "https://www.visitberlin.de/de/weihnachtsmaerkte-berlin"
+        "title": "① 主催者：2026年の会期・営業時間・入場条件（2026年12月6日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/faq/"
       },
       {
-        "title": "ベルリン観光局：ジャンダルメンマルクトのクリスマスマーケット",
-        "url": "https://www.visitberlin.de/de/weihnachtsmarkt-weihnachtszauber-gendarmenmarkt-berlin"
+        "title": "① 主催者：大晦日の別料金イベント（2026年12月6日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/silvester/"
       },
       {
-        "title": "ベルリン観光局：シャルロッテンブルク宮殿前のクリスマスマーケット",
+        "title": "① 主催者：工芸テントと実演（2026年12月6日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/kunsthandwerk/"
+      },
+      {
+        "title": "② 主催者：シャルロッテンブルク宮殿前（2026年12月6日確認）",
+        "url": "https://www.schloss-weihnachtsmarkt.de/"
+      },
+      {
+        "title": "② ベルリン観光局：宮殿前の乗り物・祝日時間（2026年12月6日確認）",
         "url": "https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin"
       },
       {
-        "title": "ベルリン観光局：赤の市庁舎前のクリスマスマーケット",
-        "url": "https://www.visitberlin.de/de/weihnachtsmarkt-berliner-weihnachtszeit-berlin"
+        "title": "② SPSG：旧宮殿の開館日・入場料（2026年12月6日確認）",
+        "url": "https://www.spsg.de/schloesser-gaerten/objekt/schloss-charlottenburg-altes-schloss/"
       },
       {
-        "title": "ベルリン市：記念教会前のクリスマスマーケット2026",
-        "url": "https://www.berlin.de/en/christmas-markets/3240274-3230598-christmas-market-at-kaiser-wilhelm-memor.en.html"
+        "title": "② SPSG：季節の特別プログラム（2026年12月6日確認）",
+        "url": "https://www.spsg.de/aktuelles/weihnachtsprogramm"
       },
       {
-        "title": "記念教会前の主催者：2026年の開催日と営業時間",
+        "title": "③ 主催者：営業時間・休業日（2026年12月6日確認）",
+        "url": "https://www.berlinerweihnachtszeit.de/oeffnungszeiten/"
+      },
+      {
+        "title": "③ 主催者：2026年の会場図・スケート・サンタ（2026年12月6日確認）",
+        "url": "https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf"
+      },
+      {
+        "title": "③ 主催者：乗り物・スケート料金（2026年12月6日確認）",
+        "url": "https://www.berlinerweihnachtszeit.de/uebersicht/"
+      },
+      {
+        "title": "④ 主催者：記念教会前の会期・営業時間（2026年12月6日確認）",
         "url": "https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html"
       },
       {
-        "title": "ベルリン市：ブライトシャイト広場の追悼の場「金色の亀裂」",
+        "title": "④ ベルリン市：金色の亀裂の記念碑（2026年12月6日確認）",
         "url": "https://www.berlin.de/en/attractions-and-sights/4999992-3104052-golden-crack-memorial-victims-terrorist-.en.html"
       },
       {
-        "title": "ベルリン市：クルトゥーアブラウエライのルチア・クリスマスマーケット",
-        "url": "https://www.berlin.de/en/christmas-markets/3240367-3230598-lucia-christmas-market-at-kulturbrauerei.en.html"
+        "title": "⑤ 主催者：ルチア市の会期・通常時間（2026年12月6日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/"
       },
       {
-        "title": "ルチア・クリスマスマーケット公式サイト（2026年の営業時間）",
-        "url": "https://www.lucia-weihnachtsmarkt.de/"
+        "title": "⑤ 主催者：2026年の出店者・料理（2026年12月6日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/staende/"
+      },
+      {
+        "title": "⑤ 主催者：2026年の行事・子ども向け公演（2026年12月6日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/programm/"
+      },
+      {
+        "title": "⑤ 主催者：交通・入口・設備（2026年12月6日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/anfahrt/"
+      },
+      {
+        "title": "BVG：U2の停車駅・乗車時間（2026年12月6日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/u2"
+      },
+      {
+        "title": "BVG：M45の停留所・乗車時間（2026年12月6日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/m45"
       }
     ],
-    "image": "/assets/img/events/berlin-christmas-markets-2026-guide-photo-20261202.webp",
-    "image_alt": "白いテントと冬の装飾が並ぶベルリンのクリスマスマーケットを思わせる広場のイメージ",
-    "next_review": "2026-11-12",
+    "image": "/assets/img/events/berlin-christmas-markets-real-20261206.webp",
+    "image_alt": "青く照らされたネプチューンの噴水へ続くベルリンのクリスマスマーケットの屋台通り",
+    "next_review": "2026-12-23",
     "source_type": "manual",
-    "image_caption": "AI生成の編集イメージ。白いテントと冬の装飾が並ぶベルリンのクリスマスマーケットを思わせる広場のイメージ。",
-    "image_credit": "J-Connect"
+    "image_caption": "赤の市庁舎前の市場。ネプチューンの噴水へ続く屋台通り（2025年撮影）。",
+    "image_credit": "Leonhard Lenz"
   },
   {
     "slug": "hamburg-christmas-markets-2026-guide",
     "id": "E037",
     "url": "/germany/ja/events/hamburg-christmas-markets-2026-guide/",
     "markdown_path": "/content/events/hamburg-christmas-markets-2026-guide.md",
-    "image_url": "/assets/img/events/hamburg-christmas-markets-2026-guide.webp",
+    "image_url": "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp",
     "home_visible": true,
     "home_order": 16,
     "hub_visible": true,
@@ -7702,84 +7737,87 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-05",
+      "last_reviewed_at": "2026-12-06",
       "next_review_due": "2026-12-07"
     },
     "published": true,
     "status": "published",
-    "title": "ハンブルクのクリスマスマーケット2026｜日程・営業時間・空飛ぶサンタと会場の選び方",
+    "title": "ハンブルクのクリスマスマーケット完全ガイド",
     "category": "季節行事",
-    "summary": "2026年のハンブルクのクリスマスマーケットを、市庁舎前の歴史的な市、湖畔のユングフェルンシュティーク、ザンクト・パウリの大人の市から案内。11月23日〜12月23日の市庁舎前の市と1日3回の空飛ぶサンタ、11月18日開幕の湖畔の市など、2026年の日程と営業時間を整理します。",
+    "summary": "ハンブルクのクリスマスマーケット2026を地図①〜⑤の番号順に紹介。市庁舎前の空飛ぶサンタ、アルスター湖畔、サンタ・パウリ、聖ペトリ教会前、フレートインゼルの開催日・営業時間・写真・食べ物・交通・家族向けコースをまとめました。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-05",
+    "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/hamburg-christmas-markets-2026-guide/",
     "tags": [
       "クリスマスマーケット",
       "ハンブルク",
-      "北ドイツ",
-      "2026年11月",
       "2026年12月",
-      "アドベント"
+      "アドベント",
+      "冬"
     ],
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "related_articles": [
-      "christmas-post-germany-to-japan-2026",
       "hamburg-weekend-trip",
-      "berlin-christmas-markets-2026-guide",
+      "christmas-market-phrases",
       "gluehwein-christmas-market-guide",
       "saint-nicholas-day-germany",
+      "berlin-christmas-markets-2026-guide",
       "christmas-markets-duesseldorf",
       "germany-train-travel-guide"
     ],
     "content_type": "event",
     "city": "ハンブルク",
-    "location": "市庁舎前広場、ユングフェルンシュティーク、ザンクト・パウリのシュピールブーデン広場ほか",
+    "location": "Rathausmarkt、Jungfernstieg、Spielbudenplatz、St. Petri、Fleetinsel",
     "event_date": "2026-11-09〜2026-12-23",
-    "official_url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+    "official_url": "https://www.hamburger-weihnachtsmarkt.com/",
     "official_sources": [
       {
-        "title": "ハンブルク市：ハンブルクのクリスマスマーケット一覧2026",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg"
+        "title": "市庁舎前：主催者の2026年日程・体験・料理",
+        "url": "https://www.hamburger-weihnachtsmarkt.com/"
       },
       {
-        "title": "ハンブルク市：市庁舎前の歴史的クリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+        "title": "白いクリスマスマーケット：主催者の2026年案内・屋台一覧",
+        "url": "https://www.weisserzauber-jungfernstieg.de/"
       },
       {
-        "title": "ハンブルク市：ユングフェルンシュティークのクリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-jungfernstieg-301080"
+        "title": "サンタ・パウリ：主催者の2026年営業時間・音楽プログラム",
+        "url": "https://spielbudenplatz.eu/erleben/events/santa-pauli-hamburgs-geilster-weihnachtsmarkt"
       },
       {
-        "title": "ハンブルク市：ザンクト・パウリのクリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/santa-pauli-weihnachtsmarkt-307258"
+        "title": "サンタ・パウリ：主催者FAQ・年齢・支払い・アクセシビリティ",
+        "url": "https://spielbudenplatz.eu/santa-pauli-news/santa-pauli-faqs"
       },
       {
-        "title": "ハンブルク市：Winterdeckと11月22日のサンタ・パウリ特別営業時間",
-        "url": "https://www.hamburg.de/freizeit/jahreszeiten/winter/winterdeck-305620"
+        "title": "聖ペトリ教会前：主催者の2026年日程・営業時間",
+        "url": "https://www.weihnachtsmaerkte-hamburg.de/st-petri/"
       },
       {
-        "title": "ハンブルク市：聖ペトリ教会のクリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062"
-      },
-      {
-        "title": "ハンブルク市：フレートインゼルのクリスマスマーケット",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-auf-der-fleetinsel-301114"
-      },
-      {
-        "title": "フレートインゼル主催者：2026年の開催日・営業時間",
+        "title": "フレートインゼル：主催者の2026年日程・営業時間・アクセス",
         "url": "https://www.fleetinsel-weihnachtsmarkt.de/"
       },
       {
-        "title": "ハンブルク市：ハンブルガー・ドーム（冬のドーム2026）",
-        "url": "https://www.hamburg.de/freizeit/dom"
+        "title": "City Management：2026年のメルヒェン船・チケット",
+        "url": "https://citymanagement-hamburg.de/maerchenschiffe/"
+      },
+      {
+        "title": "ハンブルク市：2026年のクリスマスパレード",
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsparade-307962"
+      },
+      {
+        "title": "ハンブルク市：2026年のクリスマスマーケット一覧",
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg"
+      },
+      {
+        "title": "hvv：公共交通の経路・運行情報",
+        "url": "https://www.hvv.de/"
       }
     ],
-    "image": "/assets/img/events/hamburg-christmas-markets-2026-guide-photo-20261202.webp",
-    "image_alt": "北ドイツの歴史ある建物を背景にしたきらびやかな夜のクリスマスマーケットのイメージ",
-    "next_review": "2026-11-17",
+    "image": "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp",
+    "image_alt": "ハンブルク市庁舎前のクリスマスマーケットを彩る灯りと歴史ある建物",
+    "next_review": "2026-12-07",
     "source_type": "manual",
-    "image_caption": "AI生成の編集イメージ。北ドイツの歴史ある建物を背景にしたきらびやかな夜のクリスマスマーケットのイメージ。",
-    "image_credit": "J-Connect"
+    "image_caption": "市庁舎と市場の入口を彩る冬の灯り（2024年撮影）。",
+    "image_credit": "Frank Rietsch / Pexels License"
   },
   {
     "id": "N039",

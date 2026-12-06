@@ -2622,7 +2622,24 @@
       "name_en": "Berlin",
       "article_path": "content/events/berlin-christmas-markets-2026-guide.md",
       "article_path_en": "content/english/events/berlin-christmas-markets-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/berlin-christmas-markets-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/berlin-christmas-markets-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 374288,
+        "sha256": "f24ffe560aab74e7516d38a105bacc1bdcd662cb2da0e5256a59a4e1f00428ae",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/berlin-christmas-market-3d-winter-en-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 388692,
+            "sha256": "43517b3700897f9d6b40c575d8c6bf7b562f090500f6b9c1d2eec4b943611e75"
+          }
+        }
+      }
     },
     {
       "city": "hamburg",
@@ -2710,7 +2727,7 @@
               53.55338
             ],
             "baseline_distance_to_feature_m": 0.1,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Baseline is within0.1m of Jungfernstieg promenade polygon edge. It is not in open water; retained shoreline market-area locator."
           },
@@ -2750,7 +2767,7 @@
               53.5495639
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside Spielbudenplatz festival-grounds polygon."
           },
@@ -2791,7 +2808,7 @@
               53.55034
             ],
             "baseline_distance_to_feature_m": 0,
-            "movement_m": 0.0,
+            "movement_m": 0,
             "changed": false,
             "explanation": "Inside St.Petri church footprint; retained landmark-centre locator for official Bei der Petrikirche market surrounding church. Not an entrance."
           },

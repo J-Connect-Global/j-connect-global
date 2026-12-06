@@ -26,7 +26,7 @@ def load(path):
 def save(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-def copy(relative):
+def copy_file(relative):
     src = SOURCE / relative
     if not src.is_file():
         raise FileNotFoundError(src)
@@ -41,7 +41,7 @@ individual = [
     "scripts/browser-tests/munich-guide.english-edition.mjs",
 ]
 for relative in individual:
-    copy(relative)
+    copy_file(relative)
 
 photos = list((SOURCE / "assets/images/events").glob("munich-*20261206*.webp"))
 covers = list((SOURCE / "assets/img/events").glob("munich-christmas-market-hero-20261206*"))
@@ -49,7 +49,7 @@ docs = list((SOURCE / "docs/content-reviews").glob("2026-12-06-munich-*"))
 if len(photos) < 30 or len(covers) < 3 or len(docs) < 5:
     raise RuntimeError(f"Incomplete existing PR assets: photos={len(photos)}, hero={len(covers)}, docs={len(docs)}")
 for file in [*photos, *covers, *docs]:
-    copy(file.relative_to(SOURCE))
+    copy_file(file.relative_to(SOURCE))
 print(f"COPIED Munich only: {len(photos)} venue/food photos, {len(covers)} cover variants, {len(docs)} evidence docs.")
 
 # Merge the single E035 registry record, and explicitly preserve every other record.

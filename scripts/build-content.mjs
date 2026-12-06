@@ -441,7 +441,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? '\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-compact">' : ''}
+  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? '\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-map-icon">' : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
@@ -683,6 +683,14 @@ function markdownToHtml(markdown, context) {
       if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
       if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^[①-⑧]\s/.test(headingText)) classAttribute = ' class="venue-heading"';
       let headingContent = renderInline(headingParts.markdown, context);
+      // The removed photo-guide introduction remains a valid bookmark target.
+      if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^①\s/.test(headingText)) {
+        const aliasId = createHeadingId('地図①〜⑧の会場を写真で紹介');
+        if (!headingIdCounts.has(aliasId)) {
+          headingIdCounts.set(aliasId, 1);
+          headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
+        }
+      }
       if (headingParts.mapHref) {
         classAttribute = classAttribute
           ? classAttribute.replace(/"$/, ' article-heading-with-map"')
@@ -1430,7 +1438,7 @@ function splitHeadingMapLink(value) {
 }
 
 function renderHeadingMapLink(href, labelId) {
-  return `<a class="article-heading-map" href="${escapeAttribute(href)}" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="${escapeAttribute(labelId)}" title="Google マップで開く"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></a>`;
+  return `<a class="article-heading-map" href="${escapeAttribute(href)}" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="${escapeAttribute(labelId)}" title="Google マップで開く"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a>`;
 }
 
 function renderArticleFreshness(item) {

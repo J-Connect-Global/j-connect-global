@@ -151,6 +151,12 @@ for (const edition of ['ja', 'en']) {
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(mapLink).toBeVisible();
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
+      const mapIcon = mapLink.locator('img');
+      await expect(mapIcon).toHaveCount(1);
+      await expect(mapIcon).toBeVisible();
+      await expect(mapIcon).toHaveAttribute('src', '/assets/icons/google-maps-pin.png');
+      await expect(mapIcon).toHaveAttribute('alt', '');
+      await expect(mapIcon).toHaveAttribute('aria-hidden', 'true');
       const destination = new URL(await mapLink.getAttribute('href'));
       expect(destination.origin).toBe('https://www.google.com');
       expect(destination.pathname).toBe('/maps/search/');
@@ -230,7 +236,7 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('xpath=preceding-sibling::*[1]')).toHaveJSProperty('tagName', 'H3');
       await expect(figure.locator('xpath=preceding-sibling::*[1]')).not.toHaveText(/^[①-⑧]/);
     }
-    // Load and decode every editorial image, including lazy food/activity images,
+    // Load and decode every article image, including map icons and lazy food/activity images,
     // so the full-page screenshots can be reviewed without unloaded placeholders.
     const images = page.locator('.article-hero-image, .article-body img');
     for (const image of await images.all()) {

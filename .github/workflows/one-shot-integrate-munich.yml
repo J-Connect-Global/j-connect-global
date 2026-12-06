@@ -1,0 +1,135 @@
+name: One-shot Munich E035 isolated integration candidate
+
+on:
+  push:
+    branches:
+      - automation/munich-e035-archive-photo-20261206
+    paths:
+      - scripts/trigger-munich-e035-integration.release
+
+permissions:
+  contents: write
+
+concurrency:
+  group: e035-munich-isolated-publication
+  cancel-in-progress: false
+
+jobs:
+  prepare-reviewed-integration-pr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout one-time helper (not included in output PR)
+        uses: actions/checkout@v4
+        with:
+          ref: automation/munich-e035-archive-photo-20261206
+          path: helper
+      - name: Checkout fresh production main as integration base
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+          fetch-depth: 5
+          persist-credentials: true
+      - name: Checkout reviewed existing Munich PR source
+        uses: actions/checkout@v4
+        with:
+          ref: editorial/xmas-20261206-munich
+          path: source
+          fetch-depth: 5
+      - name: Verify exact accepted Munich source SHA and main starting point
+        shell: bash
+        run: |
+          set -euo pipefail
+          expected="$(sed -n 's/^TESTED_SOURCE_HEAD=//p' helper/scripts/trigger-munich-e035-integration.release)"
+          [[ "$expected" =~ ^[0-9a-f]{40}$ ]]
+          actual="$(git -C source rev-parse HEAD)"
+          test "$actual" = "$expected"
+          echo "TESTED_SOURCE_HEAD=$actual"
+          cd site
+          git fetch --no-tags --depth=1 origin refs/heads/main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          git switch -c integration/munich-e035-20261206
+          echo "BASE_MAIN=$(git rev-parse HEAD)"
+      - name: Selectively merge E035 source, 7 map pins and credits only
+        working-directory: site
+        run: python3 ../helper/scripts/one-shot-integrate-munich.py ../source
+      - name: Install Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install pinned modules
+        working-directory: site
+        run: npm ci
+      - name: Standard build regenerates all JA EN HTML, search index and sitemap
+        working-directory: site
+        run: npm run build
+      - name: Validate full site with all existing city content intact
+        working-directory: site
+        run: npm run validate
+      - name: Run Chromium six-viewport acceptance and photo-map-lightbox tests
+        working-directory: site
+        env:
+          CI: 'true'
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/munich-e035-integrated-screens
+        run: |
+          npx playwright install --with-deps chromium
+          npx playwright test scripts/browser-tests/munich-guide.english-edition.mjs --config=playwright.config.mjs
+      - name: Save integrated six viewport screenshot proof
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: munich-e035-integrated-screenshots
+          path: ${{ runner.temp }}/munich-e035-integrated-screens
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Stage and reject every unrelated city / content diff
+        working-directory: site
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -A
+          python3 - <<'PY'
+          import subprocess
+          paths = subprocess.check_output(['git','diff','--cached','--name-only','-z']).decode().split('\0')
+          exact = {
+              'assets/css/jconnect-ui.css',
+              'assets/data/search-index.json', 'assets/data/search-index-en.json',
+              'content/article-photo-credits.json', 'content/christmas-maps/venues.json',
+              'content/registry/events.json', 'content/english/events.json',
+              'content/events/munich-christmas-markets-2026-guide.md',
+              'content/english/events/munich-christmas-markets-2026-guide.json',
+              'scripts/build-content.mjs', 'scripts/validate-content.mjs',
+              'scripts/browser-tests/munich-guide.english-edition.mjs',
+              'sitemap.xml',
+          }
+          exact |= {f'germany/{ed}/events/index.html' for ed in ('ja','en')}
+          exact |= {f'germany/{ed}/events/germany-christmas-markets-2026/index.html' for ed in ('ja','en')}
+          exact |= {f'germany/{ed}/events/munich-christmas-markets-2026-guide/index.html' for ed in ('ja','en')}
+          def allowed(p):
+              return (p in exact or
+                p.startswith('assets/images/events/munich-') and '20261206' in p or
+                p.startswith('assets/img/events/munich-christmas-market-hero-20261206') or
+                p.startswith('docs/content-reviews/2026-12-06-munich-'))
+          extra = [p for p in paths if p and not allowed(p)]
+          if extra:
+              raise SystemExit('REJECT unrelated changed files: ' + repr(extra))
+          print('ALLOWED_CHANGED_FILES', len([p for p in paths if p]))
+          print('NO_OTHER_CITY_SOURCE_FILES_MODIFIED')
+          PY
+          git diff --cached --stat
+          git config user.name 'J-Connect E035 Release Robot'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'feat(munich): integrate E035 seven-market bilingual guide onto latest main'
+          echo "INTEGRATION_TESTED_HEAD=$(git rev-parse HEAD)"
+      - name: Require unchanged main before pushing isolated PR candidate
+        working-directory: site
+        shell: bash
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/main
+          current="$(git rev-parse FETCH_HEAD)"
+          ancestor="$(git rev-parse HEAD^1)"
+          test "$current" = "$ancestor" || { echo "Main advanced: safely abort and rebuild with new main"; exit 1; }
+          test -z "$(git ls-remote --heads origin refs/heads/integration/munich-e035-20261206)" || { echo 'Integration branch already exists; refuse overwrite'; exit 1; }
+          git push origin HEAD:refs/heads/integration/munich-e035-20261206
+          echo "INTEGRATION_BRANCH_HEAD=$(git rev-parse HEAD)"

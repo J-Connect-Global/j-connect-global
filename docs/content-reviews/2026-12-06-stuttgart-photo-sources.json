@@ -1,0 +1,668 @@
+{
+  "article_id": "E031",
+  "city": "stuttgart",
+  "slug": "stuttgart-christmas-market-2026-guide",
+  "checked_at": "2026-12-06",
+  "license_explanation_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+  "photo_count": 9,
+  "policy_notes": [
+    "実写真9点。新規採用は主催者の個別プレス写真7点とCC BY-SA 3.0写真1点。既存のCC BY-SA 2.0写真1点を大観覧車の体験紹介に再利用。公式掲載そのものを許諾根拠にせずPressebilder節の編集用途許諾と各採用URLを照合。",
+    "撮影日時と素材ファイル名・公開年を分離。日付末尾20261206は当サイトの書き出し日。",
+    "①〜③と蒸気機関車・heroの撮影年は未確認。年なしの実写真として紹介し2026年撮影と誤認させない。",
+    "④のみ通常市の実写を明示して使用。冬の骨董・工芸市の具体的な品目・営業情報は2026年の公式テキストを参照。"
+  ],
+  "images": [
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "original_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2025/251216_TN_Weihnachtsmarkt050.JPG",
+      "downloaded_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2025/251216_TN_Weihnachtsmarkt050.JPG",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。OG画像のみ1200×630へ上下トリミング・JPEG変換。",
+      "original_dimensions": [
+        2000,
+        1333
+      ],
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "captured_at": null,
+      "capture_year": null,
+      "published_at": null,
+      "capture_date_evidence": "ダウンロードしたJPEGにEXIF DateTimeOriginal／撮影日を示すIPTC・XMPなし。ファイル名の数値と親ディレクトリの年は撮影年の証拠に使用しない。",
+      "source_event_year": null,
+      "rights_basis": "公式プレスページのPressebilder節で、この個別画像へのダウンロードリンクを掲載。編集目的の無償利用を明記し、転載時はin.Stuttgart / Thomas Niedermüllerの表示を指定。一般広告等への転用は別許諾。CCライセンスとは扱わない。",
+      "required_credit": "in.Stuttgart / Thomas Niedermüller",
+      "notification_requirement": "献本・通知を利用条件とする記述は確認されなかった。",
+      "gallery_label": "Marktstände",
+      "seasonal_photo": true,
+      "location_evidence": "Marktplatzの市庁舎を背景に、人形や光るトナカイが載る屋台の屋根と買い物客。本文会場写真の全景と構図を分ける。",
+      "venue_number": "hero",
+      "files": [
+        "/assets/img/events/stuttgart-rooftops-real-20261206.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-480w.webp",
+        "/assets/img/events/stuttgart-rooftops-real-20261206-og.jpg"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-rooftops-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 296444,
+          "sha256": "7cbe4fd2b02a288e53e77e21926cfc3e97d7711c533bd0f968666314e356e907"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-rooftops-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 109296,
+          "sha256": "0da34422052ceeaf2f3f91ba9472fc6748cd2fbb0d436387a43b7c2f0dd26eac"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-rooftops-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 49110,
+          "sha256": "afd5cd1773898d25691ef27d2e241d670bfab4fbf91c2cf346ce035ad0110c0e"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-rooftops-real-20261206-og.jpg",
+          "width": 1200,
+          "height": 630,
+          "bytes": 281516,
+          "sha256": "be5e74a695c1baf499d89a3fe1eba88f91beb2eae807e2bc4a6e1ed4e01331ae",
+          "crop_note": "OGのみ1200×630へ浅い上下トリミング。屋根飾りと屋台の広がりを保持。"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": "352030a436565f01e6d93ef2dd7a291cd3e21e7c4f3c1f274637e825b1ae8916",
+      "selection_note": "Marktplatzの市庁舎を背景に、人形や光るトナカイが載る屋台の屋根と買い物客。本文会場写真の全景と構図を分ける。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06"
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "original_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2022/221214_TN_Weihnachtsmarkt135.JPG",
+      "downloaded_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2022/221214_TN_Weihnachtsmarkt135.JPG",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "original_dimensions": [
+        2000,
+        1333
+      ],
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "captured_at": null,
+      "capture_year": null,
+      "published_at": null,
+      "capture_date_evidence": "ダウンロードしたJPEGにEXIF DateTimeOriginal／撮影日を示すIPTC・XMPなし。ファイル名の数値と親ディレクトリの年は撮影年の証拠に使用しない。",
+      "source_event_year": null,
+      "rights_basis": "公式プレスページのPressebilder節で、この個別画像へのダウンロードリンクを掲載。編集目的の無償利用を明記し、転載時はin.Stuttgart / Thomas Niedermüllerの表示を指定。一般広告等への転用は別許諾。CCライセンスとは扱わない。",
+      "required_credit": "in.Stuttgart / Thomas Niedermüller",
+      "notification_requirement": "献本・通知を利用条件とする記述は確認されなかった。",
+      "gallery_label": "Marktplatz",
+      "seasonal_photo": true,
+      "location_evidence": "公式の個別画像ラベルはMarktplatz。広場の屋台・屋根飾り・大きなツリーを広く写した俯瞰写真。",
+      "venue_number": "1",
+      "files": [
+        "/assets/img/events/stuttgart-marktplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-marktplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-marktplatz-real-20261206-480w.webp"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-marktplatz-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 449798,
+          "sha256": "c4da4fad481a18e92a0003cc0969b99f680b0757d7b436871bdcec2f16538085"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-marktplatz-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 155166,
+          "sha256": "ddface5711208bc5bc5a4d93e262b1c5b839ed61d23edb6b1ffd122691c2170f"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-marktplatz-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 66970,
+          "sha256": "5f9824d47a6299590ccb74a453072a0226a2fcf06d1672ebc102612d32ace0e0"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": "b75d0d1b1ef7af398f9d0406a6afb43505d4a20b439e4fe87e74041336e2977c",
+      "selection_note": "公式の個別画像ラベルはMarktplatz。広場の屋台・屋根飾り・大きなツリーを広く写した俯瞰写真。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06"
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "original_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2022/221214_TN_Weihnachtsmarkt143.JPG",
+      "downloaded_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2022/221214_TN_Weihnachtsmarkt143.JPG",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "original_dimensions": [
+        2000,
+        1333
+      ],
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "captured_at": null,
+      "capture_year": null,
+      "published_at": null,
+      "capture_date_evidence": "ダウンロードしたJPEGにEXIF DateTimeOriginal／撮影日を示すIPTC・XMPなし。ファイル名の数値と親ディレクトリの年は撮影年の証拠に使用しない。",
+      "source_event_year": null,
+      "rights_basis": "公式プレスページのPressebilder節で、この個別画像へのダウンロードリンクを掲載。編集目的の無償利用を明記し、転載時はin.Stuttgart / Thomas Niedermüllerの表示を指定。一般広告等への転用は別許諾。CCライセンスとは扱わない。",
+      "required_credit": "in.Stuttgart / Thomas Niedermüller",
+      "notification_requirement": "献本・通知を利用条件とする記述は確認されなかった。",
+      "gallery_label": "Schillerplatz",
+      "seasonal_photo": true,
+      "location_evidence": "公式の個別画像ラベルはSchillerplatz。奥のStiftskircheと手前の屋根飾り、買い物客を一緒に写す。雪は過去の撮影条件であり当年の予報ではない。",
+      "venue_number": "2",
+      "files": [
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-schillerplatz-real-20261206-480w.webp"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-schillerplatz-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 375438,
+          "sha256": "4a9bf08f81246fce12f439715ae4e4c210812996c37d5c0f12018fbbdb9ae66c"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-schillerplatz-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 137006,
+          "sha256": "5e9f8b3b8fdae40867d83c30808b2767f2cb08c8255a2fea230dbe68b3ee5045"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-schillerplatz-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 63044,
+          "sha256": "f98d34ec7d8c9cf3d68934bf0493e44c430bf1bf57869535f62e3ce753c3a9c4"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": "ebccf74d21a6287d3419da8ac8ec1e44a3d1ceb79b06654e68bd0d4596b7dac4",
+      "selection_note": "公式の個別画像ラベルはSchillerplatz。奥のStiftskircheと手前の屋根飾り、買い物客を一緒に写す。雪は過去の撮影条件であり当年の予報ではない。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06"
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "original_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2025/251219_TN_Weihnachtsmarkt006.JPG",
+      "downloaded_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2025/251219_TN_Weihnachtsmarkt006.JPG",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "original_dimensions": [
+        2000,
+        1333
+      ],
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "captured_at": null,
+      "capture_year": null,
+      "published_at": null,
+      "capture_date_evidence": "ダウンロードしたJPEGにEXIF DateTimeOriginal／撮影日を示すIPTC・XMPなし。ファイル名の数値と親ディレクトリの年は撮影年の証拠に使用しない。",
+      "source_event_year": null,
+      "rights_basis": "公式プレスページのPressebilder節で、この個別画像へのダウンロードリンクを掲載。編集目的の無償利用を明記し、転載時はin.Stuttgart / Thomas Niedermüllerの表示を指定。一般広告等への転用は別許諾。CCライセンスとは扱わない。",
+      "required_credit": "in.Stuttgart / Thomas Niedermüller",
+      "notification_requirement": "献本・通知を利用条件とする記述は確認されなかった。",
+      "gallery_label": "Vogelperspektive auf den Schlossplatz",
+      "seasonal_photo": true,
+      "location_evidence": "公式の個別画像ラベルはVogelperspektive auf den Schlossplatz。Königsbau、クリスマスピラミッド、子どもの乗り物を含む広場の俯瞰。",
+      "venue_number": "3",
+      "files": [
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-schlossplatz-real-20261206-480w.webp"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-schlossplatz-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 382824,
+          "sha256": "703564affdff2bde095b5362a67f282f3aac8d1efc521555e7a1f27c4da65542"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-schlossplatz-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 124078,
+          "sha256": "030944a2a9ae7062255c873e1db36e34ef666cd0af29483c5ec84abd66432013"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-schlossplatz-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 52692,
+          "sha256": "d8e39ca9ec1ff5933c96d0374ff3a67bae81cfbaa6a3daaac27c3ff5707f3486"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": "271a97519cbb4a7644cfec04bfc584de8975cbe2da29f26ec16dd57b2d1bea2d",
+      "selection_note": "公式の個別画像ラベルはVogelperspektive auf den Schlossplatz。Königsbau、クリスマスピラミッド、子どもの乗り物を含む広場の俯瞰。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06"
+    },
+    {
+      "source_name": "Wikimedia Commons — Flohmarkt Karlsplatz Stuttgart 2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flohmarkt_Karlsplatz_Stuttgart_2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Flohmarkt_Karlsplatz_Stuttgart_2.jpg",
+      "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Flohmarkt_Karlsplatz_Stuttgart_2.jpg/1280px-Flohmarkt_Karlsplatz_Stuttgart_2.jpg",
+      "author": "Jedesto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "original_dimensions": [
+        3252,
+        2610
+      ],
+      "source_dimensions": [
+        1280,
+        1027
+      ],
+      "captured_at": "2019-06-29",
+      "capture_year": 2019,
+      "capture_date_evidence": "作者のCommons原典のDateが29 June 2019 (according to Exif data)。EXIF DateTimeOriginalは15:21, 29 June 2019。Commons公開履歴は29 June 2019 14:30 UTC。ダウンロードした1280px派生画像はそれ以上に拡大しない。",
+      "published_at": "2019-06-29",
+      "source_event_year": null,
+      "rights_basis": "作者自身がCommons個別ファイルページでCC BY-SA 3.0を明記。作品名・作者・出典・ライセンスリンクと加工内容を表示し、派生版も同ライセンス。",
+      "location_evidence": "Commons個別説明: Flohmarkt auf dem Karlsplatz Stuttgart。撮影点48.776651,9.181544。目視で木立の下に骨董品・食器等の通常市を確認。",
+      "required_display_note": "通常の蚤の市の様子（2019年6月）。クリスマス期は骨董・工芸品の小屋が並びます。",
+      "seasonal_photo": false,
+      "venue_number": "4",
+      "files": [
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206.webp",
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-karlsplatz-real-20261206-480w.webp"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-karlsplatz-real-20261206.webp",
+          "width": 1280,
+          "height": 1027,
+          "bytes": 707406,
+          "sha256": "f6c69cd7f55a74b83b26abcd3371eec8df462d78abde18b8e331218e84188675"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-karlsplatz-real-20261206-768w.webp",
+          "width": 768,
+          "height": 616,
+          "bytes": 249636,
+          "sha256": "0a55179f51eaa15b8340e900bd3ed02be6570b28e148878ec4c107579e87e253"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-karlsplatz-real-20261206-480w.webp",
+          "width": 480,
+          "height": 385,
+          "bytes": 95352,
+          "sha256": "7af749991a3860e08ac10af1a3916db3fb4d79b883b43b49cfc99d648155aba0"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": "bc31821a099f75efe390adc6404ab4228d6ba5fce3c469b5af75c96853e83207",
+      "selection_note": "カール広場の通常の蚤の市を写した実写真。2019年6月撮影でありクリスマスマーケットの写真とは明確に区別する。夏の木陰・露店・骨董品の雰囲気は伝わるが冬の小屋配置は示さない。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06"
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "original_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2022/221214_TN_Weihnachtsmarkt047.JPG",
+      "downloaded_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2022/221214_TN_Weihnachtsmarkt047.JPG",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "original_dimensions": [
+        2000,
+        1333
+      ],
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "captured_at": null,
+      "capture_year": null,
+      "published_at": null,
+      "capture_date_evidence": "ダウンロードしたJPEGにEXIF DateTimeOriginal／撮影日を示すIPTC・XMPなし。ファイル名の数値と親ディレクトリの年は撮影年の証拠に使用しない。",
+      "source_event_year": null,
+      "rights_basis": "公式プレスページのPressebilder節で、この個別画像へのダウンロードリンクを掲載。編集目的の無償利用を明記し、転載時はin.Stuttgart / Thomas Niedermüllerの表示を指定。一般広告等への転用は別許諾。CCライセンスとは扱わない。",
+      "required_credit": "in.Stuttgart / Thomas Niedermüller",
+      "notification_requirement": "献本・通知を利用条件とする記述は確認されなかった。",
+      "gallery_label": "Kindermärchenland",
+      "seasonal_photo": true,
+      "location_evidence": "公式ラベルKindermärchenland。SchlossplatzのKönigsbauを背にした小型蒸気機関車と乗り場を写す。過去の雪景色。",
+      "venue_number": "experience-children",
+      "files": [
+        "/assets/img/events/stuttgart-childrens-train-real-20261206.webp",
+        "/assets/img/events/stuttgart-childrens-train-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-childrens-train-real-20261206-480w.webp"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-childrens-train-real-20261206.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 230158,
+          "sha256": "a410e70b07694f0c15d2f858692d5b3ea085f9b3772b0fe26e7ce5059c52eec6"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-childrens-train-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 70916,
+          "sha256": "f9a2ec14b6422326921e96fd55fcea3956b7342eee405f3bf350845495306169"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-childrens-train-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 32632,
+          "sha256": "97d68ff0b97622efe4c6cb5b05611bc825d7c5eea2d715abc72525d5dfbaf034"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": "0ac76ac024c26822dc592b836e074be115fa0dcbfe1439f74b139757125a4311",
+      "selection_note": "公式ラベルKindermärchenland。SchlossplatzのKönigsbauを背にした小型蒸気機関車と乗り場を写す。過去の雪景色。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06"
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "original_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/Webseite/2026/Eroeffnungsfeier/IMG_3743.jpeg",
+      "downloaded_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/Webseite/2026/Eroeffnungsfeier/IMG_3743.jpeg",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "original_dimensions": [
+        3000,
+        2250
+      ],
+      "source_dimensions": [
+        3000,
+        2250
+      ],
+      "captured_at": null,
+      "capture_year": 2026,
+      "published_at": null,
+      "capture_date_evidence": "ドイツ語公式プレスギャラリーが個別画像IMG_3743.jpegをEröffnung Altes Schloss 2026と明記。2026年開幕式の写真というイベント年のみ確認。EXIF日時はないため正確な撮影日時は断定しない。英語ギャラリーに残るOpening at the Old Castle 2025は別の画像URLであり混同しない。",
+      "source_event_year": 2026,
+      "rights_basis": "公式プレスページのPressebilder節で、この個別画像へのダウンロードリンクを掲載。編集目的の無償利用を明記し、転載時はin.Stuttgart / Thomas Niedermüllerの表示を指定。一般広告等への転用は別許諾。CCライセンスとは扱わない。",
+      "required_credit": "in.Stuttgart / Thomas Niedermüller",
+      "notification_requirement": "献本・通知を利用条件とする記述は確認されなかった。",
+      "gallery_label": "Eröffnung Altes Schloss 2026",
+      "seasonal_photo": true,
+      "location_evidence": "旧宮殿のルネサンス回廊、合唱と観客。ドイツ語の公式プレスギャラリーがこの画像をEröffnung Altes Schloss 2026と個別に表示する。終わった開幕式の記録として使う。",
+      "required_display_note": "旧宮殿の中庭で行われた2026年の開幕式。開幕式は終了済み。",
+      "venue_number": "experience-old-palace",
+      "files": [
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206.webp",
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206-480w.webp"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 368426,
+          "sha256": "3fbe21d723e4eb5daef8db6f9e37b0b9cf9692b908fc6bb410307e4082d2af3a"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 130972,
+          "sha256": "e4596fb1c9c630fb18b370ef99c4b11d8f4760f046b60840983e773fbc143262"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-old-palace-courtyard-real-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 58192,
+          "sha256": "2d32e05f5515ea0fd36ef8ee4052da5329daac0150360198570ea3e624b4fe1e"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": "244c597ba4f739bb4d9519756a44c9f703c96c710828679bd9b4fe0bbe19bb9f",
+      "selection_note": "旧宮殿のルネサンス回廊、合唱と観客。ドイツ語の公式プレスギャラリーがこの画像をEröffnung Altes Schloss 2026と個別に表示する。終わった開幕式の記録として使う。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06"
+    },
+    {
+      "source_name": "in.Stuttgart公式プレスギャラリー",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "original_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/schoenster_stand/2025/Platz_1_Kopp_Imbissstand.jpg",
+      "downloaded_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/schoenster_stand/2025/Platz_1_Kopp_Imbissstand.jpg",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "original_dimensions": [
+        2000,
+        1500
+      ],
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "captured_at": null,
+      "capture_year": 2025,
+      "published_at": null,
+      "capture_date_evidence": "公式プレスギャラリーの個別ラベルStandprämierung 2025および公式Schönster StandページのSchönste Stände 2025掲載画像と一致。2025年表彰時の屋台写真として確認。JPEGに撮影日時なし。",
+      "source_event_year": 2025,
+      "rights_basis": "公式プレスページのPressebilder節で、この個別画像へのダウンロードリンクを掲載。編集目的の無償利用を明記し、転載時はin.Stuttgart / Thomas Niedermüllerの表示を指定。一般広告等への転用は別許諾。CCライセンスとは扱わない。",
+      "required_credit": "in.Stuttgart / Thomas Niedermüller",
+      "notification_requirement": "献本・通知を利用条件とする記述は確認されなかった。",
+      "gallery_label": "Standprämierung 2025",
+      "seasonal_photo": true,
+      "location_evidence": "SporerstraßeのMarion Koppの屋台。公式のStandprämierung 2025の個別画像で、2025年表彰の実例として使い2026年の結果とは扱わない。木製の星・キノコ・シカ、モミの枝が見える。",
+      "supporting_source_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2025/Pinfos/2025_12_10_Pinfo_Weihnachtsmarkt_Standpraemierung.pdf",
+      "required_display_note": "2025年に最優秀となったMarion Koppの屋台の屋根飾り。2026年の受賞結果ではない。",
+      "venue_number": "feature-roof-decoration",
+      "files": [
+        "/assets/img/events/stuttgart-roof-award-real-20261206.webp",
+        "/assets/img/events/stuttgart-roof-award-real-20261206-768w.webp",
+        "/assets/img/events/stuttgart-roof-award-real-20261206-480w.webp"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-roof-award-real-20261206.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 416796,
+          "sha256": "78b5ed82b42254b39c8bdf9efeb718beba6bc628eccbc05eec65a9fc20366cef"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-roof-award-real-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 129838,
+          "sha256": "75a7befe0dcc38db01188ee85aace70f377b846f2b93866104d286f573263388"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-roof-award-real-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 55024,
+          "sha256": "341b627ca59942fc3d0dbca344f1863fbc8cd3d1561f51f79c4841e2f3bb90eb"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": "805e8904177bf6c3ade75d4aeca7bda36293d3023c5f28893a4c0fb07de60b2a",
+      "selection_note": "SporerstraßeのMarion Koppの屋台。公式のStandprämierung 2025の個別画像で、2025年表彰の実例として使い2026年の結果とは扱わない。木製の星・キノコ・シカ、モミの枝が見える。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06"
+    },
+    {
+      "source_name": "Wikimedia Commons — Weihnachtsmarkt Stuttgart - Flickr - HeinzDS",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_-_Flickr_-_HeinzDS.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Weihnachtsmarkt_Stuttgart_-_Flickr_-_HeinzDS.jpg",
+      "author": "Heinz Bunse",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "既存の横長トリミング・縮小・WebP変換画像を再利用。今回の改修では画像ファイルを変更しない。改変版をCC BY-SA 2.0で掲載。",
+      "original_dimensions": [
+        7685,
+        5121
+      ],
+      "source_dimensions": [
+        7685,
+        5121
+      ],
+      "captured_at": "2023-12-15 18:50",
+      "capture_year": 2023,
+      "capture_date_evidence": "Commons個別ページDate/Taken on 15 December 2023 18:50およびEXIF DateTimeOriginal/Data generation欄と一致。Flickr公開は2024年1月1日、Commonsアップロード/ライセンスレビューは2024年1月11日。",
+      "published_at": "2024-01-01",
+      "commons_uploaded_at": "2024-01-11",
+      "source_event_year": 2023,
+      "rights_basis": "Flickr作者Heinz Bunseの写真。Commonsの個別ファイルはCC BY-SA 2.0で、FlickreviewRが2024-01-11に元Flickrの許諾を照合済み。作者・作品名・出典・ライセンスリンク・既存加工内容を表示し、派生版は同ライセンス。",
+      "required_credit": "Heinz Bunse / CC BY-SA 2.0",
+      "location_evidence": "撮影点48.778923,9.178841。実装済み画像を目視し、Schlossplatzの東屋からJubiläumssäule越しにNeues Schlossと大観覧車を望む構図と一致。",
+      "required_display_note": "2023年12月15日撮影。2026年の会場の記録写真とは扱わない。",
+      "seasonal_photo": true,
+      "venue_number": "experience-ferris-wheel",
+      "files": [
+        "/assets/img/events/stuttgart-christmas-market-2026-guide.webp",
+        "/assets/img/events/stuttgart-christmas-market-2026-guide-768w.webp",
+        "/assets/img/events/stuttgart-christmas-market-2026-guide-480w.webp"
+      ],
+      "output_metadata": [
+        {
+          "file": "/assets/img/events/stuttgart-christmas-market-2026-guide.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 84262,
+          "sha256": "25ece0509dd32569c29156179168ee730c3c7124fabcf6c8a58407824e555fb9"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-christmas-market-2026-guide-768w.webp",
+          "width": 768,
+          "height": 432,
+          "bytes": 40934,
+          "sha256": "c6e135f66af6c88f2e09f776d9a045adc3aa2d8a51f2d39a611affdc457b00eb"
+        },
+        {
+          "file": "/assets/img/events/stuttgart-christmas-market-2026-guide-480w.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 18738,
+          "sha256": "0cf4f26a8888d5662c53bcbfd430240a0eb342b2150c5a780dae51f48a22a946"
+        }
+      ],
+      "rights_verified": "2026-12-06",
+      "source_sha256": null,
+      "source_fetch_note": "原画の撮影日時・作者・ライセンスはCommons原典で再確認。今回の原寸JPEG再取得はHTTP 429だったため追加取得せず、既存画像の再利用と派生ファイルのSHA-256記録に限定。",
+      "selection_note": "既存の実写真を新宮殿前の大観覧車の体験紹介で再利用。東屋越しのJubiläumssäule・新宮殿・観覧車が本文captionと一致することを目視確認。既存ファイルと派生サイズは変更しない。",
+      "visually_inspected": true,
+      "visual_inspection_date": "2026-12-06",
+      "reused_existing_asset": true
+    }
+  ],
+  "unselected_research": [
+    {
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/antik-und-kunsthandwerkermarkt",
+      "decision": "冬の骨董・工芸市の写真が7枚あるがPressebilderに掲載された採用可能画像ではなく個別の再利用条件を確認できなかったため転載しない。"
+    },
+    {
+      "source_url": "https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt",
+      "decision": "運営者の現行市場写真を確認。サイトImpressumでは転載には書面許可が必要。無許可で使用しない。"
+    },
+    {
+      "source_url": "https://www.maerkte-stuttgart.de/impressum",
+      "decision": "Urheberrecht節の条件を確認。"
+    },
+    {
+      "source_url": "https://medien.stuttgart-tourist.de/categories",
+      "decision": "観光局の画像庫入口を調査したが公開本文検索でKarlsplatz冬の市の個別利用許諾写真を特定できなかった。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Karlsplatz_(Stuttgart)",
+      "decision": "位置が明確な通常市の写真は存在。2019年6月29日撮影・CC BY-SA 3.0のJedesto写真を選定。"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Christmas_market_in_Stuttgart",
+      "decision": "122件の記述とKarlsplatz/Stuttgart/Weihnachtsmarktを組み合わせた画像・ウェブ検索を照合したが、適合する利用可能な冬のKarlsplatz写真を特定できず。"
+    },
+    {
+      "source_url": "https://www.immer-auf-reisen.de/weihnachtszauber-stuttgart/",
+      "decision": "Karlsplatzとされる冬景色を検索候補で確認したが再利用ライセンスがなく不採用。"
+    },
+    {
+      "source_url": "https://www.stuttgarter-nachrichten.de/inhalt.weihnachtsmarkt-stuttgart-dem-antikzelt-wird-hinterher-getrauert.eef03a8d-1cba-4aaa-9e2d-203294238118.html",
+      "decision": "過去年の骨董小屋写真は新聞社写真で、当記事への転載許諾を確認できないため不採用。"
+    },
+    {
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/fuer-kinder/kinder-maerchenland",
+      "decision": "子どもの体験には公式プレスギャラリーで再利用許諾済みの蒸気機関車写真を採用。工作写真への許諾を推定しない。"
+    }
+  ],
+  "existing_image_recheck": {
+    "file": "/assets/img/events/stuttgart-christmas-market-2026-guide.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_-_Flickr_-_HeinzDS.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Weihnachtsmarkt_Stuttgart_-_Flickr_-_HeinzDS.jpg",
+    "author": "Heinz Bunse",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "captured_at": "2023-12-15 18:50",
+    "published_at": "2024-01-01",
+    "commons_uploaded_at": "2024-01-11",
+    "capture_date_evidence": "Commons個別ページDate/Taken on 15 December 2023 18:50およびEXIF DateTimeOriginal/Data generation欄と一致。Flickr公開は2024年1月1日、Commonsアップロード/ライセンスレビューは2024年1月11日。",
+    "source_dimensions": [
+      7685,
+      5121
+    ],
+    "camera_coordinates": [
+      48.778923,
+      9.178841
+    ],
+    "decision": "既存の実写真を新宮殿前の大観覧車の体験紹介で再利用。東屋越しのJubiläumssäule・新宮殿・観覧車が本文captionと一致することを目視確認。既存ファイルと派生サイズは変更しない。"
+  },
+  "new_photo_count": 8,
+  "reused_existing_photo_count": 1,
+  "caption_audit": {
+    "checked_at": "2026-12-06",
+    "photos_checked": 9,
+    "required_corrections_reported": [
+      "④の画像に騎馬像は写っていないため、その言及をaltから除く。"
+    ],
+    "suggestions_reported": [
+      "Koppの屋根はモミの枝と木製の星が明瞭。これを具体的なaltにする。",
+      "旧宮殿のcaptionは公式ギャラリー掲載事情ではなく2026年開幕式の中庭として説明する。"
+    ],
+    "existing_ferris_wheel_caption": "東屋、新宮殿、大観覧車、2023年12月15日撮影という本文の説明は画像と原典に一致。",
+    "craft_photo": "子ども向け公式ページを再確認。掲載されている画像はKinder Märchenlandの写真で、独立したレープクーヘン飾り付けの転載可能写真を追加で特定できなかった。無許可の写真追加は行わない。"
+  }
+}

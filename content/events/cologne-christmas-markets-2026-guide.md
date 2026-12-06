@@ -3,7 +3,7 @@ slug: "cologne-christmas-markets-2026-guide"
 id: "E021"
 content_type: "event"
 category: "季節行事"
-title: "ケルンのクリスマスマーケット2026完全ガイド"
+title: "ケルンのクリスマスマーケット完全ガイド"
 summary: "ケルンのクリスマスマーケット2026を地図①〜⑧の番号順に実写真で紹介。大聖堂前・旧市街・港・天使の市場など8会場とHEAVENUEの営業時間、アクセス、モデルコース、予算、年末年始の開催情報を比較。"
 official_sources:
   - title: "大聖堂前：主催者公式案内"
@@ -37,7 +37,7 @@ city: "ケルン"
 location: "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか"
 event_date: "2026-11-13〜2027-01-10"
 next_review: "2026-12-23"
-tags: ["クリスマスマーケット", "ケルン", "2026年11月", "2026年12月", "アドベント", "冬"]
+tags: ["クリスマスマーケット", "ケルン", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
@@ -52,7 +52,7 @@ image_caption: "ケルン大聖堂前のクリスマスマーケット。"
 image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ---
 
-# ケルンのクリスマスマーケット2026完全ガイド
+# ケルンのクリスマスマーケット完全ガイド
 
 2026年のケルンでは11月13日〜12月23日を中心に、各所でクリスマスマーケットが開催されます。大聖堂前は11月16日開幕。初めてなら中央駅から大聖堂前、旧市街、天使の市場への徒歩ルートがおすすめです。クリスマス後も港は2027年1月3日、ホイマルクトは1月10日まで楽しめます（12月24・25日は休業）。
 
@@ -90,13 +90,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。
 
-![ケルンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/cologne-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
-
-図中の1〜8は主要8会場で、下表・本文の①〜⑧と対応しています。HEAVENUEは「地図外」の追加スポットとして案内しています。
-
-ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
-
-会場の位置・2026年の区分は[公式会場案内](https://www.koelnerweihnachtsmarkt.com/de/)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
+![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ（会場の位置は概略で、縮尺・道路・建物は実際と異なります）。図は8会場を表示し、HEAVENUE（Friesenplatz）は図に含まれていません。全9会場の正確な経路は下表の地図リンクをご利用ください。")
 
 | 行き先 | 最寄り駅・地図 | 中央駅からの目安 |
 | --- | --- | --- |
@@ -116,7 +110,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ### ① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景 [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln)
 
-![大聖堂のゴシック建築を背景に輝くクリスマスツリーと市場の入口](/assets/images/events/cologne-dom-real-20261205.webp "① ケルン大聖堂前（ロンカリ広場）。星の飾りとツリーの向こうに、大聖堂の繊細な外観が迫ります。")
+![大聖堂のゴシック建築を背景に輝くクリスマスツリーと市場の入口](/assets/images/events/cologne-dom-real-20261205.webp "① ケルン大聖堂前（ロンカリ広場）。星の飾りとツリーの向こうに、大聖堂の繊細な外観が迫ります（2023年撮影）。")
 
 **初めて・写真・観光｜滞在目安：60〜90分**
 
@@ -126,7 +120,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ### ② アルター・マルクト（Alter Markt）：小人の物語と手仕事 [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln)
 
-![青くライトアップされた木々とハインツェルの冬物語の華やかな入口](/assets/images/events/cologne-alter-markt-real-20261205.webp "② アルター・マルクトの「ハインツェルの冬物語」。小人の飾りや木造の屋台が、昔話のような雰囲気をつくります。")
+![青くライトアップされた木々とハインツェルの冬物語の華やかな入口](/assets/images/events/cologne-alter-markt-real-20261205.webp "② アルター・マルクトの「ハインツェルの冬物語」。小人の飾りや木造の屋台が、昔話のような雰囲気をつくります（2023年撮影）。")
 
 **初めて・家族・工芸品｜滞在目安：45〜60分**
 
@@ -138,7 +132,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ### ③ ホイマルクト（Heumarkt）：屋外スケートと冬のにぎわい [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln)
 
-![ケルン旧市街の屋台の間を巡るホイマルクトのスケートリンク](/assets/images/events/cologne-heumarkt-real-20261205.webp "③ ホイマルクトの屋外スケートリンク。木造の屋台と旧市街の建物に囲まれて滑る景色が、この会場の魅力です。")
+![ケルン旧市街の屋台の間を巡るホイマルクトのスケートリンク](/assets/images/events/cologne-heumarkt-real-20261205.webp "③ ホイマルクトの屋外スケートリンク。木造の屋台と旧市街の建物に囲まれて滑る景色が、この会場の魅力です（2023年撮影）。")
 
 **家族・スケート・年末年始｜滞在目安：45〜90分**
 
@@ -170,7 +164,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ### ⑥ ニコラウス村（Nikolausdorf）：ルドルフ広場（Rudolfplatz）の小さな村 [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln)
 
-![ニコラウス村の入口と光に包まれた木組み風の屋台](/assets/images/events/cologne-nikolausdorf-real-20261205.webp "⑥ ニコラウス村（ルドルフ広場）。木組み風の屋台と、色鮮やかな入口の飾りが迎えてくれます。")
+![ニコラウス村の入口と光に包まれた木組み風の屋台](/assets/images/events/cologne-nikolausdorf-real-20261205.webp "⑥ ニコラウス村（ルドルフ広場）。木組み風の屋台と、色鮮やかな入口の飾りが迎えてくれます（2023年撮影）。")
 
 **子連れ・家族写真｜滞在目安：45〜75分**
 
@@ -240,8 +234,6 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 1日ですべて巡る必要はありません。各広場で飲食や買い物をするなら、3〜4会場が無理のない目安です。StadtgartenとHEAVENUEは午後のプランに。
 
 ## 食べ物・飲み物・お土産と予算
-
-料理イラスト：AI生成。
 
 | イラスト | ドイツ語名 | 日本語名 | ひとこと |
 | --- | --- | --- | --- |

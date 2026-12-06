@@ -1,4 +1,4 @@
-/** Validate published map artifacts against audited venues; no rendering dependency. */
+/** Validate article map selections and stored geographic artifacts; no rendering dependency. */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -72,6 +72,37 @@ function rasterDimensions(bytes, name) {
     offset = start + size + size % 2;
   }
   throw new Error(`${name}: raster dimensions not found`);
+}
+
+function checkArticleMap(city, markdown) {
+  const cid = city.id ?? city.city;
+  const display = city.article_display_image;
+  if (!display) {
+    check(markdown.includes(urlPath(cid, 'ja')) && markdown.includes('OpenStreetMap contributors') && markdown.includes('https://www.openstreetmap.org/copyright'), `${cid}: article lacks map attribution or the selected coordinate map`);
+    return;
+  }
+
+  // Cologne explicitly restores its previously approved illustration. This
+  // changes only the article selection; all geographic assets are checked below.
+  try {
+    assert.equal(cid, 'cologne', 'Only Cologne selects the restored illustration');
+    assert.equal(display.kind, 'illustration', `${cid}: unexpected article display kind`);
+    assert.equal(display.path, '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp', `${cid}: article must select the approved 3D illustration`);
+    const bytes = fs.readFileSync(path.join(root, display.path));
+    const dimensions = rasterDimensions(bytes, display.path);
+    assert.deepEqual(dimensions, { width: display.width, height: display.height }, `${cid}: selected illustration dimensions differ from its metadata`);
+    assert.deepEqual(dimensions, { width: 1440, height: 960 }, `${cid}: approved illustration dimensions changed`);
+    assert.equal(bytes.length, display.bytes, `${cid}: selected illustration size differs from its metadata`);
+    check(bytes.length <= 750000 && dimensions.width <= 1440, `${cid}: selected illustration exceeds 750 KB / 1440 px`);
+    assert.match(display.sha256, /^[0-9a-f]{64}$/, `${cid}: missing selected illustration hash`);
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), display.sha256, `${cid}: selected illustration differs from the approved asset`);
+    const images = [...markdown.matchAll(/^!\[[^\]\n]*\]\((\S+?)(?:\s+"([^"\n]*)")?\)\s*$/gm)];
+    const selected = images.filter(match => match[1] === display.path);
+    assert.equal(selected.length, 1, `${cid}: selected illustration must appear exactly once in the article`);
+    const caption = selected[0][2] ?? '';
+    check(caption.includes('AI生成の鳥瞰イラストマップ') && caption.includes('会場の位置は概略') && caption.includes('縮尺・道路・建物は実際と異なります'), `${cid}: illustration caption must disclose its approximate geography`);
+    check(caption.includes('図は8会場を表示') && caption.includes('HEAVENUE（Friesenplatz）は図に含まれていません') && caption.includes('正確な経路は下表の地図リンク'), `${cid}: illustration caption must explain venue coverage and accurate directions`);
+  } catch (error) { errors.push(`${cid}: ${error.message}`); }
 }
 
 // Recover latitude/longitude from the saved pixel centers independently of the
@@ -195,6 +226,7 @@ check(Array.isArray(document.coordinate_audit_summary.pending_ids) && document.c
 check(/OpenStreetMap contributors/.test(document.license.geographic_database) && document.license.geographic_license_url === 'https://www.openstreetmap.org/copyright', 'Geographic attribution/license is missing');
 rejectPending(document);
 assert.deepEqual(Object.keys(localizations).sort(), cities.map(city => urlPath(city.id, 'ja')).sort(), 'English localization catalogue must cover each city exactly once');
+assert.deepEqual(cities.filter(city => city.article_display_image).map(city => city.id).sort(), ['cologne'], 'The approved Cologne illustration selection must remain explicit');
 
 let verifiedMaps = 0, checkedPins = 0, largestAsset = 0;
 for (const city of cities) {
@@ -214,7 +246,7 @@ for (const city of cities) {
   if(cid==='duesseldorf')assert.deepEqual((city.supplemental_places??[]).map(p=>p.id).sort(),['duesseldorf-girardetbruecke','duesseldorf-koe-on-ice','duesseldorf-wheel-of-vision'],'Düsseldorf must retain the approved supplementary attractions');
   for(const place of city.supplemental_places??[])checkAnchor(place,`${cid} supplemental ${place.id}`,{named:true,event:true});
   const markdown = fs.readFileSync(path.join(root, city.article_path), 'utf8');
-  check(markdown.includes(urlPath(cid, 'ja')) && markdown.includes('OpenStreetMap contributors') && markdown.includes('https://www.openstreetmap.org/copyright'), `${cid}: article lacks map attribution or the new map`);
+  checkArticleMap(city, markdown);
   check(localizations[urlPath(cid, 'ja')] === urlPath(cid, 'en'), `${cid}: incorrect English raster destination`);
   try {
     const geometry = JSON.parse(gunzipSync(fs.readFileSync(path.join(root, `${dataDir}/geometry/${cid}.osm.json.gz`))).toString('utf8'));
@@ -287,5 +319,5 @@ if (errors.length) {
   console.error(`Christmas map contract failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exitCode = 1;
 } else {
-  console.log(`Christmas map contract passed: ${verifiedMaps} localized rasters, ${checkedPins} recorded marker placements, rendering drift from audited coordinates <= 0.1 m; no label overlap/clipping; largest asset ${largestAsset} bytes.`);
+  console.log(`Christmas map contract passed: ${verifiedMaps} stored localized coordinate rasters, 1 selected article illustration, ${checkedPins} recorded marker placements, rendering drift from audited coordinates <= 0.1 m; no label overlap/clipping; largest coordinate asset ${largestAsset} bytes.`);
 }

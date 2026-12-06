@@ -8366,21 +8366,20 @@
   },
   {
     "id": "E039",
-    "title": "ノイスのクリスマスマーケット2026｜12月の営業時間・週末開催と5会場比較",
+    "title": "ノイスのクリスマスマーケット完全ガイド",
     "slug": "neuss-christmas-markets-2026-guide",
     "category": "季節行事",
-    "summary": "ノイスのクリスマスマーケット2026を5会場の地図と公式日程で比較。12月6日までの北部ニコラウス市、競馬場の週末開催、1月6日まで続くアム・コンヴェントの営業時間を案内。11月29日のフライトホーフは終了しています。",
+    "summary": "2026年12月更新。ノイスのクリスマスマーケット5会場を番号地図・写真とAIイラストで詳しく紹介。①②の中心街、終了済み③④、週末限定⑤の営業時間、料理、家族向け体験、モデルコース、写真撮影年を整理。",
     "url": "/germany/ja/events/neuss-christmas-markets-2026-guide/",
     "markdown_path": "/content/events/neuss-christmas-markets-2026-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-11-23",
-    "updated_at": "2026-12-05",
-    "last_verified": "2026-12-05",
+    "updated_at": "2026-12-06",
+    "last_verified": "2026-12-06",
     "tags": [
       "ノイス",
       "クリスマスマーケット",
-      "2026年11月",
       "2026年12月",
       "アドベント",
       "NRW"
@@ -8401,6 +8400,18 @@
         "url": "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026"
       },
       {
+        "title": "② ZIN：Advent am Konvent（2026）",
+        "url": "https://neuss-city.de/veranstaltung/advent-am-konvent/"
+      },
+      {
+        "title": "⑤ Wetthalle主催者：Rennbahn-Weihnacht 2026",
+        "url": "https://www.neussfeiert.de/rennbahn-weihnacht"
+      },
+      {
+        "title": "ノイス市：クィリヌス教会の建築史",
+        "url": "https://www.neuss.de/erleben/geschichte/neuss-historisch/quirinus-muenster"
+      },
+      {
         "title": "ノイス・マーケティング：イベントカレンダー",
         "url": "https://www.neuss-marketing.de/veranstaltungskalender/"
       },
@@ -8417,9 +8428,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（2026-11-23、ノイス市・ノイスマーケティング・ライン・ノイス郡の公式案内を照合）",
-      "last_reviewed_at": "2026-12-05",
-      "next_review_due": "2026-12-07"
+      "reviewed_by": "J-Connect編集部（2026-12-06、ノイス市・ZIN・Wetthalle・郡の2026年公式情報、写真4点の原典を照合）",
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2026-12-09"
     },
     "image": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",
     "image_url": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",

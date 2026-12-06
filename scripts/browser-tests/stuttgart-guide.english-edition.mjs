@@ -150,7 +150,9 @@ for (const edition of ['ja', 'en']) {
       await expect(cells).toHaveCount(4);
       await expect(cells.nth(0).locator('img')).toHaveAttribute('src', /\.webp$/);
       await expect(cells.nth(1).locator('[lang="de"]')).toHaveCount(1);
-      for (const cell of await cells.all()) await expect(cell).not.toBeEmpty();
+      // An illustration-only cell has no text by design; check its image separately.
+      await expect(cells.nth(0).locator('img')).toBeVisible();
+      for (const cell of (await cells.all()).slice(1)) await expect(cell).not.toBeEmpty();
       if (page.viewportSize().width <= 640) await expect(row).toHaveCSS('display', 'grid');
     }
     await expect(foodTable.locator('tbody')).not.toContainText(/€|\bEUR\b|ユーロ|\bAI\b/i);

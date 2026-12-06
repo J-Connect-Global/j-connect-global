@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "article_id": "E030",
+  "article_slug": "frankfurt-christmas-market-2026-guide",
+  "city": "frankfurt",
+  "generated_at": "2026-12-06",
+  "checked_at": "2026-12-06",
+  "generation_mode": "built-in image_gen.imagegen only; no CLI, API key, or paid fallback used",
+  "processing": {
+    "tool": "Pillow",
+    "operations": [
+      "aspect-ratio-preserving resize",
+      "WebP encoding"
+    ],
+    "crop": false,
+    "visual_retouching": false,
+    "webp_quality": 86,
+    "webp_method": 6,
+    "max_file_bytes": 750000
+  },
+  "style_references": [
+    {
+      "file": "/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp",
+      "role": "Existing table style inspected before generation: pale cream background, soft warm studio light, square food illustration."
+    },
+    {
+      "file": "/assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+      "role": "Existing table drink composition and lighting inspected before generation."
+    }
+  ],
+  "ai_food_illustrations": [
+    {
+      "key": "bethmaennchen",
+      "asset_type": "ai_generated_food_illustration",
+      "ai_generated": true,
+      "generation_tool": "OpenAI built-in image_gen.imagegen",
+      "generated_at": "2026-12-06",
+      "prompt": "Use case: product-mockup.\nAsset type: square photorealistic AI food illustration for J-Connect's Frankfurt Christmas-market guide, clearly disclosed in the article as AI-generated.\nPrimary request: Show exactly three authentic Frankfurt Bethmännchen pastries in a small loose triangular arrangement. Each pastry is a small rounded marzipan mound with a slightly pointed top, a flat baked base, softly irregular handmade texture, and light golden baked coloring. Each pastry has exactly THREE blanched almond HALVES, cut lengthwise, attached upright around its upper sides with their pointed ends upward. These are three ivory almond halves per pastry, not three whole almonds, not sliced flakes and not four almond pieces. The camera view is sufficiently elevated and the pastries arranged far enough apart that the three almond halves on the prominent front pastry can be counted and the characteristic three-part arrangement is legible on the other two. Preserve a natural round mound form, not a flat flower or a cookie disk.\nScene/backdrop: Seamless plain pale cream background and matching cream surface; the same restrained studio food-photography style as the existing J-Connect Cologne food reference table.\nComposition/framing: 1:1 square image. Center the three complete pastries, viewed from a slightly elevated three-quarter angle. The group occupies about 70 percent of the frame with comfortable margins, subtle contact shadows. No plate.\nLighting/mood: Soft warm studio light, clear realistic marzipan and almond textures, appetizing natural color.\nConstraints: No other foods, scattered nuts, props, packaging, text, labels, brands, logos, prices, people, hands, decorative frame, or watermark. No cream icing, no chocolate, no red colors. This is a new image; it is not a photograph of any actual market product.",
+      "source_file_name": "exec-d179ab21-dbfd-4f30-8e4e-817a77e49ca1.png",
+      "source_format": "png",
+      "intended_use": "食品の見た目を説明する参考イメージ。実際の会場・店舗・提供商品の写真ではない。",
+      "disclosure": "料理表の最下部に「料理イラスト：AI生成。」を1回表示。",
+      "external_photo_credit": false,
+      "modifications": "縦横比を保持した縮小・WebP変換のみ",
+      "shape_reference_url": "https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-bethmaennchen",
+      "shape_reference_image_url": "https://www.hessen-tourismus.de/media/de/pages/media/b52222551f-1706876673/still-bethma-nnchen-20-1-1600x950-crop-1-q90.webp",
+      "shape_reference_usage": "原典本文と実写真を観察して形状を確認。参照画像はサイトへ転載していない。",
+      "visual_review": "3個の小さな丸みを残す先端の尖ったマジパン菓子。各菓子に縦半割りのアーモンドが前・左・右の計3片見える。4片や丸粒・薄切り片ではない。黄金色、クリーム背景、文字なし。",
+      "files": [
+        "/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206.webp",
+        "/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206-480w.webp"
+      ],
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "2979cc71b372ca779e4e558a751004887e792ff5faf13dfa911fc5b6756be20a",
+      "outputs": [
+        {
+          "file": "/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 46116,
+          "sha256": "c72dac53c46fb7c7cb3b0cc68d99e3ad9e44d3227f1a294f06c40b35fb304b84"
+        },
+        {
+          "file": "/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 19868,
+          "sha256": "47b456e6ffa79279dd20d9bcd17a710f3f0c0a8a6e539fbe949a3bd1c2b4992f"
+        }
+      ]
+    },
+    {
+      "key": "heisser-apfelwein",
+      "asset_type": "ai_generated_food_illustration",
+      "ai_generated": true,
+      "generation_tool": "OpenAI built-in image_gen.imagegen",
+      "generated_at": "2026-12-06",
+      "prompt": "Use case: product-mockup.\nAsset type: square photorealistic AI drink illustration for J-Connect's Frankfurt Christmas-market guide, clearly disclosed in the article as AI-generated.\nPrimary request: Show one complete plain transparent heat-resistant glass mug with a simple clear handle containing hot Frankfurt Apfelwein, a warm apple wine of a translucent pale golden apple color. A delicate natural wisp of steam rises from the warm liquid. The liquid surface is calm and visible from a slightly elevated three-quarter camera view. Natural clear glass reflections and refractions, no printing or branding. Plain drink only, with no apple slice or spices added.\nScene/backdrop: Seamless plain pale cream background and matching cream surface; the same restrained studio food-photography style as the existing J-Connect Cologne food reference table.\nComposition/framing: 1:1 square image. One complete centered mug and its handle fully visible with comfortable empty margins, about 70 percent of the frame, delicate contact shadow.\nLighting/mood: Soft warm studio light, realistic clear glass, pale golden translucent beverage, restrained natural colors.\nConstraints: No ice, frost, condensation suggesting coldness, beer foam, bubbles, beer branding, red wine, orange opaque juice, bottles, other tableware, extra food, people, hands, labels, text, prices, logos, decorative frame, or watermark. This is a new image; it is not a photograph of a specific market product.",
+      "source_file_name": "exec-033df681-6012-4d6f-bfad-c790f5429a48.png",
+      "source_format": "png",
+      "intended_use": "飲み物の見た目を説明する参考イメージ。実際の会場・店舗・提供商品の写真ではない。",
+      "disclosure": "料理表の最下部に「料理イラスト：AI生成。」を1回表示。",
+      "external_photo_credit": false,
+      "modifications": "縦横比を保持した縮小・WebP変換のみ",
+      "verification_sources": [
+        "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
+        "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt"
+      ],
+      "visual_review": "無地の透明な耐熱グラスに淡い黄金色の温かいリンゴ酒。液面と穏やかな湯気が見える。氷、ビール泡、赤ワインの色、ラベルなし。クリーム背景と柔らかい光が既存食品画像に合う。",
+      "files": [
+        "/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206.webp",
+        "/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206-480w.webp"
+      ],
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "d9f46f5ca14e8b866c0c0e6034409cf6db4f033c0a330168b932904e6b821ac0",
+      "outputs": [
+        {
+          "file": "/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 23366,
+          "sha256": "5a5135fabf3c4af4b005d03971cb43415d276dc3ffa2ef88da193bc9c96d82e6"
+        },
+        {
+          "file": "/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 11346,
+          "sha256": "c5d78b5c512b977af3ca8057644bdcc5a15ee0c37aa6d2cd661a10465ecf199f"
+        }
+      ]
+    }
+  ]
+}

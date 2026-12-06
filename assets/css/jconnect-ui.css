@@ -2662,6 +2662,15 @@
     .article-hero-frame:has(> img[src$="/german-regional-cuisine-guide/regional-table.webp"]){aspect-ratio:2 / 1;}
   }
 
+  /* Retain the full original Munich market image rather than cropping its top and stalls. */
+  .article-hero-frame:has(> img[src$="/munich-christmas-market-hero-20261206.webp"]){
+    aspect-ratio:auto;
+  }
+  .article-hero-frame > img[src$="/munich-christmas-market-hero-20261206.webp"]{
+    min-height:0;
+    height:auto;
+  }
+
   .article-image-caption{
     margin:0;
     color:var(--article-muted, #4f5f70);

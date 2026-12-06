@@ -464,7 +464,7 @@ ${indent(renderArticleAiNotice(type, { compact: compactHeader }), 10)}
 ${indent(primaryHeroMedia, 8)}
 ${indent(renderArticleToc(toc), 8)}
 ${learnToolLinks ? `${indent(renderLearnToolLinks('start'), 8)}\n` : ''}${(() => { const cta = renderLetterToolCta(type, item); return cta ? `${indent(cta, 8)}\n` : ''; })()}        <div class="article-body">
-${indent(articleBodyHtml, 10)}
+${item.slug === 'christmas-market-phrases' ? articleBodyHtml.replace(/\n[ \t]+(?=<)/g, '\n') : indent(articleBodyHtml, 10)}
 ${learnToolLinks ? `${indent(renderLearnToolLinks('end'), 10)}\n` : ''}${indent(renderArticleBackLink(item, config), 10)}
 ${indent(renderExperienceInvite(type, item), 10)}
 ${indent(renderDisclaimer(item), 10)}

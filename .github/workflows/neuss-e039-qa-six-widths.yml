@@ -1,0 +1,34 @@
+name: Neuss E039 final six-width evidence
+on:
+  push:
+    branches:
+      - qa/neuss-e039-20261206-final-six-widths
+permissions:
+  contents: read
+jobs:
+  six-widths:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Checkout the exact Neuss candidate
+        uses: actions/checkout@v4
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Validate targeted Neuss JA/EN desktop-tablet-mobile
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/neuss-e039-six-width-results
+        run: npx playwright test --config=playwright.config.mjs scripts/browser-tests/neuss-map.english-edition.mjs scripts/browser-tests/neuss-rich-guide.english-edition.mjs --workers=3 --reporter=list
+      - name: Store six-width screenshot and failure evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: neuss-e039-six-widths
+          path: ${{ runner.temp }}/neuss-e039-six-width-results
+          if-no-files-found: warn
+          retention-days: 3

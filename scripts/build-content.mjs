@@ -28,7 +28,8 @@ const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
 const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
   'christmas-markets-duesseldorf',
-  'aachen-christmas-market-2026-guide'
+  'aachen-christmas-market-2026-guide',
+  'stuttgart-christmas-market-2026-guide'
 ]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['christmas-markets-duesseldorf', new Map([

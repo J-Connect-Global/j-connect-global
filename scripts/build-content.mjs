@@ -2279,7 +2279,7 @@ function updateLearnGermanHub(items) {
   const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
 
   const sceneItems = [
-    ['cafe-restaurant-phrases', '/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp', 'カフェで楽しむコーヒーとデザート', 'J-Connect編集部撮影', '注文から別会計まで'],
+    ['christmas-market-phrases', '/assets/img/events/gluehwein-christmas-market-guide.webp', 'オスナブリュックのクリスマスマーケットのグリューワイン（2015年撮影）', 'Wikimedia Commons / Basotxerri / CC BY-SA 4.0', '注文・カップ返却・お土産選び'],
     ['hospital-phrases', '/assets/images/living/german-clinic-reception-editorial-v1.webp', '病院の窓口で受付スタッフと話す患者のイメージ（AI生成）', '', '電話での予約・聞き返し'],
     ['workplace-conversation-phrases', '/assets/img/learn-german/b2-work-german-route.webp', 'デスクを囲んで同僚と打ち合わせをするイメージ（AI生成）', '', '依頼・質問・予定の確認']
   ];

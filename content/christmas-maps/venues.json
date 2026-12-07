@@ -946,7 +946,24 @@
       "name_en": "Neuss",
       "article_path": "content/events/neuss-christmas-markets-2026-guide.md",
       "article_path_en": "content/english/events/neuss-christmas-markets-2026-guide.json",
-      "article_url_en": "https://j-connect-global.com/germany/en/events/neuss-christmas-markets-2026-guide/"
+      "article_url_en": "https://j-connect-global.com/germany/en/events/neuss-christmas-markets-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/neuss-christmas-market-3d-winter-ja-20261207.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 618846,
+        "sha256": "2c751bc21f7ccb1e761bc2cf3f4428ff110bc7ef08b6062ae80cd3dfe06ac20c",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/neuss-christmas-market-3d-winter-en-20261207.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 616566,
+            "sha256": "2012f1728f03feaddc50f5ad1c2284c7d814098a2404a9e112f09616fa5143dd"
+          }
+        }
+      }
     },
     {
       "city": "frankfurt",

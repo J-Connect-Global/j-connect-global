@@ -4,9 +4,9 @@ import { parse } from 'parse5';
 import { expect, test } from '@playwright/test';
 
 const ratios = {'16:9': 16 / 9, '3:2': 3 / 2, '4:3': 4 / 3};
-const fullSource = /(?:\.svg$|-infographic\.|-diagram\.|-route-overview\.|-map\.|-map-|-3d-winter-|\/uae-editorial-024\.webp$|\/munich-christmas-market-hero-20261206\.webp$|\/dresden-christmas-markets-real-20261206\.webp$|\/german-regional-cuisine-guide\/regional-table\.webp$)/i;
+const fullSource = /(?:\.svg$|-infographic\.|-diagram\.|-route-overview\.|-map\.|-map-|-3d-winter-|\/uae-editorial-024\.webp$|\/frankfurt-book-fair-2026-guide\.webp$|\/munich-christmas-market-hero-20261206\.webp$|\/dresden-christmas-markets-real-20261206\.webp$|\/german-regional-cuisine-guide\/regional-table\.webp$)/i;
 const fourThree = /\/(?:armenia-editorial-038|jordan-editorial-054|kenya-editorial-006|zambia-editorial-004|zimbabwe-editorial-023|georgia-travel-guide)\.webp$/;
-const sixteenNine = /\/(?:lesotho-editorial-001|aachen-christmas-market-real-20261206)\.webp$/;
+const sixteenNine = /\/(?:lesotho-editorial-001|aachen-christmas-market-real-20261206|cologne-flea-market|duesseldorf-oktoberfest-2026-guide|cologne-east-asian-art-museum-2026|art-cologne-2026-guide|cologne-museumsnacht-2026-guide|essen-motor-show-2026-guide|boot-duesseldorf-2027-guide|duesseldorf-carnival-2026-27-guide)\.webp$/;
 const attribute = (node, name) => node.attrs?.find(attr => attr.name === name)?.value;
 const hasClass = (node, name) => (attribute(node, 'class') || '').split(/\s+/).includes(name);
 const walk = node => [node, ...(node.childNodes || []).flatMap(walk)];
@@ -68,6 +68,9 @@ const examples = [
   ['living/anmeldung-guide', '16:9'],
   ['learn-german/appointment-phrase', '16:9'],
   ['living/uae-travel-guide', 'original'],
+  ['events/frankfurt-book-fair-2026-guide', 'original'],
+  ['events/essen-motor-show-2026-guide', '16:9'],
+  ['events/duesseldorf-oktoberfest-2026-guide', '16:9'],
   ['living/jordan-travel-guide', '4:3'],
   ['living/morocco-travel-guide', '3:2', '50% 100%'],
   ['living/lesotho-travel-guide', '16:9'],

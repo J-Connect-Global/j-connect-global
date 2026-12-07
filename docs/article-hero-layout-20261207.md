@@ -25,11 +25,14 @@ Omit the aspect field to use the category default. Invalid ratios fail the build
 
 | Photo | Policy | Reason |
 | --- | --- | --- |
-| UAE Burj Khalifa | original, max 560px desktop frame | Tower's top and lower facade require a portrait view; avoid a tall full-width desktop hero |
+| UAE Burj Khalifa, Frankfurt Book Fair | original, max 560px desktop frame | Keep vertical landmarks and the complete venue composition; avoid a full-width portrait |
 | Jordan, Armenia, Kenya | 4:3 | Preserve rock-carved facade, dome/finial, animal legs; existing Kenya source already clips the animal at the edge |
 | Zambia, Zimbabwe | 4:3 | Preserve cliff and waterfall / rainbow |
 | Georgia | 4:3 | Keep mountain summit and towers |
 | Lesotho, Aachen market | 16:9 | Keep the cone roof and paired entrance figures at the edges |
+| Cologne flea market, Düsseldorf Oktoberfest and carnival | 16:9 | Keep the subjects at the left and right edges |
+| Cologne East Asian art museum, Art Cologne, Museumsnacht | 16:9 | Keep displayed artworks and visitors in the same frame |
+| Essen Motor Show, boot Düsseldorf | 16:9 | Preserve full vehicle/boat silhouettes |
 | Turkey | 3:2, 50% 0% | Keep the highest balloon; crop some foreground |
 | Egypt | 3:2, 50% 65% | Keep pyramids and foreground road |
 | Morocco | 3:2, 50% 100% | Preserve the settlement in the lower third |
@@ -37,7 +40,7 @@ Omit the aspect field to use the category default. Invalid ratios fail the build
 | Munich | original | Preserve the previously approved market composition and existing browser contract |
 | Regional cuisine | original (native 2:1, intentional exception) | Keep both plates and the side composition; not a forced panoramic default |
 
-The inventory test reads all published registry routes in both generated languages, checks dimensions/classification, and reports geometry-based crop candidates (>15% of an image dimension). It is not a substitute for checking the composition of each candidate. First-pass human/visual review covers the cited photos; remaining candidates must be checked before declaring all photos individually reviewed. Add further source-specific or article metadata exceptions only after inspection.
+The inventory test reads all published registry routes in both generated languages, checks dimensions/classification, and reports geometry-based crop candidates (>15% of an image dimension). It is not a substitute for checking the composition of each candidate. Source-image composition review includes all 38 tourism articles and 41 event detail articles as of base cca96fe8. Remaining non-event/non-tourism crop-risk candidates must be checked before declaring all photos individually reviewed. Add further source-specific or article metadata exceptions only after inspection.
 
 ## QA and release
 

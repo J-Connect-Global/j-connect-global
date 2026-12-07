@@ -28,8 +28,11 @@ Omit the aspect field to use the category default. Invalid ratios fail the build
 | UAE Burj Khalifa | original, max 560px desktop frame | Tower's top and lower facade require a portrait view; avoid a tall full-width desktop hero |
 | Jordan, Armenia, Kenya | 4:3 | Preserve rock-carved facade, dome/finial, animal legs; existing Kenya source already clips the animal at the edge |
 | Zambia, Zimbabwe | 4:3 | Preserve cliff and waterfall / rainbow |
+| Georgia | 4:3 | Keep mountain summit and towers |
+| Lesotho, Aachen market | 16:9 | Keep the cone roof and paired entrance figures at the edges |
 | Turkey | 3:2, 50% 0% | Keep the highest balloon; crop some foreground |
 | Egypt | 3:2, 50% 65% | Keep pyramids and foreground road |
+| Morocco | 3:2, 50% 100% | Preserve the settlement in the lower third |
 | Dresden | original | Full Altmarkt, tower and stalls |
 | Munich | original | Preserve the previously approved market composition and existing browser contract |
 | Regional cuisine | original (native 2:1, intentional exception) | Keep both plates and the side composition; not a forced panoramic default |

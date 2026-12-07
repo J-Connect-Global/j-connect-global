@@ -667,9 +667,10 @@ if (committedCommunity.api_version === "unversioned-bootstrap") {
   assert.equal([...committedDatasetPayloads.values()].every((payload) => payload.source.startsWith("master-gas:")), true);
 }
 
-assert.match(syncWorkflow, /assets\/data\/eat\/\*\.json/);
-assert.match(syncWorkflow, /commit_hash/);
-assert.match(syncWorkflow, /uses:\s+\.\/\.github\/workflows\/pages-build-deploy\.yml/);
+assert.match(syncWorkflow, /scripts\/propose-public-data\.mjs/);
+assert.match(syncWorkflow, /pull-requests:\s*write/);
+assert.match(syncWorkflow, /github\.event\.workflow_run\.head_branch == 'main'/);
+assert.doesNotMatch(syncWorkflow, /git-auto-commit-action|deployment_sha|uses:\s+\.\/\.github\/workflows\/pages-build-deploy\.yml/);
 assert.match(pagesWorkflow, /uses:\s+\.\/\.github\/workflows\/pages-build-deploy\.yml/);
 assert.match(reusablePagesWorkflow, /EXPECTED_APPROVED_COMMUNITY_POST_ID:\s*\$\{\{\s*vars\.EXPECTED_APPROVED_COMMUNITY_POST_ID\s*\}\}/);
 assert.equal(/vars\.EXPECTED_APPROVED_COMMUNITY_POST_ID\s*\|\|/.test(reusablePagesWorkflow), false, "Pages workflow still defaults to a specific Community record");

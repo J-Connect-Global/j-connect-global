@@ -1,0 +1,11 @@
+# Nuremberg E023 — 3D winter illustrated map (2026-12-07)
+
+STATE: WORKING — artwork composed and visually reviewed; final exact-head CI and six-viewport browser review pending.
+
+- Isolated Batch 2C map-only change from main 72f59f37392223e486877814934bd8a989a25a44; retains prior releases and reviewed Neuss and Munich articles. No unrelated editorial changes, dates, SEO, photos or URL changes.
+- Original AI-generated Nuremberg winter-night scene, with deterministic Japanese/English overlay. Both languages use the same scene and five numbered venues; pin centres in illustration pixels: ① (549,587), ② (1199,638), ③ (529,430), ④ (908,294), ⑤ (282,756). These are artistic anchors, not a geographic projection. Incorrect earlier generated cities were rejected. A distant castle with uncertain artistic placement was covered by the title panel rather than presented as a navigation landmark.
+- Existing audited geographic topology: ③ Rathausplatz and ④ Original Regional at St. Sebald north of ① Hauptmarkt, ② Hans-Sachs-Platz east of ①, ⑤ Fleischbrücke southwest of ① by Pegnitz. The oblique art compresses and distorts buildings and exact distances (including east-west placement of the two northern markets); no scale or compass is asserted. Frauenkirche (聖母教会), St. Sebald and old town hall are stylised landmarks. Snow, lighting and decorative stalls are illustrative. Existing precise Google Maps links, original OSM snapshots, georeferenced maps and verification records remain unchanged.
+- JA: /assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp, 1440 × 960, 639954 bytes, SHA-256 2d20a34c56917997f0cd6d8f0b629d431011685323f3113ea53204b39782e954.
+- EN: /assets/images/events/nuremberg-christmas-market-3d-winter-en-20261207.webp, 1440 × 960, 635552 bytes, SHA-256 98fcbec564369f490c8c078106d9a51cf56efeab2d9c1ded64378d17fb993c6b.
+- Both full-size artworks inspected; all five numbered labels, matching pins, no label overlap, AI/approximate geography disclosure. Captions direct readers to exact navigation links and preserve OSM attribution.
+- Pending: standard build, generated-output parity, deterministic validation, CI Playwright, six viewport map and lightbox screenshots, latest-main check, merge and live verification. Munich and Neuss are the next batch.

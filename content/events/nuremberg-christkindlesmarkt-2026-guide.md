@@ -76,7 +76,7 @@ image_credit: "© Florian Trykowski"
 
 ①を中心に、③④は北、②は東、⑤は南西の川沿いにあります。聖母教会と聖ゼーバルト教会は目印となる建物で、別の番号のマーケットとしては数えません。
 
-![ニュルンベルクのクリスマスマーケット2026、①〜⑤の会場と位置関係](/assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+![雪景色のニュルンベルクを描いた立体イラストマップ。クリスマスマーケット5会場とペグニッツ川・教会](/assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 
 | 番号・会場 | 現地の目印 | ①からの徒歩目安 | 正確な経路 |
 | --- | --- | --- | --- |

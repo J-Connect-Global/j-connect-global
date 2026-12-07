@@ -28,7 +28,7 @@ async function saveScreenshot(target, testInfo, edition, section, options = {}) 
 }
 
 for (const edition of ['ja', 'en']) {
-  const mapAsset = `/assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-${edition}.webp`;
+  const mapAsset = `/assets/images/events/nuremberg-christmas-market-3d-winter-${edition}-20261207.webp`;
 
   test(`Nuremberg guide presents five distinct venues and a readable food table (${edition})`, async ({ page }, testInfo) => {
     test.setTimeout(90_000);
@@ -113,9 +113,13 @@ for (const edition of ['ja', 'en']) {
     }
     const map = article.locator(`img[src="${mapAsset}"]`);
     await expect(map).toHaveCount(1);
-    await expect(article.locator(`img[src*="nuremberg-christmas-map-2026-${edition === 'ja' ? 'en' : 'ja'}."]`)).toHaveCount(0);
+    await expect(map).toHaveAttribute('width', '1440');
+    await expect(map).toHaveAttribute('height', '960');
+    await expect(article.locator(`img[src*="nuremberg-christmas-market-3d-winter-${edition === 'ja' ? 'en' : 'ja'}-20261207."]`)).toHaveCount(0);
     const mapFigure = map.locator('xpath=ancestor::figure[1]');
     await expect(mapFigure.locator('figcaption')).toContainText(/OpenStreetMap/);
+    await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
     expect(await page.locator('.article-mobile-toc a, .article-sidebar-toc-list a').evaluateAll(links =>
       links.every(link => document.getElementById(decodeURIComponent(link.hash.slice(1)))))).toBe(true);
 
@@ -153,7 +157,7 @@ for (const edition of ['ja', 'en']) {
     await saveScreenshot(page, testInfo, edition, 'full', { fullPage: true });
   });
 
-  test(`Nuremberg photographs, map and food enlarge on the same page (${edition})`, async ({ page, context }) => {
+  test(`Nuremberg photographs, map and food enlarge on the same page (${edition})`, async ({ page, context }, testInfo) => {
     test.setTimeout(60_000);
     await openGuide(page, edition);
     const url = page.url();
@@ -165,13 +169,24 @@ for (const edition of ['ja', 'en']) {
       page.locator('table.article-illustrated-table a.article-inline-image-zoom').first()
     ];
     const dialog = page.locator('#jc-article-image-dialog');
-    for (const trigger of triggers) {
+    for (const [index, trigger] of triggers.entries()) {
       await expect(trigger).toHaveAttribute('aria-haspopup', 'dialog');
       await expect(trigger).not.toHaveAttribute('target', '_blank');
       await trigger.scrollIntoViewIfNeeded();
       await trigger.press('Enter');
       await expect(dialog).toBeVisible();
       await expect.poll(() => dialog.locator('img').evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
+      if (index === 1) {
+        await expect(dialog.locator('img')).toHaveAttribute('src', new URL(mapAsset, url).href);
+        expect(await dialog.locator('img').evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual({ width: 1440, height: 960 });
+        expect(await dialog.locator('img').evaluate(node => node.getBoundingClientRect().width)).toBeLessThanOrEqual(page.viewportSize().width);
+        await saveScreenshot(page, testInfo, edition, 'map-lightbox');
+        const actual = dialog.getByRole('button', { name: edition === 'ja' ? '原寸表示' : 'Actual size' });
+        await actual.click();
+        await expect(actual).toHaveAttribute('aria-pressed', 'true');
+        await expect.poll(() => dialog.locator('img').evaluate(node => Math.round(node.getBoundingClientRect().width))).toBe(1440);
+        await dialog.getByRole('button', { name: edition === 'ja' ? '全体表示' : 'Fit to screen' }).click();
+      }
       await page.keyboard.press('Escape');
       await expect(dialog).not.toBeVisible();
       await expect(trigger).toBeFocused();

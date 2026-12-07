@@ -1,0 +1,128 @@
+name: Neuss final live map verification
+on:
+  push:
+    branches: [qa/xmas-map-neuss-live-20261207]
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '3c89937e2a6d08b3395fa161c9dc5e0d4594bf95'
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Confirm exact deployed manifest SHA
+        run: node scripts/verify-deployment-sha.mjs --expected-sha '3c89937e2a6d08b3395fa161c9dc5e0d4594bf95' --attempts 300 --delay-ms 5000
+      - name: Verify all 22 live HTML pages and original WebP SHA256 for 11 cities
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {createHash} from 'node:crypto';
+          import {readFileSync} from 'node:fs';
+          const origin='https://j-connect-global.com';
+          const expected='3c89937e2a6d08b3395fa161c9dc5e0d4594bf95';
+          const data=JSON.parse(readFileSync('content/christmas-maps/venues.json','utf8'));
+          async function get(path) {
+            const url=new URL(path,origin);
+            url.searchParams.set('deployment_check',expected);
+            const res=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(20000),headers:{'user-agent':'J-Connect release verification'}});
+            assert.equal(res.status,200,url.href);
+            return res;
+          }
+          for (const id of data.cities.map(c=>c.id)) {
+            const city=data.cities.find(c=>c.id===id);
+            for (const lang of ['ja','en']) {
+              const asset=lang==='ja'?city.article_display_image:(city.article_display_image.localized?.en||city.article_display_image);
+              const page='/germany/'+lang+'/events/'+city.article_slug+'/';
+              const html=await (await get(page)).text();
+              assert.ok(html.includes('src="'+asset.path+'"'),page+' localized map missing');
+              assert.ok(html.includes('href="'+asset.path+'"'),page+' zoom link missing');
+              assert.ok(html.includes('OpenStreetMap contributors'),page+' OSM attribution missing');
+              assert.ok(html.includes('google.com/maps/search/'),page+' Google Maps links missing');
+              const res=await get(asset.path);
+              assert.ok((res.headers.get('content-type')||'').includes('image/webp'),asset.path+' invalid MIME');
+              const bytes=Buffer.from(await res.arrayBuffer());
+              assert.equal(bytes.length,asset.bytes,asset.path+' byte count');
+              assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256,asset.path+' SHA256');
+              console.log('PASS HTTP 200 + HTML + exact WebP SHA256: '+origin+page+' => '+asset.path);
+            }
+          }
+          assert.equal((await (await get('/deployment-manifest.json')).json()).commit_sha,expected);
+          NODE
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Verify live map dialog in Japanese and English across three widths
+        run: |
+          mkdir -p "$RUNNER_TEMP/live-map-evidence"
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {readFileSync,writeFileSync} from 'node:fs';
+          import {chromium,expect} from '@playwright/test';
+          const origin='https://j-connect-global.com';
+          const expected='3c89937e2a6d08b3395fa161c9dc5e0d4594bf95';
+          const cities=JSON.parse(readFileSync('content/christmas-maps/venues.json','utf8')).cities;
+          const browser=await chromium.launch();
+          const out=process.env.RUNNER_TEMP+'/live-map-evidence';
+          try {
+            for(const id of ['neuss']) {
+              const city=cities.find(c=>c.id===id);
+              for(const lang of ['ja','en']) {
+                const asset=lang==='ja'?city.article_display_image:city.article_display_image.localized.en;
+                for(const [name,width,height] of [['desktop',1440,1000],['tablet',768,1024],['mobile',360,800]]) {
+                  const context=await browser.newContext({viewport:{width,height},locale:lang==='ja'?'ja-JP':'en-GB',timezoneId:'Europe/Berlin'});
+                  try {
+                    const page=await context.newPage();
+                    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+                    const url=origin+'/germany/'+lang+'/events/'+city.article_slug+'/?deployment_check='+expected;
+                    const response=await page.goto(url,{waitUntil:'domcontentloaded'});
+                    assert.equal(response.status(),200);
+                    const map=page.locator('main.article-main img[src="'+asset.path+'"]');
+                    await expect(map).toHaveCount(1);
+                    await map.scrollIntoViewIfNeeded();
+                    await expect.poll(()=>map.evaluate(node=>node.complete&&node.naturalWidth>0)).toBe(true);
+                    await expect(map.locator('xpath=ancestor::figure[1]').locator('figcaption')).toContainText('OpenStreetMap');
+                    const trigger=page.locator('a.article-inline-image-zoom[href="'+asset.path+'"]');
+                    await expect(trigger).toHaveAttribute('aria-haspopup','dialog');
+                    await expect(trigger).not.toHaveAttribute('target','_blank');
+                    const before=page.url();
+                    await trigger.press('Enter');
+                    const modal=page.locator('#jc-article-image-dialog');
+                    await expect(modal).toBeVisible();
+                    const image=modal.locator('img');
+                    await expect.poll(()=>image.evaluate(node=>node.complete&&node.naturalWidth>0)).toBe(true);
+                    await expect(image).toHaveAttribute('src',new URL(asset.path,origin).href);
+                    assert.deepEqual(await image.evaluate(node=>[node.naturalWidth,node.naturalHeight]),[1440,960]);
+                    assert.ok(await image.evaluate(node=>node.getBoundingClientRect().width)<=width);
+                    await page.screenshot({path:out+'/'+id+'-'+lang+'-'+name+'-lightbox.png',animations:'disabled'});
+                    const actual=modal.getByRole('button',{name:lang==='ja'?'原寸表示':'Actual size'});
+                    await actual.click();
+                    await expect(actual).toHaveAttribute('aria-pressed','true');
+                    await expect.poll(()=>image.evaluate(node=>Math.round(node.getBoundingClientRect().width))).toBe(1440);
+                    await modal.getByRole('button',{name:lang==='ja'?'全体表示':'Fit to screen'}).click();
+                    await page.keyboard.press('Escape');
+                    await expect(modal).not.toBeVisible();
+                    await expect(trigger).toBeFocused();
+                    assert.equal(page.url(),before);
+                    assert.equal(context.pages().length,1);
+                    console.log('PASS live lightbox '+id+' '+lang+' '+name);
+                  } finally {await context.close();}
+                }
+              }
+            }
+            const m=await fetch(origin+'/deployment-manifest.json?deployment_check='+expected,{cache:'no-store'});
+            assert.equal((await m.json()).commit_sha,expected,'Deployment SHA changed during verification');
+            writeFileSync(out+'/deployment-sha.txt',expected+'\n');
+          } finally {await browser.close();}
+          NODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-map-evidence
+          path: ${{ runner.temp }}/live-map-evidence
+          retention-days: 7
+          if-no-files-found: warn

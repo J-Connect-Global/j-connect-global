@@ -1,0 +1,61 @@
+name: Neuss E039 Dec 7 targeted and full release QA
+on:
+  push:
+    branches:
+      - qa/neuss-e039-postpublish-dec07
+permissions:
+  contents: read
+jobs:
+  targeted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bae2a2ff501fc97c4391469446a0eb4309179360
+          fetch-depth: 1
+      - run: test "$(git rev-parse HEAD)" = "bae2a2ff501fc97c4391469446a0eb4309179360"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Neuss article and map in JA/EN desktop-tablet-mobile
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/neuss-targeted-qa
+        run: npx playwright test --config=playwright.config.mjs scripts/browser-tests/neuss-map.english-edition.mjs scripts/browser-tests/neuss-rich-guide.english-edition.mjs --workers=3 --reporter=list --retries=1
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: neuss-e039-postpublish-targeted-qa
+          path: ${{ runner.temp }}/neuss-targeted-qa
+          retention-days: 3
+          if-no-files-found: ignore
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bae2a2ff501fc97c4391469446a0eb4309179360
+          fetch-depth: 1
+      - run: test "$(git rev-parse HEAD)" = "bae2a2ff501fc97c4391469446a0eb4309179360"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run build
+      - run: git diff --exit-code
+      - run: npm run validate
+      - run: npx playwright install --with-deps chromium
+      - name: Complete cross-site browser regression
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/neuss-full-qa
+        run: npx playwright test --config=playwright.config.mjs --workers=4 --reporter=line --retries=1
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: neuss-e039-postpublish-full-qa
+          path: ${{ runner.temp }}/neuss-full-qa
+          retention-days: 3
+          if-no-files-found: ignore

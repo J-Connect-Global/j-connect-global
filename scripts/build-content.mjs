@@ -25,6 +25,53 @@ const renderedVariantSets = {};
 const SITE_NAME = SERVICE_NAME;
 const PAGE_REGISTRY_PATH = 'content/registry/pages.json';
 const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
+const COMPACT_CHRISTMAS_GUIDES = new Set([
+  'cologne-christmas-markets-2026-guide',
+  'christmas-markets-duesseldorf',
+  'aachen-christmas-market-2026-guide',
+  'berlin-christmas-markets-2026-guide',
+  'hamburg-christmas-markets-2026-guide',
+  'stuttgart-christmas-market-2026-guide',
+  'frankfurt-christmas-market-2026-guide',
+  'dresden-striezelmarkt-2026-guide',
+  'nuremberg-christkindlesmarkt-2026-guide',
+  'munich-christmas-markets-2026-guide',
+  'neuss-christmas-markets-2026-guide'
+]);
+const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
+  ['christmas-markets-duesseldorf', new Map([
+    ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
+    ['2026年の開催日程・営業時間早見表', '2026年の日程-営業時間-アクセス']
+  ])],
+  ['frankfurt-christmas-market-2026-guide', new Map([
+    ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
+    ['2026年の開催日程・営業時間早見表', '2026年の開催情報']
+  ])],
+  ['aachen-christmas-market-2026-guide', new Map([
+    ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
+    ['2026年の開催日程・営業時間早見表', '2026年の開催情報']
+  ])],
+  ['berlin-christmas-markets-2026-guide', new Map([
+    ['会場マップと公共交通アクセス', '会場マップと番号一覧'],
+    ['2026年の開催日程・営業時間・入場料', '2026年の開催情報'],
+    ['① ジャンダルメンマルクト（Gendarmenmarkt）：白いテントの工芸市', 'ジャンダルメンマルクト-白いテントと-劇場前の舞台'],
+    ['② シャルロッテンブルク宮殿前（Schloss Charlottenburg）：宮殿の光と小さな遊園地', 'シャルロッテンブルク宮殿-王妃の宮殿の前で'],
+    ['③ 赤の市庁舎前（Rotes Rathaus / Neptunbrunnen）：観覧車と空飛ぶサンタ', '赤の市庁舎-観覧車と-空を飛ぶサンタクロース'],
+    ['④ 記念教会前（Breitscheidplatz）：西の街歩きと、記憶を受け継ぐ広場', '記念教会の広場-にぎわいと-追悼の場'],
+    ['⑤ ルチア・クリスマス市（Kulturbrauerei）：レンガの中庭で北欧の冬を', 'ルチア市-北欧の光の聖人に寄せて']
+  ])]
+]);
+// Keep published venue bookmarks when Burgplatz becomes the first numbered stop.
+// Coordinate queries identify the same place independently of its display number.
+const DUESSELDORF_VENUE_ALIASES = new Map([
+  ['51.227027358533,6.7712849378586', '観覧車-ブルク広場-burgplatz-のwheel-of-vision'],
+  ['51.226923,6.771376', '1-ロンカリの川沿いマーケット-roncalli-s-weihnachtspromenade-川辺の灯りとサーカスの世界'],
+  ['51.225808,6.772028', '2-旧市街マーケット-altstadt-markt-市庁舎とフリンガー通りの冬景色'],
+  ['51.22633,6.78037', '3-メルヘンマーケット-märchen-markt-お話と甘い香りを楽しむ広場'],
+  ['51.2276,6.7834', '4-ケーボーゲンのマーケット-kö-bogen-markt-街の建築と手仕事-子どもの体験'],
+  ['51.22664,6.7835', '5-シャドー通りマーケット-schadow-markt-買い物の通りで見つける小さな贈り物'],
+  ['51.22528,6.77929', '6-ウィンター-ヴィレッジ-the-winter-village-ケーニヒスアレーの光と食をゆっくり']
+]);
 const CHRISTMAS_FILM = {
   video: '/assets/video/jc004-christmas-in-germany-720p.mp4',
   poster: '/assets/img/brand/jc004-christmas-in-germany-poster.webp'
@@ -419,7 +466,8 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
-  const compactHeader = item.slug === 'cologne-christmas-markets-2026-guide';
+  const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
+  const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
     : renderArticleHeroMedia(type, item);
@@ -441,7 +489,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? '\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-compact">' : ''}
+  <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
@@ -681,8 +729,33 @@ function markdownToHtml(markdown, context) {
         ? ' class="official-source-section"'
         : '';
       if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
-      if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^[①-⑧]\s/.test(headingText)) classAttribute = ' class="venue-heading"';
+      if ((level === 2 || level === 3) && COMPACT_CHRISTMAS_GUIDES.has(context.item.slug) && /^[①-⑧]\s/.test(headingText)) classAttribute = ' class="venue-heading"';
       let headingContent = renderInline(headingParts.markdown, context);
+      // Keep the primary saved section links for the explicitly scoped rewrites.
+      const sectionAliases = CHRISTMAS_GUIDE_SECTION_ALIASES.get(context.item.slug);
+      if (level === 2 && sectionAliases) {
+        const aliasId = sectionAliases.get(headingText);
+        if (aliasId && !headingIdCounts.has(aliasId)) {
+          headingIdCounts.set(aliasId, 1);
+          headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
+        }
+      }
+      if (level === 3 && headingParts.mapHref && context.item.slug === 'christmas-markets-duesseldorf') {
+        const query = new URL(headingParts.mapHref).searchParams.get('query');
+        const aliasId = DUESSELDORF_VENUE_ALIASES.get(query);
+        if (aliasId && !headingIdCounts.has(aliasId)) {
+          headingIdCounts.set(aliasId, 1);
+          headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
+        }
+      }
+      // The removed photo-guide introduction remains a valid bookmark target.
+      if (level === 3 && context.item.slug === 'cologne-christmas-markets-2026-guide' && /^①\s/.test(headingText)) {
+        const aliasId = createHeadingId('地図①〜⑧の会場を写真で紹介');
+        if (!headingIdCounts.has(aliasId)) {
+          headingIdCounts.set(aliasId, 1);
+          headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
+        }
+      }
       if (headingParts.mapHref) {
         classAttribute = classAttribute
           ? classAttribute.replace(/"$/, ' article-heading-with-map"')
@@ -1072,7 +1145,7 @@ function collectTable(lines, start, context) {
 
 function renderIllustratedFoodTable(header, rows, context) {
   const cellClasses = ['media', 'name', 'local-name', 'description'];
-  const caption = context.item.slug === 'cologne-christmas-markets-2026-guide'
+  const caption = COMPACT_CHRISTMAS_GUIDES.has(context.item.slug)
     ? '\n      <caption class="article-illustrated-table-note">料理イラスト：AI生成。</caption>' : '';
   const head = `<thead role="rowgroup"><tr role="row">${header.map(label => `<th role="columnheader" scope="col">${renderInline(label, context)}</th>`).join('')}</tr></thead>`;
   const body = rows.map(row => `<tr role="row">${row.map((cell, index) => {
@@ -1430,7 +1503,7 @@ function splitHeadingMapLink(value) {
 }
 
 function renderHeadingMapLink(href, labelId) {
-  return `<a class="article-heading-map" href="${escapeAttribute(href)}" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="${escapeAttribute(labelId)}" title="Google マップで開く"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></a>`;
+  return `<a class="article-heading-map" href="${escapeAttribute(href)}" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="${escapeAttribute(labelId)}" title="Google マップで開く"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a>`;
 }
 
 function renderArticleFreshness(item) {
@@ -2255,7 +2328,7 @@ function updateLearnGermanHub(items) {
   const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
 
   const sceneItems = [
-    ['cafe-restaurant-phrases', '/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp', 'カフェで楽しむコーヒーとデザート', 'J-Connect編集部撮影', '注文から別会計まで'],
+    ['christmas-market-phrases', '/assets/img/events/gluehwein-christmas-market-guide.webp', 'オスナブリュックのクリスマスマーケットのグリューワイン（2015年撮影）', 'Wikimedia Commons / Basotxerri / CC BY-SA 4.0', '注文・カップ返却・お土産選び'],
     ['hospital-phrases', '/assets/images/living/german-clinic-reception-editorial-v1.webp', '病院の窓口で受付スタッフと話す患者のイメージ（AI生成）', '', '電話での予約・聞き返し'],
     ['workplace-conversation-phrases', '/assets/img/learn-german/b2-work-german-route.webp', 'デスクを囲んで同僚と打ち合わせをするイメージ（AI生成）', '', '依頼・質問・予定の確認']
   ];

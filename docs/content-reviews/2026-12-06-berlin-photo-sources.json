@@ -1,0 +1,482 @@
+{
+  "article_id": "E036",
+  "slug": "berlin-christmas-markets-2026-guide",
+  "city": "berlin",
+  "reviewed_at": "2026-12-06",
+  "scope": "Eight real photographs for the introduction, five numbered venues and two specific experiences; food illustrations and the existing illustration map are outside this real-photo manifest.",
+  "filename_date_note": "20261206 identifies the preparation date. Capture years are recorded separately and range from 2011 to 2026.",
+  "selection_review": {
+    "reviewed_candidates": "Official organisers and visitBerlin toolkit examined; Commons venue-category contact sheets compared for recognisable setting, composition and rights. Every selected image was opened at display resolution before conversion.",
+    "not_selected": [
+      {
+        "source_url": "https://www.weihnachtsmarkt-berlin.de/presse/",
+        "reason": "Commercial/advertising use requires express permission; the existing CC BY-SA image provides an appropriate reusable venue-specific alternative."
+      },
+      {
+        "source_url": "https://about.visitberlin.de/materialien/toolkit/weihnachtsm%C3%A4rkte",
+        "terms_url": "https://about.visitberlin.de/sites/default/files/2026-11/2026-nutzungsbedingungen-bilder-fotos-film_0.pdf",
+        "reason": "The linked November 2026 terms require written permission even for minor resizing and restrict independent redistribution; no visitBerlin picture was adopted or altered."
+      },
+      {
+        "source_url": "https://www.schloss-weihnachtsmarkt.de/",
+        "reason": "Attractive official gallery, but no public individual image reuse licence found. Used individually licensed CC0 photography instead."
+      },
+      {
+        "source_url": "https://www.berlinerweihnachtszeit.de/presse/",
+        "reason": "Public press contact and event details do not by themselves establish reuse rights for site photographs; selected individually licensed Commons photography."
+      }
+    ]
+  },
+  "images": [
+    {
+      "key": "hero",
+      "file": "assets/img/events/berlin-christmas-markets-real-20261206.webp",
+      "venue_number": 3,
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "captured_at": "2025-12-12T17:05:38",
+      "original_title": "Christmas market Rotes Rathaus Berlin-Mitte at night 2025-12-12 04.jpg",
+      "caption_ja": "青く照らされたネプチューンの噴水へ続く屋台通り。2025年撮影。",
+      "caption_en": "Market stalls leading to the illuminated Neptune Fountain. Photographed in 2025.",
+      "selection": "A distinctive, colourful market street scene for the introduction, different from the five venue views.",
+      "input_dimensions": [
+        1280,
+        852
+      ],
+      "input_sha256": "a99bb1243f326cd79b3c80ef94525a0c3a77cdd105c513d1700d6a12a8cce0da",
+      "photograph_not_ai": true,
+      "verified_at": "2026-12-06",
+      "capture_date_evidence": {
+        "type": "Commons author-supplied Date and source-page EXIF metadata",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Rotes_Rathaus_Berlin-Mitte_at_night_2025-12-12_04.jpg",
+        "captured_at": "2025-12-12T17:05:38",
+        "location_note": "Commons structured-data coordinates carry a discrepancy notice; venue identified by author description and visible Neptune Fountain. No geographic coordinates from this photo were used for the map."
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Rotes_Rathaus_Berlin-Mitte_at_night_2025-12-12_04.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Christmas_market_Rotes_Rathaus_Berlin-Mitte_at_night_2025-12-12_04.jpg/1280px-Christmas_market_Rotes_Rathaus_Berlin-Mitte_at_night_2025-12-12_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Christmas_market_Rotes_Rathaus_Berlin-Mitte_at_night_2025-12-12_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "license_evidence": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Rotes_Rathaus_Berlin-Mitte_at_night_2025-12-12_04.jpg",
+        "basis": "Individual file licensing section, not category-level licensing."
+      },
+      "output_dimensions": [
+        1280,
+        852
+      ],
+      "output_bytes": 297478,
+      "variants": [
+        {
+          "file": "assets/img/events/berlin-christmas-markets-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 54896
+        },
+        {
+          "file": "assets/img/events/berlin-christmas-markets-real-20261206-768w.webp",
+          "width": 768,
+          "height": 511,
+          "bytes": 120994
+        }
+      ],
+      "processing": "Proportional resize (if needed) and WebP encoding; no crop, compositing, generated additions or enlargement.",
+      "required_attribution_note": "Display photographer, source link, licence/permission and capture year. State size/WebP conversion.",
+      "og": {
+        "file": "assets/img/events/berlin-christmas-markets-real-20261206-og.jpg",
+        "dimensions": [
+          1200,
+          630
+        ],
+        "bytes": 285456,
+        "processing": "Crop at y=50 from the 1280x852 source, then resize to 1200x630; keeps Neptune’s trident and surrounding stalls visible.",
+        "crop_box_from_downloaded_input": [
+          0,
+          50,
+          1280,
+          722
+        ]
+      }
+    },
+    {
+      "key": "gendarmenmarkt",
+      "file": "assets/images/events/berlin-gendarmenmarkt-real-20261206.webp",
+      "venue_number": 1,
+      "author": "Sergey Galyonkin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "captured_at": "2016-11-22T07:43:52",
+      "original_title": "2016-11-22 Christmas market on Gendarmenmarkt, Berlin.jpg",
+      "caption_ja": "コンツェルトハウスとシラー像の前に広がるジャンダルメンマルクト。2016年撮影。",
+      "caption_en": "The market in front of the Konzerthaus and Schiller monument on Gendarmenmarkt. Photographed in 2016.",
+      "selection": "Existing approved photograph retained as a venue-specific image, with its uncropped 3:2 composition restored from the Commons rendition.",
+      "input_dimensions": [
+        1280,
+        853
+      ],
+      "input_sha256": "909fc8d2e55c59fd657dd9256bfb05d8f264012881340d466efa3a04eaef4535",
+      "photograph_not_ai": true,
+      "verified_at": "2026-12-06",
+      "capture_date_evidence": {
+        "type": "Commons author-supplied Date and source-page EXIF metadata",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin.jpg",
+        "captured_at": "2016-11-22T07:43:52"
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin.jpg/1280px-2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "license_evidence": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin.jpg",
+        "basis": "Individual file licensing section, not category-level licensing."
+      },
+      "output_dimensions": [
+        1280,
+        853
+      ],
+      "output_bytes": 352184,
+      "variants": [
+        {
+          "file": "assets/images/events/berlin-gendarmenmarkt-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 53282
+        },
+        {
+          "file": "assets/images/events/berlin-gendarmenmarkt-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 126258
+        }
+      ],
+      "processing": "Proportional resize (if needed) and WebP encoding; no crop, compositing, generated additions or enlargement.",
+      "required_attribution_note": "Display photographer, source link, licence/permission and capture year. State WebP/size conversion. CC BY-SA renditions remain under CC BY-SA 2.0."
+    },
+    {
+      "key": "charlottenburg",
+      "file": "assets/images/events/berlin-charlottenburg-real-20261206.webp",
+      "venue_number": 2,
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "captured_at": "2024-12-23T19:55:40",
+      "original_title": "Christmas market Schloss Charlottenburg Berlin-Charlottenburg 2024-12-23 07.jpg",
+      "caption_ja": "宮殿の光の演出と、門の先に並ぶクリスマスの屋台。2024年撮影。",
+      "caption_en": "Light projections on Charlottenburg Palace, with Christmas stalls beyond the gates. Photographed in 2024.",
+      "selection": "The full palace dome, illuminated facade, gates and visitors give a recognisable setting without a tight crop.",
+      "input_dimensions": [
+        1280,
+        854
+      ],
+      "input_sha256": "972de4141ab3a77d4a48482ff8e05d8e6ab37d3e552546d3732f2571abc9e370",
+      "photograph_not_ai": true,
+      "verified_at": "2026-12-06",
+      "capture_date_evidence": {
+        "type": "Commons author-supplied Date and source-page EXIF metadata",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_07.jpg",
+        "captured_at": "2024-12-23T19:55:40"
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_07.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_07.jpg/1280px-Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "license_evidence": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_07.jpg",
+        "basis": "Individual file licensing section, not category-level licensing."
+      },
+      "output_dimensions": [
+        1280,
+        854
+      ],
+      "output_bytes": 228346,
+      "variants": [
+        {
+          "file": "assets/images/events/berlin-charlottenburg-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 33958
+        },
+        {
+          "file": "assets/images/events/berlin-charlottenburg-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 79364
+        }
+      ],
+      "processing": "Proportional resize (if needed) and WebP encoding; no crop, compositing, generated additions or enlargement.",
+      "required_attribution_note": "Display photographer, source link, licence/permission and capture year. State size/WebP conversion."
+    },
+    {
+      "key": "rotes-rathaus",
+      "file": "assets/images/events/berlin-rotes-rathaus-real-20261206.webp",
+      "venue_number": 3,
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "captured_at": "2024-12-22T18:04:26",
+      "original_title": "Christmas market Rotes Rathaus Berlin-Mitte 2024-12-22 08.jpg",
+      "caption_ja": "赤の市庁舎の時計塔を背景にした、夜のマーケット。2024年撮影。",
+      "caption_en": "Christmas stalls beneath the clock tower of Berlin’s Red Town Hall. Photographed in 2024.",
+      "selection": "Venue-specific landmark and market stalls, with the entire clock tower retained; unlike the hero, this image centres on the town hall.",
+      "input_dimensions": [
+        1280,
+        854
+      ],
+      "input_sha256": "4c52d3022a759567f02d54d1d684f27a8d4adebd88354e35057948cbb736d3c0",
+      "photograph_not_ai": true,
+      "verified_at": "2026-12-06",
+      "capture_date_evidence": {
+        "type": "Commons author-supplied Date and source-page EXIF metadata",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Rotes_Rathaus_Berlin-Mitte_2024-12-22_08.jpg",
+        "captured_at": "2024-12-22T18:04:26"
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Rotes_Rathaus_Berlin-Mitte_2024-12-22_08.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Christmas_market_Rotes_Rathaus_Berlin-Mitte_2024-12-22_08.jpg/1280px-Christmas_market_Rotes_Rathaus_Berlin-Mitte_2024-12-22_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Christmas_market_Rotes_Rathaus_Berlin-Mitte_2024-12-22_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "license_evidence": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Rotes_Rathaus_Berlin-Mitte_2024-12-22_08.jpg",
+        "basis": "Individual file licensing section, not category-level licensing."
+      },
+      "output_dimensions": [
+        1280,
+        854
+      ],
+      "output_bytes": 225164,
+      "variants": [
+        {
+          "file": "assets/images/events/berlin-rotes-rathaus-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 33018
+        },
+        {
+          "file": "assets/images/events/berlin-rotes-rathaus-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 78306
+        }
+      ],
+      "processing": "Proportional resize (if needed) and WebP encoding; no crop, compositing, generated additions or enlargement.",
+      "required_attribution_note": "Display photographer, source link, licence/permission and capture year. State size/WebP conversion."
+    },
+    {
+      "key": "breitscheidplatz",
+      "file": "assets/images/events/berlin-breitscheidplatz-real-20261206.webp",
+      "venue_number": 4,
+      "author": "NutzerAusBerlin",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "captured_at": "2026-11-30T16:22:32",
+      "original_title": "Berlin Breitscheidplatz christmas market 20261130 09.jpg",
+      "caption_ja": "記念教会のそばに並ぶ、木のおもちゃや飾りの屋台。2026年撮影。",
+      "caption_en": "Wooden toys and decorations on sale beside the Kaiser Wilhelm Memorial Church. Photographed in 2026.",
+      "selection": "Current-season, full 4:3 view showing both the historic church exterior and actual craft stalls; the memorial itself is not treated as an attraction or photo prop.",
+      "input_dimensions": [
+        1280,
+        960
+      ],
+      "input_sha256": "977dcd575690e596e8fd604ac4c59594211a5524aef4f358e30132a63c0b1ad0",
+      "photograph_not_ai": true,
+      "verified_at": "2026-12-06",
+      "capture_date_evidence": {
+        "type": "Commons author-supplied Date and source-page EXIF metadata",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Breitscheidplatz_christmas_market_20261130_09.jpg",
+        "captured_at": "2026-11-30T16:22:32"
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Breitscheidplatz_christmas_market_20261130_09.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Berlin_Breitscheidplatz_christmas_market_20261130_09.jpg/1280px-Berlin_Breitscheidplatz_christmas_market_20261130_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Berlin_Breitscheidplatz_christmas_market_20261130_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "license_evidence": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Breitscheidplatz_christmas_market_20261130_09.jpg",
+        "basis": "Individual file licensing section, not category-level licensing."
+      },
+      "output_dimensions": [
+        1280,
+        960
+      ],
+      "output_bytes": 523912,
+      "variants": [
+        {
+          "file": "assets/images/events/berlin-breitscheidplatz-real-20261206-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 69780
+        },
+        {
+          "file": "assets/images/events/berlin-breitscheidplatz-real-20261206-768w.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 180006
+        }
+      ],
+      "processing": "Proportional resize (if needed) and WebP encoding; no crop, compositing, generated additions or enlargement.",
+      "required_attribution_note": "Display photographer, source link, licence/permission and capture year. State size/WebP conversion."
+    },
+    {
+      "key": "lucia",
+      "file": "assets/images/events/berlin-lucia-real-20261206.webp",
+      "venue_number": 5,
+      "author": "Jim Kroft",
+      "license": "Official press permission for print and internet publication with venue and photographer attribution",
+      "license_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+      "source_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+      "original_url": "https://www.lucia-weihnachtsmarkt.de/wp-content/uploads/2023/01/351-scaled.jpg",
+      "captured_at": "2022-12-02T17:36:33",
+      "original_title": "Lucia Weihnachtsmarkt – Pressefoto Hof 1",
+      "required_credit": "Lucia Weihnachtsmarkt in der Kulturbrauerei, Berlin-Prenzlauer Berg / Foto: Jim Kroft",
+      "caption_ja": "レンガ造りの中庭に屋台が集まるルチア・クリスマス市。2022年撮影。",
+      "caption_en": "Lucia’s market stalls fill the brick courtyards of the Kulturbrauerei. Photographed in 2022.",
+      "selection": "Official high-resolution press image, with characteristic brick architecture, stalls and visitors in one broad composition.",
+      "input_dimensions": [
+        2560,
+        1707
+      ],
+      "input_sha256": "6bda72d09907ef5e3e79767c4d55b33950fe26c5a6acc63355894faf2c2a5980",
+      "photograph_not_ai": true,
+      "verified_at": "2026-12-06",
+      "capture_date_evidence": {
+        "type": "Original downloaded JPEG EXIF DateTimeOriginal",
+        "DateTimeOriginal": "2022:12:02 17:36:33",
+        "DateTimeDigitized": "2022:12:02 17:36:33",
+        "DateTime": "2022:12:04 13:41:56",
+        "Artist": null,
+        "note": "Upload-directory year and output filename date are not capture dates."
+      },
+      "download_url": "https://www.lucia-weihnachtsmarkt.de/wp-content/uploads/2023/01/351-scaled.jpg",
+      "license_evidence": {
+        "source_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+        "basis": "Official press page expressly permits free publication in print and on the internet (including social media), requiring the market’s stated full name and photographer. This is a press-use permission, not a Creative Commons licence."
+      },
+      "output_dimensions": [
+        1440,
+        960
+      ],
+      "output_bytes": 312810,
+      "variants": [
+        {
+          "file": "assets/images/events/berlin-lucia-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 44184
+        },
+        {
+          "file": "assets/images/events/berlin-lucia-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 99650
+        }
+      ],
+      "processing": "Proportional resize (if needed) and WebP encoding; no crop, compositing, generated additions or enlargement.",
+      "required_attribution_note": "Display photographer, source link, licence/permission and capture year. State size/WebP conversion."
+    },
+    {
+      "key": "lucia-mantelheizung",
+      "file": "assets/images/events/berlin-lucia-mantelheizung-real-20261206.webp",
+      "venue_number": 5,
+      "author": "Jochen Loch",
+      "license": "Official press permission for print and internet publication with venue and photographer attribution",
+      "license_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+      "source_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+      "original_url": "https://www.lucia-weihnachtsmarkt.de/wp-content/uploads/2020/10/Lucia-2020-Mantelheizung-Joachim-Loch-scaled.jpg",
+      "captured_at": "2011-12-13T19:31:52",
+      "original_title": "Lucia Weihnachtsmarkt – Pressefoto Mantelheizung",
+      "required_credit": "Lucia Weihnachtsmarkt in der Kulturbrauerei, Berlin-Prenzlauer Berg / Foto: Jochen Loch",
+      "caption_ja": "温めた毛皮コートを羽織って暖をとる「Mantelheizung」。2011年撮影。",
+      "caption_en": "The Mantelheizung installation lets visitors warm up in heated fur coats. Photographed in 2011.",
+      "selection": "Official photo directly illustrating the named experience. The 2020 filename is not treated as capture evidence; EXIF shows 2011.",
+      "input_dimensions": [
+        2560,
+        1703
+      ],
+      "input_sha256": "51943a186eda62cce717fd869a352425b6560149ac0e1a0e3dab7bec37bc7022",
+      "photograph_not_ai": true,
+      "verified_at": "2026-12-06",
+      "capture_date_evidence": {
+        "type": "Original downloaded JPEG EXIF DateTimeOriginal",
+        "DateTimeOriginal": "2011:12:13 19:31:52",
+        "DateTimeDigitized": "2011:12:13 19:31:52",
+        "DateTime": "2012:01:10 13:10:59",
+        "Artist": "Joachim Loch                        ",
+        "note": "Upload-directory year and output filename date are not capture dates.",
+        "author_name_note": "Official page credits Jochen Loch; JPEG Artist is Joachim Loch. Published credit follows the official press page."
+      },
+      "download_url": "https://www.lucia-weihnachtsmarkt.de/wp-content/uploads/2020/10/Lucia-2020-Mantelheizung-Joachim-Loch-scaled.jpg",
+      "license_evidence": {
+        "source_url": "https://www.lucia-weihnachtsmarkt.de/presse/",
+        "basis": "Official press page expressly permits free publication in print and on the internet (including social media), requiring the market’s stated full name and photographer. This is a press-use permission, not a Creative Commons licence."
+      },
+      "output_dimensions": [
+        1440,
+        958
+      ],
+      "output_bytes": 377134,
+      "variants": [
+        {
+          "file": "assets/images/events/berlin-lucia-mantelheizung-real-20261206-480w.webp",
+          "width": 480,
+          "height": 319,
+          "bytes": 58044
+        },
+        {
+          "file": "assets/images/events/berlin-lucia-mantelheizung-real-20261206-768w.webp",
+          "width": 768,
+          "height": 511,
+          "bytes": 127328
+        }
+      ],
+      "processing": "Proportional resize (if needed) and WebP encoding; no crop, compositing, generated additions or enlargement.",
+      "required_attribution_note": "Display photographer, source link, licence/permission and capture year. State size/WebP conversion."
+    },
+    {
+      "key": "rotes-rathaus-ice-rink",
+      "file": "assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206.webp",
+      "venue_number": 3,
+      "author": "Pascal Volk",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "captured_at": "2018-12-18T18:24:00",
+      "original_title": "Weihnachtsmarkt Berliner Weihnachtszeit am Roten Rathaus (44554579880).jpg",
+      "required_credit": "© 2018 Pascal Volk",
+      "caption_ja": "ネプチューンの噴水を囲むリンクと大観覧車。2018年撮影。",
+      "caption_en": "The skating rink around the Neptune Fountain, with the Ferris wheel beyond. Photographed in 2018.",
+      "selection": "The photograph shows both the rink and Ferris wheel as experiences, rather than reusing a generic street view. Skaters are blurred by the original long exposure.",
+      "input_dimensions": [
+        1280,
+        853
+      ],
+      "input_sha256": "085d3148623552e338ac9649be97411ba8a8c62e8960b660db4c964b425f10cd",
+      "photograph_not_ai": true,
+      "verified_at": "2026-12-06",
+      "capture_date_evidence": {
+        "type": "Commons author-supplied Date and source-page EXIF metadata",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Berliner_Weihnachtszeit_am_Roten_Rathaus_(44554579880).jpg",
+        "captured_at": "2018-12-18T18:24:00"
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Berliner_Weihnachtszeit_am_Roten_Rathaus_(44554579880).jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Weihnachtsmarkt_Berliner_Weihnachtszeit_am_Roten_Rathaus_%2844554579880%29.jpg/1280px-Weihnachtsmarkt_Berliner_Weihnachtszeit_am_Roten_Rathaus_%2844554579880%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Weihnachtsmarkt_Berliner_Weihnachtszeit_am_Roten_Rathaus_%2844554579880%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "license_evidence": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Berliner_Weihnachtszeit_am_Roten_Rathaus_(44554579880).jpg",
+        "basis": "Individual file licensing section, not category-level licensing."
+      },
+      "output_dimensions": [
+        1280,
+        853
+      ],
+      "output_bytes": 217214,
+      "variants": [
+        {
+          "file": "assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 34956
+        },
+        {
+          "file": "assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 78732
+        }
+      ],
+      "processing": "Proportional resize (if needed) and WebP encoding; no crop, compositing, generated additions or enlargement.",
+      "required_attribution_note": "Display photographer, source link, licence/permission and capture year. State WebP/size conversion. CC BY-SA renditions remain under CC BY-SA 2.0."
+    }
+  ]
+}

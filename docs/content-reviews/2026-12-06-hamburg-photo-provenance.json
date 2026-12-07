@@ -1,0 +1,287 @@
+{
+  "article_id": "E037",
+  "slug": "hamburg-christmas-markets-2026-guide",
+  "checked_on": "2026-12-06",
+  "real_photos": [
+    {
+      "role": "hero",
+      "file": "rathaus-rietsch-2024.jpg",
+      "title": "Magical Evening at Hamburg Christmas Market",
+      "venue": "Rathausmarkt",
+      "author": "Frank Rietsch",
+      "source": "https://www.pexels.com/photo/magical-evening-at-hamburg-christmas-market-29570545/",
+      "original": "https://images.pexels.com/photos/29570545/pexels-photo-29570545.jpeg?cs=srgb&dl=pexels-frank-rietsch-135445060-29570545.jpg&fm=jpg",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "capture_date": "2024-11-28",
+      "date_evidence": "Pexels Taken At field and date; camera Canon EOS 750D, 18mm, f/7.1, ISO100, 2.5 seconds.",
+      "visual": "Real night photo with illuminated Rathaus facade, light garlands and decorative market entrance at right; wide pavement foreground, few visitors. Visually matched original to existing square.webp. Recommend hero.",
+      "reuse": "Free website/commercial use and modification. Attribution appreciated rather than mandatory; provide it anyway. No implied endorsement or unaltered stock redistribution.",
+      "dimensions": [
+        6000,
+        4000
+      ],
+      "original_sha256": "790d8f41726a9605d8c1d90ce5f794eaceb2f71adc9dfcbb1f8c22298d834b3b",
+      "processing": "EXIF orientation; proportional Lanczos downscale to 1440, 768 and 480px; WebP quality84. No body-photo crop or generative alteration. OG-only crop to1200×630, JPEG quality88.",
+      "published_files": [
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-768w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-480w.webp",
+        "/assets/img/events/hamburg-rathaus-hero-real-20261206-og.jpg"
+      ]
+    },
+    {
+      "role": "venue_2_jungfernstieg",
+      "file": "jungfernstieg-otrebski-2024.jpg",
+      "title": "Hamburg Jungfernstieg jarmark 1",
+      "venue": "Jungfernstieg",
+      "author": "Andrzej Otrębski",
+      "source": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_jarmark_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hamburg_Jungfernstieg_jarmark_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "capture_date": "2024-11-19",
+      "date_evidence": "Source summary and camera EXIF, 19:10:56. Upload May2026 is not capture date.",
+      "visual": "White stalls and brilliant overhead white lights with people walking along Jungfernstieg. Lake is dark to right; strong actual venue atmosphere.",
+      "reuse": "Credit author and source, link license, state resizing/WebP conversion; derivative photo remains CC BY-SA4.0.",
+      "dimensions": [
+        6000,
+        4000
+      ],
+      "original_sha256": "3d727b051940890ccb6c10fa5cacd11b1e34e7b745f530fc0aa096ed01906738",
+      "processing": "EXIF orientation; proportional Lanczos downscale to 1440, 768 and 480px; WebP quality84. No body-photo crop or generative alteration.",
+      "published_files": [
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206.webp",
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-jungfernstieg-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "role": "experience_lakeside",
+      "file": "jungfernstieg-soluvo-2012.jpg",
+      "title": "Hamburg Jungfernstieg Weihnachtsmarkt",
+      "venue": "Jungfernstieg",
+      "author": "Soluvo",
+      "source": "https://commons.wikimedia.org/wiki/File:Hamburg_Jungfernstieg_Weihnachtsmarkt.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hamburg_Jungfernstieg_Weihnachtsmarkt.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "capture_date": "2012-12-20",
+      "date_evidence": "Source summary and EXIF,19:15.",
+      "visual": "White tents topped by illuminated stars beside Alster waterfront, boats and reflections. Lots of dark sky; preserve actual waterfront context. Good secondary lakeside experience.",
+      "reuse": "Credit author and source, link license, state resizing/WebP conversion; derivative photo remains CC BY-SA4.0.",
+      "dimensions": [
+        4822,
+        3106
+      ],
+      "original_sha256": "912aa11911900d36f80cd134ea2436094e52ea4706be61eaea75493ba3806ca7",
+      "processing": "EXIF orientation; proportional Lanczos downscale to 1440, 768 and 480px; WebP quality84. No body-photo crop or generative alteration.",
+      "published_files": [
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206.webp",
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-alster-waterfront-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "role": "venue_3_santa_pauli",
+      "file": "santa-pauli-suthorn-2024-45.jpg",
+      "title": "Santa Pauli 2024-12-23 45",
+      "venue": "Santa Pauli / Spielbudenplatz",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "source": "https://commons.wikimedia.org/wiki/File:Santa_Pauli_2024-12-23_45.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Santa_Pauli_2024-12-23_45.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "capture_date": "2024-12-23",
+      "date_evidence": "Commons file description, title and metadata. Uploaded29Dec2024.",
+      "visual": "Open market at dusk, shoppers among lit wooden stalls, Spielbudenplatz/Reeperbahn buildings and Tanzende Türme. Suitable main venue photo, more recent and open than rejected 2018 closed entrance. Sky/pavement sizeable; full frame retains scene.",
+      "reuse": "REQUIRED near image: C.Suthorn / cc-by-sa-4.0 / commons.wikimedia.org, with three links to author Creator page, license, and original image file. Include source description separately and state resizing/WebP. Preserve CC BY-SA4 for derivative. Notification only appreciated, not required. Use in editorial article; avoid endorsement. File page has ordinary personality-rights advisory; identifiable people appear incidentally in public market scene.",
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "original_sha256": "670fc66a16f65a9a1bdb7768eb436cfb1711d595bcb883a09c77ac896769a471",
+      "processing": "EXIF orientation; proportional Lanczos downscale to 1440, 768 and 480px; WebP quality84. No body-photo crop or generative alteration.",
+      "published_files": [
+        "/assets/images/events/hamburg-santa-pauli-real-20261206.webp",
+        "/assets/images/events/hamburg-santa-pauli-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-santa-pauli-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "role": "venue_5_fleetinsel",
+      "file": "fleetinsel-dguendel-2010-1.jpg",
+      "title": "Hamburg, Christmas market on the Fleethof, image 1",
+      "venue": "Fleetinsel / Fleethof",
+      "author": "Dguendel",
+      "source": "https://commons.wikimedia.org/wiki/File:Hamburg,_Christmas_market_on_the_Fleethof,_image_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Hamburg%2C_Christmas_market_on_the_Fleethof%2C_image_1.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "capture_date": "2010-12-11",
+      "date_evidence": "Source summary and EXIF17:03.",
+      "coordinates": [
+        53.549417,
+        9.984917
+      ],
+      "visual": "Small cozy market with white tent roofs, stars, garlands, warm stalls and visitors, surrounding Fleetinsel/Fleethof buildings. Canal not in frame; do not claim photo displays canal. Coordinates match Fleetinsel market location.",
+      "reuse": "Choose CC BY3.0 option of dual license. Credit Dguendel, exact title/source, license link, state resizing/WebP conversion.",
+      "dimensions": [
+        2551,
+        1701
+      ],
+      "original_sha256": "ff3a50085b94a2dd38ea8cfb2cbfd2b38020146e173e74e9a36763204ed1b37a",
+      "processing": "EXIF orientation; proportional Lanczos downscale to 1440, 768 and 480px; WebP quality84. No body-photo crop or generative alteration.",
+      "published_files": [
+        "/assets/images/events/hamburg-fleetinsel-real-20261206.webp",
+        "/assets/images/events/hamburg-fleetinsel-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-fleetinsel-real-20261206-480w.webp"
+      ]
+    },
+    {
+      "role": "experience_carousel",
+      "file": "carousel-jeromin-pexels.jpg",
+      "title": "People Walking on Street during Night Time",
+      "venue": "Rathausmarkt (landmark-based identification)",
+      "author": "Niklas Jeromin",
+      "source": "https://www.pexels.com/photo/people-walking-on-street-during-night-time-10549018/",
+      "original": "https://images.pexels.com/photos/10549018/pexels-photo-10549018.jpeg?cs=srgb&dl=pexels-njeromin-10549018.jpg&fm=jpg",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "capture_date": null,
+      "date_evidence": "Pexels upload dated14Dec2021; actual camera date not published and downloaded file EXIF stripped of capture time. Do NOT label captured2021 as known.",
+      "visual": "Beautiful historical carousel at night with long-exposure golden light trails. Käthe Wohlfahrt stall and St.Petri spire in background locate it at Rathausmarkt; spire in background does NOT mean St.Petri market. Good family experience photo.",
+      "reuse": "Pexels permits free commercial/site use and modification; attribution appreciated; provide credit. No implied endorsement. Can be captioned Rathausmarkt carousel archival photo, capture year unconfirmed.",
+      "dimensions": [
+        5260,
+        4000
+      ],
+      "original_sha256": "2a3a66e3d0ce3c80b220ea867b86c1181799943100eac548116aba6ed7bb25ce",
+      "processing": "EXIF orientation; proportional Lanczos downscale to 1440, 768 and 480px; WebP quality84. No body-photo crop or generative alteration.",
+      "published_files": [
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp",
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206-768w.webp",
+        "/assets/images/events/hamburg-rathaus-carousel-real-20261206-480w.webp"
+      ]
+    }
+  ],
+  "existing_real_photo": {
+    "file": "/assets/img/events/hamburg-christmas-markets-2026-guide.webp",
+    "author": "TH:Korr",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburg_Rathausmarkt%2C_Weihnachtsmarkt.jpg",
+    "license": "CC BY 3.0",
+    "capture_year": 2010,
+    "placement": "venue1 only; existing credit entry retained"
+  },
+  "rejected_candidates": [
+    {
+      "source": "https://www.flickr.com/photos/progressionuk/24579380190",
+      "reason": "Exact St.Petri market image but CC BY-NC-ND2.0; unsuitable for commercial-compatible publication without individual permission."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Santa_Pauli_2018_01.jpg",
+      "reason": "Closed coming soon entrance, not a market-open scene."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:St._Petri_abend_2.JPG",
+      "reason": "CCBYSA3.0, Aiwok,4Dec2010, but dark tall church with bus and barely visible stalls. Exact location but visually weak as market image."
+    },
+    {
+      "source": "https://www.weihnachtsmaerkte-hamburg.de/download/",
+      "reason": "Only Gänsemarkt photo downloads byC.Kramer seen; no explicit St.Petri image reuse grant."
+    },
+    {
+      "source": "https://www.hamburger-weihnachtsmarkt.com/kontakt/",
+      "reason": "Press link leads to contact form, no published blanket reuse license for attractive carousel/flyingSanta/food photos."
+    }
+  ],
+  "research_gaps": [
+    {
+      "role": "venue_4_st_petri",
+      "conclusion": "No sufficiently attractive exact-market real image with verified compatible publication rights secured.",
+      "searched": [
+        "Organizer St.Petri page, download page and imprint",
+        "Hamburg.de official venue page",
+        "Hamburg Tourism venue page and its Timo Sommer photos",
+        "Hamburg Marketing Mediaserver rights terms and public asset search",
+        "Commons Christmas-in-Hamburg and church/night/street images",
+        "Pexels, Pixabay and Flickr exact-venue searches"
+      ],
+      "reference_page": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/weihnachtsmarkt-an-der-petri-kirche/",
+      "reference_author": "Timo Sommer",
+      "reference_rights": "No individual public reuse grant/expiry secured. Reference/inspection only; DO NOT PUBLISH original.",
+      "reference_scene": "Red-brown brick buttresses and high narrow Gothic windows directly behind natural-timber pitched-roof stalls, evergreen garlands and warm white string lights; dense visitors, no snow. Actual reference downloaded2500×974 from official displayed image.",
+      "fallback": "Clearly labeled AI illustration allowed by user only after sufficient search. Use physical scene reference without representing it as actual2026 documentation."
+    },
+    {
+      "role": "experience_flying_santa",
+      "conclusion": "No verified freely reusable actual flying performance photo secured; available exact photos on official organizer, tourism byClaudius Schulze, and paidstock.",
+      "reference_page": "https://www.hamburg-tourism.de/magazin/der-fliegende-weihnachtsmann-mit-dem-schlitten-ueber-den-rathausplatz/",
+      "reference_rights": "No public redistribution permission found. Organizer press page goes to contact form. No external messages sent.",
+      "warning": "Pixabay3401619 is STATIC entrance decoration, not flying performance. Carousel Pexels real image is secured and can illustrate family experience, with separate flight description/link."
+    }
+  ],
+  "rights_research": [
+    {
+      "source": "https://marketing.hamburg.de/de/nutzungsbedingungen",
+      "finding": "Ordinary photos terms2d allow journalistic/editorial Hamburg reporting with no advertising link to particular identifiable provider/product. Exact asset must still be currently listed and within any stated duration(5); alteration/cropping barred without permission(7); immediate Mediaserver Hamburg/photographer credit and link to individual image required(8). Tourism website publication does not establish exact asset availability/license/expiry."
+    },
+    {
+      "source": "https://marketing.hamburg.de/de/hamburg-medien-service/hamburg-fotos-footage",
+      "finding": "Photos available for editorial reporting after registration; no account registration/requests performed."
+    },
+    {
+      "source": "https://www.weihnachtsmaerkte-hamburg.de/download/",
+      "finding": "Downloads explicitly titled Gänsemarkt; six2017C.Kramer images, notStPetri; no individual StPetri usage grant."
+    },
+    {
+      "source": "https://www.hamburger-weihnachtsmarkt.com/kontakt/",
+      "finding": "Press navigation leads to contact page, no open photo reuse permission."
+    },
+    {
+      "source": "https://reeperbahn.de/bildrechtnachweis/",
+      "finding": "All published photos copyrighted; written consent required, not reusable just with credit."
+    },
+    {
+      "source": "https://bildarchiv-hamburg.com/",
+      "finding": "Good exact photos but rights requests/licensing required; downloadable previews only for nonpublic drafts."
+    },
+    {
+      "source": "https://www.pexels.com/license/",
+      "finding": "Free commercial/noncommercial use and modification; attribution appreciated, no implied endorsement or unmodified stock redistribution."
+    }
+  ],
+  "ai_illustrations": [
+    {
+      "placement": "Food table: Fischbrötchen",
+      "generator": "OpenAI imagegen tool",
+      "generated_on": "2026-12-06",
+      "prompt": "Use case: product-mockup. Asset type: square food illustration for a Hamburg Christmas market travel guide. Create one realistic food illustration of a north German Fischbrötchen: a crusty oval wheat bread roll cut open, containing appetizing silver-grey herring fillets (Matjes style), thin white onion rings and a small green lettuce leaf. The entire roll must fit inside the frame with generous clean margin, three-quarter angle slightly above, centered on a plain light warm cream seamless background with a subtle soft contact shadow. Gentle studio light from upper left, crisp natural bread crust and moist fish texture, warm and inviting. Match a consistent editorial set of single foods on ivory beige backgrounds, no plates, no props, no hands. No text, letters, labels, branding, watermark or collage. A food illustration, not a document of an actual stall or venue.",
+      "published_files": [
+        "/assets/images/events/hamburg-food-fischbroetchen-ai-20261206.webp",
+        "/assets/images/events/hamburg-food-fischbroetchen-ai-20261206-480w.webp"
+      ],
+      "disclosure": "One shared AI-generated food caption beneath the table. Fish species and garnish vary by stall; the prose makes no documentary claim."
+    },
+    {
+      "placement": "Venue4 St.Petri illustrative fallback",
+      "generator": "OpenAI imagegen tool",
+      "generated_on": "2026-12-06",
+      "prompt": "Use case: illustration-story. Asset type: landscape 3:2 editorial illustration for a Hamburg Christmas market travel guide. Create an attractive clearly painted, realistic architectural illustration (not a documentary photograph) of a cozy small Christmas market beside St. Petri church in central Hamburg. Accurate broad architectural identity: large northern German red-brick Gothic church, narrow tall square brick tower with clocks and a very slender dark copper spire, tall pointed Gothic windows, steep copper-green roof. View at pedestrian level from the small plaza, warm wooden market stalls and evergreen fir trees in foreground, glowing amber lights, small family groups browsing craft stalls. Deep blue winter evening, warm welcoming lights, restrained winter atmosphere. Show the church facade and the small-scale cozy market together without chopping off architectural context; choose a wide calm composition, not a close crop. It is an illustrative scene, not a claim about exact 2026 stall placement. No heavy fantasy elements, no cathedral twin towers, no Hamburg Rathaus, no Ferris wheel, no canals. No words, lettering, labels, logos or watermark. Quality illustration with subtle painterly brush texture, believable architectural proportions and charming details. Keep church and roofs within the composition, landscape orientation.",
+      "published_files": [
+        "/assets/images/events/hamburg-st-petri-illustration-ai-20261206.webp",
+        "/assets/images/events/hamburg-st-petri-illustration-ai-20261206-768w.webp",
+        "/assets/images/events/hamburg-st-petri-illustration-ai-20261206-480w.webp"
+      ],
+      "disclosure": "Direct caption and alt identify AI; caption states not an actual2026 venue/stall-layout photograph. Real-image search and rights exclusions above justify fallback."
+    }
+  ],
+  "shared_existing_illustrations": [
+    "cologne-food-gluehwein-ai-20261205.webp",
+    "cologne-food-bratwurst-ai-20261205.webp",
+    "cologne-food-reibekuchen-ai-20261205.webp",
+    "cologne-food-gebrannte-mandeln-ai-20261205.webp"
+  ],
+  "existing_map": "Retain approved Hamburg JA/EN OSM-positioned illustrated maps; geographic data and AI decoration are disclosed, source attribution retained."
+}

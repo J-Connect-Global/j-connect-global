@@ -13,6 +13,7 @@ const steps = [
   ["English illustration localization", "scripts/test-english-illustrations.mjs"],
   ["Christmas map geographic/artifact contracts", "scripts/test-christmas-maps.mjs"],
   ["Front-matter synchronization", "scripts/sync-content-frontmatter.mjs"],
+  ["Japanese-first heading terms", "scripts/test-japanese-heading-terms.mjs"],
   ["Editorial content quality", "scripts/validate-editorial-content.mjs"],
   ["Article photo credits", "scripts/validate-article-photo-credits.mjs"],
   ["Article image sequence", "scripts/validate-article-images.mjs"],

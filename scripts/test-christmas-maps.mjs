@@ -14,6 +14,18 @@ const document = readJson(`${dataDir}/venues.json`);
 const localizations = readJson(`${dataDir}/image-localizations.json`);
 const cities = document.cities;
 const expectedCities = ['aachen', 'berlin', 'cologne', 'dresden', 'duesseldorf', 'frankfurt', 'hamburg', 'munich', 'neuss', 'nuremberg', 'stuttgart'];
+const approvedIllustrations = {
+  aachen: '/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp',
+  berlin: '/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp',
+  frankfurt: '/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp',
+  cologne: '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp',
+  dresden: '/assets/images/events/dresden-christmas-market-3d-winter-ja-20261206.webp',
+  duesseldorf: '/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp',
+  stuttgart: '/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp',
+  hamburg: '/assets/images/events/hamburg-christmas-market-3d-winter-ja-20261206.webp',
+  nuremberg: '/assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp',
+  munich: '/assets/images/events/munich-christmas-market-3d-winter-ja-20261207.webp'
+};
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); return Boolean(condition); };
 const finite = value => typeof value === 'number' && Number.isFinite(value);
@@ -82,12 +94,12 @@ function checkArticleMap(city, markdown) {
     return;
   }
 
-  // Cologne explicitly restores its previously approved illustration. This
-  // changes only the article selection; all geographic assets are checked below.
+  // The explicitly approved artwork changes only the article selection;
+  // all stored coordinate maps and their geographic evidence are checked below.
   try {
-    assert.equal(cid, 'cologne', 'Only Cologne selects the restored illustration');
+    assert.ok(Object.hasOwn(approvedIllustrations, cid), `${cid}: no approved article illustration`);
     assert.equal(display.kind, 'illustration', `${cid}: unexpected article display kind`);
-    assert.equal(display.path, '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp', `${cid}: article must select the approved 3D illustration`);
+    assert.equal(display.path, approvedIllustrations[cid], `${cid}: article must select the approved 3D illustration`);
     const bytes = fs.readFileSync(path.join(root, display.path));
     const dimensions = rasterDimensions(bytes, display.path);
     assert.deepEqual(dimensions, { width: display.width, height: display.height }, `${cid}: selected illustration dimensions differ from its metadata`);
@@ -96,12 +108,23 @@ function checkArticleMap(city, markdown) {
     check(bytes.length <= 750000 && dimensions.width <= 1440, `${cid}: selected illustration exceeds 750 KB / 1440 px`);
     assert.match(display.sha256, /^[0-9a-f]{64}$/, `${cid}: missing selected illustration hash`);
     assert.equal(createHash('sha256').update(bytes).digest('hex'), display.sha256, `${cid}: selected illustration differs from the approved asset`);
+    if (display.localized) {
+      assert.deepEqual(Object.keys(display.localized), ['en'], `${cid}: the selected illustration must have one English edition`);
+      const english = display.localized.en;
+      assert.equal(localizations[display.path], english.path, `${cid}: article illustration localization differs from its metadata`);
+      const englishBytes = fs.readFileSync(path.join(root, english.path));
+      assert.deepEqual(rasterDimensions(englishBytes, english.path), { width: english.width, height: english.height }, `${cid}: English illustration dimensions differ from metadata`);
+      assert.deepEqual({ width: english.width, height: english.height }, dimensions, `${cid}: localized illustrations must share dimensions`);
+      assert.equal(englishBytes.length, english.bytes, `${cid}: English illustration size differs from metadata`);
+      check(englishBytes.length <= 750000, `${cid}: English illustration exceeds 750 KB`);
+      assert.equal(createHash('sha256').update(englishBytes).digest('hex'), english.sha256, `${cid}: English illustration differs from the approved asset`);
+    }
     const images = [...markdown.matchAll(/^!\[[^\]\n]*\]\((\S+?)(?:\s+"([^"\n]*)")?\)\s*$/gm)];
     const selected = images.filter(match => match[1] === display.path);
     assert.equal(selected.length, 1, `${cid}: selected illustration must appear exactly once in the article`);
     const caption = selected[0][2] ?? '';
     check(caption.includes('AI生成の鳥瞰イラストマップ') && caption.includes('会場の位置は概略') && caption.includes('縮尺・道路・建物は実際と異なります'), `${cid}: illustration caption must disclose its approximate geography`);
-    check(caption.includes('図は8会場を表示') && caption.includes('HEAVENUE（Friesenplatz）は図に含まれていません') && caption.includes('正確な経路は下表の地図リンク'), `${cid}: illustration caption must explain venue coverage and accurate directions`);
+    check(caption.includes('正確な経路は下表の地図リンクをご利用ください'), `${cid}: illustration caption must direct readers to the map links for accurate routes`);
   } catch (error) { errors.push(`${cid}: ${error.message}`); }
 }
 
@@ -219,14 +242,45 @@ function checkSupplementalPlaces(report, city, id) {
   }
 }
 
+function checkDuesseldorfStops(city) {
+  const expected = [
+    ['duesseldorf-wheel-of-vision', 'attraction', 'Wheel of Vision', 51.227027358533, 6.7712849378586],
+    ['duesseldorf-1', 'market', 'Roncalli’s Weihnachtspromenade', 51.226923, 6.771376],
+    ['duesseldorf-2', 'market', 'Altstadt-Markt', 51.225808, 6.772028],
+    ['duesseldorf-3', 'market', 'Märchen-Markt', 51.22633, 6.78037],
+    ['duesseldorf-4', 'market', 'Kö-Bogen-Markt', 51.2276, 6.7834],
+    ['duesseldorf-5', 'market', 'Schadow-Markt', 51.22664, 6.7835],
+    ['duesseldorf-6', 'market', 'The Winter Village', 51.22528, 6.77929]
+  ];
+  assert.deepEqual(city.venues.map(venue => [venue.id, venue.kind, venue.name_de, venue.lat, venue.lon]), expected,
+    'Düsseldorf: the seven article stops must retain their checked identities, kinds and coordinates');
+  assert.deepEqual(city.venues.map(venue => venue.number), [1, 2, 3, 4, 5, 6, 7],
+    'Düsseldorf: the Ferris wheel must be 1 and the six official markets 2–7');
+  assert.equal(city.numbering?.scope, 'article_visit_stops', 'Düsseldorf: numbering must describe article stops, not seven official markets');
+  assert.equal(city.numbering.official_market_count, 6, 'Düsseldorf: the organiser still has six market themes');
+  assert.equal(city.venues.filter(venue => venue.kind === 'market').length, city.numbering.official_market_count);
+  assert.deepEqual(city.numbering.numbered_attraction_ids, ['duesseldorf-wheel-of-vision']);
+  assert.deepEqual((city.supplemental_places ?? []).map(place => place.id).sort(),
+    ['duesseldorf-girardetbruecke', 'duesseldorf-koe-on-ice'],
+    'Düsseldorf: ice skating and Girardetbrücke must remain unnumbered without a duplicate wheel');
+  const wheel = city.venues[0];
+  assert.equal(wheel.coordinate_evidence?.feature_url, 'https://www.openstreetmap.org/relation/7360802');
+  assert.equal(wheel.coordinate_evidence?.point_inside, true);
+  assert.ok(wheel.coordinate_sources.includes('https://www.visitduesseldorf.de/attraktionen/riesenrad-wheel-of-vision-7176a064d7'),
+    'Düsseldorf: numbered wheel must retain its official attraction-coordinate evidence');
+  assert.equal(city.map_legend_ja, '①観覧車／②〜⑦は主催者の6市場');
+  assert.equal(city.map_legend_en, '1: Ferris wheel · 2–7: six market themes');
+}
+
 assert.deepEqual(cities.map(city => city.id ?? city.city).sort(), expectedCities, 'All eleven city maps must be present');
 check(document.scope.individual_city_guides === cities.length, 'City scope count is stale');
 check(document.numbered_count === cities.reduce((sum, city) => sum + city.venues.length + (city.supplementary_venues?.length ?? 0), 0), 'Audited venue count excludes or duplicates a supplementary venue');
 check(Array.isArray(document.coordinate_audit_summary.pending_ids) && document.coordinate_audit_summary.pending_ids.length === 0, 'Coordinate audit still has pending entries');
 check(/OpenStreetMap contributors/.test(document.license.geographic_database) && document.license.geographic_license_url === 'https://www.openstreetmap.org/copyright', 'Geographic attribution/license is missing');
 rejectPending(document);
-assert.deepEqual(Object.keys(localizations).sort(), cities.map(city => urlPath(city.id, 'ja')).sort(), 'English localization catalogue must cover each city exactly once');
-assert.deepEqual(cities.filter(city => city.article_display_image).map(city => city.id).sort(), ['cologne'], 'The approved Cologne illustration selection must remain explicit');
+const localizedArticleMaps = cities.filter(city => city.article_display_image?.localized).map(city => city.article_display_image.path);
+assert.deepEqual(Object.keys(localizations).sort(), [...cities.map(city => urlPath(city.id, 'ja')), ...localizedArticleMaps].sort(), 'English localization catalogue must cover every coordinate map and localized article illustration exactly once');
+assert.deepEqual(cities.filter(city => city.article_display_image).map(city => city.id).sort(), Object.keys(approvedIllustrations).sort(), 'The approved article illustration selections must remain explicit');
 
 let verifiedMaps = 0, checkedPins = 0, largestAsset = 0;
 for (const city of cities) {
@@ -243,7 +297,7 @@ for (const city of cities) {
     check(!Number.isInteger(landmark.number), `${cid}: decorative landmark silently became a numbered venue`);
     checkAnchor(landmark, `${cid} landmark ${landmark.name}`);
   }
-  if(cid==='duesseldorf')assert.deepEqual((city.supplemental_places??[]).map(p=>p.id).sort(),['duesseldorf-girardetbruecke','duesseldorf-koe-on-ice','duesseldorf-wheel-of-vision'],'Düsseldorf must retain the approved supplementary attractions');
+  if (cid === 'duesseldorf') checkDuesseldorfStops(city);
   for(const place of city.supplemental_places??[])checkAnchor(place,`${cid} supplemental ${place.id}`,{named:true,event:true});
   const markdown = fs.readFileSync(path.join(root, city.article_path), 'utf8');
   checkArticleMap(city, markdown);
@@ -265,6 +319,8 @@ for (const city of cities) {
       const report = readJson(`${dataDir}/verification/${cid}-christmas-map-2026-${language}.verification.json`);
       assert.deepEqual(report.canvas, dimensions, `${id}: verification does not match the raster dimensions`);
       check(report.city === cid && report.language === language && report.projection === 'EPSG:3857' && report.north_up === true, `${id}: wrong map identity or orientation`);
+      if (city[`map_legend_${language}`]) check(report.legend_text === city[`map_legend_${language}`] && report.revision_date === city.map_revision_date,
+        `${id}: map legend/revision does not distinguish the numbered attraction from the six official markets`);
       check(finite(report.uniform_scale_px_per_mercator_m) && report.uniform_scale_px_per_mercator_m > 0, `${id}: invalid geographic scale`);
       const bounds = city.rendering?.viewport_bounds ?? geometry.bounds;
       assert.deepEqual(report.geographic_bounds, bounds, `${id}: render bounds differ from the approved geographic view`);
@@ -319,5 +375,5 @@ if (errors.length) {
   console.error(`Christmas map contract failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exitCode = 1;
 } else {
-  console.log(`Christmas map contract passed: ${verifiedMaps} stored localized coordinate rasters, 1 selected article illustration, ${checkedPins} recorded marker placements, rendering drift from audited coordinates <= 0.1 m; no label overlap/clipping; largest coordinate asset ${largestAsset} bytes.`);
+  console.log(`Christmas map contract passed: ${verifiedMaps} stored localized coordinate rasters, ${Object.keys(approvedIllustrations).length} selected article illustrations, ${checkedPins} recorded marker placements, rendering drift from audited coordinates <= 0.1 m; no label overlap/clipping; largest coordinate asset ${largestAsset} bytes.`);
 }

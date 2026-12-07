@@ -1,4 +1,4 @@
-/* Cologne Christmas guide: compact header, numbered venues and illustrated food table. */
+/* Christmas market guides: compact header, numbered venues and illustrated food table. */
   .article-main.article-main--compact{
     padding-top:22px;
   }
@@ -90,9 +90,10 @@
     margin-top:0;
   }
 
-  .article-body h3.venue-heading{
+  .article-body .venue-heading{
     margin:32px 0 14px;
     padding:12px 15px;
+    border-bottom:0;
     border-inline-start:3px solid var(--jc-blue);
     border-radius:0 6px 6px 0;
     background:var(--jc-soft-2);
@@ -129,10 +130,17 @@
     text-decoration:none;
   }
 
-  .article-heading-map svg{
-    width:24px;
-    height:24px;
+  .article-heading-map .article-map-icon{
+    width:32px;
+    height:32px;
     flex:none;
+    object-fit:contain;
+    border:0;
+    border-radius:0;
+  }
+
+  .article-anchor-alias{
+    scroll-margin-top:110px;
   }
 
   .article-body a.article-heading-map:hover{
@@ -143,6 +151,50 @@
     outline:3px solid var(--jc-blue);
     outline-offset:3px;
   }
+
+/* Retain the full Dresden Altmarkt panorama, including the foreground stalls. */
+.article-hero-frame:has(> img[src="/assets/img/events/dresden-christmas-markets-real-20261206.webp"]){
+  aspect-ratio:3 / 2;
+}
+.article-hero-frame > img[src="/assets/img/events/dresden-christmas-markets-real-20261206.webp"]{
+  min-height:0;
+  object-fit:contain;
+}
+
+/* Preserve this portrait's full composition without making the treasury section
+   taller than a desktop viewport. The lightbox still opens its original file. */
+.article-main--compact .article-inline-image-zoom[href="/assets/images/events/aachen-charlemagne-bust-real-20261206.webp"]{
+  max-width:390px;
+  margin-inline:auto;
+}
+
+/* Show the Christmas stalls at the foot of this tall city panorama in the
+   article; the same-page lightbox preserves the complete portrait photograph. */
+.article-main--compact .article-inline-image-zoom[href="/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp"] img{
+  width:100%;
+  aspect-ratio:4 / 3;
+  object-fit:cover;
+  object-position:center bottom;
+}
+
+/* Keep the zoom prompt below the Aachen artwork so it cannot hide a map label
+   or the approximation note, especially in the narrow phone view. */
+.article-main--compact .article-inline-image-zoom:is(
+  [href="/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp"],
+  [href="/assets/images/events/aachen-christmas-market-3d-winter-en-20261206.webp"]
+)::after{
+  position:static;
+  display:block;
+  width:max-content;
+  margin:6px 11px 6px auto;
+  opacity:1;
+}
+
+/* Frankfurt Roßmarkt: keep the tall Christmas pyramid portrait compact. */
+.article-inline-figure:has(img[src$="/frankfurt-rossmarkt-20261206.webp"]){
+  max-width:520px;
+  margin-inline:auto;
+}
 
 /* Food illustrations keep real text beside each image, including on narrow screens. */
 .jc-info-table.article-illustrated-table{

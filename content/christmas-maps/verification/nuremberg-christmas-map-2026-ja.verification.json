@@ -9,6 +9,12 @@
     "east": 11.0844735,
     "north": 49.4565429
   },
+  "source_geographic_bounds": {
+    "west": 11.0720265,
+    "south": 49.451647,
+    "east": 11.0844735,
+    "north": 49.4565429
+  },
   "uniform_scale_px_per_mercator_m": 0.9959423798796391,
   "geography_source": {
     "name": "OpenStreetMap",
@@ -37,6 +43,9 @@
     "width": 1440,
     "height": 1100
   },
+  "rendering": {},
+  "legend_text": "主要会場の位置関係",
+  "revision_date": "2026-12-06",
   "pins": [
     {
       "number": 1,
@@ -44,7 +53,11 @@
       "lat": 49.45369,
       "lon": 11.07735,
       "x": 620.218981270898,
-      "y": 641.5747147081524
+      "y": 641.5747147081524,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 2,
@@ -52,7 +65,11 @@
       "lat": 49.45361,
       "lon": 11.08006,
       "x": 920.6707154434672,
-      "y": 655.2186603647531
+      "y": 655.2186603647531,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 3,
@@ -60,7 +77,11 @@
       "lat": 49.45466,
       "lon": 11.07741,
       "x": 626.8710491864189,
-      "y": 476.14010168346437
+      "y": 476.14010168346437,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 4,
@@ -68,7 +89,11 @@
       "lat": 49.4552303,
       "lon": 11.0770971,
       "x": 592.1805150080781,
-      "y": 378.87325396501996
+      "y": 378.87325396501996,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 5,
@@ -76,7 +101,11 @@
       "lat": 49.4530101,
       "lon": 11.0763508,
       "x": 509.43987692226284,
-      "y": 757.5304882535286
+      "y": 757.5304882535286,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     }
   ],
   "secondary_pins": [],
@@ -217,14 +246,15 @@
     {
       "number": 5,
       "x": 519.4398769222628,
-      "y": 830.0304882535286,
+      "y": 817.5304882535286,
       "w": 299.8000030517578,
-      "h": 75,
+      "h": 100,
       "cost": 34.934847070087834,
-      "title_text": "ホットワインの大鍋",
+      "title_text": "フォイヤーツァンゲンボウレ",
       "place_text": "Feuerzangenbowle · Fleischbrücke",
       "title_lines": [
-        "ホットワインの大鍋"
+        "フォイヤーツァンゲン",
+        "ボウレ"
       ],
       "place_lines": [
         "Feuerzangenbowle · Fleischbrücke"
@@ -234,15 +264,27 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "ホットワインの大鍋",
+          "text": "フォイヤーツァンゲン",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 197.33999633789062,
-          "ascent": 18,
-          "descent": 2,
+          "width": 216.9199981689453,
+          "ascent": 19,
+          "descent": 3,
           "max_width": 241.8000030517578,
-          "baseline_y": 858.0304882535286
+          "baseline_y": 845.5304882535286
+        },
+        {
+          "kind": "title",
+          "text": "ボウレ",
+          "font_size": 22,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "width": 66,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 241.8000030517578,
+          "baseline_y": 870.5304882535286
         },
         {
           "kind": "place",
@@ -254,7 +296,7 @@
           "ascent": 11,
           "descent": 4,
           "max_width": 241.8000030517578,
-          "baseline_y": 886.0304882535286
+          "baseline_y": 898.5304882535286
         }
       ]
     },
@@ -308,8 +350,8 @@
   "overlaps": [],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/nuremberg-christmas-map-2026-ja.webp",
-    "sha256": "4230f1693fb0e50a729b782e7083ca1032abd1ac5727a16150bc8dbb904be4af",
-    "bytes": 299384,
+    "sha256": "e13c79988c21ac1ccd78003dc68cc976bb70b01b8f1ebba244b27a0b02a83e41",
+    "bytes": 298184,
     "width": 1440,
     "height": 1100
   }

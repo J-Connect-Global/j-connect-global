@@ -1,0 +1,85 @@
+{
+  "article_id": "E039",
+  "checked_at": "2026-12-06",
+  "branch": "editorial/xmas-20261206-neuss",
+  "photo_policy": "Distinguish historical venue reference, 2026 market, and AI illustration; CC BY-SA 4.0 derivatives retain attribution and licence.",
+  "photos": [
+    {
+      "placement": "① Münsterplatz",
+      "asset": "assets/images/events/neuss-muensterplatz-market-2007.webp",
+      "variants": [
+        "-480w",
+        "-768w"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_(2007).jpg",
+      "author": "Helmut Wessels (Confessio)",
+      "captured_at": "2007-12-04",
+      "licence": "Public Domain",
+      "licence_url": "https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_(2007).jpg",
+      "modifications": "resized and WebP-converted; original framing retained",
+      "verified": "source and derivative visually matched 2026-12-06",
+      "published_as": "historical market image, not 2026"
+    },
+    {
+      "placement": "③ Freithof landmark",
+      "asset": "assets/img/events/neuss-quirinusmuenster-2025.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Quirinusm%C3%BCnster_Neuss.jpg",
+      "author": "Chris06",
+      "captured_at": "2025-03-16",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "resized and WebP converted",
+      "verified": "source and derivative visually matched 2026-12-06",
+      "published_as": "nearby church landmark, not market"
+    },
+    {
+      "placement": "④ Further landmark",
+      "asset": "assets/images/events/neuss-furth-st-josef-2015.webp",
+      "variants": [
+        "-480w",
+        "-768w"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:St._Josef_(Neuss)_(3).jpg",
+      "author": "Chris06",
+      "captured_at": "2015-12-15",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "cropped, resized and WebP converted",
+      "verified": "source and derivative visually matched 2026-12-06",
+      "published_as": "nearby church landmark, not market"
+    },
+    {
+      "placement": "⑤ Rennbahn context",
+      "asset": "assets/images/events/neuss-racecourse-tribune-2023.webp",
+      "variants": [
+        "-480w",
+        "-768w"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Neuss-Rennbahn-Tribuene.jpg",
+      "author": "Solches",
+      "captured_at": "2023-06-06",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "cropped, resized and WebP converted",
+      "verified": "source and derivative visually matched 2026-12-06",
+      "published_as": "former racecourse context, not 2026 market"
+    }
+  ],
+  "held": [
+    {
+      "asset": "assets/images/events/neuss-am-konvent-street-2023.webp",
+      "reason": "The image depicts Galeria Kaufhof; exact origin/copyright not documented, not the Advent market"
+    },
+    {
+      "asset": "assets/images/events/neuss-freithof-square-2025.webp",
+      "reason": "Spring blossom and source/rights not verified; not a Christmas market image"
+    }
+  ],
+  "ai_assets": [
+    "assets/images/events/neuss-family-experiences-ai-20261206.webp",
+    "assets/images/events/cologne-food-gluehwein-ai-20261205.webp",
+    "assets/images/events/cologne-food-reibekuchen-ai-20261205.webp",
+    "assets/images/events/cologne-food-bratwurst-ai-20261205.webp",
+    "assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp"
+  ]
+}

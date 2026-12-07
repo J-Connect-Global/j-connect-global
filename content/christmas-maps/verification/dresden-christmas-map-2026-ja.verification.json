@@ -9,6 +9,12 @@
     "east": 13.7646254,
     "north": 51.062036
   },
+  "source_geographic_bounds": {
+    "west": 13.7122124,
+    "south": 51.0421004,
+    "east": 13.7646254,
+    "north": 51.062036
+  },
   "uniform_scale_px_per_mercator_m": 0.2365205372874902,
   "geography_source": {
     "name": "OpenStreetMap",
@@ -43,6 +49,9 @@
     "width": 1440,
     "height": 1100
   },
+  "rendering": {},
+  "legend_text": "主要会場の位置関係",
+  "revision_date": "2026-12-06",
   "pins": [
     {
       "number": 1,
@@ -50,7 +59,11 @@
       "lat": 51.049904,
       "lon": 13.738056,
       "x": 710.4450804190392,
-      "y": 663.1898231494429
+      "y": 663.1898231494429,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 2,
@@ -58,7 +71,11 @@
       "lat": 51.05128,
       "lon": 13.74076,
       "x": 781.6396313891313,
-      "y": 605.558222057402
+      "y": 605.558222057402,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 3,
@@ -66,7 +83,11 @@
       "lat": 51.05261,
       "lon": 13.73893,
       "x": 733.4569286245509,
-      "y": 549.8516313682577
+      "y": 549.8516313682577,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 4,
@@ -74,7 +95,11 @@
       "lat": 51.05811,
       "lon": 13.74131,
       "x": 796.1207715643629,
-      "y": 319.4690415758895
+      "y": 319.4690415758895,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     },
     {
       "number": 5,
@@ -82,7 +107,11 @@
       "lat": 51.0458531,
       "lon": 13.7364725,
       "x": 668.7525613874003,
-      "y": 832.8454742997499
+      "y": 832.8454742997499,
+      "radius": 12,
+      "stroke_width": 2.3,
+      "halo_radius": 16,
+      "font_size": 15
     }
   ],
   "secondary_pins": [],
@@ -90,15 +119,15 @@
   "labels": [
     {
       "number": 1,
-      "x": 745.31950352277,
-      "y": 685.7419927626765,
-      "w": 253.8000030517578,
+      "x": 720.4450804190392,
+      "y": 735.6898231494429,
+      "w": 319.3599853515625,
       "h": 75,
-      "cost": 31.060942874931058,
-      "title_text": "シュトリーツェル市",
+      "cost": 36.39887521927405,
+      "title_text": "シュトリーツェルマルクト",
       "place_text": "Striezelmarkt · Altmarkt",
       "title_lines": [
-        "シュトリーツェル市"
+        "シュトリーツェルマルクト"
       ],
       "place_lines": [
         "Striezelmarkt · Altmarkt"
@@ -108,15 +137,15 @@
       "text_measurements": [
         {
           "kind": "title",
-          "text": "シュトリーツェル市",
+          "text": "シュトリーツェルマルクト",
           "font_size": 22,
           "font_family": "Noto Serif CJK JP",
           "font_weight": 700,
-          "width": 195.8000030517578,
-          "ascent": 17,
-          "descent": 2,
-          "max_width": 195.8000030517578,
-          "baseline_y": 713.7419927626765
+          "width": 261.3599853515625,
+          "ascent": 18,
+          "descent": 3,
+          "max_width": 261.3599853515625,
+          "baseline_y": 763.6898231494429
         },
         {
           "kind": "place",
@@ -127,18 +156,18 @@
           "width": 166.22000122070312,
           "ascent": 11,
           "descent": 0,
-          "max_width": 195.8000030517578,
-          "baseline_y": 741.7419927626765
+          "max_width": 261.3599853515625,
+          "baseline_y": 791.6898231494429
         }
       ]
     },
     {
       "number": 2,
-      "x": 851.691801002365,
-      "y": 592.9326451611328,
+      "x": 816.5140544928621,
+      "y": 628.1103916706356,
       "w": 245.02000427246094,
       "h": 75,
-      "cost": 34.9491807057201,
+      "cost": 30.321383550576538,
       "title_text": "ノイマルクトの市",
       "place_text": "Advent auf dem Neumarkt",
       "title_lines": [
@@ -160,7 +189,7 @@
           "ascent": 18,
           "descent": 3,
           "max_width": 187.02000427246094,
-          "baseline_y": 620.9326451611328
+          "baseline_y": 656.1103916706356
         },
         {
           "kind": "place",
@@ -172,7 +201,7 @@
           "ascent": 11,
           "descent": 0,
           "max_width": 187.02000427246094,
-          "baseline_y": 648.9326451611328
+          "baseline_y": 684.1103916706356
         }
       ]
     },
@@ -327,8 +356,8 @@
   "overlaps": [],
   "asset": {
     "path": "assets/images/events/christmas-maps-2026/dresden-christmas-map-2026-ja.webp",
-    "sha256": "ceaaca4c2e12f90cbece10d180187ffdcb7fb429f2ef84fe7ee75206faa31fa5",
-    "bytes": 447778,
+    "sha256": "a9a587c33b41cc36da840c3d697d6e342adb83d75780898531d76d233e92e60b",
+    "bytes": 446256,
     "width": 1440,
     "height": 1100
   }

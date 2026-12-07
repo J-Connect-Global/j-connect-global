@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "city": "aachen",
+  "article_id": "E022",
+  "reviewed_on": "2026-12-06",
+  "kind": "scenic_illustrated_overview",
+  "canvas": {
+    "width": 1440,
+    "height": 960
+  },
+  "geographic_accuracy": "Approximate scene topology only. The labelled image is not an EPSG projection, scale map, site survey, current-weather image, or official stall plan.",
+  "source_artwork": {
+    "path": "content/christmas-maps/artwork/aachen-winter-art-20261206.webp",
+    "sha256": "d8ca4d51a314c066bf6d0eb1c18cb0cbf54e2a596296cead3087a752ba10b7ec",
+    "bytes": 702260,
+    "width": 1440,
+    "height": 960,
+    "artwork_type": "Original AI-generated J-Connect seasonal illustration; no generated text is used."
+  },
+  "reference_style_images": [
+    "assets/images/events/cologne-christmas-market-3d-winter-20261205.webp",
+    "assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp"
+  ],
+  "venue_source": "content/christmas-maps/venues.json",
+  "unchanged_source_coordinates": [
+    {
+      "number": 1,
+      "id": "aachen-1",
+      "latitude": 50.7763889,
+      "longitude": 6.0836944
+    },
+    {
+      "number": 2,
+      "id": "aachen-2",
+      "latitude": 50.77543,
+      "longitude": 6.08386
+    },
+    {
+      "number": 3,
+      "id": "aachen-3",
+      "latitude": 50.77448,
+      "longitude": 6.08406
+    }
+  ],
+  "coordinate_source_sha256": "3fc99224988181f52eb5470625cd17810e47b6411e34f0160ae3cd75a5c47469",
+  "composition_layers": [
+    "Committed text-free scenic artwork",
+    "Deterministic SVG labels, title, leader lines and three numbered pins"
+  ],
+  "manual_topology_review": [
+    "Markt is north of Rathaus; Katschhof is between Rathaus and Dom; Münsterplatz is south/southeast of Dom.",
+    "Elisenbrunnen is southeast of Dom and recognisable by the low central rotunda and lateral colonnades.",
+    "The Dom has a western tower, central octagonal dome and eastern Gothic glazed choir rather than Cologne-style twin towers.",
+    "No Rhine, Ferris wheel, skating rink or adjacent main station has been copied from the comparison cities."
+  ],
+  "font_measurement": "Skia via @napi-rs/canvas; SVG is rasterised with the installed Noto Serif CJK JP and Noto Sans CJK JP fonts.",
+  "languages": {
+    "ja": {
+      "asset": {
+        "path": "assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp",
+        "sha256": "af0fdc94db3eb1ee4cb30af3dbf4d80a13fc8c4e7bb66122ee70e11f505c1393",
+        "bytes": 726192,
+        "width": 1440,
+        "height": 960,
+        "webp_quality": 92
+      },
+      "pins": [
+        {
+          "number": 1,
+          "id": "aachen-1",
+          "source_latitude": 50.7763889,
+          "source_longitude": 6.0836944,
+          "source_coordinate_role": "representative_anchor_not_entrance",
+          "illustration_anchor": {
+            "x": 677,
+            "y": 192,
+            "normalized_x": 0.47013900000000003,
+            "normalized_y": 0.2
+          },
+          "marker_box": {
+            "x": 651,
+            "y": 131,
+            "width": 52,
+            "height": 64
+          },
+          "label_box": {
+            "x": 864,
+            "y": 115,
+            "width": 330,
+            "height": 88
+          },
+          "leader_endpoint": {
+            "x": 864,
+            "y": 159
+          },
+          "placement_method": "Manually reviewed scenic square position; not a projected geographic coordinate."
+        },
+        {
+          "number": 2,
+          "id": "aachen-2",
+          "source_latitude": 50.77543,
+          "source_longitude": 6.08386,
+          "source_coordinate_role": "representative_anchor_not_entrance",
+          "illustration_anchor": {
+            "x": 734,
+            "y": 470,
+            "normalized_x": 0.509722,
+            "normalized_y": 0.489583
+          },
+          "marker_box": {
+            "x": 708,
+            "y": 409,
+            "width": 52,
+            "height": 64
+          },
+          "label_box": {
+            "x": 910,
+            "y": 400,
+            "width": 330,
+            "height": 88
+          },
+          "leader_endpoint": {
+            "x": 910,
+            "y": 444
+          },
+          "placement_method": "Manually reviewed scenic square position; not a projected geographic coordinate."
+        },
+        {
+          "number": 3,
+          "id": "aachen-3",
+          "source_latitude": 50.77448,
+          "source_longitude": 6.08406,
+          "source_coordinate_role": "representative_anchor_not_entrance",
+          "illustration_anchor": {
+            "x": 778,
+            "y": 739,
+            "normalized_x": 0.5402779999999999,
+            "normalized_y": 0.769792
+          },
+          "marker_box": {
+            "x": 752,
+            "y": 678,
+            "width": 52,
+            "height": 64
+          },
+          "label_box": {
+            "x": 490,
+            "y": 816,
+            "width": 345,
+            "height": 88
+          },
+          "leader_endpoint": {
+            "x": 778,
+            "y": 816
+          },
+          "placement_method": "Manually reviewed scenic square position; not a projected geographic coordinate."
+        }
+      ],
+      "label_boxes": [
+        {
+          "id": "brand",
+          "role": "brand",
+          "x": 26,
+          "y": 26,
+          "width": 406,
+          "height": 54
+        },
+        {
+          "id": "title",
+          "role": "title",
+          "x": 24,
+          "y": 94,
+          "width": 438,
+          "height": 163
+        },
+        {
+          "id": "german-ribbon",
+          "role": "subtitle",
+          "x": 27,
+          "y": 276,
+          "width": 429,
+          "height": 43
+        },
+        {
+          "id": "market-1",
+          "role": "market",
+          "x": 864,
+          "y": 115,
+          "width": 330,
+          "height": 88
+        },
+        {
+          "id": "market-2",
+          "role": "market",
+          "x": 910,
+          "y": 400,
+          "width": 330,
+          "height": 88
+        },
+        {
+          "id": "market-3",
+          "role": "market",
+          "x": 490,
+          "y": 816,
+          "width": 345,
+          "height": 88
+        },
+        {
+          "id": "landmark-Aachener Rathaus",
+          "role": "landmark",
+          "x": 437,
+          "y": 334,
+          "width": 128,
+          "height": 31
+        },
+        {
+          "id": "landmark-Aachener Dom",
+          "role": "landmark",
+          "x": 457,
+          "y": 611,
+          "width": 114,
+          "height": 31
+        },
+        {
+          "id": "landmark-Elisenbrunnen",
+          "role": "landmark",
+          "x": 1066,
+          "y": 854,
+          "width": 318,
+          "height": 48
+        },
+        {
+          "id": "north",
+          "role": "compass",
+          "x": 1382,
+          "y": 25,
+          "width": 32,
+          "height": 68
+        },
+        {
+          "id": "disclosure",
+          "role": "disclosure",
+          "x": 1055,
+          "y": 926,
+          "width": 356,
+          "height": 27
+        }
+      ],
+      "text_measurements": [
+        {
+          "text": "J-Connect Germany",
+          "x": 90,
+          "baseline_y": 62,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 26,
+          "text_anchor": "start",
+          "width": 258.05,
+          "ascent": 19,
+          "descent": 7,
+          "maximum_width": 326
+        },
+        {
+          "text": "ドイツ・アーヘン",
+          "x": 240,
+          "baseline_y": 126,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 31,
+          "text_anchor": "middle",
+          "width": 245.52,
+          "ascent": 25,
+          "descent": 3,
+          "maximum_width": 420
+        },
+        {
+          "text": "クリスマスマーケット",
+          "x": 240,
+          "baseline_y": 182,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 38,
+          "text_anchor": "middle",
+          "width": 375.82,
+          "ascent": 31,
+          "descent": 4,
+          "maximum_width": 435
+        },
+        {
+          "text": "ガイド",
+          "x": 240,
+          "baseline_y": 246,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 57,
+          "text_anchor": "middle",
+          "width": 169.29,
+          "ascent": 47,
+          "descent": 5,
+          "maximum_width": 420
+        },
+        {
+          "text": "Aachener Weihnachtsmarkt",
+          "x": 241.5,
+          "baseline_y": 305,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 23,
+          "text_anchor": "middle",
+          "width": 327.5,
+          "ascent": 20,
+          "descent": 0,
+          "maximum_width": 390
+        },
+        {
+          "text": "市庁舎前広場",
+          "x": 1029,
+          "baseline_y": 153,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 30,
+          "text_anchor": "middle",
+          "width": 180,
+          "ascent": 26,
+          "descent": 6,
+          "maximum_width": 302
+        },
+        {
+          "text": "Markt",
+          "x": 1029,
+          "baseline_y": 183,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 600,
+          "font_size": 21,
+          "text_anchor": "middle",
+          "width": 64.74,
+          "ascent": 18,
+          "descent": 0,
+          "maximum_width": 302
+        },
+        {
+          "text": "カッチュホーフ",
+          "x": 1075,
+          "baseline_y": 438,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 30,
+          "text_anchor": "middle",
+          "width": 207.3,
+          "ascent": 25,
+          "descent": 3,
+          "maximum_width": 302
+        },
+        {
+          "text": "Katschhof",
+          "x": 1075,
+          "baseline_y": 468,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 600,
+          "font_size": 21,
+          "text_anchor": "middle",
+          "width": 108.84,
+          "ascent": 18,
+          "descent": 0,
+          "maximum_width": 302
+        },
+        {
+          "text": "ミュンスター広場",
+          "x": 662.5,
+          "baseline_y": 854,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 30,
+          "text_anchor": "middle",
+          "width": 238.5,
+          "ascent": 25,
+          "descent": 3,
+          "maximum_width": 317
+        },
+        {
+          "text": "Münsterplatz",
+          "x": 662.5,
+          "baseline_y": 884,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 600,
+          "font_size": 21,
+          "text_anchor": "middle",
+          "width": 142.97,
+          "ascent": 18,
+          "descent": 6,
+          "maximum_width": 317
+        },
+        {
+          "text": "市庁舎",
+          "x": 501,
+          "baseline_y": 356,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 18,
+          "text_anchor": "middle",
+          "width": 54,
+          "ascent": 16,
+          "descent": 3,
+          "maximum_width": 114
+        },
+        {
+          "text": "大聖堂",
+          "x": 514,
+          "baseline_y": 633,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 18,
+          "text_anchor": "middle",
+          "width": 54,
+          "ascent": 17,
+          "descent": 2,
+          "maximum_width": 100
+        },
+        {
+          "text": "Elisenbrunnen",
+          "x": 1225,
+          "baseline_y": 886,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 24,
+          "text_anchor": "middle",
+          "width": 182.47,
+          "ascent": 20,
+          "descent": 0,
+          "maximum_width": 304
+        },
+        {
+          "text": "N",
+          "x": 1398,
+          "baseline_y": 44,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 23,
+          "text_anchor": "middle",
+          "width": 18.74,
+          "ascent": 17,
+          "descent": 0,
+          "maximum_width": 30
+        },
+        {
+          "text": "AIイラスト・位置は概略です",
+          "x": 1233,
+          "baseline_y": 945,
+          "font_family": "Noto Sans CJK JP",
+          "font_weight": 600,
+          "font_size": 16,
+          "text_anchor": "middle",
+          "width": 207.22,
+          "ascent": 12,
+          "descent": 0,
+          "maximum_width": 336
+        }
+      ],
+      "layout_checks": {
+        "all_boxes_inside_canvas": true,
+        "label_box_overlaps": [],
+        "pin_label_overlaps": [],
+        "market_labels_obscuring_landmarks": [],
+        "text_overflows": []
+      }
+    },
+    "en": {
+      "asset": {
+        "path": "assets/images/events/aachen-christmas-market-3d-winter-en-20261206.webp",
+        "sha256": "42110fba9711699a5e47b05dd691bcdc519cb19743e703ce2e6114d3a4932c4d",
+        "bytes": 728266,
+        "width": 1440,
+        "height": 960,
+        "webp_quality": 92
+      },
+      "pins": [
+        {
+          "number": 1,
+          "id": "aachen-1",
+          "source_latitude": 50.7763889,
+          "source_longitude": 6.0836944,
+          "source_coordinate_role": "representative_anchor_not_entrance",
+          "illustration_anchor": {
+            "x": 677,
+            "y": 192,
+            "normalized_x": 0.47013900000000003,
+            "normalized_y": 0.2
+          },
+          "marker_box": {
+            "x": 651,
+            "y": 131,
+            "width": 52,
+            "height": 64
+          },
+          "label_box": {
+            "x": 864,
+            "y": 115,
+            "width": 330,
+            "height": 88
+          },
+          "leader_endpoint": {
+            "x": 864,
+            "y": 159
+          },
+          "placement_method": "Manually reviewed scenic square position; not a projected geographic coordinate."
+        },
+        {
+          "number": 2,
+          "id": "aachen-2",
+          "source_latitude": 50.77543,
+          "source_longitude": 6.08386,
+          "source_coordinate_role": "representative_anchor_not_entrance",
+          "illustration_anchor": {
+            "x": 734,
+            "y": 470,
+            "normalized_x": 0.509722,
+            "normalized_y": 0.489583
+          },
+          "marker_box": {
+            "x": 708,
+            "y": 409,
+            "width": 52,
+            "height": 64
+          },
+          "label_box": {
+            "x": 910,
+            "y": 400,
+            "width": 330,
+            "height": 88
+          },
+          "leader_endpoint": {
+            "x": 910,
+            "y": 444
+          },
+          "placement_method": "Manually reviewed scenic square position; not a projected geographic coordinate."
+        },
+        {
+          "number": 3,
+          "id": "aachen-3",
+          "source_latitude": 50.77448,
+          "source_longitude": 6.08406,
+          "source_coordinate_role": "representative_anchor_not_entrance",
+          "illustration_anchor": {
+            "x": 778,
+            "y": 739,
+            "normalized_x": 0.5402779999999999,
+            "normalized_y": 0.769792
+          },
+          "marker_box": {
+            "x": 752,
+            "y": 678,
+            "width": 52,
+            "height": 64
+          },
+          "label_box": {
+            "x": 490,
+            "y": 816,
+            "width": 345,
+            "height": 88
+          },
+          "leader_endpoint": {
+            "x": 778,
+            "y": 816
+          },
+          "placement_method": "Manually reviewed scenic square position; not a projected geographic coordinate."
+        }
+      ],
+      "label_boxes": [
+        {
+          "id": "brand",
+          "role": "brand",
+          "x": 26,
+          "y": 26,
+          "width": 406,
+          "height": 54
+        },
+        {
+          "id": "title",
+          "role": "title",
+          "x": 24,
+          "y": 94,
+          "width": 438,
+          "height": 163
+        },
+        {
+          "id": "german-ribbon",
+          "role": "subtitle",
+          "x": 27,
+          "y": 276,
+          "width": 429,
+          "height": 43
+        },
+        {
+          "id": "market-1",
+          "role": "market",
+          "x": 864,
+          "y": 115,
+          "width": 330,
+          "height": 88
+        },
+        {
+          "id": "market-2",
+          "role": "market",
+          "x": 910,
+          "y": 400,
+          "width": 330,
+          "height": 88
+        },
+        {
+          "id": "market-3",
+          "role": "market",
+          "x": 490,
+          "y": 816,
+          "width": 345,
+          "height": 88
+        },
+        {
+          "id": "landmark-Aachener Rathaus",
+          "role": "landmark",
+          "x": 437,
+          "y": 334,
+          "width": 128,
+          "height": 31
+        },
+        {
+          "id": "landmark-Aachener Dom",
+          "role": "landmark",
+          "x": 457,
+          "y": 611,
+          "width": 114,
+          "height": 31
+        },
+        {
+          "id": "landmark-Elisenbrunnen",
+          "role": "landmark",
+          "x": 1066,
+          "y": 854,
+          "width": 318,
+          "height": 48
+        },
+        {
+          "id": "north",
+          "role": "compass",
+          "x": 1382,
+          "y": 25,
+          "width": 32,
+          "height": 68
+        },
+        {
+          "id": "disclosure",
+          "role": "disclosure",
+          "x": 1055,
+          "y": 926,
+          "width": 356,
+          "height": 27
+        }
+      ],
+      "text_measurements": [
+        {
+          "text": "J-Connect Germany",
+          "x": 90,
+          "baseline_y": 62,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 26,
+          "text_anchor": "start",
+          "width": 258.05,
+          "ascent": 19,
+          "descent": 7,
+          "maximum_width": 326
+        },
+        {
+          "text": "Aachen",
+          "x": 240,
+          "baseline_y": 132,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 45,
+          "text_anchor": "middle",
+          "width": 171.59,
+          "ascent": 38,
+          "descent": 1,
+          "maximum_width": 420
+        },
+        {
+          "text": "Christmas",
+          "x": 240,
+          "baseline_y": 191,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 54,
+          "text_anchor": "middle",
+          "width": 281.77,
+          "ascent": 45,
+          "descent": 1,
+          "maximum_width": 420
+        },
+        {
+          "text": "Market Guide",
+          "x": 240,
+          "baseline_y": 246,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 47,
+          "text_anchor": "middle",
+          "width": 324.25,
+          "ascent": 39,
+          "descent": 1,
+          "maximum_width": 420
+        },
+        {
+          "text": "Aachener Weihnachtsmarkt",
+          "x": 241.5,
+          "baseline_y": 305,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 23,
+          "text_anchor": "middle",
+          "width": 327.5,
+          "ascent": 20,
+          "descent": 0,
+          "maximum_width": 390
+        },
+        {
+          "text": "Town Hall square",
+          "x": 1029,
+          "baseline_y": 153,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 29,
+          "text_anchor": "middle",
+          "width": 257.69,
+          "ascent": 24,
+          "descent": 8,
+          "maximum_width": 302
+        },
+        {
+          "text": "Markt",
+          "x": 1029,
+          "baseline_y": 183,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 600,
+          "font_size": 21,
+          "text_anchor": "middle",
+          "width": 64.74,
+          "ascent": 18,
+          "descent": 0,
+          "maximum_width": 302
+        },
+        {
+          "text": "Katschhof",
+          "x": 1075,
+          "baseline_y": 454,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 29,
+          "text_anchor": "middle",
+          "width": 150.31,
+          "ascent": 25,
+          "descent": 0,
+          "maximum_width": 302
+        },
+        {
+          "text": "Münsterplatz",
+          "x": 662.5,
+          "baseline_y": 870,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 29,
+          "text_anchor": "middle",
+          "width": 197.43,
+          "ascent": 24,
+          "descent": 8,
+          "maximum_width": 317
+        },
+        {
+          "text": "Town Hall",
+          "x": 501,
+          "baseline_y": 356,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 18,
+          "text_anchor": "middle",
+          "width": 93.24,
+          "ascent": 15,
+          "descent": 0,
+          "maximum_width": 114
+        },
+        {
+          "text": "Cathedral",
+          "x": 514,
+          "baseline_y": 633,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 18,
+          "text_anchor": "middle",
+          "width": 90.29,
+          "ascent": 15,
+          "descent": 0,
+          "maximum_width": 100
+        },
+        {
+          "text": "Elisenbrunnen",
+          "x": 1225,
+          "baseline_y": 886,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 24,
+          "text_anchor": "middle",
+          "width": 182.47,
+          "ascent": 20,
+          "descent": 0,
+          "maximum_width": 304
+        },
+        {
+          "text": "N",
+          "x": 1398,
+          "baseline_y": 44,
+          "font_family": "Noto Serif CJK JP",
+          "font_weight": 700,
+          "font_size": 23,
+          "text_anchor": "middle",
+          "width": 18.74,
+          "ascent": 17,
+          "descent": 0,
+          "maximum_width": 30
+        },
+        {
+          "text": "AI illustration · Approximate locations",
+          "x": 1233,
+          "baseline_y": 945,
+          "font_family": "Noto Sans CJK JP",
+          "font_weight": 600,
+          "font_size": 15,
+          "text_anchor": "middle",
+          "width": 281.33,
+          "ascent": 13,
+          "descent": 4,
+          "maximum_width": 336
+        }
+      ],
+      "layout_checks": {
+        "all_boxes_inside_canvas": true,
+        "label_box_overlaps": [],
+        "pin_label_overlaps": [],
+        "market_labels_obscuring_landmarks": [],
+        "text_overflows": []
+      }
+    }
+  },
+  "shared_layout_check": "Japanese and English pin anchors and label boxes are identical."
+}

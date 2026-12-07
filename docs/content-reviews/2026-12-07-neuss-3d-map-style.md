@@ -1,0 +1,10 @@
+# Neuss E039 — 3D winter illustrated map (2026-12-07)
+
+STATE: ARTWORK AND SOURCE CANDIDATE — final standard build, generated-output parity, exact-head CI and responsive screenshot review pending. This branch is staged on the Munich candidate containing latest main; do not merge until #700 is published and the final main is incorporated.
+
+- Original AI-generated unlabeled Neuss winter-night diorama, then deterministic JA/EN overlays. Actual adopted Cologne and Düsseldorf artwork and audited original Neuss map were inspected. Both editions visually reviewed. Numbered artistic anchors (1440×960): ① (570,754), ② (226,569), ③ (943,690), ④ (145,267), ⑤ (1207,482). No scale or compass is asserted; oblique perspective, architectural detail and distance compression are illustrative. ④ is far northwest; 2.8758 km straight-line distance from ①, rounded to 2.9 km. ⑤ is east/southeast of the centre geographically; the oblique image places it upper-right. Quirinus-Münster, St. Josef and Obertor are stylised, not exact photographic reconstructions.
+- ③ ended Nov 29 and ④ ended Dec 6 (gray pins and explicit labels); ⑤ shows the remaining Dec 12–13 and Dec 19–20 weekends as of Dec 7. Original article #690/#697 dates, photos, rights, published metadata, coordinate map assets, audited OSM geometry and exact navigation links are preserved.
+- JA: /assets/images/events/neuss-christmas-market-3d-winter-ja-20261207.webp, 1440 × 960, 618846 bytes, SHA-256 2c751bc21f7ccb1e761bc2cf3f4428ff110bc7ef08b6062ae80cd3dfe06ac20c.
+- EN: /assets/images/events/neuss-christmas-market-3d-winter-en-20261207.webp, 1440 × 960, 616566 bytes, SHA-256 2012f1728f03feaddc50f5ad1c2284c7d814098a2404a9e112f09616fa5143dd.
+- SHA-256 and exact Git blob IDs verified through temporary private Drive transfer; transfer files moved to Trash immediately after verified GitHub blob creation. No public sharing or added paid service.
+- Pending: regenerate generated HTML using standard npm run build, standard validate/CI and 12 responsive map/lightbox evidence screenshots, final main/Pages/manifest and live bilingual URLs/assets checks.

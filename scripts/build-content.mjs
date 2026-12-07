@@ -419,6 +419,8 @@ function normalizeItem(type, item, index) {
     image_src: imageSrc,
     image_alt: imageAlt,
     image_caption: firstNonEmpty(frontmatter.image_caption, item.image_caption, item.imageCaption),
+    hero_aspect_ratio: firstNonEmpty(frontmatter.hero_aspect_ratio, item.hero_aspect_ratio),
+    hero_image_position: firstNonEmpty(frontmatter.hero_image_position, item.hero_image_position),
     article_standard: firstNonEmpty(frontmatter.article_standard, item.article_standard),
     image_credit: firstNonEmpty(frontmatter.image_credit, item.image_credit, item.imageCredit),
     review: normalizeReview(item)
@@ -592,13 +594,24 @@ function renderArticleBodyHtml(type, item, bodyHtml) {
   return bodyHtml;
 }
 
+// Optional display-only metadata shared by both JA hero renderers and inherited
+// by the English build. Leave default markup unchanged for existing articles.
+function renderArticleHeroFrameAttributes(item) {
+  const ratio = firstNonEmpty(item.hero_aspect_ratio);
+  if (ratio && !['16:9', '3:2', '4:3', 'original'].includes(ratio)) {
+    throw new Error(`${item.slug}: unsupported hero_aspect_ratio: ${ratio}`);
+  }
+  const position = firstNonEmpty(item.hero_image_position);
+  return `${ratio ? ` data-hero-aspect="${escapeAttribute(ratio)}"` : ''}${position ? ` style="--article-hero-position:${escapeHtml(position)}"` : ''}`;
+}
+
 function renderArticleHeroFigure(item) {
   const src = resolveContentImage(item);
   const alt = getArticleImageAlt(item);
   const caption = firstNonEmpty(item.hero_image_caption);
   const photoCredit = renderArticlePhotoCredit(src);
   return `<figure class="article-hero-figure">
-  <div class="article-hero-frame"${firstNonEmpty(item.hero_image_position) ? ` style="--article-hero-position:${escapeHtml(firstNonEmpty(item.hero_image_position))}"` : ''}>
+  <div class="article-hero-frame"${renderArticleHeroFrameAttributes(item)}>
     <img ${renderArticleImageAttributes(src, alt, 'article-hero-image', 'eager')}>
   </div>
 ${caption || photoCredit ? `  <figcaption>${escapeHtml(caption)}${photoCredit}</figcaption>` : ''}
@@ -3497,7 +3510,7 @@ function renderArticleHeroMedia(type, item) {
     : '';
 
   return `<figure class="article-hero-media">
-  <div class="article-hero-frame"${firstNonEmpty(item.hero_image_position) ? ` style="--article-hero-position:${escapeHtml(firstNonEmpty(item.hero_image_position))}"` : ''}>
+  <div class="article-hero-frame"${renderArticleHeroFrameAttributes(item)}>
     <img ${renderArticleImageAttributes(src, alt, 'article-hero-image', 'eager')}>
   </div>${caption}
 </figure>`;

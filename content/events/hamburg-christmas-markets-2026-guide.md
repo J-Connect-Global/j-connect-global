@@ -73,7 +73,7 @@ image_credit: "Frank Rietsch / Pexels License"
 
 ①②④は中心街で組み合わせやすく、⑤はそこから南西の運河沿いへ。③はさらに西側なので、地下鉄やS-Bahnで移動すると負担を抑えられます。下表の徒歩時間は駅からの移動だけの編集部目安で、信号待ち・混雑・市場での滞在は含みません。
 
-![ハンブルクのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/hamburg-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+![雪景色のハンブルクを描いた立体イラストマップ。クリスマスマーケット5会場と湖・運河・港](/assets/images/events/hamburg-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 
 | 行き先 | 最寄り駅・地図 | 駅からの徒歩目安 |
 | --- | --- | --- |

@@ -171,12 +171,16 @@ for (const edition of ['ja', 'en']) {
     expect(await headings.evaluateAll(items => new Set(items.map(item => item.nextElementSibling.querySelector('img')?.getAttribute('src'))).size),
       'Each venue needs its own location image').toBe(5);
 
-    const map = article.locator(`img[src="/assets/images/events/christmas-maps-2026/hamburg-christmas-map-2026-${edition}.webp"]`);
+    const map = article.locator(`img[src="/assets/images/events/hamburg-christmas-market-3d-winter-${edition}-20261206.webp"]`);
     await expect(map).toHaveCount(1);
-    await expect(article.locator(`img[src$="hamburg-christmas-map-2026-${edition === 'ja' ? 'en' : 'ja'}.webp"]`)).toHaveCount(0);
+    await expect(map).toHaveAttribute('width', '1440');
+    await expect(map).toHaveAttribute('height', '960');
+    await expect(article.locator(`img[src$="hamburg-christmas-market-3d-winter-${edition === 'ja' ? 'en' : 'ja'}-20261206.webp"]`)).toHaveCount(0);
     const mapFigure = map.locator('xpath=ancestor::figure[1]');
     await expect(mapFigure.locator('figcaption')).toContainText(/AI/);
     await expect(mapFigure.locator('figcaption')).toContainText('OpenStreetMap');
+    await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
     // Keep the detailed timetable as the single visible date reference. The
     // retained SVG is maintained for existing direct links, not repeated here.
     await expect(article.locator('img[src*="hamburg-christmas-markets-2026-periods.svg"]')).toHaveCount(0);
@@ -237,7 +241,7 @@ for (const edition of ['ja', 'en']) {
     await openGuide(page, edition);
     const url = page.url();
     const tabCount = context.pages().length;
-    const mapAsset = `/assets/images/events/christmas-maps-2026/hamburg-christmas-map-2026-${edition}.webp`;
+    const mapAsset = `/assets/images/events/hamburg-christmas-market-3d-winter-${edition}-20261206.webp`;
     const mapLink = page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`);
     const firstPhoto = page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom');
     const foodLink = page.locator('table.article-illustrated-table a.article-inline-image-zoom').first();
@@ -254,7 +258,16 @@ for (const edition of ['ja', 'en']) {
       await expect(dialog.locator('img')).toHaveAttribute('src', new URL(source, url).href);
       await expect.poll(() => dialog.locator('img').evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await expect(dialog.getByRole('button', { name: edition === 'ja' ? '画像を閉じる' : 'Close image' })).toBeFocused();
-      if (index === 0) await saveScreenshot(page, testInfo, edition, 'map-lightbox');
+      if (index === 0) {
+        expect(await dialog.locator('img').evaluate(node => ({ width: node.naturalWidth, height: node.naturalHeight }))).toEqual({ width: 1440, height: 960 });
+        expect(await dialog.locator('img').evaluate(node => node.getBoundingClientRect().width)).toBeLessThanOrEqual(page.viewportSize().width);
+        await saveScreenshot(page, testInfo, edition, 'map-lightbox');
+        const actual = dialog.getByRole('button', { name: edition === 'ja' ? '原寸表示' : 'Actual size' });
+        await actual.click();
+        await expect(actual).toHaveAttribute('aria-pressed', 'true');
+        await expect.poll(() => dialog.locator('img').evaluate(node => Math.round(node.getBoundingClientRect().width))).toBe(1440);
+        await dialog.getByRole('button', { name: edition === 'ja' ? '全体表示' : 'Fit to screen' }).click();
+      }
       await page.keyboard.press('Escape');
       await expect(dialog).not.toBeVisible();
       await expect(trigger).toBeFocused();

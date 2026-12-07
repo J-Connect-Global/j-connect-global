@@ -3010,6 +3010,23 @@
       "article_path": "content/events/hamburg-christmas-markets-2026-guide.md",
       "article_path_en": "content/english/events/hamburg-christmas-markets-2026-guide.json",
       "article_url_en": "https://j-connect-global.com/germany/en/events/hamburg-christmas-markets-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/hamburg-christmas-market-3d-winter-ja-20261206.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 736148,
+        "sha256": "9a8baf99a7b23fd990791728c744da05ebb74031681f1dc9c5370243988758a9",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/hamburg-christmas-market-3d-winter-en-20261206.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 734950,
+            "sha256": "140a29651630a5770a4c2240b2cbbf38cb66abeacd6f3e50ad55fe828dba2d30"
+          }
+        }
+      },
       "event_information_checked_on": "2026-12-06"
     },
     {

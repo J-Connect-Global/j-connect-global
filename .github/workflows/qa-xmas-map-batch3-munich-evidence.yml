@@ -1,0 +1,57 @@
+name: Munich map supplemental visual evidence
+on:
+  push:
+    branches:
+      - qa/xmas-map-style-batch3-munich-20261207
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '8cd4f84ebe689ea1be2643aa25855600ec808a2c'
+          fetch-depth: 2
+      - name: Verify exact candidate SHA and parent base
+        run: |
+          test "$(git rev-parse HEAD)" = "8cd4f84ebe689ea1be2643aa25855600ec808a2c"
+          test "$(git rev-parse HEAD^1)" = "86d7fb12f49729493b7a4caf5674ec29ce71fc78"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Standard metadata checks
+        run: |
+          git fetch --no-tags --depth=1 origin 86d7fb12f49729493b7a4caf5674ec29ce71fc78
+          node scripts/check-content-metadata-regression.mjs --base-ref "86d7fb12f49729493b7a4caf5674ec29ce71fc78"
+      - name: Standard build and committed output parity
+        run: |
+          npm run build
+          git diff --exit-code
+      - name: Standard deterministic validation
+        run: npm run validate
+      - run: npx playwright install --with-deps chromium
+      - name: Run existing Munich suite across all three viewport projects
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/munich-results
+        run: npx playwright test --config=playwright.config.mjs 'munich-guide.english-edition.mjs'
+      - name: Collect only map and lightbox screenshots (12 expected)
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p "${RUNNER_TEMP}/munich-evidence"
+          find "${RUNNER_TEMP}/munich-results" -type f \( -name '*-map.png' -o -name '*-map-lightbox.png' \) -exec cp '{}' "${RUNNER_TEMP}/munich-evidence/" \;
+          find "${RUNNER_TEMP}/munich-evidence" -type f -name '*.png' -printf '%f\n' | sort
+          test "$(find "${RUNNER_TEMP}/munich-evidence" -type f -name '*.png' | wc -l)" -eq 12
+          printf '%s\n' "8cd4f84ebe689ea1be2643aa25855600ec808a2c" > "${RUNNER_TEMP}/munich-evidence/tested-candidate-sha.txt"
+      - name: Upload compact map screenshot evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: munich-map-visual-evidence
+          path: ${{ runner.temp }}/munich-evidence
+          if-no-files-found: error
+          retention-days: 7

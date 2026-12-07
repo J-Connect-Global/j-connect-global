@@ -1,0 +1,44 @@
+# Article hero display (JA / EN)
+
+## Scope and defaults
+
+Only `.article-hero-frame > .article-hero-image` is affected. Keep thumbnail/card/OG images, article-header markup, captions, photo credits, source files, responsive srcset and the original-image lightbox unchanged.
+
+- Event detail URLs (excluding news and columns): 3:2.
+- Sightseeing and travel guides (existing travel back link or reader breadcrumb): 3:2.
+- All other articles, including news, administration, learning and editorial columns: 16:9.
+- A fixed-ratio frame reserves the image box before decoding; object-fit: cover preserves the photo's proportions. In original mode, use the image's intrinsic dimensions and no crop. Use dimensioned WebP assets wherever possible.
+- SVGs and raster assets with map/diagram/infographic/route-overview naming default to original. Explicitly set original for any other information-bearing hero. Review labels at phone width.
+
+## Optional editorial metadata
+
+Set the values in the existing Markdown front matter (or its existing registry entry when managed there); do not create a second position field.
+
+```yaml
+hero_aspect_ratio: "4:3"      # 16:9 | 3:2 | 4:3 | original
+hero_image_position: "50% 20%" # existing CSS object-position field; x then y
+```
+
+Omit the aspect field to use the category default. Invalid ratios fail the build. Do not select a crop mode for maps unless all information is visible. The same fields are used by both Hero renderers and copied into the EN HTML during the normal build; no separate EN ratio or position is needed. A source-image override applies only to the named image, so replacement photos return to the default unless an explicit metadata override is present.
+
+## First-pass composition review (2026-12-07)
+
+| Photo | Policy | Reason |
+| --- | --- | --- |
+| UAE Burj Khalifa | original, max 560px desktop frame | Tower's top and lower facade require a portrait view; avoid a tall full-width desktop hero |
+| Jordan, Armenia, Kenya | 4:3 | Preserve rock-carved facade, dome/finial, animal legs; existing Kenya source already clips the animal at the edge |
+| Zambia, Zimbabwe | 4:3 | Preserve cliff and waterfall / rainbow |
+| Turkey | 3:2, 50% 0% | Keep the highest balloon; crop some foreground |
+| Egypt | 3:2, 50% 65% | Keep pyramids and foreground road |
+| Dresden | original | Full Altmarkt, tower and stalls |
+| Munich | original | Preserve the previously approved market composition and existing browser contract |
+| Regional cuisine | original (native 2:1, intentional exception) | Keep both plates and the side composition; not a forced panoramic default |
+
+The inventory test reads all published registry routes in both generated languages, checks dimensions/classification, and reports geometry-based crop candidates (>15% of an image dimension). It is not a substitute for checking the composition of each candidate. First-pass human/visual review covers the cited photos; remaining candidates must be checked before declaring all photos individually reviewed. Add further source-specific or article metadata exceptions only after inspection.
+
+## QA and release
+
+- `npm run build`, `npm run validate` and standard CI.
+- `npx playwright test --config=playwright.config.mjs article-hero-layout.english-edition.mjs`: inventory of published JA/EN routes, representative desktop/tablet/mobile light/dark layouts, metadata overrides, source-image lightbox, and before/after image-decode box reservation.
+- Check browser logs for the geometric crop candidate report. The generated source, credit, license and OG metadata must remain unchanged.
+- Verify representative production routes and deployment manifest only after successful CI and merge. Do not merge on an incomplete or failing gate.

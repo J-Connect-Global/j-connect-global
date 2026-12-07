@@ -36,6 +36,9 @@ for (const edition of ['ja', 'en']) {
     const header = page.locator('header.article-header');
     const article = page.locator('.article-body');
     await expect(header).toHaveClass(/article-header--compact/);
+    await expect(header).toHaveClass(/article-header--standard/);
+    await expect(header.locator('.article-header-actions .article-ai-link')).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
+    await expect(header.getByRole('button', { name: /チェックリストに追加|Add to checklist/ })).toHaveCount(0);
     await expect(header.locator('h1')).toHaveText(edition === 'ja'
       ? 'ニュルンベルクのクリスマスマーケット完全ガイド'
       : 'Nuremberg Christmas markets: complete guide');
@@ -45,14 +48,14 @@ for (const edition of ['ja', 'en']) {
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /11月/ : /November/i })).toHaveCount(0);
     const actions = header.locator('[data-article-actions]');
     const controls = actions.locator('[data-share-trigger], .jcr-article-actions button, .jcr-article-actions a');
-    await expect(controls).toHaveCount(4);
+    await expect(controls).toHaveCount(3);
     for (const control of await controls.all()) await expect(control).toBeVisible();
     await expect(actions.getByRole('link', { name: /My J-Connect/ })).toHaveAttribute('href', `/germany/${edition}/my/`);
     if (page.viewportSize().width >= 768) {
       expect(await controls.evaluateAll(nodes => {
         const bounds = nodes.map(node => node.getBoundingClientRect());
         return Math.min(...bounds.map(box => box.bottom)) > Math.max(...bounds.map(box => box.top));
-      }), 'The four article actions should fit on one row').toBe(true);
+      }), 'The three article actions should fit on one row').toBe(true);
     }
     await expect(page.locator('link[rel="stylesheet"][href^="/assets/css/cologne-guide.css?"]')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://j-connect-global.com/germany/${edition}/events/${slug}/`);

@@ -1,0 +1,114 @@
+import { test, expect } from '@playwright/test';
+import { readFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import { parse } from 'parse5';
+
+const root = fileURLToPath(new URL('../../', import.meta.url));
+const types = ['living', 'events', 'learn-german'];
+const widths = [1920, 1440, 1024, 768, 390, 320];
+
+function findAll(node, predicate) {
+  return [...(predicate(node) ? [node] : []), ...(node.childNodes || []).flatMap(child => findAll(child, predicate))];
+}
+const hasClass = (node, name) => (node.attrs?.find(attr => attr.name === 'class')?.value || '').split(/\s+/).includes(name);
+const attr = (node, name) => node.attrs?.find(item => item.name === name)?.value;
+const textOf = node => node.nodeName === '#text' ? node.value : (node.childNodes || []).map(textOf).join('');
+
+test('every published editorial route has the standard static article header in both editions', async ({}, testInfo) => {
+  test.skip(testInfo.project.name !== 'desktop-chromium', 'Static output only needs one project');
+  test.setTimeout(120_000);
+  let count = 0;
+  for (const type of types) {
+    const registry = JSON.parse(await readFile(path.join(root, 'content/registry', type + '.json'), 'utf8'));
+    for (const record of registry.filter(item => item.published)) {
+      for (const edition of ['ja', 'en']) {
+        const route = record.url.replace('/ja/', '/' + edition + '/');
+        const tree = parse(await readFile(path.join(root, '.' + route, 'index.html'), 'utf8'));
+        const headers = findAll(tree, node => hasClass(node, 'article-header--standard'));
+        expect(headers.length, route).toBe(1);
+        const header = headers[0], children = header.childNodes.filter(node => node.tagName);
+        expect(children[0].tagName, route).toBe('h1');
+        expect(findAll(header, node => node.tagName === 'h1').length, route).toBe(1);
+        const actions = findAll(header, node => attr(node, 'data-article-actions') !== undefined);
+        expect(actions.length, route).toBe(1);
+        const links = findAll(actions[0], node => hasClass(node, 'article-ai-link'));
+        expect(links.length, route).toBe(1);
+        expect(textOf(links[0]).trim(), route).toBe(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
+        expect(attr(links[0], 'href'), route).toBe('/germany/' + edition + '/about/#ai-policy');
+        expect(textOf(header), route).not.toMatch(/チェックリストに追加|Add to checklist|AIを活用して制作|Made with AI assistance|Created with AI assistance/);
+        expect(findAll(header, node => hasClass(node, 'article-chip')).length, route).toBe((record.tags || []).length);
+        count++;
+      }
+    }
+  }
+  expect(count).toBeGreaterThan(0);
+  console.log('Standard article header static route coverage: ' + count);
+});
+
+for (const edition of ['ja', 'en']) {
+  test('Cologne standard article header at six widths in both themes (' + edition + ')', async ({ page }, testInfo) => {
+    test.skip(testInfo.project.name !== 'desktop-chromium', 'Explicit width matrix runs once');
+    test.setTimeout(120_000);
+    await page.goto('/germany/' + edition + '/events/cologne-christmas-markets-2026-guide/');
+    await page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' }).click();
+    const header = page.locator('.article-header--standard');
+    await expect(header.locator('.jcr-bookmark')).toBeVisible();
+    await expect(header.locator('[data-share-trigger]')).toBeVisible();
+    await expect(header.locator('.jcr-article-actions button')).toHaveCount(1);
+    for (const width of widths) {
+      await page.setViewportSize({ width, height: 1000 });
+      for (const theme of ['light', 'dark']) {
+        await page.evaluate(theme => window.JCONNECT_THEME.applyTheme(theme, false), theme);
+        await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
+        const geometry = await header.evaluate(el => {
+          const box = el.getBoundingClientRect();
+          const title = el.querySelector('h1').getBoundingClientRect();
+          const meta = el.querySelector('.article-header-tools').getBoundingClientRect();
+          const right = el.querySelector('.article-header-meta').getBoundingClientRect();
+          const actions = el.querySelector('[data-article-actions]').getBoundingClientRect();
+          const ai = el.querySelector('.article-ai-link').getBoundingClientRect();
+          const hero = el.nextElementSibling.getBoundingClientRect();
+          return { titleFirst: title.bottom <= meta.top + 1,
+            actionsAfter: meta.bottom <= actions.top + 1, heroAfter: hero.top >= box.bottom - 1,
+            metaRight: Math.abs(right.right - box.right) <= 2,
+            aiRight: Math.abs(ai.right - box.right) <= 2,
+            fits: el.scrollWidth <= el.clientWidth + 1 &&
+              [...el.querySelectorAll('h1, .article-chip, .article-kicker, .article-edition, .article-ai-link, button, .jcr-my-inline')]
+                .every(node => {const r = node.getBoundingClientRect();return r.left >= box.left - 1 && r.right <= box.right + 1;}) };
+        });
+        expect(geometry, width + ' ' + theme).toEqual({titleFirst:true, actionsAfter:true, heroAfter:true, metaRight:true, aiRight:true, fits:true});
+        if ([1440,390].includes(width)) {
+          await page.evaluate(() => window.scrollTo({top:0,left:0,behavior:'instant'}));
+          await page.screenshot({path:testInfo.outputPath('standard-header-' + edition + '-' + width + '-' + theme + '.png')});
+        }
+      }
+    }
+  });
+  test('standard header preserves non-Christmas and illustrated article functions (' + edition + ')', async ({ page }) => {
+    test.setTimeout(120_000);
+    const routes = ['living/health-insurance-guide','living/berlin-weekend-trip','events/japan-day-duesseldorf','learn-german/appointment-phrase','living/germany-bread-guide'];
+    for (const [index, route] of routes.entries()) {
+      await page.goto('/germany/' + edition + '/' + route + '/');
+      const decline = page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' });
+      if (await decline.isVisible()) await decline.click();
+      const header = page.locator('.article-header--standard');
+      await expect(header).toHaveCount(1);
+      await expect(header.locator('.article-ai-link')).toHaveAttribute('href', '/germany/' + edition + '/about/#ai-policy');
+      await expect(header.locator('.jcr-bookmark')).toBeVisible();
+      await expect(header.locator('[data-share-trigger]')).toBeVisible();
+      await expect(header.locator('.jcr-article-actions button')).toHaveCount(1);
+      await expect(header.getByRole('button', {name:/チェックリストに追加|Add to checklist/})).toHaveCount(0);
+      if (index === 0) {
+        const save = header.locator('.jcr-bookmark');
+        await expect(save).toHaveAttribute('aria-pressed','false');
+        await save.click();
+        await expect(save).toHaveAttribute('aria-pressed','true');
+        await save.click();
+        await expect(save).toHaveAttribute('aria-pressed','false');
+      }
+      await expect(page.locator('.article-body')).toBeVisible();
+      expect(await header.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    }
+  });
+}

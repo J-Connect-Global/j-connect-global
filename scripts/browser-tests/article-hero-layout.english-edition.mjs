@@ -5,7 +5,8 @@ import { expect, test } from '@playwright/test';
 
 const ratios = {'16:9': 16 / 9, '3:2': 3 / 2, '4:3': 4 / 3};
 const fullSource = /(?:\.svg$|-infographic\.|-diagram\.|-route-overview\.|-map\.|-map-|-3d-winter-|\/uae-editorial-024\.webp$|\/munich-christmas-market-hero-20261206\.webp$|\/dresden-christmas-markets-real-20261206\.webp$|\/german-regional-cuisine-guide\/regional-table\.webp$)/i;
-const fourThree = /\/(?:armenia-editorial-038|jordan-editorial-054|kenya-editorial-006|zambia-editorial-004|zimbabwe-editorial-023)\.webp$/;
+const fourThree = /\/(?:armenia-editorial-038|jordan-editorial-054|kenya-editorial-006|zambia-editorial-004|zimbabwe-editorial-023|georgia-travel-guide)\.webp$/;
+const sixteenNine = /\/(?:lesotho-editorial-001|aachen-christmas-market-real-20261206)\.webp$/;
 const attribute = (node, name) => node.attrs?.find(attr => attr.name === name)?.value;
 const hasClass = (node, name) => (attribute(node, 'class') || '').split(/\s+/).includes(name);
 const walk = node => [node, ...(node.childNodes || []).flatMap(walk)];
@@ -44,7 +45,7 @@ test('Inventory published bilingual heroes and flag crop risk', async ({}, info)
           || nodes.filter(node => hasClass(node, 'reader-crumb')).some(crumb => walk(crumb).some(node => node.tagName === 'a' && (attribute(node, 'href') || '').endsWith('/living/travel/')));
         const expectedTravel = section === 'living' && row.category === '観光';
         if (!custom) expect(travelLink, route + ': travel classification must match the registry').toBe(expectedTravel);
-        const mode = custom || (fullSource.test(src) ? 'original' : fourThree.test(src) ? '4:3' : event || travelLink ? '3:2' : '16:9');
+        const mode = custom || (fullSource.test(src) ? 'original' : fourThree.test(src) ? '4:3' : sixteenNine.test(src) ? '16:9' : event || travelLink ? '3:2' : '16:9');
         const intrinsic = width && height ? width / height : null;
         const target = mode === 'original' ? intrinsic : ratios[mode];
         const cropFraction = intrinsic && target ? 1 - Math.min(intrinsic / target, target / intrinsic) : null;
@@ -68,6 +69,8 @@ const examples = [
   ['learn-german/appointment-phrase', '16:9'],
   ['living/uae-travel-guide', 'original'],
   ['living/jordan-travel-guide', '4:3'],
+  ['living/morocco-travel-guide', '3:2', '50% 100%'],
+  ['living/lesotho-travel-guide', '16:9'],
   ['living/turkey-travel-guide', '3:2', '50% 0%'],
   ['events/munich-christmas-markets-2026-guide', 'original'],
   ['events/dresden-striezelmarkt-2026-guide', 'original'],

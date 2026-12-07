@@ -2425,6 +2425,23 @@
       "article_path": "content/events/munich-christmas-markets-2026-guide.md",
       "article_path_en": "content/english/events/munich-christmas-markets-2026-guide.json",
       "article_url_en": "https://j-connect-global.com/germany/en/events/munich-christmas-markets-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/munich-christmas-market-3d-winter-ja-20261207.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 626420,
+        "sha256": "727f7854608c2790967b0d1ae340267f1aade403c9b74ecef82f1ea0dab0f29c",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/munich-christmas-market-3d-winter-en-20261207.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 631482,
+            "sha256": "4f42cba14155a2af2f1276d43e7811642fc935bc47e324c9a9dc80dc200bc0b2"
+          }
+        }
+      },
       "rendering": {
         "min_extrusion_area_px": 12
       },

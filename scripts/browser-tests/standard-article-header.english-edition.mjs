@@ -87,7 +87,7 @@ for (const edition of ['ja', 'en']) {
   });
   test('standard header preserves non-Christmas and illustrated article functions (' + edition + ')', async ({ page }) => {
     test.setTimeout(120_000);
-    const routes = ['living/health-insurance-guide','living/berlin-weekend-trip','events/japan-day-duesseldorf','learn-german/appointment-phrase','living/germany-bread-guide'];
+    const routes = ['living/health-insurance-guide','living/berlin-weekend-trip','living/germany-supermarket-wine','events/news/europe-heatwave-basic-checks','events/japan-day-duesseldorf','learn-german/appointment-phrase','living/germany-bread-guide'];
     for (const [index, route] of routes.entries()) {
       await page.goto('/germany/' + edition + '/' + route + '/');
       const decline = page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' });

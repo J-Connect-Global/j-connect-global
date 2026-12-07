@@ -43,7 +43,7 @@ jobs:
           console.log('Generated changes:', changed.length, 'Allowed paths:', allowed.size);
           if (!changed.length || outside.length) throw Error('Unexpected generation result: ' + JSON.stringify(outside));
           NODE
-      - name: Validate generated content
+      - name: Validate generated content after isolating article CSS
         run: npm run validate
       - name: Commit only validated generated output to the dedicated branch
         shell: bash

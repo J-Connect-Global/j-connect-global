@@ -103,7 +103,8 @@ async function layout(page, mode, focal) {
       frameWidth: node.clientWidth,
       imageHeight: box.height,
       frameHeight: node.clientHeight,
-      overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
+      overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+      overflowElements: document.documentElement.scrollWidth > document.documentElement.clientWidth + 2 ? [...document.querySelectorAll('body *')].filter(el => el.getBoundingClientRect().right > document.documentElement.clientWidth + 2).slice(0, 15).map(el => ({ tag: el.tagName, class: typeof el.className === 'string' ? el.className : '', right: el.getBoundingClientRect().right, width: el.getBoundingClientRect().width })) : []
     };
   });
   const expected = mode === 'original' ? actual.intrinsic : ratios[mode];
@@ -113,7 +114,7 @@ async function layout(page, mode, focal) {
   expect(Math.abs(actual.imageHeight - actual.frameHeight)).toBeLessThanOrEqual(2);
   if (mode === 'original') expect(Math.abs(actual.imageRatio - actual.intrinsic)).toBeLessThan(0.015);
   if (focal) expect(actual.position).toBe(focal);
-  expect(actual.overflow).toBeLessThanOrEqual(2);
+  expect(actual.overflow, JSON.stringify(actual.overflowElements)).toBeLessThanOrEqual(2);
 }
 
 for (const edition of ['ja', 'en']) {
@@ -125,6 +126,7 @@ for (const edition of ['ja', 'en']) {
       });
       const response = await page.goto('/germany/' + edition + '/' + slug + '/', { waitUntil: 'domcontentloaded' });
       expect(response?.ok()).toBe(true);
+      await page.waitForLoadState('load');
       for (const theme of ['light', 'dark']) {
         await page.evaluate(theme => {
           document.documentElement.dataset.theme = theme;

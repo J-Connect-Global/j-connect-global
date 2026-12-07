@@ -52,3 +52,6 @@ The inventory test reads all published registry routes in both generated languag
 - `npx playwright test --config=playwright.config.mjs article-hero-layout.english-edition.mjs`: inventory of published JA/EN routes, representative desktop/tablet/mobile light/dark layouts, metadata overrides, source-image lightbox, and before/after image-decode box reservation.
 - Check browser logs for the geometric crop candidate report. The generated source, credit, license and OG metadata must remain unchanged.
 - Verify representative production routes and deployment manifest only after successful CI and merge. Do not merge on an incomplete or failing gate.
+
+## Final browser regression fixes
+Run 47928351649: 596 passed, 5 failed, 5 skipped. Old desktop/tablet 2:1 test contracts updated to the approved 3:2 and 16:9 rules; Dresden's original-image geometry now measures the inner frame excluding the 1px decorative border and additionally asserts contain. The English Anmeldung mobile page showed 62px document overflow; constrain article grid tracks, allow unbroken text to wrap, and retain a hard horizontal-overflow assertion with diagnostics. Revalidate on latest main. Changes to photo-list images are tracked separately in #708.

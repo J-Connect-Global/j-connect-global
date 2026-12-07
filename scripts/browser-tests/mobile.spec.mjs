@@ -162,10 +162,7 @@ test("mobile crawler-first lists remain readable without JavaScript", async ({ b
 
 test("mobile article hero frame remains a readable 16:9 crop", async ({ page }) => {
   await openRoute(page, "/germany/ja/learn-german/hospital-phrases/");
-  const viewportWidth = page.viewportSize()?.width || 360;
-  await assertArticleHeroFrame(page, viewportWidth >= 768
-    ? { minRatio: 1.95, maxRatio: 2.05 }
-    : { minRatio: 1.72, maxRatio: 1.84 });
+  await assertArticleHeroFrame(page, { minRatio: 1.72, maxRatio: 1.84 });
   await assertRouteReady(page);
 });
 

@@ -19,9 +19,12 @@ for (const edition of ['ja', 'en']) {
     const hero = main.locator('.article-hero-image');
     await expect(hero).toHaveCount(1);
 
-    const imagePath = `/assets/images/events/christmas-maps-2026/neuss-christmas-map-2026-${edition}.webp`;
+    const imagePath = `/assets/images/events/neuss-christmas-market-3d-winter-${edition}-20261207.webp`;
     const map = main.locator(`img[src="${imagePath}"]`);
     await expect(map).toHaveCount(1);
+    await expect(main.locator('img[src*="/christmas-maps-2026/neuss-christmas-map-2026-"]')).toHaveCount(0);
+    await expect(map).toHaveAttribute('width', '1440');
+    await expect(map).toHaveAttribute('height', '960');
     await map.scrollIntoViewIfNeeded();
     await expect(map).toBeVisible();
     // Responsive srcset width descriptors may report a density-corrected naturalWidth.
@@ -34,7 +37,7 @@ for (const edition of ['ja', 'en']) {
       await probe.decode();
       return { width: probe.naturalWidth, height: probe.naturalHeight };
     }, imagePath);
-    expect(decodedDimensions).toEqual({ width: 1440, height: 1100 });
+    expect(decodedDimensions).toEqual({ width: 1440, height: 960 });
     await expect(map.locator('xpath=ancestor::figure[1]').locator('figcaption')).toContainText('OpenStreetMap');
 
     const mapTable = main.locator('table').first();

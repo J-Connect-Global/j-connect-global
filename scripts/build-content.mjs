@@ -2831,7 +2831,21 @@ function updateHome(datasets) {
   const config = readJson('content/registry/home-features.json');
   const homePath = 'germany/ja/index.html';
   let html = readText(homePath);
-  const credits = new Map();
+  // Keep licensed third-party photo credits with the relevant card, not in a
+  // separate, automatically regenerated list at the bottom of Home.
+  function externalCredit(src, fallback = '', url = '') {
+    return renderArticlePhotoCredit(src) ||
+      (url && fallback ? '<a href="' + escapeAttribute(url) + '">' + escapeHtml(fallback) + '</a>' :
+        (fallback && !/AI生成|生成AI|AI-generated|J-Connect編集部|^J-Connect(?: Global)?$/i.test(fallback.trim()) ? escapeHtml(fallback) : ''));
+  }
+
+  function withPhotoCredit(markup, credit, kind) {
+    if (!credit) return markup;
+    return '<div class="home-' + kind + '-credit-group">\n' +
+      indent(markup, 2) + '\n' +
+      '  <details class="home-photo-credit"><summary>画像クレジット</summary>' + credit + '</details>\n' +
+      '</div>';
+  }
 
   function selection(type, slot) {
     const item = datasets[type].find((entry) => entry.slug === slot.slug && entry.published && entry.home_visible);
@@ -2839,11 +2853,9 @@ function updateHome(datasets) {
     const src = slot.home_image || slot.image || getArticleImageSrc(item, type);
     const alt = slot.home_image_alt || slot.image_alt || getArticleImageAlt(item);
     const headline = slot.headline || item.title;
-    const attribution = renderArticlePhotoCredit(src) ||
-      (slot.credit_url ? '<a href="' + escapeAttribute(slot.credit_url) + '">' + escapeHtml(slot.credit) + '</a>' :
-        escapeHtml(slot.home_credit || slot.credit || (!slot.home_image && !slot.image && (item.image_caption || item.image_credit)) || ''));
-    if (attribution && !credits.has(src)) credits.set(src, '<li><strong>' + escapeHtml(headline) + '</strong>　' + attribution + '</li>');
-    return { item, src, alt, headline, subtitle: slot.subtitle || item.category, mobileSrc: slot.mobile_image };
+    const credit = externalCredit(src, slot.home_credit || slot.credit || (!slot.home_image && !slot.image && (item.image_credit || item.image_caption)) || '', slot.credit_url);
+    const mobileCredit = slot.mobile_image && slot.mobile_image !== src ? externalCredit(slot.mobile_image) : '';
+    return { item, src, alt, headline, subtitle: slot.subtitle || item.category, mobileSrc: slot.mobile_image, credit: [...new Set([credit, mobileCredit].filter(Boolean))].join(' ') };
   }
 
   function image(entry, sizes, eager = false) {
@@ -2858,19 +2870,19 @@ function updateHome(datasets) {
     const media = mobileAttributes.includes('srcset=')
       ? `<picture><source media="(max-width: 700px)"${mobileAttributes}>${bannerImage}</picture>`
       : bannerImage;
-    return `<a class="home-banner" href="${escapeAttribute(entry.item.url)}">
+    return withPhotoCredit(`<a class="home-banner" href="${escapeAttribute(entry.item.url)}">
       ${media}
       <span class="home-banner-copy"><strong>${escapeHtml(entry.headline)}</strong>${!isHero ? '<small>' + escapeHtml(entry.subtitle) + '</small>' : ''}</span>
       <span class="home-banner-next" aria-hidden="true">›</span>
-    </a>`;
+    </a>`, entry.credit, 'banner');
   }
 
   function card(entry) {
     if (!entry) return '';
-    return `<a class="home-card" href="${escapeAttribute(entry.item.url)}">
+    return withPhotoCredit(`<a class="home-card" href="${escapeAttribute(entry.item.url)}">
       <span class="home-card-media">${image(entry, '(max-width: 700px) 46vw, min(440px, 31vw)')}</span>
       <span class="home-card-copy"><strong>${escapeHtml(entry.headline)}</strong><small>${escapeHtml(entry.subtitle)}</small></span>
-    </a>`;
+    </a>`, entry.credit, 'card');
   }
 
   const seasonal = selection('events', config.seasonal);
@@ -2880,12 +2892,11 @@ function updateHome(datasets) {
   const news = homeNewsItems(datasets.events, 3).map((item) => {
     const entry = { item, src: getArticleImageSrc(item, 'events'), alt: getArticleImageAlt(item) };
     const date = getPreferredHomeDateValue(item).slice(0, 10);
-    const attribution = renderArticlePhotoCredit(entry.src) || escapeHtml(item.image_caption || item.image_credit || '');
-    if (attribution) credits.set(entry.src, '<li><strong>' + escapeHtml(item.title) + '</strong>　' + attribution + '</li>');
-    return `<a class="home-news-item" href="${escapeAttribute(item.url)}">
+    const credit = externalCredit(entry.src, item.image_credit || item.image_caption || '');
+    return withPhotoCredit(`<a class="home-news-item" href="${escapeAttribute(item.url)}">
       <span class="home-news-media">${image(entry, '(max-width: 700px) 23vw, 128px')}</span>
       <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}</time></span>
-    </a>`;
+    </a>`, credit, 'news');
   });
   const seasonalFilm = seasonal && isChristmasFilmArticle(seasonal.item);
   const seasonalBanner = photoLink(seasonal, true);
@@ -2896,8 +2907,7 @@ function updateHome(datasets) {
     'home-featured': [bread, rhine, event].map(card).filter(Boolean).join('\n'),
     'home-living': config.living.map((slot) => card(selection('living', slot))).filter(Boolean).join('\n'),
     'home-travel': photoLink(rhine, false),
-    'home-learn-german': config.language.map((slot) => card(selection('learn-german', slot))).filter(Boolean).join('\n'),
-    'home-credits': '<ul>\n' + [...credits.values()].join('\n') + '\n</ul>'
+    'home-learn-german': config.language.map((slot) => card(selection('learn-german', slot))).filter(Boolean).join('\n')
   };
   for (const [marker, content] of Object.entries(panels)) {
     html = replaceMarkedContent(html, marker, content, 4, () => { throw new Error('Missing Home panel: ' + marker); });

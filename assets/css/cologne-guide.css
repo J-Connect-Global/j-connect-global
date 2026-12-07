@@ -152,15 +152,6 @@
     outline-offset:3px;
   }
 
-/* Retain the full Dresden Altmarkt panorama, including the foreground stalls. */
-.article-hero-frame:has(> img[src="/assets/img/events/dresden-christmas-markets-real-20261206.webp"]){
-  aspect-ratio:3 / 2;
-}
-.article-hero-frame > img[src="/assets/img/events/dresden-christmas-markets-real-20261206.webp"]{
-  min-height:0;
-  object-fit:contain;
-}
-
 /* Preserve this portrait's full composition without making the treasury section
    taller than a desktop viewport. The lightbox still opens its original file. */
 .article-main--compact .article-inline-image-zoom[href="/assets/images/events/aachen-charlemagne-bust-real-20261206.webp"]{

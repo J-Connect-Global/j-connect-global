@@ -4,9 +4,10 @@ import { parse } from 'parse5';
 import { expect, test } from '@playwright/test';
 
 const ratios = {'16:9': 16 / 9, '3:2': 3 / 2, '4:3': 4 / 3};
-const fullSource = /(?:\.svg$|-infographic\.|-diagram\.|-route-overview\.|-map\.|-map-|-3d-winter-|\/uae-editorial-024\.webp$|\/frankfurt-book-fair-2026-guide\.webp$|\/munich-christmas-market-hero-20261206\.webp$|\/dresden-christmas-markets-real-20261206\.webp$|\/german-regional-cuisine-guide\/regional-table\.webp$)/i;
-const fourThree = /\/(?:armenia-editorial-038|jordan-editorial-054|kenya-editorial-006|zambia-editorial-004|zimbabwe-editorial-023|georgia-travel-guide)\.webp$/;
+const fullSource = /(?:\.svg$|-infographic\.|-diagram\.|-route-overview\.|-map\.|-map-|-3d-winter-|\/uae-editorial-024\.webp$|\/frankfurt-book-fair-2026-guide\.webp$|\/germany-warning-day-2026-results\.webp$|\/munich-christmas-market-hero-20261206\.webp$|\/dresden-christmas-markets-real-20261206\.webp$|\/german-regional-cuisine-guide\/regional-table\.webp$)/i;
+const fourThree = /\/(?:armenia-editorial-038|jordan-editorial-054|kenya-editorial-006|zambia-editorial-004|zimbabwe-editorial-023|georgia-travel-guide|germany-wild-birds-hero|germany-autumn-forest-walk)\.webp$/;
 const sixteenNine = /\/(?:lesotho-editorial-001|aachen-christmas-market-real-20261206|cologne-flea-market|duesseldorf-oktoberfest-2026-guide|cologne-east-asian-art-museum-2026|art-cologne-2026-guide|cologne-museumsnacht-2026-guide|essen-motor-show-2026-guide|boot-duesseldorf-2027-guide|duesseldorf-carnival-2026-27-guide)\.webp$/;
+const threeTwo = /\/(?:germany-new-year-family-trips|europe-christmas-cities-from-nrw|nrw-winter-scenic-day-trips|german-bread-culture|souvenirs-japan-cover|japanese-resident-paperwork-editorial-v1|football-viewing-culture-editorial-v1)\.webp$/;
 const attribute = (node, name) => node.attrs?.find(attr => attr.name === name)?.value;
 const hasClass = (node, name) => (attribute(node, 'class') || '').split(/\s+/).includes(name);
 const walk = node => [node, ...(node.childNodes || []).flatMap(walk)];
@@ -45,7 +46,7 @@ test('Inventory published bilingual heroes and flag crop risk', async ({}, info)
           || nodes.filter(node => hasClass(node, 'reader-crumb')).some(crumb => walk(crumb).some(node => node.tagName === 'a' && (attribute(node, 'href') || '').endsWith('/living/travel/')));
         const expectedTravel = section === 'living' && row.category === '観光';
         if (!custom) expect(travelLink, route + ': travel classification must match the registry').toBe(expectedTravel);
-        const mode = custom || (fullSource.test(src) ? 'original' : fourThree.test(src) ? '4:3' : sixteenNine.test(src) ? '16:9' : event || travelLink ? '3:2' : '16:9');
+        const mode = custom || (fullSource.test(src) ? 'original' : fourThree.test(src) ? '4:3' : sixteenNine.test(src) ? '16:9' : threeTwo.test(src) || event || travelLink ? '3:2' : '16:9');
         const intrinsic = width && height ? width / height : null;
         const target = mode === 'original' ? intrinsic : ratios[mode];
         const cropFraction = intrinsic && target ? 1 - Math.min(intrinsic / target, target / intrinsic) : null;
@@ -69,6 +70,9 @@ const examples = [
   ['learn-german/appointment-phrase', '16:9'],
   ['living/uae-travel-guide', 'original'],
   ['events/frankfurt-book-fair-2026-guide', 'original'],
+  ['events/news/germany-warning-day-2026-results', 'original'],
+  ['living/germany-wild-birds-guide', '4:3'],
+  ['living/germany-new-year-family-trips', '3:2'],
   ['events/essen-motor-show-2026-guide', '16:9'],
   ['events/duesseldorf-oktoberfest-2026-guide', '16:9'],
   ['living/jordan-travel-guide', '4:3'],

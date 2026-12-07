@@ -39,8 +39,12 @@ Omit the aspect field to use the category default. Invalid ratios fail the build
 | Dresden | original | Full Altmarkt, tower and stalls |
 | Munich | original | Preserve the previously approved market composition and existing browser contract |
 | Regional cuisine | original (native 2:1, intentional exception) | Keep both plates and the side composition; not a forced panoramic default |
+| National warning day | original, max 420px frame | Entire siren and mounting pole; prevent the 66% vertical crop |
+| Wild birds, autumn forest | 4:3 | Keep bird tail/feet and forest depth |
+| New-year family trips, Europe Christmas cities, NRW winter day trips | 3:2 | Travel composition even under other Living categories |
+| Bread, souvenirs, football viewing, certified translation | 3:2 | Preserve bread, multiple subjects, people and paperwork without a tighter crop |
 
-The inventory test reads all published registry routes in both generated languages, checks dimensions/classification, and reports geometry-based crop candidates (>15% of an image dimension). It is not a substitute for checking the composition of each candidate. Source-image composition review includes all 38 tourism articles and 41 event detail articles as of base cca96fe8. Remaining non-event/non-tourism crop-risk candidates must be checked before declaring all photos individually reviewed. Add further source-specific or article metadata exceptions only after inspection.
+The inventory test reads all published registry routes in both generated languages, checks dimensions/classification, and reports geometry-based crop candidates (>15% of an image dimension). It is not a substitute for checking the composition of each candidate. Source-image composition review includes all 38 tourism articles and 41 event detail articles as of base cca96fe8. Run 47926159292 inventoried 584 bilingual routes and flagged 140 instances (70 Japanese routes). All 70 unique Japanese crop-risk routes have been reviewed against the source image, including the 15 non-event/non-tourism candidates; approved adjustments are recorded above. This is a risk-based review, not a visual inspection of all 292 source photos. The final head must pass CI. Add further source-specific or article metadata exceptions only after inspection.
 
 ## QA and release
 

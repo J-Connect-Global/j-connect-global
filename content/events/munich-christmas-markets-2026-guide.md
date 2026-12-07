@@ -86,7 +86,7 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 
 ①〜④は旧市街の徒歩圏。⑤は中心部の西側、⑦は北側に離れています。⑥は旧市街の南西、Sendlinger Tor近くです。下の徒歩時間は移動だけの編集部目安で、屋台での滞在・信号待ち・混雑時間は含みません。
 
-![ミュンヘンのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/munich-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
+![雪景色のミュンヘンを描いた立体イラストマップ。クリスマスマーケット7会場と新市庁舎・フラウエン教会](/assets/images/events/munich-christmas-market-3d-winter-ja-20261207.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。離れた⑤・⑥・⑦は距離を圧縮して描いています。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 
 | 会場 | 現地名 | 最寄り駅・アクセス | 地図 |
 | --- | --- | --- | --- |

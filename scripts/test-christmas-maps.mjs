@@ -23,7 +23,8 @@ const approvedIllustrations = {
   duesseldorf: '/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp',
   stuttgart: '/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp',
   hamburg: '/assets/images/events/hamburg-christmas-market-3d-winter-ja-20261206.webp',
-  nuremberg: '/assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp'
+  nuremberg: '/assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp',
+  munich: '/assets/images/events/munich-christmas-market-3d-winter-ja-20261207.webp'
 };
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); return Boolean(condition); };

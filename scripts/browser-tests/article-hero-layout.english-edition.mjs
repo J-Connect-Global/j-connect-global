@@ -104,7 +104,10 @@ async function layout(page, mode, focal) {
       imageHeight: box.height,
       frameHeight: node.clientHeight,
       overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
-      overflowElements: document.documentElement.scrollWidth > document.documentElement.clientWidth + 2 ? [...document.querySelectorAll('body *')].filter(el => el.getBoundingClientRect().right > document.documentElement.clientWidth + 2).slice(0, 15).map(el => ({ tag: el.tagName, class: typeof el.className === 'string' ? el.className : '', right: el.getBoundingClientRect().right, width: el.getBoundingClientRect().width })) : []
+      overflowElements: document.documentElement.scrollWidth > document.documentElement.clientWidth + 2 ? [...document.querySelectorAll('body *')].filter(el => {
+        const rect = el.getBoundingClientRect();
+        return rect.width && (rect.right > document.documentElement.clientWidth + 2 || el.scrollWidth > el.clientWidth + 2);
+      }).map(el => ({tag:el.tagName, class:typeof el.className === 'string' ? el.className : '', right:el.getBoundingClientRect().right, width:el.getBoundingClientRect().width, scrollWidth:el.scrollWidth, clientWidth:el.clientWidth, overflow:getComputedStyle(el).overflowX, parent:el.parentElement?.className})).slice(0,40) : []
     };
   });
   const expected = mode === 'original' ? actual.intrinsic : ratios[mode];

@@ -255,6 +255,7 @@
 @media (max-width: 520px) {
   .learn-dialogue-toolbar .learn-playback-speed { flex-basis: 100%; justify-content: center; }
   .learn-playback-settings { padding: 9px 11px; }
-  .learn-playback-speed input[type="range"] { width: 128px; min-height: 44px; }
+  .learn-playback-speed { max-width: 100%; flex-wrap: wrap; white-space: normal; }
+  .learn-playback-speed input[type="range"] { width: 128px; min-width: 0; max-width: 100%; min-height: 44px; }
 }
 .learn-spoken-example > .learn-action { margin-top: 6px; }

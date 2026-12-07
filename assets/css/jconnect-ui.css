@@ -3561,26 +3561,13 @@
     display:none;
   }
 
-  .jc-table-wrap{
-    overflow:visible;
-    border:0;
-    background:transparent;
-  }
-
-  .jc-info-table{
-    min-width:0;
-    border:0;
-    background:transparent;
-  }
-
-  .jc-info-table thead{
-    position:absolute;
-    width:1px;
-    height:1px;
-    overflow:hidden;
-    clip:rect(0, 0, 0, 0);
-    white-space:nowrap;
-  }
+  .jc-table-wrap{overflow:visible;border:0;background:transparent}
+  .article-body .jc-table-wrap{position:relative;overflow-x:auto}
+  .article-body .jc-info-table :is(th,td){min-width:0;overflow-wrap:anywhere}
+  .jc-info-table{min-width:0;border:0;background:transparent}
+  .jc-info-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+  .article-body .jc-info-table thead{inset-inline-start:0;clip-path:inset(50%)}
+  .article-body .article-info-block .jc-info-table:not(:has(thead th:nth-child(3))) thead{clip-path:none}
 
   .jc-info-table tbody,
   .jc-info-table tr,

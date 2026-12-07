@@ -1,0 +1,45 @@
+name: Neuss E039 Dec 7 postpublication isolated regeneration
+on:
+  push:
+    branches:
+      - editorial/neuss-e039-postpublication-20261207
+permissions:
+  contents: write
+jobs:
+  regenerate-neuss:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout isolated E039 branch
+        uses: actions/checkout@v4
+        with:
+          ref: editorial/neuss-e039-postpublication-20261207
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned dependencies
+        run: npm ci
+      - name: Regenerate JA and EN site outputs
+        shell: bash
+        run: |
+          if ! npm run build; then
+            node scripts/build-english.mjs --missing || true
+            exit 1
+          fi
+      - name: Commit only tracked generated site files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = "editorial/neuss-e039-postpublication-20261207"
+          git add -u
+          if git diff --cached --quiet; then
+            echo "All generated artifacts already match tracked files."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Neuss E039: synchronize Dec 7 updated bilingual page, search and sitemap"
+          git push origin HEAD:refs/heads/editorial/neuss-e039-postpublication-20261207

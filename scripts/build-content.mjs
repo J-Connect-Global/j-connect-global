@@ -455,7 +455,6 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const config = articleHubConfig(type, item);
   const title = `${item.meta_title || item.title} | ${SITE_NAME}`;
   const canonicalHref = absoluteUrl(item.canonical_url);
-  const metaBlock = renderArticleMetaSpans(type, item);
   const ogMeta = renderOpenGraphMeta(type, item, title, canonicalHref);
   const structuredData = renderStructuredData(type, item, title, canonicalHref);
   const toc = extractArticleToc(item.markdown, item.title);
@@ -488,7 +487,8 @@ ${indent(ogMeta, 2)}
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
-  <link rel="stylesheet" href="/assets/css/jconnect-ui.css">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261207">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -496,20 +496,13 @@ ${indent(structuredData, 2)}
 </head>
 <body>
 ${renderHeader(type, item.url)}
-${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc) : `  <main id="main-content" tabindex="-1" class="container article-main${compactHeader ? ' article-main--compact' : ''}">
+${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc) : `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard${compactHeader ? ' article-main--compact' : ''}">
     <div class="article-layout">
       <article class="article-content-shell">
-        <header class="article-header${compactHeader ? ' article-header--compact' : ''}">
-          ${compactHeader ? '<div class="article-header-tools"><div class="article-header-meta">' : ''}<span class="article-kicker">${escapeHtml(item.category || config.label)}</span>${compactHeader ? `<span class="article-edition">2026年12月版</span></div>${renderArticleAiNotice(type, { compact: true })}</div>` : ''}
-          <h1 class="article-title">${escapeHtml(item.title)}</h1>${compactHeader ? '\n          <div class="article-header-details">' : `\n          <p class="article-summary">${escapeHtml(item.summary)}</p>`}${christmasFilm ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
-          <div class="article-meta">
-            ${item.tags.map((tag) => `<span class="article-chip">${escapeHtml(tag)}</span>`).join('\n          ')}
-${compactHeader ? '' : `${indent(renderArticleFreshness(item), 12)}${metaBlock}`}
-          </div>
-${compactHeader ? '          </div>\n          <div class="article-header-actions" data-article-actions></div>' : indent(renderArticleAiNotice(type), 10)}
-        </header>
+${indent(renderStandardArticleHeader(type, item, { compactHeader }), 8)}
 
 ${indent(primaryHeroMedia, 8)}
+${compactHeader ? '' : `${indent(renderArticleOpeningContext(type, item), 8)}\n`}
 ${indent(renderArticleToc(toc), 8)}
 ${learnToolLinks ? `${indent(renderLearnToolLinks('start'), 8)}\n` : ''}${(() => { const cta = renderLetterToolCta(type, item); return cta ? `${indent(cta, 8)}\n` : ''; })()}        <div class="article-body">
 ${item.slug === 'christmas-market-phrases' ? articleBodyHtml.replace(/\n[ \t]+(?=<)/g, '\n') : indent(articleBodyHtml, 10)}
@@ -546,16 +539,13 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
   </nav>` : '';
   const opening = bodyHtml.match(/^<p>[\s\S]*?<\/p>/);
   const introduction = opening ? opening[0] : `<p>${escapeHtml(item.summary)}</p>`;
-  return `  <main id="main-content" tabindex="-1" class="container article-main illustrated-guide">
+  return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide">
     <nav class="reader-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="${escapeAttribute(config.hubUrl)}">${escapeHtml(config.label)}</a><span aria-hidden="true">›</span>${escapeHtml(item.category)}</nav>
     <div class="reader-layout">
       <article class="article-content-shell">
-        <header class="article-header">
-          <div class="reader-kickers"><span>${escapeHtml(item.category)}</span>${item.tags.slice(0, 2).map((tag) => `<span>${escapeHtml(tag)}</span>`).join('')}</div>
-          <h1 class="article-title">${escapeHtml(item.title)}</h1>
-          <div class="article-meta">${renderArticleFreshness(item)}</div>${isChristmasFilmArticle(item) ? `\n          ${renderArticleChristmasFilm(item)}` : ''}
-        </header>
+${indent(renderStandardArticleHeader(type, item), 8)}
         ${hero}
+        ${renderArticleFreshness(item)}
         <div class="reader-intro">${introduction}</div>${type === 'learn-german' ? `\n        ${renderLearnToolLinks('start')}` : ''}
         <div class="reader-text">
           ${contents}
@@ -573,9 +563,43 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
   </main>`;
 }
 
+// Standard Article Layout: shared static header for every editorial route.
+// Existing publication metadata is retained verbatim below the hero.
+function renderStandardArticleHeader(type, item, { compactHeader = false } = {}) {
+  const config = articleHubConfig(type, item);
+  const category = firstNonEmpty(item.category, config.label);
+  const tags = item.tags.map(tag => `<span class="article-chip">${escapeHtml(tag)}</span>`).join('');
+  const film = renderArticleChristmasFilm(item);
+  const date = compactHeader ? '<span class="article-edition">2026年12月版</span>' : renderArticleHeaderDate(item);
+  const left = film || tags ? `<div class="article-header-details-left">${film}${tags ? `<div class="article-meta">${tags}</div>` : ''}</div>` : '';
+  const right = category || date ? `<div class="article-header-meta">${category ? `<span class="article-kicker">${escapeHtml(category)}</span>` : ''}${date}</div>` : '';
+  return `<header class="article-header article-header--standard${compactHeader ? ' article-header--compact' : ''}">
+  <h1 class="article-title">${escapeHtml(item.title)}</h1>
+${left || right ? `  <div class="article-header-tools article-header-details">${left}${right}</div>\n` : ''}  <div class="article-header-actions" data-article-actions>${renderArticleAiNotice(type, { compact: true })}</div>
+</header>`;
+}
+
+function renderArticleHeaderDate(item) {
+  const published = firstNonEmpty(item.published_at);
+  const updated = firstNonEmpty(item.source_updated_at);
+  const distinct = Boolean(updated && updated !== published);
+  const value = distinct ? updated : published;
+  if (!value) return '';
+  const month = /^\d{4}-\d{2}-\d{2}$/.test(value) ? value.slice(0, 7) : value;
+  return `<span class="article-edition"><span>${distinct ? '最終更新' : '公開'}</span> <time datetime="${escapeAttribute(value)}">${escapeHtml(month)}</time></span>`;
+}
+
+function renderArticleOpeningContext(type, item) {
+  const meta = renderArticleFreshness(item) + renderArticleMetaSpans(type, item);
+  return `<div class="article-opening-context">
+  <p class="article-summary">${escapeHtml(item.summary)}</p>
+${meta ? `  <div class="article-meta">${meta}</div>\n` : ''}${indent(renderArticleAiNotice(type), 2)}
+</div>`;
+}
+
 function renderArticleAiNotice(type, { compact = false } = {}) {
   if (compact) {
-    return '<a class="article-ai-link" href="/germany/ja/about/#ai-policy">AIを活用して制作</a>';
+    return '<a class="article-ai-link" href="/germany/ja/about/#ai-policy">AI活用について</a>';
   }
   if (type === 'learn-german') {
     return `<p class="article-ai-notice">J-Connect編集部はAIを活用して制作しています。<a href="/germany/ja/about/#ai-policy">編集・AI利用方針</a> · <a href="/germany/ja/contact/">内容の訂正・お問い合わせ</a></p>`;

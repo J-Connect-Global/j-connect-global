@@ -386,7 +386,7 @@ test('English woodland article preserves image provenance, dates and the corresp
   await page.goto('/germany/en/events/columns/germany-autumn-forest-walk/#写真の出典');
   await page.getByRole('button', { name: 'Decline' }).click();
   await expect(page.locator('main h1')).toContainText('Walking the same German woodland path through autumn');
-  await expect(page.locator('.article-meta')).toContainText('Published: 18 September 2026');
+  await expect(page.locator('.article-opening-context .article-freshness')).toContainText('Published: 18 September 2026');
   await expect(page.locator('main')).toContainText('Düppeler Forst');
   await expect(page.locator('main')).toContainText('Baumberge');
   await expect(page.locator('main')).toContainText('Gehrden');

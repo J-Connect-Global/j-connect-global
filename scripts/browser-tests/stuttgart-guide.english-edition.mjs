@@ -39,6 +39,9 @@ for (const edition of ['ja', 'en']) {
     const article = page.locator('.article-body');
     const title = header.locator('h1');
     await expect(header).toHaveClass(/article-header--compact/);
+    await expect(header).toHaveClass(/article-header--standard/);
+    await expect(header.locator('.article-header-actions .article-ai-link')).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
+    await expect(header.getByRole('button', { name: /チェックリストに追加|Add to checklist/ })).toHaveCount(0);
     await expect(header.locator('.article-summary, .article-freshness, .article-ai-notice, time')).toHaveCount(0);
     await expect(title).toHaveText(edition === 'ja'
       ? 'シュトゥットガルトのクリスマスマーケット完全ガイド'
@@ -49,7 +52,7 @@ for (const edition of ['ja', 'en']) {
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /^2026年12月$/ : /^December 2026$/ })).toHaveCount(1);
 
     const controls = header.locator('.article-header-actions [data-share-trigger], .article-header-actions .jcr-article-actions button, .article-header-actions .jcr-article-actions a');
-    await expect(controls).toHaveCount(4);
+    await expect(controls).toHaveCount(3);
     for (const control of await controls.all()) await expect(control).toBeVisible();
     await expect(controls.first()).toHaveAttribute('data-share-trigger', 'true');
     await expect(controls.last()).toHaveAttribute('href', `/germany/${edition}/my/`);
@@ -57,7 +60,7 @@ for (const edition of ['ja', 'en']) {
       expect(await controls.evaluateAll(nodes => {
         const boxes = nodes.map(node => node.getBoundingClientRect());
         return Math.min(...boxes.map(box => box.bottom)) > Math.max(...boxes.map(box => box.top));
-      }), 'Share, save, checklist and My J-Connect should share a row').toBe(true);
+      }), 'Share, save and My J-Connect should share a row').toBe(true);
     }
     await expect(page.locator('link[rel="stylesheet"][href^="/assets/css/cologne-guide.css?"]')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://j-connect-global.com/germany/${edition}/events/${slug}/`);

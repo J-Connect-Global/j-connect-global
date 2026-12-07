@@ -1,95 +1,4 @@
-/* Christmas market guides: compact header, numbered venues and illustrated food table. */
-  .article-main.article-main--compact{
-    padding-top:22px;
-  }
-
-  .article-header--compact{
-    gap:8px;
-  }
-
-  .article-header-tools{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:12px;
-  }
-
-  .article-header-meta,
-  .article-header-details,
-  .article-header-actions{
-    display:flex;
-    flex-wrap:wrap;
-    align-items:center;
-    gap:8px;
-  }
-
-  .article-header--compact .article-edition,
-  .article-header--compact .article-ai-link{
-    color:var(--article-muted);
-    font-size:12px;
-    line-height:1.5;
-  }
-
-  .article-header--compact .article-ai-link{
-    flex:none;
-    text-underline-offset:3px;
-    white-space:nowrap;
-  }
-
-  .article-header--compact .article-title{
-    text-wrap:balance;
-  }
-
-  .article-header--compact .article-film-action{
-    margin:0;
-  }
-
-  .article-header--compact .jc-film-trigger{
-    min-height:34px;
-    padding:6px 11px;
-    font-size:12.5px;
-    gap:6px;
-  }
-
-  .article-header--compact .article-meta,
-  .article-header-actions .jcr-article-actions{
-    display:contents;
-  }
-
-  .article-header-actions .social-share{
-    width:auto;
-    margin:0;
-  }
-
-  .article-header-actions .social-share__trigger{
-    min-height:36px;
-    padding:6px 11px;
-    border-radius:8px;
-    font-size:12.5px;
-    box-shadow:none;
-  }
-
-  .article-header-actions .jcr-my-inline{
-    white-space:nowrap;
-  }
-
-  .article-header-actions .jcr-muted:empty{
-    position:absolute;
-    width:1px;
-    height:1px;
-    overflow:hidden;
-    clip-path:inset(50%);
-    white-space:nowrap;
-  }
-
-  .article-header-actions .jcr-muted:not(:empty){
-    flex-basis:100%;
-  }
-
-  .article-header--compact + .article-hero-figure{
-    margin-top:0;
-  }
-
+/* Christmas market guides: numbered venues and illustrated food table. Shared header rules live in standard-article-header.css. */
   .article-body .venue-heading{
     margin:32px 0 14px;
     padding:12px 15px;
@@ -240,15 +149,6 @@
 }
 
 @media (max-width:640px){
-  .article-header-tools{
-    gap:8px;
-  }
-
-  .article-header--compact .article-edition,
-  .article-header--compact .article-ai-link{
-    font-size:11px;
-  }
-
   .jc-info-table.article-illustrated-table{
     display:table;
   }

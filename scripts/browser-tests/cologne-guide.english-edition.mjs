@@ -18,6 +18,9 @@ for (const edition of ['ja', 'en']) {
     const article = page.locator('.article-body');
     const header = page.locator('header.article-header');
     await expect(header).toHaveClass(/article-header--compact/);
+    await expect(header).toHaveClass(/article-header--standard/);
+    await expect(header.locator('.article-header-actions .article-ai-link')).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
+    await expect(header.getByRole('button', { name: /チェックリストに追加|Add to checklist/ })).toHaveCount(0);
     await expect(header.locator('.article-summary, .article-freshness, .article-ai-notice, time')).toHaveCount(0);
     await expect(header.locator('.article-meta > span:not(.article-chip)')).toHaveCount(0);
     await expect(header).not.toContainText(edition === 'ja'
@@ -32,21 +35,21 @@ for (const edition of ['ja', 'en']) {
     const headerTools = header.locator('.article-header-tools');
     await expect(headerTools.locator('.article-kicker')).toBeVisible();
     await expect(headerTools.locator('.article-edition')).toHaveText(edition === 'ja' ? '2026年12月版' : 'December 2026 edition');
-    const aiLink = headerTools.locator('a.article-ai-link');
-    await expect(aiLink).toHaveText(edition === 'ja' ? 'AIを活用して制作' : 'Made with AI assistance');
+    const aiLink = header.locator('.article-header-actions a.article-ai-link');
+    await expect(aiLink).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
     await expect(aiLink).toHaveAttribute('href', `/germany/${edition}/about/#ai-policy`);
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /11月/ : /November/i })).toHaveCount(0);
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /^2026年12月$/ : /^December 2026$/ })).toHaveCount(1);
     const actionsRow = header.locator('.article-header-actions[data-article-actions]');
     await expect(actionsRow.locator('.jcr-article-actions')).toHaveCount(1);
-    await expect(actionsRow.locator('.jcr-article-actions button')).toHaveCount(2);
+    await expect(actionsRow.locator('.jcr-article-actions button')).toHaveCount(1);
     await expect(actionsRow.locator('[data-share-trigger]')).toBeVisible();
     await expect(header.locator('[data-share-trigger]')).toHaveCount(1);
     for (const button of await actionsRow.locator('.jcr-article-actions button').all()) await expect(button).toBeVisible();
     await expect(actionsRow.getByRole('link', { name: /My J-Connect/ })).toBeVisible();
     await expect(actionsRow.getByRole('link', { name: /My J-Connect/ })).toHaveAttribute('href', `/germany/${edition}/my/`);
     const actionControls = actionsRow.locator('[data-share-trigger], .jcr-article-actions button, .jcr-article-actions a');
-    await expect(actionControls).toHaveCount(4);
+    await expect(actionControls).toHaveCount(3);
     if (page.viewportSize().width >= 768) {
       const overlaps = await actionsRow.evaluate(node => {
         const first = node.querySelector('[data-share-trigger]').getBoundingClientRect();
@@ -55,7 +58,7 @@ for (const edition of ['ja', 'en']) {
           return Math.min(first.bottom, box.bottom) - Math.max(first.top, box.top);
         });
       });
-      for (const overlap of overlaps) expect(overlap, 'Share, save, checklist and My J-Connect should share a row').toBeGreaterThan(0);
+      for (const overlap of overlaps) expect(overlap, 'Share, save and My J-Connect should share a row').toBeGreaterThan(0);
     }
     await scrollToTop(page);
     const openingLayout = await page.evaluate(() => {
@@ -68,12 +71,12 @@ for (const edition of ['ja', 'en']) {
         scrollY: window.scrollY,
         leadingGap: articleHeader.top - siteHeader.bottom,
         heroGap: hero.top - articleHeader.bottom,
-        toolsBeforeTitle: tools.bottom <= heading.top + 1,
+        titleBeforeTools: heading.bottom <= tools.top + 1,
         visibleHero: Math.min(hero.bottom, innerHeight) - Math.max(hero.top, siteHeader.bottom),
       };
     });
     expect(openingLayout.scrollY).toBe(0);
-    expect(openingLayout.toolsBeforeTitle).toBe(true);
+    expect(openingLayout.titleBeforeTools).toBe(true);
     expect(openingLayout.leadingGap).toBeGreaterThanOrEqual(-1);
     expect(openingLayout.leadingGap).toBeLessThanOrEqual(48);
     expect(openingLayout.heroGap).toBeGreaterThanOrEqual(-1);

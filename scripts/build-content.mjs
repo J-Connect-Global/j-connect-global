@@ -2823,7 +2823,7 @@ function updateHome(datasets) {
   function externalCredit(src, fallback = '', url = '') {
     return renderArticlePhotoCredit(src) ||
       (url && fallback ? '<a href="' + escapeAttribute(url) + '">' + escapeHtml(fallback) + '</a>' :
-        (fallback && !/AI生成|生成AI|AI-generated|J-Connect編集部/i.test(fallback) ? escapeHtml(fallback) : ''));
+        (fallback && !/AI生成|生成AI|AI-generated|J-Connect編集部|^J-Connect(?: Global)?$/i.test(fallback.trim()) ? escapeHtml(fallback) : ''));
   }
 
   function withPhotoCredit(markup, credit, kind) {

@@ -308,22 +308,13 @@
     const header = document.querySelector('main .article-header') || document.querySelector('main h1')?.parentElement;
     if (header) {
       const toolbar = node('div', { class: 'jcr-article-actions' });
-      const add = button("Add to checklist");
-      const status = node('span', { class: 'jcr-muted', role: 'status' });
       const reference = node('a', { href: MY_URL, class: 'jcr-my-inline' }, 'My J-Connect ›');
-      function refresh() { const kept = tasks().some(t => t.id === `article:${url}`); add.textContent = kept ? "Added to checklist" : "Add to checklist"; add.disabled = kept; }
-      add.addEventListener('click', () => {
-        const outcome = addTasks([{ id: `article:${url}`, title: title.slice(0, 150), url, due: '', done: false }]);
-        status.textContent = outcome === 'added' || outcome === 'exists' ? "Added to My J-Connect." : "Could not save."; refresh();
-      });
-      toolbar.append(bookmarkControl(url), add, reference, status);
+      toolbar.append(bookmarkControl(url), reference);
       const actionRow = header.querySelector('[data-article-actions]');
       const meta = header.querySelector('.article-meta');
-      if (actionRow) actionRow.append(toolbar);
+      if (actionRow) actionRow.insertBefore(toolbar, actionRow.querySelector('.article-ai-link'));
       else if (meta) meta.after(toolbar);
       else header.append(toolbar);
-      window.addEventListener('storage', e => { if (e.key === TASKS_KEY) refresh(); });
-      window.addEventListener('pageshow', refresh); refresh();
     }
     // Keep saved-article identity shared between editions, but cite the page the reader is viewing.
     initSelection(articleBody, { title, url: displayArticlePath(url) });

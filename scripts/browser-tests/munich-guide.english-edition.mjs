@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 const slug = 'munich-christmas-markets-2026-guide';
 const mapIcon = '/assets/icons/google-maps-pin.png';
-const mapDimensions = { width: 1440, height: 1100 };
+const mapDimensions = { width: 1440, height: 960 };
 const heroAsset = '/assets/img/events/munich-christmas-market-hero-20261206.webp';
 const heroOgAsset = '/assets/img/events/munich-christmas-market-hero-20261206-og.jpg';
 const heroAspectRatio = 1440 / 961;
@@ -19,7 +19,7 @@ const venues = [
 ];
 
 function mapAsset(edition) {
-  return `/assets/images/events/christmas-maps-2026/munich-christmas-map-2026-${edition}.webp`;
+  return `/assets/images/events/munich-christmas-market-3d-winter-${edition}-20261207.webp`;
 }
 
 function checkMapDestination(href, venue) {
@@ -258,11 +258,14 @@ for (const edition of ['ja', 'en']) {
     }
     const map = article.locator(`img[src="${mapAsset(edition)}"]`);
     await expect(map).toHaveCount(1);
+    await expect(article.locator(`img[src="${mapAsset(edition === 'ja' ? 'en' : 'ja')}"]`)).toHaveCount(0);
     await expect(map).toHaveAttribute('width', String(mapDimensions.width));
     await expect(map).toHaveAttribute('height', String(mapDimensions.height));
     const mapFigure = map.locator('xpath=ancestor::figure[1]');
     await expect(mapFigure.locator('figcaption')).toContainText('OpenStreetMap');
     await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '距離を圧縮' : 'Distances to outlying venues');
     await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? 'AI生成' : /AI.generated/i);
     await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', mapAsset(edition));
     const tocLinks = page.locator('.article-mobile-toc a, .article-sidebar-toc-list a');

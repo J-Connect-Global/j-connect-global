@@ -466,5 +466,7 @@
   "／ 作者：© CTZ Nürnberg / Kristof Göttling ／ 利用条件：": " / Photographer: © CTZ Nürnberg / Kristof Göttling / Terms of use: ",
   "／ 加工：本文WebPは縦横比を保持して縮小。OGのみ1200×630へトリミング・JPEG変換、作者クレジット追加。": " / Changes: Article WebP images resized with the original aspect ratio. Only the OG image is cropped to 1200×630 and converted to JPEG, with the photographer’s credit added.",
   "／ 加工：縦横比を保持して縮小・WebP変換。トリミングなし。同じCC BY-SA 4.0で掲載。": " / Changes: Resized with the original aspect ratio and converted to WebP; no cropping. Published under the same CC BY-SA 4.0 licence.",
-  "／ 加工：縦横比を保持して縮小・WebP変換。トリミングなし。原画像の右下クレジットを保持。": " / Changes: Resized with the original aspect ratio and converted to WebP; no cropping. The original credit in the bottom-right corner is retained."
+  "／ 加工：縦横比を保持して縮小・WebP変換。トリミングなし。原画像の右下クレジットを保持。": " / Changes: Resized with the original aspect ratio and converted to WebP; no cropping. The original credit in the bottom-right corner is retained.",
+  "雪景色のニュルンベルクを描いた立体イラストマップ。クリスマスマーケット5会場とペグニッツ川・教会": "Snowy three-dimensional illustration of Nuremberg showing its five numbered Christmas markets, the Pegnitz and historic churches",
+  "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。": "AI-generated bird’s-eye illustration. Venue locations are approximate; scale, roads and buildings differ from reality. Snow and decorations are illustrative. Use the map links in the table below for accurate directions. Geographic cross-check: © OpenStreetMap contributors (ODbL)."
 }

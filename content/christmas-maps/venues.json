@@ -1732,6 +1732,23 @@
       "article_path": "content/events/nuremberg-christkindlesmarkt-2026-guide.md",
       "article_path_en": "content/english/events/nuremberg-christkindlesmarkt-2026-guide.json",
       "article_url_en": "https://j-connect-global.com/germany/en/events/nuremberg-christkindlesmarkt-2026-guide/",
+      "article_display_image": {
+        "kind": "illustration",
+        "path": "/assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 639954,
+        "sha256": "2d20a34c56917997f0cd6d8f0b629d431011685323f3113ea53204b39782e954",
+        "localized": {
+          "en": {
+            "path": "/assets/images/events/nuremberg-christmas-market-3d-winter-en-20261207.webp",
+            "width": 1440,
+            "height": 960,
+            "bytes": 635552,
+            "sha256": "98fcbec564369f490c8c078106d9a51cf56efeab2d9c1ded64378d17fb993c6b"
+          }
+        }
+      },
       "map_revision_date": "2026-12-06"
     },
     {

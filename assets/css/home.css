@@ -117,10 +117,14 @@ main.home-editorial {
 .home-ai { grid-template-columns: minmax(0, 1fr) auto; background: var(--home-wash); border: 1px solid var(--home-rule); border-radius: 9px; padding: 12px; }
 .home-ai .home-section-title { display: flex; align-items: center; gap: 12px; }
 .home-ai .home-section-title p { padding-left: 0; }
-.home-credits { margin-top: 10px; font-size: .8rem; color: var(--home-muted); }
-.home-credits summary { padding: 6px 0; width: fit-content; cursor: pointer; }
-.home-credits li { margin: .4em 0; }
-.home-credits a { text-decoration: underline; color: var(--home-link); }
+.home-card-credit-group, .home-news-credit-group, .home-banner-credit-group { min-width: 0; }
+.home-card-credit-group { display: flex; flex-direction: column; }
+.home-card-credit-group > .home-card { flex: 1; }
+.home-photo-credit { margin: 3px 4px 0; font-size: .72rem; color: var(--home-muted); }
+.home-photo-credit summary { width: fit-content; cursor: pointer; }
+.home-photo-credit .article-photo-credit { font-size: inherit; margin-top: 3px; }
+.home-photo-credit a { text-decoration: underline; color: var(--home-link); }
+.home-news-credit-group:not(:first-child) > .home-news-item { padding-top: 7px; border-top: 1px solid var(--home-rule); }
 @media (min-width: 701px) and (max-width: 1050px) {
   .home-purpose { display: none; }
 }
@@ -140,7 +144,8 @@ main.home-editorial {
   .home-news { border: 0; padding: 12px 0 6px; }
   .home-news-item { grid-template-columns: 27% minmax(0,1fr); gap: 10px; padding: 6px 20px 6px 0; }
   .home-news-item img { aspect-ratio: 1.92; }
-  .home-news-item:nth-child(n+3), .home-featured .home-card:nth-child(n+3), .home-purpose { display: none; }
+  .home-news-item:nth-child(n+3), .home-news-credit-group:nth-child(n+3), .home-featured .home-card:nth-child(n+3), .home-featured .home-card-credit-group:nth-child(n+3), .home-purpose { display: none; }
+  .home-news-credit-group:not(:first-child) > .home-news-item { padding-top: 6px; }
   .home-featured { border-top: 1px solid var(--home-rule); padding: 12px 0; }
   .home-heading-row { gap: 6px; margin-bottom: 8px; }
   .home-editorial h2 { font-size: clamp(1.17rem, 4.6vw, 1.55rem); }

@@ -4099,3 +4099,136 @@
   .jc-directory-hero .jc-entry-hero { aspect-ratio:2.9; }
   .living-subpage .jc-entry-hero { aspect-ratio:2.15; }
 }
+
+/* Standard Article Layout (all editorial routes, JA/EN).
+   Christmas guide venue/table CSS remains separate. */
+.article-main.article-main--standard:not(.illustrated-guide) {
+  padding-top: 22px;
+}
+.article-main--standard .article-content-shell > .article-header--standard {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  align-items: start;
+}
+.article-main--standard .article-header--standard .article-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.article-header--standard .article-header-tools,
+.article-header--standard .article-header-details-left,
+.article-header--standard .article-header-meta,
+.article-header--standard .article-header-actions,
+.article-header--standard .article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  min-width: 0;
+  gap: 6px 8px;
+}
+.article-header--standard .article-header-tools {
+  justify-content: space-between;
+}
+.article-header--standard .article-header-details-left {
+  flex: 1 1 260px;
+}
+.article-header--standard .article-meta {
+  flex: 0 1 auto;
+}
+.article-header--standard .article-chip {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.article-header--standard .article-header-meta {
+  flex: 0 1 auto;
+  margin-inline-start: auto;
+  justify-content: flex-end;
+  max-width: 100%;
+  color: var(--article-muted, #4f5f70);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.article-header--standard .article-header-meta .article-kicker {
+  width: auto;
+  max-width: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.article-header--standard .article-header-meta .article-edition {
+  color: inherit;
+  font: inherit;
+  white-space: normal;
+}
+.article-header--standard .article-header-meta .article-kicker + .article-edition {
+  border-inline-start: 1px solid currentColor;
+  padding-inline-start: 8px;
+}
+.article-header--standard .article-film-action { margin: 0; }
+.article-header--standard .jc-film-trigger {
+  min-height: 34px;
+  padding: 6px 11px;
+  font-size: 12.5px;
+  gap: 6px;
+}
+.article-header--standard .article-header-actions .social-share {
+  width: auto;
+  margin: 0;
+}
+.article-header--standard .article-header-actions .social-share__trigger {
+  min-height: 36px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  box-shadow: none;
+}
+.article-header--standard .article-header-actions .jcr-article-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 0;
+}
+.article-header--standard .article-header-actions .jcr-my-inline { white-space: nowrap; }
+.article-header--standard .article-header-actions .article-ai-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-inline-start: auto;
+  max-width: 100%;
+  min-height: 36px;
+  color: var(--article-muted, #4f5f70);
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.article-header--standard .article-ai-link::before {
+  content: "ⓘ";
+  text-decoration: none;
+}
+:root[data-theme="dark"] body .article-header--standard .article-header-meta .article-kicker {
+  background: transparent;
+  border-color: transparent;
+  color: inherit;
+}
+.article-layout > .article-content-shell > .article-header--standard:has(+ :is(.article-hero-media,.article-hero-figure)) {
+  margin-bottom: -10px;
+}
+.article-header--standard + :is(.article-hero-media,.article-hero-figure) { margin-top: 0; }
+.article-opening-context { display: grid; gap: 8px; min-width: 0; }
+.article-opening-context .article-ai-notice { margin: 0; }
+@media (max-width: 640px) {
+  .article-main.article-main--standard:not(.illustrated-guide) { padding-top: 16px; }
+  .article-header--standard .article-header-details-left { flex-basis: 100%; }
+  .article-header--standard .article-header-meta { gap: 6px; }
+  .article-header--standard .article-header-actions .social-share__trigger,
+  .article-header--standard .article-header-actions .jcr-bookmark { min-height: 40px; }
+  .article-header--standard .article-header-actions .article-ai-link { min-height: 32px; }
+}

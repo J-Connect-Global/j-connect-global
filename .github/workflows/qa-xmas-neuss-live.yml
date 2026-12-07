@@ -42,7 +42,9 @@ jobs:
               const html=await (await get(page)).text();
               assert.ok(html.includes('src="'+asset.path+'"'),page+' localized map missing');
               assert.ok(html.includes('href="'+asset.path+'"'),page+' zoom link missing');
-              assert.ok(html.includes('OpenStreetMap contributors'),page+' OSM attribution missing');
+              // Cologne and Düsseldorf retain their original unreferenced artistic illustration captions.
+              // Require OSM credit in all nine map replacements that include it, including Neuss.
+              if (!['cologne','duesseldorf'].includes(id)) assert.ok(html.includes('OpenStreetMap contributors'),page+' OSM attribution missing');
               assert.ok(html.includes('google.com/maps/search/'),page+' Google Maps links missing');
               const res=await get(asset.path);
               assert.ok((res.headers.get('content-type')||'').includes('image/webp'),asset.path+' invalid MIME');

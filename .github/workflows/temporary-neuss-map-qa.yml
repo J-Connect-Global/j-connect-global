@@ -1,0 +1,70 @@
+name: Neuss isolated generated-output and responsive QA
+on:
+  push:
+    branches: [qa/xmas-neuss-build-20261207]
+permissions:
+  contents: write
+concurrency:
+  group: neuss-map-build-qa
+  cancel-in-progress: false
+jobs:
+  verify-candidate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Verify isolated QA branch and exact source parent
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = 'refs/heads/qa/xmas-neuss-build-20261207'
+          test "$(git rev-parse HEAD^)" = 'cebe0364a726484ab45284d49e2829609bb865ae'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Standard build and allowlisted generated outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run build
+          git status --short
+          expected=$(printf '%s\n' germany/en/events/neuss-christmas-markets-2026-guide/index.html germany/ja/events/neuss-christmas-markets-2026-guide/index.html | sort)
+          actual=$(git diff --name-only | sort)
+          test "$actual" = "$expected"
+          test -z "$(git ls-files --others --exclude-standard)"
+      - name: Standard deterministic validation
+        run: npm run validate
+      - name: Preserve generated HTML only on isolated QA branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = 'refs/heads/qa/xmas-neuss-build-20261207'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add germany/en/events/neuss-christmas-markets-2026-guide/index.html germany/ja/events/neuss-christmas-markets-2026-guide/index.html
+          git commit -m 'Standard build: regenerate Neuss JA and EN article HTML'
+          git diff --exit-code
+          git push origin HEAD:refs/heads/qa/xmas-neuss-build-20261207
+          git rev-parse HEAD > "$RUNNER_TEMP/neuss-generated-sha.txt"
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Neuss exact-source responsive suite (desktop, tablet, mobile)
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/neuss-browser-results
+        run: npx playwright test scripts/browser-tests/neuss-rich-guide.english-edition.mjs
+      - name: Collect compact map screenshot evidence
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/neuss-map-evidence"
+          cp "$RUNNER_TEMP/neuss-generated-sha.txt" "$RUNNER_TEMP/neuss-map-evidence/" 2>/dev/null || true
+          find "$RUNNER_TEMP/neuss-browser-results" -type f \( -name 'neuss-*-map.png' -o -name 'neuss-*-map-lightbox.png' \) -exec cp '{}' "$RUNNER_TEMP/neuss-map-evidence/" ';' 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neuss-map-evidence
+          path: ${{ runner.temp }}/neuss-map-evidence
+          retention-days: 7
+          if-no-files-found: warn

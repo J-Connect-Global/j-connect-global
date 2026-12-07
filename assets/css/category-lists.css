@@ -2,7 +2,7 @@
 .category-list-hub.jc-main {
   --list-ink:#111b38; --list-muted:#425063; --list-line:#dce1e8;
   --list-paper:#fff; --list-soft:#f5f7fa; --list-blue:#074fc2;
-  --list-thumb:minmax(115px,23%); --list-ratio:3.1; --list-title:clamp(1rem,1.35vw,1.2rem); --list-summary:.89rem;
+  --list-thumb:minmax(115px,23%); --list-ratio:16/9; --list-title:clamp(1rem,1.35vw,1.2rem); --list-summary:.89rem;
   width:min(calc(100% - 64px),1280px);
 }
 :root[data-theme=dark] .category-list-hub.jc-main {
@@ -33,16 +33,16 @@
   grid-template-columns:var(--list-thumb) minmax(0,1fr); grid-template-areas:'media title' 'media summary' 'media meta' 'media action';
 }
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > .card--has-media > .card-media {
-  grid-area:media; width:100%; height:auto; min-height:0; margin:0; aspect-ratio:var(--list-ratio); align-self:center; border-radius:6px; overflow:hidden;
+  grid-area:media; width:100%; height:auto; min-height:0; margin:0; aspect-ratio:var(--list-ratio); align-self:center; border-radius:6px; overflow:hidden; background:var(--list-soft);
 }
-.category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > .card--has-media > .card-media img { width:100%; height:100%; object-fit:cover; }
+.category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > .card--has-media > .card-media img { width:100%; height:100%; object-fit:contain; }
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) h3 { grid-area:title; margin:0; font-size:var(--list-title); line-height:1.45; color:var(--list-ink); font-weight:800; }
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > :is(.news-card,.jc-article-card,.learn-route-card) > p { grid-area:summary; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin:0; color:var(--list-muted); font-size:var(--list-summary); line-height:1.5; }
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > :is(.news-card,.jc-article-card,.learn-route-card) > :is(.jc-card-meta,.news-card__meta) { grid-area:meta; max-height:none; overflow:visible; font-size:.75rem; margin:0; padding:0; border:0; }
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > :is(.news-card,.jc-article-card,.learn-route-card) > :is(.jc-chip-row,.news-card__badges) { display:none; }
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > :is(.news-card,.jc-article-card,.learn-route-card) > :is(a,.jc-read-more) { grid-area:action; justify-self:start; margin:0; padding:0; font-size:.78rem; color:var(--list-blue); background:transparent; min-height:0; }
 @media(max-width:759px) {
-  .category-list-hub.jc-main { width:calc(100% - 28px); --list-thumb:33%; --list-ratio:1.52; --list-title:.94rem; --list-summary:.78rem; }
+  .category-list-hub.jc-main { width:calc(100% - 28px); --list-thumb:33%; --list-title:.94rem; --list-summary:.78rem; }
   .category-browse-layout,.destination-hub .news-events-section-layout,.learn-german-hub .learn-search-layout { grid-template-columns:1fr; gap:10px; }
   .travel-edition #destination-results.is-list-view:not(.is-compact-view),.category-list-hub [data-category-list].is-list-view:not(.is-compact-view) { border:0; padding:0; }
 }

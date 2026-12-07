@@ -22,8 +22,16 @@ for (const edition of ['ja','en']) {
     const captions=await main.locator('figcaption').allTextContents();
     for(const author of ['Helmut Wessels','Chris06','Solches'])expect(captions.join(' ')).toContain(author);
     for(const title of (edition==='ja'?['会場別ガイド','モデルコース','よくある質問','食べ物・飲み物']:['Venue-by-venue','itineraries','Frequently asked','Food and drinks']))expect(text).toContain(title);
-    if(edition==='en')expect(text).toContain('weekends only');
-    else expect(text).toContain('12月6日');
+    if(edition==='en') {
+      expect(text).toContain('weekends only');
+      expect(text).toContain('As of 7 December');
+      expect(text).toContain('21–23 December');
+      expect(text).not.toContain('Sunday 6 December is the final day');
+    } else {
+      expect(text).toContain('12月7日時点で③フライトホーフ');
+      expect(text).toContain('12月21〜23日');
+      expect(text).not.toContain('12月6日（日）は④北部のニコラウス市の最終日です');
+    }
     const zoom=main.locator('a.article-inline-image-zoom[href="/assets/images/events/neuss-muensterplatz-market-2007.webp"]');
     await expect(zoom).toHaveAttribute('aria-haspopup','dialog');
     await zoom.click();

@@ -4,11 +4,11 @@ import { expect, test } from '@playwright/test';
 // This is deliberately separate from article hero, grid and compact styling.
 const sections = [
   ['living/', '[data-living-results]', '[data-living-view]', 'data-living-view', '.life-media', 'img'],
-  ['living/travel/', '#destination-results', '[data-view-toggle="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
-  ['living/travel/area/', '#destination-results', '[data-view-toggle="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
-  ['living/travel/weekend/', '#destination-results', '[data-view-toggle="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
-  ['living/travel/family/', '#destination-results', '[data-view-toggle="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
-  ['living/travel/relax/', '#destination-results', '[data-view-toggle="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
+  ['living/travel/', '#destination-results', '[data-jc-view-target="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
+  ['living/travel/area/', '#destination-results', '[data-jc-view-target="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
+  ['living/travel/weekend/', '#destination-results', '[data-jc-view-target="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
+  ['living/travel/family/', '#destination-results', '[data-jc-view-target="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
+  ['living/travel/relax/', '#destination-results', '[data-jc-view-target="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
   ...[['newsGrid','news'], ['eventArticleGrid','events'], ['columnGrid','columns']].map(([id,name]) =>
     ['events/', '#' + id, '[data-view-toggle="' + name + '"] [data-view-mode]', 'data-view-mode', '.card-media', 'img']),
   ...['learningArticleGrid','learningRouteGrid','resourceArticleGrid'].map(id =>

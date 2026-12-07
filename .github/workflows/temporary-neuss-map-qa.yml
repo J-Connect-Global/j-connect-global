@@ -1,0 +1,56 @@
+name: Neuss isolated generated-output and responsive QA
+on:
+  push:
+    branches: [qa/xmas-neuss-build-20261207]
+permissions:
+  contents: read
+concurrency:
+  group: neuss-map-build-qa
+  cancel-in-progress: false
+jobs:
+  verify-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Verify isolated QA branch and exact source parent
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = 'refs/heads/qa/xmas-neuss-build-20261207'
+          test "$(git rev-parse HEAD^1)" = '0192dded8525ce30f6e770aefb5e37b2b0935de0'
+          test "$(git diff --name-only HEAD^1 HEAD)" = '.github/workflows/temporary-neuss-map-qa.yml'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Standard build and generated-output parity
+        run: npm run build && git diff --exit-code
+      - name: Standard deterministic validation
+        run: npm run validate
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run BOTH Neuss browser specs on all three viewport projects (18 tests)
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/neuss-browser-results
+        run: npx playwright test scripts/browser-tests/neuss-map.english-edition.mjs scripts/browser-tests/neuss-rich-guide.english-edition.mjs
+      - name: Collect and count twelve map screenshot evidence files
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/neuss-map-evidence"
+          printf '%s\n' '0192dded8525ce30f6e770aefb5e37b2b0935de0' > "$RUNNER_TEMP/neuss-map-evidence/source-candidate-sha.txt"
+          # The rich-guide spec contains both the map and its lightbox.
+          find "$RUNNER_TEMP/neuss-browser-results" -type f -path '*neuss-rich-guide*' \( -name 'neuss-*-map.png' -o -name 'neuss-*-map-lightbox.png' \) -exec cp '{}' "$RUNNER_TEMP/neuss-map-evidence/" ';' 2>/dev/null || true
+          count=$(find "$RUNNER_TEMP/neuss-map-evidence" -maxdepth 1 -name '*.png' | wc -l)
+          echo "Captured $count of 12 map screenshots"
+          test "$count" -eq 12
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: neuss-map-evidence
+          path: ${{ runner.temp }}/neuss-map-evidence
+          retention-days: 7
+          if-no-files-found: warn

@@ -50,7 +50,7 @@ disclaimer_type: "event"
 
 ## 会場マップと番号一覧
 
-中心街の会場と、北部のニコラウス市、東側の競馬場公園の会場は離れています。灰色の3番は11月29日に終了したフライトホーフの市です。12月の訪問先は、下の開催日・営業時間表と合わせて選んでください。
+中心街と北部・競馬場公園の会場は離れています。③フライトホーフは11月29日、④北部ニコラウス市は12月6日に終了しました。地図の番号や色は営業状況のリアルタイム表示ではありません。下表の開催日・営業時間と合わせて確認してください。
 
 ![ノイスのクリスマスマーケット2026、番号付き会場地図](/assets/images/events/christmas-maps-2026/neuss-christmas-map-2026-ja.webp "会場の位置を地理データに合わせた編集地図。建物・屋台はAI生成イラストで、大きさや外観を模式化しています。地図データ：© OpenStreetMap contributors（ODbL）。")
 
@@ -61,7 +61,7 @@ disclaimer_type: "event"
 | 1 | ミュンスター広場 | Münsterplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.1991611,6.6925194) |
 | 2 | アム・コンヴェント | Am Konvent | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.2001129,6.6902299) |
 | 3 | フライトホーフ（11月29日終了） | Freithof | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.19888,6.69406) |
-| 4 | 北部・ニコラウス市 | Further Nikolausmarkt · Neusser Weyhe | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.21726,6.66303) |
+| 4 | 北部・ニコラウス市（12月6日終了） | Further Nikolausmarkt · Neusser Weyhe | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.21726,6.66303) |
 | 5 | ヴェットハレのクリスマス市 | Rennbahn-Weihnacht · Wetthalle | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.1974153,6.6993397) |
 
 会場の位置・2026年の区分は[公式会場案内](https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。

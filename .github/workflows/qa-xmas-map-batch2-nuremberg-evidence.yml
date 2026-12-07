@@ -1,0 +1,57 @@
+name: Nuremberg map supplemental visual evidence
+on:
+  push:
+    branches:
+      - qa/xmas-map-style-batch2-nuremberg-20261207
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '9ab99b112f71af54cbe61d7e568a99771ab2332b'
+          fetch-depth: 2
+      - name: Verify exact candidate SHA and parent base
+        run: |
+          test "$(git rev-parse HEAD)" = "9ab99b112f71af54cbe61d7e568a99771ab2332b"
+          test "$(git rev-parse HEAD^1)" = "72f59f37392223e486877814934bd8a989a25a44"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Standard metadata checks
+        run: |
+          git fetch --no-tags --depth=1 origin 72f59f37392223e486877814934bd8a989a25a44
+          node scripts/check-content-metadata-regression.mjs --base-ref "72f59f37392223e486877814934bd8a989a25a44"
+      - name: Standard build and committed output parity
+        run: |
+          npm run build
+          git diff --exit-code
+      - name: Standard deterministic validation
+        run: npm run validate
+      - run: npx playwright install --with-deps chromium
+      - name: Run existing Nuremberg suite across all three viewport projects
+        env:
+          PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/nuremberg-results
+        run: npx playwright test --config=playwright.config.mjs 'nuremberg-guide.english-edition.mjs'
+      - name: Collect only map and lightbox screenshots (12 expected)
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p "${RUNNER_TEMP}/nuremberg-evidence"
+          find "${RUNNER_TEMP}/nuremberg-results" -type f \( -name '*-map.png' -o -name '*-map-lightbox.png' \) -exec cp '{}' "${RUNNER_TEMP}/nuremberg-evidence/" \;
+          find "${RUNNER_TEMP}/nuremberg-evidence" -type f -name '*.png' -printf '%f\n' | sort
+          test "$(find "${RUNNER_TEMP}/nuremberg-evidence" -type f -name '*.png' | wc -l)" -eq 12
+          printf '%s\n' "9ab99b112f71af54cbe61d7e568a99771ab2332b" > "${RUNNER_TEMP}/nuremberg-evidence/tested-candidate-sha.txt"
+      - name: Upload compact map screenshot evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nuremberg-map-visual-evidence
+          path: ${{ runner.temp }}/nuremberg-evidence
+          if-no-files-found: error
+          retention-days: 7

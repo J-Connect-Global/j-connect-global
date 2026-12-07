@@ -182,8 +182,8 @@ test("mobile English article reader tools retain the shared Japanese article ide
   await expect(toolbar.getByRole("link", { name: /My J-Connect/ })).toHaveAttribute("href", "/germany/en/my/");
   await bookmark.tap();
   await expect(toolbar.getByRole("button", { name: "Remove from saved articles" })).toHaveAttribute("aria-pressed", "true");
-  await toolbar.getByRole("button", { name: "Add to checklist", exact: true }).tap();
-  await expect(toolbar.getByRole("button", { name: "Added to checklist", exact: true })).toBeDisabled();
+  await expect(toolbar.getByRole("button", { name: /Add(?:ed)? to checklist/ })).toHaveCount(0);
+  await page.evaluate(url => localStorage.setItem("jconnectMyTasksV1", JSON.stringify([{id: "article:"+url, title:"Existing checklist record", url, due:"", done:false}])), ja);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectLivingSavedArticles")))).toEqual([ja]);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectMyTasksV1")).map(({ id, url }) => ({ id, url })))).toEqual([{ id: `article:${ja}`, url: ja }]);
   await assertNoHorizontalOverflow(page);
@@ -200,7 +200,8 @@ test("mobile English article reader tools retain the shared Japanese article ide
   await expect(toolbar).toHaveCount(1);
   const jaBookmark = toolbar.getByRole("button", { name: "記事の保存を解除する" });
   await expect(jaBookmark).toHaveAttribute("aria-pressed", "true");
-  await expect(toolbar.getByRole("button", { name: "チェックリストに追加済み" })).toBeDisabled();
+  await expect(toolbar.getByRole("button", { name: /チェックリストに追加/ })).toHaveCount(0);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectMyTasksV1")).map(({id,url})=>({id,url})))).toEqual([{id:`article:${ja}`,url:ja}]);
   await jaBookmark.tap();
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem("jconnectLivingSavedArticles")))).toEqual([]);
 

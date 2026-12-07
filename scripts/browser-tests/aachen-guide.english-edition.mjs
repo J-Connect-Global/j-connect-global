@@ -52,19 +52,22 @@ for (const edition of ['ja', 'en']) {
     const article = page.locator('.article-body');
     const title = header.locator('h1');
     await expect(header).toHaveClass(/article-header--compact/);
+    await expect(header).toHaveClass(/article-header--standard/);
+    await expect(header.locator('.article-header-actions .article-ai-link')).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
+    await expect(header.getByRole('button', { name: /チェックリストに追加|Add to checklist/ })).toHaveCount(0);
     await expect(header.locator('.article-summary, .article-freshness, .article-ai-notice, time')).toHaveCount(0);
     await expect(title).toHaveText(edition === 'ja'
       ? 'アーヘンのクリスマスマーケット完全ガイド'
       : /^Aachen Christmas Market: complete guide$/i);
     await expect(header.locator('.article-edition')).toHaveText(edition === 'ja' ? '2026年12月版' : 'December 2026 edition');
     const aiLink = header.locator('a.article-ai-link');
-    await expect(aiLink).toHaveText(edition === 'ja' ? 'AIを活用して制作' : 'Made with AI assistance');
+    await expect(aiLink).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
     await expect(aiLink).toHaveAttribute('href', `/germany/${edition}/about/#ai-policy`);
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /11月/ : /November/i })).toHaveCount(0);
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /^2026年12月$/ : /^December 2026$/ })).toHaveCount(1);
     const actions = header.locator('.article-header-actions[data-article-actions]');
     const controls = actions.locator('[data-share-trigger], .jcr-article-actions button, .jcr-article-actions a');
-    await expect(controls).toHaveCount(4);
+    await expect(controls).toHaveCount(3);
     for (const control of await controls.all()) await expect(control).toBeVisible();
     await expect(actions.getByRole('link', { name: /My J-Connect/ })).toHaveAttribute('href', `/germany/${edition}/my/`);
     if (page.viewportSize().width >= 768) {
@@ -81,10 +84,10 @@ for (const edition of ['ja', 'en']) {
       const title = document.querySelector('.article-header h1').getBoundingClientRect();
       const hero = document.querySelector('.article-hero-image').getBoundingClientRect();
       return { topGap: header.top - site.bottom, heroGap: hero.top - header.bottom,
-        toolsBeforeTitle: tools.bottom <= title.top + 1,
+        titleBeforeTools: title.bottom <= tools.top + 1,
         visibleHero: Math.min(hero.bottom, innerHeight) - Math.max(hero.top, site.bottom) };
     });
-    expect(opening.toolsBeforeTitle).toBe(true);
+    expect(opening.titleBeforeTools).toBe(true);
     for (const gap of [opening.topGap, opening.heroGap]) {
       expect(gap).toBeGreaterThanOrEqual(-1);
       expect(gap).toBeLessThanOrEqual(48);

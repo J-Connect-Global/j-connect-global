@@ -228,9 +228,11 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await page.goto(health);
   await page.evaluate(path => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([path])), registration);
   await page.getByRole('button', { name: '記事を保存する', exact: true }).click();
-  await page.getByRole('button', { name: 'チェックリストに追加', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'チェックリストに追加済み' })).toBeDisabled();
+  // Seed a pre-existing article checklist record: the header no longer creates these.
+  await page.evaluate(path => localStorage.setItem('jconnectMyTasksV1', JSON.stringify([{id: 'article:' + path, title: '既存の記事チェックリスト', url: path, due: '', done: false}])), health);
+  await expect(page.locator('.article-header').getByRole('button', { name: /チェックリストに追加/ })).toHaveCount(0);
   await page.locator('.jcr-article-actions').getByRole('link', { name: /My J-Connect/ }).click();
+  await expect(page.getByRole('checkbox', { name: '既存の記事チェックリストを完了' })).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a[href="' + registration + '"]')).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toContainText('健康保険');

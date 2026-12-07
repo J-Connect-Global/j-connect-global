@@ -8,3 +8,6 @@ STATE: ARTWORK AND SOURCE CANDIDATE — final standard build, generated-output p
 - EN: /assets/images/events/neuss-christmas-market-3d-winter-en-20261207.webp, 1440 × 960, 616566 bytes, SHA-256 2012f1728f03feaddc50f5ad1c2284c7d814098a2404a9e112f09616fa5143dd.
 - SHA-256 and exact Git blob IDs verified through temporary private Drive transfer; transfer files moved to Trash immediately after verified GitHub blob creation. No public sharing or added paid service.
 - Pending: regenerate generated HTML using standard npm run build, standard validate/CI and 12 responsive map/lightbox evidence screenshots, final main/Pages/manifest and live bilingual URLs/assets checks.
+
+## QA checkpoint
+- Isolated [47914909410](https://github.com/J-Connect-Global/j-connect-global/actions/runs/47914909410): standard build and deterministic validation passed, generated files were exactly two localized article HTML files. Existing rich-guide tests 6/6 passed. Six added tests failed at the density-corrected `naturalWidth` comparison (for example 720×480 on tablet), before lightbox capture. Corrected the assertion to verify the selected asset URL, aspect ratio, direct decoding of the original 1440×960 without srcset, and the unchanged strict lightbox size/actual-size checks. No production source, images or original dimensions were changed. Rerun exact corrected candidate before release.

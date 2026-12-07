@@ -64,7 +64,21 @@ for (const edition of ['ja','en']) {
     await expect(map).toHaveAttribute('height','960');
     await map.scrollIntoViewIfNeeded();
     await expect.poll(()=>map.evaluate(node=>node.complete&&node.naturalWidth>0)).toBe(true);
-    expect(await map.evaluate(async node=>{await node.decode();return [node.naturalWidth,node.naturalHeight]})).toEqual([1440,960]);
+    // HTML srcset width descriptors density-correct naturalWidth/naturalHeight.
+    // Assert the selected asset, rendered source ratio, and independently decode
+    // the original without srcset so its 1440 × 960 raster remains a hard gate.
+    const decoded=await map.evaluate(async node=>{
+      await node.decode();
+      const original=new Image();
+      original.src=node.currentSrc;
+      await original.decode();
+      const rect=node.getBoundingClientRect();
+      return {url:node.currentSrc,ratio:node.naturalWidth/node.naturalHeight,renderedRatio:rect.width/rect.height,width:original.naturalWidth,height:original.naturalHeight};
+    });
+    expect(decoded.url).toBe(new URL(asset,page.url()).href);
+    expect(decoded.ratio).toBeCloseTo(1.5,2);
+    expect(decoded.renderedRatio).toBeCloseTo(1.5,2);
+    expect([decoded.width,decoded.height]).toEqual([1440,960]);
     const fig=map.locator('xpath=ancestor::figure[1]');
     const caption=fig.locator('figcaption');
     await expect(caption).toContainText('OpenStreetMap');

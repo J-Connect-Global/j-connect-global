@@ -488,7 +488,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
-  <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261207">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -517,7 +517,7 @@ ${indent(renderRelatedSection(item, allItems), 4)}
   </main>`}
 
 ${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
-${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js${compactHeader ? '?v=20261206-compact' : ''}"></script>
+${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js?v=20261208-standard-header"></script>
   <script src="/assets/js/main.js"></script>
   <script src="/assets/js/social-share.js${compactHeader ? '?v=20261206-compact' : ''}"></script>${interactiveLearn ? `\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=${photoRoleplay ? '20261203-practice-variants' : '20261203-roleplay'}" defer></script>` : ''}
 </body>

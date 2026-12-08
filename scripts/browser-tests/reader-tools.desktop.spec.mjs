@@ -23,10 +23,9 @@ async function mockEndpoint(page, consent = false, locale = 'ja') {
     const body = route.request().postData() || '';
     if (route.request().method() !== 'POST' || !body.includes('chat')) { await route.abort(); return; }
     requests.push(body);
-    if (body.includes('[JCONNECT_SEARCH_TERMS]')) {
-      const bird = /鳥|羽ばたく|野鳥/.test(body);
-      const terms = bird ? ['野鳥', '鳥類', 'バードウォッチング'] : ['健康保険', '公的医療保険', 'Krankenversicherung'];
-      await route.fulfill({ json: { ok: true, result: { answer: JSON.stringify(terms), sources: [] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
+    if (body.includes('[JCONNECT_ARTICLE_SELECTION]')) {
+      const id = catalogueId(JSON.parse(formField(body, 'sources')), /鳥|羽ばたく|野鳥/.test(formField(body, 'question')) ? birdTitle : healthTitle);
+      await route.fulfill({ json: { ok: true, result: { answer: JSON.stringify([id]), sources: [] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
       return;
     }
     await route.fulfill({ json: { ok: true, result: { answer: locale === 'en' ? 'This answer is based on the article.' : '記事に基づくAI回答です。', sources: [source] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
@@ -37,6 +36,28 @@ async function mockEndpoint(page, consent = false, locale = 'ja') {
 function formField(body, name) {
   return body.match(new RegExp(`(?:^|\\r?\\n)Content-Disposition: form-data; name="${name}"\\r?\\n\\r?\\n([^\\r\\n]*)`, 'i'))?.[1];
 }
+
+
+function catalogueRows(sources) {
+  expect(sources.length).toBeGreaterThan(0);
+  expect(sources.length).toBeLessThanOrEqual(4);
+  const rows = sources.flatMap(source => {
+    expect(source.url).toBe('');
+    expect(source.text.length).toBeLessThanOrEqual(6700);
+    return source.text.split('\n');
+  });
+  const ids = rows.map(row => Number(row.split('\t')[0]));
+  expect(ids).toEqual(Array.from({length: rows.length}, (_, i) => i + 1));
+  expect(rows.length).toBeGreaterThan(250);
+  return rows;
+}
+function catalogueId(sources, pattern) {
+  const row = catalogueRows(sources).find(row => pattern.test(row));
+  expect(row, String(pattern)).toBeTruthy();
+  return Number(row.split('\t')[0]);
+}
+const birdTitle = /ドイツ・NRWで出会う野鳥|Birds of North Rhine-Westphalia/;
+const healthTitle = /ドイツの健康保険の選び方|Choosing health insurance in Germany/;
 
 function assertChatRequest(body, locale, route) {
   expect(formField(body, 'action')).toBe('chat');
@@ -92,8 +113,8 @@ test('AI search retrieves actual articles, obtains consent, and marks validated 
   await expect(search.locator('.jcr-result').first().locator('img')).toBeVisible();
   await expect.poll(() => search.locator('.jcr-result').first().locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
   expect(requests).toHaveLength(2);
-  expect(formField(requests[0], 'question')).toContain('[JCONNECT_SEARCH_TERMS]');
-  expect(JSON.parse(formField(requests[0], 'sources'))).toEqual([]);
+  expect(formField(requests[0], 'question')).toContain('[JCONNECT_ARTICLE_SELECTION]');
+  catalogueId(JSON.parse(formField(requests[0], 'sources')), healthTitle);
   assertChatRequest(requests[1], 'ja', health);
   await search.locator('.jcr-result').first().getByRole('button', { name: '記事を保存する' }).click();
   await expect(search.locator('.jcr-result').first().getByRole('button', { name: '記事の保存を解除する' })).toBeVisible();
@@ -112,8 +133,8 @@ test('AI search handles one-kanji nouns and paraphrases after consent, including
       headers: {'Content-Type': route.request().headers()['content-type']}
     }).formData();
     calls.push({question: form.get('question'), sources: JSON.parse(form.get('sources'))});
-    const result = form.get('question').includes('[JCONNECT_SEARCH_TERMS]')
-      ? {answer: JSON.stringify(['野鳥', '鳥類', 'バードウォッチング']), sources: []}
+    const result = form.get('question').includes('[JCONNECT_ARTICLE_SELECTION]')
+      ? {answer: JSON.stringify([catalogueId(JSON.parse(form.get('sources')), birdTitle)]), sources: []}
       : {answer: 'ドイツで出会う野鳥のガイドを参考にしてください。', sources: [{url: birds}]};
     await route.fulfill({json: {ok: true, result}, headers: {'Access-Control-Allow-Origin': '*'}});
   });
@@ -130,17 +151,19 @@ test('AI search handles one-kanji nouns and paraphrases after consent, including
   await expect(search.locator('.jcr-answer-text')).toContainText('野鳥');
   await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href', birds);
   expect(calls).toHaveLength(2);
-  expect(calls[0].question).toContain('[JCONNECT_SEARCH_TERMS]');
-  expect(calls[0].sources).toEqual([]);
+  expect(calls[0].question).toContain('[JCONNECT_ARTICLE_SELECTION]');
+  catalogueId(calls[0].sources, birdTitle);
+  const publishedIndex = await (await page.request.get('/assets/data/search-index.json')).json();
+  expect(catalogueRows(calls[0].sources).length).toBe(publishedIndex.filter(item => /^\/germany\/ja\/(living|events|learn-german)\/.+\/$/.test(item.url)).length);
   expect(calls[1].sources[0].url).toBe(birds);
   expect(calls[1].sources[0].text.length).toBeGreaterThan(100);
-  for (const query of ['ドイツの鳥', '鳥', 'ドイツの野鳥']) {
+  for (const query of ['ドイツの鳥', '鳥', 'ドイツの野鳥', 'ドイツの小鳥さんについて詳しく知りたい', 'ドイツの小鳥について詳しく知りたい']) {
     await input.fill(query);
     await submit.click();
     await expect(search.locator('.jcr-answer-text')).toContainText('野鳥');
     await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href', birds);
   }
-  expect(calls).toHaveLength(8);
+  expect(calls).toHaveLength(12);
 });
 
 
@@ -158,9 +181,9 @@ test('AI search mascot animates only while searching or answering, and respects 
       const form = await new Response(route.request().postDataBuffer(), {
         headers: {'Content-Type': route.request().headers()['content-type']}
       }).formData();
-      if (form.get('question').includes('[JCONNECT_SEARCH_TERMS]')) {
+      if (form.get('question').includes('[JCONNECT_ARTICLE_SELECTION]')) {
         await termsGate;
-        return route.fulfill({json:{ok:true,result:{answer:JSON.stringify(['野鳥','wild birds']),sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+        return route.fulfill({json:{ok:true,result:{answer:JSON.stringify([catalogueId(JSON.parse(form.get('sources')), birdTitle)]),sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
       }
       await answerGate;
       return route.fulfill({json:{ok:true,result:{answer:'Test answer',sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
@@ -215,7 +238,7 @@ test('AI search mascot is removed after an API error', async ({page}) => {
 });
 
 
-test('AI search shows only supplied, cited articles rather than unrelated keyword candidates', async ({page}) => {
+test('AI catalogue selection keeps relevant articles independent of citations and rejects invented links', async ({page}) => {
   await page.addInitScript(() => {
     localStorage.setItem('jconnect_cookie_consent', 'denied');
     localStorage.setItem('jcChatWidgetConsent', 'yes');
@@ -231,11 +254,13 @@ test('AI search shows only supplied, cited articles rather than unrelated keywor
         headers: {'Content-Type': route.request().headers()['content-type']}
       }).formData();
       let result;
-      if (form.get('question').includes('[JCONNECT_SEARCH_TERMS]')) {
-        // Deliberately adversarial expansion: irrelevant candidates can reach the model, not the final list.
-        result = {answer: JSON.stringify(locale === 'ja'
-          ? ['野鳥', 'ミュンヘンのクリスマスマーケット']
-          : ['野鳥', 'Munich Christmas markets']), sources: []};
+      if (form.get('question').includes('[JCONNECT_ARTICLE_SELECTION]')) {
+        // A genuine catalogue selection is independent of literal keyword hits.
+        // Include an unrelated and out-of-range ID to exercise the final relevance/ID guards.
+        const catalog = JSON.parse(form.get('sources'));
+        const birdId = catalogueId(catalog, birdTitle);
+        const unrelatedId = catalogueId(catalog, /ミュンヘンのクリスマスマーケット完全ガイド|Munich Christmas markets: complete guide/);
+        result = {answer: JSON.stringify(noCitations ? [] : [birdId, unrelatedId, 999999]), sources: []};
       } else {
         answerSources = JSON.parse(form.get('sources'));
         result = {answer:'Test relevance answer', sources:noCitations ? [] : [
@@ -259,7 +284,18 @@ test('AI search shows only supplied, cited articles rather than unrelated keywor
       await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', bird);
       await expect(search.locator('.jcr-result .jcr-cited')).toHaveCount(1);
       noCitations = true;
-      await input.fill('小鳥について');
+      await input.fill('ドイツの小鳥さんについて詳しく知りたい');
+      await search.locator('button[type=submit]').click();
+      await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '引用された記事はありません' : 'No articles were cited as evidence');
+      await expect(search.locator('.jcr-result')).toHaveCount(1);
+      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', bird);
+      await expect(search.locator('.jcr-cited')).toHaveCount(0);
+      expect(answerSources.map(source => new URL(source.url, canonicalOrigin).pathname)).toEqual([bird]);
+      await input.fill('ドイツの小鳥について詳しく知りたい');
+      await search.locator('button[type=submit]').click();
+      await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '引用された記事はありません' : 'No articles were cited as evidence');
+      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', bird);
+      await input.fill('Zzxqv invisible fictional planet 987654');
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '関連記事は確認できませんでした' : 'No relevant supporting articles were confirmed');
       await expect(search.locator('.jcr-result')).toHaveCount(0);

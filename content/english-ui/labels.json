@@ -409,5 +409,7 @@
   "AIが質問の意味を解釈して関連記事を探しています…": "The AI is interpreting your question and finding related articles…",
   "通常検索の候補": "Keyword search candidates",
   "AIによる検索語の拡張を利用できなかったため、通常検索から回答を作成しました。": "AI query expansion was unavailable; the answer used standard search candidates.",
-  "回答の根拠となる関連記事は確認できませんでした。回答は記事に基づかないAIの参考情報です。": "No relevant supporting articles were confirmed. This is general AI guidance, not an article-based answer."
+  "回答の根拠となる関連記事は確認できませんでした。回答は記事に基づかないAIの参考情報です。": "No relevant supporting articles were confirmed. This is general AI guidance, not an article-based answer.",
+  "AIによる記事選択を利用できなかったため、確認できる検索候補から回答を作成しました。": "AI article selection was unavailable; the answer used available search candidates.",
+  "回答の根拠として引用された記事はありません。関連する記事は下記をご参照ください。回答は一般的なAIの参考情報です。": "No articles were cited as evidence. See the related articles below; the answer is general AI guidance."
 }

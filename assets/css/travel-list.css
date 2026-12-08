@@ -10,7 +10,8 @@
 .travel-edition #destination-results.is-list-view:not(.is-compact-view) .hub-story-link {
   grid-template-columns:var(--list-thumb) minmax(0,1fr); gap:11px; padding:7px 0; border-bottom:1px solid var(--list-line); background:var(--list-paper);
 }
-.travel-edition #destination-results.is-list-view:not(.is-compact-view) .edition-thumb { aspect-ratio:var(--list-ratio); border-radius:6px; }
+.travel-edition #destination-results.is-list-view:not(.is-compact-view) .edition-thumb { aspect-ratio:var(--list-ratio); border-radius:6px; background:var(--list-soft); }
+.travel-edition #destination-results.is-list-view:not(.is-compact-view) .edition-thumb img { object-fit:contain; }
 .travel-edition #destination-results.is-list-view:not(.is-compact-view) .edition-card-copy { padding:0; }
 .travel-edition #destination-results.is-list-view:not(.is-compact-view) .edition-card-copy strong { font-size:var(--list-title); color:var(--list-ink); font-weight:800; }
 .travel-edition #destination-results.is-list-view:not(.is-compact-view) .edition-card-copy small { color:var(--list-muted); font-size:var(--list-summary); }

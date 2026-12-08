@@ -98,12 +98,17 @@ for (const edition of ['ja', 'en']) {
     await expect(hero).toHaveAttribute('src', heroAsset);
     await expect.poll(() => hero.evaluate(image => image.complete && image.naturalWidth > 0)).toBe(true);
     const heroLayout = await hero.evaluate(image => {
-      const frame = image.closest('.article-hero-frame').getBoundingClientRect();
+      const frameElement = image.closest('.article-hero-frame');
+      const frame = frameElement.getBoundingClientRect();
+      const style = getComputedStyle(frameElement);
+      const innerWidth = frame.width - parseFloat(style.borderLeftWidth) - parseFloat(style.borderRightWidth);
+      const innerHeight = frame.height - parseFloat(style.borderTopWidth) - parseFloat(style.borderBottomWidth);
       const picture = image.getBoundingClientRect();
       return {
         naturalRatio: image.naturalWidth / image.naturalHeight,
         imageRatio: picture.width / picture.height,
-        frameRatio: frame.width / frame.height,
+        frameRatio: innerWidth / innerHeight,
+        objectFit: getComputedStyle(image).objectFit,
         clippedPixels: Math.max(frame.left - picture.left, frame.top - picture.top,
           picture.right - frame.right, picture.bottom - frame.bottom)
       };
@@ -111,6 +116,7 @@ for (const edition of ['ja', 'en']) {
     expect(heroLayout.naturalRatio).toBeCloseTo(3 / 2, 2);
     expect(heroLayout.imageRatio).toBeCloseTo(heroLayout.naturalRatio, 2);
     expect(heroLayout.frameRatio).toBeCloseTo(heroLayout.naturalRatio, 2);
+    expect(heroLayout.objectFit).toBe('contain');
     expect(heroLayout.clippedPixels, 'The hero frame retains the full panorama at every viewport').toBeLessThanOrEqual(1);
     expect(await page.locator('.article-hero-media .article-photo-credit a').count()).toBeGreaterThanOrEqual(2);
 

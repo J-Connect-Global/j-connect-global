@@ -671,14 +671,14 @@ test("generated Job detail stays readable and private in dark mode", async ({ pa
   await assertRouteReady(page);
 });
 
-test("article hero frames preserve the desktop crop and article alignment", async ({ page }) => {
-  for (const route of [
-    "/germany/ja/living/hamburg-weekend-trip/",
-    "/germany/ja/events/natsu-hikari-japan-festival-cologne/",
-    "/germany/ja/learn-german/hospital-phrases/"
+test("article hero frames preserve category-specific ratios and article alignment on desktop", async ({ page }) => {
+  for (const [route, ratio] of [
+    ["/germany/ja/living/hamburg-weekend-trip/", 3 / 2],
+    ["/germany/ja/events/natsu-hikari-japan-festival-cologne/", 3 / 2],
+    ["/germany/ja/learn-german/hospital-phrases/", 16 / 9]
   ]) {
     await openRoute(page, route);
-    await assertArticleHeroFrame(page, { minRatio: 1.95, maxRatio: 2.05 });
+    await assertArticleHeroFrame(page, { minRatio: ratio - 0.04, maxRatio: ratio + 0.04 });
     await assertRouteReady(page);
   }
 });

@@ -128,6 +128,7 @@
     .search-result-copy { display:grid; gap:6px; min-width:0; }
     .search-result-image { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:8px; }
     .search-result-list.is-grid-view { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .search-result-list.is-list-view:not(.is-compact-view) .search-result-image { object-fit:contain; background:var(--jc-soft); }
     .search-result-list.is-list-view:not(.is-compact-view) .search-result-card:has(.search-result-image) {
       grid-template-columns:minmax(100px,22%) minmax(0,1fr); align-items:center;
     }

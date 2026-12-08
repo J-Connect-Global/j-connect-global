@@ -492,7 +492,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -534,11 +534,13 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
     ${renderCardMedia(entry, entry.type)}
     <div><h3>${escapeHtml(entry.title)}</h3><time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div>
   </a>`).join('\n');
-  const tocLinks = toc.map((entry) => `<li><a href="#${escapeAttribute(entry.id)}">${escapeHtml(entry.text)}</a></li>`);
-  const contents = tocLinks.length ? `<nav class="reader-contents article-sidebar-toc" aria-label="記事内目次">
-    <h2>目次</h2><ol>${tocLinks.slice(0, 4).join('')}</ol>
-    ${tocLinks.length > 4 ? `<details><summary>残りの${tocLinks.length - 4}項目</summary><ol start="5">${tocLinks.slice(4).join('')}</ol></details>` : ''}
-  </nav>` : '';
+  const tocLinks = toc.map((entry) => `<a href="#${escapeAttribute(entry.id)}">${escapeHtml(entry.text)}</a>`).join('\n');
+  const desktopContents = tocLinks ? `<section class="article-sidebar-card article-sidebar-toc">
+  <h2>目次</h2>
+  <nav class="article-sidebar-toc-list" aria-label="記事内目次">
+${indent(tocLinks, 4)}
+  </nav>
+</section>` : '';
   const opening = bodyHtml.match(/^<p>[\s\S]*?<\/p>/);
   const introduction = opening ? opening[0] : `<p>${escapeHtml(item.summary)}</p>`;
   return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide">
@@ -550,7 +552,7 @@ ${indent(renderStandardArticleHeader(type, item), 8)}
         ${renderArticleFreshness(item)}
         <div class="reader-intro">${introduction}</div>${type === 'learn-german' ? `\n        ${renderLearnToolLinks('start')}` : ''}
         <div class="reader-text">
-          ${contents}
+${indent(renderArticleToc(toc), 10)}
           <div class="article-body">${opening ? bodyHtml.slice(opening[0].length) : bodyHtml}
             ${type === 'learn-german' ? `${renderLearnToolLinks('end')}\n            ` : ''}${renderArticleBackLink(item, config)}
             ${[renderExperienceInvite(type, item), renderDisclaimer(item)].filter(Boolean).join('\n')}
@@ -560,7 +562,12 @@ ${indent(renderStandardArticleHeader(type, item), 8)}
         ${renderArticleAiNotice()}
         ${renderRelatedSection(item, allItems, { includeArticleLinks: false })}
       </article>
-      ${sidebar ? `<aside class="reader-related" aria-label="関連記事"><h2>関連記事</h2>${sidebar}</aside>` : ''}
+      ${desktopContents || sidebar ? `<div class="reader-side-column">
+        ${desktopContents ? `<aside class="article-sidebar" aria-label="記事補助情報">
+${indent(desktopContents, 10)}
+        </aside>` : ''}
+        ${sidebar ? `<aside class="reader-related" aria-label="関連記事"><h2>関連記事</h2>${sidebar}</aside>` : ''}
+      </div>` : ''}
     </div>
   </main>`;
 }

@@ -694,7 +694,11 @@ for (const [type, backText] of [
     const mobileTocCount = (html.match(/<details class="article-mobile-toc">/g) || []).length;
     const sidebarTocCount = (html.match(/<section class="article-sidebar-card article-sidebar-toc">/g) || []).length;
     const sharedTocCount = (html.match(/<nav class="reader-contents article-sidebar-toc"/g) || []).length;
-    assert.equal(sharedTocCount, item.editorial_layout === 'illustrated-guide' ? 1 : 0, `${type}/${item.slug} has an invalid shared table of contents`);
+    assert.equal(sharedTocCount, 0, `${type}/${item.slug} has a legacy floating table of contents`);
+    if (item.editorial_layout === 'illustrated-guide') {
+      assert.equal(sidebarTocCount, 1, `${type}/${item.slug} must use a dedicated desktop TOC`);
+      assert.equal(mobileTocCount, 1, `${type}/${item.slug} must use a collapsible mobile TOC`);
+    }
     assert.ok(mobileTocCount <= 1, `${type}/${item.slug} has duplicate mobile tables of contents`);
     assert.equal((html.match(/<details class="article-mobile-toc" open>/g) || []).length, 0, `${type}/${item.slug} opens the mobile TOC by default`);
     assert.equal(sidebarTocCount, mobileTocCount, `${type}/${item.slug} must render matching desktop and mobile TOCs`);

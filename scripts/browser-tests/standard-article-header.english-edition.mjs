@@ -27,6 +27,8 @@ test('every published editorial route has the standard static article header in 
         const tree = parse(await readFile(path.join(root, '.' + route, 'index.html'), 'utf8'));
         const headers = findAll(tree, node => hasClass(node, 'article-header--standard'));
         expect(headers.length, route).toBe(1);
+        expect(findAll(tree, node => node.tagName === 'script' && attr(node, 'src') === '/assets/js/common.js?v=20261208-standard-header').length, route).toBe(1);
+        expect(findAll(tree, node => node.tagName === 'link' && attr(node, 'href') === '/assets/css/standard-article-header.css?v=20261208-wrap').length, route).toBe(1);
         const header = headers[0], children = header.childNodes.filter(node => node.tagName);
         expect(children[0].tagName, route).toBe('h1');
         expect(findAll(header, node => node.tagName === 'h1').length, route).toBe(1);
@@ -112,3 +114,42 @@ for (const edition of ['ja', 'en']) {
     }
   });
 }
+
+test('Dresden Japanese title uses a single line where it fits, and cached controls are refreshed', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== 'desktop-chromium', 'Explicit desktop and mobile widths');
+  const requested = [];
+  page.on('request', request => requested.push(new URL(request.url()).pathname + new URL(request.url()).search));
+  await page.setViewportSize({width:1920,height:1000});
+  await page.goto('/germany/ja/events/dresden-striezelmarkt-2026-guide/');
+  const decline = page.getByRole('button', {name:'拒否する'});
+  if (await decline.isVisible()) await decline.click();
+  const header = page.locator('.article-header--standard');
+  const title = header.locator('h1');
+  await expect(header.locator('.jcr-bookmark')).toBeVisible();
+  await expect(header.locator('[data-share-trigger]')).toBeVisible();
+  await expect(header.locator('.jcr-article-actions button')).toHaveCount(1);
+  await expect(header.getByRole('button',{name:/チェックリストに追加/})).toHaveCount(0);
+  expect(requested).toContain('/assets/js/common.js?v=20261208-standard-header');
+  expect(requested).toContain('/assets/js/jc-reader-tools.js?v=20261208-standard-header');
+  await page.evaluate(() => document.fonts.ready);
+  for (const width of [1920,1440,390,320]) {
+    await page.setViewportSize({width,height:1000});
+    const layout = await header.evaluate(el => {
+      const h1 = el.querySelector('h1'), style = getComputedStyle(h1), box = h1.getBoundingClientRect();
+      const actions = el.querySelector('[data-article-actions]');
+      const ai = actions.querySelector('.article-ai-link').getBoundingClientRect();
+      const share = actions.querySelector('[data-share-trigger]').getBoundingClientRect();
+      const save = actions.querySelector('.jcr-bookmark').getBoundingClientRect();
+      const my = actions.querySelector('.jcr-my-inline').getBoundingClientRect();
+      const a = actions.getBoundingClientRect();
+      return { titleHeight:box.height, lineHeight:parseFloat(style.lineHeight), wrap:getComputedStyle(h1).textWrapStyle, overflow:el.scrollWidth>el.clientWidth+1, aiAtRight:Math.abs(ai.right-a.right)<=2, leftOrder:share.left<=save.left && save.left<=my.left && my.right<=ai.left+1 };
+    });
+    expect(layout.wrap).not.toBe('balance');
+    expect(layout.overflow).toBe(false);
+    expect(layout.aiAtRight).toBe(true);
+    if(width>=1440){
+      expect(layout.titleHeight).toBeLessThanOrEqual(layout.lineHeight+2);
+      expect(layout.leftOrder).toBe(true);
+    }
+  }
+});

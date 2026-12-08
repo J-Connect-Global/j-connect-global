@@ -12,7 +12,11 @@
 .article-main--standard .article-header--standard .article-title {
   min-width: 0;
   overflow-wrap: anywhere;
-  text-wrap: balance;
+  text-wrap: wrap;
+}
+/* Let Japanese headlines use the full article width, without balanced short lines. */
+.article-main--standard:not(.illustrated-guide) .article-header--standard .article-title:lang(ja) {
+  font-size: clamp(26px, 4vw, 36px);
 }
 .article-header--standard .article-header-tools,
 .article-header--standard .article-header-details-left,

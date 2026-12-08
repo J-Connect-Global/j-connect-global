@@ -48,7 +48,12 @@
       label.append(text, input, value);
       return label;
     }
-    if (speechAvailable) {
+    // Only offer a page-wide rate control for actual dialogue or dedicated language study.
+    // Ordinary guides may contain isolated German phrases with their own play/copy buttons.
+    const hasPlayablePhrase = selector => [...article.querySelectorAll(selector)].some(element => element.textContent.trim());
+    const isLearningPage = /^\/germany\/(?:ja|en)\/learn-german\//.test(window.location.pathname);
+    const hasConversation = hasPlayablePhrase('[data-learn-dialogue] [data-learn-de]');
+    if (speechAvailable && (hasConversation || (isLearningPage && hasPlayablePhrase('[data-learn-de]')))) {
       const controls = document.createElement('div');
       controls.className = 'learn-playback-settings';
       controls.append(playbackSpeedControl());

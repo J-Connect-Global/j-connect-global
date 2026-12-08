@@ -85,7 +85,7 @@ for (const edition of ['ja', 'en']) {
     for (const asset of ['common.js', 'social-share.js']) {
       const script = page.locator(`script[src^="/assets/js/${asset}?"]`);
       await expect(script).toHaveCount(1);
-      expect(new URL(await script.getAttribute('src'), page.url()).searchParams.get('v')).toBe('20261206-compact');
+      expect(new URL(await script.getAttribute('src'), page.url()).searchParams.get('v')).toBe(asset === 'common.js' ? '20261208-standard-header' : '20261206-compact');
     }
     const articleSchema = await page.locator('script[type="application/ld+json"]').evaluateAll(nodes =>
       nodes.flatMap(node => {

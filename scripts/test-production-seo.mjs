@@ -126,11 +126,18 @@ try {
   const jpegHeader = Buffer.from([0xff,0xd8,0xff,0xc0,0x00,0x11,0x08,0x02,0x76,0x04,0xb0,0x03,0x01,0x11,0x00,0x02,0x11,0x00,0x03,0x11,0x00,0xff,0xd9]);
   await writeFile(socialAsset, jpegHeader);
   assert.deepEqual(await checkSocial(), []);
+  const wideJpeg = Buffer.from(jpegHeader);
+  wideJpeg.writeUInt16BE(675, 7);
+  const withDimensions = height => socialHtml.replace('</head>', '<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="' + height + '"></head>');
+  await writeFile(socialAsset, wideJpeg);
+  assert.deepEqual(await checkSocial(withDimensions(675)), []);
+  assert.ok((await checkSocial(withDimensions(630))).some(error => error.includes("og:image:height")));
+  await writeFile(socialAsset, jpegHeader);
   assert.ok((await checkSocial(socialHtml.replace("https://j-connect-global.com/assets/img/hero-og.jpg", "/assets/img/hero-og.jpg"))).some(error => error.includes("absolute HTTPS")));
   await writeFile(socialAsset, Buffer.concat([jpegHeader, Buffer.alloc(600_000)]));
   assert.ok((await checkSocial()).some(error => error.includes("under 600 KB")));
   await writeFile(socialAsset, Buffer.from("invalid image"));
-  assert.ok((await checkSocial()).some(error => error.includes("1200x630 JPEG")));
+  assert.ok((await checkSocial()).some(error => error.includes("readable landscape JPEG")));
   await rm(socialAsset);
 
   await writePage(siteDir, "/", rootRedirectPage());

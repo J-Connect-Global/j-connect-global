@@ -144,10 +144,13 @@ export async function socialPreviewProblems({ html, file, siteDir }) {
     if (url.pathname.endsWith("-og.jpg")) {
       if (info.size >= 600_000) errors.push(`${relative}: social preview JPEG must be under 600 KB (${info.size} bytes).`);
       const actual = imageInfo(await readFile(local));
-      if (actual.format !== "JPEG" || actual.width !== 1200 || actual.height !== 630) {
-        errors.push(`${relative}: social preview JPEG must be a readable 1200x630 JPEG.`);
+      // 1200x630 is preferred; a correctly declared 16:9 (or similar landscape)
+      // JPEG is valid too. Do not crop an existing editorial image just for metadata.
+      const ratio = actual.width / actual.height;
+      if (actual.format !== "JPEG" || actual.width < 600 || actual.height < 315 || !(ratio >= 1.5 && ratio <= 2.1)) {
+        errors.push(`${relative}: social preview JPEG must be a readable landscape JPEG (at least 600x315).`);
       }
-      for (const [property, value] of [["og:image:type", "image/jpeg"], ["og:image:width", "1200"], ["og:image:height", "630"]]) {
+      for (const [property, value] of [["og:image:type", "image/jpeg"], ["og:image:width", String(actual.width)], ["og:image:height", String(actual.height)]]) {
         const declared = metaValue(head, "property", property);
         if (declared && declared !== value) errors.push(`${relative}: social preview ${property} does not match the JPEG contract.`);
       }

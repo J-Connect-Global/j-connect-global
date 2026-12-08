@@ -1250,3 +1250,18 @@ test('German conversation automatically follows the current spoken turn without 
   await expect(follow).toHaveAttribute('aria-pressed', 'false');
   await dialogue.getByRole('button', { name: '読み上げを停止' }).first().click();
 });
+
+test('ordinary guides hide page-wide German speed controls in both languages', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/living/rent-apartment-germany/`);
+    const article = page.locator('.article-body');
+    await expect(article.locator('[data-learn-de]')).toHaveCount(5);
+    await expect(article.locator('[data-learn-dialogue]')).toHaveCount(0);
+    // Wait for the learning script to mount before asserting absence.
+    await expect(article.locator('.learn-inline-actions button').first()).toBeVisible();
+    await expect(article.locator('.learn-playback-settings')).toHaveCount(0);
+    await expect(article.locator('.learn-playback-speed')).toHaveCount(0);
+    await expect(article.getByRole('button', { name: locale === 'ja' ? 'ドイツ語をコピー' : "Copy German text", exact: true }).first()).toBeVisible();
+    await expect(article.getByRole('button', { name: locale === 'ja' ? 'ドイツ語を聞く' : "Listen in German", exact: true }).first()).toBeVisible();
+  }
+});

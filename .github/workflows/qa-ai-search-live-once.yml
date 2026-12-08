@@ -1,0 +1,84 @@
+name: One-time AI search live contract smoke test
+on:
+  push:
+    branches:
+      - qa/ai-search-live-20261208
+    paths:
+      - .github/workflows/qa-ai-search-live-once.yml
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Test existing public AI endpoint with synthetic queries
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const read = path => fs.readFileSync(path,'utf8');
+          const source = read('assets/js/data-sources.js');
+          const endpoint = source.match(/const letterExplainerEndpoint\s*=\s*"([^"]+)"/)?.[1];
+          assert(endpoint && endpoint.startsWith('https://script.google.com/macros/s/'));
+          let requests=0;
+          async function askAI(question,sources) {
+            requests++;
+            assert(requests<=3,'One-time smoke test is limited to three existing API calls');
+            const body = new FormData();
+            for(const [key,value] of Object.entries({action:'chat',locale:'ja',consent:'yes',website:'',form_started_at:String(Date.now()-5000),question,sources:JSON.stringify(sources),history:'[]'})) body.append(key,value);
+            const response = await fetch(endpoint,{method:'POST',body,signal:AbortSignal.timeout(90000)});
+            assert(response.ok,'HTTP '+response.status);
+            const result = await response.json();
+            if(!result.ok || !result.result?.answer) throw new Error('Public API error: '+String(result.error || result.code || 'empty response').slice(0,200));
+            return result.result;
+          }
+          const window={addEventListener(){}};
+          const document={documentElement:{lang:'ja'},addEventListener(){},readyState:'loading'};
+          const api=new Function('window','document','fetch',read('assets/js/jc-ai-tools.js')+';return window.JCAI;')(window,document,async p=>({ok:true,json:async()=>JSON.parse(read(p.slice(1)))}));
+          const localArticlePath=v=>typeof v==='string' && /^\/germany\/(?:ja|en)\/(?:living|events|learn-german)\/.+\/$/.test(v)?v.replace('/en/','/ja/'):'';
+          const code=read('assets/js/jc-reader-tools.js');
+          const helpers=code.slice(code.indexOf('  const CATALOG_CHARS'),code.indexOf('  function renderAnswer'));
+          const f=new Function('askAI','localArticlePath','isEnglish',helpers+';return {semanticArticles,strongLocalArticle,directArticleMatches,answerCandidates,finalArticleResults};')(askAI,localArticlePath,false);
+          let selectionFailures=0;
+          for(const q of ['出産','朝に公園でさえずっている小さな生き物は？']) {
+            let selected=[];
+            try {
+              selected=await f.semanticArticles(api,q);
+              console.log('LIVE_SELECTION',JSON.stringify({query:q,urls:selected.map(x=>x.url)}));
+            } catch(error) {
+              selectionFailures++;
+              console.log('LIVE_SELECTION_ERROR',JSON.stringify({query:q,message:String(error.message)}));
+            }
+            if(q!=='出産'){
+              if(!selected.some(x=>x.url.includes('germany-wild-birds-guide')))selectionFailures++;
+              continue;
+            }
+            if(!selected.some(x=>/pregnancy-birth|birth-day|birth-procedures/.test(x.url)))selectionFailures++;
+            const lexical=await api.searchArticles(q,6);
+            const strong=await f.strongLocalArticle(api,q);
+            const direct=f.directArticleMatches(q,lexical);
+            const found=f.answerCandidates(selected,lexical,strong,direct);
+            const sources=found.map(item=>{
+              const slug=item.url.split('/').filter(Boolean).at(-1);
+              return {title:item.title,url:item.url,text:read('content/living/'+slug+'.md').slice(0,6000)};
+            });
+            assert(sources.length>=3);
+            console.log('LIVE_ANSWER_INPUT',JSON.stringify(sources.map(x=>x.url)));
+            const answer=await askAI('利用者の質問に簡潔に回答してください。参考記事のうち質問の主題に直接関係し、回答の根拠となる記事だけを使ってsourcesに含めてください。質問：'+q,sources);
+            const supplied=new Set(sources.map(s=>localArticlePath(s.url)));
+            const cited=new Set((Array.isArray(answer.sources)?answer.sources:[]).map(s=>localArticlePath(s.url)).filter(p=>p&&supplied.has(p)));
+            const {related}=f.finalArticleResults(found,direct,strong,cited);
+            console.log('LIVE_ANSWER',JSON.stringify({answerLength:answer.answer.length,cited:[...cited],related:related.map(x=>x.url)}));
+            for(const slug of ['pregnancy-birth-germany','birth-day-germany','birth-procedures-germany'])assert(related.some(x=>x.url.endsWith('/'+slug+'/')),slug);
+            if(!cited.size)selectionFailures++;
+          }
+          console.log('LIVE_CALL_COUNT',requests,'SELECTION_FAILURES',selectionFailures);
+          assert.equal(selectionFailures,0,'Live semantic selection or grounded citation requires further investigation');
+          JS

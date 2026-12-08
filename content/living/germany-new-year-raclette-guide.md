@@ -4,9 +4,9 @@ title: "ドイツの年越し料理ラクレット｜スーパーの買い物リ
 slug: "germany-new-year-raclette-guide"
 category: "暮らし・買い物"
 summary: "ドイツの大晦日にラクレットを楽しむための実用ガイド。チーズとじゃがいもの人数別分量、売り場のドイツ語、卓上グリルの準備、食材の組み合わせと衛生上の注意を紹介。"
-status: "draft"
-published: false
-published_at: ""
+status: "published"
+published: true
+published_at: "2026-12-08"
 updated_at: "2026-12-08"
 last_verified: "2026-12-08"
 next_review: "2026-12-18"

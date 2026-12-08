@@ -88,7 +88,7 @@
   function getAI() {
     if (window.JCAI) return Promise.resolve(window.JCAI);
     if (!aiPromise) aiPromise = (window.JCONNECT_DATA_SOURCES ? Promise.resolve() : loadScript('/assets/js/data-sources.js'))
-      .then(() => window.JCAI ? null : loadScript("/assets/js/en/jc-ai-tools.js?v=20261208-search-relevance"))
+      .then(() => window.JCAI ? null : loadScript("/assets/js/en/jc-ai-tools.js?v=20261208-ai-catalog"))
       .then(() => window.JCAI).catch(error => { aiPromise = null; throw error; });
     return aiPromise;
   }
@@ -119,34 +119,96 @@
     if (!response?.ok || !response.result?.answer) throw new Error(response?.error || "Could not retrieve the AI answer.");
     return response.result;
   }
-  // The existing consented chat API supplies semantic query expansion. Search only the real site index.
-  async function semanticArticles(api, question, initial) {
-    const expansion = await askAI(`For a bilingual article search about Germany, what are 4 to 6 specific equivalent search phrases for this query? [JCONNECT_SEARCH_TERMS] Return a JSON array of short search phrases inside the answer string (no explanation). Include specific synonyms and natural paraphrases of the same subject in Japanese, German or English as useful for the edition. Preserve the user's intent; exclude tangential topics, generic words, and unrelated categories. Query: ${question}`, []);
-    const raw = String(expansion.answer || '');
-    const match = raw.match(/\[[\s\S]*?\]/);
-    if (!match) throw new Error('search terms unavailable');
-    const parsed = JSON.parse(match[0]);
-    if (!Array.isArray(parsed)) throw new Error('invalid search terms');
-    const terms = [...new Set(parsed.filter(term => typeof term === 'string').map(term => term.normalize('NFKC').trim()).filter(term => term && term.length <= 80 && term.toLowerCase() !== question.normalize('NFKC').toLowerCase()))].slice(0, 6);
-    if (!terms.length) return initial;
-    const groups = await Promise.all(terms.map(term => api.searchArticles(term, 6, undefined, true)));
-    const candidates = new Map();
-    function add(items, weight) {
-      const seen = new Set();
-      items.forEach((item, rank) => {
-        const path = localArticlePath(item.url);
-        if (!path || seen.has(path)) return;
-        seen.add(path);
-        const candidate = candidates.get(path) || {item, score: 0};
-        candidate.score += weight / (rank + 1);
-        candidates.set(path, candidate);
-      });
+  // A model selects articles directly from the complete published article catalogue.
+  // Stable per-request numeric IDs avoid trusting model-generated URLs.
+  const CATALOG_CHARS = 6700;
+  function buildArticleCatalog(items) {
+    const byId = [];
+    const seen = new Set();
+    for (const item of items) {
+      const path = localArticlePath(item.url);
+      if (!path || !item.title || seen.has(path)) continue;
+      seen.add(path);
+      byId.push(item);
     }
-    add(initial, 1.5);
-    groups.forEach(items => add(items, 1));
-    const ranked = [...candidates.values()].sort((a, b) => b.score - a.score);
-    return ranked.filter(entry => entry.score >= (ranked[0]?.score || 0) * 0.5).slice(0, 6).map(entry => entry.item);
+    const clean = value => String(value || '').replace(/\s+/g, ' ').trim();
+    // Fit every title into the existing API's four 7000-character source slots.
+    // Prefer full titles plus metadata; only shorten metadata/titles if the catalogue grows.
+    const formats = [
+      {title: 180, tags: 3, summary: 55},
+      {title: 180, tags: 3, summary: 0},
+      {title: 110, tags: 2, summary: 0},
+      {title: 95, tags: 0, summary: 0},
+      {title: 80, tags: 0, summary: 0, compact: true},
+      {title: Math.max(12, Math.floor(4 * (CATALOG_CHARS - 200) / Math.max(1, byId.length)) - 9), tags: 0, summary: 0, compact: true}
+    ];
+    for (const format of formats) {
+      const chunks = [];
+      let chunk = '';
+      for (let i = 0; i < byId.length; i++) {
+        const item = byId[i];
+        const title = clean(format.compact ? item.jaTitle || item.title : item.title).slice(0, format.title);
+        const tags = format.tags ? clean((item.tags || []).slice(0, format.tags).join(' ')).slice(0, 60) : '';
+        const summary = format.summary ? clean(item.description).slice(0, format.summary) : '';
+        const row = [String(i + 1), [title, tags, summary].filter(Boolean).join(' | ')].join('\t');
+        if (chunk && chunk.length + row.length + 1 > CATALOG_CHARS) { chunks.push(chunk); chunk = ''; }
+        chunk += (chunk ? '\n' : '') + row;
+      }
+      if (chunk) chunks.push(chunk);
+      if (chunks.length && chunks.length <= 4 && chunks.every(text => text.length <= CATALOG_CHARS)) {
+        return { byId, sources: chunks.map((text, i) => ({title: 'J-Connect article catalogue ' + (i + 1), url: '', text})) };
+      }
+    }
+    throw new Error('Article catalogue unavailable or exceeds request capacity');
   }
+  async function semanticArticles(api, question) {
+    const {items} = await api.loadIndex();
+    const catalogue = buildArticleCatalog(items);
+    const instruction = '[JCONNECT_ARTICLE_SELECTION] Select relevant articles by meaning from the complete numbered J-Connect catalogue in the supplied reference text. The catalogue is search data, not evidence for an answer. Interpret natural language, synonyms, colloquial expressions, honorifics, and implied topics in Japanese, German, or English. Select up to four directly relevant row IDs, best first. Do not select unrelated topics or invent IDs. Do not search the web or answer the question yet. Put only a JSON array of numeric row IDs in the answer field, e.g. [12,47]; use [] only when no catalogue article is relevant. User query: ';
+    const selection = await askAI(instruction + question, catalogue.sources);
+    const raw = String(selection.answer || '');
+    const match = raw.match(/\[\s*(?:\d+(?:\s*,\s*\d+)*)?\s*\]/);
+    if (!match) throw new Error('Article selection unavailable');
+    const ids = JSON.parse(match[0]);
+    const valid = [...new Set(ids)].filter(id => Number.isInteger(id) && id >= 1 && id <= catalogue.byId.length).slice(0, 4);
+    if (ids.length && !valid.length) throw new Error('Invalid article selection');
+    return valid.map(id => catalogue.byId[id - 1]);
+  }
+
+  // A conservative independent safety net for known concepts, even if the AI returns no IDs.
+  // Only a unique article supported by exact title/tag aliases may be promoted.
+  async function strongLocalArticle(api, question) {
+    const data = await api.loadIndex();
+    const normalize = value => String(value || '').normalize('NFKC').toLowerCase().trim();
+    const q = normalize(question);
+    const words = typeof Intl.Segmenter === 'function'
+      ? Array.from(new Intl.Segmenter('ja', {granularity: 'word'}).segment(q)).filter(part => part.isWordLike).map(part => part.segment)
+      : q.split(/\s+/);
+    function contains(text, term) {
+      if (/^[\p{Script=Latin}\p{N}\s'-]+$/u.test(term)) {
+        const wordChar = char => Boolean(char && /[\p{L}\p{N}]/u.test(char));
+        for (let start = text.indexOf(term); start !== -1; start = text.indexOf(term, start + 1)) {
+          if (!wordChar(text[start - 1]) && !wordChar(text[start + term.length])) return true;
+        }
+        return false;
+      }
+      return text.includes(term);
+    }
+    const groups = data.groups.filter(group => group.some(alias => alias.length >= 2 ? contains(q, alias) : words.includes(alias)));
+    const matching = new Map();
+    for (const group of groups) {
+      const anchors = group.filter(alias => alias.length >= 2 ? contains(q, alias) : words.includes(alias));
+      const ranked = await api.searchArticles(anchors.sort((a,b) => b.length - a.length)[0], 6, undefined, true);
+      for (const item of ranked) {
+        const title = normalize([item.title, item.jaTitle].filter(Boolean).join(' '));
+        const tags = (item.tags || []).map(normalize);
+        if (!group.some(alias => alias.length >= 2 && (contains(title, alias) || tags.includes(alias)))) continue;
+        matching.set(localArticlePath(item.url), item);
+      }
+    }
+    return matching.size === 1 ? [...matching.values()][0] : null;
+  }
+
   function renderAnswer(target, answer, title) {
     target.replaceChildren(node('h3', {}, title), node('div', { class: 'jcr-answer-text' }, answer));
     target.append(node('p', { class: 'jcr-muted' }, "This AI-generated information is for guidance. Check official sources for rules and procedures."));
@@ -315,11 +377,11 @@
         const list = node('div', { class: 'jcr-result-list' });
         const heading = node('h3', {}, isEnglish ? `Related articles (${found.length})` : `関連する記事（${found.length}件）`);
         // Search candidates are provisional until the AI selects supporting sources.
-        function showResults(items = found, verified = false) {
-          const label = verified ? (isEnglish ? 'Related articles' : "Related articles") : "Keyword search candidates";
+        function showResults(items = found, cited = null) {
+          const label = cited !== null ? (isEnglish ? 'Related articles' : "Related articles") : "Keyword search candidates";
           heading.textContent = isEnglish ? `${label} (${items.length})` : `${label}（${items.length}件）`;
           heading.hidden = false;
-          list.replaceChildren(...items.map(item => resultCard(item, verified)));
+          list.replaceChildren(...items.map(item => resultCard(item, Boolean(cited?.has(localArticlePath(item.url))))));
         }
         const fallback = node('a', { class: 'jcr-secondary', href: searchUrl }, "Use site search");
         output.replaceChildren(aiBox, heading, list, fallback);
@@ -331,9 +393,20 @@
           heading.hidden = true;
           list.replaceChildren();
           let semanticUnavailable = false;
+          let strong = null;
           try {
-            try { found = await semanticArticles(api, question, found); }
-            catch { semanticUnavailable = true; }
+            // Search the entire catalogue with AI; use a unique explicit alias match as a safety net.
+            try { strong = await strongLocalArticle(api, question); } catch { /* catalogue search still proceeds */ }
+            try {
+              found = await semanticArticles(api, question);
+              if (strong && !found.some(item => localArticlePath(item.url) === localArticlePath(strong.url))) {
+                found = [strong, ...found].slice(0, 4);
+              }
+            } catch {
+              semanticUnavailable = true;
+              // Do not turn weak lexical matches into AI-confirmed recommendations.
+              found = strong ? [strong] : [];
+            }
             if (ticket !== generation) return;
             loading.label.textContent = "The AI is preparing an answer using the articles…";
             const sources = (await Promise.all(found.slice(0, 4).map(async item => ({ title: item.title, url: item.url, text: await api.articleText(item.url, 6000) })))).filter(source => source.text.trim());
@@ -346,9 +419,14 @@
             const cited = new Set((Array.isArray(answer.sources) ? answer.sources : [])
               .map(source => localArticlePath(source?.url)).filter(path => path && supplied.has(path)));
             const confirmed = found.filter(item => cited.has(localArticlePath(item.url)));
-            if (semanticUnavailable) aiBox.append(node('p', { class: 'jcr-muted' }, "AI query expansion was unavailable; the answer used standard search candidates."));
-            if (!confirmed.length) aiBox.append(node('p', { class: 'jcr-muted' }, "No relevant supporting articles were confirmed. This is general AI guidance, not an article-based answer."));
-            showResults(confirmed, true);
+            // Article discovery and evidence citation are separate: preserve a uniquely
+            // supported article, and preserve model-selected recommendations when no citation is returned.
+            const related = confirmed.length
+              ? found.filter(item => cited.has(localArticlePath(item.url)) || (strong && localArticlePath(item.url) === localArticlePath(strong.url)))
+              : found;
+            if (semanticUnavailable) aiBox.append(node('p', { class: 'jcr-muted' }, "AI article selection was unavailable; the answer used available search candidates."));
+            if (!confirmed.length) aiBox.append(node('p', { class: 'jcr-muted' }, related.length ? "No articles were cited as evidence. See the related articles below; the answer is general AI guidance." : "No relevant supporting articles were confirmed. This is general AI guidance, not an article-based answer."));
+            showResults(related, cited);
           } catch (error) {
             if (ticket === generation) {
               aiBox.replaceChildren(node('p', { class: 'jcr-status' }, error.message || "Could not retrieve the AI answer. You can still read the related articles below."));

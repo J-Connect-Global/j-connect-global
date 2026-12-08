@@ -506,6 +506,28 @@ test('reviewed guides preserve the example salary, German dialogue and Hamburg m
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
+
+function catalogueRows(sources) {
+  expect(sources.length).toBeGreaterThan(0);
+  expect(sources.length).toBeLessThanOrEqual(4);
+  const rows = sources.flatMap(source => {
+    expect(source.url).toBe('');
+    expect(source.text.length).toBeLessThanOrEqual(6700);
+    return source.text.split('\n');
+  });
+  const ids = rows.map(row => Number(row.split('\t')[0]));
+  expect(ids).toEqual(Array.from({length: rows.length}, (_, i) => i + 1));
+  expect(rows.length).toBeGreaterThan(250);
+  return rows;
+}
+function catalogueId(sources, pattern) {
+  const row = catalogueRows(sources).find(row => pattern.test(row));
+  expect(row, String(pattern)).toBeTruthy();
+  return Number(row.split('\t')[0]);
+}
+const birdTitle = /ドイツ・NRWで出会う野鳥|Birds of North Rhine-Westphalia/;
+const healthTitle = /ドイツの健康保険の選び方|Choosing health insurance in Germany/;
+
 test('housing questions in either language return the English rental guide and cite it', async ({page}) => {
   const guide = '/germany/en/living/rent-apartment-germany/';
   const japanese = 'ドイツの賃貸住宅を探すときに注意することは？';
@@ -520,8 +542,8 @@ test('housing questions in either language return the English rental guide and c
       headers: {'Content-Type': route.request().headers()['content-type']}
     }).formData();
     calls.push({locale: form.get('locale'), question: form.get('question'), sources: JSON.parse(form.get('sources'))});
-    const result = form.get('question').includes('[JCONNECT_SEARCH_TERMS]')
-      ? {answer: JSON.stringify(['renting an apartment', 'rent a home', 'Mietwohnung']), sources: []}
+    const result = form.get('question').includes('[JCONNECT_ARTICLE_SELECTION]')
+      ? {answer: JSON.stringify([catalogueId(JSON.parse(form.get('sources')), /Renting a home in Germany|ドイツの賃貸・家探し/)]), sources: []}
       : {answer:'Check the total rent and deposit.',sources:[{url:guide}]};
     await route.fulfill({json:{ok:true,result}});
   });
@@ -537,9 +559,9 @@ test('housing questions in either language return the English rental guide and c
     await expect(search.locator('.jcr-answer-text')).toHaveText('Check the total rent and deposit.');
     await expect(search.locator('.jcr-result').first().locator('.jcr-cited')).toBeVisible();
     await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href',guide);
-    expect(calls[i * 2].question).toContain('[JCONNECT_SEARCH_TERMS]');
+    expect(calls[i * 2].question).toContain('[JCONNECT_ARTICLE_SELECTION]');
     expect(calls[i * 2].locale).toBe('en');
-    expect(calls[i * 2].sources).toEqual([]);
+    catalogueId(calls[i * 2].sources, /Renting a home in Germany|ドイツの賃貸・家探し/);
     expect(calls[i * 2 + 1].locale).toBe('en');
     expect(calls[i * 2 + 1].sources[0].url).toBe('https://j-connect-global.com'+guide);
     expect(calls[i * 2 + 1].sources[0].text.length).toBeGreaterThan(100);

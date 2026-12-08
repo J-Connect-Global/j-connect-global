@@ -10907,8 +10907,8 @@
       "ドイツのスーパー",
       "家庭料理"
     ],
-    "image": "",
-    "image_alt": "",
+    "image": "/assets/img/living/germany-new-year-raclette-guide.webp",
+    "image_alt": "卓上ラクレットグリルとチーズ、野菜などの材料を並べた食卓",
     "related_articles": [
       "germany-silvester-fireworks-rules",
       "german-christmas-dinner",
@@ -10917,7 +10917,7 @@
     ],
     "review": {
       "status": "needs_review",
-      "reviewed_by": "J-Connect編集部（資料照合・画像取得と独立レビュー未完）",
+      "reviewed_by": "J-Connect編集部（資料・写真ライセンス照合、独立レビュー未完）",
       "last_reviewed_at": "2026-12-08",
       "next_review_due": "2026-12-18"
     },
@@ -10938,6 +10938,8 @@
         "title": "BfR｜フォンデュ・ラクレットの食品衛生（2025年12月18日）",
         "url": "https://www.bfr.bund.de/presseinformation/fondue-und-raclette-so-lassen-sich-lebensmittelinfektionen-bei-der-zubereitung-vermeiden"
       }
-    ]
+    ],
+    "image_caption": "2015年12月24日撮影の食卓。横長トリミング・縮小・圧縮。CC BY-SA 4.0。",
+    "image_credit": "Wikimedia Commons / Raclette-Rezepte / CC BY-SA 4.0"
   }
 ]

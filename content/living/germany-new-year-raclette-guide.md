@@ -13,8 +13,10 @@ next_review: "2026-12-18"
 canonical_url: "/germany/ja/living/germany-new-year-raclette-guide/"
 article_standard: "2026-11"
 tags: ["ラクレット","Raclette","年末年始","Silvester","ドイツのスーパー","家庭料理"]
-image: ""
-image_alt: ""
+image: "/assets/img/living/germany-new-year-raclette-guide.webp"
+image_alt: "卓上ラクレットグリルとチーズ、野菜などの材料を並べた食卓"
+image_caption: "2015年12月24日撮影の食卓。横長トリミング・縮小・圧縮。CC BY-SA 4.0。"
+image_credit: "Wikimedia Commons / Raclette-Rezepte / CC BY-SA 4.0"
 related_articles: ["germany-silvester-fireworks-rules","german-christmas-dinner","germany-year-end-sale-shopping","nrw-christmas-opening-hours-2026"]
 official_sources:
   - title: "Raclette Suisse｜調理と食材の目安"
@@ -30,6 +32,8 @@ official_sources:
 # ドイツの年越し料理ラクレット｜スーパーの買い物リストと2・4・6人分の準備ガイド
 
 ドイツで大晦日（Silvester）を家族や友人と過ごすなら、卓上でチーズを溶かしながら食べるラクレットが候補です。スイスに由来する料理で、ドイツでも年越しの定番の一つとして親しまれています。一度に料理を完成させる必要がなく、各自が好きな具を選べるのが特徴です。
+
+カバー写真：[Wikimedia Commons / Raclette-Rezepte（2015年12月24日撮影）](https://commons.wikimedia.org/wiki/File:Raclette-Grill_mit_Zutaten.jpg)。[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。トリミング・縮小・圧縮後も同ライセンスです。
 
 ## まず結論｜チーズとじゃがいもから人数分を計算する
 
@@ -73,6 +77,10 @@ EDEKAの野菜ラクレットは4人分のチーズが300g、じゃがいも350g
 | パン | Baguette | じゃがいもを少なめにしたいときにも便利 |
 
 チーズの皮を食べられるかは製品によって違います。包装にある注意書きに従い、分からなければ店員に確認しましょう。
+
+![薄切りにした3種類のラクレットチーズ](/assets/images/living/germany-new-year-raclette-guide-cheese.webp "写真：Wikimedia Commons / Martin Steiger / CC0 1.0（2004年8月撮影、WebP変換）")
+
+写真出典：[Wikimedia Commons / Martin Steiger](https://commons.wikimedia.org/wiki/File:Raclette_-_001.jpg)（2004年8月撮影、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)）。
 
 ## 手順｜買い物から食卓まで
 

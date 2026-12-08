@@ -2800,6 +2800,31 @@
         "/assets/images/events/munich-schwabing-20261206-768w.webp",
         "/assets/images/events/munich-schwabing-20261206-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Raclette-Grill mit Zutaten.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Raclette-Grill_mit_Zutaten.jpg",
+      "author": "Raclette-Rezepte",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "2015年12月24日撮影。横長トリミング・縮小・WebP/JPEG変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/img/living/germany-new-year-raclette-guide.webp",
+        "/assets/img/living/germany-new-year-raclette-guide-480w.webp",
+        "/assets/img/living/germany-new-year-raclette-guide-768w.webp",
+        "/assets/img/living/germany-new-year-raclette-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Raclette - 001.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Raclette_-_001.jpg",
+      "author": "Martin Steiger",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "2004年8月撮影。元の縦横比を保持してWebP変換。",
+      "files": [
+        "/assets/images/living/germany-new-year-raclette-guide-cheese.webp"
+      ]
     }
   ]
 }

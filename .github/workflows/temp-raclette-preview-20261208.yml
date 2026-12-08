@@ -1,0 +1,48 @@
+name: Temporary raclette publication preview
+on:
+  push:
+    branches: [content/raclette-new-year-20261208]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Preview published flags in disposable checkout and inspect English keys
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib
+          slug='germany-new-year-raclette-guide'
+          p=pathlib.Path('content/living/'+slug+'.md')
+          t=p.read_text()
+          t=t.replace('status: "draft"','status: "published"',1).replace('published: false','published: true',1).replace('published_at: ""','published_at: "2026-12-08"',1)
+          p.write_text(t)
+          p=pathlib.Path('content/registry/living.json')
+          a=json.loads(p.read_text())
+          x=next(x for x in a if x['slug']==slug)
+          x.update(status='published',published=True,published_at='2026-12-08',hub_visible=True,search_visible=True,sitemap_visible=True)
+          p.write_text(json.dumps(a,ensure_ascii=False,indent=2)+'\n')
+          pathlib.Path('content/english/living/'+slug+'.json').write_text('{}\n')
+          PY
+          npm ci
+          node scripts/sync-content-frontmatter.mjs --write
+          node scripts/generate-learn-german-flashcards.mjs
+          node scripts/generate-tourism-route-overviews.mjs
+          node scripts/build-content.mjs
+          node scripts/apply-layout.mjs
+          set +e
+          node scripts/build-english.mjs --missing > /tmp/english-keys.jsonl
+          status=$?
+          set -e
+          echo "PREVIEW_ENGLISH_EXIT=$status"
+          cat /tmp/english-keys.jsonl
+          test -s germany/ja/living/germany-new-year-raclette-guide/index.html
+          node -e "const fs=require('fs');const a=fs.readFileSync('germany/ja/living/germany-new-year-raclette-guide/index.html','utf8');for(const s of ['Raclette-Rezepte','Martin Steiger','CC BY-SA 4.0','CC0 1.0'])if(!a.includes(s))throw Error(s);console.log('PHOTO_CREDITS_RENDERED')"

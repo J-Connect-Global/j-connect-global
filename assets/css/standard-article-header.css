@@ -124,8 +124,12 @@
   margin-bottom: -10px;
 }
 .article-header--standard + :is(.article-hero-media,.article-hero-figure) { margin-top: 0; }
-.article-opening-context { display: grid; gap: 8px; min-width: 0; }
-.article-opening-context .article-ai-notice { margin: 0; }
+.article-opening-context{display:grid;gap:6px;min-width:0}
+.article-opening-context>.article-summary{max-width:none;line-height:1.65;text-wrap:wrap}
+.article-opening-context>.article-meta{gap:4px 10px;font-size:12px;line-height:1.55;min-width:0}
+.article-opening-context .article-ai-notice{margin:0}
+.article-content-shell:has(>[data-learn-tools="start"])>.article-opening-context>.article-ai-notice{display:none}
+.article-content-shell>:is(.article-hero-media,.article-hero-figure):has(+.article-opening-context){margin-bottom:0}
 @media (max-width: 640px) {
   .article-main.article-main--standard:not(.illustrated-guide) { padding-top: 16px; }
   .article-header--standard .article-header-details-left { flex-basis: 100%; }

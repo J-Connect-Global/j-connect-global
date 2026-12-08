@@ -424,3 +424,21 @@ test('illustrated guide keeps TOC outside the body on mobile in both languages',
     await assertNoHorizontalOverflow(page);
   }
 });
+
+test('language article opening stays compact in both editions on mobile', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/learn-german/christmas-market-phrases/`);
+    const opening = page.locator('.article-opening-context');
+    const summary = opening.locator('.article-summary');
+    await expect(summary).toBeVisible();
+    await expect(summary).toHaveCSS('max-width', 'none');
+    await expect(opening.locator('.article-ai-notice')).toBeHidden();
+    await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
+    const [openingBox, summaryBox] = await Promise.all([opening.boundingBox(), summary.boundingBox()]);
+    expect(Math.abs(openingBox.width - summaryBox.width)).toBeLessThan(2);
+    await expect(page.locator('[data-learn-tools="start"]')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
+  await openRoute(page, '/germany/ja/living/rent-apartment-germany/');
+  await expect(page.locator('.article-opening-context .article-ai-notice')).toBeVisible();
+});

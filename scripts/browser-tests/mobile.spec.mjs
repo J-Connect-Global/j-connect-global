@@ -401,3 +401,26 @@ test('ordinary guides hide page-wide German speed controls on mobile in both lan
     await expect(article.getByRole('button', { name: locale === 'ja' ? 'ドイツ語を聞く' : "Listen in German", exact: true }).first()).toBeVisible();
   }
 });
+
+test('illustrated guide keeps TOC outside the body on mobile in both languages', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    
+    await openRoute(page, `/germany/${locale}/living/germany-bread-guide/`);
+    const main = page.locator('.illustrated-guide');
+    const body = main.locator('.article-body');
+    const desktopToc = main.locator('.article-sidebar .article-sidebar-toc');
+    const mobileToc = main.locator('.article-mobile-toc');
+    await expect(main.locator('.reader-contents')).toHaveCount(0);
+    await expect(desktopToc.locator('a')).toHaveCount(8);
+    await expect(mobileToc.locator('a')).toHaveCount(8);
+    
+    await expect(desktopToc).toBeHidden();
+    await expect(mobileToc).toBeVisible();
+    await expect(mobileToc).not.toHaveAttribute('open', '');
+    await mobileToc.locator('summary').click();
+    await expect(mobileToc.locator('a').first()).toBeVisible();
+    await expect(mobileToc.locator('a').last()).toBeVisible();
+    await expect(main.locator('.reader-related')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
+});

@@ -1265,3 +1265,34 @@ test('ordinary guides hide page-wide German speed controls in both languages', a
     await expect(article.getByRole('button', { name: locale === 'ja' ? 'ドイツ語を聞く' : "Listen in German", exact: true }).first()).toBeVisible();
   }
 });
+
+test('illustrated guide keeps TOC outside the body on desktop and tablet in both languages', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await openRoute(page, `/germany/${locale}/living/germany-bread-guide/`);
+    const main = page.locator('.illustrated-guide');
+    const body = main.locator('.article-body');
+    const desktopToc = main.locator('.article-sidebar .article-sidebar-toc');
+    const mobileToc = main.locator('.article-mobile-toc');
+    await expect(main.locator('.reader-contents')).toHaveCount(0);
+    await expect(desktopToc.locator('a')).toHaveCount(8);
+    await expect(mobileToc.locator('a')).toHaveCount(8);
+    await expect(desktopToc).toBeVisible();
+    await expect(mobileToc).toBeHidden();
+    const [bodyRect, tocRect] = await Promise.all([body.boundingBox(), desktopToc.boundingBox()]);
+    expect(tocRect.x).toBeGreaterThan(bodyRect.x + bodyRect.width - 1);
+    const heading = await body.locator('h2').first().boundingBox();
+    const figure = await body.locator('.article-inline-figure').first().boundingBox();
+    expect(figure.y - (heading.y + heading.height)).toBeLessThan(80);
+    await assertNoHorizontalOverflow(page);
+    await page.setViewportSize({ width: 900, height: 900 });
+    await expect(desktopToc).toBeHidden();
+    await expect(mobileToc).toBeVisible();
+    await expect(mobileToc).not.toHaveAttribute('open', '');
+    await mobileToc.locator('summary').click();
+    await expect(mobileToc.locator('a').first()).toBeVisible();
+    await expect(mobileToc.locator('a').last()).toBeVisible();
+    await expect(main.locator('.reader-related')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
+});

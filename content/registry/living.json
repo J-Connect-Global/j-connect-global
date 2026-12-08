@@ -10877,5 +10877,67 @@
     ],
     "image_caption": "AI生成の編集イメージ。冬の住宅街でクリスマスツリーを回収場所に運ぶ住民。",
     "image_credit": "J-Connect"
+  },
+  {
+    "id": "L592",
+    "slug": "germany-new-year-raclette-guide",
+    "url": "/germany/ja/living/germany-new-year-raclette-guide/",
+    "markdown_path": "/content/living/germany-new-year-raclette-guide.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "disclaimer_type": "living",
+    "title": "ドイツの年越し料理ラクレット｜スーパーの買い物リストと2・4・6人分の準備ガイド",
+    "category": "暮らし・買い物",
+    "summary": "ドイツの大晦日にラクレットを楽しむための実用ガイド。チーズとじゃがいもの人数別分量、売り場のドイツ語、卓上グリルの準備、食材の組み合わせと衛生上の注意を紹介。",
+    "status": "draft",
+    "published": false,
+    "published_at": "",
+    "updated_at": "2026-12-08",
+    "last_verified": "2026-12-08",
+    "next_review": "2026-12-18",
+    "canonical_url": "/germany/ja/living/germany-new-year-raclette-guide/",
+    "tags": [
+      "ラクレット",
+      "Raclette",
+      "年末年始",
+      "Silvester",
+      "ドイツのスーパー",
+      "家庭料理"
+    ],
+    "image": "",
+    "image_alt": "",
+    "related_articles": [
+      "germany-silvester-fireworks-rules",
+      "german-christmas-dinner",
+      "germany-year-end-sale-shopping",
+      "nrw-christmas-opening-hours-2026"
+    ],
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "J-Connect編集部（資料照合・画像取得と独立レビュー未完）",
+      "last_reviewed_at": "2026-12-08",
+      "next_review_due": "2026-12-18"
+    },
+    "official_sources": [
+      {
+        "title": "Raclette Suisse｜調理と食材の目安",
+        "url": "https://www.raclette-suisse.ch/de/raclette/zubereitung"
+      },
+      {
+        "title": "deutschland.de｜ドイツの大晦日の風習（2024年12月12日）",
+        "url": "https://www.deutschland.de/de/topic/leben/german-holidays-explained-silvester"
+      },
+      {
+        "title": "EDEKA｜野菜のラクレットのレシピ",
+        "url": "https://www.edeka.de/rezeptwelt/rezepte/gemuese-raclette/"
+      },
+      {
+        "title": "BfR｜フォンデュ・ラクレットの食品衛生（2025年12月18日）",
+        "url": "https://www.bfr.bund.de/presseinformation/fondue-und-raclette-so-lassen-sich-lebensmittelinfektionen-bei-der-zubereitung-vermeiden"
+      }
+    ]
   }
 ]

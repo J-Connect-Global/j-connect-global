@@ -9465,5 +9465,76 @@
     "image_alt": "木製の羽根車とキリスト降誕の人形を備えた家庭用クリスマスピラミッド",
     "image_caption": "2010年11月撮影のザクセンの家庭用木製ピラミッド。縮小・横長の余白追加・圧縮。",
     "image_credit": "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
+  },
+  {
+    "slug": "facharzt-termingarantie-germany-2027",
+    "id": "N041",
+    "content_type": "news",
+    "category": "医療・健康",
+    "title": "ドイツの専門医予約、7営業日以内の保証へ｜2027年試験導入予定と今使える116117",
+    "summary": "ドイツ連邦保健省と保険医協会連邦連合会は、特に緊急性の高い専門医の診察を7営業日以内に受けられるようにする構想を発表しました。2027年第4四半期の試験導入が予定されており、現時点で全国に適用される保証ではありません。専門医の予約に困っている在住者向けに、対象条件と今使える予約方法を整理します。",
+    "official_sources": [
+      {
+        "title": "連邦保健省：7営業日の専門医予約保証構想（2026年12月3日）",
+        "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/dringliche-arzttermine"
+      },
+      {
+        "title": "保険医協会連邦連合会（KBV）：予約保証の基本方針（2026年12月3日）",
+        "url": "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/12-03/7-tage-garantie-fuer-medizinisch-besonders-dringliche-facharzttermine-kbv-und-bmg-einigen-sich-auf-eckpunkte"
+      },
+      {
+        "title": "116117：患者サービスのよくある質問",
+        "url": "https://www.116117.de/de/haeufige-fragen.php"
+      },
+      {
+        "title": "116117：予約コードと医師検索の案内",
+        "url": "https://www.116117.de/de/leichte-sprache.php"
+      }
+    ],
+    "related_articles": [
+      "doctor-appointment-germany",
+      "japanese-speaking-doctors-germany",
+      "health-insurance-guide",
+      "christmas-holiday-medical-care-germany"
+    ],
+    "city": "ドイツ全土",
+    "area": "ドイツ全土",
+    "location": "",
+    "event_date": "2027年第4四半期 試験導入予定",
+    "next_review": "2027-03-01",
+    "tags": [
+      "専門医",
+      "医療・健康",
+      "健康保険",
+      "116117",
+      "2027年",
+      "ドイツ生活"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_verified": "2026-12-08",
+    "canonical_url": "/germany/ja/events/news/facharzt-termingarantie-germany-2027/",
+    "official_url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/dringliche-arzttermine",
+    "image": "/assets/img/living/japanese-speaking-doctors-germany.webp",
+    "image_alt": "ドイツの診察室で医師に相談する日本人患者",
+    "image_caption": "AI生成の編集イメージ。実在の人物・診療所を撮影したものではありません。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/facharzt-termingarantie-germany-2027/",
+    "markdown_path": "/content/events/news/facharzt-termingarantie-germany-2027.md",
+    "home_visible": false,
+    "home_order": 935,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial (official sources checked 2026-12-08; no clinical advice)",
+      "last_reviewed_at": "2026-12-08",
+      "next_review_due": "2027-03-01"
+    }
   }
 ]

@@ -153,3 +153,24 @@ test('Dresden Japanese title uses a single line where it fits, and cached contro
     }
   }
 });
+
+for (const edition of ['ja', 'en']) {
+  test('WhatsApp article share uses fresh URL-only link preview; other share links retain canonical URL (' + edition + ')', async ({ page }) => {
+    await page.goto('/germany/' + edition + '/living/germany-bread-guide/');
+    await page.evaluate(() => Object.defineProperty(navigator, 'share', { configurable: true, value: undefined }));
+    const decline = page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' });
+    if (await decline.isVisible()) await decline.click();
+    await page.locator('.article-header--standard [data-share-trigger]').click();
+    const canonical = 'https://j-connect-global.com/germany/' + edition + '/living/germany-bread-guide/';
+    const whatsapp = new URL(await page.locator('[data-share-service="whatsapp"]').getAttribute('href'));
+    expect(whatsapp.searchParams.get('text')).toBe(canonical + '?share=og1');
+    const facebook = new URL(await page.locator('[data-share-service="facebook"]').getAttribute('href'));
+    expect(facebook.searchParams.get('u')).toBe(canonical);
+    await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /germany-bread-guide-cover-v2-og\.jpg$/);
+    const imageUrl = new URL(await page.locator('meta[property="og:image"]').getAttribute('content'));
+    const imageResponse = await page.request.get(imageUrl.pathname);
+    expect(imageResponse.ok()).toBe(true);
+    expect(imageResponse.headers()['content-type']).toContain('image/jpeg');
+    expect((await imageResponse.body()).length).toBeLessThan(600000);
+  });
+}

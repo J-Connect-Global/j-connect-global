@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { isIndexableJob, jobSitemapLastmod } from "./generate-public-details.mjs";
 import { assertPublicDetailUrl } from "./public-detail-routes.mjs";
+import { imageInfo } from "./image-asset-budget.mjs";
 import {
   ROOT_REDIRECT_TARGET,
   ROOT_REDIRECT_TARGET_PATH,
@@ -113,6 +114,47 @@ function indexablePageProblems({ html, file, expectedUrl, siteDir }) {
   if ((html.match(/<h1\b[^>]*>/gi) || []).length !== 1) errors.push(`${label}: must contain exactly one H1.`);
   for (const property of requiredOg) if (!metaValue(html, "property", property).trim()) errors.push(`${label}: missing ${property}.`);
   for (const name of requiredTwitter) if (!metaValue(html, "name", name).trim()) errors.push(`${label}: missing ${name}.`);
+  return errors;
+}
+
+// Validate the image served by the final Pages artifact, not just the tag.
+export async function socialPreviewProblems({ html, file, siteDir }) {
+  const relative = path.relative(siteDir, file).split(path.sep).join("/");
+  if (!/^germany\/(?:ja|en)\/(?:living|events|learn-german)\/.+\/index\.html$/.test(relative)) return [];
+  const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] || "";
+  if (metaValue(head, "property", "og:type") !== "article" || !isIndexFollow(metaValue(head, "name", "robots"))) return [];
+  const errors = [];
+  for (const property of ["og:title", "og:description", "og:url", "og:image"]) {
+    if (!metaValue(head, "property", property).trim()) errors.push(`${relative}: missing ${property} in HTML head for social preview.`);
+  }
+  const image = metaValue(head, "property", "og:image");
+  if (!image) return errors;
+  let url;
+  try { url = new URL(image); } catch { return [...errors, `${relative}: social preview image must be an absolute HTTPS URL.`]; }
+  if (url.protocol !== "https:") return [...errors, `${relative}: social preview image must use HTTPS.`];
+  if (url.origin !== SITE_ORIGIN) return errors; // External hosts require a live check.
+  let local;
+  try { local = path.resolve(siteDir, "." + decodeURIComponent(url.pathname)); }
+  catch { return [...errors, `${relative}: invalid social preview image path.`]; }
+  if (!local.startsWith(path.resolve(siteDir) + path.sep)) return [...errors, `${relative}: invalid social preview image path.`];
+  try {
+    const info = await stat(local);
+    if (!info.isFile() || !info.size) throw new Error("not a nonempty file");
+    // Enforce the dedicated JPEG contract without blocking legacy hero formats.
+    if (url.pathname.endsWith("-og.jpg")) {
+      if (info.size >= 600_000) errors.push(`${relative}: social preview JPEG must be under 600 KB (${info.size} bytes).`);
+      const actual = imageInfo(await readFile(local));
+      if (actual.format !== "JPEG" || actual.width !== 1200 || actual.height !== 630) {
+        errors.push(`${relative}: social preview JPEG must be a readable 1200x630 JPEG.`);
+      }
+      for (const [property, value] of [["og:image:type", "image/jpeg"], ["og:image:width", "1200"], ["og:image:height", "630"]]) {
+        const declared = metaValue(head, "property", property);
+        if (declared && declared !== value) errors.push(`${relative}: social preview ${property} does not match the JPEG contract.`);
+      }
+    }
+  } catch {
+    errors.push(`${relative}: social preview image is missing or unreadable in Pages artifact: ${url.pathname}.`);
+  }
   return errors;
 }
 
@@ -366,6 +408,7 @@ export async function validateProductionSeo({ siteDir = path.join(rootDir, "_sit
   for (const { file, html } of byUrl.values()) {
     errors.push(...artifactProblems({ html, file, siteDir, sitemapUrls: uniqueSitemapUrls }));
     errors.push(...await responsiveImageProblems(html, file, siteDir));
+    errors.push(...await socialPreviewProblems({ html, file, siteDir }));
   }
   errors.push(...englishEditionProblems(byUrl, sitemapEntries, englishActive));
   const completeness = sitemapCompletenessProblems(byUrl, uniqueSitemapUrls, siteDir, englishActive);
@@ -388,7 +431,7 @@ export function seoMarkdown(result) {
     "",
     `- ${result.html_files} generated HTML files checked; ${result.sitemap_urls} sitemap URLs checked.`,
     `- ${result.indexable_pages} canonical indexable pages accounted for; ${result.sitemap_exclusions} explicit sitemap exclusions; ${result.indexable_jobs} generated indexable Jobs checked.`,
-    `- ${result.errors.length ? "[FAIL]" : "[PASS]"} canonical, robots, metadata, H1, JSON-LD, image alt, and responsive-image checks.`
+    `- ${result.errors.length ? "[FAIL]" : "[PASS]"} canonical, robots, metadata, H1, JSON-LD, image alt, responsive-image, and social-preview asset checks.`
   ];
   if (result.errors.length) lines.push("", ...result.errors.map((error) => `- [FAIL] ${error}`));
   return `${lines.join("\n")}\n`;

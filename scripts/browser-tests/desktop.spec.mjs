@@ -1296,3 +1296,46 @@ test('illustrated guide keeps TOC outside the body on desktop and tablet in both
     await assertNoHorizontalOverflow(page);
   }
 });
+
+test('language article opening stays compact in both editions on desktop', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/learn-german/christmas-market-phrases/`);
+    const opening = page.locator('.article-opening-context');
+    const summary = opening.locator('.article-summary');
+    await expect(summary).toBeVisible();
+    await expect(summary).toHaveCSS('max-width', 'none');
+    await expect(opening.locator('.article-ai-notice')).toBeHidden();
+    await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
+    const [openingBox, summaryBox] = await Promise.all([opening.boundingBox(), summary.boundingBox()]);
+    expect(Math.abs(openingBox.width - summaryBox.width)).toBeLessThan(2);
+    await expect(page.locator('[data-learn-tools="start"]')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
+  await openRoute(page, '/germany/ja/living/rent-apartment-germany/');
+  await expect(page.locator('.article-opening-context .article-ai-notice')).toBeVisible();
+});
+
+test('featured home cards retain working images and inline accessible photo credit', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/`);
+    const section = page.locator('.home-featured');
+    await section.scrollIntoViewIfNeeded();
+    const cards = section.locator('.home-card');
+    await expect(cards).toHaveCount(3);
+    const images = section.locator('.home-card-media img');
+    await expect(images).toHaveCount(3);
+    await expect.poll(() => images.evaluateAll(nodes => nodes.every(img => img.complete && img.naturalWidth > 0))).toBe(true);
+    const credit = section.locator('.home-photo-credit');
+    const trigger = credit.locator('summary');
+    await expect(trigger).toBeVisible();
+    await expect(trigger).toHaveCSS('font-size', '0px');
+    await expect(credit).toHaveCSS('position', 'absolute');
+    const bounds = await cards.evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().bottom));
+    expect(Math.max(...bounds) - Math.min(...bounds)).toBeLessThan(2);
+    await trigger.click();
+    await expect(credit.locator('a').first()).toBeVisible();
+    await trigger.click();
+    await expect(credit.locator('a').first()).toBeHidden();
+    await assertNoHorizontalOverflow(page);
+  }
+});

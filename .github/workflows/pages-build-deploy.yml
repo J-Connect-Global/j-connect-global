@@ -324,6 +324,11 @@ jobs:
       - name: Report editorial freshness
         run: node scripts/report-content-freshness.mjs --github-summary
 
+      - name: Report exact production Pages capacity including generated audio
+        env:
+          DEPLOY_COMMIT_SHA: ${{ inputs.commit_sha }}
+        run: node scripts/report-pages-capacity.mjs --site-dir _site --expected-sha "$DEPLOY_COMMIT_SHA"
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:

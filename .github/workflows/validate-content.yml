@@ -60,6 +60,20 @@ jobs:
       - name: Run deterministic validation contract
         run: npm run validate
 
+      - name: Test Pages size monitoring and public media inventory
+        run: node --test scripts/test-pages-capacity.mjs
+
+      - name: Report validated Pages size and prepare read-only media migration inventory
+        run: node scripts/report-pages-capacity.mjs --site-dir _site --expected-sha "$GITHUB_SHA" --media-manifest "${{ runner.temp }}/public-media-migration.json"
+
+      - name: Save public media migration inventory
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-media-migration
+          path: ${{ runner.temp }}/public-media-migration.json
+          retention-days: 3
+          if-no-files-found: error
+
       - name: Inventory published in-body article images
         run: node scripts/audit-inline-images.mjs --out "${{ runner.temp }}/inline-image-inventory.json"
 

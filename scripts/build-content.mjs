@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { imageInfo } from './image-asset-budget.mjs';
 import { headerNavigation, isTravelUrl } from './header-navigation.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -1722,7 +1723,12 @@ function getSocialImage(src) {
   if (value.startsWith('/') && value.endsWith('.webp')) {
     const jpg = value.replace(/\.webp$/, '-og.jpg');
     const fullPath = path.join(root, trimLeadingSlash(jpg));
-    if (fs.existsSync(fullPath)) return { src: jpg, type: 'image/jpeg', width: '1200', height: '630' };
+    if (fs.existsSync(fullPath)) {
+      const actual = imageInfo(fs.readFileSync(fullPath));
+      if (actual.format === 'JPEG' && actual.width > 0 && actual.height > 0) {
+        return { src: jpg, type: 'image/jpeg', width: String(actual.width), height: String(actual.height) };
+      }
+    }
   }
   return { src: value };
 }

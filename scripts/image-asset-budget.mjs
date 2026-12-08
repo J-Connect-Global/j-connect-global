@@ -12,7 +12,7 @@ function read24LE(buffer, offset) {
   return buffer[offset] | (buffer[offset + 1] << 8) | (buffer[offset + 2] << 16);
 }
 
-function imageInfo(buffer) {
+export function imageInfo(buffer) {
   if (buffer.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]))) {
     return { format: "PNG", width: buffer.readUInt32BE(16), height: buffer.readUInt32BE(20) };
   }

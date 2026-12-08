@@ -149,8 +149,16 @@
     };
   }
 
+  function whatsappShareText(data) {
+    // Use a fresh, canonical article link without changing other share targets.
+    return /^https:\/\/j-connect-global\.com\/germany\/(?:ja|en)\/(?:living|events|learn-german)\/[^?#]+\/$/.test(data.url)
+      && document.querySelector('meta[property="og:type"]')?.content === "article"
+      && data.url === document.querySelector('link[rel="canonical"]')?.href
+      ? encodeURIComponent(data.url + "?share=og1") : data.encodedText;
+  }
+
   function serviceHref(service, data) {
-    if (service === "whatsapp") return `https://wa.me/?text=${data.encodedText}`;
+    if (service === "whatsapp") return `https://wa.me/?text=${whatsappShareText(data)}`;
     if (service === "line") return `https://social-plugins.line.me/lineit/share?url=${data.encodedUrl}&text=${data.encodedTitle}`;
     if (service === "x") return `https://twitter.com/intent/tweet?text=${data.encodedTitle}&url=${data.encodedUrl}`;
     if (service === "facebook") return `https://www.facebook.com/sharer/sharer.php?u=${data.encodedUrl}`;

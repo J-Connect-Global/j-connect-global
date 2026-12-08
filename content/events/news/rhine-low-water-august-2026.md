@@ -73,7 +73,7 @@ related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-
 
 長距離クルーズでは、船とホテル、鉄道を別々に予約していると接続への影響が大きくなります。運航会社から変更連絡を受けたら、まず新しい発着地と到着予定を確認し、それから後続の予約を調整します。
 
-![ライン川の地図を見ながら、駅と船着場の位置関係を確認する旅行計画](/assets/images/living/rhine-river-relax-guide-guide-map-v2.webp "J-Connect作成の案内図。実際の水位や当日の運航を示すものではありません。")
+![デュッセルドルフとケルンのライン川沿いの観光地点を描いた模式図](/assets/images/living/rhine-river-relax-guide-guide-map-v3.webp "AI生成の模式図。縮尺不同。実際の水位、駅・船着場の位置、当日の運航を示すものではありません。")
 
 ## 暮らしへの影響はすぐ値札に出るのか
 

@@ -279,6 +279,18 @@
     }
     observer = new MutationObserver(attach); observer.observe(document.body, { childList: true, subtree: true }); attach(); setTimeout(() => observer.disconnect(), 20000);
   }
+  // Keep the decorative mascot separate from the live status message.
+  function searchLoading(message) {
+    const status = node('div', { class: 'jcr-search-loading', role: 'status' });
+    const robot = node('span', { class: 'jcr-search-robot', 'aria-hidden': 'true' });
+    const head = node('span', { class: 'jcr-robot-head' });
+    head.append(node('span', { class: 'jcr-robot-eyes' }), node('span', { class: 'jcr-robot-smile' }));
+    robot.append(head, node('span', { class: 'jcr-robot-body' }));
+    const label = node('span', { class: 'jcr-search-loading-label' }, message);
+    status.append(robot, label);
+    return { status, label };
+  }
+
   function initSearch(section) {
     const form = section.querySelector('form'), input = form.elements.q, submit = form.querySelector('button[type="submit"]');
     const output = section.querySelector('[data-jcr-results]');
@@ -291,7 +303,8 @@
       const ticket = ++generation;
       const searchUrl = (isEnglish ? '/germany/en/search/#q=' : '/germany/ja/search/?q=') + encodeURIComponent(question);
       output.hidden = false;
-      output.replaceChildren(node('p', { class: 'jcr-status' }, '関連する記事を探しています…'));
+      const loading = searchLoading('関連する記事を探しています…');
+      output.replaceChildren(loading.status);
       submit.disabled = true;
       try {
         const api = await getAI();
@@ -312,14 +325,15 @@
         showResults();
         withConsent(aiBox, async () => {
           if (ticket !== generation) return;
-          aiBox.replaceChildren(node('p', { class: 'jcr-status' }, 'AIが質問の意味を解釈して関連記事を探しています…'));
+          loading.label.textContent = 'AIが質問の意味を解釈して関連記事を探しています…';
+          aiBox.replaceChildren(loading.status);
           let semanticUnavailable = false;
           try {
             try { found = await semanticArticles(api, question, found); }
             catch { semanticUnavailable = true; }
             if (ticket !== generation) return;
             showResults();
-            aiBox.replaceChildren(node('p', { class: 'jcr-status' }, 'AIが記事を横断して回答をまとめています…'));
+            loading.label.textContent = 'AIが記事を横断して回答をまとめています…';
             const sources = await Promise.all(found.slice(0, 4).map(async item => ({ title: item.title, url: item.url, text: await api.articleText(item.url, 6000) })));
             if (ticket !== generation) return;
             const answer = await askAI(isEnglish ? `Give a concise answer in English using the supplied J-Connect articles. Tell the reader which articles to read. Question: ${question}` : `J-Connectの参考記事を根拠に、利用者の質問への簡潔な回答と、どの記事を読むべきかを示してください。質問：${question}`, sources);

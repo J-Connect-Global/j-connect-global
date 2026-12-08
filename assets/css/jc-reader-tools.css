@@ -174,3 +174,24 @@ body .site-header .jcr-profile{position:relative;order:4;flex:none;display:flex;
   .jcr-header-bookmarks{width:25px}
 }
 @media print{.jcr-profile,.jcr-profile-dialog{display:none!important}}
+
+/* Home AI search: a compact, CSS-only mascot; no images or network requests. */
+.jcr-search-loading{display:flex;align-items:center;gap:15px;min-height:70px;color:var(--jcr-muted);font-size:14px;line-height:1.55}
+.jcr-search-loading-label{min-width:0;overflow-wrap:anywhere}
+.jcr-search-robot{position:relative;display:block;flex:0 0 64px;width:64px;height:68px;isolation:isolate;animation:jcr-robot-float 1.8s ease-in-out infinite}
+.jcr-robot-head{position:absolute;box-sizing:border-box;top:13px;left:8px;width:48px;height:32px;background:linear-gradient(145deg,#f9fcff,#c4dfff);border:2px solid #337dbf;border-radius:15px;box-shadow:0 3px 0 #83b3e4;z-index:2}
+.jcr-robot-head::before{content:"";position:absolute;left:20px;top:-10px;width:4px;height:9px;border-radius:3px;background:#337dbf}
+.jcr-robot-head::after{content:"";position:absolute;left:17px;top:-14px;width:10px;height:10px;border-radius:50%;background:#ffcf70;border:1px solid #d59b32;box-shadow:0 0 0 3px #ffd78c44;animation:jcr-robot-glow 1.8s ease-in-out infinite}
+.jcr-robot-eyes{position:absolute;top:9px;left:11px;width:6px;height:8px;border-radius:4px;background:#174b81;box-shadow:16px 0 #174b81;transform-origin:50% 50%;animation:jcr-robot-blink 3.5s ease-in-out infinite}
+.jcr-robot-smile{position:absolute;left:17px;top:18px;width:10px;height:6px;border-bottom:2px solid #174b81;border-radius:0 0 50% 50%}
+.jcr-robot-body{position:absolute;box-sizing:border-box;left:19px;top:44px;width:26px;height:16px;border:2px solid #337dbf;border-radius:7px 7px 10px 10px;background:#91c7fa;z-index:1}
+.jcr-robot-body::before,.jcr-robot-body::after{content:"";position:absolute;top:2px;width:8px;height:13px;border:2px solid #337dbf;background:#d3eaff;border-radius:6px}
+.jcr-robot-body::before{left:-11px;transform:rotate(24deg)}
+.jcr-robot-body::after{right:-11px;transform-origin:50% 15%;animation:jcr-robot-wave 1.8s ease-in-out infinite}
+@keyframes jcr-robot-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes jcr-robot-glow{0%,100%{opacity:1}50%{opacity:.55}}
+@keyframes jcr-robot-blink{0%,42%,48%,100%{transform:scaleY(1)}45%{transform:scaleY(.13)}}
+@keyframes jcr-robot-wave{0%,100%{transform:rotate(-25deg)}50%{transform:rotate(-80deg)}}
+:root[data-theme="dark"] .jcr-robot-head{border-color:#84baf0;box-shadow:0 3px 0 #3f75a9}
+:root[data-theme="dark"] .jcr-robot-body{border-color:#84baf0}
+@media(prefers-reduced-motion:reduce){.jcr-search-robot,.jcr-robot-head::after,.jcr-robot-eyes,.jcr-robot-body::after{animation:none!important}}

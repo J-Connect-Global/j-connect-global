@@ -143,6 +143,77 @@ test('AI search handles one-kanji nouns and paraphrases after consent, including
   expect(calls).toHaveLength(8);
 });
 
+
+test('AI search mascot animates only while searching or answering, and respects reduced motion in both editions', async ({page}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    localStorage.setItem('jcChatWidgetConsent', 'yes');
+  });
+  for (const locale of ['ja', 'en']) {
+    let releaseTerms, releaseAnswer;
+    const termsGate = new Promise(resolve => { releaseTerms = resolve; });
+    const answerGate = new Promise(resolve => { releaseAnswer = resolve; });
+    const handler = async route => {
+      if (route.request().method() !== 'POST') return route.abort();
+      const form = await new Response(route.request().postDataBuffer(), {
+        headers: {'Content-Type': route.request().headers()['content-type']}
+      }).formData();
+      if (form.get('question').includes('[JCONNECT_SEARCH_TERMS]')) {
+        await termsGate;
+        return route.fulfill({json:{ok:true,result:{answer:JSON.stringify(['野鳥','wild birds']),sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+      }
+      await answerGate;
+      return route.fulfill({json:{ok:true,result:{answer:'Test answer',sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+    };
+    await page.route('https://script.google.com/**', handler);
+    try {
+      await page.emulateMedia({reducedMotion:'no-preference'});
+      await page.goto('/germany/' + locale + '/');
+      const search = page.locator('[data-jc-ai-search]');
+      const mascot = search.locator('.jcr-search-robot');
+      await expect(mascot).toHaveCount(0);
+      await search.getByRole('textbox').fill('ドイツの鳥');
+      await search.locator('button[type=submit]').click();
+      await expect(mascot).toBeVisible();
+      await expect(mascot).toHaveAttribute('aria-hidden','true');
+      await expect(mascot).toHaveCSS('animation-name','jcr-robot-float');
+      await expect(search.locator('.jcr-search-loading-label')).toContainText(locale === 'ja' ? '意味を解釈' : 'interpreting');
+      await page.emulateMedia({reducedMotion:'reduce'});
+      await expect(mascot).toHaveCSS('animation-name','none');
+      await page.emulateMedia({reducedMotion:'no-preference'});
+      releaseTerms();
+      await expect(search.locator('.jcr-search-loading-label')).toContainText(locale === 'ja' ? '回答をまとめています' : 'preparing an answer');
+      await expect(mascot).toHaveCount(1);
+      await expect(mascot).toBeVisible();
+      releaseAnswer();
+      await expect(search.locator('.jcr-answer-text')).toHaveText('Test answer');
+      await expect(mascot).toHaveCount(0);
+    } finally {
+      releaseTerms();
+      releaseAnswer();
+      await page.unroute('https://script.google.com/**', handler);
+    }
+  }
+});
+
+test('AI search mascot is removed after an API error', async ({page}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    localStorage.setItem('jcChatWidgetConsent', 'yes');
+  });
+  await page.route('https://script.google.com/**', async route => {
+    if (route.request().method() !== 'POST') return route.abort();
+    await route.fulfill({json:{ok:false,error:'Test API error'},headers:{'Access-Control-Allow-Origin':'*'}});
+  });
+  await page.goto(home);
+  const search = page.locator('[data-jc-ai-search]');
+  await search.getByRole('textbox').fill('鳥');
+  await search.locator('button[type=submit]').click();
+  await expect(search.locator('.jcr-ai-answer')).toHaveText('Test API error');
+  await expect(search.locator('.jcr-search-robot')).toHaveCount(0);
+  await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href','/germany/ja/living/germany-wild-birds-guide/');
+});
+
 test('header bookmark menu and My J-Connect find saved articles by category or keyword', async ({ page }) => {
   await mockEndpoint(page);
   await page.addInitScript(({ a, b }) => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([a, b])), { a: registration, b: health });

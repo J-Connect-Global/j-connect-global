@@ -386,3 +386,18 @@ test('German conversation library has both responsive views', async ({ page }) =
   await expect(library).toHaveAttribute('data-view', 'gallery');
   await assertNoHorizontalOverflow(page);
 });
+
+test('ordinary guides hide page-wide German speed controls on mobile in both languages', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/living/rent-apartment-germany/`);
+    const article = page.locator('.article-body');
+    await expect(article.locator('[data-learn-de]')).toHaveCount(5);
+    await expect(article.locator('[data-learn-dialogue]')).toHaveCount(0);
+    // Wait for the learning script to mount before asserting absence.
+    await expect(article.locator('.learn-inline-actions button').first()).toBeVisible();
+    await expect(article.locator('.learn-playback-settings')).toHaveCount(0);
+    await expect(article.locator('.learn-playback-speed')).toHaveCount(0);
+    await expect(article.getByRole('button', { name: locale === 'ja' ? 'ドイツ語をコピー' : "Copy German text", exact: true }).first()).toBeVisible();
+    await expect(article.getByRole('button', { name: locale === 'ja' ? 'ドイツ語を聞く' : "Listen in German", exact: true }).first()).toBeVisible();
+  }
+});

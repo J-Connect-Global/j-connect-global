@@ -8,11 +8,11 @@ on:
   schedule:
     - cron: '15 3 * * 0'
 
-# Different PRs remain independent. Only a newer run for the same PR cancels
-# obsolete validation; non-PR runs use their own group and do not serialize main.
+# Independent PRs remain independent; a newer main push supersedes older read-only validation.
+# Scheduled/manual runs are isolated. Production deployment uses its own serialized workflow.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 permissions:
   contents: read
@@ -31,6 +31,11 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Report tracked repository size (no file contents or history download)
+        run: node scripts/report-repository-size.mjs
 
       - name: Install pinned runtime smoke dependencies
         run: npm ci
@@ -67,12 +72,11 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
-      - name: Install Chromium for runtime smoke tests
-        run: npx playwright install --with-deps chromium
-
       - name: Run browser runtime smoke tests
         env:
           PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/j-connect-browser-results
+          JCONNECT_CI_INSTALL_BROWSER: 'true'
+          JCONNECT_CI_REUSE_SITE: 'true'
           JCONNECT_CI_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || '' }}
           JCONNECT_CI_FORCED: ${{ github.event.forced || false }}
         run: node scripts/run-selective-browser-ci.mjs

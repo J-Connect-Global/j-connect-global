@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { classifyBrowserChanges as classify, parseNameStatus, changedIndexUrls, selectTestFiles, ARTICLE_SPEC } from "./select-browser-scope.mjs";
+import { classifyBrowserChanges as classify, parseNameStatus, changedIndexUrls, selectTestFiles, ARTICLE_SPEC, isOperationalDocsOnly } from "./select-browser-scope.mjs";
 
 const records = [
   { published: true, url: "/germany/ja/events/koeln/", markdown_path: "/content/events/koeln.md" },
@@ -69,4 +69,9 @@ test("large or ambiguous changes are never selective", () => {
   const wide = Array.from({length: 7}, (_, i) => ({published: true, url:"/germany/ja/events/c"+i+"/", markdown_path:"/content/events/c"+i+".md"}));
   assert.equal(classify(wide.map(r => changed(r.markdown_path.slice(1))), wide).mode, "full");
   assert.equal(classify([changed(ja)], [...records, records[0]]).mode, "full");
+});
+
+test('documentation-only scope is an explicit allowlist, not all Markdown', () => {
+  assert.equal(isOperationalDocsOnly([changed('AGENTS.md'), changed('docs/ci-efficiency.md', 'A')]), true);
+  for (const changes of [[], [changed('AGENTS.md', 'D')], [changed('docs/article-images.md')], [changed('content/events/koeln.md')], [changed('AGENTS.md'), changed('assets/js/site.js')]]) assert.equal(isOperationalDocsOnly(changes), false);
 });

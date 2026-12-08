@@ -99,3 +99,9 @@ export function selectTestFiles(plan, specs) {
   if ([...chosen].some(file => !(file in specs))) return null;
   return [...chosen].sort();
 }
+
+// Only these operational documents are known not to be published site inputs.
+const operationalDocs = new Set(['AGENTS.md', 'CLAUDE.md', 'docs/ci-efficiency.md']);
+export function isOperationalDocsOnly(changes) {
+  return changes.length > 0 && changes.every(({status, path}) => ['A', 'M'].includes(status) && operationalDocs.has(path));
+}

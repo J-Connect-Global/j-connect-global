@@ -214,6 +214,59 @@ test('AI search mascot is removed after an API error', async ({page}) => {
   await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href','/germany/ja/living/germany-wild-birds-guide/');
 });
 
+
+test('AI search shows only supplied, cited articles rather than unrelated keyword candidates', async ({page}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    localStorage.setItem('jcChatWidgetConsent', 'yes');
+  });
+  for (const locale of ['ja', 'en']) {
+    const bird = '/germany/' + locale + '/living/germany-wild-birds-guide/';
+    const unrelated = '/germany/' + locale + '/events/munich-christmas-markets-2026-guide/';
+    let answerSources = [];
+    let noCitations = false;
+    const handler = async route => {
+      if (route.request().method() !== 'POST') return route.abort();
+      const form = await new Response(route.request().postDataBuffer(), {
+        headers: {'Content-Type': route.request().headers()['content-type']}
+      }).formData();
+      let result;
+      if (form.get('question').includes('[JCONNECT_SEARCH_TERMS]')) {
+        // Deliberately adversarial expansion: irrelevant candidates can reach the model, not the final list.
+        result = {answer: JSON.stringify(locale === 'ja'
+          ? ['野鳥', 'ミュンヘンのクリスマスマーケット']
+          : ['野鳥', 'Munich Christmas markets']), sources: []};
+      } else {
+        answerSources = JSON.parse(form.get('sources'));
+        result = {answer:'Test relevance answer', sources:noCitations ? [] : [
+          {url: bird}, {url: '/germany/' + locale + '/living/not-a-supplied-article/'},
+          {url: 'https://example.com' + bird}
+        ]};
+      }
+      await route.fulfill({json:{ok:true,result},headers:{'Access-Control-Allow-Origin':'*'}});
+    };
+    await page.route('https://script.google.com/**', handler);
+    try {
+      await page.goto('/germany/' + locale + '/');
+      const search = page.locator('[data-jc-ai-search]');
+      const input = search.getByRole('textbox');
+      await input.fill('小鳥さん');
+      await search.locator('button[type=submit]').click();
+      await expect(search.locator('.jcr-answer-text')).toHaveText('Test relevance answer');
+      expect(answerSources.map(source => new URL(source.url, canonicalOrigin).pathname)).toContain(bird);
+      expect(answerSources.map(source => new URL(source.url, canonicalOrigin).pathname)).toContain(unrelated);
+      await expect(search.locator('.jcr-result')).toHaveCount(1);
+      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', bird);
+      await expect(search.locator('.jcr-result .jcr-cited')).toHaveCount(1);
+      noCitations = true;
+      await input.fill('小鳥について');
+      await search.locator('button[type=submit]').click();
+      await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '関連記事は確認できませんでした' : 'No relevant supporting articles were confirmed');
+      await expect(search.locator('.jcr-result')).toHaveCount(0);
+    } finally { await page.unroute('https://script.google.com/**', handler); }
+  }
+});
+
 test('header bookmark menu and My J-Connect find saved articles by category or keyword', async ({ page }) => {
   await mockEndpoint(page);
   await page.addInitScript(({ a, b }) => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([a, b])), { a: registration, b: health });

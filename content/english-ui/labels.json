@@ -406,5 +406,8 @@
   "同期の接続を確認できません。端末内のデータは引き続き利用できます。": "Sync is unavailable. You can still use the data saved on this device.",
   "AIによる検索語の拡張を利用できなかったため、通常の検索結果を表示しています。": "AI query expansion was unavailable; standard search results are shown.",
   "関連記事が見つからなかったため、以下は記事に基づかないAIの参考情報です。": "No related articles were found; the following is general AI guidance, not based on site articles.",
-  "AIが質問の意味を解釈して関連記事を探しています…": "The AI is interpreting your question and finding related articles…"
+  "AIが質問の意味を解釈して関連記事を探しています…": "The AI is interpreting your question and finding related articles…",
+  "通常検索の候補": "Keyword search candidates",
+  "AIによる検索語の拡張を利用できなかったため、通常検索から回答を作成しました。": "AI query expansion was unavailable; the answer used standard search candidates.",
+  "回答の根拠となる関連記事は確認できませんでした。回答は記事に基づかないAIの参考情報です。": "No relevant supporting articles were confirmed. This is general AI guidance, not an article-based answer."
 }

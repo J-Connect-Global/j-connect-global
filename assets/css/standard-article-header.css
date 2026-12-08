@@ -124,36 +124,12 @@
   margin-bottom: -10px;
 }
 .article-header--standard + :is(.article-hero-media,.article-hero-figure) { margin-top: 0; }
-/* Fill the reading column rather than reserving an unnecessary strip on its right. */
-.article-main--standard .article-opening-context {
-  display: grid;
-  gap: 6px;
-  min-width: 0;
-  width: 100%;
-}
-.article-main--standard .article-opening-context > .article-summary {
-  width: 100%;
-  max-width: none;
-  min-width: 0;
-  text-wrap: wrap;
-  line-height: 1.65;
-}
-.article-main--standard .article-opening-context > .article-meta {
-  width: 100%;
-  min-width: 0;
-  gap: 4px 10px;
-  font-size: 12px;
-  line-height: 1.55;
-}
-.article-opening-context .article-ai-notice { margin: 0; }
-/* The header already links to the AI policy. Language lessons need no duplicate banner.
-   Keep the more substantive warnings on administrative, medical and other guides. */
-.article-main--standard .article-content-shell:has(> [data-learn-tools="start"]) > .article-opening-context > .article-ai-notice {
-  display: none;
-}
-.article-main--standard .article-layout > .article-content-shell > :is(.article-hero-media,.article-hero-figure):has(+ .article-opening-context) {
-  margin-bottom: 0;
-}
+.article-opening-context{display:grid;gap:6px;min-width:0}
+.article-opening-context>.article-summary{max-width:none;line-height:1.65;text-wrap:wrap}
+.article-opening-context>.article-meta{gap:4px 10px;font-size:12px;line-height:1.55;min-width:0}
+.article-opening-context .article-ai-notice{margin:0}
+.article-content-shell:has(>[data-learn-tools="start"])>.article-opening-context>.article-ai-notice{display:none}
+.article-content-shell>:is(.article-hero-media,.article-hero-figure):has(+.article-opening-context){margin-bottom:0}
 @media (max-width: 640px) {
   .article-main.article-main--standard:not(.illustrated-guide) { padding-top: 16px; }
   .article-header--standard .article-header-details-left { flex-basis: 100%; }

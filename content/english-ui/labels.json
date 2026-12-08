@@ -403,5 +403,8 @@
   "未同期の変更があります。バックアップせずにこの端末から削除してログアウトしますか？": "There are unsynced changes. Remove them from this device and sign out without a backup?",
   "My J-Connectアカウントと同期したすべてのデータを削除しますか？ 元に戻せません。Googleアカウントは引き続き利用できます。": "Delete your My J-Connect account and all synced data? This is permanent. You can still use your Google account.",
   "削除を確認できませんでした。接続後にもう一度お試しください。": "Deletion could not be confirmed. Reconnect and try again.",
-  "同期の接続を確認できません。端末内のデータは引き続き利用できます。": "Sync is unavailable. You can still use the data saved on this device."
+  "同期の接続を確認できません。端末内のデータは引き続き利用できます。": "Sync is unavailable. You can still use the data saved on this device.",
+  "AIによる検索語の拡張を利用できなかったため、通常の検索結果を表示しています。": "AI query expansion was unavailable; standard search results are shown.",
+  "関連記事が見つからなかったため、以下は記事に基づかないAIの参考情報です。": "No related articles were found; the following is general AI guidance, not based on site articles.",
+  "AIが質問の意味を解釈して関連記事を探しています…": "The AI is interpreting your question and finding related articles…"
 }

@@ -140,6 +140,22 @@ for (const edition of ['ja', 'en']) {
       }
 
       if (slug === 'living/anmeldung-guide') {
+        // The shared letter-explainer CTA must not create page-wide overflow.
+        // English has a longer button label than Japanese.
+        const cta = page.locator('.letter-tool-cta__button');
+        await expect(cta).toBeVisible();
+        if ((page.viewportSize()?.width ?? 1440) <= 640) {
+          const geometry = await cta.evaluate(button => ({
+            width: button.clientWidth,
+            scrollWidth: button.scrollWidth,
+            whiteSpace: getComputedStyle(button).whiteSpace,
+            right: button.getBoundingClientRect().right,
+            viewport: document.documentElement.clientWidth
+          }));
+          expect(geometry.whiteSpace).toBe('normal');
+          expect(geometry.scrollWidth).toBeLessThanOrEqual(geometry.width + 1);
+          expect(geometry.right).toBeLessThanOrEqual(geometry.viewport + 1);
+        }
         // Explicit editor overrides take precedence over the category default.
         for (const ratio of ['3:2', '4:3', '16:9', 'original']) {
           await page.locator('.article-hero-frame').evaluate((node, ratio) => {

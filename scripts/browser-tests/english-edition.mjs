@@ -519,8 +519,11 @@ test('housing questions in either language return the English rental guide and c
     const form = await new Response(route.request().postDataBuffer(), {
       headers: {'Content-Type': route.request().headers()['content-type']}
     }).formData();
-    calls.push({locale: form.get('locale'), sources: JSON.parse(form.get('sources'))});
-    await route.fulfill({json:{ok:true,result:{answer:'Check the total rent and deposit.',sources:[{url:guide}]}}});
+    calls.push({locale: form.get('locale'), question: form.get('question'), sources: JSON.parse(form.get('sources'))});
+    const result = form.get('question').includes('[JCONNECT_SEARCH_TERMS]')
+      ? {answer: JSON.stringify(['renting an apartment', 'rent a home', 'Mietwohnung']), sources: []}
+      : {answer:'Check the total rent and deposit.',sources:[{url:guide}]};
+    await route.fulfill({json:{ok:true,result}});
   });
   await page.goto('/germany/en/');
   const search = page.locator('[data-jc-ai-search]');
@@ -534,9 +537,12 @@ test('housing questions in either language return the English rental guide and c
     await expect(search.locator('.jcr-answer-text')).toHaveText('Check the total rent and deposit.');
     await expect(search.locator('.jcr-result').first().locator('.jcr-cited')).toBeVisible();
     await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href',guide);
-    expect(calls[i].locale).toBe('en');
-    expect(calls[i].sources[0].url).toBe('https://j-connect-global.com'+guide);
-    expect(calls[i].sources[0].text.length).toBeGreaterThan(100);
+    expect(calls[i * 2].question).toContain('[JCONNECT_SEARCH_TERMS]');
+    expect(calls[i * 2].locale).toBe('en');
+    expect(calls[i * 2].sources).toEqual([]);
+    expect(calls[i * 2 + 1].locale).toBe('en');
+    expect(calls[i * 2 + 1].sources[0].url).toBe('https://j-connect-global.com'+guide);
+    expect(calls[i * 2 + 1].sources[0].text.length).toBeGreaterThan(100);
   }
   await search.locator('a[href*="/search/#q="]').click();
   await expect(page.locator('#searchInput')).toHaveValue(japanese);

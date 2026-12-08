@@ -88,7 +88,7 @@
   function getAI() {
     if (window.JCAI) return Promise.resolve(window.JCAI);
     if (!aiPromise) aiPromise = (window.JCONNECT_DATA_SOURCES ? Promise.resolve() : loadScript('/assets/js/data-sources.js'))
-      .then(() => window.JCAI ? null : loadScript("/assets/js/en/jc-ai-tools.js?v=20261116d"))
+      .then(() => window.JCAI ? null : loadScript("/assets/js/en/jc-ai-tools.js?v=20261208-semantic-search"))
       .then(() => window.JCAI).catch(error => { aiPromise = null; throw error; });
     return aiPromise;
   }
@@ -118,6 +118,34 @@
     const response = await api.post('chat', { question, sources, history: [] });
     if (!response?.ok || !response.result?.answer) throw new Error(response?.error || "Could not retrieve the AI answer.");
     return response.result;
+  }
+  // The existing consented chat API supplies semantic query expansion. Search only the real site index.
+  async function semanticArticles(api, question, initial) {
+    const expansion = await askAI(`For a bilingual article search about Germany, what are 4 to 6 specific equivalent search phrases for this query? [JCONNECT_SEARCH_TERMS] Return a JSON array of short search phrases inside the answer string (no explanation). Include synonyms, broader terms and natural paraphrases in Japanese, German or English as useful for the edition. Avoid generic words such as Germany. Query: ${question}`, []);
+    const raw = String(expansion.answer || '');
+    const match = raw.match(/\[[\s\S]*?\]/);
+    if (!match) throw new Error('search terms unavailable');
+    const parsed = JSON.parse(match[0]);
+    if (!Array.isArray(parsed)) throw new Error('invalid search terms');
+    const terms = [...new Set(parsed.filter(term => typeof term === 'string').map(term => term.normalize('NFKC').trim()).filter(term => term && term.length <= 80 && term.toLowerCase() !== question.normalize('NFKC').toLowerCase()))].slice(0, 6);
+    if (!terms.length) return initial;
+    const groups = await Promise.all(terms.map(term => api.searchArticles(term, 6)));
+    const candidates = new Map();
+    function add(items, weight) {
+      const seen = new Set();
+      items.forEach((item, rank) => {
+        const path = localArticlePath(item.url);
+        if (!path || seen.has(path)) return;
+        seen.add(path);
+        const candidate = candidates.get(path) || {item, score: 0};
+        candidate.score += weight / (rank + 1);
+        candidates.set(path, candidate);
+      });
+    }
+    add(initial, 1.5);
+    groups.forEach(items => add(items, 1));
+    const ranked = [...candidates.values()].sort((a, b) => b.score - a.score);
+    return ranked.filter(entry => entry.score >= (ranked[0]?.score || 0) * 0.5).slice(0, 6).map(entry => entry.item);
   }
   function renderAnswer(target, answer, title) {
     target.replaceChildren(node('h3', {}, title), node('div', { class: 'jcr-answer-text' }, answer));
@@ -259,7 +287,7 @@
     form.addEventListener('submit', async event => {
       event.preventDefault();
       const question = input.value.trim();
-      if (question.length < 3) { input.focus(); return; }
+      if (!question) { input.focus(); return; }
       const ticket = ++generation;
       const searchUrl = (isEnglish ? '/germany/en/search/#q=' : "/germany/en/search/?q=") + encodeURIComponent(question);
       output.hidden = false;
@@ -268,12 +296,13 @@
       try {
         const api = await getAI();
         if (!api) throw new Error("Could not search the articles.");
-        const found = (await api.searchArticles(question, 6)).filter(item => localArticlePath(item.url));
+        let found = (await api.searchArticles(question, 6)).filter(item => localArticlePath(item.url));
         if (ticket !== generation) return;
         const aiBox = node('div', { class: 'jcr-ai-answer' });
         const list = node('div', { class: 'jcr-result-list' });
         const heading = node('h3', {}, isEnglish ? `Related articles (${found.length})` : `関連する記事（${found.length}件）`);
         function showResults(cited = []) {
+          heading.textContent = isEnglish ? `Related articles (${found.length})` : `関連する記事（${found.length}件）`;
           const preferred = new Set(cited.map(s => localArticlePath(s.url)));
           const ordered = [...found].sort((a, b) => Number(preferred.has(localArticlePath(b.url))) - Number(preferred.has(localArticlePath(a.url))));
           list.replaceChildren(...ordered.map(item => resultCard(item, preferred.has(localArticlePath(item.url)))));
@@ -281,16 +310,23 @@
         const fallback = node('a', { class: 'jcr-secondary', href: searchUrl }, "Use site search");
         output.replaceChildren(aiBox, heading, list, fallback);
         showResults();
-        if (!found.length) { aiBox.append(node('p', {}, "No related articles found. Try a shorter search or different wording.")); return; }
         withConsent(aiBox, async () => {
           if (ticket !== generation) return;
-          aiBox.replaceChildren(node('p', { class: 'jcr-status' }, "The AI is preparing an answer using the articles…"));
+          aiBox.replaceChildren(node('p', { class: 'jcr-status' }, "The AI is interpreting your question and finding related articles…"));
+          let semanticUnavailable = false;
           try {
+            try { found = await semanticArticles(api, question, found); }
+            catch { semanticUnavailable = true; }
+            if (ticket !== generation) return;
+            showResults();
+            aiBox.replaceChildren(node('p', { class: 'jcr-status' }, "The AI is preparing an answer using the articles…"));
             const sources = await Promise.all(found.slice(0, 4).map(async item => ({ title: item.title, url: item.url, text: await api.articleText(item.url, 6000) })));
             if (ticket !== generation) return;
             const answer = await askAI(isEnglish ? `Give a concise answer in English using the supplied J-Connect articles. Tell the reader which articles to read. Question: ${question}` : `J-Connectの参考記事を根拠に、利用者の質問への簡潔な回答と、どの記事を読むべきかを示してください。質問：${question}`, sources);
             if (ticket !== generation) return;
             renderAnswer(aiBox, answer.answer, "AI answer");
+            if (semanticUnavailable) aiBox.append(node('p', { class: 'jcr-muted' }, "AI query expansion was unavailable; standard search results are shown."));
+            if (!found.length) aiBox.append(node('p', { class: 'jcr-muted' }, "No related articles were found; the following is general AI guidance, not based on site articles."));
             showResults(Array.isArray(answer.sources) ? answer.sources : []);
           } catch (error) { if (ticket === generation) aiBox.replaceChildren(node('p', { class: 'jcr-status' }, error.message || "Could not retrieve the AI answer. You can still read the related articles below.")); }
         });

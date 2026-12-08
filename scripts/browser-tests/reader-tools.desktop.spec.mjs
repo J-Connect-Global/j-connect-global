@@ -23,6 +23,12 @@ async function mockEndpoint(page, consent = false, locale = 'ja') {
     const body = route.request().postData() || '';
     if (route.request().method() !== 'POST' || !body.includes('chat')) { await route.abort(); return; }
     requests.push(body);
+    if (body.includes('[JCONNECT_SEARCH_TERMS]')) {
+      const bird = /鳥|羽ばたく|野鳥/.test(body);
+      const terms = bird ? ['野鳥', '鳥類', 'バードウォッチング'] : ['健康保険', '公的医療保険', 'Krankenversicherung'];
+      await route.fulfill({ json: { ok: true, result: { answer: JSON.stringify(terms), sources: [] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
+      return;
+    }
     await route.fulfill({ json: { ok: true, result: { answer: locale === 'en' ? 'This answer is based on the article.' : '記事に基づくAI回答です。', sources: [source] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
   });
   return requests;
@@ -85,10 +91,56 @@ test('AI search retrieves actual articles, obtains consent, and marks validated 
   await expect(search.locator('.jcr-result').first()).toContainText('回答の根拠');
   await expect(search.locator('.jcr-result').first().locator('img')).toBeVisible();
   await expect.poll(() => search.locator('.jcr-result').first().locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
-  expect(requests).toHaveLength(1);
-  assertChatRequest(requests[0], 'ja', health);
+  expect(requests).toHaveLength(2);
+  expect(formField(requests[0], 'question')).toContain('[JCONNECT_SEARCH_TERMS]');
+  expect(JSON.parse(formField(requests[0], 'sources'))).toEqual([]);
+  assertChatRequest(requests[1], 'ja', health);
   await search.locator('.jcr-result').first().getByRole('button', { name: '記事を保存する' }).click();
   await expect(search.locator('.jcr-result').first().getByRole('button', { name: '記事の保存を解除する' })).toBeVisible();
+});
+
+
+test('AI search handles one-kanji nouns and paraphrases after consent, including a zero-result lexical search', async ({ page }) => {
+  const calls = [];
+  const birds = '/germany/ja/living/germany-wild-birds-guide/';
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+  });
+  await page.route('https://script.google.com/**', async route => {
+    if (route.request().method() !== 'POST') return route.abort();
+    const form = await new Response(route.request().postDataBuffer(), {
+      headers: {'Content-Type': route.request().headers()['content-type']}
+    }).formData();
+    calls.push({question: form.get('question'), sources: JSON.parse(form.get('sources'))});
+    const result = form.get('question').includes('[JCONNECT_SEARCH_TERMS]')
+      ? {answer: JSON.stringify(['野鳥', '鳥類', 'バードウォッチング']), sources: []}
+      : {answer: 'ドイツで出会う野鳥のガイドを参考にしてください。', sources: [{url: birds}]};
+    await route.fulfill({json: {ok: true, result}, headers: {'Access-Control-Allow-Origin': '*'}});
+  });
+  await page.goto(home);
+  const search = page.locator('[data-jc-ai-search]');
+  const input = search.getByRole('textbox');
+  const submit = search.locator('button[type=submit]');
+  // Before consent, no query goes to the AI. A genuine zero-result query must still offer consent.
+  await input.fill('街で羽ばたく生き物');
+  await submit.click();
+  await expect(search.getByRole('button', {name: '同意してAIを使う'})).toBeVisible();
+  expect(calls).toHaveLength(0);
+  await search.getByRole('button', {name: '同意してAIを使う'}).click();
+  await expect(search.locator('.jcr-answer-text')).toContainText('野鳥');
+  await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href', birds);
+  expect(calls).toHaveLength(2);
+  expect(calls[0].question).toContain('[JCONNECT_SEARCH_TERMS]');
+  expect(calls[0].sources).toEqual([]);
+  expect(calls[1].sources[0].url).toBe(birds);
+  expect(calls[1].sources[0].text.length).toBeGreaterThan(100);
+  for (const query of ['ドイツの鳥', '鳥', 'ドイツの野鳥']) {
+    await input.fill(query);
+    await submit.click();
+    await expect(search.locator('.jcr-answer-text')).toContainText('野鳥');
+    await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href', birds);
+  }
+  expect(calls).toHaveLength(8);
 });
 
 test('header bookmark menu and My J-Connect find saved articles by category or keyword', async ({ page }) => {

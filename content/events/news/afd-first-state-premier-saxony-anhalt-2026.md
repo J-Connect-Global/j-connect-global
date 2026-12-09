@@ -45,10 +45,10 @@ updated_at: "2026-12-09"
 last_verified: "2026-12-09"
 canonical_url: "/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/"
 official_url: "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
-image: "/assets/img/living/einbuergerung-germany-japanese.webp"
-image_alt: "ドイツ国旗のある街の広場で書類を持つ人"
-image_caption: "AI生成の編集イメージ。今回の州首相選出、州議会、実在の政治家を撮影したものではありません。"
-image_credit: "J-Connect"
+image: "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp"
+image_alt: "ツァイツの選挙集会で演説するウルリヒ・ジークムント氏"
+image_caption: "2026年8月25日、ツァイツの選挙集会で演説するウルリヒ・ジークムント氏。州首相選出当日の写真ではありません（資料写真）。"
+image_credit: "Dirk Bindmann / CC BY-SA 4.0 / Wikimedia Commons"
 ---
 
 # ドイツ初のAfD州首相誕生｜外国人居住者への影響は？

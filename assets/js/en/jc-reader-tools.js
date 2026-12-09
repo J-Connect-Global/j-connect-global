@@ -225,7 +225,12 @@
   }
   function queryTopics(question, preciseGroups = []) {
     const query = normalizeTopic(question);
-    const matched = preciseGroups.filter(group => group.some(alias => alias === query || (alias.length >= 2 && topicHas(query, alias))));
+    const hits = preciseGroups.flatMap((group, index) => group.filter(alias => alias === query || (alias.length >= 2 && topicHas(query, alias))).map(alias => ({alias,index})));
+    // A longer matching term takes precedence over an embedded shorter
+    // term (e.g. parental allowance vs. parental leave). Separate topics
+    // in the same question can still both match.
+    const distinct = hits.filter(hit => !hits.some(other => other.index !== hit.index && other.alias.length > hit.alias.length && topicHas(other.alias, hit.alias) && query.split(other.alias).join(' ').indexOf(hit.alias) === -1));
+    const matched = preciseGroups.filter((group,index) => distinct.some(hit => hit.index === index));
     return { terms: [...new Set([query,...matched.flat()])].filter(Boolean), precise: matched.length > 0 };
   }
   function directArticleMatches(question, items, preciseGroups = [], lexical = items) {
@@ -239,7 +244,7 @@
     const titles = pool.filter(item => matches(item.title) || matches(item.jaTitle));
     const tags = pool.filter(item => (item.tags || []).some(exactTag));
     const primary = mergeArticles(titles, tags);
-    const headings = terms[0].length >= 2 || precise
+    const headings = terms[0].length >= 3 || precise
       ? pool.filter(item => (item.headings || []).some(matches) || matches(item.jaHeadings))
       : [];
     // An ambiguous/common term is not proof of relevance. Keep the existing

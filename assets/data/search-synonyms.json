@@ -239,6 +239,7 @@
   ["育休","育児休業","elternzeit","parental leave"],
   ["育児給付","育児手当","育休手当","elterngeld","elterngeldplus","parental allowance"],
   ["児童手当","子ども手当","子供手当","kindergeld","child benefit"],
-  ["出生届","出生登録","出生証明書","geburtsurkunde","birth registration","birth certificate"]
+  ["出生届","出生登録","birth registration","geburtsanzeige"],
+  ["出生証明書","geburtsurkunde","birth certificate"]
  ]
 }

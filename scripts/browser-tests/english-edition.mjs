@@ -511,7 +511,7 @@ function catalogueRows(sources) {
   expect(sources.length).toBeGreaterThan(0);
   expect(sources.length).toBeLessThanOrEqual(4);
   const rows = sources.flatMap(source => {
-    expect(source.url).toBe('');
+    expect(new URL(source.url, 'https://j-connect-global.com').pathname).toMatch(/^\/germany\/(ja|en)\/$/);
     expect(source.text.length).toBeLessThanOrEqual(6700);
     return source.text.split('\n');
   });

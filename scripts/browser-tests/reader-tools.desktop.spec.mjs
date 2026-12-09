@@ -42,7 +42,7 @@ function catalogueRows(sources) {
   expect(sources.length).toBeGreaterThan(0);
   expect(sources.length).toBeLessThanOrEqual(4);
   const rows = sources.flatMap(source => {
-    expect(source.url).toBe('');
+    expect(new URL(source.url, 'https://j-connect-global.com').pathname).toMatch(/^\/germany\/(ja|en)\/$/);
     expect(source.text.length).toBeLessThanOrEqual(6700);
     return source.text.split('\n');
   });
@@ -300,6 +300,59 @@ test('AI catalogue selection keeps relevant articles independent of citations an
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '関連記事は確認できませんでした' : 'No relevant supporting articles were confirmed');
       await expect(search.locator('.jcr-result')).toHaveCount(0);
     } finally { await page.unroute('https://script.google.com/**', handler); }
+  }
+});
+
+
+test('AI catalogue failure never discards multiple real birth articles', async ({page}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent','denied');
+    localStorage.setItem('jcChatWidgetConsent','yes');
+  });
+  const expected = ['pregnancy-birth-germany','birth-day-germany','birth-procedures-germany'];
+  for (const locale of ['ja','en']) {
+    let calls = [];
+    let mode = 'prose';
+    const handler = async route => {
+      if (route.request().method() !== 'POST') return route.abort();
+      const form = await new Response(route.request().postDataBuffer(), {
+        headers:{'Content-Type':route.request().headers()['content-type']}
+      }).formData();
+      const sources = JSON.parse(form.get('sources'));
+      const question = form.get('question');
+      calls.push({question,sources});
+      if (question.includes('[JCONNECT_ARTICLE_SELECTION]')) {
+        catalogueRows(sources);
+        if (mode === 'code') {
+          const id = catalogueId(sources,/ドイツで妊娠・出産する日本人へ|Pregnancy and childbirth in Germany/i);
+          return route.fulfill({json:{ok:true,result:{answer:'おすすめ記事：JC'+String(id).padStart(4,'0'),sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+        }
+        if (mode === 'empty') return route.fulfill({json:{ok:true,result:{answer:'[]',sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+        if (mode === 'error') return route.fulfill({json:{ok:false,error:'Catalogue request failed'},headers:{'Access-Control-Allow-Origin':'*'}});
+        return route.fulfill({json:{ok:true,result:{answer:'Here is some general guidance without article identifiers.',sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+      }
+      return route.fulfill({json:{ok:true,result:{answer:'Test birth answer',sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+    };
+    await page.route('https://script.google.com/**',handler);
+    try {
+      await page.goto('/germany/'+locale+'/');
+      const search = page.locator('[data-jc-ai-search]');
+      for (mode of ['prose','empty','error','code']) {
+        await search.getByRole('textbox').fill('出産');
+        await search.locator('button[type=submit]').click();
+        await expect(search.locator('.jcr-answer-text')).toHaveText('Test birth answer');
+        const answerCall = calls.at(-1);
+        expect(answerCall.question).not.toContain('[JCONNECT_ARTICLE_SELECTION]');
+        expect(answerCall.sources.length).toBeGreaterThanOrEqual(3);
+        expect(answerCall.sources.every(source=>source.text.length>100)).toBe(true);
+        const cards = await search.locator('.jcr-result-title').evaluateAll(nodes=>nodes.map(node=>node.getAttribute('href')));
+        for (const slug of expected) expect(cards.some(path=>path.endsWith('/'+slug+'/')),slug).toBe(true);
+        expect(cards.some(path=>path.includes('christmas'))).toBe(false);
+        await expect(search.locator('.jcr-cited')).toHaveCount(0);
+        if(mode !== 'code') await expect(search.locator('.jcr-ai-answer')).toContainText(locale==='ja'?'AIによる記事選択を利用できなかった':'AI article selection was unavailable');
+      }
+      expect(calls).toHaveLength(8);
+    } finally { await page.unroute('https://script.google.com/**',handler); }
   }
 });
 

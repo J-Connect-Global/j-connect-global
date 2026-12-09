@@ -2800,6 +2800,31 @@
         "/assets/images/events/munich-schwabing-20261206-768w.webp",
         "/assets/images/events/munich-schwabing-20261206-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_tit_in_the_snow.jpg",
+      "author": "Evas-naturfotografie",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載。2014年1月27日撮影。",
+      "files": [
+        "/assets/img/events/germany-winter-bird-count-2027.webp",
+        "/assets/img/events/germany-winter-bird-count-2027-480w.webp",
+        "/assets/img/events/germany-winter-bird-count-2027-768w.webp",
+        "/assets/img/events/germany-winter-bird-count-2027-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rotkehlchen_im_Landschaftsschutzgebiet_%22Unterer_Neckar%2C_Zwischen_Heidelberg_und_Ladenburg%22_05.jpg",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。2021年2月10日撮影。",
+      "files": [
+        "/assets/images/events/germany-winter-bird-count-2027-robin.webp"
+      ]
     }
   ]
 }

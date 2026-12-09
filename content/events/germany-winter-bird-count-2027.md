@@ -30,11 +30,18 @@ official_sources:
   - title: "NAJU：子ども・学校向け観察資料（2026年12月9日確認）"
     url: "https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/"
 source_type: "manual"
+image: "/assets/img/events/germany-winter-bird-count-2027.webp"
+image_alt: "雪の枝にとまるシジュウカラ（2014年、ベルリン）"
+image_caption: "2014年1月27日、ベルリン植物園で撮影。2027年の調査記録ではありません。"
+image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 ---
 
 # ドイツの冬の野鳥観察2027｜1月8〜10日、親子で参加する全国一斉調査「Stunde der Wintervögel」
 
 冬の公園で小鳥を見かけたら、何羽いるかを記録してみませんか。ドイツ自然保護連盟（NABU）とバイエルン州の自然保護団体LBVは、毎年1月に全国の冬鳥を数える市民参加型の調査を行っています。2027年は1月8日（金）〜10日（日）。旅行や特別な観察会に参加しなくても、普段の暮らしの近くで自然と関わることができます。
+
+
+表紙写真：[Evas-naturfotografie / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Great_tit_in_the_snow.jpg)、2014年1月27日、ベルリン植物園。[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。トリミング・縮小・WebP/JPEG変換、派生画像も同ライセンス。2027年の調査記録ではありません。
 
 ## まず結論：いつ、どこで、何をする？
 
@@ -94,7 +101,9 @@ source_type: "manual"
 
 写真や鳴き声で確認したい場合は、主催者の識別資料と[野鳥ガイド](/germany/ja/living/germany-wild-birds-guide/)を活用してください。見た目だけで判別が難しければ無理に種類を決めないようにしましょう。
 
-![公園の小鳥と水辺の鳥を描いた写真調の参考イメージ](/assets/images/living/nrw-common-birds-editorial-v1.webp "J-Connect編集部・AI生成の編集イメージ。実際の観察記録や2027年の調査結果ではありません。")
+![雪の中で翼を広げるヨーロッパコマドリ](/assets/images/events/germany-winter-bird-count-2027-robin.webp "2021年2月10日、ハイデルベルクとラーデンブルクの間で撮影。")
+
+写真：[Stephan Sprinz / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rotkehlchen_im_Landschaftsschutzgebiet_%22Unterer_Neckar%2C_Zwischen_Heidelberg_und_Ladenburg%22_05.jpg)、2021年2月10日、ドイツのウンタラー・ネッカー自然保護地域。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。縮小・WebP変換。2027年の調査記録ではありません。
 
 ## 落とし穴：観察を楽しみながらデータを守る
 
@@ -126,4 +135,4 @@ source_type: "manual"
 - [NABU：参加方法・数え方（2026年12月9日確認）](https://www.nabu.de/so-funktioniert-die-teilnahme-0)
 - [NAJU：子ども・学校向け観察資料（2026年12月9日確認）](https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/)
 
-<!-- Editorial gate: unique cover and body photograph acquisition/provenance, English catalog, build/validate and independent approval required. Do not publish this draft. -->
+<!-- Editorial gate: live primary-source recheck, English catalog, build/validate and independent approval required. Do not publish this draft. -->

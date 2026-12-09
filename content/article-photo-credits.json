@@ -2800,6 +2800,20 @@
         "/assets/images/events/munich-schwabing-20261206-768w.webp",
         "/assets/images/events/munich-schwabing-20261206-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zeitz_AfD_Ulrich_Siegmund.jpg",
+      "author": "Dirk Bindmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "人物周辺のトリミング・縮小・WebP/JPEG変換。同ライセンスで掲載",
+      "files": [
+        "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp",
+        "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-768w.webp",
+        "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-480w.webp",
+        "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-og.jpg"
+      ]
     }
   ]
 }

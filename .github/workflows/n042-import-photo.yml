@@ -58,9 +58,21 @@ jobs:
           PY
       - name: Rebuild and validate
         run: |
+          git add assets/img/events/afd-first-state-premier-saxony-anhalt-2026*.webp assets/img/events/afd-first-state-premier-saxony-anhalt-2026-og.jpg
           npm ci
           npm run build || { node scripts/build-english.mjs --missing; exit 1; }
           npm run validate
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          slug='afd-first-state-premier-saxony-anhalt-2026'
+          for lang in ('ja','en'):
+              html=Path(f'germany/{lang}/events/news/{slug}/index.html').read_text()
+              hero=re.search(r'<figure[^>]*class="[^"]*article-hero-(?:media|figure)[^"]*"[^>]*>.*?</figure>',html,re.S).group()
+              assert f'/assets/img/events/{slug}.webp' in hero,hero[:600]
+              assert 'Dirk Bindmann' in hero and 'Zeitz_AfD_Ulrich_Siegmund.jpg' in hero and 'creativecommons.org/licenses/by-sa/4.0/' in hero,hero[-1000:]
+              assert f'/assets/img/events/{slug}-og.jpg' in html
+          PY
       - name: Commit only on editorial branch
         run: |
           set -euo pipefail

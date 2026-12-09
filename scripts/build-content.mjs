@@ -2606,9 +2606,10 @@ ${media ? indent(media, 2) : ''}
 
 function renderManualNewsHubCard(item) {
   const newsFilters = manualNewsFilterValues(item);
+  // The rendered summary is already included by matchesHubText via card.textContent.
+  // Keep title, tags, and filter aliases without duplicating the full visible summary.
   const searchText = [
     item.title,
-    item.summary,
     item.category,
     item.area,
     item.city,

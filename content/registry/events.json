@@ -9536,5 +9536,75 @@
       "last_reviewed_at": "2026-12-08",
       "next_review_due": "2027-03-01"
     }
+  },
+  {
+    "id": "E044",
+    "slug": "germany-winter-bird-count-2027",
+    "title": "ドイツの冬の野鳥観察2027｜1月8〜10日、親子で参加する全国一斉調査「Stunde der Wintervögel」",
+    "summary": "2027年1月8〜10日のドイツ全国野鳥調査。庭・ベランダ・公園で1時間、鳥の種類ごとの同時最大数を記録する方法を、初心者や親子向けに解説します。",
+    "content_type": "event",
+    "category": "季節行事",
+    "city": "ドイツ全土",
+    "location": "庭・ベランダ・公園など",
+    "event_date": "2027年1月8〜10日",
+    "tags": [
+      "野鳥",
+      "冬",
+      "自然観察",
+      "市民科学",
+      "NABU",
+      "子連れ",
+      "2027年"
+    ],
+    "status": "draft",
+    "published": false,
+    "published_at": "",
+    "updated_at": "2026-12-09",
+    "last_verified": "2026-12-09",
+    "next_review": "2027-01-05",
+    "canonical_url": "/germany/ja/events/germany-winter-bird-count-2027/",
+    "official_url": "https://www.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel",
+    "related_articles": [
+      "germany-wild-birds-guide",
+      "nrw-nature-relax-guide",
+      "germany-events-2027"
+    ],
+    "official_sources": [
+      {
+        "title": "NABU：全国の開催日・概要（2026年12月9日確認）",
+        "url": "https://www.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel"
+      },
+      {
+        "title": "NABU NRW：2027年の冬の野鳥調査（2026年12月9日確認）",
+        "url": "https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027"
+      },
+      {
+        "title": "LBV：2027年の調査方法（2026年12月9日確認）",
+        "url": "https://www.lbv.de/mitmachen/stunde-der-wintervoegel/"
+      },
+      {
+        "title": "NABU：参加方法・数え方（2026年12月9日確認）",
+        "url": "https://www.nabu.de/so-funktioniert-die-teilnahme-0"
+      },
+      {
+        "title": "NAJU：子ども・学校向け観察資料（2026年12月9日確認）",
+        "url": "https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/"
+      }
+    ],
+    "source_type": "manual",
+    "url": "/germany/ja/events/germany-winter-bird-count-2027/",
+    "markdown_path": "/content/events/germany-winter-bird-count-2027.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "",
+      "last_reviewed_at": "",
+      "next_review_due": "2027-01-05"
+    }
   }
 ]

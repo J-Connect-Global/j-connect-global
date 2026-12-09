@@ -1,0 +1,35 @@
+name: E044 media acquisition (temporary)
+on:
+  push:
+    branches: [content/winter-bird-count-20261209]
+    paths: [.github/workflows/temp-e044-media.yml]
+permissions:
+  contents: read
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Fetch and encode public licensed photos
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 1 --max-time 40 -A 'J-Connect Global editorial (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/7/72/Great_tit_in_the_snow.jpg' -o /tmp/bird-cover.jpg
+          curl --fail --location --retry 1 --max-time 40 -A 'J-Connect Global editorial (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/a/ac/Rotkehlchen_im_Landschaftsschutzgebiet_%22Unterer_Neckar%2C_Zwischen_Heidelberg_und_Ladenburg%22_05.jpg' -o /tmp/bird-body.jpg
+          python3 -m pip install --quiet Pillow
+          python3 - <<'PY'
+          from PIL import Image,ImageOps
+          import base64,io,hashlib
+          src=ImageOps.exif_transpose(Image.open('/tmp/bird-cover.jpg')).convert('RGB')
+          body=ImageOps.exif_transpose(Image.open('/tmp/bird-body.jpg')).convert('RGB')
+          assert hashlib.sha1(open('/tmp/bird-cover.jpg','rb').read()).hexdigest()=='45dffa2a656da670aaf3b95dc712af04c45d5f94'
+          assert src.size==(4000,3000) and body.size==(3717,2478)
+          for name,im,size,fmt,q in [('cover',src,(1200,675),'WEBP',76),('cover480',src,(480,270),'WEBP',76),('cover768',src,(768,432),'WEBP',76),('og',src,(1200,630),'JPEG',78),('body',body,(1000,667),'WEBP',78)]:
+              out=io.BytesIO()
+              (ImageOps.contain(im,size) if name=='body' else ImageOps.fit(im,size)).save(out,format=fmt,quality=q)
+              raw=out.getvalue()
+              assert len(raw)<220000
+              print('MEDIA_META '+name+' '+str(len(raw))+' '+hashlib.sha256(raw).hexdigest())
+              enc=base64.b64encode(raw).decode('ascii')
+              for i in range(0,len(enc),4000):
+                  print('MEDIA_CHUNK '+name+' '+str(i//4000)+' '+enc[i:i+4000])
+          PY

@@ -50,7 +50,8 @@ jobs:
           data['images'].append(entry)
           ledger.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
           translations={alt:'Ulrich Siegmund speaking at an election campaign rally in Zeitz',caption:'Ulrich Siegmund speaking at a campaign rally in Zeitz on 25 August 2026. Archival photograph, not taken on the day he was elected state premier.',credit:credit,'人物周辺のトリミング・縮小・WebP/JPEG変換。同ライセンスで掲載':'Cropped around the speaker, resized and converted to WebP/JPEG. Distributed under the same licence.'}
-          for path in [Path('content/english/events/news')/(slug+'.json'),Path('content/english/index.json')]:
+          translations.update({'出典：':'Source:','／ 作者：Dirk Bindmann ／ 利用条件：':' / Photographer: Dirk Bindmann / Licence:','／ 加工：人物周辺のトリミング・縮小・WebP/JPEG変換。同ライセンスで掲載':' / Edits: cropped around the speaker, resized and converted to WebP/JPEG; distributed under the same CC BY-SA 4.0 licence.'})
+          for path in [Path('content/english/events/news')/(slug+'.json'),Path('content/english/index.json'),Path('content/english/events.json')]:
               en=json.loads(path.read_text())
               en.update(translations)
               path.write_text(json.dumps(en,ensure_ascii=False,indent=2)+'\n')
@@ -58,7 +59,7 @@ jobs:
       - name: Rebuild and validate
         run: |
           npm ci
-          npm run build
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
           npm run validate
       - name: Commit only on editorial branch
         run: |

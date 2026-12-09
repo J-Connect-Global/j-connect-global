@@ -8,9 +8,9 @@ city: "ノイス"
 location: "ミュンスター広場、アム・コンヴェント、フライトホーフ、ノイス北部、競馬場公園"
 event_date: "2026-11-14〜2027-01-06"
 published_at: "2026-11-23"
-updated_at: "2026-12-07"
+updated_at: "2026-12-09"
 last_verified: "2026-12-07"
-next_review: "2026-12-09"
+next_review: "2026-12-18"
 summary: "2026年12月更新。ノイスのクリスマスマーケット5会場を番号地図・写真とAIイラストで詳しく紹介。①②の中心街、終了済み③④、週末限定⑤の営業時間、料理、家族向け体験、モデルコース、写真撮影年を整理。"
 tags: ["ノイス", "クリスマスマーケット", "2026年12月", "アドベント", "NRW"]
 status: "published"
@@ -35,12 +35,15 @@ official_sources:
   - title: "ノイス・マーケティング：イベントカレンダー"
     url: "https://www.neuss-marketing.de/veranstaltungskalender/"
   - title: "ライン・ノイス郡：郡内のクリスマスマーケット"
-    url: "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/"
+    url: "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/"  - title: "RegioBahn：S28運行情報（12月9日確認）"
+    url: "https://regio-bahn.de/aktuelles/"
+  - title: "VRR：鉄道工事情報（12月9日確認）"
+    url: "https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/"
 review:
   status: "reviewed"
   reviewed_by: "J-Connect編集部（2026-12-07、ノイス市12月4日更新・ZIN主催者情報・終了済み会場を再照合）"
   last_reviewed_at: "2026-12-07"
-  next_review_due: "2026-12-09"
+  next_review_due: "2026-12-18"
 disclaimer_type: "event"
 ---
 
@@ -160,6 +163,12 @@ Neuss Hbfを起点に①②の中心街へ移動し、④Neusser Weyheと⑤Am R
 
 小さな子には②の回転木馬と⑤の子ども向けアイスストック・読み聞かせが候補です。③の子ども向けイベントは11月29日に終了し、④の降誕劇は12月6日のみ。ベビーカーでの動線やトイレは各主催者の情報だけでは全会場分を確認できないため、必須設備がある場合は事前確認をおすすめします。
 
+12月19・20日は、S28のデュッセルドルフ中央駅〜ヴッパータール中央駅間で一部運休・代行バスが予定され、S8も18日20:40〜20日23:50にヴッパータール＝フォーヴィンケル〜ノイス中央駅間で迂回・通過駅が発生する予定です。ベビーカーや車いすを利用する方は、乗り換え地点の段差の有無も含め、往復とも利用できる経路を出発前に確認してください。
+
+12月13・20日（日）は、Wetthalleで午前から昼ごろに子ども向けのクリスマスのお話。20日は15:00から、みんなでクリスマスソングを歌う催しも予定されています。19・20日の工事を避けたい方は13日の日中が候補です。最新の往復経路をVRRやDB Navigatorで確認してください。
+
+交通工事・子ども向け催しの追加確認：2026年12月9日。
+
 ## よくある質問（FAQ）
 
 ### ノイスで12月7日以降に開いている市場は？
@@ -201,6 +210,10 @@ Neuss Hbfを起点に①②の中心街へ移動し、④Neusser Weyheと⑤Am R
 - [ライン・ノイス郡：郡内のクリスマスマーケット](https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/)（入場と催し）
 
 - [ノイス市：クィリヌス教会の歴史](https://www.neuss.de/erleben/geschichte/neuss-historisch/quirinus-muenster)
+
+- [RegioBahn：S28運行情報（12月9日確認）](https://regio-bahn.de/aktuelles/)
+
+- [VRR：鉄道工事情報（12月9日確認）](https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/)
 
 - [デュッセルドルフのクリスマスマーケットガイド](/germany/ja/events/christmas-markets-duesseldorf/)
 

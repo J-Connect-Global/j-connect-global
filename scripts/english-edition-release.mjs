@@ -56,7 +56,10 @@ export function publishEnglishEdition({ siteDir, catalogDir, enabled }) {
     const relative = path.relative(jaDir, source).split(path.sep).join('/');
     const key = relative === 'index.html' ? 'index' : relative.slice(0, -'/index.html'.length);
     const target = path.join(siteDir, englishRoot, relative);
-    if (!fs.existsSync(path.join(catalogDir, `${key}.json`)) || !fs.existsSync(target)) {
+    // Generated public records deliberately use the poster's original text and
+    // therefore do not need a per-record translation catalogue.
+    const originalRecord = /<html\b[^>]*\bdata-generated-public-detail="(?:community|jobs)"/.test(fs.readFileSync(source, 'utf8'));
+    if ((!originalRecord && !fs.existsSync(path.join(catalogDir, `${key}.json`))) || !fs.existsSync(target)) {
       missing.push(japaneseRoot + relative.replace(/index\.html$/, ''));
       continue;
     }

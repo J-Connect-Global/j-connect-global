@@ -232,5 +232,14 @@
    "abmeldung"
   ],
   ["野鳥","鳥","小鳥","小鳥さん","鳥さん","鳥類","野鳥観察","バードウォッチング","bird","birds","wild bird","wild birds","small bird","small birds","birdwatching","vogel","vögel","wildvogel","wildvögel","vogelbeobachtung"]
+ ],
+ "preciseGroups": [
+  ["産休","産前休業","産後休業","産前産後休業","産前産後保護","産前産後の保護","産前産後の休業","mutterschutz","maternity leave","maternity protection"],
+  ["出産手当","出産手当金","mutterschaftsgeld","maternity benefit","maternity allowance"],
+  ["育休","育児休業","elternzeit","parental leave"],
+  ["育児給付","育児手当","育休手当","elterngeld","elterngeldplus","parental allowance"],
+  ["児童手当","子ども手当","子供手当","kindergeld","child benefit"],
+  ["出生届","出生登録","birth registration","geburtsanzeige"],
+  ["出生証明書","geburtsurkunde","birth certificate"]
  ]
 }

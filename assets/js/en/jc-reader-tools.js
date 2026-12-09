@@ -88,7 +88,7 @@
   function getAI() {
     if (window.JCAI) return Promise.resolve(window.JCAI);
     if (!aiPromise) aiPromise = (window.JCONNECT_DATA_SOURCES ? Promise.resolve() : loadScript('/assets/js/data-sources.js'))
-      .then(() => window.JCAI ? null : loadScript("/assets/js/en/jc-ai-tools.js?v=20261208-ai-catalog-recovery"))
+      .then(() => window.JCAI ? null : loadScript("/assets/js/en/jc-ai-tools.js?v=20261209-topic-recall"))
       .then(() => window.JCAI).catch(error => { aiPromise = null; throw error; });
     return aiPromise;
   }
@@ -209,25 +209,82 @@
     return [...result.values()];
   }
 
-  // Direct title/tag hits are independently useful and must never disappear
-  // merely because the model's catalogue response is malformed or empty.
-  function directArticleMatches(question, items) {
-    const normalize = value => String(value || '').normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
-    const query = normalize(question);
-    if (!query) return [];
-    const latin = /^[\p{Script=Latin}\p{N}\s'-]+$/u.test(query);
-    function contains(value) {
-      const text = normalize(value);
-      if (!latin) return text.includes(query);
-      const wordChar = char => Boolean(char && /[\p{L}\p{N}]/u.test(char));
-      for (let start=text.indexOf(query);start!==-1;start=text.indexOf(query,start+1)) {
-        if (!wordChar(text[start-1]) && !wordChar(text[start+query.length])) return true;
-      }
-      return false;
+  // Match a precise topic in titles, tags or actual article headings, not
+  // broad synonym groups that conflate adjacent legal or practical concepts.
+  const normalizeTopic = value => String(value || '').normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
+  const latinTopic = value => /^[\p{Script=Latin}\p{N}\s'-]+$/u.test(value);
+  function topicHas(value, term) {
+    const text = normalizeTopic(value);
+    if (!term) return false;
+    if (!latinTopic(term)) return text.includes(term);
+    const wordChar = char => Boolean(char && /[\p{L}\p{N}]/u.test(char));
+    for (let start=text.indexOf(term);start!==-1;start=text.indexOf(term,start+1)) {
+      if (!wordChar(text[start-1]) && !wordChar(text[start+term.length])) return true;
     }
-    const titles = items.filter(item => contains(item.title) || contains(item.jaTitle));
-    const tags = items.filter(item => (item.tags || []).some(tag => normalize(tag) === query));
-    return mergeArticles(titles, tags);
+    return false;
+  }
+  function queryTopics(question, preciseGroups = []) {
+    const query = normalizeTopic(question);
+    const hits = preciseGroups.flatMap((group, index) => group.filter(alias => alias === query || (alias.length >= 2 && topicHas(query, alias))).map(alias => ({alias,index})));
+    // A longer matching term takes precedence over an embedded shorter
+    // term (e.g. parental allowance vs. parental leave). Separate topics
+    // in the same question can still both match.
+    const distinct = hits.filter(hit => !hits.some(other => other.index !== hit.index && other.alias.length > hit.alias.length && topicHas(other.alias, hit.alias) && query.split(other.alias).join(' ').indexOf(hit.alias) === -1));
+    const matched = preciseGroups.filter((group,index) => distinct.some(hit => hit.index === index));
+    return { terms: [...new Set([query,...matched.flat()])].filter(Boolean), precise: matched.length > 0 };
+  }
+  function directArticleMatches(question, items, preciseGroups = [], lexical = items) {
+    const {terms, precise} = queryTopics(question, preciseGroups);
+    if (!terms.length) return [];
+    // Single characters and ubiquitous broad terms should not generate
+    // extra incidental heading hits across the entire catalogue.
+    const pool = precise || terms[0].length >= 2 ? mergeArticles(lexical, items) : lexical;
+    const matches = value => terms.some(term => topicHas(value, term));
+    const exactTag = tag => terms.includes(normalizeTopic(tag));
+    const titles = pool.filter(item => matches(item.title) || matches(item.jaTitle));
+    const tags = pool.filter(item => (item.tags || []).some(exactTag));
+    const primary = mergeArticles(titles, tags);
+    const headings = terms[0].length >= 3 || precise
+      ? pool.filter(item => (item.headings || []).some(matches) || matches(item.jaHeadings))
+      : [];
+    // An ambiguous/common term is not proof of relevance. Keep the existing
+    // lexical/AI ranking for broad queries instead of padding the results.
+    if (!precise && primary.length > Math.max(12, Math.ceil(items.length * 0.06))) {
+      return [];
+    }
+    return mergeArticles(primary, precise || headings.length <= 12 ? headings : []).slice(0,12);
+  }
+
+  // The useful section of a long guide can be well beyond its first 6000
+  // characters. Keep its introduction and the best non-overlapping passages,
+  // with the same bounded answer API input as before.
+  function relevantArticleExcerpt(text, terms, limit = 6000) {
+    const original = String(text || '').trim();
+    if (original.length <= limit) return original;
+    const lower = original.toLowerCase();
+    const needles = [...new Set(terms.map(term => String(term).toLowerCase()).filter(term => term.length >= 2))];
+    const candidates = [];
+    for (const needle of needles) {
+      let count = 0;
+      for (let pos=lower.indexOf(needle);pos!==-1 && count<80;pos=lower.indexOf(needle,pos+needle.length),count++) {
+        if (pos < 1200) continue;
+        if (latinTopic(needle) && (/[\p{L}\p{N}]/u.test(lower[pos-1] || '') || /[\p{L}\p{N}]/u.test(lower[pos+needle.length] || ''))) continue;
+        const start = Math.max(1200,pos-260);
+        const end = Math.min(original.length,pos+1180);
+        const part = lower.slice(start,end);
+        const score = needles.reduce((sum,term)=>sum+(topicHas(part,term)?Math.min(term.length,12):0),0);
+        candidates.push({start,end,score});
+      }
+    }
+    if (!candidates.length) return original.slice(0,limit);
+    const picked = [];
+    for (const candidate of candidates.sort((a,b)=>b.score-a.score || a.start-b.start)) {
+      if (picked.some(range=>candidate.start<range.end && range.start<candidate.end)) continue;
+      picked.push(candidate);
+      if (picked.length>=3) break;
+    }
+    const parts = [original.slice(0,1200),...picked.sort((a,b)=>a.start-b.start).map(range=>original.slice(range.start,range.end))];
+    return parts.join('\n\n[...]\n\n').slice(0,limit);
   }
 
   function answerCandidates(selected, lexical, strong, direct) {
@@ -463,8 +520,12 @@
           list.replaceChildren();
           let semanticUnavailable = false;
           let strong = null;
-          const direct = directArticleMatches(question, lexical);
+          let direct = directArticleMatches(question, lexical);
+          let topicTerms = [question];
           try {
+            const index = await api.loadIndex();
+            direct = directArticleMatches(question, index.items, index.preciseGroups, lexical);
+            topicTerms = queryTopics(question, index.preciseGroups).terms;
             // Keep the full-catalogue semantic selection, and independently preserve
             // multiple useful local candidates for the answer model to evaluate.
             try { strong = await strongLocalArticle(api, question); } catch { /* catalogue search still proceeds */ }
@@ -476,7 +537,7 @@
             found = answerCandidates(selected, lexical, strong, direct);
             if (ticket !== generation) return;
             loading.label.textContent = "The AI is preparing an answer using the articles…";
-            const sources = (await Promise.all(found.slice(0, 4).map(async item => ({ title: item.title, url: item.url, text: await api.articleText(item.url, 6000) })))).filter(source => source.text.trim());
+            const sources = (await Promise.all(found.slice(0, 4).map(async item => ({ title: item.title, url: item.url, text: relevantArticleExcerpt(await api.articleText(item.url, 120000), topicTerms) })))).filter(source => source.text.trim());
             if (ticket !== generation) return;
             const answer = await askAI(isEnglish ? `Give a concise answer in English. Use and cite only the supplied J-Connect articles that materially address the original question; ignore incidental word matches and unrelated topics. If none are relevant, return an empty sources array and clearly distinguish general guidance. Question: ${question}` : `利用者の質問に簡潔に回答してください。参考記事のうち質問の主題に直接関係し、回答の根拠となる記事だけを使ってsourcesに含めてください。偶然の単語一致や無関係な記事は除外し、該当する記事がなければsourcesは空配列とし、一般的な参考情報として区別してください。質問：${question}`, sources);
             if (ticket !== generation) return;

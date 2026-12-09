@@ -2800,6 +2800,20 @@
         "/assets/images/events/munich-schwabing-20261206-768w.webp",
         "/assets/images/events/munich-schwabing-20261206-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons — Zeitz AfD Ulrich Siegmund.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zeitz_AfD_Ulrich_Siegmund.jpg",
+      "author": "Dirk Bindmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP/JPEG変換。OG画像のみ横長トリミング。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/n042-ulrich-siegmund-zeitz-20260825.webp",
+        "/assets/img/events/n042-ulrich-siegmund-zeitz-20260825-480w.webp",
+        "/assets/img/events/n042-ulrich-siegmund-zeitz-20260825-768w.webp",
+        "/assets/img/events/n042-ulrich-siegmund-zeitz-20260825-og.jpg"
+      ]
     }
   ]
 }

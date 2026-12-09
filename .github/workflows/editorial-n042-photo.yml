@@ -1,0 +1,84 @@
+name: N042 licensed photo acquisition and generation (temporary)
+on:
+  push:
+    branches: [editorial/n042-siegmund-photo-20261209]
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/editorial/n042-siegmund-photo-20261209'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Acquire the verified Commons original
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 --max-time 120 --user-agent 'J-Connect Global editorial photo acquisition (https://j-connect-global.com/; Wikimedia Commons attribution)' 'https://upload.wikimedia.org/wikipedia/commons/3/37/Zeitz_AfD_Ulrich_Siegmund.jpg' -o "$RUNNER_TEMP/n042-original.jpg"
+          sha256sum "$RUNNER_TEMP/n042-original.jpg"
+          python - <<'PY'
+          from PIL import Image, ImageOps
+          import os, pathlib, hashlib
+          src=pathlib.Path(os.environ['RUNNER_TEMP'])/'n042-original.jpg'
+          im=Image.open(src)
+          assert im.format=='JPEG' and im.size==(3315,2210), (im.format, im.size)
+          im=ImageOps.exif_transpose(im).convert('RGB')
+          assert im.size==(3315,2210)
+          exif=Image.Exif()
+          exif[315]='Dirk Bindmann'
+          exif[33432]='CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0/'
+          exif[270]='Zeitz AfD Ulrich Siegmund.jpg, 2026-08-25; https://commons.wikimedia.org/wiki/File:Zeitz_AfD_Ulrich_Siegmund.jpg; resized and converted, OG image cropped. Same licence.'
+          stem=pathlib.Path('assets/img/events/n042-ulrich-siegmund-zeitz-20260825')
+          stem.parent.mkdir(parents=True,exist_ok=True)
+          for w,suffix in [(1200,''),(768,'-768w'),(480,'-480w')]:
+              dest=pathlib.Path(str(stem)+suffix+'.webp')
+              im.resize((w,round(im.height*w/im.width)),Image.Resampling.LANCZOS).save(dest,'WEBP',quality=84,method=6,exif=exif)
+          og=ImageOps.fit(im,(1200,630),Image.Resampling.LANCZOS,centering=(0.5,0.12))
+          og.save(str(stem)+'-og.jpg','JPEG',quality=87,optimize=True,exif=exif)
+          for dest in stem.parent.glob(stem.name+'*'):
+              with Image.open(dest) as out:
+                  assert dest.stat().st_size<1048576
+                  print(dest,out.size,dest.stat().st_size,hashlib.sha256(dest.read_bytes()).hexdigest())
+          PY
+          git add -- assets/img/events/n042-ulrich-siegmund-zeitz-20260825.webp assets/img/events/n042-ulrich-siegmund-zeitz-20260825-480w.webp assets/img/events/n042-ulrich-siegmund-zeitz-20260825-768w.webp assets/img/events/n042-ulrich-siegmund-zeitz-20260825-og.jpg
+      - run: npm ci
+      - name: Generate bilingual pages
+        run: |
+          if ! npm run build; then
+            node scripts/build-english.mjs --missing
+            exit 1
+          fi
+      - name: Validate article and site
+        run: |
+          npm run validate
+          python - <<'PY'
+          import pathlib,re
+          for lang in ('ja','en'):
+              a=pathlib.Path(f'germany/{lang}/events/news/afd-first-state-premier-saxony-anhalt-2026/index.html').read_text()
+              assert '/assets/img/events/n042-ulrich-siegmund-zeitz-20260825.webp' in a and 'assets/img/events/n042-ulrich-siegmund-zeitz-20260825-og.jpg' in a and 'Dirk Bindmann' in a
+              assert 'https://commons.wikimedia.org/wiki/File:Zeitz_AfD_Ulrich_Siegmund.jpg' in a and 'creativecommons.org/licenses/by-sa/4.0/' in a
+              assert 'AI生成の編集イメージ。今回の州首相選出、州議会、実在の政治家を撮影したものではありません。' not in a
+              h=pathlib.Path(f'germany/{lang}/index.html').read_text()
+              assert '/assets/img/events/n042-ulrich-siegmund-zeitz-20260825.webp' in h and 'Dirk Bindmann' in h
+          PY
+      - name: Commit only expected generated outputs on this branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- assets/data/search-index.json assets/data/search-index-en.json germany/ja/index.html germany/en/index.html germany/ja/events/index.html germany/en/events/index.html germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/index.html germany/en/events/news/afd-first-state-premier-saxony-anhalt-2026/index.html sitemap.xml content/registry/events.json
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Generate licensed N042 photo and bilingual site"
+          git push origin HEAD:refs/heads/editorial/n042-siegmund-photo-20261209

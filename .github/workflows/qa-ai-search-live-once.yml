@@ -1,4 +1,4 @@
-name: One-time AI search live contract smoke test
+name: One-time production AI search browser verification
 on:
   push:
     branches:
@@ -10,7 +10,7 @@ permissions:
 jobs:
   smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,67 +18,68 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Test existing public AI endpoint with synthetic queries
+      - name: Install pinned browser test dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Verify the deployed UI with real AI calls
         run: |
           node --input-type=module <<'JS'
-          import fs from 'node:fs';
           import assert from 'node:assert/strict';
-          const read = path => fs.readFileSync(path,'utf8');
-          const source = read('assets/js/data-sources.js');
-          const endpoint = source.match(/const letterExplainerEndpoint\s*=\s*"([^"]+)"/)?.[1];
-          assert(endpoint && endpoint.startsWith('https://script.google.com/macros/s/'));
-          let requests=0;
-          async function askAI(question,sources) {
-            requests++;
-            assert(requests<=3,'One-time smoke test is limited to three existing API calls');
-            const body = new FormData();
-            for(const [key,value] of Object.entries({action:'chat',locale:'ja',consent:'yes',website:'',form_started_at:String(Date.now()-5000),question,sources:JSON.stringify(sources),history:'[]'})) body.append(key,value);
-            const response = await fetch(endpoint,{method:'POST',body,signal:AbortSignal.timeout(90000)});
-            assert(response.ok,'HTTP '+response.status);
-            const result = await response.json();
-            if(!result.ok || !result.result?.answer) throw new Error('Public API error: '+String(result.error || result.code || 'empty response').slice(0,200));
-            return result.result;
-          }
-          const window={addEventListener(){}};
-          const document={documentElement:{lang:'ja'},addEventListener(){},readyState:'loading'};
-          const api=new Function('window','document','fetch',read('assets/js/jc-ai-tools.js')+';return window.JCAI;')(window,document,async p=>({ok:true,json:async()=>JSON.parse(read(p.slice(1)))}));
-          const localArticlePath=v=>typeof v==='string' && /^\/germany\/(?:ja|en)\/(?:living|events|learn-german)\/.+\/$/.test(v)?v.replace('/en/','/ja/'):'';
-          const code=read('assets/js/jc-reader-tools.js');
-          const helpers=code.slice(code.indexOf('  const CATALOG_CHARS'),code.indexOf('  function renderAnswer'));
-          const f=new Function('askAI','localArticlePath','isEnglish',helpers+';return {semanticArticles,strongLocalArticle,directArticleMatches,answerCandidates,finalArticleResults};')(askAI,localArticlePath,false);
-          let selectionFailures=0;
-          for(const q of ['出産','朝に公園でさえずっている小さな生き物は？']) {
-            let selected=[];
-            try {
-              selected=await f.semanticArticles(api,q);
-              console.log('LIVE_SELECTION',JSON.stringify({query:q,urls:selected.map(x=>x.url)}));
-            } catch(error) {
-              selectionFailures++;
-              console.log('LIVE_SELECTION_ERROR',JSON.stringify({query:q,message:String(error.message)}));
+          import { chromium } from 'playwright';
+          const origin='https://j-connect-global.com';
+          const browser=await chromium.launch({headless:true});
+          let total=0;
+          const cases=[
+            {locale:'ja',query:'出産',expected:['pregnancy-birth-germany','birth-day-germany','birth-procedures-germany'],needCitation:true},
+            {locale:'ja',query:'ドイツの小鳥さんについて詳しく知りたい',expected:['germany-wild-birds-guide'],needCitation:true},
+            {locale:'en',query:'Which small creatures sing in the park in the morning?',expected:['germany-wild-birds-guide'],needCitation:true}
+          ];
+          try {
+            for(const test of cases){
+              const context=await browser.newContext({locale:test.locale==='ja'?'ja-JP':'en-GB',reducedMotion:'no-preference'});
+              const calls=[];
+              await context.addInitScript(()=>{
+                localStorage.setItem('jconnect_cookie_consent','denied');
+                localStorage.setItem('jcChatWidgetConsent','yes');
+              });
+              // Only explicit synthetic chat requests can write to the AI endpoint.
+              // Forward every test request to the real service, never fabricate a response.
+              await context.route('https://script.google.com/**',async route=>{
+                const request=route.request();
+                if(request.method()!=='POST')return route.continue();
+                const headers=request.headers();
+                const form=await new Response(request.postDataBuffer(),{headers:{'Content-Type':headers['content-type']}}).formData();
+                if(form.get('action')!=='chat')return route.abort();
+                if(total>=6||calls.length>=2)return route.abort();
+                total++;
+                calls.push({question:String(form.get('question')),sources:JSON.parse(form.get('sources')||'[]')});
+                return route.continue();
+              });
+              try{
+                const page=await context.newPage();
+                await page.goto(origin+'/germany/'+test.locale+'/',{waitUntil:'domcontentloaded',timeout:45000});
+                const script=await page.locator('script[src*="jc-reader-tools.js"]').getAttribute('src');
+                assert(script.includes('ai-catalog-recovery'),'Latest recovery version not served');
+                const search=page.locator('[data-jc-ai-search]');
+                await search.locator('textarea').fill(test.query);
+                await search.locator('button[type=submit]').click({timeout:30000});
+                const mascot=search.locator('.jcr-search-robot');
+                await mascot.waitFor({state:'visible',timeout:15000});
+                assert.equal(await mascot.evaluate(el=>getComputedStyle(el).animationName),'jcr-robot-float');
+                await search.locator('.jcr-answer-text').waitFor({state:'visible',timeout:150000});
+                await mascot.waitFor({state:'detached',timeout:15000});
+                const cards=await search.locator('.jcr-result').evaluateAll(nodes=>nodes.map(node=>({url:node.querySelector('.jcr-result-title')?.getAttribute('href'),cited:!!node.querySelector('.jcr-cited')})));
+                console.log('PRODUCTION_SEARCH_RESULT',JSON.stringify({locale:test.locale,query:test.query,script,cards,apiCalls:calls.length,answerLength:(await search.locator('.jcr-answer-text').innerText()).length}));
+                assert.equal(calls.length,2,'Expected existing two-call contract');
+                assert(calls[0].question.includes('[JCONNECT_ARTICLE_SELECTION]'),'Missing semantic catalogue call');
+                assert(calls[0].sources.length>0&&calls[0].sources.length<=4,'Catalogue absent');
+                assert(calls[1].sources.every(source=>typeof source.text==='string'&&source.text.length>100),'Missing article content');
+                for(const slug of test.expected)assert(cards.some(card=>card.url?.endsWith('/'+slug+'/')),'Missing article '+slug);
+                assert(!cards.some(card=>card.url?.includes('christmas')),'Unrelated market result');
+                if(test.needCitation)assert(cards.some(card=>card.cited),'No article evidence cited');
+              }finally{await context.close();}
             }
-            if(q!=='出産'){
-              if(!selected.some(x=>x.url.includes('germany-wild-birds-guide')))selectionFailures++;
-              continue;
-            }
-            if(!selected.some(x=>/pregnancy-birth|birth-day|birth-procedures/.test(x.url)))selectionFailures++;
-            const lexical=await api.searchArticles(q,6);
-            const strong=await f.strongLocalArticle(api,q);
-            const direct=f.directArticleMatches(q,lexical);
-            const found=f.answerCandidates(selected,lexical,strong,direct);
-            const sources=found.map(item=>{
-              const slug=item.url.split('/').filter(Boolean).at(-1);
-              return {title:item.title,url:item.url,text:read('content/living/'+slug+'.md').slice(0,6000)};
-            });
-            assert(sources.length>=3);
-            console.log('LIVE_ANSWER_INPUT',JSON.stringify(sources.map(x=>x.url)));
-            const answer=await askAI('利用者の質問に簡潔に回答してください。参考記事のうち質問の主題に直接関係し、回答の根拠となる記事だけを使ってsourcesに含めてください。質問：'+q,sources);
-            const supplied=new Set(sources.map(s=>localArticlePath(s.url)));
-            const cited=new Set((Array.isArray(answer.sources)?answer.sources:[]).map(s=>localArticlePath(s.url)).filter(p=>p&&supplied.has(p)));
-            const {related}=f.finalArticleResults(found,direct,strong,cited);
-            console.log('LIVE_ANSWER',JSON.stringify({answerLength:answer.answer.length,cited:[...cited],related:related.map(x=>x.url)}));
-            for(const slug of ['pregnancy-birth-germany','birth-day-germany','birth-procedures-germany'])assert(related.some(x=>x.url.endsWith('/'+slug+'/')),slug);
-            if(!cited.size)selectionFailures++;
-          }
-          console.log('LIVE_CALL_COUNT',requests,'SELECTION_FAILURES',selectionFailures);
-          assert.equal(selectionFailures,0,'Live semantic selection or grounded citation requires further investigation');
+            console.log('PRODUCTION_SEARCH_PASS',JSON.stringify({cases:cases.length,apiCalls:total}));
+          }finally{await browser.close();}
           JS

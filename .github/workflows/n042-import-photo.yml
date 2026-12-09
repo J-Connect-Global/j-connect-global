@@ -1,0 +1,72 @@
+name: Import verified N042 editorial photograph (one-off)
+on:
+  push:
+    branches: [editorial/n042-siegmund-real-photo]
+    paths: ['.github/workflows/n042-import-photo.yml']
+permissions:
+  contents: write
+jobs:
+  import-photo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Fetch and prepare licensed source
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 --max-time 120 --user-agent 'J-Connect Global editorial (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/3/37/Zeitz_AfD_Ulrich_Siegmund.jpg' -o /tmp/n042-original.jpg
+          python3 -m pip install --quiet Pillow==11.3.0
+          python3 - <<'PY'
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          import json, re
+          slug='afd-first-state-premier-saxony-anhalt-2026'
+          im=ImageOps.exif_transpose(Image.open('/tmp/n042-original.jpg')).convert('RGB')
+          assert im.size==(3315,2210), im.size
+          base=Path('assets/img/events')/slug
+          base.parent.mkdir(parents=True,exist_ok=True)
+          # Crop around the speaker in the published landscape original; no generative alteration.
+          crop=im.crop((1905,50,3249,806))
+          for w,suffix in [(1200,''),(768,'-768w'),(480,'-480w')]:
+              crop.resize((w,w*9//16),Image.Resampling.LANCZOS).save(str(base)+suffix+'.webp','WEBP',quality=84,method=6)
+          ImageOps.fit(crop,(1200,630),Image.Resampling.LANCZOS,centering=(.5,.4)).save(str(base)+'-og.jpg','JPEG',quality=88,optimize=True)
+          p=Path('content/events/news')/(slug+'.md')
+          source='https://commons.wikimedia.org/wiki/File:Zeitz_AfD_Ulrich_Siegmund.jpg'
+          alt='ツァイツの選挙集会で演説するウルリヒ・ジークムント氏'
+          caption='2026年8月25日、ツァイツの選挙集会で演説するウルリヒ・ジークムント氏。州首相選出当日の写真ではありません（資料写真）。'
+          credit='Dirk Bindmann / CC BY-SA 4.0 / Wikimedia Commons'
+          old=p.read_text()
+          front, body=old.split('\n---\n',1)
+          for key,value in {'image':'/'+str(base)+'.webp','image_alt':alt,'image_caption':caption,'image_credit':credit}.items():
+              front,n=re.subn(r'^'+key+r': .*$',lambda m:key+': '+json.dumps(value,ensure_ascii=False),front,flags=re.M)
+              assert n==1,(key,n)
+          p.write_text(front+'\n---\n'+body)
+          ledger=Path('content/article-photo-credits.json')
+          data=json.loads(ledger.read_text())
+          entry={'source_name':'Wikimedia Commons','source_url':source,'author':'Dirk Bindmann','license':'CC BY-SA 4.0','license_url':'https://creativecommons.org/licenses/by-sa/4.0/','modifications':'人物周辺のトリミング・縮小・WebP/JPEG変換。同ライセンスで掲載','files':['/'+str(base)+x for x in ['.webp','-768w.webp','-480w.webp','-og.jpg']]}
+          assert not any(set(x.get('files',[])) & set(entry['files']) for x in data['images'])
+          data['images'].append(entry)
+          ledger.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          translations={alt:'Ulrich Siegmund speaking at an election campaign rally in Zeitz',caption:'Ulrich Siegmund speaking at a campaign rally in Zeitz on 25 August 2026. Archival photograph, not taken on the day he was elected state premier.',credit:credit,'人物周辺のトリミング・縮小・WebP/JPEG変換。同ライセンスで掲載':'Cropped around the speaker, resized and converted to WebP/JPEG. Distributed under the same licence.'}
+          for path in [Path('content/english/events/news')/(slug+'.json'),Path('content/english/index.json')]:
+              en=json.loads(path.read_text())
+              en.update(translations)
+              path.write_text(json.dumps(en,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - name: Rebuild and validate
+        run: |
+          npm ci
+          npm run build
+          npm run validate
+      - name: Commit only on editorial branch
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/editorial/n042-siegmund-real-photo
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --stat
+          git commit -m 'Replace N042 cover with credited CC BY-SA campaign photograph'
+          git push origin HEAD:refs/heads/editorial/n042-siegmund-real-photo

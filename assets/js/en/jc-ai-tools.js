@@ -71,9 +71,10 @@
       ]).then(function (res) {
         return {
           items: (Array.isArray(res[0]) ? res[0] : []).filter(function (i) { return /^\/germany\/(?:ja|en)\/(living|learn-german|events)\/./.test(i.url || ''); }),
-          groups: ((res[1] && res[1].groups) || []).map(function (g) { return g.map(normalize); })
+          groups: ((res[1] && res[1].groups) || []).map(function (g) { return g.map(normalize); }),
+          preciseGroups: ((res[1] && res[1].preciseGroups) || []).filter(Array.isArray).map(function (g) { return g.map(normalize).filter(Boolean); })
         };
-      }).catch(function () { indexPromise = null; return { items: [], groups: [] }; });
+      }).catch(function () { indexPromise = null; return { items: [], groups: [], preciseGroups: [] }; });
     }
     return indexPromise;
   }

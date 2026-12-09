@@ -356,6 +356,52 @@ test('AI catalogue failure never discards multiple real birth articles', async (
   }
 });
 
+
+test('AI article discovery includes exact topic headings and late passages, independently of citations', async ({page}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent','denied');
+    localStorage.setItem('jcChatWidgetConsent','yes');
+  });
+  for (const locale of ['ja','en']) {
+    const mainGuide='/germany/'+locale+'/living/pregnancy-birth-germany/';
+    const paperwork='/germany/'+locale+'/living/birth-procedures-germany/';
+    const calls=[];
+    const handler=async route=>{
+      if(route.request().method()!=='POST')return route.abort();
+      const form=await new Response(route.request().postDataBuffer(),{headers:{'Content-Type':route.request().headers()['content-type']}}).formData();
+      const question=form.get('question');
+      const sources=JSON.parse(form.get('sources'));
+      calls.push({question,sources});
+      if(question.includes('[JCONNECT_ARTICLE_SELECTION]')){
+        // The live model selected/cited just one guide in the reported regression.
+        const id=catalogueId(sources,/ドイツで妊娠・出産する日本人へ|Pregnancy and childbirth in Germany/i);
+        return route.fulfill({json:{ok:true,result:{answer:JSON.stringify([id]),sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+      }
+      return route.fulfill({json:{ok:true,result:{answer:'Maternity protection test answer',sources:[{url:mainGuide}]}},headers:{'Access-Control-Allow-Origin':'*'}});
+    };
+    await page.route('https://script.google.com/**',handler);
+    try {
+      await page.goto('/germany/'+locale+'/');
+      const search=page.locator('[data-jc-ai-search]');
+      for (const query of ['産休','Mutterschutz','maternity leave']) {
+        await search.locator('textarea').fill(query);
+        await search.locator('button[type=submit]').click();
+        await expect(search.locator('.jcr-answer-text')).toHaveText('Maternity protection test answer');
+        const cards=await search.locator('.jcr-result').evaluateAll(nodes=>nodes.map(node=>({url:node.querySelector('.jcr-result-title').getAttribute('href'),cited:!!node.querySelector('.jcr-cited')})));
+        expect(cards.some(card=>card.url===mainGuide && card.cited)).toBe(true);
+        expect(cards.some(card=>card.url===paperwork && !card.cited)).toBe(true);
+        expect(cards.some(card=>/birth-day-germany|christmas/.test(card.url))).toBe(false);
+        const answerCall=calls.at(-1);
+        const source=answerCall.sources.find(source=>new URL(source.url,canonicalOrigin).pathname===paperwork);
+        expect(source).toBeTruthy();
+        expect(source.text).toMatch(/Mutterschutz|maternity protection|産前産後保護/i);
+        expect(source.text.length).toBeLessThanOrEqual(6000);
+      }
+      expect(calls).toHaveLength(6);
+    } finally { await page.unroute('https://script.google.com/**',handler); }
+  }
+});
+
 test('header bookmark menu and My J-Connect find saved articles by category or keyword', async ({ page }) => {
   await mockEndpoint(page);
   await page.addInitScript(({ a, b }) => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([a, b])), { a: registration, b: health });

@@ -9548,5 +9548,109 @@
       "last_reviewed_at": "2026-12-08",
       "next_review_due": "2027-03-01"
     }
+  },
+  {
+    "slug": "afd-first-state-premier-saxony-anhalt-2026",
+    "id": "N042",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "ドイツ初のAfD州首相誕生｜外国人居住者への影響は？",
+    "summary": "2026年12月8日、ザクセン＝アンハルト州議会はAfDのウルリヒ・ジークムント氏を州首相に選出しました。翌9日には移民政策を優先課題とする方針が報じられています。滞在許可、永住許可、帰化、外国人局の手続き、ほかの州への影響を、決定済みの事実と今後の可能性に分けて解説します。",
+    "official_sources": [
+      {
+        "title": "ザクセン＝アンハルト州議会：州首相選出と閣僚宣誓（12月8日）",
+        "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+      },
+      {
+        "title": "基本法第73条：連邦の専属的立法権",
+        "url": "https://www.gesetze-im-internet.de/gg/art_73.html"
+      },
+      {
+        "title": "基本法第74条：競合的立法権",
+        "url": "https://www.gesetze-im-internet.de/gg/art_74.html"
+      },
+      {
+        "title": "基本法第83条：州による連邦法の執行",
+        "url": "https://www.gesetze-im-internet.de/gg/art_83.html"
+      },
+      {
+        "title": "基本法第84条：行政組織と手続き",
+        "url": "https://www.gesetze-im-internet.de/gg/art_84.html"
+      },
+      {
+        "title": "基本法第19条：司法的救済",
+        "url": "https://www.gesetze-im-internet.de/gg/art_19.html"
+      },
+      {
+        "title": "滞在法第4条：滞在資格の種類",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__4.html"
+      },
+      {
+        "title": "滞在法第51条：滞在資格の失効",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__51.html"
+      },
+      {
+        "title": "滞在法第71条：管轄",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__71.html"
+      },
+      {
+        "title": "滞在法第81条：滞在許可の申請",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+      },
+      {
+        "title": "国籍法第10条：帰化の条件",
+        "url": "https://www.gesetze-im-internet.de/stag/__10.html"
+      },
+      {
+        "title": "連邦参議院：票の配分",
+        "url": "https://bundesrat.de/EN/organisation-en/stimmenverteilung-en/stimmenverteilung-en-inhalt.html"
+      }
+    ],
+    "related_articles": [
+      "residence-permit-renewal-germany",
+      "eu-blue-card-germany",
+      "permanent-residence-germany",
+      "einbuergerung-germany-japanese"
+    ],
+    "city": "ドイツ全土",
+    "area": "ドイツ全土",
+    "location": "",
+    "event_date": "2026年12月8日 州首相選出",
+    "next_review": "2026-12-16",
+    "tags": [
+      "AfD",
+      "ドイツ政治",
+      "ザクセン＝アンハルト州",
+      "滞在許可",
+      "永住許可",
+      "帰化",
+      "ドイツ生活"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-09",
+    "updated_at": "2026-12-09",
+    "last_verified": "2026-12-09",
+    "canonical_url": "/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/",
+    "official_url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+    "image": "/assets/img/living/einbuergerung-germany-japanese.webp",
+    "image_alt": "ドイツ国旗のある街の広場で書類を持つ人",
+    "image_caption": "AI生成の編集イメージ。今回の州首相選出、州議会、実在の政治家を撮影したものではありません。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/",
+    "markdown_path": "/content/events/news/afd-first-state-premier-saxony-anhalt-2026.md",
+    "home_visible": false,
+    "home_order": 935,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial (state parliament and current federal legal sources checked 2026-12-09; political proposals attributed to reporting; no individual legal advice)",
+      "last_reviewed_at": "2026-12-09",
+      "next_review_due": "2026-12-16"
+    }
   }
 ]

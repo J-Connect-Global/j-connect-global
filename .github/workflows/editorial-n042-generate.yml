@@ -1,0 +1,43 @@
+name: Generate N042 article (temporary editorial branch only)
+on:
+  push:
+    branches: [editorial/n042-afd-saxony-anhalt-20261209]
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/editorial/n042-afd-saxony-anhalt-20261209'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Build bilingual site
+        run: |
+          if ! npm run build; then
+            node scripts/build-english.mjs --missing
+            exit 1
+          fi
+      - name: Validate generated article
+        run: |
+          npm run validate
+          test -s germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/index.html
+          test -s germany/en/events/news/afd-first-state-premier-saxony-anhalt-2026/index.html
+          grep -Fq 'afd-first-state-premier-saxony-anhalt-2026' germany/ja/index.html
+          grep -Fq 'afd-first-state-premier-saxony-anhalt-2026' germany/en/index.html
+      - name: Commit only expected generated files on the editorial branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- assets/data/search-index.json assets/data/search-index-en.json germany/ja/index.html germany/en/index.html germany/ja/events/index.html germany/en/events/index.html germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/index.html germany/en/events/news/afd-first-state-premier-saxony-anhalt-2026/index.html sitemap.xml content/registry/events.json
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Generate N042 bilingual news and homepage"
+          git push origin HEAD:refs/heads/editorial/n042-afd-saxony-anhalt-20261209

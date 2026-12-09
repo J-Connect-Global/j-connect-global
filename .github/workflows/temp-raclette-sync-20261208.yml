@@ -1,0 +1,39 @@
+name: Temporary raclette generated-file sync
+on:
+  push:
+    branches: [content/raclette-new-year-20261208]
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build and validate proposed article
+        run: |
+          npm ci
+          npm run build
+          npm run validate
+      - name: Export only public generated file changes
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, pathlib, subprocess, re
+          paths = sorted(set(subprocess.check_output(['git','diff','--name-only','-z']).decode().split('\0')+subprocess.check_output(['git','ls-files','--others','--exclude-standard','-z']).decode().split('\0'))-{''})
+          print('GENERATED_FILES '+str(paths))
+          allowed = re.compile(r'^(?:germany/(?:ja|en)/(?:living/(?:index\.html|germany-new-year-raclette-guide/index\.html)|index\.html)|(?:assets/data/)?(?:search-index(?:-en)?|search-index-en|site-search-index)(?:\.json|\.js)|sitemap\.xml|content/registry/living\.json)$')
+          for path in paths:
+              if not allowed.fullmatch(path):
+                  raise RuntimeError('Unexpected generated change; inspect before syncing: '+path)
+          for path in paths:
+              raw=pathlib.Path(path).read_bytes()
+              print('GEN_META '+path+' '+str(len(raw))+' '+hashlib.sha256(raw).hexdigest())
+              data=base64.b64encode(raw).decode('ascii')
+              for i in range(0,len(data),4000):
+                  print('GEN_CHUNK '+path+' '+str(i//4000)+' '+data[i:i+4000])
+          PY

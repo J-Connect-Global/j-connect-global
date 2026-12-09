@@ -548,9 +548,9 @@
     const homeHref = englishEdition ? "/germany/en/" : "/germany/ja/";
     const reportFormHref = englishEdition ? "/germany/en/community/report/" : "/germany/ja/community/report/";
     const postFormHref = editionLinks.postFormUrl();
-    const titleFor = post => englishEdition ? editionLinks.displayPostField(post, "title", t(post._title)) : post._title;
-    const bodyFor = post => englishEdition ? editionLinks.displayPostField(post, "body", post._body) : post._body;
-    const priceFor = post => post._free ? t("無料") : englishEdition ? editionLinks.displayPostField(post, "price", post._price) : post._price;
+    const titleFor = post => post._title;
+    const bodyFor = post => post._body;
+    const priceFor = post => post._price;
     const placeFor = value => englishEdition
       ? String(value || "").split(" / ").filter(part => part && part !== "-").map(t).join(" / ")
       : String(value || "");
@@ -1546,7 +1546,7 @@
       const shareHref = detailUrl(post);
       const manageHref = `./manage/?post=${encodeURIComponent(post._id)}`;
       const statusLabel = post._isClosed ? "募集終了" : "募集中";
-      const priceText = post._free ? "無料" : post._price;
+      const priceText = priceFor(post);
       const updatedText = post._updatedDate ? formatDate(post._updatedDate) : "";
       const hasImages = images.length > 0;
       const marker = escapeHtml(CATEGORY_ICONS[post._subcategory] || CATEGORY_ICONS[post._postType] || CATEGORY_ICONS["その他"]);

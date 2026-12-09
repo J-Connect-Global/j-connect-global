@@ -10,7 +10,7 @@ permissions:
 jobs:
   smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,11 +31,22 @@ jobs:
           const browser=await chromium.launch({headless:true});
           let total=0;
           const cases=[
-            {locale:'ja',query:'出産',expected:['pregnancy-birth-germany','birth-day-germany','birth-procedures-germany'],needCitation:true},
-            {locale:'ja',query:'ドイツの小鳥さんについて詳しく知りたい',expected:['germany-wild-birds-guide'],needCitation:true},
-            {locale:'en',query:'Which small creatures sing in the park in the morning?',expected:['germany-wild-birds-guide'],needCitation:true}
+            {locale:'ja',query:'産休',expected:['pregnancy-birth-germany','birth-procedures-germany'],needCitation:true,maternity:true},
+            {locale:'en',query:'maternity leave',expected:['pregnancy-birth-germany','birth-procedures-germany'],needCitation:true,maternity:true},
+            {locale:'ja',query:'ドイツの小鳥さんについて詳しく知りたい',expected:['germany-wild-birds-guide'],needCitation:true}
           ];
           try {
+            // Gate the six real AI calls on the actual deployed reader version.
+            // Bounded check only; do not generate answers against an older build.
+            let ready=false;
+            for(let attempt=0;attempt<24;attempt++){
+              try{
+                const html=await (await fetch(origin+'/germany/ja/?qa=topic-recall-'+attempt,{cache:'no-store',signal:AbortSignal.timeout(10000)})).text();
+                if(html.includes('jc-reader-tools.js?v=20261209-topic-recall')){ready=true;break;}
+              }catch{}
+              await new Promise(resolve=>setTimeout(resolve,10000));
+            }
+            assert(ready,'New reader version has not yet been deployed; no AI calls made');
             for(const test of cases){
               const context=await browser.newContext({locale:test.locale==='ja'?'ja-JP':'en-GB',reducedMotion:'no-preference'});
               const calls=[];
@@ -60,7 +71,7 @@ jobs:
                 const page=await context.newPage();
                 await page.goto(origin+'/germany/'+test.locale+'/',{waitUntil:'domcontentloaded',timeout:45000});
                 const script=await page.locator('script[src*="jc-reader-tools.js"]').getAttribute('src');
-                assert(script.includes('ai-catalog-recovery'),'Latest recovery version not served');
+                assert(script.includes('20261209-topic-recall'),'Latest topic recall version not served');
                 const search=page.locator('[data-jc-ai-search]');
                 await search.locator('textarea').fill(test.query);
                 await search.locator('button[type=submit]').click({timeout:30000});
@@ -77,6 +88,12 @@ jobs:
                 assert(calls[1].sources.every(source=>typeof source.text==='string'&&source.text.length>100),'Missing article content');
                 for(const slug of test.expected)assert(cards.some(card=>card.url?.endsWith('/'+slug+'/')),'Missing article '+slug);
                 assert(!cards.some(card=>card.url?.includes('christmas')),'Unrelated market result');
+                if(test.maternity){
+                  assert(!cards.some(card=>card.url?.includes('birth-day-germany')),'Unrelated birth-day guide');
+                  const source=calls[1].sources.find(source=>source.url.includes('birth-procedures-germany'));
+                  assert(source && /Mutterschutz|maternity protection|産前産後保護/i.test(source.text),'Relevant maternity section was not supplied');
+                  assert(source.text.length<=6000,'Source exceeded bounded API input');
+                }
                 if(test.needCitation)assert(cards.some(card=>card.cited),'No article evidence cited');
               }finally{await context.close();}
             }

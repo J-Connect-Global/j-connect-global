@@ -8375,7 +8375,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-23",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-09",
     "last_verified": "2026-12-07",
     "tags": [
       "ノイス",
@@ -8418,6 +8418,18 @@
       {
         "title": "ライン・ノイス郡：郡内のクリスマスマーケット",
         "url": "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/"
+      },
+      {
+        "title": "RegioBahn：S28運行情報（12月9日確認）",
+        "url": "https://regio-bahn.de/aktuelles/"
+      },
+      {
+        "title": "RegioBahn：S28の12月工事予定（12月9日確認）",
+        "url": "https://www.regio-bahn.de/data/pressetexte/regionbahn_baumassnahmen_01_12_2026_14_48.pdf"
+      },
+      {
+        "title": "VRR：鉄道工事情報（12月9日確認）",
+        "url": "https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/"
       }
     ],
     "disclaimer_type": "event",
@@ -8430,7 +8442,7 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（2026-12-07、ノイス市12月4日更新・ZIN主催者情報・終了済み会場を再照合）",
       "last_reviewed_at": "2026-12-07",
-      "next_review_due": "2026-12-09"
+      "next_review_due": "2026-12-18"
     },
     "image": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",
     "image_url": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",

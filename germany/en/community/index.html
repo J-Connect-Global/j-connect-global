@@ -1538,7 +1538,7 @@ Showing 7 public posts.
       const relatedGroup = comparablePosts(state.posts, post, 3);
       const related = relatedGroup.items;
       const images = post._images.length ? post._images : [];
-      const mainImage = images[0] || getCommunityThumbnail(post);
+      const mainImage = images[0];
       const saved = isSaved(post._id);
       const contactHref = post._id ? `./contact/?post_id=${encodeURIComponent(post._id)}` : "./contact/";
       const reportHref = post._id ? `./report/?post_id=${encodeURIComponent(post._id)}` : "./report/";
@@ -1552,7 +1552,7 @@ Showing 7 public posts.
       const closedNotice = post._isClosed
         ? `<div class="closed-detail-notice" role="status"><strong>この投稿は募集終了しました。</strong><span>この投稿への新規問い合わせは現在できません。</span></div>`
         : "";
-      const galleryHtml = `
+      const galleryHtml = hasImages ? `
           <div class="detail-gallery">
             <div class="detail-main-image" id="detailMainImage">
               <img id="detailMainPhoto" src="${escapeHtml(mainImage)}" alt="${escapeHtml(post._title)} のイメージ" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
@@ -1564,10 +1564,10 @@ Showing 7 public posts.
                 </button>
               `).join("")}
             </div>
-          </div>`;
+          </div>` : "";
 
       els.detailContent.innerHTML = `
-        <div class="detail-layout">
+        <div class="detail-layout${hasImages ? "" : " no-image"}">
           ${galleryHtml}
           <div class="detail-content">
             ${closedNotice}

@@ -435,6 +435,51 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
   await assertRouteReady(page);
 });
 
+test("Community detail modal uses a text-first layout without photos", async ({ page }) => {
+  await page.route("https://drive.google.com/**", (route) => route.fulfill({
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#829ab1"/></svg>',
+    contentType: "image/svg+xml",
+    status: 200
+  }));
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openDataRoute(page, "/germany/ja/community/", "/assets/data/community/posts.json");
+  expect(fixturePhotoCommunityPost).toBeTruthy();
+  expect(fixtureNoImageCommunityPost).toBeTruthy();
+  const noImageId = String(fixtureNoImageCommunityPost.post_id || fixtureNoImageCommunityPost.id);
+  const photoId = String(fixturePhotoCommunityPost.post_id || fixturePhotoCommunityPost.id);
+  const modal = page.locator("#detailModal");
+  const openPost = async (id) => {
+    await page.evaluate((postId) => { location.hash = "#post-" + encodeURIComponent(postId); }, id);
+    await expect(modal).toBeVisible();
+  };
+  await openPost(noImageId);
+  await expect(modal.locator(".detail-layout")).toHaveClass(/no-image/);
+  await expect(modal.locator(".detail-gallery")).toHaveCount(0);
+  await expect(modal.locator(".detail-content")).toBeVisible();
+  await expect(modal.locator(".detail-layout")).toHaveCSS("display", "block");
+  const desktopWidths = await modal.locator(".detail-layout").evaluate((layout) => ({
+    layout: layout.clientWidth,
+    content: layout.querySelector(".detail-content").getBoundingClientRect().width
+  }));
+  expect(desktopWidths.content).toBeGreaterThanOrEqual(desktopWidths.layout - 2);
+  await expect(modal.locator("[data-cm-dynamic]")).toBeAttached();
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+  await openPost(photoId);
+  await expect(modal.locator(".detail-gallery")).toBeVisible();
+  await expect(modal.locator(".detail-main-image img")).toBeVisible();
+  await expect(modal.locator(".detail-layout")).not.toHaveClass(/no-image/);
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await openPost(noImageId);
+  await expect(modal.locator(".detail-gallery")).toHaveCount(0);
+  await expect(modal.locator(".modal-close")).toBeVisible();
+  expect(await modal.locator(".modal-card").evaluate((card) => card.scrollWidth <= card.clientWidth + 2)).toBe(true);
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+});
+
 test("Community renders active fixtures and links to the generated detail page", async ({ page }) => {
   await page.route("https://drive.google.com/**", (route) => route.fulfill({
     body: '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#829ab1"/></svg>',

@@ -505,7 +505,7 @@ ${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, pr
 ${indent(renderStandardArticleHeader(type, item, { compactHeader }), 8)}
 
 ${indent(primaryHeroMedia, 8)}
-${compactHeader ? '' : `${indent(renderArticleOpeningContext(type, item), 8)}\n`}
+${compactHeader ? '' : (() => { const opening = renderArticleOpeningContext(type, item, articleBodyHtml); return opening ? `${indent(opening, 8)}\n` : ''; })()}
 ${indent(renderArticleToc(toc), 8)}
 ${learnToolLinks ? `${indent(renderLearnToolLinks('start'), 8)}\n` : ''}${(() => { const cta = renderLetterToolCta(type, item); return cta ? `${indent(cta, 8)}\n` : ''; })()}        <div class="article-body">
 ${item.slug === 'christmas-market-phrases' ? articleBodyHtml.replace(/\n[ \t]+(?=<)/g, '\n') : indent(articleBodyHtml, 10)}
@@ -550,7 +550,6 @@ ${indent(tocLinks, 4)}
       <article class="article-content-shell">
 ${indent(renderStandardArticleHeader(type, item), 8)}
         ${hero}
-        ${renderArticleFreshness(item)}
         <div class="reader-intro">${introduction}</div>${type === 'learn-german' ? `\n        ${renderLearnToolLinks('start')}` : ''}
         <div class="reader-text">
 ${indent(renderArticleToc(toc), 10)}
@@ -560,7 +559,6 @@ ${indent(renderArticleToc(toc), 10)}
           </div>
         </div>
         ${renderLetterToolCta(type, item)}
-        ${renderArticleAiNotice()}
         ${renderRelatedSection(item, allItems, { includeArticleLinks: false })}
       </article>
       ${desktopContents || sidebar ? `<div class="reader-side-column">
@@ -574,7 +572,7 @@ ${indent(desktopContents, 10)}
 }
 
 // Standard Article Layout: shared static header for every editorial route.
-// Existing publication metadata is retained verbatim below the hero.
+// Publication dates remain in the header and machine-readable metadata.
 function renderStandardArticleHeader(type, item, { compactHeader = false } = {}) {
   const config = articleHubConfig(type, item);
   const category = firstNonEmpty(item.category, config.label);
@@ -585,7 +583,7 @@ function renderStandardArticleHeader(type, item, { compactHeader = false } = {})
   const right = category || date ? `<div class="article-header-meta">${category ? `<span class="article-kicker">${escapeHtml(category)}</span>` : ''}${date}</div>` : '';
   return `<header class="article-header article-header--standard${compactHeader ? ' article-header--compact' : ''}">
   <h1 class="article-title">${escapeHtml(item.title)}</h1>
-${left || right ? `  <div class="article-header-tools article-header-details">${left}${right}</div>\n` : ''}  <div class="article-header-actions" data-article-actions>${renderArticleAiNotice(type, { compact: true })}</div>
+${left || right ? `  <div class="article-header-tools article-header-details">${left}${right}</div>\n` : ''}  <div class="article-header-actions" data-article-actions>${renderArticleAiNotice()}</div>
 </header>`;
 }
 
@@ -599,24 +597,24 @@ function renderArticleHeaderDate(item) {
   return `<span class="article-edition"><span>${distinct ? '最終更新' : '公開'}</span> <time datetime="${escapeAttribute(value)}">${escapeHtml(month)}</time></span>`;
 }
 
-function renderArticleOpeningContext(type, item) {
-  const meta = renderArticleFreshness(item) + renderArticleMetaSpans(type, item);
+// Remove repeated summary text, not distinct editorial information. Compare
+// only the first paragraph, and never discard content from the article body.
+function renderArticleOpeningContext(type, item, bodyHtml) {
+  const opening = bodyHtml.trimStart().match(/^<p>([\s\S]*?)<\/p>/);
+  const normalize = value => String(value).replace(/<\/?(?:strong|em|b|i)>/gi, '').replace(/\s+/g, ' ').trim();
+  const summary = escapeHtml(item.summary || '');
+  const duplicate = opening && normalize(opening[1]) === normalize(summary);
+  const lead = summary && !duplicate ? `  <p class="article-summary">${summary}</p>` : '';
+  // Event dates/venues and language-learning attributes remain useful context;
+  // news/column region/type boilerplate and repeated publication dates do not.
+  const meta = renderArticleMetaSpans(type, item);
+  if (!lead && !meta) return '';
   return `<div class="article-opening-context">
-  <p class="article-summary">${escapeHtml(item.summary)}</p>
-${meta ? `  <div class="article-meta">${meta}</div>\n` : ''}${indent(renderArticleAiNotice(type), 2)}
-</div>`;
+${lead ? `${lead}\n` : ''}${meta ? `  <div class="article-meta">${meta}</div>\n` : ''}</div>`;
 }
 
-function renderArticleAiNotice(type, { compact = false } = {}) {
-  if (compact) {
-    return '<a class="article-ai-link" href="/germany/ja/about/#ai-policy">AI活用について</a>';
-  }
-  if (type === 'learn-german') {
-    return `<p class="article-ai-notice">J-Connect編集部はAIを活用して制作しています。<a href="/germany/ja/about/#ai-policy">編集・AI利用方針</a> · <a href="/germany/ja/contact/">内容の訂正・お問い合わせ</a></p>`;
-  }
-  return `<p class="article-ai-notice">
-  この記事は生成AIを使って作成しています。編集者も公式情報との照合に努めていますが、誤りや古い情報が残っている場合があります。その際はご容赦ください。手続きや契約など大切な判断の前には、公式窓口でもご確認ください。誤りに気づいたら<a href="/germany/ja/contact/">お問い合わせ</a>からお知らせください。（<a href="/germany/ja/about/#ai-policy">生成AIの利用について</a>）
-</p>`;
+function renderArticleAiNotice() {
+  return '<a class="article-ai-link" href="/germany/ja/about/#ai-policy">AI活用について</a>';
 }
 
 function renderArticleBodyHtml(type, item, bodyHtml) {
@@ -1551,35 +1549,11 @@ function renderHeadingMapLink(href, labelId) {
   return `<a class="article-heading-map" href="${escapeAttribute(href)}" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="${escapeAttribute(labelId)}" title="Google マップで開く"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a>`;
 }
 
-function renderArticleFreshness(item) {
-  const publishedAt = firstNonEmpty(item.published_at);
-  const updatedAt = firstNonEmpty(item.source_updated_at);
-  const hasDistinctUpdate = Boolean(updatedAt && updatedAt !== publishedAt);
-  const rows = [];
-
-  if (publishedAt) rows.push(renderArticleFreshnessTime('published', '公開', publishedAt));
-  if (hasDistinctUpdate) rows.push(renderArticleFreshnessTime('updated', '最終更新', updatedAt));
-
-  return rows.length
-    ? `<span class="article-freshness">\n${indent(rows.join('\n'), 2)}\n</span>`
-    : '';
-}
-
-function renderArticleFreshnessTime(kind, label, value) {
-  return `<time class="article-date article-date--${escapeAttribute(kind)}" datetime="${escapeAttribute(value)}">${escapeHtml(label)}: ${escapeHtml(value)}</time>`;
-}
-
 function renderArticleMetaSpans(type, item) {
   const rows = [];
 
   if (type === 'events') {
-    if (item.content_type === 'news') {
-      if (item.area || item.city) rows.push(`<span>対象地域: ${escapeHtml(item.area || item.city)}</span>`);
-      if (item.source_type === 'manual') rows.push('<span>種別: J-Connectの日本語解説</span>');
-    } else if (item.content_type === 'column') {
-      if (item.area || item.city) rows.push(`<span>対象地域: ${escapeHtml(item.area || item.city)}</span>`);
-      rows.push('<span>種別: J-Connectコラム</span>');
-    } else {
+    if (item.content_type !== 'news' && item.content_type !== 'column') {
       if (item.event_date) rows.push(`<span>日程: ${escapeHtml(item.event_date)}</span>`);
       if (item.city) rows.push(`<span>地域: ${escapeHtml(item.city)}</span>`);
       if (item.location) rows.push(`<span>会場: ${escapeHtml(item.location)}</span>`);

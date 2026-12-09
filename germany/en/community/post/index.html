@@ -2981,7 +2981,7 @@ function renderStandaloneDetail(post, posts) {
   const images = post._images || [];
   const mainImage = images[0] || getCommunityThumbnail(post);
   const hasImages = images.length > 0;
-  const priceText = post._free ? "Free" : post._price;
+  const priceText = post._price;
   const saved = isSaved(post._id);
   const contactHref = '../contact/?post_id=' + encodeURIComponent(post._id);
   const reportHref = '../report/?post_id=' + encodeURIComponent(post._id);

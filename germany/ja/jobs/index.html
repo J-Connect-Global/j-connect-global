@@ -1294,7 +1294,7 @@
     }
 
     function getSalaryLabel(job){
-      return job.reviewedSalary || jobsShared.getSalaryLabel(job);
+      return jobsShared.getSalaryLabel(job);
     }
 
     function isVisaYes(job){
@@ -1433,17 +1433,7 @@
         dataUpdatedLabel = formatDataUpdated(payload?.generated_at);
         els.jobsDataUpdated.textContent = `データ最終更新: ${dataUpdatedLabel}`;
 
-        jobs = window.JCONNECT_JOBS_SHARED.activeJobs(rows).map(job => {
-          if (typeof reviewedVacancies === 'undefined' || !Object.hasOwn(reviewedVacancies, job.id)) return job;
-          const catalogue = reviewedVacancies[job.id];
-          const translated = {...job};
-          for (const key of ['company_name','position_title','summary','short_description','description','job_details','requirements','apply_method','city','region','location','employment_type','work_style','language']) {
-            if (Object.hasOwn(catalogue, job[key])) translated[key] = catalogue[job[key]];
-          }
-          const salary = jobsShared.getSalaryLabel(job);
-          if (Object.hasOwn(catalogue, salary)) translated.reviewedSalary = catalogue[salary];
-          return translated;
-        });
+        jobs = window.JCONNECT_JOBS_SHARED.activeJobs(rows);
         if (!jobs.length) {
           showEmptyJobs();
           scrollToCurrentHash();

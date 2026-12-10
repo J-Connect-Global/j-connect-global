@@ -21,18 +21,16 @@ test('English conversation variants keep the German audio text and switch to rev
   await expect(page.locator('[data-conversation-id]:visible')).toContainText('Book a haircut');
 });
 import { existsSync } from 'node:fs';
-import { readFileSync } from 'node:fs';
 import { activeCommunityPosts } from './support.mjs';
 
 const reviewedCommunityPost = activeCommunityPosts.find(post =>
   existsSync(new URL('../../content/english/community/posts/' + post.post_id + '.json', import.meta.url)));
 
-test('English Community filters and saves by unchanged IDs and searches reviewed English text', async ({page}) => {
+test('English Community preserves original post text, filters and saves by unchanged IDs', async ({page}) => {
   const postId = reviewedCommunityPost.post_id;
-  const reviewedCatalogue = JSON.parse(readFileSync(new URL('../../content/english/community/posts/' + postId + '.json', import.meta.url), 'utf8'));
-  const title = reviewedCatalogue[reviewedCommunityPost.title];
+  const title = reviewedCommunityPost.title;
   const expected = reviewedCommunityPost.detail_url.replace('/ja/', '/en/');
-  const future = {post_id:'post-english-live-fixture', title:'未校正の投稿', body:'投稿者の原文', category1:'質問', category2:'生活一般', country:'ドイツ', city:'デュッセルドルフ周辺', status:'active', created_at:'2026-12-03T08:30:00Z'};
+  const future = {post_id:'post-english-live-fixture', title:'詳細を見る', body:'投稿者の原文', price:'無料', category1:'質問', category2:'生活一般', country:'ドイツ', city:'デュッセルドルフ周辺', status:'active', created_at:'2026-12-03T08:30:00Z'};
   let liveItems = [...activeCommunityPosts, future];
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
   await page.route('https://script.google.com/**', route => route.fulfill({json:{ok:true,items:liveItems},headers:{'access-control-allow-origin':'*'}}));
@@ -43,6 +41,7 @@ test('English Community filters and saves by unchanged IDs and searches reviewed
   await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp(expected + '$'));
   const futureCard = page.locator('[data-post-id="' + future.post_id + '"]');
   await expect(futureCard.locator('.card-title')).toHaveText(future.title);
+  await expect(futureCard.locator('.card-price')).toHaveText(future.price);
   await expect(futureCard.locator('.card-link')).toHaveAttribute('href', /\/germany\/en\/community\/post\/\?id=post-english-live-fixture$/);
   await page.locator('#communitySearch').fill(title);
   await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
@@ -70,6 +69,17 @@ test('English Community filters and saves by unchanged IDs and searches reviewed
   await expect(card.locator('.card-title')).toHaveText('更新された原文');
   await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/en/community/post/\\?id=' + postId + '$'));
   await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
+});
+
+test('English generated Community detail preserves the complete original post and metadata', async ({page}) => {
+  const post = reviewedCommunityPost;
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.goto(post.detail_url.replace('/ja/', '/en/'));
+  await expect(page.locator('main h1')).toHaveText(post.title);
+  expect(await page.locator('.public-detail-copy').first().textContent()).toBe(post.body);
+  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', post.title + ' | J-Connect Germany');
+  await expect(page.getByRole('heading', {name:'Post', exact:true})).toBeVisible();
+  await expect(page.getByRole('link', {name:'Report this post'})).toBeVisible();
 });
 
 test('English Community return links use reviewed public post routes and retain the original fallback', async ({page}) => {
@@ -302,11 +312,11 @@ test('a shared English article opens in a fresh browser and switches back to the
   }
 });
 
-test('English Home keeps refreshed public cards in English and the mobile menu within the viewport', async ({ page }) => {
+test('English Home preserves original public cards and the mobile menu stays within the viewport', async ({ page }) => {
   await page.goto('/germany/en/');
   await page.getByRole('button', { name: 'Decline' }).click();
-  await expect(page.locator('#homeJobsMini')).toContainText('Accounting assistant');
-  await expect(page.locator('#homeCommunityMini')).toContainText('Partner wanted');
+  await expect(page.locator('#homeJobsMini')).toContainText('会計アシスタント（Japanese Desk）');
+  await expect(page.locator('#homeCommunityMini')).toContainText('現地在住の方へ：荷物の受け取り・日本への発送パートナー募集');
   const menu = page.locator('.site-header .header-category-trigger');
   await expect(menu).toBeInViewport({ratio: 1});
   await menu.click();
@@ -320,8 +330,8 @@ test('a generated vacancy switches to the English version of that employer’s l
   await page.getByRole('button', { name: '拒否する' }).click();
   await page.getByRole('link', { name: 'English', exact: true }).click();
   await expect(page).toHaveURL(url => url.pathname === '/germany/en/jobs/b/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Logistics operations coordinator');
-  await expect(page.locator('main')).toContainText('€48,000–60,000 (check the pay period in the listing)');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('物流オペレーション担当');
+  await expect(page.locator('main')).toContainText('給与額 48,000–60,000 EUR（支給期間は各求人で確認）');
   await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/jobs\/b\/$/);
 });
 
@@ -352,7 +362,7 @@ test('English search keeps the query in the browser and opens the corresponding 
 test('English vacancy lookup opens the matching generated English record', async ({page}) => {
   await page.goto('/germany/en/jobs/detail/?id=b');
   await expect(page).toHaveURL(url => url.pathname === '/germany/en/jobs/b/');
-  await expect(page.locator('main h1')).toHaveText('Logistics operations coordinator');
+  await expect(page.locator('main h1')).toHaveText('物流オペレーション担当');
   await page.goto('/germany/en/jobs/detail/?id=no-such-vacancy');
   await expect(page.locator('main h1')).toHaveText('Vacancy unavailable');
 });

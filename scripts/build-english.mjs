@@ -41,13 +41,60 @@ function englishUrl(value) {
   return value.startsWith('/') ? url.pathname + url.search + url.hash : url.href;
 }
 
-function render(source, catalog, missing, home) {
+// Public records are not editorial copy. Never submit their text to the
+// translation catalogue, even if a record happens to match a UI phrase.
+export function isGeneratedPublicRecord(source) {
+  return /<html\b[^>]*\bdata-generated-public-detail="(?:community|jobs)"/.test(source);
+}
+
+const snapshotBlocks = /<!-- PUBLIC-SNAPSHOT:(home-community-mini|home-community-cards|home-jobs-mini|home-jobs-cards|community-list|jobs-list):start -->[\s\S]*?<!-- PUBLIC-SNAPSHOT:\1:end -->/g;
+const recordLabels = {
+  '勤務地':'Location', '雇用形態':'Employment type', '勤務形態':'Work arrangement',
+  '言語':'Language', 'ビザ':'Visa', '職種':'Sector', '給与':'Pay'
+};
+export function originalPublicSnapshots(source, rendered, rewriteUrl) {
+  for (const [block] of source.matchAll(snapshotBlocks)) {
+    if (!block.includes('data-public-snapshot-item=')) continue;
+    const name = block.match(/PUBLIC-SNAPSHOT:([^:]+):start/)[1];
+    const pattern = new RegExp('<!-- PUBLIC-SNAPSHOT:' + name + ':start -->[\\s\\S]*?<!-- PUBLIC-SNAPSHOT:' + name + ':end -->');
+    // Only structural UI labels and links may be localised. Preserve the
+    // complete escaped record markup, not a string-to-string translation map.
+    const original = block
+      .replace(/href="([^"]+)"/g, (_, href) => 'href="' + rewriteUrl(href) + '"')
+      .replace(/(<button\b[^>]*\bclass="[^"]*\bsave-button\b[^"]*"[^>]*\baria-label=")(保存する|保存を解除)(")/g,
+        (_, before, label, after) => before + (label === '保存する' ? 'Save post' : 'Remove from saved posts') + after)
+      .replace(/(<a\b[^>]*\bclass="[^"]*(?:detail-open-link|card-action)[^"]*"[^>]*>)詳細を見る(<\/a>)/g, '$1View details$2')
+      .replace(/(<span class="jobs-card-meta-label">)([^<]*)(<\/span>)/g,
+        (_, before, label, after) => before + (recordLabels[label] || label) + after);
+    if (!pattern.test(rendered)) throw new Error('Public snapshot missing: ' + name);
+    rendered = rendered.replace(pattern, () => original);
+  }
+  return rendered;
+}
+
+function registerPublicRecordRoutes(site = root) {
+  for (const [file, prefix] of [['assets/data/community/posts.json','/germany/ja/community/posts/'],
+                               ['assets/data/jobs/jobs.json','/germany/ja/jobs/']]) {
+    const snapshot = path.join(site, file);
+    if (!fs.existsSync(snapshot)) continue;
+    for (const row of JSON.parse(fs.readFileSync(snapshot, 'utf8')).items || []) {
+      const id = String(row.id || row.post_id || row.job_id || '');
+      if (/^[\w-]+$/.test(id) && row.detail_url === prefix + id + '/') routes.add(row.detail_url);
+    }
+  }
+}
+
+function render(source, catalog, missing, home, publicRecord = false) {
   const listingLabels = {};
   let communityLinks = false;
   let communityListing = false;
   const tree = parse(source);
   function translate(text) {
     const key = text.trim();
+    if (publicRecord) {
+      const date = key.match(/^(投稿日|更新日|掲載日|作成日) (\d{4}-\d{2}-\d{2}|日付未設定)$/);
+      if (date) return text.replace(key, () => ({投稿日:'Posted',更新日:'Updated',掲載日:'Listed',作成日:'Created'})[date[1]] + ' ' + (date[2] === '日付未設定' ? 'Date not specified' : date[2]));
+    }
     if (key === '）') return text.replace('）', '.');
     if (key === '）。') return text.replace('）。', '.');
     if (key === '。') return text.replace('。', '.');
@@ -68,7 +115,10 @@ function render(source, catalog, missing, home) {
   }
 
   function schema(value, key) {
-    if (typeof value === 'string') return key === 'inLanguage' && value === 'ja' ? 'en' : translate(englishUrl(value));
+    if (typeof value === 'string') {
+      if (publicRecord) return key === 'url' ? englishUrl(value) : value;
+      return key === 'inLanguage' && value === 'ja' ? 'en' : translate(englishUrl(value));
+    }
     if (Array.isArray(value)) return value.map(item => schema(item));
     if (value && typeof value === 'object') {
       return Object.fromEntries(Object.entries(value).map(([field, item]) => [field, schema(item, field)]));
@@ -76,15 +126,17 @@ function render(source, catalog, missing, home) {
     return value;
   }
 
-  function visit(node, live = false) {
+  function visit(node, live = false, original = false) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
+    if (attr('data-public-snapshot-item')) return;
+    original ||= Boolean(attr('data-jconnect-original'));
     if (node.tagName === 'script') {
       if (attr('data-english-job-list')) {
         const data = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/jobs/jobs.json'), 'utf8'));
         const jobs = {};
         for (const row of data.items || []) {
           if (!/^[\w-]+$/.test(row.id) || !routes.has('/germany/ja/jobs/' + row.id + '/')) continue;
-          jobs[row.id] = readCatalog('jobs/' + row.id);
+          jobs[row.id] = true;
         }
         const js = node.childNodes[0];
         js.value = 'const reviewedVacancies = ' + JSON.stringify(jobs).replaceAll('<','\\u003c') + ';\n' +
@@ -136,6 +188,7 @@ function render(source, catalog, missing, home) {
     if (node.tagName === 'style') return;
     live ||= ['homeCommunityMini', 'homeCommunityCards', 'homeJobsMini', 'homeJobsCards'].includes(attr('id')?.value);
     function copy(value) {
+      if (original) return value;
       const translated = translate(value);
       if (live && translated !== value) listingLabels[value.trim()] = translated.trim();
       return translated;
@@ -187,7 +240,7 @@ function render(source, catalog, missing, home) {
         else if (attr('name')?.value === 'robots') item.value = 'noindex,follow';
         else if (attr('http-equiv')?.value.toLowerCase() === 'refresh') {
           item.value = item.value.replace(/(\burl\s*=\s*)(\/[^\s]+)$/i, (_, prefix, url) => prefix + englishUrl(url));
-        } else item.value = translate(englishUrl(item.value));
+        } else if (!original) item.value = translate(englishUrl(item.value));
       }
     }
     if (isSwitch) {
@@ -196,7 +249,7 @@ function render(source, catalog, missing, home) {
       node.childNodes[0].value = '日本語';
       return;
     }
-    for (const child of node.childNodes || []) visit(child, live);
+    for (const child of node.childNodes || []) visit(child, live, original);
   }
   visit(tree);
   // Japanese prose often has no spaces around inline links and emphasis.
@@ -204,8 +257,10 @@ function render(source, catalog, missing, home) {
   const inline = new Set(['a', 'strong', 'em', 'b', 'i']);
   const word = /[\p{Script=Latin}\p{Nd}]/u;
   function spaceInlineWords(node) {
+    if (node.attrs?.some(attr => ['data-jconnect-original','data-public-snapshot-item'].includes(attr.name))) return;
     let previous;
     function scan(child) {
+      if (child.attrs?.some(attr => attr.name === 'data-jconnect-original')) { previous = undefined; return; }
       if (child.nodeName === '#text' && child.value) {
         const last = previous?.value.slice(-1);
         const first = child.value[0];
@@ -223,7 +278,7 @@ function render(source, catalog, missing, home) {
     for (const child of node.childNodes || []) spaceInlineWords(child);
   }
   spaceInlineWords(tree);
-  let html = serialize(tree);
+  let html = originalPublicSnapshots(source, serialize(tree), englishUrl);
   if (communityLinks) {
     const data = JSON.stringify(communityEditionLinks(communityListing)).replaceAll('<', '\\u003c');
     html = html.replace('</head>', () => `<script type="application/json" id="community-edition-links">${data}</script>\n</head>`);
@@ -245,6 +300,8 @@ for (const file of catalogs) {
   routes.add('/germany/ja/' + (slug === 'index' ? '' : slug + '/'));
 }
 
+registerPublicRecordRoutes();
+
 function communityEditionLinks(listing = false) {
   const snapshot = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/community/posts.json'), 'utf8'));
   const posts = Object.fromEntries((snapshot.items || []).flatMap(post => {
@@ -252,21 +309,17 @@ function communityEditionLinks(listing = false) {
     const detail = '/germany/ja/community/posts/' + encodeURIComponent(id) + '/';
     return id && post.detail_url === detail && routes.has(detail) ? [[id, englishUrl(detail)]] : [];
   }));
-  const reviewed = listing ? Object.fromEntries((snapshot.items || []).flatMap(post => {
+  const originals = listing ? Object.fromEntries((snapshot.items || []).flatMap(post => {
     const id = String(post.post_id || post.id || '');
     if (!Object.hasOwn(posts, id)) return [];
-    const catalogue = readCatalog('community/posts/' + id);
-    const fields = Object.fromEntries(['title', 'body', 'price'].flatMap(field => {
-      const source = post[field];
-      return source && catalogue[source] ? [[field, {source, english: catalogue[source]}]] : [];
-    }));
+    const fields = Object.fromEntries(['title', 'body', 'price'].map(field => [field, {source: post[field] ?? ''}]));
     fields.snapshot = Object.fromEntries(['price', 'category1', 'category2', 'country', 'region', 'city', 'status', 'last_modified_at'].map(field => [field, String(post[field] ?? '')]));
     return [[id, fields]];
   })) : {};
   return {
     posts,
     labels: {...readCatalog('../english-ui/community-taxonomy'), ...(listing ? readCatalog('../english-ui/community-listing') : {})},
-    ...(listing ? {reviewed} : {}),
+    ...(listing ? {originals} : {}),
     lookup: routes.has('/germany/ja/community/post/') ? '/germany/en/community/post/' : '',
     manage: routes.has('/germany/ja/community/manage/')
   };
@@ -274,6 +327,8 @@ function communityEditionLinks(listing = false) {
 
 // These pages take their layout from the listing hub. Pair each generated record by its own URL.
 export function buildEnglishDetails(siteDir, outputPaths) {
+  registerPublicRecordRoutes(siteDir);
+  for (const relative of outputPaths) routes.add('/' + relative.replace(/index\.html$/, ''));
   for (const relative of outputPaths) {
     const route = '/' + relative.replace(/index\.html$/, '');
     const file = path.join(siteDir, relative);
@@ -286,7 +341,8 @@ export function buildEnglishDetails(siteDir, outputPaths) {
         source = source.replace('</head>', '<link rel="stylesheet" href="/assets/css/edition-link.css"><script defer src="/assets/js/edition-link.js"></script></head>');
       }
       const missing = new Set();
-      const html = render(source, readCatalog(route.slice('/germany/ja/'.length, -1)), missing, false);
+      if (!isGeneratedPublicRecord(source)) throw new Error('Expected generated public record: ' + route);
+      const html = render(source, readCatalog('../english-ui/public-record'), missing, false, true);
       if (missing.size) throw new Error(route + ': untranslated public detail content: ' + JSON.stringify([...missing]));
       const dest = path.join(siteDir, url, 'index.html');
       fs.mkdirSync(path.dirname(dest), {recursive: true});
@@ -307,6 +363,7 @@ function main() {
   }
   const sourceRoot = process.argv.includes('--site-dir')
     ? path.resolve(process.argv[process.argv.indexOf('--site-dir') + 1]) : root;
+  registerPublicRecordRoutes(sourceRoot);
   const expected = walk(path.join(sourceRoot, 'germany/ja')).filter(file => file.endsWith('/index.html'))
     .map(file => '/' + path.relative(sourceRoot, path.dirname(file)).split(path.sep).join('/') + '/');
   if (fullCoverage) {
@@ -322,7 +379,8 @@ function main() {
     const key = route.slice('/germany/ja/'.length, -1) || 'index';
     const missing = new Set();
     const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
-    const result = render(source, routes.has(route) ? readCatalog(key) : {}, missing, key === 'index');
+    const publicRecord = isGeneratedPublicRecord(source);
+    const result = render(source, publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {}, missing, key === 'index', publicRecord);
     if (inventory) {
       console.log(JSON.stringify({key, missing: [...missing]}));
       continue;

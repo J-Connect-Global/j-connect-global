@@ -543,6 +543,12 @@ Showing 7 public posts.
     const UI = window.JCONNECT_UI;
     const editionLinks = window.JConnectCommunityEditionLinks;
     const englishEdition = document.documentElement.lang === "en";
+    const berlinPublicationDate = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Berlin",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    });
     const t = editionLinks.displayLabel;
     const homeHref = englishEdition ? "/germany/en/" : "/germany/ja/";
     const reportFormHref = englishEdition ? "/germany/en/community/report/" : "/germany/ja/community/report/";
@@ -830,6 +836,12 @@ Showing 7 public posts.
     function formatDate(value) {
       const date = new Date(value);
       if (Number.isNaN(date.getTime())) return t("日付未設定");
+      if (englishEdition) {
+        const { year, month, day } = Object.fromEntries(
+          berlinPublicationDate.formatToParts(date).map(({ type, value }) => [type, value])
+        );
+        return `${year}.${month}.${day}`;
+      }
       return `${date.getFullYear()}.${String(date.getMonth() + 1).padStart(2, "0")}.${String(date.getDate()).padStart(2, "0")}`;
     }
 

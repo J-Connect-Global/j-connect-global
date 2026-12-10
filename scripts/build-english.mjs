@@ -57,6 +57,16 @@ function localizeCommunityImageLabels(block) {
   return block.replace(/(<img src="[^"]+" alt=")([^"]*) のイメージ"/g, '$1Image for $2"');
 }
 
+function localizeHomeCommunityLabels(block, compact) {
+  const formatDate = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "UTC", day: "numeric", month: "short", year: compact ? undefined : "numeric"
+  });
+  return localizeCommunityImageLabels(block).replace(
+    /(<time class="home-community-posted" datetime="(\d{4}-\d{2}-\d{2})">)[^<]*(<\/time>)/g,
+    (_, opening, date, closing) => opening + formatDate.format(new Date(date + "T00:00:00Z")) + closing
+  );
+}
+
 function localizeCommunityListLabels(block) {
   // Change only the fixed markup emitted by communityListCards. Captured
   // record titles stay escaped and verbatim, including in the attributes.
@@ -77,7 +87,7 @@ export function originalPublicSnapshots(source, rendered, rewriteUrl) {
     let localizedBlock = block;
     if (name === 'jobs-list') localizedBlock = localizePublicJobsPay(block);
     if (name === 'community-list') localizedBlock = localizeCommunityListLabels(block);
-    if (name === 'home-community-mini' || name === 'home-community-cards') localizedBlock = localizeCommunityImageLabels(block);
+    if (name === 'home-community-mini' || name === 'home-community-cards') localizedBlock = localizeHomeCommunityLabels(block, name === 'home-community-mini');
     const original = localizedBlock
       .replace(/href="([^"]+)"/g, (_, href) => 'href="' + rewriteUrl(href) + '"')
       .replace(/(<button\b[^>]*\bclass="[^"]*\bsave-button\b[^"]*"[^>]*\baria-label=")(保存する|保存を解除)(")/g,
@@ -153,6 +163,12 @@ function render(source, catalog, missing, home, publicRecord = false) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
     if (attr('data-public-snapshot-item')) return;
     original ||= Boolean(attr('data-jconnect-original'));
+    const englishMetadata = publicRecord && original && attr('data-english-meta');
+    if (englishMetadata) {
+      const field = node.tagName === 'title' ? node.childNodes[0] : attr('content');
+      field.value = englishMetadata.value;
+      node.attrs = node.attrs.filter(entry => entry !== englishMetadata);
+    }
     if (node.tagName === 'script') {
       if (attr('data-english-job-list')) {
         const data = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/jobs/jobs.json'), 'utf8'));

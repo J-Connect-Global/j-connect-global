@@ -682,16 +682,32 @@
       visible.forEach(t => {
         const row = node('div', { class: `jcr-task${t.done ? ' jcr-task-done' : ''}` });
         row.dataset.taskId = t.id;
-        const done = node('input', { type: 'checkbox', 'aria-label': isEnglish ? `Mark ${t.title} complete` : `${t.title}を完了` }); done.checked = t.done;
+        const done = node('input', { type: 'checkbox' }); done.checked = t.done;
         done.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { done: done.checked }))));
         const details = node('div', { class: 'jcr-task-details' });
         const name = node('input', { type: 'text', value: t.title, maxlength: '150', 'aria-label': 'タスク名を編集' });
-        name.addEventListener('change', () => { const value = name.value.trim(); if (!value) { name.value = t.title; return; } announce(storageStatus(changeTask(t.id, { title: value }, false))); });
-        const date = node('input', { type: 'date', value: t.due, 'aria-label': isEnglish ? `Due date for ${t.title}` : `${t.title}の期限` });
+        const date = node('input', { type: 'date', value: t.due });
+        const remove = button('削除', 'jcr-remove');
+        function updateTaskLabels(title) {
+          done.setAttribute('aria-label', isEnglish ? `Mark ${title} complete` : `${title}を完了`);
+          date.setAttribute('aria-label', isEnglish ? `Due date for ${title}` : `${title}の期限`);
+          remove.setAttribute('aria-label', isEnglish ? `Delete ${title}` : `${title}を削除`);
+        }
+        updateTaskLabels(t.title);
+        name.addEventListener('change', () => {
+          const title = name.value.trim();
+          if (!title) { name.value = name.defaultValue; return; }
+          const ok = changeTask(t.id, { title }, false);
+          if (ok) {
+            name.defaultValue = title;
+            name.value = title;
+            updateTaskLabels(title);
+          }
+          announce(storageStatus(ok));
+        });
         date.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { due: date.value }, false))));
         details.append(name, date);
         if (t.url) details.append(node('a', { href: displayArticlePath(t.url) }, '関連する記事 ›'));
-        const remove = button('削除', 'jcr-remove'); remove.setAttribute('aria-label', isEnglish ? `Delete ${t.title}` : `${t.title}を削除`);
         remove.addEventListener('click', () => announce(storageStatus(setTasks(tasks().filter(item => item.id !== t.id)))));
         row.append(done, details, remove); taskList.append(row);
       });

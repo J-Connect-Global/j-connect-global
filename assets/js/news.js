@@ -304,7 +304,8 @@ function setupLinkedCards(cards, getHref) {
     card.setAttribute("role", "link");
     card.setAttribute("tabindex", "0");
     if (!card.getAttribute("aria-label")) {
-      card.setAttribute("aria-label", card.dataset.title || card.textContent.trim());
+      const heading = card.querySelector("h3")?.textContent.trim();
+      card.setAttribute("aria-label", heading || card.dataset.title || card.textContent.trim());
     }
 
     card.addEventListener("click", (event) => {

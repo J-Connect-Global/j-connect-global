@@ -245,7 +245,7 @@ function assertEmptyEscapingAndPrivacy() {
     const originalTitle = '原文 & "写真 1 のイメージ"の詳細ページを開く';
     const originalBody = "詳細ページを開く / 写真 2 / のイメージ";
     fs.writeFileSync(communityFile, `${JSON.stringify(payload([
-      community("single-photo", { title: originalTitle, body: originalBody, image_urls: [photo] }),
+      community("single-photo", { title: originalTitle, body: originalBody, image_urls: [photo], published_at: "2026-07-07T21:30:00Z" }),
       community("multiple-photos", { image_urls: [photo, photo] })
     ]), null, 2)}\n`, "utf8");
     const japaneseSnapshots = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html;
@@ -263,11 +263,16 @@ function assertEmptyEscapingAndPrivacy() {
     const localizedHome = originalPublicSnapshots(japaneseSnapshots.home, japaneseSnapshots.home,
       (href) => href.replace("/germany/ja/", "/germany/en/"));
     for (const part of ["home-community-mini", "home-community-cards"]) {
-      assert.ok(snapshot(japaneseSnapshots.home, part).includes(`alt="${escapedTitle} のイメージ"`));
+      const japaneseSection = snapshot(japaneseSnapshots.home, part);
+      assert.ok(japaneseSection.includes(`alt="${escapedTitle} のイメージ"`));
       const englishSection = snapshot(localizedHome, part);
       assert.ok(englishSection.includes(`alt="Image for ${escapedTitle}"`));
       assert.ok(englishSection.includes(`<strong>${escapedTitle}</strong>`));
       assert.ok(englishSection.includes('href="/germany/en/community/posts/single-photo/"'));
+      const compact = part === "home-community-mini";
+      const time = '<time class="home-community-posted" datetime="2026-07-07">';
+      assert.ok(japaneseSection.includes(time + (compact ? "7月7日" : "2026.07.07") + "</time>"));
+      assert.ok(englishSection.includes(time + (compact ? "7 Jul" : "7 Jul 2026") + "</time>"));
     }
 
     const privatePost = community("private-post", { contact_email: "private@example.com" });

@@ -5,9 +5,22 @@
   if (!root) return;
 
   const DECKS_URL = "/assets/data/learn-german/flashcards/decks.json";
+  const ENGLISH_PRACTICAL_DECK = "a1-practical-50-en";
+  const ORIGINAL_PRACTICAL_DECK = "a1-practical-50";
+  const editionLink = document.querySelector(".edition-link[data-edition]");
+  if (editionLink?.lang === "ja") {
+    // The shared link handler first copies the current page's query.
+    document.addEventListener("click", event => {
+      if (!editionLink.contains(event.target)) return;
+      const paired = new URL(editionLink.href);
+      if (paired.searchParams.get("deck") !== ENGLISH_PRACTICAL_DECK) return;
+      paired.searchParams.set("deck", ORIGINAL_PRACTICAL_DECK);
+      editionLink.href = paired.href;
+    });
+  }
   const DATA_BASE = "/assets/data/learn-german/flashcards/";
   const INVENTORY_SCRIPT_URL = "/assets/js/learn-german-flashcards-inventory.js?v=vocabulary-sheet-20261021";
-  const TARGETS_SCRIPT_URL = "/assets/js/learn-german-flashcards-targets.js?v=vocabulary-sheet-20261021";
+  const TARGETS_SCRIPT_URL = "/assets/js/learn-german-flashcards-targets.js?v=20261210-english-deck";
   const BACKUP_SCHEMA_VERSION = 1;
   const CARD_ID_PATTERN = /^(?:(?:expand|edit)-)?(?:a1|a2|b1|b2|c1|c2)-(?:[a-z]+-)?\d{3,5}$/;
   const MAX_BACKUP_PROGRESS = 60000;
@@ -110,6 +123,12 @@
     toast: root.querySelector("#flashcardsToast")
   };
 
+  const directionOptions = Array.from(root.querySelectorAll('input[name="session-direction"]'), input => ({
+    input,
+    label: input.nextElementSibling,
+    originalLabel: input.nextElementSibling.textContent
+  }));
+
   const state = {
     payload: null,
     decks: [],
@@ -194,7 +213,14 @@
   }
 
   function formatGrammar(card) {
-    return card.grammar_ja || "—";
+    return card.english?.grammar || card.grammar_ja || "—";
+  }
+
+  function directionLabel(direction) {
+    if (state.currentDeck?.translation_file) {
+      return direction === "ja-de" ? "English → German" : "German → English";
+    }
+    return direction === "ja-de" ? "日本語 → ドイツ語" : "ドイツ語 → 日本語";
   }
 
   function formatCategory(card) {
@@ -254,6 +280,20 @@
     const allById = new Map(allCards.map(card => [card.card_id, card]));
     const orderedCards = deck.card_ids.map(cardId => allById.get(cardId));
     if (orderedCards.some(card => !card)) throw new Error(`Deck ${deck.deck_id} references a missing card.`);
+    if (deck.translation_file) {
+      const response = await fetch(DATA_BASE + deck.translation_file, { credentials: "same-origin", cache: "no-cache" });
+      if (!response.ok) throw new Error("Flashcard translations could not be loaded.");
+      const { cards: translations } = await response.json();
+      state.cardsById = new Map(orderedCards.map(card => {
+        const english = translations?.[card.card_id];
+        if (!english?.meaning || !english.example || !english.grammar ||
+            (card.usage_note_ja && !english.usage) || (card.practice_prompt_ja && !english.practice)) {
+          throw new Error("A reviewed flashcard translation is missing.");
+        }
+        return [card.card_id, { ...card, english }];
+      }));
+      return;
+    }
     state.cardsById = new Map(orderedCards.map(card => [card.card_id, card]));
   }
 
@@ -313,6 +353,7 @@
         storage,
         emptyProgress,
         selectedValue,
+        translatedDirection: direction => state.currentDeck?.translation_file ? directionLabel(direction) : "",
         cardFacets
       });
     }
@@ -376,6 +417,12 @@
 
   async function selectDeck(deckId) {
     disableAutoSpeech();
+    if (deckId === ENGLISH_PRACTICAL_DECK && document.documentElement.lang === "ja") {
+      deckId = ORIGINAL_PRACTICAL_DECK;
+      const url = new URL(location.href);
+      url.searchParams.set("deck", deckId);
+      history.replaceState({}, "", url);
+    }
     const deck = state.decks.find(candidate => candidate.deck_id === deckId);
     if (!deck) {
       elements.inventory.hidden = true;
@@ -390,6 +437,17 @@
     try {
       await loadDeckCards(deck);
       state.currentDeck = deck;
+      directionOptions.forEach(({input, label, originalLabel}) => {
+        label.textContent = deck.translation_file ? directionLabel(input.value) : originalLabel;
+      });
+      if (editionLink) {
+        const paired = new URL(editionLink.href);
+        paired.search = location.search;
+        if (deck.deck_id === ENGLISH_PRACTICAL_DECK) {
+          paired.searchParams.set("deck", ORIGINAL_PRACTICAL_DECK);
+        }
+        editionLink.href = paired.href;
+      }
       rememberDeck(deck.deck_id);
       elements.setupTitle.textContent = deck.title_ja;
       elements.setupDescription.textContent = deck.description_ja;
@@ -510,9 +568,7 @@
     const card = currentCard();
     if (card) {
       const face = flipped ? "裏面" : "表面";
-      const value = flipped
-        ? (state.session.selected_direction === "de-ja" ? card.japanese : card.display_de)
-        : (state.session.selected_direction === "de-ja" ? card.display_de : card.japanese);
+      const value = (flipped ? elements.answer : elements.prompt).textContent;
       elements.flipControl.setAttribute("aria-label", `${face}: ${value}。クリック、Enter、Spaceで${flipped ? "表" : "裏"}に切り替えます。`);
     }
   }
@@ -536,19 +592,23 @@
     const deToJa = state.session.selected_direction === "de-ja";
     const category = formatCategory(card);
     const pageLanguage = document.documentElement.lang;
-    elements.practice.hidden = !card.practice_prompt_ja;
-    elements.practicePrompt.textContent = card.practice_prompt_ja || "";
-    elements.practicePrompt.lang = "ja";
-    elements.practiceContext.textContent = card.practice_prompt_ja ? card.example_de : "";
+    const english = card.english;
+    const meaning = english?.meaning || card.japanese;
+    const translationLang = english ? "en" : "ja";
+    const practice = english?.practice || card.practice_prompt_ja || "";
+    elements.practice.hidden = !practice;
+    elements.practicePrompt.textContent = practice;
+    elements.practicePrompt.lang = translationLang;
+    elements.practiceContext.textContent = practice ? card.example_de : "";
     elements.basisSummary.textContent = [card.primary_level, category].filter(Boolean).join("・");
-    elements.prompt.textContent = deToJa ? card.display_de : card.japanese;
-    elements.prompt.lang = deToJa ? "de" : "ja";
-    elements.answer.textContent = deToJa ? card.japanese : card.display_de;
-    elements.answer.lang = deToJa ? "ja" : "de";
+    elements.prompt.textContent = deToJa ? card.display_de : meaning;
+    elements.prompt.lang = deToJa ? "de" : translationLang;
+    elements.answer.textContent = deToJa ? meaning : card.display_de;
+    elements.answer.lang = deToJa ? translationLang : "de";
     elements.exampleDe.textContent = card.example_de || "例文は編集レビュー待ちです。";
     elements.exampleDe.lang = card.example_de ? "de" : pageLanguage;
-    elements.exampleJa.textContent = card.example_ja || "出典付きの語彙参照カードとして先に公開しています。";
-    elements.exampleJa.lang = card.example_ja ? "ja" : pageLanguage;
+    elements.exampleJa.textContent = english?.example || card.example_ja || "出典付きの語彙参照カードとして先に公開しています。";
+    elements.exampleJa.lang = english || card.example_ja ? translationLang : pageLanguage;
     elements.speak.dataset.speechIdleLabel = `ドイツ語「${card.display_de}」を読み上げる`;
     elements.speak.setAttribute("aria-label", elements.speak.dataset.speechIdleLabel);
     elements.speakExample.dataset.speechIdleLabel = card.example_de
@@ -557,15 +617,15 @@
     elements.speakExample.setAttribute("aria-label", elements.speakExample.dataset.speechIdleLabel);
     elements.partOfSpeech.textContent = category || partOfSpeechLabels[card.part_of_speech] || card.part_of_speech;
     elements.grammar.textContent = formatGrammar(card);
-    elements.grammar.lang = "ja";
-    elements.usageNote.textContent = card.usage_note_ja || "";
-    elements.usageNote.lang = "ja";
-    elements.usageNote.hidden = elements.usageNoteLabel.hidden = !card.usage_note_ja;
+    elements.grammar.lang = translationLang;
+    elements.usageNote.textContent = english?.usage || card.usage_note_ja || "";
+    elements.usageNote.lang = translationLang;
+    elements.usageNote.hidden = elements.usageNoteLabel.hidden = !elements.usageNote.textContent;
     elements.position.textContent = `${index + 1} / ${total}`;
     elements.progressText.textContent = `${percent}%`;
     elements.progressBar.style.width = `${percent}%`;
     elements.progressTrack.setAttribute("aria-valuenow", String(percent));
-    elements.directionLabel.textContent = deToJa ? "ドイツ語 → 日本語" : "日本語 → ドイツ語";
+    elements.directionLabel.textContent = directionLabel(state.session.selected_direction);
     elements.previous.disabled = index === 0;
     elements.next.disabled = index >= total - 1;
     setFlipped(false);
@@ -830,7 +890,7 @@
     } else {
       weak.forEach(({ card, rating }) => {
         const item = createElement("li", "");
-        item.append(createElement("strong", "", card.display_de), createElement("span", "", `${card.japanese} — ${ratingLabels[rating]}`));
+        item.append(createElement("strong", "", card.display_de), createElement("span", "", `${card.english?.meaning || card.japanese} — ${ratingLabels[rating]}`));
         elements.weakList.append(item);
       });
     }
@@ -873,9 +933,10 @@
   async function downloadCsv() {
     if (!state.session || !state.currentDeck) return;
     const progress = new Map((await storage.getAllProgress()).map(entry => [entry.card_id, entry]));
+    const english = Boolean(state.currentDeck.translation_file);
     const columns = [
-      "level", "deck", "german", "japanese", "unit_type", "part_of_speech", "grammar_info",
-      "example_de", "example_ja", "usage_note", "result", "attempts", "known_count", "last_reviewed_at", "next_review_at"
+      "level", "deck", "german", english ? "english" : "japanese", "unit_type", "part_of_speech", "grammar_info",
+      "example_de", english ? "example_en" : "example_ja", "usage_note", "result", "attempts", "known_count", "last_reviewed_at", "next_review_at"
     ];
     const rows = resultCards().map(({ card, rating }) => {
       const saved = progress.get(card.card_id) || {};
@@ -883,13 +944,13 @@
         card.primary_level,
         state.currentDeck.title_ja,
         card.display_de,
-        card.japanese,
+        card.english?.meaning || card.japanese,
         card.unit_type,
         card.part_of_speech,
         formatGrammar(card),
         card.example_de,
-        card.example_ja,
-        card.usage_note_ja || "",
+        card.english?.example || card.example_ja,
+        card.english?.usage || card.usage_note_ja || "",
         rating,
         saved.attempts || 0,
         saved.known_count || 0,
@@ -936,7 +997,7 @@
         if (!isFiniteNonNegative(entry[key])) throw new Error(`不正な数値 ${key} が含まれています。`);
       }
     });
-    const validDeckIds = new Set(state.decks.map(deck => deck.deck_id));
+    const validDeckIds = new Set([...state.decks.map(deck => deck.deck_id), ENGLISH_PRACTICAL_DECK]);
     payload.sessions.forEach(session => {
       if (!session || !validDeckIds.has(session.deck_id)) throw new Error("不明な教材のセッションが含まれています。");
       if (!Array.isArray(session.card_ids) || !session.card_ids.length || session.card_ids.length > MAX_SESSION_CARDS) throw new Error("不正なセッションカード一覧です。");

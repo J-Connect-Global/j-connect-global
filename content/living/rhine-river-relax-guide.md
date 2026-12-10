@@ -1,16 +1,16 @@
 ---
 id: "T005"
-title: "ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる"
+title: "ライン川の日帰り旅行｜ケルンの河畔とバハラッハの列車・船の選び方"
 slug: "rhine-river-relax-guide"
 category: "観光"
 tags: ["ライン川", "散歩", "Mittelrhein", "鉄道", "船"]
-summary: "ライン川を、都市の生活、城と通行税、ワイン、文学、世界遺産、現代の水運が重なる文化景観として紹介。一般旅行者向けに区間ごとの魅力を案内します。"
+summary: "半日ならケルン旧市街の川辺、一日ならバハラッハへ。RB26と季節運航の船をどう組み合わせるか、帰路の決め方、右岸と左岸で間違いやすい駅名を紹介します。"
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-11-30"
-last_verified: "2026-07-19"
-next_review: "2026-09-01"
+updated_at: "2026-12-10"
+last_verified: "2026-12-10"
+next_review: "2027-04-02"
 canonical_url: "/germany/ja/living/rhine-river-relax-guide/"
 related_articles: ["nrw-nature-relax-guide", "cologne-city-guide", "duesseldorf-city-guide"]
 official_sources:
@@ -28,14 +28,30 @@ official_sources:
     url: "https://www.romantischer-rhein.de/service/unterwegs-im-tal-oepnv"
   - title: "Rheinsteig：Siebengebirge区間"
     url: "https://www.rheinsteig.de/rheinsteig/rheinsteig-etappen/rheinsteig-etappen-siebengebirge"
-image_caption: "画像：J-Connect編集部。ライン川中流域の文化景観を題材にしたAI生成の編集イメージ。特定の城や町の実景ではありません。"
-image_url: "/assets/img/living/rhine-river-relax-guide-cover-v2.webp"
-image_alt: "ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）"
+image_caption: "ライン川の岸辺とぶどう畑（2024年撮影）｜J-Connect編集部撮影"
+image_url: "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
+image_alt: "ライン川沿いに連なるぶどう畑の斜面"
+image: "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
 ---
 
-# ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる
+# ライン川の日帰り旅行｜ケルンの河畔とバハラッハの列車・船の選び方
 
-ライン川沿いには、川辺の遊歩道、古城、ぶどう畑の斜面、ワインの村が続いています。この記事では、ケルンやデュッセルドルフの川辺から、ジーベンゲビルゲ、リンツ、バハラッハ周辺まで、区間ごとの楽しみ方を紹介します。自分に合う区間を一つ選んで、日帰りや週末に出かけてみてください。
+半日ならケルン中央駅から大聖堂を経て旧市街側の川辺へ。一日使えるなら、バハラッハまで列車で出て古城とぶどう畑のある渓谷を歩けます。船を組み合わせる日は、最初に帰りの列車と、実際に船が出る桟橋を確認してください。
+
+## 冬の行き先と帰り方を決める
+
+:::article-info
+| やりたいこと | 出発前に決めること |
+| --- | --- |
+| 街の川辺を歩く | ケルン中央駅を往復の起点にすれば、船の運航に左右されずに歩けます。 |
+| バハラッハの旧市街へ行く | 左岸のBacharach駅を目的地にして、RB26の当日の運行と帰りの便を確認します。 |
+| ローレライを船から見る | KDの冬便は最少催行人数が条件。運航日、乗船する岸、下船後の帰路を別々に確認します。 |
+:::
+
+たとえばSt. GoarとSt. Goarshausenは別の町で、ライン川を挟んで向かい合います。乗船券にSt. Goarshausenとあるときは、列車の検索にも同じ地名を入れてください。冬便の催行が決まっていない日は、バハラッハの往復を列車で完結させると計画しやすくなります。
+
+- [MittelrheinBahn：RB26の駅と運行変更（2026年12月10日確認）](https://www.mittelrheinbahn.de/de/strecken/linien-fahrplaene/linie/rb-26)
+- [KD：中部ラインの冬季運航条件（同日確認）](https://www.k-d.com/produkt/winterfahrplan-mittelrhein/)
 
 ## 位置関係と基本ルート
 
@@ -78,8 +94,6 @@ image_alt: "ライン川、古城、ぶどう畑、川辺の町をイメージ�
 ワインを飲まない人でも、ぶどう畑の季節、石垣、収穫道、地域料理から文化を味わえます。試飲を旅の目的にせず、土地と仕事の関係を見る選択肢もあります。
 
 ![ライン川を見下ろす斜面に並ぶ葡萄畑](/assets/images/living/rhine-vineyards-slope-editorial-photo.webp "ライン川沿いの斜面に広がる葡萄畑（2024年撮影）（撮影：J-Connect編集部）")
-
-![ライン川の岸辺とぶどう畑の広がる斜面](/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp "ライン川の岸辺とぶどう畑の広がる斜面（2024年撮影）（撮影：J-Connect編集部）")
 
 ## ロマン主義がつくったラインのイメージ
 

@@ -3,8 +3,8 @@ slug: "berlin-wall-history"
 id: "C025"
 content_type: "column"
 category: "季節・文化"
-title: "ベルリンの壁はどこにあった？｜1961年から28年間、155kmの壁と、1989年11月9日の夜"
-summary: "ベルリンの街を東西に分けていた壁は、1961年8月13日に造られ始め、1989年11月9日に開かれました。全長約155km、壁で命を落とした人は少なくとも140人。壁ができた理由、壁の構造、記者会見の「言い間違い」から始まった壁の崩壊、今も残る壁のあとと記念の場所を紹介します。"
+title: "ベルリンの壁はどこにあった？｜地図で探す壁の跡と1989年11月9日の歴史"
+summary: "ベルリンの壁は西ベルリンを約155kmにわたって囲んでいました。国境施設が残るベルナウアー通りと、壁画が続くイーストサイドギャラリーの違いを写真と断面図で紹介します。"
 official_sources:
   - title: "ベルリンの壁財団：ベルリンの壁の歴史"
     url: "https://www.stiftung-berliner-mauer.de/de/ueber-uns/leichte-sprache/geschichte"
@@ -29,29 +29,42 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
-last_verified: "2026-10-29"
+updated_at: "2026-12-10"
+last_verified: "2026-12-10"
 canonical_url: "/germany/ja/events/columns/berlin-wall-history/"
 official_url: "https://www.stiftung-berliner-mauer.de/de/ueber-uns/leichte-sprache/geschichte"
-image: "/assets/img/events/berlin-wall-history.webp"
-image_alt: "ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵"
-image_caption: "AI生成の編集イメージ。ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵。"
-image_credit: "J-Connect"
+image: "/assets/images/events/bernauer-strasse-memorial-2016.webp"
+image_alt: "ベルナウアー通りの保存区間に残る二つの壁と監視塔"
+image_caption: "ベルナウアー通りの国境施設跡（2016年撮影）"
+image_credit: "Wikimedia Commons / Domaine public / CC0 1.0"
 ---
 
-# ベルリンの壁はどこにあった？｜1961年から28年間、155kmの壁と、1989年11月9日の夜
+# ベルリンの壁はどこにあった？｜地図で探す壁の跡と1989年11月9日の歴史
 
-ベルリンの街を歩いていると、道路や歩道に、2列に並んだ石畳の線が続いているのを見かけることがあります。ここが、かつてベルリンを東と西に分けていた「ベルリンの壁」の跡です。
+ベルリンの壁は市の中心を横切り、さらに西ベルリンの周囲を取り囲んでいました。壁と壁の間に何があったかを見るならベルナウアー通りへ。壁が開いた後に描かれた絵を見たいなら、シュプレー川沿いのイーストサイドギャラリーへ向かいます。
 
 壁はなぜ造られ、どのように街を分け、1989年11月9日の夜にどうして開いたのか。その流れを順にたどり、今も壁の跡を見られる場所をまとめました。10月3日の「ドイツ統一の日」がなぜ祝日なのかも、この歴史から見えてきます。
+
+## 地図で探す二つの見学先
+
+:::article-info
+| 地図の検索語 | 現地で見るもの |
+| --- | --- |
+| ベルリンの壁記念館（Gedenkstätte Berliner Mauer） | ベルナウアー通りの保存区間。外側の壁と内側の壁の間隔を、下の断面図と見比べる。 |
+| イーストサイドギャラリー（East Side Gallery） | 東駅とオーバーバウム橋の間、約1.3kmの壁画。壁が開いた後に描かれた作品を歩いて見る。 |
+:::
+
+一か所だけ訪れて、当時どう人の移動が遮られていたかを知りたいなら、ベルナウアー通りを選んでください。表紙の写真では、手前と奥の壁の間に監視塔が見えます。
+
+- [ベルリンの壁記念館の公式見学マップ](https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/map)
+- [ベルリンの壁財団：ベルナウアー通り（2026年12月10日確認）](https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/historical-site/bernauer-strasse)
+- [ベルリンの壁財団：イーストサイドギャラリー（同日確認）](https://www.stiftung-berliner-mauer.de/en/east-side-gallery/visit/map-information)
 
 ## 2つのドイツと、1つの街
 
 第二次世界大戦の後、ドイツは西側の国々が支える西ドイツ（ドイツ連邦共和国）と、ソ連が支える東ドイツ（ドイツ民主共和国、DDR）に分かれました。首都ベルリンも東西に分けられ、西ベルリンは、東ドイツの中に浮かぶ「島」のような街になりました。
 
 連邦政治教育センターによると、1950年代、東ドイツから西ドイツへ逃れる人は後を絶たず、その多くがベルリンを通って西側へ向かいました（[連邦政治教育センター：1961年 ベルリンの壁の建設](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/337560/1961-bau-der-berliner-mauer/)）。働き手が減り続けることを恐れた東ドイツは、人の流れを止めるために、街を物理的に分ける決断をしました。
-
-![ベルリンの歴史を伝えるコンクリート壁と彩色のイメージ](/assets/images/events/berlin-wall-history-scene-20261202.webp "AI生成の編集イメージ。ベルリンの歴史を伝えるコンクリート壁と彩色のイメージ。")
 
 ## 1961年8月13日、壁が造られ始める
 

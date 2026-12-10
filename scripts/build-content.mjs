@@ -468,6 +468,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
+  const layoutPilot = illustrated && item.slug === 'germany-bread-guide';
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
   const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
@@ -493,7 +494,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">' : ''}${layoutPilot ? '\n  <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261210a">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -544,13 +545,17 @@ ${indent(tocLinks, 4)}
 </section>` : '';
   const opening = bodyHtml.match(/^<p>[\s\S]*?<\/p>/);
   const introduction = opening ? opening[0] : `<p>${escapeHtml(item.summary)}</p>`;
-  return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide">
+  // Opt in exactly one existing bilingual article; expand only after visual approval.
+  const layoutPilot = item.slug === 'germany-bread-guide';
+  const pilotPoints = layoutPilot ? '<section class="reader-pilot-points" aria-labelledby="reader-pilot-points-title"><p id="reader-pilot-points-title"><strong>この記事のポイント</strong></p><ul><li>12種類のパンを写真・味・食感から見分ける</li><li>小麦・ライ麦・全粒粉などの表示を読み解く</li><li>食べ合わせ・パン屋での選び方・保存方法を知る</li></ul></section>' : '';
+  const pilotMore = layoutPilot ? '<a class="reader-pilot-more" href="/germany/ja/living/">生活・手続きの記事をもっと見る <span aria-hidden="true">›</span></a>' : '';
+  return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide${layoutPilot ? ' reader-pilot' : ''}">
     <nav class="reader-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="${escapeAttribute(config.hubUrl)}">${escapeHtml(config.label)}</a><span aria-hidden="true">›</span>${escapeHtml(item.category)}</nav>
     <div class="reader-layout">
       <article class="article-content-shell">
 ${indent(renderStandardArticleHeader(type, item), 8)}
         ${hero}
-        <div class="reader-intro">${introduction}</div>${type === 'learn-german' ? `\n        ${renderLearnToolLinks('start')}` : ''}
+        <div class="reader-intro">${introduction}</div>${pilotPoints ? `\n        ${pilotPoints}` : ''}${type === 'learn-german' ? `\n        ${renderLearnToolLinks('start')}` : ''}
         <div class="reader-text">
 ${indent(renderArticleToc(toc), 10)}
           <div class="article-body">${opening ? bodyHtml.slice(opening[0].length) : bodyHtml}
@@ -565,7 +570,7 @@ ${indent(renderArticleToc(toc), 10)}
         ${desktopContents ? `<aside class="article-sidebar" aria-label="記事補助情報">
 ${indent(desktopContents, 10)}
         </aside>` : ''}
-        ${sidebar ? `<aside class="reader-related" aria-label="関連記事"><h2>関連記事</h2>${sidebar}</aside>` : ''}
+        ${sidebar ? `<aside class="reader-related" aria-label="関連記事"><h2>関連記事</h2>${sidebar}${pilotMore}</aside>` : ''}
       </div>` : ''}
     </div>
   </main>`;

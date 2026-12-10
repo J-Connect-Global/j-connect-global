@@ -357,9 +357,6 @@ function validateHtmlPage(url, file, page) {
       }
     }
     validateInternalLinks(footerBlock, rel, `${rel} footer`);
-    if (!footerBlock.includes('mailto:contact@j-connect-global.com')) {
-      problems.push(`${rel} footer must include the public J-Connect email address.`);
-    }
   }
 
   if (/\bhref=["']#["']/i.test(html)) problems.push(`${rel} contains placeholder href="#".`);

@@ -263,6 +263,7 @@ def main():
     parser.add_argument("--limit", type=int, default=0, help="Pre-reserved character allowance for this invocation")
     parser.add_argument("--migration-limit", type=int, default=0, help="Additional character allowance for existing B2–C2 audio")
     parser.add_argument("--checkpoint", action="store_true", help="Push durable progress to the audio store during generation")
+    parser.add_argument("--allow-missing-required", action="store_true", help="Publish available clips when the monthly quota is exhausted; missing clips use browser speech")
     args = parser.parse_args()
     required = inventory()
     entries = inventory(include_existing_advanced=True)
@@ -291,7 +292,11 @@ def main():
         if count > args.limit:
             parser.error("Missing clips exceed the reserved character allowance")
         args.store.mkdir(parents=True, exist_ok=True)
-        generate(list(required_missing.items()), args.store, args.checkpoint)
+        try:
+            generate(list(required_missing.items()), args.store, args.checkpoint)
+        except MonthlyLimitReached:
+            print("Monthly audio allowance reached while generating required clips; retry after the allowance resets.", flush=True)
+            raise SystemExit(75)
         pending = advanced_jobs(missing, required_keys, min(args.migration_limit, args.limit - count))
         try:
             generate(pending, args.store, args.checkpoint)
@@ -302,8 +307,10 @@ def main():
         if args.checkpoint and (pending or required_missing):
             checkpoint(args.store)
         return
-    if required_missing:
+    if required_missing and not args.allow_missing_required:
         parser.error("Publication requires a playable MP3 for every target")
+    if required_missing:
+        print(f"Monthly quota fallback: {len(required_missing)} required clips will use browser speech until generation resumes.", flush=True)
     dest = ROOT / "assets/audio/de"
     ready = sorted(unique.keys() - missing.keys())
     for i in range(0, len(ready), 128):

@@ -2093,7 +2093,7 @@
       "子連れ旅行",
       "鉄道旅行"
     ],
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 222,
     "hub_visible": true,
     "search_visible": true,
@@ -10874,7 +10874,7 @@
     "slug": "germany-political-system-guide",
     "url": "/germany/ja/living/germany-political-system-guide/",
     "markdown_path": "/content/living/germany-political-system-guide.md",
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 999,
     "hub_visible": true,
     "search_visible": true,

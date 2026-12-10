@@ -2911,6 +2911,7 @@ function updateHome(datasets) {
 
   const seasonal = selection('events', config.seasonal);
   const rhine = selection('living', config.rhine);
+  const travel = selection('living', config.travel);
   const bread = selection('living', config.bread);
   const event = selection('events', config.event);
   const news = homeNewsItems(datasets.events, 3).map((item) => {
@@ -2930,7 +2931,7 @@ function updateHome(datasets) {
     'home-news': news.join('\n'),
     'home-featured': [bread, rhine, event].map(card).filter(Boolean).join('\n'),
     'home-living': config.living.map((slot) => card(selection('living', slot))).filter(Boolean).join('\n'),
-    'home-travel': photoLink(rhine, false),
+    'home-travel': photoLink(travel, false),
     'home-learn-german': config.language.map((slot) => card(selection('learn-german', slot))).filter(Boolean).join('\n')
   };
   for (const [marker, content] of Object.entries(panels)) {

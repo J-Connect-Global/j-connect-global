@@ -10868,5 +10868,84 @@
     ],
     "image_caption": "AI生成の編集イメージ。冬の住宅街でクリスマスツリーを回収場所に運ぶ住民。",
     "image_credit": "J-Connect"
+  },
+  {
+    "id": "L591",
+    "slug": "germany-political-system-guide",
+    "url": "/germany/ja/living/germany-political-system-guide/",
+    "markdown_path": "/content/living/germany-political-system-guide.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "living",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（AI照合）2026-12-10：Bundestag、Bundeswahlleiterin、Bundesrat、EU Commissionの公式資料に照合",
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-06-10"
+    },
+    "title": "ドイツの政治の仕組み完全ガイド｜選挙・議会・政府・州とEUを図でやさしく解説",
+    "category": "役所・滞在",
+    "summary": "ドイツ政治の全体像を初心者向けの立体模型と図で解説。連邦・州・自治体、二つの票、連立政権、連邦議会と連邦参議院、法律の成立、EUとの関係、日本人の選挙権まで一冊でわかります。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-10",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
+    "next_review": "2027-06-10",
+    "canonical_url": "/germany/ja/living/germany-political-system-guide/",
+    "tags": [
+      "ドイツ政治",
+      "選挙",
+      "連邦議会",
+      "連邦参議院",
+      "連立政権",
+      "州",
+      "EU",
+      "初心者"
+    ],
+    "related_articles": [
+      "einbuergerung-germany-japanese"
+    ],
+    "official_sources": [
+      {
+        "title": "ドイツ連邦議会｜基本法",
+        "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+      },
+      {
+        "title": "ドイツ連邦議会｜役割と権力分立",
+        "url": "https://www.bundestag.de/parlament/aufgaben-197186"
+      },
+      {
+        "title": "連邦選挙管理官｜2025年以降の連邦議会選挙制度",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/informationen-waehler/wahlsystem.html"
+      },
+      {
+        "title": "ドイツ連邦議会｜法律の制定",
+        "url": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu"
+      },
+      {
+        "title": "ドイツ連邦議会｜首相の選出",
+        "url": "https://www.bundestag.de/parlament/aufgaben/kanzlerwahl"
+      },
+      {
+        "title": "連邦参議院｜州の参加",
+        "url": "https://www.bundesrat.de/"
+      },
+      {
+        "title": "連邦選挙管理官｜EU市民の選挙権",
+        "url": "https://www.bundeswahlleiterin.de/service/glossar/u/unionsbuerger.html"
+      },
+      {
+        "title": "欧州委員会｜EU法の種類",
+        "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en"
+      }
+    ],
+    "image": "/assets/img/living/germany-political-system-guide.webp",
+    "image_alt": "連邦議会、州議会、自治体と住民のつながりを表現した立体模型",
+    "image_caption": "AI生成の編集イメージ。連邦・州・自治体のつながりを立体模型で表現。実際の建物や人物の再現ではありません。",
+    "image_credit": "J-Connect"
   }
 ]

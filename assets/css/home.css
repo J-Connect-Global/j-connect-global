@@ -128,6 +128,10 @@ main.home-editorial {
 .home-featured .home-card-credit-group > .home-photo-credit {
   margin: 4px 4px 0;
 }
+/* Reserve the same footer space on neighboring cards so their bottoms align. */
+.home-featured .home-card-grid > .home-card {
+  margin-bottom: calc(4px + 1.08rem);
+}
 .home-featured .home-photo-credit > summary {
   color: var(--home-muted);
   font-size: .72rem;
@@ -169,6 +173,7 @@ main.home-editorial {
   .home-news h2, .home-featured h2, .home-section-title h2 { padding-left: 11px; }
   .home-news h2::before, .home-featured h2::before, .home-section-title h2::before { width: 4px; }
   .home-card-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
+  .home-featured .home-card-grid > .home-card { margin-bottom: 0; }
   .home-card-copy { padding: 6px 16px 7px 8px; }
   .home-card-copy strong, .home-news-item strong { font-size: .92rem; }
   .home-card-copy > small, .home-news-item time { font-size: .76rem; }

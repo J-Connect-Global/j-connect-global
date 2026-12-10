@@ -2374,8 +2374,8 @@ function updateLearnGermanHub(items) {
     const item = published.find((entry) => entry.slug === slug);
     if (!item) return '';
     return `<a class="scene-card" href="${escapeAttribute(item.url)}">
-  <div class="scene-photo"><img ${renderArticleImageAttributes(image, alt, 'article-card-image', 'eager')}>${credit ? `<small>${escapeHtml(credit)}</small>` : ''}</div>
-  <div class="scene-copy"><span class="scene-tag">${escapeHtml(item.category)} · ${escapeHtml(item.level.join(' / '))}</span><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(cue)}</p></div>
+  <div class="scene-photo"><img ${renderArticleImageAttributes(image, alt, 'article-card-image', 'eager')}></div>
+  <div class="scene-copy"><span class="scene-tag">${escapeHtml(item.category)} · ${escapeHtml(item.level.join(' / '))}</span><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(cue)}</p>${credit ? `<small class="scene-photo-credit">${escapeHtml(credit)}</small>` : ''}</div>
 </a>`;
   });
   html = replaceMarkedDivContent(html, 'learn-scene-cards', /<div class="scene-cards"[^>]*>/, scenes.join('\n'), 6);

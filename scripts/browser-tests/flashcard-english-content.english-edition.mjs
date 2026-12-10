@@ -62,7 +62,11 @@ test("the English practical deck shows reviewed content and keeps the original G
     englishSession: "de-ja",
     originalSessionExists: false
   });
-  await page.locator("a[data-edition]").click();
+  const [navigation] = await Promise.all([
+    page.waitForRequest(request => request.isNavigationRequest() && new URL(request.url()).pathname === japaneseRoute),
+    page.locator("a[data-edition]").click()
+  ]);
+  expect(new URL(navigation.url()).searchParams.get("deck")).toBe(originalDeck);
   await expect(page).toHaveURL(url => url.pathname === japaneseRoute && url.searchParams.get("deck") === originalDeck);
   await expect(page.locator("#flashcardsSetup")).toBeVisible();
   await expect(page.locator("#flashcardsError")).toBeHidden();

@@ -9,8 +9,14 @@
   const ORIGINAL_PRACTICAL_DECK = "a1-practical-50";
   const editionLink = document.querySelector(".edition-link[data-edition]");
   if (editionLink?.lang === "ja") {
-    editionLink.dataset.editionDeckFrom = ENGLISH_PRACTICAL_DECK;
-    editionLink.dataset.editionDeckTo = ORIGINAL_PRACTICAL_DECK;
+    // The shared link handler first copies the current page's query.
+    document.addEventListener("click", event => {
+      if (!editionLink.contains(event.target)) return;
+      const paired = new URL(editionLink.href);
+      if (paired.searchParams.get("deck") !== ENGLISH_PRACTICAL_DECK) return;
+      paired.searchParams.set("deck", ORIGINAL_PRACTICAL_DECK);
+      editionLink.href = paired.href;
+    });
   }
   const DATA_BASE = "/assets/data/learn-german/flashcards/";
   const INVENTORY_SCRIPT_URL = "/assets/js/learn-german-flashcards-inventory.js?v=vocabulary-sheet-20261021";

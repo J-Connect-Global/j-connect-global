@@ -1381,7 +1381,7 @@ test('language article opening stays compact in both editions on desktop', async
   }
 });
 
-test('featured home cards retain working images and inline accessible photo credit', async ({ page }) => {
+test('featured home cards keep their photo credit below the image', async ({ page }) => {
   for (const locale of ['ja', 'en']) {
     await openRoute(page, `/germany/${locale}/`);
     const section = page.locator('.home-featured');
@@ -1394,12 +1394,17 @@ test('featured home cards retain working images and inline accessible photo cred
     const credit = section.locator('.home-photo-credit');
     const trigger = credit.locator('summary');
     await expect(trigger).toBeVisible();
-    await expect(trigger).toHaveCSS('font-size', '0px');
-    await expect(credit).toHaveCSS('position', 'absolute');
+    expect(await trigger.evaluate(node => parseFloat(getComputedStyle(node).fontSize))).toBeGreaterThan(0);
+    await expect(credit).toHaveCSS('position', 'static');
+    const imageBox = await images.last().boundingBox();
+    const triggerBox = await trigger.boundingBox();
+    expect(triggerBox.y).toBeGreaterThanOrEqual(imageBox.y + imageBox.height);
     const bounds = await cards.evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().bottom));
     expect(Math.max(...bounds) - Math.min(...bounds)).toBeLessThan(2);
     await trigger.click();
     await expect(credit.locator('a').first()).toBeVisible();
+    const expandedBox = await credit.locator('.article-photo-credit').boundingBox();
+    expect(expandedBox.y).toBeGreaterThanOrEqual(imageBox.y + imageBox.height);
     await trigger.click();
     await expect(credit.locator('a').first()).toBeHidden();
     await assertNoHorizontalOverflow(page);

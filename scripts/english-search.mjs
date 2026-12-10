@@ -22,6 +22,7 @@ const indexLabels = {
   'J-Connect Germanyについて': 'About J-Connect Germany',
   'ホーム': 'Home',
   'REWE Media Center / ©REWE／Christoph Große / 編集目的の利用許諾': 'REWE Media Center / ©REWE/Christoph Große / Licensed for editorial use',
+  'in.Stuttgart公式プレスギャラリー / in.Stuttgart / Thomas Niedermüller / 公式プレス写真（編集用途限定）': 'in.Stuttgart official press gallery / in.Stuttgart / Thomas Niedermüller / Official press photograph (editorial use only)',
   'Wikimedia Commons / Mattes（写真）、Iste Praetor（色調整） / Public domain': 'Wikimedia Commons / Mattes (photograph), Iste Praetor (colour adjustment) / Public domain'
 };
 

@@ -5,14 +5,33 @@
   const endpoint = sources?.communityDataEndpoint;
   const id = () => crypto.randomUUID();
   const secret = () => [...crypto.getRandomValues(new Uint8Array(32))].map(b => b.toString(16).padStart(2, '0')).join('');
+  const unavailable = "This feature is currently unavailable.";
+  const replyErrors = {
+    INVALID_INPUT: "Check your entries and try again.",
+    PUBLIC_CONTACT: "Remove email addresses and private links before posting a public reply.",
+    INVALID_ACCESS: "We could not verify this request. Reload the page and try again.",
+    RATE_LIMITED: "Too many requests. Wait a while and try again.",
+    CLOSED: "This post is closed to new replies.",
+    SELF_CONTACT: "You cannot contact yourself about your own post."
+  };
+  function replyErrorMessage(error) {
+    if (document.documentElement.lang === 'en' && Object.hasOwn(error, 'code')) {
+      return Object.hasOwn(replyErrors, error.code) ? replyErrors[error.code] : unavailable;
+    }
+    return error.message;
+  }
   async function api(action, values = {}) {
-    if (!endpoint) throw new Error("This feature is currently unavailable.");
+    if (!endpoint) throw new Error(unavailable);
     const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 25000);
     try {
       const response = await fetch(endpoint, { method: 'POST', body: new URLSearchParams({ action, ...values }), credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal });
       if (!response.ok) throw new Error("Connection failed. Please try again later.");
       const data = await response.json();
-      if (!data.ok) { const error = new Error(data.error || "This feature is currently unavailable."); error.code = data.code; throw error; }
+      if (!data.ok) {
+        const error = new Error(data.error || unavailable);
+        error.code = data.code;
+        throw error;
+      }
       return data;
     } catch (error) {
       if (error.name === 'AbortError' || error instanceof TypeError) throw new Error("We could not confirm the response. Resend without changing your input to avoid creating a duplicate.");
@@ -37,7 +56,10 @@
     const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: Uint8Array.from(salt.match(/../g), h => parseInt(h, 16)), iterations: 600000 }, material, 256);
     return [...new Uint8Array(bits)].map(b => b.toString(16).padStart(2, '0')).join('');
   }
-  const summary = reply => '#' + reply.number + ' ' + reply.nickname + "Tell me about “" + String(reply.body).replace(/\s+/g, ' ').slice(0, 36) + "”";
+  function summary(reply) {
+    const snippet = String(reply.body).replace(/\s+/g, ' ').slice(0, 36);
+    return '#' + reply.number + ' ' + reply.nickname + " · “%s”".replace('%s', () => snippet);
+  }
   function scrollTo(el, focus) { el.scrollIntoView({ behavior: 'instant', block: 'start' }); if (focus) focus.focus({ preventScroll: true }); }
   function parsedReplies(root, postId) {
     return [...root.querySelectorAll('[data-reply-id]')].map(card => ({ id: card.dataset.replyId, post_id: postId, number: Number(card.dataset.replyNumber), reply_to: card.dataset.replyTo || '', reply_to_number: Number(card.dataset.replyToNumber || 0),
@@ -49,7 +71,7 @@
     const send = node('button', "Submit report"); send.type = 'submit'; const status = node('p'); status.setAttribute('role', 'status'); form.append(label, send, status); card.append(form); input.focus(); const opened = Date.now();
     form.addEventListener('submit', async event => { event.preventDefault(); send.disabled = true;
       try { await api('communityReport', { kind: 'reply', id: reply.id, reason: input.value, form_started_at: String(opened), website: '' }); status.textContent = "Your report has been received."; input.disabled = true; }
-      catch (error) { status.textContent = error.message; send.disabled = false; }
+      catch (error) { status.textContent = replyErrorMessage(error); send.disabled = false; }
     });
   }
   function deleteForm(card, reply, refresh) {
@@ -62,7 +84,7 @@
     form.addEventListener('submit', async event => { event.preventDefault(); send.disabled = true; status.textContent = "Deleting…";
       try { const challenge = await api('communityReplyDeleteChallenge', { id: reply.id }); const key = await deletionKey(input.value, challenge.salt);
         await api('communityDeleteReply', { id: reply.id, deletion_key: key }); input.value = ''; await refresh(reply.id, true);
-      } catch (error) { status.textContent = error.code === 'INVALID_ACCESS' ? "The deletion password does not match." : error.message; send.disabled = false; }
+      } catch (error) { status.textContent = error.code === 'INVALID_ACCESS' ? "The deletion password does not match." : replyErrorMessage(error); send.disabled = false; }
     });
   }
   async function mount(root, post, initial = {}) {
@@ -171,7 +193,7 @@
           body.input.value = ''; password.input.value = ''; consent.checked = false; draft = null; started = Date.now();
           status.textContent = "Your reply is public. A confirmation email will follow."; const card = [...list.children].find(item => item.id === 'reply-' + data.id); if (card) scrollTo(card);
         }
-      } catch (error) { status.textContent = error.message; }
+      } catch (error) { status.textContent = replyErrorMessage(error); }
       finally { send.disabled = false; }
     });
     updateMode(); render();

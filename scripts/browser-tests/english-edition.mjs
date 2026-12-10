@@ -67,6 +67,9 @@ test('English conversation variants keep the German audio text and switch to rev
   await page.goto('/germany/en/learn-german/conversations/');
   const search = page.locator('[data-conversation-search]');
   await expect(search).toBeEnabled();
+  await search.fill('I’d like to book a haircut. Do you have any availability on Thursday?');
+  await expect(page.locator('[data-conversation-id]:visible')).toHaveCount(1);
+  await expect(page.locator('[data-conversation-id]:visible')).toContainText('Book a haircut');
   await search.fill('Hello. Do you have a haircut appointment available this week?');
   await expect(page.locator('[data-conversation-id]:visible')).toHaveCount(1);
   await expect(page.locator('[data-conversation-id]:visible')).toContainText('Book a haircut');
@@ -141,6 +144,64 @@ test('English Community photo controls label the action and preserve the origina
   const originalAlt = await button.locator('img').getAttribute('alt');
   expect(originalAlt).toContain(post.image_alt);
   await expect(button).toHaveAccessibleName('Enlarge photo ' + originalAlt);
+});
+
+test('English Community replies preserve the selected excerpt and localize server errors', async ({page}) => {
+  const post = reviewedCommunityPost;
+  const reply = {id:'reply-english-fixture', post_id:post.post_id, number:3, nickname:'はな',
+    body:'返信の $& 原文です。', published_at:'2026-12-03T08:30:00Z'};
+  const publicContact = '公開返信にはメールアドレスや個人用リンクを記載しないでください。';
+  const unknownError = 'サーバーからの未登録メッセージ';
+  const actions = [];
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('https://script.google.com/**', route => {
+    const values = new URLSearchParams(route.request().postData() || '');
+    const action = values.get('action');
+    let response = {ok:false, code:'UNRECOGNIZED_ERROR', error:unknownError};
+    if (action === 'communityMessagingStatus') {
+      response = {ok:true, messaging_version:'fixture', public_replies:true, private_conversations:true, inline_replies:true, instant_publish:true};
+    } else if (action === 'communityPublicReplies') {
+      response = {ok:true, replies:[reply]};
+    } else if (action === 'communityCreateReply') {
+      actions.push({action, replyTo:values.get('reply_to')});
+      response = {ok:false, code:'PUBLIC_CONTACT', error:publicContact};
+    } else if (action === 'communityReport') {
+      actions.push({action});
+    }
+    return route.fulfill({json:response, headers:{'access-control-allow-origin':'*'}});
+  });
+
+  const card = page.locator('#reply-' + reply.id);
+  const composer = page.locator('[data-cm-form]');
+  await page.goto(post.detail_url.replace('/ja/', '/en/'));
+  await expect(composer.getByLabel('Nickname',{exact:true})).toBeEnabled();
+  await card.getByRole('button', {name:'Reply',exact:true}).click();
+  await expect(composer.getByLabel('Reply to',{exact:true})).toHaveValue('#3 はな · “返信の $& 原文です。”');
+  await expect(card.locator('.cm-body')).toHaveText(reply.body);
+  await composer.getByLabel('Nickname',{exact:true}).fill('Reply fixture');
+  await composer.getByLabel('Notification email address (hidden from the other person)').fill('test@example.invalid');
+  await composer.getByLabel('Message',{exact:true}).fill('Reply test message.');
+  await composer.getByLabel('Deletion password (at least 8 characters)').fill('fixture-password');
+  await composer.getByRole('checkbox').check();
+  await composer.getByRole('button',{name:'Send',exact:true}).click();
+  await expect(composer.locator('[data-compose-status]')).toHaveText('Remove email addresses and private links before posting a public reply.');
+  await expect(composer.getByLabel('Message',{exact:true})).toHaveValue('Reply test message.');
+
+  await card.getByRole('button',{name:'Report',exact:true}).click();
+  await card.getByLabel('Reason for reporting').fill('Test report.');
+  await card.getByRole('button',{name:'Submit report'}).click();
+  await expect(card.locator('[data-report-form] [role="status"]')).toHaveText('This feature is currently unavailable.');
+  await expect(card.getByRole('button',{name:'Submit report'})).toBeEnabled();
+
+  await page.goto(post.detail_url);
+  await expect(composer.getByLabel('ニックネーム',{exact:true})).toBeEnabled();
+  await card.getByRole('button',{name:'返信する',exact:true}).click();
+  await expect(composer.getByLabel('返信先',{exact:true})).toHaveValue('#3 はな「返信の $& 原文です。」');
+  await card.getByRole('button',{name:'通報',exact:true}).click();
+  await card.getByLabel('通報理由').fill('通報テスト。');
+  await card.getByRole('button',{name:'通報を送信'}).click();
+  await expect(card.locator('[data-report-form] [role="status"]')).toHaveText(unknownError);
+  expect(actions).toEqual([{action:'communityCreateReply',replyTo:reply.id},{action:'communityReport'},{action:'communityReport'}]);
 });
 
 test('English Community return links use reviewed public post routes and retain the original fallback', async ({page}) => {
@@ -383,7 +444,13 @@ test('English Home preserves original public cards and the mobile menu stays wit
     await expect(job).toContainText('41,000–48,000 EUR (check the listing for the pay period)');
     await expect(job).toHaveAttribute('href', /\/germany\/en\/jobs\/a\/$/);
   }
-  await expect(page.locator('#homeCommunityMini')).toContainText('現地在住の方へ：荷物の受け取り・日本への発送パートナー募集');
+  for (const section of ['#homeCommunityMini', '#homeCommunityCards']) {
+    const post = page.locator(`${section} a[data-post-id]`).first();
+    await expect(post).not.toHaveAttribute('data-public-snapshot-item', 'community');
+    const postTitle = await post.locator('strong').innerText();
+    await expect(post.locator('img')).toHaveAttribute('alt', 'Image for ' + postTitle);
+    await expect(post).toHaveAttribute('href', /\/germany\/en\/community\/posts\//);
+  }
   const menu = page.locator('.site-header .header-category-trigger');
   await expect(menu).toBeInViewport({ratio: 1});
   await menu.click();
@@ -416,6 +483,12 @@ test('English search keeps the query in the browser and opens the corresponding 
   await input.press('Enter');
   await expect(page.locator('#searchMeta')).toContainText('No results');
   expect(new URL(page.url()).search).toBe('');
+  await input.fill('Stuttgart Christmas Market');
+  await input.press('Enter');
+  const stuttgart = page.locator('#searchResults a[href="/germany/en/events/stuttgart-christmas-market-2026-guide/"]');
+  await expect(stuttgart.locator('.search-image-credit')).toHaveText(
+    'in.Stuttgart official press gallery / in.Stuttgart / Thomas Niedermüller / Official press photograph (editorial use only)'
+  );
   await input.fill('Cologne Marathon');
   await input.press('Enter');
   const results = page.locator('#searchResults');
@@ -424,6 +497,32 @@ test('English search keeps the query in the browser and opens the corresponding 
   await expect(page.locator('h1')).toContainText('Cologne Marathon 2026');
   await expect(page.locator('main')).toContainText('3.061 million');
   expect(leaks).toEqual([]);
+});
+
+test('English search keeps the category overview after clearing a pending query', async ({page}) => {
+  const { promise: release, resolve } = Promise.withResolvers();
+  await page.route('**/assets/data/search-index-en.json', async route => {
+    await release;
+    await route.fulfill({
+      json: [{url:'/germany/en/events/', title:'Christmas markets', category:'Events'}]
+    });
+  });
+  await page.goto('/germany/en/search/#q=Christmas');
+  await page.getByRole('button', {name:'Decline'}).click();
+  const status = page.locator('#searchMeta');
+  await expect(status).toHaveText('Searching for “Christmas”…');
+  const input = page.locator('#searchInput');
+  await input.clear();
+  await input.press('Enter');
+  await expect(status).toHaveText('Browse by category or enter a search term.');
+
+  resolve();
+  await page.evaluate(async () => {
+    await searchIndexPromise;
+    await new Promise(resolve => requestAnimationFrame(resolve));
+  });
+  await expect(status).toHaveText('Browse by category or enter a search term.');
+  await expect(page.locator('#searchResults').getByRole('link', {name:'Events'})).toBeVisible();
 });
 
 test('English vacancy lookup opens the matching generated English record', async ({page}) => {

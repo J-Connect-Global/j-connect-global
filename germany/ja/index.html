@@ -568,7 +568,8 @@
 
     function renderHomeCommunityImage(post, { width, height, sizes, thumbnailWidth }) {
       const image = homeCommunityImage(post, thumbnailWidth);
-      return `<img src="${escapeHtml(image)}" alt="${escapeHtml(post._title)} のイメージ" width="${width}" height="${height}" sizes="${sizes}" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">`;
+      const imageLabel = document.documentElement.lang === "en" ? `Image for ${post._title}` : `${post._title} のイメージ`;
+      return `<img src="${escapeHtml(image)}" alt="${escapeHtml(imageLabel)}" width="${width}" height="${height}" sizes="${sizes}" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">`;
     }
 
     function renderLoadError() {

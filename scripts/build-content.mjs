@@ -1256,6 +1256,12 @@ function conversationThumbnail(image) {
   };
 }
 
+function learnDialogueExample(german, japanese, slug) {
+  const template = stripInlineMarkdown(german);
+  const spoken = spokenGermanExample(template, slug);
+  return { template, spoken, translation: spoken ? dialogueJapaneseExample(japanese, spoken) : japanese };
+}
+
 function renderLearnDialogue(rows, context) {
   const ownRoles = [...new Set(rows.filter(([role]) => OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
   const otherRoles = [...new Set(rows.filter(([role]) => !OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
@@ -1283,12 +1289,16 @@ function renderLearnDialogue(rows, context) {
     rows = [...rows.slice(0, variants.insertAt), ...variants.extension, ...rows.slice(variants.insertAt)];
   }
   if (context.conversations && context.item.search_visible && context.item.sitemap_visible) {
+    const basePhrases = originalRows.flatMap(([, german, japanese]) => {
+      const { template, spoken, translation } = learnDialogueExample(german, japanese, context.item.slug);
+      return [...new Set([template, spoken, stripInlineMarkdown(translation)].filter(Boolean))];
+    });
     context.conversations.push({
       id, index, title, sourceTitle: context.item.title, sourceUrl: context.item.url, sourceLink,
       levels: context.item.level, situations: context.item.situation,
       category: context.item.category, scene, ownRoles, otherRoles,
       turns: rows.length, variantCount: variants ? 3 : 1,
-      searchText: [...originalRows.map(row => row.slice(1).map(stripInlineMarkdown).join(' ')), ...(variants?.alternatives.map(set => set.title) || [])].join(' '),
+      searchText: [...basePhrases, ...(variants?.alternatives.map(set => set.title) || [])].join(' '),
       ...conversationThumbnail(variants?.thumbnail || context.item.image_src)
     });
   }
@@ -1300,15 +1310,14 @@ function renderLearnDialogue(rows, context) {
   const citation = `<p class="learn-dialogue-source"><span>掲載記事</span> <a href="${escapeAttribute(sourceLink)}">${escapeHtml(context.item.slug === 'christmas-market-phrases' ? 'クリスマスマーケットのドイツ語' : context.item.title)}</a></p>`;
   const messages = rows.map(([role, german, japanese]) => {
     const own = OWN_DIALOGUE_ROLES.test(role);
-    const template = stripInlineMarkdown(german);
-    const spoken = spokenGermanExample(template, context.item.slug);
+    const { template, spoken, translation } = learnDialogueExample(german, japanese, context.item.slug);
     const spokenAttributes = spoken ? ` data-learn-spoken="${escapeAttribute(spoken)}" data-learn-template="${escapeAttribute(template)}"` : '';
     return `<li class="learn-dialogue-turn${own ? ' is-own' : ''}">
 ${photoRoleplay ? '' : `  ${learnDialogueAvatar(role, own, context)}\n`}  <div class="learn-dialogue-message">
     <span class="learn-dialogue-role">${renderInline(role, context)}</span>
     <div class="learn-dialogue-bubble">
       <p class="learn-dialogue-german" lang="de" data-learn-de${photoRoleplay ? ` data-learn-voice="${own ? 'standard' : 'dialogue'}"` : ''}${spokenAttributes}>${spoken ? escapeHtml(spoken) : renderInline(german, context)}</p>
-      <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(spoken ? dialogueJapaneseExample(japanese, spoken) : japanese, context)}</p>
+      <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(translation, context)}</p>
     </div>
   </div>
 </li>`;

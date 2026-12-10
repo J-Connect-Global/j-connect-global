@@ -705,7 +705,7 @@
       const words = savedSearch.value.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
       const matches = entries.filter(url => {
         const item = index.get(url);
-        const text = [item?.title, item?.description, ...(item?.tags || []), url].join(' ').normalize('NFKC').toLowerCase();
+        const text = [item?.title, item?.jaTitle, item?.description, ...(item?.tags || []), url].join(' ').normalize('NFKC').toLowerCase();
         return (!savedCategory.value || item?.category === savedCategory.value) && words.every(word => text.includes(word));
       });
       if (savedSort.value === 'title') matches.sort((a, b) => articleTitle(index.get(a), a).localeCompare(articleTitle(index.get(b), b), document.documentElement.lang));

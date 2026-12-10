@@ -440,6 +440,38 @@ test('header bookmark menu and My J-Connect find saved articles by category or k
   expect(bounds.x + bounds.width).toBeLessThanOrEqual(360);
 });
 
+test('English My J-Connect finds saved articles by both published titles', async ({ page }) => {
+  const savedKey = 'jconnectLivingSavedArticles';
+  const arrival = '/germany/ja/living/routes/new-arrival/';
+  const englishArrival = '/germany/en/living/routes/new-arrival/';
+  await page.addInitScript(({ key, paths }) => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    localStorage.setItem(key, JSON.stringify(paths));
+  }, { key: savedKey, paths: [arrival, health] });
+  await page.goto(englishMy);
+
+  const saved = page.getByRole('region', { name: 'Saved articles' });
+  const search = saved.getByRole('searchbox', { name: 'Search saved articles' });
+  const category = saved.getByRole('combobox', { name: 'Filter by category' });
+  const articles = saved.locator('.jcr-saved-row');
+  await expect(category).toBeEnabled();
+  await category.selectOption({ label: 'Living in Germany' });
+  await expect(articles).toHaveCount(2);
+
+  const article = saved.getByRole('link', { name: 'New to Germany | Living' });
+  await search.fill('New to Germany | Living');
+  await expect(articles).toHaveCount(1);
+  await expect(article).toHaveAttribute('href', englishArrival);
+
+  await page.setViewportSize({ width: 360, height: 800 });
+  await search.fill('初めてドイツに来た人');
+  await expect(articles).toHaveCount(1);
+  await expect(article).toHaveAttribute('href', englishArrival);
+  expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key)), savedKey)).toEqual([arrival, health]);
+  await article.click();
+  await expect(page).toHaveURL(new RegExp(englishArrival + '$'));
+});
+
 test('home introduces the chatbot, offers themed questions and plays voice only on request', async ({ page }) => {
   await mockEndpoint(page);
   await page.addInitScript(() => {

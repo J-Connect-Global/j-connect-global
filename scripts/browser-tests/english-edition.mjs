@@ -325,7 +325,13 @@ test('a shared English article opens in a fresh browser and switches back to the
 test('English Home preserves original public cards and the mobile menu stays within the viewport', async ({ page }) => {
   await page.goto('/germany/en/');
   await page.getByRole('button', { name: 'Decline' }).click();
-  await expect(page.locator('#homeJobsMini')).toContainText('会計アシスタント（Japanese Desk）');
+  for (const section of ['#homeJobsMini', '#homeJobsCards']) {
+    const job = page.locator(`${section} [data-job-id="a"]`);
+    await expect(job).toContainText('会計アシスタント（Japanese Desk）');
+    await expect(job).not.toHaveAttribute('data-public-snapshot-item', 'jobs');
+    await expect(job).toContainText('41,000–48,000 EUR (check the listing for the pay period)');
+    await expect(job).toHaveAttribute('href', /\/germany\/en\/jobs\/a\/$/);
+  }
   await expect(page.locator('#homeCommunityMini')).toContainText('現地在住の方へ：荷物の受け取り・日本への発送パートナー募集');
   const menu = page.locator('.site-header .header-category-trigger');
   await expect(menu).toBeInViewport({ratio: 1});

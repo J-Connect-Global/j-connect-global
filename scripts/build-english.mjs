@@ -81,8 +81,9 @@ export function originalPublicSnapshots(source, rendered, rewriteUrl) {
       .replace(/(<a\b[^>]*\bclass="[^"]*(?:detail-open-link|card-action)[^"]*"[^>]*>)詳細を見る(<\/a>)/g, '$1View details$2')
       .replace(/(<span class="jobs-card-meta-label">)([^<]*)(<\/span>)/g,
         (_, before, label, after) => before + (recordLabels[label] || label) + after);
+    const snapshot = name === 'home-jobs-mini' || name === 'home-jobs-cards' ? localizePublicJobsPay(original) : original;
     if (!pattern.test(rendered)) throw new Error('Public snapshot missing: ' + name);
-    rendered = rendered.replace(pattern, () => original);
+    rendered = rendered.replace(pattern, () => snapshot);
   }
   return rendered;
 }

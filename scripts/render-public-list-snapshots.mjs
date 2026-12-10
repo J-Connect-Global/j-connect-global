@@ -172,6 +172,18 @@ function salaryLabel(job) {
   return period ? `${period} ${amount}` : `給与額 ${amount}（支給期間は各求人で確認）`;
 }
 
+function englishJobPayCopy(job) {
+  return text(job.salary_label)
+    ? { englishPayNote: getSuppliedPayPeriodNote(job, "en") }
+    : { englishPay: getSalaryLabel(job, "en") };
+}
+
+function englishPayAttribute({ englishPay = "", englishPayNote = "" } = {}) {
+  if (englishPay) return ` data-english-pay-label="${escapeHtml(englishPay)}"`;
+  if (englishPayNote) return ` data-english-pay-note="${escapeHtml(englishPayNote)}"`;
+  return "";
+}
+
 function publicDetail(kind, item) {
   return assertPublicDetailUrl(kind, item.detail_url, item.id || item.post_id || item.job_id);
 }
@@ -253,18 +265,25 @@ function homeCommunityCards(posts) {
   }).join("\n");
 }
 
+function homeJobPay(job, tag) {
+  const salary = salaryLabel(job);
+  return salary
+    ? `<${tag} class="portal3-job-pay"${englishPayAttribute(englishJobPayCopy(job))}>${escapeHtml(salary)}</${tag}>`
+    : "";
+}
+
 function homeJobsMini(jobs) {
   const icons = ["▦", "▥", "▣", "▤"];
   return jobs.slice(0, HOME_LIMIT).map((job, index) => {
     const meta = [
-      job.company_name,
-      job.location || job.city || job.region,
-      salaryLabel(job),
-      job.employment_type
-    ].map(text).filter(Boolean).join("・");
+      escapeHtml(text(job.company_name)),
+      escapeHtml(text(job.location || job.city || job.region)),
+      homeJobPay(job, "span"),
+      escapeHtml(text(job.employment_type))
+    ].filter(Boolean).join("・");
     return `          <a class="portal3-job-mini" href="${escapeHtml(publicDetail("jobs", job))}" data-job-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
             <span class="portal3-job-icon">${icons[index % icons.length]}</span>
-            <span><strong>${escapeHtml(job.position_title || "求人タイトル未設定")}</strong><small>${escapeHtml(meta || "詳細ページで確認してください")}</small></span>
+            <span><strong>${escapeHtml(job.position_title || "求人タイトル未設定")}</strong><small>${meta || "詳細ページで確認してください"}</small></span>
           </a>`;
   }).join("\n");
 }
@@ -273,13 +292,12 @@ function homeJobsCards(jobs) {
   const icons = ["▦", "▥", "▣", "▤"];
   return jobs.slice(0, HOME_LIMIT).map((job, index) => {
     const location = text(job.location || job.city || job.region) || "勤務地未設定";
-    const salary = salaryLabel(job);
     const employment = text(job.employment_type);
     return `        <a class="portal3-job-card" href="${escapeHtml(publicDetail("jobs", job))}" data-job-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
           <span class="portal3-job-icon">${icons[index % icons.length]}</span>
           <strong>${escapeHtml(job.position_title || "求人タイトル未設定")}</strong>
           <small>${escapeHtml([job.company_name, location].map(text).filter(Boolean).join("・"))}</small>
-          ${salary ? `<b>${escapeHtml(salary)}</b>` : ""}
+          ${homeJobPay(job, "b")}
           ${employment ? `<em>${escapeHtml(employment)}</em>` : ""}
         </a>`;
   }).join("\n");
@@ -314,11 +332,9 @@ function communityListCards(posts) {
   }).join("\n");
 }
 
-function jobMetaItem(label, value, { englishPay = "", englishPayNote = "" } = {}) {
-  const payAttribute = englishPay ? ` data-english-pay-label="${escapeHtml(englishPay)}"`
-    : englishPayNote ? ` data-english-pay-note="${escapeHtml(englishPayNote)}"` : "";
+function jobMetaItem(label, value, payCopy) {
   return text(value)
-    ? `<div class="jobs-card-meta-item"><span class="jobs-card-meta-label">${escapeHtml(label)}</span><span class="jobs-card-meta-value"${payAttribute}>${escapeHtml(value)}</span></div>`
+    ? `<div class="jobs-card-meta-item"><span class="jobs-card-meta-label">${escapeHtml(label)}</span><span class="jobs-card-meta-value"${englishPayAttribute(payCopy)}>${escapeHtml(value)}</span></div>`
     : "";
 }
 
@@ -331,9 +347,6 @@ function jobsListCards(jobs) {
     const dateValue = preferredJobDate(job);
     const datePrefix = text(job.last_modified_at || job.updated_at) ? "更新" : text(job.published_at) ? "掲載" : text(job.created_at) ? "作成" : "";
     const date = displayDay(dateValue);
-    const englishPayCopy = text(job.salary_label)
-      ? { englishPayNote: getSuppliedPayPeriodNote(job, "en") }
-      : { englishPay: getSalaryLabel(job, "en") };
     return `        <article class="card job-card jobs-card jc-result-card${index === 0 ? " active" : ""}" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
           <button class="save-button" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="保存する">☆</button>
           <div class="job-card-body">
@@ -349,7 +362,7 @@ function jobsListCards(jobs) {
                 ${jobMetaItem("勤務形態", job.work_style)}
                 ${jobMetaItem("言語", job.language)}
                 ${jobMetaItem("ビザ", job.visa_support)}
-                ${jobMetaItem("給与", salaryLabel(job), englishPayCopy)}
+                ${jobMetaItem("給与", salaryLabel(job), englishJobPayCopy(job))}
               </div>
               <div class="job-chip-row jobs-card-pill-row">${chips.map((chip, chipIndex) => `<span class="job-chip${chipIndex === 0 ? " primary" : ""}">${escapeHtml(chip)}</span>`).join("")}${tags.map((tag) => `<span class="job-chip">${escapeHtml(tag)}</span>`).join("")}</div>
               ${date && datePrefix ? `<div class="jobs-card-date">${datePrefix} ${escapeHtml(date)}</div>` : ""}

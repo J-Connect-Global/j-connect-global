@@ -363,19 +363,19 @@
         <!-- PUBLIC-SNAPSHOT:home-jobs-mini:start -->
           <a class="portal3-job-mini" href="/germany/en/jobs/a/" data-job-id="a" data-public-snapshot-item="jobs">
             <span class="portal3-job-icon">▦</span>
-            <span><strong>会計アシスタント（Japanese Desk）</strong><small>A社 (求人サンプル)・ハンブルク・給与額 41,000–48,000 EUR（支給期間は各求人で確認）・インターン</small></span>
+            <span><strong>会計アシスタント（Japanese Desk）</strong><small>A社 (求人サンプル)・ハンブルク・<span class="portal3-job-pay">41,000–48,000 EUR (check the listing for the pay period)</span>・インターン</small></span>
           </a>
           <a class="portal3-job-mini" href="/germany/en/jobs/b/" data-job-id="b" data-public-snapshot-item="jobs">
             <span class="portal3-job-icon">▥</span>
-            <span><strong>物流オペレーション担当</strong><small>B社 (求人サンプル)・デュッセルドルフ・給与額 48,000–60,000 EUR（支給期間は各求人で確認）・正社員</small></span>
+            <span><strong>物流オペレーション担当</strong><small>B社 (求人サンプル)・デュッセルドルフ・<span class="portal3-job-pay">48,000–60,000 EUR (check the listing for the pay period)</span>・正社員</small></span>
           </a>
           <a class="portal3-job-mini" href="/germany/en/jobs/c/" data-job-id="c" data-public-snapshot-item="jobs">
             <span class="portal3-job-icon">▣</span>
-            <span><strong>サポートエンジニア</strong><small>C社 (求人サンプル)・デュッセルドルフ・給与額 48,000–60,000 EUR（支給期間は各求人で確認）・正社員</small></span>
+            <span><strong>サポートエンジニア</strong><small>C社 (求人サンプル)・デュッセルドルフ・<span class="portal3-job-pay">48,000–60,000 EUR (check the listing for the pay period)</span>・正社員</small></span>
           </a>
           <a class="portal3-job-mini" href="/germany/en/jobs/d/" data-job-id="d" data-public-snapshot-item="jobs">
             <span class="portal3-job-icon">▤</span>
-            <span><strong>営業担当（食品）</strong><small>D社 (求人サンプル)・フランクフルト・給与額 50,000–65,000 EUR（支給期間は各求人で確認）・正社員</small></span>
+            <span><strong>営業担当（食品）</strong><small>D社 (求人サンプル)・フランクフルト・<span class="portal3-job-pay">50,000–65,000 EUR (check the listing for the pay period)</span>・正社員</small></span>
           </a>
 <!-- PUBLIC-SNAPSHOT:home-jobs-mini:end -->
       </div>
@@ -385,28 +385,28 @@
           <span class="portal3-job-icon">▦</span>
           <strong>会計アシスタント（Japanese Desk）</strong>
           <small>A社 (求人サンプル)・ハンブルク</small>
-          <b>給与額 41,000–48,000 EUR（支給期間は各求人で確認）</b>
+          <b class="portal3-job-pay">41,000–48,000 EUR (check the listing for the pay period)</b>
           <em>インターン</em>
         </a>
         <a class="portal3-job-card" href="/germany/en/jobs/b/" data-job-id="b" data-public-snapshot-item="jobs">
           <span class="portal3-job-icon">▥</span>
           <strong>物流オペレーション担当</strong>
           <small>B社 (求人サンプル)・デュッセルドルフ</small>
-          <b>給与額 48,000–60,000 EUR（支給期間は各求人で確認）</b>
+          <b class="portal3-job-pay">48,000–60,000 EUR (check the listing for the pay period)</b>
           <em>正社員</em>
         </a>
         <a class="portal3-job-card" href="/germany/en/jobs/c/" data-job-id="c" data-public-snapshot-item="jobs">
           <span class="portal3-job-icon">▣</span>
           <strong>サポートエンジニア</strong>
           <small>C社 (求人サンプル)・デュッセルドルフ</small>
-          <b>給与額 48,000–60,000 EUR（支給期間は各求人で確認）</b>
+          <b class="portal3-job-pay">48,000–60,000 EUR (check the listing for the pay period)</b>
           <em>正社員</em>
         </a>
         <a class="portal3-job-card" href="/germany/en/jobs/d/" data-job-id="d" data-public-snapshot-item="jobs">
           <span class="portal3-job-icon">▤</span>
           <strong>営業担当（食品）</strong>
           <small>D社 (求人サンプル)・フランクフルト</small>
-          <b>給与額 50,000–65,000 EUR（支給期間は各求人で確認）</b>
+          <b class="portal3-job-pay">50,000–65,000 EUR (check the listing for the pay period)</b>
           <em>正社員</em>
         </a>
 <!-- PUBLIC-SNAPSHOT:home-jobs-cards:end -->
@@ -694,6 +694,7 @@
     const cardRoot = document.getElementById("homeJobsCards");
     if (!dataSources || !jobsShared || !miniRoot || !cardRoot) return;
 
+    const language = document.documentElement.lang;
     const JOBS_STATIC_URL = dataSources.staticData?.jobs || "/assets/data/jobs/jobs.json";
     const STATIC_DATA_TIMEOUT_MS = 5000;
 
@@ -772,7 +773,7 @@
 
       miniRoot.innerHTML = selectedMini.map((job, index) => {
         const href = jobsShared.getJobDetailPath(job);
-        const salary = jobsShared.getSalaryLabel(job);
+        const salary = jobsShared.getSalaryLabel(job, language);
         const detail = [jobMeta(job), salary, job.employment_type].filter(Boolean).join("・");
         return `
           <a class="portal3-job-mini" href="${escapeHtml(href)}" data-job-id="${escapeHtml(job.id)}">
@@ -787,7 +788,7 @@
 
       cardRoot.innerHTML = selectedCards.map((job, index) => {
         const href = jobsShared.getJobDetailPath(job);
-        const salary = jobsShared.getSalaryLabel(job);
+        const salary = jobsShared.getSalaryLabel(job, language);
         const employmentType = String(job.employment_type || "").trim();
         return `
           <a class="portal3-job-card" href="${escapeHtml(href)}" data-job-id="${escapeHtml(job.id)}">

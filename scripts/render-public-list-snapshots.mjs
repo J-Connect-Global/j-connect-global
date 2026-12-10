@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import jobsBrowserModule from "../assets/js/jobs-shared.js";
 import { assertPublicDetailUrl } from "./public-detail-routes.mjs";
 import {
   assertNoPrivateFields,
@@ -18,6 +19,7 @@ const SNAPSHOT_PATHS = Object.freeze({
   communityData: "assets/data/community/posts.json"
 });
 const HOME_LIMIT = 4;
+const { getSalaryLabel, getSuppliedPayPeriodNote } = jobsBrowserModule.JCONNECT_JOBS_SHARED;
 
 function text(value) {
   return String(value ?? "").trim();
@@ -312,9 +314,11 @@ function communityListCards(posts) {
   }).join("\n");
 }
 
-function jobMetaItem(label, value) {
+function jobMetaItem(label, value, { englishPay = "", englishPayNote = "" } = {}) {
+  const payAttribute = englishPay ? ` data-english-pay-label="${escapeHtml(englishPay)}"`
+    : englishPayNote ? ` data-english-pay-note="${escapeHtml(englishPayNote)}"` : "";
   return text(value)
-    ? `<div class="jobs-card-meta-item"><span class="jobs-card-meta-label">${escapeHtml(label)}</span><span class="jobs-card-meta-value">${escapeHtml(value)}</span></div>`
+    ? `<div class="jobs-card-meta-item"><span class="jobs-card-meta-label">${escapeHtml(label)}</span><span class="jobs-card-meta-value"${payAttribute}>${escapeHtml(value)}</span></div>`
     : "";
 }
 
@@ -327,6 +331,9 @@ function jobsListCards(jobs) {
     const dateValue = preferredJobDate(job);
     const datePrefix = text(job.last_modified_at || job.updated_at) ? "更新" : text(job.published_at) ? "掲載" : text(job.created_at) ? "作成" : "";
     const date = displayDay(dateValue);
+    const englishPayCopy = text(job.salary_label)
+      ? { englishPayNote: getSuppliedPayPeriodNote(job, "en") }
+      : { englishPay: getSalaryLabel(job, "en") };
     return `        <article class="card job-card jobs-card jc-result-card${index === 0 ? " active" : ""}" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
           <button class="save-button" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="保存する">☆</button>
           <div class="job-card-body">
@@ -342,7 +349,7 @@ function jobsListCards(jobs) {
                 ${jobMetaItem("勤務形態", job.work_style)}
                 ${jobMetaItem("言語", job.language)}
                 ${jobMetaItem("ビザ", job.visa_support)}
-                ${jobMetaItem("給与", salaryLabel(job))}
+                ${jobMetaItem("給与", salaryLabel(job), englishPayCopy)}
               </div>
               <div class="job-chip-row jobs-card-pill-row">${chips.map((chip, chipIndex) => `<span class="job-chip${chipIndex === 0 ? " primary" : ""}">${escapeHtml(chip)}</span>`).join("")}${tags.map((tag) => `<span class="job-chip">${escapeHtml(tag)}</span>`).join("")}</div>
               ${date && datePrefix ? `<div class="jobs-card-date">${datePrefix} ${escapeHtml(date)}</div>` : ""}

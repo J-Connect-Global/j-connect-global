@@ -3,6 +3,8 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import jobsBrowserModule from "../assets/js/jobs-shared.js";
+import { localizePublicJobsPay } from "./english-jobs.mjs";
 import {
   publicSnapshotItems,
   renderPublicListSnapshots
@@ -194,6 +196,27 @@ function assertEmptyEscapingAndPrivacy() {
     const empty = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false });
     assert.match(snapshot(empty.html.community, "community-list"), /現在公開中の投稿はありません/);
     assert.match(snapshot(empty.html.jobs, "jobs-list"), /現在公開中の求人はありません/);
+
+    const suppliedPay = "給与額 2,450 EUR（支給期間は各求人で確認）";
+    const suppliedWithUnknownPeriod = "3,000 EUR — 求人原文";
+    const payPeriodNote = " (check the listing for the pay period)";
+    const numericJob = job("numeric-pay", { salary_min_eur: 41000, salary_max_eur: 48000 });
+    const suppliedJob = job("supplied-pay", { salary_label: suppliedPay });
+    const suppliedUnknownJob = job("supplied-pay-unknown-period", { salary_label: suppliedWithUnknownPeriod });
+    fs.writeFileSync(jobsFile, `${JSON.stringify(payload([numericJob, suppliedJob, suppliedUnknownJob]), null, 2)}\n`, "utf8");
+    const paySnapshot = snapshot(renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html.jobs, "jobs-list");
+    const localizedPay = localizePublicJobsPay(paySnapshot);
+    const { getSalaryLabel } = jobsBrowserModule.JCONNECT_JOBS_SHARED;
+    assert.match(localizedPay, /<span class="jobs-card-meta-value">41,000–48,000 EUR \(check the listing for the pay period\)<\/span>/);
+    assert.ok(localizedPay.includes(`<span class="jobs-card-meta-value">${suppliedPay}</span>`));
+    assert.ok(paySnapshot.includes(`>${suppliedWithUnknownPeriod}</span>`));
+    assert.ok(localizedPay.includes(`<span class="jobs-card-meta-value">${suppliedWithUnknownPeriod}${payPeriodNote}</span>`));
+    assert.equal(getSalaryLabel(numericJob, "en"), "41,000–48,000 EUR (check the listing for the pay period)");
+    assert.equal(getSalaryLabel({ salary_min_eur: 16, salary_unit: "HOUR" }, "en"), "16 EUR or more per hour");
+    assert.equal(getSalaryLabel({ salary_max_eur: 60, salary_unit: "DAY" }, "en"), "60 EUR or less per day");
+    assert.equal(getSalaryLabel(suppliedJob, "en"), suppliedPay);
+    assert.equal(getSalaryLabel(suppliedUnknownJob, "en"), suppliedWithUnknownPeriod + payPeriodNote);
+    fs.writeFileSync(jobsFile, `${JSON.stringify(payload([]), null, 2)}\n`, "utf8");
 
     const unsafeMarkupPost = community("safe-post", {
       title: "<script>alert(1)</script>",

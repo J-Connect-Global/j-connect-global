@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { parse, serialize } from 'parse5';
 import { directoryTemplate } from './english-directory-templates.mjs';
 import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
-import { localizeListingScript } from './english-jobs.mjs';
+import { localizeListingScript, localizePublicJobsPay } from './english-jobs.mjs';
 import { buildEnglishScripts, englishScriptUrl, localizeScript } from './english-ui.mjs';
 import { buildEnglishIllustrations, checkEnglishIllustrations, englishIllustrationUrl, englishIllustrationSrcset } from './english-illustrations.mjs';
 
@@ -59,7 +59,7 @@ export function originalPublicSnapshots(source, rendered, rewriteUrl) {
     const pattern = new RegExp('<!-- PUBLIC-SNAPSHOT:' + name + ':start -->[\\s\\S]*?<!-- PUBLIC-SNAPSHOT:' + name + ':end -->');
     // Only structural UI labels and links may be localised. Preserve the
     // complete escaped record markup, not a string-to-string translation map.
-    const original = block
+    const original = (name === 'jobs-list' ? localizePublicJobsPay(block) : block)
       .replace(/href="([^"]+)"/g, (_, href) => 'href="' + rewriteUrl(href) + '"')
       .replace(/(<button\b[^>]*\bclass="[^"]*\bsave-button\b[^"]*"[^>]*\baria-label=")(保存する|保存を解除)(")/g,
         (_, before, label, after) => before + (label === '保存する' ? 'Save post' : 'Remove from saved posts') + after)

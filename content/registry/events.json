@@ -2786,7 +2786,7 @@
     "content_type": "news",
     "category": "交通・車",
     "title": "DBの2027年ダイヤが予約開始｜家族券99.99ユーロとNRW―ベルリン工事の注意点",
-    "summary": "DBの2027年ダイヤは12月13日開始。新しい家族向け往復券、定期券の値下げ、国際列車の拡充と、工事で約80分延びるNRW―ベルリン移動を生活者向けに整理します。",
+    "summary": "DBの2027年ダイヤは12月13日開始。NRW―ベルリンのICEは迂回が続き、ブラウンシュヴァイク停車が増えます。ハンブルク―NRWのICE Sprinterや家族向け往復券も紹介します。",
     "official_sources": [
       {
         "title": "Deutsche Bahn：2027年ダイヤと新商品",
@@ -2795,6 +2795,14 @@
       {
         "title": "Deutsche Bahn：家族券の対象人数・年齢条件と新料金案内",
         "url": "https://www.bahn.de/info/neue-angebote"
+      },
+      {
+        "title": "Deutsche Bahn：12月6日の2027年ダイヤ追加発表（2026年12月10日確認）",
+        "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180"
+      },
+      {
+        "title": "Deutsche Bahn：ハノーファー―ベルリンの迂回・所要時間（2026年12月10日確認）",
+        "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065470"
       }
     ],
     "related_articles": [
@@ -2820,7 +2828,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-10",
     "last_verified": "2026-10-19",
     "canonical_url": "/germany/ja/events/news/db-2027-timetable-family-ticket/",
     "official_url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322",

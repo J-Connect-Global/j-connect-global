@@ -4,8 +4,12 @@ id: "N025"
 content_type: "news"
 category: "医療・健康"
 title: "【2027年】ドイツの健康保険料は上がる？ 追加保険料率「平均2.9%据え置き」の意味と乗り換え方"
-summary: "2027年の公的医療保険の追加保険料率は、計算上の平均が2.9%で据え置きの見通しです。ただし実際の率は加入先ごとに決まり、2026年7月からは値上げのお知らせの手紙も義務ではなくなりました。負担差の計算例、特別解約権、乗り換えの手順を整理します。"
+summary: "ドイツ連邦保健省は2027年の公的医療保険の平均追加保険料率を2.9%と正式に定めました。実際に払う率は加入先の保険組合が決めます。負担差の計算例、値上げ時の特別解約権、乗り換え手順を整理します。"
 official_sources:
+  - title: "連邦保健省：2027年の平均追加保険料率を2.9%に決定（2026年10月30日）"
+    url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+  - title: "連邦公示誌：2027年の平均追加保険料率の正式告示（BAnz AT 30.10.2026 B5）"
+    url: "https://www.bundesanzeiger.de/pub/publication/tPXJ5AsM19q8OdbYtDH/content/tPXJ5AsM19q8OdbYtDH/BAnz%20AT%2030.10.2026%20B5.pdf"
   - title: "連邦保健省：GKV推計委員会の結果「平均追加保険料率は安定」（2026年10月14日）"
     url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz"
   - title: "連邦保健省：公的医療保険の保険料（Beiträge）"
@@ -24,17 +28,17 @@ related_articles: ["health-insurance-guide", "germany-january-2027-changes", "ta
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
-event_date: "2026-11-01までに2027年の平均追加保険料率を告示"
+event_date: "2026-10-30 2027年の平均追加保険料率2.9%を告示"
 next_review: "2026-12-15"
 tags: ["健康保険", "公的医療保険", "追加保険料", "Zusatzbeitrag", "保険組合", "乗り換え", "2027年", "ドイツ生活", "手取り"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-26"
-updated_at: "2026-10-26"
+updated_at: "2026-12-10"
 last_verified: "2026-10-26"
 canonical_url: "/germany/ja/events/news/health-insurance-zusatzbeitrag-2027/"
-official_url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz"
+official_url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
 image: "/assets/img/events/health-insurance-zusatzbeitrag-2027.webp"
 image_alt: "医療保険の選択肢を自宅で比較する夫婦"
 image_caption: "AI生成の編集イメージ。医療保険の選択肢を自宅で比較する夫婦。"
@@ -43,7 +47,7 @@ image_credit: "J-Connect"
 
 # 【2027年】ドイツの健康保険料は上がる？ 追加保険料率「平均2.9%据え置き」の意味と乗り換え方
 
-ドイツの公的医療保険（GKV）で、2027年の「追加保険料率（Zusatzbeitrag）」の目安が発表されました。計算上の平均は2.9%で、2026年と同じ「据え置き」です。ただ、実際に給与から引かれる率は加入している保険組合（Krankenkasse）ごとに決まるため、「自分の保険料も変わらない」とは限りません。
+2027年の公的医療保険（GKV）の平均追加保険料率は2.9%です。連邦保健省が10月30日に正式告示しました。給与から実際に引かれる額は、加入先の保険組合（Krankenkasse）の料率で計算します。
 
 この記事は、ドイツで公的医療保険に加入して働く方、その家族、これから加入する方に向けたものです。発表の中身、手取りへの影響の計算例、保険組合が値上げしたときに使える「特別解約権」と乗り換えの手順を、法律の条文に沿って整理します（2026年10月26日時点）。
 
@@ -51,7 +55,7 @@ image_credit: "J-Connect"
 
 公的医療保険の財政を見通す「推計委員会（Schätzerkreis）」が2026年10月13日・14日に会合を開き、2027年の収支見通しをまとめました。連邦保健省（BMG）はこれを受け、10月14日に「平均追加保険料率は来年も安定する」と発表しています（[連邦保健省](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz)）。
 
-| 項目 | 2027年の見通し |
+| 項目 | 10月14日の推計と10月30日の決定 |
 | --- | --- |
 | 医療基金（Gesundheitsfonds）の収入 | 3,207億ユーロ（連邦補助131.5億ユーロを含む） |
 | 保険組合の支出 | 3,781億ユーロ（前年比約3%増） |
@@ -61,7 +65,7 @@ image_credit: "J-Connect"
 
 連邦保健省によると、据え置きの主な理由は、2026年7月に成立した「GKV保険料率安定化法（GKV-BStabG）」です。この法律は2027年の保険組合の支出を最大150億ユーロ抑える内容で、7月30日に施行されています（[連邦保健省：法律の経過](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gkv-beitragssatzstabilisierungsgesetz)）。
 
-なお、2.9%という数字は、法律上は連邦保健省が**11月1日までに連邦官報（Bundesanzeiger）で告示**して確定します（[SGB V §242a](https://www.gesetze-im-internet.de/sgb_5/__242a.html)）。10月26日時点で参照した範囲では、正式な告示はまだ確認できていません。
+社会法典第5編第242a条に基づく正式告示は、2026年10月30日付の連邦公示誌に掲載されています。2027年の平均2.9%はそこで確定しました。
 
 ![健康保険と家計の費用を比較する机の上の書類と電卓](/assets/images/events/health-insurance-zusatzbeitrag-2027-scene-20261202.webp "AI生成の編集イメージ。健康保険と家計の費用を比較する机の上の書類と電卓。")
 
@@ -174,7 +178,7 @@ image_credit: "J-Connect"
 
 ## いつ、どこで確認すればいい？
 
-各保険組合の2027年の率は、例年12月ごろから年末にかけて発表されます。中には、すでに据え置きを表明した組合や、引き下げを検討していると報じられた組合もありますが、大半はまだ決まっていません（10月26日時点）。
+2027年に自分が支払う率を知るには、加入先が案内する変更日と新しい追加保険料率を確認してください。保険組合ごとに決定・公表時期が異なります。
 
 - **公式の一覧**：GKV-Spitzenverband の[保険組合一覧](https://www.gkv-spitzenverband.de/service/krankenkassenliste/krankenkassen.jsp)で、全組合の現在の追加保険料率を比べられます。表示されるのはその日時点で有効な率です。
 - **加入先のウェブサイトやアプリ**：手紙での通知義務はなくなったため、年末に自分で一度チェックします。
@@ -209,8 +213,10 @@ image_credit: "J-Connect"
 
 今回の追加保険料率は公的医療保険の話で、民間医療保険の保険料には直接関係しません。民間保険の保険料改定は、契約先からの通知で確認してください。
 
-## 参考情報（2026年10月26日参照）
+## 公式情報・参考資料
 
+- [連邦保健省：2027年の平均追加保険料率を2.9%に決定（2026年10月30日）](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt)
+- [連邦公示誌：2027年の平均追加保険料率の正式告示（BAnz AT 30.10.2026 B5）](https://www.bundesanzeiger.de/pub/publication/tPXJ5AsM19q8OdbYtDH/content/tPXJ5AsM19q8OdbYtDH/BAnz%20AT%2030.10.2026%20B5.pdf)
 - [連邦保健省：GKV推計委員会の結果（2026年10月14日）](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz)
 - [連邦保健省：公的医療保険の保険料](https://www.bundesgesundheitsministerium.de/beitraege)
 - [連邦保健省：GKV保険料率安定化法](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gkv-beitragssatzstabilisierungsgesetz)

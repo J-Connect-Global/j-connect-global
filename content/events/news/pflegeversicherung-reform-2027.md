@@ -6,6 +6,8 @@ category: "医療・健康"
 title: "ドイツの介護保険が改革へ｜子どものいない人は2027年から上乗せ0.9％、扶養の配偶者にも負担案"
 summary: "ドイツ政府は、公的介護保険の財政を立て直すための改革法案（介護再編法）を閣議決定しました。保険料率3.6％は据え置く一方、子どものいない人の上乗せを2027年1月から0.6％から0.9％へ引き上げ、2028年からは扶養に入っている配偶者の分にも上乗せを求める案です。手取りへの影響の計算例と、今後の流れを整理します。"
 official_sources:
+  - title: "連邦議会：介護再編法案の保健委員会採択（2026年12月9日発表）"
+    url: "https://www.bundestag.de/presse/hib/kurzmeldungen-1244188"
   - title: "連邦保健省：介護再編法を閣議決定"
     url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
   - title: "連邦政府：閣議で介護再編法"
@@ -21,13 +23,13 @@ city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
 event_date: "2027-01-01 施行予定（連邦議会の議決が必要）"
-next_review: "2026-12-15"
+next_review: "2026-12-11"
 tags: ["介護保険", "社会保険", "保険料", "子どものいない人", "扶養", "配偶者", "2027年", "手取り", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-10"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/pflegeversicherung-reform-2027/"
 official_url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
@@ -127,7 +129,11 @@ image_credit: "J-Connect"
 
 ## まだ決定ではない：今後の流れ
 
-今回まとまったのは政府の**法案**で、まだ法律として決まったわけではありません。連邦議会は2026年11月5日に、この法案を審議する予定です（[連邦議会](https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076)）。審議の中で、上乗せの率や例外の条件が変わる可能性があります。
+2026年12月9日、連邦議会の保健委員会は介護再編法案の修正版を採択しました。修正には、介護者が一時的に介護を代わってもらう給付（Verhinderungspflege）の維持や、すでに介護等級1の認定を受けている人の負担軽減給付（Entlastungsbetrag）に関する経過措置が含まれます。
+
+連邦議会本会議の採決予定は12月11日です。本文の料率と計算例は当初の政府案に基づきます。実際の適用条件は議決後の法案と公布された条文で確認してください。
+
+[連邦議会：介護再編法案の保健委員会採択（2026年12月9日発表）](https://www.bundestag.de/presse/hib/kurzmeldungen-1244188) ／ [連邦議会：本会議の日程](https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076)
 
 消費者団体や労働組合は、配偶者の分への上乗せが収入の少ない家庭の負担になるとして、反対や見直しを求めています。
 
@@ -139,12 +145,13 @@ image_credit: "J-Connect"
 
 2027年1月からのそのほかの変更は「[【2027年1月から】ドイツで何が変わる？](/germany/ja/events/news/germany-january-2027-changes/)」でまとめています。
 
-## 参考情報（2026年10月29日参照）
+## 制度案と審議の公式資料
 
+- [連邦議会：介護再編法案の保健委員会採択（2026年12月9日発表）](https://www.bundestag.de/presse/hib/kurzmeldungen-1244188)
 - [連邦保健省：介護再編法を閣議決定](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz)
 - [連邦政府：閣議で介護再編法](https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862)
 - [連邦保健省：介護再編法（PNOG）のよくある質問](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog)
 - [連邦保健省：介護再編法の政府案（PDF）](https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Gesetze_und_Verordnungen/GuV/P/Kabinett-GE_Pflegeneuordnungsgesetz_PNOG.pdf)
 - [連邦議会：介護保険の再編を審議](https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076)
 
-本記事は2026年10月29日時点の公開情報をもとにしています。法案は連邦議会で審議中で、内容は変わる可能性があります。計算例は概算で、実際の金額は保険組合や給与の条件によって異なります。
+審議状況は2026年12月10日確認。計算例は概算で、実際の金額は保険組合や給与の条件によって異なります。

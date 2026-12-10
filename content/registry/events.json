@@ -3120,7 +3120,7 @@
     },
     "title": "【2027年】ドイツの健康保険料は上がる？ 追加保険料率「平均2.9%据え置き」の意味と乗り換え方",
     "category": "医療・健康",
-    "summary": "2027年の公的医療保険の追加保険料率は、計算上の平均が2.9%で据え置きの見通しです。ただし実際の率は加入先ごとに決まり、2026年7月からは値上げのお知らせの手紙も義務ではなくなりました。負担差の計算例、特別解約権、乗り換えの手順を整理します。",
+    "summary": "ドイツ連邦保健省は2027年の公的医療保険の平均追加保険料率を2.9%と正式に定めました。実際に払う率は加入先の保険組合が決めます。負担差の計算例、値上げ時の特別解約権、乗り換え手順を整理します。",
     "published_at": "2026-10-26",
     "last_verified": "2026-10-26",
     "tags": [
@@ -3134,7 +3134,7 @@
       "ドイツ生活",
       "手取り"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "health-insurance-guide",
       "germany-january-2027-changes",
@@ -3144,9 +3144,17 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-11-01までに2027年の平均追加保険料率を告示",
-    "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz",
+    "event_date": "2026-10-30 2027年の平均追加保険料率2.9%を告示",
+    "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
     "official_sources": [
+      {
+        "title": "連邦保健省：2027年の平均追加保険料率を2.9%に決定（2026年10月30日）",
+        "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+      },
+      {
+        "title": "連邦公示誌：2027年の平均追加保険料率の正式告示（BAnz AT 30.10.2026 B5）",
+        "url": "https://www.bundesanzeiger.de/pub/publication/tPXJ5AsM19q8OdbYtDH/content/tPXJ5AsM19q8OdbYtDH/BAnz%20AT%2030.10.2026%20B5.pdf"
+      },
       {
         "title": "連邦保健省：GKV推計委員会の結果「平均追加保険料率は安定」（2026年10月14日）",
         "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz"
@@ -5122,7 +5130,7 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-15"
+      "next_review_due": "2026-12-11"
     },
     "title": "ドイツの介護保険が改革へ｜子どものいない人は2027年から上乗せ0.9％、扶養の配偶者にも負担案",
     "category": "医療・健康",
@@ -5140,7 +5148,7 @@
       "手取り",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "health-insurance-zusatzbeitrag-2027",
       "germany-january-2027-changes",
@@ -5151,6 +5159,10 @@
     "event_date": "2027-01-01 施行予定（連邦議会の議決が必要）",
     "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz",
     "official_sources": [
+      {
+        "title": "連邦議会：介護再編法案の保健委員会採択（2026年12月9日発表）",
+        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244188"
+      },
       {
         "title": "連邦保健省：介護再編法を閣議決定",
         "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
@@ -5271,11 +5283,11 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-15"
+      "next_review_due": "2026-12-11"
     },
-    "title": "ドイツの住宅手当が2027年に見直しへ｜2年ごとの引き上げを止め、暖房費の分を半分に",
+    "title": "ドイツの住宅手当（Wohngeld）2027年改正案｜委員会が暖房費加算の半減案を撤回",
     "category": "住まい",
-    "summary": "ドイツ政府は、家賃の負担を助ける住宅手当（Wohngeld）の法律を改正する案を連邦議会に出しました。2027年1月に予定されていた支給額の定期的な引き上げを見送り、暖房費の分を半分にする一方、収入の計算の手続きを簡単にする内容です。誰に関係するのか、何が変わるのか、連邦参議院の批判と今後の流れを整理します。",
+    "summary": "ドイツ連邦議会の委員会は2026年12月9日、住宅手当（Wohngeld）の暖房費加算を半減する案を撤回しました。2027年1月に予定されていた定期改定を一度見送る案は残り、12月11日に本会議で採決予定です。",
     "published_at": "2026-10-29",
     "last_verified": "2026-10-29",
     "tags": [
@@ -5288,7 +5300,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "germany-rent-law-reform-furnished-2026",
       "rent-apartment-germany",
@@ -5297,9 +5309,17 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2027-01-01 施行予定（連邦議会の議決と連邦参議院の同意が必要）",
-    "official_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1222360",
+    "event_date": "2026-12-11 連邦議会本会議で採決予定",
+    "official_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244236",
     "official_sources": [
+      {
+        "title": "連邦議会：住宅手当削減案の委員会修正（2026年12月9日発表）",
+        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244236"
+      },
+      {
+        "title": "連邦議会：住宅手当法改正案の本会議日程",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714"
+      },
       {
         "title": "連邦議会：連邦政府が住宅手当を見直し（2026年10月5日）",
         "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1222360"
@@ -5437,7 +5457,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-11-01",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "tax-id-steuernummer-steuerklasse",
       "germany-january-2027-changes",
@@ -5448,6 +5468,10 @@
     "event_date": "2026-12-31 2022年分の任意の申告の期限",
     "official_url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022",
     "official_sources": [
+      {
+        "title": "ELSTER：アカウント登録と本人確認（2026年12月10日確認）",
+        "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_registrierung"
+      },
       {
         "title": "ELSTER：2022年分の所得税申告の手引き（申告の期限・申告義務）",
         "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022"

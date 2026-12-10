@@ -730,15 +730,21 @@ test("article hero frames preserve category-specific ratios and article alignmen
 
 test("articles expose public dates without internal review metadata", async ({ page }) => {
   await openRoute(page, "/germany/ja/living/hamburg-weekend-trip/");
-  const freshness = page.locator(".article-freshness");
-  await expect(freshness).toBeVisible();
-  await expect(freshness.locator('time.article-date--published[datetime="2026-06-29"]')).toHaveText("公開: 2026-06-29");
-  await expect(freshness.locator('time.article-date--updated[datetime="2026-08-31"]')).toHaveText("最終更新: 2026-08-31");
-  await expect(freshness.locator("time")).toHaveCount(2);
+  const edition = page.locator(".article-header--standard .article-edition");
+  await expect(edition).toBeVisible();
+  await expect(edition).toHaveText("最終更新 2026-08");
+  await expect(edition.locator('time')).toHaveCount(1);
+  await expect(edition.locator('time')).toHaveAttribute('datetime', '2026-08-31');
+  await expect(page.locator('.article-freshness')).toHaveCount(0);
+  await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute('content', '2026-06-29');
+  await expect(page.locator('meta[property="article:modified_time"]')).toHaveAttribute('content', '2026-08-31');
+  const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
+  expect(schemas.join('')).toMatch(/"datePublished"\s*:\s*"2026-06-29"/);
+  expect(schemas.join('')).toMatch(/"dateModified"\s*:\s*"2026-08-31"/);
   await expect(page.locator("body")).not.toContainText("最終確認");
   await expect(page.locator("body")).not.toContainText("次回確認");
   await activateDarkMode(page);
-  await assertWcagTextContrast(page, ".article-freshness", "article freshness in dark mode");
+  await assertWcagTextContrast(page, ".article-header--standard .article-edition", "article edition in dark mode");
   await assertRouteReady(page);
 });
 
@@ -1349,7 +1355,7 @@ test('language article opening stays compact in both editions on desktop', async
     const summary = opening.locator('.article-summary');
     await expect(summary).toBeVisible();
     await expect(summary).toHaveCSS('max-width', 'none');
-    await expect(opening.locator('.article-ai-notice')).toBeHidden();
+    await expect(page.locator('.article-ai-notice, .article-freshness')).toHaveCount(0);
     await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
     const [openingBox, summaryBox] = await Promise.all([opening.boundingBox(), summary.boundingBox()]);
     expect(Math.abs(openingBox.width - summaryBox.width)).toBeLessThan(2);
@@ -1357,7 +1363,22 @@ test('language article opening stays compact in both editions on desktop', async
     await assertNoHorizontalOverflow(page);
   }
   await openRoute(page, '/germany/ja/living/rent-apartment-germany/');
-  await expect(page.locator('.article-opening-context .article-ai-notice')).toBeVisible();
+  await expect(page.locator('.article-ai-notice, .article-freshness')).toHaveCount(0);
+  await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/events/news/afd-first-state-premier-saxony-anhalt-2026/`);
+    const article = page.locator('.article-content-shell');
+    await expect(article.locator('.article-opening-context, .article-summary, .article-ai-notice, .article-freshness')).toHaveCount(0);
+    const firstParagraph = article.locator('.article-body > p').first();
+    await expect(firstParagraph).toBeVisible();
+    const lead = (await firstParagraph.innerText()).trim();
+    expect(lead.length).toBeGreaterThan(50);
+    await expect(article.getByText(lead, { exact: true })).toHaveCount(1);
+    await expect(article.locator('.article-header--standard .article-ai-link')).toBeVisible();
+    await expect(article.locator('.article-hero-media figcaption')).toBeVisible();
+    await expect(page.locator('.official-source-section')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
 });
 
 test('featured home cards retain working images and inline accessible photo credit', async ({ page }) => {

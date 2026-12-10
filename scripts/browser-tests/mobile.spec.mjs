@@ -432,7 +432,7 @@ test('language article opening stays compact in both editions on mobile', async 
     const summary = opening.locator('.article-summary');
     await expect(summary).toBeVisible();
     await expect(summary).toHaveCSS('max-width', 'none');
-    await expect(opening.locator('.article-ai-notice')).toBeHidden();
+    await expect(page.locator('.article-ai-notice, .article-freshness')).toHaveCount(0);
     await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
     const [openingBox, summaryBox] = await Promise.all([opening.boundingBox(), summary.boundingBox()]);
     expect(Math.abs(openingBox.width - summaryBox.width)).toBeLessThan(2);
@@ -440,5 +440,20 @@ test('language article opening stays compact in both editions on mobile', async 
     await assertNoHorizontalOverflow(page);
   }
   await openRoute(page, '/germany/ja/living/rent-apartment-germany/');
-  await expect(page.locator('.article-opening-context .article-ai-notice')).toBeVisible();
+  await expect(page.locator('.article-ai-notice, .article-freshness')).toHaveCount(0);
+  await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/events/news/afd-first-state-premier-saxony-anhalt-2026/`);
+    const article = page.locator('.article-content-shell');
+    await expect(article.locator('.article-opening-context, .article-summary, .article-ai-notice, .article-freshness')).toHaveCount(0);
+    const firstParagraph = article.locator('.article-body > p').first();
+    await expect(firstParagraph).toBeVisible();
+    const lead = (await firstParagraph.innerText()).trim();
+    expect(lead.length).toBeGreaterThan(50);
+    await expect(article.getByText(lead, { exact: true })).toHaveCount(1);
+    await expect(article.locator('.article-header--standard .article-ai-link')).toBeVisible();
+    await expect(article.locator('.article-hero-media figcaption')).toBeVisible();
+    await expect(page.locator('.official-source-section')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
 });

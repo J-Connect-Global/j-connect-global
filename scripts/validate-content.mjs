@@ -430,23 +430,33 @@ function validateOfficialSourceOutput(html, item, relPath) {
   }
 }
 
-function visibleArticleFreshnessEntries(item) {
-  const publishedAt = String(item.published_at || '').trim();
-  const updatedAt = String(item.updated_at || '').trim();
-  const hasDistinctUpdate = Boolean(updatedAt && updatedAt !== publishedAt);
-  const entries = [];
-
-  if (publishedAt) entries.push({ kind: 'published', label: '公開', value: publishedAt });
-  if (hasDistinctUpdate) entries.push({ kind: 'updated', label: '最終更新', value: updatedAt });
-
-  return entries;
-}
-
 function validateVisibleArticleFreshness(html, item, relPath) {
-  const freshness = html.match(/<span\b[^>]*\bclass=["']article-freshness["'][^>]*>[\s\S]*?<\/span>/i)?.[0] || '';
-  // These guides intentionally keep dates in machine metadata and their detailed
-  // timetable, while presenting a shorter header. Other articles retain the
-  // existing visible publication/update-date requirement.
+  // The hero-to-body opening no longer repeats publication metadata. Keep
+  // the existing short header date and verify full dates in structured data.
+  if (/\bclass=["'][^"']*\barticle-freshness\b/.test(html)) {
+    problems.push(`${relPath} exposes duplicate full publication metadata.`);
+  }
+  if (/\bclass=["'][^"']*\barticle-ai-notice\b/.test(html)) {
+    problems.push(`${relPath} exposes the removed generic AI notice.`);
+  }
+  if (!html.includes('class="article-ai-link"')) {
+    problems.push(`${relPath} missing the compact AI policy link.`);
+  }
+  if (item.published_at && !html.includes(`"datePublished":"${item.published_at}"`)) {
+    problems.push(`${relPath} missing JSON-LD publication date.`);
+  }
+  const summary = html.match(/<p class="article-summary">([\s\S]*?)<\/p>/)?.[1];
+  const opening = html.match(/<div class="article-body">\s*<p>([\s\S]*?)<\/p>/)?.[1];
+  const normalize = value => String(value).replace(/<\/?(?:strong|em|b|i)>/gi, '').replace(/\s+/g, ' ').trim();
+  if (summary && opening && normalize(summary) === normalize(opening)) {
+    problems.push(`${relPath} duplicates the first body paragraph in the visible summary.`);
+  }
+  if (['news', 'column'].includes(item.content_type)) {
+    const context = html.match(/<div class="article-opening-context">[\s\S]*?(?=<div class="article-body">)/)?.[0] || '';
+    if (/(?:対象地域|種別)[:：]/.test(context)) {
+      problems.push(`${relPath} exposes redundant news/column opening metadata.`);
+    }
+  }
   const compactGuideHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug)
     && item.url === `/germany/ja/events/${item.slug}/`;
   if (compactGuideHeader) {
@@ -464,22 +474,14 @@ function validateVisibleArticleFreshness(html, item, relPath) {
       problems.push(`${relPath} compact header must retain JSON-LD datePublished: ${item.published_at}.`);
     }
   } else {
-    const expected = visibleArticleFreshnessEntries(item);
-    if (!freshness) {
-      problems.push(`${relPath} missing visible article freshness metadata.`);
-      return;
-    }
-
-    const actualTimeCount = (freshness.match(/<time\b/gi) || []).length;
-    if (actualTimeCount !== expected.length) {
-      problems.push(`${relPath} emits ${actualTimeCount} visible freshness dates; expected ${expected.length}.`);
-    }
-
-    for (const entry of expected) {
-      const expectedTime = `<time class="article-date article-date--${entry.kind}" datetime="${entry.value}">${entry.label}: ${entry.value}</time>`;
-      if (!freshness.includes(expectedTime)) {
-        problems.push(`${relPath} missing visible ${entry.label} date: ${entry.value}.`);
-      }
+    const published = String(item.published_at || '').trim();
+    const updated = String(item.updated_at || '').trim();
+    const value = updated && updated !== published ? updated : published;
+    const label = updated && updated !== published ? '最終更新' : '公開';
+    const month = /^\d{4}-\d{2}-\d{2}$/.test(value) ? value.slice(0, 7) : value;
+    const header = html.match(/<header\b[^>]*\bclass=["'][^"']*\barticle-header\b[^"']*["'][^>]*>[\s\S]*?<\/header>/i)?.[0] || '';
+    if (value && !header.includes(`<span class="article-edition"><span>${label}</span> <time datetime="${value}">${month}</time></span>`)) {
+      problems.push(`${relPath} missing compact header date: ${value}.`);
     }
   }
 

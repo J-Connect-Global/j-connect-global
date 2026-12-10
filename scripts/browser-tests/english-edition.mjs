@@ -396,7 +396,15 @@ test('English woodland article preserves image provenance, dates and the corresp
   await page.goto('/germany/en/events/columns/germany-autumn-forest-walk/#写真の出典');
   await page.getByRole('button', { name: 'Decline' }).click();
   await expect(page.locator('main h1')).toContainText('Walking the same German woodland path through autumn');
-  await expect(page.locator('.article-opening-context .article-freshness')).toContainText('Published: 18 September 2026');
+  const edition = page.locator('.article-header--standard .article-edition');
+  await expect(edition).toBeVisible();
+  await expect(edition).toHaveText('Published 2026-09');
+  await expect(edition.locator('time')).toHaveAttribute('datetime', '2026-09-18');
+  await expect(page.locator('.article-freshness, .article-ai-notice')).toHaveCount(0);
+  await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute('content', '2026-09-18');
+  const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
+  expect(schemas.join('')).toMatch(/"datePublished"\s*:\s*"2026-09-18"/);
+  await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
   await expect(page.locator('main')).toContainText('Düppeler Forst');
   await expect(page.locator('main')).toContainText('Baumberge');
   await expect(page.locator('main')).toContainText('Gehrden');

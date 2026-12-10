@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { parse, serialize } from 'parse5';
 import { directoryTemplate } from './english-directory-templates.mjs';
 import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
-import { localizeListingScript } from './english-jobs.mjs';
+import { localizeListingScript, localizePublicJobsPay } from './english-jobs.mjs';
 import { buildEnglishScripts, englishScriptUrl, localizeScript } from './english-ui.mjs';
 import { buildEnglishIllustrations, checkEnglishIllustrations, englishIllustrationUrl, englishIllustrationSrcset } from './english-illustrations.mjs';
 
@@ -59,7 +59,7 @@ export function originalPublicSnapshots(source, rendered, rewriteUrl) {
     const pattern = new RegExp('<!-- PUBLIC-SNAPSHOT:' + name + ':start -->[\\s\\S]*?<!-- PUBLIC-SNAPSHOT:' + name + ':end -->');
     // Only structural UI labels and links may be localised. Preserve the
     // complete escaped record markup, not a string-to-string translation map.
-    const original = block
+    const original = (name === 'jobs-list' ? localizePublicJobsPay(block) : block)
       .replace(/href="([^"]+)"/g, (_, href) => 'href="' + rewriteUrl(href) + '"')
       .replace(/(<button\b[^>]*\bclass="[^"]*\bsave-button\b[^"]*"[^>]*\baria-label=")(保存する|保存を解除)(")/g,
         (_, before, label, after) => before + (label === '保存する' ? 'Save post' : 'Remove from saved posts') + after)
@@ -99,8 +99,11 @@ function render(source, catalog, missing, home, publicRecord = false) {
     if (key === '）。') return text.replace('）。', '.');
     if (key === '。') return text.replace('。', '.');
     if (key === '、') return text.replace('、', ', ');
-    if (!japanese.test(key)) return text;
-    let result = catalog[key] ?? shared[key];
+    // Reviewed page-level entries can include dates, prices and punctuation
+    // written without Japanese script. Never infer translations for such text.
+    const reviewed = Object.hasOwn(catalog, key) ? catalog[key] : undefined;
+    if (!japanese.test(key)) return reviewed ? text.replace(key, () => reviewed) : text;
+    let result = reviewed ?? shared[key];
     if (!result) {
       const match = key.match(/^(.+?)( \| J-Connect Germany| のイメージ)$/);
       if (match && catalog[match[1]]) {

@@ -337,17 +337,17 @@
   },
   {
     "id": "T001",
-    "title": "デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方",
+    "title": "デュッセルドルフ半日観光｜中央駅から日本人街・旧市街・ライン川へ",
     "slug": "duesseldorf-city-guide",
     "category": "観光",
-    "summary": "デュッセルドルフを日本人街、ケーニヒスアレー、旧市街、ライン川という異なる都市文化から紹介。在住者にも旅行者にも役立つ街歩きガイドです。",
+    "summary": "中央駅から日本人街、ケーニヒスアレー、旧市街のブルク広場まで歩く半日コース。地図と現地写真で道順を確認し、日曜の買い物や雨の日の船舶博物館を計画できます。",
     "url": "/germany/ja/living/duesseldorf-city-guide/",
     "markdown_path": "/content/living/duesseldorf-city-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
     "tags": [
       "デュッセルドルフ",
       "日本人街",
@@ -369,39 +369,27 @@
     ],
     "official_sources": [
       {
-        "title": "Visit Düsseldorf：Little Tokyo",
+        "title": "Visit Düsseldorf：日本人街の店舗と地図（2026年12月10日確認）",
         "url": "https://www.visitduesseldorf.de/erleben/sehenswertes/little-tokyo-duesseldorf"
       },
       {
-        "title": "Visit Düsseldorf：Little Tokyo Map",
-        "url": "https://www.visitduesseldorf.de/_Resources/Persistent/91698292dfbbdc276b61f057dd07db75a7a783ac/LittleTokyoMap_EN.pdf"
+        "title": "デュッセルドルフ市：船舶博物館の住所・開館時間（2026年12月10日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/einrichtung/62291/show"
       },
       {
-        "title": "Rheinbahn：チケット・運賃",
-        "url": "https://www.rheinbahn.de/tickets-und-tarife"
-      },
-      {
-        "title": "VRR：eezy.nrw",
-        "url": "https://www.vrr.de/en/tickets-fares/eezynrw/"
-      },
-      {
-        "title": "Rheinbahn：バリアフリー",
+        "title": "Rheinbahn：段差のない駅と停留所（2026年12月10日確認）",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
-      },
-      {
-        "title": "Düsseldorf市：環境ゾーン",
-        "url": "https://www.duesseldorf.de/kfz/feinstaub/faq-und-rechtliches"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-01"
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-03-10"
     },
-    "image_alt": "デュッセルドルフ観光ガイドの記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会",
+    "image_caption": "ブルク広場の城塔と聖ランベルトゥス教会｜J-Connect編集部撮影",
     "travel": {
       "regions": [
         "germany"
@@ -412,7 +400,8 @@
       "durations": [
         "day"
       ]
-    }
+    },
+    "image": "/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp"
   },
   {
     "id": "T002",
@@ -499,17 +488,17 @@
   },
   {
     "id": "T003",
-    "title": "アーヘン日帰り観光｜皇帝の都の歴史と名物菓子を味わう",
+    "title": "アーヘン日帰り観光｜大聖堂の見学時間から組み立てる旧市街の歩き方",
     "slug": "aachen-day-trip",
     "category": "観光",
-    "summary": "アーヘンを皇帝都市、温泉地、国境の街という三つの背景から紹介。大聖堂、旧市街、名物菓子を味わう日帰り旅行を文化中心に案内します。",
+    "summary": "中央駅からエリーゼンブルンネン、大聖堂、市庁舎へ。平日と日曜の見学時間、12月13日・20日の例外、礼拝中に回れる広場とプリンテンの休憩を案内します。",
     "url": "/germany/ja/living/aachen-day-trip/",
     "markdown_path": "/content/living/aachen-day-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
     "tags": [
       "アーヘン",
       "日帰り旅行",
@@ -558,11 +547,11 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2026-12-21"
     },
-    "image_alt": "アーヘン日帰り旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "アーヘン大聖堂の外観",
+    "image_caption": "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影",
     "travel": {
       "regions": [
         "germany"
@@ -577,7 +566,8 @@
       "image": "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp",
       "image_alt": "アーヘンの旧市街から見上げる大聖堂",
       "image_credit": "J-Connect編集部撮影"
-    }
+    },
+    "image": "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
   },
   {
     "id": "T-THERME",
@@ -769,17 +759,17 @@
   },
   {
     "id": "T005",
-    "title": "ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる",
+    "title": "ライン川の日帰り旅行｜ケルンの河畔とバハラッハの列車・船の選び方",
     "slug": "rhine-river-relax-guide",
     "category": "観光",
-    "summary": "ライン川を、都市の生活、城と通行税、ワイン、文学、世界遺産、現代の水運が重なる文化景観として紹介。一般旅行者向けに区間ごとの魅力を案内します。",
+    "summary": "半日ならケルン旧市街の川辺、一日ならバハラッハへ。RB26と季節運航の船をどう組み合わせるか、帰路の決め方、右岸と左岸で間違いやすい駅名を紹介します。",
     "url": "/germany/ja/living/rhine-river-relax-guide/",
     "markdown_path": "/content/living/rhine-river-relax-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
     "tags": [
       "ライン川",
       "散歩",
@@ -832,10 +822,10 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-01"
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-04-02"
     },
-    "image_caption": "画像：J-Connect編集部。ライン川中流域の文化景観を題材にしたAI生成の編集イメージ。特定の城や町の実景ではありません。",
+    "image_caption": "ライン川の岸辺とぶどう畑（2024年撮影）｜J-Connect編集部撮影",
     "travel": {
       "regions": [
         "germany"
@@ -848,12 +838,13 @@
         "day"
       ],
       "order": 4,
-      "image": "/assets/img/living/rhine-river-relax-guide-cover-v2.webp",
-      "image_alt": "ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）",
-      "image_credit": "AI生成イメージ"
+      "image": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp",
+      "image_alt": "ライン川沿いに連なるぶどう畑の斜面",
+      "image_credit": "J-Connect編集部撮影"
     },
-    "image_url": "/assets/img/living/rhine-river-relax-guide-cover-v2.webp",
-    "image_alt": "ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）"
+    "image_url": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp",
+    "image_alt": "ライン川沿いに連なるぶどう畑の斜面",
+    "image": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
   },
   {
     "id": "T006",
@@ -2807,17 +2798,17 @@
   },
   {
     "id": "L002",
-    "title": "ドイツ移住後の手続きチェックリスト｜最初の30日にすること",
+    "title": "ドイツ移住後30日の手続き｜住民登録の期限と入居証明が届かないとき",
     "slug": "germany-first-30-days",
     "category": "役所・滞在",
-    "summary": "ドイツ移住・赴任後の手続きを時期別に整理。住民登録、保険、銀行、税務ID、滞在許可を並行して進める順番と、書類未着・予約待ちで止まった場合の確認先が分かります。",
+    "summary": "ドイツへの移住後、実際の入居日を起点に住民登録の期限を確認。入居証明が間に合わない場合の連絡先、保険・給与・滞在許可を並行して進める順番を案内します。",
     "url": "/germany/ja/living/germany-first-30-days/",
     "markdown_path": "/content/living/germany-first-30-days.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-10-17",
-    "last_verified": "2026-08-31",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
     "tags": [
       "初渡独",
       "住民登録",
@@ -2845,8 +2836,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-31",
-      "next_review_due": "2026-11-30"
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-03-10"
     },
     "image_caption": "AI生成の編集イメージ。ドイツの新居で荷物を広げ新生活を始める夫婦。",
     "image_alt": "ドイツの新居で荷物を広げ新生活を始める夫婦",

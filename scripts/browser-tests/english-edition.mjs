@@ -82,6 +82,16 @@ test('English generated Community detail preserves the complete original post an
   await expect(page.getByRole('link', {name:'Report this post'})).toBeVisible();
 });
 
+test('English Community photo controls label the action and preserve the original description', async ({page}) => {
+  const post = activeCommunityPosts.find(item => item.image_alt && (item.image_urls?.length || item.image_url));
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.goto(post.detail_url.replace('/ja/', '/en/'));
+  const button = page.locator('[data-lightbox-open]').first();
+  const originalAlt = await button.locator('img').getAttribute('alt');
+  expect(originalAlt).toContain(post.image_alt);
+  await expect(button).toHaveAccessibleName('Enlarge photo ' + originalAlt);
+});
+
 test('English Community return links use reviewed public post routes and retain the original fallback', async ({page}) => {
   const postId = reviewedCommunityPost.post_id;
   const expected = reviewedCommunityPost.detail_url.replace('/ja/', '/en/');
@@ -331,7 +341,7 @@ test('a generated vacancy switches to the English version of that employer’s l
   await page.getByRole('link', { name: 'English', exact: true }).click();
   await expect(page).toHaveURL(url => url.pathname === '/germany/en/jobs/b/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('物流オペレーション担当');
-  await expect(page.locator('main')).toContainText('給与額 48,000–60,000 EUR（支給期間は各求人で確認）');
+  await expect(page.locator('.public-detail-facts')).toContainText('Pay: 48,000–60,000 EUR (check the listing for the pay period)');
   await expect(page.getByRole('link', { name: '日本語', exact: true })).toHaveAttribute('href', /\/germany\/ja\/jobs\/b\/$/);
 });
 

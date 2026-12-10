@@ -4772,14 +4772,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-10",
       "next_review_due": "2027-10-01"
     },
-    "title": "ベルリンの壁はどこにあった？｜1961年から28年間、155kmの壁と、1989年11月9日の夜",
+    "title": "ベルリンの壁はどこにあった？｜地図で探す壁の跡と1989年11月9日の歴史",
     "category": "季節・文化",
-    "summary": "ベルリンの街を東西に分けていた壁は、1961年8月13日に造られ始め、1989年11月9日に開かれました。全長約155km、壁で命を落とした人は少なくとも140人。壁ができた理由、壁の構造、記者会見の「言い間違い」から始まった壁の崩壊、今も残る壁のあとと記念の場所を紹介します。",
+    "summary": "ベルリンの壁は西ベルリンを約155kmにわたって囲んでいました。国境施設が残るベルナウアー通りと、壁画が続くイーストサイドギャラリーの違いを写真と断面図で紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-10",
     "tags": [
       "ベルリンの壁",
       "ベルリン",
@@ -4789,7 +4789,7 @@
       "ドイツ雑学",
       "歴史"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "berlin-weekend-trip",
       "germany-public-holidays-by-state",
@@ -4825,10 +4825,10 @@
         "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/historical-site/bernauer-strasse"
       }
     ],
-    "image": "/assets/img/events/berlin-wall-history.webp",
-    "image_alt": "ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵",
-    "image_caption": "AI生成の編集イメージ。ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵。",
-    "image_credit": "J-Connect"
+    "image": "/assets/images/events/bernauer-strasse-memorial-2016.webp",
+    "image_alt": "ベルナウアー通りの保存区間に残る二つの壁と監視塔",
+    "image_caption": "ベルナウアー通りの国境施設跡（2016年撮影）",
+    "image_credit": "Wikimedia Commons / Domaine public / CC0 1.0"
   },
   {
     "slug": "german-school-grades-1-to-6",

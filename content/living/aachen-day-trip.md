@@ -1,17 +1,17 @@
 ---
 id: "T003"
-title: "アーヘン日帰り観光｜皇帝の都の歴史と名物菓子を味わう"
+title: "アーヘン日帰り観光｜大聖堂の見学時間から組み立てる旧市街の歩き方"
 slug: "aachen-day-trip"
-image_alt: "アーヘン日帰り旅行の記事イメージ"
+image_alt: "アーヘン大聖堂の外観"
 category: "観光"
 tags: ["アーヘン", "日帰り旅行", "NRW", "大聖堂", "Printen"]
-summary: "アーヘンを皇帝都市、温泉地、国境の街という三つの背景から紹介。大聖堂、旧市街、名物菓子を味わう日帰り旅行を文化中心に案内します。"
+summary: "中央駅からエリーゼンブルンネン、大聖堂、市庁舎へ。平日と日曜の見学時間、12月13日・20日の例外、礼拝中に回れる広場とプリンテンの休憩を案内します。"
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-11-30"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-10"
+last_verified: "2026-12-10"
+next_review: "2026-12-21"
 canonical_url: "/germany/ja/living/aachen-day-trip/"
 related_articles: ["cologne-city-guide", "nrw-nature-relax-guide", "aachen-christmas-market-2026-guide"]
 official_sources:
@@ -27,12 +27,27 @@ official_sources:
     url: "https://www.aseag.de/mova-app"
   - title: "ASEAG：路線・停留所図"
     url: "https://www.aseag.de/service/downloads/plaene"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影"
+image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 ---
 
-# アーヘン日帰り観光｜皇帝の都の歴史と名物菓子を味わう
+# アーヘン日帰り観光｜大聖堂の見学時間から組み立てる旧市街の歩き方
 
-アーヘンは、カール大帝が愛した大聖堂の街であり、ローマ時代から湧く温泉の街であり、オランダとベルギーに接する国境の街でもあります。この記事では、大聖堂と市庁舎の広場、温泉水が湧く泉、名物の焼き菓子プリンテンをたどる日帰りのルートを紹介します。それぞれが街の歴史とどう結び付いているかも説明します。
+アーヘンの日帰りは、大聖堂に観光で入れる時間から逆算すると歩きやすくなります。中央駅からエリーゼンブルンネンを経て旧市街へ。礼拝中なら、先にカチホーフを抜けて市庁舎前の広場へ歩き、プリンテンを味わってから戻れます。
+
+## 何時に大聖堂へ行く？
+
+:::article-info
+| 訪問日 | 通常の観光見学時間 |
+| --- | --- |
+| 月～木 | 11～18時 |
+| 金・土 | 11～19時 |
+| 日・祝日 | 13～17時30分。特別な礼拝日は変更あり。 |
+:::
+
+2026年12月13日（日）の見学枠は13～14時と16～17時30分。14時着なら市庁舎を先に回れます。翌週の12月20日（日）はコンサートのため15時までです。出発前に公式ページの「Sonderöffnungszeiten」でその日の変更を確認してください。
+
+- [アーヘン大聖堂の通常・特別見学時間（2026年12月10日確認）](https://www.aachenerdom.de/oeffnungszeiten/)
 
 ## 位置関係と基本ルート
 
@@ -53,8 +68,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 その後、何世紀にもわたりドイツ王の戴冠と結び付いたことで、建物は単なる礼拝の場を超えました。黄金の装飾だけでなく、石の色、柱の配置、高い回廊を見上げ、政治的な儀式がどのような空間で行われたかを想像すると面白くなります。
 
 宝物館は、大聖堂の内部とは別の施設です。聖遺物、典礼具、写本など、権力と信仰が物として保存されてきた過程を見られます。内部の説明を深く聞きたい人は公式のガイドツアーを選び、静かに建築を感じたい人は礼拝時間を避けて一般見学を選びます。
-
-![アーヘン大聖堂のゴシック様式の外観](/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp "アーヘン大聖堂の外観（撮影：J-Connect編集部）")
 
 ![大聖堂とカチホーフ周辺の歴史的建物](/assets/images/living/cathedral-katschhof-houses-editorial-photo.webp "大聖堂とカチホーフ周辺の歴史的建物（2023年撮影）（撮影：J-Connect編集部）")
 

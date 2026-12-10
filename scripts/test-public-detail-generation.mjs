@@ -3,6 +3,7 @@ import { access, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promise
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseFragment } from "parse5";
 import { buildJobPosting, generatePublicDetails, isIndexableJob, jobSitemapLastmod } from "./generate-public-details.mjs";
 import { publicDetailOutputPath, publicDetailUrl } from "./public-detail-routes.mjs";
 import { analyzeContentFreshness, freshnessMarkdown } from "./report-content-freshness.mjs";
@@ -98,6 +99,11 @@ function sitemapEntry(entries, loc) {
   return entries.find((entry) => entry.loc === loc);
 }
 
+function firstPhotoAlt(html) {
+  const image = html.match(/<img id="public-detail-photo-0"(?:[^">]|"[^"]*")*>/)?.[0];
+  return image && parseFragment(image).childNodes[0]?.attrs.find(({ name }) => name === "alt")?.value;
+}
+
 async function assertProductionArtifact(siteDir) {
   const communityPayload = JSON.parse(await readFile(path.join(siteDir, "assets", "data", "community", "posts.json"), "utf8"));
   const jobsPayload = JSON.parse(await readFile(path.join(siteDir, "assets", "data", "jobs", "jobs.json"), "utf8"));
@@ -148,6 +154,13 @@ async function assertProductionArtifact(siteDir) {
     assert.ok(!html.includes("DiscussionForumPosting"));
     assert.match(html, /<meta name="twitter:title"/);
     assert.ok(!sitemap.includes(`https://j-connect-global.com${route}`));
+    if (html.includes("data-lightbox-open")) {
+      const english = await readFile(path.join(siteDir, route.replace("/ja/", "/en/"), "index.html"), "utf8");
+      assert.match(english, /id="public-detail-photo-action" hidden="">Enlarge photo<\/span>/);
+      assert.match(english, /aria-labelledby="public-detail-photo-action public-detail-photo-0"/);
+      assert.ok(firstPhotoAlt(html), "generated photo must keep its original description");
+      assert.equal(firstPhotoAlt(english), firstPhotoAlt(html));
+    }
   }
   for (const item of jobsPayload.items) {
     const route = publicDetailUrl("jobs", item.id || item.job_id);
@@ -219,7 +232,7 @@ async function runFixtureTests() {
     const incompleteHtml = await readFile(path.join(siteDir, "germany", "ja", "jobs", "job-incomplete", "index.html"), "utf8");
     assert.match(incompleteHtml, /<meta name="robots" content="index, follow">/);
     assert.equal(extractJsonLd(incompleteHtml), null);
-    assert.match(incompleteHtml, /給与額 50,000–65,000 EUR（支給期間は各求人で確認）/);
+    assert.match(incompleteHtml, /<strong>給与:<\/strong> <span data-jconnect-original>50,000–65,000 EUR<\/span><span>（支給期間は各求人で確認）<\/span>/);
     assert.ok(!incompleteHtml.includes("公開できる応募方法はありません"));
     assert.ok(!incompleteHtml.includes("検索エンジンへの掲載対象外"));
 

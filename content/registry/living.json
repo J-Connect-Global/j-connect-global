@@ -337,17 +337,17 @@
   },
   {
     "id": "T001",
-    "title": "デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方",
+    "title": "デュッセルドルフ半日観光｜中央駅から日本人街・旧市街・ライン川へ",
     "slug": "duesseldorf-city-guide",
     "category": "観光",
-    "summary": "デュッセルドルフを日本人街、ケーニヒスアレー、旧市街、ライン川という異なる都市文化から紹介。在住者にも旅行者にも役立つ街歩きガイドです。",
+    "summary": "中央駅から日本人街、ケーニヒスアレー、旧市街のブルク広場まで歩く半日コース。地図と現地写真で道順を確認し、日曜の買い物や雨の日の船舶博物館を計画できます。",
     "url": "/germany/ja/living/duesseldorf-city-guide/",
     "markdown_path": "/content/living/duesseldorf-city-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
     "tags": [
       "デュッセルドルフ",
       "日本人街",
@@ -369,38 +369,26 @@
     ],
     "official_sources": [
       {
-        "title": "Visit Düsseldorf：Little Tokyo",
+        "title": "Visit Düsseldorf：日本人街の店舗と地図（2026年12月10日確認）",
         "url": "https://www.visitduesseldorf.de/erleben/sehenswertes/little-tokyo-duesseldorf"
       },
       {
-        "title": "Visit Düsseldorf：Little Tokyo Map",
-        "url": "https://www.visitduesseldorf.de/_Resources/Persistent/91698292dfbbdc276b61f057dd07db75a7a783ac/LittleTokyoMap_EN.pdf"
+        "title": "デュッセルドルフ市：船舶博物館の住所・開館時間（2026年12月10日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/einrichtung/62291/show"
       },
       {
-        "title": "Rheinbahn：チケット・運賃",
-        "url": "https://www.rheinbahn.de/tickets-und-tarife"
-      },
-      {
-        "title": "VRR：eezy.nrw",
-        "url": "https://www.vrr.de/en/tickets-fares/eezynrw/"
-      },
-      {
-        "title": "Rheinbahn：バリアフリー",
+        "title": "Rheinbahn：段差のない駅と停留所（2026年12月10日確認）",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
-      },
-      {
-        "title": "Düsseldorf市：環境ゾーン",
-        "url": "https://www.duesseldorf.de/kfz/feinstaub/faq-und-rechtliches"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-01"
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-03-10"
     },
-    "image_alt": "デュッセルドルフ観光ガイドの記事イメージ",
+    "image_alt": "デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
       "regions": [
@@ -412,7 +400,8 @@
       "durations": [
         "day"
       ]
-    }
+    },
+    "image": "/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp"
   },
   {
     "id": "T002",

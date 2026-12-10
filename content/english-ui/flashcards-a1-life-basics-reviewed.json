@@ -1,0 +1,184 @@
+{
+  "a1-0053": {
+    "source_sha256": "89064519ba11e2a883765df9cdd0f7aaf3605c988b5a33bf07edc5465c77300e",
+    "meaning": "Good morning.",
+    "example": "Good morning! How are you?",
+    "grammar": "Greeting."
+  },
+  "a1-0055": {
+    "source_sha256": "f92f2443c5813c5e73e9b685f1f802f19833084058865d2cc5b5bf04247e1fe9",
+    "meaning": "evening, evening gathering",
+    "example": "Good evening!",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0056": {
+    "source_sha256": "ef7f27bcdc33b8e1efef46ae5d1ad950f8ec6114b8e11d9d2357a5cf615621b1",
+    "meaning": "and",
+    "example": "Fine, and you?",
+    "grammar": "Conjunction."
+  },
+  "a1-0057": {
+    "source_sha256": "263a04b0ee57e7ddaf58f21653201507d7f9eb8a3db517d5acb00584f57738dc",
+    "meaning": "address",
+    "example": "Your name and address, please.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0058": {
+    "source_sha256": "3c5efa57601c432abb9ce3f60e29108580bdb25e60c6209ebb5a635188ace50c",
+    "meaning": "in, inside, at",
+    "example": "Indeed!",
+    "grammar": "Preposition. The example uses the fixed expression in der Tat, meaning ‘indeed’."
+  },
+  "a1-0059": {
+    "source_sha256": "5f41b4ffda86e0a07c22ad3460a3134586b2531f822c90b11ba38760a8da5cac",
+    "meaning": "age, old age",
+    "example": "Does he know how old I am?",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0060": {
+    "source_sha256": "59fe1d1c91e19dcac1a6f9fabb61bdc07aee97c05be3a9d6f46d5983935a98ef",
+    "meaning": "from, of, about",
+    "example": "What are you talking about?",
+    "grammar": "Preposition with the dative. In von etwas reden, von means ‘about’."
+  },
+  "a1-0061": {
+    "source_sha256": "fa01031c13acb47b1b9cfdcc14c87f4fb0a1eddb65fe47bd30ea050a0a4d9281",
+    "meaning": "answer",
+    "example": "Is this answer correct?",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0062": {
+    "source_sha256": "09d5d40f55bdcf01709bad293d4da1d6b08443d3794f7db66f4a0ff68ba11cd3",
+    "meaning": "with, by means of",
+    "example": "Come with me!",
+    "grammar": "The preposition mit takes the dative, as in mit dem Bus (‘by bus’). In Komm mit!, mit is the separable prefix of mitkommen, meaning ‘to come along’."
+  },
+  "a1-0063": {
+    "source_sha256": "87146da53cb75122deca28b7c30698fa9336651691f8879d05f3d01c70d5c2a2",
+    "meaning": "apple",
+    "example": "He’s eating an apple.",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0064": {
+    "source_sha256": "f60574fb3f59ae20592d9464b8cf62b0021f4cf0be11372b7f1f2aa343c1d460",
+    "meaning": "for, intended for",
+    "example": "Thanks for everything.",
+    "grammar": "Preposition with the accusative."
+  },
+  "a1-0065": {
+    "source_sha256": "650748766c50f5ec2c8747559a9fc99d50ad3acf1a91d77b67e3b6c12717f4fb",
+    "meaning": "too",
+    "example": "Too late.",
+    "grammar": "Particle. In this sense, zu goes before an adjective or adverb and means ‘too’."
+  },
+  "a1-0066": {
+    "source_sha256": "1f2dcbcf3237b17f2a060c494f326ea1bc382beeee413f2b24614aff99a76a2d",
+    "meaning": "she, they",
+    "example": "She lives in Berlin.",
+    "grammar": "Use wohnt with singular sie (she) and wohnen with plural sie (they).",
+    "usage": "The formal form of address Sie (you) is capitalised even in the middle of a sentence."
+  },
+  "a1-0067": {
+    "source_sha256": "08089d0366e2e67b3f4097e0a5e4cf2699afe64a0083e600de611c2277c6e6ca",
+    "meaning": "car",
+    "example": "I’m in the car.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0068": {
+    "source_sha256": "bdae1ffd5206ee39277e3d83e773508badcc65946ae2d9c3f2206a65b89bac65",
+    "meaning": "you (formal, singular or plural)",
+    "example": "Do you speak German?",
+    "grammar": "Use the third-person plural verb form when addressing one or more people with formal Sie. Always capitalise Sie.",
+    "usage": "Lower-case sie means ‘she’ or ‘they’."
+  },
+  "a1-0069": {
+    "source_sha256": "c973f4b01d36327b817d2cdd8076952969ea80c8abeda0d6bc84796d08edc34e",
+    "meaning": "railway station",
+    "example": "We hurried to the station.",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0070": {
+    "source_sha256": "6ed71310b6fee861c2f3f3f173da66ce98ce31bb178c5945988d41994ed3bf5a",
+    "meaning": "it",
+    "example": "It’s cold today.",
+    "grammar": "Third-person singular neuter pronoun. In weather expressions, es can act as a placeholder subject without referring to anything specific."
+  },
+  "a1-0071": {
+    "source_sha256": "bbce335848e6af78b930f04ba4e1c6717bb3e18d32f6f68d6c4644d5accb3dae",
+    "meaning": "bench, bank",
+    "example": "Please go to the bank.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0072": {
+    "source_sha256": "198dac609c446ef3794a325960229c790476e74504b04e20b897a81e29a79e63",
+    "meaning": "he",
+    "example": "He's working today.",
+    "grammar": "Masculine third-person singular subject pronoun (nominative)."
+  },
+  "a1-0073": {
+    "source_sha256": "617e6f0b0585c353c4e8f1031812b5fc379426e9073fbb9a33dd34f4172eb618",
+    "meaning": "belly, abdomen",
+    "example": "My tummy hurts.",
+    "grammar": "Masculine noun with the article der."
+  },
+  "a1-0074": {
+    "source_sha256": "d5992035a414d8304f33e76ad3fcba87fd4aadcc05132ef42b5d7877b826cf37",
+    "meaning": "also, too",
+    "example": "Me too.",
+    "grammar": "Adverb."
+  },
+  "a1-0075": {
+    "source_sha256": "eb9d81c96baf7b9efebca8f2eeea19bcaa90285ba8643135a6eb4289bb0e6ab8",
+    "meaning": "tree",
+    "example": "That's a tree.",
+    "grammar": "Masculine noun with the article der."
+  },
+  "a1-0076": {
+    "source_sha256": "71daa981fdb2d955aa8b09f3a2c6e09f79f91bc0755553993c49324b3bb7cb76",
+    "meaning": "bed; riverbed",
+    "example": "Make your bed.",
+    "grammar": "Neuter noun with the article das."
+  },
+  "a1-0077": {
+    "source_sha256": "7f2dc69d283ec0c66d0c681af1b6fd2d352b4a61e65473afa92be44016a9d2b4",
+    "meaning": "to become; will (with an infinitive)",
+    "example": "We'll walk.",
+    "grammar": "Verb. It means 'to become' as a main verb. In the example, werden is followed by the infinitive laufen to express the future."
+  },
+  "a1-0078": {
+    "source_sha256": "9d3e6b2f97ff072b824009a6b8638fe0c96b28e67bc429197f214be34bad6758",
+    "meaning": "beer",
+    "example": "Have you got any beer?",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0080": {
+    "source_sha256": "ecff1d04bd5caeb29643ab2980883217941396ead7060912accd13e05defcf72",
+    "meaning": "picture, photograph",
+    "example": "This is a picture.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0081": {
+    "source_sha256": "ee90f4bd2c436543062b32b1577cd8e2d65d7bf9e6b6c798ecda2329a6e80509",
+    "meaning": "from, out of",
+    "example": "Turn that off.",
+    "grammar": "As a preposition, aus takes the dative, as in aus der Stadt (‘from the city’). In the example, aus is the separable prefix of ausmachen (‘to turn off’)."
+  },
+  "a1-0082": {
+    "source_sha256": "1b7d13d715d27c90d247316154427b3d561c272a0b26f096cb79cf37e564193e",
+    "meaning": "bread, a slice of bread",
+    "example": "I’m eating bread.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0083": {
+    "source_sha256": "4a8fd560c051dab0769645c5421128834276c9f855700e64af74ceb384656a3a",
+    "meaning": "to, after",
+    "example": "After you.",
+    "grammar": "Preposition that takes the dative. Ihnen is the formal form of ‘you’ in the dative."
+  },
+  "a1-0084": {
+    "source_sha256": "835ad40b7c703ad99357e99ef58251a05b73e7c34365f86af45c3196f35a002f",
+    "meaning": "brother",
+    "example": "Where’s your brother?",
+    "grammar": "Noun with the article der. For ‘older brother’, say älterer Bruder."
+  }
+}

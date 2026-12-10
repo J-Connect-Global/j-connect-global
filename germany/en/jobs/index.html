@@ -775,7 +775,7 @@ Data last updated: 16 November 2026
 
 
 
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">給与額 41,000–48,000 EUR（支給期間は各求人で確認）</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">41,000–48,000 EUR (check the listing for the pay period)</span></div>
               </div>
               <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">インターン</span></div>
               <div class="jobs-card-date">更新 2026.07.12</div>
@@ -798,7 +798,7 @@ Data last updated: 16 November 2026
 
 
 
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">給与額 48,000–60,000 EUR（支給期間は各求人で確認）</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">48,000–60,000 EUR (check the listing for the pay period)</span></div>
               </div>
               <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
               <div class="jobs-card-date">更新 2026.07.12</div>
@@ -821,7 +821,7 @@ Data last updated: 16 November 2026
 
 
 
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">給与額 48,000–60,000 EUR（支給期間は各求人で確認）</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">48,000–60,000 EUR (check the listing for the pay period)</span></div>
               </div>
               <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
               <div class="jobs-card-date">更新 2026.07.12</div>
@@ -844,7 +844,7 @@ Data last updated: 16 November 2026
 
 
 
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">給与額 50,000–65,000 EUR（支給期間は各求人で確認）</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">50,000–65,000 EUR (check the listing for the pay period)</span></div>
               </div>
               <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
               <div class="jobs-card-date">更新 2026.07.12</div>
@@ -1293,7 +1293,7 @@ Data last updated: 16 November 2026
     }
 
     function getSalaryLabel(job){
-      return jobsShared.getSalaryLabel(job);
+      return jobsShared.getSalaryLabel(job, document.documentElement.lang);
     }
 
     function isVisaYes(job){

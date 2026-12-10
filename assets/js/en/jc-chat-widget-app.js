@@ -157,11 +157,16 @@
 
   function articleQuestions() {
     var headings = Array.from(document.querySelectorAll('main .article-body h2, main .article-body h3, main .article-body h4'));
+    var isEnglish = document.documentElement.lang === 'en';
+    var englishSupportingHeading = /^(?:(?:summary|contents|references?|sources?)$|(?:official (?:information|sources|guidance)|related (?:articles|links|guides)|photo credits?)\b)/i;
     var main = [], faq = [], inFaq = false;
     headings.forEach(function (heading, index) {
       var title = heading.textContent.trim().replace(/\s+/g, ' ').replace(/^Q\s*(?:[.．:：]|\d+[.．:：]?)\s*/i, '');
-      if (heading.tagName === 'H2') inFaq = /よくある|FAQ|Q\s*[&＆]\s*A/i.test(title);
-      if (!title || title.length > 70 || /^(まとめ|結論|まず結論|目次|概要|はじめに|公式情報|参考|出典|関連記事|関連リンク|編集部|更新履歴|免責|よくある|FAQ|Q\s*[&＆]\s*A)/i.test(title)) return;
+      var isEnglishFaqHeading = isEnglish && heading.tagName === 'H2' && /\bfrequently asked questions\b/i.test(title);
+      if (heading.tagName === 'H2') inFaq = isEnglishFaqHeading || /よくある|FAQ|Q\s*[&＆]\s*A/i.test(title);
+      var isSupportingHeading = (isEnglish && englishSupportingHeading.test(title)) ||
+        /^(まとめ|結論|まず結論|目次|概要|はじめに|公式情報|参考|出典|関連記事|関連リンク|編集部|更新履歴|免責|よくある|FAQ|Q\s*[&＆]\s*A)/i.test(title);
+      if (!title || title.length > 70 || isEnglishFaqHeading || isSupportingHeading) return;
       if (index === 0 && (title.length > 25 || /[｜|]/.test(title))) return;
       var practical = /違い|比較|料金|費用|いくら|保険料|家族|子ども|条件|必要|期限|方法|手順|持ち物|予約|アクセス|行き方|選び方|注意|どう|どこ|なぜ/.test(title);
       var question = /[？?]$/.test(title) ? title : /(?:ですか|ますか|でしょうか|か)$/.test(title) ? title + "?" :

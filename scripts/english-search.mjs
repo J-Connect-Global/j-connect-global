@@ -22,6 +22,7 @@ const indexLabels = {
   'J-Connect Germanyについて': 'About J-Connect Germany',
   'ホーム': 'Home',
   'REWE Media Center / ©REWE／Christoph Große / 編集目的の利用許諾': 'REWE Media Center / ©REWE/Christoph Große / Licensed for editorial use',
+  'in.Stuttgart公式プレスギャラリー / in.Stuttgart / Thomas Niedermüller / 公式プレス写真（編集用途限定）': 'in.Stuttgart official press gallery / in.Stuttgart / Thomas Niedermüller / Official press photograph (editorial use only)',
   'Wikimedia Commons / Mattes（写真）、Iste Praetor（色調整） / Public domain': 'Wikimedia Commons / Mattes (photograph), Iste Praetor (colour adjustment) / Public domain'
 };
 
@@ -36,6 +37,11 @@ export function buildEnglishSearchIndex(site, rewriteUrl) {
     const index = {url, title: '', description: '', category: indexLabels[item.category] || item.category, headings: []};
     const textOf = node => node.value || (node.childNodes || []).map(textOf).join('');
     function visit(node) {
+      // Repeated navigation labels such as “Article details” do not describe the page.
+      if (node.tagName === 'aside') {
+        const classes = node.attrs.find(a => a.name === 'class')?.value.split(/\s+/) || [];
+        if (classes.includes('article-sidebar') || classes.includes('toc')) return;
+      }
       if (node.tagName === 'title') index.title = textOf(node).replace(/ \| J-Connect Germany$/, '');
       if (node.tagName === 'h2') index.headings.push(textOf(node).trim());
       if (node.tagName === 'meta' && node.attrs.some(a => a.name === 'name' && a.value === 'description')) {

@@ -1531,6 +1531,7 @@
 <script data-english-community-form="">
 const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
 const postEdition = window.JConnectCommunityEditionLinks;
+const englishEdition = document.documentElement.lang === 'en';
 const GAS_URL = DATA_SOURCES.communityDataEndpoint;
 const COMMUNITY_STATIC_POSTS_URL = DATA_SOURCES.staticData?.communityPosts || '/assets/data/community/posts.json';
 const STATIC_DATA_TIMEOUT_MS = 5000;
@@ -1759,7 +1760,7 @@ function normalizeBackendMissingFields(response) {
     const field = fields[key] || BASE_FORM_FIELD_CONFIG[key];
     return {
       fieldName: key,
-      label: field && field.label ? field.label : String(item || '').trim(),
+      label: field?.label || (englishEdition ? '' : String(item || '').trim()),
       control: field ? getFieldControl(field) : null,
       message: REQUIRED_FIELD_MESSAGE
     };
@@ -1768,8 +1769,7 @@ function normalizeBackendMissingFields(response) {
   });
 }
 
-function showBackendRequiredError(response) {
-  const items = normalizeBackendMissingFields(response);
+function showBackendRequiredError(items) {
   if (items.length) {
     items.forEach(function(item) {
       const field = getActiveValidationFields()[item.fieldName] || BASE_FORM_FIELD_CONFIG[item.fieldName];
@@ -3238,8 +3238,16 @@ async function submitForm(event) {
       if (/password/i.test(backendMessage)) {
         throw new Error("Your post could not be accepted while the submission settings are being updated. An administrator will check that the management-link process is available before you try again.");
       }
-      if (/Required post fields are missing/i.test(backendMessage)) {
-        showBackendRequiredError(response);
+      const missingFields = englishEdition ? normalizeBackendMissingFields(response) : [];
+      const requiredFieldError = englishEdition && (missingFields.length > 0 || response.code === 'MISSING_REQUIRED_FIELD');
+      if (requiredFieldError || /Required post fields are missing/i.test(backendMessage)) {
+        showBackendRequiredError(englishEdition ? missingFields : normalizeBackendMissingFields(response));
+        return;
+      }
+      if (englishEdition) {
+        showMessage('error', response.code === 'RATE_LIMITED'
+          ? "Too many posts were submitted in a short time. Please wait a while and try again."
+          : "Your post could not be sent. Please try again later.");
         return;
       }
       throw new Error(response.error || "Your post could not be sent.");

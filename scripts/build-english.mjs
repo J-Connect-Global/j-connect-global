@@ -20,6 +20,7 @@ const filmAssets = new Map([
 ]);
 const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-query', 'data-learn-template']);
 const shared = readCatalog('shared');
+const communityTaxonomy = readCatalog('../english-ui/community-taxonomy');
 const routes = new Set();
 
 function readCatalog(name) {
@@ -52,6 +53,40 @@ const recordLabels = {
   '勤務地':'Location', '雇用形態':'Employment type', '勤務形態':'Work arrangement',
   '言語':'Language', 'ビザ':'Visa', '職種':'Sector', '給与':'Pay'
 };
+
+function localizeCommunityImageLabels(block) {
+  return block.replace(/(<img src="[^"]+" alt=")([^"]*) のイメージ"/g, '$1Image for $2"');
+}
+
+function localizeHomeCommunityLabels(block, compact) {
+  const formatDate = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "UTC", day: "numeric", month: "short", year: compact ? undefined : "numeric"
+  });
+  return localizeCommunityImageLabels(block).replace(
+    /(<time class="home-community-posted" datetime="(\d{4}-\d{2}-\d{2})">)[^<]*(<\/time>)/g,
+    (_, opening, date, closing) => opening + formatDate.format(new Date(date + "T00:00:00Z")) + closing
+  );
+}
+
+function localizeCommunityListLabels(block) {
+  // Change only the fixed markup emitted by communityListCards. Captured
+  // record titles stay escaped and verbatim, including in the attributes.
+  const translateLabel = label => Object.hasOwn(communityTaxonomy, label)
+    ? communityTaxonomy[label].replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+    : label;
+  return localizeCommunityImageLabels(block)
+    .replace(/(<a class="card-link" href="[^"]+" aria-label=")([^"]*)の詳細ページを開く"/g, '$1Open details for: $2"')
+    .replace(/(<div class="placeholder-art" data-icon=")掲"/g, '$1C"')
+    .replace(/(<span class="(?:category|subcategory)-badge">)([^<]*)(<\/span>)/g,
+      (_, opening, label, closing) => opening + translateLabel(label) + closing)
+    .replace(/(<div class="card-meta jc-result-meta">)<span>([^<]*)<\/span>/g, (_, opening, text) => {
+      const location = text.split(' / ').filter(part => part && part !== '-').map(translateLabel).join(' / ');
+      return location ? opening + '<span>' + location + '</span>' : opening;
+    })
+    .replace(/(<span class="image-count">)写真 (\d+)(<\/span>)/g,
+      (_, opening, count, closing) => opening + count + (count === '1' ? ' photo' : ' photos') + closing);
+}
+
 export function originalPublicSnapshots(source, rendered, rewriteUrl) {
   for (const [block] of source.matchAll(snapshotBlocks)) {
     if (!block.includes('data-public-snapshot-item=')) continue;
@@ -59,15 +94,20 @@ export function originalPublicSnapshots(source, rendered, rewriteUrl) {
     const pattern = new RegExp('<!-- PUBLIC-SNAPSHOT:' + name + ':start -->[\\s\\S]*?<!-- PUBLIC-SNAPSHOT:' + name + ':end -->');
     // Only structural UI labels and links may be localised. Preserve the
     // complete escaped record markup, not a string-to-string translation map.
-    const original = (name === 'jobs-list' ? localizePublicJobsPay(block) : block)
+    let localizedBlock = block;
+    if (name === 'jobs-list') localizedBlock = localizePublicJobsPay(block);
+    if (name === 'community-list') localizedBlock = localizeCommunityListLabels(block);
+    if (name === 'home-community-mini' || name === 'home-community-cards') localizedBlock = localizeHomeCommunityLabels(block, name === 'home-community-mini');
+    const original = localizedBlock
       .replace(/href="([^"]+)"/g, (_, href) => 'href="' + rewriteUrl(href) + '"')
       .replace(/(<button\b[^>]*\bclass="[^"]*\bsave-button\b[^"]*"[^>]*\baria-label=")(保存する|保存を解除)(")/g,
         (_, before, label, after) => before + (label === '保存する' ? 'Save post' : 'Remove from saved posts') + after)
       .replace(/(<a\b[^>]*\bclass="[^"]*(?:detail-open-link|card-action)[^"]*"[^>]*>)詳細を見る(<\/a>)/g, '$1View details$2')
       .replace(/(<span class="jobs-card-meta-label">)([^<]*)(<\/span>)/g,
         (_, before, label, after) => before + (recordLabels[label] || label) + after);
+    const snapshot = name === 'home-jobs-mini' || name === 'home-jobs-cards' ? localizePublicJobsPay(original) : original;
     if (!pattern.test(rendered)) throw new Error('Public snapshot missing: ' + name);
-    rendered = rendered.replace(pattern, () => original);
+    rendered = rendered.replace(pattern, () => snapshot);
   }
   return rendered;
 }
@@ -133,6 +173,12 @@ function render(source, catalog, missing, home, publicRecord = false) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
     if (attr('data-public-snapshot-item')) return;
     original ||= Boolean(attr('data-jconnect-original'));
+    const englishMetadata = publicRecord && original && attr('data-english-meta');
+    if (englishMetadata) {
+      const field = node.tagName === 'title' ? node.childNodes[0] : attr('content');
+      field.value = englishMetadata.value;
+      node.attrs = node.attrs.filter(entry => entry !== englishMetadata);
+    }
     if (node.tagName === 'script') {
       if (attr('data-english-job-list')) {
         const data = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/jobs/jobs.json'), 'utf8'));
@@ -321,7 +367,7 @@ function communityEditionLinks(listing = false) {
   })) : {};
   return {
     posts,
-    labels: {...readCatalog('../english-ui/community-taxonomy'), ...(listing ? readCatalog('../english-ui/community-listing') : {})},
+    labels: {...communityTaxonomy, ...(listing ? readCatalog('../english-ui/community-listing') : {})},
     ...(listing ? {originals} : {}),
     lookup: routes.has('/germany/ja/community/post/') ? '/germany/en/community/post/' : '',
     manage: routes.has('/germany/ja/community/manage/')

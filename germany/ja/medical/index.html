@@ -331,6 +331,7 @@
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
     const UI = window.JCONNECT_UI;
     const STATIC_DATA_URL = DATA_SOURCES.staticData?.medical || "/assets/data/medical/items.json";
+    const CONTACT_URL = "/germany/ja/contact/";
     const DATA_TIMEOUT_MS = 5000;
 
     const CATEGORY_LABELS = {
@@ -656,6 +657,7 @@
 
     function setMedicalEmptyMode(enabled) {
       els.mainLayout.classList.toggle("medical-empty-mode", enabled);
+      els.resultsSummary.hidden = enabled;
       if (els.viewToggle) els.viewToggle.hidden = enabled;
       if (els.filters) els.filters.hidden = enabled;
       if (els.mapPanel) els.mapPanel.hidden = enabled;
@@ -676,7 +678,7 @@
         <div class="status-actions">
           ${showRetry ? `<button class="btn btn-primary" type="button" data-retry-load>再読み込み</button>` : ""}
           ${showReset ? `<button class="btn btn-secondary" type="button" data-reset-filters>条件をリセット</button>` : ""}
-          <a class="btn btn-secondary" href="/germany/ja/contact/">掲載・修正を相談</a>
+          <a class="btn btn-secondary" href="${CONTACT_URL}">掲載・修正を相談</a>
         </div>
         ${guidance.length ? `
           <div class="directory-guidance" aria-label="探し方案内">
@@ -700,7 +702,7 @@
         guidance: ["Hausarzt・小児科", "歯科・専門医", "薬局・緊急時の確認先"],
         isError,
         showRetry: isError,
-        showReset: !intentionallyEmpty
+        showReset: !isError && !intentionallyEmpty
       });
     }
 
@@ -1144,13 +1146,11 @@
       } catch (error) {
         console.error("Medical static data load failed.", error);
         intentionallyEmpty = false;
-        setMedicalDirectoryVisible(false);
         setMedicalEmptyMode(true);
         rawItems = [];
         filteredItems = [];
-        renderSummary();
-        renderCards();
         renderMedicalLoadError();
+        setMedicalDirectoryVisible(true);
       }
     }
 

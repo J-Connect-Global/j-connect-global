@@ -593,6 +593,23 @@ textarea:focus{
     const formStartedAt = document.getElementById('formStartedAt');
     formStartedAt.value = String(Date.now());
 
+    function contactFailureMessage(data) {
+      const fallback = '送信に失敗しました。しばらくしてから再度お試しください。';
+      if (document.documentElement.lang !== 'en') return data.error || fallback;
+
+      const messages = {
+        MISSING_REQUIRED_FIELD: '必須項目を入力してください。',
+        INVALID_EMAIL: 'メールアドレスをご確認ください。',
+        INVALID_URL: 'URLの形式をご確認ください。',
+        FIELD_TOO_LONG: '入力内容が長すぎます。',
+        RATE_LIMITED: '短時間に複数回送信されています。しばらくしてから再度お試しください。',
+        FORM_TIMING: '送信を完了できませんでした。しばらくしてから再度お試しください。',
+        ZOHO_AUTH_FAILED: '現在送信を受け付けられません。時間をおいて再度お試しください。',
+        ZOHO_SEND_FAILED: '現在送信を受け付けられません。時間をおいて再度お試しください。'
+      };
+      return Object.hasOwn(messages, data.code) ? messages[data.code] : fallback;
+    }
+
     // Article pages link here with ?type=experience&page=<article URL>.
     (function prefillExperience() {
       const params = new URLSearchParams(window.location.search);
@@ -634,7 +651,7 @@ textarea:focus{
           statusBox.textContent = '送信が完了しました。お問い合わせありがとうございます。';
         } else {
           statusBox.className = 'status-box show status-error';
-          statusBox.textContent = data.error || '送信に失敗しました。しばらくしてから再度お試しください。';
+          statusBox.textContent = contactFailureMessage(data);
         }
       } catch (error) {
         statusBox.className = 'status-box show status-error';

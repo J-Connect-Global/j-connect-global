@@ -156,6 +156,19 @@ function initEventSection() {
 
   setupViewToggle(hub.querySelector('[data-view-toggle="events"]'), grid);
 
+  const metadataNotice = hub.querySelector("#eventMetadataNotice");
+  const metadataFields = { format: "eventFormat", language: "eventLanguage", price: "eventPrice" };
+  let unavailable = false;
+  for (const filter of filters) {
+    const field = metadataFields[filter.dataset.eventFilter];
+    if (!field || cards.some((card) => card.dataset[field]?.trim())) continue;
+    filter.value = "all";
+    filter.disabled = true;
+    if (metadataNotice && totalCount) filter.setAttribute("aria-describedby", metadataNotice.id);
+    unavailable = true;
+  }
+  if (metadataNotice) metadataNotice.hidden = !unavailable || totalCount === 0;
+
   function activeFilters() {
     return {
       keyword: normalize(search ? search.value : ""),
@@ -178,9 +191,9 @@ function initEventSection() {
       || state.price !== "all";
   }
 
-  function eventMatches(card, state) {
+  function eventMatches(card, state, today) {
     return matchesHubText(card, state.keyword)
-      && matchesEventPeriod(card.dataset.eventDate, state.period)
+      && matchesEventPeriod(card.dataset.eventPeriods || card.dataset.eventDate, state.period, today)
       && matchesToken(card.dataset.eventArea, state.area)
       && matchesToken(card.dataset.eventCategory, state.category)
       && matchesToken(card.dataset.eventFormat, state.format)
@@ -190,7 +203,8 @@ function initEventSection() {
 
   function updateEvents() {
     const state = activeFilters();
-    const visibleCards = cards.filter((card) => eventMatches(card, state));
+    const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Berlin" });
+    const visibleCards = cards.filter((card) => eventMatches(card, state, today));
 
     cards.forEach((card) => setCardVisibility(card, visibleCards.includes(card)));
 
@@ -304,7 +318,8 @@ function setupLinkedCards(cards, getHref) {
     card.setAttribute("role", "link");
     card.setAttribute("tabindex", "0");
     if (!card.getAttribute("aria-label")) {
-      card.setAttribute("aria-label", card.dataset.title || card.textContent.trim());
+      const heading = card.querySelector("h3")?.textContent.trim();
+      card.setAttribute("aria-label", heading || card.dataset.title || card.textContent.trim());
     }
 
     card.addEventListener("click", (event) => {
@@ -344,22 +359,28 @@ function matchesNewsPeriod(value, selected) {
   return date >= start && date <= now;
 }
 
-function matchesEventPeriod(value, selected) {
+function matchesEventPeriod(value, selected, today) {
   if (!selected || selected === "all") return true;
-  const date = parseComparableDate(value);
-  if (!date) return false;
-  const today = startOfDay(new Date());
+  if (!value) return false;
+  const ranges = value.split(" ").map((period) => {
+    const [start, end = start] = period.split("/");
+    return { start, end };
+  });
 
-  if (selected === "upcoming") return date >= today;
-  if (selected === "past") return date < today;
+  if (selected === "upcoming") return ranges.some(({ end }) => end >= today);
+  if (selected === "past") return ranges.every(({ end }) => end < today);
   if (selected === "week") {
-    const end = new Date(today);
-    end.setDate(today.getDate() + 7);
-    return date >= today && date <= end;
+    const monday = new Date(`${today}T00:00:00Z`);
+    monday.setUTCDate(monday.getUTCDate() - (monday.getUTCDay() + 6) % 7);
+    const sunday = new Date(monday);
+    sunday.setUTCDate(monday.getUTCDate() + 6);
+    const first = monday.toISOString().slice(0, 10);
+    const last = sunday.toISOString().slice(0, 10);
+    return ranges.some(({ start, end }) => start <= last && end >= first);
   }
   if (selected === "month") {
-    return date.getFullYear() === today.getFullYear()
-      && date.getMonth() === today.getMonth();
+    const month = today.slice(0, 7);
+    return ranges.some(({ start, end }) => start.slice(0, 7) <= month && end.slice(0, 7) >= month);
   }
   return true;
 }

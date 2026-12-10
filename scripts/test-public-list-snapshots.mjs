@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import jobsBrowserModule from "../assets/js/jobs-shared.js";
+import { originalPublicSnapshots } from "./build-english.mjs";
 import { localizePublicJobsPay } from "./english-jobs.mjs";
 import {
   publicSnapshotItems,
@@ -204,13 +205,24 @@ function assertEmptyEscapingAndPrivacy() {
     const suppliedJob = job("supplied-pay", { salary_label: suppliedPay });
     const suppliedUnknownJob = job("supplied-pay-unknown-period", { salary_label: suppliedWithUnknownPeriod });
     fs.writeFileSync(jobsFile, `${JSON.stringify(payload([numericJob, suppliedJob, suppliedUnknownJob]), null, 2)}\n`, "utf8");
-    const paySnapshot = snapshot(renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html.jobs, "jobs-list");
+    const paySnapshots = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html;
+    const paySnapshot = snapshot(paySnapshots.jobs, "jobs-list");
     const localizedPay = localizePublicJobsPay(paySnapshot);
     const { getSalaryLabel } = jobsBrowserModule.JCONNECT_JOBS_SHARED;
     assert.match(localizedPay, /<span class="jobs-card-meta-value">41,000–48,000 EUR \(check the listing for the pay period\)<\/span>/);
     assert.ok(localizedPay.includes(`<span class="jobs-card-meta-value">${suppliedPay}</span>`));
     assert.ok(paySnapshot.includes(`>${suppliedWithUnknownPeriod}</span>`));
     assert.ok(localizedPay.includes(`<span class="jobs-card-meta-value">${suppliedWithUnknownPeriod}${payPeriodNote}</span>`));
+    for (const [name, tag] of [["home-jobs-mini", "span"], ["home-jobs-cards", "b"]]) {
+      const source = snapshot(paySnapshots.home, name);
+      const localized = localizePublicJobsPay(source);
+      const openingTag = `<${tag} class="portal3-job-pay">`;
+      assert.ok(source.includes(`>${suppliedWithUnknownPeriod}</${tag}>`));
+      assert.ok(localized.includes(`${openingTag}41,000–48,000 EUR${payPeriodNote}</${tag}>`));
+      assert.ok(localized.includes(`${openingTag}${suppliedPay}</${tag}>`));
+      assert.ok(localized.includes(`${openingTag}${suppliedWithUnknownPeriod}${payPeriodNote}</${tag}>`));
+      assert.doesNotMatch(localized, /data-english-pay-/);
+    }
     assert.equal(getSalaryLabel(numericJob, "en"), "41,000–48,000 EUR (check the listing for the pay period)");
     assert.equal(getSalaryLabel({ salary_min_eur: 16, salary_unit: "HOUR" }, "en"), "16 EUR or more per hour");
     assert.equal(getSalaryLabel({ salary_max_eur: 60, salary_unit: "DAY" }, "en"), "60 EUR or less per day");
@@ -228,6 +240,45 @@ function assertEmptyEscapingAndPrivacy() {
     assert.ok(!escapedList.includes("<script>alert(1)</script>"));
     assert.ok(escapedList.includes("&lt;script&gt;alert(1)&lt;/script&gt;"));
     assert.ok(!escapedList.includes("<img src=x onerror=alert(1)>"));
+
+    const photo = "/assets/img/placeholders/jconnect-default-card.webp";
+    const originalTitle = '原文 & "写真 1 のイメージ"の詳細ページを開く';
+    const originalBody = "詳細ページを開く / 写真 2 / のイメージ";
+    fs.writeFileSync(communityFile, `${JSON.stringify(payload([
+      community("single-photo", { title: originalTitle, body: originalBody, city: "デュッセルドルフ周辺", region: "ドイツ", image_urls: [photo], published_at: "2026-07-07T21:30:00Z" }),
+      community("multiple-photos", { city: "個別地域 & 周辺", image_urls: [photo, photo] }),
+      community("no-area", { city: "-", region: "ドイツ" })
+    ]), null, 2)}\n`, "utf8");
+    const japaneseSnapshots = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html;
+    const japaneseCommunity = japaneseSnapshots.community;
+    const localizedCommunity = snapshot(originalPublicSnapshots(japaneseCommunity, japaneseCommunity,
+      (href) => href.replace("/germany/ja/", "/germany/en/")), "community-list");
+    const escapedTitle = "原文 &amp; &quot;写真 1 のイメージ&quot;の詳細ページを開く";
+    assert.ok(localizedCommunity.includes(`href="/germany/en/community/posts/single-photo/" aria-label="Open details for: ${escapedTitle}"`));
+    assert.ok(localizedCommunity.includes(`alt="Image for ${escapedTitle}"`));
+    assert.ok(localizedCommunity.includes(`<h3 class="card-title jc-result-title">${escapedTitle}</h3>`));
+    assert.ok(localizedCommunity.includes(`<p class="card-excerpt">${originalBody}</p>`));
+    assert.ok(localizedCommunity.includes('<span class="category-badge">Questions</span><span class="subcategory-badge">Everyday life</span>'));
+    assert.ok(localizedCommunity.includes('<div class="card-meta jc-result-meta"><span>Düsseldorf area / Germany</span>'));
+    assert.ok(localizedCommunity.includes('<div class="card-meta jc-result-meta"><span>個別地域 &amp; 周辺 / NRW</span>'));
+    assert.ok(localizedCommunity.includes('<div class="card-meta jc-result-meta"><span>Germany</span>'));
+    assert.match(localizedCommunity, /<div class="placeholder-art" data-icon="C"><\/div>/);
+    assert.match(localizedCommunity, /<span class="image-count">1 photo<\/span>/);
+    assert.match(localizedCommunity, /<span class="image-count">2 photos<\/span>/);
+    const localizedHome = originalPublicSnapshots(japaneseSnapshots.home, japaneseSnapshots.home,
+      (href) => href.replace("/germany/ja/", "/germany/en/"));
+    for (const part of ["home-community-mini", "home-community-cards"]) {
+      const japaneseSection = snapshot(japaneseSnapshots.home, part);
+      assert.ok(japaneseSection.includes(`alt="${escapedTitle} のイメージ"`));
+      const englishSection = snapshot(localizedHome, part);
+      assert.ok(englishSection.includes(`alt="Image for ${escapedTitle}"`));
+      assert.ok(englishSection.includes(`<strong>${escapedTitle}</strong>`));
+      assert.ok(englishSection.includes('href="/germany/en/community/posts/single-photo/"'));
+      const compact = part === "home-community-mini";
+      const time = '<time class="home-community-posted" datetime="2026-07-07">';
+      assert.ok(japaneseSection.includes(time + (compact ? "7月7日" : "2026.07.07") + "</time>"));
+      assert.ok(englishSection.includes(time + (compact ? "7 Jul" : "7 Jul 2026") + "</time>"));
+    }
 
     const privatePost = community("private-post", { contact_email: "private@example.com" });
     fs.writeFileSync(communityFile, `${JSON.stringify(payload([privatePost]), null, 2)}\n`, "utf8");

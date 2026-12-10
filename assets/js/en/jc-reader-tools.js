@@ -583,11 +583,12 @@
     initSelection(articleBody, { title, url: displayArticlePath(url) });
   }
   function initSelection(articleBody, article) {
+    const blockSelector = 'p,li,td,th,h2,h3,h4';
     const launch = button("✦ Explain with AI", 'jcr-selection-trigger');
     launch.hidden = true;
     launch.setAttribute('aria-label', "Get an AI explanation of the selected text");
     document.body.append(launch);
-    let selected, timer, overlay;
+    let selected, timer, overlay, returnFocus;
     function hideTrigger() { launch.hidden = true; }
     function place(element, x, y) {
       const rect = element.getBoundingClientRect();
@@ -600,10 +601,12 @@
       const range = selection.getRangeAt(0);
       const text = selection.toString().trim();
       if (!articleBody.contains(range.startContainer) || !articleBody.contains(range.endContainer) || text.length < 2 || text.length > 240) { hideTrigger(); return; }
-      const block = range.startContainer.parentElement?.closest('p,li,td,th,h2,h3,h4');
+      const start = range.startContainer;
+      const block = start.parentElement?.closest(blockSelector);
       const rect = range.getBoundingClientRect();
       if (!rect.width || rect.bottom < 0 || rect.top > innerHeight) { hideTrigger(); return; }
-      selected = { text, context: (block?.textContent || text).trim().slice(0, 1400), x: rect.left, y: rect.bottom + 8 };
+      const readingPosition = start instanceof Element && start.matches(blockSelector) ? start : block || articleBody;
+      selected = { text, context: (block?.textContent || text).trim().slice(0, 1400), readingPosition, x: rect.left, y: rect.bottom + 8 };
       launch.hidden = false;
       place(launch, rect.left + rect.width / 2 - launch.offsetWidth / 2, rect.top > 52 ? rect.top - launch.offsetHeight - 7 : rect.bottom + 8);
     }
@@ -611,8 +614,21 @@
     window.addEventListener('scroll', hideTrigger, { passive: true });
     window.addEventListener('resize', hideTrigger);
     launch.addEventListener('pointerdown', event => event.preventDefault());
-    function close() { overlay?.remove(); overlay = null; }
-    document.addEventListener('keydown', event => { if (event.key === 'Escape') { close(); hideTrigger(); } });
+    function close(restoreFocus = false) {
+      if (!overlay) return;
+      const target = restoreFocus && overlay.contains(document.activeElement) ? returnFocus : null;
+      overlay.remove();
+      overlay = null;
+      returnFocus = null;
+      if (!target?.isConnected) return;
+      // The selection trigger is hidden once the explanation opens. Resume at the selected text.
+      if (!target.hasAttribute('tabindex')) {
+        target.tabIndex = -1;
+        target.addEventListener('blur', () => target.removeAttribute('tabindex'), { once: true });
+      }
+      target.focus({ preventScroll: true });
+    }
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') { close(true); hideTrigger(); } });
     document.addEventListener('pointerdown', event => { if (overlay && !overlay.contains(event.target) && event.target !== launch) close(); });
     launch.addEventListener('click', () => {
       if (!selected) return;
@@ -625,7 +641,8 @@
       const answer = node('div', { class: 'jcr-selection-answer', 'aria-live': 'polite' });
       dialog.append(head, node('blockquote', {}, selection.text), answer);
       document.body.append(dialog); overlay = dialog;
-      dismiss.addEventListener('click', close);
+      returnFocus = selection.readingPosition;
+      dismiss.addEventListener('click', () => close(true));
       function reposition() { if (innerWidth > 760) place(dialog, selection.x, selection.y); }
       reposition();
       dismiss.focus({ preventScroll: true });
@@ -682,16 +699,32 @@
       visible.forEach(t => {
         const row = node('div', { class: `jcr-task${t.done ? ' jcr-task-done' : ''}` });
         row.dataset.taskId = t.id;
-        const done = node('input', { type: 'checkbox', 'aria-label': isEnglish ? `Mark ${t.title} complete` : `${t.title}を完了` }); done.checked = t.done;
+        const done = node('input', { type: 'checkbox' }); done.checked = t.done;
         done.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { done: done.checked }))));
         const details = node('div', { class: 'jcr-task-details' });
         const name = node('input', { type: 'text', value: t.title, maxlength: '150', 'aria-label': "Edit task name" });
-        name.addEventListener('change', () => { const value = name.value.trim(); if (!value) { name.value = t.title; return; } announce(storageStatus(changeTask(t.id, { title: value }, false))); });
-        const date = node('input', { type: 'date', value: t.due, 'aria-label': isEnglish ? `Due date for ${t.title}` : `${t.title}の期限` });
+        const date = node('input', { type: 'date', value: t.due });
+        const remove = button("Delete", 'jcr-remove');
+        function updateTaskLabels(title) {
+          done.setAttribute('aria-label', isEnglish ? `Mark ${title} complete` : `${title}を完了`);
+          date.setAttribute('aria-label', isEnglish ? `Due date for ${title}` : `${title}の期限`);
+          remove.setAttribute('aria-label', isEnglish ? `Delete ${title}` : `${title}を削除`);
+        }
+        updateTaskLabels(t.title);
+        name.addEventListener('change', () => {
+          const title = name.value.trim();
+          if (!title) { name.value = name.defaultValue; return; }
+          const ok = changeTask(t.id, { title }, false);
+          if (ok) {
+            name.defaultValue = title;
+            name.value = title;
+            updateTaskLabels(title);
+          }
+          announce(storageStatus(ok));
+        });
         date.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { due: date.value }, false))));
         details.append(name, date);
         if (t.url) details.append(node('a', { href: displayArticlePath(t.url) }, "Related article ›"));
-        const remove = button("Delete", 'jcr-remove'); remove.setAttribute('aria-label', isEnglish ? `Delete ${t.title}` : `${t.title}を削除`);
         remove.addEventListener('click', () => announce(storageStatus(setTasks(tasks().filter(item => item.id !== t.id)))));
         row.append(done, details, remove); taskList.append(row);
       });
@@ -705,7 +738,7 @@
       const words = savedSearch.value.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
       const matches = entries.filter(url => {
         const item = index.get(url);
-        const text = [item?.title, item?.description, ...(item?.tags || []), url].join(' ').normalize('NFKC').toLowerCase();
+        const text = [item?.title, item?.jaTitle, item?.description, ...(item?.tags || []), url].join(' ').normalize('NFKC').toLowerCase();
         return (!savedCategory.value || item?.category === savedCategory.value) && words.every(word => text.includes(word));
       });
       if (savedSort.value === 'title') matches.sort((a, b) => articleTitle(index.get(a), a).localeCompare(articleTitle(index.get(b), b), document.documentElement.lang));

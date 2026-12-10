@@ -174,3 +174,44 @@ for (const edition of ['ja', 'en']) {
     expect((await imageResponse.body()).length).toBeLessThan(600000);
   });
 }
+
+test('English article share and copy preserve a public section link', async ({ page }) => {
+  const route = '/germany/en/events/aachen-christmas-market-2026-guide/';
+  const canonical = 'https://j-connect-global.com' + route;
+  const section = '会場マップと徒歩アクセス';
+  const hash = '#' + encodeURIComponent(section);
+  const deepLink = canonical + hash;
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: { async writeText(text) { window.copiedArticle = text; } }
+    });
+  });
+  await page.goto(route + '?ref=family' + hash);
+  await expect(page.locator('.article-body h2:target')).toHaveAttribute('id', section);
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', canonical);
+
+  const trigger = page.locator('.article-header--standard [data-share-trigger]');
+  const dialog = page.getByRole('dialog', { name: 'Share this page' });
+  const copyLink = dialog.getByRole('button', { name: 'Copy link', exact: true });
+  await trigger.click();
+  const facebook = new URL(await dialog.getByRole('link', { name: 'Share via Facebook' }).getAttribute('href'));
+  expect(facebook.searchParams.get('u')).toBe(deepLink);
+  const whatsapp = new URL(await dialog.getByRole('link', { name: 'Share via WhatsApp' }).getAttribute('href'));
+  expect(whatsapp.searchParams.get('text')).toBe(canonical + '?share=og1' + hash);
+  await copyLink.click();
+  expect(await page.evaluate(() => window.copiedArticle)).toBe(deepLink);
+  await expect(page.locator('.social-share-toast')).toHaveText('Link copied.');
+
+  const copied = new URL(await page.evaluate(() => window.copiedArticle));
+  await page.goto(copied.pathname + copied.hash);
+  await expect(page.locator('.article-body h2:target')).toHaveAttribute('id', section);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+
+  await page.evaluate(() => history.replaceState(null, '', '#not-an-article-section'));
+  await trigger.click();
+  await copyLink.click();
+  expect(await page.evaluate(() => window.copiedArticle)).toBe(canonical);
+});

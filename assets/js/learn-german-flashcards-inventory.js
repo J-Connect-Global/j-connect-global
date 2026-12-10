@@ -6,6 +6,7 @@
       root,
       storage,
       partOfSpeechLabels,
+      formatCategory = card => card.category_ja,
       formatGrammar,
       formatDate,
       safeCsvValue,
@@ -198,7 +199,8 @@
 
       const german = document.createElement("div");
       german.append(createElement("span", "flashcards-inventory-word", card.display_de));
-      if (card.category_ja) german.append(createElement("span", "flashcards-inventory-subtext", card.category_ja));
+      const category = formatCategory(card);
+      if (category) german.append(createElement("span", "flashcards-inventory-subtext", category));
       appendCell(row, german);
       appendCell(row, card.japanese);
 

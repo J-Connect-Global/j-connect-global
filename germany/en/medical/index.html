@@ -329,6 +329,7 @@
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
     const UI = window.JCONNECT_UI;
     const STATIC_DATA_URL = DATA_SOURCES.staticData?.medical || "/assets/data/medical/items.json";
+    const CONTACT_URL = "/germany/en/contact/";
     const DATA_TIMEOUT_MS = 5000;
 
     const CATEGORY_LABELS = {
@@ -654,6 +655,7 @@
 
     function setMedicalEmptyMode(enabled) {
       els.mainLayout.classList.toggle("medical-empty-mode", enabled);
+      els.resultsSummary.hidden = enabled;
       if (els.viewToggle) els.viewToggle.hidden = enabled;
       if (els.filters) els.filters.hidden = enabled;
       if (els.mapPanel) els.mapPanel.hidden = enabled;
@@ -674,7 +676,7 @@
         <div class="status-actions">
           ${showRetry ? `<button class="btn btn-primary" type="button" data-retry-load>Try again</button>` : ""}
           ${showReset ? `<button class="btn btn-secondary" type="button" data-reset-filters>Reset filters</button>` : ""}
-          <a class="btn btn-secondary" href="/germany/ja/contact/">Request a listing or correction</a>
+          <a class="btn btn-secondary" href="${CONTACT_URL}">Request a listing or correction</a>
         </div>
         ${guidance.length ? `
           <div class="directory-guidance" aria-label="Search tips">
@@ -698,7 +700,7 @@
         guidance: ["GPs and paediatricians", "Dentists and specialists", "Pharmacies and emergency contacts"],
         isError,
         showRetry: isError,
-        showReset: !intentionallyEmpty
+        showReset: !isError && !intentionallyEmpty
       });
     }
 
@@ -1142,13 +1144,11 @@
       } catch (error) {
         console.error("Medical static data load failed.", error);
         intentionallyEmpty = false;
-        setMedicalDirectoryVisible(false);
         setMedicalEmptyMode(true);
         rawItems = [];
         filteredItems = [];
-        renderSummary();
-        renderCards();
         renderMedicalLoadError();
+        setMedicalDirectoryVisible(true);
       }
     }
 

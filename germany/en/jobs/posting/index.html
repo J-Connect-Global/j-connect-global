@@ -827,6 +827,23 @@ updatePreview();
 const APPLY_METHOD_EMAIL_PATTERN = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i;
 const APPLY_METHOD_EMAIL_MESSAGE = "Provide an application URL or instructions. Application email addresses cannot be published.";
 
+function postingFailureMessage(data) {
+  const fallback = "We could not submit your listing. Please try again later.";
+  if (document.documentElement.lang !== 'en') return data.error || fallback;
+
+  const messages = {
+    MISSING_REQUIRED_FIELD: "Fill in all required fields.",
+    INVALID_EMAIL: "Check the format of your email address.",
+    INVALID_URL: "Enter a valid website address.",
+    FIELD_TOO_LONG: "Some entries are too long. Shorten them and try again.",
+    FORM_TIMING: "We could not submit your listing. Please wait a moment and try again.",
+    RATE_LIMITED: "You’ve submitted several requests in a short time. Please wait a while and try again.",
+    APPLY_METHOD_EMAIL: APPLY_METHOD_EMAIL_MESSAGE,
+    JOB_STORAGE_FAILED: "We could not save your job posting request. Please try again later."
+  };
+  return Object.hasOwn(messages, data.code) ? messages[data.code] : fallback;
+}
+
 fields.applyMethod.addEventListener('input', function() {
   fields.applyMethod.setCustomValidity('');
 });
@@ -904,7 +921,7 @@ form.addEventListener('submit', async function(event) {
       statusBox.textContent = "We received your free pilot listing. We will review it and contact you if necessary. Submission does not guarantee publication.";
     } else {
       statusBox.className = 'status-box show status-error';
-      statusBox.textContent = data.error || "We could not submit your listing. Please try again later.";
+      statusBox.textContent = postingFailureMessage(data);
     }
   } catch (error) {
     statusBox.className = 'status-box show status-error';

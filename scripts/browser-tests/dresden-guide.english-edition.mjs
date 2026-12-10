@@ -48,6 +48,17 @@ for (const edition of ['ja', 'en']) {
     await openGuide(page, edition);
     const header = page.locator('header.article-header');
     const article = page.locator('.article-body');
+    if (edition === 'en') {
+      await expect(article.locator('td[data-label="Dates"]')).toHaveText([
+        '25 Nov–24 Dec', '25 Nov–3 Jan 2027, with closure dates',
+        '25 Nov–23 Dec. Rauhnächte: 27–30 Dec and 2–6 Jan',
+        '25 Nov–3 Jan 2027, with closure dates', '25 Nov–23 Dec',
+      ]);
+      await expect(article.locator('td[data-label="Date"]').filter({ hasText: /\b(?:Dec|Jan)\b/ })).toHaveText([
+        '24–26 Dec', '27 Dec', '28–30 Dec', '31 Dec', '1 Jan 2027', '2 Jan', '3 Jan', '4–5 Jan', '6 Jan',
+      ]);
+      await expect(article.locator('td[data-label="Estimated food and drink budget per adult"]')).toHaveText(['€20–30', '€35–50']);
+    }
     const title = header.locator('h1');
     await expect(header).toHaveClass(/article-header--compact/);
     await expect(header).toHaveClass(/article-header--standard/);

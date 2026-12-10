@@ -15,7 +15,7 @@ import {
 } from './site-identity.mjs';
 import { renderPublicListSnapshots } from './render-public-list-snapshots.mjs';
 import { loadArticlePhotoCredits } from './article-photo-credits.mjs';
-import { getHomeEventBadge, getHomeEventDateInfo } from './home-event-dates.mjs';
+import { getHomeEventBadge, getHomeEventDateInfo, readEventSchedule } from './home-event-dates.mjs';
 import { dialogueJapaneseExample, spokenGermanExample } from './german-spoken-examples.mjs';
 import { renderConversationLibrary, CONVERSATION_LIBRARY_URL } from './render-conversation-library.mjs';
 
@@ -1256,6 +1256,12 @@ function conversationThumbnail(image) {
   };
 }
 
+function learnDialogueExample(german, japanese, slug) {
+  const template = stripInlineMarkdown(german);
+  const spoken = spokenGermanExample(template, slug);
+  return { template, spoken, translation: spoken ? dialogueJapaneseExample(japanese, spoken) : japanese };
+}
+
 function renderLearnDialogue(rows, context) {
   const ownRoles = [...new Set(rows.filter(([role]) => OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
   const otherRoles = [...new Set(rows.filter(([role]) => !OWN_DIALOGUE_ROLES.test(role)).map(([role]) => role))];
@@ -1283,12 +1289,16 @@ function renderLearnDialogue(rows, context) {
     rows = [...rows.slice(0, variants.insertAt), ...variants.extension, ...rows.slice(variants.insertAt)];
   }
   if (context.conversations && context.item.search_visible && context.item.sitemap_visible) {
+    const basePhrases = originalRows.flatMap(([, german, japanese]) => {
+      const { template, spoken, translation } = learnDialogueExample(german, japanese, context.item.slug);
+      return [...new Set([template, spoken, stripInlineMarkdown(translation)].filter(Boolean))];
+    });
     context.conversations.push({
       id, index, title, sourceTitle: context.item.title, sourceUrl: context.item.url, sourceLink,
       levels: context.item.level, situations: context.item.situation,
       category: context.item.category, scene, ownRoles, otherRoles,
       turns: rows.length, variantCount: variants ? 3 : 1,
-      searchText: [...originalRows.map(row => row.slice(1).map(stripInlineMarkdown).join(' ')), ...(variants?.alternatives.map(set => set.title) || [])].join(' '),
+      searchText: [...basePhrases, ...(variants?.alternatives.map(set => set.title) || [])].join(' '),
       ...conversationThumbnail(variants?.thumbnail || context.item.image_src)
     });
   }
@@ -1300,15 +1310,14 @@ function renderLearnDialogue(rows, context) {
   const citation = `<p class="learn-dialogue-source"><span>掲載記事</span> <a href="${escapeAttribute(sourceLink)}">${escapeHtml(context.item.slug === 'christmas-market-phrases' ? 'クリスマスマーケットのドイツ語' : context.item.title)}</a></p>`;
   const messages = rows.map(([role, german, japanese]) => {
     const own = OWN_DIALOGUE_ROLES.test(role);
-    const template = stripInlineMarkdown(german);
-    const spoken = spokenGermanExample(template, context.item.slug);
+    const { template, spoken, translation } = learnDialogueExample(german, japanese, context.item.slug);
     const spokenAttributes = spoken ? ` data-learn-spoken="${escapeAttribute(spoken)}" data-learn-template="${escapeAttribute(template)}"` : '';
     return `<li class="learn-dialogue-turn${own ? ' is-own' : ''}">
 ${photoRoleplay ? '' : `  ${learnDialogueAvatar(role, own, context)}\n`}  <div class="learn-dialogue-message">
     <span class="learn-dialogue-role">${renderInline(role, context)}</span>
     <div class="learn-dialogue-bubble">
       <p class="learn-dialogue-german" lang="de" data-learn-de${photoRoleplay ? ` data-learn-voice="${own ? 'standard' : 'dialogue'}"` : ''}${spokenAttributes}>${spoken ? escapeHtml(spoken) : renderInline(german, context)}</p>
-      <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(spoken ? dialogueJapaneseExample(japanese, spoken) : japanese, context)}</p>
+      <p class="learn-dialogue-japanese" data-learn-translation>${renderInline(translation, context)}</p>
     </div>
   </div>
 </li>`;
@@ -2568,7 +2577,7 @@ function renderEventHubCard(item) {
   const media = renderCardMedia(item, 'events');
   const mediaClass = media ? ' card--has-media' : '';
 
-  return `<a class="jc-article-card events-hub-card${mediaClass}" href="${escapeAttribute(item.url)}" data-events-card data-title="${escapeAttribute(item.title)}" data-category="${escapeAttribute(item.category || '')}" data-location="${escapeAttribute([item.city, item.location].filter(Boolean).join(' '))}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}" data-event-date="${escapeAttribute(eventFilters.date)}" data-event-area="${escapeAttribute(eventFilters.area.join(' '))}" data-event-category="${escapeAttribute(eventFilters.category.join(' '))}" data-event-format="${escapeAttribute(eventFilters.format.join(' '))}" data-event-language="${escapeAttribute(eventFilters.language.join(' '))}" data-event-price="${escapeAttribute(eventFilters.price.join(' '))}">
+  return `<a class="jc-article-card events-hub-card${mediaClass}" href="${escapeAttribute(item.url)}" data-events-card data-title="${escapeAttribute(item.title)}" data-category="${escapeAttribute(item.category || '')}" data-location="${escapeAttribute([item.city, item.location].filter(Boolean).join(' '))}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}" data-event-date="${escapeAttribute(eventFilters.date)}" data-event-periods="${escapeAttribute(eventFilters.periods.join(' '))}" data-event-area="${escapeAttribute(eventFilters.area.join(' '))}" data-event-category="${escapeAttribute(eventFilters.category.join(' '))}" data-event-format="${escapeAttribute(eventFilters.format.join(' '))}" data-event-language="${escapeAttribute(eventFilters.language.join(' '))}" data-event-price="${escapeAttribute(eventFilters.price.join(' '))}">
 ${media ? indent(media, 2) : ''}
   <div class="jc-card-meta"><span>${escapeHtml(item.event_date || '日程確認中')}</span><span>${escapeHtml(item.city || item.location || 'ドイツ')}</span><span>${escapeHtml(item.category || 'イベント')}</span></div>
   <h3>${escapeHtml(item.title)}</h3>
@@ -2674,8 +2683,11 @@ function eventHubFilterValues(item) {
     item.event_date,
     ...item.tags
   ].join(' ');
+  const eventDate = item.event_date || item.date || '';
+  const { ranges, singleDates } = readEventSchedule(eventDate);
   return {
-    date: extractIsoDate(item.event_date || item.date || ''),
+    date: extractIsoDate(eventDate),
+    periods: [...ranges.map(({ start, end }) => `${start}/${end}`), ...singleDates],
     area: classifyEventArea(text),
     category: classifyEventCategory(text),
     format: classifyExplicitEventFormat(item),
@@ -2685,10 +2697,10 @@ function eventHubFilterValues(item) {
 }
 
 function classifyEventArea(value) {
-  const text = normalizeFilterText(value);
+  const text = normalizeFilterText(value).normalize('NFC');
   const values = ['germany'];
-  if (text.includes('dusseldorf') || text.includes('duesseldorf')) values.push('duesseldorf');
-  if (text.includes('koln') || text.includes('cologne')) values.push('koln');
+  if (/dusseldorf|duesseldorf|デュッセルドルフ/.test(text)) values.push('duesseldorf');
+  if (/koln|koeln|cologne|ケルン/.test(text)) values.push('koln');
   if (text.includes('nrw')) values.push('nrw');
   if (text.includes('online')) values.push('online');
   return uniqueArray(values);

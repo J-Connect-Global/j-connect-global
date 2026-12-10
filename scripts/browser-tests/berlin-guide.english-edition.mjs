@@ -160,6 +160,18 @@ for (const edition of ['ja', 'en']) {
     expect(new Set(photoSources).size, 'Each venue needs its own photograph').toBe(5);
     const timetableRows = article.locator('table').first().locator('tbody tr');
     await expect(timetableRows).toHaveCount(5);
+    if (edition === 'en') {
+      await expect(timetableRows.locator('td[data-label="Dates"]')).toHaveText([
+        '23 Nov–31 Dec', '23 Nov–27 Dec', '23 Nov 2026–3 Jan 2027',
+        '13 Nov 2026–1 Jan 2027', '23 Nov–22 Dec',
+      ]);
+      await expect(article.locator('td[data-label="Date of visit"]')).toHaveText([
+        '23 Dec', '24 Dec', '25–27 Dec', '28–30 Dec', '31 Dec', '1 Jan 2027', '2–3 Jan',
+      ]);
+      await expect(article.locator('td[data-label="Estimated budget per person"]')).toHaveText([
+        '€15–25', '€25–45', '€35–60 or more',
+      ]);
+    }
     for (let index = 0; index < venues.length; index += 1) {
       await expect(timetableRows.nth(index).locator('td').first()).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
     }

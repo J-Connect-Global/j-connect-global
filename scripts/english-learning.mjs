@@ -43,6 +43,43 @@ export function buildEnglishDecks(output) {
   }
   const destination = path.join(output, directory);
   fs.mkdirSync(destination, {recursive: true});
+  const sourceDeck = data.decks.find(deck => deck.deck_id === 'a1-practical-50');
+  const reviewed = read('content/english-ui/flashcards-a1-practical-reviewed.json');
+  const sources = new Map(sourceDeck.card_files.flatMap(file => read(directory + '/' + file).cards)
+    .map(card => [card.card_id, card]));
+  const translations = {};
+  for (const [id, {source_sha256, ...entry}] of Object.entries(reviewed)) {
+    if (!sourceDeck.card_ids.includes(id)) throw new Error('Review outside the practical flashcard deck: ' + id);
+    const card = sources.get(id);
+    const digest = createHash('sha256').update(JSON.stringify(card)).digest('hex');
+    if (digest !== source_sha256) {
+      console.warn('Stale flashcard translation omitted: ' + id);
+      continue;
+    }
+    const fields = ['meaning', 'example', 'grammar'];
+    if (card.usage_note_ja) fields.push('usage');
+    if (card.practice_prompt_ja) fields.push('practice');
+    if (Object.keys(entry).length !== fields.length || fields.some(key =>
+      typeof entry[key] !== 'string' || !entry[key].trim() || japanese.test(entry[key]))) {
+      throw new Error('Invalid reviewed flashcard translation: ' + id);
+    }
+    translations[id] = entry;
+  }
+  const cardIds = sourceDeck.card_ids.filter(id => Object.hasOwn(translations, id));
+  const translationFile = 'cards-en-a1-practical-50.json';
+  if (cardIds.length) {
+    data.decks.unshift({
+      ...sourceDeck,
+      deck_id: 'a1-practical-50-en',
+      title_ja: 'Everyday German – English edition',
+      description_ja: 'Practise vocabulary and phrases for everyday situations with English meanings, examples and grammar notes.',
+      card_ids: cardIds,
+      card_count: cardIds.length,
+      estimated_minutes: Math.ceil(cardIds.length / 2),
+      translation_file: translationFile,
+    });
+  }
+  fs.writeFileSync(path.join(destination, translationFile), JSON.stringify({cards: translations}) + '\n');
   fs.writeFileSync(path.join(destination, 'decks-en.json'), JSON.stringify(data) + '\n');
 }
 

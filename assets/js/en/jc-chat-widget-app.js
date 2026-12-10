@@ -170,7 +170,7 @@
       if (index === 0 && (title.length > 25 || /[｜|]/.test(title))) return;
       var practical = /違い|比較|料金|費用|いくら|保険料|家族|子ども|条件|必要|期限|方法|手順|持ち物|予約|アクセス|行き方|選び方|注意|どう|どこ|なぜ/.test(title);
       var question = /[？?]$/.test(title) ? title : /(?:ですか|ますか|でしょうか|か)$/.test(title) ? title + "?" :
-        /(?:違い|料金|費用|条件|期限|方法|手順|持ち物|アクセス|行き方|選び方|注意点)$/.test(title) ? title + "?" : "Tell me about “" + title + "”?";
+        /(?:違い|料金|費用|条件|期限|方法|手順|持ち物|アクセス|行き方|選び方|注意点)$/.test(title) ? title + "?" : "Tell me about “" + title + "”";
       var item = { text: question, id: heading.id, score: (practical ? 2 : 0) + (/[？?]|ですか$|ますか$|か$/.test(title) ? 1 : 0) + (/違い|比較/.test(title) ? 2 : 0) };
       if (inFaq) faq.push(item);
       else if (heading.tagName === 'H2') main.push(item);

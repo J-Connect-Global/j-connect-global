@@ -590,6 +590,23 @@ textarea:focus{
     const formStartedAt = document.getElementById('formStartedAt');
     formStartedAt.value = String(Date.now());
 
+    function contactFailureMessage(data) {
+      const fallback = "Your message could not be sent. Please try again later.";
+      if (document.documentElement.lang !== 'en') return data.error || fallback;
+
+      const messages = {
+        MISSING_REQUIRED_FIELD: "Please fill in all required fields.",
+        INVALID_EMAIL: "Please check your email address.",
+        INVALID_URL: "Please check that the page URL is valid.",
+        FIELD_TOO_LONG: "One or more entries are too long. Please shorten them and try again.",
+        RATE_LIMITED: "Too many messages were submitted in a short time. Please wait a while and try again.",
+        FORM_TIMING: "Your message could not be sent. Please wait a while and try again.",
+        ZOHO_AUTH_FAILED: "We can't accept messages right now. Please try again later.",
+        ZOHO_SEND_FAILED: "We can't accept messages right now. Please try again later."
+      };
+      return Object.hasOwn(messages, data.code) ? messages[data.code] : fallback;
+    }
+
     // Article pages link here with ?type=experience&page=<article URL>.
     (function prefillExperience() {
       const params = new URLSearchParams(window.location.search);
@@ -631,7 +648,7 @@ textarea:focus{
           statusBox.textContent = "Your message has been sent. Thank you for getting in touch.";
         } else {
           statusBox.className = 'status-box show status-error';
-          statusBox.textContent = data.error || "Your message could not be sent. Please try again later.";
+          statusBox.textContent = contactFailureMessage(data);
         }
       } catch (error) {
         statusBox.className = 'status-box show status-error';

@@ -658,7 +658,10 @@
       `;
     }
 
+    // A changed or cleared query can overtake a pending index request.
+    let searchRenderId = 0;
     async function renderSearchPage() {
+      const renderId = ++searchRenderId;
       const params = new URLSearchParams(location.hash.startsWith('#q=') ? location.hash.slice(1) : location.search);
       const query = (params.get("q") || "").trim();
       els.input.value = query;
@@ -673,11 +676,13 @@
       try {
         [searchIndex] = await Promise.all([loadSearchIndex(), synonymsPromise]);
       } catch (error) {
+        if (renderId !== searchRenderId) return;
         console.warn(error);
         renderLoadError(query);
         return;
       }
 
+      if (renderId !== searchRenderId) return;
       const results = search(searchIndex, query);
       if (!results.length) {
         renderNoResults(query);

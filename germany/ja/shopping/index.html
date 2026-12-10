@@ -325,6 +325,7 @@
     const UI = window.JCONNECT_UI;
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
     const STATIC_DATA_URL = DATA_SOURCES.staticData?.shopping || "/assets/data/shopping/items.json";
+    const DIRECTORY_CONTACT_URL = "/germany/ja/contact/";
     const DATA_TIMEOUT_MS = 5000;
 
     const languageSelect = document.getElementById("languageSelect");
@@ -376,6 +377,7 @@
 
     let rawItems = [];
     let filteredItems = [];
+    let listingsLoaded = false;
     let categoryMap = {};
     let directoryCapabilities = DIRECTORY_CAPABILITIES.calculate([]);
     let currentView = "list";
@@ -707,6 +709,7 @@ function getLastReviewed(item) {
     }
 
     function filterItems() {
+      if (!listingsLoaded) return;
       const keyword = normalize(els.keywordInput.value);
       const capabilities = directoryCapabilities.capabilities;
       const minStarRating = capabilities.rating_filter ? (parseFloat(filterState.rating) || 0) : 0;
@@ -772,7 +775,7 @@ function getLastReviewed(item) {
         <div class="status-actions">
           ${showRetry ? `<button class="btn btn-primary" type="button" data-retry-load>再読み込み</button>` : ""}
           ${showReset ? `<button class="btn btn-secondary" type="button" data-reset-filters>条件をリセット</button>` : ""}
-          <a class="btn btn-secondary" href="/germany/ja/contact/">掲載・修正を相談</a>
+          <a class="btn btn-secondary" href="${DIRECTORY_CONTACT_URL}">掲載・修正を相談</a>
         </div>
         ${guidance.length ? `
           <div class="directory-guidance" aria-label="探し方案内">
@@ -795,7 +798,8 @@ function getLastReviewed(item) {
           : "店舗・サービスの一覧は、公開データが利用できるときに表示されます。日本食材、日用品、オンライン購入の確認ポイントをご利用ください。",
         guidance: ["日本食材・アジア食材", "生活用品・家具", "オンライン購入・配送"],
         isError,
-        showRetry: isError
+        showRetry: isError,
+        showReset: false
       });
     }
 
@@ -1178,6 +1182,7 @@ async function setViewMode(mode) {
     }
 
     async function loadData() {
+      listingsLoaded = false;
       try {
         setLoadingStatus();
         const json = await fetchJsonWithTimeout(STATIC_DATA_URL);
@@ -1197,9 +1202,11 @@ rawItems = sortItems(items).map((item, index) => ({
         applyDirectoryCapabilities();
         categoryMap = buildCategoryMap(rawItems);
         renderFilterChips();
+        listingsLoaded = true;
         filterItems();
       } catch (error) {
         console.error("Shopping static data load failed.", error);
+        listingsLoaded = false;
         rawItems = [];
         filteredItems = [];
         applyDirectoryCapabilities();

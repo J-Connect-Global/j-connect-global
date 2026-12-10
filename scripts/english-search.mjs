@@ -37,6 +37,11 @@ export function buildEnglishSearchIndex(site, rewriteUrl) {
     const index = {url, title: '', description: '', category: indexLabels[item.category] || item.category, headings: []};
     const textOf = node => node.value || (node.childNodes || []).map(textOf).join('');
     function visit(node) {
+      // Repeated navigation labels such as “Article details” do not describe the page.
+      if (node.tagName === 'aside') {
+        const classes = node.attrs.find(a => a.name === 'class')?.value.split(/\s+/) || [];
+        if (classes.includes('article-sidebar') || classes.includes('toc')) return;
+      }
       if (node.tagName === 'title') index.title = textOf(node).replace(/ \| J-Connect Germany$/, '');
       if (node.tagName === 'h2') index.headings.push(textOf(node).trim());
       if (node.tagName === 'meta' && node.attrs.some(a => a.name === 'name' && a.value === 'description')) {

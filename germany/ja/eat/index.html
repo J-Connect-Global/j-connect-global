@@ -376,6 +376,7 @@
 
     let rawItems = [];
     let filteredItems = [];
+    let listingsLoaded = false;
     let categoryMap = {};
     let directoryCapabilities = DIRECTORY_CAPABILITIES.calculate([]);
     let currentView = "list";
@@ -709,6 +710,7 @@ function getLastReviewed(item) {
     }
 
     function filterItems() {
+      if (!listingsLoaded) return;
       const keyword = normalize(els.keywordInput.value);
       const capabilities = directoryCapabilities.capabilities;
       const minReviews = capabilities.review_filter ? (parseNumber(filterState.reviews) || 0) : 0;
@@ -790,7 +792,8 @@ function getLastReviewed(item) {
           : "店舗一覧は、公開データが利用できるときに表示されます。営業時間、予約、支払い方法などの確認ポイントをご利用ください。",
         guidance: ["日本食・アジア食材", "子連れで行きやすいお店", "週末に使えるカフェ・レストラン"],
         isError,
-        showRetry: isError
+        showRetry: isError,
+        showReset: false
       });
     }
 
@@ -1181,6 +1184,7 @@ async function setViewMode(mode) {
     }
 
     async function loadData() {
+      listingsLoaded = false;
       try {
         setLoadingStatus();
         const json = await fetchJsonWithTimeout(STATIC_DATA_URL);
@@ -1199,9 +1203,11 @@ rawItems = sortItems(items).map((item, index) => ({
 rawItems.forEach(preloadCoordinatesFromFields);
         applyDirectoryCapabilities();
         categoryMap = buildCategoryMap(rawItems);
+        listingsLoaded = true;
         filterItems();
       } catch (error) {
         console.error("Eat static data load failed.", error);
+        listingsLoaded = false;
         rawItems = [];
         filteredItems = [];
         applyDirectoryCapabilities();

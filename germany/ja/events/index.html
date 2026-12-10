@@ -46,6 +46,10 @@
 <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <style>
+    #events [data-event-filter]:disabled { opacity: .65; }
+    #eventMetadataNotice { margin: 0; font-size: .8125rem; }
+  </style>
   <link rel="stylesheet" href="/assets/css/destination-hubs.css">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
@@ -1135,6 +1139,7 @@
                 <option value="partial">一部有料</option>
               </select>
             </label>
+            <p id="eventMetadataNotice" hidden>現在の掲載情報に含まれていない項目は、絞り込みに使えません。</p>
             <button class="living-reset-button news-events-reset" type="button" data-event-reset>絞り込みを解除</button>
           </aside>
           <div class="news-events-results">

@@ -94,6 +94,57 @@ test('Appointment email disclosures use the edition language around German examp
   }
 });
 
+test('Flashcard study localizes categories and marks the German and Japanese examples', async ({page, baseURL}) => {
+  const siteOrigin = new URL(baseURL).origin;
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route(url => url.origin !== siteOrigin, route => route.abort());
+  await page.route('**/cards-a1.json', async route => {
+    const response = await route.fetch();
+    const deck = await response.json();
+    const reference = deck.cards.find(card => card.card_id === 'a1-002');
+    reference.example_de = '';
+    reference.example_ja = '';
+    await route.fulfill({ response, json: deck });
+  });
+
+  for (const [locale, word] of [['en', 'Word'], ['ja', '単語']]) {
+    await page.goto(`/germany/${locale}/learn-german/flashcards/?deck=a1-life-basics`);
+    await page.locator('#flashcardsStart').click();
+    await expect(page.locator('#flashcardPrompt')).toHaveAttribute('lang', 'de');
+    await expect(page.locator('#flashcardBasisSummary')).toContainText(word);
+    await page.locator('#flashcardFlipControl').press('Enter');
+    await expect(page.locator('#flashcardAnswer')).toHaveAttribute('lang', 'ja');
+    const exampleDe = page.locator('#flashcardExampleDe');
+    const exampleJa = page.locator('#flashcardExampleJa');
+    await expect(exampleDe).toHaveAttribute('lang', 'de');
+    await expect(exampleJa).toHaveAttribute('lang', 'ja');
+    await expect(exampleDe).toHaveText('Ich habe morgen einen Termin beim Arzt.');
+    await expect(exampleJa).toHaveText('明日は医師の予約があります。');
+    await page.locator('#flashcardsDetailsToggle').click();
+    await expect(page.locator('#flashcardPartOfSpeech')).toHaveText(word);
+    await expect(page.locator('#flashcardGrammar')).toHaveAttribute('lang', 'ja');
+    await expect(page.locator('#flashcardUsageNote')).toHaveAttribute('lang', 'ja');
+    await page.locator('#flashcardsNext').click();
+    await page.locator('#flashcardFlipControl').press('Enter');
+    await expect(exampleDe).toHaveAttribute('lang', locale);
+    await expect(exampleJa).toHaveAttribute('lang', locale);
+  }
+});
+
+test('Flashcard inventory localizes the category and retains original vocabulary', async ({page, baseURL}) => {
+  const siteOrigin = new URL(baseURL).origin;
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route(url => url.origin !== siteOrigin, route => route.abort());
+
+  for (const [locale, word] of [['en', 'Word'], ['ja', '単語']]) {
+    await page.goto(`/germany/${locale}/learn-german/flashcards/?deck=a1-life-basics`);
+    const row = page.locator('#flashcardsInventoryBody tr').filter({ has: page.getByText('der Termin', { exact: true }) });
+    await expect(row.locator('[data-inventory-save]')).toHaveAttribute('data-inventory-save', 'a1-001');
+    expect(await row.locator('.flashcards-inventory-subtext').first().textContent()).toBe(word);
+    await expect(row.getByText('予約、約束の日時', { exact: true })).toBeVisible();
+  }
+});
+
 import { existsSync } from 'node:fs';
 import { activeCommunityPosts } from './support.mjs';
 
@@ -143,6 +194,24 @@ test('English Community preserves original post text, filters and saves by uncha
   await expect(card.locator('.card-title')).toHaveText('更新された原文');
   await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/en/community/post/\\?id=' + postId + '$'));
   await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
+});
+
+test('English Community translates the missing-title label while preserving the original title', async ({page}) => {
+  const items = [
+    {post_id:'community-no-title', status:'active'},
+    {post_id:'community-original-title', title:'タイトル未設定', status:'active'}
+  ];
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('**/assets/data/community/posts.json', route => route.fulfill({json:{ok:true,items}}));
+  await page.route('https://script.google.com/**', route => route.fulfill({json:{ok:true,items},headers:{'access-control-allow-origin':'*'}}));
+  const untitled = page.locator('#cards [data-post-id="community-no-title"]');
+  const original = page.locator('#cards [data-post-id="community-original-title"]');
+  await page.goto('/germany/en/community/');
+  await expect(untitled.locator('.card-title')).toHaveText('Untitled post');
+  await expect(untitled.getByRole('link', {name:'Open details for: Untitled post'})).toBeVisible();
+  await expect(original.locator('.card-title')).toHaveText(items[1].title);
+  await page.goto('/germany/ja/community/');
+  await expect(untitled.locator('.card-title')).toHaveText(items[1].title);
 });
 
 test.describe('English Community publication dates outside Berlin', () => {
@@ -574,6 +643,26 @@ test('English search keeps the query in the browser and opens the corresponding 
   expect(leaks).toEqual([]);
 });
 
+test('English search matches article headings without indexing the contents sidebar', async ({page}) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route(/^https:\/\//, route => route.abort());
+  const search = '/germany/en/search/#q=';
+  const resultPanel = page.locator('#searchResults');
+  await page.goto(search + encodeURIComponent('Article details'));
+  await expect(page.locator('#searchMeta')).toHaveText(/^(?:Results for|No results for) “Article details”/);
+  await expect(resultPanel.locator('a[href="/germany/en/living/health-insurance-guide/"]')).toHaveCount(0);
+
+  await page.goto(search + 'milling');
+  const title = 'German Bread Guide: How to Identify, Taste and Enjoy 12 Common Types';
+  const result = resultPanel.getByRole('link', {name:title, exact:true});
+  await expect(result.locator('.result-kicker')).toHaveText('Living in Germany');
+  await expect(result.locator('.result-desc')).toContainText('From Brötchen to Pumpernickel, compare 12 German breads in photos.');
+  await expect(result).toHaveAttribute('href', '/germany/en/living/germany-bread-guide/');
+  await result.click();
+  await expect(page.getByRole('heading', {level:1})).toHaveText(title);
+  await expect(page.getByRole('heading', {name:'Reading the shelf: grains, milling and baking', exact:true})).toBeVisible();
+});
+
 test('English search keeps the category overview after clearing a pending query', async ({page}) => {
   const { promise: release, resolve } = Promise.withResolvers();
   await page.route('**/assets/data/search-index-en.json', async route => {
@@ -625,12 +714,45 @@ test('English Jobs keeps keyboard focus on the selected region filter', async ({
   await expect(cards.first()).toContainText('会計担当');
 });
 
-test('English vacancy lookup opens the matching generated English record', async ({page}) => {
-  await page.goto('/germany/en/jobs/detail/?id=b');
-  await expect(page).toHaveURL(url => url.pathname === '/germany/en/jobs/b/');
+test('Vacancy lookup keeps the requested language and section when opening the generated record', async ({page}) => {
+  for (const locale of ['en', 'ja']) {
+    await page.goto('/germany/' + locale + '/jobs/detail/?id=b#job-safety-title');
+    await expect(page).toHaveURL('/germany/' + locale + '/jobs/b/#job-safety-title');
+    await expect(page.locator('main h1')).toHaveText('物流オペレーション担当');
+    await expect(page.locator('#job-safety-title')).toBeVisible();
+  }
+});
+
+test('English vacancy lookup distinguishes missing, unknown, and closed vacancies', async ({page}) => {
+  await page.route('**/assets/data/jobs/jobs.json', route => route.fulfill({
+    json: {items: [{id: 'closed-fixture', status: 'active', expires_at: '2020-01-01'}]}
+  }));
+  for (const [query, name, kind] of [
+    ['', 'No vacancy selected', 'invalid'],
+    ['?id=no-such-vacancy', 'Vacancy not found', 'invalid'],
+    ['?id=closed-fixture', 'This vacancy is no longer available', 'inactive']
+  ]) {
+    await page.goto('/germany/en/jobs/detail/' + query);
+    const state = page.locator('#jobDetail [role="status"]');
+    await expect(state.getByRole('heading', {name, level: 1})).toBeVisible();
+    await expect(state.locator('[data-state-kind]')).toHaveAttribute('data-state-kind', kind);
+    await expect(state.getByRole('link', {name: 'Browse vacancies'})).toHaveAttribute('href', '/germany/en/jobs/');
+    await expect(state.getByRole('link', {name: 'Contact us'})).toHaveAttribute('href', '/germany/en/contact/');
+  }
+});
+
+test('English vacancy lookup retries a failed request and keeps the vacancy link', async ({page}) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('**/assets/data/jobs/jobs.json', route => route.fulfill({status: 503}), {times: 1});
+  await page.goto('/germany/en/jobs/detail/?id=b#job-safety-title', {waitUntil: 'domcontentloaded'});
+  const state = page.locator('#jobDetail [role="status"]');
+  await expect(state.getByRole('heading', {name: 'Could not load vacancy details', level: 1})).toBeVisible();
+  await expect(state.getByRole('link', {name: 'Contact us'})).toHaveAttribute('href', '/germany/en/contact/');
+  await expect(page.locator('#jobDetail')).toHaveAttribute('aria-busy', 'false');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await state.getByRole('button', {name: 'Try again'}).click();
+  await expect(page).toHaveURL('/germany/en/jobs/b/#job-safety-title');
   await expect(page.locator('main h1')).toHaveText('物流オペレーション担当');
-  await page.goto('/germany/en/jobs/detail/?id=no-such-vacancy');
-  await expect(page.locator('main h1')).toHaveText('Vacancy unavailable');
 });
 
 test('English seasonal and food columns preserve terminology and a sample vacancy remains non-indexable', async ({page}) => {

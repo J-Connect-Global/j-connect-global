@@ -408,6 +408,7 @@
   "無料": "Free",
   "有料": "Paid",
   "一部有料": "Some activities carry a charge",
+  "現在の掲載情報に含まれていない項目は、絞り込みに使えません。": "The current listings don’t include the details needed for the unavailable filters.",
   "イベント一覧": "All events",
   "公開中のイベント情報を掲載しています。": "Browse our published event guides.",
   "イベントの表示切替": "Change event layout",

@@ -156,6 +156,19 @@ function initEventSection() {
 
   setupViewToggle(hub.querySelector('[data-view-toggle="events"]'), grid);
 
+  const metadataNotice = hub.querySelector("#eventMetadataNotice");
+  const metadataFields = { format: "eventFormat", language: "eventLanguage", price: "eventPrice" };
+  let unavailable = false;
+  for (const filter of filters) {
+    const field = metadataFields[filter.dataset.eventFilter];
+    if (!field || cards.some((card) => card.dataset[field]?.trim())) continue;
+    filter.value = "all";
+    filter.disabled = true;
+    if (metadataNotice && totalCount) filter.setAttribute("aria-describedby", metadataNotice.id);
+    unavailable = true;
+  }
+  if (metadataNotice) metadataNotice.hidden = !unavailable || totalCount === 0;
+
   function activeFilters() {
     return {
       keyword: normalize(search ? search.value : ""),

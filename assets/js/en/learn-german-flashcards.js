@@ -15,6 +15,7 @@
   const LAST_DECK_KEY = "jconnect-flashcards-last-deck";
   const DAY_MS = 24 * 60 * 60 * 1000;
   const storage = window.JConnectFlashcardStorage;
+  const unitTypeLabels = { word: "Word", phrase: "Phrase", other: "Other" };
   const partOfSpeechLabels = {
     noun: "Noun",
     verb: "Verb",
@@ -196,6 +197,10 @@
     return card.grammar_ja || "—";
   }
 
+  function formatCategory(card) {
+    return unitTypeLabels[card.unit_type] || card.category_ja;
+  }
+
   function createBadges(deck, { showLevels = true } = {}) {
     const fragment = document.createDocumentFragment();
     if (deck.deck_kind === "cefr-level") {
@@ -339,6 +344,7 @@
         root,
         storage,
         partOfSpeechLabels,
+        formatCategory,
         formatGrammar,
         formatDate,
         safeCsvValue,
@@ -528,25 +534,32 @@
     const total = state.session.card_ids.length;
     const percent = Math.round(((index + 1) / total) * 100);
     const deToJa = state.session.selected_direction === "de-ja";
+    const category = formatCategory(card);
+    const pageLanguage = document.documentElement.lang;
     elements.practice.hidden = !card.practice_prompt_ja;
     elements.practicePrompt.textContent = card.practice_prompt_ja || "";
+    elements.practicePrompt.lang = "ja";
     elements.practiceContext.textContent = card.practice_prompt_ja ? card.example_de : "";
-    elements.basisSummary.textContent = [card.primary_level, card.category_ja].filter(Boolean).join(" · ");
+    elements.basisSummary.textContent = [card.primary_level, category].filter(Boolean).join(" · ");
     elements.prompt.textContent = deToJa ? card.display_de : card.japanese;
     elements.prompt.lang = deToJa ? "de" : "ja";
     elements.answer.textContent = deToJa ? card.japanese : card.display_de;
     elements.answer.lang = deToJa ? "ja" : "de";
     elements.exampleDe.textContent = card.example_de || "The example sentence is awaiting editorial review.";
+    elements.exampleDe.lang = card.example_de ? "de" : pageLanguage;
     elements.exampleJa.textContent = card.example_ja || "This entry is available as a vocabulary reference with a source.";
+    elements.exampleJa.lang = card.example_ja ? "ja" : pageLanguage;
     elements.speak.dataset.speechIdleLabel = `Read “${card.display_de}” aloud in German`;
     elements.speak.setAttribute("aria-label", elements.speak.dataset.speechIdleLabel);
     elements.speakExample.dataset.speechIdleLabel = card.example_de
       ? `Read the example “${card.example_de}” aloud in German`
       : "German example coming soon";
     elements.speakExample.setAttribute("aria-label", elements.speakExample.dataset.speechIdleLabel);
-    elements.partOfSpeech.textContent = card.category_ja || partOfSpeechLabels[card.part_of_speech] || card.part_of_speech;
+    elements.partOfSpeech.textContent = category || partOfSpeechLabels[card.part_of_speech] || card.part_of_speech;
     elements.grammar.textContent = formatGrammar(card);
+    elements.grammar.lang = "ja";
     elements.usageNote.textContent = card.usage_note_ja || "";
+    elements.usageNote.lang = "ja";
     elements.usageNote.hidden = elements.usageNoteLabel.hidden = !card.usage_note_ja;
     elements.position.textContent = `${index + 1} / ${total}`;
     elements.progressText.textContent = `${percent}%`;

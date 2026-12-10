@@ -248,7 +248,8 @@ function assertEmptyEscapingAndPrivacy() {
       community("single-photo", { title: originalTitle, body: originalBody, image_urls: [photo] }),
       community("multiple-photos", { image_urls: [photo, photo] })
     ]), null, 2)}\n`, "utf8");
-    const japaneseCommunity = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html.community;
+    const japaneseSnapshots = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html;
+    const japaneseCommunity = japaneseSnapshots.community;
     const localizedCommunity = snapshot(originalPublicSnapshots(japaneseCommunity, japaneseCommunity,
       (href) => href.replace("/germany/ja/", "/germany/en/")), "community-list");
     const escapedTitle = "原文 &amp; &quot;写真 1 のイメージ&quot;の詳細ページを開く";
@@ -259,6 +260,15 @@ function assertEmptyEscapingAndPrivacy() {
     assert.match(localizedCommunity, /<div class="placeholder-art" data-icon="C"><\/div>/);
     assert.match(localizedCommunity, /<span class="image-count">1 photo<\/span>/);
     assert.match(localizedCommunity, /<span class="image-count">2 photos<\/span>/);
+    const localizedHome = originalPublicSnapshots(japaneseSnapshots.home, japaneseSnapshots.home,
+      (href) => href.replace("/germany/ja/", "/germany/en/"));
+    for (const part of ["home-community-mini", "home-community-cards"]) {
+      assert.ok(snapshot(japaneseSnapshots.home, part).includes(`alt="${escapedTitle} のイメージ"`));
+      const englishSection = snapshot(localizedHome, part);
+      assert.ok(englishSection.includes(`alt="Image for ${escapedTitle}"`));
+      assert.ok(englishSection.includes(`<strong>${escapedTitle}</strong>`));
+      assert.ok(englishSection.includes('href="/germany/en/community/posts/single-photo/"'));
+    }
 
     const privatePost = community("private-post", { contact_email: "private@example.com" });
     fs.writeFileSync(communityFile, `${JSON.stringify(payload([privatePost]), null, 2)}\n`, "utf8");

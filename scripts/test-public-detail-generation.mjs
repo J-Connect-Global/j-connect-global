@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseFragment } from "parse5";
+import { buildEnglishDetails } from "./build-english.mjs";
 import { buildJobPosting, generatePublicDetails, isIndexableJob, jobSitemapLastmod } from "./generate-public-details.mjs";
 import { publicDetailOutputPath, publicDetailUrl } from "./public-detail-routes.mjs";
 import { analyzeContentFreshness, freshnessMarkdown } from "./report-content-freshness.mjs";
@@ -328,7 +329,75 @@ async function assertRepositoryPolicies() {
   assert.match(freshnessMarkdown(freshness), /Overdue reviews/);
 }
 
+async function assertJobFallbackTranslations() {
+  const siteDir = await createFixture();
+  try {
+    const legacy = job("job-missing-copy", { company_name: "", position_title: "", description: " ", summary: "" });
+    const original = job("job-literal-copy", {
+      company_name: "公開求人",
+      position_title: "求人タイトル未設定",
+      description: "仕事内容は未掲載です。"
+    });
+    await writeJson(path.join(siteDir, "assets", "data", "community", "posts.json"), payload([]));
+    await writeJson(path.join(siteDir, "assets", "data", "jobs", "jobs.json"), payload([legacy, original]));
+    const { outputPaths } = await generatePublicDetails({ siteDir, now: fixedNow });
+    buildEnglishDetails(siteDir, outputPaths);
+    const readDetail = (language, id) => readFile(path.join(siteDir, "germany", language, "jobs", id, "index.html"), "utf8");
+    const japanese = await readDetail("ja", legacy.id);
+    const english = await readDetail("en", legacy.id);
+    const literalEnglish = await readDetail("en", original.id);
+    assert.match(japanese, /<p class="public-detail-eyebrow">公開求人<\/p>/);
+    assert.match(japanese, /<h1>求人タイトル未設定<\/h1>/);
+    assert.match(japanese, /<div class="public-detail-copy">仕事内容は未掲載です。<\/div>/);
+    assert.match(english, /<p class="public-detail-eyebrow">Job listing<\/p>/);
+    assert.match(english, /<h1>Job title not provided<\/h1>/);
+    assert.match(english, /<div class="public-detail-copy">No job description has been provided\.<\/div>/);
+    assert.match(literalEnglish, /<p class="public-detail-eyebrow" data-jconnect-original="">公開求人<\/p>/);
+    assert.match(literalEnglish, /<h1 data-jconnect-original="">求人タイトル未設定<\/h1>/);
+    assert.match(literalEnglish, /<div class="public-detail-copy" data-jconnect-original="">仕事内容は未掲載です。<\/div>/);
+  } finally {
+    await rm(siteDir, { recursive: true, force: true });
+  }
+}
+
+async function assertCommunityPlannedDates() {
+  const siteDir = await createFixture();
+  try {
+    const cases = [
+      ["winter", "availability_date", "2026-01-15T23:00:00.000Z", "2026-01-16"],
+      ["summer", "event_date", "2026-07-15T22:00:00.000Z", "2026-07-16"],
+      ["date-only", "event_date", "2026-07-15", "2026-07-15"],
+      ["event-time", "event_date", "2026-07-15T23:15:00.000Z", "2026-07-15T23:15:00.000Z"],
+      ["free-text", "availability_date", "7月の第2週", "7月の第2週"],
+      ["without-time-zone", "availability_date", "2026-07-16T00:00:00", "2026-07-16T00:00:00"],
+      ["invalid-day", "availability_date", "2026-02-30T23:00:00Z", "2026-02-30T23:00:00Z"],
+      ["fractional-time", "event_date", "2026-07-15T22:00:00.001Z", "2026-07-15T22:00:00.001Z"],
+      ["explicit-offset", "event_date", "2026-07-16T00:00:00+02:00", "2026-07-16T00:00:00+02:00"]
+    ];
+    const posts = cases.map(([id, field, value]) => ({ ...community(`post-${id}`), [field]: value }));
+    const sourceFile = path.join(siteDir, "assets", "data", "community", "posts.json");
+    const communityData = payload(posts);
+    await writeJson(sourceFile, communityData);
+    await writeJson(path.join(siteDir, "assets", "data", "jobs", "jobs.json"), payload([]));
+    const result = await generatePublicDetails({ siteDir, now: fixedNow });
+    buildEnglishDetails(siteDir, result.outputPaths);
+
+    for (const [id, , , date] of cases) {
+      for (const [lang, label] of [["ja", "予定日:"], ["en", "Planned date:"]]) {
+        const html = await readFile(path.join(siteDir, "germany", lang, "community", "posts", `post-${id}`, "index.html"), "utf8");
+        const dateField = html.match(new RegExp("<strong>" + label + "</strong> <span data-jconnect-original(?:=\\\"\\\")?>([^<]*)</span>"));
+        assert.equal(dateField?.[1], date, `${lang} Community planned date for ${id}`);
+      }
+    }
+    assert.deepEqual(JSON.parse(await readFile(sourceFile, "utf8")), communityData);
+  } finally {
+    await rm(siteDir, { recursive: true, force: true });
+  }
+}
+
 await runFixtureTests();
+await assertJobFallbackTranslations();
+await assertCommunityPlannedDates();
 await assertRepositoryPolicies();
 const siteArg = process.argv.indexOf("--site-dir");
 if (siteArg >= 0 && process.argv[siteArg + 1]) await assertProductionArtifact(path.resolve(process.argv[siteArg + 1]));

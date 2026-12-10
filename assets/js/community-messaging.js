@@ -5,14 +5,33 @@
   const endpoint = sources?.communityDataEndpoint;
   const id = () => crypto.randomUUID();
   const secret = () => [...crypto.getRandomValues(new Uint8Array(32))].map(b => b.toString(16).padStart(2, '0')).join('');
+  const unavailable = '現在この機能を利用できません。';
+  const replyErrors = {
+    INVALID_INPUT: '入力内容をご確認ください。',
+    PUBLIC_CONTACT: '公開返信にはメールアドレスや個人用リンクを記載しないでください。',
+    INVALID_ACCESS: 'この操作を確認できませんでした。ページを再読み込みして、もう一度お試しください。',
+    RATE_LIMITED: '短時間の送信が多いため、しばらくしてからお試しください。',
+    CLOSED: 'この投稿は受付を終了しています。',
+    SELF_CONTACT: '自分の投稿には問い合わせできません。'
+  };
+  function replyErrorMessage(error) {
+    if (document.documentElement.lang === 'en' && Object.hasOwn(error, 'code')) {
+      return Object.hasOwn(replyErrors, error.code) ? replyErrors[error.code] : unavailable;
+    }
+    return error.message;
+  }
   async function api(action, values = {}) {
-    if (!endpoint) throw new Error('現在この機能を利用できません。');
+    if (!endpoint) throw new Error(unavailable);
     const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 25000);
     try {
       const response = await fetch(endpoint, { method: 'POST', body: new URLSearchParams({ action, ...values }), credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal });
       if (!response.ok) throw new Error('通信に失敗しました。時間をおいて再度お試しください。');
       const data = await response.json();
-      if (!data.ok) { const error = new Error(data.error || '現在この機能を利用できません。'); error.code = data.code; throw error; }
+      if (!data.ok) {
+        const error = new Error(data.error || unavailable);
+        error.code = data.code;
+        throw error;
+      }
       return data;
     } catch (error) {
       if (error.name === 'AbortError' || error instanceof TypeError) throw new Error('通信を確認できませんでした。入力を変えずに再送すると重複登録を防げます。');
@@ -37,7 +56,10 @@
     const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: Uint8Array.from(salt.match(/../g), h => parseInt(h, 16)), iterations: 600000 }, material, 256);
     return [...new Uint8Array(bits)].map(b => b.toString(16).padStart(2, '0')).join('');
   }
-  const summary = reply => '#' + reply.number + ' ' + reply.nickname + '「' + String(reply.body).replace(/\s+/g, ' ').slice(0, 36) + '」';
+  function summary(reply) {
+    const snippet = String(reply.body).replace(/\s+/g, ' ').slice(0, 36);
+    return '#' + reply.number + ' ' + reply.nickname + '「%s」'.replace('%s', () => snippet);
+  }
   function scrollTo(el, focus) { el.scrollIntoView({ behavior: 'instant', block: 'start' }); if (focus) focus.focus({ preventScroll: true }); }
   function parsedReplies(root, postId) {
     return [...root.querySelectorAll('[data-reply-id]')].map(card => ({ id: card.dataset.replyId, post_id: postId, number: Number(card.dataset.replyNumber), reply_to: card.dataset.replyTo || '', reply_to_number: Number(card.dataset.replyToNumber || 0),
@@ -49,7 +71,7 @@
     const send = node('button', '通報を送信'); send.type = 'submit'; const status = node('p'); status.setAttribute('role', 'status'); form.append(label, send, status); card.append(form); input.focus(); const opened = Date.now();
     form.addEventListener('submit', async event => { event.preventDefault(); send.disabled = true;
       try { await api('communityReport', { kind: 'reply', id: reply.id, reason: input.value, form_started_at: String(opened), website: '' }); status.textContent = '通報を受け付けました。'; input.disabled = true; }
-      catch (error) { status.textContent = error.message; send.disabled = false; }
+      catch (error) { status.textContent = replyErrorMessage(error); send.disabled = false; }
     });
   }
   function deleteForm(card, reply, refresh) {
@@ -62,7 +84,7 @@
     form.addEventListener('submit', async event => { event.preventDefault(); send.disabled = true; status.textContent = '削除を処理中…';
       try { const challenge = await api('communityReplyDeleteChallenge', { id: reply.id }); const key = await deletionKey(input.value, challenge.salt);
         await api('communityDeleteReply', { id: reply.id, deletion_key: key }); input.value = ''; await refresh(reply.id, true);
-      } catch (error) { status.textContent = error.code === 'INVALID_ACCESS' ? '削除用パスワードが一致しません。' : error.message; send.disabled = false; }
+      } catch (error) { status.textContent = error.code === 'INVALID_ACCESS' ? '削除用パスワードが一致しません。' : replyErrorMessage(error); send.disabled = false; }
     });
   }
   async function mount(root, post, initial = {}) {
@@ -171,7 +193,7 @@
           body.input.value = ''; password.input.value = ''; consent.checked = false; draft = null; started = Date.now();
           status.textContent = '公開しました。投稿完了メールは順次送信します。'; const card = [...list.children].find(item => item.id === 'reply-' + data.id); if (card) scrollTo(card);
         }
-      } catch (error) { status.textContent = error.message; }
+      } catch (error) { status.textContent = replyErrorMessage(error); }
       finally { send.disabled = false; }
     });
     updateMode(); render();

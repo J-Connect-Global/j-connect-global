@@ -53,12 +53,15 @@ const recordLabels = {
   '言語':'Language', 'ビザ':'Visa', '職種':'Sector', '給与':'Pay'
 };
 
+function localizeCommunityImageLabels(block) {
+  return block.replace(/(<img src="[^"]+" alt=")([^"]*) のイメージ"/g, '$1Image for $2"');
+}
+
 function localizeCommunityListLabels(block) {
   // Change only the fixed markup emitted by communityListCards. Captured
   // record titles stay escaped and verbatim, including in the attributes.
-  return block
+  return localizeCommunityImageLabels(block)
     .replace(/(<a class="card-link" href="[^"]+" aria-label=")([^"]*)の詳細ページを開く"/g, '$1Open details for: $2"')
-    .replace(/(<img src="[^"]+" alt=")([^"]*) のイメージ"/g, '$1Image for $2"')
     .replace(/(<div class="placeholder-art" data-icon=")掲"/g, '$1C"')
     .replace(/(<span class="image-count">)写真 (\d+)(<\/span>)/g,
       (_, opening, count, closing) => opening + count + (count === '1' ? ' photo' : ' photos') + closing);
@@ -74,6 +77,7 @@ export function originalPublicSnapshots(source, rendered, rewriteUrl) {
     let localizedBlock = block;
     if (name === 'jobs-list') localizedBlock = localizePublicJobsPay(block);
     if (name === 'community-list') localizedBlock = localizeCommunityListLabels(block);
+    if (name === 'home-community-mini' || name === 'home-community-cards') localizedBlock = localizeCommunityImageLabels(block);
     const original = localizedBlock
       .replace(/href="([^"]+)"/g, (_, href) => 'href="' + rewriteUrl(href) + '"')
       .replace(/(<button\b[^>]*\bclass="[^"]*\bsave-button\b[^"]*"[^>]*\baria-label=")(保存する|保存を解除)(")/g,

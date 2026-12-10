@@ -9715,12 +9715,16 @@
     "hub_visible": false,
     "search_visible": false,
     "sitemap_visible": false,
-    "disclaimer_type": "event",
+    "disclaimer_type": "editorial_column",
     "review": {
       "status": "needs_review",
       "reviewed_by": "J-Connect編集部（初回調査・独立レビュー未実施）",
       "last_reviewed_at": "2026-12-10",
       "next_review_due": "2027-01-05"
-    }
+    },
+    "image": "/assets/img/events/german-christmas-nutcracker-erzgebirge.webp",
+    "image_alt": "ザイフェンの木製アーチの中央に立つ赤い服のくるみ割り人形と煙出し人形",
+    "image_caption": "2006年11月30日、ザイフェンで撮影したエルツ山地の木工品。トリミング・縮小・WebP/JPEG変換。2026年の特別展の写真ではありません。",
+    "image_credit": "Wikimedia Commons / Norbert Kaiser / CC BY-SA 2.5"
   }
 ]

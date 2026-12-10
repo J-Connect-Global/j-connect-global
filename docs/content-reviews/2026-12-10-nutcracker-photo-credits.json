@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "images": [
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seiffen_Volkskunst_(08)_2006-11-30.jpg",
+      "author": "Norbert Kaiser",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "modifications": "2006年11月30日撮影。トリミング・縮小・WebP/JPEG変換。加工画像も同ライセンス。",
+      "files": [
+        "/assets/img/events/german-christmas-nutcracker-erzgebirge.webp",
+        "/assets/img/events/german-christmas-nutcracker-erzgebirge-480w.webp",
+        "/assets/img/events/german-christmas-nutcracker-erzgebirge-768w.webp",
+        "/assets/img/events/german-christmas-nutcracker-erzgebirge-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nussknacker_in_Seiffen_2H1A1466WI.jpg",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "2018年12月14日撮影。縮小・WebP変換。加工画像も同ライセンス。",
+      "files": [
+        "/assets/images/events/german-christmas-nutcracker-erzgebirge-seiffen.webp"
+      ]
+    }
+  ]
+}

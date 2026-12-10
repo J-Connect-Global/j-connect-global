@@ -31,11 +31,17 @@ official_sources:
     url: "https://spielzeugmuseum-seiffen.de/preise_spielzeugmuseum_seiffen.cfm"
   - title: "ザイフェンの地域史：玩具と博物館（2026年12月10日確認）"
     url: "https://geschichte.seiffen.de/erleben/spielzeug/"
+image: "/assets/img/events/german-christmas-nutcracker-erzgebirge.webp"
+image_alt: "ザイフェンの木製アーチの中央に立つ赤い服のくるみ割り人形と煙出し人形"
+image_caption: "2006年11月30日、ザイフェンで撮影したエルツ山地の木工品。トリミング・縮小・WebP/JPEG変換。2026年の特別展の写真ではありません。"
+image_credit: "Wikimedia Commons / Norbert Kaiser / CC BY-SA 2.5"
 ---
 
 # ドイツのくるみ割り人形とは？｜エルツ山地の木工文化・飾りの選び方・2027年までの特別展
 
 赤い上着、金色のボタン、白いひげ。ドイツのクリスマスマーケットで見かける木製のくるみ割り人形（Nussknacker）は、見た目の華やかさだけでなく、道具と民芸品の歴史を伝える飾りです。ザクセン州のエルツ山地、とりわけザイフェン（Seiffen）の木工文化を知ると、店先で人形を選ぶ楽しみが広がります。
+
+カバー写真：[Norbert Kaiser / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seiffen_Volkskunst_(08)_2006-11-30.jpg)、2006年11月30日、ザイフェン。[CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)。トリミング・縮小・WebP/JPEG変換。加工画像も同ライセンスです。
 
 ## まず結論：飾る人形と、くるみを割る道具は別に考える
 
@@ -61,6 +67,10 @@ official_sources:
 :::
 
 これらは一緒に並んで売られることもあります。人形の顔に注目するだけでなく、光や動き、香りといった違いを探すと、子どもと一緒に見て回るときにも話題になります。
+
+![雪の積もったザイフェンの屋外に飾られた大きなくるみ割り人形](/assets/images/events/german-christmas-nutcracker-erzgebirge-seiffen.webp "2018年12月14日、ザイフェンで撮影。")
+
+写真：[Kora27 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nussknacker_in_Seiffen_2H1A1466WI.jpg)、2018年12月14日、ザイフェン。[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。縮小・WebP変換。加工画像も同ライセンスです。2026年の特別展の写真ではありません。
 
 ## あなたはどのケース？ 買うときの選び方
 
@@ -125,4 +135,4 @@ official_sources:
 - [エルツ山地玩具博物館：入館料金（2026年12月10日確認）](https://spielzeugmuseum-seiffen.de/preise_spielzeugmuseum_seiffen.cfm)
 - [ザイフェンの地域史：玩具と博物館（2026年12月10日確認）](https://geschichte.seiffen.de/erleben/spielzeug/)
 
-<!-- Editorial gate: draft only. Two Commons photographs selected and visually inspected at source; binaries, responsive variants, credit ledger, English catalogue, independent review and exact-head CI must be verified before publication. -->
+<!-- Editorial gate: draft only. Two Commons photographs and five optimized assets acquired; staged credits must be activated together with publication. English catalogue, independent review, exact-head CI and explicit publication approval are required. -->

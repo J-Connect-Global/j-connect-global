@@ -216,57 +216,144 @@ test('English article share and copy preserve a public section link', async ({ p
   expect(await page.evaluate(() => window.copiedArticle)).toBe(canonical);
 });
 
-test('Balanced Hybrid pilot: one bilingual bread article, desktop layout and mobile preservation', async ({page}, testInfo) => {
+test('bread layout pilot switches between three layouts in both editions and themes', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== 'desktop-chromium', 'Explicit viewport matrix runs once');
   test.setTimeout(180_000);
   for (const edition of ['ja', 'en']) {
     await page.goto('/germany/' + edition + '/living/germany-bread-guide/');
-    const decline = page.getByRole('button', {name: edition === 'ja' ? '拒否する' : 'Decline'});
+    const decline = page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' });
     if (await decline.isVisible()) await decline.click();
     const pilot = page.locator('main.reader-pilot');
+    const toc = pilot.locator('.article-sidebar-toc');
+    const tocList = toc.locator('nav');
+    const side = pilot.locator('.reader-related-card:visible');
+    const footer = pilot.locator('.reader-related-footer');
+    const footerCards = footer.locator('.reader-footer-card:visible');
+    const article = pilot.locator('.article-content-shell');
     await expect(pilot).toHaveCount(1);
     await expect(pilot.locator('.bread-profile-card')).toHaveCount(12);
     await expect(pilot.locator('.reader-pilot-points li')).toHaveCount(3);
-    await expect(pilot.locator('.reader-related-card')).toHaveCount(3);
-    await expect(pilot.locator('.reader-pilot-more')).toHaveAttribute('href','/germany/' + edition + '/living/');
+    await expect(pilot.locator('.reader-pilot-more')).toHaveAttribute('href', '#reader-related-articles');
     await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /germany-bread-guide-cover-v2-og\.jpg$/);
-    for (const width of [1920, 1440, 1280, 1024, 768, 390, 320]) {
-      await page.setViewportSize({width,height:1000});
-      for (const theme of ['light','dark']) {
-        await page.evaluate(theme => window.JCONNECT_THEME.applyTheme(theme, false),theme);
-        await page.evaluate(() => window.scrollTo({top:0,left:0,behavior:'instant'}));
-        await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
-        const desktop = width > 960;
+    expect(await toc.locator('a').evaluateAll(links => links.every(link => {
+      const heading = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+      return heading?.matches('.article-body h2, .article-body h3');
+    }))).toBe(true);
+    const related = await footer.locator('a').evaluateAll(links => links.map(link => ({
+      href: link.getAttribute('href'), image: link.querySelector('img')?.getAttribute('src')
+    })));
+    expect(new Set(related.map(link => link.href)).size).toBe(11);
+    for (const { href, image } of related) {
+      expect(href).toMatch(new RegExp('^/germany/' + edition + '/'));
+      expect((await page.request.get(href)).ok(), href).toBe(true);
+      expect((await page.request.get(image)).ok(), image).toBe(true);
+    }
+
+    for (const width of [1920, 1600, 1500, 1499, 1440, 1280, 1024, 961, 960, 768, 390, 320]) {
+      await page.setViewportSize({ width, height: 1000 });
+      const desktop = width > 960;
+      const wide = width >= 1500;
+      for (const theme of ['light', 'dark']) {
+        await page.evaluate(theme => {
+          window.JCONNECT_THEME.applyTheme(theme, false);
+          window.scrollTo({ top: 0, behavior: 'instant' });
+        }, theme);
+        await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
         if (desktop) {
-          await expect(pilot.locator('.reader-pilot-points')).toBeVisible();
-          await expect(pilot.locator('.reader-pilot-more')).toBeVisible();
-          await expect(pilot.locator('.article-sidebar-toc')).toBeVisible();
+          await expect(toc).toBeVisible();
           await expect(pilot.locator('.article-mobile-toc')).toBeHidden();
         } else {
-          await expect(pilot.locator('.reader-pilot-points')).toBeHidden();
-          await expect(pilot.locator('.reader-pilot-more')).toBeHidden();
+          await expect(toc).toBeHidden();
           await expect(pilot.locator('.article-mobile-toc')).toBeVisible();
         }
+        await expect(side).toHaveCount(wide ? 5 : desktop ? 3 : 0);
+        await expect(footerCards).toHaveCount(6);
+        const sideLinks = await side.evaluateAll(links => links.map(link => link.href));
+        const footerLinks = await footerCards.evaluateAll(links => links.map(link => link.href));
+        expect(sideLinks.some(link => footerLinks.includes(link))).toBe(false);
         const metrics = await pilot.evaluate(el => {
-          const article=el.querySelector('.article-content-shell'), side=el.querySelector('.reader-side-column'), hero=el.querySelector('.article-hero-frame'), img=hero.querySelector('img'), title=el.querySelector('h1'), toc=side.querySelector('.article-sidebar-toc'), related=side.querySelector('.reader-related');
-          const a=article.getBoundingClientRect(), s=side.getBoundingClientRect(), t=toc.getBoundingClientRect(), r=related.getBoundingClientRect(), h=hero.getBoundingClientRect();
-          return {width:el.getBoundingClientRect().width, titleSize:parseFloat(getComputedStyle(title).fontSize), ratio:a.width/(a.width+s.width), columnGap:s.left-a.right, sidebarScroll:getComputedStyle(side).overflowY, relatedBelow:r.top>=t.bottom, heroRatio:h.width/h.height, naturalRatio:img.naturalWidth/img.naturalHeight, fits:document.documentElement.scrollWidth<=innerWidth+1};
+          const article = el.querySelector('.article-content-shell');
+          const hero = el.querySelector('.article-hero-frame');
+          const img = hero.querySelector('img');
+          const box = selector => el.querySelector(selector).getBoundingClientRect();
+          return {
+            layout: box('.reader-layout').width,
+            article: box('.article-content-shell').toJSON(),
+            toc: box('.article-sidebar-toc').toJSON(),
+            related: box('.reader-related').toJSON(),
+            columns: getComputedStyle(el.querySelector('.reader-related-grid')).gridTemplateColumns.split(' ').length,
+            introColor: getComputedStyle(el.querySelector('.reader-intro p')).color,
+            bodyColor: getComputedStyle(el.querySelector('.article-body')).color,
+            heroRatio: hero.clientWidth / hero.clientHeight,
+            naturalRatio: img.naturalWidth / img.naturalHeight,
+            title: parseFloat(getComputedStyle(article.querySelector('h1')).fontSize),
+            fits: document.documentElement.scrollWidth <= innerWidth + 1
+          };
         });
         expect(metrics.fits, edition + ' ' + width + ' ' + theme).toBe(true);
-        if(desktop) {
-          expect(metrics.width).toBeLessThanOrEqual(1251);
-          expect(metrics.titleSize).toBeLessThanOrEqual(36);
-          expect(metrics.ratio).toBeGreaterThan(.64);
-          expect(metrics.ratio).toBeLessThan(.74);
-          expect(metrics.columnGap).toBeGreaterThanOrEqual(30);
-          expect(metrics.sidebarScroll).toBe('visible');
-          expect(metrics.relatedBelow).toBe(true);
-          expect(Math.abs(metrics.heroRatio-metrics.naturalRatio)).toBeLessThan(.06);
+        expect(metrics.introColor).toBe(metrics.bodyColor);
+        expect(metrics.columns).toBe(desktop ? 3 : width >= 620 ? 2 : 1);
+        if (desktop) {
+          expect(metrics.layout).toBeLessThanOrEqual(wide ? 1450 : 1250);
+          expect(metrics.title).toBeGreaterThanOrEqual(32);
+          expect(metrics.title).toBeLessThanOrEqual(36);
+          expect(Math.abs(metrics.heroRatio - metrics.naturalRatio)).toBeLessThan(.06);
+          expect(metrics.article.right).toBeLessThan(metrics.related.left);
+          if (wide) {
+            expect(metrics.article.width).toBeGreaterThanOrEqual(760);
+            expect(metrics.toc.right).toBeLessThan(metrics.article.left);
+          } else {
+            expect(metrics.article.right).toBeLessThan(metrics.toc.left);
+            expect(metrics.related.top).toBeGreaterThan(metrics.toc.bottom);
+          }
         }
-        if ([1440,390].includes(width)) await page.screenshot({path:testInfo.outputPath('balanced-pilot-' + edition + '-' + width + '-' + theme + '.png')});
+        const representative = edition === 'ja' && theme === 'light' && [1600, 390].includes(width)
+          || edition === 'en' && theme === 'dark' && width === 1440;
+        if (representative) {
+          const name = 'L041-' + edition + '-' + width + '-' + theme;
+          await page.screenshot({ path: testInfo.outputPath(name + '-top.png') });
+          await article.locator('.article-body > h2').nth(3).evaluate(heading => heading.scrollIntoView());
+          await page.screenshot({ path: testInfo.outputPath(name + '-body.png') });
+          await footer.evaluate(section => window.scrollTo({ top: section.offsetTop - 140, behavior: 'instant' }));
+          await page.screenshot({ path: testInfo.outputPath(name + '-end.png') });
+        }
       }
     }
-    await page.setViewportSize({width:1440,height:1000});
+
+    const tocMetrics = () => tocList.evaluate(nav => ({
+      height: nav.clientHeight,
+      content: nav.scrollHeight,
+      scrollTop: nav.scrollTop,
+      overflow: getComputedStyle(nav).overflowY
+    }));
+    await page.setViewportSize({ width: 1500, height: 2200 });
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    await expect.poll(async () => { const m = await tocMetrics(); return m.content - m.height; }).toBe(0);
+    await page.setViewportSize({ width: 1500, height: 560 });
+    await expect.poll(async () => { const m = await tocMetrics(); return m.content > m.height && m.overflow === 'auto'; }).toBe(true);
+    const lastLink = tocList.locator('a').last();
+    const lastHeadingId = await lastLink.getAttribute('href');
+    await lastLink.click();
+    await expect(lastLink).toHaveAttribute('aria-current', 'location');
+    const lastHeading = article.locator('.article-body h3[id]').last();
+    expect('#' + await lastHeading.getAttribute('id')).toBe(lastHeadingId);
+    expect(await lastHeading.evaluate(el => Math.abs(el.getBoundingClientRect().top
+      - parseFloat(getComputedStyle(el).scrollMarginTop)))).toBeLessThan(14);
+    await expect.poll(async () => (await tocMetrics()).scrollTop).toBeGreaterThan(0);
+    await footer.scrollIntoViewIfNeeded();
+    expect(await toc.evaluate(el => el.getBoundingClientRect().bottom
+      <= el.closest('.reader-layout').getBoundingClientRect().bottom + 1)).toBe(true);
+
+    for (const [height, sticky] of [[1000, true], [440, false]]) {
+      await page.setViewportSize({ width: 961, height });
+      const rail = pilot.locator('.reader-side-column');
+      await expect(rail).toHaveCSS('position', sticky ? 'sticky' : 'static');
+      await side.last().scrollIntoViewIfNeeded();
+      await expect(side.last()).toBeInViewport();
+      const [tocBox, cardBox] = await Promise.all([toc.boundingBox(), side.last().boundingBox()]);
+      expect(tocBox.y + tocBox.height).toBeLessThan(cardBox.y);
+    }
+
     await page.goto('/germany/' + edition + '/living/aachen-day-trip/');
     await expect(page.locator('main.reader-pilot')).toHaveCount(0);
     await expect(page.locator('link[href*="article-layout-pilot.css"]')).toHaveCount(0);

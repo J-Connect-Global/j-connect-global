@@ -186,6 +186,7 @@ document.addEventListener('DOMContentLoaded', function () {
     updateEventsHub();
   }
 
+  if (document.querySelector('.reader-pilot')) return;
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.article-sidebar-toc a[href^="#"]'));
   if (!tocLinks.length) return;
 

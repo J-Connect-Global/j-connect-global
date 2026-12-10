@@ -5,6 +5,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { parseFragment } from 'parse5';
 import { frontMatterComparableFields } from './sync-content-frontmatter.mjs';
 import {
   SITE_IDENTITY,
@@ -26,6 +27,7 @@ const renderedVariantSets = {};
 const SITE_NAME = SERVICE_NAME;
 const PAGE_REGISTRY_PATH = 'content/registry/pages.json';
 const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
+const ARTICLE_LAYOUT_PILOTS = new Set(['L041']);
 const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
   'christmas-markets-duesseldorf',
@@ -468,7 +470,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
   const illustrated = item.editorial_layout === 'illustrated-guide';
-  const layoutPilot = illustrated && item.slug === 'germany-bread-guide';
+  const layoutPilot = illustrated && ARTICLE_LAYOUT_PILOTS.has(item.id);
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
   const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
@@ -494,13 +496,13 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">' : ''}${layoutPilot ? '\n  <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261210a">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">' : ''}${layoutPilot ? '\n  <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261210-responsive">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
 <body>
 ${renderHeader(type, item.url)}
-${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc) : `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard${compactHeader ? ' article-main--compact' : ''}">
+${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc, layoutPilot) : `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard${compactHeader ? ' article-main--compact' : ''}">
     <div class="article-layout">
       <article class="article-content-shell">
 ${indent(renderStandardArticleHeader(type, item, { compactHeader }), 8)}
@@ -522,17 +524,19 @@ ${indent(renderRelatedSection(item, allItems), 4)}
 
 ${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js?v=20261208-standard-header"></script>
-  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/main.js${layoutPilot ? '?v=20261210-reader-toc' : ''}"></script>${layoutPilot ? '\n  <script src="/assets/js/article-layout-pilot.js" defer></script>' : ''}
   <script src="/assets/js/social-share.js${compactHeader ? '?v=20261206-compact' : ''}"></script>${interactiveLearn ? `\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=${photoRoleplay ? '20261203-practice-variants' : '20261203-roleplay'}" defer></script>` : ''}
 </body>
 </html>
 `;
 }
 
-function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
+function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc, layoutPilot) {
   const config = articleHubConfig(type, item);
   const related = getExplicitRelatedItems(item, allItems).filter((entry) => entry.published);
-  const sidebar = related.map((entry) => `<a class="reader-related-card" href="${escapeAttribute(entry.url)}">
+  const sidebar = layoutPilot
+    ? related.slice(0, 5).map((entry) => renderPilotRelatedCard(entry)).join('\n')
+    : related.map((entry) => `<a class="reader-related-card" href="${escapeAttribute(entry.url)}">
     ${renderCardMedia(entry, entry.type)}
     <div><h3>${escapeHtml(entry.title)}</h3><time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div>
   </a>`).join('\n');
@@ -540,15 +544,15 @@ function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc) {
   const desktopContents = tocLinks ? `<section class="article-sidebar-card article-sidebar-toc">
   <h2>目次</h2>
   <nav class="article-sidebar-toc-list" aria-label="記事内目次">
-${indent(tocLinks, 4)}
+${indent(layoutPilot ? renderPilotToc(bodyHtml, toc) : tocLinks, 4)}
   </nav>
 </section>` : '';
   const opening = bodyHtml.match(/^<p>[\s\S]*?<\/p>/);
   const introduction = opening ? opening[0] : `<p>${escapeHtml(item.summary)}</p>`;
-  // Opt in exactly one existing bilingual article; expand only after visual approval.
-  const layoutPilot = item.slug === 'germany-bread-guide';
   const pilotPoints = layoutPilot ? '<section class="reader-pilot-points" aria-labelledby="reader-pilot-points-title"><p id="reader-pilot-points-title"><strong>この記事のポイント</strong></p><ul><li>12種類のパンを写真・味・食感から見分ける</li><li>小麦・ライ麦・全粒粉などの表示を読み解く</li><li>食べ合わせ・パン屋での選び方・保存方法を知る</li></ul></section>' : '';
-  const pilotMore = layoutPilot ? '<a class="reader-pilot-more" href="/germany/ja/living/">生活・手続きの記事をもっと見る <span aria-hidden="true">›</span></a>' : '';
+  const pilotMore = layoutPilot && related.length > 5
+    ? '<a class="reader-pilot-more" href="#reader-related-articles">関連記事をもっと見る <span aria-hidden="true">›</span></a>'
+    : '';
   return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide${layoutPilot ? ' reader-pilot' : ''}">
     <nav class="reader-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="${escapeAttribute(config.hubUrl)}">${escapeHtml(config.label)}</a><span aria-hidden="true">›</span>${escapeHtml(item.category)}</nav>
     <div class="reader-layout">
@@ -572,8 +576,49 @@ ${indent(desktopContents, 10)}
         </aside>` : ''}
         ${sidebar ? `<aside class="reader-related" aria-label="関連記事"><h2>関連記事</h2>${sidebar}${pilotMore}</aside>` : ''}
       </div>` : ''}
-    </div>
+    </div>${layoutPilot && related.length ? `
+    ${renderPilotRelatedFooter(related)}` : ''}
   </main>`;
+}
+
+function renderPilotToc(bodyHtml, toc) {
+  const chapters = new Map(toc.map((entry) => [entry.id, { ...entry, children: [] }]));
+  let chapter;
+  function headingText(node) {
+    if (node.attrs?.some((attribute) => attribute.name === 'aria-hidden' && attribute.value === 'true')) return '';
+    return node.value ?? (node.childNodes || []).map(headingText).join('');
+  }
+  function visit(node) {
+    if (node.tagName === 'h2' || node.tagName === 'h3') {
+      const id = node.attrs.find((attribute) => attribute.name === 'id')?.value;
+      if (node.tagName === 'h2') chapter = chapters.get(id);
+      else if (chapter && id) chapter.children.push({ id, text: headingText(node).trim() });
+    }
+    for (const child of node.childNodes || []) visit(child);
+  }
+  visit(parseFragment(bodyHtml));
+
+  const link = ({ id, text }) => `<a href="#${escapeAttribute(id)}">${escapeHtml(text)}</a>`;
+  return `<ul class="reader-toc-chapters">${[...chapters.values()].map((entry) =>
+    `<li>${link(entry)}${entry.children.length ? `<ul>${entry.children.map((child) => `<li>${link(child)}</li>`).join('')}</ul>` : ''}</li>`
+  ).join('')}</ul>`;
+}
+
+function renderPilotRelatedCard(entry, footer = false) {
+  const label = footer ? `<span>${escapeHtml(entry.category)}</span>` : '';
+  return `<a class="${footer ? 'reader-footer-card' : 'reader-related-card'}" href="${escapeAttribute(entry.url)}">
+    ${renderCardMedia(entry, entry.type, { decorative: true })}
+    <div><h3>${escapeHtml(entry.title)}</h3><div class="reader-related-meta">${label}<time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div></div>
+  </a>`;
+}
+
+function renderPilotRelatedFooter(related) {
+  return `<section class="reader-related-footer" id="reader-related-articles" aria-labelledby="reader-related-title">
+      <h2 id="reader-related-title">おすすめの関連記事</h2>
+      <div class="reader-related-grid">
+${indent(related.slice(0, 11).map((entry) => renderPilotRelatedCard(entry, true)).join('\n'), 8)}
+      </div>
+    </section>`;
 }
 
 // Standard Article Layout: shared static header for every editorial route.
@@ -3531,9 +3576,9 @@ function renderArticleImageAttributes(src, alt, className, loading = 'lazy') {
   return `src="${escapeAttribute(safeSrc)}" alt="${escapeAttribute(alt)}" class="${escapeAttribute(className)}"${dimensionAttributes} loading="${escapeAttribute(loading)}" decoding="async" data-fallback-src="${escapeAttribute(fallback)}" onerror="${escapeAttribute(onError)}"`;
 }
 
-function renderCardMedia(item, section) {
+function renderCardMedia(item, section, { decorative = false } = {}) {
   const src = getArticleImageSrc(item, section);
-  const alt = getArticleImageAlt(item);
+  const alt = decorative ? '' : getArticleImageAlt(item);
   return `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(src, alt, 'article-card-image')}></div>`;
 }
 

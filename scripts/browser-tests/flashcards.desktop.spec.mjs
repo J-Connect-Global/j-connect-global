@@ -128,8 +128,10 @@ test("Learn German hub opens each deck in the same edition", async ({ page }) =>
   for (const [language, dataPath] of [["en", "/assets/data/learn-german/flashcards/decks-en.json"], ["ja", decksPath]]) {
     const root = `/germany/${language}/learn-german/`;
     await openDataRoute(page, root, dataPath);
-    await expect(links).toHaveCount(vocabulary.decks.length);
-    const expected = vocabulary.decks.map(deck => `${root}flashcards/?deck=${deck.deck_id}`);
+    const ids = vocabulary.decks.map(deck => deck.deck_id);
+    if (language === "en") ids.unshift("a1-practical-50-en");
+    const expected = ids.map(id => `${root}flashcards/?deck=${id}`);
+    await expect(links).toHaveCount(expected.length);
     const actual = await links.evaluateAll(deckLinks => deckLinks.map(({ href }) => {
       const url = new URL(href);
       return url.pathname + url.search;

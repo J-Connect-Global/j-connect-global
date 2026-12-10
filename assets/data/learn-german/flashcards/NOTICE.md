@@ -12,3 +12,7 @@ Parts of the card data are adapted from the following sources:
 - **Tatoeba** sentences, Tatoeba contributors — CC BY 2.0 FR — https://tatoeba.org/
 
 Adapted material from CC BY-SA sources is distributed under the same licence terms. Tatoeba sentences remain under CC BY 2.0 FR. This notice covers the vocabulary data only, not J-Connect application code or page copy.
+
+`cards-en-a1-practical-50.json` contains English adaptations of the reviewed cards in
+the Everyday German deck, identified by the original card IDs. The source credits and
+applicable terms above also apply to these adaptations.

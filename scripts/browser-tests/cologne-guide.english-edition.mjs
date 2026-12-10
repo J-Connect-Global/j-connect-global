@@ -31,6 +31,17 @@ for (const edition of ['ja', 'en']) {
       await expect(title).toHaveText('ケルンのクリスマスマーケット完全ガイド');
     } else {
       await expect(title).toHaveText('Cologne Christmas markets: complete guide');
+      await expect(article.locator('td[data-label="Dates"]')).toHaveText([
+        '16 Nov–23 Dec', '23 Nov–23 Dec', '23 Nov 2026–10 Jan 2027',
+        '13 Nov–23 Dec 2026; 26 Dec 2026–3 Jan 2027', '16 Nov–23 Dec',
+        '16 Nov–23 Dec', '13 Nov–23 Dec', '19 Nov–23 Dec', '16 Nov–23 Dec',
+      ]);
+      await expect(article.locator('td[data-label="Date"]')).toHaveText([
+        '24–25 Dec', '26–30 Dec', '31 Dec', '1–3 Jan', '4–10 Jan',
+      ]);
+      for (const price of ['€9.50', '€11.50', '€24']) {
+        await expect(article.getByRole('cell', { name: price, exact: true })).toHaveCount(1);
+      }
     }
     const headerTools = header.locator('.article-header-tools');
     await expect(headerTools.locator('.article-kicker')).toBeVisible();

@@ -52,6 +52,18 @@ const recordLabels = {
   '勤務地':'Location', '雇用形態':'Employment type', '勤務形態':'Work arrangement',
   '言語':'Language', 'ビザ':'Visa', '職種':'Sector', '給与':'Pay'
 };
+
+function localizeCommunityListLabels(block) {
+  // Change only the fixed markup emitted by communityListCards. Captured
+  // record titles stay escaped and verbatim, including in the attributes.
+  return block
+    .replace(/(<a class="card-link" href="[^"]+" aria-label=")([^"]*)の詳細ページを開く"/g, '$1Open details for: $2"')
+    .replace(/(<img src="[^"]+" alt=")([^"]*) のイメージ"/g, '$1Image for $2"')
+    .replace(/(<div class="placeholder-art" data-icon=")掲"/g, '$1C"')
+    .replace(/(<span class="image-count">)写真 (\d+)(<\/span>)/g,
+      (_, opening, count, closing) => opening + count + (count === '1' ? ' photo' : ' photos') + closing);
+}
+
 export function originalPublicSnapshots(source, rendered, rewriteUrl) {
   for (const [block] of source.matchAll(snapshotBlocks)) {
     if (!block.includes('data-public-snapshot-item=')) continue;
@@ -59,7 +71,10 @@ export function originalPublicSnapshots(source, rendered, rewriteUrl) {
     const pattern = new RegExp('<!-- PUBLIC-SNAPSHOT:' + name + ':start -->[\\s\\S]*?<!-- PUBLIC-SNAPSHOT:' + name + ':end -->');
     // Only structural UI labels and links may be localised. Preserve the
     // complete escaped record markup, not a string-to-string translation map.
-    const original = (name === 'jobs-list' ? localizePublicJobsPay(block) : block)
+    let localizedBlock = block;
+    if (name === 'jobs-list') localizedBlock = localizePublicJobsPay(block);
+    if (name === 'community-list') localizedBlock = localizeCommunityListLabels(block);
+    const original = localizedBlock
       .replace(/href="([^"]+)"/g, (_, href) => 'href="' + rewriteUrl(href) + '"')
       .replace(/(<button\b[^>]*\bclass="[^"]*\bsave-button\b[^"]*"[^>]*\baria-label=")(保存する|保存を解除)(")/g,
         (_, before, label, after) => before + (label === '保存する' ? 'Save post' : 'Remove from saved posts') + after)

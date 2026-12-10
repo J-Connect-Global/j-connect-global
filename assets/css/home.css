@@ -98,9 +98,11 @@ main.home-editorial {
 .home-service-links { margin: 10px 0; }
 .home-service-links a { display: inline-flex; align-items: center; gap: 9px; }
 #homeCommunityMini, #homeJobsMini { display: none; }
-#homeCommunityCards > a, #homeJobsCards > a, #homeCommunityMini > a, #homeJobsMini > a { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--home-rule); min-height: 34px; font-size: .86rem; padding: 5px 0; }
+#homeCommunityCards > a, #homeJobsCards > a, #homeCommunityMini > a, #homeJobsMini > a { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--home-rule); min-height: 46px; font-size: .96rem; line-height: 1.45; padding: 7px 0; }
 .home-services .portal3-card-img, .home-services .portal3-thumb { display: inline-block; flex: 0 0 50px; height: 31px; border-radius: 3px; overflow: hidden; }
-.home-services .portal3-card small, .home-services .portal3-job-card small, .home-services .portal3-job-card em, .home-services .portal3-job-card b { color: var(--home-muted); font-size: .72rem; }
+.home-services .portal3-card small, .home-services .portal3-job-card small, .home-services .portal3-job-card em, .home-services .portal3-job-card b { color: var(--home-muted); font-size: .81rem; }
+.home-services .portal3-card strong, .home-services .portal3-job-card strong,
+.home-services .portal3-community-mini strong, .home-services .portal3-job-mini strong { color: var(--home-ink); font-weight: 720; }
 .home-services .portal3-card-badges, .home-services .portal3-job-icon { display: none; }
 #homeCommunityCards > a { display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 2px 9px; padding: 7px 0; }
 #homeCommunityCards .portal3-card-img { grid-row: span 2; }
@@ -214,7 +216,7 @@ main.home-editorial {
   .home-services #homeCommunityMini, .home-services #homeJobsMini { display: block; }
   .home-services #homeCommunityCards, .home-services #homeJobsCards { display: none; }
   .home-services .portal3-mini strong, .home-services .portal3-job-mini strong { display: block; }
-  .home-services .portal3-community-meta, .home-services .portal3-job-mini small { color: var(--home-muted); font-size: .73rem; }
+  .home-services .portal3-community-meta, .home-services .portal3-job-mini small { color: var(--home-muted); font-size: .81rem; line-height: 1.45; }
   .home-services .portal3-community-meta em { margin-right: .6em; }
   .home-ai { padding: 12px; gap: 9px; }
   .home-ai .home-section-title { display: block; }

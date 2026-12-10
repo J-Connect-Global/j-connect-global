@@ -6,6 +6,12 @@
 
   const DECKS_URL = "/assets/data/learn-german/flashcards/decks.json";
   const ENGLISH_PRACTICAL_DECK = "a1-practical-50-en";
+  const ORIGINAL_PRACTICAL_DECK = "a1-practical-50";
+  const editionLink = document.querySelector(".edition-link[data-edition]");
+  if (editionLink?.lang === "ja") {
+    editionLink.dataset.editionDeckFrom = ENGLISH_PRACTICAL_DECK;
+    editionLink.dataset.editionDeckTo = ORIGINAL_PRACTICAL_DECK;
+  }
   const DATA_BASE = "/assets/data/learn-german/flashcards/";
   const INVENTORY_SCRIPT_URL = "/assets/js/learn-german-flashcards-inventory.js?v=vocabulary-sheet-20261021";
   const TARGETS_SCRIPT_URL = "/assets/js/learn-german-flashcards-targets.js?v=20261210-english-deck";
@@ -405,6 +411,12 @@
 
   async function selectDeck(deckId) {
     disableAutoSpeech();
+    if (deckId === ENGLISH_PRACTICAL_DECK && document.documentElement.lang === "ja") {
+      deckId = ORIGINAL_PRACTICAL_DECK;
+      const url = new URL(location.href);
+      url.searchParams.set("deck", deckId);
+      history.replaceState({}, "", url);
+    }
     const deck = state.decks.find(candidate => candidate.deck_id === deckId);
     if (!deck) {
       elements.inventory.hidden = true;
@@ -422,20 +434,13 @@
       directionOptions.forEach(({input, label, originalLabel}) => {
         label.textContent = deck.translation_file ? directionLabel(input.value) : originalLabel;
       });
-      if ([ENGLISH_PRACTICAL_DECK, "a1-practical-50"].includes(deck.deck_id)) {
-        const edition = document.querySelector(".edition-link[data-edition]");
-        if (edition) {
-          const paired = new URL(edition.href);
-          paired.searchParams.set("deck", "a1-practical-50");
-          edition.href = paired.href;
+      if (editionLink) {
+        const paired = new URL(editionLink.href);
+        paired.search = location.search;
+        if (deck.deck_id === ENGLISH_PRACTICAL_DECK) {
+          paired.searchParams.set("deck", ORIGINAL_PRACTICAL_DECK);
         }
-      } else {
-        const edition = document.querySelector(".edition-link[data-edition]");
-        if (edition) {
-          const paired = new URL(edition.href);
-          paired.searchParams.delete("deck");
-          edition.href = paired.href;
-        }
+        editionLink.href = paired.href;
       }
       rememberDeck(deck.deck_id);
       elements.setupTitle.textContent = deck.title_ja;

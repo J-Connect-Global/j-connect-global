@@ -62,6 +62,10 @@ test("the English practical deck shows reviewed content and keeps the original G
     englishSession: "de-ja",
     originalSessionExists: false
   });
+  await page.locator("a[data-edition]").click();
+  await expect(page).toHaveURL(url => url.pathname === japaneseRoute && url.searchParams.get("deck") === originalDeck);
+  await expect(page.locator("#flashcardsSetup")).toBeVisible();
+  await expect(page.locator("#flashcardsError")).toBeHidden();
 });
 
 test("the English practical deck can be studied in the reverse direction", async ({ page }) => {

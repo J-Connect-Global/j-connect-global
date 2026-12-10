@@ -215,3 +215,60 @@ test('English article share and copy preserve a public section link', async ({ p
   await copyLink.click();
   expect(await page.evaluate(() => window.copiedArticle)).toBe(canonical);
 });
+
+test('Balanced Hybrid pilot: one bilingual bread article, desktop layout and mobile preservation', async ({page}, testInfo) => {
+  test.skip(testInfo.project.name !== 'desktop-chromium', 'Explicit viewport matrix runs once');
+  test.setTimeout(180_000);
+  for (const edition of ['ja', 'en']) {
+    await page.goto('/germany/' + edition + '/living/germany-bread-guide/');
+    const decline = page.getByRole('button', {name: edition === 'ja' ? '拒否する' : 'Decline'});
+    if (await decline.isVisible()) await decline.click();
+    const pilot = page.locator('main.reader-pilot');
+    await expect(pilot).toHaveCount(1);
+    await expect(pilot.locator('.bread-profile-card')).toHaveCount(12);
+    await expect(pilot.locator('.reader-pilot-points li')).toHaveCount(3);
+    await expect(pilot.locator('.reader-related-card')).toHaveCount(3);
+    await expect(pilot.locator('.reader-pilot-more')).toHaveAttribute('href','/germany/' + edition + '/living/');
+    await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /germany-bread-guide-cover-v2-og\.jpg$/);
+    for (const width of [1920, 1440, 1280, 1024, 768, 390, 320]) {
+      await page.setViewportSize({width,height:1000});
+      for (const theme of ['light','dark']) {
+        await page.evaluate(theme => window.JCONNECT_THEME.applyTheme(theme, false),theme);
+        await page.evaluate(() => window.scrollTo({top:0,left:0,behavior:'instant'}));
+        await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
+        const desktop = width > 960;
+        if (desktop) {
+          await expect(pilot.locator('.reader-pilot-points')).toBeVisible();
+          await expect(pilot.locator('.reader-pilot-more')).toBeVisible();
+          await expect(pilot.locator('.article-sidebar-toc')).toBeVisible();
+          await expect(pilot.locator('.article-mobile-toc')).toBeHidden();
+        } else {
+          await expect(pilot.locator('.reader-pilot-points')).toBeHidden();
+          await expect(pilot.locator('.reader-pilot-more')).toBeHidden();
+          await expect(pilot.locator('.article-mobile-toc')).toBeVisible();
+        }
+        const metrics = await pilot.evaluate(el => {
+          const article=el.querySelector('.article-content-shell'), side=el.querySelector('.reader-side-column'), hero=el.querySelector('.article-hero-frame'), img=hero.querySelector('img'), title=el.querySelector('h1'), toc=side.querySelector('.article-sidebar-toc'), related=side.querySelector('.reader-related');
+          const a=article.getBoundingClientRect(), s=side.getBoundingClientRect(), t=toc.getBoundingClientRect(), r=related.getBoundingClientRect(), h=hero.getBoundingClientRect();
+          return {width:el.getBoundingClientRect().width, titleSize:parseFloat(getComputedStyle(title).fontSize), ratio:a.width/(a.width+s.width), columnGap:s.left-a.right, sidebarScroll:getComputedStyle(side).overflowY, relatedBelow:r.top>=t.bottom, heroRatio:h.width/h.height, naturalRatio:img.naturalWidth/img.naturalHeight, fits:document.documentElement.scrollWidth<=innerWidth+1};
+        });
+        expect(metrics.fits, edition + ' ' + width + ' ' + theme).toBe(true);
+        if(desktop) {
+          expect(metrics.width).toBeLessThanOrEqual(1251);
+          expect(metrics.titleSize).toBeLessThanOrEqual(36);
+          expect(metrics.ratio).toBeGreaterThan(.64);
+          expect(metrics.ratio).toBeLessThan(.74);
+          expect(metrics.columnGap).toBeGreaterThanOrEqual(30);
+          expect(metrics.sidebarScroll).toBe('visible');
+          expect(metrics.relatedBelow).toBe(true);
+          expect(Math.abs(metrics.heroRatio-metrics.naturalRatio)).toBeLessThan(.06);
+        }
+        if ([1440,390].includes(width)) await page.screenshot({path:testInfo.outputPath('balanced-pilot-' + edition + '-' + width + '-' + theme + '.png')});
+      }
+    }
+    await page.setViewportSize({width:1440,height:1000});
+    await page.goto('/germany/' + edition + '/living/aachen-day-trip/');
+    await expect(page.locator('main.reader-pilot')).toHaveCount(0);
+    await expect(page.locator('link[href*="article-layout-pilot.css"]')).toHaveCount(0);
+  }
+});

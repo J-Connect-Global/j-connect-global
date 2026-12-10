@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { assertNoPrivateFields } from "./sync-public-data.mjs";
 import { assertPublicDetailUrl, publicDetailOutputPath } from "./public-detail-routes.mjs";
 import { SERVICE_NAME, SITE_ORIGIN } from "./site-identity.mjs";
+import publicRecordEnglish from "../content/english-ui/public-record.json" with { type: "json" };
 
 const ORIGIN = SITE_ORIGIN;
 const SITE_NAME = SERVICE_NAME;
@@ -180,26 +181,29 @@ function extractLayout(html, name) {
   return match[0];
 }
 
-function metaHead({ title, description, canonical, robots, image, type = "article", jsonLd = null }) {
+function metaHead({ title, description, canonical, robots, image, type = "article", jsonLd = null, englishTitle, englishDescription }) {
   const safeTitle = escapeHtml(title);
   const safeDescription = escapeHtml(description);
   const safeCanonical = escapeHtml(canonical);
-  return `<title data-jconnect-original>${safeTitle}</title>
-  <meta name="description" data-jconnect-original content="${safeDescription}">
+  const original = (english) => english ? `data-jconnect-original data-english-meta="${escapeHtml(english)}"` : "data-jconnect-original";
+  const titleCopy = original(englishTitle);
+  const descriptionCopy = original(englishDescription);
+  return `<title ${titleCopy}>${safeTitle}</title>
+  <meta name="description" ${descriptionCopy} content="${safeDescription}">
   <meta name="robots" content="${escapeHtml(robots)}">
   <link rel="canonical" href="${safeCanonical}">
   <link rel="alternate" hreflang="ja" href="${safeCanonical}">
   <link rel="alternate" hreflang="x-default" href="${safeCanonical}">
-  <meta property="og:title" data-jconnect-original content="${safeTitle}">
-  <meta property="og:description" data-jconnect-original content="${safeDescription}">
+  <meta property="og:title" ${titleCopy} content="${safeTitle}">
+  <meta property="og:description" ${descriptionCopy} content="${safeDescription}">
   <meta property="og:url" content="${safeCanonical}">
   <meta property="og:image" content="${escapeHtml(image || DEFAULT_IMAGE)}">
   <meta property="og:type" content="${escapeHtml(type)}">
   <meta property="og:site_name" content="${SITE_NAME}">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" data-jconnect-original content="${safeTitle}">
-  <meta name="twitter:description" data-jconnect-original content="${safeDescription}">
+  <meta name="twitter:title" ${titleCopy} content="${safeTitle}">
+  <meta name="twitter:description" ${descriptionCopy} content="${safeDescription}">
   <meta name="twitter:image" content="${escapeHtml(image || DEFAULT_IMAGE)}">${jsonLd ? `
   <script type="application/ld+json">${jsonForHtml(jsonLd)}</script>` : ""}`;
 }
@@ -363,8 +367,14 @@ function jobPage(job, layout, now) {
   const companyName = text(job.company_name);
   const positionTitle = text(job.position_title);
   const jobDescription = [job.description, job.job_details, job.summary].find((value) => text(value));
-  const title = `${positionTitle || "求人詳細"} | ${companyName || "公開求人"} | ${SITE_NAME}`;
-  const description = compact(job.summary || job.description || job.job_details || job.position_title) || `${SITE_NAME}の公開求人情報です。`;
+  const defaultPosition = "求人詳細";
+  const defaultCompany = "公開求人";
+  const defaultDescription = `${SITE_NAME}の公開求人情報です。`;
+  const title = `${positionTitle || defaultPosition} | ${companyName || defaultCompany} | ${SITE_NAME}`;
+  const description = compact(job.summary || job.description || job.job_details || job.position_title);
+  const englishTitle = !positionTitle || !companyName
+    ? `${positionTitle || publicRecordEnglish[defaultPosition]} | ${companyName || publicRecordEnglish[defaultCompany]} | ${SITE_NAME}`
+    : undefined;
   const applicationUrl = safeHttpsUrl(job.apply_url || job.application_url || job.apply_link);
   const applicationMethod = text(job.apply_method);
   const companyUrl = safeHttpsUrl(job.company_url);
@@ -376,7 +386,7 @@ function jobPage(job, layout, now) {
     <nav class="public-detail-breadcrumbs" aria-label="パンくず"><a href="/germany/ja/">ホーム</a> / <a href="/germany/ja/jobs/">仕事・求人</a> / 求人詳細</nav>
     <article class="public-detail-card">
       <div class="public-detail-content">
-        <p class="public-detail-eyebrow"${companyName ? " data-jconnect-original" : ""}>${escapeHtml(companyName || "公開求人")}</p>
+        <p class="public-detail-eyebrow"${companyName ? " data-jconnect-original" : ""}>${escapeHtml(companyName || defaultCompany)}</p>
         <h1${positionTitle ? " data-jconnect-original" : ""}>${escapeHtml(positionTitle || "求人タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>${escapeHtml(preferredDate?.label || "掲載日")} ${escapeHtml(preferredDate?.value || "日付未設定")}</li></ul>
         ${text(job.summary) ? `<p class="public-detail-lead" data-jconnect-original>${escapeHtml(job.summary)}</p>` : ""}
@@ -394,7 +404,11 @@ function jobPage(job, layout, now) {
 </main>`;
   return {
     html: documentShell({
-      head: metaHead({ title, description, canonical, robots: indexable ? "index, follow" : "noindex, follow", image, type: "website", jsonLd }),
+      head: metaHead({
+        title, description: description || defaultDescription, canonical,
+        robots: indexable ? "index, follow" : "noindex, follow", image, type: "website", jsonLd,
+        englishTitle, englishDescription: description ? undefined : publicRecordEnglish[defaultDescription]
+      }),
       header: layout.header, footer: layout.footer, kind: "jobs", body
     }),
     indexable,

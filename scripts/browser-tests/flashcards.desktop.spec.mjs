@@ -123,6 +123,42 @@ test("Learn German exposes four pillars and filters original decks without break
   await expect(page.locator('.portal3-chips a[href="/germany/ja/learn-german/#original-web-tools"]')).toBeVisible();
 });
 
+test("flashcard deck links stay in the current edition when opened directly or in a new tab", async ({ page }) => {
+  const englishPicker = "/germany/en/learn-german/flashcards/";
+  const englishDeck = englishPicker + "?deck=a1-life-basics";
+  await openDataRoute(page, englishPicker, "/assets/data/learn-german/flashcards/decks-en.json");
+  const link = page.locator('.flashcards-picker-card a[href$="?deck=a1-life-basics"]');
+  await expect(link).toBeVisible();
+  const { href, handled } = await link.evaluate(element => {
+    let handled;
+    document.addEventListener("click", event => {
+      handled = event.defaultPrevented;
+      event.preventDefault();
+    }, { once: true });
+    element.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, ctrlKey: true }));
+    return { href: element.href, handled };
+  });
+  expect(new URL(href).pathname + new URL(href).search).toBe(englishDeck);
+  expect(handled).toBe(false);
+  const newTab = await page.context().newPage();
+  try {
+    await openRoute(newTab, href);
+    await expect(newTab).toHaveURL(url => url.pathname + url.search === englishDeck);
+    await expect(newTab.locator("#sessionSetupTitle")).toContainText("Familiar words");
+  } finally {
+    await newTab.close();
+  }
+  await expect(page).toHaveURL(url => url.pathname === englishPicker && !url.search);
+
+  await page.setViewportSize({ width: 360, height: 800 });
+  await link.click();
+  await expect(page).toHaveURL(url => url.pathname + url.search === englishDeck);
+  await expect(page.locator("#sessionSetupTitle")).toContainText("Familiar words");
+
+  await openDataRoute(page, "/germany/ja/learn-german/flashcards/", decksPath);
+  expect(new URL(await link.evaluate(element => element.href)).pathname).toBe("/germany/ja/learn-german/flashcards/");
+});
+
 test("flashcard session supports front and back keyboard ratings, buttons, completion, results, CSV, and dark mode", async ({ page }) => {
   await openDataRoute(page, flashcardsRoute, [decksPath, a1CardsPath]);
   await expect(page.locator("#flashcardsSetup")).toBeVisible();

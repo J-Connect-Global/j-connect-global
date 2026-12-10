@@ -209,10 +209,6 @@
     return fragment;
   }
 
-  function deckUrl(deckId) {
-    return `/germany/ja/learn-german/flashcards/?deck=${encodeURIComponent(deckId)}`;
-  }
-
   function renderDeckPicker() {
     elements.pickerGrid.replaceChildren();
     state.decks.forEach(deck => {
@@ -221,8 +217,9 @@
       badges.append(createBadges(deck));
       card.append(badges, createElement("h3", "", deck.title_ja), createElement("p", "", deck.description_ja));
       const link = createElement("a", "jc-button is-primary", "Choose this deck");
-      link.href = deckUrl(deck.deck_id);
+      link.href = `?deck=${encodeURIComponent(deck.deck_id)}`;
       link.addEventListener("click", event => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         const url = new URL(window.location.href);
         url.searchParams.set("deck", deck.deck_id);

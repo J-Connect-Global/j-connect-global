@@ -105,6 +105,21 @@ function firstPhotoAlt(html) {
   return image && parseFragment(image).childNodes[0]?.attrs.find(({ name }) => name === "alt")?.value;
 }
 
+function assertJobMetadata(html, expectedTitle, expectedDescription, canonical, noindex) {
+  const { childNodes } = parseFragment(html.match(/<head>([\s\S]*?)<\/head>/)[1]);
+  const element = (tag, name, value) => childNodes.find((node) =>
+    node.tagName === tag && node.attrs.some((attr) => attr.name === name && attr.value === value));
+  const metadata = (name, value) => element("meta", name, value)?.attrs.find(({ name }) => name === "content")?.value;
+  assert.equal(childNodes.find(({ tagName }) => tagName === "title")?.childNodes[0]?.value, expectedTitle);
+  assert.equal(metadata("property", "og:title"), expectedTitle);
+  assert.equal(metadata("name", "twitter:title"), expectedTitle);
+  assert.equal(metadata("name", "description"), expectedDescription);
+  assert.equal(metadata("property", "og:description"), expectedDescription);
+  assert.equal(metadata("name", "twitter:description"), expectedDescription);
+  assert.equal(element("link", "rel", "canonical")?.attrs.find(({ name }) => name === "href")?.value, canonical);
+  if (noindex) assert.match(metadata("name", "robots"), /^noindex,\s*follow$/);
+}
+
 async function assertProductionArtifact(siteDir) {
   const communityPayload = JSON.parse(await readFile(path.join(siteDir, "assets", "data", "community", "posts.json"), "utf8"));
   const jobsPayload = JSON.parse(await readFile(path.join(siteDir, "assets", "data", "jobs", "jobs.json"), "utf8"));
@@ -336,10 +351,13 @@ async function assertJobFallbackTranslations() {
     const original = job("job-literal-copy", {
       company_name: "公開求人",
       position_title: "求人タイトル未設定",
-      description: "仕事内容は未掲載です。"
+      description: "仕事内容は未掲載です。",
+      summary: "J-Connect Germanyの公開求人情報です。"
     });
+    const companyOnly = job("job-company-only", { company_name: "公開求人 | Example & Partners <HQ>", position_title: "", summary: "公開情報と応募先。" });
+    const titleOnly = job("job-title-only", { company_name: "", position_title: "求人詳細 | Support & Services", summary: "" });
     await writeJson(path.join(siteDir, "assets", "data", "community", "posts.json"), payload([]));
-    await writeJson(path.join(siteDir, "assets", "data", "jobs", "jobs.json"), payload([legacy, original]));
+    await writeJson(path.join(siteDir, "assets", "data", "jobs", "jobs.json"), payload([legacy, original, companyOnly, titleOnly]));
     const { outputPaths } = await generatePublicDetails({ siteDir, now: fixedNow });
     buildEnglishDetails(siteDir, outputPaths);
     const readDetail = (language, id) => readFile(path.join(siteDir, "germany", language, "jobs", id, "index.html"), "utf8");
@@ -355,6 +373,17 @@ async function assertJobFallbackTranslations() {
     assert.match(literalEnglish, /<p class="public-detail-eyebrow" data-jconnect-original="">公開求人<\/p>/);
     assert.match(literalEnglish, /<h1 data-jconnect-original="">求人タイトル未設定<\/h1>/);
     assert.match(literalEnglish, /<div class="public-detail-copy" data-jconnect-original="">仕事内容は未掲載です。<\/div>/);
+    const route = (language, id) => `https://j-connect-global.com/germany/${language}/jobs/${id}/`;
+    assertJobMetadata(japanese, "求人詳細 | 公開求人 | J-Connect Germany", "J-Connect Germanyの公開求人情報です。",
+      route("ja", legacy.id), true);
+    assertJobMetadata(english, "Job details | Job listing | J-Connect Germany", "A public job listing on J-Connect Germany.",
+      route("en", legacy.id), true);
+    assertJobMetadata(literalEnglish, "求人タイトル未設定 | 公開求人 | J-Connect Germany", original.summary,
+      route("en", original.id), false);
+    assertJobMetadata(await readDetail("en", companyOnly.id), `Job details | ${companyOnly.company_name} | J-Connect Germany`,
+      companyOnly.summary, route("en", companyOnly.id), true);
+    assertJobMetadata(await readDetail("en", titleOnly.id), `${titleOnly.position_title} | Job listing | J-Connect Germany`,
+      titleOnly.description, route("en", titleOnly.id), true);
   } finally {
     await rm(siteDir, { recursive: true, force: true });
   }

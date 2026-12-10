@@ -136,11 +136,12 @@ function displayDay(value) {
   return day ? day.replaceAll("-", ".") : "";
 }
 
-function displayDigestDay(value) {
+function homeCommunityDate(value, compact) {
   const day = isoDay(value);
   if (!day) return "";
   const [, month, date] = day.split("-").map(Number);
-  return `${month}月${date}日`;
+  const label = compact ? `${month}月${date}日` : day.replaceAll("-", ".");
+  return `<time class="home-community-posted" datetime="${day}">${label}</time>`;
 }
 
 function splitList(value) {
@@ -235,13 +236,13 @@ function homeCommunityMini(posts) {
     const href = publicDetail("community", post);
     const label = text(post.category1) || "質問";
     const country = text(post.country) || "ドイツ";
-    const date = displayDigestDay(preferredCommunityDate(post));
+    const date = homeCommunityDate(preferredCommunityDate(post), true);
     return `          <a class="portal3-mini portal3-community-mini" href="${escapeHtml(href)}" data-post-id="${escapeHtml(post.id)}" data-public-snapshot-item="community">
             <span class="portal3-thumb thumb-office has-photo">
               <img src="${escapeHtml(communityThumbnail(post, 128))}" alt="${escapeHtml(post.title)} のイメージ" width="62" height="52" sizes="62px" loading="lazy" decoding="async" data-fallback-src="${DEFAULT_IMAGE}">
             </span>
             <span class="portal3-community-copy">
-              <span class="portal3-community-meta"><em>${escapeHtml(label)}</em><small class="portal3-community-date">${escapeHtml([country, date].filter(Boolean).join("・"))}</small></span>
+              <span class="portal3-community-meta"><em>${escapeHtml(label)}</em><small class="portal3-community-date">${[escapeHtml(country), date].filter(Boolean).join("・")}</small></span>
               <strong>${escapeHtml(post.title)}</strong>
             </span>
           </a>`;
@@ -253,14 +254,14 @@ function homeCommunityCards(posts) {
     const href = publicDetail("community", post);
     const label = text(post.category1) || "質問";
     const location = [post.city, post.region].map(text).filter(Boolean).join(" / ");
-    const date = displayDay(preferredCommunityDate(post));
+    const date = homeCommunityDate(preferredCommunityDate(post), false);
     return `        <a class="portal3-card" href="${escapeHtml(href)}" data-post-id="${escapeHtml(post.id)}" data-public-snapshot-item="community">
           <span class="portal3-card-img img-doc has-photo">
             <img src="${escapeHtml(communityThumbnail(post, 480))}" alt="${escapeHtml(post.title)} のイメージ" width="480" height="270" sizes="(max-width: 720px) calc(100vw - 48px), (max-width: 1180px) calc((100vw - 64px) / 3), 220px" loading="lazy" decoding="async" data-fallback-src="${DEFAULT_IMAGE}">
             <span class="portal3-card-badges"><em>${escapeHtml(label)}</em>${text(post.price) ? `<b>${escapeHtml(post.price)}</b>` : ""}</span>
           </span>
           <strong>${escapeHtml(post.title)}</strong>
-          <small>${escapeHtml([location, date].filter(Boolean).join("・") || text(post.category2))}</small>
+          <small>${[escapeHtml(location), date].filter(Boolean).join("・") || escapeHtml(text(post.category2))}</small>
         </a>`;
   }).join("\n");
 }

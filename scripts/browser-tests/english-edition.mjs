@@ -125,6 +125,27 @@ test('English Community preserves original post text, filters and saves by uncha
   await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
 });
 
+test.describe('English Community publication dates outside Berlin', () => {
+  test.use({ timezoneId: 'Asia/Tokyo' });
+
+  test('keeps the published Berlin calendar day when the listing refreshes', async ({page}) => {
+    const datedPosts = [
+      {post_id:'winter-community-fixture', title:'Winter post', published_at:'2026-11-07T21:18:10.415Z', day:'2026.11.07'},
+      {post_id:'summer-community-fixture', title:'Summer post', published_at:'2026-07-04T15:53:13.853Z', day:'2026.07.04'}
+    ];
+    const items = datedPosts.map(({day, ...post}) => ({...post, status:'active'}));
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+    await page.route('**/assets/data/community/posts.json', route => route.fulfill({json:{ok:true,items}}));
+    await page.route('https://script.google.com/**', route => route.fulfill({json:{ok:true,items},headers:{'access-control-allow-origin':'*'}}));
+    await page.goto('/germany/en/community/');
+    for (const {post_id, day} of datedPosts) {
+      const card = page.locator('#cards [data-post-id="' + post_id + '"]');
+      await expect(card).toBeVisible();
+      await expect(card.locator('.card-meta')).toHaveText(day);
+    }
+  });
+});
+
 test('English generated Community detail preserves the complete original post and metadata', async ({page}) => {
   const post = reviewedCommunityPost;
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
@@ -459,6 +480,30 @@ test('English Home preserves original public cards and the mobile menu stays wit
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
+test.describe('English homepage Community dates in another time zone', () => {
+  test.use({ timezoneId: 'Asia/Tokyo' });
+
+  test('keeps the Berlin posting date when the cards refresh', async ({ page }) => {
+    let postId;
+    await page.route(url => url.searchParams.get('action') === 'getPosts', route => route.abort());
+    await page.route('**/assets/data/community/posts.json', async route => {
+      const response = await route.fetch();
+      const data = await response.json();
+      const post = data.items[0];
+      postId = post.id;
+      post.published_at = '2026-07-07T21:30:00Z';
+      await route.fulfill({ json: { ...data, items: [post] } });
+    });
+    await page.goto('/germany/en/');
+    await expect.poll(() => postId).toBeTruthy();
+    const mini = page.locator('#homeCommunityMini a[data-post-id="' + postId + '"]');
+    const card = page.locator('#homeCommunityCards a[data-post-id="' + postId + '"]');
+    await expect(mini).not.toHaveAttribute('data-public-snapshot-item', 'community');
+    await expect(mini.locator('.portal3-community-date')).toContainText('7 Jul');
+    await expect(card).toContainText('7 Jul 2026');
+  });
+});
+
 test('a generated vacancy switches to the English version of that employer’s listing', async ({ page }) => {
   await page.goto('/germany/ja/jobs/b/');
   await page.getByRole('button', { name: '拒否する' }).click();
@@ -523,6 +568,31 @@ test('English search keeps the category overview after clearing a pending query'
   });
   await expect(status).toHaveText('Browse by category or enter a search term.');
   await expect(page.locator('#searchResults').getByRole('link', {name:'Events'})).toBeVisible();
+});
+
+test('English Jobs keeps keyboard focus on the selected region filter', async ({page}) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('**/assets/data/jobs/jobs.json', route => route.fulfill({
+    json: {items:[
+      {id:'berlin-focus-job', status:'active', region:'Berlin', position_title:'会計担当'},
+      {id:'hamburg-focus-job', status:'active', region:'Hamburg', position_title:'倉庫担当'}
+    ]}
+  }));
+  await page.goto('/germany/en/jobs/');
+  const showFilters = page.getByRole('button', {name:/Show filters/});
+  if (await showFilters.isVisible()) await showFilters.click();
+  const regions = page.getByRole('group', {name:'Filter by region'});
+  const berlin = regions.getByRole('button', {name:'Berlin', exact:true});
+  await expect(berlin).toHaveAttribute('aria-pressed', 'false');
+  await berlin.focus();
+  await page.keyboard.press('Space');
+  await expect(berlin).toHaveAttribute('aria-pressed', 'true');
+  await expect(berlin).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(regions.getByRole('button', {name:'Hamburg', exact:true})).toBeFocused();
+  const cards = page.locator('#cards .jobs-card');
+  await expect(cards).toHaveCount(1);
+  await expect(cards.first()).toContainText('会計担当');
 });
 
 test('English vacancy lookup opens the matching generated English record', async ({page}) => {
@@ -602,6 +672,24 @@ test('English family and healthcare routes preserve medical boundaries, attribut
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.getByRole('link', { name: '日本語', exact: true }).click();
   await expect(page).toHaveURL(url => url.pathname === '/germany/ja/living/routes/family/' && url.hash === '#main-content');
+});
+
+test('English news cards use the visible English heading as their keyboard link name', async ({ page }) => {
+  await page.goto('/germany/en/events/?section=news#news');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.getByRole('button', { name: 'News', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  const firstCard = page.locator('#newsGrid [data-news-card]').first();
+  const title = await firstCard.getByRole('heading', { level: 3 }).innerText();
+  const destination = await firstCard.locator('a[href]').getAttribute('href');
+  const japaneseTitle = await firstCard.getAttribute('data-title');
+  expect(japaneseTitle).toMatch(/[\u3040-\u30ff\u4e00-\u9fff]/);
+  for (const keyword of [title, japaneseTitle]) {
+    await page.locator('#newsSearch').fill(keyword);
+    await expect(firstCard).toBeVisible();
+  }
+  await expect(firstCard).toHaveAccessibleName(title);
+  await firstCard.press('Enter');
+  await expect(page).toHaveURL(url => url.pathname === destination);
 });
 
 test('English travel filters retain English counts, location names, image credits and the paired query', async ({ page }) => {
@@ -753,4 +841,37 @@ test('housing questions in either language return the English rental guide and c
   await search.locator('a[href*="/search/#q="]').click();
   await expect(page.locator('#searchInput')).toHaveValue(japanese);
   await expect(page.locator('#searchResults a').filter({hasText:/Renting a home in Germany/i}).first()).toHaveAttribute('href',guide);
+});
+
+test('English My J-Connect keeps the saved task name after an empty edit', async ({page}) => {
+  await page.route('**/assets/data/my-sync.json', route => route.fulfill({json: {}}));
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    window.taskWrites = 0;
+    const setItem = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (key, value) {
+      if (key === 'jconnectMyTasksV1') window.taskWrites++;
+      return setItem.call(this, key, value);
+    };
+  });
+  await page.goto('/germany/en/my/');
+  await page.getByLabel('Task name', {exact: true}).fill('Book an appointment');
+  await page.getByRole('button', {name: 'Add', exact: true}).click();
+
+  const task = page.locator('[data-task-id]');
+  const name = task.getByRole('textbox', {name: 'Edit task name'});
+  const newName = 'Renew my library card';
+  await name.fill(newName);
+  await name.press('Tab');
+  await expect(page.locator('[data-jcr-my-status]')).toHaveText('Saved.');
+  await expect(task.getByRole('checkbox', {name: `Mark ${newName} complete`})).toBeVisible();
+  await expect(task.getByLabel(`Due date for ${newName}`)).toBeVisible();
+  await expect(task.getByRole('button', {name: `Delete ${newName}`})).toBeVisible();
+
+  await name.fill('');
+  await name.press('Tab');
+  await expect(name).toHaveValue(newName);
+  expect(await page.evaluate(() => window.taskWrites)).toBe(2);
+  await page.reload();
+  await expect(name).toHaveValue(newName);
 });

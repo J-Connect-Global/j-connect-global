@@ -1234,6 +1234,8 @@
 
     function renderFilterChipGroup(container, values, stateKey, hideWhenEmpty = true, labels = {}){
       if (!container) return;
+      const focusedChip = document.activeElement;
+      const focusedValue = focusedChip?.parentElement === container ? focusedChip.dataset.value : undefined;
       const cleanValues = uniqueSorted(values);
       const options = ['', ...cleanValues];
       container.innerHTML = options
@@ -1246,6 +1248,7 @@
 
       container.closest('.field')?.classList.toggle('is-empty', hideWhenEmpty && cleanValues.length === 0);
       container.querySelectorAll('.filter-chip').forEach(button => {
+        if (button.dataset.value === focusedValue) button.focus({ preventScroll: true });
         button.addEventListener('click', () => {
           filterState[stateKey] = button.dataset.value || '';
           filterJobs();

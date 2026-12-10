@@ -266,6 +266,7 @@
         const example = document.createElement('details');
         example.className = 'learn-spoken-example';
         const summary = document.createElement('summary');
+        summary.lang = document.documentElement.lang;
         const template = element.dataset.learnTemplate;
         summary.textContent = template ? '差し替え用の文例を見る' : '読み上げ例を見る';
         const phrase = document.createElement('p');

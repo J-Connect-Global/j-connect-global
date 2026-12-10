@@ -583,11 +583,12 @@
     initSelection(articleBody, { title, url: displayArticlePath(url) });
   }
   function initSelection(articleBody, article) {
+    const blockSelector = 'p,li,td,th,h2,h3,h4';
     const launch = button("✦ Explain with AI", 'jcr-selection-trigger');
     launch.hidden = true;
     launch.setAttribute('aria-label', "Get an AI explanation of the selected text");
     document.body.append(launch);
-    let selected, timer, overlay;
+    let selected, timer, overlay, returnFocus;
     function hideTrigger() { launch.hidden = true; }
     function place(element, x, y) {
       const rect = element.getBoundingClientRect();
@@ -600,10 +601,12 @@
       const range = selection.getRangeAt(0);
       const text = selection.toString().trim();
       if (!articleBody.contains(range.startContainer) || !articleBody.contains(range.endContainer) || text.length < 2 || text.length > 240) { hideTrigger(); return; }
-      const block = range.startContainer.parentElement?.closest('p,li,td,th,h2,h3,h4');
+      const start = range.startContainer;
+      const block = start.parentElement?.closest(blockSelector);
       const rect = range.getBoundingClientRect();
       if (!rect.width || rect.bottom < 0 || rect.top > innerHeight) { hideTrigger(); return; }
-      selected = { text, context: (block?.textContent || text).trim().slice(0, 1400), x: rect.left, y: rect.bottom + 8 };
+      const readingPosition = start instanceof Element && start.matches(blockSelector) ? start : block || articleBody;
+      selected = { text, context: (block?.textContent || text).trim().slice(0, 1400), readingPosition, x: rect.left, y: rect.bottom + 8 };
       launch.hidden = false;
       place(launch, rect.left + rect.width / 2 - launch.offsetWidth / 2, rect.top > 52 ? rect.top - launch.offsetHeight - 7 : rect.bottom + 8);
     }
@@ -611,8 +614,21 @@
     window.addEventListener('scroll', hideTrigger, { passive: true });
     window.addEventListener('resize', hideTrigger);
     launch.addEventListener('pointerdown', event => event.preventDefault());
-    function close() { overlay?.remove(); overlay = null; }
-    document.addEventListener('keydown', event => { if (event.key === 'Escape') { close(); hideTrigger(); } });
+    function close(restoreFocus = false) {
+      if (!overlay) return;
+      const target = restoreFocus && overlay.contains(document.activeElement) ? returnFocus : null;
+      overlay.remove();
+      overlay = null;
+      returnFocus = null;
+      if (!target?.isConnected) return;
+      // The selection trigger is hidden once the explanation opens. Resume at the selected text.
+      if (!target.hasAttribute('tabindex')) {
+        target.tabIndex = -1;
+        target.addEventListener('blur', () => target.removeAttribute('tabindex'), { once: true });
+      }
+      target.focus({ preventScroll: true });
+    }
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') { close(true); hideTrigger(); } });
     document.addEventListener('pointerdown', event => { if (overlay && !overlay.contains(event.target) && event.target !== launch) close(); });
     launch.addEventListener('click', () => {
       if (!selected) return;
@@ -625,7 +641,8 @@
       const answer = node('div', { class: 'jcr-selection-answer', 'aria-live': 'polite' });
       dialog.append(head, node('blockquote', {}, selection.text), answer);
       document.body.append(dialog); overlay = dialog;
-      dismiss.addEventListener('click', close);
+      returnFocus = selection.readingPosition;
+      dismiss.addEventListener('click', () => close(true));
       function reposition() { if (innerWidth > 760) place(dialog, selection.x, selection.y); }
       reposition();
       dismiss.focus({ preventScroll: true });

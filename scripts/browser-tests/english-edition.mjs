@@ -74,6 +74,26 @@ test('English conversation variants keep the German audio text and switch to rev
   await expect(page.locator('[data-conversation-id]:visible')).toHaveCount(1);
   await expect(page.locator('[data-conversation-id]:visible')).toContainText('Book a haircut');
 });
+
+test('Appointment email disclosures use the edition language around German examples', async ({page, baseURL}) => {
+  const siteOrigin = new URL(baseURL).origin;
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route(url => url.origin !== siteOrigin, route => route.abort());
+
+  for (const [locale, label] of [['en', 'Show the spoken example'], ['ja', '読み上げ例を見る']]) {
+    await page.goto(`/germany/${locale}/learn-german/appointment-phrase/`);
+    const template = page.locator('[data-learn-mail]').first();
+    const summary = template.locator('.learn-spoken-example summary');
+    const german = template.locator('.learn-spoken-example p');
+    await expect(summary).toHaveText(label);
+    expect(await summary.evaluate(element => element.closest('[lang]').lang)).toBe(locale);
+    await summary.press('Enter');
+    await expect(german).toBeVisible();
+    await expect(german).toHaveAttribute('lang', 'de');
+    await expect(german).toContainText('Guten Tag, ich möchte gern einen Termin für eine Beratung vereinbaren.');
+  }
+});
+
 import { existsSync } from 'node:fs';
 import { activeCommunityPosts } from './support.mjs';
 
@@ -280,6 +300,7 @@ test('English post completion displays the submitted content and preserves the p
 test('English Community report preserves the selected post and API values through error and confirmation', async ({page}) => {
   const postId = 'post-english-report-fixture';
   const reportUrl = '/germany/en/community/report/';
+  const deliveryFailure = {ok:false, code:'EMAIL_DELIVERY_FAILED', error:'送信を完了できませんでした。時間をおいて再度お試しください。'};
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
   await page.route('**/assets/data/community/posts.json', route => route.fulfill({
     json: {items: [{post_id: postId, title: 'Original post title', country: 'Germany', city: 'Düsseldorf'}]}
@@ -299,7 +320,7 @@ test('English Community report preserves the selected post and API values throug
       await waiting;
       return route.fulfill({json:{ok:false, code:'RATE_LIMITED', error:'日本語のサーバーメッセージ'}, headers:{'access-control-allow-origin':'*'}});
     }
-    return route.fulfill({json:{ok:true}, headers:{'access-control-allow-origin':'*'}});
+    return route.fulfill({json:submissions === 3 ? {ok:true} : deliveryFailure, headers:{'access-control-allow-origin':'*'}});
   });
   await page.goto(reportUrl);
   const submit = page.getByRole('button', {name:'Submit report'});
@@ -319,12 +340,21 @@ test('English Community report preserves the selected post and API values throug
   await expect(page.locator('#reportFormStatus')).toContainText('Please wait a while and try again');
   await expect(submit).toBeEnabled();
   await submit.click();
+  await expect(page.locator('#reportFormStatus')).toHaveText("We couldn't submit your report. Please try again later.");
+  await expect(submit).toBeEnabled();
+  await expect(page.getByLabel('Reason')).toHaveValue('スパム');
+  await submit.click();
   await expect(page).toHaveURL(url => url.pathname === reportUrl + 'complete/' && url.searchParams.get('post_id') === postId);
   await expect(page.locator('main h1')).toHaveText('We have received your report');
   await expect(page.locator('#reportedPostLink')).toHaveAttribute('href', new RegExp('id=' + postId + '$'));
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
-  expect(submissions).toBe(2);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+
+  await page.goto('/germany/ja/community/report/?post_id=' + postId);
+  await page.getByLabel('理由', {exact:true}).selectOption({label:'スパム'});
+  await page.locator('#reportForm button[type="submit"]').click();
+  await expect(page.locator('#reportFormStatus')).toHaveText(deliveryFailure.error);
+  expect(submissions).toBe(4);
 });
 
 test('English Community management shows verification, save and status transitions without changing post data', async ({page}) => {
@@ -893,6 +923,53 @@ test('housing questions in either language return the English rental guide and c
   await search.locator('a[href*="/search/#q="]').click();
   await expect(page.locator('#searchInput')).toHaveValue(japanese);
   await expect(page.locator('#searchResults a').filter({hasText:/Renting a home in Germany/i}).first()).toHaveAttribute('href',guide);
+});
+
+test.describe('English My J-Connect sync copy', () => {
+  test.use({serviceWorkers: 'block'});
+
+  test('English My J-Connect explains checklist sync and the retry after a usage limit', async ({page}) => {
+    const provider = 'https://jctesting.supabase.co';
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+    await page.route('**/assets/data/my-sync.json', route => route.fulfill({
+      json: {url: provider, publishableKey: 'sb_publishable_testonly'}
+    }));
+    await page.route('**/assets/js/vendor/supabase-*/supabase.js', route => route.fulfill({
+      contentType: 'application/javascript',
+      body: `
+        const session = {user: {id: 'sync-copy-fixture'}, access_token: 'fixture'};
+        window.supabase = {createClient: () => ({auth: {
+          onAuthStateChange: callback => callback('INITIAL_SESSION', session),
+          getSession: async () => ({data: {session}})
+        }})};
+      `
+    }));
+    await page.route(provider + '/**', route => {
+      const request = route.request();
+      expect(new URL(request.url()).pathname).toBe('/rest/v1/rpc/my_jconnect_sync');
+      const headers = {'access-control-allow-origin': '*', 'access-control-allow-headers': '*'};
+      return route.fulfill({status: request.method() === 'OPTIONS' ? 204 : 429, headers});
+    });
+
+    await page.goto('/germany/en/my/');
+    await page.getByRole('button', {name: 'Profile · sign in', exact: true}).click();
+    await page.getByRole('button', {name: 'Sign in / create account', exact: true}).click();
+    await expect.soft(page.locator('[data-account-info]')).toHaveText(
+      'Sign in to sync your saved articles and checklist items, including due dates and completion status. The first account you use for sync will import the articles and checklist items already saved in this browser.',
+      {timeout: 3000}
+    );
+    await expect(page.getByRole('link', {name: 'How we use your data'})).toHaveAttribute('href', '/germany/en/privacy/#my-sync');
+
+    // Restore a fixture session without invoking a sign-in flow.
+    await page.evaluate(() => localStorage.setItem('jcr:owner', 'sync-copy-fixture'));
+    await page.reload();
+    await page.getByRole('button', {name: 'Profile · signed in', exact: true}).click();
+    await page.getByRole('button', {name: 'Profile settings', exact: true}).click();
+    await expect(page.locator('[data-jcr-account] [role=status]')).toHaveText(
+      'The sync service has reached its usage limit. Your changes are saved on this device. We’ll try syncing them again later.',
+      {timeout: 3000}
+    );
+  });
 });
 
 test('English My J-Connect keeps the saved task name after an empty edit', async ({page}) => {

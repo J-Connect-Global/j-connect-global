@@ -531,6 +531,7 @@ test('selecting an article term opens a contextual explanation after one explici
   assertChatRequest(requests[0], 'ja', health);
   await dialog.getByRole('button', { name: '解説を閉じる' }).click();
   await expect(dialog).toHaveCount(0);
+  await expect(term.locator('xpath=ancestor::p[1]')).toBeFocused();
 });
 
 test('English reader tools share saved articles and cite the displayed English article for a contextual explanation', async ({ page }) => {
@@ -552,8 +553,10 @@ test('English reader tools share saved articles and cite the displayed English a
   const trigger = page.getByRole('button', { name: 'Get an AI explanation of the selected text' });
   await expect(trigger).toBeVisible();
   expect(requests).toHaveLength(0);
-  await trigger.click();
+  await trigger.focus();
+  await page.keyboard.press('Enter');
   const dialog = page.getByRole('dialog', { name: 'AI explanation of the selected text' });
+  await expect(dialog.getByRole('button', { name: 'Close explanation' })).toBeFocused();
   await expect(dialog.locator('blockquote')).toContainText('statutory health insurance (GKV)');
   await expect(dialog.locator('.jcr-answer-text')).toHaveText('This answer is based on the article.');
   expect(requests).toHaveLength(1);
@@ -561,6 +564,13 @@ test('English reader tools share saved articles and cite the displayed English a
   const sources = assertChatRequest(requests[0], 'en', englishHealth);
   expect(sources).toHaveLength(1);
   expect(sources[0].text).toMatch(/statutory health insurance \(GKV\)/i);
+
+  await page.keyboard.press('Escape');
+  await expect(dialog).toHaveCount(0);
+  const paragraph = term.locator('xpath=ancestor::p[1]');
+  await expect(paragraph).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(paragraph).not.toHaveAttribute('tabindex');
 
   await page.goto(health);
   await expect(page.getByRole('button', { name: '記事の保存を解除する', exact: true })).toHaveAttribute('aria-pressed', 'true');

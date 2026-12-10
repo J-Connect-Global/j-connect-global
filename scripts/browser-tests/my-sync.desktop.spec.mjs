@@ -6,6 +6,7 @@ const my = '/germany/ja/my/';
 const article = '/germany/ja/living/anmeldung-guide/';
 const provider = 'https://jctesting.supabase.co';
 const config = {url:provider, publishableKey:'sb_publishable_testonly',emailOtp:true};
+const emailCode = '12345678';
 const savedKey = 'jconnectLivingSavedArticles';
 const tasksKey = 'jconnectMyTasksV1';
 
@@ -36,7 +37,7 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
         expect(req.postDataJSON().email).toBe('reader@example.invalid');
         return route.fulfill({headers,json:{}});
       }
-      if (url.pathname === '/auth/v1/verify' && req.postDataJSON().token !== '123456') {
+      if (url.pathname === '/auth/v1/verify' && req.postDataJSON().token !== emailCode) {
         return route.fulfill({status:403,headers,json:{message:'Invalid code',code:'otp_expired'}});
       }
       if (url.pathname === '/auth/v1/token' || url.pathname === '/auth/v1/verify') {
@@ -93,7 +94,7 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     await page.getByRole('button',{name:'確認してログイン',exact:true}).click();
     await expect(page.locator('[data-jcr-account] [role=status]')).toContainText('ログインできませんでした');
     expect(await page.evaluate(()=>localStorage.getItem('jcr-auth-v1'))).toBeNull();
-    await page.getByLabel('確認コード',{exact:true}).fill('123456');
+    await page.getByLabel('確認コード',{exact:true}).fill(emailCode);
     await page.getByRole('button',{name:'確認してログイン',exact:true}).click();
     await expect(page.locator('[data-jcr-account] [role=status]')).toHaveText('同期済み');
     await page.getByRole('button',{name:'閉じる',exact:true}).click();

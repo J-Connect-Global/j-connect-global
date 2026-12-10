@@ -116,14 +116,7 @@ image_credit: "Wikimedia Commons / Norbert Kaiser / CC BY-SA 2.5"
 
 ザイフェンはNRWからは遠方のため、日帰りを前提とせず、交通・宿泊の計画と組み合わせるのが現実的です。冬は道路や公共交通の状況も当日確認しましょう。
 
-## そのまま使えるドイツ語
-
-| ドイツ語 | 日本語 |
-| --- | --- |
-| Ist dieser Nussknacker nur zur Dekoration? | このくるみ割り人形は飾り専用ですか？ |
-| Kann man damit wirklich Nüsse knacken? | 実際にくるみを割れますか？ |
-| Wo wurde er hergestellt? | どこで作られたものですか？ |
-| Könnten Sie ihn bitte gut verpacken? | しっかり梱包していただけますか？ |
+店頭で「nur zur Dekoration」（装飾専用）と表示されていれば、くるみを割る道具としては使わないようにしましょう。買い物の際の質問や会話は、[クリスマスマーケットのドイツ語](/germany/ja/learn-german/christmas-market-phrases/)で紹介しています。
 
 ほかの木工品の違いを楽しむなら、[クリスマスピラミッドの仕組み](/germany/ja/events/columns/german-christmas-pyramid-erzgebirge/)もどうぞ。[ドレスデンのクリスマスマーケット](/germany/ja/events/dresden-striezelmarkt-2026-guide/)では屋台や工芸品の情報を、[クリスマスツリーの歴史](/germany/ja/events/columns/christmas-tree-origin-germany/)では家庭の飾りの背景を紹介しています。
 

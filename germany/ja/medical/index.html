@@ -657,6 +657,7 @@
 
     function setMedicalEmptyMode(enabled) {
       els.mainLayout.classList.toggle("medical-empty-mode", enabled);
+      els.resultsSummary.hidden = enabled;
       if (els.viewToggle) els.viewToggle.hidden = enabled;
       if (els.filters) els.filters.hidden = enabled;
       if (els.mapPanel) els.mapPanel.hidden = enabled;
@@ -701,7 +702,7 @@
         guidance: ["Hausarzt・小児科", "歯科・専門医", "薬局・緊急時の確認先"],
         isError,
         showRetry: isError,
-        showReset: !intentionallyEmpty
+        showReset: !isError && !intentionallyEmpty
       });
     }
 
@@ -1145,13 +1146,11 @@
       } catch (error) {
         console.error("Medical static data load failed.", error);
         intentionallyEmpty = false;
-        setMedicalDirectoryVisible(false);
         setMedicalEmptyMode(true);
         rawItems = [];
         filteredItems = [];
-        renderSummary();
-        renderCards();
         renderMedicalLoadError();
+        setMedicalDirectoryVisible(true);
       }
     }
 

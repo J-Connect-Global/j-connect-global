@@ -20,7 +20,7 @@ export async function start(guestData, setProfileSession = () => {}) {
     heading.textContent = session ? "Account and cross-device sync" : "Saved in this browser";
     box.querySelector('[data-account-info]').textContent = session
       ? (session.user.email || "Signed in")
-      : "Sign in to sync saved articles, tasks, due dates and progress. Items already in this browser will be imported into the first account you sync.";
+      : "Sign in to sync your saved articles and checklist items, including due dates and completion status. The first account you use for sync will import the articles and checklist items already saved in this browser.";
   }
   function schedule(delay = 200) {
     clearTimeout(timer);
@@ -67,7 +67,7 @@ export async function start(guestData, setProfileSession = () => {}) {
         }
         if (response.status === 402 || response.status === 429) {
           nextAttempt = Date.now() + 600000;
-          message("The sync service has reached its limit. Your changes are saved on this device and will retry later.");
+          message("The sync service has reached its usage limit. Your changes are saved on this device. We’ll try syncing them again later.");
           schedule(600000);
           return;
         }

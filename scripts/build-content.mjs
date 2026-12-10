@@ -15,7 +15,7 @@ import {
 } from './site-identity.mjs';
 import { renderPublicListSnapshots } from './render-public-list-snapshots.mjs';
 import { loadArticlePhotoCredits } from './article-photo-credits.mjs';
-import { getHomeEventBadge, getHomeEventDateInfo } from './home-event-dates.mjs';
+import { getHomeEventBadge, getHomeEventDateInfo, readEventSchedule } from './home-event-dates.mjs';
 import { dialogueJapaneseExample, spokenGermanExample } from './german-spoken-examples.mjs';
 import { renderConversationLibrary, CONVERSATION_LIBRARY_URL } from './render-conversation-library.mjs';
 
@@ -2577,7 +2577,7 @@ function renderEventHubCard(item) {
   const media = renderCardMedia(item, 'events');
   const mediaClass = media ? ' card--has-media' : '';
 
-  return `<a class="jc-article-card events-hub-card${mediaClass}" href="${escapeAttribute(item.url)}" data-events-card data-title="${escapeAttribute(item.title)}" data-category="${escapeAttribute(item.category || '')}" data-location="${escapeAttribute([item.city, item.location].filter(Boolean).join(' '))}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}" data-event-date="${escapeAttribute(eventFilters.date)}" data-event-area="${escapeAttribute(eventFilters.area.join(' '))}" data-event-category="${escapeAttribute(eventFilters.category.join(' '))}" data-event-format="${escapeAttribute(eventFilters.format.join(' '))}" data-event-language="${escapeAttribute(eventFilters.language.join(' '))}" data-event-price="${escapeAttribute(eventFilters.price.join(' '))}">
+  return `<a class="jc-article-card events-hub-card${mediaClass}" href="${escapeAttribute(item.url)}" data-events-card data-title="${escapeAttribute(item.title)}" data-category="${escapeAttribute(item.category || '')}" data-location="${escapeAttribute([item.city, item.location].filter(Boolean).join(' '))}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}" data-event-date="${escapeAttribute(eventFilters.date)}" data-event-periods="${escapeAttribute(eventFilters.periods.join(' '))}" data-event-area="${escapeAttribute(eventFilters.area.join(' '))}" data-event-category="${escapeAttribute(eventFilters.category.join(' '))}" data-event-format="${escapeAttribute(eventFilters.format.join(' '))}" data-event-language="${escapeAttribute(eventFilters.language.join(' '))}" data-event-price="${escapeAttribute(eventFilters.price.join(' '))}">
 ${media ? indent(media, 2) : ''}
   <div class="jc-card-meta"><span>${escapeHtml(item.event_date || '日程確認中')}</span><span>${escapeHtml(item.city || item.location || 'ドイツ')}</span><span>${escapeHtml(item.category || 'イベント')}</span></div>
   <h3>${escapeHtml(item.title)}</h3>
@@ -2683,8 +2683,11 @@ function eventHubFilterValues(item) {
     item.event_date,
     ...item.tags
   ].join(' ');
+  const eventDate = item.event_date || item.date || '';
+  const { ranges, singleDates } = readEventSchedule(eventDate);
   return {
-    date: extractIsoDate(item.event_date || item.date || ''),
+    date: extractIsoDate(eventDate),
+    periods: [...ranges.map(({ start, end }) => `${start}/${end}`), ...singleDates],
     area: classifyEventArea(text),
     category: classifyEventCategory(text),
     format: classifyExplicitEventFormat(item),
@@ -2694,10 +2697,10 @@ function eventHubFilterValues(item) {
 }
 
 function classifyEventArea(value) {
-  const text = normalizeFilterText(value);
+  const text = normalizeFilterText(value).normalize('NFC');
   const values = ['germany'];
-  if (text.includes('dusseldorf') || text.includes('duesseldorf')) values.push('duesseldorf');
-  if (text.includes('koln') || text.includes('cologne')) values.push('koln');
+  if (/dusseldorf|duesseldorf|デュッセルドルフ/.test(text)) values.push('duesseldorf');
+  if (/koln|koeln|cologne|ケルン/.test(text)) values.push('koln');
   if (text.includes('nrw')) values.push('nrw');
   if (text.includes('online')) values.push('online');
   return uniqueArray(values);

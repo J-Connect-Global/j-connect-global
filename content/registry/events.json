@@ -3128,7 +3128,7 @@
     },
     "title": "【2027年】ドイツの健康保険料は上がる？ 追加保険料率「平均2.9%据え置き」の意味と乗り換え方",
     "category": "医療・健康",
-    "summary": "2027年の公的医療保険の追加保険料率は、計算上の平均が2.9%で据え置きの見通しです。ただし実際の率は加入先ごとに決まり、2026年7月からは値上げのお知らせの手紙も義務ではなくなりました。負担差の計算例、特別解約権、乗り換えの手順を整理します。",
+    "summary": "ドイツ連邦保健省は2027年の公的医療保険の平均追加保険料率を2.9%と正式に定めました。実際に払う率は加入先の保険組合が決めます。負担差の計算例、値上げ時の特別解約権、乗り換え手順を整理します。",
     "published_at": "2026-10-26",
     "last_verified": "2026-10-26",
     "tags": [
@@ -3142,7 +3142,7 @@
       "ドイツ生活",
       "手取り"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "health-insurance-guide",
       "germany-january-2027-changes",
@@ -3152,9 +3152,17 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-11-01までに2027年の平均追加保険料率を告示",
-    "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz",
+    "event_date": "2026-10-30 2027年の平均追加保険料率2.9%を告示",
+    "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
     "official_sources": [
+      {
+        "title": "連邦保健省：2027年の平均追加保険料率を2.9%に決定（2026年10月30日）",
+        "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+      },
+      {
+        "title": "連邦公示誌：2027年の平均追加保険料率の正式告示（BAnz AT 30.10.2026 B5）",
+        "url": "https://www.bundesanzeiger.de/pub/publication/tPXJ5AsM19q8OdbYtDH/content/tPXJ5AsM19q8OdbYtDH/BAnz%20AT%2030.10.2026%20B5.pdf"
+      },
       {
         "title": "連邦保健省：GKV推計委員会の結果「平均追加保険料率は安定」（2026年10月14日）",
         "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz"
@@ -5445,7 +5453,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-11-01",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "tax-id-steuernummer-steuerklasse",
       "germany-january-2027-changes",
@@ -5456,6 +5464,10 @@
     "event_date": "2026-12-31 2022年分の任意の申告の期限",
     "official_url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022",
     "official_sources": [
+      {
+        "title": "ELSTER：アカウント登録と本人確認（2026年12月10日確認）",
+        "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_registrierung"
+      },
       {
         "title": "ELSTER：2022年分の所得税申告の手引き（申告の期限・申告義務）",
         "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022"

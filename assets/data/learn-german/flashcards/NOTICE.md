@@ -16,3 +16,6 @@ Adapted material from CC BY-SA sources is distributed under the same licence ter
 `cards-en-a1-practical-50.json` contains English adaptations of the reviewed cards in
 the Everyday German deck, identified by the original card IDs. The source credits and
 applicable terms above also apply to these adaptations.
+
+`cards-en-a1-life-basics.json` contains English adaptations of reviewed cards in
+the A1 core vocabulary deck. The same source credits and applicable terms apply.

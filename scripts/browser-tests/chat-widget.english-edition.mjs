@@ -35,3 +35,15 @@ test('English chat suggests an article FAQ and sends its matching section', asyn
   expect(request.sources[0].url).toBe(article);
   expect(request.sources[0].text).toContain('For a short train trip, try Venlo.');
 });
+
+test('English chat keeps questions and topic prompts punctuated naturally', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jcChatWidgetState', 'open');
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+  });
+  await page.goto('/germany/en/living/permanent-residence-germany/');
+
+  const card = page.locator('.jcw-article-help');
+  await expect(card.getByRole('button', { name: 'Tell me about “One spouse does not have B1 German.”', exact: true })).toBeVisible();
+  await expect(card.getByRole('button', { name: 'Does the time I spent visiting Japan count?', exact: true })).toBeVisible();
+});

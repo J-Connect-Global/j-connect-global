@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 
 test('English contact localizes submission errors and preserves the Japanese form response', async ({page}) => {
   const rateLimitError = '短時間に複数回送信されています。しばらくしてから再度お試しください。';
+  let expectedSiteLanguage = 'en';
   const responses = [
     {ok:false, code:'RATE_LIMITED', error:rateLimitError},
     {ok:false, code:'INVALID_EMAIL', error:'メールアドレスをご確認ください。'},
@@ -12,9 +13,11 @@ test('English contact localizes submission errors and preserves the Japanese for
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
   await page.route('https://script.google.com/**', route => {
     const request = route.request();
+    const body = request.postData();
     expect(request.method()).toBe('POST');
-    expect(request.postData()).toContain('submitContact');
-    expect(request.postData()).toContain('一般のお問い合わせ');
+    expect(body).toContain('submitContact');
+    expect(body).toContain('一般のお問い合わせ');
+    expect(body).toContain(`name="site_language"\r\n\r\n${expectedSiteLanguage}\r\n`);
     return route.fulfill({ json: responses.shift(), headers: {'access-control-allow-origin':'*'} });
   });
 
@@ -44,6 +47,7 @@ test('English contact localizes submission errors and preserves the Japanese for
   await expect(status).toHaveText('Your message has been sent. Thank you for getting in touch.');
   await expect(page.locator('#message')).toHaveValue('');
 
+  expectedSiteLanguage = 'ja';
   await page.goto('/germany/ja/contact/');
   await completeContactForm();
   await submit.click();

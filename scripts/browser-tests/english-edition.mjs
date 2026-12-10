@@ -1,5 +1,56 @@
 import { expect, test } from '@playwright/test';
 
+test('English contact localizes submission errors and preserves the Japanese form response', async ({page}) => {
+  const rateLimitError = '短時間に複数回送信されています。しばらくしてから再度お試しください。';
+  const responses = [
+    {ok:false, code:'RATE_LIMITED', error:rateLimitError},
+    {ok:false, code:'INVALID_EMAIL', error:'メールアドレスをご確認ください。'},
+    {ok:false, code:'EMAIL_DELIVERY_FAILED', error:'送信を完了できませんでした。時間をおいて再度お試しください。'},
+    {ok:true},
+    {ok:false, code:'RATE_LIMITED', error:rateLimitError}
+  ];
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('https://script.google.com/**', route => {
+    const request = route.request();
+    expect(request.method()).toBe('POST');
+    expect(request.postData()).toContain('submitContact');
+    expect(request.postData()).toContain('一般のお問い合わせ');
+    return route.fulfill({ json: responses.shift(), headers: {'access-control-allow-origin':'*'} });
+  });
+
+  async function completeContactForm() {
+    await page.locator('#name').fill('Contact test');
+    await page.locator('#email').fill('contact-test@example.com');
+    await page.locator('#type').selectOption({value:'一般のお問い合わせ'});
+    await page.locator('#subject').fill('Contact form test');
+    await page.locator('#message').fill('This message stays inside the test.');
+  }
+
+  const status = page.locator('#formStatus');
+  const submit = page.locator('#submitButton');
+  await page.goto('/germany/en/contact/');
+  await completeContactForm();
+  for (const message of [
+    'Too many messages were submitted in a short time. Please wait a while and try again.',
+    'Please check your email address.',
+    'Your message could not be sent. Please try again later.'
+  ]) {
+    await submit.click();
+    await expect(status).toHaveText(message);
+    await expect(submit).toHaveText('Send message');
+    await expect(submit).toBeEnabled();
+  }
+  await submit.click();
+  await expect(status).toHaveText('Your message has been sent. Thank you for getting in touch.');
+  await expect(page.locator('#message')).toHaveValue('');
+
+  await page.goto('/germany/ja/contact/');
+  await completeContactForm();
+  await submit.click();
+  await expect(status).toHaveText(rateLimitError);
+  expect(responses).toHaveLength(0);
+});
+
 test('English conversation variants keep the German audio text and switch to reviewed English translations', async ({page}) => {
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
   await page.goto('/germany/en/learn-german/appointment-phrase/');

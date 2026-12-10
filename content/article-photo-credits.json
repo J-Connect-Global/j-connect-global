@@ -2814,6 +2814,19 @@
         "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-480w.webp",
         "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-og.jpg"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Memorial_site_Bernauer_Stra%C3%9Fe_04.jpg",
+      "author": "Domaine public",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/bernauer-strasse-memorial-2016.webp",
+        "/assets/images/events/bernauer-strasse-memorial-2016-480w.webp",
+        "/assets/images/events/bernauer-strasse-memorial-2016-768w.webp"
+      ]
     }
   ]
 }

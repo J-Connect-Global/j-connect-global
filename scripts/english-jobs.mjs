@@ -3,8 +3,8 @@ import { parse } from 'acorn';
 // Replace a site-formatted numeric label or append a site-authored period
 // note. Escaped employer-supplied labels are kept verbatim.
 export function localizePublicJobsPay(snapshot) {
-  return snapshot.replace(/(<span class="jobs-card-meta-value") data-english-pay-(label|note)="([^"]*)">([^<]*)<\/span>/g,
-    (_, prefix, kind, englishCopy, original) => `${prefix}>${kind === 'label' ? englishCopy : original + englishCopy}</span>`);
+  return snapshot.replace(/(<(span|b) class="(?:jobs-card-meta-value|portal3-job-pay)") data-english-pay-(label|note)="([^"]*)">([^<]*)<\/\2>/g,
+    (_, prefix, tag, kind, englishCopy, original) => `${prefix}>${kind === 'label' ? englishCopy : original + englishCopy}</${tag}>`);
 }
 
 // Translate authored UI literals without changing filter terms, API values or

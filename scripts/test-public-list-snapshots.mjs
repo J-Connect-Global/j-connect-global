@@ -204,13 +204,24 @@ function assertEmptyEscapingAndPrivacy() {
     const suppliedJob = job("supplied-pay", { salary_label: suppliedPay });
     const suppliedUnknownJob = job("supplied-pay-unknown-period", { salary_label: suppliedWithUnknownPeriod });
     fs.writeFileSync(jobsFile, `${JSON.stringify(payload([numericJob, suppliedJob, suppliedUnknownJob]), null, 2)}\n`, "utf8");
-    const paySnapshot = snapshot(renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html.jobs, "jobs-list");
+    const paySnapshots = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html;
+    const paySnapshot = snapshot(paySnapshots.jobs, "jobs-list");
     const localizedPay = localizePublicJobsPay(paySnapshot);
     const { getSalaryLabel } = jobsBrowserModule.JCONNECT_JOBS_SHARED;
     assert.match(localizedPay, /<span class="jobs-card-meta-value">41,000–48,000 EUR \(check the listing for the pay period\)<\/span>/);
     assert.ok(localizedPay.includes(`<span class="jobs-card-meta-value">${suppliedPay}</span>`));
     assert.ok(paySnapshot.includes(`>${suppliedWithUnknownPeriod}</span>`));
     assert.ok(localizedPay.includes(`<span class="jobs-card-meta-value">${suppliedWithUnknownPeriod}${payPeriodNote}</span>`));
+    for (const [name, tag] of [["home-jobs-mini", "span"], ["home-jobs-cards", "b"]]) {
+      const source = snapshot(paySnapshots.home, name);
+      const localized = localizePublicJobsPay(source);
+      const openingTag = `<${tag} class="portal3-job-pay">`;
+      assert.ok(source.includes(`>${suppliedWithUnknownPeriod}</${tag}>`));
+      assert.ok(localized.includes(`${openingTag}41,000–48,000 EUR${payPeriodNote}</${tag}>`));
+      assert.ok(localized.includes(`${openingTag}${suppliedPay}</${tag}>`));
+      assert.ok(localized.includes(`${openingTag}${suppliedWithUnknownPeriod}${payPeriodNote}</${tag}>`));
+      assert.doesNotMatch(localized, /data-english-pay-/);
+    }
     assert.equal(getSalaryLabel(numericJob, "en"), "41,000–48,000 EUR (check the listing for the pay period)");
     assert.equal(getSalaryLabel({ salary_min_eur: 16, salary_unit: "HOUR" }, "en"), "16 EUR or more per hour");
     assert.equal(getSalaryLabel({ salary_max_eur: 60, salary_unit: "DAY" }, "en"), "60 EUR or less per day");

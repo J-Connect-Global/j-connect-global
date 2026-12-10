@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import jobsBrowserModule from "../assets/js/jobs-shared.js";
+import { originalPublicSnapshots } from "./build-english.mjs";
 import { localizePublicJobsPay } from "./english-jobs.mjs";
 import {
   publicSnapshotItems,
@@ -228,6 +229,25 @@ function assertEmptyEscapingAndPrivacy() {
     assert.ok(!escapedList.includes("<script>alert(1)</script>"));
     assert.ok(escapedList.includes("&lt;script&gt;alert(1)&lt;/script&gt;"));
     assert.ok(!escapedList.includes("<img src=x onerror=alert(1)>"));
+
+    const photo = "/assets/img/placeholders/jconnect-default-card.webp";
+    const originalTitle = '原文 & "写真 1 のイメージ"の詳細ページを開く';
+    const originalBody = "詳細ページを開く / 写真 2 / のイメージ";
+    fs.writeFileSync(communityFile, `${JSON.stringify(payload([
+      community("single-photo", { title: originalTitle, body: originalBody, image_urls: [photo] }),
+      community("multiple-photos", { image_urls: [photo, photo] })
+    ]), null, 2)}\n`, "utf8");
+    const japaneseCommunity = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html.community;
+    const localizedCommunity = snapshot(originalPublicSnapshots(japaneseCommunity, japaneseCommunity,
+      (href) => href.replace("/germany/ja/", "/germany/en/")), "community-list");
+    const escapedTitle = "原文 &amp; &quot;写真 1 のイメージ&quot;の詳細ページを開く";
+    assert.ok(localizedCommunity.includes(`href="/germany/en/community/posts/single-photo/" aria-label="Open details for: ${escapedTitle}"`));
+    assert.ok(localizedCommunity.includes(`alt="Image for ${escapedTitle}"`));
+    assert.ok(localizedCommunity.includes(`<h3 class="card-title jc-result-title">${escapedTitle}</h3>`));
+    assert.ok(localizedCommunity.includes(`<p class="card-excerpt">${originalBody}</p>`));
+    assert.match(localizedCommunity, /<div class="placeholder-art" data-icon="C"><\/div>/);
+    assert.match(localizedCommunity, /<span class="image-count">1 photo<\/span>/);
+    assert.match(localizedCommunity, /<span class="image-count">2 photos<\/span>/);
 
     const privatePost = community("private-post", { contact_email: "private@example.com" });
     fs.writeFileSync(communityFile, `${JSON.stringify(payload([privatePost]), null, 2)}\n`, "utf8");

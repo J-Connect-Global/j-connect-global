@@ -180,5 +180,185 @@
     "meaning": "brother",
     "example": "Where’s your brother?",
     "grammar": "Noun with the article der. For ‘older brother’, say älterer Bruder."
+  },
+  "a1-0085": {
+    "source_sha256": "590e2be31b0551a95ea665579b25a055bf23576f0fda113853fe9d8dd431ad44",
+    "meaning": "at (a time), around (a place or object)",
+    "example": "The course starts at nine o’clock.",
+    "grammar": "This preposition takes the accusative. For example, um neun Uhr means ‘at nine o’clock’ and um das Haus means ‘around the house’."
+  },
+  "a1-0086": {
+    "source_sha256": "b5e6f9a5bf1b6635fcbb8c4176502087f1aeee78109137935a34fb99e6e704dc",
+    "meaning": "book",
+    "example": "Close the book!",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0087": {
+    "source_sha256": "cd29893c1db1a7b3c0540d9038821c050cd6b9ccec55e0f1793a5ccc4158c642",
+    "meaning": "still, yet",
+    "example": "Not yet.",
+    "grammar": "Adverb."
+  },
+  "a1-0088": {
+    "source_sha256": "5a322c271abe0c053bde084d4220122c48ef8c3a56241cd67b464d9d3cdb8491",
+    "meaning": "bus",
+    "example": "Take a bus.",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0089": {
+    "source_sha256": "8d0c9a45be38ed0a5844876453c7aab2bef4ecfc9ecc18b5c02916f95023f646",
+    "meaning": "but",
+    "example": "But why?",
+    "grammar": "Conjunction."
+  },
+  "a1-0090": {
+    "source_sha256": "cf9d239d8780ac32ce2d424a6a9d147382e716da3ec03e790f049684fe433a72",
+    "meaning": "computer",
+    "example": "I have three computers.",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0091": {
+    "source_sha256": "581055e6f1640d09b716a7c4691859d69c1eaba647648b7e5dcdb713448b8cd1",
+    "meaning": "over, more than",
+    "example": "I’m over 18.",
+    "grammar": "Adverb. Before a number, über means ‘more than’."
+  },
+  "a1-0092": {
+    "source_sha256": "78a575de32566dcac1ca5792dd0216a4bca4daf5dadbbc9d44fe08476727d007",
+    "meaning": "date, datum (an individual fact)",
+    "example": "What’s the date today?",
+    "grammar": "Noun with the article das. In the example, Datum refers to a calendar date."
+  },
+  "a1-0093": {
+    "source_sha256": "44dfb62a73f9a2de272fc939e7c17c5212781df0f901a7d550cbfae737c67863",
+    "meaning": "village",
+    "example": "Everyone in the village admires him.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0094": {
+    "source_sha256": "a62812b3345ce7157fe2556bc15f0694d6f874c5b1b4a5c43839aed173561552",
+    "meaning": "until",
+    "example": "See you then!",
+    "grammar": "Bis can introduce a clause as a conjunction. It is a preposition in the informal farewell Bis dann!"
+  },
+  "a1-0095": {
+    "source_sha256": "5607a611af3302d33773a87402a5a7f7a2d7bd793f8b3bdccceb4971027364b8",
+    "meaning": "shower",
+    "example": "The shower is broken.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0096": {
+    "source_sha256": "2375be80a7289116d3a03561f1acbb93f369bc6145ab0da73a0e1bd1ba4a652f",
+    "meaning": "how",
+    "example": "How beautiful!",
+    "grammar": "Adverb. Wie can introduce an exclamation before an adjective, as in Wie schön!"
+  },
+  "a1-0097": {
+    "source_sha256": "7d25f50bf7e82ea3595a71b22465236872001de2d27d5141ab62f5ce712f0cbd",
+    "meaning": "egg, egg cell",
+    "example": "Fry me an egg.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0098": {
+    "source_sha256": "23654d3a3f89e57a43b647b18ddc0ad14bb9ac0c09cf17c4d143066765e2a035",
+    "meaning": "we",
+    "example": "We live nearby.",
+    "grammar": "First-person plural pronoun in the nominative case."
+  },
+  "a1-0099": {
+    "source_sha256": "5a2dc5e24311ac07319505d1a94adf0d3543fca3b6b87ebeba9e16486dd809c2",
+    "meaning": "parents",
+    "example": "Say hello to your parents for me.",
+    "grammar": "Plural-only noun with the article die."
+  },
+  "a1-0100": {
+    "source_sha256": "eb77c9f35dda19f4bb862b2b1ee5dd07de8155b87732b85412c9be50d2eacc65",
+    "meaning": "only, just",
+    "example": "Just you wait!",
+    "grammar": "Uninflected particle. In the example, nur adds emphasis to the command."
+  },
+  "a1-0101": {
+    "source_sha256": "8b487498eda18cfaf43bd805e15b385e57fd36f487baa0176a94d05f5a32ca09",
+    "meaning": "meal, food",
+    "example": "The food tastes really good.",
+    "grammar": "Noun with the article das. The plural is Essen when referring to individual meals."
+  },
+  "a1-0102": {
+    "source_sha256": "3c46c872bd5536c26bfc1c581914db28deed6e096f01550c09143fceeee88623",
+    "meaning": "by, by means of",
+    "example": "Have you finished reading the book?",
+    "grammar": "Preposition in the sense ‘by means of’. In the example, durch is part of the everyday verb durchhaben, meaning ‘to have finished something’."
+  },
+  "a1-0103": {
+    "source_sha256": "54b3f44d5db22bd69380951515c8125d1c2e09d12ff836ff77e9fddb0604f52b",
+    "meaning": "family, extended family, family (taxonomic rank)",
+    "example": "I have a family.",
+    "grammar": "Feminine noun with the article die."
+  },
+  "a1-0104": {
+    "source_sha256": "c28f610bd440aed9382555219b48c0062af658c59aec2b5f29aa6f96e0bf4b96",
+    "meaning": "I",
+    "example": "I live in Germany.",
+    "grammar": "First-person singular subject pronoun (nominative)."
+  },
+  "a1-0106": {
+    "source_sha256": "cd9a63a33e0ab4e5fefb2f2315af92bae37a20b55929cb7f8dc3651157288378",
+    "meaning": "fish",
+    "example": "We're having fish and rice for dinner.",
+    "grammar": "Masculine noun with the article der. Its plural is Fische."
+  },
+  "a1-0107": {
+    "source_sha256": "848bd6ac289d8a4c5497a11082febdaf4c6885c9ed9027481908dbfd46b4211d",
+    "meaning": "to have",
+    "example": "Do you have any beer?",
+    "grammar": "Irregular verb."
+  },
+  "a1-0108": {
+    "source_sha256": "a445bd9dbde4de7179542acb18016ebc5cc1cb7db40abb46c747f959597e22a4",
+    "meaning": "meat",
+    "example": "I never eat meat.",
+    "grammar": "Neuter noun with the article das."
+  },
+  "a1-0109": {
+    "source_sha256": "920147d6d0cbcf24d4c1a5383fa8c036165060db61a0c5b29cb2b1ba98e49eff",
+    "meaning": "or",
+    "example": "Heads or tails?",
+    "grammar": "Conjunction used to present alternatives."
+  },
+  "a1-0110": {
+    "source_sha256": "b16c7f02b0501b418ee32da1a8db15905c833db4686e6c0c60b186930d65f5d9",
+    "meaning": "question",
+    "example": "Don’t ask.",
+    "grammar": "Noun with the article die. Use eine Frage stellen for ‘to ask a question’. In the example, frage is the informal singular command form of fragen (‘to ask’)."
+  },
+  "a1-0111": {
+    "source_sha256": "822c55232e0256e1860de60b3ff1e41e7e7d9b3b3021fd99fe340d8e101493ad",
+    "meaning": "woman, wife, Ms (before a surname)",
+    "example": "A sexy woman.",
+    "grammar": "Noun with the article die. Frau before a surname is a polite title for an adult woman."
+  },
+  "a1-0112": {
+    "source_sha256": "b61ca949ac79c17a8d1e7719439f6304b1ac0b9b7a04c6ac6f9c48310a1188cc",
+    "meaning": "male friend, boyfriend",
+    "example": "He’s my friend.",
+    "grammar": "Noun with the article der. Depending on the context, mein Freund can also mean ‘my boyfriend’."
+  },
+  "a1-0113": {
+    "source_sha256": "922820ce3284c83c88854facd5e94a4e8826a74e2b7f70538fd0d9bfbaa5926b",
+    "meaning": "breakfast",
+    "example": "I’ll make breakfast!",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0114": {
+    "source_sha256": "df56e626cd63a7c041164b6c9455bc949a2bf73f168e4abdc16747313ab48cdf",
+    "meaning": "more",
+    "example": "Give me more money!",
+    "grammar": "In this example, mehr gives the amount of Geld. It can also stand on its own as a pronoun."
+  },
+  "a1-0115": {
+    "source_sha256": "0c42246954ba50661a8029ac40c954e0d32cea3d4316626101db31853d37fc77",
+    "meaning": "foot, base of a mountain",
+    "example": "Ow! My foot!",
+    "grammar": "Noun with the article der."
   }
 }

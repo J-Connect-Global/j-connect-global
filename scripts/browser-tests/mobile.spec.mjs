@@ -70,16 +70,17 @@ test("article thumbnails omit AI badges while article image credits remain", asy
   ]) {
     await openRoute(page, route);
     await expect(page.locator(".home-image-label, .life-credit")).toHaveCount(0);
-    await expect(page.locator(".edition-thumb-credit, .scene-photo small").filter({
+    await expect(page.locator(".edition-thumb-credit, .scene-photo-credit").filter({
       hasText: /AI生成|生成AI|AIイメージ/
     })).toHaveCount(0);
   }
   const featuredPhrase = page.locator("#scene-cards .scene-card").first();
   await expect(featuredPhrase).toHaveAttribute("href", "/germany/ja/learn-german/christmas-market-phrases/");
   await expect(featuredPhrase.locator(".scene-photo img")).toHaveAttribute("src", "/assets/img/events/gluehwein-christmas-market-guide.webp");
-  const photoCredit = featuredPhrase.locator(".scene-photo small");
+  const photoCredit = featuredPhrase.locator(".scene-copy .scene-photo-credit");
   await expect(photoCredit).toHaveText("Wikimedia Commons / Basotxerri / CC BY-SA 4.0");
   await expect(photoCredit).toBeVisible();
+  await expect(featuredPhrase.locator(".scene-photo small")).toHaveCount(0);
   await openRoute(page, "/germany/ja/living/germany-bread-guide/");
   await expect(page.locator(".article-hero-media figcaption")).toContainText("AI生成");
 });

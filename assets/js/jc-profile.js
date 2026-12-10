@@ -96,8 +96,8 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   const email = make('input', {id:'jcr-otp-email', type:'email', autocomplete:'email', required:'', maxlength:'254', 'data-otp-email':''});
   const send = make('button', {type:'submit', class:'jcr-primary', 'data-otp-send':'', disabled:''}, t('確認コードを送信','Send verification code'));
   const codeFields = make('div', {'data-otp-code-fields':'',hidden:''});
-  const code = make('input', {id:'jcr-otp-code', type:'text', inputmode:'numeric', autocomplete:'one-time-code', pattern:'[0-9]{6}', maxlength:'6', 'data-otp-code':''});
-  codeFields.append(make('p', {class:'jcr-muted'}, t('メールに届いた6桁の確認コードを入力してください。','Enter the six-digit code sent to your email.')), make('label', {for:'jcr-otp-code'}, t('確認コード','Verification code')), code,
+  const code = make('input', {id:'jcr-otp-code', type:'text', inputmode:'numeric', autocomplete:'one-time-code', pattern:'[0-9]{6}(?:[0-9]{2})?', maxlength:'8', 'data-otp-code':''});
+  codeFields.append(make('p', {class:'jcr-muted'}, t('メールに届いた確認コードを入力してください。','Enter the verification code sent to your email.')), make('label', {for:'jcr-otp-code'}, t('確認コード','Verification code')), code,
     make('button', {type:'submit',class:'jcr-primary','data-otp-verify':'',disabled:''},t('確認してログイン','Verify and sign in')),
     button(t('再送信','Resend code'), {class:'jcr-secondary','data-otp-resend':'',disabled:''}),
     button(t('メールアドレスを変更','Change email address'), {class:'jcr-secondary','data-otp-change':''}));

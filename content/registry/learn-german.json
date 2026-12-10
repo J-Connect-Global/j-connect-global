@@ -1114,7 +1114,7 @@
     "markdown_path": "/content/learn-german/travel-german-phrases.md",
     "published": true,
     "status": "published",
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 260,
     "hub_visible": true,
     "search_visible": true,

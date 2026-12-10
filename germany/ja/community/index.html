@@ -1043,7 +1043,7 @@
         status: post.status,
         closed_at: post.closed_at,
         _id: getPostId(post, index),
-        _title: field(post, ["title", "name", "subject"]) || "タイトル未設定",
+        _title: field(post, ["title", "name", "subject"]) || t("タイトル未設定"),
         _body: field(post, ["body", "description", "message", "content"]) || "",
         _postType: postType,
         _postTypeSearch: postType === "レッスン" ? "レッスン 教えます" : postType,

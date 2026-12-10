@@ -689,7 +689,7 @@
       }
       const canonicalDetail = JOBS_SHARED.getJobDetailPath(matchedJob);
       if (canonicalDetail.startsWith("/germany/ja/jobs/") && !canonicalDetail.startsWith("/germany/ja/jobs/detail/")) {
-        location.replace(canonicalDetail);
+        location.replace(canonicalDetail + location.hash);
         return;
       }
       renderJob(matchedJob);

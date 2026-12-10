@@ -375,6 +375,7 @@
 
     let rawItems = [];
     let filteredItems = [];
+    let listingsLoaded = false;
     let categoryMap = {};
     let directoryCapabilities = DIRECTORY_CAPABILITIES.calculate([]);
     let currentView = "list";
@@ -706,6 +707,7 @@ function getLastReviewed(item) {
     }
 
     function filterItems() {
+      if (!listingsLoaded) return;
       const keyword = normalize(els.keywordInput.value);
       const capabilities = directoryCapabilities.capabilities;
       const minStarRating = capabilities.rating_filter ? (parseFloat(filterState.rating) || 0) : 0;
@@ -754,7 +756,7 @@ function getLastReviewed(item) {
 
     function renderSummary() {
       const regions = directoryCapabilities.options.region;
-      const scope = regions.length === 1 ? `${regions[0]} listings` : "Public listings";
+      const scope = regions.length === 1 ? `${regions[0]} —` : "All areas —";
       els.resultsSummary.textContent = `${scope} ${filteredItems.length} of ${rawItems.length} listings`;
     }
 
@@ -794,7 +796,8 @@ function getLastReviewed(item) {
           : "Shop and service listings appear when public data is available. Use the guide to Japanese groceries, household supplies and online shopping.",
         guidance: ["Japanese and Asian groceries", "Homeware and furniture", "Online shopping and delivery"],
         isError,
-        showRetry: isError
+        showRetry: isError,
+        showReset: false
       });
     }
 
@@ -1177,6 +1180,7 @@ async function setViewMode(mode) {
     }
 
     async function loadData() {
+      listingsLoaded = false;
       try {
         setLoadingStatus();
         const json = await fetchJsonWithTimeout(STATIC_DATA_URL);
@@ -1196,9 +1200,11 @@ rawItems = sortItems(items).map((item, index) => ({
         applyDirectoryCapabilities();
         categoryMap = buildCategoryMap(rawItems);
         renderFilterChips();
+        listingsLoaded = true;
         filterItems();
       } catch (error) {
         console.error("Shopping static data load failed.", error);
+        listingsLoaded = false;
         rawItems = [];
         filteredItems = [];
         applyDirectoryCapabilities();

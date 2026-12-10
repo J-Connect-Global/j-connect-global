@@ -20,6 +20,7 @@ const filmAssets = new Map([
 ]);
 const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-query', 'data-learn-template']);
 const shared = readCatalog('shared');
+const communityTaxonomy = readCatalog('../english-ui/community-taxonomy');
 const routes = new Set();
 
 function readCatalog(name) {
@@ -70,9 +71,18 @@ function localizeHomeCommunityLabels(block, compact) {
 function localizeCommunityListLabels(block) {
   // Change only the fixed markup emitted by communityListCards. Captured
   // record titles stay escaped and verbatim, including in the attributes.
+  const translateLabel = label => Object.hasOwn(communityTaxonomy, label)
+    ? communityTaxonomy[label].replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+    : label;
   return localizeCommunityImageLabels(block)
     .replace(/(<a class="card-link" href="[^"]+" aria-label=")([^"]*)の詳細ページを開く"/g, '$1Open details for: $2"')
     .replace(/(<div class="placeholder-art" data-icon=")掲"/g, '$1C"')
+    .replace(/(<span class="(?:category|subcategory)-badge">)([^<]*)(<\/span>)/g,
+      (_, opening, label, closing) => opening + translateLabel(label) + closing)
+    .replace(/(<div class="card-meta jc-result-meta">)<span>([^<]*)<\/span>/g, (_, opening, text) => {
+      const location = text.split(' / ').filter(part => part && part !== '-').map(translateLabel).join(' / ');
+      return location ? opening + '<span>' + location + '</span>' : opening;
+    })
     .replace(/(<span class="image-count">)写真 (\d+)(<\/span>)/g,
       (_, opening, count, closing) => opening + count + (count === '1' ? ' photo' : ' photos') + closing);
 }
@@ -357,7 +367,7 @@ function communityEditionLinks(listing = false) {
   })) : {};
   return {
     posts,
-    labels: {...readCatalog('../english-ui/community-taxonomy'), ...(listing ? readCatalog('../english-ui/community-listing') : {})},
+    labels: {...communityTaxonomy, ...(listing ? readCatalog('../english-ui/community-listing') : {})},
     ...(listing ? {originals} : {}),
     lookup: routes.has('/germany/ja/community/post/') ? '/germany/en/community/post/' : '',
     manage: routes.has('/germany/ja/community/manage/')

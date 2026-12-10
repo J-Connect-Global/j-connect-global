@@ -374,6 +374,7 @@
 
     let rawItems = [];
     let filteredItems = [];
+    let listingsLoaded = false;
     let categoryMap = {};
     let directoryCapabilities = DIRECTORY_CAPABILITIES.calculate([]);
     let currentView = "list";
@@ -707,6 +708,7 @@ function getLastReviewed(item) {
     }
 
     function filterItems() {
+      if (!listingsLoaded) return;
       const keyword = normalize(els.keywordInput.value);
       const capabilities = directoryCapabilities.capabilities;
       const minReviews = capabilities.review_filter ? (parseNumber(filterState.reviews) || 0) : 0;
@@ -788,7 +790,8 @@ function getLastReviewed(item) {
           : "Restaurant listings appear when public data is available. In the meantime, see what to check about opening hours, bookings and payment.",
         guidance: ["Japanese and Asian groceries", "Child-friendly places to eat", "Cafés and restaurants for the weekend"],
         isError,
-        showRetry: isError
+        showRetry: isError,
+        showReset: false
       });
     }
 
@@ -1179,6 +1182,7 @@ async function setViewMode(mode) {
     }
 
     async function loadData() {
+      listingsLoaded = false;
       try {
         setLoadingStatus();
         const json = await fetchJsonWithTimeout(STATIC_DATA_URL);
@@ -1197,9 +1201,11 @@ rawItems = sortItems(items).map((item, index) => ({
 rawItems.forEach(preloadCoordinatesFromFields);
         applyDirectoryCapabilities();
         categoryMap = buildCategoryMap(rawItems);
+        listingsLoaded = true;
         filterItems();
       } catch (error) {
         console.error("Eat static data load failed.", error);
+        listingsLoaded = false;
         rawItems = [];
         filteredItems = [];
         applyDirectoryCapabilities();

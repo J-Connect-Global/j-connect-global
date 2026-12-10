@@ -44,6 +44,10 @@
 <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <style>
+    #events [data-event-filter]:disabled { opacity: .65; }
+    #eventMetadataNotice { margin: 0; font-size: .8125rem; }
+  </style>
   <link rel="stylesheet" href="/assets/css/destination-hubs.css">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
@@ -1133,6 +1137,7 @@
                 <option value="partial">Some activities carry a charge</option>
               </select>
             </label>
+            <p id="eventMetadataNotice" hidden="">The current listings don’t include the details needed for the unavailable filters.</p>
             <button class="living-reset-button news-events-reset" type="button" data-event-reset="">Clear filters</button>
           </aside>
           <div class="news-events-results">

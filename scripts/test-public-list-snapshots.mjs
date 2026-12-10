@@ -245,8 +245,9 @@ function assertEmptyEscapingAndPrivacy() {
     const originalTitle = '原文 & "写真 1 のイメージ"の詳細ページを開く';
     const originalBody = "詳細ページを開く / 写真 2 / のイメージ";
     fs.writeFileSync(communityFile, `${JSON.stringify(payload([
-      community("single-photo", { title: originalTitle, body: originalBody, image_urls: [photo], published_at: "2026-07-07T21:30:00Z" }),
-      community("multiple-photos", { image_urls: [photo, photo] })
+      community("single-photo", { title: originalTitle, body: originalBody, city: "デュッセルドルフ周辺", region: "ドイツ", image_urls: [photo], published_at: "2026-07-07T21:30:00Z" }),
+      community("multiple-photos", { city: "個別地域 & 周辺", image_urls: [photo, photo] }),
+      community("no-area", { city: "-", region: "ドイツ" })
     ]), null, 2)}\n`, "utf8");
     const japaneseSnapshots = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html;
     const japaneseCommunity = japaneseSnapshots.community;
@@ -257,6 +258,10 @@ function assertEmptyEscapingAndPrivacy() {
     assert.ok(localizedCommunity.includes(`alt="Image for ${escapedTitle}"`));
     assert.ok(localizedCommunity.includes(`<h3 class="card-title jc-result-title">${escapedTitle}</h3>`));
     assert.ok(localizedCommunity.includes(`<p class="card-excerpt">${originalBody}</p>`));
+    assert.ok(localizedCommunity.includes('<span class="category-badge">Questions</span><span class="subcategory-badge">Everyday life</span>'));
+    assert.ok(localizedCommunity.includes('<div class="card-meta jc-result-meta"><span>Düsseldorf area / Germany</span>'));
+    assert.ok(localizedCommunity.includes('<div class="card-meta jc-result-meta"><span>個別地域 &amp; 周辺 / NRW</span>'));
+    assert.ok(localizedCommunity.includes('<div class="card-meta jc-result-meta"><span>Germany</span>'));
     assert.match(localizedCommunity, /<div class="placeholder-art" data-icon="C"><\/div>/);
     assert.match(localizedCommunity, /<span class="image-count">1 photo<\/span>/);
     assert.match(localizedCommunity, /<span class="image-count">2 photos<\/span>/);

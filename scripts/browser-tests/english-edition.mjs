@@ -743,6 +743,58 @@ test('German news practice keeps the source in German and all feed states in Eng
   await expect(panel).toContainText('German news articles could not be loaded');
 });
 
+test('English Community post form localizes current submission errors', async ({page}) => {
+  const rateLimitError = '短時間に複数回送信されています。しばらくしてから再度お試しください。';
+  const responses = [
+    {ok:false, error:'未入力の必須項目があります。未入力の項目: 本文', missing_fields:['body', '内部項目'], missing_labels:['本文']},
+    {ok:false, code:'RATE_LIMITED', error:rateLimitError},
+    {ok:false, error:'送信を完了できませんでした。時間をおいて再度お試しください。'},
+    {ok:false, code:'RATE_LIMITED', error:rateLimitError}
+  ];
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.route('https://script.google.com/**', route => {
+    const request = route.request();
+    expect(request.method()).toBe('POST');
+    const values = new URLSearchParams(request.postData());
+    expect(values.get('action')).toBe('submitPost');
+    expect(values.get('category1')).toBe('質問');
+    expect(values.get('body')).toBe('投稿の内容はそのまま残ります。');
+    return route.fulfill({ json: responses.shift(), headers: {'access-control-allow-origin':'*'} });
+  });
+
+  async function completePost() {
+    await page.locator('#category1').selectOption({value:'質問'});
+    await page.locator('#category2').selectOption({value:'生活一般'});
+    await page.locator('#title').fill('Community post test');
+    await page.locator('#body').fill('投稿の内容はそのまま残ります。');
+    await page.locator('#contact_email_private').fill('post-test@example.com');
+    await page.locator('#agreement').check();
+  }
+
+  const status = page.locator('#messageBox');
+  const submit = page.locator('#submitButton');
+  await page.goto('/germany/en/community/post/');
+  await completePost();
+  await submit.click();
+  await expect(status).toContainText('Some required fields are missing.');
+  await expect(status).toContainText('Missing fields: Description');
+  await expect(status).not.toContainText('内部項目');
+  await expect(page.locator('#body')).toHaveAttribute('aria-invalid', 'true');
+  await submit.click();
+  await expect(status).toHaveText('Too many posts were submitted in a short time. Please wait a while and try again.');
+  await expect(submit).toHaveText('Submit post');
+  await expect(submit).toBeEnabled();
+  await submit.click();
+  await expect(status).toHaveText('Your post could not be sent. Please try again later.');
+  await expect(page.locator('#body')).toHaveValue('投稿の内容はそのまま残ります。');
+
+  await page.goto('/germany/ja/community/post/');
+  await completePost();
+  await submit.click();
+  await expect(status).toHaveText(rateLimitError);
+  expect(responses).toHaveLength(0);
+});
+
 test('community post sharing retains the public ID and drops private parameters', async ({page}) => {
   // Exercise the query-based post URL without contacting the live Community service.
   await page.route('**/germany/en/community/post/', route => route.fulfill({

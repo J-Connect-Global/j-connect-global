@@ -5,6 +5,7 @@
   if (!root) return;
 
   const DATA_URL = "/assets/data/learn-german/flashcards/decks-en.json";
+  const FLASHCARDS_URL = "/germany/en/learn-german/flashcards/";
   const VIEW_KEY = "jconnect-flashcards-deck-view";
   const LAST_DECK_KEY = "jconnect-flashcards-last-deck";
   const elements = {
@@ -141,7 +142,7 @@
 
     const actionRow = createElement("div", "learn-deck-card__action-row");
     const action = createElement("a", "learn-deck-card__action", stats.reviewed ? "Resume studying" : "Start studying");
-    action.href = `/germany/ja/learn-german/flashcards/?deck=${encodeURIComponent(deck.deck_id)}`;
+    action.href = `${FLASHCARDS_URL}?deck=${encodeURIComponent(deck.deck_id)}`;
     action.addEventListener("click", () => {
       try {
         localStorage.setItem(LAST_DECK_KEY, deck.deck_id);

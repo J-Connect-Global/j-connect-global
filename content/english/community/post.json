@@ -113,5 +113,6 @@
   "地域を選択または入力してください。": "Select or enter a location.",
   "送信先の管理設定が更新中のため、投稿を受け付けられませんでした。管理用リンク方式で再試行できるよう管理者が確認します。": "Your post could not be accepted while the submission settings are being updated. An administrator will check that the management-link process is available before you try again.",
   "送信に失敗しました。": "Your post could not be sent.",
+  "短時間に複数回投稿されています。しばらくしてから再度お試しください。": "Too many posts were submitted in a short time. Please wait a while and try again.",
   "送信に失敗しました。時間を置いて再度お試しください。": "Your post could not be sent. Please try again later."
 }

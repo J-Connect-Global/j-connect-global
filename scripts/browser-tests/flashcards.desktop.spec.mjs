@@ -123,6 +123,27 @@ test("Learn German exposes four pillars and filters original decks without break
   await expect(page.locator('.portal3-chips a[href="/germany/ja/learn-german/#original-web-tools"]')).toBeVisible();
 });
 
+test("Learn German hub opens each deck in the same edition", async ({ page }) => {
+  const links = page.locator("#originalDeckGrid .learn-deck-card__action");
+  for (const [language, dataPath] of [["en", "/assets/data/learn-german/flashcards/decks-en.json"], ["ja", decksPath]]) {
+    const root = `/germany/${language}/learn-german/`;
+    await openDataRoute(page, root, dataPath);
+    await expect(links).toHaveCount(vocabulary.decks.length);
+    const expected = vocabulary.decks.map(deck => `${root}flashcards/?deck=${deck.deck_id}`);
+    const actual = await links.evaluateAll(deckLinks => deckLinks.map(({ href }) => {
+      const url = new URL(href);
+      return url.pathname + url.search;
+    }));
+    expect(actual).toEqual(expected);
+  }
+
+  await page.setViewportSize({ width: 360, height: 800 });
+  await openDataRoute(page, "/germany/en/learn-german/", "/assets/data/learn-german/flashcards/decks-en.json");
+  await page.locator('[data-deck-id="a1-life-basics"] .learn-deck-card__action').click();
+  await expect(page).toHaveURL(url => url.pathname + url.search === "/germany/en/learn-german/flashcards/?deck=a1-life-basics");
+  await expect(page.locator("#sessionSetupTitle")).toContainText("Familiar words");
+});
+
 test("flashcard deck links stay in the current edition when opened directly or in a new tab", async ({ page }) => {
   const englishPicker = "/germany/en/learn-german/flashcards/";
   const englishDeck = englishPicker + "?deck=a1-life-basics";

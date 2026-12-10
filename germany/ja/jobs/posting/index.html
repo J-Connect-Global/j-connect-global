@@ -831,6 +831,23 @@ updatePreview();
 const APPLY_METHOD_EMAIL_PATTERN = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i;
 const APPLY_METHOD_EMAIL_MESSAGE = '応募方法にメールアドレスは記載できません。応募フォームのURLや応募手順を記入してください。 / Email addresses cannot be published as an application method.';
 
+function postingFailureMessage(data) {
+  const fallback = '送信に失敗しました。しばらくしてから再度お試しください。';
+  if (document.documentElement.lang !== 'en') return data.error || fallback;
+
+  const messages = {
+    MISSING_REQUIRED_FIELD: '必須項目を入力してください。',
+    INVALID_EMAIL: 'メールアドレスをご確認ください。',
+    INVALID_URL: 'URLの形式をご確認ください。',
+    FIELD_TOO_LONG: '入力内容が長すぎます。',
+    FORM_TIMING: '送信を完了できませんでした。しばらくしてから再度お試しください。',
+    RATE_LIMITED: '短時間に複数回送信されています。しばらくしてから再度お試しください。',
+    APPLY_METHOD_EMAIL: APPLY_METHOD_EMAIL_MESSAGE,
+    JOB_STORAGE_FAILED: '求人掲載依頼を保存できませんでした。時間をおいて再度お試しください。'
+  };
+  return Object.hasOwn(messages, data.code) ? messages[data.code] : fallback;
+}
+
 fields.applyMethod.addEventListener('input', function() {
   fields.applyMethod.setCustomValidity('');
 });
@@ -908,7 +925,7 @@ form.addEventListener('submit', async function(event) {
       statusBox.textContent = '送信が完了しました。無料掲載パイロットへの掲載内容を受け付けました。内容確認後、必要に応じてご連絡します。送信によって掲載が保証されるものではありません。';
     } else {
       statusBox.className = 'status-box show status-error';
-      statusBox.textContent = data.error || '送信に失敗しました。しばらくしてから再度お試しください。';
+      statusBox.textContent = postingFailureMessage(data);
     }
   } catch (error) {
     statusBox.className = 'status-box show status-error';

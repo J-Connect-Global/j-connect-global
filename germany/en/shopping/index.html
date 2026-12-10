@@ -323,6 +323,7 @@
     const UI = window.JCONNECT_UI;
     const DIRECTORY_CAPABILITIES = window.JCONNECT_DIRECTORY_CAPABILITIES;
     const STATIC_DATA_URL = DATA_SOURCES.staticData?.shopping || "/assets/data/shopping/items.json";
+    const DIRECTORY_CONTACT_URL = "/germany/en/contact/";
     const DATA_TIMEOUT_MS = 5000;
 
     const languageSelect = document.getElementById("languageSelect");
@@ -770,7 +771,7 @@ function getLastReviewed(item) {
         <div class="status-actions">
           ${showRetry ? `<button class="btn btn-primary" type="button" data-retry-load>Try again</button>` : ""}
           ${showReset ? `<button class="btn btn-secondary" type="button" data-reset-filters>Reset filters</button>` : ""}
-          <a class="btn btn-secondary" href="/germany/ja/contact/">Request a listing or correction</a>
+          <a class="btn btn-secondary" href="${DIRECTORY_CONTACT_URL}">Request a listing or correction</a>
         </div>
         ${guidance.length ? `
           <div class="directory-guidance" aria-label="Search tips">

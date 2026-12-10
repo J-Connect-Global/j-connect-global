@@ -74,7 +74,15 @@
       return publicUrl.href;
     }
 
-    return document.querySelector('link[rel="canonical"]')?.href || publicUrl.href;
+    const url = document.querySelector('link[rel="canonical"]')?.href || publicUrl.href;
+    if (!english || !current.hash || !isEditorialArticle(url)) return url;
+
+    try {
+      const target = document.getElementById(decodeURIComponent(current.hash.slice(1)));
+      return target?.closest("main .article-body") ? url + current.hash : url;
+    } catch {
+      return url;
+    }
   }
 
   function cleanTitle(value) {
@@ -149,12 +157,21 @@
     };
   }
 
+  function isEditorialArticle(url) {
+    return /^https:\/\/j-connect-global\.com\/germany\/(?:ja|en)\/(?:living|events|learn-german)\/[^?#]+\/$/.test(url)
+      && document.querySelector('meta[property="og:type"]')?.content === "article";
+  }
+
   function whatsappShareText(data) {
-    // Use a fresh, canonical article link without changing other share targets.
-    return /^https:\/\/j-connect-global\.com\/germany\/(?:ja|en)\/(?:living|events|learn-german)\/[^?#]+\/$/.test(data.url)
-      && document.querySelector('meta[property="og:type"]')?.content === "article"
-      && data.url === document.querySelector('link[rel="canonical"]')?.href
-      ? encodeURIComponent(data.url + "?share=og1") : data.encodedText;
+    const canonical = document.querySelector('link[rel="canonical"]')?.href;
+    if (!isEditorialArticle(canonical) || (data.url !== canonical && !data.url.startsWith(canonical + "#"))) {
+      return data.encodedText;
+    }
+
+    // Keep the article preview query before any section link.
+    const url = new URL(data.url);
+    url.searchParams.set("share", "og1");
+    return encodeURIComponent(url.href);
   }
 
   function serviceHref(service, data) {

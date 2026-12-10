@@ -218,7 +218,10 @@ ${kind === "community" ? '<script src="/assets/js/data-sources.js"></script><scr
 function facts(items) {
   const visible = items.filter(([, value]) => text(value));
   if (!visible.length) return "";
-  return `<ul class="public-detail-facts">${visible.map(([label, value]) => `<li><strong>${escapeHtml(label)}:</strong> <span data-jconnect-original>${escapeHtml(value)}</span></li>`).join("")}</ul>`;
+  return `<ul class="public-detail-facts">${visible.map(([label, value, qualifiers = []]) => {
+    const qualifierMarkup = qualifiers.map((qualifier) => `<span>${escapeHtml(qualifier)}</span>`).join("");
+    return `<li><strong>${escapeHtml(label)}:</strong> <span data-jconnect-original>${escapeHtml(value)}</span>${qualifierMarkup}</li>`;
+  }).join("")}</ul>`;
 }
 
 function relatedCommunity(post, all) {
@@ -242,9 +245,10 @@ function communityPage(post, all, layout, now) {
   const replies = Array.isArray(post.public_replies) ? post.public_replies : [];
   const replySection = `<section class="public-detail-section cm-thread" data-community-replies="${escapeHtml(post.id)}" data-post-title="${escapeHtml(post.title)}" data-post-status="${canContact ? 'active' : 'closed'}"><h2>公開返信</h2><p>公開返信はすぐに掲載されます。メールアドレスは公開されません。</p><div data-reply-items>${replies.length ? replies.map((reply, index) => `<article class="cm-reply" id="reply-${escapeHtml(reply.id)}" data-reply-id="${escapeHtml(reply.id)}" data-reply-number="${Number(reply.number) || index + 1}" data-reply-to="${escapeHtml(reply.reply_to || '')}" data-reply-to-number="${Number(reply.reply_to_number) || 0}" data-deleted="${reply.deleted === true}" data-post-author="${reply.is_post_author === true}"><h3>#${Number(reply.number) || index + 1} <span data-reply-nickname data-jconnect-original>${escapeHtml(reply.nickname)}</span></h3><p class="cm-body" data-reply-body${reply.deleted ? '' : ' data-jconnect-original'}>${reply.deleted ? 'この返信は削除されました。' : escapeHtml(reply.body)}</p><time datetime="${escapeHtml(reply.published_at)}">${escapeHtml(displayDate(reply.published_at))}</time></article>`).join('') : '<p>公開返信はまだありません。</p>'}</div><noscript><p>ページ内の返信・送信にはJavaScriptを有効にしてください。</p></noscript></section>`;
   const imageAlt = text(post.image_alt) || text(post.title) || "投稿画像";
-  const gallery = images.length ? `<section class="public-detail-section" aria-label="投稿画像"><div class="public-detail-gallery">${images.map((image, index) => {
+  const gallery = images.length ? `<section class="public-detail-section" aria-label="投稿画像"><span id="public-detail-photo-action" hidden>投稿画像を拡大</span><div class="public-detail-gallery">${images.map((image, index) => {
     const alt = `${imageAlt}${images.length > 1 ? ` ${index + 1}` : ""}`;
-    return `<button class="public-detail-gallery-item" type="button" data-jconnect-original data-lightbox-open data-lightbox-index="${index}" aria-label="${escapeHtml(alt)}を拡大"><img src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" width="1200" height="900" loading="lazy" decoding="async"></button>`;
+    const imageId = `public-detail-photo-${index}`;
+    return `<button class="public-detail-gallery-item" type="button" data-lightbox-open data-lightbox-index="${index}" aria-labelledby="public-detail-photo-action ${imageId}"><img id="${imageId}" data-jconnect-original src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" width="1200" height="900" loading="lazy" decoding="async"></button>`;
   }).join("")}</div></section>
         <dialog class="public-detail-lightbox" data-public-lightbox aria-label="投稿画像の拡大表示">
           <button class="public-detail-lightbox-close" type="button" data-lightbox-close aria-label="拡大表示を閉じる">×</button>
@@ -276,27 +280,28 @@ function communityPage(post, all, layout, now) {
   });
 }
 
-function salaryLabel(job) {
-  const unitLabels = { HOUR: "時給", DAY: "日給", WEEK: "週給", MONTH: "月給", YEAR: "年収" };
+function salaryParts(job) {
+  const unitLabels = { HOUR: "（時給）", DAY: "（日給）", WEEK: "（週給）", MONTH: "（月給）", YEAR: "（年収）" };
   const period = unitLabels[text(job.salary_unit).toUpperCase()];
+  const unspecifiedPeriod = "（支給期間は各求人で確認）";
   const suppliedLabel = text(job.salary_label);
   if (suppliedLabel) {
     const hasPeriod = Boolean(period) || /(時給|日給|週給|月給|年収|hour|day|week|month|year|stunde|tag|woche|monat|jahr)/i.test(suppliedLabel);
     if (/\d/.test(suppliedLabel) && !hasPeriod && !/支給期間/.test(suppliedLabel)) {
-      return `${suppliedLabel}（支給期間は各求人で確認）`;
+      return [suppliedLabel, [unspecifiedPeriod]];
     }
-    return suppliedLabel;
+    return [suppliedLabel];
   }
   const minimum = Number(job.salary_min_eur);
   const maximum = Number(job.salary_max_eur);
-  if (!(minimum > 0) && !(maximum > 0)) return "";
+  if (!(minimum > 0) && !(maximum > 0)) return [""];
   const currency = /^[A-Z]{3}$/.test(text(job.salary_currency).toUpperCase()) ? text(job.salary_currency).toUpperCase() : "EUR";
-  const amount = minimum > 0 && maximum > 0
-    ? `${minimum.toLocaleString("en-US")}–${maximum.toLocaleString("en-US")} ${currency}`
-    : minimum > 0
-      ? `${minimum.toLocaleString("en-US")} ${currency} 以上`
-      : `${maximum.toLocaleString("en-US")} ${currency} 以下`;
-  return period ? `${period} ${amount}` : `給与額 ${amount}（支給期間は各求人で確認）`;
+  if (minimum > 0 && maximum > 0) {
+    const amount = `${minimum.toLocaleString("en-US")}–${maximum.toLocaleString("en-US")} ${currency}`;
+    return [amount, [period || unspecifiedPeriod]];
+  }
+  const amount = `${(minimum > 0 ? minimum : maximum).toLocaleString("en-US")} ${currency}`;
+  return [amount, [minimum > 0 ? " 以上" : " 以下", period || unspecifiedPeriod]];
 }
 
 const jobDatePriority = [
@@ -352,7 +357,7 @@ function jobPage(job, layout, now) {
         <h1 data-jconnect-original>${escapeHtml(text(job.position_title) || "求人タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>${escapeHtml(preferredDate?.label || "掲載日")} ${escapeHtml(preferredDate?.value || "日付未設定")}</li></ul>
         ${text(job.summary) ? `<p class="public-detail-lead" data-jconnect-original>${escapeHtml(job.summary)}</p>` : ""}
-        ${facts([["勤務地", job.location || job.city || job.region], ["雇用形態", job.employment_type], ["勤務形態", job.work_style], ["給与", salaryLabel(job)], ["言語", job.language], ["ビザ支援", job.visa_support]])}
+        ${facts([["勤務地", job.location || job.city || job.region], ["雇用形態", job.employment_type], ["勤務形態", job.work_style], ["給与", ...salaryParts(job)], ["言語", job.language], ["ビザ支援", job.visa_support]])}
         <section class="public-detail-section"><h2>仕事内容</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(job.description || job.job_details || job.summary || "仕事内容は未掲載です。")}</div></section>
         ${text(job.requirements) ? `<section class="public-detail-section"><h2>応募条件</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(job.requirements)}</div></section>` : ""}
         ${text(job.benefits) ? `<section class="public-detail-section"><h2>待遇・福利厚生</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(job.benefits)}</div></section>` : ""}

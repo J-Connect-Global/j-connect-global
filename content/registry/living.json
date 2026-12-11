@@ -10955,5 +10955,68 @@
     "image_alt": "連邦議会、州議会、自治体と住民のつながりを表現した立体模型",
     "image_caption": "AI生成の編集イメージ。連邦・州・自治体のつながりを立体模型で表現。実際の建物や人物の再現ではありません。",
     "image_credit": "J-Connect"
+  },
+  {
+    "id": "L594",
+    "slug": "germany-milk-types-guide",
+    "url": "/germany/ja/living/germany-milk-types-guide/",
+    "markdown_path": "/content/living/germany-milk-types-guide.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "disclaimer_type": "living",
+    "title": "ドイツの牛乳の選び方｜Vollmilch・Frischmilch・H-Milchの違いとスーパーでの買い方",
+    "category": "暮らし・買い物",
+    "summary": "ドイツのスーパーで迷いやすい牛乳の脂肪分、加熱方法、保存表示を分かりやすく比較。3.5%・1.5%の使い分け、日常の買い物と休暇前の備蓄、開封後の保存を紹介します。",
+    "status": "draft",
+    "published": false,
+    "published_at": "",
+    "updated_at": "2026-12-11",
+    "last_verified": "2026-12-11",
+    "next_review": "2027-06-11",
+    "canonical_url": "/germany/ja/living/germany-milk-types-guide/",
+    "tags": [
+      "牛乳",
+      "Milch",
+      "スーパー",
+      "買い物",
+      "H-Milch",
+      "Frischmilch"
+    ],
+    "related_articles": [
+      "germany-bread-guide",
+      "nrw-christmas-opening-hours-2026",
+      "germany-supermarket-frozen-food"
+    ],
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "J-Connect編集部（初回調査・独立レビュー未実施）",
+      "last_reviewed_at": "2026-12-11",
+      "next_review_due": "2027-06-11"
+    },
+    "official_sources": [
+      {
+        "title": "BZfE｜牛乳の選び方と保存",
+        "url": "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/milch/vom-einkauf-in-die-kueche"
+      },
+      {
+        "title": "BZfE｜牛乳の加熱方法とフレッシュ表示",
+        "url": "https://www.bzfe.de/presse/pressemeldungen-archiv/was-frische-auf-der-milchpackung-bedeutet"
+      },
+      {
+        "title": "BZfE｜乳業工場での加工と脂肪分の調整",
+        "url": "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/milch/vom-stall-in-den-handel"
+      },
+      {
+        "title": "Verbraucherzentrale｜牛乳の保存と傷みの見分け方",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/milch-alles-wichtige-zu-haltbarkeit-und-lagerung-58934"
+      }
+    ],
+    "image": "/assets/img/living/germany-milk-types-guide.webp",
+    "image_alt": "屋外のテーブルに置かれた牛乳入りのガラスのピッチャーとグラス",
+    "image_caption": "牛乳を入れたガラスのピッチャーとグラス（2017年撮影、参考写真）。",
+    "image_credit": "Wikimedia Commons / Couleur / CC0 1.0"
   }
 ]

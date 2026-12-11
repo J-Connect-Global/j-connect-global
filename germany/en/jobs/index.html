@@ -761,7 +761,7 @@ Data last updated: 16 November 2026
       <div id="cards" class="cards jc-result-grid" aria-live="polite">
         <!-- PUBLIC-SNAPSHOT:jobs-list:start -->
         <article class="card job-card jobs-card jc-result-card active" data-id="a" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="a" aria-label="Save post">☆</button>
+          <button class="save-button" type="button" data-save-id="a" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">会計アシスタント（Japanese Desk）</h3>
@@ -778,13 +778,13 @@ Data last updated: 16 November 2026
                 <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">41,000–48,000 EUR (check the listing for the pay period)</span></div>
               </div>
               <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">インターン</span></div>
-              <div class="jobs-card-date">更新 2026.07.12</div>
+              <div class="jobs-card-date">Updated 12.07.2026</div>
             </div>
             <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/a/" data-detail-page-link="a">View details</a></div>
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="b" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="b" aria-label="Save post">☆</button>
+          <button class="save-button" type="button" data-save-id="b" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">物流オペレーション担当</h3>
@@ -801,13 +801,13 @@ Data last updated: 16 November 2026
                 <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">48,000–60,000 EUR (check the listing for the pay period)</span></div>
               </div>
               <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
-              <div class="jobs-card-date">更新 2026.07.12</div>
+              <div class="jobs-card-date">Updated 12.07.2026</div>
             </div>
             <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/b/" data-detail-page-link="b">View details</a></div>
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="c" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="c" aria-label="Save post">☆</button>
+          <button class="save-button" type="button" data-save-id="c" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">サポートエンジニア</h3>
@@ -824,13 +824,13 @@ Data last updated: 16 November 2026
                 <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">48,000–60,000 EUR (check the listing for the pay period)</span></div>
               </div>
               <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
-              <div class="jobs-card-date">更新 2026.07.12</div>
+              <div class="jobs-card-date">Updated 12.07.2026</div>
             </div>
             <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/c/" data-detail-page-link="c">View details</a></div>
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="d" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="d" aria-label="Save post">☆</button>
+          <button class="save-button" type="button" data-save-id="d" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">営業担当（食品）</h3>
@@ -847,7 +847,7 @@ Data last updated: 16 November 2026
                 <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">50,000–65,000 EUR (check the listing for the pay period)</span></div>
               </div>
               <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
-              <div class="jobs-card-date">更新 2026.07.12</div>
+              <div class="jobs-card-date">Updated 12.07.2026</div>
             </div>
             <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/d/" data-detail-page-link="d">View details</a></div>
           </div>
@@ -1600,7 +1600,7 @@ Data last updated: 16 November 2026
         const tags = splitList(job.tags || job.skills).slice(0, 3);
         return `
           <article class="card job-card jobs-card jc-result-card ${String(job.id) === String(selectedId) ? 'active' : ''}" data-id="${escapeHtml(job.id)}">
-            <button class="save-button ${saved ? 'saved' : ''}" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="${saved ? "Remove from saved jobs" : "Save"}">${saved ? '★' : '☆'}</button>
+            <button class="save-button ${saved ? 'saved' : ''}" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="${saved ? "Remove from saved jobs" : "Save job"}">${saved ? '★' : '☆'}</button>
             <div class="job-card-body">
               <div class="job-main">
                 <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(position)}</h3>
@@ -1646,7 +1646,7 @@ Data last updated: 16 November 2026
           const isSaved = toggleJobSaved(button.dataset.saveId, { render: showSavedOnly });
           button.classList.toggle('saved', isSaved);
           button.textContent = isSaved ? '★' : '☆';
-          button.setAttribute('aria-label', isSaved ? "Remove from saved jobs" : "Save");
+          button.setAttribute('aria-label', isSaved ? "Remove from saved jobs" : "Save job");
           renderResultControls();
         });
       });

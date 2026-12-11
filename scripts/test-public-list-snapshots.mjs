@@ -4,7 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import jobsBrowserModule from "../assets/js/jobs-shared.js";
-import { originalPublicSnapshots } from "./build-english.mjs";
+import { localizePublicListingSummaries, originalPublicSnapshots } from "./build-english.mjs";
 import { localizePublicJobsPay } from "./english-jobs.mjs";
 import {
   publicSnapshotItems,
@@ -197,17 +197,29 @@ function assertEmptyEscapingAndPrivacy() {
     const empty = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false });
     assert.match(snapshot(empty.html.community, "community-list"), /現在公開中の投稿はありません/);
     assert.match(snapshot(empty.html.jobs, "jobs-list"), /現在公開中の求人はありません/);
+    assert.match(snapshot(localizePublicListingSummaries(empty.html.jobs), "jobs-summary"), /Showing 0 current listings\./);
+    assert.match(snapshot(localizePublicListingSummaries(empty.html.community), "community-summary"), /Showing 0 public posts\./);
+    assert.match(snapshot(localizePublicListingSummaries(empty.html.jobs), "jobs-updated"), /Data last updated: 29 July 2026/);
 
     const suppliedPay = "給与額 2,450 EUR（支給期間は各求人で確認）";
     const suppliedWithUnknownPeriod = "3,000 EUR — 求人原文";
     const payPeriodNote = " (check the listing for the pay period)";
-    const numericJob = job("numeric-pay", { salary_min_eur: 41000, salary_max_eur: 48000 });
+    const originalJobSummary = "更新 2026.07.22";
+    const numericJob = job("numeric-pay", { salary_min_eur: 41000, salary_max_eur: 48000, last_modified_at: "2026-07-21T22:30:00Z", summary: originalJobSummary });
     const suppliedJob = job("supplied-pay", { salary_label: suppliedPay });
-    const suppliedUnknownJob = job("supplied-pay-unknown-period", { salary_label: suppliedWithUnknownPeriod });
+    const suppliedUnknownJob = job("supplied-pay-unknown-period", { salary_label: suppliedWithUnknownPeriod, published_at: "", created_at: "2026-07-19T10:00:00Z" });
     fs.writeFileSync(jobsFile, `${JSON.stringify(payload([numericJob, suppliedJob, suppliedUnknownJob]), null, 2)}\n`, "utf8");
     const paySnapshots = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false }).html;
     const paySnapshot = snapshot(paySnapshots.jobs, "jobs-list");
     const localizedPay = localizePublicJobsPay(paySnapshot);
+    const localizedJobs = snapshot(originalPublicSnapshots(paySnapshots.jobs, paySnapshots.jobs,
+      (href) => href.replace("/germany/ja/", "/germany/en/")), "jobs-list");
+    assert.match(localizedJobs, /aria-label="Save job"/);
+    assert.match(localizedJobs, /<div class="jobs-card-date">Updated 22\.07\.2026<\/div>/);
+    assert.match(localizedJobs, /<div class="jobs-card-date">Posted 20\.07\.2026<\/div>/);
+    assert.match(localizedJobs, /<div class="jobs-card-date">Created 19\.07\.2026<\/div>/);
+    assert.ok(localizedJobs.includes(`<p class="job-summary jobs-card-summary">${originalJobSummary}</p>`));
+    assert.match(snapshot(localizePublicListingSummaries(paySnapshots.jobs), "jobs-summary"), /Showing 3 current listings\./);
     const { getSalaryLabel } = jobsBrowserModule.JCONNECT_JOBS_SHARED;
     assert.match(localizedPay, /<span class="jobs-card-meta-value">41,000–48,000 EUR \(check the listing for the pay period\)<\/span>/);
     assert.ok(localizedPay.includes(`<span class="jobs-card-meta-value">${suppliedPay}</span>`));
@@ -236,6 +248,7 @@ function assertEmptyEscapingAndPrivacy() {
     });
     fs.writeFileSync(communityFile, `${JSON.stringify(payload([unsafeMarkupPost]), null, 2)}\n`, "utf8");
     const escaped = renderPublicListSnapshots({ root: tempRoot, now: fixedNow, write: false });
+    assert.match(snapshot(localizePublicListingSummaries(escaped.html.community), "community-summary"), /Showing 1 public post\./);
     const escapedList = snapshot(escaped.html.community, "community-list");
     assert.ok(!escapedList.includes("<script>alert(1)</script>"));
     assert.ok(escapedList.includes("&lt;script&gt;alert(1)&lt;/script&gt;"));

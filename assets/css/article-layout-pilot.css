@@ -6,6 +6,8 @@
   padding-bottom: 28px;
 }
 
+.reader-pilot.article-main--compact .reader-crumb { margin-bottom: 6px; }
+
 .reader-pilot .reader-intro {
   color: var(--article-ink);
   overflow-wrap: anywhere;
@@ -148,6 +150,10 @@ body .reader-pilot .reader-intro p {
 @media (width <= 960px) {
   .reader-pilot .reader-side-column,
   .reader-pilot .reader-footer-card:nth-child(n + 7) { display: none; }
+}
+
+@media (760px <= width <= 960px) {
+  .article-main.reader-pilot { width: calc(100% - 24px); }
 }
 
 @media (width > 960px) {

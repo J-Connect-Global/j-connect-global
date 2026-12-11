@@ -23,13 +23,16 @@
   function button(text, className = 'jcr-secondary') { return node('button', { type: 'button', class: className }, text); }
   function read(key, fallback) { try { return key === SAVED_KEY || key === TASKS_KEY ? store.readItems(key) : JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
   function write(key, value) { try { if (key === SAVED_KEY || key === TASKS_KEY) store.writeItems(key, value); else localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } }
-  function localArticlePath(value) {
+  function validatedArticlePath(value) {
     try {
       const url = new URL(value, location.origin);
       if (url.origin !== location.origin && url.origin !== 'https://j-connect-global.com') return '';
       if (!/^\/germany\/(?:ja|en)\/(living|events|learn-german)\/.+\/$/.test(url.pathname)) return '';
-      return url.pathname.replace(/^(\/germany\/)en\//, '$1ja/');
+      return url.pathname;
     } catch { return ''; }
+  }
+  function localArticlePath(value) {
+    return validatedArticlePath(value).replace(/^(\/germany\/)en\//, '$1ja/');
   }
   function savedPaths(paths = read(SAVED_KEY, [])) {
     return Array.isArray(paths) ? [...new Set(paths.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean))] : [];
@@ -334,8 +337,16 @@
     return matching.size === 1 ? [...matching.values()][0] : null;
   }
 
-  function renderAnswer(target, answer, title) {
+  function renderAnswer(target, answer, title, source) {
     target.replaceChildren(node('h3', {}, title), node('div', { class: 'jcr-answer-text' }, answer));
+    if (source) {
+      const sources = node('div', { class: 'jcr-explanation-sources' });
+      sources.append(
+        node('h3', {}, '出典'),
+        node('a', { href: source.url, class: 'jcr-result-title' }, source.title)
+      );
+      target.append(sources);
+    }
     target.append(node('p', { class: 'jcr-muted' }, 'AIによる参考情報です。制度や手続きは公式情報もご確認ください。'));
   }
   function updateBookmark(control) {
@@ -650,7 +661,12 @@
         answer.replaceChildren(node('p', { class: 'jcr-status' }, '解説を作成しています…'));
         try {
           const result = await askAI(isEnglish ? `Briefly explain “${selection.text}” in English in the context of this article. For German terms, include the meaning and when they are used.` : `選択された表現「${selection.text}」を、この記事での文脈に沿って日本語で分かりやすく短く解説してください。ドイツ語の用語なら意味と使用場面も説明してください。`, [{ title: article.title, url: article.url, text: selection.context }]);
-          if (dialog.isConnected) { renderAnswer(answer, result.answer, '解説'); reposition(); }
+          if (dialog.isConnected) {
+            const cited = Array.isArray(result.sources) &&
+              result.sources.some(source => validatedArticlePath(source?.url) === article.url);
+            renderAnswer(answer, result.answer, '解説', cited ? article : null);
+            reposition();
+          }
         } catch (error) { if (dialog.isConnected) answer.replaceChildren(node('p', { class: 'jcr-status' }, error.message || '解説できませんでした。')); }
       });
       reposition();

@@ -582,7 +582,7 @@ test('English Home preserves original public cards and the mobile menu stays wit
 test.describe('English homepage Community dates in another time zone', () => {
   test.use({ timezoneId: 'Asia/Tokyo' });
 
-  test('keeps the Berlin posting date when the cards refresh', async ({ page }) => {
+  test('keeps the Berlin posting date and localizes the category when the cards refresh', async ({ page }) => {
     let postId;
     await page.route(url => url.searchParams.get('action') === 'getPosts', route => route.abort());
     await page.route('**/assets/data/community/posts.json', async route => {
@@ -591,6 +591,8 @@ test.describe('English homepage Community dates in another time zone', () => {
       const post = data.items[0];
       postId = post.id;
       post.published_at = '2026-07-07T21:30:00Z';
+      post.category1 = '質問';
+      post.title = '質問';
       await route.fulfill({ json: { ...data, items: [post] } });
     });
     await page.goto('/germany/en/');
@@ -598,6 +600,10 @@ test.describe('English homepage Community dates in another time zone', () => {
     const mini = page.locator('#homeCommunityMini a[data-post-id="' + postId + '"]');
     const card = page.locator('#homeCommunityCards a[data-post-id="' + postId + '"]');
     await expect(mini).not.toHaveAttribute('data-public-snapshot-item', 'community');
+    await expect(mini.locator('.portal3-community-meta > em')).toHaveText('Questions');
+    await expect(card.locator('.portal3-card-badges > em')).toHaveText('Questions');
+    await expect(mini.locator('strong')).toHaveText('質問');
+    await expect(card.locator('strong')).toHaveText('質問');
     await expect(mini.locator('.portal3-community-date')).toContainText('7 Jul');
     await expect(card).toContainText('7 Jul 2026');
   });

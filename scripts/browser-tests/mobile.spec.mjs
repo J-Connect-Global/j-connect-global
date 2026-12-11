@@ -49,7 +49,7 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
   await activateDarkMode(page);
   expect(await hero.evaluate(img => img.currentSrc)).toBe(heroUrl);
   const phone = page.viewportSize().width <= 700;
-  await expect(page.locator(".home-featured .home-card:visible")).toHaveCount(phone ? 2 : 3);
+  await expect(page.locator(".home-featured .home-card:visible")).toHaveCount(3);
   await expect(page.locator(".home-news-item:visible")).toHaveCount(phone ? 2 : 3);
   await expect(page.locator("#living .home-primary")).toHaveAccessibleName("生活・手続きの記事一覧へ");
   for (const section of ["#community", "#living", "#jobs", "#news-events", "#travel", "#learn-german"]) {
@@ -57,6 +57,35 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
     await expect(page.locator(section + " h2")).toBeVisible();
   }
   await assertRouteReady(page);
+});
+
+test("the Dresden feature and its photo credit are visible on mobile in both editions", async ({ page }) => {
+  for (const locale of ["ja", "en"]) {
+    await openRoute(page, `/germany/${locale}/`);
+    const feature = page.locator(".home-featured .home-card-credit-group").filter({
+      has: page.locator('a[href$="/dresden-striezelmarkt-2026-guide/"]')
+    });
+    const card = feature.locator(".home-card");
+    const image = card.locator("img");
+    const credit = feature.locator(".home-photo-credit");
+    const source = credit.getByRole("link", { name: /Wikimedia Commons/ });
+    await card.scrollIntoViewIfNeeded();
+    await expect(card).toBeVisible();
+    await expect.poll(() => image.evaluate(node =>
+      node.complete && node.naturalWidth > 0 && node.currentSrc.includes("dresden-christmas-markets-real")
+    )).toBe(true);
+    await expect(source).toBeHidden();
+    await credit.locator("summary").click();
+    await expect(source).toBeVisible();
+    await expect(credit.getByRole("link", { name: "CC BY-SA 3.0" })).toBeVisible();
+    await expect(credit.locator(".article-photo-credit")).toHaveCSS("display", "block");
+    const clearance = await feature.evaluate(node =>
+      node.querySelector(".article-photo-credit").getBoundingClientRect().top -
+      node.querySelector(".home-card").getBoundingClientRect().bottom
+    );
+    expect(clearance).toBeGreaterThanOrEqual(0);
+    await assertNoHorizontalOverflow(page);
+  }
 });
 
 test("article thumbnails omit AI badges while article image credits remain", async ({ page }) => {

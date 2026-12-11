@@ -7,21 +7,28 @@
   const related = reader.querySelector('.reader-side-column > .reader-related');
   const entries = [...toc.querySelectorAll('a[href^="#"]')].map(link => ({
     link,
+    chapter: link.closest('.reader-toc-chapters > li').querySelector(':scope > a'),
     heading: document.getElementById(decodeURIComponent(link.hash.slice(1)))
   })).filter(entry => entry.heading);
   if (!entries.length) return;
 
   let current;
+  let activeLink;
+  let headingsOnly = false;
   let observer;
   let rootMargin;
   const passed = new Set();
 
-  function select(entry) {
-    if (entry === current) return;
-    if (current) current.link.removeAttribute('aria-current');
+  function select(entry, reveal = false) {
     current = entry;
-    const link = current.link;
-    link.setAttribute('aria-current', 'location');
+    const link = headingsOnly ? entry.chapter : entry.link;
+    if (link !== activeLink) {
+      activeLink?.removeAttribute('aria-current');
+      activeLink = link;
+      link.setAttribute('aria-current', 'location');
+    } else if (!reveal) {
+      return;
+    }
 
     // Scroll inside the TOC without moving the article or shifting focus.
     if (!toc.clientHeight) return;
@@ -59,6 +66,36 @@
       select(entries.findLast(entry => passed.has(entry.heading)) ?? entries[0]);
     }, { rootMargin, threshold: 1 });
     for (const { heading } of entries) observer.observe(heading);
+  }
+
+  const subheadings = toc.querySelectorAll('.reader-toc-chapters > li > ul');
+  if (subheadings.length) {
+    const title = toc.previousElementSibling;
+    const titleRow = document.createElement('div');
+    titleRow.className = 'reader-toc-title-row';
+
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'reader-toc-view-toggle';
+    toggle.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 3h12M6 8h8M2 13h12"/><path class="reader-toc-icon-extension" d="M2 8h4"/></svg>';
+    const english = document.documentElement.lang === 'en';
+    const headingsLabel = english ? 'Show main headings only' : '大見出しのみ表示';
+    const allLabel = english ? 'Show all headings' : 'すべての見出しを表示';
+    toc.id = 'reader-desktop-toc';
+    toggle.setAttribute('aria-controls', toc.id);
+    toggle.setAttribute('aria-label', headingsLabel);
+    toggle.setAttribute('aria-pressed', 'false');
+    toggle.title = headingsLabel;
+    title.before(titleRow);
+    titleRow.append(title, toggle);
+
+    toggle.addEventListener('click', () => {
+      headingsOnly = !headingsOnly;
+      toggle.setAttribute('aria-pressed', String(headingsOnly));
+      toggle.title = headingsOnly ? allLabel : headingsLabel;
+      for (const list of subheadings) list.hidden = headingsOnly;
+      select(current, true);
+    });
   }
 
   select(entries[0]);

@@ -226,6 +226,7 @@ test('bread layout pilot switches between three layouts in both editions and the
     const pilot = page.locator('main.reader-pilot');
     const toc = pilot.locator('.article-sidebar-toc');
     const tocList = toc.locator('nav');
+    const tocToggle = toc.getByRole('button', { name: edition === 'ja' ? '大見出しのみ表示' : 'Show main headings only' });
     const side = pilot.locator('.reader-related-card:visible');
     const footer = pilot.locator('.reader-related-footer');
     const footerCards = footer.locator('.reader-footer-card:visible');
@@ -261,9 +262,11 @@ test('bread layout pilot switches between three layouts in both editions and the
         await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
         if (desktop) {
           await expect(toc).toBeVisible();
+          await expect(tocToggle).toBeVisible();
           await expect(pilot.locator('.article-mobile-toc')).toBeHidden();
         } else {
           await expect(toc).toBeHidden();
+          await expect(tocToggle).toBeHidden();
           await expect(pilot.locator('.article-mobile-toc')).toBeVisible();
         }
         await expect(side).toHaveCount(wide ? 5 : desktop ? 3 : 0);
@@ -340,6 +343,26 @@ test('bread layout pilot switches between three layouts in both editions and the
     expect(await lastHeading.evaluate(el => Math.abs(el.getBoundingClientRect().top
       - parseFloat(getComputedStyle(el).scrollMarginTop)))).toBeLessThan(14);
     await expect.poll(async () => (await tocMetrics()).scrollTop).toBeGreaterThan(0);
+
+    const nestedLinks = tocList.locator('.reader-toc-chapters ul a');
+    const chapterLinks = tocList.locator('.reader-toc-chapters > li > a');
+    await expect(tocToggle).toHaveAttribute('aria-pressed', 'false');
+    await expect(nestedLinks.last()).toBeVisible();
+    const beforeToggle = await page.evaluate(() => ({ y: scrollY, hash: location.hash }));
+    await tocToggle.click();
+    await expect(tocToggle).toHaveAttribute('aria-pressed', 'true');
+    await expect(nestedLinks.last()).toBeHidden();
+    await expect(tocList.getByRole('link')).toHaveCount(await chapterLinks.count());
+    await expect(chapterLinks.last()).toHaveAttribute('aria-current', 'location');
+    await expect(tocList.locator('[aria-current="location"]')).toHaveCount(1);
+    expect(await page.evaluate(() => ({ y: scrollY, hash: location.hash }))).toEqual(beforeToggle);
+    await tocToggle.press('Space');
+    await expect(tocToggle).toHaveAttribute('aria-pressed', 'false');
+    await expect(tocToggle).toBeFocused();
+    await expect(lastLink).toBeVisible();
+    await expect(lastLink).toHaveAttribute('aria-current', 'location');
+    expect(await page.evaluate(() => ({ y: scrollY, hash: location.hash }))).toEqual(beforeToggle);
+
     await footer.scrollIntoViewIfNeeded();
     expect(await toc.evaluate(el => el.getBoundingClientRect().bottom
       <= el.closest('.reader-layout').getBoundingClientRect().bottom + 1)).toBe(true);

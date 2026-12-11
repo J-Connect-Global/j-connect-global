@@ -9668,5 +9668,79 @@
       "last_reviewed_at": "2026-12-09",
       "next_review_due": "2026-12-16"
     }
+  },
+  {
+    "id": "C038",
+    "slug": "german-christmas-nutcracker-erzgebirge",
+    "title": "ドイツのくるみ割り人形とは？｜エルツ山地の木工文化・飾りの選び方・2027年までの特別展",
+    "summary": "クリスマスマーケットで見かける木製のくるみ割り人形。ザイフェンの木工文化、実用品と飾りの違い、買うときの確認点、エルツ山地の玩具博物館の特別展を紹介します。",
+    "content_type": "column",
+    "category": "季節・文化",
+    "city": "ザイフェン",
+    "area": "ザクセン州",
+    "location": "エルツ山地",
+    "event_date": "2026年12月〜2027年10月（特別展）",
+    "tags": [
+      "くるみ割り人形",
+      "クリスマス",
+      "エルツ山地",
+      "ザイフェン",
+      "ドイツ文化",
+      "木工"
+    ],
+    "status": "draft",
+    "published": false,
+    "published_at": "",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
+    "next_review": "2027-01-05",
+    "canonical_url": "/germany/ja/events/columns/german-christmas-nutcracker-erzgebirge/",
+    "official_url": "https://spielzeugmuseum-seiffen.de/weihnacht_im_museum.cfm",
+    "related_articles": [
+      "german-christmas-pyramid-erzgebirge",
+      "dresden-striezelmarkt-2026-guide",
+      "christmas-tree-origin-germany"
+    ],
+    "source_type": "manual",
+    "official_sources": [
+      {
+        "title": "エルツ山地玩具博物館：クリスマスの民芸品とくるみ割り人形（2026年12月10日確認）",
+        "url": "https://spielzeugmuseum-seiffen.de/weihnacht_im_museum.cfm"
+      },
+      {
+        "title": "エルツ山地玩具博物館：現在の特別展（2026年12月10日確認）",
+        "url": "https://spielzeugmuseum-seiffen.de/sonderausstellungen_spielzeugmuseum_seiffen.cfm"
+      },
+      {
+        "title": "ザイフェン自治体：特別展と年末年始の営業時間（2026年12月10日確認）",
+        "url": "https://seiffen.de/nachrichten/sonderausstellung-kraft-trifft-form-die-kulturgeschichte-des-nussoeffnens/"
+      },
+      {
+        "title": "エルツ山地玩具博物館：入館料金（2026年12月10日確認）",
+        "url": "https://spielzeugmuseum-seiffen.de/preise_spielzeugmuseum_seiffen.cfm"
+      },
+      {
+        "title": "ザイフェンの地域史：玩具と博物館（2026年12月10日確認）",
+        "url": "https://geschichte.seiffen.de/erleben/spielzeug/"
+      }
+    ],
+    "url": "/germany/ja/events/columns/german-christmas-nutcracker-erzgebirge/",
+    "markdown_path": "/content/events/columns/german-christmas-nutcracker-erzgebirge.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "disclaimer_type": "editorial_column",
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "J-Connect編集部（初回調査・独立レビュー未実施）",
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-01-05"
+    },
+    "image": "/assets/img/events/german-christmas-nutcracker-erzgebirge.webp",
+    "image_alt": "ザイフェンの木製アーチの中央に立つ赤い服のくるみ割り人形と煙出し人形",
+    "image_caption": "2006年11月30日、ザイフェンで撮影したエルツ山地の木工品。トリミング・縮小・WebP/JPEG変換。2026年の特別展の写真ではありません。",
+    "image_credit": "Wikimedia Commons / Norbert Kaiser / CC BY-SA 2.5"
   }
 ]

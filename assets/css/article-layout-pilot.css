@@ -1,4 +1,4 @@
-/* Opt-in illustrated article layout. The generator currently enables it for L041. */
+/* Shared article detail layout. */
 .article-main.reader-pilot {
   --reader-top: 120px;
   --reader-bottom-gap: 16px;
@@ -71,7 +71,8 @@ body .reader-pilot .reader-intro p {
 }
 
 .reader-pilot .reader-text .article-body > h3 { font-weight: 750; }
-.reader-pilot :is(h2[id], h3[id], .reader-related-footer) { scroll-margin-top: var(--reader-top); }
+.reader-pilot :is(h2[id], h3[id], h4[id], h5[id], h6[id], .reader-related-footer) { scroll-margin-top: var(--reader-top); }
+.reader-pilot .article-mobile-toc a { overflow-wrap: anywhere; }
 .reader-pilot .letter-tool-cta { margin: 8px 0 0; }
 .reader-pilot .official-source-section { margin: 0; padding-top: 14px; }
 
@@ -161,6 +162,8 @@ body .reader-pilot .reader-intro p {
     gap: clamp(24px, 2.2vw, 32px);
   }
 
+  .reader-pilot .reader-layout--no-toc.reader-layout--no-related { grid-template-columns: minmax(0, 1fr); }
+
   .reader-pilot .reader-layout .article-content-shell { gap: 11px; }
   .reader-pilot .article-mobile-toc { display: none; }
   .reader-pilot .article-header--standard .article-title {
@@ -173,7 +176,7 @@ body .reader-pilot .reader-intro p {
     margin: 0;
   }
 
-  .reader-pilot .article-hero-frame {
+  .reader-pilot--bread .article-hero-frame {
     --hero-r: 16 / 9;
     --hero-h: 100%;
     --hero-fit: contain;
@@ -340,7 +343,8 @@ body .reader-pilot .reader-intro p {
 
 @media (960px < width < 1500px) {
   .reader-pilot .reader-related-card:nth-of-type(n + 4),
-  .reader-pilot .reader-footer-card:is(:nth-child(-n + 3), :nth-child(n + 10)) { display: none; }
+  .reader-pilot .reader-related-grid:has(> :nth-child(4)) > .reader-footer-card:nth-child(-n + 3),
+  .reader-pilot .reader-footer-card:nth-child(n + 10) { display: none; }
 
   .reader-pilot[data-reader-sticky] .reader-side-column {
     position: sticky;
@@ -367,6 +371,19 @@ body .reader-pilot .reader-intro p {
     top: var(--reader-top);
   }
 
-  .reader-pilot .reader-related { grid-column: 3; grid-row: 1; }
-  .reader-pilot .reader-footer-card:nth-child(-n + 5) { display: none; }
+  .reader-pilot .reader-layout--no-toc { grid-template-columns: minmax(0, 1fr) minmax(280px, 310px); }
+  .reader-pilot .reader-layout--no-toc .article-content-shell { grid-column: 1; }
+  .reader-pilot .reader-layout--no-toc .reader-related { grid-column: 2; }
+  .reader-pilot .reader-layout--no-related { grid-template-columns: minmax(220px, 245px) minmax(0, 1fr); }
+
+  .reader-pilot .reader-related {
+    grid-column: 3;
+    grid-row: 1;
+    position: sticky;
+    top: var(--reader-top);
+    max-height: calc(100dvh - var(--reader-top) - var(--reader-bottom-gap));
+    overflow: auto;
+  }
+
+  .reader-pilot .reader-related-grid:has(> :nth-child(6)) > .reader-footer-card:nth-child(-n + 5) { display: none; }
 }

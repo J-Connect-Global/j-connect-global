@@ -1,16 +1,15 @@
 (() => {
   const reader = document.querySelector('.reader-pilot');
   const toc = reader?.querySelector('.article-sidebar-toc-list');
-  if (!toc) return;
+  if (!reader) return;
 
   const header = document.querySelector('.site-header');
   const related = reader.querySelector('.reader-side-column > .reader-related');
-  const entries = [...toc.querySelectorAll('a[href^="#"]')].map(link => ({
+  const entries = [...(toc?.querySelectorAll('a[href^="#"]') ?? [])].map(link => ({
     link,
     chapter: link.closest('.reader-toc-chapters > li').querySelector(':scope > a'),
     heading: document.getElementById(decodeURIComponent(link.hash.slice(1)))
   })).filter(entry => entry.heading);
-  if (!entries.length) return;
 
   let current;
   let activeLink;
@@ -47,7 +46,7 @@
     reader.toggleAttribute('data-reader-sticky', available >= 145);
     reader.style.setProperty('--reader-toc-height', Math.max(145, available) + 'px');
 
-    if (!('IntersectionObserver' in window)) return;
+    if (!entries.length || !('IntersectionObserver' in window)) return;
     const readingLine = top + 12;
     // Observe everything below the reading line so fast jumps also report
     // headings that move directly from below the viewport to above the line.
@@ -68,8 +67,8 @@
     for (const { heading } of entries) observer.observe(heading);
   }
 
-  const subheadings = toc.querySelectorAll('.reader-toc-chapters > li > ul');
-  if (subheadings.length) {
+  const subheadings = toc?.querySelectorAll('.reader-toc-chapters > li > ul');
+  if (subheadings?.length) {
     const title = toc.previousElementSibling;
     const titleRow = document.createElement('div');
     titleRow.className = 'reader-toc-title-row';
@@ -98,7 +97,7 @@
     });
   }
 
-  select(entries[0]);
+  if (entries.length) select(entries[0]);
   measure();
   window.addEventListener('resize', measure);
   if ('ResizeObserver' in window) {

@@ -27,7 +27,6 @@ const renderedVariantSets = {};
 const SITE_NAME = SERVICE_NAME;
 const PAGE_REGISTRY_PATH = 'content/registry/pages.json';
 const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
-const ARTICLE_LAYOUT_PILOTS = new Set(['L041']);
 const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
   'christmas-markets-duesseldorf',
@@ -462,15 +461,12 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const canonicalHref = absoluteUrl(item.canonical_url);
   const ogMeta = renderOpenGraphMeta(type, item, title, canonicalHref);
   const structuredData = renderStructuredData(type, item, title, canonicalHref);
-  const toc = extractArticleToc(item.markdown, item.title);
   const articleBodyHtml = renderArticleBodyHtml(type, item, bodyHtml);
   const extraScripts = renderArticleExtraScripts(type, item);
   const christmasFilm = isChristmasFilmArticle(item);
   const interactiveLearn = /data-learn-(?:de|dialogue|mail)/.test(bodyHtml);
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
-  const illustrated = item.editorial_layout === 'illustrated-guide';
-  const layoutPilot = illustrated && ARTICLE_LAYOUT_PILOTS.has(item.id);
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
   const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
@@ -496,127 +492,159 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}${illustrated ? '\n  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">' : ''}${layoutPilot ? '\n  <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-toc-view">' : ''}${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
+  <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
 <body>
 ${renderHeader(type, item.url)}
-${illustrated ? renderIllustratedGuide(type, item, allItems, articleBodyHtml, primaryHeroMedia, toc, layoutPilot) : `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard${compactHeader ? ' article-main--compact' : ''}">
-    <div class="article-layout">
-      <article class="article-content-shell">
-${indent(renderStandardArticleHeader(type, item, { compactHeader }), 8)}
-
-${indent(primaryHeroMedia, 8)}
-${compactHeader ? '' : (() => { const opening = renderArticleOpeningContext(type, item, articleBodyHtml); return opening ? `${indent(opening, 8)}\n` : ''; })()}
-${indent(renderArticleToc(toc), 8)}
-${learnToolLinks ? `${indent(renderLearnToolLinks('start'), 8)}\n` : ''}${(() => { const cta = renderLetterToolCta(type, item); return cta ? `${indent(cta, 8)}\n` : ''; })()}        <div class="article-body">
-${item.slug === 'christmas-market-phrases' ? articleBodyHtml.replace(/\n[ \t]+(?=<)/g, '\n') : indent(articleBodyHtml, 10)}
-${learnToolLinks ? `${indent(renderLearnToolLinks('end'), 10)}\n` : ''}${indent(renderArticleBackLink(item, config), 10)}
-${indent(renderExperienceInvite(type, item), 10)}
-${indent(renderDisclaimer(item), 10)}
-        </div>
-      </article>
-${indent(renderArticleSidebar(type, item, toc), 6)}
-    </div>
-${indent(renderRelatedSection(item, allItems), 4)}
-  </main>`}
+${renderReaderLayout(type, item, allItems, articleBodyHtml, primaryHeroMedia, compactHeader)}
 
 ${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js?v=20261208-standard-header"></script>
-  <script src="/assets/js/main.js${layoutPilot ? '?v=20261210-reader-toc' : ''}"></script>${layoutPilot ? '\n  <script src="/assets/js/article-layout-pilot.js?v=20261211-toc-view" defer></script>' : ''}
+  <script src="/assets/js/main.js?v=20261210-reader-toc"></script>
+  <script src="/assets/js/article-layout-pilot.js?v=20261211-reader-layout" defer></script>
   <script src="/assets/js/social-share.js${compactHeader ? '?v=20261206-compact' : ''}"></script>${interactiveLearn ? `\n  <script src="/assets/audio/de/catalog.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n  <script src="/assets/js/learn-german-article.js?v=${photoRoleplay ? '20261203-practice-variants' : '20261203-roleplay'}" defer></script>` : ''}
 </body>
 </html>
 `;
 }
 
-function renderIllustratedGuide(type, item, allItems, bodyHtml, hero, toc, layoutPilot) {
+function renderReaderLayout(type, item, allItems, bodyHtml, hero, compactHeader) {
   const config = articleHubConfig(type, item);
-  const related = getExplicitRelatedItems(item, allItems).filter((entry) => entry.published);
-  const sidebar = layoutPilot
-    ? related.slice(0, 5).map((entry) => renderPilotRelatedCard(entry)).join('\n')
-    : related.map((entry) => `<a class="reader-related-card" href="${escapeAttribute(entry.url)}">
-    ${renderCardMedia(entry, entry.type)}
-    <div><h3>${escapeHtml(entry.title)}</h3><time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div>
-  </a>`).join('\n');
-  const tocLinks = toc.map((entry) => `<a href="#${escapeAttribute(entry.id)}">${escapeHtml(entry.text)}</a>`).join('\n');
-  const desktopContents = tocLinks ? `<section class="article-sidebar-card article-sidebar-toc">
-  <h2>目次</h2>
-  <nav class="article-sidebar-toc-list" aria-label="記事内目次">
-${indent(layoutPilot ? renderPilotToc(bodyHtml, toc) : tocLinks, 4)}
-  </nav>
-</section>` : '';
-  const opening = bodyHtml.match(/^<p>[\s\S]*?<\/p>/);
-  const introduction = opening ? opening[0] : `<p>${escapeHtml(item.summary)}</p>`;
-  const pilotPoints = layoutPilot ? '<section class="reader-pilot-points" aria-labelledby="reader-pilot-points-title"><p id="reader-pilot-points-title"><strong>この記事のポイント</strong></p><ul><li>12種類のパンを写真・味・食感から見分ける</li><li>小麦・ライ麦・全粒粉などの表示を読み解く</li><li>食べ合わせ・パン屋での選び方・保存方法を知る</li></ul></section>' : '';
-  const pilotMore = layoutPilot && related.length > 5
-    ? '<a class="reader-pilot-more" href="#reader-related-articles">関連記事をもっと見る <span aria-hidden="true">›</span></a>'
-    : '';
-  return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide${layoutPilot ? ' reader-pilot' : ''}">
-    <nav class="reader-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="${escapeAttribute(config.hubUrl)}">${escapeHtml(config.label)}</a><span aria-hidden="true">›</span>${escapeHtml(item.category)}</nav>
-    <div class="reader-layout">
+  const illustrated = item.editorial_layout === 'illustrated-guide';
+  const bread = item.id === 'L041';
+  const toc = extractReaderContents(bodyHtml, item);
+  const related = getReaderRelatedItems(item, allItems);
+  const relatedSections = renderArticleReferences(item, allItems);
+  const opening = illustrated ? bodyHtml.match(/^<p>[\s\S]*?<\/p>/)?.[0] : '';
+  const introduction = illustrated ? `<div class="reader-intro">${opening || `<p>${escapeHtml(item.summary)}</p>`}</div>`
+    : compactHeader ? '' : renderArticleOpeningContext(type, item, bodyHtml);
+  const breadPoints = bread ? '<section class="reader-pilot-points" aria-labelledby="reader-pilot-points-title"><p id="reader-pilot-points-title"><strong>この記事のポイント</strong></p><ul><li>12種類のパンを写真・味・食感から見分ける</li><li>小麦・ライ麦・全粒粉などの表示を読み解く</li><li>食べ合わせ・パン屋での選び方・保存方法を知る</li></ul></section>' : '';
+  const letterCta = renderLetterToolCta(type, item);
+  const prose = opening ? bodyHtml.slice(opening.length) : bodyHtml;
+  const learnStart = type === 'learn-german' ? renderLearnToolLinks('start') : '';
+  const learnEnd = type === 'learn-german' ? renderLearnToolLinks('end') : '';
+  const beforeBody = [renderArticleToc(toc), illustrated ? '' : letterCta].filter(Boolean).join('\n');
+  const afterBody = [learnEnd, renderArticleBackLink(item, config), renderExperienceInvite(type, item), renderDisclaimer(item)].filter(Boolean).join('\n');
+  const renderedProse = item.slug === 'christmas-market-phrases' ? prose.replace(/\n[ \t]+(?=<)/g, '\n') : illustrated ? prose : indent(prose, 10);
+  const desktopContents = toc.length ? `<aside class="article-sidebar" aria-label="記事補助情報">
+          <section class="article-sidebar-card article-sidebar-toc">
+            <h2>目次</h2>
+            <nav class="article-sidebar-toc-list" aria-label="記事内目次">
+${indent(renderReaderToc(toc), 14)}
+            </nav>
+          </section>
+        </aside>` : '';
+  const desktopRelated = related.length ? `<aside class="reader-related" aria-label="関連記事">
+          <h2>${bread ? '関連記事' : 'あわせて読みたい'}</h2>
+${indent(related.slice(0, 5).map((entry) => renderReaderRelatedCard(entry)).join('\n'), 10)}
+${related.length > 5 ? '<a class="reader-pilot-more" href="#reader-related-articles">関連記事をもっと見る <span aria-hidden="true">›</span></a>\n' : ''}        </aside>` : '';
+  const radioFacts = item.slug === 'rundfunkbeitrag-guide' ? `<section class="related-section">
+      <h3>記事情報</h3>
+      <dl class="article-sidebar-facts">
+        <div><dt>金額</dt><dd>月18.36ユーロ</dd></div>
+        <div><dt>単位</dt><dd>原則、住居単位</dd></div>
+        <div><dt>注意</dt><dd>WGは重複支払いに注意</dd></div>
+      </dl>
+    </section>` : '';
+
+  const beforeText = [hero, introduction, breadPoints, learnStart].filter(Boolean).join('\n');
+  const articleAppendix = illustrated ? [letterCta, relatedSections].filter(Boolean).join('\n') : '';
+  const sideColumn = [desktopContents, desktopRelated].filter(Boolean).join('\n');
+  const mainAppendix = [illustrated ? '' : relatedSections, radioFacts, related.length ? renderReaderRelatedFooter(related) : ''].filter(Boolean).join('\n');
+  return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide reader-pilot${bread ? ' reader-pilot--bread' : ''}${compactHeader ? ' article-main--compact' : ''}">
+    <nav class="reader-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="${escapeAttribute(config.hubUrl)}">${escapeHtml(config.label)}</a>${item.category && item.category !== config.label ? `<span aria-hidden="true">›</span>${escapeHtml(item.category)}` : ''}</nav>
+    <div class="reader-layout${illustrated ? '' : ' article-layout'}${!desktopContents ? ' reader-layout--no-toc' : ''}${!desktopRelated ? ' reader-layout--no-related' : ''}">
       <article class="article-content-shell">
-${indent(renderStandardArticleHeader(type, item), 8)}
-        ${hero}
-        <div class="reader-intro">${introduction}</div>${pilotPoints ? `\n        ${pilotPoints}` : ''}${type === 'learn-german' ? `\n        ${renderLearnToolLinks('start')}` : ''}
+${indent(renderStandardArticleHeader(type, item, { compactHeader }), 8)}
+        ${beforeText}
         <div class="reader-text">
-${indent(renderArticleToc(toc), 10)}
-          <div class="article-body">${opening ? bodyHtml.slice(opening[0].length) : bodyHtml}
-            ${type === 'learn-german' ? `${renderLearnToolLinks('end')}\n            ` : ''}${renderArticleBackLink(item, config)}
-            ${[renderExperienceInvite(type, item), renderDisclaimer(item)].filter(Boolean).join('\n')}
-          </div>
+${beforeBody ? `${indent(beforeBody, 10)}\n` : ''}          <div class="article-body">
+${renderedProse}
+${afterBody ? `${indent(afterBody, 12)}\n` : ''}          </div>
         </div>
-        ${renderLetterToolCta(type, item)}
-        ${renderRelatedSection(item, allItems, { includeArticleLinks: false })}
-      </article>
-      ${desktopContents || sidebar ? `<div class="reader-side-column">
-        ${desktopContents ? `<aside class="article-sidebar" aria-label="記事補助情報">
-${indent(desktopContents, 10)}
-        </aside>` : ''}
-        ${sidebar ? `<aside class="reader-related" aria-label="関連記事"><h2>関連記事</h2>${sidebar}${pilotMore}</aside>` : ''}
-      </div>` : ''}
-    </div>${layoutPilot && related.length ? `
-    ${renderPilotRelatedFooter(related)}` : ''}
-  </main>`;
+${articleAppendix ? `${indent(articleAppendix, 8)}\n` : ''}      </article>
+${sideColumn ? `      <div class="reader-side-column">
+        ${sideColumn}
+      </div>\n` : ''}    </div>
+${mainAppendix ? `${indent(mainAppendix, 4)}\n` : ''}  </main>`;
 }
 
-function renderPilotToc(bodyHtml, toc) {
-  const chapters = new Map(toc.map((entry) => [entry.id, { ...entry, children: [] }]));
-  let chapter;
+function extractReaderContents(bodyHtml, item) {
+  const existing = new Map(extractArticleToc(item.markdown, item.title).map((entry) => [entry.id, entry.text]));
+  const headings = [];
   function headingText(node) {
-    if (node.attrs?.some((attribute) => attribute.name === 'aria-hidden' && attribute.value === 'true')) return '';
+    if (node.attrs?.some(({ name, value }) =>
+      (name === 'aria-hidden' && value === 'true') ||
+      (name === 'class' && value.split(' ').includes('article-heading-map')))) return '';
     return node.value ?? (node.childNodes || []).map(headingText).join('');
   }
   function visit(node) {
-    if (node.tagName === 'h2' || node.tagName === 'h3') {
-      const id = node.attrs.find((attribute) => attribute.name === 'id')?.value;
-      if (node.tagName === 'h2') chapter = chapters.get(id);
-      else if (chapter && id) chapter.children.push({ id, text: headingText(node).trim() });
+    if (/^h[2-6]$/.test(node.tagName || '')) {
+      const id = node.attrs.find(({ name }) => name === 'id')?.value;
+      const text = existing.get(id) || headingText(node).trim();
+      if (id && text && text !== '関連記事') headings.push({ id, text, level: Number(node.tagName[1]), children: [] });
     }
     for (const child of node.childNodes || []) visit(child);
   }
   visit(parseFragment(bodyHtml));
 
-  const link = ({ id, text }) => `<a href="#${escapeAttribute(id)}">${escapeHtml(text)}</a>`;
-  return `<ul class="reader-toc-chapters">${[...chapters.values()].map((entry) =>
-    `<li>${link(entry)}${entry.children.length ? `<ul>${entry.children.map((child) => `<li>${link(child)}</li>`).join('')}</ul>` : ''}</li>`
+  const chapters = [];
+  for (const heading of headings) {
+    const chapter = chapters.at(-1);
+    if (!chapter || heading.level <= chapter.level) chapters.push(heading);
+    else chapter.children.push(heading);
+  }
+  return chapters;
+}
+
+function renderReaderHeadingLink({ id, text }) {
+  return `<a href="#${escapeAttribute(id)}" data-reader-heading>${escapeHtml(text)}</a>`;
+}
+
+function renderReaderToc(chapters) {
+  return `<ul class="reader-toc-chapters">${chapters.map((entry) =>
+    `<li>${renderReaderHeadingLink(entry)}${entry.children.length ? `<ul>${entry.children.map((child) =>
+      `<li>${renderReaderHeadingLink(child)}</li>`).join('')}</ul>` : ''}</li>`
   ).join('')}</ul>`;
 }
 
-function renderPilotRelatedCard(entry, footer = false) {
-  const label = footer ? `<span>${escapeHtml(entry.category)}</span>` : '';
-  return `<a class="${footer ? 'reader-footer-card' : 'reader-related-card'}" href="${escapeAttribute(entry.url)}">
+function getReaderRelatedItems(item, allItems) {
+  const explicit = getExplicitRelatedItems(item, allItems).filter((entry) => entry.published);
+  if (item.id === 'L041') return explicit;
+
+  const sameSection = allItems.filter((entry) => entry.published && entry.url !== item.url &&
+    entry.type === item.type && entry.category === item.category &&
+    entry.related_auto_visible !== false && entry.hub_visible).sort((a, b) => compareDateDesc(a.published_at, b.published_at));
+  const lessons = item.type === 'learn-german' ? getRelatedLearnGermanItems(item, allItems) : [];
+  const selected = uniqueItems([...explicit, ...lessons, ...sameSection]).filter((entry) => entry.published);
+  if (selected.length) return selected.slice(0, 11);
+
+  // A category with a single published article can still recommend its closest topic.
+  const tags = new Set(item.tags);
+  return allItems.filter((entry) => entry.published && entry.type === item.type && entry.url !== item.url &&
+    entry.related_auto_visible !== false && entry.hub_visible)
+    .map((entry) => ({ entry, overlap: entry.tags.filter((tag) => tags.has(tag)).length }))
+    .sort((a, b) => b.overlap - a.overlap || compareDateDesc(a.entry.published_at, b.entry.published_at))
+    .slice(0, 6).map(({ entry }) => entry);
+}
+
+function renderReaderRelatedCard(entry, footer = false) {
+  const label = footer ? `<span data-reader-card-label>${escapeHtml(entry.category)}</span>` : '';
+  return `<a class="${footer ? 'reader-footer-card' : 'reader-related-card'}" href="${escapeAttribute(entry.url)}" data-reader-card>
     ${renderCardMedia(entry, entry.type, { decorative: true })}
-    <div><h3>${escapeHtml(entry.title)}</h3><div class="reader-related-meta">${label}<time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div></div>
+    <div><h3 data-reader-card-title>${escapeHtml(entry.title)}</h3><div class="reader-related-meta">${label}<time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div></div>
   </a>`;
 }
 
-function renderPilotRelatedFooter(related) {
+function renderReaderRelatedFooter(related) {
   return `<section class="reader-related-footer" id="reader-related-articles" aria-labelledby="reader-related-title">
       <h2 id="reader-related-title">おすすめの関連記事</h2>
       <div class="reader-related-grid">
-${indent(related.slice(0, 11).map((entry) => renderPilotRelatedCard(entry, true)).join('\n'), 8)}
+${indent(related.slice(0, 11).map((entry) => renderReaderRelatedCard(entry, true)).join('\n'), 8)}
       </div>
     </section>`;
 }
@@ -1972,9 +2000,7 @@ function extractArticleToc(markdown, title) {
 function renderArticleToc(toc = []) {
   if (!toc.length) return '';
 
-  const links = toc
-    .map((entry) => `<a href="#${escapeAttribute(entry.id)}">${escapeHtml(entry.text)}</a>`)
-    .join('\n');
+  const links = toc.map(renderReaderHeadingLink).join('\n');
 
   return `<details class="article-mobile-toc">
   <summary>目次（${toc.length}項目）</summary>
@@ -1984,55 +2010,7 @@ ${indent(links, 4)}
 </details>`;
 }
 
-function renderArticleSidebar(type, item, toc = []) {
-  const sections = [];
-
-  if (toc.length) {
-    const links = toc
-      .map((entry) => `<a href="#${escapeAttribute(entry.id)}">${escapeHtml(entry.text)}</a>`)
-      .join('\n');
-    sections.push(`<section class="article-sidebar-card article-sidebar-toc">
-  <h2>目次</h2>
-  <nav class="article-sidebar-toc-list" aria-label="記事内目次">
-${indent(links, 4)}
-  </nav>
-</section>`);
-  }
-
-  sections.push(`<section class="article-sidebar-card">
-  <h2>記事情報</h2>
-${indent(renderArticleSidebarFacts(type, item), 2)}
-</section>`);
-
-  return `<aside class="article-sidebar" aria-label="記事補助情報">
-${indent(sections.join('\n'), 2)}
-</aside>`;
-}
-
-function renderArticleSidebarFacts(type, item) {
-  const config = contentTypes[type];
-  const facts = [];
-
-  if (type === 'living' && item.slug === 'rundfunkbeitrag-guide') {
-    facts.push(['金額', '月18.36ユーロ']);
-    facts.push(['単位', '原則、住居単位']);
-    facts.push(['注意', 'WGは重複支払いに注意']);
-  }
-
-  facts.push(['カテゴリ', item.category || config.label]);
-
-  return `<dl class="article-sidebar-facts">
-${indent(facts.map(([label, value]) => `<div>
-  <dt>${escapeHtml(label)}</dt>
-  <dd>${escapeHtml(value)}</dd>
-</div>`).join('\n'), 2)}
-</dl>`;
-}
-function renderRelatedSection(item, allItems, { includeArticleLinks = true } = {}) {
-  const related = item.type === 'learn-german'
-    ? getRelatedLearnGermanItems(item, allItems)
-    : getExplicitRelatedItems(item, allItems);
-  const relatedLinks = related.map((relatedItem) => `<li><a href="${escapeAttribute(relatedItem.url)}">${escapeHtml(relatedItem.title)}</a></li>`);
+function renderArticleReferences(item, allItems) {
   const livingGuideLinks = item.type === 'learn-german'
     ? getRelatedLivingGuideItems(item, allItems).map((relatedItem) => `<li><a href="${escapeAttribute(relatedItem.url)}">${escapeHtml(relatedItem.title)}</a></li>`)
     : [];
@@ -2049,21 +2027,11 @@ function renderRelatedSection(item, allItems, { includeArticleLinks = true } = {
   const sections = [];
   const markdownSource = stripFrontMatter(item.markdown || '');
   const markdownHasOfficialSources = item.slug === 'berlin-weekend-trip' && /^##\s+公式情報/m.test(markdownSource);
-  const markdownHasRelatedArticles = /^##\s+関連記事\s*$/m.test(markdownSource);
   if (sourceLinks.length && !markdownHasOfficialSources) {
     sections.push(`<section class="related-section official-source-section">
   <h3>公式情報・参考ソース</h3>
   <ul>
 ${indent(sourceLinks.join('\n'), 4)}
-  </ul>
-</section>`);
-  }
-
-  if (includeArticleLinks && relatedLinks.length && !markdownHasRelatedArticles) {
-    sections.push(`<section class="related-section">
-  <h3>関連記事</h3>
-  <ul>
-${indent(relatedLinks.join('\n'), 4)}
   </ul>
 </section>`);
   }

@@ -360,5 +360,185 @@
     "meaning": "foot, base of a mountain",
     "example": "Ow! My foot!",
     "grammar": "Noun with the article der."
+  },
+  "a1-0116": {
+    "source_sha256": "a3a2143b87ac1119910d6c41c09593cd5afe1eac97543d2c03bd8fb415894b63",
+    "meaning": "under, below, among",
+    "example": "I’m under 1.50 m tall.",
+    "grammar": "Preposition. Before a measurement, unter means ‘less than’."
+  },
+  "a1-0117": {
+    "source_sha256": "e90b13f68822944e43beac03027c16979cf5e8ed20d2a8d1bcd55c37b59ec960",
+    "meaning": "garden",
+    "example": "There was no one in the garden.",
+    "grammar": "Noun with the article der. Im Garten is short for in dem Garten."
+  },
+  "a1-0118": {
+    "source_sha256": "9f9efc2117fe33ee34068c122602bf7f273c189faa9aa3523a9120fff6e154a8",
+    "meaning": "money",
+    "example": "Hand over the money!",
+    "grammar": "Noun with the article das. Geld her! is a blunt demand."
+  },
+  "a1-0119": {
+    "source_sha256": "31d01b1b3062aa5b17b371e4a3b9ae9a7186bbab52d8e761452d6af856c00e9c",
+    "meaning": "business, shop",
+    "example": "Business is business.",
+    "grammar": "Noun with the article das. In this expression, Geschäft means ‘business’."
+  },
+  "a1-0120": {
+    "source_sha256": "441c55bb311e2db11eebfcfc5b37949da493716435fb0475ea94c5582b22a819",
+    "meaning": "two",
+    "example": "I’ll have two bread rolls, please.",
+    "grammar": "Cardinal number."
+  },
+  "a1-0121": {
+    "source_sha256": "72621122f44e2d8e232284a4902e3ea907bd5aa90e5f5adcc5c334cac702fcdf",
+    "meaning": "drink, beverage",
+    "example": "Let me buy you a drink.",
+    "grammar": "Noun with the article das. Ausgeben is a separable verb. Here, it means ‘to buy someone a drink’."
+  },
+  "a1-0122": {
+    "source_sha256": "22ca4b92a37b04295abc9fd26e4d147173f78978c7bc9043f4dc040192bce5df",
+    "meaning": "house, family line or dynasty, shell (of a snail)",
+    "example": "That’s their house.",
+    "grammar": "Noun with the article das. Before Haus, ihr can mean ‘her’ or ‘their’, depending on who owns the house."
+  },
+  "a1-0123": {
+    "source_sha256": "b77343805378efa058a609093a45a1af7d8a2611181edc491c033b5bb18e578c",
+    "meaning": "help, assistance",
+    "example": "He called for help.",
+    "grammar": "Noun with the article die. Um Hilfe rufen means ‘to call for help’."
+  },
+  "a1-0124": {
+    "source_sha256": "cd141991e2cc390cf27e9f2f0b77a0254dd334c593912c2e03f3f6c618d9035e",
+    "meaning": "can, to be able to",
+    "example": "Can we come along?",
+    "grammar": "Modal verb used with an infinitive, here mitkommen. The question asks for permission."
+  },
+  "a1-0125": {
+    "source_sha256": "f1df14867d3a04aaf806b58378736222080f39be6cae5500ea9ef6c3f98f5b06",
+    "meaning": "hotel",
+    "example": "We want to go to the hotel.",
+    "grammar": "Noun with the article das. Zum is short for zu dem (‘to the’)."
+  },
+  "a1-0126": {
+    "source_sha256": "c880ea7b0f490fbbf4f46dcd88483c72e05c6f33a76b87a77f4f6754e4ee77bc",
+    "meaning": "dog",
+    "example": "The dog barked.",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0127": {
+    "source_sha256": "87a8a901445d4a23f29f3d8692561e3ec0af4c0ff29205f2fb90bc0becb8723f",
+    "meaning": "since (a starting point), for (a length of time)",
+    "example": "How long has she been ill?",
+    "grammar": "Time preposition that takes the dative with nouns. It marks the start of an ongoing situation. Seit wann asks when it began."
+  },
+  "a1-0128": {
+    "source_sha256": "19e5d31a1d5cf825c797fecdfa80054932795de5c83e2bcc59cbb2cf9334ef4f",
+    "meaning": "hunger",
+    "example": "Are you hungry?",
+    "grammar": "Noun with the article der. Hunger haben means ‘to be hungry’."
+  },
+  "a1-0129": {
+    "source_sha256": "403aa22bafc0d8a6fe0c3694bd8d23379318ba29da5d34741d553fe6aabe3ca5",
+    "meaning": "what, something (informal)",
+    "example": "What would you like to drink?",
+    "grammar": "Question pronoun. In informal speech, was can also stand for etwas (‘something’)."
+  },
+  "a1-0130": {
+    "source_sha256": "ea41f8007c1bea9bf7a7e8b228ebfe7c7b4bb6e40e6ed59ebd7d2d7ed82f6706",
+    "meaning": "jacket",
+    "example": "I wanted a jacket.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0131": {
+    "source_sha256": "e20f95725527845049d515621902788ee3444ac1319b8bd02c44966cae785d9c",
+    "meaning": "year",
+    "example": "Happy New Year!",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0133": {
+    "source_sha256": "accfd71f83094a5852ac25410de5ac3581e933b13be3308bd03e674ac1c6383c",
+    "meaning": "already",
+    "example": "It’s all right.",
+    "grammar": "Adverb meaning ‘already’. The everyday expression Schon gut reassures someone or lets the matter drop."
+  },
+  "a1-0134": {
+    "source_sha256": "87ba6a1f7c8c91b12a014867435d255fb7b6ee093cdc476edac5f4744b3aaecf",
+    "meaning": "coffee",
+    "example": "I like coffee.",
+    "grammar": "Noun with the article der. A place that serves coffee is das Café."
+  },
+  "a1-0135": {
+    "source_sha256": "0c514364339ac6dfc21a111250993f165aaf993f94bb73e4b67fc9914936bb22",
+    "meaning": "card, menu (in a restaurant)",
+    "example": "The menu, please.",
+    "grammar": "Noun with the article die. In a restaurant, Karte is short for Speisekarte (‘menu’)."
+  },
+  "a1-0137": {
+    "source_sha256": "a5d65cc447fbab9ec601d5fb552adc82fe6c7ac7f6c803792ee70683cd2496d5",
+    "meaning": "cinema, movie theater",
+    "example": "Are you going to the movies?",
+    "grammar": "Noun with the article das. Ins is a contraction of in das."
+  },
+  "a1-0138": {
+    "source_sha256": "325e7302fcd1d7152c1424882d87e645f8aa4595c0c220cebd64a5ad7fd06a5a",
+    "meaning": "kitchen, cuisine",
+    "example": "Where’s the kitchen?",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0139": {
+    "source_sha256": "81d69e2ff105bfc93e8056cf0853bdf0968ba16e09c4f40d1644b5c42338ee2d",
+    "meaning": "between",
+    "example": "It’s over between us.",
+    "grammar": "Preposition. Zwischen uns means ‘between us’. In this example, aus sein means ‘to be over’."
+  },
+  "a1-0140": {
+    "source_sha256": "f27530c09f043130d11ee95724097ce0749581d1034f2fbd8dfbee7faf8946e8",
+    "meaning": "country, land, the countryside",
+    "example": "What country do you live in?",
+    "grammar": "Noun with the article das. The plural for countries is Länder."
+  },
+  "a1-0141": {
+    "source_sha256": "3cfa762e50da45ba53ac10fe34ffeb549a993a141c7c8fe85dca7fb2a96969d4",
+    "meaning": "there, over there",
+    "example": "Wait there!",
+    "grammar": "Adverb of place."
+  },
+  "a1-0142": {
+    "source_sha256": "2149657e9f2d220d336fa4535f7b776314d4dd59db9fe8e22f755427835095bd",
+    "meaning": "teacher (masculine form)",
+    "example": "He’s a teacher.",
+    "grammar": "Noun with the article der. German usually leaves out the article when stating someone’s profession after sein."
+  },
+  "a1-0143": {
+    "source_sha256": "0eb9623e0a0791a115bb470041af84e39e981a2a5d249337da708c9fa2d222ae",
+    "meaning": "three, three o’clock (in time expressions)",
+    "example": "Three people are absent.",
+    "grammar": "Cardinal number. Drei can stand on its own when it’s clear what is being counted, as in the example."
+  },
+  "a1-0145": {
+    "source_sha256": "ce6c9ac6e631f40f71d92ba225f95593b0de269240749c22c775945e44580d32",
+    "meaning": "man, husband",
+    "example": "I’m a man.",
+    "grammar": "Noun with the article der. Mein Mann can mean ‘my husband’."
+  },
+  "a1-0147": {
+    "source_sha256": "c974be64160de44d80e6c8072aa1f9b8d7944c6461fcf6d3d11a70e5ea45bf7b",
+    "meaning": "milk (usually cow’s milk), milky plant sap, milky lotion (cosmetics)",
+    "example": "Does he drink milk?",
+    "grammar": "Noun with the article die. Milch has no article here because it refers to milk in general."
+  },
+  "a1-0149": {
+    "source_sha256": "d16c64d8f331f3cd8cb3deec211976ab20814502ded37d6378f799c9dcf975e7",
+    "meaning": "minute",
+    "example": "A minute is 60 seconds long.",
+    "grammar": "Noun with the article die. Eine is the feminine form of ‘a’ or ‘one’."
+  },
+  "a1-0150": {
+    "source_sha256": "1e2aff67d56b5987c4c0d2e202ce734121db02f364abdbe73b0094f99bff5a56",
+    "meaning": "Wednesday",
+    "example": "Today is Wednesday.",
+    "grammar": "Noun with the article der. The day of the week appears without an article in Heute ist Mittwoch."
   }
 }

@@ -720,5 +720,185 @@
     "meaning": "daughter",
     "example": "Do you have a daughter?",
     "grammar": "Noun with the article die. The plural is Töchter."
+  },
+  "a1-0192": {
+    "source_sha256": "8d984a0210d8cc415e6ef776a5c4f6915ea976cfb16de841da3c8c5c03abca3b",
+    "meaning": "restroom, toilet",
+    "example": "Where’s the restroom?",
+    "grammar": "Noun with the article die. In this example, Toilette means the room."
+  },
+  "a1-0194": {
+    "source_sha256": "6d604afbbee95a2922d26124861225c49688200b1a635d57918c7e56851897ff",
+    "meaning": "clock, watch, o’clock (in time expressions)",
+    "example": "It’s seven o’clock.",
+    "grammar": "Noun with the article die. After a number, Uhr can give the time of day, as in 7 Uhr."
+  },
+  "a1-0195": {
+    "source_sha256": "9e5c047a32ada44c7e8141db61c64bec0e773f97bc54e71e5e5030495699bf57",
+    "meaning": "where",
+    "example": "Where is he?",
+    "grammar": "Question adverb used to ask about a location."
+  },
+  "a1-0196": {
+    "source_sha256": "bc046ceef54b8510dd47f97e2974775bd3f0f3c87087a51a365ebdcf76ae6dc4",
+    "meaning": "father, dad",
+    "example": "My dad is coming.",
+    "grammar": "Noun with the article der. The plural is Väter."
+  },
+  "a1-0197": {
+    "source_sha256": "68d01ad0258339c50d79b97ccfe2107832961cb0b4c00028f34746d3709d40d9",
+    "meaning": "five",
+    "example": "He ran five miles.",
+    "grammar": "Cardinal number. Five miles is fünf Meilen."
+  },
+  "a1-0198": {
+    "source_sha256": "e67eeb2c10468ba455686f6837ba0ee20d75221fb28d46d495ff348d6e47bcb4",
+    "meaning": "water",
+    "example": "Water, please.",
+    "grammar": "Noun with the article das. In this request, Wasser is used without an article."
+  },
+  "a1-0199": {
+    "source_sha256": "66c50186c6a484067cdedc9cb267367da0352b3ef0a3aba02c736d5b9017b7da",
+    "meaning": "yes, that’s right",
+    "example": "Yes, that’s right.",
+    "grammar": "Used to answer yes or to agree. Within a sentence, unstressed ja can also signal that the speaker expects the listener to know something."
+  },
+  "a1-0201": {
+    "source_sha256": "c25be41bd730c771329905a24653f519eabb714aea9625791199b7dd9bfdf831",
+    "meaning": "weather",
+    "example": "What’s the weather like?",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0203": {
+    "source_sha256": "49679b71b9c0ea1e9a7b17a37f4186e1b8a749dcb7c69a921e034c79ba811218",
+    "meaning": "week",
+    "example": "See you next week!",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0204": {
+    "source_sha256": "4b4cd6e01ab9f5ace0777398bd19c5514b057a72dee8479b464f67caf8706b49",
+    "meaning": "who",
+    "example": "Who opened the door?",
+    "grammar": "Question pronoun for people. Use wer in the nominative, wessen in the genitive, wem in the dative, and wen in the accusative."
+  },
+  "a1-0206": {
+    "source_sha256": "8cc34e84c582d465f9bed3c47f6065794194d2d3a9667088fde3a4d51eeb018d",
+    "meaning": "word",
+    "example": "He keeps his word.",
+    "grammar": "Noun with the article das. Sein Wort halten means ‘to keep one’s promise’."
+  },
+  "a1-0207": {
+    "source_sha256": "7405d085c7251ab97e2f626ce64f297bbdd2a1e6061ea4ff0f5dbb34713a41e4",
+    "meaning": "time",
+    "example": "Time is money.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0208": {
+    "source_sha256": "837d7ed65d3409ab22e71e3ea49c1abafd274f5d46e9bb97e989be346077ec6d",
+    "meaning": "loud (adjective), according to (preposition)",
+    "example": "It’s too loud.",
+    "grammar": "Adjective in this example. Zu means ‘too’. The preposition laut means ‘according to’."
+  },
+  "a1-0209": {
+    "source_sha256": "9fe398a6be423dcd13a4d63a826ca2792b7ddf0a38977038b22e3ebdac0a2531",
+    "meaning": "room",
+    "example": "Where is room 105?",
+    "grammar": "Noun with the article das. The article is omitted in the room label Zimmer 105."
+  },
+  "a1-0210": {
+    "source_sha256": "7fefbc39d285a683781959246c5b6abf2649fd277c39e1a4bfbfac0b9bc8420d",
+    "meaning": "train",
+    "example": "The train is here.",
+    "grammar": "Noun with the article der. Da sein means ‘to be here’ or ‘to be there’."
+  },
+  "a1-0211": {
+    "source_sha256": "a742b6c4f8e78dd4394b2c0b743705148825a3b8689178fa5b7f9d44903192a4",
+    "meaning": "to answer, to reply",
+    "example": "Can you answer that?",
+    "grammar": "Verb. Antworten auf means ‘to answer’ or ‘to respond to’ something. Darauf refers to what is being answered."
+  },
+  "a1-0212": {
+    "source_sha256": "cae5260b5700844f30ef164131d09be4f4e960a86c607924b603099a0e19eb5a",
+    "meaning": "to work",
+    "example": "Do you work?",
+    "grammar": "Verb. In this yes-or-no question, the verb comes before the formal pronoun Sie."
+  },
+  "a1-0213": {
+    "source_sha256": "3d234e9c386ec6683f9b1ee52b86a3d410f75e35d2b2d529fca4537a97ed4a54",
+    "meaning": "to stay, to remain",
+    "example": "I want to stay here.",
+    "grammar": "Verb. The infinitive bleiben comes at the end after the modal verb will (‘want to’)."
+  },
+  "a1-0214": {
+    "source_sha256": "08acffccb93f9e2622100478d8391dcd4c9a21cca32b6b6987192c23a270702a",
+    "meaning": "both",
+    "example": "They’re both good.",
+    "grammar": "Pronoun referring to two people or things. Here, beide refers back to sie (‘they’)."
+  },
+  "a1-0215": {
+    "source_sha256": "99b57265fca4c112ba42bba8c5731f82d84eca074135c0f206c2a435e3392dae",
+    "meaning": "to eat",
+    "example": "We’re having lunch together today.",
+    "grammar": "Irregular verb. Zu Mittag essen means ‘to have lunch’."
+  },
+  "a1-0216": {
+    "source_sha256": "2c3c71c18e4d7d72bcbf8496adc0b08f11edc5516c3f848a413cbafc2f7b327a",
+    "meaning": "to drive, to travel by vehicle",
+    "example": "I want to drive.",
+    "grammar": "Irregular verb. Here, fahren means driving a vehicle. It can also describe travelling as a passenger, as in mit dem Bus fahren (‘to go by bus’)."
+  },
+  "a1-0217": {
+    "source_sha256": "e3dfec45b615afd19f0e8caea8242a3a97218c12d85f04079630446a71c00483",
+    "meaning": "to find, to think (when giving an opinion)",
+    "example": "I have to find it.",
+    "grammar": "Irregular verb. In this example, finden means ‘to find’. In Ich finde es gut, it expresses an opinion (‘I think it’s good’)."
+  },
+  "a1-0218": {
+    "source_sha256": "dc3c7fd122d2f696c499fc3adb59f89967a12eaf97012846e6e357e7be568507",
+    "meaning": "to ask",
+    "example": "You can ask the teacher for directions.",
+    "grammar": "The person you ask is in the accusative, here die Lehrerin (‘the female teacher’). Nach takes the dative, here nach dem Weg (‘for directions’)."
+  },
+  "a1-0219": {
+    "source_sha256": "e0cdecd42cbbf7366da0fd78100b76a8972f4aa5c55389578aaef5aa9442c483",
+    "meaning": "once, one time",
+    "example": "Thanks again!",
+    "grammar": "Adverb. Noch einmal means ‘again’ or ‘one more time’."
+  },
+  "a1-0220": {
+    "source_sha256": "7d4129e0458aecc7b38f29300d8aeaad268f3200a79547074bd3c6c4a6c5c87f",
+    "meaning": "give, produce, there is or there are (es gibt)",
+    "example": "Cows produce milk.",
+    "grammar": "Verb. Geben means ‘produce’ in this example. In the expression es gibt, it means ‘there is’ or ‘there are’."
+  },
+  "a1-0222": {
+    "source_sha256": "44f598a32af85e50aeb0c9976b29822282a8cc47a5c64a8e8cf3fdd4feb87c44",
+    "meaning": "go, leave",
+    "example": "Do I have to go?",
+    "grammar": "Verb. Gehen is the infinitive after muss, a form of müssen (‘have to’)."
+  },
+  "a1-0223": {
+    "source_sha256": "5b716f1e9f326cda1b4ac0722e167f95849e79181b015aa8957d1b7dcc0bfd99",
+    "meaning": "be called, be named",
+    "example": "What’s your name?",
+    "grammar": "Verb. Wie heißen Sie? uses Sie, the formal form of ‘you’."
+  },
+  "a1-0225": {
+    "source_sha256": "affc94b2336a4a52fd79147f10019d219bdead84253c413b5f3069a697e2faad",
+    "meaning": "hear, listen to",
+    "example": "We’re listening to music.",
+    "grammar": "Verb. In Musik hören, the German verb takes Musik directly, while English uses ‘listen to’."
+  },
+  "a1-0226": {
+    "source_sha256": "14d34eba4c9b6e03f85e90a906bdea2e5ad06e06baaf9770f38510674922a406",
+    "meaning": "buy",
+    "example": "We’re buying a CD.",
+    "grammar": "Verb. CD is feminine in German, so ‘a CD’ is eine CD."
+  },
+  "a1-0227": {
+    "source_sha256": "380643bc74a61cce93a33cf0d8e1d7043a0ae1bd4cc45710b2e2a6638931b407",
+    "meaning": "come, arrive",
+    "example": "He can come.",
+    "grammar": "Verb. Kommen describes movement toward a destination. It stays in the infinitive after kann, a form of können (‘can’)."
   }
 }

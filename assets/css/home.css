@@ -139,6 +139,7 @@ main.home-editorial {
   font-size: .72rem;
 }
 .home-featured .home-photo-credit[open] > .article-photo-credit {
+  display: block;
   margin-top: 5px;
   padding: 8px;
   border: 1px solid var(--home-rule);

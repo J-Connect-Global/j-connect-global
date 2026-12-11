@@ -986,7 +986,7 @@ test('reviewed guides preserve the example salary, German dialogue and Hamburg m
   await expect(page.locator('main')).toContainText('Könnten wir einen neuen Termin vereinbaren?');
   await expect(page.getByRole('link', {name:'official Goethe-Institut practice materials'})).toHaveAttribute('href', /goethe\.de\//);
   await page.goto('/germany/en/living/london-weekend-trip/');
-  await page.locator('main a[href="/germany/en/living/hamburg-weekend-trip/"]').first().click();
+  await page.locator('main a[href="/germany/en/living/hamburg-weekend-trip/"]:visible').first().click();
   await expect(page.locator('main h1')).toContainText('Two days in Hamburg');
   await expect(page.locator('main')).toContainText('© OpenStreetMap contributors');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

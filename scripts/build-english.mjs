@@ -22,6 +22,7 @@ const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-l
 const shared = readCatalog('shared');
 const communityTaxonomy = readCatalog('../english-ui/community-taxonomy');
 const routes = new Set();
+const readerCatalogs = new Map();
 
 function readCatalog(name) {
   return JSON.parse(fs.readFileSync(path.join(catalogDir, name + '.json'), 'utf8'));
@@ -161,6 +162,16 @@ function render(source, catalog, missing, home, publicRecord = false) {
   let communityLinks = false;
   let communityListing = false;
   const tree = parse(localizePublicListingSummaries(source));
+  const readerHeadings = new Map();
+  const readerLinks = [];
+  function readerCardCatalog(href) {
+    const route = new URL(href, origin).pathname;
+    if (!routes.has(route)) return {};
+    if (!readerCatalogs.has(route)) {
+      readerCatalogs.set(route, readCatalog(route.slice('/germany/ja/'.length, -1)));
+    }
+    return readerCatalogs.get(route);
+  }
   function translate(text) {
     const key = text.trim();
     if (publicRecord) {
@@ -175,7 +186,8 @@ function render(source, catalog, missing, home, publicRecord = false) {
     // written without Japanese script. Never infer translations for such text.
     const reviewed = Object.hasOwn(catalog, key) ? catalog[key] : undefined;
     if (!japanese.test(key)) return reviewed ? text.replace(key, () => reviewed) : text;
-    let result = reviewed ?? shared[key];
+    const tocCount = key.match(/^目次（(\d+)項目）$/)?.[1];
+    let result = reviewed ?? shared[key] ?? (tocCount ? `Contents (${tocCount} ${tocCount === '1' ? 'section' : 'sections'})` : undefined);
     if (!result) {
       const match = key.match(/^(.+?)( \| J-Connect Germany| のイメージ)$/);
       if (match && catalog[match[1]]) {
@@ -201,9 +213,25 @@ function render(source, catalog, missing, home, publicRecord = false) {
     return value;
   }
 
-  function visit(node, live = false, original = false) {
+  function visit(node, live = false, original = false, cardCatalog) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
     if (attr('data-public-snapshot-item')) return;
+    if (/^h[2-6]$/.test(node.tagName || '') && attr('id')) readerHeadings.set(attr('id').value, node);
+    if (attr('data-reader-heading')) {
+      const label = node.childNodes[0];
+      if (label && !Object.hasOwn(catalog, label.value) && !Object.hasOwn(shared, label.value)) {
+        readerLinks.push([label, attr('href').value.slice(1)]);
+        return;
+      }
+    }
+    if (attr('data-reader-card')) cardCatalog = readerCardCatalog(attr('href').value);
+    if (attr('data-reader-card-title') || attr('data-reader-card-label')) {
+      const label = node.childNodes[0];
+      if (label) {
+        label.value = catalog[label.value] ?? cardCatalog?.[label.value] ?? translate(label.value);
+      }
+      return;
+    }
     original ||= Boolean(attr('data-jconnect-original'));
     const englishMetadata = publicRecord && original && attr('data-english-meta');
     if (englishMetadata) {
@@ -330,7 +358,7 @@ function render(source, catalog, missing, home, publicRecord = false) {
       node.childNodes[0].value = '日本語';
       return;
     }
-    for (const child of node.childNodes || []) visit(child, live, original);
+    for (const child of node.childNodes || []) visit(child, live, original, cardCatalog);
   }
   visit(tree);
   // Japanese prose often has no spaces around inline links and emphasis.
@@ -359,6 +387,16 @@ function render(source, catalog, missing, home, publicRecord = false) {
     for (const child of node.childNodes || []) spaceInlineWords(child);
   }
   spaceInlineWords(tree);
+  function readerHeadingText(node) {
+    if (node.attrs?.some(({ name, value }) =>
+      (name === 'aria-hidden' && value === 'true') ||
+      (name === 'class' && value.split(' ').includes('article-heading-map')))) return '';
+    return node.value ?? (node.childNodes || []).map(readerHeadingText).join('');
+  }
+  for (const [label, id] of readerLinks) {
+    const heading = readerHeadings.get(id);
+    label.value = heading ? readerHeadingText(heading).trim() : translate(label.value);
+  }
   let html = originalPublicSnapshots(source, serialize(tree), englishUrl);
   if (communityLinks) {
     const data = JSON.stringify(communityEditionLinks(communityListing)).replaceAll('<', '\\u003c');

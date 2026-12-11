@@ -378,7 +378,9 @@ test('bread layout pilot switches between three layouts in both editions and the
     }
 
     await page.goto('/germany/' + edition + '/living/aachen-day-trip/');
-    await expect(page.locator('main.reader-pilot')).toHaveCount(0);
-    await expect(page.locator('link[href*="article-layout-pilot.css"]')).toHaveCount(0);
+    await expect(page.locator('main.reader-pilot')).toHaveCount(1);
+    await expect(page.locator('.reader-pilot-points')).toHaveCount(0);
+    await expect(page.locator('.article-sidebar-toc')).toBeVisible();
+    await expect(page.locator('.reader-related-card:visible').first()).toBeVisible();
   }
 });

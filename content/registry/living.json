@@ -240,8 +240,16 @@
     "updated_at": "2026-11-30",
     "related_articles": [
       "german-bread-culture",
-      "germany-hands-on-experiences",
-      "cafe-restaurant-phrases"
+      "german-regional-cuisine-guide",
+      "cafe-restaurant-phrases",
+      "german-stollen-guide",
+      "saint-nicholas-day-germany",
+      "shopping-phrases",
+      "germany-sunday-rest-shops-closed",
+      "germany-supermarket-frozen-food",
+      "german-christmas-dinner",
+      "germany-supermarket-wine",
+      "german-christmas-supermarket-sweets"
     ],
     "official_sources": [
       {
@@ -2093,7 +2101,7 @@
       "子連れ旅行",
       "鉄道旅行"
     ],
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 222,
     "hub_visible": true,
     "search_visible": true,
@@ -10874,7 +10882,7 @@
     "slug": "germany-political-system-guide",
     "url": "/germany/ja/living/germany-political-system-guide/",
     "markdown_path": "/content/living/germany-political-system-guide.md",
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 999,
     "hub_visible": true,
     "search_visible": true,

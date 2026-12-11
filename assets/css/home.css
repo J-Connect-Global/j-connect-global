@@ -94,13 +94,15 @@ main.home-editorial {
 .home-travel .home-banner-copy strong { font-size: clamp(1.25rem, 2.3vw, 2rem); }
 .home-study-links { margin: 10px 0 0; gap: 8px 1.3rem; }
 .home-study-links a { color: var(--home-link); font-size: .84rem; }
-.home-services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.home-services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; }
 .home-service-links { margin: 10px 0; }
 .home-service-links a { display: inline-flex; align-items: center; gap: 9px; }
 #homeCommunityMini, #homeJobsMini { display: none; }
-#homeCommunityCards > a, #homeJobsCards > a, #homeCommunityMini > a, #homeJobsMini > a { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--home-rule); min-height: 34px; font-size: .86rem; padding: 5px 0; }
+#homeCommunityCards > a, #homeJobsCards > a, #homeCommunityMini > a, #homeJobsMini > a { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--home-rule); min-height: 46px; font-size: .96rem; line-height: 1.45; padding: 7px 0; }
 .home-services .portal3-card-img, .home-services .portal3-thumb { display: inline-block; flex: 0 0 50px; height: 31px; border-radius: 3px; overflow: hidden; }
-.home-services .portal3-card small, .home-services .portal3-job-card small, .home-services .portal3-job-card em, .home-services .portal3-job-card b { color: var(--home-muted); font-size: .72rem; }
+.home-services .portal3-card small, .home-services .portal3-job-card small, .home-services .portal3-job-card em, .home-services .portal3-job-card b { color: var(--home-muted); font-size: .81rem; }
+.home-services .portal3-card strong, .home-services .portal3-job-card strong,
+.home-services .portal3-community-mini strong, .home-services .portal3-job-mini strong { color: var(--home-ink); font-weight: 720; }
 .home-services .portal3-card-badges, .home-services .portal3-job-icon { display: none; }
 #homeCommunityCards > a { display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 2px 9px; padding: 7px 0; }
 #homeCommunityCards .portal3-card-img { grid-row: span 2; }
@@ -114,6 +116,26 @@ main.home-editorial {
 
 .home-services .portal3-fallback-actions { display: flex; flex-flow: row wrap; gap: .7rem; width: fit-content; margin-block: 4px; color: var(--home-link); }
 .home-services .home-trust { font-size: .77rem; margin-top: 8px; color: var(--home-muted); }
+@media (min-width: 701px) {
+  .home-services > .home-section {
+    display: grid;
+    grid-row: 1 / span 4;
+    grid-template-rows: subgrid;
+  }
+  .home-services .home-section-title { grid-row: 1; }
+  .home-service-links { grid-row: 2; align-items: flex-start; }
+  /* Share the list row and keep the jobs note below both lists. */
+  #homeCommunityCards, #homeJobsCards {
+    grid-row: 3;
+    display: flex;
+    flex-direction: column;
+  }
+  #homeCommunityCards > a, #homeJobsCards > a {
+    flex-grow: 1;
+    align-content: center;
+  }
+  .home-services .home-trust { grid-row: 4; }
+}
 .home-ai { grid-template-columns: minmax(0, 1fr) auto; background: var(--home-wash); border: 1px solid var(--home-rule); border-radius: 9px; padding: 12px; }
 .home-ai .home-section-title { display: flex; align-items: center; gap: 12px; }
 .home-ai .home-section-title p { padding-left: 0; }
@@ -124,49 +146,27 @@ main.home-editorial {
 .home-photo-credit summary { width: fit-content; cursor: pointer; }
 .home-photo-credit .article-photo-credit { font-size: inherit; margin-top: 3px; }
 .home-photo-credit a { text-decoration: underline; color: var(--home-link); }
-/* Keep photo attribution accessible, without a separate row that misaligns feature cards. */
-.home-featured .home-card-credit-group { position: relative; }
+/* Credits belong below the cards; opening one must never cover the photograph. */
 .home-featured .home-card-credit-group > .home-photo-credit {
-  position: absolute;
-  inset-block-start: 7px;
-  inset-inline-end: 7px;
-  z-index: 3;
-  margin: 0;
+  margin: 4px 4px 0;
 }
-.home-featured .home-card-credit-group > .home-photo-credit[open] {
-  width: calc(100% - 14px);
+/* Reserve the same footer space on neighboring cards so their bottoms align. */
+.home-featured .home-card-grid > .home-card {
+  margin-bottom: calc(4px + 1.08rem);
 }
 .home-featured .home-photo-credit > summary {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  margin-inline-start: auto;
-  border: 1px solid var(--home-rule);
-  border-radius: 50%;
-  color: var(--home-ink);
-  background: var(--home-paper);
-  font-size: 0;
-  list-style: none;
-}
-.home-featured .home-photo-credit > summary::-webkit-details-marker { display: none; }
-.home-featured .home-photo-credit > summary::before {
-  content: "ⓘ";
-  font-size: 17px;
-  line-height: 1;
+  color: var(--home-muted);
+  font-size: .72rem;
 }
 .home-featured .home-photo-credit[open] > .article-photo-credit {
-  margin: 5px 0 0;
-  padding: 10px;
-  max-height: 240px;
-  overflow: auto;
+  display: block;
+  margin-top: 5px;
+  padding: 8px;
   border: 1px solid var(--home-rule);
-  border-radius: 8px;
+  border-radius: 6px;
   background: var(--home-paper);
   color: var(--home-ink);
-  font-size: .75rem;
   line-height: 1.55;
-  box-shadow: 0 4px 12px rgb(0 0 0 / 18%);
 }
 .home-news-credit-group:not(:first-child) > .home-news-item { padding-top: 7px; border-top: 1px solid var(--home-rule); }
 @media (min-width: 701px) and (max-width: 1050px) {
@@ -188,7 +188,7 @@ main.home-editorial {
   .home-news { border: 0; padding: 12px 0 6px; }
   .home-news-item { grid-template-columns: 27% minmax(0,1fr); gap: 10px; padding: 6px 20px 6px 0; }
   .home-news-item img { aspect-ratio: 1.92; }
-  .home-news-item:nth-child(n+3), .home-news-credit-group:nth-child(n+3), .home-featured .home-card:nth-child(n+3), .home-featured .home-card-credit-group:nth-child(n+3), .home-purpose { display: none; }
+  .home-news-item:nth-child(n+3), .home-news-credit-group:nth-child(n+3), .home-purpose { display: none; }
   .home-news-credit-group:not(:first-child) > .home-news-item { padding-top: 6px; }
   .home-featured { border-top: 1px solid var(--home-rule); padding: 12px 0; }
   .home-heading-row { gap: 6px; margin-bottom: 8px; }
@@ -196,6 +196,10 @@ main.home-editorial {
   .home-news h2, .home-featured h2, .home-section-title h2 { padding-left: 11px; }
   .home-news h2::before, .home-featured h2::before, .home-section-title h2::before { width: 4px; }
   .home-card-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
+  .home-featured .home-card-grid > .home-card { margin-bottom: 0; }
+  .home-featured .home-card-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .home-featured .home-card-grid > .home-card:last-child:nth-child(odd),
+  .home-featured .home-card-credit-group:last-child:nth-child(odd) > .home-card { display: grid; grid-template-columns: 38% minmax(0, 1fr); align-items: center; }
   .home-card-copy { padding: 6px 16px 7px 8px; }
   .home-card-copy strong, .home-news-item strong { font-size: .92rem; }
   .home-card-copy > small, .home-news-item time { font-size: .76rem; }
@@ -214,7 +218,7 @@ main.home-editorial {
   .home-services #homeCommunityMini, .home-services #homeJobsMini { display: block; }
   .home-services #homeCommunityCards, .home-services #homeJobsCards { display: none; }
   .home-services .portal3-mini strong, .home-services .portal3-job-mini strong { display: block; }
-  .home-services .portal3-community-meta, .home-services .portal3-job-mini small { color: var(--home-muted); font-size: .73rem; }
+  .home-services .portal3-community-meta, .home-services .portal3-job-mini small { color: var(--home-muted); font-size: .81rem; line-height: 1.45; }
   .home-services .portal3-community-meta em { margin-right: .6em; }
   .home-ai { padding: 12px; gap: 9px; }
   .home-ai .home-section-title { display: block; }

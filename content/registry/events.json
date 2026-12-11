@@ -5137,14 +5137,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-11"
+      "last_reviewed_at": "2026-12-11",
+      "next_review_due": "2026-12-18"
     },
-    "title": "ドイツの介護保険が改革へ｜子どものいない人は2027年から上乗せ0.9％、扶養の配偶者にも負担案",
+    "title": "ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置",
     "category": "医療・健康",
-    "summary": "ドイツ政府は、公的介護保険の財政を立て直すための改革法案（介護再編法）を閣議決定しました。保険料率3.6％は据え置く一方、子どものいない人の上乗せを2027年1月から0.6％から0.9％へ引き上げ、2028年からは扶養に入っている配偶者の分にも上乗せを求める案です。手取りへの影響の計算例と、今後の流れを整理します。",
+    "summary": "ドイツ連邦議会は2026年12月11日、公的介護保険の改革案を可決しました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布前の採択内容と家計への影響を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-11",
     "tags": [
       "介護保険",
       "社会保険",
@@ -5156,7 +5156,7 @@
       "手取り",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "related_articles": [
       "health-insurance-zusatzbeitrag-2027",
       "germany-january-2027-changes",
@@ -5164,32 +5164,28 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2027-01-01 施行予定（連邦議会の議決が必要）",
-    "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz",
+    "event_date": "2026-12-11 連邦議会で可決",
+    "official_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524",
     "official_sources": [
       {
-        "title": "連邦議会：介護再編法案の保健委員会採択（2026年12月9日発表）",
-        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244188"
+        "title": "連邦議会：12月11日の本会議と採決結果",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"
       },
       {
-        "title": "連邦保健省：介護再編法を閣議決定",
-        "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
+        "title": "連邦議会：記名投票の結果",
+        "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1052"
       },
       {
-        "title": "連邦政府：閣議で介護再編法",
-        "url": "https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862"
+        "title": "連邦議会資料21/9687：採択文（対照表右欄、PDF）",
+        "url": "https://dserver.bundestag.de/btd/21/096/2109687.pdf"
       },
       {
-        "title": "連邦保健省：介護再編法（PNOG）のよくある質問",
-        "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog"
+        "title": "社会法典第11編第55条：現行の保険料規定",
+        "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html"
       },
       {
-        "title": "連邦保健省：介護再編法の政府案（PDF）",
-        "url": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Gesetze_und_Verordnungen/GuV/P/Kabinett-GE_Pflegeneuordnungsgesetz_PNOG.pdf"
-      },
-      {
-        "title": "連邦議会：介護保険の再編を審議（2026年11月5日）",
-        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076"
+        "title": "連邦議会：介護再編法の審議経過（DIP）",
+        "url": "https://dip.bundestag.de/vorgang/gesetz-zur-neuordnung-der-pflegeversicherung-pflegeneuordnungsgesetz/340168"
       }
     ],
     "image": "/assets/img/events/pflegeversicherung-reform-2027.webp",
@@ -5290,14 +5286,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-11"
+      "last_reviewed_at": "2026-12-11",
+      "next_review_due": "2026-12-18"
     },
-    "title": "ドイツの住宅手当（Wohngeld）2027年改正案｜委員会が暖房費加算の半減案を撤回",
+    "title": "ドイツの住宅手当改正案を連邦議会が可決｜暖房費加算を維持、2027年1月の定期改定は見送り",
     "category": "住まい",
-    "summary": "ドイツ連邦議会の委員会は2026年12月9日、住宅手当（Wohngeld）の暖房費加算を半減する案を撤回しました。2027年1月に予定されていた定期改定を一度見送る案は残り、12月11日に本会議で採決予定です。",
+    "summary": "ドイツ連邦議会は2026年12月11日、住宅手当（Wohngeld）の改正案を可決しました。採択文は暖房費加算を維持し、2027年1月1日の定期改定を一度見送ります。連邦参議院の同意と公布が残っています。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-11",
     "tags": [
       "住宅手当",
       "Wohngeld",
@@ -5308,7 +5304,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "related_articles": [
       "germany-rent-law-reform-furnished-2026",
       "rent-apartment-germany",
@@ -5317,36 +5313,24 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-12-11 連邦議会本会議で採決予定",
-    "official_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244236",
+    "event_date": "2026-12-11 連邦議会で可決",
+    "official_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
     "official_sources": [
       {
-        "title": "連邦議会：住宅手当削減案の委員会修正（2026年12月9日発表）",
-        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244236"
-      },
-      {
-        "title": "連邦議会：住宅手当法改正案の本会議日程",
+        "title": "連邦議会：12月11日の本会議と採決結果",
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714"
       },
       {
-        "title": "連邦議会：連邦政府が住宅手当を見直し（2026年10月5日）",
-        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1222360"
+        "title": "連邦議会資料21/9694：採択文（対照表右欄、PDF）",
+        "url": "https://dserver.bundestag.de/btd/21/096/2109694.pdf"
       },
       {
-        "title": "連邦議会：住宅手当法の簡素化と改正（第1読会）",
-        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-wohngeldgesetz-1217564"
-      },
-      {
-        "title": "連邦議会印刷物 21/8284：住宅手当法の簡素化と改正に関する政府案（PDF）",
+        "title": "連邦議会資料21/8284：政府原案（PDF）",
         "url": "https://dserver.bundestag.de/btd/21/082/2108284.pdf"
       },
       {
-        "title": "連邦議会：法案の審議の経過（DIP）",
+        "title": "連邦議会：住宅手当法改正の審議経過（DIP）",
         "url": "https://dip.bundestag.de/vorgang/gesetz-zur-vereinfachung-und-fortentwicklung-des-wohngeldgesetzes/338373"
-      },
-      {
-        "title": "連邦住宅・都市開発・建設省：政府案（PDF）",
-        "url": "https://www.bmwsb.bund.de/SharedDocs/gesetzgebungsverfahren/DE/wohngeld-2026/kabinettsentwurf.pdf?__blob=publicationFile&v=2"
       }
     ],
     "image": "/assets/img/events/wohngeld-reform-2027.webp",

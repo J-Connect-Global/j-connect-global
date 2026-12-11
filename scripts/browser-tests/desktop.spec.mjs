@@ -188,6 +188,46 @@ test("home renders no more than four active Jobs and can activate dark mode", as
   await assertRouteReady(page);
 });
 
+test("home aligns community and job lists side by side and stacks them on mobile", async ({ page }) => {
+  await stubDriveImages(page);
+  for (const language of ["ja", "en"]) {
+    await openDataRoute(page, `/germany/${language}/`, [
+      "/assets/data/community/posts.json",
+      "/assets/data/jobs/jobs.json"
+    ]);
+    for (const width of [1440, 768, 701]) {
+      await page.setViewportSize({ width, height: 900 });
+      const { communityFirst, communityLast, jobsFirst, jobsLast, note } = await page.locator(".home-services").evaluate((services) => {
+        const bounds = (selector) => services.querySelector(selector).getBoundingClientRect().toJSON();
+        return {
+          communityFirst: bounds("#homeCommunityCards > a:first-of-type"),
+          communityLast: bounds("#homeCommunityCards > a:last-of-type"),
+          jobsFirst: bounds("#homeJobsCards > a:first-of-type"),
+          jobsLast: bounds("#homeJobsCards > a:last-of-type"),
+          note: bounds("#jobs .home-trust"),
+        };
+      });
+      expect(communityFirst.right).toBeLessThan(jobsFirst.left);
+      expect(Math.abs(communityFirst.top - jobsFirst.top)).toBeLessThan(1);
+      expect(Math.abs(communityLast.bottom - jobsLast.bottom)).toBeLessThan(1);
+      expect(note.top).toBeGreaterThan(jobsLast.bottom);
+    }
+
+    await page.setViewportSize({ width: 390, height: 900 });
+    const community = page.locator("#homeCommunityMini");
+    const jobs = page.locator("#homeJobsMini");
+    await expect(community).toBeVisible();
+    await expect(jobs).toBeVisible();
+    await expect(page.locator("#homeCommunityCards")).toBeHidden();
+    await expect(page.locator("#homeJobsCards")).toBeHidden();
+    const communityList = await community.boundingBox();
+    const jobsList = await jobs.boundingBox();
+    expect(jobsList.y).toBeGreaterThan(communityList.y + communityList.height);
+    expect(jobsList.x).toBe(communityList.x);
+    await assertNoHorizontalOverflow(page);
+  }
+});
+
 test("crawler-first snapshots remain readable and canonical without JavaScript", async ({ browser }, testInfo) => {
   const context = await browser.newContext({
     baseURL: testInfo.project.use.baseURL,
@@ -1326,7 +1366,7 @@ test('illustrated guide keeps TOC outside the body on desktop and tablet in both
     const desktopToc = main.locator('.article-sidebar .article-sidebar-toc');
     const mobileToc = main.locator('.article-mobile-toc');
     await expect(main.locator('.reader-contents')).toHaveCount(0);
-    await expect(desktopToc.locator('a')).toHaveCount(8);
+    await expect(desktopToc.locator('.reader-toc-chapters > li > a')).toHaveCount(8);
     await expect(mobileToc.locator('a')).toHaveCount(8);
     await expect(desktopToc).toBeVisible();
     await expect(mobileToc).toBeHidden();
@@ -1343,7 +1383,8 @@ test('illustrated guide keeps TOC outside the body on desktop and tablet in both
     await mobileToc.locator('summary').click();
     await expect(mobileToc.locator('a').first()).toBeVisible();
     await expect(mobileToc.locator('a').last()).toBeVisible();
-    await expect(main.locator('.reader-related')).toBeVisible();
+    await expect(main.locator('.reader-related')).toBeHidden();
+    await expect(main.locator('.reader-related-footer')).toBeVisible();
     await assertNoHorizontalOverflow(page);
   }
 });
@@ -1381,7 +1422,7 @@ test('language article opening stays compact in both editions on desktop', async
   }
 });
 
-test('featured home cards retain working images and inline accessible photo credit', async ({ page }) => {
+test('featured home cards keep their photo credit below the image', async ({ page }) => {
   for (const locale of ['ja', 'en']) {
     await openRoute(page, `/germany/${locale}/`);
     const section = page.locator('.home-featured');
@@ -1394,12 +1435,17 @@ test('featured home cards retain working images and inline accessible photo cred
     const credit = section.locator('.home-photo-credit');
     const trigger = credit.locator('summary');
     await expect(trigger).toBeVisible();
-    await expect(trigger).toHaveCSS('font-size', '0px');
-    await expect(credit).toHaveCSS('position', 'absolute');
+    expect(await trigger.evaluate(node => parseFloat(getComputedStyle(node).fontSize))).toBeGreaterThan(0);
+    await expect(credit).toHaveCSS('position', 'static');
+    const imageBox = await images.last().boundingBox();
+    const triggerBox = await trigger.boundingBox();
+    expect(triggerBox.y).toBeGreaterThanOrEqual(imageBox.y + imageBox.height);
     const bounds = await cards.evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().bottom));
     expect(Math.max(...bounds) - Math.min(...bounds)).toBeLessThan(2);
     await trigger.click();
     await expect(credit.locator('a').first()).toBeVisible();
+    const expandedBox = await credit.locator('.article-photo-credit').boundingBox();
+    expect(expandedBox.y).toBeGreaterThanOrEqual(imageBox.y + imageBox.height);
     await trigger.click();
     await expect(credit.locator('a').first()).toBeHidden();
     await assertNoHorizontalOverflow(page);

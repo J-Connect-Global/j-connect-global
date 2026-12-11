@@ -568,7 +568,7 @@ function validateHome(datasets) {
   const config = JSON.parse(readText('content/registry/home-features.json'));
   const publishedBySlug = new Map(Object.values(datasets).flat().filter(item => item.published && item.home_visible).map(item => [item.slug, item]));
   const picks = {
-    'home-seasonal': [config.seasonal], 'home-travel': [config.rhine],
+    'home-seasonal': [config.seasonal], 'home-travel': [config.travel],
     'home-featured': [config.bread, config.rhine, config.event], 'home-living': config.living,
     'home-learn-german': config.language
   };

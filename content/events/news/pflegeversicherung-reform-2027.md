@@ -3,155 +3,86 @@ slug: "pflegeversicherung-reform-2027"
 id: "N029"
 content_type: "news"
 category: "医療・健康"
-title: "ドイツの介護保険が改革へ｜子どものいない人は2027年から上乗せ0.9％、扶養の配偶者にも負担案"
-summary: "ドイツ政府は、公的介護保険の財政を立て直すための改革法案（介護再編法）を閣議決定しました。保険料率3.6％は据え置く一方、子どものいない人の上乗せを2027年1月から0.6％から0.9％へ引き上げ、2028年からは扶養に入っている配偶者の分にも上乗せを求める案です。手取りへの影響の計算例と、今後の流れを整理します。"
+title: "ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置"
+summary: "ドイツ連邦議会は2026年12月11日、公的介護保険の改革案を可決しました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布前の採択内容と家計への影響を整理します。"
 official_sources:
-  - title: "連邦議会：介護再編法案の保健委員会採択（2026年12月9日発表）"
-    url: "https://www.bundestag.de/presse/hib/kurzmeldungen-1244188"
-  - title: "連邦保健省：介護再編法を閣議決定"
-    url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
-  - title: "連邦政府：閣議で介護再編法"
-    url: "https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862"
-  - title: "連邦保健省：介護再編法（PNOG）のよくある質問"
-    url: "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog"
-  - title: "連邦保健省：介護再編法の政府案（PDF）"
-    url: "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Gesetze_und_Verordnungen/GuV/P/Kabinett-GE_Pflegeneuordnungsgesetz_PNOG.pdf"
-  - title: "連邦議会：介護保険の再編を審議（2026年11月5日）"
-    url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076"
+  - title: "連邦議会：12月11日の本会議と採決結果"
+    url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"
+  - title: "連邦議会：記名投票の結果"
+    url: "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1052"
+  - title: "連邦議会資料21/9687：採択文（対照表右欄、PDF）"
+    url: "https://dserver.bundestag.de/btd/21/096/2109687.pdf"
+  - title: "社会法典第11編第55条：現行の保険料規定"
+    url: "https://www.gesetze-im-internet.de/sgb_11/__55.html"
+  - title: "連邦議会：介護再編法の審議経過（DIP）"
+    url: "https://dip.bundestag.de/vorgang/gesetz-zur-neuordnung-der-pflegeversicherung-pflegeneuordnungsgesetz/340168"
 related_articles: ["health-insurance-zusatzbeitrag-2027", "germany-january-2027-changes", "health-insurance-guide"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
-event_date: "2027-01-01 施行予定（連邦議会の議決が必要）"
-next_review: "2026-12-11"
+event_date: "2026-12-11 連邦議会で可決"
+next_review: "2026-12-18"
 tags: ["介護保険", "社会保険", "保険料", "子どものいない人", "扶養", "配偶者", "2027年", "手取り", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-10"
-last_verified: "2026-10-29"
+updated_at: "2026-12-11"
+last_verified: "2026-12-11"
 canonical_url: "/germany/ja/events/news/pflegeversicherung-reform-2027/"
-official_url: "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
+official_url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"
 image: "/assets/img/events/pflegeversicherung-reform-2027.webp"
 image_alt: "明るい自宅で高齢者の歩行を支える介護者"
 image_caption: "AI生成の編集イメージ。明るい自宅で高齢者の歩行を支える介護者。"
 image_credit: "J-Connect"
 ---
 
-# ドイツの介護保険が改革へ｜子どものいない人は2027年から上乗せ0.9％、扶養の配偶者にも負担案
+# ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置
 
-ドイツ政府は、公的介護保険（Pflegeversicherung）の財政を立て直すための改革法案「介護再編法（PNOG）」を閣議決定しました。保険料率は3.6％のまま据え置く一方で、子どものいない人の上乗せ分を2027年1月から引き上げる案です。
+ドイツ連邦議会は2026年12月11日、公的介護保険の改革案を可決しました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布前の採択内容と家計への影響を整理します。
 
-このニュースでは、ドイツで働いて社会保険に入っている方に向けて、改革案の中身を整理します。子どものいない人の手取りがいくら減るのか、扶養に入っている配偶者がいる家庭にどんな負担が加わる案なのか、そしてまだ決定ではない点はどこかが分かるはずです。
+## 連邦議会が可決した変更
 
-## 何が決まったのか
-
-連邦保健省によると、連邦政府は介護再編法の政府案を閣議で決定しました（[連邦保健省](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz)）。目的は、介護保険の財政を安定させることです。対策をとらなければ、2027年には約76億ユーロの赤字になるおそれがあったとされています（[連邦政府](https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862)）。
-
-政府は、一般の保険料率を**3.6％のまま**保つとしています。そのかわり、次のような方法で収入を増やす案です（[連邦政府](https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862)）。
-
-| 変更の案 | 時期 |
-| --- | --- |
-| 子どものいない人の上乗せ：0.6％ → **0.9％** | 2027年1月1日から |
-| 保険料を計算する月収の上限：5,812.50ユーロ → 6,375ユーロ | 2027年1月1日から |
-| ミニジョブの雇用主も介護保険料を負担 | 2027年1月1日から |
-| 扶養に入っている配偶者の分に**0.52％**の上乗せ | 2028年1月1日から |
-
-（出典：[連邦保健省](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz)、[連邦保健省：よくある質問](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog)）
+連邦議会は12月11日、保健委員会の修正版（議会資料21/9687のa）を賛成305、反対269、棄権1で可決しました。本会議に出された追加修正案21/9689は否決されました。採択文の第15条では原則として2027年1月1日から、一部は2028年1月・7月と2029年1月から適用する日程です。12月11日時点では連邦参議院での手続きと連邦官報での公布が残っています。
 
 :::article-info
-**介護保険の改革案：何がいつ変わる？**
+**介護保険料の変更時期（採択文）**
 
-保険料率3.6％は据え置き（政府案）
-
-- **一般の保険料率** — 3.6％のまま
-- **2027年1月** — 子どものいない人の上乗せ ／ 0.6％ → 0.9％
-- **2027年1月** — 保険料を計算する月収の上限 ／ 5,812.50 → 6,375ユーロ
-- **2027年1月** — ミニジョブの雇用主 ／ 介護保険料を負担
-- **2028年1月** — 扶養の配偶者がいる加入者 ／ 0.52％の上乗せ
-
-※連邦議会の議決が必要。出典：連邦保健省（2026年10月29日参照）
-
-整理：J-Connect。連邦保健省の資料に基づく（2026年10月29日参照）。
+| 項目 | 採択文の内容 | 適用日 |
+| --- | --- | --- |
+| 一般の保険料率 | 現行の3.6％を法律に明記 | 2027年1月1日 |
+| 子どものいない加入者への加算 | 0.6から0.9パーセントポイントへ | 2027年1月1日 |
+| 保険料の算定上限 | 公的健康保険の算定上限を参照 | 2027年1月1日 |
+| 家族保険でカバーされる配偶者・登録パートナー | 対象の加入者に0.52パーセントポイント加算 | 2028年1月1日 |
+| ミニジョブを雇う事業者・家庭 | 対象の雇用に介護保険料の事業主負担を導入 | 2028年1月1日 |
 :::
 
 ![自宅のテーブルで高齢者と介護者が温かい飲み物を楽しむ様子](/assets/images/events/pflegeversicherung-reform-2027-scene-20261202.webp "AI生成の編集イメージ。自宅のテーブルで高齢者と介護者が温かい飲み物を楽しむ様子。")
 
-## 子どものいない人：手取りはいくら減る？
+## 子どものいない加入者の給与明細
 
-介護保険には、子どものいない人だけが払う「上乗せ（Kinderlosenzuschlag）」があります。今は0.6％で、改革案では2027年1月から**0.9％**になります（[連邦保健省](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz)）。
+SGB XI第55条第3項では、対象となる加入者に23歳の誕生月が終わった翌月から加算がかかります。採択文での引き上げ幅は0.3パーセントポイントです。加入者本人が負担する加算なので、保険料の対象となる月額が3,000ユーロなら月9ユーロ、4,000ユーロなら月12ユーロ増える計算です。同じ算定額で比較した例で、税や算定上限の変更は含めていません。
 
-この上乗せ分は、雇用主と半分ずつではなく、働く人が全額を払います。そのため、0.3％の引き上げは、そのまま手取りの減少になります。
+子どもがいるのに加算が続いている場合は、親であることが給与計算や介護保険に反映されているか、勤務先や介護保険金庫（Pflegekasse）に確認してください。
 
-| 月の給与（額面） | 上乗せの増加分（月額） |
-| --- | --- |
-| 3,000ユーロ | 約9ユーロ |
-| 4,000ユーロ | 約12ユーロ |
-| 6,375ユーロ以上（上限） | 約19ユーロ |
+## 家族保険の配偶者とミニジョブ
 
-（J-Connectによる概算。保険料を計算する月収の上限6,375ユーロを超える部分には、保険料はかかりません。）
+新設のSGB XI第55c条では、対象となる配偶者・登録パートナーを家族保険でカバーする加入者に0.52パーセントポイントを加算します。対象の算定月額が4,000ユーロなら月20.80ユーロです。適用除外はSGB V第242b条への参照規定などで定められています。育児や介護などで例外に当たるかは、公布後の条文と介護保険金庫の案内で確認してください。
 
-なお、今の制度では、23歳未満の人には上乗せがかかりません。また、子どもがいる人は上乗せの対象外です。日本で生まれた子どもも含め、子どもがいることを保険組合に届け出ていない場合は、届け出が済んでいるか一度確認しましょう。
+ミニジョブ雇用主の負担は第59b条です。適用日は、家族保険の加算と同じ2028年1月1日と採択文の第15条第2項に記載されています。
 
-## 扶養に入っている配偶者がいる家庭：2028年から上乗せ案
+## 介護等級1の経過措置と代替介護
 
-日本人の家庭で影響が大きそうなのが、配偶者の扱いです。今の制度では、収入が少ない配偶者は、家族保険（Familienversicherung）として、追加の保険料なしで介護保険に入れます。
+採択文では、2026年12月31日にすでに介護等級1だった人は、2028年6月30日まで負担軽減給付（Entlastungsbetrag）を対象サービスに使えます（SGB XI第144条第8項）。在宅介護の等級2〜5については、第45b条が暦年の四半期ごとに最大393ユーロの対象費用を定めています。等級1の経過措置で使える具体的なサービスや精算方法は、介護保険金庫に確認してください。
 
-改革案では、**2028年1月1日から**、家族保険で入っている配偶者や登録パートナーがいる場合、その保険の元になっている加入者の保険料に**0.52％**の上乗せをするとしています（[連邦保健省：よくある質問](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog)）。たとえば、月の給与が4,000ユーロなら、月約21ユーロの負担増になる計算です（J-Connectによる概算）。
+家族などの介護者が一時的に介護できないときの代替介護給付（Verhinderungspflege）は、採択文の第39b条に残りました。利用条件や請求方法は、利用前に介護保険金庫で確認してください。
 
-ただし、次のような場合は上乗せがかからないとされています（[連邦保健省：よくある質問](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog)）。
+2026年12月11日更新。採択文に基づき、料率・給付と適用時期を更新しました。ミニジョブ雇用主の負担開始は2028年1月です。
 
-- 家庭に一定の年齢未満の子どもがいる
-- 自分で生活できない障害のある子どもがいる
-- 配偶者が、家族を週10時間以上家で介護している
-- 配偶者が、年金の支給開始年齢に達している
+## 公式資料
 
-子どもの年齢の線引きについて、連邦保健省の資料の中でも説明が分かれている部分があります。今後の審議で変わる可能性もあるため、決まった内容を確認してから家計の計画に入れるのがよいでしょう。
-
-:::article-info
-**扶養の配偶者がいる場合の上乗せ案（2028年〜）**
-
-家族保険の元になっている加入者の保険料に0.52％
-
-- **月の給与4,000ユーロの例** — 約21ユーロ／月 ／ の負担増（概算）
-- **上乗せがかからない例** — ○ 一定の年齢未満の子どもがいる ／ ○ 自分で生活できない障害のある子どもがいる ／ ○ 配偶者が家族を週10時間以上介護 ／ ○ 配偶者が年金の支給開始年齢に達している
-- **まだ政府案の段階** — 子どもの年齢の線引きなどは ／ 審議で変わる可能性あり
-
-出典：連邦保健省 介護再編法のよくある質問（2026年10月29日参照）
-
-整理：J-Connect。連邦保健省のよくある質問に基づく（2026年10月29日参照）。
-:::
-
-## ミニジョブで人を雇っている場合
-
-今は、ミニジョブで働く人について、雇用主は介護保険料を払っていません。改革案では、2027年からミニジョブの雇用主も介護保険料を負担することになります（[連邦政府](https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862)）。家事の手伝いなどでミニジョブの人を雇っている家庭も、費用が少し増える可能性があります。ミニジョブのルールは「[ドイツのMinijob 2027ガイド](/germany/ja/living/minijob-grenze-2027/)」で紹介しています。
-
-## まだ決定ではない：今後の流れ
-
-2026年12月9日、連邦議会の保健委員会は介護再編法案の修正版を採択しました。修正には、介護者が一時的に介護を代わってもらう給付（Verhinderungspflege）の維持や、すでに介護等級1の認定を受けている人の負担軽減給付（Entlastungsbetrag）に関する経過措置が含まれます。
-
-連邦議会本会議の採決予定は12月11日です。本文の料率と計算例は当初の政府案に基づきます。実際の適用条件は議決後の法案と公布された条文で確認してください。
-
-[連邦議会：介護再編法案の保健委員会採択（2026年12月9日発表）](https://www.bundestag.de/presse/hib/kurzmeldungen-1244188) ／ [連邦議会：本会議の日程](https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076)
-
-消費者団体や労働組合は、配偶者の分への上乗せが収入の少ない家庭の負担になるとして、反対や見直しを求めています。
-
-## 今のうちにできること
-
-1. **給与明細の「介護保険」の欄を確認**：子どものいない人は、上乗せ分が含まれているはずです。1月の給与明細と比べる準備をしておきましょう。
-2. **子どもの届け出を確認**：子どもがいるのに上乗せを払っている場合は、保険組合に子どもの出生証明書などを出すと、上乗せがなくなります。
-3. **健康保険料もあわせて確認**：2027年は健康保険の追加保険料も変わる可能性があります。「[【2027年】ドイツの健康保険料は上がる？](/germany/ja/events/news/health-insurance-zusatzbeitrag-2027/)」もあわせてどうぞ。
-
-2027年1月からのそのほかの変更は「[【2027年1月から】ドイツで何が変わる？](/germany/ja/events/news/germany-january-2027-changes/)」でまとめています。
-
-## 制度案と審議の公式資料
-
-- [連邦議会：介護再編法案の保健委員会採択（2026年12月9日発表）](https://www.bundestag.de/presse/hib/kurzmeldungen-1244188)
-- [連邦保健省：介護再編法を閣議決定](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz)
-- [連邦政府：閣議で介護再編法](https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862)
-- [連邦保健省：介護再編法（PNOG）のよくある質問](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog)
-- [連邦保健省：介護再編法の政府案（PDF）](https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Gesetze_und_Verordnungen/GuV/P/Kabinett-GE_Pflegeneuordnungsgesetz_PNOG.pdf)
-- [連邦議会：介護保険の再編を審議](https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076)
-
-審議状況は2026年12月10日確認。計算例は概算で、実際の金額は保険組合や給与の条件によって異なります。
+- [連邦議会：12月11日の本会議と採決結果](https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524)
+- [連邦議会：記名投票の結果](https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1052)
+- [連邦議会資料21/9687：採択文（対照表右欄、PDF）](https://dserver.bundestag.de/btd/21/096/2109687.pdf)
+- [社会法典第11編第55条：現行の保険料規定](https://www.gesetze-im-internet.de/sgb_11/__55.html)
+- [連邦議会：介護再編法の審議経過（DIP）](https://dip.bundestag.de/vorgang/gesetz-zur-neuordnung-der-pflegeversicherung-pflegeneuordnungsgesetz/340168)

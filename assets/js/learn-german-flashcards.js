@@ -5,21 +5,20 @@
   if (!root) return;
 
   const DECKS_URL = "/assets/data/learn-german/flashcards/decks.json";
-  const ENGLISH_PRACTICAL_DECK = "a1-practical-50-en";
-  const ORIGINAL_PRACTICAL_DECK = "a1-practical-50";
   const editionLink = document.querySelector(".edition-link[data-edition]");
   if (editionLink?.lang === "ja") {
     // The shared link handler first copies the current page's query.
     document.addEventListener("click", event => {
       if (!editionLink.contains(event.target)) return;
       const paired = new URL(editionLink.href);
-      if (paired.searchParams.get("deck") !== ENGLISH_PRACTICAL_DECK) return;
-      paired.searchParams.set("deck", ORIGINAL_PRACTICAL_DECK);
+      const deck = state.decks.find(candidate => candidate.deck_id === paired.searchParams.get("deck"));
+      if (!deck?.source_deck_id) return;
+      paired.searchParams.set("deck", deck.source_deck_id);
       editionLink.href = paired.href;
     });
   }
   const DATA_BASE = "/assets/data/learn-german/flashcards/";
-  const INVENTORY_SCRIPT_URL = "/assets/js/learn-german-flashcards-inventory.js?v=vocabulary-sheet-20261021";
+  const INVENTORY_SCRIPT_URL = "/assets/js/learn-german-flashcards-inventory.js?v=20261210-english-core";
   const TARGETS_SCRIPT_URL = "/assets/js/learn-german-flashcards-targets.js?v=20261210-english-deck";
   const BACKUP_SCHEMA_VERSION = 1;
   const CARD_ID_PATTERN = /^(?:(?:expand|edit)-)?(?:a1|a2|b1|b2|c1|c2)-(?:[a-z]+-)?\d{3,5}$/;
@@ -417,8 +416,9 @@
 
   async function selectDeck(deckId) {
     disableAutoSpeech();
-    if (deckId === ENGLISH_PRACTICAL_DECK && document.documentElement.lang === "ja") {
-      deckId = ORIGINAL_PRACTICAL_DECK;
+    if (document.documentElement.lang === "ja" && deckId.endsWith("-en") &&
+        state.decks.some(deck => deck.deck_id === deckId.slice(0, -3))) {
+      deckId = deckId.slice(0, -3);
       const url = new URL(location.href);
       url.searchParams.set("deck", deckId);
       history.replaceState({}, "", url);
@@ -443,9 +443,7 @@
       if (editionLink) {
         const paired = new URL(editionLink.href);
         paired.search = location.search;
-        if (deck.deck_id === ENGLISH_PRACTICAL_DECK) {
-          paired.searchParams.set("deck", ORIGINAL_PRACTICAL_DECK);
-        }
+        if (deck.source_deck_id) paired.searchParams.set("deck", deck.source_deck_id);
         editionLink.href = paired.href;
       }
       rememberDeck(deck.deck_id);
@@ -997,7 +995,7 @@
         if (!isFiniteNonNegative(entry[key])) throw new Error(`不正な数値 ${key} が含まれています。`);
       }
     });
-    const validDeckIds = new Set([...state.decks.map(deck => deck.deck_id), ENGLISH_PRACTICAL_DECK]);
+    const validDeckIds = new Set(state.decks.flatMap(deck => deck.translation_file ? [deck.deck_id] : [deck.deck_id, deck.deck_id + "-en"]));
     payload.sessions.forEach(session => {
       if (!session || !validDeckIds.has(session.deck_id)) throw new Error("不明な教材のセッションが含まれています。");
       if (!Array.isArray(session.card_ids) || !session.card_ids.length || session.card_ids.length > MAX_SESSION_CARDS) throw new Error("不正なセッションカード一覧です。");

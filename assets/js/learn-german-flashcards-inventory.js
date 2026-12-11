@@ -40,6 +40,12 @@
       pageStatus: root.querySelector("#flashcardsInventoryPageStatus"),
       sortButtons: Array.from(root.querySelectorAll("[data-inventory-sort]"))
     };
+    const meaningLabel = root.querySelector('[data-inventory-sort="japanese"]').firstChild;
+    const originalMeaningLabel = meaningLabel.textContent;
+    const originalSearchPlaceholder = elements.search.placeholder;
+    const meaning = card => card.english?.meaning || card.japanese;
+    const exampleTranslation = card => card.english?.example || card.example_ja;
+    const usage = card => card.english?.usage || card.usage_note_ja || "";
     const state = {
       deck: null,
       cardsById: new Map(),
@@ -139,11 +145,11 @@
         if (query) {
           const searchable = normalizedSearchText([
             card.display_de,
-            card.japanese,
+            meaning(card),
             card.example_de,
-            card.example_ja,
+            exampleTranslation(card),
             formatGrammar(card),
-            card.usage_note_ja || ""
+            usage(card)
           ].join(" "));
           if (!searchable.includes(query)) return false;
         }
@@ -159,7 +165,7 @@
         return true;
       });
 
-      const collator = new Intl.Collator(state.sortKey === "display_de" ? "de" : "ja", { numeric: true, sensitivity: "base" });
+      const collator = new Intl.Collator(state.sortKey === "display_de" ? "de" : state.deck?.translation_file ? "en" : "ja", { numeric: true, sensitivity: "base" });
       const direction = state.sortDirection === "desc" ? -1 : 1;
       entries.sort((left, right) => {
         let comparison = 0;
@@ -167,7 +173,7 @@
           case "saved": comparison = Number(left.progress.saved) - Number(right.progress.saved); break;
           case "level": comparison = collator.compare(left.card.primary_level || "", right.card.primary_level || ""); break;
           case "display_de": comparison = collator.compare(left.card.display_de, right.card.display_de); break;
-          case "japanese": comparison = collator.compare(left.card.japanese, right.card.japanese); break;
+          case "japanese": comparison = collator.compare(meaning(left.card), meaning(right.card)); break;
           case "example": comparison = collator.compare(left.card.example_de || "", right.card.example_de || ""); break;
           case "part_of_speech": comparison = collator.compare(partOfSpeechLabels[left.card.part_of_speech] || left.card.part_of_speech, partOfSpeechLabels[right.card.part_of_speech] || right.card.part_of_speech); break;
           case "status": comparison = statusOrder[left.progress.status] - statusOrder[right.progress.status]; break;
@@ -198,22 +204,35 @@
       appendCell(row, createElement("span", "flashcards-inventory-level", card.primary_level || "未判定"));
 
       const german = document.createElement("div");
-      german.append(createElement("span", "flashcards-inventory-word", card.display_de));
+      const word = createElement("span", "flashcards-inventory-word", card.display_de);
+      word.lang = "de";
+      german.append(word);
       const category = formatCategory(card);
       if (category) german.append(createElement("span", "flashcards-inventory-subtext", category));
       appendCell(row, german);
-      appendCell(row, card.japanese);
+      const translatedMeaning = createElement("span", "", meaning(card));
+      translatedMeaning.lang = card.english ? "en" : "ja";
+      appendCell(row, translatedMeaning);
 
       const example = document.createElement("div");
       example.className = "flashcards-inventory-example";
-      example.title = card.example_de ? `${card.example_de}\n${card.example_ja}` : "例文は準備中です";
-      example.append(createElement("span", "", card.example_de || "準備中"));
-      if (card.example_ja) example.append(createElement("span", "flashcards-inventory-example-ja", card.example_ja));
+      const translatedExample = exampleTranslation(card);
+      example.title = card.example_de ? [card.example_de, translatedExample].filter(Boolean).join("\n") : "例文は準備中です";
+      const germanExample = createElement("span", "", card.example_de || "準備中");
+      if (card.example_de) germanExample.lang = "de";
+      example.append(germanExample);
+      if (translatedExample) {
+        const translation = createElement("span", "flashcards-inventory-example-ja", translatedExample);
+        translation.lang = translatedMeaning.lang;
+        example.append(translation);
+      }
       appendCell(row, example);
 
       const grammar = document.createElement("div");
       grammar.append(createElement("span", "flashcards-inventory-badge", partOfSpeechLabels[card.part_of_speech] || card.part_of_speech));
-      grammar.append(createElement("span", "flashcards-inventory-subtext", formatGrammar(card)));
+      const grammarNote = createElement("span", "flashcards-inventory-subtext", formatGrammar(card));
+      grammarNote.lang = translatedMeaning.lang;
+      grammar.append(grammarNote);
       appendCell(row, grammar);
       const progressCell = document.createElement("div");
       progressCell.append(createElement("span", `flashcards-inventory-badge is-${progress.status}`, statusLabel(progress)));
@@ -279,7 +298,11 @@
       const allProgress = await storage.getAllProgress();
       state.progressByCardId = new Map(allProgress.map(progress => [progress.card_id, progress]));
       elements.title.textContent = `${deck.target_level || "A1〜C2"}・全${Number(deck.card_count).toLocaleString("ja-JP")}項目リスト`;
-      elements.description.textContent = "ドイツ語・日本語・例文・文法・学習進捗を一覧できます。長い内容は省略表示され、カーソルを合わせると全文を確認できます。";
+      meaningLabel.textContent = deck.translation_file ? "Back (English)" : originalMeaningLabel;
+      elements.search.placeholder = deck.translation_file ? "German, English or example sentences" : originalSearchPlaceholder;
+      elements.description.textContent = deck.translation_file
+        ? "Browse German words, English meanings, examples, grammar notes and your study progress."
+        : "ドイツ語・日本語・例文・文法・学習進捗を一覧できます。長い内容は省略表示され、カーソルを合わせると全文を確認できます。";
       elements.levelField.hidden = deck.deck_kind !== "cefr-all";
       elements.section.hidden = false;
       render();
@@ -298,21 +321,22 @@
 
     function downloadCsv() {
       if (!state.deck || !state.filteredEntries.length) return;
+      const english = Boolean(state.deck.translation_file);
       const columns = [
-        "order", "saved", "level", "category", "german", "japanese", "example_de", "example_ja",
+        "order", "saved", "level", "category", "german", english ? "english" : "japanese", "example_de", english ? "example_en" : "example_ja",
         "grammar_info", "usage_note", "status", "attempts", "last_reviewed_at", "next_review_at"
       ];
       const rows = state.filteredEntries.map(({ card, order, progress }) => [
         order,
         progress.saved ? "yes" : "no",
         card.primary_level,
-        card.category_ja || "",
+        english ? formatCategory(card) : (card.category_ja || ""),
         card.display_de,
-        card.japanese,
+        meaning(card),
         card.example_de,
-        card.example_ja,
+        exampleTranslation(card),
         formatGrammar(card),
-        card.usage_note_ja || "",
+        usage(card),
         progress.status,
         progress.attempts || 0,
         progress.last_reviewed || "",

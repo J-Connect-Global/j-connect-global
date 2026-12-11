@@ -172,7 +172,7 @@ export async function start(guestData, setProfileSession = () => {}) {
     form.addEventListener('submit',async event => {
       event.preventDefault();
       if (!address) { await requestCode(); return; }
-      if (busy || !consent.checked || !/^[0-9]{6}$/.test(code.value)) return;
+      if (busy || !consent.checked || !code.checkValidity()) return;
       busy = true; update();
       try {
         const {data,error} = await ephemeral.auth.verifyOtp({email:address,token:code.value,type:'email'});

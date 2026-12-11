@@ -49,7 +49,7 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
   await activateDarkMode(page);
   expect(await hero.evaluate(img => img.currentSrc)).toBe(heroUrl);
   const phone = page.viewportSize().width <= 700;
-  await expect(page.locator(".home-featured .home-card:visible")).toHaveCount(phone ? 2 : 3);
+  await expect(page.locator(".home-featured .home-card:visible")).toHaveCount(3);
   await expect(page.locator(".home-news-item:visible")).toHaveCount(phone ? 2 : 3);
   await expect(page.locator("#living .home-primary")).toHaveAccessibleName("生活・手続きの記事一覧へ");
   for (const section of ["#community", "#living", "#jobs", "#news-events", "#travel", "#learn-german"]) {
@@ -57,6 +57,35 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
     await expect(page.locator(section + " h2")).toBeVisible();
   }
   await assertRouteReady(page);
+});
+
+test("the Dresden feature and its photo credit are visible on mobile in both editions", async ({ page }) => {
+  for (const locale of ["ja", "en"]) {
+    await openRoute(page, `/germany/${locale}/`);
+    const feature = page.locator(".home-featured .home-card-credit-group").filter({
+      has: page.locator('a[href$="/dresden-striezelmarkt-2026-guide/"]')
+    });
+    const card = feature.locator(".home-card");
+    const image = card.locator("img");
+    const credit = feature.locator(".home-photo-credit");
+    const source = credit.getByRole("link", { name: /Wikimedia Commons/ });
+    await card.scrollIntoViewIfNeeded();
+    await expect(card).toBeVisible();
+    await expect.poll(() => image.evaluate(node =>
+      node.complete && node.naturalWidth > 0 && node.currentSrc.includes("dresden-christmas-markets-real")
+    )).toBe(true);
+    await expect(source).toBeHidden();
+    await credit.locator("summary").click();
+    await expect(source).toBeVisible();
+    await expect(credit.getByRole("link", { name: "CC BY-SA 3.0" })).toBeVisible();
+    await expect(credit.locator(".article-photo-credit")).toHaveCSS("display", "block");
+    const clearance = await feature.evaluate(node =>
+      node.querySelector(".article-photo-credit").getBoundingClientRect().top -
+      node.querySelector(".home-card").getBoundingClientRect().bottom
+    );
+    expect(clearance).toBeGreaterThanOrEqual(0);
+    await assertNoHorizontalOverflow(page);
+  }
 });
 
 test("article thumbnails omit AI badges while article image credits remain", async ({ page }) => {
@@ -70,16 +99,17 @@ test("article thumbnails omit AI badges while article image credits remain", asy
   ]) {
     await openRoute(page, route);
     await expect(page.locator(".home-image-label, .life-credit")).toHaveCount(0);
-    await expect(page.locator(".edition-thumb-credit, .scene-photo small").filter({
+    await expect(page.locator(".edition-thumb-credit, .scene-photo-credit").filter({
       hasText: /AI生成|生成AI|AIイメージ/
     })).toHaveCount(0);
   }
   const featuredPhrase = page.locator("#scene-cards .scene-card").first();
   await expect(featuredPhrase).toHaveAttribute("href", "/germany/ja/learn-german/christmas-market-phrases/");
   await expect(featuredPhrase.locator(".scene-photo img")).toHaveAttribute("src", "/assets/img/events/gluehwein-christmas-market-guide.webp");
-  const photoCredit = featuredPhrase.locator(".scene-photo small");
+  const photoCredit = featuredPhrase.locator(".scene-copy .scene-photo-credit");
   await expect(photoCredit).toHaveText("Wikimedia Commons / Basotxerri / CC BY-SA 4.0");
   await expect(photoCredit).toBeVisible();
+  await expect(featuredPhrase.locator(".scene-photo small")).toHaveCount(0);
   await openRoute(page, "/germany/ja/living/germany-bread-guide/");
   await expect(page.locator(".article-hero-media figcaption")).toContainText("AI生成");
 });
@@ -411,7 +441,7 @@ test('illustrated guide keeps TOC outside the body on mobile in both languages',
     const desktopToc = main.locator('.article-sidebar .article-sidebar-toc');
     const mobileToc = main.locator('.article-mobile-toc');
     await expect(main.locator('.reader-contents')).toHaveCount(0);
-    await expect(desktopToc.locator('a')).toHaveCount(8);
+    await expect(desktopToc.locator('.reader-toc-chapters > li > a')).toHaveCount(8);
     await expect(mobileToc.locator('a')).toHaveCount(8);
     
     await expect(desktopToc).toBeHidden();
@@ -420,7 +450,8 @@ test('illustrated guide keeps TOC outside the body on mobile in both languages',
     await mobileToc.locator('summary').click();
     await expect(mobileToc.locator('a').first()).toBeVisible();
     await expect(mobileToc.locator('a').last()).toBeVisible();
-    await expect(main.locator('.reader-related')).toBeVisible();
+    await expect(main.locator('.reader-related')).toBeHidden();
+    await expect(main.locator('.reader-related-footer')).toBeVisible();
     await assertNoHorizontalOverflow(page);
   }
 });

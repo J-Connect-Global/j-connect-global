@@ -130,7 +130,7 @@ test('Dresden Japanese title uses a single line where it fits, and cached contro
   await expect(header.locator('.jcr-article-actions button')).toHaveCount(1);
   await expect(header.getByRole('button',{name:/チェックリストに追加/})).toHaveCount(0);
   expect(requested).toContain('/assets/js/common.js?v=20261208-standard-header');
-  expect(requested).toContain('/assets/js/jc-reader-tools.js?v=20261208-standard-header');
+  expect(requested).toContain('/assets/js/jc-reader-tools.js?v=20261211-explanation-sources');
   await page.evaluate(() => document.fonts.ready);
   for (const width of [1920,1440,390,320]) {
     await page.setViewportSize({width,height:1000});

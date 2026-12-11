@@ -10,7 +10,7 @@ const englishHealth = health.replace('/ja/', '/en/');
 const englishMy = my.replace('/ja/', '/en/');
 const canonicalOrigin = 'https://j-connect-global.com';
 
-async function mockEndpoint(page, consent = false, locale = 'ja') {
+async function mockEndpoint(page, consent = false, locale = 'ja', responseSources = sources => ({ sources })) {
   const requests = [];
   const source = locale === 'en'
     ? { title: 'Health insurance', url: canonicalOrigin + englishHealth }
@@ -28,7 +28,7 @@ async function mockEndpoint(page, consent = false, locale = 'ja') {
       await route.fulfill({ json: { ok: true, result: { answer: JSON.stringify([id]), sources: [] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
       return;
     }
-    await route.fulfill({ json: { ok: true, result: { answer: locale === 'en' ? 'This answer is based on the article.' : '記事に基づくAI回答です。', sources: [source] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
+    await route.fulfill({ json: { ok: true, result: { answer: locale === 'en' ? 'This answer is based on the article.' : '記事に基づくAI回答です。', ...responseSources([source]), follow_ups: [], confidence: 'high' } }, headers: { 'Access-Control-Allow-Origin': '*' } });
   });
   return requests;
 }
@@ -526,6 +526,9 @@ test('selecting an article term opens a contextual explanation after one explici
   const dialog = page.getByRole('dialog', { name: '選択した文章のAI解説' });
   await expect(dialog.locator('blockquote')).toContainText('公的医療保険（GKV）');
   await expect(dialog.locator('.jcr-answer-text')).toHaveText('記事に基づくAI回答です。');
+  const sources = dialog.locator('.jcr-answer-text + .jcr-explanation-sources');
+  await expect(sources.getByRole('heading', { name: '出典', exact: true })).toBeVisible();
+  await expect(sources.getByRole('link', { name: await page.locator('main h1').innerText(), exact: true })).toHaveAttribute('href', health);
   expect(requests).toHaveLength(1);
   expect(requests[0]).toContain('公的医療保険（GKV）');
   assertChatRequest(requests[0], 'ja', health);
@@ -559,6 +562,8 @@ test('English reader tools share saved articles and cite the displayed English a
   await expect(dialog.getByRole('button', { name: 'Close explanation' })).toBeFocused();
   await expect(dialog.locator('blockquote')).toContainText('statutory health insurance (GKV)');
   await expect(dialog.locator('.jcr-answer-text')).toHaveText('This answer is based on the article.');
+  const citation = dialog.locator('.jcr-explanation-sources').getByRole('link');
+  await expect(citation).toHaveAttribute('href', englishHealth);
   expect(requests).toHaveLength(1);
   expect(formField(requests[0], 'question')).toContain('statutory health insurance (GKV)');
   const sources = assertChatRequest(requests[0], 'en', englishHealth);
@@ -575,6 +580,68 @@ test('English reader tools share saved articles and cite the displayed English a
   await page.goto(health);
   await expect(page.getByRole('button', { name: '記事の保存を解除する', exact: true })).toHaveAttribute('aria-pressed', 'true');
 });
+
+test('English bread guide citation stays in the narrow explanation panel and opens the English article', async ({ page }) => {
+  const bread = '/germany/en/living/germany-bread-guide/';
+  const mockedTitle = 'German Bread Guide: How to Identify, Taste and Enjoy 12 Common Types';
+  await mockEndpoint(page, true, 'en', () => ({
+    sources: [{ title: mockedTitle, url: bread }]
+  }));
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto(bread + '?selection-test=1');
+  const title = await page.locator('main h1').innerText();
+  const dialog = await explainEnglishSelection(page);
+  const sources = dialog.locator('.jcr-answer-text + .jcr-explanation-sources');
+  await expect(sources.getByRole('heading', { name: 'Sources', exact: true })).toBeVisible();
+  const link = sources.getByRole('link', { name: title, exact: true });
+  await expect(link).toHaveAttribute('href', bread);
+  expect(await dialog.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  const navigation = page.waitForNavigation();
+  await link.click();
+  const response = await navigation;
+  expect(response.ok()).toBe(true);
+  await expect(page).toHaveURL(new RegExp(bread + '$'));
+  await expect(page.locator('main h1')).toHaveText(title);
+});
+
+for (const [label, responseSources] of [
+  ['empty sources', () => ({ sources: [] })],
+  ['missing sources', () => ({})],
+  ['only unrelated or external sources', () => ({
+    sources: [
+      { title: 'Unrelated', url: '/germany/en/living/anmeldung-guide/' },
+      { title: 'External', url: 'https://example.com' + englishHealth },
+      { title: 'Other edition', url: health }
+    ]
+  })]
+]) {
+  test(`selection explanation preserves its body and layout with ${label}`, async ({ page }) => {
+    await mockEndpoint(page, true, 'en', responseSources);
+    await page.goto(englishHealth);
+    const dialog = await explainEnglishSelection(page);
+    await expect(dialog.locator('.jcr-answer-text')).toHaveText('This answer is based on the article.');
+    await expect(dialog.locator('.jcr-answer-text + .jcr-muted')).toBeVisible();
+    await expect(dialog.locator('.jcr-explanation-sources')).toHaveCount(0);
+  });
+}
+
+async function explainEnglishSelection(page) {
+  const paragraph = page.locator('.article-body p').filter({ hasText: /[a-z]{6}/i }).first();
+  await paragraph.scrollIntoViewIfNeeded();
+  await paragraph.evaluate(element => {
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+    let text = walker.nextNode();
+    while (text && text.length < 6) text = walker.nextNode();
+    const range = document.createRange();
+    range.setStart(text, 0);
+    range.setEnd(text, Math.min(20, text.length));
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+  });
+  await page.getByRole('button', { name: 'Get an AI explanation of the selected text' }).click();
+  return page.getByRole('dialog', { name: 'AI explanation of the selected text' });
+}
 
 test('My J-Connect preserves favorites and progress with data management in profile settings', async ({ page }) => {
   await mockEndpoint(page);

@@ -13,6 +13,10 @@ next_review: "2027-06-11"
 canonical_url: "/germany/ja/living/germany-milk-types-guide/"
 article_standard: "2026-11"
 tags: ["牛乳","Milch","スーパー","買い物","H-Milch","Frischmilch"]
+image: "/assets/img/living/germany-milk-types-guide.webp"
+image_alt: "屋外のテーブルに置かれた牛乳入りのガラスのピッチャーとグラス"
+image_caption: "牛乳を入れたガラスのピッチャーとグラス（2017年撮影、参考写真）。"
+image_credit: "Wikimedia Commons / Couleur / CC0 1.0"
 related_articles: ["germany-bread-guide","nrw-christmas-opening-hours-2026","germany-supermarket-frozen-food"]
 official_sources:
   - title: "BZfE｜牛乳の選び方と保存"
@@ -28,6 +32,8 @@ official_sources:
 # ドイツの牛乳の選び方｜Vollmilch・Frischmilch・H-Milchの違いとスーパーでの買い方
 
 ドイツのスーパーで牛乳を探すと、冷蔵庫に並ぶパックと常温の棚に並ぶパックの両方があります。しかも、同じ「Vollmilch」にも冷蔵タイプと常温保存できるタイプがあるため、最初は戸惑うかもしれません。買う前に見るべきなのは、脂肪分と加熱・保存方法の二つです。朝食にも料理にも使える身近な食材だからこそ、普段の消費量に合わせて選びましょう。
+
+カバー写真：[Couleur / Wikimedia Commons（2017年）](https://commons.wikimedia.org/wiki/File:Milk-2474993_1920.jpg)、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。トリミング・縮小・形式変換。店頭の商品写真ではありません。
 
 ## まず結論
 
@@ -76,6 +82,10 @@ official_sources:
 | H-Milch | 商品表示に従い未開封は常温保存可 | 数か月保存できる商品が多い。期限と保管条件を確認 |
 
 店頭で「länger haltbar」と書かれていても冷蔵品なら常温の棚には置きません。H-Milchは加熱処理で保存性を高めた牛乳で、開封後も常温で保存できるわけではありません。
+
+![木製テーブルの上に置いたグラス一杯の牛乳](/assets/images/living/germany-milk-types-guide-glass.webp "参考写真：Santeri Viinamäki / Wikimedia Commons、2016年12月16日撮影。縮小・WebP変換。")
+
+写真：[Santeri Viinamäki / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glass_of_milk.jpg)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。加工画像も同ライセンスです。写真だけでは脂肪分や保存方法を判断できないため、必ず商品表示を確認してください。
 
 ## 手順
 

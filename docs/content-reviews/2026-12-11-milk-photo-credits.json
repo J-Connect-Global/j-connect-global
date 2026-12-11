@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "images": [
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Milk-2474993_1920.jpg",
+      "author": "Couleur",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "2017年撮影。トリミング・縮小・WebP/JPEG変換。",
+      "files": [
+        "/assets/img/living/germany-milk-types-guide.webp",
+        "/assets/img/living/germany-milk-types-guide-480w.webp",
+        "/assets/img/living/germany-milk-types-guide-768w.webp",
+        "/assets/img/living/germany-milk-types-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_milk.jpg",
+      "author": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "2016年12月16日撮影。1280px版を縮小・微小トリミング・WebP変換。加工画像も同ライセンス。",
+      "files": [
+        "/assets/images/living/germany-milk-types-guide-glass.webp"
+      ]
+    }
+  ]
+}

@@ -21,7 +21,7 @@ async function startOrderedSession(page, direction, label) {
   await expect(page.locator("#flashcardsStudy")).toBeVisible();
 }
 
-test("the English A1 core picker opens a separate 90-card deck and switches to its Japanese source", async ({ page }) => {
+test("the English A1 core picker opens a separate 120-card deck and switches to its Japanese source", async ({ page }) => {
   await openRoute(page, englishRoute);
   const picker = page.locator("#flashcardsDeckPickerGrid");
   await expect(picker.locator(`a[href="?deck=${practicalDeck}"]`)).toBeVisible();
@@ -35,10 +35,11 @@ test("the English A1 core picker opens a separate 90-card deck and switches to i
   const core = decks.find(deck => deck.deck_id === englishDeck);
   const source = decks.find(deck => deck.deck_id === originalDeck);
   const practical = decks.find(deck => deck.deck_id === practicalDeck);
-  expect(core.card_ids).toHaveLength(90);
+  expect(core.card_ids).toHaveLength(120);
   expect(core.card_ids[0]).toBe("a1-0053");
   expect(core.card_ids).toContain("a1-0113");
   expect(core.card_ids.indexOf("a1-0121")).toBeGreaterThanOrEqual(60);
+  expect(core.card_ids.indexOf("a1-0154")).toBeGreaterThanOrEqual(90);
   expect(source.card_ids).toHaveLength(650);
   expect(practical.card_ids).toHaveLength(50);
   expect(core.card_ids.filter(id => practical.card_ids.includes(id))).toEqual([]);
@@ -84,13 +85,18 @@ test("the English A1 inventory shows all reviewed cards and finds an English glo
   const rows = inventory.locator("#flashcardsInventoryBody tr");
   await expect(rows).toHaveCount(50);
   const beverage = rows.locator('[data-inventory-save="a1-0121"]');
+  const daughter = rows.locator('[data-inventory-save="a1-0191"]');
   await expect(beverage).toHaveCount(0);
   await inventory.locator("#flashcardsInventoryNext").click();
-  await expect(rows).toHaveCount(40);
+  await expect(rows).toHaveCount(50);
   await expect(beverage).toBeVisible();
+  await expect(daughter).toHaveCount(0);
+  await inventory.locator("#flashcardsInventoryNext").click();
+  await expect(rows).toHaveCount(20);
+  await expect(daughter).toBeVisible();
   await expect(inventory.locator("#flashcardsInventoryNext")).toBeDisabled();
   await inventory.locator("#flashcardsInventoryPageSize").selectOption("all");
-  await expect(rows).toHaveCount(90);
+  await expect(rows).toHaveCount(120);
 
   await inventory.locator("#flashcardsInventorySearch").fill("evening gathering");
   await expect(rows).toHaveCount(1);
@@ -117,4 +123,12 @@ test("the English A1 inventory shows all reviewed cards and finds an English glo
   await expect(beverage).toBeVisible();
   await expect(rows.getByText("das Getränk", { exact: true })).toBeVisible();
   await expect(rows.getByText(/beverage/i)).toHaveAttribute("lang", "en");
+
+  const fastener = rows.locator('[data-inventory-save="a1-0154"]');
+  await expect(fastener).toHaveCount(0);
+  await inventory.locator("#flashcardsInventorySearch").fill("fastener");
+  await expect(rows).toHaveCount(1);
+  await expect(fastener).toBeVisible();
+  await expect(rows.getByText("die Mutter", { exact: true })).toBeVisible();
+  await expect(rows.getByText(/fastener/i)).toHaveAttribute("lang", "en");
 });

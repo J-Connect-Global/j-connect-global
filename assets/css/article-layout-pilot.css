@@ -211,6 +211,41 @@ body .reader-pilot .reader-intro p {
     font-size: 1rem;
   }
 
+  .reader-pilot .reader-toc-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .reader-pilot .reader-toc-view-toggle {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 30px;
+    height: 28px;
+    padding: 0;
+    border: 1px solid var(--color-border, var(--jc-line));
+    border-radius: 6px;
+    background: var(--color-card-bg, #fff);
+    color: var(--color-primary, var(--jc-blue));
+    cursor: pointer;
+  }
+
+  .reader-pilot .reader-toc-view-toggle:is(:hover, [aria-pressed="true"]) {
+    border-color: currentColor;
+    background: var(--color-primary-soft, var(--jc-soft));
+  }
+
+  .reader-pilot .reader-toc-view-toggle:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  .reader-pilot .reader-toc-view-toggle[aria-pressed="false"] .reader-toc-icon-extension {
+    display: none;
+  }
+
   .reader-pilot .article-sidebar-toc-list {
     position: relative;
     display: block;
@@ -236,6 +271,8 @@ body .reader-pilot .reader-intro p {
     padding-inline-start: 6px;
     border-inline-start: 1px solid var(--jc-line);
   }
+
+  .reader-pilot .reader-toc-chapters ul[hidden] { display: none; }
 
   body .reader-pilot .article-sidebar-toc a {
     padding: 5px 7px;

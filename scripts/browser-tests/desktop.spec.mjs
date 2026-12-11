@@ -188,6 +188,46 @@ test("home renders no more than four active Jobs and can activate dark mode", as
   await assertRouteReady(page);
 });
 
+test("home aligns community and job lists side by side and stacks them on mobile", async ({ page }) => {
+  await stubDriveImages(page);
+  for (const language of ["ja", "en"]) {
+    await openDataRoute(page, `/germany/${language}/`, [
+      "/assets/data/community/posts.json",
+      "/assets/data/jobs/jobs.json"
+    ]);
+    for (const width of [1440, 768, 701]) {
+      await page.setViewportSize({ width, height: 900 });
+      const { communityFirst, communityLast, jobsFirst, jobsLast, note } = await page.locator(".home-services").evaluate((services) => {
+        const bounds = (selector) => services.querySelector(selector).getBoundingClientRect().toJSON();
+        return {
+          communityFirst: bounds("#homeCommunityCards > a:first-of-type"),
+          communityLast: bounds("#homeCommunityCards > a:last-of-type"),
+          jobsFirst: bounds("#homeJobsCards > a:first-of-type"),
+          jobsLast: bounds("#homeJobsCards > a:last-of-type"),
+          note: bounds("#jobs .home-trust"),
+        };
+      });
+      expect(communityFirst.right).toBeLessThan(jobsFirst.left);
+      expect(Math.abs(communityFirst.top - jobsFirst.top)).toBeLessThan(1);
+      expect(Math.abs(communityLast.bottom - jobsLast.bottom)).toBeLessThan(1);
+      expect(note.top).toBeGreaterThan(jobsLast.bottom);
+    }
+
+    await page.setViewportSize({ width: 390, height: 900 });
+    const community = page.locator("#homeCommunityMini");
+    const jobs = page.locator("#homeJobsMini");
+    await expect(community).toBeVisible();
+    await expect(jobs).toBeVisible();
+    await expect(page.locator("#homeCommunityCards")).toBeHidden();
+    await expect(page.locator("#homeJobsCards")).toBeHidden();
+    const communityList = await community.boundingBox();
+    const jobsList = await jobs.boundingBox();
+    expect(jobsList.y).toBeGreaterThan(communityList.y + communityList.height);
+    expect(jobsList.x).toBe(communityList.x);
+    await assertNoHorizontalOverflow(page);
+  }
+});
+
 test("crawler-first snapshots remain readable and canonical without JavaScript", async ({ browser }, testInfo) => {
   const context = await browser.newContext({
     baseURL: testInfo.project.use.baseURL,

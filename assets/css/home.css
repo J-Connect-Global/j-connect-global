@@ -94,7 +94,7 @@ main.home-editorial {
 .home-travel .home-banner-copy strong { font-size: clamp(1.25rem, 2.3vw, 2rem); }
 .home-study-links { margin: 10px 0 0; gap: 8px 1.3rem; }
 .home-study-links a { color: var(--home-link); font-size: .84rem; }
-.home-services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.home-services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; }
 .home-service-links { margin: 10px 0; }
 .home-service-links a { display: inline-flex; align-items: center; gap: 9px; }
 #homeCommunityMini, #homeJobsMini { display: none; }
@@ -116,6 +116,26 @@ main.home-editorial {
 
 .home-services .portal3-fallback-actions { display: flex; flex-flow: row wrap; gap: .7rem; width: fit-content; margin-block: 4px; color: var(--home-link); }
 .home-services .home-trust { font-size: .77rem; margin-top: 8px; color: var(--home-muted); }
+@media (min-width: 701px) {
+  .home-services > .home-section {
+    display: grid;
+    grid-row: 1 / span 4;
+    grid-template-rows: subgrid;
+  }
+  .home-services .home-section-title { grid-row: 1; }
+  .home-service-links { grid-row: 2; align-items: flex-start; }
+  /* Share the list row and keep the jobs note below both lists. */
+  #homeCommunityCards, #homeJobsCards {
+    grid-row: 3;
+    display: flex;
+    flex-direction: column;
+  }
+  #homeCommunityCards > a, #homeJobsCards > a {
+    flex-grow: 1;
+    align-content: center;
+  }
+  .home-services .home-trust { grid-row: 4; }
+}
 .home-ai { grid-template-columns: minmax(0, 1fr) auto; background: var(--home-wash); border: 1px solid var(--home-rule); border-radius: 9px; padding: 12px; }
 .home-ai .home-section-title { display: flex; align-items: center; gap: 12px; }
 .home-ai .home-section-title p { padding-left: 0; }

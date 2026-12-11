@@ -180,5 +180,905 @@
     "meaning": "brother",
     "example": "Where’s your brother?",
     "grammar": "Noun with the article der. For ‘older brother’, say älterer Bruder."
+  },
+  "a1-0085": {
+    "source_sha256": "590e2be31b0551a95ea665579b25a055bf23576f0fda113853fe9d8dd431ad44",
+    "meaning": "at (a time), around (a place or object)",
+    "example": "The course starts at nine o’clock.",
+    "grammar": "This preposition takes the accusative. For example, um neun Uhr means ‘at nine o’clock’ and um das Haus means ‘around the house’."
+  },
+  "a1-0086": {
+    "source_sha256": "b5e6f9a5bf1b6635fcbb8c4176502087f1aeee78109137935a34fb99e6e704dc",
+    "meaning": "book",
+    "example": "Close the book!",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0087": {
+    "source_sha256": "cd29893c1db1a7b3c0540d9038821c050cd6b9ccec55e0f1793a5ccc4158c642",
+    "meaning": "still, yet",
+    "example": "Not yet.",
+    "grammar": "Adverb."
+  },
+  "a1-0088": {
+    "source_sha256": "5a322c271abe0c053bde084d4220122c48ef8c3a56241cd67b464d9d3cdb8491",
+    "meaning": "bus",
+    "example": "Take a bus.",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0089": {
+    "source_sha256": "8d0c9a45be38ed0a5844876453c7aab2bef4ecfc9ecc18b5c02916f95023f646",
+    "meaning": "but",
+    "example": "But why?",
+    "grammar": "Conjunction."
+  },
+  "a1-0090": {
+    "source_sha256": "cf9d239d8780ac32ce2d424a6a9d147382e716da3ec03e790f049684fe433a72",
+    "meaning": "computer",
+    "example": "I have three computers.",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0091": {
+    "source_sha256": "581055e6f1640d09b716a7c4691859d69c1eaba647648b7e5dcdb713448b8cd1",
+    "meaning": "over, more than",
+    "example": "I’m over 18.",
+    "grammar": "Adverb. Before a number, über means ‘more than’."
+  },
+  "a1-0092": {
+    "source_sha256": "78a575de32566dcac1ca5792dd0216a4bca4daf5dadbbc9d44fe08476727d007",
+    "meaning": "date, datum (an individual fact)",
+    "example": "What’s the date today?",
+    "grammar": "Noun with the article das. In the example, Datum refers to a calendar date."
+  },
+  "a1-0093": {
+    "source_sha256": "44dfb62a73f9a2de272fc939e7c17c5212781df0f901a7d550cbfae737c67863",
+    "meaning": "village",
+    "example": "Everyone in the village admires him.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0094": {
+    "source_sha256": "a62812b3345ce7157fe2556bc15f0694d6f874c5b1b4a5c43839aed173561552",
+    "meaning": "until",
+    "example": "See you then!",
+    "grammar": "Bis can introduce a clause as a conjunction. It is a preposition in the informal farewell Bis dann!"
+  },
+  "a1-0095": {
+    "source_sha256": "5607a611af3302d33773a87402a5a7f7a2d7bd793f8b3bdccceb4971027364b8",
+    "meaning": "shower",
+    "example": "The shower is broken.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0096": {
+    "source_sha256": "2375be80a7289116d3a03561f1acbb93f369bc6145ab0da73a0e1bd1ba4a652f",
+    "meaning": "how",
+    "example": "How beautiful!",
+    "grammar": "Adverb. Wie can introduce an exclamation before an adjective, as in Wie schön!"
+  },
+  "a1-0097": {
+    "source_sha256": "7d25f50bf7e82ea3595a71b22465236872001de2d27d5141ab62f5ce712f0cbd",
+    "meaning": "egg, egg cell",
+    "example": "Fry me an egg.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0098": {
+    "source_sha256": "23654d3a3f89e57a43b647b18ddc0ad14bb9ac0c09cf17c4d143066765e2a035",
+    "meaning": "we",
+    "example": "We live nearby.",
+    "grammar": "First-person plural pronoun in the nominative case."
+  },
+  "a1-0099": {
+    "source_sha256": "5a2dc5e24311ac07319505d1a94adf0d3543fca3b6b87ebeba9e16486dd809c2",
+    "meaning": "parents",
+    "example": "Say hello to your parents for me.",
+    "grammar": "Plural-only noun with the article die."
+  },
+  "a1-0100": {
+    "source_sha256": "eb77c9f35dda19f4bb862b2b1ee5dd07de8155b87732b85412c9be50d2eacc65",
+    "meaning": "only, just",
+    "example": "Just you wait!",
+    "grammar": "Uninflected particle. In the example, nur adds emphasis to the command."
+  },
+  "a1-0101": {
+    "source_sha256": "8b487498eda18cfaf43bd805e15b385e57fd36f487baa0176a94d05f5a32ca09",
+    "meaning": "meal, food",
+    "example": "The food tastes really good.",
+    "grammar": "Noun with the article das. The plural is Essen when referring to individual meals."
+  },
+  "a1-0102": {
+    "source_sha256": "3c46c872bd5536c26bfc1c581914db28deed6e096f01550c09143fceeee88623",
+    "meaning": "by, by means of",
+    "example": "Have you finished reading the book?",
+    "grammar": "Preposition in the sense ‘by means of’. In the example, durch is part of the everyday verb durchhaben, meaning ‘to have finished something’."
+  },
+  "a1-0103": {
+    "source_sha256": "54b3f44d5db22bd69380951515c8125d1c2e09d12ff836ff77e9fddb0604f52b",
+    "meaning": "family, extended family, family (taxonomic rank)",
+    "example": "I have a family.",
+    "grammar": "Feminine noun with the article die."
+  },
+  "a1-0104": {
+    "source_sha256": "c28f610bd440aed9382555219b48c0062af658c59aec2b5f29aa6f96e0bf4b96",
+    "meaning": "I",
+    "example": "I live in Germany.",
+    "grammar": "First-person singular subject pronoun (nominative)."
+  },
+  "a1-0106": {
+    "source_sha256": "cd9a63a33e0ab4e5fefb2f2315af92bae37a20b55929cb7f8dc3651157288378",
+    "meaning": "fish",
+    "example": "We're having fish and rice for dinner.",
+    "grammar": "Masculine noun with the article der. Its plural is Fische."
+  },
+  "a1-0107": {
+    "source_sha256": "848bd6ac289d8a4c5497a11082febdaf4c6885c9ed9027481908dbfd46b4211d",
+    "meaning": "to have",
+    "example": "Do you have any beer?",
+    "grammar": "Irregular verb."
+  },
+  "a1-0108": {
+    "source_sha256": "a445bd9dbde4de7179542acb18016ebc5cc1cb7db40abb46c747f959597e22a4",
+    "meaning": "meat",
+    "example": "I never eat meat.",
+    "grammar": "Neuter noun with the article das."
+  },
+  "a1-0109": {
+    "source_sha256": "920147d6d0cbcf24d4c1a5383fa8c036165060db61a0c5b29cb2b1ba98e49eff",
+    "meaning": "or",
+    "example": "Heads or tails?",
+    "grammar": "Conjunction used to present alternatives."
+  },
+  "a1-0110": {
+    "source_sha256": "b16c7f02b0501b418ee32da1a8db15905c833db4686e6c0c60b186930d65f5d9",
+    "meaning": "question",
+    "example": "Don’t ask.",
+    "grammar": "Noun with the article die. Use eine Frage stellen for ‘to ask a question’. In the example, frage is the informal singular command form of fragen (‘to ask’)."
+  },
+  "a1-0111": {
+    "source_sha256": "822c55232e0256e1860de60b3ff1e41e7e7d9b3b3021fd99fe340d8e101493ad",
+    "meaning": "woman, wife, Ms (before a surname)",
+    "example": "A sexy woman.",
+    "grammar": "Noun with the article die. Frau before a surname is a polite title for an adult woman."
+  },
+  "a1-0112": {
+    "source_sha256": "b61ca949ac79c17a8d1e7719439f6304b1ac0b9b7a04c6ac6f9c48310a1188cc",
+    "meaning": "male friend, boyfriend",
+    "example": "He’s my friend.",
+    "grammar": "Noun with the article der. Depending on the context, mein Freund can also mean ‘my boyfriend’."
+  },
+  "a1-0113": {
+    "source_sha256": "922820ce3284c83c88854facd5e94a4e8826a74e2b7f70538fd0d9bfbaa5926b",
+    "meaning": "breakfast",
+    "example": "I’ll make breakfast!",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0114": {
+    "source_sha256": "df56e626cd63a7c041164b6c9455bc949a2bf73f168e4abdc16747313ab48cdf",
+    "meaning": "more",
+    "example": "Give me more money!",
+    "grammar": "In this example, mehr gives the amount of Geld. It can also stand on its own as a pronoun."
+  },
+  "a1-0115": {
+    "source_sha256": "0c42246954ba50661a8029ac40c954e0d32cea3d4316626101db31853d37fc77",
+    "meaning": "foot, base of a mountain",
+    "example": "Ow! My foot!",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0116": {
+    "source_sha256": "a3a2143b87ac1119910d6c41c09593cd5afe1eac97543d2c03bd8fb415894b63",
+    "meaning": "under, below, among",
+    "example": "I’m under 1.50 m tall.",
+    "grammar": "Preposition. Before a measurement, unter means ‘less than’."
+  },
+  "a1-0117": {
+    "source_sha256": "e90b13f68822944e43beac03027c16979cf5e8ed20d2a8d1bcd55c37b59ec960",
+    "meaning": "garden",
+    "example": "There was no one in the garden.",
+    "grammar": "Noun with the article der. Im Garten is short for in dem Garten."
+  },
+  "a1-0118": {
+    "source_sha256": "9f9efc2117fe33ee34068c122602bf7f273c189faa9aa3523a9120fff6e154a8",
+    "meaning": "money",
+    "example": "Hand over the money!",
+    "grammar": "Noun with the article das. Geld her! is a blunt demand."
+  },
+  "a1-0119": {
+    "source_sha256": "31d01b1b3062aa5b17b371e4a3b9ae9a7186bbab52d8e761452d6af856c00e9c",
+    "meaning": "business, shop",
+    "example": "Business is business.",
+    "grammar": "Noun with the article das. In this expression, Geschäft means ‘business’."
+  },
+  "a1-0120": {
+    "source_sha256": "441c55bb311e2db11eebfcfc5b37949da493716435fb0475ea94c5582b22a819",
+    "meaning": "two",
+    "example": "I’ll have two bread rolls, please.",
+    "grammar": "Cardinal number."
+  },
+  "a1-0121": {
+    "source_sha256": "72621122f44e2d8e232284a4902e3ea907bd5aa90e5f5adcc5c334cac702fcdf",
+    "meaning": "drink, beverage",
+    "example": "Let me buy you a drink.",
+    "grammar": "Noun with the article das. Ausgeben is a separable verb. Here, it means ‘to buy someone a drink’."
+  },
+  "a1-0122": {
+    "source_sha256": "22ca4b92a37b04295abc9fd26e4d147173f78978c7bc9043f4dc040192bce5df",
+    "meaning": "house, family line or dynasty, shell (of a snail)",
+    "example": "That’s their house.",
+    "grammar": "Noun with the article das. Before Haus, ihr can mean ‘her’ or ‘their’, depending on who owns the house."
+  },
+  "a1-0123": {
+    "source_sha256": "b77343805378efa058a609093a45a1af7d8a2611181edc491c033b5bb18e578c",
+    "meaning": "help, assistance",
+    "example": "He called for help.",
+    "grammar": "Noun with the article die. Um Hilfe rufen means ‘to call for help’."
+  },
+  "a1-0124": {
+    "source_sha256": "cd141991e2cc390cf27e9f2f0b77a0254dd334c593912c2e03f3f6c618d9035e",
+    "meaning": "can, to be able to",
+    "example": "Can we come along?",
+    "grammar": "Modal verb used with an infinitive, here mitkommen. The question asks for permission."
+  },
+  "a1-0125": {
+    "source_sha256": "f1df14867d3a04aaf806b58378736222080f39be6cae5500ea9ef6c3f98f5b06",
+    "meaning": "hotel",
+    "example": "We want to go to the hotel.",
+    "grammar": "Noun with the article das. Zum is short for zu dem (‘to the’)."
+  },
+  "a1-0126": {
+    "source_sha256": "c880ea7b0f490fbbf4f46dcd88483c72e05c6f33a76b87a77f4f6754e4ee77bc",
+    "meaning": "dog",
+    "example": "The dog barked.",
+    "grammar": "Noun with the article der."
+  },
+  "a1-0127": {
+    "source_sha256": "87a8a901445d4a23f29f3d8692561e3ec0af4c0ff29205f2fb90bc0becb8723f",
+    "meaning": "since (a starting point), for (a length of time)",
+    "example": "How long has she been ill?",
+    "grammar": "Time preposition that takes the dative with nouns. It marks the start of an ongoing situation. Seit wann asks when it began."
+  },
+  "a1-0128": {
+    "source_sha256": "19e5d31a1d5cf825c797fecdfa80054932795de5c83e2bcc59cbb2cf9334ef4f",
+    "meaning": "hunger",
+    "example": "Are you hungry?",
+    "grammar": "Noun with the article der. Hunger haben means ‘to be hungry’."
+  },
+  "a1-0129": {
+    "source_sha256": "403aa22bafc0d8a6fe0c3694bd8d23379318ba29da5d34741d553fe6aabe3ca5",
+    "meaning": "what, something (informal)",
+    "example": "What would you like to drink?",
+    "grammar": "Question pronoun. In informal speech, was can also stand for etwas (‘something’)."
+  },
+  "a1-0130": {
+    "source_sha256": "ea41f8007c1bea9bf7a7e8b228ebfe7c7b4bb6e40e6ed59ebd7d2d7ed82f6706",
+    "meaning": "jacket",
+    "example": "I wanted a jacket.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0131": {
+    "source_sha256": "e20f95725527845049d515621902788ee3444ac1319b8bd02c44966cae785d9c",
+    "meaning": "year",
+    "example": "Happy New Year!",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0133": {
+    "source_sha256": "accfd71f83094a5852ac25410de5ac3581e933b13be3308bd03e674ac1c6383c",
+    "meaning": "already",
+    "example": "It’s all right.",
+    "grammar": "Adverb meaning ‘already’. The everyday expression Schon gut reassures someone or lets the matter drop."
+  },
+  "a1-0134": {
+    "source_sha256": "87ba6a1f7c8c91b12a014867435d255fb7b6ee093cdc476edac5f4744b3aaecf",
+    "meaning": "coffee",
+    "example": "I like coffee.",
+    "grammar": "Noun with the article der. A place that serves coffee is das Café."
+  },
+  "a1-0135": {
+    "source_sha256": "0c514364339ac6dfc21a111250993f165aaf993f94bb73e4b67fc9914936bb22",
+    "meaning": "card, menu (in a restaurant)",
+    "example": "The menu, please.",
+    "grammar": "Noun with the article die. In a restaurant, Karte is short for Speisekarte (‘menu’)."
+  },
+  "a1-0137": {
+    "source_sha256": "a5d65cc447fbab9ec601d5fb552adc82fe6c7ac7f6c803792ee70683cd2496d5",
+    "meaning": "cinema, movie theater",
+    "example": "Are you going to the movies?",
+    "grammar": "Noun with the article das. Ins is a contraction of in das."
+  },
+  "a1-0138": {
+    "source_sha256": "325e7302fcd1d7152c1424882d87e645f8aa4595c0c220cebd64a5ad7fd06a5a",
+    "meaning": "kitchen, cuisine",
+    "example": "Where’s the kitchen?",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0139": {
+    "source_sha256": "81d69e2ff105bfc93e8056cf0853bdf0968ba16e09c4f40d1644b5c42338ee2d",
+    "meaning": "between",
+    "example": "It’s over between us.",
+    "grammar": "Preposition. Zwischen uns means ‘between us’. In this example, aus sein means ‘to be over’."
+  },
+  "a1-0140": {
+    "source_sha256": "f27530c09f043130d11ee95724097ce0749581d1034f2fbd8dfbee7faf8946e8",
+    "meaning": "country, land, the countryside",
+    "example": "What country do you live in?",
+    "grammar": "Noun with the article das. The plural for countries is Länder."
+  },
+  "a1-0141": {
+    "source_sha256": "3cfa762e50da45ba53ac10fe34ffeb549a993a141c7c8fe85dca7fb2a96969d4",
+    "meaning": "there, over there",
+    "example": "Wait there!",
+    "grammar": "Adverb of place."
+  },
+  "a1-0142": {
+    "source_sha256": "2149657e9f2d220d336fa4535f7b776314d4dd59db9fe8e22f755427835095bd",
+    "meaning": "teacher (masculine form)",
+    "example": "He’s a teacher.",
+    "grammar": "Noun with the article der. German usually leaves out the article when stating someone’s profession after sein."
+  },
+  "a1-0143": {
+    "source_sha256": "0eb9623e0a0791a115bb470041af84e39e981a2a5d249337da708c9fa2d222ae",
+    "meaning": "three, three o’clock (in time expressions)",
+    "example": "Three people are absent.",
+    "grammar": "Cardinal number. Drei can stand on its own when it’s clear what is being counted, as in the example."
+  },
+  "a1-0145": {
+    "source_sha256": "ce6c9ac6e631f40f71d92ba225f95593b0de269240749c22c775945e44580d32",
+    "meaning": "man, husband",
+    "example": "I’m a man.",
+    "grammar": "Noun with the article der. Mein Mann can mean ‘my husband’."
+  },
+  "a1-0147": {
+    "source_sha256": "c974be64160de44d80e6c8072aa1f9b8d7944c6461fcf6d3d11a70e5ea45bf7b",
+    "meaning": "milk (usually cow’s milk), milky plant sap, milky lotion (cosmetics)",
+    "example": "Does he drink milk?",
+    "grammar": "Noun with the article die. Milch has no article here because it refers to milk in general."
+  },
+  "a1-0149": {
+    "source_sha256": "d16c64d8f331f3cd8cb3deec211976ab20814502ded37d6378f799c9dcf975e7",
+    "meaning": "minute",
+    "example": "A minute is 60 seconds long.",
+    "grammar": "Noun with the article die. Eine is the feminine form of ‘a’ or ‘one’."
+  },
+  "a1-0150": {
+    "source_sha256": "1e2aff67d56b5987c4c0d2e202ce734121db02f364abdbe73b0094f99bff5a56",
+    "meaning": "Wednesday",
+    "example": "Today is Wednesday.",
+    "grammar": "Noun with the article der. The day of the week appears without an article in Heute ist Mittwoch."
+  },
+  "a1-0151": {
+    "source_sha256": "a4bcdf0d7f1772151e146f11ec887720d248674dcabe52398d5cd1bd1866e00a",
+    "meaning": "month",
+    "example": "She’s in her eighth month of pregnancy.",
+    "grammar": "Noun with the article der. Here, im achten Monat refers to the eighth month of pregnancy."
+  },
+  "a1-0152": {
+    "source_sha256": "6a75ae84afadcc973266b0e64946b7b335490130da8b549a49e2efaa46680a5a",
+    "meaning": "without",
+    "example": "Without air, you die.",
+    "grammar": "Preposition that takes the accusative. Man is used here to mean people in general."
+  },
+  "a1-0153": {
+    "source_sha256": "59d40988d4692e9dba55abef9499d0c7be0ac063b9017f06b08f9fa892eb1dbd",
+    "meaning": "morning",
+    "example": "It’s still quiet here early in the morning.",
+    "grammar": "Noun with the article der. Am is short for an dem."
+  },
+  "a1-0154": {
+    "source_sha256": "b97f99d8b9e1279d92ba734265db2570ad7ca60e5b42d93b00e6eaa93ef07f35",
+    "meaning": "mother, mom, nut (fastener)",
+    "example": "Is that your mother?",
+    "grammar": "Noun with the article die. Here, Mutter refers to a parent."
+  },
+  "a1-0156": {
+    "source_sha256": "df5f309ce627b178c34664c7766ba499ce93da2aaada717022059c3d92627521",
+    "meaning": "name",
+    "example": "What’s your name?",
+    "grammar": "Masculine noun. In the singular, use der Name (nominative), den Namen (accusative), dem Namen (dative) and des Namens (genitive)."
+  },
+  "a1-0157": {
+    "source_sha256": "dd3d53f54cfc9cf7f2d083364a54205ac6a2e2e02199806af1c503f3f9c1616e",
+    "meaning": "night",
+    "example": "Good night!",
+    "grammar": "Noun with the article die. Gute Nacht is a common way to say good night before going to sleep."
+  },
+  "a1-0159": {
+    "source_sha256": "b61ce7a4969e43465b630868c414d7a9f699d058cd5a5f36a09d273f6b1f3513",
+    "meaning": "have to, must",
+    "example": "We need to study more.",
+    "grammar": "Modal verb that expresses necessity. It is used here with the infinitive lernen."
+  },
+  "a1-0160": {
+    "source_sha256": "6327e0c4ad0e801e07a55b5d293df86aba2ba79b3dea48854605d1794de4a8a0",
+    "meaning": "fruit",
+    "example": "You like fruit.",
+    "grammar": "Noun with the article das and no plural form. Obst has no article here because it refers to fruit in general."
+  },
+  "a1-0163": {
+    "source_sha256": "63397ed6cd6cdc53ff2d7b7a15b88cdaf569e79b25c664f9f19d5f5f656e4c44",
+    "meaning": "four, four o’clock (in time expressions)",
+    "example": "He only has four pesos.",
+    "grammar": "Cardinal number. Vier Uhr means ‘four o’clock’."
+  },
+  "a1-0165": {
+    "source_sha256": "fbd46fd7e039297e2370e4c201e2dc91f29f10c62cf4dbf829d7433eb2a3c916",
+    "meaning": "place, seat, public square, rank",
+    "example": "Is this seat free?",
+    "grammar": "Noun with the article der. Here, Platz means ‘seat’, and frei means ‘available’."
+  },
+  "a1-0166": {
+    "source_sha256": "9c4802f04063a30d56e40ad0d5697036c0eba306826a4e8cf1d9f9610951445c",
+    "meaning": "should, be supposed to",
+    "example": "Shall we take a break?",
+    "grammar": "Modal verb used here to make a suggestion. Sich ausruhen means ‘to rest’ or ‘to take a break’."
+  },
+  "a1-0167": {
+    "source_sha256": "3cf3258ad52d1f2993e4bb6a7dfa758bbb90b6f719abfb94d1b5388d3a672d18",
+    "meaning": "the police",
+    "example": "Call the police!",
+    "grammar": "Noun with the article die. Rufe is the command form of rufen for one person you address as du."
+  },
+  "a1-0168": {
+    "source_sha256": "0e6e3a762dd8af728ec3d72c1f7b1787db5af9ac99875a2ec8f362f37ad0069c",
+    "meaning": "problem",
+    "example": "No problem.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0170": {
+    "source_sha256": "505f45bf06b48977ea80fb14ed6f23d1dbeb9123fc67bad26fb8ed7aa7b74457",
+    "meaning": "bill, check (at a restaurant)",
+    "example": "The bill, please.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0171": {
+    "source_sha256": "08c0bfe5552d732e6e5bccb7788cb49b3f78cd7bd4140ed6d4f848741501cc65",
+    "meaning": "restaurant",
+    "example": "Where’s the restaurant?",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0173": {
+    "source_sha256": "6c94e16a18e4f32684ae54440db371164b5e669602ba3dfae1245d1814f612be",
+    "meaning": "Saturday",
+    "example": "Is there class on Saturday?",
+    "grammar": "Noun with the article der. Am is a contraction of an dem."
+  },
+  "a1-0174": {
+    "source_sha256": "40859f4fe4261e163331f5528e9113bc6f5a6f7c52d6bc9237cd1a6fb619b7df",
+    "meaning": "sister, nun",
+    "example": "She’s Tom’s sister.",
+    "grammar": "Noun with the article die. Schwester on its own does not indicate whether she is older or younger."
+  },
+  "a1-0175": {
+    "source_sha256": "0ed1f61b604fb10e2e6b213559fb7673cfc86255daac426a3ff9506a9adddcb0",
+    "meaning": "son",
+    "example": "Is this Tom’s son?",
+    "grammar": "Noun with the article der. Toms means ‘Tom’s’."
+  },
+  "a1-0176": {
+    "source_sha256": "0aaca61d30d853b24cc21b7c9837665c6896f61e7ad9619496f661e045f5843a",
+    "meaning": "a lot, much (sometimes ‘often’)",
+    "example": "He eats a lot.",
+    "grammar": "Viel can describe a quantity before a noun, as in viel Wasser. In this example, it stands on its own and means ‘a lot’."
+  },
+  "a1-0177": {
+    "source_sha256": "bafa8365b5c852a1a2c79e6bbd1093617bc26bb8d69520acf8ad64581b6617f9",
+    "meaning": "Sunday",
+    "example": "Today is Sunday.",
+    "grammar": "Noun with the article der. The day of the week appears without an article in Heute ist Sonntag."
+  },
+  "a1-0179": {
+    "source_sha256": "81af7d4f82f7ba0388d93859d27c69d86c846b32c3ba5cbfd9db95c423b8adef",
+    "meaning": "language",
+    "example": "You speak my language.",
+    "grammar": "Noun with the article die. Meine means ‘my’ before Sprache."
+  },
+  "a1-0180": {
+    "source_sha256": "f6aa17a42b5aa977d5e2f4776ceb309bdf6d434364c78a10e7b1434e914bfaed",
+    "meaning": "city, town",
+    "example": "The town has a large train station.",
+    "grammar": "Noun with the article die. The plural is Städte."
+  },
+  "a1-0182": {
+    "source_sha256": "3042e043f6140c76f903e2396786fdb1b67c1570fc1bb056ac0cbaf114c84bfb",
+    "meaning": "street, road",
+    "example": "I like this street.",
+    "grammar": "Noun with the article die. Diese means ‘this’ before Straße."
+  },
+  "a1-0184": {
+    "source_sha256": "b02c7d5bf8ac4386536e9ef88a70d2d760695172bc4a1c25b3c0d4b1fd63901b",
+    "meaning": "university student",
+    "example": "He’s a university student.",
+    "grammar": "Masculine noun with the article der. In the example, Student follows ist without an article."
+  },
+  "a1-0186": {
+    "source_sha256": "ebdaa8327109fc29bb6f52d7420d479987ea2aee644e949941cbcde3e9f24ac1",
+    "meaning": "hour",
+    "example": "Wait half an hour!",
+    "grammar": "Noun with the article die. Eine halbe Stunde means ‘half an hour’ (30 minutes)."
+  },
+  "a1-0187": {
+    "source_sha256": "538dc609f51eca7e30fe63cca41b27a78735108f72139bdf4689979e530fa65b",
+    "meaning": "day, daytime",
+    "example": "Seize the day.",
+    "grammar": "Noun with the article der. Pflücke den Tag literally means ‘pick the day’ and is a German rendering of carpe diem."
+  },
+  "a1-0188": {
+    "source_sha256": "25f48bfe02856c281974ad4e2b3b2b773df2d6fce962990a48c6b5f0a6bea367",
+    "meaning": "taxi",
+    "example": "The taxi’s here.",
+    "grammar": "Noun with the article das. Da sein means ‘to be here’ or ‘to be there’."
+  },
+  "a1-0189": {
+    "source_sha256": "9258f572a0dd76c0f1839efa662af74b0214948cfe46b68fe2137a7a11e63325",
+    "meaning": "tea",
+    "example": "Tea, please.",
+    "grammar": "Noun with the article der. When ordering, you can name the drink and add bitte (‘please’)."
+  },
+  "a1-0190": {
+    "source_sha256": "ea831be5bc14752cb2d91ee8057fa6409c1e120212e4f214f8e11153e63b85e5",
+    "meaning": "phone, telephone",
+    "example": "You have a phone call!",
+    "grammar": "Noun with the article das. In this example, Telefon! announces a phone call."
+  },
+  "a1-0191": {
+    "source_sha256": "93bdb51e6bbe4f99a65642a6291d1ab5e40ff82f027df8de9e7f7e59b7b6c9dc",
+    "meaning": "daughter",
+    "example": "Do you have a daughter?",
+    "grammar": "Noun with the article die. The plural is Töchter."
+  },
+  "a1-0192": {
+    "source_sha256": "8d984a0210d8cc415e6ef776a5c4f6915ea976cfb16de841da3c8c5c03abca3b",
+    "meaning": "restroom, toilet",
+    "example": "Where’s the restroom?",
+    "grammar": "Noun with the article die. In this example, Toilette means the room."
+  },
+  "a1-0194": {
+    "source_sha256": "6d604afbbee95a2922d26124861225c49688200b1a635d57918c7e56851897ff",
+    "meaning": "clock, watch, o’clock (in time expressions)",
+    "example": "It’s seven o’clock.",
+    "grammar": "Noun with the article die. After a number, Uhr can give the time of day, as in 7 Uhr."
+  },
+  "a1-0195": {
+    "source_sha256": "9e5c047a32ada44c7e8141db61c64bec0e773f97bc54e71e5e5030495699bf57",
+    "meaning": "where",
+    "example": "Where is he?",
+    "grammar": "Question adverb used to ask about a location."
+  },
+  "a1-0196": {
+    "source_sha256": "bc046ceef54b8510dd47f97e2974775bd3f0f3c87087a51a365ebdcf76ae6dc4",
+    "meaning": "father, dad",
+    "example": "My dad is coming.",
+    "grammar": "Noun with the article der. The plural is Väter."
+  },
+  "a1-0197": {
+    "source_sha256": "68d01ad0258339c50d79b97ccfe2107832961cb0b4c00028f34746d3709d40d9",
+    "meaning": "five",
+    "example": "He ran five miles.",
+    "grammar": "Cardinal number. Five miles is fünf Meilen."
+  },
+  "a1-0198": {
+    "source_sha256": "e67eeb2c10468ba455686f6837ba0ee20d75221fb28d46d495ff348d6e47bcb4",
+    "meaning": "water",
+    "example": "Water, please.",
+    "grammar": "Noun with the article das. In this request, Wasser is used without an article."
+  },
+  "a1-0199": {
+    "source_sha256": "66c50186c6a484067cdedc9cb267367da0352b3ef0a3aba02c736d5b9017b7da",
+    "meaning": "yes, that’s right",
+    "example": "Yes, that’s right.",
+    "grammar": "Used to answer yes or to agree. Within a sentence, unstressed ja can also signal that the speaker expects the listener to know something."
+  },
+  "a1-0201": {
+    "source_sha256": "c25be41bd730c771329905a24653f519eabb714aea9625791199b7dd9bfdf831",
+    "meaning": "weather",
+    "example": "What’s the weather like?",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0203": {
+    "source_sha256": "49679b71b9c0ea1e9a7b17a37f4186e1b8a749dcb7c69a921e034c79ba811218",
+    "meaning": "week",
+    "example": "See you next week!",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0204": {
+    "source_sha256": "4b4cd6e01ab9f5ace0777398bd19c5514b057a72dee8479b464f67caf8706b49",
+    "meaning": "who",
+    "example": "Who opened the door?",
+    "grammar": "Question pronoun for people. Use wer in the nominative, wessen in the genitive, wem in the dative, and wen in the accusative."
+  },
+  "a1-0206": {
+    "source_sha256": "8cc34e84c582d465f9bed3c47f6065794194d2d3a9667088fde3a4d51eeb018d",
+    "meaning": "word",
+    "example": "He keeps his word.",
+    "grammar": "Noun with the article das. Sein Wort halten means ‘to keep one’s promise’."
+  },
+  "a1-0207": {
+    "source_sha256": "7405d085c7251ab97e2f626ce64f297bbdd2a1e6061ea4ff0f5dbb34713a41e4",
+    "meaning": "time",
+    "example": "Time is money.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0208": {
+    "source_sha256": "837d7ed65d3409ab22e71e3ea49c1abafd274f5d46e9bb97e989be346077ec6d",
+    "meaning": "loud (adjective), according to (preposition)",
+    "example": "It’s too loud.",
+    "grammar": "Adjective in this example. Zu means ‘too’. The preposition laut means ‘according to’."
+  },
+  "a1-0209": {
+    "source_sha256": "9fe398a6be423dcd13a4d63a826ca2792b7ddf0a38977038b22e3ebdac0a2531",
+    "meaning": "room",
+    "example": "Where is room 105?",
+    "grammar": "Noun with the article das. The article is omitted in the room label Zimmer 105."
+  },
+  "a1-0210": {
+    "source_sha256": "7fefbc39d285a683781959246c5b6abf2649fd277c39e1a4bfbfac0b9bc8420d",
+    "meaning": "train",
+    "example": "The train is here.",
+    "grammar": "Noun with the article der. Da sein means ‘to be here’ or ‘to be there’."
+  },
+  "a1-0211": {
+    "source_sha256": "a742b6c4f8e78dd4394b2c0b743705148825a3b8689178fa5b7f9d44903192a4",
+    "meaning": "to answer, to reply",
+    "example": "Can you answer that?",
+    "grammar": "Verb. Antworten auf means ‘to answer’ or ‘to respond to’ something. Darauf refers to what is being answered."
+  },
+  "a1-0212": {
+    "source_sha256": "cae5260b5700844f30ef164131d09be4f4e960a86c607924b603099a0e19eb5a",
+    "meaning": "to work",
+    "example": "Do you work?",
+    "grammar": "Verb. In this yes-or-no question, the verb comes before the formal pronoun Sie."
+  },
+  "a1-0213": {
+    "source_sha256": "3d234e9c386ec6683f9b1ee52b86a3d410f75e35d2b2d529fca4537a97ed4a54",
+    "meaning": "to stay, to remain",
+    "example": "I want to stay here.",
+    "grammar": "Verb. The infinitive bleiben comes at the end after the modal verb will (‘want to’)."
+  },
+  "a1-0214": {
+    "source_sha256": "08acffccb93f9e2622100478d8391dcd4c9a21cca32b6b6987192c23a270702a",
+    "meaning": "both",
+    "example": "They’re both good.",
+    "grammar": "Pronoun referring to two people or things. Here, beide refers back to sie (‘they’)."
+  },
+  "a1-0215": {
+    "source_sha256": "99b57265fca4c112ba42bba8c5731f82d84eca074135c0f206c2a435e3392dae",
+    "meaning": "to eat",
+    "example": "We’re having lunch together today.",
+    "grammar": "Irregular verb. Zu Mittag essen means ‘to have lunch’."
+  },
+  "a1-0216": {
+    "source_sha256": "2c3c71c18e4d7d72bcbf8496adc0b08f11edc5516c3f848a413cbafc2f7b327a",
+    "meaning": "to drive, to travel by vehicle",
+    "example": "I want to drive.",
+    "grammar": "Irregular verb. Here, fahren means driving a vehicle. It can also describe travelling as a passenger, as in mit dem Bus fahren (‘to go by bus’)."
+  },
+  "a1-0217": {
+    "source_sha256": "e3dfec45b615afd19f0e8caea8242a3a97218c12d85f04079630446a71c00483",
+    "meaning": "to find, to think (when giving an opinion)",
+    "example": "I have to find it.",
+    "grammar": "Irregular verb. In this example, finden means ‘to find’. In Ich finde es gut, it expresses an opinion (‘I think it’s good’)."
+  },
+  "a1-0218": {
+    "source_sha256": "dc3c7fd122d2f696c499fc3adb59f89967a12eaf97012846e6e357e7be568507",
+    "meaning": "to ask",
+    "example": "You can ask the teacher for directions.",
+    "grammar": "The person you ask is in the accusative, here die Lehrerin (‘the female teacher’). Nach takes the dative, here nach dem Weg (‘for directions’)."
+  },
+  "a1-0219": {
+    "source_sha256": "e0cdecd42cbbf7366da0fd78100b76a8972f4aa5c55389578aaef5aa9442c483",
+    "meaning": "once, one time",
+    "example": "Thanks again!",
+    "grammar": "Adverb. Noch einmal means ‘again’ or ‘one more time’."
+  },
+  "a1-0220": {
+    "source_sha256": "7d4129e0458aecc7b38f29300d8aeaad268f3200a79547074bd3c6c4a6c5c87f",
+    "meaning": "give, produce, there is or there are (es gibt)",
+    "example": "Cows produce milk.",
+    "grammar": "Verb. Geben means ‘produce’ in this example. In the expression es gibt, it means ‘there is’ or ‘there are’."
+  },
+  "a1-0222": {
+    "source_sha256": "44f598a32af85e50aeb0c9976b29822282a8cc47a5c64a8e8cf3fdd4feb87c44",
+    "meaning": "go, leave",
+    "example": "Do I have to go?",
+    "grammar": "Verb. Gehen is the infinitive after muss, a form of müssen (‘have to’)."
+  },
+  "a1-0223": {
+    "source_sha256": "5b716f1e9f326cda1b4ac0722e167f95849e79181b015aa8957d1b7dcc0bfd99",
+    "meaning": "be called, be named",
+    "example": "What’s your name?",
+    "grammar": "Verb. Wie heißen Sie? uses Sie, the formal form of ‘you’."
+  },
+  "a1-0225": {
+    "source_sha256": "affc94b2336a4a52fd79147f10019d219bdead84253c413b5f3069a697e2faad",
+    "meaning": "hear, listen to",
+    "example": "We’re listening to music.",
+    "grammar": "Verb. In Musik hören, the German verb takes Musik directly, while English uses ‘listen to’."
+  },
+  "a1-0226": {
+    "source_sha256": "14d34eba4c9b6e03f85e90a906bdea2e5ad06e06baaf9770f38510674922a406",
+    "meaning": "buy",
+    "example": "We’re buying a CD.",
+    "grammar": "Verb. CD is feminine in German, so ‘a CD’ is eine CD."
+  },
+  "a1-0227": {
+    "source_sha256": "380643bc74a61cce93a33cf0d8e1d7043a0ae1bd4cc45710b2e2a6638931b407",
+    "meaning": "come, arrive",
+    "example": "He can come.",
+    "grammar": "Verb. Kommen describes movement toward a destination. It stays in the infinitive after kann, a form of können (‘can’)."
+  },
+  "a1-0228": {
+    "source_sha256": "5f25d9c53ce0031ae633dc40a0ef5dc2ed808d293fe788d75c2069549fee5c70",
+    "meaning": "to learn, to study, to memorize",
+    "example": "I have to study.",
+    "grammar": "Regular verb. After muss, a form of müssen (‘have to’), lernen stays in the infinitive."
+  },
+  "a1-0229": {
+    "source_sha256": "b527b56a6ace6c452242ed9017a870752f3498cfe88bc5d7c9cef982696f30f7",
+    "meaning": "to read",
+    "example": "Stop reading.",
+    "grammar": "Irregular verb. The expression aufhören zu + infinitive means ‘to stop doing something’. Hör auf is the informal command form of aufhören."
+  },
+  "a1-0230": {
+    "source_sha256": "10d8c2ee44f1139ac91acdfad07250fca895a9a4d34060a24eeb79f316baba35",
+    "meaning": "to make, to do (es machen = ‘have sex’, colloquial)",
+    "example": "Let’s take a break!",
+    "grammar": "Regular verb. Pause machen means ‘to take a break’. Machen wir …! is a way to suggest doing something together."
+  },
+  "a1-0231": {
+    "source_sha256": "f0bde67558c649ed9efdd3b8ce86b6484f55c92e6abacf39f32396f7ef0b3560",
+    "meaning": "to want",
+    "example": "Would you like some wine?",
+    "grammar": "Irregular verb. Here, wollen takes a noun directly. Sie is the formal form of ‘you’."
+  },
+  "a1-0232": {
+    "source_sha256": "d9aee78959ee9814500665f90faafa8325020f50f0148728bb69d6121b32a531",
+    "meaning": "to take",
+    "example": "Take a bus.",
+    "grammar": "Irregular verb. Nehmen Sie … is the formal command form. Einen Bus nehmen means ‘to take a bus’."
+  },
+  "a1-0233": {
+    "source_sha256": "97dd2218e4ffea5ba334623ac823e6b6245feea407161365745359bf30b70717",
+    "meaning": "to open",
+    "example": "Please open your mouth!",
+    "grammar": "Regular verb. Öffnen Sie … is the formal command form. German uses den Mund (‘the mouth’) here, where English normally uses ‘your mouth’."
+  },
+  "a1-0234": {
+    "source_sha256": "72dbf5cf5f4b23e016490e7f5ac3f2bee30f16f00fbde4fe996d44174c0e12c4",
+    "meaning": "to say, to tell",
+    "example": "Don’t tell Dad!",
+    "grammar": "The infinitive sagen is used here as an informal command. The person being told, Papa here, is in the dative."
+  },
+  "a1-0235": {
+    "source_sha256": "1bf5ac359c14c873f46ab2ce30c2a6f5d972411b374fc372f5f65c8470e4cc38",
+    "meaning": "to sleep",
+    "example": "I’m going to bed!",
+    "grammar": "Verb. Schlafen gehen means ‘to go to bed’."
+  },
+  "a1-0236": {
+    "source_sha256": "c243fed52052b53e6a17b48d1d74269d88933c5f108db426b71be413e6c2cacf",
+    "meaning": "to close, to shut",
+    "example": "Please close the door.",
+    "grammar": "Verb. Schließen Sie is the formal command form. The reflexive sich schließen can mean ‘to close’ on its own."
+  },
+  "a1-0238": {
+    "source_sha256": "f25c16b1d00a4d2f2c41fc0892782b850ea1f580761d55bd4b2cc004c5af91e7",
+    "meaning": "to write",
+    "example": "Start writing.",
+    "grammar": "Fang an is the informal singular command form of the separable verb anfangen (‘to start’). Zu schreiben means ‘to write’."
+  },
+  "a1-0239": {
+    "source_sha256": "27dab02bb0b786c22df21422ceec6ee692658ced65f0dfd368fb55539decbfcc",
+    "meaning": "to see, to watch",
+    "example": "We’re watching TV.",
+    "grammar": "The example uses fernsehen (‘to watch TV’). It is separable, so fern appears at the end of the sentence."
+  },
+  "a1-0241": {
+    "source_sha256": "770593f7fec04b0aa6f02c47a245fe445e3ed3838a18dd0a8687a0a1b9a1a7c9",
+    "meaning": "to be",
+    "example": "This is my brother.",
+    "grammar": "Irregular verb. Key forms are ist, war and ist gewesen. In the present tense, ich bin means ‘I am’, du bist means ‘you are’ (informal singular) and wir sind means ‘we are’."
+  },
+  "a1-0243": {
+    "source_sha256": "d3719db2cbf43b4573005f827e98ecc4bf6046a24e8e4fb0cc73f21576b97c7c",
+    "meaning": "to speak, to talk",
+    "example": "Do you speak English?",
+    "grammar": "Verb. Sie is the formal form of ‘you’. Sprechen Sie …? is a yes-or-no question."
+  },
+  "a1-0244": {
+    "source_sha256": "03a292e7054c2a1a50f5f9290099e08f4914c8ce24835c7237692000daf38ee1",
+    "meaning": "to stand, to be positioned",
+    "example": "Please stay standing.",
+    "grammar": "Verb. Here, stehen bleiben means ‘to stay standing’. Bleibe is the command form of bleiben for one person you address as du."
+  },
+  "a1-0247": {
+    "source_sha256": "adf1444dd0c72a1b9d28f736f66c73080de6ba64d491f60a990d85149d68b63d",
+    "meaning": "to study (at a university or college)",
+    "example": "Are you studying chemistry?",
+    "grammar": "Verb. Studieren commonly means taking a course of study at a university or college. Chemie names the subject here."
+  },
+  "a1-0248": {
+    "source_sha256": "371e680ad8db9e5e755a0e7ea8058588f02aed13e1f84861cef8d2b928bfb723",
+    "meaning": "you (informal singular)",
+    "example": "Where do you live?",
+    "grammar": "Second-person singular subject pronoun. Use du with someone you address informally, such as a friend."
+  },
+  "a1-0249": {
+    "source_sha256": "bbb08d012fa9ad378d0b380e39625fecc405e037afb284bd4f2d9c4bd17c31ae",
+    "meaning": "to look for, to search for",
+    "example": "What are you looking for?",
+    "grammar": "Verb. In German, suchen takes the thing you are looking for as its direct object. Was is that object here."
+  },
+  "a1-0250": {
+    "source_sha256": "64e3bc1c0437f6cc9c9d8942793c1ddb1ec18546c42da47491fccadd20cd96f7",
+    "meaning": "to drink",
+    "example": "Do you drink alcohol?",
+    "grammar": "Verb. In this example, trinken refers to drinking alcohol. Sie is the formal form of ‘you’."
+  },
+  "a1-0252": {
+    "source_sha256": "1ce72b65a19158c87e48558de37c1ae958b09bc85671b3cbcdcd5d989a9d33a7",
+    "meaning": "nothing",
+    "example": "There’s nothing there.",
+    "grammar": "Negative indefinite pronoun. Nichts expresses the absence of anything."
+  },
+  "a1-0253": {
+    "source_sha256": "c8abaa7db762554d55dd4e109a6de7ff9444fe7884f12f59f6910aea75ed920d",
+    "meaning": "to live, to reside",
+    "example": "They live there.",
+    "grammar": "Verb used for where someone lives. Here, sie means ‘they’."
+  },
+  "a1-0255": {
+    "source_sha256": "69cc6db81e78f44f4c0cb3e3aeeec00cd48a1a2c29454a7f9f279dd6869c2d1a",
+    "meaning": "old (including in age expressions)",
+    "example": "He’s old.",
+    "grammar": "Adjective. After an age, alt corresponds to ‘old’, as in zehn Jahre alt (‘ten years old’)."
+  },
+  "a1-0256": {
+    "source_sha256": "4c0466509228660db4abaa37b014ce8b84d2960b5e54dcbab989b63056f7a1e0",
+    "meaning": "cheap, inexpensive, flimsy (of an excuse)",
+    "example": "Wow, that’s cheap!",
+    "grammar": "Adjective. Here, aber shows surprise. Eine billige Ausrede is ‘a flimsy excuse’."
+  },
+  "a1-0257": {
+    "source_sha256": "bffaefe4ec14c60909408e2aae2b1fe6d4cde73fd7d4db8f8b43a2e4246fea95",
+    "meaning": "percent",
+    "example": "The price of rice went up by three percent.",
+    "grammar": "Noun with the article das. After a number, use Prozent. Um gives the amount of the change."
+  },
+  "a1-0258": {
+    "source_sha256": "ca5f46c51d095b9d92edaf1b38ad06250e2bbb097831bd9a99966ae239228cb0",
+    "meaning": "blue",
+    "example": "The sky is a bright blue today.",
+    "grammar": "Adjective. Ganz intensifies blau here."
+  },
+  "a1-0259": {
+    "source_sha256": "0793ea636e0813c2ad2d92c46af5ff6bee07bd8bcf9c5cbbb8b9fd9ddc5a68a9",
+    "meaning": "brown",
+    "example": "The shoes are brown.",
+    "grammar": "Adjective. Braun has no ending when it describes the shoes after sind."
+  },
+  "a1-0260": {
+    "source_sha256": "f8163ff332d46d70fc4a91f20aa3aaa6edff157fd2ffac94a63b9330ef9d6dec",
+    "meaning": "German, in the German language",
+    "example": "We’re reading a text in German.",
+    "grammar": "Adjective. Deutsch takes the ending -en in the masculine accusative phrase einen deutschen Text."
+  },
+  "a1-0261": {
+    "source_sha256": "ec0f2ca710f3ab0eaefd517ecaeea5ed282285f183ecb893e854c66f2433d676",
+    "meaning": "easy, simple, plain, ordinary",
+    "example": "This is easy.",
+    "grammar": "Adjective. Here, einfach means ‘easy’. It can also describe something plain or someone ordinary."
+  },
+  "a1-0263": {
+    "source_sha256": "e4da8f03c96f1a98790a61a0b711412f06a5cfe05ff752ef0c7b5fa4dfe400cc",
+    "meaning": "often, frequently, in many cases",
+    "example": "I often make mistakes.",
+    "grammar": "Adverb of frequency. Here, oft tells you how often the speaker makes mistakes."
+  },
+  "a1-0264": {
+    "source_sha256": "f2438f5885661b01151577e2899290a4bc5d8052c39db504077e6f0e752a2794",
+    "meaning": "wrong, incorrect, false, fake",
+    "example": "He sang out of tune.",
+    "grammar": "Adjective. Here, falsch describes how he sang and has no ending."
+  },
+  "a1-0265": {
+    "source_sha256": "1fb4ac08edcbbdb4ec8f99a1f8d01c6d25a2d18130393f41571b533121244a15",
+    "meaning": "yellow",
+    "example": "The leaves turn yellow in autumn.",
+    "grammar": "Adjective. Werden gelb means ‘turn yellow’. The adjective has no ending here."
   }
 }

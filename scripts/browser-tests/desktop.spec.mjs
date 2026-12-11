@@ -1366,7 +1366,7 @@ test('illustrated guide keeps TOC outside the body on desktop and tablet in both
     const desktopToc = main.locator('.article-sidebar .article-sidebar-toc');
     const mobileToc = main.locator('.article-mobile-toc');
     await expect(main.locator('.reader-contents')).toHaveCount(0);
-    await expect(desktopToc.locator('a')).toHaveCount(8);
+    await expect(desktopToc.locator('.reader-toc-chapters > li > a')).toHaveCount(8);
     await expect(mobileToc.locator('a')).toHaveCount(8);
     await expect(desktopToc).toBeVisible();
     await expect(mobileToc).toBeHidden();
@@ -1383,7 +1383,8 @@ test('illustrated guide keeps TOC outside the body on desktop and tablet in both
     await mobileToc.locator('summary').click();
     await expect(mobileToc.locator('a').first()).toBeVisible();
     await expect(mobileToc.locator('a').last()).toBeVisible();
-    await expect(main.locator('.reader-related')).toBeVisible();
+    await expect(main.locator('.reader-related')).toBeHidden();
+    await expect(main.locator('.reader-related-footer')).toBeVisible();
     await assertNoHorizontalOverflow(page);
   }
 });

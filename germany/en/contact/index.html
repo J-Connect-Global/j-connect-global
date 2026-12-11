@@ -629,6 +629,7 @@ textarea:focus{
       submitButton.textContent = "Sending…";
 
       const formData = new FormData(form);
+      formData.set('site_language', document.documentElement.lang === 'en' ? 'en' : 'ja');
 
       try {
         const response = await fetch(GAS_URL, {

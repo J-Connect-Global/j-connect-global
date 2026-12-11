@@ -540,5 +540,185 @@
     "meaning": "Wednesday",
     "example": "Today is Wednesday.",
     "grammar": "Noun with the article der. The day of the week appears without an article in Heute ist Mittwoch."
+  },
+  "a1-0151": {
+    "source_sha256": "a4bcdf0d7f1772151e146f11ec887720d248674dcabe52398d5cd1bd1866e00a",
+    "meaning": "month",
+    "example": "She’s in her eighth month of pregnancy.",
+    "grammar": "Noun with the article der. Here, im achten Monat refers to the eighth month of pregnancy."
+  },
+  "a1-0152": {
+    "source_sha256": "6a75ae84afadcc973266b0e64946b7b335490130da8b549a49e2efaa46680a5a",
+    "meaning": "without",
+    "example": "Without air, you die.",
+    "grammar": "Preposition that takes the accusative. Man is used here to mean people in general."
+  },
+  "a1-0153": {
+    "source_sha256": "59d40988d4692e9dba55abef9499d0c7be0ac063b9017f06b08f9fa892eb1dbd",
+    "meaning": "morning",
+    "example": "It’s still quiet here early in the morning.",
+    "grammar": "Noun with the article der. Am is short for an dem."
+  },
+  "a1-0154": {
+    "source_sha256": "b97f99d8b9e1279d92ba734265db2570ad7ca60e5b42d93b00e6eaa93ef07f35",
+    "meaning": "mother, mom, nut (fastener)",
+    "example": "Is that your mother?",
+    "grammar": "Noun with the article die. Here, Mutter refers to a parent."
+  },
+  "a1-0156": {
+    "source_sha256": "df5f309ce627b178c34664c7766ba499ce93da2aaada717022059c3d92627521",
+    "meaning": "name",
+    "example": "What’s your name?",
+    "grammar": "Masculine noun. In the singular, use der Name (nominative), den Namen (accusative), dem Namen (dative) and des Namens (genitive)."
+  },
+  "a1-0157": {
+    "source_sha256": "dd3d53f54cfc9cf7f2d083364a54205ac6a2e2e02199806af1c503f3f9c1616e",
+    "meaning": "night",
+    "example": "Good night!",
+    "grammar": "Noun with the article die. Gute Nacht is a common way to say good night before going to sleep."
+  },
+  "a1-0159": {
+    "source_sha256": "b61ce7a4969e43465b630868c414d7a9f699d058cd5a5f36a09d273f6b1f3513",
+    "meaning": "have to, must",
+    "example": "We need to study more.",
+    "grammar": "Modal verb that expresses necessity. It is used here with the infinitive lernen."
+  },
+  "a1-0160": {
+    "source_sha256": "6327e0c4ad0e801e07a55b5d293df86aba2ba79b3dea48854605d1794de4a8a0",
+    "meaning": "fruit",
+    "example": "You like fruit.",
+    "grammar": "Noun with the article das and no plural form. Obst has no article here because it refers to fruit in general."
+  },
+  "a1-0163": {
+    "source_sha256": "63397ed6cd6cdc53ff2d7b7a15b88cdaf569e79b25c664f9f19d5f5f656e4c44",
+    "meaning": "four, four o’clock (in time expressions)",
+    "example": "He only has four pesos.",
+    "grammar": "Cardinal number. Vier Uhr means ‘four o’clock’."
+  },
+  "a1-0165": {
+    "source_sha256": "fbd46fd7e039297e2370e4c201e2dc91f29f10c62cf4dbf829d7433eb2a3c916",
+    "meaning": "place, seat, public square, rank",
+    "example": "Is this seat free?",
+    "grammar": "Noun with the article der. Here, Platz means ‘seat’, and frei means ‘available’."
+  },
+  "a1-0166": {
+    "source_sha256": "9c4802f04063a30d56e40ad0d5697036c0eba306826a4e8cf1d9f9610951445c",
+    "meaning": "should, be supposed to",
+    "example": "Shall we take a break?",
+    "grammar": "Modal verb used here to make a suggestion. Sich ausruhen means ‘to rest’ or ‘to take a break’."
+  },
+  "a1-0167": {
+    "source_sha256": "3cf3258ad52d1f2993e4bb6a7dfa758bbb90b6f719abfb94d1b5388d3a672d18",
+    "meaning": "the police",
+    "example": "Call the police!",
+    "grammar": "Noun with the article die. Rufe is the command form of rufen for one person you address as du."
+  },
+  "a1-0168": {
+    "source_sha256": "0e6e3a762dd8af728ec3d72c1f7b1787db5af9ac99875a2ec8f362f37ad0069c",
+    "meaning": "problem",
+    "example": "No problem.",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0170": {
+    "source_sha256": "505f45bf06b48977ea80fb14ed6f23d1dbeb9123fc67bad26fb8ed7aa7b74457",
+    "meaning": "bill, check (at a restaurant)",
+    "example": "The bill, please.",
+    "grammar": "Noun with the article die."
+  },
+  "a1-0171": {
+    "source_sha256": "08c0bfe5552d732e6e5bccb7788cb49b3f78cd7bd4140ed6d4f848741501cc65",
+    "meaning": "restaurant",
+    "example": "Where’s the restaurant?",
+    "grammar": "Noun with the article das."
+  },
+  "a1-0173": {
+    "source_sha256": "6c94e16a18e4f32684ae54440db371164b5e669602ba3dfae1245d1814f612be",
+    "meaning": "Saturday",
+    "example": "Is there class on Saturday?",
+    "grammar": "Noun with the article der. Am is a contraction of an dem."
+  },
+  "a1-0174": {
+    "source_sha256": "40859f4fe4261e163331f5528e9113bc6f5a6f7c52d6bc9237cd1a6fb619b7df",
+    "meaning": "sister, nun",
+    "example": "She’s Tom’s sister.",
+    "grammar": "Noun with the article die. Schwester on its own does not indicate whether she is older or younger."
+  },
+  "a1-0175": {
+    "source_sha256": "0ed1f61b604fb10e2e6b213559fb7673cfc86255daac426a3ff9506a9adddcb0",
+    "meaning": "son",
+    "example": "Is this Tom’s son?",
+    "grammar": "Noun with the article der. Toms means ‘Tom’s’."
+  },
+  "a1-0176": {
+    "source_sha256": "0aaca61d30d853b24cc21b7c9837665c6896f61e7ad9619496f661e045f5843a",
+    "meaning": "a lot, much (sometimes ‘often’)",
+    "example": "He eats a lot.",
+    "grammar": "Viel can describe a quantity before a noun, as in viel Wasser. In this example, it stands on its own and means ‘a lot’."
+  },
+  "a1-0177": {
+    "source_sha256": "bafa8365b5c852a1a2c79e6bbd1093617bc26bb8d69520acf8ad64581b6617f9",
+    "meaning": "Sunday",
+    "example": "Today is Sunday.",
+    "grammar": "Noun with the article der. The day of the week appears without an article in Heute ist Sonntag."
+  },
+  "a1-0179": {
+    "source_sha256": "81af7d4f82f7ba0388d93859d27c69d86c846b32c3ba5cbfd9db95c423b8adef",
+    "meaning": "language",
+    "example": "You speak my language.",
+    "grammar": "Noun with the article die. Meine means ‘my’ before Sprache."
+  },
+  "a1-0180": {
+    "source_sha256": "f6aa17a42b5aa977d5e2f4776ceb309bdf6d434364c78a10e7b1434e914bfaed",
+    "meaning": "city, town",
+    "example": "The town has a large train station.",
+    "grammar": "Noun with the article die. The plural is Städte."
+  },
+  "a1-0182": {
+    "source_sha256": "3042e043f6140c76f903e2396786fdb1b67c1570fc1bb056ac0cbaf114c84bfb",
+    "meaning": "street, road",
+    "example": "I like this street.",
+    "grammar": "Noun with the article die. Diese means ‘this’ before Straße."
+  },
+  "a1-0184": {
+    "source_sha256": "b02c7d5bf8ac4386536e9ef88a70d2d760695172bc4a1c25b3c0d4b1fd63901b",
+    "meaning": "university student",
+    "example": "He’s a university student.",
+    "grammar": "Masculine noun with the article der. In the example, Student follows ist without an article."
+  },
+  "a1-0186": {
+    "source_sha256": "ebdaa8327109fc29bb6f52d7420d479987ea2aee644e949941cbcde3e9f24ac1",
+    "meaning": "hour",
+    "example": "Wait half an hour!",
+    "grammar": "Noun with the article die. Eine halbe Stunde means ‘half an hour’ (30 minutes)."
+  },
+  "a1-0187": {
+    "source_sha256": "538dc609f51eca7e30fe63cca41b27a78735108f72139bdf4689979e530fa65b",
+    "meaning": "day, daytime",
+    "example": "Seize the day.",
+    "grammar": "Noun with the article der. Pflücke den Tag literally means ‘pick the day’ and is a German rendering of carpe diem."
+  },
+  "a1-0188": {
+    "source_sha256": "25f48bfe02856c281974ad4e2b3b2b773df2d6fce962990a48c6b5f0a6bea367",
+    "meaning": "taxi",
+    "example": "The taxi’s here.",
+    "grammar": "Noun with the article das. Da sein means ‘to be here’ or ‘to be there’."
+  },
+  "a1-0189": {
+    "source_sha256": "9258f572a0dd76c0f1839efa662af74b0214948cfe46b68fe2137a7a11e63325",
+    "meaning": "tea",
+    "example": "Tea, please.",
+    "grammar": "Noun with the article der. When ordering, you can name the drink and add bitte (‘please’)."
+  },
+  "a1-0190": {
+    "source_sha256": "ea831be5bc14752cb2d91ee8057fa6409c1e120212e4f214f8e11153e63b85e5",
+    "meaning": "phone, telephone",
+    "example": "You have a phone call!",
+    "grammar": "Noun with the article das. In this example, Telefon! announces a phone call."
+  },
+  "a1-0191": {
+    "source_sha256": "93bdb51e6bbe4f99a65642a6291d1ab5e40ff82f027df8de9e7f7e59b7b6c9dc",
+    "meaning": "daughter",
+    "example": "Do you have a daughter?",
+    "grammar": "Noun with the article die. The plural is Töchter."
   }
 }

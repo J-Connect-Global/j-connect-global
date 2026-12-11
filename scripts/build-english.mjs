@@ -54,33 +54,56 @@ const recordLabels = {
   '言語':'Language', 'ビザ':'Visa', '職種':'Sector', '給与':'Pay'
 };
 
+const listingUpdateDate = new Intl.DateTimeFormat('en-GB', {
+  timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric'
+});
+
+export function localizePublicListingSummaries(source) {
+  return source
+    .replace(/(<!-- PUBLIC-SNAPSHOT:jobs-summary:start -->\s*)公開中の求人を(\d+)件表示しています。(\s*<!-- PUBLIC-SNAPSHOT:jobs-summary:end -->)/g,
+      (_, opening, count, closing) => `${opening}Showing ${count} current ${count === '1' ? 'listing' : 'listings'}.${closing}`)
+    .replace(/(<!-- PUBLIC-SNAPSHOT:community-summary:start -->\s*)(\d+)件の公開中の投稿を表示しています。(\s*<!-- PUBLIC-SNAPSHOT:community-summary:end -->)/g,
+      (_, opening, count, closing) => `${opening}Showing ${count} public ${count === '1' ? 'post' : 'posts'}.${closing}`)
+    .replace(/(<!-- PUBLIC-SNAPSHOT:jobs-updated:start -->\s*)データ最終更新: (\d{4}\.\d{2}\.\d{2}|不明)(\s*<!-- PUBLIC-SNAPSHOT:jobs-updated:end -->)/g,
+      (_, opening, date, closing) => {
+        const label = date === '不明'
+          ? 'Unknown'
+          : listingUpdateDate.format(new Date(date.replaceAll('.', '-') + 'T00:00:00Z'));
+        return `${opening}Data last updated: ${label}${closing}`;
+      });
+}
+
 function localizeCommunityImageLabels(block) {
   return block.replace(/(<img src="[^"]+" alt=")([^"]*) のイメージ"/g, '$1Image for $2"');
+}
+
+function translateCommunityLabel(label) {
+  return Object.hasOwn(communityTaxonomy, label)
+    ? communityTaxonomy[label].replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+    : label;
 }
 
 function localizeHomeCommunityLabels(block, compact) {
   const formatDate = new Intl.DateTimeFormat("en-GB", {
     timeZone: "UTC", day: "numeric", month: "short", year: compact ? undefined : "numeric"
   });
-  return localizeCommunityImageLabels(block).replace(
-    /(<time class="home-community-posted" datetime="(\d{4}-\d{2}-\d{2})">)[^<]*(<\/time>)/g,
-    (_, opening, date, closing) => opening + formatDate.format(new Date(date + "T00:00:00Z")) + closing
-  );
+  return localizeCommunityImageLabels(block)
+    .replace(/(<span class="portal3-(?:community-meta|card-badges)"><em>)([^<]*)(<\/em>)/g,
+      (_, opening, label, closing) => opening + translateCommunityLabel(label) + closing)
+    .replace(/(<time class="home-community-posted" datetime="(\d{4}-\d{2}-\d{2})">)[^<]*(<\/time>)/g,
+      (_, opening, date, closing) => opening + formatDate.format(new Date(date + "T00:00:00Z")) + closing);
 }
 
 function localizeCommunityListLabels(block) {
   // Change only the fixed markup emitted by communityListCards. Captured
   // record titles stay escaped and verbatim, including in the attributes.
-  const translateLabel = label => Object.hasOwn(communityTaxonomy, label)
-    ? communityTaxonomy[label].replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
-    : label;
   return localizeCommunityImageLabels(block)
     .replace(/(<a class="card-link" href="[^"]+" aria-label=")([^"]*)の詳細ページを開く"/g, '$1Open details for: $2"')
     .replace(/(<div class="placeholder-art" data-icon=")掲"/g, '$1C"')
     .replace(/(<span class="(?:category|subcategory)-badge">)([^<]*)(<\/span>)/g,
-      (_, opening, label, closing) => opening + translateLabel(label) + closing)
+      (_, opening, label, closing) => opening + translateCommunityLabel(label) + closing)
     .replace(/(<div class="card-meta jc-result-meta">)<span>([^<]*)<\/span>/g, (_, opening, text) => {
-      const location = text.split(' / ').filter(part => part && part !== '-').map(translateLabel).join(' / ');
+      const location = text.split(' / ').filter(part => part && part !== '-').map(translateCommunityLabel).join(' / ');
       return location ? opening + '<span>' + location + '</span>' : opening;
     })
     .replace(/(<span class="image-count">)写真 (\d+)(<\/span>)/g,
@@ -95,13 +118,22 @@ export function originalPublicSnapshots(source, rendered, rewriteUrl) {
     // Only structural UI labels and links may be localised. Preserve the
     // complete escaped record markup, not a string-to-string translation map.
     let localizedBlock = block;
-    if (name === 'jobs-list') localizedBlock = localizePublicJobsPay(block);
+    if (name === 'jobs-list') {
+      const dateLabels = {更新: 'Updated', 掲載: 'Posted', 作成: 'Created'};
+      localizedBlock = localizePublicJobsPay(block).replace(
+        /(<div class="jobs-card-date">)(更新|掲載|作成) (\d{4})\.(\d{2})\.(\d{2})(<\/div>)/g,
+        (_, opening, label, year, month, day, closing) => `${opening}${dateLabels[label]} ${day}.${month}.${year}${closing}`
+      );
+    }
     if (name === 'community-list') localizedBlock = localizeCommunityListLabels(block);
     if (name === 'home-community-mini' || name === 'home-community-cards') localizedBlock = localizeHomeCommunityLabels(block, name === 'home-community-mini');
     const original = localizedBlock
       .replace(/href="([^"]+)"/g, (_, href) => 'href="' + rewriteUrl(href) + '"')
       .replace(/(<button\b[^>]*\bclass="[^"]*\bsave-button\b[^"]*"[^>]*\baria-label=")(保存する|保存を解除)(")/g,
-        (_, before, label, after) => before + (label === '保存する' ? 'Save post' : 'Remove from saved posts') + after)
+        (_, before, label, after) => {
+          const item = name === 'jobs-list' ? 'job' : 'post';
+          return before + (label === '保存する' ? `Save ${item}` : `Remove from saved ${item}s`) + after;
+        })
       .replace(/(<a\b[^>]*\bclass="[^"]*(?:detail-open-link|card-action)[^"]*"[^>]*>)詳細を見る(<\/a>)/g, '$1View details$2')
       .replace(/(<span class="jobs-card-meta-label">)([^<]*)(<\/span>)/g,
         (_, before, label, after) => before + (recordLabels[label] || label) + after);
@@ -128,7 +160,7 @@ function render(source, catalog, missing, home, publicRecord = false) {
   const listingLabels = {};
   let communityLinks = false;
   let communityListing = false;
-  const tree = parse(source);
+  const tree = parse(localizePublicListingSummaries(source));
   function translate(text) {
     const key = text.trim();
     if (publicRecord) {
@@ -334,7 +366,7 @@ function render(source, catalog, missing, home, publicRecord = false) {
   }
   if (home) {
     Object.assign(listingLabels, readCatalog('../english-ui/home-listing-states'));
-    const data = JSON.stringify({labels: listingLabels, routes: [...routes]}).replaceAll('<', '\\u003c');
+    const data = JSON.stringify({labels: listingLabels, communityTaxonomy, routes: [...routes]}).replaceAll('<', '\\u003c');
     html = html.replace('</body>', () => `<script type="application/json" id="edition-listing-labels">${data}</script>\n<script src="/assets/js/english-home-listings.js" defer></script>\n</body>`);
   }
   if (routes.has('/germany/ja/search/')) {

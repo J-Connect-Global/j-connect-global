@@ -63,7 +63,9 @@ image_credit: "J-Connect"
 
 数値は報道各社が伝えた推計委員会の結果によります（[zm-online](https://www.zm-online.de/news/detail/gkv-schaetzerkreis-legt-prognose-fuer-2026-und-2027-vor)、[Deutsche Handwerks Zeitung](https://www.deutsche-handwerks-zeitung.de/krankenkassen-beitraege-sollen-2027-stabil-bleiben-385096/)）。
 
-連邦保健省によると、据え置きの主な理由は、2026年7月に成立した「GKV保険料率安定化法（GKV-BStabG）」です。この法律は2027年の保険組合の支出を最大150億ユーロ抑える内容で、7月30日に施行されています（[連邦保健省：法律の経過](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gkv-beitragssatzstabilisierungsgesetz)）。
+連邦保健省は、据え置きの主な理由に、2026年7月に成立した「GKV保険料率安定化法（GKV-BStabG）」を挙げています。同法は7月30日から順次施行されました。詳しくは[連邦保健省の立法経過](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gkv-beitragssatzstabilisierungsgesetz)をご覧ください。
+
+2027年の保険組合への効果について、連邦保健省は[10月14日の発表](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz)では支出を最大150億ユーロ抑えると見込みました。[10月30日の正式発表](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt)では、保険組合の負担軽減額を最大190億ユーロと見込んでいます。
 
 社会法典第5編第242a条に基づく正式告示は、2026年10月30日付の連邦公示誌に掲載されています。2027年の平均2.9%はそこで確定しました。
 

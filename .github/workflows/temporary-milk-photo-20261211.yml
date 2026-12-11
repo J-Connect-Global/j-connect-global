@@ -1,0 +1,37 @@
+name: Temporary milk photo acquisition
+on:
+  push:
+    branches: [content/german-milk-guide-20261211]
+    paths: ['.github/workflows/temporary-milk-photo-20261211.yml']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch and resize public licensed photographs
+        run: |
+          python -m pip install --quiet Pillow
+          python - <<'PY'
+          import urllib.request, io, base64, hashlib
+          from PIL import Image, ImageOps
+          urls = {
+            'cover': 'https://upload.wikimedia.org/wikipedia/commons/f/f2/Milk-2474993_1920.jpg',
+            'body': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Glass_of_milk.jpg/1280px-Glass_of_milk.jpg'
+          }
+          for kind, url in urls.items():
+            req=urllib.request.Request(url, headers={'User-Agent':'J-Connect Editorial Photo Acquisition/1.0 (https://j-connect-global.com/)'})
+            data=urllib.request.urlopen(req,timeout=30).read()
+            im=ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('RGB')
+            print('SOURCE',kind,im.size,hashlib.sha256(data).hexdigest())
+            specs=[('germany-milk-types-guide.webp',(1200,675),'WEBP'),('germany-milk-types-guide-480w.webp',(480,270),'WEBP'),('germany-milk-types-guide-768w.webp',(768,432),'WEBP'),('germany-milk-types-guide-og.jpg',(1200,630),'JPEG')] if kind=='cover' else [('germany-milk-types-guide-glass.webp',(960,720),'WEBP')]
+            for filename,size,fmt in specs:
+              out=io.BytesIO()
+              ImageOps.fit(im,size,method=Image.Resampling.LANCZOS).save(out,fmt,quality=78 if fmt=='WEBP' else 82)
+              raw=out.getvalue()
+              encoded=base64.b64encode(raw).decode()
+              print('PHOTO_START',filename,len(raw),hashlib.sha256(raw).hexdigest())
+              for i in range(0,len(encoded),1500): print('PHOTO_DATA',encoded[i:i+1500])
+              print('PHOTO_END',filename)
+          PY

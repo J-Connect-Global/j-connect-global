@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import { spawnSync } from "node:child_process";
-import { classifyBrowserChanges, parseNameStatus, changedIndexUrls, selectTestFiles } from "./select-browser-scope.mjs";
+import { classifyBrowserChanges, parseNameStatus, changedIndexUrls, selectTestFiles, isOperationalDocsOnly } from "./select-browser-scope.mjs";
 
 function git(args, allowed = [0]) {
   const r = spawnSync("git", args, { encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
@@ -26,6 +26,9 @@ function planBrowserTests() {
       return full("PR merge commit does not match the recorded base");
     }
     const changes = parseNameStatus(git(["diff", "--name-status", "-z", "--no-renames", base, head, "--"]));
+    if (event === 'pull_request' && isOperationalDocsOnly(changes)) {
+      return { ...full('operational documentation only; deterministic validation already passed'), mode: 'docs' };
+    }
     // Classify only tracked files. A clean deterministic build is checked by CI first.
     const records = ["events", "living"].flatMap(section => readJson("content/registry/" + section + ".json"));
     const refs = Object.create(null), indices = Object.create(null);
@@ -74,6 +77,12 @@ if (plan.mode === "article") {
 }
 console.log(summary.join("\n"));
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary.join("\n") + "\n");
+if (plan.mode === 'docs') process.exit(0);
+if (process.env.JCONNECT_CI_INSTALL_BROWSER === 'true') {
+  const install = spawnSync(process.execPath, ['node_modules/@playwright/test/cli.js', 'install', '--with-deps', 'chromium'], { stdio: 'inherit' });
+  if (install.error) throw install.error;
+  if (install.status !== 0) process.exit(install.status ?? 1);
+}
 const escaped = s => s.replaceAll(".", "\\.");
 const args = ["node_modules/@playwright/test/cli.js", "test", "--config=playwright.config.mjs"];
 if (plan.mode === "article") args.push(...files.map(file => escaped(file) + "$"));

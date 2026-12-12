@@ -9668,5 +9668,70 @@
       "last_reviewed_at": "2026-12-09",
       "next_review_due": "2026-12-16"
     }
+  },
+  {
+    "id": "E045",
+    "slug": "duesseldorf-eyes-on-japan-2027",
+    "title": "デュッセルドルフ日本映画祭2027｜Eyes on Japanの無料上映・チケット・字幕と年齢制限",
+    "summary": "2027年1月8〜24日に開催される第20回日本映画祭。4会場の無料入場方法、12月28日から予約が必要な上映、子どもと見られる作品、字幕別の選び方を整理します。",
+    "content_type": "event",
+    "category": "日本文化",
+    "city": "デュッセルドルフ",
+    "location": "Black Box、市立博物館、Haus der Universität、EKŌ-Haus",
+    "event_date": "2027-01-08〜2027-01-24",
+    "tags": [
+      "デュッセルドルフ",
+      "日本映画",
+      "Eyes on Japan",
+      "2027年1月",
+      "無料イベント",
+      "日独交流"
+    ],
+    "status": "draft",
+    "published": false,
+    "published_at": "",
+    "updated_at": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "next_review": "2026-12-27",
+    "canonical_url": "/germany/ja/events/duesseldorf-eyes-on-japan-2027/",
+    "official_url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html",
+    "related_articles": [
+      "japan-day-duesseldorf",
+      "bonn-japanese-film-festival",
+      "germany-events-2027"
+    ],
+    "official_sources": [
+      {
+        "title": "在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法",
+        "url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html"
+      },
+      {
+        "title": "EKŌ-Haus：1月19日『仁太坊』の申込と会場",
+        "url": "https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/"
+      },
+      {
+        "title": "デュッセルドルフ市：1月14日の市立博物館上映",
+        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan"
+      },
+      {
+        "title": "ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク",
+        "url": "https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf"
+      }
+    ],
+    "source_type": "manual",
+    "url": "/germany/ja/events/duesseldorf-eyes-on-japan-2027/",
+    "markdown_path": "/content/events/duesseldorf-eyes-on-japan-2027.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": false,
+    "search_visible": false,
+    "sitemap_visible": false,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "needs_review",
+      "reviewed_by": "J-Connect編集部（初回原典確認、独立レビュー未実施）",
+      "last_reviewed_at": "2026-12-12",
+      "next_review_due": "2026-12-27"
+    }
   }
 ]

@@ -1,0 +1,139 @@
+---
+id: "E045"
+slug: "duesseldorf-eyes-on-japan-2027"
+title: "デュッセルドルフ日本映画祭2027｜Eyes on Japanの無料上映・チケット・字幕と年齢制限"
+summary: "2027年1月8〜24日に開催される第20回日本映画祭。4会場の無料入場方法、12月28日から予約が必要な上映、子どもと見られる作品、字幕別の選び方を整理します。"
+content_type: "event"
+category: "日本文化"
+city: "デュッセルドルフ"
+location: "Black Box、市立博物館、Haus der Universität、EKŌ-Haus"
+event_date: "2027-01-08〜2027-01-24"
+tags: ["デュッセルドルフ","日本映画","Eyes on Japan","2027年1月","無料イベント","日独交流"]
+status: "draft"
+published: false
+published_at: ""
+updated_at: "2026-12-12"
+last_verified: "2026-12-12"
+next_review: "2026-12-27"
+canonical_url: "/germany/ja/events/duesseldorf-eyes-on-japan-2027/"
+official_url: "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html"
+related_articles: ["japan-day-duesseldorf","bonn-japanese-film-festival","germany-events-2027"]
+official_sources:
+  - title: "在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法"
+    url: "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html"
+  - title: "EKŌ-Haus：1月19日『仁太坊』の申込と会場"
+    url: "https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/"
+  - title: "デュッセルドルフ市：1月14日の市立博物館上映"
+    url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan"
+  - title: "ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク"
+    url: "https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf"
+source_type: "manual"
+image: "/assets/img/events/duesseldorf-eyes-on-japan-2027.webp"
+image_alt: "デュッセルドルフ映画博物館・Black Boxの入口（2012年撮影）"
+image_caption: "2012年10月21日撮影の会場外観。2027年の映画祭の記録ではありません。"
+image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
+---
+
+# デュッセルドルフ日本映画祭2027｜Eyes on Japanの無料上映・チケット・字幕と年齢制限
+
+デュッセルドルフでは2027年1月8日（金）から24日（日）まで、第20回日本映画祭（Eyes on Japan）が開かれます。上映は無料で、日本語の映画をドイツ語・英語の字幕で楽しめる機会です。日本語を話す家族や友人と出かけたい方に向けて、会場別の入場方法、字幕、主催者が示す年齢区分から作品を選ぶ方法を紹介します。
+
+カバー写真：[Frank Vincentz / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_-_Schulstra%C3%9Fe_-_Filmmuseum_03_ies.jpg)、2012年10月21日撮影、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。トリミング・縮小・WebP/JPEG変換、派生画像も同ライセンス。2027年の映画祭の記録ではありません。
+
+## まず結論：無料でも入場方法は会場で違う
+
+:::article-info
+| 会場 | 入場券・申込 | 場所 |
+| --- | --- | --- |
+| Black Box | 上映当日11:00から窓口。事前予約なし | Schulstraße 4 |
+| 市立博物館（Stadtmuseum） | 開始30分前から会場で配布。事前予約なし | Berger Allee 2 |
+| Haus der Universität | 開始30分前から会場で配布。事前予約なし | Schadowplatz 14 |
+| EKŌ-Haus | 2026年12月28日からメール申込。確認返信が必要 | Brüggener Weg 6 |
+:::
+
+全会場の入場料は0ユーロです。ただし、無料であることと席が確保されていることは別です。Black Boxの夜の上映も、当日の11時から券を受け取れるので、観たい作品が決まっていれば早めに窓口へ。配布上限や残席は主催者に確認してください。
+
+## なぜデュッセルドルフで日本映画祭？
+
+総領事館、映画博物館、ケルン日本文化会館が協力し、2007年から日本映画を紹介してきた催しです。第20回のテーマは音楽と東日本。東京の日常を描く作品、アニメ、歌舞伎、震災後の地域の記憶を扱うドキュメンタリーなどを一つの映画祭で見比べられます。
+
+普段は日本語で鑑賞している人も、ドイツ語や英語を使う友人と同じ作品を観て、印象に残った場面を話し合うきっかけになります。音楽演奏やトークが付く回なら、上映だけでは伝わりにくい文化的な背景にも触れられます。
+
+## 上映日程：観たい回を選ぶ
+
+2026年12月12日に総領事館の公式プログラムを確認。時刻は現地時間・開演時刻です。各作品の字幕と年齢区分は主催者の今回の案内に基づきます。
+
+:::article-info
+| 日付 | 開演 | 作品・企画 | 会場 | 字幕 | 年齢区分 |
+| --- | --- | --- | --- | --- | --- |
+| 1/8（金） | 18:00 | PERFECT DAYS・開会演奏 | Black Box | 独 | 0 |
+| 1/9（土） | 17:00 | コクリコ坂から | Black Box | 独 | 0 |
+| 1/9（土） | 19:00 | 沼影市民プール | Black Box | 英 | 18 |
+| 1/9（土） | 21:00 | 飛んで埼玉 | Black Box | 英 | 18 |
+| 1/13（水） | 18:00 | 仁太坊 | Black Box | 英 | 18 |
+| 1/13（水） | 20:00 | 海街diary | Black Box | 独 | 0 |
+| 1/14（木） | 18:00 | ラジオ下神白・カラオケ | 市立博物館 | 英 | 18 |
+| 1/16（土） | 15:00 | 国宝・紹介トーク | Black Box | 独 | 12 |
+| 1/16（土） | 19:00 | 私にふさわしいホテル | Black Box | 英 | 18 |
+| 1/17（日） | 11:30 | 天気の子 | Black Box | 独 | 6 |
+| 1/19（火） | 18:00 | 仁太坊・三味線演奏 | EKŌ-Haus | 英 | 18 |
+| 1/20（水） | 18:00 | コクリコ坂から | Black Box | 独 | 0 |
+| 1/20（水） | 20:00 | PERFECT DAYS | Black Box | 独 | 0 |
+| 1/22（金） | 17:00 | きみの色 | Black Box | 独 | 0 |
+| 1/22（金） | 18:00 | 沼影市民プール・専門家トーク | Haus der Universität | 英 | 18 |
+| 1/22（金） | 19:00 | ラジオ下神白 | Black Box | 英 | 18 |
+| 1/22（金） | 21:00 | 男はつらいよ | Black Box | 英 | 18 |
+| 1/23（土） | 15:30 | 国宝 | Black Box | 独 | 12 |
+| 1/23（土） | 19:00 | 異動辞令は音楽隊！ | Black Box | 英 | 18 |
+| 1/24（日） | 11:30 | 海街diary | Black Box | 独 | 0 |
+| 1/24（日） | 14:00 | きみの色 | Black Box | 独 | 0 |
+| 1/24（日） | 16:00 | 今日も嫌がらせ弁当・食文化紹介 | Black Box | 英 | 18 |
+:::
+
+独＝ドイツ語字幕、英＝英語字幕。年齢区分は公式プログラムに掲げられたFSKの数字です。作品の日本国内の区分とは必ずしも同じではありません。特に『仁太坊』はアニメですが、今回の公式案内では18と記載されています。未成年者と参加する場合は、会場の当日の入場条件を必ず確認してください。
+
+## 誰と行く？ 年齢・字幕・時間帯から選ぶ
+
+| こんな方 | 選び方 |
+| --- | --- |
+| 子どもと日中に出かけたい | 1/24の『海街diary』（11:30、区分0）または『きみの色』（14:00、区分0）を候補に。年齢区分と内容・上映時間は別に考える |
+| ドイツ語を使う友人と | ドイツ語字幕の『コクリコ坂から』『PERFECT DAYS』『きみの色』など |
+| 英語を使う友人と | 英語字幕の作品から年齢条件に合うものを選ぶ |
+| 日本文化を深く知りたい | 1/16の歌舞伎を題材とする『国宝』と紹介トーク、1/19の三味線演奏 |
+| 上映後に考えを深めたい | 1/22の大学での『沼影市民プール』と専門家トーク（18:00〜21:30予定） |
+
+『国宝』は本編だけで174分。短い作品と同じ感覚で次の予定を入れない方が安心です。1/22の大学会場とBlack Boxは別会場で、同じ時間帯の回を連続鑑賞できるとは限りません。
+
+## 1月19日だけは12月28日から予約が必要
+
+EKŌ-Hausでは『仁太坊』の前に三味線の演奏が予定されています。会場の案内では18:00〜20:10、入場無料。12月28日から公式案内に記載された申込先へメールを送り、確認返信を受け取った方のみ参加できます。申込開始前に送る必要はありません。連絡先・申込条件は[EKŌ-Hausの公式ページ](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)で確認してください。
+
+## 会場とアクセス
+
+![デュッセルドルフ市立博物館の入口（2010年撮影）](/assets/images/events/duesseldorf-eyes-on-japan-2027-stadtmuseum.webp "2010年5月14日の会場外観。現在の展示や映画祭の記録ではありません。")
+
+写真：[RalfHuels / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stadtmuseum_D%C3%BCsseldorf_Eingang.jpg)、2010年5月14日撮影、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。縦横比を維持して縮小・WebP変換。同ライセンス。
+
+Black Boxは旧市街の映画博物館内、市立博物館はBerger Alleeの別施設です。Haus der UniversitätはSchadowplatz、EKŌ-Hausはライン川の西側にあります。同じ映画祭でも場所は一つではないので、地図検索には会場名と住所をセットで使いましょう。出発前に公共交通の当日経路と、必要なら段差のないルート・会場内の車いす対応を確認してください。
+
+## 行く前の落とし穴
+
+- 予約不要の会場でも、席の確保を保証するわけではありません。夜の上映も当日11時から配布されるBlack Boxと、開演30分前の会場を区別してください。
+- アニメだから子ども向けとは限りません。字幕と主催者の年齢区分の両方を確認しましょう。
+- 本編に演奏・トークが付く場合、終演時刻は映画本編の長さだけでは判断できません。
+- 映画祭全体は1月24日までですが、毎日開催されるわけではありません。
+
+## 関連記事
+
+- [デュッセルドルフ日本デー](/germany/ja/events/japan-day-duesseldorf/)
+- [ボンで日本映画に出会う](/germany/ja/events/bonn-japanese-film-festival/)
+- [2027年のドイツのイベント12選](/germany/ja/events/germany-events-2027/)
+
+## 公式情報・参考ソース
+
+- [在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法](https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html)（2026年12月12日確認）
+- [EKŌ-Haus：1月19日『仁太坊』の申込と会場](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)（2026年12月12日確認）
+- [デュッセルドルフ市：1月14日の市立博物館上映](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan)（2026年12月12日確認）
+- [ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク](https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf)（2026年12月12日確認）
+
+掲載の日時・入場条件は変更されることがあります。直前には総領事館と各会場の最新情報を確認してください。

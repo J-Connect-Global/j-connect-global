@@ -28,11 +28,17 @@ official_sources:
   - title: "ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク"
     url: "https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf"
 source_type: "manual"
+image: "/assets/img/events/duesseldorf-eyes-on-japan-2027.webp"
+image_alt: "デュッセルドルフ映画博物館・Black Boxの入口（2012年撮影）"
+image_caption: "2012年10月21日撮影の会場外観。2027年の映画祭の記録ではありません。"
+image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 ---
 
 # デュッセルドルフ日本映画祭2027｜Eyes on Japanの無料上映・チケット・字幕と年齢制限
 
 デュッセルドルフでは2027年1月8日（金）から24日（日）まで、第20回日本映画祭（Eyes on Japan）が開かれます。上映は無料で、日本語の映画をドイツ語・英語の字幕で楽しめる機会です。日本語を話す家族や友人と出かけたい方に向けて、会場別の入場方法、字幕、主催者が示す年齢区分から作品を選ぶ方法を紹介します。
+
+カバー写真：[Frank Vincentz / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_-_Schulstra%C3%9Fe_-_Filmmuseum_03_ies.jpg)、2012年10月21日撮影、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。トリミング・縮小・WebP/JPEG変換、派生画像も同ライセンス。2027年の映画祭の記録ではありません。
 
 ## まず結論：無料でも入場方法は会場で違う
 
@@ -103,6 +109,10 @@ source_type: "manual"
 EKŌ-Hausでは『仁太坊』の前に三味線の演奏が予定されています。会場の案内では18:00〜20:10、入場無料。12月28日から公式案内に記載された申込先へメールを送り、確認返信を受け取った方のみ参加できます。申込開始前に送る必要はありません。連絡先・申込条件は[EKŌ-Hausの公式ページ](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)で確認してください。
 
 ## 会場とアクセス
+
+![デュッセルドルフ市立博物館の入口（2010年撮影）](/assets/images/events/duesseldorf-eyes-on-japan-2027-stadtmuseum.webp "2010年5月14日の会場外観。現在の展示や映画祭の記録ではありません。")
+
+写真：[RalfHuels / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stadtmuseum_D%C3%BCsseldorf_Eingang.jpg)、2010年5月14日撮影、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。縦横比を維持して縮小・WebP変換。同ライセンス。
 
 Black Boxは旧市街の映画博物館内、市立博物館はBerger Alleeの別施設です。Haus der UniversitätはSchadowplatz、EKŌ-Hausはライン川の西側にあります。同じ映画祭でも場所は一つではないので、地図検索には会場名と住所をセットで使いましょう。出発前に公共交通の当日経路と、必要なら段差のないルート・会場内の車いす対応を確認してください。
 

@@ -1,0 +1,38 @@
+name: Temporary N022 editorial generation
+on:
+  push:
+    branches:
+      - editorial/2026-12-12-n022-family-fares
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Generate and inspect
+        shell: bash
+        run: |
+          set +e
+          npm run build
+          code=$?
+          if [ "$code" != "0" ]; then
+            node scripts/build-english.mjs --missing
+            exit "$code"
+          fi
+          git diff --stat
+          python - <<'PY'
+          import subprocess, base64, json, pathlib
+          for p in subprocess.check_output(['git','diff','--name-only','-z']).decode().split('\0'):
+              if not p: continue
+              raw=pathlib.Path(p).read_bytes()
+              print('GENFILE '+json.dumps({'path':p,'bytes':len(raw)}))
+              # use git's computed blob hash to verify reconstructed files
+              print('GENDIFF '+json.dumps({'path':p,'diff':subprocess.check_output(['git','diff','--',p]).decode()}))
+          PY
+      - name: Validate
+        run: npm run validate

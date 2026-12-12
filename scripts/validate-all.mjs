@@ -30,6 +30,7 @@ const steps = [
   ["Jobs data", "scripts/validate-jobs.mjs"],
   ["Submission moderation", "scripts/validate-submission-moderation.mjs"],
   ["Public data pipeline", "scripts/test-public-data-pipeline.mjs"],
+  ["Protected-main public data proposals", "scripts/test-public-data-proposal.mjs"],
   ["Public data publication", "scripts/test-public-data-publication.mjs"],
   ["Public data quality unit tests", "scripts/test-public-data-quality.mjs"],
   ["Directory capabilities", "scripts/test-directory-capabilities.mjs"],

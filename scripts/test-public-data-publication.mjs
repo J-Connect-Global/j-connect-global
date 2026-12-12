@@ -5,6 +5,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { renderPublicListSnapshots } from './render-public-list-snapshots.mjs';
+import { PUBLIC_DATA_FILES } from './propose-public-data.mjs';
 
 const source = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'jconnect-publication-'));
@@ -37,10 +38,7 @@ try {
   renderPublicListSnapshots({ root: fixture, now });
   for (const file of htmlPaths.slice(0, 2)) assert.ok(fs.readFileSync(path.join(fixture, file), 'utf8').includes(id), `${file} must show the newly approved post`);
 
-  const workflow = fs.readFileSync(path.join(source, '.github/workflows/sync-public-data.yml'), 'utf8');
-  const patterns = workflow.match(/^\s+file_pattern:\s*(.+)$/m)?.[1].trim().split(/\s+/);
-  assert.ok(patterns?.length, 'Publication workflow must declare its committed files');
-  git('add', '--', ...patterns);
+  git('add', '--', ...PUBLIC_DATA_FILES);
   assert.equal(git('diff', '--name-only').trim(), '', 'Sync must commit generated HTML together with public JSON');
   const staged = git('diff', '--cached', '--name-only');
   assert.ok(staged.includes('assets/data/community/posts.json'));

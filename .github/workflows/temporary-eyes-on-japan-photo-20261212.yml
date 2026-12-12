@@ -1,0 +1,53 @@
+name: Temporary Eyes on Japan photo acquisition
+on:
+  push:
+    branches:
+      - content/eyes-on-japan-2027-20261212
+    paths:
+      - .github/workflows/temporary-eyes-on-japan-photo-20261212.yml
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet Pillow
+      - name: Fetch and convert openly licensed venue photographs
+        run: |
+          python - <<'PY'
+          import urllib.request, io, base64, hashlib, os
+          from PIL import Image, ImageOps
+          urls = {
+              'cover': 'https://upload.wikimedia.org/wikipedia/commons/2/23/D%C3%BCsseldorf_-_Schulstra%C3%9Fe_-_Filmmuseum_03_ies.jpg',
+              'body': 'https://upload.wikimedia.org/wikipedia/commons/b/b5/Stadtmuseum_D%C3%BCsseldorf_Eingang.jpg',
+          }
+          images={}
+          for key,url in urls.items():
+              req=urllib.request.Request(url,headers={'User-Agent':'J-Connect editorial image acquisition/1.0 (https://j-connect-global.com/)','Accept':'image/*'})
+              with urllib.request.urlopen(req,timeout=35) as res:
+                  raw=res.read(20000000)
+              img=ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert('RGB')
+              print('SOURCE',key,img.size,hashlib.sha256(raw).hexdigest())
+              images[key]=img
+          slug='duesseldorf-eyes-on-japan-2027'
+          output=[
+              (slug+'.webp',ImageOps.fit(images['cover'],(1200,675)), 'WEBP',76),
+              (slug+'-480w.webp',ImageOps.fit(images['cover'],(480,270)), 'WEBP',74),
+              (slug+'-768w.webp',ImageOps.fit(images['cover'],(768,432)), 'WEBP',74),
+              (slug+'-og.jpg',ImageOps.fit(images['cover'],(1200,630)), 'JPEG',78),
+              (slug+'-stadtmuseum.webp',ImageOps.contain(images['body'],(1200,900)), 'WEBP',76),
+          ]
+          for filename,img,fmt,q in output:
+              buf=io.BytesIO()
+              img.save(buf,format=fmt,quality=q,optimize=True)
+              raw=buf.getvalue()
+              assert len(raw)<750000
+              print('PHOTO_META',filename,img.width,img.height,len(raw),hashlib.sha256(raw).hexdigest())
+              enc=base64.b64encode(raw).decode('ascii')
+              for i in range(0,len(enc),2000):
+                  print('PHOTO_B64',filename,i//2000,enc[i:i+2000])
+          PY

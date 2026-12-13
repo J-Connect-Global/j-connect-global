@@ -94,6 +94,20 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
           await page.evaluate(value => window.JCONNECT_THEME.applyTheme(value, true), theme);
           await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
           expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${lang} ${width}px ${theme} ${route}`).toBe(true);
+          if (route === 'events/') {
+            const row = page.locator('#newsGrid [data-news-card]').first();
+            const date = row.locator('time');
+            const classification = row.locator('.news-card__badges span').first();
+            const headline = row.locator('h3');
+            await expect(date).toBeVisible();
+            await expect(classification).toBeVisible();
+            const [dateBox, classBox, titleBox] = await Promise.all(
+              [date, classification, headline].map(element => element.boundingBox())
+            );
+            expect(dateBox.x + dateBox.width).toBeLessThan(classBox.x);
+            if (width >= 760) expect(classBox.x + classBox.width).toBeLessThan(titleBox.x);
+            else expect(titleBox.y).toBeGreaterThan(dateBox.y);
+          }
           for (const row of await page.locator('.header-nav, .header-subnav').all()) {
             await expect(row).toBeVisible();
             const label = await row.getAttribute('aria-label');

@@ -1,0 +1,114 @@
+.cologne-visit-start {
+  margin-block: .5rem .85rem;
+  padding: .65rem .85rem;
+  border-inline-start: .2rem solid var(--primary, #356c58);
+  background: var(--surface-2, transparent);
+}
+
+.cologne-visit-start p,
+.cologne-map-google p,
+.cologne-visit-video p {
+  margin: 0 0 .45rem;
+}
+
+.cologne-visit-start nav,
+.cologne-map-switches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+.cologne-visit-start nav a,
+.cologne-market-map button,
+.cologne-visit-video button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .35rem .7rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: .4rem;
+  font: inherit;
+  line-height: 1.25;
+}
+
+.cologne-market-map button,
+.cologne-visit-video button {
+  cursor: pointer;
+}
+
+.cologne-map-switches [aria-pressed="true"] {
+  color: #fff;
+  background: #275b4b;
+  border-color: #275b4b;
+}
+
+.cologne-market-map [hidden],
+.cologne-visit-video [hidden] {
+  display: none;
+}
+
+.cologne-map-google {
+  margin-block: .8rem 1rem;
+}
+
+.cologne-map-google label {
+  display: block;
+  font-weight: 600;
+}
+
+.cologne-map-google select {
+  display: block;
+  min-height: 44px;
+  max-width: 100%;
+  margin: .25rem 0 .65rem;
+  padding: .35rem .5rem;
+  color: inherit;
+  background: var(--card, Canvas);
+  font: inherit;
+}
+
+.cologne-map-google iframe,
+.cologne-visit-video iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: .45rem;
+}
+
+.cologne-map-google iframe {
+  height: clamp(18rem, 55vw, 29rem);
+  margin-bottom: .65rem;
+}
+
+.cologne-visit-video {
+  margin-block: 1.25rem;
+  padding: .8rem .9rem;
+  border: 1px solid var(--border, #819099);
+  border-radius: .55rem;
+}
+
+.cologne-visit-video iframe {
+  aspect-ratio: 9 / 16;
+  max-width: 25rem;
+  min-height: 15rem;
+  margin: .65rem auto;
+}
+
+.cologne-visit-video button {
+  margin-inline-end: .6rem;
+}
+
+@media (max-width: 560px) {
+  .cologne-visit-start {
+    margin-block: .35rem .5rem;
+    padding: .3rem .5rem;
+  }
+
+  .cologne-visit-start p {
+    margin-bottom: .15rem;
+    font-size: .9rem;
+    line-height: 1.4;
+  }
+}

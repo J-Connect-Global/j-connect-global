@@ -27,6 +27,7 @@ const renderedVariantSets = {};
 const SITE_NAME = SERVICE_NAME;
 const PAGE_REGISTRY_PATH = 'content/registry/pages.json';
 const DEFAULT_IMAGE = '/assets/img/placeholders/jconnect-default-card.webp';
+const COLOGNE_MARKET_GUIDE = 'cologne-christmas-markets-2026-guide';
 const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
   'christmas-markets-duesseldorf',
@@ -468,6 +469,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
+  const cologneVisit = item.slug === COLOGNE_MARKET_GUIDE;
   const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
@@ -492,7 +494,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -551,7 +553,8 @@ ${related.length > 5 ? '<a class="reader-pilot-more" href="#reader-related-artic
       </dl>
     </section>` : '';
 
-  const beforeText = [hero, introduction, breadPoints, learnStart].filter(Boolean).join('\n');
+  const visitStart = item.slug === COLOGNE_MARKET_GUIDE ? renderCologneVisitStart() : '';
+  const beforeText = [visitStart, hero, introduction, breadPoints, learnStart].filter(Boolean).join('\n');
   const articleAppendix = illustrated ? [letterCta, relatedSections].filter(Boolean).join('\n') : '';
   const sideColumn = [desktopContents, desktopRelated].filter(Boolean).join('\n');
   const mainAppendix = [illustrated ? '' : relatedSections, radioFacts, related.length ? renderReaderRelatedFooter(related) : ''].filter(Boolean).join('\n');
@@ -732,10 +735,64 @@ function shouldRenderArticleHeroFigure(item) {
 }
 
 function renderArticleExtraScripts(type, item) {
+  if (item.slug === COLOGNE_MARKET_GUIDE) {
+    return '<script src="/assets/js/cologne-market-visit.js" defer></script>';
+  }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
     return '<script src="/assets/js/german-news-learning.js"></script>';
   }
   return '';
+}
+
+function renderCologneVisitStart() {
+  const links = [
+    ['開催日程', '2026年の開催日程・営業時間早見表'],
+    ['会場マップ', '会場マップと徒歩アクセス'],
+    ['12/24以降', '12月24日以降・年末年始に開いている会場']
+  ];
+  return `<div class="cologne-visit-start">
+  <p><strong>大聖堂前は12月23日まで。</strong> <span>港・ホイマルクトは12/24・25休業。</span></p>
+  <nav aria-label="ケルンのクリスマスマーケットを計画する">
+    ${links.map(([label, heading]) => `<a href="#${createHeadingId(heading)}">${label}</a>`).join('')}
+  </nav>
+</div>`;
+}
+
+function renderCologneMarketMap(illustration) {
+  const { cities } = readJson('content/christmas-maps/venues.json');
+  const city = cities.find(entry => entry.article_slug === COLOGNE_MARKET_GUIDE);
+  const venues = [...city.venues, ...city.supplementary_venues];
+  const options = venues.map((venue, index) => {
+    const name = venue.supplementary_to_approved_image ? 'HEAVENUE'
+      : `${String.fromCodePoint(0x2460 + index)} ${venue.name_ja}`;
+    return `<option value="${venue.latitude},${venue.longitude}">${escapeHtml(name)}</option>`;
+  }).join('\n');
+  const firstPin = `${venues[0].latitude},${venues[0].longitude}`;
+  return `<div class="cologne-market-map" data-cologne-map>
+  <div class="cologne-map-switches" data-map-switches role="group" aria-label="ケルンの会場マップの表示切り替え" hidden>
+    <button type="button" aria-controls="cologne-map-illustration" aria-pressed="true" data-map-mode="illustration">イラストマップ</button>
+    <button type="button" aria-controls="cologne-map-google" aria-pressed="false" data-map-mode="google">Google マップ</button>
+  </div>
+  <div id="cologne-map-illustration" data-map-illustration>${illustration}</div>
+  <div id="cologne-map-google" class="cologne-map-google" data-map-google hidden>
+    <label for="cologne-map-venue">Google マップに表示する会場</label>
+    <select id="cologne-map-venue">${options}</select>
+    <div data-map-media aria-label="Google マップで会場を表示"></div>
+    <p>地図は会場のおおよその位置です。入口や迂回は公式会場図をご確認ください。 <small><a href="https://www.openstreetmap.org/copyright">地図の位置データ</a> © OpenStreetMap contributors</small></p>
+    <a data-map-external href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(firstPin)}">Google マップと会場ピンを開く</a>
+  </div>
+</div>`;
+}
+
+function renderCologneMarketVideo() {
+  const videoId = 'o-nFPWNyncc';
+  return `<section class="cologne-visit-video" data-cologne-video aria-labelledby="cologne-market-video-title">
+  <p id="cologne-market-video-title"><strong>ケルンのクリスマスマーケットを映像で見る</strong></p>
+  <p>The Lovers Passportによる現地映像（2026年11月29日公開）。旧市街のスケートリンク、大聖堂前、港の観覧車などを紹介しています。</p>
+  <button type="button" aria-controls="cologne-market-video" hidden>動画を再生</button>
+  <a href="https://www.youtube.com/watch?v=${videoId}">YouTubeで見る</a>
+  <div id="cologne-market-video" aria-label="ケルンのクリスマスマーケットを映像で見る" data-src="https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&amp;playsinline=1" hidden></div>
+</section>`;
 }
 
 function renderGermanNewsLearningPanel() {
@@ -891,6 +948,21 @@ function markdownToHtml(markdown, context) {
 
     if (/^(-{3,}|\*{3,})$/.test(trimmed)) {
       html.push('<hr>');
+      index += 1;
+      continue;
+    }
+
+    if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-market-map') {
+      const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
+      if (end < 0) throw new Error('Unclosed Cologne map block.');
+      const illustration = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
+      html.push(renderCologneMarketMap(illustration));
+      index = end + 1;
+      continue;
+    }
+
+    if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-market-video') {
+      html.push(renderCologneMarketVideo());
       index += 1;
       continue;
     }

@@ -36,7 +36,6 @@
 
 .jc-skip-target{
   display:block;
-  scroll-margin-top:96px;
 }
 
 body .site-header {
@@ -121,7 +120,7 @@ body .site-header .header-subnav a[aria-current]::before {
 body .site-header :is(.header-nav, .header-subnav) a:focus-visible {
   outline: 2px solid currentColor; outline-offset: -4px;
 }
-body :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings) {
+body :is(.jc-skip-target, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
   scroll-margin-top: 156px;
 }
 body .site-header .header-search,
@@ -222,7 +221,7 @@ body .site-header .theme-toggle-moon,
     font-size: clamp(13px, 3.75vw, 15px);
   }
   body .site-header .header-subnav a { min-height: 38px; padding-inline: 2px; font-size: clamp(10px, 3vw, 13px); }
-  body :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings) {
+  body :is(.jc-skip-target, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
     scroll-margin-top: 143px;
   }
 }

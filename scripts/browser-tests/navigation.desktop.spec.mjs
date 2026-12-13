@@ -21,6 +21,9 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await expect(page).toHaveURL(new RegExp(base + 'events/$'));
     await sections.getByRole('link', { name: transport, exact: true }).click();
     await expect(page.locator('#newsCategoryFilter')).toHaveValue('transport');
+    await expect.poll(() => page.locator('#news').evaluate(section =>
+      section.getBoundingClientRect().top >= document.querySelector('.site-header').getBoundingClientRect().bottom
+    )).toBe(true);
     const matching = page.locator('[data-news-card]:visible');
     await expect(matching.first()).toBeVisible();
     expect((await matching.evaluateAll(cards => cards.every(card => card.dataset.newsCategory.split(' ').includes('transport'))))).toBe(true);

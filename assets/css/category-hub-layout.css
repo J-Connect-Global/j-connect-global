@@ -10,16 +10,12 @@
 .listing-toolbar :is(input, select) { width:100%; min-width:0; }
 .listing-region { display:flex; flex-wrap:wrap; gap:8px; align-items:start; }
 .listing-region .area-filter-row { display:block; flex:1 1 7rem; min-width:0; }
-.jobs-list-toolbar .listing-region { display:block; }
 .listing-region .filter-control-hint { margin:2px 0 0; }
 .listing-toolbar .search-control { margin:0; }
-.jobs-list-toolbar { width:100%; margin-inline:auto; }
 .community-hero .hero-grid:has([data-category-heading]),
 .directory-list-heading .jobs-hero-box { background:transparent; box-shadow:none; border:0; padding:0; }
 .community-hero .hero-grid:has([data-category-heading]) { display:block; }
 .community-hero .hero-copy:has([data-category-heading]) { border:0; box-shadow:none; padding:0; background:none; }
-.community-hero .hero-copy:has([data-category-heading]) { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px 16px; }
-.community-hero .jc-directory-breadcrumb { flex-basis:100%; }
 .community-shell > :is(.hero-safety, .community-cta-helper) { margin-block:16px; }
 .jobs-anchor .jobs-card-body { align-items:start; }
 .jobs-anchor .jobs-card-company, .community-shell .card-price { font-weight:750; }
@@ -29,15 +25,18 @@
 .life-list-links a { color:var(--color-primary,#074fc2); text-decoration:underline; text-underline-offset:3px; }
 .life-list-links[hidden], .life-guide [data-category-selected] .life-sidebar { display:none; }
 .life-guide [data-category-selected][data-view="list"] .life-layout { display:block; }
-.life-guide [data-category-selected][data-view="list"] .life-card-link { grid-template-columns:clamp(84px, 17vw, 156px) minmax(0,1fr); }
+.life-guide [data-category-selected][data-view="list"] .life-card-link { grid-template-columns:minmax(0,1fr) clamp(84px, 17vw, 156px); }
 .news-events-hub .news-events-layout,
 .destination-hub #news .news-events-section-layout { display:block; }
 .news-events-hub .news-events-toc { display:none; }
 .news-events-hub #news { margin-top:0; }
 .news-events-hub #news .edition-intro { margin-block:4px 12px; }
-.news-list-toolbar { grid-template-columns:minmax(10rem, 1fr) auto auto; }
+.news-list-toolbar { grid-template-columns:minmax(12rem, 28rem) auto auto; gap:8px 12px; margin-block-end:6px; }
 .news-list-toolbar .news-events-control { margin:0; }
-.news-list-count { margin:0 0 6px; color:var(--list-muted); font-size:.84rem; }
+.news-events-hub .news-list-count[data-news-count] {
+  display:block; margin:0 0 7px; padding:0; border:0; background:none;
+  color:var(--list-muted); font-size:.875rem; font-weight:500; line-height:1.5;
+}
 .news-events-hub #newsGrid { --list-thumb:clamp(84px, 17vw, 156px); }
 .news-events-hub #newsGrid .news-card h3 a {
   display:inline; margin:0; padding:0; color:inherit; background:none;
@@ -52,9 +51,9 @@
 }
 .news-events-hub #newsGrid.is-compact-view > .news-card {
   display:grid;
-  grid-template: "date category title" auto / 6.4rem minmax(6rem, 10rem) minmax(0,1fr);
+  grid-template: "date category title" auto / 6.1rem 4.9rem minmax(0,1fr);
   align-items:baseline;
-  gap:2px 12px;
+  gap:2px 10px;
   min-height:0;
   margin:0;
   padding:8px 4px;
@@ -75,19 +74,23 @@
 .news-events-hub #newsGrid.is-compact-view .news-card__meta { grid-area:date; }
 .news-events-hub #newsGrid.is-compact-view .news-card__badges { grid-area:category; }
 .news-events-hub #newsGrid.is-compact-view .news-card__badges span {
-  display:inline; padding:0; border:0; background:none; color:var(--list-blue);
+  display:inline; padding:0; border:0; background:none; color:var(--list-blue); font:inherit; font-weight:700;
 }
 .news-events-hub #newsGrid.is-compact-view h3 {
   display:block; grid-area:title; margin:0; font-size:.96rem; line-height:1.45;
   white-space:normal; overflow-wrap:anywhere;
 }
 html:has([data-category-navigation]) { overflow-anchor:none; }
+@media (min-width:760px) and (max-width:980px) {
+  .news-list-toolbar { grid-template-columns:minmax(0,1fr) auto auto; }
+  .news-list-toolbar .listing-query { min-width:0; }
+  .news-list-toolbar .listing-query input { min-width:0; width:100%; }
+}
 @media (max-width:759px) {
   .listing-toolbar { grid-template-columns:minmax(0,1fr); gap:8px; }
   .listing-region .area-filter-row { display:grid; }
   .listing-region .area-filter-row select { grid-column:1 / -1; }
   .listing-region .filter-control-hint { grid-column:1 / -1; }
-  .community-shell .community-quick-filters { margin-block:2px; padding-block:4px; }
   .news-list-toolbar { grid-template-columns:minmax(0,1fr) auto; align-items:center; }
   .news-list-toolbar .listing-query { grid-column:1 / -1; }
   .news-list-toolbar .news-events-view-toggle { width:auto; }
@@ -118,44 +121,137 @@ html:has([data-category-navigation]) { overflow-anchor:none; }
 .news-events-hub #newsGrid.is-grid-view > .news-card { align-content:start; }
 .news-events-hub #newsGrid.is-grid-view > .news-card :is(.news-card__badges,.news-card__meta,p) { display:none; }
 .news-events-hub #newsGrid.is-grid-view h3 { display:block; font-size:clamp(1rem, 1.25vw, 1.16rem); }
-.news-events-hub #newsGrid.is-compact-view :is(.news-card__meta,.news-card__badges) { font-size:.875rem; }
+.news-events-hub #newsGrid.is-compact-view :is(.news-card__meta,.news-card__badges) { font-size:.9375rem; }
 .news-events-hub #newsGrid.is-compact-view h3 { font-size:1.04rem; }
 
+/* Community and Jobs share the layout and controls above their results. */
 .directory-list-heading .directory-list-title {
-  display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center;
+  display:grid; grid-template-columns:minmax(0,1fr) max-content; align-items:center;
   gap:8px 16px; width:100%;
 }
-.directory-list-title .jc-directory-breadcrumb { flex-basis:100%; margin:0; }
+.directory-list-title .jc-directory-breadcrumb { grid-column:1 / -1; margin:0; }
 .directory-list-heading .directory-list-action {
   min-height:44px; display:inline-flex; align-items:center; justify-content:center;
   padding:0 14px; font-size:.875rem; white-space:nowrap;
 }
-.directory-list-heading .jobs-hero-box,
-.directory-list-heading.community-hero .hero-grid:has([data-category-heading]) {
-  padding:18px; border:1px solid var(--color-border,#d4e0ed); border-radius:8px;
-  background:var(--color-surface-elevated,#fff);
-}
+.jc-directory-page.community-shell,
+#job-listings.jobs-listings-shell,
+.directory-list-heading.hero { width:min(calc(100% - 64px),1280px); }
+.directory-list-heading.hero { padding:14px 0 16px; }
+.jc-directory-page.community-shell { padding-top:14px; }
+.directory-list-heading.community-hero { margin:0 0 16px; padding:0; border:0; background:none; box-shadow:none; }
 .directory-list-heading .jobs-hero-box { grid-template-columns:1fr; }
-.directory-list-heading.hero { padding:18px 0 12px; }
-.directory-list-heading.community-hero { margin:0 0 12px; padding:0; }
-.directory-results-toolbar { display:flex; align-items:flex-end; justify-content:space-between; gap:16px; }
-.directory-results-toolbar > :first-child { min-width:0; }
-@media (min-width:760px) {
-  .directory-listing-layout .directory-results-toolbar { min-height:130px; }
+.directory-list-heading .directory-list-title { gap:8px 16px; }
+.directory-list-heading .directory-list-title .jc-directory-breadcrumb { min-height:17px; }
+.listing-toolbar.directory-search-toolbar { display:block; margin:0 0 16px; }
+.directory-search-control { position:relative; }
+.directory-search-toolbar .directory-search-control input {
+  height:48px; border:1px solid var(--jc-line-strong); border-radius:7px;
+  padding:0 44px; background:var(--color-input-bg,#fff); color:var(--color-input-text,var(--jc-text));
+  box-shadow:0 6px 16px rgb(30 58 95 / 4%); font-size:1rem;
 }
-.jobs-anchor .directory-results-toolbar .jobs-results-controls { justify-content:flex-start; margin-top:8px; }
-.jobs-anchor .jobs-view-tools { width:auto; margin:0; }
-.jobs-anchor .jobs-view-tools .view-toggle { width:auto; }
-.jobs-list-toolbar .listing-query input { min-height:48px; }
-.jobs-list-toolbar .listing-region label { display:block; }
-.jobs-list-toolbar .listing-region select { min-height:36px; }
+.directory-search-control input::-webkit-search-cancel-button { display:none; }
+.directory-search-control input:focus-visible { outline:2px solid var(--color-primary,var(--jc-blue)); outline-offset:1px; }
+.directory-search-control .search-icon,
+.directory-search-control .search-clear { position:absolute; top:50%; transform:translateY(-50%); }
+.directory-search-control .search-icon { left:16px; color:var(--color-text-muted,#677484); pointer-events:none; }
+.directory-search-control .search-clear {
+  right:8px; width:32px; height:32px; border:0; border-radius:50%; font-weight:900;
+  background:var(--color-button-bg,#f8fafc); color:var(--color-button-text,#52606e);
+}
+.directory-listing-layout.marketplace-layout { margin-top:0; }
+#job-listings .layout.directory-listing-layout { padding-top:0; }
+.directory-listing-layout .jc-directory-sidebar {
+  position:sticky; top:88px; padding:12px; max-height:calc(100vh - 108px);
+  overflow-y:auto; overscroll-behavior:contain; scrollbar-gutter:stable;
+}
+.directory-filter-heading { display:flex; align-items:center; gap:10px; justify-content:space-between; margin:0 0 10px; }
+.directory-filter-heading h2 { margin:0; font-size:18px; line-height:1.3; }
+.directory-listing-layout .directory-location-field { display:block; }
+.directory-location-field :is(label,.filter-label) {
+  display:block; margin:0 0 6px; color:var(--color-text-muted,#627080); font-size:12px; font-weight:800;
+}
+.directory-location-field select { display:block; width:100%; height:36px; min-height:36px; }
+.directory-listing-layout .directory-results-toolbar {
+  display:grid; grid-template-columns:minmax(0,1fr); justify-content:stretch; align-items:start;
+  gap:8px; margin:0 0 10px; max-width:100%;
+}
+.directory-results-heading { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; min-width:0; }
+.directory-results-heading > .community-cache-warning { flex-basis:100%; }
+.directory-results-heading h2 {
+  margin:2px 0 0; color:var(--color-text-strong,var(--jc-navy)); font-size:clamp(18px,2.1vw,24px); font-weight:900; line-height:1.3;
+}
+.directory-results-heading :is(.result-text,.results-sub) {
+  margin:3px 0 0; color:var(--color-text-muted,var(--jc-muted)); font-size:14px; line-height:1.5;
+}
+.directory-results-heading > :is(.result-text,.results-sub) { margin-inline-start:auto; }
+.directory-results-controls { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; }
+.directory-results-controls .directory-quick-filters {
+  display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; min-width:0; margin:0; padding:0;
+}
+.directory-results-controls .directory-quick-filters[hidden],
+.directory-results-controls .active-filters:empty,
+.directory-results-controls .community-clear-all:disabled { display:none; }
+.directory-results-controls .active-filters { flex:1 1 8rem; justify-content:center; gap:4px; }
+.directory-results-controls .active-filters .active-pill { padding-block:4px; }
+.directory-results-controls .directory-quick-chips {
+  display:flex; align-items:center; justify-content:flex-start; flex-wrap:wrap; gap:7px; padding:0; overflow:visible;
+}
+.directory-results-controls .directory-quick-chips > button {
+  min-height:30px; border-radius:999px; padding:0 11px; box-shadow:none;
+}
+.directory-results-controls .directory-quick-chips > button.active:is(.is-sort,#sortNewestBtn,#sortOldestBtn) {
+  color:var(--color-text-strong,var(--jc-navy)); background:var(--color-chip-bg,var(--jc-soft));
+  border-color:var(--color-primary,var(--jc-line-strong));
+}
+.directory-results-controls .directory-view {
+  display:inline-flex; margin-inline-start:auto; width:auto; gap:0; padding:3px;
+  border:1px solid var(--color-border,var(--jc-line)); border-radius:8px;
+  background:var(--color-button-bg,#fff); box-shadow:0 6px 14px rgb(25 39 52 / 5%);
+}
+.directory-results-controls .directory-view[hidden] { display:none; }
+.directory-results-controls .directory-view button {
+  min-height:30px; border:0; border-radius:7px; padding:0 11px;
+  background:transparent; color:var(--color-text-muted,#4d5b68); font-size:12px; font-weight:900; white-space:nowrap;
+}
+.directory-results-controls .directory-view button[aria-pressed="true"] { background:var(--jc-navy); color:#fff; }
+:root[data-theme="dark"] .directory-results-controls .directory-view button[aria-pressed="true"] {
+  background:var(--color-primary,#67b7ff); color:#061321;
+}
 .jobs-anchor .jobs-card-primary { margin-block:4px; }
-
+#job-listings .layout:not(.is-compact-view) .jobs-card .save-button { top:10px; right:10px; width:36px; height:36px; border-radius:50%; }
+#job-listings .layout:not(.is-compact-view) .jobs-card .card-action { min-height:36px; border-radius:10px; }
+@media (min-width:861px) {
+  #job-listings .layout.list-mode:not(.is-compact-view) .jobs-card .job-card-body {
+    min-height:156px; grid-template-columns:minmax(0,1fr) minmax(0,.52fr); grid-template-areas:"main meta" "main actions";
+    grid-template-rows:1fr auto; padding:11px 12px 12px; gap:7px 12px;
+  }
+  #job-listings .layout.list-mode:not(.is-compact-view) .jobs-card .job-side { padding-inline-end:42px; }
+}
+@media (max-width:1180px) and (min-width:861px) {
+  #job-listings .layout.directory-listing-layout:not(.jobs-empty-mode) { grid-template-columns:252px minmax(0,1fr); }
+}
+@media (max-width:860px) {
+  .jc-directory-page.community-shell,
+  .directory-list-heading.hero,
+  #job-listings.jobs-listings-shell { width:calc(100% - 28px); }
+  .directory-list-heading.hero { padding:12px 0 16px; }
+  .jc-directory-page.community-shell { padding-top:12px; }
+  #job-listings .layout.directory-listing-layout { display:block; padding-inline:0; }
+  .directory-listing-layout .jc-directory-sidebar {
+    position:static; margin:0 0 14px; max-height:none; overflow:visible; scrollbar-gutter:auto;
+    border:1px solid var(--color-border,var(--jc-line)); border-radius:8px;
+    background:var(--color-surface-elevated,#fff);
+  }
+  .directory-filter-heading h2 { font-size:16px; }
+  .directory-listing-layout .jc-directory-sidebar :is(.filter-chip-group,.filter-rail,.subcategory-rail) {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; padding:0;
+  }
+  #job-listings .layout:not(.is-compact-view) .jobs-card .save-button { width:40px; height:40px; }
+}
 @media (max-width:759px) {
-  .directory-list-heading.hero { padding-top:12px; }
-  .directory-list-heading .jobs-hero-box,
-  .directory-list-heading.community-hero .hero-grid:has([data-category-heading]) { padding:12px; }
-  .directory-results-toolbar { flex-direction:column; align-items:flex-start; gap:8px; }
+  .directory-list-heading .directory-list-title { gap:8px 10px; }
+  .directory-list-heading .directory-list-action { padding-inline:9px; font-size:.8rem; }
   .news-events-hub #newsGrid.is-grid-view { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .news-events-hub #newsGrid.is-compact-view h3 { font-size:1rem; }
 }

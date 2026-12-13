@@ -115,7 +115,6 @@
     readCategory(params);
     for (const field of [q, audience, region, tag, sort]) field.value = params.get(field.name) || '';
     saved.checked = params.get('saved') === '1';
-    mode = window.JConnectListViews.normalize(params.get('view') || readStorage('jconnectLivingColumnView'), 'list');
     limit = Math.max(pageSize(), Number(history.state?.livingLimit) || 0);
   }
   function writeLocation(method = 'replaceState') {
@@ -126,7 +125,7 @@
     if (categories.length) url.searchParams.set('category', categories.join(','));
     else url.searchParams.delete('category');
     if (saved.checked) url.searchParams.set('saved', '1'); else url.searchParams.delete('saved');
-    if (mode !== 'list') url.searchParams.set('view', mode); else url.searchParams.delete('view');
+    url.searchParams.delete('view');
     if (url.href !== location.href || method === 'replaceState') history[method]({ ...history.state, livingLimit: limit }, '', url);
     window.dispatchEvent(new Event('jconnect:header-filter'));
   }
@@ -167,9 +166,7 @@
   q.addEventListener('input', () => apply());
   form.addEventListener('change', event => apply(event.target === topic ? 'pushState' : 'replaceState'));
   views.forEach(button => button.addEventListener('click', () => {
-    mode = button.dataset.livingView;
-    writeStorage('jconnectLivingColumnView', mode);
-    writeLocation(); show();
+    window.JConnectListViews.setPreference(button.dataset.livingView);
   }));
   sidebar.addEventListener('click', event => {
     const button = event.target.closest('[data-shortcut]');
@@ -204,5 +201,6 @@
   for (const event of ['popstate', 'jconnect:header-filter']) {
     window.addEventListener(event, () => { readLocation(); show(); });
   }
-  readLocation(); show();
+  readLocation();
+  window.JConnectListViews.watchPreference(preference => { mode = preference; show(); });
 })();

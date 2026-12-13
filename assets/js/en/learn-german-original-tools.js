@@ -6,7 +6,6 @@
 
   const DATA_URL = "/assets/data/learn-german/flashcards/decks-en.json";
   const FLASHCARDS_URL = "/germany/en/learn-german/flashcards/";
-  const VIEW_KEY = "jconnect-flashcards-deck-view";
   const LAST_DECK_KEY = "jconnect-flashcards-last-deck";
   const elements = {
     search: root.querySelector("#deckSearch"),
@@ -49,30 +48,6 @@
   };
   let decks = [];
   let progressByCardId = new Map();
-
-  function safeViewMode(value) {
-    return window.JConnectListViews.normalize(value);
-  }
-
-  function getSavedViewMode() {
-    try {
-      return safeViewMode(localStorage.getItem(VIEW_KEY));
-    } catch {
-      return "grid";
-    }
-  }
-
-  function setViewMode(mode, persist = true) {
-    const safeMode = safeViewMode(mode);
-    window.JConnectListViews.apply(elements.grid, safeMode, elements.viewButtons, button => button.dataset.deckView);
-    if (persist) {
-      try {
-        localStorage.setItem(VIEW_KEY, safeMode);
-      } catch {
-        // The view still changes when browser storage is unavailable.
-      }
-    }
-  }
 
   function deckProgress(deck) {
     let reviewed = 0;
@@ -296,7 +271,7 @@
       });
     render();
   });
-  elements.viewButtons.forEach(button => button.addEventListener("click", () => setViewMode(button.dataset.deckView)));
+  elements.viewButtons.forEach(button => button.addEventListener("click", () => window.JConnectListViews.setPreference(button.dataset.deckView)));
   elements.filterToggle?.addEventListener("click", () => {
     setFilterPanelExpanded(elements.filterToggle.getAttribute("aria-expanded") !== "true");
   });
@@ -308,6 +283,8 @@
   });
 
   initializeResponsiveFilters();
-  setViewMode(getSavedViewMode(), false);
+  window.JConnectListViews.watchPreference(mode => {
+    window.JConnectListViews.apply(elements.grid, mode, elements.viewButtons, button => button.dataset.deckView);
+  });
   load();
 })();

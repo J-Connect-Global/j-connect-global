@@ -108,6 +108,8 @@ function localizeCommunityListLabels(block) {
       const location = text.split(' / ').filter(part => part && part !== '-').map(translateCommunityLabel).join(' / ');
       return location ? opening + '<span>' + location + '</span>' : opening;
     })
+    .replace(/(<span class="community-reply-count" data-reply-count="(\d+)">)返信 \d+件<\/span>/g,
+      (_match, tag, count) => `${tag}${count} ${count === '1' ? 'reply' : 'replies'}</span>`)
     .replace(/(<span class="image-count">)写真 (\d+)(<\/span>)/g,
       (_, opening, count, closing) => opening + count + (count === '1' ? ' photo' : ' photos') + closing);
 }
@@ -320,7 +322,7 @@ function render(source, catalog, missing, home, publicRecord = false) {
     }
     if (node.nodeName === '#text') node.value = copy(node.value);
     const isSwitch = attr('data-edition') !== undefined;
-    if (attr('data-learn-article-card') || attr('data-resource-article-card')) {
+    if (attr('data-learn-article-card') || attr('data-learn-route-card') || attr('data-resource-article-card')) {
       const english = [];
       for (const name of ['data-title', 'data-summary', 'data-category']) {
         const field = attr(name);

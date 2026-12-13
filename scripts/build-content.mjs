@@ -2348,7 +2348,7 @@ function renderTravelEdition(items, config) {
   </figure>` : renderEditionHero(hero, preferred ? feature : {}, '特集｜週末旅行', credits);
   return `<main id="main-content" tabindex="-1" class="jc-shell jc-main destination-hub travel-edition category-list-hub"${config.slug ? ` data-travel-hub="${config.slug}"` : ''}>
     ${config.slug ? `<nav class="edition-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="/germany/ja/living/travel/">観光・旅行</a><span aria-hidden="true">›</span><span>${escapeHtml(title)}</span></nav>` : renderHubCrumb('観光・旅行')}
-    <div class="edition-intro"><div><h1>${escapeHtml(title)}</h1><p>${escapeHtml(lead)}</p></div>${config.slug ? '' : '<a class="edition-jump" href="/germany/ja/events/#events">イベント一覧へ</a>'}</div>
+    <div class="edition-intro jc-pillar-heading"><div><h1 class="jc-pillar-title">${escapeHtml(title)}</h1><p>${escapeHtml(lead)}</p></div>${config.slug ? '' : '<a class="edition-jump" href="/germany/ja/events/#events">イベント一覧へ</a>'}</div>
     ${banner}
     ${renderTravelResults(items, credits, config)}
     ${renderEditionCredits(credits)}
@@ -2456,14 +2456,14 @@ function updateLearnGermanHub(items) {
   html = replaceMarkedDivContent(
     html,
     config.gridMarker,
-    /<div class="jc-article-grid learn-card-grid is-grid-view" id="learningArticleGrid"[^>]*>/,
+    /<div class="jc-article-grid is-list-view" id="learningArticleGrid"[^>]*>/,
     phraseCards,
     8
   );
   html = replaceMarkedDivContent(
     html,
     'learn-german-route-grid',
-    /<div class="learn-route-grid[^"]*" id="learningRouteGrid"[^>]*>/,
+    /<div class="jc-article-grid is-list-view" id="learningRouteGrid"[^>]*>/,
     routeCards,
     8
   );
@@ -2579,6 +2579,7 @@ ${indent(renderJaHreflang(canonicalHref), 2)}
   <link rel="stylesheet" href="/assets/css/destination-hubs.css">
   <link rel="stylesheet" href="/assets/css/category-lists.css">
   <link rel="stylesheet" href="/assets/css/travel-list.css">
+  <link rel="stylesheet" href="/assets/css/section-heading.css">
   <script src="/assets/js/destination-hubs.js" defer></script>
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <script src="/assets/js/cookie-consent.js" defer></script>
@@ -2606,12 +2607,17 @@ function renderLivingHubCard(item, feature) {
     ? `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(feature.image, feature.alt, 'article-card-image')}></div>`
     : renderCardMedia(item, 'living');
   const [shortTitle, subtitle] = item.title.split('｜');
-  return `<article data-living-card${item.category === '観光' ? ' hidden' : ''} data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}">
+  const attributes = `data-living-card${item.category === '観光' ? ' hidden' : ''} data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}"`;
+  return renderLifeArticleCard(item, { attributes, media, title: shortTitle, summary: subtitle || item.summary, save: 'data-living-save', saveLabel: `保存: ${shortTitle}` });
+}
+
+function renderLifeArticleCard(item, { attributes, media, title, summary, save, saveLabel }) {
+  return `<article ${attributes}>
   <a class="life-card-link" href="${escapeAttribute(item.url)}" aria-label="${escapeAttribute(item.title)}">
     <div class="life-media">${media}</div>
-    <div class="life-card-copy"><h3>${escapeHtml(shortTitle)}</h3><p>${escapeHtml(subtitle || item.summary)}</p></div>
+    <div class="life-card-copy"><h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
   </a>
-  <button class="life-save" type="button" data-living-save aria-pressed="false" aria-label="${escapeAttribute(`保存: ${shortTitle}`)}">☆</button>
+  <button class="life-save" type="button" ${save} aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>
 </article>`;
 }
 
@@ -2658,12 +2664,12 @@ function renderManualNewsHubCard(item) {
   const media = renderCardMedia(item, 'events');
   const mediaClass = media ? ' card--has-media' : '';
   const topic = headerNewsTopic(item);
-  const label = headerNewsLabels[topic] || '';
+  const label = headerNewsLabels[topic] || 'その他';
   const date = getPreferredHomeDateValue(item).slice(0, 10);
 
   return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-area="${escapeAttribute(newsFilters.area.join(' '))}" data-news-type="${escapeAttribute(newsFilters.type.join(' '))}" data-news-date="${escapeAttribute(date)}">
 ${media ? indent(media, 2) : ''}
-  <div class="news-card__badges">${label ? `<span>${escapeHtml(label)}</span>` : ''}</div>
+  <div class="news-card__badges"><span>${escapeHtml(label)}</span></div>
   <h3><a href="${escapeAttribute(item.url)}">${escapeHtml(item.title)}</a></h3>
   <p>${escapeHtml(item.summary)}</p>
   <div class="news-card__meta"><time datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time></div>
@@ -2824,7 +2830,6 @@ function renderLearnGermanHubCard(item) {
 }
 
 function renderLearnGermanPhraseHubCard(item) {
-  const tags = item.tags.slice(0, 4).map((tag) => `<span class="jc-chip">${escapeHtml(tag)}</span>`).join('');
   const metadata = learnGermanMetadataFields.flatMap((field) => toArray(item[field]));
   const searchText = [
     item.title,
@@ -2834,42 +2839,17 @@ function renderLearnGermanPhraseHubCard(item) {
     ...metadata,
     ...learnGermanMetadataFields.map((field) => formatLearnGermanMeta(field, item[field]))
   ].join(' ');
-  const metaChips = [
-    item.category || formatLearnGermanMeta('situation', item.situation),
-    formatLearnGermanMeta('goal', item.goal),
-    formatLearnGermanMeta('level', item.level),
-    formatLearnGermanMeta('skill', item.skill),
-    formatLearnGermanMeta('duration', item.duration)
-  ].filter(Boolean);
   const media = renderCardMedia(item, 'learn-german');
-  const mediaClass = media ? ' card--has-media' : '';
-
-  return `<a class="jc-article-card learn-article-card${mediaClass}" href="${escapeAttribute(item.url)}" data-learn-article-card data-content-type="phrase" data-title="${escapeAttribute(item.title)}" data-summary="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-situation="${escapeAttribute(toArray(item.situation).join(' '))}" data-goal="${escapeAttribute(toArray(item.goal).join(' '))}" data-level="${escapeAttribute(toArray(item.level).join(' '))}" data-skill="${escapeAttribute(toArray(item.skill).join(' '))}" data-duration="${escapeAttribute(toArray(item.duration).join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}">
-${media ? indent(media, 2) : ''}
-  <div class="jc-card-meta">${metaChips.map((chip) => `<span>${escapeHtml(chip)}</span>`).join('')}</div>
-  <h3>${escapeHtml(item.title)}</h3>
-  <p>${escapeHtml(item.summary)}</p>
-  <div class="jc-chip-row">${tags}</div>
-  <span class="jc-read-more">記事を読む</span>
-</a>`;
+  const attributes = `data-learn-article-card data-content-type="phrase" data-title="${escapeAttribute(item.title)}" data-summary="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-situation="${escapeAttribute(toArray(item.situation).join(' '))}" data-goal="${escapeAttribute(toArray(item.goal).join(' '))}" data-level="${escapeAttribute(toArray(item.level).join(' '))}" data-skill="${escapeAttribute(toArray(item.skill).join(' '))}" data-duration="${escapeAttribute(toArray(item.duration).join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}"`;
+  return renderLifeArticleCard(item, { attributes, media, title: item.title, summary: item.summary, save: 'data-learn-save', saveLabel: '記事を保存する' });
 }
 
 function renderLearnGermanRouteHubCard(item) {
-  const metaChips = [
-    formatLearnGermanMeta('level', item.level),
-    formatLearnGermanMeta('goal', item.goal),
-    formatLearnGermanMeta('duration', item.duration)
-  ].filter(Boolean);
   const media = renderCardMedia(item, 'learn-german');
-  const mediaClass = media ? ' card--has-media' : '';
-
-  return `<a class="jc-card learn-route-card${mediaClass}" href="${escapeAttribute(item.url)}" data-learn-route-card>
-${media ? indent(media, 2) : ''}
-  <div class="jc-card-meta">${metaChips.map((chip) => `<span>${escapeHtml(chip)}</span>`).join('')}</div>
-  <h3>${escapeHtml(item.title)}</h3>
-  <p>${escapeHtml(item.summary)}</p>
-  <span class="jc-read-more">ルートを見る</span>
-</a>`;
+  const fields = ['level', 'goal', 'duration'];
+  const search = [item.title, item.summary, ...fields.map(field => formatLearnGermanMeta(field, item[field]))].join(' ');
+  const attributes = `data-learn-route-card data-title="${escapeAttribute(item.title)}" data-summary="${escapeAttribute(item.summary)}" data-level="${escapeAttribute(toArray(item.level).join(' '))}" data-search="${escapeAttribute(search)}"`;
+  return renderLifeArticleCard(item, { attributes, media, title: item.title, summary: item.summary, save: 'data-learn-save', saveLabel: '記事を保存する' });
 }
 
 function renderLearnGermanResourceHubCard(item) {

@@ -363,6 +363,9 @@
     }
     .card-price.free{color:#0f6a3d}
     .card-title{font-size:17px;font-weight:900;line-height:1.32;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;word-break:normal;overflow-wrap:anywhere}
+    .community-card-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-width:0}
+    .community-card-title-row .card-title{min-width:0}
+    .community-reply-count{flex:none;padding:2px 6px;border-radius:6px;background:var(--color-chip-bg,var(--community-soft));color:var(--color-text-muted,var(--community-navy));font-size:12px;font-weight:800;white-space:nowrap}
     .card-meta{display:flex;flex-wrap:wrap;gap:8px;color:#465461;font-size:12px;font-weight:800}
     .card-excerpt{color:#536170;font-size:13px;line-height:1.55;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;word-break:normal;overflow-wrap:anywhere}
     .community-post-meta{min-width:0}

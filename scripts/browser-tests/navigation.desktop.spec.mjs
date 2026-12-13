@@ -21,7 +21,8 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await ribbon.getByRole('link', { name: primary[1], exact: true }).click();
     await expect(page).toHaveURL(new RegExp(base + 'events/$'));
     const grid = page.locator('#newsGrid');
-    await expect(grid).toHaveClass(/is-compact-view/);
+    await expect(grid).toHaveClass(/is-list-view/);
+    await expect(grid).not.toHaveClass(/is-compact-view/);
     const dates = await grid.locator('time').evaluateAll(nodes => nodes.map(node => node.dateTime));
     expect(dates).toEqual([...dates].sort().reverse());
     await page.evaluate(() => {
@@ -44,7 +45,8 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await expect(card.locator('time')).toBeHidden();
     await expect(card.locator('p')).toBeHidden();
     await page.goBack();
-    await expect(grid).toHaveClass(/is-compact-view/);
+    await expect(grid).toHaveClass(/is-grid-view/);
+    expect(new URL(page.url()).searchParams.get('news_category')).toBeNull();
     await page.goForward();
     await expect(grid).toHaveClass(/is-grid-view/);
     expect(new URL(page.url()).searchParams.get('news_category')).toBe('transport');
@@ -105,6 +107,7 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
           await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
           expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${lang} ${width}px ${theme} ${route}`).toBe(true);
           if (route === 'events/') {
+            await page.locator('[data-view-toggle="news"] [data-view-mode="compact"]').click();
             const buttons = page.locator('[data-view-toggle="news"] button');
             expect(await buttons.evaluateAll(items => items.every(
               button => button.scrollWidth <= button.clientWidth + 1
@@ -183,9 +186,45 @@ test('jobs place the region and views in the same sections as the community list
   await page.goto('/germany/ja/jobs/');
   await expect(page.locator('.directory-list-heading .directory-list-action')).toBeVisible();
   await expect(page.locator('.directory-results-toolbar #jobsViewToggle')).toBeVisible();
-  const region = page.locator('.listing-toolbar #jobsRegion');
+  const region = page.locator('.jc-directory-sidebar #jobsRegion');
   await expect(region.locator('option').nth(1)).toBeAttached();
   const value = await region.locator('option').nth(1).getAttribute('value');
   await region.selectOption(value);
   await expect(page.locator('#cards article').first().locator('.jobs-card-primary')).toContainText(value);
+});
+
+
+test('board and jobs align search and list controls at desktop width', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  const measurements = await Promise.all(['community/?post_type=買います','jobs/'].map(async route => {
+    const directory = await page.context().newPage();
+    try {
+      await directory.goto(`/germany/ja/${route}`);
+      await expect(directory.locator('.directory-view')).toBeVisible();
+      const rectangles = await directory.evaluate(() => {
+        const box = selector => document.querySelector(selector).getBoundingClientRect().toJSON();
+        return {
+          search: box('.directory-search-control input'), filters: box('.jc-directory-sidebar'),
+          heading: box('.directory-results-heading h2'), count: box('#resultText, #resultsSummary'),
+          quick: box('.directory-quick-chips button'), view: box('.directory-view'),
+          active: document.getElementById('activeFilters')?.getBoundingClientRect().toJSON(),
+          toolbar: box('.directory-results-toolbar')
+        };
+      });
+      expect(rectangles.count.right).toBeCloseTo(rectangles.toolbar.right, 0);
+      expect(rectangles.view.right).toBeCloseTo(rectangles.toolbar.right, 0);
+      expect(rectangles.count.y).toBeLessThan(rectangles.heading.bottom);
+      expect(Math.abs((rectangles.quick.y + rectangles.quick.height / 2) - (rectangles.view.y + rectangles.view.height / 2))).toBeLessThanOrEqual(1);
+      if (rectangles.active) {
+        expect(rectangles.active.left).toBeGreaterThan(rectangles.quick.right);
+        expect(rectangles.active.right).toBeLessThanOrEqual(rectangles.view.left);
+        expect(rectangles.active.y).toBeLessThan(rectangles.view.bottom);
+      }
+      return rectangles;
+    } finally { await directory.close(); }
+  }));
+  const [board, jobs] = measurements;
+  for (const key of ['search','filters','heading','quick','view']) {
+    expect(board[key].y, key).toBeCloseTo(jobs[key].y, 0);
+  }
 });

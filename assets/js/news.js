@@ -76,16 +76,7 @@ function initNewsSection() {
   const cards = Array.from(grid.querySelectorAll("[data-news-card]"));
   const totalCount = cards.length;
 
-  const toggle = hub.querySelector('[data-view-toggle="news"]');
-  const buttons = [...toggle.querySelectorAll('[data-view-mode]')];
-  const views = window.JConnectListViews;
-  const setView = mode => views.apply(grid, mode, buttons);
-  buttons.forEach(button => button.addEventListener('click', () => {
-    const url = new URL(location.href);
-    url.searchParams.set('view', button.dataset.viewMode);
-    history.replaceState(history.state, '', url);
-    setView(button.dataset.viewMode);
-  }));
+  setupViewToggle(hub.querySelector('[data-view-toggle="news"]'), grid);
 
   function activeFilters() {
     return {
@@ -144,7 +135,6 @@ function initNewsSection() {
       || cards.some(card => matchesToken(card.dataset.newsCategory, requested))) ? requested : "all";
     const requestedPeriod = params.get("period");
     period.value = [...period.options].some(option => option.value === requestedPeriod) ? requestedPeriod : "all";
-    setView(views.normalize(params.get("view"), category === "all" ? "compact" : "list"));
     updateNews();
   }
   function resetNewsFilters() {
@@ -338,8 +328,7 @@ function initNewsEventsToc() {
 
 function setupViewToggle(toggle, container) {
   if (!toggle || !container) return;
-  const active = toggle.querySelector('[aria-pressed="true"]');
-  window.JConnectListViews.bind(toggle, container, active?.dataset.viewMode);
+  window.JConnectListViews.bind(toggle, container);
 }
 
 function setCardVisibility(card, isVisible) {

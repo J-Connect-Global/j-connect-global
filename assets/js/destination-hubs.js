@@ -11,7 +11,7 @@
   const fields = ['region', 'theme', 'duration'];
   const container = document.getElementById('destination-results');
   const buttons = [...document.querySelectorAll('[data-jc-view-target="destination-results"] [data-view-mode]')];
-  let mode = 'list';
+
 
   function restore() {
     const params = new URLSearchParams(location.search);
@@ -32,8 +32,6 @@
     document.querySelector('[data-destination-count]').textContent = document.documentElement.lang === 'en'
       ? `${matches.length} ${matches.length === 1 ? 'result' : 'results'}`
       : matches.length + '件';
-    mode = window.JConnectListViews.normalize(params.get('view'), 'list');
-    window.JConnectListViews.apply(container, mode, buttons);
     if (location.hash === '#edition-credits') document.getElementById('edition-credits')?.setAttribute('open', '');
   }
 
@@ -45,8 +43,7 @@
       else url.searchParams.delete(field);
     }
     url.searchParams.delete('show');
-    if (mode === 'list') url.searchParams.delete('view');
-    else url.searchParams.set('view', mode);
+    url.searchParams.delete('view');
     history.replaceState(history.state, '', url);
     restore();
   }
@@ -54,8 +51,7 @@
   form.addEventListener('submit', event => { event.preventDefault(); apply(); });
   form.addEventListener('change', apply);
   buttons.forEach(button => button.addEventListener('click', () => {
-    mode = button.dataset.viewMode;
-    apply();
+    window.JConnectListViews.setPreference(button.dataset.viewMode);
   }));
   document.querySelector('[data-destination-reset]').addEventListener('click', () => {
     form.reset();
@@ -65,5 +61,6 @@
   window.addEventListener('pageshow', restore);
   window.addEventListener('hashchange', restore);
   window.addEventListener('popstate', restore);
+  window.JConnectListViews.watchPreference(mode => window.JConnectListViews.apply(container, mode, buttons));
   restore();
 })();

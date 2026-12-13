@@ -72,16 +72,17 @@ body .site-header .header-actions { display: flex; align-items: center; flex-wra
 body .site-header .header-navigation { background: #062b52; color: #fff; }
 body .site-header .header-secondary {
   --subnav-text: #17314b;
-  --subnav-line: #c4cfda;
+  --subnav-line: #9cacc1;
   --subnav-active: #d6e5f4;
   --subnav-indicator: #235579;
   color: var(--subnav-text);
+  border-top: 1px solid #193f63;
   background: #eaf0f7;
   border-bottom: 1px solid #d5dee8;
 }
 :root[data-theme="dark"] body .site-header .header-secondary {
   --subnav-text: #e2edf8;
-  --subnav-line: #485c73;
+  --subnav-line: #6a8098;
   --subnav-active: #284564;
   --subnav-indicator: #9acbf6;
   background: #1b2d42;
@@ -99,15 +100,15 @@ body .site-header :is(.header-nav, .header-subnav) a {
   transform: none;
 }
 body .site-header :is(.header-nav, .header-subnav) a:not(:last-child)::after {
-  content: ""; position: absolute; inset-inline-end: 0; inset-block: 34%; width: 1px;
-  background: rgb(255 255 255 / 27%);
+  content: ""; position: absolute; inset-inline-end: 0; inset-block: 22%; width: 1px;
+  background: rgb(255 255 255 / 38%);
 }
 body .site-header .header-nav a:hover { background: rgb(255 255 255 / 10%); }
 body .site-header .header-nav a[aria-current] {
   background: rgb(255 255 255 / 6%); box-shadow: inset 0 -3px 0 #8bc716;
 }
 body .site-header .header-nav-icon { font-size: 1.25em; line-height: 1; }
-body .site-header .header-subnav a { font-size: 14.5px; font-weight: 650; min-height: 46px; }
+body .site-header .header-subnav a { font-size: 16px; font-weight: 700; min-height: 46px; }
 body .site-header .header-subnav a:not(:last-child)::after { background: var(--subnav-line); }
 body .site-header .header-subnav a:is(:hover, [aria-current]) {
   color: var(--subnav-indicator); background: var(--subnav-active);
@@ -122,11 +123,7 @@ body .site-header :is(.header-nav, .header-subnav) a:focus-visible {
 body :is(.jc-skip-target, .flashcards-study, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
   scroll-margin-top: 156px;
 }
-body .site-header .header-search,
-body .site-header .header-category,
-body .site-header .header-category-trigger,
-body .site-header .theme-toggle,
-body .site-header .search-btn {
+body .site-header :is(.header-search,.header-category,.header-category-trigger,.theme-toggle,.search-btn) {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -142,9 +139,7 @@ body .site-header .search-btn {
 body .site-header .header-search { order: 1; }
 body .site-header .theme-toggle { order: 2; }
 body .site-header .header-actions .header-category { order: 3; padding: 0; width: auto; }
-body .site-header .header-category-trigger,
-body .site-header .theme-toggle,
-body .site-header .search-btn { width: 40px; height: 44px; cursor: pointer; }
+body .site-header :is(.header-category-trigger,.theme-toggle,.search-btn) { width: 40px; height: 44px; cursor: pointer; }
 body .site-header .header-category-trigger { list-style: none; }
 body .site-header .header-category-trigger::-webkit-details-marker { display: none; }
 body .site-header .header-category-trigger::after { content: none; }
@@ -219,9 +214,9 @@ body .site-header .theme-toggle-moon,
     flex-direction: column; min-height: 49px; padding-inline: 2px; gap: 3px;
     font-size: clamp(13px, 3.75vw, 15px);
   }
-  body .site-header .header-subnav a { min-height: 38px; padding-inline: 2px; font-size: clamp(10px, 3vw, 13px); }
+  body .site-header .header-subnav a { min-height: 38px; padding-inline: 2px; font-size: clamp(12px, 3.35vw, 14px); white-space: normal; text-align: center; min-width: 0; }
   body .site-header :is(.header-nav, .header-subnav):lang(en) a { padding-inline: 1px; font-family: Arial, sans-serif; }
-  body .site-header .header-subnav:lang(en) a { font-size: clamp(10px, 2.7vw, 12px); line-height: 1.2; white-space: normal; text-align: center; }
+  body .site-header .header-subnav:lang(en) a { font-size: clamp(11.5px, 3.05vw, 13px); line-height: 1.2; white-space: normal; text-align: center; }
   body :is(.jc-skip-target, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
     scroll-margin-top: 143px;
   }

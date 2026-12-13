@@ -1,19 +1,16 @@
 const phraseCards = Array.from(document.querySelectorAll("[data-learn-article-card]"));
 const phraseSearchInput = document.getElementById("articleSearch");
 const phraseFilterFields = ["situation", "goal", "level", "skill"];
-const sceneFilter = document.querySelector(".scene-filter");
+const sceneFilter = document.querySelector("[data-phrase-search]");
 const sceneControls = Array.from(sceneFilter?.querySelectorAll("select") || []);
 const sceneGrid = document.getElementById("scene-cards");
 const featuredSceneCards = Array.from(sceneGrid?.querySelectorAll(".scene-card") || []);
-const phraseFilterButtons = Array.from(document.querySelectorAll("[data-article-filter]"));
 const phraseFilterStatus = document.getElementById("articleFilterStatus");
 const phraseFilterReset = document.getElementById("articleFilterReset");
 const phraseEmpty = document.getElementById("articleEmpty");
 const phraseEmptyActions = Array.from(document.querySelectorAll("[data-empty-command]"));
 const selectedFilterChips = document.getElementById("selectedFilterChips");
-const learnFilterToggle = document.getElementById("learnFilterToggle");
-const learnFilterPanel = document.getElementById("learnFilterPanel");
-const learnFilterGroups = Array.from(document.querySelectorAll("[data-filter-group]"));
+const phraseFilterToggle = sceneFilter?.querySelector(".life-mobile-filters");
 const learnViewToggles = Array.from(document.querySelectorAll("[data-learn-view-toggle]"));
 
 const resourceCards = Array.from(document.querySelectorAll("[data-resource-article-card]"));
@@ -111,7 +108,7 @@ function getPhraseFilterState() {
   return { ...phraseFilterState };
 }
 
-function applyPhraseFilters({ updateUrl = true, scroll = false } = {}) {
+function applyPhraseFilters({ updateUrl = true } = {}) {
   if (!phraseCards.length) return;
   const state = getPhraseFilterState();
   let visibleCount = 0;
@@ -124,7 +121,6 @@ function applyPhraseFilters({ updateUrl = true, scroll = false } = {}) {
 
   updatePhraseFilterState(state, visibleCount);
   if (updateUrl) updatePhraseUrl(state);
-  if (scroll) document.getElementById("phrase-library")?.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function phraseMatches(card, state) {
@@ -152,14 +148,6 @@ function updatePhraseFilterState(state, visibleCount) {
   renderSelectedFilterChips(state);
   if (phraseEmpty) phraseEmpty.hidden = visibleCount !== 0;
   if (phraseFilterReset) phraseFilterReset.disabled = !hasActiveFilter;
-
-  for (const button of phraseFilterButtons) {
-    const field = button.dataset.articleFilter;
-    const value = button.dataset.filterValue || "all";
-    const active = field && sameFilterValue(state[field], value);
-    button.classList.toggle("is-active", active);
-    button.setAttribute("aria-pressed", active ? "true" : "false");
-  }
 }
 
 function updateSceneCards(hasActiveFilter) {
@@ -177,15 +165,15 @@ function updateSceneCards(hasActiveFilter) {
     return;
   }
   const sorted = [
-    ...featuredSceneCards.map(scene => visibleCards.find(card => card.href === scene.href)).filter(Boolean),
+    ...featuredSceneCards.map(scene => visibleCards.find(card => card.querySelector("a").href === scene.href)).filter(Boolean),
     ...visibleCards
   ];
   const result = [...new Set(sorted)].map(card => {
-    const featured = featuredSceneCards.find(scene => scene.href === card.href);
+    const featured = featuredSceneCards.find(scene => scene.href === card.querySelector("a").href);
     if (featured) return featured;
     const link = document.createElement("a");
     link.className = "scene-card";
-    link.href = card.href;
+    link.href = card.querySelector("a").href;
     const image = card.querySelector("img");
     const media = document.createElement("div");
     media.className = "scene-photo";
@@ -214,13 +202,6 @@ function updatePhraseUrl(state) {
   }
   if (state.query) url.searchParams.set("article_q", state.query);
   window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
-}
-
-function setPhraseFilter(field, value) {
-  if (!phraseFilterFields.includes(field)) return;
-  const normalizedValue = normalizeFilterValue(field, value, phraseFilterLabels);
-  phraseFilterState[field] = sameFilterValue(phraseFilterState[field], normalizedValue) ? "all" : normalizedValue;
-  applyPhraseFilters({ scroll: true });
 }
 
 function removePhraseFilter(field) {
@@ -259,9 +240,7 @@ function renderSelectedFilterChips(state) {
     chips.push(`<button class="learn-selected-chip" type="button" data-chip-remove="${escapeAttribute(field)}">${escapeHtml(label)} <span aria-hidden="true">×</span></button>`);
   }
 
-  selectedFilterChips.innerHTML = chips.length
-    ? chips.join("")
-    : "\u003cspan class=\"learn-no-filters\">No filters selected\u003c/span>";
+  selectedFilterChips.innerHTML = chips.join("");
 }
 
 function getResourceFilterState() {
@@ -395,23 +374,6 @@ function getFilterLabel(field, value, labels) {
   return label || value;
 }
 
-function setFilterPanelExpanded(expanded) {
-  if (!learnFilterPanel || !learnFilterToggle) return;
-  learnFilterPanel.classList.toggle("is-collapsed", !expanded);
-  learnFilterToggle.setAttribute("aria-expanded", expanded ? "true" : "false");
-  learnFilterToggle.textContent = expanded ? "Close filters" : "Change filters";
-}
-
-function setFilterGroupsOpen(open) {
-  for (const group of learnFilterGroups) {
-    if (open) {
-      group.setAttribute("open", "");
-    } else {
-      group.removeAttribute("open");
-    }
-  }
-}
-
 function setResourceFilterPanelExpanded(expanded) {
   if (!resourceFilterPanel || !resourceFilterToggle) return;
   resourceFilterPanel.classList.toggle("is-collapsed", !expanded);
@@ -434,8 +396,6 @@ function initializeResponsiveFilters() {
   const mobileQuery = window.matchMedia("(max-width: 759px)");
   const sync = () => {
     const isMobile = mobileQuery.matches;
-    setFilterPanelExpanded(!isMobile);
-    setFilterGroupsOpen(!isMobile);
     setResourceFilterPanelExpanded(!isMobile);
     setResourceFilterGroupsOpen(!isMobile);
   };
@@ -447,8 +407,10 @@ function initializeViewToggles() {
   for (const toggle of learnViewToggles) {
     const container = document.getElementById(toggle.dataset.viewTarget);
     if (!container) continue;
-    const active = toggle.querySelector('[aria-pressed="true"]');
-    window.JConnectListViews.bind(toggle, container, active?.dataset.viewMode);
+    const phraseList = container.closest("[data-learn-phrase-list]");
+    window.JConnectListViews.bind(toggle, container, mode => {
+      if (phraseList) phraseList.dataset.view = mode;
+    });
   }
 }
 
@@ -528,13 +490,6 @@ function escapeAttribute(value) {
   return escapeHtml(value);
 }
 
-phraseFilterButtons.forEach(button => {
-  button.setAttribute("aria-pressed", "false");
-  button.addEventListener("click", () => {
-    setPhraseFilter(button.dataset.articleFilter, button.dataset.filterValue || "all");
-  });
-});
-
 for (const control of sceneControls) {
   control.addEventListener("change", () => {
     phraseFilterState[control.name] = control.value;
@@ -544,7 +499,6 @@ for (const control of sceneControls) {
 sceneFilter?.addEventListener("submit", event => {
   event.preventDefault();
   applyPhraseFilters();
-  window.location.hash = "phrase-library";
 });
 phraseSearchInput?.addEventListener("input", () => applyPhraseFilters());
 phraseSearchInput?.addEventListener("change", () => applyPhraseFilters());
@@ -556,10 +510,55 @@ selectedFilterChips?.addEventListener("click", event => {
   removePhraseFilter(button.dataset.chipRemove);
 });
 
-learnFilterToggle?.addEventListener("click", () => {
-  const expanded = learnFilterToggle.getAttribute("aria-expanded") === "true";
-  setFilterPanelExpanded(!expanded);
+phraseFilterToggle?.addEventListener("click", () => {
+  const expanded = phraseFilterToggle.getAttribute("aria-expanded") === "true";
+  phraseFilterToggle.setAttribute("aria-expanded", String(!expanded));
 });
+
+const courseForm = document.querySelector("[data-course-search]");
+const courseCards = Array.from(document.querySelectorAll("#learningRouteGrid [data-learn-route-card]"));
+function filterCourses() {
+  const { q, level } = courseForm.elements;
+  const query = q.value.trim().normalize("NFKC").toLowerCase();
+  for (const card of courseCards) {
+    const text = card.dataset.search.normalize("NFKC").toLowerCase();
+    const visible = (!query || text.includes(query)) && matchesFilterValue(card.dataset.level, level.value);
+    setCardVisible(card, visible);
+  }
+  const status = document.getElementById("courseStatus");
+  status.hidden = courseCards.some(card => !card.hidden);
+  status.textContent = "No courses match your filters.";
+}
+courseForm?.addEventListener("submit", event => { event.preventDefault(); filterCourses(); });
+courseForm?.addEventListener("input", filterCourses);
+courseForm?.addEventListener("change", filterCourses);
+
+const bookmarkCards = [...phraseCards, ...courseCards];
+function refreshPhraseBookmarks() {
+  const saved = new Set(window.JConnectBookmarks?.savedPaths() || []);
+  for (const card of bookmarkCards) {
+    const path = learningBookmarkPath(card);
+    const button = card.querySelector("[data-learn-save]");
+    const kept = saved.has(path);
+    button.textContent = kept ? "★" : "☆";
+    button.setAttribute("aria-pressed", String(kept));
+    button.setAttribute("aria-label", kept ? "Remove from saved articles" : "Save this article");
+  }
+}
+function learningBookmarkPath(card) {
+  return new URL(card.querySelector("a").href).pathname.replace(/^\/germany\/en\//, "/germany/en/");
+}
+document.querySelector(".learn-german-hub")?.addEventListener("click", event => {
+  const button = event.target.closest("[data-learn-save]");
+  const bookmarks = window.JConnectBookmarks;
+  if (!button || !bookmarks) return;
+  const path = learningBookmarkPath(button.closest("[data-learn-article-card], [data-learn-route-card]"));
+  bookmarks.setSaved(path, !bookmarks.savedPaths().includes(path));
+  refreshPhraseBookmarks();
+});
+window.addEventListener("jcr-personal-changed", refreshPhraseBookmarks);
+window.addEventListener("pageshow", refreshPhraseBookmarks);
+refreshPhraseBookmarks();
 
 resourceFilterToggle?.addEventListener("click", () => {
   const expanded = resourceFilterToggle.getAttribute("aria-expanded") === "true";

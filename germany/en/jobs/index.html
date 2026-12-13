@@ -548,6 +548,7 @@
 </script>
 
 <link rel="stylesheet" href="/assets/css/category-hub-layout.css">
+<link rel="stylesheet" href="/assets/css/section-heading.css">
 
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"Jobs in Germany","description":"Explore jobs, career changes and part-time work in Germany for Japanese speakers. Compare working arrangements, language requirements and visa support.","inLanguage":"en","url":"https://j-connect-global.com/germany/en/jobs/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://j-connect-global.com/germany/en/"},{"@type":"ListItem","position":2,"name":"Jobs in Germany","item":"https://j-connect-global.com/germany/en/jobs/"}]}</script>
@@ -638,37 +639,38 @@
   </header>
   <!-- LAYOUT:ja-header:end -->
 
-  <section class="hero jc-directory-hero directory-list-heading">
+  <section class="hero jc-directory-hero directory-list-heading jc-pillar-directory">
       <div class="hero-box jc-directory-hero-box jobs-hero-box">
       <div class="jobs-hero-main directory-list-title">
         <div class="jc-directory-breadcrumb"><a href="/germany/en/jobs/">Work &amp; jobs</a><span>Job listings</span></div>
-        <h1>Jobs in Germany</h1>
-        <a class="btn btn-primary directory-list-action" href="/germany/en/jobs/posting/">Post a vacancy for free</a>
+        <h1 class="jc-pillar-title">Jobs in Germany</h1>
+        <a class="btn btn-primary directory-list-action" href="/germany/en/jobs/posting/">Post a job</a>
       </div>
     </div>
   </section>
 
   <section class="jobs-anchor jobs-listings-shell" id="job-listings" aria-labelledby="jobListingsTitle">
   <span class="jc-skip-target" id="main-content" tabindex="-1"></span>
-  <div class="listing-toolbar jobs-list-toolbar">
+  <div class="listing-toolbar jobs-list-toolbar directory-search-toolbar">
       <div class="listing-query" role="search">
-        <label class="label" for="keywordInput">Keyword</label>
-        <input id="keywordInput" class="input" type="text" placeholder="Company, role, description or region">
-      </div>
-
-      <div class="listing-region">
-        <div class="area-filter-row">
-          <label class="filter-label" for="jobsRegion">Location</label>
-          <select class="input jobs-filter-select" id="jobsRegion"><option value="">All</option></select>
+        <div class="search-control directory-search-control">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="keywordInput" type="search" autocomplete="off" placeholder="Company, role, description or region" aria-label="Search jobs">
+          <button class="search-clear" id="clearJobSearch" type="button" aria-label="Clear search">×</button>
         </div>
       </div>
   </div>
 
   <main class="layout jc-directory-layout list-mode directory-listing-layout" id="mainLayout">
     <aside class="panel filters jc-control-panel jc-directory-sidebar" id="jobsFilters">
-      <div class="panel-title-row">
+      <div class="panel-title-row directory-filter-heading">
         <h2 class="panel-title">Filters</h2>
         <button class="reset-btn" id="resetBtn" type="button">Reset</button>
+      </div>
+
+      <div class="field directory-location-field">
+        <label class="label" for="jobsRegion">Location</label>
+        <select class="jobs-filter-select" id="jobsRegion"><option value="">All</option></select>
       </div>
 
       <div class="field" id="salaryFilterField" hidden="">
@@ -719,27 +721,29 @@
         <div class="label">Subcategory</div>
         <div class="filter-chip-group jc-chip-group" id="detailCategoryChipGroup" role="group" aria-label="Filter by subcategory"></div>
       </div>
+      <p class="jobs-data-updated" id="jobsDataUpdated"><!-- PUBLIC-SNAPSHOT:jobs-updated:start -->
+Data last updated: 16 November 2026
+<!-- PUBLIC-SNAPSHOT:jobs-updated:end --></p>
     </aside>
 
     <section class="content jc-directory-results">
       <div class="toolbar jc-results-toolbar directory-results-toolbar">
-        <div>
+        <div class="directory-results-heading">
           <h2 class="results-title" id="jobListingsTitle">Job listings</h2>
           <div class="results-sub" id="resultsSummary" aria-live="polite"><!-- PUBLIC-SNAPSHOT:jobs-summary:start -->
 Showing 4 current listings.
 <!-- PUBLIC-SNAPSHOT:jobs-summary:end --></div>
-          <p class="jobs-data-updated" id="jobsDataUpdated"><!-- PUBLIC-SNAPSHOT:jobs-updated:start -->
-Data last updated: 16 November 2026
-<!-- PUBLIC-SNAPSHOT:jobs-updated:end --></p>
           <noscript><p class="jobs-data-updated">All published vacancies are shown. Enable JavaScript to search, filter and save jobs.</p></noscript>
-          <div class="jobs-results-controls" id="jobsResultsControls" aria-label="Job listing display options">
-            <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">Saved</button>
-            <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">Newest first</button>
-            <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">Oldest first</button>
-          </div>
         </div>
-        <div class="content-tools jobs-view-tools" id="jobsViewToggle">
-          <div class="view-toggle view-segment" role="group" aria-label="Change view">
+        <div class="directory-results-controls">
+          <div class="directory-quick-filters" id="jobsResultsControls">
+            <div class="jobs-results-controls directory-quick-chips" role="group" aria-label="Job listing display options">
+              <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">Saved</button>
+              <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">Newest first</button>
+              <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">Oldest first</button>
+            </div>
+          </div>
+          <div class="view-toggle view-segment directory-view" id="jobsViewToggle" role="group" aria-label="Change view">
             <button id="listViewBtn" class="view-btn active" type="button" aria-pressed="true">Detailed list</button>
             <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">Grid</button>
             <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">Compact list</button>
@@ -749,7 +753,7 @@ Data last updated: 16 November 2026
 
       <div id="cards" class="cards jc-result-grid" aria-live="polite">
         <!-- PUBLIC-SNAPSHOT:jobs-list:start -->
-        <article class="card job-card jobs-card jc-result-card active" data-id="a" data-public-snapshot-item="jobs">
+        <article class="card job-card jobs-card jc-result-card" data-id="a" data-public-snapshot-item="jobs">
           <button class="save-button" type="button" data-save-id="a" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
@@ -934,7 +938,7 @@ Data last updated: 16 November 2026
     let jobs = [];
     let filtered = [];
     let selectedId = null;
-    let currentView = 'list';
+    let currentView = window.JConnectListViews.getPreference();
     let modalReturnFocus = null;
     let modalReturnJobId = '';
     let showSavedOnly = false;
@@ -1453,7 +1457,6 @@ Data last updated: 16 November 2026
           return;
         }
 
-        selectedId = jobs[0]?.id || null;
 
         setSalaryFilterAvailability();
         initFilters();
@@ -1531,7 +1534,7 @@ Data last updated: 16 November 2026
       sortFilteredJobs();
 
       if (!filtered.some(j => String(j.id) === String(selectedId))) {
-        selectedId = filtered[0]?.id || null;
+        selectedId = null;
       }
 
       renderSummary();
@@ -1611,7 +1614,7 @@ Data last updated: 16 November 2026
           .filter(hasDisplayValue);
         const tags = splitList(job.tags || job.skills).slice(0, 3);
         return `
-          <article class="card job-card jobs-card jc-result-card ${String(job.id) === String(selectedId) ? 'active' : ''}" data-id="${escapeHtml(job.id)}">
+          <article class="card job-card jobs-card jc-result-card" data-id="${escapeHtml(job.id)}">
             <button class="save-button ${saved ? 'saved' : ''}" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="${saved ? "Remove from saved jobs" : "Save job"}">${saved ? '★' : '☆'}</button>
             <div class="job-card-body">
               <div class="job-main">
@@ -1944,6 +1947,11 @@ Data last updated: 16 November 2026
 
     function attachEvents(){
       els.keywordInput.addEventListener('input', filterJobs);
+      document.getElementById('clearJobSearch').addEventListener('click', () => {
+        els.keywordInput.value = '';
+        els.keywordInput.focus();
+        filterJobs();
+      });
       els.salaryRange.addEventListener('input', () => {
         renderSalaryRangeLabel();
         filterJobs();
@@ -1972,9 +1980,9 @@ Data last updated: 16 November 2026
 
       els.resetBtn.addEventListener('click', resetFilters);
 
-      els.listViewBtn.addEventListener('click', () => setViewMode('list'));
-      els.gridViewBtn.addEventListener('click', () => setViewMode('grid'));
-      document.getElementById('compactViewBtn').addEventListener('click', () => setViewMode('compact'));
+      els.listViewBtn.addEventListener('click', () => window.JConnectListViews.setPreference('list'));
+      els.gridViewBtn.addEventListener('click', () => window.JConnectListViews.setPreference('grid'));
+      document.getElementById('compactViewBtn').addEventListener('click', () => window.JConnectListViews.setPreference('compact'));
       els.listingModalClose.addEventListener('click', closeListingModal);
       els.listingModal.addEventListener('click', event => {
         if (event.target.matches('[data-modal-close]')) closeListingModal();
@@ -1983,7 +1991,7 @@ Data last updated: 16 November 2026
     }
 
     attachEvents();
-    setViewMode(currentView);
+    window.JConnectListViews.watchPreference(setViewMode);
     renderSalaryRangeLabel();
     loadJobs();
   </script>

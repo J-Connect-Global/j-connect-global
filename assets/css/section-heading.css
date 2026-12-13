@@ -1,0 +1,25 @@
+/* The six section pages use the same title treatment at every width. */
+body .jc-pillar-title:is(h1,h2) {
+  position:relative;
+  margin:0;
+  padding:0 0 0 16px;
+  border:0;
+  border-inline-start:5px solid #68ad22;
+  color:#111b38;
+  font-family:system-ui,-apple-system,'Segoe UI','Noto Sans JP',sans-serif;
+  font-size:clamp(1.7rem,2.7vw,2.55rem);
+  font-weight:800;
+  line-height:1.26;
+  letter-spacing:-.03em;
+  overflow-wrap:anywhere;
+}
+:root[data-theme="dark"] body .jc-pillar-title:is(h1,h2) { color:var(--color-text-strong,#edf2fa); }
+body .jc-pillar-title::before { content:none; }
+body :is(.life-intro.jc-pillar-heading,.edition-intro.jc-pillar-heading > div:first-child) { padding:0; border:0; }
+body .home-intro.jc-pillar-heading { width:min(calc(100vw - 64px),1280px); max-width:100%; margin-inline:auto; padding-inline:0; }
+body .home-intro.jc-pillar-heading .home-intro-copy p { margin-inline-start:21px; }
+@media (max-width:759px) {
+  body .jc-pillar-title:is(h1,h2) { font-size:clamp(1.45rem,6.2vw,2rem); padding-inline-start:9px; }
+  body .home-intro.jc-pillar-heading { width:calc(100vw - 28px); }
+  body .home-intro.jc-pillar-heading .home-intro-copy p { margin-inline-start:14px; }
+}

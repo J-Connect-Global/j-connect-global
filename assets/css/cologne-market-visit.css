@@ -548,8 +548,20 @@
   }
 
   .article-body .cologne-venue-table td:nth-child(n+3) {
+    display: grid;
+    grid-template-rows: 1.15rem 2rem;
+    place-items: center;
     padding: .35rem .1rem;
     border-bottom: 0;
+  }
+
+  .article-body .cologne-venue-table:lang(en) td:nth-child(n+3) {
+    grid-template-rows: 1.9rem 2rem;
+  }
+
+  .article-body .cologne-venue-table:lang(en) td:nth-child(n+3)::before {
+    font-size: .65rem;
+    line-height: 1.2;
   }
 
   .article-body .cologne-venue-table td:nth-child(n+3)::before {

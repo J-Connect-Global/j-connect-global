@@ -70,9 +70,11 @@ function initializeSectionNavigation(links) {
   function updateSectionNavigation() {
     const current = new URL(location.href);
     const selected = current.searchParams.get(parameter);
+    const nestedCommunityType = parameter === 'post_type' && ['レッスン', 'アルバイト'].includes(selected);
     const active = parameter
       ? onPage.find(link => values.get(link) && values.get(link) === selected)
         || onPage.find(link => values.get(link)?.split(',').includes(selected))
+        || (nestedCommunityType && onPage.find(link => values.get(link) === '探しています'))
         || (!selected && onPage.find(link => !values.get(link)))
       : onPage.find(link => {
           const filter = new URL(link.href).searchParams;
@@ -96,6 +98,7 @@ function initializeSectionNavigation(links) {
         if (value) url.searchParams.set(parameter, value);
         else url.searchParams.delete(parameter);
         url.hash = '';
+        if (parameter === 'post_type') url.searchParams.delete('community_type');
         if (parameter === 'news_category') {
           url.searchParams.delete('section');
           url.searchParams.delete('view');

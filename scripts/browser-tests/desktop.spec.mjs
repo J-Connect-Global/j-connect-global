@@ -125,32 +125,16 @@ test("Article TOC uses observer state and tables expose scroll instructions", as
 test("Learn German phrases use readable type and unclipped compact controls", async ({ page }) => {
   await openRoute(page, "/germany/ja/learn-german/");
 
-  const phraseFilterColumns = await page.locator("#learnFilterPanel .learn-filter-options").first().evaluate((element) => (
-    getComputedStyle(element).gridTemplateColumns.split(" ").filter(Boolean).length
-  ));
-  expect(phraseFilterColumns).toBe(2);
-
-  const firstTwoFilters = page.locator("#learnFilterPanel .learn-filter-option").first().locator("xpath=..//button[position() <= 2]");
-  const filterBoxes = await firstTwoFilters.evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().toJSON()));
-  expect(filterBoxes).toHaveLength(2);
-  expect(Math.abs(filterBoxes[0].top - filterBoxes[1].top)).toBeLessThanOrEqual(1);
-  expect(filterBoxes[1].left).toBeGreaterThan(filterBoxes[0].left);
-
-  const phraseListViewButton = page.locator('[data-view-target="learningArticleGrid"] [data-view-mode="list"]');
-  await phraseListViewButton.scrollIntoViewIfNeeded();
-  await phraseListViewButton.click();
-  await expect(phraseListViewButton).toHaveAttribute("aria-pressed", "true");
-  await expect(page.locator("#learningArticleGrid")).toHaveClass(/is-list-view/);
-  const metaMetrics = await page.locator("#learningArticleGrid .jc-card-meta").evaluateAll((elements) => elements.slice(0, 5).map((element) => ({
-    clientHeight: element.clientHeight,
-    scrollHeight: element.scrollHeight,
-    overflow: getComputedStyle(element).overflow
-  })));
-  expect(metaMetrics.length).toBeGreaterThan(0);
-  for (const metrics of metaMetrics) {
-    expect(metrics.overflow).toBe("visible");
-    expect(metrics.scrollHeight).toBeLessThanOrEqual(metrics.clientHeight + 1);
-  }
+  const toolbar = page.locator('[data-phrase-search]');
+  await expect(toolbar.locator('.life-fields select')).toHaveCount(3);
+  await expect(toolbar.locator('[data-view-mode="list"]')).toHaveAttribute('aria-pressed', 'true');
+  const firstCard = page.locator('#learningArticleGrid [data-learn-article-card]:visible').first();
+  await expect(firstCard.locator('.life-card-copy h3')).toBeVisible();
+  expect(await firstCard.evaluate(card => {
+    const title = card.querySelector('h3').getBoundingClientRect();
+    const photo = card.querySelector('.life-media').getBoundingClientRect();
+    return title.right <= photo.left;
+  })).toBe(true);
 
   await openRoute(page, "/germany/ja/learn-german/pharmacy-prescription-phrases/");
   const typeMetrics = await page.locator(".article-body code").first().evaluate((element) => {

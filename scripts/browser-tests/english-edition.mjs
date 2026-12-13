@@ -188,9 +188,9 @@ test('English Community preserves original post text, filters and saves by uncha
     await expect(filterToggle).toContainText('Show filters');
     await filterToggle.click();
   }
-  await page.locator('#postTypeRail [data-post-type="質問"]').click();
-  await expect(page.locator('#postTypeRail [data-post-type="質問"]')).toHaveText('Questions');
-  await expect(page.locator('#activeFilters')).toContainText('Post category: Questions');
+  await page.locator('.header-subnav').getByRole('link',{ name:'Questions', exact:true }).click();
+  await expect(page.locator('.header-subnav a[aria-current]')).toHaveText('Questions');
+  await expect(page.locator('#activeFilters')).toContainText('Category: Questions');
   await page.locator('#countryFilter').selectOption({label:'Germany'});
   await expect(page.locator('#countryFilter')).toHaveValue('ドイツ');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -840,7 +840,8 @@ test('English family and healthcare routes preserve medical boundaries, attribut
 test('English news cards use the visible English heading as their keyboard link name', async ({ page }) => {
   await page.goto('/germany/en/events/?section=news#news');
   await page.getByRole('button', { name: 'Decline' }).click();
-  await expect(page.locator('#newsGrid')).toHaveClass(/is-compact-view/);
+  await expect(page.locator('#newsGrid')).toHaveClass(/is-list-view/);
+  await expect(page.locator('#newsGrid')).not.toHaveClass(/is-compact-view/);
   const firstCard = page.locator('#newsGrid [data-news-card]').first();
   const title = await firstCard.getByRole('heading', { level: 3 }).innerText();
   const destination = await firstCard.locator('a[href]').getAttribute('href');

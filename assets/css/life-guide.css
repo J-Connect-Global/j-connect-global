@@ -44,8 +44,8 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 .life-status:empty { display:none; }
 .life-layout { margin-top:17px; }
 .life-results, .life-sidebar { min-width:0; }
-.life-guide [data-living-results] { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
-.life-guide [data-living-card] { position:relative; min-width:0; background:var(--life-paper); border:1px solid var(--life-line); border-radius:9px; box-shadow:0 2px 6px #15244a0b; overflow:hidden; }
+.life-guide :is([data-living-results],#learningArticleGrid,#learningRouteGrid) { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.life-guide :is([data-living-card],[data-learn-article-card],[data-learn-route-card]) { position:relative; min-width:0; background:var(--life-paper); border:1px solid var(--life-line); border-radius:9px; box-shadow:0 2px 6px #15244a0b; overflow:hidden; }
 .life-card-link { display:block; height:100%; color:var(--life-ink); text-decoration:none; }
 .life-card-link:hover h3, .life-inline, .life-crumb a:hover { color:var(--life-blue); text-decoration:underline; }
 .life-card-link:focus-visible { outline:3px solid #076de9; outline-offset:-3px; }
@@ -67,15 +67,15 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 .life-sidebar button::after { content:'›'; }
 .life-sidebar button[aria-pressed="true"] { font-weight:750; color:var(--life-blue); }
 .life-guide [data-view="list"] .life-layout { display:grid; grid-template-columns:minmax(160px, .75fr) minmax(0,3fr); gap:22px; align-items:start; }
-.life-guide [data-view="list"] [data-living-results] { grid-template-columns:1fr; gap:0; border:1px solid var(--life-line); border-radius:9px; padding:0 11px; }
-.life-guide [data-view="list"] [data-living-card] { border:0; border-bottom:1px solid var(--life-line); box-shadow:none; border-radius:0; }
-.life-guide [data-view="list"] [data-living-card]:last-child { border-bottom:0; }
-.life-guide [data-view="list"] .life-card-link { display:grid; grid-template-columns:minmax(115px,23%) minmax(0,1fr); align-items:center; padding:7px 0; gap:11px; }
-.life-guide [data-view="list"] .life-media { aspect-ratio:16/9; border-radius:6px; background:var(--life-soft); }
+.life-guide [data-view="list"] :is([data-living-results],#learningArticleGrid,#learningRouteGrid) { grid-template-columns:1fr; gap:0; border:1px solid var(--life-line); border-radius:9px; padding:0 11px; }
+.life-guide [data-view="list"] :is([data-living-card],[data-learn-article-card],[data-learn-route-card]) { border:0; border-bottom:1px solid var(--life-line); box-shadow:none; border-radius:0; }
+.life-guide [data-view="list"] :is([data-living-card],[data-learn-article-card],[data-learn-route-card]):last-child { border-bottom:0; }
+.life-guide [data-view="list"] .life-card-link { display:grid; grid-template-columns:minmax(0,1fr) minmax(115px,23%); align-items:center; padding:7px 0; gap:11px; }
+.life-guide [data-view="list"] .life-media { grid-column:2; grid-row:1; aspect-ratio:16/9; border-radius:6px; background:var(--life-soft); }
 .life-guide [data-view="list"] .life-media img { object-fit:contain; }
-.life-guide [data-view="list"] .life-card-copy { padding:0 32px 0 0; }
+.life-guide [data-view="list"] .life-card-copy { grid-column:1; grid-row:1; padding:0 0 0 2px; }
 .life-guide [data-view="list"] .life-card-copy::after { display:none; }
-.life-guide [data-view="list"] .life-save { top:50%; right:0; transform:translateY(-50%); width:26px; height:30px; background:var(--life-soft); color:var(--life-ink); border:0; border-radius:6px; }
+.life-guide [data-view="list"] .life-save { top:10px; right:3px; width:26px; height:30px; background:var(--life-paper); color:var(--life-ink); border:0; border-radius:6px; }
 @media (min-width:760px) and (max-width:1080px) {
   .life-toolbar { flex-wrap:wrap; }
   .life-query { flex-basis:100%; }
@@ -104,7 +104,7 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
   .life-fields select { padding:4px; font-size:.78rem; }
   .life-mobile-filters[aria-expanded="false"] + .life-fields { display:none; }
   .life-layout { margin-top:7px; }
-  .life-guide [data-living-results] { grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px 8px; }
+  .life-guide :is([data-living-results],#learningArticleGrid,#learningRouteGrid) { grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px 8px; }
   .life-guide .life-media { aspect-ratio:1.54; }
   .life-card-copy { padding:6px 15px 9px 8px; }
   .life-card-copy::after { font-size:1.04rem; right:4px; }
@@ -114,9 +114,9 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
   .life-guide [data-view="grid"] article:has(a[href$="/germany-bread-guide/"]) .life-media { aspect-ratio:3.4; }
   .life-guide .life-sidebar { display:none; }
   .life-guide [data-view="list"] .life-layout { display:block; }
-  .life-guide [data-view="list"] [data-living-results] { border:none; padding:0; }
-  .life-guide [data-view="list"] .life-card-link { grid-template-columns:33% minmax(0,1fr); padding:8px 0; gap:11px; }
-  .life-guide [data-view="list"] .life-card-copy { padding:0 23px 0 0; }
+  .life-guide [data-view="list"] :is([data-living-results],#learningArticleGrid,#learningRouteGrid) { border:none; padding:0; }
+  .life-guide [data-view="list"] .life-card-link { grid-template-columns:minmax(0,1fr) 33%; padding:8px 0; gap:11px; }
+  .life-guide [data-view="list"] .life-card-copy { padding:0; }
   .life-guide [data-view="list"] .life-save { width:23px; }
   .life-save { width:25px; height:25px; font-size:1rem; }
 }
@@ -126,8 +126,8 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 
 .life-guide [data-view="compact"] .life-layout { display:block; }
 .life-guide [data-view="compact"] .life-sidebar { display:none; }
-.life-guide [data-view="compact"] [data-living-results] { grid-template-columns:1fr; gap:0; }
-.life-guide [data-view="compact"] [data-living-card] { border-radius:0; border:0; border-bottom:1px solid var(--life-line); box-shadow:none; }
+.life-guide [data-view="compact"] :is([data-living-results],#learningArticleGrid,#learningRouteGrid) { grid-template-columns:1fr; gap:0; }
+.life-guide [data-view="compact"] :is([data-living-card],[data-learn-article-card],[data-learn-route-card]) { border-radius:0; border:0; border-bottom:1px solid var(--life-line); box-shadow:none; }
 .life-guide [data-view="compact"] .life-media,.life-guide [data-view="compact"] .life-card-copy p,.life-guide [data-view="compact"] .life-card-copy::after { display:none; }
 .life-guide [data-view="compact"] .life-card-copy { padding:10px 36px 10px 10px; }
 .life-guide [data-view="compact"] .life-card-copy h3 { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:.96rem; }
@@ -251,4 +251,22 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 @media (prefers-reduced-motion:reduce) {
   .life-guide .living-route-card,
   .life-guide .living-route-media img { transition:none; }
+}
+
+/* The German article section uses the same toolbar and card layouts. */
+.learn-article-list.life-guide { width:100%; margin:0; padding:0; }
+.learn-article-list :is(#phrase-library,#learning-routes) { scroll-margin-block-start:155px; }
+.learn-article-list [data-view="list"] .life-layout { display:block; }
+.learn-article-list #articleFilterStatus { margin:7px 0 0; padding:0; border:0; background:none; color:var(--life-muted); }
+.learn-article-list .learn-selected-chip-row:empty { display:none; }
+@media (max-width:759px) {
+  .learn-article-list .life-tools { grid-template-columns:auto minmax(0,1fr); }
+  .learn-article-list .life-extra > div { left:auto; right:0; }
+  .learn-article-list .life-extra { justify-self:end; }
+}
+
+.learn-article-list [data-course-search] .life-tools { justify-content:flex-end; }
+.learn-article-list [data-course-search] .life-course-level { min-width:min(100%,9rem); }
+@media (max-width:759px) {
+  .learn-article-list [data-course-search] .life-course-level { grid-column:1 / -1; }
 }

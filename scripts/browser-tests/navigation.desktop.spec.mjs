@@ -21,7 +21,8 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await ribbon.getByRole('link', { name: primary[1], exact: true }).click();
     await expect(page).toHaveURL(new RegExp(base + 'events/$'));
     const grid = page.locator('#newsGrid');
-    await expect(grid).toHaveClass(/is-compact-view/);
+    await expect(grid).toHaveClass(/is-list-view/);
+    await expect(grid).not.toHaveClass(/is-compact-view/);
     const dates = await grid.locator('time').evaluateAll(nodes => nodes.map(node => node.dateTime));
     expect(dates).toEqual([...dates].sort().reverse());
     await page.evaluate(() => {
@@ -44,7 +45,8 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await expect(card.locator('time')).toBeHidden();
     await expect(card.locator('p')).toBeHidden();
     await page.goBack();
-    await expect(grid).toHaveClass(/is-compact-view/);
+    await expect(grid).toHaveClass(/is-grid-view/);
+    expect(new URL(page.url()).searchParams.get('news_category')).toBeNull();
     await page.goForward();
     await expect(grid).toHaveClass(/is-grid-view/);
     expect(new URL(page.url()).searchParams.get('news_category')).toBe('transport');
@@ -105,6 +107,7 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
           await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
           expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${lang} ${width}px ${theme} ${route}`).toBe(true);
           if (route === 'events/') {
+            await page.locator('[data-view-toggle="news"] [data-view-mode="compact"]').click();
             const buttons = page.locator('[data-view-toggle="news"] button');
             expect(await buttons.evaluateAll(items => items.every(
               button => button.scrollWidth <= button.clientWidth + 1
@@ -183,7 +186,7 @@ test('jobs place the region and views in the same sections as the community list
   await page.goto('/germany/ja/jobs/');
   await expect(page.locator('.directory-list-heading .directory-list-action')).toBeVisible();
   await expect(page.locator('.directory-results-toolbar #jobsViewToggle')).toBeVisible();
-  const region = page.locator('.listing-toolbar #jobsRegion');
+  const region = page.locator('.jc-directory-sidebar #jobsRegion');
   await expect(region.locator('option').nth(1)).toBeAttached();
   const value = await region.locator('option').nth(1).getAttribute('value');
   await region.selectOption(value);

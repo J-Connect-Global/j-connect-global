@@ -550,6 +550,7 @@
 </script>
 
 <link rel="stylesheet" href="/assets/css/category-hub-layout.css">
+<link rel="stylesheet" href="/assets/css/section-heading.css">
 
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"ドイツの仕事・求人","description":"ドイツで働きたい日本語話者向けに、求人、転職、アルバイト、勤務形態、ビザサポートなどの仕事情報を整理しています。","inLanguage":"ja","url":"https://j-connect-global.com/germany/ja/jobs/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://j-connect-global.com/germany/ja/"},{"@type":"ListItem","position":2,"name":"ドイツの仕事・求人","item":"https://j-connect-global.com/germany/ja/jobs/"}]}</script>
@@ -640,11 +641,11 @@
   </header>
   <!-- LAYOUT:ja-header:end -->
 
-  <section class="hero jc-directory-hero directory-list-heading">
+  <section class="hero jc-directory-hero directory-list-heading jc-pillar-directory">
       <div class="hero-box jc-directory-hero-box jobs-hero-box">
       <div class="jobs-hero-main directory-list-title">
         <div class="jc-directory-breadcrumb"><a href="/germany/ja/jobs/">仕事・求人</a><span>求人一覧</span></div>
-        <h1>ドイツの仕事・求人</h1>
+        <h1 class="jc-pillar-title">ドイツの仕事・求人</h1>
         <a class="btn btn-primary directory-list-action" href="/germany/ja/jobs/posting/">求人を無料掲載する</a>
       </div>
     </div>
@@ -652,25 +653,26 @@
 
   <section class="jobs-anchor jobs-listings-shell" id="job-listings" aria-labelledby="jobListingsTitle">
   <span class="jc-skip-target" id="main-content" tabindex="-1"></span>
-  <div class="listing-toolbar jobs-list-toolbar">
+  <div class="listing-toolbar jobs-list-toolbar directory-search-toolbar">
       <div class="listing-query" role="search">
-        <label class="label" for="keywordInput">キーワード</label>
-        <input id="keywordInput" class="input" type="text" placeholder="会社名・職種・概要・地域" />
-      </div>
-
-      <div class="listing-region">
-        <div class="area-filter-row">
-          <label class="filter-label" for="jobsRegion">勤務地</label>
-          <select class="input jobs-filter-select" id="jobsRegion"><option value="">すべて</option></select>
+        <div class="search-control directory-search-control">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="keywordInput" type="search" autocomplete="off" placeholder="会社名・職種・概要・地域" aria-label="求人を検索" />
+          <button class="search-clear" id="clearJobSearch" type="button" aria-label="検索をクリア">×</button>
         </div>
       </div>
   </div>
 
   <main class="layout jc-directory-layout list-mode directory-listing-layout" id="mainLayout">
     <aside class="panel filters jc-control-panel jc-directory-sidebar" id="jobsFilters">
-      <div class="panel-title-row">
+      <div class="panel-title-row directory-filter-heading">
         <h2 class="panel-title">絞り込み</h2>
         <button class="reset-btn" id="resetBtn" type="button">リセット</button>
+      </div>
+
+      <div class="field directory-location-field">
+        <label class="label" for="jobsRegion">勤務地</label>
+        <select class="jobs-filter-select" id="jobsRegion"><option value="">すべて</option></select>
       </div>
 
       <div class="field" id="salaryFilterField" hidden>
@@ -725,23 +727,27 @@
 
     <section class="content jc-directory-results">
       <div class="toolbar jc-results-toolbar directory-results-toolbar">
-        <div>
+        <div class="directory-results-heading">
           <h2 class="results-title" id="jobListingsTitle">求人一覧</h2>
-          <div class="results-sub" id="resultsSummary" aria-live="polite"><!-- PUBLIC-SNAPSHOT:jobs-summary:start -->
+          <div class="directory-results-meta">
+            <div class="results-sub" id="resultsSummary" aria-live="polite"><!-- PUBLIC-SNAPSHOT:jobs-summary:start -->
 公開中の求人を4件表示しています。
 <!-- PUBLIC-SNAPSHOT:jobs-summary:end --></div>
-          <p class="jobs-data-updated" id="jobsDataUpdated"><!-- PUBLIC-SNAPSHOT:jobs-updated:start -->
+            <p class="jobs-data-updated" id="jobsDataUpdated"><!-- PUBLIC-SNAPSHOT:jobs-updated:start -->
 データ最終更新: 2026.11.16
 <!-- PUBLIC-SNAPSHOT:jobs-updated:end --></p>
-          <noscript><p class="jobs-data-updated">全公開求人を表示しています。検索・絞り込み・保存機能には JavaScript が必要です。</p></noscript>
-          <div class="jobs-results-controls" id="jobsResultsControls" aria-label="求人一覧の表示条件">
-            <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">保存済</button>
-            <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">新しい順</button>
-            <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">古い順</button>
           </div>
+          <noscript><p class="jobs-data-updated">全公開求人を表示しています。検索・絞り込み・保存機能には JavaScript が必要です。</p></noscript>
         </div>
-        <div class="content-tools jobs-view-tools" id="jobsViewToggle">
-          <div class="view-toggle view-segment" role="group" aria-label="表示切替">
+        <div class="directory-results-controls">
+          <div class="directory-quick-filters" id="jobsResultsControls">
+            <div class="jobs-results-controls directory-quick-chips" role="group" aria-label="求人一覧の表示条件">
+              <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">保存済</button>
+              <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">新しい順</button>
+              <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">古い順</button>
+            </div>
+          </div>
+          <div class="view-toggle view-segment directory-view" id="jobsViewToggle" role="group" aria-label="表示切替">
             <button id="listViewBtn" class="view-btn active" type="button" aria-pressed="true">詳細リスト</button>
             <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">グリッド</button>
             <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">1行リスト</button>
@@ -751,7 +757,7 @@
 
       <div id="cards" class="cards jc-result-grid" aria-live="polite">
         <!-- PUBLIC-SNAPSHOT:jobs-list:start -->
-        <article class="card job-card jobs-card jc-result-card active" data-id="a" data-public-snapshot-item="jobs">
+        <article class="card job-card jobs-card jc-result-card" data-id="a" data-public-snapshot-item="jobs">
           <button class="save-button" type="button" data-save-id="a" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">
@@ -935,7 +941,7 @@
     let jobs = [];
     let filtered = [];
     let selectedId = null;
-    let currentView = 'list';
+    let currentView = window.JConnectListViews.getPreference();
     let modalReturnFocus = null;
     let modalReturnJobId = '';
     let showSavedOnly = false;
@@ -1454,7 +1460,6 @@
           return;
         }
 
-        selectedId = jobs[0]?.id || null;
 
         setSalaryFilterAvailability();
         initFilters();
@@ -1532,7 +1537,7 @@
       sortFilteredJobs();
 
       if (!filtered.some(j => String(j.id) === String(selectedId))) {
-        selectedId = filtered[0]?.id || null;
+        selectedId = null;
       }
 
       renderSummary();
@@ -1612,7 +1617,7 @@
           .filter(hasDisplayValue);
         const tags = splitList(job.tags || job.skills).slice(0, 3);
         return `
-          <article class="card job-card jobs-card jc-result-card ${String(job.id) === String(selectedId) ? 'active' : ''}" data-id="${escapeHtml(job.id)}">
+          <article class="card job-card jobs-card jc-result-card" data-id="${escapeHtml(job.id)}">
             <button class="save-button ${saved ? 'saved' : ''}" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="${saved ? '保存を解除' : '保存する'}">${saved ? '★' : '☆'}</button>
             <div class="job-card-body">
               <div class="job-main">
@@ -1945,6 +1950,11 @@
 
     function attachEvents(){
       els.keywordInput.addEventListener('input', filterJobs);
+      document.getElementById('clearJobSearch').addEventListener('click', () => {
+        els.keywordInput.value = '';
+        els.keywordInput.focus();
+        filterJobs();
+      });
       els.salaryRange.addEventListener('input', () => {
         renderSalaryRangeLabel();
         filterJobs();
@@ -1973,9 +1983,9 @@
 
       els.resetBtn.addEventListener('click', resetFilters);
 
-      els.listViewBtn.addEventListener('click', () => setViewMode('list'));
-      els.gridViewBtn.addEventListener('click', () => setViewMode('grid'));
-      document.getElementById('compactViewBtn').addEventListener('click', () => setViewMode('compact'));
+      els.listViewBtn.addEventListener('click', () => window.JConnectListViews.setPreference('list'));
+      els.gridViewBtn.addEventListener('click', () => window.JConnectListViews.setPreference('grid'));
+      document.getElementById('compactViewBtn').addEventListener('click', () => window.JConnectListViews.setPreference('compact'));
       els.listingModalClose.addEventListener('click', closeListingModal);
       els.listingModal.addEventListener('click', event => {
         if (event.target.matches('[data-modal-close]')) closeListingModal();
@@ -1984,7 +1994,7 @@
     }
 
     attachEvents();
-    setViewMode(currentView);
+    window.JConnectListViews.watchPreference(setViewMode);
     renderSalaryRangeLabel();
     loadJobs();
   </script>

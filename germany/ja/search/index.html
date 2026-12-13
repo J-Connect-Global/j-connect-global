@@ -130,8 +130,10 @@
     .search-result-list.is-grid-view { grid-template-columns:repeat(3,minmax(0,1fr)); }
     .search-result-list.is-list-view:not(.is-compact-view) .search-result-image { object-fit:contain; background:var(--jc-soft); }
     .search-result-list.is-list-view:not(.is-compact-view) .search-result-card:has(.search-result-image) {
-      grid-template-columns:minmax(100px,22%) minmax(0,1fr); align-items:center;
+      grid-template-columns:minmax(0,1fr) minmax(84px,22%); align-items:center;
     }
+    .search-result-list.is-list-view:not(.is-compact-view) .search-result-media { grid-column:2; grid-row:1; }
+    .search-result-list.is-list-view:not(.is-compact-view) .search-result-copy { grid-column:1; grid-row:1; }
     .search-result-list.is-compact-view .search-result-card {
       grid-template-columns:1fr; padding:9px 12px; border-radius:7px; gap:0;
     }
@@ -618,6 +620,8 @@
       `;
     }
 
+    let unsubscribeSearchView;
+
     function renderResults(query, results) {
       els.meta.textContent = `「${query}」の検索結果: ${results.length}件`;
       els.results.innerHTML = `
@@ -646,13 +650,10 @@
           ${categoryLinks.slice(0, 5).map(([href, label]) => `<a class="site-chip" href="${escapeHtml(href)}">${escapeHtml(label)}</a>`).join("")}
         </div>
       `;
-      let savedMode = 'list';
-      try { savedMode = window.JConnectListViews.normalize(localStorage.getItem('jconnect-search-view'), 'list'); } catch { /* Optional preference. */ }
       const toggle = els.results.querySelector('[data-search-view-toggle]');
       const list = els.results.querySelector('.search-result-list');
-      window.JConnectListViews.bind(toggle, list, savedMode, mode => {
-        try { localStorage.setItem('jconnect-search-view', mode); } catch { /* Optional preference. */ }
-      });
+      unsubscribeSearchView?.();
+      unsubscribeSearchView = window.JConnectListViews.bind(toggle, list);
     }
 
     function renderLoadError(query) {

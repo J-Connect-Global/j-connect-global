@@ -572,9 +572,12 @@ function validateProductionFixPage(url, html, rel) {
 }
 
 function validateCommunityPostTypeInference(html, rel) {
-  const subcategoryOptions = html.match(/const SUBCATEGORY_OPTIONS = (\{[\s\S]*?\n    \});/)?.[1];
+  const shared = fs.readFileSync(path.join(root, 'assets/js/community-shared.js'), 'utf8');
+  const scope = { window: {} };
+  vm.runInNewContext(shared, scope);
+  const subcategoryOptions = scope.window.JCONNECT_COMMUNITY_SHARED?.communityTypeOptions;
   const snippets = [
-    subcategoryOptions && `const SUBCATEGORY_OPTIONS = ${subcategoryOptions};`,
+    subcategoryOptions && `const SUBCATEGORY_OPTIONS = ${JSON.stringify(subcategoryOptions)};`,
     extractFunction(html, 'normalize'),
     extractFunction(html, 'normalizeExplicitPostType'),
     extractFunction(html, 'validPostType'),

@@ -312,6 +312,7 @@ function communityListCards(posts) {
     const date = displayDay(preferredCommunityDate(post));
     const excerpt = compact(post.summary || post.body) || "詳細は投稿ページで確認してください。";
     const imageCount = Array.isArray(post.image_urls) ? post.image_urls.filter(text).length : Number(Boolean(text(post.image_url)));
+    const replyCount = Array.isArray(post.public_replies) ? post.public_replies.filter(reply => reply && !reply.deleted).length : null;
     return `          <article class="card jc-result-card" data-post-id="${escapeHtml(post.id)}" data-status="active" data-photo-count="${imageCount}" data-public-snapshot-item="community">
             <button class="save-button" type="button" data-save-id="${escapeHtml(post.id)}" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="${escapeHtml(publicDetail("community", post))}" aria-label="${escapeHtml(post.title)}の詳細ページを開く">
@@ -322,7 +323,10 @@ function communityListCards(posts) {
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">${escapeHtml(postType)}</span><span class="subcategory-badge">${escapeHtml(subcategory)}</span></div>
-                <h3 class="card-title jc-result-title">${escapeHtml(post.title || "投稿タイトル未設定")}</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">${escapeHtml(post.title || "投稿タイトル未設定")}</h3>
+                  ${replyCount === null ? "" : `<span class="community-reply-count" data-reply-count="${replyCount}">返信 ${replyCount}件</span>`}
+                </div>
                 ${text(post.price) ? `<div class="card-price">${escapeHtml(post.price)}</div>` : ""}
                 <div class="card-meta jc-result-meta">${location ? `<span>${escapeHtml(location)}</span>` : ""}${date ? `<span>${escapeHtml(date)}</span>` : ""}</div>
                 <p class="card-excerpt">${escapeHtml(excerpt)}</p>
@@ -340,7 +344,7 @@ function jobMetaItem(label, value, payCopy) {
 }
 
 function jobsListCards(jobs) {
-  return jobs.map((job, index) => {
+  return jobs.map((job) => {
     const location = text(job.location || job.city || job.region);
     const summary = text(job.short_description || job.summary || job.description || job.job_details);
     const tags = splitList(job.tags || job.skills).slice(0, 3);
@@ -348,7 +352,7 @@ function jobsListCards(jobs) {
     const dateValue = preferredJobDate(job);
     const datePrefix = text(job.last_modified_at || job.updated_at) ? "更新" : text(job.published_at) ? "掲載" : text(job.created_at) ? "作成" : "";
     const date = displayDay(dateValue);
-    return `        <article class="card job-card jobs-card jc-result-card${index === 0 ? " active" : ""}" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
+    return `        <article class="card job-card jobs-card jc-result-card" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
           <button class="save-button" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">

@@ -38,6 +38,7 @@ const steps = [
   ["GAS submissions", "scripts/test-gas-submissions.mjs"],
   ["Letter explainer cost controls", "scripts/test-letter-explainer-cost-controls.mjs"],
   ["My J-Connect account isolation", "scripts/test-my-sync.mjs"],
+  ["My J-Connect admin security and analytics", "scripts/test-my-jconnect-admin.mjs"],
   ["Community messaging", "scripts/test-community-messaging.mjs"],
   ["Content registry and output", "scripts/validate-content.mjs"],
   ["Editorial freshness", "scripts/report-content-freshness.mjs", ...summaryArgs],

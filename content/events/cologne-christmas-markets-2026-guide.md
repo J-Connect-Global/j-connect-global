@@ -68,6 +68,8 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ## 2026年の開催日程・営業時間早見表
 
+大聖堂前は12月23日まで。港マーケットとホイマルクトは12月24・25日に休業し、26日に再開します。
+
 :::article-info
 | 会場 | 開催期間 | 通常営業時間・例外 |
 | --- | --- | --- |
@@ -96,27 +98,29 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ## 会場マップと徒歩アクセス
 
-主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。イラストの①〜⑧は本文と同じ番号です。Google マップでは⑨ HEAVENUEも含めた9会場を一度に確認できます。
+主な会場はライン川の西岸に集中しています。中央駅から南に旧市街と港、西にノイマルクトとルドルフ広場があります。地図の番号は本文と共通で、Google マップには⑨ HEAVENUEを含む9会場を掲載しています。
 
 :::cologne-market-map
-![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は下表の地図リンクをご利用ください。")
+![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は各会場の見出しにある地図アイコンから確認できます。")
 :::
 
 [初めての3時間コース](#初めての3時間コース) ／ [子連れコース](#子連れコース) ／ [12月26日以降のコース](#12月26日以降のコース)
 
-:::cologne-market-video
+最寄り駅・停留所と、子連れでの過ごしやすさ、写真、乗り物やショーなどの体験を比較できます。点が多いほど、その目的に向いています（編集部評価）。
 
-| 行き先 | 最寄り駅 | 会場への経路 | 中央駅からの目安 |
-| --- | --- | --- | --- |
-| ① ケルン大聖堂前 | [Dom/Hbf](https://www.google.com/maps/search/?api=1&query=Dom%2FHbf+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405028%2C6.9580078&origin=K%C3%B6ln+Hauptbahnhof&waypoints=Trankgasse%2FHohe+Stra%C3%9Fe%2C+K%C3%B6ln) | 徒歩5〜10分（工事迂回込みの目安） |
-| ② アルター・マルクト | [Rathaus](https://www.google.com/maps/search/?api=1&query=Rathaus+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.938497%2C6.9599964&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩7〜10分 |
-| ③ ホイマルクト | [Heumarkt](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.936708%2C6.9606322&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩12〜15分 |
-| ④ チョコレート博物館前 | [Schokoladenmuseum](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9318753%2C6.9639858&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
-| ⑤ 天使の市場 | [Neumarkt](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9360434%2C6.9476443&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩15〜20分 |
-| ⑥ ニコラウス村 | [Rudolfplatz](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9365571%2C6.9400767&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩25〜30分 |
-| ⑦ シュタットガルテン | [Hans-Böckler-Platz/Bf West](https://www.google.com/maps/search/?api=1&query=Hans-B%C3%B6ckler-Platz%2FBf+West+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.942956%2C6.93515&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩25〜30分 |
-| ⑧ メディアパーク | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=Christophstra%C3%9Fe%2FMediapark+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.947876%2C6.9439663&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
-| ⑨ HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405601%2C6.9383736&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
+| 行き先 | 最寄り駅・停留所 | 🧒 子連れ | 📷 写真 | 🎡 体験 |
+| --- | --- | --- | --- | --- |
+| ① ケルン大聖堂前 | [Dom/Hbf](https://www.google.com/maps/search/?api=1&query=Dom%2FHbf+K%C3%B6ln+Haltestelle) | 2/3 | 3/3 | 2/3 |
+| ② アルター・マルクト | [Rathaus](https://www.google.com/maps/search/?api=1&query=Rathaus+K%C3%B6ln+Haltestelle) | 3/3 | 3/3 | 2/3 |
+| ③ ホイマルクト | [Heumarkt](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln+Haltestelle) | 3/3 | 3/3 | 3/3 |
+| ④ チョコレート博物館前 | [Schokoladenmuseum](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln+Haltestelle) | 3/3 | 3/3 | 3/3 |
+| ⑤ 天使の市場 | [Neumarkt](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln+Haltestelle) | 2/3 | 3/3 | 2/3 |
+| ⑥ ニコラウス村 | [Rudolfplatz](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln+Haltestelle) | 3/3 | 2/3 | 2/3 |
+| ⑦ シュタットガルテン | [Hans-Böckler-Platz/Bf West](https://www.google.com/maps/search/?api=1&query=Hans-B%C3%B6ckler-Platz%2FBf+West+K%C3%B6ln+Haltestelle) | 2/3 | 2/3 | 1/3 |
+| ⑧ メディアパーク | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=Christophstra%C3%9Fe%2FMediapark+K%C3%B6ln+Haltestelle) | 3/3 | 2/3 | 3/3 |
+| ⑨ HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln+Haltestelle) | 1/3 | 3/3 | 3/3 |
+
+:::cologne-market-video
 
 ### ① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景 [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln)
 
@@ -162,7 +166,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 **デート・子連れ・年末｜滞在目安：60〜90分（博物館を除く）**
 
-チョコレート博物館前の会場。2026年は従来のテントから約70の木製屋台へ刷新。高さ48mの観覧車、子ども向けの乗り物、フラムラックスや魚のサンドイッチなどが特徴です。博物館で暖まり、夕暮れに川沿いを歩くのもおすすめ。川風には防寒をしっかりと。
+チョコレート博物館前の会場。2026年は従来のテントから約70の木製屋台へ刷新。高さ48mの観覧車、子ども向けの乗り物、フラムラックスや魚のサンドイッチなどが特徴です。写真を撮るなら、日没直後の青い空が残る時間にマラコフ塔と水面を一緒に。子連れで休憩場所を探すときは、塔のそばにおむつ交換スペースがあります。川沿いは風が冷たいので、博物館の見学と組み合わせると途中で暖まれます。
 
 [会場図・トイレ・アクセス](https://hafen-weihnachtsmarkt.de/de/besuch) ／ [乗り物の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/attraktionen)
 
@@ -183,6 +187,8 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 **子連れ・家族写真｜滞在目安：45〜75分**
 
 中世のハーネントーア城門を背景にした村風の会場。主催者は夕暮れにニコラウスが村を歩くこと、バリアフリーのトイレとおむつ交換台を案内しています。小さな子と行くなら昼間から夕方早めが便利です。
+
+![ライトアップされた中世のハーネントーア城門とルドルフ広場の屋台](/assets/images/events/cologne-nikolausdorf-hahnentor-2014.webp "屋台の奥にそびえるハーネントーア城門。ルドルフ広場の夜景（2014年撮影）。")
 
 [主催者公式サイト](https://nikolausdorf.com/)
 
@@ -212,25 +218,9 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 **友人・デート・ショー｜滞在目安：45〜90分**
 
-フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。Google マップでは⑨を選ぶと場所を確認できます。フリーゼン広場への徒歩経路は上のアクセス表をご利用ください。
+フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。ショーを目当てに行くなら、公式のプログラムで日付と開始時刻を確認しておきましょう。
 
 [主催者公式サイト](https://www.heavenue.de/)
-
-## 会場比較：雰囲気・写真映え・子連れ
-
-編集部による目的別の評価です。混雑や子どもの年齢で向き不向きが変わります。
-
-| 会場 | 特徴 | 初めて | 子連れ | デート・写真 |
-| --- | --- | --- | --- | --- |
-| ① ケルン大聖堂前 | 王道の夜景 | ◎ | ○ | ◎ |
-| ② アルター・マルクト | 小人と昔話の世界 | ◎ | ◎ | ◎ |
-| ③ ホイマルクト | 屋外スケート | ◎ | ◎ | ◎ |
-| ④ チョコレート博物館前 | 川辺・観覧車 | ○ | ◎ | ◎ |
-| ⑤ 天使の市場 | 白い照明・手工芸 | ◎ | ○ | ◎ |
-| ⑥ ニコラウス村 | 城門・子ども向け | ○ | ◎ | ○ |
-| ⑦ シュタットガルテン | 地元のデザイン | ○ | ○ | ○ |
-| ⑧ メディアパーク | 2026年の新体験 | ○ | ○ | ○ |
-| ⑨ HEAVENUE | ピンクの照明・ショー | ○ | △ | ◎ |
 
 ## 迷わないモデルコース6選
 
@@ -266,6 +256,14 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 [年末年始コースの徒歩経路を開く](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9318753%2C6.9639858&origin=50.936708%2C6.9606322)
 
 ## 食べ物・飲み物・お土産と予算
+
+**ケルンならではの3品**
+
+:::article-info
+- **大聖堂型ワッフル（⑤ 天使の市場）**　地元のCafé Rieseが出す、大聖堂の形をしたワッフル。甘いものを選ぶなら、ノイマルクトで探してみてください。 [天使の市場の屋台](https://www.markt-der-engel.de/)
+- **チョコレート入りソーセージ（④ 港マーケット）**　2026年に主催者が案内している「Schokoladenbratwurst」は、港のHafen-Grill限定です。 [港マーケットの飲食案内](https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken)
+- **赤と白の2026年マグ（① ケルン大聖堂前）**　ケルンの街の色を使った2種類。柄には屋台や人物と一緒に「2026」が描かれています。 [大聖堂前の2026年マグ写真（公式PDF）](https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5)
+:::
 
 | イラスト | ドイツ語名 | 日本語名 | ひとこと |
 | --- | --- | --- | --- |
@@ -352,6 +350,8 @@ ICE・ICは地域列車と切符の条件が異なります。帰りの列車は
 
 中心部の駐車場ならDom、Heumarkt、Philharmonie、Rheinauhafenなどが候補です。港の地下駐車場は長いため、主催者は赤色エリアの出口1.01（最短）・1.03（エレベーター）を案内しています。空き状況と料金を事前に確認し、環境ゾーン・通行規制にも注意しましょう。
 
+年末年始は公共交通機関のダイヤ変更にもご注意ください。 [NRWの年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)
+
 ## 混雑対策・防寒・子連れの実用情報
 
 :::article-info
@@ -362,20 +362,6 @@ ICE・ICは地域列車と切符の条件が異なります。帰りの列車は
 - **支払い：** カード対応は屋台ごとに異なります。小額の現金とカードの両方を持ち、マグカップの保証金も計算に入れましょう。
 - **迷子・貴重品：** 混雑した通路ではバッグを前に持ち、家族とは広場の目立つ場所で待ち合わせを決めましょう。
 :::
-
-## 12月24日以降・年末年始に開いている会場
-
-:::article-info
-| 日付 | ③ ホイマルクト | ④ チョコレート博物館前 |
-| --- | --- | --- |
-| 12/24・25 | 休業 | 休業 |
-| 12/26〜30 | 11:00–21:00 | 通常営業時間 |
-| 12/31 | 11:00–21:00（直前確認推奨） | 11:00–20:00 |
-| 1/1〜3 | 11:00–21:00 | 通常営業時間 |
-| 1/4〜10 | 11:00–21:00 | 終了 |
-:::
-
-大聖堂前、天使の市場、Alter Markt、ニコラウス村などは12月23日で終了します。年末年始は公共交通機関のダイヤ変更にも注意し、[NRWの年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)も確認してください。
 
 ## よくある質問（FAQ）
 

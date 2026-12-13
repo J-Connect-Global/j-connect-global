@@ -3,6 +3,19 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rudolfplatz_Weihnachtsmarkt_2014_Hahnentorburg.jpg",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-nikolausdorf-hahnentor-2014.webp",
+        "/assets/images/events/cologne-nikolausdorf-hahnentor-2014-768w.webp",
+        "/assets/images/events/cologne-nikolausdorf-hahnentor-2014-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Essen_Light_Festival_2018_(11).jpg",
       "author": "Wiki05",
       "license": "CC BY-SA 4.0",

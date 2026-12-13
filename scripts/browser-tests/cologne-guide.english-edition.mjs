@@ -199,10 +199,19 @@ for (const edition of ['ja', 'en']) {
     await expect(comparison.locator('tbody tr')).toHaveCount(9);
     await expect(comparison.locator('a[href*="google.com/maps/search/"]')).toHaveCount(9);
     await expect(comparison.locator('a[href*="google.com/maps/dir/"]')).toHaveCount(0);
-    await expect(comparison.locator('.cologne-venue-score')).toHaveCount(36);
-    await expect(comparison.locator('.cologne-venue-score--3').first()).toHaveText('◎');
-    await expect(comparison.locator('thead th').last()).toHaveText(edition === 'ja' ? '子連れ' : 'Families');
-    await expect(comparison.locator('thead th').nth(5)).toHaveText(edition === 'ja' ? 'お土産' : 'Gifts');
+    await expect(comparison.locator('.cologne-venue-score')).toHaveCount(45);
+    for (const [level, symbol, color] of [
+      [3, '◎', 'rgb(8, 115, 79)'], [2, '○', 'rgb(32, 90, 160)'], [1, '△', 'rgb(176, 43, 55)']
+    ]) {
+      const score = comparison.locator(`.cologne-venue-score[data-score="${level}"]`).first();
+      await expect(score).toHaveText(symbol);
+      await expect(score).toHaveCSS('color', color);
+      await expect(score).toHaveCSS('font-weight', '900');
+    }
+    await expect(comparison.locator('thead th')).toHaveText(edition === 'ja'
+      ? ['行き先', '見どころ', '写真', '遊び', '食事', 'お土産', '子連れ', '地図']
+      : ['Destination', 'Highlights', 'Photos', 'Things to do', 'Food', 'Gifts', 'Families', 'Map']);
+    await expect(comparison.locator('tbody tr > td:last-child.cologne-table-map-cell')).toHaveCount(9);
     await expect(comparison.locator('tbody tr').first().locator('td').nth(1)).toHaveText(
       edition === 'ja' ? '大聖堂と光の天幕の夜景' : 'Cathedral and canopy of lights');
     await expect(comparison.locator('.cologne-table-map-cell img')).toHaveCount(9);
@@ -218,9 +227,9 @@ for (const edition of ['ja', 'en']) {
       await expect(directionLabels.nth(index)).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
       await expect(directionLabels.nth(index)).toContainText(venueNames[index]);
     }
-    const foodGrid = article.locator('.cologne-food-grid');
+    const foodGrid = article.locator('.cologne-food-grid:not(.cologne-local-food-grid)');
     await expect(foodGrid).toHaveCount(1);
-    const foodNote = article.locator('.cologne-food-note');
+    const foodNote = article.locator('#cologne-food-note');
     await expect(foodNote).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
     const foods = ['gluehwein', 'kinderpunsch', 'bratwurst', 'reibekuchen', 'flammlachs-broetchen', 'gebrannte-mandeln'];
     const germanFoodNames = ['Glühwein', 'Kinderpunsch', 'Bratwurst', 'Reibekuchen', 'Flammlachs-Brötchen', 'Gebrannte Mandeln'];
@@ -233,6 +242,21 @@ for (const edition of ['ja', 'en']) {
       await expect(card.locator('p')).toHaveCount(2);
     }
     await expect(foodGrid).not.toContainText(/€|\bEUR\b|ユーロ|価格|\bprice\b|\bAI\b/i);
+    const localGrid = article.locator('.cologne-local-food-grid');
+    const localCards = localGrid.locator('.cologne-food-card');
+    const localFoods = ['cathedral-waffle', 'chocolate-bratwurst', 'market-mugs'];
+    await expect(localCards).toHaveCount(localFoods.length);
+    for (const [index, food] of localFoods.entries()) {
+      const card = localCards.nth(index);
+      const photo = card.locator('img');
+      await expect(photo).toHaveAttribute('src', `/assets/images/events/cologne-local-${food}-ai-20261213.webp`);
+      await photo.scrollIntoViewIfNeeded();
+      await expect.poll(() => photo.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+      await expect(card.locator('a')).toHaveAttribute('href', /^https:\/\//);
+    }
+    await expect(article.locator('#cologne-local-food-note')).toHaveText(edition === 'ja'
+      ? '掲載画像はAI生成イメージです。' : 'The images are AI-generated illustrations.');
+    await expect(article.locator('img[src*="cologne-guide-reibekuchen-photo"]')).toHaveCount(0);
     const foodSectionText = await foodGrid.evaluate(grid => {
       let heading = grid.previousElementSibling;
       while (heading && heading.tagName !== 'H2') heading = heading.previousElementSibling;
@@ -243,8 +267,13 @@ for (const edition of ['ja', 'en']) {
     const localFirst = edition === 'ja' ? 'ケルンならではの3品' : 'Three Cologne market specialities';
     expect(foodSectionText).toContain(localFirst);
     expect(foodSectionText.indexOf(localFirst)).toBeLessThan(foodSectionText.indexOf('Glühwein'));
-    expect((foodSectionText.match(/\bAI\b/g) || []).length).toBe(1);
+    expect((foodSectionText.match(/\bAI\b/g) || []).length).toBe(2);
     const sources = page.locator('.cologne-source-grid');
+    const notice = edition === 'ja'
+      ? '開催日・会場・プログラムは年により異なるため、参加前に主催者や自治体、交通機関などの公式情報を確認してください。'
+      : 'Dates, venues and programmes can change from year to year. Before you set out, check the latest information from the organiser, local authority or transport operator.';
+    await expect(page.getByText(notice, { exact: true })).toHaveCount(1);
+    await expect(page.locator('.cologne-sources .cologne-source-notice')).toHaveText(notice);
     await expect(sources.getByRole('heading', { level: 3 })).toHaveCount(3);
     const sourceLinks = await sources.locator('a').evaluateAll(nodes => nodes.map(link => link.href));
     expect(new Set(sourceLinks).size).toBe(sourceLinks.length);
@@ -354,10 +383,12 @@ for (const edition of ['ja', 'en']) {
     }
 
     const mapImage = illustrated.locator('a.article-inline-image-zoom');
-    await expect(mapImage.locator('.cologne-illustration-pin')).toBeVisible();
+    const label = edition === 'ja' ? 'ヘブニュー' : 'HEAVENUE';
+    await expect(mapImage.locator('.cologne-pin-plaque strong')).toHaveText(label);
+    await expect(mapImage.locator('.cologne-pin-original'))[edition === 'ja' ? 'toBeVisible' : 'toBeHidden']();
     await mapImage.click();
     const lightbox = page.locator('#jc-article-image-dialog');
-    await expect(lightbox.locator('.cologne-lightbox-overlay .cologne-illustration-pin')).toBeVisible();
+    await expect(lightbox.locator('.cologne-lightbox-overlay .cologne-pin-plaque strong')).toHaveText(label);
     await page.keyboard.press('Escape');
     await expect(lightbox).toBeHidden();
     await illustrationMode.press('ArrowRight');

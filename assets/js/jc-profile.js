@@ -1,5 +1,5 @@
 import {owner, readPhoto, writePhoto} from '/assets/js/my-sync-store.js';
-import {mountAppearance} from '/assets/js/appearance/settings.mjs';
+import {refreshAppearance} from '/assets/js/appearance/settings.mjs';
 
 const english = document.documentElement.lang === 'en';
 const t = (ja, en) => english ? en : ja;
@@ -54,7 +54,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   identity.append(accountState, accountEmail);
   const signIn = button(t('ログイン・新規登録', 'Sign in / create account'));
   const settings = button(t('プロフィール設定', 'Profile settings'), {hidden:''});
-  const appearance = button(t('見た目の設定', 'Appearance'));
+  const appearance = make('a', {href:myUrl.replace(/my\/$/,'?home=appearance')}, t('見た目の設定', 'Appearance'));
   const my = make('a', {href:myUrl}, 'My J-Connect');
   const logout = button(t('ログアウト', 'Sign out'), {'data-logout':'', hidden:''});
   const menuItem = (icon, item) => {
@@ -65,6 +65,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   menu.append(identity, menuItem('🔑', signIn), menuItem('👤', settings), menuItem('⭐', my), menuItem('🎨', appearance), menuItem('🚪', logout));
   profile.append(trigger, menu);
   actions.append(profile);
+  refreshAppearance(false);
 
   const dialog = make('dialog', {class:'jcr-profile-dialog', 'aria-labelledby':'jcr-profile-title'});
   const head = make('header');
@@ -122,9 +123,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   file.addEventListener('change', () => importData(file, text => { dataStatus.textContent = text; }));
   accountPanel.append(photoPanel, box, data);
 
-  const appearancePanel = make('section', {class:'jcr-profile-panel', 'data-appearance-panel':'', hidden:''});
-  const refreshTheme = mountAppearance(appearancePanel);
-  dialog.append(head, accountPanel, appearancePanel);
+  dialog.append(head, accountPanel);
   document.body.append(dialog);
   let session = null;
   function renderPhoto() {
@@ -157,32 +156,17 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
     trigger.setAttribute('aria-expanded', String(open));
     if (open) document.querySelectorAll('.header-category-menu[open]').forEach(item => { item.open = false; });
   }
-  let returnFocus = trigger;
-  function openPanel(isAppearance, opener = trigger) {
-    returnFocus = opener;
+  function openAccountPanel() {
     setOpen(false);
-    title.textContent = isAppearance ? t('見た目の設定','Appearance') : t('プロフィール設定','Profile settings');
-    appearancePanel.hidden = !isAppearance;
-    dialog.classList.toggle('jcr-appearance-dialog',isAppearance);
-    accountPanel.hidden = isAppearance;
-    if (isAppearance) refreshTheme(); else ensureSync();
+    ensureSync();
     dialog.showModal();
   }
   trigger.addEventListener('click', () => setOpen(menu.hidden));
-  signIn.addEventListener('click', () => openPanel(false));
-  settings.addEventListener('click', () => openPanel(false));
-  appearance.addEventListener('click', () => openPanel(true));
-  document.addEventListener('click', event => {
-    const opener = event.target.closest('[data-jcr-open-appearance]');
-    if (!opener || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
-    if (opener.pathname !== location.pathname) return;
-    event.preventDefault();
-    openPanel(true, opener);
-  });
-  if (new URLSearchParams(location.search).get('home') === 'appearance') openPanel(true);
+  signIn.addEventListener('click', openAccountPanel);
+  settings.addEventListener('click', openAccountPanel);
   close.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog.addEventListener('close', () => returnFocus.focus({preventScroll:true}));
+  dialog.addEventListener('close', () => trigger.focus({preventScroll:true}));
   document.addEventListener('pointerdown', event => { if (!profile.contains(event.target)) setOpen(false); });
   document.addEventListener('focusin', event => { if (!profile.contains(event.target)) setOpen(false); });
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && !menu.hidden) { setOpen(false); trigger.focus(); } });

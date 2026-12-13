@@ -140,20 +140,30 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     }
   });
 
-  test(`${lang} home opens My J-Connect and the appearance panel`, async ({ page }) => {
+  test(`${lang} My J-Connect and Appearance highlight their tabs`, async ({ page }) => {
     await page.goto(base);
     const tabs = page.locator('.header-subnav a');
     await expect(tabs.nth(1)).toHaveText('My J-Connect');
     const appearance = tabs.nth(2);
-    await expect(appearance).toHaveText(lang === 'ja' ? '見た目の設定' : 'Appearance');
+    const appearanceLabel = lang === 'ja' ? '見た目の設定' : 'Appearance';
+    await expect(appearance).toHaveText(appearanceLabel);
     await expect(page.locator('.jcr-profile-trigger')).toBeVisible();
     await appearance.click();
-    await expect(page.locator('dialog.jcr-appearance-dialog')).toBeVisible();
-    await expect(page).toHaveURL(new RegExp(base + '$'));
-    await page.keyboard.press('Escape');
-    await expect(appearance).toBeFocused();
+    await expect(page).toHaveURL(new RegExp(base + '\\?home=appearance$'));
+    await expect(page.getByRole('main').getByRole('heading', { level: 1 })).toHaveText(appearanceLabel);
+    await expect(page.locator('main [data-settings-key="theme"]')).toBeVisible();
+    await expect(page.locator('dialog[open]')).toHaveCount(0);
+    await expect(appearance).toHaveAttribute('aria-current', 'location');
     await tabs.nth(1).click();
     await expect(page).toHaveURL(new RegExp(base + 'my/$'));
+    await expect(tabs.nth(1)).toHaveAttribute('aria-current', 'location');
+    await expect(page.locator('.header-nav a').first()).toHaveClass(/active/);
+    await page.locator('.jcr-profile-trigger').click();
+    await page.locator('.jcr-profile-menu').getByRole('link', { name: appearanceLabel }).click();
+    await expect(page).toHaveURL(new RegExp(base + '\\?home=appearance$'));
+    await expect(page.getByRole('main').getByRole('heading', { level: 1 })).toHaveText(appearanceLabel);
+    await page.goBack();
+    await expect(tabs.nth(1)).toHaveAttribute('aria-current', 'location');
     await page.goto(base + '?home=weekly');
     await expect(page.locator('[data-home-view]')).toHaveAttribute('data-home-view', 'weekly');
     await page.goto(base + '?home=guide');

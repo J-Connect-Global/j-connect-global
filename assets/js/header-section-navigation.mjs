@@ -26,6 +26,11 @@ export function initializeHeaderNavigation(edition) {
   }
   const sections = [...document.querySelectorAll('.header-subnav a')];
   const editionRoot = '/germany/' + edition + '/';
+  if (location.pathname === editionRoot + 'my/') {
+    const home = ribbon.find(link => link.pathname === editionRoot);
+    home?.classList.add('active');
+    home?.setAttribute('aria-current', 'location');
+  }
   for (const link of sections) {
     const target = new URL(link.href);
     const en = edition === 'en';
@@ -36,10 +41,6 @@ export function initializeHeaderNavigation(edition) {
     } else if (target.pathname === editionRoot && target.searchParams.get('home') === 'guide') {
       target.searchParams.set('home', 'appearance');
       link.textContent = en ? 'Appearance' : '見た目の設定';
-      link.setAttribute('aria-haspopup', 'dialog');
-      link.setAttribute('data-jcr-open-appearance', '');
-      link.classList.remove('active');
-      link.removeAttribute('aria-current');
     } else if (target.pathname === editionRoot + 'events/' && target.hash === '#news') {
       target.hash = '';
       if (!target.search) link.textContent = en ? 'All' : 'すべて';
@@ -79,7 +80,8 @@ function initializeSectionNavigation(links) {
       : onPage.find(link => {
           const filter = new URL(link.href).searchParams;
           return link.search && [...filter].every(([key, value]) => current.searchParams.get(key) === value);
-        }) || onPage.find(link => link.hash && link.hash === current.hash) || initialSection;
+        }) || onPage.find(link => link.hash && link.hash === current.hash)
+          || onPage.find(link => !link.search && !link.hash) || initialSection;
     links.forEach(link => {
       link.classList.toggle('active', link === active);
       if (link === active) link.setAttribute('aria-current', 'location');

@@ -192,3 +192,39 @@ test('jobs place the region and views in the same sections as the community list
   await region.selectOption(value);
   await expect(page.locator('#cards article').first().locator('.jobs-card-primary')).toContainText(value);
 });
+
+
+test('board and jobs align search and list controls at desktop width', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  const measurements = await Promise.all(['community/?post_type=買います','jobs/'].map(async route => {
+    const directory = await page.context().newPage();
+    try {
+      await directory.goto(`/germany/ja/${route}`);
+      await expect(directory.locator('.directory-view')).toBeVisible();
+      const rectangles = await directory.evaluate(() => {
+        const box = selector => document.querySelector(selector).getBoundingClientRect().toJSON();
+        return {
+          search: box('.directory-search-control input'), filters: box('.jc-directory-sidebar'),
+          heading: box('.directory-results-heading h2'), count: box('#resultText, #resultsSummary'),
+          quick: box('.directory-quick-chips button'), view: box('.directory-view'),
+          active: document.getElementById('activeFilters')?.getBoundingClientRect().toJSON(),
+          toolbar: box('.directory-results-toolbar')
+        };
+      });
+      expect(rectangles.count.right).toBeCloseTo(rectangles.toolbar.right, 0);
+      expect(rectangles.view.right).toBeCloseTo(rectangles.toolbar.right, 0);
+      expect(rectangles.count.y).toBeLessThan(rectangles.heading.bottom);
+      expect(Math.abs((rectangles.quick.y + rectangles.quick.height / 2) - (rectangles.view.y + rectangles.view.height / 2))).toBeLessThanOrEqual(1);
+      if (rectangles.active) {
+        expect(rectangles.active.left).toBeGreaterThan(rectangles.quick.right);
+        expect(rectangles.active.right).toBeLessThanOrEqual(rectangles.view.left);
+        expect(rectangles.active.y).toBeLessThan(rectangles.view.bottom);
+      }
+      return rectangles;
+    } finally { await directory.close(); }
+  }));
+  const [board, jobs] = measurements;
+  for (const key of ['search','filters','heading','quick','view']) {
+    expect(board[key].y, key).toBeCloseTo(jobs[key].y, 0);
+  }
+});

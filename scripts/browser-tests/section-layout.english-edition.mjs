@@ -77,9 +77,10 @@ test('Directory location lives in the sidebar and only public replies are counte
     await expect(region).toBeDisabled();
     await country.selectOption({ value:'ドイツ' });
     await expect(region).toBeEnabled();
-    await expect(page.locator('.directory-results-controls #activeFilters')).toBeVisible();
+    await expect(country).toHaveValue('ドイツ');
+    await expect(page.locator('.directory-results-controls #activeFilters')).toHaveCount(0);
     const reply = page.locator('#cards article:visible .community-reply-count').first();
-    await expect(reply).toHaveText(locale === 'ja' ? '返信 1件' : '1 reply');
+    await expect(reply).toHaveText(locale === 'ja' ? '公開返信 1件' : '1 public reply');
     await selected(page,'community/','compact').click();
     await expect(reply).toBeVisible();
     await selected(page,'community/','list').click();

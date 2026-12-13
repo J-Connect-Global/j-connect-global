@@ -1,0 +1,12 @@
+html:root:not([data-theme="dark"]) body.jc-primary-landing {
+  background:
+    linear-gradient(rgba(244,248,252,.96), rgba(244,248,252,.98)),
+    url('../images/brand/site-bg.jpg') center top / cover fixed no-repeat,
+    #f4f8fc;
+}
+html:root[data-theme="dark"] body.jc-primary-landing {
+  background:
+    linear-gradient(rgba(7,17,31,.96), rgba(7,17,31,.98)),
+    url('../images/brand/site-bg.jpg') center top / cover fixed no-repeat,
+    var(--color-bg,#07111f);
+}

@@ -171,16 +171,20 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
   });
 }
 
-test('living topics keep the ribbon category and both archives open under Living', async ({ page }) => {
+test('living uses the news toolbar and preserves ribbon and archive navigation', async ({ page }) => {
   await page.goto('/germany/ja/living/?category=' + encodeURIComponent('仕事・お金'));
   await expect(page.locator('[data-category-heading]')).toHaveText('家計');
-  const topic = page.locator('[name="topic"]');
-  await expect(topic).toHaveValue('仕事・お金');
-  expect(await topic.locator('option').evaluateAll(options => options.map(option => option.value).filter(Boolean).sort()))
-    .toEqual(['お金・契約', 'お金・税金', '仕事・お金', '暮らし・買い物'].sort());
-  await topic.selectOption('お金・税金');
-  await expect(page.locator('[data-category-heading]')).toHaveText('家計');
-  expect(new URL(page.url()).searchParams.get('topic')).toBe('お金・税金');
+  const toolbar = page.locator('[data-living-hub] form');
+  await expect(toolbar.locator('select')).toHaveCount(1);
+  await expect(toolbar.locator('[name="period"]')).toHaveValue('all');
+  await expect(page.locator('[data-living-count]')).toHaveText(/\d+件中\d+件を表示しています/);
+  const card = page.locator('[data-living-card]:visible').first();
+  await expect(card).toBeVisible();
+  expect(await card.evaluate(node => node.querySelector('.life-media').getBoundingClientRect().right <=
+    node.querySelector('h3').getBoundingClientRect().left)).toBe(true);
+  await toolbar.locator('[data-living-view="compact"]').click();
+  await expect(card.locator('time')).toBeVisible();
+  await expect(card.locator('.life-list-category')).toBeVisible();
   await page.locator('.header-subnav').getByRole('link', { name: '文化・コラム' }).click();
   expect(new URL(page.url()).searchParams.has('topic')).toBe(false);
   await page.locator('[data-life-archive="columns"]').click();
@@ -217,7 +221,6 @@ test('board and jobs align search and list controls at desktop width', async ({ 
           search: box('.directory-search-control input'), filters: box('.jc-directory-sidebar'),
           heading: box('.directory-results-heading h2'), count: box('#resultText, #resultsSummary'),
           quick: box('.directory-quick-chips button'), view: box('.directory-view'),
-          active: document.getElementById('activeFilters')?.getBoundingClientRect().toJSON(),
           toolbar: box('.directory-results-toolbar')
         };
       });
@@ -225,11 +228,7 @@ test('board and jobs align search and list controls at desktop width', async ({ 
       expect(rectangles.view.right).toBeCloseTo(rectangles.toolbar.right, 0);
       expect(rectangles.count.y).toBeLessThan(rectangles.heading.bottom);
       expect(Math.abs((rectangles.quick.y + rectangles.quick.height / 2) - (rectangles.view.y + rectangles.view.height / 2))).toBeLessThanOrEqual(1);
-      if (rectangles.active) {
-        expect(rectangles.active.left).toBeGreaterThan(rectangles.quick.right);
-        expect(rectangles.active.right).toBeLessThanOrEqual(rectangles.view.left);
-        expect(rectangles.active.y).toBeLessThan(rectangles.view.bottom);
-      }
+      await expect(directory.locator('#activeFilters')).toHaveCount(0);
       return rectangles;
     } finally { await directory.close(); }
   }));

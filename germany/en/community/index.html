@@ -60,6 +60,8 @@
 
 <link rel="stylesheet" href="/assets/css/community-messaging.css?v=20261115">
 
+<link rel="stylesheet" href="/assets/css/category-hub-layout.css">
+
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"Community board in Germany: everyday life and connections for Japanese residents","description":"A Japanese-language community board for people living in Germany. Browse and post items for sale or giveaway, housing, questions, meetups and events without registering an account.","inLanguage":"en","url":"https://j-connect-global.com/germany/en/community/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://j-connect-global.com/germany/en/"},{"@type":"ListItem","position":2,"name":"Community board in Germany: everyday life and connections for Japanese residents","item":"https://j-connect-global.com/germany/en/community/"}]}</script>
   <link rel="stylesheet" href="/assets/css/edition-link.css">
@@ -154,80 +156,27 @@
   </header>
   <!-- LAYOUT:ja-header:end -->
 
-  <main id="main-content" tabindex="-1" class="community-shell jc-directory-page">
+  <main id="main-content" tabindex="-1" class="community-shell jc-directory-page" data-category-navigation="post_type">
     <section class="community-hero jc-directory-hero" aria-labelledby="communityTitle">
-      <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-community-hero.webp" alt="People meeting on a street in Germany" width="1200" height="600" srcset="/assets/img/entry-heroes/entry-community-hero-480w.webp 480w, /assets/img/entry-heroes/entry-community-hero-768w.webp 768w, /assets/img/entry-heroes/entry-community-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI-generated illustration</figcaption></figure>
       <div class="hero-grid">
         <div class="hero-copy jc-directory-hero-copy">
           <div class="jc-directory-breadcrumb"><a href="/germany/en/community/">Community</a><span>Community posts</span></div>
-          <h1 id="communityTitle" class="hero-title">Community board in Germany: everyday life and connections for Japanese residents</h1>
-          <p class="hero-desc">A Japanese-language board for people living in Germany, from buying and selling furniture, housing and giveaways to questions, friendships, events and part-time work.</p>
-          <div class="hero-search" role="search">
+          <h1 id="communityTitle" data-category-heading="" class="hero-title">Community board in Germany</h1>
+            <a class="btn btn-primary" href="/germany/en/community/post/">Create a post</a>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="listing-toolbar">
+          <div class="listing-query" role="search">
             <div class="search-control">
               <span class="search-icon" aria-hidden="true">⌕</span>
               <input id="communitySearch" type="search" autocomplete="off" placeholder="Furniture, for sale, Berlin, German" aria-label="Search posts">
               <button class="search-clear" id="clearSearch" type="button" aria-label="Clear search">×</button>
             </div>
-            <a class="btn btn-primary" href="/germany/en/community/post/">Create a post</a>
-            <p class="community-cta-helper">
-              J-Connect Germany does not ask for login details, bank information or government-issued ID numbers. Email addresses are not made public and are used only for post-related communication and management.
-              <a href="/germany/en/privacy/">Privacy</a>・<a href="/germany/en/terms/">Terms of use</a>・<a href="/germany/en/impressum/">Legal notice</a>
-            </p>
           </div>
-        </div>
-        <aside class="hero-insight hero-safety" aria-label="Using the board safely">
-          <div class="safety-summary">Using the board safely</div>
-          <ul class="safety-list">
-            <li>Share only the personal information you need to</li>
-            <li>Meet in a public place for handovers</li>
-            <li>Report suspicious posts</li>
-            <li>Check financial arrangements yourself</li>
-          </ul>
-          <p class="result-text">J-Connect does not guarantee posts or transactions. Discuss the terms and handover arrangements carefully with the other party.</p>
-        </aside>
-      </div>
-    </section>
-
-    <section class="community-onboarding" aria-labelledby="communityUseTitle">
-      <div class="community-onboarding-head">
-        <div>
-          <p class="community-section-kicker">New to the board?</p>
-          <h2 id="communityUseTitle">What you can do here</h2>
-        </div>
-        <p>Find posts about everyday life in Germany, including buying and selling, questions, making connections and events.</p>
-      </div>
-      <div class="community-use-cases" aria-label="What you can post">
-        <article class="community-use-card">
-          <h3>For sale and giveaways</h3>
-          <p>Furniture, appliances, baby items and more</p>
-        </article>
-        <article class="community-use-card">
-          <h3>Questions and advice</h3>
-          <p>Local authorities, insurance, Kita, housing and more</p>
-        </article>
-        <article class="community-use-card">
-          <h3>Friends and connections</h3>
-          <p>Local meetups, shared interests and family connections</p>
-        </article>
-        <article class="community-use-card">
-          <h3>Events</h3>
-          <p>Meetups, study groups, dinners and more</p>
-        </article>
-        <article class="community-use-card">
-          <h3>Lessons and part-time work</h3>
-          <p>Languages, tutoring, one-off jobs and more</p>
-        </article>
-      </div>
-    </section>
-
-    <div class="marketplace-layout jc-directory-layout">
-      <aside class="filter-bar jc-control-panel jc-directory-sidebar" aria-label="Search and filters">
-        <div class="filter-panel-heading">
-          <h2>Filters</h2>
-          <button class="chip-button reset-button" type="button" id="clearFilters">Reset</button>
-        </div>
-        <p class="filter-panel-helper">Filter by country, area or type of post.</p>
-        <div class="filter-grid">
+          <div class="listing-region">
           <div class="filter-row area-filter-row">
             <label class="filter-label" for="countryFilter">Country</label>
             <select class="select" id="countryFilter" aria-label="Filter by country">
@@ -241,6 +190,17 @@
             </select>
             <p id="regionFilterHint" class="filter-control-hint" aria-live="polite">Choose a country first</p>
           </div>
+          </div>
+    </div>
+
+    <div class="marketplace-layout jc-directory-layout">
+      <aside class="filter-bar jc-control-panel jc-directory-sidebar" aria-label="Search and filters">
+        <div class="filter-panel-heading">
+          <h2>Filters</h2>
+          <button class="chip-button reset-button" type="button" id="clearFilters">Reset</button>
+        </div>
+        <p class="filter-panel-helper">Filter by country, area or type of post.</p>
+        <div class="filter-grid">
           <div class="filter-row">
             <span class="filter-label">Post status</span>
             <div class="filter-rail status-rail jc-chip-group" id="statusRail" aria-label="Filter by post status">
@@ -485,6 +445,20 @@ Showing 7 public posts.
       </div>
     </section>
 
+            <p class="community-cta-helper">
+              J-Connect Germany does not ask for login details, bank information or government-issued ID numbers. Email addresses are not made public and are used only for post-related communication and management.
+              <a href="/germany/en/privacy/">Privacy</a>・<a href="/germany/en/terms/">Terms of use</a>・<a href="/germany/en/impressum/">Legal notice</a>
+            </p>
+        <aside class="hero-insight hero-safety" aria-label="Using the board safely">
+          <div class="safety-summary">Using the board safely</div>
+          <ul class="safety-list">
+            <li>Share only the personal information you need to</li>
+            <li>Meet in a public place for handovers</li>
+            <li>Report suspicious posts</li>
+            <li>Check financial arrangements yourself</li>
+          </ul>
+          <p class="result-text">J-Connect does not guarantee posts or transactions. Discuss the terms and handover arrangements carefully with the other party.</p>
+        </aside>
   </main>
 
   <div class="modal-shell" id="detailModal" role="dialog" aria-modal="true" aria-label="Post details" aria-hidden="true">
@@ -595,7 +569,7 @@ Showing 7 public posts.
       const url = new URL(location.href);
       if (state.postType === "すべて") url.searchParams.delete("post_type");
       else url.searchParams.set("post_type", state.postType);
-      history.replaceState(history.state, "", url);
+      if (url.href !== location.href) history.pushState(history.state, "", url);
       window.dispatchEvent(new Event("jconnect:header-filter"));
     }
     const SUBCATEGORIES = ["すべて", ...new Set(Object.values(SUBCATEGORY_OPTIONS).flat())];
@@ -1940,11 +1914,17 @@ Showing 7 public posts.
     });
     document.querySelectorAll("[data-close-modal]").forEach((item) => item.addEventListener("click", () => closeDetail(true)));
     window.addEventListener("hashchange", syncHashDetail);
-    window.addEventListener("popstate", () => {
-      state.postType = postTypeFromUrl();
-      state.subcategory = "すべて";
-      applyFilters();
-    });
+    function restorePostType() {
+      const type = postTypeFromUrl();
+      if (type !== state.postType) {
+        state.postType = type;
+        state.subcategory = "すべて";
+        state.showAllSubcategories = false;
+        applyFilters();
+      }
+    }
+    window.addEventListener("popstate", restorePostType);
+    window.addEventListener("jconnect:header-filter", restorePostType);
     window.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && els.modal.classList.contains("open")) closeDetail(true);
       else trapModalFocus(event);

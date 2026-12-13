@@ -540,11 +540,13 @@ function validateHubs(datasets) {
     const html = readText(config.hubPath);
     const markerContent = extractMarker(html, config.gridMarker);
     const travelHtml = type === 'living' ? readText('germany/ja/living/travel/index.html') : '';
+    const scopedTravelUrls = new Set([...markerContent.matchAll(/<article data-living-card hidden [^>]*data-category="観光"[^>]*>\s*<a [^>]*href="([^"]+)"/g)]
+      .map(([, url]) => url));
 
     for (const item of items.filter((entry) => entry.published === true && entry.hub_visible === true)) {
       if (type === 'living' && item.category === '観光') {
         if (!travelHtml.includes(`href="${item.url}"`)) problems.push(`観光・旅行一覧に公開記事がありません: ${item.url}`);
-        if (markerContent.includes(item.url)) problems.push(`生活・手続き一覧に観光記事が重複しています: ${item.url}`);
+        if (!scopedTravelUrls.has(item.url)) problems.push(`暮らしの観光・行事カテゴリに公開記事がありません: ${item.url}`);
       } else if (!html.includes(item.url)) {
         problems.push(`${config.hubPath} missing published hub item: ${item.url}`);
       }

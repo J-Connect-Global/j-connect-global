@@ -64,12 +64,18 @@ function initNewsSection() {
   const filters = Array.from(hub.querySelectorAll("[data-news-filter]"));
   const cards = Array.from(grid.querySelectorAll("[data-news-card]"));
   const totalCount = cards.length;
+  const filterCount = hub.querySelector("[data-news-filter-count]");
 
-  setupViewToggle(hub.querySelector('[data-view-toggle="news"]'), grid);
-  setupLinkedCards(cards, (card) => {
-    const link = card.querySelector('a[href]');
-    return link ? link.getAttribute("href") : "";
-  });
+  const toggle = hub.querySelector('[data-view-toggle="news"]');
+  const buttons = [...toggle.querySelectorAll('[data-view-mode]')];
+  const views = window.JConnectListViews;
+  const setView = mode => views.apply(grid, mode, buttons);
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const url = new URL(location.href);
+    url.searchParams.set('view', button.dataset.viewMode);
+    history.replaceState(history.state, '', url);
+    setView(button.dataset.viewMode);
+  }));
 
   function activeFilters() {
     return {
@@ -104,6 +110,8 @@ function initNewsSection() {
     cards.forEach((card) => setCardVisibility(card, filtered.includes(card)));
 
     const hasFilters = hasActiveFilter(state);
+    const selected = filters.filter(filter => filter.value !== 'all').length;
+    filterCount.textContent = selected ? (isEnglishNewsHub() ? ` (${selected} selected)` : `（${selected}件を選択中）`) : '';
     if (count) {
       count.textContent = totalCount
         ? resultCount(totalCount, filtered.length)
@@ -127,17 +135,19 @@ function initNewsSection() {
 
   const categoryFilter = hub.querySelector('#newsCategoryFilter');
   function readCategory() {
-    const category = new URLSearchParams(location.search).get('news_category');
+    const params = new URLSearchParams(location.search);
+    const category = params.get('news_category');
     categoryFilter.value = [...categoryFilter.options].some(option => option.value === category) ? category : 'all';
+    setView(views.normalize(params.get('view'), categoryFilter.value === 'all' ? 'compact' : 'list'));
     updateNews();
   }
   function writeCategory() {
     const url = new URL(location.href);
     if (categoryFilter.value === 'all') url.searchParams.delete('news_category');
     else url.searchParams.set('news_category', categoryFilter.value);
-    history.replaceState(history.state, '', url);
+    url.searchParams.delete('view');
+    if (url.href !== location.href) history.pushState(history.state, '', url);
     window.dispatchEvent(new Event('jconnect:header-filter'));
-    updateNews();
   }
   function resetNewsFilters() {
     if (search) search.value = "";
@@ -153,6 +163,7 @@ function initNewsSection() {
   });
 
   window.addEventListener('popstate', readCategory);
+  window.addEventListener('jconnect:header-filter', readCategory);
   readCategory();
 }
 
@@ -324,31 +335,6 @@ function setupViewToggle(toggle, container) {
   if (!toggle || !container) return;
   const active = toggle.querySelector('[aria-pressed="true"]');
   window.JConnectListViews.bind(toggle, container, active?.dataset.viewMode);
-}
-
-function setupLinkedCards(cards, getHref) {
-  cards.forEach((card) => {
-    const href = getHref(card);
-    if (!href) return;
-    card.setAttribute("role", "link");
-    card.setAttribute("tabindex", "0");
-    if (!card.getAttribute("aria-label")) {
-      const heading = card.querySelector("h3")?.textContent.trim();
-      card.setAttribute("aria-label", heading || card.dataset.title || card.textContent.trim());
-    }
-
-    card.addEventListener("click", (event) => {
-      if (event.defaultPrevented || event.target.closest("a, button, input, select, textarea, label, [role='button']")) return;
-      window.location.href = href;
-    });
-
-    card.addEventListener("keydown", (event) => {
-      if (event.defaultPrevented || event.target.closest("a, button, input, select, textarea, label, [role='button']")) return;
-      if (event.key !== "Enter" && event.key !== " ") return;
-      event.preventDefault();
-      window.location.href = href;
-    });
-  });
 }
 
 function setCardVisibility(card, isVisible) {

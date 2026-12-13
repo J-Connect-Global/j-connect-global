@@ -375,3 +375,5 @@ body.portal3-home .page-footer .footer-links a:hover{
   .footer-logo{height:52px}
   .page-footer .footer-links .footer-group:last-child{grid-column:1 / -1}
 }
+
+body .site-header .header-nav a:is([href="/germany/ja/learn-german/"], [href="/germany/en/learn-german/"]) { order:1; }

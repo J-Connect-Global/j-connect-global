@@ -109,7 +109,7 @@ test("Christmas follows the Home film controls and only appears with the shared 
 
 test("travel articles highlight Living and Trips and retain original URLs", async ({ page }) => {
   await openRoute(page, '/germany/ja/living/');
-  await expect(page.locator('[data-living-card][data-category="観光"]')).toHaveCount(0);
+  await expect(page.locator('[data-living-card][data-category="観光"]:visible')).toHaveCount(0);
   await expect(page.locator('[data-living-results]')).toHaveClass(/is-list-view/);
   await openRoute(page, '/germany/ja/living/travel/');
   await expect(page.locator('.category-browse-sidebar')).toBeVisible();

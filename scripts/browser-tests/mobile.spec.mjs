@@ -306,12 +306,13 @@ test("mobile legal disclosure remains readable in light and dark modes", async (
 test("phone filters start collapsed, keep keyword search open and report selections", async ({ page }) => {
   test.skip((page.viewportSize()?.width || 360) >= 760, "phone layout only");
   await openRoute(page, "/germany/ja/events/");
-  const toggle = page.locator(".news-events-filter-pane .jc-filter-toggle").first();
-  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  const filters = page.locator(".news-list-filters");
+  const toggle = filters.locator("summary");
+  await expect(filters).not.toHaveAttribute("open", "");
   await expect(page.locator("#newsSearch")).toBeVisible();
   await expect(page.locator("#newsCategoryFilter")).toBeHidden();
   await toggle.click();
-  await expect(toggle).toHaveAttribute("aria-expanded", "true");
+  await expect(filters).toHaveAttribute("open", "");
   await page.locator("#newsCategoryFilter").selectOption({ index: 1 });
   await toggle.click();
   await expect(toggle).toContainText("1件を選択中");

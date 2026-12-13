@@ -2242,7 +2242,7 @@ function updateHub(type, items) {
   const hubPath = config.hubPath;
   const features = readJson('content/registry/living-features.json');
   const priority = new Map(features.map((feature, index) => [feature.slug, index]));
-  const published = sortForHub(items).filter((item) => item.published && item.hub_visible && item.category !== '観光');
+  const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
   published.sort((a, b) => (priority.get(a.slug) ?? features.length) - (priority.get(b.slug) ?? features.length));
   const cards = published
     .map(item => renderLivingHubCard(item, features[priority.get(item.slug)]).replace(/^[ \t]+/gm, ''))
@@ -2307,35 +2307,6 @@ function renderEditionCard(item, { photo, alt, credit, meta, compact = false } =
 function renderEditionCredits(credits) {
   if (!credits.size) return '';
   return `<details class="edition-credits" id="edition-credits"><summary>写真の出典・利用条件</summary><ul>${[...credits.values()].map(credit => `<li>${credit}</li>`).join('')}</ul></details>`;
-}
-
-function renderNewsEdition(items) {
-  const credits = new Map();
-  const published = items.filter(item => item.published && item.hub_visible);
-  const events = published.filter(item => !['news', 'column'].includes(item.content_type));
-  const feature = readJson('content/registry/home-features.json').seasonal;
-  const preferred = events.find(item => item.slug === feature.slug);
-  const referenceDate = latestContentDate(published);
-  const upcoming = events.filter(item => item.home_visible && !getHomeEventDateInfo(item, referenceDate).past);
-  const hero = preferred || upcoming[0];
-  const previews = upcoming.filter(item => item.slug !== hero?.slug)
-    .map(item => ({ item, next: getHomeEventDateInfo(item, referenceDate).date }))
-    .filter(entry => entry.next)
-    .sort((a, b) => a.next.localeCompare(b.next) || a.item.home_order - b.item.home_order)
-    .slice(0, 3);
-  const news = homeNewsItems(published, 3);
-  const latest = news.map(item => renderEditionCard(item, { compact: true, meta: getPreferredHomeDateValue(item).slice(0, 10) }, credits)).join('\n');
-  const cards = previews.map(({ item }) => renderEditionCard(item, { meta: [item.event_date, item.city].filter(Boolean).join('・') }, credits)).join('\n');
-  return `${renderHubCrumb('ニュース・イベント')}
-    <div class="edition-intro"><div><h1>ドイツのニュース・イベント</h1><p>ドイツの最新ニュースと、日本語で読めるイベント情報をお届けします。</p></div>
-      <div class="edition-tabs" role="group" aria-label="表示する記事">${[['all','すべて'],['news','ニュース'],['events','イベント']].map(([value,label]) => `<button type="button" data-news-scope="${value}" aria-pressed="${value === 'all'}">${label}</button>`).join('')}</div>
-    </div>
-    ${renderEditionHero(hero, preferred ? feature : {}, 'イベント特集', credits)}
-    <div class="edition-news-sections">
-      <section id="hub-latest-news" aria-labelledby="editionNewsHeading"><div class="edition-heading"><h2 id="editionNewsHeading">最新ニュース</h2><a href="#news">ニュース一覧へ</a></div><div class="edition-row-list">${latest}</div></section>
-      <section id="hub-featured-events" aria-labelledby="editionEventsHeading"><div class="edition-heading"><h2 id="editionEventsHeading">注目のイベント</h2><a href="#events">イベント一覧へ</a></div><div class="edition-card-grid">${cards}</div></section>
-    </div>
-    ${renderEditionCredits(credits)}`;
 }
 
 const travelRegionOptions = [
@@ -2405,13 +2376,22 @@ function updateEventsHub(items) {
   const hubPath = config.hubPath;
   let html = readText(hubPath);
 
-  html = replaceMarkedDivContent(html, 'events-edition', /<div id="news-edition">/, renderNewsEdition(items), 2);
+  const feature = readJson('content/registry/home-features.json').seasonal;
+  const featuredEvent = items.find(item => item.published && item.hub_visible && item.slug === feature.slug);
+  const credits = new Map();
+  const featuredCard = featuredEvent ? renderEditionCard(featuredEvent, {
+    photo: feature.image,
+    alt: feature.image_alt,
+    credit: feature.credit,
+    compact: true
+  }, credits) : '';
+  html = replaceMarkedDivContent(html, 'events-feature', /<div class="edition-row-list" id="event-feature">/,
+    [featuredCard, renderEditionCredits(credits)].filter(Boolean).join('\n'), 0);
   const eventCards = sortForHub(items)
     .filter((item) => item.published && item.hub_visible && !['news', 'column'].includes(item.content_type))
     .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
-  const newsCards = sortForHub(items)
-    .filter((item) => item.published && item.content_type === 'news')
+  const newsCards = homeNewsItems(items, items.length)
     .map(item => renderManualNewsHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const columnCards = sortForHub(items)
@@ -2429,7 +2409,7 @@ function updateEventsHub(items) {
   html = replaceMarkedDivContent(
     html,
     'events-news-grid',
-    /<div class="news-card-grid news-events-grid is-list-view" id="newsGrid"[^>]*>/,
+    /<div class="news-card-grid news-events-grid is-list-view is-compact-view" id="newsGrid"[^>]*>/,
     newsCards,
     0
   );
@@ -2642,7 +2622,7 @@ function renderLivingHubCard(item, feature) {
     ? `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(feature.image, feature.alt, 'article-card-image')}></div>`
     : renderCardMedia(item, 'living');
   const [shortTitle, subtitle] = item.title.split('｜');
-  return `<article data-living-card data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}">
+  return `<article data-living-card${item.category === '観光' ? ' hidden' : ''} data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}">
   <a class="life-card-link" href="${escapeAttribute(item.url)}" aria-label="${escapeAttribute(item.title)}">
     <div class="life-media">${media}</div>
     <div class="life-card-copy"><h3>${escapeHtml(shortTitle)}</h3><p>${escapeHtml(subtitle || item.summary)}</p></div>
@@ -2698,17 +2678,14 @@ function renderManualNewsHubCard(item) {
     item.area || item.city || 'ドイツ全体',
     'J-Connect解説'
   ];
-  const meta = [
-    `公開: ${item.published_at || ''}`
-  ].filter(Boolean);
+  const date = getPreferredHomeDateValue(item).slice(0, 10);
 
-  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-area="${escapeAttribute(newsFilters.area.join(' '))}" data-news-type="${escapeAttribute(newsFilters.type.join(' '))}" data-news-date="${escapeAttribute(item.published_at || '')}">
+  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-area="${escapeAttribute(newsFilters.area.join(' '))}" data-news-type="${escapeAttribute(newsFilters.type.join(' '))}" data-news-date="${escapeAttribute(date)}">
 ${media ? indent(media, 2) : ''}
   <div class="news-card__badges">${badges.map((badge) => `<span>${escapeHtml(badge)}</span>`).join('')}</div>
-  <h3>${escapeHtml(item.title)}</h3>
+  <h3><a href="${escapeAttribute(item.url)}">${escapeHtml(item.title)}</a></h3>
   <p>${escapeHtml(item.summary)}</p>
-  <div class="news-card__meta">${meta.map((entry) => `<span>${escapeHtml(entry)}</span>`).join('')}</div>
-  <a href="${escapeAttribute(item.url)}">解説を読む</a>
+  <div class="news-card__meta"><time datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time></div>
 </article>`;
 }
 

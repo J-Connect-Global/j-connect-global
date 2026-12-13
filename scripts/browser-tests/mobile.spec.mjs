@@ -316,21 +316,30 @@ test("phone news offers a period filter without a collapsible panel", async ({ p
   await assertNoHorizontalOverflow(page);
 });
 
-test("phone living guide switches from cards to a compact list and reveals more in steps", async ({ page }) => {
+test("phone living guide switches among all three catalogue layouts and filters by keyword", async ({ page }) => {
   test.skip((page.viewportSize()?.width || 360) >= 760, "phone layout only");
   await openRoute(page, "/germany/ja/living/");
   const grid = page.locator(".living-column-grid");
   await expect(grid).toHaveClass(/is-list-view/);
   await page.locator('[data-living-view="grid"]').click();
   await expect(grid).toHaveClass(/is-grid-view/);
+  await page.locator('[data-living-view="compact"]').click();
+  await expect(grid).toHaveClass(/is-compact-view/);
+  const cards = grid.locator(":scope > [data-living-card]");
+  const visibleCards = grid.locator(":scope > [data-living-card]:visible");
+  const count = await cards.count();
+  expect(count).toBeGreaterThan(12);
+  await expect(visibleCards).toHaveCount(count);
+  await expect(page.locator('[data-living-count]')).toHaveText(`${count}件中${count}件を表示しています`);
+  const search = page.locator('[data-living-hub] input[name="q"]');
+  await search.fill("住民登録");
+  const filteredCount = await visibleCards.count();
+  expect(filteredCount).toBeGreaterThan(0);
+  expect(filteredCount).toBeLessThan(count);
+  await expect(page.locator('[data-living-count]')).toHaveText(`${count}件中${filteredCount}件を表示しています`);
   await page.locator('[data-living-view="list"]').click();
   await expect(grid).toHaveClass(/is-list-view/);
-  const visibleCards = grid.locator(":scope > [data-living-card]:visible");
-  await expect(visibleCards).toHaveCount(12);
-  const more = page.locator(".living-column-grid + .jc-show-more");
-  await expect(more).toContainText("もっと見る");
-  await more.click();
-  await expect(visibleCards).toHaveCount(24);
+  await expect(visibleCards).toHaveCount(filteredCount);
   await assertNoHorizontalOverflow(page);
 });
 

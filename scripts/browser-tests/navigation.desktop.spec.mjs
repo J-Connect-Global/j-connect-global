@@ -95,6 +95,10 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
           await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
           expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${lang} ${width}px ${theme} ${route}`).toBe(true);
           if (route === 'events/') {
+            const buttons = page.locator('[data-view-toggle="news"] button');
+            expect(await buttons.evaluateAll(items => items.every(
+              button => button.scrollWidth <= button.clientWidth + 1
+            ))).toBe(true);
             const row = page.locator('#newsGrid [data-news-card]').first();
             const date = row.locator('time');
             const classification = row.locator('.news-card__badges span').first();

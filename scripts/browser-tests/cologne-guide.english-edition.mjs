@@ -321,8 +321,7 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('xpath=preceding-sibling::*[1]')).toHaveJSProperty('tagName', 'H3');
       await expect(figure.locator('xpath=preceding-sibling::*[1]')).not.toHaveText(/^[①-⑧]/);
     }
-    // Load and decode every article image, including map icons and lazy food/activity images,
-    // so the full-page screenshots can be reviewed without unloaded placeholders.
+    // Load and decode the illustrated map, map icons and lazy food/activity images.
     const images = page.locator('.article-hero-image, .article-body img:visible');
     for (const image of await images.all()) {
       await image.scrollIntoViewIfNeeded();
@@ -349,7 +348,7 @@ for (const edition of ['ja', 'en']) {
     await expect(relatedGuide).toBeVisible();
     expect((await page.request.get(`/germany/${edition}/events/columns/christmas-market-food-guide/`)).ok()).toBe(true);
     await scrollToTop(page);
-    await page.screenshot({ path: testInfo.outputPath(`cologne-${edition}-${testInfo.project.name}.png`), fullPage: true });
+    await page.screenshot({ path: testInfo.outputPath(`cologne-${edition}-${testInfo.project.name}.png`), scale: 'css' });
   });
 }
 

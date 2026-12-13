@@ -8,38 +8,55 @@ summary: "ケルンのクリスマスマーケット2026は大聖堂前が12月2
 official_sources:
   - title: "大聖堂前：主催者公式案内"
     url: "https://www.koelnerweihnachtsmarkt.com/de/"
+    group: "old-town"
   - title: "天使の市場：主催者公式案内"
     url: "https://www.markt-der-engel.de/"
+    group: "markets"
   - title: "旧市街：日程・地図・アクセス"
     url: "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+    group: "old-town"
   - title: "旧市街：スケート料金・営業時間"
     url: "https://www.heinzels-wintermaerchen.de/eislaufen/"
+    group: "old-town"
   - title: "ニコラウス村：主催者公式案内"
     url: "https://nikolausdorf.com/"
+    group: "markets"
   - title: "港マーケット：日程・設備・アクセス"
     url: "https://hafen-weihnachtsmarkt.de/de/besuch"
+    group: "markets"
   - title: "港マーケット：観覧車・子ども向け体験（2026年12月5日確認）"
     url: "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
+    group: "travel"
   - title: "チョコレート博物館：製造見学・試食（2026年12月5日確認）"
     url: "https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/"
+    group: "travel"
   - title: "シュタットガルテン：主催者公式案内"
     url: "https://www.weihnachtsmarkt-stadtgarten.de/"
+    group: "markets"
   - title: "HEAVENUE：主催者公式案内"
     url: "https://www.heavenue.de/"
+    group: "markets"
   - title: "ケルン観光局：MediaParkのサンタ市場"
     url: "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt"
+    group: "markets"
   - title: "ケルン観光局：シュタットガルテン・HEAVENUEなど"
     url: "https://magazin.koelntourismus.de/koelle/weihnachtsmaerkte-koeln-2026/"
+    group: "markets"
   - title: "KVB：Park & Rideの利用条件"
     url: "https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html"
+    group: "travel"
   - title: "ケルン市：大聖堂北側の工事と歩行者迂回"
     url: "https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung"
+    group: "travel"
   - title: "大聖堂前：2026年版の屋台・トイレ地図"
     url: "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf"
+    group: "old-town"
   - title: "大聖堂前：2026年の見どころとマグカップ写真"
     url: "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf"
+    group: "old-town"
   - title: "Bimmelbahn：クリスマスマーケット・エクスプレス"
     url: "https://www.bimmelbahnen.de/"
+    group: "travel"
 related_articles: ["christmas-post-germany-to-japan-2026", "christmas-markets-duesseldorf", "aachen-christmas-market-2026-guide", "gluehwein-christmas-market-guide", "cologne-cathedral-632-years", "nrw-christmas-opening-hours-2026", "nuremberg-christkindlesmarkt-2026-guide", "christmas-market-food-guide", "nrw-ice-rinks-winter-2026-27"]
 city: "ケルン"
 location: "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか"
@@ -70,18 +87,18 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 大聖堂前は12月23日まで。港マーケットとホイマルクトは12月24・25日に休業し、26日に再開します。
 
-:::article-info
-| 会場 | 開催期間 | 通常営業時間・例外 |
-| --- | --- | --- |
-| ① ケルン大聖堂前（Roncalliplatz） | 11/16〜12/23 | 日〜水11:00–21:00、木・金11:00–22:00、土10:00–22:00。11/22休業 |
-| ② アルター・マルクト（Alter Markt） | 11/23〜12/23 | 毎日11:00–22:00 |
-| ③ ホイマルクト（Heumarkt） | 11/23〜2027/1/10 | 11:00–22:00、12/26以降11:00–21:00。12/24・25休業 |
-| ④ チョコレート博物館前（港マーケット） | 11/13〜12/23、12/26〜2027/1/3 | 日〜木11:00–21:00、金・土11:00–22:00。11/15は13時、11/22は18時開場。12/24・25休業、12/31は20:00まで |
-| ⑤ 天使の市場（Neumarkt） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 |
-| ⑥ ニコラウス村（Rudolfplatz） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 |
-| ⑦ シュタットガルテン（Stadtgarten） | 11/13〜12/23 | 月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場 |
-| ⑧ メディアパーク（サンタ市場） | 11/19〜12/23 | 月〜土12:00–22:00、日12:00–21:00（主催者発表）。観光局の日別案内とは異なる場合があるため、主催者の最新情報を優先。 |
-| ⑨ HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業 |
+:::cologne-market-schedule
+| 会場 | 開催期間 | 通常営業時間・例外 | 地図 |
+| --- | --- | --- | --- |
+| ① ケルン大聖堂前（Roncalliplatz） | 11/16〜12/23 | 日〜水11:00–21:00、木・金11:00–22:00、土10:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln) |
+| ② アルター・マルクト（Alter Markt） | 11/23〜12/23 | 毎日11:00–22:00 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln) |
+| ③ ホイマルクト（Heumarkt） | 11/23〜2027/1/10 | 11:00–22:00、12/26以降11:00–21:00。12/24・25休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln) |
+| ④ チョコレート博物館前（港マーケット） | 11/13〜12/23、12/26〜2027/1/3 | 日〜木11:00–21:00、金・土11:00–22:00。11/15は13時、11/22は18時開場。12/24・25休業、12/31は20:00まで | [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) |
+| ⑤ 天使の市場（Neumarkt） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) |
+| ⑥ ニコラウス村（Rudolfplatz） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) |
+| ⑦ シュタットガルテン（Stadtgarten） | 11/13〜12/23 | 月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) |
+| ⑧ メディアパーク（サンタ市場） | 11/19〜12/23 | 月〜土12:00–22:00、日12:00–21:00（主催者発表）。観光局の日別案内とは異なる場合があるため、主催者の最新情報を優先。 | [Google マップ](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) |
+| ⑨ HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) |
 :::
 
 天使の市場とニコラウス村では通常、グリューワインの屋台が1時間長く営業します。11月22日のTotensonntagは会場によって休業・短縮営業が異なります。
@@ -98,27 +115,27 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ## 会場マップと徒歩アクセス
 
-主な会場はライン川の西岸に集中しています。中央駅から南に旧市街と港、西にノイマルクトとルドルフ広場があります。地図の番号は本文と共通で、Google マップには⑨ HEAVENUEを含む9会場を掲載しています。
+主な会場はライン川の西岸に集中しています。中央駅から南に旧市街と港、西にノイマルクトとルドルフ広場があります。どちらの地図も本文と同じ番号で、⑨ HEAVENUEを含む9会場を表示しています。
 
 :::cologne-market-map
-![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は各会場の見出しにある地図アイコンから確認できます。")
+![ケルン中央駅と、大聖堂前・旧市街・港・⑨ HEAVENUEを含む9会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は各会場の見出しにある地図アイコンから確認できます。")
 :::
 
 [初めての3時間コース](#初めての3時間コース) ／ [子連れコース](#子連れコース) ／ [12月26日以降のコース](#12月26日以降のコース)
 
-最寄り駅・停留所と、子連れでの過ごしやすさ、写真、乗り物やショーなどの体験を比較できます。点が多いほど、その目的に向いています（編集部評価）。
+遊びには、スケート、観覧車やメリーゴーランド、ステージなどを含みます。
 
-| 行き先 | 最寄り駅・停留所 | 🧒 子連れ | 📷 写真 | 🎡 体験 |
-| --- | --- | --- | --- | --- |
-| ① ケルン大聖堂前 | [Dom/Hbf](https://www.google.com/maps/search/?api=1&query=Dom%2FHbf+K%C3%B6ln+Haltestelle) | 2/3 | 3/3 | 2/3 |
-| ② アルター・マルクト | [Rathaus](https://www.google.com/maps/search/?api=1&query=Rathaus+K%C3%B6ln+Haltestelle) | 3/3 | 3/3 | 2/3 |
-| ③ ホイマルクト | [Heumarkt](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln+Haltestelle) | 3/3 | 3/3 | 3/3 |
-| ④ チョコレート博物館前 | [Schokoladenmuseum](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln+Haltestelle) | 3/3 | 3/3 | 3/3 |
-| ⑤ 天使の市場 | [Neumarkt](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln+Haltestelle) | 2/3 | 3/3 | 2/3 |
-| ⑥ ニコラウス村 | [Rudolfplatz](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln+Haltestelle) | 3/3 | 2/3 | 2/3 |
-| ⑦ シュタットガルテン | [Hans-Böckler-Platz/Bf West](https://www.google.com/maps/search/?api=1&query=Hans-B%C3%B6ckler-Platz%2FBf+West+K%C3%B6ln+Haltestelle) | 2/3 | 2/3 | 1/3 |
-| ⑧ メディアパーク | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=Christophstra%C3%9Fe%2FMediapark+K%C3%B6ln+Haltestelle) | 3/3 | 2/3 | 3/3 |
-| ⑨ HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln+Haltestelle) | 1/3 | 3/3 | 3/3 |
+| 行き先 | ひとことで | 地図 | 写真 | 遊び | お土産 | 子連れ |
+| --- | --- | --- | --- | --- | --- | --- |
+| ① ケルン大聖堂前 | 大聖堂と光の天幕の夜景 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln) | 3/3 | 2/3 | 3/3 | 2/3 |
+| ② アルター・マルクト | 小人の物語と職人の手仕事 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln) | 3/3 | 2/3 | 3/3 | 3/3 |
+| ③ ホイマルクト | 旧市街の屋外スケート | [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln) | 3/3 | 3/3 | 2/3 | 3/3 |
+| ④ チョコレート博物館前 | ライン川の夜景と大観覧車 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) | 3/3 | 3/3 | 2/3 | 3/3 |
+| ⑤ 天使の市場 | 白い星のイルミネーション | [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) | 3/3 | 2/3 | 3/3 | 2/3 |
+| ⑥ ニコラウス村 | 中世の城門と木組みの村 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) | 2/3 | 2/3 | 2/3 | 3/3 |
+| ⑦ シュタットガルテン | 地元作家の雑貨と手工芸 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) | 2/3 | 1/3 | 3/3 | 2/3 |
+| ⑧ メディアパーク | 池のほとりのサンタ市場 | [Google マップ](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) | 2/3 | 3/3 | 2/3 | 3/3 |
+| ⑨ HEAVENUE | ピンクの照明とドラァグショー | [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) | 3/3 | 3/3 | 1/3 | 1/3 |
 
 :::cologne-market-video
 
@@ -212,7 +229,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [主催者の営業時間](https://santas-weihnachtsmarkt.de/oeffnungszeiten/) ／ [MediaPark公式案内](https://www.mediapark.de/en/veranstaltungen/santas-weihnachtsmarkt/)
 
-## ⑨ 追加会場：HEAVENUE [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln)
+### ⑨ HEAVENUE（Friesenplatz）：ピンクの照明とドラァグショー [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln)
 
 ![HEAVENUEのピンクの照明と緑色に光る噴水](/assets/images/events/cologne-heavenue-real-20261205.webp "HEAVENUEのパステル色の屋台とカラフルな照明。")
 

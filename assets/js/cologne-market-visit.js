@@ -1,10 +1,8 @@
 (() => {
-  const map = document.querySelector('[data-cologne-map]');
-  if (map) {
-    const switches = map.querySelector('[data-map-switches]');
+  function wireTabs(widget, onChange = () => {}) {
+    const switches = widget.querySelector('[role="tablist"]');
     const tabs = [...switches.querySelectorAll('[role="tab"]')];
     const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-    const media = map.querySelector('[data-map-media]');
 
     function activate(tab) {
       for (const [index, control] of tabs.entries()) {
@@ -13,17 +11,7 @@
         control.tabIndex = selected ? 0 : -1;
         panels[index].hidden = !selected;
       }
-
-      if (panels[1].hidden || media.firstElementChild) return;
-      const frame = document.createElement('iframe');
-      frame.title = media.getAttribute('aria-label');
-      frame.loading = 'lazy';
-      frame.referrerPolicy = 'no-referrer';
-      frame.allowFullscreen = true;
-      const source = new URL(media.dataset.src);
-      source.searchParams.set('hl', document.documentElement.lang);
-      frame.src = source.href;
-      media.append(frame);
+      onChange(tabs.indexOf(tab));
     }
 
     switches.hidden = false;
@@ -38,6 +26,160 @@
         activate(target);
       });
     }
+  }
+
+  function renderTimeline(schedule) {
+    const chart = schedule.querySelector('.cologne-timeline');
+    const body = chart.tBodies[0];
+    if (body.rows.length) return;
+
+    const english = document.documentElement.lang === 'en';
+    const locale = english ? 'en-GB' : 'ja-JP';
+    const dayMs = 86_400_000;
+    const dayNumber = iso => Date.parse(iso + 'T00:00:00Z') / dayMs;
+    const periods = JSON.parse(schedule.dataset.cologneSchedule).map(period => period.map(dayNumber));
+    const first = Math.min(...periods.map(([start]) => start));
+    const last = Math.max(...periods.map(([, end]) => end));
+    const monday = first - (new Date(first * dayMs).getUTCDay() + 6) % 7;
+    const visibleDays = last - monday + 1;
+    const position = day => day - monday + 1;
+    const days = Array.from({ length: visibleDays }, (_, index) => new Date((monday + index) * dayMs));
+    const christmas = [...new Set(periods.flatMap(period => period.slice(2)))].filter(day => {
+      const date = days[day - monday];
+      return date.getUTCMonth() === 11 && [24, 25].includes(date.getUTCDate());
+    }).sort((a, b) => a - b);
+
+    function add(parent, tag, className = '', label = '') {
+      const element = document.createElement(tag);
+      if (className) element.className = className;
+      if (label) element.textContent = label;
+      parent.append(element);
+      return element;
+    }
+
+    function addClosure(parent, day) {
+      const closed = add(parent, 'span', 'cologne-timeline-closed');
+      closed.style.gridColumn = position(day);
+      closed.setAttribute('aria-hidden', 'true');
+    }
+
+    const shortDate = date => `${date.getUTCMonth() + 1}/${date.getUTCDate()}`;
+    function addTime(parent, date) {
+      const label = add(parent, 'time', '', shortDate(date));
+      label.dateTime = date.toISOString().slice(0, 10);
+      return label;
+    }
+
+    chart.style.setProperty('--timeline-days', visibleDays);
+    const months = chart.querySelector('.cologne-timeline-months');
+    const weeks = chart.querySelector('.cologne-timeline-weeks');
+    christmas.forEach(day => addClosure(weeks, day));
+    for (const [index, date] of days.entries()) {
+      if (index % 7 === 0) {
+        addTime(weeks, date).style.gridColumn = `${index + 1} / span ${Math.min(7, visibleDays - index)}`;
+      }
+      if (index > 0 && date.getUTCMonth() === days[index - 1].getUTCMonth()) continue;
+      const nextMonth = days.findIndex((entry, offset) => offset > index && entry.getUTCMonth() !== date.getUTCMonth());
+      const monthSpan = (nextMonth < 0 ? visibleDays : nextMonth) - index;
+      const year = date.getUTCFullYear() === days[0].getUTCFullYear() ? {} : { year: 'numeric' };
+      const label = new Intl.DateTimeFormat(locale, { month: 'long', ...year, timeZone: 'UTC' }).format(date);
+      add(months, 'span', '', label).style.gridColumn = `${index + 1} / span ${monthSpan}`;
+    }
+    if (christmas.length) {
+      const label = add(weeks, 'span', 'cologne-timeline-holiday-label', english ? 'Closed 24–25 Dec' : '12/24・25 休業');
+      label.style.left = `${(position(christmas[0]) - .5 + (christmas.length - 1) / 2) / visibleDays * 100}%`;
+    }
+
+    const timetableRows = schedule.querySelectorAll('#cologne-schedule-table tbody tr');
+    for (const [index, [start, end, ...closures]] of periods.entries()) {
+      const source = timetableRows[index];
+      const row = body.insertRow();
+      const longName = source.cells[0].textContent.trim();
+      const shortName = index === 3 ? (english ? '④ Harbour Market' : '④ 港マーケット') : longName.split(/[（(]/)[0].trim();
+      const name = add(row, 'th', '', shortName);
+      name.scope = 'row';
+      name.id = `cologne-timeline-venue-${index + 1}`;
+      const track = add(row.insertCell(), 'div', 'cologne-timeline-track');
+      for (const day of new Set([...christmas, ...closures])) addClosure(track, day);
+
+      let left = start;
+      for (const closed of [...closures.sort((a, b) => a - b), end + 1]) {
+        if (closed > left) {
+          const begin = days[left - monday];
+          const finish = days[closed - 1 - monday];
+          const late = left > christmas.at(-1);
+          const bar = add(track, 'span', late ? 'cologne-timeline-bar cologne-timeline-bar--late' : 'cologne-timeline-bar');
+          bar.style.gridColumn = `${position(left)} / ${position(closed)}`;
+          bar.title = `${shortDate(begin)}–${shortDate(finish)}`;
+          bar.setAttribute('role', 'img');
+          bar.setAttribute('aria-label', bar.title);
+          addTime(bar, begin).setAttribute('aria-hidden', 'true');
+          if (late) addTime(bar, finish).setAttribute('aria-hidden', 'true');
+        }
+        left = closed + 1;
+      }
+      const mapLink = source.cells[3].querySelector('a').cloneNode(true);
+      mapLink.setAttribute('aria-describedby', name.id);
+      row.insertCell().append(mapLink);
+    }
+  }
+
+  function showPinInImagePreview(map) {
+    const pin = map.querySelector('[data-article-image-overlay]');
+    const fullImage = pin.closest('a').href;
+    const overlay = document.createElement('div');
+    overlay.className = 'cologne-lightbox-overlay';
+    overlay.append(pin.cloneNode(true));
+
+    function connect() {
+      const canvas = document.querySelector('#jc-article-image-dialog .jc-article-lightbox-canvas');
+      if (!canvas) return false;
+
+      function align() {
+        const image = canvas.querySelector('img');
+        if (!image || image.hidden || image.src !== fullImage) return;
+        if (overlay.parentElement !== canvas) canvas.append(overlay);
+        const bounds = image.getBoundingClientRect();
+        const canvasBounds = canvas.getBoundingClientRect();
+        overlay.style.left = `${bounds.left - canvasBounds.left}px`;
+        overlay.style.top = `${bounds.top - canvasBounds.top}px`;
+        overlay.style.width = `${bounds.width}px`;
+        overlay.style.height = `${bounds.height}px`;
+      }
+
+      new MutationObserver(align).observe(canvas, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
+      if ('ResizeObserver' in window) new ResizeObserver(align).observe(canvas);
+      align();
+      return true;
+    }
+
+    if (!connect()) {
+      const observer = new MutationObserver(() => {
+        if (connect()) observer.disconnect();
+      });
+      observer.observe(document.body, { childList: true });
+    }
+  }
+
+  const schedule = document.querySelector('[data-cologne-schedule]');
+  if (schedule) wireTabs(schedule, mode => { if (mode === 1) renderTimeline(schedule); });
+
+  const map = document.querySelector('[data-cologne-map]');
+  if (map) {
+    showPinInImagePreview(map);
+    const media = map.querySelector('[data-map-media]');
+    wireTabs(map, mode => {
+      if (mode !== 1 || media.firstElementChild) return;
+      const frame = document.createElement('iframe');
+      frame.title = media.getAttribute('aria-label');
+      frame.loading = 'lazy';
+      frame.referrerPolicy = 'no-referrer';
+      frame.allowFullscreen = true;
+      const source = new URL(media.dataset.src);
+      source.searchParams.set('hl', document.documentElement.lang);
+      frame.src = source.href;
+      media.append(frame);
+    });
   }
 
   const video = document.querySelector('[data-cologne-video]');

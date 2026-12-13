@@ -6204,71 +6204,88 @@
     "official_sources": [
       {
         "title": "大聖堂前：主催者公式案内",
-        "url": "https://www.koelnerweihnachtsmarkt.com/de/"
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/",
+        "group": "old-town"
       },
       {
         "title": "天使の市場：主催者公式案内",
-        "url": "https://www.markt-der-engel.de/"
+        "url": "https://www.markt-der-engel.de/",
+        "group": "markets"
       },
       {
         "title": "旧市街：日程・地図・アクセス",
-        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/",
+        "group": "old-town"
       },
       {
         "title": "旧市街：スケート料金・営業時間",
-        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/"
+        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/",
+        "group": "old-town"
       },
       {
         "title": "ニコラウス村：主催者公式案内",
-        "url": "https://nikolausdorf.com/"
+        "url": "https://nikolausdorf.com/",
+        "group": "markets"
       },
       {
         "title": "港マーケット：日程・設備・アクセス",
-        "url": "https://hafen-weihnachtsmarkt.de/de/besuch"
+        "url": "https://hafen-weihnachtsmarkt.de/de/besuch",
+        "group": "markets"
       },
       {
         "title": "港マーケット：観覧車・子ども向け体験（2026年12月5日確認）",
-        "url": "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
+        "url": "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten",
+        "group": "travel"
       },
       {
         "title": "チョコレート博物館：製造見学・試食（2026年12月5日確認）",
-        "url": "https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/"
+        "url": "https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/",
+        "group": "travel"
       },
       {
         "title": "シュタットガルテン：主催者公式案内",
-        "url": "https://www.weihnachtsmarkt-stadtgarten.de/"
+        "url": "https://www.weihnachtsmarkt-stadtgarten.de/",
+        "group": "markets"
       },
       {
         "title": "HEAVENUE：主催者公式案内",
-        "url": "https://www.heavenue.de/"
+        "url": "https://www.heavenue.de/",
+        "group": "markets"
       },
       {
         "title": "ケルン観光局：MediaParkのサンタ市場",
-        "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt"
+        "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt",
+        "group": "markets"
       },
       {
         "title": "ケルン観光局：シュタットガルテン・HEAVENUEなど",
-        "url": "https://magazin.koelntourismus.de/koelle/weihnachtsmaerkte-koeln-2026/"
+        "url": "https://magazin.koelntourismus.de/koelle/weihnachtsmaerkte-koeln-2026/",
+        "group": "markets"
       },
       {
         "title": "KVB：Park & Rideの利用条件",
-        "url": "https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html"
+        "url": "https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html",
+        "group": "travel"
       },
       {
         "title": "ケルン市：大聖堂北側の工事と歩行者迂回",
-        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung"
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung",
+        "group": "travel"
       },
       {
         "title": "大聖堂前：2026年版の屋台・トイレ地図",
-        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf"
+        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf",
+        "group": "old-town"
       },
       {
         "title": "大聖堂前：2026年の見どころとマグカップ写真",
-        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf"
+        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf",
+        "group": "old-town"
       },
       {
         "title": "Bimmelbahn：クリスマスマーケット・エクスプレス",
-        "url": "https://www.bimmelbahnen.de/"
+        "url": "https://www.bimmelbahnen.de/",
+        "group": "travel"
       }
     ],
     "related_articles": [

@@ -129,15 +129,15 @@ for (const edition of ['ja', 'en']) {
     await expect(article.locator('h2').filter({ hasText: /会場比較：雰囲気|12月24日以降・年末年始|Compare the markets: atmosphere|Markets open after Christmas and into the New Year/ })).toHaveCount(0);
     await expect(article.locator('[data-learn-de]')).toHaveCount(0);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://j-connect-global.com${url}`);
-    const venues = ['dom', 'alter-markt', 'heumarkt', 'harbour', 'engel', 'nikolausdorf', 'stadtgarten', 'mediapark'];
+    const venues = ['dom', 'alter-markt', 'heumarkt', 'harbour', 'engel', 'nikolausdorf', 'stadtgarten', 'mediapark', 'heavenue'];
     const venueNames = edition === 'ja'
-      ? ['ケルン大聖堂前', 'アルター・マルクト', 'ホイマルクト', 'チョコレート博物館前', '天使の市場', 'ニコラウス村', 'シュタットガルテン', 'メディアパーク']
-      : [/Cathedral/i, /Alter Markt/i, /Heumarkt/i, /Chocolate Museum/i, /Angels?[’']? Market/i, /Nicholas|Nikolausdorf/i, /Stadtgarten/i, /MediaPark/i];
+      ? ['ケルン大聖堂前', 'アルター・マルクト', 'ホイマルクト', 'チョコレート博物館前', '天使の市場', 'ニコラウス村', 'シュタットガルテン', 'メディアパーク', 'HEAVENUE']
+      : [/Cathedral/i, /Alter Markt/i, /Heumarkt/i, /Chocolate Museum/i, /Angels?[’']? Market/i, /Nicholas|Nikolausdorf/i, /Stadtgarten/i, /MediaPark/i, /HEAVENUE/i];
     const numberedHeadings = article.locator('h3.venue-heading');
-    const germanVenueNames = ['Kölner Dom', 'Alter Markt', 'Heumarkt', 'Schokoladenmuseum', 'Markt der Engel', 'Nikolausdorf', 'Stadtgarten', 'MediaPark'];
-    const venueMapQueries = ['Roncalliplatz Köln', 'Alter Markt Köln', 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Neumarkt Köln', 'Rudolfplatz Köln', 'Stadtgarten Köln', 'MediaPark Köln'];
-    await expect(numberedHeadings).toHaveCount(8);
-    await expect(article.locator('h3').filter({ hasText: /^[①-⑧]/ })).toHaveCount(8);
+    const germanVenueNames = ['Kölner Dom', 'Alter Markt', 'Heumarkt', 'Schokoladenmuseum', 'Markt der Engel', 'Nikolausdorf', 'Stadtgarten', 'MediaPark', 'HEAVENUE'];
+    const venueMapQueries = ['Roncalliplatz Köln', 'Alter Markt Köln', 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Neumarkt Köln', 'Rudolfplatz Köln', 'Stadtgarten Köln', 'MediaPark Köln', 'Friesenplatz Köln'];
+    await expect(numberedHeadings).toHaveCount(9);
+    await expect(article.locator('h3').filter({ hasText: /^[①-⑨]/ })).toHaveCount(9);
     for (const [index, venue] of venues.entries()) {
       const heading = numberedHeadings.nth(index);
       await expect(heading).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
@@ -154,15 +154,15 @@ for (const edition of ['ja', 'en']) {
       // Credits belong to the photo they license and stay visible in both editions.
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
     }
-    // Include HEAVENUE and all three activity headings, as well as venues ①–⑧.
+    // Include all nine venues and all three activity headings.
     const mappedHeadings = article.locator('h2.article-heading-with-map, h3.article-heading-with-map');
-    const germanHeadingNames = [...germanVenueNames, 'HEAVENUE', 'Heumarkt', 'Schokoladenmuseum', 'Schokoladenmuseum'];
-    const headingMapQueries = [...venueMapQueries, 'Friesenplatz Köln', 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Schokoladenmuseum Köln'];
+    const germanHeadingNames = [...germanVenueNames, 'Heumarkt', 'Schokoladenmuseum', 'Schokoladenmuseum'];
+    const headingMapQueries = [...venueMapQueries, 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Schokoladenmuseum Köln'];
     await expect(mappedHeadings).toHaveCount(12);
-    await expect(article.locator('a.article-heading-map')).toHaveCount(12);
+    await expect(mappedHeadings.locator('a.article-heading-map')).toHaveCount(12);
     for (const [index, germanName] of germanHeadingNames.entries()) {
       const heading = mappedHeadings.nth(index);
-      await expect(heading).toHaveJSProperty('tagName', index === 8 ? 'H2' : 'H3');
+      await expect(heading).toHaveJSProperty('tagName', 'H3');
       const label = heading.locator('.article-heading-label');
       await expect(label).toHaveCount(1);
       await expect(label).toContainText(germanName);
@@ -199,43 +199,42 @@ for (const edition of ['ja', 'en']) {
     await expect(comparison.locator('tbody tr')).toHaveCount(9);
     await expect(comparison.locator('a[href*="google.com/maps/search/"]')).toHaveCount(9);
     await expect(comparison.locator('a[href*="google.com/maps/dir/"]')).toHaveCount(0);
-    await expect(comparison.locator('.cologne-venue-score')).toHaveCount(27);
-    await expect(comparison.locator('.cologne-venue-score[aria-label="3/3"]').first()).toHaveText('●●●');
+    await expect(comparison.locator('.cologne-venue-score')).toHaveCount(36);
+    await expect(comparison.locator('.cologne-venue-score--3').first()).toHaveText('◎');
+    await expect(comparison.locator('thead th').last()).toHaveText(edition === 'ja' ? '子連れ' : 'Families');
+    await expect(comparison.locator('thead th').nth(5)).toHaveText(edition === 'ja' ? 'お土産' : 'Gifts');
+    await expect(comparison.locator('tbody tr').first().locator('td').nth(1)).toHaveText(
+      edition === 'ja' ? '大聖堂と光の天幕の夜景' : 'Cathedral and canopy of lights');
+    await expect(comparison.locator('.cologne-table-map-cell img')).toHaveCount(9);
+    for (const [index, query] of venueMapQueries.entries()) {
+      for (const mapLink of [comparison, schedule].map(table => table.locator('tbody .cologne-table-map-cell a').nth(index))) {
+        expect(new URL(await mapLink.getAttribute('href')).searchParams.get('query')).toBe(query);
+        expect(await mapLink.getAttribute('aria-describedby')).toBeTruthy();
+      }
+    }
     const directionLabels = comparison.locator('tbody tr td:first-child');
     for (let index = 0; index < venues.length; index += 1) {
       await expect(article.locator('table').first().locator('tbody tr td:first-child').nth(index)).toContainText(venueNames[index]);
       await expect(directionLabels.nth(index)).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
       await expect(directionLabels.nth(index)).toContainText(venueNames[index]);
     }
-    const foodTable = article.locator('table.article-illustrated-table');
-    await expect(foodTable).toHaveCount(1);
-    const foodNote = foodTable.locator('caption.article-illustrated-table-note');
+    const foodGrid = article.locator('.cologne-food-grid');
+    await expect(foodGrid).toHaveCount(1);
+    const foodNote = article.locator('.cologne-food-note');
     await expect(foodNote).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
-    await expect(foodNote).toHaveCSS('caption-side', 'bottom');
-    await expect(foodTable.locator('thead th')).toHaveCount(4);
-    if (edition === 'ja') await expect(foodTable.locator('thead th')).toHaveText(['イラスト', 'ドイツ語名', '日本語名', 'ひとこと']);
     const foods = ['gluehwein', 'kinderpunsch', 'bratwurst', 'reibekuchen', 'flammlachs-broetchen', 'gebrannte-mandeln'];
     const germanFoodNames = ['Glühwein', 'Kinderpunsch', 'Bratwurst', 'Reibekuchen', 'Flammlachs-Brötchen', 'Gebrannte Mandeln'];
-    const foodRows = foodTable.locator('tbody tr');
-    await expect(foodRows).toHaveCount(6);
+    const foodCards = foodGrid.locator('.cologne-food-card');
+    await expect(foodCards).toHaveCount(6);
     for (const [index, food] of foods.entries()) {
-      const cells = foodRows.nth(index).locator('td');
-      await expect(cells).toHaveCount(4);
-      await expect(cells.nth(0).locator('img')).toHaveAttribute('src', `/assets/images/events/cologne-food-${food}-ai-20261205.webp`);
-      await expect(cells.nth(1)).toHaveText(germanFoodNames[index]);
-      await expect(cells.nth(2)).not.toBeEmpty();
-      await expect(cells.nth(3)).not.toBeEmpty();
+      const card = foodCards.nth(index);
+      await expect(card.locator('img')).toHaveAttribute('src', `/assets/images/events/cologne-food-${food}-ai-20261205.webp`);
+      await expect(card.locator('h3')).toHaveText(germanFoodNames[index]);
+      await expect(card.locator('p')).toHaveCount(2);
     }
-    await expect(foodTable.locator('tbody')).not.toContainText(/€|\bEUR\b|ユーロ|価格|\bprice\b|\bAI\b/i);
-    expect(await foodTable.evaluate(table => {
-      const note = table.querySelector('caption').getBoundingClientRect();
-      const rows = [...table.querySelectorAll('tbody tr')];
-      return note.top >= rows.at(-1).getBoundingClientRect().bottom - 1;
-    }), 'The food illustration disclosure should appear below all six food rows').toBe(true);
-    const foodSectionText = await foodTable.evaluate(table => {
-      let block = table;
-      while (block.parentElement && !block.parentElement.classList.contains('article-body')) block = block.parentElement;
-      let heading = block.previousElementSibling;
+    await expect(foodGrid).not.toContainText(/€|\bEUR\b|ユーロ|価格|\bprice\b|\bAI\b/i);
+    const foodSectionText = await foodGrid.evaluate(grid => {
+      let heading = grid.previousElementSibling;
       while (heading && heading.tagName !== 'H2') heading = heading.previousElementSibling;
       let text = '';
       for (let node = heading?.nextElementSibling; node && node.tagName !== 'H2'; node = node.nextElementSibling) text += node.textContent + '\n';
@@ -244,7 +243,12 @@ for (const edition of ['ja', 'en']) {
     const localFirst = edition === 'ja' ? 'ケルンならではの3品' : 'Three Cologne market specialities';
     expect(foodSectionText).toContain(localFirst);
     expect(foodSectionText.indexOf(localFirst)).toBeLessThan(foodSectionText.indexOf('Glühwein'));
-    expect((foodSectionText.match(/\bAI\b/g) || []).length, 'Disclose AI food illustrations once for the food section').toBe(1);
+    expect((foodSectionText.match(/\bAI\b/g) || []).length).toBe(1);
+    const sources = page.locator('.cologne-source-grid');
+    await expect(sources.getByRole('heading', { level: 3 })).toHaveCount(3);
+    const sourceLinks = await sources.locator('a').evaluateAll(nodes => nodes.map(link => link.href));
+    expect(new Set(sourceLinks).size).toBe(sourceLinks.length);
+    expect(sourceLinks.length).toBeGreaterThanOrEqual(17);
     const stallPhrases = ['Kann ich mit Karte zahlen?', 'Wie viel Pfand kostet der Becher?', 'Wo ist die Toilette?'];
     for (const phrase of stallPhrases) {
       expect(foodSectionText).toContain(phrase);
@@ -271,7 +275,7 @@ for (const edition of ['ja', 'en']) {
     }
     // Load and decode every article image, including map icons and lazy food/activity images,
     // so the full-page screenshots can be reviewed without unloaded placeholders.
-    const images = page.locator('.article-hero-image, .article-body img');
+    const images = page.locator('.article-hero-image, .article-body img:visible');
     for (const image of await images.all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
@@ -306,6 +310,27 @@ for (const edition of ['ja', 'en']) {
     await page.route(/www\.google\.com\/maps\/d\/embed|youtube-nocookie\.com/, route => route.fulfill({ contentType: 'text/html', body: '<title>External media fixture</title>' }));
     await page.goto(`/germany/${edition}/events/cologne-christmas-markets-2026-guide/`);
     await page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' }).click();
+    const schedule = page.locator('[data-cologne-schedule]');
+    const tableTab = schedule.getByRole('tab', { name: edition === 'ja' ? '表' : 'Table', exact: true });
+    const timelineTab = schedule.getByRole('tab', { name: edition === 'ja' ? 'タイムライン' : 'Timeline', exact: true });
+    const timeline = schedule.locator('.cologne-timeline');
+    await expect(timeline).toBeHidden();
+    await tableTab.press('ArrowRight');
+    await expect(timelineTab).toBeFocused();
+    await expect(timeline).toBeVisible();
+    await expect(timeline.locator('tbody tr')).toHaveCount(9);
+    await expect(timeline.locator('tbody a.article-heading-map')).toHaveCount(9);
+    await expect(timeline.locator('tbody tr').nth(2).locator('.cologne-timeline-bar time').first()).toHaveAttribute('datetime', '2026-11-23');
+    await expect(timeline.locator('tbody tr').nth(3).locator('.cologne-timeline-bar time').first()).toHaveAttribute('datetime', '2026-11-13');
+    await expect(timeline.locator('.cologne-timeline-bar--late time')).toHaveText(['12/26', '1/10', '12/26', '1/3']);
+    await expect(timeline.locator('.cologne-timeline-holiday-label')).toBeVisible();
+    if (page.viewportSize().width < 640) {
+      expect(await schedule.locator('.cologne-timeline-scroll').evaluate(el => el.scrollWidth > el.clientWidth)).toBe(true);
+    }
+    await timelineTab.press('Home');
+    await expect(timeline).toBeHidden();
+    await expect(tableTab).toBeFocused();
+
     const map = page.locator('[data-cologne-map]');
     const mapFrame = map.locator('iframe');
     const illustrated = map.locator('#cologne-map-illustration');
@@ -328,6 +353,13 @@ for (const edition of ['ja', 'en']) {
       expect(box.height).toBeLessThanOrEqual(40);
     }
 
+    const mapImage = illustrated.locator('a.article-inline-image-zoom');
+    await expect(mapImage.locator('.cologne-illustration-pin')).toBeVisible();
+    await mapImage.click();
+    const lightbox = page.locator('#jc-article-image-dialog');
+    await expect(lightbox.locator('.cologne-lightbox-overlay .cologne-illustration-pin')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(lightbox).toBeHidden();
     await illustrationMode.press('ArrowRight');
     await expect(googleMode).toBeFocused();
     await expect(googleMode).toHaveAttribute('aria-selected', 'true');

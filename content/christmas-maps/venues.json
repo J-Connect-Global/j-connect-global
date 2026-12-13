@@ -3127,6 +3127,9 @@
           },
           "season_start": "2026-11-16",
           "season_end": "2026-12-23",
+          "closed_dates": [
+            "2026-11-22"
+          ],
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -3193,6 +3196,10 @@
           },
           "season_start": "2026-11-23",
           "season_end": "2027-01-10",
+          "closed_dates": [
+            "2026-12-24",
+            "2026-12-25"
+          ],
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
@@ -3226,6 +3233,10 @@
           },
           "season_start": "2026-11-13",
           "season_end": "2027-01-03",
+          "closed_dates": [
+            "2026-12-24",
+            "2026-12-25"
+          ],
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://hafen-weihnachtsmarkt.de/de/besuch"
@@ -3261,6 +3272,9 @@
           },
           "season_start": "2026-11-16",
           "season_end": "2026-12-23",
+          "closed_dates": [
+            "2026-11-22"
+          ],
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://www.markt-der-engel.de/"
@@ -3294,6 +3308,9 @@
           },
           "season_start": "2026-11-16",
           "season_end": "2026-12-23",
+          "closed_dates": [
+            "2026-11-22"
+          ],
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://nikolausdorf.com/"
@@ -3448,6 +3465,9 @@
           },
           "season_start": "2026-11-16",
           "season_end": "2026-12-23",
+          "closed_dates": [
+            "2026-11-22"
+          ],
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://www.heavenue.de/"

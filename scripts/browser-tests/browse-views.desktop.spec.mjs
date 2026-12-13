@@ -107,7 +107,7 @@ test("Christmas follows the Home film controls and only appears with the shared 
   await expect(page.locator(selector)).toHaveCount(0);
 });
 
-test("travel articles belong to the separate travel category and retain original URLs", async ({ page }) => {
+test("travel articles highlight Living and Trips and retain original URLs", async ({ page }) => {
   await openRoute(page, '/germany/ja/living/');
   await expect(page.locator('[data-living-card][data-category="観光"]')).toHaveCount(0);
   await expect(page.locator('[data-living-results]')).toHaveClass(/is-list-view/);
@@ -115,7 +115,8 @@ test("travel articles belong to the separate travel category and retain original
   await expect(page.locator('.category-browse-sidebar')).toBeVisible();
   await expect(page.locator('[data-destination] a[href$="/namibia-travel-guide/"]')).toHaveCount(1);
   await openRoute(page, '/germany/ja/living/namibia-travel-guide/');
-  await expect(page.locator('.header-nav a[aria-current]')).toHaveText('観光・旅行');
+  await expect(page.locator('.header-nav a[aria-current]')).toHaveAccessibleName('暮らし');
+  await expect(page.locator('.header-subnav a[aria-current]')).toHaveText('観光・行事');
   await expect(page.locator('a.article-back-link')).toHaveAttribute('href', '/germany/ja/living/travel/');
   await openRoute(page, '/germany/ja/events/');
   await expect(page.locator('#eventArticleGrid')).toHaveClass(/is-list-view/);

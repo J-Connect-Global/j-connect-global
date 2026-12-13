@@ -40,8 +40,8 @@
 <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
-<link rel="stylesheet" href="/assets/css/home.css?v=20261211-service-list-alignment">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
+<link rel="stylesheet" href="/assets/css/home.css?v=20261213-home-views">
 <link rel="stylesheet" href="/assets/css/film-modal.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://j-connect-global.com/germany/en/#webpage","url":"https://j-connect-global.com/germany/en/","name":"J-Connect Germany | Practical guides and jobs for Japanese residents","description":"A Japanese community guide to life in Germany. Find help with registration, insurance, tax and having a baby, discover jobs and events, or use a free AI tool to understand a German letter in Japanese.","inLanguage":"en","isPartOf":{"@id":"https://j-connect-global.com/#website"},"publisher":{"@id":"https://j-connect-global.com/#organization"},"about":{"@type":"Organization","@id":"https://j-connect-global.com/germany/en/#organization","name":"J-Connect Germany","url":"https://j-connect-global.com/germany/en/","parentOrganization":{"@id":"https://j-connect-global.com/#organization"}}}</script>
 <script>
@@ -128,13 +128,19 @@
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="Main navigation">
-      <a href="/germany/en/" class="active" aria-current="page"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
-      <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-      <a href="/germany/en/living/travel/">Travel</a>
-      <a href="/germany/en/events/">News &amp; events</a>
-      <a href="/germany/en/learn-german/">Learn German</a>
-      <a href="/germany/en/community/">Community</a>
-      <a href="/germany/en/jobs/">Jobs</a>
+      <a href="/germany/en/" class="active" aria-current="page"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label="">Home</span></a>
+      <a href="/germany/en/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label="">News</span></a>
+      <a href="/germany/en/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label="">Living</span></a>
+      <a href="/germany/en/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label="">Community</span></a>
+      <a href="/germany/en/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label="">German</span></a>
+      <a href="/germany/en/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label="">Jobs</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="Section navigation">
+      <a href="/germany/en/?home=featured" class="active" aria-current="location">Features</a>
+      <a href="/germany/en/?home=weekly">This week</a>
+      <a href="/germany/en/?home=guide">Site guide</a>
     </nav>
   </div>
 </header>
@@ -178,8 +184,8 @@
     <noscript><p><a href="/germany/ja/search/">Use the standard site search</a></p></noscript>
     <div class="jcr-search-results" data-jcr-results="" hidden="" aria-live="polite"></div>
   </section>
-  <div class="home-top-grid">
-    <section class="home-news" id="news-events" aria-labelledby="home-news-title">
+  <div class="home-top-grid" data-home-view="featured">
+    <section class="home-news" data-home-panel="featured weekly" id="news-events" aria-labelledby="home-news-title">
       <div class="home-news-heading home-heading-row"><h2 id="home-news-title"><a href="/germany/en/events/">Latest news</a></h2><a class="home-more" href="/germany/en/events/">View all</a></div>
       <div class="home-news-list">
         <!-- CONTENT:home-news:start -->
@@ -198,7 +204,7 @@
     <!-- CONTENT:home-news:end -->
       </div>
     </section>
-    <section class="home-featured" aria-labelledby="home-featured-title">
+    <section class="home-featured" data-home-panel="featured" aria-labelledby="home-featured-title">
       <div class="home-heading-row"><h2 id="home-featured-title">Featured guides</h2></div>
       <div class="home-card-grid">
         <!-- CONTENT:home-featured:start -->
@@ -219,6 +225,15 @@
     </div>
     <!-- CONTENT:home-featured:end -->
       </div>
+    </section>
+    <section class="home-guide" data-home-panel="guide" inert="" aria-labelledby="home-guide-title">
+      <div class="home-heading-row"><h2 id="home-guide-title">Site guide</h2></div>
+      <ul class="home-service-links">
+        <li><a href="/germany/en/about/">About J-Connect</a></li>
+        <li><a href="/germany/en/living/">Practical living guides</a></li>
+        <li><a href="/germany/en/events/#events">Browse events</a></li>
+        <li><a href="/germany/en/contact/">contact us</a></li>
+      </ul>
     </section>
   </div>
   <section class="home-section" id="living" aria-labelledby="home-living-title">
@@ -833,6 +848,7 @@
 </script>
 <script src="/assets/js/main.js"></script>
 <script src="/assets/js/en/home-brand-film.js" defer=""></script>
+<script src="/assets/js/home-navigation.js" defer=""></script>
 <script src="/assets/js/en/jc-chat-widget.js?v=20261202b" defer=""></script>
 
 

@@ -2759,17 +2759,13 @@
 }
 .header-category,
 .header-language,
-.header-nav a,
 .search-box,
 .header-search .search-btn{border-color:var(--jc-line);border-radius:var(--jc-radius-sm);
 }
 .header-category:hover,
 .header-language:hover,
-.header-nav a:hover,
 .category-dropdown a:hover,
 .language-dropdown a:hover,
-.header-nav a.active,
-.header-nav a[aria-current="page"],
 .category-dropdown a.active,
 .category-dropdown a[aria-current="page"],
 .language-dropdown a.active,

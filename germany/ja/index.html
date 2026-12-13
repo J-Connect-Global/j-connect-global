@@ -42,8 +42,8 @@
 <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
-<link rel="stylesheet" href="/assets/css/home.css?v=20261211-service-list-alignment">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
+<link rel="stylesheet" href="/assets/css/home.css?v=20261213-home-views">
 <link rel="stylesheet" href="/assets/css/film-modal.css">
 <script type="application/ld+json">
 {
@@ -155,13 +155,19 @@
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="主要ナビゲーション">
-      <a href="/germany/ja/" class="active" aria-current="page"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
-      <a href="/germany/ja/living/">生活・手続き</a>
-      <a href="/germany/ja/living/travel/">観光・旅行</a>
-      <a href="/germany/ja/events/">ニュース・イベント</a>
-      <a href="/germany/ja/learn-german/">ドイツ語</a>
-      <a href="/germany/ja/community/">交流・掲示板</a>
-      <a href="/germany/ja/jobs/">求人</a>
+      <a href="/germany/ja/" class="active" aria-current="page"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label>ホーム</span></a>
+      <a href="/germany/ja/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label>ニュース</span></a>
+      <a href="/germany/ja/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label>暮らし</span></a>
+      <a href="/germany/ja/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label>掲示板</span></a>
+      <a href="/germany/ja/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label>ドイツ語</span></a>
+      <a href="/germany/ja/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label>求人</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="カテゴリ内ナビゲーション">
+      <a href="/germany/ja/?home=featured" class="active" aria-current="location">特集</a>
+      <a href="/germany/ja/?home=weekly">今週の注目</a>
+      <a href="/germany/ja/?home=guide">サイト案内</a>
     </nav>
   </div>
 </header>
@@ -205,8 +211,8 @@
     <noscript><p><a href="/germany/ja/search/">通常のサイト内検索を使う</a></p></noscript>
     <div class="jcr-search-results" data-jcr-results hidden aria-live="polite"></div>
   </section>
-  <div class="home-top-grid">
-    <section class="home-news" id="news-events" aria-labelledby="home-news-title">
+  <div class="home-top-grid" data-home-view="featured">
+    <section class="home-news" data-home-panel="featured weekly" id="news-events" aria-labelledby="home-news-title">
       <div class="home-news-heading home-heading-row"><h2 id="home-news-title"><a href="/germany/ja/events/">最新ニュース</a></h2><a class="home-more" href="/germany/ja/events/">すべて見る</a></div>
       <div class="home-news-list">
         <!-- CONTENT:home-news:start -->
@@ -225,7 +231,7 @@
     <!-- CONTENT:home-news:end -->
       </div>
     </section>
-    <section class="home-featured" aria-labelledby="home-featured-title">
+    <section class="home-featured" data-home-panel="featured" aria-labelledby="home-featured-title">
       <div class="home-heading-row"><h2 id="home-featured-title">注目の特集</h2></div>
       <div class="home-card-grid">
         <!-- CONTENT:home-featured:start -->
@@ -246,6 +252,15 @@
     </div>
     <!-- CONTENT:home-featured:end -->
       </div>
+    </section>
+    <section class="home-guide" data-home-panel="guide" inert aria-labelledby="home-guide-title">
+      <div class="home-heading-row"><h2 id="home-guide-title">サイト案内</h2></div>
+      <ul class="home-service-links">
+        <li><a href="/germany/ja/about/">このサイトについて</a></li>
+        <li><a href="/germany/ja/living/">生活・手続きガイド</a></li>
+        <li><a href="/germany/ja/events/#events">イベント一覧へ</a></li>
+        <li><a href="/germany/ja/contact/">お問い合わせ</a></li>
+      </ul>
     </section>
   </div>
   <section class="home-section" id="living" aria-labelledby="home-living-title">
@@ -860,6 +875,7 @@
 </script>
 <script src="/assets/js/main.js"></script>
 <script src="/assets/js/home-brand-film.js" defer></script>
+<script src="/assets/js/home-navigation.js" defer></script>
 <script src="/assets/js/jc-chat-widget.js?v=20261202b" defer></script>
 
 </body>

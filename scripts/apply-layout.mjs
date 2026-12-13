@@ -147,7 +147,7 @@ function ensureThemeInitScript(html) {
 }
 
 function ensureHeaderFooterStylesheet(html) {
-  const stylesheetHref = '/assets/css/ja-header-footer.css?v=20261210-footer-type';
+  const stylesheetHref = '/assets/css/ja-header-footer.css?v=20261213-two-row-navigation';
   const stylesheetLink = `  <link rel="stylesheet" href="${stylesheetHref}">`;
 
   // Remove any existing ja-header-footer.css link first, regardless of position/version.

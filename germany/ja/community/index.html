@@ -54,7 +54,7 @@
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png" />
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css" />
   <link rel="stylesheet" href="/assets/css/social-share.css">
@@ -134,13 +134,22 @@
     </div>
     <div class="header-navigation">
       <nav class="header-nav" aria-label="主要ナビゲーション">
-        <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
-        <a href="/germany/ja/living/">生活・手続き</a>
-        <a href="/germany/ja/living/travel/">観光・旅行</a>
-        <a href="/germany/ja/events/">ニュース・イベント</a>
-        <a href="/germany/ja/learn-german/">ドイツ語</a>
-        <a href="/germany/ja/community/" class="active" aria-current="page">交流・掲示板</a>
-        <a href="/germany/ja/jobs/">求人</a>
+        <a href="/germany/ja/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label>ホーム</span></a>
+        <a href="/germany/ja/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label>ニュース</span></a>
+        <a href="/germany/ja/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label>暮らし</span></a>
+        <a href="/germany/ja/community/" class="active" aria-current="page"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label>掲示板</span></a>
+        <a href="/germany/ja/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label>ドイツ語</span></a>
+        <a href="/germany/ja/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label>求人</span></a>
+      </nav>
+    </div>
+    <div class="header-secondary">
+      <nav class="header-subnav" aria-label="カテゴリ内ナビゲーション">
+        <a href="/germany/ja/community/?post_type=%E5%A3%B2%E3%82%8A%E3%81%BE%E3%81%99">売ります</a>
+        <a href="/germany/ja/community/?post_type=%E8%AD%B2%E3%82%8A%E3%81%BE%E3%81%99">譲ります</a>
+        <a href="/germany/ja/community/?post_type=%E8%B2%B7%E3%81%84%E3%81%BE%E3%81%99">買います</a>
+        <a href="/germany/ja/community/?post_type=%E6%8E%A2%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99">探す</a>
+        <a href="/germany/ja/community/?post_type=%E8%B3%AA%E5%95%8F">質問</a>
+        <a href="/germany/ja/community/?post_type=%E5%8F%8B%E9%81%94%E5%8B%9F%E9%9B%86%2C%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88">交流</a>
       </nav>
     </div>
   </header>
@@ -577,6 +586,19 @@
       "アルバイト": ["飲食", "販売", "ベビーシッター", "家庭教師", "通訳・翻訳", "単発", "リモート", "その他"]
     };
     const POST_TYPES = ["すべて", ...Object.keys(SUBCATEGORY_OPTIONS)];
+    const exchangeTypes = "友達募集,イベント";
+    const exchangeLabel = document.querySelector('.header-subnav a[href*="' + encodeURIComponent(exchangeTypes) + '"]')?.textContent.trim();
+    function postTypeFromUrl() {
+      const type = new URLSearchParams(location.search).get("post_type");
+      return POST_TYPES.includes(type) || type === exchangeTypes ? type : "すべて";
+    }
+    function writePostType() {
+      const url = new URL(location.href);
+      if (state.postType === "すべて") url.searchParams.delete("post_type");
+      else url.searchParams.set("post_type", state.postType);
+      history.replaceState(history.state, "", url);
+      window.dispatchEvent(new Event("jconnect:header-filter"));
+    }
     const SUBCATEGORIES = ["すべて", ...new Set(Object.values(SUBCATEGORY_OPTIONS).flat())];
     const STORAGE_KEY = "ngg-community-saved-posts";
     const VIEW_STORAGE_KEY = "ngg-community-view-mode";
@@ -648,7 +670,7 @@
       posts: [],
       filtered: [],
       query: "",
-      postType: "すべて",
+      postType: postTypeFromUrl(),
       subcategory: "すべて",
       country: "",
       region: "",
@@ -1099,8 +1121,9 @@
       if (!items.length || !items.includes(state.subcategory)) {
         state.subcategory = "すべて";
       }
-      const postTypeHtml = POST_TYPES.map((postType) => (
-        `<button class="chip-button ${state.postType === postType ? "active" : ""}" type="button" data-post-type="${escapeHtml(postType)}" aria-pressed="${state.postType === postType ? "true" : "false"}">${escapeHtml(t(postType))}</button>`
+      const types = state.postType === exchangeTypes ? [...POST_TYPES, exchangeTypes] : POST_TYPES;
+      const postTypeHtml = types.map((postType) => (
+        `<button class="chip-button ${state.postType === postType ? "active" : ""}" type="button" data-post-type="${escapeHtml(postType)}" aria-pressed="${state.postType === postType ? "true" : "false"}">${escapeHtml(postType === exchangeTypes ? exchangeLabel : t(postType))}</button>`
       )).join("");
       const subcategoryHtml = items.length
         ? items.map((subcategory) => (
@@ -1179,6 +1202,7 @@
 
     function setPostType(postType) {
       state.postType = postType || "すべて";
+      writePostType();
       state.showAllSubcategories = false;
       state.subcategory = "すべて";
       applyFilters();
@@ -1301,9 +1325,10 @@
       }
 
       const query = normalize(state.query);
+      const postTypes = state.postType.split(",");
       const list = state.posts.filter((post) => {
         const searchable = normalize([post._title, post._body, post._postTypeSearch, post._subcategory, post._categoryRaw, post._location, post._price, post.nickname, post.tags, post.city, post.region, titleFor(post), bodyFor(post), t(post._postType), t(post._subcategory), placeFor(post._location), priceFor(post)].join(" "));
-        const postTypeOk = state.postType === "すべて" || post._postType === state.postType;
+        const postTypeOk = state.postType === "すべて" || postTypes.includes(post._postType);
         const subcategoryOk = state.subcategory === "すべて" || post._subcategory === state.subcategory;
         const postCountry = normalizeCommunityCountry(post.country);
         const countryOk = !state.country || postCountry === state.country;
@@ -1475,6 +1500,7 @@
       state.statusFilter = "all";
       state.hideClosed = false;
       state.postType = "すべて";
+      writePostType();
       state.subcategory = "すべて";
       localStorage.setItem("ngg-community-status-filter", state.statusFilter);
       localStorage.setItem("ngg-community-hide-closed", "false");
@@ -1915,6 +1941,11 @@
     });
     document.querySelectorAll("[data-close-modal]").forEach((item) => item.addEventListener("click", () => closeDetail(true)));
     window.addEventListener("hashchange", syncHashDetail);
+    window.addEventListener("popstate", () => {
+      state.postType = postTypeFromUrl();
+      state.subcategory = "すべて";
+      applyFilters();
+    });
     window.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && els.modal.classList.contains("open")) closeDetail(true);
       else trapModalFocus(event);

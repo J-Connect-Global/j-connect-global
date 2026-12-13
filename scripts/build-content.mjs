@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import { imageInfo } from './image-asset-budget.mjs';
-import { headerNavigation, isTravelUrl } from './header-navigation.mjs';
+import { headerNavigation, headerNewsTopic, isTravelUrl } from './header-navigation.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
@@ -2393,7 +2393,7 @@ function renderTravelEdition(items, config) {
   </figure>` : renderEditionHero(hero, preferred ? feature : {}, '特集｜週末旅行', credits);
   return `<main id="main-content" tabindex="-1" class="jc-shell jc-main destination-hub travel-edition category-list-hub"${config.slug ? ` data-travel-hub="${config.slug}"` : ''}>
     ${config.slug ? `<nav class="edition-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="/germany/ja/living/travel/">観光・旅行</a><span aria-hidden="true">›</span><span>${escapeHtml(title)}</span></nav>` : renderHubCrumb('観光・旅行')}
-    <div class="edition-intro"><div><h1>${escapeHtml(title)}</h1><p>${escapeHtml(lead)}</p></div></div>
+    <div class="edition-intro"><div><h1>${escapeHtml(title)}</h1><p>${escapeHtml(lead)}</p></div>${config.slug ? '' : '<a class="edition-jump" href="/germany/ja/events/#events">イベント一覧へ</a>'}</div>
     ${banner}
     ${renderTravelResults(items, credits, config)}
     ${renderEditionCredits(credits)}
@@ -2747,6 +2747,8 @@ function manualNewsFilterValues(item) {
   if (text.includes('イベント') || text.includes('community') || text.includes('ワールドカップ')) category.push('community');
   if (text.includes('j-connect') || text.includes('jconnect')) category.push('jconnect');
   if (text.includes('生活') || text.includes('気候') || text.includes('熱波') || text.includes('健康')) category.push('life-update');
+  const topic = headerNewsTopic(item);
+  if (topic !== 'latest') category.push(topic);
   if (!category.length) category.push('life-update');
 
   if (text.includes('nrw')) area.push('nrw');

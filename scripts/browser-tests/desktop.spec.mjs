@@ -428,7 +428,7 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
   ]);
 
   const ribbon = page.locator(".header-navigation .header-nav");
-  await expect(ribbon.locator("a")).toHaveCount(7);
+  await expect(ribbon.locator("a")).toHaveCount(6);
   await expect(ribbon.locator('a[aria-current="page"]')).toHaveAccessibleName("ホーム");
   await expect(page.locator(".home-crumb, .header-quick-nav")).toHaveCount(0);
   await expect(page.locator(".home-brand-film")).toHaveAttribute("href", "/germany/ja/about/#brand-film");

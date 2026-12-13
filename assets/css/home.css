@@ -225,3 +225,11 @@ main.home-editorial {
   .home-ai .home-section-title p { padding-left: 11px; }
   .home-ai .home-primary { justify-self: start; }
 }
+
+/* Reserve the overview's space so changing views keeps the page's scroll position. */
+.home-top-grid { position: relative; }
+.home-top-grid [inert] { visibility: hidden; }
+.home-guide { position: absolute; inset: 18px 0 21px; }
+.home-guide .home-service-links { list-style: none; margin-block: 1rem; padding: 0; }
+.home-guide h2 { margin: 0; }
+.home-top-grid[data-home-view="weekly"] .home-news { border-inline-end: 0; }

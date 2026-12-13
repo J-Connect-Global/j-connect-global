@@ -198,7 +198,7 @@ test('English Community preserves original post text, filters and saves by uncha
   liveItems = liveItems.map(post => post.post_id === postId ? {...post, title:'更新された原文', body:'新しい本文'} : post);
   await page.reload();
   await expect(page.locator('.header-subnav a[aria-current]')).toHaveText('Questions');
-  await expect(page.locator('#activeFilters')).toContainText('Post category: Questions');
+  await expect(page.locator('#activeFilters')).toContainText('Category: Questions');
   await page.locator('#quickClearFilters').click();
   await expect(card.locator('.card-title')).toHaveText('更新された原文');
   await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/en/community/post/\\?id=' + postId + '$'));
@@ -713,6 +713,10 @@ test('English Jobs keeps keyboard focus on the selected region filter', async ({
     ]}
   }));
   await page.goto('/germany/en/jobs/');
+  const filtersToggle = page.locator('#jobsFilters .jc-filter-toggle');
+  if (await filtersToggle.isVisible() && await filtersToggle.getAttribute('aria-expanded') === 'false') {
+    await filtersToggle.click();
+  }
   const regions = page.locator('#jobsRegion');
   await expect(regions).toHaveAccessibleName('Location');
   await expect(regions.locator('option[value="Berlin"]')).toBeAttached();

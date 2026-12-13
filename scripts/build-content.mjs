@@ -42,6 +42,9 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'neuss-christmas-markets-2026-guide'
 ]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
+  [COLOGNE_MARKET_GUIDE, new Map([
+    ['⑨ 追加会場：HEAVENUE', '地図外の追加スポット-heavenue']
+  ])],
   ['christmas-markets-duesseldorf', new Map([
     ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
     ['2026年の開催日程・営業時間早見表', '2026年の日程-営業時間-アクセス']
@@ -494,7 +497,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261213-mymaps">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -736,7 +739,7 @@ function shouldRenderArticleHeroFigure(item) {
 
 function renderArticleExtraScripts(type, item) {
   if (item.slug === COLOGNE_MARKET_GUIDE) {
-    return '<script src="/assets/js/cologne-market-visit.js" defer></script>';
+    return '<script src="/assets/js/cologne-market-visit.js?v=20261213-mymaps" defer></script>';
   }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
     return '<script src="/assets/js/german-news-learning.js"></script>';
@@ -759,27 +762,26 @@ function renderCologneVisitStart() {
 }
 
 function renderCologneMarketMap(illustration) {
+  const mapId = '1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w';
+  const baseUrl = 'https://www.google.com/maps/d';
   const { cities } = readJson('content/christmas-maps/venues.json');
   const city = cities.find(entry => entry.article_slug === COLOGNE_MARKET_GUIDE);
   const venues = [...city.venues, ...city.supplementary_venues];
-  const options = venues.map((venue, index) => {
-    const name = venue.supplementary_to_approved_image ? 'HEAVENUE'
-      : `${String.fromCodePoint(0x2460 + index)} ${venue.name_ja}`;
-    return `<option value="${venue.latitude},${venue.longitude}">${escapeHtml(name)}</option>`;
+  const legend = venues.map(venue => {
+    const name = venue.supplementary_to_approved_image ? venue.name_en : venue.name_ja;
+    return `<li>${escapeHtml(name)}</li>`;
   }).join('\n');
-  const firstPin = `${venues[0].latitude},${venues[0].longitude}`;
   return `<div class="cologne-market-map" data-cologne-map>
-  <div class="cologne-map-switches" data-map-switches role="group" aria-label="ケルンの会場マップの表示切り替え" hidden>
-    <button type="button" aria-controls="cologne-map-illustration" aria-pressed="true" data-map-mode="illustration">イラストマップ</button>
-    <button type="button" aria-controls="cologne-map-google" aria-pressed="false" data-map-mode="google">Google マップ</button>
+  <div class="cologne-map-switches" data-map-switches role="tablist" aria-label="ケルンの会場マップの表示切り替え" hidden>
+    <button type="button" role="tab" id="cologne-map-illustration-tab" aria-controls="cologne-map-illustration" aria-selected="true">イラストマップ</button>
+    <button type="button" role="tab" id="cologne-map-google-tab" aria-controls="cologne-map-google" aria-selected="false" tabindex="-1">Google マップ</button>
   </div>
-  <div id="cologne-map-illustration" data-map-illustration>${illustration}</div>
-  <div id="cologne-map-google" class="cologne-map-google" data-map-google hidden>
-    <label for="cologne-map-venue">Google マップに表示する会場</label>
-    <select id="cologne-map-venue">${options}</select>
-    <div data-map-media aria-label="Google マップで会場を表示"></div>
-    <p>地図は会場のおおよその位置です。入口や迂回は公式会場図をご確認ください。 <small><a href="https://www.openstreetmap.org/copyright">地図の位置データ</a> © OpenStreetMap contributors</small></p>
-    <a data-map-external href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(firstPin)}">Google マップと会場ピンを開く</a>
+  <div id="cologne-map-illustration" role="tabpanel" aria-labelledby="cologne-map-illustration-tab">${illustration}</div>
+  <div id="cologne-map-google" class="cologne-map-google" role="tabpanel" aria-labelledby="cologne-map-google-tab" hidden>
+    <div data-map-media data-src="${baseUrl}/embed?mid=${mapId}" aria-label="ケルンのクリスマスマーケット9会場のGoogle マップ"></div>
+    <ol class="cologne-map-legend" aria-label="地図の会場番号">${legend}</ol>
+    <p><a data-map-external href="${baseUrl}/viewer?mid=${mapId}">Google マップで全会場を開く</a></p>
+    <small><a href="https://www.openstreetmap.org/copyright">地図の位置データ</a> © OpenStreetMap contributors</small>
   </div>
 </div>`;
 }

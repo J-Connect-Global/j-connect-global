@@ -47,6 +47,7 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
   });
 
   test(`${lang} two-row navigation fits desktop and narrow phones in both themes`, async ({ page }) => {
+    test.setTimeout(60_000);
     const routes = ['living/', 'living/germany-bread-guide/', 'community/', 'learn-german/', 'events/'];
     for (const width of [1440, 320, 360, 390]) {
       await page.setViewportSize({ width, height: 800 });

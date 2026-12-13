@@ -303,20 +303,16 @@ test("mobile legal disclosure remains readable in light and dark modes", async (
   await assertRouteReady(page);
 });
 
-test("phone filters start collapsed, keep keyword search open and report selections", async ({ page }) => {
+test("phone news offers a period filter without a collapsible panel", async ({ page }) => {
   test.skip((page.viewportSize()?.width || 360) >= 760, "phone layout only");
   await openRoute(page, "/germany/ja/events/");
-  const filters = page.locator(".news-list-filters");
-  const toggle = filters.locator("summary");
-  await expect(filters).not.toHaveAttribute("open", "");
   await expect(page.locator("#newsSearch")).toBeVisible();
-  await expect(page.locator("#newsCategoryFilter")).toBeHidden();
-  await toggle.click();
-  await expect(filters).toHaveAttribute("open", "");
-  await page.locator("#newsCategoryFilter").selectOption({ index: 1 });
-  await toggle.click();
-  await expect(toggle).toContainText("1件を選択中");
-  await expect(page.locator("#newsCategoryFilter")).toBeHidden();
+  await expect(page.locator("#newsCategoryFilter, #newsAreaFilter, #newsTypeFilter")).toHaveCount(0);
+  const period = page.locator("#newsPeriodFilter");
+  await expect(period).toBeVisible();
+  await period.selectOption("30");
+  await page.reload();
+  await expect(period).toHaveValue("30");
   await assertNoHorizontalOverflow(page);
 });
 

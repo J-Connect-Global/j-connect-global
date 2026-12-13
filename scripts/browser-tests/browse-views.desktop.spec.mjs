@@ -116,7 +116,7 @@ test("travel articles highlight Living and Trips and retain original URLs", asyn
   await expect(page.locator('[data-destination] a[href$="/namibia-travel-guide/"]')).toHaveCount(1);
   await openRoute(page, '/germany/ja/living/namibia-travel-guide/');
   await expect(page.locator('.header-nav a[aria-current]')).toHaveAccessibleName('暮らし');
-  await expect(page.locator('.header-subnav a[aria-current]')).toHaveText('観光・行事');
+  await expect(page.locator('.header-subnav a[aria-current]')).toHaveText('観光・イベント');
   await expect(page.locator('a.article-back-link')).toHaveAttribute('href', '/germany/ja/living/travel/');
   await openRoute(page, '/germany/ja/events/');
   await expect(page.locator('#eventArticleGrid')).toHaveClass(/is-list-view/);

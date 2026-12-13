@@ -2,13 +2,12 @@
   const hub = document.querySelector('[data-living-hub]');
   if (!hub) return;
   const form = hub.querySelector('form');
-  const { q, category, audience, region, tag, sort, saved } = form.elements;
+  const { q, topic, audience, region, tag, sort, saved } = form.elements;
   const grid = hub.querySelector('[data-living-results]');
   const more = hub.querySelector('[data-life-more]');
   const status = hub.querySelector('[data-living-count]');
   const empty = hub.querySelector('[data-living-empty]');
   const sidebar = hub.querySelector('.life-sidebar');
-  const travelLinks = hub.closest('main').querySelector('[data-travel-links]');
   const narrow = matchMedia('(max-width: 759px)');
   const filterToggle = form.querySelector('.life-mobile-filters');
   const views = Array.from(form.querySelectorAll('[data-living-view]'));
@@ -38,7 +37,7 @@
     '仕事': 'Work', '役所・滞在': 'Authorities and residence', '行政・滞在': 'Administration and residence',
     '季節・文化': 'Seasons and culture', '医療・健康': 'Health and healthcare',
     '家族・子育て': 'Families and children', '仕事・お金': 'Work and money', '交通・車': 'Transport and driving',
-    '観光': 'Trips & events', '暮らし・買い物': 'Daily life and shopping', 'お金・税金': 'Money and tax', '住まい': 'Housing',
+    '観光': 'Travel', '暮らし・買い物': 'Daily life and shopping', 'お金・税金': 'Money and tax', '住まい': 'Housing',
     '留学生': 'International students', '働く人': 'Working people', 'ベルリン': 'Berlin',
     'バイエルン': 'Bavaria', 'ハンブルク': 'Hamburg'
   };
@@ -58,21 +57,35 @@
   function addOptions(select, values) {
     for (const value of [...new Set(values)].sort((a, b) => displayLabel(a).localeCompare(displayLabel(b), english ? 'en' : 'ja'))) select.add(new Option(displayLabel(value), value));
   }
-  addOptions(category, cards.map(card => card.category));
-  // The shared header also offers unions of the existing article categories.
-  for (const link of document.querySelectorAll('.header-subnav a')) {
-    if (link.pathname !== location.pathname) continue;
-    const value = new URL(link.href).searchParams.get('category');
-    if (value?.includes(',')) category.add(new Option(link.textContent.trim(), value));
+  const allTopics = [...new Set(cards.map(card => card.category))];
+  const groups = [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
+    const url = new URL(link.href);
+    const value = url.searchParams.get('category') || (url.pathname.endsWith('/living/travel/') ? '観光' : '');
+    return value ? [value.split(',')] : [];
+  });
+  const allTopicsLabel = topic.options[0].textContent;
+  let categories = [];
+  let archive;
+  import('/assets/js/life-archives.mjs').then(module => {
+    archive = module.mountLivingArchives(hub);
+    archive.show(categories);
+  });
+  function readCategory(params) {
+    const selected = (params.get('category') || '').split(',').filter(value => allTopics.includes(value));
+    const legacy = selected.length === 1 && groups.find(group => group.length > 1 && group.includes(selected[0]));
+    categories = legacy || selected;
+    topic.replaceChildren(new Option(allTopicsLabel, ''));
+    addOptions(topic, categories.length ? categories : allTopics.filter(value => value !== '観光'));
+    topic.value = params.get('topic') || (legacy ? selected[0] : '');
+    if (topic.selectedIndex === -1) topic.value = '';
+    topic.closest('label').hidden = topic.options.length <= 2;
   }
   addOptions(audience, cards.flatMap(card => card.audience));
   addOptions(region, cards.flatMap(card => card.region));
   addOptions(tag, [...tagCounts.keys()].filter(value => tagCounts.get(value) >= 3));
   for (const group of sidebar.querySelectorAll('[data-life-shortcuts]')) {
     const select = form.elements[group.dataset.lifeShortcuts];
-    const keys = select === category
-      ? ['住まい', '役所・滞在', '医療・健康', '家族・子育て', '暮らし・買い物', '交通・車']
-      : [...select.options].map(option => option.value).filter(Boolean);
+    const keys = [...select.options].map(option => option.value).filter(Boolean);
     for (const value of [...keys.filter(key => [...select.options].some(option => option.value === key)), '']) {
       const button = document.createElement('button');
       button.type = 'button';
@@ -99,16 +112,19 @@
   let limit = pageSize();
   function readLocation() {
     const params = new URLSearchParams(location.search);
-    for (const field of [q, category, audience, region, tag, sort]) field.value = params.get(field.name) || '';
+    readCategory(params);
+    for (const field of [q, audience, region, tag, sort]) field.value = params.get(field.name) || '';
     saved.checked = params.get('saved') === '1';
     mode = window.JConnectListViews.normalize(params.get('view') || readStorage('jconnectLivingColumnView'), 'list');
     limit = Math.max(pageSize(), Number(history.state?.livingLimit) || 0);
   }
   function writeLocation(method = 'replaceState') {
     const url = new URL(location.href);
-    for (const field of [q, category, audience, region, tag, sort]) {
+    for (const field of [q, topic, audience, region, tag, sort]) {
       if (field.value) url.searchParams.set(field.name, field.value); else url.searchParams.delete(field.name);
     }
+    if (categories.length) url.searchParams.set('category', categories.join(','));
+    else url.searchParams.delete('category');
     if (saved.checked) url.searchParams.set('saved', '1'); else url.searchParams.delete('saved');
     if (mode !== 'list') url.searchParams.set('view', mode); else url.searchParams.delete('view');
     if (url.href !== location.href || method === 'replaceState') history[method]({ ...history.state, livingLimit: limit }, '', url);
@@ -117,12 +133,12 @@
   function show() {
     const words = q.value.trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
     const order = sort.value ? [...cards].sort((a, b) => (sort.value === 'oldest' ? 1 : -1) * a.published.localeCompare(b.published)) : cards;
-    const categories = category.value.split(',').filter(Boolean);
     let matched = 0;
     order.forEach((card, index) => {
       if (grid.children[index] !== card.node) grid.insertBefore(card.node, grid.children[index]);
       const kept = bookmarks.has(card.url);
       const visible = words.every(word => card.text.includes(word)) && (categories.length ? categories.includes(card.category) : card.category !== '観光')
+        && (!topic.value || card.category === topic.value)
         && (!tag.value || card.tags.includes(tag.value)) && (!audience.value || card.audience.includes(audience.value))
         && (!region.value || card.region.includes(region.value)) && (!saved.checked || kept);
       if (visible) matched += 1;
@@ -132,7 +148,7 @@
       button.setAttribute('aria-pressed', String(kept));
       button.setAttribute('aria-label', english ? `${kept ? 'Remove bookmark' : 'Save'}: ${card.title}` : `${kept ? '保存を解除' : '保存'}：${card.title}`);
     });
-    const hasFilter = !!(q.value || category.value || tag.value || audience.value || region.value || saved.checked);
+    const hasFilter = !!(q.value || categories.length || topic.value || tag.value || audience.value || region.value || saved.checked);
     status.textContent = hasFilter ? (english ? `${matched} ${matched === 1 ? 'article' : 'articles'} found` : `${matched}件の記事が見つかりました`) : '';
     empty.hidden = matched !== 0;
     more.hidden = matched <= limit;
@@ -140,16 +156,16 @@
     hub.dataset.view = mode;
     window.JConnectListViews.apply(grid, mode, views, button => button.dataset.livingView);
     sidebar.hidden = mode !== 'list' || categories.length > 0;
-    travelLinks.hidden = !categories.includes('観光');
+    archive?.show(categories);
     hub.toggleAttribute('data-category-selected', categories.length > 0);
     sidebar.querySelectorAll('[data-shortcut]').forEach(button => button.setAttribute('aria-pressed', String(form.elements[button.dataset.shortcut].value === button.value)));
-    const filtered = [category, audience, region].some(field => field.value);
+    const filtered = [topic, audience, region].some(field => field.value);
     filterToggle.textContent = english ? (filtered ? 'Filters (active)' : 'Filters') : `絞り込み${filtered ? '（選択中）' : ''}`;
   }
   function apply(method = 'replaceState') { limit = pageSize(); writeLocation(method); show(); }
   form.addEventListener('submit', event => { event.preventDefault(); apply(); });
   q.addEventListener('input', () => apply());
-  form.addEventListener('change', event => apply(event.target === category ? 'pushState' : 'replaceState'));
+  form.addEventListener('change', event => apply(event.target === topic ? 'pushState' : 'replaceState'));
   views.forEach(button => button.addEventListener('click', () => {
     mode = button.dataset.livingView;
     writeStorage('jconnectLivingColumnView', mode);
@@ -157,7 +173,7 @@
   }));
   sidebar.addEventListener('click', event => {
     const button = event.target.closest('[data-shortcut]');
-    if (button) { const field = form.elements[button.dataset.shortcut]; field.value = button.value; apply(field === category ? 'pushState' : 'replaceState'); }
+    if (button) { const field = form.elements[button.dataset.shortcut]; field.value = button.value; apply(); }
   });
   for (const reset of hub.querySelectorAll('[data-living-reset]')) reset.addEventListener('click', () => { form.reset(); apply(); });
   filterToggle.addEventListener('click', () => filterToggle.setAttribute('aria-expanded', String(filterToggle.getAttribute('aria-expanded') !== 'true')));

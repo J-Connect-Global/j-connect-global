@@ -664,7 +664,7 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await page.locator('.header-category-trigger').click();
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
   await expect(page.locator('.jcr-profile-menu a[href="' + my + '"]')).toBeVisible();
-  await page.getByRole('button', {name:'外観設定',exact:true}).click();
+  await page.getByRole('button', {name:'見た目の設定',exact:true}).click();
   await page.locator('select[data-settings-key=theme]').selectOption('dark');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   await page.locator('select[data-settings-key=theme]').selectOption('light');
@@ -727,7 +727,7 @@ test('seasonal backgrounds preserve contrast and persist on public detail pages 
   await mockEndpoint(page);
   await page.goto(home);
   await page.getByRole('button',{name:'プロフィール・ログイン',exact:true}).click();
-  await page.getByRole('button',{name:'外観設定',exact:true}).click();
+  await page.getByRole('button',{name:'見た目の設定',exact:true}).click();
   const picker=page.locator('[data-settings-key=wallpaper]');
   await picker.locator('summary').click();
   await picker.locator('[data-wallpaper-group=seasonal]').click();
@@ -787,8 +787,8 @@ test('reader tools fit a narrow dark-mode viewport', async ({ page }) => {
   expect(await page.locator('[data-jc-my]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await expect(page.getByRole('button', {name:'プロフィール・ログイン',exact:true})).toBeInViewport({ratio:1});
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
-  await page.getByRole('button', {name:'外観設定',exact:true}).click();
-  const profileDialog = page.getByRole('dialog',{name:'外観設定'});
+  await page.getByRole('button', {name:'見た目の設定',exact:true}).click();
+  const profileDialog = page.getByRole('dialog',{name:'見た目の設定'});
   await expect(profileDialog).toBeVisible();
   expect(await profileDialog.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await page.getByRole('button',{name:'閉じる',exact:true}).click();

@@ -28,13 +28,30 @@ export function initializeHeaderNavigation(edition) {
   const editionRoot = '/germany/' + edition + '/';
   for (const link of sections) {
     const target = new URL(link.href);
-    if (target.pathname === editionRoot + 'events/' && target.hash === '#news') {
+    const en = edition === 'en';
+    if (target.pathname === editionRoot && target.searchParams.get('home') === 'weekly') {
+      target.pathname += 'my/';
+      target.search = '';
+      link.textContent = 'My J-Connect';
+    } else if (target.pathname === editionRoot && target.searchParams.get('home') === 'guide') {
+      target.searchParams.set('home', 'appearance');
+      link.textContent = en ? 'Appearance' : '見た目の設定';
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.setAttribute('data-jcr-open-appearance', '');
+      link.classList.remove('active');
+      link.removeAttribute('aria-current');
+    } else if (target.pathname === editionRoot + 'events/' && target.hash === '#news') {
       target.hash = '';
+      if (!target.search) link.textContent = en ? 'All' : 'すべて';
     } else if (target.pathname === editionRoot + 'living/travel/') {
       target.pathname = editionRoot + 'living/';
       target.searchParams.set('category', '観光');
+      link.textContent = en ? 'Travel & events' : '観光・イベント';
     } else if (target.pathname === editionRoot + 'living/' && target.hash === '#columns') {
       target.hash = '';
+      if (target.searchParams.get('category') === '季節・文化') {
+        link.textContent = en ? 'Culture & columns' : '文化・コラム';
+      }
     }
     link.href = target.href;
   }
@@ -83,9 +100,13 @@ function initializeSectionNavigation(links) {
           url.searchParams.delete('section');
           url.searchParams.delete('view');
         }
-        if (url.href === location.href) return;
         const state = { ...history.state };
-        if (parameter === 'category') delete state.livingLimit;
+        if (parameter === 'category') {
+          delete state.livingLimit;
+          url.searchParams.delete('topic');
+          url.searchParams.delete('archive');
+        }
+        if (url.href === location.href) return;
         history.pushState(state, '', url);
         window.dispatchEvent(new Event('jconnect:header-filter'));
       });

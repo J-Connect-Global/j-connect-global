@@ -640,9 +640,10 @@
 
   <section class="hero jc-directory-hero directory-list-heading">
       <div class="hero-box jc-directory-hero-box jobs-hero-box">
-      <div class="jobs-hero-main">
+      <div class="jobs-hero-main directory-list-title">
         <div class="jc-directory-breadcrumb"><a href="/germany/en/jobs/">Work &amp; jobs</a><span>Job listings</span></div>
         <h1>Jobs in Germany</h1>
+        <a class="btn btn-primary directory-list-action" href="/germany/en/jobs/posting/">Post a vacancy for free</a>
       </div>
     </div>
   </section>
@@ -656,23 +657,17 @@
       </div>
 
       <div class="listing-region">
-        <div class="label">Region</div>
-        <div class="filter-chip-group jc-chip-group" id="regionChipGroup" role="group" aria-label="Filter by region"></div>
+        <div class="area-filter-row">
+          <label class="filter-label" for="jobsRegion">Location</label>
+          <select class="input jobs-filter-select" id="jobsRegion"><option value="">All</option></select>
+        </div>
       </div>
-
-  </div>
-  <div class="view-toggle-wrap jc-filter-row" id="jobsViewToggle">
-    <div class="view-toggle" role="group" aria-label="Change view">
-      <button id="listViewBtn" class="view-btn active" type="button" aria-pressed="true">Detailed list</button>
-      <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">Grid</button>
-      <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">Compact list</button>
-    </div>
   </div>
 
-  <main class="layout jc-directory-layout list-mode" id="mainLayout">
+  <main class="layout jc-directory-layout list-mode directory-listing-layout" id="mainLayout">
     <aside class="panel filters jc-control-panel jc-directory-sidebar" id="jobsFilters">
       <div class="panel-title-row">
-        <h2 class="panel-title">Search filters</h2>
+        <h2 class="panel-title">Filters</h2>
         <button class="reset-btn" id="resetBtn" type="button">Reset</button>
       </div>
 
@@ -727,7 +722,7 @@
     </aside>
 
     <section class="content jc-directory-results">
-      <div class="toolbar jc-results-toolbar">
+      <div class="toolbar jc-results-toolbar directory-results-toolbar">
         <div>
           <h2 class="results-title" id="jobListingsTitle">Job listings</h2>
           <div class="results-sub" id="resultsSummary" aria-live="polite"><!-- PUBLIC-SNAPSHOT:jobs-summary:start -->
@@ -737,11 +732,18 @@ Showing 4 current listings.
 Data last updated: 16 November 2026
 <!-- PUBLIC-SNAPSHOT:jobs-updated:end --></p>
           <noscript><p class="jobs-data-updated">All published vacancies are shown. Enable JavaScript to search, filter and save jobs.</p></noscript>
+          <div class="jobs-results-controls" id="jobsResultsControls" aria-label="Job listing display options">
+            <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">Saved</button>
+            <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">Newest first</button>
+            <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">Oldest first</button>
+          </div>
         </div>
-        <div class="jobs-results-controls" id="jobsResultsControls" aria-label="Job listing display options">
-          <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">Saved</button>
-          <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">Newest first</button>
-          <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">Oldest first</button>
+        <div class="content-tools jobs-view-tools" id="jobsViewToggle">
+          <div class="view-toggle view-segment" role="group" aria-label="Change view">
+            <button id="listViewBtn" class="view-btn active" type="button" aria-pressed="true">Detailed list</button>
+            <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">Grid</button>
+            <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">Compact list</button>
+          </div>
         </div>
       </div>
 
@@ -753,12 +755,14 @@ Data last updated: 16 November 2026
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">会計アシスタント（Japanese Desk）</h3>
               <div class="jobs-card-company">A社 (求人サンプル)</div>
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">ハンブルク</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">インターン</span></div>
+              </div>
               <p class="job-summary jobs-card-summary">日系クライアント向けの会計補助、月次処理サポート、文書翻訳を担当。</p>
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">ハンブルク</span></div>
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">インターン</span></div>
 
 
 
@@ -776,12 +780,14 @@ Data last updated: 16 November 2026
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">物流オペレーション担当</h3>
               <div class="jobs-card-company">B社 (求人サンプル)</div>
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">デュッセルドルフ</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
+              </div>
               <p class="job-summary jobs-card-summary">倉庫・輸送管理、日系顧客対応。</p>
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">デュッセルドルフ</span></div>
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
 
 
 
@@ -799,12 +805,14 @@ Data last updated: 16 November 2026
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">サポートエンジニア</h3>
               <div class="jobs-card-company">C社 (求人サンプル)</div>
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">デュッセルドルフ</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
+              </div>
               <p class="job-summary jobs-card-summary">ITサポート業務。</p>
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">デュッセルドルフ</span></div>
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
 
 
 
@@ -822,12 +830,14 @@ Data last updated: 16 November 2026
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">営業担当（食品）</h3>
               <div class="jobs-card-company">D社 (求人サンプル)</div>
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">フランクフルト</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
+              </div>
               <p class="job-summary jobs-card-summary">食品営業。</p>
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">フランクフルト</span></div>
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
 
 
 
@@ -943,7 +953,7 @@ Data last updated: 16 November 2026
 
     const els = {
       keywordInput: document.getElementById('keywordInput'),
-      regionChipGroup: document.getElementById('regionChipGroup'),
+      regionSelect: document.getElementById('jobsRegion'),
       positionSelect: document.getElementById('positionSelect'),
       categoryChipGroup: document.getElementById('categoryChipGroup'),
       detailCategoryChipGroup: document.getElementById('detailCategoryChipGroup'),
@@ -1282,7 +1292,7 @@ Data last updated: 16 November 2026
     }
 
     function renderFilterChips(){
-      renderFilterChipGroup(els.regionChipGroup, jobs.map(j => j.region || j.city), 'region', false);
+      renderFilterSelect(els.regionSelect, jobs.map(j => j.region || j.city), 'region');
       renderSectorSelect();
       renderFilterChipGroup(els.categoryChipGroup, jobs.map(j => j.category), 'category');
       renderFilterChipGroup(els.detailCategoryChipGroup, jobs.map(j => j.detail_category), 'detailCategory');
@@ -1607,13 +1617,15 @@ Data last updated: 16 November 2026
               <div class="job-main">
                 <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(position)}</h3>
                 ${hasDisplayValue(company) ? `<div class="jobs-card-company">${escapeHtml(company)}</div>` : ''}
+                <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                  ${metaItem("Location", region)}
+                  ${metaItem("Employment type", job.employment_type)}
+                </div>
                 ${hasDisplayValue(summary) ? `<p class="job-summary jobs-card-summary">${escapeHtml(summary)}</p>` : ''}
               </div>
 
               <div class="job-side">
                 <div class="jobs-card-meta jc-result-meta">
-                  ${metaItem("Location", region)}
-                  ${metaItem("Employment type", job.employment_type)}
                   ${metaItem("Working arrangement", job.work_style)}
                   ${metaItem("Language", job.language)}
                   ${metaItem("Visa", job.visa_support)}
@@ -1936,7 +1948,12 @@ Data last updated: 16 November 2026
         renderSalaryRangeLabel();
         filterJobs();
       });
-      els.positionSelect?.addEventListener('change', () => {
+      els.regionSelect.addEventListener('change', () => {
+      filterState.region = els.regionSelect.value;
+      filterJobs();
+    });
+
+    els.positionSelect?.addEventListener('change', () => {
         filterState.position = els.positionSelect.value || '';
         filterJobs();
       });

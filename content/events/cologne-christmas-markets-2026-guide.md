@@ -123,19 +123,19 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [初めての3時間コース](#初めての3時間コース) ／ [子連れコース](#子連れコース) ／ [12月26日以降のコース](#12月26日以降のコース)
 
-遊びには、スケート、観覧車やメリーゴーランド、ステージなどを含みます。
+遊びには、スケート、観覧車やメリーゴーランド、ステージなどを含みます。食事は屋台で選べる料理の幅を目安にしています。
 
-| 行き先 | ひとことで | 地図 | 写真 | 遊び | お土産 | 子連れ |
-| --- | --- | --- | --- | --- | --- | --- |
-| ① ケルン大聖堂前 | 大聖堂と光の天幕の夜景 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln) | 3/3 | 2/3 | 3/3 | 2/3 |
-| ② アルター・マルクト | 小人の物語と職人の手仕事 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln) | 3/3 | 2/3 | 3/3 | 3/3 |
-| ③ ホイマルクト | 旧市街の屋外スケート | [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln) | 3/3 | 3/3 | 2/3 | 3/3 |
-| ④ チョコレート博物館前 | ライン川の夜景と大観覧車 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) | 3/3 | 3/3 | 2/3 | 3/3 |
-| ⑤ 天使の市場 | 白い星のイルミネーション | [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) | 3/3 | 2/3 | 3/3 | 2/3 |
-| ⑥ ニコラウス村 | 中世の城門と木組みの村 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) | 2/3 | 2/3 | 2/3 | 3/3 |
-| ⑦ シュタットガルテン | 地元作家の雑貨と手工芸 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) | 2/3 | 1/3 | 3/3 | 2/3 |
-| ⑧ メディアパーク | 池のほとりのサンタ市場 | [Google マップ](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) | 2/3 | 3/3 | 2/3 | 3/3 |
-| ⑨ HEAVENUE | ピンクの照明とドラァグショー | [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) | 3/3 | 3/3 | 1/3 | 1/3 |
+| 行き先 | 見どころ | 写真 | 遊び | 食事 | お土産 | 子連れ | 地図 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ① ケルン大聖堂前 | 大聖堂と光の天幕の夜景 | 3/3 | 2/3 | 3/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln) |
+| ② アルター・マルクト | 小人の物語と職人の手仕事 | 3/3 | 2/3 | 2/3 | 3/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln) |
+| ③ ホイマルクト | 旧市街の屋外スケート | 3/3 | 3/3 | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln) |
+| ④ チョコレート博物館前 | ライン川の夜景と大観覧車 | 3/3 | 3/3 | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) |
+| ⑤ 天使の市場 | 白い星のイルミネーション | 3/3 | 2/3 | 3/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) |
+| ⑥ ニコラウス村 | 中世の城門と木組みの村 | 2/3 | 2/3 | 2/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) |
+| ⑦ シュタットガルテン | 地元作家の雑貨と手工芸 | 2/3 | 1/3 | 2/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) |
+| ⑧ メディアパーク | 池のほとりのサンタ市場 | 2/3 | 3/3 | 2/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) |
+| ⑨ HEAVENUE | ピンクの照明とドラァグショー | 3/3 | 3/3 | 2/3 | 1/3 | 1/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) |
 
 :::cologne-market-video
 
@@ -276,11 +276,11 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 **ケルンならではの3品**
 
-:::article-info
-- **大聖堂型ワッフル（⑤ 天使の市場）**　地元のCafé Rieseが出す、大聖堂の形をしたワッフル。甘いものを選ぶなら、ノイマルクトで探してみてください。 [天使の市場の屋台](https://www.markt-der-engel.de/)
-- **チョコレート入りソーセージ（④ 港マーケット）**　2026年に主催者が案内している「Schokoladenbratwurst」は、港のHafen-Grill限定です。 [港マーケットの飲食案内](https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken)
-- **赤と白の2026年マグ（① ケルン大聖堂前）**　ケルンの街の色を使った2種類。柄には屋台や人物と一緒に「2026」が描かれています。 [大聖堂前の2026年マグ写真（公式PDF）](https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5)
-:::
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![大聖堂の尖塔をかたどったワッフル](/assets/images/events/cologne-local-cathedral-waffle-ai-20261213.webp) | 大聖堂型ワッフル（⑤ 天使の市場） | 地元のCafé Rieseが出す、大聖堂の形をしたワッフル。甘いものを選ぶなら、ノイマルクトで探してみてください。 | [天使の市場の屋台](https://www.markt-der-engel.de/) |
+| ![パンに挟んだ焼きソーセージとチョコレート](/assets/images/events/cologne-local-chocolate-bratwurst-ai-20261213.webp) | チョコレート入りソーセージ（④ 港マーケット） | 2026年に主催者が案内している「Schokoladenbratwurst」は、港のHafen-Grill限定です。 | [港マーケットの飲食案内](https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken) |
+| ![クリスマス柄の赤と白のマグ](/assets/images/events/cologne-local-market-mugs-ai-20261213.webp) | 赤と白の2026年マグ（① ケルン大聖堂前） | ケルンの街の色を使った2種類。柄には屋台や人物と一緒に「2026」が描かれています。 | [大聖堂前の2026年マグ写真（公式PDF）](https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5) |
 
 | イラスト | ドイツ語名 | 日本語名 | ひとこと |
 | --- | --- | --- | --- |
@@ -290,8 +290,6 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ![ライベクーヘン](/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp) | Reibekuchen | じゃがいもの揚げ焼き | カリッとした食感で、リンゴソースとも好相性。 |
 | ![フラムラックス・ブレートヒェン](/assets/images/events/cologne-food-flammlachs-broetchen-ai-20261205.webp) | Flammlachs-Brötchen | 炙りサーモンのパン | 直火で香ばしく焼いたサーモンを挟んだ一品。 |
 | ![ゲブランテ・マンデルン](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | 砂糖がけアーモンド | カリッとした砂糖の衣と香ばしさを楽しめます。 |
-
-![りんごのソースを添えたライベクーヘン](/assets/images/events/cologne-guide-reibekuchen-photo.webp "ライベクーヘンの実物例。2019年撮影の料理写真です。")
 
 肉を避けるなら、ライベクーヘンやワッフルは材料と調理油を屋台で確認を。大聖堂前では、公式会場図の屋台番号から食べたいものを探せます。
 

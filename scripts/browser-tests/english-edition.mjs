@@ -844,7 +844,7 @@ test('English family and healthcare routes preserve medical boundaries, attribut
 test('English news cards use the visible English heading as their keyboard link name', async ({ page }) => {
   await page.goto('/germany/en/events/?section=news#news');
   await page.getByRole('button', { name: 'Decline' }).click();
-  await expect(page.getByRole('button', { name: 'News', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#newsGrid')).toHaveClass(/is-compact-view/);
   const firstCard = page.locator('#newsGrid [data-news-card]').first();
   const title = await firstCard.getByRole('heading', { level: 3 }).innerText();
   const destination = await firstCard.locator('a[href]').getAttribute('href');
@@ -854,8 +854,9 @@ test('English news cards use the visible English heading as their keyboard link 
     await page.locator('#newsSearch').fill(keyword);
     await expect(firstCard).toBeVisible();
   }
-  await expect(firstCard).toHaveAccessibleName(title);
-  await firstCard.press('Enter');
+  const link = firstCard.getByRole('link', { name: title, exact: true });
+  await expect(link).toBeVisible();
+  await link.press('Enter');
   await expect(page).toHaveURL(url => url.pathname === destination);
 });
 

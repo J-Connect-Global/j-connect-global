@@ -265,7 +265,7 @@ document.addEventListener('DOMContentLoaded', function () {
 (function () {
   if (!window.matchMedia) return;
   var mobile = window.matchMedia('(max-width: 759px)');
-  var selector = '.filters.panel, .filters > .filter-panel, aside.filter-bar, .news-events-filter-pane';
+  var selector = '.filters.panel, .filters > .filter-panel, aside.filter-bar, .news-events-filter-pane:not(.news-list-filters .news-events-filter-pane)';
   var panels = [];
   var counter = 0;
 
@@ -378,7 +378,8 @@ document.addEventListener('DOMContentLoaded', function () {
       eligible.forEach(function (item, index) { if (index >= limit) item.classList.add('jc-more-hidden'); });
       var rest = eligible.length - Math.min(limit, eligible.length);
       button.hidden = rest <= 0;
-      button.textContent = 'もっと見る（残り' + rest + '件）';
+      button.textContent = document.documentElement.lang === 'en'
+        ? 'Show more (' + rest + ' remaining)' : 'もっと見る（残り' + rest + '件）';
     }
 
     button.addEventListener('click', function () {

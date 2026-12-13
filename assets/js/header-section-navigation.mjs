@@ -1,21 +1,95 @@
-export function initializeSectionNavigation(links) {
+export function initializeHeaderNavigation(edition) {
+  const menu = document.querySelector('.site-header .category-dropdown');
+  const ribbon = [...document.querySelectorAll('.site-header .header-nav a')];
+  const german = ribbon.find(link => link.pathname === '/germany/' + edition + '/learn-german/');
+  if (german) {
+    ribbon.splice(ribbon.indexOf(german), 1);
+    ribbon.push(german);
+    german.parentElement.append(german);
+  }
+  if (menu && ribbon.length) {
+    const root = '/germany/' + edition + '/';
+    const links = [...menu.querySelectorAll('a')];
+    const tools = links.find(link => link.pathname === root + 'tools/');
+    const about = links.find(link => link.pathname === root + 'about/');
+    function decorate(link) {
+      const emoji = link.querySelector('[aria-hidden]')?.cloneNode(true) || document.createElement('span');
+      emoji.setAttribute('aria-hidden', 'true');
+      if (!emoji.textContent) emoji.textContent = link === tools ? '✨' : 'ℹ️';
+      const label = link.querySelector('[data-nav-label]')?.cloneNode(true) || document.createElement('span');
+      if (!label.textContent) label.textContent = link.textContent.trim();
+      const copy = link.cloneNode(false);
+      copy.append(emoji, label);
+      return copy;
+    }
+    menu.replaceChildren(...[tools, ...ribbon, about].filter(Boolean).map(decorate));
+  }
+  const sections = [...document.querySelectorAll('.header-subnav a')];
+  const editionRoot = '/germany/' + edition + '/';
+  for (const link of sections) {
+    const target = new URL(link.href);
+    if (target.pathname === editionRoot + 'events/' && target.hash === '#news') {
+      target.hash = '';
+    } else if (target.pathname === editionRoot + 'living/travel/') {
+      target.pathname = editionRoot + 'living/';
+      target.searchParams.set('category', '観光');
+    } else if (target.pathname === editionRoot + 'living/' && target.hash === '#columns') {
+      target.hash = '';
+    }
+    link.href = target.href;
+  }
+  if (sections.length) initializeSectionNavigation(sections);
+}
+
+function initializeSectionNavigation(links) {
   const initialSection = links.find(link => link.hasAttribute('aria-current'));
+  const root = document.querySelector('[data-category-navigation]');
+  const heading = root?.querySelector('[data-category-heading]');
+  const defaultHeading = heading?.textContent;
+  const parameter = root?.dataset.categoryNavigation;
+  const onPage = links.filter(link => link.pathname === location.pathname);
+  const values = new Map(onPage.map(link => [link, new URL(link.href).searchParams.get(parameter)]));
 
   function updateSectionNavigation() {
     const current = new URL(location.href);
-    const onPage = links.filter(link => link.pathname === current.pathname);
-    const active = onPage.find(link => {
-      const filter = new URL(link.href).searchParams;
-      return link.search && [...filter].every(([key, value]) => {
-        const selected = current.searchParams.get(key);
-        return value === selected || value.split(',').includes(selected);
-      });
-    }) || onPage.find(link => !link.search && link.hash && link.hash === current.hash) || initialSection;
+    const selected = current.searchParams.get(parameter);
+    const active = parameter
+      ? onPage.find(link => values.get(link) && values.get(link) === selected)
+        || onPage.find(link => values.get(link)?.split(',').includes(selected))
+        || (!selected && onPage.find(link => !values.get(link)))
+      : onPage.find(link => {
+          const filter = new URL(link.href).searchParams;
+          return link.search && [...filter].every(([key, value]) => current.searchParams.get(key) === value);
+        }) || onPage.find(link => link.hash && link.hash === current.hash) || initialSection;
     links.forEach(link => {
       link.classList.toggle('active', link === active);
       if (link === active) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     });
+    if (heading) heading.textContent = selected && active ? active.textContent.trim() : defaultHeading;
+  }
+
+  if (parameter) {
+    for (const link of onPage) {
+      link.addEventListener('click', event => {
+        if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        const url = new URL(location.href);
+        const value = values.get(link);
+        if (value) url.searchParams.set(parameter, value);
+        else url.searchParams.delete(parameter);
+        url.hash = '';
+        if (parameter === 'news_category') {
+          url.searchParams.delete('section');
+          url.searchParams.delete('view');
+        }
+        if (url.href === location.href) return;
+        const state = { ...history.state };
+        if (parameter === 'category') delete state.livingLimit;
+        history.pushState(state, '', url);
+        window.dispatchEvent(new Event('jconnect:header-filter'));
+      });
+    }
   }
 
   updateSectionNavigation();

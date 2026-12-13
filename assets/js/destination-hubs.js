@@ -1,43 +1,8 @@
 (() => {
-  const tabs = [...document.querySelectorAll('[data-news-scope]')];
-  if (tabs.length) {
-    const groups = {
-      news: ['#hub-latest-news', '#news'],
-      events: ['#hub-featured-events', '#events', '.edition-feature'],
-      columns: ['#columns']
-    };
-    const modeFromUrl = () => {
-      const mode = new URLSearchParams(location.search).get('section');
-      return ['news', 'events'].includes(mode) ? mode : 'all';
-    };
-    function showScope(mode) {
-      tabs.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.newsScope === mode)));
-      for (const [group, selectors] of Object.entries(groups)) {
-        const hidden = mode !== 'all' && group !== mode;
-        for (const selector of selectors) document.querySelector(selector).hidden = hidden;
-      }
-      document.querySelector('.edition-news-sections').classList.toggle('is-focused', mode !== 'all');
-    }
-    function selectScope(mode) {
-      const url = new URL(location.href);
-      if (mode === 'all') url.searchParams.delete('section');
-      else url.searchParams.set('section', mode);
-      url.hash = '';
-      history.replaceState(history.state, '', url);
-      showScope(mode);
-    }
-    function restore() {
-      const mode = modeFromUrl();
-      const id = location.hash.slice(1);
-      const group = id === 'life-updates' ? 'news' : id;
-      // A section link can be followed from any tab, including from the archive navigation.
-      showScope(mode !== 'all' && Object.hasOwn(groups, group) && mode !== group ? 'all' : mode);
-      if (id === 'edition-credits') document.getElementById(id).open = true;
-    }
-    tabs.forEach(tab => tab.addEventListener('click', () => selectScope(tab.dataset.newsScope)));
-    window.addEventListener('hashchange', restore);
-    window.addEventListener('pageshow', restore);
-    restore();
+  // Keep old scope links usable alongside the archive anchors.
+  if (document.querySelector('[data-news-hub]') && !location.hash) {
+    const section = new URLSearchParams(location.search).get('section');
+    if (section === 'events') document.getElementById('events').scrollIntoView();
   }
 
   const form = document.querySelector('[data-destination-filter]');

@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test';
 
 const editions = [
-  { lang: 'ja', primary: ['ホーム', 'ニュース', '暮らし', '掲示板', 'ドイツ語', '求人'],
+  { lang: 'ja', primary: ['ホーム', 'ニュース', '暮らし', '掲示板', '求人', 'ドイツ語'],
     transport: '交通', deck: '単語カード', travel: '観光・行事', family: '家族・医療' },
-  { lang: 'en', primary: ['Home', 'News', 'Living', 'Community', 'German', 'Jobs'],
+  { lang: 'en', primary: ['Home', 'News', 'Living', 'Community', 'Jobs', 'German'],
     transport: 'Transport', deck: 'Flashcards', travel: 'Trips & events', family: 'Family & health' }
 ];
 
@@ -13,17 +13,36 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
   test(`${lang} two-row navigation connects existing destinations`, async ({ page }) => {
     const ribbon = page.locator('.header-nav');
     const sections = page.locator('.header-subnav');
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
     await page.goto(base + 'events/news/db-2027-timetable-family-ticket/');
     await expect(ribbon.locator('[data-nav-label]')).toHaveText(primary);
     await expect(ribbon.locator('[aria-current]')).toHaveAccessibleName(primary[1]);
     await expect(sections.locator('[aria-current]')).toHaveText(transport);
     await ribbon.getByRole('link', { name: primary[1], exact: true }).click();
     await expect(page).toHaveURL(new RegExp(base + 'events/$'));
+    const grid = page.locator('#newsGrid');
+    await expect(grid).toHaveClass(/is-compact-view/);
+    const dates = await grid.locator('time').evaluateAll(nodes => nodes.map(node => node.dateTime));
+    expect(dates).toEqual([...dates].sort().reverse());
+    await page.evaluate(() => {
+      window.categoryNavigationMarker = true;
+      window.scrollTo({ top: 220, behavior: 'instant' });
+    });
+    const newsScroll = await page.evaluate(() => scrollY);
+    expect(newsScroll).toBeGreaterThan(0);
     await sections.getByRole('link', { name: transport, exact: true }).click();
+    await expect(grid).toHaveClass(/is-list-view/);
+    await expect(grid).not.toHaveClass(/is-compact-view/);
+    await expect(page.locator('#newsTitle')).toHaveText(transport);
+    expect(await page.evaluate(() => window.categoryNavigationMarker)).toBe(true);
+    expect(await page.evaluate(() => scrollY)).toBe(newsScroll);
+    await page.locator('[data-view-toggle="news"] [data-view-mode="grid"]').click();
+    await expect(grid).toHaveClass(/is-grid-view/);
+    await page.goBack();
+    await expect(grid).toHaveClass(/is-compact-view/);
+    await page.goForward();
+    await expect(grid).toHaveClass(/is-grid-view/);
     await expect(page.locator('#newsCategoryFilter')).toHaveValue('transport');
-    await expect.poll(() => page.locator('#news').evaluate(section =>
-      section.getBoundingClientRect().top >= document.querySelector('.site-header').getBoundingClientRect().bottom
-    )).toBe(true);
     const matching = page.locator('[data-news-card]:visible');
     await expect(matching.first()).toBeVisible();
     expect((await matching.evaluateAll(cards => cards.every(card => card.dataset.newsCategory.split(' ').includes('transport'))))).toBe(true);
@@ -38,24 +57,61 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
       ['家族・子育て', '医療・健康'].includes(card.dataset.category)
     ))).toBe(true);
     await sections.getByRole('link', { name: travel, exact: true }).click();
-    await expect(page).toHaveURL(new RegExp(base + 'living/travel/$'));
+    await expect(page).toHaveURL(url => url.pathname === base + 'living/' && url.searchParams.get('category') === '観光');
     await expect(page.locator('main a[href$="/events/#events"]')).toBeVisible();
-    await ribbon.getByRole('link', { name: primary[4], exact: true }).click();
+    await expect(page.locator('[data-living-results] article:visible').first()).toHaveAttribute('data-category', '観光');
+    await page.goBack();
+    await expect(sections.locator('[aria-current]')).toHaveText(family);
+    await page.goForward();
+    await expect(sections.locator('[aria-current]')).toHaveText(travel);
+    await ribbon.getByRole('link', { name: primary[3], exact: true }).click();
+    const sale = sections.locator('a').first();
+    const saleLabel = await sale.textContent();
+    await page.evaluate(() => { window.categoryNavigationMarker = true; });
+    await sale.click();
+    await expect(page.locator('#communityTitle')).toHaveText(saleLabel);
+    expect(await page.evaluate(() => window.categoryNavigationMarker)).toBe(true);
+    await page.goBack();
+    await expect(page.locator('#communityTitle')).not.toHaveText(saleLabel);
+    await page.goForward();
+    await expect(page.locator('#communityTitle')).toHaveText(saleLabel);
+    await page.reload();
+    await expect(page.locator('#communityTitle')).toHaveText(saleLabel);
+    await ribbon.getByRole('link', { name: primary[5], exact: true }).click();
     await sections.getByRole('link', { name: deck, exact: true }).click();
     await expect(page).toHaveURL(new RegExp(base + 'learn-german/flashcards/$'));
     await expect(sections.locator('[aria-current]')).toHaveText(deck);
   });
 
   test(`${lang} two-row navigation fits desktop and narrow phones in both themes`, async ({ page }) => {
-    test.setTimeout(60_000);
-    const routes = ['living/', 'living/germany-bread-guide/', 'community/', 'learn-german/', 'events/'];
+    test.setTimeout(90_000);
+    const routes = ['living/?category=住まい', 'living/germany-bread-guide/', 'community/', 'jobs/', 'learn-german/', 'events/', 'events/?news_category=transport'];
     for (const width of [1440, 320, 360, 390]) {
       await page.setViewportSize({ width, height: 800 });
-      for (const route of width === 320 ? routes : routes.slice(0, 2)) {
+      for (const route of routes) {
         await page.goto(base + route, { waitUntil: 'domcontentloaded' });
         for (const theme of ['light', 'dark']) {
           await page.evaluate(value => window.JCONNECT_THEME.applyTheme(value, true), theme);
           await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
+          expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${lang} ${width}px ${theme} ${route}`).toBe(true);
+          if (route === 'events/') {
+            const buttons = page.locator('[data-view-toggle="news"] button');
+            expect(await buttons.evaluateAll(items => items.every(
+              button => button.scrollWidth <= button.clientWidth + 1
+            ))).toBe(true);
+            const row = page.locator('#newsGrid [data-news-card]').first();
+            const date = row.locator('time');
+            const classification = row.locator('.news-card__badges span').first();
+            const headline = row.locator('h3');
+            await expect(date).toBeVisible();
+            await expect(classification).toBeVisible();
+            const [dateBox, classBox, titleBox] = await Promise.all(
+              [date, classification, headline].map(element => element.boundingBox())
+            );
+            expect(dateBox.x + dateBox.width).toBeLessThan(classBox.x);
+            if (width >= 760) expect(classBox.x + classBox.width).toBeLessThan(titleBox.x);
+            else expect(titleBox.y).toBeGreaterThan(dateBox.y);
+          }
           for (const row of await page.locator('.header-nav, .header-subnav').all()) {
             await expect(row).toBeVisible();
             const label = await row.getAttribute('aria-label');

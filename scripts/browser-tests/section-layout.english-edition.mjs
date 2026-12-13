@@ -77,9 +77,10 @@ test('Directory location lives in the sidebar and only public replies are counte
     await expect(region).toBeDisabled();
     await country.selectOption({ value:'ドイツ' });
     await expect(region).toBeEnabled();
-    await expect(page.locator('.directory-results-controls #activeFilters')).toBeVisible();
+    await expect(country).toHaveValue('ドイツ');
+    await expect(page.locator('.directory-results-controls #activeFilters')).toHaveCount(0);
     const reply = page.locator('#cards article:visible .community-reply-count').first();
-    await expect(reply).toHaveText(locale === 'ja' ? '返信 1件' : '1 reply');
+    await expect(reply).toHaveText(locale === 'ja' ? '公開返信 1件' : '1 public reply');
     await selected(page,'community/','compact').click();
     await expect(reply).toBeVisible();
     await selected(page,'community/','list').click();
@@ -116,7 +117,7 @@ test('Course cards and dependent community types use the shared list and existin
   await expect(page.locator('#subcategoryRail [data-subcategory="アルバイト"]')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#subcategoryRail [data-subcategory="レッスン"]')).toBeVisible();
   await expect(page.locator('#subcategoryRail [data-subcategory="部屋・住まい"]')).toContainText('賃貸');
-  await page.locator('.header-subnav').getByRole('link',{ name:'交流', exact:true }).click();
+  await page.locator('.header-subnav').getByRole('link',{ name:'交流・募集', exact:true }).click();
   await expect(page.locator('#subcategoryRail [data-subcategory="イベント"]')).toBeVisible();
   expect(new URL(page.url()).searchParams.has('community_type')).toBe(false);
   await page.goBack();

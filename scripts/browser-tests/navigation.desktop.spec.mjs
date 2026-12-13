@@ -2,12 +2,18 @@ import { expect, test } from '@playwright/test';
 
 const editions = [
   { lang: 'ja', primary: ['ホーム', 'ニュース', '暮らし', '掲示板', '求人', 'ドイツ語'],
-    transport: '交通', deck: '単語カード', travel: '観光・イベント', family: '家族・医療' },
+    transport: '交通', deck: '単語カード', travel: '観光・イベント', family: '子育て', all: 'すべて', saleLabel: '売ります',
+    livingTabs: ['すべて', '手続き', '住まい・家計', '子育て', '観光・イベント', '文化・コラム'],
+    communityTabs: ['すべて', '売ります', '買います', '譲ります', '質問', '交流・募集'],
+    germanTabs: ['特集', '記事', '音声会話', 'AI会話', '単語カード', 'ロードマップ'] },
   { lang: 'en', primary: ['Home', 'News', 'Living', 'Community', 'Jobs', 'German'],
-    transport: 'Transport', deck: 'Flashcards', travel: 'Travel & events', family: 'Family & health' }
+    transport: 'Transport', deck: 'Flashcards', travel: 'Travel & events', family: 'Parenting', all: 'All', saleLabel: 'For sale',
+    livingTabs: ['All', 'Admin', 'Housing & money', 'Parenting', 'Travel & events', 'Culture & columns'],
+    communityTabs: ['All', 'For sale', 'Buying', 'Giveaways', 'Questions', 'Meetups & requests'],
+    germanTabs: ['Features', 'Articles', 'Audio', 'AI chat', 'Flashcards', 'Roadmap'] }
 ];
 
-for (const { lang, primary, transport, deck, travel, family } of editions) {
+for (const { lang, primary, transport, deck, travel, family, all, saleLabel, livingTabs, communityTabs, germanTabs } of editions) {
   const base = '/germany/' + lang + '/';
 
   test(`${lang} two-row navigation connects existing destinations`, async ({ page }) => {
@@ -56,12 +62,14 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await page.reload();
     await expect(sections.locator('[aria-current]')).toHaveText(transport);
     await ribbon.getByRole('link', { name: primary[2], exact: true }).click();
+    await expect(sections.locator('a')).toHaveText(livingTabs);
+    await expect(sections.locator('[aria-current]')).toHaveText(all);
     await sections.getByRole('link', { name: family, exact: true }).click();
     await expect(sections.locator('[aria-current]')).toHaveText(family);
     const familyResults = page.locator('[data-living-results] article:visible');
     await expect(familyResults.first()).toBeVisible();
     expect(await familyResults.evaluateAll(cards => cards.every(card =>
-      ['家族・子育て', '医療・健康'].includes(card.dataset.category)
+      card.dataset.category === '家族・子育て'
     ))).toBe(true);
     await sections.getByRole('link', { name: travel, exact: true }).click();
     await expect(page).toHaveURL(url => url.pathname === base + 'living/' && url.searchParams.get('category') === '観光');
@@ -77,8 +85,9 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await page.goForward();
     await expect(sections.locator('[aria-current]')).toHaveText(travel);
     await ribbon.getByRole('link', { name: primary[3], exact: true }).click();
-    const sale = sections.locator('a').first();
-    const saleLabel = await sale.textContent();
+    await expect(sections.locator('a')).toHaveText(communityTabs);
+    await expect(sections.locator('[aria-current]')).toHaveText(all);
+    const sale = sections.getByRole('link', { name: saleLabel, exact: true });
     await page.evaluate(() => { window.categoryNavigationMarker = true; });
     await sale.click();
     await expect(page.locator('#communityTitle')).toHaveText(saleLabel);
@@ -90,6 +99,9 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await page.reload();
     await expect(page.locator('#communityTitle')).toHaveText(saleLabel);
     await ribbon.getByRole('link', { name: primary[5], exact: true }).click();
+    await expect(sections.locator('a')).toHaveText(germanTabs);
+    await expect(sections.locator('[aria-current]')).toHaveText(germanTabs[0]);
+    await expect(page.locator('.learn-feature-grid a')).toHaveCount(3);
     await sections.getByRole('link', { name: deck, exact: true }).click();
     await expect(page).toHaveURL(new RegExp(base + 'learn-german/flashcards/$'));
     await expect(sections.locator('[aria-current]')).toHaveText(deck);
@@ -106,6 +118,11 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
           await page.evaluate(value => window.JCONNECT_THEME.applyTheme(value, true), theme);
           await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
           expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${lang} ${width}px ${theme} ${route}`).toBe(true);
+          const selected = page.locator('.header-subnav [aria-current]');
+          if (await selected.count()) {
+            await expect(selected).toHaveCSS('text-decoration-line', 'underline');
+            await expect(selected).toHaveCSS('text-decoration-thickness', '2px');
+          }
           if (route === 'events/') {
             await page.locator('[data-view-toggle="news"] [data-view-mode="compact"]').click();
             const buttons = page.locator('[data-view-toggle="news"] button');
@@ -171,16 +188,20 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
   });
 }
 
-test('living topics keep the ribbon category and both archives open under Living', async ({ page }) => {
+test('living uses the news toolbar and preserves ribbon and archive navigation', async ({ page }) => {
   await page.goto('/germany/ja/living/?category=' + encodeURIComponent('仕事・お金'));
-  await expect(page.locator('[data-category-heading]')).toHaveText('家計');
-  const topic = page.locator('[name="topic"]');
-  await expect(topic).toHaveValue('仕事・お金');
-  expect(await topic.locator('option').evaluateAll(options => options.map(option => option.value).filter(Boolean).sort()))
-    .toEqual(['お金・契約', 'お金・税金', '仕事・お金', '暮らし・買い物'].sort());
-  await topic.selectOption('お金・税金');
-  await expect(page.locator('[data-category-heading]')).toHaveText('家計');
-  expect(new URL(page.url()).searchParams.get('topic')).toBe('お金・税金');
+  await expect(page.locator('[data-category-heading]')).toHaveText('住まい・家計');
+  const toolbar = page.locator('[data-living-hub] form');
+  await expect(toolbar.locator('select')).toHaveCount(1);
+  await expect(toolbar.locator('[name="period"]')).toHaveValue('all');
+  await expect(page.locator('[data-living-count]')).toHaveText(/\d+件中\d+件を表示しています/);
+  const card = page.locator('[data-living-card]:visible').first();
+  await expect(card).toBeVisible();
+  expect(await card.evaluate(node => node.querySelector('.life-media').getBoundingClientRect().right <=
+    node.querySelector('h3').getBoundingClientRect().left)).toBe(true);
+  await toolbar.locator('[data-living-view="compact"]').click();
+  await expect(card.locator('time')).toBeVisible();
+  await expect(card.locator('.life-list-category')).toBeVisible();
   await page.locator('.header-subnav').getByRole('link', { name: '文化・コラム' }).click();
   expect(new URL(page.url()).searchParams.has('topic')).toBe(false);
   await page.locator('[data-life-archive="columns"]').click();
@@ -217,7 +238,6 @@ test('board and jobs align search and list controls at desktop width', async ({ 
           search: box('.directory-search-control input'), filters: box('.jc-directory-sidebar'),
           heading: box('.directory-results-heading h2'), count: box('#resultText, #resultsSummary'),
           quick: box('.directory-quick-chips button'), view: box('.directory-view'),
-          active: document.getElementById('activeFilters')?.getBoundingClientRect().toJSON(),
           toolbar: box('.directory-results-toolbar')
         };
       });
@@ -225,11 +245,7 @@ test('board and jobs align search and list controls at desktop width', async ({ 
       expect(rectangles.view.right).toBeCloseTo(rectangles.toolbar.right, 0);
       expect(rectangles.count.y).toBeLessThan(rectangles.heading.bottom);
       expect(Math.abs((rectangles.quick.y + rectangles.quick.height / 2) - (rectangles.view.y + rectangles.view.height / 2))).toBeLessThanOrEqual(1);
-      if (rectangles.active) {
-        expect(rectangles.active.left).toBeGreaterThan(rectangles.quick.right);
-        expect(rectangles.active.right).toBeLessThanOrEqual(rectangles.view.left);
-        expect(rectangles.active.y).toBeLessThan(rectangles.view.bottom);
-      }
+      await expect(directory.locator('#activeFilters')).toHaveCount(0);
       return rectangles;
     } finally { await directory.close(); }
   }));

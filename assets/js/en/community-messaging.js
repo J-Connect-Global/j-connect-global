@@ -143,22 +143,27 @@
     function updateOptions() { options.replaceChildren(); ["Original post", ...replies.filter(r => !r.deleted).map(summary)].forEach(value => { const option = node('option'); option.value = value; options.append(option); }); updateContext(); }
     function choose(reply, visibility) { if (visibility) { privateRadio.checked = visibility === 'private'; publicRadio.checked = !privateRadio.checked; updateMode(); } target.value = reply ? summary(reply) : "Original post"; consent.checked = false; updateContext(); scrollTo(form, body.input); }
     function render() {
-      list.replaceChildren(); if (!replies.length) list.append(node('p', "No public replies yet."));
-      replies.forEach(reply => {
+      const visibleReplies = replies.filter(reply => !reply.deleted);
+      list.replaceChildren(); if (!visibleReplies.length) list.append(node('p', "No public replies yet."));
+      visibleReplies.forEach(reply => {
         const card = node('article', undefined, 'cm-reply'); card.id = 'reply-' + reply.id; card.dataset.replyId = reply.id;
         card.append(node('h3', '#' + reply.number + ' ' + reply.nickname + (reply.is_post_author ? " (post author, email verified)" : '')));
         if (reply.reply_to) {
-          const parent = replies.find(item => item.id === reply.reply_to); const n = parent?.number || reply.reply_to_number;
-          const relation = node('a', '#' + (n || '?') + (parent && !parent.deleted ? ' ' + parent.nickname + "" : '') + " (reply in this thread)"); relation.href = '#reply-' + reply.reply_to;
-          relation.addEventListener('click', event => { const el = [...list.children].find(item => item.id === 'reply-' + reply.reply_to); if (!el) return; event.preventDefault(); scrollTo(el); el.classList.add('cm-highlight'); setTimeout(() => el.classList.remove('cm-highlight'), 2200); }); card.append(relation);
+          const parent = visibleReplies.find(item => item.id === reply.reply_to);
+          const n = parent?.number || reply.reply_to_number;
+          const label = '#' + (n || '?') + (parent ? ' ' + parent.nickname + "" : '') + " (reply in this thread)";
+          const relation = node(parent ? 'a' : 'p', label);
+          if (parent) {
+            relation.href = '#reply-' + parent.id;
+            relation.addEventListener('click', event => { const el = [...list.children].find(item => item.id === 'reply-' + parent.id); if (!el) return; event.preventDefault(); scrollTo(el); el.classList.add('cm-highlight'); setTimeout(() => el.classList.remove('cm-highlight'), 2200); });
+          }
+          card.append(relation);
         } else card.append(node('p', "Reply to the original post", 'cm-muted'));
-        card.append(node('p', reply.deleted ? "This reply has been deleted." : reply.body, 'cm-body'));
+        card.append(node('p', reply.body, 'cm-body'));
         const dateLabel = formatTime(reply.published_at); if (dateLabel) { const time = node('time', dateLabel); time.dateTime = reply.published_at; card.append(time); }
-        if (!reply.deleted) {
-          const actions = node('div', undefined, 'cm-actions'); const respond = node('button', "Reply"); respond.type = 'button'; respond.disabled = Boolean(closed); respond.addEventListener('click', () => choose(reply));
-          const remove = node('button', "Delete"); remove.type = 'button'; remove.addEventListener('click', () => deleteForm(card, reply, refresh));
-          const report = node('button', "Report"); report.type = 'button'; report.addEventListener('click', () => reportForm(card, reply)); actions.append(respond, remove, report); card.append(actions);
-        }
+        const actions = node('div', undefined, 'cm-actions'); const respond = node('button', "Reply"); respond.type = 'button'; respond.disabled = Boolean(closed); respond.addEventListener('click', () => choose(reply));
+        const remove = node('button', "Delete"); remove.type = 'button'; remove.addEventListener('click', () => deleteForm(card, reply, refresh));
+        const report = node('button', "Report"); report.type = 'button'; report.addEventListener('click', () => reportForm(card, reply)); actions.append(respond, remove, report); card.append(actions);
         list.append(card);
       }); updateOptions();
     }

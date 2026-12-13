@@ -325,7 +325,7 @@ function communityListCards(posts) {
                 <div class="card-top community-post-meta"><span class="category-badge">${escapeHtml(postType)}</span><span class="subcategory-badge">${escapeHtml(subcategory)}</span></div>
                 <div class="community-card-title-row">
                   <h3 class="card-title jc-result-title">${escapeHtml(post.title || "投稿タイトル未設定")}</h3>
-                  ${replyCount === null ? "" : `<span class="community-reply-count" data-reply-count="${replyCount}">返信 ${replyCount}件</span>`}
+                  ${replyCount === null ? "" : `<span class="community-reply-count" data-reply-count="${replyCount}">公開返信 ${replyCount}件</span>`}
                 </div>
                 ${text(post.price) ? `<div class="card-price">${escapeHtml(post.price)}</div>` : ""}
                 <div class="card-meta jc-result-meta">${location ? `<span>${escapeHtml(location)}</span>` : ""}${date ? `<span>${escapeHtml(date)}</span>` : ""}</div>

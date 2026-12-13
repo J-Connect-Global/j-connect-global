@@ -113,9 +113,10 @@ body .site-header .header-subnav a:not(:last-child)::after { background: var(--s
 body .site-header .header-subnav a:is(:hover, [aria-current]) {
   color: var(--subnav-indicator); background: var(--subnav-active);
 }
-body .site-header .header-subnav a[aria-current]::before {
-  content: ""; position: absolute; inset-block-end: 0; width: 2em; height: 2px;
-  background: var(--subnav-indicator);
+body .site-header .header-subnav a[aria-current] {
+  text-decoration: underline 2px;
+  text-underline-offset: .25em;
+  text-decoration-skip-ink: none;
 }
 body .site-header :is(.header-nav, .header-subnav) a:focus-visible {
   outline: 2px solid currentColor; outline-offset: -4px;

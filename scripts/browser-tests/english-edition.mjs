@@ -713,17 +713,13 @@ test('English Jobs keeps keyboard focus on the selected region filter', async ({
     ]}
   }));
   await page.goto('/germany/en/jobs/');
-  const showFilters = page.getByRole('button', {name:/Show filters/});
-  if (await showFilters.isVisible()) await showFilters.click();
-  const regions = page.getByRole('group', {name:'Filter by region'});
-  const berlin = regions.getByRole('button', {name:'Berlin', exact:true});
-  await expect(berlin).toHaveAttribute('aria-pressed', 'false');
-  await berlin.focus();
-  await page.keyboard.press('Space');
-  await expect(berlin).toHaveAttribute('aria-pressed', 'true');
-  await expect(berlin).toBeFocused();
-  await page.keyboard.press('Tab');
-  await expect(regions.getByRole('button', {name:'Hamburg', exact:true})).toBeFocused();
+  const regions = page.locator('#jobsRegion');
+  await expect(regions).toHaveAccessibleName('Location');
+  await expect(regions.locator('option[value="Berlin"]')).toBeAttached();
+  await regions.focus();
+  await regions.press('ArrowDown');
+  await expect(regions).toHaveValue('Berlin');
+  await expect(regions).toBeFocused();
   const cards = page.locator('#cards .jobs-card');
   await expect(cards).toHaveCount(1);
   await expect(cards.first()).toContainText('会計担当');

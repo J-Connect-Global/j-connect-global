@@ -11,15 +11,13 @@
   margin: 0 0 .45rem;
 }
 
-.cologne-visit-start nav,
-.cologne-map-switches {
+.cologne-visit-start nav {
   display: flex;
   flex-wrap: wrap;
   gap: .4rem;
 }
 
 .cologne-visit-start nav a,
-.cologne-market-map button,
 .cologne-visit-video button {
   display: inline-flex;
   align-items: center;
@@ -33,15 +31,44 @@
   line-height: 1.25;
 }
 
-.cologne-market-map button,
-.cologne-visit-video button {
+.cologne-map-switches {
+  display: inline-flex;
+  max-width: 100%;
+  gap: .15rem;
+  padding: .2rem;
+  margin-block-end: .65rem;
+  border: 1px solid var(--border, #819099);
+  border-radius: .75rem;
+  background: var(--surface-2, transparent);
+}
+
+.cologne-map-switches button {
+  flex: 1;
+  min-height: 44px;
+  padding: .3rem .65rem;
+  border: 0;
+  border-radius: .5rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: normal;
   cursor: pointer;
 }
 
-.cologne-map-switches [aria-pressed="true"] {
+.cologne-map-switches [aria-selected="true"] {
   color: #fff;
   background: #275b4b;
-  border-color: #275b4b;
+}
+
+.cologne-map-switches button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.cologne-visit-video button {
+  cursor: pointer;
 }
 
 .cologne-market-map [hidden],
@@ -53,20 +80,18 @@
   margin-block: .8rem 1rem;
 }
 
-.cologne-map-google label {
-  display: block;
-  font-weight: 600;
+.cologne-market-map .cologne-map-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+  gap: .2rem 1.65rem;
+  margin: .25rem 0 .75rem;
+  padding-inline-start: 1.35rem;
+  font-size: .9rem;
 }
 
-.cologne-map-google select {
-  display: block;
-  min-height: 44px;
-  max-width: 100%;
-  margin: .25rem 0 .65rem;
-  padding: .35rem .5rem;
-  color: inherit;
-  background: var(--card, Canvas);
-  font: inherit;
+.cologne-market-map .cologne-map-legend li {
+  margin: 0;
+  list-style: decimal;
 }
 
 .cologne-map-google iframe,
@@ -78,7 +103,7 @@
 }
 
 .cologne-map-google iframe {
-  height: clamp(18rem, 55vw, 29rem);
+  height: clamp(23rem, 60vw, 32rem);
   margin-bottom: .65rem;
 }
 

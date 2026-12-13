@@ -56,7 +56,7 @@
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-berlin-aachen-rich">
-  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css">
+  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261213-mymaps">
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">
   <link rel="stylesheet" href="/assets/css/film-modal.css">
@@ -228,32 +228,31 @@
             </ul>
           </div>
           <h2 id="会場マップと徒歩アクセス">Market map and walking directions</h2>
-          <p>Most major venues lie on the west bank of the Rhine. The Old Town is south of the main station, the harbour farther south, and Neumarkt and Rudolfplatz to the west. Walking times are editorial estimates for travel only. Numbers ①–⑧ throughout this guide match those on the map.</p>
+          <p>Most major venues lie on the west bank of the Rhine. The Old Town is south of the main station, the harbour farther south, and Neumarkt and Rudolfplatz to the west. Walking times are editorial estimates for travel only. The illustrated map uses the same numbers ①–⑧ as the guide. The Google map shows all nine venues, including ⑨ HEAVENUE.</p>
           <div class="cologne-market-map" data-cologne-map="">
-            <div class="cologne-map-switches" data-map-switches="" role="group" aria-label="Choose a map view for the Cologne markets" hidden="">
-              <button type="button" aria-controls="cologne-map-illustration" aria-pressed="true" data-map-mode="illustration">Illustrated map</button>
-              <button type="button" aria-controls="cologne-map-google" aria-pressed="false" data-map-mode="google">Google Maps</button>
+            <div class="cologne-map-switches" data-map-switches="" role="tablist" aria-label="Choose a map view for the Cologne markets" hidden="">
+              <button type="button" role="tab" id="cologne-map-illustration-tab" aria-controls="cologne-map-illustration" aria-selected="true">Illustrated map</button>
+              <button type="button" role="tab" id="cologne-map-google-tab" aria-controls="cologne-map-google" aria-selected="false" tabindex="-1">Google Maps</button>
             </div>
-            <div id="cologne-map-illustration" data-map-illustration=""><figure class="article-inline-figure">
+            <div id="cologne-map-illustration" role="tabpanel" aria-labelledby="cologne-map-illustration-tab"><figure class="article-inline-figure">
             <a class="article-inline-image-zoom" href="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
               <img src="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp" alt="Relative locations of Cologne main station, cathedral, Old Town, harbour and western markets" width="1440" height="960" srcset="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
             </picture></a>
             <figcaption>AI-generated bird’s-eye illustration map. Venue locations are approximate; scale, roads and buildings differ from reality. Use the map links in the table below for accurate directions.</figcaption>
           </figure></div>
-            <div id="cologne-map-google" class="cologne-map-google" data-map-google="" hidden="">
-              <label for="cologne-map-venue">Market to show in Google Maps</label>
-              <select id="cologne-map-venue"><option value="50.9405028,6.9580078">① Cologne Cathedral</option>
-          <option value="50.938497,6.9599964">② Alter Markt</option>
-          <option value="50.936708,6.9606322">③ Heumarkt</option>
-          <option value="50.9318753,6.9639858">④ Outside the Chocolate Museum</option>
-          <option value="50.9360434,6.9476443">⑤ Angels’ Market</option>
-          <option value="50.9365571,6.9400767">⑥ St Nicholas Village</option>
-          <option value="50.942956,6.93515">⑦ Stadtgarten</option>
-          <option value="50.947876,6.9439663">⑧ MediaPark (Santa’s market)</option>
-          <option value="50.9405601,6.9383736">HEAVENUE</option></select>
-              <div data-map-media="" aria-label="Show the venue in Google Maps"></div>
-              <p>The pin marks the approximate venue location. See official venue maps for entrances and diversions. <small><a href="https://www.openstreetmap.org/copyright">Map location data</a> © OpenStreetMap contributors</small></p>
-              <a data-map-external="" href="https://www.google.com/maps/search/?api=1&amp;query=50.9405028%2C6.9580078">Open Google Maps with the venue pin</a>
+            <div id="cologne-map-google" class="cologne-map-google" role="tabpanel" aria-labelledby="cologne-map-google-tab" hidden="">
+              <div data-map-media="" data-src="https://www.google.com/maps/d/embed?mid=1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w" aria-label="Google map of all nine Cologne Christmas markets"></div>
+              <ol class="cologne-map-legend" aria-label="Map venue numbers"><li>Cathedral market</li>
+          <li>Alter Markt</li>
+          <li>Heumarkt</li>
+          <li>Harbour market</li>
+          <li>Angels’ Market</li>
+          <li>St Nicholas Village</li>
+          <li>Stadtgarten</li>
+          <li>MediaPark (Santa’s market)</li>
+          <li>HEAVENUE</li></ol>
+              <p><a data-map-external="" href="https://www.google.com/maps/d/viewer?mid=1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w">Open all venues in Google My Maps</a></p>
+              <small><a href="https://www.openstreetmap.org/copyright">Map location data</a> © OpenStreetMap contributors</small>
             </div>
           </div>
           <p><a href="#初めての3時間コース">Three-hour route for first-time visitors</a> / <a href="#子連れコース">Family route</a> / <a href="#12月26日以降のコース">Route from 26 December</a></p>
@@ -802,7 +801,7 @@
     </div>
   </footer>
   <!-- LAYOUT:ja-footer:end -->
-  <script src="/assets/js/cologne-market-visit.js" defer=""></script>
+  <script src="/assets/js/cologne-market-visit.js?v=20261213-mymaps" defer=""></script>
   <script src="/assets/js/common.js?v=20261208-standard-header"></script>
   <script src="/assets/js/main.js?v=20261210-reader-toc"></script>
   <script src="/assets/js/article-layout-pilot.js?v=20261211-reader-layout" defer=""></script>

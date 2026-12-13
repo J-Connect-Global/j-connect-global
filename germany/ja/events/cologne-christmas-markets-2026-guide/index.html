@@ -58,7 +58,7 @@
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-berlin-aachen-rich">
-  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css">
+  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261213-mymaps">
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">
   <link rel="stylesheet" href="/assets/css/film-modal.css">
@@ -230,32 +230,31 @@
             </ul>
           </div>
           <h2 id="会場マップと徒歩アクセス">会場マップと徒歩アクセス</h2>
-          <p>主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。</p>
+          <p>主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。イラストの①〜⑧は本文と同じ番号です。Google マップでは⑨ HEAVENUEも含めた9会場を一度に確認できます。</p>
           <div class="cologne-market-map" data-cologne-map>
-            <div class="cologne-map-switches" data-map-switches role="group" aria-label="ケルンの会場マップの表示切り替え" hidden>
-              <button type="button" aria-controls="cologne-map-illustration" aria-pressed="true" data-map-mode="illustration">イラストマップ</button>
-              <button type="button" aria-controls="cologne-map-google" aria-pressed="false" data-map-mode="google">Google マップ</button>
+            <div class="cologne-map-switches" data-map-switches role="tablist" aria-label="ケルンの会場マップの表示切り替え" hidden>
+              <button type="button" role="tab" id="cologne-map-illustration-tab" aria-controls="cologne-map-illustration" aria-selected="true">イラストマップ</button>
+              <button type="button" role="tab" id="cologne-map-google-tab" aria-controls="cologne-map-google" aria-selected="false" tabindex="-1">Google マップ</button>
             </div>
-            <div id="cologne-map-illustration" data-map-illustration><figure class="article-inline-figure">
+            <div id="cologne-map-illustration" role="tabpanel" aria-labelledby="cologne-map-illustration-tab"><figure class="article-inline-figure">
             <a class="article-inline-image-zoom" href="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く"><picture>
               <img src="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp" alt="ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係" width="1440" height="960" srcset="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
             </picture></a>
             <figcaption>AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は下表の地図リンクをご利用ください。</figcaption>
           </figure></div>
-            <div id="cologne-map-google" class="cologne-map-google" data-map-google hidden>
-              <label for="cologne-map-venue">Google マップに表示する会場</label>
-              <select id="cologne-map-venue"><option value="50.9405028,6.9580078">① ケルン大聖堂前</option>
-          <option value="50.938497,6.9599964">② アルター・マルクト</option>
-          <option value="50.936708,6.9606322">③ ホイマルクト</option>
-          <option value="50.9318753,6.9639858">④ チョコレート博物館前</option>
-          <option value="50.9360434,6.9476443">⑤ 天使の市場</option>
-          <option value="50.9365571,6.9400767">⑥ ニコラウス村</option>
-          <option value="50.942956,6.93515">⑦ シュタットガルテン</option>
-          <option value="50.947876,6.9439663">⑧ メディアパーク（サンタ市場）</option>
-          <option value="50.9405601,6.9383736">HEAVENUE</option></select>
-              <div data-map-media aria-label="Google マップで会場を表示"></div>
-              <p>地図は会場のおおよその位置です。入口や迂回は公式会場図をご確認ください。 <small><a href="https://www.openstreetmap.org/copyright">地図の位置データ</a> © OpenStreetMap contributors</small></p>
-              <a data-map-external href="https://www.google.com/maps/search/?api=1&amp;query=50.9405028%2C6.9580078">Google マップと会場ピンを開く</a>
+            <div id="cologne-map-google" class="cologne-map-google" role="tabpanel" aria-labelledby="cologne-map-google-tab" hidden>
+              <div data-map-media data-src="https://www.google.com/maps/d/embed?mid=1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w" aria-label="ケルンのクリスマスマーケット9会場のGoogle マップ"></div>
+              <ol class="cologne-map-legend" aria-label="地図の会場番号"><li>ケルン大聖堂前</li>
+          <li>アルター・マルクト</li>
+          <li>ホイマルクト</li>
+          <li>チョコレート博物館前</li>
+          <li>天使の市場</li>
+          <li>ニコラウス村</li>
+          <li>シュタットガルテン</li>
+          <li>メディアパーク（サンタ市場）</li>
+          <li>HEAVENUE</li></ol>
+              <p><a data-map-external href="https://www.google.com/maps/d/viewer?mid=1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w">Google マップで全会場を開く</a></p>
+              <small><a href="https://www.openstreetmap.org/copyright">地図の位置データ</a> © OpenStreetMap contributors</small>
             </div>
           </div>
           <p><a href="#初めての3時間コース">初めての3時間コース</a> ／ <a href="#子連れコース">子連れコース</a> ／ <a href="#12月26日以降のコース">12月26日以降のコース</a></p>
@@ -804,7 +803,7 @@
     </div>
   </footer>
   <!-- LAYOUT:ja-footer:end -->
-  <script src="/assets/js/cologne-market-visit.js" defer></script>
+  <script src="/assets/js/cologne-market-visit.js?v=20261213-mymaps" defer></script>
   <script src="/assets/js/common.js?v=20261208-standard-header"></script>
   <script src="/assets/js/main.js?v=20261210-reader-toc"></script>
   <script src="/assets/js/article-layout-pilot.js?v=20261211-reader-layout" defer></script>

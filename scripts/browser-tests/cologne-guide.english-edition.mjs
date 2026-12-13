@@ -300,7 +300,7 @@ for (const edition of ['ja', 'en']) {
 
 for (const edition of ['ja', 'en']) {
   test(`Cologne map and video load only when requested (${edition})`, async ({ page }) => {
-    await page.route(/maps\.google\.com|youtube-nocookie\.com/, route => route.fulfill({ contentType: 'text/html', body: '<title>External media fixture</title>' }));
+    await page.route(/www\.google\.com\/maps\/d\/embed|youtube-nocookie\.com/, route => route.fulfill({ contentType: 'text/html', body: '<title>External media fixture</title>' }));
     await page.goto(`/germany/${edition}/events/cologne-christmas-markets-2026-guide/`);
     await page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' }).click();
     const start = page.locator('.cologne-visit-start');
@@ -310,27 +310,39 @@ for (const edition of ['ja', 'en']) {
     }
     const map = page.locator('[data-cologne-map]');
     const mapFrame = map.locator('iframe');
-    const illustrated = map.locator('[data-map-illustration]');
-    const illustrationMode = map.getByRole('button', { name: edition === 'ja' ? 'イラストマップ' : 'Illustrated map' });
-    const googleMode = map.getByRole('button', { name: edition === 'ja' ? 'Google マップ' : 'Google Maps', exact: true });
+    const illustrated = map.locator('#cologne-map-illustration');
+    const illustrationMode = map.getByRole('tab', { name: edition === 'ja' ? 'イラストマップ' : 'Illustrated map', exact: true });
+    const googleMode = map.getByRole('tab', { name: edition === 'ja' ? 'Google マップ' : 'Google Maps', exact: true });
     const video = page.locator('[data-cologne-video]');
     const videoFrame = video.locator('iframe');
     await expect(mapFrame).toHaveCount(0);
     await expect(videoFrame).toHaveCount(0);
     await expect(illustrated).toBeVisible();
-    await googleMode.click();
-    await expect(googleMode).toHaveAttribute('aria-pressed', 'true');
+    await expect(illustrationMode).toHaveAttribute('aria-selected', 'true');
+    await expect(googleMode).toHaveAttribute('tabindex', '-1');
+    await expect(map.getByRole('combobox')).toHaveCount(0);
+    const legend = map.getByRole('list', { name: edition === 'ja' ? '地図の会場番号' : 'Map venue numbers' });
+    await expect(legend).toBeHidden();
+
+    await illustrationMode.press('ArrowRight');
+    await expect(googleMode).toBeFocused();
+    await expect(googleMode).toHaveAttribute('aria-selected', 'true');
     await expect(illustrated).toBeHidden();
-    await expect(mapFrame).toHaveAttribute('src', /q=50\.9405028%2C6\.9580078/);
-    const select = map.getByRole('combobox');
-    await expect(select.locator('option')).toHaveCount(9);
-    await select.selectOption({ label: 'HEAVENUE' });
-    await expect(mapFrame).toHaveAttribute('src', /q=50\.9405601%2C6\.9383736/);
-    await expect(map.locator('[data-map-external]')).toHaveAttribute('href', /query=50\.9405601%2C6\.9383736/);
-    await illustrationMode.click();
+    await expect(legend.getByRole('listitem')).toHaveCount(9);
+    await expect(legend.getByRole('listitem').last()).toHaveText('HEAVENUE');
+    const embeddedMap = new URL(await mapFrame.getAttribute('src'));
+    expect(embeddedMap.origin + embeddedMap.pathname).toBe('https://www.google.com/maps/d/embed');
+    expect(embeddedMap.searchParams.get('hl')).toBe(edition);
+    const openMap = new URL(await map.locator('[data-map-external]').getAttribute('href'));
+    expect(openMap.origin + openMap.pathname).toBe('https://www.google.com/maps/d/viewer');
+    expect(openMap.searchParams.get('mid')).toBe(embeddedMap.searchParams.get('mid'));
+
+    await googleMode.press('Home');
+    await expect(illustrationMode).toHaveAttribute('aria-selected', 'true');
     await expect(illustrated).toBeVisible();
     await googleMode.click();
-    await expect(select).toHaveValue('50.9405601,6.9383736');
+    await expect(mapFrame).toHaveCount(1);
+    await expect(mapFrame).toHaveAttribute('src', embeddedMap.href);
     await video.getByRole('button', { name: edition === 'ja' ? '動画を再生' : 'Play video' }).click();
     await expect(videoFrame).toBeVisible();
     await expect(videoFrame).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\//);

@@ -2827,6 +2827,32 @@
         "/assets/images/events/bernauer-strasse-memorial-2016-480w.webp",
         "/assets/images/events/bernauer-strasse-memorial-2016-768w.webp"
       ]
+    },
+    {
+      "files": [
+        "/assets/images/events/cologne-guide-trankgasse-photo.webp",
+        "/assets/images/events/cologne-guide-trankgasse-photo-768w.webp",
+        "/assets/images/events/cologne-guide-trankgasse-photo-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acc%C3%A8s_Station_Dom_Hauptbahnhof_Stadtbahn_Cologne_Trankgasse_-_Cologne_(DEA2)_-_2026-09-28_-_1.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載"
+    },
+    {
+      "files": [
+        "/assets/images/events/cologne-guide-reibekuchen-photo.webp",
+        "/assets/images/events/cologne-guide-reibekuchen-photo-768w.webp",
+        "/assets/images/events/cologne-guide-reibekuchen-photo-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reibekuchen_mit_Apfelmus.jpg",
+      "author": "Martin van Baal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載"
     }
   ]
 }

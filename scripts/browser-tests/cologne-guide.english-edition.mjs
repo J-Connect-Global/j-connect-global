@@ -28,9 +28,11 @@ for (const edition of ['ja', 'en']) {
       : /(?:Published|Updated|Dates?|Area|Venue):/i);
     const title = header.locator('h1');
     if (edition === 'ja') {
-      await expect(title).toHaveText('ケルンのクリスマスマーケット完全ガイド');
+      await expect(title).toHaveText('ケルンのクリスマスマーケット2026');
+      await expect(page).toHaveTitle('ケルンのクリスマスマーケット2026｜日程・会場マップ・回り方 | J-Connect Germany');
     } else {
-      await expect(title).toHaveText('Cologne Christmas markets: complete guide');
+      await expect(title).toHaveText('Cologne Christmas Markets 2026');
+      await expect(page).toHaveTitle('Cologne Christmas Markets 2026: dates, map and walking routes | J-Connect Germany');
       await expect(article.locator('td[data-label="Dates"]')).toHaveText([
         '16 Nov–23 Dec', '23 Nov–23 Dec', '23 Nov 2026–10 Jan 2027',
         '13 Nov–23 Dec 2026; 26 Dec 2026–3 Jan 2027', '16 Nov–23 Dec',
@@ -78,16 +80,19 @@ for (const edition of ['ja', 'en']) {
       const tools = document.querySelector('.article-header-tools').getBoundingClientRect();
       const heading = document.querySelector('.article-header h1').getBoundingClientRect();
       const hero = document.querySelector('.article-hero-image').getBoundingClientRect();
+      const visitStart = document.querySelector('.cologne-visit-start').getBoundingClientRect();
       return {
         scrollY: window.scrollY,
         leadingGap: articleHeader.top - siteHeader.bottom,
-        heroGap: hero.top - articleHeader.bottom,
+        heroGap: hero.top - visitStart.bottom,
+        visitStartBetweenHeaderAndHero: visitStart.top >= articleHeader.bottom - 1 && hero.top >= visitStart.bottom - 1,
         titleBeforeTools: heading.bottom <= tools.top + 1,
         visibleHero: Math.min(hero.bottom, innerHeight) - Math.max(hero.top, siteHeader.bottom),
       };
     });
     expect(openingLayout.scrollY).toBe(0);
     expect(openingLayout.titleBeforeTools).toBe(true);
+    expect(openingLayout.visitStartBetweenHeaderAndHero).toBe(true);
     expect(openingLayout.leadingGap).toBeGreaterThanOrEqual(-1);
     expect(openingLayout.leadingGap).toBeLessThanOrEqual(48);
     expect(openingLayout.heroGap).toBeGreaterThanOrEqual(-1);
@@ -192,6 +197,10 @@ for (const edition of ['ja', 'en']) {
     expect(timetableLabels[8]).toContain('HEAVENUE');
     const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
     await expect(directions).toHaveCount(1);
+    await expect(directions.locator('a[href*="google.com/maps/dir/"]')).toHaveCount(9);
+    const firstVenueRoute = new URL(await directions.locator('a[href*="google.com/maps/dir/"]').first().getAttribute('href'));
+    expect(firstVenueRoute.searchParams.get('travelmode')).toBe('walking');
+    expect(firstVenueRoute.searchParams.get('waypoints')).toContain('Trankgasse');
     const directionLabels = directions.locator('tbody tr td:first-child');
     for (let index = 0; index < venues.length; index += 1) {
       await expect(article.locator('table').first().locator('tbody tr td:first-child').nth(index)).toContainText(venueNames[index]);
@@ -286,5 +295,44 @@ for (const edition of ['ja', 'en']) {
     expect((await page.request.get(`/germany/${edition}/events/columns/christmas-market-food-guide/`)).ok()).toBe(true);
     await scrollToTop(page);
     await page.screenshot({ path: testInfo.outputPath(`cologne-${edition}-${testInfo.project.name}.png`), fullPage: true });
+  });
+}
+
+for (const edition of ['ja', 'en']) {
+  test(`Cologne map and video load only when requested (${edition})`, async ({ page }) => {
+    await page.route(/maps\.google\.com|youtube-nocookie\.com/, route => route.fulfill({ contentType: 'text/html', body: '<title>External media fixture</title>' }));
+    await page.goto(`/germany/${edition}/events/cologne-christmas-markets-2026-guide/`);
+    await page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' }).click();
+    const start = page.locator('.cologne-visit-start');
+    for (const link of await start.getByRole('link').all()) {
+      const target = await link.getAttribute('href');
+      await expect(page.locator(`[id="${target.slice(1)}"]`)).toHaveCount(1);
+    }
+    const map = page.locator('[data-cologne-map]');
+    const mapFrame = map.locator('iframe');
+    const illustrated = map.locator('[data-map-illustration]');
+    const illustrationMode = map.getByRole('button', { name: edition === 'ja' ? 'イラストマップ' : 'Illustrated map' });
+    const googleMode = map.getByRole('button', { name: edition === 'ja' ? 'Google マップ' : 'Google Maps', exact: true });
+    const video = page.locator('[data-cologne-video]');
+    const videoFrame = video.locator('iframe');
+    await expect(mapFrame).toHaveCount(0);
+    await expect(videoFrame).toHaveCount(0);
+    await expect(illustrated).toBeVisible();
+    await googleMode.click();
+    await expect(googleMode).toHaveAttribute('aria-pressed', 'true');
+    await expect(illustrated).toBeHidden();
+    await expect(mapFrame).toHaveAttribute('src', /q=50\.9405028%2C6\.9580078/);
+    const select = map.getByRole('combobox');
+    await expect(select.locator('option')).toHaveCount(9);
+    await select.selectOption({ label: 'HEAVENUE' });
+    await expect(mapFrame).toHaveAttribute('src', /q=50\.9405601%2C6\.9383736/);
+    await expect(map.locator('[data-map-external]')).toHaveAttribute('href', /query=50\.9405601%2C6\.9383736/);
+    await illustrationMode.click();
+    await expect(illustrated).toBeVisible();
+    await googleMode.click();
+    await expect(select).toHaveValue('50.9405601,6.9383736');
+    await video.getByRole('button', { name: edition === 'ja' ? '動画を再生' : 'Play video' }).click();
+    await expect(videoFrame).toBeVisible();
+    await expect(videoFrame).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\//);
   });
 }

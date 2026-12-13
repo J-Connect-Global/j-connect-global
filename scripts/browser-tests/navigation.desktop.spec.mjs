@@ -2,9 +2,9 @@ import { expect, test } from '@playwright/test';
 
 const editions = [
   { lang: 'ja', primary: ['ホーム', 'ニュース', '暮らし', '掲示板', '求人', 'ドイツ語'],
-    transport: '交通', deck: '単語カード', travel: '観光・行事', family: '家族・医療' },
+    transport: '交通', deck: '単語カード', travel: '観光・イベント', family: '家族・医療' },
   { lang: 'en', primary: ['Home', 'News', 'Living', 'Community', 'Jobs', 'German'],
-    transport: 'Transport', deck: 'Flashcards', travel: 'Trips & events', family: 'Family & health' }
+    transport: 'Transport', deck: 'Flashcards', travel: 'Travel & events', family: 'Family & health' }
 ];
 
 for (const { lang, primary, transport, deck, travel, family } of editions) {
@@ -38,11 +38,16 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     expect(await page.evaluate(() => scrollY)).toBe(newsScroll);
     await page.locator('[data-view-toggle="news"] [data-view-mode="grid"]').click();
     await expect(grid).toHaveClass(/is-grid-view/);
+    const card = grid.locator('[data-news-card]:visible').first();
+    await expect(card.locator('h3')).toBeVisible();
+    await expect(card.locator('.news-card__badges')).toBeHidden();
+    await expect(card.locator('time')).toBeHidden();
+    await expect(card.locator('p')).toBeHidden();
     await page.goBack();
     await expect(grid).toHaveClass(/is-compact-view/);
     await page.goForward();
     await expect(grid).toHaveClass(/is-grid-view/);
-    await expect(page.locator('#newsCategoryFilter')).toHaveValue('transport');
+    expect(new URL(page.url()).searchParams.get('news_category')).toBe('transport');
     const matching = page.locator('[data-news-card]:visible');
     await expect(matching.first()).toBeVisible();
     expect((await matching.evaluateAll(cards => cards.every(card => card.dataset.newsCategory.split(' ').includes('transport'))))).toBe(true);
@@ -58,7 +63,12 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     ))).toBe(true);
     await sections.getByRole('link', { name: travel, exact: true }).click();
     await expect(page).toHaveURL(url => url.pathname === base + 'living/' && url.searchParams.get('category') === '観光');
-    await expect(page.locator('main a[href$="/events/#events"]')).toBeVisible();
+    const archiveLink = page.locator('[data-life-archive="events"]');
+    await expect(archiveLink).toBeVisible();
+    await archiveLink.click();
+    await expect(page.locator('[data-life-archive-panel] #eventArticleGrid')).toBeVisible();
+    await page.goBack();
+    await expect(page.locator('[data-living-results] article:visible').first()).toHaveAttribute('data-category', '観光');
     await expect(page.locator('[data-living-results] article:visible').first()).toHaveAttribute('data-category', '観光');
     await page.goBack();
     await expect(sections.locator('[aria-current]')).toHaveText(family);
@@ -127,29 +137,55 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     }
   });
 
-  test(`${lang} Home views preserve scroll and browser history`, async ({ page }) => {
+  test(`${lang} home opens My J-Connect and the appearance panel`, async ({ page }) => {
     await page.goto(base);
-    const view = page.locator('[data-home-view]');
-    await expect(view).toHaveAttribute('data-home-view', 'featured');
-    await page.evaluate(() => window.scrollTo({ top: 220, behavior: 'instant' }));
-    const baseline = await page.evaluate(() => window.scrollY);
-    expect(baseline).toBeGreaterThan(0);
-    for (const name of ['guide', 'weekly', 'featured']) {
-      const link = page.locator(`.header-subnav a[href$="?home=${name}"]`);
-      await link.click();
-      await expect(view).toHaveAttribute('data-home-view', name);
-      await expect(link).toHaveAttribute('aria-current', 'location');
-      await expect(view.locator(`[data-home-panel~="${name}"]`).first()).toBeVisible();
-      await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(baseline);
-    }
-    await page.goBack();
-    await expect(view).toHaveAttribute('data-home-view', 'weekly');
-    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(baseline);
-    await page.goBack();
-    await expect(view).toHaveAttribute('data-home-view', 'guide');
-    await page.goForward();
-    await expect(view).toHaveAttribute('data-home-view', 'weekly');
-    await page.reload();
-    await expect(view).toHaveAttribute('data-home-view', 'weekly');
+    const tabs = page.locator('.header-subnav a');
+    await expect(tabs.nth(1)).toHaveText('My J-Connect');
+    const appearance = tabs.nth(2);
+    await expect(appearance).toHaveText(lang === 'ja' ? '見た目の設定' : 'Appearance');
+    await expect(page.locator('.jcr-profile-trigger')).toBeVisible();
+    await appearance.click();
+    await expect(page.locator('dialog.jcr-appearance-dialog')).toBeVisible();
+    await expect(page).toHaveURL(new RegExp(base + '$'));
+    await page.keyboard.press('Escape');
+    await expect(appearance).toBeFocused();
+    await tabs.nth(1).click();
+    await expect(page).toHaveURL(new RegExp(base + 'my/$'));
+    await page.goto(base + '?home=weekly');
+    await expect(page.locator('[data-home-view]')).toHaveAttribute('data-home-view', 'weekly');
+    await page.goto(base + '?home=guide');
+    await expect(page.locator('[data-home-view]')).toHaveAttribute('data-home-view', 'guide');
   });
 }
+
+test('living topics keep the ribbon category and both archives open under Living', async ({ page }) => {
+  await page.goto('/germany/ja/living/?category=' + encodeURIComponent('仕事・お金'));
+  await expect(page.locator('[data-category-heading]')).toHaveText('家計');
+  const topic = page.locator('[name="topic"]');
+  await expect(topic).toHaveValue('仕事・お金');
+  expect(await topic.locator('option').evaluateAll(options => options.map(option => option.value).filter(Boolean).sort()))
+    .toEqual(['お金・契約', 'お金・税金', '仕事・お金', '暮らし・買い物'].sort());
+  await topic.selectOption('お金・税金');
+  await expect(page.locator('[data-category-heading]')).toHaveText('家計');
+  expect(new URL(page.url()).searchParams.get('topic')).toBe('お金・税金');
+  await page.locator('.header-subnav').getByRole('link', { name: '文化・コラム' }).click();
+  expect(new URL(page.url()).searchParams.has('topic')).toBe(false);
+  await page.locator('[data-life-archive="columns"]').click();
+  await expect(page.locator('[data-life-archive-panel] #columnGrid')).toBeVisible();
+  expect(new URL(page.url()).pathname).toBe('/germany/ja/living/');
+  await page.reload();
+  await expect(page.locator('[data-life-archive-panel] #columnGrid')).toBeVisible();
+  await page.goto('/germany/ja/events/#columns');
+  await expect(page.locator('#columnGrid')).toBeVisible();
+});
+
+test('jobs place the region and views in the same sections as the community listing', async ({ page }) => {
+  await page.goto('/germany/ja/jobs/');
+  await expect(page.locator('.directory-list-heading .directory-list-action')).toBeVisible();
+  await expect(page.locator('.directory-results-toolbar #jobsViewToggle')).toBeVisible();
+  const region = page.locator('.listing-toolbar #jobsRegion');
+  await expect(region.locator('option').nth(1)).toBeAttached();
+  const value = await region.locator('option').nth(1).getAttribute('value');
+  await region.selectOption(value);
+  await expect(page.locator('#cards article').first().locator('.jobs-card-primary')).toContainText(value);
+});

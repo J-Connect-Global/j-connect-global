@@ -151,10 +151,13 @@
       <h1 id="living-title" data-category-heading>ドイツ生活・手続きガイド</h1>
       <a class="life-inline" href="#procedures">目的別の手続きガイドを見る</a>
     </header>
-    <nav class="life-list-links" data-travel-links aria-label="観光・行事" hidden>
-      <a href="/germany/ja/living/travel/">観光・旅行</a>
-      <a href="/germany/ja/events/#events">イベント一覧へ</a>
+    <nav class="life-list-links life-archive-links" aria-label="暮らしの一覧" data-life-archive-links hidden>
+      <a href="?category=観光" data-archive-guide="events">観光ガイド</a>
+      <a href="?category=観光&amp;archive=events" data-life-archive="events">イベント一覧</a>
+      <a href="?category=季節・文化" data-archive-guide="columns">文化ガイド</a>
+      <a href="?category=季節・文化&amp;archive=columns" data-life-archive="columns">コラム</a>
     </nav>
+    <div class="life-archive category-list-hub destination-hub" data-life-archive-panel hidden></div>
     <section id="columns" data-living-hub data-view="list" aria-labelledby="livingColumnsTitle">
       <h2 class="life-sr" id="livingColumnsTitle">生活・手続きの記事一覧</h2>
       <form class="life-toolbar" role="search" aria-label="生活・手続きの記事検索">
@@ -162,7 +165,7 @@
         <div class="life-tools">
           <button type="button" class="life-mobile-filters" aria-expanded="false" aria-controls="life-fields">絞り込み</button>
           <div class="life-fields" id="life-fields">
-            <label><span class="life-sr">分野</span><select name="category" data-living-category><option value="">分野：すべて</option></select></label>
+            <label><span class="life-sr">テーマ</span><select name="topic" data-living-category><option value="">テーマ：すべて</option></select></label>
             <label><span class="life-sr">対象</span><select name="audience" data-living-audience><option value="">対象：すべて</option></select></label>
             <label><span class="life-sr">地域</span><select name="region" data-living-region><option value="">地域：すべて</option></select></label>
           </div>
@@ -177,7 +180,7 @@
       </form>
       <p class="life-status" aria-live="polite" data-living-count></p>
       <div class="life-layout">
-        <aside class="life-sidebar" aria-label="記事の絞り込み"><section><h2>分野で絞り込む</h2><div data-life-shortcuts="category"></div></section><section><h2>対象で絞り込む</h2><div data-life-shortcuts="audience"></div></section></aside>
+        <aside class="life-sidebar" aria-label="記事の絞り込み"><section><h2>対象で絞り込む</h2><div data-life-shortcuts="audience"></div></section></aside>
         <div class="life-results">
           <div class="jc-article-grid living-column-grid is-list-view" data-living-results>
 <!-- CONTENT:living-grid:start -->

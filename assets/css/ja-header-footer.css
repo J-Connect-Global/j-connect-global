@@ -221,7 +221,7 @@ body .site-header .theme-toggle-moon,
   }
   body .site-header .header-subnav a { min-height: 38px; padding-inline: 2px; font-size: clamp(10px, 3vw, 13px); }
   body .site-header :is(.header-nav, .header-subnav):lang(en) a { padding-inline: 1px; font-family: Arial, sans-serif; }
-  body .site-header .header-subnav:lang(en) a { font-size: clamp(10px, 2.7vw, 12px); line-height: 1.2; }
+  body .site-header .header-subnav:lang(en) a { font-size: clamp(10px, 2.7vw, 12px); line-height: 1.2; white-space: normal; text-align: center; }
   body :is(.jc-skip-target, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
     scroll-margin-top: 143px;
   }

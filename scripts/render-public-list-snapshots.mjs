@@ -354,12 +354,14 @@ function jobsListCards(jobs) {
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(job.position_title || "求人タイトル未設定")}</h3>
               ${text(job.company_name) ? `<div class="jobs-card-company">${escapeHtml(job.company_name)}</div>` : ""}
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                ${jobMetaItem("勤務地", location)}
+                ${jobMetaItem("雇用形態", job.employment_type)}
+              </div>
               ${summary ? `<p class="job-summary jobs-card-summary">${escapeHtml(summary)}</p>` : ""}
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                ${jobMetaItem("勤務地", location)}
-                ${jobMetaItem("雇用形態", job.employment_type)}
                 ${jobMetaItem("勤務形態", job.work_style)}
                 ${jobMetaItem("言語", job.language)}
                 ${jobMetaItem("ビザ", job.visa_support)}

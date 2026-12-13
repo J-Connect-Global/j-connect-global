@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import { imageInfo } from './image-asset-budget.mjs';
-import { headerNavigation, headerNewsTopic, isTravelUrl } from './header-navigation.mjs';
+import { headerNavigation, headerNewsLabels, headerNewsTopic, isTravelUrl } from './header-navigation.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
@@ -2673,16 +2673,13 @@ function renderManualNewsHubCard(item) {
   ].join(' ');
   const media = renderCardMedia(item, 'events');
   const mediaClass = media ? ' card--has-media' : '';
-  const badges = [
-    item.category || '生活ニュース',
-    item.area || item.city || 'ドイツ全体',
-    'J-Connect解説'
-  ];
+  const topic = headerNewsTopic(item);
+  const label = headerNewsLabels[topic] || '';
   const date = getPreferredHomeDateValue(item).slice(0, 10);
 
-  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-area="${escapeAttribute(newsFilters.area.join(' '))}" data-news-type="${escapeAttribute(newsFilters.type.join(' '))}" data-news-date="${escapeAttribute(date)}">
+  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-area="${escapeAttribute(newsFilters.area.join(' '))}" data-news-type="${escapeAttribute(newsFilters.type.join(' '))}" data-news-date="${escapeAttribute(date)}">
 ${media ? indent(media, 2) : ''}
-  <div class="news-card__badges">${badges.map((badge) => `<span>${escapeHtml(badge)}</span>`).join('')}</div>
+  <div class="news-card__badges">${label ? `<span>${escapeHtml(label)}</span>` : ''}</div>
   <h3><a href="${escapeAttribute(item.url)}">${escapeHtml(item.title)}</a></h3>
   <p>${escapeHtml(item.summary)}</p>
   <div class="news-card__meta"><time datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time></div>

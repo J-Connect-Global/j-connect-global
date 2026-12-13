@@ -265,7 +265,7 @@ document.addEventListener('DOMContentLoaded', function () {
 (function () {
   if (!window.matchMedia) return;
   var mobile = window.matchMedia('(max-width: 759px)');
-  var selector = '.filters.panel, .filters > .filter-panel, aside.filter-bar, .news-events-filter-pane:not(.news-list-filters .news-events-filter-pane)';
+  var selector = '.filters.panel, .filters > .filter-panel, aside.filter-bar, .news-events-filter-pane';
   var panels = [];
   var counter = 0;
 

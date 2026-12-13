@@ -106,6 +106,10 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   const controls = make('div', {'data-account-controls':'', hidden:''});
   controls.append(button(t('ログアウト','Sign out'), {class:'jcr-secondary', 'data-logout':''}),
     button(t('アカウント削除','Delete account'), {class:'jcr-remove', 'data-delete':''}));
+  const analytics = make('a', {href:t('/assets/my-jconnect-analytics.html','/assets/my-jconnect-analytics.html?lang=en')},
+    t('保存記事の集計設定','Saved article analytics settings'));
+  controls.append(make('p', {class:'jcr-muted'}));
+  controls.lastElementChild.append(analytics);
   box.append(heading, info, privacy, status, signin, controls);
   const data = make('details', {class:'jcr-profile-data'});
   data.append(make('summary', {}, t('データ管理','Data management')));

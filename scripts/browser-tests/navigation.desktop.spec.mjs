@@ -118,6 +118,11 @@ for (const { lang, primary, transport, deck, travel, family, all, saleLabel, liv
           await page.evaluate(value => window.JCONNECT_THEME.applyTheme(value, true), theme);
           await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
           expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${lang} ${width}px ${theme} ${route}`).toBe(true);
+          const selected = page.locator('.header-subnav [aria-current]');
+          if (await selected.count()) {
+            await expect(selected).toHaveCSS('text-decoration-line', 'underline');
+            await expect(selected).toHaveCSS('text-decoration-thickness', '2px');
+          }
           if (route === 'events/') {
             await page.locator('[data-view-toggle="news"] [data-view-mode="compact"]').click();
             const buttons = page.locator('[data-view-toggle="news"] button');

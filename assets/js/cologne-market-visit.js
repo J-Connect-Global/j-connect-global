@@ -42,20 +42,27 @@
 
   const video = document.querySelector('[data-cologne-video]');
   if (video) {
-    const play = video.querySelector('button');
     const media = video.querySelector('[data-src]');
-    play.hidden = false;
-    play.addEventListener('click', () => {
+
+    function loadVideo() {
       const player = document.createElement('iframe');
       player.title = media.getAttribute('aria-label');
       player.referrerPolicy = 'strict-origin-when-cross-origin';
-      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.allow = 'encrypted-media; picture-in-picture; fullscreen';
       player.allowFullscreen = true;
       player.src = media.dataset.src;
       media.append(player);
-      media.hidden = false;
-      play.hidden = true;
-      player.focus();
-    }, { once: true });
+    }
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        loadVideo();
+      }, { rootMargin: '200px' });
+      observer.observe(media);
+    } else {
+      loadVideo();
+    }
   }
 })();

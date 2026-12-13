@@ -1,59 +1,32 @@
-.cologne-visit-start {
-  margin-block: .5rem .85rem;
-  padding: .65rem .85rem;
-  border-inline-start: .2rem solid var(--primary, #356c58);
-  background: var(--surface-2, transparent);
-}
-
-.cologne-visit-start p,
-.cologne-map-google p,
-.cologne-visit-video p {
-  margin: 0 0 .45rem;
-}
-
-.cologne-visit-start nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem;
-}
-
-.cologne-visit-start nav a,
-.cologne-visit-video button {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: .35rem .7rem;
-  color: inherit;
-  background: transparent;
-  border: 1px solid currentColor;
-  border-radius: .4rem;
-  font: inherit;
-  line-height: 1.25;
+.reader-pilot .reader-related-card h3 {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 
 .cologne-map-switches {
   display: inline-flex;
-  max-width: 100%;
-  gap: .15rem;
-  padding: .2rem;
-  margin-block-end: .65rem;
+  gap: .125rem;
+  padding: .125rem;
+  margin-block-end: .6rem;
   border: 1px solid var(--border, #819099);
-  border-radius: .75rem;
+  border-radius: .55rem;
   background: var(--surface-2, transparent);
 }
 
 .cologne-map-switches button {
-  flex: 1;
-  min-height: 44px;
-  padding: .3rem .65rem;
+  min-height: 36px;
+  padding: .2rem .65rem;
   border: 0;
-  border-radius: .5rem;
+  border-radius: .4rem;
   background: transparent;
   color: inherit;
   font: inherit;
-  font-weight: 600;
+  font-size: .875rem;
+  font-weight: 650;
   line-height: 1.25;
-  white-space: normal;
+  white-space: nowrap;
   cursor: pointer;
 }
 
@@ -67,35 +40,16 @@
   outline-offset: -3px;
 }
 
-.cologne-visit-video button {
-  cursor: pointer;
-}
-
-.cologne-market-map [hidden],
-.cologne-visit-video [hidden] {
+.cologne-market-map [hidden] {
   display: none;
 }
 
 .cologne-map-google {
-  margin-block: .8rem 1rem;
-}
-
-.cologne-market-map .cologne-map-legend {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
-  gap: .2rem 1.65rem;
-  margin: .25rem 0 .75rem;
-  padding-inline-start: 1.35rem;
-  font-size: .9rem;
-}
-
-.cologne-market-map .cologne-map-legend li {
-  margin: 0;
-  list-style: decimal;
+  margin-block-end: 1rem;
 }
 
 .cologne-map-google iframe,
-.cologne-visit-video iframe {
+.cologne-video-player iframe {
   display: block;
   width: 100%;
   border: 0;
@@ -107,33 +61,67 @@
   margin-bottom: .65rem;
 }
 
-.cologne-visit-video {
-  margin-block: 1.25rem;
-  padding: .8rem .9rem;
-  border: 1px solid var(--border, #819099);
-  border-radius: .55rem;
+.cologne-map-google p {
+  margin: 0 0 .25rem;
 }
 
-.cologne-visit-video iframe {
+.article-body .cologne-visit-video {
+  width: min(100%, 25rem);
+  margin: 1.25rem auto;
+}
+
+.cologne-video-player {
   aspect-ratio: 9 / 16;
-  max-width: 25rem;
-  min-height: 15rem;
-  margin: .65rem auto;
+  border-radius: .45rem;
+  background: #21262c;
 }
 
-.cologne-visit-video button {
-  margin-inline-end: .6rem;
+.cologne-video-player iframe {
+  height: 100%;
 }
 
-@media (max-width: 560px) {
-  .cologne-visit-start {
-    margin-block: .35rem .5rem;
-    padding: .3rem .5rem;
+.cologne-visit-video figcaption {
+  margin-block-start: .45rem;
+  color: var(--article-muted, #52606d);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.article-body .cologne-venue-table {
+  min-width: 0;
+}
+
+.article-body .cologne-venue-table :is(th, td) {
+  min-width: 0;
+  padding: .55rem .65rem;
+}
+
+.cologne-venue-table :is(th, td):nth-child(n+3) {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cologne-venue-score {
+  color: var(--color-primary, #275b4b);
+  letter-spacing: .1em;
+  white-space: nowrap;
+}
+
+.jc-table-region:has(.cologne-venue-table) .jc-table-scroll-hint {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .article-body .cologne-venue-table tr {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .cologne-visit-start p {
-    margin-bottom: .15rem;
-    font-size: .9rem;
-    line-height: 1.4;
+  .article-body .cologne-venue-table td:nth-child(-n+2) {
+    grid-column: 1 / -1;
+  }
+
+  .article-body .cologne-venue-table td:nth-child(n+3) {
+    border-bottom: 0;
   }
 }

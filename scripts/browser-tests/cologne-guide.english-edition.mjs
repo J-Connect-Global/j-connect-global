@@ -38,9 +38,6 @@ for (const edition of ['ja', 'en']) {
         '13 Nov–23 Dec 2026; 26 Dec 2026–3 Jan 2027', '16 Nov–23 Dec',
         '16 Nov–23 Dec', '13 Nov–23 Dec', '19 Nov–23 Dec', '16 Nov–23 Dec',
       ]);
-      await expect(article.locator('td[data-label="Date"]')).toHaveText([
-        '24–25 Dec', '26–30 Dec', '31 Dec', '1–3 Jan', '4–10 Jan',
-      ]);
       for (const price of ['€9.50', '€11.50', '€24']) {
         await expect(article.getByRole('cell', { name: price, exact: true })).toHaveCount(1);
       }
@@ -73,6 +70,7 @@ for (const edition of ['ja', 'en']) {
       });
       for (const overlap of overlaps) expect(overlap, 'Share, save and My J-Connect should share a row').toBeGreaterThan(0);
     }
+    await expect(page.locator('.cologne-visit-start')).toHaveCount(0);
     await scrollToTop(page);
     const openingLayout = await page.evaluate(() => {
       const siteHeader = document.querySelector('.site-header').getBoundingClientRect();
@@ -80,19 +78,16 @@ for (const edition of ['ja', 'en']) {
       const tools = document.querySelector('.article-header-tools').getBoundingClientRect();
       const heading = document.querySelector('.article-header h1').getBoundingClientRect();
       const hero = document.querySelector('.article-hero-image').getBoundingClientRect();
-      const visitStart = document.querySelector('.cologne-visit-start').getBoundingClientRect();
       return {
         scrollY: window.scrollY,
         leadingGap: articleHeader.top - siteHeader.bottom,
-        heroGap: hero.top - visitStart.bottom,
-        visitStartBetweenHeaderAndHero: visitStart.top >= articleHeader.bottom - 1 && hero.top >= visitStart.bottom - 1,
+        heroGap: hero.top - articleHeader.bottom,
         titleBeforeTools: heading.bottom <= tools.top + 1,
         visibleHero: Math.min(hero.bottom, innerHeight) - Math.max(hero.top, siteHeader.bottom),
       };
     });
     expect(openingLayout.scrollY).toBe(0);
     expect(openingLayout.titleBeforeTools).toBe(true);
-    expect(openingLayout.visitStartBetweenHeaderAndHero).toBe(true);
     expect(openingLayout.leadingGap).toBeGreaterThanOrEqual(-1);
     expect(openingLayout.leadingGap).toBeLessThanOrEqual(48);
     expect(openingLayout.heroGap).toBeGreaterThanOrEqual(-1);
@@ -127,7 +122,11 @@ for (const edition of ['ja', 'en']) {
     await expect(page.locator('meta[property="og:image:height"]')).toHaveAttribute('content', '630');
     await expect(article).toContainText('2027');
     await expect(article).toContainText('Heumarkt');
-    await expect(article.locator('table').first().locator('tbody tr')).toHaveCount(9);
+    const schedule = article.locator('table').first();
+    await expect(schedule.locator('tbody tr')).toHaveCount(9);
+    await expect(schedule.locator('tbody tr').nth(2)).toContainText('11:00–21:00');
+    await expect(schedule.locator('tbody tr').nth(3)).toContainText(/12\/31|31 Dec/);
+    await expect(article.locator('h2').filter({ hasText: /会場比較：雰囲気|12月24日以降・年末年始|Compare the markets: atmosphere|Markets open after Christmas and into the New Year/ })).toHaveCount(0);
     await expect(article.locator('[data-learn-de]')).toHaveCount(0);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://j-connect-global.com${url}`);
     const venues = ['dom', 'alter-markt', 'heumarkt', 'harbour', 'engel', 'nikolausdorf', 'stadtgarten', 'mediapark'];
@@ -196,13 +195,13 @@ for (const edition of ['ja', 'en']) {
     expect(timetableLabels.slice(0, 8).map(label => label.trim()[0])).toEqual(['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧']);
     expect(timetableLabels[8]).toContain('⑨ HEAVENUE');
     await expect(article.locator('[id="地図外の追加スポット-heavenue"]')).toHaveCount(1);
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
-    await expect(directions).toHaveCount(1);
-    await expect(directions.locator('a[href*="google.com/maps/dir/"]')).toHaveCount(9);
-    const firstVenueRoute = new URL(await directions.locator('a[href*="google.com/maps/dir/"]').first().getAttribute('href'));
-    expect(firstVenueRoute.searchParams.get('travelmode')).toBe('walking');
-    expect(firstVenueRoute.searchParams.get('waypoints')).toContain('Trankgasse');
-    const directionLabels = directions.locator('tbody tr td:first-child');
+    const comparison = article.locator('table.cologne-venue-table');
+    await expect(comparison.locator('tbody tr')).toHaveCount(9);
+    await expect(comparison.locator('a[href*="google.com/maps/search/"]')).toHaveCount(9);
+    await expect(comparison.locator('a[href*="google.com/maps/dir/"]')).toHaveCount(0);
+    await expect(comparison.locator('.cologne-venue-score')).toHaveCount(27);
+    await expect(comparison.locator('.cologne-venue-score[aria-label="3/3"]').first()).toHaveText('●●●');
+    const directionLabels = comparison.locator('tbody tr td:first-child');
     for (let index = 0; index < venues.length; index += 1) {
       await expect(article.locator('table').first().locator('tbody tr td:first-child').nth(index)).toContainText(venueNames[index]);
       await expect(directionLabels.nth(index)).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
@@ -242,6 +241,9 @@ for (const edition of ['ja', 'en']) {
       for (let node = heading?.nextElementSibling; node && node.tagName !== 'H2'; node = node.nextElementSibling) text += node.textContent + '\n';
       return text;
     });
+    const localFirst = edition === 'ja' ? 'ケルンならではの3品' : 'Three Cologne market specialities';
+    expect(foodSectionText).toContain(localFirst);
+    expect(foodSectionText.indexOf(localFirst)).toBeLessThan(foodSectionText.indexOf('Glühwein'));
     expect((foodSectionText.match(/\bAI\b/g) || []).length, 'Disclose AI food illustrations once for the food section').toBe(1);
     const stallPhrases = ['Kann ich mit Karte zahlen?', 'Wie viel Pfand kostet der Becher?', 'Wo ist die Toilette?'];
     for (const phrase of stallPhrases) {
@@ -300,15 +302,10 @@ for (const edition of ['ja', 'en']) {
 }
 
 for (const edition of ['ja', 'en']) {
-  test(`Cologne map and video load only when requested (${edition})`, async ({ page }) => {
+  test(`Cologne map toggles and video loads near the viewport (${edition})`, async ({ page }) => {
     await page.route(/www\.google\.com\/maps\/d\/embed|youtube-nocookie\.com/, route => route.fulfill({ contentType: 'text/html', body: '<title>External media fixture</title>' }));
     await page.goto(`/germany/${edition}/events/cologne-christmas-markets-2026-guide/`);
     await page.getByRole('button', { name: edition === 'ja' ? '拒否する' : 'Decline' }).click();
-    const start = page.locator('.cologne-visit-start');
-    for (const link of await start.getByRole('link').all()) {
-      const target = await link.getAttribute('href');
-      await expect(page.locator(`[id="${target.slice(1)}"]`)).toHaveCount(1);
-    }
     const map = page.locator('[data-cologne-map]');
     const mapFrame = map.locator('iframe');
     const illustrated = map.locator('#cologne-map-illustration');
@@ -322,15 +319,19 @@ for (const edition of ['ja', 'en']) {
     await expect(illustrationMode).toHaveAttribute('aria-selected', 'true');
     await expect(googleMode).toHaveAttribute('tabindex', '-1');
     await expect(map.getByRole('combobox')).toHaveCount(0);
-    const legend = map.getByRole('list', { name: edition === 'ja' ? '地図の会場番号' : 'Map venue numbers' });
-    await expect(legend).toBeHidden();
+    const legend = map.locator('.cologne-map-legend');
+    await expect(legend).toHaveCount(0);
+    for (const tab of [illustrationMode, googleMode]) {
+      await expect(tab).toHaveCSS('white-space', 'nowrap');
+      const box = await tab.boundingBox();
+      expect(box.height).toBeGreaterThanOrEqual(32);
+      expect(box.height).toBeLessThanOrEqual(40);
+    }
 
     await illustrationMode.press('ArrowRight');
     await expect(googleMode).toBeFocused();
     await expect(googleMode).toHaveAttribute('aria-selected', 'true');
     await expect(illustrated).toBeHidden();
-    await expect(legend.getByRole('listitem')).toHaveCount(9);
-    await expect(legend.getByRole('listitem').last()).toHaveText('HEAVENUE');
     const embeddedMap = new URL(await mapFrame.getAttribute('src'));
     expect(embeddedMap.origin + embeddedMap.pathname).toBe('https://www.google.com/maps/d/embed');
     expect(embeddedMap.searchParams.get('hl')).toBe(edition);
@@ -344,8 +345,12 @@ for (const edition of ['ja', 'en']) {
     await googleMode.click();
     await expect(mapFrame).toHaveCount(1);
     await expect(mapFrame).toHaveAttribute('src', embeddedMap.href);
-    await video.getByRole('button', { name: edition === 'ja' ? '動画を再生' : 'Play video' }).click();
+    await expect(video.getByRole('button')).toHaveCount(0);
+    await expect(video.getByRole('link')).toHaveCount(0);
+    await video.scrollIntoViewIfNeeded();
+    await expect(video.locator('figcaption')).toContainText('The Lovers Passport');
     await expect(videoFrame).toBeVisible();
+    expect(new URL(await videoFrame.getAttribute('src')).searchParams.get('autoplay')).toBeNull();
     await expect(videoFrame).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\//);
   });
 }

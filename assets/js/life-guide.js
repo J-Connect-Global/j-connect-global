@@ -58,6 +58,12 @@
     for (const value of [...new Set(values)].sort((a, b) => displayLabel(a).localeCompare(displayLabel(b), english ? 'en' : 'ja'))) select.add(new Option(displayLabel(value), value));
   }
   addOptions(category, cards.map(card => card.category));
+  // The shared header also offers unions of the existing article categories.
+  for (const link of document.querySelectorAll('.header-subnav a')) {
+    if (link.pathname !== location.pathname) continue;
+    const value = new URL(link.href).searchParams.get('category');
+    if (value?.includes(',')) category.add(new Option(link.textContent.trim(), value));
+  }
   addOptions(audience, cards.flatMap(card => card.audience));
   addOptions(region, cards.flatMap(card => card.region));
   addOptions(tag, [...tagCounts.keys()].filter(value => tagCounts.get(value) >= 3));
@@ -105,15 +111,17 @@
     if (saved.checked) url.searchParams.set('saved', '1'); else url.searchParams.delete('saved');
     if (mode !== 'list') url.searchParams.set('view', mode); else url.searchParams.delete('view');
     history.replaceState({ ...history.state, livingLimit: limit }, '', url);
+    window.dispatchEvent(new Event('jconnect:header-filter'));
   }
   function show() {
     const words = q.value.trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
     const order = sort.value ? [...cards].sort((a, b) => (sort.value === 'oldest' ? 1 : -1) * a.published.localeCompare(b.published)) : cards;
+    const categories = category.value.split(',').filter(Boolean);
     let matched = 0;
     order.forEach((card, index) => {
       if (grid.children[index] !== card.node) grid.insertBefore(card.node, grid.children[index]);
       const kept = bookmarks.has(card.url);
-      const visible = words.every(word => card.text.includes(word)) && (!category.value || card.category === category.value)
+      const visible = words.every(word => card.text.includes(word)) && (!categories.length || categories.includes(card.category))
         && (!tag.value || card.tags.includes(tag.value)) && (!audience.value || card.audience.includes(audience.value))
         && (!region.value || card.region.includes(region.value)) && (!saved.checked || kept);
       if (visible) matched += 1;

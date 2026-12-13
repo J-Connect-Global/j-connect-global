@@ -125,20 +125,35 @@ function initNewsSection() {
     });
   }
 
+  const categoryFilter = hub.querySelector('#newsCategoryFilter');
+  function readCategory() {
+    const category = new URLSearchParams(location.search).get('news_category');
+    categoryFilter.value = [...categoryFilter.options].some(option => option.value === category) ? category : 'all';
+    updateNews();
+  }
+  function writeCategory() {
+    const url = new URL(location.href);
+    if (categoryFilter.value === 'all') url.searchParams.delete('news_category');
+    else url.searchParams.set('news_category', categoryFilter.value);
+    history.replaceState(history.state, '', url);
+    window.dispatchEvent(new Event('jconnect:header-filter'));
+    updateNews();
+  }
   function resetNewsFilters() {
     if (search) search.value = "";
     filters.forEach((filter) => { filter.value = "all"; });
-    updateNews();
+    writeCategory();
   }
 
   if (search) search.addEventListener("input", updateNews);
-  filters.forEach((filter) => filter.addEventListener("change", updateNews));
+  filters.forEach(filter => filter.addEventListener('change', filter === categoryFilter ? writeCategory : updateNews));
   if (reset) reset.addEventListener("click", resetNewsFilters);
   if (empty) empty.addEventListener("click", (event) => {
     if (event.target.closest("[data-news-empty-reset]")) resetNewsFilters();
   });
 
-  updateNews();
+  window.addEventListener('popstate', readCategory);
+  readCategory();
 }
 
 function initEventSection() {

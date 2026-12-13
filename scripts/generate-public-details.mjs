@@ -1,3 +1,4 @@
+import { renderNavigation } from './header-navigation.mjs';
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -208,7 +209,10 @@ function metaHead({ title, description, canonical, robots, image, type = "articl
   <script type="application/ld+json">${jsonForHtml(jsonLd)}</script>` : ""}`;
 }
 
-function documentShell({ head, header, footer, kind, body }) {
+function documentShell({ head, header, footer, kind, body, route, postType }) {
+  const pillar = kind === 'community' ? 'community' : 'jobs';
+  const navigation = renderNavigation(route, pillar, postType);
+  header = header.replace(/<div class="header-navigation">[\s\S]*?<div class="header-secondary">[\s\S]*?<\/div>/, () => navigation);
   return `<!doctype html>
 <html lang="ja" ${GENERATED_MARKER}="${escapeHtml(kind)}">
 <head>
@@ -300,7 +304,7 @@ function communityPage(post, all, layout, now) {
 </main>`;
   return documentShell({
     head: metaHead({ title, description, canonical, robots: "noindex, follow", image: images[0] || DEFAULT_IMAGE }),
-    header: layout.header, footer: layout.footer, kind: "community", body
+    header: layout.header, footer: layout.footer, kind: "community", body, route, postType: text(post.category1)
   });
 }
 
@@ -409,7 +413,7 @@ function jobPage(job, layout, now) {
         robots: indexable ? "index, follow" : "noindex, follow", image, type: "website", jsonLd,
         englishTitle, englishDescription: description ? undefined : publicRecordEnglish[defaultDescription]
       }),
-      header: layout.header, footer: layout.footer, kind: "jobs", body
+      header: layout.header, footer: layout.footer, kind: "jobs", body, route
     }),
     indexable,
     canonical

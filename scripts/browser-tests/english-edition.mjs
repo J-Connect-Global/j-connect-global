@@ -195,6 +195,9 @@ test('English Community preserves original post text, filters and saves by uncha
 
   liveItems = liveItems.map(post => post.post_id === postId ? {...post, title:'更新された原文', body:'新しい本文'} : post);
   await page.reload();
+  await expect(page.locator('.header-subnav a[aria-current]')).toHaveText('Questions');
+  await expect(page.locator('#activeFilters')).toContainText('Post category: Questions');
+  await page.locator('#quickClearFilters').click();
   await expect(card.locator('.card-title')).toHaveText('更新された原文');
   await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/en/community/post/\\?id=' + postId + '$'));
   await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');

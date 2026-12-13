@@ -658,7 +658,7 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toContainText('健康保険');
   await page.locator('.header-category-trigger').click();
   await expect(page.locator('.category-dropdown a[href="' + my + '"]')).toHaveCount(0);
-  const ribbon = await page.locator('.header-nav a').allTextContents();
+  const ribbon = await page.locator('.header-nav [data-nav-label]').allTextContents();
   const menu = await page.locator('.category-dropdown a span:not([aria-hidden])').allTextContents();
   expect(menu).toEqual(['AIツール', ...ribbon.map(text => text.trim()), 'このサイトについて']);
   await page.locator('.header-category-trigger').click();

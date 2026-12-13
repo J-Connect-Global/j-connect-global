@@ -44,7 +44,7 @@
 
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <link rel="stylesheet" href="/assets/css/jc-ai-tools.css?v=20261116d">
@@ -475,13 +475,21 @@ textarea:focus{
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="主要ナビゲーション">
-      <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
-      <a href="/germany/ja/living/" class="active" aria-current="location">生活・手続き</a>
-      <a href="/germany/ja/living/travel/">観光・旅行</a>
-      <a href="/germany/ja/events/">ニュース・イベント</a>
-      <a href="/germany/ja/learn-german/">ドイツ語</a>
-      <a href="/germany/ja/community/">交流・掲示板</a>
-      <a href="/germany/ja/jobs/">求人</a>
+      <a href="/germany/ja/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label>ホーム</span></a>
+      <a href="/germany/ja/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label>ニュース</span></a>
+      <a href="/germany/ja/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label>暮らし</span></a>
+      <a href="/germany/ja/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label>掲示板</span></a>
+      <a href="/germany/ja/learn-german/" class="active" aria-current="location"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label>ドイツ語</span></a>
+      <a href="/germany/ja/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label>求人</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="カテゴリ内ナビゲーション">
+      <a href="/germany/ja/learn-german/conversations/">音声会話</a>
+      <a href="/germany/ja/learn-german/flashcards/">単語カード</a>
+      <a href="/germany/ja/tools/conversation/" class="active" aria-current="location">AI会話</a>
+      <a href="/germany/ja/learn-german/#learning-routes">コース</a>
+      <a href="/germany/ja/learn-german/#phrase-library">記事</a>
     </nav>
   </div>
 </header>

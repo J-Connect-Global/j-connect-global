@@ -44,7 +44,7 @@
 
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <style>
     #events [data-event-filter]:disabled { opacity: .65; }
@@ -127,13 +127,22 @@
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="主要ナビゲーション">
-      <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
-      <a href="/germany/ja/living/">生活・手続き</a>
-      <a href="/germany/ja/living/travel/">観光・旅行</a>
-      <a href="/germany/ja/events/" class="active" aria-current="page">ニュース・イベント</a>
-      <a href="/germany/ja/learn-german/">ドイツ語</a>
-      <a href="/germany/ja/community/">交流・掲示板</a>
-      <a href="/germany/ja/jobs/">求人</a>
+      <a href="/germany/ja/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label>ホーム</span></a>
+      <a href="/germany/ja/events/" class="active" aria-current="page"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label>ニュース</span></a>
+      <a href="/germany/ja/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label>暮らし</span></a>
+      <a href="/germany/ja/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label>掲示板</span></a>
+      <a href="/germany/ja/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label>ドイツ語</span></a>
+      <a href="/germany/ja/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label>求人</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="カテゴリ内ナビゲーション">
+      <a href="/germany/ja/events/#news" class="active" aria-current="location">最新</a>
+      <a href="/germany/ja/events/?news_category=admin#news">制度</a>
+      <a href="/germany/ja/events/?news_category=transport#news">交通</a>
+      <a href="/germany/ja/events/?news_category=economy#news">経済</a>
+      <a href="/germany/ja/events/?news_category=politics#news">政治</a>
+      <a href="/germany/ja/events/?news_category=community#news">地域</a>
     </nav>
   </div>
 </header>
@@ -224,6 +233,8 @@
                 <option value="work">仕事・働き方</option>
                 <option value="education-family">教育・家族</option>
                 <option value="transport">交通</option>
+                <option value="economy">経済</option>
+                <option value="politics">政治</option>
                 <option value="community">地域生活・イベント</option>
                 <option value="jconnect">J-Connectからのお知らせ</option>
               </select>
@@ -276,7 +287,7 @@
             </div>
             <div class="news-card-grid news-events-grid is-list-view" id="newsGrid" data-category-list aria-live="polite" data-news-view-container>
               <!-- CONTENT:events-news-grid:start -->
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツ初のAfD州首相誕生｜外国人居住者への影響は？" data-search="ドイツ初のAfD州首相誕生｜外国人居住者への影響は？ 政治・社会 ドイツ全土 ドイツ全土 AfD ドイツ政治 ザクセン＝アンハルト州 滞在許可 永住許可 帰化 ドイツ生活 admin life-update germany life-info" data-news-category="admin life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-12-09">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツ初のAfD州首相誕生｜外国人居住者への影響は？" data-search="ドイツ初のAfD州首相誕生｜外国人居住者への影響は？ 政治・社会 ドイツ全土 ドイツ全土 AfD ドイツ政治 ザクセン＝アンハルト州 滞在許可 永住許可 帰化 ドイツ生活 admin life-update politics germany life-info" data-news-category="admin life-update politics" data-news-area="germany" data-news-type="life-info" data-news-date="2026-12-09">
 <div class="article-card-media card-media"><img src="/assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp" alt="ツァイツの選挙集会で演説するウルリヒ・ジークムント氏" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-480w.webp 480w, /assets/img/events/afd-first-state-premier-saxony-anhalt-2026-768w.webp 768w, /assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>政治・社会</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツ初のAfD州首相誕生｜外国人居住者への影響は？</h3>
@@ -312,7 +323,7 @@
 <a href="/germany/ja/events/news/euro-7-germany-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの物価は2026年10月に2.8％上昇｜確報で確認、9月から鈍化" data-search="ドイツの物価は2026年10月に2.8％上昇｜確報で確認、9月から鈍化 お金・税金  ドイツ全土 物価 インフレ 家計 エネルギー 消費者物価 ドイツ生活 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-11-07">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの物価は2026年10月に2.8％上昇｜確報で確認、9月から鈍化" data-search="ドイツの物価は2026年10月に2.8％上昇｜確報で確認、9月から鈍化 お金・税金  ドイツ全土 物価 インフレ 家計 エネルギー 消費者物価 ドイツ生活 life-update economy germany life-info" data-news-category="life-update economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-11-07">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-inflation-october-2026.webp" alt="食料品の入ったカートと買い物レシートを確認する手元" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-inflation-october-2026-480w.webp 480w, /assets/img/events/germany-inflation-october-2026-768w.webp 768w, /assets/img/events/germany-inflation-october-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>お金・税金</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの物価は2026年10月に2.8％上昇｜確報で確認、9月から鈍化</h3>
@@ -321,7 +332,7 @@
 <a href="/germany/ja/events/news/germany-inflation-october-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの失業率は2026年10月に6.3％｜登録失業者295.5万人、季節調整後は増加" data-search="ドイツの失業率は2026年10月に6.3％｜登録失業者295.5万人、季節調整後は増加 仕事  ドイツ全土 ドイツ雇用 失業率 転職 求人 求職 労働市場 work germany life-info" data-news-category="work" data-news-area="germany" data-news-type="life-info" data-news-date="2026-11-07">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの失業率は2026年10月に6.3％｜登録失業者295.5万人、季節調整後は増加" data-search="ドイツの失業率は2026年10月に6.3％｜登録失業者295.5万人、季節調整後は増加 仕事  ドイツ全土 ドイツ雇用 失業率 転職 求人 求職 労働市場 work economy germany life-info" data-news-category="work economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-11-07">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-labour-market-october-2026.webp" alt="ドイツのオフィスへ採用面接に向かう求職者" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-labour-market-october-2026-480w.webp 480w, /assets/img/events/germany-labour-market-october-2026-768w.webp 768w, /assets/img/events/germany-labour-market-october-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>仕事</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの失業率は2026年10月に6.3％｜登録失業者295.5万人、季節調整後は増加</h3>
@@ -339,7 +350,7 @@
 <a href="/germany/ja/events/news/thg-quote-2026-deadline-november-15/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇" data-search="ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇 お金・税金  ドイツ全土 物価 インフレ 家計 エネルギー ガソリン 燃料税 ドイツ生活 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-10-29">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇" data-search="ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇 お金・税金  ドイツ全土 物価 インフレ 家計 エネルギー ガソリン 燃料税 ドイツ生活 life-update economy germany life-info" data-news-category="life-update economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-10-29">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-inflation-september-2026.webp" alt="ドイツのスーパーで買い物かごを持ち食料品を選ぶ人" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-inflation-september-2026-480w.webp 480w, /assets/img/events/germany-inflation-september-2026-768w.webp 768w, /assets/img/events/germany-inflation-september-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>お金・税金</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇</h3>
@@ -348,7 +359,7 @@
 <a href="/germany/ja/events/news/germany-inflation-september-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定" data-search="ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定 暮らし・買い物  ドイツ全土 砂糖入り飲料税 砂糖税 清涼飲料 健康保険 税金 2028年 ドイツ生活 life-update germany life-info alert" data-news-category="life-update" data-news-area="germany" data-news-type="life-info alert" data-news-date="2026-10-29">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定" data-search="ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定 暮らし・買い物  ドイツ全土 砂糖入り飲料税 砂糖税 清涼飲料 健康保険 税金 2028年 ドイツ生活 life-update admin germany life-info alert" data-news-category="life-update admin" data-news-area="germany" data-news-type="life-info alert" data-news-date="2026-10-29">
 <div class="article-card-media card-media"><img src="/assets/img/events/sugar-drink-tax-germany-2027.webp" alt="冷たい炭酸飲料と砂糖を並べたテーブル" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/sugar-drink-tax-germany-2027-480w.webp 480w, /assets/img/events/sugar-drink-tax-germany-2027-768w.webp 768w, /assets/img/events/sugar-drink-tax-germany-2027.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>暮らし・買い物</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定</h3>
@@ -366,7 +377,7 @@
 <a href="/germany/ja/events/news/altersvorsorgedepot-2027/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置" data-search="ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置 医療・健康  ドイツ全土 介護保険 社会保険 保険料 子どものいない人 扶養 配偶者 2027年 手取り ドイツ生活 life-update germany life-info alert" data-news-category="life-update" data-news-area="germany" data-news-type="life-info alert" data-news-date="2026-10-29">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置" data-search="ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置 医療・健康  ドイツ全土 介護保険 社会保険 保険料 子どものいない人 扶養 配偶者 2027年 手取り ドイツ生活 life-update admin germany life-info alert" data-news-category="life-update admin" data-news-area="germany" data-news-type="life-info alert" data-news-date="2026-10-29">
 <div class="article-card-media card-media"><img src="/assets/img/events/pflegeversicherung-reform-2027.webp" alt="明るい自宅で高齢者の歩行を支える介護者" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/pflegeversicherung-reform-2027-480w.webp 480w, /assets/img/events/pflegeversicherung-reform-2027-768w.webp 768w, /assets/img/events/pflegeversicherung-reform-2027.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>医療・健康</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置</h3>
@@ -375,7 +386,7 @@
 <a href="/germany/ja/events/news/pflegeversicherung-reform-2027/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会" data-search="家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会 住まい  ドイツ全土 賃貸 家具付き物件 短期賃貸 インデックス賃料 家賃 法改正 住まい ドイツ生活 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-10-29">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会" data-search="家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会 住まい  ドイツ全土 賃貸 家具付き物件 短期賃貸 インデックス賃料 家賃 法改正 住まい ドイツ生活 life-update admin germany life-info" data-news-category="life-update admin" data-news-area="germany" data-news-type="life-info" data-news-date="2026-10-29">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-rent-law-reform-furnished-2026.webp" alt="家具付き賃貸住宅のリビングと鍵を持つ入居者" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-rent-law-reform-furnished-2026-480w.webp 480w, /assets/img/events/germany-rent-law-reform-furnished-2026-768w.webp 768w, /assets/img/events/germany-rent-law-reform-furnished-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>住まい</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会</h3>
@@ -402,7 +413,7 @@
 <a href="/germany/ja/events/news/flu-covid-vaccination-2026-27/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="2022年分の税金の還付申告は2026年12月31日まで｜会社員が自分から出す申告は4年が期限" data-search="2022年分の税金の還付申告は2026年12月31日まで｜会社員が自分から出す申告は4年が期限 お金・税金  ドイツ全土 確定申告 税金 還付 ELSTER 所得税 会社員 期限 お金 ドイツ生活 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-10-29">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="2022年分の税金の還付申告は2026年12月31日まで｜会社員が自分から出す申告は4年が期限" data-search="2022年分の税金の還付申告は2026年12月31日まで｜会社員が自分から出す申告は4年が期限 お金・税金  ドイツ全土 確定申告 税金 還付 ELSTER 所得税 会社員 期限 お金 ドイツ生活 life-update admin germany life-info" data-news-category="life-update admin" data-news-area="germany" data-news-type="life-info" data-news-date="2026-10-29">
 <div class="article-card-media card-media"><img src="/assets/img/events/tax-refund-2022-deadline-december-2026.webp" alt="年末に自宅で確定申告書類を整理する人" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/tax-refund-2022-deadline-december-2026-480w.webp 480w, /assets/img/events/tax-refund-2022-deadline-december-2026-768w.webp 768w, /assets/img/events/tax-refund-2022-deadline-december-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>お金・税金</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>2022年分の税金の還付申告は2026年12月31日まで｜会社員が自分から出す申告は4年が期限</h3>
@@ -420,7 +431,7 @@
 <a href="/germany/ja/events/news/car-insurance-switch-november-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日" data-search="ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日 仕事  ドイツ全土 病欠 診断書 仕事 eAU 子どもの看病 健康保険 働き方 ドイツ生活 work life-update germany life-info alert" data-news-category="work life-update" data-news-area="germany" data-news-type="life-info alert" data-news-date="2026-10-29">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日" data-search="ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日 仕事  ドイツ全土 病欠 診断書 仕事 eAU 子どもの看病 健康保険 働き方 ドイツ生活 work life-update admin germany life-info alert" data-news-category="work life-update admin" data-news-area="germany" data-news-type="life-info alert" data-news-date="2026-10-29">
 <div class="article-card-media card-media"><img src="/assets/img/events/sick-note-rules-germany-2026.webp" alt="体調不良で自宅から医師に電話する人" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/sick-note-rules-germany-2026-480w.webp 480w, /assets/img/events/sick-note-rules-germany-2026-768w.webp 768w, /assets/img/events/sick-note-rules-germany-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>仕事</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日</h3>
@@ -447,7 +458,7 @@
 <a href="/germany/ja/events/news/germany-january-2027-changes/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="欧州で広がる抗議活動、外務省「広域情報」をドイツ在住者目線で読む｜10月31日のデモと備え" data-search="欧州で広がる抗議活動、外務省「広域情報」をドイツ在住者目線で読む｜10月31日のデモと備え 旅行・おでかけ ドイツ全土 / 欧州 ドイツ全土 安全情報 外務省 デモ フランス NRW 在留届 たびレジ ドイツ生活 life-update germany nrw life-info alert" data-news-category="life-update" data-news-area="germany nrw" data-news-type="life-info alert" data-news-date="2026-10-21">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="欧州で広がる抗議活動、外務省「広域情報」をドイツ在住者目線で読む｜10月31日のデモと備え" data-search="欧州で広がる抗議活動、外務省「広域情報」をドイツ在住者目線で読む｜10月31日のデモと備え 旅行・おでかけ ドイツ全土 / 欧州 ドイツ全土 安全情報 外務省 デモ フランス NRW 在留届 たびレジ ドイツ生活 life-update community germany nrw life-info alert" data-news-category="life-update community" data-news-area="germany nrw" data-news-type="life-info alert" data-news-date="2026-10-21">
 <div class="article-card-media card-media"><img src="/assets/img/events/europe-protests-mofa-october-2026.webp" alt="ヨーロッパの都市広場でプラカードを持つ人々の集会のイメージ" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/europe-protests-mofa-october-2026-480w.webp 480w, /assets/img/events/europe-protests-mofa-october-2026-768w.webp 768w, /assets/img/events/europe-protests-mofa-october-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>旅行・おでかけ</span><span>ドイツ全土 / 欧州</span><span>J-Connect解説</span></div>
 <h3>欧州で広がる抗議活動、外務省「広域情報」をドイツ在住者目線で読む｜10月31日のデモと備え</h3>
@@ -474,7 +485,7 @@
 <a href="/germany/ja/events/news/db-2027-timetable-family-ticket/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感" data-search="ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感 お金・税金 ドイツ全土 ドイツ全土 物価 インフレ 家計 食品 エネルギー ドイツ生活 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-09-18">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感" data-search="ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感 お金・税金 ドイツ全土 ドイツ全土 物価 インフレ 家計 食品 エネルギー ドイツ生活 life-update economy germany life-info" data-news-category="life-update economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-09-18">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-inflation-august-2026.webp" alt="ハンブルクの食品スーパーの店内" class="article-card-image" width="1024" height="682" srcset="/assets/img/events/germany-inflation-august-2026-480w.webp 480w, /assets/img/events/germany-inflation-august-2026-768w.webp 768w, /assets/img/events/germany-inflation-august-2026.webp 1024w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>お金・税金</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感</h3>
@@ -483,7 +494,7 @@
 <a href="/germany/ja/events/news/germany-inflation-august-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ケルンからアントワープへ直通ICEが開業｜ベルギー旅行の選択肢が広がる" data-search="ケルンからアントワープへ直通ICEが開業｜ベルギー旅行の選択肢が広がる 旅行・おでかけ ドイツ西部・ベルギー ケルン・ベルギー ICE ケルン アントワープ ベルギー ブリュッセル空港 鉄道旅行 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-09-18">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ケルンからアントワープへ直通ICEが開業｜ベルギー旅行の選択肢が広がる" data-search="ケルンからアントワープへ直通ICEが開業｜ベルギー旅行の選択肢が広がる 旅行・おでかけ ドイツ西部・ベルギー ケルン・ベルギー ICE ケルン アントワープ ベルギー ブリュッセル空港 鉄道旅行 transport germany life-info" data-news-category="transport" data-news-area="germany" data-news-type="life-info" data-news-date="2026-09-18">
 <div class="article-card-media card-media"><img src="/assets/img/events/cologne-antwerp-direct-ice-2026.webp" alt="ケルンのメッセ・ドイツ駅を通るICE車両" class="article-card-image" width="1024" height="682" srcset="/assets/img/events/cologne-antwerp-direct-ice-2026-480w.webp 480w, /assets/img/events/cologne-antwerp-direct-ice-2026-768w.webp 768w, /assets/img/events/cologne-antwerp-direct-ice-2026.webp 1024w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>旅行・おでかけ</span><span>ドイツ西部・ベルギー</span><span>J-Connect解説</span></div>
 <h3>ケルンからアントワープへ直通ICEが開業｜ベルギー旅行の選択肢が広がる</h3>
@@ -519,7 +530,7 @@
 <a href="/germany/ja/events/news/baucode-nrw-september-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの失業者306.1万人｜2026年8月雇用統計を仕事探しにどう読む？" data-search="ドイツの失業者306.1万人｜2026年8月雇用統計を仕事探しにどう読む？ 仕事 ドイツ全土 ドイツ全土 ドイツ雇用 失業率 転職 求人 求職 仕事 work germany life-info" data-news-category="work" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-29">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの失業者306.1万人｜2026年8月雇用統計を仕事探しにどう読む？" data-search="ドイツの失業者306.1万人｜2026年8月雇用統計を仕事探しにどう読む？ 仕事 ドイツ全土 ドイツ全土 ドイツ雇用 失業率 転職 求人 求職 仕事 work economy germany life-info" data-news-category="work economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-29">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-labour-market-august-2026.webp" alt="ドイツでオンライン面接と応募書類を準備する日本人の求職者" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-labour-market-august-2026-480w.webp 480w, /assets/img/events/germany-labour-market-august-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>仕事</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの失業者306.1万人｜2026年8月雇用統計を仕事探しにどう読む？</h3>
@@ -528,7 +539,7 @@
 <a href="/germany/ja/events/news/germany-labour-market-august-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方" data-search="ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方 仕事 ドイツ全土 ドイツ全土 ドイツ雇用 失業率 求職 失業給付 健康保険 在留資格 admin work life-update germany life-info alert" data-news-category="admin work life-update" data-news-area="germany" data-news-type="life-info alert" data-news-date="2026-08-08">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方" data-search="ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方 仕事 ドイツ全土 ドイツ全土 ドイツ雇用 失業率 求職 失業給付 健康保険 在留資格 admin work life-update economy germany life-info alert" data-news-category="admin work life-update economy" data-news-area="germany" data-news-type="life-info alert" data-news-date="2026-08-08">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-unemployment-july-2026.webp" alt="ドイツで求人票と応募書類を確認しながら転職活動の計画を立てる日本人の会社員" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-unemployment-july-2026-480w.webp 480w, /assets/img/events/germany-unemployment-july-2026-768w.webp 768w, /assets/img/events/germany-unemployment-july-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>仕事</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方</h3>
@@ -537,7 +548,7 @@
 <a href="/germany/ja/events/news/germany-unemployment-july-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツのインフレ率は2026年7月2.8％｜自分の家計との比べ方" data-search="ドイツのインフレ率は2026年7月2.8％｜自分の家計との比べ方 お金・税金 ドイツ全土 ドイツ全土 ドイツ物価 インフレ 家計 エネルギー 食品 消費者物価 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツのインフレ率は2026年7月2.8％｜自分の家計との比べ方" data-search="ドイツのインフレ率は2026年7月2.8％｜自分の家計との比べ方 お金・税金 ドイツ全土 ドイツ全土 ドイツ物価 インフレ 家計 エネルギー 食品 消費者物価 economy germany life-info" data-news-category="economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-inflation-july-2026.webp" alt="ドイツの家庭で食料品のレシートと光熱費を確認する日本人の夫婦" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-inflation-july-2026-480w.webp 480w, /assets/img/events/germany-inflation-july-2026-768w.webp 768w, /assets/img/events/germany-inflation-july-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>お金・税金</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツのインフレ率は2026年7月2.8％｜自分の家計との比べ方</h3>
@@ -546,7 +557,7 @@
 <a href="/germany/ja/events/news/germany-inflation-july-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ライン川の低水位は暮らしや旅行にどう影響する？｜2026年8月の見方" data-search="ライン川の低水位は暮らしや旅行にどう影響する？｜2026年8月の見方 旅行・おでかけ ライン川流域 / ドイツ ライン川流域 / ドイツ ライン川 低水位 カウプ 観光船 フェリー ドイツ旅行 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ライン川の低水位は暮らしや旅行にどう影響する？｜2026年8月の見方" data-search="ライン川の低水位は暮らしや旅行にどう影響する？｜2026年8月の見方 旅行・おでかけ ライン川流域 / ドイツ ライン川流域 / ドイツ ライン川 低水位 カウプ 観光船 フェリー ドイツ旅行 transport germany life-info" data-news-category="transport" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
 <div class="article-card-media card-media"><img src="/assets/img/events/rhine-low-water-august-2026.webp" alt="低水位で川岸が広く見えるライン川を積載量を抑えた貨物船が航行する様子" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/rhine-low-water-august-2026-480w.webp 480w, /assets/img/events/rhine-low-water-august-2026-768w.webp 768w, /assets/img/events/rhine-low-water-august-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>旅行・おでかけ</span><span>ライン川流域 / ドイツ</span><span>J-Connect解説</span></div>
 <h3>ライン川の低水位は暮らしや旅行にどう影響する？｜2026年8月の見方</h3>
@@ -555,7 +566,7 @@
 <a href="/germany/ja/events/news/rhine-low-water-august-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="EUの包装ルールが2026年8月から適用｜買い物や宅配はどう変わる？" data-search="EUの包装ルールが2026年8月から適用｜買い物や宅配はどう変わる？ 暮らし・買い物 ドイツ / EU ドイツ / EU EU包装規則 包装廃棄物 リサイクル オンライン注文 買い物 環境 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="EUの包装ルールが2026年8月から適用｜買い物や宅配はどう変わる？" data-search="EUの包装ルールが2026年8月から適用｜買い物や宅配はどう変わる？ 暮らし・買い物 ドイツ / EU ドイツ / EU EU包装規則 包装廃棄物 リサイクル オンライン注文 買い物 環境 admin germany life-info" data-news-category="admin" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
 <div class="article-card-media card-media"><img src="/assets/img/events/eu-packaging-regulation-august-2026.webp" alt="紙・ガラス・金属・プラスチックの包装表示を家庭で確認する生活者" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/eu-packaging-regulation-august-2026-480w.webp 480w, /assets/img/events/eu-packaging-regulation-august-2026-768w.webp 768w, /assets/img/events/eu-packaging-regulation-august-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>暮らし・買い物</span><span>ドイツ / EU</span><span>J-Connect解説</span></div>
 <h3>EUの包装ルールが2026年8月から適用｜買い物や宅配はどう変わる？</h3>
@@ -564,7 +575,7 @@
 <a href="/germany/ja/events/news/eu-packaging-regulation-august-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツ企業の手続き負担は売上高の約7％との調査｜暮らしへの影響" data-search="ドイツ企業の手続き負担は売上高の約7％との調査｜暮らしへの影響 仕事 ドイツ全土 ドイツ全土 ドイツ企業 行政手続き 中小企業 働き方 サービス ドイツ経済 admin work germany life-info" data-news-category="admin work" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツ企業の手続き負担は売上高の約7％との調査｜暮らしへの影響" data-search="ドイツ企業の手続き負担は売上高の約7％との調査｜暮らしへの影響 仕事 ドイツ全土 ドイツ全土 ドイツ企業 行政手続き 中小企業 働き方 サービス ドイツ経済 admin work economy germany life-info" data-news-category="admin work economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-bureaucracy-costs-2026.webp" alt="ドイツの小さな職場で行政書類とデジタル申請に時間を使う人々" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-bureaucracy-costs-2026-480w.webp 480w, /assets/img/events/germany-bureaucracy-costs-2026-768w.webp 768w, /assets/img/events/germany-bureaucracy-costs-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>仕事</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツ企業の手続き負担は売上高の約7％との調査｜暮らしへの影響</h3>
@@ -573,7 +584,7 @@
 <a href="/germany/ja/events/news/germany-bureaucracy-costs-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツGDPは2026年4〜6月期に0.2％増｜暮らしと仕事への意味" data-search="ドイツGDPは2026年4〜6月期に0.2％増｜暮らしと仕事への意味 仕事 ドイツ全土 ドイツ全土 ドイツGDP ドイツ経済 景気 家計 雇用 暮らし work life-update germany life-info" data-news-category="work life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツGDPは2026年4〜6月期に0.2％増｜暮らしと仕事への意味" data-search="ドイツGDPは2026年4〜6月期に0.2％増｜暮らしと仕事への意味 仕事 ドイツ全土 ドイツ全土 ドイツGDP ドイツ経済 景気 家計 雇用 暮らし work life-update economy germany life-info" data-news-category="work life-update economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-gdp-q2-2026.webp" alt="ドイツの工場で産業機械の生産と輸出準備を進める作業員" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-gdp-q2-2026-480w.webp 480w, /assets/img/events/germany-gdp-q2-2026-768w.webp 768w, /assets/img/events/germany-gdp-q2-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>仕事</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツGDPは2026年4〜6月期に0.2％増｜暮らしと仕事への意味</h3>
@@ -582,7 +593,7 @@
 <a href="/germany/ja/events/news/germany-gdp-q2-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツ発の航空運賃が2026年上半期8.5％上昇｜一時帰国と家族旅行の考え方" data-search="ドイツ発の航空運賃が2026年上半期8.5％上昇｜一時帰国と家族旅行の考え方 旅行・おでかけ ドイツ全土 ドイツ全土 ドイツ航空券 一時帰国 家族旅行 航空運賃 空港 家計 education-family germany life-info" data-news-category="education-family" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツ発の航空運賃が2026年上半期8.5％上昇｜一時帰国と家族旅行の考え方" data-search="ドイツ発の航空運賃が2026年上半期8.5％上昇｜一時帰国と家族旅行の考え方 旅行・おでかけ ドイツ全土 ドイツ全土 ドイツ航空券 一時帰国 家族旅行 航空運賃 空港 家計 education-family transport germany life-info" data-news-category="education-family transport" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-flight-prices-2026.webp" alt="ドイツの自宅で航空券の日程と旅行予算を比較する日本人の家族" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-flight-prices-2026-480w.webp 480w, /assets/img/events/germany-flight-prices-2026-768w.webp 768w, /assets/img/events/germany-flight-prices-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>旅行・おでかけ</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツ発の航空運賃が2026年上半期8.5％上昇｜一時帰国と家族旅行の考え方</h3>
@@ -591,7 +602,7 @@
 <a href="/germany/ja/events/news/germany-flight-prices-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの輸入物価は2026年6月に6.1％上昇｜家計の値段にどう届く？" data-search="ドイツの輸入物価は2026年6月に6.1％上昇｜家計の値段にどう届く？ お金・税金 ドイツ全土 ドイツ全土 ドイツ輸入物価 物価 家計 エネルギー 日用品 ドイツ生活 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの輸入物価は2026年6月に6.1％上昇｜家計の値段にどう届く？" data-search="ドイツの輸入物価は2026年6月に6.1％上昇｜家計の値段にどう届く？ お金・税金 ドイツ全土 ドイツ全土 ドイツ輸入物価 物価 家計 エネルギー 日用品 ドイツ生活 life-update economy germany life-info" data-news-category="life-update economy" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-08">
 <div class="article-card-media card-media"><img src="/assets/img/events/germany-import-prices-june-2026.webp" alt="輸入材料の価格変化が製造と家庭の買い物へ届くまでを考える様子" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/germany-import-prices-june-2026-480w.webp 480w, /assets/img/events/germany-import-prices-june-2026-768w.webp 768w, /assets/img/events/germany-import-prices-june-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>お金・税金</span><span>ドイツ全土</span><span>J-Connect解説</span></div>
 <h3>ドイツの輸入物価は2026年6月に6.1％上昇｜家計の値段にどう届く？</h3>
@@ -600,7 +611,7 @@
 <a href="/germany/ja/events/news/germany-import-prices-june-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="EUのAI透明性ルールが2026年8月から適用｜利用者が知っておきたい表示" data-search="EUのAI透明性ルールが2026年8月から適用｜利用者が知っておきたい表示 暮らし・買い物 ドイツ / EU ドイツ / EU EU人工知能規則 生成AI AI表示 ディープフェイク 消費者 ドイツ life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-01">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="EUのAI透明性ルールが2026年8月から適用｜利用者が知っておきたい表示" data-search="EUのAI透明性ルールが2026年8月から適用｜利用者が知っておきたい表示 暮らし・買い物 ドイツ / EU ドイツ / EU EU人工知能規則 生成AI AI表示 ディープフェイク 消費者 ドイツ admin germany life-info" data-news-category="admin" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-01">
 <div class="article-card-media card-media"><img src="/assets/img/events/eu-ai-act-transparency-august-2026.webp" alt="画像や音声にAI生成・改変の表示があるかを画面で確かめる利用者" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/eu-ai-act-transparency-august-2026-480w.webp 480w, /assets/img/events/eu-ai-act-transparency-august-2026-768w.webp 768w, /assets/img/events/eu-ai-act-transparency-august-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>暮らし・買い物</span><span>ドイツ / EU</span><span>J-Connect解説</span></div>
 <h3>EUのAI透明性ルールが2026年8月から適用｜利用者が知っておきたい表示</h3>
@@ -609,7 +620,7 @@
 <a href="/germany/ja/events/news/eu-ai-act-transparency-august-2026/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="NRWで小学1年生の全日保育が権利に｜2026年8月から家族はどう変わる？" data-search="NRWで小学1年生の全日保育が権利に｜2026年8月から家族はどう変わる？ 家族・子育て NRW / ドイツ全体 NRW / ドイツ全体 全日保育 小学校 子育て NRW 学童保育 学校生活 education-family life-update germany nrw life-info" data-news-category="education-family life-update" data-news-area="germany nrw" data-news-type="life-info" data-news-date="2026-08-01">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="NRWで小学1年生の全日保育が権利に｜2026年8月から家族はどう変わる？" data-search="NRWで小学1年生の全日保育が権利に｜2026年8月から家族はどう変わる？ 家族・子育て NRW / ドイツ全体 NRW / ドイツ全体 全日保育 小学校 子育て NRW 学童保育 学校生活 education-family life-update admin germany nrw life-info" data-news-category="education-family life-update admin" data-news-area="germany nrw" data-news-type="life-info" data-news-date="2026-08-01">
 <div class="article-card-media card-media"><img src="/assets/img/events/ganztag-primary-school-nrw-2026.webp" alt="NRWの小学校で全日保育について職員へ相談する保護者" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/ganztag-primary-school-nrw-2026-480w.webp 480w, /assets/img/events/ganztag-primary-school-nrw-2026-768w.webp 768w, /assets/img/events/ganztag-primary-school-nrw-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>家族・子育て</span><span>NRW / ドイツ全体</span><span>J-Connect解説</span></div>
 <h3>NRWで小学1年生の全日保育が権利に｜2026年8月から家族はどう変わる？</h3>
@@ -627,7 +638,7 @@
 <a href="/germany/ja/events/news/eu-right-to-repair-2026-germany/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの暖房ルールが2026年7月改正｜家主・持ち家・借主への影響" data-search="ドイツの暖房ルールが2026年7月改正｜家主・持ち家・借主への影響 住まい ドイツ全体 ドイツ全体 暖房 建物近代化法 住宅 ガス ヒートポンプ 家計 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-01">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="ドイツの暖房ルールが2026年7月改正｜家主・持ち家・借主への影響" data-search="ドイツの暖房ルールが2026年7月改正｜家主・持ち家・借主への影響 住まい ドイツ全体 ドイツ全体 暖房 建物近代化法 住宅 ガス ヒートポンプ 家計 admin germany life-info" data-news-category="admin" data-news-area="germany" data-news-type="life-info" data-news-date="2026-08-01">
 <div class="article-card-media card-media"><img src="/assets/img/events/building-modernisation-law-germany-2026.webp" alt="ドイツの住宅で暖房設備の選択肢をエネルギー相談員と確認する住民" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/building-modernisation-law-germany-2026-480w.webp 480w, /assets/img/events/building-modernisation-law-germany-2026-768w.webp 768w, /assets/img/events/building-modernisation-law-germany-2026.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>住まい</span><span>ドイツ全体</span><span>J-Connect解説</span></div>
 <h3>ドイツの暖房ルールが2026年7月改正｜家主・持ち家・借主への影響</h3>
@@ -645,7 +656,7 @@
 <a href="/germany/ja/events/news/europe-heatwave-basic-checks/">解説を読む</a>
 </article>
 
-<article class="news-card manual-news-card card--has-media" data-news-card data-title="2026年ワールドカップをドイツで観る｜時差とパブリックビューイング文化" data-search="2026年ワールドカップをドイツで観る｜時差とパブリックビューイング文化 季節・文化 ドイツ全体 ドイツ全体 ワールドカップ サッカー パブリックビューイング 応援文化 ドイツ 時差 life-update germany life-info" data-news-category="life-update" data-news-area="germany" data-news-type="life-info" data-news-date="2026-06-28">
+<article class="news-card manual-news-card card--has-media" data-news-card data-title="2026年ワールドカップをドイツで観る｜時差とパブリックビューイング文化" data-search="2026年ワールドカップをドイツで観る｜時差とパブリックビューイング文化 季節・文化 ドイツ全体 ドイツ全体 ワールドカップ サッカー パブリックビューイング 応援文化 ドイツ 時差 community germany life-info" data-news-category="community" data-news-area="germany" data-news-type="life-info" data-news-date="2026-06-28">
 <div class="article-card-media card-media"><img src="/assets/img/events/world-cup-germany-basic-checks.webp" alt="イベント期間中の交通チェックリスト" class="article-card-image" width="1440" height="810" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute(&#039;src&#039;)!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add(&#039;is-fallback-image&#039;);}"></div>
 <div class="news-card__badges"><span>季節・文化</span><span>ドイツ全体</span><span>J-Connect解説</span></div>
 <h3>2026年ワールドカップをドイツで観る｜時差とパブリックビューイング文化</h3>

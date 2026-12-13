@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse, serialize } from 'parse5';
+import { headerEnglishLabels } from './header-navigation.mjs';
 import { directoryTemplate } from './english-directory-templates.mjs';
 import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
 import { localizeListingScript, localizePublicJobsPay } from './english-jobs.mjs';
@@ -216,6 +217,21 @@ function render(source, catalog, missing, home, publicRecord = false) {
   function visit(node, live = false, original = false, cardCatalog) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
     if (attr('data-public-snapshot-item')) return;
+    if (attr('data-nav-label')) {
+      const label = node.childNodes[0];
+      label.value = headerEnglishLabels.get(label.value);
+      return;
+    }
+    const subnavLink = node.tagName === 'a' && node.parentNode?.attrs?.some(({name, value}) =>
+      name === 'class' && value === 'header-subnav');
+    if (subnavLink) {
+      const label = node.childNodes[0];
+      label.value = headerEnglishLabels.get(label.value);
+    }
+    const navLabel = attr('aria-label');
+    if (node.tagName === 'nav' && /\bheader-(?:nav|subnav)\b/.test(attr('class')?.value || '')) {
+      navLabel.value = headerEnglishLabels.get(navLabel.value);
+    }
     if (/^h[2-6]$/.test(node.tagName || '') && attr('id')) readerHeadings.set(attr('id').value, node);
     if (attr('data-reader-heading')) {
       const label = node.childNodes[0];

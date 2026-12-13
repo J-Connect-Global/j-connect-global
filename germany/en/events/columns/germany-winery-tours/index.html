@@ -50,7 +50,7 @@
   <meta property="article:tag" content="Wine festivals">
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">
   <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">
@@ -130,13 +130,22 @@
     </div>
     <div class="header-navigation">
       <nav class="header-nav" aria-label="Main navigation">
-        <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
-        <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-        <a href="/germany/en/living/travel/">Travel</a>
-        <a href="/germany/en/events/" class="active" aria-current="page">News &amp; events</a>
-        <a href="/germany/en/learn-german/">Learn German</a>
-        <a href="/germany/en/community/">Community</a>
-        <a href="/germany/en/jobs/">Jobs</a>
+        <a href="/germany/en/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label="">Home</span></a>
+        <a href="/germany/en/events/" class="active" aria-current="location"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label="">News</span></a>
+        <a href="/germany/en/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label="">Living</span></a>
+        <a href="/germany/en/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label="">Community</span></a>
+        <a href="/germany/en/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label="">German</span></a>
+        <a href="/germany/en/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label="">Jobs</span></a>
+      </nav>
+    </div>
+    <div class="header-secondary">
+      <nav class="header-subnav" aria-label="Section navigation">
+        <a href="/germany/en/events/#news" class="active" aria-current="location">Latest</a>
+        <a href="/germany/en/events/?news_category=admin#news">Rules</a>
+        <a href="/germany/en/events/?news_category=transport#news">Transport</a>
+        <a href="/germany/en/events/?news_category=economy#news">Economy</a>
+        <a href="/germany/en/events/?news_category=politics#news">Politics</a>
+        <a href="/germany/en/events/?news_category=community#news">Local</a>
       </nav>
     </div>
   </header>

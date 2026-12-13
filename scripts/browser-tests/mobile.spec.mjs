@@ -34,10 +34,10 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
   ]);
   await expect(page.locator("main h1")).toBeVisible();
   const nav = page.locator(".header-navigation .header-nav");
-  await expect(nav.locator("a")).toHaveCount(7);
+  await expect(nav.locator("a")).toHaveCount(6);
   await expect(nav).toHaveCSS("flex-wrap", "nowrap");
   if (page.viewportSize().width <= 500) {
-    expect(await nav.evaluate(element => element.scrollWidth > element.clientWidth)).toBe(true);
+    expect(await nav.evaluate(element => element.scrollWidth <= element.clientWidth)).toBe(true);
   }
   await expect(page.locator(".home-crumb, .header-quick-nav")).toHaveCount(0);
   await expect(page.getByRole("link", { name: /公式ブランドムービー.*40秒/ })).toBeVisible();

@@ -27,7 +27,7 @@ function isEnglishNewsHub() {
   return document.documentElement.lang === 'en';
 }
 function resultCount(total, count) {
-  return isEnglishNewsHub() ? `Showing ${count} of ${total}` : `${total}件中${count}件を表示しています`;
+  return window.JConnectListViews.resultCount(total, count);
 }
 
 function matchesHubText(card, keyword) {
@@ -97,7 +97,7 @@ function initNewsSection() {
       && (state.category === "all" || (["admin", "transport", "economy", "politics", "community"].includes(state.category)
         ? card.dataset.newsTopic === state.category
         : matchesToken(card.dataset.newsCategory, state.category)))
-      && matchesNewsPeriod(card.dataset.newsDate, state.period);
+      && window.JConnectListViews.matchesPeriod(card.dataset.newsDate, state.period);
   }
 
   function updateNews() {
@@ -342,18 +342,6 @@ function matchesToken(value, selected) {
   return String(value || "").split(/\s+/).filter(Boolean).includes(selected);
 }
 
-function matchesNewsPeriod(value, selected) {
-  if (!selected || selected === "all") return true;
-  const date = parseComparableDate(value);
-  if (!date) return false;
-  const days = Number(selected);
-  if (!Number.isFinite(days)) return true;
-  const now = startOfDay(new Date());
-  const start = new Date(now);
-  start.setDate(now.getDate() - days);
-  return date >= start && date <= now;
-}
-
 function matchesEventPeriod(value, selected, today) {
   if (!selected || selected === "all") return true;
   if (!value) return false;
@@ -384,16 +372,6 @@ function parseDateValue(value) {
   const date = new Date(value);
   if (!Number.isFinite(date.getTime())) return "";
   return date.toISOString().slice(0, 10);
-}
-
-function parseComparableDate(value) {
-  const parsed = parseDateValue(value);
-  if (!parsed) return null;
-  return startOfDay(new Date(`${parsed}T00:00:00`));
-}
-
-function startOfDay(value) {
-  return new Date(value.getFullYear(), value.getMonth(), value.getDate());
 }
 
 function valueOf(element) {

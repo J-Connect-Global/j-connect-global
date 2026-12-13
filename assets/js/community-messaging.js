@@ -143,22 +143,27 @@
     function updateOptions() { options.replaceChildren(); ['元の投稿', ...replies.filter(r => !r.deleted).map(summary)].forEach(value => { const option = node('option'); option.value = value; options.append(option); }); updateContext(); }
     function choose(reply, visibility) { if (visibility) { privateRadio.checked = visibility === 'private'; publicRadio.checked = !privateRadio.checked; updateMode(); } target.value = reply ? summary(reply) : '元の投稿'; consent.checked = false; updateContext(); scrollTo(form, body.input); }
     function render() {
-      list.replaceChildren(); if (!replies.length) list.append(node('p', '公開返信はまだありません。'));
-      replies.forEach(reply => {
+      const visibleReplies = replies.filter(reply => !reply.deleted);
+      list.replaceChildren(); if (!visibleReplies.length) list.append(node('p', '公開返信はまだありません。'));
+      visibleReplies.forEach(reply => {
         const card = node('article', undefined, 'cm-reply'); card.id = 'reply-' + reply.id; card.dataset.replyId = reply.id;
         card.append(node('h3', '#' + reply.number + ' ' + reply.nickname + (reply.is_post_author ? '（投稿者・メール確認済み）' : '')));
         if (reply.reply_to) {
-          const parent = replies.find(item => item.id === reply.reply_to); const n = parent?.number || reply.reply_to_number;
-          const relation = node('a', '#' + (n || '?') + (parent && !parent.deleted ? ' ' + parent.nickname + 'さん' : '') + 'への返信'); relation.href = '#reply-' + reply.reply_to;
-          relation.addEventListener('click', event => { const el = [...list.children].find(item => item.id === 'reply-' + reply.reply_to); if (!el) return; event.preventDefault(); scrollTo(el); el.classList.add('cm-highlight'); setTimeout(() => el.classList.remove('cm-highlight'), 2200); }); card.append(relation);
+          const parent = visibleReplies.find(item => item.id === reply.reply_to);
+          const n = parent?.number || reply.reply_to_number;
+          const label = '#' + (n || '?') + (parent ? ' ' + parent.nickname + 'さん' : '') + 'への返信';
+          const relation = node(parent ? 'a' : 'p', label);
+          if (parent) {
+            relation.href = '#reply-' + parent.id;
+            relation.addEventListener('click', event => { const el = [...list.children].find(item => item.id === 'reply-' + parent.id); if (!el) return; event.preventDefault(); scrollTo(el); el.classList.add('cm-highlight'); setTimeout(() => el.classList.remove('cm-highlight'), 2200); });
+          }
+          card.append(relation);
         } else card.append(node('p', '元の投稿への返信', 'cm-muted'));
-        card.append(node('p', reply.deleted ? 'この返信は削除されました。' : reply.body, 'cm-body'));
+        card.append(node('p', reply.body, 'cm-body'));
         const dateLabel = formatTime(reply.published_at); if (dateLabel) { const time = node('time', dateLabel); time.dateTime = reply.published_at; card.append(time); }
-        if (!reply.deleted) {
-          const actions = node('div', undefined, 'cm-actions'); const respond = node('button', '返信する'); respond.type = 'button'; respond.disabled = Boolean(closed); respond.addEventListener('click', () => choose(reply));
-          const remove = node('button', '削除'); remove.type = 'button'; remove.addEventListener('click', () => deleteForm(card, reply, refresh));
-          const report = node('button', '通報'); report.type = 'button'; report.addEventListener('click', () => reportForm(card, reply)); actions.append(respond, remove, report); card.append(actions);
-        }
+        const actions = node('div', undefined, 'cm-actions'); const respond = node('button', '返信する'); respond.type = 'button'; respond.disabled = Boolean(closed); respond.addEventListener('click', () => choose(reply));
+        const remove = node('button', '削除'); remove.type = 'button'; remove.addEventListener('click', () => deleteForm(card, reply, refresh));
+        const report = node('button', '通報'); report.type = 'button'; report.addEventListener('click', () => reportForm(card, reply)); actions.append(respond, remove, report); card.append(actions);
         list.append(card);
       }); updateOptions();
     }

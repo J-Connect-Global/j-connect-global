@@ -2746,7 +2746,7 @@ function renderLivingHubCard(item, feature) {
     ? `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(feature.image, feature.alt, 'article-card-image')}></div>`
     : renderCardMedia(item, 'living');
   const [shortTitle, subtitle] = item.title.split('｜');
-  const attributes = `data-living-card${item.category === '観光' ? ' hidden' : ''} data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}"`;
+  const attributes = `data-living-card${item.category === '観光' ? ' hidden' : ''} data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}" data-updated="${escapeAttribute((item.source_updated_at || '').slice(0, 10))}"`;
   return renderLifeArticleCard(item, { attributes, media, title: shortTitle, summary: subtitle || item.summary, save: 'data-living-save', saveLabel: `保存: ${shortTitle}` });
 }
 

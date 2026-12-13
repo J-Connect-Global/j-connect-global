@@ -17,6 +17,24 @@
     normalize(mode, fallback = 'grid') {
       return modes.includes(mode) ? mode : fallback;
     },
+    matchesPeriod(value, selected) {
+      if (!selected || selected === 'all') return true;
+      const date = new Date(value);
+      if (!Number.isFinite(date.getTime())) return false;
+      const days = Number(selected);
+      if (!Number.isFinite(days)) return true;
+      const now = new Date();
+      const end = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const start = new Date(end);
+      start.setDate(end.getDate() - days);
+      const comparable = new Date(date.toISOString().slice(0, 10) + 'T00:00:00');
+      return comparable >= start && comparable <= end;
+    },
+    resultCount(total, count) {
+      return document.documentElement.lang === 'en'
+        ? `Showing ${count} of ${total}`
+        : `${total}件中${count}件を表示しています`;
+    },
     getPreference: readPreference,
     setPreference(mode) {
       if (!modes.includes(mode)) return;

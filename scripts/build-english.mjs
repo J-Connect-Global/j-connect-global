@@ -108,8 +108,8 @@ function localizeCommunityListLabels(block) {
       const location = text.split(' / ').filter(part => part && part !== '-').map(translateCommunityLabel).join(' / ');
       return location ? opening + '<span>' + location + '</span>' : opening;
     })
-    .replace(/(<span class="community-reply-count" data-reply-count="(\d+)">)返信 \d+件<\/span>/g,
-      (_match, tag, count) => `${tag}${count} ${count === '1' ? 'reply' : 'replies'}</span>`)
+    .replace(/(<span class="community-reply-count" data-reply-count="(\d+)">)公開返信 \d+件<\/span>/g,
+      (_match, tag, count) => `${tag}${count} public ${count === '1' ? 'reply' : 'replies'}</span>`)
     .replace(/(<span class="image-count">)写真 (\d+)(<\/span>)/g,
       (_, opening, count, closing) => opening + count + (count === '1' ? ' photo' : ' photos') + closing);
 }

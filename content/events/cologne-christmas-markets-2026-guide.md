@@ -3,8 +3,8 @@ slug: "cologne-christmas-markets-2026-guide"
 id: "E021"
 content_type: "event"
 category: "季節行事"
-title: "ケルンのクリスマスマーケット完全ガイド"
-summary: "ケルンのクリスマスマーケット2026を地図①〜⑧の番号順に実写真で紹介。大聖堂前・旧市街・港・天使の市場など8会場とHEAVENUEの営業時間、アクセス、モデルコース、予算、年末年始の開催情報を比較。"
+title: "ケルンのクリスマスマーケット2026"
+summary: "ケルンのクリスマスマーケット2026は大聖堂前が12月23日まで、ホイマルクトは2027年1月10日まで。9会場の営業時間、Google マップ、中央駅からの行き方、徒歩コースを紹介。"
 official_sources:
   - title: "大聖堂前：主催者公式案内"
     url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -32,6 +32,14 @@ official_sources:
     url: "https://magazin.koelntourismus.de/koelle/weihnachtsmaerkte-koeln-2026/"
   - title: "KVB：Park & Rideの利用条件"
     url: "https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html"
+  - title: "ケルン市：大聖堂北側の工事と歩行者迂回"
+    url: "https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung"
+  - title: "大聖堂前：2026年版の屋台・トイレ地図"
+    url: "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf"
+  - title: "大聖堂前：2026年の見どころとマグカップ写真"
+    url: "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf"
+  - title: "Bimmelbahn：クリスマスマーケット・エクスプレス"
+    url: "https://www.bimmelbahnen.de/"
 related_articles: ["christmas-post-germany-to-japan-2026", "christmas-markets-duesseldorf", "aachen-christmas-market-2026-guide", "gluehwein-christmas-market-guide", "cologne-cathedral-632-years", "nrw-christmas-opening-hours-2026", "nuremberg-christkindlesmarkt-2026-guide", "christmas-market-food-guide", "nrw-ice-rinks-winter-2026-27"]
 city: "ケルン"
 location: "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか"
@@ -42,7 +50,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-06"
+updated_at: "2026-12-13"
 last_verified: "2026-12-04"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -52,7 +60,7 @@ image_caption: "ケルン大聖堂前のクリスマスマーケット。"
 image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ---
 
-# ケルンのクリスマスマーケット完全ガイド
+# ケルンのクリスマスマーケット2026
 
 2026年のケルンでは11月13日〜12月23日を中心に、各所でクリスマスマーケットが開催されます。大聖堂前は11月16日開幕。初めてなら中央駅から大聖堂前、旧市街、天使の市場への徒歩ルートがおすすめです。クリスマス後も港は2027年1月3日、ホイマルクトは1月10日まで楽しめます（12月24・25日は休業）。
 
@@ -90,19 +98,25 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。
 
+:::cologne-market-map
 ![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は下表の地図リンクをご利用ください。")
+:::
 
-| 行き先 | 最寄り駅・地図 | 中央駅からの目安 |
-| --- | --- | --- |
-| ① ケルン大聖堂前 | [Dom/Hbf](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln) | 徒歩3分 |
-| ② アルター・マルクト | [Rathaus](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln) | 徒歩7〜10分 |
-| ③ ホイマルクト | [Heumarkt](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln) | 徒歩12〜15分 |
-| ④ チョコレート博物館前 | [Schokoladenmuseum](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) | 徒歩20〜25分 |
-| ⑤ 天使の市場 | [Neumarkt](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) | 徒歩15〜20分 |
-| ⑥ ニコラウス村 | [Rudolfplatz](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) | 徒歩25〜30分 |
-| ⑦ シュタットガルテン | [Hans-Böckler-Platz/Bf West](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) | 徒歩25〜30分 |
-| ⑧ メディアパーク | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) | 徒歩20〜25分 |
-| 地図外：HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) | 徒歩20〜25分 |
+[初めての3時間コース](#初めての3時間コース) ／ [子連れコース](#子連れコース) ／ [12月26日以降のコース](#12月26日以降のコース)
+
+:::cologne-market-video
+
+| 行き先 | 最寄り駅 | 会場への経路 | 中央駅からの目安 |
+| --- | --- | --- | --- |
+| ① ケルン大聖堂前 | [Dom/Hbf](https://www.google.com/maps/search/?api=1&query=Dom%2FHbf+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405028%2C6.9580078&origin=K%C3%B6ln+Hauptbahnhof&waypoints=Trankgasse%2FHohe+Stra%C3%9Fe%2C+K%C3%B6ln) | 徒歩5〜10分（工事迂回込みの目安） |
+| ② アルター・マルクト | [Rathaus](https://www.google.com/maps/search/?api=1&query=Rathaus+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.938497%2C6.9599964&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩7〜10分 |
+| ③ ホイマルクト | [Heumarkt](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.936708%2C6.9606322&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩12〜15分 |
+| ④ チョコレート博物館前 | [Schokoladenmuseum](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9318753%2C6.9639858&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
+| ⑤ 天使の市場 | [Neumarkt](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9360434%2C6.9476443&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩15〜20分 |
+| ⑥ ニコラウス村 | [Rudolfplatz](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9365571%2C6.9400767&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩25〜30分 |
+| ⑦ シュタットガルテン | [Hans-Böckler-Platz/Bf West](https://www.google.com/maps/search/?api=1&query=Hans-B%C3%B6ckler-Platz%2FBf+West+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.942956%2C6.93515&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩25〜30分 |
+| ⑧ メディアパーク | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=Christophstra%C3%9Fe%2FMediapark+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.947876%2C6.9439663&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
+| 地図外：HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405601%2C6.9383736&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
 
 ### ① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景 [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln)
 
@@ -111,6 +125,10 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 **初めて・写真・観光｜滞在目安：60〜90分**
 
 ゴシック建築の足元にツリーと屋台が並ぶ代表的な会場。2026年は展望テラス「Sternwarte」やミニチュア市場、子ども用メリーゴーランドなども主催者が案内しています。夕暮れは特に撮影向きですが、週末の混雑に注意。ソーセージやワッフル、工芸品を楽しめます。
+
+2026年の公式マグカップはケルンの色にちなんだ赤と白の2種類です。展望テラス「Sternwarte」の撮影スポットも、主催者の今季の見どころ案内で確認できます。
+
+[2026年のマグカップ写真・新しい見どころ（主催者PDF）](https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf) ／ [屋台番号・トイレの会場図（公式PDF）](https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf)
 
 [公式サイト・舞台プログラム](https://www.koelnerweihnachtsmarkt.com/de/) ／ [関連記事：ケルン大聖堂の歴史](/germany/ja/events/columns/cologne-cathedral-632-years/)
 
@@ -229,6 +247,24 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 1日ですべて巡る必要はありません。各広場で飲食や買い物をするなら、3〜4会場が無理のない目安です。StadtgartenとHEAVENUEは午後のプランに。
 
+### 初めての3時間コース
+
+15:00にケルン中央駅を出発。迂回して① 大聖堂前へ約5〜10分。屋台を見たら② アルター・マルクトへ約5分、さらに③ ホイマルクトへ約5分。16時台を旧市街で過ごし、18:00ごろ中央駅に戻る計画です。会場の滞在時間と信号待ちは別に見込んでください。
+
+[3時間コースの徒歩経路を開く](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.936708%2C6.9606322&origin=K%C3%B6ln+Hauptbahnhof&waypoints=Trankgasse%2FHohe+Stra%C3%9Fe%2C+K%C3%B6ln%7C50.9405028%2C6.9580078%7C50.938497%2C6.9599964) ／ [ホイマルクトから中央駅に戻る](https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=50.936708%2C6.9606322&destination=K%C3%B6ln+Hauptbahnhof)
+
+### 子連れコース
+
+⑥ ニコラウス村でおむつ交換や休憩を済ませ、RudolfplatzからHeumarktへは地下鉄で。③ ホイマルクトから④ 港へは徒歩約10〜15分です。雨や川風が強い日は港への移動を省き、旧市街で切り上げられます。
+
+[地下鉄の経路を開く](https://www.google.com/maps/dir/?api=1&origin=Rudolfplatz+K%C3%B6ln&destination=Heumarkt+K%C3%B6ln&travelmode=transit) ／ [ホイマルクトから港までの徒歩経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9318753%2C6.9639858&origin=50.936708%2C6.9606322)
+
+### 12月26日以降のコース
+
+12月26日〜1月3日は、③ ホイマルクトで昼食やスケートを楽しんでから、④ 港へ徒歩約10〜15分。1月4日〜10日は③ ホイマルクトを目的地に。12月31日は港が20時までです。
+
+[年末年始コースの徒歩経路を開く](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9318753%2C6.9639858&origin=50.936708%2C6.9606322)
+
 ## 食べ物・飲み物・お土産と予算
 
 | イラスト | ドイツ語名 | 日本語名 | ひとこと |
@@ -239,6 +275,10 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ![ライベクーヘン](/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp) | Reibekuchen | じゃがいもの揚げ焼き | カリッとした食感で、リンゴソースとも好相性。 |
 | ![フラムラックス・ブレートヒェン](/assets/images/events/cologne-food-flammlachs-broetchen-ai-20261205.webp) | Flammlachs-Brötchen | 炙りサーモンのパン | 直火で香ばしく焼いたサーモンを挟んだ一品。 |
 | ![ゲブランテ・マンデルン](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | 砂糖がけアーモンド | カリッとした砂糖の衣と香ばしさを楽しめます。 |
+
+![りんごのソースを添えたライベクーヘン](/assets/images/events/cologne-guide-reibekuchen-photo.webp "ライベクーヘンの実物例。2019年撮影の料理写真です。")
+
+肉を避けるなら、ライベクーヘンやワッフルは材料と調理油を屋台で確認を。大聖堂前では、公式会場図の屋台番号から食べたいものを探せます。
 
 [屋台グルメ10選](/germany/ja/events/columns/christmas-market-food-guide/)
 
@@ -294,7 +334,19 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ## 電車・車・駐車場でのアクセス
 
-**電車が一番便利です。** デュッセルドルフからならKöln Hbfへ向かうRE・S-Bahnなどを利用し、大聖堂側の出口から出るとすぐに会場です。ICE・ICの運賃・切符条件は地域列車とは異なるので注意してください。帰りの列車は[DB](https://www.bahn.de/)や[KVB](https://www.kvb.koeln/)で確認しましょう。
+デュッセルドルフからはREやS-Bahnでケルン中央駅（Köln Hbf）へ。中央駅から大聖堂前のロンカリ広場へは、北側の工事に伴う歩行者迂回があります。
+
+駅前からTrankgasseをHohe Straße方面へ進むか、Domtreppe側から大聖堂の東を回り、ローマ・ゲルマン博物館前を経由します。市の迂回標識を優先してください。
+
+[ケルン市の迂回案内（2026年12月13日確認）](https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung) ／ [歩行者迂回図（PDF）](https://www.stadt-koeln.de/mediaasset/content/pdf69/noerdliche-domumgebung-grafik-umleitungen.pdf) ／ [中央駅から大聖堂前への徒歩経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405028%2C6.9580078&origin=K%C3%B6ln+Hauptbahnhof&waypoints=Trankgasse%2FHohe+Stra%C3%9Fe%2C+K%C3%B6ln)
+
+![Trankgasseにある地下鉄Dom/Hbfの出入口](/assets/images/events/cologne-guide-trankgasse-photo.webp "Trankgasse側の地下鉄Dom/Hbf出入口。2026年9月撮影。迂回経路は上の市の地図を参照してください。")
+
+ICE・ICは地域列車と切符の条件が異なります。帰りの列車はDB、ケルン市内の交通はKVBの案内でご確認ください。 [DB](https://www.bahn.de/) ／ [KVB](https://www.kvb.koeln/)
+
+歩く距離を減らしたい日は、大聖堂・旧市街・港・天使の市場を結ぶクリスマスマーケット・エクスプレスも候補です。運行日・乗り場・料金は運行会社へ。 [運行会社の案内](https://www.bimmelbahnen.de/)
+
+宿泊するなら、鉄道で出入りしやすい中央駅周辺、会場間を歩きやすい旧市街、天使の市場から遅い時間に戻りやすいNeumarkt周辺が候補です。
 
 旧市街から西側の会場へはStadtbahn、港へはHeumarktから徒歩またはバス133番が便利です。KVBのP+Rは有効な公共交通機関の乗車券を持ち、そこから公共交通機関で移動する場合、最長24時間無料です。[P+R一覧・条件](https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html)
 
@@ -365,7 +417,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ### デュッセルドルフから日帰りできる？
 
-はい。Köln Hbfに着いたら大聖堂前から徒歩で始められます。帰りの列車と終電を確認しておきましょう。
+はい。Köln Hbfから工事区間を迂回して大聖堂前へ。旧市街の会場まで徒歩で回れます。帰りの列車と終電を確認しておきましょう。
 
 ## 次に行きたい街・関連記事
 

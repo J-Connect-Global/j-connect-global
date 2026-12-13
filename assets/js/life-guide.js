@@ -46,7 +46,7 @@
     return { node, title, url: link.getAttribute('href').replace('/germany/en/', '/germany/ja/'), category: fields.category, date, text };
   });
   const allTopics = new Set(cards.map(card => card.category));
-  const groups = [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
+  const ribbonGroups = () => [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
     const url = new URL(link.href);
     const value = url.searchParams.get('category') || (url.pathname.endsWith('/living/travel/') ? '観光' : '');
     return value ? [value.split(',')] : [];
@@ -73,7 +73,7 @@
   function readLocation() {
     const params = new URLSearchParams(location.search);
     const selected = (params.get('category') || '').split(',').filter(value => allTopics.has(value));
-    const legacy = selected.length === 1 && groups.find(group => group.length > 1 && group.includes(selected[0]));
+    const legacy = selected.length === 1 && ribbonGroups().find(group => group.length > 1 && group.includes(selected[0]));
     categories = legacy || selected;
     q.value = params.get('q') || '';
     const requestedPeriod = params.get('period');
@@ -92,7 +92,7 @@
     let matched = 0;
     let total = 0;
     for (const card of cards) {
-      const inCategory = categories.length ? categories.includes(card.category) : card.category !== '観光';
+      const inCategory = !categories.length || categories.includes(card.category);
       if (inCategory) total += 1;
       const visible = inCategory && words.every(word => card.text.includes(word))
         && listViews.matchesPeriod(card.date, period.value);

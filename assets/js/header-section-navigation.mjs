@@ -1,7 +1,9 @@
 export function initializeHeaderNavigation(edition) {
+  const editionRoot = '/germany/' + edition + '/';
+  const en = edition === 'en';
   const menu = document.querySelector('.site-header .category-dropdown');
   const ribbon = [...document.querySelectorAll('.site-header .header-nav a')];
-  const german = ribbon.find(link => link.pathname === '/germany/' + edition + '/learn-german/');
+  const german = ribbon.find(link => link.pathname === editionRoot + 'learn-german/');
   if (german) {
     ribbon.splice(ribbon.indexOf(german), 1);
     ribbon.push(german);
@@ -24,16 +26,15 @@ export function initializeHeaderNavigation(edition) {
     }
     menu.replaceChildren(...[tools, ...ribbon, about].filter(Boolean).map(decorate));
   }
-  const sections = [...document.querySelectorAll('.header-subnav a')];
-  const editionRoot = '/germany/' + edition + '/';
+  const subnav = document.querySelector('.header-subnav');
+  if (!subnav) return;
   if (location.pathname === editionRoot + 'my/') {
     const home = ribbon.find(link => link.pathname === editionRoot);
     home?.classList.add('active');
     home?.setAttribute('aria-current', 'location');
   }
-  for (const link of sections) {
+  for (const link of subnav.querySelectorAll('a')) {
     const target = new URL(link.href);
-    const en = edition === 'en';
     if (target.pathname === editionRoot && target.searchParams.get('home') === 'weekly') {
       target.pathname += 'my/';
       target.search = '';
@@ -56,7 +57,66 @@ export function initializeHeaderNavigation(edition) {
     }
     link.href = target.href;
   }
+  updateCatalogueLinks(subnav, editionRoot, en);
+  const sections = [...subnav.querySelectorAll('a')];
   if (sections.length) initializeSectionNavigation(sections);
+  window.dispatchEvent(new Event('jconnect:header-filter'));
+}
+
+function updateCatalogueLinks(nav, root, english) {
+  const links = [...nav.querySelectorAll('a')];
+  const find = (path, key, value) => links.find(link => link.pathname === root + path &&
+    new URL(link.href).searchParams.get(key)?.split(',').includes(value));
+  function addAll(path) {
+    const all = document.createElement('a');
+    all.href = root + path;
+    all.textContent = english ? 'All' : 'すべて';
+    nav.prepend(all);
+  }
+  const housing = find('living/', 'category', '住まい');
+  const money = find('living/', 'category', 'お金・税金');
+  const child = find('living/', 'category', '家族・子育て');
+  if (housing && money && child) {
+    const combined = new URL(housing.href);
+    combined.searchParams.set('category', [combined.searchParams.get('category'), new URL(money.href).searchParams.get('category')].join(','));
+    housing.href = combined.href;
+    housing.textContent = english ? 'Housing & money' : '住まい・家計';
+    if (money.hasAttribute('aria-current')) housing.setAttribute('aria-current', 'location');
+    money.remove();
+    const childTarget = new URL(child.href);
+    childTarget.searchParams.set('category', '家族・子育て');
+    child.href = childTarget.href;
+    child.textContent = english ? 'Parenting' : '子育て';
+    addAll('living/');
+  }
+  const buying = find('community/', 'post_type', '買います');
+  const giveaway = find('community/', 'post_type', '譲ります');
+  const wanted = find('community/', 'post_type', '探しています');
+  const meetups = find('community/', 'post_type', '友達募集');
+  if (buying && giveaway && wanted && meetups) {
+    giveaway.before(buying);
+    const combined = new URL(meetups.href);
+    combined.searchParams.set('post_type', ['探しています', '友達募集', 'イベント'].join(','));
+    meetups.href = combined.href;
+    meetups.textContent = english ? 'Meetups & requests' : '交流・募集';
+    if (wanted.hasAttribute('aria-current')) meetups.setAttribute('aria-current', 'location');
+    wanted.remove();
+    addAll('community/');
+  }
+
+  const german = root + 'learn-german/';
+  const audio = links.find(link => link.pathname === german + 'conversations/');
+  const cards = links.find(link => link.pathname === german + 'flashcards/');
+  const ai = links.find(link => link.pathname === root + 'tools/conversation/');
+  const articles = links.find(link => link.pathname === german && link.hash === '#phrase-library');
+  const roadmap = links.find(link => link.pathname === german && link.hash === '#learning-routes');
+  if (audio && cards && ai && articles && roadmap) {
+    const features = document.createElement('a');
+    features.href = german;
+    features.textContent = english ? 'Features' : '特集';
+    roadmap.textContent = english ? 'Roadmap' : 'ロードマップ';
+    nav.replaceChildren(features, articles, audio, ai, cards, roadmap);
+  }
 }
 
 function initializeSectionNavigation(links) {
@@ -74,8 +134,8 @@ function initializeSectionNavigation(links) {
     const nestedCommunityType = parameter === 'post_type' && ['レッスン', 'アルバイト'].includes(selected);
     const active = parameter
       ? onPage.find(link => values.get(link) && values.get(link) === selected)
-        || onPage.find(link => values.get(link)?.split(',').includes(selected))
-        || (nestedCommunityType && onPage.find(link => values.get(link) === '探しています'))
+        || onPage.find(link => selected && selected.split(',').every(type => values.get(link)?.split(',').includes(type)))
+        || (nestedCommunityType && onPage.find(link => values.get(link)?.split(',').includes('探しています')))
         || (!selected && onPage.find(link => !values.get(link)))
       : onPage.find(link => {
           const filter = new URL(link.href).searchParams;

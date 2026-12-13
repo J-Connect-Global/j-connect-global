@@ -117,7 +117,7 @@ test('Course cards and dependent community types use the shared list and existin
   await expect(page.locator('#subcategoryRail [data-subcategory="アルバイト"]')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#subcategoryRail [data-subcategory="レッスン"]')).toBeVisible();
   await expect(page.locator('#subcategoryRail [data-subcategory="部屋・住まい"]')).toContainText('賃貸');
-  await page.locator('.header-subnav').getByRole('link',{ name:'交流', exact:true }).click();
+  await page.locator('.header-subnav').getByRole('link',{ name:'交流・募集', exact:true }).click();
   await expect(page.locator('#subcategoryRail [data-subcategory="イベント"]')).toBeVisible();
   expect(new URL(page.url()).searchParams.has('community_type')).toBe(false);
   await page.goBack();

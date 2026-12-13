@@ -2,12 +2,18 @@ import { expect, test } from '@playwright/test';
 
 const editions = [
   { lang: 'ja', primary: ['ホーム', 'ニュース', '暮らし', '掲示板', '求人', 'ドイツ語'],
-    transport: '交通', deck: '単語カード', travel: '観光・イベント', family: '家族・医療' },
+    transport: '交通', deck: '単語カード', travel: '観光・イベント', family: '子育て', all: 'すべて', saleLabel: '売ります',
+    livingTabs: ['すべて', '手続き', '住まい・家計', '子育て', '観光・イベント', '文化・コラム'],
+    communityTabs: ['すべて', '売ります', '買います', '譲ります', '質問', '交流・募集'],
+    germanTabs: ['特集', '記事', '音声会話', 'AI会話', '単語カード', 'ロードマップ'] },
   { lang: 'en', primary: ['Home', 'News', 'Living', 'Community', 'Jobs', 'German'],
-    transport: 'Transport', deck: 'Flashcards', travel: 'Travel & events', family: 'Family & health' }
+    transport: 'Transport', deck: 'Flashcards', travel: 'Travel & events', family: 'Parenting', all: 'All', saleLabel: 'For sale',
+    livingTabs: ['All', 'Admin', 'Housing & money', 'Parenting', 'Travel & events', 'Culture & columns'],
+    communityTabs: ['All', 'For sale', 'Buying', 'Giveaways', 'Questions', 'Meetups & requests'],
+    germanTabs: ['Features', 'Articles', 'Audio', 'AI chat', 'Flashcards', 'Roadmap'] }
 ];
 
-for (const { lang, primary, transport, deck, travel, family } of editions) {
+for (const { lang, primary, transport, deck, travel, family, all, saleLabel, livingTabs, communityTabs, germanTabs } of editions) {
   const base = '/germany/' + lang + '/';
 
   test(`${lang} two-row navigation connects existing destinations`, async ({ page }) => {
@@ -56,12 +62,14 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await page.reload();
     await expect(sections.locator('[aria-current]')).toHaveText(transport);
     await ribbon.getByRole('link', { name: primary[2], exact: true }).click();
+    await expect(sections.locator('a')).toHaveText(livingTabs);
+    await expect(sections.locator('[aria-current]')).toHaveText(all);
     await sections.getByRole('link', { name: family, exact: true }).click();
     await expect(sections.locator('[aria-current]')).toHaveText(family);
     const familyResults = page.locator('[data-living-results] article:visible');
     await expect(familyResults.first()).toBeVisible();
     expect(await familyResults.evaluateAll(cards => cards.every(card =>
-      ['家族・子育て', '医療・健康'].includes(card.dataset.category)
+      card.dataset.category === '家族・子育て'
     ))).toBe(true);
     await sections.getByRole('link', { name: travel, exact: true }).click();
     await expect(page).toHaveURL(url => url.pathname === base + 'living/' && url.searchParams.get('category') === '観光');
@@ -77,8 +85,9 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await page.goForward();
     await expect(sections.locator('[aria-current]')).toHaveText(travel);
     await ribbon.getByRole('link', { name: primary[3], exact: true }).click();
-    const sale = sections.locator('a').first();
-    const saleLabel = await sale.textContent();
+    await expect(sections.locator('a')).toHaveText(communityTabs);
+    await expect(sections.locator('[aria-current]')).toHaveText(all);
+    const sale = sections.getByRole('link', { name: saleLabel, exact: true });
     await page.evaluate(() => { window.categoryNavigationMarker = true; });
     await sale.click();
     await expect(page.locator('#communityTitle')).toHaveText(saleLabel);
@@ -90,6 +99,9 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
     await page.reload();
     await expect(page.locator('#communityTitle')).toHaveText(saleLabel);
     await ribbon.getByRole('link', { name: primary[5], exact: true }).click();
+    await expect(sections.locator('a')).toHaveText(germanTabs);
+    await expect(sections.locator('[aria-current]')).toHaveText(germanTabs[0]);
+    await expect(page.locator('.learn-feature-grid a')).toHaveCount(3);
     await sections.getByRole('link', { name: deck, exact: true }).click();
     await expect(page).toHaveURL(new RegExp(base + 'learn-german/flashcards/$'));
     await expect(sections.locator('[aria-current]')).toHaveText(deck);
@@ -173,7 +185,7 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
 
 test('living uses the news toolbar and preserves ribbon and archive navigation', async ({ page }) => {
   await page.goto('/germany/ja/living/?category=' + encodeURIComponent('仕事・お金'));
-  await expect(page.locator('[data-category-heading]')).toHaveText('家計');
+  await expect(page.locator('[data-category-heading]')).toHaveText('住まい・家計');
   const toolbar = page.locator('[data-living-hub] form');
   await expect(toolbar.locator('select')).toHaveCount(1);
   await expect(toolbar.locator('[name="period"]')).toHaveValue('all');

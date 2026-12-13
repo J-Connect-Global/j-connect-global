@@ -559,10 +559,9 @@ Showing 7 public posts.
     const taxonomy = window.JCONNECT_COMMUNITY_SHARED;
     const SUBCATEGORY_OPTIONS = taxonomy.communityTypeOptions;
     const POST_TYPES = ["すべて", ...Object.keys(SUBCATEGORY_OPTIONS)];
-    const exchangeTypes = "友達募集,イベント";
     function postTypeFromUrl() {
       const type = new URLSearchParams(location.search).get("post_type");
-      return POST_TYPES.includes(type) || type === exchangeTypes ? type : "すべて";
+      return POST_TYPES.includes(type) || Object.hasOwn(taxonomy.communityGroupTypes, type) ? type : "すべて";
     }
     function kindFromUrl() {
       return new URLSearchParams(location.search).get("community_type") || "すべて";

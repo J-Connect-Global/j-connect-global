@@ -128,7 +128,9 @@ test('Flashcard study localizes categories and marks the German and Japanese exa
     await expect(page.locator('#flashcardPartOfSpeech')).toHaveText(word);
     await expect(page.locator('#flashcardGrammar')).toHaveAttribute('lang', 'ja');
     await expect(page.locator('#flashcardUsageNote')).toHaveAttribute('lang', 'ja');
-    await page.locator('#flashcardsNext').click();
+    const nextCard = page.locator('#flashcardsNext');
+    await nextCard.evaluate(button => button.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    await nextCard.click();
     await page.locator('#flashcardFlipControl').press('Enter');
     await expect(exampleDe).toHaveAttribute('lang', locale);
     await expect(exampleJa).toHaveAttribute('lang', locale);

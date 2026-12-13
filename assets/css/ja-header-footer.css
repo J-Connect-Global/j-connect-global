@@ -119,7 +119,7 @@ body .site-header .header-subnav a[aria-current]::before {
 body .site-header :is(.header-nav, .header-subnav) a:focus-visible {
   outline: 2px solid currentColor; outline-offset: -4px;
 }
-body :is(.jc-skip-target, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
+body :is(.jc-skip-target, .flashcards-study, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
   scroll-margin-top: 156px;
 }
 body .site-header .header-search,

@@ -42,6 +42,9 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'neuss-christmas-markets-2026-guide'
 ]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
+  [COLOGNE_MARKET_GUIDE, new Map([
+    ['⑨ 追加会場：HEAVENUE', '地図外の追加スポット-heavenue']
+  ])],
   ['christmas-markets-duesseldorf', new Map([
     ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
     ['2026年の開催日程・営業時間早見表', '2026年の日程-営業時間-アクセス']

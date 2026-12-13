@@ -194,7 +194,8 @@ for (const edition of ['ja', 'en']) {
     }
     const timetableLabels = await article.locator('table').first().locator('tbody tr td:first-child').allTextContents();
     expect(timetableLabels.slice(0, 8).map(label => label.trim()[0])).toEqual(['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧']);
-    expect(timetableLabels[8]).toContain('HEAVENUE');
+    expect(timetableLabels[8]).toContain('⑨ HEAVENUE');
+    await expect(article.locator('[id="地図外の追加スポット-heavenue"]')).toHaveCount(1);
     const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
     await expect(directions).toHaveCount(1);
     await expect(directions.locator('a[href*="google.com/maps/dir/"]')).toHaveCount(9);

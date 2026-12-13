@@ -47,22 +47,23 @@ for (const { lang, primary, transport, deck, travel, family } of editions) {
   });
 
   test(`${lang} two-row navigation fits desktop and narrow phones in both themes`, async ({ page }) => {
-    const routes = ['living/', 'community/', 'learn-german/', 'events/'];
+    const routes = ['living/', 'living/germany-bread-guide/', 'community/', 'learn-german/', 'events/'];
     for (const width of [1440, 320, 360, 390]) {
       await page.setViewportSize({ width, height: 800 });
-      for (const route of width === 320 ? routes : routes.slice(0, 1)) {
+      for (const route of width === 320 ? routes : routes.slice(0, 2)) {
         await page.goto(base + route, { waitUntil: 'domcontentloaded' });
         for (const theme of ['light', 'dark']) {
           await page.evaluate(value => window.JCONNECT_THEME.applyTheme(value, true), theme);
           await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
           for (const row of await page.locator('.header-nav, .header-subnav').all()) {
             await expect(row).toBeVisible();
+            const label = await row.getAttribute('aria-label');
             expect(await row.evaluate(nav => {
               const links = [...nav.children].map(link => link.getBoundingClientRect());
               const bounds = nav.getBoundingClientRect();
               return links.every(link => link.top === links[0].top && link.left >= bounds.left - 1 &&
                 link.right <= bounds.right + 1) && nav.scrollWidth <= nav.clientWidth + 1;
-            })).toBe(true);
+            }), `${lang} ${width}px ${theme} ${route} ${label}`).toBe(true);
           }
         }
       }

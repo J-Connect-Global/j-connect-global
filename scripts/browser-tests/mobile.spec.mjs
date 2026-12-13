@@ -433,6 +433,7 @@ test('ordinary guides hide page-wide German speed controls on mobile in both lan
 });
 
 test('illustrated guide keeps TOC outside the body on mobile in both languages', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
   for (const locale of ['ja', 'en']) {
     
     await openRoute(page, `/germany/${locale}/living/germany-bread-guide/`);

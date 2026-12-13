@@ -7,7 +7,6 @@
   --header-line:var(--color-border, #dbe6f2);
   --header-brand:var(--color-primary, #004f98);
   --header-soft:var(--color-primary-soft, #eaf4ff);
-  --header-shadow:0 10px 28px rgba(15, 35, 58, .06);
   --container:1220px;
   box-sizing:border-box;
   font-family:system-ui,-apple-system,'Segoe UI','Noto Sans JP',sans-serif;
@@ -221,6 +220,9 @@ body .site-header .theme-toggle-moon,
     font-size: clamp(13px, 3.75vw, 15px);
   }
   body .site-header .header-subnav a { min-height: 38px; padding-inline: 2px; font-size: clamp(10px, 3vw, 13px); }
+  body .site-header .header-subnav:lang(en) a {
+    padding-inline: 1px; font: 650 clamp(10px, 2.7vw, 12px)/1.2 Arial, sans-serif;
+  }
   body :is(.jc-skip-target, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
     scroll-margin-top: 143px;
   }

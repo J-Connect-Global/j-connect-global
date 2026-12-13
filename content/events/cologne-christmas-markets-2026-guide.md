@@ -79,7 +79,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ⑥ ニコラウス村（Rudolfplatz） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 |
 | ⑦ シュタットガルテン（Stadtgarten） | 11/13〜12/23 | 月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場 |
 | ⑧ メディアパーク（サンタ市場） | 11/19〜12/23 | 月〜土12:00–22:00、日12:00–21:00（主催者発表）。観光局の日別案内とは異なる場合があるため、主催者の最新情報を優先。 |
-| 地図外：HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業 |
+| ⑨ HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業 |
 :::
 
 天使の市場とニコラウス村では通常、グリューワインの屋台が1時間長く営業します。11月22日のTotensonntagは会場によって休業・短縮営業が異なります。
@@ -96,7 +96,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ## 会場マップと徒歩アクセス
 
-主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。
+主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。イラストの①〜⑧は本文と同じ番号です。Google マップでは⑨ HEAVENUEも含めた9会場を一度に確認できます。
 
 :::cologne-market-map
 ![ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係](/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は下表の地図リンクをご利用ください。")
@@ -116,7 +116,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ⑥ ニコラウス村 | [Rudolfplatz](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9365571%2C6.9400767&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩25〜30分 |
 | ⑦ シュタットガルテン | [Hans-Böckler-Platz/Bf West](https://www.google.com/maps/search/?api=1&query=Hans-B%C3%B6ckler-Platz%2FBf+West+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.942956%2C6.93515&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩25〜30分 |
 | ⑧ メディアパーク | [Christophstraße/Mediapark](https://www.google.com/maps/search/?api=1&query=Christophstra%C3%9Fe%2FMediapark+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.947876%2C6.9439663&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
-| 地図外：HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405601%2C6.9383736&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
+| ⑨ HEAVENUE | [Friesenplatz](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln+Haltestelle) | [中央駅からの経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405601%2C6.9383736&origin=K%C3%B6ln+Hauptbahnhof) | 徒歩20〜25分 |
 
 ### ① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景 [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln)
 
@@ -206,13 +206,13 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 [主催者の営業時間](https://santas-weihnachtsmarkt.de/oeffnungszeiten/) ／ [MediaPark公式案内](https://www.mediapark.de/en/veranstaltungen/santas-weihnachtsmarkt/)
 
-## 地図外の追加スポット：HEAVENUE [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln)
+## ⑨ 追加会場：HEAVENUE [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln)
 
 ![HEAVENUEのピンクの照明と緑色に光る噴水](/assets/images/events/cologne-heavenue-real-20261205.webp "HEAVENUEのパステル色の屋台とカラフルな照明。")
 
 **友人・デート・ショー｜滞在目安：45〜90分**
 
-フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。上の地図①〜⑧には描かれていない追加スポットなので、アクセス表のFriesenplatzの地図リンクを利用してください。
+フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。Google マップでは⑨を選ぶと場所を確認できます。フリーゼン広場への徒歩経路は上のアクセス表をご利用ください。
 
 [主催者公式サイト](https://www.heavenue.de/)
 
@@ -230,7 +230,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ⑥ ニコラウス村 | 城門・子ども向け | ○ | ◎ | ○ |
 | ⑦ シュタットガルテン | 地元のデザイン | ○ | ○ | ○ |
 | ⑧ メディアパーク | 2026年の新体験 | ○ | ○ | ○ |
-| 地図外：HEAVENUE | ピンクの照明・ショー | ○ | △ | ◎ |
+| ⑨ HEAVENUE | ピンクの照明・ショー | ○ | △ | ◎ |
 
 ## 迷わないモデルコース6選
 

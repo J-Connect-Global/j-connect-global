@@ -58,7 +58,7 @@
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-berlin-aachen-rich">
-  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css">
+  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261213-mymaps">
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">
   <link rel="stylesheet" href="/assets/css/film-modal.css">
@@ -181,7 +181,7 @@
               <a href="#2026年の開催日程-営業時間早見表" data-reader-heading>2026年の開催日程・営業時間早見表</a>
               <a href="#どの会場に行くべき-目的別おすすめ" data-reader-heading>どの会場に行くべき？目的別おすすめ</a>
               <a href="#会場マップと徒歩アクセス" data-reader-heading>会場マップと徒歩アクセス</a>
-              <a href="#地図外の追加スポット-heavenue" data-reader-heading>地図外の追加スポット：HEAVENUE</a>
+              <a href="#9-追加会場-heavenue" data-reader-heading>⑨ 追加会場：HEAVENUE</a>
               <a href="#会場比較-雰囲気-写真映え-子連れ" data-reader-heading>会場比較：雰囲気・写真映え・子連れ</a>
               <a href="#迷わないモデルコース6選" data-reader-heading>迷わないモデルコース6選</a>
               <a href="#食べ物-飲み物-お土産と予算" data-reader-heading>食べ物・飲み物・お土産と予算</a>
@@ -212,7 +212,7 @@
                     <tr role="row"><td role="cell" data-label="会場">⑥ ニコラウス村（Rudolfplatz）</td><td role="cell" data-label="開催期間">11/16〜12/23</td><td role="cell" data-label="通常営業時間・例外">日〜木11:00–21:00、金・土11:00–22:00。11/22休業</td></tr>
                     <tr role="row"><td role="cell" data-label="会場">⑦ シュタットガルテン（Stadtgarten）</td><td role="cell" data-label="開催期間">11/13〜12/23</td><td role="cell" data-label="通常営業時間・例外">月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場</td></tr>
                     <tr role="row"><td role="cell" data-label="会場">⑧ メディアパーク（サンタ市場）</td><td role="cell" data-label="開催期間">11/19〜12/23</td><td role="cell" data-label="通常営業時間・例外">月〜土12:00–22:00、日12:00–21:00（主催者発表）。観光局の日別案内とは異なる場合があるため、主催者の最新情報を優先。</td></tr>
-                    <tr role="row"><td role="cell" data-label="会場">地図外：HEAVENUE（Friesenplatz）</td><td role="cell" data-label="開催期間">11/16〜12/23</td><td role="cell" data-label="通常営業時間・例外">月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業</td></tr>
+                    <tr role="row"><td role="cell" data-label="会場">⑨ HEAVENUE（Friesenplatz）</td><td role="cell" data-label="開催期間">11/16〜12/23</td><td role="cell" data-label="通常営業時間・例外">月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -230,32 +230,31 @@
             </ul>
           </div>
           <h2 id="会場マップと徒歩アクセス">会場マップと徒歩アクセス</h2>
-          <p>主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。本文の①〜⑧は、この地図の番号と共通です。</p>
+          <p>主な会場はライン川の西岸に集中しています。中央駅から南へ旧市街、さらに南へ港、西へノイマルクトとルドルフ広場が広がります。徒歩時間は移動だけの編集部目安です。イラストの①〜⑧は本文と同じ番号です。Google マップでは⑨ HEAVENUEも含めた9会場を一度に確認できます。</p>
           <div class="cologne-market-map" data-cologne-map>
-            <div class="cologne-map-switches" data-map-switches role="group" aria-label="ケルンの会場マップの表示切り替え" hidden>
-              <button type="button" aria-controls="cologne-map-illustration" aria-pressed="true" data-map-mode="illustration">イラストマップ</button>
-              <button type="button" aria-controls="cologne-map-google" aria-pressed="false" data-map-mode="google">Google マップ</button>
+            <div class="cologne-map-switches" data-map-switches role="tablist" aria-label="ケルンの会場マップの表示切り替え" hidden>
+              <button type="button" role="tab" id="cologne-map-illustration-tab" aria-controls="cologne-map-illustration" aria-selected="true">イラストマップ</button>
+              <button type="button" role="tab" id="cologne-map-google-tab" aria-controls="cologne-map-google" aria-selected="false" tabindex="-1">Google マップ</button>
             </div>
-            <div id="cologne-map-illustration" data-map-illustration><figure class="article-inline-figure">
+            <div id="cologne-map-illustration" role="tabpanel" aria-labelledby="cologne-map-illustration-tab"><figure class="article-inline-figure">
             <a class="article-inline-image-zoom" href="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く"><picture>
               <img src="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp" alt="ケルン中央駅と大聖堂前、旧市街、港、西側の会場の位置関係" width="1440" height="960" srcset="/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
             </picture></a>
             <figcaption>AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は下表の地図リンクをご利用ください。</figcaption>
           </figure></div>
-            <div id="cologne-map-google" class="cologne-map-google" data-map-google hidden>
-              <label for="cologne-map-venue">Google マップに表示する会場</label>
-              <select id="cologne-map-venue"><option value="50.9405028,6.9580078">① ケルン大聖堂前</option>
-          <option value="50.938497,6.9599964">② アルター・マルクト</option>
-          <option value="50.936708,6.9606322">③ ホイマルクト</option>
-          <option value="50.9318753,6.9639858">④ チョコレート博物館前</option>
-          <option value="50.9360434,6.9476443">⑤ 天使の市場</option>
-          <option value="50.9365571,6.9400767">⑥ ニコラウス村</option>
-          <option value="50.942956,6.93515">⑦ シュタットガルテン</option>
-          <option value="50.947876,6.9439663">⑧ メディアパーク（サンタ市場）</option>
-          <option value="50.9405601,6.9383736">HEAVENUE</option></select>
-              <div data-map-media aria-label="Google マップで会場を表示"></div>
-              <p>地図は会場のおおよその位置です。入口や迂回は公式会場図をご確認ください。 <small><a href="https://www.openstreetmap.org/copyright">地図の位置データ</a> © OpenStreetMap contributors</small></p>
-              <a data-map-external href="https://www.google.com/maps/search/?api=1&amp;query=50.9405028%2C6.9580078">Google マップと会場ピンを開く</a>
+            <div id="cologne-map-google" class="cologne-map-google" role="tabpanel" aria-labelledby="cologne-map-google-tab" hidden>
+              <div data-map-media data-src="https://www.google.com/maps/d/embed?mid=1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w" aria-label="ケルンのクリスマスマーケット9会場のGoogle マップ"></div>
+              <ol class="cologne-map-legend" aria-label="地図の会場番号"><li>ケルン大聖堂前</li>
+          <li>アルター・マルクト</li>
+          <li>ホイマルクト</li>
+          <li>チョコレート博物館前</li>
+          <li>天使の市場</li>
+          <li>ニコラウス村</li>
+          <li>シュタットガルテン</li>
+          <li>メディアパーク（サンタ市場）</li>
+          <li>HEAVENUE</li></ol>
+              <p><a data-map-external href="https://www.google.com/maps/d/viewer?mid=1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w">Google マップで全会場を開く</a></p>
+              <small><a href="https://www.openstreetmap.org/copyright">地図の位置データ</a> © OpenStreetMap contributors</small>
             </div>
           </div>
           <p><a href="#初めての3時間コース">初めての3時間コース</a> ／ <a href="#子連れコース">子連れコース</a> ／ <a href="#12月26日以降のコース">12月26日以降のコース</a></p>
@@ -280,7 +279,7 @@
                   <tr role="row"><td role="cell" data-label="行き先">⑥ ニコラウス村</td><td role="cell" data-label="最寄り駅"><a href="https://www.google.com/maps/search/?api=1&amp;query=Rudolfplatz+K%C3%B6ln+Haltestelle">Rudolfplatz</a></td><td role="cell" data-label="会場への経路"><a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=50.9365571%2C6.9400767&amp;origin=K%C3%B6ln+Hauptbahnhof">中央駅からの経路</a></td><td role="cell" data-label="中央駅からの目安">徒歩25〜30分</td></tr>
                   <tr role="row"><td role="cell" data-label="行き先">⑦ シュタットガルテン</td><td role="cell" data-label="最寄り駅"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hans-B%C3%B6ckler-Platz%2FBf+West+K%C3%B6ln+Haltestelle">Hans-Böckler-Platz/Bf West</a></td><td role="cell" data-label="会場への経路"><a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=50.942956%2C6.93515&amp;origin=K%C3%B6ln+Hauptbahnhof">中央駅からの経路</a></td><td role="cell" data-label="中央駅からの目安">徒歩25〜30分</td></tr>
                   <tr role="row"><td role="cell" data-label="行き先">⑧ メディアパーク</td><td role="cell" data-label="最寄り駅"><a href="https://www.google.com/maps/search/?api=1&amp;query=Christophstra%C3%9Fe%2FMediapark+K%C3%B6ln+Haltestelle">Christophstraße/Mediapark</a></td><td role="cell" data-label="会場への経路"><a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=50.947876%2C6.9439663&amp;origin=K%C3%B6ln+Hauptbahnhof">中央駅からの経路</a></td><td role="cell" data-label="中央駅からの目安">徒歩20〜25分</td></tr>
-                  <tr role="row"><td role="cell" data-label="行き先">地図外：HEAVENUE</td><td role="cell" data-label="最寄り駅"><a href="https://www.google.com/maps/search/?api=1&amp;query=Friesenplatz+K%C3%B6ln+Haltestelle">Friesenplatz</a></td><td role="cell" data-label="会場への経路"><a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=50.9405601%2C6.9383736&amp;origin=K%C3%B6ln+Hauptbahnhof">中央駅からの経路</a></td><td role="cell" data-label="中央駅からの目安">徒歩20〜25分</td></tr>
+                  <tr role="row"><td role="cell" data-label="行き先">⑨ HEAVENUE</td><td role="cell" data-label="最寄り駅"><a href="https://www.google.com/maps/search/?api=1&amp;query=Friesenplatz+K%C3%B6ln+Haltestelle">Friesenplatz</a></td><td role="cell" data-label="会場への経路"><a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=50.9405601%2C6.9383736&amp;origin=K%C3%B6ln+Hauptbahnhof">中央駅からの経路</a></td><td role="cell" data-label="中央駅からの目安">徒歩20〜25分</td></tr>
                 </tbody>
               </table>
             </div>
@@ -385,7 +384,7 @@
           <p><strong>体験・グループ・家族｜滞在目安：60〜90分</strong></p>
           <p>ケルンタワーの前にギフトボックス風の屋台と屋根付きの休憩場所が登場。アイスシュトックやグループ向け体験もあります。空中のサンタそり体験「Santa in the Sky」は観光局によるとチケット販売ではなく抽選方式です。</p>
           <p><a href="https://santas-weihnachtsmarkt.de/oeffnungszeiten/">主催者の営業時間</a> ／ <a href="https://www.mediapark.de/en/veranstaltungen/santas-weihnachtsmarkt/">MediaPark公式案内</a></p>
-          <h2 class="article-heading-with-map" id="地図外の追加スポット-heavenue"><span class="article-heading-label" id="地図外の追加スポット-heavenue-label">地図外の追加スポット：HEAVENUE</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=Friesenplatz+K%C3%B6ln" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="地図外の追加スポット-heavenue-label" title="Google マップで開く"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h2>
+          <h2 class="article-heading-with-map" id="9-追加会場-heavenue"><span class="article-heading-label" id="9-追加会場-heavenue-label"><span class="article-anchor-alias" id="地図外の追加スポット-heavenue" aria-hidden="true"></span>⑨ 追加会場：HEAVENUE</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=Friesenplatz+K%C3%B6ln" target="_blank" rel="noopener noreferrer" aria-label="Google マップで開く" aria-describedby="9-追加会場-heavenue-label" title="Google マップで開く"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h2>
           <figure class="article-inline-figure">
             <a class="article-inline-image-zoom" href="/assets/images/events/cologne-heavenue-real-20261205.webp" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く"><picture>
               <source media="(max-width: 600px)" srcset="/assets/images/events/cologne-heavenue-real-20261205-480w.webp">
@@ -395,7 +394,7 @@
             <figcaption>HEAVENUEのパステル色の屋台とカラフルな照明。<span class="article-photo-credit">出典：<a href="https://www.nrw-tourismus.de/events/weihnachtsmarkt-heavenue-cologne">KölnTourismus / Tourismus NRW</a> ／ 作者：KölnTourismus, Foto: Christoph Seelbach ／ 利用条件：<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ／ 加工：縮小・WebP変換。同じCC BY-SA 4.0で掲載</span></figcaption>
           </figure>
           <p><strong>友人・デート・ショー｜滞在目安：45〜90分</strong></p>
-          <p>フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。上の地図①〜⑧には描かれていない追加スポットなので、アクセス表のFriesenplatzの地図リンクを利用してください。</p>
+          <p>フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。Google マップでは⑨を選ぶと場所を確認できます。フリーゼン広場への徒歩経路は上のアクセス表をご利用ください。</p>
           <p><a href="https://www.heavenue.de/">主催者公式サイト</a></p>
           <h2 id="会場比較-雰囲気-写真映え-子連れ">会場比較：雰囲気・写真映え・子連れ</h2>
           <p>編集部による目的別の評価です。混雑や子どもの年齢で向き不向きが変わります。</p>
@@ -413,7 +412,7 @@
                   <tr role="row"><td role="cell" data-label="会場">⑥ ニコラウス村</td><td role="cell" data-label="特徴">城門・子ども向け</td><td role="cell" data-label="初めて">○</td><td role="cell" data-label="子連れ">◎</td><td role="cell" data-label="デート・写真">○</td></tr>
                   <tr role="row"><td role="cell" data-label="会場">⑦ シュタットガルテン</td><td role="cell" data-label="特徴">地元のデザイン</td><td role="cell" data-label="初めて">○</td><td role="cell" data-label="子連れ">○</td><td role="cell" data-label="デート・写真">○</td></tr>
                   <tr role="row"><td role="cell" data-label="会場">⑧ メディアパーク</td><td role="cell" data-label="特徴">2026年の新体験</td><td role="cell" data-label="初めて">○</td><td role="cell" data-label="子連れ">○</td><td role="cell" data-label="デート・写真">○</td></tr>
-                  <tr role="row"><td role="cell" data-label="会場">地図外：HEAVENUE</td><td role="cell" data-label="特徴">ピンクの照明・ショー</td><td role="cell" data-label="初めて">○</td><td role="cell" data-label="子連れ">△</td><td role="cell" data-label="デート・写真">◎</td></tr>
+                  <tr role="row"><td role="cell" data-label="会場">⑨ HEAVENUE</td><td role="cell" data-label="特徴">ピンクの照明・ショー</td><td role="cell" data-label="初めて">○</td><td role="cell" data-label="子連れ">△</td><td role="cell" data-label="デート・写真">◎</td></tr>
                 </tbody>
               </table>
             </div>
@@ -655,7 +654,7 @@
           <section class="article-sidebar-card article-sidebar-toc">
             <h2>目次</h2>
             <nav class="article-sidebar-toc-list" aria-label="記事内目次">
-              <ul class="reader-toc-chapters"><li><a href="#2026年の開催日程-営業時間早見表" data-reader-heading>2026年の開催日程・営業時間早見表</a></li><li><a href="#どの会場に行くべき-目的別おすすめ" data-reader-heading>どの会場に行くべき？目的別おすすめ</a></li><li><a href="#会場マップと徒歩アクセス" data-reader-heading>会場マップと徒歩アクセス</a><ul><li><a href="#1-ケルン大聖堂前-ケルンならではの王道の夜景" data-reader-heading>① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景</a></li><li><a href="#2-アルター-マルクト-小人の物語と手仕事" data-reader-heading>② アルター・マルクト（Alter Markt）：小人の物語と手仕事</a></li><li><a href="#3-ホイマルクト-屋外スケートと冬のにぎわい" data-reader-heading>③ ホイマルクト（Heumarkt）：屋外スケートと冬のにぎわい</a></li><li><a href="#4-チョコレート博物館前-ライン川と大観覧車" data-reader-heading>④ チョコレート博物館前（Schokoladenmuseum）：ライン川と大観覧車</a></li><li><a href="#5-天使の市場-白い星の灯りに包まれる" data-reader-heading>⑤ 天使の市場（Markt der Engel）：白い星の灯りに包まれる</a></li><li><a href="#6-ニコラウス村-ルドルフ広場の小さな村" data-reader-heading>⑥ ニコラウス村（Nikolausdorf）：ルドルフ広場（Rudolfplatz）の小さな村</a></li><li><a href="#7-シュタットガルテン-地元のデザインと手工芸" data-reader-heading>⑦ シュタットガルテン（Stadtgarten）：地元のデザインと手工芸</a></li><li><a href="#8-メディアパーク-2026年に新登場したサンタ市場" data-reader-heading>⑧ メディアパーク（MediaPark）：2026年に新登場したサンタ市場</a></li></ul></li><li><a href="#地図外の追加スポット-heavenue" data-reader-heading>地図外の追加スポット：HEAVENUE</a></li><li><a href="#会場比較-雰囲気-写真映え-子連れ" data-reader-heading>会場比較：雰囲気・写真映え・子連れ</a></li><li><a href="#迷わないモデルコース6選" data-reader-heading>迷わないモデルコース6選</a><ul><li><a href="#初めての3時間コース" data-reader-heading>初めての3時間コース</a></li><li><a href="#子連れコース" data-reader-heading>子連れコース</a></li><li><a href="#12月26日以降のコース" data-reader-heading>12月26日以降のコース</a></li></ul></li><li><a href="#食べ物-飲み物-お土産と予算" data-reader-heading>食べ物・飲み物・お土産と予算</a></li><li><a href="#スケートリンク-観覧車-体験" data-reader-heading>スケートリンク・観覧車・体験</a><ul><li><a href="#スケート-3-ホイマルクト" data-reader-heading>スケート：③ ホイマルクト（Heumarkt）</a></li><li><a href="#観覧車-4-チョコレート博物館前" data-reader-heading>観覧車：④ チョコレート博物館前（Schokoladenmuseum）</a></li><li><a href="#チョコレート博物館で製造見学-試食" data-reader-heading>チョコレート博物館（Schokoladenmuseum）で製造見学・試食</a></li></ul></li><li><a href="#電車-車-駐車場でのアクセス" data-reader-heading>電車・車・駐車場でのアクセス</a></li><li><a href="#混雑対策-防寒-子連れの実用情報" data-reader-heading>混雑対策・防寒・子連れの実用情報</a></li><li><a href="#12月24日以降-年末年始に開いている会場" data-reader-heading>12月24日以降・年末年始に開いている会場</a></li><li><a href="#よくある質問-faq" data-reader-heading>よくある質問（FAQ）</a><ul><li><a href="#ケルンのクリスマスマーケットは何時から何時まで" data-reader-heading>ケルンのクリスマスマーケットは何時から何時まで？</a></li><li><a href="#一番おすすめの会場は" data-reader-heading>一番おすすめの会場は？</a></li><li><a href="#入場料は必要" data-reader-heading>入場料は必要？</a></li><li><a href="#1日で何会場回れる" data-reader-heading>1日で何会場回れる？</a></li><li><a href="#12月24-25日に営業している" data-reader-heading>12月24・25日に営業している？</a></li><li><a href="#年始に訪れるなら何日まで" data-reader-heading>年始に訪れるなら何日まで？</a></li><li><a href="#現金は必要" data-reader-heading>現金は必要？</a></li><li><a href="#子どもや赤ちゃん連れでも楽しめる" data-reader-heading>子どもや赤ちゃん連れでも楽しめる？</a></li><li><a href="#雨の日でも開催する" data-reader-heading>雨の日でも開催する？</a></li><li><a href="#デュッセルドルフから日帰りできる" data-reader-heading>デュッセルドルフから日帰りできる？</a></li></ul></li><li><a href="#次に行きたい街-関連記事" data-reader-heading>次に行きたい街・関連記事</a></li></ul>
+              <ul class="reader-toc-chapters"><li><a href="#2026年の開催日程-営業時間早見表" data-reader-heading>2026年の開催日程・営業時間早見表</a></li><li><a href="#どの会場に行くべき-目的別おすすめ" data-reader-heading>どの会場に行くべき？目的別おすすめ</a></li><li><a href="#会場マップと徒歩アクセス" data-reader-heading>会場マップと徒歩アクセス</a><ul><li><a href="#1-ケルン大聖堂前-ケルンならではの王道の夜景" data-reader-heading>① ケルン大聖堂前（Kölner Dom）：ケルンならではの王道の夜景</a></li><li><a href="#2-アルター-マルクト-小人の物語と手仕事" data-reader-heading>② アルター・マルクト（Alter Markt）：小人の物語と手仕事</a></li><li><a href="#3-ホイマルクト-屋外スケートと冬のにぎわい" data-reader-heading>③ ホイマルクト（Heumarkt）：屋外スケートと冬のにぎわい</a></li><li><a href="#4-チョコレート博物館前-ライン川と大観覧車" data-reader-heading>④ チョコレート博物館前（Schokoladenmuseum）：ライン川と大観覧車</a></li><li><a href="#5-天使の市場-白い星の灯りに包まれる" data-reader-heading>⑤ 天使の市場（Markt der Engel）：白い星の灯りに包まれる</a></li><li><a href="#6-ニコラウス村-ルドルフ広場の小さな村" data-reader-heading>⑥ ニコラウス村（Nikolausdorf）：ルドルフ広場（Rudolfplatz）の小さな村</a></li><li><a href="#7-シュタットガルテン-地元のデザインと手工芸" data-reader-heading>⑦ シュタットガルテン（Stadtgarten）：地元のデザインと手工芸</a></li><li><a href="#8-メディアパーク-2026年に新登場したサンタ市場" data-reader-heading>⑧ メディアパーク（MediaPark）：2026年に新登場したサンタ市場</a></li></ul></li><li><a href="#9-追加会場-heavenue" data-reader-heading>⑨ 追加会場：HEAVENUE</a></li><li><a href="#会場比較-雰囲気-写真映え-子連れ" data-reader-heading>会場比較：雰囲気・写真映え・子連れ</a></li><li><a href="#迷わないモデルコース6選" data-reader-heading>迷わないモデルコース6選</a><ul><li><a href="#初めての3時間コース" data-reader-heading>初めての3時間コース</a></li><li><a href="#子連れコース" data-reader-heading>子連れコース</a></li><li><a href="#12月26日以降のコース" data-reader-heading>12月26日以降のコース</a></li></ul></li><li><a href="#食べ物-飲み物-お土産と予算" data-reader-heading>食べ物・飲み物・お土産と予算</a></li><li><a href="#スケートリンク-観覧車-体験" data-reader-heading>スケートリンク・観覧車・体験</a><ul><li><a href="#スケート-3-ホイマルクト" data-reader-heading>スケート：③ ホイマルクト（Heumarkt）</a></li><li><a href="#観覧車-4-チョコレート博物館前" data-reader-heading>観覧車：④ チョコレート博物館前（Schokoladenmuseum）</a></li><li><a href="#チョコレート博物館で製造見学-試食" data-reader-heading>チョコレート博物館（Schokoladenmuseum）で製造見学・試食</a></li></ul></li><li><a href="#電車-車-駐車場でのアクセス" data-reader-heading>電車・車・駐車場でのアクセス</a></li><li><a href="#混雑対策-防寒-子連れの実用情報" data-reader-heading>混雑対策・防寒・子連れの実用情報</a></li><li><a href="#12月24日以降-年末年始に開いている会場" data-reader-heading>12月24日以降・年末年始に開いている会場</a></li><li><a href="#よくある質問-faq" data-reader-heading>よくある質問（FAQ）</a><ul><li><a href="#ケルンのクリスマスマーケットは何時から何時まで" data-reader-heading>ケルンのクリスマスマーケットは何時から何時まで？</a></li><li><a href="#一番おすすめの会場は" data-reader-heading>一番おすすめの会場は？</a></li><li><a href="#入場料は必要" data-reader-heading>入場料は必要？</a></li><li><a href="#1日で何会場回れる" data-reader-heading>1日で何会場回れる？</a></li><li><a href="#12月24-25日に営業している" data-reader-heading>12月24・25日に営業している？</a></li><li><a href="#年始に訪れるなら何日まで" data-reader-heading>年始に訪れるなら何日まで？</a></li><li><a href="#現金は必要" data-reader-heading>現金は必要？</a></li><li><a href="#子どもや赤ちゃん連れでも楽しめる" data-reader-heading>子どもや赤ちゃん連れでも楽しめる？</a></li><li><a href="#雨の日でも開催する" data-reader-heading>雨の日でも開催する？</a></li><li><a href="#デュッセルドルフから日帰りできる" data-reader-heading>デュッセルドルフから日帰りできる？</a></li></ul></li><li><a href="#次に行きたい街-関連記事" data-reader-heading>次に行きたい街・関連記事</a></li></ul>
             </nav>
           </section>
         </aside>
@@ -804,7 +803,7 @@
     </div>
   </footer>
   <!-- LAYOUT:ja-footer:end -->
-  <script src="/assets/js/cologne-market-visit.js" defer></script>
+  <script src="/assets/js/cologne-market-visit.js?v=20261213-mymaps" defer></script>
   <script src="/assets/js/common.js?v=20261208-standard-header"></script>
   <script src="/assets/js/main.js?v=20261210-reader-toc"></script>
   <script src="/assets/js/article-layout-pilot.js?v=20261211-reader-layout" defer></script>

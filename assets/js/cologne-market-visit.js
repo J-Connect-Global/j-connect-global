@@ -2,40 +2,40 @@
   const map = document.querySelector('[data-cologne-map]');
   if (map) {
     const switches = map.querySelector('[data-map-switches]');
-    const modes = [...switches.querySelectorAll('button')];
-    const illustration = map.querySelector('[data-map-illustration]');
-    const google = map.querySelector('[data-map-google]');
-    const media = google.querySelector('[data-map-media]');
-    const frame = document.createElement('iframe');
-    frame.title = media.getAttribute('aria-label');
-    frame.loading = 'lazy';
-    frame.referrerPolicy = 'no-referrer';
-    const venues = google.querySelector('select');
-    const external = google.querySelector('[data-map-external]');
-    const language = document.documentElement.lang === 'en' ? 'en' : 'ja';
+    const tabs = [...switches.querySelectorAll('[role="tab"]')];
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+    const media = map.querySelector('[data-map-media]');
 
-    function showVenue() {
-      const pin = venues.value;
-      frame.src = 'https://maps.google.com/maps?' + new URLSearchParams({
-        q: pin, z: '16', output: 'embed', hl: language,
-      });
-      external.href = 'https://www.google.com/maps/search/?' + new URLSearchParams({
-        api: '1', query: pin,
-      });
+    function activate(tab) {
+      for (const [index, control] of tabs.entries()) {
+        const selected = control === tab;
+        control.setAttribute('aria-selected', String(selected));
+        control.tabIndex = selected ? 0 : -1;
+        panels[index].hidden = !selected;
+      }
+
+      if (panels[1].hidden || media.firstElementChild) return;
+      const frame = document.createElement('iframe');
+      frame.title = media.getAttribute('aria-label');
+      frame.loading = 'lazy';
+      frame.referrerPolicy = 'no-referrer';
+      frame.allowFullscreen = true;
+      const source = new URL(media.dataset.src);
+      source.searchParams.set('hl', document.documentElement.lang);
+      frame.src = source.href;
+      media.append(frame);
     }
 
     switches.hidden = false;
-    venues.addEventListener('change', showVenue);
-    for (const button of modes) {
-      button.addEventListener('click', () => {
-        const showGoogle = button.dataset.mapMode === 'google';
-        illustration.hidden = showGoogle;
-        google.hidden = !showGoogle;
-        for (const mode of modes) mode.setAttribute('aria-pressed', String(mode === button));
-        if (showGoogle && !frame.isConnected) {
-          showVenue();
-          media.append(frame);
-        }
+    for (const [index, tab] of tabs.entries()) {
+      tab.addEventListener('click', () => activate(tab));
+      tab.addEventListener('keydown', event => {
+        const targets = { ArrowLeft: tabs[1 - index], ArrowRight: tabs[1 - index], Home: tabs[0], End: tabs[1] };
+        const target = targets[event.key];
+        if (!target) return;
+        event.preventDefault();
+        target.focus();
+        activate(target);
       });
     }
   }

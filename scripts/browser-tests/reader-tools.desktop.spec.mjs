@@ -664,7 +664,7 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await page.locator('.header-category-trigger').click();
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
   await expect(page.locator('.jcr-profile-menu a[href="' + my + '"]')).toBeVisible();
-  await page.getByRole('button', {name:'見た目の設定',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link', {name:'見た目の設定',exact:true}).click();
   await page.locator('select[data-settings-key=theme]').selectOption('dark');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   await page.locator('select[data-settings-key=theme]').selectOption('light');
@@ -694,7 +694,7 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await expect(page.locator('select[data-settings-key=density]')).toHaveValue('compact');
   await expect(opacity).toHaveValue('100');
   await page.locator('select[data-settings-key=density]').selectOption('comfortable');
-  await page.getByRole('button', {name:'閉じる',exact:true}).click();
+  await page.goBack();
   await page.getByRole('button', { name: '渡独・引越し準備' }).click();
   await page.getByRole('button', { name: '渡独・引越し準備' }).click();
   await expect(page.locator('.jcr-task')).toHaveCount(6);
@@ -727,14 +727,13 @@ test('seasonal backgrounds preserve contrast and persist on public detail pages 
   await mockEndpoint(page);
   await page.goto(home);
   await page.getByRole('button',{name:'プロフィール・ログイン',exact:true}).click();
-  await page.getByRole('button',{name:'見た目の設定',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link',{name:'見た目の設定',exact:true}).click();
   const picker=page.locator('[data-settings-key=wallpaper]');
   await picker.locator('summary').click();
   await picker.locator('[data-wallpaper-group=seasonal]').click();
   await expect(picker.locator('[data-style-option]')).toHaveCount(6);
   await picker.locator('[data-style-option=newyear-fireworks]').click();
   await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
-  await page.getByRole('button',{name:'閉じる',exact:true}).click();
   const check=async (target,detail=false)=>{
     await page.goto(target);
     await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
@@ -787,11 +786,10 @@ test('reader tools fit a narrow dark-mode viewport', async ({ page }) => {
   expect(await page.locator('[data-jc-my]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await expect(page.getByRole('button', {name:'プロフィール・ログイン',exact:true})).toBeInViewport({ratio:1});
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
-  await page.getByRole('button', {name:'見た目の設定',exact:true}).click();
-  const profileDialog = page.getByRole('dialog',{name:'見た目の設定'});
-  await expect(profileDialog).toBeVisible();
-  expect(await profileDialog.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
-  await page.getByRole('button',{name:'閉じる',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link', {name:'見た目の設定',exact:true}).click();
+  const appearance = page.locator('main [data-appearance-panel]');
+  await expect(appearance.locator('[data-settings-key="theme"]')).toBeVisible();
+  expect(await appearance.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await page.goto(health);
   await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
   const term = page.locator('.article-body strong').filter({ hasText: '公的医療保険（GKV）' }).first();

@@ -4,7 +4,42 @@ const artwork={
  "owl": "<path fill=\"#b675d3\" d=\"M9 15V5l9 8 7-8 8 10v12Q33 41 21 42Q9 41 9 27Z\"/><ellipse fill=\"#fbe6ae\" cx=\"21\" cy=\"25\" rx=\"12\" ry=\"13\"/><circle fill=\"white\" cx=\"15\" cy=\"23\" r=\"7\"/><circle fill=\"white\" cx=\"27\" cy=\"23\" r=\"7\"/><circle fill=\"#26365f\" cx=\"16\" cy=\"24\" r=\"3\"/><circle fill=\"#26365f\" cx=\"26\" cy=\"24\" r=\"3\"/><path fill=\"#ee8c38\" d=\"M21 28l-4 5h8Z\"/><path fill=\"#8053bb\" d=\"M9 30Q2 25 7 20M33 30q8-5 3-10\"/>",
  "parrot": "<ellipse fill=\"#27c27e\" cx=\"20\" cy=\"26\" rx=\"13\" ry=\"17\"/><ellipse fill=\"#3b9cf3\" cx=\"13\" cy=\"29\" rx=\"7\" ry=\"13\" transform=\"rotate(-21 13 29)\"/><path fill=\"#ffb53b\" d=\"M27 20q14-3 10 7l-10 5Z\"/><circle fill=\"white\" cx=\"26\" cy=\"16\" r=\"5\"/><circle cx=\"27\" cy=\"16\" r=\"2.3\" fill=\"#172b48\"/><path fill=\"#ee4b87\" d=\"M10 13Q11 2 20 7l5 6M14 36l-5 9\"/>",
  "toucan": "<ellipse fill=\"#1d3a56\" cx=\"19\" cy=\"26\" rx=\"12\" ry=\"17\"/><ellipse fill=\"#f5e9ba\" cx=\"22\" cy=\"28\" rx=\"6\" ry=\"11\"/><path fill=\"#ffe05b\" d=\"M26 16Q46 7 45 22L26 28Z\"/><path fill=\"#f47e39\" d=\"M29 25l14-3-17 7\"/><circle fill=\"white\" cx=\"27\" cy=\"15\" r=\"4\"/><circle fill=\"#16233f\" cx=\"28\" cy=\"15\" r=\"2\"/>",
- "flamingo": "<path fill=\"none\" stroke=\"#f17cbd\" stroke-width=\"8\" stroke-linecap=\"round\" d=\"M27 13q-17 2-6 17Q15 42 28 39\"/><ellipse fill=\"#fc98c4\" cx=\"28\" cy=\"8\" rx=\"9\" ry=\"7\"/><path fill=\"#f4b33a\" d=\"M34 9l11 5-12 4Z\"/><circle fill=\"#34264a\" cx=\"30\" cy=\"7\" r=\"2\"/><path stroke=\"#e97a9a\" stroke-width=\"2.5\" d=\"M26 38v9m8-9v9\"/>",
+ "flamingo": `<path d="M24 28l-3 15h-5m13-15l7 7-5 5" fill="none" stroke="#b95278" stroke-width="2.1"/>
+  <path d="M25 25c-8-4-10-10-5-16 3-4 9-5 14-2l-4 5c-2-2-5-1-6 1-2 4 2 7 6 9z" fill="#ffa8c1"/>
+  <path d="M8 26l-4-6c8 2 12 0 18 0 7 0 12 2 12 6 0 6-7 9-14 8-5 0-9-3-12-8z" fill="#f983a7"/>
+  <path d="M12 25c5-3 13-3 18 1-4 4-13 5-18-1z" fill="#f65b89" stroke="none"/>
+  <path d="M30 7c7-1 11 2 11 7l-4 4-3-5-5-1z" fill="#ffe1d5"/>
+  <path d="M38 10c3 0 5 4 3 6l-4 2-1-3z" fill="#283147"/>
+  <circle cx="29" cy="8.5" r="1.25" fill="#283147" stroke="none"/>`,
+ "duck-white": `<path d="M4 23l8 3 7-2 3-8c1-5 5-8 10-7 6 1 8 7 5 11 0 3 2 5 2 9 0 7-7 11-16 11C12 40 5 34 4 23z" fill="#fffdf3"/>
+  <path d="M36 16l8 2c2 2-2 5-7 4l-3-2z" fill="#f4a83b"/>
+  <path d="M11 28c6-3 15-2 20 1-3 6-14 8-20-1z" fill="#d5e5ed" stroke="none"/>
+  <circle cx="32.5" cy="14.5" r="1.55" fill="#26324a" stroke="none"/>
+  <path d="M15 43h19" fill="none" stroke="#54a4be" stroke-width="1.6"/>`,
+ "mallard": `<path d="M5 24l9 3 8-4c0-5 3-10 8-11 5-2 9 1 9 5l-2 6c2 3 3 6 1 10-3 7-18 9-26 4-4-3-6-7-7-13z" fill="#a5a6ab"/>
+  <path d="M37 18l7 2c2 2-3 4-7 4l-4-2z" fill="#ebcb50"/>
+  <path d="M22 24c-1-9 5-16 11-15 6 0 8 6 5 10l-2 4-3 4z" fill="#197e67"/>
+  <path d="M22 24l12 1-1 4-12-1z" fill="#fffbed" stroke="none"/>
+  <path d="M23 27l11 1c4 1 4 5 1 8-5 3-9 2-13-1z" fill="#995f4c" stroke="none"/>
+  <path d="M11 29c3-2 8-1 13 1l-6 5-5-2z" fill="#435cb2" stroke="none"/>
+  <circle cx="34" cy="15" r="1.45" fill="#182939" stroke="none"/>
+  <path d="M14 43h20" fill="none" stroke="#54a4be" stroke-width="1.6"/>`,
+ "pufferfish": `<path d="M33 24l10-7c2 6 2 12 0 17l-10-5z" fill="#e1a94d"/>
+  <path d="M21 7c10 0 17 7 17 17s-7 16-17 16S5 34 5 24 11 7 21 7z" fill="#f2bc50"/>
+  <path d="M6 24c4 1 6 5 14 5 7 0 11-3 17-4 0 9-8 15-16 15C12 40 6 34 6 24z" fill="#fff2c2" stroke="none"/>
+  <path d="M25 25l8-5c0 6-2 9-8 10z" fill="#dc943d"/>
+  <circle cx="13" cy="20" r="2.4" fill="#24344e" stroke="none"/>
+  <circle cx="13.7" cy="19.3" r=".7" fill="#fff" stroke="none"/>
+  <ellipse cx="9" cy="26" rx="1.8" ry="1.2" fill="#a15846" stroke="none"/>
+  <path d="M18 12h.2m6 0h.2m-3 5h.2m8-1h.2" fill="none" stroke="#936041" stroke-width="2.2"/>`,
+ "porcupinefish": `<path d="M34 22l10-5v14l-10-4z" fill="#c99972"/>
+  <path d="M7 17l-2-6 7 2 2-7 6 4 4-7 3 7 7-3v7l7 1-3 6 4 5-6 3 1 7-7-1-2 7-6-4-5 5-3-6-7 1 1-7-6-3 4-5-4-5z" fill="#d7a977"/>
+  <path d="M7 26c6 0 9 6 17 6 5 0 8-2 11-4-2 6-8 10-15 10-6 0-12-4-13-12z" fill="#f8e6c6" stroke="none"/>
+  <path d="M25 24l8-4c0 5-3 8-8 9z" fill="#b38160"/>
+  <circle cx="13" cy="20" r="2.4" fill="#24344e" stroke="none"/>
+  <circle cx="13.7" cy="19.3" r=".7" fill="#fff" stroke="none"/>
+  <ellipse cx="8.5" cy="25" rx="1.5" ry="1" fill="#835b46" stroke="none"/>
+  <path d="M16 14h.2m6-2h.2m-1 6h.2m8-3h.2" fill="none" stroke="#795439" stroke-width="2.2"/>`,
  "hummingbird": "<path fill=\"#15b8a6\" d=\"M10 29Q12 15 31 18Q27 35 17 38Z\"/><path fill=\"#4c7de0\" d=\"M17 25Q8 4 32 2Q34 16 17 25\"/><path fill=\"#ea6c99\" d=\"M24 20q10-10 13-6l-7 10Z\"/><path fill=\"#eccc59\" d=\"M34 20L47 14 36 24Z\"/><circle fill=\"white\" cx=\"31\" cy=\"20\" r=\"4\"/><circle fill=\"#172f49\" cx=\"32\" cy=\"20\" r=\"2\"/>",
  "fox": "<path fill=\"#ed8740\" d=\"M5 24L9 4l12 8L33 4l5 20Q36 44 21 43Q7 43 5 24Z\"/><path fill=\"#ffe5c3\" d=\"M7 27Q21 15 36 27l-15 15Z\"/><path fill=\"#f8a5c4\" d=\"M9 9l6 7m19-7l-7 7\"/><circle fill=\"#27344b\" cx=\"15\" cy=\"26\" r=\"2\"/><circle fill=\"#27344b\" cx=\"27\" cy=\"26\" r=\"2\"/><path fill=\"#28354b\" d=\"M17 33h8l-4 5Z\"/>",
  "cat": "<path fill=\"#c693e5\" d=\"M5 19L9 4l12 10L33 4l5 16Q37 42 21 43Q5 42 5 19Z\"/><path fill=\"#f7c4de\" d=\"M10 9l6 8m18-8l-6 8\"/><ellipse fill=\"#ffe7cc\" cx=\"21\" cy=\"31\" rx=\"11\" ry=\"9\"/><circle fill=\"#293858\" cx=\"15\" cy=\"24\" r=\"2.5\"/><circle fill=\"#293858\" cx=\"27\" cy=\"24\" r=\"2.5\"/><path fill=\"#ee6d9e\" d=\"M17 29h8l-4 5Z\"/><path stroke=\"#4a4b70\" stroke-width=\"1.6\" d=\"M6 30h11M25 30h11M8 35l10-3m7 0l10 3\"/>",

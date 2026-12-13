@@ -33,6 +33,7 @@ const COLOGNE_RATINGS = [
   { symbol: '◎', label: '特におすすめ' }
 ];
 const COLOGNE_MARKET_GUIDE = 'cologne-christmas-markets-2026-guide';
+const EVENT_NOTICE = '開催日・会場・プログラムは年により異なるため、参加前に主催者や自治体、交通機関などの公式情報を確認してください。';
 const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
   'christmas-markets-duesseldorf',
@@ -504,7 +505,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261213-schedule">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261213-food-and-map">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -796,34 +797,39 @@ ${indent(timetable, 4)}
 </div>`;
 }
 
-function renderCologneFoodGrid(rows, context) {
-  const cards = rows.map(([cell, german, name, description]) => {
+function renderCologneFoodGrid(rows, context, { local = false } = {}) {
+  const noteId = local ? 'cologne-local-food-note' : 'cologne-food-note';
+  const note = local ? '掲載画像はAI生成イメージです。' : '料理イラスト：AI生成。';
+  const cards = rows.map(([cell, title, firstLine, secondLine]) => {
     const [, alt, src] = parseInlineArticleImage(cell);
+    const heading = renderInline(title, context);
+    const detail = renderInline(firstLine, context);
+    const lastLine = renderInline(secondLine, context);
     return `<article class="bird-profile-card cologne-food-card">
   <figure class="bird-card-media">
     <img ${renderArticleImageAttributes(src, alt, 'bird-card-image')}>
   </figure>
   <div class="bird-card-body">
-    <h3 lang="de">${renderInline(german, context)}</h3>
-    <p><strong>${renderInline(name, context)}</strong></p>
-    <p>${renderInline(description, context)}</p>
+    <h3${local ? '' : ' lang="de"'}>${heading}</h3>
+    <p>${local ? detail : `<strong>${detail}</strong>`}</p>
+    <p>${lastLine}</p>
   </div>
 </article>`;
   }).join('\n');
-  return `<div class="bird-profile-grid cologne-food-grid" aria-describedby="cologne-food-note">
+  return `<div class="bird-profile-grid cologne-food-grid${local ? ' cologne-local-food-grid' : ''}" aria-describedby="${noteId}">
 ${indent(cards, 2)}
 </div>
-<p class="cologne-food-note" id="cologne-food-note">料理イラスト：AI生成。</p>`;
+<p class="cologne-food-note" id="${noteId}">${note}</p>`;
 }
 
 function renderCologneRating(score) {
   const { symbol, label } = COLOGNE_RATINGS[score - 1];
-  return `<span class="cologne-venue-score cologne-venue-score--${score}" role="img" aria-label="${label}" title="${label}">${symbol}</span>`;
+  return `<span class="cologne-venue-score" data-score="${score}" role="img" aria-label="${label}">${symbol}</span>`;
 }
 
 function renderCologneRatingLegend() {
   const items = COLOGNE_RATINGS.map((rating, index) =>
-    `<li><span class="cologne-venue-score cologne-venue-score--${index + 1}" aria-hidden="true">${rating.symbol}</span> ${rating.label}</li>`
+    `<li><span class="cologne-venue-score" data-score="${index + 1}" aria-hidden="true">${rating.symbol}</span> ${rating.label}</li>`
   ).reverse().join('');
   return `\n<ul class="cologne-rating-legend" aria-label="編集部の評価">${items}</ul>`;
 }
@@ -833,7 +839,7 @@ function renderCologneMarketMap(illustration) {
   const baseUrl = 'https://www.google.com/maps/d';
   // Friesenplatz falls between the Rudolfplatz and Stadtgarten reference pins.
   // Position this annotation on the illustrated streets in both image views.
-  const heavenue = '<span class="cologne-illustration-pin" data-article-image-overlay aria-hidden="true"><b>9</b><span>HEAVENUE<small>Friesenplatz</small></span></span>';
+  const heavenue = '<span class="cologne-illustration-pin" data-article-image-overlay aria-hidden="true"><span class="cologne-pin-number"><b>9</b></span><span class="cologne-pin-plaque"><strong>ヘブニュー</strong><small class="cologne-pin-original">HEAVENUE</small><small>Friesenplatz</small></span></span>';
   const annotated = illustration.replace('</a>', heavenue + '</a>');
   return `<div class="cologne-market-map" data-cologne-map>
   <div class="cologne-map-switches" data-map-switches role="tablist" aria-label="ケルンの会場マップの表示切り替え" hidden>
@@ -1375,8 +1381,13 @@ function collectTable(lines, start, context) {
   }
 
   const cologne = context.item.slug === COLOGNE_MARKET_GUIDE;
+  if (cologne && header.join('|') === 'イメージ|品名|紹介|公式案内'
+    && rows.length && rows.every(row => row.length === 4 && parseInlineArticleImage(row[0]))) {
+    return { html: renderCologneFoodGrid(rows, context, { local: true }), nextIndex: index };
+  }
+
   const cologneMapTable = cologne && header.includes('地図');
-  const cologneVenueTable = cologneMapTable && header[1] === 'ひとことで';
+  const cologneVenueTable = cologneMapTable && header[1] === '見どころ';
   context.tableIndex = Number(context.tableIndex || 0) + 1;
   const tableId = `${context.item.slug}-table-${context.tableIndex}`;
   const hintId = `${tableId}-scroll-hint`;
@@ -1400,7 +1411,7 @@ function collectTable(lines, start, context) {
     if (cologneMapTable && headerLabels[cellIndex] === '地図') {
       const { mapHref } = splitArticleMapLink(cell);
       if (!mapHref) throw new Error(`Missing Cologne market map link for ${row[0]}`);
-      return `<td role="cell" class="cologne-table-map-cell">${renderArticleMapLink(mapHref, venueLabelId)}</td>`;
+      return `<td role="cell" class="cologne-table-map-cell"${cologneVenueTable ? ` data-label="${label}"` : ''}>${renderArticleMapLink(mapHref, venueLabelId)}</td>`;
     }
     if (cologneVenueTable && cellIndex >= 2 && /^[1-3]\/3$/.test(cell)) {
       return `<td role="cell" data-label="${label}">${renderCologneRating(Number(cell[0]))}</td>`;
@@ -2086,8 +2097,8 @@ function renderDisclaimer(item) {
   }
 
   if (item.disclaimer_type === 'event') {
-    return `<div class="article-disclaimer">
-  開催日・会場・プログラムは年により異なるため、参加前に主催者や自治体、交通機関などの公式情報を確認してください。
+    return item.slug === COLOGNE_MARKET_GUIDE ? '' : `<div class="article-disclaimer">
+  ${EVENT_NOTICE}
 </div>`;
   }
 
@@ -2190,6 +2201,7 @@ function renderArticleReferences(item, allItems) {
     }
     return `<section class="related-section official-source-section cologne-sources">
   <h2>公式情報・参考ソース</h2>
+  <p class="cologne-source-notice">${EVENT_NOTICE}</p>
   <div class="cologne-source-grid">${columns.join('')}</div>
 </section>`;
   }

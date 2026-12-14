@@ -126,8 +126,8 @@ html:has([data-category-navigation]) { overflow-anchor:none; }
 .directory-list-heading.hero { padding:14px 0 16px; }
 .jc-directory-page.community-shell { padding-top:14px; }
 .directory-list-heading.community-hero { margin:0 0 16px; padding:0; border:0; background:none; box-shadow:none; }
-body .directory-list-heading.hero,
-body .directory-list-heading .jobs-hero-box {
+:root body .directory-list-heading.hero,
+:root body .directory-list-heading .jobs-hero-box {
   background:none; border:0; border-radius:0; box-shadow:none;
 }
 .directory-list-heading .jobs-hero-box { grid-template-columns:1fr; padding:0; }

@@ -154,13 +154,10 @@ for (const edition of ['ja', 'en']) {
       // Credits belong to the photo they license and stay visible in both editions.
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
     }
-    // Include all nine venues and all three activity headings.
-    const mappedHeadings = article.locator('h2.article-heading-with-map, h3.article-heading-with-map');
-    const germanHeadingNames = [...germanVenueNames, 'Heumarkt', 'Schokoladenmuseum', 'Schokoladenmuseum'];
-    const headingMapQueries = [...venueMapQueries, 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Schokoladenmuseum Köln'];
-    await expect(mappedHeadings).toHaveCount(12);
-    await expect(mappedHeadings.locator('a.article-heading-map')).toHaveCount(12);
-    for (const [index, germanName] of germanHeadingNames.entries()) {
+    const mappedHeadings = article.locator('h3.article-heading-with-map');
+    await expect(mappedHeadings).toHaveCount(germanVenueNames.length);
+    await expect(mappedHeadings.locator('a.article-heading-map')).toHaveCount(venueMapQueries.length);
+    for (const [index, germanName] of germanVenueNames.entries()) {
       const heading = mappedHeadings.nth(index);
       await expect(heading).toHaveJSProperty('tagName', 'H3');
       const label = heading.locator('.article-heading-label');
@@ -179,7 +176,7 @@ for (const edition of ['ja', 'en']) {
       expect(destination.origin).toBe('https://www.google.com');
       expect(destination.pathname).toBe('/maps/search/');
       expect(destination.searchParams.get('api')).toBe('1');
-      expect(destination.searchParams.get('query')).toBe(headingMapQueries[index]);
+      expect(destination.searchParams.get('query')).toBe(venueMapQueries[index]);
       expect(await heading.evaluate(node => {
         const text = node.querySelector('.article-heading-label').getBoundingClientRect();
         const link = node.querySelector('.article-heading-map').getBoundingClientRect();
@@ -306,8 +303,20 @@ for (const edition of ['ja', 'en']) {
     const deposit = orderHeading.locator('xpath=following-sibling::*[1]');
     await expect(deposit).toContainText('Pfand');
     const phrases = orderHeading.locator('xpath=following-sibling::ul[1]/li');
-    const stallPhrases = ['Einen Glühwein, bitte.', 'Kann ich mit Karte zahlen?', 'Wie viel Pfand kostet der Becher?', 'Wo ist die Toilette?'];
+    const stallPhrases = ['Einen Glühwein, bitte.', 'Kann ich mit Karte zahlen?', 'Wie hoch ist das Pfand pro Tasse?', 'Wo ist die Toilette?'];
     await expect(phrases.locator('strong')).toHaveText(stallPhrases);
+    const clips = phrases.locator('audio[controls][preload="none"]');
+    await expect(clips).toHaveCount(stallPhrases.length);
+    const expectedClips = [
+      'c1c6167c49ee9550c110e209f96d41bb',
+      '5939fe3a1a2429542062388319cbb618',
+      '1be22b09dc2a496312c94a88bc25bebb',
+      'baf64737e32d626643635bbbe24a9824'
+    ];
+    for (const [index, clip] of expectedClips.entries()) {
+      await expect(clips.nth(index)).toHaveAccessibleName(stallPhrases[index]);
+      await expect(clips.nth(index)).toHaveAttribute('src', `/assets/audio/de/${clip}.mp3`);
+    }
     for (const phrase of stallPhrases) expect(foodSectionText).toContain(phrase);
     await expect(article).not.toContainText(edition === 'ja' ? '屋台が1時間長く営業します' : 'stalls normally stay open one hour longer');
     await expect(article).not.toContainText(edition === 'ja' ? '調理油を屋台で確認を' : 'ask about ingredients and cooking oil');
@@ -333,16 +342,28 @@ for (const edition of ['ja', 'en']) {
     const budgetTable = budgetHeading.locator('xpath=following-sibling::*[1]');
     await expect(budgetTable.locator('table tbody tr')).toHaveCount(3);
     await expect(budgetTable.locator('xpath=following-sibling::*[1]')).toHaveText(edition === 'ja'
-      ? 'スケートリンク・観覧車・体験'
-      : 'Ice skating, Ferris wheel and experiences');
-    for (const activity of ['skating', 'ferris-wheel', 'chocolate-museum']) {
-      const activityImage = article.locator(`img[src="/assets/images/events/cologne-${activity}-real-20261205.webp"]`);
-      await expect(activityImage).toHaveCount(1);
-      const figure = activityImage.locator('xpath=ancestor::figure[1]');
+      ? '電車・車・駐車場でのアクセス'
+      : 'Getting there by train or car');
+    const descriptions = article.locator('h3.venue-heading');
+    const skating = article.locator('h4[id="屋外スケートの時間-料金"]');
+    await expect(skating.locator('xpath=preceding-sibling::h3[1]')).toHaveAttribute('id', await descriptions.nth(2).getAttribute('id'));
+    await expect(skating.locator('xpath=following-sibling::*[2]').locator('table tbody tr')).toHaveCount(5);
+    for (const activity of ['ferris-wheel', 'chocolate-museum']) {
+      const photo = article.locator(`img[src="/assets/images/events/cologne-${activity}-real-20261205.webp"]`);
+      await expect(photo).toHaveCount(1);
+      const figure = photo.locator('xpath=ancestor::figure[1]');
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
-      await expect(figure.locator('xpath=preceding-sibling::*[1]')).toHaveJSProperty('tagName', 'H3');
-      await expect(figure.locator('xpath=preceding-sibling::*[1]')).not.toHaveText(/^[①-⑧]/);
+      await expect(figure.locator('xpath=preceding-sibling::*[1]')).toHaveJSProperty('tagName', 'H4');
+      await expect(figure.locator('xpath=preceding-sibling::h3[1]')).toHaveAttribute('id', await descriptions.nth(3).getAttribute('id'));
     }
+    await expect(article.locator('h2[id="スケートリンク-観覧車-体験"]')).toHaveCount(0);
+    await expect(article.locator('span[id="スケートリンク-観覧車-体験"]')).toHaveCount(1);
+    await expect(article.locator('img[src*="trankgasse-photo"]')).toHaveCount(0);
+    const access = article.locator('.cologne-access');
+    await expect(access.getByRole('heading', { level: 3 })).toHaveCount(3);
+    await expect(access.locator('a[href="#中央駅から大聖堂前へ"]')).toBeVisible();
+    await expect(article.locator('.cologne-route ol > li')).toHaveCount(6);
+    await expect(article.locator('.cologne-route ol > li').last()).toContainText(edition === 'ja' ? 'ロンカリ広場' : 'Roncalliplatz');
     // Load and decode the illustrated map, map icons and lazy food/activity images.
     const images = page.locator('.article-hero-image, .article-body img:visible');
     for (const image of await images.all()) {

@@ -502,7 +502,7 @@ Pfand を払っただけでカップを購入したことにはなりません�
 - [カフェ・レストランで使うドイツ語](/germany/ja/learn-german/cafe-restaurant-phrases/)
 - [クリスマス・年末年始のドイツ語あいさつ](/germany/ja/learn-german/christmas-new-year-greetings/)
 - [旅行で使うドイツ語フレーズ](/germany/ja/learn-german/travel-german-phrases/)
-- [クリスマスマーケットの屋台グルメ10選](/germany/ja/events/columns/christmas-market-food-guide/)
+- [クリスマスマーケットの屋台グルメ図鑑](/germany/ja/events/columns/christmas-market-food-guide/)
 - [グリューワインとは？](/germany/ja/events/columns/gluehwein-christmas-market-guide/)
 - [ケルンのクリスマスマーケットガイド](/germany/ja/events/cologne-christmas-markets-2026-guide/)
 

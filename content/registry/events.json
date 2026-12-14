@@ -8930,7 +8930,7 @@
     "status": "published",
     "home_visible": false,
     "home_order": 99,
-    "hub_visible": true,
+    "hub_visible": false,
     "search_visible": true,
     "sitemap_visible": true,
     "disclaimer_type": "event",

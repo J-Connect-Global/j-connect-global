@@ -15,7 +15,11 @@ const labels = {
   dates: ['2026年の会期', '2026 season dates'],
   notes: ['営業時間・注意点', 'Hours and exceptions'],
   archived: ['クリスマスシーズンの過去の写真', 'Photo from a previous Christmas season'],
-  location: ['会場周辺の風景', 'View of the venue area']
+  location: ['会場周辺の風景', 'View of the venue area'],
+  nationalMapHint: ['番号は地域ごとに付けています。地図・索引・写真カード・日程表で同じ番号を使います。', 'Numbers are assigned by region and shared by the map, index, cards and timetable.'],
+  readGuide: ['都市ガイドを読む', 'Read the city guide'],
+  readOfficial: ['主催者の案内を見る', 'Visit the official guide'],
+  references: ['体験・編集参考', 'Activities and editorial references']
 };
 
 const japanDate = (date, year) => {
@@ -40,9 +44,12 @@ export function getChristmasAtlas(slug) {
 
 export function christmasAtlasTranslations() {
   const entries = Object.values(labels);
-  for (const { markets } of Object.values(atlases)) {
+  for (const { markets, regions = [] } of Object.values(atlases)) {
+    entries.push(...regions.map(region => region.name));
     for (const market of markets) {
       entries.push(market.name, market.area, market.venue, market.highlight, market.access, market.note, dateLabels(market));
+      if (market.photoAlt) entries.push(market.photoAlt);
+      if (market.photoVenue) entries.push(market.photoVenue);
       entries.push([market.number + ' ' + market.name[0], market.number + ' ' + market.name[1]]);
     }
   }
@@ -75,9 +82,15 @@ export function renderChristmasAtlasMap(atlas, escape) {
   const markers = points.map(([market, { markerX, markerY }]) =>
     `<a href="#${anchor(market)}" aria-label="${escape(market.number + ' ' + market.name[0])}"><circle cx="${markerX}" cy="${markerY}" r="12"/><text x="${markerX}" y="${markerY}" aria-hidden="true">${market.number}</text></a>`
   ).join('');
-  const index = atlas.markets.map(market =>
+  const indexItems = markets => markets.map(market =>
     `<li><a href="#${anchor(market)}"><span class="christmas-atlas-number">${market.number}</span><span>${escape(market.name[0])}</span></a></li>`
   ).join('');
+  const index = atlas.regions
+    ? atlas.regions.map(region => `<div class="christmas-atlas-index-region">
+      <p><strong>${escape(region.name[0])}</strong></p><ol>${indexItems(atlas.markets.filter(market => market.region === region.id))}</ol>
+    </div>`).join('')
+    : `<ol>${indexItems(atlas.markets)}</ol>`;
+  const hint = atlas.regions ? labels.nationalMapHint : labels.mapHint;
   return `<div class="christmas-atlas-map-panel">
   <figure class="christmas-atlas-map">
     <svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" aria-label="${labels.map[0]}">
@@ -87,19 +100,27 @@ export function renderChristmasAtlasMap(atlas, escape) {
     </svg>
     <figcaption>${labels.geography[0]} · <a href="https://www.naturalearthdata.com/">Natural Earth</a></figcaption>
   </figure>
-  <nav class="christmas-atlas-index" aria-label="${labels.index[0]}"><p>${labels.mapHint[0]}</p><ol>${index}</ol></nav>
+  <nav class="christmas-atlas-index" aria-label="${labels.index[0]}"><p>${hint[0]}</p>${index}</nav>
 </div>`;
 }
 
 export function renderChristmasAtlasCards(atlas, { escape, imageAttributes, photoCredit }) {
   const cards = atlas.markets.map(market => {
     const id = anchor(market);
-    const caption = market.locationPhoto ? labels.location[0] : labels.archived[0];
+    const caption = market.photoVenue?.[0] || (market.locationPhoto ? labels.location[0] : labels.archived[0]);
     const credit = photoCredit(market.photo);
-    return `<section class="christmas-atlas-card" id="${id}" aria-labelledby="${id}-heading">${market.oldAnchor ? `
+    const national = atlas.map === 'germany';
+    const guideUrl = market.guide
+      ? `/germany/ja/${market.guide}/${market.guideFragment ? `#${market.guideFragment}` : ''}`
+      : '';
+    const label = `<span class="christmas-atlas-number" aria-hidden="true">${market.number}</span><span>${escape(market.name[0])}</span>`;
+    const heading = national
+      ? `<a class="christmas-atlas-stretched-link" href="${escape(guideUrl || market.official)}">${label}</a>`
+      : label;
+    return `<section class="christmas-atlas-card${national ? ' christmas-atlas-card--linked' : ''}" id="${id}" aria-labelledby="${id}-heading">${market.oldAnchor ? `
   <span id="${escape(market.oldAnchor)}" class="christmas-atlas-legacy-anchor"></span>` : ''}
   <figure class="christmas-atlas-card-photo">
-    <img ${imageAttributes(market.photo, market.name[0], 'christmas-atlas-photo')}>
+    <img ${imageAttributes(market.photo, market.photoAlt?.[0] || market.name[0], 'christmas-atlas-photo')}>
     <figcaption>${credit
       ? `<details><summary>${caption}</summary><div>${credit}</div></details>`
       : '<strong class="article-editorial-photo-credit">J-Connect編集部撮影</strong>'}</figcaption>
@@ -107,13 +128,15 @@ export function renderChristmasAtlasCards(atlas, { escape, imageAttributes, phot
   <div class="christmas-atlas-card-body">
     <header>
       <p class="christmas-atlas-card-area">${escape(market.area[0])}</p>
-      <h3 id="${id}-heading"><span class="christmas-atlas-number" aria-hidden="true">${market.number}</span><span>${escape(market.name[0])}</span></h3>
+      <h3 id="${id}-heading">${heading}</h3>
     </header>
     <p class="christmas-atlas-venue">${escape(market.venue[0])}</p>
     <p class="christmas-atlas-dates">${dateLabels(market)[0]}</p>
     <p><strong>${escape(market.highlight[0])}</strong></p>
     <p>${escape(market.access[0])}</p>
-    <div class="christmas-atlas-card-links">${market.guide ? `<a href="/germany/ja/${market.guide}/${market.guideFragment ? `#${escape(market.guideFragment)}` : ''}">${labels.guide[0]}</a>` : ''}<a href="${escape(market.official)}">${labels.official[0]}</a></div>
+    ${national
+      ? `<p class="christmas-atlas-card-links christmas-atlas-card-cta" aria-hidden="true">${(guideUrl ? labels.readGuide : labels.readOfficial)[0]} <span>›</span></p>`
+      : `<div class="christmas-atlas-card-links">${guideUrl ? `<a href="${escape(guideUrl)}">${labels.guide[0]}</a>` : ''}<a href="${escape(market.official)}">${labels.official[0]}</a></div>`}
   </div>
 </section>`;
   }).join('\n');

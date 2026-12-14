@@ -8842,83 +8842,127 @@
     "official_sources": [
       {
         "title": "デュッセルドルフ（2026年12月14日確認）",
-        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
+        "group": "nrw"
       },
       {
         "title": "ケルン（2026年12月14日確認）",
-        "url": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/"
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/",
+        "group": "nrw"
       },
       {
         "title": "アーヘン（2026年12月14日確認）",
-        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
+        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/",
+        "group": "nrw"
       },
       {
         "title": "フランクフルト（2026年12月14日確認）",
-        "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+        "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
+        "group": "southwest"
       },
       {
         "title": "ニュルンベルク（2026年12月14日確認）",
-        "url": "https://www.christkindlesmarkt.de/"
+        "url": "https://www.christkindlesmarkt.de/",
+        "group": "bavaria"
       },
       {
         "title": "ドレスデン（2026年12月14日確認）",
-        "url": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt"
+        "url": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt",
+        "group": "east"
       },
       {
         "title": "シュトゥットガルト（2026年12月14日確認）",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/"
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/",
+        "group": "southwest"
       },
       {
         "title": "ミュンヘン（2026年12月14日確認）",
-        "url": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise"
+        "url": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise",
+        "group": "bavaria"
       },
       {
         "title": "ハンブルク（2026年12月14日確認）",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+        "group": "east"
       },
       {
         "title": "ベルリン（2026年12月14日確認）",
-        "url": "https://www.weihnachtsmarkt-berlin.de/kontakt/"
+        "url": "https://www.weihnachtsmarkt-berlin.de/kontakt/",
+        "group": "east"
       },
       {
         "title": "ローテンブルク（2026年12月14日確認）",
-        "url": "https://www.rothenburg-tourismus.de/reiterlesmarkt"
+        "url": "https://www.rothenburg-tourismus.de/reiterlesmarkt",
+        "group": "bavaria"
       },
       {
         "title": "ハイデルベルク（2026年12月14日確認）",
-        "url": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt"
+        "url": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt",
+        "group": "southwest"
       },
       {
         "title": "ラヴェンナ渓谷（2026年12月14日確認）",
-        "url": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht"
+        "url": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht",
+        "group": "southwest"
       },
       {
         "title": "ノイス（2026年12月14日確認）",
-        "url": "https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/"
+        "url": "https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/",
+        "group": "nrw"
       },
       {
         "title": "ライプツィヒ（2026年12月14日確認）",
-        "url": "https://www.leipzig.travel/entdecken/weihnachten-in-leipzig-region"
+        "url": "https://www.leipzig.travel/entdecken/weihnachten-in-leipzig-region",
+        "group": "east"
       },
       {
         "title": "エアフルト（2026年12月14日確認）",
-        "url": "https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/"
+        "url": "https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/",
+        "group": "east"
       },
       {
         "title": "ケルン・ホイマルクトの開催日（2026年12月14日確認）",
-        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/",
+        "group": "reference"
       },
       {
         "title": "ラヴェンナ渓谷の販売状況（2026年12月14日確認）",
-        "url": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht/tickets"
+        "url": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht/tickets",
+        "group": "reference"
+      },
+      {
+        "title": "ケルン・ホイマルクトのアイススケート",
+        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/",
+        "group": "reference"
+      },
+      {
+        "title": "ハイデルベルク・カールス広場のアイスリンク",
+        "url": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-eisbahn",
+        "group": "reference"
+      },
+      {
+        "title": "ドレスデン市｜シュトリーツェルマルクトの由来",
+        "url": "https://striezelmarkt.dresden.de/media/pdf/striezelmarkt/Striezelmarkt_2019_DT_WEB.pdf#page=3",
+        "group": "reference"
+      },
+      {
+        "title": "ニュルンベルク市｜クリストキンドレスマルクトの史料調査",
+        "url": "https://www.nuernberg.de/presse/mitteilungen/pm_26328.html",
+        "group": "reference"
+      },
+      {
+        "title": "ハンブルクの教会｜アドベントクランツの由来",
+        "url": "https://www.kirche-hamburg.de/themen-engagement/alle-themen/artikel/adventszeit-und-adventskranz-erklaert",
+        "group": "reference"
       },
       {
         "title": "HIS｜都市ラインアップの参考（2026年12月14日確認）",
-        "url": "https://www.his-j.com/theme/christmasmarket/location.html"
+        "url": "https://www.his-j.com/theme/christmasmarket/location.html",
+        "group": "reference"
       }
     ],
-    "image": "/assets/img/events/germany-christmas-markets-2026.webp",
-    "image_alt": "アーヘン大聖堂の屋根から見たカッチュホーフと市庁舎（2013年）"
+    "image": "/assets/img/events/cologne-christmas-markets-real-20261205.webp",
+    "image_alt": "青い夕空の下、ケルン大聖堂の足元で光の天蓋とツリーが輝くクリスマスマーケット"
   },
   {
     "id": "E-XMAS-EU-2026",

@@ -522,7 +522,13 @@
 .cologne-access .bird-card-body { align-content: start; }
 .cologne-access h3 span { margin-inline-end: .15rem; }
 .cologne-access h3 + p { color: var(--jc-blue); }
-.cologne-access p:last-child { padding-block-start: .45rem; border-block-start: 1px solid var(--jc-line); }
+.cologne-access p:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .65rem;
+  padding-block-start: .45rem;
+  border-block-start: 1px solid var(--jc-line);
+}
 
 .cologne-route + .cologne-route { margin-block-start: .8rem; }
 

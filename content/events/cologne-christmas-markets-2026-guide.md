@@ -367,7 +367,7 @@ Wo ist die Toilette? | トイレはどこですか？ | baf64737e32d626643635bbb
 
 デュッセルドルフからはケルン中央駅へ。大聖堂前へは駅から徒歩で向かえます。
 
-[中央駅からの迂回ルート](#中央駅から大聖堂前へ) ／ [DBで列車を調べる](https://www.bahn.de/)
+[中央駅からの迂回ルート](#中央駅から大聖堂前へ) [DBで列車を調べる](https://www.bahn.de/)
 ---
 ### 市内の会場を巡る
 
@@ -375,7 +375,7 @@ Wo ist die Toilette? | トイレはどこですか？ | baf64737e32d626643635bbb
 
 港へはHeumarktから川沿いを歩くか、133番バスでSchokoladenmuseumへ。西側の会場へはStadtbahnが便利です。
 
-[KVBで乗り換えを調べる](https://www.kvb.koeln/) ／ [市場を結ぶ周遊列車](https://bimmelbahnen.com/weihnachtsmarkt-express/)
+[KVBで乗り換えを調べる](https://www.kvb.koeln/) [市場を結ぶ周遊列車](https://bimmelbahnen.com/weihnachtsmarkt-express/)
 ---
 ### 車・駐車場
 
@@ -383,7 +383,7 @@ Wo ist die Toilette? | トイレはどこですか？ | baf64737e32d626643635bbb
 
 KVBのP+Rは、有効な乗車券で公共交通に乗り継ぐ場合、最長24時間無料です。
 
-[P+Rの場所と条件](https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html) ／ [会場近くに駐車する](#会場近くの駐車場)
+[P+Rの場所と条件](https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html) [会場近くに駐車する](#会場近くの駐車場)
 :::
 
 ### 中央駅から大聖堂前へ

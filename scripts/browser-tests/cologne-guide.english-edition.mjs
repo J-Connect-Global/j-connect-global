@@ -314,6 +314,7 @@ for (const edition of ['ja', 'en']) {
       'baf64737e32d626643635bbbe24a9824'
     ];
     for (const [index, clip] of expectedClips.entries()) {
+      await expect(clips.nth(index)).toBeVisible();
       await expect(clips.nth(index)).toHaveAccessibleName(stallPhrases[index]);
       await expect(clips.nth(index)).toHaveAttribute('src', `/assets/audio/de/${clip}.mp3`);
     }

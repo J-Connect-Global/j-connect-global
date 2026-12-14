@@ -760,7 +760,7 @@ function shouldRenderArticleHeroFigure(item) {
 
 function renderArticleExtraScripts(type, item) {
   if (item.slug === COLOGNE_MARKET_GUIDE) {
-    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-timeline" defer></script>';
+    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-visit-access" defer></script>';
   }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
     return '<script src="/assets/js/german-news-learning.js"></script>';
@@ -1084,7 +1084,7 @@ function markdownToHtml(markdown, context) {
             throw new Error(`Invalid Cologne pronunciation row: ${row}`);
           }
           const label = `cologne-phrase-${phraseIndex + 1}`;
-          return `<li><strong id="${label}" lang="de">${escapeHtml(german)}</strong><span>${escapeHtml(translation)}</span><audio controls preload="none" aria-labelledby="${label}" src="/assets/audio/de/${clip}.mp3"></audio></li>`;
+          return `<li><strong id="${label}" lang="de">${escapeHtml(german)}</strong><span>${escapeHtml(translation)}</span><audio hidden controls preload="none" aria-labelledby="${label}" data-cologne-audio="${clip}"></audio></li>`;
         });
         html.push(`<ul class="cologne-phrases">
 ${indent(phrases.join('\n'), 2)}

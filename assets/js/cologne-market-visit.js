@@ -208,6 +208,12 @@
     }
   }
 
+  // The audio catalogue is published separately from the article build.
+  for (const audio of document.querySelectorAll('audio[data-cologne-audio]')) {
+    audio.src = `/assets/audio/de/${audio.dataset.cologneAudio}.mp3`;
+    audio.hidden = false;
+  }
+
   const schedule = document.querySelector('[data-cologne-schedule]');
   if (schedule) {
     renderTimeline(schedule);

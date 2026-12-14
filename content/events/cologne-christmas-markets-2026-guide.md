@@ -104,8 +104,6 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ⑨ HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) |
 :::
 
-天使の市場とニコラウス村では通常、グリューワインの屋台が1時間長く営業します。
-
 ## どの会場に行くべき？目的別おすすめ
 
 :::article-info
@@ -299,11 +297,26 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 港マーケットではチュロスや、ハンガリーの揚げパン「ランゴシュ（Lángos）」も楽しめます。屋台の品ぞろえは会場ごとに異なります。
 
-肉を避けるなら、ライベクーヘンやワッフルは材料と調理油を屋台で確認を。大聖堂前では、公式会場図の屋台番号から食べたいものを探せます。
+:::article-card christmas-market-food-guide
 
-[屋台グルメ図鑑](/germany/ja/events/columns/christmas-market-food-guide/)
+お土産には木製オーナメント、キャンドル、陶器、焼き菓子、会場ごとに異なるデザインのマグカップなどがおすすめです。[グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)も出発前にチェックしてみてください。
+
+### 屋台での注文・支払い
 
 **Pfand（プファント）とは？** 飲み物の代金とは別のカップ保証金です。例えばワイン5 €、Pfand 4 €なら最初に9 €を払い、カップを返すと4 €が戻ります。記念に持ち帰る場合は返金されません。金額や返却場所は注文時に確認しましょう。
+
+**屋台で使うドイツ語**
+
+- **Einen Glühwein, bitte.**（グリューワインを1杯お願いします）
+- **Kann ich mit Karte zahlen?**（カードで払えますか？）
+- **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）
+- **Wo ist die Toilette?**（トイレはどこですか？）
+
+注文やカップの返却は、音声付きの実践会話で練習できます。
+
+:::article-card christmas-market-phrases
+
+### 予算の目安
 
 :::article-info
 | プラン | 1人分の予算目安（交通費別） |
@@ -312,12 +325,6 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | 半日ゆっくり | 25〜45 €（食事、飲み物、甘いもの） |
 | 食事・体験・お土産 | 45〜80 €以上 |
 :::
-
-お土産には木製オーナメント、キャンドル、陶器、焼き菓子、会場ごとに異なるデザインのマグカップなどがおすすめです。[グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)も出発前にチェックしてみてください。
-
-屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Wo ist die Toilette?**（トイレはどこですか？）
-
-グリューワインの注文やカップの返却、お土産を買うときのやり取りは、[クリスマスマーケットで使えるドイツ語](/germany/ja/learn-german/christmas-market-phrases/)で練習できます。音声付きの実践会話を、出発前の準備に役立ててください。
 
 ## スケートリンク・観覧車・体験
 

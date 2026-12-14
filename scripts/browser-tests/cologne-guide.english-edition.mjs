@@ -287,7 +287,9 @@ for (const edition of ['ja', 'en']) {
     await expect(faq.locator('p')).toHaveCount(10);
     expect(await faq.locator('h3').first().evaluate(h3 => getComputedStyle(h3, '::before').color)).toBe('rgb(21, 78, 124)');
     expect(await faq.locator('p').first().evaluate(p => getComputedStyle(p, '::before').color)).toBe('rgb(33, 99, 70)');
-    const sources = page.locator('.cologne-source-grid');
+    const afterRelated = page.locator('#reader-related-articles').locator('xpath=following-sibling::*[1]');
+    await expect(afterRelated).toHaveClass(/cologne-sources/);
+    const sources = afterRelated.locator('.cologne-source-grid');
     const notice = edition === 'ja'
       ? '開催日・会場・プログラムは年により異なるため、参加前に主催者や自治体、交通機関などの公式情報を確認してください。'
       : 'Dates, venues and programmes can change from year to year. Before you set out, check the latest information from the organiser, local authority or transport operator.';
@@ -297,20 +299,40 @@ for (const edition of ['ja', 'en']) {
     const sourceLinks = await sources.locator('a').evaluateAll(nodes => nodes.map(link => link.href));
     expect(new Set(sourceLinks).size).toBe(sourceLinks.length);
     expect(sourceLinks.length).toBeGreaterThanOrEqual(17);
-    const stallPhrases = ['Kann ich mit Karte zahlen?', 'Wie viel Pfand kostet der Becher?', 'Wo ist die Toilette?'];
-    for (const phrase of stallPhrases) {
-      expect(foodSectionText).toContain(phrase);
-      await expect(article.locator('p').filter({ hasText: phrase })).toHaveCount(1);
+    const orderHeading = article.getByRole('heading', { name: edition === 'ja'
+      ? '屋台での注文・支払い' : 'Ordering and paying at stalls', level: 3 });
+    const budgetHeading = article.getByRole('heading', { name: edition === 'ja'
+      ? '予算の目安' : 'Budget guide', level: 3 });
+    const deposit = orderHeading.locator('xpath=following-sibling::*[1]');
+    await expect(deposit).toContainText('Pfand');
+    const phrases = orderHeading.locator('xpath=following-sibling::ul[1]/li');
+    const stallPhrases = ['Einen Glühwein, bitte.', 'Kann ich mit Karte zahlen?', 'Wie viel Pfand kostet der Becher?', 'Wo ist die Toilette?'];
+    await expect(phrases.locator('strong')).toHaveText(stallPhrases);
+    for (const phrase of stallPhrases) expect(foodSectionText).toContain(phrase);
+    await expect(article).not.toContainText(edition === 'ja' ? '屋台が1時間長く営業します' : 'stalls normally stay open one hour longer');
+    await expect(article).not.toContainText(edition === 'ja' ? '調理油を屋台で確認を' : 'ask about ingredients and cooking oil');
+    expect(foodSectionText).toContain(edition === 'ja' ? '港マーケットではチュロス' : 'The Harbour Market also lists churros');
+    const relatedGuide = article.locator(`figure.reader-inline-card > a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
+    const practiceGuide = article.locator(`figure.reader-inline-card > a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`);
+    await expect(relatedGuide).toContainText(edition === 'ja' ? '屋台グルメ図鑑' : 'German Christmas market food guide');
+    await expect(practiceGuide).toContainText(edition === 'ja' ? 'クリスマスマーケットで使えるドイツ語' : 'German for Christmas markets');
+    for (const link of [relatedGuide, practiceGuide]) {
+      await expect(link.locator('img')).toHaveCount(1);
+      await expect(link.locator('xpath=..').locator('figcaption .article-photo-credit a')).toHaveCount(2);
+      expect((await page.request.get(await link.getAttribute('href'))).ok()).toBe(true);
     }
-    const phraseParagraph = article.locator('p').filter({ hasText: stallPhrases[0] });
-    const practiceParagraph = phraseParagraph.locator('xpath=following-sibling::*[1]');
-    await expect(practiceParagraph).toHaveJSProperty('tagName', 'P');
-    await expect(practiceParagraph.getByRole('link', {
-      name: edition === 'ja' ? 'クリスマスマーケットで使えるドイツ語' : 'German for Christmas markets',
-      exact: true
-    })).toHaveAttribute('href', `/germany/${edition}/learn-german/christmas-market-phrases/`);
-    await expect(practiceParagraph).toContainText(edition === 'ja' ? '音声付きの実践会話' : 'practice dialogues');
-    await expect(practiceParagraph.locator('xpath=following-sibling::*[1]')).toHaveText(edition === 'ja'
+    const cardOrder = await article.evaluate(node => [...node.children].filter(element =>
+      element.matches('.reader-inline-card') || element.id === '屋台での注文-支払い' || element.id === '予算の目安')
+      .map(element => element.querySelector('a')?.pathname || element.id));
+    expect(cardOrder).toEqual([
+      `/germany/${edition}/events/columns/christmas-market-food-guide/`,
+      '屋台での注文-支払い',
+      `/germany/${edition}/learn-german/christmas-market-phrases/`,
+      '予算の目安'
+    ]);
+    const budgetTable = budgetHeading.locator('xpath=following-sibling::*[1]');
+    await expect(budgetTable.locator('table tbody tr')).toHaveCount(3);
+    await expect(budgetTable.locator('xpath=following-sibling::*[1]')).toHaveText(edition === 'ja'
       ? 'スケートリンク・観覧車・体験'
       : 'Ice skating, Ferris wheel and experiences');
     for (const activity of ['skating', 'ferris-wheel', 'chocolate-museum']) {
@@ -344,9 +366,6 @@ for (const edition of ['ja', 'en']) {
     expect(originalDimensions).toEqual({ width: 1440, height: 960 });
     await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', mapAsset);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    const relatedGuide = article.locator(`a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
-    await expect(relatedGuide).toBeVisible();
-    expect((await page.request.get(`/germany/${edition}/events/columns/christmas-market-food-guide/`)).ok()).toBe(true);
     await scrollToTop(page);
     await page.screenshot({ path: testInfo.outputPath(`cologne-${edition}-${testInfo.project.name}.png`), scale: 'css' });
   });

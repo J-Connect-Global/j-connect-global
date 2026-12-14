@@ -462,7 +462,7 @@ function normalizeLearnGermanItem(item) {
 function writeArticlePage(type, item, allItems, conversations) {
   const config = contentTypes[type];
   const publicPath = outputPathFromUrl(item.url || `/${config.publicBase}/${item.slug}/`);
-  const bodyHtml = markdownToHtml(item.markdown, { type, item, conversations, dialogueIndex: 0 });
+  const bodyHtml = markdownToHtml(item.markdown, { type, item, allItems, conversations, dialogueIndex: 0 });
   const html = renderArticlePage(type, item, bodyHtml, allItems);
   writeText(publicPath, html);
 }
@@ -505,7 +505,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-timeline-faq">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-stall-ordering">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -566,9 +566,15 @@ ${related.length > 5 ? '<a class="reader-pilot-more" href="#reader-related-artic
     </section>` : '';
 
   const beforeText = [hero, introduction, breadPoints, learnStart].filter(Boolean).join('\n');
-  const articleAppendix = illustrated ? [letterCta, relatedSections].filter(Boolean).join('\n') : '';
+  const referencesAfterRelated = item.slug === COLOGNE_MARKET_GUIDE;
+  const articleAppendix = illustrated ? [letterCta, referencesAfterRelated ? '' : relatedSections].filter(Boolean).join('\n') : '';
   const sideColumn = [desktopContents, desktopRelated].filter(Boolean).join('\n');
-  const mainAppendix = [illustrated ? '' : relatedSections, radioFacts, related.length ? renderReaderRelatedFooter(related) : ''].filter(Boolean).join('\n');
+  const mainAppendix = [
+    illustrated || referencesAfterRelated ? '' : relatedSections,
+    radioFacts,
+    related.length ? renderReaderRelatedFooter(related) : '',
+    referencesAfterRelated ? relatedSections : ''
+  ].filter(Boolean).join('\n');
   return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide reader-pilot${bread ? ' reader-pilot--bread' : ''}${compactHeader ? ' article-main--compact' : ''}">
     <nav class="reader-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="${escapeAttribute(config.hubUrl)}">${escapeHtml(config.label)}</a>${item.category && item.category !== config.label ? `<span aria-hidden="true">›</span>${escapeHtml(item.category)}` : ''}</nav>
     <div class="reader-layout${illustrated ? '' : ' article-layout'}${!desktopContents ? ' reader-layout--no-toc' : ''}${!desktopRelated ? ' reader-layout--no-related' : ''}">
@@ -646,11 +652,16 @@ function getReaderRelatedItems(item, allItems) {
     .slice(0, 6).map(({ entry }) => entry);
 }
 
-function renderReaderRelatedCard(entry, footer = false) {
+function renderReaderRelatedCard(entry, variant = 'sidebar') {
+  const footer = variant !== 'sidebar';
+  const inline = variant === 'inline';
+  const titleTag = inline ? 'strong' : 'h3';
+  const title = inline ? entry.title.split('｜')[0] : entry.title;
+  const src = getArticleImageSrc(entry, entry.type);
   const label = footer ? `<span data-reader-card-label>${escapeHtml(entry.category)}</span>` : '';
   return `<a class="${footer ? 'reader-footer-card' : 'reader-related-card'}" href="${escapeAttribute(entry.url)}" data-reader-card>
-    ${renderCardMedia(entry, entry.type, { decorative: true })}
-    <div><h3 data-reader-card-title>${escapeHtml(entry.title)}</h3><div class="reader-related-meta">${label}<time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div></div>
+    ${renderCardMedia(entry, entry.type, { decorative: true, src: inline ? getArticleThumbnailSrc(src) : src })}
+    <div><${titleTag} data-reader-card-title>${escapeHtml(title)}</${titleTag}><div class="reader-related-meta">${label}<time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div></div>
   </a>`;
 }
 
@@ -658,7 +669,7 @@ function renderReaderRelatedFooter(related) {
   return `<section class="reader-related-footer" id="reader-related-articles" aria-labelledby="reader-related-title">
       <h2 id="reader-related-title">おすすめの関連記事</h2>
       <div class="reader-related-grid">
-${indent(related.slice(0, 11).map((entry) => renderReaderRelatedCard(entry, true)).join('\n'), 8)}
+${indent(related.slice(0, 11).map((entry) => renderReaderRelatedCard(entry, 'footer')).join('\n'), 8)}
       </div>
     </section>`;
 }
@@ -1056,6 +1067,18 @@ function markdownToHtml(markdown, context) {
       const faq = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
       html.push(`<div class="cologne-faq">\n${faq}\n</div>`);
       index = end + 1;
+      continue;
+    }
+
+    const articleCard = trimmed.match(/^:::article-card ([a-z0-9-]+)$/);
+    if (articleCard) {
+      const entry = findRelatedItem(articleCard[1], context.allItems);
+      if (!entry?.published || entry.slug === context.item.slug) {
+        throw new Error(`Invalid related article card in ${context.item.slug}: ${articleCard[1]}`);
+      }
+      const credit = renderArticlePhotoCredit(getArticleImageSrc(entry, entry.type));
+      html.push(`<figure class="reader-inline-card">${renderReaderRelatedCard(entry, 'inline')}${credit ? `<figcaption class="article-image-caption">${credit}</figcaption>` : ''}</figure>`);
+      index += 1;
       continue;
     }
 
@@ -1759,6 +1782,7 @@ function isBlockStart(lines, index) {
     || /^\s*[-*]\s+/.test(lines[index])
     || /^\s*\d+\.\s+/.test(lines[index])
     || trimmed === ':::article-info'
+    || trimmed.startsWith(':::article-card ')
     || isBirdGridStart(lines, index)
     || isBreadGridStart(lines, index)
     || isTableStart(lines, index);
@@ -3276,10 +3300,9 @@ function extractSearchHeadings(markdown) {
 function searchEntryImage(item) {
   const src = getArticleImageSrc(item, item.type);
   if (!src || src === DEFAULT_IMAGE || !src.startsWith('/assets/')) return {};
-  const thumbnail = src.replace(/\.webp$/, '-480w.webp');
   const credit = articlePhotoCredits.get(src);
   return {
-    image: fs.existsSync(path.join(root, trimLeadingSlash(thumbnail))) ? thumbnail : src,
+    image: getArticleThumbnailSrc(src),
     ...(credit ? { image_credit: `${credit.source_name} / ${credit.author} / ${credit.license}` } : {})
   };
 }
@@ -3739,8 +3762,12 @@ function renderArticleImageAttributes(src, alt, className, loading = 'lazy') {
   return `src="${escapeAttribute(safeSrc)}" alt="${escapeAttribute(alt)}" class="${escapeAttribute(className)}"${dimensionAttributes} loading="${escapeAttribute(loading)}" decoding="async" data-fallback-src="${escapeAttribute(fallback)}" onerror="${escapeAttribute(onError)}"`;
 }
 
-function renderCardMedia(item, section, { decorative = false } = {}) {
-  const src = getArticleImageSrc(item, section);
+function getArticleThumbnailSrc(src) {
+  const thumbnail = src.replace(/\.webp$/, '-480w.webp');
+  return thumbnail !== src && fs.existsSync(path.join(root, trimLeadingSlash(thumbnail))) ? thumbnail : src;
+}
+
+function renderCardMedia(item, section, { decorative = false, src = getArticleImageSrc(item, section) } = {}) {
   const alt = decorative ? '' : getArticleImageAlt(item);
   return `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(src, alt, 'article-card-image')}></div>`;
 }

@@ -146,8 +146,12 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![大聖堂のゴシック建築を背景に輝くクリスマスツリーと市場の入口](/assets/images/events/cologne-dom-real-20261205.webp "① ケルン大聖堂前（ロンカリ広場）。星の飾りとツリーの向こうに、大聖堂の繊細な外観が迫ります（2023年撮影）。")
 ![大聖堂と赤い屋根の屋台が並ぶロンカリ広場](/assets/images/events/cologne-gallery-dom-1109256.webp "大聖堂と赤い屋根の屋台が並ぶロンカリ広場")
 ![大聖堂を背にした星の飾り（2025年撮影）](/assets/images/events/cologne-gallery-dom-dom-tree.webp "大聖堂を背にした星の飾り（2025年撮影）")
+![ロンカリ広場の屋台に並ぶ木製の人形（2018年撮影）](/assets/images/events/cologne-gallery-dom-wooden-ornaments.webp "ロンカリ広場の屋台に並ぶ木製の人形（2018年撮影）")
 ![大聖堂前のツリーと赤い星の飾り](/assets/images/events/cologne-gallery-dom-2256196.webp "大聖堂前のツリーと赤い星の飾り")
 ![夜空に浮かぶ大聖堂の尖塔と市場の灯り](/assets/images/events/cologne-gallery-dom-2256197.webp "夜空に浮かぶ大聖堂の尖塔と市場の灯り")
+![大聖堂前のツリーと頭上に広がる光の天幕（2018年撮影）](/assets/images/events/cologne-gallery-dom-tree-christmas-lights.webp "大聖堂前のツリーと頭上に広がる光の天幕（2018年撮影）")
+![光の天幕に包まれた大聖堂前マーケットのステージ（2014年撮影）](/assets/images/events/cologne-gallery-dom-market-stage.webp "光の天幕に包まれた大聖堂前マーケットのステージ（2014年撮影）")
+![大聖堂前マーケットの南側入口に並ぶ星飾り（2011年撮影）](/assets/images/events/cologne-gallery-dom-south-entrance.webp "大聖堂前マーケットの南側入口に並ぶ星飾り（2011年撮影）")
 :::
 
 **初めて・写真・観光｜滞在目安：60〜90分**
@@ -166,7 +170,12 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![青くライトアップされた木々とハインツェルの冬物語の華やかな入口](/assets/images/events/cologne-alter-markt-real-20261205.webp "② アルター・マルクトの「ハインツェルの冬物語」。小人の飾りや木造の屋台が、昔話のような雰囲気をつくります（2023年撮影）。")
 ![アルター・マルクトの石畳を挟んで並ぶ屋台](/assets/images/events/cologne-gallery-alter-markt-2244122.webp "アルター・マルクトの石畳を挟んで並ぶ屋台")
 ![アルター・マルクトに並んだブラシの屋台（2012年撮影）](/assets/images/events/cologne-gallery-alter-markt-alter-brush.webp "アルター・マルクトに並んだブラシの屋台（2012年撮影）")
+![屋台の灯りに囲まれたアルター・マルクトの飾り門（2026年撮影）](/assets/images/events/cologne-gallery-alter-markt-old-town-festive-arch.webp "屋台の灯りに囲まれたアルター・マルクトの飾り門（2026年撮影）")
 ![アルター・マルクトにあった小型観覧車の飾り（2013年撮影）](/assets/images/events/cologne-gallery-alter-markt-alter-wheel.webp "アルター・マルクトにあった小型観覧車の飾り（2013年撮影）")
+![色とりどりにライトアップされた木とアルター・マルクトの屋台通り](/assets/images/events/cologne-gallery-alter-markt-lantern-lit-walkway.webp "色とりどりにライトアップされた木とアルター・マルクトの屋台通り")
+![アルター・マルクトに並ぶお菓子の屋台（2012年撮影）](/assets/images/events/cologne-gallery-alter-markt-sweets-stall.webp "アルター・マルクトに並ぶお菓子の屋台（2012年撮影）")
+![古い建物に囲まれた昼間のアルター・マルクト（2012年撮影）](/assets/images/events/cologne-gallery-alter-markt-daytime-market-square.webp "古い建物に囲まれた昼間のアルター・マルクト（2012年撮影）")
+![旧市街のマーケットの門を飾る小人の人形（2021年撮影）](/assets/images/events/cologne-gallery-alter-markt-heinzel-figures.webp "旧市街のマーケットの門を飾る小人の人形（2021年撮影）")
 :::
 
 **初めて・家族・工芸品｜滞在目安：45〜60分**
@@ -183,9 +192,12 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![ケルン旧市街の屋台の間を巡るホイマルクトのスケートリンク](/assets/images/events/cologne-heumarkt-real-20261205.webp "③ ホイマルクトの屋外スケートリンク。木造の屋台と旧市街の建物に囲まれて滑る景色が、この会場の魅力です（2023年撮影）。")
 ![騎馬像のそばに広がる夕暮れのスケートリンク](/assets/images/events/cologne-gallery-heumarkt-2244123.webp "騎馬像のそばに広がる夕暮れのスケートリンク")
 ![広場に面して並ぶ木組み風の屋台](/assets/images/events/cologne-gallery-heumarkt-2244126.webp "広場に面して並ぶ木組み風の屋台")
+![ホイマルクトのスケートリンクと屋台を上から眺めた夜景（2025年撮影）](/assets/images/events/cologne-gallery-heumarkt-overhead-ice-rink.webp "ホイマルクトのスケートリンクと屋台を上から眺めた夜景（2025年撮影）")
 ![ホイマルクトの屋台通りと買い物客](/assets/images/events/cologne-gallery-heumarkt-2244125.webp "ホイマルクトの屋台通りと買い物客")
 ![ホイマルクトの照明に彩られた屋台の正面](/assets/images/events/cologne-gallery-heumarkt-2244127.webp "ホイマルクトの照明に彩られた屋台の正面")
 ![クリスマスツリーと夜のスケートリンク](/assets/images/events/cologne-gallery-heumarkt-1128617.webp "クリスマスツリーと夜のスケートリンク")
+![騎馬像の周りを回るスケーターと色鮮やかな照明（2025年撮影）](/assets/images/events/cologne-gallery-heumarkt-equestrian-statue-lights.webp "騎馬像の周りを回るスケーターと色鮮やかな照明（2025年撮影）")
+![大聖堂の尖塔が見える昼間のホイマルクトのスケートリンク（2013年撮影）](/assets/images/events/cologne-gallery-heumarkt-daytime-rink.webp "大聖堂の尖塔が見える昼間のホイマルクトのスケートリンク（2013年撮影）")
 :::
 
 **家族・スケート・年末年始｜滞在目安：45〜90分**
@@ -216,9 +228,12 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![マラコフ塔と港の水面を彩るクリスマスマーケットの灯り](/assets/images/events/cologne-harbour-real-20261205.webp "④ チョコレート博物館前の港マーケット。マラコフ塔や水面に映る灯りを楽しめます。")
 ![港マーケットの入口から見える大観覧車](/assets/images/events/cologne-gallery-harbour-4381872.webp "港マーケットの入口から見える大観覧車")
 ![電飾とツリーで彩られた港マーケットの屋台](/assets/images/events/cologne-gallery-harbour-4381875.webp "電飾とツリーで彩られた港マーケットの屋台")
+![マラコフ塔のふもとにあるグリューワインの売り場（2026年撮影）](/assets/images/events/cologne-gallery-harbour-malakoff-mulled-wine.webp "マラコフ塔のふもとにあるグリューワインの売り場（2026年撮影）")
 ![ライン川沿いに並ぶ屋台と大観覧車](/assets/images/events/cologne-gallery-harbour-4381874.webp "ライン川沿いに並ぶ屋台と大観覧車")
 ![マラコフ塔の前に並ぶ木の屋台](/assets/images/events/cologne-gallery-harbour-4381873.webp "マラコフ塔の前に並ぶ木の屋台")
 ![対岸から眺める夕暮れの港マーケット](/assets/images/events/cologne-gallery-harbour-4381876.webp "対岸から眺める夕暮れの港マーケット")
+![港の屋台を抜けた先に見えるマラコフ塔（2015年撮影）](/assets/images/events/cologne-gallery-harbour-market-and-tower.webp "港の屋台を抜けた先に見えるマラコフ塔（2015年撮影）")
+![現在の港マーケットと同じ場所で開かれた中世クリスマスマーケット（2009年撮影）](/assets/images/events/cologne-gallery-harbour-historic-chocolate-museum-market.webp "現在の港マーケットと同じ場所で開かれた中世クリスマスマーケット（2009年撮影）")
 :::
 
 **デート・子連れ・年末｜滞在目安：60〜90分（博物館を除く）**
@@ -249,7 +264,12 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![ノイマルクトの天使の市場に輝く星の照明と屋台](/assets/images/events/cologne-engel-real-20261205.webp "⑤ 天使の市場（ノイマルクト）を彩る星のイルミネーション（2013年撮影）。白い屋台の上に、幾重もの星が輝きます。")
 ![星に囲まれた「天使の市場」の光る看板](/assets/images/events/cologne-gallery-engel-4389963.webp "星に囲まれた「天使の市場」の光る看板")
 ![天使の市場のメリーゴーランド](/assets/images/events/cologne-gallery-engel-4389965.webp "天使の市場のメリーゴーランド")
+![天使の市場の木の屋台に並ぶ贈り物（2026年撮影）](/assets/images/events/cologne-gallery-engel-shop-window.webp "天使の市場の木の屋台に並ぶ贈り物（2026年撮影）")
 ![キリスト降誕を再現した天使の市場の飾り](/assets/images/events/cologne-gallery-engel-4389966.webp "キリスト降誕を再現した天使の市場の飾り")
+![星の照明が続く天使の市場の通り（2017年撮影）](/assets/images/events/cologne-gallery-engel-walkway-of-stars.webp "星の照明が続く天使の市場の通り（2017年撮影）")
+![ノイマルクト広場を埋める天使の市場の全景（2010年撮影）](/assets/images/events/cologne-gallery-engel-market-wide-view.webp "ノイマルクト広場を埋める天使の市場の全景（2010年撮影）")
+![天使の市場の空に浮かぶ小さな星と電飾の木](/assets/images/events/cologne-gallery-engel-stars-and-trees.webp "天使の市場の空に浮かぶ小さな星と電飾の木")
+![昼の天使の市場に並ぶ白い屋根の屋台（2015年撮影）](/assets/images/events/cologne-gallery-engel-white-roof-stalls.webp "昼の天使の市場に並ぶ白い屋根の屋台（2015年撮影）")
 :::
 
 **デート・贈り物・写真｜滞在目安：45〜75分**
@@ -264,9 +284,12 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![ニコラウス村の入口と光に包まれた木組み風の屋台](/assets/images/events/cologne-nikolausdorf-real-20261205.webp "⑥ ニコラウス村（ルドルフ広場）。木組み風の屋台と、色鮮やかな入口の飾りが迎えてくれます（2023年撮影）。")
 ![夕暮れのニコラウス村とハーネン門の全景](/assets/images/events/cologne-gallery-nikolausdorf-2256271.webp "夕暮れのニコラウス村とハーネン門の全景")
 ![木組み風の屋台が並ぶニコラウス村](/assets/images/events/cologne-gallery-nikolausdorf-2245166.webp "木組み風の屋台が並ぶニコラウス村")
+![ニコラウス村の屋台に並ぶ焼き栗](/assets/images/events/cologne-gallery-nikolausdorf-roasted-chestnuts.webp "ニコラウス村の屋台に並ぶ焼き栗")
 ![明かりに包まれたニコラウス村の通り](/assets/images/events/cologne-gallery-nikolausdorf-2245170.webp "明かりに包まれたニコラウス村の通り")
 ![ルドルフ広場の灯りと屋台の窓辺](/assets/images/events/cologne-gallery-nikolausdorf-2245164.webp "ルドルフ広場の灯りと屋台の窓辺")
 ![ニコラウス村の屋台を見て回る来場者](/assets/images/events/cologne-gallery-nikolausdorf-2245169.webp "ニコラウス村の屋台を見て回る来場者")
+![電飾に囲まれた「ニコラウス村」の木製看板](/assets/images/events/cologne-gallery-nikolausdorf-wooden-village-sign.webp "電飾に囲まれた「ニコラウス村」の木製看板")
+![キャンディーケーンの飾りが並ぶニコラウス村のステージ](/assets/images/events/cologne-gallery-nikolausdorf-village-stage.webp "キャンディーケーンの飾りが並ぶニコラウス村のステージ")
 :::
 
 **子連れ・家族写真｜滞在目安：45〜75分**
@@ -283,6 +306,8 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![シュタットガルテンのマーケットで輝く赤や青の星形ランタン](/assets/images/events/cologne-stadtgarten-real-20261205.webp "⑦ シュタットガルテンのマーケットで撮影された星形ランタン。色や模様の違いも、贈り物探しの楽しみです。")
 ![電飾が掛かるシュタットガルテンの屋台（2013年撮影）](/assets/images/events/cologne-gallery-stadtgarten-stadt-2.webp "電飾が掛かるシュタットガルテンの屋台（2013年撮影）")
 ![シュタットガルテンの屋台に並ぶ星形ランタン（2013年撮影）](/assets/images/events/cologne-gallery-stadtgarten-stadt-1.webp "シュタットガルテンの屋台に並ぶ星形ランタン（2013年撮影）")
+![青い光に照らされたシュタットガルテンの屋外ステージ](/assets/images/events/cologne-gallery-stadtgarten-park-stage.webp "青い光に照らされたシュタットガルテンの屋外ステージ")
+![電飾のツリーのそばに掛かるシュタットガルテンの看板](/assets/images/events/cologne-gallery-stadtgarten-park-market-sign.webp "電飾のツリーのそばに掛かるシュタットガルテンの看板")
 :::
 
 **プレゼント探し・リピーター｜滞在目安：45〜75分**
@@ -301,6 +326,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![大きなサンタクロースと池のそばの屋台](/assets/images/events/cologne-gallery-mediapark-4381848.webp "大きなサンタクロースと池のそばの屋台")
 ![ツリーの間で光るサンタクロースの飾り](/assets/images/events/cologne-gallery-mediapark-4381851.webp "ツリーの間で光るサンタクロースの飾り")
 ![夕暮れのメディアパークに並ぶ屋台と来場者](/assets/images/events/cologne-gallery-mediapark-4381850.webp "夕暮れのメディアパークに並ぶ屋台と来場者")
+![夕暮れのメディアパークに光るサンタ市場の看板と大きなサンタ像（2026年撮影）](/assets/images/events/cologne-gallery-mediapark-4381846.webp "夕暮れのメディアパークに光るサンタ市場の看板と大きなサンタ像（2026年撮影）")
 :::
 
 **体験・グループ・家族｜滞在目安：60〜90分**

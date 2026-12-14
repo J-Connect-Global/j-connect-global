@@ -363,23 +363,34 @@ jobs:
           fetch-depth: 1
 
       - name: Recheck deployment commit is current main
+        id: freshness
         shell: bash
         env:
           DEPLOY_COMMIT_SHA: ${{ inputs.commit_sha }}
         run: |
+          set -eu
           checked_out_sha="$(git rev-parse HEAD)"
+          if [[ "$checked_out_sha" != "$DEPLOY_COMMIT_SHA" ]]; then
+            echo "Checked out $checked_out_sha instead of requested commit $DEPLOY_COMMIT_SHA." >&2
+            exit 1
+          fi
           git fetch --no-tags --depth=1 origin refs/heads/main
           current_main_sha="$(git rev-parse FETCH_HEAD)"
-          if [[ "$checked_out_sha" != "$DEPLOY_COMMIT_SHA" || "$current_main_sha" != "$DEPLOY_COMMIT_SHA" ]]; then
-            echo "Refusing to deploy stale commit $DEPLOY_COMMIT_SHA; current main is $current_main_sha." >&2
-            exit 1
+          if [[ "$current_main_sha" != "$DEPLOY_COMMIT_SHA" ]]; then
+            echo "current=false" >> "$GITHUB_OUTPUT"
+            echo "Refusing to deploy stale commit $DEPLOY_COMMIT_SHA; current main is $current_main_sha." >> "$GITHUB_STEP_SUMMARY"
+            echo "Follow the Pages deployment for $current_main_sha to verify publication." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "current=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Deploy to GitHub Pages
+        if: steps.freshness.outputs.current == 'true'
         id: deployment
         uses: actions/deploy-pages@v5
 
       - name: Verify production deployment SHA manifest
+        if: steps.freshness.outputs.current == 'true'
         env:
           DEPLOY_COMMIT_SHA: ${{ inputs.commit_sha }}
           DEPLOYMENT_MANIFEST_URL: ${{ steps.deployment.outputs.page_url }}deployment-manifest.json

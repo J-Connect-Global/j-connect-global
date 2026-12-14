@@ -116,7 +116,11 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 ### ① レーマーベルク広場（Römerberg）：ツリーと木組みの旧市街 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11028,8.6822)
 
+:::market-venue-gallery
 ![レーマーベルク広場の旧市庁舎、ツリーとクリスマスマーケットの屋台](/assets/img/events/frankfurt-christmas-market-2026-guide.webp "① レーマーベルク広場。歴史ある建物の前に屋台と灯りが重なる、市場の中心風景です（2024年撮影）。")
+![レーマーベルクの木組みの建物とツリーの下に並ぶ屋台（2026年撮影）](/assets/images/events/frankfurt-market-gallery-05.webp "レーマーベルクの木組みの建物とツリーの下に並ぶ屋台（2026年撮影）")
+![レーマーベルクの電飾に彩られた回転木馬と来場者（2026年撮影）](/assets/images/events/frankfurt-market-gallery-06.webp "レーマーベルクの電飾に彩られた回転木馬と来場者（2026年撮影）")
+:::
 
 **初めて・夜景・名物｜滞在目安：40〜60分**
 
@@ -146,7 +150,10 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 ### ④ ロスマルクト広場（Roßmarkt）：高層ビルとクリスマスピラミッド [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11228,8.67669)
 
+:::market-venue-gallery
 ![ロスマルクト広場の大きなクリスマスピラミッドと高層ビル](/assets/images/events/frankfurt-rossmarkt-20261206.webp "④ ロスマルクト広場。クリスマスピラミッドと高層ビルの組み合わせが、フランクフルトらしい景色をつくります（2026年撮影）。")
+![ロスマルクトのクリスマスピラミッドを足元から見上げた景色（2026年撮影）](/assets/images/events/frankfurt-market-gallery-08.webp "ロスマルクトのクリスマスピラミッドを足元から見上げた景色（2026年撮影）")
+:::
 
 **都会の夜景・飲み物・短時間｜滞在目安：20〜35分**
 

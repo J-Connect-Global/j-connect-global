@@ -521,8 +521,9 @@ function main() {
     const publicRecord = isGeneratedPublicRecord(source);
     const catalog = publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {};
     const result = render(source, catalog, missing, key === 'index', publicRecord);
-    const galleryAsset = path.join(sourceRoot, 'assets/data/cologne-venue-galleries');
-    const galleries = key === 'events/cologne-christmas-markets-2026-guide'
+    const galleryName = source.match(/data-gallery-asset="([a-z0-9-]+)"/)?.[1];
+    const galleryAsset = galleryName && path.join(sourceRoot, 'assets/data', galleryName);
+    const galleries = galleryAsset
       ? JSON.parse(fs.readFileSync(galleryAsset + '-ja.json', 'utf8')).map(gallery => render(gallery, catalog, missing, false, false, true))
       : null;
     if (inventory) {

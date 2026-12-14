@@ -480,9 +480,13 @@ function writeArticlePage(type, item, allItems, conversations) {
   };
   const html = renderArticlePage(type, item, bodyHtml, allItems, marketAppendix);
   writeText(publicPath, html);
-  if (item.slug === COLOGNE_MARKET_GUIDE) {
-    writeText('assets/data/cologne-venue-galleries-ja.json', JSON.stringify(context.venueGalleries, null, 2) + '\n');
+  if (context.venueGalleries.length) {
+    writeText(`assets/data/${marketGalleryAsset(item.slug)}-ja.json`, JSON.stringify(context.venueGalleries, null, 2) + '\n');
   }
+}
+
+function marketGalleryAsset(slug) {
+  return slug === COLOGNE_MARKET_GUIDE ? 'cologne-venue-galleries' : `${slug}-venue-galleries`;
 }
 
 function renderArticlePage(type, item, bodyHtml, allItems, marketAppendix) {
@@ -1218,12 +1222,12 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-venue-gallery') {
+    if (christmasCities.has(context.item.slug) && [':::market-venue-gallery', ':::cologne-venue-gallery'].includes(trimmed)) {
       const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
-      if (end < 0) throw new Error('Unclosed Cologne venue gallery.');
+      if (end < 0) throw new Error(`Unclosed venue gallery in ${context.item.slug}.`);
       const photos = lines.slice(index + 1, end).filter(line => line.trim()).map(line => parseInlineArticleImage(line.trim()));
-      if (photos.length < 2 || photos.some(photo => !photo || !renderArticlePhotoCredit(photo[2]))) {
-        throw new Error('A Cologne venue gallery needs a lead and credited supporting photos.');
+      if (photos.length < 2 || photos.some(photo => !photo || !(renderArticlePhotoCredit(photo[2]) || isEditorialPhotoCaption(photo[3])))) {
+        throw new Error(`A venue gallery in ${context.item.slug} needs a lead and credited supporting photos.`);
       }
       const [lead, ...supporting] = photos;
       const previews = supporting.map((photo, position) => renderInlineArticleFigure(photo, context, 'thumbnail', {
@@ -1233,7 +1237,7 @@ function markdownToHtml(markdown, context) {
       const galleryIndex = context.venueGalleries.push(`<div class="cologne-gallery-previews">
 ${previews.join('\n')}
 </div>`) - 1;
-      html.push(`<div data-article-gallery="${galleryIndex}">
+      html.push(`<div data-article-gallery="${galleryIndex}" data-gallery-asset="${marketGalleryAsset(context.item.slug)}">
 ${renderInlineArticleFigure(lead, context)}
 </div>`);
       index = end + 1;

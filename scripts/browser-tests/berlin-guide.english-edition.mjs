@@ -129,7 +129,7 @@ for (const edition of ['ja', 'en']) {
         return Number.parseFloat(style.borderLeftWidth) >= 3 && style.borderLeftStyle !== 'none'
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Numbered venue headings should keep their accent and pale background').toBe(true);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       await expect(figure).toHaveClass(/article-inline-figure/);
       await expect(figure.locator('img')).toHaveCount(1);
       await expect(figure.locator('img')).toHaveAttribute('alt', /\S/);
@@ -225,7 +225,7 @@ for (const edition of ['ja', 'en']) {
     const mapAsset = `/assets/images/events/berlin-christmas-market-3d-winter-${edition}-20261206.webp`;
     const targets = [
       page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`),
-      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
+      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom'),
       page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first()
     ];
     const dialog = page.locator('#jc-article-image-dialog');

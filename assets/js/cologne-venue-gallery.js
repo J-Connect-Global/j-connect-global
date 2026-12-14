@@ -45,9 +45,10 @@ export function mount({ groups, dialog, toolbar, fit, showImage, enhanceTrigger,
     step(event.key === 'ArrowLeft' ? -1 : 1);
   });
 
-  async function loadThumbnails() {
+  async function loadGalleries() {
     // The local build writes these fragments with the same renderer as article figures.
-    const response = await fetch(`/assets/data/cologne-venue-galleries-${en ? 'en' : 'ja'}.json`);
+    const asset = groups[0].dataset.galleryAsset || 'cologne-venue-galleries';
+    const response = await fetch(`/assets/data/${asset}-${en ? 'en' : 'ja'}.json`);
     if (!response.ok) return;
     const galleries = await response.json();
     const sheet = document.createElement('link');
@@ -58,32 +59,37 @@ export function mount({ groups, dialog, toolbar, fit, showImage, enhanceTrigger,
       sheet.addEventListener('error', () => resolve(false), { once: true });
     });
     document.head.append(sheet);
-    if (!await styled) return;
-    for (const group of groups) {
-      const markup = galleries[group.dataset.articleGallery];
-      if (!markup) continue;
-      const template = document.createElement('template');
-      template.innerHTML = markup;
-      for (const link of template.content.querySelectorAll('a.article-inline-image-zoom')) {
-        const more = Number(link.querySelector('[data-gallery-more]')?.dataset.galleryMore);
-        const label = more ? en ? `View ${more} more photos` : `残り${more}枚の写真を見る` : '';
-        link.removeAttribute('target');
-        enhanceTrigger(link, label);
-      }
-      group.classList.add('is-gallery-ready');
-      group.append(template.content);
+    if (await styled) return galleries;
+  }
+
+  let galleryRequest;
+  async function loadThumbnails(group) {
+    galleryRequest ||= loadGalleries();
+    const galleries = await galleryRequest;
+    const markup = galleries?.[group.dataset.articleGallery];
+    if (!markup) return;
+    const template = document.createElement('template');
+    template.innerHTML = markup;
+    for (const link of template.content.querySelectorAll('a.article-inline-image-zoom')) {
+      const more = Number(link.querySelector('[data-gallery-more]')?.dataset.galleryMore);
+      const label = more ? en ? `View ${more} more photos` : `残り${more}枚の写真を見る` : '';
+      link.removeAttribute('target');
+      enhanceTrigger(link, label);
     }
+    group.classList.add('is-gallery-ready');
+    group.append(template.content);
   }
 
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
-      if (!entries.some(entry => entry.isIntersecting)) return;
-      observer.disconnect();
-      loadThumbnails().catch(() => {});
+      for (const entry of entries.filter(entry => entry.isIntersecting)) {
+        observer.unobserve(entry.target);
+        loadThumbnails(entry.target).catch(() => {});
+      }
     }, { rootMargin: '800px 0px' });
     for (const group of groups) observer.observe(group);
   } else {
-    loadThumbnails().catch(() => {});
+    for (const group of groups) loadThumbnails(group).catch(() => {});
   }
 
   return { select };

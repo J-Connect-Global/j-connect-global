@@ -99,7 +99,7 @@ for (const edition of ['ja', 'en']) {
         return Number.parseFloat(style.borderLeftWidth) >= 3 && style.borderLeftStyle !== 'none'
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'The numbered square must have the shared accent and background').toBe(true);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       if (index === 3) {
         await expect(figure.locator('img')).toHaveCount(0);
       } else {
@@ -183,7 +183,7 @@ for (const edition of ['ja', 'en']) {
     const dialog = page.locator('#jc-article-image-dialog');
     const sources = [
       page.locator(`a.article-inline-image-zoom[href="${mapAsset(edition)}"]`),
-      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
+      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom'),
       page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first()
     ];
     for (const [index, link] of sources.entries()) {

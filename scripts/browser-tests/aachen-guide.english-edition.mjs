@@ -128,7 +128,7 @@ for (const edition of ['ja', 'en']) {
         return Number.parseFloat(style.borderLeftWidth) >= 3 && style.borderLeftStyle !== 'none'
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       })).toBe(true);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       if (index === 2) {
         await expect(figure.locator('img')).toHaveCount(0);
       } else {
@@ -265,7 +265,7 @@ for (const edition of ['ja', 'en']) {
     const tabs = context.pages().length;
     const targets = [
       page.locator(`a.article-inline-image-zoom[href="${mapAsset(edition)}"]`),
-      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
+      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom'),
       page.locator(`a.article-inline-image-zoom[href="${portraitAsset}"]`),
       page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first(),
       page.locator(`a.article-inline-image-zoom[href="${muensterAsset}"]`)

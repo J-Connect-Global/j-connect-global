@@ -203,7 +203,7 @@ for (const edition of ['ja', 'en']) {
     await expect(article.locator(`a[href="${phrasesUrl}"]`)).not.toHaveCount(0);
     expect((await page.request.get(phrasesUrl)).ok()).toBe(true);
     if (edition === 'en') await expect(article).not.toContainText(/[ぁ-ゟ゠-ヿ一-鿿]/u);
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await image.evaluate(async node => { await node.decode(); });

@@ -520,9 +520,9 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-market-guides">' : ''}${christmasVisit || christmasFood ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE || christmasFood ? 'cologne-market-details.css?v=20261214-inline-audio' : 'market-city-guide.css?v=20261214-market-guides'}">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-market-guides">' : ''}${christmasVisit ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'cologne-market-details.css?v=20261214-inline-audio' : 'market-city-guide.css?v=20261214-market-guides'}">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}${christmasFood ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
 </head>
@@ -772,7 +772,7 @@ function shouldRenderArticleHeroFigure(item) {
 }
 
 function renderArticleExtraScripts(type, item) {
-  if ([COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug)) {
+  if (item.slug === COLOGNE_MARKET_GUIDE) {
     return '<script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n<script src="/assets/js/cologne-market-visit.js?v=20261214-inline-audio" defer></script>';
   }
   if (christmasCities.has(item.slug)) {
@@ -780,6 +780,9 @@ function renderArticleExtraScripts(type, item) {
   }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
     return '<script src="/assets/js/german-news-learning.js"></script>';
+  }
+  if (item.slug === CHRISTMAS_FOOD_GUIDE) {
+    return '<script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n<script src="/assets/js/cologne-market-visit.js?v=20261214-inline-audio" defer></script>';
   }
   return '';
 }

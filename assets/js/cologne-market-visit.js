@@ -39,22 +39,30 @@
     const locale = english ? 'en-GB' : 'ja-JP';
     const dayMs = 86_400_000;
     const dayNumber = iso => Date.parse(iso + 'T00:00:00Z') / dayMs;
-    const periods = JSON.parse(schedule.dataset.cologneSchedule).map(({ start, end, closed, opensAt, exceptions = [] }) => ({
-      start: dayNumber(start), end: dayNumber(end), closures: closed.map(dayNumber), opensAt, exceptions
+    const rows = JSON.parse(schedule.dataset.cologneSchedule).map(({ periods, exceptions, ...row }) => ({
+      ...row,
+      periods: periods.map(([start, end]) => [dayNumber(start), dayNumber(end)]),
+      exceptions: new Map(exceptions.map(([date, value]) => [dayNumber(date), value]))
     }));
-    const first = Math.min(...periods.map(period => period.start));
-    const last = Math.max(...periods.map(period => period.end));
+    const ranges = rows.flatMap(row => row.periods);
+    const first = Math.min(...ranges.map(([start]) => start));
+    const last = Math.max(...ranges.map(([, end]) => end));
     const monday = first - (new Date(first * dayMs).getUTCDay() + 6) % 7;
     const visibleDays = last - monday + 1;
     const position = day => day - monday + 1;
     const days = Array.from({ length: visibleDays }, (_, index) => new Date((monday + index) * dayMs));
-    const totensonntagDate = '2026-11-22';
-    const totensonntag = dayNumber(totensonntagDate);
-    const afterChristmas = dayNumber(totensonntagDate.slice(0, 4) + '-12-26');
-    const christmas = [...new Set(periods.flatMap(period => period.closures))].filter(day => {
-      const date = days[day - monday];
-      return date.getUTCMonth() === 11 && [24, 25].includes(date.getUTCDate());
-    }).sort((a, b) => a - b);
+    const year = days[0].getUTCFullYear();
+    const totensonntag = dayNumber(`${year}-11-22`);
+    const afterChristmas = dayNumber(`${year}-12-26`);
+    const christmas = [24, 25].map(day => dayNumber(`${year}-12-${day}`)).filter(day =>
+      rows.some(row => row.exceptions.get(day)?.[0] === 'closed'));
+    const statusLabels = {
+      closed: [ '×', english ? 'Closed all day' : '終日休業' ],
+      opening: [ '◆', english ? 'Opens at' : '開場時間変更' ],
+      short: [ '◆', english ? 'Shorter hours' : '短縮営業' ],
+      changed: [ '◇', english ? 'Special hours' : '特別営業時間' ],
+      pending: [ '?', english ? 'Special hours unconfirmed' : '特別営業時間未確認' ]
+    };
 
     function add(parent, tag, className = '', label = '') {
       const element = document.createElement(tag);
@@ -68,11 +76,14 @@
       const closed = add(parent, 'span', 'cologne-timeline-closed');
       closed.style.gridColumn = position(day);
       closed.setAttribute('aria-hidden', 'true');
+      closed.dataset.date = days[day - monday].toISOString().slice(0, 10);
     }
 
-    function addExceptionMarker(track, type, symbol, label, day = totensonntag) {
+    function addExceptionMarker(track, type, symbol, label, day, status) {
       const marker = add(track, 'span', `cologne-timeline-marker cologne-timeline-marker--${type}`, symbol);
       marker.style.gridColumn = position(day);
+      marker.dataset.date = days[day - monday].toISOString().slice(0, 10);
+      marker.dataset.status = status;
       marker.title = label;
       marker.setAttribute('role', 'img');
       marker.setAttribute('aria-label', label);
@@ -86,6 +97,7 @@
     }
 
     chart.style.setProperty('--timeline-days', visibleDays);
+    chart.style.setProperty('--timeline-track-min', `${visibleDays * 8}px`);
     const months = chart.querySelector('.cologne-timeline-months');
     const weeks = chart.querySelector('.cologne-timeline-weeks');
     christmas.forEach(day => addClosure(weeks, day));
@@ -97,15 +109,19 @@
       const nextMonth = days.findIndex((entry, offset) => offset > index && entry.getUTCMonth() !== date.getUTCMonth());
       const monthSpan = (nextMonth < 0 ? visibleDays : nextMonth) - index;
       const year = date.getUTCFullYear() === days[0].getUTCFullYear() ? {} : { year: 'numeric' };
-      const label = new Intl.DateTimeFormat(locale, { month: 'long', ...year, timeZone: 'UTC' }).format(date);
-      add(months, 'span', '', label).style.gridColumn = `${index + 1} / span ${monthSpan}`;
+      const full = new Intl.DateTimeFormat(locale, { month: 'long', ...year, timeZone: 'UTC' }).format(date);
+      const short = english ? new Intl.DateTimeFormat(locale, { month: 'short', timeZone: 'UTC' }).format(date) : `${date.getUTCMonth() + 1}月`;
+      const label = add(months, 'span', '', monthSpan < 6 ? short : full);
+      label.title = full;
+      label.setAttribute('aria-label', full);
+      label.style.gridColumn = `${index + 1} / span ${monthSpan}`;
     }
-    if (periods.some(period => period.closures.includes(totensonntag) || period.opensAt[totensonntagDate])) {
+    if (rows.some(row => row.exceptions.has(totensonntag))) {
       const label = add(weeks, 'span', 'cologne-timeline-holiday-label cologne-timeline-november-label', english ? '22 Nov' : '11/22');
       label.style.left = `${(position(totensonntag) - .5) / visibleDays * 100}%`;
       const summary = schedule.querySelector('.cologne-timeline-exceptions');
       add(summary, 'strong', '', english ? '22 Nov (Totensonntag)' : '11/22（日・Totensonntag）');
-      const closed = periods.flatMap((period, index) => period.closures.includes(totensonntag)
+      const closed = rows.flatMap((row, index) => row.exceptions.get(totensonntag)?.[0] === 'closed'
         ? [String.fromCharCode(0x2460 + index)] : []);
       if (closed.length) {
         const note = add(summary, 'span', 'cologne-timeline-status cologne-timeline-status--closed');
@@ -113,9 +129,9 @@
         add(note, 'span', '', english ? `Closed all day ${closed.join(' ')}` : `終日休業 ${closed.join(' ')}`);
       }
       const openings = new Map();
-      for (const [index, period] of periods.entries()) {
-        const time = period.opensAt[totensonntagDate];
-        if (!time) continue;
+      for (const [index, row] of rows.entries()) {
+        const [type, time] = row.exceptions.get(totensonntag) || [];
+        if (!['opening', 'short', 'changed'].includes(type) || !time?.match(/^\d{2}:\d{2}$/)) continue;
         const names = openings.get(time) || [];
         names.push(String.fromCharCode(0x2460 + index));
         openings.set(time, names);
@@ -128,165 +144,66 @@
     }
 
     if (christmas.length) {
-      const text = national ? (english ? 'Christmas dates' : 'クリスマス前後') : (english ? 'Closed 24–25 Dec' : '12/24・25 休業');
+      const dates = christmas.map(day => days[day - monday].getUTCDate()).join('–');
+      const text = national ? (english ? 'Christmas dates' : 'クリスマス前後')
+        : (english ? `Closures ${dates} Dec` : `12/${dates.replace('–', '・')} 休業`);
       const label = add(weeks, 'span', 'cologne-timeline-holiday-label', text);
       label.style.left = `${(position(christmas[0]) - .5 + (christmas.length - 1) / 2) / visibleDays * 100}%`;
     }
 
     const timetableRows = schedule.querySelectorAll('#cologne-schedule-table tbody tr');
-    for (const [index, { start, end, closures, opensAt, exceptions }] of periods.entries()) {
+    for (const [index, { periods, exceptions, limited, label }] of rows.entries()) {
       const source = timetableRows[index];
       const row = body.insertRow();
       const longName = source.cells[0].textContent.trim();
       const shortName = national ? source.querySelector('[data-market-name]').textContent.trim()
-        : index === 3 ? (english ? '④ Harbour Market' : '④ 港マーケット') : longName.split(/[（(]/)[0].trim();
+        : label?.[english ? 'en' : 'ja'] || longName.split(/[（(]/)[0].trim();
       const name = add(row, 'th', '', shortName);
       name.scope = 'row';
       name.id = `cologne-timeline-venue-${index + 1}`;
       const track = add(row.insertCell(), 'div', 'cologne-timeline-track');
-      for (const day of new Set([...christmas, ...closures])) addClosure(track, day);
+      for (const [day, [status]] of exceptions) {
+        if (status === 'closed') addClosure(track, day);
+      }
 
       function addBar(first, last) {
         const begin = days[first - monday];
         const finish = days[last - monday];
-        const late = national ? first >= afterChristmas : first > christmas.at(-1);
-        const bar = add(track, 'span', late ? 'cologne-timeline-bar cologne-timeline-bar--late' : 'cologne-timeline-bar');
+        const late = first >= afterChristmas;
+        const bar = add(track, 'span', 'cologne-timeline-bar'
+          + (late ? ' cologne-timeline-bar--late' : '') + (limited ? ' market-timeline-limited' : ''));
         bar.style.gridColumn = `${position(first)} / ${position(last + 1)}`;
-        bar.title = `${shortDate(begin)}–${shortDate(finish)}`;
+        bar.title = first === last ? shortDate(begin) : `${shortDate(begin)}–${shortDate(finish)}`;
+        bar.dataset.from = begin.toISOString().slice(0, 10);
+        bar.dataset.to = finish.toISOString().slice(0, 10);
         bar.setAttribute('role', 'img');
         bar.setAttribute('aria-label', bar.title);
-        addTime(bar, begin).setAttribute('aria-hidden', 'true');
-        if (late) addTime(bar, finish).setAttribute('aria-hidden', 'true');
+        if (last - first >= 3) addTime(bar, begin).setAttribute('aria-hidden', 'true');
+        if (late && last - first >= 7) addTime(bar, finish).setAttribute('aria-hidden', 'true');
       }
 
-      let left = start;
-      for (const closed of [...closures.sort((a, b) => a - b), end + 1]) {
-        if (closed > left) {
-          if (national && left < afterChristmas && closed > afterChristmas) {
-            addBar(left, afterChristmas - 1);
-            addBar(afterChristmas, closed - 1);
-          } else {
-            addBar(left, closed - 1);
-          }
+      for (const [start, end] of periods) {
+        let open = start;
+        for (let day = start; day <= end + 1; day++) {
+          const unavailable = ['closed', 'pending'].includes(exceptions.get(day)?.[0]);
+          if (day !== end + 1 && day !== afterChristmas && !unavailable) continue;
+          if (open < day) addBar(open, day - 1);
+          open = day + Number(unavailable);
         }
-        left = closed + 1;
       }
-      if (closures.includes(totensonntag)) {
-        addExceptionMarker(track, 'closed', '×', english ? 'Closed all day on 22 November' : '11月22日は終日休業');
+      for (const [day, [type, time]] of exceptions) {
+        if (type === 'closed' && day !== totensonntag) continue;
+        const status = statusLabels[type];
+        if (!status) continue;
+        const [symbol, text] = status;
+        const date = shortDate(days[day - monday]);
+        const label = `${date} ${text}${time ? ' ' + time : ''}`;
+        addExceptionMarker(track, type === 'closed' ? 'closed' : 'opening', symbol, label, day, type);
       }
-      const opening = opensAt[totensonntagDate];
-      if (opening) {
-        addExceptionMarker(track, 'opening', '◆', english ? `Opens at ${opening} on 22 November` : `11月22日は${opening}開場`);
-      }
-      if (national) {
-        for (const [date, [type, time]] of exceptions) {
-          if (type !== 'short' && type !== 'changed') continue;
-          const day = dayNumber(date);
-          const label = english ? `Special hours on ${date}` : `${date} 特別営業時間`;
-          addExceptionMarker(track, 'opening', '◆', time ? `${label} ${time}` : label, day);
-        }
-      } else {
+      if (!national) {
         const mapLink = source.cells[3].querySelector('a').cloneNode(true);
         mapLink.setAttribute('aria-describedby', name.id);
         row.insertCell().append(mapLink);
-      }
-    }
-  }
-
-  function renderCityTimeline(schedule) {
-    const rows = JSON.parse(schedule.dataset.marketSchedule);
-    const chart = schedule.querySelector('.cologne-timeline');
-    const timetable = schedule.querySelectorAll('.market-city-hours tbody tr');
-    const dayMs = 86_400_000;
-    const dayNumber = iso => Date.parse(iso + 'T00:00:00Z') / dayMs;
-    const dateForDay = day => new Date(day * dayMs);
-    const isoForDay = day => dateForDay(day).toISOString().slice(0, 10);
-    const ranges = rows.flatMap(row => row.periods);
-    const first = Math.min(...ranges.map(([start]) => dayNumber(start)));
-    const last = Math.max(...ranges.map(([, end]) => dayNumber(end)));
-    const monday = first - (dateForDay(first).getUTCDay() + 6) % 7;
-    const visibleDays = last - monday + 1;
-    const position = day => day - monday + 1;
-    const english = document.documentElement.lang === 'en';
-    const locale = english ? 'en-GB' : 'ja-JP';
-    const monthFormat = new Intl.DateTimeFormat(locale, { month: 'short', year: 'numeric', timeZone: 'UTC' });
-    const shortFormat = new Intl.DateTimeFormat(locale, { month: 'numeric', day: 'numeric', timeZone: 'UTC' });
-    const afterChristmas = dayNumber(`${dateForDay(first).getUTCFullYear()}-12-26`);
-    chart.style.setProperty('--timeline-days', visibleDays);
-
-    function add(parent, tag, className = '', label = '') {
-      const element = document.createElement(tag);
-      element.className = className;
-      element.textContent = label;
-      parent.append(element);
-      return element;
-    }
-
-    const months = chart.querySelector('.cologne-timeline-months');
-    const weeks = chart.querySelector('.cologne-timeline-weeks');
-    for (let day = monday; day <= last; day += 7) {
-      const label = add(weeks, 'time', '', shortFormat.format(dateForDay(day)));
-      label.dateTime = isoForDay(day);
-      label.style.gridColumn = `${position(day)} / span ${Math.min(7, last - day + 1)}`;
-    }
-    for (let day = monday; day <= last;) {
-      const date = dateForDay(day);
-      const next = Date.UTC(date.getUTCFullYear(), date.getUTCMonth() + 1, 1) / dayMs;
-      add(months, 'span', '', monthFormat.format(date)).style.gridColumn = `${position(day)} / ${position(Math.min(last + 1, next))}`;
-      day = next;
-    }
-
-    const statusLabels = new Map([...schedule.querySelectorAll('.cologne-timeline-legend .market-status')].map(status =>
-      [status.className.split('--').at(-1), status.textContent.trim()]));
-    for (const [index, { periods, limited, events }] of rows.entries()) {
-      const source = timetable[index];
-      const row = chart.tBodies[0].insertRow();
-      const name = add(row, 'th', '', source.cells[0].textContent.trim());
-      name.scope = 'row';
-      const track = add(row.insertCell(), 'div', 'cologne-timeline-track');
-      const exceptionList = source.querySelector('.market-schedule-exceptions');
-      const map = source.cells[4].querySelector('a').cloneNode(true);
-      row.insertCell().append(map);
-
-      function addBar(start, end) {
-        const late = start >= afterChristmas;
-        const style = late ? ' cologne-timeline-bar--late' : '';
-        const bar = add(track, 'span', 'cologne-timeline-bar' + style + (limited ? ' market-timeline-limited' : ''));
-        bar.style.gridColumn = `${position(start)} / ${position(end + 1)}`;
-        const dates = start === end ? isoForDay(start) : `${isoForDay(start)} – ${isoForDay(end)}`;
-        const flags = [limited && statusLabels.get('limited'), late && statusLabels.get('late')].filter(Boolean).join(' · ');
-        bar.title = flags ? `${dates} · ${flags}` : dates;
-        bar.setAttribute('role', 'img');
-        bar.setAttribute('aria-label', bar.title);
-        bar.dataset.from = isoForDay(start);
-        bar.dataset.to = isoForDay(end);
-        if (end - start >= 5) add(bar, 'span', '', shortFormat.format(dateForDay(start))).setAttribute('aria-hidden', 'true');
-      }
-
-      for (const [from, to] of periods) {
-        const start = dayNumber(from);
-        const end = dayNumber(to);
-        let runStart = start;
-        for (let day = start; day <= end + 1; day++) {
-          const interruption = ['closed', 'pending'].includes(events[isoForDay(day)]?.[0]);
-          if (day !== end + 1 && day !== afterChristmas && !interruption) continue;
-          if (runStart < day) addBar(runStart, day - 1);
-          runStart = day + Number(interruption);
-        }
-      }
-      for (const [date, [type, time]] of Object.entries(events)) {
-        const label = statusLabels.get(type);
-        const marker = add(track, 'span', `cologne-timeline-marker market-timeline-marker market-status--${type}`, label.split(' ')[0]);
-        marker.style.gridColumn = position(dayNumber(date));
-        marker.title = `${date} ${label}${time ? ' ' + time : ''}`;
-        marker.setAttribute('role', 'img');
-        marker.setAttribute('aria-label', marker.title);
-        marker.dataset.date = date;
-      }
-      if (exceptionList) {
-        const details = add(name, 'details', 'market-timeline-details');
-        add(details, 'summary', '', english ? 'Exceptions' : '例外日');
-        details.append(exceptionList.cloneNode(true));
       }
     }
   }
@@ -366,31 +283,12 @@
     wireTabs(schedule);
   }
 
-  const citySchedule = document.querySelector('[data-market-schedule]');
-  if (citySchedule) {
-    renderCityTimeline(citySchedule);
-    wireTabs(citySchedule);
-  }
-
   const map = document.querySelector('[data-cologne-map]');
   if (map) {
     showPinInImagePreview(map);
     const media = map.querySelector('[data-map-media]');
-    const picker = map.querySelector('[data-market-map-picker]');
-    picker?.addEventListener('change', () => {
-      const coords = picker.value;
-      const frame = media.querySelector('iframe');
-      const embedUrl = new URL(frame?.src || media.dataset.src);
-      embedUrl.searchParams.set('q', coords);
-      media.dataset.src = embedUrl.href;
-      if (frame) frame.src = embedUrl.href;
-      const link = map.querySelector('[data-map-external]');
-      const externalUrl = new URL(link.href);
-      externalUrl.searchParams.set('query', coords);
-      link.href = externalUrl.href;
-    });
     wireTabs(map, mode => {
-      if (mode !== 1 || media.firstElementChild) return;
+      if (mode !== 1 || !media || media.firstElementChild) return;
       const frame = document.createElement('iframe');
       frame.title = media.getAttribute('aria-label');
       frame.loading = 'lazy';
@@ -401,6 +299,14 @@
       frame.src = source.href;
       media.append(frame);
     });
+  }
+
+  for (const image of document.querySelectorAll('.cologne-food-figure img')) {
+    const zoom = document.createElement('a');
+    zoom.className = 'article-inline-image-zoom';
+    zoom.href = image.getAttribute('src');
+    image.replaceWith(zoom);
+    zoom.append(image);
   }
 
   const video = document.querySelector('[data-cologne-video]');

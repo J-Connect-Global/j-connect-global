@@ -100,16 +100,9 @@ image_credit: "Leonhard Lenz"
 西側の②宮殿前と④記念教会前、中心部の①ジャンダルメンマルクトと③赤の市庁舎前、北東側の⑤ルチア市に分かれます。下のイラストは縮尺を表していません。会場間の正確な距離や経路は表中のGoogleマップで確認し、離れた会場には公共交通での移動時間を確保してください。
 
 :::market-map
-![ベルリンの5会場の位置関係を描いた雪景色の立体イラスト。①ジャンダルメンマルクト、②シャルロッテンブルク宮殿前、③赤の市庁舎前、④記念教会前、⑤ルチア・クリスマス市](/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![ベルリンの5会場の位置関係を描いた雪景色の立体イラスト。①ジャンダルメンマルクト、②シャルロッテンブルク宮殿前、③赤の市庁舎前、④記念教会前、⑤ルチア・クリスマス市](/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-| 番号・会場 | 最寄り駅・停留所 | 駅からの徒歩目安・地図 |
-| --- | --- | --- |
-| ① ジャンダルメンマルクト | U2/U6 Stadtmitte、U2 Hausvogteiplatz | 3〜7分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.51361,13.39229) |
-| ② シャルロッテンブルク宮殿前 | M45 Schloss Charlottenburg、Luisenplatz/Schloss Charlottenburg | 2〜5分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.52006,13.29526) |
-| ③ 赤の市庁舎前 | U5 Rotes Rathaus、S/U Alexanderplatz | Rotes Rathausから2〜5分、Alexanderplatzから5〜10分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.5196,13.40684) |
-| ④ 記念教会前 | S/U Zoologischer Garten、U1/U9 Kurfürstendamm | 3〜7分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.50488,13.33524) |
-| ⑤ ルチア・クリスマス市 | U2 Eberswalder Straße、トラム12・M1・M10 | 5〜8分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.53929,13.41371) |
 
 徒歩は入口や信号待ちで変わる編集部目安です。地図のピンは会場の代表地点で、入場口を示すものではありません。[BVGのU2](https://www.bvg.de/de/verbindungen/linienuebersicht/u2)と[M45](https://www.bvg.de/de/verbindungen/linienuebersicht/m45)、各会場の公式アクセスで当日の工事・迂回を確認してください。地理データの利用条件は[OpenStreetMap](https://www.openstreetmap.org/copyright)に従います。
 
@@ -124,6 +117,8 @@ image_credit: "Leonhard Lenz"
 | ③ 赤の市庁舎前 | 空飛ぶサンタ、観覧車とスケート | 3/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=52.5196,13.40684) |
 | ④ 記念教会前 | 記念教会と西側の買い物街。元日まで | 3/3 | 2/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=52.50488,13.33524) |
 | ⑤ ルチア・クリスマス市 | レンガの中庭で北欧の飲み物・料理と工芸 | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=52.53929,13.41371) |
+
+:::market-video
 
 ### ① ジャンダルメンマルクト（Gendarmenmarkt）：白いテントの工芸市 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.51361,13.39229)
 
@@ -210,6 +205,10 @@ image_credit: "Leonhard Lenz"
 ベルリンで会場ならではの味を選ぶなら⑤のルチア市へ。グロギ、ヘラジカのソーセージ、フィンランド風ワッフルは公式の出店一覧で確認できます。
 
 贈り物なら①のガラス・木工・アクセサリー、②の木のおもちゃや陶器、⑤の北欧の小人飾り・紙の星・ウール小物が候補です。見た目だけでなく、大きさや割れやすさも考えて選ぶと持ち帰りやすくなります。関連記事：[グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)／[クリスマスマーケットの屋台グルメ](/germany/ja/events/columns/christmas-market-food-guide/)
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![ルチア市のフィンランド風ワッフル](/assets/images/events/christmas-food/waffel.webp) | ルチア市のフィンランド風ワッフル | ⑤の北欧風の市で案内されるおやつ。写真はワッフルの一般的なイメージ。 | [ルチア市の主催者](https://www.lucia-weihnachtsmarkt.de/) |
 
 ### クリスマスマーケットの定番
 

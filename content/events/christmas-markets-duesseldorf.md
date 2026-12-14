@@ -94,18 +94,9 @@ image_credit: "Düsseldorf Tourismus"
 7スポットはすべて**ライン川の東岸**にあります。①はブルク広場の観覧車、②〜⑦が6つのマーケットです。②の川沿いと③の旧市街から、東へ④〜⑥、ケーニヒスアレー沿いに⑦が広がります。本文の①〜⑦は地図と共通で、スケートリンクは⑦の近くにあります。
 
 :::market-map
-![デュッセルドルフの観覧車①とクリスマスマーケット②〜⑦、ライン川、スケートリンクの位置関係](/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は下表の地図リンクをご利用ください。")
+![デュッセルドルフの観覧車①とクリスマスマーケット②〜⑦、ライン川、スケートリンクの位置関係](/assets/images/events/duesseldorf-christmas-market-3d-winter-numbered-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は各会場の見出しの地図アイコンをご利用ください。")
 :::
 
-| 番号・スポット | エリア・目印 | 最寄り駅の候補 | 地図 |
-| --- | --- | --- | --- |
-| ① ブルク広場・観覧車 | Burgplatz | Heinrich-Heine-Allee | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.227027358533,6.7712849378586) |
-| ② ロンカリの川沿いマーケット | ブルク広場〜旧港の遊歩道 | Heinrich-Heine-Allee | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.226923,6.771376) |
-| ③ 旧市街マーケット | 市庁舎前のMarktplatzとFlinger Straße | Heinrich-Heine-Allee | [市庁舎前の地図](https://www.google.com/maps/search/?api=1&query=51.225808,6.772028) |
-| ④ メルヘンマーケット | Schadowplatz | Schadowstraße | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.22633,6.78037) |
-| ⑤ ケーボーゲンのマーケット | Jan-Wellem-PlatzとGustaf-Gründgens-Platz周辺 | Schadowstraße | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.2276,6.7834) |
-| ⑥ シャドー通りマーケット | Schadowstraße | Schadowstraße | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.22664,6.7835) |
-| ⑦ ウィンター・ヴィレッジ | Königsallee、Corneliusplatz〜Girardetbrücke方面 | Heinrich-Heine-Allee / Schadowstraße | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.22528,6.77929) |
 
 地図リンクは会場の代表地点です。③は市庁舎前とフリンガー通り、⑤は複数の広場にまたがるため、ピンだけで会場全体を判断しないでください。初めてなら、観光局が案内する**ハインリヒ・ハイネ・アレー駅（Heinrich-Heine-Allee）**を出発点にすると、旧市街と東側の会場を組み合わせやすくなります。
 
@@ -122,6 +113,8 @@ image_credit: "Düsseldorf Tourismus"
 | ⑤ ケーボーゲンのマーケット | グリュートゥルムヒェン、子ども向け企画と紙の星 | 2/3 | 3/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=51.2276,6.7834) |
 | ⑥ シャドー通りマーケット | 繁華街の青い屋台で名入れグラス | 2/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22664,6.7835) |
 | ⑦ ウィンター・ヴィレッジ | ケーニヒスアレーの並木と食事、近くにスケート | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22528,6.77929) |
+
+:::market-video
 
 ### ① ブルク広場・観覧車（Burgplatz / Wheel of Vision）：ライン川と旧市街を一望 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.227027358533,6.7712849378586)
 
@@ -203,7 +196,7 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ⑦ ウィンター・ヴィレッジ（The Winter Village）：ケーニヒスアレーの光と食をゆっくり [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22528,6.77929)
 
-![ウィンター・ヴィレッジ会場周辺のケーニヒスアレーで、運河と並木の向こうに見える光のドーム](/assets/images/events/duesseldorf-winter-village-wide-real-20261206.webp "⑦ 会場周辺のケーニヒスアレー（Königsallee）。運河と並木、光のドームを望む（撮影年不明）。")
+![ウィンター・ヴィレッジの看板とイルミネーションを撮影する来場者](/assets/images/events/duesseldorf-winter-village-visitors.webp "⑦ ウィンター・ヴィレッジの入口で、来場者が看板や会場の灯りを撮影しています（撮影年未確認）。")
 
 **デート・友人・食事｜滞在目安：45〜75分**
 
@@ -237,6 +230,10 @@ image_credit: "Düsseldorf Tourismus"
 先にデュッセルドルフの川沿いへ。②では、ロンカリが地元の市場向けに特別に仕立てたファルツ産のビオ・グリューワインと、ライベクーヘンを楽しめます。
 
 お土産は、⑤の手作りの紙の星、⑥の名入れグラス、③の街をモチーフにした小物など。割れ物は持ち帰る方法も考えて選ぶと、旅の後も長く使えます。[グリューワインとカップの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)もどうぞ。
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![ロンカリのビオ・グリューワイン](/assets/images/events/cologne-food-gluehwein-ai-20261205.webp) | ロンカリのビオ・グリューワイン | ②のライン川沿い。パラティネート産ワインを使った主催者独自の一杯。 | [ロンカリの飲食案内](https://weihnachtspromenade.de/) |
 
 ### クリスマスマーケットの定番
 

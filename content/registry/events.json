@@ -6199,7 +6199,7 @@
     "id": "E021",
     "content_type": "event",
     "category": "季節行事",
-    "title": "ケルンのクリスマスマーケット2026",
+    "title": "ケルンのクリスマスマーケット完全ガイド",
     "summary": "ケルンのクリスマスマーケット2026は大聖堂前が12月23日まで、ホイマルクトは2027年1月10日まで。9会場の営業時間、Google マップ、中央駅からの行き方、徒歩コースを紹介。",
     "official_sources": [
       {
@@ -6342,7 +6342,7 @@
       "last_reviewed_at": "2026-12-04",
       "next_review_due": "2026-12-23"
     },
-    "meta_title": "ケルンのクリスマスマーケット2026｜日程・会場マップ・回り方"
+    "meta_title": "ケルンのクリスマスマーケット完全ガイド｜2026年の日程・会場マップ・回り方"
   },
   {
     "slug": "aachen-christmas-market-2026-guide",
@@ -6505,13 +6505,13 @@
     "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "official_url": "https://aachenweihnachtsmarkt.de/",
-    "image": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
-    "image_alt": "大きなプリンテン人形と看板が迎えるアーヘン・クリスマスマーケットの入口",
-    "image_caption": "市庁舎前広場のクリスマスマーケット入口（2026年撮影）。",
-    "image_credit": "Grunpfnul / CC BY-SA 4.0",
+    "image": "/assets/img/events/aachen-katschhof-market-2026-hero.webp",
+    "image_alt": "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。",
+    "image_caption": "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。",
+    "image_credit": "Corradox",
     "url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "markdown_path": "/content/events/aachen-christmas-market-2026-guide.md",
-    "image_url": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+    "image_url": "/assets/img/events/aachen-katschhof-market-2026-hero.webp",
     "home_visible": true,
     "home_order": 6,
     "hub_visible": true,
@@ -7302,7 +7302,7 @@
     "id": "E032",
     "url": "/germany/ja/events/dresden-striezelmarkt-2026-guide/",
     "markdown_path": "/content/events/dresden-striezelmarkt-2026-guide.md",
-    "image_url": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+    "image_url": "/assets/img/events/dresden-altmarkt-market-2024-hero.webp",
     "home_visible": true,
     "home_order": 13,
     "hub_visible": true,
@@ -7416,12 +7416,12 @@
         "url": "https://www.dvb.de/de-de/meta/aktuelle-meldungen/adventsverkehr-2026"
       }
     ],
-    "image": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
-    "image_alt": "灯りがともるアルトマルクトのシュトリーツェルマルクトを見下ろす夕景",
+    "image": "/assets/img/events/dresden-altmarkt-market-2024-hero.webp",
+    "image_alt": "ドレスデンのアルトマルクトに並ぶシュトリーツェルマルクトの屋台と来場者（2024年11月30日撮影）。",
     "next_review": "2026-12-23",
     "source_type": "manual",
-    "image_caption": "灯りが広がるアルトマルクト。シュトレンと木工の伝統が息づくシュトリーツェルマルクトを、広場の全景で眺めます（2009年撮影）。",
-    "image_credit": "Striezelmarkt 2009 00950 — LH DD/Dittrich (© LHD/Dittrich), CC BY-SA 3.0"
+    "image_caption": "ドレスデンのアルトマルクトに並ぶシュトリーツェルマルクトの屋台と来場者（2024年11月30日撮影）。",
+    "image_credit": "Bybbisch94"
   },
   {
     "slug": "nrw-christmas-market-day-trips-2026",
@@ -8499,9 +8499,9 @@
       "last_reviewed_at": "2026-12-07",
       "next_review_due": "2026-12-18"
     },
-    "image": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",
-    "image_url": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",
-    "image_alt": "雪の降る夕暮れ、木製の屋台とイルミネーションを楽しむ家族を描いたノイスのクリスマスマーケットのAI生成イメージ",
+    "image": "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp",
+    "image_url": "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp",
+    "image_alt": "ノイスのミュンスター広場のクリスマスマーケット。聖堂を背景に屋台を巡る来場者（2007年12月撮影）。",
     "content_type": "event"
   },
   {

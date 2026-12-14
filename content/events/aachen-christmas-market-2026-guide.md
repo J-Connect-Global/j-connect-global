@@ -82,10 +82,10 @@ updated_at: "2026-12-06"
 last_verified: "2026-12-06"
 canonical_url: "/germany/ja/events/aachen-christmas-market-2026-guide/"
 official_url: "https://aachenweihnachtsmarkt.de/"
-image: "/assets/img/events/aachen-christmas-market-real-20261206.webp"
-image_alt: "大きなプリンテン人形と看板が迎えるアーヘン・クリスマスマーケットの入口"
-image_caption: "市庁舎前広場のクリスマスマーケット入口（2026年撮影）。"
-image_credit: "Grunpfnul / CC BY-SA 4.0"
+image: "/assets/img/events/aachen-katschhof-market-2026-hero.webp"
+image_alt: "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。"
+image_caption: "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。"
+image_credit: "Corradox"
 ---
 
 # アーヘンのクリスマスマーケット完全ガイド
@@ -124,14 +124,9 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 ①〜③の広場が、中心部の一つのクリスマスマーケットを形作っています。市庁舎の北側が①、南側の大聖堂との間が②、大聖堂の南東側が③で、周辺の路地にも屋台が続きます。市庁舎・大聖堂は位置をつかむランドマーク、エリーゼンブルンネンは駅から向かう際の目印です。
 
 :::market-map
-![市庁舎と大聖堂を目印に、①市庁舎前広場、②カッチュホーフ、③ミュンスター広場を示すアーヘンの会場地図](/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![市庁舎と大聖堂を目印に、①市庁舎前広場、②カッチュホーフ、③ミュンスター広場を示すアーヘンの会場地図](/assets/images/events/aachen-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-| エリア | 特徴・位置 | 中央駅からの徒歩目安 | 地図 |
-| --- | --- | --- | --- |
-| ① 市庁舎前広場（Markt） | 市庁舎北側。正面の建築と屋台の景色 | 約20〜25分 | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.7763889,6.0836944) |
-| ② カッチュホーフ（Katschhof） | 市庁舎と大聖堂に挟まれた広場 | 約20分 | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.77543,6.08386) |
-| ③ ミュンスター広場（Münsterplatz） | 大聖堂の南東側。駅方面から入りやすい | 約15〜20分 | [地図を開く](https://www.google.com/maps/search/?api=1&query=50.77448,6.08406) |
 
 徒歩時間は移動だけの目安で、買い物・飲食・混雑待ちは含みません。地図のピンは各エリアの代表地点で、専用の入口ではありません。[2026年公式会場案内](https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf)と既存の地理データで会場同士の位置関係を照合し、イラストとして再構成しています。[OpenStreetMapの出典・利用条件](https://www.openstreetmap.org/copyright)
 
@@ -142,6 +137,8 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 | ① 市庁舎前広場 | 市庁舎の正面、ツリーと屋台が集まる入口 | 3/3 | 2/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.7763889,6.0836944) |
 | ② カッチュホーフ | 大聖堂と市庁舎に挟まれた屋台の通り | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.77543,6.08386) |
 | ③ ミュンスター広場 | プリンテン店と大聖堂の入口が近い | 2/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.77448,6.08406) |
+
+:::market-video
 
 ### ① 市庁舎前広場（Markt） [Google マップ](https://www.google.com/maps/search/?api=1&query=50.7763889,6.0836944)
 
@@ -182,8 +179,6 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 [公式：カッチュホーフの歴史](https://www.aachen-tourismus.de/aachen-entdecken/details/poi/katschhof/) ／ [UNESCO：大聖堂と旧宮殿](https://whc.unesco.org/en/list/00003/) ／ [公式：屋台・飲み物の案内](https://aachenweihnachtsmarkt.de/)
 
 ### ③ ミュンスター広場（Münsterplatz） [Google マップ](https://www.google.com/maps/search/?api=1&query=50.77448,6.08406)
-
-![ミュンスター広場の案内板、アーヘン大聖堂と周辺の街並み](/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp "③ ミュンスター広場と大聖堂。市場開催期以外の風景（撮影：J-Connect編集部）")
 
 **大聖堂のすぐそばで、屋台と小さな路地を楽しむ｜立ち寄り目安15〜30分**
 
@@ -232,6 +227,10 @@ image_credit: "Grunpfnul / CC BY-SA 4.0"
 カール大帝にまつわる伝説もありますが、市立博物館の解説では、今日のアーヘンのプリンテンが生まれたのは1820年頃とされています。19世紀に甘味料や製法が変わり、砂糖衣やチョコレートをかけた種類が増え、戦後には柔らかいヴァイヒプリンテンも登場しました。「昔から全部同じ硬い菓子」というわけではなく、街の好みに合わせて変化してきたお菓子なのです。
 
 [市立博物館：プリンテンの歴史](https://centre-charlemagne.eu/ausstellungen/much-more-than-a-christmas-treat-the-printe-of-aachen/) ／ [観光局：種類と郷土菓子](https://www.aachen-tourismus.de/aachen-entdecken/aachener-spezialitaeten/)
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![アーヘナー・プリンテン](/assets/images/events/christmas-food/printen.webp) | アーヘナー・プリンテン | 硬め、柔らかめ、チョコレートがけを見比べられる、アーヘンの焼き菓子。 | [アーヘン観光局の案内](https://www.aachen-tourismus.de/service/faq/) |
 
 ### クリスマスマーケットの定番
 

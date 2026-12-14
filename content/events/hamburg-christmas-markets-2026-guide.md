@@ -87,18 +87,11 @@ image_credit: "Frank Rietsch / Pexels License"
 ①②④は中心街で組み合わせやすく、⑤はそこから南西の運河沿いへ。③はさらに西側なので、地下鉄やS-Bahnで移動すると負担を抑えられます。下表の徒歩時間は駅からの移動だけの編集部目安で、信号待ち・混雑・市場での滞在は含みません。
 
 :::market-map
-![雪景色のハンブルクを描いた立体イラストマップ。クリスマスマーケット5会場と湖・運河・港](/assets/images/events/hamburg-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![雪景色のハンブルクを描いた立体イラストマップ。クリスマスマーケット5会場と湖・運河・港](/assets/images/events/hamburg-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-| 行き先 | 最寄り駅・地図 | 駅からの徒歩目安 |
-| --- | --- | --- |
-| ① 市庁舎前マーケット（Rathausmarkt） | U3 Rathaus／[会場の地図](https://www.google.com/maps/search/?api=1&query=53.5508612,9.9930174) | 約2〜5分 |
-| ② 白いクリスマスマーケット（Jungfernstieg） | U・S Jungfernstieg／[会場の地図](https://www.google.com/maps/search/?api=1&query=53.55338,9.99349) | 約1〜5分 |
-| ③ サンタ・パウリ（Spielbudenplatz） | U3 St. Pauli／S Reeperbahn／[会場の地図](https://www.google.com/maps/search/?api=1&query=53.5495639,9.96475) | 約5〜10分 |
-| ④ 聖ペトリ教会前（St. Petri） | U3 Rathaus／[会場の地図](https://www.google.com/maps/search/?api=1&query=53.55034,9.99675) | 約3〜5分 |
-| ⑤ フレートインゼル（Fleetinsel） | S Stadthausbrücke／U3 Rödingsmarkt／[会場の地図](https://www.google.com/maps/search/?api=1&query=53.5492266,9.985266) | 約2〜5分 |
 
-番号は会場の代表地点で、入場口を示すものではありません。経路は上の地図リンクで確認してください。[地理データの出典・利用条件](https://www.openstreetmap.org/copyright)
+番号は会場の代表地点で、入場口を示すものではありません。経路は各会場の見出しの地図アイコンで確認できます。[地理データの出典・利用条件](https://www.openstreetmap.org/copyright)
 
 ### 会場の比較
 
@@ -109,6 +102,8 @@ image_credit: "Frank Rietsch / Pexels License"
 | ③ サンタ・パウリ | 夜の音楽とレーパーバーンの雰囲気 | 3/3 | 1/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5495639,9.96475) |
 | ④ 聖ペトリ教会前 | 聖ペトリ教会の周りで屋台をゆっくり回る | 2/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=53.55034,9.99675) |
 | ⑤ フレートインゼル | 倉庫街へ向かう途中、運河沿いに屋根付きの休憩場所 | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5492266,9.985266) |
+
+:::market-video
 
 ### ① 市庁舎前マーケット（Rathausmarkt）：歴史ある屋台と空飛ぶサンタ [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5508612,9.9930174)
 
@@ -156,8 +151,6 @@ Reeperbahn沿いのSpielbudenplatzで、ライブ音楽と夜の街らしい装�
 
 ### ④ 聖ペトリ教会前（St. Petri）：もみの木に囲まれた家族の市 [Google マップ](https://www.google.com/maps/search/?api=1&query=53.55034,9.99675)
 
-![メンケベルク通りから見たハンブルクの聖ペトリ教会](/assets/images/events/hamburg-st-petri-landmark-2015.webp "④ 会場の目印となる聖ペトリ教会（2015年3月撮影）。屋台は教会の周囲に並びます。")
-
 **子連れ・買い物の合間・短時間｜滞在目安：30〜45分**
 
 中心街のSt. Petri教会を背景に、本物のもみの木が小さな冬の森のような雰囲気をつくります。動く人形のベツレヘム物語を眺めたり、おもちゃや手工芸品を見たりと、落ち着いて回りたい家族に向く会場です。ソーセージや砂糖がけアーモンドを買って、①へ歩く前の短い休憩にも。[市の会場紹介](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-petrikirche-301062)
@@ -201,6 +194,10 @@ Michaelisbrücke付近の運河沿いにある、こぢんまりした会場で�
 港町らしい一品は①のフィッシュブレートヒェン。飲み物は①の専用ビオ・グリューワイン、記念品は③の会場マグを探せます。
 
 土産は①の木彫りや飾り、②のガラス細工・キャンドル・ハンブルクのデザイン小物、⑤の手作り装飾などから。③の会場マグは主催者が販売を案内しています。割れ物は包装してもらい、食べ物と分けて持ち歩くと安心です。
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![フィッシュブレートヒェン](/assets/images/events/christmas-food/fischbroetchen.webp) | フィッシュブレートヒェン | ①の市庁舎前で選べる、魚をパンに挟んだ港町の軽食。 | [市庁舎前マーケットの公式案内](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301058) |
 
 ### クリスマスマーケットの定番
 

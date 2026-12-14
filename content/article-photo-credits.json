@@ -10,7 +10,8 @@
       "modifications": "縮小・WebP変換。同ライセンスで掲載",
       "files": [
         "/assets/images/events/hamburg-st-petri-landmark-2015.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Wikimedia Commons",
@@ -21,7 +22,8 @@
       "modifications": "縮小・WebP変換。同ライセンスで掲載",
       "files": [
         "/assets/images/events/nuremberg-rathausplatz-sebald-2011.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Wikimedia Commons",
@@ -32,7 +34,8 @@
       "modifications": "縮小・WebP変換。同ライセンスで掲載",
       "files": [
         "/assets/images/events/neuss-am-konvent-2023.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Wikimedia Commons",
@@ -2037,7 +2040,8 @@
         "/assets/images/events/duesseldorf-winter-village-wide-real-20261206.webp",
         "/assets/images/events/duesseldorf-winter-village-wide-real-20261206-768w.webp",
         "/assets/images/events/duesseldorf-winter-village-wide-real-20261206-480w.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Visit Düsseldorf / Tourismus NRW",
@@ -2077,7 +2081,8 @@
         "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
         "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
         "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Wikimedia Commons",
@@ -2430,7 +2435,8 @@
         "/assets/img/events/stuttgart-karlsplatz-real-20261206.webp",
         "/assets/img/events/stuttgart-karlsplatz-real-20261206-768w.webp",
         "/assets/img/events/stuttgart-karlsplatz-real-20261206-480w.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "in.Stuttgart公式プレスギャラリー",
@@ -2548,7 +2554,8 @@
         "/assets/images/events/frankfurt-mainkai-20261206-480w.webp",
         "/assets/images/events/frankfurt-mainkai-20261206-768w.webp",
         "/assets/images/events/frankfurt-mainkai-20261206.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Wikimedia Commons",
@@ -3853,6 +3860,59 @@
         "/assets/images/events/christmas-food/braunschweig-mulled-wine-mug-2011.webp"
       ],
       "source_title": "DEU Gluehweinbechertasse Mulled wine mug 360 MSZ111222"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_(2007).jpg",
+      "author": "Helmut Wessels",
+      "license": "Public Domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_(2007).jpg",
+      "modifications": "トリミング・縮小・WebP変換。",
+      "files": [
+        "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp",
+        "/assets/img/events/neuss-muensterplatz-market-2007-hero-768w.webp",
+        "/assets/img/events/neuss-muensterplatz-market-2007-hero-480w.webp",
+        "/assets/img/events/neuss-muensterplatz-market-2007-hero-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Weihnachtsmarkt_%2B_Dom.jpg",
+      "author": "Corradox",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。",
+      "files": [
+        "/assets/img/events/aachen-katschhof-market-2026-hero.webp",
+        "/assets/img/events/aachen-katschhof-market-2026-hero-768w.webp",
+        "/assets/img/events/aachen-katschhof-market-2026-hero-480w.webp",
+        "/assets/img/events/aachen-katschhof-market-2026-hero-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20241130.Altmarkt.590_Striezelmarkt.-022.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。",
+      "files": [
+        "/assets/img/events/dresden-altmarkt-market-2024-hero.webp",
+        "/assets/img/events/dresden-altmarkt-market-2024-hero-768w.webp",
+        "/assets/img/events/dresden-altmarkt-market-2024-hero-480w.webp",
+        "/assets/img/events/dresden-altmarkt-market-2024-hero-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Tourismus NRW / Visit Düsseldorf",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+      "author": "Eugen Shkolnikov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-winter-village-visitors.webp"
+      ]
     }
   ]
 }

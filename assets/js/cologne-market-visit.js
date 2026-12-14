@@ -246,6 +246,20 @@
     }
   }
 
+  function marketMapViewport(bounds, width, height) {
+    const [south, west, north, east] = bounds.split(',').map(Number);
+    const projectLatitude = latitude => Math.asinh(Math.tan(latitude * Math.PI / 180));
+    const bottom = projectLatitude(south);
+    const top = projectLatitude(north);
+    const latitude = Math.atan(Math.sinh((top + bottom) / 2)) * 180 / Math.PI;
+    const longitude = (west + east) / 2;
+    // Reserve room for the My Maps header, controls and numbered pins.
+    const horizontalScale = (width - 72) * 360 / (256 * (east - west));
+    const verticalScale = (height - 160) * 2 * Math.PI / (256 * (top - bottom));
+    const zoom = Math.min(17, Math.floor(Math.log2(Math.min(horizontalScale, verticalScale))));
+    return { ll: `${latitude.toFixed(6)},${longitude.toFixed(6)}`, z: String(zoom) };
+  }
+
   const pronunciation = document.querySelector('.cologne-phrases');
   const germanAudio = window.JCGermanAudio;
   if (pronunciation && germanAudio) {
@@ -294,10 +308,17 @@
       frame.loading = 'lazy';
       frame.referrerPolicy = 'no-referrer';
       frame.allowFullscreen = true;
-      const source = new URL(media.dataset.src);
-      source.searchParams.set('hl', document.documentElement.lang);
-      frame.src = source.href;
       media.append(frame);
+      const source = new URL(media.dataset.src);
+      const external = map.querySelector('[data-map-external]');
+      const viewer = new URL(external.href);
+      const viewport = marketMapViewport(media.dataset.mapBounds, frame.clientWidth, frame.clientHeight);
+      for (const [key, value] of Object.entries({ ...viewport, hl: document.documentElement.lang })) {
+        source.searchParams.set(key, value);
+        viewer.searchParams.set(key, value);
+      }
+      frame.src = source.href;
+      external.href = viewer.href;
     });
   }
 

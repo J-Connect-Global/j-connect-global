@@ -1012,12 +1012,16 @@ function renderCologneRatingLegend() {
 function renderMarketMap(illustration, city) {
   const mapId = city.google_my_maps_id;
   const baseUrl = 'https://www.google.com/maps/d';
+  const venues = [...city.venues, ...(city.supplementary_venues || [])];
+  const latitudes = venues.map(venue => venue.lat);
+  const longitudes = venues.map(venue => venue.lon);
+  const bounds = [Math.min(...latitudes), Math.min(...longitudes), Math.max(...latitudes), Math.max(...longitudes)];
   const pin = city.illustration_overlay;
   const annotated = pin ? illustration.replace('</a>', `<span class="cologne-illustration-pin" data-article-image-overlay aria-hidden="true"><span class="cologne-pin-number"><b>${pin.number}</b></span><span class="cologne-pin-plaque"><strong>${escapeHtml(pin.label)}</strong><small class="cologne-pin-original">${escapeHtml(pin.name)}</small><small>(${escapeHtml(pin.place)})</small></span></span></a>`) : illustration;
-  const map = mapId ? `<div data-map-media data-src="${baseUrl}/embed?mid=${escapeAttribute(mapId)}" aria-label="クリスマスマーケットの全会場を表示したGoogle マップ"></div>
+  const map = mapId ? `<div data-map-media data-src="${baseUrl}/embed?mid=${escapeAttribute(mapId)}" data-map-bounds="${bounds.join(',')}" aria-label="クリスマスマーケットの全会場を表示したGoogle マップ"></div>
     <p><a data-map-external href="${baseUrl}/viewer?mid=${escapeAttribute(mapId)}">Google マップで全会場を開く</a></p>`
     : `<p>全会場を表示するGoogle マイマップは準備中です。</p>
-    <ul>${city.venues.map(venue => `<li><a href="${marketMapLink(venue)}">${escapeHtml(marketVenueLabel(venue))}</a></li>`).join('')}</ul>`;
+    <ul>${venues.map(venue => `<li><a href="${marketMapLink(venue)}">${escapeHtml(marketVenueLabel(venue))}</a></li>`).join('')}</ul>`;
   return `<div class="cologne-market-map" data-cologne-map>
   <div class="cologne-map-switches" data-map-switches role="tablist" aria-label="会場マップの表示切り替え" hidden>
     <button type="button" role="tab" id="cologne-map-illustration-tab" aria-controls="cologne-map-illustration" aria-selected="true">イラストマップ</button>

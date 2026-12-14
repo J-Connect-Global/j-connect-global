@@ -67,11 +67,24 @@ for (const city of cities) {
       await map.getByRole('tab').last().click();
       await expect(map.locator('select')).toHaveCount(0);
       if (city.google_my_maps_id) {
-        const embed = new URL(await map.locator('iframe').getAttribute('src'));
+        const mapFrame = map.locator('iframe');
+        const embed = new URL(await mapFrame.getAttribute('src'));
         const viewer = new URL(await map.locator('[data-map-external]').getAttribute('href'));
         expect(embed.searchParams.get('mid')).toBe(city.google_my_maps_id);
         expect(viewer.searchParams.get('mid')).toBe(city.google_my_maps_id);
         expect(embed.searchParams.get('hl')).toBe(edition);
+        const center = embed.searchParams.get('ll');
+        const zoom = embed.searchParams.get('z');
+        expect(viewer.searchParams.get('ll')).toBe(center);
+        expect(viewer.searchParams.get('z')).toBe(zoom);
+        const [latitude, longitude] = center.split(',').map(Number);
+        const { width, height } = await mapFrame.boundingBox();
+        const worldSize = 256 * Math.pow(2, Number(zoom));
+        const y = degrees => Math.log(Math.tan(Math.PI / 4 + degrees * Math.PI / 360)) / (2 * Math.PI);
+        for (const venue of venues) {
+          expect(Math.abs(venue.lon - longitude) * worldSize / 360).toBeLessThan(width / 2 - 30);
+          expect(Math.abs(y(venue.lat) - y(latitude)) * worldSize).toBeLessThan(height / 2 - 72);
+        }
       } else {
         await expect(map.locator('#cologne-map-google a[href*="/maps/search/"]')).toHaveCount(venues.length);
       }

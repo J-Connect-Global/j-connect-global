@@ -2,7 +2,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 export function loadArticlePhotoCredits(root) {
-  const catalog = JSON.parse(fs.readFileSync(path.join(root, 'content/article-photo-credits.json'), 'utf8'));
+  return parseArticlePhotoCredits(JSON.parse(fs.readFileSync(path.join(root, 'content/article-photo-credits.json'), 'utf8')));
+}
+
+export function parseArticlePhotoCredits(catalog) {
   if (catalog.schema_version !== 1 || !Array.isArray(catalog.images)) {
     throw new Error('Invalid article photo credit catalog.');
   }

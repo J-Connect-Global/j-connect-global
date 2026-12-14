@@ -11,6 +11,17 @@
   background: #f1f7f3;
   margin-block: 1.1rem 2rem;
 }
+:root[data-theme="dark"] .christmas-atlas-map-panel {
+  --atlas-ink: #dce8f6;
+  --atlas-line: #3d586c;
+  background: #112439;
+}
+:root[data-theme="dark"] .article-body .christmas-atlas-map-panel .christmas-atlas-map {
+  background: #112439;
+}
+:root[data-theme="dark"] .christmas-atlas-map figcaption {
+  color: #b6cadd;
+}
 .article-body .christmas-atlas-map-panel .christmas-atlas-map {
   margin: 0;
   background: #e1efed;

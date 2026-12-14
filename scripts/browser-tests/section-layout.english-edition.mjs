@@ -86,6 +86,16 @@ test('Directory location lives in the sidebar and only public replies are counte
     await selected(page,'community/','list').click();
     await open(page, `/germany/${locale}/jobs/`);
     await expect(page.locator('.directory-search-toolbar select')).toHaveCount(0);
+    for (const theme of ['light', 'dark']) {
+      await page.evaluate(value => window.JCONNECT_THEME.applyTheme(value, true), theme);
+      for (const selector of ['.directory-list-heading', '.jobs-hero-box']) {
+        const header = page.locator(selector);
+        await expect(header).toHaveCSS('background-image', 'none');
+        await expect(header).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+        await expect(header).toHaveCSS('box-shadow', 'none');
+      }
+    }
+    await page.evaluate(() => window.JCONNECT_THEME.applyTheme('light', true));
     await expect(page.locator('#cards article.active')).toHaveCount(0);
     const jobsRegion = page.locator('.jc-directory-sidebar #jobsRegion');
     await openFilters(page);

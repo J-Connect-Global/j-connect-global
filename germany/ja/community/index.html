@@ -663,6 +663,7 @@
       loadError: false,
       sourceNotice: ""
     };
+    let modalPostId = "";
     let modalOpener = null;
     let modalOpenerPostId = "";
     const MODAL_FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
@@ -1078,9 +1079,13 @@
       else state.saved.add(id);
       persistSaved();
       applyFilters();
-      if (els.modal.classList.contains("open")) {
-        const post = postByHash();
-        if (post) openDetail(post);
+      if (id === modalPostId) {
+        const button = document.getElementById("detailSaveButton");
+        const saved = isSaved(id);
+        button.classList.toggle("saved", saved);
+        button.setAttribute("aria-pressed", String(saved));
+        button.setAttribute("aria-label", t(saved ? "保存を解除" : "保存する"));
+        button.textContent = saved ? "★ " + t("保存済み") : "☆ " + t("保存");
       }
     }
 
@@ -1346,7 +1351,7 @@
         const locationText = hasDisplayValue(post._location, ["地域未設定"]) ? placeFor(post._location) : "";
         const title = titleFor(post);
         const body = bodyFor(post);
-        const detailsLabel = englishEdition ? "Open details for: " + title : title + "の詳細ページを開く";
+        const detailsLabel = englishEdition ? "Open details for: " + title : title + "のプレビューを開く";
         const imageLabel = englishEdition ? "Image for " + title : title + " のイメージ";
         const tabLabel = englishEdition ? "View details in a new tab: " + title : title + "を新しいタブで詳しく見る";
         const contactDate = formatDate(post._date);
@@ -1363,7 +1368,7 @@
         return `
           <article class="card jc-result-card ${post._isClosed ? "is-closed" : ""}" data-post-id="${escapeHtml(post._id)}" data-status="${escapeHtml(post._status)}" data-photo-count="${post._images.length}" data-free="${post._free ? "true" : "false"}">
             <button class="save-button ${saved ? "saved" : ""}" type="button" data-save-id="${escapeHtml(post._id)}" aria-pressed="${saved ? "true" : "false"}" aria-label="${escapeHtml(t(saved ? "保存を解除" : "保存する"))}">${saved ? "★" : "☆"}</button>
-            <a class="card-link" href="${escapeHtml(detailUrl(post))}" aria-label="${escapeHtml(detailsLabel)}">
+            <a class="card-link" href="${escapeHtml(detailUrl(post))}" aria-label="${escapeHtml(detailsLabel)}" aria-haspopup="dialog">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="${escapeHtml(englishEdition ? "C" : CATEGORY_ICONS[subcategory] || CATEGORY_ICONS[postType] || CATEGORY_ICONS["その他"])}"></div>
                 <img src="${escapeHtml(thumbnailSrc)}" alt="${escapeHtml(imageLabel)}" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
@@ -1402,9 +1407,6 @@
           event.stopPropagation();
           toggleSaved(button.dataset.saveId);
         });
-      });
-      els.cards.querySelectorAll(".detail-open-link").forEach((link) => {
-        link.addEventListener("click", (event) => event.stopPropagation());
       });
     }
 
@@ -1454,9 +1456,9 @@
       const params = new URLSearchParams(location.search);
       const queryId = params.get("post") || params.get("id");
       if (queryId) return queryId;
-      const match = decodeURIComponent(location.hash || "").match(/^#post-(.+)$/);
-      if (match) return match[1];
-      return "";
+      const match = location.hash.match(/^#post-(.+)$/);
+      if (!match) return "";
+      try { return decodeURIComponent(match[1]); } catch { return ""; }
     }
 
     function postByHash() {
@@ -1496,13 +1498,8 @@
 
     function syncHashDetail() {
       const post = postByHash();
-      if (englishEdition && currentDetailPostId()) {
-        const destination = post ? detailUrl(post) : editionLinks.listingPostUrl({post_id: currentDetailPostId()});
-        location.replace(destination);
-        return;
-      }
-      if (post) openDetail(post);
-      else closeDetail(false);
+      if (post && post._id !== modalPostId) openDetail(post);
+      else if (!post && modalPostId) closeDetail(false);
     }
 
     function openDetail(post) {
@@ -1515,12 +1512,12 @@
           ? String(active.closest("[data-post-id]")?.dataset.postId || "")
           : "";
       }
+      modalPostId = post._id;
       const relatedGroup = comparablePosts(state.posts, post, 3);
       const related = relatedGroup.items;
       const images = post._images.length ? post._images : [];
       const mainImage = images[0];
       const saved = isSaved(post._id);
-      const contactHref = post._id ? `./contact/?post_id=${encodeURIComponent(post._id)}` : "./contact/";
       const reportHref = post._id ? `./report/?post_id=${encodeURIComponent(post._id)}` : "./report/";
       const shareHref = detailUrl(post);
       const manageHref = `./manage/?post=${encodeURIComponent(post._id)}`;
@@ -1528,19 +1525,18 @@
       const priceText = priceFor(post);
       const updatedText = post._updatedDate ? formatDate(post._updatedDate) : "";
       const hasImages = images.length > 0;
-      const marker = escapeHtml(CATEGORY_ICONS[post._subcategory] || CATEGORY_ICONS[post._postType] || CATEGORY_ICONS["その他"]);
       const closedNotice = post._isClosed
-        ? `<div class="closed-detail-notice" role="status"><strong>この投稿は募集終了しました。</strong><span>この投稿への新規問い合わせは現在できません。</span></div>`
+        ? `<div class="closed-detail-notice" role="status"><strong>${escapeHtml(t("この投稿は募集終了しました。"))}</strong><span>${escapeHtml(t("この投稿への新規問い合わせは現在できません。"))}</span></div>`
         : "";
       const galleryHtml = hasImages ? `
           <div class="detail-gallery">
             <div class="detail-main-image" id="detailMainImage">
-              <img id="detailMainPhoto" src="${escapeHtml(mainImage)}" alt="${escapeHtml(post._title)} のイメージ" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
+              <img id="detailMainPhoto" src="${escapeHtml(mainImage)}" alt="${escapeHtml(englishEdition ? "Image for " + titleFor(post) : titleFor(post) + " のイメージ")}" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
               </div>
             <div class="detail-thumbs" id="detailThumbs" ${images.length <= 1 ? "hidden" : ""}>
               ${images.map((src, index) => `
-                <button class="detail-thumb-button ${index === 0 ? "active" : ""}" type="button" data-image-src="${escapeHtml(src)}" aria-label="写真${index + 1}を表示">
-                  <img src="${escapeHtml(src)}" alt="${escapeHtml(post._title)} のイメージ" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
+                <button class="detail-thumb-button ${index === 0 ? "active" : ""}" type="button" data-image-src="${escapeHtml(src)}" aria-label="${englishEdition ? `Show photo ${index + 1}` : `写真${index + 1}を表示`}">
+                  <img src="${escapeHtml(src)}" alt="${escapeHtml(englishEdition ? "Image for " + titleFor(post) : titleFor(post) + " のイメージ")}" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
                 </button>
               `).join("")}
             </div>
@@ -1551,9 +1547,9 @@
           ${galleryHtml}
           <div class="detail-content">
             ${closedNotice}
-            <span class="category-badge">${escapeHtml(post._postType)}</span>
-            <span class="subcategory-badge">${escapeHtml(post._subcategory)}</span>
-            <h2 id="detailTitle">${escapeHtml(post._title)}</h2>
+            <span class="category-badge">${escapeHtml(t(post._postType))}</span>
+            <span class="subcategory-badge">${escapeHtml(t(post._subcategory))}</span>
+            <h2 id="detailTitle">${escapeHtml(titleFor(post))}</h2>
             ${socialShareTriggerHtml({
               url: shareHref,
               title: post._title,
@@ -1562,31 +1558,31 @@
             })}
             ${priceText ? `<div class="detail-price ${post._free ? "free" : ""}">${escapeHtml(priceText)}</div>` : ""}
             <div class="detail-meta">
-              <span class="status-badge ${post._isClosed ? "is-closed" : ""}">${escapeHtml(statusLabel)}</span>
-              ${post._urgent ? `<span class="trust-badge urgent">急募</span>` : ""}
-              ${post._japaneseOk ? `<span class="trust-badge japanese">日本語OK</span>` : ""}
-              ${post._images.length ? `<span class="trust-badge">写真あり</span>` : ""}
+              <span class="status-badge ${post._isClosed ? "is-closed" : ""}">${escapeHtml(t(statusLabel))}</span>
+              ${post._urgent ? `<span class="trust-badge urgent">${escapeHtml(t("急募"))}</span>` : ""}
+              ${post._japaneseOk ? `<span class="trust-badge japanese">${escapeHtml(t("日本語OK"))}</span>` : ""}
+              ${post._images.length ? `<span class="trust-badge">${escapeHtml(t("写真あり"))}</span>` : ""}
             </div>
             <div class="detail-facts">
-              <div class="fact"><div class="fact-label">地域</div><div class="fact-value">${escapeHtml(post._location)}</div></div>
-              <div class="fact"><div class="fact-label">投稿日</div><div class="fact-value">${escapeHtml(formatDate(post._date))}</div></div>
-              <div class="fact"><div class="fact-label">投稿の種類</div><div class="fact-value">${escapeHtml(post._postType)}</div></div>
-              <div class="fact"><div class="fact-label">詳しい内容</div><div class="fact-value">${escapeHtml(post._subcategory)}</div></div>
-              <div class="fact"><div class="fact-label">元カテゴリ</div><div class="fact-value">${escapeHtml(post._categoryRaw || "未設定")}</div></div>
-              ${updatedText ? `<div class="fact"><div class="fact-label">更新日</div><div class="fact-value">${escapeHtml(updatedText)}</div></div>` : ""}
+              <div class="fact"><div class="fact-label">${escapeHtml(t("地域"))}</div><div class="fact-value">${escapeHtml(placeFor(post._location))}</div></div>
+              <div class="fact"><div class="fact-label">${escapeHtml(t("投稿日"))}</div><div class="fact-value">${escapeHtml(formatDate(post._date))}</div></div>
+              <div class="fact"><div class="fact-label">${escapeHtml(t("投稿の種類"))}</div><div class="fact-value">${escapeHtml(t(post._postType))}</div></div>
+              <div class="fact"><div class="fact-label">${escapeHtml(t("詳しい内容"))}</div><div class="fact-value">${escapeHtml(t(post._subcategory))}</div></div>
+              <div class="fact"><div class="fact-label">${escapeHtml(t("元カテゴリ"))}</div><div class="fact-value">${escapeHtml(t(post._categoryRaw || "未設定"))}</div></div>
+              ${updatedText ? `<div class="fact"><div class="fact-label">${escapeHtml(t("更新日"))}</div><div class="fact-value">${escapeHtml(updatedText)}</div></div>` : ""}
             </div>
-            <p class="detail-body">${escapeHtml(post._body || "詳細本文は未設定です。")}</p>
+            <p class="detail-body">${escapeHtml(bodyFor(post) || t("詳細本文は未設定です。"))}</p>
             <div data-cm-dynamic></div>
             <div class="detail-actions">
-              <a class="btn btn-secondary" href="${escapeHtml(shareHref)}" target="_blank" rel="noopener noreferrer">新しいタブで詳細</a>
-              <a class="btn btn-secondary" href="${escapeHtml(manageHref)}">投稿者管理</a>
-              <button class="save-button inline ${saved ? "saved" : ""}" type="button" id="detailSaveButton" aria-pressed="${saved ? "true" : "false"}" aria-label="${saved ? "保存を解除" : "保存する"}">${saved ? "★ 保存済み" : "☆ 保存"}</button>
-              <a class="btn btn-soft" href="${escapeHtml(reportHref)}">通報</a>
+              <a class="btn btn-secondary" href="${escapeHtml(shareHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("新しいタブで詳細"))}</a>
+              <a class="btn btn-secondary" href="${escapeHtml(manageHref)}">${escapeHtml(t("投稿者管理"))}</a>
+              <button class="save-button inline ${saved ? "saved" : ""}" type="button" id="detailSaveButton" aria-pressed="${saved ? "true" : "false"}" aria-label="${escapeHtml(t(saved ? "保存を解除" : "保存する"))}">${saved ? "★ " + escapeHtml(t("保存済み")) : "☆ " + escapeHtml(t("保存"))}</button>
+              <a class="btn btn-soft" href="${escapeHtml(reportHref)}">${escapeHtml(t("通報"))}</a>
             </div>
             <div class="related-box">
-              <h3>${escapeHtml(relatedGroup.label)}</h3>
+              <h3>${escapeHtml(t(relatedGroup.label))}</h3>
               <div class="related-list">
-                ${related.length ? related.map((item) => `<a class="related-link" href="${escapeHtml(detailUrl(item))}"><span>${escapeHtml(item._title)}</span><span>${escapeHtml(item._location)}</span></a>`).join("") : `<p class="result-text">近い条件の投稿はまだありません。</p>`}
+                ${related.length ? related.map((item) => `<a class="related-link" href="${escapeHtml(detailUrl(item))}"><span>${escapeHtml(item._title)}</span><span>${escapeHtml(placeFor(item._location))}</span></a>`).join("") : `<p class="result-text">${escapeHtml(t("近い条件の投稿はまだありません。"))}</p>`}
               </div>
             </div>
           </div>
@@ -1623,7 +1619,7 @@
         url.searchParams.delete("post");
         url.searchParams.delete("id");
         url.hash = "";
-        history.pushState("", document.title, url.pathname + url.search);
+        history.replaceState(history.state, "", url);
       }
       if (wasOpen) {
         let returnTarget = modalOpener?.isConnected ? modalOpener : null;
@@ -1634,6 +1630,7 @@
         }
         if (returnTarget) focusWithoutScroll(returnTarget);
       }
+      modalPostId = "";
       modalOpener = null;
       modalOpenerPostId = "";
     }
@@ -1884,6 +1881,20 @@
         applyFilters();
       });
     });
+    els.cards.addEventListener("click", (event) => {
+      const link = event.target.closest("a.card-link");
+      if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const id = link.closest("[data-post-id]")?.dataset.postId;
+      const post = state.posts.find(item => item._id === id);
+      if (!post) return;
+      event.preventDefault();
+      const url = new URL(location.href);
+      url.searchParams.delete("post");
+      url.searchParams.delete("id");
+      url.hash = "post-" + encodeURIComponent(id);
+      history.pushState(history.state, "", url);
+      openDetail(post);
+    });
     document.querySelectorAll("[data-close-modal]").forEach((item) => item.addEventListener("click", () => closeDetail(true)));
     window.addEventListener("hashchange", syncHashDetail);
     function restorePostType() {
@@ -1894,7 +1905,10 @@
       state.subcategory = kind;
       applyFilters();
     }
-    window.addEventListener("popstate", restorePostType);
+    window.addEventListener("popstate", () => {
+      restorePostType();
+      syncHashDetail();
+    });
     window.addEventListener("jconnect:header-filter", restorePostType);
     window.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && els.modal.classList.contains("open")) closeDetail(true);

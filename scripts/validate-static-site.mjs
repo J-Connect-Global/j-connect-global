@@ -581,7 +581,10 @@ function validateStaticContentQuality(rel, url, html) {
 
   if (url === '/germany/ja/') validateHomeStaticQuality(rel, html);
   if (url === '/germany/ja/medical/') validateMedicalGuide(rel, html);
-  if (html.includes('class="article-content-shell"')) validateArticlePerformance(rel, html);
+  if (html.includes('class="article-content-shell"')) {
+    validateArticlePerformance(rel, html);
+    validateSharedArticleLayout(rel, html);
+  }
 
   if (url === '/germany/ja/events/' || url === '/germany/ja/community/') {
     const initialMarkup = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
@@ -605,6 +608,25 @@ function validateStaticContentQuality(rel, url, html) {
     if (/^\s*(?:データを読み込んでいます|読み込み中)\.{0,3}\s*$/i.test(stripTags(statusBox))) {
       problems.push(`${rel} initial status box is loading-only instead of useful static guidance.`);
     }
+  }
+}
+
+function validateSharedArticleLayout(rel, html) {
+  const header = html.search(/<header\b[^>]*class="[^"]*\barticle-header--standard\b/);
+  const hero = html.search(/<(?:div|figure)\b[^>]*class="[^"]*\barticle-hero-media\b/);
+  const toc = html.indexOf('<details class="article-mobile-toc">');
+  const body = html.indexOf('<div class="article-body">');
+  const related = html.indexOf('<section class="reader-related-footer"');
+
+  if (!html.includes('/assets/css/standard-article-header.css') ||
+      !html.includes('/assets/css/article-layout-pilot.css')) {
+    problems.push(`${rel} must load the shared article header and reader styles.`);
+  }
+  if (header < 0 || body <= header ||
+      (hero >= 0 && (hero <= header || hero >= body)) ||
+      (toc >= 0 && (toc <= Math.max(header, hero) || toc >= body)) ||
+      (related >= 0 && related <= body)) {
+    problems.push(`${rel} must show the shared article header, hero, mobile contents, body and footer in reading order when present.`);
   }
 }
 

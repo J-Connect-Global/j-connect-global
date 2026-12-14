@@ -174,6 +174,13 @@ test('English Community preserves original post text, filters and saves by uncha
   await expect(futureCard.locator('.card-title')).toHaveText(future.title);
   await expect(futureCard.locator('.card-price')).toHaveText(future.price);
   await expect(futureCard.locator('.card-link')).toHaveAttribute('href', /\/germany\/en\/community\/post\/\?id=post-english-live-fixture$/);
+  await futureCard.locator('.card-title').click();
+  const preview = page.getByRole('dialog', {name:'Post details'});
+  await expect(preview.locator('#detailTitle')).toHaveText(future.title);
+  await expect(preview.getByRole('link', {name:'Open full post in a new tab'})).toHaveAttribute('href', /post-english-live-fixture$/);
+  await expect(page).toHaveURL(/\/germany\/en\/community\/#post-/);
+  await page.goBack();
+  await expect(preview).toBeHidden();
   await page.locator('#communitySearch').fill(title);
   await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
   await card.getByRole('button', {name:'Save post'}).click();

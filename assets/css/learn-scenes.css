@@ -1,7 +1,5 @@
 .learn-german-hub {
-  width: min(1320px, calc(100% - 64px));
   gap: clamp(18px, 2vw, 28px);
-  padding-top: 14px;
   color: var(--jc-navy, #0d2044);
 }
 .scene-showcase h2, .scene-copy h3 { margin: 0; color: inherit; letter-spacing: .01em; }
@@ -27,7 +25,7 @@
 .scene-no-results { margin: 0; grid-column: 1/-1; }
 :root[data-theme="dark"] .learn-german-hub { color: #e8f1fb; }
 @media (max-width: 759px) {
-  .learn-german-hub { width: calc(100% - 32px); padding-top: 10px; gap: 17px; }
+  .learn-german-hub { gap: 17px; }
   .scene-cards, .scene-levels { grid-template-columns: 1fr; gap: 8px; }
   .scene-card { display: grid; grid-template-columns: 42% minmax(0, 1fr); align-items: stretch; }
   .scene-photo { aspect-ratio: auto; min-height: 78px; }

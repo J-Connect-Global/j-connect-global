@@ -50,6 +50,7 @@
   <style>
     .search-page {
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 22px;
     }
 
@@ -293,7 +294,11 @@
 
     @media (max-width: 640px) {
       .search-form-main {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .search-results-heading .jc-view-toggle {
+        flex-wrap: wrap;
       }
 
       .search-form-main .site-button {

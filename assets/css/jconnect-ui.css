@@ -869,8 +869,6 @@
     --learn-guide-top:92px;
   }
 
-  .learn-german-hub #phrase-library,
-  .learn-german-hub #learning-routes,
   .learn-german-hub #learning-resources{
     scroll-margin-top:var(--learn-anchor-offset);
   }

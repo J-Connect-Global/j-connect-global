@@ -88,7 +88,7 @@ test('Directory location lives in the sidebar and only public replies are counte
     await expect(page.locator('.directory-search-toolbar select')).toHaveCount(0);
     for (const theme of ['light', 'dark']) {
       await page.evaluate(value => window.JCONNECT_THEME.applyTheme(value, true), theme);
-      for (const selector of ['.directory-list-heading', '.jobs-hero-box']) {
+      for (const selector of ['.directory-list-heading', '.jc-opening-title-row']) {
         const header = page.locator(selector);
         await expect(header).toHaveCSS('background-image', 'none');
         await expect(header).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
@@ -146,4 +146,68 @@ test('Course cards and dependent community types use the shared list and existin
   await expect(type).toHaveValue('');
   await type.selectOption({ value:'イベント' });
   await expect(page.locator('#categoryDetail option[value="交流会"]')).toBeAttached();
+});
+
+test('Primary headings share a rail and opening offset', async ({ page }) => {
+  test.setTimeout(60_000);
+  async function measure() {
+    return page.locator('h1.jc-pillar-title').evaluate(heading => {
+      const title = heading.getBoundingClientRect();
+      const header = document.querySelector('.site-header').getBoundingClientRect();
+      return { x: title.left, y: title.top - header.bottom };
+    });
+  }
+
+  for (const locale of ['ja', 'en']) {
+    const root = `/germany/${locale}/`;
+    await open(page, root + 'events/');
+    const news = await measure();
+    for (const route of ['living/', 'community/', 'jobs/', 'learn-german/']) {
+      await open(page, root + route);
+      const heading = await measure();
+      expect(Math.abs(heading.x - news.x), route).toBeLessThan(1);
+      expect(Math.abs(heading.y - news.y), route).toBeLessThan(1);
+    }
+    await open(page, root);
+    expect(Math.abs((await measure()).x - news.x)).toBeLessThan(1);
+  }
+});
+
+test('German navigation opens each catalogue at the top and keeps roadmap photos on the left', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    const path = `/germany/${locale}/learn-german/`;
+    const heading = page.locator('h1.jc-pillar-title');
+    const features = page.locator('.learn-features');
+    const articles = page.locator('#learningArticleGrid');
+    const roadmap = page.locator('#learningRouteGrid');
+    await open(page, path);
+    await expect(features).toBeVisible();
+
+    const ribbon = page.locator('.header-subnav');
+    for (const [hash, title, shown, hidden] of [
+      ['#phrase-library', locale === 'ja' ? 'ドイツ語の記事' : 'German learning articles', articles, roadmap],
+      ['#learning-routes', locale === 'ja' ? 'ドイツ語学習ロードマップ' : 'German learning roadmap', roadmap, articles]
+    ]) {
+      const tab = ribbon.locator(`[href$="${hash}"]`);
+      await tab.click();
+      await expect(tab).toHaveAttribute('aria-current', 'location');
+      await expect(heading.getByText(title, { exact: true })).toBeVisible();
+      await expect(features).toBeHidden();
+      await expect(hidden).toBeHidden();
+      await expect(shown).toBeVisible();
+      await expect.poll(() => page.evaluate(() => scrollY)).toBeLessThan(2);
+    }
+
+    const card = roadmap.locator('[data-learn-route-card]:visible').first();
+    const photo = await card.locator('.life-media').boundingBox();
+    const copy = await card.locator('.life-card-copy').boundingBox();
+    expect(photo.x + photo.width).toBeLessThanOrEqual(copy.x);
+    await page.goBack();
+    await expect(articles).toBeVisible();
+    await expect(roadmap).toBeHidden();
+    await page.goBack();
+    await expect(features).toBeVisible();
+    await page.goForward();
+    await expect(articles).toBeVisible();
+  }
 });

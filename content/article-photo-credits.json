@@ -4371,6 +4371,18 @@
     },
     {
       "source_name": "KölnTourismus",
+      "source_url": "https://www.cologne-tourism.com/experiences-lifestyle/events/detail/santas-christmas-market",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-mediapark-4381846.webp",
+        "/assets/images/events/cologne-gallery-mediapark-4381846-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
       "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heavenue-cologne",
       "author": "KölnTourismus, Foto: Christoph Seelbach",
       "license": "CC BY-SA 4.0",

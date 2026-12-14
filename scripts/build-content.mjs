@@ -505,7 +505,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261213-food-and-map">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-timeline-faq">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -542,7 +542,8 @@ function renderReaderLayout(type, item, allItems, bodyHtml, hero, compactHeader)
   const learnEnd = type === 'learn-german' ? renderLearnToolLinks('end') : '';
   const beforeBody = [renderArticleToc(toc), illustrated ? '' : letterCta].filter(Boolean).join('\n');
   const afterBody = [learnEnd, renderArticleBackLink(item, config), renderExperienceInvite(type, item), renderDisclaimer(item)].filter(Boolean).join('\n');
-  const renderedProse = item.slug === 'christmas-market-phrases' ? prose.replace(/\n[ \t]+(?=<)/g, '\n') : illustrated ? prose : indent(prose, 10);
+  const compactProse = item.slug === 'christmas-market-phrases' || item.slug === COLOGNE_MARKET_GUIDE;
+  const renderedProse = compactProse ? prose.replace(/\n[ \t]+(?=<)/g, '\n') : illustrated ? prose : indent(prose, 10);
   const desktopContents = toc.length ? `<aside class="article-sidebar" aria-label="記事補助情報">
           <section class="article-sidebar-card article-sidebar-toc">
             <h2>目次</h2>
@@ -746,7 +747,7 @@ function shouldRenderArticleHeroFigure(item) {
 
 function renderArticleExtraScripts(type, item) {
   if (item.slug === COLOGNE_MARKET_GUIDE) {
-    return '<script src="/assets/js/cologne-market-visit.js?v=20261213-schedule" defer></script>';
+    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-timeline" defer></script>';
   }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
     return '<script src="/assets/js/german-news-learning.js"></script>';
@@ -764,18 +765,24 @@ function renderCologneSchedule(timetable, tableRows) {
     if (!tableRows[index][0].startsWith(expectedNumber) || venue.number !== index + 1) {
       throw new Error(`Cologne timeline venue order differs at ${venue.id}.`);
     }
-    return [venue.season_start, venue.season_end, ...(venue.closed_dates || [])];
+    return {
+      start: venue.season_start,
+      end: venue.season_end,
+      closed: venue.closed_dates || [],
+      opensAt: venue.opening_overrides || {}
+    };
   });
 
   return `<div class="cologne-schedule" data-cologne-schedule="${escapeAttribute(JSON.stringify(periods))}">
   <div class="cologne-schedule-switches" role="tablist" aria-label="開催日程の表示切り替え" hidden>
-    <button type="button" role="tab" id="cologne-schedule-table-tab" aria-controls="cologne-schedule-table" aria-selected="true">表</button>
-    <button type="button" role="tab" id="cologne-schedule-timeline-tab" aria-controls="cologne-schedule-timeline" aria-selected="false" tabindex="-1">タイムライン</button>
+    <button type="button" role="tab" id="cologne-schedule-timeline-tab" aria-controls="cologne-schedule-timeline" aria-selected="true">タイムライン</button>
+    <button type="button" role="tab" id="cologne-schedule-table-tab" aria-controls="cologne-schedule-table" aria-selected="false" tabindex="-1">表</button>
   </div>
   <div id="cologne-schedule-table" role="tabpanel" aria-labelledby="cologne-schedule-table-tab"><div class="article-info-block">
 ${indent(timetable, 4)}
   </div></div>
   <div id="cologne-schedule-timeline" role="tabpanel" aria-labelledby="cologne-schedule-timeline-tab" hidden>
+    <div class="cologne-timeline-exceptions"></div>
     <p class="cologne-timeline-scroll-help">開催期間を横にスクロールできます</p>
     <div class="cologne-timeline-scroll" tabindex="0" role="region" aria-label="会場別の開催期間">
       <table class="cologne-timeline">
@@ -839,7 +846,7 @@ function renderCologneMarketMap(illustration) {
   const baseUrl = 'https://www.google.com/maps/d';
   // Friesenplatz falls between the Rudolfplatz and Stadtgarten reference pins.
   // Position this annotation on the illustrated streets in both image views.
-  const heavenue = '<span class="cologne-illustration-pin" data-article-image-overlay aria-hidden="true"><span class="cologne-pin-number"><b>9</b></span><span class="cologne-pin-plaque"><strong>ヘブニュー</strong><small class="cologne-pin-original">HEAVENUE</small><small>Friesenplatz</small></span></span>';
+  const heavenue = '<span class="cologne-illustration-pin" data-article-image-overlay aria-hidden="true"><span class="cologne-pin-number"><b>9</b></span><span class="cologne-pin-plaque"><strong>ヘブニュー</strong><small class="cologne-pin-original">HEAVENUE</small><small>(Friesenplatz)</small></span></span>';
   const annotated = illustration.replace('</a>', heavenue + '</a>');
   return `<div class="cologne-market-map" data-cologne-map>
   <div class="cologne-map-switches" data-map-switches role="tablist" aria-label="ケルンの会場マップの表示切り替え" hidden>
@@ -1040,6 +1047,15 @@ function markdownToHtml(markdown, context) {
     if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-market-video') {
       html.push(renderCologneMarketVideo());
       index += 1;
+      continue;
+    }
+
+    if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-faq') {
+      const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
+      if (end < 0) throw new Error('Unclosed Cologne FAQ block.');
+      const faq = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
+      html.push(`<div class="cologne-faq">\n${faq}\n</div>`);
+      index = end + 1;
       continue;
     }
 

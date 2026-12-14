@@ -231,15 +231,29 @@ for (const edition of ['ja', 'en']) {
     await expect(foodGrid).toHaveCount(1);
     const foodNote = article.locator('#cologne-food-note');
     await expect(foodNote).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
-    const foods = ['gluehwein', 'kinderpunsch', 'bratwurst', 'reibekuchen', 'flammlachs-broetchen', 'gebrannte-mandeln'];
-    const germanFoodNames = ['Glühwein', 'Kinderpunsch', 'Bratwurst', 'Reibekuchen', 'Flammlachs-Brötchen', 'Gebrannte Mandeln'];
+    const foods = [
+      ['gluehwein', 'Glühwein', '20261205'],
+      ['kinderpunsch', 'Kinderpunsch', '20261205'],
+      ['bratwurst', 'Bratwurst', '20261205'],
+      ['reibekuchen', 'Reibekuchen', '20261205'],
+      ['flammlachs-broetchen', 'Flammlachs-Brötchen', '20261205'],
+      ['gebrannte-mandeln', 'Gebrannte Mandeln', '20261205'],
+      ['kartoffeltwister', 'Kartoffeltwister', '20261214'],
+      ['raclette', 'Raclette', '20261214'],
+      ['maronen', 'Heiße Maronen', '20261214'],
+    ];
     const foodCards = foodGrid.locator('.cologne-food-card');
-    await expect(foodCards).toHaveCount(6);
-    for (const [index, food] of foods.entries()) {
+    await expect(foodCards).toHaveCount(foods.length);
+    for (const [index, [slug, name, date]] of foods.entries()) {
       const card = foodCards.nth(index);
-      await expect(card.locator('img')).toHaveAttribute('src', `/assets/images/events/cologne-food-${food}-ai-20261205.webp`);
-      await expect(card.locator('h3')).toHaveText(germanFoodNames[index]);
+      const photo = card.locator('img');
+      await expect(photo).toHaveAttribute('src', `/assets/images/events/cologne-food-${slug}-ai-${date}.webp`);
+      await expect(card.locator('h3')).toHaveText(name);
       await expect(card.locator('p')).toHaveCount(2);
+      if (date === '20261214') {
+        await photo.scrollIntoViewIfNeeded();
+        await expect.poll(() => photo.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+      }
     }
     await expect(foodGrid).not.toContainText(/€|\bEUR\b|ユーロ|価格|\bprice\b|\bAI\b/i);
     const localGrid = article.locator('.cologne-local-food-grid');
@@ -268,6 +282,11 @@ for (const edition of ['ja', 'en']) {
     expect(foodSectionText).toContain(localFirst);
     expect(foodSectionText.indexOf(localFirst)).toBeLessThan(foodSectionText.indexOf('Glühwein'));
     expect((foodSectionText.match(/\bAI\b/g) || []).length).toBe(2);
+    const faq = article.locator('.cologne-faq');
+    await expect(faq.locator('h3')).toHaveCount(10);
+    await expect(faq.locator('p')).toHaveCount(10);
+    expect(await faq.locator('h3').first().evaluate(h3 => getComputedStyle(h3, '::before').color)).toBe('rgb(21, 78, 124)');
+    expect(await faq.locator('p').first().evaluate(p => getComputedStyle(p, '::before').color)).toBe('rgb(33, 99, 70)');
     const sources = page.locator('.cologne-source-grid');
     const notice = edition === 'ja'
       ? '開催日・会場・プログラムは年により異なるため、参加前に主催者や自治体、交通機関などの公式情報を確認してください。'
@@ -302,8 +321,7 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('xpath=preceding-sibling::*[1]')).toHaveJSProperty('tagName', 'H3');
       await expect(figure.locator('xpath=preceding-sibling::*[1]')).not.toHaveText(/^[①-⑧]/);
     }
-    // Load and decode every article image, including map icons and lazy food/activity images,
-    // so the full-page screenshots can be reviewed without unloaded placeholders.
+    // Load and decode the illustrated map, map icons and lazy food/activity images.
     const images = page.locator('.article-hero-image, .article-body img:visible');
     for (const image of await images.all()) {
       await image.scrollIntoViewIfNeeded();
@@ -330,7 +348,7 @@ for (const edition of ['ja', 'en']) {
     await expect(relatedGuide).toBeVisible();
     expect((await page.request.get(`/germany/${edition}/events/columns/christmas-market-food-guide/`)).ok()).toBe(true);
     await scrollToTop(page);
-    await page.screenshot({ path: testInfo.outputPath(`cologne-${edition}-${testInfo.project.name}.png`), fullPage: true });
+    await page.screenshot({ path: testInfo.outputPath(`cologne-${edition}-${testInfo.project.name}.png`), scale: 'css' });
   });
 }
 
@@ -343,22 +361,32 @@ for (const edition of ['ja', 'en']) {
     const tableTab = schedule.getByRole('tab', { name: edition === 'ja' ? '表' : 'Table', exact: true });
     const timelineTab = schedule.getByRole('tab', { name: edition === 'ja' ? 'タイムライン' : 'Timeline', exact: true });
     const timeline = schedule.locator('.cologne-timeline');
-    await expect(timeline).toBeHidden();
-    await tableTab.press('ArrowRight');
-    await expect(timelineTab).toBeFocused();
+    await expect(schedule.getByRole('tab').first()).toHaveAttribute('id', 'cologne-schedule-timeline-tab');
+    await expect(timelineTab).toHaveAttribute('aria-selected', 'true');
+    await expect(schedule.locator('#cologne-schedule-table')).toBeHidden();
     await expect(timeline).toBeVisible();
     await expect(timeline.locator('tbody tr')).toHaveCount(9);
     await expect(timeline.locator('tbody a.article-heading-map')).toHaveCount(9);
     await expect(timeline.locator('tbody tr').nth(2).locator('.cologne-timeline-bar time').first()).toHaveAttribute('datetime', '2026-11-23');
     await expect(timeline.locator('tbody tr').nth(3).locator('.cologne-timeline-bar time').first()).toHaveAttribute('datetime', '2026-11-13');
     await expect(timeline.locator('.cologne-timeline-bar--late time')).toHaveText(['12/26', '1/10', '12/26', '1/3']);
-    await expect(timeline.locator('.cologne-timeline-holiday-label')).toBeVisible();
+    await expect(timeline.locator('.cologne-timeline-november-label')).toHaveText(edition === 'ja' ? '11/22' : '22 Nov');
+    await expect(timeline.locator('.cologne-timeline-holiday-label:not(.cologne-timeline-november-label)')).toBeVisible();
+    const markerRows = async type => timeline.locator(`tbody tr:has(.cologne-timeline-marker--${type}) th`)
+      .evaluateAll(rows => rows.map(row => row.textContent.trim()[0]));
+    expect(await markerRows('closed')).toEqual(['①', '⑤', '⑥', '⑨']);
+    expect(await markerRows('opening')).toEqual(['④', '⑦', '⑧']);
+    await expect(schedule.locator('.cologne-timeline-exceptions')).toContainText('18:00');
+    await expect(schedule.locator('#cologne-schedule-table tbody tr').nth(7)).toContainText('18:00–21:00');
     if (page.viewportSize().width < 640) {
       expect(await schedule.locator('.cologne-timeline-scroll').evaluate(el => el.scrollWidth > el.clientWidth)).toBe(true);
     }
-    await timelineTab.press('Home');
+    await timelineTab.press('End');
     await expect(timeline).toBeHidden();
     await expect(tableTab).toBeFocused();
+    await tableTab.press('Home');
+    await expect(timelineTab).toBeFocused();
+    await expect(timeline).toBeVisible();
 
     const map = page.locator('[data-cologne-map]');
     const mapFrame = map.locator('iframe');

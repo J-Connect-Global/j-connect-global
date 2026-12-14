@@ -3237,6 +3237,9 @@
             "2026-12-24",
             "2026-12-25"
           ],
+          "opening_overrides": {
+            "2026-11-22": "18:00"
+          },
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://hafen-weihnachtsmarkt.de/de/besuch"
@@ -3344,6 +3347,9 @@
           },
           "season_start": "2026-11-13",
           "season_end": "2026-12-23",
+          "opening_overrides": {
+            "2026-11-22": "18:00"
+          },
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://www.weihnachtsmarkt-stadtgarten.de/startseite/",
@@ -3380,6 +3386,9 @@
           },
           "season_start": "2026-11-19",
           "season_end": "2026-12-23",
+          "opening_overrides": {
+            "2026-11-22": "18:00"
+          },
           "season_status_on_checked_date": "in_season",
           "event_sources": [
             "https://santas-weihnachtsmarkt.de/"

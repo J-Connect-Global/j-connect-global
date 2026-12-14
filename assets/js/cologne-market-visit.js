@@ -14,6 +14,7 @@
       onChange(tabs.indexOf(tab));
     }
 
+    activate(tabs.find(tab => tab.getAttribute('aria-selected') === 'true') || tabs[0]);
     switches.hidden = false;
     for (const [index, tab] of tabs.entries()) {
       tab.addEventListener('click', () => activate(tab));
@@ -37,14 +38,18 @@
     const locale = english ? 'en-GB' : 'ja-JP';
     const dayMs = 86_400_000;
     const dayNumber = iso => Date.parse(iso + 'T00:00:00Z') / dayMs;
-    const periods = JSON.parse(schedule.dataset.cologneSchedule).map(period => period.map(dayNumber));
-    const first = Math.min(...periods.map(([start]) => start));
-    const last = Math.max(...periods.map(([, end]) => end));
+    const periods = JSON.parse(schedule.dataset.cologneSchedule).map(({ start, end, closed, opensAt }) => ({
+      start: dayNumber(start), end: dayNumber(end), closures: closed.map(dayNumber), opensAt
+    }));
+    const first = Math.min(...periods.map(period => period.start));
+    const last = Math.max(...periods.map(period => period.end));
     const monday = first - (new Date(first * dayMs).getUTCDay() + 6) % 7;
     const visibleDays = last - monday + 1;
     const position = day => day - monday + 1;
     const days = Array.from({ length: visibleDays }, (_, index) => new Date((monday + index) * dayMs));
-    const christmas = [...new Set(periods.flatMap(period => period.slice(2)))].filter(day => {
+    const totensonntagDate = '2026-11-22';
+    const totensonntag = dayNumber(totensonntagDate);
+    const christmas = [...new Set(periods.flatMap(period => period.closures))].filter(day => {
       const date = days[day - monday];
       return date.getUTCMonth() === 11 && [24, 25].includes(date.getUTCDate());
     }).sort((a, b) => a - b);
@@ -61,6 +66,14 @@
       const closed = add(parent, 'span', 'cologne-timeline-closed');
       closed.style.gridColumn = position(day);
       closed.setAttribute('aria-hidden', 'true');
+    }
+
+    function addExceptionMarker(track, type, symbol, label) {
+      const marker = add(track, 'span', `cologne-timeline-marker cologne-timeline-marker--${type}`, symbol);
+      marker.style.gridColumn = position(totensonntag);
+      marker.title = label;
+      marker.setAttribute('role', 'img');
+      marker.setAttribute('aria-label', label);
     }
 
     const shortDate = date => `${date.getUTCMonth() + 1}/${date.getUTCDate()}`;
@@ -85,13 +98,40 @@
       const label = new Intl.DateTimeFormat(locale, { month: 'long', ...year, timeZone: 'UTC' }).format(date);
       add(months, 'span', '', label).style.gridColumn = `${index + 1} / span ${monthSpan}`;
     }
+    if (periods.some(period => period.closures.includes(totensonntag) || period.opensAt[totensonntagDate])) {
+      const label = add(weeks, 'span', 'cologne-timeline-holiday-label cologne-timeline-november-label', english ? '22 Nov' : '11/22');
+      label.style.left = `${(position(totensonntag) - .5) / visibleDays * 100}%`;
+      const summary = schedule.querySelector('.cologne-timeline-exceptions');
+      add(summary, 'strong', '', english ? '22 Nov (Totensonntag)' : '11/22（日・Totensonntag）');
+      const closed = periods.flatMap((period, index) => period.closures.includes(totensonntag)
+        ? [String.fromCharCode(0x2460 + index)] : []);
+      if (closed.length) {
+        const note = add(summary, 'span', 'cologne-timeline-status cologne-timeline-status--closed');
+        add(note, 'b', '', '×').setAttribute('aria-hidden', 'true');
+        add(note, 'span', '', english ? `Closed all day ${closed.join(' ')}` : `終日休業 ${closed.join(' ')}`);
+      }
+      const openings = new Map();
+      for (const [index, period] of periods.entries()) {
+        const time = period.opensAt[totensonntagDate];
+        if (!time) continue;
+        const names = openings.get(time) || [];
+        names.push(String.fromCharCode(0x2460 + index));
+        openings.set(time, names);
+      }
+      for (const [time, numbers] of openings) {
+        const note = add(summary, 'span', 'cologne-timeline-status cologne-timeline-status--opening');
+        add(note, 'b', '', '◆').setAttribute('aria-hidden', 'true');
+        add(note, 'span', '', english ? `Opens at ${time} ${numbers.join(' ')}` : `${time}開場 ${numbers.join(' ')}`);
+      }
+    }
+
     if (christmas.length) {
       const label = add(weeks, 'span', 'cologne-timeline-holiday-label', english ? 'Closed 24–25 Dec' : '12/24・25 休業');
       label.style.left = `${(position(christmas[0]) - .5 + (christmas.length - 1) / 2) / visibleDays * 100}%`;
     }
 
     const timetableRows = schedule.querySelectorAll('#cologne-schedule-table tbody tr');
-    for (const [index, [start, end, ...closures]] of periods.entries()) {
+    for (const [index, { start, end, closures, opensAt }] of periods.entries()) {
       const source = timetableRows[index];
       const row = body.insertRow();
       const longName = source.cells[0].textContent.trim();
@@ -117,6 +157,13 @@
           if (late) addTime(bar, finish).setAttribute('aria-hidden', 'true');
         }
         left = closed + 1;
+      }
+      if (closures.includes(totensonntag)) {
+        addExceptionMarker(track, 'closed', '×', english ? 'Closed all day on 22 November' : '11月22日は終日休業');
+      }
+      const opening = opensAt[totensonntagDate];
+      if (opening) {
+        addExceptionMarker(track, 'opening', '◆', english ? `Opens at ${opening} on 22 November` : `11月22日は${opening}開場`);
       }
       const mapLink = source.cells[3].querySelector('a').cloneNode(true);
       mapLink.setAttribute('aria-describedby', name.id);
@@ -162,7 +209,10 @@
   }
 
   const schedule = document.querySelector('[data-cologne-schedule]');
-  if (schedule) wireTabs(schedule, mode => { if (mode === 1) renderTimeline(schedule); });
+  if (schedule) {
+    renderTimeline(schedule);
+    wireTabs(schedule);
+  }
 
   const map = document.querySelector('[data-cologne-map]');
   if (map) {

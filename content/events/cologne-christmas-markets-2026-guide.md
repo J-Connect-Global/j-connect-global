@@ -36,6 +36,9 @@ official_sources:
   - title: "HEAVENUE：主催者公式案内"
     url: "https://www.heavenue.de/"
     group: "markets"
+  - title: "メディアパーク：主催者発表（11月22日の営業時間）"
+    url: "https://www.presseportal.de/pm/183483/40000187"
+    group: "markets"
   - title: "ケルン観光局：MediaParkのサンタ市場"
     url: "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt"
     group: "markets"
@@ -97,11 +100,11 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ⑤ 天使の市場（Neumarkt） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) |
 | ⑥ ニコラウス村（Rudolfplatz） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) |
 | ⑦ シュタットガルテン（Stadtgarten） | 11/13〜12/23 | 月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) |
-| ⑧ メディアパーク（サンタ市場） | 11/19〜12/23 | 月〜土12:00–22:00、日12:00–21:00（主催者発表）。観光局の日別案内とは異なる場合があるため、主催者の最新情報を優先。 | [Google マップ](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) |
+| ⑧ メディアパーク（サンタ市場） | 11/19〜12/23 | 月〜土12:00–22:00、日12:00–21:00（主催者発表）。11/22は18:00–21:00。 | [Google マップ](https://www.google.com/maps/search/?api=1&query=MediaPark+K%C3%B6ln) |
 | ⑨ HEAVENUE（Friesenplatz） | 11/16〜12/23 | 月〜木14:00–22:00、金・土12:00–23:00、日12:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Friesenplatz+K%C3%B6ln) |
 :::
 
-天使の市場とニコラウス村では通常、グリューワインの屋台が1時間長く営業します。11月22日のTotensonntagは会場によって休業・短縮営業が異なります。
+天使の市場とニコラウス村では通常、グリューワインの屋台が1時間長く営業します。
 
 ## どの会場に行くべき？目的別おすすめ
 
@@ -290,6 +293,11 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ![ライベクーヘン](/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp) | Reibekuchen | じゃがいもの揚げ焼き | カリッとした食感で、リンゴソースとも好相性。 |
 | ![フラムラックス・ブレートヒェン](/assets/images/events/cologne-food-flammlachs-broetchen-ai-20261205.webp) | Flammlachs-Brötchen | 炙りサーモンのパン | 直火で香ばしく焼いたサーモンを挟んだ一品。 |
 | ![ゲブランテ・マンデルン](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | 砂糖がけアーモンド | カリッとした砂糖の衣と香ばしさを楽しめます。 |
+| ![らせん切りのじゃがいもを使った串揚げ](/assets/images/events/cologne-food-kartoffeltwister-ai-20261214.webp) | Kartoffeltwister | じゃがいものらせん串揚げ | じゃがいもをらせん状に切り、串ごとカリッと揚げた軽食。 |
+| ![パンにのせたとろけるラクレットチーズ](/assets/images/events/cologne-food-raclette-ai-20261214.webp) | Raclette | ラクレット | とろけたチーズをパンなどにのせる一品。港の飲食案内にも掲載。 |
+| ![紙袋に入った皮付きの焼き栗](/assets/images/events/cologne-food-maronen-ai-20261214.webp) | Heiße Maronen | 焼き栗 | 皮をむきながら食べる温かいおやつ。大聖堂前の2026年版会場図では107番。 |
+
+港マーケットではチュロスや、ハンガリーの揚げパン「ランゴシュ（Lángos）」も楽しめます。屋台の品ぞろえは会場ごとに異なります。
 
 肉を避けるなら、ライベクーヘンやワッフルは材料と調理油を屋台で確認を。大聖堂前では、公式会場図の屋台番号から食べたいものを探せます。
 
@@ -380,6 +388,7 @@ ICE・ICは地域列車と切符の条件が異なります。帰りの列車は
 
 ## よくある質問（FAQ）
 
+:::cologne-faq
 ### ケルンのクリスマスマーケットは何時から何時まで？
 
 多くの主要会場は11時から21時または22時まで。Stadtgartenは平日16時、HEAVENUEは月〜木14時、金〜日12時からです。
@@ -419,6 +428,8 @@ ICE・ICは地域列車と切符の条件が異なります。帰りの列車は
 ### デュッセルドルフから日帰りできる？
 
 はい。Köln Hbfから工事区間を迂回して大聖堂前へ。旧市街の会場まで徒歩で回れます。帰りの列車と終電を確認しておきましょう。
+
+:::
 
 ## 次に行きたい街・関連記事
 

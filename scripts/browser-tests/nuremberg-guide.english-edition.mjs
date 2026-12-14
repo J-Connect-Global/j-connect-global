@@ -79,7 +79,9 @@ for (const edition of ['ja', 'en']) {
     const venues = article.locator('h3.venue-heading');
     await expect(venues).toHaveCount(5);
     await expect(article.locator('h3').filter({ hasText: /^[①-⑳]/ })).toHaveCount(5);
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     await expect(directions).toHaveCount(1);
     await expect(directions.locator('tbody tr')).toHaveCount(5);
     for (let index = 0; index < venueNames.length; index += 1) {
@@ -91,6 +93,10 @@ for (const edition of ['ja', 'en']) {
       await expect(figure).toHaveClass(/article-inline-figure/);
       await expect(figure.locator('img')).toHaveAttribute('alt', /\S/);
       await expect(figure.locator('figcaption')).toContainText(/\S/);
+      if (index === 3) {
+        await expect(figure.locator('img')).toHaveAttribute('src', '/assets/images/events/nuremberg-rathausplatz-sebald-2011.webp');
+        await expect(figure.locator('.article-photo-credit')).toContainText('Aarp65');
+      }
       const mapLink = heading.locator('a.article-heading-map');
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
       await expect(mapLink).toHaveAccessibleName(edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps');
@@ -143,10 +149,10 @@ for (const edition of ['ja', 'en']) {
     await expect(table.locator('tbody')).not.toContainText(/€|ユーロ|Zwetschgenmännle/);
     expect(await table.evaluate(node => node.querySelector('caption').getBoundingClientRect().top
       >= [...node.querySelectorAll('tbody tr')].at(-1).getBoundingClientRect().bottom - 1)).toBe(true);
-    // Both the food section and the related-reading list lead to the dedicated
-    // phrases article; generated sidebar cards are outside this article body.
-    await expect(article.locator(`a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(2);
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    const phrasesUrl = `/germany/${edition}/learn-german/christmas-market-phrases/`;
+    await expect(article.locator(`.reader-inline-card a[data-reader-card][href="${phrasesUrl}"]`)).toHaveCount(1);
+    await expect(page.locator(`#reader-related-articles .market-related-links a[href="${phrasesUrl}"]`).first()).toBeVisible();
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await image.evaluate(async node => { await node.decode(); });

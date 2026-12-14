@@ -173,7 +173,9 @@ for (const edition of ['ja', 'en']) {
           && Math.min(text.bottom, link.bottom) > Math.max(text.top, link.top);
       }), 'Map control should remain on the right, with a 44px target and no overlap').toBe(true);
     }
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     await expect(directions).toHaveCount(1);
     const directionRows = directions.locator('tbody tr');
     await expect(directionRows).toHaveCount(6);
@@ -241,10 +243,10 @@ for (const edition of ['ja', 'en']) {
     expect(await foodTable.evaluate(table => table.querySelector('caption').getBoundingClientRect().top
       >= [...table.querySelectorAll('tbody tr')].at(-1).getBoundingClientRect().bottom - 1),
     'The single food AI disclosure belongs below the rows').toBe(true);
-    await expect(article.locator(`a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(1);
+    await expect(article.locator(`.reader-inline-card a[data-reader-card][href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(1);
     await expect(article.locator('[data-learn-de]')).toHaveCount(0);
     if (edition === 'en') expect(await article.innerText(), 'English article must not contain untranslated Japanese').not.toMatch(/[ぁ-んァ-ヶ一-龠]/);
-    for (const image of await page.locator('.article-hero-image, .article-body img, footer img').all()) await checkImage(image);
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img), footer img').all()) await checkImage(image);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'No horizontal page overflow').toBe(true);
     // Keep section coordinates beside the full-page image so visual reviewers can
     // inspect readable crops without the sticky header covering element captures.

@@ -34,6 +34,8 @@ const COLOGNE_RATINGS = [
   { symbol: '◎', label: '特におすすめ' }
 ];
 const COLOGNE_MARKET_GUIDE = 'cologne-christmas-markets-2026-guide';
+const christmasCities = new Map(readJson('content/christmas-maps/venues.json').cities.map(city => [city.article_slug, city]));
+const christmasSchedules = readJson('content/christmas-maps/schedule-exceptions.json');
 const EVENT_NOTICE = '開催日・会場・プログラムは年により異なるため、参加前に主催者や自治体、交通機関などの公式情報を確認してください。';
 const COMPACT_CHRISTMAS_GUIDES = new Set([
   'cologne-christmas-markets-2026-guide',
@@ -465,12 +467,20 @@ function normalizeLearnGermanItem(item) {
 function writeArticlePage(type, item, allItems, conversations) {
   const config = contentTypes[type];
   const publicPath = outputPathFromUrl(item.url || `/${config.publicBase}/${item.slug}/`);
-  const bodyHtml = markdownToHtml(item.markdown, { type, item, allItems, conversations, dialogueIndex: 0 });
-  const html = renderArticlePage(type, item, bodyHtml, allItems);
+  const context = { type, item, allItems, conversations, dialogueIndex: 0 };
+  const [body, sources = '', related = ''] = christmasCities.has(item.slug)
+    ? item.markdown.split(/^:::market-(?:appendix|related)[ \t]*$/m)
+    : [item.markdown];
+  const bodyHtml = markdownToHtml(body, context);
+  const marketAppendix = {
+    sources: markdownToHtml(sources, context),
+    related: markdownToHtml(related, context)
+  };
+  const html = renderArticlePage(type, item, bodyHtml, allItems, marketAppendix);
   writeText(publicPath, html);
 }
 
-function renderArticlePage(type, item, bodyHtml, allItems) {
+function renderArticlePage(type, item, bodyHtml, allItems, marketAppendix) {
   const config = articleHubConfig(type, item);
   const title = `${item.meta_title || item.title} | ${SITE_NAME}`;
   const canonicalHref = absoluteUrl(item.canonical_url);
@@ -483,7 +493,7 @@ function renderArticlePage(type, item, bodyHtml, allItems) {
   const photoRoleplay = interactiveLearn && bodyHtml.includes('learn-dialogue--photo');
   const learnToolLinks = type === 'learn-german';
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
-  const cologneVisit = item.slug === COLOGNE_MARKET_GUIDE;
+  const christmasVisit = christmasCities.has(item.slug);
   const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
@@ -507,8 +517,8 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${cologneVisit ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-visit-access">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-market-guides">' : ''}${christmasVisit ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'cologne-market-details' : 'market-city-guide'}.css?v=20261214-market-guides">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -516,7 +526,7 @@ ${indent(structuredData, 2)}
 </head>
 <body>
 ${renderHeader(type, item.url)}
-${renderReaderLayout(type, item, allItems, articleBodyHtml, primaryHeroMedia, compactHeader)}
+${renderReaderLayout(type, item, allItems, articleBodyHtml, primaryHeroMedia, compactHeader, marketAppendix)}
 
 ${christmasFilm ? `${indent(renderChristmasFilmDialog(), 2)}\n  <script src="/assets/js/home-brand-film.js" defer></script>\n` : ''}${renderFooter()}
 ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/common.js?v=20261208-standard-header"></script>
@@ -528,13 +538,13 @@ ${extraScripts ? `${indent(extraScripts, 2)}\n` : ''}  <script src="/assets/js/c
 `;
 }
 
-function renderReaderLayout(type, item, allItems, bodyHtml, hero, compactHeader) {
+function renderReaderLayout(type, item, allItems, bodyHtml, hero, compactHeader, marketAppendix) {
   const config = articleHubConfig(type, item);
   const illustrated = item.editorial_layout === 'illustrated-guide';
   const bread = item.id === 'L041';
   const toc = extractReaderContents(bodyHtml, item);
   const related = getReaderRelatedItems(item, allItems);
-  const relatedSections = renderArticleReferences(item, allItems);
+  const relatedSections = renderArticleReferences(item, allItems, marketAppendix.sources);
   const opening = illustrated ? bodyHtml.match(/^<p>[\s\S]*?<\/p>/)?.[0] : '';
   const introduction = illustrated ? `<div class="reader-intro">${opening || `<p>${escapeHtml(item.summary)}</p>`}</div>`
     : compactHeader ? '' : renderArticleOpeningContext(type, item, bodyHtml);
@@ -545,7 +555,7 @@ function renderReaderLayout(type, item, allItems, bodyHtml, hero, compactHeader)
   const learnEnd = type === 'learn-german' ? renderLearnToolLinks('end') : '';
   const beforeBody = [renderArticleToc(toc), illustrated ? '' : letterCta].filter(Boolean).join('\n');
   const afterBody = [learnEnd, renderArticleBackLink(item, config), renderExperienceInvite(type, item), renderDisclaimer(item)].filter(Boolean).join('\n');
-  const compactProse = item.slug === 'christmas-market-phrases' || item.slug === COLOGNE_MARKET_GUIDE;
+  const compactProse = item.slug === 'christmas-market-phrases' || christmasCities.has(item.slug);
   const renderedProse = compactProse ? prose.replace(/\n[ \t]+(?=<)/g, '\n') : illustrated ? prose : indent(prose, 10);
   const desktopContents = toc.length ? `<aside class="article-sidebar" aria-label="記事補助情報">
           <section class="article-sidebar-card article-sidebar-toc">
@@ -569,13 +579,13 @@ ${related.length > 5 ? '<a class="reader-pilot-more" href="#reader-related-artic
     </section>` : '';
 
   const beforeText = [hero, introduction, breadPoints, learnStart].filter(Boolean).join('\n');
-  const referencesAfterRelated = item.slug === COLOGNE_MARKET_GUIDE || Boolean(getChristmasAtlas(item.slug));
+  const referencesAfterRelated = christmasCities.has(item.slug) || Boolean(getChristmasAtlas(item.slug));
   const articleAppendix = illustrated ? [letterCta, referencesAfterRelated ? '' : relatedSections].filter(Boolean).join('\n') : '';
   const sideColumn = [desktopContents, desktopRelated].filter(Boolean).join('\n');
   const mainAppendix = [
     illustrated || referencesAfterRelated ? '' : relatedSections,
     radioFacts,
-    related.length ? renderReaderRelatedFooter(related) : '',
+    related.length ? renderReaderRelatedFooter(related, marketAppendix.related) : '',
     referencesAfterRelated ? relatedSections : ''
   ].filter(Boolean).join('\n');
   return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide reader-pilot${bread ? ' reader-pilot--bread' : ''}${compactHeader ? ' article-main--compact' : ''}">
@@ -668,12 +678,12 @@ function renderReaderRelatedCard(entry, variant = 'sidebar') {
   </a>`;
 }
 
-function renderReaderRelatedFooter(related) {
+function renderReaderRelatedFooter(related, editorialLinks = '') {
   return `<section class="reader-related-footer" id="reader-related-articles" aria-labelledby="reader-related-title">
       <h2 id="reader-related-title">おすすめの関連記事</h2>
       <div class="reader-related-grid">
 ${indent(related.slice(0, 11).map((entry) => renderReaderRelatedCard(entry, 'footer')).join('\n'), 8)}
-      </div>
+      </div>${editorialLinks ? `\n      <div class="market-related-links">${editorialLinks}</div>` : ''}
     </section>`;
 }
 
@@ -760,8 +770,8 @@ function shouldRenderArticleHeroFigure(item) {
 }
 
 function renderArticleExtraScripts(type, item) {
-  if (item.slug === COLOGNE_MARKET_GUIDE) {
-    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-visit-access" defer></script>';
+  if (christmasCities.has(item.slug)) {
+    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-market-guides" defer></script>';
   }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
     return '<script src="/assets/js/german-news-learning.js"></script>';
@@ -769,9 +779,131 @@ function renderArticleExtraScripts(type, item) {
   return '';
 }
 
+const MARKET_DAY_STATUS = {
+  closed: { symbol: '×', label: '終日休業' },
+  short: { symbol: '◆', label: '短縮営業' },
+  changed: { symbol: '◇', label: '特別営業時間' },
+  limited: { symbol: '▧', label: '限定開催' },
+  late: { symbol: '●', label: 'クリスマス後の開催' },
+  pending: { symbol: '?', label: '特別営業時間未確認' }
+};
+
+function marketMapQuery(venue) {
+  return `${venue.lat},${venue.lon}`;
+}
+
+function marketMapLink(venue) {
+  return `https://www.google.com/maps/search/?api=1&query=${marketMapQuery(venue)}`;
+}
+
+function marketVenueLabel(venue) {
+  return `${String.fromCodePoint(0x245f + venue.number)} ${venue.name_ja.replace(/（[^）]*終了）$/, '')}`;
+}
+
+function marketStatusLabel(type) {
+  const { label, symbol } = MARKET_DAY_STATUS[type];
+  return `<span class="market-status market-status--${type}"><b aria-hidden="true">${symbol}</b> <span>${label}</span></span>`;
+}
+
+function marketDate(date) {
+  return `<time datetime="${date}">${date}</time>`;
+}
+
+function renderCityMarketSchedule(rows, context) {
+  const city = christmasCities.get(context.item.slug);
+  const citySchedule = christmasSchedules[city.city];
+  if (!citySchedule || city.venues.length !== rows.length) {
+    throw new Error(`Invalid timetable venue count: ${city.city}`);
+  }
+  const statuses = new Set();
+  const timeline = [];
+  const timetableRows = city.venues.map((venue, index) => {
+    const schedule = citySchedule.venues[String(venue.number)] || {};
+    const periods = schedule.periods || [[venue.season_start, venue.season_end]];
+    const events = schedule.events || {};
+    const [rowNumber, hours, admission] = rows[index];
+    if (Number(rowNumber) !== venue.number || !hours || !admission
+      || periods.some(([start, end], i) => !/^\d{4}-\d{2}-\d{2}$/.test(start) || !/^\d{4}-\d{2}-\d{2}$/.test(end) || start > end
+        || (i > 0 && start <= periods[i - 1][1]))) {
+      throw new Error(`Invalid timetable for ${venue.id}`);
+    }
+    const labelId = `market-schedule-venue-${venue.number}`;
+    const dates = periods.map(([start, end]) => start === end ? marketDate(start) : `${marketDate(start)} – ${marketDate(end)}`);
+    const specialDays = Object.entries(events).sort(([first], [second]) => first.localeCompare(second));
+    for (const [date, [type]] of specialDays) {
+      if (!MARKET_DAY_STATUS[type] || !periods.some(([start, end]) => start <= date && date <= end)) {
+        throw new Error(`Invalid exception ${date} for ${venue.id}`);
+      }
+      statuses.add(type);
+    }
+    const late = periods.some(([, end]) => end.slice(5) > '12-25' || end.slice(0, 4) > periods[0][0].slice(0, 4));
+    if (late) statuses.add('late');
+    if (schedule.limited) statuses.add('limited');
+    timeline.push({ periods, limited: Boolean(schedule.limited), events: Object.fromEntries(specialDays.map(([date, [type, time]]) => [date, [type, time || '']])) });
+    const details = specialDays.map(([date, [type, time]]) =>
+      `<li>${marketDate(date)} ${marketStatusLabel(type)}${time ? ` <span>${escapeHtml(time)}</span>` : ''}</li>`);
+    const flags = [schedule.limited ? marketStatusLabel('limited') : '', late ? marketStatusLabel('late') : ''].filter(Boolean).join(' ');
+    const labels = ['会場', '開催期間', '通常営業時間・例外', '入場・料金', '地図'];
+    const values = [escapeHtml(marketVenueLabel(venue)), dates.join('<br>') + (flags ? '<br>' + flags : ''),
+      renderInline(hours, context) + (details.length ? `<ul class="market-schedule-exceptions">${details.join('')}</ul>` : ''),
+      renderInline(admission, context), renderArticleMapLink(marketMapLink(venue), labelId)];
+    return `<tr role="row">${values.map((value, i) => `<td role="cell" data-label="${labels[i]}"${i === 0 ? ` id="${labelId}"` : ''}${i === 4 ? ' class="cologne-table-map-cell"' : ''}>${value}</td>`).join('')}</tr>`;
+  }).join('\n');
+  const headers = ['会場', '開催期間', '通常営業時間・例外', '入場・料金', '地図'];
+  const legend = [...statuses].map(type => `<li>${marketStatusLabel(type)}</li>`).join('');
+  return `<div class="cologne-schedule market-city-schedule" data-market-schedule="${escapeAttribute(JSON.stringify(timeline))}">
+  <div class="cologne-schedule-switches" role="tablist" aria-label="開催日程の表示切り替え" hidden>
+    <button type="button" role="tab" id="cologne-schedule-timeline-tab" aria-controls="cologne-schedule-timeline" aria-selected="true">タイムライン</button>
+    <button type="button" role="tab" id="cologne-schedule-table-tab" aria-controls="cologne-schedule-table" aria-selected="false" tabindex="-1">表</button>
+  </div>
+  <div id="cologne-schedule-table" role="tabpanel" aria-labelledby="cologne-schedule-table-tab">
+    <div class="jc-table-wrap" role="region" aria-label="会場別の営業時間と入場料" tabindex="0">
+      <table class="jc-info-table cologne-mapped-table market-city-hours" role="table">
+        <thead role="rowgroup"><tr role="row">${headers.map(label => `<th role="columnheader" scope="col">${label}</th>`).join('')}</tr></thead>
+        <tbody role="rowgroup">${timetableRows}</tbody>
+      </table>
+    </div>
+  </div>
+  <div id="cologne-schedule-timeline" role="tabpanel" aria-labelledby="cologne-schedule-timeline-tab" hidden>
+    <p class="cologne-timeline-scroll-help">開催期間を横にスクロールできます</p>
+    <div class="cologne-timeline-scroll" tabindex="0" role="region" aria-label="会場別の開催期間">
+      <table class="cologne-timeline">
+        <thead><tr><th scope="col">会場</th><th scope="col" aria-label="期間">
+          <div class="cologne-timeline-axis">
+            <div class="cologne-timeline-grid cologne-timeline-months"></div>
+            <div class="cologne-timeline-grid cologne-timeline-weeks"></div>
+          </div>
+        </th><th scope="col">地図</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <ul class="cologne-timeline-legend">
+      <li><span class="cologne-timeline-key" aria-hidden="true"></span>開催日</li>${legend}
+    </ul>
+  </div>
+</div>`;
+}
+
+function renderCityMarketMap(illustration, city) {
+  const options = city.venues.map(venue =>
+    `<option value="${marketMapQuery(venue)}">${escapeHtml(marketVenueLabel(venue))}</option>`).join('');
+  const firstVenue = city.venues[0];
+  return `<div class="cologne-market-map" data-cologne-map>
+  <div class="cologne-map-switches" role="tablist" aria-label="会場マップの表示切り替え" hidden>
+    <button type="button" role="tab" id="cologne-map-illustration-tab" aria-controls="cologne-map-illustration" aria-selected="true">イラストマップ</button>
+    <button type="button" role="tab" id="cologne-map-google-tab" aria-controls="cologne-map-google" aria-selected="false" tabindex="-1">Google マップ</button>
+  </div>
+  <div id="cologne-map-illustration" role="tabpanel" aria-labelledby="cologne-map-illustration-tab">${illustration}</div>
+  <div id="cologne-map-google" class="cologne-map-google" role="tabpanel" aria-labelledby="cologne-map-google-tab" hidden>
+    <label class="market-map-picker"><span>Google マップで表示する会場</span><select data-market-map-picker>${options}</select></label>
+    <div data-map-media data-src="https://maps.google.com/maps?q=${marketMapQuery(firstVenue)}&amp;z=16&amp;output=embed" aria-label="選択した会場のGoogle マップ"></div>
+    <p><a data-map-external href="${escapeAttribute(marketMapLink(firstVenue))}">選択した会場をGoogle マップで開く</a></p>
+  </div>
+</div>`;
+}
+
 function renderCologneSchedule(timetable, tableRows) {
-  const { cities } = readJson('content/christmas-maps/venues.json');
-  const city = cities.find(entry => entry.article_slug === COLOGNE_MARKET_GUIDE);
+  const city = christmasCities.get(COLOGNE_MARKET_GUIDE);
   const venues = [...city.venues, ...city.supplementary_venues];
   if (venues.length !== tableRows.length) throw new Error('Cologne timeline and timetable venue counts must match.');
   const periods = venues.map((venue, index) => {
@@ -1070,7 +1202,7 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-faq') {
+    if (christmasCities.has(context.item.slug) && [':::cologne-faq', ':::market-faq'].includes(trimmed)) {
       const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
       if (end < 0) throw new Error('Unclosed Cologne FAQ block.');
       const faq = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
@@ -1128,6 +1260,24 @@ ${indent(routes.join('\n'), 2)}
       const credit = renderArticlePhotoCredit(getArticleImageSrc(entry, entry.type));
       html.push(`<figure class="reader-inline-card">${renderReaderRelatedCard(entry, 'inline')}${credit ? `<figcaption class="article-image-caption">${credit}</figcaption>` : ''}</figure>`);
       index += 1;
+      continue;
+    }
+
+    if (trimmed === ':::market-schedule') {
+      if (!isTableStart(lines, index + 1)) throw new Error(`Missing timetable for ${context.item.slug}`);
+      const table = collectTable(lines, index + 1, context);
+      if (lines[table.nextIndex]?.trim() !== ':::') throw new Error(`Unclosed timetable for ${context.item.slug}`);
+      html.push(renderCityMarketSchedule(table.rows, context));
+      index = table.nextIndex + 1;
+      continue;
+    }
+
+    if (trimmed === ':::market-map') {
+      const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
+      if (end < 0) throw new Error(`Unclosed market map: ${context.item.slug}`);
+      const illustration = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
+      html.push(renderCityMarketMap(illustration, christmasCities.get(context.item.slug)));
+      index = end + 1;
       continue;
     }
 
@@ -1495,7 +1645,8 @@ function collectTable(lines, start, context) {
     return { html: renderCologneFoodGrid(rows, context, { local: true }), nextIndex: index };
   }
 
-  const cologneMapTable = cologne && header.includes('地図');
+  const cityComparison = christmasCities.has(context.item.slug) && header[0] === '会場' && header[1] === '見どころ' && header.includes('地図');
+  const cologneMapTable = (cologne || cityComparison) && header.includes('地図');
   const cologneVenueTable = cologneMapTable && header[1] === '見どころ';
   context.tableIndex = Number(context.tableIndex || 0) + 1;
   const tableId = `${context.item.slug}-table-${context.tableIndex}`;
@@ -1847,7 +1998,7 @@ function isBlockStart(lines, index) {
     || /^\s*[-*]\s+/.test(lines[index])
     || /^\s*\d+\.\s+/.test(lines[index])
     || trimmed === ':::article-info'
-    || trimmed.startsWith(':::article-card ')
+    || /^:::(?:article-card |market-(?:schedule|map|faq)$)/.test(trimmed)
     || isBirdGridStart(lines, index)
     || isBreadGridStart(lines, index)
     || isTableStart(lines, index);
@@ -2313,7 +2464,7 @@ ${indent(links, 4)}
 </details>`;
 }
 
-function renderArticleReferences(item, allItems) {
+function renderArticleReferences(item, allItems, marketAppendix) {
   if (item.slug === COLOGNE_MARKET_GUIDE) {
     const groups = [
       ['old-town', '大聖堂前・旧市街'],
@@ -2343,6 +2494,19 @@ function renderArticleReferences(item, allItems) {
     ? getRelatedLivingGuideItems(item, allItems).map((relatedItem) => `<li><a href="${escapeAttribute(relatedItem.url)}">${escapeHtml(relatedItem.title)}</a></li>`)
     : [];
   const sourceLinks = [];
+  if (christmasCities.has(item.slug)) {
+    const verified = christmasSchedules[christmasCities.get(item.slug).city];
+    const sources = [...verified.sources, ...item.official_sources];
+    const seen = new Set();
+    const links = sources.filter(({ url }) => url && !seen.has(url) && seen.add(url))
+      .map(({ url, title }) => `<li><a href="${escapeAttribute(url)}">${escapeHtml(title)}</a></li>`);
+    return `<section class="related-section official-source-section cologne-sources">
+  <h2>公式情報・参考ソース</h2>
+  <p class="cologne-source-notice">${EVENT_NOTICE}</p>
+  <p><span>日程・営業時間の確認日</span> <time datetime="${escapeAttribute(verified.checkedOn)}">${escapeHtml(verified.checkedOn)}</time></p>
+  <ul>${links.join('')}</ul>${marketAppendix ? `\n${indent(marketAppendix, 2)}` : ''}
+</section>`;
+  }
 
   if (item.official_url && !getChristmasAtlas(item.slug)) {
     sourceLinks.push(`<li><a href="${escapeAttribute(item.official_url)}">公式情報を確認する</a></li>`);

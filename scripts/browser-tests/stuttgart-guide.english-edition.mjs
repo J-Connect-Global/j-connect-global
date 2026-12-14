@@ -136,7 +136,9 @@ for (const edition of ['ja', 'en']) {
     await expect(mapFigure.locator('figcaption')).toContainText('OpenStreetMap');
     await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
     await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     await expect(directions).toHaveCount(1);
     await expect(directions.locator('tbody tr')).toHaveCount(4);
     for (const [index, venue] of venues.entries()) {
@@ -177,7 +179,7 @@ for (const edition of ['ja', 'en']) {
       expect(await article.innerText(), 'English prose must not retain Japanese').not.toMatch(/[\p{Script=Hiragana}\p{Script=Katakana}]/u);
     }
     // Load every lazy photo before visual capture, including those below the fold.
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);

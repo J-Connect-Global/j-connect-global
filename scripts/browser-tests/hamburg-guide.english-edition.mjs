@@ -109,9 +109,11 @@ for (const edition of ['ja', 'en']) {
     const headings = article.locator('h3.venue-heading');
     await expect(headings).toHaveCount(5);
     await expect(article.locator('h2, h3').filter({ hasText: /^[①-⑳]\s/ })).toHaveCount(5);
-    const timetableRows = article.locator('table').first().locator('tbody tr');
+    const timetableRows = article.locator('table.market-city-hours tbody tr');
     await expect(timetableRows).toHaveCount(5);
-    const accessTable = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
+    const accessTable = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     await expect(accessTable).toHaveCount(1);
     await expect(accessTable.locator('tbody tr')).toHaveCount(5);
 
@@ -133,6 +135,10 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('img')).toHaveCount(1);
       await expect(figure.locator('img')).toHaveAttribute('alt', /\S/);
       await expect(figure.locator('figcaption')).not.toBeEmpty();
+      if (index === 3) {
+        await expect(figure.locator('img')).toHaveAttribute('src', '/assets/images/events/hamburg-st-petri-landmark-2015.webp');
+        await expect(figure.locator('figcaption')).toContainText('2015');
+      }
       const credit = figure.locator('.article-photo-credit');
       if (await credit.count()) {
         await expect(credit.locator('a')).toHaveCount(2);
@@ -215,7 +221,7 @@ for (const edition of ['ja', 'en']) {
       }
     }
     await expect(foodTable.locator('tbody')).not.toContainText(/€|\bEUR\b|ユーロ|\bAI\b/i);
-    const phraseLink = article.locator(`a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`);
+    const phraseLink = article.locator(`.reader-inline-card a[data-reader-card][href="/germany/${edition}/learn-german/christmas-market-phrases/"]`);
     await expect(phraseLink).toHaveCount(1);
     if (edition === 'en') {
       expect(await article.innerText(), 'English prose and photo credits must be translated').not.toMatch(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u);
@@ -223,7 +229,7 @@ for (const edition of ['ja', 'en']) {
     }
 
     // Load every lazy image before collecting the six language/viewport records.
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await expect(image).not.toHaveClass(/is-fallback-image/);

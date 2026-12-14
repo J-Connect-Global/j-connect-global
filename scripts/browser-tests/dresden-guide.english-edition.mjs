@@ -49,11 +49,13 @@ for (const edition of ['ja', 'en']) {
     const header = page.locator('header.article-header');
     const article = page.locator('.article-body');
     if (edition === 'en') {
-      await expect(article.locator('td[data-label="Dates"]')).toHaveText([
-        '25 Nov–24 Dec', '25 Nov–3 Jan 2027, with closure dates',
-        '25 Nov–23 Dec. Rauhnächte: 27–30 Dec and 2–6 Jan',
-        '25 Nov–3 Jan 2027, with closure dates', '25 Nov–23 Dec',
+      await expect(article.locator('.market-city-hours tbody td:nth-child(2) time')).toHaveText([
+        '2026-11-25', '2026-12-24', '2026-11-25', '2027-01-03',
+        '2026-11-25', '2027-01-06', '2026-11-25', '2027-01-03',
+        '2026-11-25', '2026-12-23'
       ]);
+      await expect(article.locator('.market-city-hours tbody tr').nth(2)
+        .locator('.market-schedule-exceptions .market-status--closed')).toHaveCount(5);
       await expect(article.locator('td[data-label="Date"]').filter({ hasText: /\b(?:Dec|Jan)\b/ })).toHaveText([
         '24–26 Dec', '27 Dec', '28–30 Dec', '31 Dec', '1 Jan 2027', '2 Jan', '3 Jan', '4–5 Jan', '6 Jan',
       ]);
@@ -189,7 +191,9 @@ for (const edition of ['ja', 'en']) {
       return previous?.matches('h3.venue-heading') && previous.textContent.trim().startsWith('⑤ ');
     })).toBe(true);
 
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     await expect(directions).toHaveCount(1);
     const directionsRows = directions.locator('tbody tr');
     await expect(directionsRows).toHaveCount(5);
@@ -250,7 +254,7 @@ for (const edition of ['ja', 'en']) {
     }
 
     // Validate every included image without constraining the number of cultural photos.
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalHeight > 0; })).toBe(true);

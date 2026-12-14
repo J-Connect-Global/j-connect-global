@@ -13,22 +13,22 @@ for (const edition of ['ja','en']) {
     const text=await main.innerText();
     for(const mark of ['①','②','③','④','⑤','2007','2025','2015','2023','2027','12'])expect(text).toContain(mark);
     await expect(main.locator('img[src="/assets/images/events/neuss-christmas-market-3d-winter-'+edition+'-20261207.webp"]')).toHaveCount(1);
-    const chosen=main.locator('img[src*="neuss-muensterplatz-market-2007.webp"],img[src*="neuss-quirinusmuenster-2025.webp"],img[src*="neuss-furth-st-josef-2015.webp"],img[src*="neuss-racecourse-tribune-2023.webp"]');
-    await expect(chosen).toHaveCount(4);
+    const chosen=main.locator('img[src*="neuss-muensterplatz-market-2007.webp"],img[src*="neuss-am-konvent-2023.webp"],img[src*="neuss-quirinusmuenster-2025.webp"],img[src*="neuss-furth-st-josef-2015.webp"],img[src*="neuss-racecourse-tribune-2023.webp"]');
+    await expect(chosen).toHaveCount(5);
     for(const img of await chosen.all()){
       await img.scrollIntoViewIfNeeded();
       await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
     }
     const captions=await main.locator('figcaption').allTextContents();
-    for(const author of ['Helmut Wessels','Chris06','Solches'])expect(captions.join(' ')).toContain(author);
+    for(const author of ['Helmut Wessels','Paintdog','Chris06','Solches'])expect(captions.join(' ')).toContain(author);
     for(const title of (edition==='ja'?['会場別ガイド','モデルコース','よくある質問','食べ物・飲み物']:['Venue-by-venue','itineraries','Frequently asked','Food and drinks']))expect(text).toContain(title);
     if(edition==='en') {
       expect(text).toContain('weekends only');
-      expect(text).toContain('As of 7 December');
+      expect(text).toContain('The final dates at ⑤ are 19–20 December.');
       expect(text).toContain('21–23 December');
       expect(text).not.toContain('Sunday 6 December is the final day');
     } else {
-      expect(text).toContain('12月7日時点で③フライトホーフ');
+      expect(text).toContain('⑤の最後の開催は12月19〜20日です。');
       expect(text).toContain('12月21〜23日');
       expect(text).not.toContain('12月6日（日）は④北部のニコラウス市の最終日です');
     }
@@ -85,7 +85,9 @@ for (const edition of ['ja','en']) {
     await expect(caption).toContainText('ODbL');
     await expect(caption).toContainText(edition==='ja'?'会場の位置は概略':'Venue locations are approximate');
     await expect(caption).toContainText(edition==='ja'?'③④は終了済み、⑤は週末限定':'Venues ③ and ④ have ended; ⑤ operates on specified weekends only');
-    const directions=page.locator('main.article-main table').filter({has:page.locator('a[href*="google.com/maps/search/"]')});
+    const directions=page.locator('main.article-main table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     await expect(directions).toHaveCount(1);
     const links=directions.locator('tbody a[href*="google.com/maps/search/"]');
     await expect(links).toHaveCount(5);

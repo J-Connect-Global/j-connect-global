@@ -28,3 +28,22 @@ export function loadArticlePhotoCredits(root) {
   }
   return credits;
 }
+
+export function compactPhotoCredit(credit) {
+  if (['CC0', 'Public domain'].includes(credit.license)) {
+    return { sourceLabel: credit.license };
+  }
+
+  const source = new URL(credit.source_url);
+  const title = credit.source_title || (
+    /^CC BY(?:-SA)? [23]\./.test(credit.license) &&
+    source.hostname === 'commons.wikimedia.org' &&
+    source.pathname.startsWith('/wiki/File:')
+      ? decodeURIComponent(source.pathname.slice('/wiki/File:'.length)).replace(/\.[^.]+$/, '').replaceAll('_', ' ')
+      : ''
+  );
+  const edits = credit.modifications
+    .replace(/。元画像と同じライセンスで掲載。$|（変更した画像を元画像のライセンス条件に従い公開）$/g, '')
+    .replace(/3:2にトリミング|横長にトリミング|横長トリミング/g, 'トリミング');
+  return { sourceLabel: [credit.author, title].filter(Boolean).join(' · '), edits };
+}

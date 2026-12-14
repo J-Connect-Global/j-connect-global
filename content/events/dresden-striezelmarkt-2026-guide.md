@@ -54,10 +54,10 @@ updated_at: "2026-12-06"
 last_verified: "2026-12-06"
 canonical_url: "/germany/ja/events/dresden-striezelmarkt-2026-guide/"
 official_url: "https://striezelmarkt.dresden.de/de/"
-image: "/assets/img/events/dresden-christmas-markets-real-20261206.webp"
-image_alt: "灯りがともるアルトマルクトのシュトリーツェルマルクトを見下ろす夕景"
-image_caption: "灯りが広がるアルトマルクト。シュトレンと木工の伝統が息づくシュトリーツェルマルクトを、広場の全景で眺めます（2009年撮影）。"
-image_credit: "Striezelmarkt 2009 00950 — LH DD/Dittrich (© LHD/Dittrich), CC BY-SA 3.0"
+image: "/assets/img/events/dresden-altmarkt-market-2024-hero.webp"
+image_alt: "ドレスデンのアルトマルクトに並ぶシュトリーツェルマルクトの屋台と来場者（2024年11月30日撮影）。"
+image_caption: "ドレスデンのアルトマルクトに並ぶシュトリーツェルマルクトの屋台と来場者（2024年11月30日撮影）。"
+image_credit: "Bybbisch94"
 ---
 
 # ドレスデンのクリスマスマーケット完全ガイド
@@ -98,16 +98,9 @@ image_credit: "Striezelmarkt 2009 00950 — LH DD/Dittrich (© LHD/Dittrich), CC
 ①②③は**エルベ川の南岸にある旧市街**、④は橋を渡った**北岸のハウプト通り**、⑤は旧市街から南へ下った**中央駅側のプラーガー通り**です。中央駅からは⑤→①→②→③→④の順に進むと、同じ道を何度も戻らずに巡れます。
 
 :::market-map
-![雪景色のドレスデンを描いた立体イラストマップ。クリスマスマーケット5会場、エルベ川とアウグストゥス橋の位置関係](/assets/images/events/dresden-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![雪景色のドレスデンを描いた立体イラストマップ。クリスマスマーケット5会場、エルベ川とアウグストゥス橋の位置関係](/assets/images/events/dresden-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-| 会場 | 最寄り停留所の候補 | 駅からの徒歩目安・地図 |
-| --- | --- | --- |
-| ① シュトリーツェルマルクト | Altmarkt / Prager Straße | Dresden Hbfから15〜20分。[会場の地図](https://www.google.com/maps/search/?api=1&query=51.049904,13.738056) |
-| ② ノイマルクトの市 | Altmarkt / Pirnaischer Platz | Dresden Hbfから20〜25分。[会場の地図](https://www.google.com/maps/search/?api=1&query=51.05128,13.74076) |
-| ③ 中世のクリスマス市 | Theaterplatz / Altmarkt | Dresden Hbfから20〜25分。[会場の地図](https://www.google.com/maps/search/?api=1&query=51.05261,13.73893) |
-| ④ アウグストゥスの市 | Neustädter Markt / Albertplatz | Dresden-Neustadt駅から10〜15分。[会場の地図](https://www.google.com/maps/search/?api=1&query=51.05811,13.74131) |
-| ⑤ 冬のイルミネーション | Hauptbahnhof / Walpurgisstraße / Prager Straße | Dresden Hbfから5〜10分。[会場の地図](https://www.google.com/maps/search/?api=1&query=51.0458531,13.7364725) |
 
 徒歩時間・以下の滞在時間は、混雑や信号待ちで変わる編集部の計画目安です。ピンは会場の代表地点で、入場口を指定するものではありません。[DVBの経路検索](https://www.dvb.de/de-de/fahrplan/verbindungsauskunft)で当日の停留所・運行状況を確認できます。[地図データの利用条件](https://www.openstreetmap.org/copyright)。
 
@@ -120,6 +113,8 @@ image_credit: "Striezelmarkt 2009 00950 — LH DD/Dittrich (© LHD/Dittrich), CC
 | ③ 中世のクリスマス市 | 宮殿の厩舎中庭で中世風の工芸と音楽 | 3/3 | 2/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=51.05261,13.73893) |
 | ④ アウグストゥスの市 | エルベ北岸の灯りと多国籍の料理 | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=51.05811,13.74131) |
 | ⑤ 冬のイルミネーション | 中央駅に近く、短時間の食べ歩きに便利 | 2/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=51.0458531,13.7364725) |
+
+:::market-video
 
 ### ① シュトリーツェルマルクト（Striezelmarkt · Altmarkt）：シュトレンと木工の本場 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.049904,13.738056)
 
@@ -209,6 +204,10 @@ Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位
 ### 地元で楽しむ食べ物とお土産
 
 ドレスデンらしい一品は①のシュトレン。食べ歩きならクレッペルヒェン、持ち帰りなら金色のシール付きのシュトレンやエルツ山地の木工品が候補です。
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![ドレスデンのシュトレン](/assets/images/events/christmas-food/stollen.webp) | ドレスデンのシュトレン | ①の名物。持ち帰るなら、本場のドレスデナー・クリストシュトレンの金色のシールが目印。 | [ザクセン観光局の案内](https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt) |
 
 ### クリスマスマーケットの定番
 

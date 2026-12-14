@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { classifyBrowserChanges as classify, parseNameStatus, changedIndexUrls, selectTestFiles, ARTICLE_SPEC } from "./select-browser-scope.mjs";
+import { classifyBrowserChanges as classify, parseNameStatus, changedIndexUrls, changedPhotoCreditPaths, PHOTO_CREDITS, selectTestFiles, ARTICLE_SPEC } from "./select-browser-scope.mjs";
 
 const records = [
   { published: true, url: "/germany/ja/events/koeln/", markdown_path: "/content/events/koeln.md" },
@@ -69,4 +69,46 @@ test("large or ambiguous changes are never selective", () => {
   const wide = Array.from({length: 7}, (_, i) => ({published: true, url:"/germany/ja/events/c"+i+"/", markdown_path:"/content/events/c"+i+".md"}));
   assert.equal(classify(wide.map(r => changed(r.markdown_path.slice(1))), wide).mode, "full");
   assert.equal(classify([changed(ja)], [...records, records[0]]).mode, "full");
+});
+
+test("many photos with known consumers stay scoped to the article", () => {
+  const photos = Array.from({ length: 45 }, (_, i) => `assets/images/events/koeln-${i}.webp`);
+  const refs = Object.fromEntries(photos.map(photo => [photo, [ja, en]]));
+  const result = classify(photos.map(photo => changed(photo, "A")), records, refs);
+  assert.equal(result.mode, "article");
+  assert.equal(result.assets.length, 45);
+  delete refs[photos[0]];
+  assert.equal(classify(photos.map(photo => changed(photo, "A")), records, refs).mode, "full");
+});
+
+test("photo credit edits only select consumers of affected photos", () => {
+  const catalog = images => ({ schema_version: 1, images });
+  const credit = {
+    source_name: "Source", source_url: "https://example.com/image", author: "Author",
+    license: "CC BY 4.0", license_url: "https://example.com/license", modifications: "Crop"
+  };
+  const shared = "assets/images/events/another.webp";
+  const before = catalog([{ ...credit, files: ["/" + map] }]);
+  const after = catalog([{ ...credit, files: ["/" + map, "/" + shared] }]);
+  const creditPaths = changedPhotoCreditPaths(before, after);
+  const changes = [changed(PHOTO_CREDITS)];
+  assert.deepEqual(creditPaths, [shared]);
+  assert.equal(classify(changes, records, { [shared]: [ja] }, {}, creditPaths).mode, "article");
+  assert.equal(classify(changes, records, { [shared]: [ja, "assets/js/shared.js"] }, {}, creditPaths).mode, "full");
+  assert.equal(classify(changes, records).mode, "full");
+});
+
+test("Cologne gallery payloads and their image variants resolve the bilingual guide", () => {
+  const guide = {
+    published: true,
+    url: "/germany/ja/events/cologne-christmas-markets-2026-guide/",
+    markdown_path: "/content/events/cologne-christmas-markets-2026-guide.md"
+  };
+  const galleries = ["ja", "en"].map(locale => `assets/data/cologne-venue-galleries-${locale}.json`);
+  const result = classify([...galleries.map(file => changed(file)), changed(map, "A")], [guide], {
+    [map]: [...galleries, PHOTO_CREDITS]
+  });
+  assert.equal(result.mode, "article");
+  assert.equal(result.routes.length, 2);
+  assert.equal(classify([changed("assets/data/other-gallery.json")], [guide]).mode, "full");
 });

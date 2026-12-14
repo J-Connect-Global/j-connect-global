@@ -3,7 +3,7 @@ slug: "cologne-christmas-markets-2026-guide"
 id: "E021"
 content_type: "event"
 category: "季節行事"
-title: "ケルンのクリスマスマーケット2026"
+title: "ケルンのクリスマスマーケット完全ガイド"
 summary: "ケルンのクリスマスマーケット2026は大聖堂前が12月23日まで、ホイマルクトは2027年1月10日まで。9会場の営業時間、Google マップ、中央駅からの行き方、徒歩コースを紹介。"
 official_sources:
   - title: "大聖堂前：主催者公式案内"
@@ -80,7 +80,7 @@ image_caption: "ケルン大聖堂前のクリスマスマーケット。"
 image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ---
 
-# ケルンのクリスマスマーケット2026
+# ケルンのクリスマスマーケット完全ガイド
 
 2026年のケルンでは11月13日〜12月23日を中心に、各所でクリスマスマーケットが開催されます。大聖堂前は11月16日開幕。初めてなら中央駅から大聖堂前、旧市街、天使の市場への徒歩ルートがおすすめです。クリスマス後も港は2027年1月3日、ホイマルクトは1月10日まで楽しめます（12月24・25日は休業）。
 
@@ -326,6 +326,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![大きなサンタクロースと池のそばの屋台](/assets/images/events/cologne-gallery-mediapark-4381848.webp "大きなサンタクロースと池のそばの屋台")
 ![ツリーの間で光るサンタクロースの飾り](/assets/images/events/cologne-gallery-mediapark-4381851.webp "ツリーの間で光るサンタクロースの飾り")
 ![夕暮れのメディアパークに並ぶ屋台と来場者](/assets/images/events/cologne-gallery-mediapark-4381850.webp "夕暮れのメディアパークに並ぶ屋台と来場者")
+![夕暮れのメディアパークに光るサンタ市場の看板と大きなサンタ像（2026年撮影）](/assets/images/events/cologne-gallery-mediapark-4381846.webp "夕暮れのメディアパークに光るサンタ市場の看板と大きなサンタ像（2026年撮影）")
 :::
 
 **体験・グループ・家族｜滞在目安：60〜90分**

@@ -72,12 +72,12 @@ test("the Dresden feature and its photo credit are visible on mobile in both edi
     await card.scrollIntoViewIfNeeded();
     await expect(card).toBeVisible();
     await expect.poll(() => image.evaluate(node =>
-      node.complete && node.naturalWidth > 0 && node.currentSrc.includes("dresden-christmas-markets-real")
+      node.complete && node.naturalWidth > 0 && node.currentSrc.includes("dresden-altmarkt-market-2024-hero")
     )).toBe(true);
     await expect(source).toBeHidden();
     await credit.locator("summary").click();
     await expect(source).toBeVisible();
-    await expect(credit.getByRole("link", { name: "CC BY-SA 3.0" })).toBeVisible();
+    await expect(credit.getByRole("link", { name: "CC BY 4.0" })).toBeVisible();
     await expect(credit.locator(".article-photo-credit")).toHaveCSS("display", "block");
     const clearance = await feature.evaluate(node =>
       node.querySelector(".article-photo-credit").getBoundingClientRect().top -

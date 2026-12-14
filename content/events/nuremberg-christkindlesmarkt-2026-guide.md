@@ -90,16 +90,9 @@ image_credit: "© Florian Trykowski"
 ①を中心に、③④は北、②は東、⑤は南西の川沿いにあります。聖母教会と聖ゼーバルト教会は目印となる建物で、別の番号のマーケットとしては数えません。
 
 :::market-map
-![雪景色のニュルンベルクを描いた立体イラストマップ。クリスマスマーケット5会場とペグニッツ川・教会](/assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![雪景色のニュルンベルクを描いた立体イラストマップ。クリスマスマーケット5会場とペグニッツ川・教会](/assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-| 番号・会場 | 現地の目印 | ①からの徒歩目安 | 正確な経路 |
-| --- | --- | --- | --- |
-| ① 中央広場・メイン会場 | Hauptmarkt・聖母教会前 | 起点 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45369,11.07735) |
-| ② 子どものクリスマス市 | Hans-Sachs-Platz | 約4〜6分 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45361,11.08006) |
-| ③ 姉妹都市のマーケット | Rathausplatz | 約2〜4分 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45466,11.07741) |
-| ④ 地域産品マーケット | 聖ゼーバルト教会の東側、旧市庁舎の向かい | 約4〜6分 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4552303,11.0770971) |
-| ⑤ フォイヤーツァンゲンボウレ | Fleischbrücke・Zwischen den Fleischbänken | 約3〜5分 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4530101,11.0763508) |
 
 徒歩時間は会場代表地点を結ぶ編集部の目安で、屋台での滞在・混雑・信号待ちは含みません。地図のピンは入口を指定するものではありません。[2026年の公式屋台配置図](https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf)と各会場への経路を併用してください。地理データの利用条件：[OpenStreetMap](https://www.openstreetmap.org/copyright)。
 
@@ -112,6 +105,8 @@ image_credit: "© Florian Trykowski"
 | ③ 姉妹都市のマーケット | 姉妹都市・友好都市の工芸品や食べ物 | 2/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45466,11.07741) |
 | ④ 地域産品マーケット | 聖ゼーバルト教会前で地域の生産者の商品を見比べる | 2/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4552303,11.0770971) |
 | ⑤ フォイヤーツァンゲンボウレ | ペグニッツ川の景色と温かいラム酒入りパンチ | 3/3 | 1/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4530101,11.0763508) |
+
+:::market-video
 
 ### ① 中央広場・メイン会場（Hauptmarkt） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45369,11.07735)
 
@@ -140,8 +135,6 @@ image_credit: "© Florian Trykowski"
 **海外の食文化・少し違う土産探し向け。滞在目安25〜40分。** 2026年の案内には、さいたまのうどんや焼き芋、抹茶、ようかんも登場します。出店や商品は日程で替わるため、お目当てがある場合は[当年の出店紹介](https://www.christkindlesmarkt.de/der-markt/markt-der-partnerstaedte/internationales-flair-am-markt-der-partnerstadte-1.11544587)を確認してください。[市のプログラム](https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html)には各都市の演奏なども掲載されています。**12月23日が最終日**です。
 
 ### ④ 地域産品マーケット（Original Regional・St. Sebald） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4552303,11.0770971)
-
-![市庁舎広場から見た聖ゼーバルト教会](/assets/images/events/nuremberg-rathausplatz-sebald-2011.webp "④ 地域産品マーケットの会場となる市庁舎広場から見た聖ゼーバルト教会（2011年9月撮影）。")
 
 ③のすぐ北、聖ゼーバルト教会の壁のくぼみに並ぶ4つの屋台が「オリジナル・レギオナール」です。フランケン地方やオーバープファルツ地方の作り手が交代で出店し、蜂蜜、蜜ろう、ジャム、地域の飲み物、木や羊毛の手仕事などを紹介します。
 
@@ -178,6 +171,10 @@ image_credit: "© Florian Trykowski"
 ### 持ち帰るなら、焼き菓子と小さな手仕事
 
 レープクーヘンは缶や箱に入ったものなら贈り物に選びやすく、原材料や日持ちは商品ごとに確認できます。飾りなら、金色に輝く天使の飾り「ラウシュゴルトエンゲル」や、干しプラム・イチジク・クルミで作る「ツヴェチュゲンメンレ」が特徴的です。後者は食品に見えても**食べるための人形ではありません**。[公式の人形紹介](https://www.christkindlesmarkt.de/die-welt-der-zwetschgenmannle-1.1686043)も、飾りとして扱うよう説明しています。④では地域の蜂蜜や蜜ろう製品、③では各都市の手工芸品も候補になります。
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![ニュルンベルクのレープクーヘン](/assets/images/events/christmas-food/lebkuchen.webp) | ニュルンベルクのレープクーヘン | 中央広場①で選べる香辛料入りの焼き菓子。持ち帰りなら包装も確認しましょう。 | [観光局の市の案内](https://tourismus.nuernberg.de/erleben/christkindlesmarkt/) |
 
 ### クリスマスマーケットの定番
 

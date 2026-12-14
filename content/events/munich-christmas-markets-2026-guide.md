@@ -98,20 +98,11 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 ①〜④は旧市街の徒歩圏。⑤は中心部の西側、⑦は北側に離れています。⑥は旧市街の南西、Sendlinger Tor近くです。下の徒歩時間は移動だけの編集部目安で、屋台での滞在・信号待ち・混雑時間は含みません。
 
 :::market-map
-![雪景色のミュンヘンを描いた立体イラストマップ。クリスマスマーケット7会場と新市庁舎・フラウエン教会](/assets/images/events/munich-christmas-market-3d-winter-ja-20261207.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。離れた⑤・⑥・⑦は距離を圧縮して描いています。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![雪景色のミュンヘンを描いた立体イラストマップ。クリスマスマーケット7会場と新市庁舎・フラウエン教会](/assets/images/events/munich-christmas-market-3d-winter-ja-20261207.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。離れた⑤・⑥・⑦は距離を圧縮して描いています。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-| 会場 | 現地名 | 最寄り駅・アクセス | 地図 |
-| --- | --- | --- | --- |
-| ① マリエン広場 | Marienplatz | S-Bahn、U3・U6のMarienplatz駅すぐ | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.13712,11.57557) |
-| ② クリッペ市 | Petersplatz | ①から徒歩2〜3分、聖ペーター教会前 | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.13617,11.575908) |
-| ③ レジデンツの村 | Residenz / Kaiserhof | Odeonsplatz駅から徒歩3〜5分。Residenzstraße側から中庭へ | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.1415961,11.5784129) |
-| ④ 中世風マーケット | Wittelsbacherplatz | Odeonsplatz駅から徒歩2〜3分 | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.14342,11.57612) |
-| ⑤ トールウッド冬祭り | Theresienwiese | U4・U5のTheresienwiese駅から主入口へ | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.13485,11.55114) |
-| ⑥ ピンク・クリスマス | Stephansplatz | Sendlinger Tor駅から徒歩約4分 | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.13098,11.56665) |
-| ⑦ シュヴァービングの市 | Münchner Freiheit | U3・U6のMünchner Freiheit駅、北側出口から会場へ | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.1628785,11.5870169) |
 
-番号は会場の代表地点で、屋台や入口一つずつの位置を示していません。正確な経路は各行の地図リンクを利用してください。地理データの照合は2026年12月5日、今回の会期・アクセス確認は12月6日です。[Tollwoodへのアクセス](https://www.tollwood.de/rund-um-ihren-besuch/anfahrt/)／[Schwabingへのアクセス](https://www.schwabingerweihnachtsmarkt.de/besucher-info/anreise/)／[OpenStreetMapの出典・利用条件](https://www.openstreetmap.org/copyright)
+番号は会場の代表地点で、屋台や入口一つずつの位置を示していません。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理データの照合は2026年12月5日、今回の会期・アクセス確認は12月6日です。[Tollwoodへのアクセス](https://www.tollwood.de/rund-um-ihren-besuch/anfahrt/)／[Schwabingへのアクセス](https://www.schwabingerweihnachtsmarkt.de/besucher-info/anreise/)／[OpenStreetMapの出典・利用条件](https://www.openstreetmap.org/copyright)
 
 ### 会場の比較
 
@@ -128,6 +119,8 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 ### 会場ごとの楽しみ方
 
 
+
+:::market-video
 
 ### ① マリエン広場（Marienplatz）：市庁舎のツリーと伝統の屋台 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.13712,11.57557)
 
@@ -231,6 +224,10 @@ LGBTQ+コミュニティを中心に、家族、近隣の人、旅行者も迎�
 ### 地元で楽しむ食べ物とお土産
 
 ④の中世風マーケットではケーゼシュペッツレやシュプフヌーデルンを選べます。ミュンヘンの季節の小物なら②の降誕人形と⑦の作家作品も候補です。
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![中世風マーケットのケーゼシュペッツレ](/assets/images/events/christmas-food/kaesespaetzle.webp) | 中世風マーケットのケーゼシュペッツレ | ④の屋台で楽しめる、細かな麺にチーズを合わせた温かい料理。 | [中世風マーケットの主催者](https://www.mittelaltermarkt-muenchen.de/) |
 
 ### クリスマスマーケットの定番
 

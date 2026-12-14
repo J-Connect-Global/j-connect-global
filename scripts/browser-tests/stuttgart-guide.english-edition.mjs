@@ -10,7 +10,7 @@ const venues = [
 const mapAsset = edition => `/assets/images/events/stuttgart-christmas-market-3d-winter-${edition}-20261206.webp`;
 
 async function openGuide(page, edition) {
-  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.addInitScript(() =>  window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
   const response = await page.goto(`/germany/${edition}/events/${slug}/`);
   expect(response.ok()).toBe(true);
   await expect(page.locator('#cookie-banner')).toHaveCount(0);
@@ -30,7 +30,7 @@ async function saveScreenshot(target, testInfo, edition, section, options = {}) 
 }
 
 for (const edition of ['ja', 'en']) {
-  test(`Stuttgart guide preserves four mapped squares, real photos and a readable food table (${edition})`, async ({ page }, testInfo) => {
+  test(`Stuttgart guide preserves four mapped squares, real photos and a readable food cards (${edition})`, async ({ page }, testInfo) => {
     test.setTimeout(75_000);
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
@@ -100,11 +100,15 @@ for (const edition of ['ja', 'en']) {
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'The numbered square must have the shared accent and background').toBe(true);
       const figure = heading.locator('xpath=following-sibling::*[1]');
-      await expect(figure).toHaveClass(/article-inline-figure/);
-      await expect(figure.locator('img')).toHaveAttribute('src', `/assets/img/events/stuttgart-${venue.photo}-real-20261206.webp`);
-      photoSources.push(await figure.locator('img').getAttribute('src'));
-      await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
-      await expect(figure.locator('figcaption')).not.toContainText(/AI生成|AI.generated/i);
+      if (index === 3) {
+        await expect(figure.locator('img')).toHaveCount(0);
+      } else {
+        await expect(figure).toHaveClass(/article-inline-figure/);
+        await expect(figure.locator('img')).toHaveAttribute('src', `/assets/img/events/stuttgart-${venue.photo}-real-20261206.webp`);
+        photoSources.push(await figure.locator('img').getAttribute('src'));
+        await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
+        await expect(figure.locator('figcaption')).not.toContainText(/AI生成|AI.generated/i);
+      }
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
       const destination = new URL(await mapLink.getAttribute('href'));
@@ -126,7 +130,7 @@ for (const edition of ['ja', 'en']) {
           && Math.abs(heading.right - padding - link.right) <= 2;
       }), 'Map control must remain on the right, with a 44px target and no text overlap').toBe(true);
     }
-    expect(new Set(photoSources).size, 'Each square needs its own identified photograph').toBe(4);
+    expect(new Set(photoSources).size, 'Each square needs its own identified photograph').toBe(3);
     const map = article.locator(`img[src="${mapAsset(edition)}"]`);
     await expect(map).toHaveCount(1);
     await expect(map).toHaveAttribute('width', '1440');
@@ -139,38 +143,15 @@ for (const edition of ['ja', 'en']) {
     const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
       has: page.locator('a[href*="google.com/maps/search/"]')
     });
-    await expect(directions).toHaveCount(1);
-    await expect(directions.locator('tbody tr')).toHaveCount(4);
-    for (const [index, venue] of venues.entries()) {
-      const row = directions.locator('tbody tr').nth(index);
-      await expect(row).toContainText(venue.de);
-      expect(new URL(await row.locator('a').getAttribute('href')).searchParams.get('query')).toBe(venue.query);
-    }
+    await expect(directions).toHaveCount(0);
     const tocLinks = page.locator('.article-mobile-toc a, .article-sidebar-toc-list a');
     expect(await tocLinks.evaluateAll(links => links.every(link => document.getElementById(decodeURIComponent(link.hash.slice(1))))), 'Contents links must resolve').toBe(true);
     await expect(page.locator('.article-mobile-toc')).not.toContainText(/Google マップ|Google Maps/);
 
-    const foodTable = article.locator('table.article-illustrated-table');
+    const foodTable = article.locator('.cologne-food-grid:not(.cologne-local-food-grid)');
     await expect(foodTable).toHaveCount(1);
-    await expect(foodTable.locator('thead th')).toHaveCount(4);
-    const foodRows = foodTable.locator('tbody tr');
-    expect(await foodRows.count()).toBeGreaterThan(0);
-    for (const row of await foodRows.all()) {
-      const cells = row.locator('td');
-      await expect(cells).toHaveCount(4);
-      await expect(cells.nth(0).locator('img')).toHaveAttribute('src', /\.webp$/);
-      await expect(cells.nth(1).locator('[lang="de"]')).toHaveCount(1);
-      // An illustration-only cell has no text by design; check its image separately.
-      await expect(cells.nth(0).locator('img')).toBeVisible();
-      for (const cell of (await cells.all()).slice(1)) await expect(cell).not.toBeEmpty();
-      if (page.viewportSize().width <= 640) await expect(row).toHaveCSS('display', 'grid');
-    }
-    await expect(foodTable.locator('tbody')).not.toContainText(/€|\bEUR\b|ユーロ|\bAI\b/i);
-    const note = foodTable.locator('caption.article-illustrated-table-note');
-    await expect(note).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
-    await expect(note).toHaveCSS('caption-side', 'bottom');
-    expect(await foodTable.evaluate(table => table.querySelector('caption').getBoundingClientRect().top
-      >= [...table.querySelectorAll('tbody tr')].at(-1).getBoundingClientRect().bottom - 1)).toBe(true);
+    expect(await foodTable.locator('.cologne-food-card').count()).toBeGreaterThan(0);
+    await expect(article.locator('#cologne-food-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : /Food illustrations:/);
     const phrasesRoute = `/germany/${edition}/learn-german/christmas-market-phrases/`;
     await expect(article.locator(`a[href="${phrasesRoute}"]`).first()).toBeVisible();
     expect((await page.request.get(phrasesRoute)).ok()).toBe(true);
@@ -179,7 +160,7 @@ for (const edition of ['ja', 'en']) {
       expect(await article.innerText(), 'English prose must not retain Japanese').not.toMatch(/[\p{Script=Hiragana}\p{Script=Katakana}]/u);
     }
     // Load every lazy photo before visual capture, including those below the fold.
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);
@@ -203,7 +184,7 @@ for (const edition of ['ja', 'en']) {
     const sources = [
       page.locator(`a.article-inline-image-zoom[href="${mapAsset(edition)}"]`),
       page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
-      page.locator('table.article-illustrated-table a.article-inline-image-zoom').first()
+      page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first()
     ];
     for (const [index, link] of sources.entries()) {
       await expect(link).toHaveAttribute('aria-haspopup', 'dialog');

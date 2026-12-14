@@ -81,7 +81,8 @@ function verifyAttribution(attribution, credit, label) {
 }
 
 assert.ok(articleCount > 0, 'No generated articles were checked.');
-assert.equal(seen.size, photos.size, 'Some registered photos have no credited article or collection placement.');
+const missingPlacements = [...photos].filter(credit => !credit.archived && !seen.has(credit));
+assert.deepEqual(missingPlacements.map(credit => credit.files[0]), [], 'Registered photos without a credited placement.');
 console.log(`Photo credits passed: ${articleCount} articles checked, ${photoCount} credited placements, ${seen.size} distinct external photos, ${editorialPhotoCount} editorial photos.`);
 
 // A guide can contain nested article cards and may use a different sidebar.

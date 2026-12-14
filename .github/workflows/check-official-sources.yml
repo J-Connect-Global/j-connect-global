@@ -48,14 +48,35 @@ jobs:
           path: .cache/official-sources.json
           key: official-sources-${{ github.run_id }}
 
-      - name: Open an issue when something needs review
+      - name: Preserve weekly review report
+        if: hashFiles('official-sources-report.md') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: official-sources-report-${{ github.run_id }}-${{ github.run_attempt }}
+          path: official-sources-report.md
+          retention-days: 90
+
+      - name: Append to active review queue or open one issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -f official-sources-report.md ]; then
-            title="$(head -n 1 official-sources-report.md)"
-            tail -n +3 official-sources-report.md > body.md
-            gh issue create --repo "${{ github.repository }}" --title "$title" --body-file body.md
-          else
+          set -euo pipefail
+          if [ ! -f official-sources-report.md ]; then
             echo "Nothing to report."
+            exit 0
+          fi
+          repo="$GITHUB_REPOSITORY"
+          title="$(head -n 1 official-sources-report.md)"
+          tail -n +3 official-sources-report.md > body.md
+          # Query all open issues directly (no search-index delay); exclude PRs.
+          queue="$(gh api --paginate "repos/$repo/issues?state=open&per_page=100" --jq '.[] | select((has("pull_request") | not) and (.title | startswith("公式情報の更新チェック"))) | .number' | sort -n | tail -n 1)"
+          if [ -n "$queue" ]; then
+            {
+              printf '## %s\n\n' "$title"
+              printf '週次の追加検出です。過去の未確認項目と確認履歴は上書きしません。\n\n'
+              cat body.md
+            } > queue-comment.md
+            gh issue comment "$queue" --repo "$repo" --body-file queue-comment.md
+          else
+            gh issue create --repo "$repo" --title "$title" --body-file body.md
           fi

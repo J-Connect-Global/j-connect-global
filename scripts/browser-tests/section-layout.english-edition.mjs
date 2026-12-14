@@ -29,19 +29,19 @@ test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
 });
 
-test('Living uses the news empty state and clears search filters within the selected category', async ({ page }) => {
-  const missing = 'jconnect-no-matching-living-article';
-  const category = '住まい';
-  async function emptyStyles(panel) {
-    return panel.evaluate(element => {
-      const box = getComputedStyle(element);
-      const button = getComputedStyle(element.querySelector('button'));
-      return [box.backgroundColor, box.borderRadius, box.padding, box.boxShadow,
-        button.backgroundColor, button.borderRadius, button.minHeight, button.fontWeight];
-    });
-  }
+function emptyStyles(panel) {
+  return panel.evaluate(element => {
+    const box = getComputedStyle(element);
+    const button = getComputedStyle(element.querySelector('button'));
+    return [box.backgroundColor, box.borderRadius, box.padding, box.boxShadow,
+      button.backgroundColor, button.borderRadius, button.minHeight, button.fontWeight];
+  });
+}
 
-  for (const locale of ['ja', 'en']) {
+for (const locale of ['ja', 'en']) {
+  test(`Living uses the news empty state and clears search filters within the selected category (${locale})`, async ({ page }) => {
+    const missing = 'jconnect-no-matching-living-article';
+    const category = '住まい';
     const root = `/germany/${locale}/`;
     await open(page, root + 'events/');
     await page.locator('#newsSearch').fill(missing);
@@ -69,8 +69,8 @@ test('Living uses the news empty state and clears search filters within the sele
     await expect(page).toHaveURL(url => url.searchParams.toString() === `category=${encodeURIComponent(category)}`);
     await expect(livingEmpty).toBeHidden();
     await expect(grid.locator('article:visible').first()).toBeVisible();
-  }
-});
+  });
+}
 
 test('Section titles and shared photo-list preferences agree across editions', async ({ page }) => {
   test.setTimeout(60_000);

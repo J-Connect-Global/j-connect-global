@@ -119,7 +119,16 @@
   border: 1px solid var(--border, #b7cfc6);
   border-radius: 14px;
 }
-.christmas-atlas-card:target { outline: 3px solid #498475; }
+.christmas-atlas-card:not(.christmas-atlas-card--linked):target,
+.christmas-atlas-card.is-highlighted { outline: 3px solid #498475; }
+[data-jc-view-target="christmas-atlas-cards"][hidden] { display: none; }
+.christmas-atlas-cards.is-list-view { grid-template-columns: 1fr; }
+.is-list-view > .christmas-atlas-card {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 28%) minmax(0, 1fr);
+}
+.article-body .is-list-view .christmas-atlas-card .christmas-atlas-photo { border-top-right-radius: 0; }
+.is-list-view .christmas-atlas-legacy-anchor { position: absolute; }
 .article-body .christmas-atlas-card .christmas-atlas-card-photo { margin: 0; }
 .article-body .christmas-atlas-card .christmas-atlas-photo {
   display: block;
@@ -133,6 +142,7 @@
   padding: .35rem .85rem 0;
   font-size: .69rem;
   line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 .christmas-atlas-card-photo summary { cursor: pointer; }
 .christmas-atlas-card-body {
@@ -155,6 +165,16 @@
   color: var(--muted, #426058);
   font-size: .69rem;
   margin-bottom: .28rem;
+}
+.christmas-atlas-card--linked header {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25rem .5rem;
+}
+#christmas-atlas-cards .christmas-atlas-card-area {
+  margin: 0 0 0 auto;
+  text-align: end;
 }
 .christmas-atlas-venue { overflow-wrap: anywhere; }
 .christmas-atlas-card-body .christmas-atlas-dates { font-weight: 700; }
@@ -218,12 +238,6 @@
   margin-top: auto;
   color: var(--jc-blue, #145681);
   font-weight: 700;
-}
-.christmas-atlas-timeline.cologne-timeline :is(th, td):last-child {
-  position: static;
-  width: auto;
-  border-inline-start: 0;
-  text-align: start;
 }
 .christmas-atlas-hours td:nth-child(2) { white-space: normal; }
 .christmas-atlas-hours td:first-child .christmas-atlas-table-venue {

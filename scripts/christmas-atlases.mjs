@@ -104,12 +104,14 @@ export function renderChristmasAtlasMap(atlas, escape) {
 </div>`;
 }
 
-export function renderChristmasAtlasCards(atlas, { escape, imageAttributes, photoCredit }) {
+export function renderChristmasAtlasCards(atlas, { escape, imageAttributes, photoCredit, viewToggle }) {
+  const national = atlas.map === 'germany';
+  const cardsId = 'christmas-atlas-cards';
   const cards = atlas.markets.map(market => {
     const id = anchor(market);
     const caption = market.photoVenue?.[0] || (market.locationPhoto ? labels.location[0] : labels.archived[0]);
     const credit = photoCredit(market.photo);
-    const national = atlas.map === 'germany';
+    const area = `<p class="christmas-atlas-card-area">${escape(market.area[0])}</p>`;
     const guideUrl = market.guide
       ? `/germany/ja/${market.guide}/${market.guideFragment ? `#${market.guideFragment}` : ''}`
       : '';
@@ -117,6 +119,7 @@ export function renderChristmasAtlasCards(atlas, { escape, imageAttributes, phot
     const heading = national
       ? `<a class="christmas-atlas-stretched-link" href="${escape(guideUrl || market.official)}">${label}</a>`
       : label;
+    const title = `<h3 id="${id}-heading">${heading}</h3>`;
     return `<section class="christmas-atlas-card${national ? ' christmas-atlas-card--linked' : ''}" id="${id}" aria-labelledby="${id}-heading">${market.oldAnchor ? `
   <span id="${escape(market.oldAnchor)}" class="christmas-atlas-legacy-anchor"></span>` : ''}
   <figure class="christmas-atlas-card-photo">
@@ -127,8 +130,7 @@ export function renderChristmasAtlasCards(atlas, { escape, imageAttributes, phot
   </figure>
   <div class="christmas-atlas-card-body">
     <header>
-      <p class="christmas-atlas-card-area">${escape(market.area[0])}</p>
-      <h3 id="${id}-heading">${heading}</h3>
+      ${(national ? [title, area] : [area, title]).join('\n      ')}
     </header>
     <p class="christmas-atlas-venue">${escape(market.venue[0])}</p>
     <p class="christmas-atlas-dates">${dateLabels(market)[0]}</p>
@@ -140,7 +142,8 @@ export function renderChristmasAtlasCards(atlas, { escape, imageAttributes, phot
   </div>
 </section>`;
   }).join('\n');
-  return `<div class="christmas-atlas-cards">\n${cards}\n</div>`;
+  const controls = national ? viewToggle(cardsId, { defaultMode: 'grid', compact: false, hidden: true }) + '\n' : '';
+  return `${controls}<div class="christmas-atlas-cards"${national ? ` id="${cardsId}"` : ''}>\n${cards}\n</div>`;
 }
 
 export function renderChristmasAtlasDates(atlas, escape) {

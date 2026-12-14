@@ -18,9 +18,9 @@ published_at: "2026-11-29"
 updated_at: "2026-12-14"
 last_verified: "2026-12-14"
 canonical_url: "/germany/ja/events/germany-christmas-markets-2026/"
-image: "/assets/img/events/cologne-christmas-markets-real-20261205.webp"
-image_alt: "青い夕空の下、ケルン大聖堂の足元で光の天蓋とツリーが輝くクリスマスマーケット"
-image_caption: "夕暮れのケルン大聖堂とロンカリ広場のクリスマスマーケット。"
+image: "/assets/img/events/germany-christmas-markets-heidelberg-press.webp"
+image_alt: "青い夕空の下、ハイデルベルク旧市街の広場に灯りのともった屋台が並ぶ"
+image_caption: "夕暮れのハイデルベルク・マルクト広場のクリスマスマーケット。"
 official_sources:
   - title: "デュッセルドルフ（2026年12月14日確認）"
     url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
@@ -139,7 +139,11 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 ### 屋台グルメ・甘いもの・グリューワイン
 
-![ハンブルク市庁舎前の屋台で焼くソーセージ](/assets/images/events/christmas-market-food-guide-1.webp "ハンブルクのクリスマスマーケットのブラートヴルスト。2025年撮影。")
+:::photo-gallery
+![ハート形のレープクーヘンと焼き菓子が並ぶ屋台](/assets/images/events/christmas-market-food-guide-2.webp "ハイデルベルクの菓子屋台。2009年撮影。")
+![冬の街並みが描かれた赤いグリューワインのカップが2つ並ぶ](/assets/images/events/christmas-atlas/zwickau-gluehwein-cups.webp "ツヴィッカウのクリスマスマーケットのグリューワイン。2018年撮影。")
+![溶けたラクレットチーズをのせたパンとピクルス](/assets/images/events/cologne-food-raclette-ai-20261214.webp "ラクレットチーズのパン（AI生成イメージ）。")
+:::
 
 その街らしい一品なら、アーヘンのプリンテン、ニュルンベルクの小さな焼きソーセージ、フランクフルトのアーモンド菓子ベートマンヒェン、ドレスデンのシュトレン。グリューワインは、屋台で使うワインやスパイス、カップの絵柄も違います。ノンアルコールの温かい飲み物なら「Kinderpunsch」が目印です。
 

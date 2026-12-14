@@ -1,0 +1,44 @@
+name: OpenAI API smoke test
+on:
+  push:
+    branches: [codex/openai-api-smoke-20261214]
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Make one standard API request
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          node <<'NODE'
+          (async () => {
+            if (!process.env.OPENAI_API_KEY) {
+              console.log('Missing GitHub Actions secret');
+              process.exitCode = 1;
+              return;
+            }
+            const result = await fetch('https://api.openai.com/v1/chat/completions', {
+              method: 'POST',
+              headers: {
+                Authorization: 'Bearer ' + process.env.OPENAI_API_KEY,
+                'Content-Type': 'application/json',
+              },
+              body: JSON.stringify({"model":"gpt-6-luna","messages":[{"role":"user","content":"Reply OK."}],"max_completion_tokens":32,"store":false,"service_tier":"default"}),
+              signal: AbortSignal.timeout(20000),
+            });
+            console.log('HTTP status:', result.status);
+            if (!result.ok) {
+              process.exitCode = 1;
+              return;
+            }
+            const { usage } = await result.json();
+            for (const [label, count] of Object.entries(usage ?? {})) {
+              if (Number.isSafeInteger(count)) console.log(label + ':', count);
+            }
+          })().catch(() => {
+            console.log('Request failed before usage was confirmed');
+            process.exitCode = 1;
+          });
+          NODE

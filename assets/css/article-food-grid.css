@@ -62,3 +62,37 @@
   font-size: .8rem;
   font-weight: 700;
 }
+
+.market-phrase-source,
+.market-phrase-translation {
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.market-phrase-source { display: inline-flex; gap: .25rem; align-items: center; }
+.market-phrase-source code { line-height: 1.5; }
+.market-phrase-translation { display: inline-block; }
+
+.market-phrase-play:not([hidden]) {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 34px;
+  flex: none;
+  padding: 0;
+  border: 1px solid var(--jc-line);
+  border-radius: 8px;
+  background: var(--color-card-bg, #fff);
+  color: var(--jc-blue);
+  cursor: pointer;
+}
+
+.market-phrase-play svg { width: 17px; height: 17px; }
+.market-phrase-play:is(:hover, [aria-pressed="true"]) { background: var(--jc-soft); }
+.market-phrase-play:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.market-phrase-play[aria-pressed="true"] path,
+.market-phrase-play[aria-pressed="false"] rect { display: none; }
+
+@media (max-width: 640px) {
+  .market-phrase-play:not([hidden]) { width: 40px; height: 40px; }
+}

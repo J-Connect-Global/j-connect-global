@@ -613,6 +613,7 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "modifications": "横長トリミング・縮小・WebP/JPEG変換（改変版を元画像と同じCC BY-SAライセンスで公開）",
+      "archived": true,
       "files": [
         "/assets/img/events/cologne-christmas-markets-2026-guide.webp",
         "/assets/img/events/cologne-christmas-markets-2026-guide-768w.webp",
@@ -626,6 +627,7 @@
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "modifications": "横長トリミング・縮小・WebP/JPEG変換（改変版を元画像と同じCC BY-SAライセンスで公開）",
+      "archived": true,
       "files": [
         "/assets/img/events/berlin-christmas-markets-2026-guide.webp",
         "/assets/img/events/berlin-christmas-markets-2026-guide-768w.webp",
@@ -1376,6 +1378,7 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "modifications": "横長にトリミング・縮小・WebP/JPEG変換。元画像と同じライセンスで掲載。",
+      "archived": true,
       "files": [
         "/assets/img/events/germany-christmas-markets-2026.webp",
         "/assets/img/events/germany-christmas-markets-2026-768w.webp",
@@ -1739,6 +1742,7 @@
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
       "modifications": "縮小・WebP変換",
+      "archived": true,
       "files": [
         "/assets/images/events/christmas-market-frankfurt-square.webp",
         "/assets/images/events/christmas-market-frankfurt-square-480w.webp"

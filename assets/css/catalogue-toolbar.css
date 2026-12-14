@@ -4,9 +4,9 @@
   gap:6px 12px; margin:0 0 6px;
 }
 .news-list-toolbar > * { min-width:0; }
-.news-list-toolbar .listing-query input { width:100%; min-width:0; }
+.news-list-toolbar .listing-query input { width:100%; min-width:0; line-height:1.4; }
 .news-list-toolbar .news-events-control { margin:0; gap:3px; }
-.news-list-toolbar .listing-period select { width:auto; min-width:0; max-width:100%; min-height:38px; padding-block:6px; }
+.news-list-toolbar .listing-period select { width:auto; min-width:0; max-width:100%; min-height:38px; padding-block:6px; line-height:1.4; }
 .news-list-toolbar .news-events-view-toggle { justify-self:end; width:max-content; max-width:100%; }
 .news-list-toolbar .news-events-view-button { min-width:0; }
 .news-list-count {

@@ -8811,14 +8811,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-14",
       "next_review_due": "2026-12-18"
     },
-    "title": "ドイツのクリスマスマーケットおすすめ10選【2026年】日程・名物・NRWからの行き先",
+    "title": "ドイツのクリスマスマーケット2026｜主要16会場の地図・日程・楽しみ方",
     "category": "季節イベント",
-    "summary": "2026年のドイツのクリスマスマーケットを10都市の代表会場で比較。ケルンやアーヘンへの日帰り、シュトレンや木工を楽しむ週末旅行、12月24日以降も開く会場を、公式日程・営業時間・名物から選べます。",
+    "summary": "2026年のドイツのクリスマスマーケット主要16会場を、番号付き地図・実写真・公式日程で比較。NRWからの日帰り、スケートや観覧車、屋台の名物、クリスマス後に開く会場も選べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-14",
     "canonical_url": "/germany/ja/events/germany-christmas-markets-2026/",
     "tags": [
       "クリスマスマーケット",
@@ -8826,71 +8826,233 @@
       "2026年12月",
       "NRW"
     ],
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-14",
     "related_articles": [
+      "europe-christmas-markets-2026",
       "christmas-market-food-guide",
-      "german-christmas-supermarket-sweets",
       "nrw-christmas-market-day-trips-2026",
-      "christmas-markets-duesseldorf",
+      "cologne-christmas-markets-2026-guide",
       "gluehwein-christmas-market-guide",
-      "christmas-eve-in-germany"
+      "nrw-ice-rinks-winter-2026-27"
     ],
     "city": "ドイツ各地",
-    "location": "ドイツ国内の10都市",
-    "event_date": "2026-11-16〜2026-12-31",
+    "location": "主要16会場",
+    "event_date": "2026-11-16〜2027-01-10",
     "official_url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
     "official_sources": [
       {
-        "title": "ホイマルクトの公式営業日（2026年11月29日確認）",
-        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
-      },
-      {
-        "title": "デュッセルドルフ｜2026年の公式案内（2026年11月29日確認）",
+        "title": "デュッセルドルフ（2026年12月14日確認）",
         "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
       },
       {
-        "title": "ケルン｜2026年の公式案内（2026年11月29日確認）",
+        "title": "ケルン（2026年12月14日確認）",
         "url": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/"
       },
       {
-        "title": "アーヘン｜2026年の公式案内（2026年11月29日確認）",
+        "title": "アーヘン（2026年12月14日確認）",
         "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
       },
       {
-        "title": "フランクフルト｜2026年の公式案内（2026年11月29日確認）",
+        "title": "フランクフルト（2026年12月14日確認）",
         "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
       },
       {
-        "title": "ニュルンベルク｜2026年の公式案内（2026年11月29日確認）",
+        "title": "ニュルンベルク（2026年12月14日確認）",
         "url": "https://www.christkindlesmarkt.de/"
       },
       {
-        "title": "ドレスデン｜2026年の公式案内（2026年11月29日確認）",
+        "title": "ドレスデン（2026年12月14日確認）",
         "url": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt"
       },
       {
-        "title": "シュトゥットガルト｜2026年の公式案内（2026年11月29日確認）",
+        "title": "シュトゥットガルト（2026年12月14日確認）",
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/"
       },
       {
-        "title": "ミュンヘン｜2026年の公式案内（2026年11月29日確認）",
+        "title": "ミュンヘン（2026年12月14日確認）",
         "url": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise"
       },
       {
-        "title": "ハンブルク｜2026年の公式案内（2026年11月29日確認）",
+        "title": "ハンブルク（2026年12月14日確認）",
         "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
       },
       {
-        "title": "主催者の大みそか案内（2026年11月29日確認）",
-        "url": "https://www.weihnachtsmarkt-berlin.de/silvester/"
+        "title": "ベルリン（2026年12月14日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/kontakt/"
       },
       {
-        "title": "ベルリン｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.weihnachtsmarkt-berlin.de/kontakt/"
+        "title": "ローテンブルク（2026年12月14日確認）",
+        "url": "https://www.rothenburg-tourismus.de/reiterlesmarkt"
+      },
+      {
+        "title": "ハイデルベルク（2026年12月14日確認）",
+        "url": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt"
+      },
+      {
+        "title": "ラヴェンナ渓谷（2026年12月14日確認）",
+        "url": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht"
+      },
+      {
+        "title": "ノイス（2026年12月14日確認）",
+        "url": "https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/"
+      },
+      {
+        "title": "ライプツィヒ（2026年12月14日確認）",
+        "url": "https://www.leipzig.travel/entdecken/weihnachten-in-leipzig-region"
+      },
+      {
+        "title": "エアフルト（2026年12月14日確認）",
+        "url": "https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/"
+      },
+      {
+        "title": "ケルン・ホイマルクトの開催日（2026年12月14日確認）",
+        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+      },
+      {
+        "title": "ラヴェンナ渓谷の販売状況（2026年12月14日確認）",
+        "url": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht/tickets"
+      },
+      {
+        "title": "HIS｜都市ラインアップの参考（2026年12月14日確認）",
+        "url": "https://www.his-j.com/theme/christmasmarket/location.html"
       }
     ],
     "image": "/assets/img/events/germany-christmas-markets-2026.webp",
     "image_alt": "アーヘン大聖堂の屋根から見たカッチュホーフと市庁舎（2013年）"
+  },
+  {
+    "id": "E-XMAS-EU-2026",
+    "content_type": "event",
+    "slug": "europe-christmas-markets-2026",
+    "url": "/germany/ja/events/europe-christmas-markets-2026/",
+    "markdown_path": "/content/events/europe-christmas-markets-2026.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 99,
+    "hub_visible": false,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（公式資料照合）",
+      "last_reviewed_at": "2026-12-14",
+      "next_review_due": "2026-12-18"
+    },
+    "title": "ヨーロッパのクリスマスマーケット2026｜20都市の地図と開催日程",
+    "category": "季節イベント",
+    "summary": "フランス、オーストリア、チェコ、ベネルクス、スイス、北欧など欧州20都市のクリスマスマーケットを番号付き地図・実写真・公式日程で比較。洞窟の市やスケート、年末年始の行き先も紹介。",
+    "published_at": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "canonical_url": "/germany/ja/events/europe-christmas-markets-2026/",
+    "tags": [
+      "クリスマスマーケット",
+      "ヨーロッパ旅行",
+      "2026年12月",
+      "NRW"
+    ],
+    "updated_at": "2026-12-14",
+    "related_articles": [
+      "germany-christmas-markets-2026",
+      "europe-christmas-cities-from-nrw",
+      "nrw-christmas-market-day-trips-2026",
+      "strasbourg-weekend-trip",
+      "brussels-weekend-trip",
+      "christmas-market-food-guide"
+    ],
+    "city": "ヨーロッパ各地",
+    "location": "9か国・20都市",
+    "event_date": "2026-11-13〜2027-01-06",
+    "official_sources": [
+      {
+        "title": "パリ（2026年12月14日確認）",
+        "url": "https://parisjetaime.com/evenement/la-magie-de-noel-aux-tuileries-e2680"
+      },
+      {
+        "title": "ストラスブール（2026年12月14日確認）",
+        "url": "https://noel.strasbourg.eu/en/frequently-asked-questions"
+      },
+      {
+        "title": "ランス（2026年12月14日確認）",
+        "url": "https://www.marne.fr/agenda/marche-de-noel-de-reims/"
+      },
+      {
+        "title": "コルマール（2026年12月14日確認）",
+        "url": "https://noel-colmar.com/en/colmar-the-magic-of-christmas/practical"
+      },
+      {
+        "title": "ザルツブルク（2026年12月14日確認）",
+        "url": "https://www.salzburg.info/de/salzburg/advent-stille-nacht/salzburger-christkindlmarkt"
+      },
+      {
+        "title": "ウィーン（2026年12月14日確認）",
+        "url": "https://www.christkindlmarkt.at/en/your-visit/"
+      },
+      {
+        "title": "プラハ（2026年12月14日確認）",
+        "url": "https://prague.eu/en/christmas-markets"
+      },
+      {
+        "title": "チェスキー・クルムロフ（2026年12月14日確認）",
+        "url": "https://www.ckrumlov.info/en/events-18086-christmas-market-2026/"
+      },
+      {
+        "title": "ファルケンブルフ（2026年12月14日確認）",
+        "url": "https://www.kerstmarktgemeentegrot.nl/en/information/information/"
+      },
+      {
+        "title": "マーストリヒト（2026年12月14日確認）",
+        "url": "https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek"
+      },
+      {
+        "title": "アントワープ（2026年12月14日確認）",
+        "url": "https://www.winterinantwerpen.be/en/frequently-asked-questions"
+      },
+      {
+        "title": "ブリュッセル（2026年12月14日確認）",
+        "url": "https://www.winterwonders.be/en/practical-info"
+      },
+      {
+        "title": "ブルージュ（2026年12月14日確認）",
+        "url": "https://www.visitbruges.be/en/winter-glow/christmas-markets"
+      },
+      {
+        "title": "ベルン（2026年12月14日確認）",
+        "url": "https://www.bern.ch/themen/freizeit-und-sport/markte/weihnachtsmarkt"
+      },
+      {
+        "title": "モントルー（2026年12月14日確認）",
+        "url": "https://www.montreuxriviera.com/fr/E1141"
+      },
+      {
+        "title": "バーゼル（2026年12月14日確認）",
+        "url": "https://www.basel.com/en/visit-basel/events/christmas/christmas-market"
+      },
+      {
+        "title": "ルツェルン（2026年12月14日確認）",
+        "url": "https://www.weihnachtsmarkt-luzern.com/datum-und-zeit"
+      },
+      {
+        "title": "ヘルシンキ（2026年12月14日確認）",
+        "url": "https://tuomaanmarkkinat.fi/en/"
+      },
+      {
+        "title": "コペンハーゲン（2026年12月14日確認）",
+        "url": "https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli"
+      },
+      {
+        "title": "ブダペスト（2026年12月14日確認）",
+        "url": "https://adventbazilika.hu/en/contact"
+      },
+      {
+        "title": "HIS｜都市ラインアップの参考（2026年12月14日確認）",
+        "url": "https://www.his-j.com/theme/christmasmarket/location.html"
+      }
+    ],
+    "image": "/assets/img/living/europe-christmas-cities-from-nrw.webp",
+    "image_alt": "ブルージュの歴史的な建物に囲まれたクリスマスマーケット（2017年）",
+    "official_url": "https://noel.strasbourg.eu/en/homepage"
   },
   {
     "id": "C-XMAS-SWEETS",

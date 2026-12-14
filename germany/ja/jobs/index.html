@@ -50,24 +50,8 @@
   <link rel="stylesheet" href="/assets/css/primary-landing.css">
 <link rel="stylesheet" href="/assets/css/listing-pages.css" />
 <style>
-  .jobs-listings-shell{
-    width:min(var(--listing-max), calc(100% - 32px));
-    margin:0 auto 12px;
-  }
-
   .jobs-anchor{
     scroll-margin-top:110px;
-  }
-
-  .jobs-hero-box{
-    display:grid;
-    grid-template-columns:minmax(0,1fr) 240px;
-    gap:16px;
-    align-items:center;
-  }
-
-  .jobs-hero-main{
-    min-width:0;
   }
 
   .jobs-hero-actions{
@@ -399,17 +383,7 @@
     margin:4px 0;
   }
 
-  @media (max-width:1100px){
-    .jobs-hero-box{
-      grid-template-columns:1fr;
-    }
-  }
-
   @media (max-width:759px){
-    .jobs-listings-shell{
-      width:min(100% - 24px, var(--listing-max));
-    }
-
     .jobs-hero-actions{
       grid-template-columns:1fr;
     }
@@ -642,17 +616,15 @@
   </header>
   <!-- LAYOUT:ja-header:end -->
 
-  <section class="hero jc-directory-hero directory-list-heading jc-pillar-directory">
-      <div class="hero-box jc-directory-hero-box jobs-hero-box">
-      <div class="jobs-hero-main directory-list-title">
-        <div class="jc-directory-breadcrumb"><a href="/germany/ja/jobs/">仕事・求人</a><span>求人一覧</span></div>
-        <h1 class="jc-pillar-title">ドイツの仕事・求人</h1>
-        <a class="btn btn-primary directory-list-action" href="/germany/ja/jobs/posting/">求人掲載</a>
-      </div>
+  <header class="jc-opening jc-directory-hero directory-list-heading jc-section-frame">
+    <nav class="jc-opening-crumb" aria-label="パンくずリスト"><a href="/germany/ja/jobs/">仕事・求人</a><span aria-hidden="true">›</span><span>求人一覧</span></nav>
+    <div class="jc-opening-title-row">
+      <h1 class="jc-pillar-title">ドイツの仕事・求人</h1>
+      <a class="btn btn-primary directory-list-action" href="/germany/ja/jobs/posting/">求人掲載</a>
     </div>
-  </section>
+  </header>
 
-  <section class="jobs-anchor jobs-listings-shell" id="job-listings" aria-labelledby="jobListingsTitle">
+  <section class="jobs-anchor jobs-listings-shell jc-section-frame" id="job-listings" aria-labelledby="jobListingsTitle">
   <span class="jc-skip-target" id="main-content" tabindex="-1"></span>
   <div class="listing-toolbar jobs-list-toolbar directory-search-toolbar">
       <div class="listing-query" role="search">

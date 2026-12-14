@@ -114,6 +114,7 @@
 
 #postFormMode{
   display:grid;
+  grid-template-columns:minmax(0,1fr);
   gap:12px;
 }
 
@@ -1219,7 +1220,9 @@
 
 .section-title{font-size:21px}
 
-.form-grid{grid-template-columns:1fr}
+.form-grid{grid-template-columns:minmax(0,1fr)}
+
+.form-field{grid-column:1/-1;min-width:0}
 
 .detail-shell{grid-template-columns:1fr}
 

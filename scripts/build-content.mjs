@@ -521,8 +521,8 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-photo-credits">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${nationalChristmasAtlas ? '20261214-card-views' : christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? `\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css${nationalChristmasAtlas ? '?v=20261214-card-views' : ''}">` : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
@@ -777,7 +777,11 @@ function renderArticleExtraScripts(type, item) {
     return '<script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>';
   }
   if (getChristmasAtlas(item.slug)?.map === 'germany') {
-    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>';
+    return [
+      '<script src="/assets/js/cologne-market-visit.js?v=20261214-national-atlas" defer></script>',
+      '<script src="/assets/js/list-views.js" defer></script>',
+      '<script src="/assets/js/christmas-atlas.js" defer></script>'
+    ].join('\n');
   }
   if (christmasCities.has(item.slug)) {
     return '<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>';
@@ -1310,7 +1314,8 @@ ${indent(routes.join('\n'), 2)}
       const blocks = {
         map: () => renderChristmasAtlasMap(atlas, escapeAttribute),
         cards: () => renderChristmasAtlasCards(atlas, {
-          escape: escapeAttribute, imageAttributes: renderArticleImageAttributes, photoCredit: renderArticlePhotoCredit
+          escape: escapeAttribute, imageAttributes: renderArticleImageAttributes, photoCredit: renderArticlePhotoCredit,
+          viewToggle: renderViewToggle
         }),
         dates: () => atlas.map === 'germany' ? renderGermanyAtlasSchedule(atlas) : renderChristmasAtlasDates(atlas, escapeAttribute)
       };
@@ -1355,6 +1360,17 @@ ${indent(routes.join('\n'), 2)}
         .join('\n');
       const mail = isGermanMailTemplate(quoteLines);
       html.push(`<blockquote${mail ? ' class="learn-mail-template" data-learn-mail lang="de"' : ''}><p${mail ? ` data-learn-de${germanSpokenAttributes(quoteLines.filter(entry => !/^\[![A-Z]+\]/.test(entry)).join(' '), context)}` : ''}>\n${indent(quote, 2)}\n</p></blockquote>`);
+      continue;
+    }
+
+    if (trimmed === ':::photo-gallery') {
+      const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
+      const photos = lines.slice(index + 1, end).filter(line => line.trim()).map(line => parseInlineArticleImage(line.trim()));
+      if (end < 0 || photos.length < 2 || photos.some(photo => !photo)) {
+        throw new Error(`Invalid photo gallery in ${context.item.slug}`);
+      }
+      html.push(`<div class="article-editorial-photo-gallery article-link-grid">${photos.map(photo => renderInlineArticleFigure(photo, context, true)).join('\n')}</div>`);
+      index = end + 1;
       continue;
     }
 
@@ -2025,6 +2041,7 @@ function isBlockStart(lines, index) {
     || /^\s*[-*]\s+/.test(lines[index])
     || /^\s*\d+\.\s+/.test(lines[index])
     || trimmed === ':::article-info'
+    || trimmed === ':::photo-gallery'
     || /^:::(?:article-cards? |market-(?:schedule|map|faq)$)/.test(trimmed)
     || isBirdGridStart(lines, index)
     || isBreadGridStart(lines, index)
@@ -2787,9 +2804,10 @@ function travelHeroImage(slug) {
   return `/assets/img/entry-heroes/travel-${slug}-hero.webp`;
 }
 
-function renderViewToggle(target) {
-  const options = [['grid', 'グリッド'], ['list', '写真付きリスト'], ['compact', '1行リスト']];
-  return `<div class="jc-view-toggle" role="group" aria-label="表示切替" data-jc-view-target="${target}">${options.map(([mode, label]) => `<button type="button" data-view-mode="${mode}" aria-pressed="${mode === 'list'}">${label}</button>`).join('')}</div>`;
+function renderViewToggle(target, { defaultMode = 'list', compact = true, hidden = false } = {}) {
+  const options = [['grid', 'グリッド'], ['list', '写真付きリスト']];
+  if (compact) options.push(['compact', '1行リスト']);
+  return `<div class="jc-view-toggle" role="group" aria-label="表示切替" data-jc-view-target="${target}"${hidden ? ' hidden' : ''}>${options.map(([mode, label]) => `<button type="button" data-view-mode="${mode}" aria-pressed="${mode === defaultMode}">${label}</button>`).join('')}</div>`;
 }
 
 function renderTravelResults(items, credits, config) {

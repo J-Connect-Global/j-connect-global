@@ -3484,6 +3484,7 @@
       "modifications": "横長にトリミング・縮小・WebP変換。"
     },
     {
+      "archived": true,
       "files": [
         "/assets/images/events/christmas-atlas/heidelberg.webp"
       ],
@@ -3493,6 +3494,59 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/heidelberg-universitaetsplatz-press.webp",
+        "/assets/images/events/christmas-atlas/heidelberg-universitaetsplatz-press-480w.webp"
+      ],
+      "source_name": "Heidelberg Marketing / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/130027/6382759",
+      "author": "© Heidelberg Marketing, Foto Tobias Schwerdt",
+      "license": "出典明記で関連記事への編集利用可",
+      "license_url": "https://www.presseportal.de/pm/130027/6382759#:~:text=Abdruck%20honorarfrei",
+      "modifications": "縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/img/events/germany-christmas-markets-heidelberg-press.webp",
+        "/assets/img/events/germany-christmas-markets-heidelberg-press-768w.webp",
+        "/assets/img/events/germany-christmas-markets-heidelberg-press-480w.webp",
+        "/assets/img/events/germany-christmas-markets-heidelberg-press-og.jpg"
+      ],
+      "source_name": "Heidelberg Marketing / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/130027/6382759",
+      "author": "© Heidelberg Marketing, Foto Tobias Schwerdt",
+      "license": "出典明記で関連記事への編集利用可",
+      "license_url": "https://www.presseportal.de/pm/130027/6382759#:~:text=Abdruck%20honorarfrei",
+      "modifications": "縮小・WebP変換。OG画像のみ横長にトリミングしてJPEGへ変換。"
+    },
+    {
+      "files": [
+        "/assets/img/learn-german/christmas-market-phrases-munich.webp",
+        "/assets/img/learn-german/christmas-market-phrases-munich-768w.webp",
+        "/assets/img/learn-german/christmas-market-phrases-munich-480w.webp",
+        "/assets/img/learn-german/christmas-market-phrases-munich-og.jpg"
+      ],
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/warm-mulled-wine-at-munich-christmas-market-29719838/",
+      "author": "Bastian Riccardi",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "横長にトリミング・縮小・WebP/JPEG変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups.webp",
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups-768w.webp",
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsgetr%C3%A4nk_Gl%C3%BChwein...._IMG_8596WI.jpg",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載。"
     },
     {
       "files": [

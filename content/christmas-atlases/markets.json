@@ -270,7 +270,11 @@
           "Sun–Fri 11:00–21:00, Sat 11:00–22:00. Rink through 6 Jan"
         ],
         "official": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt",
-        "photo": "/assets/images/events/christmas-atlas/heidelberg.webp",
+        "photo": "/assets/images/events/christmas-atlas/heidelberg-universitaetsplatz-press.webp",
+        "photoAlt": [
+          "ハイデルベルクの大学広場に立つ、金色に輝くクリスマスピラミッドと屋台",
+          "A golden Christmas pyramid and busy stalls in Heidelberg’s Universitätsplatz"
+        ],
         "region": "southwest"
       },
       {

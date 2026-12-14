@@ -261,7 +261,7 @@ for (const edition of ['ja', 'en']) {
     await expect(mapFigure.locator('figcaption')).toContainText('OpenStreetMap');
     await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
     await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
-    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '距離を圧縮' : 'Distances to outlying venues');
+    await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '距離を圧縮' : 'Distances to ⑤, ⑥ and ⑦ are compressed');
     await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? 'AI生成' : /AI.generated/i);
     await expect(map.locator('xpath=ancestor::a[1]')).toHaveAttribute('href', mapAsset(edition));
     const tocLinks = page.locator('.article-mobile-toc a, .article-sidebar-toc-list a');

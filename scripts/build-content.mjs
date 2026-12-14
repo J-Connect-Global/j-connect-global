@@ -971,7 +971,9 @@ function renderGermanyAtlasSchedule(atlas) {
 
 function renderMarketFoodGrid(rows, context, { local = false } = {}) {
   const noteId = local ? 'cologne-local-food-note' : 'cologne-food-note';
-  const note = local ? '一部の料理画像はAI生成イメージです。' : '料理イラスト：AI生成。';
+  const realPhotos = rows.filter(([cell]) => articlePhotoCredits.has(parseInlineArticleImage(cell)[2])).length;
+  const note = !local ? '料理イラスト：AI生成。' : realPhotos === 0 ? '掲載画像はAI生成イメージです。'
+    : realPhotos < rows.length ? '一部の料理画像はAI生成イメージです。' : '';
   const cards = rows.map(([cell, title, firstLine, secondLine]) => {
     const [, alt, src] = parseInlineArticleImage(cell);
     const heading = renderInline(title, context);
@@ -989,10 +991,10 @@ function renderMarketFoodGrid(rows, context, { local = false } = {}) {
   </div>
 </article>`;
   }).join('\n');
-  return `<div class="bird-profile-grid cologne-food-grid${local ? ' cologne-local-food-grid' : ''}" aria-describedby="${noteId}">
+  return `<div class="bird-profile-grid cologne-food-grid${local ? ' cologne-local-food-grid' : ''}"${note ? ` aria-describedby="${noteId}"` : ''}>
 ${indent(cards, 2)}
 </div>
-<p class="cologne-food-note" id="${noteId}">${note}</p>`;
+${note ? `<p class="cologne-food-note" id="${noteId}">${note}</p>` : ''}`;
 }
 
 function renderCologneRating(score) {

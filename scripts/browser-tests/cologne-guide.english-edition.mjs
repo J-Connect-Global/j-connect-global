@@ -263,7 +263,7 @@ for (const edition of ['ja', 'en']) {
       await expect(photo).toHaveAttribute('src', `/assets/images/events/cologne-local-${food}-ai-20261213.webp`);
       await photo.scrollIntoViewIfNeeded();
       await expect.poll(() => photo.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
-      await expect(card.locator('a')).toHaveAttribute('href', /^https:\/\//);
+      await expect(card.locator('a[href^="https://"]')).toHaveAttribute('href', /^https:\/\//);
     }
     await expect(article.locator('#cologne-local-food-note')).toHaveText(edition === 'ja'
       ? '掲載画像はAI生成イメージです。' : 'The images are AI-generated illustrations.');

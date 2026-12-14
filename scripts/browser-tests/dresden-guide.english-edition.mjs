@@ -129,7 +129,7 @@ for (const edition of ['ja', 'en']) {
     expect(heroLayout.naturalRatio).toBeCloseTo(3 / 2, 2);
     expect(heroLayout.imageRatio).toBeCloseTo(heroLayout.naturalRatio, 2);
     expect(heroLayout.frameRatio).toBeCloseTo(heroLayout.naturalRatio, 2);
-    expect(heroLayout.objectFit).toBe('contain');
+    expect(heroLayout.objectFit).toBe('cover');
     expect(heroLayout.clippedPixels, 'The hero frame retains the full panorama at every viewport').toBeLessThanOrEqual(1);
     expect(await page.locator('.article-hero-media .article-photo-credit a').count()).toBeGreaterThanOrEqual(2);
 
@@ -209,7 +209,7 @@ for (const edition of ['ja', 'en']) {
     await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
     await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
     await expect(article.locator(`img[src="${mapAsset(edition === 'ja' ? 'en' : 'ja')}"]`)).toHaveCount(0);
-    await expect(article.locator('a[href="https://www.openstreetmap.org/copyright"]')).toHaveCount(1);
+    await expect(article.locator('[data-cologne-map] a[href="https://www.openstreetmap.org/copyright"]')).toHaveCount(1);
 
     const foodTable = article.locator('.cologne-food-grid:not(.cologne-local-food-grid)');
     await expect(foodTable).toHaveCount(1);

@@ -6,7 +6,17 @@
 - [GitHub Pagesデプロイ記録](https://api.github.com/repos/J-Connect-Global/j-connect-global/deployments/8534623102/statuses)、[対象を公開したPR #798](https://github.com/J-Connect-Global/j-connect-global/pull/798)、[ケルンの既存マップPR #784](https://github.com/J-Connect-Global/j-connect-global/pull/784)
 - [ケルンの別PR #808](https://github.com/J-Connect-Global/j-connect-global/pull/808) は着手時にレビュー中。ギャラリーは基準の本番ページに含まれていない。
 
+## 表示と動作の検証
+
+- 22ページをChromiumで1440、768、320 CSS pxの各幅で表示。基準のケルン日英版を含む72ケースでタイムライン、表、イラストとGoogleマップの各タブ、料理、関連記事、公式情報を比較した。日程表はJavaScript無効でも表示される。比較画像では固定ヘッダーを非表示にし、外部フレームの枠を記録した。
+- 11都市のGoogle My Mapsからログイン不要でKMLを取得できる。全61会場で、一覧と同じ連番、番号別のスタイル、同順の座標を照合した。フランクフルト、ミュンヘン、ノイスの埋め込みURLもブラウザで開いた。
+- 変更後の10都市の動画フレームは公開oEmbedと一致した。ケルン英語本番の同じプレーヤーで再生開始を確認した。変更後の全幅における配信先での再生は未検証。
+- `npm run build` と `npm run validate` は合格。PRの標準GitHub Actionsと比較資料へのリンクはPR本文に記載する。
+- [比較画像の抜粋](2026-12-14-christmas-city-guides-comparison.jpg)
+
 ## 都市ごとの確認状況
+
+日英両版のレイアウト・地図照合は全都市で合格。下表に素材の未完箇所を示す。全体の合格判定には素材と標準CIの確認が必要。
 
 | 都市 | 日英の確認対象 | 開催風景の写真 | 短尺動画 |
 | --- | --- | --- | --- |

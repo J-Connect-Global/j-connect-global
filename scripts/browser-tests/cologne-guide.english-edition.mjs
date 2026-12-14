@@ -314,7 +314,7 @@ for (const edition of ['ja', 'en']) {
     expect(foodSectionText).toContain(edition === 'ja' ? '港マーケットではチュロス' : 'The Harbour Market also lists churros');
     const relatedGuide = article.locator(`figure.reader-inline-card > a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
     const practiceGuide = article.locator(`figure.reader-inline-card > a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`);
-    await expect(relatedGuide).toContainText(edition === 'ja' ? '屋台グルメ10選' : 'Ten foods to try');
+    await expect(relatedGuide).toContainText(edition === 'ja' ? '屋台グルメ図鑑' : 'German Christmas market food guide');
     await expect(practiceGuide).toContainText(edition === 'ja' ? 'クリスマスマーケットで使えるドイツ語' : 'German for Christmas markets');
     for (const link of [relatedGuide, practiceGuide]) {
       await expect(link.locator('img')).toHaveCount(1);

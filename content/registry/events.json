@@ -9009,14 +9009,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-18"
+      "last_reviewed_at": "2026-12-14",
+      "next_review_due": "2027-11-01"
     },
-    "title": "ドイツのクリスマスマーケットで食べたい屋台グルメ10選｜2026年の値段と注文のドイツ語",
+    "title": "ドイツのクリスマスマーケット屋台グルメ図鑑｜食べ物・お菓子・グリューワイン",
     "category": "季節・文化",
-    "summary": "焼きソーセージ、ライベクーヘン、炙りサーモン、プリンテンなど屋台グルメ10選。デュッセルドルフ、ケルン、アーヘンの実際の屋台番号、値段、2人分の予算と注文フレーズを紹介します。",
+    "summary": "焼きソーセージ、じゃがいも料理、各地の焼き菓子、赤・白・ロゼのグリューワインまで。ドイツのクリスマスマーケットの食べ物・飲み物を写真付きで紹介し、地域・会場による違いと注文のドイツ語もまとめました。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-14",
     "canonical_url": "/germany/ja/events/columns/christmas-market-food-guide/",
     "tags": [
       "クリスマスマーケット",
@@ -9024,7 +9024,7 @@
       "ケルン",
       "デュッセルドルフ"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-14",
     "related_articles": [
       "germany-christmas-markets-2026",
       "gluehwein-christmas-market-guide",
@@ -9035,27 +9035,55 @@
     "city": "ドイツ各地",
     "location": "",
     "event_date": "アドベント・クリスマスの季節",
-    "official_url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf",
+    "official_url": "https://www.koelnerweihnachtsmarkt.com/",
     "official_sources": [
       {
-        "title": "ケルン大聖堂前の公式会場図（PDF）（2026年11月29日確認）",
-        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf"
+        "title": "ケルン大聖堂前の公式出店・会場図（2026年12月14日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/"
       },
       {
-        "title": "ケルン港の主催者による飲食案内（2026年11月29日確認）",
+        "title": "ケルン港の飲食案内（2026年12月14日確認）",
         "url": "https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken"
       },
       {
-        "title": "アーヘンの公式出店一覧（PDF）（2026年11月29日確認）",
-        "url": "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf"
+        "title": "ケルン・天使の市場の飲食案内（2026年12月14日確認）",
+        "url": "https://www.markt-der-engel.de/"
       },
       {
-        "title": "Printenbäckerei Kleinの商品・原材料表示（2026年11月29日確認）",
-        "url": "https://printen.de/Printenshop/Cellophanbeutel/Die-Originalen-font-color000000knusprig-hart/440/Kraeuter-Schnitt-Printen"
+        "title": "アーヘンの主催者案内（2026年12月14日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/"
       },
       {
-        "title": "WDRによる主催者・販売者への価格調査（2026年11月29日確認）",
-        "url": "https://www1.wdr.de/wirtschaft/weihnachtsmaerkte-gluehwein-preise-nrw-100.html"
+        "title": "ニュルンベルク観光局の屋台名物（2026年12月14日確認）",
+        "url": "https://tourismus.nuernberg.de/erleben/events/feste-maerkte/kulinarische-spezialitaeten-auf-dem-nuernberger-christkindlesmarkt/"
+      },
+      {
+        "title": "シュトゥットガルトの公式出店一覧（2026年12月14日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/interaktiver-lageplan/"
+      },
+      {
+        "title": "ドレスデン市の市場案内（2026年12月14日確認）",
+        "url": "https://striezelmarkt.dresden.de/de/"
+      },
+      {
+        "title": "リューベック市のクリスマスマーケット案内（2026年12月14日確認）",
+        "url": "https://www.luebeck.de/de/stadtleben/freizeit/weihnachtsmaerkte/weihnachtsmaerkte"
+      },
+      {
+        "title": "ドイツワイン協会のグリューワイン解説（2026年12月14日確認）",
+        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1570/gl%C3%BChwein-beliebtes-saisongetr%C3%A4nk-mit-langer-tradition"
+      },
+      {
+        "title": "ドイツワイン協会の白・ロゼの解説（2026年12月14日確認）",
+        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1374/wei%C3%9F-und-ros%C3%A9-bei-winzergl%C3%BChwein-im-trend"
+      },
+      {
+        "title": "ベルリン・ルチアの公式出店一覧（2026年12月14日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/staende/"
+      },
+      {
+        "title": "フランクフルト観光局の市場案内（2026年12月14日確認）",
+        "url": "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt"
       }
     ],
     "image": "/assets/img/events/christmas-market-food-guide.webp",

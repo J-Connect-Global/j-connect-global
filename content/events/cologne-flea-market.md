@@ -13,7 +13,14 @@ tags: ["マーケット", "中古文化", "週末", "ケルン", "地域交流"]
 status: "published"
 published: true
 canonical_url: "/germany/ja/events/cologne-flea-market/"
-official_url: ""
+official_url: "https://coelln-konzept.de/termine.php"
+official_sources:
+  - title: "Cölln Konzept：ニッペスの蚤の市"
+    url: "https://www.coelln-konzept.de/markt/markt.php?mid=nippes"
+  - title: "Cölln Konzept：開催一覧"
+    url: "https://coelln-konzept.de/termine.php"
+  - title: "koeln.de：ケルンの主な蚤の市"
+    url: "https://www.koeln.de/flohmaerkte/ll/die-beliebtesten-flohmaerkte-in-koeln/"
 related_articles: ["family-weekend-events-nrw"]
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 updated_at: "2026-06-12"
@@ -21,7 +28,25 @@ updated_at: "2026-06-12"
 
 # ケルンの蚤の市・フリーマーケットの楽しみ方
 
-この記事は、ケルンの蚤の市を、安い生活用品を探す場所だけでなく、物を使い継ぐ文化と地域の日常に触れる場所として紹介します。週末の散歩を楽しみたい人、中古品の背景を知って選びたい人に向け、会場ごとの違いと面白い見方を説明します。初めてでも、値段交渉だけを目的にせず、自分に合う市場を選べるようになります。
+日曜のケルンで古い食器やレコードを見て回るなら、まずはどんな市場に行きたいかを決めると選びやすくなります。住宅街の空気を味わうならニッペス、古本をじっくり探すならリーエル、川沿いの散歩も楽しみたいなら旧市街。市場の違い、訪問前に確認すること、手に取った品の見方をまとめました。
+
+## 行き先を決める｜ケルンの蚤の市3会場
+
+| 会場 | 向いている人 | 場所・開催案内 |
+| --- | --- | --- |
+| ① ニッペスの蚤の市 | 住宅街の広場で、食器や雑貨をゆっくり見比べたい人 | Wilhelmplatz、KVBのFlorastraße駅から。[主催者の日程](https://www.coelln-konzept.de/markt/markt.php?mid=nippes) |
+| ② リーエルの古本・コレクター市 | 古本や古い印刷物を一冊ずつ見て回りたい人 | ケルン動物園の近く。[会場案内](https://www.koeln.de/flohmaerkte/ll/die-beliebtesten-flohmaerkte-in-koeln/) |
+| ③ ケルン旧市街の蚤の市 | 中古品探しとライン川沿いの散歩を組み合わせたい人 | 旧市街のライン川沿い。[開催一覧](https://coelln-konzept.de/termine.php) |
+
+開催日や交通は変わります。出発前に各会場の最新案内をご確認ください。
+
+## 行く前の準備から帰り道まで
+
+:::article-info
+- **前日**　主催者の案内で、開催日・場所・荒天時の変更を確認します。同じ広場でも、曜日によって別の市場が開かれます。
+- **会場に着いたら**　まず一周して、値段と品物の状態を見比べます。探している物が決まっていれば、寸法や型番をスマホに控えておくと便利です。
+- **買う直前**　傷や付属品を出店者と確認します。家具などは自宅まで持ち帰れることを確かめてから決めましょう。
+:::
 
 ## 蚤の市が映す暮らし
 

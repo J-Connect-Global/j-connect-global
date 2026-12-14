@@ -65,7 +65,7 @@
   font-size: .6rem;
 }
 
-.cologne-market-map .article-inline-image-zoom:has(> .cologne-illustration-pin) {
+.article-inline-image-zoom:has(> .cologne-illustration-pin) {
   position: relative;
   container-type: inline-size;
 }
@@ -132,10 +132,7 @@
   content: "";
 }
 
-.cologne-pin-plaque strong,
-.cologne-pin-plaque small {
-  display: block;
-}
+.cologne-pin-plaque > * { display: block; }
 
 .cologne-pin-plaque strong { font-weight: 800; }
 .cologne-pin-plaque small { font-size: .73em; }
@@ -145,7 +142,7 @@
   margin-block-start: .55rem;
 }
 
-.cologne-local-food-grid .bird-card-body p:last-child {
+.cologne-local-food-grid p:last-child {
   font-size: .84rem;
 }
 

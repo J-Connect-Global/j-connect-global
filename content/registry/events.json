@@ -9233,10 +9233,16 @@
     "updated_at": "2026-12-14",
     "related_articles": [
       "germany-christmas-markets-2026",
+      "christmas-market-phrases",
       "gluehwein-christmas-market-guide",
+      "cologne-christmas-markets-2026-guide",
+      "christmas-markets-duesseldorf",
+      "aachen-christmas-market-2026-guide",
+      "nuremberg-christkindlesmarkt-2026-guide",
+      "dresden-striezelmarkt-2026-guide",
+      "stuttgart-christmas-market-2026-guide",
       "german-christmas-supermarket-sweets",
-      "german-christmas-dinner",
-      "cologne-christmas-markets-2026-guide"
+      "german-christmas-dinner"
     ],
     "city": "ドイツ各地",
     "location": "",
@@ -9245,51 +9251,138 @@
     "official_sources": [
       {
         "title": "ケルン大聖堂前の公式出店・会場図（2026年12月14日確認）",
-        "url": "https://www.koelnerweihnachtsmarkt.com/"
+        "url": "https://www.koelnerweihnachtsmarkt.com/",
+        "group": "markets"
       },
       {
         "title": "ケルン港の飲食案内（2026年12月14日確認）",
-        "url": "https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken"
+        "url": "https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken",
+        "group": "markets"
       },
       {
         "title": "ケルン・天使の市場の飲食案内（2026年12月14日確認）",
-        "url": "https://www.markt-der-engel.de/"
+        "url": "https://www.markt-der-engel.de/",
+        "group": "markets"
       },
       {
         "title": "アーヘンの主催者案内（2026年12月14日確認）",
-        "url": "https://aachenweihnachtsmarkt.de/"
+        "url": "https://aachenweihnachtsmarkt.de/",
+        "group": "markets"
       },
       {
         "title": "ニュルンベルク観光局の屋台名物（2026年12月14日確認）",
-        "url": "https://tourismus.nuernberg.de/erleben/events/feste-maerkte/kulinarische-spezialitaeten-auf-dem-nuernberger-christkindlesmarkt/"
+        "url": "https://tourismus.nuernberg.de/erleben/events/feste-maerkte/kulinarische-spezialitaeten-auf-dem-nuernberger-christkindlesmarkt/",
+        "group": "markets"
       },
       {
         "title": "シュトゥットガルトの公式出店一覧（2026年12月14日確認）",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/interaktiver-lageplan/"
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/interaktiver-lageplan/",
+        "group": "markets"
       },
       {
         "title": "ドレスデン市の市場案内（2026年12月14日確認）",
-        "url": "https://striezelmarkt.dresden.de/de/"
+        "url": "https://striezelmarkt.dresden.de/de/",
+        "group": "markets"
       },
       {
         "title": "リューベック市のクリスマスマーケット案内（2026年12月14日確認）",
-        "url": "https://www.luebeck.de/de/stadtleben/freizeit/weihnachtsmaerkte/weihnachtsmaerkte"
+        "url": "https://www.luebeck.de/de/stadtleben/freizeit/weihnachtsmaerkte/weihnachtsmaerkte",
+        "group": "markets"
       },
       {
         "title": "ドイツワイン協会のグリューワイン解説（2026年12月14日確認）",
-        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1570/gl%C3%BChwein-beliebtes-saisongetr%C3%A4nk-mit-langer-tradition"
+        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1570/gl%C3%BChwein-beliebtes-saisongetr%C3%A4nk-mit-langer-tradition",
+        "group": "drinks"
       },
       {
         "title": "ドイツワイン協会の白・ロゼの解説（2026年12月14日確認）",
-        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1374/wei%C3%9F-und-ros%C3%A9-bei-winzergl%C3%BChwein-im-trend"
+        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1374/wei%C3%9F-und-ros%C3%A9-bei-winzergl%C3%BChwein-im-trend",
+        "group": "drinks"
       },
       {
         "title": "ベルリン・ルチアの公式出店一覧（2026年12月14日確認）",
-        "url": "https://www.lucia-weihnachtsmarkt.de/staende/"
+        "url": "https://www.lucia-weihnachtsmarkt.de/staende/",
+        "group": "markets"
       },
       {
         "title": "フランクフルト観光局の市場案内（2026年12月14日確認）",
-        "url": "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt"
+        "url": "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt",
+        "group": "markets"
+      },
+      {
+        "title": "ケルン大聖堂前の公式マグ写真（2026年12月14日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5",
+        "group": "drinks"
+      },
+      {
+        "title": "醸造家とオリジナルのレシピ（2026年12月14日確認）",
+        "url": "https://weihnachtspromenade.de/faqs/",
+        "group": "drinks"
+      },
+      {
+        "title": "3種類と2026年の陶器マグ（2026年12月14日確認）",
+        "url": "https://duesseldorf.t-online.de/region/duesseldorf/id_101511000/weihnachtsmarkt-duesseldorf-so-wird-roncalli-s-weihnachtspromenade-am-rhein.html",
+        "group": "drinks"
+      },
+      {
+        "title": "アーヘンの屋台と品種の公式案内（2026年12月14日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/de/seiten/stande/oecher-gluhwein-treff-schmitz-nr-65-katschhof/",
+        "group": "drinks"
+      },
+      {
+        "title": "ニュルンベルクの味と年替わりマグ（2026年12月14日確認）",
+        "url": "https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706",
+        "group": "drinks"
+      },
+      {
+        "title": "歴代のマグ写真（2026年12月14日確認）",
+        "url": "https://www1.nordbayern.de/nuernberg/die-gluhwein-tassen-auf-dem-christkindlesmarkt-von-1990-bis-2019-1.5663273",
+        "group": "drinks"
+      },
+      {
+        "title": "トリーア市の案内（2026年12月14日確認）",
+        "url": "https://www.trier.de/leben-in-trier/kultur-freizeit/konzerte-events/12656.Trierer-Weihnachtsmarkt.html",
+        "group": "drinks"
+      },
+      {
+        "title": "ハンブルク市の市庁舎前案内（2026年12月14日確認）",
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+        "group": "drinks"
+      },
+      {
+        "title": "ミュンヘン市のイーザル門案内（2026年12月14日確認）",
+        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/die-muenchner-feuerzangenbowle",
+        "group": "drinks"
+      },
+      {
+        "title": "フランクフルト公式のマグ写真（2026年12月14日確認）",
+        "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt/gluehweintassen-galerie",
+        "group": "drinks"
+      },
+      {
+        "title": "ドレスデンの2026年版マグ写真（2026年12月14日確認）",
+        "url": "https://www.striezeltaler.de/produkt/original-dresdner-striezeltasse-2026/",
+        "group": "drinks"
+      },
+      {
+        "title": "リューデスハイムの2026年版マグ写真（2026年12月14日確認）",
+        "url": "https://www.ruedesheimer-weihnachtsmarkt.de/ruedesheimer-gluehweintasse-2026/",
+        "group": "drinks"
+      },
+      {
+        "title": "WDRのNRW州の屋台価格調査（2026年12月14日確認）",
+        "url": "https://www1.wdr.de/wirtschaft/weihnachtsmaerkte-gluehwein-preise-nrw-100.html",
+        "group": "prices"
+      },
+      {
+        "title": "t-onlineのケルン港取材（2026年12月14日確認）",
+        "url": "https://koeln.t-online.de/region/koeln/id_101534622/weihnachtsmarkt-am-schokoladenmuseum-in-koeln-preise-steigen.html",
+        "group": "prices"
+      },
+      {
+        "title": "t-onlineのデュッセルドルフ取材（2026年12月14日確認）",
+        "url": "https://duesseldorf.t-online.de/region/duesseldorf/id_101537052/weihnachtsmarkt-in-duesseldorf-gluehwein-fuenf-euro-doch-es-gibt-ausnahmen.html",
+        "group": "prices"
       }
     ],
     "image": "/assets/img/events/christmas-market-food-guide.webp",

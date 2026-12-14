@@ -1,18 +1,25 @@
 .article-body .article-food-grid {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
-  align-items: start;
+  align-items: stretch;
   gap: 14px;
 }
 
 .article-body .article-food-card {
   gap: 0;
-  align-content: start;
+  grid-template-rows: auto auto 1fr auto auto;
   min-width: 0;
   overflow: hidden;
   border: 1px solid var(--jc-line);
   border-radius: var(--jc-radius-md);
   background: var(--jc-panel);
   box-shadow: var(--jc-shadow);
+}
+
+@supports (grid-template-rows: subgrid) {
+  .article-body .article-food-card {
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+  }
 }
 
 .article-body .article-food-card > :is(h3, p) {

@@ -1,0 +1,182 @@
+.article-body .cologne-visit-video {
+  width: min(100%, 25rem);
+  margin: 1.25rem auto;
+}
+
+.cologne-video-player {
+  aspect-ratio: 9 / 16;
+  border-radius: .45rem;
+  background: #21262c;
+}
+
+.cologne-video-player iframe {
+  height: 100%;
+}
+
+.cologne-visit-video figcaption {
+  margin-block-start: .45rem;
+  color: var(--article-muted, #52606d);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.cologne-timeline-holiday-label {
+  position: absolute;
+  bottom: .17rem;
+  transform: translateX(-50%);
+  padding: .2rem .32rem;
+  border: 1px solid #a95066;
+  border-radius: .25rem;
+  color: var(--article-ink);
+  background: var(--color-card-bg, #fff);
+  font-size: .67rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cologne-timeline-exceptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .85rem;
+  margin-bottom: .6rem;
+  padding: .5rem .65rem;
+  border: 1px solid var(--jc-line);
+  border-radius: .45rem;
+  background: var(--color-card-bg, #fff);
+  font-size: .82rem;
+}
+
+.cologne-timeline-status b { margin-inline-end: .3rem; }
+
+:where(.cologne-timeline-status--closed, .cologne-timeline-marker--closed) {
+  color: var(--cologne-closed-ink, #a42b49);
+}
+
+:where(.cologne-timeline-status--opening, .cologne-timeline-marker--opening) {
+  color: var(--cologne-opening-ink, #83470b);
+}
+
+.cologne-timeline-marker--opening {
+  align-self: end;
+  margin-block-end: 2px;
+  padding: .07rem .15rem;
+  border-radius: .15rem;
+  background: var(--cologne-opening-bg, #ffedc8);
+  font-size: .6rem;
+}
+
+.cologne-market-map .article-inline-image-zoom:has(> .cologne-illustration-pin) {
+  position: relative;
+  container-type: inline-size;
+}
+
+.jc-article-lightbox-canvas:has(.cologne-lightbox-overlay) { position: relative; }
+.cologne-lightbox-overlay { position: absolute; pointer-events: none; container-type: inline-size; }
+
+.cologne-illustration-pin {
+  position: absolute;
+  left: 27.85%;
+  top: 34.27%;
+  z-index: 1;
+  width: 1.92em;
+  height: 1.92em;
+  transform: translate(-50%, -69%);
+  color: #28170d;
+  font-family: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", Georgia, serif;
+  font-size: clamp(5.5px, 1.68cqw, 24px);
+  font-weight: 700;
+  line-height: 1.04;
+  pointer-events: none;
+}
+
+.cologne-pin-number {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1;
+  place-items: center;
+  border: .1em solid #fff5d9;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 26%, #d34639, #ad1c25 62%, #75111b);
+  box-shadow: inset 0 0 0 .035em #f49f82, 0 .07em .13em #352116ad;
+  color: #fffaf0;
+}
+
+.cologne-pin-number b {
+  font-size: 1.47em;
+  text-shadow: 0 .035em .06em #611620;
+}
+
+.cologne-pin-plaque {
+  --pin-plaque-shape: polygon(12% 0, 88% 0, 97% 15%, 100% 25%, 100% 75%, 97% 85%, 88% 100%, 12% 100%, 3% 85%, 0 75%, 0 25%, 3% 15%);
+  position: absolute;
+  top: 1.46em;
+  left: 50%;
+  transform: translateX(-50%);
+  isolation: isolate;
+  width: max-content;
+  padding: .32em .74em .3em;
+  background: linear-gradient(155deg, #d6ba77, #9e773d 54%, #bc9d5b);
+  clip-path: var(--pin-plaque-shape);
+  text-align: center;
+}
+
+.cologne-pin-plaque::before {
+  position: absolute;
+  z-index: -1;
+  inset: .09em;
+  background: linear-gradient(#fff8e4, #fff0cb);
+  box-shadow: inset 0 0 0 .07em #e1cd9b;
+  clip-path: var(--pin-plaque-shape);
+  content: "";
+}
+
+.cologne-pin-plaque strong,
+.cologne-pin-plaque small {
+  display: block;
+}
+
+.cologne-pin-plaque strong { font-weight: 800; }
+.cologne-pin-plaque small { font-size: .73em; }
+:lang(en) .cologne-pin-original { display: none; }
+
+.article-body .cologne-local-food-grid {
+  margin-block-start: .55rem;
+}
+
+.cologne-local-food-grid .bird-card-body p:last-child {
+  font-size: .84rem;
+}
+
+.cologne-source-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.cologne-source-group {
+  padding: .75rem .8rem;
+  border: 1px solid var(--jc-line);
+  border-radius: .55rem;
+  background: var(--color-card-bg, #fff);
+}
+
+.cologne-source-group h3 {
+  font-size: .95rem;
+}
+
+.cologne-source-group li {
+  font-size: .85rem;
+  overflow-wrap: anywhere;
+}
+
+.cologne-source-group li a {
+  font-weight: 600;
+}
+
+.cologne-timeline-november-label { border-color: var(--jc-line); }
+
+@media (max-width: 700px) {
+  .cologne-source-grid { grid-template-columns: 1fr; }
+}

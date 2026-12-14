@@ -259,7 +259,7 @@ image_credit: "Leonhard Lenz"
 
 中心部の①と③はU2・U5で、西側の②と④はU2やバスM45・M49で組み合わせます。宮殿前や中心部へ車で行く場合は、市内P+Rや駐車場の利用条件を確認し、年末の時刻変更はBVGで確認してください。
 
-[BVG](https://www.bvg.de/) ／ [Berlin – Park and Ride](https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrsplanung/parkraummanagement/park-and-ride/)
+[BVG](https://www.bvg.de/) ／ [Berlin – Park and Ride](https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrsplanung/strassen-und-kfz-verkehr/parkraumbewirtschaftung/park-ride/)
 
 ## 混雑・防寒・支払い・子ども連れ
 

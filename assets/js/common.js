@@ -223,14 +223,14 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!edition) return;
   import('/assets/js/header-section-navigation.mjs').then(module => module.initializeHeaderNavigation(edition));
   if (!document.querySelector('.site-header .header-actions, [data-jc-ai-search], [data-jc-my], main .article-body')) return;
-  const css = '/assets/css/jc-reader-tools.css?v=20261211-explanation-sources';
+  const css = '/assets/css/jc-reader-tools.css?v=20261214-bookmarks';
   if (!document.querySelector('link[href="' + css + '"]')) {
     const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css;
     document.head.append(link);
   }
   if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261211-explanation-sources';
+  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261214-bookmarks';
   reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);

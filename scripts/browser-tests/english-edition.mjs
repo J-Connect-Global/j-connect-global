@@ -185,11 +185,10 @@ test('English Community preserves original post text, filters and saves by uncha
   await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
   await card.getByRole('button', {name:'Save post'}).click();
   await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
-  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('ngg-community-saved-posts')))).toContain(postId);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jconnectLivingSavedArticles'))))
+    .toContain('/germany/ja/community/post/?id=' + postId);
   await page.locator('#clearSearch').click();
-  await page.locator('#searchSuggestions [data-filter="savedOnly"]').click();
-  await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
-  await page.locator('#quickClearFilters').click();
+  await expect(page.locator('#searchSuggestions [data-filter="savedOnly"]')).toHaveCount(0);
   const filterToggle = page.locator('aside.filter-bar .jc-filter-toggle');
   if (await filterToggle.isVisible() && await filterToggle.getAttribute('aria-expanded') === 'false') {
     await expect(filterToggle).toContainText('Show filters');
@@ -1082,7 +1081,7 @@ test('housing questions in either language return the English rental guide and c
 test.describe('English My J-Connect sync copy', () => {
   test.use({serviceWorkers: 'block'});
 
-  test('English My J-Connect explains checklist sync and the retry after a usage limit', async ({page}) => {
+  test('English My J-Connect explains bookmark sync and the retry after a usage limit', async ({page}) => {
     const provider = 'https://jctesting.supabase.co';
     await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
     await page.route('**/assets/data/my-sync.json', route => route.fulfill({
@@ -1109,7 +1108,7 @@ test.describe('English My J-Connect sync copy', () => {
     await page.getByRole('button', {name: 'Profile · sign in', exact: true}).click();
     await page.getByRole('button', {name: 'Sign in / create account', exact: true}).click();
     await expect.soft(page.locator('[data-account-info]')).toHaveText(
-      'Sign in to sync your saved articles and checklist items, including due dates and completion status. The first account you use for sync will import the articles and checklist items already saved in this browser.',
+      'Sign in to sync your bookmarks across devices. The first account you use for sync will import the data already saved in this browser.',
       {timeout: 3000}
     );
     await expect(page.getByRole('link', {name: 'How we use your data'})).toHaveAttribute('href', '/germany/en/privacy/#my-sync');
@@ -1126,35 +1125,14 @@ test.describe('English My J-Connect sync copy', () => {
   });
 });
 
-test('English My J-Connect keeps the saved task name after an empty edit', async ({page}) => {
+test('English My J-Connect displays bookmarks and preserves legacy checklist data', async ({page}) => {
   await page.route('**/assets/data/my-sync.json', route => route.fulfill({json: {}}));
   await page.addInitScript(() => {
     localStorage.setItem('jconnect_cookie_consent', 'denied');
-    window.taskWrites = 0;
-    const setItem = Storage.prototype.setItem;
-    Storage.prototype.setItem = function (key, value) {
-      if (key === 'jconnectMyTasksV1') window.taskWrites++;
-      return setItem.call(this, key, value);
-    };
+    localStorage.setItem('jconnectMyTasksV1', JSON.stringify([{id:'existing',title:'Book an appointment',done:false,due:'',url:''}]));
   });
   await page.goto('/germany/en/my/');
-  await page.getByLabel('Task name', {exact: true}).fill('Book an appointment');
-  await page.getByRole('button', {name: 'Add', exact: true}).click();
-
-  const task = page.locator('[data-task-id]');
-  const name = task.getByRole('textbox', {name: 'Edit task name'});
-  const newName = 'Renew my library card';
-  await name.fill(newName);
-  await name.press('Tab');
-  await expect(page.locator('[data-jcr-my-status]')).toHaveText('Saved.');
-  await expect(task.getByRole('checkbox', {name: `Mark ${newName} complete`})).toBeVisible();
-  await expect(task.getByLabel(`Due date for ${newName}`)).toBeVisible();
-  await expect(task.getByRole('button', {name: `Delete ${newName}`})).toBeVisible();
-
-  await name.fill('');
-  await name.press('Tab');
-  await expect(name).toHaveValue(newName);
-  expect(await page.evaluate(() => window.taskWrites)).toBe(2);
-  await page.reload();
-  await expect(name).toHaveValue(newName);
+  await expect(page.getByRole('heading', {name:'Bookmarks',exact:true})).toBeVisible();
+  await expect(page.locator('[data-jcr-task-form], [data-jcr-tasks]')).toHaveCount(0);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jconnectMyTasksV1'))[0].title)).toBe('Book an appointment');
 });

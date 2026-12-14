@@ -144,15 +144,8 @@ for (const route of [
 test("mobile Community renders the active fixtures", async ({ page }) => {
   await openDataRoute(page, "/germany/ja/community/", "/assets/data/community/posts.json");
   await assertCommunityCards(page);
-  const savedOnlyButton = page.locator("#mobileSavedButton");
-  await expect(savedOnlyButton).toHaveAttribute("aria-pressed", "false");
-  await expect(savedOnlyButton).toHaveAttribute("aria-label", "保存済みの投稿だけを表示");
-  await savedOnlyButton.focus();
-  await page.keyboard.press("Enter");
-  await expect(savedOnlyButton).toHaveAttribute("aria-pressed", "true");
-  await expect(savedOnlyButton).toHaveAttribute("aria-label", "保存済み投稿の絞り込みを解除");
-  await page.keyboard.press("Enter");
-  await expect(savedOnlyButton).toHaveAttribute("aria-pressed", "false");
+  await expect(page.locator("#mobileSavedButton")).toHaveCount(0);
+  await expect(page.locator('#searchSuggestions [data-filter="savedOnly"]')).toHaveCount(0);
   await assertCommunityCards(page);
   await assertRouteReady(page);
 });

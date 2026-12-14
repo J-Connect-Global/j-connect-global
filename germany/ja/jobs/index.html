@@ -713,7 +713,6 @@
         <div class="directory-results-controls">
           <div class="directory-quick-filters" id="jobsResultsControls">
             <div class="jobs-results-controls directory-quick-chips" role="group" aria-label="求人一覧の表示条件">
-              <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">保存済</button>
               <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">新しい順</button>
               <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">古い順</button>
             </div>
@@ -729,7 +728,7 @@
       <div id="cards" class="cards jc-result-grid" aria-live="polite">
         <!-- PUBLIC-SNAPSHOT:jobs-list:start -->
         <article class="card job-card jobs-card jc-result-card" data-id="a" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="a" aria-label="保存する">☆</button>
+          <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/jobs/a/" aria-pressed="false" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">会計アシスタント（Japanese Desk）</h3>
@@ -754,7 +753,7 @@
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="b" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="b" aria-label="保存する">☆</button>
+          <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/jobs/b/" aria-pressed="false" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">物流オペレーション担当</h3>
@@ -779,7 +778,7 @@
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="c" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="c" aria-label="保存する">☆</button>
+          <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/jobs/c/" aria-pressed="false" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">サポートエンジニア</h3>
@@ -804,7 +803,7 @@
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="d" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="d" aria-label="保存する">☆</button>
+          <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/jobs/d/" aria-pressed="false" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">営業担当（食品）</h3>
@@ -915,7 +914,6 @@
     let currentView = window.JConnectListViews.getPreference();
     let modalReturnFocus = null;
     let modalReturnJobId = '';
-    let showSavedOnly = false;
     let sortDirection = 'newest';
     let dataUpdatedLabel = '';
     const filterState = {
@@ -954,7 +952,6 @@
       listingModal: document.getElementById('listingModal'),
       listingModalContent: document.getElementById('listingModalContent'),
       listingModalClose: document.getElementById('listingModalClose'),
-      savedOnlyBtn: document.getElementById('savedOnlyBtn'),
       sortNewestBtn: document.getElementById('sortNewestBtn'),
       sortOldestBtn: document.getElementById('sortOldestBtn'),
       resultsSummary: document.getElementById('resultsSummary'),
@@ -963,7 +960,6 @@
       emptyBox: document.getElementById('emptyBox')
     };
 
-    const SAVED_JOBS_KEY = 'jconnect:germany:jobs:saved';
     const SECTOR_OPTIONS = [
       { key: 'finance', label: '金融（銀行・証券・保険）', terms: ['金融', '銀行', '証券', '保険', 'finance', 'bank', 'banking', 'securities', 'insurance'] },
       { key: 'accounting', label: '経理・財務・監査', terms: ['経理', '会計', '財務', '監査', 'accounting', 'treasury', 'audit', 'bookkeeping'] },
@@ -1115,27 +1111,6 @@
       return slug || 'job';
     }
 
-    function getSavedJobs(){
-      try {
-        const saved = JSON.parse(localStorage.getItem(SAVED_JOBS_KEY) || '[]');
-        return new Set(Array.isArray(saved) ? saved.map(String) : []);
-      } catch (error) {
-        return new Set();
-      }
-    }
-
-    function setSavedJobs(saved){
-      try {
-        localStorage.setItem(SAVED_JOBS_KEY, JSON.stringify([...saved]));
-      } catch (error) {
-        console.warn('Failed to save job bookmark state.', error);
-      }
-    }
-
-    function isJobSaved(id){
-      return getSavedJobs().has(String(id));
-    }
-
     function getJobDetailPath(job){
       const target = window.JCONNECT_JOBS_SHARED?.getJobDetailPath(job)
         || `/germany/ja/jobs/detail/?id=${encodeURIComponent(job.id)}`;
@@ -1196,28 +1171,6 @@
       document.execCommand('copy');
       textArea.remove();
       return true;
-    }
-
-    function toggleJobSaved(id, options = {}){
-      const saved = getSavedJobs();
-      const key = String(id);
-      if (saved.has(key)) saved.delete(key);
-      else saved.add(key);
-      setSavedJobs(saved);
-      if (showSavedOnly && !saved.has(key)) {
-        const modalWasOpen = Boolean(els.listingModal && !els.listingModal.hidden);
-        filterJobs();
-        if (modalWasOpen) {
-          modalReturnFocus = els.savedOnlyBtn;
-          closeListingModal();
-        } else {
-          els.savedOnlyBtn?.focus({ preventScroll:true });
-        }
-        return false;
-      }
-      if (options.render !== false) renderCards();
-      syncOpenModalContent();
-      return saved.has(key);
     }
 
     function renderFilterChipGroup(container, values, stateKey, hideWhenEmpty = true, labels = {}){
@@ -1464,7 +1417,6 @@
       const keyword = normalize(els.keywordInput.value);
       const salaryMin = Number(els.salaryRange.value) + 10000;
       const salaryFilterAvailable = !els.salaryFilterField.hidden;
-      const savedJobs = getSavedJobs();
 
       filtered = jobs.filter(job => {
         const text = normalize([
@@ -1501,9 +1453,8 @@
           (filterState.visa === 'no' && !isVisaYes(job));
 
         const matchSalary = !salaryFilterAvailable || Number(els.salaryRange.value) === 0 || job.salary_min_eur >= salaryMin;
-        const matchSaved = !showSavedOnly || savedJobs.has(String(job.id));
 
-        return matchKeyword && matchCity && matchPosition && matchCategory && matchDetailCategory && matchType && matchWorkStyle && matchLanguage && matchVisa && matchSalary && matchSaved;
+        return matchKeyword && matchCity && matchPosition && matchCategory && matchDetailCategory && matchType && matchWorkStyle && matchLanguage && matchVisa && matchSalary;
       });
       sortFilteredJobs();
 
@@ -1525,8 +1476,6 @@
     }
 
     function renderResultControls(){
-      els.savedOnlyBtn?.classList.toggle('active', showSavedOnly);
-      els.savedOnlyBtn?.setAttribute('aria-pressed', String(showSavedOnly));
       els.sortNewestBtn?.classList.toggle('active', sortDirection === 'newest');
       els.sortNewestBtn?.setAttribute('aria-pressed', String(sortDirection === 'newest'));
       els.sortOldestBtn?.classList.toggle('active', sortDirection === 'oldest');
@@ -1542,11 +1491,9 @@
         const noPublicJobs = jobs.length === 0;
         const emptyTitle = noPublicJobs
           ? '現在公開中の求人はありません。'
-          : showSavedOnly ? '保存済みの求人はありません。' : '条件に合う求人はありません。';
+          : '条件に合う求人はありません。';
         const emptyBody = noPublicJobs
           ? '求人情報は準備でき次第公開します。採用担当者の方は、無料掲載フォームから求人をお送りください。'
-          : showSavedOnly
-          ? '保存した求人がある場合は、条件をリセットするか保存済フィルターを解除してください。'
           : '条件を少し広げるか、絞り込みを解除してください。';
         UI.renderDataState(els.emptyBox, noPublicJobs ? 'not-available' : 'empty', {
           title: emptyTitle,
@@ -1555,8 +1502,6 @@
             { label: '求人を無料掲載する', href: '/germany/ja/jobs/posting/', primary: true },
             { label: 'ドイツで仕事を探すガイド', href: '/germany/ja/jobs/guide/' },
             { label: '生活の準備ガイド', href: '/germany/ja/living/germany-first-30-days/' }
-          ] : showSavedOnly ? [
-            { label: 'すべての求人を見る', action: 'clear-saved', primary: true }
           ] : [
             { label: '条件をリセット', action: 'reset' }
           ]
@@ -1565,10 +1510,6 @@
           els.emptyBox.querySelector('.jc-data-state')?.insertAdjacentHTML('beforeend', `<p class="jobs-data-updated">データ最終更新: ${escapeHtml(dataUpdatedLabel || '不明')}</p>`);
         }
         els.emptyBox.querySelector('[data-state-action="reset"]')?.addEventListener('click', resetFilters);
-        els.emptyBox.querySelector('[data-state-action="clear-saved"]')?.addEventListener('click', () => {
-          showSavedOnly = false;
-          filterJobs();
-        });
         return;
       }
 
@@ -1581,7 +1522,6 @@
         const salary = getSalaryLabel(job);
         const region = job.location || job.city || job.region;
         const summary = job.short_description || job.summary || job.description || job.job_details;
-        const saved = isJobSaved(job.id);
         const dateLabel = formatJobDate(job);
         const detailPath = getJobDetailPath(job);
         const chipValues = [job.employment_type, job.work_style, job.language, job.visa_support]
@@ -1589,7 +1529,7 @@
         const tags = splitList(job.tags || job.skills).slice(0, 3);
         return `
           <article class="card job-card jobs-card jc-result-card" data-id="${escapeHtml(job.id)}">
-            <button class="save-button ${saved ? 'saved' : ''}" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="${saved ? '保存を解除' : '保存する'}">${saved ? '★' : '☆'}</button>
+            <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(detailPath)}" aria-pressed="false" aria-label="保存する">☆</button>
             <div class="job-card-body">
               <div class="job-main">
                 <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(position)}</h3>
@@ -1631,16 +1571,6 @@
         });
       });
 
-      els.cards.querySelectorAll('[data-save-id]').forEach(button => {
-        button.addEventListener('click', event => {
-          event.stopPropagation();
-          const isSaved = toggleJobSaved(button.dataset.saveId, { render: showSavedOnly });
-          button.classList.toggle('saved', isSaved);
-          button.textContent = isSaved ? '★' : '☆';
-          button.setAttribute('aria-label', isSaved ? '保存を解除' : '保存する');
-          renderResultControls();
-        });
-      });
     }
 
     function splitRequirements(value){
@@ -1730,7 +1660,6 @@
       const requirementsRaw = job.requirements || '';
       const requirements = splitRequirements(requirementsRaw);
       const logoUrl = window.JCONNECT_IMAGE_FALLBACK?.resolveContentImage(job) || '/assets/img/placeholders/jconnect-default-card.webp';
-      const saved = isJobSaved(job.id);
       const detailPath = getJobDetailPath(job);
       const tags = splitList(job.tags || job.skills);
       const chips = [
@@ -1759,7 +1688,7 @@
           <div class="detail-actions">
             <button class="card-action" type="button" data-detail-copy-id="${escapeHtml(job.id)}">URLコピー</button>
             <a class="card-action primary" href="${escapeHtml(detailPath)}">詳細を見る</a>
-            <button class="save-button inline ${saved ? 'saved' : ''}" type="button" data-detail-save-id="${escapeHtml(job.id)}">${saved ? '★ 保存済み' : '☆ 保存'}</button>
+            <button class="save-button inline" type="button" data-jcr-bookmark="${escapeHtml(detailPath)}" aria-pressed="false" aria-label="保存する">☆ 保存</button>
           </div>
         </div>
         <div class="detail-logo">
@@ -1823,28 +1752,7 @@
       els.listingModalClose.focus({ preventScroll:true });
     }
 
-    function syncOpenModalContent(){
-      if (!els.listingModal || els.listingModal.hidden || !els.listingModalContent) return;
-      const job = filtered.find(j => String(j.id) === String(selectedId));
-      const focusedSaveId = els.listingModalContent.contains(document.activeElement)
-        ? String(document.activeElement?.getAttribute?.('data-detail-save-id') || '')
-        : '';
-      els.listingModalContent.innerHTML = buildJobDetailHtml(job);
-      bindDetailActions(els.listingModalContent);
-      if (focusedSaveId) {
-        const replacement = [...els.listingModalContent.querySelectorAll('[data-detail-save-id]')]
-          .find(button => String(button.dataset.detailSaveId || '') === focusedSaveId);
-        replacement?.focus({ preventScroll:true });
-      }
-    }
-
     function bindDetailActions(scope){
-      scope.querySelectorAll('[data-detail-save-id]').forEach(button => {
-        button.addEventListener('click', () => {
-          toggleJobSaved(button.dataset.detailSaveId);
-        });
-      });
-
       scope.querySelectorAll('[data-detail-copy-id]').forEach(button => {
         button.addEventListener('click', async () => {
           const job = filtered.find(j => String(j.id) === String(button.dataset.detailCopyId));
@@ -1914,7 +1822,6 @@
       Object.keys(filterState).forEach(key => { filterState[key] = ''; });
       els.salaryRange.value = '0';
       if (els.positionSelect) els.positionSelect.value = '';
-      showSavedOnly = false;
       renderSalaryRangeLabel();
       filterJobs();
     }
@@ -1937,10 +1844,6 @@
 
     els.positionSelect?.addEventListener('change', () => {
         filterState.position = els.positionSelect.value || '';
-        filterJobs();
-      });
-      els.savedOnlyBtn?.addEventListener('click', () => {
-        showSavedOnly = !showSavedOnly;
         filterJobs();
       });
       els.sortNewestBtn?.addEventListener('click', () => {

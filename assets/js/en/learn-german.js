@@ -534,33 +534,6 @@ courseForm?.addEventListener("submit", event => { event.preventDefault(); filter
 courseForm?.addEventListener("input", filterCourses);
 courseForm?.addEventListener("change", filterCourses);
 
-const bookmarkCards = [...phraseCards, ...courseCards];
-function refreshPhraseBookmarks() {
-  const saved = new Set(window.JConnectBookmarks?.savedPaths() || []);
-  for (const card of bookmarkCards) {
-    const path = learningBookmarkPath(card);
-    const button = card.querySelector("[data-learn-save]");
-    const kept = saved.has(path);
-    button.textContent = kept ? "★" : "☆";
-    button.setAttribute("aria-pressed", String(kept));
-    button.setAttribute("aria-label", kept ? "Remove from saved articles" : "Save this article");
-  }
-}
-function learningBookmarkPath(card) {
-  return new URL(card.querySelector("a").href).pathname.replace(/^\/germany\/en\//, "/germany/en/");
-}
-document.querySelector(".learn-german-hub")?.addEventListener("click", event => {
-  const button = event.target.closest("[data-learn-save]");
-  const bookmarks = window.JConnectBookmarks;
-  if (!button || !bookmarks) return;
-  const path = learningBookmarkPath(button.closest("[data-learn-article-card], [data-learn-route-card]"));
-  bookmarks.setSaved(path, !bookmarks.savedPaths().includes(path));
-  refreshPhraseBookmarks();
-});
-window.addEventListener("jcr-personal-changed", refreshPhraseBookmarks);
-window.addEventListener("pageshow", refreshPhraseBookmarks);
-refreshPhraseBookmarks();
-
 resourceFilterToggle?.addEventListener("click", () => {
   const expanded = resourceFilterToggle.getAttribute("aria-expanded") === "true";
   setResourceFilterPanelExpanded(!expanded);

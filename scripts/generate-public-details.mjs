@@ -13,6 +13,10 @@ const DEFAULT_IMAGE = `${ORIGIN}/assets/img/placeholders/jconnect-default-card-o
 const GENERATED_MARKER = "data-generated-public-detail";
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
+function publicBookmark(route) {
+  return `<button class="jcr-bookmark" type="button" data-jcr-bookmark="${escapeHtml(route)}" aria-pressed="false" aria-label="保存する">☆ 保存</button>`;
+}
+
 function text(value) {
   return String(value ?? "").trim();
 }
@@ -292,6 +296,7 @@ function communityPage(post, all, layout, now) {
         <p class="public-detail-eyebrow" data-jconnect-original>${escapeHtml(text(post.category1) || "交流・掲示板")}</p>
         <h1 data-jconnect-original>${escapeHtml(text(post.title) || "投稿タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>投稿日 ${escapeHtml(displayDate(post.published_at || post.created_at) || "日付未設定")}</li>${displayDate(post.updated_at) ? `<li>更新日 ${escapeHtml(displayDate(post.updated_at))}</li>` : ""}</ul>
+        <div class="public-detail-actions">${publicBookmark(route)}</div>
         ${facts([["カテゴリ", [post.category1, post.category2].map(text).filter(Boolean).join(" / ")], ["地域", [post.city, post.region].map(text).filter(Boolean).join(" / ")], ["価格・条件", post.price], ["予定日", communityPlannedDate(post.event_date || post.availability_date)]])}
         ${gallery}
         <section class="public-detail-section"><h2>投稿内容</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(post.body || post.summary || "内容はありません。")}</div></section>
@@ -393,6 +398,7 @@ function jobPage(job, layout, now) {
         <p class="public-detail-eyebrow"${companyName ? " data-jconnect-original" : ""}>${escapeHtml(companyName || defaultCompany)}</p>
         <h1${positionTitle ? " data-jconnect-original" : ""}>${escapeHtml(positionTitle || "求人タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>${escapeHtml(preferredDate?.label || "掲載日")} ${escapeHtml(preferredDate?.value || "日付未設定")}</li></ul>
+        <div class="public-detail-actions">${publicBookmark(route)}</div>
         ${text(job.summary) ? `<p class="public-detail-lead" data-jconnect-original>${escapeHtml(job.summary)}</p>` : ""}
         ${facts([["勤務地", job.location || job.city || job.region], ["雇用形態", job.employment_type], ["勤務形態", job.work_style], ["給与", ...salaryParts(job)], ["言語", job.language], ["ビザ支援", job.visa_support]])}
         <section class="public-detail-section"><h2>仕事内容</h2><div class="public-detail-copy"${jobDescription ? " data-jconnect-original" : ""}>${escapeHtml(jobDescription || "仕事内容は未掲載です。")}</div></section>

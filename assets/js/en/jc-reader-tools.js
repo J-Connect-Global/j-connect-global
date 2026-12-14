@@ -7,12 +7,21 @@
   const isEnglish = document.documentElement.lang === 'en';
   const store = await import('/assets/js/my-sync-store.js');
   const {SAVED: SAVED_KEY, TASKS: TASKS_KEY} = store;
+  const {bookmarkPath, directoryBookmarkPath} = await import('/assets/js/bookmark-paths.js');
+  const sections = {
+    events: isEnglish ? 'German news' : "German news",
+    living: isEnglish ? 'Living in Germany' : "Living in Germany",
+    community: isEnglish ? 'Community board' : "Community board",
+    jobs: isEnglish ? 'Jobs in Germany' : "Jobs in Germany",
+    'learn-german': isEnglish ? 'German learning' : "German learning"
+  };
   const CONSENT_KEY = 'jcChatWidgetConsent';
   const QUOTA_KEY = 'jcChatWidgetQuota';
   const MAX_DAILY = 30;
   const BOOKMARK = '☆';
   const BOOKMARKED = '★';
-  let indexPromise, aiPromise;
+  let aiPromise;
+  const bookmarkSources = new Map();
 
   function node(tag, attrs = {}, text) {
     const result = document.createElement(tag);
@@ -35,13 +44,15 @@
     return validatedArticlePath(value).replace(/^(\/germany\/)en\//, '$1ja/');
   }
   function savedPaths(paths = read(SAVED_KEY, [])) {
-    return Array.isArray(paths) ? [...new Set(paths.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean))] : [];
+    return Array.isArray(paths) ? [...new Set(paths.map(value => bookmarkPath(value, location.origin)).filter(Boolean))] : [];
   }
   function displayArticlePath(path) {
     return isEnglish ? path.replace(/^\/germany\/ja\//, '/germany/en/') : path;
   }
   function notifyChanged() { window.dispatchEvent(new Event('jcr-personal-changed')); }
-  function setSaved(path, keep) {
+  function setSaved(value, keep) {
+    const path = bookmarkPath(value, location.origin);
+    if (!path) return false;
     const paths = new Set(savedPaths());
     if (keep) paths.add(path); else paths.delete(path);
     const ok = write(SAVED_KEY, [...paths]);
@@ -56,26 +67,57 @@
     if (!Array.isArray(raw)) return [];
     return raw.map(cleanTask).filter(Boolean);
   }
-  function setTasks(items) { const ok = write(TASKS_KEY, items); if (ok) notifyChanged(); return ok; }
-  function taskId() { return globalThis.crypto?.randomUUID?.() || `task-${Date.now()}-${Math.random().toString(36).slice(2)}`; }
-  function addTasks(newTasks) {
-    const existing = tasks();
-    const ids = new Set(existing.map(t => t.id));
-    const unique = newTasks.filter(t => !ids.has(t.id));
-    if (!unique.length) return 'exists';
-    if (existing.length + unique.length > 1000) return 'full';
-    return setTasks(existing.concat(unique)) ? 'added' : 'error';
+  function migrateDirectoryBookmarks() {
+    for (const [section, key] of Object.entries({
+      community: 'ngg-community-saved-posts', jobs: 'jconnect:germany:jobs:saved'
+    })) {
+      try {
+        const ids = JSON.parse(localStorage.getItem(key));
+        if (!Array.isArray(ids)) continue;
+        const paths = ids.filter(id => typeof id === 'string' || typeof id === 'number')
+          .map(id => directoryBookmarkPath(section, String(id))).filter(Boolean);
+        if (paths.length) store.seedBookmarks(paths);
+        localStorage.removeItem(key);
+      } catch { /* Leave the legacy data available for a later retry. */ }
+    }
   }
-  function changeTask(id, update, refresh = true) {
-    const next = tasks().map(t => t.id === id ? { ...t, ...update } : t);
-    return refresh ? setTasks(next) : write(TASKS_KEY, next);
+  function bookmarkSection(path) { return path.split('/')[3]; }
+  function loadBookmarkSource(url) {
+    if (!bookmarkSources.has(url)) {
+      bookmarkSources.set(url, fetch(url).then(response => {
+        if (!response.ok) throw new Error('Bookmark source unavailable');
+        return response.json();
+      }).then(data => Array.isArray(data) ? data : data.items || [])
+        .catch(() => { bookmarkSources.delete(url); return []; }));
+    }
+    return bookmarkSources.get(url);
   }
-  function storageStatus(ok) { return ok ? "Saved." : "Could not save to this browser. Please check your settings."; }
-  function articleIndex() {
-    if (!indexPromise) indexPromise = fetch("/assets/data/search-index-en.json").then(r => { if (!r.ok) throw new Error('index'); return r.json(); }).then(items => Array.isArray(items) ? items : []).catch(() => { indexPromise = null; return []; });
-    return indexPromise;
+  async function bookmarkIndex(paths) {
+    const selected = new Set(paths.map(bookmarkSection));
+    const sources = [];
+    if (['events','living','learn-german'].some(section => selected.has(section))) {
+      const file = isEnglish ? 'search-index-en.json' : 'search-index.json';
+      sources.push(loadBookmarkSource('/assets/data/' + file).then(items =>
+        items.map(item => [bookmarkPath(item.url, location.origin), item])));
+    }
+    for (const [section, file] of Object.entries({community:'community/posts', jobs:'jobs/jobs'})) {
+      if (!selected.has(section)) continue;
+      sources.push(loadBookmarkSource('/assets/data/' + file + '.json').then(items => items.map(item => [
+        directoryBookmarkPath(section, String(item.id ?? item.post_id ?? item.job_id ?? '')),
+        {
+          url: item.detail_url,
+          title: item.title || item.position_title,
+          category: item.category1 || item.company_name,
+          description: item.summary,
+          image: item.image_url || item.logo_url
+        }
+      ])));
+    }
+    return new Map((await Promise.all(sources)).flat().filter(([path]) => path));
   }
-  function articleTitle(item, fallback) { return item?.title || fallback || "Saved articles"; }
+  function bookmarkTitle(path, item) {
+    return item?.title || new URL(path, location.origin).searchParams.get('id') || path.split('/').filter(Boolean).pop();
+  }
   function articleThumbnail(item, className = 'jcr-article-thumbnail') {
     if (typeof item?.image !== 'string' || !/^\/assets\/(?:img|images)\//.test(item.image)) return null;
     const img = node('img', { class: className, src: item.image, alt: '', loading: 'lazy', decoding: 'async', width: '120', height: '80' });
@@ -349,26 +391,54 @@
     }
     target.append(node('p', { class: 'jcr-muted' }, "This AI-generated information is for guidance. Check official sources for rules and procedures."));
   }
-  function updateBookmark(control) {
-    const kept = savedPaths().includes(control.dataset.jcrBookmark);
-    const compact = control.classList.contains('jcr-bookmark-compact');
-    control.textContent = compact ? (kept ? BOOKMARKED : BOOKMARK) : (kept ? BOOKMARKED + ' ' + "Saved" : BOOKMARK + ' ' + "Save article");
+  const bookmarkSelector = '[data-jcr-bookmark]';
+  function updateBookmark(control, paths) {
+    const path = bookmarkPath(control.dataset.jcrBookmark, location.origin);
+    const kept = paths.has(path);
+    const compact = control.matches('.jcr-bookmark-compact,.life-save,.news-save,.save-button:not(.inline)');
+    const label = kept ? "Remove from saved articles" : "Save this article";
+    const section = bookmarkSection(path);
+    const directory = section === 'community' || section === 'jobs';
+    const action = isEnglish && section === 'community' ? (kept ? 'Remove from saved posts' : 'Save post') : directory ? (kept ? (isEnglish ? 'Remove bookmark' : "Remove bookmark") : (isEnglish ? 'Save to My J-Connect' : "Save to My J-Connect")) : label;
+    const icon = node('span', {class:'jcr-bookmark-icon', 'aria-hidden':'true'}, kept ? BOOKMARKED : BOOKMARK);
+    control.replaceChildren(icon);
+    if (!compact) control.append(' ', kept ? "Saved" : directory ? (isEnglish ? 'Save' : "Save") : "Save article");
     control.setAttribute('aria-pressed', String(kept));
-    control.setAttribute('aria-label', kept ? "Remove from saved articles" : "Save this article");
-    control.title = kept ? "Remove from saved articles" : "Save to My J-Connect";
+    control.setAttribute('aria-label', action);
+    control.title = action;
   }
-  function refreshBookmarks() { document.querySelectorAll('[data-jcr-bookmark]').forEach(updateBookmark); }
-  window.addEventListener('jcr-personal-changed', refreshBookmarks);
-  window.addEventListener('storage', e => { if (e.key === SAVED_KEY) refreshBookmarks(); });
-  window.addEventListener('pageshow', refreshBookmarks);
+  function refreshBookmarks() {
+    const paths = new Set(savedPaths());
+    document.querySelectorAll(bookmarkSelector).forEach(control => updateBookmark(control, paths));
+  }
+  function syncBookmarkControls() {
+    refreshBookmarks();
+    // List filters and directory previews insert new cards after the first page render.
+    new MutationObserver(records => {
+      const added = new Set();
+      for (const record of records) for (const element of record.addedNodes) {
+        if (element.nodeType !== Node.ELEMENT_NODE) continue;
+        if (element.matches(bookmarkSelector)) added.add(element);
+        element.querySelectorAll(bookmarkSelector).forEach(control => added.add(control));
+      }
+      if (!added.size) return;
+      const paths = new Set(savedPaths());
+      added.forEach(control => updateBookmark(control, paths));
+    }).observe(document.body, { childList: true, subtree: true });
+    document.addEventListener('click', event => {
+      const control = event.target.closest?.(bookmarkSelector);
+      if (!control) return;
+      const path = bookmarkPath(control.dataset.jcrBookmark, location.origin);
+      if (!setSaved(path, !savedPaths().includes(path))) control.title = isEnglish ? 'Could not save this bookmark' : "Could not save this bookmark";
+    });
+    window.addEventListener('jcr-personal-changed', refreshBookmarks);
+    window.addEventListener('storage', refreshBookmarks);
+    window.addEventListener('pageshow', refreshBookmarks);
+  }
   function bookmarkControl(path, compact = false) {
     const control = button('', compact ? 'jcr-bookmark jcr-bookmark-compact' : 'jcr-bookmark');
     control.dataset.jcrBookmark = path;
-    control.addEventListener('click', () => {
-      if (!setSaved(path, !savedPaths().includes(path))) { control.textContent = "Could not save"; return; }
-      updateBookmark(control);
-    });
-    updateBookmark(control);
+    updateBookmark(control, new Set(savedPaths()));
     return control;
   }
   function resultCard(item, cited) {
@@ -389,10 +459,12 @@
     if (thumbnail) row.append(thumbnail);
     const info = node('div', { class: 'jcr-saved-copy' });
     if (item?.category) info.append(node('span', { class: 'jcr-saved-category' }, item.category));
-    info.append(node('a', { href: displayArticlePath(url) }, articleTitle(item, url.split('/').filter(Boolean).pop())));
+    const title = bookmarkTitle(url, item);
+    const destination = item?.url && bookmarkPath(item.url, location.origin) === url ? item.url : url;
+    info.append(node('a', { href: displayArticlePath(destination) }, title));
     row.append(info);
     const remove = button("Delete", 'jcr-remove');
-    remove.setAttribute('aria-label', isEnglish ? `Remove ${articleTitle(item, url)} from saved articles` : `${articleTitle(item, url)}の保存を解除`);
+    remove.setAttribute('aria-label', isEnglish ? `Remove ${title} from bookmarks` : `${title}の保存を解除`);
     remove.addEventListener('click', () => onRemove(url));
     row.append(remove);
     return row;
@@ -408,8 +480,8 @@
     const icon = node('span', { 'aria-hidden': 'true' }, '★');
     const count = node('span', { class: 'jcr-header-bookmark-count', 'aria-hidden': 'true' });
     trigger.append(icon, count);
-    const panel = node('section', { class: 'jcr-header-bookmark-panel', id: 'jcr-header-bookmark-panel', role: 'dialog', 'aria-label': "Saved articles", hidden: '' });
-    const header = node('header'); header.append(node('h2', {}, "Saved articles"));
+    const panel = node('section', { class: 'jcr-header-bookmark-panel', id: 'jcr-header-bookmark-panel', role: 'dialog', 'aria-label': isEnglish ? 'Bookmarks' : "Bookmarks", hidden: '' });
+    const header = node('header'); header.append(node('h2', {}, isEnglish ? 'Bookmarks' : "Bookmarks"));
     const close = button('×', 'jcr-dialog-close'); close.setAttribute('aria-label', "Close saved articles"); header.append(close);
     const list = node('div', { class: 'jcr-header-bookmark-list', 'aria-live': 'polite' });
     panel.append(header, list, node('a', { href: MY_URL, class: 'jcr-primary jcr-header-my-link' }, "Manage in My J-Connect ›"));
@@ -419,11 +491,11 @@
     let index = new Map();
     function render() {
       const entries = savedPaths();
-      trigger.setAttribute('aria-label', isEnglish ? `Open saved articles (${entries.length})` : `保存した記事を開く（${entries.length}件）`);
-      trigger.title = "Saved articles"; count.textContent = entries.length ? String(Math.min(entries.length, 99)) : ''; count.hidden = !entries.length;
+      trigger.setAttribute('aria-label', isEnglish ? `Open bookmarks (${entries.length})` : `ブックマークを開く（${entries.length}件）`);
+      trigger.title = isEnglish ? 'Bookmarks' : "Bookmarks"; count.textContent = entries.length ? String(Math.min(entries.length, 99)) : ''; count.hidden = !entries.length;
       if (panel.hidden) return;
       list.replaceChildren();
-      if (!entries.length) list.append(node('p', { class: 'jcr-empty' }, "Select the star on an article to save it here."));
+      if (!entries.length) list.append(node('p', { class: 'jcr-empty' }, isEnglish ? 'Select a star to add a bookmark.' : "Select a star to add a bookmark."));
       else [...entries].reverse().forEach(url => list.append(savedArticleRow(url, index.get(url), path => { setSaved(path, false); })));
     }
     function place() {
@@ -435,7 +507,7 @@
       panel.hidden = !open; trigger.setAttribute('aria-expanded', String(open));
       if (!open) { if (restore) trigger.focus(); return; }
       render(); place(); close.focus();
-      articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); render(); });
+      bookmarkIndex(savedPaths()).then(items => { index = items; render(); });
     }
     trigger.addEventListener('click', () => setOpen(panel.hidden));
     close.addEventListener('click', () => setOpen(false, true));
@@ -673,120 +745,81 @@
     });
   }
 
-  const TEMPLATES = {
-    arrival: [
-      ["Check how to register your address (Anmeldung)", 'anmeldung-guide'],
-      ["Check how to arrange or change health insurance", 'health-insurance-guide'],
-      ["Check your tax identification number", 'tax-id-steuernummer-steuerklasse'],
-      ["Prepare to open a bank account", 'bank-account-germany'],
-      ["Check what to do in your first 30 days in Germany", 'germany-first-30-days']
-    ],
-    birth: [
-      ["Review preparations for pregnancy and birth", 'pregnancy-birth-germany'],
-      ["Check birth registration and other steps after birth", 'birth-procedures-germany'],
-      ["Check how to apply for child benefit (Kindergeld)", 'kindergeld-application-germany'],
-      ["Check how to apply for parental allowance (Elterngeld)", 'elterngeld-guide-germany']
-    ]
-  };
   function initMy(page) {
-    const status = page.querySelector('[data-jcr-my-status]'), taskList = page.querySelector('[data-jcr-tasks]'), savedList = page.querySelector('[data-jcr-saved]');
-    const form = page.querySelector('[data-jcr-task-form]');
-    const savedSearch = page.querySelector('[data-jcr-saved-search]'), savedCategory = page.querySelector('[data-jcr-saved-category]'), savedSort = page.querySelector('[data-jcr-saved-sort]');
-    let filter = 'all', index = new Map(), deferredTaskRender = false;
-    taskList.addEventListener('focusout', () => {
-      if (deferredTaskRender) setTimeout(renderTasks, 0);
-    });
-    function announce(text) { status.textContent = text; }
-    function renderTasks() {
-      const entries = tasks(); const completed = entries.filter(t => t.done).length;
-      page.querySelector('[data-jcr-progress-text]').textContent = isEnglish ? `${completed} of ${entries.length} complete` : `${entries.length}件中 ${completed}件完了`;
-      const progress = page.querySelector('[data-jcr-progress]'); progress.max = Math.max(1, entries.length); progress.value = completed;
-      // A remote refresh must not replace an uncommitted input (including Japanese IME composition).
-      const active = document.activeElement;
-      if (taskList.contains(active) && active.matches('input[type=text],input[type=date]') &&
-          active.value !== active.defaultValue && entries.some(t => t.id === active.closest('[data-task-id]')?.dataset.taskId)) {
-        deferredTaskRender = true;
+    const list = page.querySelector('[data-jcr-saved]');
+    const search = page.querySelector('[data-jcr-saved-search]');
+    const sort = page.querySelector('[data-jcr-saved-sort]');
+    const filters = page.querySelector('[data-jcr-saved-sections]');
+    const status = page.querySelector('[data-jcr-my-status]');
+    let section = '', index = new Map(), request = 0;
+    for (const [key,label] of [['', isEnglish ? 'All' : "All"], ...Object.entries(sections)]) {
+      const control = button(label, 'jcr-secondary');
+      control.dataset.section = key;
+      control.addEventListener('click', () => { section = key; render(); });
+      filters.append(control);
+    }
+    function render() {
+      const saved = savedPaths();
+      const counts = new Map();
+      for (const path of saved) {
+        const key = bookmarkSection(path);
+        counts.set(key, (counts.get(key) || 0) + 1);
+      }
+      for (const control of filters.children) {
+        const key = control.dataset.section;
+        const label = key ? sections[key] : (isEnglish ? 'All' : "All");
+        control.textContent = `${label} ${key ? (counts.get(key) || 0) : saved.length}`;
+        control.setAttribute('aria-pressed', String(section === key));
+      }
+      const words = search.value.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
+      const matches = saved.filter(path => {
+        const key = bookmarkSection(path), item = index.get(path);
+        const text = [sections[key], item?.title, item?.jaTitle, item?.category, item?.description, ...(item?.tags || []), path]
+          .join(' ').normalize('NFKC').toLowerCase();
+        return (!section || section === key) && words.every(word => text.includes(word));
+      });
+      if (sort.value === 'title') matches.sort((a,b) => bookmarkTitle(a,index.get(a)).localeCompare(bookmarkTitle(b,index.get(b)), document.documentElement.lang));
+      else if (sort.value === 'recent') matches.reverse();
+      page.querySelector('[data-jcr-saved-count]').textContent = isEnglish ? `${matches.length} of ${saved.length}` : `${saved.length}件中${matches.length}件を表示`;
+      list.replaceChildren();
+      if (!matches.length) {
+        const message = saved.length
+          ? (isEnglish ? 'No matching bookmarks.' : "No matching bookmarks.")
+          : (isEnglish ? 'Select a star on an article, post or job to save it here.' : "Select a star on an article, post or job to save it here.");
+        list.append(node('p', { class:'jcr-empty' }, message));
         return;
       }
-      deferredTaskRender = false;
-      const visible = entries.filter(t => filter === 'all' || (filter === 'done') === t.done);
-      taskList.replaceChildren();
-      if (!visible.length) { taskList.append(node('p', { class: 'jcr-empty' }, entries.length ? "No tasks match this view." : "Add a task or choose a checklist template.")); return; }
-      visible.forEach(t => {
-        const row = node('div', { class: `jcr-task${t.done ? ' jcr-task-done' : ''}` });
-        row.dataset.taskId = t.id;
-        const done = node('input', { type: 'checkbox' }); done.checked = t.done;
-        done.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { done: done.checked }))));
-        const details = node('div', { class: 'jcr-task-details' });
-        const name = node('input', { type: 'text', value: t.title, maxlength: '150', 'aria-label': "Edit task name" });
-        const date = node('input', { type: 'date', value: t.due });
-        const remove = button("Delete", 'jcr-remove');
-        function updateTaskLabels(title) {
-          done.setAttribute('aria-label', isEnglish ? `Mark ${title} complete` : `${title}を完了`);
-          date.setAttribute('aria-label', isEnglish ? `Due date for ${title}` : `${title}の期限`);
-          remove.setAttribute('aria-label', isEnglish ? `Delete ${title}` : `${title}を削除`);
-        }
-        updateTaskLabels(t.title);
-        name.addEventListener('change', () => {
-          const title = name.value.trim();
-          if (!title) { name.value = name.defaultValue; return; }
-          const ok = changeTask(t.id, { title }, false);
-          if (ok) {
-            name.defaultValue = title;
-            name.value = title;
-            updateTaskLabels(title);
-          }
-          announce(storageStatus(ok));
-        });
-        date.addEventListener('change', () => announce(storageStatus(changeTask(t.id, { due: date.value }, false))));
-        details.append(name, date);
-        if (t.url) details.append(node('a', { href: displayArticlePath(t.url) }, "Related article ›"));
-        remove.addEventListener('click', () => announce(storageStatus(setTasks(tasks().filter(item => item.id !== t.id)))));
-        row.append(done, details, remove); taskList.append(row);
+      for (const [key,label] of Object.entries(sections)) {
+        const group = matches.filter(path => bookmarkSection(path) === key);
+        if (!group.length) continue;
+        const heading = node('h3', {id:'bookmarks-' + key}, `${label} ${group.length}`);
+        const panel = node('section', {class:'jcr-bookmark-section', 'aria-labelledby':heading.id});
+        panel.append(heading);
+        for (const path of group) panel.append(savedArticleRow(path, index.get(path), url => {
+          const ok = setSaved(url, false);
+          status.textContent = ok ? (isEnglish ? 'Bookmark removed.' : "Bookmark removed.")
+            : (isEnglish ? 'Could not remove the bookmark.' : "Could not remove the bookmark.");
+        }));
+        list.append(panel);
+      }
+    }
+    function refresh() {
+      render();
+      const current = ++request;
+      bookmarkIndex(savedPaths()).then(items => {
+        if (request !== current) return;
+        index = items;
+        render();
       });
     }
-    function renderSaved() {
-      const entries = savedPaths();
-      const category = savedCategory.value;
-      const categories = [...new Set(entries.map(url => index.get(url)?.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, document.documentElement.lang));
-      savedCategory.replaceChildren(node('option', { value: '' }, "All categories"), ...categories.map(value => node('option', { value }, value)));
-      savedCategory.value = categories.includes(category) ? category : '';
-      const words = savedSearch.value.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
-      const matches = entries.filter(url => {
-        const item = index.get(url);
-        const text = [item?.title, item?.jaTitle, item?.description, ...(item?.tags || []), url].join(' ').normalize('NFKC').toLowerCase();
-        return (!savedCategory.value || item?.category === savedCategory.value) && words.every(word => text.includes(word));
-      });
-      if (savedSort.value === 'title') matches.sort((a, b) => articleTitle(index.get(a), a).localeCompare(articleTitle(index.get(b), b), document.documentElement.lang));
-      else if (savedSort.value === 'recent') matches.reverse();
-      page.querySelector('[data-jcr-saved-count]').textContent = isEnglish ? `${matches.length} of ${entries.length}` : matches.length === entries.length ? `${entries.length}件` : `${matches.length} / ${entries.length}件`;
-      savedList.replaceChildren();
-      if (!entries.length) { savedList.append(node('p', { class: 'jcr-empty' }, "Save your favourite articles to read them here later.")); return; }
-      if (!matches.length) { savedList.append(node('p', { class: 'jcr-empty' }, "No saved articles match these filters.")); return; }
-      matches.forEach(url => { savedList.append(savedArticleRow(url, index.get(url), path => announce(storageStatus(setSaved(path, false))))); });
-    }
-    function render() { renderTasks(); renderSaved(); }
-    form.addEventListener('submit', event => {
-      event.preventDefault(); const title = form.elements.title.value.trim(); if (!title) return;
-      const outcome = addTasks([{ id: taskId(), title, due: form.elements.due.value, done: false, url: '' }]);
-      if (outcome === 'added') { form.reset(); announce("Task added."); } else announce("Could not add the item.");
-    });
-    page.querySelectorAll('[data-filter]').forEach(control => control.addEventListener('click', () => { filter = control.dataset.filter; page.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', String(b === control))); renderTasks(); }));
-    page.querySelectorAll('[data-template]').forEach(control => control.addEventListener('click', () => {
-      const template = control.dataset.template;
-      const items = TEMPLATES[template].map(([title, slug], i) => ({ id: `${template}:${i}`, title, url: `/germany/ja/living/${slug}/`, due: '', done: false }));
-      const outcome = addTasks(items); announce(outcome === 'added' ? "Checklist added." : outcome === 'exists' ? "Already added." : "Could not add the item.");
-    }));
-    window.addEventListener('jcr-personal-changed', render);
-    window.addEventListener('storage', event => { if (event.key === SAVED_KEY || event.key === TASKS_KEY) render(); });
-    window.addEventListener('pageshow', render);
-    savedSearch.addEventListener('input', renderSaved);
-    savedCategory.addEventListener('change', renderSaved);
-    savedSort.addEventListener('change', renderSaved);
-    render();
+    window.addEventListener('jcr-personal-changed', refresh);
+    window.addEventListener('storage', refresh);
+    window.addEventListener('pageshow', refresh);
+    search.addEventListener('input', render);
+    sort.addEventListener('change', render);
+    refresh();
     page.querySelectorAll('[data-jcr-init-disabled]').forEach(control => { control.disabled = false; });
     page.removeAttribute('aria-busy');
-    articleIndex().then(items => { index = new Map(items.map(item => [localArticlePath(item.url), item])); renderSaved(); });
   }
   function exportData(announce) {
     const file = new Blob([JSON.stringify({version:1, saved:savedPaths(), tasks:tasks(), photo:store.readPhoto()}, null, 2)], {type:'application/json'});
@@ -802,7 +835,7 @@
       if (store.owner() !== uid) throw new Error("Your account has changed.");
       if (data.version !== 1 || !Array.isArray(data.saved) || !Array.isArray(data.tasks)) throw new Error("Please choose a supported backup file.");
       const restored = data.tasks.map(cleanTask).filter(Boolean);
-      const paths = data.saved.filter(v => typeof v === 'string').map(localArticlePath).filter(Boolean);
+      const paths = savedPaths(data.saved);
       const existing = tasks(), ids = new Set(existing.map(t => t.id));
       const merged = existing.concat(restored.filter(t => { if (ids.has(t.id)) return false; ids.add(t.id); return true; }));
       if (merged.length > 1000) throw new Error("This would exceed the task limit.");
@@ -811,7 +844,9 @@
     } catch (error) { announce(error.message || "Could not restore the backup."); }
     finally { input.value = ''; }
   }
+  migrateDirectoryBookmarks();
   window.JConnectBookmarks = {savedPaths, setSaved};
+  syncBookmarkControls();
   notifyChanged();
   const search = document.querySelector('[data-jc-ai-search]'); if (search) initSearch(search);
   const article = document.querySelector('main .article-body'); if (article) initArticle(article);

@@ -18,5 +18,7 @@
   "カードをクリックすると求人詳細を表示します。": "Select a listing to view details.",
   "必要要件・歓迎条件": "Requirements and desirable skills",
   "URLコピー": "Copy link",
-  " のイメージ": " — illustration"
+  " のイメージ": " — illustration",
+  "aria-label=\"保存する\"": "aria-label=\"Save to My J-Connect\"",
+  ">☆ 保存</button>": ">☆ Save</button>"
 }

@@ -9,6 +9,7 @@
   const views = Array.from(form.querySelectorAll('[data-living-view]'));
   const listViews = window.JConnectListViews;
   const english = document.documentElement.lang === 'en';
+
   const labels = {
     '住民登録': 'Address registration', '初渡独': 'New arrivals', '引っ越し': 'Moving home',
     '賃貸': 'Renting', 'デュッセルドルフ': 'Düsseldorf', '健康保険': 'Health insurance', '医療': 'Healthcare',
@@ -43,7 +44,7 @@
     category.className = 'life-list-category';
     category.textContent = displayLabel(fields.category);
     link.querySelector('.life-card-copy').prepend(time, category);
-    return { node, title, url: link.getAttribute('href').replace('/germany/en/', '/germany/ja/'), category: fields.category, date, text };
+    return { node, category: fields.category, date, text };
   });
   const allTopics = new Set(cards.map(card => card.category));
   const ribbonGroups = () => [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
@@ -57,18 +58,6 @@
     archive = module.mountLivingArchives(hub);
     archive.show(categories);
   });
-  function readStorage(key) {
-    try { return localStorage.getItem(key); } catch { return null; }
-  }
-  function writeStorage(key, value) {
-    try { localStorage.setItem(key, value); } catch { /* Storage is optional. */ }
-  }
-  function readBookmarks() {
-    try { if (window.JConnectBookmarks) return new Set(window.JConnectBookmarks.savedPaths());
-      if (localStorage.getItem('jcr:owner')) return new Set();
-      const values = JSON.parse(readStorage('jconnectLivingSavedArticles')); return new Set(Array.isArray(values) ? values : []); } catch { return new Set(); }
-  }
-  let bookmarks = readBookmarks();
   let mode = 'list';
   function readLocation() {
     const params = new URLSearchParams(location.search);
@@ -98,11 +87,6 @@
         && listViews.matchesPeriod(card.date, period.value);
       if (visible) matched += 1;
       card.node.hidden = !visible;
-      const kept = bookmarks.has(card.url);
-      const button = card.node.querySelector('[data-living-save]');
-      button.textContent = kept ? '★' : '☆';
-      button.setAttribute('aria-pressed', String(kept));
-      button.setAttribute('aria-label', english ? `${kept ? 'Remove bookmark' : 'Save'}: ${card.title}` : `${kept ? '保存を解除' : '保存'}：${card.title}`);
     }
     status.textContent = listViews.resultCount(total, matched);
     empty.hidden = matched !== 0;
@@ -114,24 +98,7 @@
   q.addEventListener('input', apply);
   period.addEventListener('change', apply);
   views.forEach(button => button.addEventListener('click', () => listViews.setPreference(button.dataset.livingView)));
-  grid.addEventListener('click', event => {
-    const button = event.target.closest('[data-living-save]');
-    if (!button) return;
-    const { url } = cards.find(card => card.node === button.closest('[data-living-card]'));
-    bookmarks = readBookmarks();
-    if (window.JConnectBookmarks) { window.JConnectBookmarks.setSaved(url, !bookmarks.has(url)); return; }
-    if (readStorage('jcr:owner')) return;
-    if (bookmarks.has(url)) bookmarks.delete(url); else bookmarks.add(url);
-    writeStorage('jconnectLivingSavedArticles', JSON.stringify([...bookmarks])); show();
-    window.dispatchEvent(new Event('jcr-personal-changed'));
-  });
-  window.addEventListener('pageshow', () => { bookmarks = readBookmarks(); readLocation(); show(); });
-  window.addEventListener('storage', event => { if (event.key === 'jconnectLivingSavedArticles') { bookmarks = readBookmarks(); show(); } });
-  window.addEventListener('jcr-personal-changed', () => {
-    const stored = readBookmarks();
-    if (stored.size !== bookmarks.size || [...stored].some(url => !bookmarks.has(url))) { bookmarks = stored; show(); }
-  });
-  for (const event of ['popstate', 'jconnect:header-filter']) {
+  for (const event of ['pageshow', 'popstate', 'jconnect:header-filter']) {
     window.addEventListener(event, () => { readLocation(); show(); });
   }
   readLocation();

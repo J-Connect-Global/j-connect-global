@@ -468,7 +468,7 @@ function normalizeLearnGermanItem(item) {
 function writeArticlePage(type, item, allItems, conversations) {
   const config = contentTypes[type];
   const publicPath = outputPathFromUrl(item.url || `/${config.publicBase}/${item.slug}/`);
-  const context = { type, item, allItems, conversations, dialogueIndex: 0 };
+  const context = { type, item, allItems, conversations, dialogueIndex: 0, venueGalleries: [] };
   const [body, sources = '', related = ''] = christmasCities.has(item.slug)
     ? item.markdown.split(/^:::market-(?:appendix|related)[ \t]*$/m)
     : [item.markdown];
@@ -479,6 +479,9 @@ function writeArticlePage(type, item, allItems, conversations) {
   };
   const html = renderArticlePage(type, item, bodyHtml, allItems, marketAppendix);
   writeText(publicPath, html);
+  if (item.slug === COLOGNE_MARKET_GUIDE) {
+    writeText('assets/data/cologne-venue-galleries-ja.json', JSON.stringify(context.venueGalleries, null, 2) + '\n');
+  }
 }
 
 function renderArticlePage(type, item, bodyHtml, allItems, marketAppendix) {
@@ -520,7 +523,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-food-cards">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${item.slug === COLOGNE_MARKET_GUIDE || nationalChristmasAtlas || item.slug === CHRISTMAS_FOOD_GUIDE ? '20261214-atlas-sources' : '20261214-market-guides'}">` : ''}${christmasCities.has(item.slug) || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE || item.slug === CHRISTMAS_FOOD_GUIDE ? 'cologne-market-details.css?v=20261214-inline-audio' : 'market-city-guide.css?v=20261214-market-guides'}">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${item.slug === COLOGNE_MARKET_GUIDE || nationalChristmasAtlas || item.slug === CHRISTMAS_FOOD_GUIDE ? '20261214-atlas-sources' : '20261214-market-guides'}">` : ''}${christmasCities.has(item.slug) || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'cologne-market-details.css?v=20261214-venue-gallery' : item.slug === CHRISTMAS_FOOD_GUIDE ? 'cologne-market-details.css?v=20261214-inline-audio' : 'market-city-guide.css?v=20261214-market-guides'}">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -1398,6 +1401,28 @@ ${indent(routes.join('\n'), 2)}
       continue;
     }
 
+    if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-venue-gallery') {
+      const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
+      if (end < 0) throw new Error('Unclosed Cologne venue gallery.');
+      const photos = lines.slice(index + 1, end).filter(line => line.trim()).map(line => parseInlineArticleImage(line.trim()));
+      if (photos.length < 2 || photos.some(photo => !photo || !renderArticlePhotoCredit(photo[2]))) {
+        throw new Error('A Cologne venue gallery needs a lead and credited supporting photos.');
+      }
+      const [lead, ...supporting] = photos;
+      const previews = supporting.map((photo, position) => renderInlineArticleFigure(photo, context, 'thumbnail', {
+        more: position === 3 && supporting.length > 4 ? supporting.length - 3 : 0,
+        overflow: position >= 4
+      }));
+      const galleryIndex = context.venueGalleries.push(`<div class="cologne-gallery-previews">
+${previews.join('\n')}
+</div>`) - 1;
+      html.push(`<div data-article-gallery="${galleryIndex}">
+${renderInlineArticleFigure(lead, context)}
+</div>`);
+      index = end + 1;
+      continue;
+    }
+
     const image = parseInlineArticleImage(trimmed);
     if (image) {
       index += 1;
@@ -1475,7 +1500,7 @@ function isEditorialPhotoCaption(title) {
   return Boolean(title && title.endsWith('（撮影：J-Connect編集部）'));
 }
 
-function renderInlineArticleFigure([, alt, src, title], context, gallery = false) {
+function renderInlineArticleFigure([, alt, src, title], context, gallery = false, { more = 0, overflow = false } = {}) {
   const normalizedSrc = normalizeHref(src, context);
   const photoCredit = renderArticlePhotoCredit(normalizedSrc);
   const editorial = isEditorialPhotoCaption(title) && !photoCredit;
@@ -1484,9 +1509,9 @@ function renderInlineArticleFigure([, alt, src, title], context, gallery = false
   const renderedImage = renderInlineArticleImage(normalizedSrc, stripInlineMarkdown(alt).trim(), gallery);
   const isLocalImage = normalizedSrc.startsWith('/assets/images/') || normalizedSrc.startsWith('/assets/img/');
   const zoomLink = isLocalImage && ['.svg', '.webp', '.png', '.jpg', '.jpeg'].some((ext) => normalizedSrc.toLowerCase().endsWith(ext))
-    ? `<a class="article-inline-image-zoom" href="${escapeAttribute(normalizedSrc)}" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く">${renderedImage}</a>`
+    ? `<a class="article-inline-image-zoom" href="${escapeAttribute(normalizedSrc)}" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く">${renderedImage}${more ? `<span class="cologne-gallery-count" data-gallery-more="${more}" aria-hidden="true">+${more}</span>` : ''}</a>`
     : renderedImage;
-  return `<figure class="article-inline-figure${editorial ? ' article-editorial-photo' : ''}">
+  return `<figure class="article-inline-figure${editorial ? ' article-editorial-photo' : ''}"${overflow ? ' data-gallery-overflow' : ''}>
   ${zoomLink}
 ${caption || photoCredit || editorialCredit ? `  <figcaption>${caption ? escapeHtml(caption) : ''}${editorialCredit}${photoCredit}</figcaption>` : ''}
 </figure>`;
@@ -1527,9 +1552,11 @@ ${variant.small ? `    <source media="(max-width: 600px)" srcset="${escapeAttrib
   const srcset = candidates
     .map((candidate) => `${escapeAttribute(candidate.src)} ${candidate.width}w`)
     .join(', ');
-  const sizes = gallery
-    ? '(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)'
-    : '(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)';
+  const sizes = gallery === 'thumbnail'
+    ? '(max-width: 880px) 25vw, 210px'
+    : gallery
+      ? '(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)'
+      : '(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)';
 
   return `<picture>
 ${!gallery && small ? `    <source media="(max-width: 600px)" srcset="${escapeAttribute(small.src)}">\n` : ''}${!gallery && medium ? `    <source media="(max-width: 960px)" srcset="${escapeAttribute(medium.src)}">\n` : ''}    <img src="${safeSrc}" alt="${safeAlt}" width="${localVariant.width}" height="${localVariant.height}" srcset="${srcset}" sizes="${escapeAttribute(sizes)}" loading="lazy" decoding="async">
@@ -4095,6 +4122,9 @@ function renderArticleHeroMedia(type, item) {
 function renderArticlePhotoCredit(src) {
   const credit = articlePhotoCredits.get(src);
   if (!credit) return '';
+  if (credit.credit_format === 'author-license-source') {
+    return `<span class="article-photo-credit">${escapeHtml(credit.author)} / <a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a> (via <a href="${escapeAttribute(credit.source_url)}">${escapeHtml(credit.source_name)}</a>) ／ 加工：${escapeHtml(credit.modifications)}</span>`;
+  }
   return `<span class="article-photo-credit">出典：<a href="${escapeAttribute(credit.source_url)}">${escapeHtml(credit.source_name)}</a> ／ 作者：${escapeHtml(credit.author)} ／ 利用条件：<a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a> ／ 加工：${escapeHtml(credit.modifications)}</span>`;
 }
 

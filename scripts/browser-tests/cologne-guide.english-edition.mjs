@@ -138,6 +138,8 @@ for (const edition of ['ja', 'en']) {
     const venueMapQueries = ['Roncalliplatz Köln', 'Alter Markt Köln', 'Heumarkt Köln', 'Schokoladenmuseum Köln', 'Neumarkt Köln', 'Rudolfplatz Köln', 'Stadtgarten Köln', 'MediaPark Köln', 'Friesenplatz Köln'];
     await expect(numberedHeadings).toHaveCount(9);
     await expect(article.locator('h3').filter({ hasText: /^[①-⑨]/ })).toHaveCount(9);
+    await numberedHeadings.first().scrollIntoViewIfNeeded();
+    await expect(article.locator('[data-article-gallery].is-gallery-ready')).toHaveCount(9);
     for (const [index, venue] of venues.entries()) {
       const heading = numberedHeadings.nth(index);
       await expect(heading).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
@@ -148,8 +150,11 @@ for (const edition of ['ja', 'en']) {
           && style.borderLeftStyle !== 'none'
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Venue headings should have a visible accent and background').toBe(true);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const gallery = heading.locator('xpath=following-sibling::*[1]');
+      await expect(gallery).toHaveAttribute('data-article-gallery', String(index));
+      const figure = gallery.locator(':scope > figure');
       await expect(figure).toHaveClass(/article-inline-figure/);
+      expect(await gallery.locator('.cologne-gallery-previews figure').count()).toBeGreaterThanOrEqual(2);
       await expect(figure.locator('img')).toHaveAttribute('src', `/assets/images/events/cologne-${venue}-real-20261205.webp`);
       // Credits belong to the photo they license and stay visible in both editions.
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);

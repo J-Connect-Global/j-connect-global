@@ -11,6 +11,7 @@ const seen = new Set();
 let articleCount = 0;
 let photoCount = 0;
 let editorialPhotoCount = 0;
+let venueGalleries;
 
 for (const file of credits.keys()) {
   assert.ok(fs.existsSync(path.join(root, file)), `Missing credited photo: ${file}`);
@@ -19,7 +20,11 @@ for (const file of credits.keys()) {
 for (const file of walk(path.join(root, 'germany', 'ja'))) {
   if (!file.endsWith('.html')) continue;
   const html = fs.readFileSync(file, 'utf8');
-  const article = readArticleBody(html);
+  const article = readArticleBody(html).replace(/<div data-article-gallery="(\d+)">/g, (opening, index) => {
+    venueGalleries ??= JSON.parse(fs.readFileSync(path.join(root, 'assets/data/cologne-venue-galleries-ja.json'), 'utf8'));
+    assert.ok(venueGalleries[index], `Missing venue gallery: ${file} ${index}`);
+    return opening + venueGalleries[index];
+  });
   if (!article) continue;
   articleCount += 1;
   const label = path.relative(root, file);
@@ -76,7 +81,13 @@ function verifyAttribution(attribution, credit, label) {
   const hasLink = (url, text) => links.some(([href, label]) => href === escapeHtml(url) && label === escapeHtml(text));
   assert.ok(hasLink(credit.source_url, credit.source_name), `${label}: incorrect photo source link.`);
   assert.ok(hasLink(credit.license_url, credit.license), `${label}: incorrect photo license link.`);
-  assert.ok(attribution.includes(`作者：${escapeHtml(credit.author)}`), `${label}: missing photo author.`);
+  const author = escapeHtml(credit.author);
+  if (credit.credit_format === 'author-license-source') {
+    assert.ok(attribution.startsWith(`${author} / <a`) && attribution.includes('</a> (via <a'),
+      `${label}: incorrect author-requested photo credit format.`);
+  } else {
+    assert.ok(attribution.includes(`作者：${author}`), `${label}: missing photo author.`);
+  }
   assert.ok(attribution.includes(`加工：${escapeHtml(credit.modifications)}`), `${label}: missing photo modification disclosure.`);
 }
 

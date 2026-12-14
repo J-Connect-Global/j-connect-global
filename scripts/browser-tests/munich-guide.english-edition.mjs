@@ -245,9 +245,11 @@ for (const edition of ['ja', 'en']) {
     expect(photoSources[0], 'The 2024 hero and the photo at venue ① must remain different images')
       .not.toBe(await hero.getAttribute('src'));
 
-    const timetableRows = article.locator('table').first().locator('tbody tr');
+    const timetableRows = article.locator('table.market-city-hours tbody tr');
     await expect(timetableRows).toHaveCount(7);
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     await expect(directions).toHaveCount(1);
     const directionRows = directions.locator('tbody tr');
     await expect(directionRows).toHaveCount(7);
@@ -324,7 +326,7 @@ for (const edition of ['ja', 'en']) {
     await expect(article.locator(`a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).not.toHaveCount(0);
     await expect(article.locator('[data-learn-de]')).toHaveCount(0);
 
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) await decodeImage(image);
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) await decodeImage(image);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'The page must not overflow horizontally').toBe(true);
     if (edition === 'en') {
       const japanese = /[\u3040-\u30ff\u3400-\u9fff]/u;

@@ -116,7 +116,7 @@ for (const edition of ['ja', 'en']) {
     await expect(heroCredit.locator('a').first()).toHaveAttribute('href', heroSource);
     await expect(heroCredit.locator('a').last()).toHaveAttribute('href', 'https://creativecommons.org/publicdomain/zero/1.0/');
 
-    const headings = article.locator('h2.venue-heading');
+    const headings = article.locator('h3.venue-heading');
     await expect(headings).toHaveCount(5);
     const photoSources = [];
     for (const [index, [name, query]] of venues.entries()) {
@@ -158,12 +158,13 @@ for (const edition of ['ja', 'en']) {
       await expect(mapLink).toBeFocused();
     }
     expect(new Set(photoSources).size, 'Each venue needs its own photograph').toBe(5);
-    const timetableRows = article.locator('table').first().locator('tbody tr');
+    const timetableRows = article.locator('table.market-city-hours tbody tr');
     await expect(timetableRows).toHaveCount(5);
     if (edition === 'en') {
-      await expect(timetableRows.locator('td[data-label="Dates"]')).toHaveText([
-        '23 Nov–31 Dec', '23 Nov–27 Dec', '23 Nov 2026–3 Jan 2027',
-        '13 Nov 2026–1 Jan 2027', '23 Nov–22 Dec',
+      await expect(timetableRows.locator('td:nth-child(2) time')).toHaveText([
+        '2026-11-23', '2026-12-31', '2026-11-23', '2026-12-27',
+        '2026-11-23', '2027-01-03', '2026-11-13', '2027-01-01',
+        '2026-11-23', '2026-12-22'
       ]);
       await expect(article.locator('td[data-label="Date of visit"]')).toHaveText([
         '23 Dec', '24 Dec', '25–27 Dec', '28–30 Dec', '31 Dec', '1 Jan 2027', '2–3 Jan',
@@ -191,7 +192,7 @@ for (const edition of ['ja', 'en']) {
       await expect(alias).toHaveClass('article-anchor-alias');
       await expect(alias).toHaveAttribute('aria-hidden', 'true');
       await expect(alias).toBeEmpty();
-      await expect(alias.locator('xpath=ancestor::h2[1]')).toHaveAttribute('id', currentId);
+      await expect(alias.locator('xpath=ancestor::*[self::h2 or self::h3][1]')).toHaveAttribute('id', currentId);
     }
 
     const foodTable = article.locator('table.article-illustrated-table');
@@ -229,7 +230,7 @@ for (const edition of ['ja', 'en']) {
     await expect(article.locator(`a[href="${phrasesUrl}"]`)).not.toHaveCount(0);
     expect((await page.request.get(phrasesUrl)).ok()).toBe(true);
     if (edition === 'en') await expect(article).not.toContainText(/[ぁ-ゟ゠-ヿ一-鿿]/u);
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await image.evaluate(async node => { await node.decode(); });
@@ -251,7 +252,7 @@ for (const edition of ['ja', 'en']) {
     const mapAsset = `/assets/images/events/berlin-christmas-market-3d-winter-${edition}-20261206.webp`;
     const targets = [
       page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`),
-      page.locator('h2.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
+      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
       page.locator('table.article-illustrated-table a.article-inline-image-zoom').first()
     ];
     const dialog = page.locator('#jc-article-image-dialog');

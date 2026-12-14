@@ -149,7 +149,7 @@ for (const edition of ['ja', 'en']) {
     await expect(article.locator('h3').filter({ hasText: /^[①-⑧]/ })).toHaveCount(7);
     const mappedHeadings = article.locator('h2.article-heading-with-map, h3.article-heading-with-map');
     await expect(mappedHeadings).toHaveCount(8);
-    await expect(article.locator('a.article-heading-map')).toHaveCount(8);
+    await expect(mappedHeadings.locator('a.article-heading-map')).toHaveCount(8);
     for (const [index, germanName] of [...germanStopNames, ...germanActivityNames].entries()) {
       const heading = mappedHeadings.nth(index);
       await expect(heading).toHaveJSProperty('tagName', 'H3');
@@ -221,9 +221,11 @@ for (const edition of ['ja', 'en']) {
     }
     await expect(page.locator('.article-mobile-toc')).not.toContainText(/Google マップ|Google Maps/);
     await expect(article.locator('h2').filter({ hasText: /地図①〜⑥の会場を写真で紹介/ })).toHaveCount(0);
-    const timetableRows = article.locator('table').first().locator('tbody tr');
+    const timetableRows = article.locator('table.market-city-hours tbody tr');
     await expect(timetableRows).toHaveCount(7);
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     await expect(directions).toHaveCount(1);
     await expect(directions.locator('tbody tr')).toHaveCount(7);
     for (let index = 0; index < germanStopNames.length; index += 1) {
@@ -283,10 +285,14 @@ for (const edition of ['ja', 'en']) {
       await expect(article.locator('p').filter({ hasText: phrase })).toHaveCount(1);
     }
     const phraseParagraph = article.locator('p').filter({ hasText: stallPhrases[0] });
-    await expect(phraseParagraph.locator('xpath=following-sibling::*[1]')).toHaveJSProperty('tagName', 'H2');
+    const phraseCard = phraseParagraph.locator('xpath=following-sibling::*[1]');
+    await expect(phraseCard).toHaveClass('reader-inline-card');
+    await expect(phraseCard.locator('a[data-reader-card]')).toHaveAttribute('href',
+      `/germany/${edition}/learn-german/christmas-market-phrases/`);
+    await expect(phraseCard.locator('xpath=following-sibling::h3[1]')).toHaveText(edition === 'ja' ? '1人分の予算' : 'Budget per person');
 
     // Load the lazy photographs and food illustrations before saving visual evidence.
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);

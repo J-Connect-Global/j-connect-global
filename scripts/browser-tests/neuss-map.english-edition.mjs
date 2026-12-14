@@ -40,7 +40,10 @@ for (const edition of ['ja', 'en']) {
     expect(decodedDimensions).toEqual({ width: 1440, height: 960 });
     await expect(map.locator('xpath=ancestor::figure[1]').locator('figcaption')).toContainText('OpenStreetMap');
 
-    const mapTable = main.locator('table').first();
+    const mapTable = main.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
+    await expect(mapTable).toHaveCount(1);
     const rows = mapTable.locator('tbody tr');
     await expect(rows).toHaveCount(5);
     for (const [index, place] of locations.entries()) {
@@ -53,13 +56,12 @@ for (const edition of ['ja', 'en']) {
     const entireArticle = await main.innerText();
     expect(entireArticle).toContain('2026');
     expect(entireArticle).toContain('2027');
-    if (edition === 'en') {
-      expect(entireArticle).toContain('Saturday 2–9 pm');
-      expect(entireArticle).toContain('Sunday 11 am–8 pm');
-    } else {
-      expect(entireArticle).toContain('土14〜21時');
-      expect(entireArticle).toContain('日11〜20時');
-    }
+    const schedule = main.locator('[data-market-schedule]');
+    await schedule.getByRole('tab').last().click();
+    const hours = schedule.locator('.market-city-hours tbody tr').nth(3);
+    await expect(hours).toBeVisible();
+    await expect(hours).toContainText(edition === 'ja' ? '土14:00–21:00' : 'Sat 14:00–21:00');
+    await expect(hours).toContainText(edition === 'ja' ? '日11:00–20:00' : 'Sun 11:00–20:00');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 2),
       'No horizontal page overflow on this viewport').toBe(true);
     expect(errors).toEqual([]);

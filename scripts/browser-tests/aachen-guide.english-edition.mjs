@@ -155,7 +155,9 @@ for (const edition of ['ja', 'en']) {
       await expect(link).toBeFocused();
     }
     expect(new Set(venuePhotos).size, 'Each area has its own photograph or disclosed illustration').toBe(3);
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
     const areaTable = directions.filter({ hasText: 'Katschhof' }).first();
     await expect(areaTable).toBeVisible();
     for (const [index, coordinate] of venueCoordinates.entries()) {
@@ -244,7 +246,7 @@ for (const edition of ['ja', 'en']) {
       expect(await article.innerText(), 'English body has no untranslated Japanese').not.toMatch(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u);
       for (const image of await article.locator('img').all()) expect(await image.getAttribute('alt')).not.toMatch(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u);
     }
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.market-city-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);

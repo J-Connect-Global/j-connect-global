@@ -1563,7 +1563,7 @@ function collectTable(lines, start, context) {
 
   if (header.join('|') === 'イラスト|ドイツ語名|日本語名|ひとこと'
     && rows.length && rows.every(row => row.length === 4 && parseInlineArticleImage(row[0]))) {
-    const html = christmasCities.has(context.item.slug)
+    const html = context.item.slug === COLOGNE_MARKET_GUIDE
       ? renderCologneFoodGrid(rows, context)
       : renderIllustratedFoodTable(header, rows, context);
     return { html, nextIndex: index };

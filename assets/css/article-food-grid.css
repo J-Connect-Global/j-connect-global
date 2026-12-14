@@ -62,21 +62,3 @@
   font-size: .8rem;
   font-weight: 700;
 }
-
-.article-content-shell .article-body .cologne-phrases {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-@media (min-width: 760px) {
-  .article-content-shell .cologne-phrases li {
-    grid-template-columns: minmax(0, 1fr) minmax(180px, 42%);
-    column-gap: .85rem;
-  }
-
-  .article-content-shell .cologne-phrases audio {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-    align-self: center;
-    margin: 0;
-  }
-}

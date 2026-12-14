@@ -304,8 +304,9 @@ for (const edition of ['ja', 'en']) {
     await expect(deposit).toContainText('Pfand');
     const phrases = orderHeading.locator('xpath=following-sibling::ul[1]/li');
     const stallPhrases = ['Einen Glühwein, bitte.', 'Kann ich mit Karte zahlen?', 'Wie hoch ist das Pfand pro Tasse?', 'Wo ist die Toilette?'];
-    await expect(phrases.locator('strong')).toHaveText(stallPhrases);
-    const clips = phrases.locator('audio[controls][preload="none"]');
+    await expect(phrases.locator('code[lang="de"]')).toHaveText(stallPhrases);
+    await expect(phrases.first().locator('xpath=..')).toHaveCSS('list-style-type', 'disc');
+    const clips = phrases.getByRole('button', { name: edition === 'ja' ? '発音を聞く' : 'Play pronunciation' });
     await expect(clips).toHaveCount(stallPhrases.length);
     const expectedClips = [
       'c1c6167c49ee9550c110e209f96d41bb',
@@ -315,8 +316,8 @@ for (const edition of ['ja', 'en']) {
     ];
     for (const [index, clip] of expectedClips.entries()) {
       await expect(clips.nth(index)).toBeVisible();
-      await expect(clips.nth(index)).toHaveAccessibleName(stallPhrases[index]);
-      await expect(clips.nth(index)).toHaveAttribute('src', `/assets/audio/de/${clip}.mp3`);
+      await expect(clips.nth(index)).toHaveAccessibleDescription(stallPhrases[index]);
+      await expect(clips.nth(index)).toHaveAttribute('data-cologne-audio', clip);
     }
     for (const phrase of stallPhrases) expect(foodSectionText).toContain(phrase);
     await expect(article).not.toContainText(edition === 'ja' ? '屋台が1時間長く営業します' : 'stalls normally stay open one hour longer');

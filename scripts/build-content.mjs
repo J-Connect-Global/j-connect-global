@@ -520,7 +520,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-market-guides">' : ''}${christmasVisit || christmasFood ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE || christmasFood ? 'cologne-market-details' : 'market-city-guide'}.css?v=20261214-market-guides">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-market-guides">' : ''}${christmasVisit || christmasFood ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE || christmasFood ? 'cologne-market-details.css?v=20261214-inline-audio' : 'market-city-guide.css?v=20261214-market-guides'}">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -772,7 +772,10 @@ function shouldRenderArticleHeroFigure(item) {
 }
 
 function renderArticleExtraScripts(type, item) {
-  if (christmasCities.has(item.slug) || item.slug === CHRISTMAS_FOOD_GUIDE) {
+  if ([COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug)) {
+    return '<script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n<script src="/assets/js/cologne-market-visit.js?v=20261214-inline-audio" defer></script>';
+  }
+  if (christmasCities.has(item.slug)) {
     return '<script src="/assets/js/cologne-market-visit.js?v=20261214-market-guides" defer></script>';
   }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
@@ -1225,7 +1228,7 @@ function markdownToHtml(markdown, context) {
             throw new Error(`Invalid Cologne pronunciation row: ${row}`);
           }
           const label = `cologne-phrase-${phraseIndex + 1}`;
-          return `<li><strong id="${label}" lang="de">${escapeHtml(german)}</strong><span>${escapeHtml(translation)}</span><audio hidden controls preload="none" aria-labelledby="${label}" data-cologne-audio="${clip}"></audio></li>`;
+          return `<li><span class="cologne-phrase-source"><code id="${label}" lang="de">${escapeHtml(german)}</code> <button type="button" class="cologne-phrase-play" aria-label="発音を聞く" aria-describedby="${label}" aria-pressed="false" data-cologne-audio="${clip}" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6h4l5 4V5L7 9H3Zm13 0a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10"/><rect x="6" y="6" width="12" height="12" rx="1"/></svg></button></span> <span class="cologne-phrase-translation">${escapeHtml(translation)}</span></li>`;
         });
         html.push(`<ul class="cologne-phrases">
 ${indent(phrases.join('\n'), 2)}

@@ -1461,10 +1461,13 @@ function renderFoodPhotoGrid(rows, context) {
     const [, alt, rawSrc, caption = ''] = parseInlineArticleImage(photo);
     const src = normalizeHref(rawSrc, context);
     const credit = renderArticlePhotoCredit(src);
-    const image = `<img src="${escapeAttribute(src)}" alt="${escapeAttribute(stripInlineMarkdown(alt))}" loading="lazy" decoding="async">`;
+    const dimensions = resolveLocalInlineWebpVariant(src);
+    if (!dimensions) throw new Error(`Missing food guide WebP or dimensions: ${src}`);
+    const { width, height } = dimensions;
+    const image = `<img src="${escapeAttribute(src)}" alt="${escapeAttribute(stripInlineMarkdown(alt))}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
     const figcaption = caption || credit ? `<figcaption>${escapeHtml(caption)}${credit}</figcaption>` : '';
     return [
-      '<article class="bird-profile-card article-food-card">',
+      '<article class="article-food-card">',
       `<h3 lang="de">${renderInline(name, context)}</h3>`,
       `<p>${renderInline(localName, context)}</p>`,
       `<figure class="article-inline-figure">${image}${figcaption}</figure>`,

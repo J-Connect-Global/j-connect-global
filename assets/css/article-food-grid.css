@@ -7,6 +7,12 @@
 .article-body .article-food-card {
   gap: 0;
   align-content: start;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--jc-line);
+  border-radius: var(--jc-radius-md);
+  background: var(--jc-panel);
+  box-shadow: var(--jc-shadow);
 }
 
 .article-body .article-food-card > :is(h3, p) {

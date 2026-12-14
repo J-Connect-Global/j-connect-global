@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "images": [
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_-_Schulstra%C3%9Fe_-_Filmmuseum_03_ies.jpg",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "captured_at": "2012-10-21",
+      "modifications": "トリミング・縮小・WebP/JPEG変換。同ライセンス。",
+      "files": [
+        "/assets/img/events/duesseldorf-eyes-on-japan-2027.webp",
+        "/assets/img/events/duesseldorf-eyes-on-japan-2027-480w.webp",
+        "/assets/img/events/duesseldorf-eyes-on-japan-2027-768w.webp",
+        "/assets/img/events/duesseldorf-eyes-on-japan-2027-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stadtmuseum_D%C3%BCsseldorf_Eingang.jpg",
+      "author": "RalfHuels",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "captured_at": "2010-05-14",
+      "modifications": "縦横比を維持して縮小・WebP変換。同ライセンス。",
+      "files": [
+        "/assets/images/events/duesseldorf-eyes-on-japan-2027-stadtmuseum.webp"
+      ]
+    }
+  ]
+}

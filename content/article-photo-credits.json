@@ -4768,6 +4768,28 @@
         "/assets/images/events/cologne-gallery-stadtgarten-park-market-sign.webp",
         "/assets/images/events/cologne-gallery-stadtgarten-park-market-sign-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altstadt-Flohmarkt_K%C3%B6ln_2012_Impression.jpg",
+      "author": "Elke Wetzig",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-old-town-flea-market-2012.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flohmarkt_am_Konrad-Adenauer-Ufer%2C_K%C3%B6ln-6772.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-old-town-flea-market-2014.webp"
+      ]
     }
   ]
 }

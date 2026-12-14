@@ -1,0 +1,13 @@
+.guide-map .article-inline-figure { margin-block: 0 1rem; }
+.guide-map .guide-map-frame iframe { height: auto; aspect-ratio: 3 / 2; }
+.guide-map-links { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; }
+.guide-map-links select {
+  max-width: 100%; min-width: 0; min-height: 44px; padding: .35rem;
+  font: inherit; color: inherit; background: var(--surface, white);
+  border: 1px solid var(--border, #819099); border-radius: .45rem;
+}
+.article-body .guide-gallery { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.article-body .guide-gallery .cologne-gallery-previews { grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); }
+.guide-gallery .cologne-gallery-previews img { width: 100%; height: auto; }
+.guide-gallery > figure > figcaption { overflow-wrap: anywhere; }
+.article-heading-with-map .article-anchor-alias { position: absolute; }

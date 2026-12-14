@@ -489,6 +489,9 @@
   font-size: .82rem;
 }
 
+.article-body .reader-inline-card { max-width: 32rem; }
+.reader-inline-card strong { display: block; font-size: .875rem; }
+
 .cologne-faq > :is(h3, p) {
   position: relative;
   padding-inline-start: 2.1rem;

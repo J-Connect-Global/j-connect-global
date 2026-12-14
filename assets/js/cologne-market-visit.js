@@ -171,8 +171,107 @@
     }
   }
 
+  function renderCityTimeline(schedule) {
+    const rows = JSON.parse(schedule.dataset.marketSchedule);
+    const chart = schedule.querySelector('.cologne-timeline');
+    const timetable = schedule.querySelectorAll('.market-city-hours tbody tr');
+    const dayMs = 86_400_000;
+    const dayNumber = iso => Date.parse(iso + 'T00:00:00Z') / dayMs;
+    const dateForDay = day => new Date(day * dayMs);
+    const isoForDay = day => dateForDay(day).toISOString().slice(0, 10);
+    const ranges = rows.flatMap(row => row.periods);
+    const first = Math.min(...ranges.map(([start]) => dayNumber(start)));
+    const last = Math.max(...ranges.map(([, end]) => dayNumber(end)));
+    const monday = first - (dateForDay(first).getUTCDay() + 6) % 7;
+    const visibleDays = last - monday + 1;
+    const position = day => day - monday + 1;
+    const english = document.documentElement.lang === 'en';
+    const locale = english ? 'en-GB' : 'ja-JP';
+    const monthFormat = new Intl.DateTimeFormat(locale, { month: 'short', year: 'numeric', timeZone: 'UTC' });
+    const shortFormat = new Intl.DateTimeFormat(locale, { month: 'numeric', day: 'numeric', timeZone: 'UTC' });
+    const afterChristmas = dayNumber(`${dateForDay(first).getUTCFullYear()}-12-26`);
+    chart.style.setProperty('--timeline-days', visibleDays);
+
+    function add(parent, tag, className = '', label = '') {
+      const element = document.createElement(tag);
+      element.className = className;
+      element.textContent = label;
+      parent.append(element);
+      return element;
+    }
+
+    const months = chart.querySelector('.cologne-timeline-months');
+    const weeks = chart.querySelector('.cologne-timeline-weeks');
+    for (let day = monday; day <= last; day += 7) {
+      const label = add(weeks, 'time', '', shortFormat.format(dateForDay(day)));
+      label.dateTime = isoForDay(day);
+      label.style.gridColumn = `${position(day)} / span ${Math.min(7, last - day + 1)}`;
+    }
+    for (let day = monday; day <= last;) {
+      const date = dateForDay(day);
+      const next = Date.UTC(date.getUTCFullYear(), date.getUTCMonth() + 1, 1) / dayMs;
+      add(months, 'span', '', monthFormat.format(date)).style.gridColumn = `${position(day)} / ${position(Math.min(last + 1, next))}`;
+      day = next;
+    }
+
+    const statusLabels = new Map([...schedule.querySelectorAll('.cologne-timeline-legend .market-status')].map(status =>
+      [status.className.split('--').at(-1), status.textContent.trim()]));
+    for (const [index, { periods, limited, events }] of rows.entries()) {
+      const source = timetable[index];
+      const row = chart.tBodies[0].insertRow();
+      const name = add(row, 'th', '', source.cells[0].textContent.trim());
+      name.scope = 'row';
+      const track = add(row.insertCell(), 'div', 'cologne-timeline-track');
+      const exceptionList = source.querySelector('.market-schedule-exceptions');
+      const map = source.cells[4].querySelector('a').cloneNode(true);
+      row.insertCell().append(map);
+
+      function addBar(start, end) {
+        const late = start >= afterChristmas;
+        const style = late ? ' cologne-timeline-bar--late' : '';
+        const bar = add(track, 'span', 'cologne-timeline-bar' + style + (limited ? ' market-timeline-limited' : ''));
+        bar.style.gridColumn = `${position(start)} / ${position(end + 1)}`;
+        const dates = start === end ? isoForDay(start) : `${isoForDay(start)} – ${isoForDay(end)}`;
+        const flags = [limited && statusLabels.get('limited'), late && statusLabels.get('late')].filter(Boolean).join(' · ');
+        bar.title = flags ? `${dates} · ${flags}` : dates;
+        bar.setAttribute('role', 'img');
+        bar.setAttribute('aria-label', bar.title);
+        bar.dataset.from = isoForDay(start);
+        bar.dataset.to = isoForDay(end);
+        if (end - start >= 5) add(bar, 'span', '', shortFormat.format(dateForDay(start))).setAttribute('aria-hidden', 'true');
+      }
+
+      for (const [from, to] of periods) {
+        const start = dayNumber(from);
+        const end = dayNumber(to);
+        let runStart = start;
+        for (let day = start; day <= end + 1; day++) {
+          const interruption = ['closed', 'pending'].includes(events[isoForDay(day)]?.[0]);
+          if (day !== end + 1 && day !== afterChristmas && !interruption) continue;
+          if (runStart < day) addBar(runStart, day - 1);
+          runStart = day + Number(interruption);
+        }
+      }
+      for (const [date, [type, time]] of Object.entries(events)) {
+        const label = statusLabels.get(type);
+        const marker = add(track, 'span', `cologne-timeline-marker market-timeline-marker market-status--${type}`, label.split(' ')[0]);
+        marker.style.gridColumn = position(dayNumber(date));
+        marker.title = `${date} ${label}${time ? ' ' + time : ''}`;
+        marker.setAttribute('role', 'img');
+        marker.setAttribute('aria-label', marker.title);
+        marker.dataset.date = date;
+      }
+      if (exceptionList) {
+        const details = add(name, 'details', 'market-timeline-details');
+        add(details, 'summary', '', english ? 'Exceptions' : '例外日');
+        details.append(exceptionList.cloneNode(true));
+      }
+    }
+  }
+
   function showPinInImagePreview(map) {
     const pin = map.querySelector('[data-article-image-overlay]');
+    if (!pin) return;
     const fullImage = pin.closest('a').href;
     const overlay = document.createElement('div');
     overlay.className = 'cologne-lightbox-overlay';
@@ -214,10 +313,29 @@
     wireTabs(schedule);
   }
 
+  const citySchedule = document.querySelector('[data-market-schedule]');
+  if (citySchedule) {
+    renderCityTimeline(citySchedule);
+    wireTabs(citySchedule);
+  }
+
   const map = document.querySelector('[data-cologne-map]');
   if (map) {
     showPinInImagePreview(map);
     const media = map.querySelector('[data-map-media]');
+    const picker = map.querySelector('[data-market-map-picker]');
+    picker?.addEventListener('change', () => {
+      const coords = picker.value;
+      const frame = media.querySelector('iframe');
+      const embedUrl = new URL(frame?.src || media.dataset.src);
+      embedUrl.searchParams.set('q', coords);
+      media.dataset.src = embedUrl.href;
+      if (frame) frame.src = embedUrl.href;
+      const link = map.querySelector('[data-map-external]');
+      const externalUrl = new URL(link.href);
+      externalUrl.searchParams.set('query', coords);
+      link.href = externalUrl.href;
+    });
     wireTabs(map, mode => {
       if (mode !== 1 || media.firstElementChild) return;
       const frame = document.createElement('iframe');

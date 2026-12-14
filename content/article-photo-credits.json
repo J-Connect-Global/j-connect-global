@@ -3,6 +3,39 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Die_St._Petri_Kirche_%2C_St._Peter%27s_Church_Hamburg_1.jpg",
+      "author": "Делфина",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-st-petri-landmark-2015.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Sebald_N%C3%BCrnberg.JPG",
+      "author": "Aarp65",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/nuremberg-rathausplatz-sebald-2011.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Galeria_Kaufhof_Neuss_2023-04-20_07-52-45.jpg",
+      "author": "Paintdog",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/neuss-am-konvent-2023.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rudolfplatz_Weihnachtsmarkt_2014_Hahnentorburg.jpg",
       "author": "Geolina163",
       "license": "CC BY-SA 4.0",

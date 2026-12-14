@@ -20,7 +20,7 @@ for (const file of walk(path.join(root, 'germany', 'ja'))) {
   if (!file.endsWith('.html')) continue;
   const html = fs.readFileSync(file, 'utf8');
   const galleries = new Map();
-  const article = readArticleBody(html).replace(/<div data-article-gallery="(\d+)"(?: data-gallery-asset="([a-z0-9-]+)")?>/g, (opening, index, name = 'cologne-venue-galleries') => {
+  const article = readArticleBody(html).replace(/<div data-article-gallery="(?:[a-z0-9-]+:)?(\d+)"(?: data-gallery-asset="([a-z0-9-]+)")?>/g, (opening, index, name = 'cologne-venue-galleries') => {
     if (!galleries.has(name)) galleries.set(name, JSON.parse(fs.readFileSync(path.join(root, `assets/data/${name}-ja.json`), 'utf8')));
     const venueGalleries = galleries.get(name);
     assert.ok(venueGalleries[index], `Missing venue gallery: ${file} ${index}`);

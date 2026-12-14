@@ -66,7 +66,8 @@ export function mount({ groups, dialog, toolbar, fit, showImage, enhanceTrigger,
   async function loadThumbnails(group) {
     galleryRequest ||= loadGalleries();
     const galleries = await galleryRequest;
-    const markup = galleries?.[group.dataset.articleGallery];
+    const index = group.dataset.articleGallery.split(':').at(-1);
+    const markup = galleries?.[index];
     if (!markup) return;
     const template = document.createElement('template');
     template.innerHTML = markup;

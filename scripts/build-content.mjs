@@ -1237,7 +1237,10 @@ function markdownToHtml(markdown, context) {
       const galleryIndex = context.venueGalleries.push(`<div class="cologne-gallery-previews">
 ${previews.join('\n')}
 </div>`) - 1;
-      html.push(`<div data-article-gallery="${galleryIndex}" data-gallery-asset="${marketGalleryAsset(context.item.slug)}">
+      const galleryAsset = marketGalleryAsset(context.item.slug);
+      // Older cached viewers only know numeric keys in the Cologne gallery.
+      const galleryKey = context.item.slug === COLOGNE_MARKET_GUIDE ? galleryIndex : `${galleryAsset}:${galleryIndex}`;
+      html.push(`<div data-article-gallery="${galleryKey}" data-gallery-asset="${galleryAsset}">
 ${renderInlineArticleFigure(lead, context)}
 </div>`);
       index = end + 1;

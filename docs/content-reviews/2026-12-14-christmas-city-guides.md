@@ -4,7 +4,7 @@
 
 - [本番ケルン日本語版](https://j-connect-global.com/germany/ja/events/cologne-christmas-markets-2026-guide/)、[英語版](https://j-connect-global.com/germany/en/events/cologne-christmas-markets-2026-guide/)、[本番manifest](https://j-connect-global.com/deployment-manifest.json)
 - [GitHub Pagesデプロイ記録](https://api.github.com/repos/J-Connect-Global/j-connect-global/deployments/8534623102/statuses)、[対象を公開したPR #798](https://github.com/J-Connect-Global/j-connect-global/pull/798)、[ケルンの既存マップPR #784](https://github.com/J-Connect-Global/j-connect-global/pull/784)
-- [ケルンの別PR #808](https://github.com/J-Connect-Global/j-connect-global/pull/808) は着手時にレビュー中。ギャラリーは基準の本番ページに含まれていない。
+- [ケルンの別PR #808](https://github.com/J-Connect-Global/j-connect-global/pull/808) は着手後にmainへ反映された。公開時の9会場ギャラリーとその出典を維持した。比較基準のケルンには、当時の本番ページに存在した表示を収録している。[マグ写真のPR #811](https://github.com/J-Connect-Global/j-connect-global/pull/811)も維持した。
 
 ## 表示と動作の検証
 

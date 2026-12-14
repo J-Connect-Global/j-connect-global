@@ -469,7 +469,7 @@ function normalizeLearnGermanItem(item) {
 function writeArticlePage(type, item, allItems, conversations) {
   const config = contentTypes[type];
   const publicPath = outputPathFromUrl(item.url || `/${config.publicBase}/${item.slug}/`);
-  const context = { type, item, allItems, conversations, dialogueIndex: 0 };
+  const context = { type, item, allItems, conversations, dialogueIndex: 0, venueGalleries: [] };
   const [body, sources = '', related = ''] = christmasCities.has(item.slug)
     ? item.markdown.split(/^:::market-(?:appendix|related)[ \t]*$/m)
     : [item.markdown];
@@ -480,6 +480,9 @@ function writeArticlePage(type, item, allItems, conversations) {
   };
   const html = renderArticlePage(type, item, bodyHtml, allItems, marketAppendix);
   writeText(publicPath, html);
+  if (item.slug === COLOGNE_MARKET_GUIDE) {
+    writeText('assets/data/cologne-venue-galleries-ja.json', JSON.stringify(context.venueGalleries, null, 2) + '\n');
+  }
 }
 
 function renderArticlePage(type, item, bodyHtml, allItems, marketAppendix) {
@@ -1215,6 +1218,28 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
+    if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-venue-gallery') {
+      const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
+      if (end < 0) throw new Error('Unclosed Cologne venue gallery.');
+      const photos = lines.slice(index + 1, end).filter(line => line.trim()).map(line => parseInlineArticleImage(line.trim()));
+      if (photos.length < 2 || photos.some(photo => !photo || !renderArticlePhotoCredit(photo[2]))) {
+        throw new Error('A Cologne venue gallery needs a lead and credited supporting photos.');
+      }
+      const [lead, ...supporting] = photos;
+      const previews = supporting.map((photo, position) => renderInlineArticleFigure(photo, context, 'thumbnail', {
+        more: position === 3 && supporting.length > 4 ? supporting.length - 3 : 0,
+        overflow: position >= 4
+      }));
+      const galleryIndex = context.venueGalleries.push(`<div class="cologne-gallery-previews">
+${previews.join('\n')}
+</div>`) - 1;
+      html.push(`<div data-article-gallery="${galleryIndex}">
+${renderInlineArticleFigure(lead, context)}
+</div>`);
+      index = end + 1;
+      continue;
+    }
+
     if ([':::market-video', ':::cologne-market-video'].includes(trimmed)) {
       html.push(renderMarketVideo(christmasVideos[christmasCities.get(context.item.slug)?.city]));
       index += 1;
@@ -1451,7 +1476,7 @@ function isEditorialPhotoCaption(title) {
   return Boolean(title && title.endsWith('（撮影：J-Connect編集部）'));
 }
 
-function renderInlineArticleFigure([, alt, src, title], context, gallery = false) {
+function renderInlineArticleFigure([, alt, src, title], context, gallery = false, { more = 0, overflow = false } = {}) {
   const normalizedSrc = normalizeHref(src, context);
   const photoCredit = renderArticlePhotoCredit(normalizedSrc);
   const editorial = isEditorialPhotoCaption(title) && !photoCredit;
@@ -1460,9 +1485,9 @@ function renderInlineArticleFigure([, alt, src, title], context, gallery = false
   const renderedImage = renderInlineArticleImage(normalizedSrc, stripInlineMarkdown(alt).trim(), gallery);
   const isLocalImage = normalizedSrc.startsWith('/assets/images/') || normalizedSrc.startsWith('/assets/img/');
   const zoomLink = isLocalImage && ['.svg', '.webp', '.png', '.jpg', '.jpeg'].some((ext) => normalizedSrc.toLowerCase().endsWith(ext))
-    ? `<a class="article-inline-image-zoom" href="${escapeAttribute(normalizedSrc)}" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く">${renderedImage}</a>`
+    ? `<a class="article-inline-image-zoom" href="${escapeAttribute(normalizedSrc)}" target="_blank" rel="noopener noreferrer" aria-label="画像を原寸で表示（新しいタブ）" title="画像を原寸で開く">${renderedImage}${more ? `<span class="cologne-gallery-count" data-gallery-more="${more}" aria-hidden="true">+${more}</span>` : ''}</a>`
     : renderedImage;
-  return `<figure class="article-inline-figure${editorial ? ' article-editorial-photo' : ''}">
+  return `<figure class="article-inline-figure${editorial ? ' article-editorial-photo' : ''}"${overflow ? ' data-gallery-overflow' : ''}>
   ${zoomLink}
 ${caption || photoCredit || editorialCredit ? `  <figcaption>${caption ? escapeHtml(caption) : ''}${editorialCredit}${photoCredit}</figcaption>` : ''}
 </figure>`;
@@ -1503,9 +1528,11 @@ ${variant.small ? `    <source media="(max-width: 600px)" srcset="${escapeAttrib
   const srcset = candidates
     .map((candidate) => `${escapeAttribute(candidate.src)} ${candidate.width}w`)
     .join(', ');
-  const sizes = gallery
-    ? '(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)'
-    : '(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)';
+  const sizes = gallery === 'thumbnail'
+    ? '(max-width: 880px) 25vw, 210px'
+    : gallery
+      ? '(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)'
+      : '(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)';
 
   return `<picture>
 ${!gallery && small ? `    <source media="(max-width: 600px)" srcset="${escapeAttribute(small.src)}">\n` : ''}${!gallery && medium ? `    <source media="(max-width: 960px)" srcset="${escapeAttribute(medium.src)}">\n` : ''}    <img src="${safeSrc}" alt="${safeAlt}" width="${localVariant.width}" height="${localVariant.height}" srcset="${srcset}" sizes="${escapeAttribute(sizes)}" loading="lazy" decoding="async">
@@ -4084,6 +4111,9 @@ function renderArticleHeroMedia(type, item) {
 function renderArticlePhotoCredit(src, { compact = false } = {}) {
   const credit = articlePhotoCredits.get(src);
   if (!credit) return '';
+  if (credit.credit_format === 'author-license-source') {
+    return `<span class="article-photo-credit">${escapeHtml(credit.author)} / <a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a> (via <a href="${escapeAttribute(credit.source_url)}">${escapeHtml(credit.source_name)}</a>) ／ 加工：${escapeHtml(credit.modifications)}</span>`;
+  }
   if (compact) {
     const { sourceLabel, edits } = compactPhotoCredit(credit);
     const source = `<a href="${escapeAttribute(credit.source_url)}">${escapeHtml(sourceLabel)}</a>`;

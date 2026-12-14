@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parse, serialize } from 'parse5';
+import { parse, parseFragment, serialize } from 'parse5';
 import { christmasAtlasTranslations } from './christmas-atlases.mjs';
 import { headerEnglishLabels } from './header-navigation.mjs';
 import { directoryTemplate } from './english-directory-templates.mjs';
@@ -161,11 +161,11 @@ function registerPublicRecordRoutes(site = root) {
   }
 }
 
-function render(source, catalog, missing, home, publicRecord = false) {
+function render(source, catalog, missing, home, publicRecord = false, fragment = false) {
   const listingLabels = {};
   let communityLinks = false;
   let communityListing = false;
-  const tree = parse(localizePublicListingSummaries(source));
+  const tree = fragment ? parseFragment(source) : parse(localizePublicListingSummaries(source));
   const readerHeadings = new Map();
   const readerLinks = [];
   function readerCardCatalog(href) {
@@ -416,6 +416,7 @@ function render(source, catalog, missing, home, publicRecord = false) {
     const heading = readerHeadings.get(id);
     label.value = heading ? readerHeadingText(heading).trim() : translate(label.value);
   }
+  if (fragment) return serialize(tree);
   let html = originalPublicSnapshots(source, serialize(tree), englishUrl);
   if (communityLinks) {
     const data = JSON.stringify(communityEditionLinks(communityListing)).replaceAll('<', '\\u003c');
@@ -518,7 +519,12 @@ function main() {
     const missing = new Set();
     const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
     const publicRecord = isGeneratedPublicRecord(source);
-    const result = render(source, publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {}, missing, key === 'index', publicRecord);
+    const catalog = publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {};
+    const result = render(source, catalog, missing, key === 'index', publicRecord);
+    const galleryAsset = path.join(sourceRoot, 'assets/data/cologne-venue-galleries');
+    const galleries = key === 'events/cologne-christmas-markets-2026-guide'
+      ? JSON.parse(fs.readFileSync(galleryAsset + '-ja.json', 'utf8')).map(gallery => render(gallery, catalog, missing, false, false, true))
+      : null;
     if (inventory) {
       console.log(JSON.stringify({key, missing: [...missing]}));
       continue;
@@ -533,6 +539,7 @@ function main() {
     if (!process.argv.includes('--missing') && !fullCoverage) {
       fs.mkdirSync(path.dirname(dest), {recursive: true});
       fs.writeFileSync(dest, result);
+      if (galleries) fs.writeFileSync(galleryAsset + '-en.json', JSON.stringify(galleries, null, 2) + '\n');
     }
   }
   if (!inventory && !fullCoverage && !process.argv.includes('--missing')) buildEnglishSearchIndex(sourceRoot, englishUrl);

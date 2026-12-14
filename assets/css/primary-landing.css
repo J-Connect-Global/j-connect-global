@@ -25,3 +25,14 @@ html:root[data-theme="dark"] body.jc-primary-landing {
   .learn-feature-grid { grid-template-columns:1fr; gap:6px; }
   .learn-feature-grid a { grid-template-columns:96px minmax(0,1fr); align-items:center; align-content:normal; }
 }
+
+/* The existing fragment links open focused German catalogue views. */
+.learn-tab-anchor { position:absolute; inset-block-start:0; scroll-margin-block-start:100vh; }
+.learn-tab-title,
+.learn-german-hub:has(.learn-tab-anchor:target) :is(.learn-overview-title,.learn-features,.learn-panel-heading),
+.learn-german-hub:has(#phrase-library:target) > :not(.learn-articles-panel),
+.learn-german-hub:has(#learning-routes:target) > :not(.learn-articles-panel,.learn-roadmap-panel),
+.learn-german-hub:has(#learning-routes:target) .article-catalogue { display:none; }
+.learn-german-hub:has(#phrase-library:target) .learn-articles-title,
+.learn-german-hub:has(#learning-routes:target) .learn-roadmap-title { display:inline; }
+.learn-german-hub:has(.learn-tab-anchor:target) { row-gap:0; }

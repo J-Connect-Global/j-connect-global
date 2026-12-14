@@ -12,9 +12,6 @@
 .listing-region .area-filter-row { display:block; flex:1 1 7rem; min-width:0; }
 .listing-region .filter-control-hint { margin:2px 0 0; }
 .listing-toolbar .search-control { margin:0; }
-.community-hero .hero-grid:has([data-category-heading]) { background:transparent; box-shadow:none; border:0; padding:0; }
-.community-hero .hero-grid:has([data-category-heading]) { display:block; }
-.community-hero .hero-copy:has([data-category-heading]) { border:0; box-shadow:none; padding:0; background:none; }
 .community-shell > :is(.hero-safety, .community-cta-helper) { margin-block:16px; }
 .jobs-anchor .jobs-card-body { align-items:start; }
 .jobs-anchor .jobs-card-company, .community-shell .card-price { font-weight:750; }
@@ -22,14 +19,12 @@
 
 .life-list-links { display:flex; flex-wrap:wrap; gap:6px 16px; }
 .life-list-links a { color:var(--color-primary,#074fc2); text-decoration:underline; text-underline-offset:3px; }
-.life-list-links[hidden], .life-guide [data-category-selected] .life-sidebar { display:none; }
+.life-list-links[hidden] { display:none; }
 .life-guide [data-category-selected][data-view="list"] .life-layout { display:block; }
-.life-guide [data-category-selected][data-view="list"] .life-card-link { grid-template-columns:minmax(0,1fr) clamp(84px, 17vw, 156px); }
 .news-events-hub .news-events-layout,
 .destination-hub #news .news-events-section-layout { display:block; }
 .news-events-hub .news-events-toc { display:none; }
 .news-events-hub #news { margin-top:0; }
-.news-events-hub #news .edition-intro { margin-block:4px 12px; }
 .news-events-hub #newsGrid { --list-thumb:clamp(84px, 17vw, 156px); }
 .news-events-hub #newsGrid.is-list-view:not(.is-compact-view) > .card--has-media {
   grid-template-columns:var(--list-thumb) minmax(0,1fr);
@@ -111,28 +106,10 @@ html:has([data-category-navigation]) { overflow-anchor:none; }
 .news-events-hub #newsGrid.is-compact-view h3 { font-size:1.04rem; }
 
 /* Community and Jobs share the layout and controls above their results. */
-.directory-list-heading .directory-list-title {
-  display:grid; grid-template-columns:minmax(0,1fr) max-content; align-items:center;
-  gap:8px 16px; width:100%;
-}
-.directory-list-title .jc-directory-breadcrumb { grid-column:1 / -1; margin:0; }
 .directory-list-heading .directory-list-action {
   min-height:44px; display:inline-flex; align-items:center; justify-content:center;
   padding:0 14px; font-size:.875rem; white-space:nowrap;
 }
-.jc-directory-page.community-shell,
-#job-listings.jobs-listings-shell,
-.directory-list-heading.hero { width:min(calc(100% - 64px),1280px); }
-.directory-list-heading.hero { padding:14px 0 16px; }
-.jc-directory-page.community-shell { padding-top:14px; }
-.directory-list-heading.community-hero { margin:0 0 16px; padding:0; border:0; background:none; box-shadow:none; }
-:root body .directory-list-heading.hero,
-:root body .directory-list-heading .jobs-hero-box {
-  background:none; border:0; border-radius:0; box-shadow:none;
-}
-.directory-list-heading .jobs-hero-box { grid-template-columns:1fr; padding:0; }
-.directory-list-heading .directory-list-title { gap:8px 16px; }
-.directory-list-heading .directory-list-title .jc-directory-breadcrumb { min-height:17px; }
 .listing-toolbar.directory-search-toolbar { display:block; margin:0 0 16px; }
 .directory-search-control { position:relative; }
 .directory-search-toolbar .directory-search-control input {
@@ -222,11 +199,6 @@ html:has([data-category-navigation]) { overflow-anchor:none; }
   #job-listings .layout.directory-listing-layout:not(.jobs-empty-mode) { grid-template-columns:252px minmax(0,1fr); }
 }
 @media (max-width:860px) {
-  .jc-directory-page.community-shell,
-  .directory-list-heading.hero,
-  #job-listings.jobs-listings-shell { width:calc(100% - 28px); }
-  .directory-list-heading.hero { padding:12px 0 16px; }
-  .jc-directory-page.community-shell { padding-top:12px; }
   #job-listings .layout.directory-listing-layout { display:block; padding-inline:0; }
   .directory-listing-layout .jc-directory-sidebar {
     position:static; margin:0 0 14px; max-height:none; overflow:visible; scrollbar-gutter:auto;
@@ -240,7 +212,6 @@ html:has([data-category-navigation]) { overflow-anchor:none; }
   #job-listings .layout:not(.is-compact-view) .jobs-card .save-button { width:40px; height:40px; }
 }
 @media (max-width:759px) {
-  .directory-list-heading .directory-list-title { gap:8px 10px; }
   .directory-list-heading .directory-list-action { padding-inline:9px; font-size:.8rem; }
   .news-events-hub #newsGrid.is-grid-view { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .news-events-hub #newsGrid.is-compact-view h3 { font-size:1rem; }

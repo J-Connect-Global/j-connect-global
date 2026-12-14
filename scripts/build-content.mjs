@@ -650,11 +650,12 @@ function renderReaderRelatedCard(entry, variant = 'sidebar') {
   const footer = variant !== 'sidebar';
   const inline = variant === 'inline';
   const titleTag = inline ? 'strong' : 'h3';
+  const title = inline ? entry.title.split('｜')[0] : entry.title;
   const src = getArticleImageSrc(entry, entry.type);
   const label = footer ? `<span data-reader-card-label>${escapeHtml(entry.category)}</span>` : '';
   return `<a class="${footer ? 'reader-footer-card' : 'reader-related-card'}" href="${escapeAttribute(entry.url)}" data-reader-card>
     ${renderCardMedia(entry, entry.type, { decorative: true, src: inline ? getArticleThumbnailSrc(src) : src })}
-    <div><${titleTag} data-reader-card-title>${escapeHtml(entry.title)}</${titleTag}><div class="reader-related-meta">${label}<time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div></div>
+    <div><${titleTag} data-reader-card-title>${escapeHtml(title)}</${titleTag}><div class="reader-related-meta">${label}<time datetime="${escapeAttribute(entry.published_at)}">${escapeHtml(entry.published_at)}</time></div></div>
   </a>`;
 }
 
@@ -1070,7 +1071,7 @@ function markdownToHtml(markdown, context) {
         throw new Error(`Invalid related article card in ${context.item.slug}: ${articleCard[1]}`);
       }
       const credit = renderArticlePhotoCredit(getArticleImageSrc(entry, entry.type));
-      html.push(`<figure class="reader-inline-card">${renderReaderRelatedCard(entry, 'inline')}${credit ? `<figcaption>${credit}</figcaption>` : ''}</figure>`);
+      html.push(`<figure class="reader-inline-card">${renderReaderRelatedCard(entry, 'inline')}${credit ? `<figcaption class="article-image-caption">${credit}</figcaption>` : ''}</figure>`);
       index += 1;
       continue;
     }

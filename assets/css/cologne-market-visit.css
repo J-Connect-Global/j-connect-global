@@ -208,8 +208,6 @@
   line-height: 1.35;
 }
 
-:root[data-theme="dark"] .cologne-schedule { --timeline-closed: #593541; }
-
 .cologne-timeline :is(th, td) {
   padding: 0;
   border-block-end: 1px solid var(--jc-line);
@@ -325,6 +323,7 @@
 }
 
 :root[data-theme="dark"] .cologne-schedule {
+  --timeline-closed: #593541;
   --cologne-closed-ink: #ff9db7;
   --cologne-opening-ink: #ffd08c;
   --cologne-opening-bg: #6a451f;
@@ -489,8 +488,9 @@
   font-size: .82rem;
 }
 
-.article-body .reader-inline-card { max-width: 32rem; }
+.reader-inline-card { max-width: 32rem; }
 .reader-inline-card strong { display: block; font-size: .875rem; }
+.reader-inline-card .article-photo-credit { font-size: .72rem; }
 
 .cologne-faq > :is(h3, p) {
   position: relative;

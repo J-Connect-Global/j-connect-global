@@ -329,10 +329,35 @@
     }
   }
 
-  // The audio catalogue is published separately from the article build.
-  for (const audio of document.querySelectorAll('audio[data-cologne-audio]')) {
-    audio.src = `/assets/audio/de/${audio.dataset.cologneAudio}.mp3`;
-    audio.hidden = false;
+  const pronunciation = document.querySelector('.cologne-phrases');
+  const germanAudio = window.JCGermanAudio;
+  if (pronunciation && germanAudio) {
+    let activeButton;
+    function resetPronunciation() {
+      activeButton?.setAttribute('aria-pressed', 'false');
+      activeButton = null;
+    }
+    for (const button of pronunciation.querySelectorAll('button[data-cologne-audio]')) {
+      const phrase = document.getElementById(button.getAttribute('aria-describedby'));
+      button.title = button.getAttribute('aria-label');
+      button.addEventListener('click', () => {
+        if (activeButton === button) {
+          germanAudio.stop();
+          resetPronunciation();
+          return;
+        }
+        resetPronunciation();
+        activeButton = button;
+        button.setAttribute('aria-pressed', 'true');
+        germanAudio.play(phrase.textContent, {
+          remote: () => `/assets/audio/de/${button.dataset.cologneAudio}.mp3`,
+          ended: resetPronunciation,
+          failed: resetPronunciation
+        });
+      });
+      button.hidden = false;
+    }
+    window.addEventListener('pagehide', resetPronunciation);
   }
 
   const schedule = document.querySelector('[data-cologne-schedule]');

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadArticlePhotoCredits } from './article-photo-credits.mjs';
+import { compactPhotoCredit, loadArticlePhotoCredits } from './article-photo-credits.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const credits = loadArticlePhotoCredits(root);
@@ -26,7 +26,7 @@ for (const file of walk(path.join(root, 'germany', 'ja'))) {
   const hero = article.match(/<figure\b[^>]*class="[^"]*\barticle-hero-(?:media|figure)\b[^"]*"[^>]*>([\s\S]*?)<\/figure>/)?.[1];
   assert.ok(hero, `${label}: missing article cover figure.`);
   const heroCaption = hero.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/)?.[1];
-  assert.ok(heroCaption && /AI生成|生成AI|AI-generated|J-Connect|出典|Credit:|撮影[:：]|作者|Wikimedia|図解|イラスト/.test(heroCaption),
+  assert.ok(heroCaption && /AI生成|生成AI|AI-generated|J-Connect|出典|Credit:|撮影[:：]|作者|Wikimedia|図解|イラスト|article-photo-credit--compact/.test(heroCaption),
     `${label}: cover image needs a visible source or creation credit.`);
   const images = [...article.matchAll(/<img\b[^>]*?\ssrc="([^"]+)"[^>]*>/g)]
     .filter(([, src]) => credits.has(src));
@@ -45,9 +45,9 @@ for (const file of walk(path.join(root, 'germany', 'ja'))) {
     if (!credit) continue;
     const caption = figure.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/)?.[1];
     assert.ok(caption, `${label}: ${src} needs a caption immediately below the photo.`);
-    const attribution = caption.match(/<span class="article-photo-credit">([\s\S]*?)<\/span>/)?.[1];
+    const attribution = caption.match(/<span class="article-photo-credit( article-photo-credit--compact)?">([\s\S]*?)<\/span>/);
     assert.ok(attribution, `${label}: ${src} has no visible photo credit in its caption.`);
-    verifyAttribution(attribution, credit, label);
+    verifyAttribution(attribution[2], credit, label, Boolean(attribution[1]));
     seen.add(credit);
     creditedFigures += 1;
     photoCount += 1;
@@ -69,11 +69,20 @@ for (const relative of ['index.html', 'living/index.html', 'events/index.html', 
   }
 }
 
-function verifyAttribution(attribution, credit, label) {
+function verifyAttribution(attribution, credit, label, compact = false) {
   // Official press pages can provide both the photograph and its permission terms.
   const links = [...attribution.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)]
     .map(([, href, text]) => [href, text]);
   const hasLink = (url, text) => links.some(([href, label]) => href === escapeHtml(url) && label === escapeHtml(text));
+  if (compact) {
+    const { sourceLabel, edits } = compactPhotoCredit(credit);
+    assert.ok(hasLink(credit.source_url, sourceLabel), `${label}: incorrect compact photo source credit.`);
+    if (edits) {
+      assert.ok(hasLink(credit.license_url, credit.license), `${label}: incorrect compact photo license link.`);
+      assert.ok(attribution.endsWith(` · ${escapeHtml(edits)}`), `${label}: missing compact photo modification disclosure.`);
+    }
+    return;
+  }
   assert.ok(hasLink(credit.source_url, credit.source_name), `${label}: incorrect photo source link.`);
   assert.ok(hasLink(credit.license_url, credit.license), `${label}: incorrect photo license link.`);
   assert.ok(attribution.includes(`作者：${escapeHtml(credit.author)}`), `${label}: missing photo author.`);

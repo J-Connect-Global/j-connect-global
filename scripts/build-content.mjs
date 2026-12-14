@@ -15,7 +15,7 @@ import {
   PRIMARY_JA_PATH
 } from './site-identity.mjs';
 import { renderPublicListSnapshots } from './render-public-list-snapshots.mjs';
-import { loadArticlePhotoCredits } from './article-photo-credits.mjs';
+import { compactPhotoCredit, loadArticlePhotoCredits } from './article-photo-credits.mjs';
 import { getChristmasAtlas, renderChristmasAtlasMap, renderChristmasAtlasCards, renderChristmasAtlasDates } from './christmas-atlases.mjs';
 import { getHomeEventBadge, getHomeEventDateInfo, readEventSchedule } from './home-event-dates.mjs';
 import { dialogueJapaneseExample, spokenGermanExample } from './german-spoken-examples.mjs';
@@ -519,7 +519,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-food-cards">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
+  ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-photo-credits">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${item.slug === COLOGNE_MARKET_GUIDE || nationalChristmasAtlas || item.slug === CHRISTMAS_FOOD_GUIDE ? '20261214-atlas-sources' : '20261214-market-guides'}">` : ''}${christmasCities.has(item.slug) || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE || item.slug === CHRISTMAS_FOOD_GUIDE ? 'cologne-market-details.css?v=20261214-inline-audio' : 'market-city-guide.css?v=20261214-market-guides'}">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
@@ -1759,14 +1759,17 @@ function collectTable(lines, start, context) {
 
 function renderFoodPhotoGrid(rows, context) {
   const cards = rows.map(([photo, name, localName, availability, description]) => {
-    const [, alt, rawSrc, caption = ''] = parseInlineArticleImage(photo);
+    const [, alt, rawSrc, title = ''] = parseInlineArticleImage(photo);
     const src = normalizeHref(rawSrc, context);
-    const credit = renderArticlePhotoCredit(src);
+    const credit = renderArticlePhotoCredit(src, { compact: true });
+    const editorial = isEditorialPhotoCaption(title) && !credit;
+    const caption = editorial ? title.replace(/（撮影：J-Connect編集部）$/, '').trim() : title;
+    const attribution = editorial ? '<strong class="article-editorial-photo-credit">J-Connect編集部撮影</strong>' : credit;
     const dimensions = resolveLocalInlineWebpVariant(src);
     if (!dimensions) throw new Error(`Missing food guide WebP or dimensions: ${src}`);
     const { width, height } = dimensions;
     const image = `<img src="${escapeAttribute(src)}" alt="${escapeAttribute(stripInlineMarkdown(alt))}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
-    const figcaption = caption || credit ? `<figcaption>${escapeHtml(caption)}${credit}</figcaption>` : '';
+    const figcaption = caption || attribution ? `<figcaption>${escapeHtml(caption)}${attribution}</figcaption>` : '';
     return [
       '<article class="article-food-card">',
       `<h3 lang="de">${renderInline(name, context)}</h3>`,
@@ -4076,7 +4079,7 @@ function renderCardMedia(item, section, { decorative = false, src = getArticleIm
 function renderArticleHeroMedia(type, item) {
   const src = getArticleImageSrc(item, type);
   const alt = getArticleImageAlt(item);
-  const photoCredit = renderArticlePhotoCredit(src);
+  const photoCredit = renderArticlePhotoCredit(src, { compact: item.slug === CHRISTMAS_FOOD_GUIDE });
   const captionParts = [
     item.image_caption,
     !photoCredit && item.image_credit ? `Credit: ${item.image_credit}` : ''
@@ -4092,9 +4095,15 @@ function renderArticleHeroMedia(type, item) {
 </figure>`;
 }
 
-function renderArticlePhotoCredit(src) {
+function renderArticlePhotoCredit(src, { compact = false } = {}) {
   const credit = articlePhotoCredits.get(src);
   if (!credit) return '';
+  if (compact) {
+    const { sourceLabel, edits } = compactPhotoCredit(credit);
+    const source = `<a href="${escapeAttribute(credit.source_url)}">${escapeHtml(sourceLabel)}</a>`;
+    const license = `<a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a>`;
+    return `<span class="article-photo-credit article-photo-credit--compact">${source}${edits ? ` · ${license} · ${escapeHtml(edits)}` : ''}</span>`;
+  }
   return `<span class="article-photo-credit">出典：<a href="${escapeAttribute(credit.source_url)}">${escapeHtml(credit.source_name)}</a> ／ 作者：${escapeHtml(credit.author)} ／ 利用条件：<a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a> ／ 加工：${escapeHtml(credit.modifications)}</span>`;
 }
 

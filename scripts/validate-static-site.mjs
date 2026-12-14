@@ -613,7 +613,7 @@ function validateStaticContentQuality(rel, url, html) {
 
 function validateSharedArticleLayout(rel, html) {
   const header = html.search(/<header\b[^>]*class="[^"]*\barticle-header--standard\b/);
-  const hero = html.search(/<(?:div|figure)\b[^>]*class="[^"]*\barticle-hero-media\b/);
+  const hero = html.search(/<(?:div|figure)\b[^>]*class="[^"]*\barticle-hero-(?:media|figure)\b/);
   const toc = html.indexOf('<details class="article-mobile-toc">');
   const body = html.indexOf('<div class="article-body">');
   const related = html.indexOf('<section class="reader-related-footer"');

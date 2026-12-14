@@ -314,7 +314,7 @@ function communityListCards(posts) {
     const imageCount = Array.isArray(post.image_urls) ? post.image_urls.filter(text).length : Number(Boolean(text(post.image_url)));
     const replyCount = Array.isArray(post.public_replies) ? post.public_replies.filter(reply => reply && !reply.deleted).length : null;
     return `          <article class="card jc-result-card" data-post-id="${escapeHtml(post.id)}" data-status="active" data-photo-count="${imageCount}" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="${escapeHtml(post.id)}" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(post.detail_url)}" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="${escapeHtml(publicDetail("community", post))}" aria-label="${escapeHtml(post.title)}の詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -353,7 +353,7 @@ function jobsListCards(jobs) {
     const datePrefix = text(job.last_modified_at || job.updated_at) ? "更新" : text(job.published_at) ? "掲載" : text(job.created_at) ? "作成" : "";
     const date = displayDay(dateValue);
     return `        <article class="card job-card jobs-card jc-result-card" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="保存する">☆</button>
+          <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(job.detail_url)}" aria-pressed="false" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(job.position_title || "求人タイトル未設定")}</h3>

@@ -601,6 +601,7 @@
       ${tags.length ? `<div class="jc-chip-row">${tags.map(tag => `<span class="jc-chip">${escapeHtml(tag)}</span>`).join("")}</div>` : ""}
 
       <div class="jobs-detail-actions">
+        <button class="jcr-bookmark" type="button" data-jcr-bookmark="/germany/ja/jobs/detail/?id=${escapeHtml(encodeURIComponent(job.id))}" aria-pressed="false" aria-label="保存する">☆ 保存</button>
         <a class="jc-button is-primary" href="/germany/ja/jobs/">求人一覧へ戻る</a>
         ${applyUrl ? `<a class="jc-button" href="${escapeHtml(applyUrl)}" target="_blank" rel="noopener noreferrer">応募先を開く</a>` : ""}
         ${companyUrl ? `<a class="jc-button" href="${escapeHtml(companyUrl)}" target="_blank" rel="noopener noreferrer">会社サイトを見る</a>` : ""}

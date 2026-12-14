@@ -304,6 +304,9 @@
     .card.is-closed .card-title,
     .card.is-closed .card-excerpt{color:#5f6772}
     .card-link{color:inherit;display:flex;min-height:146px;overflow:hidden;padding:0 104px 0 0}
+    .card-link::after{content:'';position:absolute;inset:0;z-index:3}
+    .card-link:focus-visible::after{outline:2px solid currentColor;outline-offset:-2px}
+    .card-actions a{position:relative;z-index:4}
     .card-media{position:relative;flex:0 0 176px;min-height:156px;background:#eef3f6;overflow:hidden}
     .card.no-image .card-media{flex-basis:108px}
     .card.no-image .placeholder-art::before{width:48px;height:48px;border-radius:8px;font-size:22px}

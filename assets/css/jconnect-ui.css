@@ -1720,7 +1720,6 @@
     min-width:0;
   }
 
-  #articleFilterStatus,
   #resourceFilterStatus{
     padding:6px 9px;
     border:1px solid var(--jc-line);
@@ -2856,9 +2855,7 @@ body.portal3-home .page-footer .footer-links a:hover{color:#fff;
 :root[data-theme="dark"] body .living-page-guide a,
 :root[data-theme="dark"] body .learn-page-guide a,
 :root[data-theme="dark"] body .news-events-toc a,
-:root[data-theme="dark"] body #articleFilterStatus,
 :root[data-theme="dark"] body #resourceFilterStatus,
-:root[data-theme="dark"] body [data-news-count],
 :root[data-theme="dark"] body [data-event-count]{border-color:var(--color-border, #263a52);background:var(--color-chip-bg, #0f1d30);color:var(--color-text-muted, #a8bad0);
 }
 :root[data-theme="dark"] body .news-events-view-button:hover,

@@ -1554,7 +1554,6 @@ const STATIC_DATA_TIMEOUT_MS = 5000;
 const DEFAULT_IMAGE = window.JCONNECT_IMAGE_FALLBACK?.DEFAULT_IMAGE || "/assets/img/placeholders/jconnect-default-card.webp";
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 const detailPostId = new URLSearchParams(location.search).get('id');
-const DETAIL_STORAGE_KEY = 'ngg-community-saved-posts';
 const LAST_SUBMISSION_KEY = 'jconnectCommunityLastSubmission';
 const COMPLETE_URL = "/germany/en/community/complete/";
 const COMMUNITY_LOCATION_CONFIG = window.JCONNECT_COMMUNITY_SHARED?.communityLocationConfig || { countries: ['ドイツ'], regionsByCountry: {} };
@@ -2892,20 +2891,6 @@ function detailUrl(post) {
   return url.href;
 }
 
-function isSaved(postId) {
-  const saved = new Set(JSON.parse(localStorage.getItem(DETAIL_STORAGE_KEY) || '[]'));
-  return saved.has(String(postId));
-}
-
-function toggleDetailSaved(postId) {
-  const saved = new Set(JSON.parse(localStorage.getItem(DETAIL_STORAGE_KEY) || '[]'));
-  const id = String(postId);
-  if (saved.has(id)) saved.delete(id);
-  else saved.add(id);
-  localStorage.setItem(DETAIL_STORAGE_KEY, JSON.stringify(Array.from(saved)));
-  return saved.has(id);
-}
-
 function relationBucket(post, current) {
   const sameType = post._postType === current._postType;
   const sameSubcategory = post._subcategory === current._subcategory;
@@ -3001,7 +2986,6 @@ function renderStandaloneDetail(post, posts) {
   const mainImage = images[0] || getCommunityThumbnail(post);
   const hasImages = images.length > 0;
   const priceText = post._price;
-  const saved = isSaved(post._id);
   const contactHref = '../contact/?post_id=' + encodeURIComponent(post._id);
   const reportHref = '../report/?post_id=' + encodeURIComponent(post._id);
   const shareHref = detailUrl(post);
@@ -3069,7 +3053,7 @@ function renderStandaloneDetail(post, posts) {
         <div data-cm-dynamic></div>
         <div class="detail-actions community-detail-actions">
           <a class="btn btn-secondary" href="${escapeHtml(manageHref)}">Manage your post</a>
-          <button class="save-button inline ${saved ? 'saved' : ''}" type="button" id="saveDetailPost" aria-pressed="${saved ? 'true' : 'false'}" aria-label="${saved ? "Remove from saved posts" : "Save"}">${saved ? "★ Saved" : "☆ Save"}</button>
+          <button class="save-button inline" type="button" id="saveDetailPost" data-jcr-bookmark="${escapeHtml(detailUrl(post))}" aria-pressed="false" aria-label="Save to My J-Connect">☆ Save</button>
           <a class="btn btn-soft" href="${escapeHtml(reportHref)}">Report</a>
         </div>
       </article>
@@ -3102,13 +3086,6 @@ function renderStandaloneDetail(post, posts) {
     });
   });
 
-  document.getElementById('saveDetailPost').addEventListener('click', function() {
-    const nowSaved = toggleDetailSaved(post._id);
-    this.textContent = nowSaved ? "★ Saved" : "☆ Save";
-    this.classList.toggle('saved', nowSaved);
-    this.setAttribute('aria-pressed', String(nowSaved));
-    this.setAttribute('aria-label', nowSaved ? "Remove from saved posts" : "Save");
-  });
 }
 
 async function loadStandaloneDetail(id) {

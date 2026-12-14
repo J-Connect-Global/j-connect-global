@@ -3117,7 +3117,7 @@ function renderLifeArticleCard(item, { attributes, media, title, summary, save, 
     <div class="life-media">${media}</div>
     <div class="life-card-copy">${metadata}<h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
   </a>
-  <button class="life-save" type="button" ${save} aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>
+  <button class="life-save" type="button" ${save} data-jcr-bookmark="${escapeAttribute(item.url)}" aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>
 </article>`;
 }
 
@@ -3167,10 +3167,10 @@ function renderManualNewsHubCard(item) {
   const label = headerNewsLabels[topic] || 'その他';
   const date = getPreferredHomeDateValue(item).slice(0, 10);
 
-  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-area="${escapeAttribute(newsFilters.area.join(' '))}" data-news-type="${escapeAttribute(newsFilters.type.join(' '))}" data-news-date="${escapeAttribute(date)}">
+  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-date="${escapeAttribute(date)}">
 ${media ? indent(media, 2) : ''}
   <div class="news-card__badges"><span>${escapeHtml(label)}</span></div>
-  <h3><a href="${escapeAttribute(item.url)}">${escapeHtml(item.title)}</a></h3>
+  <h3><a class="news-card-link" href="${escapeAttribute(item.url)}">${escapeHtml(item.title)}</a></h3>
   <p>${escapeHtml(item.summary)}</p>
   <div class="news-card__meta"><time datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time></div>
 </article>`;
@@ -3187,7 +3187,7 @@ ${media ? indent(media, 2) : ''}
   <h3>${escapeHtml(item.title)}</h3>
   <p>${escapeHtml(item.summary)}</p>
   <div class="news-card__meta"><span>公開: ${escapeHtml(item.published_at || '')}</span></div>
-  <a href="${escapeAttribute(item.url)}">コラムを読む</a>
+  <a class="news-card-link" href="${escapeAttribute(item.url)}">コラムを読む</a>
 </article>`;
 }
 

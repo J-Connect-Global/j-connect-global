@@ -125,9 +125,31 @@ export function writeItems(key, values) {
   const items = current(uid), version = stamp(items);
   enqueue(uid, version, changes(items, key, values, version, false));
 }
+const DIRECTORY_IMPORT = 'jcr:directory-import';
+
 export function migrate(uid, saved, tasks) {
-  if (localStorage.getItem(IMPORTED)) return;
+  const imported = localStorage.getItem(IMPORTED);
+  // Directory bookmarks introduced after the first guest import are still
+  // eligible for migration. Only import those the guest has kept.
+  const staged = JSON.parse(localStorage.getItem(DIRECTORY_IMPORT)) || [];
+  const paths = imported ? staged.filter(path => saved.includes(path)) : saved;
   const items = current(uid), version = stamp(items);
-  enqueue(uid, version, [...changes(items, SAVED, saved, version, true), ...changes(items, TASKS, tasks, version, true)]);
-  localStorage.setItem(IMPORTED, '1');
+  enqueue(uid, version, [
+    ...changes(items, SAVED, paths, version, true),
+    ...(imported ? [] : changes(items, TASKS, tasks, version, true))
+  ]);
+  if (!imported) localStorage.setItem(IMPORTED, '1');
+  localStorage.removeItem(DIRECTORY_IMPORT);
+}
+
+export function seedBookmarks(paths) {
+  const uid = owner();
+  if (!uid) {
+    const staged = JSON.parse(localStorage.getItem(DIRECTORY_IMPORT)) || [];
+    localStorage.setItem(DIRECTORY_IMPORT, JSON.stringify([...new Set([...staged, ...paths])]));
+    writeItems(SAVED, [...new Set([...readItems(SAVED), ...paths])]);
+    return;
+  }
+  const items = current(uid), version = stamp(items);
+  enqueue(uid, version, changes(items, SAVED, paths, version, true));
 }

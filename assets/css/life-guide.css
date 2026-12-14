@@ -44,7 +44,7 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 .life-card-copy h3, .life-card-copy p { margin:0; overflow-wrap:anywhere; }
 .life-card-copy h3 { font-weight:800; font-size:clamp(1rem,1.35vw,1.2rem); line-height:1.45; color:var(--life-ink); }
 .life-card-copy p { color:var(--life-muted); font-size:.89rem; margin-top:2px; line-height:1.5; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
-.life-save { position:absolute; right:6px; top:6px; display:grid; place-items:center; width:30px; height:30px; background:#fffeeded; color:#152335; border:1px solid #ffffffac; border-radius:50%; font:1.2rem/1 sans-serif; cursor:pointer; }
+.life-save { position:absolute; z-index:2; right:6px; top:6px; display:grid; place-items:center; width:30px; height:30px; background:#fffeeded; color:#152335; border:1px solid #ffffffac; border-radius:50%; font:1.2rem/1 sans-serif; cursor:pointer; }
 .life-guide [data-life-more] { display:flex; margin:15px auto 0; width:auto; min-width:180px; }
 .life-destinations { display:flex; gap:25px; flex-wrap:wrap; justify-content:center; margin:20px auto 29px; font-weight:700; }
 .life-guide .life-inline { color:var(--life-blue); }
@@ -80,8 +80,6 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
   .life-card-copy::after { font-size:1.04rem; right:4px; }
   .life-card-copy h3 { font-size:.94rem; line-height:1.4; }
   .life-card-copy p { font-size:.78rem; line-height:1.4; }
-  .life-guide [data-view="grid"] article:has(a[href$="/germany-bread-guide/"]) { grid-column:1 / -1; }
-  .life-guide [data-view="grid"] article:has(a[href$="/germany-bread-guide/"]) .life-media { aspect-ratio:3.4; }
   .life-guide [data-view="list"] :is([data-living-results],#learningArticleGrid,#learningRouteGrid) { border:none; padding:0; }
   .life-guide [data-view="list"] .life-card-copy { padding:0; }
   .life-guide [data-view="list"] .life-save { width:23px; }
@@ -220,7 +218,7 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 }
 
 /* Living and German articles share the news catalogue layouts and retain bookmarks. */
-.life-guide .article-catalogue .life-layout { display:block; margin-top:17px; }
+.life-guide .article-catalogue .life-layout { display:block; margin-top:0; }
 .life-guide .article-catalogue .life-card-copy::after { display:none; }
 .life-guide .article-catalogue :is(.life-list-date,.life-list-category) { display:none; }
 .life-guide .article-catalogue[data-view="grid"] .life-media { aspect-ratio:16/9; }
@@ -231,7 +229,7 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
   display:block; order:3; color:var(--life-muted); font-size:.75rem; font-weight:700;
 }
 .life-guide .article-catalogue[data-view="compact"] .life-card-link {
-  display:grid; grid-template:"date category title" auto / 6.1rem minmax(4.9rem,8rem) minmax(0,1fr);
+  display:grid; grid-template:"date category title" auto / 6.1rem var(--jc-compact-category,8rem) minmax(0,1fr);
   align-items:baseline; gap:2px 10px; padding:8px 34px 8px 4px;
 }
 .life-guide .article-catalogue[data-view="compact"] .life-card-copy { display:contents; }
@@ -251,7 +249,6 @@ body:has(.life-guide) { background:var(--life-paper, #fff); }
 /* Keep the German learning filters below the shared catalogue toolbar. */
 .learn-article-list.life-guide { width:100%; margin:0; padding:0; }
 .learn-panel-heading { margin-block:24px 16px; }
-.learn-catalogue-status { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:0 12px; }
 .learn-catalogue-filters { margin-inline-start:auto; }
 .learn-catalogue-filters[open] { width:100%; }
 .learn-catalogue-filters summary { width:max-content; margin-inline-start:auto; color:var(--life-muted); cursor:pointer; font-size:.875rem; }

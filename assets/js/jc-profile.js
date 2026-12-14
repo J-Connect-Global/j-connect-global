@@ -85,7 +85,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
 
   const box = make('div', {class:'jcr-account jcr-profile-account', 'data-jcr-account':'', 'aria-label':t('保存と同期','Storage and sync')});
   const heading = make('strong', {}, t('このブラウザに保存','Saved in this browser'));
-  const info = make('p', {'data-account-info':''}, t('登録不要で保存記事とチェックリストを管理できます。','Save articles and manage checklists without registering.'));
+  const info = make('p', {'data-account-info':''}, t('登録せずにブックマークを使えます。','Use bookmarks without creating an account.'));
   const privacy = make('a', {href:myUrl.replace(/my\/$/,'privacy/#my-sync')}, t('データの取り扱い','How we use your data'));
   const status = make('p', {role:'status', 'aria-live':'polite'});
   const signin = make('div', {'data-signin':'', hidden:''});

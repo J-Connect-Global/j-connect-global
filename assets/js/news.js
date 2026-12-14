@@ -63,10 +63,26 @@ function renderSectionEmptyState(container, { show, title, body, resetAttribute,
   container.replaceChildren(...children);
 }
 
+function mountNewsBookmarks(grid) {
+  const english = isEnglishNewsHub();
+  for (const link of grid.querySelectorAll('.news-card-link')) {
+    if (link.closest('.news-card').querySelector('.news-save')) continue;
+    const control = document.createElement('button');
+    control.type = 'button';
+    control.className = 'news-save';
+    control.dataset.jcrBookmark = link.href;
+    control.setAttribute('aria-pressed', 'false');
+    control.setAttribute('aria-label', english ? 'Save this article' : '記事を保存する');
+    control.textContent = '☆';
+    link.closest('.news-card').append(control);
+  }
+}
+
 function initNewsSection() {
   const hub = document.querySelector("[data-news-hub]");
   const grid = document.getElementById("newsGrid");
   if (!hub || !grid) return;
+  mountNewsBookmarks(grid);
 
   const empty = hub.querySelector("[data-news-empty]");
   const count = hub.querySelector("[data-news-count]");
@@ -405,6 +421,7 @@ function escapeAttribute(value) {
 function initColumnSection() {
   const grid = document.getElementById('columnGrid');
   if (!grid || initializedArchives.has(grid)) return;
+  mountNewsBookmarks(grid);
   initializedArchives.add(grid);
   setupViewToggle(document.querySelector('[data-view-toggle="columns"]'), grid);
 }

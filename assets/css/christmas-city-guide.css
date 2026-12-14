@@ -39,6 +39,9 @@
 
 .market-schedule-admission { display: block; margin-block-start: .2rem; }
 .cologne-timeline-months span { overflow: hidden; }
+.cologne-timeline :is(th, td):nth-child(2) {
+  min-width: max(30rem, var(--timeline-track-min, 0px));
+}
 
 .cologne-food-figure { margin: 0; min-width: 0; }
 .article-body .cologne-food-figure figcaption { margin: .25rem .55rem 0; }

@@ -225,7 +225,7 @@
 }
 
 .cologne-timeline :is(th, td):nth-child(2) {
-  min-width: max(30rem, var(--timeline-track-min, 0px));
+  min-width: 30rem;
 }
 
 .cologne-timeline-grid,

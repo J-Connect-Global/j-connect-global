@@ -105,6 +105,7 @@ test("Learn German exposes four pillars and filters original decks without break
   await expect(page.locator("#originalDeckGrid")).toHaveClass(/is-list-view/);
   await expect.poll(() => page.evaluate(() => localStorage.getItem("jconnect-list-view"))).toBe("list");
 
+  await page.locator('[data-phrase-options] summary').click();
   const phraseFilter = page.locator('#scene-situation');
   await phraseFilter.selectOption('shopping');
   await expect(phraseFilter).toHaveValue('shopping');

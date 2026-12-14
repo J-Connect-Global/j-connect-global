@@ -2,7 +2,8 @@ const phraseCards = Array.from(document.querySelectorAll("[data-learn-article-ca
 const phraseSearchInput = document.getElementById("articleSearch");
 const phraseFilterFields = ["situation", "goal", "level", "skill"];
 const sceneFilter = document.querySelector("[data-phrase-search]");
-const sceneControls = Array.from(sceneFilter?.querySelectorAll("select") || []);
+const learningControls = Array.from(document.querySelectorAll("[data-phrase-options] select"));
+const phrasePeriod = document.getElementById("phrasePeriodFilter");
 const sceneGrid = document.getElementById("scene-cards");
 const featuredSceneCards = Array.from(sceneGrid?.querySelectorAll(".scene-card") || []);
 const phraseFilterStatus = document.getElementById("articleFilterStatus");
@@ -10,7 +11,6 @@ const phraseFilterReset = document.getElementById("articleFilterReset");
 const phraseEmpty = document.getElementById("articleEmpty");
 const phraseEmptyActions = Array.from(document.querySelectorAll("[data-empty-command]"));
 const selectedFilterChips = document.getElementById("selectedFilterChips");
-const phraseFilterToggle = sceneFilter?.querySelector(".life-mobile-filters");
 const learnViewToggles = Array.from(document.querySelectorAll("[data-learn-view-toggle]"));
 
 const resourceCards = Array.from(document.querySelectorAll("[data-resource-article-card]"));
@@ -100,12 +100,16 @@ function hydratePhraseFiltersFromUrl() {
   }
   phraseFilterState.query = (params.get("article_q") || "").trim().toLowerCase();
   if (phraseSearchInput) phraseSearchInput.value = phraseFilterState.query;
+  if (phrasePeriod) {
+    const requestedPeriod = params.get("period");
+    phrasePeriod.value = [...phrasePeriod.options].some(option => option.value === requestedPeriod) ? requestedPeriod : "all";
+  }
   applyPhraseFilters({ updateUrl: false });
 }
 
 function getPhraseFilterState() {
   phraseFilterState.query = (phraseSearchInput?.value || "").trim().toLowerCase();
-  return { ...phraseFilterState };
+  return { ...phraseFilterState, period: phrasePeriod?.value || "all" };
 }
 
 function applyPhraseFilters({ updateUrl = true } = {}) {
@@ -124,9 +128,11 @@ function applyPhraseFilters({ updateUrl = true } = {}) {
 }
 
 function phraseMatches(card, state) {
-  const searchText = String(card.dataset.search || "").toLowerCase();
+  const searchText = String(card.dataset.search || "").normalize("NFKC").toLowerCase();
+  const keywords = state.query.normalize("NFKC").split(/\s+/).filter(Boolean);
   return (
-    (!state.query || searchText.includes(state.query)) &&
+    keywords.every(word => searchText.includes(word)) &&
+    window.JConnectListViews.matchesPeriod(card.querySelector("time")?.dateTime, state.period) &&
     matchesFilterValue(card.dataset.situation, state.situation) &&
     matchesFilterValue(card.dataset.goal, state.goal) &&
     matchesFilterValue(card.dataset.level, state.level) &&
@@ -135,15 +141,13 @@ function phraseMatches(card, state) {
 }
 
 function updatePhraseFilterState(state, visibleCount) {
-  const hasActiveFilter = hasActiveFilterState(state, phraseFilterFields);
+  const hasActiveFilter = state.period !== "all" || hasActiveFilterState(state, phraseFilterFields);
 
   if (phraseFilterStatus) {
-    phraseFilterStatus.textContent = hasActiveFilter
-      ? `${phraseCards.length} in total, ${visibleCount} shown.`
-      : `Showing all ${phraseCards.length} articles.`;
+    phraseFilterStatus.textContent = window.JConnectListViews.resultCount(phraseCards.length, visibleCount);
   }
 
-  for (const control of sceneControls) control.value = state[control.name] || "all";
+  for (const control of learningControls) control.value = state[control.name] || "all";
   updateSceneCards(hasActiveFilter);
   renderSelectedFilterChips(state);
   if (phraseEmpty) phraseEmpty.hidden = visibleCount !== 0;
@@ -201,7 +205,9 @@ function updatePhraseUrl(state) {
     if (state[key] && state[key] !== "all") url.searchParams.set(key, state[key]);
   }
   if (state.query) url.searchParams.set("article_q", state.query);
-  window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
+  if (state.period === "all") url.searchParams.delete("period");
+  else url.searchParams.set("period", state.period);
+  window.history.replaceState(window.history.state, "", url);
 }
 
 function removePhraseFilter(field) {
@@ -216,6 +222,7 @@ function removePhraseFilter(field) {
 
 function resetPhraseFilters() {
   if (phraseSearchInput) phraseSearchInput.value = "";
+  if (phrasePeriod) phrasePeriod.value = "all";
   phraseFilterState = {
     query: "",
     situation: "all",
@@ -229,10 +236,6 @@ function resetPhraseFilters() {
 function renderSelectedFilterChips(state) {
   if (!selectedFilterChips) return;
   const chips = [];
-
-  if (state.query) {
-    chips.push(`<button class="learn-selected-chip" type="button" data-chip-remove="query">Keyword: ${escapeHtml(state.query)} <span aria-hidden="true">×</span></button>`);
-  }
 
   for (const field of phraseFilterFields) {
     if (!state[field] || state[field] === "all") continue;
@@ -264,9 +267,11 @@ function applyResourceFilters({ scroll = false } = {}) {
 }
 
 function resourceMatches(card, state) {
-  const searchText = String(card.dataset.search || "").toLowerCase();
+  const searchText = String(card.dataset.search || "").normalize("NFKC").toLowerCase();
+  const keywords = state.query.normalize("NFKC").split(/\s+/).filter(Boolean);
   return (
-    (!state.query || searchText.includes(state.query)) &&
+    keywords.every(word => searchText.includes(word)) &&
+    window.JConnectListViews.matchesPeriod(card.querySelector("time")?.dateTime, state.period) &&
     matchesFilterValue(card.dataset.resourceSkill, state.skill) &&
     matchesFilterValue(card.dataset.resourceFormat, state.format) &&
     matchesFilterValue(card.dataset.resourceLevel, state.level) &&
@@ -490,7 +495,7 @@ function escapeAttribute(value) {
   return escapeHtml(value);
 }
 
-for (const control of sceneControls) {
+for (const control of learningControls) {
   control.addEventListener("change", () => {
     phraseFilterState[control.name] = control.value;
     applyPhraseFilters();
@@ -502,17 +507,13 @@ sceneFilter?.addEventListener("submit", event => {
 });
 phraseSearchInput?.addEventListener("input", () => applyPhraseFilters());
 phraseSearchInput?.addEventListener("change", () => applyPhraseFilters());
+phrasePeriod?.addEventListener("change", () => applyPhraseFilters());
 phraseFilterReset?.addEventListener("click", resetPhraseFilters);
 
 selectedFilterChips?.addEventListener("click", event => {
   const button = event.target.closest("[data-chip-remove]");
   if (!button) return;
   removePhraseFilter(button.dataset.chipRemove);
-});
-
-phraseFilterToggle?.addEventListener("click", () => {
-  const expanded = phraseFilterToggle.getAttribute("aria-expanded") === "true";
-  phraseFilterToggle.setAttribute("aria-expanded", String(!expanded));
 });
 
 const courseForm = document.querySelector("[data-course-search]");

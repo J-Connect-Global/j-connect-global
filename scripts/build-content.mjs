@@ -2790,11 +2790,12 @@ function renderLivingHubCard(item, feature) {
   return renderLifeArticleCard(item, { attributes, media, title: shortTitle, summary: subtitle || item.summary, save: 'data-living-save', saveLabel: `保存: ${shortTitle}` });
 }
 
-function renderLifeArticleCard(item, { attributes, media, title, summary, save, saveLabel }) {
+function renderLifeArticleCard(item, { attributes, media, title, summary, save, saveLabel, date = "" }) {
+  const metadata = date ? `<time class="life-list-date" datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time><span class="life-list-category">${escapeHtml(item.category || "")}</span>` : "";
   return `<article ${attributes}>
   <a class="life-card-link" href="${escapeAttribute(item.url)}" aria-label="${escapeAttribute(item.title)}">
     <div class="life-media">${media}</div>
-    <div class="life-card-copy"><h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
+    <div class="life-card-copy">${metadata}<h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
   </a>
   <button class="life-save" type="button" ${save} aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>
 </article>`;
@@ -3020,7 +3021,8 @@ function renderLearnGermanPhraseHubCard(item) {
   ].join(' ');
   const media = renderCardMedia(item, 'learn-german');
   const attributes = `data-learn-article-card data-content-type="phrase" data-title="${escapeAttribute(item.title)}" data-summary="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-situation="${escapeAttribute(toArray(item.situation).join(' '))}" data-goal="${escapeAttribute(toArray(item.goal).join(' '))}" data-level="${escapeAttribute(toArray(item.level).join(' '))}" data-skill="${escapeAttribute(toArray(item.skill).join(' '))}" data-duration="${escapeAttribute(toArray(item.duration).join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}"`;
-  return renderLifeArticleCard(item, { attributes, media, title: item.title, summary: item.summary, save: 'data-learn-save', saveLabel: '記事を保存する' });
+  const date = (item.source_updated_at || item.published_at || "").slice(0, 10);
+  return renderLifeArticleCard(item, { attributes, media, title: item.title, summary: item.summary, save: 'data-learn-save', saveLabel: '記事を保存する', date });
 }
 
 function renderLearnGermanRouteHubCard(item) {

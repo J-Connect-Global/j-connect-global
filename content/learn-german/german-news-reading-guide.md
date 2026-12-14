@@ -4,7 +4,7 @@ title: "ドイツ語ニュースを読んで語彙と読解力を伸ばす"
 slug: "german-news-reading-guide"
 category: "教材・リソース"
 content_type: "resource"
-summary: "ドイツのニュース記事を、生活語彙・時事語彙・長文読解の練習として使う方法を整理します。難しすぎる記事の選び方、辞書の使い方、要約練習の進め方も紹介します。"
+summary: "A2〜B2向けに、読みやすいニュースの選び方、15分の読解、語彙の覚え方、事実・引用・推測を区別して短く要約する方法を紹介します。"
 tags: ["ニュース","読解","B1-B2"]
 status: "published"
 published: true
@@ -12,12 +12,25 @@ published_at: "2026-06-28"
 last_verified: "2026-07-16"
 canonical_url: "/germany/ja/learn-german/german-news-reading-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-06-28"
+updated_at: "2026-12-15"
 ---
 
 # ドイツ語ニュースを読んで語彙と読解力を伸ばす
 
 ドイツ語ニュースは、生活語彙、時事語彙、長文読解をまとめて練習できる素材です。ただし、ここで扱うニュースはドイツ語学習用の外部素材であり、J-Connectによる日本語ニュース解説ではありません。
+
+今日から始めるなら、まずは自分の住む街や交通など、背景を知っている話題を一つ選びましょう。ニュース全文を読む前に、誰が何をしたのか、日付と場所は何かを確認します。読める量を増やすより、短い記事を正確に説明できることが最初の目標です。
+
+:::article-info
+| 学習の目安 | 選ぶ素材 | 最初の練習 |
+| --- | --- | --- |
+| A2 | 短く読みやすいニュース・見出し。 | 写真と見出しから話題を確認。 |
+| B1 | 身近な話題の短い記事。 | リードと本文から主語・出来事・日付を拾う。 |
+| B2 | 同じ話題を扱う二つの資料。 | 事実、引用、評価の違いを区別する。 |
+:::
+
+学習素材としては[tagesschau in Einfacher Sprache（やさしい言葉のニュース）](https://www.tagesschau.de/tagesschau_in_einfacher_sprache)も利用できます。2026年12月15日に公式の提供ページを確認しました。読みやすいニュースは語学試験に対応した教材とは限らないため、難易度は記事ごとに判断してください。
+
 
 ## まず見出しとリードだけ読む
 
@@ -33,6 +46,20 @@ updated_at: "2026-06-28"
 
 交通、天気、学校、医療、家賃、仕事、行政手続きなど、自分の生活に近い語彙を3つから5つ抜き出します。単語だけでなく、短いフレーズとしてメモすると使いやすくなります。
 
+### 生活に結びつく語彙を文で覚える
+
+:::article-info
+| ニュースの話題 | よく出る語・まとまり | 生活で確認すること |
+| --- | --- | --- |
+| 交通 | eine Umleitung einrichten | 迂回の期間と対象路線。 |
+| 天気 | vor Glätte warnen | 警報の有効期間と地域。 |
+| 地域の施設 | die Öffnungszeiten ändern | 変更前後の時間と開始日。 |
+| 仕事 | eine Stelle ausschreiben | 職種や応募の締切。 |
+:::
+
+語句は名詞だけでなく、一緒に使われる動詞や前置詞も記録してください。たとえば Umleitung を単独で覚えるより、eine Umleitung einrichten と組み合わせる方が、道路工事の記事の主語と行動をつかみやすくなります。
+
+
 ## 短く要約する
 
 読み終えたら、日本語または簡単なドイツ語で2文だけ要約します。「何が起きたか」「自分に関係する確認点は何か」を分けると、読解練習が生活の確認にもつながります。
@@ -46,6 +73,36 @@ B1以上なら、見出しと本文の一部を使った読解練習に向いて
 **最初の3分**で見出し・リード・日付を読み、「誰が／何を／どこで」を日本語で一行にします。**次の7分**は本文を読み、繰り返し現れる語と接続詞（*deshalb*, *während*, *trotzdem* など）だけを三つまで拾います。**最後の5分**で「自分の生活に影響すること」と「まだ分からないこと」を各一文にします。
 
 記事が長い場合は、同じ話題を翌日に読み返します。一回目は概要、二回目は数字・日付・引用を確認する、と目的を分けると、辞書を開き続けずに読めます。固有名詞や政治的な評価を語彙帳に大量に入れる必要はありません。
+
+### 架空のニュースで15分読解を試す
+
+以下は編集部が作成した架空の交通案内です。実際の運休・道路工事情報ではありません。見出し・日付・理由を別々に確認する練習に使ってください。
+
+Bushaltestelle vorübergehend verlegt
+
+Wegen Bauarbeiten wird die Bushaltestelle am Marktplatz vom 4. bis zum 8. Mai verlegt. Fahrgäste können in dieser Zeit an der Ersatzhaltestelle vor der Bibliothek einsteigen. Die Stadt bittet darum, die Hinweise vor Ort zu beachten.
+
+:::article-info
+| 問い | 文の中の根拠 | 答え |
+| --- | --- | --- |
+| Was? | wird … verlegt | バス停の場所を変更。 |
+| Wann? | vom 4. bis zum 8. Mai | 5月4日〜8日。 |
+| Warum? | Wegen Bauarbeiten | 工事のため。 |
+| Wo? | vor der Bibliothek | 図書館前の代替バス停。 |
+:::
+
+2文要約の練習例：Vom 4. bis zum 8. Mai wird die Bushaltestelle verlegt. Der Ersatz ist vor der Bibliothek. 地図上の位置、路線番号、正確な発着時刻はこの架空文に書いていないため、要約に加えないようにします。
+
+:::article-info
+| 読み方 | 文で見分ける目安 | 要約するとき |
+| --- | --- | --- |
+| 確認できた記述 | Die Stadt teilte mit … | 誰が発表したかを残す。 |
+| 予定・予測 | voraussichtlich / soll | 予定・見込みと書き、確定としない。 |
+| 引用・意見 | sagte / kritisierte | 誰の意見か分ける。 |
+:::
+
+実際の記事では、同じニュースでも更新日時によって内容が変わる場合があります。交通・行政の手続きなど行動を変える情報は、ニュースをきっかけに運行事業者や自治体の原情報を確認してください。
+
 
 ## 文の骨組みを見つける
 

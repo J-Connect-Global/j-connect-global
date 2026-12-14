@@ -363,12 +363,11 @@
         </article>
         <!-- CONTENT:learn-german-grid:end -->
 </div>
-    <div id="articleEmpty" class="learn-hub-empty" hidden>
-      <h3 id="articleEmptyTitle">条件に合う記事はまだありません</h3>
-      <p id="articleEmptyBody">条件を少し広げるか、近い場面の記事から確認してください。</p>
-      <div class="learn-empty-actions">
-        <button class="living-reset-button" type="button" data-empty-command="reset">条件をリセット</button>
-        <button class="living-reset-button" type="button" data-empty-command="all">すべての記事を見る</button>
+    <div id="articleEmpty" class="news-events-empty" role="status" hidden>
+      <h3>条件に合う記事はありません</h3>
+      <p>条件を少し広げるか、絞り込みを解除してください。</p>
+      <div class="news-events-empty-actions">
+        <button class="living-reset-button news-events-reset" type="button" data-article-empty-reset>絞り込みを解除</button>
       </div>
     </div>
     </div>
@@ -389,7 +388,6 @@
           <div class="life-switch" role="group" aria-label="学習ルートの表示切替" data-learn-view-toggle data-view-target="learningRouteGrid"><button type="button" data-view-mode="grid" aria-pressed="false"><span aria-hidden="true">⊞</span> グリッド</button><button type="button" data-view-mode="list" aria-pressed="true"><span aria-hidden="true">☰</span> 写真付きリスト</button><button type="button" data-view-mode="compact" aria-pressed="false">1行リスト</button></div>
         </div>
       </form>
-      <p class="life-status" id="courseStatus" role="status" hidden></p>
       <div class="life-layout">
         <div class="jc-article-grid is-list-view" id="learningRouteGrid">
         <!-- CONTENT:learn-german-route-grid:start -->
@@ -441,6 +439,13 @@
           <button class="life-save" type="button" data-learn-save data-jcr-bookmark="/germany/ja/learn-german/b2-work-german-route/" aria-pressed="false" aria-label="記事を保存する">☆</button>
         </article>
         <!-- CONTENT:learn-german-route-grid:end -->
+        </div>
+        <div id="courseStatus" class="news-events-empty" role="status" hidden>
+          <h3>条件に合う学習ルートはありません</h3>
+          <p>条件を少し広げるか、絞り込みを解除してください。</p>
+          <div class="news-events-empty-actions">
+            <button class="living-reset-button news-events-reset" type="button" data-course-empty-reset>絞り込みを解除</button>
+          </div>
         </div>
       </div>
     </section>
@@ -776,7 +781,7 @@
 <!-- LAYOUT:ja-footer:end -->
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/main.js"></script>
-<script src="/assets/js/learn-german.js?v=20261214-bookmarks" defer></script>
+<script src="/assets/js/learn-german.js?v=20261214-empty-state" defer></script>
 <script src="/assets/js/learn-german-flashcards-storage.js" defer></script>
 <script src="/assets/js/learn-german-original-tools.js?v=vocabulary-sheet-20261021" defer></script>
 <script src="/assets/js/social-share.js"></script>

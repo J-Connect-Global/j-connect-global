@@ -1876,13 +1876,6 @@
     line-height:1.7;
   }
 
-  .learn-empty-actions{
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px;
-    margin-top:12px;
-  }
-
   .learn-resource-card{
     min-height:100%;
   }

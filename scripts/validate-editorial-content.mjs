@@ -103,7 +103,9 @@ function validateLead(relative, body) {
 }
 
 function validateImages(relative, body) {
-  const imageCount = (body.match(/^!\[[^\]]*\]\([^\n]+\)$/gm) || []).length;
+  const standaloneImages = body.match(/^!\[[^\]]*\]\([^\n]+\)$/gm) || [];
+  const tableImages = body.match(/^\|[ \t]*!\[[^\]\n]*\]\([^\s)]+(?:[ \t]+"[^"\n]*")?\)[ \t]*\|/gm) || [];
+  const imageCount = standaloneImages.length + tableImages.length;
   const informationBlocks = [...body.matchAll(/^:::article-info[ \t]*\n([\s\S]*?)^:::[ \t]*$/gm)]
     .filter((match) => {
       const content = match[1];

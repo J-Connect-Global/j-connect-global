@@ -34,6 +34,7 @@ const COLOGNE_RATINGS = [
   { symbol: '◎', label: '特におすすめ' }
 ];
 const COLOGNE_MARKET_GUIDE = 'cologne-christmas-markets-2026-guide';
+const CHRISTMAS_FOOD_GUIDE = 'christmas-market-food-guide';
 const christmasCities = new Map(readJson('content/christmas-maps/venues.json').cities.map(city => [city.article_slug, city]));
 const christmasSchedules = readJson('content/christmas-maps/schedule-exceptions.json');
 const EVENT_NOTICE = '開催日・会場・プログラムは年により異なるため、参加前に主催者や自治体、交通機関などの公式情報を確認してください。';
@@ -494,6 +495,7 @@ function renderArticlePage(type, item, bodyHtml, allItems, marketAppendix) {
   const learnToolLinks = type === 'learn-german';
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
   const christmasVisit = christmasCities.has(item.slug);
+  const christmasFood = item.slug === CHRISTMAS_FOOD_GUIDE;
   const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
@@ -518,7 +520,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-market-guides">' : ''}${christmasVisit ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'cologne-market-details' : 'market-city-guide'}.css?v=20261214-market-guides">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-market-guides">' : ''}${christmasVisit || christmasFood ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE || christmasFood ? 'cologne-market-details' : 'market-city-guide'}.css?v=20261214-market-guides">` : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -579,7 +581,7 @@ ${related.length > 5 ? '<a class="reader-pilot-more" href="#reader-related-artic
     </section>` : '';
 
   const beforeText = [hero, introduction, breadPoints, learnStart].filter(Boolean).join('\n');
-  const referencesAfterRelated = christmasCities.has(item.slug) || Boolean(getChristmasAtlas(item.slug));
+  const referencesAfterRelated = christmasCities.has(item.slug) || item.slug === CHRISTMAS_FOOD_GUIDE || Boolean(getChristmasAtlas(item.slug));
   const articleAppendix = illustrated ? [letterCta, referencesAfterRelated ? '' : relatedSections].filter(Boolean).join('\n') : '';
   const sideColumn = [desktopContents, desktopRelated].filter(Boolean).join('\n');
   const mainAppendix = [
@@ -770,7 +772,7 @@ function shouldRenderArticleHeroFigure(item) {
 }
 
 function renderArticleExtraScripts(type, item) {
-  if (christmasCities.has(item.slug)) {
+  if (christmasCities.has(item.slug) || item.slug === CHRISTMAS_FOOD_GUIDE) {
     return '<script src="/assets/js/cologne-market-visit.js?v=20261214-market-guides" defer></script>';
   }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
@@ -1211,11 +1213,12 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    if (cologne && [':::cologne-phrases', ':::cologne-access', ':::cologne-walking-routes'].includes(trimmed)) {
+    const marketPhrases = trimmed === ':::cologne-phrases' && (cologne || context.item.slug === CHRISTMAS_FOOD_GUIDE);
+    if (marketPhrases || (cologne && [':::cologne-access', ':::cologne-walking-routes'].includes(trimmed))) {
       const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
       if (end < 0) throw new Error(`Unclosed Cologne guide block: ${trimmed}`);
       const content = lines.slice(index + 1, end);
-      if (trimmed === ':::cologne-phrases') {
+      if (marketPhrases) {
         const phrases = content.map((row, phraseIndex) => {
           const [german, translation, clip] = row.split('|').map(value => value.trim());
           if (!german || !translation || !/^[a-f0-9]{32}$/.test(clip)) {
@@ -2465,8 +2468,12 @@ ${indent(links, 4)}
 }
 
 function renderArticleReferences(item, allItems, marketAppendix) {
-  if (item.slug === COLOGNE_MARKET_GUIDE) {
-    const groups = [
+  if ([COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug)) {
+    const groups = item.slug === CHRISTMAS_FOOD_GUIDE ? [
+      ['markets', '会場・出店案内'],
+      ['drinks', '飲み物・マグカップ'],
+      ['prices', '価格・現地取材']
+    ] : [
       ['old-town', '大聖堂前・旧市街'],
       ['markets', 'ほかの会場'],
       ['travel', '遊び・交通']
@@ -2481,7 +2488,7 @@ function renderArticleReferences(item, allItems, marketAppendix) {
       return `<div class="cologne-source-group"><h3>${title}</h3><ul>${links.join('')}</ul></div>`;
     });
     if (item.official_sources.some(source => source.url && !seen.has(source.url))) {
-      throw new Error('Each official Cologne source must have a source group.');
+      throw new Error(`Each official source for ${item.slug} must have a source group.`);
     }
     return `<section class="related-section official-source-section cologne-sources">
   <h2>公式情報・参考ソース</h2>

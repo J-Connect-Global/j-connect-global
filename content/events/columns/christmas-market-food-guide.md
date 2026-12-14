@@ -5,7 +5,7 @@ content_type: "column"
 category: "季節・文化"
 title: "ドイツのクリスマスマーケット屋台グルメ図鑑｜食べ物・お菓子・グリューワイン"
 summary: "焼きソーセージ、じゃがいも料理、各地の焼き菓子、赤・白・ロゼのグリューワインまで。ドイツのクリスマスマーケットの食べ物・飲み物を写真付きで紹介し、地域・会場による違いと注文のドイツ語もまとめました。"
-related_articles: ["germany-christmas-markets-2026", "gluehwein-christmas-market-guide", "german-christmas-supermarket-sweets", "german-christmas-dinner", "cologne-christmas-markets-2026-guide"]
+related_articles: ["germany-christmas-markets-2026", "christmas-market-phrases", "gluehwein-christmas-market-guide", "cologne-christmas-markets-2026-guide", "christmas-markets-duesseldorf", "aachen-christmas-market-2026-guide", "nuremberg-christkindlesmarkt-2026-guide", "dresden-striezelmarkt-2026-guide", "stuttgart-christmas-market-2026-guide", "german-christmas-supermarket-sweets", "german-christmas-dinner"]
 city: "ドイツ各地"
 location: ""
 event_date: "アドベント・クリスマスの季節"
@@ -25,45 +25,90 @@ image_caption: "エアフルトのクリスマスマーケットでライベク�
 official_sources:
   - title: "ケルン大聖堂前の公式出店・会場図（2026年12月14日確認）"
     url: "https://www.koelnerweihnachtsmarkt.com/"
+    group: "markets"
   - title: "ケルン港の飲食案内（2026年12月14日確認）"
     url: "https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken"
+    group: "markets"
   - title: "ケルン・天使の市場の飲食案内（2026年12月14日確認）"
     url: "https://www.markt-der-engel.de/"
+    group: "markets"
   - title: "アーヘンの主催者案内（2026年12月14日確認）"
     url: "https://aachenweihnachtsmarkt.de/"
+    group: "markets"
   - title: "ニュルンベルク観光局の屋台名物（2026年12月14日確認）"
     url: "https://tourismus.nuernberg.de/erleben/events/feste-maerkte/kulinarische-spezialitaeten-auf-dem-nuernberger-christkindlesmarkt/"
+    group: "markets"
   - title: "シュトゥットガルトの公式出店一覧（2026年12月14日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/interaktiver-lageplan/"
+    group: "markets"
   - title: "ドレスデン市の市場案内（2026年12月14日確認）"
     url: "https://striezelmarkt.dresden.de/de/"
+    group: "markets"
   - title: "リューベック市のクリスマスマーケット案内（2026年12月14日確認）"
     url: "https://www.luebeck.de/de/stadtleben/freizeit/weihnachtsmaerkte/weihnachtsmaerkte"
+    group: "markets"
   - title: "ドイツワイン協会のグリューワイン解説（2026年12月14日確認）"
     url: "https://www.deutscheweine.de/news-medien/meldungen/meldung/1570/gl%C3%BChwein-beliebtes-saisongetr%C3%A4nk-mit-langer-tradition"
+    group: "drinks"
   - title: "ドイツワイン協会の白・ロゼの解説（2026年12月14日確認）"
     url: "https://www.deutscheweine.de/news-medien/meldungen/meldung/1374/wei%C3%9F-und-ros%C3%A9-bei-winzergl%C3%BChwein-im-trend"
+    group: "drinks"
   - title: "ベルリン・ルチアの公式出店一覧（2026年12月14日確認）"
     url: "https://www.lucia-weihnachtsmarkt.de/staende/"
+    group: "markets"
   - title: "フランクフルト観光局の市場案内（2026年12月14日確認）"
     url: "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt"
+    group: "markets"
+  - title: "ケルン大聖堂前の公式マグ写真（2026年12月14日確認）"
+    url: "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5"
+    group: "drinks"
+  - title: "醸造家とオリジナルのレシピ（2026年12月14日確認）"
+    url: "https://weihnachtspromenade.de/faqs/"
+    group: "drinks"
+  - title: "3種類と2026年の陶器マグ（2026年12月14日確認）"
+    url: "https://duesseldorf.t-online.de/region/duesseldorf/id_101511000/weihnachtsmarkt-duesseldorf-so-wird-roncalli-s-weihnachtspromenade-am-rhein.html"
+    group: "drinks"
+  - title: "アーヘンの屋台と品種の公式案内（2026年12月14日確認）"
+    url: "https://aachenweihnachtsmarkt.de/de/seiten/stande/oecher-gluhwein-treff-schmitz-nr-65-katschhof/"
+    group: "drinks"
+  - title: "ニュルンベルクの味と年替わりマグ（2026年12月14日確認）"
+    url: "https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706"
+    group: "drinks"
+  - title: "歴代のマグ写真（2026年12月14日確認）"
+    url: "https://www1.nordbayern.de/nuernberg/die-gluhwein-tassen-auf-dem-christkindlesmarkt-von-1990-bis-2019-1.5663273"
+    group: "drinks"
+  - title: "トリーア市の案内（2026年12月14日確認）"
+    url: "https://www.trier.de/leben-in-trier/kultur-freizeit/konzerte-events/12656.Trierer-Weihnachtsmarkt.html"
+    group: "drinks"
+  - title: "ハンブルク市の市庁舎前案内（2026年12月14日確認）"
+    url: "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+    group: "drinks"
+  - title: "ミュンヘン市のイーザル門案内（2026年12月14日確認）"
+    url: "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/die-muenchner-feuerzangenbowle"
+    group: "drinks"
+  - title: "フランクフルト公式のマグ写真（2026年12月14日確認）"
+    url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt/gluehweintassen-galerie"
+    group: "drinks"
+  - title: "ドレスデンの2026年版マグ写真（2026年12月14日確認）"
+    url: "https://www.striezeltaler.de/produkt/original-dresdner-striezeltasse-2026/"
+    group: "drinks"
+  - title: "リューデスハイムの2026年版マグ写真（2026年12月14日確認）"
+    url: "https://www.ruedesheimer-weihnachtsmarkt.de/ruedesheimer-gluehweintasse-2026/"
+    group: "drinks"
+  - title: "WDRのNRW州の屋台価格調査（2026年12月14日確認）"
+    url: "https://www1.wdr.de/wirtschaft/weihnachtsmaerkte-gluehwein-preise-nrw-100.html"
+    group: "prices"
+  - title: "t-onlineのケルン港取材（2026年12月14日確認）"
+    url: "https://koeln.t-online.de/region/koeln/id_101534622/weihnachtsmarkt-am-schokoladenmuseum-in-koeln-preise-steigen.html"
+    group: "prices"
+  - title: "t-onlineのデュッセルドルフ取材（2026年12月14日確認）"
+    url: "https://duesseldorf.t-online.de/region/duesseldorf/id_101537052/weihnachtsmarkt-in-duesseldorf-gluehwein-fuenf-euro-doch-es-gibt-ausnahmen.html"
+    group: "prices"
 ---
 
 # ドイツのクリスマスマーケット屋台グルメ図鑑｜食べ物・お菓子・グリューワイン
 
 初めて行くなら、焼きソーセージのパン挟みやじゃがいもの揚げ焼き、砂糖がけアーモンドが探しやすい定番です。旅先なら、ニュルンベルクの小ソーセージ3本入りや、ドレスデンのシュトレン、フランクフルトの温かいりんご酒にも注目。写真とドイツ語の看板名から、食べたいものを探せます。
-
-## 屋台でまず探すなら
-
-:::article-info
-| 食べたいもの | 看板で探す言葉 |
-| --- | --- |
-| 片手で食べられる軽食 | Bratwurst im Brötchen / Handbrot / Fischbrötchen |
-| 二人で分けたい温かい一皿 | Reibekuchen / Flammkuchen / Käsespätzle |
-| 冬らしい甘いもの | Gebrannte Mandeln / Heiße Maronen / Bratapfel |
-| 土地の味を持ち帰る | Aachener Printen / Dresdner Christstollen / Nürnberger Lebkuchen / Bethmännchen |
-| 温かい一杯 | Glühwein (rot, weiß, rosé) / Kinderpunsch / Heiße Schokolade |
-:::
 
 写真の下に、各地で見かける定番、アドベントから冬にかけて目立つもの、地域や特定の会場の名物の目安を添えています。小規模な市場も含め、出店とメニューは会場・年・日によって変わります。訪問前に、主催者サイトのAussteller（出店一覧）かMarktplan（会場図）を確認してください。
 
@@ -73,19 +118,17 @@ official_sources:
 
 | 料理写真 | 看板の名前 | 料理・飲み物 | 見かける場所・時期 | 特徴 |
 | --- | --- | --- | --- | --- |
-| ![ハンブルクのクリスマスマーケットの焼き網（2025年）](/assets/images/events/christmas-market-food-guide-1.webp "ハンブルクのクリスマスマーケットの焼き網（2025年）。") | Bratwurst im Brötchen | 焼きソーセージのパン挟み | 各地の定番 | 焼き目のついたソーセージを小さな丸パンに。Senfはマスタード。南ではBrötchenの代わりにSemmelと書かれることも。 |
+| ![焼きソーセージを丸パンに挟み、マスタードをかけた一品](/assets/images/events/christmas-food/bratwurst-im-broetchen.webp "ブラートヴルストを丸パンに挟み、マスタードを添えた例。") | Bratwurst im Brötchen | 焼きソーセージのパン挟み | 各地の定番 | 焼き目のついたソーセージを小さな丸パンに。Senfはマスタード。南ではBrötchenの代わりにSemmelと書かれることも。 |
 | ![カリーヴルスト](/assets/images/events/christmas-food/currywurst.webp) | Currywurst | カリーヴルスト | 各地で見かける | 輪切りのソーセージにカレー風味のトマトソース。mit Pommesと頼むとフライドポテト付き。 |
 | ![クラカウアー](/assets/images/events/christmas-food/krakauer.webp "AI生成の参考画像。") | Krakauer | クラカウアー | 一部の会場 | 燻製の風味がある太めのソーセージ。パンに挟むものはKrakauer im Brötchen。ケルン港で販売例があります。 |
 | ![ニュルンベルクの小ソーセージ3本入り](/assets/images/events/christmas-food/nuernberger.webp) | Drei im Weggla | ニュルンベルクの小ソーセージ3本入り | ニュルンベルク | 小ぶりの焼きソーセージ3本をパンに入れた地元の定番。Christkindlesmarktの名物です。 |
 | ![テューリンゲンの焼きソーセージ](/assets/images/events/christmas-food/thueringer.webp) | Thüringer Rostbratwurst | テューリンゲンの焼きソーセージ | テューリンゲン | 長めのソーセージを炭火などで焼き、パンとマスタードで。産地のテューリンゲンのほか、他州の屋台でも見かけます。 |
 | ![ポークステーキのパン挟み](/assets/images/events/christmas-food/steak.webp "AI生成の参考画像。") | Steakbrötchen | ポークステーキのパン挟み | 一部の会場 | 焼いたステーキを丸パンに。Nackensteakなら豚の肩ロース。肉の種類や炒め玉ねぎの有無は看板で。 |
 | ![肉の串焼き・シャシリク](/assets/images/events/christmas-food/grillspiesse.webp) | Fleischspieß / Schaschlik | 肉の串焼き・シャシリク | 一部の会場 | 肉や玉ねぎを串に刺して焼く料理。Schaschlikは串焼きのほか、ソースで煮込む屋台もあります。写真は串焼きの一例。 |
-| ![ほぐした豚肉のサンド](/assets/images/events/christmas-food/pulled-pork.webp) | Pulled Pork | ほぐした豚肉のサンド | 一部の会場 | ゆっくり加熱した豚肉をほぐし、パンにたっぷり。BBQソースやコールスローを添える店も。 |
 | ![鴨のロースト](/assets/images/events/christmas-food/duck.webp "AI生成の参考画像。") | Entenbraten | 鴨のロースト | 一部の会場 | 皮を香ばしく焼いた鴨。付け合わせは店によって異なり、ケルン港では主催者の飲食案内に出ています。 |
 | ![板に留めて火で炙るサーモン](/assets/images/events/christmas-food/flammlachs.webp "板に留めて火で炙るサーモン。") | Flammlachs | 直火で炙るサーモン | 一部の会場・港の市場 | 板に留めたサーモンを火のそばで炙ります。パン入りはFlammlachs-Brötchen。ケルンでは大聖堂前と港の両方に出店例。 |
 | ![魚のパン挟み](/assets/images/events/christmas-food/fischbroetchen.webp) | Fischbrötchen | 魚のパン挟み | 北ドイツ・港の市場 | ニシンの酢漬け（Bismarckhering）、若いニシンの塩漬け（Matjes）、燻製魚など、具は屋台ごとに異なります。 |
 | ![白身魚のフライサンド](/assets/images/events/christmas-food/backfisch.webp "AI生成の参考画像。") | Backfischbrötchen | 白身魚のフライサンド | 北ドイツ・港の市場 | 衣をつけて揚げた魚をパンに。ハーブやピクルスを使うレムラードソース添えを見かけます。 |
-| ![魚のフライとポテト](/assets/images/events/christmas-food/fish-chips.webp) | Fish and Chips | 魚のフライとポテト | 港・国際色のある会場 | 白身魚のフライとポテトのセット。魚のパン挟みより量が多いこともあるので、食べ歩きなら二人で分けても。 |
 
 ## じゃがいも・チーズ・パンと温かい食事
 
@@ -93,7 +136,6 @@ official_sources:
 | --- | --- | --- | --- | --- |
 | ![すりおろしじゃがいもの揚げ焼き](/assets/images/events/christmas-food/reibekuchen.webp) | Reibekuchen / Kartoffelpuffer | すりおろしじゃがいもの揚げ焼き | 各地の定番 | ケルンの方言ではRievkooche。ふちはカリッとした塩気のある生地で、Apfelmus（りんごのピューレ）を合わせます。 |
 | ![らせんじゃがいもの串揚げ](/assets/images/events/cologne-food-kartoffeltwister-ai-20261214.webp "AI生成の参考画像。") | Kartoffeltwister / Spiral-Kartoffel | らせんじゃがいもの串揚げ | 一部の会場 | 1個分のじゃがいもをらせん状に切って串ごと揚げます。スパイスや塩をかけて片手で。 |
-| ![フライドポテト](/assets/images/events/christmas-food/pommes.webp) | Pommes frites | フライドポテト | 各地で見かける | 単品でもソーセージの付け合わせでも。KetchupとMayoを両方かける注文はPommes rot-weiß。 |
 | ![皮付きのベイクドポテト](/assets/images/events/christmas-food/ofenkartoffel.webp "AI生成の参考画像。") | Ofenkartoffel / Folienkartoffel | 皮付きのベイクドポテト | 一部の会場 | 大きなじゃがいもを皮ごと焼いて割り、ハーブ入りクワルクやサワークリームを添えます。 |
 | ![じゃがいもの炒め焼き](/assets/images/events/christmas-food/bacon-potatoes.webp) | Bratkartoffeln | じゃがいもの炒め焼き | 一部の会場 | 薄切りのじゃがいもを炒め焼きに。玉ねぎやSpeck（ベーコン類）を一緒に炒めたタイプがあります。 |
 | ![マッシュルームの鉄板炒め](/assets/images/events/christmas-food/pilzpfanne.webp "AI生成の参考画像。") | Champignonpfanne | マッシュルームの鉄板炒め | 各地で見かける | 小ぶりのマッシュルームを大鍋で炒め、にんにくやハーブのソースで。乳製品を避けるなら油とソースの両方を確認。 |
@@ -110,12 +152,7 @@ official_sources:
 | ![グーラッシュスープ](/assets/images/events/christmas-food/suppentopf.webp) | Gulaschsuppe | グーラッシュスープ | 一部の会場 | 肉や野菜をパプリカで煮込む温かいスープ。パン付きやパンをくり抜いた器に盛る屋台も。 |
 | ![えんどう豆のとろみスープ](/assets/images/events/christmas-food/erbsensuppe.webp "AI生成の参考画像。") | Erbsensuppe / Erbseneintopf | えんどう豆のとろみスープ | 一部の会場 | 豆を煮込んだ具だくさんのスープ。mit Würstchenは小ソーセージ付き。 |
 | ![ケールの煮込み](/assets/images/events/christmas-food/gruenkohl.webp "AI生成の参考画像。") | Grünkohl | ケールの煮込み | 北ドイツ・一部の会場 | ケールをじっくり煮た冬の料理。じゃがいもや燻製ソーセージを合わせる北ドイツ風のほか、単品の屋台も。 |
-| ![焼きとうもろこし](/assets/images/events/christmas-food/maiskolben.webp) | Maiskolben | 焼きとうもろこし | 一部の会場 | 実をつけたまま焼いたとうもろこし。Butterを塗ることがあるので、避けたい人はohne Butterで。 |
 | ![チーズフォンデュ](/assets/images/events/christmas-food/fondue.webp) | Käsefondue | チーズフォンデュ | アルプス風・一部の会場 | 溶かしたチーズにパンなどを浸して食べます。温かいワインなどを加えるレシピもあるので、原材料は店頭で。 |
-| ![そば粉の食事クレープ](/assets/images/events/christmas-food/galette.webp) | Galette | そば粉の食事クレープ | フランス系・一部の会場 | そば粉の生地にチーズ、卵、ハムなどをのせるブルターニュ風。甘いCrêpeとは別メニューの場合があります。 |
-| ![具入りの小さなパイ](/assets/images/events/christmas-food/empanada.webp) | Empanadas | 具入りの小さなパイ | 国際色のある会場 | 肉や野菜などを生地で包んで焼く、または揚げる軽食。中身は看板のFüllungで確認できます。 |
-| ![ピザ](/assets/images/events/christmas-food/pizza.webp) | Pizza | ピザ | 一部の会場 | 切り分けたものや小型のピザを扱う屋台も。Speisekarteのサイズとトッピングを確認して選びましょう。 |
-| ![ひよこ豆のコロッケのパン挟み](/assets/images/events/christmas-food/falafel.webp) | Falafel im Brot | ひよこ豆のコロッケのパン挟み | 国際色のある会場 | ひよこ豆などの揚げ団子を野菜とパンに。ソースにヨーグルトやごまを使う店があります。 |
 
 ## 焼きたて・揚げたての甘いもの
 
@@ -178,10 +215,6 @@ official_sources:
 | ![温かいフルーツパンチ](/assets/images/events/christmas-food/kinderpunsch.webp "AI生成の参考画像。") | Kinderpunsch | 温かいフルーツパンチ | 各地の定番 | りんごやベリーなどの果汁を香辛料と温めたもの。数値で確認したいときは0,0 % Alkoholかを尋ねられます。 |
 | ![温かいりんごジュース](/assets/images/events/christmas-food/hot-apple.webp "AI生成の参考画像。") | Heißer Apfelsaft | 温かいりんごジュース | 一部の会場 | りんごジュースを温めたもの。Calvados（りんごの蒸留酒）入りもあるので、酒なしならohne Calvadosと伝えます。 |
 | ![ホットチョコレート](/assets/images/events/christmas-food/heisse-schokolade.webp) | Heiße Schokolade / Kakao | ホットチョコレート | 各地で見かける | mit Sahneならホイップクリーム付き。mit Schussにはラムなどが入るので、酒なしの注文はohne Schuss。 |
-| ![紅茶・ハーブティー](/assets/images/events/christmas-food/tee.webp) | Tee / Kräutertee | 紅茶・ハーブティー | 会場による | 果物の香りがつくFrüchteteeやハーブのKräuterteeも。温まりたいときは飲み物の屋台で探してみてください。 |
-| ![コーヒー](/assets/images/events/christmas-food/kaffee.webp) | Kaffee | コーヒー | 会場による | 飲み物やワッフルの屋台で見かけます。焙煎や淹れ方を選びたい場合は会場周辺のカフェも候補。 |
-| ![ビール](/assets/images/events/christmas-food/beer.webp) | Bier | ビール | 会場による | グリューワインの屋台とは別に、冷たい地ビールや瓶ビールを置く市場も。ケルンでは地元のKölschの表記も探せます。 |
-| ![りんごの炭酸割り・炭酸飲料](/assets/images/events/christmas-food/soda.webp "AI生成の参考画像。") | Apfelschorle / Limonade | りんごの炭酸割り・炭酸飲料 | 会場による | 炭酸水でりんごジュースを割ったApfelschorleや、Limonadeなどの清涼飲料を扱う屋台もあります。写真はりんごの炭酸割り。 |
 
 ## 会場の名物と限定メニュー
 
@@ -194,45 +227,48 @@ official_sources:
 
 ## グリューワインを都市と会場で飲み比べる
 
-都市名だけで味は決まりません。ハンブルク市庁舎前の一杯はプファルツの醸造家が手がけます。ケルンの港では赤白の醸造家グリューワインとホットビールが並び、同じケルンでも天使の市場には個性の違う専門屋台があります。次の写真リストは、実際に主催者や観光局が案内する飲み物と会場の例です。
+会場ごとに、使うワインや香辛料、季節のマグに違いがあります。写真は飲み物の見た目を示す参考イメージです。年替わりの公式マグは、各カードのリンクから実物を確認できます。
 
 | 料理写真 | 看板の名前 | 料理・飲み物 | 見かける場所・時期 | 特徴 |
 | --- | --- | --- | --- | --- |
-| ![ケルン｜大聖堂前・天使の市場](/assets/images/events/christmas-food/koeln-gluehwein.webp "AI生成の参考画像。マグは公式デザインと異なります。") | Köln | ケルン｜大聖堂前・天使の市場 | 複数の屋台を飲み比べ | ノイマルクトの天使の市場は、主催者が個性の違う3つのグリューワイン屋台を案内。大聖堂前には年ごとのマグもあります。[天使の市場の飲食案内](https://www.markt-der-engel.de/) |
-| ![ケルン港のクリスマスマーケット](/assets/images/events/cologne-harbour-real-20261205.webp "ケルン港のクリスマスマーケット。") | Kölner Hafen-Weihnachtsmarkt | ケルン｜港マーケット | 赤・白の醸造家グリューワイン | チョコレート博物館前。赤・白のWinzer-Glühweinに加え、ホットビールやフォイアーツァンゲンボウレも案内されています。[港マーケットの飲食案内](https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken) |
-| ![デュッセルドルフのライン河畔にあるロンカリの会場](/assets/images/events/duesseldorf-roncalli-real-20261206.webp "デュッセルドルフのライン河畔にあるロンカリの会場。") | Düsseldorf | デュッセルドルフ｜ライン河畔 | ロンカリのビオ・グリューワイン | ライン川沿いのロンカリの会場は、主催者特製のビオ・グリューワインが目印。旧市街の市庁舎前とは別の会場です。[ロンカリの会場案内](https://weihnachtspromenade.de/) |
-| ![アーヘンのクリスマスマーケット](/assets/images/events/aachen-markt-night-rich-20261206.webp "アーヘンのクリスマスマーケット。") | Aachen | アーヘン｜旧市街 | Öcher Glühwein-Treffを探す | 公式出店一覧にはÖcher Glühwein-Treffや複数の飲み物屋台が掲載されています。温かい一杯にプリンテンを合わせるなら、旧市街の菓子店も候補。[アーヘンの主催者案内](https://aachenweihnachtsmarkt.de/) |
-| ![ニュルンベルク｜クリストキンドレスマルクト](/assets/images/events/christmas-food/heidelbeer.webp "AI生成の参考画像。") | Nürnberg | ニュルンベルク｜クリストキンドレスマルクト | ブルーベリー風味のグリューワイン | 市の公式散策コースにはVollrathのHeidelbeer-Glühweinが掲載されています。赤ワイン系の香りにベリーの風味を楽しめる屋台の一例。[ニュルンベルク観光局の公式コース](https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM2026_A5_Erlebniswege_Komplett_D.pdf#page=2) |
-| ![トリーア｜大聖堂前・中央広場](/assets/images/events/christmas-food/mosel.webp "AI生成の参考画像。") | Trier | トリーア｜大聖堂前・中央広場 | モーゼルの醸造家グリューワイン | 市はMosel-Winzerglühweinを市場の地元名物として紹介しています。赤・白やブドウ品種は各屋台で確認を。写真は白の参考イメージ。[トリーア市の案内](https://www.trier.de/leben-in-trier/kultur-freizeit/konzerte-events/12656.Trierer-Weihnachtsmarkt.html) |
-| ![ハンブルク・オッテンゼンのグリューワイン屋台](/assets/images/events/christmas-food/hamburg-wine.webp "ハンブルク・オッテンゼンのグリューワイン屋台。") | Hamburg | ハンブルク｜市庁舎前・オッテンゼン | 市庁舎前はプファルツ産のビオ | 市庁舎前の歴史市では、プファルツの醸造家が手がける専用レシピのBio-Glühwein。写真は市内の別会場、オッテンゼンの屋台です。[ハンブルク市の市庁舎前案内](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092) |
-| ![ミュンヘンのイーザル門のフォイアーツァンゲンボウレ](/assets/images/events/christmas-food/muenchen-feuer.webp "ミュンヘンのイーザル門のフォイアーツァンゲンボウレ。") | München | ミュンヘン｜イーザル門 | 大鍋のフォイアーツァンゲンボウレ | イーザル門の屋台は複数品種を合わせた自家レシピ。砂糖塊にラムをしみ込ませて火をつける一杯です。マリエン広場の市場とは場所が違います。[ミュンヘン市のイーザル門案内](https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/die-muenchner-feuerzangenbowle) |
-| ![フランクフルト｜レーマー広場周辺](/assets/images/events/christmas-food/frankfurt-market.webp "フランクフルトの市場のベートマンヒェン（2025年）。") | Frankfurt am Main | フランクフルト｜レーマー広場周辺 | 温かいりんご酒 | 地元の冬の一杯はHeißer Apfelwein。ぶどうのグリューワインと並ぶ選択肢で、ベートマンヒェンも同じ広場周辺で探せます。[フランクフルト観光局の案内](https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt) |
-| ![ベルリンのKulturbrauereiにあるルチア・クリスマスマーケット](/assets/images/events/berlin-lucia-real-20261206.webp "ベルリンのKulturbrauereiにあるルチア・クリスマスマーケット。") | Berlin | ベルリン｜ルチア・クリスマスマーケット | フィンランドのグロギ | Kulturbrauereiの北欧テーマの会場。公式出店一覧に、酒入りと酒なしの自家製Glögiや、ホットビールなどが掲載されています。[ルチアの公式出店一覧](https://www.lucia-weihnachtsmarkt.de/staende/) |
-| ![ドレスデンのシュトリーツェルマルクトの飲み物屋台（2023年）](/assets/images/events/christmas-food/dresden-market.webp "ドレスデンのシュトリーツェルマルクトの飲み物屋台（2023年）。") | Dresden | ドレスデン｜シュトリーツェルマルクト | プンシュとグリューワインの屋台 | アルトマルクトの市を回りながら、グリューワインやプンシュの看板を探せます。手土産ならドレスデンのシュトレンも。[ドレスデン市の市場案内](https://striezelmarkt.dresden.de/de/) |
-| ![リューデスハイム｜諸国のクリスマスマーケット](/assets/images/events/christmas-food/ruedesheim-city.webp "リューデスハイムのカフェで出されたブランデーコーヒー。") | Rüdesheim am Rhein | リューデスハイム｜諸国のクリスマスマーケット | ワインのほか地元のブランデーコーヒー | 主催者がクリスマス市のマグを毎年案内。地元のRüdesheimer Kaffeeは、会場近くのカフェも確認できます。[リューデスハイムの主催者案内](https://www.ruedesheimer-weihnachtsmarkt.de/) |
+| ![赤と白の街の色を使ったマグ](/assets/images/events/cologne-local-market-mugs-ai-20261213.webp "AI生成の参考画像。実物のマグは公式写真で確認できます。") | Köln | ケルン｜大聖堂前・天使の市場 | 赤と白の街の色を使ったマグ | 大聖堂前の2026年版マグは、ケルンの色である赤と白を表と内側で入れ替えた2種類。屋台や人物、冬の飾りが細かく描かれています。天使の市場では3つのグリューワイン屋台を飲み比べられます。[ケルン大聖堂前の公式マグ写真](https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5) |
+| ![赤・白の醸造家グリューワイン](/assets/images/events/christmas-food/harbor-wine.webp "AI生成の参考画像。") | Kölner Hafen-Weihnachtsmarkt | ケルン｜港マーケット | 赤・白の醸造家グリューワイン | チョコレート博物館前では、醸造家が造る赤・白のグリューワインを選べます。同じ会場にホットビールや、ラムを使うフォイアーツァンゲンボウレも並びます。[ケルン港の飲食案内](https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken) |
+| ![プファルツ産のビオ・グリューワイン](/assets/images/events/christmas-food/dusseldorf-wine.webp "AI生成の参考画像。") | Düsseldorf | デュッセルドルフ｜ライン河畔 | プファルツ産のビオ・グリューワイン | ロンカリの会場はプファルツの醸造家による専用レシピ。2026年は赤・白・ロゼを扱い、会場用に作った陶器のマグでも提供されました。[醸造家とオリジナルのレシピ](https://weihnachtspromenade.de/faqs/) ／ [3種類と2026年の陶器マグ](https://duesseldorf.t-online.de/region/duesseldorf/id_101511000/weihnachtsmarkt-duesseldorf-so-wird-roncalli-s-weihnachtspromenade-am-rhein.html) |
+| ![赤はドルンフェルダー、白はミュラー・トゥルガウ](/assets/images/events/christmas-food/aachen-wine.webp "AI生成の参考画像。") | Aachen | アーヘン｜カッチュホーフ | 赤はドルンフェルダー、白はミュラー・トゥルガウ | Öcher Glühwein-Treffの赤はドルンフェルダー、白はミュラー・トゥルガウ。ブドウ品種の違いを一つの屋台で比べられます。ロゼやアルコールなしの選択肢もあります。[アーヘンの屋台と品種の公式案内](https://aachenweihnachtsmarkt.de/de/seiten/stande/oecher-gluhwein-treff-schmitz-nr-65-katschhof/) |
+| ![ブルーベリーワインと甘い香辛料](/assets/images/events/christmas-food/heidelbeer.webp "AI生成の参考画像。") | Nürnberg | ニュルンベルク｜クリストキンドレスマルクト | ブルーベリーワインと甘い香辛料 | 観光局はブルーベリーワインを使い、アニス、シナモン、クローブなどを合わせる一杯を紹介しています。市場のマグは年替わりで、丸みのある2026年版には屋台や街の名所が描かれました。[ニュルンベルクの味と年替わりマグ](https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706) ／ [歴代のマグ写真](https://www1.nordbayern.de/nuernberg/die-gluhwein-tassen-auf-dem-christkindlesmarkt-von-1990-bis-2019-1.5663273) |
+| ![モーゼルの醸造家グリューワイン](/assets/images/events/christmas-food/mosel.webp "AI生成の参考画像。") | Trier | トリーア｜大聖堂前・中央広場 | モーゼルの醸造家グリューワイン | 市が挙げる名物はモーゼルの醸造家グリューワインです。赤・白の違いに加え、屋台で造り手やブドウ品種を尋ねて選べます。画像は白の参考例です。[トリーア市の案内](https://www.trier.de/leben-in-trier/kultur-freizeit/konzerte-events/12656.Trierer-Weihnachtsmarkt.html) |
+| ![市庁舎前の市場専用レシピ](/assets/images/events/christmas-food/hamburg-bio-wine.webp "AI生成の参考画像。") | Hamburg | ハンブルク｜市庁舎前 | 市庁舎前の市場専用レシピ | 市庁舎前の歴史市では、プファルツの醸造家が市場専用に仕立てたビオ・グリューワインを提供しています。北ドイツの会場で、ドイツ南西部の造り手の一杯を味わえます。[ハンブルク市の市庁舎前案内](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092) |
+| ![ラムと焦がし砂糖で仕上げる火のパンチ](/assets/images/events/christmas-food/munich-punch.webp "AI生成の参考画像。") | München | ミュンヘン｜イーザル門 | ラムと焦がし砂糖で仕上げる火のパンチ | イーザル門のフォイアーツァンゲンボウレは複数品種を合わせた赤をベースに、ラムをしみ込ませた砂糖を炎で溶かして仕上げます。スパイスにラムと焦がし砂糖が加わる飲み物です。[ミュンヘン市のイーザル門案内](https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/die-muenchner-feuerzangenbowle) |
+| ![温かいりんご酒と、金模様の年替わりマグ](/assets/images/events/christmas-food/frankfurt-applewine.webp "AI生成の参考画像。実物のマグは公式写真で確認できます。") | Frankfurt am Main | フランクフルト｜レーマー広場周辺 | 温かいりんご酒と、金模様の年替わりマグ | 地元の一杯、Heißer Äpplerは、発酵させたりんご酒を温めたもの。2026年のマグは黒い外側に、りんご酒の伝統的なグラスを連想させる金の格子模様。内側は赤でした。[フランクフルト公式のマグ写真](https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt/gluehweintassen-galerie) |
+| ![北欧のグロギを酒あり・なしで](/assets/images/events/berlin-food-glogi-ai-20261206.webp "AI生成の参考画像。") | Berlin | ベルリン｜ルチア・クリスマスマーケット | 北欧のグロギを酒あり・なしで | ルチアの市場ではフィンランドのGlögiやスウェーデンのGlöggを探せます。自家製の酒入り・酒なしを扱う屋台や、ベリー系のお酒を扱う北欧屋台もあります。[ルチアの公式出店一覧](https://www.lucia-weihnachtsmarkt.de/staende/) |
+| ![プラム人形のモチーフを使ったマグ](/assets/images/events/christmas-food/dresden-wine.webp "AI生成の参考画像。実物のマグは公式写真で確認できます。") | Dresden | ドレスデン｜シュトリーツェルマルクト | プラム人形のモチーフを使ったマグ | 2026年の収集用マグはベージュ地。ザクセンの干しプラム人形、煙突掃除人のプフラウメントッフェルが描かれ、取っ手に小さな手袋が付いています。[ドレスデンの2026年版マグ写真](https://www.striezeltaler.de/produkt/original-dresdner-striezeltasse-2026/) |
+| ![参加屋台で使う年替わりの記念マグ](/assets/images/events/christmas-food/ruedesheim-wine.webp "AI生成の参考画像。") | Rüdesheim am Rhein | リューデスハイム｜諸国のクリスマスマーケット | 参加屋台で使う年替わりの記念マグ | 諸国のクリスマスマーケットでは年ごとにマグを新調。参加する飲み物屋台で醸造家のグリューワインやキンダープンシュを入れてもらえます。画像は白を選んだ場合の参考例です。[リューデスハイムの2026年版マグ写真](https://www.ruedesheimer-weihnachtsmarkt.de/ruedesheimer-gluehweintasse-2026/) |
 
-今季のマグの写真・デザインは主催者のページへ。 [ケルン大聖堂前の公式ハイライト（2026年版PDF）](https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5) ／ [リューデスハイムの公式案内](https://www.ruedesheimer-weihnachtsmarkt.de/)
-
-ワインの表示やアルコールの違いは[グリューワインの詳しいガイド](/germany/ja/events/columns/gluehwein-christmas-market-guide/)で確認できます。
+:::article-card gluehwein-christmas-market-guide
 
 ## 注文のドイツ語とカップの保証金
-
-| 屋台で言うドイツ語 | 意味 |
-| --- | --- |
-| Eine Bratwurst im Brötchen, bitte. | 焼きソーセージのパン挟みを一つください。 |
-| Einen weißen Glühwein ohne Schuss, bitte. | 白のグリューワインを、追加のお酒なしで一杯ください。 |
-| Das Apfelmus bitte separat. | りんごのピューレは別添えでお願いします。 |
-| Gibt es eine Allergenliste? | アレルゲンの一覧はありますか？ |
-| Ist das ohne Speck oder Fleischbrühe? | ベーコンや肉のだしは入っていませんか？ |
-| Hat der Punsch 0,0 Prozent Alkohol? | このプンシュのアルコール分は0.0%ですか？ |
-| Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
-| Kann ich mit Karte zahlen? | カードで払えますか？ |
 
 Pfandは代金とは別のカップ保証金です。たとえば一杯5 €、保証金4 €なら受け取り時は9 €。指定場所でカップを返すと4 €が戻ります。チップやレシートが必要な屋台もあるため、注文時に返却先と一緒に確認してください。
 
 肉を避ける場合は、シュプフヌーデルンのベーコンや、スープのだしも確認を。屋台を選ぶときは、ベジタリアンならvegetarisch、動物性食品を避けるならveganの表示が目印です。
 
-[音声付きで練習できる屋台の注文フレーズ](/germany/ja/learn-german/christmas-market-phrases/)
+屋台で使うドイツ語
+
+:::cologne-phrases
+Eine Bratwurst im Brötchen, bitte. | 焼きソーセージのパン挟みを一つください。 | 5be73d8ba4188716e0c3f4aaa9adcedc
+Für mich einen weißen Glühwein, bitte. | 白のグリューワインを一杯ください。 | 6d18acb624aac95022f2f507a34a3507
+Ohne Schuss, bitte. | 追加のお酒は入れないでください。 | de732f32f1727215083497372089c4ef
+Eine Portion Reibekuchen mit Apfelmus, bitte. | りんごのピューレ付きのライベクーヘンを一人前ください。 | 33c85229b2fe35b9fe59154c1c78df85
+Kann ich die Allergeninformationen sehen? | アレルゲン情報を見せてもらえますか？ | 9a02a69ee8f147e85ad7cfc26026516d
+Ist der Kinderpunsch komplett alkoholfrei? | キンダープンシュは完全にアルコールなしですか？ | 461cfd338b21366f6e0d918cf10372a9
+Kann ich mit Karte zahlen? | カードで払えますか？ | 5939fe3a1a2429542062388319cbb618
+Wie hoch ist das Pfand pro Tasse? | カップ1個の保証金はいくらですか？ | 1be22b09dc2a496312c94a88bc25bebb
+Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ | f4795bb9271c7e616de2cc40201cf7d4
+:::
+
+注文やカップの返却は、音声付きの実践会話で練習できます。
+
+:::article-card christmas-market-phrases
 
 ## 食べ歩き予算の参考例
 
@@ -247,18 +283,4 @@ Pfandは代金とは別のカップ保証金です。たとえば一杯5 €、�
 
 ケルン港の価格例なら、ソーセージパンとサーモンパンを一つずつ買い、アーモンド100 gを分けると二人で20 €。一杯5 €のグリューワインを二つ足すと飲食代は30 €で、別途、一杯5 €の保証金も払う場合は注文時に計40 €です。
 
-- [WDRのNRW州の屋台価格調査](https://www1.wdr.de/wirtschaft/weihnachtsmaerkte-gluehwein-preise-nrw-100.html)
-- [t-onlineのケルン港取材](https://koeln.t-online.de/region/koeln/id_101534622/weihnachtsmarkt-am-schokoladenmuseum-in-koeln-preise-steigen.html)
-- [t-onlineのデュッセルドルフ取材](https://duesseldorf.t-online.de/region/duesseldorf/id_101537052/weihnachtsmarkt-in-duesseldorf-gluehwein-fuenf-euro-doch-es-gibt-ausnahmen.html)
-
-## 出店一覧と街別ガイド
-
-掲載内容は、主催者の出店一覧、市や観光局の案内を2026年12月14日に確認して整理しました。会場の場所や開催日、今年の出店情報は各街のガイドから確認できます。
-
-- [ドイツのクリスマスマーケット特集](/germany/ja/events/germany-christmas-markets-2026/)
-- [ケルン](/germany/ja/events/cologne-christmas-markets-2026-guide/)
-- [デュッセルドルフ](/germany/ja/events/christmas-markets-duesseldorf/)
-- [アーヘン](/germany/ja/events/aachen-christmas-market-2026-guide/)
-- [ニュルンベルク](/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/)
-- [ドレスデン](/germany/ja/events/dresden-striezelmarkt-2026-guide/)
-- [シュトゥットガルト](/germany/ja/events/stuttgart-christmas-market-2026-guide/)
+出店やメニューは会場・年・日によって変わります。訪問前に、記事末尾の主催者案内や各街のガイドをご確認ください。

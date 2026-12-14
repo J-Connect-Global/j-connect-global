@@ -3601,6 +3601,259 @@
       "files": [
         "/assets/images/events/christmas-food/zimtsterne.webp"
       ]
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/rothenburg.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Christmas_market.JPG",
+      "author": "Mosquitivy",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/heidelberg.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campus_Altstadt_Universit%C3%A4tsplatz_Heidelberg_Weihnachtsmarkt_bei_Vollmond.JPG",
+      "author": "Ribax (Diskussion) 08:40, 1. Aug. 2014 (CEST)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/ravenna.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Viadukt_Ravennaschlucht_mit_Weihnachtsmarkt_10.jpg",
+      "author": "Andreas Schwarzkopf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/leipzig.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leipzig-WeihnachstMarkt-Rathaus-und-Markt-vNW-D03090%2B4-pCOA2-16-12-2019-1640.jpg",
+      "author": "Joachim Köhler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/erfurt.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erfurt-Domplatz-Weihnachtsmarkt-3.jpg",
+      "author": "Dguendel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/reims.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_noel_reims_hautes_promenades_152658.jpg",
+      "author": "G.Garitan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/colmar.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl,_place_Jeanne_d%27Arc_(Colmar)_(1).jpg",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/salzburg.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Altstadt_-_Domplatz_Christkindlmarkt_-_2023_12_12-6.jpg",
+      "author": "Eweht",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/vienna.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wien,_Christkindlmarkt_am_Rathausplatz_2018_(3).jpg",
+      "author": "Palickap",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/prague.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Prague_2021_04.jpg",
+      "author": "Helena Melezínková",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/krumlov.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C4%8Cesk%C3%BD_Krumlov_-_N%C3%A1m%C4%9Bst%C3%AD_Svornosti_-_View_SSW.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/valkenburg.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gemeentegrot_Valkenburg,_Kerstmarkt_2012_-_panoramio_(5).jpg",
+      "author": "Gimo61",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/antwerp.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stadhuis_Antwerpen_tijdens_kerstmarkt_2025.jpg",
+      "author": "ItsNyoty",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/brussels.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brussels_-_Christmas_Market_2009_(4255921205).jpg",
+      "author": "William Murphy from Dublin, Ireland",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/montreux.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pere_noel_Montreux.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/basel.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Advent_in_Basel-Weihnachtsmarkt_-_panoramio.jpg",
+      "author": "Pierre  Likissas",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/lucerne.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Luzern_Franziskanerplatz_1.jpg",
+      "author": "Paebi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/helsinki.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Helsinki_christmas_market_-_20241130_-_04.jpg",
+      "author": "AleWi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/copenhagen.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_at_Tivoli,_Copenhagen_(23309014673).jpg",
+      "author": "Maria  Eklind",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/paris.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grande_roue_des_Tuileries,_Paris_2_August_2015_001.jpg",
+      "author": "Norio NAKAYAMA from saitama, japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/bern.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waisenhausplatz,_Berne_Suisse.jpg",
+      "author": "Cactus0625",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/budapest.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:De%C3%A1k_Ferenc_utca,_Budapest_Christmas_Market_2012_(8227168833).jpg",
+      "author": "Top Budapest",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-muensterplatz-market-2007.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_%282007%29.jpg",
+      "author": "Helmut Wessels (Confessio)",
+      "license": "Public Domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。"
     }
   ]
 }

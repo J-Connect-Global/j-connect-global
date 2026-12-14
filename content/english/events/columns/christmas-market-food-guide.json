@@ -411,7 +411,6 @@
   "一部の専門屋台": "Selected specialist stalls",
   "北欧系・テーマ型の市場": "Nordic and themed markets",
   "会場による": "Varies by market",
-  "会場でしか出会えないメニュー": "Market-specific specialities",
   "季節の焼き菓子は菓子店でも買えます。特定の会場と結びついた品を目当てにする場合は、主催者の最新の出店一覧を見てから行くと探しやすくなります。": "Seasonal baked goods also turn up at local bakeries. For items tied to a particular market, check the organiser’s current stall list before setting off.",
   "大聖堂型ワッフル": "Cathedral-shaped waffle",
   "ノイマルクトでCafé Rieseが出す、大聖堂をかたどったワッフル。": "Look for Café Riese’s cathedral-shaped waffle at Neumarkt.",
@@ -550,5 +549,7 @@
   "ベルリンのKulturbrauereiにあるルチア・クリスマスマーケット": "The Lucia Christmas Market at Berlin’s Kulturbrauerei.",
   "／ 作者：Jacquesverlaeken ／ 利用条件：": "/ Author: Jacquesverlaeken / Licence:",
   "リューデスハイムのカフェで出されたブランデーコーヒー。": "Brandy coffee served at a café in Rüdesheim.",
-  "公式プレス写真（編集・報道用途）": "Official press photograph (editorial use)"
+  "公式プレス写真（編集・報道用途）": "Official press photograph (editorial use)",
+  "会場の名物と限定メニュー": "Market specialities and exclusives",
+  "Café Rieseの名物で、ノイマルクトの天使の市場でも買えます。大聖堂の尖塔の形が目印。": "A Café Riese speciality, also sold at Neumarkt’s Market of Angels. Look for the shape of the cathedral’s two spires."
 }

@@ -183,13 +183,13 @@ official_sources:
 | ![ビール](/assets/images/events/christmas-food/beer.webp) | Bier | ビール | 会場による | グリューワインの屋台とは別に、冷たい地ビールや瓶ビールを置く市場も。ケルンでは地元のKölschの表記も探せます。 |
 | ![りんごの炭酸割り・炭酸飲料](/assets/images/events/christmas-food/soda.webp "AI生成の参考画像。") | Apfelschorle / Limonade | りんごの炭酸割り・炭酸飲料 | 会場による | 炭酸水でりんごジュースを割ったApfelschorleや、Limonadeなどの清涼飲料を扱う屋台もあります。写真はりんごの炭酸割り。 |
 
-## 会場でしか出会えないメニュー
+## 会場の名物と限定メニュー
 
 季節の焼き菓子は菓子店でも買えます。特定の会場と結びついた品を目当てにする場合は、主催者の最新の出店一覧を見てから行くと探しやすくなります。
 
 | 料理写真 | 看板の名前 | 料理・飲み物 | 見かける場所・時期 | 特徴 |
 | --- | --- | --- | --- | --- |
-| ![大聖堂型ワッフル](/assets/images/events/cologne-local-cathedral-waffle-ai-20261213.webp "AI生成の参考画像。") | Kölner Dom-Waffel | 大聖堂型ワッフル | ケルン・天使の市場 | ノイマルクトでCafé Rieseが出す、大聖堂をかたどったワッフル。[天使の市場の飲食案内](https://www.markt-der-engel.de/) |
+| ![大聖堂型ワッフル](/assets/images/events/cologne-local-cathedral-waffle-ai-20261213.webp "AI生成の参考画像。") | Kölner Dom-Waffel | 大聖堂型ワッフル | ケルン・天使の市場 | Café Rieseの名物で、ノイマルクトの天使の市場でも買えます。大聖堂の尖塔の形が目印。[天使の市場の飲食案内](https://www.markt-der-engel.de/) |
 | ![チョコレート入りソーセージ](/assets/images/events/cologne-local-chocolate-bratwurst-ai-20261213.webp "AI生成の参考画像。") | Schokoladenbratwurst | チョコレート入りソーセージ | ケルン港・出店例 | チョコレート博物館前のHafen-Grillが2026年に限定販売。翌年以降の取り扱いは主催者案内で確認できます。[港マーケットの飲食案内](https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken) |
 
 ## グリューワインを都市と会場で飲み比べる

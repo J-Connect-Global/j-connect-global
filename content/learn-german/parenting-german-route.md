@@ -3,7 +3,7 @@ id: "G016"
 title: "子育て世帯向けドイツ語ルート"
 slug: "parenting-german-route"
 category: "学習ルート"
-summary: "Kita、学校、病院、子どもの日常会話で使う表現を、子育て世帯向けに読む順番で整理します。"
+summary: "Kita・学校への欠席、早迎え、問い合わせ、持ち物や返信期限の確認、小児科の電話予約を場面別に練習します。"
 status: "published"
 published: true
 published_at: "2026-06-20"
@@ -11,7 +11,7 @@ last_verified: "2026-07-16"
 tags: ["子育て","Kita","A2"]
 canonical_url: "/germany/ja/learn-german/parenting-german-route/"
 image_caption: "AI生成の編集イメージ。ドイツの家庭で朝の通園や学校の準備をする親子。"
-updated_at: "2026-06-20"
+updated_at: "2026-12-15"
 image: "/assets/img/learn-german/parenting-german-route.webp"
 image_alt: "ドイツの家庭で朝の通園や学校の準備をする親子"
 image_credit: "J-Connect"
@@ -19,29 +19,79 @@ image_credit: "J-Connect"
 
 # 子育て世帯向けドイツ語ルート
 
-この記事は、ドイツで子育てする家庭が、保育、学校、病院、家庭外の会話に必要なドイツ語を学ぶ順番を示します。子どもの生活に直結する場面から始め、問い合わせ、体調説明、日常会話へ段階的に広げます。限られた学習時間でも、次に必要な表現を選べるルートです。
-
-## このルートでできるようになること
-
-- Kitaや学校に空き状況、見学、必要書類を問い合わせられる
-- 子どもの体調や予定変更を短く説明できる
-- 病院予約や電話連絡で聞き返しながら進められる
-
-![ドイツの家庭で子どもの通園や学校の準備をする親子](/assets/images/learn-german/parenting-german-route-scene-20261202.webp "AI生成の編集イメージ。ドイツの家庭で子どもの通園や学校の準備をする親子。")
+朝、子どもが熱を出し、Kitaに休みを伝えたい。あるいは、これから園を探すために、空きや見学について聞いてみたい。子育て中に必要なドイツ語を場面別に選べるルートです。急いでいる方は今日の用事から、通園を準備する方は入園・入学前の問い合わせから始めてください。
 
 ## 読む順番
 
-1. [Kita・学校への問い合わせで使うドイツ語フレーズ](/germany/ja/learn-german/kita-school-inquiry-phrases/)
-2. [子育て・育児で使うドイツ語](/germany/ja/learn-german/parenting-phrases/)
-3. [病院予約の電話で使うドイツ語](/germany/ja/learn-german/hospital-phrases/)
-4. [電話でよく使うドイツ語](/germany/ja/learn-german/telephone-phrases/)
-5. 保護者面談、学校からの連絡、習い事の表現は今後追加
+:::article-info
+| 今日の用事 | 最初の練習 | 関連教材 |
+| --- | --- | --- |
+| 欠席・早迎えを伝える | 日付・時刻・必要な対応だけ伝える。 | [子育て・育児のドイツ語](/germany/ja/learn-german/parenting-phrases/) |
+| 入園・入学前の問い合わせ | 空き状況、見学、書類を確認する。 | [Kita・学校への問い合わせ](/germany/ja/learn-german/kita-school-inquiry-phrases/) |
+| 小児科を予約する | 用件、症状、予約日時を短く確認する。 | [病院予約の電話](/germany/ja/learn-german/hospital-phrases/) |
+| 電話を聞き返す | 聞き取れなかった部分をもう一度言ってもらう。 | [電話のドイツ語](/germany/ja/learn-german/telephone-phrases/) |
+:::
 
-## 関連する生活ガイド
+## 毎週使える3つの型
 
-- [Kita探しの基本：U3・Tagesmutter・Großtagespflege](/germany/ja/living/kita-u3-tagesmutter-guide/)
-- [ドイツで妊娠・出産したときの基本手続き](/germany/ja/living/pregnancy-birth-germany/)
-- [ドイツの健康保険の基本](/germany/ja/living/health-insurance-guide/)
+![ドイツの家庭で子どもの通園や学校の準備をする親子](/assets/images/learn-german/parenting-german-route-scene-20261202.webp "AI生成の編集イメージ。ドイツの家庭で子どもの通園や学校の準備をする親子。")
+
+:::article-info
+| 今日の連絡 | ドイツ語の例 | 意味 |
+| --- | --- | --- |
+| 欠席 | Mein Kind kann heute leider nicht kommen. | 子どもは今日はお休みします。 |
+| 理由も添える | Meine Tochter kann heute leider nicht kommen, weil sie Fieber hat. | 娘は発熱のため、今日はお休みします。 |
+| 持ち物 | Muss ich noch etwas mitbringen? | ほかに何か持っていく必要がありますか？ |
+| 早迎え | Ich hole mein Kind heute schon um 14 Uhr ab. | 今日は14時に迎えに行きます。 |
+:::
+
+事情を詳しく書く必要はありません。欠席日、迎えに来る人、時刻が明確なら、相手が必要な対応を判断しやすくなります。施設からの個別の連絡方法・必要事項はその施設に確認してください。
+
+*Können Sie mir bitte sagen, ob ich noch etwas mitbringen muss?*
+
+ほかに必要な持ち物があるか教えていただけますか？
+
+*Ich möchte kurz Bescheid geben, dass ich meine Tochter heute früher abhole.*
+
+本日は娘を早めに迎えに行くことをお知らせします。時刻が決まっている場合は付け加えましょう。
+
+## 連絡帳・メールを読む手順
+
+以下はJ-Connect編集部が作った架空の遠足案内です。本物の施設からのお知らせではありません。日付・返信期限・持ち物・返事の方法を別々に探す練習に使います。
+
+Am Freitag, den 20. November, machen wir einen Ausflug. Bitte bringen Sie eine Trinkflasche und wetterfeste Kleidung mit. Geben Sie uns bitte bis Mittwoch, den 18. November, per E-Mail Bescheid, ob Ihr Kind teilnimmt.
+
+:::article-info
+| 確認の問い | 探す内容 | 架空のお知らせの答え |
+| --- | --- | --- |
+| Wann? | 行事の日 | 11月20日（金） |
+| Bis wann? | 返信の締切 | 11月18日（水） |
+| Was mitbringen? | 持ち物 | 水筒と天候に合う服装 |
+| Muss ich antworten? | 返信が必要か | 参加するかメールで連絡する。 |
+:::
+
+まず3つの質問を声に出し、締切も別に探してください。
+
+`Wann? Was mitbringen? Muss ich antworten?`
+
+連絡帳・画面に名前や個人情報がある場合は、外部サービスにそのまま送らないでください。同意書、医療上の指示、緊急連絡先などは意味を推測して記入せず、施設の担当者や通訳支援に確認しましょう。
+
+## このルートでできるようになること
+
+:::article-info
+| 場面 | 練習する一言 |
+| --- | --- |
+| 園探し | Haben Sie derzeit freie Plätze? |
+| 見学の相談 | Könnten wir einen Besichtigungstermin vereinbaren? |
+| 電話予約 | Ich möchte einen Termin für mein Kind vereinbaren. |
+| 日時を確認 | Habe ich richtig verstanden: Donnerstag um neun Uhr? |
+:::
+
+電話では子どもの受診について、受付に必要な情報を確認してください。このページは語学練習であり、診断や医療上の判断をするための記事ではありません。
+
+## 次に進むステップ
+
+今日は一つの場面だけを選び、日付・時刻・用件を変えて口に出す練習をしましょう。30分は最初の自習の目安で、園探しや手続きの所要時間ではありません。保護者面談や習い事についての詳しい表現は今後追加予定です。
 
 ## 使える教材・リソース
 
@@ -49,22 +99,8 @@ image_credit: "J-Connect"
 - [DW・Nicos Wegとは？無料でドイツ語を学べるオンライン教材](/germany/ja/learn-german/dw-nicos-weg-guide/)
 - [VHSとは？ドイツで通える市民講座のドイツ語コース](/germany/ja/learn-german/vhs-german-course-guide/)
 
-## 次に進むステップ
+## 関連する生活ガイド
 
-メールと電話の基本が固まったら、子どもの状況を一文で説明する練習を増やしてください。病院、Kita、学校で同じ型を使い回せます。
-
-## 毎週使える3つの型
-
-**欠席連絡:** *Mein Kind kann heute leider nicht kommen, weil sie Fieber hat.*
-
-**確認:** *Können Sie mir bitte sagen, ob ich noch etwas mitbringen muss?*
-
-**共有:** *Ich möchte kurz Bescheid geben, dass ich meine Tochter heute früher abhole.*
-
-この三つを、Kita、学校、習い事、診療所の場面に入れ替えて練習します。子どもの病状や家庭状況を必要以上に詳しく書かず、欠席日・迎えの時間・必要な対応だけを明確にする方が伝わります。
-
-## 連絡帳・メールを読む手順
-
-学校やKitaの連絡は、最初に日付、締切、持ち物、返信が必要かを印で確認します。分からない文は、そのまま貼り付けて翻訳に頼る前に、`Wann? Was mitbringen? Muss ich antworten?` の三点を確認します。個人情報が含まれる画面や連絡帳を外部サービスに送らないよう注意してください。
-
-緊急連絡先、医療上の指示、同意書は、言い回しが不安でも自己判断で記入せず、施設の担当者または通訳支援に確認します。[病院予約の電話で使うドイツ語](/germany/ja/learn-german/hospital-phrases/)の復唱フレーズは、子どもの受診にも使えます。
+- [Kita探しの基本：U3・Tagesmutter・Großtagespflege](/germany/ja/living/kita-u3-tagesmutter-guide/)
+- [ドイツで妊娠・出産したときの基本手続き](/germany/ja/living/pregnancy-birth-germany/)
+- [ドイツの健康保険の基本](/germany/ja/living/health-insurance-guide/)

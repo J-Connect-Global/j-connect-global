@@ -24,7 +24,7 @@
     if (typeof dialog.showModal !== 'function') return;
     const images = [...document.querySelectorAll('img.article-hero-image,.article-body img')].filter(img =>
       img.alt.trim() && sourceOf(img) && !img.hasAttribute('tabindex') &&
-      !img.closest('a,button,[role="button"],[role="link"],.learn-dialogue-character,[data-conversation-id]')
+      !img.closest('a,button,[role="button"],[role="link"],.learn-dialogue-character,[data-conversation-id],.christmas-atlas-card--linked')
     );
     const triggers = [...new Set([...links,...images])];
     if (!triggers.length) return;

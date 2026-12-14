@@ -44,11 +44,58 @@
           25,
           -18
         ],
-        "oldAnchor": "1-デュッセルドルフ-仕事帰りに木の屋台をのぞく"
+        "oldAnchor": "1-デュッセルドルフ-仕事帰りに木の屋台をのぞく",
+        "region": "nrw",
+        "scheduleVenue": 3
+      },
+      {
+        "id": "neuss",
+        "number": 2,
+        "name": [
+          "ノイス",
+          "Neuss"
+        ],
+        "area": [
+          "NRW",
+          "North Rhine-Westphalia"
+        ],
+        "venue": [
+          "Münsterplatz",
+          "Münsterplatz"
+        ],
+        "coordinates": [
+          6.693,
+          51.199
+        ],
+        "dates": [
+          "11-18",
+          "12-23"
+        ],
+        "highlight": [
+          "クィリヌス教会前の市と、近くの冬の広場",
+          "A market by the minster and a nearby winter village"
+        ],
+        "access": [
+          "Neuss Hbfから中心部へ。年末年始は別会場のWinterzauberをチェックできます。",
+          "Walk from Neuss Hbf into the centre. For late December and early January, check the separate Winterzauber event."
+        ],
+        "note": [
+          "月〜木11〜20時、金・土11〜21時、日12〜20:30",
+          "Mon–Thu 11:00–20:00, Fri–Sat 11:00–21:00, Sun 12:00–20:30"
+        ],
+        "official": "https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/",
+        "photo": "/assets/images/events/neuss-muensterplatz-market-2007.webp",
+        "guide": "events/neuss-christmas-markets-2026-guide",
+        "offset": [
+          -19,
+          -29
+        ],
+        "region": "nrw",
+        "scheduleVenue": 1
       },
       {
         "id": "cologne",
-        "number": 2,
+        "number": 3,
         "name": [
           "ケルン",
           "Cologne"
@@ -82,17 +129,23 @@
           "Sun–Wed 11:00–21:00, Thu–Fri 11:00–22:00, Sat 10:00–22:00"
         ],
         "official": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/",
-        "photo": "/assets/img/events/cologne-christmas-markets-2026-guide.webp",
+        "photo": "/assets/images/editorial/cologne-christmas-market.webp",
         "guide": "events/cologne-christmas-markets-2026-guide",
         "offset": [
           17,
           15
         ],
-        "oldAnchor": "2-ケルン-列車を降りてすぐ-光の天蓋の下へ"
+        "oldAnchor": "2-ケルン-列車を降りてすぐ-光の天蓋の下へ",
+        "region": "nrw",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ケルン大聖堂前のツリーと、金色に照らされた屋台",
+          "The tree and brightly lit stalls beside Cologne Cathedral"
+        ]
       },
       {
         "id": "aachen",
-        "number": 3,
+        "number": 4,
         "name": [
           "アーヘン",
           "Aachen"
@@ -132,11 +185,13 @@
           -11,
           14
         ],
-        "oldAnchor": "3-アーヘン-名物プリンテンを菓子店で選ぶ"
+        "oldAnchor": "3-アーヘン-名物プリンテンを菓子店で選ぶ",
+        "region": "nrw",
+        "scheduleVenue": 2
       },
       {
         "id": "frankfurt",
-        "number": 4,
+        "number": 5,
         "name": [
           "フランクフルト",
           "Frankfurt"
@@ -170,89 +225,53 @@
           "Mon–Sat 10:00–21:00, Sun 11:00–21:00"
         ],
         "official": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
-        "photo": "/assets/images/events/christmas-market-frankfurt-square.webp",
+        "photo": "/assets/images/events/frankfurt-christmas-hero-20261206.webp",
         "guide": "events/frankfurt-christmas-market-2026-guide",
-        "oldAnchor": "4-フランクフルト-マジパン菓子を手に旧市街から川へ"
+        "oldAnchor": "4-フランクフルト-マジパン菓子を手に旧市街から川へ",
+        "region": "southwest",
+        "photoAlt": [
+          "フランクフルトのレーマーベルクを埋める屋台と、夕暮れの木組みの建物",
+          "Glowing stalls and half-timbered buildings on Frankfurt’s Römerberg at dusk"
+        ]
       },
       {
-        "id": "nuremberg",
-        "number": 5,
-        "name": [
-          "ニュルンベルク",
-          "Nuremberg"
-        ],
-        "area": [
-          "バイエルン",
-          "Bavaria"
-        ],
-        "venue": [
-          "Hauptmarkt",
-          "Hauptmarkt"
-        ],
-        "coordinates": [
-          11.077,
-          49.454
-        ],
-        "dates": [
-          "11-27",
-          "12-24"
-        ],
-        "highlight": [
-          "赤白の屋台、焼きソーセージとレープクーヘン",
-          "Red-and-white stalls, grilled sausages and Lebkuchen"
-        ],
-        "access": [
-          "Lorenzkirche駅から中央広場へ。子ども連れなら、回転木馬のあるHans-Sachs-Platzの子ども市も回れます。",
-          "Walk from Lorenzkirche to the main square. Families can add the children’s market and carousel at Hans-Sachs-Platz."
-        ],
-        "note": [
-          "通常10〜21時、12/24は14時まで",
-          "Usually 10:00–21:00, until 14:00 on 24 Dec"
-        ],
-        "official": "https://www.christkindlesmarkt.de/",
-        "photo": "/assets/images/events/germany-christmas-markets-2026-1.webp",
-        "guide": "events/nuremberg-christkindlesmarkt-2026-guide",
-        "oldAnchor": "5-ニュルンベルク-赤白の屋台でフランケン地方の味を食べる"
-      },
-      {
-        "id": "dresden",
+        "id": "heidelberg",
         "number": 6,
         "name": [
-          "ドレスデン",
-          "Dresden"
+          "ハイデルベルク",
+          "Heidelberg"
         ],
         "area": [
-          "ザクセン",
-          "Saxony"
+          "バーデン＝ヴュルテンベルク",
+          "Baden-Württemberg"
         ],
         "venue": [
-          "Altmarkt・Striezelmarkt",
-          "Striezelmarkt at Altmarkt"
+          "旧市街・Universitätsplatz",
+          "Old Town and Universitätsplatz"
         ],
         "coordinates": [
-          13.738,
-          51.049
+          8.706,
+          49.411
         ],
         "dates": [
-          "11-25",
-          "12-24"
+          "11-23",
+          "12-22"
         ],
         "highlight": [
-          "シュトレンとエルツ山地の木工",
-          "Stollen and wooden crafts from the Ore Mountains"
+          "旧市街の屋台と、城を見上げるスケートリンク",
+          "Old Town stalls and an ice rink beneath the castle"
         ],
         "access": [
-          "Altmarkt停留所から広場へ。大きなクリスマスピラミッドを見てから、屋台で卓上飾りを選ぶと違いが分かります。",
-          "Start at the Altmarkt tram stop. See the large Christmas pyramid before comparing the tabletop versions at the stalls."
+          "BismarckplatzからHauptstraßeを東へ。屋台のあと、Karlsplatzのリンクへ足を延ばせます。",
+          "Follow Hauptstraße east from Bismarckplatz, then continue to the ice rink at Karlsplatz."
         ],
         "note": [
-          "通常10〜21時、12/24は14時まで",
-          "Usually 10:00–21:00, until 14:00 on 24 Dec"
+          "日〜金11〜21時、土11〜22時。リンクは1/6まで",
+          "Sun–Fri 11:00–21:00, Sat 11:00–22:00. Rink through 6 Jan"
         ],
-        "official": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt",
-        "photo": "/assets/images/events/germany-christmas-markets-2026-2.webp",
-        "guide": "events/dresden-striezelmarkt-2026-guide",
-        "oldAnchor": "6-ドレスデン-シュトレンとエルツ山地の木工を訪ねる"
+        "official": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt",
+        "photo": "/assets/images/events/christmas-atlas/heidelberg.webp",
+        "region": "southwest"
       },
       {
         "id": "stuttgart",
@@ -292,11 +311,148 @@
         "official": "https://www.stuttgarter-weihnachtsmarkt.de/",
         "photo": "/assets/images/events/christmas-market-stuttgart-square.webp",
         "guide": "events/stuttgart-christmas-market-2026-guide",
-        "oldAnchor": "7-シュトゥットガルト-屋台の屋根を見上げて歩く"
+        "oldAnchor": "7-シュトゥットガルト-屋台の屋根を見上げて歩く",
+        "region": "southwest",
+        "scheduleVenue": 1
+      },
+      {
+        "id": "ravenna",
+        "number": 8,
+        "name": [
+          "ラヴェンナ渓谷",
+          "Ravenna Gorge"
+        ],
+        "area": [
+          "黒い森",
+          "Black Forest"
+        ],
+        "venue": [
+          "Ravennaschlucht・高架橋下",
+          "Ravennaschlucht below the viaduct"
+        ],
+        "coordinates": [
+          8.046,
+          47.917
+        ],
+        "dates": [
+          "11-26",
+          "12-20"
+        ],
+        "highlight": [
+          "黒い森の渓谷で、鉄道高架橋の下に並ぶ屋台",
+          "Stalls under a railway viaduct in the Black Forest"
+        ],
+        "access": [
+          "2026年は販売分完売。公式ショップに戻り券が出る場合のみ購入できます。移動手段は券種とあわせて確認を。",
+          "The 2026 allocation is sold out. Check the official shop for returned tickets and the access options attached to each ticket."
+        ],
+        "note": [
+          "木〜日のみ、入場は日時指定",
+          "Thu–Sun only, timed admission"
+        ],
+        "official": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht",
+        "photo": "/assets/images/events/christmas-atlas/ravenna.webp",
+        "region": "southwest",
+        "weekdays": [
+          0,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "id": "rothenburg",
+        "number": 9,
+        "name": [
+          "ローテンブルク",
+          "Rothenburg ob der Tauber"
+        ],
+        "area": [
+          "バイエルン",
+          "Bavaria"
+        ],
+        "venue": [
+          "Reiterlesmarkt・Marktplatz",
+          "Reiterlesmarkt at Marktplatz"
+        ],
+        "coordinates": [
+          10.179,
+          49.377
+        ],
+        "dates": [
+          "11-20",
+          "12-23"
+        ],
+        "highlight": [
+          "城壁の内側で巡る中世の広場",
+          "Medieval squares inside the city walls"
+        ],
+        "access": [
+          "Rothenburg ob der Tauber駅から旧市街へ。市庁舎前からGrüner Markt・Kirchplatzも歩けます。",
+          "Walk from Rothenburg ob der Tauber station into the Old Town. From city hall, continue to Grüner Markt and Kirchplatz."
+        ],
+        "note": [
+          "日〜木11〜19時、金・土11〜20時",
+          "Sun–Thu 11:00–19:00, Fri–Sat 11:00–20:00"
+        ],
+        "official": "https://www.rothenburg-tourismus.de/reiterlesmarkt",
+        "photo": "/assets/images/events/christmas-atlas/rothenburg.webp",
+        "region": "bavaria",
+        "exceptions": {
+          "2026-11-22": [
+            "closed"
+          ]
+        }
+      },
+      {
+        "id": "nuremberg",
+        "number": 10,
+        "name": [
+          "ニュルンベルク",
+          "Nuremberg"
+        ],
+        "area": [
+          "バイエルン",
+          "Bavaria"
+        ],
+        "venue": [
+          "Hauptmarkt",
+          "Hauptmarkt"
+        ],
+        "coordinates": [
+          11.077,
+          49.454
+        ],
+        "dates": [
+          "11-27",
+          "12-24"
+        ],
+        "highlight": [
+          "赤白の屋台、焼きソーセージとレープクーヘン",
+          "Red-and-white stalls, grilled sausages and Lebkuchen"
+        ],
+        "access": [
+          "Lorenzkirche駅から中央広場へ。子ども連れなら、回転木馬のあるHans-Sachs-Platzの子ども市も回れます。",
+          "Walk from Lorenzkirche to the main square. Families can add the children’s market and carousel at Hans-Sachs-Platz."
+        ],
+        "note": [
+          "通常10〜21時、12/24は14時まで",
+          "Usually 10:00–21:00, until 14:00 on 24 Dec"
+        ],
+        "official": "https://www.christkindlesmarkt.de/",
+        "photo": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
+        "guide": "events/nuremberg-christkindlesmarkt-2026-guide",
+        "oldAnchor": "5-ニュルンベルク-赤白の屋台でフランケン地方の味を食べる",
+        "region": "bavaria",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ニュルンベルクの聖母教会と、中央広場に並ぶ赤白の屋台",
+          "Nuremberg’s Frauenkirche above rows of red-and-white stalls on Hauptmarkt"
+        ]
       },
       {
         "id": "munich",
-        "number": 8,
+        "number": 11,
         "name": [
           "ミュンヘン",
           "Munich"
@@ -332,11 +488,13 @@
         "official": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise",
         "photo": "/assets/img/events/munich-christmas-market-hero-20261206.webp",
         "guide": "events/munich-christmas-markets-2026-guide",
-        "oldAnchor": "8-ミュンヘン-大きなツリーの先で-小さな厩を探す"
+        "oldAnchor": "8-ミュンヘン-大きなツリーの先で-小さな厩を探す",
+        "region": "bavaria",
+        "scheduleVenue": 1
       },
       {
         "id": "hamburg",
-        "number": 9,
+        "number": 12,
         "name": [
           "ハンブルク",
           "Hamburg"
@@ -370,13 +528,19 @@
           "Usually 11:00–21:00"
         ],
         "official": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
-        "photo": "/assets/images/events/christmas-market-hamburg-square.webp",
+        "photo": "/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp",
         "guide": "events/hamburg-christmas-markets-2026-guide",
-        "oldAnchor": "9-ハンブルク-空を渡るサンタを昼下がりに待つ"
+        "oldAnchor": "9-ハンブルク-空を渡るサンタを昼下がりに待つ",
+        "region": "east",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ハンブルク市庁舎前のクリスマスマーケットで赤く輝く回転木馬",
+          "A carousel glowing red at the Christmas market outside Hamburg Town Hall"
+        ]
       },
       {
         "id": "berlin",
-        "number": 10,
+        "number": 13,
         "name": [
           "ベルリン",
           "Berlin"
@@ -410,166 +574,58 @@
           "Sun–Thu 11:00–22:00, Fri–Sat 11:00–23:00, until 18:00 on 24 Dec"
         ],
         "official": "https://www.weihnachtsmarkt-berlin.de/kontakt/",
-        "photo": "/assets/img/events/berlin-christmas-markets-2026-guide.webp",
+        "photo": "/assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206.webp",
         "guide": "events/berlin-christmas-markets-2026-guide",
-        "oldAnchor": "10-ベルリン-白いテントで工芸を楽しむ年末の一日"
+        "oldAnchor": "10-ベルリン-白いテントで工芸を楽しむ年末の一日",
+        "region": "east",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ベルリンの別会場、赤の市庁舎前の青いスケートリンクと光る観覧車",
+          "The blue-lit ice rink and Ferris wheel at Berlin’s separate Rotes Rathaus market"
+        ],
+        "photoVenue": [
+          "写真：赤の市庁舎前（別会場）",
+          "Photo: Rotes Rathaus (separate market)"
+        ]
       },
       {
-        "id": "rothenburg",
-        "number": 11,
+        "id": "erfurt",
+        "number": 14,
         "name": [
-          "ローテンブルク",
-          "Rothenburg ob der Tauber"
+          "エアフルト",
+          "Erfurt"
         ],
         "area": [
-          "バイエルン",
-          "Bavaria"
+          "テューリンゲン",
+          "Thuringia"
         ],
         "venue": [
-          "Reiterlesmarkt・Marktplatz",
-          "Reiterlesmarkt at Marktplatz"
+          "Domplatz",
+          "Domplatz"
         ],
         "coordinates": [
-          10.179,
-          49.377
+          11.024,
+          50.976
         ],
         "dates": [
-          "11-20",
-          "12-23"
-        ],
-        "highlight": [
-          "城壁の内側で巡る中世の広場",
-          "Medieval squares inside the city walls"
-        ],
-        "access": [
-          "Rothenburg ob der Tauber駅から旧市街へ。市庁舎前からGrüner Markt・Kirchplatzも歩けます。",
-          "Walk from Rothenburg ob der Tauber station into the Old Town. From city hall, continue to Grüner Markt and Kirchplatz."
-        ],
-        "note": [
-          "日〜木11〜19時、金・土11〜20時",
-          "Sun–Thu 11:00–19:00, Fri–Sat 11:00–20:00"
-        ],
-        "official": "https://www.rothenburg-tourismus.de/reiterlesmarkt",
-        "photo": "/assets/images/events/christmas-atlas/rothenburg.webp"
-      },
-      {
-        "id": "heidelberg",
-        "number": 12,
-        "name": [
-          "ハイデルベルク",
-          "Heidelberg"
-        ],
-        "area": [
-          "バーデン＝ヴュルテンベルク",
-          "Baden-Württemberg"
-        ],
-        "venue": [
-          "旧市街・Universitätsplatz",
-          "Old Town and Universitätsplatz"
-        ],
-        "coordinates": [
-          8.706,
-          49.411
-        ],
-        "dates": [
-          "11-23",
+          "11-24",
           "12-22"
         ],
         "highlight": [
-          "旧市街の屋台と、城を見上げるスケートリンク",
-          "Old Town stalls and an ice rink beneath the castle"
+          "大聖堂の階段と広場の屋台",
+          "Market stalls beneath the cathedral steps"
         ],
         "access": [
-          "BismarckplatzからHauptstraßeを東へ。屋台のあと、Karlsplatzのリンクへ足を延ばせます。",
-          "Follow Hauptstraße east from Bismarckplatz, then continue to the ice rink at Karlsplatz."
+          "Domplatz停留所から広場へ。年末のスケートは別会場のPetersberg「Winterberg」を確認してください。",
+          "Start at the Domplatz tram stop. For holiday skating, check the separate Winterberg event on Petersberg."
         ],
         "note": [
-          "日〜金11〜21時、土11〜22時。リンクは1/6まで",
-          "Sun–Fri 11:00–21:00, Sat 11:00–22:00. Rink through 6 Jan"
+          "日〜水10〜20時、木21時、金・土22時まで",
+          "Sun–Wed 10:00–20:00, Thu until 21:00, Fri–Sat until 22:00"
         ],
-        "official": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt",
-        "photo": "/assets/images/events/christmas-atlas/heidelberg.webp"
-      },
-      {
-        "id": "ravenna",
-        "number": 13,
-        "name": [
-          "ラヴェンナ渓谷",
-          "Ravenna Gorge"
-        ],
-        "area": [
-          "黒い森",
-          "Black Forest"
-        ],
-        "venue": [
-          "Ravennaschlucht・高架橋下",
-          "Ravennaschlucht below the viaduct"
-        ],
-        "coordinates": [
-          8.046,
-          47.917
-        ],
-        "dates": [
-          "11-26",
-          "12-20"
-        ],
-        "highlight": [
-          "黒い森の渓谷で、鉄道高架橋の下に並ぶ屋台",
-          "Stalls under a railway viaduct in the Black Forest"
-        ],
-        "access": [
-          "2026年は販売分完売。公式ショップに戻り券が出る場合のみ購入できます。移動手段は券種とあわせて確認を。",
-          "The 2026 allocation is sold out. Check the official shop for returned tickets and the access options attached to each ticket."
-        ],
-        "note": [
-          "木〜日のみ、入場は日時指定",
-          "Thu–Sun only, timed admission"
-        ],
-        "official": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht",
-        "photo": "/assets/images/events/christmas-atlas/ravenna.webp"
-      },
-      {
-        "id": "neuss",
-        "number": 14,
-        "name": [
-          "ノイス",
-          "Neuss"
-        ],
-        "area": [
-          "NRW",
-          "North Rhine-Westphalia"
-        ],
-        "venue": [
-          "Münsterplatz",
-          "Münsterplatz"
-        ],
-        "coordinates": [
-          6.693,
-          51.199
-        ],
-        "dates": [
-          "11-18",
-          "12-23"
-        ],
-        "highlight": [
-          "クィリヌス教会前の市と、近くの冬の広場",
-          "A market by the minster and a nearby winter village"
-        ],
-        "access": [
-          "Neuss Hbfから中心部へ。年末年始は別会場のWinterzauberをチェックできます。",
-          "Walk from Neuss Hbf into the centre. For late December and early January, check the separate Winterzauber event."
-        ],
-        "note": [
-          "市・主催者で日別時間を確認",
-          "Check the city or organiser for daily hours"
-        ],
-        "official": "https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/",
-        "photo": "/assets/images/events/neuss-muensterplatz-market-2007.webp",
-        "guide": "events/neuss-christmas-markets-2026-guide",
-        "offset": [
-          -19,
-          -29
-        ]
+        "official": "https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/",
+        "photo": "/assets/images/events/christmas-atlas/erfurt.webp",
+        "region": "east"
       },
       {
         "id": "leipzig",
@@ -607,48 +663,97 @@
           "Usually 11:00–21:00, Fri–Sat until 22:00. Until 20:00 on 22–23 Dec"
         ],
         "official": "https://www.leipzig.travel/entdecken/weihnachten-in-leipzig-region",
-        "photo": "/assets/images/events/christmas-atlas/leipzig.webp"
+        "photo": "/assets/images/events/christmas-atlas/leipzig.webp",
+        "region": "east",
+        "exceptions": {
+          "2026-12-22": [
+            "short",
+            "11:00–20:00"
+          ],
+          "2026-12-23": [
+            "short",
+            "11:00–20:00"
+          ]
+        }
       },
       {
-        "id": "erfurt",
+        "id": "dresden",
         "number": 16,
         "name": [
-          "エアフルト",
-          "Erfurt"
+          "ドレスデン",
+          "Dresden"
         ],
         "area": [
-          "テューリンゲン",
-          "Thuringia"
+          "ザクセン",
+          "Saxony"
         ],
         "venue": [
-          "Domplatz",
-          "Domplatz"
+          "Altmarkt・Striezelmarkt",
+          "Striezelmarkt at Altmarkt"
         ],
         "coordinates": [
-          11.024,
-          50.976
+          13.738,
+          51.049
         ],
         "dates": [
-          "11-24",
-          "12-22"
+          "11-25",
+          "12-24"
         ],
         "highlight": [
-          "大聖堂の階段と広場の屋台",
-          "Market stalls beneath the cathedral steps"
+          "シュトレンとエルツ山地の木工",
+          "Stollen and wooden crafts from the Ore Mountains"
         ],
         "access": [
-          "Domplatz停留所から広場へ。年末のスケートは別会場のPetersberg「Winterberg」を確認してください。",
-          "Start at the Domplatz tram stop. For holiday skating, check the separate Winterberg event on Petersberg."
+          "Altmarkt停留所から広場へ。大きなクリスマスピラミッドを見てから、屋台で卓上飾りを選ぶと違いが分かります。",
+          "Start at the Altmarkt tram stop. See the large Christmas pyramid before comparing the tabletop versions at the stalls."
         ],
         "note": [
-          "日〜水10〜20時、木21時、金・土22時まで",
-          "Sun–Wed 10:00–20:00, Thu until 21:00, Fri–Sat until 22:00"
+          "通常10〜21時、12/24は14時まで",
+          "Usually 10:00–21:00, until 14:00 on 24 Dec"
         ],
-        "official": "https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/",
-        "photo": "/assets/images/events/christmas-atlas/erfurt.webp"
+        "official": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt",
+        "photo": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+        "guide": "events/dresden-striezelmarkt-2026-guide",
+        "oldAnchor": "6-ドレスデン-シュトレンとエルツ山地の木工を訪ねる",
+        "region": "east",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ドレスデンのアルトマルクトを埋めるシュトリーツェルマルクトの屋台とツリー",
+          "Stalls and the Christmas tree of Dresden’s Striezelmarkt filling Altmarkt"
+        ]
       }
     ],
-    "previousBudgetId": "予算の立て方と-クリスマス後の行き先"
+    "previousBudgetId": "予算の立て方と-クリスマス後の行き先",
+    "regions": [
+      {
+        "id": "nrw",
+        "name": [
+          "ノルトライン＝ヴェストファーレン州",
+          "North Rhine-Westphalia"
+        ]
+      },
+      {
+        "id": "southwest",
+        "name": [
+          "ヘッセン・南西部",
+          "Hesse and the south-west"
+        ]
+      },
+      {
+        "id": "bavaria",
+        "name": [
+          "バイエルン州",
+          "Bavaria"
+        ]
+      },
+      {
+        "id": "east",
+        "name": [
+          "北部・東部",
+          "North and east"
+        ]
+      }
+    ]
   },
   "europe-christmas-markets-2026": {
     "map": "europe",

@@ -146,38 +146,6 @@
   font-size: .84rem;
 }
 
-.cologne-source-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: .75rem;
-}
-
-.cologne-source-group {
-  padding: .75rem .8rem;
-  border: 1px solid var(--jc-line);
-  border-radius: .55rem;
-  background: var(--color-card-bg, #fff);
-}
-
-.cologne-source-group h3 {
-  font-size: .95rem;
-}
-
-.cologne-source-group li {
-  font-size: .85rem;
-  overflow-wrap: anywhere;
-}
-
-.cologne-source-group li a {
-  font-weight: 600;
-}
-
-.cologne-timeline-november-label { border-color: var(--jc-line); }
-
-@media (max-width: 700px) {
-  .cologne-source-grid { grid-template-columns: 1fr; }
-}
-
 .cologne-phrase-source,
 .cologne-phrase-translation {
   max-width: 100%;

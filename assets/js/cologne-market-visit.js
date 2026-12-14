@@ -34,12 +34,13 @@
     const body = chart.tBodies[0];
     if (body.rows.length) return;
 
+    const national = schedule.hasAttribute('data-atlas-schedule');
     const english = document.documentElement.lang === 'en';
     const locale = english ? 'en-GB' : 'ja-JP';
     const dayMs = 86_400_000;
     const dayNumber = iso => Date.parse(iso + 'T00:00:00Z') / dayMs;
-    const periods = JSON.parse(schedule.dataset.cologneSchedule).map(({ start, end, closed, opensAt }) => ({
-      start: dayNumber(start), end: dayNumber(end), closures: closed.map(dayNumber), opensAt
+    const periods = JSON.parse(schedule.dataset.cologneSchedule).map(({ start, end, closed, opensAt, exceptions = [] }) => ({
+      start: dayNumber(start), end: dayNumber(end), closures: closed.map(dayNumber), opensAt, exceptions
     }));
     const first = Math.min(...periods.map(period => period.start));
     const last = Math.max(...periods.map(period => period.end));
@@ -49,6 +50,7 @@
     const days = Array.from({ length: visibleDays }, (_, index) => new Date((monday + index) * dayMs));
     const totensonntagDate = '2026-11-22';
     const totensonntag = dayNumber(totensonntagDate);
+    const afterChristmas = dayNumber(totensonntagDate.slice(0, 4) + '-12-26');
     const christmas = [...new Set(periods.flatMap(period => period.closures))].filter(day => {
       const date = days[day - monday];
       return date.getUTCMonth() === 11 && [24, 25].includes(date.getUTCDate());
@@ -68,9 +70,9 @@
       closed.setAttribute('aria-hidden', 'true');
     }
 
-    function addExceptionMarker(track, type, symbol, label) {
+    function addExceptionMarker(track, type, symbol, label, day = totensonntag) {
       const marker = add(track, 'span', `cologne-timeline-marker cologne-timeline-marker--${type}`, symbol);
-      marker.style.gridColumn = position(totensonntag);
+      marker.style.gridColumn = position(day);
       marker.title = label;
       marker.setAttribute('role', 'img');
       marker.setAttribute('aria-label', label);
@@ -126,35 +128,46 @@
     }
 
     if (christmas.length) {
-      const label = add(weeks, 'span', 'cologne-timeline-holiday-label', english ? 'Closed 24–25 Dec' : '12/24・25 休業');
+      const text = national ? (english ? 'Christmas dates' : 'クリスマス前後') : (english ? 'Closed 24–25 Dec' : '12/24・25 休業');
+      const label = add(weeks, 'span', 'cologne-timeline-holiday-label', text);
       label.style.left = `${(position(christmas[0]) - .5 + (christmas.length - 1) / 2) / visibleDays * 100}%`;
     }
 
     const timetableRows = schedule.querySelectorAll('#cologne-schedule-table tbody tr');
-    for (const [index, { start, end, closures, opensAt }] of periods.entries()) {
+    for (const [index, { start, end, closures, opensAt, exceptions }] of periods.entries()) {
       const source = timetableRows[index];
       const row = body.insertRow();
       const longName = source.cells[0].textContent.trim();
-      const shortName = index === 3 ? (english ? '④ Harbour Market' : '④ 港マーケット') : longName.split(/[（(]/)[0].trim();
+      const shortName = national ? source.querySelector('[data-market-name]').textContent.trim()
+        : index === 3 ? (english ? '④ Harbour Market' : '④ 港マーケット') : longName.split(/[（(]/)[0].trim();
       const name = add(row, 'th', '', shortName);
       name.scope = 'row';
       name.id = `cologne-timeline-venue-${index + 1}`;
       const track = add(row.insertCell(), 'div', 'cologne-timeline-track');
       for (const day of new Set([...christmas, ...closures])) addClosure(track, day);
 
+      function addBar(first, last) {
+        const begin = days[first - monday];
+        const finish = days[last - monday];
+        const late = national ? first >= afterChristmas : first > christmas.at(-1);
+        const bar = add(track, 'span', late ? 'cologne-timeline-bar cologne-timeline-bar--late' : 'cologne-timeline-bar');
+        bar.style.gridColumn = `${position(first)} / ${position(last + 1)}`;
+        bar.title = `${shortDate(begin)}–${shortDate(finish)}`;
+        bar.setAttribute('role', 'img');
+        bar.setAttribute('aria-label', bar.title);
+        addTime(bar, begin).setAttribute('aria-hidden', 'true');
+        if (late) addTime(bar, finish).setAttribute('aria-hidden', 'true');
+      }
+
       let left = start;
       for (const closed of [...closures.sort((a, b) => a - b), end + 1]) {
         if (closed > left) {
-          const begin = days[left - monday];
-          const finish = days[closed - 1 - monday];
-          const late = left > christmas.at(-1);
-          const bar = add(track, 'span', late ? 'cologne-timeline-bar cologne-timeline-bar--late' : 'cologne-timeline-bar');
-          bar.style.gridColumn = `${position(left)} / ${position(closed)}`;
-          bar.title = `${shortDate(begin)}–${shortDate(finish)}`;
-          bar.setAttribute('role', 'img');
-          bar.setAttribute('aria-label', bar.title);
-          addTime(bar, begin).setAttribute('aria-hidden', 'true');
-          if (late) addTime(bar, finish).setAttribute('aria-hidden', 'true');
+          if (national && left < afterChristmas && closed > afterChristmas) {
+            addBar(left, afterChristmas - 1);
+            addBar(afterChristmas, closed - 1);
+          } else {
+            addBar(left, closed - 1);
+          }
         }
         left = closed + 1;
       }
@@ -165,9 +178,18 @@
       if (opening) {
         addExceptionMarker(track, 'opening', '◆', english ? `Opens at ${opening} on 22 November` : `11月22日は${opening}開場`);
       }
-      const mapLink = source.cells[3].querySelector('a').cloneNode(true);
-      mapLink.setAttribute('aria-describedby', name.id);
-      row.insertCell().append(mapLink);
+      if (national) {
+        for (const [date, [type, time]] of exceptions) {
+          if (type !== 'short' && type !== 'changed') continue;
+          const day = dayNumber(date);
+          const label = english ? `Special hours on ${date}` : `${date} 特別営業時間`;
+          addExceptionMarker(track, 'opening', '◆', time ? `${label} ${time}` : label, day);
+        }
+      } else {
+        const mapLink = source.cells[3].querySelector('a').cloneNode(true);
+        mapLink.setAttribute('aria-describedby', name.id);
+        row.insertCell().append(mapLink);
+      }
     }
   }
 

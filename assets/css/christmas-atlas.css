@@ -177,3 +177,89 @@
   .christmas-atlas-map-panel { grid-template-columns: 1fr; }
   .christmas-atlas-map svg { max-height: 26rem; }
 }
+
+.article-body .christmas-atlas-index-region {
+  padding-block: .48rem;
+  border-top: 1px solid var(--atlas-line);
+}
+.article-body .christmas-atlas-index-region p {
+  margin-bottom: .14rem;
+  color: var(--atlas-ink);
+  font-size: .73rem;
+}
+.article-body .christmas-atlas-index-region a { min-height: 36px; }
+.article-body .christmas-atlas-index-region ol {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.christmas-atlas-index-region a span:last-child { overflow-wrap: anywhere; }
+.christmas-atlas-card--linked:hover,
+.christmas-atlas-card--linked:focus-within { border-color: #498475; }
+.christmas-atlas-stretched-link {
+  display: flex;
+  align-items: center;
+  gap: .46rem;
+}
+.christmas-atlas-stretched-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+}
+.christmas-atlas-stretched-link:focus-visible::after {
+  outline: 3px solid #498475;
+  outline-offset: 3px;
+}
+.christmas-atlas-card--linked .christmas-atlas-card-photo details {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+}
+.christmas-atlas-card--linked .christmas-atlas-card-body .christmas-atlas-card-cta {
+  margin-top: auto;
+  color: var(--jc-blue, #145681);
+  font-weight: 700;
+}
+.christmas-atlas-timeline.cologne-timeline :is(th, td):last-child {
+  position: static;
+  width: auto;
+  border-inline-start: 0;
+  text-align: start;
+}
+.christmas-atlas-hours td:nth-child(2) { white-space: normal; }
+.christmas-atlas-hours td:first-child .christmas-atlas-table-venue {
+  display: block;
+  margin-top: .18rem;
+}
+.article-body .christmas-atlas-hours .market-schedule-exceptions {
+  margin: .25rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: .82em;
+}
+.christmas-atlas-hours .market-status--closed { color: var(--cologne-closed-ink, #a42b49); }
+.christmas-atlas-hours .market-status--short,
+.christmas-atlas-hours .market-status--changed { color: var(--cologne-opening-ink, #83470b); }
+.article-body .article-link-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .85rem;
+  margin-block: .85rem 1.55rem;
+}
+.article-body .article-link-grid .reader-inline-card {
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+}
+.article-link-grid .reader-footer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: .35rem;
+  height: auto;
+}
+.article-link-grid .reader-footer-card .article-card-media {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+.article-link-grid .reader-footer-card .article-card-image { height: 100%; }

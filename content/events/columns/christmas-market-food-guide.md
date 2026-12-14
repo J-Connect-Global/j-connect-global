@@ -239,21 +239,12 @@ official_sources:
 | ![赤い靴型マグに入ったグリューワイン2杯](/assets/images/events/christmas-food/berlin-charlottenburg-boots-2011.webp "ベルリンのシャルロッテンブルク宮殿前で撮影した靴型マグ（2011年）。") | Berlin | ベルリン｜シャルロッテンブルク宮殿前のクリスマスマーケット | 赤い靴型 | つま先まで陶器でできたブーツ型のマグに、温かいグリューワインが入っています。 |
 | ![ドレスデンの市場の建物が描かれた白と青のマグ](/assets/images/events/christmas-food/dresden-striezelmarkt-mugs-photo-2014.webp "ドレスデンで2014年に撮影された歴代のマグ。") | Dresden | ドレスデン｜シュトリーツェルマルクト | 白と濃紺のマグ | 白と濃紺の器に、ドレスデンの街並みや市場の風景が描かれています。 |
 | ![白い模様が入った青いグリューワイン用マグ](/assets/images/events/christmas-food/braunschweig-mulled-wine-mug-2011.webp "ブラウンシュヴァイクのクリスマスマーケットのマグ（2011年撮影）。") | Braunschweig | ブラウンシュヴァイクのクリスマスマーケット | 濃紺に白い樹木 | 濃紺の釉薬に、枝を広げる白い樹木が映えます。 |
-
-**会場ごとの飲み物とマグ写真**
-
-- **ケルン｜大聖堂前・天使の市場**　大聖堂前の2026年版マグは、ケルンの色である赤と白を表と内側で入れ替えた2種類。屋台や人物、冬の飾りが細かく描かれています。天使の市場では3つのグリューワイン屋台を飲み比べられます。[ケルン大聖堂前の公式マグ写真](https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5)
-- **ケルン｜港マーケット**　チョコレート博物館前では、醸造家が造る赤・白のグリューワインを選べます。同じ会場にホットビールや、ラムを使うフォイアーツァンゲンボウレも並びます。[ケルン港の飲食案内](https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken)
-- **デュッセルドルフ｜ライン河畔**　ロンカリの会場はプファルツの醸造家による専用レシピ。2026年は赤・白・ロゼを扱い、会場用に作った陶器のマグでも提供されました。[醸造家とオリジナルのレシピ](https://weihnachtspromenade.de/faqs/) ／ [3種類と2026年の陶器マグ](https://duesseldorf.t-online.de/region/duesseldorf/id_101511000/weihnachtsmarkt-duesseldorf-so-wird-roncalli-s-weihnachtspromenade-am-rhein.html)
-- **アーヘン｜カッチュホーフ**　Öcher Glühwein-Treffの赤はドルンフェルダー、白はミュラー・トゥルガウ。ブドウ品種の違いを一つの屋台で比べられます。ロゼやアルコールなしの選択肢もあります。[アーヘンの屋台と品種の公式案内](https://aachenweihnachtsmarkt.de/de/seiten/stande/oecher-gluhwein-treff-schmitz-nr-65-katschhof/)
-- **ニュルンベルク｜クリストキンドレスマルクト**　観光局はブルーベリーワインを使い、アニス、シナモン、クローブなどを合わせる一杯を紹介しています。市場のマグは年替わりで、丸みのある2026年版には屋台や街の名所が描かれました。[ニュルンベルクの味と年替わりマグ](https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706) ／ [歴代のマグ写真](https://www1.nordbayern.de/nuernberg/die-gluhwein-tassen-auf-dem-christkindlesmarkt-von-1990-bis-2019-1.5663273)
-- **トリーア｜大聖堂前・中央広場**　市が挙げる名物はモーゼルの醸造家グリューワインです。赤・白の違いに加え、屋台で造り手やブドウ品種を尋ねて選べます。[トリーア市の案内](https://www.trier.de/leben-in-trier/kultur-freizeit/konzerte-events/12656.Trierer-Weihnachtsmarkt.html) ／ [トリーアの2023年版マグの写真](https://ourworldforyou.com/visiting-trier-koblenz-cologne-christmas-markets/)
-- **ハンブルク｜市庁舎前**　市庁舎前の歴史市では、プファルツの醸造家が市場専用に仕立てたビオ・グリューワインを提供しています。北ドイツの会場で、ドイツ南西部の造り手の一杯を味わえます。[ハンブルク市の市庁舎前案内](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092)
-- **ミュンヘン｜イーザル門**　イーザル門のフォイアーツァンゲンボウレは複数品種を合わせた赤をベースに、ラムをしみ込ませた砂糖を炎で溶かして仕上げます。スパイスにラムと焦がし砂糖が加わる飲み物です。[ミュンヘン市のイーザル門案内](https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/die-muenchner-feuerzangenbowle)
-- **フランクフルト｜レーマー広場周辺**　地元の一杯、Heißer Äpplerは、発酵させたりんご酒を温めたもの。2026年のマグは黒い外側に、りんご酒の伝統的なグラスを連想させる金の格子模様。内側は赤でした。[フランクフルト公式のマグ写真](https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt/gluehweintassen-galerie)
-- **ベルリン｜ルチア・クリスマスマーケット**　ルチアの市場ではフィンランドのGlögiやスウェーデンのGlöggを探せます。自家製の酒入り・酒なしを扱う屋台や、ベリー系のお酒を扱う北欧屋台もあります。[ルチアの公式出店一覧](https://www.lucia-weihnachtsmarkt.de/staende/)
-- **ドレスデン｜シュトリーツェルマルクト**　2026年の収集用マグはベージュ地。ザクセンの干しプラム人形、煙突掃除人のプフラウメントッフェルが描かれ、取っ手に小さな手袋が付いています。[ドレスデンの2026年版マグ写真](https://www.striezeltaler.de/produkt/original-dresdner-striezeltasse-2026/)
-- **リューデスハイム｜諸国のクリスマスマーケット**　諸国のクリスマスマーケットでは年ごとにマグを新調。参加する飲み物屋台で醸造家のグリューワインやキンダープンシュを入れてもらえます。[リューデスハイムの2026年版マグ写真](https://www.ruedesheimer-weihnachtsmarkt.de/ruedesheimer-gluehweintasse-2026/)
+| ![クリストキンドレスマルクトの建物と屋台が描かれた白いマグ](/assets/images/events/christmas-food/nuremberg-christkindlesmarkt-mug-2014.webp "ニュルンベルクのクリスマスマーケットのマグ（2014年公開の写真）。") | Nürnberg | ニュルンベルク｜クリストキンドレスマルクト | 白地に教会と屋台 | 教会や屋台を描いた年替わりのマグ。市場名物のブルーベリー・グリューワインはシナモンやクローブが香ります。 |
+| ![ミュンヘンの宮殿が描かれたマグに入ったグリューワイン](/assets/images/events/christmas-food/munich-christmas-market-mugs-2024.webp "ミュンヘンのクリスマスマーケット（2024年公開の写真）。") | München | ミュンヘンのクリスマスマーケット | 宮殿と雪景色 | クリーム色のマグに、ミュンヘンのレジデンツ宮殿と雪景色が描かれています。 |
+| ![冬の街並みが彩り豊かに描かれた青いキールのマグ](/assets/images/events/christmas-food/kiel-weihnachtsdorf-mug-2016.webp "キールのヴァイナハツドルフのマグ（2016年）。") | Kiel | キール｜ヴァイナハツドルフ | 濃紺に色鮮やかな冬景色 | 濃紺の器に街並みや人物が描かれ、内側は淡い黄色です。 |
+| ![鉱山の人物が描かれたオレンジ色のグリューワイン用カップ2個](/assets/images/events/christmas-atlas/annaberg-gluehwein-cups.webp "アンナベルク＝ブーフホルツのクリスマスマーケットで撮影（2015年）。") | Annaberg-Buchholz | アンナベルク＝ブーフホルツのクリスマスマーケット | エルツ山地の鉱山文化 | オレンジ色のカップに、エルツ山地の鉱山文化にちなんだ人形が描かれています。 |
+| ![白いアウグストゥスマルクトの文字と冬景色が入ったマグ](/assets/images/events/christmas-food/dresden-augustusmarkt-mug-2025.webp "ドレスデンのアウグストゥスマルクトのマグ（2025年1月撮影）。") | Dresden | ドレスデン｜アウグストゥスマルクト | 白い会場名と冬景色 | 半透明のマグに会場名と白い木々が入り、中の赤いグリューワインが透けて見えます。 |
+| ![金色の模様が入ったすりガラスのグリューワイン用マグ](/assets/images/events/christmas-food/berlin-christmas-market-mug-2024.webp "ベルリンのクリスマスマーケット（2024年公開の写真）。") | Berlin | ベルリンのクリスマスマーケット | すりガラスに金色の模様 | すりガラスの側面に金色の模様と容量の目盛りが入っています。 |
 
 :::article-card gluehwein-christmas-market-guide
 

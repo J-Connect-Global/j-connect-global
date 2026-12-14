@@ -3530,6 +3530,61 @@
     },
     {
       "files": [
+        "/assets/images/events/christmas-food/nuremberg-christkindlesmarkt-mug-2014.webp"
+      ],
+      "source_name": "Pixabay",
+      "source_url": "https://pixabay.com/photos/mulled-claret-christmas-market-550332/",
+      "author": "garten-gg",
+      "license": "Pixabay Content License",
+      "license_url": "https://pixabay.com/service/license-summary/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/munich-christmas-market-mugs-2024.webp"
+      ],
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/traditional-munich-christmas-market-mulled-wine-29705578/",
+      "author": "Mâide Arslan",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/kiel-weihnachtsdorf-mug-2016.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsdorf_Kiel_Becher.jpg",
+      "author": "Siegbert Brey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。元画像と同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/dresden-augustusmarkt-mug-2025.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChweintasse_des_Augustusmarkts_(Dresden)_(1).jpg",
+      "author": "Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。元画像と同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/berlin-christmas-market-mug-2024.webp"
+      ],
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/gluhwein-mug-at-berlin-christmas-market-29992360/",
+      "author": "Rajeev Singh",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
         "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups.webp",
         "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups-768w.webp",
         "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups-480w.webp"

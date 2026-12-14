@@ -244,8 +244,21 @@
     "city": "Köln",
     "location": "Köln 周辺の各会場",
     "event_date": "会場により異なる",
-    "official_url": "",
-    "official_sources": [],
+    "official_url": "https://coelln-konzept.de/termine.php",
+    "official_sources": [
+      {
+        "title": "Cölln Konzept：ニッペスの蚤の市",
+        "url": "https://www.coelln-konzept.de/markt/markt.php?mid=nippes"
+      },
+      {
+        "title": "Cölln Konzept：開催一覧",
+        "url": "https://coelln-konzept.de/termine.php"
+      },
+      {
+        "title": "koeln.de：ケルンの主な蚤の市",
+        "url": "https://www.koeln.de/flohmaerkte/ll/die-beliebtesten-flohmaerkte-in-koeln/"
+      }
+    ],
     "disclaimer_type": "event",
     "related_articles": [
       "family-weekend-events-nrw"

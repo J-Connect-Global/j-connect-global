@@ -301,7 +301,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 肉を避けるなら、ライベクーヘンやワッフルは材料と調理油を屋台で確認を。大聖堂前では、公式会場図の屋台番号から食べたいものを探せます。
 
-[屋台グルメ10選](/germany/ja/events/columns/christmas-market-food-guide/)
+[屋台グルメ図鑑](/germany/ja/events/columns/christmas-market-food-guide/)
 
 **Pfand（プファント）とは？** 飲み物の代金とは別のカップ保証金です。例えばワイン5 €、Pfand 4 €なら最初に9 €を払い、カップを返すと4 €が戻ります。記念に持ち帰る場合は返金されません。金額や返却場所は注文時に確認しましょう。
 

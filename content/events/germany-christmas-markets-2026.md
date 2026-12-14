@@ -158,4 +158,4 @@ official_sources:
 
 食べ物を楽しみに出かける方は、[シュトレンの選び方](/germany/ja/events/columns/german-stollen-guide/)と[グリューワインの種類](/germany/ja/events/columns/gluehwein-christmas-market-guide/)を。広場の大きな木やオーナメントの由来は[ドイツのクリスマスツリーの歴史](/germany/ja/events/columns/christmas-tree-origin-germany/)で紹介しています。
 
-[屋台で食べたい10品と現地の価格例](/germany/ja/events/columns/christmas-market-food-guide/)では、同じケルンでも大聖堂前と港のどちらで目当ての料理を探せるかを紹介しています。
+[屋台グルメ図鑑と現地の価格例](/germany/ja/events/columns/christmas-market-food-guide/)では、同じケルンでも大聖堂前と港のどちらで目当ての料理を探せるかを紹介しています。

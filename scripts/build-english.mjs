@@ -1,7 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parse, serialize } from 'parse5';
+import { parse, parseFragment, serialize } from 'parse5';
+import { christmasAtlasTranslations } from './christmas-atlases.mjs';
+import { headerEnglishLabels } from './header-navigation.mjs';
 import { directoryTemplate } from './english-directory-templates.mjs';
 import { englishSearchScript, buildEnglishSearchIndex } from './english-search.mjs';
 import { localizeListingScript, localizePublicJobsPay } from './english-jobs.mjs';
@@ -19,7 +21,7 @@ const filmAssets = new Map([
     ['/assets/img/brand/' + name + '.webp', '/assets/img/brand/' + name + '-en.webp'])
 ]);
 const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-query', 'data-learn-template']);
-const shared = readCatalog('shared');
+const shared = { ...readCatalog('shared'), ...christmasAtlasTranslations() };
 const communityTaxonomy = readCatalog('../english-ui/community-taxonomy');
 const routes = new Set();
 const readerCatalogs = new Map();
@@ -107,6 +109,8 @@ function localizeCommunityListLabels(block) {
       const location = text.split(' / ').filter(part => part && part !== '-').map(translateCommunityLabel).join(' / ');
       return location ? opening + '<span>' + location + '</span>' : opening;
     })
+    .replace(/(<span class="community-reply-count" data-reply-count="(\d+)">)公開返信 \d+件<\/span>/g,
+      (_match, tag, count) => `${tag}${count} public ${count === '1' ? 'reply' : 'replies'}</span>`)
     .replace(/(<span class="image-count">)写真 (\d+)(<\/span>)/g,
       (_, opening, count, closing) => opening + count + (count === '1' ? ' photo' : ' photos') + closing);
 }
@@ -157,11 +161,11 @@ function registerPublicRecordRoutes(site = root) {
   }
 }
 
-function render(source, catalog, missing, home, publicRecord = false) {
+function render(source, catalog, missing, home, publicRecord = false, fragment = false) {
   const listingLabels = {};
   let communityLinks = false;
   let communityListing = false;
-  const tree = parse(localizePublicListingSummaries(source));
+  const tree = fragment ? parseFragment(source) : parse(localizePublicListingSummaries(source));
   const readerHeadings = new Map();
   const readerLinks = [];
   function readerCardCatalog(href) {
@@ -216,6 +220,21 @@ function render(source, catalog, missing, home, publicRecord = false) {
   function visit(node, live = false, original = false, cardCatalog) {
     const attr = name => node.attrs?.find(entry => entry.name === name);
     if (attr('data-public-snapshot-item')) return;
+    if (attr('data-nav-label')) {
+      const label = node.childNodes[0];
+      label.value = headerEnglishLabels.get(label.value);
+      return;
+    }
+    const subnavLink = node.tagName === 'a' && node.parentNode?.attrs?.some(({name, value}) =>
+      name === 'class' && value === 'header-subnav');
+    if (subnavLink) {
+      const label = node.childNodes[0];
+      label.value = headerEnglishLabels.get(label.value);
+    }
+    const navLabel = attr('aria-label');
+    if (node.tagName === 'nav' && /\bheader-(?:nav|subnav)\b/.test(attr('class')?.value || '')) {
+      navLabel.value = headerEnglishLabels.get(navLabel.value);
+    }
     if (/^h[2-6]$/.test(node.tagName || '') && attr('id')) readerHeadings.set(attr('id').value, node);
     if (attr('data-reader-heading')) {
       const label = node.childNodes[0];
@@ -304,7 +323,7 @@ function render(source, catalog, missing, home, publicRecord = false) {
     }
     if (node.nodeName === '#text') node.value = copy(node.value);
     const isSwitch = attr('data-edition') !== undefined;
-    if (attr('data-learn-article-card') || attr('data-resource-article-card')) {
+    if (attr('data-learn-article-card') || attr('data-learn-route-card') || attr('data-resource-article-card')) {
       const english = [];
       for (const name of ['data-title', 'data-summary', 'data-category']) {
         const field = attr(name);
@@ -397,6 +416,7 @@ function render(source, catalog, missing, home, publicRecord = false) {
     const heading = readerHeadings.get(id);
     label.value = heading ? readerHeadingText(heading).trim() : translate(label.value);
   }
+  if (fragment) return serialize(tree);
   let html = originalPublicSnapshots(source, serialize(tree), englishUrl);
   if (communityLinks) {
     const data = JSON.stringify(communityEditionLinks(communityListing)).replaceAll('<', '\\u003c');
@@ -499,7 +519,12 @@ function main() {
     const missing = new Set();
     const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
     const publicRecord = isGeneratedPublicRecord(source);
-    const result = render(source, publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {}, missing, key === 'index', publicRecord);
+    const catalog = publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {};
+    const result = render(source, catalog, missing, key === 'index', publicRecord);
+    const galleryAsset = path.join(sourceRoot, 'assets/data/cologne-venue-galleries');
+    const galleries = key === 'events/cologne-christmas-markets-2026-guide'
+      ? JSON.parse(fs.readFileSync(galleryAsset + '-ja.json', 'utf8')).map(gallery => render(gallery, catalog, missing, false, false, true))
+      : null;
     if (inventory) {
       console.log(JSON.stringify({key, missing: [...missing]}));
       continue;
@@ -514,6 +539,7 @@ function main() {
     if (!process.argv.includes('--missing') && !fullCoverage) {
       fs.mkdirSync(path.dirname(dest), {recursive: true});
       fs.writeFileSync(dest, result);
+      if (galleries) fs.writeFileSync(galleryAsset + '-en.json', JSON.stringify(galleries, null, 2) + '\n');
     }
   }
   if (!inventory && !fullCoverage && !process.argv.includes('--missing')) buildEnglishSearchIndex(sourceRoot, englishUrl);

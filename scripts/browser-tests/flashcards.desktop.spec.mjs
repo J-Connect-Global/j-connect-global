@@ -103,11 +103,12 @@ test("Learn German exposes four pillars and filters original decks without break
   await listButton.click();
   await expect(listButton).toHaveAttribute("aria-pressed", "true");
   await expect(page.locator("#originalDeckGrid")).toHaveClass(/is-list-view/);
-  await expect.poll(() => page.evaluate(() => localStorage.getItem("jconnect-flashcards-deck-view"))).toBe("list");
+  await expect.poll(() => page.evaluate(() => localStorage.getItem("jconnect-list-view"))).toBe("list");
 
-  const phraseFilter = page.locator('[data-article-filter="situation"][data-filter-value="shopping"]');
-  await phraseFilter.click();
-  await expect(phraseFilter).toHaveAttribute("aria-pressed", "true");
+  await page.locator('[data-phrase-options] summary').click();
+  const phraseFilter = page.locator('#scene-situation');
+  await phraseFilter.selectOption('shopping');
+  await expect(phraseFilter).toHaveValue('shopping');
   expect(await page.locator("#learningArticleGrid [data-learn-article-card]:visible").count()).toBeGreaterThan(0);
   const resourceFilter = page.locator('[data-resource-filter="level"][data-filter-value="A1"]');
   await resourceFilter.click();

@@ -128,7 +128,9 @@ test('Flashcard study localizes categories and marks the German and Japanese exa
     await expect(page.locator('#flashcardPartOfSpeech')).toHaveText(word);
     await expect(page.locator('#flashcardGrammar')).toHaveAttribute('lang', 'ja');
     await expect(page.locator('#flashcardUsageNote')).toHaveAttribute('lang', 'ja');
-    await page.locator('#flashcardsNext').click();
+    const nextCard = page.locator('#flashcardsNext');
+    await nextCard.evaluate(button => button.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    await nextCard.click();
     await page.locator('#flashcardFlipControl').press('Enter');
     await expect(exampleDe).toHaveAttribute('lang', locale);
     await expect(exampleJa).toHaveAttribute('lang', locale);
@@ -172,29 +174,38 @@ test('English Community preserves original post text, filters and saves by uncha
   await expect(futureCard.locator('.card-title')).toHaveText(future.title);
   await expect(futureCard.locator('.card-price')).toHaveText(future.price);
   await expect(futureCard.locator('.card-link')).toHaveAttribute('href', /\/germany\/en\/community\/post\/\?id=post-english-live-fixture$/);
+  await futureCard.locator('.card-title').click();
+  const preview = page.getByRole('dialog', {name:'Post details'});
+  await expect(preview.locator('#detailTitle')).toHaveText(future.title);
+  await expect(preview.getByRole('link', {name:'Open full post in a new tab'})).toHaveAttribute('href', /post-english-live-fixture$/);
+  await expect(page).toHaveURL(/\/germany\/en\/community\/#post-/);
+  await page.goBack();
+  await expect(preview).toBeHidden();
   await page.locator('#communitySearch').fill(title);
   await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
   await card.getByRole('button', {name:'Save post'}).click();
   await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
-  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('ngg-community-saved-posts')))).toContain(postId);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jconnectLivingSavedArticles'))))
+    .toContain('/germany/ja/community/post/?id=' + postId);
   await page.locator('#clearSearch').click();
-  await page.locator('#searchSuggestions [data-filter="savedOnly"]').click();
-  await expect(page.locator('#cards .jc-result-card')).toHaveCount(1);
-  await page.locator('#quickClearFilters').click();
+  await expect(page.locator('#searchSuggestions [data-filter="savedOnly"]')).toHaveCount(0);
   const filterToggle = page.locator('aside.filter-bar .jc-filter-toggle');
   if (await filterToggle.isVisible() && await filterToggle.getAttribute('aria-expanded') === 'false') {
     await expect(filterToggle).toContainText('Show filters');
     await filterToggle.click();
   }
-  await page.locator('#postTypeRail [data-post-type="質問"]').click();
-  await expect(page.locator('#postTypeRail [data-post-type="質問"]')).toHaveText('Questions');
-  await expect(page.locator('#activeFilters')).toContainText('Post category: Questions');
+  await page.locator('.header-subnav').getByRole('link',{ name:'Questions', exact:true }).click();
+  await expect(page.locator('.header-subnav a[aria-current]')).toHaveText('Questions');
+  await expect(page.locator('#activeFilters')).toHaveCount(0);
   await page.locator('#countryFilter').selectOption({label:'Germany'});
   await expect(page.locator('#countryFilter')).toHaveValue('ドイツ');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 
   liveItems = liveItems.map(post => post.post_id === postId ? {...post, title:'更新された原文', body:'新しい本文'} : post);
   await page.reload();
+  await expect(page.locator('.header-subnav a[aria-current]')).toHaveText('Questions');
+  await expect(page.locator('#activeFilters')).toHaveCount(0);
+  await page.locator('#quickClearFilters').click();
   await expect(card.locator('.card-title')).toHaveText('更新された原文');
   await expect(card.locator('.card-link')).toHaveAttribute('href', new RegExp('/germany/en/community/post/\\?id=' + postId + '$'));
   await expect(card.getByRole('button', {name:'Remove from saved posts'})).toHaveAttribute('aria-pressed','true');
@@ -544,12 +555,20 @@ test('a shared English article opens in a fresh browser and switches back to the
     await expect(shared.locator('html')).toHaveAttribute('lang', 'en');
     await expect(shared.getByRole('heading', { level: 1 })).toHaveText('Aachen Christmas Market: complete guide');
     await expect(shared.locator('.article-edition')).toHaveText('December 2026 edition');
-    const extendedHours = shared.getByRole('row').filter({ hasText: 'Saturday 12 December' });
-    await expect(extendedHours).toHaveCount(1);
-    await expect(extendedHours).toContainText('11:00–22:00: open one hour later than usual');
     await shared.getByRole('button', { name: 'Decline' }).click();
     const back = shared.getByRole('link', { name: '日本語', exact: true });
     await expect(back).toBeInViewport();
+    const schedule = shared.getByRole('tablist', { name: 'Schedule display' });
+    await expect(schedule.getByRole('tab', { name: 'Timeline' })).toHaveAttribute('aria-selected', 'true');
+    await schedule.getByRole('tab', { name: 'Table' }).click();
+    const hours = shared.locator('.market-city-hours');
+    await expect(hours).toBeVisible();
+    const extendedHours = hours.locator('li').filter({ has: shared.locator('time[datetime="2026-12-12"]') });
+    await expect(extendedHours).toHaveCount(3);
+    for (const exception of await extendedHours.all()) {
+      await expect(exception).toContainText('Special hours');
+      await expect(exception).toContainText('11:00–22:00');
+    }
     await back.click();
     await expect(shared).toHaveURL(url => url.pathname === original);
     await expect(shared.locator('html')).toHaveAttribute('lang', 'ja');
@@ -708,17 +727,17 @@ test('English Jobs keeps keyboard focus on the selected region filter', async ({
     ]}
   }));
   await page.goto('/germany/en/jobs/');
-  const showFilters = page.getByRole('button', {name:/Show filters/});
-  if (await showFilters.isVisible()) await showFilters.click();
-  const regions = page.getByRole('group', {name:'Filter by region'});
-  const berlin = regions.getByRole('button', {name:'Berlin', exact:true});
-  await expect(berlin).toHaveAttribute('aria-pressed', 'false');
-  await berlin.focus();
-  await page.keyboard.press('Space');
-  await expect(berlin).toHaveAttribute('aria-pressed', 'true');
-  await expect(berlin).toBeFocused();
-  await page.keyboard.press('Tab');
-  await expect(regions.getByRole('button', {name:'Hamburg', exact:true})).toBeFocused();
+  const filtersToggle = page.locator('#jobsFilters .jc-filter-toggle');
+  if (await filtersToggle.isVisible() && await filtersToggle.getAttribute('aria-expanded') === 'false') {
+    await filtersToggle.click();
+  }
+  const regions = page.locator('#jobsRegion');
+  await expect(regions).toHaveAccessibleName('Location');
+  await expect(regions.locator('option[value="Berlin"]')).toBeAttached();
+  await regions.focus();
+  await regions.press('ArrowDown');
+  await expect(regions).toHaveValue('Berlin');
+  await expect(regions).toBeFocused();
   const cards = page.locator('#cards .jobs-card');
   await expect(cards).toHaveCount(1);
   await expect(cards.first()).toContainText('会計担当');
@@ -839,7 +858,8 @@ test('English family and healthcare routes preserve medical boundaries, attribut
 test('English news cards use the visible English heading as their keyboard link name', async ({ page }) => {
   await page.goto('/germany/en/events/?section=news#news');
   await page.getByRole('button', { name: 'Decline' }).click();
-  await expect(page.getByRole('button', { name: 'News', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#newsGrid')).toHaveClass(/is-list-view/);
+  await expect(page.locator('#newsGrid')).not.toHaveClass(/is-compact-view/);
   const firstCard = page.locator('#newsGrid [data-news-card]').first();
   const title = await firstCard.getByRole('heading', { level: 3 }).innerText();
   const destination = await firstCard.locator('a[href]').getAttribute('href');
@@ -849,8 +869,9 @@ test('English news cards use the visible English heading as their keyboard link 
     await page.locator('#newsSearch').fill(keyword);
     await expect(firstCard).toBeVisible();
   }
-  await expect(firstCard).toHaveAccessibleName(title);
-  await firstCard.press('Enter');
+  const link = firstCard.getByRole('link', { name: title, exact: true });
+  await expect(link).toBeVisible();
+  await link.press('Enter');
   await expect(page).toHaveURL(url => url.pathname === destination);
 });
 
@@ -1060,7 +1081,7 @@ test('housing questions in either language return the English rental guide and c
 test.describe('English My J-Connect sync copy', () => {
   test.use({serviceWorkers: 'block'});
 
-  test('English My J-Connect explains checklist sync and the retry after a usage limit', async ({page}) => {
+  test('English My J-Connect explains bookmark sync and the retry after a usage limit', async ({page}) => {
     const provider = 'https://jctesting.supabase.co';
     await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
     await page.route('**/assets/data/my-sync.json', route => route.fulfill({
@@ -1087,7 +1108,7 @@ test.describe('English My J-Connect sync copy', () => {
     await page.getByRole('button', {name: 'Profile · sign in', exact: true}).click();
     await page.getByRole('button', {name: 'Sign in / create account', exact: true}).click();
     await expect.soft(page.locator('[data-account-info]')).toHaveText(
-      'Sign in to sync your saved articles and checklist items, including due dates and completion status. The first account you use for sync will import the articles and checklist items already saved in this browser.',
+      'Sign in to sync your bookmarks across devices. The first account you use for sync will import the data already saved in this browser.',
       {timeout: 3000}
     );
     await expect(page.getByRole('link', {name: 'How we use your data'})).toHaveAttribute('href', '/germany/en/privacy/#my-sync');
@@ -1104,35 +1125,14 @@ test.describe('English My J-Connect sync copy', () => {
   });
 });
 
-test('English My J-Connect keeps the saved task name after an empty edit', async ({page}) => {
+test('English My J-Connect displays bookmarks and preserves legacy checklist data', async ({page}) => {
   await page.route('**/assets/data/my-sync.json', route => route.fulfill({json: {}}));
   await page.addInitScript(() => {
     localStorage.setItem('jconnect_cookie_consent', 'denied');
-    window.taskWrites = 0;
-    const setItem = Storage.prototype.setItem;
-    Storage.prototype.setItem = function (key, value) {
-      if (key === 'jconnectMyTasksV1') window.taskWrites++;
-      return setItem.call(this, key, value);
-    };
+    localStorage.setItem('jconnectMyTasksV1', JSON.stringify([{id:'existing',title:'Book an appointment',done:false,due:'',url:''}]));
   });
   await page.goto('/germany/en/my/');
-  await page.getByLabel('Task name', {exact: true}).fill('Book an appointment');
-  await page.getByRole('button', {name: 'Add', exact: true}).click();
-
-  const task = page.locator('[data-task-id]');
-  const name = task.getByRole('textbox', {name: 'Edit task name'});
-  const newName = 'Renew my library card';
-  await name.fill(newName);
-  await name.press('Tab');
-  await expect(page.locator('[data-jcr-my-status]')).toHaveText('Saved.');
-  await expect(task.getByRole('checkbox', {name: `Mark ${newName} complete`})).toBeVisible();
-  await expect(task.getByLabel(`Due date for ${newName}`)).toBeVisible();
-  await expect(task.getByRole('button', {name: `Delete ${newName}`})).toBeVisible();
-
-  await name.fill('');
-  await name.press('Tab');
-  await expect(name).toHaveValue(newName);
-  expect(await page.evaluate(() => window.taskWrites)).toBe(2);
-  await page.reload();
-  await expect(name).toHaveValue(newName);
+  await expect(page.getByRole('heading', {name:'Bookmarks',exact:true})).toBeVisible();
+  await expect(page.locator('[data-jcr-task-form], [data-jcr-tasks]')).toHaveCount(0);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jconnectMyTasksV1'))[0].title)).toBe('Book an appointment');
 });

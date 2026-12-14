@@ -1,5 +1,5 @@
 import {owner, readPhoto, writePhoto} from '/assets/js/my-sync-store.js';
-import {mountAppearance} from '/assets/js/appearance/settings.mjs';
+import {refreshAppearance} from '/assets/js/appearance/settings.mjs';
 
 const english = document.documentElement.lang === 'en';
 const t = (ja, en) => english ? en : ja;
@@ -54,7 +54,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   identity.append(accountState, accountEmail);
   const signIn = button(t('ログイン・新規登録', 'Sign in / create account'));
   const settings = button(t('プロフィール設定', 'Profile settings'), {hidden:''});
-  const appearance = button(t('外観設定', 'Appearance'));
+  const appearance = make('a', {href:myUrl.replace(/my\/$/,'?home=appearance')}, t('見た目の設定', 'Appearance'));
   const my = make('a', {href:myUrl}, 'My J-Connect');
   const logout = button(t('ログアウト', 'Sign out'), {'data-logout':'', hidden:''});
   const menuItem = (icon, item) => {
@@ -65,6 +65,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   menu.append(identity, menuItem('🔑', signIn), menuItem('👤', settings), menuItem('⭐', my), menuItem('🎨', appearance), menuItem('🚪', logout));
   profile.append(trigger, menu);
   actions.append(profile);
+  refreshAppearance(false);
 
   const dialog = make('dialog', {class:'jcr-profile-dialog', 'aria-labelledby':'jcr-profile-title'});
   const head = make('header');
@@ -84,7 +85,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
 
   const box = make('div', {class:'jcr-account jcr-profile-account', 'data-jcr-account':'', 'aria-label':t('保存と同期','Storage and sync')});
   const heading = make('strong', {}, t('このブラウザに保存','Saved in this browser'));
-  const info = make('p', {'data-account-info':''}, t('登録不要で保存記事とチェックリストを管理できます。','Save articles and manage checklists without registering.'));
+  const info = make('p', {'data-account-info':''}, t('登録せずにブックマークを使えます。','Use bookmarks without creating an account.'));
   const privacy = make('a', {href:myUrl.replace(/my\/$/,'privacy/#my-sync')}, t('データの取り扱い','How we use your data'));
   const status = make('p', {role:'status', 'aria-live':'polite'});
   const signin = make('div', {'data-signin':'', hidden:''});
@@ -106,6 +107,10 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   const controls = make('div', {'data-account-controls':'', hidden:''});
   controls.append(button(t('ログアウト','Sign out'), {class:'jcr-secondary', 'data-logout':''}),
     button(t('アカウント削除','Delete account'), {class:'jcr-remove', 'data-delete':''}));
+  const analytics = make('a', {href:t('/assets/my-jconnect-analytics.html','/assets/my-jconnect-analytics.html?lang=en')},
+    t('保存記事の集計設定','Saved article analytics settings'));
+  controls.append(make('p', {class:'jcr-muted'}));
+  controls.lastElementChild.append(analytics);
   box.append(heading, info, privacy, status, signin, controls);
   const data = make('details', {class:'jcr-profile-data'});
   data.append(make('summary', {}, t('データ管理','Data management')));
@@ -118,9 +123,7 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
   file.addEventListener('change', () => importData(file, text => { dataStatus.textContent = text; }));
   accountPanel.append(photoPanel, box, data);
 
-  const appearancePanel = make('section', {class:'jcr-profile-panel', 'data-appearance-panel':'', hidden:''});
-  const refreshTheme = mountAppearance(appearancePanel);
-  dialog.append(head, accountPanel, appearancePanel);
+  dialog.append(head, accountPanel);
   document.body.append(dialog);
   let session = null;
   function renderPhoto() {
@@ -153,19 +156,14 @@ export function initProfile({myUrl, ensureSync, exportData, importData}) {
     trigger.setAttribute('aria-expanded', String(open));
     if (open) document.querySelectorAll('.header-category-menu[open]').forEach(item => { item.open = false; });
   }
-  function openPanel(isAppearance) {
+  function openAccountPanel() {
     setOpen(false);
-    title.textContent = isAppearance ? t('外観設定','Appearance') : t('プロフィール設定','Profile settings');
-    appearancePanel.hidden = !isAppearance;
-    dialog.classList.toggle('jcr-appearance-dialog',isAppearance);
-    accountPanel.hidden = isAppearance;
-    if (isAppearance) refreshTheme(); else ensureSync();
+    ensureSync();
     dialog.showModal();
   }
   trigger.addEventListener('click', () => setOpen(menu.hidden));
-  signIn.addEventListener('click', () => openPanel(false));
-  settings.addEventListener('click', () => openPanel(false));
-  appearance.addEventListener('click', () => openPanel(true));
+  signIn.addEventListener('click', openAccountPanel);
+  settings.addEventListener('click', openAccountPanel);
   close.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog.addEventListener('close', () => trigger.focus({preventScroll:true}));

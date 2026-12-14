@@ -52,7 +52,7 @@
   <meta property="article:tag" content="鉄道旅行">
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
@@ -130,13 +130,22 @@
     </div>
     <div class="header-navigation">
       <nav class="header-nav" aria-label="主要ナビゲーション">
-        <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
-        <a href="/germany/ja/living/">生活・手続き</a>
-        <a href="/germany/ja/living/travel/">観光・旅行</a>
-        <a href="/germany/ja/events/" class="active" aria-current="page">ニュース・イベント</a>
-        <a href="/germany/ja/learn-german/">ドイツ語</a>
-        <a href="/germany/ja/community/">交流・掲示板</a>
-        <a href="/germany/ja/jobs/">求人</a>
+        <a href="/germany/ja/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label>ホーム</span></a>
+        <a href="/germany/ja/events/" class="active" aria-current="location"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label>ニュース</span></a>
+        <a href="/germany/ja/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label>暮らし</span></a>
+        <a href="/germany/ja/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label>掲示板</span></a>
+        <a href="/germany/ja/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label>ドイツ語</span></a>
+        <a href="/germany/ja/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label>求人</span></a>
+      </nav>
+    </div>
+    <div class="header-secondary">
+      <nav class="header-subnav" aria-label="カテゴリ内ナビゲーション">
+        <a href="/germany/ja/events/#news">最新</a>
+        <a href="/germany/ja/events/?news_category=admin#news">制度</a>
+        <a href="/germany/ja/events/?news_category=transport#news" class="active" aria-current="location">交通</a>
+        <a href="/germany/ja/events/?news_category=economy#news">経済</a>
+        <a href="/germany/ja/events/?news_category=politics#news">政治</a>
+        <a href="/germany/ja/events/?news_category=community#news">地域</a>
       </nav>
     </div>
   </header>

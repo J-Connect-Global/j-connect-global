@@ -1,4 +1,10 @@
 {
+  "大分類": "Category",
+  "種類": "Type",
+  "大分類を選択してください": "Choose a category",
+  "先に大分類を選択してください": "Choose a category first",
+  "種類を選択してください": "Choose a type",
+  "詳しい内容": "Details",
   "例：パリ周辺、ロンドン周辺、オンライン中心など": "e.g. near Paris, near London or mainly online",
   "投稿フォーム | J-Connect Germany": "Create a community post | J-Connect Germany",
   "J-Connect Germanyの交流・掲示板に投稿するためのフォームです。投稿は送信後すぐに掲載されます。": "Use this form to post on the J-Connect Germany community board. Posts appear immediately after submission.",

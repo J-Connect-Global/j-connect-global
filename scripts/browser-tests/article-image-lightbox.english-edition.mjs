@@ -57,6 +57,58 @@ for (const edition of ['ja', 'en']) {
     expect(context.pages().length).toBe(pages);
   });
 
+  test('Cologne venue thumbnails and overflow open the matching photos (' + edition + ')', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+    await page.goto('/germany/' + edition + '/events/cologne-christmas-markets-2026-guide/');
+    const venue = page.locator('[data-article-gallery]').nth(7);
+    await venue.scrollIntoViewIfNeeded();
+    await expect(venue).toHaveClass(/is-gallery-ready/);
+    const previews = venue.locator('.cologne-gallery-previews');
+    await expect(previews.locator('figure:visible')).toHaveCount(4);
+    await expect(previews.locator('figure[data-gallery-overflow]:visible')).toHaveCount(0);
+    const more = previews.getByRole('button', { name: edition === 'ja' ? '残り4枚の写真を見る' : 'View 4 more photos' });
+    await expect(more).toHaveText('+4');
+    const lead = venue.locator(':scope > figure');
+    const layout = await venue.evaluate(node => {
+      const photo = node.querySelector(':scope > figure img').getBoundingClientRect();
+      const strip = node.querySelector('.cologne-gallery-previews').getBoundingClientRect();
+      const caption = node.querySelector(':scope > figure figcaption').getBoundingClientRect();
+      return photo.bottom <= strip.top && strip.bottom <= caption.top && strip.right <= innerWidth;
+    });
+    expect(layout).toBe(true);
+    await expect(lead.locator('figcaption')).toBeVisible();
+
+    const dialog = page.locator('#jc-article-image-dialog');
+    const image = dialog.locator('img');
+    const position = dialog.locator('.jc-article-gallery-position');
+    const first = previews.getByRole('button').first();
+    await first.click();
+    await expect(image).toBeVisible();
+    await expect(image).toHaveAttribute('src', new URL(await first.getAttribute('href'), page.url()).href);
+    await expect(position).toHaveText('2 / 8');
+    await page.keyboard.press('Escape');
+    await expect(first).toBeFocused();
+
+    await more.click();
+    await expect(image).toBeVisible();
+    await expect(image).toHaveAttribute('src', new URL(await more.getAttribute('href'), page.url()).href);
+    await expect(position).toHaveText('5 / 8');
+    await dialog.getByRole('button', { name: edition === 'ja' ? '次の写真' : 'Next photo' }).click();
+    await expect(position).toHaveText('6 / 8');
+    await expect(image).toBeVisible();
+    await expect(image).toHaveAttribute('src', new URL(await previews.locator('[data-gallery-overflow] a').first().getAttribute('href'), page.url()).href);
+    await expect(dialog.locator('.jc-article-gallery-caption')).toContainText('KölnTourismus');
+    await expect(dialog.getByRole('link', { name: 'CC BY-SA 4.0' })).toBeVisible();
+    await page.keyboard.press('ArrowRight');
+    await expect(position).toHaveText('7 / 8');
+    await page.keyboard.press('ArrowRight');
+    await expect(position).toHaveText('8 / 8');
+    await expect(image).toHaveAttribute('src', new URL('/assets/images/events/cologne-gallery-mediapark-4381846.webp', page.url()).href);
+    await expect(dialog.getByRole('link', { name: 'CC BY-SA 4.0' })).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(more).toBeFocused();
+  });
+
   test('Shared lightbox uses original SVG and handles a missing image (' + edition + ')', async ({ page, context }) => {
     test.setTimeout(60_000);
     await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));

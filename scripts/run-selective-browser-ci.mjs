@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import { spawnSync } from "node:child_process";
-import { classifyBrowserChanges, parseNameStatus, changedIndexUrls, selectTestFiles } from "./select-browser-scope.mjs";
+import { classifyBrowserChanges, parseNameStatus, changedIndexUrls, selectTestFiles, changedPhotoCreditPaths, PHOTO_CREDITS } from "./select-browser-scope.mjs";
 
 function git(args, allowed = [0]) {
   const r = spawnSync("git", args, { encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
@@ -29,7 +29,11 @@ function planBrowserTests() {
     // Classify only tracked files. A clean deterministic build is checked by CI first.
     const records = ["events", "living"].flatMap(section => readJson("content/registry/" + section + ".json"));
     const refs = Object.create(null), indices = Object.create(null);
-    for (const {path: p} of changes) {
+    const creditPaths = changes.some(change => change.path === PHOTO_CREDITS && change.status === "M")
+      ? changedPhotoCreditPaths(JSON.parse(git(["show", base + ":" + PHOTO_CREDITS])), readJson(PHOTO_CREDITS))
+      : null;
+    const paths = new Set([...changes.map(change => change.path), ...(creditPaths ?? [])]);
+    for (const p of paths) {
       if (/^assets\/(?:img|images)\/(?:events|living)\/.+\.(?:webp|png|jpe?g)$/.test(p)) {
         const name = p.split("/").at(-1);
         refs[p] = git(["grep", "-l", "-z", "-F", "-e", name, "--",
@@ -39,7 +43,7 @@ function planBrowserTests() {
         indices[p] = changedIndexUrls(JSON.parse(git(["show", base + ":" + p])), readJson(p));
       }
     }
-    const result = classifyBrowserChanges(changes, records, refs, indices);
+    const result = classifyBrowserChanges(changes, records, refs, indices, creditPaths);
     if (result.mode === "article" && result.routes.some(r => !fs.existsSync(r.url.slice(1) + "index.html"))) {
       return full("a paired edition or target HTML is missing");
     }
@@ -76,6 +80,7 @@ console.log(summary.join("\n"));
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary.join("\n") + "\n");
 const escaped = s => s.replaceAll(".", "\\.");
 const args = ["node_modules/@playwright/test/cli.js", "test", "--config=playwright.config.mjs"];
+if (plan.mode === "full" && process.env.CI) args.push("--workers=2");
 if (plan.mode === "article") args.push(...files.map(file => escaped(file) + "$"));
 const run = spawnSync(process.execPath, args, { env, stdio: "inherit" });
 if (temp) fs.rmSync(temp, { recursive: true, force: true });

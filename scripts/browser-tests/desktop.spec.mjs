@@ -125,32 +125,32 @@ test("Article TOC uses observer state and tables expose scroll instructions", as
 test("Learn German phrases use readable type and unclipped compact controls", async ({ page }) => {
   await openRoute(page, "/germany/ja/learn-german/");
 
-  const phraseFilterColumns = await page.locator("#learnFilterPanel .learn-filter-options").first().evaluate((element) => (
-    getComputedStyle(element).gridTemplateColumns.split(" ").filter(Boolean).length
-  ));
-  expect(phraseFilterColumns).toBe(2);
+  const toolbar = page.locator('[data-phrase-search]');
+  await expect(toolbar.locator('select')).toHaveCount(1);
+  await expect(toolbar.locator('#phrasePeriodFilter')).toBeVisible();
+  await expect(page.locator('[data-phrase-options]')).not.toHaveAttribute('open', '');
+  await expect(toolbar.locator('[data-view-mode="list"]')).toHaveAttribute('aria-pressed', 'true');
+  const firstCard = page.locator('#learningArticleGrid [data-learn-article-card]:visible').first();
+  await expect(firstCard.locator('.life-card-copy h3')).toBeVisible();
+  expect(await firstCard.evaluate(card => {
+    const title = card.querySelector('h3').getBoundingClientRect();
+    const photo = card.querySelector('.life-media').getBoundingClientRect();
+    return photo.right <= title.left;
+  })).toBe(true);
 
-  const firstTwoFilters = page.locator("#learnFilterPanel .learn-filter-option").first().locator("xpath=..//button[position() <= 2]");
-  const filterBoxes = await firstTwoFilters.evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().toJSON()));
-  expect(filterBoxes).toHaveLength(2);
-  expect(Math.abs(filterBoxes[0].top - filterBoxes[1].top)).toBeLessThanOrEqual(1);
-  expect(filterBoxes[1].left).toBeGreaterThan(filterBoxes[0].left);
-
-  const phraseListViewButton = page.locator('[data-view-target="learningArticleGrid"] [data-view-mode="list"]');
-  await phraseListViewButton.scrollIntoViewIfNeeded();
-  await phraseListViewButton.click();
-  await expect(phraseListViewButton).toHaveAttribute("aria-pressed", "true");
-  await expect(page.locator("#learningArticleGrid")).toHaveClass(/is-list-view/);
-  const metaMetrics = await page.locator("#learningArticleGrid .jc-card-meta").evaluateAll((elements) => elements.slice(0, 5).map((element) => ({
-    clientHeight: element.clientHeight,
-    scrollHeight: element.scrollHeight,
-    overflow: getComputedStyle(element).overflow
-  })));
-  expect(metaMetrics.length).toBeGreaterThan(0);
-  for (const metrics of metaMetrics) {
-    expect(metrics.overflow).toBe("visible");
-    expect(metrics.scrollHeight).toBeLessThanOrEqual(metrics.clientHeight + 1);
-  }
+  const articles = page.locator('#learningArticleGrid [data-learn-article-card]');
+  const total = await articles.count();
+  const firstDate = await firstCard.locator('time').getAttribute('datetime');
+  await page.clock.setFixedTime(new Date(firstDate + 'T12:00:00Z'));
+  await toolbar.locator('#phrasePeriodFilter').selectOption('7');
+  const recent = await page.locator('#learningArticleGrid [data-learn-article-card]:visible').count();
+  expect(recent).toBeGreaterThan(0);
+  expect(recent).toBeLessThan(total);
+  await expect(page.locator('#articleFilterStatus')).toHaveText(`${total}件中${recent}件を表示しています`);
+  await toolbar.locator('[data-view-mode="compact"]').click();
+  await expect(firstCard.locator('time')).toBeVisible();
+  await expect(firstCard.locator('.life-list-category')).toBeVisible();
+  await expect(firstCard.locator('.life-media')).toBeHidden();
 
   await openRoute(page, "/germany/ja/learn-german/pharmacy-prescription-phrases/");
   const typeMetrics = await page.locator(".article-body code").first().evaluate((element) => {
@@ -428,7 +428,7 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
   ]);
 
   const ribbon = page.locator(".header-navigation .header-nav");
-  await expect(ribbon.locator("a")).toHaveCount(7);
+  await expect(ribbon.locator("a")).toHaveCount(6);
   await expect(ribbon.locator('a[aria-current="page"]')).toHaveAccessibleName("ホーム");
   await expect(page.locator(".home-crumb, .header-quick-nav")).toHaveCount(0);
   await expect(page.locator(".home-brand-film")).toHaveAttribute("href", "/germany/ja/about/#brand-film");
@@ -520,7 +520,7 @@ test("Community detail modal uses a text-first layout without photos", async ({ 
   await expect(modal).toBeHidden();
 });
 
-test("Community renders active fixtures and links to the generated detail page", async ({ page }) => {
+test("Community cards open a preview and the details link opens the generated page", async ({ page }) => {
   await page.route("https://drive.google.com/**", (route) => route.fulfill({
     body: '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#829ab1"/></svg>',
     contentType: "image/svg+xml",
@@ -549,10 +549,19 @@ test("Community renders active fixtures and links to the generated detail page",
   await expect(opener).toHaveAttribute("href", new RegExp(`${fixturePhotoCommunityPost.detail_url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`));
   await opener.focus();
   await expect(opener).toBeFocused();
-  await Promise.all([
-    page.waitForURL(new RegExp(`${fixturePhotoCommunityPost.detail_url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`)),
-    page.keyboard.press("Enter")
-  ]);
+  await page.keyboard.press("Enter");
+  const modal = page.locator("#detailModal");
+  await expect(modal).toBeVisible();
+  await expect(modal.locator("#detailTitle")).toHaveText(fixturePhotoCommunityPost.title);
+  await expect(page).toHaveURL(/\/community\/#post-/);
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+  await expect(opener).toBeFocused();
+  await expect(page).toHaveURL(/\/community\/$/);
+  const detailLink = photoCard.locator(".detail-open-link");
+  await expect(detailLink).toHaveAttribute("target", "_blank");
+  const detailHref = await detailLink.getAttribute("href");
+  await page.goto(detailHref);
   await expect(page.locator(".public-detail-page h1")).toHaveText(fixturePhotoCommunityPost.title);
   await expect(page.locator(".public-detail-gallery img").first()).toHaveAttribute("src", photoSrc);
   await expect(page.getByRole("button", {name:"非公開で連絡する", exact:true})).toHaveCount(0);

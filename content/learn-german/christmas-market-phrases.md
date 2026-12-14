@@ -13,13 +13,13 @@ last_verified: "2026-12-06"
 next_review: "2027-11-01"
 tags: ["クリスマスマーケット","グリューワイン","Pfand","屋台グルメ","買い物","A1","A2","B1"]
 canonical_url: "/germany/ja/learn-german/christmas-market-phrases/"
-image: "/assets/img/events/gluehwein-christmas-market-guide.webp"
-image_alt: "オスナブリュックのクリスマスマーケットのグリューワイン（2015年撮影）"
-image_caption: "2015年のクリスマスマーケットの参考写真。撮影：Basotxerri / Wikimedia Commons / CC BY-SA 4.0。"
-image_credit: "Wikimedia Commons / Basotxerri / CC BY-SA 4.0"
+image: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
+image_alt: "ミュンヘンのクリスマスマーケットで木のカウンターに置かれたグリューワインのマグ"
+image_caption: "ミュンヘンのクリスマスマーケットのグリューワイン。2024年撮影。"
+image_credit: "Bastian Riccardi / Pexels"
 related_articles: ["cafe-restaurant-phrases","christmas-new-year-greetings","travel-german-phrases","shopping-phrases"]
 official_sources: [{"title":"ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"},{"title":"ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/"},{"title":"Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）","url":"https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html"},{"title":"Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）","url":"https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit"}]
-image_url: "/assets/img/events/gluehwein-christmas-market-guide.webp"
+image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 ---
 
 # ドイツのクリスマスマーケットで使えるドイツ語｜グリューワインの注文・Pfand・屋台グルメ・お土産の実践会話
@@ -502,7 +502,7 @@ Pfand を払っただけでカップを購入したことにはなりません�
 - [カフェ・レストランで使うドイツ語](/germany/ja/learn-german/cafe-restaurant-phrases/)
 - [クリスマス・年末年始のドイツ語あいさつ](/germany/ja/learn-german/christmas-new-year-greetings/)
 - [旅行で使うドイツ語フレーズ](/germany/ja/learn-german/travel-german-phrases/)
-- [クリスマスマーケットの屋台グルメ10選](/germany/ja/events/columns/christmas-market-food-guide/)
+- [クリスマスマーケットの屋台グルメ図鑑](/germany/ja/events/columns/christmas-market-food-guide/)
 - [グリューワインとは？](/germany/ja/events/columns/gluehwein-christmas-market-guide/)
 - [ケルンのクリスマスマーケットガイド](/germany/ja/events/cologne-christmas-markets-2026-guide/)
 

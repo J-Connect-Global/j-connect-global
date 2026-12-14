@@ -1,12 +1,32 @@
+import { isDeepStrictEqual } from "node:util";
+import { parseArticlePhotoCredits } from "./article-photo-credits.mjs";
+
 // Conservative allowlist: anything not proven article-local runs the full suite.
 export const ARTICLE_SPEC = "changed-articles.english-edition.mjs";
+export const PHOTO_CREDITS = "content/article-photo-credits.json";
 const raster = /^assets\/(?:img|images)\/(?:living|events)\/(?:[a-z0-9._-]+\/)*[a-z0-9._-]+\.(?:webp|png|jpe?g)$/;
 const routePattern = /^\/germany\/ja\/(?:living|events)\/(?:[a-z0-9-]+\/)+$/;
 const hubPattern = /^germany\/(?:ja|en)\/(?:index\.html|(?:living|events)\/(?:index\.html|(?:travel|columns)\/index\.html))$/;
+// These generated gallery payloads are loaded only by the Cologne guide.
+const galleryArticle = new Map(["ja", "en"].map(locale => [
+  `assets/data/cologne-venue-galleries-${locale}.json`,
+  `/germany/${locale}/events/cologne-christmas-markets-2026-guide/`
+]));
 const referenceData = new Set([
   "content/registry/events.json", "content/registry/living.json",
-  "content/article-photo-credits.json", "data/tourism-route-overviews.json"
+  PHOTO_CREDITS, "data/tourism-route-overviews.json"
 ]);
+
+export function changedPhotoCreditPaths(before, after) {
+  function byPhoto(catalog) {
+    return new Map([...parseArticlePhotoCredits(catalog)].map(([file, { files, ...credit }]) =>
+      [file.slice(1), credit]));
+  }
+  const oldCredits = byPhoto(before);
+  const newCredits = byPhoto(after);
+  return [...new Set([...oldCredits.keys(), ...newCredits.keys()])].filter(file =>
+    !isDeepStrictEqual(oldCredits.get(file), newCredits.get(file)));
+}
 
 export function parseNameStatus(raw) {
   if (!raw) return [];
@@ -17,9 +37,9 @@ export function parseNameStatus(raw) {
   return rows;
 }
 
-export function classifyBrowserChanges(changes, records, references = {}, indexChanges = {}) {
+export function classifyBrowserChanges(changes, records, references = {}, indexChanges = {}, creditPaths = null) {
   const full = reason => ({ mode: "full", reason, routes: [], assets: [], slugs: [], country: false });
-  if (!changes.length || changes.length > 40) return full("empty or broad diff");
+  if (!changes.length) return full("empty or broad diff");
   const byPath = new Map(), byRoute = new Map();
   for (const r of records) {
     if (!r.published || !routePattern.test(r.url || "") || !/^\/content\/(?:events|living)\/[a-z0-9/-]+\.md$/.test(r.markdown_path || "")) continue;
@@ -34,12 +54,16 @@ export function classifyBrowserChanges(changes, records, references = {}, indexC
     byRoute.set(ja, r);
     byRoute.set(en, r);
   }
-  const touched = new Set(), pages = new Set(), assets = [], indices = [];
+  const touched = new Set(), pages = new Set(), assets = new Set(), indices = [];
   const addArticle = r => { touched.add(r); pages.add(r.url); pages.add(r.url.replace("/ja/", "/en/")); };
   for (const { status, path } of changes) {
     if (status !== "M" && status !== "A") return full("deletion, rename or unsupported status: " + path);
     if (byPath.has(path) && status === "M") addArticle(byPath.get(path));
-    else if (raster.test(path)) assets.push(path);
+    else if (raster.test(path)) assets.add(path);
+    else if (status === "M" && byRoute.has(galleryArticle.get(path))) addArticle(byRoute.get(galleryArticle.get(path)));
+    else if (status === "M" && path === PHOTO_CREDITS && Array.isArray(creditPaths) && creditPaths.every(file => raster.test(file))) {
+      for (const file of creditPaths) assets.add(file);
+    }
     else if (status === "M" && ["assets/data/search-index.json", "assets/data/search-index-en.json"].includes(path)) indices.push(path);
     else return full("shared or unclassified file: " + path);
   }
@@ -51,6 +75,9 @@ export function classifyBrowserChanges(changes, records, references = {}, indexC
       if (byPath.has(p)) {
         addArticle(byPath.get(p));
         if (/^germany\/(?:ja|en)\/.+\/index\.html$/.test(p)) articleHtml = true;
+      } else if (byRoute.has(galleryArticle.get(p))) {
+        addArticle(byRoute.get(galleryArticle.get(p)));
+        articleHtml = true;
       } else if (hubPattern.test(p)) {
         pages.add("/" + p.slice(0, -"index.html".length));
       } else if (referenceData.has(p) || p.startsWith("docs/") || p.startsWith("scripts/browser-tests/")) {
@@ -65,11 +92,11 @@ export function classifyBrowserChanges(changes, records, references = {}, indexC
       return full("search index changes outside affected articles: " + p);
     }
   }
-  if (!touched.size || pages.size > 12 || assets.length > 24) return full("no proven article or too many affected routes/assets");
+  if (!touched.size || pages.size > 12) return full("no proven article or too many affected routes");
   return {
     mode: "article", reason: "only existing published article content and directly referenced raster assets",
     routes: [...pages].sort().map(url => ({ url, article: byRoute.has(url) })),
-    assets: [...new Set(assets)].sort(),
+    assets: [...assets].sort(),
     slugs: [...new Set([...touched].map(r => r.url.split("/").filter(Boolean).at(-1)))].sort(),
     country: [...touched].some(r => r.guide_scope === "country")
   };

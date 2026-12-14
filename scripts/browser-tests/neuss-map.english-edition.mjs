@@ -8,7 +8,7 @@ for (const edition of ['ja', 'en']) {
     test.setTimeout(75_000);
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
-    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+    await page.addInitScript(() =>  window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
     const route = `/germany/${edition}/events/${slug}/`;
     const response = await page.goto(route);
     expect(response.ok()).toBe(true);
@@ -43,20 +43,11 @@ for (const edition of ['ja', 'en']) {
     const mapTable = main.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
       has: page.locator('a[href*="google.com/maps/search/"]')
     });
-    await expect(mapTable).toHaveCount(1);
-    const rows = mapTable.locator('tbody tr');
-    await expect(rows).toHaveCount(5);
-    for (const [index, place] of locations.entries()) {
-      const row = rows.nth(index);
-      await expect(row).toContainText(place);
-      await expect(row.locator('a[href*="google.com/maps/search/"]')).toHaveCount(1);
-    }
-    await expect(rows.nth(2)).toContainText(edition === 'ja' ? '終了' : 'ended');
-
+    await expect(mapTable).toHaveCount(0);
     const entireArticle = await main.innerText();
     expect(entireArticle).toContain('2026');
     expect(entireArticle).toContain('2027');
-    const schedule = main.locator('[data-market-schedule]');
+    const schedule = main.locator('[data-cologne-schedule]');
     await schedule.getByRole('tab').last().click();
     const hours = schedule.locator('.market-city-hours tbody tr').nth(3);
     await expect(hours).toBeVisible();
@@ -72,7 +63,7 @@ for (const edition of ['ja', 'en']) {
       await testInfo.attach(`neuss-${edition}-${testInfo.project.name}-${key}`, { path: pathname, contentType: 'image/png' });
     };
     await capture(map.locator('xpath=ancestor::figure[1]'), 'map');
-    await capture(mapTable, 'locations');
+    await capture(schedule, 'locations');
     await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     await capture(page, 'header');
   });

@@ -15,6 +15,7 @@
   "cities": [
     {
       "city": "duesseldorf",
+      "google_my_maps_id": "1oi9NfE9pHRwYlFsv1cGOKJPPT44f7gc",
       "article_slug": "christmas-markets-duesseldorf",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/christmas-markets-duesseldorf/",
       "official_sources": [
@@ -484,6 +485,7 @@
     },
     {
       "city": "aachen",
+      "google_my_maps_id": "170slenKyVrj6dm5KRlP4-mrBuxbPBfs",
       "article_slug": "aachen-christmas-market-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/aachen-christmas-market-2026-guide/",
       "official_sources": [
@@ -680,6 +682,7 @@
     },
     {
       "city": "neuss",
+      "google_my_maps_id": "1pgwupJmgFHibg04b5uYku4ZyVmuJRnQ",
       "article_slug": "neuss-christmas-markets-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/neuss-christmas-markets-2026-guide/",
       "official_sources": [
@@ -967,6 +970,7 @@
     },
     {
       "city": "frankfurt",
+      "google_my_maps_id": "1HhngWnZMyrOkRQdI4XOBQOVcP_36tjY",
       "article_slug": "frankfurt-christmas-market-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/frankfurt-christmas-market-2026-guide/",
       "official_sources": [
@@ -1239,6 +1243,7 @@
     },
     {
       "city": "stuttgart",
+      "google_my_maps_id": "1A_pI6KPX-zMxG-7TH6mzYzyW9gL2jpw",
       "article_slug": "stuttgart-christmas-market-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/stuttgart-christmas-market-2026-guide/",
       "official_sources": [
@@ -1475,6 +1480,7 @@
     },
     {
       "city": "nuremberg",
+      "google_my_maps_id": "1_pcjyhwmUjmFGyyzKeEc5lUDdieiBjE",
       "article_slug": "nuremberg-christkindlesmarkt-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
       "official_sources": [
@@ -1770,6 +1776,7 @@
     },
     {
       "city": "dresden",
+      "google_my_maps_id": "18T-3RryEDjrhRttzYRpPvOy50TNIPq4",
       "article_slug": "dresden-striezelmarkt-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/dresden-striezelmarkt-2026-guide/",
       "official_sources": [
@@ -2103,6 +2110,7 @@
     },
     {
       "city": "munich",
+      "google_my_maps_id": "10_fsJQzHYUyk9w2j7KzgnPku10BcNi8",
       "article_slug": "munich-christmas-markets-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/munich-christmas-markets-2026-guide/",
       "official_sources": [
@@ -2470,6 +2478,7 @@
     },
     {
       "city": "berlin",
+      "google_my_maps_id": "1TVjOm3fi9Z3t3mA0TIqOwut9gD45DQ8",
       "article_slug": "berlin-christmas-markets-2026-guide",
       "article_url_ja": "https://j-connect-global.com/germany/ja/events/berlin-christmas-markets-2026-guide/",
       "official_sources": [
@@ -3058,6 +3067,7 @@
       "name_ja": "ハンブルク",
       "name_de": "Hamburg",
       "name_en": "Hamburg",
+      "google_my_maps_id": "1iqijwGGl87Lk-XwngB9NwAuCpuHAXbs",
       "article_path": "content/events/hamburg-christmas-markets-2026-guide.md",
       "article_path_en": "content/english/events/hamburg-christmas-markets-2026-guide.json",
       "article_url_en": "https://j-connect-global.com/germany/en/events/hamburg-christmas-markets-2026-guide/",
@@ -3083,6 +3093,8 @@
     {
       "id": "cologne",
       "city": "cologne",
+      "google_my_maps_id": "1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w",
+      "illustration_overlay": {"number": 9, "label": "ヘブニュー", "name": "HEAVENUE", "place": "Friesenplatz"},
       "name_ja": "ケルン",
       "name_de": "Köln",
       "name_en": "Cologne",
@@ -3210,6 +3222,7 @@
         },
         {
           "id": "cologne-4",
+          "timeline_label": {"ja": "④ 港マーケット", "en": "④ Harbour Market"},
           "number": 4,
           "name_ja": "チョコレート博物館前",
           "name_de": "Hafen-Weihnachtsmarkt",

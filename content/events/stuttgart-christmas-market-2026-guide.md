@@ -104,15 +104,9 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 4つの広場は中心部にまとまっています。北の③シュロス広場から南西へ②シラー広場、その南へ①マルクト広場、東側へ④カール広場という位置関係です。旧宮殿・新宮殿・シュティフト教会は街歩きの目印で、別の市場として数えていません。
 
 :::market-map
-![雪景色のシュトゥットガルトを描いた立体イラストマップ。クリスマスマーケットの4広場と宮殿・教会](/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![雪景色のシュトゥットガルトを描いた立体イラストマップ。クリスマスマーケットの4広場と宮殿・教会](/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-| 番号・広場 | 現地名 | 最寄り駅の候補 | 地図 |
-| --- | --- | --- | --- |
-| ① マルクト広場 | Marktplatz | Rathaus／S-Bahn Stadtmitte | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.77516,9.17843) |
-| ② シラー広場 | Schillerplatz | Charlottenplatz／Schlossplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.77715,9.1785) |
-| ③ シュロス広場 | Schlossplatz | Schlossplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.77847,9.17976) |
-| ④ カール広場・骨董市 | Karlsplatz | Charlottenplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=48.77657,9.18093) |
 
 ピンは広場の代表地点です。屋台番号、案内所、トイレは[2026年の公式会場図](https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf)で確認できます。地理データの利用条件は[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)へ。以下の滞在時間は、飲食や買い物を含む編集部の計画目安です。
 
@@ -124,6 +118,8 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 | ② シラー広場 | 石畳と旧宮殿。夕方の公演にも寄りやすい | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=48.77715,9.1785) |
 | ③ シュロス広場 | 小型列車や飾り付け工作、新宮殿前に観覧車 | 3/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=48.77847,9.17976) |
 | ④ カール広場・骨董市 | 古書・時計・食器を探せる骨董・工芸市 | 2/3 | 1/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=48.77657,9.18093) |
+
+:::market-video
 
 ### ① マルクト広場（Marktplatz）：屋根飾りと街のにぎわい [Google マップ](https://www.google.com/maps/search/?api=1&query=48.77516,9.17843)
 
@@ -157,8 +153,6 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 
 ### ④ カール広場・骨董市（Karlsplatz）：古い時計や小さな宝物を探す [Google マップ](https://www.google.com/maps/search/?api=1&query=48.77657,9.18093)
 
-![カール広場の木々の下に、食器や古道具を並べた通常の蚤の市のテントを写した実写真](/assets/img/events/stuttgart-karlsplatz-real-20261206.webp "④ カール広場の通常市の風景（2019年6月撮影）。冬の骨董・工芸市とは屋台の配置が異なります。")
-
 **骨董品・時計・アクセサリー・贈り物｜滞在目安：20〜40分**
 
 旧宮殿の東側にある広場では、約10棟の屋台に古書、時計、ジュエリー、磁器などが集まります。大きな市場の食べ歩きに、品物を一つずつ眺める時間を加えたい人に向いています。年代や状態、持ち帰りの梱包は、気になる品を見つけた店で確認しましょう。
@@ -188,6 +182,10 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 シュヴァーベンの味から選ぶなら、①M83・②S30のマウルタッシェンや②S5のシュプフヌーデルン。①M2にはお土産向きのシュプリンガーレと菓子型があります。
 
 **お土産は食べ物と工芸品を分けて選ぶと探しやすくなります。** ①M2にはアニス風味の型押し菓子シュプリンガーレと菓子型、①M58には紙の星があります。木のおもちゃ、陶器、クリスマス飾りを市場で見比べ、時計や古書は④へ。菓子型や飾りは食べ物ではないので、店頭で用途を確認しましょう。
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![マウルタッシェン](/assets/images/events/christmas-food/maultaschen.webp) | マウルタッシェン | シュヴァーベンの具入りパスタ。①のM83と②のS30で案内されています。 | [主催者の会場案内](https://www.stuttgarter-weihnachtsmarkt.de/de/) |
 
 ### クリスマスマーケットの定番
 

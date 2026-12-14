@@ -93,19 +93,11 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 ①〜⑥は、中心市街地に広がるフランクフルト・クリスマスマーケットの会場エリアです。六つすべてが別主催の独立イベントではありません。すべてマイン川の北側にあり、③・④の繁華街から⑤を通り、②・①の旧市街、⑥の川辺へ歩けます。
 
 :::market-map
-![雪景色のフランクフルトを描いた立体イラストマップ。①〜⑥のクリスマスマーケット6エリア](/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![雪景色のフランクフルトを描いた立体イラストマップ。①〜⑥のクリスマスマーケット6エリア](/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-| 番号・主名称 | 現地名 | 最寄り駅の候補 | 地図 |
-| --- | --- | --- | --- |
-| ① レーマーベルク広場 | Römerberg | Dom/Römer | [レーマーベルク広場の地図](https://www.google.com/maps/search/?api=1&query=50.11028,8.6822) |
-| ② パウルス広場 | Paulsplatz | Römer/Paulskirche・Dom/Römer | [パウルス広場の地図](https://www.google.com/maps/search/?api=1&query=50.111111,8.681389) |
-| ③ ハウプトヴァッヘ | Hauptwache | Hauptwache | [ハウプトヴァッヘの地図](https://www.google.com/maps/search/?api=1&query=50.11349,8.67873) |
-| ④ ロスマルクト広場 | Roßmarkt | Hauptwache | [ロスマルクト広場の地図](https://www.google.com/maps/search/?api=1&query=50.11228,8.67669) |
-| ⑤ シュトルツェ広場 | Rosa Weihnacht · Friedrich-Stoltze-Platz | Hauptwache | [シュトルツェ広場の地図](https://www.google.com/maps/search/?api=1&query=50.11274,8.67975) |
-| ⑥ マイン川沿い | Mainkai / Fahrtor | Dom/Römer | [マイン川沿いの地図](https://www.google.com/maps/search/?api=1&query=50.10934,8.68191) |
 
-ピンは代表地点です。⑥はFahrtor側から川辺に続くエリアを一つの番号で示しており、子ども向け会場と船は**アイゼルナー・シュテーク（Eiserner Steg）の東側の北岸**へ進みます。橋を渡る必要はありません。屋台・トイレの位置は[2026年の公式会場図](https://www.visitfrankfurt.travel/fileadmin/Mediendatenbank/Feste/Weihnachtsmarkt/Frankfurter_Weihnachtsmarkt_2026_Orientierungsplan.jpg)、正確な経路は上表の地図を利用してください。[地理データの利用条件](https://www.openstreetmap.org/copyright)
+ピンは代表地点です。⑥はFahrtor側から川辺に続くエリアを一つの番号で示しており、子ども向け会場と船は**アイゼルナー・シュテーク（Eiserner Steg）の東側の北岸**へ進みます。橋を渡る必要はありません。屋台・トイレの位置は[2026年の公式会場図](https://www.visitfrankfurt.travel/fileadmin/Mediendatenbank/Feste/Weihnachtsmarkt/Frankfurter_Weihnachtsmarkt_2026_Orientierungsplan.jpg)、正確な経路は各会場の見出しの地図アイコンをご利用ください。[地理データの利用条件](https://www.openstreetmap.org/copyright)
 
 各会場の滞在時間と徒歩時間は、混雑や買い物で変わる編集部の計画目安です。
 
@@ -119,6 +111,8 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 | ④ ロスマルクト広場 | クリスマスピラミッド越しに高層ビルを眺める | 3/3 | 2/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11228,8.67669) |
 | ⑤ シュトルツェ広場 | ピンクの灯りに囲まれて飲食を楽しむ広場 | 3/3 | 1/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11274,8.67975) |
 | ⑥ マイン川沿い | マイン川沿いの屋台と予約制の船上企画 | 3/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.10934,8.68191) |
+
+:::market-video
 
 ### ① レーマーベルク広場（Römerberg）：ツリーと木組みの旧市街 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11028,8.6822)
 
@@ -172,8 +166,6 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 ### ⑥ マイン川沿い（Mainkai / Fahrtor）：川風と家族の体験を楽しむ [Google マップ](https://www.google.com/maps/search/?api=1&query=50.10934,8.68191)
 
-![マイン川の対岸から見たMainkaiの船着場と、右側に延びるアイゼルナー・シュテークの夕景](/assets/images/events/frankfurt-mainkai-20261206.webp "⑥ 対岸から見るマインカイとアイゼルナー・シュテーク（2020年2月、マーケット会期外）。")
-
 **子ども連れ・川辺の景色｜滞在目安：30〜60分、船の催しは別途約1時間**
 
 ①の南側からFahrtorを抜けると、視界がマイン川へ開けます。2026年は橋の東側で、工作室、子どもの乗り物、船上の音楽やお話など、家族向けの楽しみが充実。屋台を眺める時間と、子どもが参加する時間を分けて計画しやすい場所です。
@@ -202,6 +194,10 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 フランクフルトの名物はベートマンヒェンと温かいリンゴ酒。マジパン菓子は半割りアーモンドが三つ付く形が目印です。
 
 **お土産のプラム人形は、飾って楽しむもの。** 干しプラムの胴体とクルミの頭を持つ「クヴェッチェメンヒェン（Quetschemännchen）」は、19世紀には求愛の贈り物にも使われたそうです。食事の一品として選ぶのではなく、小さな工芸品として見比べてみましょう。[市の文化資料](https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html) ／ [関連記事：クリスマスツリーの由来](/germany/ja/events/columns/christmas-tree-origin-germany/)
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![ベートマンヒェン](/assets/images/events/christmas-food/marzipan.webp) | ベートマンヒェン | 半割りアーモンドが三つ付く、フランクフルトのマジパン菓子。写真は一般的なマジパンのイメージ。 | [フランクフルト観光局の案内](https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt) |
 
 ### クリスマスマーケットの定番
 

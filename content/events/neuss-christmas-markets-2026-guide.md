@@ -18,10 +18,10 @@ published: true
 canonical_url: "/germany/ja/events/neuss-christmas-markets-2026-guide/"
 official_url: "https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026"
 source_type: "manual"
-image: "/assets/img/events/neuss-christmas-markets-2026-guide.webp"
-image_alt: "雪の降る夕暮れ、木製の屋台とイルミネーションを楽しむ家族を描いたノイスのクリスマスマーケットのAI生成イメージ"
-image_caption: "AI生成イメージ。実際のノイスの会場写真や正確な建物・配置を再現したものではありません。"
-image_credit: "AI-generated image / J-Connect Global"
+image: "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp"
+image_alt: "ノイスのミュンスター広場のクリスマスマーケット。聖堂を背景に屋台を巡る来場者（2007年12月撮影）。"
+image_caption: "ノイスのミュンスター広場のクリスマスマーケット。聖堂を背景に屋台を巡る来場者（2007年12月撮影）。"
+image_credit: "Helmut Wessels"
 related_articles: ["christmas-markets-duesseldorf", "nrw-christmas-opening-hours-2026", "christmas-post-germany-to-japan-2026"]
 official_sources:
   - title: "ノイス市：Neusser Weihnachtsmärkte 2026（2026年12月4日更新）"
@@ -85,21 +85,14 @@ disclaimer_type: "event"
 
 ## 会場マップと番号一覧
 
-中心街と北部・競馬場公園の会場は離れています。③フライトホーフは11月29日、④北部ニコラウス市は12月6日に終了しました。地図の番号や色は営業状況のリアルタイム表示ではありません。下表の開催日・営業時間と合わせて確認してください。
+中心街と北部・競馬場公園の会場は離れています。③フライトホーフは11月29日、④北部ニコラウス市は12月6日に終了しました。地図の番号や色は営業状況のリアルタイム表示ではありません。日程表の開催日・営業時間と合わせて確認してください。
 
 :::market-map
-![雪景色のノイスを描いた立体イラストマップ。クリスマスマーケット5会場と主要ランドマーク](/assets/images/events/neuss-christmas-market-3d-winter-ja-20261207.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。北部④と旧市街の距離を圧縮して描いています（④の約2.9 kmは①からの直線距離）。③④は終了済み、⑤は週末限定です。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+![雪景色のノイスを描いた立体イラストマップ。クリスマスマーケット5会場と主要ランドマーク](/assets/images/events/neuss-christmas-market-3d-winter-ja-20261207.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。北部④と旧市街の距離を圧縮して描いています（④の約2.9 kmは①からの直線距離）。③④は終了済み、⑤は週末限定です。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
 :::
 
-番号は下表と対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各行の地図リンク、営業日は記事内の公式案内で確認してください。
+番号は日程表と会場紹介に対応しています。ピンは会場の代表地点で、入場口や屋台一軒ごとの位置を示すものではありません。経路は各会場見出しの地図アイコン、営業日は記事内の公式案内で確認してください。
 
-| 番号 | 会場 | 現地名・エリア | 地図 |
-| --- | --- | --- | --- |
-| 1 | ミュンスター広場 | Münsterplatz | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.1991611,6.6925194) |
-| 2 | アム・コンヴェント | Am Konvent | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.2001129,6.6902299) |
-| 3 | フライトホーフ（11月29日終了） | Freithof | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.19888,6.69406) |
-| 4 | 北部・ニコラウス市（12月6日終了） | Further Nikolausmarkt · Neusser Weyhe | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.21726,6.66303) |
-| 5 | ヴェットハレのクリスマス市 | Rennbahn-Weihnacht · Wetthalle | [地図を開く](https://www.google.com/maps/search/?api=1&query=51.1974153,6.6993397) |
 
 会場の位置・2026年の区分は[公式会場案内](https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026)で確認（2026年12月5日）。地理データの出典・利用条件：[OpenStreetMapの著作権ページ](https://www.openstreetmap.org/copyright)。
 
@@ -127,15 +120,11 @@ disclaimer_type: "event"
 
 ### ② アム・コンヴェント（Am Konvent）｜年明け1月6日まで [Google マップ](https://www.google.com/maps/search/?api=1&query=51.2001129,6.6902299)
 
-![Am Konventの旧ガレリア・カウフホーフ入口](/assets/images/events/neuss-am-konvent-2023.webp "② アム・コンヴェントの目印となる旧カウフホーフ入口（2023年4月撮影）。")
-
 ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のアドベント市。公式紹介にあるのは、子ども用メリーゴーランド、グリューワイン、ライベクーヘン、焼きソーセージ、アーモンド、フルーツ串などです。大規模な観光型マーケットとは違い、買い物の合間に軽食や休憩を組み合わせたい人に向いています。
 
 開催期間は11月14日〜2027年1月6日。月〜土11:00〜19:00、日14:00〜19:00。12月24日以降の祝日・大晦日・元日の例外営業時間は公式の通常時刻から推測せず、当日主催者に再確認してください。滞在目安は30〜60分。①の中心街と組み合わせやすい一方、日曜の開始は①より2時間遅い点に注意しましょう。
 
 ### ③ フライトホーフ（Freithof）｜11月29日の特別市は終了 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.19888,6.69406)
-
-![クィリヌス教会の2025年春の建物写真](/assets/img/events/neuss-quirinusmuenster-2025.webp "教会の位置を示す周辺ランドマーク写真（2025年3月16日）。作者：Chris06、CC BY-SA 4.0、縮小・WebP変換。Freithof市場の実景ではありません。")
 
 クィリヌス・アドベント市は11月29日（日）11:00〜18:30の1日だけでした。フライトホーフに設けられた催しでは舞台プログラム、食事と飲み物の屋台、子ども向けのフェイスペインティングが案内され、16:00には一緒にクリスマスソングを歌う企画もありました。周辺店舗の特別日曜営業（13:00〜18:00）も同日限りです。
 
@@ -143,15 +132,11 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 
 ### ④ ファーター・ニコラウス市（Further Nikolausmarkt）｜12月6日終了 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.21726,6.66303)
 
-![ノイス北部の聖ヨゼフ教会を2015年に撮影した実写](/assets/images/events/neuss-furth-st-josef-2015.webp "近隣の聖ヨゼフ教会の建物（2015年12月15日撮影）。作者：Chris06、CC BY-SA 4.0、トリミング・縮小・WebP変換。市場開催時の写真ではありません。")
-
 地元のInitiativkreis Nordstadt e.V.が手掛ける北部の地域行事で、中心街ではなくNeusser Weyhe（41462 Neuss）にあります。聖ニコラウスの日（12月6日）に合わせた催しで、子どもと街の人が集まる地域のアドベント文化を感じられます。郡の案内では12月6日16:00に子どもたちによる降誕劇が紹介されています。
 
 2026年の開催は12月3〜6日で終了しました。営業時間は木16:00〜21:00、金15:00〜21:00、土14:00〜21:00、日11:00〜20:00でした。12月7日以降は開催していません。食べ物・各出店品目・決済方法は公式一覧に詳細がないため断定しません。会場は中心街①②から離れた北部にあり、当時の見学目安は45〜75分です。
 
 ### ⑤ レンバーン・ヴァイナハト（Rennbahn-Weihnacht）｜指定週末の体験型市 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.1974153,6.6993397)
-
-![ノイス旧競馬場の施設と緑地を写した2023年の風景](/assets/images/events/neuss-racecourse-tribune-2023.webp "旧競馬場施設の参考写真（2023年6月6日）。作者：Solches、CC BY-SA 4.0、トリミング・縮小・WebP変換。Wetthalleや2026年のクリスマス市を写したものではありません。")
 
 会場は競馬場公園内のWetthalle Neuss（Am Rennbahnpark 1、41460 Neuss）です。旧競馬場の土地が公園として使われるようになった場所で、会場名はレースに由来します。体験の目玉はEisstockschießen（氷を使わない専用レーンで行うアイスストック）、画面上のトナカイが競争するRentierrennen、記念撮影用フォトボックスです。小さな子向けの専用ストックも用意されています。
 
@@ -171,7 +156,7 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 
 ①から②へは旧市街を歩いて移動できます。⑤を加える日は、中心街から競馬場公園までの移動時間を別に見ておきましょう。
 
-## 食べ物・飲み物：イラスト付き早見表
+## 食べ物・飲み物：写真カードと予算
 
 ### 地元で楽しむ食べ物とお土産
 
@@ -180,6 +165,10 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 品目は②の主催者ZINと⑤のWetthalleの案内で確認しました。
 
 [ZIN – Advent am Konvent](https://neuss-city.de/veranstaltung/advent-am-konvent/) ／ [Wetthalle – Rennbahn-Weihnacht](https://www.neussfeiert.de/rennbahn-weihnacht)
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![アム・コンヴェントのライベクーヘン](/assets/images/events/christmas-food/reibekuchen.webp) | アム・コンヴェントのライベクーヘン | ②で主催者が案内する、食べ歩きに向いたじゃがいもの揚げ焼き。 | [ZINの会場案内](https://neuss-city.de/veranstaltung/advent-am-konvent/) |
 
 ### クリスマスマーケットの定番
 
@@ -240,18 +229,6 @@ RegioBahnによると、デュッセルドルフ＝ゲレスハイム駅での�
 ## 歴史・文化：5会場が映すノイスのアドベント
 
 ノイスの冬の催しは、ひとつの大きな市場だけでなく歴史ある中心街、北部の住民主体のニコラウス行事、旧競馬場の体験型週末市に分かれています。①のクィリヌス教会は中世から続く街のランドマーク、③のフライトホーフは11月29日に地域の人々が集った特別市の場所です。④では聖ニコラウスの日に降誕劇を上演し、⑤では旧競馬場の敷地を冬のレジャーに活用しています。それぞれに違う地域の物語があり、開催日の違いも魅力の一部です。
-
-## 写真の撮影年・出典とAI表記
-
-掲載写真は①の市場風景（2007年）、②の旧カウフホーフ（2023年）、③と④の周辺教会（2025年・2015年）、⑤の旧競馬場（2023年）です。
-
-- ① [Neuss, Weihnachtsmarkt (2007) — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_%282007%29.jpg) — Helmut Wessels（Confessio）、Public Domain。
-
-- ③ [2025 Quirinusmünster Neuss — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2025_Quirinusm%C3%BCnster_Neuss.jpg) — Chris06、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
-
-- ④ [St. Josef (Neuss) (3) — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St._Josef_%28Neuss%29_%283%29.jpg) — Chris06、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
-
-- ⑤ [Neuss-Rennbahn-Tribuene — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neuss-Rennbahn-Tribuene.jpg) — Solches、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
 
 ## よくある質問（FAQ）
 

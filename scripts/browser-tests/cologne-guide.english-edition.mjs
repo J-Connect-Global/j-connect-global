@@ -28,11 +28,11 @@ for (const edition of ['ja', 'en']) {
       : /(?:Published|Updated|Dates?|Area|Venue):/i);
     const title = header.locator('h1');
     if (edition === 'ja') {
-      await expect(title).toHaveText('ケルンのクリスマスマーケット2026');
-      await expect(page).toHaveTitle('ケルンのクリスマスマーケット2026｜日程・会場マップ・回り方 | J-Connect Germany');
+      await expect(title).toHaveText('ケルンのクリスマスマーケット完全ガイド');
+      await expect(page).toHaveTitle('ケルンのクリスマスマーケット完全ガイド｜2026年の日程・会場マップ・回り方 | J-Connect Germany');
     } else {
-      await expect(title).toHaveText('Cologne Christmas Markets 2026');
-      await expect(page).toHaveTitle('Cologne Christmas Markets 2026: dates, map and walking routes | J-Connect Germany');
+      await expect(title).toHaveText('Cologne Christmas Markets: Complete Guide');
+      await expect(page).toHaveTitle('Cologne Christmas Markets: Complete Guide to 2026 Dates, Maps and Walking Routes | J-Connect Germany');
       await expect(article.locator('td[data-label="Dates"]')).toHaveText([
         '16 Nov–23 Dec', '23 Nov–23 Dec', '23 Nov 2026–10 Jan 2027',
         '13 Nov–23 Dec 2026; 26 Dec 2026–3 Jan 2027', '16 Nov–23 Dec',
@@ -268,7 +268,7 @@ for (const edition of ['ja', 'en']) {
       await expect(photo).toHaveAttribute('src', `/assets/images/events/cologne-local-${food}-ai-20261213.webp`);
       await photo.scrollIntoViewIfNeeded();
       await expect.poll(() => photo.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
-      await expect(card.locator('a')).toHaveAttribute('href', /^https:\/\//);
+      await expect(card.locator('a[href^="https://"]')).toHaveAttribute('href', /^https:\/\//);
     }
     await expect(article.locator('#cologne-local-food-note')).toHaveText(edition === 'ja'
       ? '掲載画像はAI生成イメージです。' : 'The images are AI-generated illustrations.');
@@ -484,7 +484,7 @@ for (const edition of ['ja', 'en']) {
     await expect(mapFrame).toHaveCount(1);
     await expect(mapFrame).toHaveAttribute('src', embeddedMap.href);
     await expect(video.getByRole('button')).toHaveCount(0);
-    await expect(video.getByRole('link')).toHaveCount(0);
+    await expect(video.getByRole('link')).toHaveAttribute('href', 'https://www.youtube.com/watch?v=o-nFPWNyncc');
     await video.scrollIntoViewIfNeeded();
     await expect(video.locator('figcaption')).toContainText('The Lovers Passport');
     await expect(videoFrame).toBeVisible();

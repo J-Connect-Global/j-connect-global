@@ -326,6 +326,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 ![大きなサンタクロースと池のそばの屋台](/assets/images/events/cologne-gallery-mediapark-4381848.webp "大きなサンタクロースと池のそばの屋台")
 ![ツリーの間で光るサンタクロースの飾り](/assets/images/events/cologne-gallery-mediapark-4381851.webp "ツリーの間で光るサンタクロースの飾り")
 ![夕暮れのメディアパークに並ぶ屋台と来場者](/assets/images/events/cologne-gallery-mediapark-4381850.webp "夕暮れのメディアパークに並ぶ屋台と来場者")
+![夕暮れのメディアパークに光るサンタ市場の看板と大きなサンタ像（2026年撮影）](/assets/images/events/cologne-gallery-mediapark-4381846.webp "夕暮れのメディアパークに光るサンタ市場の看板と大きなサンタ像（2026年撮影）")
 :::
 
 **体験・グループ・家族｜滞在目安：60〜90分**

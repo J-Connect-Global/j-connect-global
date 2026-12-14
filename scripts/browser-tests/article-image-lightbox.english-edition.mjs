@@ -66,8 +66,8 @@ for (const edition of ['ja', 'en']) {
     const previews = venue.locator('.cologne-gallery-previews');
     await expect(previews.locator('figure:visible')).toHaveCount(4);
     await expect(previews.locator('figure[data-gallery-overflow]:visible')).toHaveCount(0);
-    const more = previews.getByRole('button', { name: edition === 'ja' ? '残り3枚の写真を見る' : 'View 3 more photos' });
-    await expect(more).toHaveText('+3');
+    const more = previews.getByRole('button', { name: edition === 'ja' ? '残り4枚の写真を見る' : 'View 4 more photos' });
+    await expect(more).toHaveText('+4');
     const lead = venue.locator(':scope > figure');
     const layout = await venue.evaluate(node => {
       const photo = node.querySelector(':scope > figure img').getBoundingClientRect();
@@ -85,22 +85,26 @@ for (const edition of ['ja', 'en']) {
     await first.click();
     await expect(image).toBeVisible();
     await expect(image).toHaveAttribute('src', new URL(await first.getAttribute('href'), page.url()).href);
-    await expect(position).toHaveText('2 / 7');
+    await expect(position).toHaveText('2 / 8');
     await page.keyboard.press('Escape');
     await expect(first).toBeFocused();
 
     await more.click();
     await expect(image).toBeVisible();
     await expect(image).toHaveAttribute('src', new URL(await more.getAttribute('href'), page.url()).href);
-    await expect(position).toHaveText('5 / 7');
+    await expect(position).toHaveText('5 / 8');
     await dialog.getByRole('button', { name: edition === 'ja' ? '次の写真' : 'Next photo' }).click();
-    await expect(position).toHaveText('6 / 7');
+    await expect(position).toHaveText('6 / 8');
     await expect(image).toBeVisible();
     await expect(image).toHaveAttribute('src', new URL(await previews.locator('[data-gallery-overflow] a').first().getAttribute('href'), page.url()).href);
     await expect(dialog.locator('.jc-article-gallery-caption')).toContainText('KölnTourismus');
     await expect(dialog.getByRole('link', { name: 'CC BY-SA 4.0' })).toBeVisible();
     await page.keyboard.press('ArrowRight');
-    await expect(position).toHaveText('7 / 7');
+    await expect(position).toHaveText('7 / 8');
+    await page.keyboard.press('ArrowRight');
+    await expect(position).toHaveText('8 / 8');
+    await expect(image).toHaveAttribute('src', new URL('/assets/images/events/cologne-gallery-mediapark-4381846.webp', page.url()).href);
+    await expect(dialog.getByRole('link', { name: 'CC BY-SA 4.0' })).toBeVisible();
     await page.keyboard.press('Escape');
     await expect(more).toBeFocused();
   });

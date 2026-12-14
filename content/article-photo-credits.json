@@ -3,6 +3,55 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Die_St._Petri_Kirche_%2C_St._Peter%27s_Church_Hamburg_1.jpg",
+      "author": "Делфина",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-st-petri-landmark-2015.webp"
+      ],
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Sebald_N%C3%BCrnberg.JPG",
+      "author": "Aarp65",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/nuremberg-rathausplatz-sebald-2011.webp"
+      ],
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Galeria_Kaufhof_Neuss_2023-04-20_07-52-45.jpg",
+      "author": "Paintdog",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/neuss-am-konvent-2023.webp"
+      ],
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rudolfplatz_Weihnachtsmarkt_2014_Hahnentorburg.jpg",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/cologne-nikolausdorf-hahnentor-2014.webp",
+        "/assets/images/events/cologne-nikolausdorf-hahnentor-2014-768w.webp",
+        "/assets/images/events/cologne-nikolausdorf-hahnentor-2014-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Essen_Light_Festival_2018_(11).jpg",
       "author": "Wiki05",
       "license": "CC BY-SA 4.0",
@@ -567,6 +616,7 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "modifications": "横長トリミング・縮小・WebP/JPEG変換（改変版を元画像と同じCC BY-SAライセンスで公開）",
+      "archived": true,
       "files": [
         "/assets/img/events/cologne-christmas-markets-2026-guide.webp",
         "/assets/img/events/cologne-christmas-markets-2026-guide-768w.webp",
@@ -580,6 +630,7 @@
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "modifications": "横長トリミング・縮小・WebP/JPEG変換（改変版を元画像と同じCC BY-SAライセンスで公開）",
+      "archived": true,
       "files": [
         "/assets/img/events/berlin-christmas-markets-2026-guide.webp",
         "/assets/img/events/berlin-christmas-markets-2026-guide-768w.webp",
@@ -1330,6 +1381,7 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "modifications": "横長にトリミング・縮小・WebP/JPEG変換。元画像と同じライセンスで掲載。",
+      "archived": true,
       "files": [
         "/assets/img/events/germany-christmas-markets-2026.webp",
         "/assets/img/events/germany-christmas-markets-2026-768w.webp",
@@ -1693,6 +1745,7 @@
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
       "modifications": "縮小・WebP変換",
+      "archived": true,
       "files": [
         "/assets/images/events/christmas-market-frankfurt-square.webp",
         "/assets/images/events/christmas-market-frankfurt-square-480w.webp"
@@ -1864,6 +1917,7 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "archived": true,
       "files": [
         "/assets/images/events/cologne-skating-real-20261205.webp",
         "/assets/images/events/cologne-skating-real-20261205-768w.webp",
@@ -1986,7 +2040,8 @@
         "/assets/images/events/duesseldorf-winter-village-wide-real-20261206.webp",
         "/assets/images/events/duesseldorf-winter-village-wide-real-20261206-768w.webp",
         "/assets/images/events/duesseldorf-winter-village-wide-real-20261206-480w.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Visit Düsseldorf / Tourismus NRW",
@@ -2026,7 +2081,8 @@
         "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
         "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
         "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Wikimedia Commons",
@@ -2379,7 +2435,8 @@
         "/assets/img/events/stuttgart-karlsplatz-real-20261206.webp",
         "/assets/img/events/stuttgart-karlsplatz-real-20261206-768w.webp",
         "/assets/img/events/stuttgart-karlsplatz-real-20261206-480w.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "in.Stuttgart公式プレスギャラリー",
@@ -2497,7 +2554,8 @@
         "/assets/images/events/frankfurt-mainkai-20261206-480w.webp",
         "/assets/images/events/frankfurt-mainkai-20261206-768w.webp",
         "/assets/images/events/frankfurt-mainkai-20261206.webp"
-      ]
+      ],
+      "archived": true
     },
     {
       "source_name": "Wikimedia Commons",
@@ -2799,6 +2857,1916 @@
         "/assets/images/events/munich-schwabing-20261206.webp",
         "/assets/images/events/munich-schwabing-20261206-768w.webp",
         "/assets/images/events/munich-schwabing-20261206-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zeitz_AfD_Ulrich_Siegmund.jpg",
+      "author": "Dirk Bindmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "人物周辺のトリミング・縮小・WebP/JPEG変換。同ライセンスで掲載",
+      "files": [
+        "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp",
+        "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-768w.webp",
+        "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-480w.webp",
+        "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Memorial_site_Bernauer_Stra%C3%9Fe_04.jpg",
+      "author": "Domaine public",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/bernauer-strasse-memorial-2016.webp",
+        "/assets/images/events/bernauer-strasse-memorial-2016-480w.webp",
+        "/assets/images/events/bernauer-strasse-memorial-2016-768w.webp"
+      ]
+    },
+    {
+      "archived": true,
+      "files": [
+        "/assets/images/events/cologne-guide-trankgasse-photo.webp",
+        "/assets/images/events/cologne-guide-trankgasse-photo-768w.webp",
+        "/assets/images/events/cologne-guide-trankgasse-photo-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acc%C3%A8s_Station_Dom_Hauptbahnhof_Stadtbahn_Cologne_Trankgasse_-_Cologne_(DEA2)_-_2026-09-28_-_1.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015_0731_Apfelstrudel_Vanilleso%C3%9Fe_Edelweissh%C3%BCtte_S%C3%B6lden.jpg",
+      "author": "Takeaway",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/apfelstrudel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bratkartoffeln-mit-Speck.jpg",
+      "author": "Einfachkartoffel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/bacon-potatoes.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%BCrt%C5%91skal%C3%A1cs_-_Chimney_cake_(7885647654).jpg",
+      "author": "Leszek Leszczynski",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/baumstriezel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bethmaennchen1.jpg",
+      "author": "Alexander Klink",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/bethmaennchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brat%C3%A4pfel_1.JPG",
+      "author": "Brücke-Osteuropa",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/bratapfel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brezel_l_B%C3%A4ckerei-Raisch.jpg",
+      "author": "LenaRaisch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/brezel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chocolate_con_churros_20180604_094957.jpg",
+      "author": "Jorge Castro Ruso",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/churros.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cr%C3%AApe_au_sucre_au_Bouchon_breton_(octobre_2021).jpg",
+      "author": "Benoît Prieur",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/crepe.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg",
+      "author": "Rainer Z ...",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/currywurst.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eierpunsch_(3185186964).jpg",
+      "author": "charley1965 from London, England",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/eierpunsch.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Die_gr%C3%B6%C3%9Fte_Feuerzangenbowle_der_Welt.png",
+      "author": "Die Kessel GbR",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/feuerzangenbowle.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fischbroetchen_01_(fcm).jpg",
+      "author": "Frank C. Müller , Baden-Baden",
+      "license": "CC BY-SA 2.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/fischbroetchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flammlachs_Feuerschale.jpg",
+      "author": "HerrSchilling",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/flammlachs.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tarte_flamb%C3%A9e_alsacienne_514471722.jpg",
+      "author": "Lulu Durand",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/flammkuchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG",
+      "author": "EquatorialSky at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/fondue.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vanillekipferl-Nahaufnahme.jpg",
+      "author": "Schlurcher",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/gebaeck.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gebrannte_Mandeln.JPG",
+      "author": "User:Mattes",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/gebrannte-mandeln.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Germkn%C3%B6del_with_vanilla_sauce.jpg",
+      "author": "FakirNL",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/germknoedel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%B6gg_kastrull.JPG",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/gloegg.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChbier_(25117436738).jpg",
+      "author": "Maja Dumat from Deutschland (Germany)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/gluehbier.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fer_Gl%C3%BChwein.jpg",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/gluehwein-weiss.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fleischspiess_01_(RaBoe).jpg",
+      "author": "© Ra Boe / Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/grillspiesse.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tasse_hei%C3%9Fe_Schokolade_mit_Sahne,_Kaan-Marienborn_Caf%C3%A9,_Siegen.jpg",
+      "author": "Juan Emilio Prades Bel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/heisse-schokolade.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%A4sesp%C3%A4tzle_Zellbergst%C3%BCberl.jpg",
+      "author": "Benreis",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/kaesespaetzle.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaiserschmarrn_und_Apfelmus.jpg",
+      "author": "Ich",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/kaiserschmarrn.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/kanelbullar.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Semmelkn%C3%B6del_and_forest_mushrooms,_Oestrich.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/knoedel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sajtos-tejf%C3%B6l%C3%B6s_l%C3%A1ngos_pap%C3%ADrlapon.jpg",
+      "author": "Christian Kadluba",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/langos.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nuernberger_Lebkuchen_3183857869_0f3f7bcbe3.jpg",
+      "author": "https://www.flickr.com/photos/charley1965/",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/lebkuchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014_12_20_017_Weihnachtsmarkt_Deidesheim.jpg",
+      "author": "Friedrich Haag",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/lebkuchenherz.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:German_Marzipan_L%C3%BCbecker_Vielfalt.jpg",
+      "author": "Like_the_Grand_Canyon",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/marzipan.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schw%C3%A4bische_Maultaschen_(Ausschnitt).jpg",
+      "author": "Brücke-Osteuropa Derivative work MagentaGreen",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/maultaschen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nougat_de_Mont%C3%A9limar_(Wei%C3%9Fer_Nougat).jpg",
+      "author": "1falt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/nougat.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nuernberg_Drei_im_Weckla_001.JPG",
+      "author": "Janericloebe",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/nuernberger.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Toffee_Apples_-_panoramio.jpg",
+      "author": "Public Domain Photos",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/paradiesapfel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pulsnitzer_Pfefferkuchen_5.JPG",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/pfefferkuchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pralinen_01.JPG",
+      "author": "Traumrune",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/pralinen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Printen_-_3_Variationen.jpg",
+      "author": "Sascha Faber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/printen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quarkb%C3%A4llchen_1.JPG",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/quarkbaellchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reibekuchen_mit_Apfelmus.jpg",
+      "author": "Martin van Baal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/reibekuchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:R%C3%BCdesheimer_Kaffee.jpg",
+      "author": "Nastasia Knizhnikova",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/ruedesheimer-kaffee.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oberhofen-Weingut_Wilker-06-Schmalzbrot-2025-gje.jpg",
+      "author": "Gerd Eichmann",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/schmalzbrot.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Homemade_Kr%C3%A4ppelchen_in_a_paper_bag.jpg",
+      "author": "Olivia Fries",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/schmalzkuchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chocolate-Covered_Strawberry_Skewer.jpg",
+      "author": "Sannidhishetty",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/schokofruechte.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schokokuss_1_(fcm).jpg",
+      "author": "photographer: Frank C. Müller",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/schokokuss.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schupfnudeln_mit_Sauerkraut-RZ.jpg",
+      "author": "MarkusHagenlocher",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/schupfnudeln.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg",
+      "author": "Zerohund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/spekulatius.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dresdner_Christstollen_(Geb%C3%A4ck)_2H1A8810WI.jpg",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/stollen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goulash_soup_2014.jpg",
+      "author": "ainudil",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/suppentopf.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Th%C3%BCringer_Rostbratwurst_mit_Br%C3%B6tchen.JPG",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/thueringer.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gaufre_de_bruxelles_01.jpg",
+      "author": "Biagiob.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/waffel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zimtsterne.jpg",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/zimtsterne.webp"
+      ]
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/rothenburg.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Christmas_market.JPG",
+      "author": "Mosquitivy",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "archived": true,
+      "files": [
+        "/assets/images/events/christmas-atlas/heidelberg.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campus_Altstadt_Universit%C3%A4tsplatz_Heidelberg_Weihnachtsmarkt_bei_Vollmond.JPG",
+      "author": "Ribax (Diskussion) 08:40, 1. Aug. 2014 (CEST)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/heidelberg-universitaetsplatz-press.webp",
+        "/assets/images/events/christmas-atlas/heidelberg-universitaetsplatz-press-480w.webp"
+      ],
+      "source_name": "Heidelberg Marketing / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/130027/6382759",
+      "author": "© Heidelberg Marketing, Foto Tobias Schwerdt",
+      "license": "出典明記で関連記事への編集利用可",
+      "license_url": "https://www.presseportal.de/pm/130027/6382759#:~:text=Abdruck%20honorarfrei",
+      "modifications": "縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/img/events/germany-christmas-markets-heidelberg-press.webp",
+        "/assets/img/events/germany-christmas-markets-heidelberg-press-768w.webp",
+        "/assets/img/events/germany-christmas-markets-heidelberg-press-480w.webp",
+        "/assets/img/events/germany-christmas-markets-heidelberg-press-og.jpg"
+      ],
+      "source_name": "Heidelberg Marketing / Presseportal",
+      "source_url": "https://www.presseportal.de/pm/130027/6382759",
+      "author": "© Heidelberg Marketing, Foto Tobias Schwerdt",
+      "license": "出典明記で関連記事への編集利用可",
+      "license_url": "https://www.presseportal.de/pm/130027/6382759#:~:text=Abdruck%20honorarfrei",
+      "modifications": "縮小・WebP変換。OG画像のみ横長にトリミングしてJPEGへ変換。"
+    },
+    {
+      "files": [
+        "/assets/img/learn-german/christmas-market-phrases-munich.webp",
+        "/assets/img/learn-german/christmas-market-phrases-munich-768w.webp",
+        "/assets/img/learn-german/christmas-market-phrases-munich-480w.webp",
+        "/assets/img/learn-german/christmas-market-phrases-munich-og.jpg"
+      ],
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/warm-mulled-wine-at-munich-christmas-market-29719838/",
+      "author": "Bastian Riccardi",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "横長にトリミング・縮小・WebP/JPEG変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/nuremberg-christkindlesmarkt-mug-2014.webp"
+      ],
+      "source_name": "Pixabay",
+      "source_url": "https://pixabay.com/photos/mulled-claret-christmas-market-550332/",
+      "author": "garten-gg",
+      "license": "Pixabay Content License",
+      "license_url": "https://pixabay.com/service/license-summary/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/munich-christmas-market-mugs-2024.webp"
+      ],
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/traditional-munich-christmas-market-mulled-wine-29705578/",
+      "author": "Mâide Arslan",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/kiel-weihnachtsdorf-mug-2016.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsdorf_Kiel_Becher.jpg",
+      "author": "Siegbert Brey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。元画像と同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/dresden-augustusmarkt-mug-2025.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChweintasse_des_Augustusmarkts_(Dresden)_(1).jpg",
+      "author": "Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。元画像と同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-food/berlin-christmas-market-mug-2024.webp"
+      ],
+      "source_name": "Pexels",
+      "source_url": "https://www.pexels.com/photo/gluhwein-mug-at-berlin-christmas-market-29992360/",
+      "author": "Rajeev Singh",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups.webp",
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups-768w.webp",
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsgetr%C3%A4nk_Gl%C3%BChwein...._IMG_8596WI.jpg",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/ravenna.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Viadukt_Ravennaschlucht_mit_Weihnachtsmarkt_10.jpg",
+      "author": "Andreas Schwarzkopf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/leipzig.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leipzig-WeihnachstMarkt-Rathaus-und-Markt-vNW-D03090%2B4-pCOA2-16-12-2019-1640.jpg",
+      "author": "Joachim Köhler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/erfurt.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erfurt-Domplatz-Weihnachtsmarkt-3.jpg",
+      "author": "Dguendel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/reims.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_noel_reims_hautes_promenades_152658.jpg",
+      "author": "G.Garitan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/colmar.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl,_place_Jeanne_d%27Arc_(Colmar)_(1).jpg",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/salzburg.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Altstadt_-_Domplatz_Christkindlmarkt_-_2023_12_12-6.jpg",
+      "author": "Eweht",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/vienna.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wien,_Christkindlmarkt_am_Rathausplatz_2018_(3).jpg",
+      "author": "Palickap",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/prague.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_Prague_2021_04.jpg",
+      "author": "Helena Melezínková",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/krumlov.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C4%8Cesk%C3%BD_Krumlov_-_N%C3%A1m%C4%9Bst%C3%AD_Svornosti_-_View_SSW.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/valkenburg.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gemeentegrot_Valkenburg,_Kerstmarkt_2012_-_panoramio_(5).jpg",
+      "author": "Gimo61",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/antwerp.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stadhuis_Antwerpen_tijdens_kerstmarkt_2025.jpg",
+      "author": "ItsNyoty",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/brussels.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brussels_-_Christmas_Market_2009_(4255921205).jpg",
+      "author": "William Murphy from Dublin, Ireland",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/montreux.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pere_noel_Montreux.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/basel.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Advent_in_Basel-Weihnachtsmarkt_-_panoramio.jpg",
+      "author": "Pierre  Likissas",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/lucerne.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Luzern_Franziskanerplatz_1.jpg",
+      "author": "Paebi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/helsinki.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Helsinki_christmas_market_-_20241130_-_04.jpg",
+      "author": "AleWi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/copenhagen.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_at_Tivoli,_Copenhagen_(23309014673).jpg",
+      "author": "Maria  Eklind",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/paris.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grande_roue_des_Tuileries,_Paris_2_August_2015_001.jpg",
+      "author": "Norio NAKAYAMA from saitama, japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/bern.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waisenhausplatz,_Berne_Suisse.jpg",
+      "author": "Cactus0625",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/christmas-atlas/budapest.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:De%C3%A1k_Ferenc_utca,_Budapest_Christmas_Market_2012_(8227168833).jpg",
+      "author": "Top Budapest",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "横長にトリミング・縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-muensterplatz-market-2007.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_%282007%29.jpg",
+      "author": "Helmut Wessels (Confessio)",
+      "license": "Public Domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rostbratwurstbrot.png",
+      "author": "barfisch",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "3:2にトリミング・縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/bratwurst-im-broetchen.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_2H1A2116WI.jpg",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/zwickau-market-mugs-2018.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_(hot_mulled_wine)_in_a_glass_with_an_orange_slice_01.jpg",
+      "author": "Wheeler Cowperthwaite",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/red-mulled-wine-orange-2013.webp"
+      ],
+      "source_title": "Glühwein (hot mulled wine) in a glass with an orange slice 01",
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt2015Heilbronn11.jpg",
+      "author": "RaveDog; Julian Freyer",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/heilbronn-mulled-wine-mug-2015.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christkindlesmarkt_2023_N%C3%BCrnberg_136.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/nuremberg-christkindlesmarkt-bottles-2023.webp"
+      ],
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roter_Gl%C3%BChwein.jpg",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/dresden-red-mulled-wine-2011.webp"
+      ],
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kieler_Weihnachtsbecher_2009_Fisch.jpg",
+      "author": "Siegbert Brey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/kiel-fish-mug-2009.webp"
+      ],
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feuerzangenbowle_und_Kinderpunsch_im_WikiMUC.jpg",
+      "author": "Amrei-Marie",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/munich-wikimuc-punch-2026.webp"
+      ],
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apfelwein_Geripptes_Bembel.jpg",
+      "author": "Eva K. on Commons / Eva K. on German Wikipedia",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/frankfurt-style-apple-wine-2007.webp"
+      ],
+      "source_title": "Apfelwein Geripptes Bembel",
+      "archived": true
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:131211_Gl%C3%BChwein_Charlottenburg_01.JPG",
+      "author": "BKP",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/berlin-charlottenburg-boots-2011.webp"
+      ],
+      "source_title": "131211 Glühwein Charlottenburg 01"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChweinbecher_1.JPG",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/dresden-striezelmarkt-mugs-photo-2014.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DEU_Gluehweinbechertasse_Mulled_wine_mug_360_MSZ111222.jpg",
+      "author": "Monstourz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/braunschweig-mulled-wine-mug-2011.webp"
+      ],
+      "source_title": "DEU Gluehweinbechertasse Mulled wine mug 360 MSZ111222"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_(2007).jpg",
+      "author": "Helmut Wessels",
+      "license": "Public Domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Neuss,_Weihnachtsmarkt_(2007).jpg",
+      "modifications": "トリミング・縮小・WebP変換。",
+      "files": [
+        "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp",
+        "/assets/img/events/neuss-muensterplatz-market-2007-hero-768w.webp",
+        "/assets/img/events/neuss-muensterplatz-market-2007-hero-480w.webp",
+        "/assets/img/events/neuss-muensterplatz-market-2007-hero-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Weihnachtsmarkt_%2B_Dom.jpg",
+      "author": "Corradox",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。",
+      "files": [
+        "/assets/img/events/aachen-katschhof-market-2026-hero.webp",
+        "/assets/img/events/aachen-katschhof-market-2026-hero-768w.webp",
+        "/assets/img/events/aachen-katschhof-market-2026-hero-480w.webp",
+        "/assets/img/events/aachen-katschhof-market-2026-hero-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20241130.Altmarkt.590_Striezelmarkt.-022.jpg",
+      "author": "Bybbisch94",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。",
+      "files": [
+        "/assets/img/events/dresden-altmarkt-market-2024-hero.webp",
+        "/assets/img/events/dresden-altmarkt-market-2024-hero-768w.webp",
+        "/assets/img/events/dresden-altmarkt-market-2024-hero-480w.webp",
+        "/assets/img/events/dresden-altmarkt-market-2024-hero-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Tourismus NRW / Visit Düsseldorf",
+      "source_url": "https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village",
+      "author": "Eugen Shkolnikov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-winter-village-visitors.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/weihnachtsmarkt-am-koelner-dom",
+      "author": "KölnTourismus GmbH, Dieter Jacobi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-dom-1109256.webp",
+        "/assets/images/events/cologne-gallery-dom-1109256-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2025-11-30-Weihnachtsmarkt_Dom-060156.jpg",
+      "author": "© Superbass",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-dom-dom-tree.webp",
+        "/assets/images/events/cologne-gallery-dom-dom-tree-480w.webp"
+      ],
+      "credit_format": "author-license-source"
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/weihnachtsmarkt-am-koelner-dom",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-dom-2256196.webp",
+        "/assets/images/events/cologne-gallery-dom-2256196-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/weihnachtsmarkt-am-koelner-dom",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-dom-2256197.webp",
+        "/assets/images/events/cologne-gallery-dom-2256197-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-alter-markt-2244122.webp",
+        "/assets/images/events/cologne-gallery-alter-markt-2244122-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brush_stall_in_the_Christmas_market_in_the_Alter_Markt_-_geo.hlipp.de_-_30808.jpg",
+      "author": "Oliver Dixon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-alter-markt-alter-brush.webp",
+        "/assets/images/events/cologne-gallery-alter-markt-alter-brush-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Riesenrad_Heimat_der_Heinzel_Koeln_Altermarkt.jpg",
+      "author": "© Superbass",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-alter-markt-alter-wheel.webp",
+        "/assets/images/events/cologne-gallery-alter-markt-alter-wheel-480w.webp"
+      ],
+      "credit_format": "author-license-source"
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heumarkt-2244123.webp",
+        "/assets/images/events/cologne-gallery-heumarkt-2244123-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heumarkt-2244126.webp",
+        "/assets/images/events/cologne-gallery-heumarkt-2244126-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heumarkt-2244125.webp",
+        "/assets/images/events/cologne-gallery-heumarkt-2244125-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heumarkt-2244127.webp",
+        "/assets/images/events/cologne-gallery-heumarkt-2244127-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "www.badurina.de, KölnTourismus GmbH",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heumarkt-1128617.webp",
+        "/assets/images/events/cologne-gallery-heumarkt-1128617-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-harbour-4381872.webp",
+        "/assets/images/events/cologne-gallery-harbour-4381872-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-harbour-4381875.webp",
+        "/assets/images/events/cologne-gallery-harbour-4381875-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-harbour-4381874.webp",
+        "/assets/images/events/cologne-gallery-harbour-4381874-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-harbour-4381873.webp",
+        "/assets/images/events/cologne-gallery-harbour-4381873-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/koelner-hafen-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-harbour-4381876.webp",
+        "/assets/images/events/cologne-gallery-harbour-4381876-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/markt-der-engel",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-engel-4389963.webp",
+        "/assets/images/events/cologne-gallery-engel-4389963-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/markt-der-engel",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-engel-4389965.webp",
+        "/assets/images/events/cologne-gallery-engel-4389965-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/markt-der-engel",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-engel-4389966.webp",
+        "/assets/images/events/cologne-gallery-engel-4389966-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/nikolausdorf",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-nikolausdorf-2256271.webp",
+        "/assets/images/events/cologne-gallery-nikolausdorf-2256271-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/nikolausdorf",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-nikolausdorf-2245166.webp",
+        "/assets/images/events/cologne-gallery-nikolausdorf-2245166-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/nikolausdorf",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-nikolausdorf-2245170.webp",
+        "/assets/images/events/cologne-gallery-nikolausdorf-2245170-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/nikolausdorf",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-nikolausdorf-2245164.webp",
+        "/assets/images/events/cologne-gallery-nikolausdorf-2245164-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/nikolausdorf",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-nikolausdorf-2245169.webp",
+        "/assets/images/events/cologne-gallery-nikolausdorf-2245169-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stadtgarten_WM_2013_2.jpg",
+      "author": "© Superbass",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-stadtgarten-stadt-2.webp",
+        "/assets/images/events/cologne-gallery-stadtgarten-stadt-2-480w.webp"
+      ],
+      "credit_format": "author-license-source"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stadtgarten_WM_2013_1.JPG",
+      "author": "© Superbass",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-stadtgarten-stadt-1.webp",
+        "/assets/images/events/cologne-gallery-stadtgarten-stadt-1-480w.webp"
+      ],
+      "credit_format": "author-license-source"
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-mediapark-4381845.webp",
+        "/assets/images/events/cologne-gallery-mediapark-4381845-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-mediapark-4381849.webp",
+        "/assets/images/events/cologne-gallery-mediapark-4381849-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-mediapark-4381847.webp",
+        "/assets/images/events/cologne-gallery-mediapark-4381847-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-mediapark-4381848.webp",
+        "/assets/images/events/cologne-gallery-mediapark-4381848-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-mediapark-4381851.webp",
+        "/assets/images/events/cologne-gallery-mediapark-4381851-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-mediapark-4381850.webp",
+        "/assets/images/events/cologne-gallery-mediapark-4381850-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.cologne-tourism.com/experiences-lifestyle/events/detail/santas-christmas-market",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-mediapark-4381846.webp",
+        "/assets/images/events/cologne-gallery-mediapark-4381846-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heavenue-cologne",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heavenue-4390047.webp",
+        "/assets/images/events/cologne-gallery-heavenue-4390047-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heavenue-cologne",
+      "author": "KölnTourismus, Foto: Christoph Seelbach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heavenue-4390046.webp",
+        "/assets/images/events/cologne-gallery-heavenue-4390046-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_K%C3%B6ln,_Roncalliplatz,_Weihnachtsmarkt_001.jpg",
+      "author": "-wuppertaler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-dom-tree-christmas-lights.webp",
+        "/assets/images/events/cologne-gallery-dom-tree-christmas-lights-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_K%C3%B6ln,_Roncalliplatz,_Weihnachtsmarkt_004.jpg",
+      "author": "-wuppertaler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-dom-wooden-ornaments.webp",
+        "/assets/images/events/cologne-gallery-dom-wooden-ornaments-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtszeit,_Winterzeit_(01).jpg",
+      "author": "Eremeev",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-dom-market-stage.webp",
+        "/assets/images/events/cologne-gallery-dom-market-stage-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg",
+      "author": "Franz Gerd Frank",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-dom-south-entrance.webp",
+        "/assets/images/events/cologne-gallery-dom-south-entrance-480w.webp"
+      ]
+    },
+    {
+      "source_name": "KölnTourismus",
+      "source_url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/heinzels-wintermaerchen",
+      "author": "www.badurina.de, KölnTourismus GmbH",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-alter-markt-lantern-lit-walkway.webp",
+        "/assets/images/events/cologne-gallery-alter-markt-lantern-lit-walkway-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cologne_Heinzels_Winterm%C3%A4rchen_(55702226828).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-alter-markt-old-town-festive-arch.webp",
+        "/assets/images/events/cologne-gallery-alter-markt-old-town-festive-arch-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_in_the_Alter_Markt_-_geo.hlipp.de_-_30807.jpg",
+      "author": "Oliver Dixon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-alter-markt-sweets-stall.webp",
+        "/assets/images/events/cologne-gallery-alter-markt-sweets-stall-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_in_the_Alter_Markt_-_geo.hlipp.de_-_30806.jpg",
+      "author": "Oliver Dixon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-alter-markt-daytime-market-square.webp",
+        "/assets/images/events/cologne-gallery-alter-markt-daytime-market-square-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heinzels_Winterm%C3%A4rchen_(52615446389).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-alter-markt-heinzel-figures.webp",
+        "/assets/images/events/cologne-gallery-alter-markt-heinzel-figures-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2025-12-22-Heumarkt-060732.jpg",
+      "author": "© Superbass",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_format": "author-license-source",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heumarkt-overhead-ice-rink.webp",
+        "/assets/images/events/cologne-gallery-heumarkt-overhead-ice-rink-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2025-12-22-Heumarkt-060914.jpg",
+      "author": "© Superbass",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_format": "author-license-source",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heumarkt-equestrian-statue-lights.webp",
+        "/assets/images/events/cologne-gallery-heumarkt-equestrian-statue-lights-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heumarkt_-_panoramio.jpg",
+      "author": "Bohao Zhao",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-heumarkt-daytime-rink.webp",
+        "/assets/images/events/cologne-gallery-heumarkt-daytime-rink-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cologne_Hafenterrasse_am_Malakoffturm_(55702299509).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-harbour-malakoff-mulled-wine.webp",
+        "/assets/images/events/cologne-gallery-harbour-malakoff-mulled-wine-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_-_Cologne,_Germany_-_DSC00404.jpg",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-harbour-market-and-tower.webp",
+        "/assets/images/events/cologne-gallery-harbour-market-and-tower-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mittelalterlicher_Markt,_Rheinauhafen.jpg",
+      "author": "Duhon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-harbour-historic-chocolate-museum-market.webp",
+        "/assets/images/events/cologne-gallery-harbour-historic-chocolate-museum-market-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cologne_Markt_der_Engel_(55692896736).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-engel-shop-window.webp",
+        "/assets/images/events/cologne-gallery-engel-shop-window-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017-12-19-Markt_der_Engel_Neumarkt-1344.jpg",
+      "author": "© Superbass",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit_format": "author-license-source",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-engel-walkway-of-stars.webp",
+        "/assets/images/events/cologne-gallery-engel-walkway-of-stars-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pano_Neumarkt_Weihnachtsmarkt.jpg",
+      "author": "© Superbass",
+      "license": "CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit_format": "author-license-source",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-engel-market-wide-view.webp",
+        "/assets/images/events/cologne-gallery-engel-market-wide-view-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Marco Verch",
+      "source_url": "https://foto.wuestenigel.com/sterne-am-weihnachtsmarkt-neumarkt-markt-der-engel/",
+      "author": "Marco Verch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-engel-stars-and-trees.webp",
+        "/assets/images/events/cologne-gallery-engel-stars-and-trees-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_market_-_Cologne,_Germany_-_DSC00350.jpg",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-engel-white-roof-stalls.webp",
+        "/assets/images/events/cologne-gallery-engel-white-roof-stalls-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Marco Verch",
+      "source_url": "https://foto.wuestenigel.com/nikolausdorf-weihnachtsmarkt-am-rudolfplatz-koln/",
+      "author": "Marco Verch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-nikolausdorf-wooden-village-sign.webp",
+        "/assets/images/events/cologne-gallery-nikolausdorf-wooden-village-sign-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Marco Verch",
+      "source_url": "https://foto.wuestenigel.com/buhne-am-weihnachtsmarkt-in-nikolausdorf/",
+      "author": "Marco Verch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-nikolausdorf-village-stage.webp",
+        "/assets/images/events/cologne-gallery-nikolausdorf-village-stage-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Marco Verch",
+      "source_url": "https://foto.wuestenigel.com/heisze-maronen-auf-dem-weihnachtsmarkt-koln-rudolfplatz/",
+      "author": "Marco Verch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-nikolausdorf-roasted-chestnuts.webp",
+        "/assets/images/events/cologne-gallery-nikolausdorf-roasted-chestnuts-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Marco Verch",
+      "source_url": "https://foto.wuestenigel.com/buhne-am-weihnachtsmarkt-stadtgarten/",
+      "author": "Marco Verch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-stadtgarten-park-stage.webp",
+        "/assets/images/events/cologne-gallery-stadtgarten-park-stage-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Marco Verch",
+      "source_url": "https://foto.wuestenigel.com/weihnachtsmarkt-stadtgarten/",
+      "author": "Marco Verch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-gallery-stadtgarten-park-market-sign.webp",
+        "/assets/images/events/cologne-gallery-stadtgarten-park-market-sign-480w.webp"
       ]
     }
   ]

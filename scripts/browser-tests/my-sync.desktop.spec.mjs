@@ -4,8 +4,11 @@ import {database} from '../test-support/my-sync-db.mjs';
 
 const my = '/germany/ja/my/';
 const article = '/germany/ja/living/anmeldung-guide/';
+const vacancy = '/germany/ja/jobs/detail/?id=a';
+const savedJobUrl = '/germany/ja/jobs/a/';
 const provider = 'https://jctesting.supabase.co';
 const config = {url:provider, publishableKey:'sb_publishable_testonly',emailOtp:true};
+const emailCode = '12345678';
 const savedKey = 'jconnectLivingSavedArticles';
 const tasksKey = 'jconnectMyTasksV1';
 
@@ -36,7 +39,7 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
         expect(req.postDataJSON().email).toBe('reader@example.invalid');
         return route.fulfill({headers,json:{}});
       }
-      if (url.pathname === '/auth/v1/verify' && req.postDataJSON().token !== '123456') {
+      if (url.pathname === '/auth/v1/verify' && req.postDataJSON().token !== emailCode) {
         return route.fulfill({status:403,headers,json:{message:'Invalid code',code:'otp_expired'}});
       }
       if (url.pathname === '/auth/v1/token' || url.pathname === '/auth/v1/verify') {
@@ -93,7 +96,7 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     await page.getByRole('button',{name:'確認してログイン',exact:true}).click();
     await expect(page.locator('[data-jcr-account] [role=status]')).toContainText('ログインできませんでした');
     expect(await page.evaluate(()=>localStorage.getItem('jcr-auth-v1'))).toBeNull();
-    await page.getByLabel('確認コード',{exact:true}).fill('123456');
+    await page.getByLabel('確認コード',{exact:true}).fill(emailCode);
     await page.getByRole('button',{name:'確認してログイン',exact:true}).click();
     await expect(page.locator('[data-jcr-account] [role=status]')).toHaveText('同期済み');
     await page.getByRole('button',{name:'閉じる',exact:true}).click();
@@ -111,8 +114,15 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     await expect(pc.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(1);
     const {context:phoneContext,page:phone} = await device(true);
     await emailLogin(phone);
-    await expect(phone.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('予約する');
-    await expect(phone.locator('[data-jcr-tasks] input[type=date]')).toHaveValue('2026-12-10');
+    const readTasks = page => page.evaluate(async () => {
+      const {readItems,TASKS} = await import('/assets/js/my-sync-store.js');
+      return readItems(TASKS);
+    });
+    const editTask = (page, fields) => page.evaluate(async fields => {
+      const {readItems,writeItems,TASKS} = await import('/assets/js/my-sync-store.js');
+      writeItems(TASKS, fields ? readItems(TASKS).map(task => ({...task,...fields})) : []);
+    }, fields);
+    await expect.poll(() => readTasks(phone)).toEqual([{id:'task1',title:'予約する',due:'2026-12-10',done:false,url:''}]);
     await expect(phone.locator('[data-jcr-saved] a')).toHaveAttribute('href',article);
     // A user-selected image is resized and synchronized in the existing account document.
     await pc.getByRole('button',{name:'プロフィール・ログイン中',exact:true}).click();
@@ -124,38 +134,35 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     await pc.getByRole('button',{name:'閉じる',exact:true}).click();
     await resume(phone);
     await expect(phone.locator('.jcr-profile-avatar img')).toHaveAttribute('src',/^data:image\/jpeg;base64,/);
-    // Keep an in-progress mobile title edit while the desktop saves another field.
-    const editor = phone.locator('[data-jcr-tasks] input[type=text]');
-    await editor.fill('予約の確認');
-    await pc.locator('[data-jcr-tasks] input[type=date]').fill('2026-12-12');
-    await pc.locator('[data-jcr-tasks] input[type=date]').blur();
+    await phoneContext.setOffline(true);
+    await editTask(phone,{due:'2026-12-18'});
+    await editTask(pc,{done:true});
     await synced(pc);
+    await phoneContext.setOffline(false);
+    await synced(phone);
+    await resume(pc);
+    await expect.poll(() => readTasks(pc)).toEqual([{id:'task1',title:'予約する',due:'2026-12-18',done:true,url:''}]);
+    await phoneContext.setOffline(true);
+    await editTask(phone,{title:'オフラインの編集'});
+    await editTask(pc,null);
+    await synced(pc);
+    await phoneContext.setOffline(false);
+    await expect.poll(() => readTasks(phone)).toEqual([]);
+    await phone.locator('[data-jcr-saved] button.jcr-remove').click();
+    await synced(phone);
+    await resume(pc);
+    await expect(pc.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(0);
+    // Import device-local job bookmarks even if this browser already completed guest migration.
+    await pc.getByRole('button',{name:'プロフィール・ログイン中',exact:true}).click();
+    await pc.locator('.jcr-profile-menu').getByRole('button',{name:'ログアウト',exact:true}).click();
+    await expect(pc.getByRole('button',{name:'プロフィール・ログイン',exact:true})).toBeVisible();
+    await pc.evaluate(() => localStorage.setItem('jconnect:germany:jobs:saved', '["a"]'));
+    await pc.reload();
+    await expect(pc.locator('#bookmarks-jobs + .jcr-saved-row a')).toHaveAttribute('href', savedJobUrl);
+    await login(pc);
+    await expect(pc.locator('[data-jcr-saved] a')).toHaveAttribute('href', savedJobUrl);
     await resume(phone);
-    await expect.poll(() => phone.evaluate(() => JSON.parse(localStorage.getItem('jcr:user:' + localStorage.getItem('jcr:owner') + ':snapshot')).items['t:task1'].fields.due)).toBe('2026-12-12');
-    await expect(editor).toBeFocused();
-    await expect(editor).toHaveValue('予約の確認');
-    await editor.blur();
-    await synced(phone);
-    await resume(pc);
-    await expect(pc.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('予約の確認');
-    await phoneContext.setOffline(true);
-    await phone.locator('[data-jcr-tasks] input[type=date]').fill('2026-12-18');
-    await phone.locator('[data-jcr-tasks] input[type=date]').blur();
-    await pc.locator('[data-jcr-tasks] input[type=checkbox]').check();
-    await synced(pc);
-    await phoneContext.setOffline(false);
-    await synced(phone);
-    await resume(pc);
-    await expect(pc.locator('[data-jcr-tasks] input[type=date]')).toHaveValue('2026-12-18');
-    await expect(phone.locator('[data-jcr-tasks] input[type=checkbox]')).toBeChecked();
-    await expect(phone.locator('[data-jcr-progress]')).toHaveAttribute('value','1');
-    await phoneContext.setOffline(true);
-    await phone.locator('[data-jcr-tasks] input[type=text]').fill('オフラインの編集');
-    await phone.locator('[data-jcr-tasks] input[type=text]').blur();
-    await pc.locator('[data-jcr-tasks] button.jcr-remove').click();
-    await synced(pc);
-    await phoneContext.setOffline(false);
-    await expect(phone.locator('[data-jcr-tasks] input[type=text]')).toHaveCount(0);
+    await expect(phone.locator('[data-jcr-saved] a')).toHaveAttribute('href', savedJobUrl);
     await phone.locator('[data-jcr-saved] button.jcr-remove').click();
     await synced(phone);
     await resume(pc);
@@ -172,7 +179,7 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
     await pc.getByRole('button',{name:'アカウント削除'}).click();
     await expect(pc.getByRole('button',{name:'プロフィール・ログイン',exact:true})).toBeVisible();
     // Original guest data was never overwritten by the cloud projection.
-    await expect(pc.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('予約する');
+    await expect.poll(() => readTasks(pc)).toEqual([{id:'task1',title:'予約する',due:'2026-12-10',done:false,url:''}]);
     await resume(phone);
     await expect(phone.getByRole('button',{name:'プロフィール・ログイン',exact:true})).toBeVisible();
     expect((await backend.db.query('select count(*)::int as n from auth.users')).rows[0].n).toBe(0);
@@ -180,16 +187,18 @@ test('desktop and mobile sync edits through PostgreSQL and survive offline delet
   } finally { await Promise.all(contexts.map(c=>c.close())); await backend.db.close(); }
 });
 
-test('previously visited My page reopens offline and retains guest edits', async ({page,context}) => {
+test('previously visited My page reopens offline and retains guest bookmark removals', async ({page,context}) => {
   await page.goto(my);
+  await page.evaluate(({key,paths}) => { localStorage.setItem(key,JSON.stringify(paths)); },{key:savedKey,paths:[article,vacancy]});
+  await page.reload();
+  await expect(page.locator('[data-jcr-saved] a')).toHaveCount(2);
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
   await context.setOffline(true);
   await page.reload({waitUntil:'domcontentloaded'});
-  await page.locator('#jcr-task-title').fill('オフラインの手続き');
-  await page.locator('[data-jcr-task-form] button').click();
+  await page.locator('#bookmarks-jobs + .jcr-saved-row button').click();
   await page.reload({waitUntil:'domcontentloaded'});
-  await expect(page.locator('[data-jcr-tasks] input[type=text]')).toHaveValue('オフラインの手続き');
+  await expect(page.locator('[data-jcr-saved] a')).toHaveAttribute('href',article);
 });
 
 const callbackPath = '/assets/my-jconnect-auth.html';

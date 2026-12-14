@@ -70,39 +70,57 @@ image_credit: "Leonhard Lenz"
 
 ## 2026年の開催日程・営業時間・入場料
 
-:::article-info
-| 会場 | 開催期間 | 通常営業時間・例外 | 入場料 |
-| --- | --- | --- | --- |
-| ① ジャンダルメンマルクト | 11/23〜12/31 | 日〜木11:00–22:00、金・土11:00–23:00。12/24は11:00–18:00。12/31は20時から別券の年越し催し | 通常2 €、12歳未満無料。平日昼の無料条件は下記 |
-| ② シャルロッテンブルク宮殿前 | 11/23〜12/27 | 月〜木13:00–22:00、金〜日12:00–22:00。12/25・26は12:00–22:00。12/24休業 | 市場は無料。宮殿・乗り物は別料金 |
-| ③ 赤の市庁舎前 | 11/23〜2027/1/3 | 月〜金12:00–22:00、土日11:00–22:00。12/24・31休業。1/3は12:00–20:00 | 市場は無料。スケート・乗り物は別料金 |
-| ④ 記念教会前 | 11/13〜2027/1/1 | 日〜木12:00–21:00、金・土11:00–22:00。12/24は11:00–14:00、25・26は13:00–22:00、31は11:00–20:00、1/1は13:00–18:00。11/15・22は休業済み | 無料 |
-| ⑤ ルチア・クリスマス市 | 11/23〜12/22 | 月〜金15:00–22:00、土日13:00–22:00 | 市場は無料。乗り物は別料金 |
+:::market-schedule
+| 番号 | 通常営業時間 | 入場・料金 |
+| --- | --- | --- |
+| 1 | 日〜木11:00–22:00、金・土11:00–23:00。12月31日20:00から別券 | 通常2 €、12歳未満無料。平日昼の無料条件あり |
+| 2 | 月〜木13:00–22:00、金〜日12:00–22:00 | 無料 |
+| 3 | 月〜金12:00–22:00、土日11:00–22:00 | 無料 |
+| 4 | 日〜木12:00–21:00、金・土11:00–22:00 | 無料 |
+| 5 | 月〜金15:00–22:00、土日13:00–22:00 | 無料 |
 :::
+
 
 ①は月〜金11〜14時に無料で入れますが、**12月24・25・26・31日は対象外**です。12月31日20時からは10 €の別券が必要で、通常の2 €券は20時に失効します。[①主催者の入場案内](https://www.weihnachtsmarkt-berlin.de/faq/)と[年越しイベント](https://www.weihnachtsmarkt-berlin.de/silvester/)を確認してください。
 
 ①の12月24日と③の最終日の開場時刻は、観光案内に別の記載もあるため主催者を優先しています。④の終了日は、現在の主催者・ベルリン市・観光局で2027年1月1日と一致しています。[③主催者の営業日](https://www.berlinerweihnachtszeit.de/oeffnungszeiten/)／[④主催者の営業日](https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html)
 
+## どの会場に行くべき？目的別おすすめ
+
+:::article-info
+| 目的 | 向く会場と回り方 |
+| --- | --- |
+| 初訪問・写真 | ①の白いテントと③の赤い市庁舎。徒歩で東側の中心部をまとめて回れる。 |
+| 遊び・子連れ | ③で観覧車やスケート、②では宮殿と小さな乗り物。別の日に分けると移動に余裕ができる。 |
+| 食事・お土産 | ⑤のグロギと北欧工芸。工芸品を幅広く比べるなら①も候補。 |
+:::
+
 ## 会場マップと公共交通アクセス
 
 西側の②宮殿前と④記念教会前、中心部の①ジャンダルメンマルクトと③赤の市庁舎前、北東側の⑤ルチア市に分かれます。下のイラストは縮尺を表していません。会場間の正確な距離や経路は表中のGoogleマップで確認し、離れた会場には公共交通での移動時間を確保してください。
 
-![ベルリンの5会場の位置関係を描いた雪景色の立体イラスト。①ジャンダルメンマルクト、②シャルロッテンブルク宮殿前、③赤の市庁舎前、④記念教会前、⑤ルチア・クリスマス市](/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+:::market-map
+![ベルリンの5会場の位置関係を描いた雪景色の立体イラスト。①ジャンダルメンマルクト、②シャルロッテンブルク宮殿前、③赤の市庁舎前、④記念教会前、⑤ルチア・クリスマス市](/assets/images/events/berlin-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+:::
 
-| 番号・会場 | 最寄り駅・停留所 | 駅からの徒歩目安・地図 |
-| --- | --- | --- |
-| ① ジャンダルメンマルクト | U2/U6 Stadtmitte、U2 Hausvogteiplatz | 3〜7分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.51361,13.39229) |
-| ② シャルロッテンブルク宮殿前 | M45 Schloss Charlottenburg、Luisenplatz/Schloss Charlottenburg | 2〜5分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.52006,13.29526) |
-| ③ 赤の市庁舎前 | U5 Rotes Rathaus、S/U Alexanderplatz | Rotes Rathausから2〜5分、Alexanderplatzから5〜10分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.5196,13.40684) |
-| ④ 記念教会前 | S/U Zoologischer Garten、U1/U9 Kurfürstendamm | 3〜7分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.50488,13.33524) |
-| ⑤ ルチア・クリスマス市 | U2 Eberswalder Straße、トラム12・M1・M10 | 5〜8分。[地図を開く](https://www.google.com/maps/search/?api=1&query=52.53929,13.41371) |
 
 徒歩は入口や信号待ちで変わる編集部目安です。地図のピンは会場の代表地点で、入場口を示すものではありません。[BVGのU2](https://www.bvg.de/de/verbindungen/linienuebersicht/u2)と[M45](https://www.bvg.de/de/verbindungen/linienuebersicht/m45)、各会場の公式アクセスで当日の工事・迂回を確認してください。地理データの利用条件は[OpenStreetMap](https://www.openstreetmap.org/copyright)に従います。
 
 ベルリン中央駅から③へは[U5](https://www.bvg.de/de/verbindungen/linienuebersicht/u5)でRotes Rathausへ向かうと分かりやすく、乗車は約7分です。⑤の主催者は周辺駐車場が限られると案内しています。市内を巡る日は鉄道・地下鉄・バスを基本にすると、会場ごとの駐車場所を探さずに済みます。
 
-## ① ジャンダルメンマルクト（Gendarmenmarkt）：白いテントの工芸市 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.51361,13.39229)
+### 会場の比較
+
+| 会場 | 見どころ | 写真 | 子連れ | 食・土産 | 地図 |
+| --- | --- | --- | --- | --- | --- |
+| ① ジャンダルメンマルクト | 白い工芸テントと歴史建築。入場条件を確認 | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=52.51361,13.39229) |
+| ② シャルロッテンブルク宮殿前 | 宮殿前の光と、子ども向けの小さな乗り物 | 3/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=52.52006,13.29526) |
+| ③ 赤の市庁舎前 | 空飛ぶサンタ、観覧車とスケート | 3/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=52.5196,13.40684) |
+| ④ 記念教会前 | 記念教会と西側の買い物街。元日まで | 3/3 | 2/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=52.50488,13.33524) |
+| ⑤ ルチア・クリスマス市 | レンガの中庭で北欧の飲み物・料理と工芸 | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=52.53929,13.41371) |
+
+:::market-video
+
+### ① ジャンダルメンマルクト（Gendarmenmarkt）：白いテントの工芸市 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.51361,13.39229)
 
 ![ジャンダルメンマルクトのコンツェルトハウスとシラー像、周囲の屋台](/assets/images/events/berlin-gendarmenmarkt-real-20261206.webp "① ジャンダルメンマルクト。コンツェルトハウスとシラー像の前に広がる市場（2016年撮影）。")
 
@@ -112,7 +130,7 @@ image_credit: "Leonhard Lenz"
 
 **向いている人：** 初めてのベルリン、建築と夜景を楽しみたい人、工芸品を贈り物に選びたい人。**滞在の目安：60〜90分。** 舞台や着席の食事も楽しむなら長めに確保しましょう。
 
-## ② シャルロッテンブルク宮殿前（Schloss Charlottenburg）：宮殿の光と小さな遊園地 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.52006,13.29526)
+### ② シャルロッテンブルク宮殿前（Schloss Charlottenburg）：宮殿の光と小さな遊園地 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.52006,13.29526)
 
 ![ライトアップされたシャルロッテンブルク宮殿と前庭の屋台、行き交う人々](/assets/images/events/berlin-charlottenburg-real-20261206.webp "② シャルロッテンブルク宮殿前。宮殿の照明と木の屋台が広がる景色（2024年撮影）。")
 
@@ -124,7 +142,7 @@ image_credit: "Leonhard Lenz"
 
 **向いている人：** 宮殿観光と夜景を組み合わせたい人、子どもと小さな乗り物を楽しみたい人。**市場の滞在目安：60〜90分。** 宮殿・庭園の見学時間は別に確保します。
 
-## ③ 赤の市庁舎前（Rotes Rathaus / Neptunbrunnen）：観覧車と空飛ぶサンタ [Google マップ](https://www.google.com/maps/search/?api=1&query=52.5196,13.40684)
+### ③ 赤の市庁舎前（Rotes Rathaus / Neptunbrunnen）：観覧車と空飛ぶサンタ [Google マップ](https://www.google.com/maps/search/?api=1&query=52.5196,13.40684)
 
 ![赤の市庁舎を背景ににぎわうベルリーナー・ヴァイナハツツァイトの屋台](/assets/images/events/berlin-rotes-rathaus-real-20261206.webp "③ 赤の市庁舎前。歴史ある市庁舎と、食事や散策を楽しむ人々（2024年撮影）。")
 
@@ -138,7 +156,7 @@ image_credit: "Leonhard Lenz"
 
 **向いている人：** 観覧車・スケート・サンタを楽しみたい人、子ども連れ、年始の訪問。**滞在の目安：90〜120分。** スケートの枠や乗り物の待ち時間は別に考えます。
 
-## ④ 記念教会前（Breitscheidplatz）：西の街歩きと、記憶を受け継ぐ広場 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.50488,13.33524)
+### ④ 記念教会前（Breitscheidplatz）：西の街歩きと、記憶を受け継ぐ広場 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.50488,13.33524)
 
 ![カイザー・ヴィルヘルム記念教会とブライトシャイト広場のクリスマスマーケット](/assets/images/events/berlin-breitscheidplatz-real-20261206.webp "④ 記念教会前。教会のそばに木のおもちゃや飾りの屋台が並びます（2026年撮影）。")
 
@@ -148,7 +166,7 @@ image_credit: "Leonhard Lenz"
 
 **向いている人：** 西側に宿泊する人、買い物と市場を組み合わせたい人、短時間の立ち寄り。**滞在の目安：45〜75分。** ②宮殿前からバスで移動するコースにも合います。
 
-## ⑤ ルチア・クリスマス市（Kulturbrauerei）：レンガの中庭で北欧の冬を [Google マップ](https://www.google.com/maps/search/?api=1&query=52.53929,13.41371)
+### ⑤ ルチア・クリスマス市（Kulturbrauerei）：レンガの中庭で北欧の冬を [Google マップ](https://www.google.com/maps/search/?api=1&query=52.53929,13.41371)
 
 ![クルトゥーアブラウエライの赤レンガの中庭に並ぶルチア市の屋台と冬の灯り](/assets/images/events/berlin-lucia-real-20261206.webp "⑤ ルチア・クリスマス市。旧醸造所の中庭に包まれた北欧風の市場（2022年撮影）。")
 
@@ -162,32 +180,6 @@ image_credit: "Leonhard Lenz"
 
 **向いている人：** 北欧の食と工芸品が好きな人、中庭の雰囲気を楽しみたい人。**滞在の目安：60〜90分。** 行列や合唱を見る日は長めに取り、12月22日で終了する点に注意しましょう。
 
-## 食べ物・飲み物・お土産と予算
-
-北欧の味を選ぶなら⑤が充実しています。以下は[ルチア市の2026年公式出店一覧](https://www.lucia-weihnachtsmarkt.de/staende/)で提供を確認した品で、ベルリン固有の郷土料理という意味ではありません。イラストは料理の盛り付け例で、実際の形や付け合わせは店によって異なります。
-
-| イラスト | ドイツ語名 | 日本語名 | ひとこと |
-| --- | --- | --- | --- |
-| ![グリューワインのイラスト](/assets/images/events/cologne-food-gluehwein-ai-20261205.webp) | Glühwein | ホットワイン | ワインにスパイスを加えて温めた、市場の定番の一杯。 |
-| ![北欧のグロギとグロッグのイラスト](/assets/images/events/berlin-food-glogi-ai-20261206.webp) | Finnischer Glögi / schwedischer Gløgg | 北欧のスパイスワイン | 果実やスパイスが香る温かい飲み物で、グロギにはノンアルコール版もあります。 |
-| ![ヘラジカの焼きソーセージのイラスト](/assets/images/events/berlin-food-elchbratwurst-ai-20261206.webp) | Elchbratwurst | ヘラジカのソーセージ | Swedish Biteで提供される、ヘラジカ肉を使った焼きソーセージ。 |
-| ![植物性の北欧風ミートボールのイラスト](/assets/images/events/berlin-food-vegane-koettbullar-ai-20261206.webp) | Vegane Köttbullar | 植物性の北欧風ミートボール | Froindlichstが販売する、肉を使わない小さな丸い料理。 |
-| ![フィンランド風ワッフルのイラスト](/assets/images/events/berlin-food-finnische-waffel-ai-20261206.webp) | Waffeln finnischer Art | フィンランド風ワッフル | 公式に「フィンランド風」と案内される、甘い焼き菓子。 |
-
-**Pfand（プファント）はカップの保証金。** 飲み物代とは別に預け、指定の返却先へカップを返すと戻ります。金額や返却場所は注文時に確認してください。カップを記念品として持ち帰る場合は、その分の返金は受けられません。
-
-| 過ごし方 | 1人分の予算目安 |
-| --- | --- |
-| 1会場で飲み物と軽食 | 15〜25 € |
-| 2会場で食事・飲み物・甘いもの | 25〜45 € |
-| 食事にスケートなどの体験を追加 | 35〜60 €以上 |
-
-上記は出店者の価格表ではなく、計画用の目安です。交通・宿泊・お土産・返金されるPfandは含めていません。①の入場料や年越し券、③のスケートなど、確認済みの施設料金はそれぞれの欄で確認してください。
-
-贈り物なら①のガラス・木工・アクセサリー、②の木のおもちゃや陶器、⑤の北欧の小人飾り・紙の星・ウール小物が候補です。見た目だけでなく、大きさや割れやすさも考えて選ぶと持ち帰りやすくなります。関連記事：[グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)／[クリスマスマーケットの屋台グルメ](/germany/ja/events/columns/christmas-market-food-guide/)
-
-屋台では「Einmal Glögi, bitte.（グロギを1杯ください）」、返却時は「Wo kann ich die Tasse zurückgeben?（カップはどこに返せますか）」が役立ちます。注文、ノンアルコールの確認、カード払い、カップ返却の会話は、関連記事：[クリスマスマーケットで使うドイツ語](/germany/ja/learn-german/christmas-market-phrases/)にまとめています。
-
 ## 東西を分けて回るモデルコース
 
 移動の数字は、乗車だけの時間と、徒歩・待ち時間を含めた時間を分けています。会場での滞在目安は食事や散策を含み、乗り物の待ち時間や宮殿見学は別に考えてください。
@@ -199,11 +191,74 @@ image_credit: "Leonhard Lenz"
 | 北欧の食と家族の夕方・3〜4時間 | ③ 赤の市庁舎前で16:30のサンタを含む90分ほど → ⑤ ルチア・クリスマス市で夕食・中庭60〜90分 | AlexanderplatzからU2でEberswalder Straßeへ乗車約6分、移動全体20〜30分。⑤のサンタは17〜18時、到着を急がず調整 |
 | 宮殿観光と西側・半日 | 昼に宮殿・庭園 → ② シャルロッテンブルク宮殿前60〜90分 → ④ 記念教会前45〜75分 | M45で宮殿前からZoologischer Gartenへ乗車約11〜12分。徒歩・待ち時間込み25〜40分 |
 | 短時間・約90分 | 建築と工芸なら①、乗り物なら③、北欧の食なら⑤を1会場選ぶ | 会場を増やさず、駅への往復と温かい休憩を確保 |
+| 年始・2027年1月1〜3日 | 元日は④へ。2・3日は③へ。①②⑤は通常会期を終了。 | 元日の④は13:00〜18:00、1月3日の③は12:00〜20:00。 |
 :::
 
 ⑤を含むコースは12月22日まで、②を含むコースは12月27日までです。1日に東西両方を入れることもできますが、電車と待ち時間が増えるため、冬の短い滞在では目的に合う2会場を選ぶほうが楽しみやすくなります。[BVGの路線情報](https://www.bvg.de/de/verbindungen/linienuebersicht/u2)
 
 関連記事：[ベルリン1泊2日の街歩きガイド](/germany/ja/living/berlin-weekend-trip/)／[ベルリンの壁と分断・再統一の歴史](/germany/ja/events/columns/berlin-wall-history/)
+
+## 食べ物・飲み物・お土産と予算
+
+### 地元で楽しむ食べ物とお土産
+
+ベルリンで会場ならではの味を選ぶなら⑤のルチア市へ。グロギ、ヘラジカのソーセージ、フィンランド風ワッフルは公式の出店一覧で確認できます。
+
+贈り物なら①のガラス・木工・アクセサリー、②の木のおもちゃや陶器、⑤の北欧の小人飾り・紙の星・ウール小物が候補です。見た目だけでなく、大きさや割れやすさも考えて選ぶと持ち帰りやすくなります。関連記事：[グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)／[クリスマスマーケットの屋台グルメ](/germany/ja/events/columns/christmas-market-food-guide/)
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![ルチア市のフィンランド風ワッフル](/assets/images/events/christmas-food/waffel.webp) | ルチア市のフィンランド風ワッフル | ⑤の北欧風の市で案内されるおやつ。写真はワッフルの一般的なイメージ。 | [ルチア市の主催者](https://www.lucia-weihnachtsmarkt.de/) |
+
+### クリスマスマーケットの定番
+
+北欧の味を選ぶなら⑤が充実しています。以下は[ルチア市の2026年公式出店一覧](https://www.lucia-weihnachtsmarkt.de/staende/)で提供を確認した品で、ベルリン固有の郷土料理という意味ではありません。イラストは料理の盛り付け例で、実際の形や付け合わせは店によって異なります。
+
+| イラスト | ドイツ語名 | 日本語名 | ひとこと |
+| --- | --- | --- | --- |
+| ![グリューワインのイラスト](/assets/images/events/cologne-food-gluehwein-ai-20261205.webp) | Glühwein | ホットワイン | ワインにスパイスを加えて温めた、市場の定番の一杯。 |
+| ![北欧のグロギとグロッグのイラスト](/assets/images/events/berlin-food-glogi-ai-20261206.webp) | Finnischer Glögi / schwedischer Gløgg | 北欧のスパイスワイン | 果実やスパイスが香る温かい飲み物で、グロギにはノンアルコール版もあります。 |
+| ![ヘラジカの焼きソーセージのイラスト](/assets/images/events/berlin-food-elchbratwurst-ai-20261206.webp) | Elchbratwurst | ヘラジカのソーセージ | Swedish Biteで提供される、ヘラジカ肉を使った焼きソーセージ。 |
+| ![植物性の北欧風ミートボールのイラスト](/assets/images/events/berlin-food-vegane-koettbullar-ai-20261206.webp) | Vegane Köttbullar | 植物性の北欧風ミートボール | Froindlichstが販売する、肉を使わない小さな丸い料理。 |
+| ![フィンランド風ワッフルのイラスト](/assets/images/events/berlin-food-finnische-waffel-ai-20261206.webp) | Waffeln finnischer Art | フィンランド風ワッフル | 公式に「フィンランド風」と案内される、甘い焼き菓子。 |
+
+:::article-card christmas-market-food-guide
+
+### 屋台での注文・支払い
+
+**Pfand（プファント）はカップの保証金。** 飲み物代とは別に預け、指定の返却先へカップを返すと戻ります。金額や返却場所は注文時に確認してください。カップを記念品として持ち帰る場合は、その分の返金は受けられません。
+
+屋台では「Einmal Glögi, bitte.（グロギを1杯ください）」、返却時は「Wo kann ich die Tasse zurückgeben?（カップはどこに返せますか）」が役立ちます。注文、ノンアルコールの確認、カード払い、カップ返却の会話は、関連記事：[クリスマスマーケットで使うドイツ語](/germany/ja/learn-german/christmas-market-phrases/)にまとめています。
+
+| 屋台で使うドイツ語 | 日本語 |
+| --- | --- |
+| Einen Kinderpunsch, bitte. | キンダープンシュを1杯ください。 |
+| Kann ich mit Karte zahlen? | カードで払えますか？ |
+| Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
+
+:::article-card christmas-market-phrases
+
+### 1人分の予算
+
+| 過ごし方 | 1人分の予算目安 |
+| --- | --- |
+| 1会場で飲み物と軽食 | 15〜25 € |
+| 2会場で食事・飲み物・甘いもの | 25〜45 € |
+| 食事にスケートなどの体験を追加 | 35〜60 €以上 |
+
+上記は出店者の価格表ではなく、計画用の目安です。交通・宿泊・お土産・返金されるPfandは含めていません。①の入場料や年越し券、③のスケートなど、確認済みの施設料金はそれぞれの欄で確認してください。
+
+## スケート・観覧車・宮殿での体験
+
+③のスケートと観覧車は市場への入場とは別料金。スケートは予約ができないため、時間に余裕を持ち、空飛ぶサンタの時刻も主催者の案内で確認しましょう。②の宮殿内部を見たい場合は市場の営業とは別に施設の開館日と入場券を確認してください。
+
+[③の主催者](https://www.berlinerweihnachtszeit.de/) ／ [宮殿の開館・料金](https://www.spsg.de/schloesser-gaerten/objekt/schloss-charlottenburg-altes-schloss)
+
+## 地下鉄・バスと駐車場でのアクセス
+
+中心部の①と③はU2・U5で、西側の②と④はU2やバスM45・M49で組み合わせます。宮殿前や中心部へ車で行く場合は、市内P+Rや駐車場の利用条件を確認し、年末の時刻変更はBVGで確認してください。
+
+[BVG](https://www.bvg.de/) ／ [Berlin – Park and Ride](https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrsplanung/strassen-und-kfz-verkehr/parkraumbewirtschaftung/park-ride/)
 
 ## 混雑・防寒・支払い・子ども連れ
 
@@ -229,6 +284,7 @@ image_credit: "Leonhard Lenz"
 
 ## よくある質問
 
+:::market-faq
 ### 5会場すべて歩いて回れますか？
 
 市内西部から北東部まで離れているため、観光の合間の徒歩巡回には向きません。初めてなら①と③、西側なら②と④を組み合わせ、地下鉄U2・U5やバスM45を使うと計画しやすくなります。
@@ -245,4 +301,26 @@ image_credit: "Leonhard Lenz"
 
 過去の会場写真も含みます。確認できた撮影年と作者・利用条件を写真ごとに示しています。屋台の配置や提供内容は毎年変わるため、2026年の会期・料金・催しは本文の公式情報を確認してください。
 
+### どの時間帯に行けばよい？
+
+①は通常11時、③は平日12時・土日11時に開場。12月24日・31日は会場差が大きいため、上の表を確認してください。
+
+### 12月24日以降も市場は開いている？
+
+2027年1月1日は④が13:00〜18:00。③は1月3日までで、最終日は12:00〜20:00です。
+
+### 入場料はかかる？
+
+①は通常2 €で、12歳未満や指定の平日昼は無料。12月31日の夜は別券です。②〜⑤は市場への入場が無料です。
+
+### カードだけで回れますか？
+
+カードの可否は屋台ごとに異なります。少額の現金とカードを用意し、会計前に確認すると安心です。
+:::
+
+:::market-appendix
+
+:::market-related
+
+### 次に行きたい街・関連記事
 関連記事：[ドレスデンのシュトリーツェルマルクト](/germany/ja/events/dresden-striezelmarkt-2026-guide/)。一つの歴史ある市に集まるドレスデンと、宮殿・市庁舎・旧醸造所へ分かれるベルリンを比べると、街ごとの冬の楽しみ方が見えてきます。

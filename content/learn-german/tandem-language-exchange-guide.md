@@ -1,22 +1,37 @@
 ---
 id: "G019"
-title: "Tandemとは？ドイツ語会話練習に使える言語交換アプリ"
+title: "Tandemでドイツ語を練習するには？｜最初のメッセージと20分の会話例"
 slug: "tandem-language-exchange-guide"
 category: "教材・リソース"
-summary: "Tandemをドイツ語の会話・チャット練習に使うときの向き不向きと、J-Connect記事との組み合わせ方を整理します。"
+summary: "言語交換アプリTandemで日本語とドイツ語を10分ずつ練習する例。最初の誘い方、予約のロールプレイ、直してほしい文の伝え方、困ったときの公式窓口を紹介します。"
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-07-16"
+last_verified: "2026-12-10"
 tags: ["Tandem","言語交換","会話"]
 canonical_url: "/germany/ja/learn-german/tandem-language-exchange-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-06-20"
+updated_at: "2026-12-10"
+next_review: "2027-03-10"
 ---
 
-# Tandemとは？ドイツ語会話練習に使える言語交換アプリ
+# Tandemでドイツ語を練習するには？｜最初のメッセージと20分の会話例
 
-この記事は、言語交換アプリTandemを、ドイツ語のチャットや会話練習に使うか検討する人向けのガイドです。会話相手の探し方、練習テーマの決め方、個人情報と安全面で気を付ける点を整理します。雑談だけで終わらせず、J-Connectで学んだ生活表現を実際に使う方法が分かります。
+Tandemで最初の相手に声をかけるときは、練習する言語、時間、話題を一つずつ提案すると返事がしやすくなります。たとえば日本語10分とドイツ語10分を取り、ドイツ語の時間は「電話で予約する」場面だけを練習します。
+
+## 最初の20分で何を話す？
+
+:::article-info
+| 場面 | そのまま使える一言 |
+| --- | --- |
+| 最初のメッセージ | Hast du Lust, zehn Minuten Deutsch und zehn Minuten Japanisch zu sprechen?（ドイツ語と日本語を10分ずつ話しませんか？） |
+| 前半・ドイツ語 | Ich würde gern einen Termin vereinbaren.（予約したいのですが。）相手に受付役を頼み、日時を復唱します。 |
+| 後半・日本語 | Jetzt bist du dran. Was möchtest du auf Japanisch üben?（今度はあなたの番。日本語で何を練習したい？） |
+:::
+
+終わりに「Kannst du diesen Satz bitte korrigieren?（この文を直してくれますか？）」と一文だけ頼むと、翌日に練習する材料が残ります。出会いや交際目的の連絡は利用指針に反します。相手が望まない誘いを続ける場合は会話を終え、アプリから報告できます。
+
+- [Tandem公式コミュニティ指針（2026年12月10日確認）](https://tandem.net/pages/community-guidelines)
 
 ## これは何か
 
@@ -46,9 +61,9 @@ Tandemは、学びたい言語と教えられる言語を交換しながら、�
 
 先にJ-Connectのフレーズ記事で言いたい文を作り、Tandemではその文を自然に言えるか試す使い方が向いています。仕事、電話、日常会話の短いテーマから始めると続けやすくなります。
 
-## 最初の20分を学習にする型
+## 訂正を頼むタイミング
 
-最初のメッセージは、自己紹介に加えて「日本語を何分、ドイツ語を何分」「今日は何を練習するか」を提案します。例は *Ich lerne Deutsch auf A2-Niveau. Hättest du Zeit für 15 Minuten Deutsch und 15 Minuten Japanisch? Heute möchte ich üben, wie man einen Termin vereinbart.* です。相手の訂正は一度に全部ではなく、毎回二つまで頼むと会話が止まりにくくなります。
+相手と時間配分を決めたら、前半と後半で聞き役を交代します。訂正は会話の途中か最後か、始める前に相談しておきましょう。
 
 通話後は、直された文を二つだけ保存し、翌日に自分で言い直します。会話相手は先生や公的窓口の代わりではないため、契約、医療、在留手続きなどの重要な内容は公式情報で確認します。
 

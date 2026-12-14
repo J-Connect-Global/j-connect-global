@@ -259,7 +259,16 @@ jobs:
           GERMAN_AUDIO_EDITORIAL_TOKEN: ${{ secrets.GERMAN_AUDIO_EDITORIAL_TOKEN }}
           MIGRATION_LIMIT: ${{ inputs.migration_limit }}
         run: |
+          set +e
           python3 scripts/german-audio.py generate --store "$RUNNER_TEMP/german-audio-store" --checkpoint --limit 1000000 --migration-limit "$MIGRATION_LIMIT"
+          status=$?
+          set -e
+          if [[ "$status" -eq 75 ]]; then
+            echo "GERMAN_AUDIO_QUOTA_EXHAUSTED=1" >> "$GITHUB_ENV"
+            echo "::warning::Monthly German audio allowance reached. Existing clips remain available; missing clips will use browser speech."
+          elif [[ "$status" -ne 0 ]]; then
+            exit "$status"
+          fi
 
       - name: Keep completed clips for the next run
         if: ${{ !cancelled() }}
@@ -283,7 +292,12 @@ jobs:
       - name: Verify all required clips and package their catalogue
         env:
           GERMAN_AUDIO_ENDPOINT: ${{ vars.GERMAN_AUDIO_ENDPOINT }}
-        run: python3 scripts/german-audio.py publish --store "$RUNNER_TEMP/german-audio-store"
+        run: |
+          if [[ "${GERMAN_AUDIO_QUOTA_EXHAUSTED:-}" == "1" ]]; then
+            python3 scripts/german-audio.py publish --store "$RUNNER_TEMP/german-audio-store" --allow-missing-required
+          else
+            python3 scripts/german-audio.py publish --store "$RUNNER_TEMP/german-audio-store"
+          fi
 
       - name: Record fully verified migration
         shell: bash
@@ -349,23 +363,34 @@ jobs:
           fetch-depth: 1
 
       - name: Recheck deployment commit is current main
+        id: freshness
         shell: bash
         env:
           DEPLOY_COMMIT_SHA: ${{ inputs.commit_sha }}
         run: |
+          set -eu
           checked_out_sha="$(git rev-parse HEAD)"
+          if [[ "$checked_out_sha" != "$DEPLOY_COMMIT_SHA" ]]; then
+            echo "Checked out $checked_out_sha instead of requested commit $DEPLOY_COMMIT_SHA." >&2
+            exit 1
+          fi
           git fetch --no-tags --depth=1 origin refs/heads/main
           current_main_sha="$(git rev-parse FETCH_HEAD)"
-          if [[ "$checked_out_sha" != "$DEPLOY_COMMIT_SHA" || "$current_main_sha" != "$DEPLOY_COMMIT_SHA" ]]; then
-            echo "Refusing to deploy stale commit $DEPLOY_COMMIT_SHA; current main is $current_main_sha." >&2
-            exit 1
+          if [[ "$current_main_sha" != "$DEPLOY_COMMIT_SHA" ]]; then
+            echo "current=false" >> "$GITHUB_OUTPUT"
+            echo "Refusing to deploy stale commit $DEPLOY_COMMIT_SHA; current main is $current_main_sha." >> "$GITHUB_STEP_SUMMARY"
+            echo "Follow the Pages deployment for $current_main_sha to verify publication." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "current=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Deploy to GitHub Pages
+        if: steps.freshness.outputs.current == 'true'
         id: deployment
         uses: actions/deploy-pages@v5
 
       - name: Verify production deployment SHA manifest
+        if: steps.freshness.outputs.current == 'true'
         env:
           DEPLOY_COMMIT_SHA: ${{ inputs.commit_sha }}
           DEPLOYMENT_MANIFEST_URL: ${{ steps.deployment.outputs.page_url }}deployment-manifest.json

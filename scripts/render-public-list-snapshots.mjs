@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import jobsBrowserModule from "../assets/js/jobs-shared.js";
 import { assertPublicDetailUrl } from "./public-detail-routes.mjs";
 import {
   assertNoPrivateFields,
@@ -18,6 +19,7 @@ const SNAPSHOT_PATHS = Object.freeze({
   communityData: "assets/data/community/posts.json"
 });
 const HOME_LIMIT = 4;
+const { getSalaryLabel, getSuppliedPayPeriodNote } = jobsBrowserModule.JCONNECT_JOBS_SHARED;
 
 function text(value) {
   return String(value ?? "").trim();
@@ -134,11 +136,12 @@ function displayDay(value) {
   return day ? day.replaceAll("-", ".") : "";
 }
 
-function displayDigestDay(value) {
+function homeCommunityDate(value, compact) {
   const day = isoDay(value);
   if (!day) return "";
   const [, month, date] = day.split("-").map(Number);
-  return `${month}月${date}日`;
+  const label = compact ? `${month}月${date}日` : day.replaceAll("-", ".");
+  return `<time class="home-community-posted" datetime="${day}">${label}</time>`;
 }
 
 function splitList(value) {
@@ -168,6 +171,18 @@ function salaryLabel(job) {
       ? `${minimum.toLocaleString("en-US")} ${currency} 以上`
       : `${maximum.toLocaleString("en-US")} ${currency} 以下`;
   return period ? `${period} ${amount}` : `給与額 ${amount}（支給期間は各求人で確認）`;
+}
+
+function englishJobPayCopy(job) {
+  return text(job.salary_label)
+    ? { englishPayNote: getSuppliedPayPeriodNote(job, "en") }
+    : { englishPay: getSalaryLabel(job, "en") };
+}
+
+function englishPayAttribute({ englishPay = "", englishPayNote = "" } = {}) {
+  if (englishPay) return ` data-english-pay-label="${escapeHtml(englishPay)}"`;
+  if (englishPayNote) return ` data-english-pay-note="${escapeHtml(englishPayNote)}"`;
+  return "";
 }
 
 function publicDetail(kind, item) {
@@ -221,13 +236,13 @@ function homeCommunityMini(posts) {
     const href = publicDetail("community", post);
     const label = text(post.category1) || "質問";
     const country = text(post.country) || "ドイツ";
-    const date = displayDigestDay(preferredCommunityDate(post));
+    const date = homeCommunityDate(preferredCommunityDate(post), true);
     return `          <a class="portal3-mini portal3-community-mini" href="${escapeHtml(href)}" data-post-id="${escapeHtml(post.id)}" data-public-snapshot-item="community">
             <span class="portal3-thumb thumb-office has-photo">
               <img src="${escapeHtml(communityThumbnail(post, 128))}" alt="${escapeHtml(post.title)} のイメージ" width="62" height="52" sizes="62px" loading="lazy" decoding="async" data-fallback-src="${DEFAULT_IMAGE}">
             </span>
             <span class="portal3-community-copy">
-              <span class="portal3-community-meta"><em>${escapeHtml(label)}</em><small class="portal3-community-date">${escapeHtml([country, date].filter(Boolean).join("・"))}</small></span>
+              <span class="portal3-community-meta"><em>${escapeHtml(label)}</em><small class="portal3-community-date">${[escapeHtml(country), date].filter(Boolean).join("・")}</small></span>
               <strong>${escapeHtml(post.title)}</strong>
             </span>
           </a>`;
@@ -239,30 +254,37 @@ function homeCommunityCards(posts) {
     const href = publicDetail("community", post);
     const label = text(post.category1) || "質問";
     const location = [post.city, post.region].map(text).filter(Boolean).join(" / ");
-    const date = displayDay(preferredCommunityDate(post));
+    const date = homeCommunityDate(preferredCommunityDate(post), false);
     return `        <a class="portal3-card" href="${escapeHtml(href)}" data-post-id="${escapeHtml(post.id)}" data-public-snapshot-item="community">
           <span class="portal3-card-img img-doc has-photo">
             <img src="${escapeHtml(communityThumbnail(post, 480))}" alt="${escapeHtml(post.title)} のイメージ" width="480" height="270" sizes="(max-width: 720px) calc(100vw - 48px), (max-width: 1180px) calc((100vw - 64px) / 3), 220px" loading="lazy" decoding="async" data-fallback-src="${DEFAULT_IMAGE}">
             <span class="portal3-card-badges"><em>${escapeHtml(label)}</em>${text(post.price) ? `<b>${escapeHtml(post.price)}</b>` : ""}</span>
           </span>
           <strong>${escapeHtml(post.title)}</strong>
-          <small>${escapeHtml([location, date].filter(Boolean).join("・") || text(post.category2))}</small>
+          <small>${[escapeHtml(location), date].filter(Boolean).join("・") || escapeHtml(text(post.category2))}</small>
         </a>`;
   }).join("\n");
+}
+
+function homeJobPay(job, tag) {
+  const salary = salaryLabel(job);
+  return salary
+    ? `<${tag} class="portal3-job-pay"${englishPayAttribute(englishJobPayCopy(job))}>${escapeHtml(salary)}</${tag}>`
+    : "";
 }
 
 function homeJobsMini(jobs) {
   const icons = ["▦", "▥", "▣", "▤"];
   return jobs.slice(0, HOME_LIMIT).map((job, index) => {
     const meta = [
-      job.company_name,
-      job.location || job.city || job.region,
-      salaryLabel(job),
-      job.employment_type
-    ].map(text).filter(Boolean).join("・");
+      escapeHtml(text(job.company_name)),
+      escapeHtml(text(job.location || job.city || job.region)),
+      homeJobPay(job, "span"),
+      escapeHtml(text(job.employment_type))
+    ].filter(Boolean).join("・");
     return `          <a class="portal3-job-mini" href="${escapeHtml(publicDetail("jobs", job))}" data-job-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
             <span class="portal3-job-icon">${icons[index % icons.length]}</span>
-            <span><strong>${escapeHtml(job.position_title || "求人タイトル未設定")}</strong><small>${escapeHtml(meta || "詳細ページで確認してください")}</small></span>
+            <span><strong>${escapeHtml(job.position_title || "求人タイトル未設定")}</strong><small>${meta || "詳細ページで確認してください"}</small></span>
           </a>`;
   }).join("\n");
 }
@@ -271,13 +293,12 @@ function homeJobsCards(jobs) {
   const icons = ["▦", "▥", "▣", "▤"];
   return jobs.slice(0, HOME_LIMIT).map((job, index) => {
     const location = text(job.location || job.city || job.region) || "勤務地未設定";
-    const salary = salaryLabel(job);
     const employment = text(job.employment_type);
     return `        <a class="portal3-job-card" href="${escapeHtml(publicDetail("jobs", job))}" data-job-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
           <span class="portal3-job-icon">${icons[index % icons.length]}</span>
           <strong>${escapeHtml(job.position_title || "求人タイトル未設定")}</strong>
           <small>${escapeHtml([job.company_name, location].map(text).filter(Boolean).join("・"))}</small>
-          ${salary ? `<b>${escapeHtml(salary)}</b>` : ""}
+          ${homeJobPay(job, "b")}
           ${employment ? `<em>${escapeHtml(employment)}</em>` : ""}
         </a>`;
   }).join("\n");
@@ -291,8 +312,9 @@ function communityListCards(posts) {
     const date = displayDay(preferredCommunityDate(post));
     const excerpt = compact(post.summary || post.body) || "詳細は投稿ページで確認してください。";
     const imageCount = Array.isArray(post.image_urls) ? post.image_urls.filter(text).length : Number(Boolean(text(post.image_url)));
+    const replyCount = Array.isArray(post.public_replies) ? post.public_replies.filter(reply => reply && !reply.deleted).length : null;
     return `          <article class="card jc-result-card" data-post-id="${escapeHtml(post.id)}" data-status="active" data-photo-count="${imageCount}" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="${escapeHtml(post.id)}" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(post.detail_url)}" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="${escapeHtml(publicDetail("community", post))}" aria-label="${escapeHtml(post.title)}の詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -301,7 +323,10 @@ function communityListCards(posts) {
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">${escapeHtml(postType)}</span><span class="subcategory-badge">${escapeHtml(subcategory)}</span></div>
-                <h3 class="card-title jc-result-title">${escapeHtml(post.title || "投稿タイトル未設定")}</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">${escapeHtml(post.title || "投稿タイトル未設定")}</h3>
+                  ${replyCount === null ? "" : `<span class="community-reply-count" data-reply-count="${replyCount}">公開返信 ${replyCount}件</span>`}
+                </div>
                 ${text(post.price) ? `<div class="card-price">${escapeHtml(post.price)}</div>` : ""}
                 <div class="card-meta jc-result-meta">${location ? `<span>${escapeHtml(location)}</span>` : ""}${date ? `<span>${escapeHtml(date)}</span>` : ""}</div>
                 <p class="card-excerpt">${escapeHtml(excerpt)}</p>
@@ -312,14 +337,14 @@ function communityListCards(posts) {
   }).join("\n");
 }
 
-function jobMetaItem(label, value) {
+function jobMetaItem(label, value, payCopy) {
   return text(value)
-    ? `<div class="jobs-card-meta-item"><span class="jobs-card-meta-label">${escapeHtml(label)}</span><span class="jobs-card-meta-value">${escapeHtml(value)}</span></div>`
+    ? `<div class="jobs-card-meta-item"><span class="jobs-card-meta-label">${escapeHtml(label)}</span><span class="jobs-card-meta-value"${englishPayAttribute(payCopy)}>${escapeHtml(value)}</span></div>`
     : "";
 }
 
 function jobsListCards(jobs) {
-  return jobs.map((job, index) => {
+  return jobs.map((job) => {
     const location = text(job.location || job.city || job.region);
     const summary = text(job.short_description || job.summary || job.description || job.job_details);
     const tags = splitList(job.tags || job.skills).slice(0, 3);
@@ -327,22 +352,24 @@ function jobsListCards(jobs) {
     const dateValue = preferredJobDate(job);
     const datePrefix = text(job.last_modified_at || job.updated_at) ? "更新" : text(job.published_at) ? "掲載" : text(job.created_at) ? "作成" : "";
     const date = displayDay(dateValue);
-    return `        <article class="card job-card jobs-card jc-result-card${index === 0 ? " active" : ""}" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="保存する">☆</button>
+    return `        <article class="card job-card jobs-card jc-result-card" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
+          <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(job.detail_url)}" aria-pressed="false" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(job.position_title || "求人タイトル未設定")}</h3>
               ${text(job.company_name) ? `<div class="jobs-card-company">${escapeHtml(job.company_name)}</div>` : ""}
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                ${jobMetaItem("勤務地", location)}
+                ${jobMetaItem("雇用形態", job.employment_type)}
+              </div>
               ${summary ? `<p class="job-summary jobs-card-summary">${escapeHtml(summary)}</p>` : ""}
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                ${jobMetaItem("勤務地", location)}
-                ${jobMetaItem("雇用形態", job.employment_type)}
                 ${jobMetaItem("勤務形態", job.work_style)}
                 ${jobMetaItem("言語", job.language)}
                 ${jobMetaItem("ビザ", job.visa_support)}
-                ${jobMetaItem("給与", salaryLabel(job))}
+                ${jobMetaItem("給与", salaryLabel(job), englishJobPayCopy(job))}
               </div>
               <div class="job-chip-row jobs-card-pill-row">${chips.map((chip, chipIndex) => `<span class="job-chip${chipIndex === 0 ? " primary" : ""}">${escapeHtml(chip)}</span>`).join("")}${tags.map((tag) => `<span class="job-chip">${escapeHtml(tag)}</span>`).join("")}</div>
               ${date && datePrefix ? `<div class="jobs-card-date">${datePrefix} ${escapeHtml(date)}</div>` : ""}

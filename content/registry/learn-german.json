@@ -766,20 +766,20 @@
   },
   {
     "id": "G019",
-    "title": "Tandemとは？ドイツ語会話練習に使える言語交換アプリ",
+    "title": "Tandemでドイツ語を練習するには？｜最初のメッセージと20分の会話例",
     "slug": "tandem-language-exchange-guide",
     "image_url": "/assets/img/placeholders/jconnect-default-card.webp",
     "image_alt": "German learning resource cards",
     "category": "教材・リソース",
     "content_type": "resource",
-    "summary": "Tandemをドイツ語の会話・チャット練習に使うときの向き不向きと、J-Connect記事との組み合わせ方を整理します。",
+    "summary": "言語交換アプリTandemで日本語とドイツ語を10分ずつ練習する例。最初の誘い方、予約のロールプレイ、直してほしい文の伝え方、困ったときの公式窓口を紹介します。",
     "url": "/germany/ja/learn-german/tandem-language-exchange-guide/",
     "markdown_path": "/content/learn-german/tandem-language-exchange-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
-    "last_verified": "2026-07-16",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
     "tags": ["Tandem", "言語交換", "会話"],
     "home_visible": false,
     "home_order": 190,
@@ -808,8 +808,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-16",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-03-10"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
@@ -1114,7 +1114,7 @@
     "markdown_path": "/content/learn-german/travel-german-phrases.md",
     "published": true,
     "status": "published",
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 260,
     "hub_visible": true,
     "search_visible": true,
@@ -1454,11 +1454,11 @@
       "last_reviewed_at": "2026-12-06",
       "next_review_due": "2027-11-01"
     },
-    "image": "/assets/img/events/gluehwein-christmas-market-guide.webp",
-    "image_alt": "オスナブリュックのクリスマスマーケットのグリューワイン（2015年撮影）",
-    "image_caption": "2015年のクリスマスマーケットの参考写真。撮影：Basotxerri / Wikimedia Commons / CC BY-SA 4.0。",
-    "image_credit": "Wikimedia Commons / Basotxerri / CC BY-SA 4.0",
-    "image_url": "/assets/img/events/gluehwein-christmas-market-guide.webp",
+    "image": "/assets/img/learn-german/christmas-market-phrases-munich.webp",
+    "image_alt": "ミュンヘンのクリスマスマーケットで木のカウンターに置かれたグリューワインのマグ",
+    "image_caption": "ミュンヘンのクリスマスマーケットのグリューワイン。2024年撮影。",
+    "image_credit": "Bastian Riccardi / Pexels",
+    "image_url": "/assets/img/learn-german/christmas-market-phrases-munich.webp",
     "home_phrase": {
       "de": "Einen Glühwein, bitte.",
       "ja": "グリューワインを1杯お願いします。"

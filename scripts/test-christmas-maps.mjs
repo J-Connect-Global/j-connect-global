@@ -24,7 +24,8 @@ const approvedIllustrations = {
   stuttgart: '/assets/images/events/stuttgart-christmas-market-3d-winter-ja-20261206.webp',
   hamburg: '/assets/images/events/hamburg-christmas-market-3d-winter-ja-20261206.webp',
   nuremberg: '/assets/images/events/nuremberg-christmas-market-3d-winter-ja-20261207.webp',
-  munich: '/assets/images/events/munich-christmas-market-3d-winter-ja-20261207.webp'
+  munich: '/assets/images/events/munich-christmas-market-3d-winter-ja-20261207.webp',
+  neuss: '/assets/images/events/neuss-christmas-market-3d-winter-ja-20261207.webp'
 };
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); return Boolean(condition); };
@@ -124,7 +125,7 @@ function checkArticleMap(city, markdown) {
     assert.equal(selected.length, 1, `${cid}: selected illustration must appear exactly once in the article`);
     const caption = selected[0][2] ?? '';
     check(caption.includes('AI生成の鳥瞰イラストマップ') && caption.includes('会場の位置は概略') && caption.includes('縮尺・道路・建物は実際と異なります'), `${cid}: illustration caption must disclose its approximate geography`);
-    check(caption.includes('正確な経路は下表の地図リンクをご利用ください'), `${cid}: illustration caption must direct readers to the map links for accurate routes`);
+    check(/正確な経路は各会場の見出し(?:にある|の)地図アイコン/.test(caption), `${cid}: illustration caption must direct readers to each venue’s map icon`);
   } catch (error) { errors.push(`${cid}: ${error.message}`); }
 }
 

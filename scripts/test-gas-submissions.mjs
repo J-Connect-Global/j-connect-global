@@ -261,6 +261,40 @@ function testBerlinTimestamps() {
   assert(runtime.sandbox.useBerlinManagementTimestamps().changed === 0, 'Migration is not idempotent.');
 }
 
+function testContactReceiptLanguage() {
+  const now = Date.parse("2026-12-10T12:00:00Z");
+  const japaneseReceipt = "<p>お問い合わせを受け付けました。内容を確認のうえ、ご連絡します。</p>";
+  const englishReceipt = "<p>Thank you for getting in touch. We’ve received your inquiry and will reply after reviewing it.</p>";
+  const receipts = [
+    [{ site_language: "en" }, englishReceipt],
+    [{ site_language: "ja" }, japaneseReceipt],
+    [{}, japaneseReceipt],
+    [{ site_language: "en-US" }, japaneseReceipt],
+    [{ site_language: ["en"] }, japaneseReceipt]
+  ];
+
+  for (const [language, html] of receipts) {
+    const emails = [];
+    const { sandbox } = createRuntime([], (message) => { emails.push(message); }, { now });
+    const params = {
+      name: "Reader", email: "reader@example.com", inquiry_type: "一般のお問い合わせ",
+      subject: "Form test", message: "Test only", website: "", form_started_at: String(now - 5000),
+      ...language
+    };
+    const result = sandbox.submitContact_(params);
+    assert(result.ok && result.success && emails.length === 2, "Contact form did not send exactly two notifications.");
+    const [admin, receipt] = emails;
+    assert(admin.to === "admin@example.com" && admin.subject === "[J-Connect] Contact inquiry: Form test",
+      "Contact language changed the administrator notification.");
+    assert(receipt.to === "reader@example.com" && receipt.subject === "[J-Connect Global] We received your inquiry"
+      && receipt.html === html, "Contact receipt had the wrong recipient, subject or language.");
+
+    const retry = sandbox.submitContact_({ ...params, site_language: language.site_language === "en" ? "ja" : "en" });
+    assert(!retry.ok && retry.code === "RATE_LIMITED" && emails.length === 2,
+      "Contact language changed the rate-limit identity or sent duplicate notifications.");
+  }
+}
+
 function testJobPersistenceIdempotencyAndThrottling() {
   const now = Date.now();
   const jobs = jobSheet();
@@ -735,6 +769,7 @@ function testCommunityImageUploadsAreRestricted() {
 testSpreadsheetResolution();
 testBoundModerationSelection();
 testBerlinTimestamps();
+testContactReceiptLanguage();
 testJobPersistenceIdempotencyAndThrottling();
 testJobPostingGrowsFullWidthSheet();
 testJobPostingRequiresPublishableApplicationMethod();

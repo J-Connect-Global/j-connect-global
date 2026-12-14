@@ -24,5 +24,7 @@
   "詳しい内容: ": "Subcategory: ",
   "元カテゴリ: ": "Original category: ",
   "投稿者管理": "Manage your post",
-  "通報": "Report"
+  "通報": "Report",
+  "aria-label=\"保存する\"": "aria-label=\"Save to My J-Connect\"",
+  ">☆ 保存</button>": ">☆ Save</button>"
 }

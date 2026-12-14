@@ -1,40 +1,43 @@
 ---
 id: "T001"
-title: "デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方"
+title: "デュッセルドルフ半日観光｜中央駅から日本人街・旧市街・ライン川へ"
 slug: "duesseldorf-city-guide"
-image_alt: "デュッセルドルフ観光ガイドの記事イメージ"
+image: "/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp"
+image_alt: "デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会"
 category: "観光"
 tags: ["デュッセルドルフ", "日本人街", "Immermannstraße", "旧市街", "ライン川"]
-summary: "デュッセルドルフを日本人街、ケーニヒスアレー、旧市街、ライン川という異なる都市文化から紹介。在住者にも旅行者にも役立つ街歩きガイドです。"
+summary: "中央駅から日本人街、ケーニヒスアレー、旧市街のブルク広場まで歩く半日コース。地図と現地写真で道順を確認し、日曜の買い物や雨の日の船舶博物館を計画できます。"
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-11-30"
-last_verified: "2026-07-19"
-next_review: "2026-10-01"
+updated_at: "2026-12-10"
+last_verified: "2026-12-10"
+next_review: "2027-03-10"
 canonical_url: "/germany/ja/living/duesseldorf-city-guide/"
 related_articles: ["duesseldorf-family-trip", "cologne-city-guide", "rhine-river-relax-guide", "rhine-low-water-august-2026"]
 official_sources:
-  - title: "Visit Düsseldorf：Little Tokyo"
+  - title: "Visit Düsseldorf：日本人街の店舗と地図（2026年12月10日確認）"
     url: "https://www.visitduesseldorf.de/erleben/sehenswertes/little-tokyo-duesseldorf"
-  - title: "Visit Düsseldorf：Little Tokyo Map"
-    url: "https://www.visitduesseldorf.de/_Resources/Persistent/91698292dfbbdc276b61f057dd07db75a7a783ac/LittleTokyoMap_EN.pdf"
-  - title: "Rheinbahn：チケット・運賃"
-    url: "https://www.rheinbahn.de/tickets-und-tarife"
-  - title: "VRR：eezy.nrw"
-    url: "https://www.vrr.de/en/tickets-fares/eezynrw/"
-  - title: "Rheinbahn：バリアフリー"
+  - title: "デュッセルドルフ市：船舶博物館の住所・開館時間（2026年12月10日確認）"
+    url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/einrichtung/62291/show"
+  - title: "Rheinbahn：段差のない駅と停留所（2026年12月10日確認）"
     url: "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
-  - title: "Düsseldorf市：環境ゾーン"
-    url: "https://www.duesseldorf.de/kfz/feinstaub/faq-und-rechtliches"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "ブルク広場の城塔と聖ランベルトゥス教会｜J-Connect編集部撮影"
 ---
 
-# デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方
+# デュッセルドルフ半日観光｜中央駅から日本人街・旧市街・ライン川へ
 
-デュッセルドルフには、日本人街のインマーマン通り、高級店が並ぶケーニヒスアレー、ビールの店がひしめく旧市街、ライン川の遊歩道が、歩いて回れる範囲に集まっています。この記事では、それぞれの地区の役割と成り立ちを、半日から1日で歩くルートに沿って紹介します。住んでいる人にも、身近な街の新しい見方が見つかります。
+中央駅に着いたら、西口（Konrad-Adenauer-Platz）から出て、日本人街で昼食を。そこからケーニヒスアレーの運河を渡り、旧市街を抜けると、ライン川に面したブルク広場に着きます。昼食と散策を合わせて半日をみておくと、帰りの列車に合わせて途中で切り上げられます。
 
 ## 位置関係と基本ルート
+
+:::article-info
+| 立ち寄り先 | 歩き方と目印 |
+| --- | --- |
+| ① 日本人街 | 中央駅西口からインマーマン通りへ。書店や食料品店をのぞきたい日は、昼食の前に営業日を確認。 |
+| ② ケーニヒスアレー | シャドー通り方面から運河の北端へ。トリトンの噴水が旧市街に向かう目印。 |
+| ③ 旧市街とライン川 | 市庁舎のあるマルクト広場を通り、ブルク広場の城塔へ。休憩して川を眺めるならここで折り返せます。 |
+:::
 
 ![Düsseldorf Hauptbahnhofから日本人街、Königsallee、旧市街、ライン川沿いへ歩く観光案内図](/assets/images/living/duesseldorf-city-guide-guide-map-v2.webp "デュッセルドルフ中心部の半日ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
@@ -68,8 +71,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 美術に関心がある人は、旧市街の美術館やノルトライン＝ヴェストファーレン州の美術コレクションを一館選びます。デュッセルドルフは美術大学を中心に現代美術と写真の重要な拠点で、買物とビールだけでは街の半分しか見えません。
 
-![デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会](/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp "旧市街の城塔と聖ランベルトゥス教会（撮影：J-Connect編集部）")
-
 ![夜に照らされた旧市街の城塔](/assets/images/living/schlossturm-night-editorial-photo.webp "夜に照らされた旧市街の城塔（撮影：J-Connect編集部）")
 
 ## ライン川の遊歩道が街を水辺へ戻した
@@ -87,6 +88,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 日本人街を「日本食を食べる場所」、旧市街を「ビールを飲む場所」と単純化せず、なぜそれぞれがこの場所にあるのかを見ることが、在住者にとっても新しい発見になります。
 
 ## 半日か一日か
+
+雨が強くなったら、ブルク広場30番地の城塔内にある船舶博物館へ。市の通常案内では水・金・土・日は12～18時、木曜は12～21時、月・火は休館です。月曜の雨なら博物館を予定に入れず、日本人街の昼食を長めに取ると移動を減らせます。
 
 半日なら、日本人街で食文化を見て、ケーニヒスアレーから旧市街、川辺まで歩きます。一日なら、現代美術館、映画博物館、船舶博物館など関心に合う一館を加えます。
 

@@ -17,6 +17,47 @@
     "schweiz": "スイス",
     "online": "オンライン"
   });
+  const communityTypeOptions = Object.freeze({
+    "売ります": ["帰国売り", "家具・家電", "生活用品", "子ども用品", "本・教材", "車・自転車", "その他"],
+    "買います": ["家具・家電", "生活用品", "子ども用品", "本・教材", "車・自転車", "その他"],
+    "譲ります": ["家具・家電", "生活用品", "子ども用品", "食品・日用品", "本・教材", "車・自転車", "その他"],
+    "探しています": ["部屋・住まい", "車・自転車", "引っ越し・運搬", "家具・家電", "人・サービス", "情報", "その他"],
+    "友達募集": ["友達", "ママ友・パパ友", "言語交換", "趣味仲間", "地域交流", "その他"],
+    "イベント": ["交流会", "食事会", "子ども向け", "勉強会", "オンライン", "その他"],
+    "レッスン": ["ドイツ語", "日本語", "英語", "音楽", "スポーツ", "家庭教師", "その他"],
+    "質問": ["ビザ・滞在許可", "住民登録・役所", "保険", "税金", "病院・医療", "妊娠・出産", "Kita・学校", "生活一般", "その他"],
+    "アルバイト": ["飲食", "販売", "ベビーシッター", "家庭教師", "通訳・翻訳", "単発", "リモート", "その他"]
+  });
+  const communityGroupTypes = Object.freeze({
+    "売ります": ["売ります"],
+    "譲ります": ["譲ります"],
+    "買います": ["買います"],
+    "探しています": ["探しています", "レッスン", "アルバイト"],
+    "質問": ["質問"],
+    "友達募集,イベント": ["友達募集", "イベント"],
+    "探しています,友達募集,イベント": ["探しています", "レッスン", "アルバイト", "友達募集", "イベント"]
+  });
+  const communityGroupLabels = Object.freeze({
+    "探しています": "探す",
+    "友達募集,イベント": "交流",
+    "探しています,友達募集,イベント": "交流・募集",
+    "部屋・住まい": "賃貸・住まい"
+  });
+
+  function communityKinds(group) {
+    const types = communityGroupTypes[group] || [group];
+    return types.flatMap(type => {
+      const details = communityTypeOptions[type] || [];
+      if (type !== group) return [{ value:type, category:type, detail:"その他", details }];
+      return details.map(detail => ({ value:detail, category:type, detail, details:[] }));
+    });
+  }
+
+  function matchCommunityKind(postType, detail, kind) {
+    if (kind === "すべて") return true;
+    return Object.hasOwn(communityTypeOptions, kind) ? postType === kind : detail === kind;
+  }
+
   const fallbackPosts = Object.freeze([
     {
       post_id: "community-fallback-moving-sale-duesseldorf",
@@ -384,6 +425,11 @@
     formatDate,
     normalizeStatus,
     communityLocationConfig: COMMUNITY_LOCATION_CONFIG,
+    communityTypeOptions,
+    communityGroupTypes,
+    communityGroupLabels,
+    communityKinds,
+    matchCommunityKind,
     normalizeCommunityCountry,
     communityRegionsForCountry,
     isCustomCommunityRegion,

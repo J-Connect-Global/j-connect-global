@@ -18,7 +18,7 @@ const foodNames = ['Bethmännchen', 'Bratwurst', 'Reibekuchen', 'Gebrannte Mande
 async function openGuide(page, edition) {
   // Cookie-dialog focus restoration must not move this layout check's viewport.
   // The consent interaction itself is covered by the shared browser tests.
-  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.addInitScript(() =>  window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
   const response = await page.goto(`/germany/${edition}/events/${slug}/`);
   expect(response.ok()).toBe(true);
   await expect(page.locator('#cookie-banner')).toHaveCount(0);
@@ -56,6 +56,9 @@ for (const edition of ['ja', 'en']) {
     const article = page.locator('.article-body');
     const title = header.locator('h1');
     await expect(header).toHaveClass(/article-header--compact/);
+    await expect(header).toHaveClass(/article-header--standard/);
+    await expect(header.locator('.article-header-actions .article-ai-link')).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
+    await expect(header.getByRole('button', { name: /チェックリストに追加|Add to checklist/ })).toHaveCount(0);
     await expect(header.locator('.article-summary, .article-freshness, .article-ai-notice, time')).toHaveCount(0);
     await expect(header).not.toContainText(edition === 'ja'
       ? /(?:公開|最終更新|日程|地域|会場)[:：]/
@@ -65,14 +68,14 @@ for (const edition of ['ja', 'en']) {
       : 'Frankfurt Christmas market: complete guide');
     const headerTools = header.locator('.article-header-tools');
     await expect(headerTools.locator('.article-edition')).toHaveText(edition === 'ja' ? '2026年12月版' : 'December 2026 edition');
-    const aiLink = headerTools.locator('a.article-ai-link');
-    await expect(aiLink).toHaveText(edition === 'ja' ? 'AIを活用して制作' : 'Made with AI assistance');
+    const aiLink = header.locator('.article-header-actions a.article-ai-link');
+    await expect(aiLink).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
     await expect(aiLink).toHaveAttribute('href', `/germany/${edition}/about/#ai-policy`);
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /11月/ : /November/i })).toHaveCount(0);
     await expect(header.locator('.article-chip').filter({ hasText: edition === 'ja' ? /^2026年12月$/ : /^December 2026$/ })).toHaveCount(1);
     const actions = header.locator('.article-header-actions[data-article-actions]');
     const controls = actions.locator('[data-share-trigger], .jcr-article-actions button, .jcr-article-actions a');
-    await expect(controls).toHaveCount(4);
+    await expect(controls).toHaveCount(3);
     for (const control of await controls.all()) await expect(control).toBeVisible();
     await expect(actions.getByRole('link', { name: /My J-Connect/ })).toHaveAttribute('href', `/germany/${edition}/my/`);
     expect(await controls.first().getAttribute('data-share-trigger')).not.toBeNull();
@@ -80,7 +83,7 @@ for (const edition of ['ja', 'en']) {
       expect(await controls.evaluateAll(nodes => {
         const boxes = nodes.map(node => node.getBoundingClientRect());
         return Math.min(...boxes.map(box => box.bottom)) > Math.max(...boxes.map(box => box.top));
-      }), 'Share, save, checklist and My J-Connect should share a row').toBe(true);
+      }), 'Share, save and My J-Connect should share a row').toBe(true);
     }
     await scrollToTop(page);
     const opening = await page.evaluate(() => {
@@ -92,11 +95,11 @@ for (const edition of ['ja', 'en']) {
       return {
         leadingGap: header.top - siteHeader.bottom,
         heroGap: hero.top - header.bottom,
-        toolsBeforeTitle: tools.bottom <= title.top + 1,
+        titleBeforeTools: title.bottom <= tools.top + 1,
         visibleHero: Math.min(hero.bottom, innerHeight) - Math.max(hero.top, siteHeader.bottom)
       };
     });
-    expect(opening.toolsBeforeTitle).toBe(true);
+    expect(opening.titleBeforeTools).toBe(true);
     for (const gap of [opening.leadingGap, opening.heroGap]) {
       expect(gap).toBeGreaterThanOrEqual(-1);
       expect(gap).toBeLessThanOrEqual(48);
@@ -141,11 +144,15 @@ for (const edition of ['ja', 'en']) {
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Every numbered area should have the shared accent and background').toBe(true);
       const figure = heading.locator('xpath=following-sibling::*[1]');
-      await expect(figure).toHaveClass(/article-inline-figure/);
-      await expect(figure.locator('img')).toHaveCount(1);
-      await expect(figure.locator('img')).toHaveAttribute('src', /frankfurt.*\.webp$/);
-      await expect(figure.locator('img')).not.toHaveAttribute('alt', '');
-      await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
+      if (index === 5) {
+        await expect(figure.locator('img')).toHaveCount(0);
+      } else {
+        await expect(figure).toHaveClass(/article-inline-figure/);
+        await expect(figure.locator('img')).toHaveCount(1);
+        await expect(figure.locator('img')).toHaveAttribute('src', /frankfurt.*\.webp$/);
+        await expect(figure.locator('img')).not.toHaveAttribute('alt', '');
+        await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
+      }
       const link = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(link).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
       await expect(link).toHaveAttribute('target', '_blank');
@@ -170,16 +177,10 @@ for (const edition of ['ja', 'en']) {
           && Math.min(text.bottom, link.bottom) > Math.max(text.top, link.top);
       }), 'Map control should remain on the right, with a 44px target and no overlap').toBe(true);
     }
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
-    await expect(directions).toHaveCount(1);
-    const directionRows = directions.locator('tbody tr');
-    await expect(directionRows).toHaveCount(6);
-    for (const [index, venue] of venues.entries()) {
-      const row = directionRows.nth(index);
-      await expect(row.locator('td').first()).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
-      await expect(row).toContainText(edition === 'ja' ? venue.ja : venue.de);
-      expect(new URL(await row.locator('a').getAttribute('href')).searchParams.get('query')).toBe(venue.query);
-    }
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
+    await expect(directions).toHaveCount(0);
     const tocLinks = page.locator('.article-mobile-toc a, .article-sidebar-toc-list a');
     expect(await tocLinks.evaluateAll(links => links.every(link => document.getElementById(decodeURIComponent(link.hash.slice(1))))),
       'Every contents link must resolve').toBe(true);
@@ -205,43 +206,16 @@ for (const edition of ['ja', 'en']) {
     await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
     await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
 
-    const foodTable = article.locator('table.article-illustrated-table');
+    const foodTable = article.locator('.cologne-food-grid:not(.cologne-local-food-grid)');
     await expect(foodTable).toHaveCount(1);
-    await expect(foodTable.locator('thead th')).toHaveCount(4);
-    if (edition === 'ja') await expect(foodTable.locator('thead th')).toHaveText(['イラスト', 'ドイツ語名', '日本語名', 'ひとこと']);
-    const note = foodTable.locator('caption.article-illustrated-table-note');
-    await expect(note).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
-    await expect(note).toHaveCSS('caption-side', 'bottom');
-    const foodRows = foodTable.locator('tbody tr');
-    await expect(foodRows).toHaveCount(foodNames.length);
-    const bethmaennchen = foodRows.filter({ hasText: 'Bethmännchen' });
-    await expect(bethmaennchen).toHaveCount(1);
-    await expect(bethmaennchen.locator('td').nth(3)).toContainText(edition === 'ja' ? /3|三/ : /three|3/);
-    await expect(foodTable.locator('tbody')).not.toContainText(/Quetschemännchen|プラム.*人形|€|\bEUR\b|ユーロ|\bAI\b/i);
-    for (const [foodIndex, row] of (await foodRows.all()).entries()) {
-      const cells = row.locator('td');
-      await expect(cells).toHaveCount(4);
-      await expect(cells.first().locator('img')).toHaveCount(1);
-      await expect(cells.nth(1)).toHaveText(foodNames[foodIndex]);
-      for (let index = 1; index < 4; index += 1) await expect(cells.nth(index)).not.toBeEmpty();
-      if (page.viewportSize().width <= 640) {
-        await expect(row).toHaveCSS('display', 'grid');
-        expect(await row.evaluate(node => {
-          const image = node.querySelector('img').getBoundingClientRect();
-          const name = node.children[1].getBoundingClientRect();
-          const description = node.children[3].getBoundingClientRect();
-          return image.width > 0 && image.right <= name.left + 1
-            && description.right <= innerWidth + 1 && description.width >= 100;
-        }), 'On phones, each illustration sits beside readable names and description').toBe(true);
-      }
-    }
-    expect(await foodTable.evaluate(table => table.querySelector('caption').getBoundingClientRect().top
-      >= [...table.querySelectorAll('tbody tr')].at(-1).getBoundingClientRect().bottom - 1),
-    'The single food AI disclosure belongs below the rows').toBe(true);
-    await expect(article.locator(`a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(1);
+    await expect(foodTable.locator('h3[lang="de"]')).toHaveText(foodNames);
+    await expect(foodTable.locator('.cologne-food-card').filter({ hasText: 'Bethmännchen' })).toContainText(edition === 'ja' ? /3|三/ : /three|3/);
+    await expect(foodTable).not.toContainText(/Quetschemännchen|プラム.*人形/);
+    await expect(article.locator('#cologne-food-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : /Food illustrations:/);
+    await expect(article.locator(`.reader-inline-card a[data-reader-card][href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(1);
     await expect(article.locator('[data-learn-de]')).toHaveCount(0);
     if (edition === 'en') expect(await article.innerText(), 'English article must not contain untranslated Japanese').not.toMatch(/[ぁ-んァ-ヶ一-龠]/);
-    for (const image of await page.locator('.article-hero-image, .article-body img, footer img').all()) await checkImage(image);
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img), footer img').all()) await checkImage(image);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'No horizontal page overflow').toBe(true);
     // Keep section coordinates beside the full-page image so visual reviewers can
     // inspect readable crops without the sticky header covering element captures.

@@ -4,12 +4,16 @@ id: "N022"
 content_type: "news"
 category: "交通・車"
 title: "DBの2027年ダイヤが予約開始｜家族券99.99ユーロとNRW―ベルリン工事の注意点"
-summary: "DBの2027年ダイヤは12月13日開始。新しい家族向け往復券、定期券の値下げ、国際列車の拡充と、工事で約80分延びるNRW―ベルリン移動を生活者向けに整理します。"
+summary: "DBの2027年ダイヤは12月13日開始。NRW―ベルリンのICEは迂回が続き、ブラウンシュヴァイク停車が増えます。ハンブルク―NRWのICE Sprinterや家族向け往復券も紹介します。"
 official_sources:
   - title: "Deutsche Bahn：2027年ダイヤと新商品"
     url: "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322"
   - title: "Deutsche Bahn：家族券の対象人数・年齢条件と新料金案内"
     url: "https://www.bahn.de/info/neue-angebote"
+  - title: "Deutsche Bahn：12月6日の2027年ダイヤ追加発表（2026年12月10日確認）"
+    url: "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180"
+  - title: "Deutsche Bahn：ハノーファー―ベルリンの迂回・所要時間（2026年12月10日確認）"
+    url: "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065470"
 related_articles: ["deutschlandticket-2027-price-consent", "germany-train-travel-guide", "cologne-antwerp-direct-ice-2026", "deutsche-bahn-delays-why"]
 city: "ドイツ全土"
 area: "ドイツ全土・欧州"
@@ -21,7 +25,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-19"
-updated_at: "2026-10-20"
+updated_at: "2026-12-10"
 last_verified: "2026-10-19"
 canonical_url: "/germany/ja/events/news/db-2027-timetable-family-ticket/"
 official_url: "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322"
@@ -44,7 +48,7 @@ Deutsche Bahn（DB）は2027年ダイヤの予約を10月14日に始めました
 | 予約開始 | 2026年10月14日 |
 | 家族券 | 2等車・往復99.99ユーロ、最大5人、座席予約込み。子ども1人以上が必須、15歳以上は最大2人 |
 | 家族券の発売・利用開始 | 10月26日発売、11月1日から利用 |
-| NRW―ベルリン | 工事期間中も少なくとも1時間に1本の直通ICE、所要時間は約80分増 |
+| NRW―ベルリン | 12月13日以降も迂回。工事区間のハノーファー―ベルリンは最大80分長くなる見込み |
 
 発表には新しいSprinterや国際接続も含まれますが、読者にとって最も大きな判断材料は「自分のルートが速くなるか、遅くなるか」です。全国の改善を見て、個別の移動も短くなるとは限りません。
 
@@ -64,11 +68,15 @@ DBは、定期契約ではない長距離の月間券と学生向け月間券を
 
 Deutschlandticketは主に地域交通向けで、通常のICE・ICは対象外です。毎日の移動に長距離列車が含まれる場合は、どの区間にどの券が必要かを分けて考えます。
 
-## NRWからベルリンは工事で約80分長くなる
+## NRW―ベルリンは迂回継続、ブラウンシュヴァイク停車が増加
 
-NRW―ベルリン間では、主要工事のため、DBは少なくとも1時間に1本の直通ICEを維持する一方、所要時間が約80分延びると説明しています。直通列車が残ることと、普段と同じ時間で着くことは別です。
+12月6日のDB追加発表によると、12月13日以降もデュッセルドルフ・ケルンからハノーファー経由でベルリンへ向かうICEは、毎時1〜2本が迂回し、ブラウンシュヴァイク停車が増えます。DBが10月に示した最大80分の所要時間増は、マクデブルク経由となるハノーファー―ベルリン区間の目安です。
 
 ベルリンでの予約、空港への乗り継ぎ、夜の最終交通がある日は、以前の所要時間を前提にしないでください。購入時に具体的な日付を入れ、到着時刻と乗換時間を確認します。工事ダイヤは途中で調整される可能性もあるため、出発前の再確認が必要です。
+
+ハンブルク―NRW間では、工事に伴い新ダイヤ期間を通じてICE Sprinterが3往復から2往復に減り、一部の発車時刻も変わります。
+
+[DBの12月6日追加発表](https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180)（2026年12月10日確認）。列車ごとの時刻・経路は[DB Navigator・公式検索](https://www.bahn.de/)で確認してください。
 
 ## 国際列車は一日320本超へ
 

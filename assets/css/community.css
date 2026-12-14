@@ -304,6 +304,9 @@
     .card.is-closed .card-title,
     .card.is-closed .card-excerpt{color:#5f6772}
     .card-link{color:inherit;display:flex;min-height:146px;overflow:hidden;padding:0 104px 0 0}
+    .card-link::after{content:'';position:absolute;inset:0;z-index:3}
+    .card-link:focus-visible::after{outline:2px solid currentColor;outline-offset:-2px}
+    .card-actions a{position:relative;z-index:4}
     .card-media{position:relative;flex:0 0 176px;min-height:156px;background:#eef3f6;overflow:hidden}
     .card.no-image .card-media{flex-basis:108px}
     .card.no-image .placeholder-art::before{width:48px;height:48px;border-radius:8px;font-size:22px}
@@ -363,6 +366,9 @@
     }
     .card-price.free{color:#0f6a3d}
     .card-title{font-size:17px;font-weight:900;line-height:1.32;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;word-break:normal;overflow-wrap:anywhere}
+    .community-card-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-width:0}
+    .community-card-title-row .card-title{min-width:0}
+    .community-reply-count{flex:none;padding:2px 6px;border-radius:6px;background:var(--color-chip-bg,var(--community-soft));color:var(--color-text-muted,var(--community-navy));font-size:12px;font-weight:800;white-space:nowrap}
     .card-meta{display:flex;flex-wrap:wrap;gap:8px;color:#465461;font-size:12px;font-weight:800}
     .card-excerpt{color:#536170;font-size:13px;line-height:1.55;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;word-break:normal;overflow-wrap:anywhere}
     .community-post-meta{min-width:0}
@@ -444,6 +450,19 @@
     .modal-close{position:sticky;top:12px;float:right;margin:12px 12px 0 0;z-index:2;width:40px;height:40px;border-radius:999px;border:1px solid var(--community-line);background:#fff;font-size:24px;line-height:1;color:#293541}
     .detail-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);gap:0;clear:both}
     .detail-layout.no-image{display:block;max-width:760px;margin:0 auto;clear:both}
+    /* Keep image-less community posts text-first; cards retain their default thumbnail. */
+    @media (min-width:861px){
+      #detailModal .modal-card:has(.detail-layout.no-image){width:min(820px, calc(100% - 32px))}
+    }
+    #detailModal .detail-layout.no-image{max-width:none}
+    #detailModal .detail-layout.no-image .detail-content{padding:16px clamp(18px,4vw,36px) 28px}
+    #detailModal .detail-content .cm-thread > h2{font-size:clamp(18px,2vw,21px);line-height:1.35;margin-bottom:8px}
+    #detailModal .detail-facts{gap:6px;margin-top:12px}
+    #detailModal .detail-facts .fact{padding:5px 8px}
+    #detailModal .detail-body{overflow-wrap:anywhere}
+    @media (max-width:520px){
+      #detailModal .detail-layout.no-image .detail-content{padding:12px 16px 22px}
+    }
     .detail-gallery{background:linear-gradient(180deg,#f8fafc 0%,#eef3f6 100%);min-height:100%;padding:16px;display:grid;gap:10px;align-content:start}
     .detail-main-image{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#dfe7ef;display:grid;place-items:center}
     .detail-main-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

@@ -71,9 +71,10 @@
       ]).then(function (res) {
         return {
           items: (Array.isArray(res[0]) ? res[0] : []).filter(function (i) { return /^\/germany\/(?:ja|en)\/(living|learn-german|events)\/./.test(i.url || ''); }),
-          groups: ((res[1] && res[1].groups) || []).map(function (g) { return g.map(normalize); })
+          groups: ((res[1] && res[1].groups) || []).map(function (g) { return g.map(normalize); }),
+          preciseGroups: ((res[1] && res[1].preciseGroups) || []).filter(Array.isArray).map(function (g) { return g.map(normalize).filter(Boolean); })
         };
-      }).catch(function () { indexPromise = null; return { items: [], groups: [] }; });
+      }).catch(function () { indexPromise = null; return { items: [], groups: [], preciseGroups: [] }; });
     }
     return indexPromise;
   }
@@ -97,14 +98,14 @@
         ? Array.from(new Intl.Segmenter('ja', {granularity: 'word'}).segment(q)).filter(part => part.isWordLike).map(part => part.segment)
         : q.match(/[一-鿿]+|[ァ-ヿー]+|[a-z0-9]+/g) || [];
       var phrases = (q.match(/[一-鿿]{3,}/g) || []).concat(groups.flat().filter(word => word.length >= 3 && q.includes(word)));
-      return Array.from(new Set(phrases.concat(words))).filter(word => word.length > 1 && !/^(?:ドイツ|注意|探す|確認|[ぁ-ゖー]+)$/.test(word))
+      return Array.from(new Set(phrases.concat(words))).filter(word => (word.length > 1 || /^\p{Script=Han}$/u.test(word)) && !/^(?:ドイツ|注意|探す|確認|[ぁ-ゖー]+)$/.test(word))
         .map((word, i) => ({w: word, tok: i, start: 0, end: word.length}));
     }
     var known = {};
     (groups || []).forEach(function (g) { g.forEach(function (w) { known[w] = true; }); });
     var out = [];
     var seen = {};
-    var tokens = q.split(/[\s　、。,.!?？！「」（）()・]+/).filter(function (t) { return t.length >= 2; });
+    var tokens = q.split(/[\s　、。,.!?？！「」（）()・]+/).filter(function (t) { return t.length >= 2 || /^\p{Script=Han}$/u.test(t); });
     tokens.forEach(function (t, ti) {
       function add(w, start) {
         var key = ti + ':' + start + ':' + w;
@@ -112,6 +113,16 @@
         out.push({ w: w, tok: ti, start: start, end: start + w.length });
       }
       add(t, 0);
+      // Preserve actual one-kanji words (rather than arbitrary single characters of compounds).
+      if (typeof Intl.Segmenter === 'function') {
+        for (const part of new Intl.Segmenter('ja', {granularity: 'word'}).segment(t)) {
+          if (part.isWordLike && /^\p{Script=Han}$/u.test(part.segment)) add(part.segment, part.index);
+        }
+      } else {
+        for (const match of t.matchAll(/\p{Script=Han}+/gu)) {
+          if (match[0].length === 1) add(match[0], match.index);
+        }
+      }
       if (/^[぀-ヿ一-鿿]+$/.test(t) && t.length > 4) {
         for (var n = 4; n >= 2; n--) for (var i = 0; i + n <= t.length; i++) {
           var piece = t.slice(i, i + n);
@@ -122,9 +133,24 @@
     });
     return out.slice(0, 60);
   }
-  async function searchArticles(query, limit, prefix) {
+  // Match AI topic phrases without accidental short fragments or substring hits in Latin words.
+  function topicContains(text, term) {
+    if (!/^[\p{Script=Latin}\p{N}\s'-]+$/u.test(term)) return text.includes(term);
+    const wordChar = char => Boolean(char && /[\p{L}\p{N}]/u.test(char));
+    for (let start = text.indexOf(term); start !== -1; start = text.indexOf(term, start + 1)) {
+      if (wordChar(text[start - 1])) continue;
+      const end = start + term.length;
+      if (!wordChar(text[end])) return true;
+      if (text[end] === 's' && !wordChar(text[end + 1])) return true;
+      if (text.slice(end, end + 2) === 'es' && !wordChar(text[end + 2])) return true;
+    }
+    return false;
+  }
+  async function searchArticles(query, limit, prefix, topicOnly = false) {
     var data = await loadIndex();
-    var terms = termsFor(query, data.groups);
+    var topic = normalize(query);
+    var terms = topicOnly ? (topic ? [{w: topic, tok: 0, start: 0, end: topic.length}] : []) : termsFor(query, data.groups);
+    const matches = topicOnly ? topicContains : (text, term) => text.includes(term);
     if (!terms.length) return [];
     var pool = prefix ? data.items.filter(function (i) { return prefix.test(i.url || ''); }) : data.items;
     var docs = pool.map(function (item) {
@@ -138,13 +164,15 @@
     // 語ごとに「何本の記事に出てくるか」を数え、珍しい語ほど重く、どこにでも出る語（「ドイツ」など）は数えない
     terms.forEach(function (t) {
       // A full Japanese compound is more specific than a synonym of one of its parts.
-      if (document.documentElement.lang === 'en' && /[ぁ-ヿ一-鿿]/.test(t.w)) {
+      if (topicOnly) {
+        t.variants = [...new Set([t.w, ...data.groups.filter(group => group.includes(t.w)).flat()])];
+      } else if (document.documentElement.lang === 'en' && /[ぁ-ヿ一-鿿]/.test(t.w)) {
         t.variants = [t.w, ...data.groups.filter(group => group.includes(t.w)).flat().filter(word => word !== t.w)];
       } else {
         t.variants = variantsFor(t.w, data.groups);
       }
       var df = 0;
-      docs.forEach(function (d) { if (t.variants.some(function (w) { return d.text.indexOf(w) !== -1; })) df++; });
+      docs.forEach(function (d) { if (t.variants.some(function (w) { return matches(d.text, w); })) df++; });
       var idf = Math.log((n + 1) / (df + 1)) / Math.log(n + 1);
       t.weight = df / n > 0.25 ? 0 : idf * idf;
       // ひらがなを含む切れ端（「気をつけ」など）は文の言い回しであることが多いので軽く数える
@@ -157,9 +185,9 @@
       terms.forEach(function (t) {
         var best = 0;
         t.variants.forEach(function (w, idx) {
-          if (d.text.indexOf(w) === -1) return;
+          if (!matches(d.text, w)) return;
           var exactTag = idx === 0 && d.item.jaTitle && (d.item.tags || []).some(tag => normalize(tag) === w);
-          var s = (exactTag ? 24 : d.title.indexOf(w) !== -1 ? 10 : 4) * Math.min(w.length, 6) / 3;
+          var s = (exactTag ? 24 : matches(d.title, w) ? 10 : 4) * Math.min(w.length === 1 && /^\p{Script=Han}$/u.test(w) ? 2 : w.length, 6) / 3;
           if (idx > 0) s *= 0.8;
           if (d.item.jaTitle && idx > 0 && t.w.length >= 4 && /[ぁ-ゖ]/.test(t.w) && d.title.includes(w)) s *= 3;
           best = Math.max(best, s);

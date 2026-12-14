@@ -44,7 +44,7 @@
 
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
 <style>
@@ -389,13 +389,19 @@ ul.clean{line-height:1.8;color:#34414d}
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="Main navigation">
-      <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
-      <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-      <a href="/germany/en/living/travel/">Travel</a>
-      <a href="/germany/en/events/">News &amp; events</a>
-      <a href="/germany/en/learn-german/">Learn German</a>
-      <a href="/germany/en/community/">Community</a>
-      <a href="/germany/en/jobs/">Jobs</a>
+      <a href="/germany/en/" class="active" aria-current="location"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label="">Home</span></a>
+      <a href="/germany/en/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label="">News</span></a>
+      <a href="/germany/en/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label="">Living</span></a>
+      <a href="/germany/en/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label="">Community</span></a>
+      <a href="/germany/en/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label="">German</span></a>
+      <a href="/germany/en/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label="">Jobs</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="Section navigation">
+      <a href="/germany/en/?home=featured">Features</a>
+      <a href="/germany/en/?home=weekly">This week</a>
+      <a href="/germany/en/?home=guide" class="active" aria-current="location">Site guide</a>
     </nav>
   </div>
 </header>
@@ -440,7 +446,7 @@ ul.clean{line-height:1.8;color:#34414d}
 
     <section class="section" id="what-is-j-connect">
       <h2>What is J-Connect Germany?</h2>
-      <p>J-Connect Germany is a Japanese-language publication for people living in Germany. Alongside practical guides, a community noticeboard, job listings, events and German lessons, you can <a href="/germany/en/tools/letter-explainer/">photograph a German letter and get an explanation in Japanese</a>. This is one of <a href="/germany/en/tools/">six free AI tools</a> that you can use without registering. The J-Connect editorial team runs the site.</p>
+      <p>J-Connect Germany is a bilingual information portal in Japanese and English, primarily serving Japanese residents in Germany. Alongside practical guides, a community noticeboard, job listings, events and German lessons, you can <a href="/germany/en/tools/letter-explainer/">photograph a German letter and get an explanation in Japanese</a>. This is one of <a href="/germany/en/tools/">six free AI tools</a> that you can use without registering. The J-Connect editorial team runs the site.</p>
     </section>
 
     <section class="section">
@@ -567,21 +573,20 @@ ul.clean{line-height:1.8;color:#34414d}
           <div class="footer-heading">Explore</div>
           <a href="/germany/en/">Home</a>
           <a href="/germany/en/about/">About J-Connect</a>
-          <a href="/germany/en/living/">Guides</a>
         </div>
         <div class="footer-group">
           <div class="footer-heading">Categories</div>
-          <a href="/germany/en/community/">Community</a>
           <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/living/travel/">Travel</a>
           <a href="/germany/en/events/">News &amp; events</a>
-          <a href="/germany/en/learn-german/">Learning German</a>
+          <a href="/germany/en/learn-german/">Learn German</a>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/jobs/">Jobs</a>
         </div>
         <div class="footer-group">
           <div class="footer-heading">Help &amp; information</div>
           <a href="/germany/en/jobs/posting/">List a job</a>
           <a href="/germany/en/contact/">contact us</a>
-          <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
           <a href="/germany/en/terms/">Terms of use</a>
           <a href="/germany/en/privacy/">Privacy</a>
           <a href="/germany/en/impressum/">Legal notice</a>

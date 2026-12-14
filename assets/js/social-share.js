@@ -74,7 +74,15 @@
       return publicUrl.href;
     }
 
-    return document.querySelector('link[rel="canonical"]')?.href || publicUrl.href;
+    const url = document.querySelector('link[rel="canonical"]')?.href || publicUrl.href;
+    if (!english || !current.hash || !isEditorialArticle(url)) return url;
+
+    try {
+      const target = document.getElementById(decodeURIComponent(current.hash.slice(1)));
+      return target?.closest("main .article-body") ? url + current.hash : url;
+    } catch {
+      return url;
+    }
   }
 
   function cleanTitle(value) {
@@ -149,8 +157,25 @@
     };
   }
 
+  function isEditorialArticle(url) {
+    return /^https:\/\/j-connect-global\.com\/germany\/(?:ja|en)\/(?:living|events|learn-german)\/[^?#]+\/$/.test(url)
+      && document.querySelector('meta[property="og:type"]')?.content === "article";
+  }
+
+  function whatsappShareText(data) {
+    const canonical = document.querySelector('link[rel="canonical"]')?.href;
+    if (!isEditorialArticle(canonical) || (data.url !== canonical && !data.url.startsWith(canonical + "#"))) {
+      return data.encodedText;
+    }
+
+    // Keep the article preview query before any section link.
+    const url = new URL(data.url);
+    url.searchParams.set("share", "og1");
+    return encodeURIComponent(url.href);
+  }
+
   function serviceHref(service, data) {
-    if (service === "whatsapp") return `https://wa.me/?text=${data.encodedText}`;
+    if (service === "whatsapp") return `https://wa.me/?text=${whatsappShareText(data)}`;
     if (service === "line") return `https://social-plugins.line.me/lineit/share?url=${data.encodedUrl}&text=${data.encodedTitle}`;
     if (service === "x") return `https://twitter.com/intent/tweet?text=${data.encodedTitle}&url=${data.encodedUrl}`;
     if (service === "facebook") return `https://www.facebook.com/sharer/sharer.php?u=${data.encodedUrl}`;

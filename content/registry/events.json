@@ -2786,7 +2786,7 @@
     "content_type": "news",
     "category": "交通・車",
     "title": "DBの2027年ダイヤが予約開始｜家族券99.99ユーロとNRW―ベルリン工事の注意点",
-    "summary": "DBの2027年ダイヤは12月13日開始。新しい家族向け往復券、定期券の値下げ、国際列車の拡充と、工事で約80分延びるNRW―ベルリン移動を生活者向けに整理します。",
+    "summary": "DBの2027年ダイヤは12月13日開始。NRW―ベルリンのICEは迂回が続き、ブラウンシュヴァイク停車が増えます。ハンブルク―NRWのICE Sprinterや家族向け往復券も紹介します。",
     "official_sources": [
       {
         "title": "Deutsche Bahn：2027年ダイヤと新商品",
@@ -2795,6 +2795,14 @@
       {
         "title": "Deutsche Bahn：家族券の対象人数・年齢条件と新料金案内",
         "url": "https://www.bahn.de/info/neue-angebote"
+      },
+      {
+        "title": "Deutsche Bahn：12月6日の2027年ダイヤ追加発表（2026年12月10日確認）",
+        "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180"
+      },
+      {
+        "title": "Deutsche Bahn：ハノーファー―ベルリンの迂回・所要時間（2026年12月10日確認）",
+        "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065470"
       }
     ],
     "related_articles": [
@@ -2820,7 +2828,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-10",
     "last_verified": "2026-10-19",
     "canonical_url": "/germany/ja/events/news/db-2027-timetable-family-ticket/",
     "official_url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322",
@@ -3120,7 +3128,7 @@
     },
     "title": "【2027年】ドイツの健康保険料は上がる？ 追加保険料率「平均2.9%据え置き」の意味と乗り換え方",
     "category": "医療・健康",
-    "summary": "2027年の公的医療保険の追加保険料率は、計算上の平均が2.9%で据え置きの見通しです。ただし実際の率は加入先ごとに決まり、2026年7月からは値上げのお知らせの手紙も義務ではなくなりました。負担差の計算例、特別解約権、乗り換えの手順を整理します。",
+    "summary": "ドイツ連邦保健省は2027年の公的医療保険の平均追加保険料率を2.9%と正式に定めました。実際に払う率は加入先の保険組合が決めます。負担差の計算例、値上げ時の特別解約権、乗り換え手順を整理します。",
     "published_at": "2026-10-26",
     "last_verified": "2026-10-26",
     "tags": [
@@ -3134,7 +3142,7 @@
       "ドイツ生活",
       "手取り"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "health-insurance-guide",
       "germany-january-2027-changes",
@@ -3144,9 +3152,17 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-11-01までに2027年の平均追加保険料率を告示",
-    "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz",
+    "event_date": "2026-10-30 2027年の平均追加保険料率2.9%を告示",
+    "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
     "official_sources": [
+      {
+        "title": "連邦保健省：2027年の平均追加保険料率を2.9%に決定（2026年10月30日）",
+        "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+      },
+      {
+        "title": "連邦公示誌：2027年の平均追加保険料率の正式告示（BAnz AT 30.10.2026 B5）",
+        "url": "https://www.bundesanzeiger.de/pub/publication/tPXJ5AsM19q8OdbYtDH/content/tPXJ5AsM19q8OdbYtDH/BAnz%20AT%2030.10.2026%20B5.pdf"
+      },
       {
         "title": "連邦保健省：GKV推計委員会の結果「平均追加保険料率は安定」（2026年10月14日）",
         "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/ergebnisse-gkv-schaetzerkreis-zusatzbeitragssatz"
@@ -4756,14 +4772,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-10",
       "next_review_due": "2027-10-01"
     },
-    "title": "ベルリンの壁はどこにあった？｜1961年から28年間、155kmの壁と、1989年11月9日の夜",
+    "title": "ベルリンの壁はどこにあった？｜地図で探す壁の跡と1989年11月9日の歴史",
     "category": "季節・文化",
-    "summary": "ベルリンの街を東西に分けていた壁は、1961年8月13日に造られ始め、1989年11月9日に開かれました。全長約155km、壁で命を落とした人は少なくとも140人。壁ができた理由、壁の構造、記者会見の「言い間違い」から始まった壁の崩壊、今も残る壁のあとと記念の場所を紹介します。",
+    "summary": "ベルリンの壁は西ベルリンを約155kmにわたって囲んでいました。国境施設が残るベルナウアー通りと、壁画が続くイーストサイドギャラリーの違いを写真と断面図で紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-10",
     "tags": [
       "ベルリンの壁",
       "ベルリン",
@@ -4773,7 +4789,7 @@
       "ドイツ雑学",
       "歴史"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "berlin-weekend-trip",
       "germany-public-holidays-by-state",
@@ -4809,10 +4825,10 @@
         "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/historical-site/bernauer-strasse"
       }
     ],
-    "image": "/assets/img/events/berlin-wall-history.webp",
-    "image_alt": "ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵",
-    "image_caption": "AI生成の編集イメージ。ベルリンの歴史を伝えるコンクリート壁と色彩豊かな絵。",
-    "image_credit": "J-Connect"
+    "image": "/assets/images/events/bernauer-strasse-memorial-2016.webp",
+    "image_alt": "ベルナウアー通りの保存区間に残る二つの壁と監視塔",
+    "image_caption": "ベルナウアー通りの国境施設跡（2016年撮影）",
+    "image_credit": "Wikimedia Commons / Domaine public / CC0 1.0"
   },
   {
     "slug": "german-school-grades-1-to-6",
@@ -5121,14 +5137,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-11",
+      "next_review_due": "2026-12-18"
     },
-    "title": "ドイツの介護保険が改革へ｜子どものいない人は2027年から上乗せ0.9％、扶養の配偶者にも負担案",
+    "title": "ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置",
     "category": "医療・健康",
-    "summary": "ドイツ政府は、公的介護保険の財政を立て直すための改革法案（介護再編法）を閣議決定しました。保険料率3.6％は据え置く一方、子どものいない人の上乗せを2027年1月から0.6％から0.9％へ引き上げ、2028年からは扶養に入っている配偶者の分にも上乗せを求める案です。手取りへの影響の計算例と、今後の流れを整理します。",
+    "summary": "ドイツ連邦議会は2026年12月11日、公的介護保険の改革案を可決しました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布前の採択内容と家計への影響を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-11",
     "tags": [
       "介護保険",
       "社会保険",
@@ -5140,7 +5156,7 @@
       "手取り",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-11",
     "related_articles": [
       "health-insurance-zusatzbeitrag-2027",
       "germany-january-2027-changes",
@@ -5148,28 +5164,28 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2027-01-01 施行予定（連邦議会の議決が必要）",
-    "official_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz",
+    "event_date": "2026-12-11 連邦議会で可決",
+    "official_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524",
     "official_sources": [
       {
-        "title": "連邦保健省：介護再編法を閣議決定",
-        "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
+        "title": "連邦議会：12月11日の本会議と採決結果",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"
       },
       {
-        "title": "連邦政府：閣議で介護再編法",
-        "url": "https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862"
+        "title": "連邦議会：記名投票の結果",
+        "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1052"
       },
       {
-        "title": "連邦保健省：介護再編法（PNOG）のよくある質問",
-        "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog"
+        "title": "連邦議会資料21/9687：採択文（対照表右欄、PDF）",
+        "url": "https://dserver.bundestag.de/btd/21/096/2109687.pdf"
       },
       {
-        "title": "連邦保健省：介護再編法の政府案（PDF）",
-        "url": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Gesetze_und_Verordnungen/GuV/P/Kabinett-GE_Pflegeneuordnungsgesetz_PNOG.pdf"
+        "title": "社会法典第11編第55条：現行の保険料規定",
+        "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html"
       },
       {
-        "title": "連邦議会：介護保険の再編を審議（2026年11月5日）",
-        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-pflegeneuordnungsgesetz-1225076"
+        "title": "連邦議会：介護再編法の審議経過（DIP）",
+        "url": "https://dip.bundestag.de/vorgang/gesetz-zur-neuordnung-der-pflegeversicherung-pflegeneuordnungsgesetz/340168"
       }
     ],
     "image": "/assets/img/events/pflegeversicherung-reform-2027.webp",
@@ -5270,14 +5286,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-11",
+      "next_review_due": "2026-12-18"
     },
-    "title": "ドイツの住宅手当が2027年に見直しへ｜2年ごとの引き上げを止め、暖房費の分を半分に",
+    "title": "ドイツの住宅手当改正案を連邦議会が可決｜暖房費加算を維持、2027年1月の定期改定は見送り",
     "category": "住まい",
-    "summary": "ドイツ政府は、家賃の負担を助ける住宅手当（Wohngeld）の法律を改正する案を連邦議会に出しました。2027年1月に予定されていた支給額の定期的な引き上げを見送り、暖房費の分を半分にする一方、収入の計算の手続きを簡単にする内容です。誰に関係するのか、何が変わるのか、連邦参議院の批判と今後の流れを整理します。",
+    "summary": "ドイツ連邦議会は2026年12月11日、住宅手当（Wohngeld）の改正案を可決しました。採択文は暖房費加算を維持し、2027年1月1日の定期改定を一度見送ります。連邦参議院の同意と公布が残っています。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-11",
     "tags": [
       "住宅手当",
       "Wohngeld",
@@ -5288,7 +5304,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-11",
     "related_articles": [
       "germany-rent-law-reform-furnished-2026",
       "rent-apartment-germany",
@@ -5297,28 +5313,24 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2027-01-01 施行予定（連邦議会の議決と連邦参議院の同意が必要）",
-    "official_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1222360",
+    "event_date": "2026-12-11 連邦議会で可決",
+    "official_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
     "official_sources": [
       {
-        "title": "連邦議会：連邦政府が住宅手当を見直し（2026年10月5日）",
-        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1222360"
+        "title": "連邦議会：12月11日の本会議と採決結果",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714"
       },
       {
-        "title": "連邦議会：住宅手当法の簡素化と改正（第1読会）",
-        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-wohngeldgesetz-1217564"
+        "title": "連邦議会資料21/9694：採択文（対照表右欄、PDF）",
+        "url": "https://dserver.bundestag.de/btd/21/096/2109694.pdf"
       },
       {
-        "title": "連邦議会印刷物 21/8284：住宅手当法の簡素化と改正に関する政府案（PDF）",
+        "title": "連邦議会資料21/8284：政府原案（PDF）",
         "url": "https://dserver.bundestag.de/btd/21/082/2108284.pdf"
       },
       {
-        "title": "連邦議会：法案の審議の経過（DIP）",
+        "title": "連邦議会：住宅手当法改正の審議経過（DIP）",
         "url": "https://dip.bundestag.de/vorgang/gesetz-zur-vereinfachung-und-fortentwicklung-des-wohngeldgesetzes/338373"
-      },
-      {
-        "title": "連邦住宅・都市開発・建設省：政府案（PDF）",
-        "url": "https://www.bmwsb.bund.de/SharedDocs/gesetzgebungsverfahren/DE/wohngeld-2026/kabinettsentwurf.pdf?__blob=publicationFile&v=2"
       }
     ],
     "image": "/assets/img/events/wohngeld-reform-2027.webp",
@@ -5437,7 +5449,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-11-01",
+    "updated_at": "2026-12-10",
     "related_articles": [
       "tax-id-steuernummer-steuerklasse",
       "germany-january-2027-changes",
@@ -5448,6 +5460,10 @@
     "event_date": "2026-12-31 2022年分の任意の申告の期限",
     "official_url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022",
     "official_sources": [
+      {
+        "title": "ELSTER：アカウント登録と本人確認（2026年12月10日確認）",
+        "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_registrierung"
+      },
       {
         "title": "ELSTER：2022年分の所得税申告の手引き（申告の期限・申告義務）",
         "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022"
@@ -6184,59 +6200,97 @@
     "content_type": "event",
     "category": "季節行事",
     "title": "ケルンのクリスマスマーケット完全ガイド",
-    "summary": "ケルンのクリスマスマーケット2026を地図①〜⑧の番号順に実写真で紹介。大聖堂前・旧市街・港・天使の市場など8会場とHEAVENUEの営業時間、アクセス、モデルコース、予算、年末年始の開催情報を比較。",
+    "summary": "ケルンのクリスマスマーケット2026は大聖堂前が12月23日まで、ホイマルクトは2027年1月10日まで。9会場の営業時間、Google マップ、中央駅からの行き方、徒歩コースを紹介。",
     "official_sources": [
       {
         "title": "大聖堂前：主催者公式案内",
-        "url": "https://www.koelnerweihnachtsmarkt.com/de/"
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/",
+        "group": "old-town"
       },
       {
         "title": "天使の市場：主催者公式案内",
-        "url": "https://www.markt-der-engel.de/"
+        "url": "https://www.markt-der-engel.de/",
+        "group": "markets"
       },
       {
         "title": "旧市街：日程・地図・アクセス",
-        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/",
+        "group": "old-town"
       },
       {
         "title": "旧市街：スケート料金・営業時間",
-        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/"
+        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/",
+        "group": "old-town"
       },
       {
         "title": "ニコラウス村：主催者公式案内",
-        "url": "https://nikolausdorf.com/"
+        "url": "https://nikolausdorf.com/",
+        "group": "markets"
       },
       {
         "title": "港マーケット：日程・設備・アクセス",
-        "url": "https://hafen-weihnachtsmarkt.de/de/besuch"
+        "url": "https://hafen-weihnachtsmarkt.de/de/besuch",
+        "group": "markets"
       },
       {
         "title": "港マーケット：観覧車・子ども向け体験（2026年12月5日確認）",
-        "url": "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
+        "url": "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten",
+        "group": "travel"
       },
       {
         "title": "チョコレート博物館：製造見学・試食（2026年12月5日確認）",
-        "url": "https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/"
+        "url": "https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/",
+        "group": "travel"
       },
       {
         "title": "シュタットガルテン：主催者公式案内",
-        "url": "https://www.weihnachtsmarkt-stadtgarten.de/"
+        "url": "https://www.weihnachtsmarkt-stadtgarten.de/",
+        "group": "markets"
       },
       {
         "title": "HEAVENUE：主催者公式案内",
-        "url": "https://www.heavenue.de/"
+        "url": "https://www.heavenue.de/",
+        "group": "markets"
+      },
+      {
+        "title": "メディアパーク：主催者発表（11月22日の営業時間）",
+        "url": "https://www.presseportal.de/pm/183483/40000187",
+        "group": "markets"
       },
       {
         "title": "ケルン観光局：MediaParkのサンタ市場",
-        "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt"
+        "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt",
+        "group": "markets"
       },
       {
         "title": "ケルン観光局：シュタットガルテン・HEAVENUEなど",
-        "url": "https://magazin.koelntourismus.de/koelle/weihnachtsmaerkte-koeln-2026/"
+        "url": "https://magazin.koelntourismus.de/koelle/weihnachtsmaerkte-koeln-2026/",
+        "group": "markets"
       },
       {
         "title": "KVB：Park & Rideの利用条件",
-        "url": "https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html"
+        "url": "https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html",
+        "group": "travel"
+      },
+      {
+        "title": "ケルン市：大聖堂北側の工事と歩行者迂回",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung",
+        "group": "travel"
+      },
+      {
+        "title": "大聖堂前：2026年版の屋台・トイレ地図",
+        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf",
+        "group": "old-town"
+      },
+      {
+        "title": "大聖堂前：2026年の見どころとマグカップ写真",
+        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf",
+        "group": "old-town"
+      },
+      {
+        "title": "Bimmelbahn：クリスマスマーケット・エクスプレス",
+        "url": "https://www.bimmelbahnen.de/",
+        "group": "travel"
       }
     ],
     "related_articles": [
@@ -6253,7 +6307,7 @@
     "city": "ケルン",
     "location": "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか",
     "event_date": "2026-11-13〜2027-01-10",
-    "next_review": "2026-11-15",
+    "next_review": "2026-12-23",
     "tags": [
       "クリスマスマーケット",
       "ケルン",
@@ -6265,7 +6319,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-14",
     "last_verified": "2026-12-04",
     "canonical_url": "/germany/ja/events/cologne-christmas-markets-2026-guide/",
     "official_url": "https://www.koelnerweihnachtsmarkt.com/de/",
@@ -6287,7 +6341,8 @@
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-12-04",
       "next_review_due": "2026-12-23"
-    }
+    },
+    "meta_title": "ケルンのクリスマスマーケット完全ガイド｜2026年の日程・会場マップ・回り方"
   },
   {
     "slug": "aachen-christmas-market-2026-guide",
@@ -6450,13 +6505,13 @@
     "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "official_url": "https://aachenweihnachtsmarkt.de/",
-    "image": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
-    "image_alt": "大きなプリンテン人形と看板が迎えるアーヘン・クリスマスマーケットの入口",
-    "image_caption": "市庁舎前広場のクリスマスマーケット入口（2026年撮影）。",
-    "image_credit": "Grunpfnul / CC BY-SA 4.0",
+    "image": "/assets/img/events/aachen-katschhof-market-2026-hero.webp",
+    "image_alt": "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。",
+    "image_caption": "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。",
+    "image_credit": "Corradox",
     "url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "markdown_path": "/content/events/aachen-christmas-market-2026-guide.md",
-    "image_url": "/assets/img/events/aachen-christmas-market-real-20261206.webp",
+    "image_url": "/assets/img/events/aachen-katschhof-market-2026-hero.webp",
     "home_visible": true,
     "home_order": 6,
     "hub_visible": true,
@@ -7247,7 +7302,7 @@
     "id": "E032",
     "url": "/germany/ja/events/dresden-striezelmarkt-2026-guide/",
     "markdown_path": "/content/events/dresden-striezelmarkt-2026-guide.md",
-    "image_url": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+    "image_url": "/assets/img/events/dresden-altmarkt-market-2024-hero.webp",
     "home_visible": true,
     "home_order": 13,
     "hub_visible": true,
@@ -7361,12 +7416,12 @@
         "url": "https://www.dvb.de/de-de/meta/aktuelle-meldungen/adventsverkehr-2026"
       }
     ],
-    "image": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
-    "image_alt": "灯りがともるアルトマルクトのシュトリーツェルマルクトを見下ろす夕景",
+    "image": "/assets/img/events/dresden-altmarkt-market-2024-hero.webp",
+    "image_alt": "ドレスデンのアルトマルクトに並ぶシュトリーツェルマルクトの屋台と来場者（2024年11月30日撮影）。",
     "next_review": "2026-12-23",
     "source_type": "manual",
-    "image_caption": "灯りが広がるアルトマルクト。シュトレンと木工の伝統が息づくシュトリーツェルマルクトを、広場の全景で眺めます（2009年撮影）。",
-    "image_credit": "Striezelmarkt 2009 00950 — LH DD/Dittrich (© LHD/Dittrich), CC BY-SA 3.0"
+    "image_caption": "ドレスデンのアルトマルクトに並ぶシュトリーツェルマルクトの屋台と来場者（2024年11月30日撮影）。",
+    "image_credit": "Bybbisch94"
   },
   {
     "slug": "nrw-christmas-market-day-trips-2026",
@@ -8375,7 +8430,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-23",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-09",
     "last_verified": "2026-12-07",
     "tags": [
       "ノイス",
@@ -8418,6 +8473,18 @@
       {
         "title": "ライン・ノイス郡：郡内のクリスマスマーケット",
         "url": "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/"
+      },
+      {
+        "title": "RegioBahn：S28運行情報（12月9日確認）",
+        "url": "https://regio-bahn.de/aktuelles/"
+      },
+      {
+        "title": "RegioBahn：S28の12月工事予定（12月9日確認）",
+        "url": "https://www.regio-bahn.de/data/pressetexte/regionbahn_baumassnahmen_01_12_2026_14_48.pdf"
+      },
+      {
+        "title": "VRR：鉄道工事情報（12月9日確認）",
+        "url": "https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/"
       }
     ],
     "disclaimer_type": "event",
@@ -8430,11 +8497,11 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（2026-12-07、ノイス市12月4日更新・ZIN主催者情報・終了済み会場を再照合）",
       "last_reviewed_at": "2026-12-07",
-      "next_review_due": "2026-12-09"
+      "next_review_due": "2026-12-18"
     },
-    "image": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",
-    "image_url": "/assets/img/events/neuss-christmas-markets-2026-guide.webp",
-    "image_alt": "雪の降る夕暮れ、木製の屋台とイルミネーションを楽しむ家族を描いたノイスのクリスマスマーケットのAI生成イメージ",
+    "image": "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp",
+    "image_url": "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp",
+    "image_alt": "ノイスのミュンスター広場のクリスマスマーケット。聖堂を背景に屋台を巡る来場者（2007年12月撮影）。",
     "content_type": "event"
   },
   {
@@ -8744,14 +8811,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-14",
       "next_review_due": "2026-12-18"
     },
-    "title": "ドイツのクリスマスマーケットおすすめ10選【2026年】日程・名物・NRWからの行き先",
+    "title": "ドイツのクリスマスマーケット2026｜主要16会場の地図・日程・楽しみ方",
     "category": "季節イベント",
-    "summary": "2026年のドイツのクリスマスマーケットを10都市の代表会場で比較。ケルンやアーヘンへの日帰り、シュトレンや木工を楽しむ週末旅行、12月24日以降も開く会場を、公式日程・営業時間・名物から選べます。",
+    "summary": "2026年のドイツのクリスマスマーケット主要16会場を、番号付き地図・実写真・公式日程で比較。NRWからの日帰り、スケートや観覧車、屋台の名物、クリスマス後に開く会場も選べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-14",
     "canonical_url": "/germany/ja/events/germany-christmas-markets-2026/",
     "tags": [
       "クリスマスマーケット",
@@ -8759,71 +8826,277 @@
       "2026年12月",
       "NRW"
     ],
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-14",
     "related_articles": [
+      "europe-christmas-markets-2026",
       "christmas-market-food-guide",
-      "german-christmas-supermarket-sweets",
       "nrw-christmas-market-day-trips-2026",
-      "christmas-markets-duesseldorf",
+      "cologne-christmas-markets-2026-guide",
       "gluehwein-christmas-market-guide",
-      "christmas-eve-in-germany"
+      "nrw-ice-rinks-winter-2026-27"
     ],
     "city": "ドイツ各地",
-    "location": "ドイツ国内の10都市",
-    "event_date": "2026-11-16〜2026-12-31",
+    "location": "主要16会場",
+    "event_date": "2026-11-16〜2027-01-10",
     "official_url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
     "official_sources": [
       {
-        "title": "ホイマルクトの公式営業日（2026年11月29日確認）",
-        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+        "title": "デュッセルドルフ（2026年12月14日確認）",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
+        "group": "nrw"
       },
       {
-        "title": "デュッセルドルフ｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
+        "title": "ケルン（2026年12月14日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/",
+        "group": "nrw"
       },
       {
-        "title": "ケルン｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/"
+        "title": "アーヘン（2026年12月14日確認）",
+        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/",
+        "group": "nrw"
       },
       {
-        "title": "アーヘン｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/"
+        "title": "フランクフルト（2026年12月14日確認）",
+        "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
+        "group": "southwest"
       },
       {
-        "title": "フランクフルト｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+        "title": "ニュルンベルク（2026年12月14日確認）",
+        "url": "https://www.christkindlesmarkt.de/",
+        "group": "bavaria"
       },
       {
-        "title": "ニュルンベルク｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.christkindlesmarkt.de/"
+        "title": "ドレスデン（2026年12月14日確認）",
+        "url": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt",
+        "group": "east"
       },
       {
-        "title": "ドレスデン｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt"
+        "title": "シュトゥットガルト（2026年12月14日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/",
+        "group": "southwest"
       },
       {
-        "title": "シュトゥットガルト｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.stuttgarter-weihnachtsmarkt.de/"
+        "title": "ミュンヘン（2026年12月14日確認）",
+        "url": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise",
+        "group": "bavaria"
       },
       {
-        "title": "ミュンヘン｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise"
+        "title": "ハンブルク（2026年12月14日確認）",
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+        "group": "east"
       },
       {
-        "title": "ハンブルク｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+        "title": "ベルリン（2026年12月14日確認）",
+        "url": "https://www.weihnachtsmarkt-berlin.de/kontakt/",
+        "group": "east"
       },
       {
-        "title": "主催者の大みそか案内（2026年11月29日確認）",
-        "url": "https://www.weihnachtsmarkt-berlin.de/silvester/"
+        "title": "ローテンブルク（2026年12月14日確認）",
+        "url": "https://www.rothenburg-tourismus.de/reiterlesmarkt",
+        "group": "bavaria"
       },
       {
-        "title": "ベルリン｜2026年の公式案内（2026年11月29日確認）",
-        "url": "https://www.weihnachtsmarkt-berlin.de/kontakt/"
+        "title": "ハイデルベルク（2026年12月14日確認）",
+        "url": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt",
+        "group": "southwest"
+      },
+      {
+        "title": "ラヴェンナ渓谷（2026年12月14日確認）",
+        "url": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht",
+        "group": "southwest"
+      },
+      {
+        "title": "ノイス（2026年12月14日確認）",
+        "url": "https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/",
+        "group": "nrw"
+      },
+      {
+        "title": "ライプツィヒ（2026年12月14日確認）",
+        "url": "https://www.leipzig.travel/entdecken/weihnachten-in-leipzig-region",
+        "group": "east"
+      },
+      {
+        "title": "エアフルト（2026年12月14日確認）",
+        "url": "https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/",
+        "group": "east"
+      },
+      {
+        "title": "ケルン・ホイマルクトの開催日（2026年12月14日確認）",
+        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/",
+        "group": "reference"
+      },
+      {
+        "title": "ラヴェンナ渓谷の販売状況（2026年12月14日確認）",
+        "url": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht/tickets",
+        "group": "reference"
+      },
+      {
+        "title": "ケルン・ホイマルクトのアイススケート",
+        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/",
+        "group": "reference"
+      },
+      {
+        "title": "ハイデルベルク・カールス広場のアイスリンク",
+        "url": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-eisbahn",
+        "group": "reference"
+      },
+      {
+        "title": "ドレスデン市｜シュトリーツェルマルクトの由来",
+        "url": "https://striezelmarkt.dresden.de/media/pdf/striezelmarkt/Striezelmarkt_2019_DT_WEB.pdf#page=3",
+        "group": "reference"
+      },
+      {
+        "title": "ニュルンベルク市｜クリストキンドレスマルクトの史料調査",
+        "url": "https://www.nuernberg.de/presse/mitteilungen/pm_26328.html",
+        "group": "reference"
+      },
+      {
+        "title": "ハンブルクの教会｜アドベントクランツの由来",
+        "url": "https://www.kirche-hamburg.de/themen-engagement/alle-themen/artikel/adventszeit-und-adventskranz-erklaert",
+        "group": "reference"
+      },
+      {
+        "title": "HIS｜都市ラインアップの参考（2026年12月14日確認）",
+        "url": "https://www.his-j.com/theme/christmasmarket/location.html",
+        "group": "reference"
       }
     ],
-    "image": "/assets/img/events/germany-christmas-markets-2026.webp",
-    "image_alt": "アーヘン大聖堂の屋根から見たカッチュホーフと市庁舎（2013年）"
+    "image": "/assets/img/events/germany-christmas-markets-heidelberg-press.webp",
+    "image_alt": "青い夕空の下、ハイデルベルク旧市街の広場に灯りのともった屋台が並ぶ"
+  },
+  {
+    "id": "E-XMAS-EU-2026",
+    "content_type": "event",
+    "slug": "europe-christmas-markets-2026",
+    "url": "/germany/ja/events/europe-christmas-markets-2026/",
+    "markdown_path": "/content/events/europe-christmas-markets-2026.md",
+    "published": true,
+    "status": "published",
+    "home_visible": false,
+    "home_order": 99,
+    "hub_visible": false,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（公式資料照合）",
+      "last_reviewed_at": "2026-12-14",
+      "next_review_due": "2026-12-18"
+    },
+    "title": "ヨーロッパのクリスマスマーケット2026｜20都市の地図と開催日程",
+    "category": "季節イベント",
+    "summary": "フランス、オーストリア、チェコ、ベネルクス、スイス、北欧など欧州20都市のクリスマスマーケットを番号付き地図・実写真・公式日程で比較。洞窟の市やスケート、年末年始の行き先も紹介。",
+    "published_at": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "canonical_url": "/germany/ja/events/europe-christmas-markets-2026/",
+    "tags": [
+      "クリスマスマーケット",
+      "ヨーロッパ旅行",
+      "2026年12月",
+      "NRW"
+    ],
+    "updated_at": "2026-12-14",
+    "related_articles": [
+      "germany-christmas-markets-2026",
+      "europe-christmas-cities-from-nrw",
+      "nrw-christmas-market-day-trips-2026",
+      "strasbourg-weekend-trip",
+      "brussels-weekend-trip",
+      "christmas-market-food-guide"
+    ],
+    "city": "ヨーロッパ各地",
+    "location": "9か国・20都市",
+    "event_date": "2026-11-13〜2027-01-06",
+    "official_sources": [
+      {
+        "title": "パリ（2026年12月14日確認）",
+        "url": "https://parisjetaime.com/evenement/la-magie-de-noel-aux-tuileries-e2680"
+      },
+      {
+        "title": "ストラスブール（2026年12月14日確認）",
+        "url": "https://noel.strasbourg.eu/en/frequently-asked-questions"
+      },
+      {
+        "title": "ランス（2026年12月14日確認）",
+        "url": "https://www.marne.fr/agenda/marche-de-noel-de-reims/"
+      },
+      {
+        "title": "コルマール（2026年12月14日確認）",
+        "url": "https://noel-colmar.com/en/colmar-the-magic-of-christmas/practical"
+      },
+      {
+        "title": "ザルツブルク（2026年12月14日確認）",
+        "url": "https://www.salzburg.info/de/salzburg/advent-stille-nacht/salzburger-christkindlmarkt"
+      },
+      {
+        "title": "ウィーン（2026年12月14日確認）",
+        "url": "https://www.christkindlmarkt.at/en/your-visit/"
+      },
+      {
+        "title": "プラハ（2026年12月14日確認）",
+        "url": "https://prague.eu/en/christmas-markets"
+      },
+      {
+        "title": "チェスキー・クルムロフ（2026年12月14日確認）",
+        "url": "https://www.ckrumlov.info/en/events-18086-christmas-market-2026/"
+      },
+      {
+        "title": "ファルケンブルフ（2026年12月14日確認）",
+        "url": "https://www.kerstmarktgemeentegrot.nl/en/information/information/"
+      },
+      {
+        "title": "マーストリヒト（2026年12月14日確認）",
+        "url": "https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek"
+      },
+      {
+        "title": "アントワープ（2026年12月14日確認）",
+        "url": "https://www.winterinantwerpen.be/en/frequently-asked-questions"
+      },
+      {
+        "title": "ブリュッセル（2026年12月14日確認）",
+        "url": "https://www.winterwonders.be/en/practical-info"
+      },
+      {
+        "title": "ブルージュ（2026年12月14日確認）",
+        "url": "https://www.visitbruges.be/en/winter-glow/christmas-markets"
+      },
+      {
+        "title": "ベルン（2026年12月14日確認）",
+        "url": "https://www.bern.ch/themen/freizeit-und-sport/markte/weihnachtsmarkt"
+      },
+      {
+        "title": "モントルー（2026年12月14日確認）",
+        "url": "https://www.montreuxriviera.com/fr/E1141"
+      },
+      {
+        "title": "バーゼル（2026年12月14日確認）",
+        "url": "https://www.basel.com/en/visit-basel/events/christmas/christmas-market"
+      },
+      {
+        "title": "ルツェルン（2026年12月14日確認）",
+        "url": "https://www.weihnachtsmarkt-luzern.com/datum-und-zeit"
+      },
+      {
+        "title": "ヘルシンキ（2026年12月14日確認）",
+        "url": "https://tuomaanmarkkinat.fi/en/"
+      },
+      {
+        "title": "コペンハーゲン（2026年12月14日確認）",
+        "url": "https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli"
+      },
+      {
+        "title": "ブダペスト（2026年12月14日確認）",
+        "url": "https://adventbazilika.hu/en/contact"
+      },
+      {
+        "title": "HIS｜都市ラインアップの参考（2026年12月14日確認）",
+        "url": "https://www.his-j.com/theme/christmasmarket/location.html"
+      }
+    ],
+    "image": "/assets/img/living/europe-christmas-cities-from-nrw.webp",
+    "image_alt": "ブルージュの歴史的な建物に囲まれたクリスマスマーケット（2017年）",
+    "official_url": "https://noel.strasbourg.eu/en/homepage"
   },
   {
     "id": "C-XMAS-SWEETS",
@@ -8942,14 +9215,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-18"
+      "last_reviewed_at": "2026-12-14",
+      "next_review_due": "2027-11-01"
     },
-    "title": "ドイツのクリスマスマーケットで食べたい屋台グルメ10選｜2026年の値段と注文のドイツ語",
+    "title": "ドイツのクリスマスマーケット屋台グルメ図鑑｜食べ物・お菓子・グリューワイン",
     "category": "季節・文化",
-    "summary": "焼きソーセージ、ライベクーヘン、炙りサーモン、プリンテンなど屋台グルメ10選。デュッセルドルフ、ケルン、アーヘンの実際の屋台番号、値段、2人分の予算と注文フレーズを紹介します。",
+    "summary": "焼きソーセージ、じゃがいも料理、各地の焼き菓子、赤・白・ロゼのグリューワインまで。ドイツのクリスマスマーケットの食べ物・飲み物を写真付きで紹介し、地域・会場による違いと注文のドイツ語もまとめました。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-14",
     "canonical_url": "/germany/ja/events/columns/christmas-market-food-guide/",
     "tags": [
       "クリスマスマーケット",
@@ -8957,38 +9230,159 @@
       "ケルン",
       "デュッセルドルフ"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-14",
     "related_articles": [
       "germany-christmas-markets-2026",
+      "christmas-market-phrases",
       "gluehwein-christmas-market-guide",
+      "cologne-christmas-markets-2026-guide",
+      "christmas-markets-duesseldorf",
+      "aachen-christmas-market-2026-guide",
+      "nuremberg-christkindlesmarkt-2026-guide",
+      "dresden-striezelmarkt-2026-guide",
+      "stuttgart-christmas-market-2026-guide",
       "german-christmas-supermarket-sweets",
-      "german-christmas-dinner",
-      "cologne-christmas-markets-2026-guide"
+      "german-christmas-dinner"
     ],
     "city": "ドイツ各地",
     "location": "",
     "event_date": "アドベント・クリスマスの季節",
-    "official_url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf",
+    "official_url": "https://www.koelnerweihnachtsmarkt.com/",
     "official_sources": [
       {
-        "title": "ケルン大聖堂前の公式会場図（PDF）（2026年11月29日確認）",
-        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf"
+        "title": "ケルン大聖堂前の公式出店・会場図（2026年12月14日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/",
+        "group": "markets"
       },
       {
-        "title": "ケルン港の主催者による飲食案内（2026年11月29日確認）",
-        "url": "https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken"
+        "title": "ケルン港の飲食案内（2026年12月14日確認）",
+        "url": "https://hafen-weihnachtsmarkt.de/de/programm/essen-trinken",
+        "group": "markets"
       },
       {
-        "title": "アーヘンの公式出店一覧（PDF）（2026年11月29日確認）",
-        "url": "https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-3.pdf"
+        "title": "ケルン・天使の市場の飲食案内（2026年12月14日確認）",
+        "url": "https://www.markt-der-engel.de/",
+        "group": "markets"
       },
       {
-        "title": "Printenbäckerei Kleinの商品・原材料表示（2026年11月29日確認）",
-        "url": "https://printen.de/Printenshop/Cellophanbeutel/Die-Originalen-font-color000000knusprig-hart/440/Kraeuter-Schnitt-Printen"
+        "title": "アーヘンの主催者案内（2026年12月14日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/",
+        "group": "markets"
       },
       {
-        "title": "WDRによる主催者・販売者への価格調査（2026年11月29日確認）",
-        "url": "https://www1.wdr.de/wirtschaft/weihnachtsmaerkte-gluehwein-preise-nrw-100.html"
+        "title": "ニュルンベルク観光局の屋台名物（2026年12月14日確認）",
+        "url": "https://tourismus.nuernberg.de/erleben/events/feste-maerkte/kulinarische-spezialitaeten-auf-dem-nuernberger-christkindlesmarkt/",
+        "group": "markets"
+      },
+      {
+        "title": "シュトゥットガルトの公式出店一覧（2026年12月14日確認）",
+        "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/interaktiver-lageplan/",
+        "group": "markets"
+      },
+      {
+        "title": "ドレスデン市の市場案内（2026年12月14日確認）",
+        "url": "https://striezelmarkt.dresden.de/de/",
+        "group": "markets"
+      },
+      {
+        "title": "リューベック市のクリスマスマーケット案内（2026年12月14日確認）",
+        "url": "https://www.luebeck.de/de/stadtleben/freizeit/weihnachtsmaerkte/weihnachtsmaerkte",
+        "group": "markets"
+      },
+      {
+        "title": "ドイツワイン協会のグリューワイン解説（2026年12月14日確認）",
+        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1570/gl%C3%BChwein-beliebtes-saisongetr%C3%A4nk-mit-langer-tradition",
+        "group": "drinks"
+      },
+      {
+        "title": "ドイツワイン協会の白・ロゼの解説（2026年12月14日確認）",
+        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1374/wei%C3%9F-und-ros%C3%A9-bei-winzergl%C3%BChwein-im-trend",
+        "group": "drinks"
+      },
+      {
+        "title": "ベルリン・ルチアの公式出店一覧（2026年12月14日確認）",
+        "url": "https://www.lucia-weihnachtsmarkt.de/staende/",
+        "group": "markets"
+      },
+      {
+        "title": "フランクフルト観光局の市場案内（2026年12月14日確認）",
+        "url": "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt",
+        "group": "markets"
+      },
+      {
+        "title": "ケルン大聖堂前の公式マグ写真（2026年12月14日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf#page=5",
+        "group": "drinks"
+      },
+      {
+        "title": "醸造家とオリジナルのレシピ（2026年12月14日確認）",
+        "url": "https://weihnachtspromenade.de/faqs/",
+        "group": "drinks"
+      },
+      {
+        "title": "3種類と2026年の陶器マグ（2026年12月14日確認）",
+        "url": "https://duesseldorf.t-online.de/region/duesseldorf/id_101511000/weihnachtsmarkt-duesseldorf-so-wird-roncalli-s-weihnachtspromenade-am-rhein.html",
+        "group": "drinks"
+      },
+      {
+        "title": "アーヘンの屋台と品種の公式案内（2026年12月14日確認）",
+        "url": "https://aachenweihnachtsmarkt.de/de/seiten/stande/oecher-gluhwein-treff-schmitz-nr-65-katschhof/",
+        "group": "drinks"
+      },
+      {
+        "title": "ニュルンベルクの味と年替わりマグ（2026年12月14日確認）",
+        "url": "https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706",
+        "group": "drinks"
+      },
+      {
+        "title": "歴代のマグ写真（2026年12月14日確認）",
+        "url": "https://www1.nordbayern.de/nuernberg/die-gluhwein-tassen-auf-dem-christkindlesmarkt-von-1990-bis-2019-1.5663273",
+        "group": "drinks"
+      },
+      {
+        "title": "トリーア市の案内（2026年12月14日確認）",
+        "url": "https://www.trier.de/leben-in-trier/kultur-freizeit/konzerte-events/12656.Trierer-Weihnachtsmarkt.html",
+        "group": "drinks"
+      },
+      {
+        "title": "ハンブルク市の市庁舎前案内（2026年12月14日確認）",
+        "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+        "group": "drinks"
+      },
+      {
+        "title": "ミュンヘン市のイーザル門案内（2026年12月14日確認）",
+        "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/die-muenchner-feuerzangenbowle",
+        "group": "drinks"
+      },
+      {
+        "title": "フランクフルト公式のマグ写真（2026年12月14日確認）",
+        "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt/gluehweintassen-galerie",
+        "group": "drinks"
+      },
+      {
+        "title": "ドレスデンの2026年版マグ写真（2026年12月14日確認）",
+        "url": "https://www.striezeltaler.de/produkt/original-dresdner-striezeltasse-2026/",
+        "group": "drinks"
+      },
+      {
+        "title": "リューデスハイムの2026年版マグ写真（2026年12月14日確認）",
+        "url": "https://www.ruedesheimer-weihnachtsmarkt.de/ruedesheimer-gluehweintasse-2026/",
+        "group": "drinks"
+      },
+      {
+        "title": "WDRのNRW州の屋台価格調査（2026年12月14日確認）",
+        "url": "https://www1.wdr.de/wirtschaft/weihnachtsmaerkte-gluehwein-preise-nrw-100.html",
+        "group": "prices"
+      },
+      {
+        "title": "t-onlineのケルン港取材（2026年12月14日確認）",
+        "url": "https://koeln.t-online.de/region/koeln/id_101534622/weihnachtsmarkt-am-schokoladenmuseum-in-koeln-preise-steigen.html",
+        "group": "prices"
+      },
+      {
+        "title": "t-onlineのデュッセルドルフ取材（2026年12月14日確認）",
+        "url": "https://duesseldorf.t-online.de/region/duesseldorf/id_101537052/weihnachtsmarkt-in-duesseldorf-gluehwein-fuenf-euro-doch-es-gibt-ausnahmen.html",
+        "group": "prices"
       }
     ],
     "image": "/assets/img/events/christmas-market-food-guide.webp",
@@ -9465,5 +9859,180 @@
     "image_alt": "木製の羽根車とキリスト降誕の人形を備えた家庭用クリスマスピラミッド",
     "image_caption": "2010年11月撮影のザクセンの家庭用木製ピラミッド。縮小・横長の余白追加・圧縮。",
     "image_credit": "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
+  },
+  {
+    "slug": "facharzt-termingarantie-germany-2027",
+    "id": "N041",
+    "content_type": "news",
+    "category": "医療・健康",
+    "title": "ドイツの専門医予約、7営業日以内の保証へ｜2027年試験導入予定と今使える116117",
+    "summary": "ドイツ連邦保健省と保険医協会連邦連合会は、特に緊急性の高い専門医の診察を7営業日以内に受けられるようにする構想を発表しました。2027年第4四半期の試験導入が予定されており、現時点で全国に適用される保証ではありません。専門医の予約に困っている在住者向けに、対象条件と今使える予約方法を整理します。",
+    "official_sources": [
+      {
+        "title": "連邦保健省：7営業日の専門医予約保証構想（2026年12月3日）",
+        "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/dringliche-arzttermine"
+      },
+      {
+        "title": "保険医協会連邦連合会（KBV）：予約保証の基本方針（2026年12月3日）",
+        "url": "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/12-03/7-tage-garantie-fuer-medizinisch-besonders-dringliche-facharzttermine-kbv-und-bmg-einigen-sich-auf-eckpunkte"
+      },
+      {
+        "title": "116117：患者サービスのよくある質問",
+        "url": "https://www.116117.de/de/haeufige-fragen.php"
+      },
+      {
+        "title": "116117：予約コードと医師検索の案内",
+        "url": "https://www.116117.de/de/leichte-sprache.php"
+      }
+    ],
+    "related_articles": [
+      "doctor-appointment-germany",
+      "japanese-speaking-doctors-germany",
+      "health-insurance-guide",
+      "christmas-holiday-medical-care-germany"
+    ],
+    "city": "ドイツ全土",
+    "area": "ドイツ全土",
+    "location": "",
+    "event_date": "2027年第4四半期 試験導入予定",
+    "next_review": "2027-03-01",
+    "tags": [
+      "専門医",
+      "医療・健康",
+      "健康保険",
+      "116117",
+      "2027年",
+      "ドイツ生活"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_verified": "2026-12-08",
+    "canonical_url": "/germany/ja/events/news/facharzt-termingarantie-germany-2027/",
+    "official_url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/dringliche-arzttermine",
+    "image": "/assets/img/living/japanese-speaking-doctors-germany.webp",
+    "image_alt": "ドイツの診察室で医師に相談する日本人患者",
+    "image_caption": "AI生成の編集イメージ。実在の人物・診療所を撮影したものではありません。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/facharzt-termingarantie-germany-2027/",
+    "markdown_path": "/content/events/news/facharzt-termingarantie-germany-2027.md",
+    "home_visible": false,
+    "home_order": 935,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial (official sources checked 2026-12-08; no clinical advice)",
+      "last_reviewed_at": "2026-12-08",
+      "next_review_due": "2027-03-01"
+    }
+  },
+  {
+    "slug": "afd-first-state-premier-saxony-anhalt-2026",
+    "id": "N042",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "ドイツ初のAfD州首相誕生｜外国人居住者への影響は？",
+    "summary": "2026年12月8日、ザクセン＝アンハルト州議会はAfDのウルリヒ・ジークムント氏を州首相に選出しました。翌9日には移民政策を優先課題とする方針が報じられています。滞在許可、永住許可、帰化、外国人局の手続き、ほかの州への影響を、決定済みの事実と今後の可能性に分けて解説します。",
+    "official_sources": [
+      {
+        "title": "ザクセン＝アンハルト州議会：州首相選出と閣僚宣誓（12月8日）",
+        "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+      },
+      {
+        "title": "基本法第73条：連邦の専属的立法権",
+        "url": "https://www.gesetze-im-internet.de/gg/art_73.html"
+      },
+      {
+        "title": "基本法第74条：競合的立法権",
+        "url": "https://www.gesetze-im-internet.de/gg/art_74.html"
+      },
+      {
+        "title": "基本法第83条：州による連邦法の執行",
+        "url": "https://www.gesetze-im-internet.de/gg/art_83.html"
+      },
+      {
+        "title": "基本法第84条：行政組織と手続き",
+        "url": "https://www.gesetze-im-internet.de/gg/art_84.html"
+      },
+      {
+        "title": "基本法第19条：司法的救済",
+        "url": "https://www.gesetze-im-internet.de/gg/art_19.html"
+      },
+      {
+        "title": "滞在法第4条：滞在資格の種類",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__4.html"
+      },
+      {
+        "title": "滞在法第51条：滞在資格の失効",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__51.html"
+      },
+      {
+        "title": "滞在法第71条：管轄",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__71.html"
+      },
+      {
+        "title": "滞在法第81条：滞在許可の申請",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+      },
+      {
+        "title": "国籍法第10条：帰化の条件",
+        "url": "https://www.gesetze-im-internet.de/stag/__10.html"
+      },
+      {
+        "title": "連邦参議院：票の配分",
+        "url": "https://bundesrat.de/EN/organisation-en/stimmenverteilung-en/stimmenverteilung-en-inhalt.html"
+      }
+    ],
+    "related_articles": [
+      "residence-permit-renewal-germany",
+      "eu-blue-card-germany",
+      "permanent-residence-germany",
+      "einbuergerung-germany-japanese"
+    ],
+    "city": "ドイツ全土",
+    "area": "ドイツ全土",
+    "location": "",
+    "event_date": "2026年12月8日 州首相選出",
+    "next_review": "2026-12-16",
+    "tags": [
+      "AfD",
+      "ドイツ政治",
+      "ザクセン＝アンハルト州",
+      "滞在許可",
+      "永住許可",
+      "帰化",
+      "ドイツ生活"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-09",
+    "updated_at": "2026-12-09",
+    "last_verified": "2026-12-09",
+    "canonical_url": "/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/",
+    "official_url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+    "image": "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp",
+    "image_alt": "ツァイツの選挙集会で演説するウルリヒ・ジークムント氏",
+    "image_caption": "AI生成の編集イメージ。今回の州首相選出、州議会、実在の政治家を撮影したものではありません。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/",
+    "markdown_path": "/content/events/news/afd-first-state-premier-saxony-anhalt-2026.md",
+    "home_visible": false,
+    "home_order": 935,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect Global editorial (state parliament and current federal legal sources checked 2026-12-09; political proposals attributed to reporting; no individual legal advice)",
+      "last_reviewed_at": "2026-12-09",
+      "next_review_due": "2026-12-16"
+    }
   }
 ]

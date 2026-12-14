@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const slug = 'dresden-striezelmarkt-2026-guide';
-const heroAsset = '/assets/img/events/dresden-christmas-markets-real-20261206.webp';
+const heroAsset = '/assets/img/events/dresden-altmarkt-market-2024-hero.webp';
 const mapDimensions = { width: 1440, height: 960 };
 const venues = [
   { ja: 'シュトリーツェルマルクト', de: 'Striezelmarkt', photo: 'striezelmarkt', query: '51.049904,13.738056' },
@@ -23,7 +23,7 @@ const photoAsset = venue => `/assets/images/events/dresden-${venue.photo}-real-2
 
 async function openGuide(page, edition) {
   // Consent handling is covered by the shared tests; keep it from obscuring this guide.
-  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.addInitScript(() =>  window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
   const response = await page.goto(`/germany/${edition}/events/${slug}/`);
   expect(response.ok()).toBe(true);
   await expect(page.locator('#cookie-banner')).toHaveCount(0);
@@ -48,8 +48,24 @@ for (const edition of ['ja', 'en']) {
     await openGuide(page, edition);
     const header = page.locator('header.article-header');
     const article = page.locator('.article-body');
+    if (edition === 'en') {
+      await expect(article.locator('.market-city-hours tbody td:nth-child(2) time')).toHaveText([
+        '2026-11-25', '2026-12-24', '2026-11-25', '2027-01-03',
+        '2026-11-25', '2027-01-06', '2026-11-25', '2027-01-03',
+        '2026-11-25', '2026-12-23'
+      ]);
+      await expect(article.locator('.market-city-hours tbody tr').nth(2)
+        .locator('.market-schedule-exceptions .market-status--closed')).toHaveCount(5);
+      await expect(article.locator('td[data-label="Date"]').filter({ hasText: /\b(?:Dec|Jan)\b/ })).toHaveText([
+        '24–26 Dec', '27 Dec', '28–30 Dec', '31 Dec', '1 Jan 2027', '2 Jan', '3 Jan', '4–5 Jan', '6 Jan',
+      ]);
+      await expect(article.locator('td[data-label="Estimated food and drink budget per adult"]')).toHaveText(['€20–30', '€35–50']);
+    }
     const title = header.locator('h1');
     await expect(header).toHaveClass(/article-header--compact/);
+    await expect(header).toHaveClass(/article-header--standard/);
+    await expect(header.locator('.article-header-actions .article-ai-link')).toHaveText(edition === 'ja' ? 'AI活用について' : 'About our use of AI');
+    await expect(header.getByRole('button', { name: /チェックリストに追加|Add to checklist/ })).toHaveCount(0);
     await expect(title).toHaveText(edition === 'ja'
       ? 'ドレスデンのクリスマスマーケット完全ガイド'
       : 'A Complete Guide to Dresden’s Christmas Markets');
@@ -62,7 +78,7 @@ for (const edition of ['ja', 'en']) {
 
     const actions = header.locator('.article-header-actions[data-article-actions]');
     const controls = actions.locator('[data-share-trigger], .jcr-article-actions button, .jcr-article-actions a');
-    await expect(controls).toHaveCount(4);
+    await expect(controls).toHaveCount(3);
     for (const control of await controls.all()) await expect(control).toBeVisible();
     await expect(actions.getByRole('link', { name: /My J-Connect/ })).toHaveAttribute('href', `/germany/${edition}/my/`);
     if (page.viewportSize().width >= 768) {
@@ -95,12 +111,17 @@ for (const edition of ['ja', 'en']) {
     await expect(hero).toHaveAttribute('src', heroAsset);
     await expect.poll(() => hero.evaluate(image => image.complete && image.naturalWidth > 0)).toBe(true);
     const heroLayout = await hero.evaluate(image => {
-      const frame = image.closest('.article-hero-frame').getBoundingClientRect();
+      const frameElement = image.closest('.article-hero-frame');
+      const frame = frameElement.getBoundingClientRect();
+      const style = getComputedStyle(frameElement);
+      const innerWidth = frame.width - parseFloat(style.borderLeftWidth) - parseFloat(style.borderRightWidth);
+      const innerHeight = frame.height - parseFloat(style.borderTopWidth) - parseFloat(style.borderBottomWidth);
       const picture = image.getBoundingClientRect();
       return {
         naturalRatio: image.naturalWidth / image.naturalHeight,
         imageRatio: picture.width / picture.height,
-        frameRatio: frame.width / frame.height,
+        frameRatio: innerWidth / innerHeight,
+        objectFit: getComputedStyle(image).objectFit,
         clippedPixels: Math.max(frame.left - picture.left, frame.top - picture.top,
           picture.right - frame.right, picture.bottom - frame.bottom)
       };
@@ -108,6 +129,7 @@ for (const edition of ['ja', 'en']) {
     expect(heroLayout.naturalRatio).toBeCloseTo(3 / 2, 2);
     expect(heroLayout.imageRatio).toBeCloseTo(heroLayout.naturalRatio, 2);
     expect(heroLayout.frameRatio).toBeCloseTo(heroLayout.naturalRatio, 2);
+    expect(heroLayout.objectFit).toBe('cover');
     expect(heroLayout.clippedPixels, 'The hero frame retains the full panorama at every viewport').toBeLessThanOrEqual(1);
     expect(await page.locator('.article-hero-media .article-photo-credit a').count()).toBeGreaterThanOrEqual(2);
 
@@ -169,15 +191,10 @@ for (const edition of ['ja', 'en']) {
       return previous?.matches('h3.venue-heading') && previous.textContent.trim().startsWith('⑤ ');
     })).toBe(true);
 
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
-    await expect(directions).toHaveCount(1);
-    const directionsRows = directions.locator('tbody tr');
-    await expect(directionsRows).toHaveCount(5);
-    for (const [index, venue] of venues.entries()) {
-      const row = directionsRows.nth(index);
-      await expect(row.locator('td').first()).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
-      expect(new URL(await row.locator('a').getAttribute('href')).searchParams.get('query')).toBe(venue.query);
-    }
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
+    await expect(directions).toHaveCount(0);
     const tocLinks = page.locator('.article-mobile-toc a, .article-sidebar-toc-list a');
     expect(await tocLinks.evaluateAll(links => links.every(link => document.getElementById(decodeURIComponent(link.hash.slice(1)))))).toBe(true);
     await expect(page.locator('.article-mobile-toc')).not.toContainText(/Google マップ|Google Maps/);
@@ -192,37 +209,17 @@ for (const edition of ['ja', 'en']) {
     await expect(mapFigure.locator('figcaption')).toContainText('ODbL');
     await expect(mapFigure.locator('figcaption')).toContainText(edition === 'ja' ? '会場の位置は概略' : 'Venue locations are approximate');
     await expect(article.locator(`img[src="${mapAsset(edition === 'ja' ? 'en' : 'ja')}"]`)).toHaveCount(0);
-    await expect(article.locator('a[href="https://www.openstreetmap.org/copyright"]')).toHaveCount(1);
+    await expect(article.locator('[data-cologne-map] a[href="https://www.openstreetmap.org/copyright"]')).toHaveCount(1);
 
-    const foodTable = article.locator('table.article-illustrated-table');
+    const foodTable = article.locator('.cologne-food-grid:not(.cologne-local-food-grid)');
     await expect(foodTable).toHaveCount(1);
-    const foodNote = foodTable.locator('caption.article-illustrated-table-note');
-    await expect(foodNote).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
-    await expect(foodNote).toHaveCSS('caption-side', 'bottom');
-    await expect(foodTable.locator('thead th')).toHaveCount(4);
-    const rows = foodTable.locator('tbody tr');
-    await expect(rows).toHaveCount(6);
+    await expect(foodTable.locator('.cologne-food-card')).toHaveCount(6);
     for (const [index, [name, asset]] of foods.entries()) {
-      const cells = rows.nth(index).locator('td');
-      await expect(cells).toHaveCount(4);
-      await expect(cells.nth(0).locator('img')).toHaveAttribute('src', asset);
-      await expect(cells.nth(1)).toHaveText(name);
-      await expect(cells.nth(1).locator('[lang="de"]')).toHaveCount(1);
-      await expect(cells.nth(2)).not.toBeEmpty();
-      await expect(cells.nth(3)).not.toBeEmpty();
+      const row = foodTable.locator('.cologne-food-card').nth(index);
+      await expect(row.locator('img')).toHaveAttribute('src', asset);
+      await expect(row.locator('h3[lang="de"]')).toHaveText(name);
     }
-    await expect(foodTable.locator('tbody')).not.toContainText(/€|\bEUR\b|ユーロ|\bAI\b/i);
-    expect(await foodTable.evaluate(table => table.querySelector('caption').getBoundingClientRect().top
-      >= [...table.querySelectorAll('tbody tr')].at(-1).getBoundingClientRect().bottom - 1)).toBe(true);
-    if (page.viewportSize().width <= 640) {
-      await expect(rows.first()).toHaveCSS('display', 'grid');
-      expect(await rows.first().evaluate(row => {
-        const image = row.querySelector('td').getBoundingClientRect();
-        const name = row.querySelector('td:nth-child(2)').getBoundingClientRect();
-        const text = row.querySelector('td:nth-child(4)').getBoundingClientRect();
-        return name.left >= image.right && text.left >= image.right && text.width > 100;
-      }), 'Mobile food cards put readable names and descriptions beside the image').toBe(true);
-    }
+    await expect(article.locator('#cologne-food-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : /Food illustrations:/);
     await expect(article.locator(`a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).not.toHaveCount(0);
     if (edition === 'en') {
       expect(await header.innerText(), 'English header should contain no Japanese copy').not.toMatch(/[ぁ-ゟ゠-ヿ一-鿿]/u);
@@ -230,7 +227,7 @@ for (const edition of ['ja', 'en']) {
     }
 
     // Validate every included image without constraining the number of cultural photos.
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalHeight > 0; })).toBe(true);

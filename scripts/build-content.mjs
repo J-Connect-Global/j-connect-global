@@ -16,6 +16,7 @@ import {
 } from './site-identity.mjs';
 import { renderPublicListSnapshots } from './render-public-list-snapshots.mjs';
 import { loadArticlePhotoCredits } from './article-photo-credits.mjs';
+import { getChristmasAtlas, renderChristmasAtlasMap, renderChristmasAtlasCards, renderChristmasAtlasDates } from './christmas-atlases.mjs';
 import { getHomeEventBadge, getHomeEventDateInfo, readEventSchedule } from './home-event-dates.mjs';
 import { dialogueJapaneseExample, spokenGermanExample } from './german-spoken-examples.mjs';
 import { renderConversationLibrary, CONVERSATION_LIBRARY_URL } from './render-conversation-library.mjs';
@@ -506,7 +507,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-timeline-faq">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
+  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
@@ -978,6 +979,11 @@ function markdownToHtml(markdown, context) {
         : headingText;
       const headingId = createUniqueHeadingId(anchorText, headingIdCounts);
       context.headingId = headingId;
+      const previousBudgetId = getChristmasAtlas(context.item.slug)?.previousBudgetId;
+      if (previousBudgetId && headingText === '12月24日以降・年末年始') {
+        html.push(`<span id="${escapeAttribute(previousBudgetId)}" class="christmas-atlas-legacy-anchor"></span>`);
+      }
+
       let classAttribute = context.item.slug === 'berlin-weekend-trip' && /^公式情報/.test(headingText)
         ? ' class="official-source-section"'
         : '';
@@ -1056,6 +1062,22 @@ function markdownToHtml(markdown, context) {
       const faq = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
       html.push(`<div class="cologne-faq">\n${faq}\n</div>`);
       index = end + 1;
+      continue;
+    }
+
+    const atlasBlock = trimmed.match(/^:::christmas-atlas-(map|cards|dates)$/);
+    if (atlasBlock) {
+      const atlas = getChristmasAtlas(context.item.slug);
+      if (!atlas) throw new Error(`Christmas atlas has no data: ${context.item.slug}`);
+      const blocks = {
+        map: () => renderChristmasAtlasMap(atlas, escapeAttribute),
+        cards: () => renderChristmasAtlasCards(atlas, {
+          escape: escapeAttribute, imageAttributes: renderArticleImageAttributes, photoCredit: renderArticlePhotoCredit
+        }),
+        dates: () => renderChristmasAtlasDates(atlas, escapeAttribute)
+      };
+      html.push(blocks[atlasBlock[1]]());
+      index += 1;
       continue;
     }
 

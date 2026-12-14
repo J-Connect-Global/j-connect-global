@@ -1,0 +1,168 @@
+.christmas-atlas-map-panel {
+  --atlas-ink: #143b39;
+  --atlas-marker: #14584e;
+  --atlas-line: #b7cfc6;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  border: 1px solid var(--atlas-line);
+  border-radius: 16px;
+  overflow: hidden;
+  color: var(--atlas-ink);
+  background: #f1f7f3;
+  margin-block: 1.1rem 2rem;
+}
+.article-body .christmas-atlas-map-panel .christmas-atlas-map {
+  margin: 0;
+  background: #e1efed;
+}
+.christmas-atlas-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  background: #e1efed;
+}
+.christmas-atlas-map figcaption {
+  padding: .5rem .85rem;
+  font-size: .75rem;
+  color: #32504d;
+}
+.christmas-atlas-map .christmas-atlas-land {
+  fill: #f8f6ea;
+  stroke: #a4b9b1;
+  stroke-width: 1;
+}
+.christmas-atlas-map .christmas-atlas-land--focus { fill: #c4ded3; }
+.christmas-atlas-map-leaders {
+  stroke: #3a6e62;
+  stroke-width: 1.2;
+  fill: #3a6e62;
+  pointer-events: none;
+}
+.christmas-atlas-map-markers a { cursor: pointer; }
+.christmas-atlas-map-markers circle {
+  fill: var(--atlas-marker);
+  stroke: #fff;
+  stroke-width: 1.6;
+}
+.christmas-atlas-map-markers a:is(:hover, :focus-visible) circle {
+  fill: #742e29;
+  stroke-width: 3;
+}
+.christmas-atlas-map-markers text {
+  fill: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 750;
+  dominant-baseline: central;
+  text-anchor: middle;
+  pointer-events: none;
+}
+.christmas-atlas-index { padding: .9rem; }
+.article-body .christmas-atlas-index p {
+  margin: 0 0 .45rem;
+  font-size: .85rem;
+  line-height: 1.55;
+}
+.article-body .christmas-atlas-index ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: .16rem .45rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+}
+.christmas-atlas-index a {
+  display: flex;
+  gap: .45rem;
+  align-items: center;
+  min-height: 44px;
+  line-height: 1.25;
+  color: var(--atlas-ink);
+  font-size: .82rem;
+}
+.christmas-atlas-number {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 1.62rem;
+  width: 1.62rem;
+  height: 1.62rem;
+  border-radius: 50%;
+  color: #fff;
+  background: #14584e;
+  font: 750 .78rem/1 system-ui, sans-serif;
+}
+.christmas-atlas-cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr));
+  margin-block: 1rem 2rem;
+}
+.christmas-atlas-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  scroll-margin-top: 7rem;
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #b7cfc6);
+  border-radius: 14px;
+}
+.christmas-atlas-card:target { outline: 3px solid #498475; }
+.article-body .christmas-atlas-card .christmas-atlas-card-photo { margin: 0; }
+.article-body .christmas-atlas-card .christmas-atlas-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 13px 13px 0 0;
+}
+.christmas-atlas-card-photo figcaption {
+  padding: .35rem .85rem 0;
+  font-size: .69rem;
+  line-height: 1.5;
+}
+.christmas-atlas-card-photo summary { cursor: pointer; }
+.christmas-atlas-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: .75rem .85rem .95rem;
+  gap: .4rem;
+}
+.article-body .christmas-atlas-card-body :is(h3, p) { margin: 0; }
+.christmas-atlas-card-body h3 {
+  display: flex;
+  align-items: center;
+  gap: .46rem;
+  font-size: 1.08rem;
+  line-height: 1.3;
+}
+.christmas-atlas-card-body p { font-size: .86rem; line-height: 1.5; }
+.christmas-atlas-card-body .christmas-atlas-card-area {
+  color: var(--muted, #426058);
+  font-size: .69rem;
+  margin-bottom: .28rem;
+}
+.christmas-atlas-venue { overflow-wrap: anywhere; }
+.christmas-atlas-card-body .christmas-atlas-dates { font-weight: 700; }
+.christmas-atlas-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .85rem;
+  margin-top: auto;
+  padding-top: .55rem;
+  font-size: .81rem;
+}
+.christmas-atlas-legacy-anchor { scroll-margin-top: 7rem; }
+.christmas-atlas-table { overflow-x: auto; }
+.christmas-atlas-table table { min-width: 30rem; }
+.christmas-atlas-table th[scope="row"] { text-align: start; }
+.christmas-atlas-table th a { display: inline-flex; gap: .45rem; align-items: center; }
+.christmas-atlas-table-venue { display: block; font-size: .83em; font-weight: 400; }
+
+@media (max-width: 760px) {
+  .christmas-atlas-map-panel { grid-template-columns: 1fr; }
+  .christmas-atlas-map svg { max-height: 26rem; }
+}

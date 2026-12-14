@@ -70,7 +70,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-13"
+updated_at: "2026-12-14"
 last_verified: "2026-12-04"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -174,9 +174,23 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ホイマルクト（Heumarkt）は、②と合わせて巡りたい旧市街のもう一つの広場。スケートリンクを囲むにぎやかな雰囲気が特徴で、滑らない人も屋台で食事をしながら冬の景色を楽しめます。ライベクーヘンやフラムラックスなど、温かい屋台料理を目当てに立ち寄るのもおすすめです。
 
-こちらは2027年1月10日まで続きます（12月24・25日は休業）。スケートは別料金なので、料金・貸し靴・営業時間は下の体験案内と公式サイトを確認してください。②・③を合わせるなら90〜150分が目安です。
+②・③を合わせるなら90〜150分が目安です。
 
-[スケートの料金・予約](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [主催者の会場図・開催情報](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
+[主催者の会場図・開催情報](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
+
+#### 屋外スケートの時間・料金
+
+屋外リンクは11月23日〜2027年1月10日。12月24・25日は休業です。滑走時間は通常11:00〜21:45、12月26日以降は20:45まで。市場の営業時間とは異なります。
+
+| ホイマルクトのスケート料金（2026年公式） | 金額 |
+| --- | --- |
+| 大人・平日 | 9.50 € |
+| 大人・土日祝 | 11.50 € |
+| 子ども（5〜12歳） | 6 €（5歳未満無料） |
+| 家族券（大人2人・子ども2人） | 24 € |
+| 貸し靴 | 大人6.50 €、子ども5.50 € |
+
+オンライン購入には手数料がかかります。月曜日は5〜12歳の子ども料金が5 €。混雑時は事前購入を検討してください。[スケートの料金・予約](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [NRWのスケートリンク一覧](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)
 
 ### ④ チョコレート博物館前（Schokoladenmuseum）：ライン川と大観覧車 [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
 
@@ -184,9 +198,25 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 **デート・子連れ・年末｜滞在目安：60〜90分（博物館を除く）**
 
-チョコレート博物館前の会場。2026年は従来のテントから約70の木製屋台へ刷新。高さ48mの観覧車、子ども向けの乗り物、フラムラックスや魚のサンドイッチなどが特徴です。写真を撮るなら、日没直後の青い空が残る時間にマラコフ塔と水面を一緒に。子連れで休憩場所を探すときは、塔のそばにおむつ交換スペースがあります。川沿いは風が冷たいので、博物館の見学と組み合わせると途中で暖まれます。
+2026年は従来のテントから約70の木製屋台に替わりました。フラムラックスや魚のサンドイッチを片手に、ライン川沿いを散策できます。写真を撮るなら、空に青みが残る日没直後にマラコフ塔と水面を一緒に。塔のそばにおむつ交換スペースがあります。
 
-[会場図・トイレ・アクセス](https://hafen-weihnachtsmarkt.de/de/besuch) ／ [乗り物の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/attraktionen)
+[会場図・トイレ・アクセス](https://hafen-weihnachtsmarkt.de/de/besuch)
+
+#### 大観覧車と子どもの乗り物
+
+![チョコレート博物館前の大観覧車](/assets/images/events/cologne-ferris-wheel-real-20261205.webp "④ チョコレート博物館前の観覧車。")
+
+高さ48mの観覧車から、ライン川や港の風景を見渡せます。周辺には子ども用メリーゴーランドやミニ列車もあり、家族で立ち寄りやすいスポットです。乗り物は別料金で、運行状況は当日の案内をご確認ください。
+
+[観覧車・子ども向け体験の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten)
+
+#### チョコレート博物館で製造見学・試食
+
+![チョコレート博物館の噴水前での試食](/assets/images/events/cologne-chocolate-museum-real-20261205.webp "チョコレートの噴水前での試食（2020年撮影）。")
+
+ガラス越しに製造工程を見学し、チョコレートの噴水で試食できます。マーケット散策の前後に、屋内で暖まりたいときにも便利です。博物館は別途入場券が必要です。
+
+[製造見学・試食の公式案内](https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/)
 
 ### ⑤ 天使の市場（Markt der Engel）：白い星の灯りに包まれる [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln)
 
@@ -307,10 +337,12 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 **屋台で使うドイツ語**
 
-- **Einen Glühwein, bitte.**（グリューワインを1杯お願いします）
-- **Kann ich mit Karte zahlen?**（カードで払えますか？）
-- **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）
-- **Wo ist die Toilette?**（トイレはどこですか？）
+:::cologne-phrases
+Einen Glühwein, bitte. | グリューワインを1杯お願いします | c1c6167c49ee9550c110e209f96d41bb
+Kann ich mit Karte zahlen? | カードで払えますか？ | 5939fe3a1a2429542062388319cbb618
+Wie hoch ist das Pfand pro Tasse? | カップ1個の保証金はいくらですか？ | 1be22b09dc2a496312c94a88bc25bebb
+Wo ist die Toilette? | トイレはどこですか？ | baf64737e32d626643635bbbe24a9824
+:::
 
 注文やカップの返却は、音声付きの実践会話で練習できます。
 
@@ -326,61 +358,56 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | 食事・体験・お土産 | 45〜80 €以上 |
 :::
 
-## スケートリンク・観覧車・体験
-
-### スケート：③ ホイマルクト（Heumarkt） [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln)
-
-![ホイマルクトの屋外スケートリンク](/assets/images/events/cologne-skating-real-20261205.webp "③ ホイマルクトの屋外スケートリンク（2023年撮影）。")
-
-③ ホイマルクトの屋外リンクは11月23日〜2027年1月10日、12月24・25日は休業。通常11:00〜21:45、12月26日以降は20:45までです。
-
-| ホイマルクトのスケート料金（2026年公式） | 金額 |
-| --- | --- |
-| 大人・平日 | 9.50 € |
-| 大人・土日祝 | 11.50 € |
-| 子ども（5〜12歳） | 6 €（5歳未満無料） |
-| 家族券（大人2人・子ども2人） | 24 € |
-| 貸し靴 | 大人6.50 €、子ども5.50 € |
-
-オンライン購入には手数料がかかります。月曜日は5〜12歳の子ども料金が5 €。混雑時は事前購入を検討してください。[料金・予約の公式案内](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [NRWのスケートリンク一覧](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)
-
-### 観覧車：④ チョコレート博物館前（Schokoladenmuseum） [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
-
-![チョコレート博物館前の大観覧車](/assets/images/events/cologne-ferris-wheel-real-20261205.webp "④ チョコレート博物館前の観覧車。")
-
-高さ48mの観覧車から、ライン川や港の風景を見渡せます。周辺には子ども用メリーゴーランドやミニ列車もあり、家族で立ち寄りやすいスポットです。乗り物は別料金で、運行状況は当日の案内をご確認ください。
-
-[観覧車・子ども向け体験の公式案内](https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten)
-
-### チョコレート博物館（Schokoladenmuseum）で製造見学・試食 [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
-
-![チョコレート博物館の噴水前での試食](/assets/images/events/cologne-chocolate-museum-real-20261205.webp "チョコレートの噴水前での試食（2020年撮影）。")
-
-ガラス越しにチョコレートの製造工程を見学し、チョコレートの噴水で試食を楽しめます。④ チョコレート博物館前のマーケット散策の前後に、屋内でゆっくり過ごしたい人にも向いています。博物館の入場は別料金です。
-
-[製造見学・試食の公式案内](https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/)
-
 ## 電車・車・駐車場でのアクセス
 
-デュッセルドルフからはREやS-Bahnでケルン中央駅（Köln Hbf）へ。中央駅から大聖堂前のロンカリ広場へは、北側の工事に伴う歩行者迂回があります。
+:::cologne-access
+### 鉄道でケルンへ
 
-駅前からTrankgasseをHohe Straße方面へ進むか、Domtreppe側から大聖堂の東を回り、ローマ・ゲルマン博物館前を経由します。市の迂回標識を優先してください。
+**RE・S-Bahn → Köln Hbf**
 
-[ケルン市の迂回案内（2026年12月13日確認）](https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung) ／ [歩行者迂回図（PDF）](https://www.stadt-koeln.de/mediaasset/content/pdf69/noerdliche-domumgebung-grafik-umleitungen.pdf) ／ [中央駅から大聖堂前への徒歩経路](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405028%2C6.9580078&origin=K%C3%B6ln+Hauptbahnhof&waypoints=Trankgasse%2FHohe+Stra%C3%9Fe%2C+K%C3%B6ln)
+デュッセルドルフからはケルン中央駅へ。大聖堂前へは駅から徒歩で向かえます。
 
-![Trankgasseにある地下鉄Dom/Hbfの出入口](/assets/images/events/cologne-guide-trankgasse-photo.webp "Trankgasse側の地下鉄Dom/Hbf出入口。2026年9月撮影。迂回経路は上の市の地図を参照してください。")
+[中央駅からの迂回ルート](#中央駅から大聖堂前へ) [DBで列車を調べる](https://www.bahn.de/)
+---
+### 市内の会場を巡る
 
-ICE・ICは地域列車と切符の条件が異なります。帰りの列車はDB、ケルン市内の交通はKVBの案内でご確認ください。 [DB](https://www.bahn.de/) ／ [KVB](https://www.kvb.koeln/)
+**旧市街 → 港・西側の会場**
 
-歩く距離を減らしたい日は、大聖堂・旧市街・港・天使の市場を結ぶクリスマスマーケット・エクスプレスも候補です。運行日・乗り場・料金は運行会社へ。 [運行会社の案内](https://www.bimmelbahnen.de/)
+港へはHeumarktから川沿いを歩くか、133番バスでSchokoladenmuseumへ。西側の会場へはStadtbahnが便利です。
 
-宿泊するなら、鉄道で出入りしやすい中央駅周辺、会場間を歩きやすい旧市街、天使の市場から遅い時間に戻りやすいNeumarkt周辺が候補です。
+[KVBで乗り換えを調べる](https://www.kvb.koeln/) [市場を結ぶ周遊列車](https://bimmelbahnen.com/weihnachtsmarkt-express/)
+---
+### 車・駐車場
 
-旧市街から西側の会場へはStadtbahn、港へはHeumarktから徒歩またはバス133番が便利です。KVBのP+Rは有効な公共交通機関の乗車券を持ち、そこから公共交通機関で移動する場合、最長24時間無料です。[P+R一覧・条件](https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html)
+**郊外のP+R → 公共交通で中心部へ**
 
-中心部の駐車場ならDom、Heumarkt、Philharmonie、Rheinauhafenなどが候補です。港の地下駐車場は長いため、主催者は赤色エリアの出口1.01（最短）・1.03（エレベーター）を案内しています。空き状況と料金を事前に確認し、環境ゾーン・通行規制にも注意しましょう。
+KVBのP+Rは、有効な乗車券で公共交通に乗り継ぐ場合、最長24時間無料です。
 
-年末年始は公共交通機関のダイヤ変更にもご注意ください。 [NRWの年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)
+[P+Rの場所と条件](https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html) [会場近くに駐車する](#会場近くの駐車場)
+:::
+
+### 中央駅から大聖堂前へ
+
+大聖堂北側の工事中は、ケルン中央駅（Köln Hbf）からロンカリ広場へ、現地の迂回標識に沿って進みます。
+
+:::cologne-walking-routes
+西回り | 中央駅前広場 | Trankgasse・Hohe Straße方面 | ① ロンカリ広場
+東回り | 大聖堂階段（Domtreppe） | ローマ・ゲルマン博物館前 | ① ロンカリ広場
+:::
+
+[市の迂回図（PDF）](https://www.stadt-koeln.de/mediaasset/content/pdf69/noerdliche-domumgebung-grafik-umleitungen.pdf) ／ [Google マップで西回りを開く](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9405028%2C6.9580078&origin=K%C3%B6ln+Hauptbahnhof&waypoints=Trankgasse%2FHohe+Stra%C3%9Fe%2C+K%C3%B6ln)
+
+### 会場近くの駐車場
+
+:::article-info
+- **① 大聖堂前・② ③ 旧市街：** Dom、Philharmonie、Heumarktの駐車場が候補です。混雑時は市の駐車案内に従い、空きのある駐車場へ。
+- **④ 港マーケット：** **Rheinauhafen地下駐車場・赤色エリア** ／ **出口1.01は最短** ／ **出口1.03はエレベーター付き**
+- **⑦〜⑨ 西・北側の会場：** StadtgartenやHEAVENUEはFriesenplatz周辺、サンタ市場はMediaParkの駐車場が候補です。
+:::
+
+[ケルン市のアドベント交通・駐車案内](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/adventsverkehr-2026-entspannt-die-koelner-innenstadt) ／ [港の駐車場・出口案内](https://hafen-weihnachtsmarkt.de/de/besuch)
+
+ICE・ICは地域列車と切符の条件が異なります。帰りの列車と年末年始のダイヤは出発前に確認を。 [NRWの年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)
 
 ## 混雑対策・防寒・子連れの実用情報
 

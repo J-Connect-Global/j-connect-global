@@ -1877,6 +1877,7 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "archived": true,
       "files": [
         "/assets/images/events/cologne-skating-real-20261205.webp",
         "/assets/images/events/cologne-skating-real-20261205-768w.webp",
@@ -2842,6 +2843,7 @@
       ]
     },
     {
+      "archived": true,
       "files": [
         "/assets/images/events/cologne-guide-trankgasse-photo.webp",
         "/assets/images/events/cologne-guide-trankgasse-photo-768w.webp",

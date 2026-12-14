@@ -52,7 +52,9 @@ const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   [COLOGNE_MARKET_GUIDE, new Map([
     ['⑨ HEAVENUE（Friesenplatz）：ピンクの照明とドラァグショー', ['9-追加会場-heavenue', '地図外の追加スポット-heavenue']],
     ['2026年の開催日程・営業時間早見表', '12月24日以降-年末年始に開いている会場'],
-    ['会場マップと徒歩アクセス', '会場比較-雰囲気-写真映え-子連れ']
+    ['会場マップと徒歩アクセス', '会場比較-雰囲気-写真映え-子連れ'],
+    ['屋外スケートの時間・料金', ['スケートリンク-観覧車-体験', 'スケート-3-ホイマルクト']],
+    ['大観覧車と子どもの乗り物', '観覧車-4-チョコレート博物館前']
   ])],
   ['christmas-markets-duesseldorf', new Map([
     ['会場マップと徒歩アクセス', '会場マップと番号一覧'],
@@ -505,8 +507,8 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
-  ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=${compactCssVersion}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-stall-ordering">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${cologneVisit ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${cologneVisit ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-visit-access">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -759,7 +761,7 @@ function shouldRenderArticleHeroFigure(item) {
 
 function renderArticleExtraScripts(type, item) {
   if (item.slug === COLOGNE_MARKET_GUIDE) {
-    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-timeline" defer></script>';
+    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-visit-access" defer></script>';
   }
   if (type === 'learn-german' && item.slug === 'german-news-reading-guide') {
     return '<script src="/assets/js/german-news-learning.js"></script>';
@@ -973,7 +975,8 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    const heading = trimmed.match(/^(#{1,3})\s+(.+)$/);
+    const cologne = context.item.slug === COLOGNE_MARKET_GUIDE;
+    const heading = trimmed.match(cologne ? /^(#{1,4})\s+(.+)$/ : /^(#{1,3})\s+(.+)$/);
     if (heading) {
       const headingParts = splitArticleMapLink(heading[2]);
       const headingText = stripInlineMarkdown(headingParts.markdown).trim();
@@ -982,7 +985,7 @@ function markdownToHtml(markdown, context) {
         index += 1;
         continue;
       }
-      const level = Math.min(heading[1].length + (heading[1].length === 1 ? 1 : 0), 3);
+      const level = Math.max(heading[1].length, 2);
       // Adding the German place name and map control must not break saved links
       // to the existing Cologne venue and activity headings.
       const anchorText = headingParts.mapHref && context.item.slug === 'cologne-christmas-markets-2026-guide'
@@ -1072,6 +1075,46 @@ function markdownToHtml(markdown, context) {
       if (end < 0) throw new Error('Unclosed Cologne FAQ block.');
       const faq = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
       html.push(`<div class="cologne-faq">\n${faq}\n</div>`);
+      index = end + 1;
+      continue;
+    }
+
+    if (cologne && [':::cologne-phrases', ':::cologne-access', ':::cologne-walking-routes'].includes(trimmed)) {
+      const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
+      if (end < 0) throw new Error(`Unclosed Cologne guide block: ${trimmed}`);
+      const content = lines.slice(index + 1, end);
+      if (trimmed === ':::cologne-phrases') {
+        const phrases = content.map((row, phraseIndex) => {
+          const [german, translation, clip] = row.split('|').map(value => value.trim());
+          if (!german || !translation || !/^[a-f0-9]{32}$/.test(clip)) {
+            throw new Error(`Invalid Cologne pronunciation row: ${row}`);
+          }
+          const label = `cologne-phrase-${phraseIndex + 1}`;
+          return `<li><strong id="${label}" lang="de">${escapeHtml(german)}</strong><span>${escapeHtml(translation)}</span><audio hidden controls preload="none" aria-labelledby="${label}" data-cologne-audio="${clip}"></audio></li>`;
+        });
+        html.push(`<ul class="cologne-phrases">
+${indent(phrases.join('\n'), 2)}
+</ul>`);
+      } else if (trimmed === ':::cologne-access') {
+        const icons = ['🚆', '🚋', '🅿️'];
+        const cards = content.join('\n').split(/^---$/m).map((card, cardIndex) => {
+          const body = markdownToHtml(card, context).replace(/(<h3[^>]*>)/, `$1<span aria-hidden="true">${icons[cardIndex]}</span> `);
+          return `<div class="bird-profile-card"><div class="bird-card-body">
+${indent(body, 2)}
+</div></div>`;
+        });
+        html.push(`<div class="bird-profile-grid cologne-access">
+${indent(cards.join('\n'), 2)}
+</div>`);
+      } else {
+        const routes = content.map(row => {
+          const [label, ...stops] = row.split('|').map(value => value.trim());
+          return `<div class="cologne-route"><strong>${escapeHtml(label)}</strong><ol>${stops.map(stop => `<li><span>${escapeHtml(stop)}</span></li>`).join('')}</ol></div>`;
+        });
+        html.push(`<div class="article-info-block">
+${indent(routes.join('\n'), 2)}
+</div>`);
+      }
       index = end + 1;
       continue;
     }

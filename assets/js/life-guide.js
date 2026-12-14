@@ -89,6 +89,7 @@
       card.node.hidden = !visible;
     }
     status.textContent = listViews.resultCount(total, matched);
+    grid.hidden = matched === 0;
     empty.hidden = matched !== 0;
     hub.dataset.view = mode;
     listViews.apply(grid, mode, views, button => button.dataset.livingView);
@@ -97,6 +98,12 @@
   form.addEventListener('submit', event => { event.preventDefault(); apply(); });
   q.addEventListener('input', apply);
   period.addEventListener('change', apply);
+  empty.querySelector('[data-living-reset]').addEventListener('click', () => {
+    q.value = '';
+    period.value = 'all';
+    apply();
+    q.focus();
+  });
   views.forEach(button => button.addEventListener('click', () => listViews.setPreference(button.dataset.livingView)));
   for (const event of ['pageshow', 'popstate', 'jconnect:header-filter']) {
     window.addEventListener(event, () => { readLocation(); show(); });

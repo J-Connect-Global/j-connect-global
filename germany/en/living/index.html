@@ -1256,11 +1256,16 @@
 <!-- CONTENT:living-grid:end -->
           </div>
 
-          <p data-living-empty="" hidden="">No articles match your filters.<button type="button" data-living-reset="">Reset filters</button></p>
+          <div class="news-events-empty" data-living-empty="" role="status" hidden="">
+            <h3>No matching articles</h3>
+            <p>Try a broader search or clear the filters.</p>
+            <div class="news-events-empty-actions">
+              <button class="living-reset-button news-events-reset" type="button" data-living-reset="">Clear filters</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-    <nav class="life-destinations" aria-label="Living guide navigation"><a class="life-inline" href="#procedures">Find a guide by topic</a><a href="#travel">Travel &amp; weekend trips</a></nav>
         <section class="jc-section living-section" id="procedures" aria-labelledby="livingProceduresTitle">
           <div class="jc-section-head">
             <div>
@@ -1464,7 +1469,7 @@
 
   <script src="/assets/js/common.js"></script>
 <script src="/assets/js/main.js"></script>
-<script src="/assets/js/life-guide.js?v=20261214-bookmarks" defer=""></script>
+<script src="/assets/js/life-guide.js?v=20261214-empty-state" defer=""></script>
 <script src="/assets/js/social-share.js"></script>
 <script src="/assets/js/en/jc-chat-widget.js?v=20261202b" defer=""></script>
 

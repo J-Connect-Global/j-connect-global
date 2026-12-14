@@ -556,12 +556,20 @@ test('a shared English article opens in a fresh browser and switches back to the
     await expect(shared.locator('html')).toHaveAttribute('lang', 'en');
     await expect(shared.getByRole('heading', { level: 1 })).toHaveText('Aachen Christmas Market: complete guide');
     await expect(shared.locator('.article-edition')).toHaveText('December 2026 edition');
-    const extendedHours = shared.getByRole('row').filter({ hasText: 'Saturday 12 December' });
-    await expect(extendedHours).toHaveCount(1);
-    await expect(extendedHours).toContainText('11:00–22:00: open one hour later than usual');
     await shared.getByRole('button', { name: 'Decline' }).click();
     const back = shared.getByRole('link', { name: '日本語', exact: true });
     await expect(back).toBeInViewport();
+    const schedule = shared.getByRole('tablist', { name: 'Schedule display' });
+    await expect(schedule.getByRole('tab', { name: 'Timeline' })).toHaveAttribute('aria-selected', 'true');
+    await schedule.getByRole('tab', { name: 'Table' }).click();
+    const hours = shared.locator('.market-city-hours');
+    await expect(hours).toBeVisible();
+    const extendedHours = hours.locator('li').filter({ has: shared.locator('time[datetime="2026-12-12"]') });
+    await expect(extendedHours).toHaveCount(3);
+    for (const exception of await extendedHours.all()) {
+      await expect(exception).toContainText('Special hours');
+      await expect(exception).toContainText('11:00–22:00');
+    }
     await back.click();
     await expect(shared).toHaveURL(url => url.pathname === original);
     await expect(shared.locator('html')).toHaveAttribute('lang', 'ja');

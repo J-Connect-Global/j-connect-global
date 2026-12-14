@@ -21,6 +21,7 @@ canonical_url: "/germany/ja/events/europe-christmas-markets-2026/"
 image: "/assets/img/living/europe-christmas-cities-from-nrw.webp"
 image_alt: "ブルージュの歴史的な建物に囲まれたクリスマスマーケット（2017年）"
 image_caption: "ブルージュの歴史的な建物に囲まれたクリスマスマーケット（2017年）"
+official_url: "https://noel.strasbourg.eu/en/homepage"
 official_sources:
   - title: "パリ（2026年12月14日確認）"
     url: "https://parisjetaime.com/evenement/la-magie-de-noel-aux-tuileries-e2680"

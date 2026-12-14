@@ -10,7 +10,7 @@
 
 - 22ページをChromiumで1440、768、320 CSS pxの各幅で表示。基準のケルン日英版を含む72ケースでタイムライン、表、イラストとGoogleマップの各タブ、料理、関連記事、公式情報を比較した。日程表はJavaScript無効でも表示される。比較画像では固定ヘッダーを非表示にし、外部フレームの枠を記録した。
 - 11都市のGoogle My Mapsからログイン不要でKMLを取得できる。全61会場で、一覧と同じ連番、番号別のスタイル、同順の座標を照合した。フランクフルト、ミュンヘン、ノイスの埋め込みURLもブラウザで開いた。ノイス④が初期表示の上端に隠れたため、全都市の座標範囲とフレームの寸法から初期位置・縮尺を算出し、地図と外部リンクの両方に適用した。
-- 変更後の10都市の動画フレームは公開oEmbedと一致した。ケルン英語本番の同じプレーヤーで再生開始を確認した。変更後の全幅における配信先での再生は未検証。
+- 採用した10都市の動画フレームは公開oEmbedと一致した。10本とも公開元で本編の再生を確認し、ケルン英語本番では記事内でも再生を確認した。変更後の記事内で全幅にわたって再生する検証は未実施。
 - `npm run build` と `npm run validate` は合格。PRの標準GitHub Actionsと比較資料へのリンクはPR本文に記載する。
 - [比較画像の抜粋](2026-12-14-christmas-city-guides-comparison.jpg)
 
@@ -174,7 +174,7 @@
 | --- | --- | --- | --- |
 | ケルン | The Lovers Passport | [This is your sign to visit Cologne for Christmas 🎄 This city does not do one Christmas market, it](https://www.youtube.com/watch?v=o-nFPWNyncc) | 動画全編 |
 | デュッセルドルフ | Deana and Phil | [German Christmas Market Tour in Düsseldorf, Germany 🇩🇪](https://www.youtube.com/watch?v=mCIDJuveQZc) | 20–70秒 |
-| アーヘン | A M I G O S E R L E B E N | [50€ Weihnachtsmarkt-Challenge in Aachen! 🎄](https://www.youtube.com/watch?v=8OFzDN_kBKs) | 動画全編 |
+| アーヘン | A M I G O S E R L E B E N | [50€ Weihnachtsmarkt-Challenge in Aachen! 🎄](https://www.youtube.com/watch?v=8OFzDN_kBKs) | 20–65秒 |
 | フランクフルト | Walking Duo | [Magical Christmas Market in Frankfurt 🎄✨](https://www.youtube.com/watch?v=Dy4-cy_f3Ok) | 動画全編 |
 | ニュルンベルク | Silent Atlas Walks | [NUREMBERG, GERMANY 🇩🇪 Christmas Market 2026 at Night &#124; Christkindlesmarkt & Street Food &#124; 4K](https://www.youtube.com/watch?v=QSQ0-5MnIH4) | 0–55秒 |
 | ドレスデン | Silent Atlas Walks | [DRESDEN, GERMANY 🇩🇪 Christmas Market 2026 Opening Night &#124; Striezelmarkt & 3 More Markets &#124; 4K Walk](https://www.youtube.com/watch?v=6KJWgeGWSE0) | 0–55秒 |

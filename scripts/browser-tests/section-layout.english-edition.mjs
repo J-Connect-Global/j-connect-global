@@ -72,6 +72,46 @@ for (const locale of ['ja', 'en']) {
   });
 }
 
+for (const locale of ['ja', 'en']) {
+  for (const [tab, hash, gridId, searchId, emptyId] of [
+    ['articles', '#phrase-library', 'learningArticleGrid', 'articleSearch', 'articleEmpty'],
+    ['roadmap', '#learning-routes', 'learningRouteGrid', 'courseSearch', 'courseStatus']
+  ]) {
+    test(`German ${tab} uses the news empty state and clears its filters (${locale})`, async ({ page }) => {
+      const root = `/germany/${locale}/`;
+      const missing = 'jconnect-no-matching-german-guide';
+      await open(page, root + 'events/');
+      await page.locator('#newsSearch').fill(missing);
+      const newsEmpty = page.locator('[data-news-empty]');
+      await expect(newsEmpty).toBeVisible();
+      const expectedStyles = await emptyStyles(newsEmpty);
+
+      const isArticles = tab === 'articles';
+      await open(page, root + 'learn-german/' + (isArticles ? '?level=A2&period=7' : '') + hash);
+      const filter = page.locator(isArticles ? '#phrasePeriodFilter' : '[data-course-search] select[name="level"]');
+      if (!isArticles) await filter.selectOption('A2');
+      await expect(filter).toHaveValue(isArticles ? '7' : 'A2');
+      const search = page.locator(`#${searchId}`);
+      await search.fill(missing);
+      const empty = page.locator(`#${emptyId}`);
+      const grid = page.locator(`#${gridId}`);
+      await expect(empty.getByRole('heading')).toBeVisible();
+      expect(await emptyStyles(empty)).toEqual(expectedStyles);
+      await expect(empty.getByRole('button')).toHaveCount(1);
+      await expect(grid).toBeHidden();
+
+      await empty.getByRole('button', { name: locale === 'ja' ? '絞り込みを解除' : 'Clear filters' }).click();
+      await expect(search).toHaveValue('');
+      await expect(search).toBeFocused();
+      await expect(filter).toHaveValue(isArticles ? 'all' : '');
+      if (isArticles) await expect(page.locator('#scene-level')).toHaveValue('all');
+      await expect(page).toHaveURL(url => !url.search && url.hash === hash);
+      await expect(empty).toBeHidden();
+      await expect(grid.locator('article:visible').first()).toBeVisible();
+    });
+  }
+}
+
 test('Section titles and shared photo-list preferences agree across editions', async ({ page }) => {
   test.setTimeout(60_000);
   const first = {};

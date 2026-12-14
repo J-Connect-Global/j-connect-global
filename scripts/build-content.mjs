@@ -566,9 +566,15 @@ ${related.length > 5 ? '<a class="reader-pilot-more" href="#reader-related-artic
     </section>` : '';
 
   const beforeText = [hero, introduction, breadPoints, learnStart].filter(Boolean).join('\n');
-  const articleAppendix = illustrated ? [letterCta, relatedSections].filter(Boolean).join('\n') : '';
+  const referencesAfterRelated = item.slug === COLOGNE_MARKET_GUIDE;
+  const articleAppendix = illustrated ? [letterCta, referencesAfterRelated ? '' : relatedSections].filter(Boolean).join('\n') : '';
   const sideColumn = [desktopContents, desktopRelated].filter(Boolean).join('\n');
-  const mainAppendix = [illustrated ? '' : relatedSections, radioFacts, related.length ? renderReaderRelatedFooter(related) : ''].filter(Boolean).join('\n');
+  const mainAppendix = [
+    illustrated || referencesAfterRelated ? '' : relatedSections,
+    radioFacts,
+    related.length ? renderReaderRelatedFooter(related) : '',
+    referencesAfterRelated ? relatedSections : ''
+  ].filter(Boolean).join('\n');
   return `  <main id="main-content" tabindex="-1" class="container article-main article-main--standard illustrated-guide reader-pilot${bread ? ' reader-pilot--bread' : ''}${compactHeader ? ' article-main--compact' : ''}">
     <nav class="reader-crumb" aria-label="パンくずリスト"><a href="/germany/ja/">ホーム</a><span aria-hidden="true">›</span><a href="${escapeAttribute(config.hubUrl)}">${escapeHtml(config.label)}</a>${item.category && item.category !== config.label ? `<span aria-hidden="true">›</span>${escapeHtml(item.category)}` : ''}</nav>
     <div class="reader-layout${illustrated ? '' : ' article-layout'}${!desktopContents ? ' reader-layout--no-toc' : ''}${!desktopRelated ? ' reader-layout--no-related' : ''}">

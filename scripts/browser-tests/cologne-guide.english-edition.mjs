@@ -287,7 +287,9 @@ for (const edition of ['ja', 'en']) {
     await expect(faq.locator('p')).toHaveCount(10);
     expect(await faq.locator('h3').first().evaluate(h3 => getComputedStyle(h3, '::before').color)).toBe('rgb(21, 78, 124)');
     expect(await faq.locator('p').first().evaluate(p => getComputedStyle(p, '::before').color)).toBe('rgb(33, 99, 70)');
-    const sources = page.locator('.cologne-source-grid');
+    const afterRelated = page.locator('#reader-related-articles').locator('xpath=following-sibling::*[1]');
+    await expect(afterRelated).toHaveClass(/cologne-sources/);
+    const sources = afterRelated.locator('.cologne-source-grid');
     const notice = edition === 'ja'
       ? '開催日・会場・プログラムは年により異なるため、参加前に主催者や自治体、交通機関などの公式情報を確認してください。'
       : 'Dates, venues and programmes can change from year to year. Before you set out, check the latest information from the organiser, local authority or transport operator.';

@@ -2443,7 +2443,7 @@ function renderDisclaimer(item) {
   }
 
   if (item.disclaimer_type === 'event') {
-    return item.slug === COLOGNE_MARKET_GUIDE ? '' : `<div class="article-disclaimer">
+    return [COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '' : `<div class="article-disclaimer">
   ${EVENT_NOTICE}
 </div>`;
   }

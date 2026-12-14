@@ -29,6 +29,49 @@ test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
 });
 
+test('Living uses the news empty state and clears search filters within the selected category', async ({ page }) => {
+  const missing = 'jconnect-no-matching-living-article';
+  const category = '住まい';
+  async function emptyStyles(panel) {
+    return panel.evaluate(element => {
+      const box = getComputedStyle(element);
+      const button = getComputedStyle(element.querySelector('button'));
+      return [box.backgroundColor, box.borderRadius, box.padding, box.boxShadow,
+        button.backgroundColor, button.borderRadius, button.minHeight, button.fontWeight];
+    });
+  }
+
+  for (const locale of ['ja', 'en']) {
+    const root = `/germany/${locale}/`;
+    await open(page, root + 'events/');
+    await page.locator('#newsSearch').fill(missing);
+    const newsEmpty = page.locator('[data-news-empty]');
+    await expect(newsEmpty).toBeVisible();
+    const expectedStyles = await emptyStyles(newsEmpty);
+
+    const params = new URLSearchParams({ category, q: missing, period: '7' });
+    await open(page, `${root}living/?${params}`);
+    const livingEmpty = page.locator('[data-living-empty]');
+    const grid = page.locator('[data-living-results]');
+    await expect(livingEmpty.getByRole('heading', {
+      name: locale === 'ja' ? '条件に合う記事はありません' : 'No matching articles'
+    })).toBeVisible();
+    expect(await emptyStyles(livingEmpty)).toEqual(expectedStyles);
+    await expect(grid).toBeHidden();
+    await expect(page.locator('.life-destinations')).toHaveCount(0);
+    await expect(page.locator('#procedures')).toBeVisible();
+
+    await livingEmpty.getByRole('button', { name: locale === 'ja' ? '絞り込みを解除' : 'Clear filters' }).click();
+    const search = page.locator('[data-living-search]');
+    await expect(search).toHaveValue('');
+    await expect(search).toBeFocused();
+    await expect(page.locator('#lifePeriodFilter')).toHaveValue('all');
+    await expect(page).toHaveURL(url => url.searchParams.toString() === `category=${encodeURIComponent(category)}`);
+    await expect(livingEmpty).toBeHidden();
+    await expect(grid.locator('article:visible').first()).toBeVisible();
+  }
+});
+
 test('Section titles and shared photo-list preferences agree across editions', async ({ page }) => {
   test.setTimeout(60_000);
   const first = {};

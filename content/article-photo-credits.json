@@ -3530,12 +3530,12 @@
     },
     {
       "files": [
-        "/assets/images/events/christmas-atlas/zwickau-gluehwein-cups.webp",
-        "/assets/images/events/christmas-atlas/zwickau-gluehwein-cups-768w.webp",
-        "/assets/images/events/christmas-atlas/zwickau-gluehwein-cups-480w.webp"
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups.webp",
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups-768w.webp",
+        "/assets/images/events/christmas-atlas/annaberg-gluehwein-cups-480w.webp"
       ],
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_2H1A2116WI.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsgetr%C3%A4nk_Gl%C3%BChwein...._IMG_8596WI.jpg",
       "author": "Kora27",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -3782,6 +3782,131 @@
       "files": [
         "/assets/images/events/christmas-food/bratwurst-im-broetchen.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_2H1A2116WI.jpg",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/zwickau-market-mugs-2018.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_(hot_mulled_wine)_in_a_glass_with_an_orange_slice_01.jpg",
+      "author": "Wheeler Cowperthwaite",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/red-mulled-wine-orange-2013.webp"
+      ],
+      "source_title": "Glühwein (hot mulled wine) in a glass with an orange slice 01"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt2015Heilbronn11.jpg",
+      "author": "RaveDog; Julian Freyer",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/heilbronn-mulled-wine-mug-2015.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christkindlesmarkt_2023_N%C3%BCrnberg_136.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/nuremberg-christkindlesmarkt-bottles-2023.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roter_Gl%C3%BChwein.jpg",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/dresden-red-mulled-wine-2011.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kieler_Weihnachtsbecher_2009_Fisch.jpg",
+      "author": "Siegbert Brey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/kiel-fish-mug-2009.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feuerzangenbowle_und_Kinderpunsch_im_WikiMUC.jpg",
+      "author": "Amrei-Marie",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/munich-wikimuc-punch-2026.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apfelwein_Geripptes_Bembel.jpg",
+      "author": "Eva K. on Commons / Eva K. on German Wikipedia",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/frankfurt-style-apple-wine-2007.webp"
+      ],
+      "source_title": "Apfelwein Geripptes Bembel"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:131211_Gl%C3%BChwein_Charlottenburg_01.JPG",
+      "author": "BKP",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/berlin-charlottenburg-boots-2011.webp"
+      ],
+      "source_title": "131211 Glühwein Charlottenburg 01"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChweinbecher_1.JPG",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/dresden-striezelmarkt-mugs-photo-2014.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DEU_Gluehweinbechertasse_Mulled_wine_mug_360_MSZ111222.jpg",
+      "author": "Monstourz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-food/braunschweig-mulled-wine-mug-2011.webp"
+      ],
+      "source_title": "DEU Gluehweinbechertasse Mulled wine mug 360 MSZ111222"
     }
   ]
 }

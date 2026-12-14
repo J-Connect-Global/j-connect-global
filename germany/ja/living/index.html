@@ -1259,11 +1259,16 @@
 <!-- CONTENT:living-grid:end -->
           </div>
 
-          <p data-living-empty hidden>条件に合う記事はありません。<button type="button" data-living-reset>条件をリセット</button></p>
+          <div class="news-events-empty" data-living-empty role="status" hidden>
+            <h3>条件に合う記事はありません</h3>
+            <p>条件を少し広げるか、絞り込みを解除してください。</p>
+            <div class="news-events-empty-actions">
+              <button class="living-reset-button news-events-reset" type="button" data-living-reset>絞り込みを解除</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-    <nav class="life-destinations" aria-label="生活ガイド内の移動"><a class="life-inline" href="#procedures">目的別の手続きガイド</a><a href="#travel">観光・週末旅行</a></nav>
         <section class="jc-section living-section" id="procedures" aria-labelledby="livingProceduresTitle">
           <div class="jc-section-head">
             <div>
@@ -1467,7 +1472,7 @@
 
   <script src="/assets/js/common.js"></script>
 <script src="/assets/js/main.js"></script>
-<script src="/assets/js/life-guide.js?v=20261214-bookmarks" defer></script>
+<script src="/assets/js/life-guide.js?v=20261214-empty-state" defer></script>
 <script src="/assets/js/social-share.js"></script>
 <script src="/assets/js/jc-chat-widget.js?v=20261202b" defer></script>
 </body>

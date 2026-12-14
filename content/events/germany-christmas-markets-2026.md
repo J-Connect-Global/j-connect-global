@@ -141,7 +141,7 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 :::photo-gallery
 ![ハート形のレープクーヘンと焼き菓子が並ぶ屋台](/assets/images/events/christmas-market-food-guide-2.webp "ハイデルベルクの菓子屋台。2009年撮影。")
-![冬の街並みが描かれた赤いグリューワインのカップが2つ並ぶ](/assets/images/events/christmas-atlas/zwickau-gluehwein-cups.webp "ツヴィッカウのクリスマスマーケットのグリューワイン。2018年撮影。")
+![鉱夫の絵が入ったグリューワインのカップが木の台に2つ並ぶ](/assets/images/events/christmas-atlas/annaberg-gluehwein-cups.webp "アンナベルク＝ブーフホルツのクリスマスマーケットのグリューワイン。2015年撮影。")
 ![溶けたラクレットチーズをのせたパンとピクルス](/assets/images/events/cologne-food-raclette-ai-20261214.webp "ラクレットチーズのパン（AI生成イメージ）。")
 :::
 

@@ -47,4 +47,32 @@ for (const lang of ['ja', 'en']) {
     await expect(page.locator('#jc-article-image-dialog')).toBeHidden();
     await assertNoHorizontalOverflow(page);
   });
+  test(`${lang} queues clicks before the image viewer has loaded`, async ({ page }) => {
+    let release, requested;
+    const gate = new Promise(resolve => { release = resolve; });
+    const importStarted = new Promise(resolve => { requested = resolve; });
+    await page.route('**/assets/js/article-image-lightbox.js', async route => {
+      requested();
+      await gate;
+      await route.continue();
+    });
+    try {
+      await page.goto(`/germany/${lang}/living/duesseldorf-weekend-trips/`, { waitUntil: 'domcontentloaded' });
+      await importStarted;
+      const lead = page.locator('a.article-inline-image-zoom[href$="/t022-venlo.webp"]');
+      await expect(lead).toHaveAttribute('target', '_blank');
+      await expect(lead).toHaveAttribute('rel', 'noreferrer');
+      const url = page.url();
+      await lead.evaluate(link => link.click());
+      await expect(lead).not.toHaveAttribute('target', '_blank');
+      expect(page.url()).toBe(url);
+      await expect(page.locator('#jc-article-image-dialog')).toBeHidden();
+    } finally {
+      release();
+    }
+    await expect(page.locator('#jc-article-image-dialog')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(page.locator('#jc-article-image-dialog')).toBeHidden();
+  });
+
 }

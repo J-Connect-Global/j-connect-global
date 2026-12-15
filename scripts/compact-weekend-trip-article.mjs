@@ -20,13 +20,18 @@ html = html.replace(/<figure\b[^>]*>[\s\S]*?<\/figure>/g, figure => {
   // Retain the picture wrapper for smaller native originals, which the
   // shared reader caps at their true width.
   if (width >= 960) compact = compact.replace(/<\/?picture>/g, '');
+  // Keep the target attribute until the viewer initializes: common.js
+  // queues early clicks on a.article-inline-image-zoom[target]. The
+  // noreferrer link relation also prevents opener access.
   compact = compact.replace(/<a class="article-inline-image-zoom"[^>]*>/, link =>
     link.replace(/ (?:title|aria-label)="[^"]*"/g, '')
-      .replace(/ target="_blank" rel="noopener noreferrer"/, ''));
+      .replace(/ target="_blank" rel="noopener noreferrer"/, ' target="_blank" rel="noreferrer"'));
   compact = compact.replace(image, image.replace(/ sizes="[^"]+"/, ' sizes="auto,min(840px,100vw)"'));
   return compact.replace(/\n\s*(?=<)/g, '');
 });
 // Drop pretty-print indentation without changing inline word boundaries or
 // the contents of scripts, styles and preformatted examples.
 html = html.replace(/<(script|style|pre|textarea)\b[^>]*>[\s\S]*?<\/\1>|^[ \t]+(?=<)/gm, match => match.startsWith('<') ? match : '');
+// Remove line breaks immediately before block-level HTML elements only.
+html = html.replace(/<(script|style|pre|textarea)\b[^>]*>[\s\S]*?<\/\1>|\n[ \t]*(?=<\/?(?:article|aside|section|div|header|footer|main|nav|h[1-6]|p|ul|ol|li|table|thead|tbody|tr|th|td|figure|figcaption|blockquote|dl|dt|dd)\b)/g, match => match.startsWith('<') ? match : '');
 writeFileSync(file, html);

@@ -1,0 +1,10 @@
+.article-body .travel-atlas--many .christmas-atlas-map svg { max-height: 640px; }
+.article-body .travel-atlas--many .christmas-atlas-map-markers text { font-size: 15px; }
+.travel-spot-number { display: inline-grid; vertical-align: middle; margin-inline-end: .45em; }
+.article-body .travel-atlas [href^="#"] { scroll-margin-top: 8rem; }
+.travel-atlas-labels { fill: #42645e; font: 650 12px system-ui, sans-serif; text-anchor: middle; pointer-events: none; }
+.travel-atlas-origin { fill: #203d4b; stroke: white; stroke-width: 1.5; }
+.travel-atlas-origin-label { fill: #203d4b; paint-order: stroke; stroke: #f1f7f3; stroke-width: 3px; font: 700 13px system-ui, sans-serif; pointer-events: none; }
+@media (max-width: 760px) {
+  .article-body .travel-atlas--many { grid-template-columns: minmax(0, 1fr); }
+}

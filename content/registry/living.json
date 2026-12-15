@@ -4924,8 +4924,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-28",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "home_visible": true,
     "home_order": 110,
@@ -4937,8 +4937,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
     "tags": [
       "クリスマス",
@@ -9884,8 +9884,8 @@
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "canonical_url": "/germany/ja/living/christmas-holiday-medical-care-germany/",
     "tags": [
@@ -9911,8 +9911,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-04"
     },
     "official_sources": [
       {
@@ -9930,6 +9930,10 @@
       {
         "title": "北ライン法定健康保険医協会：デュッセルドルフの当番診療",
         "url": "https://patienten.kvno.de/service/notdienst/duesseldorf"
+      },
+      {
+        "title": "北ライン法定健康保険医協会：2026/27年末年始のオンライン診療",
+        "url": "https://patienten.kvno.de/service/notdienst"
       },
       {
         "title": "連邦公的健康情報：子どもが医師の診察を必要とする場合",
@@ -11506,8 +11510,8 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-12-02",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "canonical_url": "/germany/ja/living/christmas-tree-disposal-nrw/",
     "tags": [
@@ -11527,8 +11531,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-02",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-04"
     },
     "official_sources": [
       {
@@ -11538,6 +11542,14 @@
       {
         "title": "AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）",
         "url": "https://www.awista-kommunal.de/weihnachtsbaum"
+      },
+      {
+        "title": "AWISTA Kommunal｜2027年の住所別回収日が公開",
+        "url": "https://www.awista-kommunal.de/aktuelles/abfallkalender-2027-verteilung-hat-begonnen-termine-fuer-2027-sind-online"
+      },
+      {
+        "title": "AWISTA Kommunal｜住所別回収カレンダー",
+        "url": "https://www.awista-kommunal.de/abfallkalender"
       },
       {
         "title": "AWB Köln｜クリスマスツリーの回収・持込方法",

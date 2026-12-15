@@ -15679,6 +15679,32 @@
       "files": [
         "/assets/images/living/weekend-travel-33-06.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kleingartenanlage_N%C3%BCtzenberg_Schrebergarten.jpg",
+      "author": "Norbert Sdunzik",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/kleingarten-nuetzenberg-wuppertal-2008-commons.webp",
+        "/assets/images/events/kleingarten-nuetzenberg-wuppertal-2008-commons-768w.webp",
+        "/assets/images/events/kleingarten-nuetzenberg-wuppertal-2008-commons-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hauptstra%C3%9Fe_Illingen_Teilst%C3%BCck_(2023-10-22)_01.jpg",
+      "author": "© Simon Mannweiler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/sunday-shopping-street-illingen-2023-commons.webp",
+        "/assets/images/events/sunday-shopping-street-illingen-2023-commons-768w.webp",
+        "/assets/images/events/sunday-shopping-street-illingen-2023-commons-480w.webp"
+      ]
     }
   ]
 }

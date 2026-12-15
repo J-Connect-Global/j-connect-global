@@ -947,8 +947,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "子連れ",
       "デュッセルドルフ",
@@ -969,27 +969,47 @@
     ],
     "official_sources": [
       {
-        "title": "Düsseldorf市：Nordpark",
+        "title": "デュッセルドルフ市｜北公園の水景と遊び場",
         "url": "https://www.duesseldorf.de/stadtgruen/park/nordpark"
       },
       {
-        "title": "Düsseldorf市：日本庭園",
+        "title": "市の園内案内図（PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/Amt68/gartenamt/pdf/parks/nordpark_orientierung.pdf"
+      },
+      {
+        "title": "デュッセルドルフ市｜1937年の博覧会と北公園の歴史",
+        "url": "https://www.duesseldorf.de/stadtgruen/park/nordpark/reichsausstellung"
+      },
+      {
+        "title": "デュッセルドルフ市｜日本庭園の設計と寄贈の経緯",
         "url": "https://www.duesseldorf.de/stadtgruen/park/nordpark/japanischer-garten"
       },
       {
-        "title": "Aquazoo：来館案内",
-        "url": "https://www.duesseldorf.de/int/aquazoo-loebbecke-museum/plan-your-visit"
+        "title": "アクアズー公式｜開館日・入館枠・料金・設備",
+        "url": "https://aquazoo-duesseldorf.de/besuchen"
       },
       {
-        "title": "Düsseldorf市：水遊び場",
-        "url": "https://www.duesseldorf.de/stadtgruen/spielplaetze/wasserspielplaetze"
+        "title": "デュッセルドルフ市｜2026年7月の料金改定と任意の寄付",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/moderate-preisanpassung-und-neue-angebote-im-aquazoo-loebbecke-museum"
       },
       {
-        "title": "Rheinbahn：バリアフリー",
+        "title": "アクアズー公式｜常設展と360度ツアー",
+        "url": "https://aquazoo-duesseldorf.de/ausstellungen"
+      },
+      {
+        "title": "アクアズーの館内図（PDF）",
+        "url": "https://aquazoo-duesseldorf.de/media/2026/7/31/92c9841f-f285-4249-86f5-1de93f3ada4a/rundgang-aquazoo-infos.pdf"
+      },
+      {
+        "title": "アクアズー公式｜館内規則（PDF）",
+        "url": "https://aquazoo-duesseldorf.de/media/download/521"
+      },
+      {
+        "title": "ラインバーン｜段差のない乗降と駅の設備",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
       },
       {
-        "title": "Rheinbahn：路線図",
+        "title": "ラインバーン｜路線図",
         "url": "https://www.rheinbahn.de/fahren/verbindungen/netzplaene"
       }
     ],
@@ -997,8 +1017,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -1019,14 +1039,14 @@
     "title": "子連れケルン｜ライン公園と屋内施設で街を楽しむ",
     "slug": "cologne-family-trip",
     "category": "観光",
-    "summary": "子どもとケルンを訪れる家庭向けに、ライン公園、動物園、市立博物館を遊びと文化の両面から紹介。年齢や天候に合う一日の考え方を案内します。",
+    "summary": "子連れでケルンへ。ライン公園の遊び場、動物園の餌やり、市立博物館の街の模型を、中央駅からの行き方、料金、雨天時の切り替え方で比べます。",
     "url": "/germany/ja/living/cologne-family-trip/",
     "markdown_path": "/content/living/cologne-family-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "子連れ",
       "ケルン",
@@ -1047,36 +1067,72 @@
     ],
     "official_sources": [
       {
-        "title": "Stadt Köln：Rheinpark",
-        "url": "https://www.stadt-koeln.de/artikel/05321/index.html"
+        "title": "ケルン市｜ライン公園の遊び場と歴史（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/rheinpark"
       },
       {
-        "title": "Stadt Köln：公共トイレ",
+        "title": "ケルン市｜ライン公園への行き方と利用条件（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/adresse-erreichbarkeit-rheinpark"
+      },
+      {
+        "title": "ケルン市｜公共トイレの場所と利用時間（2026年12月15日確認）",
         "url": "https://www.stadt-koeln.de/artikel/01841/index.html"
       },
       {
-        "title": "Kölner Zoo：来園案内",
-        "url": "https://koelnerzoo.de/besuch"
+        "title": "ケルン交通局｜150番バスの停留所（2026年12月15日確認）",
+        "url": "https://www.kvb.koeln/haltestellen/showline/51/150/"
       },
       {
-        "title": "Kölner Seilbahn：運行案内",
+        "title": "ケルン交通局｜段差を避ける路線図とエレベーターの稼働状況（2026年12月15日確認）",
+        "url": "https://www.kvb.koeln/service/barrierefreiheit.html"
+      },
+      {
+        "title": "ケルンのロープウェイ｜運行案内（2026年12月15日確認）",
         "url": "https://www.koelner-seilbahn.de/fahrten.html"
       },
       {
-        "title": "Kölnisches Stadtmuseum：見学案内",
-        "url": "https://museenkoeln.de/portal/Die-neue-Dauerausstellung-ndash-KoeLN-NEU-ERZaeHLT"
+        "title": "ケルン動物園｜開園時間・入園料・餌やり・アクセス（2026年12月15日確認）",
+        "url": "https://koelnerzoo.de/besuch/"
       },
       {
-        "title": "KVB：バリアフリー",
-        "url": "https://www.kvb.koeln/service/barrierefreiheit.html"
+        "title": "ケルン動物園｜オンライン変動料金の仕組み（2026年12月15日確認）",
+        "url": "https://koelnerzoo.de/article/eintrittspreise/"
+      },
+      {
+        "title": "ケルン動物園｜園内規則・ベビーカー（PDF）（2026年12月15日確認）",
+        "url": "https://www.koelnerzoo.de/images/pdf/zoo-ordnung.pdf"
+      },
+      {
+        "title": "ケルン動物園｜開園の歴史と動物の展示施設（PDF）（2026年12月15日確認）",
+        "url": "https://koelnerzoo.de/images/pdf/pressemappe/Faktenblatt_Website_neu.pdf"
+      },
+      {
+        "title": "ケルン市立博物館｜開館時間と冬の休館日（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/besuchen/oeffnungszeiten/"
+      },
+      {
+        "title": "ケルン市立博物館｜チケットと来館者入口（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/besuchen/tickets-anfahrt/"
+      },
+      {
+        "title": "ケルン市立博物館｜常設展示の見どころと所要時間（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/ausstellung/dauerausstellung/"
+      },
+      {
+        "title": "ケルン市立博物館｜入口・エレベーター・トイレ（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/besuchen/museum-fur-alle/"
+      },
+      {
+        "title": "ケルン市立博物館｜旧洋品店から博物館へ（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/ausstellung/neuer-standort/"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-18"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -1090,7 +1146,9 @@
       "durations": [
         "day"
       ]
-    }
+    },
+    "image": "/assets/img/living/cologne-family-trip.webp",
+    "image_alt": "ケルンのライン公園の芝生と園路、対岸の大聖堂（2006年撮影）"
   },
   {
     "id": "T009",
@@ -8366,7 +8424,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2026-12-21"
     },
     "published": true,
@@ -8375,7 +8433,7 @@
     "summary": "NRWで冬景色を楽しむ4コース。デュイスブルクの工場夜景、ドラッヘンフェルスの登山鉄道、アイフェル国立公園の湖、カーラー・アステンを、交通・駐車場・費用・子どもと歩く距離で比較します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/nrw-winter-scenic-day-trips/",
     "tags": [
       "冬の日帰り",
@@ -8383,7 +8441,7 @@
       "NRW",
       "冬景色"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "nrw-nature-relax-guide",
       "rhine-river-relax-guide",

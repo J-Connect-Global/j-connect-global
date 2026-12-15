@@ -1,3 +1,4 @@
+import { guideMedia } from './guide-media.mjs';
 import fs from 'node:fs';
 import { headerNavigation } from './header-navigation.mjs';
 import path from 'node:path';
@@ -32,7 +33,7 @@ function main() {
     const url = fileToUrl(relPath);
     const page = pagesByUrl.get(url);
     const html = fs.readFileSync(file, 'utf8');
-    const nextHtml = applyCanonicalLayout(html, url, page);
+    const nextHtml = guideMedia(applyCanonicalLayout(html, url, page), url);
 
     if (nextHtml !== html) {
       fs.writeFileSync(file, nextHtml, 'utf8');

@@ -1,0 +1,26 @@
+import fs from 'node:fs';
+
+const guides = JSON.parse(fs.readFileSync(new URL('../content/guide-media.json', import.meta.url), 'utf8'));
+
+// Apply only to opted-in articles. Keep existing Markdown, translated content and
+// source links available without scripting. Old fragments remain valid bookmarks.
+export function guideMedia(html, url) {
+  const guide = guides[url];
+  if (!guide || html.includes('data-guide-media')) return html;
+  for (const [old, target] of Object.entries(guide.aliases ?? {})) {
+    if (html.includes(`id="${old}"`)) continue;
+    const heading = new RegExp(`<h[23][^>]* id="${target}"[^>]*>`);
+    if (!heading.test(html) || !/^[\p{L}\p{N}-]+$/u.test(old)) throw Error(`Invalid section alias on ${url}: ${old}`);
+    html = html.replace(heading, match => match + `<span class="article-anchor-alias" id="${old}" aria-hidden="true"></span>`);
+  }
+  if (guide.map && (!html.includes(`src="${guide.map}"`) || !html.includes('class="article-heading-map"'))) {
+    throw Error('Missing guide map or destination links on ' + url);
+  }
+  if (guide.map) html = html.replaceAll('class="article-heading-with-map"', 'class="venue-heading article-heading-with-map"');
+  const styles = ['cologne-venue-gallery', ...(guide.map ? ['cologne-market-visit', 'christmas-guide-venues'] : []), 'guide-media'];
+  const links = styles.map(name => `  <link rel="stylesheet" href="/assets/css/${name}.css">`).join('\n');
+  // Use the same apostrophe entity as the photo credit catalogue for author names.
+  return html.replaceAll('&#039;', '&#39;').replace('</head>', `${links}
+  <script defer src="/assets/js/guide-media.js" data-guide-media="${guide.map || ''}"></script>
+</head>`);
+}

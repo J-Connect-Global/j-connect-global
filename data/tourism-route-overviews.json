@@ -685,7 +685,7 @@
     {
       "slug": "cologne-family-trip",
       "title": "ケルン家族旅行の基本ルート",
-      "alt": "子連れ向けにKöln Hauptbahnhof、大聖堂、休憩場所、ライン川沿いを結ぶ観光案内図",
+      "alt": "ライン川東岸の①ライン公園、西岸の②動物園と③市立博物館、中央駅と大聖堂の位置関係",
       "nodes": [
         {
           "id": "arrival",
@@ -710,7 +710,7 @@
         {
           "id": "indoor",
           "label": "Kölnisches Stadtmuseum",
-          "note": "雨天・乳幼児",
+          "note": "雨天は中央駅側で選ぶ",
           "x": 110,
           "y": 430,
           "optional": true,
@@ -736,35 +736,26 @@
           "park"
         ]
       ],
-      "optionalEdges": [
-        [
-          "park",
-          "indoor"
-        ],
-        [
-          "park",
-          "zoo"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/cologne-family-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
         "verified_at": "2026-07-22",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "原稿の地点と概略図の東西・南北を照合。道順や距離を示すものではありません。"
       },
       "asset": "/assets/images/living/cologne-family-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "家族向けケルン短時間ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "①だけがライン川の東岸。中央駅から③へは川を渡りません。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "copenhagen-weekend-trip",
@@ -992,57 +983,53 @@
     {
       "slug": "duesseldorf-family-trip",
       "title": "デュッセルドルフ家族外出の基本ルート",
-      "alt": "子連れ向けに日本人街、Hofgarten、旧市街、ライン川沿いを結ぶ観光案内図",
+      "alt": "停留所の西にある①北公園の水盤、②日本庭園と③アクアズーの位置関係",
       "nodes": [
         {
           "id": "arrival",
           "label": "Nordpark/Aquazoo駅",
           "note": "到着・帰路",
-          "x": 710,
-          "y": 196.9,
-          "latitude": 51.2565018,
-          "longitude": 6.7555763,
-          "source": "https://www.openstreetmap.org/way/161776029"
+          "x": 680,
+          "y": 305,
+          "latitude": 51.256468,
+          "longitude": 6.755659,
+          "source": "https://www.openstreetmap.org/node/34233948"
         },
         {
           "id": "aquazoo",
           "label": "Aquazoo",
           "note": "屋内アンカー",
-          "x": 390.3,
-          "y": 202.5,
-          "latitude": 51.2564928,
-          "longitude": 6.7496195,
-          "source": "https://www.openstreetmap.org/node/672754483"
+          "x": 377,
+          "y": 274,
+          "latitude": 51.25651,
+          "longitude": 6.749814,
+          "source": "https://www.openstreetmap.org/node/5468662275"
         },
         {
           "id": "park",
-          "label": "Nordpark",
-          "note": "短い舗装ルート",
-          "x": 346.4,
-          "y": 120,
-          "latitude": 51.2566258,
-          "longitude": 6.7488009,
-          "source": "https://www.openstreetmap.org/way/38155856"
+          "label": "Nordpark · Wasserachse",
+          "note": "水盤",
+          "x": 493,
+          "y": 212,
+          "latitude": 51.257714,
+          "longitude": 6.752229,
+          "source": "https://www.openstreetmap.org/way/135697707"
         },
         {
           "id": "garden",
           "label": "日本庭園",
           "note": "余力がある場合",
-          "x": 110,
-          "y": 241.7,
+          "x": 125,
+          "y": 280,
           "optional": true,
-          "latitude": 51.2564295,
-          "longitude": 6.7443959,
+          "latitude": 51.256503,
+          "longitude": 6.744559,
           "source": "https://www.openstreetmap.org/way/455973746"
         }
       ],
       "edges": [
         [
           "arrival",
-          "aquazoo"
-        ],
-        [
-          "aquazoo",
           "park"
         ]
       ],
@@ -1050,27 +1037,35 @@
         [
           "park",
           "garden"
+        ],
+        [
+          "garden",
+          "aquazoo"
+        ],
+        [
+          "arrival",
+          "aquazoo"
         ]
       ],
       "illustration": {
         "asset": "/assets/images/living/duesseldorf-family-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "原稿の地点と概略図の東西・南北を照合。道順や距離を示すものではありません。"
       },
       "asset": "/assets/images/living/duesseldorf-family-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "家族向けデュッセルドルフ公園・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "右端のＵが北公園の停留所。日本庭園は公園の西側にあります。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "hamburg-weekend-trip",

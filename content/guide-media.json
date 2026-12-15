@@ -1,0 +1,39 @@
+{
+  "/germany/ja/living/nrw-winter-scenic-day-trips/": {
+    "map": "/assets/images/living/nrw-winter-scenic-day-trips-guide-map-v2.webp",
+    "sources": [
+      "https://www.landschaftspark.de/besucherinformationen/anfahrt/",
+      "https://commons.wikimedia.org/wiki/Category:Railway_station_K%C3%B6nigswinter_Drachenfelsbahn",
+      "https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/wilder-kermeter/",
+      "https://www.winterberg.de/strecke-detail/kahler-asten-winterwanderweg/"
+    ],
+    "aliases": {
+      "冬の日帰り先を-見たい景色と歩く距離で選ぶ": "冬の日帰り先を-天気と歩く距離で選ぶ",
+      "デュイスブルク北景観公園-薄暮から始める-製鉄所の夜景散歩": "1-デュイスブルク北景観公園-明るいうちに見た高炉を夜にもう一度",
+      "ドラッヘンフェルス-登山鉄道でライン川を見晴らす": "2-ドラッヘンフェルス-登山鉄道でライン川を見晴らす",
+      "アイフェル国立公園-森の先にルール湖が広がるヒルシュライ": "3-アイフェル国立公園-森を歩いてヒルシュライからルール湖を望む",
+      "カーラー-アステン-雪が降った日に訪ねたいザウアーラントの高原": "4-カーラー-アステン-山頂の雪と視界を確かめて高原へ"
+    }
+  },
+  "/germany/ja/living/duesseldorf-family-trip/": {
+    "map": "/assets/images/living/duesseldorf-family-trip-guide-map-v2.webp",
+    "aliases": {
+      "北公園は街が自然を設計した場所": "1-北公園-水が描くアーチの先へ",
+      "日本庭園は日独交流の記憶": "2-日本庭園-池の向こうに石灯籠を探す",
+      "水族館-自然博物館は-水の中-から生態系を見る": "3-アクアズー-上から見た魚を-今度は横から",
+      "公園と博物館を同じ日にする意味": "今日はどこから-天気と帰る時間で選ぶ",
+      "年齢による楽しみ方": "ベビーカーと休憩-入館前に済ませたいこと",
+      "中心部とは違うデュッセルドルフ": "まとめ",
+      "交通-利用情報で必要なこと": "入館枠と料金-家族券が安くなるのは何人から"
+    }
+  },
+  "/germany/ja/living/cologne-family-trip/": {
+    "map": "/assets/images/living/cologne-family-trip-guide-map-v2.webp",
+    "aliases": {
+      "ライン公園は戦後の都市が作った余白": "1-ライン公園-すべり台の向こうに大聖堂を探す",
+      "動物園は-珍しい動物-だけを見ない": "2-ケルン動物園-泳ぎ方を見比べるなら午前中に",
+      "市立博物館で日常から歴史へ入る": "3-ケルン市立博物館-模型と絵で違う大聖堂の形",
+      "日本語話者が感じるケルンの多文化性": "子どもの目線で見るケルン"
+    }
+  }
+}

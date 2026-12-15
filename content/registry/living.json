@@ -5071,14 +5071,14 @@
     "slug": "liability-household-insurance-germany",
     "title": "ドイツの個人賠償責任保険と家財保険｜入るべき理由・補償額の目安・選び方",
     "category": "お金・税金",
-    "summary": "ドイツでは、他人にけがをさせたり物を壊したりしたときの賠償に上限がありません。個人賠償責任保険（Privathaftpflicht）は消費者センターが「全員に必須」とする保険で、年数十ユーロから入れます。補償額の目安、家財保険が必要な人、日本の保険との違いを整理しました。",
+    "summary": "ドイツの個人賠償責任保険と家財保険を、補償額、賃貸住宅の損害、鍵の紛失、子ども、家財評価、自然災害の追加補償まで実用的に比較します。",
     "url": "/germany/ja/living/liability-household-insurance-germany/",
     "markdown_path": "/content/living/liability-household-insurance-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-11-14",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 112,
@@ -5090,8 +5090,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：補償額1,000万ユーロ以上の推奨、自己負担なしの推奨、家財の650ユーロ/平方メートルの目安を消費者センターで確認、民法第823条を確認。確認できない保険料の相場（年50〜80ユーロ）を削除",
-      "last_reviewed_at": "2026-11-14",
-      "next_review_due": "2027-10-29"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-06-15"
     },
     "tags": [
       "保険",
@@ -5350,14 +5350,14 @@
     "slug": "drivers-license-japan-germany",
     "title": "日本の運転免許とドイツ｜ドイツの免許への切り替え（試験なし）と、海外にいる間の日本の免許の期限切れ",
     "category": "交通・車",
-    "summary": "日本の運転免許は、ドイツで試験を受けずにドイツの免許に切り替えられます。住み始めてから6か月は、日本の免許とドイツ語訳で運転できます。海外にいる間に日本の免許が切れた場合も、帰国後の手続きで試験が免除されることがあります。両方の手続きを整理しました。",
+    "summary": "日本の運転免許で運転できる6か月の起算点、翻訳、試験なしのドイツ免許切替、自治体ごとの必要書類と処理期間、日本の免許が失効した場合の手続きを整理します。",
     "url": "/germany/ja/living/drivers-license-japan-germany/",
     "markdown_path": "/content/living/drivers-license-japan-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-11-14",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 116,
@@ -5369,8 +5369,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：運転免許規則第29条（6か月）、別表11（日本はすべての車種で試験なし）、警察庁資料（3年以内・帰国後1か月以内の試験免除）を確認。外国免許を持つ人は失効期間を問わず試験免除になる点（道路交通法第97条の2第3項）を追記。図の説明は旧のまま（要更新）",
-      "last_reviewed_at": "2026-11-14",
-      "next_review_due": "2027-10-29"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-06-15"
     },
     "tags": [
       "運転免許",
@@ -5722,14 +5722,14 @@
     "slug": "overseas-voting-japan",
     "title": "ドイツから日本の選挙に投票する（在外選挙）｜在外選挙人名簿の登録と、3つの投票方法",
     "category": "役所・滞在",
-    "summary": "ドイツに住む日本人も、国政選挙に投票できます。そのためには、先に「在外選挙人名簿」への登録が必要で、登録には時間がかかります。出国前と出国後の申請のしかた、在外選挙人証、在外公館・郵便・日本国内での3つの投票方法をまとめました。",
+    "summary": "ドイツから日本の国政選挙へ投票するための在外選挙人名簿登録、必要書類、3か月の居住確認、在外公館・郵便・日本国内の投票方法、住所変更を整理します。",
     "url": "/germany/ja/living/overseas-voting-japan/",
     "markdown_path": "/content/living/overseas-voting-japan.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 121,
@@ -5741,8 +5741,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：在外選挙人名簿の2つの申請方法、3か月以上の居住で登録、出国前申請の期間、3つの投票方法を総務省で確認。外務省のページはこの環境から未確認",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-10-29"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-06-15"
     },
     "tags": [
       "在外選挙",
@@ -5776,6 +5776,18 @@
       {
         "title": "在デュッセルドルフ日本国総領事館：在外選挙",
         "url": "https://www.dus.emb-japan.go.jp/itpr_ja/k_election.html"
+      },
+      {
+        "title": "外務省：在外公館等投票",
+        "url": "https://www.mofa.go.jp/mofaj/toko/senkyo/vote1.html"
+      },
+      {
+        "title": "外務省：郵便等投票",
+        "url": "https://www.mofa.go.jp/mofaj/toko/senkyo/vote2.html"
+      },
+      {
+        "title": "外務省：日本国内における投票",
+        "url": "https://www.mofa.go.jp/mofaj/toko/senkyo/vote3.html"
       }
     ],
     "image_alt": "投票箱に投票用紙を入れる手元",

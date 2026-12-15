@@ -90,6 +90,9 @@
       const img = figure.querySelector('a.article-inline-image-zoom img[srcset]');
       if (!img) continue;
       const columns = figure === lead ? 1 : Math.min(4, others.length);
+      if (figure !== lead && columns === 1) {
+        img.style.aspectRatio = `auto ${img.getAttribute('width')} / ${img.getAttribute('height')}`;
+      }
       img.sizes = columns === 1
         ? '(max-width: 760px) calc(100vw - 24px), min(960px, 100vw)'
         : `auto, min(${Math.ceil(960 / columns)}px, ${100 / columns}vw)`;

@@ -6,7 +6,7 @@
   const english = document.documentElement.lang === 'en';
 
   if (!reader.querySelector('.cologne-sources') &&
-      reader.querySelector('section.official-source-section, .article-body > h2[id^="公式情報"], a.article-inline-image-zoom picture source')) {
+      reader.querySelector('section.official-source-section, .article-body > h2[id^="公式情報"], a.article-inline-image-zoom picture img')) {
     try {
       const { enhanceReader } = await import('/assets/js/reader-sources.js');
       enhanceReader(reader, english);

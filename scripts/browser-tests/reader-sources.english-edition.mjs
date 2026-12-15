@@ -33,4 +33,14 @@ for (const lang of ['ja', 'en']) {
     await expect(sources).toContainText('2026');
     await assertNoHorizontalOverflow(page);
   });
+
+  test(`${lang} never stretches a small original across the bread gallery`, async ({ page }) => {
+    await openRoute(page, `/germany/${lang}/events/columns/german-bread-culture/`);
+    const photo = page.locator('.guide-gallery img[src$="c003-martin-weckmann.webp"]');
+    await photo.scrollIntoViewIfNeeded();
+    await photo.evaluate(img => img.decode());
+    await expect(photo).toBeVisible();
+    await expect.poll(() => photo.evaluate(img => img.clientWidth <= Number(img.getAttribute('width')))).toBe(true);
+    await assertNoHorizontalOverflow(page);
+  });
 }

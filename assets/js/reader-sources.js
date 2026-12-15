@@ -1,7 +1,13 @@
 // Group publisher links without changing the original targets or inline notes.
 export function enhanceReader(reader, english) {
-  for (const img of reader.querySelectorAll('.article-body a.article-inline-image-zoom picture img[srcset]')) {
-    if (img.closest('.guide-map') || /[-/]map[-.]/.test(img.src)) continue;
+  for (const img of reader.querySelectorAll('.article-body a.article-inline-image-zoom picture img')) {
+    if (img.closest('.guide-map') || /[-/]map[-.]|\.svg$/.test(img.src)) continue;
+    const width = Number(img.getAttribute('width'));
+    if (width > 0 && width < 960) {
+      const link = img.closest('a');
+      link.style.maxWidth = width + 'px';
+      link.style.marginInline = 'auto';
+    }
     // A single, fixed-width <source> wins over the density-aware img.srcset.
     // Only remove identical resize candidates, never a separate crop or format.
     const candidates = img.srcset.split(',').map(item => item.trim().split(/\s+/)[0]);
@@ -38,6 +44,15 @@ export function enhanceReader(reader, english) {
       if (host === 'int.bahn.de') return english ? 'International trains from Germany' : 'ドイツ発の国際列車';
       if (['ns.nl', 'b-europe.com'].includes(host)) return english ? 'Netherlands and Belgium' : 'オランダ・ベルギー';
       if (['mobiliteit.lu', 'sncf-connect.com'].includes(host)) return english ? 'Luxembourg and France' : 'ルクセンブルク・フランス';
+    }
+    // Prefer the publisher already named in a bilingual source label. Keep
+    // the complete accessible name when the card heading carries that prefix.
+    const text = link.textContent.trim();
+    const parts = text.match(/^(.{2,52}?)(?:｜|：|: | [•–—] )(.+)$/);
+    if (parts && !link.childElementCount && !link.hasAttribute('aria-label') && !/^\d+$/.test(parts[1])) {
+      link.setAttribute('aria-label', text);
+      link.textContent = parts[2].trim();
+      return parts[1].trim().replace(/^www\./, '');
     }
     return host || (english ? 'References' : '参考資料');
   }

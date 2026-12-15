@@ -13809,6 +13809,152 @@
         "/assets/images/living/t022-nancy-768w.webp",
         "/assets/images/living/t022-nancy-480w.webp"
       ]
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-munsterplatz-church-2017.webp",
+        "/assets/images/events/neuss-gallery-munsterplatz-church-2017-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss_Muensterplatz_Quirinus_a.jpg",
+      "author": "JiriMatejicek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-munsterplatz-carillon-2017.webp",
+        "/assets/images/events/neuss-gallery-munsterplatz-carillon-2017-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss_Vogthaus_carillon.jpg",
+      "author": "JiriMatejicek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-konvent-sebastianus-2010.webp",
+        "/assets/images/events/neuss-gallery-konvent-sebastianus-2010-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss_StSebastianus_v_N.jpg",
+      "author": "Beckstet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-konvent-city-wall-2024.webp",
+        "/assets/images/events/neuss-gallery-konvent-city-wall-2024-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-05-31_08-53-18_Alte_Stadtmauer_zwischen_Neumarkt_und_M%C3%BCnsterschule_in_Neuss.jpg",
+      "author": "Paintdog",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-freithof-square-2025.webp",
+        "/assets/images/events/neuss-gallery-freithof-square-2025-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2025-03-25_07-44-56_Blick_%C3%BCber_den_Freithof_in_Richtung_M%C3%BCnsterplatz.jpg",
+      "author": "Paintdog",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-freithof-fountain-2018.webp",
+        "/assets/images/events/neuss-gallery-freithof-fountain-2018-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brunnen_in_Neuss.jpg",
+      "author": "Tischgenosse",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-freithof-zeughaus-2010.webp",
+        "/assets/images/events/neuss-gallery-freithof-zeughaus-2010-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss_Zeughaus_v_W.JPG",
+      "author": "Beckstet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-furth-st-josef-2015.webp",
+        "/assets/images/events/neuss-furth-st-josef-2015-480w.webp",
+        "/assets/images/events/neuss-furth-st-josef-2015-768w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Josef_(Neuss)_(3).jpg",
+      "author": "Chris06",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-furth-church-2012.webp",
+        "/assets/images/events/neuss-gallery-furth-church-2012-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kirche_St._Josef_in_Neuss-Furth_-_panoramio.jpg",
+      "author": "Edgar El",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "modifications": "縮小・WebP変換。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-racecourse-tribune-2023.webp",
+        "/assets/images/events/neuss-racecourse-tribune-2023-480w.webp",
+        "/assets/images/events/neuss-racecourse-tribune-2023-768w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss-Rennbahn-Tribuene.jpg",
+      "author": "Solches",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-rennbahn-stables-2023.webp",
+        "/assets/images/events/neuss-gallery-rennbahn-stables-2023-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss-alte-Stallung-Rennbahnpark-2023.jpg",
+      "author": "Solches",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
+    },
+    {
+      "files": [
+        "/assets/images/events/neuss-gallery-rennbahn-park-2021.webp",
+        "/assets/images/events/neuss-gallery-rennbahn-park-2021-480w.webp"
+      ],
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neuss_(DE),_Rennbahnpark_--_2021_--_8091.jpg",
+      "author": "Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。"
     }
   ]
 }

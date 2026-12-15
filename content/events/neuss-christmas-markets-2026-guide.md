@@ -8,7 +8,7 @@ city: "ノイス"
 location: "ミュンスター広場、アム・コンヴェント、フライトホーフ、ノイス北部、競馬場公園"
 event_date: "2026-11-14〜2027-01-06"
 published_at: "2026-11-23"
-updated_at: "2026-12-09"
+updated_at: "2026-12-15"
 last_verified: "2026-12-07"
 next_review: "2026-12-18"
 summary: "2026年12月更新。ノイスのクリスマスマーケット5会場を番号地図・写真とAIイラストで詳しく紹介。①②の中心街、終了済み③④、週末限定⑤の営業時間、料理、家族向け体験、モデルコース、写真撮影年を整理。"
@@ -71,8 +71,6 @@ disclaimer_type: "event"
 
 *出典：ノイス市の[公式一覧](https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026)（2026年12月4日更新、12月14日再確認）。④の曜日別時間と⑤の週末限定営業を確認しました。*
 
-![クリスマスマーケットの焼きソーセージやナッツ、温かい飲み物](/assets/images/events/neuss-christmas-markets-2026-guide-scene-20261202.webp "AI生成の編集イメージ。クリスマスマーケットの焼きソーセージやナッツ、温かい飲み物。")
-
 ## どの会場に行くべき？目的別おすすめ
 
 :::article-info
@@ -108,11 +106,15 @@ disclaimer_type: "event"
 
 ### 会場別ガイド：地図①〜⑤の順番で紹介
 
-
+①の市場写真は2007年の記録です。②〜⑤は転載条件を確認できた会場・周辺施設の実写真を掲載していますが、2026年の開催中の写真ではありません。現在の屋台や装飾は主催者の写真・案内でご確認ください。
 
 ### ① ミュンスター広場（Münsterplatz）｜大聖堂を望む王道のマーケット [Google マップ](https://www.google.com/maps/search/?api=1&query=51.1991611,6.6925194)
 
-![2007年にミュンスター広場で開催されたクリスマスマーケットの実写](/assets/images/events/neuss-muensterplatz-market-2007.webp "実写真・2007年12月撮影。作者：Helmut Wessels（Confessio）、Public Domain。2026年の屋台配置を示す写真ではありません。")
+:::market-venue-gallery
+![ミュンスター広場のクリスマスマーケット（2007年撮影）](/assets/images/events/neuss-muensterplatz-market-2007.webp "会場の実写真：2007年12月、ミュンスター広場のクリスマスマーケット。2026年の屋台配置ではありません。")
+![ミュンスター広場から望むクィリヌス教会](/assets/images/events/neuss-gallery-munsterplatz-church-2017.webp "会場の周辺風景：ミュンスター広場とクィリヌス教会（2017年5月撮影）。")
+![ミュンスター広場10–12番地のカリヨン](/assets/images/events/neuss-gallery-munsterplatz-carillon-2017.webp "会場の周辺風景：広場沿いのカリヨン（2017年5月撮影）。")
+:::
 
 会場の見どころは、ロマネスク建築のクィリヌス教会を背景にした冬の風景です。教会の現存建物は1209年に着工し、1741年の落雷後には特徴的なドームが造られました。街の歴史を感じながら、屋台で飲み物や贈り物を探せる中心街の定番スポットです。写真は2007年の記録で、今年の装飾や出店内容を保証するものではありません。
 
@@ -120,29 +122,59 @@ disclaimer_type: "event"
 
 ### ② アム・コンヴェント（Am Konvent）｜年明け1月6日まで [Google マップ](https://www.google.com/maps/search/?api=1&query=51.2001129,6.6902299)
 
+:::market-venue-gallery
+![アム・コンヴェントの近くにある聖セバスティアヌス教会](/assets/images/events/neuss-gallery-konvent-sebastianus-2010.webp "周辺の街並み：会場近くの聖セバスティアヌス教会（2010年5月撮影）。市場の開催風景ではありません。")
+![ノイマルクトとミュンスター学校の間に残る城壁](/assets/images/events/neuss-gallery-konvent-city-wall-2024.webp "周辺の街並み：ノイマルクト近くの旧市壁（2024年5月撮影）。市場の開催風景ではありません。")
+:::
+
 ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のアドベント市。公式紹介にあるのは、子ども用メリーゴーランド、グリューワイン、ライベクーヘン、焼きソーセージ、アーモンド、フルーツ串などです。大規模な観光型マーケットとは違い、買い物の合間に軽食や休憩を組み合わせたい人に向いています。
 
 開催期間は11月14日〜2027年1月6日。月〜土11:00〜19:00、日14:00〜19:00。12月24日以降の祝日・大晦日・元日の例外営業時間は公式の通常時刻から推測せず、当日主催者に再確認してください。滞在目安は30〜60分。①の中心街と組み合わせやすい一方、日曜の開始は①より2時間遅い点に注意しましょう。
 
+[② 主催者の会場写真・開催情報](https://neuss-city.de/veranstaltung/advent-am-konvent/)
+
 ### ③ フライトホーフ（Freithof）｜11月29日の特別市は終了 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.19888,6.69406)
+
+:::market-venue-gallery
+![フライトホーフからミュンスター広場方面を望む](/assets/images/events/neuss-gallery-freithof-square-2025.webp "会場の平常時の風景：フライトホーフからミュンスター広場方面（2025年3月撮影）。")
+![フライトホーフの噴水](/assets/images/events/neuss-gallery-freithof-fountain-2018.webp "会場の平常時の風景：フライトホーフの噴水（2018年10月撮影）。")
+![フライトホーフのツォイクハウス](/assets/images/events/neuss-gallery-freithof-zeughaus-2010.webp "会場の周辺風景：ツォイクハウス（2010年5月撮影）。")
+:::
 
 クィリヌス・アドベント市は11月29日（日）11:00〜18:30の1日だけでした。フライトホーフに設けられた催しでは舞台プログラム、食事と飲み物の屋台、子ども向けのフェイスペインティングが案内され、16:00には一緒にクリスマスソングを歌う企画もありました。周辺店舗の特別日曜営業（13:00〜18:00）も同日限りです。
 
 12月の訪問先としては案内できません。地図の灰色③は歴史的な開催地点を示すだけで、営業中を意味しません。中心街を散策して教会の建築を見たい場合の滞在目安は15〜30分ですが、現在の市場で飲食できる場所として予定に組み込まないでください。
 
+[③ 開催内容・主催者の案内](https://neuss-city.de/veranstaltung/weihnachtssingen-auf-dem-freithof/)
+
 ### ④ ファーター・ニコラウス市（Further Nikolausmarkt）｜12月6日終了 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.21726,6.66303)
+
+:::market-venue-gallery
+![ノイス北部の聖ヨゼフ教会](/assets/images/events/neuss-furth-st-josef-2015.webp "周辺の街並み：ニコラウス市の近くにある聖ヨゼフ教会（2015年12月撮影）。市場の開催風景ではありません。")
+![ノイス・フルトの聖ヨゼフ教会の塔](/assets/images/events/neuss-gallery-furth-church-2012.webp "周辺の街並み：聖ヨゼフ教会の塔（2012年1月撮影）。")
+:::
 
 地元のInitiativkreis Nordstadt e.V.が手掛ける北部の地域行事で、中心街ではなくNeusser Weyhe（41462 Neuss）にあります。聖ニコラウスの日（12月6日）に合わせた催しで、子どもと街の人が集まる地域のアドベント文化を感じられます。郡の案内では12月6日16:00に子どもたちによる降誕劇が紹介されています。
 
 2026年の開催は12月3〜6日で終了しました。営業時間は木16:00〜21:00、金15:00〜21:00、土14:00〜21:00、日11:00〜20:00でした。12月7日以降は開催していません。食べ物・各出店品目・決済方法は公式一覧に詳細がないため断定しません。会場は中心街①②から離れた北部にあり、当時の見学目安は45〜75分です。
 
+[④ 郡の開催案内](https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/)
+
 ### ⑤ レンバーン・ヴァイナハト（Rennbahn-Weihnacht）｜指定週末の体験型市 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.1974153,6.6993397)
+
+:::market-venue-gallery
+![旧競馬場の観覧席](/assets/images/events/neuss-racecourse-tribune-2023.webp "周辺施設：旧競馬場の観覧席（2023年6月撮影）。市場会場Wetthalleの開催風景ではありません。")
+![旧競馬場の厩舎](/assets/images/events/neuss-gallery-rennbahn-stables-2023.webp "周辺施設：旧競馬場の厩舎（2023年6月撮影）。")
+![競馬場公園の広い緑地](/assets/images/events/neuss-gallery-rennbahn-park-2021.webp "周辺の風景：競馬場公園の緑地（2021年6月撮影、2026年の会場配置ではありません）。")
+:::
 
 会場は競馬場公園内のWetthalle Neuss（Am Rennbahnpark 1、41460 Neuss）です。旧競馬場の土地が公園として使われるようになった場所で、会場名はレースに由来します。体験の目玉はEisstockschießen（氷を使わない専用レーンで行うアイスストック）、画面上のトナカイが競争するRentierrennen、記念撮影用フォトボックスです。小さな子向けの専用ストックも用意されています。
 
 一般公開は12月5〜6日、12〜13日、19〜20日の3週末だけ。最終週末は12月19〜20日です。土11:00〜23:00・日11:00〜20:00。水曜日の企業・団体向け催しは一般市場の追加営業日とは異なります。入場無料ですが、Eisstockの1回遊びは12 €から、レーン貸切は1時間70 €から（16時以降79 €の案内）。予約なし用レーンもあり、団体は主催者サイトで条件を確認してください。
 
 屋台ではラクレット、ライベクーヘン、焼きソーセージ、クレープ、グリューワインや子ども用パンチなどが主催者から紹介されています。土日の午前〜昼にはロウソク作り・読み聞かせなど子ども向け企画があり、12月6日のニコラウス訪問と11:30・13:30の読み聞かせは、主催者が当日のプログラムとして告知していた催しです。日曜のブランチは会場内で別予約・別料金です。滞在目安60〜120分。
+
+[⑤ 主催者の会場写真・プログラム](https://www.neussfeiert.de/rennbahn-weihnacht)
 
 ## モデルコース：日程に合う会場だけ巡る
 

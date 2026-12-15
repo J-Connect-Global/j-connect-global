@@ -13509,6 +13509,306 @@
         "/assets/images/events/c003-martin-weckmann.webp",
         "/assets/images/events/c003-martin-weckmann-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schloss_Burg_11.02.2022.jpg",
+      "author": "MarcDiaz83",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-solingen.webp",
+        "/assets/images/living/t022-solingen-768w.webp",
+        "/assets/images/living/t022-solingen-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Augustusburg_Palace.jpg",
+      "author": "Fralac",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-bruehl.webp",
+        "/assets/images/living/t022-bruehl-768w.webp",
+        "/assets/images/living/t022-bruehl-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hafentempel_Xanten.jpg",
+      "author": "Andy1982",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-xanten.webp",
+        "/assets/images/living/t022-xanten-768w.webp",
+        "/assets/images/living/t022-xanten-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Venlo%2C_stadhuis_%283%29.jpg",
+      "author": "Palickap",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-venlo.webp",
+        "/assets/images/living/t022-venlo-768w.webp",
+        "/assets/images/living/t022-venlo-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waalbrug%2C_Nijmegen.jpg",
+      "author": "Peertje55",
+      "license": "CC BY-SA 3.0 nl",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-nijmegen.webp",
+        "/assets/images/living/t022-nijmegen-768w.webp",
+        "/assets/images/living/t022-nijmegen-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%2855%29_Boerderij%2C_Beerta_-_Openluchtmuseum_Arnhem.JPG",
+      "author": "Baykedevries",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-arnhem.webp",
+        "/assets/images/living/t022-arnhem-768w.webp",
+        "/assets/images/living/t022-arnhem-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sint-Servaasbrug.jpg",
+      "author": "Campitibi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-maastricht.webp",
+        "/assets/images/living/t022-maastricht-768w.webp",
+        "/assets/images/living/t022-maastricht-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japanse_tuin_Hasselt_24-03-2026.jpg",
+      "author": "Paul Hermans",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-hasselt.webp",
+        "/assets/images/living/t022-hasselt-768w.webp",
+        "/assets/images/living/t022-hasselt-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dijle_in_het_Groot_Begijnhof_Leuven_%281%29.jpg",
+      "author": "Spotter2",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-leuven.webp",
+        "/assets/images/living/t022-leuven-768w.webp",
+        "/assets/images/living/t022-leuven-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rursee-Anleger-Schwammenauel-Aachen-Stella-Maris-2021.jpg",
+      "author": "Tuxyso",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-rursee.webp",
+        "/assets/images/living/t022-rursee-768w.webp",
+        "/assets/images/living/t022-rursee-480w.webp"
+      ],
+      "credit_format": "author-license-source"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Eltz.jpg",
+      "author": "Genadij Etus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-eltz.webp",
+        "/assets/images/living/t022-eltz-768w.webp",
+        "/assets/images/living/t022-eltz-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Historischer_Marktplatz_in_der_Altstadt_von_Bernkastel-Kues%2C_Rheinland-Pfalz.jpg",
+      "author": "Elisabeth Schittenhelm",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-bernkas.webp",
+        "/assets/images/living/t022-bernkas-768w.webp",
+        "/assets/images/living/t022-bernkas-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:De_Hoge_Veluwe_landscape.jpg",
+      "author": "Deb Collins",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t022-veluwe.webp",
+        "/assets/images/living/t022-veluwe-768w.webp",
+        "/assets/images/living/t022-veluwe-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dinant_City_from_Citadel.jpg",
+      "author": "desiderata12",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-dinant.webp",
+        "/assets/images/living/t022-dinant-768w.webp",
+        "/assets/images/living/t022-dinant-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Durbuy_-_L%27ancien_couvent_des_r%C3%A9collets.jpg",
+      "author": "JackyM59",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-durbuy.webp",
+        "/assets/images/living/t022-durbuy-768w.webp",
+        "/assets/images/living/t022-durbuy-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Graslei_Gent.jpg",
+      "author": "Steven Lek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-gent.webp",
+        "/assets/images/living/t022-gent-768w.webp",
+        "/assets/images/living/t022-gent-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_-_Grund_from_Corniche.jpg",
+      "author": "Cayambe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-lux.webp",
+        "/assets/images/living/t022-lux-768w.webp",
+        "/assets/images/living/t022-lux-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_and_town.jpg",
+      "author": "EEJCC",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-vianden.webp",
+        "/assets/images/living/t022-vianden-768w.webp",
+        "/assets/images/living/t022-vianden-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:IECHTERNACHER_S%C3%89I%2C_L%C3%ABtzebuerg.jpg",
+      "author": "Denise Hastert",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-echter.webp",
+        "/assets/images/living/t022-echter-768w.webp",
+        "/assets/images/living/t022-echter-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_Neuf.jpg",
+      "author": "Michael Pabst",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-metz.webp",
+        "/assets/images/living/t022-metz-768w.webp",
+        "/assets/images/living/t022-metz-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Haarlem%2C_the_Grote_Markt.jpg",
+      "author": "Dguendel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t022-haarlem.webp",
+        "/assets/images/living/t022-haarlem-768w.webp",
+        "/assets/images/living/t022-haarlem-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rozenhoedkaai_Brugge.jpg",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-bruges.webp",
+        "/assets/images/living/t022-bruges-768w.webp",
+        "/assets/images/living/t022-bruges-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nancy_Place_Stanislas_Amphitrite-Brunnen_1.jpg",
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-nancy.webp",
+        "/assets/images/living/t022-nancy-768w.webp",
+        "/assets/images/living/t022-nancy-480w.webp"
+      ]
     }
   ]
 }

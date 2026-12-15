@@ -286,16 +286,16 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（劇場公式の公演表・料金・字幕・座席・アクセス案内を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-05"
     },
     "published": true,
     "title": "ドイツのオペラ・バレエ・クラシック鑑賞ガイド｜NRWから選ぶ劇場・チケット・座席・服装",
     "category": "芸術・文化",
-    "summary": "ドイツで初めてオペラ、バレエ、クラシックを楽しむ人へ。デュッセルドルフ発で選べるNRWの公演料金、二人分の予算、字幕が見える席、割引、服装や拍手のタイミングを解説。ベルリン・ミュンヘン・ドレスデンの予約方法も紹介します。",
+    "summary": "ドイツの劇場で初めての一公演を選ぶなら、全幕バレエか演奏会か、並び席の合計額はいくらか、終演後にどう帰るか。NRWの10会場を中心に、同じ演目の時間と対象年齢、字幕の見え方、交通特典や服装を比較します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "オペラ",
       "バレエ",
@@ -305,7 +305,7 @@
       "チケット",
       "劇場"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "duesseldorf-city-guide",
       "cologne-city-guide",
@@ -340,7 +340,9 @@
     ],
     "image": "/assets/img/events/germany-opera-ballet-classical-guide.webp",
     "image_url": "/assets/img/events/germany-opera-ballet-classical-guide.webp",
-    "image_alt": "赤い幕が開いた劇場で、客席から舞台とオーケストラを望む写真調のイメージ"
+    "image_alt": "夕暮れのデュッセルドルフ歌劇場。館名の下で窓と入口に明かりがともる",
+    "image_caption": "1. ロビーに明かりがともるデュッセルドルフ歌劇場。最寄り駅はハインリヒ・ハイネ・アレー（2019年5月）",
+    "image_credit": "Jula2812 / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "E003",

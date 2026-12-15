@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { classifyBrowserChanges as classify, parseNameStatus, changedIndexUrls, changedPhotoCreditPaths, PHOTO_CREDITS, selectTestFiles, ARTICLE_SPEC } from "./select-browser-scope.mjs";
+import { classifyBrowserChanges as classify, parseNameStatus, changedIndexUrls, changedPhotoCreditPaths, PHOTO_CREDITS, selectTestFiles, ARTICLE_SPEC, changedRegistryUrls, changedSitemapLastmodUrls, pullRequestDiffBase } from "./select-browser-scope.mjs";
 
 const records = [
   { published: true, url: "/germany/ja/events/koeln/", markdown_path: "/content/events/koeln.md" },
@@ -111,4 +111,38 @@ test("Cologne gallery payloads and their image variants resolve the bilingual gu
   assert.equal(result.mode, "article");
   assert.equal(result.routes.length, 2);
   assert.equal(classify([changed("assets/data/other-gallery.json")], [guide]).mode, "full");
+});
+
+test("existing article date and sitemap changes are scoped only to proven routes", () => {
+  const registry = "content/registry/events.json";
+  const article = { ...records[0], id: "E001", updated_at: "2026-12-01", review: { status: "reviewed", last_reviewed_at: "2026-12-01" } };
+  const reviewed = { ...article, updated_at: "2026-12-15", review: { ...article.review, last_reviewed_at: "2026-12-15" } };
+  assert.equal(changedRegistryUrls([article], [{ ...reviewed, review: { ...reviewed.review, status: "needs_review" } }]), null);
+  const urls = changedRegistryUrls([article], [reviewed]);
+  assert.deepEqual(urls, [article.url]);
+  const sitemap = date => `<urlset><url><loc>https://j-connect-global.com${article.url}</loc><lastmod>${date}</lastmod></url></urlset>`;
+  const dates = changedSitemapLastmodUrls(sitemap(article.updated_at), sitemap(reviewed.updated_at));
+  assert.deepEqual(dates, [article.url]);
+  assert.equal(classify([changed(ja), changed(registry), changed("sitemap.xml")], [reviewed],
+    {}, {}, null, { [registry]: urls }, dates).mode, "article");
+  assert.equal(classify([changed(registry)], [reviewed],
+    {}, {}, null, { [registry]: urls }).mode, "full");
+  assert.equal(changedSitemapLastmodUrls(sitemap(article.updated_at), sitemap(reviewed.updated_at)
+    .replace(article.url, "/germany/ja/events/other/")), null);
+});
+
+test("shared registry changes and row additions fail closed", () => {
+  const article = { ...records[0], id: "E001" };
+  for (const edit of [{ published: false }, { category: "other" }, { url: "/other/" }, { updated_at: "invalid" }]) {
+    assert.equal(changedRegistryUrls([article], [{ ...article, ...edit }]), null);
+  }
+  assert.equal(changedRegistryUrls([article], [article, { ...article, id: "E002" }]), null);
+});
+
+test("PR diff uses the actual first parent only when the second parent is the event head", () => {
+  const actualBase = "a".repeat(40), eventHead = "b".repeat(40), unrelated = "c".repeat(40);
+  assert.equal(pullRequestDiffBase([actualBase, eventHead], eventHead), actualBase);
+  assert.equal(pullRequestDiffBase([actualBase, unrelated], eventHead), null);
+  assert.equal(pullRequestDiffBase([actualBase], eventHead), null);
+  assert.equal(pullRequestDiffBase([actualBase, eventHead, unrelated], eventHead), null);
 });

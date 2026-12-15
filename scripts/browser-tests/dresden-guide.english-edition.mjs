@@ -148,7 +148,7 @@ for (const edition of ['ja', 'en']) {
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Every numbered venue uses the shared accent and background').toBe(true);
 
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       await expect(figure).toHaveClass(/article-inline-figure/);
       await expect(figure.locator('img')).toHaveAttribute('src', photoAsset(venue));
       expect(await figure.locator('figcaption .article-photo-credit a').count()).toBeGreaterThanOrEqual(2);
@@ -180,16 +180,13 @@ for (const edition of ['ja', 'en']) {
       await expect(mapLink).toBeFocused();
     }
     // The rink is an activity inside venue ⑤, not a sixth separately numbered market.
-    const rinkPhoto = article.locator('img[src="/assets/images/events/dresden-winterlichter-ice-real-20261206.webp"]');
+    const rinkGallery = numbered.nth(4).locator('xpath=following-sibling::*[1]');
+    await rinkGallery.scrollIntoViewIfNeeded();
+    const rinkPhoto = rinkGallery.locator('img[src="/assets/images/events/dresden-winterlichter-ice-real-20261206.webp"]');
     await expect(rinkPhoto).toHaveCount(1);
     const rinkFigure = rinkPhoto.locator('xpath=ancestor::figure[1]');
     await expect(rinkFigure.locator('figcaption')).toContainText('2023');
     expect(await rinkFigure.locator('.article-photo-credit a').count()).toBeGreaterThanOrEqual(2);
-    expect(await rinkFigure.evaluate(figure => {
-      let previous = figure.previousElementSibling;
-      while (previous && !previous.matches('h2, h3')) previous = previous.previousElementSibling;
-      return previous?.matches('h3.venue-heading') && previous.textContent.trim().startsWith('⑤ ');
-    })).toBe(true);
 
     const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
       has: page.locator('a[href*="google.com/maps/search/"]')

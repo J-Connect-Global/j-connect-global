@@ -129,7 +129,7 @@ for (const edition of ['ja', 'en']) {
         return Number.parseFloat(style.borderLeftWidth) >= 3 && style.borderLeftStyle !== 'none'
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Numbered venue headings should keep their accent and pale background').toBe(true);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       await expect(figure).toHaveClass(/article-inline-figure/);
       await expect(figure.locator('img')).toHaveCount(1);
       await expect(figure.locator('img')).toHaveAttribute('alt', /\S/);
@@ -203,7 +203,7 @@ for (const edition of ['ja', 'en']) {
     await expect(article.locator(`a[href="${phrasesUrl}"]`)).not.toHaveCount(0);
     expect((await page.request.get(phrasesUrl)).ok()).toBe(true);
     if (edition === 'en') await expect(article).not.toContainText(/[ぁ-ゟ゠-ヿ一-鿿]/u);
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await image.evaluate(async node => { await node.decode(); });
@@ -225,7 +225,7 @@ for (const edition of ['ja', 'en']) {
     const mapAsset = `/assets/images/events/berlin-christmas-market-3d-winter-${edition}-20261206.webp`;
     const targets = [
       page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`),
-      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
+      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom'),
       page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first()
     ];
     const dialog = page.locator('#jc-article-image-dialog');

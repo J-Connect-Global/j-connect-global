@@ -9,7 +9,6 @@ const steps = [
   ["Generate tourism route overviews", "scripts/generate-tourism-route-overviews.mjs"],
   ["Build content", "scripts/build-content.mjs"],
   ["Apply canonical layout", "scripts/apply-layout.mjs"],
-  ["Compact the illustrated weekend-trip guide", "scripts/compact-weekend-trip-article.mjs"],
   ["Build English editions", "scripts/build-english.mjs"]
 ];
 

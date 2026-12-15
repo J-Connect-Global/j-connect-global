@@ -11,3 +11,11 @@
 .guide-gallery .cologne-gallery-previews img { width: 100%; height: auto; }
 .guide-gallery > figure > figcaption { overflow-wrap: anywhere; }
 .article-heading-with-map .article-anchor-alias { position: absolute; }
+
+/* A film link and translated topic chips need separate rows on small screens. */
+@media (max-width: 640px) {
+  .article-header--standard .article-header-details-left > .article-film-action {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+}

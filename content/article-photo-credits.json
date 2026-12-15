@@ -5725,6 +5725,252 @@
         "/assets/images/living/cologne-family-cathedral-hasenpflug-1836-768w.webp",
         "/assets/images/living/cologne-family-cathedral-hasenpflug-1836-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Johannesfranciscus-Michiels_bau-des-doms-koeln-1855.jpg",
+      "author": "Johannes Franciscus Michiels",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/c022-cathedral-south-1855.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6nscheidt,_J._H._%26_Th._-_Cologne_Cathedral,_western_facade,_south_tower_with_historic_crane,_1865.jpg",
+      "author": "J. H. & Th. Schönscheidt",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/c022-cathedral-west-1865.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cologne_Cathedral,_demolition_of_historic_crane,_March_1868.jpg",
+      "author": "Unknown",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/c022-crane-1868.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cologne_Cathedral,_roof_construction_of_wrought_iron,_from_side,_1860.jpg",
+      "author": "Richard Voigtel",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/c022-iron-truss-1860.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cologne_Cathedral_and_Hohenzollern_Bridge_at_blue_hour.jpg",
+      "author": "Sandeepdattaraju",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c022-cathedral-rhine-2025.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bonifatiuskirche_HD_Eingang_Februar_2012.JPG",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/sternsinger-heidelberg-door-2012.webp",
+        "/assets/images/events/sternsinger-heidelberg-door-2012-768w.webp",
+        "/assets/images/events/sternsinger-heidelberg-door-2012-480w.webp"
+      ],
+      "source_title": "Bonifatiuskirche HD Eingang Februar 2012"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sternsinger_N%C3%BCrnberg_17Jh.jpg",
+      "author": "Unknown artist",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "トリミング・縮小・WebP変換",
+      "files": [
+        "/assets/images/events/sternsinger-nuremberg-woodcut.webp",
+        "/assets/images/events/sternsinger-nuremberg-woodcut-768w.webp",
+        "/assets/images/events/sternsinger-nuremberg-woodcut-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schonemann-Blatt-K%C3%B6lner-Domschatz,-Ausschnitt-Dreik%C3%B6nigenschrein.jpg",
+      "author": "Johann Eckhard Löffler",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/sternsinger-shrine-pilgrim-print-1671.webp",
+        "/assets/images/events/sternsinger-shrine-pilgrim-print-1671-768w.webp",
+        "/assets/images/events/sternsinger-shrine-pilgrim-print-1671-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sessionser%C3%B6ffnung_am_11.11._am_Tanzbrunnen.jpg",
+      "author": "Joachim E. Zöller",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。SNS用はJPEG。同ライセンスで掲載",
+      "files": [
+        "/assets/img/events/rhineland-carnival-11-11.webp",
+        "/assets/img/events/rhineland-carnival-11-11-768w.webp",
+        "/assets/img/events/rhineland-carnival-11-11-480w.webp"
+      ],
+      "source_title": "Sessionseröffnung am 11.11. am Tanzbrunnen"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maskenzug_Koeln_1846.jpg",
+      "author": "A.R.",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/carnival-cologne-masked-parade-1846.webp",
+        "/assets/images/events/carnival-cologne-masked-parade-1846-768w.webp",
+        "/assets/images/events/carnival-cologne-masked-parade-1846-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoppeditz-Erwachen_2011.jpg",
+      "author": "Marek Gehrmann",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/carnival-hoppeditz-awakening-2011.webp",
+        "/assets/images/events/carnival-hoppeditz-awakening-2011-768w.webp",
+        "/assets/images/events/carnival-hoppeditz-awakening-2011-480w.webp"
+      ],
+      "source_title": "Hoppeditz-Erwachen 2011"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Essen_-_Zeche-Zollverein_-_Eingangstor_-_2013.jpg",
+      "author": "Avda",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-zollverein-xii-2013.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010-12_F%C3%B6rderturm_Prosper-Haniel_im_Winter.jpg",
+      "author": "Bärbel Miemietz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-franz-haniel-2010.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bottrop,_Bergwerk_Prosper-Haniel_Dm27_IMG_8479_2018-09-01_14.08.jpg",
+      "author": "Michielverbeek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-prosper-haniel-2018.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bergwerk_Prosper-Haniel_Schachtanlage_in_Bottrop.jpg",
+      "author": "Buerer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-bottrop-2022.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kohlenw%C3%A4sche_1992_-_Noch_nicht_Ruhrmuseum.jpg",
+      "author": "Ion Tichy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-washery-1992.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kohlenw%C3%A4sche-Ruhrmuseum-Zeche-Zollverein-2026.jpg",
+      "author": "Tuxyso",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-washery-2026.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eingang-Kohlenw%C3%A4sche-Detailaufnahme-Ruhrmuseum-2026.jpg",
+      "author": "Tuxyso",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-washery-a14-2026.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bottrop_(DE),_Halde_Haniel_--_2023_--_0187-91.jpg",
+      "author": "© Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-halde-path-2023.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BOT-Halde_Haniel-Weg_zum_Gipfel.jpg",
+      "author": "Dat doris",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-halde-crest-2017.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deutsche_Bergbau_Museum_Bochum.JPG",
+      "author": "Anirban Chakraborty",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/c023-bochum-headframe-2013.webp"
+      ]
     }
   ]
 }

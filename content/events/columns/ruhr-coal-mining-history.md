@@ -3,13 +3,11 @@ slug: "ruhr-coal-mining-history"
 id: "C023"
 content_type: "column"
 category: "季節・文化"
-title: "ルール地方は炭鉱の街だった？｜2018年に閉じた最後の炭鉱と、世界遺産ツォルフェアアインの今"
-summary: "エッセン、ドルトムント、ボーフムなどが連なるルール地方は、かつてヨーロッパ有数の炭鉱地帯でした。1950年代の最盛期、炭鉱の危機と閉山、2018年12月に閉じたドイツ最後の炭鉱、そして世界遺産になった炭鉱ツォルフェアアインまで、ルール地方の150年を紹介します。"
+title: "ルール地方の炭鉱史｜1986年のツォルフェアアイン閉山と2018年のドイツ硬炭採掘の終わり"
+summary: "エッセンの世界遺産ツォルフェアアインが閉山したのは1986年。ドイツ最後の硬炭鉱は、2018年にボットロップで閉じたプロスパー・ハニエルです。二つの閉山を結ぶルール地方の産業史を、立坑の櫓や選炭場、ボタ山に残る手がかりからたどります。"
 official_sources:
   - title: "連邦政治教育センター：ルールの炭鉱業"
     url: "https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/"
-  - title: "LWL：20世紀の経済史（工業）"
-    url: "https://www.lwl.org/westfaelische-geschichte/portal/Internet/input_felder/langDatensatz_ebene4.php?urlID=359&url_tabelle=tab_websegmente"
   - title: "ルール地域連合（RVR）：ルール地方の炭鉱との別れ"
     url: "https://www.rvr.ruhr/news/startseite-news/news/blick-zurueck-nach-vorn-das-ruhrgebiet-verabschiedet-sich-vom-bergbau-zahlreiche-ausstellungen-und-aktionen/"
   - title: "ドイツ鉱山博物館：プロスパー・ハニエル炭鉱の歴史"
@@ -18,19 +16,43 @@ official_sources:
     url: "https://www.unesco.de/staette/industriekomplex-zeche-zollverein-in-essen/"
   - title: "ツォルフェアアイン：歴史"
     url: "https://www.zollverein.de/ueber-zollverein/geschichte/"
+  - title: "LWL地理委員会｜ルール地方の炭鉱数・生産量・雇用（PDF、表61）"
+    url: "https://www.geographische-kommission.lwl.org/media/filer_public/95/f8/95f85332-f089-4737-a817-ed5a2f36abfd/16_das_ruhrgebiet_im_19_und_20_jahrhundert.pdf#page=126"
+  - title: "ドイツ連邦大統領｜2018年12月21日、ボットロップでの演説（PDF）"
+    url: "https://www.bundesregierung.de/resource/blob/975954/1564118/b979894c036fc1a6cbdd4f7828bb382b/144-1-bpr-steinkohleausstieg-data.pdf?download=1"
+  - title: "ルール博物館｜「Glück Auf!」の文字をあしらった楽器"
+    url: "https://ruhrmuseum.de/museum/objektpatenschaften/vergebene-objekte/chor-lyra-metallophon-glueck-auf-hergestellt-von-joh-gottfried-dunger-erlbach-im-vogtland-anfang-20-jh"
+  - title: "ツォルフェアアイン｜選炭場の再利用"
+    url: "https://www.zollverein.de/ueber-zollverein/aktuelle-entwicklung/bewahren-und-gestalten/"
+  - title: "ツォルフェアアイン｜交通案内"
+    url: "https://www.zollverein.de/besuch-planen/anfahrt/"
+  - title: "ルール博物館｜常設展の順路と展示"
+    url: "https://ruhrmuseum.de/ausstellungen/aktuell/natur-kultur-und-geschichte-des-ruhrgebiets"
+  - title: "ルール博物館｜開館日・料金・受付"
+    url: "https://ruhrmuseum.de/besuch/informationen"
+  - title: "ボットロップ市｜ハニエルのボタ山"
+    url: "https://www.bottrop.de/freizeit-tourismus/sehenswert/Bergarena_Halde_Haniel.php"
+  - title: "ハニエルの十字架の道｜各地点と登り口"
+    url: "https://kreuzweghaniel.de/"
+  - title: "ドイツ鉱山博物館｜模擬坑道"
+    url: "https://www.bergbaumuseum.de/besuch/ausstellung/anschauungsbergwerk"
+  - title: "ドイツ鉱山博物館｜ドルトムントから移した櫓"
+    url: "https://www.bergbaumuseum.de/besuch/ausstellung/foerdergeruest"
+  - title: "ドイツ鉱山博物館｜営業日・坑道の見学条件"
+    url: "https://www.bergbaumuseum.de/besuch"
 related_articles: ["duesseldorf-city-guide", "nrw-nature-relax-guide", "cologne-cathedral-632-years", "berlin-wall-history"]
 city: "ルール地方（エッセン・ボットロップなど）"
 area: "ルール地方"
 location: "ツォルフェアアイン炭鉱業遺産群（エッセン）など"
 event_date: "ドイツ雑学のコラム"
-next_review: "2027-10-01"
+next_review: "2027-04-01"
 tags: ["ルール地方", "炭鉱", "ツォルフェアアイン", "世界遺産", "エッセン", "ドイツ雑学", "歴史", "NRW"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
-last_verified: "2026-10-29"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/ruhr-coal-mining-history/"
 official_url: "https://www.unesco.de/staette/industriekomplex-zeche-zollverein-in-essen/"
 image: "/assets/img/events/ruhr-coal-mining-history.webp"
@@ -39,103 +61,112 @@ image_caption: "AI生成の編集イメージ。ルール地方の産業遺産�
 image_credit: "J-Connect"
 ---
 
-# ルール地方は炭鉱の街だった？｜2018年に閉じた最後の炭鉱と、世界遺産ツォルフェアアインの今
+# ルール地方の炭鉱史｜1986年のツォルフェアアイン閉山と2018年のドイツ硬炭採掘の終わり
 
-デュッセルドルフから電車で少し東へ行くと、エッセン、ボーフム、ドルトムントといった大きな街が切れ目なく続きます。この一帯が「ルール地方（Ruhrgebiet）」です。今は大学や文化施設が多い地域ですが、かつてはヨーロッパでも有数の炭鉱と鉄鋼の地帯でした。
+エッセンの赤い櫓（やぐら）の下で、最後の石炭が運び出されたのはいつでしょう。世界遺産ツォルフェアアインの閉山は1986年12月23日。ドイツの硬炭採掘に幕を下ろす式典が開かれたのは、そこから約32年後の2018年12月21日、隣町ボットロップのプロスパー・ハニエル炭鉱でした。
 
-街のあちこちに残る赤い鉄骨の櫓は、その時代の名残です。1950年代の最盛期から炭鉱の危機、2018年に閉じたドイツ最後の炭鉱、世界遺産として生まれ変わった炭鉱ツォルフェアアインまで、この地域をつくった石炭の歴史をたどります。
+![エッセンのツォルフェアアイン第12立坑の赤い櫓と左右のレンガ建築](/assets/images/events/c023-zollverein-xii-2013.webp "① エッセン、2013年。中央の道の先で、赤い鉄骨が第12立坑をまたぎます。")
 
-## 石炭が、ルール地方をつくった
+硬炭はドイツ語でシュタインコーレ（Steinkohle）。褐炭（Braunkohle）とは区別されます。2018年に終わったのは、ドイツ国内でこの硬炭を掘る仕事です。褐炭の採掘や、石炭を燃料として使うことまで同じ日に終わったわけではありません。
 
-ルール地方の地下には、良質の石炭（石炭のうち、熱量の高い「瀝青炭」）が眠っていました。19世紀に工業化が進むと、ここで掘られた石炭が製鉄所の燃料となり、炭鉱と製鉄所の周りに次々と街ができていきました。仕事を求めて、ドイツ各地やヨーロッパの国々から多くの人が集まりました。
+## 炭鉱が育てた、いくつもの街
 
-### 1950年代の最盛期
+デュッセルドルフから東へ列車に乗ると、エッセン、ボーフム、ドルトムントと大きな駅が続きます。ルール地方（Ruhrgebiet）はいくつもの都市にまたがる工業地帯です。19世紀、地下深くへ立坑を掘って石炭を引き上げ、製鉄所で使うコークスをつくるようになると、働き手を求める炭鉱や工場の周りに人が集まりました。
 
-第二次世界大戦の後、ドイツの復興を支えたのも、ルール地方の石炭でした。
+ツォルフェアアインで最初の石炭を引き上げたのは1851年。1932年2月1日には第12立坑の滑車が回り始めました。ここで働いた人にとっては、写真にある赤い櫓も、立坑で荷を上下させるための設備でした。
 
-連邦政治教育センターによると、1956年にルール地方で掘られた石炭は1億2,460万トンで、西ドイツ全体の石炭の82%以上を占めていました（[連邦政治教育センター](https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/)）。ヴェストファーレン地域連合（LWL）によると、同じ1956年、ルール地方の炭鉱で働く人は約48万5,000人に達し、ルール地方で働く人の52%にのぼりました（[LWL](https://www.lwl.org/westfaelische-geschichte/portal/Internet/input_felder/langDatensatz_ebene4.php?urlID=359&url_tabelle=tab_websegmente)）。働く人の2人に1人が、炭鉱で働いていたことになります。
+1956年、ルール地方の硬炭生産は約1億2,460万トン。西ドイツで採れた硬炭の82％を超えました。これは生産量の割合です。働く人の数を別に見ると、この年に地域の炭鉱で働いていたのは48万4,986人。翌年には49万5,847人まで増えています。
 
-![ルール地方の産業遺産を思わせる歴史的な工場内の機械](/assets/images/events/ruhr-coal-mining-history-scene-20261202.webp "AI生成の編集イメージ。ルール地方の産業遺産を思わせる歴史的な工場内の機械。")
+## 1958年、休みになったシフト
 
-## 1958年、炭鉱の危機が始まる
+ところが1958年2月、ルール地方の炭鉱では「ファイアーシヒト」（Feierschicht）が始まります。石炭が売れず、本来なら働くはずの日に操業を休むことです。輸送費が下がって米国の石炭が割安になり、暖房用の油の価格も1957年から1960年の間に半分になりました。
 
-ところが、最盛期は長く続きませんでした。
+閉山が相次ぎ、残った炭鉱に生産が集まっていきます。1956年と1970年の両端を比べると、炭鉱数は6割、従業者数は約58％減りました。同じ間に生産量が減った割合は約27％。石炭を積んだ貨車が走っていても、街では仕事を探す人が増えていく。三つの数字を重ねると、そんな変化が見えてきます。
 
-連邦政治教育センターによると、1950年代の終わりから、ルール地方の石炭の需要が下がり始めました。安い石油や天然ガスが広まり、外国からの安い石炭も入ってきたためです。1958年には、炭鉱が仕事のない休業日（Feierschicht）を設け始め、石炭の値下がり、売れ残った石炭の山、炭鉱の閉鎖、炭鉱で働く人の解雇が続きました（[連邦政治教育センター](https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/)）。
+| 年 | 炭鉱数 | 炭鉱の従業者数 | 硬炭生産量 |
+| --- | --- | --- | --- |
+| 1956年 | 140 | 48万4,986人 | 1億2,462万7,000トン |
+| 1957年 | 141 | 49万5,847人 | 1億2,320万9,000トン |
+| 1965年 | 95 | 30万6,927人 | 1億1,090万4,000トン |
+| 1970年 | 56 | 20万1,808人 | 9,107万3,000トン |
 
-炭鉱が次々と閉じていったこの時期は、「炭鉱の死（Zechensterben）」とも呼ばれます。LWLによると、1970年には炭鉱で働く人は約19万人まで減りました（[LWL](https://www.lwl.org/westfaelische-geschichte/portal/Internet/input_felder/langDatensatz_ebene4.php?urlID=359&url_tabelle=tab_websegmente)）。
+表はいずれもルール地方。[LWL地理委員会の表61（PDF）](https://www.geographische-kommission.lwl.org/media/filer_public/95/f8/95f85332-f089-4737-a817-ed5a2f36abfd/16_das_ruhrgebiet_im_19_und_20_jahrhundert.pdf#page=126)の同じ系列にそろえ、旧版の1970年の「約19万人」を20万1,808人に改めました。全国に占める割合と燃料価格の推移は[連邦政治教育センターの産業史](https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/)によります。
 
-国は、炭鉱で働く人の暮らしを守るために多くの補助金を出し、石炭の生産を少しずつ減らしていく道を選びました。連邦政治教育センターは、炭鉱で働く人は、西ドイツで最も手厚い補助を受けた働き手の集団だったとしています（[連邦政治教育センター](https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/)）。
+## 二つの閉山を年表で読み分ける
 
-:::article-info
-**ルール地方の炭鉱：最盛期から閉山まで**
+| 時期 | 場所 | 出来事 |
+| --- | --- | --- |
+| 1958年2月 | ルール地方 | 需要が落ち、休業シフトが始まる。 |
+| 1986年12月23日 | ① エッセン | ツォルフェアアインが閉山。第12立坑の施設はすでに1週間前に文化財指定。 |
+| 1993年6月30日 | ① エッセン | ツォルフェアアインのコークス工場も操業を終える。 |
+| 2001年 | ① エッセン | 第12立坑、第1・2・8立坑の施設群、コークス工場が世界遺産に。 |
+| 2018年12月21日 | ② ボットロップ | プロスパー・ハニエルでドイツの硬炭採掘の終わりを記念する式典。 |
 
-働く人の2人に1人が炭鉱で働いた時代から
+1986年に終わったのは、エッセンで石炭を掘る仕事です。同じ敷地でも、石炭を蒸し焼きにして製鉄用のコークスに加工する工場は、さらに6年半稼働しました。世界遺産に選ばれたころ、ボットロップではまだ鉱員たちが地下へ通っていました。
 
-- **1956** — 最盛期 ／ 生産1億2,460万トン・働く人約48万5,000人 ／ ルール地方で働く人の52%
-- **1958** — 危機 ／ 休業日、石炭の山、閉山、解雇が続く ／ 石油・天然ガスとの競争
-- **1970** — 縮小 ／ 炭鉱で働く人は約19万人に ／ 「炭鉱の死」と呼ばれた時代
-- **1986** — 閉山 ／ エッセンのツォルフェアアインが閉じる ／ 12月23日
-- **2001** — 世界遺産 ／ ツォルフェアアインが世界遺産に ／ 12月14日
-- **2018** — 終わり ／ ボットロップのプロスパー・ハニエルが閉山 ／ 12月21日、ドイツの石炭採掘が終わる
+閉山と操業停止の日付は[ツォルフェアアインの公式年表](https://www.zollverein.de/ueber-zollverein/geschichte/)、登録の背景は[ドイツ・ユネスコ委員会の解説](https://www.unesco.de/staette/industriekomplex-zeche-zollverein-in-essen/)で確認できます。
 
-出典：連邦政治教育センター、LWL、ルール地域連合、ツォルフェアアイン（2026年10月29日参照）
+## 2018年、ボットロップで最後の硬炭を迎える
 
-整理：J-Connect。連邦政治教育センター、LWL、ツォルフェアアイン、ルール地域連合の資料に基づく（2026年10月29日参照）。
+:::photo-gallery
+![雪景色の中に立つフランツ・ハニエルの櫓](/assets/images/events/c023-franz-haniel-2010.webp "ボットロップ、2010年12月。オーバーハウゼナー通りから見たフランツ・ハニエル。")
+![レンガ造りの塔と鉄骨が一体になったボットロップの炭鉱施設](/assets/images/events/c023-prosper-haniel-2018.webp "2018年9月、ボットロップ市内のプロスパー・ハニエルの施設。閉山式典の約3か月前です。")
+![ボットロップの旧炭鉱の櫓の周囲に広がる解体跡](/assets/images/events/c023-bottrop-2022.webp "2022年4月、旧選炭設備の解体跡。写真中央に塔が残っています。")
 :::
 
-## 2018年12月21日、最後の炭鉱が閉じる
+プロスパー・ハニエルという一つの名の下には、複数の立坑がありました。1974年、プロスパーとヤコビ／フランツ・ハニエルという、それまで別だった鉱山が統合されたからです。一つの街でも、通りを変えると違った姿の櫓が現れます。
 
-石炭への補助金は、2018年で終わることが決まりました。
+補助金で急激な縮小を和らげながら閉山が進み、2016年からドイツで硬炭を掘り続けていたのは、こことイッベンビューレンの2鉱だけになりました。2018年にはどちらも閉山。12月21日、ボットロップでは、地下から上がってきた最後のひとかけらの硬炭をシュタインマイヤー連邦大統領が受け取りました。
 
-ルール地域連合（RVR）によると、ルール地方で最後まで石炭を掘っていたのは、ボットロップのプロスパー・ハニエル炭鉱でした。この炭鉱は**2018年12月21日**に閉じられ、その日に記念の式典が行われました（[ルール地域連合](https://www.rvr.ruhr/news/startseite-news/news/blick-zurueck-nach-vorn-das-ruhrgebiet-verabschiedet-sich-vom-bergbau-zahlreiche-ausstellungen-und-aktionen/)）。ドイツ鉱山博物館によると、同じ2018年にはイッベンビューレンの炭鉱も閉じ、これでドイツの石炭（瀝青炭）の採掘は終わりを迎えました（[ドイツ鉱山博物館](https://www.bergbaumuseum.de/en/research/research-projects/geschichte-des-bergwerks-prosper-haniel)）。
+当日の[大統領の演説（PDF）](https://www.bundesregierung.de/resource/blob/975954/1564118/b979894c036fc1a6cbdd4f7828bb382b/144-1-bpr-steinkohleausstieg-data.pdf?download=1)には、最後の勤務を終えた人たちへの言葉が残っています。二つの鉱山の関係は[ドイツ鉱山博物館の研究](https://www.bergbaumuseum.de/en/research/research-projects/geschichte-des-bergwerks-prosper-haniel)でたどれます。
 
-ルール地域連合によると、ルール地方の石炭は地下1,000メートル以上の深さにあることも多く、高い安全基準もあって、外国の炭鉱より掘るのにずっと費用がかかっていました（[ルール地域連合](https://www.rvr.ruhr/news/startseite-news/news/blick-zurueck-nach-vorn-das-ruhrgebiet-verabschiedet-sich-vom-bergbau-zahlreiche-ausstellungen-und-aktionen/)）。
+鉱員のあいさつ「グリュック・アウフ（Glück auf!）」は、ルール博物館が所蔵する[20世紀初頭の鉄琴](https://ruhrmuseum.de/museum/objektpatenschaften/vergebene-objekte/chor-lyra-metallophon-glueck-auf-hergestellt-von-joh-gottfried-dunger-erlbach-im-vogtland-anfang-20-jh)にも刻まれています。鉱員たちのパレードを彩った楽器のてっぺんに、採掘道具を交差させた印と一緒にこの言葉があります。
 
-### 「グリュック・アウフ」というあいさつ
+## ルール地方の三つの見学先
 
-ルール地方では、今も「グリュック・アウフ（Glück auf）」というあいさつを耳にすることがあります。炭鉱で働く人たちが、地下に下りる仲間の無事を願って交わした言葉です。サッカーの応援歌や、街の行事でも使われ、炭鉱の時代の記憶を今に伝えています。
+![ルール地方の見学先。西から②ボットロップ、①エッセン、③ボーフムの順](/assets/images/events/ruhr-coal-mining-history-guide-map-v2.webp "②はハニエルのボタ山です。2018年の閉山式典の会場とは異なります。番号は下の表と対応し、見学順は自由です。編集部作成の概略図（縮尺不同）。")
 
-## 世界遺産になった炭鉱「ツォルフェアアイン」
+赤い櫓を間近で見たいか、石炭と一緒に地上に出た岩がどこへ行ったかを知りたいか、それとも地下で働く人の目線に立ってみたいか。三つの都市で、それぞれ違うものが見られます。番号は見学先を区別するためのものです。
 
-炭鉱がなくなった後、ルール地方は、炭鉱や製鉄所の建物を壊さずに、博物館や文化施設として生かす道を選びました。その代表が、エッセンのツォルフェアアイン（Zollverein）です。
+| 見学先 | 見どころ | 出発の目印 |
+| --- | --- | --- |
+| ① エッセン｜ツォルフェアアイン | 炭鉱の建物と、旧選炭場に入るルール博物館。 | 路面電車107番「Zollverein」下車。 |
+| ② ボットロップ｜ハニエルのボタ山 | 採掘で出た岩が山になった場所。坂道を歩ける日に。 | 十字架の道の登り口はFernewaldstraßeとBirkhahnwegの交差点付近。 |
+| ③ ボーフム｜ドイツ鉱山博物館 | 移設した緑の櫓と地下の模擬坑道。 | U35「Deutsches Bergbau-Museum」下車。来館者入口はEuropaplatz 1。 |
 
-ドイツ・ユネスコ委員会によると、ツォルフェアアイン炭鉱は1851年から1986年まで石炭を掘っていました。1932年に操業を始めた第12立坑は、機能的で美しいデザインから「世界で最も美しい炭鉱」とも呼ばれました。ツォルフェアアインの施設は1986年12月23日に閉じられ、**2001年12月14日**にユネスコの世界遺産に登録されました（[ドイツ・ユネスコ委員会](https://www.unesco.de/staette/industriekomplex-zeche-zollverein-in-essen/)・[ツォルフェアアイン：歴史](https://www.zollverein.de/ueber-zollverein/geschichte/)）。
+## ① エッセン｜石炭が通った道を下る [Google マップ](https://www.google.com/maps/search/?api=1&query=51.4865%2C7.04408)
 
-今のツォルフェアアインには、かつての石炭の洗浄施設を使った「ルール博物館（Ruhr Museum）」があり、ルール地方の自然と歴史を紹介しています。広い敷地には、デザインの学校やレストラン、冬にはスケートリンクもあり、ツォルフェアアインによると、毎年約150万人が訪れています（[ツォルフェアアイン：歴史](https://www.zollverein.de/ueber-zollverein/geschichte/)）。
-
-:::article-info
-**世界遺産ツォルフェアアイン（エッセン）**
-
-「世界で最も美しい炭鉱」と呼ばれた場所
-
-- **1851〜1986年** — 石炭を掘っていた期間
-- **1932年** — 第12立坑が操業開始
-- **2001年12月14日** — ユネスコの世界遺産に登録
-- **年間約150万人** — 今の来場者（ツォルフェアアイン）
-
-出典：ドイツ・ユネスコ委員会、ツォルフェアアイン（2026年10月29日参照）
-
-整理：J-Connect。ドイツ・ユネスコ委員会とツォルフェアアインの資料に基づく（2026年10月29日参照）。
+:::photo-gallery
+![1992年のツォルフェアアイン旧選炭場を隣の建物の間から望む](/assets/images/events/c023-washery-1992.webp "1992年2月、博物館になる前の選炭場。第12立坑と第2ホールの間から。")
+![ツォルフェアアイン旧選炭場の高い位置に連絡通路が延びる外観](/assets/images/events/c023-washery-2026.webp "2026年4月、旧選炭場。建物の上部へ斜めに延びる通路が見えます。")
+![赤い鉄骨に縁取られた旧選炭場A14の地上入口](/assets/images/events/c023-washery-a14-2026.webp "同じ建物の足元。場内図では「Kohlenwäsche」、建物番号はA14です。")
 :::
 
-## 炭鉱の街を歩いてみる
+なぜ最後の炭鉱より先に、ここが世界遺産になったのでしょう。第12立坑を正面から見ると、鉄骨の脚の間にレンガの建物がすっぽり収まり、その両側にも高さのそろった建物が続きます。設計したフリッツ・シュップとマルティン・クレマーは、二つの軸に沿って施設を並べ、作業の流れを幾何学的な配置に落とし込みました。
 
-ルール地方には、ツォルフェアアインのほかにも、炭鉱の時代を伝える場所がたくさんあります。
+一例が「Kohlenwäsche」と書かれた選炭場。坑内から運び上げた石炭に交じる岩を取り除き、石炭を選り分ける建物でした。今は地上24mの階にルール博物館の受付があります。常設展では、かつて石炭が下りていった方向に沿って、三つの階を現在から過去へとたどります。窓のない貯蔵部やむき出しのコンクリートも、ここでは展示の一部です。
 
-1. **ドイツ鉱山博物館（ボーフム）**：炭鉱の仕組みや歴史を、実物の展示で学べる博物館です。
-2. **ツォルフェアアイン（エッセン）**：第12立坑の赤い櫓は、ルール地方の象徴です。ルール博物館の見学とあわせて、半日はかけたい場所です。
-3. **ボタ山（Halde）**：石炭を掘ったときに出た石を積み上げた山の多くは、今は公園や展望台になっています。頂上からは、ルール地方の街並みを一望できます。
+[ルール博物館](https://ruhrmuseum.de/besuch/informationen)は通常毎日10〜18時。12月24日・25日・31日は休館です。常設展の一般券は10ユーロ。特別展は別料金です。
 
-デュッセルドルフやケルンからは、電車で1時間ほどで行ける場所も多くあります。NRWの自然の楽しみ方は「[NRWの自然でのんびり](/germany/ja/living/nrw-nature-relax-guide/)」で紹介しています。かつて地下1,000メートルで石炭を掘っていた人々の街は、今、文化と緑の街へと姿を変えつつあります。赤い櫓を見上げながら、150年の歴史に思いをはせてみてください。
+## ② ボットロップ｜岩の行き先は山の上 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.549028%2C6.876278)
 
-## 参考情報（2026年10月29日参照）
+:::photo-gallery
+![木の生えた斜面とひび割れた地面が続くハニエルのボタ山の道](/assets/images/events/c023-halde-path-2023.webp "2023年7月、ハニエルのボタ山。足元の土と草の生えた斜面。")
+![灰色の斜面を登り、ハニエルのボタ山の稜線へ向かう道](/assets/images/events/c023-halde-crest-2017.webp "2017年8月、稜線へ続く登り道。整備前の記録で、現在の通行経路とは異なる場合があります。")
+:::
 
-- [連邦政治教育センター：ルールの炭鉱業](https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/)
-- [LWL：20世紀の経済史（工業）](https://www.lwl.org/westfaelische-geschichte/portal/Internet/input_felder/langDatensatz_ebene4.php?urlID=359&url_tabelle=tab_websegmente)
-- [ルール地域連合：ルール地方の炭鉱との別れ](https://www.rvr.ruhr/news/startseite-news/news/blick-zurueck-nach-vorn-das-ruhrgebiet-verabschiedet-sich-vom-bergbau-zahlreiche-ausstellungen-und-aktionen/)
-- [ドイツ鉱山博物館：プロスパー・ハニエル炭鉱の歴史](https://www.bergbaumuseum.de/en/research/research-projects/geschichte-des-bergwerks-prosper-haniel)
-- [ドイツ・ユネスコ委員会：ツォルフェアアイン炭鉱業遺産群](https://www.unesco.de/staette/industriekomplex-zeche-zollverein-in-essen/)
-- [ツォルフェアアイン：歴史](https://www.zollverein.de/ueber-zollverein/geschichte/)
+石炭を掘り出すと、一緒に大量の岩も出ます。石炭を選り分けたあとに残る岩石を積み上げたのが、ドイツ語で「Halde」と呼ぶボタ山です。選炭場で取り除いたものが、街の輪郭を変えるほどの量だったことが、坂道を自分の足で登るとよく分かります。
 
-本記事は公開情報をもとにした文化紹介です。施設の開館時間や料金は変わることがあります。最新の情報は、各施設の公式サイトでご確認ください。
+地図の②は見学できるボタ山「Halde Haniel」です。閉山式典のあった鉱山構内への案内ではありません。斜面に設けられた[十字架の道](https://kreuzweghaniel.de/)には15の地点があり、キリストの受難を描いた絵に炭鉱の作業道具が添えられています。道具の形を見比べながら、当日の通行案内に従って歩いてください。
+
+## ③ ボーフム｜ドルトムントから来た緑の櫓 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.4892%2C7.21722)
+
+![芝生と木立の奥にそびえるボーフムのドイツ鉱山博物館の緑の櫓](/assets/images/events/c023-bochum-headframe-2013.webp "2013年12月、ボーフム。エッセンの赤い櫓と脚の開き方を見比べてみてください。")
+
+博物館の上に立つ緑の櫓も、シュップとクレマーの設計です。もとはドルトムントのゲルマニア炭鉱にあり、閉山後に解体して1973年にここで組み直しました。建物をその場で使い続けたエッセンと、設備を丸ごと移したボーフム。同じ建築家の仕事が、別の形で残っています。
+
+地下20mに広がるのは、実際の鉱山をモデルにした約1.2kmの模擬坑道です。ここで石炭を採掘していたわけではありません。平日は原則ガイドツアーで見学し、週末とノルトライン＝ヴェストファーレン州の学校休暇中はガイドなしでも入れます。坑道にベビーカーは持ち込めません。
+
+[ボーフムのドイツ鉱山博物館](https://www.bergbaumuseum.de/besuch)は通常火〜日曜9:30〜17:30。月曜、1月1日、5月1日、12月24〜26日・31日は休館です。一般15ユーロ。坑道への最終入場は通常16時で、混雑時には早まることがあります。
+
+見学条件は2026年12月15日確認。月曜なら、エッセンのルール博物館とボーフムのドイツ鉱山博物館で開館日が違うことが、行き先を決める手がかりになります。出発前に各館の公式案内をご確認ください。

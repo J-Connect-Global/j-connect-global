@@ -354,8 +354,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-10",
-    "last_verified": "2026-12-10",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
       "日本人街",
@@ -377,15 +377,67 @@
     ],
     "official_sources": [
       {
-        "title": "Visit Düsseldorf：日本人街の店舗と地図（2026年12月10日確認）",
+        "title": "DB｜デュッセルドルフ中央駅の出口案内（PDF）",
+        "url": "https://www.bahnhof.de/downloads/station-plans/1401.pdf"
+      },
+      {
+        "title": "Visit Düsseldorf｜日本人街の店舗と地図",
         "url": "https://www.visitduesseldorf.de/erleben/sehenswertes/little-tokyo-duesseldorf"
       },
       {
-        "title": "デュッセルドルフ市：船舶博物館の住所・開館時間（2026年12月10日確認）",
+        "title": "市の記録｜日独併記の道路標識を設けた場所",
+        "url": "https://www.duesseldorf.de/medienportal/pressemitteilung?cHash=712e1f8eed835624e220ccb589e66ca2&tx_pld_frontpage%5Baction%5D=detail&tx_pld_frontpage%5Bcontroller%5D=FrontendNews&tx_pld_frontpage%5Bnews%5D=40480"
+      },
+      {
+        "title": "市の日本語・ドイツ語資料｜日本企業の進出（PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/B01/internationales/grafik/Staedtepartner/Chiba/Chiba_News_alt/Chiba_News_2021/Little_Toyko_am_Rhein/01-17_A_Japan-DUS_Japanstandort_web_bf.pdf"
+      },
+      {
+        "title": "市の日本語・ドイツ語資料｜日本料理店の歴史（PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/B01/internationales/grafik/Staedtepartner/Chiba/Chiba_News_alt/Chiba_News_2021/Little_Toyko_am_Rhein/01-17_A_Japan-DUS_Gastronomie_web_bf.pdf"
+      },
+      {
+        "title": "市の文化財案内｜ケーニヒスアレーと橋（PDF、15頁）",
+        "url": "https://www.duesseldorf.de/fileadmin/Amt63/denkmalschutz/pdf/Broschuere_Tag-des-offenen-Denkmals-2024_barrierefrei.pdf#page=15"
+      },
+      {
+        "title": "デュッセルドルフ市｜トリトンの噴水",
+        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/der-tritonenbrunnen-auf-der-koe-sprudelt-wieder/"
+      },
+      {
+        "title": "デュッセルドルフ市｜市庁舎とヤン・ヴェレム騎馬像",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/medientermin-22126-offizieller-abschluss-der-arbeiten-an-den-leuchten-am-jan-wellem-denkmal"
+      },
+      {
+        "title": "デュッセルドルフ市｜ブルク広場の城塔と火災の歴史",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/ein-schlossturm-auf-dem-burgplatz"
+      },
+      {
+        "title": "船舶博物館｜展示・休館日・料金・館内の段差",
+        "url": "https://www.schifffahrtmuseum.de/"
+      },
+      {
+        "title": "デュッセルドルフ市｜船舶博物館の住所・開館時間",
         "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/einrichtung/62291/show"
       },
       {
-        "title": "Rheinbahn：段差のない駅と停留所（2026年12月10日確認）",
+        "title": "デュッセルドルフ市｜ライン河岸トンネルと大階段",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/zoepel-wuerdigt-meilensteine-des-duesseldorfer-staedtebaus-1"
+      },
+      {
+        "title": "市立文書館｜1995年の遊歩道開通",
+        "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/zeitleiste/zeitleiste-11-1980-bis-2000/1995"
+      },
+      {
+        "title": "デュッセルドルフ市｜2026年の水位計の修復",
+        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/pegeluhr-am-rathausufer-wieder-in-betrieb"
+      },
+      {
+        "title": "Rheinbahn｜デュッセルドルフの路線図（PDF）",
+        "url": "https://cdn.rheinbahn.de/76026075ae63185f/562ad923fc8f/Duesseldorf_Barrierefrei.pdf"
+      },
+      {
+        "title": "Rheinbahn｜段差のない駅とエレベーター",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
       }
     ],
@@ -393,7 +445,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-10",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-03-10"
     },
     "image_alt": "デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会",
@@ -416,14 +468,14 @@
     "title": "ケルン観光ガイド｜大聖堂・旧市街・ライン川から街を読む",
     "slug": "cologne-city-guide",
     "category": "観光",
-    "summary": "ケルンを大聖堂、ローマ都市、戦後復興、ライン川の街という四つの層から紹介。半日から一日で文化の輪郭をつかむ観光ガイドです。",
+    "summary": "半日ならケルン中央駅から大聖堂、旧市場、魚市場を経てライン川へ。一日ならルートヴィヒ美術館か対岸の大階段を加えます。大聖堂の見学料、塔と宝物館の共通券の範囲、工事中の迂回路も紹介します。",
     "url": "/germany/ja/living/cologne-city-guide/",
     "markdown_path": "/content/living/cologne-city-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-22",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ケルン",
       "大聖堂",
@@ -439,44 +491,104 @@
     "canonical_url": "/germany/ja/living/cologne-city-guide/",
     "related_articles": [
       "cologne-family-trip",
+      "cologne-cathedral-632-years",
       "rhine-river-relax-guide",
-      "duesseldorf-city-guide",
-      "rhine-low-water-august-2026"
+      "germany-train-travel-guide"
     ],
     "official_sources": [
       {
-        "title": "Kölner Dom：見学・塔・宝物館チケット",
-        "url": "https://tickets.koelner-dom.de/en"
+        "title": "ケルン市｜大聖堂北側の工事と歩行者の迂回路（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung"
       },
       {
-        "title": "DB Bahnhof：Köln Hbfロッカー",
+        "title": "ドイツ鉄道｜ケルン中央駅のロッカー（2026年12月15日確認）",
         "url": "https://www.bahnhof.de/koeln-hbf/schliessfaecher"
       },
       {
-        "title": "KVB：チケット一覧",
-        "url": "https://www.kvb.koeln/abos-und-tickets/alle-tickets/"
+        "title": "ケルン大聖堂｜観光見学と礼拝、手荷物の制限（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/faq"
       },
       {
-        "title": "KVB：アプリとeezy.nrw",
-        "url": "https://www.kvb.koeln/abos-und-tickets/ticketkauf/kvb-app.html"
+        "title": "ケルン大聖堂｜2026年7月導入の観光見学料（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-juli-2026"
       },
       {
-        "title": "KVB：バリアフリー",
-        "url": "https://www.kvb.koeln/service/barrierefreiheit.html"
+        "title": "ケルン大聖堂｜公式チケットと入場口（2026年12月15日確認）",
+        "url": "https://tickets.koelner-dom.de/en"
       },
       {
-        "title": "KölnTourismus：Brauhaus文化",
+        "title": "ケルン大聖堂｜南塔の階段・持ち物・休業日・料金（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/turmbesteigung"
+      },
+      {
+        "title": "ケルン大聖堂｜宝物館の展示・休館日・料金（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/domschatzkammer"
+      },
+      {
+        "title": "ケルン大聖堂｜段差のないアクセス（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/barrierefreiheit"
+      },
+      {
+        "title": "ケルン大聖堂｜礎石から完成までの歴史（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/erleben/geschichte"
+      },
+      {
+        "title": "ケルン観光局｜ローマの北門のアーチ（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/roemertorbogen"
+      },
+      {
+        "title": "ケルン観光局｜旧市場（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/alter-markt"
+      },
+      {
+        "title": "ケルン観光局｜歴史的市庁舎と時計の下の木彫り（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/historisches-rathaus"
+      },
+      {
+        "title": "ケルン観光局｜大聖マルティン教会の再建（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/gross-st-martin"
+      },
+      {
+        "title": "ルートヴィヒ美術館｜所蔵作品と美術館の始まり（2026年12月15日確認）",
+        "url": "https://www.museum-ludwig.de/de/museum/sammlung/die-sammlung-des-museum-ludwig"
+      },
+      {
+        "title": "ルートヴィヒ美術館｜入館料・開館日・例外（2026年12月15日確認）",
+        "url": "https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten"
+      },
+      {
+        "title": "ルートヴィヒ美術館｜荷物・館内の移動（2026年12月15日確認）",
+        "url": "https://www.museum-ludwig.de/de/besuch/informationen/faq-besuch-planen"
+      },
+      {
+        "title": "ケルン市｜ホーエンツォレルン橋の沿革と歩行者通路（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/bruecken/hohenzollernbruecke"
+      },
+      {
+        "title": "ケルン観光局｜橋を渡った先の線路跡と眺望（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/hohenzollernbruecke"
+      },
+      {
+        "title": "ケルン観光局｜ドイツ地区の大階段（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/rheinboulevard"
+      },
+      {
+        "title": "ケルン観光局｜食堂の習慣とケルシュのグラス（2026年12月15日確認）",
         "url": "https://www.koelntourismus.de/essen-trinken/brauhaeuser"
+      },
+      {
+        "title": "ライン・ジーク運輸連合（VRS）｜乗り継ぎとダイヤ変更（2026年12月15日確認）",
+        "url": "https://www.vrs.de/fahren/fahrplanauskunft"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-22",
-      "next_review_due": "2026-09-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "image_alt": "ケルン観光ガイドの記事イメージ",
+    "image_alt": "ライン川に架かるホーエンツォレルン橋のアーチと対岸のケルン大聖堂",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
       "regions": [
@@ -492,7 +604,8 @@
       "image": "/assets/images/living/cologne-gross-st-martin-old-town-editorial-photo.webp",
       "image_alt": "ケルン旧市街のグロース・ザンクト・マルティン教会",
       "image_credit": "J-Connect編集部撮影"
-    }
+    },
+    "image": "/assets/img/living/cologne-city-guide.webp"
   },
   {
     "id": "T003",
@@ -8483,16 +8596,16 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2026-12-23"
     },
     "published": true,
-    "title": "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、大晦日・元日に遊べる3都市",
+    "title": "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン",
     "category": "家族・子育て",
     "summary": "ブリュールの遊園地、ミュンスターの動物園、ハンブルクのミニチュア・ワンダーランドを日別に比較。年末年始の家族料金、駐車場、休日の交通、雨の日の代案から日帰り・1泊・2泊の予定を立てられます。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-new-year-family-trips/",
     "tags": [
       "年末年始",
@@ -8500,7 +8613,7 @@
       "冬休み",
       "元日"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-family-trip",
@@ -8523,6 +8636,50 @@
       {
         "title": "www.miniatur-wunderland.de｜日別の営業案内",
         "url": "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+      },
+      {
+        "title": "www.phantasialand.de｜遊園地の営業カレンダー",
+        "url": "https://www.phantasialand.de/de/themenpark/oeffnungszeiten/"
+      },
+      {
+        "title": "www.phantasialand.de｜シャトル時刻表・臨時乗り場・駐車場",
+        "url": "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/"
+      },
+      {
+        "title": "www.allwetterzoo.de｜動物園の家族券・駐車料金",
+        "url": "https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/"
+      },
+      {
+        "title": "www.allwetterzoo.de｜メランティ熱帯館",
+        "url": "https://www.allwetterzoo.de/de/zoo-entdecken/tierwelten/merantihalle/"
+      },
+      {
+        "title": "www.stadtwerke-muenster.de｜ミュンスター市バスの年末年始ダイヤ",
+        "url": "https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜入場枠のカレンダー",
+        "url": "https://www.miniatur-wunderland.de/tickets"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜ミニチュア・ワンダーランドの入館料",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/preise/"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜倉庫街の入口・公共交通・駐車場",
+        "url": "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/anfahrt/"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜模型空港の仕組み",
+        "url": "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/flughafen-knuffingen-airport"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜模型のハンブルク",
+        "url": "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/hamburg"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜クヌッフィンゲンの街と消防車",
+        "url": "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen"
       }
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",

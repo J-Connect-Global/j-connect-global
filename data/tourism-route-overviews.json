@@ -574,113 +574,126 @@
     {
       "slug": "cologne-city-guide",
       "title": "ケルン中心部とライン川の基本ルート",
-      "alt": "Köln Hauptbahnhofから大聖堂、旧市街、ライン川沿い、Hohenzollernbrückeを巡る観光案内図",
+      "alt": "ケルン中央駅、大聖堂から南の旧市街へ。ライン川の西岸の美術館と東岸のドイツ地区に分かれる7地点",
       "nodes": [
         {
-          "id": "dom",
-          "label": "Köln Hbf / Dom",
-          "note": "到着・荷物",
-          "x": 110,
-          "y": 231,
-          "latitude": 50.9413035,
-          "longitude": 6.958138,
-          "source": "https://www.openstreetmap.org/way/4532022"
-        },
-        {
-          "id": "altstadt",
-          "label": "Altstadt",
-          "note": "広場をつなぐ",
-          "x": 199.8,
-          "y": 430,
-          "latitude": 50.9386483,
-          "longitude": 6.9601872,
-          "source": "https://www.openstreetmap.org/way/528946167"
-        },
-        {
-          "id": "river",
-          "label": "Rheinufer",
-          "note": "川沿い",
-          "x": 311.1,
-          "y": 406,
-          "latitude": 50.9389688,
-          "longitude": 6.9627291,
-          "source": "https://www.openstreetmap.org/way/4532046"
-        },
-        {
-          "id": "bridge",
-          "label": "Hohenzollernbrücke",
-          "note": "渡るか途中判断",
-          "x": 441.4,
-          "y": 220.9,
-          "latitude": 50.9414376,
-          "longitude": 6.9657041,
-          "source": "https://www.openstreetmap.org/way/268130024"
-        },
-        {
-          "id": "deutz",
-          "label": "Deutz側",
-          "note": "対岸の眺め",
-          "x": 710,
-          "y": 300,
-          "latitude": 50.9403829,
-          "longitude": 6.9718364,
-          "source": "https://www.openstreetmap.org/node/13396033603"
-        },
-        {
-          "id": "return",
-          "label": "駅へ戻る",
-          "note": "短縮ルート",
-          "x": 150.8,
-          "y": 120,
-          "optional": true,
+          "id": "stop1",
+          "label": "Köln Hbf",
+          "note": "① ケルン中央駅",
+          "x": 238.5,
+          "y": 109.0,
           "latitude": 50.9427839,
           "longitude": 6.9590705,
           "source": "https://www.openstreetmap.org/node/2399559029"
+        },
+        {
+          "id": "stop2",
+          "label": "Kölner Dom",
+          "note": "② ケルン大聖堂",
+          "x": 200.0,
+          "y": 202.0,
+          "latitude": 50.941307,
+          "longitude": 6.9581112,
+          "source": "https://www.openstreetmap.org/way/4532022"
+        },
+        {
+          "id": "stop3",
+          "label": "Alter Markt",
+          "note": "③ 旧市場",
+          "x": 275.0,
+          "y": 358.0,
+          "latitude": 50.9385973,
+          "longitude": 6.9600567,
+          "source": "https://www.openstreetmap.org/way/528946167"
+        },
+        {
+          "id": "stop4",
+          "label": "Fischmarkt / Rheingarten",
+          "note": "④ 魚市場と川辺",
+          "x": 359.5,
+          "y": 341.0,
+          "latitude": 50.9388008,
+          "longitude": 6.9625628,
+          "source": "https://www.openstreetmap.org/way/4532046"
+        },
+        {
+          "id": "stop5",
+          "label": "Museum Ludwig",
+          "note": "⑤ 屋内で過ごすならルートヴィヒ美術館",
+          "x": 321.5,
+          "y": 231.0,
+          "latitude": 50.9408347,
+          "longitude": 6.9600217,
+          "source": "https://www.openstreetmap.org/node/633480736"
+        },
+        {
+          "id": "stop6",
+          "label": "Hohenzollernbrücke",
+          "note": "⑥ ホーエンツォレルン橋",
+          "x": 475.0,
+          "y": 189.0,
+          "latitude": 50.9414395,
+          "longitude": 6.9657044,
+          "source": "https://www.openstreetmap.org/way/268130024"
+        },
+        {
+          "id": "stop7",
+          "label": "Rheinboulevard",
+          "note": "⑦ ドイツ地区の大階段",
+          "x": 599.0,
+          "y": 326.5,
+          "latitude": 50.9392002,
+          "longitude": 6.9684433,
+          "source": "https://www.openstreetmap.org/way/360111604"
         }
       ],
       "edges": [
         [
-          "dom",
-          "altstadt"
+          "stop1",
+          "stop2"
         ],
         [
-          "altstadt",
-          "river"
+          "stop2",
+          "stop3"
         ],
         [
-          "river",
-          "bridge"
-        ],
-        [
-          "bridge",
-          "deutz"
+          "stop3",
+          "stop4"
         ]
       ],
       "optionalEdges": [
         [
-          "river",
-          "return"
+          "stop4",
+          "stop5"
+        ],
+        [
+          "stop4",
+          "stop6"
+        ],
+        [
+          "stop6",
+          "stop7"
         ]
       ],
       "illustration": {
         "asset": "/assets/images/living/cologne-city-guide-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/cologne-city-guide-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "ケルン定番観光ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "④のピンは魚市場の前の川辺。ここから⑤の美術館へ戻るか、⑥の橋を渡って⑦の大階段へ。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "cologne-family-trip",
@@ -872,113 +885,125 @@
     {
       "slug": "duesseldorf-city-guide",
       "title": "デュッセルドルフ中心部の基本ルート",
-      "alt": "Düsseldorf Hauptbahnhofから日本人街、Königsallee、旧市街、ライン川沿いへ歩く観光案内図",
+      "alt": "デュッセルドルフ中央駅から北西へ。日本人街、シャドー広場、ケーニヒスアレーを通り、旧市街からライン川に出る7地点",
       "nodes": [
         {
-          "id": "hbf",
+          "id": "stop1",
           "label": "Düsseldorf Hbf",
-          "note": "到着",
-          "x": 710,
-          "y": 329.9,
-          "latitude": 51.219734,
-          "longitude": 6.7943015,
-          "source": "https://www.openstreetmap.org/node/1880180223"
+          "note": "① 中央駅",
+          "x": 605.0,
+          "y": 402.5,
+          "latitude": 51.220312,
+          "longitude": 6.792701,
+          "source": "https://www.openstreetmap.org/node/492515483"
         },
         {
-          "id": "immermann",
+          "id": "stop2",
           "label": "Immermannstraße",
-          "note": "食事・買い物",
-          "x": 619.3,
-          "y": 223.6,
+          "note": "② 日本人街",
+          "x": 525.0,
+          "y": 302.5,
           "latitude": 51.2234269,
           "longitude": 6.7888916,
           "source": "https://www.openstreetmap.org/way/327140965"
         },
         {
-          "id": "koe",
-          "label": "Königsallee",
-          "note": "西へ進む",
-          "x": 458.4,
-          "y": 139,
-          "latitude": 51.2263661,
-          "longitude": 6.7793031,
-          "source": "https://www.openstreetmap.org/way/621308780"
+          "id": "stop3",
+          "label": "Schadowplatz / Kö-Bogen",
+          "note": "③ シャドー広場",
+          "x": 386.0,
+          "y": 177.5,
+          "latitude": 51.226353,
+          "longitude": 6.780552,
+          "source": "https://www.openstreetmap.org/way/142783051"
         },
         {
-          "id": "altstadt",
-          "label": "Altstadt / Burgplatz",
-          "note": "旧市街",
-          "x": 325.4,
-          "y": 120,
-          "latitude": 51.2270276,
-          "longitude": 6.7713702,
-          "source": "https://www.openstreetmap.org/relation/7360802"
+          "id": "stop4",
+          "label": "Königsallee / Triton-Brunnen",
+          "note": "④ ケーニヒスアレー",
+          "x": 338.5,
+          "y": 223.0,
+          "latitude": 51.225415,
+          "longitude": 6.778896,
+          "source": "https://www.openstreetmap.org/node/679757995"
         },
         {
-          "id": "river",
-          "label": "Rheinufer",
-          "note": "川沿い",
-          "x": 287.9,
-          "y": 215.5,
-          "latitude": 51.2237091,
-          "longitude": 6.7691356,
-          "source": "https://www.openstreetmap.org/way/150157819"
+          "id": "stop5",
+          "label": "Marktplatz",
+          "note": "⑤ 旧市街",
+          "x": 179.5,
+          "y": 210.5,
+          "latitude": 51.225853,
+          "longitude": 6.771975,
+          "source": "https://www.openstreetmap.org/node/1376306864"
         },
         {
-          "id": "hafen",
-          "label": "MedienHafen",
-          "note": "時間がある場合",
-          "x": 110,
-          "y": 430,
-          "optional": true,
-          "latitude": 51.2162541,
-          "longitude": 6.7585304,
-          "source": "https://www.openstreetmap.org/relation/214907"
+          "id": "stop6",
+          "label": "Burgplatz / Schlossturm",
+          "note": "⑥ ブルク広場",
+          "x": 137.5,
+          "y": 164.5,
+          "latitude": 51.227394,
+          "longitude": 6.771086,
+          "source": "https://www.openstreetmap.org/way/45774488"
+        },
+        {
+          "id": "stop7",
+          "label": "Rathausufer",
+          "note": "⑦ ライン川の遊歩道",
+          "x": 119.0,
+          "y": 244.0,
+          "latitude": 51.225157,
+          "longitude": 6.770069,
+          "source": "https://www.openstreetmap.org/way/150157818"
         }
       ],
       "edges": [
         [
-          "hbf",
-          "immermann"
+          "stop1",
+          "stop2"
         ],
         [
-          "immermann",
-          "koe"
+          "stop2",
+          "stop3"
         ],
         [
-          "koe",
-          "altstadt"
+          "stop3",
+          "stop4"
         ],
         [
-          "altstadt",
-          "river"
+          "stop4",
+          "stop5"
+        ],
+        [
+          "stop5",
+          "stop6"
+        ],
+        [
+          "stop6",
+          "stop7"
         ]
       ],
-      "optionalEdges": [
-        [
-          "river",
-          "hafen"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/duesseldorf-city-guide-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/duesseldorf-city-guide-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "デュッセルドルフ中心部の半日ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "①中央駅は右下、⑦川沿いは左下。点線は見学順を示します。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "duesseldorf-family-trip",

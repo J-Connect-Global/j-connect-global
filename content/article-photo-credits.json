@@ -1609,19 +1609,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hafengeburtstag_2015_Einlaufparade_Wende.jpg",
-      "author": "Michael Krahe",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
-      "files": [
-        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade.webp",
-        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade-768w.webp",
-        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Japantag_in_D%C3%BCsseldorf,_2024_(04).jpg",
       "author": "Kürschner",
       "license": "CC0 1.0",
@@ -8990,6 +8977,689 @@
       "modifications": "縮小・WebP変換。同ライセンスで掲載。",
       "files": [
         "/assets/images/living/t015-munich-isar-bridge.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+      "author": "Jörg Braukmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。SNS用はJPEG。同ライセンスで掲載",
+      "files": [
+        "/assets/img/living/berlin-weekend-trip.webp",
+        "/assets/img/living/berlin-weekend-trip-768w.webp",
+        "/assets/img/living/berlin-weekend-trip-480w.webp"
+      ],
+      "source_title": "Reichstagsgebäude von Westen"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011-03-29_Hauptbahnhof_interior_2.jpg",
+      "author": "User:Orderinchaos",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-hbf-sbahn-hall-2011.webp",
+        "/assets/images/living/berlin-hbf-sbahn-hall-2011-768w.webp",
+        "/assets/images/living/berlin-hbf-sbahn-hall-2011-480w.webp"
+      ],
+      "source_title": "2011-03-29 Hauptbahnhof interior 2"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gustav-Heinemann-Br%C3%BCcke.JPG",
+      "author": "Ben Titze",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/berlin-hbf-gustav-heinemann-2006.webp",
+        "/assets/images/living/berlin-hbf-gustav-heinemann-2006-768w.webp",
+        "/assets/images/living/berlin-hbf-gustav-heinemann-2006-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_Reichstag_in_Berlin,_3_June_1945._BU8573.jpg",
+      "author": "No 5 Army Film & Photographic Unit, Hewitt (Sgt)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/berlin-reichstag-ruins-1945.webp",
+        "/assets/images/living/berlin-reichstag-ruins-1945-768w.webp",
+        "/assets/images/living/berlin-reichstag-ruins-1945-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mauer_hinter_Reichstag.jpg",
+      "author": "Dr. Alexander Mayer",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-reichstag-wall-december-1989.webp",
+        "/assets/images/living/berlin-reichstag-wall-december-1989-768w.webp",
+        "/assets/images/living/berlin-reichstag-wall-december-1989-480w.webp"
+      ],
+      "source_title": "Mauer hinter Reichstag"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_(1988).jpg",
+      "author": "Raugeier",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-brandenburg-gate-wall-1988.webp",
+        "/assets/images/living/berlin-brandenburg-gate-wall-1988-768w.webp",
+        "/assets/images/living/berlin-brandenburg-gate-wall-1988-480w.webp"
+      ],
+      "source_title": "Brandenburger Tor (1988)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aussichtsplattform_vor_dem_Brandenburger_Tor,_1988.JPG",
+      "author": "Roland Arhelger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-gate-viewing-platform-1988.webp",
+        "/assets/images/living/berlin-gate-viewing-platform-1988-768w.webp",
+        "/assets/images/living/berlin-gate-viewing-platform-1988-480w.webp"
+      ],
+      "source_title": "Aussichtsplattform vor dem Brandenburger Tor, 1988"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_12_89.jpg",
+      "author": "Superikonoskop",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-gate-reopened-december-1989.webp",
+        "/assets/images/living/berlin-gate-reopened-december-1989-768w.webp",
+        "/assets/images/living/berlin-gate-reopened-december-1989-480w.webp"
+      ],
+      "source_title": "Brandenburger Tor 12 89"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_-_Staatsoper_Unter_den_Linden.jpg",
+      "author": "Marek Śliwecki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-staatsoper-2018.webp",
+        "/assets/images/living/berlin-staatsoper-2018-768w.webp",
+        "/assets/images/living/berlin-staatsoper-2018-480w.webp"
+      ],
+      "source_title": "Berlin - Staatsoper Unter den Linden"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bebelplatz_mit_Mahnmal_B%C3%BCcherverbrennung_Aug_2009.jpg",
+      "author": "Kemmi.1 (Stefan Kemmerling)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-bebelplatz-memorial-2009.webp",
+        "/assets/images/living/berlin-bebelplatz-memorial-2009-768w.webp",
+        "/assets/images/living/berlin-bebelplatz-memorial-2009-480w.webp"
+      ],
+      "source_title": "Bebelplatz mit Mahnmal Bücherverbrennung Aug 2009"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Neues_Museum_001.JPG",
+      "author": "Janericloebe",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/berlin-neues-museum-west-2009.webp",
+        "/assets/images/living/berlin-neues-museum-west-2009-768w.webp",
+        "/assets/images/living/berlin-neues-museum-west-2009-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin,_Bernauer_Stra%C3%9Fe,_%C3%9Cberblick_2014-07.jpg",
+      "author": "HerrAdams",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-bernauer-street-2014.webp",
+        "/assets/images/living/berlin-bernauer-street-2014-768w.webp",
+        "/assets/images/living/berlin-bernauer-street-2014-480w.webp"
+      ],
+      "source_title": "Berlin, Bernauer Straße, Überblick 2014-07"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bernauer_Stra%C3%9Fe_Berlin_Ecke_Ackerstra%C3%9Fe_2024.jpg",
+      "author": "Traktorminze",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-bernauer-acker-2024.webp",
+        "/assets/images/living/berlin-bernauer-acker-2024-768w.webp",
+        "/assets/images/living/berlin-bernauer-acker-2024-480w.webp"
+      ],
+      "source_title": "Bernauer Straße Berlin Ecke Ackerstraße 2024"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Bernauer_Strasse.jpg",
+      "author": "Einaz80",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-bernauer-walls-2018.webp",
+        "/assets/images/living/berlin-bernauer-walls-2018-768w.webp",
+        "/assets/images/living/berlin-bernauer-walls-2018-480w.webp"
+      ],
+      "source_title": "Berlin Wall Bernauer Strasse"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clp_20240701_6872_Bf_Berlin_Nordbahnhof_Zugangsbauwerk_Gartenstra%C3%9Fe.jpg",
+      "author": "Platte",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-nordbahnhof-gartenstrasse-2024.webp",
+        "/assets/images/living/berlin-nordbahnhof-gartenstrasse-2024-768w.webp",
+        "/assets/images/living/berlin-nordbahnhof-gartenstrasse-2024-480w.webp"
+      ],
+      "source_title": "Clp 20240701 6872 Bf Berlin Nordbahnhof Zugangsbauwerk Gartenstraße"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:19891029f_Oberbaumbr%C3%BCcke.jpg",
+      "author": "Roehrensee",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-oberbaum-bridge-october-1989.webp",
+        "/assets/images/living/berlin-oberbaum-bridge-october-1989-768w.webp",
+        "/assets/images/living/berlin-oberbaum-bridge-october-1989-480w.webp"
+      ],
+      "source_title": "19891029f Oberbaumbrücke"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin,_Kreuzberg,_Eisenbahnstrasse_42-43,_Markthalle_IX.jpg",
+      "author": "Jörg Zägel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/berlin-markthalle-neun-2012.webp",
+        "/assets/images/living/berlin-markthalle-neun-2012-768w.webp",
+        "/assets/images/living/berlin-markthalle-neun-2012-480w.webp"
+      ],
+      "source_title": "Berlin, Kreuzberg, Eisenbahnstrasse 42-43, Markthalle IX"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altstadt_Bad_Wildungen.jpg",
+      "author": "Gestebier",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t021-market-square.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0119924_Gasse_mit_Fachwerkh%C3%A4usern_in_der_Altstadt.jpg",
+      "author": "Paul Wolff / Deutsche Fotothek, df_hauptkatalog_0119924",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-timbered-lane.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Conrad_von_Soest_002.jpg",
+      "author": "Conrad von Soest / The Yorck Project",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-winged-altarpiece.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Conrad_von_Soest,_%27Brillenapostel%27_(1403).jpg",
+      "author": "Conrad von Soest",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-reading-apostle.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brunnenallee_1_(Bad_Wildungen).jpg",
+      "author": "Gliwi",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-brunnenallee-1.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brunnenallee_52_(Bad_Wildungen).jpg",
+      "author": "Gliwi",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-brunnenallee-52.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wandelhalle_Bad_Wildungen_2020.jpg",
+      "author": "Gerd Fahrenhorst",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-wandelhalle.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Musikpavillon_Kurpark_(Bad_Wildungen).jpg",
+      "author": "Gliwi",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-music-pavilion.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kurpark_(Bad_Wildungen).jpg",
+      "author": "Gliwi",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-kurpark-trees.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichstein,_von_S%C3%BCden_Bad_Wildungen_20200901_001.jpg",
+      "author": "Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t021-friedrichstein.webp"
+      ]
+    },
+    {
+      "source_name": "Edersee",
+      "source_url": "https://www.edersee.com/poi/helenenquelle",
+      "author": "Sarah Riebeling",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-helenenquelle-shelter.webp"
+      ]
+    },
+    {
+      "source_name": "Edersee",
+      "source_url": "https://www.edersee.com/poi/helenenquelle",
+      "author": "Sarah Riebeling",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t021-helenenquelle-water.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Banana-boot_8246.jpg",
+      "author": "Ein Dahmer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-winter-01.webp",
+        "/assets/images/events/germany-calendar-2027-winter-01-768w.webp",
+        "/assets/images/events/germany-calendar-2027-winter-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-03-22_Event,_Leipziger_Buchmesse_und_Manga-Comic-Con_2024_STP_8125_by_Stepro.jpg",
+      "author": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-winter-03.webp",
+        "/assets/images/events/germany-calendar-2027-winter-03-768w.webp",
+        "/assets/images/events/germany-calendar-2027-winter-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-03-22_Event,_Leipziger_Buchmesse_und_Manga-Comic-Con_2024_STP_8259_by_Stepro.jpg",
+      "author": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-winter-04.webp",
+        "/assets/images/events/germany-calendar-2027-winter-04-768w.webp",
+        "/assets/images/events/germany-calendar-2027-winter-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coking_plant_Hansa_Dortmund_Huckarde_Germany.jpg",
+      "author": "Christian A. Schröder ( ChristianSchd )",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-ruhr-01.webp",
+        "/assets/images/events/germany-calendar-2027-ruhr-01-768w.webp",
+        "/assets/images/events/germany-calendar-2027-ruhr-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kokerei_Hansa-7934.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-ruhr-02.webp",
+        "/assets/images/events/germany-calendar-2027-ruhr-02-768w.webp",
+        "/assets/images/events/germany-calendar-2027-ruhr-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2053_Nordstern_park.JPG",
+      "author": "Spyrosdrakopoulos",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-ruhr-03.webp",
+        "/assets/images/events/germany-calendar-2027-ruhr-03-768w.webp",
+        "/assets/images/events/germany-calendar-2027-ruhr-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hafengeburtstag_2015_Segler.jpg",
+      "author": "Michael Krahe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-water-01.webp",
+        "/assets/images/events/germany-calendar-2027-water-01-768w.webp",
+        "/assets/images/events/germany-calendar-2027-water-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamborg_Port_Anniversary_2025_(bqiwwa).jpg",
+      "author": "Thomas Dahlstrøm Nielsen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-water-02.webp",
+        "/assets/images/events/germany-calendar-2027-water-02-768w.webp",
+        "/assets/images/events/germany-calendar-2027-water-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japantag_in_D%C3%BCsseldorf,_2024_(08a),_Toyota_Aygo_X_Parcour_Tour.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-water-03.webp",
+        "/assets/images/events/germany-calendar-2027-water-03-768w.webp",
+        "/assets/images/events/germany-calendar-2027-water-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feuerwerk_Japantag_2023_D%C3%BCsseldorf.jpg",
+      "author": "Steffen Flor",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-water-04.webp",
+        "/assets/images/events/germany-calendar-2027-water-04-768w.webp",
+        "/assets/images/events/germany-calendar-2027-water-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Documenta_kassel_2022_d15_._Tent.jpg",
+      "author": "Emergency Room Thierry Geoffroy / Colonel",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-summer-01.webp",
+        "/assets/images/events/germany-calendar-2027-summer-01-768w.webp",
+        "/assets/images/events/germany-calendar-2027-summer-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1108_Fridericianum_Kassel.jpg",
+      "author": "Jens Haines",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-summer-02.webp",
+        "/assets/images/events/germany-calendar-2027-summer-02-768w.webp",
+        "/assets/images/events/germany-calendar-2027-summer-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atalanta_MMSI_211337780_S_Kiel_27-06-2026_(4).jpg",
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-summer-04.webp",
+        "/assets/images/events/germany-calendar-2027-summer-04-768w.webp",
+        "/assets/images/events/germany-calendar-2027-summer-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Main_Entrance_at_Gamescom_2025_in_Cologne,_Germany.jpg",
+      "author": "RAWdz Ivan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-games-01.webp",
+        "/assets/images/events/germany-calendar-2027-games-01-768w.webp",
+        "/assets/images/events/germany-calendar-2027-games-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hall_4_Exit-Entrance_at_Gamescom_2025_in_Cologne,_Germany.jpg",
+      "author": "RAWdz Ivan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-games-02.webp",
+        "/assets/images/events/germany-calendar-2027-games-02-768w.webp",
+        "/assets/images/events/germany-calendar-2027-games-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gamescom_2025_7.jpg",
+      "author": "Dulamas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-games-03.webp",
+        "/assets/images/events/germany-calendar-2027-games-03-768w.webp",
+        "/assets/images/events/germany-calendar-2027-games-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sundern-Linnepe_Linneper_Stra%C3%9Fe_6-4.JPG",
+      "author": "Falkmart",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-monuments-01.webp",
+        "/assets/images/events/germany-calendar-2027-monuments-01-768w.webp",
+        "/assets/images/events/germany-calendar-2027-monuments-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lemgo_-_2025-09-14_-_Breite_Stra%C3%9Fe_39_(DSC06278).jpg",
+      "author": "Tsungam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-monuments-02.webp",
+        "/assets/images/events/germany-calendar-2027-monuments-02-768w.webp",
+        "/assets/images/events/germany-calendar-2027-monuments-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Herhahn_23.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-monuments-03.webp",
+        "/assets/images/events/germany-calendar-2027-monuments-03-768w.webp",
+        "/assets/images/events/germany-calendar-2027-monuments-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Munich_-_Oktoberfest_-_2012-09-22_-_IMG_7074.jpg",
+      "author": "Poudou99",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-fest-01.webp",
+        "/assets/images/events/germany-calendar-2027-fest-01-768w.webp",
+        "/assets/images/events/germany-calendar-2027-fest-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_2012_(258).jpg",
+      "author": "Soluvo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-fest-02.webp",
+        "/assets/images/events/germany-calendar-2027-fest-02-768w.webp",
+        "/assets/images/events/germany-calendar-2027-fest-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012-12_08_Bundesrepublik_Deutschland_Bayern_Franken_N%C3%BCrnberg_e.jpg",
+      "author": "Lothar Weber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-fest-04.webp",
+        "/assets/images/events/germany-calendar-2027-fest-04-768w.webp",
+        "/assets/images/events/germany-calendar-2027-fest-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_2023_-_Kinderweihnacht_013.jpg",
+      "author": "DALIBRI",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-calendar-2027-fest-05.webp",
+        "/assets/images/events/germany-calendar-2027-fest-05-768w.webp",
+        "/assets/images/events/germany-calendar-2027-fest-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hafengeburtstag_2015_Einlaufparade_Wende.jpg",
+      "author": "Michael Krahe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebPおよびJPEG変換。同一ライセンスで掲載。",
+      "files": [
+        "/assets/img/events/germany-events-2027-photo-20261202-480w.webp",
+        "/assets/img/events/germany-events-2027-photo-20261202-768w.webp",
+        "/assets/img/events/germany-events-2027-photo-20261202.webp",
+        "/assets/img/events/germany-events-2027-photo-20261202-og.jpg",
+        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade.webp",
+        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade-768w.webp",
+        "/assets/images/events/hamburg-hafengeburtstag-einlaufparade-480w.webp"
       ]
     }
   ]

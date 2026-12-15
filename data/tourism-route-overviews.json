@@ -211,127 +211,121 @@
     {
       "slug": "berlin-weekend-trip",
       "title": "ベルリン中心部を東へ進む基本ルート",
-      "alt": "Berlin HauptbahnhofからReichstag、Brandenburger Tor、Museum Islandへ向かう観光案内図",
+      "alt": "ベルリン中央駅から南の国会議事堂と門、記念碑を経て、東の博物館島へ。翌日は北のベルナウアー通りへ",
       "nodes": [
         {
-          "id": "hbf",
+          "id": "stop1",
           "label": "Berlin Hbf",
-          "note": "到着",
-          "x": 110,
-          "y": 283.9,
-          "latitude": 52.5250175,
-          "longitude": 13.369448,
+          "note": "① ベルリン中央駅",
+          "x": 129.0,
+          "y": 162.5,
+          "latitude": 52.5250143,
+          "longitude": 13.3694501,
           "source": "https://www.openstreetmap.org/relation/3600565"
         },
         {
-          "id": "reichstag",
+          "id": "stop2",
           "label": "Reichstag",
-          "note": "予約時刻を固定",
-          "x": 245.6,
-          "y": 367.3,
-          "latitude": 52.5186538,
-          "longitude": 13.3761015,
+          "note": "② 国会議事堂",
+          "x": 246.5,
+          "y": 273.5,
+          "latitude": 52.5185958,
+          "longitude": 13.3761008,
           "source": "https://www.openstreetmap.org/relation/2201742"
         },
         {
-          "id": "gate",
+          "id": "stop3",
           "label": "Brandenburger Tor",
-          "note": "東へ進む",
-          "x": 278.3,
-          "y": 398.6,
-          "latitude": 52.5162699,
-          "longitude": 13.3777034,
+          "note": "③ ブランデンブルク門",
+          "x": 271.0,
+          "y": 343.0,
+          "latitude": 52.5162749,
+          "longitude": 13.3777025,
           "source": "https://www.openstreetmap.org/way/518071791"
         },
         {
-          "id": "memorial",
+          "id": "stop4",
           "label": "Holocaust-Mahnmal",
-          "note": "南側",
-          "x": 299.3,
-          "y": 430,
-          "latitude": 52.5138731,
-          "longitude": 13.3787346,
+          "note": "④ ホロコースト記念碑",
+          "x": 283.5,
+          "y": 413.5,
+          "latitude": 52.5138996,
+          "longitude": 13.378714,
           "source": "https://www.openstreetmap.org/way/172234733"
         },
         {
-          "id": "linden",
+          "id": "stop5",
           "label": "Unter den Linden",
-          "note": "大通り",
-          "x": 613.6,
-          "y": 385.3,
-          "latitude": 52.5172847,
-          "longitude": 13.3941571,
+          "note": "⑤ ウンター・デン・リンデン",
+          "x": 495.0,
+          "y": 317.0,
+          "latitude": 52.517267,
+          "longitude": 13.3941597,
           "source": "https://www.openstreetmap.org/way/340498982"
         },
         {
-          "id": "island",
-          "label": "Museumsinsel",
-          "note": "初日の終点",
-          "x": 710,
-          "y": 385.6,
+          "id": "stop6",
+          "label": "U Museumsinsel",
+          "note": "⑥ 博物館島",
+          "x": 581.5,
+          "y": 316.5,
           "latitude": 52.5172626,
           "longitude": 13.3988844,
           "source": "https://www.openstreetmap.org/node/9082329700"
         },
         {
-          "id": "wall",
-          "label": "壁・地区散策",
-          "note": "2日目の選択",
-          "x": 624.2,
-          "y": 120,
-          "optional": true,
-          "latitude": 52.5375133,
-          "longitude": 13.3946755,
+          "id": "stop7",
+          "label": "Gedenkstätte Berliner Mauer",
+          "note": "⑦ ベルリンの壁記念館",
+          "x": 542.0,
+          "y": 117.5,
+          "latitude": 52.5366326,
+          "longitude": 13.3961789,
           "source": "https://www.openstreetmap.org/relation/14375945"
         }
       ],
       "edges": [
         [
-          "hbf",
-          "reichstag"
+          "stop1",
+          "stop2"
         ],
         [
-          "reichstag",
-          "gate"
+          "stop2",
+          "stop3"
         ],
         [
-          "gate",
-          "memorial"
+          "stop3",
+          "stop4"
         ],
         [
-          "memorial",
-          "linden"
+          "stop4",
+          "stop5"
         ],
         [
-          "linden",
-          "island"
+          "stop5",
+          "stop6"
         ]
       ],
-      "optionalEdges": [
-        [
-          "island",
-          "wall"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/berlin-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/berlin-weekend-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "ベルリンMitte歴史ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "緑の点線は初日の見学順。⑦は翌日、公共交通で訪ねる壁の記念館です。別案のイーストサイドギャラリーは図の東側の範囲外です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "bremen-weekend-trip",
@@ -2146,7 +2140,7 @@
     {
       "slug": "bad-wildungen-weekend-trip",
       "title": "バート・ヴィルドゥンゲン中心部の基本ルート",
-      "alt": "Bad Wildungen駅から旧市街と市教会、Brunnenallee、Wandelhalleと療養公園を巡る観光案内図",
+      "alt": "東の駅から旧市街、観光案内所を経て南西の療養公園へ。北に城、南に森の泉",
       "asset": "/assets/images/living/bad-wildungen-weekend-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
@@ -2154,106 +2148,95 @@
       },
       "nodes": [
         {
-          "id": "bahnhof",
-          "label": "Bad Wildungen駅",
-          "note": "到着・荷物",
-          "x": 565.5,
-          "y": 165.8,
-          "latitude": 51.1196071,
-          "longitude": 9.1364632,
+          "id": "stop1",
+          "label": "Bahnhof Bad Wildungen",
+          "note": "① バート・ヴィルドゥンゲン駅",
+          "x": 628.0,
+          "y": 196.0,
+          "latitude": 51.119607,
+          "longitude": 9.136463,
           "source": "https://www.openstreetmap.org/node/3986945668"
         },
         {
-          "id": "altstadt",
-          "label": "旧市街・市教会",
-          "note": "祭壇画を見る",
-          "x": 451.2,
-          "y": 165.4,
-          "latitude": 51.1196314,
-          "longitude": 9.1233824,
+          "id": "stop2",
+          "label": "Evangelische Stadtkirche",
+          "note": "② 旧市街と市教会",
+          "x": 439.5,
+          "y": 196.0,
+          "latitude": 51.119658,
+          "longitude": 9.123353,
           "source": "https://www.openstreetmap.org/relation/17931608"
         },
         {
-          "id": "brunnenallee",
-          "label": "Brunnenallee",
-          "note": "保養地への並木道",
-          "x": 368.7,
-          "y": 214.8,
-          "latitude": 51.1160774,
-          "longitude": 9.113942,
-          "source": "https://www.openstreetmap.org/way/26218601"
+          "id": "stop3",
+          "label": "Touristinformation / Brunnenallee",
+          "note": "③ ブルンネンアレー",
+          "x": 360.5,
+          "y": 234.0,
+          "latitude": 51.118159,
+          "longitude": 9.118268,
+          "source": "https://www.openstreetmap.org/way/445986747"
         },
         {
-          "id": "wandelhalle",
-          "label": "Wandelhalle・療養公園",
-          "note": "鉱泉を飲み比べ",
-          "x": 254.5,
-          "y": 271,
-          "latitude": 51.1120363,
-          "longitude": 9.1008775,
-          "source": "https://www.openstreetmap.org/way/29130962"
+          "id": "stop4",
+          "label": "Wandelhalle / Kurpark",
+          "note": "④ ヴァンデルハレと療養公園",
+          "x": 145.5,
+          "y": 314.5,
+          "latitude": 51.111902,
+          "longitude": 9.100929,
+          "source": "https://www.openstreetmap.org/node/4517325194"
         },
         {
-          "id": "schloss",
+          "id": "stop5",
           "label": "Schloss Friedrichstein",
-          "note": "二日目の選択肢",
-          "x": 489.9,
-          "y": 100,
-          "optional": true,
-          "latitude": 51.1243371,
-          "longitude": 9.1278105,
-          "source": "https://www.openstreetmap.org/way/194295345"
+          "note": "⑤ フリードリヒシュタイン城",
+          "x": 495.0,
+          "y": 113.0,
+          "latitude": 51.124312,
+          "longitude": 9.128018,
+          "source": "https://www.openstreetmap.org/node/7707202352"
         },
         {
-          "id": "helenen",
+          "id": "stop6",
           "label": "Helenenquelle",
-          "note": "森への分岐",
-          "x": 371.6,
-          "y": 440,
-          "optional": true,
-          "latitude": 51.0998782,
-          "longitude": 9.1142745,
+          "note": "⑥ ヘレーネの泉",
+          "x": 311.0,
+          "y": 418.5,
+          "latitude": 51.099878,
+          "longitude": 9.114275,
           "source": "https://www.openstreetmap.org/node/6703096880"
         }
       ],
       "edges": [
         [
-          "bahnhof",
-          "altstadt"
+          "stop1",
+          "stop2"
         ],
         [
-          "altstadt",
-          "brunnenallee"
+          "stop2",
+          "stop3"
         ],
         [
-          "brunnenallee",
-          "wandelhalle"
+          "stop3",
+          "stop4"
         ]
       ],
-      "optionalEdges": [
-        [
-          "altstadt",
-          "schloss"
-        ],
-        [
-          "wandelhalle",
-          "helenen"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/bad-wildungen-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-11-15",
-        "style": "programmatic watercolor-style schematic guide map",
-        "role": "north-up bilingual schematic guide map; markers projected from OpenStreetMap coordinates, background shapes schematic, no street geometry or route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-11-15",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データ（Nominatim）から緯度経度を北が上の図へ投影してマーカーを配置。背景の公園・旧市街・森・線路の向きは模式表現で、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
-      "caption": "バート・ヴィルドゥンゲン中心部の概略図（縮尺不同）。地点の位置はOpenStreetMapで確認し、背景の公園・旧市街・森は模式的に描いています。地理参照：© OpenStreetMap contributors。"
+      "caption": "初日は①駅から④鉱泉の歴史を伝えるホールへ。③は観光案内所です。翌日は⑤の城と⑥の泉から一つ選びます。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "duesseldorf-weekend-trips",

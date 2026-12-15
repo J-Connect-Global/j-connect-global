@@ -317,5 +317,68 @@
       "一泊二日なら-王都と市民生活に分ける": "位置関係と基本ルート",
       "交通-予約で必要なこと": "出発前に-冬の休館日と帰りの切符"
     }
+  },
+  "/germany/ja/living/berlin-weekend-trip/": {
+    "map": "/assets/images/living/berlin-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "壊して建て直すことを繰り返した首都": "5-ウンター-デン-リンデン-国立歌劇場の隣で足元を見る",
+      "国会議事堂と門が語る国家の変化": "2-国会議事堂-見学者入口が変わりました",
+      "記念碑は-何を覚えるか-を問いかける": "4-ホロコースト記念碑-地上の石碑群と地下の家族の記録",
+      "博物館島から-誰の文化か-を考える": "6-博物館島-新博物館の壁に残る戦災の跡",
+      "壁の跡は一本の線ではない": "7-ベルリンの壁記念館-玄関の前が国境になった通り",
+      "現代文化は空白から生まれた": "2日目の別案-壁画を見て橋を渡るか-市場へ行くか",
+      "一泊二日なら-記憶と現在に分ける": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "市内のab券と空港までのabc券"
+    }
+  },
+  "/germany/ja/living/bad-wildungen-weekend-trip/": {
+    "map": "/assets/images/living/bad-wildungen-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "丘の上の城壁都市として始まった町": "2-旧市街と市教会-金色の祭壇画に眼鏡を探す",
+      "市教会の祭壇画と-眼鏡の使徒": "2-旧市街と市教会-金色の祭壇画に眼鏡を探す",
+      "ブルンネンアレーは町が保養地へ伸びた道": "3-ブルンネンアレー-城壁の外へ延びた町",
+      "飲泉ホールで鉱泉を味わう": "4-ヴァンデルハレと療養公園-歩きながら水を飲んだ回廊",
+      "50ヘクタールの療養公園を歩く": "4-ヴァンデルハレと療養公園-歩きながら水を飲んだ回廊",
+      "二日目は城か森か-一つを選ぶ": "5-フリードリヒシュタイン城-二日目に丘を上るなら",
+      "白雪姫の村という物語": "6-ヘレーネの泉-二日目に森を選ぶなら",
+      "交通-予約で必要なこと": "冬の開館日とゲストカード"
+    }
+  },
+  "/germany/ja/events/germany-events-2027/": {
+    "map": "/assets/images/events/germany-events-2027-guide-map-v2.webp",
+    "sources": [
+      "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/boo2702_00003_Gelaendeplan_reduziert_297x210_RZ01.pdf?oid=77747&lang=1&ticket=g_u_e_s_t",
+      "https://www.openstreetmap.org/#map=18/51.261861/6.737489",
+      "https://www.helau.cc/de/pages/zugweg",
+      "https://de.wikipedia.org/wiki/Marktplatz_(Düsseldorf)",
+      "https://www.leipziger-buchmesse.de/de/besuchen/besucherinfo/",
+      "https://de.wikipedia.org/wiki/Leipziger_Messe",
+      "https://www.iga2027.ruhr/gartenausstellung/dortmund/",
+      "https://de.wikipedia.org/wiki/Kokerei_Hansa",
+      "https://www.hamburg.de/freizeit/hafengeburtstag-hamburg",
+      "https://de.wikipedia.org/wiki/St._Pauli-Landungsbrücken",
+      "https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e",
+      "https://de.wikipedia.org/wiki/Rheinterrasse_(Düsseldorf)",
+      "https://documentasixteen.com/de/visit/faq",
+      "https://de.wikipedia.org/wiki/Friedrichsplatz_(Kassel)",
+      "https://kieler-woche.de/de/event/spiellinie.php",
+      "https://de.wikipedia.org/wiki/Krusenkoppel",
+      "https://www.gamescom.global/en/info/opening-times",
+      "https://de.wikipedia.org/wiki/Koelnmesse",
+      "https://www.denkmalschutz.de/pressemitteilung/gemeinschaftsraeume-im-fokus-motto-zum-tag-des-offenen-denkmalsr-2027.html",
+      "https://de.wikipedia.org/wiki/Lübeck",
+      "https://www.oktoberfest.de/informationen/die-oeffnungszeiten",
+      "https://de.wikipedia.org/wiki/Theresienwiese",
+      "https://tourismus.nuernberg.de/reiseindustrie/christkindlesmarkt/auf-einen-blick/",
+      "https://de.wikipedia.org/wiki/Hauptmarkt_(Nürnberg)",
+      "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/"
+    ],
+    "aliases": {
+      "冬から春へ-水上スポーツ-仮装行列-本の祭典": "冬から春へ-ボート-仮装行列-本の祭典",
+      "春の休日-産業の跡地に咲く庭園と-港-ライン川のお祭り": "春の休日-ルールの庭園-ハンブルクの港-ライン川の日本デー",
+      "夏-100日間の美術展-バルト海の帆船-ケルンのゲーム文化": "夏-カッセルの現代美術-キールの帆船-ケルンのゲーム",
+      "秋から年末-文化財の扉-ミュンヘンの秋祭り-旧市街のクリスマス": "秋から年末-文化財-オクトーバーフェスト-クリスマス",
+      "nrwからいつ行く-年末に決めてよいこと-春まで待てること": "宿-入場券-プログラムはいつ決める"
+    }
   }
 }

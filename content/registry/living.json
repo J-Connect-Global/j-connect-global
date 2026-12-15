@@ -8896,14 +8896,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（観光局・店舗公式メニュー・製品表示を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-02-28"
     },
     "title": "ドイツ料理・郷土料理ガイド｜地域別の名物、味と注文のしかた",
     "category": "暮らし・買い物",
-    "summary": "デュッセルドルフの血のソーセージとリンゴ、港町の魚サンド、南西部の包み麺。ドイツ各地の名物を写真・ドイツ語名・味で引き、NRWの店での予算や注文、スーパーの食材選びまで使える保存版です。",
+    "summary": "ケルンで「半羽の鶏」を頼むと何が来る？ 旅先のメニューを料理名と実際の皿で見比べ、デュッセルドルフとケルンの予算、北の魚サンドの選び方、南西部の包み麺を家で楽しむ方法まで紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/german-regional-cuisine-guide/",
     "tags": [
       "ドイツ料理",
@@ -8913,7 +8913,7 @@
       "食文化",
       "買い物"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-bread-guide",
       "duesseldorf-city-guide",
@@ -8922,37 +8922,110 @@
     ],
     "official_sources": [
       {
-        "title": "デュッセルドルフ観光局｜醸造所とラインラント料理",
+        "title": "デュッセルドルフ観光局｜醸造所で味わうライン料理",
         "url": "https://www.visitduesseldorf.de/storys/2026/01/29/6-hotspots-brauhaus-duesseldorf-altbier/"
       },
       {
-        "title": "Himmel & Ähd｜定番メニュー・日替わり・予約",
+        "title": "Himmel & Ähd｜予約フォーム、団体の条件と最新のメニュー",
         "url": "https://www.himmel-aehd.de/"
       },
       {
-        "title": "FRÜH am Dom｜現行メニューと予約",
+        "title": "Himmel & Ähd｜通常メニューの料理と価格（PDF）",
+        "url": "https://y4aeancddtcpxjga.public.blob.vercel-storage.com/01a19c6a-f4a9-725b-b602-3f02544096e8/websites/12/photos/gallery-d167d4f8-FINAL_EDITION_SPEISE_.pdf"
+      },
+      {
+        "title": "ケルン観光局｜郷土料理のメニュー表記例",
+        "url": "https://www.koelntourismus.de/essen-trinken/gastronomie/brauhaus-puetz"
+      },
+      {
+        "title": "FRÜH am Dom｜通常予約と10人以上の手続き",
         "url": "https://www.frueh-am-dom.de/brauhaus.html"
       },
       {
-        "title": "ベルギッシェス・ラント観光案内｜伝統のコーヒーテーブル",
+        "title": "FRÜH am Dom｜月曜のライベクーヘンと定番料理（PDF）",
+        "url": "https://www.frueh-am-dom.de/fileadmin/menus/Brauhaus/SpeisekarteBrauhaus.pdf"
+      },
+      {
+        "title": "ドルトムント市｜Pfefferpotthastの由来とレシピ（PDF）",
+        "url": "https://www.dortmund.de/dortmund/projekte/dortmund-erleben/museen/kindermuseum-adlerturm/dokumente/arturs_lieblingsessen_rezept_vom_pfefferpotthast.pdf"
+      },
+      {
+        "title": "ベルギッシェス・ラント観光案内｜コーヒーの卓に並ぶ料理",
         "url": "https://www.dasbergische.de/uebernachtung-und-einkehr/essen-und-trinken/bergische-kaffeetafel"
       },
       {
-        "title": "ハンブルク観光局｜港町の魚料理",
+        "title": "ベルギッシェス・ラント自然公園｜ワッフル店の営業時間と道順",
+        "url": "https://www.naturparkbergischesland.de/gastro/das-waffelhaus-zum-bergischen-loewen"
+      },
+      {
+        "title": "ハンブルク観光局｜魚市場そばの食堂と郷土料理",
         "url": "https://www.hamburg-tourism.de/shoppen-geniessen/restaurants-cafes/fischerhaus/"
       },
       {
-        "title": "バイエルン州観光案内｜オーバーバイエルンの名物",
+        "title": "Fischerhaus｜最新の料理メニュー",
+        "url": "https://www.restaurant-fischerhaus.de/"
+      },
+      {
+        "title": "Fischerhaus｜料理番号93、100の魚と付け合わせ（PDF）",
+        "url": "https://restaurant-fischerhaus.de/wp-content/uploads/2026/11/Fischerhaus_Menu_Deutsch.pdf"
+      },
+      {
+        "title": "ハンブルク市｜ラプスカウスの由来と作り方",
+        "url": "https://www.hamburg.de/freizeit/essen-trinken/hamburger-kueche/restaurants-labskaus-313168"
+      },
+      {
+        "title": "NORDSEE｜魚サンドのメニュー名",
+        "url": "https://www.nordsee.com/de/produkte/snacks"
+      },
+      {
+        "title": "ベルリン観光局｜カリーヴルスト",
+        "url": "https://www.visitberlin.de/de/berliner-currywurst/bezirk/mitte"
+      },
+      {
+        "title": "ベルリン観光局｜アイスバインを出す旧市街の店",
+        "url": "https://www.visitberlin.de/de/zur-gerichtslaube"
+      },
+      {
+        "title": "ニュルンベルク観光局｜パンに3本挟む焼きソーセージ",
+        "url": "https://tourismus.nuernberg.de/geniessen/spezialitaeten/nuernberger-bratwuerste/3-im-weggla/"
+      },
+      {
+        "title": "バイエルン州観光案内｜ミュンヘンの白ソーセージ",
         "url": "https://erlebe.bayern/listicles/oberbayern-kulinarisch/"
       },
       {
-        "title": "BÜRGER｜野菜入りスープ用マウルタッシェの材料と調理法",
+        "title": "フランクフルト観光局｜卵とグリーンソースを出す店",
+        "url": "https://www.visitfrankfurt.travel/gastro/zum-sachs"
+      },
+      {
+        "title": "ヘッセン州観光案内｜7種のハーブとソースの配合",
+        "url": "https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-grie-soss"
+      },
+      {
+        "title": "プファルツ地方観光案内｜ザウマーゲンの材料と作り方",
+        "url": "https://www.pfalz.de/de/pfaelzer-saumagen"
+      },
+      {
+        "title": "ザクセン州公開資料｜クワルクコイルヒェンの材料（PDF）",
+        "url": "https://publikationen.sachsen.de/bdb/artikel/26266/documents/36618"
+      },
+      {
+        "title": "BÜRGER｜野菜入りスープ用マウルタッシェの原材料と調理表示",
         "url": "https://www.buerger.de/produkte/gemuese-suppenmaultaschen-250g"
+      },
+      {
+        "title": "NRWアスパラガス街道｜収穫期の目安",
+        "url": "https://www.spargelstrasse-nrw.de/spargel/einkauf/"
+      },
+      {
+        "title": "ドレスデンの生産者団体｜クリスマスのシュトレン",
+        "url": "https://www.dresdnerstollen.com/dresdner-christstollen/"
       }
     ],
     "image": "/assets/img/living/german-regional-cuisine-guide/regional-table.webp",
     "hero_image": "/assets/img/living/german-regional-cuisine-guide/regional-table.webp",
-    "image_alt": "牛肉のルラーデンの断面、芋団子、赤キャベツと小皿の焼きソーセージ"
+    "image_alt": "牛肉のルラーデンの断面、芋団子、赤キャベツと小皿の焼きソーセージ",
+    "image_caption": "牛肉のルラーデンに芋団子と赤キャベツを添えた食卓。郷土料理を紹介するためのAI生成イメージです。"
   },
   {
     "id": "L163",
@@ -9482,12 +9555,12 @@
     "title": "日本への一時帰国におすすめのドイツ土産7選｜配りやすいお菓子からNRWの名物まで",
     "slug": "germany-souvenirs-for-japan",
     "category": "暮らし・買い物",
-    "summary": "一時帰国のお土産を、職場に配る小袋、家族向けのアーヘン菓子、甘いものを避けたい人向けの文具など7品から選べます。公式価格、デュッセルドルフの購入先、機内持ち込みと日本の検疫・税関を解説します。",
+    "summary": "職場に一人ずつ、親戚3世帯に一包ずつ。ドイツ土産7品の価格と包装、アーヘン直営店の年末営業を比較。陶器入りマスタードを選ぶ前に、手荷物の制限と日本到着時の検疫・税関を確認できます。",
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-souvenirs-for-japan/",
     "tags": [
       "ドイツ土産",
@@ -9518,67 +9591,77 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（メーカー・小売公式と日独公的機関を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-15"
     },
     "official_sources": [
       {
-        "title": "HARIBO｜Goldbären Minis 250g",
+        "title": "HARIBO｜Goldbären Minisの容量・原材料・価格",
         "url": "https://onlineshop.haribo.com/p/goldbaeren-minis-250g-DE10002077.html"
       },
       {
-        "title": "dm｜ミニチョコビスケット125g",
+        "title": "dm｜スペルト小麦のミニチョコビスケット",
         "url": "https://www.dm.de/p/d/1593466/dmbio-mini-schokokekse-dinkel"
       },
       {
-        "title": "dm｜ブルボンバニラシュガー4袋",
+        "title": "dm｜ブルボンバニラ入りの砂糖4袋",
         "url": "https://www.dm.de/p/d/1465655/dmbio-vanillezucker-mit-bourbon-vanille-4x8g"
       },
       {
-        "title": "Lambertz｜Kräuter-Printen",
+        "title": "Lambertz｜Kräuter-Printenの香辛料と氷砂糖",
         "url": "https://www.lambertz-shop.de/printen-lebkuchen-lambertz/kraeuter-printen.html"
       },
       {
-        "title": "Lambertz｜Aachener Bruchprinten",
+        "title": "Lambertz｜Bruchprintenの包装と総重量",
         "url": "https://www.lambertz-shop.de/printen-lebkuchen-lambertz/aachener-printen-lambertz/aachener-bruchprinten.html"
       },
       {
-        "title": "Löwensenf｜ABB陶器入りマスタード",
+        "title": "Löwensenf｜ABBマスタード陶器入り1個",
         "url": "https://www.loewensenf.de/de/shop/184730/abb-aeltester-deutscher-mostert-gruss-aus-duesseldorf-1x250ml-"
       },
       {
-        "title": "Müller｜STAEDTLER Noris 120 HB",
+        "title": "Müller｜Noris 120のHB、商品番号32483",
         "url": "https://www.mueller.de/p/staedtler-bleistift-noris-120-bleistift-hb-gelb-schwarz-PPN32483/"
       },
       {
-        "title": "dm｜Schadow-Arkaden店",
+        "title": "dm｜Schadow-Arkaden店の所在地と営業時間",
         "url": "https://www.dm.de/store/d2ei/duesseldorf"
       },
       {
-        "title": "Visit Düsseldorf｜旧市街のマスタード専門店",
+        "title": "デュッセルドルフ観光局｜旧市街のマスタード店",
         "url": "https://www.visitduesseldorf.de/attraktionen/duesseldorfer-senfladen-56bbf686b5"
       },
       {
-        "title": "Lambertz｜アーヘンの直営店と工場直売店",
+        "title": "Lambertz｜アーヘンの直営店・工場直売店、2026年末の営業",
         "url": "https://www.lambertz.de/de/shop/werksverkaeufe.html"
       },
       {
-        "title": "デュッセルドルフ空港｜手荷物の保安検査",
+        "title": "デュッセルドルフ空港｜保安検査と透明の1L袋",
         "url": "https://www.dus.com/de-de/informieren/sicherheitskontrolle"
       },
       {
-        "title": "農林水産省｜肉製品などのおみやげについて",
+        "title": "デュッセルドルフ空港｜ペースト類と手荷物の条件",
+        "url": "https://www.dus.com/de-de/informieren/gepäck/hand-und-reisegepäck"
+      },
+      {
+        "title": "欧州連合｜機内持ち込みと預け荷物、空港免税品の条件",
+        "url": "https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_de.htm"
+      },
+      {
+        "title": "農林水産省動物検疫所｜肉製品の持ち込み、証明書と検査",
         "url": "https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html"
       },
       {
-        "title": "農林水産省｜日本に持ち込む植物・肉製品",
+        "title": "農林水産省植物防疫所｜持ち込みに制限のある果物・野菜など",
         "url": "https://www.maff.go.jp/pps/j/pqaqinfo_j.html"
       },
       {
-        "title": "日本税関｜海外旅行者の免税範囲",
+        "title": "日本税関｜海外旅行者の免税範囲と1品目の考え方",
         "url": "https://www.customs.go.jp/kaigairyoko/menzei.htm"
       }
-    ]
+    ],
+    "image_caption": "一時帰国のお土産と荷造りを描いたAI生成画像。",
+    "image_credit": "J-Connect編集部"
   },
   {
     "id": "L585",
@@ -9599,68 +9682,92 @@
       "EDEKA",
       "Lidl"
     ],
-    "summary": "trockenは辛口、süßは甘口。ドイツのワインラベルを図解し、甘さ・酸味・渋み、6品種の特徴、ゼクトのbrutとtrockenの違いを日独対照表で解説。スーパー4社の8本を和食と予算から選べます。",
+    "summary": "塩で食べる天ぷらなら辛口、照り焼きならほのかに甘いリースリング。ドイツのスーパー4社の8本を、今夜の献立、容量、価格で比較します。実物のラベルと図で、ゼクトと白ワインのtrockenの違いも確かめましょう。",
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
-    "next_review": "2026-12-07",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
+    "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/germany-supermarket-wine/",
     "image": "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp",
     "hero_image": "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp",
     "image_alt": "ベルリンのREWEで、通路の左右にドイツなどのワインが並ぶ売り場",
     "image_caption": "ベルリンのREWEのワイン売り場。棚の構成や取扱銘柄は店舗によって異なります。",
     "related_articles": [
-      "germany-supermarket-frozen-food",
       "german-wine-regions-guide",
       "german-regional-cuisine-guide",
+      "germany-supermarket-frozen-food",
       "germany-winery-tours",
       "nrw-christmas-opening-hours-2026"
     ],
     "official_sources": [
       {
-        "title": "EU規則2019/33 附属書III｜ワイン・スパークリングの糖分表示",
-        "url": "https://eur-lex.europa.eu/eli/reg_del/2019/33/2025-01-18/eng"
+        "title": "EU規則2019/33 附属書III A・B｜発泡性ワインとその他のワインの糖分表示、31〜32ページ（PDF）（2026年12月15日確認）",
+        "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32019R0033_lblwine_annex_3_part_A.pdf"
       },
       {
-        "title": "ドイツワイン協会｜ぶどうの収穫条件とプレディカート",
-        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
-      },
-      {
-        "title": "ドイツワイン協会｜品種とテイスティング用語の解説",
-        "url": "https://www.deutscheweine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf"
-      },
-      {
-        "title": "ALDI SÜD｜白ピノの容量・産地・価格",
-        "url": "https://www.aldi-sued.de/produkt/no-brand-weisser-burgunder-qba-0-75-l-000000000000557207"
-      },
-      {
-        "title": "ALDI SÜD｜Raimund Prümの温度と価格",
-        "url": "https://www.aldi-sued.de/produkt/raimund-prum-riesling-mosel-0-75-l-000000000000182716"
-      },
-      {
-        "title": "Lidl｜バーデンのシュペートブルグンダー2023",
-        "url": "https://www.lidl.de/p/spaetburgunder-baden-qba-trocken-rotwein-2023/p100354624"
-      },
-      {
-        "title": "REWE｜Breeの銘柄と店舗別価格表示",
-        "url": "https://www.rewe.de/shop/p/bree-weisswein-riesling-qba-feinherb-0-75l/2426078"
-      },
-      {
-        "title": "EDEKA｜グラウブルグンダーの商品仕様",
-        "url": "https://www.edeka.de/sortiment/4311605701305/"
-      },
-      {
-        "title": "ドイツワイン協会｜甘辛表示",
+        "title": "ドイツワイン協会｜甘辛表示とfeinherb（2026年12月15日確認）",
         "url": "https://www.deutscheweine.de/wein-probieren/195/geschmacksrichtungen"
       },
       {
-        "title": "ALDI SÜD｜12月4日からの数量限定ロゼゼクト",
+        "title": "ドイツワイン協会｜プレディカートと収穫条件（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
+      },
+      {
+        "title": "ドイツワイン協会｜品種、テイスティング、ラベル、ゼクトの解説（PDF）（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf"
+      },
+      {
+        "title": "ドイツワイン協会｜白のブルグンダー系品種と別名（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1427/white-pinots-on-the-rise-in-germany"
+      },
+      {
+        "title": "ALDI SÜD｜ヴァイスブルグンダー 750 ml（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-weisser-burgunder-qba-0-75-l-000000000000557207"
+      },
+      {
+        "title": "ALDI SÜD｜ライムント・プリュムのモーゼル産リースリング 750 ml（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/raimund-prum-riesling-mosel-0-75-l-000000000000182716"
+      },
+      {
+        "title": "ALDI SÜD｜リースリング 1 L（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-riesling-qba-1-l-000000000000182632"
+      },
+      {
+        "title": "ALDI SÜD｜ドルンフェルダーのロゼ（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-dornfelder-rose-qba-0-75-l-000000000000557221"
+      },
+      {
+        "title": "Lidl｜マルクグレーフラー・ヴィンツァーのシュペートブルグンダー 2024年産（2026年12月15日確認）",
+        "url": "https://www.lidl.de/p/markgraefler-winzer-spaetburgunder-rotwein-qba-trocken-literflasche-rotwein-2024/p100262322"
+      },
+      {
+        "title": "ALDI SÜD｜ドルンフェルダーの赤（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-dornfelder-lieblich-qba-0-75-l-000000000000557189"
+      },
+      {
+        "title": "REWE｜ブリーのリースリングと店舗別価格（2026年12月15日確認）",
+        "url": "https://www.rewe.de/shop/p/bree-weisswein-riesling-qba-feinherb-0-75l/2426078"
+      },
+      {
+        "title": "EDEKA｜ラインヘッセン産グラウブルグンダー（2026年12月15日確認）",
+        "url": "https://www.edeka.de/sortiment/4311605701305/"
+      },
+      {
+        "title": "ALDI SÜD｜ミュラー・オスヴァルトの期間限定ブレンド（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-mueller-oswald-bio-weissburgunder-chardonnay-qba-0-75-l-000000000000626912"
+      },
+      {
+        "title": "ALDI SÜD｜12月4日からの数量限定ロゼ（2026年12月15日確認）",
         "url": "https://www.aldi-sued.de/produkt/no-brand-geldermann-les-premier-rose-0-75-l-000000000000773339"
       },
       {
-        "title": "EDEKA｜デュッセルドルフ中心部の店舗・営業時間",
+        "title": "ゲルダーマン｜レ・プルミエの瓶内発酵（2026年12月15日確認）",
+        "url": "https://shop.geldermann.de/les-premiers"
+      },
+      {
+        "title": "EDEKA｜デュッセルドルフのツアハイデ店（2026年12月15日確認）",
         "url": "https://www.edeka.de/maerkte/072322/"
       }
     ],
@@ -9675,8 +9782,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（4社の公式商品ページ・価格条件・店舗営業時間・画像利用条件を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-07"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-23"
     }
   },
   {
@@ -9695,15 +9802,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部：ALDI SÜDとREWEの公式商品情報、画像提供条件と写真出典を照合",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-01-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-21"
     },
     "home_order": 586,
     "title": "ドイツのスーパーで買えるおすすめ冷凍食品10選｜和食に使える野菜から魚・アイスまで",
     "category": "暮らし・買い物",
-    "summary": "ドイツの冷凍食品売り場で迷ったら。ALDI SÜDとREWEの10商品を、実際の商品名・容量・価格・献立で比較。ほうれん草の選び分け、オーブンがない家の副菜、2人分の買い物例も紹介します。",
+    "summary": "みそ汁に入れたいほうれん草と、じゃがいもに添えたいほうれん草。ALDI SÜDとREWEの冷凍食品10品を、ドイツ語の表示、商品写真、量と単価で比較。魚スティックを2人で8本食べた日の費用も計算します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "冷凍食品",
       "スーパー",
@@ -9712,38 +9819,78 @@
       "REWE",
       "買い物"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "germany-supermarket-wine",
       "german-regional-cuisine-guide",
       "germany-bread-guide",
       "germany-waste-sorting-guide"
     ],
     "official_sources": [
       {
-        "title": "ALDI SÜD｜冷凍野菜の品揃え・価格",
-        "url": "https://www.aldi-sued.de/produkte/tiefkuehlung/tk-gemuese/k/1588161425467150"
-      },
-      {
-        "title": "ALDI SÜD｜冷凍食品の品揃え・価格",
-        "url": "https://www.aldi-sued.de/produkte/tiefkuehlung/k/1588161425467141"
-      },
-      {
-        "title": "REWE｜刻みほうれん草の容量と調理方法",
+        "title": "① REWE｜Junger Spinatの切り方、保存区分、200gの加熱方法",
         "url": "https://www.rewe.de/shop/p/rewe-beste-wahl-junger-spinat-450g/157118"
       },
       {
-        "title": "REWE｜クリームほうれん草の原材料と調理方法",
+        "title": "② REWE｜ja! Rahmspinatの原材料と鍋での調理",
         "url": "https://www.rewe.de/shop/p/ja-rahmspinat-450g/207470"
       },
       {
-        "title": "ALDI SÜD｜MUCCI Cookie Doughの価格と容量",
+        "title": "③ ALDI SÜD｜Rahmspinat 450gの特売表示",
+        "url": "https://www.aldi-sued.de/produkt/all-seasons-rahmspinat-450-g-000000000000564789"
+      },
+      {
+        "title": "④ ALDI SÜD｜Buttergemüse 300g",
+        "url": "https://www.aldi-sued.de/produkt/all-seasons-buttergemuese-300-g-000000000000564822"
+      },
+      {
+        "title": "⑤ ALDI SÜD｜アジア風のPfannengemüse",
+        "url": "https://www.aldi-sued.de/produkt/all-seasons-pfannengemuese-750-g-asiatische-art-000000000577449002"
+      },
+      {
+        "title": "⑥ ALDI SÜD｜Fischstäbchenの衣と本数",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-450-g-000000000000191386"
+      },
+      {
+        "title": "⑦ ALDI SÜD｜サーモン切り身の重量と切れ数",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-lachsfilets-250-g-000000000000191385"
+      },
+      {
+        "title": "⑧ ALDI SÜD｜ポテトの詰め物とエアフライヤーの表示",
+        "url": "https://www.aldi-sued.de/produkt/speisezeit-kartoffeltaschen-600-g-frischkaese-kraeuter-000000000186680002"
+      },
+      {
+        "title": "⑨ ALDI SÜD｜4-Käseのフラムクーヘン",
+        "url": "https://www.aldi-sued.de/produkt/frantastique-flammkuchen-255-g-4-kaese-000000000524158002"
+      },
+      {
+        "title": "⑩ ALDI SÜD｜MUCCI Cookie Doughの容量・単価",
         "url": "https://www.aldi-sued.de/produkt/mucci-funky-american-500-ml-cookie-dough-000000000102354001"
+      },
+      {
+        "title": "ALDI SÜD｜比較用のBackfisch-Stäbchen 405g",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-backfisch-staebchen-405-g-000000000000198709"
+      },
+      {
+        "title": "ALDI SÜD｜12月14日発売の魚スティック30本入り",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-900-g-000000000000304107"
+      },
+      {
+        "title": "ALDI SÜD｜12月14日発売の皮付きサーモン4切れ",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-lachsfiletportionen-500-g-000000000000267461"
+      },
+      {
+        "title": "ALDI SÜD｜店舗を探して営業日を調べる",
+        "url": "https://www.aldi-sued.de/filialen/l/duesseldorf/friedrichstrasse-129-133/b215"
+      },
+      {
+        "title": "REWE｜デュッセルドルフ・Am Wehrhahn 43店の営業時間",
+        "url": "https://www.rewe.de/marktseite/duesseldorf-stadtmitte/8700045/rewe-markt-am-wehrhahn-43/"
       }
     ],
     "image": "/assets/img/living/germany-supermarket-frozen-food/cover.webp",
     "hero_image": "/assets/img/living/germany-supermarket-frozen-food/cover.webp",
-    "image_alt": "ガラス扉が通路の奥まで続くスーパーの冷凍食品売り場"
+    "image_alt": "ガラス扉が通路の奥まで続くスーパーの冷凍食品売り場",
+    "image_caption": "冷凍食品売り場の一例。掲載する2チェーンの店舗を撮影した写真ではありません。"
   },
   {
     "id": "L582",

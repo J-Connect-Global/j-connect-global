@@ -3,7 +3,7 @@ id: "G015"
 title: "仕事を探す人向けドイツ語ルート"
 slug: "job-seeker-german-route"
 category: "学習ルート"
-summary: "求人応募前後のメール、電話、職場会話、今後追加予定の面接表現を整理する仕事探し向けルートです。"
+summary: "ドイツの求人を見つけたら、応募前の求人票、応募後の電話、面接、入社後の会話を段階別に練習するA2〜B1向けルートです。"
 status: "published"
 published: true
 published_at: "2026-06-20"
@@ -11,7 +11,7 @@ last_verified: "2026-07-16"
 tags: ["仕事探し","メール","B1"]
 canonical_url: "/germany/ja/learn-german/job-seeker-german-route/"
 image_caption: "AI生成の編集イメージ。仕事探しに向けて会話を練習する求職者と相談員。"
-updated_at: "2026-06-20"
+updated_at: "2026-12-15"
 image: "/assets/img/learn-german/job-seeker-german-route.webp"
 image_alt: "仕事探しに向けて会話を練習する求職者と相談員"
 image_credit: "J-Connect"
@@ -19,27 +19,89 @@ image_credit: "J-Connect"
 
 # 仕事を探す人向けドイツ語ルート
 
-この記事は、ドイツで仕事を探す人が、応募から職場での初期会話までに必要なドイツ語を学ぶ順番を示します。メール、電話、面接準備、職場会話を応募の流れに沿って結び、今の自分に必要な教材を選べるようにします。文法を一から網羅するのではなく、求職活動を前へ進める表現を優先するルートです。
-
-## このルートでできるようになること
-
-- 応募前後のメールで依頼、確認、日程調整を書ける
-- 電話で相手の名前、用件、折り返しを確認できる
-- 職場で質問や聞き返しをしやすくなる
-
-![自宅で仕事の面接に向けてドイツ語の受け答えを練習する求職者](/assets/images/learn-german/job-seeker-german-route-scene-20261202.webp "AI生成の編集イメージ。自宅で仕事の面接に向けてドイツ語の受け答えを練習する求職者。")
+ドイツで気になる求人を見つけたら、まずは職種名・勤務開始日・語学要件を読み、応募メールの下書きを作りましょう。すでに応募した人は、電話での聞き返しや面接日時の確認から始めると実践的です。A2〜B1はこの記事の学習目安であり、応募資格や就労許可の条件ではありません。
 
 ## 読む順番
 
-1. [ビジネスメールで使う丁寧なドイツ語表現](/germany/ja/learn-german/work-email-phrases/)
-2. [電話でよく使うドイツ語](/germany/ja/learn-german/telephone-phrases/)
-3. 面接予約、応募書類、自己紹介の表現は今後追加
-4. [職場会話で使うドイツ語](/germany/ja/learn-german/workplace-conversation-phrases/)
+:::article-info
+| 段階 | 今日の練習 | 教材 |
+| --- | --- | --- |
+| 応募前 | 求人票から3項目を拾い、応募メールを書く。 | [ビジネスメール](/germany/ja/learn-german/work-email-phrases/) |
+| 応募後 | 面接日時と方法を復唱する。 | [電話のドイツ語](/germany/ja/learn-german/telephone-phrases/) |
+| 面接前 | 経験・担当・勤務開始可能日を二、三文で話す。 | 本記事の練習例 |
+| 入社後 | 聞き取れなかった指示を確認する。 | [職場会話](/germany/ja/learn-german/workplace-conversation-phrases/) |
+:::
 
-## 関連する生活ガイド
+![自宅で仕事の面接に向けてドイツ語の受け答えを練習する求職者](/assets/images/learn-german/job-seeker-german-route-scene-20261202.webp "AI生成の編集イメージ。自宅で仕事の面接に向けてドイツ語の受け答えを練習する求職者。")
 
-- [Tax ID・Steuernummer・Steuerklasseの違い](/germany/ja/living/tax-id-steuernummer-steuerklasse/)
-- [ドイツの銀行口座開設ガイド](/germany/ja/living/bank-account-germany/)
+## 応募の前後で分ける練習
+
+### 応募前：求人票を読む
+
+:::article-info
+| 求人票の語句 | 意味 | 確認すること |
+| --- | --- | --- |
+| Stellenbezeichnung | 職種名 | 応募する職種が合っているか。 |
+| Aufgaben / Tätigkeiten | 仕事内容 | 自分の経験で説明できる仕事はどれか。 |
+| Eintrittstermin / ab sofort | 勤務開始日 / すぐに | いつから勤務できるか。 |
+| Deutschkenntnisse | ドイツ語力 | どのレベル、どの技能が必要か。 |
+| Vollzeit / Teilzeit | フルタイム / パートタイム | 希望する働き方と合うか。 |
+| Bewerbungsunterlagen | 応募書類 | 提出する書類と送信方法。 |
+:::
+
+求人票の職種名と自分の資格名が似ていても、同じ資格と決めつけないでください。履歴書の資格名は原本を確認し、求められた書類や証明を採用担当者に確認しましょう。
+
+### 応募メールの短い例
+
+以下は練習用の架空の職種への応募例です。実際の応募では職種名・添付書類を求人票に合わせてください。
+
+:::article-info
+| 部分 | ドイツ語の例 | 意味 |
+| --- | --- | --- |
+| 件名 | Bewerbung als Sachbearbeiterin | 事務職への応募 |
+| 用件 | Sehr geehrte Damen und Herren, ich möchte mich auf die ausgeschriebene Stelle bewerben. | 掲載されている求人に応募したいです。 |
+| 添付 | Meinen Lebenslauf finden Sie im Anhang. | 履歴書を添付しています。 |
+| 結び | Ich freue mich auf Ihre Rückmeldung. Mit freundlichen Grüßen | ご連絡をお待ちしています。敬具 |
+:::
+
+### 応募後：電話で聞き取れないとき
+
+氏名のつづり、応募した職種、折り返し先を確認できるようにしておきます。日時が曖昧なら、そのまま終わらせず書面での確認を頼みましょう。
+
+*Könnten Sie mir bitte eine E-Mail mit den Details schicken?*
+
+詳細をメールで送っていただけますか？
+
+:::article-info
+| 相手から聞いた内容 | 復唱・確認の例 |
+| --- | --- |
+| 火曜14時 | Habe ich richtig verstanden: Dienstag um 14 Uhr? |
+| オンライン面接 | Findet das Gespräch online statt? |
+| 持参書類 | Welche Unterlagen soll ich mitbringen? |
+:::
+
+### 面接前：経験を短く話す
+
+:::article-info
+| 質問 | 練習回答（架空例） |
+| --- | --- |
+| Was haben Sie bisher gemacht? | Ich habe im Kundenservice gearbeitet. |
+| Was waren Ihre Aufgaben? | Ich war für die Bearbeitung von Anfragen zuständig. |
+| Ab wann könnten Sie anfangen? | Ich könnte ab nächsten Monat anfangen. |
+:::
+
+回答は自分の事実で置き換えてください。経験がない業務を経験したと言ったり、開始時期を確約できないのに断定したりする必要はありません。
+
+## このルートでできるようになること
+
+初回30分の練習例：求人票の読み取り5分、応募メールの下書き10分、電話の復唱10分、面接用の短い回答5分です。教材の通読時間でも、語学資格を得るまでの期間でもありません。
+
+## 語学要件を読み違えないために
+
+求人の `Deutschkenntnisse` はドイツ語力を指します。求人の条件と、資格認定や職業許可で定められた条件を区別してください。規制職では、必要な語学証明が別に求められることがあります。必要な水準は職種・雇用主・認定機関の案内で確認しましょう。
+
+- [連邦雇用庁：ドイツで働くための語学力（2026年12月15日確認）](https://www.arbeitsagentur.de/arbeiten-in-deutschland/deutschkenntnisse)
+- [Anerkennung in Deutschland：語学力と職業認定（2026年12月15日確認）](https://www.anerkennung-in-deutschland.de/html/de/pro/deutschkenntnisse.php)
 
 ## 使える教材・リソース
 
@@ -49,14 +111,11 @@ image_credit: "J-Connect"
 
 ## 次に進むステップ
 
-職場でドイツ語を使う時間が増えてきたら、[B2で仕事に使うドイツ語ルート](/germany/ja/learn-german/b2-work-german-route/)で会議、相談、説明の練習に広げます。
+面接の詳しい教材は追加予定です。職場で説明や会議の練習が必要になったら、次のB2ルートへ進んでください。
 
-## 応募の前後で分ける練習
+- [B2で仕事に使うドイツ語ルート](/germany/ja/learn-german/b2-work-german-route/)
 
-応募前は、求人の必須条件を読み、職務名・勤務開始日・言語要件を三つだけ抜き出します。応募メールは「どの職種に応募するか」「添付したもの」「質問が一つあればその質問」の順に短く書きます。履歴書や資格名の訳語は、推測で整えず、原本の表記と求人の表記を照合してください。
+## 関連する生活ガイド
 
-応募後は、電話が来たときのために氏名のつづり、応募した職種、折り返し番号をメモします。聞き取れなければ *Könnten Sie mir bitte eine E-Mail mit den Details schicken?* と依頼し、面接日時は必ず復唱します。面接では暗記した長文より、経験・担当・開始可能日を二、三文で言えることを優先します。
-
-## 語学要件を読み違えないために
-
-求人の `Deutschkenntnisse` は職場や職種によって意味が違います。特に規制職では、資格認定や法的な言語証明が別に必要になることがあります。[連邦雇用庁の案内](https://www.arbeitsagentur.de/int/deutschkenntnisse)のとおり、良いドイツ語力は就職機会を広げますが、必要水準は求人・認定機関・雇用主に確認してください。
+- [Tax ID・Steuernummer・Steuerklasseの違い](/germany/ja/living/tax-id-steuernummer-steuerklasse/)
+- [ドイツの銀行口座開設ガイド](/germany/ja/living/bank-account-germany/)

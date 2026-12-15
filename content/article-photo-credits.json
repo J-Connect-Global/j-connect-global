@@ -13809,6 +13809,58 @@
         "/assets/images/living/t022-nancy-768w.webp",
         "/assets/images/living/t022-nancy-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Strasbourg,_place_de_la_R%C3%A9publique.jpg",
+      "author": "Pierre_Bn",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/strasbourg-republique-neustadt-2023-commons.webp",
+        "/assets/images/living/strasbourg-republique-neustadt-2023-commons-768w.webp",
+        "/assets/images/living/strasbourg-republique-neustadt-2023-commons-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Muzeum_Historii_%C5%BByd%C3%B3w_Polskich_POLIN.jpg",
+      "author": "Moreio",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/warsaw-polin-museum-exterior-2017-commons.webp",
+        "/assets/images/living/warsaw-polin-museum-exterior-2017-commons-768w.webp",
+        "/assets/images/living/warsaw-polin-museum-exterior-2017-commons-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022_Warszawa_Muzeum_Polin,_1.jpg",
+      "author": "Cybularny",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/warsaw-polin-museum-facade-2022-commons.webp",
+        "/assets/images/living/warsaw-polin-museum-facade-2022-commons-768w.webp",
+        "/assets/images/living/warsaw-polin-museum-facade-2022-commons-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_Synagoga_na_krakowskim_Kazimierzu,_XV_w..jpg",
+      "author": "Kamil Durda",
+      "license": "CC BY-SA 3.0 PL",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/krakow-old-synagogue-exterior-2010-commons.webp",
+        "/assets/images/living/krakow-old-synagogue-exterior-2010-commons-768w.webp",
+        "/assets/images/living/krakow-old-synagogue-exterior-2010-commons-480w.webp"
+      ]
     }
   ]
 }

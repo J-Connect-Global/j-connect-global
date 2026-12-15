@@ -4,7 +4,7 @@ id: "C011"
 content_type: "column"
 category: "暮らし・買い物"
 title: "ドイツの水道水はそのまま飲める？｜「硬水」の正体と、古い建物で気をつけたいこと"
-summary: "ドイツの水道水は、国の検査で「良い〜とても良い」と評価されています。それでも白い水あかがつくのはなぜ？ 水の硬さの決まり、デュッセルドルフやケルンの水の硬さ、古い建物の鉛管と「朝いちばんの水」の注意点まで、連邦環境庁などの資料をもとに紹介します。"
+summary: "ドイツの水道水は基本的に飲めますが、建物内の配管と長時間たまった水は別に確認が必要です。硬水と安全性の違い、4時間以上使わなかった蛇口、2026年の鉛管禁止、異臭・濁りや公式の使用制限が出たときの行動を整理します。"
 official_sources:
   - title: "連邦環境庁（UBA）：水道水の水質"
     url: "https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet"
@@ -14,6 +14,8 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/wrmg/__9.html"
   - title: "連邦環境庁（UBA）：鉛管と水道水"
     url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/bleirohre-blei-im-trinkwasser-ist"
+  - title: "水道水令（TrinkwV）：鉛管、PFAS、消費者への情報提供"
+    url: "https://www.gesetze-im-internet.de/trinkwv_2023/BJNR09F0B0023.html"
   - title: "デュッセルドルフ都市公社：水の硬さ"
     url: "https://www.swd-ag.de/pk/strom-gas-wasser/wasser/wasserhaerte/"
   - title: "消費者センター：水の硬さを調べる"
@@ -29,8 +31,8 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-12-02"
-last_verified: "2026-10-27"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/germany-tap-water-drinkable/"
 official_url: "https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet"
 image: "/assets/img/events/germany-tap-water-drinkable.webp"
@@ -41,15 +43,15 @@ image_credit: "J-Connect"
 
 # ドイツの水道水はそのまま飲める？｜「硬水」の正体と、古い建物で気をつけたいこと
 
-ドイツのレストランで水を頼むと、ほとんどの場合ボトル入りの水が出てきます。スーパーにも炭酸入りの水がずらりと並んでいて、「ドイツの水道水は飲めないのでは？」と思う人も多いかもしれません。
+ドイツの水道水は、基本的にそのまま飲めます。ケトルの白い跡は、水に溶けていたカルシウムなどが加熱で付着したものです。白い跡があることと、飲めるかどうかは別の話です。
 
-実際のところ、ドイツの水道水はどれくらい安全なのでしょうか。水質の基準、電気ケトルやシャワーに白い水あかがつく「硬水」の正体、古い建物で気をつけたい鉛の水道管について、公的機関の資料をもとに説明します。
+一方、古い建物では水道事業者から届いた後の配管を確認する必要があります。水質の基準、硬水の正体、4時間以上使わなかった蛇口、鉛管や異常時の相談先を、公的機関の資料で整理します。
 
 ## 答え：ドイツの水道水は、基本的にそのまま飲める
 
 結論から言うと、ドイツの水道水は基本的にそのまま飲めます。
 
-連邦保健省と連邦環境庁は、3年ごとに水道水の水質をまとめた報告を出しています。最新の報告（2020〜2022年）によると、大きな水道事業者が供給する水の質は「良い〜とても良い」とされ、ほぼすべての微生物・化学物質の項目で、99%を超える検査試料が水道水の基準（Trinkwasserverordnung）を満たしていました（[連邦環境庁：水道水の水質](https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet)・[水質報告 2020〜2022年](https://www.umweltbundesamt.de/publikationen/bericht-des-bundesministeriums-fuer-gesundheit-des-5)）。
+連邦保健省と連邦環境庁は、3年ごとに水道水の水質をまとめた報告を出しています。公開済みの2020〜2022年報告では、大規模な給水区域の水質は「良い〜とても良い」とされ、ほぼすべての微生物・化学物質の項目で、99%を超える検査試料が水道水の基準（Trinkwasserverordnung）を満たしていました（[連邦環境庁：水道水の水質](https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet)・[水質報告 2020〜2022年](https://www.umweltbundesamt.de/publikationen/bericht-des-bundesministeriums-fuer-gesundheit-des-5)）。これは全国集計であり、自宅の蛇口までの配管状態を個別に保証する数字ではありません。
 
 同じ報告によると、地下水の汚れとしてよく話題になる硝酸塩の基準超過も減り続けていて、2022年には0.03%でした。
 
@@ -119,6 +121,18 @@ NRWの大きな街の水は、どちらも「硬い」区分です。
 
 朝起きたときや、旅行から帰ったときは、水が冷たく感じられるようになるまで少し流してから使いましょう。流した水は、植物の水やりや掃除に使えば無駄になりません。
 
+## 蛇口の状態別：飲む前の判断
+
+| 状況 | まずすること | 相談・確認先 |
+| --- | --- | --- |
+| 普段どおりの冷水 | そのまま利用できる。飲用・料理には冷水側からくむ | 地域の水質・硬度は水道事業者の公式情報 |
+| 4時間以上使っていない | はっきり冷たくなるまで流してから、飲用・料理に使う | 頻繁に使わない配管は管理会社にも相談 |
+| 鉛管の有無が不明 | 流すだけで安全と判断せず、配管材質を確認。必要なら認定検査機関で測定 | 大家・管理会社、Gesundheitsamt |
+| 急な濁り・色・異臭・味の変化 | いったん飲用・料理を避け、地域の公式情報を確認 | 水道事業者、大家・管理会社、Gesundheitsamt |
+| 煮沸・使用制限の公式通知 | 通知に書かれた用途・期間・方法をそのまま守る | 通知を出した水道事業者・保健所 |
+
+2026年1月12日からは、鉛製の飲料水配管やその一部を原則として撤去または使用停止にする義務が施行されています。また、水道水令ではPFAS-20合計の基準値も同日から適用されました。これらは水道事業者・建物所有者・当局が管理する基準で、家庭用の簡易硬度試験から安全性を判断できる項目ではありません（[水道水令](https://www.gesetze-im-internet.de/trinkwv_2023/BJNR09F0B0023.html)）。
+
 ## 赤ちゃんのミルクに使うときは
 
 赤ちゃんのミルクを作るときに水道水を使う家庭も多いと思います。鉛管がないことを確認したうえで、流して冷たくなった新しい水を使うことが基本です。ミルクの作り方や水の扱いについては、粉ミルクの説明書や小児科医の指示に従ってください。ドイツでの出産や子育ての準備は「[ドイツでの出産と手続き](/germany/ja/living/birth-procedures-germany/)」でも紹介しています。
@@ -129,13 +143,14 @@ NRWの大きな街の水は、どちらも「硬い」区分です。
 
 冬の住まいの湿気対策は「[ドイツの冬のカビ・結露対策](/germany/ja/events/columns/germany-winter-mold-ventilation/)」もあわせてどうぞ。
 
-## 参考情報（2026年10月27日参照）
+## 参考情報（2026年12月15日参照）
 
 - [連邦環境庁：水道水の水質](https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet)
 - [連邦保健省・連邦環境庁：水道水の水質報告（2020〜2022年）](https://www.umweltbundesamt.de/publikationen/bericht-des-bundesministeriums-fuer-gesundheit-des-5)
 - [連邦環境庁：水道水のすすめ](https://www.umweltbundesamt.de/en/umwelttipps-fuer-den-alltag/tap-water-sustainable-healthy-cheap)
 - [連邦環境庁：鉛管と水道水](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/bleirohre-blei-im-trinkwasser-ist)
 - [連邦環境庁：鉛の基準値の引き下げ](https://www.umweltbundesamt.de/presse/pressemitteilungen/trinkwasser-wird-bleifrei-neuer-grenzwert-fuer-blei)
+- [水道水令（TrinkwV）：鉛管、PFAS、消費者への情報提供](https://www.gesetze-im-internet.de/trinkwv_2023/BJNR09F0B0023.html)
 - [洗剤法 第9条](https://www.gesetze-im-internet.de/wrmg/__9.html)
 - [消費者センター：水の硬さを調べる](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/wasserhaerte-bestimmen-habe-ich-weiches-oder-hartes-wasser-5532)
 - [消費者センター：鉛管の取り替え](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/bleileitungen-verboten-leitfaden-zum-austausch-von-bleirohren-ab-2026-116272)

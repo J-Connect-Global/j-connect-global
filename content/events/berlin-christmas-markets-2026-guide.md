@@ -122,7 +122,10 @@ image_credit: "Leonhard Lenz"
 
 ### ① ジャンダルメンマルクト（Gendarmenmarkt）：白いテントの工芸市 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.51361,13.39229)
 
+:::market-venue-gallery
 ![ジャンダルメンマルクトのコンツェルトハウスとシラー像、周囲の屋台](/assets/images/events/berlin-gendarmenmarkt-real-20261206.webp "① ジャンダルメンマルクト。コンツェルトハウスとシラー像の前に広がる市場（2016年撮影）。")
+![ベルリンのジャンダルメンマルクトで木造の飲食屋台を囲む人々（2016年撮影）](/assets/images/events/berlin-market-gallery-27.webp "ベルリンのジャンダルメンマルクトで木造の飲食屋台を囲む人々（2016年撮影）")
+:::
 
 コンサートホールを背景に白い屋根が連なる「ヴァイナハツツァウバー」は、建築の眺めと手仕事を一緒に楽しめる市場です。暖房付きの工芸テントでは、ガラス、金属、木工、陶器、アクセサリーなどを見比べられます。職人の実演を眺めてから作品を選ぶ時間が、この会場の魅力です。[主催者の工芸案内](https://www.weihnachtsmarkt-berlin.de/kunsthandwerk/)
 
@@ -132,7 +135,17 @@ image_credit: "Leonhard Lenz"
 
 ### ② シャルロッテンブルク宮殿前（Schloss Charlottenburg）：宮殿の光と小さな遊園地 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.52006,13.29526)
 
+:::market-venue-gallery
 ![ライトアップされたシャルロッテンブルク宮殿と前庭の屋台、行き交う人々](/assets/images/events/berlin-charlottenburg-real-20261206.webp "② シャルロッテンブルク宮殿前。宮殿の照明と木の屋台が広がる景色（2024年撮影）。")
+![シャルロッテンブルク宮殿の市場、光のアーチに向かう来場者（ベルリン、2024年）](/assets/images/events/berlin-market-gallery-32.webp "シャルロッテンブルク宮殿の市場、光のアーチに向かう来場者（ベルリン、2024年）")
+![シャルロッテンブルク宮殿の市場、木々のライトアップと通路（ベルリン、2024年）](/assets/images/events/berlin-market-gallery-33.webp "シャルロッテンブルク宮殿の市場、木々のライトアップと通路（ベルリン、2024年）")
+![シャルロッテンブルク宮殿の市場、赤い屋根が並ぶ屋台通り（ベルリン、2024年）](/assets/images/events/berlin-market-gallery-34.webp "シャルロッテンブルク宮殿の市場、赤い屋根が並ぶ屋台通り（ベルリン、2024年）")
+![シャルロッテンブルク宮殿の市場、緑に照らされた木々と屋台（ベルリン、2024年）](/assets/images/events/berlin-market-gallery-35.webp "シャルロッテンブルク宮殿の市場、緑に照らされた木々と屋台（ベルリン、2024年）")
+![シャルロッテンブルク宮殿の市場、屋台の奥に見える宮殿の光の演出（ベルリン、2024年）](/assets/images/events/berlin-market-gallery-36.webp "シャルロッテンブルク宮殿の市場、屋台の奥に見える宮殿の光の演出（ベルリン、2024年）")
+![高い位置から見たシャルロッテンブルク宮殿の市場広場（ベルリン、2024年）](/assets/images/events/berlin-market-gallery-37.webp "高い位置から見たシャルロッテンブルク宮殿の市場広場（ベルリン、2024年）")
+![シャルロッテンブルク宮殿の市場、広場の端に並ぶ屋台の屋根（ベルリン、2024年）](/assets/images/events/berlin-market-gallery-38.webp "シャルロッテンブルク宮殿の市場、広場の端に並ぶ屋台の屋根（ベルリン、2024年）")
+![シャルロッテンブルク宮殿の市場、広い通路を挟んで並ぶ屋台（ベルリン、2024年）](/assets/images/events/berlin-market-gallery-39.webp "シャルロッテンブルク宮殿の市場、広い通路を挟んで並ぶ屋台（ベルリン、2024年）")
+:::
 
 王妃ゾフィー・シャルロッテにゆかりのある宮殿を背景に、木の屋台とパゴダ型テントが並びます。日が暮れると宮殿の照明が浮かび上がり、工芸品、クリスマス飾り、木のおもちゃ、陶器を探す散策が華やかになります。移動する音楽隊や子ども向けの回転木馬、小観覧車も楽しみです。[主催者の案内](https://www.schloss-weihnachtsmarkt.de/)／[ベルリン観光局](https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin)
 
@@ -144,13 +157,15 @@ image_credit: "Leonhard Lenz"
 
 ### ③ 赤の市庁舎前（Rotes Rathaus / Neptunbrunnen）：観覧車と空飛ぶサンタ [Google マップ](https://www.google.com/maps/search/?api=1&query=52.5196,13.40684)
 
+:::market-venue-gallery
 ![赤の市庁舎を背景ににぎわうベルリーナー・ヴァイナハツツァイトの屋台](/assets/images/events/berlin-rotes-rathaus-real-20261206.webp "③ 赤の市庁舎前。歴史ある市庁舎と、食事や散策を楽しむ人々（2024年撮影）。")
+![ネプチューンの噴水を囲むスケートリンクと観覧車の冬景色](/assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206.webp "③のスケートリンクと観覧車。屋台散策に、滑る・乗る体験を加えられます（2018年撮影）。")
+:::
 
 ネプチューンの噴水と聖マリア教会の周囲には、屋台、スケートリンク、高さ50 mの観覧車が集まります。古いベルリンの街並みを表した通りと、中世風の一角を歩きながら、焼きリンゴやパン料理などを選べるにぎやかな会場です。工芸品を静かに選ぶ①とは雰囲気が変わり、乗り物を目当てに訪れる家族にも向いています。[ベルリン観光局の会場紹介](https://www.visitberlin.de/de/weihnachtsmarkt-berliner-weihnachtszeit-berlin)
 
 **空飛ぶサンタは通常16:30・18:30・20:30。** そりに乗ったサンタが会場の上を通る時間に合わせれば、短い滞在でも見どころを組み込みやすくなります。休業日の12月24・31日は開催しません。1月3日は20時閉場のため、通常の最終回を前提にせず当日の案内を確認してください。[主催者プログラム](https://www.berlinerweihnachtszeit.de/programm/)
 
-![ネプチューンの噴水を囲むスケートリンクと観覧車の冬景色](/assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206.webp "③のスケートリンクと観覧車。屋台散策に、滑る・乗る体験を加えられます（2018年撮影）。")
 
 スケートは**1回5 €、貸靴3 €**で、事前予約はできません。通常は12:00–13:30（土日は11:15から）、14:00–15:30、16:00–17:30、18:00–19:30、20:00–21:30の枠があります。最終日1月3日には通常の夜枠があると考えず、当日の掲示を確認しましょう。観覧車の料金は別で、今回確認した公式資料には金額の明記がありません。[料金案内](https://www.berlinerweihnachtszeit.de/uebersicht/)／[2026年公式会場図](https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf)
 
@@ -158,7 +173,10 @@ image_credit: "Leonhard Lenz"
 
 ### ④ 記念教会前（Breitscheidplatz）：西の街歩きと、記憶を受け継ぐ広場 [Google マップ](https://www.google.com/maps/search/?api=1&query=52.50488,13.33524)
 
+:::market-venue-gallery
 ![カイザー・ヴィルヘルム記念教会とブライトシャイト広場のクリスマスマーケット](/assets/images/events/berlin-breitscheidplatz-real-20261206.webp "④ 記念教会前。教会のそばに木のおもちゃや飾りの屋台が並びます（2026年撮影）。")
+![ベルリンの記念教会前で金色の照明に彩られた飲食屋台（2016年撮影）](/assets/images/events/berlin-market-gallery-28.webp "ベルリンの記念教会前で金色の照明に彩られた飲食屋台（2016年撮影）")
+:::
 
 クーダム周辺の街歩きと組み合わせやすい、市内西側の市場です。光の天幕の下に工芸品や食べ物の屋台が並び、焼きソーセージ、ワッフル、温かい飲み物を選べます。長めの会期も特徴で、2027年1月1日まで開かれます。[主催者の会場案内](https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html)
 
@@ -168,13 +186,15 @@ image_credit: "Leonhard Lenz"
 
 ### ⑤ ルチア・クリスマス市（Kulturbrauerei）：レンガの中庭で北欧の冬を [Google マップ](https://www.google.com/maps/search/?api=1&query=52.53929,13.41371)
 
+:::market-venue-gallery
 ![クルトゥーアブラウエライの赤レンガの中庭に並ぶルチア市の屋台と冬の灯り](/assets/images/events/berlin-lucia-real-20261206.webp "⑤ ルチア・クリスマス市。旧醸造所の中庭に包まれた北欧風の市場（2022年撮影）。")
+![ルチア市の屋外で温めた毛皮コートを体験する人々](/assets/images/events/berlin-lucia-mantelheizung-real-20261206.webp "温めたコートを羽織る「屋外コート暖房」の様子（2011年撮影）。現在も主催者が案内する、この市場ならではの体験です。")
+:::
 
 プレンツラウアー・ベルクの旧醸造所「クルトゥーアブラウエライ」の中庭に、北欧の味と冬の灯りが集まります。フィンランドのグロギ、スウェーデン風の温かいワイン、ヘラジカのソーセージ、植物性のミートボールなど、食から会場を選ぶ人におすすめです。市の名前は、暗い季節に光を届ける聖ルチアの伝統に由来します。[ルチア市の紹介](https://www.lucia-weihnachtsmarkt.de/lucia/)
 
 **12月13日（日）18〜19時にはルチア祭**が開かれ、白い衣装と灯りの冠の行列、北欧の歌で中庭が彩られます。今後の合唱は12月10・17日19〜20時、サンタの訪問は毎日17〜18時です。いずれも市場全体の営業時間とは別のプログラムなので、見たい催しに合わせて訪問日を選びましょう。[2026年の公式プログラム](https://www.lucia-weihnachtsmarkt.de/programm/)
 
-![ルチア市の屋外で温めた毛皮コートを体験する人々](/assets/images/events/berlin-lucia-mantelheizung-real-20261206.webp "温めたコートを羽織る「屋外コート暖房」の様子（2011年撮影）。現在も主催者が案内する、この市場ならではの体験です。")
 
 薪ストーブで温めたコートを羽織る体験や小さな回転木馬も、この中庭の個性です。週末には旧食堂「Alte Kantine」で16時から無料の子ども向け公演があり、12月12・13日は4歳以上、19・20日は2歳以上を対象とする約45分の演目です。開演・対象年齢は演目ごとに確認してください。[行事・家族向け公演](https://www.lucia-weihnachtsmarkt.de/programm/)
 

@@ -118,7 +118,11 @@ image_credit: "Bybbisch94"
 
 ### ① シュトリーツェルマルクト（Striezelmarkt · Altmarkt）：シュトレンと木工の本場 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.049904,13.738056)
 
+:::market-venue-gallery
 ![雪をまとったシュトリーツェルマルクトのグリューワインの屋台と針葉樹の飾り](/assets/images/events/dresden-striezelmarkt-real-20261206.webp "① シュトリーツェルマルクトのグリューワイン屋台。雪をまとった飾りも散策の楽しみです（2023年撮影）。")
+![ドレスデンのアルトマルクトで灯りに包まれたツリーと屋台（2004年撮影）](/assets/images/events/dresden-market-gallery-19.webp "ドレスデンのアルトマルクトで灯りに包まれたツリーと屋台（2004年撮影）")
+![ドレスデンのシュトリーツェルマルクトの屋台に吊り下げられたガラス飾り（2004年撮影）](/assets/images/events/dresden-market-gallery-20.webp "ドレスデンのシュトリーツェルマルクトの屋台に吊り下げられたガラス飾り（2004年撮影）")
+:::
 
 **初めて・食べ比べ・工芸品探し｜滞在目安：60〜90分。** 第592回となる2026年も、アルトマルクトに200を超える屋台が集まります。最初に広場を一周し、シュトレンの販売店、実演工房、気になる木工品の位置を見てから戻ると、買い物と食事を組み合わせやすくなります。
 
@@ -158,7 +162,10 @@ image_credit: "Bybbisch94"
 
 ### ④ アウグストゥスの市（Augustusmarkt · Hauptstraße）：北岸の青いツリーと国際色 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.05811,13.74131)
 
+:::market-venue-gallery
 ![ハウプト通りに白いとんがり屋根の屋台とイルミネーションが続くアウグストゥスマルクト](/assets/images/events/dresden-augustusmarkt-real-20261206.webp "④ アウグストゥスの市。旧市街からエルベ川を渡ると、白い屋台が並ぶ北岸の市場へ（2026年撮影）。")
+![アウグストゥス・マルクトのツリー前に集まった仮装の人々（ドレスデン、2023年）](/assets/images/events/dresden-market-gallery-43.webp "アウグストゥス・マルクトのツリー前に集まった仮装の人々（ドレスデン、2023年）")
+:::
 
 **食べ歩き・夜景・旧市街と違う雰囲気｜滞在目安：45〜75分。** 黄金の騎士像からAlbertplatz寄りのGomondai-Platzまで、約500mのハウプト通りに広がる会場です。白いテント型の屋台と金色の灯り、青く輝くツリーが目印。ザクセンの手工芸と各国の食を組み合わせた市場で、主催者はテューリンゲンの焼きソーセージなども紹介しています。
 
@@ -168,13 +175,17 @@ image_credit: "Bybbisch94"
 
 ### ⑤ 冬のイルミネーション（Dresdner Winterlichter · Prager Straße）：中央駅から始める冬の散歩 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.0458531,13.7364725)
 
+:::market-venue-gallery
 ![プラーガー通りのヴィンターリヒターで灯るメリーゴーラウンドと観覧車、屋台](/assets/images/events/dresden-winterlichter-real-20261206.webp "⑤ 冬のイルミネーション。中央駅から旧市街へ向かうプラーガー通りが、屋台と灯りで彩られます（2025年撮影）。")
+![プラーガー通りのヴィンターリヒターでスケートを楽しむ人とリンクのイルミネーション](/assets/images/events/dresden-winterlichter-ice-real-20261206.webp "⑤ ヴィンターリヒターのスケートリンク。屋台散策に、氷の上の体験を組み合わせられます（2023年撮影）。")
+![プラーガー通りのヴィンターリヒター、飾りを付けた屋台（ドレスデン、2025年）](/assets/images/events/dresden-market-gallery-40.webp "プラーガー通りのヴィンターリヒター、飾りを付けた屋台（ドレスデン、2025年）")
+![ヴィンターリヒターの屋台と光る雪だるま（ドレスデン、2025年）](/assets/images/events/dresden-market-gallery-41.webp "ヴィンターリヒターの屋台と光る雪だるま（ドレスデン、2025年）")
+:::
 
 **中央駅からのアクセス・買い物・家族の体験｜滞在目安：30〜45分、スケートは別に60分以上。** 名前は「冬の灯り」ですが、照明を眺めるだけの催しではありません。ホテルBarcelóとCentrum Galerieの間に屋台が広がり、ハンドブロートなどの食べ物、観覧車、メリーゴーランド、スケートリンクを楽しめます。
 
 Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位置です。主催者は各方向からバリアフリーで入れると案内しています。市場の会期は**12月23日まで**。①が開いている12月24日や、②〜④が再開するクリスマス後には営業していません。[主催者の会場案内・出店者一覧](https://www.dresdner-winterlichter.de/)
 
-![プラーガー通りのヴィンターリヒターでスケートを楽しむ人とリンクのイルミネーション](/assets/images/events/dresden-winterlichter-ice-real-20261206.webp "⑤ ヴィンターリヒターのスケートリンク。屋台散策に、氷の上の体験を組み合わせられます（2023年撮影）。")
 
 | スケートの日券・貸し靴 | 料金 |
 | --- | --- |

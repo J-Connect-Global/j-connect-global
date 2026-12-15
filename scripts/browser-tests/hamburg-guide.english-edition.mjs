@@ -128,7 +128,7 @@ for (const edition of ['ja', 'en']) {
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Numbered venue headings need their shared accent and background').toBe(true);
 
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       if (index === 3) {
         await expect(figure.locator('img')).toHaveCount(0);
       } else {
@@ -222,7 +222,7 @@ for (const edition of ['ja', 'en']) {
     const tabCount = context.pages().length;
     const mapAsset = `/assets/images/events/hamburg-christmas-market-3d-winter-${edition}-20261206.webp`;
     const mapLink = page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`);
-    const firstPhoto = page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom');
+    const firstPhoto = page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom');
     const foodLink = page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first();
     const hero = page.locator('.article-hero-image');
     const dialog = page.locator('#jc-article-image-dialog');

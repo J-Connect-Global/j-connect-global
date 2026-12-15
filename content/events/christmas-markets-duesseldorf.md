@@ -148,7 +148,10 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ③ 旧市街マーケット（Altstadt-Markt）：市庁舎とフリンガー通りの冬景色 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.225808,6.772028)
 
+:::market-venue-gallery
 ![旧市街マルクト広場で両側に並ぶクリスマス屋台と来場者、周囲の建物](/assets/images/events/duesseldorf-altstadt-wide-real-20261206.webp "③ 旧市街マルクト広場（Marktplatz）の屋台と来場者、周囲の建物（2014年撮影）。")
+![デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）](/assets/images/events/duesseldorf-market-gallery-01.webp "デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）")
+:::
 
 **初めて・街歩き・お土産｜滞在目安：45〜75分**
 

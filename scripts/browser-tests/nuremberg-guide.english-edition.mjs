@@ -88,7 +88,7 @@ for (const edition of ['ja', 'en']) {
       const label = heading.locator('.article-heading-label');
       await expect(label).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
       await expect(label).toContainText(venueNames[index]);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       if (index === 3) {
         await expect(figure.locator('img')).toHaveCount(0);
       } else {
@@ -163,7 +163,7 @@ for (const edition of ['ja', 'en']) {
     const triggers = [
       page.locator('.article-hero-image'),
       page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`),
-      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
+      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom'),
       page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first()
     ];
     const dialog = page.locator('#jc-article-image-dialog');

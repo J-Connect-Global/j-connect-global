@@ -139,7 +139,7 @@ for (const edition of ['ja', 'en']) {
     await expect(numberedHeadings).toHaveCount(9);
     await expect(article.locator('h3').filter({ hasText: /^[①-⑨]/ })).toHaveCount(9);
     await numberedHeadings.first().scrollIntoViewIfNeeded();
-    await expect(article.locator('[data-article-gallery].is-gallery-ready')).toHaveCount(9);
+    await expect(article.locator('[data-article-gallery]')).toHaveCount(9);
     for (const [index, venue] of venues.entries()) {
       const heading = numberedHeadings.nth(index);
       await expect(heading).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
@@ -152,6 +152,8 @@ for (const edition of ['ja', 'en']) {
       }), 'Venue headings should have a visible accent and background').toBe(true);
       const gallery = heading.locator('xpath=following-sibling::*[1]');
       await expect(gallery).toHaveAttribute('data-article-gallery', String(index));
+      await gallery.scrollIntoViewIfNeeded();
+      await expect(gallery).toHaveClass(/is-gallery-ready/);
       const figure = gallery.locator(':scope > figure');
       await expect(figure).toHaveClass(/article-inline-figure/);
       expect(await gallery.locator('.cologne-gallery-previews figure').count()).toBeGreaterThanOrEqual(2);

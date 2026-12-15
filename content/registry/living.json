@@ -1560,8 +1560,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "パリ",
       "週末旅行",
@@ -1597,16 +1597,24 @@
         "url": "https://www.louvre.fr/en/visit/accessibility"
       },
       {
+        "title": "Louvre - Visit, tickets and entrances",
+        "url": "https://www.louvre.fr/en/visit"
+      },
+      {
         "title": "Musée d’Orsay - Accessibility services",
         "url": "https://www.musee-orsay.fr/en/articles/accessibility-services-296252"
+      },
+      {
+        "title": "Musée d’Orsay - Visit",
+        "url": "https://www.musee-orsay.fr/en/visit"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -1704,8 +1712,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ロンドン",
       "週末旅行",
@@ -1737,6 +1745,10 @@
         "url": "https://tfl.gov.uk/fares/pay-the-right-fare"
       },
       {
+        "title": "Transport for London - Touching in and out",
+        "url": "https://tfl.gov.uk/fares/touching-in-and-out"
+      },
+      {
         "title": "Visit London - South Bank sightseeing",
         "url": "https://www.visitlondon.com/things-to-do/london-areas/south-bank/things-to-do/sightseeing"
       },
@@ -1749,8 +1761,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -1992,8 +2004,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "プラハ",
       "週末旅行",
@@ -2031,14 +2043,22 @@
       {
         "title": "Prague City Tourism - Lesser Town Bridge Towers",
         "url": "https://prague.eu/en/objevujte/lesser-town-bridge-towers-malostranske-mostecke-veze"
+      },
+      {
+        "title": "Prague Castle - Visitor information",
+        "url": "https://www.hrad.cz/en/prague-castle-for-visitors"
+      },
+      {
+        "title": "Prague Castle - Current closures",
+        "url": "https://www.hrad.cz/en/prague-castle-for-visitors/current-closures"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {

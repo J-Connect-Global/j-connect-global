@@ -20,8 +20,8 @@ related_articles: ["germany-waste-sorting-guide","nrw-christmas-opening-hours-20
 official_sources:
   - title: "AWISTA Kommunal｜クリスマスツリーの分別・回収条件"
     url: "https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum"
-  - title: "AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）"
-    url: "https://www.awista-kommunal.de/weihnachtsbaum"
+  - title: "AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）"
+    url: "https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17"
   - title: "AWISTA Kommunal｜2027年の住所別回収日が公開"
     url: "https://www.awista-kommunal.de/aktuelles/abfallkalender-2027-verteilung-hat-begonnen-termine-fuer-2027-sind-online"
   - title: "AWISTA Kommunal｜住所別回収カレンダー"
@@ -52,6 +52,23 @@ image_credit: "J-Connect"
 | ボン | 午前6時30分まで | 2m以内、飾りなし | 資源回収施設または指定の緑ごみコンテナ |
 
 **2027年の日程（12月15日確認）**：ケルンは1月7〜22日に無料の戸別回収を実施し、専用集積場所は1月4日〜2月13日に利用できるとAWBが案内しています。ボンは2027年を選んで住所検索できます。デュッセルドルフも12月11日に2027年版を公開したため、[AWISTAの住所別カレンダー](https://www.awista-kommunal.de/abfallkalender)に通り名と番地を入力し、「Weihnachtsbaumabholung」を確認してください。地区別ページの表題が「2026」のままでも、その前年の日付を2027年用に読み替えないでください。
+
+**デュッセルドルフの地区別回収日（2027年1月）**
+
+回収は各日午前6時からです。
+
+| 回収日（現地時間） | 地区名 |
+| --- | --- |
+| 1月11日 | Altstadt, Bilk, Carlstadt, Friedrichstadt, Pempelfort, Stadtmitte |
+| 1月12日 | Derendorf, Düsseltal, Hafen, Hamm, Mörsenbroich, Unterbilk |
+| 1月13日 | Flehe, Golzheim, Lörick, Niederkassel, Oberbilk, Stockum, Volmerswerth |
+| 1月14日 | Heerdt, Lichtenbroich, Oberkassel, Rath, Unterrath |
+| 1月15日 | Angermund, Kaiserswerth, Kalkum, Lohausen, Reisholz, Wersten, Wittlaer |
+| 1月18日 | Gerresheim, Grafenberg, Hassels, Himmelgeist, Holthausen, Itter |
+| 1月19日 | Benrath, Flingern-Nord, Flingern-Süd, Hubbelrath, Knittkuhl, Ludenberg, Unterbach, Urdenbach |
+| 1月20日 | Eller, Garath, Hellerhof, Lierenfeld, Vennhausen |
+
+[AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）](https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17)（2026年12月15日確認）
 
 ![生木の長さ2m以内とケルンの幹の直径15cm以内を示す図](/assets/images/living/christmas-tree-disposal-size.svg "図解：J-Connect編集部。3都市の公式回収条件に基づく（2026年12月2日確認）。")
 
@@ -117,7 +134,7 @@ image_credit: "J-Connect"
 ## 公式情報・参考ソース
 
 - [AWISTA Kommunal｜クリスマスツリーの分別・回収条件](https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum)（2026年12月15日確認）
-- [AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）](https://www.awista-kommunal.de/weihnachtsbaum)（2026年12月15日確認）
+- [AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）](https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17)（2026年12月15日確認）
 - [AWISTA Kommunal｜2027年の住所別回収日が公開](https://www.awista-kommunal.de/aktuelles/abfallkalender-2027-verteilung-hat-begonnen-termine-fuer-2027-sind-online)（2026年12月15日確認）
 - [AWISTA Kommunal｜住所別回収カレンダー](https://www.awista-kommunal.de/abfallkalender)（2026年12月15日確認）
 - [AWB Köln｜クリスマスツリーの回収・持込方法](https://www.awbkoeln.de/entsorgung-von-abfaellen/weihnachtsbaum)（2026年12月2日確認）

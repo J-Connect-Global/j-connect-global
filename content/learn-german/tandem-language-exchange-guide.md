@@ -7,11 +7,11 @@ summary: "言語交換アプリTandemで日本語とドイツ語を10分ずつ�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-12-10"
+last_verified: "2026-12-15"
 tags: ["Tandem","言語交換","会話"]
 canonical_url: "/germany/ja/learn-german/tandem-language-exchange-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-10"
+updated_at: "2026-12-15"
 next_review: "2027-03-10"
 ---
 
@@ -31,7 +31,17 @@ Tandemで最初の相手に声をかけるときは、練習する言語、時�
 
 終わりに「Kannst du diesen Satz bitte korrigieren?（この文を直してくれますか？）」と一文だけ頼むと、翌日に練習する材料が残ります。出会いや交際目的の連絡は利用指針に反します。相手が望まない誘いを続ける場合は会話を終え、アプリから報告できます。
 
-- [Tandem公式コミュニティ指針（2026年12月10日確認）](https://tandem.net/pages/community-guidelines)
+最初のドイツ語ロールプレイは、次の3往復で十分です。
+
+| 話す人 | ドイツ語 | 確認すること |
+| --- | --- | --- |
+| あなた | Ich würde gern einen Termin vereinbaren. | 予約を取りたいと伝える |
+| 受付役 | Passt Ihnen Dienstag um zehn Uhr? | 曜日と時刻を提案する |
+| あなた | Dienstag um zehn Uhr, richtig? | 聞き取った日時を復唱する |
+
+日時を確認できたら役を交代します。訂正は各10分の最後に一文だけ頼み、相手の日本語の時間を削らないようにします。
+
+- [Tandem公式コミュニティ指針（2026年12月15日確認）](https://tandem.net/pages/community-guidelines)
 
 ## これは何か
 

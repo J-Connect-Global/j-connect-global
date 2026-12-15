@@ -130,11 +130,9 @@ image_credit: "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0"
 
 ## ② 国会議事堂｜見学者入口が変わりました [Google マップ](https://www.google.com/maps/search/?api=1&query=52.5185958%2C13.3761008)
 
-:::photo-gallery
 ![国会議事堂正面の石柱と外壁](/assets/images/living/reichstag-column-facade-editorial-photo.webp "国会議事堂正面の石柱と外壁（2023年撮影）（撮影：J-Connect編集部）")
 ![ベルリン国会議事堂の屋上にあるガラスのドーム](/assets/images/living/berlin-reichstag-glass-dome-editorial-photo.webp "国会議事堂のガラスドーム（2023年撮影）（撮影：J-Connect編集部）")
 ![国会議事堂の屋上とドイツ国旗](/assets/images/living/reichstag-rooftop-flag-editorial-photo.webp "国会議事堂の屋上とドイツ国旗（2023年撮影）（撮影：J-Connect編集部）")
-:::
 
 **確認手順**　ドームと屋上テラスの見学は無料で、事前登録が必要です。ドイツ連邦議会の「Online registration」から、全員の氏名と生年月日を登録します。申込み後、日時が確定した案内で集合時刻と入口を照合してください。16歳以上は有効な公的写真付き身分証の原本を持参。14〜15歳も写真と名前のある学生証や旅券などを用意します。
 

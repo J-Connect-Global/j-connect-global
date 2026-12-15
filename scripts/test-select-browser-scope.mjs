@@ -115,8 +115,9 @@ test("Cologne gallery payloads and their image variants resolve the bilingual gu
 
 test("existing article date and sitemap changes are scoped only to proven routes", () => {
   const registry = "content/registry/events.json";
-  const article = { ...records[0], id: "E001", updated_at: "2026-12-01" };
-  const reviewed = { ...article, updated_at: "2026-12-15" };
+  const article = { ...records[0], id: "E001", updated_at: "2026-12-01", review: { status: "reviewed", last_reviewed_at: "2026-12-01" } };
+  const reviewed = { ...article, updated_at: "2026-12-15", review: { ...article.review, last_reviewed_at: "2026-12-15" } };
+  assert.equal(changedRegistryUrls([article], [{ ...reviewed, review: { ...reviewed.review, status: "needs_review" } }]), null);
   const urls = changedRegistryUrls([article], [reviewed]);
   assert.deepEqual(urls, [article.url]);
   const sitemap = date => `<urlset><url><loc>https://j-connect-global.com${article.url}</loc><lastmod>${date}</lastmod></url></urlset>`;

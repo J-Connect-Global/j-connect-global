@@ -14,6 +14,15 @@ const galleryArticle = new Map(["ja", "en"].map(locale => [
 ]));
 export const registryPaths = ["content/registry/events.json", "content/registry/living.json"];
 const articleDateFields = new Set(["last_verified", "last_reviewed_at", "updated_at"]);
+const reviewDateFields = new Set(["last_reviewed_at", "next_review_due"]);
+const isDate = value => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value);
+
+function onlyReviewDatesChanged(before, after) {
+  return before && after && typeof before === "object" && typeof after === "object" &&
+    !Array.isArray(before) && !Array.isArray(after) &&
+    Object.keys({...before, ...after}).every(key =>
+      isDeepStrictEqual(before[key], after[key]) || (reviewDateFields.has(key) && isDate(after[key])));
+}
 const referenceData = new Set([
   "content/registry/events.json", "content/registry/living.json",
   PHOTO_CREDITS, "data/tourism-route-overviews.json"
@@ -124,8 +133,7 @@ export function changedRegistryUrls(before, after) {
     urls.add(a.url);
     if (isDeepStrictEqual(a, b)) continue;
     if (!a.published || !b.published || Object.keys({...a, ...b}).some(key =>
-      !isDeepStrictEqual(a[key], b[key]) && (!articleDateFields.has(key) ||
-        typeof b[key] !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(b[key])))) return null;
+      !isDeepStrictEqual(a[key], b[key]) && !(key === "review" ? onlyReviewDatesChanged(a[key], b[key]) : articleDateFields.has(key) && isDate(b[key])))) return null;
     changed.push(b.url);
   }
   return changed;

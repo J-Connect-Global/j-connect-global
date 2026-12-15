@@ -173,7 +173,7 @@ for (const edition of ['ja', 'en']) {
         await expect(heading).not.toHaveClass(/venue-heading/);
         await expect(label).not.toHaveText(/^[①-⑳]/);
       }
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       await expect(figure).toHaveClass(/article-inline-figure/);
       await expect(figure.locator('img')).toHaveAttribute('src', spotPhotoAssets[index]);
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);

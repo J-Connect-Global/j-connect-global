@@ -124,7 +124,11 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 
 ### ① マリエン広場（Marienplatz）：市庁舎のツリーと伝統の屋台 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.13712,11.57557)
 
+:::market-venue-gallery
 ![マリエン広場の伝統的なクリスマス屋台と冬の買い物客](/assets/img/events/munich-christmas-markets-2026-guide.webp "① マリエン広場。飾りを眺めながら屋台を巡る楽しみは、ツリーの夜景とともにこの市の魅力です（2013年撮影）。")
+![ミュンヘンのマリエン広場で新市庁舎の前に並ぶ屋台と買い物客（2024年撮影）](/assets/images/events/munich-market-gallery-21.webp "ミュンヘンのマリエン広場で新市庁舎の前に並ぶ屋台と買い物客（2024年撮影）")
+![聖ペーター教会から見下ろしたミュンヘンのマリエン広場のクリスマスマーケット（2013年撮影）](/assets/images/events/munich-market-gallery-22.webp "聖ペーター教会から見下ろしたミュンヘンのマリエン広場のクリスマスマーケット（2013年撮影）")
+:::
 
 新市庁舎を背景に、クリスマス飾りや木のおもちゃ、ガラス工芸、蜜ろう製品が並ぶ中心会場。起源は14世紀にさかのぼり、現在のマリエン広場で開かれるようになったのは1972年です。2026年は周辺を含め138の屋台が参加します。初めての人は、昼に工芸品を見て、夕暮れにツリーの明かりを楽しむと雰囲気の違いが分かります。[市の会場紹介](https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz)
 
@@ -148,7 +152,10 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 
 ### ③ レジデンツの村（Residenz / Kaiserhof）：宮殿の中庭のおとぎ話 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.1415961,11.5784129)
 
+:::market-venue-gallery
 ![レジデンツの宮殿を背景に明かりがともる焼き菓子の屋台](/assets/images/events/munich-residenz-courtyard-20261206.webp "③ レジデンツの村。宮殿の中庭で、焼きアーモンドやレープクーヘンの屋台に温かい灯りがともります（2022年撮影）。")
+![ミュンヘンのレジデンツで木組みの飾りを載せた飲食屋台（2024年撮影）](/assets/images/events/munich-market-gallery-24.webp "ミュンヘンのレジデンツで木組みの飾りを載せた飲食屋台（2024年撮影）")
+:::
 
 宮殿レジデンツのKaiserhofに入ると、屋台と「赤ずきん」などのおとぎ話の演出が広がります。無料のMärchenwaldを歩き、降誕の飾りや季節の小物を眺める時間は、家族連れにも合わせやすい過ごし方です。宮殿内の博物館見学は、屋外の村への入場とは別に計画してください。[主催者の会場・家族向け案内](https://www.dasweihnachtsdorf.de/)
 
@@ -158,7 +165,10 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 
 ### ④ 中世風マーケット（Wittelsbacherplatz）：職人技と温かい屋台料理 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.14342,11.57612)
 
+:::market-venue-gallery
 ![Wittelsbacherplatzの中世風マーケットに並ぶ木造の屋台と来場者](/assets/images/events/munich-medieval-market-20261206.webp "④ 中世風マーケット。歴史を意識した屋台の意匠が、ほかの市と違う雰囲気をつくります（2018年撮影）。")
+![ミュンヘンのヴィッテルスバッハー広場で騎馬像の前に並ぶ中世風の屋台（2022年撮影）](/assets/images/events/munich-market-gallery-26.webp "ミュンヘンのヴィッテルスバッハー広場で騎馬像の前に並ぶ中世風の屋台（2022年撮影）")
+:::
 
 歴史的な市場をイメージした木造の屋台が並ぶ「Münchner Adventsspektakel」。封蝋、書の実演、金細工やガラス玉など、品物と手仕事を一緒に見られるのが魅力です。アドベントの週末には音楽などの文化プログラムがあり、鍛冶や昔の市衛兵の実演も週末の催しとして案内されています。出演内容・時刻は当日のプログラムを確認してください。[主催者](https://www.mittelaltermarkt-muenchen.de/)／[職人と料理の一覧](https://www.mittelaltermarkt-muenchen.de/kaufleute)
 

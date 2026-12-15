@@ -96,7 +96,7 @@ for (const city of cities) {
         const headingLink = await heading.locator('a.article-heading-map').getAttribute('href');
         const headingQuery = new URL(headingLink).searchParams.get('query');
         if (city.city !== 'cologne') expect(headingQuery).toBe(coords);
-        const figure = heading.locator('xpath=following-sibling::*[1][self::figure]');
+        const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
         if (await figure.count()) {
           await expect(figure.locator('img')).toHaveCount(1);
           await expect(figure.locator('figcaption')).toBeVisible();

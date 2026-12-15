@@ -107,7 +107,11 @@ image_credit: "Frank Rietsch / Pexels License"
 
 ### ① 市庁舎前マーケット（Rathausmarkt）：歴史ある屋台と空飛ぶサンタ [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5508612,9.9930174)
 
+:::market-venue-gallery
 ![市庁舎前の屋台通りとクリスマスツリーを見渡す夜景](/assets/img/events/hamburg-christmas-markets-2026-guide.webp "① 市庁舎前マーケットのにぎわいと光のツリー（2010年撮影）。")
+![市庁舎前マーケットで夜の灯りが輪を描く回転木馬](/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp "① 屋台の間で回る回転木馬。長時間露光が金色の光の軌跡を描いています（撮影年未確認）。")
+![ハンブルク市庁舎前のマーケットでサンタのそりが灯る入口（2014年撮影）](/assets/images/events/hamburg-market-gallery-29.webp "ハンブルク市庁舎前のマーケットでサンタのそりが灯る入口（2014年撮影）")
+:::
 
 **初めて・家族・工芸品｜滞在目安：60〜90分（公演待ちを除く）**
 
@@ -117,19 +121,20 @@ image_credit: "Frank Rietsch / Pexels License"
 
 **空飛ぶサンタはこの①の会場で、毎日16時・18時・20時。** そりを見上げる時間を決めてから食事や買い物を組み合わせると回りやすくなります。風雨の日は特に、当日の公演案内を確かめてから予定を組みましょう。回転木馬は別料金で、現地の料金表示を確認します。
 
-![市庁舎前マーケットで夜の灯りが輪を描く回転木馬](/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp "① 屋台の間で回る回転木馬。長時間露光が金色の光の軌跡を描いています（撮影年未確認）。")
 
 近くのMönckebergstraßeでは、12月12日・19日の14時と17時にクリスマスパレードがあります。出発はMediaMarkt前で、市庁舎前からではありません。11月28日・12月5日の回は終了しています。[2026年パレードの公式案内](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsparade-307962)
 
 ### ② 白いクリスマスマーケット（Jungfernstieg）：アルスター湖と観覧車 [Google マップ](https://www.google.com/maps/search/?api=1&query=53.55338,9.99349)
 
+:::market-venue-gallery
 ![ユングフェルンシュティークに並ぶ白い屋台と買い物客](/assets/images/events/hamburg-jungfernstieg-real-20261206.webp "② 白い屋台と頭上の灯りが続くユングフェルンシュティーク（2024年撮影）。")
+![アルスター湖に映るユングフェルンシュティークの白い屋台と船の灯り](/assets/images/events/hamburg-alster-waterfront-real-20261206.webp "② アルスター湖に映る白いテントと星の灯り。水辺の散策も楽しめます（2012年撮影）。")
+:::
 
 **水辺の夜景・家族・贈り物｜滞在目安：45〜75分（船の体験を除く）**
 
 「Weißerzauber」の白いパゴダ型テントが内アルスター湖に沿って並び、湖上のAlstertanneが水面を彩ります。1899年の歴史ある観覧車も見どころ。夕暮れから湖畔を歩き、ガラス細工、キャンドル、ハンブルクのデザイン小物などを探せます。食べ物はKartoffelpuffer、焼きソーセージ、焼き栗など。[主催者の屋台一覧・観覧車案内](https://www.weisserzauber-jungfernstieg.de/)
 
-![アルスター湖に映るユングフェルンシュティークの白い屋台と船の灯り](/assets/images/events/hamburg-alster-waterfront-real-20261206.webp "② アルスター湖に映る白いテントと星の灯り。水辺の散策も楽しめます（2012年撮影）。")
 
 **メルヒェン船（Märchenschiffe）は11月26日〜12月23日。** 桟橋に停泊した船で楽しむ催しで、遊覧クルーズではありません。Theaterschiffの参加は無料。クッキーを作るBackschiffeは4歳以上が対象で、子ども1人4.50 €、同伴大人は焼き菓子チケット不要です。事前販売は終了しているため、現在は桟橋の「Büro Märchenschiffe」で残券を確認してください。船内の写真・動画撮影は禁止です。[主催者の2026年プログラム・FAQ](https://citymanagement-hamburg.de/maerchenschiffe/)
 
@@ -159,7 +164,10 @@ Reeperbahn沿いのSpielbudenplatzで、ライブ音楽と夜の街らしい装�
 
 ### ⑤ フレートインゼル（Fleetinsel）：運河の灯りと屋根付きの休憩 [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5492266,9.985266)
 
+:::market-venue-gallery
 ![フレートインゼルのクリスマスマーケットと周囲の建物](/assets/images/events/hamburg-fleetinsel-real-20261206.webp "⑤ フレートインゼルの白い屋根と星の飾り。小さな会場に温かな灯りが広がります（2010年撮影）。")
+![ハンブルクのフレートインゼルに並ぶ白い屋根の屋台（2010年撮影）](/assets/images/events/hamburg-market-gallery-30.webp "ハンブルクのフレートインゼルに並ぶ白い屋根の屋台（2010年撮影）")
+:::
 
 **運河散策・友人・夕方のひと休み｜滞在目安：30〜60分**
 

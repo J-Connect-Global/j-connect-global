@@ -232,5 +232,90 @@
       "誰に向いている": "子どもと半日なら-見学-会場で申し込む体験-事前予約の違い",
       "冬の会場で-夏を思い描く": "1969年に始まった見本市の歴史-大型ヨットはどうやって内陸へ"
     }
+  },
+  "/germany/ja/events/cologne-carnival-2026-27-guide/": {
+    "map": "/assets/images/events/cologne-carnival-2026-27-guide-guide-map-v2.webp",
+    "sources": [
+      "https://koelnerkarneval.de/zuege/wieverfastelovendszoch",
+      "https://de.wikipedia.org/wiki/Severinstorburg",
+      "https://koelnerkarneval.de/elfterimelften",
+      "https://de.wikipedia.org/wiki/Heumarkt_(Köln)",
+      "https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/stoerungen/10900/index.html",
+      "https://de.wikipedia.org/wiki/Rathenauplatz_(Köln)"
+    ],
+    "aliases": {
+      "ケルンのカーニバルは-街じゅうが舞台になるお祭り": "kölle-alaaf-と-王子-農夫-乙女の三人組",
+      "11月11日-水-旧市街の広場で迎える11時11分": "2026年11月11日の開幕を振り返る",
+      "2月4日-10日-街頭のカーニバル": "城門の芝居-手作りの衣装-風刺の山車",
+      "衣装と掛け声-そして-ケルシュ": "kölle-alaaf-と-王子-農夫-乙女の三人組",
+      "行く前に知っておきたいこと": "出発前に決めること-休み-帰り道-持ち物",
+      "誰に向いている": "2027年のケルン-どの日に何を見る",
+      "参考情報-2026年11月9日参照": "出発前に決めること-休み-帰り道-持ち物"
+    }
+  },
+  "/germany/ja/events/duesseldorf-carnival-2026-27-guide/": {
+    "map": "/assets/images/events/duesseldorf-carnival-2026-27-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.helau.cc/de/pages/zugweg",
+      "https://www.openstreetmap.org/#map=18/51.215648/6.782598",
+      "https://www.openstreetmap.org/#map=18/51.223066/6.779294",
+      "https://de.wikipedia.org/wiki/Marktplatz_(Düsseldorf)",
+      "https://de.wikipedia.org/wiki/Carlsplatz",
+      "https://www.openstreetmap.org/#map=18/51.210755/6.776676"
+    ],
+    "aliases": {
+      "風刺と社交の街のカーニバル": "2月8日-バラの月曜日-風刺の山車はどこを通る",
+      "11月11日-水-マスタードの壺から目覚める道化": "市庁舎のバルコニーと-マスタードの壺から現れる道化",
+      "2月4日-10日-街頭のカーニバル": "2027年の主な日程と会場-土-日-月で何が違う",
+      "行く前に知っておきたいこと": "旧市街のガラス容器禁止と-当日の移動",
+      "誰に向いている": "家族で出かける週末-行列を見る土曜-仮装して歩く日曜",
+      "参考情報-2026年10月31日参照": "旧市街のガラス容器禁止と-当日の移動"
+    }
+  },
+  "/germany/ja/living/hamburg-weekend-trip/": {
+    "map": "/assets/images/living/hamburg-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "ハンザ都市の自由と商人の誇り": "3-市庁舎-漁師と造船職人を窓の上に探す",
+      "倉庫街は世界交易の巨大な装置": "4-倉庫街博物館の周辺-運河に面した扉は何のため",
+      "港湾再開発は過去を消したのか": "5-エルプフィルハーモニー-倉庫とガラスの間に上がる",
+      "船着場から港の働きを見る": "6-ランドゥングスブリュッケン-3番桟橋から62番のフェリーへ",
+      "ザンクト-パウリに重なる娯楽と移住": "7-パーク-フィクション-ザンクト-パウリの住民が残した水辺",
+      "一泊二日なら-倉庫と人に分ける": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "予約と乗車券-フェリーで往復する場合の選び方"
+    }
+  },
+  "/germany/ja/living/bremen-weekend-trip/": {
+    "map": "/assets/images/living/bremen-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "市庁舎とローラント像が示す市民の自信": "2-市場広場-長さ41-5メートルの広間が上下に二つ",
+      "音楽隊は-役に立たない-とされた者の物語": "2-市場広場-長さ41-5メートルの広間が上下に二つ",
+      "一本の通りに凝縮された二十世紀の理想": "3-ベットヒャー通り-屋根の間に30個の磁器の鐘",
+      "シュノーア地区で生活の縮尺に戻る": "5-シュノーア地区-三つの階を合わせて43平方メートルの宿",
+      "ヴェーザー川から世界とのつながりを見る": "4-シュラハテ-川辺の二つの高さを歩く",
+      "一泊二日なら-広場と川から始める": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "石畳を避けたい日と-帰りの列車が早い日"
+    }
+  },
+  "/germany/ja/living/munich-weekend-trip/": {
+    "sources": [
+      "https://www.openstreetmap.org/node/2470201868",
+      "https://www.openstreetmap.org/node/340004718",
+      "https://www.openstreetmap.org/way/240014249",
+      "https://www.openstreetmap.org/node/261030708",
+      "https://www.openstreetmap.org/way/280336045",
+      "https://www.openstreetmap.org/way/4647135",
+      "https://www.openstreetmap.org/way/18961351",
+      "https://www.openstreetmap.org/way/360823822"
+    ],
+    "map": "/assets/images/living/munich-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "バイエルン王家がつくった首都の舞台": "4-レジデンツ-王宮の窓辺に描かれた領地",
+      "市場で見る農村と都市のつながり": "3-ヴィクトアリエン市場-屋台で土曜の昼食を探す",
+      "ビール文化は共同体と政治の歴史でもある": "5-ナチズム記録センター-ビアホールの街のもう一つの歴史",
+      "美術館地区で-集める国家-を見る": "6-美術館地区-アルテ-ピナコテークで自画像を見比べる",
+      "英国庭園とイーザル川は市民の居間": "7-英国庭園-中国の塔から池を目指す",
+      "一泊二日なら-王都と市民生活に分ける": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "出発前に-冬の休館日と帰りの切符"
+    }
   }
 }

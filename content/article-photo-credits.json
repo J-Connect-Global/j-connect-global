@@ -762,9 +762,9 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "modifications": "横長トリミング・縮小・WebP/JPEG変換（変更した画像を元画像のライセンス条件に従い公開）",
       "files": [
-        "/assets/img/events/duesseldorf-carnival-2026-27-guide.webp",
-        "/assets/img/events/duesseldorf-carnival-2026-27-guide-768w.webp",
-        "/assets/img/events/duesseldorf-carnival-2026-27-guide-480w.webp"
+        "/assets/images/events/duesseldorf-carnival-children-2015.webp",
+        "/assets/images/events/duesseldorf-carnival-children-2015-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-children-2015-480w.webp"
       ]
     },
     {
@@ -7599,6 +7599,1397 @@
       "modifications": "縮小・WebP変換。",
       "files": [
         "/assets/images/living/t006-externsteine-photochrom.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Rosenmontag_Appelsinefunken.jpg",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/cologne-carnival-2026-27-guide.webp",
+        "/assets/img/events/cologne-carnival-2026-27-guide-768w.webp",
+        "/assets/img/events/cologne-carnival-2026-27-guide-480w.webp",
+        "/assets/img/events/cologne-carnival-2026-27-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chlodwigplatz_und_Severinstorburg_K%C3%B6ln-0409.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-gate-01.webp",
+        "/assets/images/events/cologne-carnival-gate-01-768w.webp",
+        "/assets/images/events/cologne-carnival-gate-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_%E2%80%93_Chlodwigplatz_und_Severinstor_von_oben_(April_2020).jpg",
+      "author": "Maximilian Schönherr",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-gate-02.webp",
+        "/assets/images/events/cologne-carnival-gate-02-768w.webp",
+        "/assets/images/events/cologne-carnival-gate-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Severinstorburg_K%C3%B6ln_-_Plakette_des_Reiterkorps_Jan_von_Werth-3133.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-gate-03.webp",
+        "/assets/images/events/cologne-carnival-gate-03-768w.webp",
+        "/assets/images/events/cologne-carnival-gate-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2023-01-28-Severinstorburg-3707.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-gate-04.webp",
+        "/assets/images/events/cologne-carnival-gate-04-768w.webp",
+        "/assets/images/events/cologne-carnival-gate-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Schull-_un_Veedelsz%C3%B6ch_2012_06.jpg",
+      "author": "User:MatthiasKabel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-sunday-01.webp",
+        "/assets/images/events/cologne-carnival-sunday-01-768w.webp",
+        "/assets/images/events/cologne-carnival-sunday-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Schull-_un_Veedelsz%C3%B6ch_2012_05.jpg",
+      "author": "User:MatthiasKabel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-sunday-02.webp",
+        "/assets/images/events/cologne-carnival-sunday-02-768w.webp",
+        "/assets/images/events/cologne-carnival-sunday-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Schull-_un_Veedelsz%C3%B6ch_2012_04.jpg",
+      "author": "User:MatthiasKabel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-sunday-03.webp",
+        "/assets/images/events/cologne-carnival-sunday-03-768w.webp",
+        "/assets/images/events/cologne-carnival-sunday-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veedelszoch_2014_1.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-sunday-04.webp",
+        "/assets/images/events/cologne-carnival-sunday-04-768w.webp",
+        "/assets/images/events/cologne-carnival-sunday-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veedelszoch_2014_2.JPG",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-sunday-05.webp",
+        "/assets/images/events/cologne-carnival-sunday-05-768w.webp",
+        "/assets/images/events/cologne-carnival-sunday-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rosenmontagszug_K%C3%B6ln_2019-6154.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-monday-01.webp",
+        "/assets/images/events/cologne-carnival-monday-01-768w.webp",
+        "/assets/images/events/cologne-carnival-monday-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2023_Rosenmontagszug_Gro%C3%9Fe_K%C3%B6lner.jpg",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-monday-02.webp",
+        "/assets/images/events/cologne-carnival-monday-02-768w.webp",
+        "/assets/images/events/cologne-carnival-monday-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2023_Rosenmontagszug_Fussgruppen_3.jpg",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-monday-03.webp",
+        "/assets/images/events/cologne-carnival-monday-03-768w.webp",
+        "/assets/images/events/cologne-carnival-monday-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2023_Rosenmontagszug_Severinstrasse_2.jpg",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-monday-04.webp",
+        "/assets/images/events/cologne-carnival-monday-04-768w.webp",
+        "/assets/images/events/cologne-carnival-monday-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rosenmontagszug_K%C3%B6ln_2019-6218.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-monday-05.webp",
+        "/assets/images/events/cologne-carnival-monday-05-768w.webp",
+        "/assets/images/events/cologne-carnival-monday-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rosenmontagszug_K%C3%B6ln_2019-6284.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-monday-06.webp",
+        "/assets/images/events/cologne-carnival-monday-06-768w.webp",
+        "/assets/images/events/cologne-carnival-monday-06-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-02-07-Geisterzug-061517.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-ghost-01.webp",
+        "/assets/images/events/cologne-carnival-ghost-01-768w.webp",
+        "/assets/images/events/cologne-carnival-ghost-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ghost_parade_eigelstein.jpg",
+      "author": "Elfabso",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-ghost-02.webp",
+        "/assets/images/events/cologne-carnival-ghost-02-768w.webp",
+        "/assets/images/events/cologne-carnival-ghost-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-02-07-Geisterzug-061547.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-ghost-03.webp",
+        "/assets/images/events/cologne-carnival-ghost-03-768w.webp",
+        "/assets/images/events/cologne-carnival-ghost-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-02-07-Geisterzug-061685.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-ghost-04.webp",
+        "/assets/images/events/cologne-carnival-ghost-04-768w.webp",
+        "/assets/images/events/cologne-carnival-ghost-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-02-07-Geisterzug-061695.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-ghost-05.webp",
+        "/assets/images/events/cologne-carnival-ghost-05-768w.webp",
+        "/assets/images/events/cologne-carnival-ghost-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-02-07-Geisterzug-061764.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-ghost-06.webp",
+        "/assets/images/events/cologne-carnival-ghost-06-768w.webp",
+        "/assets/images/events/cologne-carnival-ghost-06-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Rosenmontagszug_2013_372.JPG",
+      "author": "User:MatthiasKabel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-trio-01.webp",
+        "/assets/images/events/cologne-carnival-trio-01-768w.webp",
+        "/assets/images/events/cologne-carnival-trio-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Rosenmontagszug_2013_371.JPG",
+      "author": "User:MatthiasKabel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-trio-02.webp",
+        "/assets/images/events/cologne-carnival-trio-02-768w.webp",
+        "/assets/images/events/cologne-carnival-trio-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Rosenmontagszug_2013_374.JPG",
+      "author": "User:MatthiasKabel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-carnival-trio-03.webp",
+        "/assets/images/events/cologne-carnival-trio-03-768w.webp",
+        "/assets/images/events/cologne-carnival-trio-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DBG_22406_(25372053877).jpg",
+      "author": "@infozentrale",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。",
+      "files": [
+        "/assets/img/events/duesseldorf-carnival-2026-27-guide.webp",
+        "/assets/img/events/duesseldorf-carnival-2026-27-guide-768w.webp",
+        "/assets/img/events/duesseldorf-carnival-2026-27-guide-480w.webp",
+        "/assets/img/events/duesseldorf-carnival-2026-27-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Karnevals-Sonntag_auf_der_K%C3%B6,_D%C3%BCsseldorf,_2023_(09),_F%C3%BCnf_vor_Zw%C3%B6lf.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-weekend-02.webp",
+        "/assets/images/events/duesseldorf-carnival-weekend-02-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-weekend-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Karnevals-Sonntag_auf_der_K%C3%B6,_D%C3%BCsseldorf,_2023_(01),_Das_E-Klavier.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-weekend-03.webp",
+        "/assets/images/events/duesseldorf-carnival-weekend-03-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-weekend-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carneval_Februar_2026,_furs_on_K%C3%B6nigsallee_on_Tulip_Sunday_(1).jpg",
+      "author": "Kürschner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-weekend-04.webp",
+        "/assets/images/events/duesseldorf-carnival-weekend-04-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-weekend-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carneval_Februar_2026,_furs_on_K%C3%B6nigsallee_on_Tulip_Sunday_(12).jpg",
+      "author": "Kürschner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-weekend-05.webp",
+        "/assets/images/events/duesseldorf-carnival-weekend-05-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-weekend-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rosenmontag,_2023_in_D%C3%BCsseldorf_(03).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-parade-01.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-01-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DBG_22391_(38432620460).jpg",
+      "author": "@infozentrale",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-parade-02.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-02-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Rosenmontag_2024_(02).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-parade-03.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-03-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DBG_22400_(26370896388).jpg",
+      "author": "@infozentrale",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-parade-04.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-04-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DBG_22373_(38432638630).jpg",
+      "author": "@infozentrale",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-parade-05.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-05-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DBG_22412_(39345447515).jpg",
+      "author": "@infozentrale",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-parade-06.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-06-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-06-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rosenmontag,_2023_in_D%C3%BCsseldorf_(08).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-parade-07.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-07-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-parade-07-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6graben_Br%C3%BCcke.JPG",
+      "author": "Noebse",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-route-01.webp",
+        "/assets/images/events/duesseldorf-carnival-route-01-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-route-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigsallee_D%C3%BCsseldorf_(10569969176).jpg",
+      "author": "Dirk Vorderstraße",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-route-02.webp",
+        "/assets/images/events/duesseldorf-carnival-route-02-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-route-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rathaus_D%C3%BCsseldorf_mit_Jan_Wellem,_Januar_2013.JPG",
+      "author": "Cup of coffee",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-route-03.webp",
+        "/assets/images/events/duesseldorf-carnival-route-03-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-route-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoppeditz_Erwachen,_D%C3%BCsseldorf,_11._November_2024_(7).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-awakening-01.webp",
+        "/assets/images/events/duesseldorf-carnival-awakening-01-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-awakening-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoppeditz_Erwachen,_D%C3%BCsseldorf,_11._November_2024_(4).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-awakening-02.webp",
+        "/assets/images/events/duesseldorf-carnival-awakening-02-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-awakening-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoppeditz_Erwachen,_D%C3%BCsseldorf,_11._November_2024_(8).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-awakening-03.webp",
+        "/assets/images/events/duesseldorf-carnival-awakening-03-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-awakening-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoppeditz_Erwachen,_D%C3%BCsseldorf,_11._November_2024_(3).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-awakening-04.webp",
+        "/assets/images/events/duesseldorf-carnival-awakening-04-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-awakening-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Haus_des_Karnevals,_Zollstra%C3%9Fe_9,_D%C3%BCsseldorf-Altstadt.jpg",
+      "author": "Jula2812",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-traditions-01.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-01-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Till_Eulenspiegel_%C3%BCber_Eingang_zum_Haus_des_Karnevals,_Zollstra%C3%9Fe_9,_D%C3%BCsseldorf-Altstadt.jpg",
+      "author": "Jula2812",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-traditions-02.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-02-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%A4rrische_Ruhmesmeile,_Hoppeditzpl%C3%A4tzken,_D%C3%BCsseldorf_(2021)_(7).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-traditions-03.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-03-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoppeditz_wird_zu_Grabe_getragen,_D%C3%BCsseldorf,_11._Februar_2026.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-traditions-04.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-04-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Hoppeditz-Ein%C3%A4scherung_2014_(2).jpg",
+      "author": "Kürschner",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Hoppeditz-Ein%C3%A4scherung_2014_(2).jpg#Licensing",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/duesseldorf-carnival-traditions-05.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-05-768w.webp",
+        "/assets/images/events/duesseldorf-carnival-traditions-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Speicherstadt_Sunset_(16997407709).jpg",
+      "author": "Tony Webster",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "トリミング・縮小・WebP変換。SNS用はJPEG。同ライセンスで掲載",
+      "files": [
+        "/assets/img/living/hamburg-weekend-trip.webp",
+        "/assets/img/living/hamburg-weekend-trip-768w.webp",
+        "/assets/img/living/hamburg-weekend-trip-480w.webp"
+      ],
+      "source_title": "Speicherstadt Sunset (16997407709)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_Hamburg_Hauptbahnhof,_2019_(01).jpg",
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-hbf-east-2019.webp",
+        "/assets/images/living/hamburg-hbf-east-2019-768w.webp",
+        "/assets/images/living/hamburg-hbf-east-2019-480w.webp"
+      ],
+      "source_title": "Exterior Hamburg Hauptbahnhof, 2019 (01)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_20260815_Hauptbahnhof_03.jpg",
+      "author": "NutzerAusBerlin",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/hamburg-hbf-trains-2026.webp",
+        "/assets/images/living/hamburg-hbf-trains-2026-768w.webp",
+        "/assets/images/living/hamburg-hbf-trains-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Binnenalster_HH.jpg",
+      "author": "Pedemann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-binnenalster-jet-2023.webp",
+        "/assets/images/living/hamburg-binnenalster-jet-2023-768w.webp",
+        "/assets/images/living/hamburg-binnenalster-jet-2023-480w.webp"
+      ],
+      "source_title": "Binnenalster HH"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Binnenalster_and_Au%C3%9Fenalster_(view_from_the_southwest).jpg",
+      "author": "Carsten Steger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-alster-aerial-2024.webp",
+        "/assets/images/living/hamburg-alster-aerial-2024-768w.webp",
+        "/assets/images/living/hamburg-alster-aerial-2024-480w.webp"
+      ],
+      "source_title": "Aerial image of Binnenalster and Außenalster (view from the southwest)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HH_Alsterarkaden_mit_der_kleinen_Alster.jpg",
+      "author": "An-d",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-alsterarkaden-2013.webp",
+        "/assets/images/living/hamburg-alsterarkaden-2013-768w.webp",
+        "/assets/images/living/hamburg-alsterarkaden-2013-480w.webp"
+      ],
+      "source_title": "HH Alsterarkaden mit der kleinen Alster"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Rathausmarkt_und_Rathaus.jpg",
+      "author": "Arnoldius",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-rathaus-front-2017.webp",
+        "/assets/images/living/hamburg-rathaus-front-2017-768w.webp",
+        "/assets/images/living/hamburg-rathaus-front-2017-480w.webp"
+      ],
+      "source_title": "Hamburg Rathausmarkt und Rathaus"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rath_-_01_Fischer_(6).JPG",
+      "author": "Hhbrmbk",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-rathaus-fisherman-2014.webp",
+        "/assets/images/living/hamburg-rathaus-fisherman-2014-768w.webp",
+        "/assets/images/living/hamburg-rathaus-fisherman-2014-480w.webp"
+      ],
+      "source_title": "Rath - 01 Fischer (6)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rath_-_14_Schiffbauer_(5).JPG",
+      "author": "Hhbrmbk",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-rathaus-shipwright-2014.webp",
+        "/assets/images/living/hamburg-rathaus-shipwright-2014-768w.webp",
+        "/assets/images/living/hamburg-rathaus-shipwright-2014-480w.webp"
+      ],
+      "source_title": "Rath - 14 Schiffbauer (5)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Brooksfleet_2.jpg",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-brooksfleet-warehouse-2016.webp",
+        "/assets/images/living/hamburg-brooksfleet-warehouse-2016-768w.webp",
+        "/assets/images/living/hamburg-brooksfleet-warehouse-2016-480w.webp"
+      ],
+      "source_title": "Hamburg Brooksfleet 2"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weltkulturerbe_Speicherstadt_Hamburg.jpg",
+      "author": "+Gerry41",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-warehouse-gables-2016.webp",
+        "/assets/images/living/hamburg-warehouse-gables-2016-768w.webp",
+        "/assets/images/living/hamburg-warehouse-gables-2016-480w.webp"
+      ],
+      "source_title": "Weltkulturerbe Speicherstadt Hamburg"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Speicherstadt_Teppichhandel_detail.jpg",
+      "author": "Andreas Praefcke",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-sandtorkai-carpet-2010.webp",
+        "/assets/images/living/hamburg-sandtorkai-carpet-2010-768w.webp",
+        "/assets/images/living/hamburg-sandtorkai-carpet-2010-480w.webp"
+      ],
+      "source_title": "Hamburg Speicherstadt Teppichhandel detail"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Speicherstadt_1888_Querschnitt.jpg",
+      "author": "Franz Andreas Meyer",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/hamburg-speicherstadt-section-1888.webp",
+        "/assets/images/living/hamburg-speicherstadt-section-1888-768w.webp",
+        "/assets/images/living/hamburg-speicherstadt-section-1888-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Am_Sandtorkai_36_Speicherstadt-Museum.jpg",
+      "author": "Pauli-Pirat",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-speicherstadtmuseum-entrance-2017.webp",
+        "/assets/images/living/hamburg-speicherstadtmuseum-entrance-2017-768w.webp",
+        "/assets/images/living/hamburg-speicherstadtmuseum-entrance-2017-480w.webp"
+      ],
+      "source_title": "Am Sandtorkai 36 Speicherstadt-Museum"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie,_Hamburg.jpg",
+      "author": "Hackercatxxy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-elbphilharmonie-river-2016.webp",
+        "/assets/images/living/hamburg-elbphilharmonie-river-2016-768w.webp",
+        "/assets/images/living/hamburg-elbphilharmonie-river-2016-480w.webp"
+      ],
+      "source_title": "Elbphilharmonie, Hamburg"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HafenCity_Sandtorhafen_Traditionsschiffhafen_Hamburg_pan2.jpg",
+      "author": "Pedelecs by Wikivoyage and Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-sandtorhafen-ships-2013.webp",
+        "/assets/images/living/hamburg-sandtorhafen-ships-2013-768w.webp",
+        "/assets/images/living/hamburg-sandtorhafen-ships-2013-480w.webp"
+      ],
+      "source_title": "HafenCity Sandtorhafen Traditionsschiffhafen Hamburg pan2"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hadag-St._Pauli_2022.jpg",
+      "author": "Uwe Rohwedder",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-hadag-st-pauli-2022.webp",
+        "/assets/images/living/hamburg-hadag-st-pauli-2022-768w.webp",
+        "/assets/images/living/hamburg-hadag-st-pauli-2022-480w.webp"
+      ],
+      "source_title": "Hadag-St. Pauli 2022"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Turm_der_St.Pauli-Landungsbr%C3%BCcken.JPG",
+      "author": "Xikron",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-landungsbruecken-gauge-2012.webp",
+        "/assets/images/living/hamburg-landungsbruecken-gauge-2012-768w.webp",
+        "/assets/images/living/hamburg-landungsbruecken-gauge-2012-480w.webp"
+      ],
+      "source_title": "Turm der St.Pauli-Landungsbrücken"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Containerschiffe_am_Containerterminal_Burchardkai_in_Waltershof,_Hamburger_Hafen.jpg",
+      "author": "Shotbyp4ul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-burchardkai-cargo-2023.webp",
+        "/assets/images/living/hamburg-burchardkai-cargo-2023-768w.webp",
+        "/assets/images/living/hamburg-burchardkai-cargo-2023-480w.webp"
+      ],
+      "source_title": "Containerschiffe am Containerterminal Burchardkai in Waltershof, Hamburger Hafen"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Eurogate_and_Burchardkai_container_terminals_(view_from_the_southeast).jpg",
+      "author": "Carsten Steger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-terminals-aerial-2024.webp",
+        "/assets/images/living/hamburg-terminals-aerial-2024-768w.webp",
+        "/assets/images/living/hamburg-terminals-aerial-2024-480w.webp"
+      ],
+      "source_title": "Aerial image of the Eurogate and Burchardkai container terminals (view from the southeast)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg_-_Park_Fiction.jpg",
+      "author": "Fred Romero",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-park-fiction-palms-2016.webp",
+        "/assets/images/living/hamburg-park-fiction-palms-2016-768w.webp",
+        "/assets/images/living/hamburg-park-fiction-palms-2016-480w.webp"
+      ],
+      "source_title": "Hamburg - Park Fiction"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Park_Fiction_(2).jpg",
+      "author": "Pauli-Pirat",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/hamburg-antonipark-harbour-2017.webp",
+        "/assets/images/living/hamburg-antonipark-harbour-2017-768w.webp",
+        "/assets/images/living/hamburg-antonipark-harbour-2017-480w.webp"
+      ],
+      "source_title": "Park Fiction (2)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_rathaus_front.jpg",
+      "author": "Wickler",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。SNS用はJPEG。同ライセンスで掲載",
+      "files": [
+        "/assets/img/living/bremen-weekend-trip.webp",
+        "/assets/img/living/bremen-weekend-trip-768w.webp",
+        "/assets/img/living/bremen-weekend-trip-480w.webp"
+      ],
+      "source_title": "Bremen rathaus front"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hauptbahnhof_Bremen_2026-01-31_03.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/bremen-station-front-2026.webp",
+        "/assets/images/living/bremen-station-front-2026-768w.webp",
+        "/assets/images/living/bremen-station-front-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_Hbf_Fassadendetail_Bremer_Wappen_(2023).jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-station-key-2023.webp",
+        "/assets/images/living/bremen-station-key-2023-768w.webp",
+        "/assets/images/living/bremen-station-key-2023-480w.webp"
+      ],
+      "source_title": "Bremen Hbf Fassadendetail Bremer Wappen (2023)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_Wallm%C3%BChle.JPG",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-wallanlagen-mill-2014.webp",
+        "/assets/images/living/bremen-wallanlagen-mill-2014-768w.webp",
+        "/assets/images/living/bremen-wallanlagen-mill-2014-480w.webp"
+      ],
+      "source_title": "Bremen Wallmühle"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_Town_Hall_-_2019-07-24-1.jpg",
+      "author": "Alexey Komarov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-rathaus-bay-2019.webp",
+        "/assets/images/living/bremen-rathaus-bay-2019-768w.webp",
+        "/assets/images/living/bremen-rathaus-bay-2019-480w.webp"
+      ],
+      "source_title": "Bremen Town Hall - 2019-07-24-1"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_Bremen_-_Herolde_beim_SO-Portal_(2024).jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-town-hall-portal-2024.webp",
+        "/assets/images/living/bremen-town-hall-portal-2024-768w.webp",
+        "/assets/images/living/bremen-town-hall-portal-2024-480w.webp"
+      ],
+      "source_title": "Altes Rathaus Bremen - Herolde beim SO-Portal (2024)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:00_1389_Hansestadt_Bremen.jpg",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-schuetting-front-2014.webp",
+        "/assets/images/living/bremen-schuetting-front-2014-768w.webp",
+        "/assets/images/living/bremen-schuetting-front-2014-480w.webp"
+      ],
+      "source_title": "00 1389 Hansestadt Bremen"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roland_Bremen_0064.JPG",
+      "author": "Bin im Garten",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-roland-square-2009.webp",
+        "/assets/images/living/bremen-roland-square-2009-768w.webp",
+        "/assets/images/living/bremen-roland-square-2009-480w.webp"
+      ],
+      "source_title": "Roland Bremen 0064"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roland_Wappen.jpg",
+      "author": "Wuzur/Wikipedia",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-roland-shield-2008.webp",
+        "/assets/images/living/bremen-roland-shield-2008-768w.webp",
+        "/assets/images/living/bremen-roland-shield-2008-480w.webp"
+      ],
+      "source_title": "Roland Wappen"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stadtmusikanten_vor_ULF-1.jpg",
+      "author": "Foto Jürgen Howaldt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-town-musicians-night-2014.webp",
+        "/assets/images/living/bremen-town-musicians-night-2014-768w.webp",
+        "/assets/images/living/bremen-town-musicians-night-2014-480w.webp"
+      ],
+      "source_title": "Stadtmusikanten vor ULF-1"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_-_B%C3%B6ttcherstra%C3%9Fe1.jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-boettcher-court-2025.webp",
+        "/assets/images/living/bremen-boettcher-court-2025-768w.webp",
+        "/assets/images/living/bremen-boettcher-court-2025-480w.webp"
+      ],
+      "source_title": "Bremen - Böttcherstraße1"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6ttcherstra%C3%9Fe4.jpg",
+      "author": "Xocolatl",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/bremen-glockenspiel-gables-2006.webp",
+        "/assets/images/living/bremen-glockenspiel-gables-2006-768w.webp",
+        "/assets/images/living/bremen-glockenspiel-gables-2006-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen-1950-Boettcherstr-2008-gje.jpg",
+      "author": "Gerd Eichmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-boettcher-tower-2008.webp",
+        "/assets/images/living/bremen-boettcher-tower-2008-768w.webp",
+        "/assets/images/living/bremen-boettcher-tower-2008-480w.webp"
+      ],
+      "source_title": "Bremen-1950-Boettcherstr-2008-gje"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_Schlachte_(with_boat).jpg",
+      "author": "Jaimrsilva",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-schlachte-boat-2009.webp",
+        "/assets/images/living/bremen-schlachte-boat-2009-768w.webp",
+        "/assets/images/living/bremen-schlachte-boat-2009-480w.webp"
+      ],
+      "source_title": "Bremen Schlachte (with boat)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_Schlachte_1862.jpg",
+      "author": "Robert Hüser",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/bremen-schlachte-quay-1862.webp",
+        "/assets/images/living/bremen-schlachte-quay-1862-768w.webp",
+        "/assets/images/living/bremen-schlachte-quay-1862-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schnoor,_Bremen,_2016_(06).jpg",
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-schnoor-lane-2016.webp",
+        "/assets/images/living/bremen-schnoor-lane-2016-768w.webp",
+        "/assets/images/living/bremen-schnoor-lane-2016-480w.webp"
+      ],
+      "source_title": "Schnoor, Bremen, 2016 (06)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schnoor_Teest%C3%BCbchen_Caf%C3%A9_Hinter_der_Holzpforte_4_in_Bremen_(2026).jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-hinter-der-holzpforte-2026.webp",
+        "/assets/images/living/bremen-hinter-der-holzpforte-2026-768w.webp",
+        "/assets/images/living/bremen-hinter-der-holzpforte-2026-480w.webp"
+      ],
+      "source_title": "Schnoor Teestübchen Café Hinter der Holzpforte 4 in Bremen (2026)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alexanderbogen_in_Bremen,_Schnoor_zwischen_Nr._37_und_Nr._38.jpg",
+      "author": "XenonX3",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/bremen-alexanderbogen-2012.webp",
+        "/assets/images/living/bremen-alexanderbogen-2012-768w.webp",
+        "/assets/images/living/bremen-alexanderbogen-2012-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_Kunsthalle_Bremen.jpg",
+      "author": "Justyna Lubecka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-kunsthalle-front-2016.webp",
+        "/assets/images/living/bremen-kunsthalle-front-2016-768w.webp",
+        "/assets/images/living/bremen-kunsthalle-front-2016-480w.webp"
+      ],
+      "source_title": "Museum Kunsthalle Bremen"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Cbersee-Museum_Bremen_2026-02-01_02.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/bremen-uebersee-museum-2026.webp",
+        "/assets/images/living/bremen-uebersee-museum-2026-768w.webp",
+        "/assets/images/living/bremen-uebersee-museum-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen,_%C3%9Cberseemuseum_und_Hauptbahnhof.JPG",
+      "author": "Dguendel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-museum-station-2012.webp",
+        "/assets/images/living/bremen-museum-station-2012-768w.webp",
+        "/assets/images/living/bremen-museum-station-2012-480w.webp"
+      ],
+      "source_title": "Bremen, Überseemuseum und Hauptbahnhof"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_Muenchen.jpg",
+      "author": "Helmlechner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "トリミング・縮小・WebPおよびJPEG変換。",
+      "files": [
+        "/assets/img/living/munich-weekend-trip-480w.webp",
+        "/assets/img/living/munich-weekend-trip-768w.webp",
+        "/assets/img/living/munich-weekend-trip.webp",
+        "/assets/img/living/munich-weekend-trip-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:New_City_Hall,_Munich,_Bavaria,_Germany-LCCN2002696132.jpg",
+      "author": "Library of Congress, Prints and Photographs Division, ppmsca.00059",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t015-munich-town-hall-early.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dragon_19-05-22_392.jpg",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t015-munich-wurmeck.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019-11-16,_Glockenspiel,_Neues_M%C3%BCnchner_Rathaus,_IMG_7463_edit_Christoph_Braun.jpg",
+      "author": "Christoph Braun",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t015-munich-glockenspiel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dukes_wedding_19-05-20_159.jpg",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t015-munich-wedding.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barrelmakers_Dance_19-05-20_160.jpg",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t015-munich-coopers.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Photo_-_M%C3%BCnchen_-_Viktualienmarkt_-_1858.jpg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t015-munich-market-1858.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fachadas_de_Residenz_y_Theatinerkirche_08.jpg",
+      "author": "Álvaro de la Paz Franco",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t015-munich-residenz.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hofbrauhaus,_Munich,_Bavaria,_Germany-LCCN2002696140.jpg",
+      "author": "Library of Congress, Prints and Photographs Division, ppmsca.00067",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t015-munich-platzl.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Max_Mannheimer_Platz_M%C3%BCnchen_und_NS-Dokumentationszentrum_am_2020.01.14_%E2%80%94_20200114_133851.jpg",
+      "author": "no bias — קיין אומוויסנדיקע פּרעפֿערענצן — keyn umvisndike preferentsn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t015-munich-documentation-centre.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alte_Pinakothek_-_Panorama_bearbeitet-1.jpg",
+      "author": "Guido Radig",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t015-munich-alte-pinakothek.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/?curid=85195712",
+      "author": "Rijksmuseum, RP-F-F01131-E",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t015-munich-english-garden-tower.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_M%C3%BCnchen,_Reichenbachbr%C3%BCcke_001.jpg",
+      "author": "-wuppertaler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t015-munich-isar-view.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reichenbachbr%C3%BCcke_mit_St._Maximilian_im_Hintergrund_2024-06-07.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t015-munich-isar-bridge.webp"
       ]
     }
   ]

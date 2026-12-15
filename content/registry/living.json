@@ -1548,14 +1548,14 @@
     "title": "ハンブルク1泊2日｜港・倉庫街・公共交通の船で水都を知る",
     "slug": "hamburg-weekend-trip",
     "category": "観光",
-    "summary": "ハンブルクを、ハンザ交易、港湾労働、倉庫街、現代建築、市民の水辺から読む週末ガイド。エルベ川と運河が街を変えてきた歴史をたどります。",
+    "summary": "1日目は内アルスター湖から市庁舎、倉庫街、エルプフィルハーモニーへ。2日目は公共フェリー62番と倉庫街博物館のどちらかを選び、午後はザンクト・パウリで港を見渡します。展望フロアの新料金と船の乗り場も紹介します。",
     "url": "/germany/ja/living/hamburg-weekend-trip/",
     "markdown_path": "/content/living/hamburg-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ハンブルク",
       "週末旅行",
@@ -1571,38 +1571,126 @@
     "related_articles": [
       "bremen-weekend-trip",
       "cologne-city-guide",
-      "advent-wreath-calendar-origin"
+      "germany-train-travel-guide"
     ],
     "official_sources": [
       {
-        "title": "Hamburg Tourismus",
-        "url": "https://www.hamburg-travel.com/"
+        "title": "ハンブルク市｜中央駅の構造と駅のホール（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/getting-here/stations-22580"
       },
       {
-        "title": "HVV",
-        "url": "https://www.hvv.de/en/"
+        "title": "ハンブルク市｜中央駅から旧市街への歩行者通り（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/shopping/destinations/spitalerstrasse-19340"
       },
       {
-        "title": "Elbphilharmonie visitor information",
-        "url": "https://www.elbphilharmonie.de/en/visit"
+        "title": "ハンブルク市｜内アルスター湖畔のユングフェルンシュティーク（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/shopping/destinations/jungfernstieg-19334"
       },
       {
-        "title": "Speicherstadt UNESCO Site",
+        "title": "ハンブルク市｜市庁舎の再建と中庭（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/sights/history-heritage/city-hall-18802"
+      },
+      {
+        "title": "ハンブルク市｜市庁舎の窓の上に並ぶ職人の像（英語版PDF 21〜22ページ）（2026年12月15日確認）",
+        "url": "https://www.hamburg.de/resource/blob/146334/d53480cc8a11ead68d637610eceed305/hamburgerrathaus-english-230613-web-einzelseiten-data.pdf"
+      },
+      {
+        "title": "ハンブルク市｜市庁舎からダイヒ通りへ歩く（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/hamburg-by/old-town-route-22742"
+      },
+      {
+        "title": "ハンブルク市｜倉庫街の建設と世界遺産登録（2026年12月15日確認）",
         "url": "https://www.hamburg.com/visitors/sights/architecture/speicherstadt-19324"
       },
       {
-        "title": "Landungsbrücken Piers",
+        "title": "ハンブルク歴史博物館財団｜倉庫の巻き上げ機とコーヒーの取引（2026年12月15日確認）",
+        "url": "https://www.shmh.de/journal-logistikzentrum-speicherstadt-handel-und-warenverkehr/"
+      },
+      {
+        "title": "ハンブルク歴史博物館財団｜港ではしけが果たした役割（2026年12月15日確認）",
+        "url": "https://www.shmh.de/journal-damals-im-hafen-die-schuten/"
+      },
+      {
+        "title": "ハンブルク大学｜倉庫街に運び込まれた植民地産品と砂糖の交易（2026年12月15日確認）",
+        "url": "https://kolonialismus.blogs.uni-hamburg.de/2017/10/06/hamburg-und-das-deutsche-kolonialreich/"
+      },
+      {
+        "title": "倉庫街博物館｜常設展、倉庫の仕事と立ち退きの歴史（2026年12月15日確認）",
+        "url": "https://www.shmh.de/ausstellungen/staendige-ausstellungen-speicherstadtmuseum/"
+      },
+      {
+        "title": "倉庫街博物館｜入館料、季節別開館時間、交通（2026年12月15日確認）",
+        "url": "https://www.shmh.de/speicherstadtmuseum/speicherstadtmuseum-besuchen/"
+      },
+      {
+        "title": "ハンブルク市｜ザントーアハーフェンに係留された歴史的な船（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/museums/sandtorhafen-21476"
+      },
+      {
+        "title": "ハーフェンシティ開発会社｜水辺の遊歩道と高い基壇（2026年12月15日確認）",
+        "url": "https://www.hafencity.com/en/urban-development/infrastructure"
+      },
+      {
+        "title": "エルプフィルハーモニー｜設計者が解説する旧倉庫の構造（PDF 2ページ）（2026年12月15日確認）",
+        "url": "https://www.elbphilharmonie.de/media/filer_public/ef/c1/efc1de7d-7694-48f7-ad00-f462ada76035/12_project_description_hdm.pdf"
+      },
+      {
+        "title": "エルプフィルハーモニー｜プラザの料金、年末の開場時間と公演券（2026年12月15日確認）",
+        "url": "https://www.elbphilharmonie.de/en/plaza"
+      },
+      {
+        "title": "エルプフィルハーモニー｜2026年10月5日以降のプラザ入場券（2026年12月15日確認）",
+        "url": "https://www.elbphilharmonie.de/en/plaza-tickets"
+      },
+      {
+        "title": "エルプフィルハーモニー｜ホール見学とプラザ見学の違い、集合場所（2026年12月15日確認）",
+        "url": "https://www.elbphilharmonie.de/en/tours"
+      },
+      {
+        "title": "ハンブルク市｜船着き場の水位計と公共フェリー（2026年12月15日確認）",
         "url": "https://www.hamburg.com/visitors/sights/architecture/landungsbruecken-19332"
+      },
+      {
+        "title": "HADAG｜62番の乗り場と停留所（2026年12月15日確認）",
+        "url": "https://www.hadag.de/de/linien/62/"
+      },
+      {
+        "title": "HADAG｜有効な乗車券、乗降の順番、潮位による傾斜（2026年12月15日確認）",
+        "url": "https://www.hadag.de/de/faq/"
+      },
+      {
+        "title": "HADAG｜冬ダイヤと運航変更（2026年12月15日確認）",
+        "url": "https://hadag.de/de/aktuelles/"
+      },
+      {
+        "title": "ハンブルク運輸連合（hvv）｜片道券、1日券、グループ券（2026年12月15日確認）",
+        "url": "https://www.hvv.de/en/tickets/single-day-tickets"
+      },
+      {
+        "title": "ハンブルク観光局｜フェリーから見える造船所と船着き場（2026年12月15日確認）",
+        "url": "https://www.hamburg-tourism.de/sehen-erleben/hamburg-maritim/hafenfaehren-in-hamburg/"
+      },
+      {
+        "title": "ハンブルク市｜エーフェルゲンネの保存船（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/museums/oevelgoenne-21474"
+      },
+      {
+        "title": "港湾物流会社HHLA｜ブルヒャルトカイのコンテナ荷役と鉄道輸送（2026年12月15日確認）",
+        "url": "https://hhla.de/the-power-of-networks/automatisierung/ctb-hamburg-container-terminal-burchardkai"
+      },
+      {
+        "title": "ハンブルク市｜パーク・フィクションの住民参加と公園の設計（2026年12月15日確認）",
+        "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/parkanlagen/park-fiction-278948"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "シュパイヒャーシュタットの夕暮れ。運河に面した倉庫の上階まで、かつて船から荷物を吊り上げました（2014年撮影）。",
     "travel": {
       "regions": [
         "germany"
@@ -1613,7 +1701,10 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_credit": "Tony Webster / Wikimedia Commons / CC BY 2.0",
+    "image": "/assets/img/living/hamburg-weekend-trip.webp",
+    "image_alt": "ハンブルクの赤れんがの倉庫の間を流れる運河に夕日が映る"
   },
   {
     "id": "T011",
@@ -1705,14 +1796,14 @@
     "title": "ブレーメン週末旅行｜ハンザ都市の歴史とシュノーア地区を歩く",
     "slug": "bremen-weekend-trip",
     "category": "観光",
-    "summary": "ブレーメンを、自治都市、ハンザ交易、童話、表現主義建築、港の記憶から読む週末ガイド。小さな旧市街に重なる市民文化を歩いて味わいます。",
+    "summary": "ブレーメン中央駅から市庁舎と音楽隊の像、磁器の鐘が鳴るベットヒャー通りを抜けて川へ。翌日はシュノーアの小さな家々を訪ね、美術館か海外博物館を選びます。市場広場と路地を半日で歩く短縮案も紹介します。",
     "url": "/germany/ja/living/bremen-weekend-trip/",
     "markdown_path": "/content/living/bremen-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-22",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ブレーメン",
       "週末旅行",
@@ -1728,58 +1819,126 @@
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-city-guide",
-      "nrw-nature-relax-guide"
+      "germany-train-travel-guide"
     ],
     "official_sources": [
       {
-        "title": "Bremen Tourism",
-        "url": "https://www.bremen.eu/tourism"
+        "title": "ブレーメン州経済当局｜中央駅と旧市街を結ぶ道（中心市街地計画、PDF）（2026年12月15日確認）",
+        "url": "https://www.wirtschaft.bremen.de/sixcms/media.php/13/Bremer_Innenstadtkonzept_2025.pdf"
       },
       {
-        "title": "BSAG",
-        "url": "https://www.bsag.de/"
+        "title": "ブレーメン市｜城壁跡の公園ヴァルアンラーゲン（2026年12月15日確認）",
+        "url": "https://www.bremen.de/leben-in-bremen/parks-in-bremen/die-wallanlagen"
       },
       {
-        "title": "Bremen Town Hall and Roland",
+        "title": "ブレーメン市｜旧市街の歩行者通り（2026年12月15日確認）",
+        "url": "https://www.bremen.de/leben-in-bremen/shopping/shopping-innenstadt"
+      },
+      {
+        "title": "ブレーメンの交通事業者BSAG｜停留所から経路を検索（2026年12月15日確認）",
+        "url": "https://www.bsag.de/fahrplan/fahrplaner"
+      },
+      {
+        "title": "ブレーメン観光局｜市場広場と周辺の建物（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/market-square"
+      },
+      {
+        "title": "ブレーメン観光局｜世界遺産の市庁舎とローラント像（2026年12月15日確認）",
         "url": "https://www.bremen.eu/tourism/sights/world-heritage-town-hall-and-roland"
       },
       {
-        "title": "Schnoor Quarter",
-        "url": "https://www.bremen.eu/tourism/sights/schnoor-quarter"
+        "title": "ブレーメン市庁舎｜二つの広間の寸法と正面の改築（2026年12月15日確認）",
+        "url": "https://www.rathaus.bremen.de/geschichte-architektur-3127"
       },
       {
-        "title": "Accessible Bremen",
-        "url": "https://www.bremen.eu/tourism/activities/accessibility-in-bremen"
+        "title": "ブレーメン市庁舎｜正面に並ぶ皇帝と選帝侯（2026年12月15日確認）",
+        "url": "https://www.rathaus.bremen.de/der-kaiser-und-die-kurfuersten-2090"
       },
       {
-        "title": "Böttcherstraße",
+        "title": "ブレーメン観光局｜旧市街の音声ガイドと全文、シュノーアは第11地点（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/activities/audio-guides/free-audioguide-historic-city-centre"
+      },
+      {
+        "title": "ブレーメン観光局｜商人の会館シュッティング（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/sch%C3%BCtting"
+      },
+      {
+        "title": "ブレーメン観光局｜ローラント像の歴史（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/roland-statue"
+      },
+      {
+        "title": "ブレーメン観光局｜音楽隊の像の位置と作者（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/bremen-town-musicians"
+      },
+      {
+        "title": "ブレーメン市｜グリム童話「ブレーメンの音楽隊」（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tale-of-the-bremen-town-musicians"
+      },
+      {
+        "title": "ブレーメン観光局｜市庁舎の英語ツアーの予約・料金・持ち物（2026年12月15日確認）",
+        "url": "https://tourism.bremen.eu/bremen/experience/detail/tickets-tours-Guided-tour-of-town-hall-engl-Bremen-DEU99999990083824263"
+      },
+      {
+        "title": "ブレーメン観光局｜ベットヒャー通りの建築と季節ごとの演奏時刻（2026年12月15日確認）",
         "url": "https://www.bremen.eu/tourism/sights/boettcherstrasse"
       },
       {
-        "title": "Schlachte Embankment",
+        "title": "ベットヒャー通り運営団体｜鐘の演奏案内（2026年12月15日確認）",
+        "url": "https://boettcherstrasse.de/"
+      },
+      {
+        "title": "ブレーメン観光局｜旧港の歴史と川辺へ下りる道（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/activities/walking-and-hiking/buildings-tell-history"
+      },
+      {
+        "title": "ブレーメン観光局｜シュラハテの遊歩道（2026年12月15日確認）",
         "url": "https://www.bremen.eu/tourism/activities/maritime-bremen/schlachte-embankment"
       },
       {
-        "title": "Kunsthalle Bremen",
-        "url": "https://www.kunsthalle-bremen.de/en/plan-your-visit/your-visit"
+        "title": "ブレーメン観光局｜シュノーア地区の家並みと職人（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/schnoor-quarter"
       },
       {
-        "title": "Übersee-Museum Bremen",
-        "url": "https://www.uebersee-museum.de/en/visit-us/plan-your-visit/entrance-and-opening/"
+        "title": "ブレーメン観光局｜路面のくぎをたどる旧市街の散策路（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/activities/walking-and-hiking/bremens-old-quarter-discover-it-on-your-own"
       },
       {
-        "title": "Bremen Umweltzone",
-        "url": "https://umwelt.bremen.de/umwelt/luft/luftreinhalteplanung/umweltzone-bremen-24570"
+        "title": "ブレーメン観光局｜旧市街の石畳と段差（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/activities/accessibility-in-bremen"
+      },
+      {
+        "title": "ブレーメン美術館｜入館料と年末年始の開館時間（2026年12月15日確認）",
+        "url": "https://www.kunsthalle-bremen.de/de/besuch-planen/ihr-besuch"
+      },
+      {
+        "title": "ブレーメン美術館｜特別展「ダックスフント」（2026年12月15日確認）",
+        "url": "https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/the-dachshund"
+      },
+      {
+        "title": "海外博物館｜中央駅からの行き方（2026年12月15日確認）",
+        "url": "https://www.uebersee-museum.de/en/museum-visit/plan-your-visit/contact/"
+      },
+      {
+        "title": "海外博物館｜常設展・特別展の料金と変則開館日（2026年12月15日確認）",
+        "url": "https://www.uebersee-museum.de/en/museum-visit/plan-your-visit/admission-and-opening/"
+      },
+      {
+        "title": "海外博物館｜収蔵品の来歴調査（2026年12月15日確認）",
+        "url": "https://www.uebersee-museum.de/en/about-the-museum/collection/provenance-research/"
+      },
+      {
+        "title": "海外博物館｜ティバティとブレーメンの共同事業をめぐる展示（2026年12月15日確認）",
+        "url": "https://www.uebersee-museum.de/ausstellung/tibati-bremen-und-zurueck-kabinettausstellung/"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-22",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "ブレーメン市庁舎の南側。広場の反対側まで下がると、中央の出窓を挟んで左右に並ぶ像が見渡せます（2014年撮影）。",
     "travel": {
       "regions": [
         "germany"
@@ -1790,7 +1949,10 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_credit": "Wickler / Wikimedia Commons / CC BY-SA 3.0",
+    "image": "/assets/img/living/bremen-weekend-trip.webp",
+    "image_alt": "市場広場に面したブレーメン市庁舎のアーチと窓、左手前に立つローラント像"
   },
   {
     "id": "T013",
@@ -1937,14 +2099,14 @@
     "title": "ミュンヘン週末旅行｜旧市街・美術館・イーザル川から選ぶ",
     "slug": "munich-weekend-trip",
     "category": "観光",
-    "summary": "ミュンヘンを、バイエルン王家、宗教、美術、ビール文化、二十世紀史、川辺の暮らしから紹介。華やかな州都の複雑な個性を歩いて知ります。",
+    "summary": "土曜はマリエン広場と市場から王宮へ。日曜は美術館、英国庭園、イーザル川から一つを選ぶミュンヘン1泊2日の旅。仕掛け時計の人形や美術館ごとに異なる日曜料金も紹介します。",
     "url": "/germany/ja/living/munich-weekend-trip/",
     "markdown_path": "/content/living/munich-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ミュンヘン",
       "週末旅行",
@@ -1959,39 +2121,139 @@
     "canonical_url": "/germany/ja/living/munich-weekend-trip/",
     "related_articles": [
       "aachen-day-trip",
-      "germany-first-30-days",
+      "berlin-weekend-trip",
       "german-beer-purity-law"
     ],
     "official_sources": [
       {
-        "title": "Simply Munich - Isarvorstadt",
-        "url": "https://www.munich.travel/en/topics/urban-districts/districts-of-munich/disctricts-isarvorstadt"
+        "title": "MVV｜運行当日の乗換検索",
+        "url": "https://www.mvv-muenchen.de/fahrplanauskunft/index.html"
       },
       {
-        "title": "MVV - Airport-City-Day-Ticket",
-        "url": "https://www.mvv-muenchen.de/en/tickets-abos-preise/single-ticket-1-2-3/"
+        "title": "MVV｜2027年版の鉄道・地下鉄路線図（PDF）",
+        "url": "https://www.mvv-muenchen.de/fileadmin/mediapool/downloads/plaene/netzplaene/2027/2027_layout_SUR_M_5_Screen.pdf"
       },
       {
-        "title": "MVV - Single Ticket",
-        "url": "https://www.mvv-muenchen.de/en/tickets-abos-preise/single-ticket-1/"
+        "title": "MVV｜片道券の使い方",
+        "url": "https://www.mvv-muenchen.de/tickets-abos-preise/einzelfahrkarte/"
       },
       {
-        "title": "Pinakotheken - Visit",
+        "title": "MVV｜空港・市内1日券の有効範囲と時刻",
+        "url": "https://www.mvv-muenchen.de/en/tickets-subscriptions-prices/airport-city-day-ticket"
+      },
+      {
+        "title": "MVV｜2027年1月の運賃改定",
+        "url": "https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/presse/pressemeldung/neue-fahrpreise-im-mvv-zum-01012027"
+      },
+      {
+        "title": "ミュンヘン市｜新市庁舎の建築史",
+        "url": "https://stadt.muenchen.de/infos/neues-rathaus-rundgang"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜正面の石材と彫刻",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/neues-rathaus"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜仕掛け時計の時刻と場面",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜市場の歴史、日曜の営業とビアガーデン",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/viktualienmarkt"
+      },
+      {
+        "title": "ミュンヘン市｜市場規則第29条、土曜の特例（PDF）",
+        "url": "https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/550.pdf"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜旧市街の散歩道",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/muenchen-einem-tag-tipps-fuer-einen-tagesausflug"
+      },
+      {
+        "title": "レジデンツ｜王宮の成り立ち",
+        "url": "https://www.residenz-muenchen.de/englisch/residenc/bau.htm"
+      },
+      {
+        "title": "レジデンツ｜アンティクヴァリウムの絵と彫刻",
+        "url": "https://www.residenz-muenchen.de/englisch/museum/antiquar.htm"
+      },
+      {
+        "title": "レジデンツ｜2026年の入場料と発券",
+        "url": "https://www.residenz-muenchen.de/englisch/tourist/admiss.htm"
+      },
+      {
+        "title": "レジデンツ｜入場締切、休館日と音声ガイド",
+        "url": "https://www.residenz-muenchen.de/englisch/tourist/opening.htm"
+      },
+      {
+        "title": "レジデンツ｜段差とエレベーター",
+        "url": "https://www.residenz-muenchen.de/englisch/tourist/mobility.htm"
+      },
+      {
+        "title": "ミュンヘン・ナチズム記録センター｜ホーフブロイハウスと1920年の集会",
+        "url": "https://www.nsdoku.de/lexikon/artikel/hofbraeuhaus-355"
+      },
+      {
+        "title": "ミュンヘン・ナチズム記録センター｜旧党本部周辺",
+        "url": "https://www.nsdoku.de/historischer-ort/parteiviertel"
+      },
+      {
+        "title": "ミュンヘン・ナチズム記録センター｜常設展の内容",
+        "url": "https://www.nsdoku.de/en/munich-and-national-socialism"
+      },
+      {
+        "title": "ミュンヘン・ナチズム記録センター｜所在地と見学案内",
+        "url": "https://www.nsdoku.de/en/visit/general-information"
+      },
+      {
+        "title": "アルテ・ピナコテーク｜コレクションの見どころ",
+        "url": "https://www.pinakothek.de/en/alte-pinakothek"
+      },
+      {
+        "title": "ピナコテーク・デア・モデルネ｜近現代美術",
+        "url": "https://www.pinakothek.de/en/pinakothek-der-moderne"
+      },
+      {
+        "title": "バイエルン州絵画収集館｜館別料金、開館日と改修情報",
         "url": "https://www.pinakothek.de/en/visit"
       },
       {
-        "title": "Munich Residence - Accessibility",
-        "url": "https://www.residenz-muenchen.de/englisch/tourist/mobility.htm"
+        "title": "アルテ・ピナコテーク｜特別展「Liaisons françaises」",
+        "url": "https://www.pinakothek.de/de/ausstellung/liaisons-francaises"
+      },
+      {
+        "title": "バイエルン州宮殿管理局｜英国庭園の成り立ちと勾配",
+        "url": "https://www.schloesser.bayern.de/deutsch/garten/objekte/mu_engl.htm"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜中国の塔の再建とアクセス",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/chinesischer-turm"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜庭園南部の散歩コース",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/tour-durch-den-englischen-garten-muenchen"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜イーザル川の橋と河岸",
+        "url": "https://www.muenchen.de/freizeit/diverse-orte/isar"
+      },
+      {
+        "title": "ミュンヘン水管理局｜イーザル川の再自然化事業（PDF）",
+        "url": "https://www.wwa-m.bayern.de/projekte/isarplan/doc/isar_plan_flyer_de.pdf"
+      },
+      {
+        "title": "ミュンヘン市｜イーザル川の水位や川辺の注意事項",
+        "url": "https://stadt.muenchen.de/infos/isar?lang=de"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "マリエン広場に面する新市庁舎。高い塔の右側には、塔より先に完成した正面部分が続く（2023年10月）",
     "travel": {
       "regions": [
         "germany"
@@ -2002,7 +2264,10 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_credit": "Helmlechner / Wikimedia Commons / CC0",
+    "image": "/assets/img/living/munich-weekend-trip.webp",
+    "image_alt": "ミュンヘンのマリエン広場から青空にそびえる新市庁舎の塔を見上げる"
   },
   {
     "id": "T016",

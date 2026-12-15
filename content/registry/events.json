@@ -7037,16 +7037,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-09",
-      "next_review_due": "2026-11-25"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-08"
     },
     "related_articles": [
       "rhineland-carnival-11-11",
       "duesseldorf-carnival-2026-27-guide",
       "cologne-city-guide",
       "nrw-public-holidays-2027",
-      "nrw-school-holidays-2026-2027",
-      "cologne-christmas-markets-2026-guide"
+      "nrw-school-holidays-2026-2027"
     ],
     "official_sources": [
       {
@@ -7104,13 +7103,77 @@
       {
         "title": "ケルン市：ケルンのカーニバルの歴史",
         "url": "https://www.stadt-koeln.de/artikel/05206/index.html"
+      },
+      {
+        "title": "www.janvonwerth.de｜ヤン・フォン・ヴェルト騎馬隊の催事案内",
+        "url": "https://www.janvonwerth.de/veranstaltungen"
+      },
+      {
+        "title": "www.koeln.de｜地区の行列の開催例（2026年）",
+        "url": "https://www.koeln.de/karneval/umzuege/ll/karnevalszuege-veedelszuege/"
+      },
+      {
+        "title": "koelnerkarneval.de｜ケルンのカーニバル用語集",
+        "url": "https://koelnerkarneval.de/glossar"
+      },
+      {
+        "title": "www.geisterzug.de｜2027年のガイスターツークと経路の発表",
+        "url": "https://www.geisterzug.de/"
+      },
+      {
+        "title": "www.geisterzug.de｜ガイスターツークへの参加ルール",
+        "url": "https://www.geisterzug.de/geisterzug/zugregeln/"
+      },
+      {
+        "title": "www.koeln.de｜2027年の行事カレンダー",
+        "url": "https://www.koeln.de/karneval/veranstaltungen-termine-karneval/"
+      },
+      {
+        "title": "www.koeln.de｜ヤンとグリートの劇と行列の時刻",
+        "url": "https://www.koeln.de/karneval/jan-und-griet/"
+      },
+      {
+        "title": "koelnisches-brauchtum.de｜日曜の行列の主催者発表",
+        "url": "https://koelnisches-brauchtum.de/schull-un-veedelszoech.html"
+      },
+      {
+        "title": "koelnerkarneval.de｜2027年2月7日の観覧席の案内",
+        "url": "https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/tribuenen-schull-un-veedelszoech-2026"
+      },
+      {
+        "title": "koelnerkarneval.de｜2027年2月8日のバラの月曜日の出発時刻",
+        "url": "https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/koelner-rosenmontagszug-2026"
+      },
+      {
+        "title": "www.koeln.de｜ヌッベルの風習と2026年の例",
+        "url": "https://www.koeln.de/karneval/nubbelverbrennung-in-koeln/"
+      },
+      {
+        "title": "www.stadt-koeln.de｜ガラス容器の規制区域図と適用日",
+        "url": "https://www.stadt-koeln.de/artikel/07227/index.html"
+      },
+      {
+        "title": "www.stadt-koeln.de｜ケルン市の道路規制",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/"
+      },
+      {
+        "title": "www.kvb.koeln｜市内交通の運行情報",
+        "url": "https://www.kvb.koeln/fahrtinfo/betriebslage/"
+      },
+      {
+        "title": "recht.nrw.de｜NRW州の祝日法第2条",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "bass.schule.nrw｜学校が日を決める休暇",
+        "url": "https://bass.schule.nrw/191.htm"
       }
     ],
     "title": "ケルンのカーニバル2026/27｜11月11日の開幕から、バラの月曜日の行列まで",
     "category": "季節行事",
-    "summary": "ケルンのカーニバル2026/27年シーズンを、11月11日（水）の開幕から2027年2月4日〜10日の街頭カーニバルまで案内。今季のモットーと三人組、女性のカーニバルの日の「ヤンとグリート」の劇、日曜の学校・地区の行列、バラの月曜日の大行列、ガラス瓶の持ち込み禁止区域と混雑する場所を公式情報から整理します。",
+    "summary": "2027年2月4日は南の城門で「ヤンとグリート」の劇、7日は学校と地区の行列、8日は風刺の山車が進むバラの月曜日。幽霊の行列はひと足早い1月30日です。日を選ぶ手がかりと、行列の時刻・交通規制の確かめ方をまとめました。",
     "published_at": "2026-10-31",
-    "last_verified": "2026-11-09",
+    "last_verified": "2026-12-15",
     "tags": [
       "カーニバル",
       "ケルン",
@@ -7121,15 +7184,15 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-11-22",
+    "updated_at": "2026-12-15",
     "city": "ケルン",
-    "location": "旧市街（ホイマルクト、アルター・マルクト）、ツュルピッヒャー通り周辺、市中心部の行列ルートなど",
-    "event_date": "2026-11-11 シーズン開始／2027-02-04〜2027-02-10 街頭カーニバル",
+    "location": "クロートヴィヒ広場、市中心部、各地区（行事ごとに異なる）",
+    "event_date": "2026-11-11 開幕／2027-01-30 幽霊の行列／2027-02-04〜2027-02-10 街頭カーニバルから灰の水曜日まで",
     "official_url": "https://koelnerkarneval.de/",
     "image": "/assets/img/events/cologne-carnival-2026-27-guide.webp",
-    "image_alt": "ケルン大聖堂の近くで華やかな衣装を着てカーニバルを祝う人々のAI生成イメージ",
-    "image_caption": "AI生成の編集イメージ。実際の2026/27年のパレードや参加者の記録写真ではありません。",
-    "image_credit": "AI-generated editorial image / J-Connect Global"
+    "image_alt": "色鮮やかな仮装の列と沿道を埋める見物客。ケルンのバラの月曜日",
+    "image_caption": "白とオレンジの隊列を迎えるケルンの街。バラの月曜日の行列（2023年）",
+    "image_credit": "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "slug": "duesseldorf-carnival-2026-27-guide",
@@ -7150,16 +7213,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-09",
-      "next_review_due": "2026-11-25"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-05"
     },
     "related_articles": [
       "rhineland-carnival-11-11",
       "cologne-carnival-2026-27-guide",
       "duesseldorf-city-guide",
       "nrw-public-holidays-2027",
-      "nrw-school-holidays-2026-2027",
-      "christmas-markets-duesseldorf"
+      "nrw-school-holidays-2026-2027"
     ],
     "official_sources": [
       {
@@ -7183,20 +7245,8 @@
         "url": "https://www.helau.cc/de/pages/zugweg"
       },
       {
-        "title": "デュッセルドルフ観光局：ホッペディッツの目覚め",
-        "url": "https://www.visitduesseldorf.de/event/hoppeditz-erwachen-f5ee3197a3"
-      },
-      {
-        "title": "デュッセルドルフ市：ホッペディッツが目覚めた（2025年）",
-        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/karneval-in-duesseldorf-der-hoppeditz-ist-erwacht-2"
-      },
-      {
         "title": "デュッセルドルフ市：カーニバル期間の旧市街のガラス禁止",
         "url": "https://www.duesseldorf.de/ordnungsamt/service/scherbenfrei/"
-      },
-      {
-        "title": "デュッセルドルフ市：ガラス容器の持ち込み禁止に関する一般処分（2026年のカーニバル）",
-        "url": "https://www.duesseldorf.de/stadtrecht/3/32/32-303"
       },
       {
         "title": "デュッセルドルフ市：ガラス禁止・仮設トイレ・リユース食器の案内（2026年）",
@@ -7205,13 +7255,89 @@
       {
         "title": "デュッセルドルフ市：70万人がバラの月曜日の行列を祝った（2026年）",
         "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/mer-bliewe-bunt-ejal-wat-kuett-700000-feierten-beim-rosenmontagszug-in-duesseldorf"
+      },
+      {
+        "title": "www.visitduesseldorf.de｜観光局のシーズン日程",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/karneval"
+      },
+      {
+        "title": "www.helau.cc｜子どもと若者の行列の審査",
+        "url": "https://www.helau.cc/de/pages/kinder-jugendumzug"
+      },
+      {
+        "title": "www.helau.cc｜子どもと若者の行列の申込条件",
+        "url": "https://www.helau.cc/de/pages/kinder-und-jugendumzug"
+      },
+      {
+        "title": "www.helau.cc｜1月7日のテレビ収録と料金",
+        "url": "https://www.helau.cc/de/ticketshop/events/30-135b50-tv-sitzung-2027"
+      },
+      {
+        "title": "www.helau.cc｜市庁舎の観覧席と料金",
+        "url": "https://www.helau.cc/de/ticketshop/events/31-d7c742-rosenmontag-tribune-2027"
+      },
+      {
+        "title": "www.helau.cc｜行列参加者への案内",
+        "url": "https://www.helau.cc/de/pages/zugteilnehmer"
+      },
+      {
+        "title": "www.visitduesseldorf.de｜2027年のバラの月曜日",
+        "url": "https://www.visitduesseldorf.de/event/rosenmontagszug-90ada89aad"
+      },
+      {
+        "title": "www.duesseldorf.de｜2027年のガラス容器の持ち込み・使用禁止と区域図（署名済み告示PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/Amt13/bekanntmachungen/2026/26_12/AV_Glasverbot_Karneval_2027_unterschrieben_web_bf.pdf"
+      },
+      {
+        "title": "www.duesseldorf.de｜2027年のガラス容器での飲み物の販売・提供制限（告示PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/Amt13/bekanntmachungen/2026/26_12/AV_Abgabe_u_Verkaufsverbot_Glas_Scan_web_bf.pdf"
+      },
+      {
+        "title": "www.rheinbahn.de｜ラインバーンの経路検索",
+        "url": "https://www.rheinbahn.de/"
+      },
+      {
+        "title": "vtmanager.duesseldorf.de｜市内の道路交通情報",
+        "url": "https://vtmanager.duesseldorf.de/info/"
+      },
+      {
+        "title": "www.visitduesseldorf.de｜公共トイレの地図",
+        "url": "https://www.visitduesseldorf.de/informieren/oeffentliche-toiletten-in-duesseldorf"
+      },
+      {
+        "title": "recht.nrw.de｜NRW州の祝日法第2条",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "bass.schule.nrw｜学校が日を決める休暇",
+        "url": "https://bass.schule.nrw/191.htm"
+      },
+      {
+        "title": "www.duesseldorf.de｜2026年11月11日の開幕報告",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/karneval-in-duesseldorf-der-hoppeditz-ist-erwacht-4"
+      },
+      {
+        "title": "www.helau.cc｜王子とヴェネツィアの歴代一覧",
+        "url": "https://www.helau.cc/de/pages/prinzenpaar-chronik"
+      },
+      {
+        "title": "www1.wdr.de｜WDRによる2026年の就任式の取材",
+        "url": "https://www1.wdr.de/nrw/duesseldorf/karneval-prinzenpaar-kuerung-duesseldorf-100.html"
+      },
+      {
+        "title": "www.helau.cc｜子どものホッペディッツの目覚め",
+        "url": "https://www.helau.cc/de/News/233,14112026-kinderhoppeditz-erwachen"
+      },
+      {
+        "title": "www.helau.cc｜カーニバルの家と博物館",
+        "url": "https://www.helau.cc/de/pages/haus-des-karnevals"
       }
     ],
     "title": "デュッセルドルフのカーニバル2026/27｜ホッペディッツの目覚めから、風刺の山車が進むバラの月曜日まで",
     "category": "季節行事",
-    "summary": "デュッセルドルフのカーニバル2026/27年シーズンを、11月11日（水）のホッペディッツの目覚めから、2027年2月4日の女性のカーニバルの日、7日のケー通りの仮装散歩、8日のバラの月曜日の行列まで案内。今季のモットーと王子・ヴェネツィアの二人組、風刺の山車、旧市街のガラス瓶禁止を公式情報から整理します。",
+    "summary": "2027年2月6日は子どもと若者の行列、7日はケーニヒスアレーの仮装散歩、8日は風刺の山車を迎えるバラの月曜日。市庁舎の観覧席、行列が通る順番、旧市街のガラス容器禁止の日時と区域を紹介します。",
     "published_at": "2026-10-31",
-    "last_verified": "2026-11-09",
+    "last_verified": "2026-12-15",
     "tags": [
       "カーニバル",
       "デュッセルドルフ",
@@ -7222,15 +7348,15 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-11-23",
+    "updated_at": "2026-12-15",
     "city": "デュッセルドルフ",
     "location": "市庁舎前のマルクト広場、旧市街、ケーニヒスアレー、市中心部の行列ルートなど",
     "event_date": "2026-11-11 ホッペディッツの目覚め／2027-02-04〜2027-02-10 街頭カーニバル",
     "official_url": "https://www.helau.cc/de/pages/veranstaltungen-3",
     "image": "/assets/img/events/duesseldorf-carnival-2026-27-guide.webp",
-    "image_alt": "2015年撮影のデュッセルドルフ・ケーニヒスアレーの子どもカーニバルの実写真",
-    "image_caption": "2015年撮影のデュッセルドルフの子どもカーニバル。2026/27年の行事や山車を撮影したものではありません。",
-    "image_credit": "Wikimedia Commons / Solches / CC BY-SA 4.0"
+    "image_alt": "海洋プラスチックごみの削減を訴える幕と青い波の山車に乗った人々",
+    "image_caption": "海のプラスチックごみをテーマにした山車。デュッセルドルフのバラの月曜日（2018年）",
+    "image_credit": "@infozentrale / Wikimedia Commons / CC0"
   },
   {
     "slug": "frankfurt-christmas-market-2026-guide",

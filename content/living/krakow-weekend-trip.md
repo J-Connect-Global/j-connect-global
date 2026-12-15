@@ -43,7 +43,6 @@ image_caption: "中央市場広場にある織物会館｜J-Connect編集部撮�
 
 ![旧市街のグロツカ通りに並ぶ歴史的教会](/assets/images/living/grodzka-church-street-editorial-photo.webp "旧市街のグロツカ通りに並ぶ歴史的教会（撮影：J-Connect編集部）")
 
-
 | 日程 | 基本ルート | 見学の選び方 |
 | --- | --- | --- |
 | 1日目・午前 | 中央市場広場 → 大学周辺 | 地下博物館を見学する場合は時間指定を確認 |

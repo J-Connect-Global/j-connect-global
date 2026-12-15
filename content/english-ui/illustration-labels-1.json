@@ -58,21 +58,14 @@
     "ライン川": "Rhine"
   },
   "assets/images/events/cologne-cathedral-heights.svg": {
-    "ケルン大聖堂の塔の高さ": "Height of Cologne Cathedral’s towers",
-    "工事が止まったとき南の塔は約58メートルで、塔の上に木のクレーンが残ったこと、1880年に完成した2本の塔は157メートルを超え、当時世界で最も高い建物だったことを比べた図": "When building stopped, the south tower was about 58 metres tall, with a wooden crane on top. The towers completed in 1880 exceed 157 metres and made the cathedral the world’s tallest building at the time.",
-    "塔の高さで見るケルン大聖堂": "How tall are Cologne Cathedral’s towers?",
-    "工事が止まったときと、完成したとき": "When work paused and when it finished",
-    "約58m": "≈58 m",
-    "工事が止まったときの南の塔": "South tower when work paused",
-    "木のクレーン": "Crane",
-    "157m超": "Over 157 m",
-    "1880年に完成した塔（2本）": "Both towers completed in 1880",
+    "南塔の高さの比較": "South tower height comparison",
+    "南塔は15世紀半ばに約56.14メートル。1880年には157メートルを超えた。": "The south tower rose from an estimated 56.14 metres in the mid-15th century to over 157 metres in 1880.",
+    "ケルン大聖堂の南塔": "Cologne Cathedral’s south tower",
+    "15世紀半ば": "Mid-15th century",
+    "約56.14m": "About 56.14 m",
     "1880年": "1880",
-    "完成したときは": "At completion:",
-    "世界で最も": "the world’s",
-    "高い建物": "tallest building",
-    "着工から632年": "632 years after work began",
-    "出典：ケルン大聖堂（2026年10月29日参照）。図の高さは目安です": "Source: Cologne Cathedral (accessed 29 October 2026). Heights are approximate."
+    "157m超": "Over 157 m",
+    "塔の高さのみ。クレーンを除く。": "Tower height only. The crane is excluded."
   },
   "assets/images/events/cologne-christmas-markets-2026-periods.svg": {
     "ケルンの主なクリスマスマーケットの2026年の期間": "Dates of Cologne’s main Christmas markets in 2026",
@@ -181,5 +174,18 @@
     "KAP1中央図書館": "KAP1 central library",
     "11月の主な催し（2026年）": "Key events in November 2026",
     "詳細な時間・参加条件は記事の一覧表で確認": "See the article for times and participation requirements."
+  },
+  "assets/images/events/germany-payment-by-amount-2025.svg": {
+    "支払金額と決済手段": "Payment methods by purchase size",
+    "小売店とガソリンスタンドの支払い件数割合": "Retail and petrol station transactions by value band",
+    "現金": "Cash",
+    "デビットカード": "Debit cards",
+    "2025年の各金額帯に占める割合": "Share of transactions in each band, 2025",
+    "ドイツ連邦銀行 2025年調査、図4.4.2": "Bundesbank 2025 study, fig. 4.4.2",
+    "5€未満": "<€5",
+    "5〜20€未満": "€5 to <€20",
+    "20〜50€未満": "€20 to <€50",
+    "50〜100€未満": "€50 to <€100",
+    "100〜500€未満": "€100 to <€500"
   }
 }

@@ -85,9 +85,13 @@ for (const article of articles) {
     assert(editorialPhotos.size === 0 || editorialPhotos.size >= 10, `${slug}: expected at least ten distinct editorial photographs, found ${editorialPhotos.size}`);
     assert(article.body.indexOf(countryMap) / article.body.length <= 0.25, `${slug}: country overview must be near the start`);
   }
+  const atlas = slug === 'duesseldorf-weekend-trips';
   const route = routesBySlug.get(slug);
   const routeSrc = externalRouteAsset || `/assets/images/living/routes/${slug}-route-overview.svg`;
-  if (!isCountry) {
+  if (atlas) {
+    assert(count(article.body, ':::travel-atlas-map') === 1, `${slug}: expected one numbered atlas`);
+    assert(article.body.indexOf(':::travel-atlas-map') / article.body.length <= 0.25, `${slug}: numbered overview must be near the start`);
+  } else if (!isCountry) {
     const routeMatches = article.body.match(new RegExp(escapeRegExp(routeSrc), 'g')) || [];
     assert(routeMatches.length === 1, `${slug}: expected one route overview in Markdown`);
     assert(article.body.indexOf(routeSrc) / article.body.length <= 0.25, `${slug}: route overview must be within the first 25% of the body`);
@@ -122,7 +126,10 @@ for (const article of articles) {
 
   const htmlRel = `germany/ja/living/${slug}/index.html`;
   const html = read(htmlRel);
-  if (isCountry) {
+  if (atlas) {
+    assert(html.includes('class="christmas-atlas-map-panel travel-atlas'), `${slug}: rendered numbered map missing`);
+    assert(count(html, 'data-gallery-asset="duesseldorf-weekend-trips-venue-galleries"') === 33, `${slug}: expected 33 destination galleries`);
+  } else if (isCountry) {
     assert(html.includes(`src="/assets/images/living/${slug.replace(/-travel-guide$/, '')}-route-overview.svg"`), `${slug}: rendered country overview is absent`);
   } else if (externalRouteAsset) {
     assert(new RegExp(`<img src="${escapeRegExp(routeSrc)}"[^>]*width="${route.asset_dimensions.width}"[^>]*height="${route.asset_dimensions.height}"[^>]*loading="lazy"[^>]*decoding="async"`).test(html), `${slug}: generated HTML lacks WebP intrinsic dimensions or loading attributes`);

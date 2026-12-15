@@ -1,0 +1,23 @@
+.reader-pilot .reader-sources {
+  max-width: none;
+  padding-top: 24px;
+  overflow-wrap: anywhere;
+}
+.reader-sources > p { margin: 0 0 .75rem; font-size: .9rem; }
+.reader-source-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(19rem, 30%)), 1fr));
+  gap: .75rem;
+  margin-bottom: .75rem;
+}
+.reader-source-grid > div {
+  padding: .75rem .8rem;
+  border: 1px solid var(--jc-line);
+  border-radius: .55rem;
+  background: var(--color-card-bg, #fff);
+}
+.reader-sources .reader-source-grid h3 { margin: 0 0 .45rem; font-size: .95rem; }
+.reader-sources .reader-source-grid ul { margin: 0; padding-inline-start: max(20px, 1.4rem); }
+.reader-sources .reader-source-grid li { margin: 0; font-size: .85rem; line-height: 1.65; }
+.reader-source-grid li + li { padding-top: .35rem; }
+.reader-source-grid li a { font-weight: 600; }

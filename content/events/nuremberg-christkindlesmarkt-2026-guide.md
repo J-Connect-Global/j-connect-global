@@ -110,7 +110,10 @@ image_credit: "© Florian Trykowski"
 
 ### ① 中央広場・メイン会場（Hauptmarkt） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45369,11.07735)
 
+:::market-venue-gallery
 ![中央広場の市に並ぶレープクーヘンの屋台](/assets/images/events/nuremberg-hauptmarkt-real-20261206.webp "中央広場の市で、丸いレープクーヘンや飾り菓子が並ぶ屋台。2023年撮影。")
+![ニュルンベルク中央広場で聖母教会に面して並ぶ屋台の屋根（2005年撮影）](/assets/images/events/nuremberg-market-gallery-15.webp "ニュルンベルク中央広場で聖母教会に面して並ぶ屋台の屋根（2005年撮影）")
+:::
 
 まず訪れたいのは、聖母教会を正面に赤白の屋根が連なる中央広場です。木の屋台が続く列を歩き、レープクーヘン、ガラスの飾り、金色の天使を見比べるのが楽しみ。昼は細かな手仕事、夕方以降は屋台と教会の灯りに目が向きます。
 
@@ -128,7 +131,10 @@ image_credit: "© Florian Trykowski"
 
 ### ③ 姉妹都市のマーケット（Rathausplatz） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45466,11.07741)
 
+:::market-venue-gallery
 ![市庁舎広場に集まる姉妹都市のマーケットの屋台](/assets/images/events/nuremberg-partnerstaedte-real-20261206.webp "都市名を掲げた赤白の屋台が並ぶ姉妹都市のマーケット。2023年撮影。")
+![雪が積もったニュルンベルクの姉妹都市マーケットの入口（2010年撮影）](/assets/images/events/nuremberg-market-gallery-16.webp "雪が積もったニュルンベルクの姉妹都市マーケットの入口（2010年撮影）")
+:::
 
 ①の北、市庁舎広場にはニュルンベルクとつながりのある都市が、それぞれの食べ物や工芸品を持ち寄ります。赤白の屋根という共通の景色の中で、屋台ごとに国や地域が変わるのが面白いところ。中央広場とは違う贈り物や軽食を探すのに向いています。
 

@@ -3,17 +3,17 @@
     "id": "E001",
     "title": "デュッセルドルフ日本デー｜ライン川に映る日独交流と日本文化",
     "slug": "japan-day-duesseldorf",
-    "image_url": "/assets/img/placeholders/jconnect-default-card.webp",
-    "image_alt": "ライン川の風景をイメージした夜空を彩る華やかな花火と川面の反射",
+    "image_url": "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp",
+    "image_alt": "デュッセルドルフ日本デーで、金色の大輪の花火がライン川上空に重なって開く（2014年）",
     "category": "日本文化",
-    "summary": "デュッセルドルフ日本デーを、食・武道・舞台・ポップカルチャー・花火が集まる催しとして紹介。大きな日本人コミュニティと街の関係、現地で見たい文化の交わりを解説します。",
+    "summary": "第24回デュッセルドルフ日本デーは2027年5月22日（土）。旧市街と北側の公園から選ぶ歩き方、前年の花火と次回の発表の見分け方、舞台や店先に残る日独交流の歴史を紹介します。",
     "url": "/germany/ja/events/japan-day-duesseldorf/",
     "markdown_path": "/content/events/japan-day-duesseldorf.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "日本文化",
       "日独交流",
@@ -29,7 +29,7 @@
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/events/japan-day-duesseldorf/",
     "city": "Düsseldorf",
-    "location": "Rheinuferpromenade 周辺",
+    "location": "マルクト広場、ライン川遊歩道、ラインテラッセ、ラインパーク",
     "event_date": "2027-05-22（土）",
     "official_url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw",
     "official_sources": [
@@ -40,21 +40,40 @@
       {
         "title": "Visit Düsseldorf：デュッセルドルフの日本人コミュニティ",
         "url": "https://www.visitduesseldorf.de/en/experience/sights/little-tokyo"
+      },
+      {
+        "title": "デュッセルドルフ市｜戦後の商社進出と日系企業の歩み（日独語PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/B01/internationales/grafik/Staedtepartner/Chiba/Chiba_News_alt/Chiba_News_2021/Little_Toyko_am_Rhein/01-17_A_Japan-DUS_Japanstandort_web_bf.pdf"
+      },
+      {
+        "title": "デュッセルドルフ市｜日本ウィークから日本デーへ（日独語PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/B01/internationales/grafik/Staedtepartner/Chiba/Chiba_News_alt/Chiba_News_2021/Little_Toyko_am_Rhein/01-17_A_Japan-DUS_Japantag_web_bf.pdf"
+      },
+      {
+        "title": "2026年の公式プログラム・配置図（前回の記録、PDF）",
+        "url": "https://www.visitduesseldorf.de/_Resources/Persistent/da1ba464ec00a0d1b60e76ebe058a79740148d72/Flyer%20Japan-Tag%202026.pdf"
+      },
+      {
+        "title": "デュッセルドルフ市｜2026年の会場移転と交通規制（終了）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/japan-tag-am-23-mai-besondere-verkehrliche-regelungen"
       }
     ],
     "disclaimer_type": "event",
     "related_articles": [
+      "germany-events-2027",
+      "duesseldorf-city-guide",
+      "duesseldorf-family-trip",
       "germany-belonging-three-layers"
     ],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-06-28"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image": "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp",
-    "image_caption": "AI生成の編集イメージ。ライン川の風景をイメージした夜空を彩る華やかな花火と川面の反射。",
-    "image_credit": "J-Connect"
+    "image_caption": "ライン川の上に開く金色の花火。過去のデュッセルドルフ日本デーで撮影（2014年5月17日）",
+    "image_credit": "Bert.Kilanowski / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "E004",
@@ -170,17 +189,17 @@
     "id": "E005",
     "title": "NRWの週末を家族で楽しむ｜子どもと地域文化に出会うイベント選び",
     "slug": "family-weekend-events-nrw",
-    "image_url": "/assets/img/placeholders/jconnect-default-card.webp",
-    "image_alt": "Weekend event calendar card",
+    "image_url": "/assets/img/events/family-weekend-events-nrw.webp",
+    "image_alt": "デュッセルドルフの野生動物公園で、横に広がる角をつけたダマジカが森の中に立つ",
     "category": "遊び・スポーツ・家族",
-    "summary": "NRWの博物館、産業遺産、市民祭、自然、図書館などを、子どもの年齢だけでなく「何を一緒に発見したいか」から選ぶガイド。家族の会話が残る週末の作り方を紹介します。",
+    "summary": "ケルンの昔の街並み、エッセンの選炭場、デュッセルドルフの森や図書館、ボンの移動遊園地。親子の疑問からNRWの5か所を選び、公式カレンダーで開催日・年齢・予約・料金を確かめる方法を紹介します。",
     "url": "/germany/ja/events/family-weekend-events-nrw/",
     "markdown_path": "/content/events/family-weekend-events-nrw.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-06-12",
-    "last_verified": "2026-07-06",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "家族向け",
       "週末",
@@ -199,21 +218,48 @@
     "location": "NRW各地",
     "event_date": "週末ごとに異なる",
     "official_url": "",
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "ケルン市立博物館｜1580年ごろの都市模型と大聖堂の絵",
+        "url": "https://www.koelnisches-stadtmuseum.de/ausstellung/dauerausstellung/"
+      },
+      {
+        "title": "ケルン市立博物館｜旧衣料品店への移転",
+        "url": "https://www.koelnisches-stadtmuseum.de/ueber-uns/geschichte/"
+      },
+      {
+        "title": "ルール博物館｜石炭の通り道を下る常設展",
+        "url": "https://ruhrmuseum.de/ausstellungen/aktuell/natur-kultur-und-geschichte-des-ruhrgebiets"
+      },
+      {
+        "title": "デュッセルドルフ市｜森の動物と季節ごとの開園時間",
+        "url": "https://www.duesseldorf.de/stadtgruen/wald/wildpark"
+      },
+      {
+        "title": "ボン市｜2026年の行列への参加募集（終了）",
+        "url": "https://www.bonn.de/pressemitteilungen/juli-2026/Festumzug-zu-Puetzchens-Markt-Teilnehmer-gesucht.php?loc=de"
+      },
+      {
+        "title": "デュッセルドルフ市｜郵便施設からKAP1へ",
+        "url": "https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek/kap1"
+      }
+    ],
     "disclaimer_type": "event",
     "related_articles": [
-      "cologne-flea-market",
-      "kommern-saint-martin-2026-guide",
-      "german-bread-culture",
-      "cologne-museumsnacht-2026-guide"
+      "nrw-family-day-trips",
+      "cologne-family-trip",
+      "duesseldorf-family-trip",
+      "germany-hands-on-experiences"
     ],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-06",
-      "next_review_due": "2027-06-12"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "3. デュッセルドルフの森でこちらを向くダマジカ。角の先が手のひらのように広がる（2024年3月）",
+    "image": "/assets/img/events/family-weekend-events-nrw.webp",
+    "image_credit": "© Anil Öztas / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "E002",
@@ -286,16 +332,16 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（劇場公式の公演表・料金・字幕・座席・アクセス案内を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-05"
     },
     "published": true,
     "title": "ドイツのオペラ・バレエ・クラシック鑑賞ガイド｜NRWから選ぶ劇場・チケット・座席・服装",
     "category": "芸術・文化",
-    "summary": "ドイツで初めてオペラ、バレエ、クラシックを楽しむ人へ。デュッセルドルフ発で選べるNRWの公演料金、二人分の予算、字幕が見える席、割引、服装や拍手のタイミングを解説。ベルリン・ミュンヘン・ドレスデンの予約方法も紹介します。",
+    "summary": "ドイツの劇場で初めての一公演を選ぶなら、全幕バレエか演奏会か、並び席の合計額はいくらか、終演後にどう帰るか。NRWの10会場を中心に、同じ演目の時間と対象年齢、字幕の見え方、交通特典や服装を比較します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "オペラ",
       "バレエ",
@@ -305,7 +351,7 @@
       "チケット",
       "劇場"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "duesseldorf-city-guide",
       "cologne-city-guide",
@@ -340,7 +386,9 @@
     ],
     "image": "/assets/img/events/germany-opera-ballet-classical-guide.webp",
     "image_url": "/assets/img/events/germany-opera-ballet-classical-guide.webp",
-    "image_alt": "赤い幕が開いた劇場で、客席から舞台とオーケストラを望む写真調のイメージ"
+    "image_alt": "夕暮れのデュッセルドルフ歌劇場。館名の下で窓と入口に明かりがともる",
+    "image_caption": "1. ロビーに明かりがともるデュッセルドルフ歌劇場。最寄り駅はハインリヒ・ハイネ・アレー（2019年5月）",
+    "image_credit": "Jula2812 / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "E003",
@@ -2081,25 +2129,25 @@
   },
   {
     "id": "C001",
-    "title": "ドイツ生活の孤独を減らす｜居場所は「親友」より三つの層で育つ",
+    "title": "ドイツ暮らしで孤独を感じたら｜パン屋の挨拶から考える三つの居場所",
     "slug": "germany-belonging-three-layers",
     "image_url": "/assets/img/events/germany-belonging-three-layers.webp",
     "image": "/assets/img/events/germany-belonging-three-layers.webp",
-    "image_alt": "地域の交流会で次回の日程を相談する日本人とドイツ人の仲間",
-    "image_caption": "AI生成の編集用イメージ。人物、団体、会場は架空です。",
-    "image_credit": "AI-generated editorial image / J-Connect",
+    "image_alt": "デュッセルドルフのライン河畔、木陰のベンチから見るラインクニー橋",
+    "image_caption": "ライン川沿いのマンネスマン通りから。デュッセルドルフ、2012年10月。",
+    "image_credit": "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0",
     "category": "暮らし・買い物",
     "content_type": "column",
     "source_type": "manual",
     "area": "ドイツ生活",
-    "summary": "移住後、知り合いはいても孤独を感じる人へ。顔見知り、役割のある場、深く話せる一人という三つの層から、関係が育つ時間と日本語・現地コミュニティの役割を考えます。",
+    "summary": "ドイツに移り、話す人は増えたのに、疲れた日に電話できる相手がいない。パン屋で顔を合わせる人、役割を持てる場所、本音を話せる相手の違いを、日常の場面とドイツ語の一言から考えます。",
     "url": "/germany/ja/events/columns/germany-belonging-three-layers/",
     "markdown_path": "/content/events/columns/germany-belonging-three-layers.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "孤独",
       "居場所",
@@ -2120,6 +2168,10 @@
     "official_url": "https://www.telefonseelsorge.de/",
     "official_sources": [
       {
+        "title": "ドイツ連邦保健省｜緊急時の電話番号",
+        "url": "https://gesund.bund.de/notfallnummern"
+      },
+      {
         "title": "TelefonSeelsorge Deutschland",
         "url": "https://www.telefonseelsorge.de/"
       },
@@ -2137,7 +2189,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-02-28"
     }
   },
@@ -2160,7 +2212,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-08-29",
     "tags": [
       "情報リテラシー",
@@ -2603,6 +2655,18 @@
       {
         "title": "バイエルン州消費者センター：色や種だけでは全粒粉パンを判断できない",
         "url": "https://www.verbraucherzentrale.bayern/faq/ist-mehrkornbrot-immer-auch-vollkornbrot-8688"
+      },
+      {
+        "title": "ドイツ食品規格委員会：パンと小型焼成品の指針",
+        "url": "https://www.deutsche-lebensmittelbuch-kommission.de/fileadmin/Dokumente/leitsaetzekommissionen/brot_kleingebaeck/LS_Brot_Kleingebaeck.pdf"
+      },
+      {
+        "title": "ドイツパン研究所：ドイツ・パン登録簿",
+        "url": "https://www.brotinstitut.de/brotkultur/deutsches-brotregister"
+      },
+      {
+        "title": "パンと芸術の博物館：パンの文化史",
+        "url": "https://museumbrotundkunst.de/museum/"
       }
     ],
     "related_articles": [
@@ -3329,7 +3393,7 @@
       "NRW",
       "祝日"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-winter-time-2026",
       "german-bread-culture",
@@ -3366,6 +3430,14 @@
       {
         "title": "機械騒音防止令（32. BImSchV）第7条",
         "url": "https://www.gesetze-im-internet.de/bimschv_32/__7.html"
+      },
+      {
+        "title": "バイエルン州：閉店法第2条（2026年12月15日確認）",
+        "url": "https://www.gesetze-bayern.de/Content/Document/BayLadSchlG-2"
+      },
+      {
+        "title": "バイエルン州：閉店法の施行日・第13条",
+        "url": "https://www.gesetze-bayern.de/Content/Document/BayLadSchlG/True"
       }
     ],
     "image": "/assets/img/events/germany-sunday-rest-shops-closed.webp",
@@ -3545,14 +3617,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-26",
-      "next_review_due": "2027-03-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-08"
     },
     "title": "なぜカーニバルは11月11日11時11分に始まる？｜ケルンとデュッセルドルフの「第5の季節」",
     "category": "季節・文化",
-    "summary": "ラインラントのカーニバルは、毎年11月11日の11時11分に始まります。「11」が道化の数とされる理由、待降節前の断食とのつながり、1823年のケルンの改革、デュッセルドルフのホッペディッツ、「アラーフ」と「ヘラウ」の違い、2026/27年シーズンの日程を紹介します。",
+    "summary": "11月11日午前11時11分に始まるのは「第5の季節」。大行列は2027年2月8日です。道化と11の関係、クリスマス前の断食、ケルンとデュッセルドルフの開幕の違いをたどります。",
     "published_at": "2026-10-26",
-    "last_verified": "2026-10-26",
+    "last_verified": "2026-12-15",
     "tags": [
       "カーニバル",
       "11月11日",
@@ -3563,47 +3635,72 @@
       "NRW",
       "ラインラント"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-15",
     "related_articles": [
+      "cologne-carnival-2026-27-guide",
+      "duesseldorf-carnival-2026-27-guide",
       "kommern-saint-martin-2026-guide",
-      "christmas-markets-duesseldorf",
-      "cologne-city-guide",
-      "quiet-holidays-november-germany"
+      "quiet-holidays-november-germany",
+      "cologne-city-guide"
     ],
     "city": "ケルン・デュッセルドルフ",
     "location": "ケルン旧市街、デュッセルドルフ市庁舎前広場など",
-    "event_date": "2026-11-11 11:11 シーズン開始",
+    "event_date": "2026-11-11 11:11 シーズン開始／2027-02-08 バラの月曜日",
     "official_url": "https://www.stadt-koeln.de/artikel/08212/index.html",
     "official_sources": [
       {
-        "title": "LVR 地域研究所：「11」と、カーニバルの始まり",
-        "url": "https://rheinform.lvr.de/de/nav_main/beitraege/inhaltsseite_2.html"
+        "title": "フランクフルトのカーニバル団体連合｜道化と11、委員会の人数、開幕時刻の歴史（2026年12月15日確認）",
+        "url": "https://www.grosser-rat.de/mediathek/archiv-presseberichte/die-zahl-elf/"
       },
       {
-        "title": "LVR ラインラントの暮らしの文化：ランタン行列と道化の帽子",
-        "url": "https://alltagskulturen.lvr.de/de/themen/Von-Laternenzug-und-Narrenkappe/LVR/lido/5654752c6362c7.69245602"
+        "title": "katholisch.de｜聖マルティンの祝日とクリスマス前の断食（2026年12月15日確認）",
+        "url": "https://katholisch.de/artikel/15422-achtung-die-fastenzeit-beginnt"
       },
       {
-        "title": "LVR 地域研究所：アラーフとヘラウ",
-        "url": "https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/alaaf_und_helau/alaaf_helau_beitrag.html"
+        "title": "ケルン大司教区｜四旬節とカーニバル、待降節から公現祭までの休み（2026年12月15日確認）",
+        "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Karneval-Ursprung-Bedeutung-und-Brauchtum-des-Karnevals/"
       },
       {
-        "title": "ケルン市：ケルンのカーニバルの歴史",
+        "title": "ケルン大司教区｜聖マルティンと子どもたちのランタン行列（2026年12月15日確認）",
+        "url": "https://www.erzbistum-koeln.de/kultur_und_bildung/erwachsenen_und_familienbildung/planungshilfen/sankt-martin/"
+      },
+      {
+        "title": "ケルン祭典委員会｜2026年11月の開幕行事と各会場の開始時刻（2026年12月15日確認）",
+        "url": "https://koelnerkarneval.de/elfterimelften"
+      },
+      {
+        "title": "ケルン市｜中世の祝祭と1823年の行列（2026年12月15日確認）",
         "url": "https://www.stadt-koeln.de/artikel/05206/index.html"
       },
       {
-        "title": "ケルン市：カーニバルシーズンの日程",
-        "url": "https://www.stadt-koeln.de/artikel/08212/index.html"
+        "title": "ケルン祭典委員会｜200周年年表の1823年、1883年、1949年の項（PDF）（2026年12月15日確認）",
+        "url": "https://koelnerkarneval.de/fileadmin/user_upload/Pressemitteilungen/Jubilaeumspressemappe/FK_Jubilaeumspressemappe_Historie_Chronik.pdf"
       },
       {
-        "title": "デュッセルドルフ市：ホッペディッツが目覚めた",
-        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/der-hoppeditz-ist-erwacht-auftakt-des-karnevals/"
+        "title": "デュッセルドルフ祭典委員会｜ホッペディッツの役割と歴史（2026年12月15日確認）",
+        "url": "https://www.helau.cc/de/pages/hoppeditz"
+      },
+      {
+        "title": "デュッセルドルフ市｜市庁舎での演説と役の引き継ぎ（2025年11月11日）（2026年12月15日確認）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/karneval-in-duesseldorf-der-hoppeditz-ist-erwacht-2"
+      },
+      {
+        "title": "ラインラント地域連合｜ゲオルク・コルネリッセン「ラインラントのカーニバルの方言」第1・11節（PDF）（2026年12月15日確認）",
+        "url": "https://rheinform.lvr.de/media/medienrheinform/archiv/rheinform_magazin_v01_17_barrierefrei_Final.pdf"
+      },
+      {
+        "title": "デュッセルドルフ祭典委員会｜2026/27年の催しと行列の日程（2026年12月15日確認）",
+        "url": "https://www.helau.cc/de/pages/veranstaltungen-3"
+      },
+      {
+        "title": "ケルン大司教区｜2026年・2027年の移動祝日（2026年12月15日確認）",
+        "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
       }
     ],
     "image": "/assets/img/events/rhineland-carnival-11-11.webp",
-    "image_alt": "ラインラントの旧市街で赤や金の仮装をしてカーニバルを楽しむ人々",
-    "image_caption": "AI生成の編集イメージ。実際の人物・場所・催しを撮影したものではありません。",
-    "image_credit": "J-Connect編集部（AI生成画像）"
+    "image_alt": "ケルンのタンズブルンネンで紙吹雪に手を伸ばす観客",
+    "image_caption": "ケルンのタンズブルンネンで開幕を祝う人たち。2024年に公開された写真。",
+    "image_credit": "Joachim E. Zöller / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "slug": "germany-tap-water-drinkable",
@@ -3718,7 +3815,7 @@
       "聖体祭",
       "2027年"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "nrw-public-holidays-2027",
       "germany-sunday-rest-shops-closed",
@@ -3754,6 +3851,14 @@
       {
         "title": "ケルン大司教区：2026年と2027年の移動祝日",
         "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
+      },
+      {
+        "title": "バイエルン州：祝日法第1条（2026年12月15日確認）",
+        "url": "https://www.gesetze-bayern.de/Content/Document/BayFTG-1"
+      },
+      {
+        "title": "ベルリン州：日曜・祝日法の案内（2026年12月15日確認）",
+        "url": "https://www.berlin.de/sen/inneres/buerger-und-staat/verfassungs-und-verwaltungsrecht/artikel.1435639.php"
       }
     ],
     "image": "/assets/img/events/germany-public-holidays-by-state.webp",
@@ -3858,14 +3963,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-27",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-07-01"
     },
-    "title": "ドイツ人はなぜ現金が好き？｜ドイツ連邦銀行の調査で見る、支払いの「今」",
+    "title": "ドイツではなぜ今も現金が使われる？｜連邦銀行の調査で見る支払いの変化",
     "category": "お金・税金",
-    "summary": "「ドイツはカードが使えない店が多い」と言われてきましたが、変化が進んでいます。ドイツ連邦銀行の調査によると、2025年には初めて、現金を使わない支払いが件数で半分を超えました。それでも現金が根強い理由、デビットカード「ギロカード」の存在、暮らしで困らないコツを紹介します。",
+    "summary": "現金以外が合わせて55％、一つの支払い方としては現金が45％で首位。ドイツ連邦銀行の2025年調査から、買い物の金額で変わる支払い方と、店先で手持ちのカードが使えるか確かめる方法を紹介します。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-12-15",
     "tags": [
       "現金",
       "キャッシュレス",
@@ -3875,7 +3980,7 @@
       "買い物",
       "支払い"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "bank-account-germany",
       "germany-sunday-rest-shops-closed",
@@ -4078,14 +4183,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-27",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-04-01"
     },
     "title": "ドイツワインは「白」の国？｜13の産地、リースリング、ラベルの「カビネット」「シュペートレーゼ」の読み方",
     "category": "季節・文化",
-    "summary": "ビールの国として知られるドイツは、実はワインの国でもあります。13ある産地、最も多く植えられているリースリング、約7割を占める白ワイン、そしてラベルに書かれた「カビネット」「トロッケン」などの言葉の意味を、ドイツワイン協会と連邦統計局の資料をもとに紹介します。",
+    "summary": "辛口を探すなら、まずtrockenの文字を。同じRiesling Spätleseでも甘さの違う2本のラベルを比べ、産地名からドイツの13のワイン産地を地図でたどります。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-12-15",
     "tags": [
       "ワイン",
       "ドイツワイン",
@@ -4095,11 +4200,11 @@
       "食文化",
       "ライン川"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "german-beer-purity-law",
+      "germany-winery-tours",
       "rhine-river-relax-guide",
-      "german-bread-culture"
+      "germany-supermarket-wine"
     ],
     "city": "ドイツ全土",
     "location": "",
@@ -4107,34 +4212,74 @@
     "official_url": "https://www.deutscheweine.de/regionen",
     "official_sources": [
       {
-        "title": "ドイツワイン協会（DWI）：13の産地",
-        "url": "https://www.deutscheweine.de/regionen"
+        "title": "EU委任規則2019/33付属書III、31〜32ページ｜発泡性と非発泡性の糖分表示（PDF）（2026年12月15日確認）",
+        "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32019R0033_lblwine_annex_3_part_A.pdf"
       },
       {
-        "title": "ドイツワイン協会（DWI）：13の産地のプロフィール",
-        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/783/die-13-deutschen-weinbaugebiete-im-profil"
-      },
-      {
-        "title": "ドイツワイン協会（DWI）：プレディカート（品質の段階）",
-        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
-      },
-      {
-        "title": "ドイツワイン協会（DWI）：味の表示",
+        "title": "ドイツワイン協会（DWI）｜味わいの表現とfeinherb（2026年12月15日確認）",
         "url": "https://www.deutscheweine.de/wein-probieren/195/geschmacksrichtungen"
       },
       {
-        "title": "連邦統計局：2025年のワイン生産",
+        "title": "ドイツワイン法第20条｜プレディカートの審査、増醸と収穫条件（2026年12月15日確認）",
+        "url": "https://www.gesetze-im-internet.de/weing_1994/__20.html"
+      },
+      {
+        "title": "DWI｜プレディカートと収穫時の果汁の比重（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
+      },
+      {
+        "title": "DWI｜ヨハニスベルク城に伝わる1775年の遅摘みの逸話（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/hoehepunkt-der-weinkultur/308/schloss-johannisberg"
+      },
+      {
+        "title": "ドイツ連邦統計局｜2025年のワイン生産と色別の割合（2026年12月15日確認）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_105_412.html"
       },
       {
-        "title": "ワイン法 第20条（プレディカートワインの品質審査）",
-        "url": "https://www.gesetze-im-internet.de/weing_1994/__20.html"
+        "title": "ドイツ連邦統計局｜ワインと果汁の生産量、2025年の行と注記（2026年12月15日確認）",
+        "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Wein/Tabellen/weinerzeugung-deutschland.html"
+      },
+      {
+        "title": "ドイツ連邦統計局｜醸造用ブドウの品種別栽培面積、2025年の列（2026年12月15日確認）",
+        "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Wein/Tabellen/rebflaeche.html"
+      },
+      {
+        "title": "DWI｜リースリングの熟し方と香り（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/rebsorte/105/riesling"
+      },
+      {
+        "title": "DWI｜シュペートブルグンダーとピノ・ノワール（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/rebsorte/94/sp%C3%A4tburgunder-pinot-noir"
+      },
+      {
+        "title": "ドイツワイン法第3条第1項｜指定された13の産地（2026年12月15日確認）",
+        "url": "https://www.gesetze-im-internet.de/weing_1994/__3.html"
+      },
+      {
+        "title": "ドイツ連邦統計局｜2025年の産地別栽培面積（ha）（2026年12月15日確認）",
+        "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Wein/Tabellen/rebflaeche-weinanbaugebiete.html"
+      },
+      {
+        "title": "DWI｜フェーダーヴァイサーの発酵と持ち運び方（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/weinerzeugnis/169/federwei%C3%9Fer"
+      },
+      {
+        "title": "DWI催事記録｜ケーニヒスバッハでの2026年秋の提供例（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/veranstaltung/18712/federwei%C3%9Fer-ausschank-im-weinland-k%C3%B6nigsbach"
+      },
+      {
+        "title": "青少年保護法第9条第1・2項｜公共の場での酒類の提供と飲用（2026年12月15日確認）",
+        "url": "https://www.gesetze-im-internet.de/juschg/__9.html"
+      },
+      {
+        "title": "青少年保護法第1条第1項｜年齢区分と身上監護権者の定義（2026年12月15日確認）",
+        "url": "https://www.gesetze-im-internet.de/juschg/__1.html"
       }
     ],
     "image": "/assets/img/events/german-wine-regions-guide.webp",
-    "image_alt": "ライン川沿いのブドウ畑を眺めるワインのテラス",
-    "image_caption": "AI生成の編集イメージ。ライン川沿いのブドウ畑を眺めるワインのテラス。",
-    "image_credit": "J-Connect"
+    "image_alt": "ブレムの集落の横でモーゼル川が大きく曲がり、斜面のブドウ畑が紅葉する風景",
+    "image_caption": "⑥ モーゼル。ブレムで川が大きく折り返すところを、ブドウ畑の斜面から望む（2015年10月撮影）。",
+    "image_credit": "Kiefer. / Wikimedia Commons / CC BY 2.0"
   },
   {
     "slug": "germany-winery-tours",
@@ -4154,14 +4299,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-01-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-20"
     },
     "title": "ドイツのワイナリー巡り｜デュッセルドルフ発、4産地の試飲・見学・収穫体験",
     "category": "季節・文化",
-    "summary": "アール、モーゼル、ラインガウ、プファルツの醸造所を、試飲料金・人数・予約方法で比較。車を使わない日帰りと1泊の旅程、ワイン祭り、子どもと楽しめる修道院や公園を紹介します。",
+    "summary": "予約なしの木樽蔵はアール、英語で試すリースリングはモーゼル。ラインガウでは修道院から歩いてセラーへ、プファルツでは街道の町で地下蔵へ。デュッセルドルフから列車で訪ねる4産地の料金、集合場所、帰りの便を比べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ワイナリー巡り",
       "ワイン街道",
@@ -4170,11 +4315,13 @@
       "デュッセルドルフ発",
       "ワイン祭り"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "german-wine-regions-guide",
+      "germany-supermarket-wine",
+      "germany-train-travel-guide",
       "rhine-river-relax-guide",
-      "germany-train-travel-guide"
+      "germany-brewery-tours-altbier-koelsch"
     ],
     "city": "ドイツ西部",
     "location": "ドイツの4つのワイン産地",
@@ -4182,32 +4329,158 @@
     "official_url": "https://www.deutscheweine.de/regionen",
     "official_sources": [
       {
-        "title": "醸造組合の料金・実施条件（2026年11月29日確認）",
+        "title": "ドイツ鉄道｜旅行日を指定して往復の列車を検索（2026年12月15日確認）",
+        "url": "https://www.bahn.de/"
+      },
+      {
+        "title": "マイショス＝アルテナール醸造組合｜集合場所、2027年の料金と時刻、予約試飲（2026年12月15日確認）",
         "url": "https://www.wg-mayschoss.de/weinproben/"
       },
       {
-        "title": "市観光案内の施設情報（2026年11月29日確認）",
+        "title": "醸造組合の直売所案内｜マイショス店の番地と年末年始の休み（2026年12月15日確認）",
+        "url": "https://www.wg-mayschoss.de/UEber-uns/Unsere-Vinotheken/"
+      },
+      {
+        "title": "アール谷観光局｜地下蔵の所要時間と2026年12月の日別開催枠（2026年12月15日確認）",
+        "url": "https://www.ahrtal.com/de/weinproben/kellerfuehrung-bei-der-winzergenosse/event.html"
+      },
+      {
+        "title": "ドイツワイン協会｜アールの斜面と赤ワイン品種（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/anbaugebiet/64/ahr"
+      },
+      {
+        "title": "アール谷観光局｜レマーゲンとアール谷鉄道の接続（2026年12月15日確認）",
+        "url": "https://www.ahrtal.com/de/anreise"
+      },
+      {
+        "title": "mobil.nrw｜2026年12月13〜20日のRB30運休区間と代替列車（2026年12月15日確認）",
+        "url": "https://www.mobil.nrw/spnv-meldungen.html"
+      },
+      {
+        "title": "ミッテルライン鉄道｜アール谷のRB32とレマーゲンでの接続（2026年12月15日確認）",
+        "url": "https://www.mittelrheinbahn.de/de/ahrtalbahn-rb32/ahrtal"
+      },
+      {
+        "title": "モーゼルワイン鉄道｜ブライから支線をたどる18分間（2026年12月15日確認）",
+        "url": "https://www.moselwein-bahn.de/de/fahrplaene-strecke/strecke"
+      },
+      {
+        "title": "ライン・モーゼル交通連合｜旅行日の時刻表検索（2026年12月15日確認）",
+        "url": "https://www.vrminfo.de/fahrplanauskunft/"
+      },
+      {
+        "title": "トラーベン＝トラーバッハ市観光案内｜エミル・フランツの試飲と連絡先（2026年12月15日確認）",
         "url": "https://www.traben-trarbach.de/de/weingut-emil-franz.html"
       },
       {
-        "title": "公式予約・年齢別料金（2026年11月29日確認）",
+        "title": "マルティン・ミュレン｜試飲の言語と季節別の営業時間（2026年12月15日確認）",
+        "url": "https://muellen.de/index.php/de/weinprobe-traben-trarbach"
+      },
+      {
+        "title": "ウルリヒ・ラングート｜必要な大人人数、所要時間、子どもの飲み物（2026年12月15日確認）",
+        "url": "https://weingut-langguth.de/kontakt/"
+      },
+      {
+        "title": "ドイツワイン協会｜ラインガウの川の曲がりと南向きの斜面（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/anbaugebiet/69/rheingau"
+      },
+      {
+        "title": "シュタインベルクの公式予約｜駐車場、年齢別の料金、催行条件（2026年12月15日確認）",
         "url": "https://shop.kloster-eberbach.de/article/157"
       },
       {
-        "title": "Wiesbaden市のワイン祭り公式案内（2026年11月29日確認）",
+        "title": "エーバーバッハ修道院｜バス停と醸造所の所在地（2026年12月15日確認）",
+        "url": "https://kloster-eberbach.de/de/anfahrt"
+      },
+      {
+        "title": "ライン・マイン交通連合｜172番バスの運行期間と変更情報（2026年12月15日確認）",
+        "url": "https://www.rmv.de/c/de/start/rtv/mobilitaet-vor-ort/fahrplaene-linien-und-netze"
+      },
+      {
+        "title": "172番バス往復時刻表｜2026年12月13日から2027年12月11日まで（PDF）（2026年12月15日確認）",
+        "url": "https://www.rmv.de/c/fileadmin/import/timetable/RTV_Linienfahrplan_Linie_172_gueltig_ab_13.12.2026_1.pdf"
+      },
+      {
+        "title": "エーバーバッハ修道院｜家族向けの謎解き券と入場範囲（2026年12月15日確認）",
+        "url": "https://shop.kloster-eberbach.de/article/283"
+      },
+      {
+        "title": "ヴィースバーデン市｜2027年のラインガウ・ワイン週間（2026年12月15日確認）",
         "url": "https://www.wiesbaden.de/freizeit/feste/weinwoche"
       },
       {
-        "title": "公式の試飲条件・公開ツアー予約（2026年11月29日確認）",
+        "title": "ラインラント＝プファルツ州観光局｜ドイツ・ワイン街道の全体図（2026年12月15日確認）",
+        "url": "https://www.rlp-tourismus.com/de/touren/deutsche-weinstrasse-touristikrout/tour.html"
+      },
+      {
+        "title": "ダイデスハイム市｜鉄道と駅の設備（2026年12月15日確認）",
+        "url": "https://www.deidesheim.de/service/anreise-mobilitaet-vor-ort.html"
+      },
+      {
+        "title": "バッサーマン＝ヨルダン｜地下蔵見学の開催日と予約（2026年12月15日確認）",
+        "url": "https://shop.bassermann-jordan.de/kellerfuehrungen.html"
+      },
+      {
+        "title": "バッサーマン＝ヨルダン｜2026年12月19日の料金と試飲内容（2026年12月15日確認）",
+        "url": "https://shop.bassermann-jordan.de/kf12262-offentliche-kellerfuhrung-19-dezember-2026-11-uhr.html"
+      },
+      {
+        "title": "バッサーマン＝ヨルダン｜2027年2月6日の料金と試飲内容（2026年12月15日確認）",
+        "url": "https://shop.bassermann-jordan.de/kf0227-offentliche-kellerfuhrung-06-februar-2027-11-uhr.html"
+      },
+      {
+        "title": "バッサーマン＝ヨルダン｜醸造所の所在地と連絡先（2026年12月15日確認）",
+        "url": "https://www.bassermann-jordan.de/impressum"
+      },
+      {
+        "title": "ライヒスラート・フォン・ブール｜直売所の試飲条件と2027年の公開見学（2026年12月15日確認）",
         "url": "https://von-buhl.de/events/?sid=events-events"
       },
       {
-        "title": "IMI Wineryの募集要項（2026年11月29日確認）",
+        "title": "ライヒスラート・フォン・ブール｜直売所の年末年始の営業時間（2026年12月15日確認）",
+        "url": "https://von-buhl.de/kontakt/?sid=contact-approach-section"
+      },
+      {
+        "title": "ダイデスハイム市｜体験広場の設備と季節営業（2026年12月15日確認）",
+        "url": "https://www.deidesheim.de/familie-erlebnisgarten.html"
+      },
+      {
+        "title": "プファルツ観光局｜体験広場への徒歩アクセス（2026年12月15日確認）",
+        "url": "https://www.pfalz.de/de/sehenswuerdigkeit/deidesheim-erlebnisgarten"
+      },
+      {
+        "title": "ウルリヒ・ラングート｜ブドウの木の貸出料金と契約期間（PDF）（2026年12月15日確認）",
+        "url": "https://weingut-langguth.de/wp-content/uploads/2025/11/WUL-Rebstockpacht-Antrag_-Aktuell-2025-2.pdf"
+      },
+      {
+        "title": "IMI Winery｜マイカンマーでの収穫協力の募集（2026年12月15日確認）",
         "url": "https://www.imi-winery.de/mehr/erntehilfe/"
+      },
+      {
+        "title": "トラーベン＝トラーバッハ市観光案内｜町並みとワイン貯蔵庫（2026年12月15日確認）",
+        "url": "https://www.traben-trarbach.de/de/sehenswuerdigkeiten.html"
+      },
+      {
+        "title": "同市観光案内｜地下蔵ツアーの季節別日程と試飲の代替（2026年12月15日確認）",
+        "url": "https://www.traben-trarbach.de/de/unsere-fuehrungen.html"
+      },
+      {
+        "title": "エーバーバッハ修道院｜季節別の開館時間、入場料、段差の案内（2026年12月15日確認）",
+        "url": "https://kloster-eberbach.de/de/oeffnungszeiten-und-preise"
+      },
+      {
+        "title": "エーバーバッハ修道院｜圧搾機のある地下蔵と見学順路（2026年12月15日確認）",
+        "url": "https://kloster-eberbach.de/de/vor-ort/klosterrundgang"
+      },
+      {
+        "title": "RMVの鉄道時刻表G10｜ヴィースバーデン中央駅とエルトヴィレの土曜の接続（PDF）（2026年12月15日確認）",
+        "url": "https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf"
       }
     ],
     "image": "/assets/img/events/germany-winery-tours.webp",
-    "image_alt": "夕陽に透ける白ワインのグラスと、川の蛇行に沿って広がるぶどう畑のAI生成イメージ"
+    "image_alt": "トラーベン＝トラーバッハで大きく蛇行するモーゼル川と、両岸の町並みや斜面の畑",
+    "image_caption": "② トラーベン＝トラーバッハを南から望む。川が大きくカーブする内側が、駅とエミル・フランツがあるトラーベン地区（2025年5月撮影）。",
+    "image_credit": "Carsten Steger / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "slug": "germany-kleingarten-schrebergarten",
@@ -4245,7 +4518,7 @@
       "デュッセルドルフ",
       "ケルン"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-autumn-forest-walk",
       "germany-sunday-rest-shops-closed",
@@ -4279,6 +4552,18 @@
       {
         "title": "ケルン市：市民農園のデータ",
         "url": "https://www.stadt-koeln.de/artikel/67103/index.html"
+      },
+      {
+        "title": "連邦市民農園法：第3条（区画と小屋）",
+        "url": "https://www.gesetze-im-internet.de/bkleingg/__3.html"
+      },
+      {
+        "title": "連邦市民農園法：第5条（賃料）",
+        "url": "https://www.gesetze-im-internet.de/bkleingg/__5.html"
+      },
+      {
+        "title": "デュッセルドルフ市：市民農園の借り方（2026年12月15日確認）",
+        "url": "https://www.duesseldorf.de/stadtgruen/freizeit/kleingaerten/pachten/"
       }
     ],
     "image": "/assets/img/events/germany-kleingarten-schrebergarten.webp",
@@ -4560,14 +4845,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-10-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-04-01"
     },
     "title": "ケルン大聖堂は完成までに632年かかった？｜300年以上止まった工事と、塔の上に残ったクレーン",
     "category": "季節・文化",
     "summary": "ケルン中央駅を出ると目の前にそびえるケルン大聖堂。1248年に工事が始まり、完成したのは1880年でした。工事が300年以上止まっていた理由、塔の上に残された木のクレーン、19世紀の完成を支えた市民、世界遺産と「危機遺産」の話、東方三博士の聖遺物まで紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ケルン大聖堂",
       "ケルン",
@@ -4577,7 +4862,7 @@
       "歴史",
       "NRW"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "cologne-city-guide",
       "cologne-family-trip",
@@ -4602,17 +4887,29 @@
         "url": "https://www.unesco.de/staette/koelner-dom/"
       },
       {
-        "title": "ユネスコ世界遺産センター：ケルン大聖堂",
-        "url": "https://whc.unesco.org/en/list/292/"
-      },
-      {
         "title": "ケルン大聖堂：東方三博士の聖櫃（歴史・美術史解説）",
         "url": "https://www.koelner-dom.de/kunstwerke/dreikoenigenschrein"
+      },
+      {
+        "title": "大聖堂工房の研究報告｜中断の背景と1513／14年度の会計（PDF、110頁）",
+        "url": "https://www.baslermuenster.ch/files/mbh/Dombaumeistertagung%202019.pdf#page=111"
+      },
+      {
+        "title": "ケルン大聖堂｜拝観・礼拝・塔の時間",
+        "url": "https://www.koelner-dom.de/besuchen/oeffnungszeiten"
+      },
+      {
+        "title": "ケルン大聖堂｜2026年7月以降の拝観料と入口",
+        "url": "https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-juli-2026"
+      },
+      {
+        "title": "ケルン大聖堂｜塔のチケットと入口",
+        "url": "https://tickets.koelner-dom.de/turmbesteigung"
       }
     ],
     "image": "/assets/img/events/cologne-cathedral-632-years.webp",
-    "image_alt": "夕日に照らされたドイツのゴシック様式の大聖堂の尖塔",
-    "image_caption": "AI生成の編集イメージ。夕日に照らされたドイツのゴシック様式の大聖堂の尖塔。",
+    "image_alt": "ケルン旧市街の建物の間から見える大聖堂の尖塔",
+    "image_caption": "旧市街から見上げたケルン大聖堂（2025年撮影）。",
     "image_credit": "J-Connect"
   },
   {
@@ -4633,14 +4930,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-10-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-04-01"
     },
-    "title": "ルール地方は炭鉱の街だった？｜2018年に閉じた最後の炭鉱と、世界遺産ツォルフェアアインの今",
+    "title": "ルール地方の炭鉱史｜1986年のツォルフェアアイン閉山と2018年のドイツ硬炭採掘の終わり",
     "category": "季節・文化",
-    "summary": "エッセン、ドルトムント、ボーフムなどが連なるルール地方は、かつてヨーロッパ有数の炭鉱地帯でした。1950年代の最盛期、炭鉱の危機と閉山、2018年12月に閉じたドイツ最後の炭鉱、そして世界遺産になった炭鉱ツォルフェアアインまで、ルール地方の150年を紹介します。",
+    "summary": "エッセンの世界遺産ツォルフェアアインが閉山したのは1986年。ドイツ最後の硬炭鉱は、2018年にボットロップで閉じたプロスパー・ハニエルです。二つの閉山を結ぶルール地方の産業史を、立坑の櫓や選炭場、ボタ山に残る手がかりからたどります。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ルール地方",
       "炭鉱",
@@ -4651,7 +4948,7 @@
       "歴史",
       "NRW"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "duesseldorf-city-guide",
       "nrw-nature-relax-guide",
@@ -4668,10 +4965,6 @@
         "url": "https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/"
       },
       {
-        "title": "LWL：20世紀の経済史（工業）",
-        "url": "https://www.lwl.org/westfaelische-geschichte/portal/Internet/input_felder/langDatensatz_ebene4.php?urlID=359&url_tabelle=tab_websegmente"
-      },
-      {
         "title": "ルール地域連合（RVR）：ルール地方の炭鉱との別れ",
         "url": "https://www.rvr.ruhr/news/startseite-news/news/blick-zurueck-nach-vorn-das-ruhrgebiet-verabschiedet-sich-vom-bergbau-zahlreiche-ausstellungen-und-aktionen/"
       },
@@ -4686,6 +4979,54 @@
       {
         "title": "ツォルフェアアイン：歴史",
         "url": "https://www.zollverein.de/ueber-zollverein/geschichte/"
+      },
+      {
+        "title": "LWL地理委員会｜ルール地方の炭鉱数・生産量・雇用（PDF、表61）",
+        "url": "https://www.geographische-kommission.lwl.org/media/filer_public/95/f8/95f85332-f089-4737-a817-ed5a2f36abfd/16_das_ruhrgebiet_im_19_und_20_jahrhundert.pdf#page=126"
+      },
+      {
+        "title": "ドイツ連邦大統領｜2018年12月21日、ボットロップでの演説（PDF）",
+        "url": "https://www.bundesregierung.de/resource/blob/975954/1564118/b979894c036fc1a6cbdd4f7828bb382b/144-1-bpr-steinkohleausstieg-data.pdf?download=1"
+      },
+      {
+        "title": "ルール博物館｜「Glück Auf!」の文字をあしらった楽器",
+        "url": "https://ruhrmuseum.de/museum/objektpatenschaften/vergebene-objekte/chor-lyra-metallophon-glueck-auf-hergestellt-von-joh-gottfried-dunger-erlbach-im-vogtland-anfang-20-jh"
+      },
+      {
+        "title": "ツォルフェアアイン｜選炭場の再利用",
+        "url": "https://www.zollverein.de/ueber-zollverein/aktuelle-entwicklung/bewahren-und-gestalten/"
+      },
+      {
+        "title": "ツォルフェアアイン｜交通案内",
+        "url": "https://www.zollverein.de/besuch-planen/anfahrt/"
+      },
+      {
+        "title": "ルール博物館｜常設展の順路と展示",
+        "url": "https://ruhrmuseum.de/ausstellungen/aktuell/natur-kultur-und-geschichte-des-ruhrgebiets"
+      },
+      {
+        "title": "ルール博物館｜開館日・料金・受付",
+        "url": "https://ruhrmuseum.de/besuch/informationen"
+      },
+      {
+        "title": "ボットロップ市｜ハニエルのボタ山",
+        "url": "https://www.bottrop.de/freizeit-tourismus/sehenswert/Bergarena_Halde_Haniel.php"
+      },
+      {
+        "title": "ハニエルの十字架の道｜各地点と登り口",
+        "url": "https://kreuzweghaniel.de/"
+      },
+      {
+        "title": "ドイツ鉱山博物館｜模擬坑道",
+        "url": "https://www.bergbaumuseum.de/besuch/ausstellung/anschauungsbergwerk"
+      },
+      {
+        "title": "ドイツ鉱山博物館｜ドルトムントから移した櫓",
+        "url": "https://www.bergbaumuseum.de/besuch/ausstellung/foerdergeruest"
+      },
+      {
+        "title": "ドイツ鉱山博物館｜営業日・坑道の見学条件",
+        "url": "https://www.bergbaumuseum.de/besuch"
       }
     ],
     "image": "/assets/img/events/ruhr-coal-mining-history.webp",
@@ -4711,14 +5052,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-11-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-16"
     },
-    "title": "ドアに書かれた「20*C+M+B+27」とは？｜1月6日の三賢王の日と、家々を回る子どもたち「シュテルンジンガー」",
+    "title": "ドアに書かれた「20∗C+M+B+27」とは？｜1月6日の三賢王の日と、家々を回る子どもたち「シュテルンジンガー」",
     "category": "季節・文化",
-    "summary": "年が明けると、ドイツの家のドアの上にチョークで「20*C+M+B+27」と書かれているのを見かけます。三賢王の姿をした子どもたち「シュテルンジンガー」が残していく祝福のしるしです。C+M+Bの意味、1959年から続く子どもたちの募金活動、ケルン大聖堂の三賢王の聖遺物とのつながりを紹介します。",
+    "summary": "「20*C+M+B+27」は2027年の家の祝福です。玄関に残る文字と星の読み方、シュテルンジンガーの訪問を希望するときの調べ方、ケルンの市章に冠が三つ並ぶ理由を紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "三賢王の日",
       "シュテルンジンガー",
@@ -4729,12 +5070,12 @@
       "ケルン",
       "募金"
     ],
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "cologne-cathedral-632-years",
       "saint-nicholas-day-germany",
-      "christmas-tree-origin-germany",
-      "germany-silvester-fireworks-rules"
+      "germany-silvester-fireworks-rules",
+      "christmas-tree-origin-germany"
     ],
     "city": "ドイツ全土",
     "location": "",
@@ -4742,28 +5083,36 @@
     "official_url": "https://www.sternsinger.de/sternsingen/",
     "official_sources": [
       {
-        "title": "シュテルンジンガー（子ども宣教会）：シュテルンジンガーがやってくる",
-        "url": "https://www.sternsinger.de/sternsingen/"
-      },
-      {
-        "title": "シュテルンジンガー：2027年の活動の開幕",
-        "url": "https://www.sternsinger.de/presse/pressemitteilungen/detail/sternsingerinnen-und-sternsinger-feiern-in-muenster-die-eroeffnung-ihrer-aktion-dreikoenigssingen-2027/"
-      },
-      {
-        "title": "シュテルンジンガー：2026年の募金結果",
-        "url": "https://www.sternsinger.de/sternsingen/sammelergebnis-2026/"
-      },
-      {
-        "title": "Kindermissionswerk Die Sternsinger：FAQ（2026年11月28日確認）",
+        "title": "シュテルンジンガー｜祝福の表記・訪問・参加・募金の仕組み（2026年12月15日確認）",
         "url": "https://www.sternsinger.de/sternsingen/faq/"
       },
       {
-        "title": "カトリック教会ポータル（katholisch.de）：家の祝福の歴史",
-        "url": "https://katholisch.de/artikel/42843-aelter-als-die-sternsinger-die-geschichte-der-haussegnung"
+        "title": "主催団体｜2027年の全国開幕式と活動の累計（2026年12月15日確認）",
+        "url": "https://www.sternsinger.de/presse/pressemitteilungen/detail/sternsingerinnen-und-sternsinger-feiern-in-muenster-die-eroeffnung-ihrer-aktion-dreikoenigssingen-2027/"
       },
       {
-        "title": "ドイツ・ユネスコ委員会：シュテルンジンゲン（無形文化遺産）",
+        "title": "主催団体｜2026年の募金結果（2026年12月15日確認）",
+        "url": "https://www.sternsinger.de/sternsingen/sammelergebnis-2026/"
+      },
+      {
+        "title": "ドイツ・ユネスコ委員会｜星を掲げて歌う風習（2026年12月15日確認）",
         "url": "https://www.unesco.de/staette/sternsingen/"
+      },
+      {
+        "title": "ドイツ連邦銀行｜2027年の州別祝日（PDF）（2026年12月15日確認）",
+        "url": "https://www.bundesbank.de/resource/blob/749314/d727f4a4d67d280c9d80b52c0f275e9c/472B63F073F071307366337C94F8C870/feiertage-in-deutschland-1-data.pdf"
+      },
+      {
+        "title": "ケルン大聖堂｜聖遺物の移送と大聖堂の歴史（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/erleben/geschichte"
+      },
+      {
+        "title": "ケルン大聖堂｜三賢王の聖遺物を納めた聖櫃（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/kunstwerke/dreikoenigenschrein"
+      },
+      {
+        "title": "ケルン市｜市章の冠と三賢王（PDF）（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/mediaasset/content/pdf-ob/reden/230106_rede_goldenes_buch_bundestagspr%C3%A4sidentin_bas.pdf"
       }
     ],
     "image": "/assets/img/events/three-kings-day-sternsinger.webp",
@@ -4789,14 +5138,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-10",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-10-01"
     },
     "title": "ベルリンの壁はどこにあった？｜地図で探す壁の跡と1989年11月9日の歴史",
     "category": "季節・文化",
     "summary": "ベルリンの壁は西ベルリンを約155kmにわたって囲んでいました。国境施設が残るベルナウアー通りと、壁画が続くイーストサイドギャラリーの違いを写真と断面図で紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-15",
     "tags": [
       "ベルリンの壁",
       "ベルリン",
@@ -4806,7 +5155,7 @@
       "ドイツ雑学",
       "歴史"
     ],
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "berlin-weekend-trip",
       "germany-public-holidays-by-state",
@@ -4840,6 +5189,30 @@
       {
         "title": "ベルリンの壁財団：ベルナウアー通り",
         "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/historical-site/bernauer-strasse"
+      },
+      {
+        "title": "ベルリン州｜1989年の壁の位置と資料の精度",
+        "url": "https://gdi.berlin.de/data/berlinermauer/docs/mauer.pdf"
+      },
+      {
+        "title": "ベルリン州｜当時の壁の線（WFS、DL-DE-Zero 2.0）",
+        "url": "https://gdi.berlin.de/services/wfs/berlinermauer?service=WFS&request=GetCapabilities"
+      },
+      {
+        "title": "ベルリンの壁財団｜犠牲者の集計",
+        "url": "https://www.stiftung-berliner-mauer.de/de/themen/todesopfer-berliner-mauer"
+      },
+      {
+        "title": "ベルリンの壁記念館｜開館時間・祝日・アクセス",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/information"
+      },
+      {
+        "title": "イーストサイドギャラリー｜屋外展示と案内所",
+        "url": "https://www.stiftung-berliner-mauer.de/en/east-side-gallery/visit/map-information"
+      },
+      {
+        "title": "ベルリンの壁財団｜1990年の壁画資料",
+        "url": "https://www.stiftung-berliner-mauer.de/en/east-side-gallery"
       }
     ],
     "image": "/assets/images/events/bernauer-strasse-memorial-2016.webp",
@@ -6801,7 +7174,7 @@
     "content_type": "event",
     "category": "遊び・スポーツ・家族",
     "title": "ボート・デュッセルドルフ2027｜冬の見本市会場に、海と湖の季節がやってくる",
-    "summary": "2027年1月23〜31日、デュッセルドルフで世界最大級の水上スポーツの見本市「ボート」が開かれます。1969年に始まった歴史、ヨットからダイビング、サーフィンまでのホールの楽しみ方、入場券と子ども無料の条件を紹介します。",
+    "summary": "2027年1月23〜31日、メッセ・デュッセルドルフで開催。12歳以下は入場無料です。新しいホール配置をもとに、見たい船や水上体験に近い入口と、当日参加できるプログラムの選び方を紹介します。",
     "official_sources": [
       {
         "title": "ボート・デュッセルドルフ公式サイト",
@@ -6822,18 +7195,53 @@
       {
         "title": "ボート・デュッセルドルフ：小舟からスーパーヨットまでの歴史",
         "url": "https://www.boot.de/de/Media_News/Presse/Pressematerial/Pressemeldungen/Geschichte_boot_D%C3%BCsseldorf_vom_B%C3%B6tchen_zur_Superyacht"
+      },
+      {
+        "title": "www.boot.de｜子どもの入場と家族向けプログラム",
+        "url": "https://www.boot.de/de/Programm/kinder"
+      },
+      {
+        "title": "shop.messe-duesseldorf.de｜入場条件、7.3項の保護者同伴規定",
+        "url": "https://shop.messe-duesseldorf.de/cgi-bin/bms_visit/lib/pub/tt.cgi/AGB.html?lang=1&oid=31549&ticket=g_u_e_s_t"
+      },
+      {
+        "title": "www.boot.de｜小型船舶免許の取得者向け無料券",
+        "url": "https://www.boot.de/de/Overview_Sportbootführerschein-Aktion_Neulinge_kommen_gratis_zur_boot"
+      },
+      {
+        "title": "www.boot.de｜ダイビング資格の取得者向け無料券",
+        "url": "https://www.boot.de/de/Tauchschein-Aktion_-_gratis_zur_boot_2027"
+      },
+      {
+        "title": "www.boot.de｜2027年公式会場図（PDF）",
+        "url": "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/boo2702_00003_Gelaendeplan_reduziert_297x210_RZ01.pdf?oid=77747&lang=1&ticket=g_u_e_s_t"
+      },
+      {
+        "title": "www.boot.de｜体験の予約方法",
+        "url": "https://www.boot.de/de/Programm/probiersaus"
+      },
+      {
+        "title": "www.boot.de｜公共交通と駐車場",
+        "url": "https://www.boot.de/de/Besuchen/Vorbereitung/Anreise"
+      },
+      {
+        "title": "www.messe-duesseldorf.de｜ラインバーンの路線図（PDF）",
+        "url": "https://www.messe-duesseldorf.de/Rheinbahn_Flyer_pdf"
+      },
+      {
+        "title": "www.boot.de｜2026年の開催実績（PDF）",
+        "url": "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/Web_boo2102_00044_DE.pdf?lang=1&oid=50968"
       }
     ],
     "related_articles": [
       "duesseldorf-city-guide",
-      "essen-motor-show-2026-guide",
       "family-weekend-events-nrw",
-      "christmas-markets-duesseldorf"
+      "essen-motor-show-2026-guide"
     ],
     "city": "デュッセルドルフ",
     "location": "デュッセルドルフ見本市会場",
     "event_date": "2027-01-23〜2027-01-31",
-    "next_review": "2027-01-15",
+    "next_review": "2026-12-18",
     "tags": [
       "デュッセルドルフ",
       "ボート",
@@ -6846,14 +7254,14 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-11-25",
-    "last_verified": "2026-10-30",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/events/boot-duesseldorf-2027-guide/",
     "official_url": "https://www.boot.de/",
     "image": "/assets/img/events/boot-duesseldorf-2027-guide.webp",
-    "image_alt": "屋内のボート展示会に並ぶ白いヨットと見学者のイメージ",
-    "image_caption": "AI生成の編集イメージ。屋内のボート展示会に並ぶ白いヨットと見学者のイメージ。",
-    "image_credit": "J-Connect",
+    "image_alt": "デュッセルドルフの見本市会場で天井に向かって広がる白い帆と見学者",
+    "image_caption": "屋内で帆を広げたヨットと見学者。ボート・デュッセルドルフの過去の会場（2007年1月）",
+    "image_credit": "Sir James / Wikimedia Commons / CC BY-SA 2.0 DE",
     "url": "/germany/ja/events/boot-duesseldorf-2027-guide/",
     "markdown_path": "/content/events/boot-duesseldorf-2027-guide.md",
     "image_url": "/assets/img/events/boot-duesseldorf-2027-guide.webp",
@@ -6866,8 +7274,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-30",
-      "next_review_due": "2027-01-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-18"
     }
   },
   {
@@ -6889,16 +7297,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-09",
-      "next_review_due": "2026-11-25"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-08"
     },
     "related_articles": [
       "rhineland-carnival-11-11",
       "duesseldorf-carnival-2026-27-guide",
       "cologne-city-guide",
       "nrw-public-holidays-2027",
-      "nrw-school-holidays-2026-2027",
-      "cologne-christmas-markets-2026-guide"
+      "nrw-school-holidays-2026-2027"
     ],
     "official_sources": [
       {
@@ -6956,13 +7363,77 @@
       {
         "title": "ケルン市：ケルンのカーニバルの歴史",
         "url": "https://www.stadt-koeln.de/artikel/05206/index.html"
+      },
+      {
+        "title": "www.janvonwerth.de｜ヤン・フォン・ヴェルト騎馬隊の催事案内",
+        "url": "https://www.janvonwerth.de/veranstaltungen"
+      },
+      {
+        "title": "www.koeln.de｜地区の行列の開催例（2026年）",
+        "url": "https://www.koeln.de/karneval/umzuege/ll/karnevalszuege-veedelszuege/"
+      },
+      {
+        "title": "koelnerkarneval.de｜ケルンのカーニバル用語集",
+        "url": "https://koelnerkarneval.de/glossar"
+      },
+      {
+        "title": "www.geisterzug.de｜2027年のガイスターツークと経路の発表",
+        "url": "https://www.geisterzug.de/"
+      },
+      {
+        "title": "www.geisterzug.de｜ガイスターツークへの参加ルール",
+        "url": "https://www.geisterzug.de/geisterzug/zugregeln/"
+      },
+      {
+        "title": "www.koeln.de｜2027年の行事カレンダー",
+        "url": "https://www.koeln.de/karneval/veranstaltungen-termine-karneval/"
+      },
+      {
+        "title": "www.koeln.de｜ヤンとグリートの劇と行列の時刻",
+        "url": "https://www.koeln.de/karneval/jan-und-griet/"
+      },
+      {
+        "title": "koelnisches-brauchtum.de｜日曜の行列の主催者発表",
+        "url": "https://koelnisches-brauchtum.de/schull-un-veedelszoech.html"
+      },
+      {
+        "title": "koelnerkarneval.de｜2027年2月7日の観覧席の案内",
+        "url": "https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/tribuenen-schull-un-veedelszoech-2026"
+      },
+      {
+        "title": "koelnerkarneval.de｜2027年2月8日のバラの月曜日の出発時刻",
+        "url": "https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/koelner-rosenmontagszug-2026"
+      },
+      {
+        "title": "www.koeln.de｜ヌッベルの風習と2026年の例",
+        "url": "https://www.koeln.de/karneval/nubbelverbrennung-in-koeln/"
+      },
+      {
+        "title": "www.stadt-koeln.de｜ガラス容器の規制区域図と適用日",
+        "url": "https://www.stadt-koeln.de/artikel/07227/index.html"
+      },
+      {
+        "title": "www.stadt-koeln.de｜ケルン市の道路規制",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/"
+      },
+      {
+        "title": "www.kvb.koeln｜市内交通の運行情報",
+        "url": "https://www.kvb.koeln/fahrtinfo/betriebslage/"
+      },
+      {
+        "title": "recht.nrw.de｜NRW州の祝日法第2条",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "bass.schule.nrw｜学校が日を決める休暇",
+        "url": "https://bass.schule.nrw/191.htm"
       }
     ],
     "title": "ケルンのカーニバル2026/27｜11月11日の開幕から、バラの月曜日の行列まで",
     "category": "季節行事",
-    "summary": "ケルンのカーニバル2026/27年シーズンを、11月11日（水）の開幕から2027年2月4日〜10日の街頭カーニバルまで案内。今季のモットーと三人組、女性のカーニバルの日の「ヤンとグリート」の劇、日曜の学校・地区の行列、バラの月曜日の大行列、ガラス瓶の持ち込み禁止区域と混雑する場所を公式情報から整理します。",
+    "summary": "2027年2月4日は南の城門で「ヤンとグリート」の劇、7日は学校と地区の行列、8日は風刺の山車が進むバラの月曜日。幽霊の行列はひと足早い1月30日です。日を選ぶ手がかりと、行列の時刻・交通規制の確かめ方をまとめました。",
     "published_at": "2026-10-31",
-    "last_verified": "2026-11-09",
+    "last_verified": "2026-12-15",
     "tags": [
       "カーニバル",
       "ケルン",
@@ -6973,15 +7444,15 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-11-22",
+    "updated_at": "2026-12-15",
     "city": "ケルン",
-    "location": "旧市街（ホイマルクト、アルター・マルクト）、ツュルピッヒャー通り周辺、市中心部の行列ルートなど",
-    "event_date": "2026-11-11 シーズン開始／2027-02-04〜2027-02-10 街頭カーニバル",
+    "location": "クロートヴィヒ広場、市中心部、各地区（行事ごとに異なる）",
+    "event_date": "2026-11-11 開幕／2027-01-30 幽霊の行列／2027-02-04〜2027-02-10 街頭カーニバルから灰の水曜日まで",
     "official_url": "https://koelnerkarneval.de/",
     "image": "/assets/img/events/cologne-carnival-2026-27-guide.webp",
-    "image_alt": "ケルン大聖堂の近くで華やかな衣装を着てカーニバルを祝う人々のAI生成イメージ",
-    "image_caption": "AI生成の編集イメージ。実際の2026/27年のパレードや参加者の記録写真ではありません。",
-    "image_credit": "AI-generated editorial image / J-Connect Global"
+    "image_alt": "色鮮やかな仮装の列と沿道を埋める見物客。ケルンのバラの月曜日",
+    "image_caption": "白とオレンジの隊列を迎えるケルンの街。バラの月曜日の行列（2023年）",
+    "image_credit": "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "slug": "duesseldorf-carnival-2026-27-guide",
@@ -7002,16 +7473,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-09",
-      "next_review_due": "2026-11-25"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-05"
     },
     "related_articles": [
       "rhineland-carnival-11-11",
       "cologne-carnival-2026-27-guide",
       "duesseldorf-city-guide",
       "nrw-public-holidays-2027",
-      "nrw-school-holidays-2026-2027",
-      "christmas-markets-duesseldorf"
+      "nrw-school-holidays-2026-2027"
     ],
     "official_sources": [
       {
@@ -7035,20 +7505,8 @@
         "url": "https://www.helau.cc/de/pages/zugweg"
       },
       {
-        "title": "デュッセルドルフ観光局：ホッペディッツの目覚め",
-        "url": "https://www.visitduesseldorf.de/event/hoppeditz-erwachen-f5ee3197a3"
-      },
-      {
-        "title": "デュッセルドルフ市：ホッペディッツが目覚めた（2025年）",
-        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/karneval-in-duesseldorf-der-hoppeditz-ist-erwacht-2"
-      },
-      {
         "title": "デュッセルドルフ市：カーニバル期間の旧市街のガラス禁止",
         "url": "https://www.duesseldorf.de/ordnungsamt/service/scherbenfrei/"
-      },
-      {
-        "title": "デュッセルドルフ市：ガラス容器の持ち込み禁止に関する一般処分（2026年のカーニバル）",
-        "url": "https://www.duesseldorf.de/stadtrecht/3/32/32-303"
       },
       {
         "title": "デュッセルドルフ市：ガラス禁止・仮設トイレ・リユース食器の案内（2026年）",
@@ -7057,13 +7515,89 @@
       {
         "title": "デュッセルドルフ市：70万人がバラの月曜日の行列を祝った（2026年）",
         "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/mer-bliewe-bunt-ejal-wat-kuett-700000-feierten-beim-rosenmontagszug-in-duesseldorf"
+      },
+      {
+        "title": "www.visitduesseldorf.de｜観光局のシーズン日程",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/karneval"
+      },
+      {
+        "title": "www.helau.cc｜子どもと若者の行列の審査",
+        "url": "https://www.helau.cc/de/pages/kinder-jugendumzug"
+      },
+      {
+        "title": "www.helau.cc｜子どもと若者の行列の申込条件",
+        "url": "https://www.helau.cc/de/pages/kinder-und-jugendumzug"
+      },
+      {
+        "title": "www.helau.cc｜1月7日のテレビ収録と料金",
+        "url": "https://www.helau.cc/de/ticketshop/events/30-135b50-tv-sitzung-2027"
+      },
+      {
+        "title": "www.helau.cc｜市庁舎の観覧席と料金",
+        "url": "https://www.helau.cc/de/ticketshop/events/31-d7c742-rosenmontag-tribune-2027"
+      },
+      {
+        "title": "www.helau.cc｜行列参加者への案内",
+        "url": "https://www.helau.cc/de/pages/zugteilnehmer"
+      },
+      {
+        "title": "www.visitduesseldorf.de｜2027年のバラの月曜日",
+        "url": "https://www.visitduesseldorf.de/event/rosenmontagszug-90ada89aad"
+      },
+      {
+        "title": "www.duesseldorf.de｜2027年のガラス容器の持ち込み・使用禁止と区域図（署名済み告示PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/Amt13/bekanntmachungen/2026/26_12/AV_Glasverbot_Karneval_2027_unterschrieben_web_bf.pdf"
+      },
+      {
+        "title": "www.duesseldorf.de｜2027年のガラス容器での飲み物の販売・提供制限（告示PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/Amt13/bekanntmachungen/2026/26_12/AV_Abgabe_u_Verkaufsverbot_Glas_Scan_web_bf.pdf"
+      },
+      {
+        "title": "www.rheinbahn.de｜ラインバーンの経路検索",
+        "url": "https://www.rheinbahn.de/"
+      },
+      {
+        "title": "vtmanager.duesseldorf.de｜市内の道路交通情報",
+        "url": "https://vtmanager.duesseldorf.de/info/"
+      },
+      {
+        "title": "www.visitduesseldorf.de｜公共トイレの地図",
+        "url": "https://www.visitduesseldorf.de/informieren/oeffentliche-toiletten-in-duesseldorf"
+      },
+      {
+        "title": "recht.nrw.de｜NRW州の祝日法第2条",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "bass.schule.nrw｜学校が日を決める休暇",
+        "url": "https://bass.schule.nrw/191.htm"
+      },
+      {
+        "title": "www.duesseldorf.de｜2026年11月11日の開幕報告",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/karneval-in-duesseldorf-der-hoppeditz-ist-erwacht-4"
+      },
+      {
+        "title": "www.helau.cc｜王子とヴェネツィアの歴代一覧",
+        "url": "https://www.helau.cc/de/pages/prinzenpaar-chronik"
+      },
+      {
+        "title": "www1.wdr.de｜WDRによる2026年の就任式の取材",
+        "url": "https://www1.wdr.de/nrw/duesseldorf/karneval-prinzenpaar-kuerung-duesseldorf-100.html"
+      },
+      {
+        "title": "www.helau.cc｜子どものホッペディッツの目覚め",
+        "url": "https://www.helau.cc/de/News/233,14112026-kinderhoppeditz-erwachen"
+      },
+      {
+        "title": "www.helau.cc｜カーニバルの家と博物館",
+        "url": "https://www.helau.cc/de/pages/haus-des-karnevals"
       }
     ],
     "title": "デュッセルドルフのカーニバル2026/27｜ホッペディッツの目覚めから、風刺の山車が進むバラの月曜日まで",
     "category": "季節行事",
-    "summary": "デュッセルドルフのカーニバル2026/27年シーズンを、11月11日（水）のホッペディッツの目覚めから、2027年2月4日の女性のカーニバルの日、7日のケー通りの仮装散歩、8日のバラの月曜日の行列まで案内。今季のモットーと王子・ヴェネツィアの二人組、風刺の山車、旧市街のガラス瓶禁止を公式情報から整理します。",
+    "summary": "2027年2月6日は子どもと若者の行列、7日はケーニヒスアレーの仮装散歩、8日は風刺の山車を迎えるバラの月曜日。市庁舎の観覧席、行列が通る順番、旧市街のガラス容器禁止の日時と区域を紹介します。",
     "published_at": "2026-10-31",
-    "last_verified": "2026-11-09",
+    "last_verified": "2026-12-15",
     "tags": [
       "カーニバル",
       "デュッセルドルフ",
@@ -7074,15 +7608,15 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-11-23",
+    "updated_at": "2026-12-15",
     "city": "デュッセルドルフ",
     "location": "市庁舎前のマルクト広場、旧市街、ケーニヒスアレー、市中心部の行列ルートなど",
     "event_date": "2026-11-11 ホッペディッツの目覚め／2027-02-04〜2027-02-10 街頭カーニバル",
     "official_url": "https://www.helau.cc/de/pages/veranstaltungen-3",
     "image": "/assets/img/events/duesseldorf-carnival-2026-27-guide.webp",
-    "image_alt": "2015年撮影のデュッセルドルフ・ケーニヒスアレーの子どもカーニバルの実写真",
-    "image_caption": "2015年撮影のデュッセルドルフの子どもカーニバル。2026/27年の行事や山車を撮影したものではありません。",
-    "image_credit": "Wikimedia Commons / Solches / CC BY-SA 4.0"
+    "image_alt": "海洋プラスチックごみの削減を訴える幕と青い波の山車に乗った人々",
+    "image_caption": "海のプラスチックごみをテーマにした山車。デュッセルドルフのバラの月曜日（2018年）",
+    "image_credit": "@infozentrale / Wikimedia Commons / CC0"
   },
   {
     "slug": "frankfurt-christmas-market-2026-guide",
@@ -7574,14 +8108,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_due": "2026-12-05"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-22"
     },
     "title": "NRWのアイスリンク2026/27｜デュッセルドルフ・ケルン・エッセンの期間と料金",
     "category": "遊び・スポーツ・家族",
-    "summary": "冬休みに家族で滑りたい人へ。デュッセルドルフ（11月6日〜1月10日）、ケルン旧市街、エッセンのツォルフェアアインの屋外スケートリンクを開催期間・営業時間・料金で比較します。",
+    "summary": "3会場で12月25日に滑れるのはデュッセルドルフだけ。元日はケルンとエッセンが営業します。3会場の祝日の時間と子ども料金、家族4人の貸し靴込みの総額を比べます。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-15",
     "tags": [
       "スケート",
       "家族向け",
@@ -7592,19 +8126,19 @@
       "2026年12月",
       "2027年1月"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "nrw-christmas-market-day-trips-2026",
-      "nrw-school-holidays-2026-2027",
-      "cologne-christmas-markets-2026-guide",
       "christmas-markets-duesseldorf",
+      "cologne-christmas-markets-2026-guide",
+      "nrw-school-holidays-2026-2027",
+      "nrw-christmas-market-day-trips-2026",
       "family-weekend-events-nrw",
       "nrw-christmas-opening-hours-2026"
     ],
     "content_type": "event",
     "city": "NRW",
-    "location": "ケルン旧市街ホイマルクト広場、エッセンのツォルフェアアイン炭鉱業遺産群コークス工場、デュッセルドルフのコルネリウス広場",
-    "event_date": "2026-11-06〜2027-01-10",
+    "location": "デュッセルドルフのコルネリウス広場、ケルンのホイマルクト広場、エッセンのツォルフェアアイン旧コークス工場",
+    "event_date": "2026-11-06〜2027-01-10（会場により異なる）",
     "official_url": "",
     "official_sources": [
       {
@@ -7642,6 +8176,30 @@
       {
         "title": "Kö on Ice主催者：2026/27年の開催期間・営業時間・料金",
         "url": "https://deg-winterwelt.de/"
+      },
+      {
+        "title": "deg-winterwelt.de｜ケー・オン・アイスの滑走料・貸し靴",
+        "url": "https://deg-winterwelt.de/eislaufen"
+      },
+      {
+        "title": "deg-winterwelt.de｜ケー・オン・アイスの特別営業時間",
+        "url": "https://deg-winterwelt.de/oeffnungszeiten"
+      },
+      {
+        "title": "www.zollverein.de｜ツォルフェアアインのアクセスと駐車場",
+        "url": "https://www.zollverein.de/besuch-planen/anfahrt/"
+      },
+      {
+        "title": "www.zollverein.de｜世界遺産の旧コークス工場の歴史",
+        "url": "https://www.zollverein.de/erleben/kokerei-zollverein/"
+      },
+      {
+        "title": "www.zollverein.de｜エッセンの2026/27年冬の公式パンフレット（PDF）",
+        "url": "https://www.zollverein.de/app/uploads/2026/11/Flyer-Zollverein-Eisbahn-2026-2027.pdf"
+      },
+      {
+        "title": "bass.schule.nrw｜NRW州学校省の休暇日程",
+        "url": "https://bass.schule.nrw/191.htm"
       }
     ],
     "image": "/assets/img/events/nrw-ice-rinks-winter-2026-27.webp",
@@ -8447,7 +9005,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-23",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-12-07",
     "tags": [
       "ノイス",
@@ -8677,14 +9235,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-03-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-10"
     },
     "title": "ドイツのビール醸造所見学ガイド｜デュッセルドルフのアルトとケルンのケルシュを訪ねる",
     "category": "季節・文化",
-    "summary": "旧市街のアルト5軒、ケルシュの貯蔵タンク、大聖堂前の老舗酒場、見学列車で巡るピルス工場を比較。料金、予約、アクセス、英語案内、飲まない方や子どもの参加条件から、半日のお出かけや週末旅行を選べます。",
+    "summary": "1人でアルトを飲み比べるならデュッセルドルフの城塔前へ。タンクからの試飲はケルン・カルク、酒場の舞台裏なら大聖堂前です。NRWの5つの見学を、集合場所、料金、案内言語、飲まない人や子どもの参加条件で比べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ドイツのビール",
       "醸造所見学",
@@ -8694,11 +9252,12 @@
       "ケルン",
       "NRW"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "german-beer-purity-law",
       "cologne-city-guide",
-      "duesseldorf-city-guide"
+      "duesseldorf-city-guide",
+      "germany-winery-tours"
     ],
     "city": "デュッセルドルフ・ケルンほか",
     "location": "",
@@ -8706,40 +9265,118 @@
     "official_url": "https://altbier-safari.de/faq",
     "official_sources": [
       {
-        "title": "アルトビール・サファリの料金・参加条件",
-        "url": "https://altbier-safari.de/faq"
+        "title": "アルトビール・サファリ｜5軒の名前、城塔前集合、料金と予約（2026年12月15日確認）",
+        "url": "https://altbier-safari.de/tour"
       },
       {
-        "title": "ユーリゲの見学予約",
+        "title": "ユーリゲ｜通常の団体見学と2027年の少人数向け日程（2026年12月15日確認）",
         "url": "https://uerige.de/reservierung/"
       },
       {
-        "title": "ブラウヴェルトの見学コース",
+        "title": "ユーリゲ｜所在地と年末の営業（2026年12月15日確認）",
+        "url": "https://uerige.de/kontakt/"
+      },
+      {
+        "title": "ユーリゲ｜仕込槽から冷却、貯蔵、樽詰めまで（2026年12月15日確認）",
+        "url": "https://uerige.de/brauerei/"
+      },
+      {
+        "title": "ブラウヴェルト・ケルン｜通常見学、コメディー付き、AR案内の違い（2026年12月15日確認）",
         "url": "https://www.brauwelt-koeln.de/pages/brauereifuhrungen"
       },
       {
-        "title": "ケルン観光局のフリュー見学案内",
+        "title": "ブラウヴェルト公式販売先｜2027年1月21日の回の手数料、言語、受付、最少催行人数（2026年12月15日確認）",
+        "url": "https://t.rausgegangen.de/tickets/brauereibesichtigung-brauwelt-koln-282"
+      },
+      {
+        "title": "ブラウヴェルト｜直売所の入口と営業時間（2026年12月15日確認）",
+        "url": "https://www.brauwelt-koeln.de/pages/oeffnungszeiten"
+      },
+      {
+        "title": "ブラウヴェルト｜所在地、最寄り停留所と問い合わせ先（2026年12月15日確認）",
+        "url": "https://www.brauwelt-koeln.de/pages/reservieren"
+      },
+      {
+        "title": "ケルン交通局（KVB）｜1番の停留所順（2026年12月15日確認）",
+        "url": "https://kvb.koeln/haltestellen/showline/512/1/"
+      },
+      {
+        "title": "KVB｜9番の停留所順（2026年12月15日確認）",
+        "url": "https://kvb.koeln/haltestellen/showline/512/9/"
+      },
+      {
+        "title": "ブラウヴェルト｜ジュンナーの仕込み、開放発酵とろ過（2026年12月15日確認）",
+        "url": "https://www.brauwelt-koeln.de/pages/brauerei"
+      },
+      {
+        "title": "ミューレン・ケルシュ｜団体向けの見学案内と英語のリクエスト（2026年12月15日確認）",
+        "url": "https://muehlenkoelsch.de/erleben/brauereifuehrung/"
+      },
+      {
+        "title": "フリュー直営案内｜集合場所、予約期限と定員（2026年12月15日確認）",
+        "url": "https://www.frueh-gastronomie.de/news-und-events/artikel/fruehs-brauhaus-tour.html"
+      },
+      {
+        "title": "フリュー申込書｜曜日別の時間枠と試飲の容量（PDF）（2026年12月15日確認）",
+        "url": "https://www.frueh-gastronomie.de/fileadmin/user_upload/BRAUHAUS-TOUR_Buchungsformular.pdf"
+      },
+      {
+        "title": "ケルン観光局｜フリューの施設所在地と見学内容（2026年12月15日確認）",
         "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/fruehs-brauhaus-tour"
       },
       {
-        "title": "ヴァルシュタイナーの来場案内",
+        "title": "ケルン観光局｜グラス、給仕、コースターの合図（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/essen-trinken/brauhaeuser"
+      },
+      {
+        "title": "ヴァルシュタイナー・ヴェルト｜見学列車、充填設備の休止日、年齢別料金（2026年12月15日確認）",
         "url": "https://warsteiner-welt.de/brauereibesichtigung/"
       },
       {
-        "title": "ドイツ醸造者連盟の地域別解説",
-        "url": "https://brauer-bund.de/biervielfalt/bierstile-in-deutschland/bierregionen/"
+        "title": "ヴァルシュタイナー・ヴェルト｜来場経路、駐車場と構内図（2026年12月15日確認）",
+        "url": "https://warsteiner-welt.de/kontakt/"
       },
       {
-        "title": "フランケン醸造博物館",
+        "title": "ドイツ醸造者連盟｜アルトの麦芽とホップの香り（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/bier/alt/"
+      },
+      {
+        "title": "ドイツ醸造者連盟｜ビールの種類と香り（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/biervielfalt/bierstile-in-deutschland/"
+      },
+      {
+        "title": "ドイツ醸造者連盟｜バンベルクのラオホビア（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/bier/rauchbier/"
+      },
+      {
+        "title": "ドイツ醸造者連盟｜ベルリーナー・ヴァイセ（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/bier/berliner-weisse/"
+      },
+      {
+        "title": "ヴァイエンシュテファン州立醸造所｜英語回、事前予約と同伴条件（2026年12月15日確認）",
+        "url": "https://www.weihenstephaner.de/en/our-brewery/brewery-tour"
+      },
+      {
+        "title": "同醸造所のドイツ語案内｜管理棟入口、靴と階段（2026年12月15日確認）",
+        "url": "https://www.weihenstephaner.de/unsere-brauerei/brauereifuehrung"
+      },
+      {
+        "title": "フランケン醸造博物館｜開館期、料金、冬季休館（2026年12月15日確認）",
+        "url": "https://brauereimuseum.de/"
+      },
+      {
+        "title": "フランケン醸造博物館｜5フロアの館内ツアーと追加の試飲（2026年12月15日確認）",
         "url": "https://brauereimuseum.de/fuehrungen/"
       },
       {
-        "title": "ヴァイエンシュテファン州立醸造所",
-        "url": "https://www.weihenstephaner.de/en/our-brewery/brewery-tour"
+        "title": "ドイツ醸造者連盟｜ピルスのホップと色（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/bier/pils/"
       }
     ],
     "image": "/assets/img/events/germany-brewery-tours-altbier-koelsch.webp",
-    "image_alt": "木樽の注ぎ口のそばに並ぶ、濃い琥珀色のアルトと淡い金色のケルシュのイメージ"
+    "image_alt": "ケルン・カルクの仕込室に並ぶ銅色の釜と青いタイルの仕切り",
+    "image_caption": "③ ケルン・カルクのジュンナー醸造所の仕込室（2013年2月撮影）。現在のブラウヴェルトの敷地にある歴史的な設備。",
+    "image_credit": "M. Pfeiffer (Gordito1869) / Wikimedia Commons / CC BY 3.0"
   },
   {
     "id": "E042",
@@ -9662,15 +10299,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（主催者・自治体の2027年開催案内と予約条件を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-04"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-05"
     },
     "title": "2027年に体験したいドイツのイベント12選｜開催日・子連れの楽しみ方・予約時期",
     "category": "季節行事",
-    "summary": "2027年のドイツで行きたいイベント12選。デュッセルドルフの日本デー、ルール地方の国際園芸博、カッセルのドクメンタ、ミュンヘンのオクトーバーフェストなど、主催者発表をもとに開催日、一般公開日、入場料、家族向けの見どころと予約時期を比較します。",
+    "summary": "2027年のドイツのイベント12選。NRWから日帰りで行ける日本デーとルール国際園芸博、宿を早めに探したいハンブルクとライプツィヒ、詳細発表を待てる文化財公開の日。開催日、家族の料金、予約時期を比較します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/events/germany-events-2027/",
     "tags": [
       "ドイツ イベント 2027",
@@ -9680,7 +10317,7 @@
       "NRW",
       "年間カレンダー"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "duesseldorf-carnival-2026-27-guide",
       "japan-day-duesseldorf",
@@ -9744,9 +10381,10 @@
       }
     ],
     "image": "/assets/img/events/germany-events-2027-photo-20261202.webp",
-    "image_alt": "ドイツの街の広場で屋外イベントと食事を楽しむ家族のイメージ",
-    "image_caption": "AI生成の編集イメージ。ドイツの街の広場で屋外イベントと食事を楽しむ家族のイメージ。",
-    "image_credit": "J-Connect"
+    "image_alt": "ハンブルク港の誕生祭で、帆船と小型船がエルベ川を進む",
+    "image_caption": "ハンブルク港の誕生祭での入港パレード（2015年5月8日）。写真は過去のもので、2027年は5月6日午後の予定です。",
+    "image_credit": "Michael Krahe / Wikimedia Commons / CC BY-SA 4.0",
+    "image_url": "/assets/img/events/germany-events-2027-photo-20261202.webp"
   },
   {
     "slug": "barbara-branches-germany",

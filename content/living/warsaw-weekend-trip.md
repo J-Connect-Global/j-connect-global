@@ -8,7 +8,7 @@ summary: "ワルシャワを、破壊と再建、王都、蜂起、ユダヤ人�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-11-30"
+updated_at: "2026-12-15"
 last_verified: "2026-07-19"
 next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/warsaw-weekend-trip/"
@@ -24,7 +24,11 @@ official_sources:
     url: "https://go2warsaw.pl/en/getting-around-warsaw/"
   - title: "Royal Castle - Architectural accessibility"
     url: "https://zamek-krolewski.pl/en/strona/accessibility/2508-description-architectural-accessibility-royal-castle"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+  - title: "POLIN：開館・最終入場・見学案内（2026年12月15日確認）"
+    url: "https://polin.pl/en/planning-your-visit/basic-information"
+image: "/assets/images/living/warsaw-old-town-market-houses-editorial-photo.webp"
+image_alt: "ワルシャワ旧市街の広場に並ぶ色彩豊かな家屋"
+image_caption: "ワルシャワ旧市街市場広場の建物｜J-Connect編集部撮影"
 ---
 
 # ワルシャワ1泊2日｜旧市街・王の道・ヴィスワ川をつなぐ週末旅
@@ -37,6 +41,16 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 中央駅の東側に文化科学宮殿があり、さらに北東へ進むと王の道と旧市街です。王の道を南へたどると宮殿や大学、ワジェンキ公園へ続き、旧市街の東側にはヴィスワ川があります。初日は破壊と再建、二日目は記憶と今の暮らしに分けます。
 
+| 日程 | 基本ルート | 見学の選び方 |
+| --- | --- | --- |
+| 1日目 | 旧市街市場広場 → 王城 → 王の道 | 王城の内部を見たら王の道は大学周辺まででも十分 |
+| 2日目・A | POLIN → ヴィスワ川 | ユダヤ人の生活史を中心にする。博物館への移動は別に確認 |
+| 2日目・B | ワルシャワ蜂起博物館 → ヴィスワ川 | 1944年の蜂起が主目的。川へは公共交通も利用 |
+
+**博物館は一館に絞る**
+
+POLINの公式案内では、常設展の最終入場は閉館の2時間前です。日本語の音声ガイドも案内されています。休日の開館時間や臨時休館は日によって異なるので、予約時に確認し、展示後に休憩する余裕を取ります。
+
 ## 旧市街は「古さ」ではなく再建の意思を見る
 
 ワルシャワ旧市街の建物の多くは、第二次世界大戦でほぼ完全に破壊された後、歴史資料、絵画、写真、住民の記憶をもとに再建されました。世界遺産として評価されたのも、無傷の中世都市だからではなく、意図的な破壊に対して文化を回復した例だからです。
@@ -44,8 +58,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 広場の外壁は調和して見えますが、どの時代の姿を復元するか、戦後の住宅機能をどう入れるかという選択がありました。外観だけを「本物か偽物か」で分けず、再建が生存と国家再生の象徴だったことを見ると、街並みの意味が変わります。
 
 王城も同様に、市民の寄付や保存された部材を使って再建されました。内部では王の美術だけでなく、失われた建物を取り戻す過程そのものが展示の一部です。
-
-![ワルシャワ旧市街の広場に並ぶ色彩豊かな家屋](/assets/images/living/warsaw-old-town-market-houses-editorial-photo.webp "ワルシャワ旧市街市場広場の建物（撮影：J-Connect編集部）")
 
 ![旧市街の赤レンガの城壁と再建された家並み](/assets/images/living/barbican-walls-houses-editorial-photo.webp "旧市街の赤レンガの城壁と再建された家並み（撮影：J-Connect編集部）")
 
@@ -64,6 +76,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 戦前のワルシャワには、世界でも大きなユダヤ人社会がありました。宗教、学校、新聞、演劇、政党、商業が活発で、単一の文化ではなく多様な立場を持つ人々が暮らしていました。
 
 ポーランド・ユダヤ人歴史博物館は、ホロコーストだけでなく千年にわたる生活、交流、対立、創造を伝えます。犠牲者としてだけでなく、市民、作家、商人、子どもとして生きた人々を見ることで、失われた都市の大きさを想像できます。
+
+![POLINポーランド・ユダヤ人歴史博物館の外観](/assets/images/living/warsaw-polin-museum-exterior-2017-commons.webp "夕暮れのPOLIN博物館の外観（2017年撮影）")
+
+![POLIN博物館のファサードの細部](/assets/images/living/warsaw-polin-museum-facade-2022-commons.webp "POLIN博物館のガラスと金属のファサード（2022年撮影）")
 
 旧ゲットーの範囲には現在の住宅や道路があり、痕跡は断片的です。記念板や境界表示を探すと、日常の街の下に別の都市が重なることが分かります。住民の生活空間であることに配慮し、追悼の場では静かに過ごします。
 

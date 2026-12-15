@@ -1,3 +1,4 @@
+import { getTravelAtlas, renderTravelAtlas } from './travel-atlases.mjs';
 import fs from 'node:fs';
 import { imageInfo } from './image-asset-budget.mjs';
 import { headerNavigation, headerNewsLabels, headerNewsTopic, isTravelUrl } from './header-navigation.mjs';
@@ -480,9 +481,13 @@ function writeArticlePage(type, item, allItems, conversations) {
   };
   const html = renderArticlePage(type, item, bodyHtml, allItems, marketAppendix);
   writeText(publicPath, html);
-  if (item.slug === COLOGNE_MARKET_GUIDE) {
-    writeText('assets/data/cologne-venue-galleries-ja.json', JSON.stringify(context.venueGalleries, null, 2) + '\n');
+  if (context.venueGalleries.length) {
+    writeText(`assets/data/${marketGalleryAsset(item.slug)}-ja.json`, JSON.stringify(context.venueGalleries, null, 2) + '\n');
   }
+}
+
+function marketGalleryAsset(slug) {
+  return slug === COLOGNE_MARKET_GUIDE ? 'cologne-venue-galleries' : `${slug}-venue-galleries`;
 }
 
 function renderArticlePage(type, item, bodyHtml, allItems, marketAppendix) {
@@ -525,7 +530,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-photo-credits">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${nationalChristmasAtlas ? '20261214-card-views' : christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? `\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css${nationalChristmasAtlas ? '?v=20261214-card-views' : ''}">` : ''}
+  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) || getTravelAtlas(item.slug) ? `\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css${nationalChristmasAtlas ? '?v=20261214-card-views' : ''}">` : ''}${getTravelAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/travel-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
@@ -1170,7 +1175,7 @@ function markdownToHtml(markdown, context) {
         html.push(`<span id="${escapeAttribute(previousBudgetId)}" class="christmas-atlas-legacy-anchor"></span>`);
       }
 
-      let classAttribute = context.item.slug === 'berlin-weekend-trip' && /^公式情報/.test(headingText)
+      let classAttribute = (context.item.slug === 'berlin-weekend-trip' || SHOPPING_REPORTS.has(context.item.slug)) && /^公式情報/.test(headingText)
         ? ' class="official-source-section"'
         : '';
       if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
@@ -1200,12 +1205,17 @@ function markdownToHtml(markdown, context) {
           headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
         }
       }
-      if (headingParts.mapHref) {
+      const travelStop = getTravelAtlas(context.item.slug)?.stops.find(stop => stop.anchor === headingId);
+      if (travelStop && context.item.slug === 'duesseldorf-weekend-trips') {
+        headingContent = `<span class="christmas-atlas-number travel-spot-number" aria-hidden="true">${travelStop.number}</span><span>${headingContent}</span>`;
+      }
+      const travelMapHref = headingParts.mapHref;
+      if (travelMapHref) {
         classAttribute = classAttribute
           ? classAttribute.replace(/"$/, ' article-heading-with-map"')
           : ' class="article-heading-with-map"';
         const labelId = `${headingId}-label`;
-        headingContent = `<span class="article-heading-label" id="${escapeAttribute(labelId)}">${headingContent}</span>${renderArticleMapLink(headingParts.mapHref, labelId)}`;
+        headingContent = `<span class="article-heading-label" id="${escapeAttribute(labelId)}">${headingContent}</span>${renderArticleMapLink(travelMapHref, labelId)}`;
       }
       html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${headingContent}</h${level}>`);
       index += 1;
@@ -1218,12 +1228,12 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    if (context.item.slug === COLOGNE_MARKET_GUIDE && trimmed === ':::cologne-venue-gallery') {
+    if ((christmasCities.has(context.item.slug) || context.item.slug === 'duesseldorf-weekend-trips') && [':::market-venue-gallery', ':::cologne-venue-gallery'].includes(trimmed)) {
       const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
-      if (end < 0) throw new Error('Unclosed Cologne venue gallery.');
+      if (end < 0) throw new Error(`Unclosed venue gallery in ${context.item.slug}.`);
       const photos = lines.slice(index + 1, end).filter(line => line.trim()).map(line => parseInlineArticleImage(line.trim()));
-      if (photos.length < 2 || photos.some(photo => !photo || !renderArticlePhotoCredit(photo[2]))) {
-        throw new Error('A Cologne venue gallery needs a lead and credited supporting photos.');
+      if (photos.length < 2 || photos.some(photo => !photo || !(renderArticlePhotoCredit(photo[2]) || isEditorialPhotoCaption(photo[3])))) {
+        throw new Error(`A venue gallery in ${context.item.slug} needs a lead and credited supporting photos.`);
       }
       const [lead, ...supporting] = photos;
       const previews = supporting.map((photo, position) => renderInlineArticleFigure(photo, context, 'thumbnail', {
@@ -1233,7 +1243,10 @@ function markdownToHtml(markdown, context) {
       const galleryIndex = context.venueGalleries.push(`<div class="cologne-gallery-previews">
 ${previews.join('\n')}
 </div>`) - 1;
-      html.push(`<div data-article-gallery="${galleryIndex}">
+      const galleryAsset = marketGalleryAsset(context.item.slug);
+      // Older cached viewers only know numeric keys in the Cologne gallery.
+      const galleryKey = context.item.slug === COLOGNE_MARKET_GUIDE ? galleryIndex : `${galleryAsset}:${galleryIndex}`;
+      html.push(`<div data-article-gallery="${galleryKey}" data-gallery-asset="${galleryAsset}">
 ${renderInlineArticleFigure(lead, context)}
 </div>`);
       index = end + 1;
@@ -1329,6 +1342,14 @@ ${indent(routes.join('\n'), 2)}
       const illustration = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
       html.push(renderMarketMap(illustration, christmasCities.get(context.item.slug)));
       index = end + 1;
+      continue;
+    }
+
+    if (trimmed === ':::travel-atlas-map') {
+      const travelAtlas = getTravelAtlas(context.item.slug);
+      if (!travelAtlas) throw new Error('Missing travel atlas: ' + context.item.slug);
+      html.push(renderTravelAtlas(travelAtlas, escapeAttribute));
+      index += 1;
       continue;
     }
 
@@ -2069,6 +2090,7 @@ function isBlockStart(lines, index) {
     || /^\s*\d+\.\s+/.test(lines[index])
     || trimmed === ':::article-info'
     || trimmed === ':::photo-gallery'
+    || trimmed === ':::travel-atlas-map'
     || /^:::(?:article-cards? |market-(?:schedule|map|faq)$)/.test(trimmed)
     || isBirdGridStart(lines, index)
     || isBreadGridStart(lines, index)
@@ -2431,12 +2453,28 @@ function renderLetterToolCta(type, item) {
 </aside>`;
 }
 
+// Product guides keep the source list in the reviewed Markdown and
+// ask about in-store observations rather than administrative procedures.
+const SHOPPING_REPORTS = new Set([
+  'nrw-winter-outlet-shopping',
+  'germany-year-end-sale-shopping',
+  'dm-action-year-end-cleaning',
+  'dm-rossmann-winter-essentials',
+]);
+
 // Articles written to the 2026-11 standard ask readers for their own records
 // (plan chapter 6, "読者の体験を集める"). The contact form is prefilled.
 function renderExperienceInvite(type, item) {
   if (type !== 'living' || !item.article_standard) return '';
   const pageUrl = absoluteUrl(item.canonical_url || item.url);
   const href = `/germany/ja/contact/?type=experience&page=${encodeURIComponent(pageUrl)}`;
+  if (SHOPPING_REPORTS.has(item.slug)) {
+    return `<aside class="article-experience-invite" aria-label="体験談の募集">
+  <p class="article-experience-invite__title">お店で気づいたことを教えてください</p>
+  <p>どの街で、いつ、どんな商品や表示を見かけましたか。個人が特定されない形で記事に紹介することがあります。お名前とメールアドレスは連絡にだけ使い、掲載しません。</p>
+  <p><a class="jc-button" href="${escapeAttribute(href)}">体験を送る</a></p>
+</aside>`;
+  }
   return `<aside class="article-experience-invite" aria-label="体験談の募集">
   <p class="article-experience-invite__title">この手続きの体験を教えてください</p>
   <p>地域（例：デュッセルドルフ近郊）と時期、何を聞き、何と回答され、何日かかったかだけで十分です。いただいた体験は、個人が分からない形で記事に追加することがあります。お名前とメールアドレスは連絡にだけ使い、掲載しません。</p>
@@ -2445,6 +2483,11 @@ function renderExperienceInvite(type, item) {
 }
 
 function renderDisclaimer(item) {
+  if (SHOPPING_REPORTS.has(item.slug)) {
+    return `<div class="article-disclaimer">
+  価格や在庫、営業時間は店舗や時期によって変わります。購入前に店頭の表示と商品のラベルをご確認ください。
+</div>`;
+  }
   if (item.disclaimer_type === 'tourism' && item.slug === 'berlin-weekend-trip') {
     return `<div class="article-disclaimer">
   観光スポットの開館時間、チケット、展示、交通機関の運行、ストライキ、工事、イベントによる閉鎖、天候条件は変わることがあります。出発前に公式情報を確認してください。
@@ -2603,7 +2646,7 @@ function renderArticleReferences(item, allItems, marketAppendix) {
 
   const sections = [];
   const markdownSource = stripFrontMatter(item.markdown || '');
-  const markdownHasOfficialSources = item.slug === 'berlin-weekend-trip' && /^##\s+公式情報/m.test(markdownSource);
+  const markdownHasOfficialSources = (item.slug === 'berlin-weekend-trip' || SHOPPING_REPORTS.has(item.slug)) && /^##\s+公式情報/m.test(markdownSource);
   if (sourceLinks.length && !markdownHasOfficialSources) {
     sections.push(`<section class="related-section official-source-section">
   <h3>公式情報・参考ソース</h3>

@@ -1,6 +1,10 @@
 {
+  "/germany/ja/events/columns/german-bread-culture/": {},
+  "/germany/ja/living/nrw-family-day-trips/": {},
+  "/germany/ja/living/duesseldorf-weekend-trips/": {
+    "atlas": true
+  },
   "/germany/ja/living/nrw-winter-scenic-day-trips/": {
-    "map": "/assets/images/living/nrw-winter-scenic-day-trips-guide-map-v2.webp",
     "sources": [
       "https://www.landschaftspark.de/besucherinformationen/anfahrt/",
       "https://commons.wikimedia.org/wiki/Category:Railway_station_K%C3%B6nigswinter_Drachenfelsbahn",
@@ -13,7 +17,8 @@
       "ドラッヘンフェルス-登山鉄道でライン川を見晴らす": "2-ドラッヘンフェルス-登山鉄道でライン川を見晴らす",
       "アイフェル国立公園-森の先にルール湖が広がるヒルシュライ": "3-アイフェル国立公園-森を歩いてヒルシュライからルール湖を望む",
       "カーラー-アステン-雪が降った日に訪ねたいザウアーラントの高原": "4-カーラー-アステン-山頂の雪と視界を確かめて高原へ"
-    }
+    },
+    "atlas": true
   },
   "/germany/ja/living/duesseldorf-family-trip/": {
     "map": "/assets/images/living/duesseldorf-family-trip-guide-map-v2.webp",
@@ -34,6 +39,755 @@
       "動物園は-珍しい動物-だけを見ない": "2-ケルン動物園-泳ぎ方を見比べるなら午前中に",
       "市立博物館で日常から歴史へ入る": "3-ケルン市立博物館-模型と絵で違う大聖堂の形",
       "日本語話者が感じるケルンの多文化性": "子どもの目線で見るケルン"
+    }
+  },
+  "/germany/ja/events/columns/cologne-cathedral-632-years/": {
+    "aliases": {
+      "1248年-工事が始まった": "塔より先に-人々が目指した東の内陣",
+      "300年以上止まった工事": "工事費の約84-を支えた寄付集め",
+      "1842年-工事が再び始まる": "市民が集めた完成資金と-鉄で組んだ屋根",
+      "世界遺産と-危機遺産": "ライン川を渡ると分かる-危機遺産-の理由",
+      "完成-しても-工事は終わらない": "完成後も続く工房の仕事",
+      "大聖堂を訪ねるときは": "見学するなら-入口は目的別に",
+      "参考情報-2026年10月29日参照": "見学するなら-入口は目的別に"
+    }
+  },
+  "/germany/ja/events/columns/three-kings-day-sternsinger/": {
+    "aliases": {
+      "参考情報-2026年10月29日参照": "ケルン大聖堂と三賢王"
+    }
+  },
+  "/germany/ja/events/columns/rhineland-carnival-11-11/": {
+    "aliases": {
+      "11-は道化の数": "なぜ-11-が並ぶ-道化の数と11人委員会",
+      "11月11日と-クリスマス前の断食": "なぜ11月-クリスマス前にもあった断食",
+      "ケルン-1823年に生まれた-整えられたカーニバル": "同じ11時11分-二つの街の幕開け",
+      "デュッセルドルフ-マスタードの壺から目覚める道化": "同じ11時11分-二つの街の幕開け",
+      "アラーフ-と-ヘラウ-どこで何と言う": "同じ11時11分-二つの街の幕開け",
+      "2026-27年シーズンの主な日程": "2026-27年の暦-11月の開幕から2月の大行列まで",
+      "初めて行く人へ": "初めて見に行くなら-時刻の隣の言葉に注目",
+      "参考情報-2026年10月26日参照": "初めて見に行くなら-時刻の隣の言葉に注目"
+    }
+  },
+  "/germany/ja/events/columns/germany-cash-payment-habits/": {
+    "aliases": {
+      "2025年-初めて-現金なし-が半分を超えた": "支払い100件のうち-現金が45件-現金以外が55件",
+      "スマートフォン決済が-変化を引っぱっている": "スマホ決済が増えたのはどんな買い物",
+      "それでも現金が選ばれる理由": "現金を残したい人と-現金で払いたい人",
+      "ドイツの-カード-は-主にデビットカード": "カード可-の先に-手持ちのカードのロゴを探す",
+      "暮らしで困らないためのコツ": "店頭で現金が使えたのは94-現金以外は86",
+      "参考情報-2026年10月27日参照": "スマホ決済が増えたのはどんな買い物"
+    }
+  },
+  "/germany/ja/events/columns/ruhr-coal-mining-history/": {
+    "map": "/assets/images/events/ruhr-coal-mining-history-guide-map-v2.webp",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/Category:Zollverein_Coal_Mine_industrial_complex",
+      "https://commons.wikimedia.org/wiki/Category:Halde_Haniel",
+      "https://commons.wikimedia.org/wiki/Category:Deutsches_Bergbau-Museum_Bochum"
+    ],
+    "aliases": {
+      "石炭が-ルール地方をつくった": "炭鉱が育てた-いくつもの街",
+      "1958年-炭鉱の危機が始まる": "1958年-休みになったシフト",
+      "2018年12月21日-最後の炭鉱が閉じる": "2018年-ボットロップで最後の硬炭を迎える",
+      "世界遺産になった炭鉱-ツォルフェアアイン": "1-エッセン-石炭が通った道を下る",
+      "炭鉱の街を歩いてみる": "ルール地方の三つの見学先",
+      "参考情報-2026年10月29日参照": "ルール地方の三つの見学先"
+    }
+  },
+  "/germany/ja/living/germany-new-year-family-trips/": {
+    "map": "/assets/images/living/germany-new-year-family-trips-guide-map-v2.webp",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Phantasialand",
+      "https://de.wikipedia.org/wiki/Allwetterzoo_M%C3%BCnster",
+      "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+    ],
+    "aliases": {
+      "冬休みはいつ-3都市の大晦日-元日を比較": "大晦日と元日の営業早見表-最終入場は何時",
+      "ブリュールとケルン-光に包まれる大晦日-夜は早めに宿へ": "1-ブリュールとケルン-遊園地の明かりをゆっくり見るなら30日",
+      "ミュンスター-大晦日は昼まで-元日は熱帯館もゆっくり": "2-ミュンスター-動物舎が閉まるのは大晦日12時30分-元日16時30分",
+      "ハンブルク-模型空港を旅の中心にした2泊3日": "3-ハンブルク-模型空港の離陸を間近で見る2泊3日",
+      "年越し当日に困らない予約チェック": "年越しの予約チェック-夕食と帰りの便から決める"
+    }
+  },
+  "/germany/ja/events/nrw-ice-rinks-winter-2026-27/": {
+    "map": "/assets/images/events/nrw-ice-rinks-winter-2026-27-guide-map-v2.webp",
+    "sources": [
+      "https://www.visitduesseldorf.de/attraktionen/eisbahn-koe-on-ice-2900b3b21a",
+      "https://commons.wikimedia.org/wiki/Category:Reiterstandbild_Friedrich_Wilhelm_III_in_Köln",
+      "https://www.zollverein.de/erleben/zollverein-eisbahn/"
+    ],
+    "aliases": {
+      "リンクが立つ-場所-が-冬の思い出になる": "3会場の開催期間と料金-家族4人で靴を借りるといくら",
+      "ケルン-小人の伝説が息づく旧市街で-騎馬像の周りを滑る": "2-ケルン-ホイマルクト広場の騎馬像をひと回り",
+      "エッセン-世界遺産の炉の横を-150メートル滑る": "3-エッセン-世界遺産のコークス炉に沿って滑る150m",
+      "デュッセルドルフ-ケーの端で滑る-ケー-オン-アイス": "1-デュッセルドルフ-並木道の先-噴水を囲むケー-オン-アイス",
+      "国境を越えるなら-屋根付きのリンクも": "冬休みのいつ滑る-クリスマスと年末年始の営業時間",
+      "誰に-どこが向いている": "3会場の開催期間と料金-家族4人で靴を借りるといくら",
+      "公式情報の確認ポイント": "冬休みのいつ滑る-クリスマスと年末年始の営業時間",
+      "冬の街の-もう一つの楽しみ方": "冬休みのいつ滑る-クリスマスと年末年始の営業時間"
+    }
+  },
+  "/germany/ja/living/cologne-city-guide/": {
+    "map": "/assets/images/living/cologne-city-guide-guide-map-v2.webp",
+    "aliases": {
+      "大聖堂が街の尺度を決める": "2-ケルン大聖堂-西正面の彫刻からローマの北門へ",
+      "ローマ都市から中世の交易都市へ": "3-旧市場-時計の下で舌を出すのは誰",
+      "旧市街は-古いもの-だけではない": "4-魚市場と川辺-大聖マルティン教会を二枚の写真で見比べる",
+      "ライン川の対岸から街を見る": "7-ドイツ地区の大階段-夕暮れの旧市街を眺める",
+      "ビールと食堂から知るケルン気質": "食堂でひと休み-ケルシュのグラスとコースター",
+      "半日と一日の違い": "位置関係と基本ルート",
+      "交通-見学で必要なこと": "出発前に確認する荷物と休館日"
+    }
+  },
+  "/germany/ja/living/duesseldorf-city-guide/": {
+    "map": "/assets/images/living/duesseldorf-city-guide-guide-map-v2.webp",
+    "aliases": {
+      "日本人街は戦後の経済交流から生まれた": "2-日本人街-カタカナの通り名と二つの書店",
+      "ケーニヒスアレーは都市計画を見る場所": "4-ケーニヒスアレー-噴水から並木を見通す",
+      "旧市街は-世界一長いバー-以上のもの": "5-旧市街-マルクト広場で二つの塔を見分ける",
+      "ライン川の遊歩道が街を水辺へ戻した": "7-ライン川の遊歩道-時計に似た水位計まで",
+      "日本とのつながりを一日でどう見るか": "2-日本人街-カタカナの通り名と二つの書店",
+      "半日か一日か": "位置関係と基本ルート",
+      "交通-営業情報で必要なこと": "中央駅に戻る前に-路線と段差の確認"
+    }
+  },
+  "/germany/ja/living/aachen-day-trip/": {
+    "map": "/assets/images/living/aachen-day-trip-guide-map-v2.webp",
+    "aliases": {
+      "何時に大聖堂へ行く": "大聖堂は何時に見学できる",
+      "アーヘンはなぜ-皇帝の街-なのか": "3-アーヘン大聖堂-八角堂から東の窓へ目を移す",
+      "大聖堂は八角形の空間から見る": "3-アーヘン大聖堂-八角堂から東の窓へ目を移す",
+      "広場と市庁舎が示す-市民の側の歴史": "5-市庁舎とマルクト広場-石像の中にオットー1世を探す",
+      "温泉は都市名より古い記憶": "2-エリーゼンブルンネン-列柱の奥で温泉の香りに気づく",
+      "名物菓子プリンテンから交易を見る": "プリンテンは硬めと軟らかめを食べ比べる",
+      "日帰りで歩くなら-物語の順に": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "出発前と当日朝の確認-ツアーの集合場所と宝物館の入口"
+    }
+  },
+  "/germany/ja/living/rhine-river-relax-guide/": {
+    "sources": [
+      "https://www.openstreetmap.org/node/2399559029",
+      "https://www.openstreetmap.org/way/4532022",
+      "https://www.openstreetmap.org/way/635092846",
+      "https://www.openstreetmap.org/node/60621698",
+      "https://www.openstreetmap.org/node/313205175",
+      "https://www.openstreetmap.org/node/1508531808",
+      "https://www.openstreetmap.org/node/3547509367",
+      "https://www.openstreetmap.org/node/3547509368"
+    ],
+    "map": "/assets/images/living/rhine-river-relax-guide-guide-map-v3.webp",
+    "aliases": {
+      "冬の行き先と帰り方を決める": "位置関係と基本ルート",
+      "ライン川は境界であり-道でもあった": "城-石垣-貨物船-いま見えている風景の由来",
+      "都市の河岸は市民の居間になった": "1-3-ケルン半日-大聖堂から魚市の広場へ",
+      "ジーベンゲビルゲで伝説と国民像を見る": "城-石垣-貨物船-いま見えている風景の由来",
+      "ワインの斜面は人が維持する文化景観": "城-石垣-貨物船-いま見えている風景の由来",
+      "ロマン主義がつくったラインのイメージ": "城-石垣-貨物船-いま見えている風景の由来",
+      "今も働く川と気候の変化": "城-石垣-貨物船-いま見えている風景の由来",
+      "一日なら-一つのラインを選ぶ": "位置関係と基本ルート",
+      "交通-運航で必要なこと": "出発前に-運休や川沿いの通行止めがあったら"
+    }
+  },
+  "/germany/ja/living/nrw-nature-relax-guide/": {
+    "map": "/assets/images/living/nrw-nature-relax-guide-guide-map-v2.webp",
+    "aliases": {
+      "1-都市公園で見る-つくられた自然": "1-グルーガ公園-植物園の周回路に近い入口へ",
+      "2-採掘跡の湖が市民の余暇へ変わる": "2-フューリンガー湖-採掘跡にできた七つの水面",
+      "3-国立公園で-手を入れない-時間を見る": "3-アイフェル国立公園-木道から風で倒れた木を探す",
+      "4-森は野生と林業の間にある": "4-ユフター-マルク-森の中で日が差す場所を探す",
+      "5-奇岩に重ねられた信仰と政治": "5-エクステルンシュタイネ-地上から砂岩の層を見上げる",
+      "自然を-制覇-しない休日": "出発前に-入口と帰りの便を組み合わせる",
+      "日帰り先を選ぶときの考え方": "位置関係と基本ルート",
+      "交通-現地情報で必要なこと": "出発前に-入口と帰りの便を組み合わせる"
+    }
+  },
+  "/germany/ja/events/columns/berlin-wall-history/": {
+    "map": "/assets/images/events/berlin-wall-history-guide-map-v2.webp",
+    "sources": [
+      "https://gdi.berlin.de/services/wfs/berlinermauer?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=berlinermauer:a_grenzmauer&outputFormat=application/json&srsName=EPSG:4326",
+      "https://www.openstreetmap.org/way/53333454",
+      "https://www.openstreetmap.org/node/2077938208",
+      "https://www.openstreetmap.org/node/1947340096",
+      "https://www.openstreetmap.org/node/3658970189"
+    ],
+    "aliases": {
+      "地図で探す二つの見学先": "壁は西ベルリンをどう囲んでいた",
+      "2つのドイツと-1つの街": "東ドイツの中に-西ベルリンがあった",
+      "1961年8月13日-壁が造られ始める": "1961年8月13日-日曜の朝に通りが途切れた",
+      "壁で命を落とした人たち": "少なくとも140人-別の集計で251人とは",
+      "1989年11月9日-記者会見の-ひと言": "1989年11月9日-会見から国境が開くまで",
+      "今も壁の跡をたどれる場所": "1-ベルナウアー通り-家の前に境界線が引かれた場所",
+      "参考情報-2026年10月29日参照": "1989年11月9日-会見から国境が開くまで"
+    }
+  },
+  "/germany/ja/events/boot-duesseldorf-2027-guide/": {
+    "map": "/assets/images/events/boot-duesseldorf-2027-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/boo2702_00003_Gelaendeplan_reduziert_297x210_RZ01.pdf?oid=77747&lang=1&ticket=g_u_e_s_t",
+      "https://www.openstreetmap.org/#map=18/51.261861/6.737489",
+      "https://www.openstreetmap.org/#map=18/51.260488/6.747413",
+      "https://www.openstreetmap.org/#map=18/51.256544/6.741679"
+    ],
+    "aliases": {
+      "内陸の街で始まった-ボートの見本市": "1969年に始まった見本市の歴史-大型ヨットはどうやって内陸へ",
+      "一番寒い時期に-夏の計画を立てる": "子どもと半日なら-見学-会場で申し込む体験-事前予約の違い",
+      "ホールごとに-違う水辺の世界": "2027年のホール配置-見たいものから入口を選ぶ",
+      "2027年の開催情報": "1月23-31日-毎日10-18時-入場券と子ども無料の条件",
+      "誰に向いている": "子どもと半日なら-見学-会場で申し込む体験-事前予約の違い",
+      "冬の会場で-夏を思い描く": "1969年に始まった見本市の歴史-大型ヨットはどうやって内陸へ"
+    }
+  },
+  "/germany/ja/events/cologne-carnival-2026-27-guide/": {
+    "map": "/assets/images/events/cologne-carnival-2026-27-guide-guide-map-v2.webp",
+    "sources": [
+      "https://koelnerkarneval.de/zuege/wieverfastelovendszoch",
+      "https://de.wikipedia.org/wiki/Severinstorburg",
+      "https://koelnerkarneval.de/elfterimelften",
+      "https://de.wikipedia.org/wiki/Heumarkt_(Köln)",
+      "https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/stoerungen/10900/index.html",
+      "https://de.wikipedia.org/wiki/Rathenauplatz_(Köln)"
+    ],
+    "aliases": {
+      "ケルンのカーニバルは-街じゅうが舞台になるお祭り": "kölle-alaaf-と-王子-農夫-乙女の三人組",
+      "11月11日-水-旧市街の広場で迎える11時11分": "2026年11月11日の開幕を振り返る",
+      "2月4日-10日-街頭のカーニバル": "城門の芝居-手作りの衣装-風刺の山車",
+      "衣装と掛け声-そして-ケルシュ": "kölle-alaaf-と-王子-農夫-乙女の三人組",
+      "行く前に知っておきたいこと": "出発前に決めること-休み-帰り道-持ち物",
+      "誰に向いている": "2027年のケルン-どの日に何を見る",
+      "参考情報-2026年11月9日参照": "出発前に決めること-休み-帰り道-持ち物"
+    }
+  },
+  "/germany/ja/events/duesseldorf-carnival-2026-27-guide/": {
+    "map": "/assets/images/events/duesseldorf-carnival-2026-27-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.helau.cc/de/pages/zugweg",
+      "https://www.openstreetmap.org/#map=18/51.215648/6.782598",
+      "https://www.openstreetmap.org/#map=18/51.223066/6.779294",
+      "https://de.wikipedia.org/wiki/Marktplatz_(Düsseldorf)",
+      "https://de.wikipedia.org/wiki/Carlsplatz",
+      "https://www.openstreetmap.org/#map=18/51.210755/6.776676"
+    ],
+    "aliases": {
+      "風刺と社交の街のカーニバル": "2月8日-バラの月曜日-風刺の山車はどこを通る",
+      "11月11日-水-マスタードの壺から目覚める道化": "市庁舎のバルコニーと-マスタードの壺から現れる道化",
+      "2月4日-10日-街頭のカーニバル": "2027年の主な日程と会場-土-日-月で何が違う",
+      "行く前に知っておきたいこと": "旧市街のガラス容器禁止と-当日の移動",
+      "誰に向いている": "家族で出かける週末-行列を見る土曜-仮装して歩く日曜",
+      "参考情報-2026年10月31日参照": "旧市街のガラス容器禁止と-当日の移動"
+    }
+  },
+  "/germany/ja/living/hamburg-weekend-trip/": {
+    "map": "/assets/images/living/hamburg-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "ハンザ都市の自由と商人の誇り": "3-市庁舎-漁師と造船職人を窓の上に探す",
+      "倉庫街は世界交易の巨大な装置": "4-倉庫街博物館の周辺-運河に面した扉は何のため",
+      "港湾再開発は過去を消したのか": "5-エルプフィルハーモニー-倉庫とガラスの間に上がる",
+      "船着場から港の働きを見る": "6-ランドゥングスブリュッケン-3番桟橋から62番のフェリーへ",
+      "ザンクト-パウリに重なる娯楽と移住": "7-パーク-フィクション-ザンクト-パウリの住民が残した水辺",
+      "一泊二日なら-倉庫と人に分ける": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "予約と乗車券-フェリーで往復する場合の選び方"
+    }
+  },
+  "/germany/ja/living/bremen-weekend-trip/": {
+    "map": "/assets/images/living/bremen-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "市庁舎とローラント像が示す市民の自信": "2-市場広場-長さ41-5メートルの広間が上下に二つ",
+      "音楽隊は-役に立たない-とされた者の物語": "2-市場広場-長さ41-5メートルの広間が上下に二つ",
+      "一本の通りに凝縮された二十世紀の理想": "3-ベットヒャー通り-屋根の間に30個の磁器の鐘",
+      "シュノーア地区で生活の縮尺に戻る": "5-シュノーア地区-三つの階を合わせて43平方メートルの宿",
+      "ヴェーザー川から世界とのつながりを見る": "4-シュラハテ-川辺の二つの高さを歩く",
+      "一泊二日なら-広場と川から始める": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "石畳を避けたい日と-帰りの列車が早い日"
+    }
+  },
+  "/germany/ja/living/munich-weekend-trip/": {
+    "sources": [
+      "https://www.openstreetmap.org/node/2470201868",
+      "https://www.openstreetmap.org/node/340004718",
+      "https://www.openstreetmap.org/way/240014249",
+      "https://www.openstreetmap.org/node/261030708",
+      "https://www.openstreetmap.org/way/280336045",
+      "https://www.openstreetmap.org/way/4647135",
+      "https://www.openstreetmap.org/way/18961351",
+      "https://www.openstreetmap.org/way/360823822"
+    ],
+    "map": "/assets/images/living/munich-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "バイエルン王家がつくった首都の舞台": "4-レジデンツ-王宮の窓辺に描かれた領地",
+      "市場で見る農村と都市のつながり": "3-ヴィクトアリエン市場-屋台で土曜の昼食を探す",
+      "ビール文化は共同体と政治の歴史でもある": "5-ナチズム記録センター-ビアホールの街のもう一つの歴史",
+      "美術館地区で-集める国家-を見る": "6-美術館地区-アルテ-ピナコテークで自画像を見比べる",
+      "英国庭園とイーザル川は市民の居間": "7-英国庭園-中国の塔から池を目指す",
+      "一泊二日なら-王都と市民生活に分ける": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "出発前に-冬の休館日と帰りの切符"
+    }
+  },
+  "/germany/ja/living/berlin-weekend-trip/": {
+    "map": "/assets/images/living/berlin-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "壊して建て直すことを繰り返した首都": "5-ウンター-デン-リンデン-国立歌劇場の隣で足元を見る",
+      "国会議事堂と門が語る国家の変化": "2-国会議事堂-見学者入口が変わりました",
+      "記念碑は-何を覚えるか-を問いかける": "4-ホロコースト記念碑-地上の石碑群と地下の家族の記録",
+      "博物館島から-誰の文化か-を考える": "6-博物館島-新博物館の壁に残る戦災の跡",
+      "壁の跡は一本の線ではない": "7-ベルリンの壁記念館-玄関の前が国境になった通り",
+      "現代文化は空白から生まれた": "2日目の別案-壁画を見て橋を渡るか-市場へ行くか",
+      "一泊二日なら-記憶と現在に分ける": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "市内のab券と空港までのabc券"
+    }
+  },
+  "/germany/ja/living/bad-wildungen-weekend-trip/": {
+    "map": "/assets/images/living/bad-wildungen-weekend-trip-guide-map-v2.webp",
+    "aliases": {
+      "丘の上の城壁都市として始まった町": "2-旧市街と市教会-金色の祭壇画に眼鏡を探す",
+      "市教会の祭壇画と-眼鏡の使徒": "2-旧市街と市教会-金色の祭壇画に眼鏡を探す",
+      "ブルンネンアレーは町が保養地へ伸びた道": "3-ブルンネンアレー-城壁の外へ延びた町",
+      "飲泉ホールで鉱泉を味わう": "4-ヴァンデルハレと療養公園-歩きながら水を飲んだ回廊",
+      "50ヘクタールの療養公園を歩く": "4-ヴァンデルハレと療養公園-歩きながら水を飲んだ回廊",
+      "二日目は城か森か-一つを選ぶ": "5-フリードリヒシュタイン城-二日目に丘を上るなら",
+      "白雪姫の村という物語": "6-ヘレーネの泉-二日目に森を選ぶなら",
+      "交通-予約で必要なこと": "冬の開館日とゲストカード"
+    }
+  },
+  "/germany/ja/events/germany-events-2027/": {
+    "map": "/assets/images/events/germany-events-2027-guide-map-v2.webp",
+    "sources": [
+      "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/boo2702_00003_Gelaendeplan_reduziert_297x210_RZ01.pdf?oid=77747&lang=1&ticket=g_u_e_s_t",
+      "https://www.openstreetmap.org/#map=18/51.261861/6.737489",
+      "https://www.helau.cc/de/pages/zugweg",
+      "https://de.wikipedia.org/wiki/Marktplatz_(Düsseldorf)",
+      "https://www.leipziger-buchmesse.de/de/besuchen/besucherinfo/",
+      "https://de.wikipedia.org/wiki/Leipziger_Messe",
+      "https://www.iga2027.ruhr/gartenausstellung/dortmund/",
+      "https://de.wikipedia.org/wiki/Kokerei_Hansa",
+      "https://www.hamburg.de/freizeit/hafengeburtstag-hamburg",
+      "https://de.wikipedia.org/wiki/St._Pauli-Landungsbrücken",
+      "https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e",
+      "https://de.wikipedia.org/wiki/Rheinterrasse_(Düsseldorf)",
+      "https://documentasixteen.com/de/visit/faq",
+      "https://de.wikipedia.org/wiki/Friedrichsplatz_(Kassel)",
+      "https://kieler-woche.de/de/event/spiellinie.php",
+      "https://de.wikipedia.org/wiki/Krusenkoppel",
+      "https://www.gamescom.global/en/info/opening-times",
+      "https://de.wikipedia.org/wiki/Koelnmesse",
+      "https://www.denkmalschutz.de/pressemitteilung/gemeinschaftsraeume-im-fokus-motto-zum-tag-des-offenen-denkmalsr-2027.html",
+      "https://de.wikipedia.org/wiki/Lübeck",
+      "https://www.oktoberfest.de/informationen/die-oeffnungszeiten",
+      "https://de.wikipedia.org/wiki/Theresienwiese",
+      "https://tourismus.nuernberg.de/reiseindustrie/christkindlesmarkt/auf-einen-blick/",
+      "https://de.wikipedia.org/wiki/Hauptmarkt_(Nürnberg)",
+      "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/"
+    ],
+    "aliases": {
+      "冬から春へ-水上スポーツ-仮装行列-本の祭典": "冬から春へ-ボート-仮装行列-本の祭典",
+      "春の休日-産業の跡地に咲く庭園と-港-ライン川のお祭り": "春の休日-ルールの庭園-ハンブルクの港-ライン川の日本デー",
+      "夏-100日間の美術展-バルト海の帆船-ケルンのゲーム文化": "夏-カッセルの現代美術-キールの帆船-ケルンのゲーム",
+      "秋から年末-文化財の扉-ミュンヘンの秋祭り-旧市街のクリスマス": "秋から年末-文化財-オクトーバーフェスト-クリスマス",
+      "nrwからいつ行く-年末に決めてよいこと-春まで待てること": "宿-入場券-プログラムはいつ決める"
+    }
+  },
+  "/germany/ja/events/germany-opera-ballet-classical-guide/": {
+    "map": "/assets/images/events/germany-opera-ballet-classical-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.operamrhein.de/ihr-besuch/opernhaus-duesseldorf/",
+      "https://de.wikipedia.org/wiki/Deutsche_Oper_am_Rhein",
+      "https://www.operamrhein.de/ihr-besuch/theater-duisburg/",
+      "https://de.wikipedia.org/wiki/Theater_Duisburg",
+      "https://www.tonhalle.de/anfahrt-und-parken",
+      "https://de.wikipedia.org/wiki/Tonhalle_Düsseldorf",
+      "https://www.koelner-philharmonie.de/de/anreise",
+      "https://de.wikipedia.org/wiki/Kölner_Philharmonie",
+      "https://www.oper.koeln/anreise",
+      "https://de.wikipedia.org/wiki/Oper_Köln",
+      "https://www.theater-essen.de/ihr-besuch/anfahrt/",
+      "https://de.wikipedia.org/wiki/Aalto-Theater",
+      "https://de.wikipedia.org/wiki/Saalbau_Essen",
+      "https://www.theaterdo.de/ihr-theaterbesuch/anfahrt-spielstaetten/",
+      "https://de.wikipedia.org/wiki/Opernhaus_Dortmund",
+      "https://www.oper-wuppertal.de/service/anfahrtsbeschreibung",
+      "https://de.wikipedia.org/wiki/Opernhaus_Wuppertal",
+      "https://www.wuppertaler-buehnen.de/service/anfahrt",
+      "https://de.wikipedia.org/wiki/Stadthalle_Wuppertal"
+    ],
+    "aliases": {
+      "最初の一回を選ぶなら": "初めての一公演-nrwの10会場と二人分の予算",
+      "デュッセルドルフとデュースブルク-同じ演目を二つの街で比べる": "デュッセルドルフとデュースブルク-同じバレエを二つの街で比べる",
+      "ケルン-大聖堂の近くで音を聴くか-歌劇場で夜を過ごすか": "ケルン-昼の公開リハーサルと夜のオペラ",
+      "エッセン-ドルトムント-ヴッパータール-日帰りで舞台を選ぶ": "エッセン-ドルトムント-ヴッパータール-親子で出かける日",
+      "チケット購入と座席選び-並び席-字幕-見切れを確認": "チケットと座席-並び席から字幕と足元が見えるか",
+      "割引と二人分の予算-年齢-証明書-購入場所": "割引と二人分の予算-誰がどこで買えるか",
+      "服装-拍手-遅刻-開演前からカーテンコールまで": "当日の過ごし方-服装-クローク-遅刻と拍手"
+    }
+  },
+  "/germany/ja/living/nrw-winter-outlet-shopping/": {
+    "map": "/assets/images/living/nrw-winter-outlet-shopping-guide-map-v2.webp",
+    "sources": [
+      "https://www.openstreetmap.org/way/307137895",
+      "https://www.openstreetmap.org/way/148093776",
+      "https://www.openstreetmap.org/way/1021614099"
+    ],
+    "aliases": {
+      "まず結論-冬セールが始まる日と-避けたい日": "まず結論-12月26-27日に開くのはルールモント",
+      "あなたはどのケース-行き先を3か所から選ぶ": "あなたはどのケース-靴-調理器具-日曜の買い物",
+      "商品と価格-アウトレットの広告を見るときの比較材料": "1-オホトルプ-靴を試すなら-箱のラベルまで見る",
+      "手順-1点でも行く価値があるか計算する": "手順-交通費を足しても安くなる金額を出す",
+      "落とし穴-割引率-日曜営業-サイズ交換": "落とし穴-割引の基準-まとめ買い-贈り物の交換"
+    }
+  },
+  "/germany/ja/living/dm-action-year-end-cleaning/": {
+    "aliases": {
+      "まず結論-浴室なら1-84ユーロ-窓なら2-73ユーロから": "まず結論-手持ちの道具を引いて-いくらかかる",
+      "あなたはどのケース-作業場所から選ぶ7品": "あなたはどのケース-売り場で見分ける7品",
+      "手順-買う前から片付けまで": "手順-裏ラベルのどこを見て-どう使う",
+      "落とし穴-買う前に確認したいこと": "落とし穴-透明な板-付属ボトル-手洗い用の表示"
+    }
+  },
+  "/germany/ja/living/dm-rossmann-winter-essentials/": {
+    "aliases": {
+      "まず結論-手と唇をそろえるなら1-90ユーロから": "まず結論-手と唇を一度にそろえるなら",
+      "あなたはどのケース-冬用品8品の価格と選ぶ理由": "あなたはどのケース-冬の8品を容量と表示で比べる",
+      "手順-デュッセルドルフ中心部で実物を比べる": "手順-5-の隣の単語と-成分欄の香料を読む",
+      "落とし穴-似た表示と在庫の違い": "落とし穴-買う前にもう一度見る3つの表示"
+    }
+  },
+  "/germany/ja/living/germany-year-end-sale-shopping/": {
+    "aliases": {
+      "まず結論-買う日と比べる単位を先に決める": "まず結論-レジで4-88ユーロ-次の買い物に0-30ユーロ",
+      "あなたはどのケース-店舗を使い分ける": "あなたはどのケース-まとめ買いと少量買いの分かれ目",
+      "商品の価格を比べる-12月のチラシと実際の値札": "値札の小さな文字-過去30日の最安値を読む",
+      "手順-年末の買い物を-支店別チラシからレシートまで確認する": "手順-支店のチラシからレシートまで",
+      "落とし穴-得したつもりになりやすい3場面": "落とし穴-レジに並ぶ前に気づきたい3点"
+    }
+  },
+  "/germany/ja/living/nrw-fruit-picking-guide/": {
+    "map": "/assets/images/living/nrw-fruit-picking-guide-guide-map-v2.webp",
+    "sources": [
+      "https://bauerngarten-benninghoven.de/index.html",
+      "https://www.brachterhof.de/2026/05/23/langes-wochenende-und-erdbeeren-pfluecken-%F0%9F%8D%93%F0%9F%8D%93%F0%9F%8D%93/",
+      "https://www.erdbeerhof-dahmen.de/fronleichnam-bei-erdbeerhof-dahmen/",
+      "https://www.erdbeerhof-dahmen.de/heidelbeeren-selbstpfluecken/",
+      "https://www.hofladen-weeger.de/sus-und-sauerkirschen/",
+      "https://gut-clarenhof.de/sonnenblumen/",
+      "https://biokraemer.de/demeter-aepfel-zum-selber-pfluecken/",
+      "https://www.halfeshof.de/Kuerbisschnitzen-fuer-Schulklassen--Kindergaerten--OGATA-s-_24.aspx",
+      "https://www.naturschutzzentrum-bruchhausen.de/kontakt/"
+    ],
+    "aliases": {
+      "年間カレンダー-次に何を摘みに行く": "季節で選ぶ9か所-畑に入れる日と必要な量"
+    }
+  },
+  "/germany/ja/living/dhl-packstation-guide/": {
+    "aliases": {
+      "最初に-自分の荷物がどちらかを確認する": "使うコードはどれ-受け取り方は3通り"
+    }
+  },
+  "/germany/ja/living/germany-pfand-return-guide/": {
+    "aliases": {
+      "返金券で迷いやすいこと": "返金券はどこで-いつまで使える",
+      "参照日と図の出典": "暮らしに取り入れる小さな工夫"
+    }
+  },
+  "/germany/ja/events/japan-day-duesseldorf/": {
+    "map": "/assets/images/events/japan-day-duesseldorf-guide-map-v2.webp",
+    "sources": [
+      "https://www.visitduesseldorf.de/attraktionen/marktplatz-am-rathaus-feff7cfc11",
+      "https://de.wikipedia.org/wiki/Marktplatz_(Düsseldorf)",
+      "https://www.visitduesseldorf.de/attraktionen/burgplatz-e71a019220",
+      "https://de.wikipedia.org/wiki/Burgplatz_(Düsseldorf)",
+      "https://www.rheinterrasse.de/",
+      "https://de.wikipedia.org/wiki/Rheinterrasse_(Düsseldorf)",
+      "https://www.duesseldorf.de/sportamt/laufen-in-duesseldorf/rheinparkrunde",
+      "https://de.wikipedia.org/wiki/Rheinpark_Golzheim"
+    ],
+    "aliases": {
+      "同じ会場に-いくつもの日本-がある": "昼の舞台-屋台-コスプレをどう楽しむ",
+      "食は-懐かしさ-と-翻訳-が交わる場所": "昼の舞台-屋台-コスプレをどう楽しむ",
+      "コスプレが公共空間を変える": "昼の舞台-屋台-コスプレをどう楽しむ",
+      "花火は一日の締めくくり以上のもの": "ライン川の花火まで残るなら-帰る駅も決める",
+      "在住日本人にとっての見え方": "なぜデュッセルドルフで日本デーなのか",
+      "訪問に必要な情報": "2027年の開催日-会場と-これから決まること",
+      "まとめ": "なぜデュッセルドルフで日本デーなのか"
+    }
+  },
+  "/germany/ja/events/family-weekend-events-nrw/": {
+    "map": "/assets/images/events/family-weekend-events-nrw-guide-map-v2.webp",
+    "sources": [
+      "https://www.koelnisches-stadtmuseum.de/besuchen/tickets-anfahrt/",
+      "https://de.wikipedia.org/wiki/Kölnisches_Stadtmuseum",
+      "https://ruhrmuseum.de/besuch/informationen",
+      "https://de.wikipedia.org/wiki/Ruhr_Museum",
+      "https://www.duesseldorf.de/stadtgruen/wald/wildpark",
+      "https://de.wikipedia.org/wiki/Wildpark_im_Grafenberger_Wald",
+      "https://www.bonn.de/veranstaltungskalender/veranstaltungen/hauptkalender/maerkte/Puetzchens-Markt",
+      "https://commons.wikimedia.org/wiki/Category:Pützchens_Markt",
+      "https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek",
+      "https://unternehmerschaft.wigadi.de/standorte/kap1-zentralbibliothek/"
+    ],
+    "aliases": {
+      "nrwは一つの観光地ではない": "何を一緒に発見したい",
+      "博物館は静かに歩くだけの場所ではない": "現地で見つける-地域の物語",
+      "市民祭で地域の顔を見る": "現地で見つける-地域の物語",
+      "産業遺産から-働く街-を知る": "現地で見つける-地域の物語",
+      "自然イベントは季節を読む時間": "現地で見つける-地域の物語",
+      "子どもが言葉を全部分からなくても": "現地で見つける-地域の物語",
+      "行く前に必要な確認": "行く前に確認したいこと",
+      "まとめ": "行く前に確認したいこと"
+    }
+  },
+  "/germany/ja/events/columns/germany-belonging-three-layers/": {
+    "aliases": {
+      "孤独は-社交性不足-だけではない": "今の生活に足りないのは-どんな時間だろう",
+      "居場所の三つの層": "今の生活に足りないのは-どんな時間だろう",
+      "顔見知りが街を生活圏に変える": "顔見知りができるまで-同じ店に戻ってみる",
+      "役割が会話の負担を軽くする": "雑談が苦手なら-一緒に何かできる場所へ",
+      "深い関係には予定が必要なこともある": "また今度-を-短い散歩の約束に変える",
+      "日本語の場と現地の場は競争しない": "日本語で話せる安心と-近所で会える心強さ",
+      "合わない場から離れてよい": "一度行った場所に-戻らない選択もある",
+      "孤独が生活を壊し始めたら": "一人で抱え込むのがつらいときの相談先",
+      "まとめ": "一人で抱え込むのがつらいときの相談先"
+    }
+  },
+  "/germany/ja/living/germany-manners-mistakes-japanese/": {
+    "aliases": {
+      "この記事の読み方-場面の例は-再構成-です": "迷ったら-まず何を確認する",
+      "1-会計でチップを渡さず-そのまま帰る": "1-チップは-払う総額を伝えると簡単",
+      "2-お店や待合室に無言で入る": "2-小さな店で-まだ注文が決まっていないとき",
+      "3-日曜-祝日に-音の出る作業をする": "3-日曜の棚作りと庭の芝刈りは-確認先が違う",
+      "4-自転車レーンの上を歩く-立ち止まる": "4-青い標識の白い線は-横か縦か",
+      "5-予約や約束に遅れるのに-連絡しない": "5-予約に遅れそうなら-着ける時刻を伝える",
+      "6-初対面の大人に-いきなり友達口調で話しかける": "6-初対面では-sie-と-du-のどちらを使う",
+      "7-レジで-袋詰めに時間をかける": "7-袋詰めの場所が小さなスーパーで",
+      "8-ドアを押さえない-お礼を言わない": "8-ドアを押さえてくれた人に-一言返すなら",
+      "まとめ-迷ったときの3つの確認": "聞き返したいときの三つの言い方",
+      "公式情報-参考ソース": "法令の確認先"
+    }
+  },
+  "/germany/ja/living/germany-souvenirs-for-japan/": {
+    "aliases": {
+      "まず結論-配る人数を先に決める": "まず結論-12人に配るなら-mini-の後ろを読む",
+      "あなたはどのケース-7商品を比較": "あなたはどのケース-渡す相手で選ぶドイツ土産7品",
+      "デュッセルドルフとアーヘンで買える場所": "デュッセルドルフとアーヘン-出発日に間に合う売り場",
+      "手順-売り場から空港まで": "手順-買った日から空港までの荷造り",
+      "落とし穴-日本への持ち込みで迷いやすいもの": "落とし穴-日本の検疫と税関は別に確かめる",
+      "よくある質問": "そのまま使えるドイツ語",
+      "写真の出典": "公式情報-参考ソース"
+    }
+  },
+  "/germany/ja/living/german-regional-cuisine-guide/": {
+    "aliases": {
+      "旅先で引く-ドイツ各地の名物早見表": "旅先で引く早見表-メニューの名前と届く一皿",
+      "nrwで迷ったら-リンゴ-芋-マスタードを手掛かりに": "ライン川沿いの昼食-チーズ-リンゴ-マスタードの組み合わせ",
+      "ソーセージと肉料理は-焼く-温める-煮るで選ぶ": "肉料理-ソーセージの数と豚すね肉の皮を見比べる",
+      "北の港町で食べる魚と-漁師町の食堂の一皿": "北の港町-魚サンドの中身と温かい魚料理",
+      "パン-スープ-麺から家庭の食卓を知る": "シュヴァーベンの麺と家庭料理-だしに浮かべるか-焼くか",
+      "デザートと季節料理をカレンダーで選ぶ": "旬の献立-春の白アスパラガスから冬のシュトレンまで",
+      "nrwで実際に食べるなら-この3軒を目的で選ぶ": "nrwの店選び-同じ料理の値段と付け合わせを比べる",
+      "スーパーで試せる-失敗しにくい三つの献立": "家で試す3品-スーパーで探すドイツ語",
+      "注文のコツとよくある質問": "注文の前に-付け合わせと量を聞くドイツ語"
+    }
+  },
+  "/germany/ja/living/germany-supermarket-frozen-food/": {
+    "aliases": {
+      "まず結論": "まず結論-みそ汁の日は1-クリーム仕立てなら2か3",
+      "あなたはどのケース": "あなたはどのケース-夕食から逆引きする冷凍食品10品",
+      "商品名-容量-価格を一目で比較": "あなたはどのケース-夕食から逆引きする冷凍食品10品",
+      "同じほうれん草でも-みそ汁向きとソース向きがある": "ほうれん草-袋の表で切り方-裏で味付けを読む",
+      "魚は-衣を食べたいか-で決める": "魚の主菜-衣の言葉と箱の中の本数を確かめる",
+      "冷凍室に常備するドイツの軽食とデザート": "コンロやエアフライヤーで作る副菜と軽食",
+      "手順": "手順-買い物前に冷凍室を見て-会計前に冷凍ケースへ",
+      "デュッセルドルフで寄れる2店舗": "デュッセルドルフで探すなら-支店の選び方",
+      "落とし穴": "落とし穴-似た言葉で間違えやすい3点",
+      "関連記事": "そのまま使えるドイツ語"
+    }
+  },
+  "/germany/ja/living/germany-supermarket-wine/": {
+    "aliases": {
+      "ラベルのどこを見る-一本を読み解いてみよう": "実物と図で読む-ラベルの4つの手掛かり",
+      "trockenからsüßまで-甘辛度の日独早見表": "trockenからsüßまで-泡のないワインの甘辛表示",
+      "甘さ-酸味-渋み-コクを分けると-裏ラベルが読める": "前の一本が好みと違ったら-裏ラベルのどこを変える",
+      "ぶどう品種6つを-好きな香りと料理から選ぶ": "売り切れたら-6品種から代わりの一本を探す",
+      "今夜の献立から選ぶ-スーパーのドイツワイン8本": "スーパー4社の8本を-献立-容量-価格で比較",
+      "2本のリースリングを取り違えないコツ": "前の一本が好みと違ったら-裏ラベルのどこを変える",
+      "赤ワインとロゼは-色-品種-甘さ-の順に読む": "前の一本が好みと違ったら-裏ラベルのどこを変える",
+      "売り場にあるはず-と出かける前に": "店舗の在庫と-売り場で使えるドイツ語",
+      "ゼクトの選び方-brutとtrockenはどちらが辛口": "ゼクトで辛口を選ぶなら-brutとtrockenのどちら",
+      "買い物中によく出る疑問": "店舗の在庫と-売り場で使えるドイツ語"
+    }
+  },
+  "/germany/ja/events/columns/german-wine-regions-guide/": {
+    "map": "/assets/images/events/german-wine-regions-map.svg",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Bad_Neuenahr-Ahrweiler",
+      "https://www.deutscheweine.de/anbaugebiet/64/ahr",
+      "https://de.wikipedia.org/wiki/Freiburg_im_Breisgau",
+      "https://www.deutscheweine.de/anbaugebiet/65/baden",
+      "https://de.wikipedia.org/wiki/W%C3%BCrzburg",
+      "https://www.deutscheweine.de/anbaugebiet/66/franken",
+      "https://de.wikipedia.org/wiki/Heppenheim_(Bergstra%C3%9Fe)",
+      "https://www.deutscheweine.de/anbaugebiet/67/hessische-bergstrasse",
+      "https://de.wikipedia.org/wiki/Bacharach",
+      "https://www.deutscheweine.de/anbaugebiet/71/mittelrhein",
+      "https://de.wikipedia.org/wiki/Bernkastel-Kues",
+      "https://www.deutscheweine.de/anbaugebiet/72/mosel",
+      "https://de.wikipedia.org/wiki/Bad_Kreuznach",
+      "https://www.deutscheweine.de/anbaugebiet/73/nahe",
+      "https://de.wikipedia.org/wiki/Neustadt_an_der_Weinstra%C3%9Fe",
+      "https://www.deutscheweine.de/anbaugebiet/68/pfalz",
+      "https://de.wikipedia.org/wiki/R%C3%BCdesheim_am_Rhein",
+      "https://www.deutscheweine.de/anbaugebiet/69/rheingau",
+      "https://de.wikipedia.org/wiki/Nierstein",
+      "https://www.deutscheweine.de/anbaugebiet/70/rheinhessen",
+      "https://de.wikipedia.org/wiki/Freyburg_(Unstrut)",
+      "https://www.deutscheweine.de/anbaugebiet/74/saale-unstrut",
+      "https://de.wikipedia.org/wiki/Mei%C3%9Fen",
+      "https://www.deutscheweine.de/anbaugebiet/75/sachsen",
+      "https://de.wikipedia.org/wiki/Stuttgart",
+      "https://www.deutscheweine.de/anbaugebiet/76/wuerttemberg"
+    ],
+    "aliases": {
+      "ドイツには13のワイン産地がある": "地図で見るドイツの13ワイン産地",
+      "約7割が白ワイン-主役はリースリング": "白が約7割を占めるのは生産量-畑の面積",
+      "ラベルの読み方-1-熟し方を表す-プレディカート": "カビネットとシュペートレーゼは何を表す",
+      "ラベルの読み方-2-甘さを表す言葉": "甘口か辛口か-ラベルのどこを見る",
+      "ワインを楽しむヒント": "産地を訪ねる-試飲-ワイン祭りと秋の新酒",
+      "参考情報-2026年10月27日参照": "産地を訪ねる-試飲-ワイン祭りと秋の新酒"
+    }
+  },
+  "/germany/ja/events/columns/germany-brewery-tours-altbier-koelsch/": {
+    "map": "/assets/images/events/germany-brewery-tours-altbier-koelsch-guide-map-v2.webp",
+    "sources": [
+      "https://www.openstreetmap.org/way/45774488",
+      "https://www.openstreetmap.org/node/3503765535",
+      "https://www.openstreetmap.org/node/12000933869",
+      "https://www.openstreetmap.org/node/442572668",
+      "https://www.openstreetmap.org/way/166973397"
+    ],
+    "aliases": {
+      "行き先を選ぶ早見表": "5つの見学を比べる-どこまで中に入れる",
+      "ケルンでケルシュを知る": "ケルンでケルシュを知る-川のどちら側へ行く",
+      "nrwの工場見学なら-見学列車でヴァルシュタイナーへ": "5-ヴァルシュタイナー-ヴェルト-見学列車で工場の中へ",
+      "ドイツ各地のビールを旅先で選ぶ": "醸造所のドイツ語と-旅先で出会う6種類のビール",
+      "よくある質問": "予約前によくある質問"
+    }
+  },
+  "/germany/ja/events/columns/germany-winery-tours/": {
+    "map": "/assets/images/events/germany-winery-tours-guide-map-v2.webp",
+    "sources": [
+      "https://www.openstreetmap.org/way/1498213114",
+      "https://www.openstreetmap.org/node/2295632082",
+      "https://www.openstreetmap.org/way/223889354",
+      "https://www.openstreetmap.org/way/483054092"
+    ],
+    "aliases": {
+      "4産地を比べる-何を体験したい": "4産地の早見表-試飲-見学-予約条件",
+      "アール-木樽の地下蔵で-赤ワインを1杯から": "1-アール-マイショスの木樽蔵へ日帰りで",
+      "モーゼル-川沿いの列車でリースリングの畑へ": "2-モーゼル-トラーベン-トラーバッハで試飲先を選ぶ",
+      "ラインガウ-修道院と現役の醸造所を歩いて結ぶ": "3-ラインガウ-修道院から醸造所へ歩く1泊旅",
+      "プファルツ-ドイツ-ワイン街道で-町を一つ選んで歩く": "4-プファルツ-ダイデスハイムでワイン街道を歩く"
+    }
+  },
+  "/germany/ja/living/germany-therme-spa-guide/": {
+    "map": "/assets/images/living/germany-therme-spa-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.claudius-therme.de/kontakt-anfahrt/",
+      "https://commons.wikimedia.org/wiki/Category:Claudius_Therme",
+      "https://carolus-thermen.de/anfahrt/",
+      "https://de.wikipedia.org/wiki/Carolus_Thermen",
+      "https://www.vabali.de/duesseldorf/",
+      "https://maps.app.goo.gl/PXpBdT3VaBwqbaB5A",
+      "https://www.badewelt-euskirchen.de/de/informationen/kontakt-anfahrt.php",
+      "https://de.wikipedia.org/wiki/Therme_Euskirchen",
+      "https://www.palais-thermal.de/anfahrt",
+      "https://de.wikipedia.org/wiki/Palais_Thermal",
+      "https://www.therme-erding.de/impressum/",
+      "https://de.wikipedia.org/wiki/Therme_Erding"
+    ],
+    "aliases": {
+      "まず結論-水着のままならどこまで行ける": "まず結論-水着-子どもの年齢で選ぶ6施設",
+      "あなたはどのケース-同行者と服装で選ぶ6施設": "まず結論-水着-子どもの年齢で選ぶ6施設",
+      "nrwで日帰りするなら-4施設の料金-アクセス-予約": "あなたはどのケース-nrw4施設の料金-予約-アクセス",
+      "冬休みの営業早見表-12月24日-大みそか-元日": "落とし穴-年末年始の営業時間は日付ごとに変わる",
+      "旅行の目的地にしたい南ドイツの2施設": "旅先で訪ねたい南ドイツの2施設",
+      "手順-出発前の荷造りから退館まで": "手順-初めてのテルメ-持ち物から退館まで",
+      "落とし穴-入館してから困りやすいこと": "落とし穴-年末年始の営業時間は日付ごとに変わる",
+      "そのまま使えるドイツ語": "そのまま使えるドイツ語-受付とよくある質問",
+      "よくある質問": "そのまま使えるドイツ語-受付とよくある質問"
+    }
+  },
+  "/germany/ja/living/germany-hands-on-experiences/": {
+    "map": "/assets/images/living/germany-hands-on-experiences-guide-map-v2.webp",
+    "sources": [
+      "https://altbier-safari.de/tour",
+      "https://de.wikipedia.org/wiki/Schlossturm_(Düsseldorf)",
+      "https://www.zumschluessel.de/brauereibesichtigung-duesseldorf/",
+      "https://shop.bulle-baeckerei.de/products/bulle-brotbackkurs",
+      "https://www.visitduesseldorf.de/poi/detail/bulle-burger-fd29ecceda",
+      "https://www.kochschule-duesseldorf.de/product/tapas-mezze-und-antipasti-am-08-01-2027",
+      "https://maps.app.goo.gl/AouW5nFDuqof4u9LA",
+      "https://www.kochschule-medienhafen.de/kontakt/",
+      "https://adresse.dastelefonbuch.de/D%C3%BCsseldorf/1-Bildung-Kochschule-MedienHafen-GmbH-D%C3%BCsseldorf-Stromstr.html",
+      "https://hdf-waf.de/produkt/kaese-selber-machen-3/",
+      "https://mapcarta.com/de/W207042158",
+      "https://www.schokoladenmuseum.de/entdecken-erleben/kurse/",
+      "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/schokoladenmuseum",
+      "https://www.manufattura-keramikbemalen.de/info/",
+      "https://www.openstreetmap.org/way/188722744",
+      "https://www.the-clay-company.com/toepferkurse/drehscheiben-kurse/",
+      "https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html",
+      "https://de.wikipedia.org/wiki/Papiermühle_Alte_Dombach",
+      "https://www.dorotheenhuette.info/kontakt/anfahrt/",
+      "https://mapcarta.com/de/W284909741",
+      "https://www.erdbeerhof-dahmen.de/standorte-selberpfluecken/",
+      "https://horses4kids.de/kontakt/",
+      "https://reiten-kinder.net/horses4kids/",
+      "https://www.wg-mayschoss.de/UEber-uns/Unsere-Vinotheken/",
+      "https://www.openstreetmap.org/way/1498213114",
+      "https://www.juliusspital-weingut.de/besuch/besucherinfo/index.html",
+      "https://mapcarta.com/de/W39986025"
+    ],
+    "aliases": {
+      "誰と行く-人数-年齢から選ぶ早見表": "誰と行く-人数-年齢-予算で選ぶ15の体験",
+      "陶芸-紙すき-ガラス工芸-形から作るか-色で仕上げるか": "陶器の絵付け-ろくろ-紙すき-ガラス工芸を体験する",
+      "ワイナリーを訪ねる-アールの日帰りとフランケンの週末旅": "ワイン産地へ-アールの日帰りとフランケンの週末旅",
+      "デュッセルドルフ発-半日と週末の組み方": "デュッセルドルフ発-半日-日帰り-1泊の組み方",
+      "予約前によくある質問": "予約前によくある質問-人数を伝えて参加を確定するまで"
+    }
+  },
+  "/germany/ja/living/nrw-adult-hobbies-guide/": {
+    "map": "/assets/images/living/nrw-adult-hobbies-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.lt-duesseldorf-sued.de/sportarten/laufen",
+      "https://www.openstreetmap.org/node/1069400206",
+      "https://www.baeder-duesseldorf.de/baeder/freizeitbad/freizeitbad-duesselstrand/",
+      "https://www.openstreetmap.org/way/375287705",
+      "https://www.yogakitchen-duesseldorf.de/yogakitchen-kontakt.php",
+      "https://pilates-duesseldorf.net/de/kontakt/",
+      "https://www.openstreetmap.org/way/144326043",
+      "https://anima-dance.de/kontakt/",
+      "https://www.superblock.nrw/oeffnungszeiten/",
+      "https://goo.gl/maps/TMebaHznShevwRxP6",
+      "https://tanzhaus-nrw.de/de/dein-besuch",
+      "https://de.wikipedia.org/wiki/Tanzhaus_NRW",
+      "https://booking.locaboo.com/de/ratingen2/",
+      "https://www.openstreetmap.org/way/89922595",
+      "https://shop.ratinger-baeder.de/de/eticket_applications/select_location/",
+      "https://www.openstreetmap.org/way/87383648",
+      "https://www.fijnwerk.de/products/schnupper-topeferkurs-ratingen",
+      "https://www.openstreetmap.org/way/100484446",
+      "https://www.vhs-neuss.de/service/anfahrt",
+      "https://www.vhs-neuss.de/malen-und-zeichnen/kurs/Naehen-und-Zuschneiden-fuer-Einsteigerinnen-und-Fortgeschrittene/271K702121",
+      "https://de.wikipedia.org/wiki/Gymnasium_Norf",
+      "https://stadtgemeinde-neuss.de/gemeindeleben/kirchenmusik/gemeindechor",
+      "https://famgen.eu/NW_Kirche_NE.htm"
+    ],
+    "aliases": {
+      "単発-連続講座-クラブのどれを選ぶ-掲載例で比べる": "単発-連続講座-クラブ-料金と通い方の早見表",
+      "デュッセルドルフ-森のランニングと成人向けの水泳": "デュッセルドルフ-ランニング-水泳-スタジオ体験",
+      "ヨガやピラティスを1回だけ試したいとき": "デュッセルドルフ-ランニング-水泳-スタジオ体験",
+      "冬に試す屋内クラス-親子ダンス-ひとりでサルサ-初めてのボルダリング": "デュッセルドルフ-ランニング-水泳-スタジオ体験",
+      "ラーティンゲン-金曜のバレー-クロール-手びねり陶芸": "ラーティンゲン-趣味バレー-成人クロール-手びねり陶芸",
+      "ノイス-絵画-洋裁-料理を講座番号で選ぶ": "ノイス-絵画-洋裁-料理を講座番号で探す",
+      "ドイツ語はどのくらい必要-初回までの手順": "ドイツ語が不安でも申し込める-初回までの手順"
     }
   }
 }

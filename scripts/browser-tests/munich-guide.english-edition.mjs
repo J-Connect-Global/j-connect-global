@@ -219,7 +219,7 @@ for (const edition of ['ja', 'en']) {
       await expect(mapLink).toBeFocused();
       expect(await mapLink.evaluate(node => Number.parseFloat(getComputedStyle(node).outlineWidth))).toBeGreaterThanOrEqual(3);
 
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       await expect(figure).toHaveClass(/article-inline-figure/);
       const photo = figure.locator('img');
       await expect(photo).toHaveCount(1);
@@ -352,7 +352,7 @@ for (const edition of ['ja', 'en']) {
     expect(page.url()).toBe(originalUrl);
     expect(context.pages().length).toBe(tabs);
 
-    const firstVenuePhoto = page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom');
+    const firstVenuePhoto = page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom');
     const foodPhoto = page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first();
     for (const link of [firstVenuePhoto, foodPhoto]) {
       const src = await link.getAttribute('href');

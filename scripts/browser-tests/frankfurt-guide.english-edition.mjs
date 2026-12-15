@@ -143,7 +143,7 @@ for (const edition of ['ja', 'en']) {
         return Number.parseFloat(style.borderLeftWidth) >= 3 && style.borderLeftStyle !== 'none'
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Every numbered area should have the shared accent and background').toBe(true);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       if (index === 5) {
         await expect(figure.locator('img')).toHaveCount(0);
       } else {

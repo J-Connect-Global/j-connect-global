@@ -521,7 +521,7 @@ test('English cultural event guides retain dates, German venue names, image cred
   for (const credit of ['Anil Öztas', 'Sven Volkens', 'Kürschner', 'CC BY-SA 4.0', 'CC0 1.0']) {
     await expect(page.locator('main')).toContainText(credit);
   }
-  await expect(page.locator('main')).toContainText('AI-generated editorial illustration');
+  await expect(page.locator('main')).toContainText('Golden fireworks over the Rhine at Düsseldorf Japan Day on 17 May 2014.');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.goto('/germany/en/events/tag-des-offenen-denkmals-2026-guide/#main-content');
   await expect(page.locator('main h1')).toContainText('Open Monument Day 2026');

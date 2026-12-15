@@ -15,7 +15,25 @@ for (const edition of ['ja','en']) {
     await expect(main.locator('img[src="/assets/images/events/neuss-christmas-market-3d-winter-'+edition+'-20261207.webp"]')).toHaveCount(1);
     const chosen=main.locator('img[src*="neuss-muensterplatz-market-2007.webp"],img[src*="neuss-muensterplatz-market-2007-hero.webp"]');
     await expect(chosen).toHaveCount(2);
-    await expect(main.locator('img[src*="neuss-am-konvent-2023.webp"],img[src*="neuss-quirinusmuenster-2025.webp"],img[src*="neuss-furth-st-josef-2015.webp"],img[src*="neuss-racecourse-tribune-2023.webp"]')).toHaveCount(0);
+    // Every numbered venue uses the shared gallery. The four reference galleries
+    // must describe their surroundings, not imply that these are 2026 market photos.
+    const galleries=main.locator('[data-article-gallery]');
+    await expect(galleries).toHaveCount(5);
+    const gallerySizes=[3,2,3,2,3];
+    for (let i=0;i<gallerySizes.length;i++) {
+      const gallery=galleries.nth(i);
+      await gallery.scrollIntoViewIfNeeded();
+      await expect(gallery).toHaveClass(/is-gallery-ready/);
+      await expect(gallery.locator('a.article-inline-image-zoom')).toHaveCount(gallerySizes[i]);
+      const figure=gallery.locator(':scope > figure');
+      await expect(figure.locator('figcaption .article-photo-credit')).toBeVisible();
+      expect(await figure.locator('figcaption').innerText()).toMatch(edition==='ja'?/2007年|周辺|平常時/:/2007|reference|outside market season/i);
+      for(const img of await gallery.locator('img').all()){
+        await img.scrollIntoViewIfNeeded();
+        await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
+      }
+    }
+    await expect(main.locator('img[src*="neuss-am-konvent-2023.webp"]')).toHaveCount(0);
     for(const img of await chosen.all()){
       await img.scrollIntoViewIfNeeded();
       await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
@@ -39,6 +57,10 @@ for (const edition of ['ja','en']) {
     const modal=page.locator('#jc-article-image-dialog');
     await expect(modal).toBeVisible();
     await expect(modal.locator('img')).toBeVisible();
+    await expect(modal.locator('.jc-article-gallery-position')).toHaveText('1 / 3');
+    await page.keyboard.press('ArrowRight');
+    await expect(modal.locator('.jc-article-gallery-position')).toHaveText('2 / 3');
+    await expect(modal.locator('.jc-article-gallery-caption')).toContainText('JiriMatejicek');
     await page.keyboard.press('Escape');
     await expect(modal).not.toBeVisible();
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBe(true);

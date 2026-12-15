@@ -1,18 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-labelledby="t d">
 <title id="t">NRWの冬のアイスリンク2026/27 開催日比較</title>
 <desc id="d">デュッセルドルフは11月6日から1月10日、ケルンは11月23日から1月10日、エッセンは12月5日から1月6日。冬休みは12月23日から1月6日。各会場に休業日と特別営業時間がある。</desc>
-<rect width="1200" height="675" rx="28" fill="#eaf2f7"/>
-<g font-family="Noto Sans CJK JP,Noto Sans JP,sans-serif">
-<text x="56" y="68" font-size="38" font-weight="700" fill="#12334b">冬休み、いつ滑れる？</text>
-<text x="58" y="105" font-size="22" fill="#426274">NRWの3会場｜2026年11月〜2027年1月</text>
-<rect x="40" y="140" width="1120" height="440" rx="22" fill="#fff"/>
-<rect x="856" y="165" width="147" height="375" rx="6" fill="#d8eff0"/><text x="929" y="192" text-anchor="middle" font-size="18" font-weight="700" fill="#24666f">冬休み</text><text x="929" y="217" text-anchor="middle" font-size="16" fill="#24666f">12/23〜1/6</text>
-<path d="M310 235V535" stroke="#dce4e9" stroke-width="2"/><text x="310" y="559" text-anchor="middle" font-size="19" fill="#426274">11/1</text><path d="M457 235V535" stroke="#dce4e9" stroke-width="2"/><text x="457" y="559" text-anchor="middle" font-size="19" fill="#426274">11/15</text><path d="M625 235V535" stroke="#dce4e9" stroke-width="2"/><text x="625" y="559" text-anchor="middle" font-size="19" fill="#426274">12/1</text><path d="M772 235V535" stroke="#dce4e9" stroke-width="2"/><text x="772" y="559" text-anchor="middle" font-size="19" fill="#426274">12/15</text><path d="M950.5 235V535" stroke="#dce4e9" stroke-width="2"/><text x="950.5" y="559" text-anchor="middle" font-size="19" fill="#426274">1/1</text><path d="M1097.5 235V535" stroke="#dce4e9" stroke-width="2"/><text x="1097.5" y="559" text-anchor="middle" font-size="19" fill="#426274">1/15</text>
-<g font-size="22" fill="#12334b" font-weight="700"><text x="66" y="272">デュッセルドルフ</text><text x="66" y="377">ケルン旧市街</text><text x="66" y="482">エッセン</text></g>
-<g font-size="18" fill="#426274"><text x="66" y="304">11/6〜1/10</text><text x="66" y="409">11/23〜1/10</text><text x="66" y="514">12/5〜1/6</text></g>
-<rect x="362.5" y="253" width="693" height="48" rx="13" fill="#227b8d"/><rect x="530.5" y="253" width="10.5" height="48" fill="#fff"/><rect x="866.5" y="253" width="10.5" height="48" fill="#fff"/>
-<rect x="541" y="358" width="514.5" height="48" rx="13" fill="#405fa5"/><rect x="866.5" y="358" width="21" height="48" fill="#fff"/>
-<rect x="667" y="463" width="346.5" height="48" rx="13" fill="#ae7651"/><rect x="866.5" y="463" width="21" height="48" fill="#fff"/><rect x="940" y="463" width="10.5" height="48" fill="#fff"/>
-<text x="57" y="622" font-size="20" fill="#426274">白い切れ目は休業日。祝日などの短縮営業時間は本文と主催者サイトで確認。</text>
-<text x="57" y="650" font-size="16" fill="#607a89">出典：Kö on Ice・Heinzels Wintermärchen・Zollverein・NRW州（本文参照）</text>
+
+<rect width="1200" height="670" rx="26" fill="#ecf3f6"/>
+<g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif">
+<text x="50" y="65" text-anchor="start" font-size="38" fill="#17314c" font-weight="700">冬休み、いつ滑れる？</text>
+<text x="50" y="110" text-anchor="start" font-size="25" fill="#365174" font-weight="500">NRW州の屋外リンク ｜ 2026年11月〜2027年1月</text>
+<rect x="30" y="146" width="1140" height="407" rx="18" fill="white"/>
+<rect x="874" y="157" width="165" height="341" rx="7" fill="#d2eceb"/>
+<text x="956.5" y="184" text-anchor="middle" font-size="21" fill="#10555e" font-weight="700">冬休み</text>
+<text x="956.5" y="209" text-anchor="middle" font-size="19" fill="#10555e" font-weight="500">12/23〜1/6</text>
+<path d="M302 220V500" stroke="#8599ac" stroke-width="1"/>
+<text x="302" y="534" text-anchor="middle" font-size="22" fill="#365174" font-weight="500">11/1</text>
+<path d="M456 220V500" stroke="#8599ac" stroke-width="1"/>
+<text x="456" y="534" text-anchor="middle" font-size="22" fill="#365174" font-weight="500">11/15</text>
+<path d="M632 220V500" stroke="#8599ac" stroke-width="1"/>
+<text x="632" y="534" text-anchor="middle" font-size="22" fill="#365174" font-weight="500">12/1</text>
+<path d="M786 220V500" stroke="#8599ac" stroke-width="1"/>
+<text x="786" y="534" text-anchor="middle" font-size="22" fill="#365174" font-weight="500">12/15</text>
+<path d="M973 220V500" stroke="#8599ac" stroke-width="1"/>
+<text x="973" y="534" text-anchor="middle" font-size="22" fill="#365174" font-weight="500">1/1</text>
+<path d="M1127 220V500" stroke="#8599ac" stroke-width="1"/>
+<text x="1127" y="534" text-anchor="middle" font-size="22" fill="#365174" font-weight="500">1/15</text>
+<text x="55" y="246" text-anchor="start" font-size="24" fill="#17314c" font-weight="700">1. デュッセルドルフ</text>
+<text x="55" y="278" text-anchor="start" font-size="22" fill="#365174" font-weight="500">11/6〜1/10</text>
+<rect x="357" y="226" width="726" height="56" rx="8" fill="#246970"/>
+<rect x="533" y="226" width="11" height="56" fill="white"/>
+<rect x="885" y="226" width="11" height="56" fill="white"/>
+<rect x="973" y="226" width="11" height="56" fill="white"/>
+<text x="55" y="343" text-anchor="start" font-size="24" fill="#17314c" font-weight="700">2. ケルン旧市街</text>
+<text x="55" y="375" text-anchor="start" font-size="22" fill="#365174" font-weight="500">11/23〜1/10</text>
+<rect x="544" y="323" width="539" height="56" rx="8" fill="#365ca2"/>
+<rect x="885" y="323" width="11" height="56" fill="white"/>
+<rect x="896" y="323" width="11" height="56" fill="white"/>
+<text x="55" y="440" text-anchor="start" font-size="24" fill="#17314c" font-weight="700">3. エッセン</text>
+<text x="55" y="472" text-anchor="start" font-size="22" fill="#365174" font-weight="500">12/5〜1/6</text>
+<rect x="676" y="420" width="363" height="56" rx="8" fill="#91512c"/>
+<rect x="885" y="420" width="11" height="56" fill="white"/>
+<rect x="896" y="420" width="11" height="56" fill="white"/>
+<rect x="962" y="420" width="11" height="56" fill="white"/>
+<text x="48" y="602" text-anchor="start" font-size="25" fill="#17314c" font-weight="700">白い切れ目は休業日。元日はケルンとエッセンが営業。</text>
+<text x="48" y="641" text-anchor="start" font-size="21" fill="#365174" font-weight="500">資料　各リンクの主催者、NRW州学校省（2026年12月15日確認）</text>
 </g></svg>

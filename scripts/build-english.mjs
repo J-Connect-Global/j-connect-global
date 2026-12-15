@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse, parseFragment, serialize } from 'parse5';
+import { travelAtlasTranslations } from './travel-atlases.mjs';
 import { christmasAtlasTranslations } from './christmas-atlases.mjs';
 import { headerEnglishLabels } from './header-navigation.mjs';
 import { directoryTemplate } from './english-directory-templates.mjs';
@@ -21,7 +22,7 @@ const filmAssets = new Map([
     ['/assets/img/brand/' + name + '.webp', '/assets/img/brand/' + name + '-en.webp'])
 ]);
 const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-query', 'data-learn-template']);
-const shared = { ...readCatalog('shared'), ...christmasAtlasTranslations() };
+const shared = { ...readCatalog('shared'), ...christmasAtlasTranslations(), ...travelAtlasTranslations() };
 const communityTaxonomy = readCatalog('../english-ui/community-taxonomy');
 const routes = new Set();
 const readerCatalogs = new Map();
@@ -259,6 +260,8 @@ function render(source, catalog, missing, home, publicRecord = false, fragment =
       node.attrs = node.attrs.filter(entry => entry !== englishMetadata);
     }
     if (node.tagName === 'script') {
+      const guideMedia = attr('data-guide-media');
+      if (guideMedia) guideMedia.value = englishIllustrationUrl(guideMedia.value);
       if (attr('data-english-job-list')) {
         const data = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/jobs/jobs.json'), 'utf8'));
         const jobs = {};
@@ -521,8 +524,9 @@ function main() {
     const publicRecord = isGeneratedPublicRecord(source);
     const catalog = publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {};
     const result = render(source, catalog, missing, key === 'index', publicRecord);
-    const galleryAsset = path.join(sourceRoot, 'assets/data/cologne-venue-galleries');
-    const galleries = key === 'events/cologne-christmas-markets-2026-guide'
+    const galleryName = source.match(/data-gallery-asset="([a-z0-9-]+)"/)?.[1];
+    const galleryAsset = galleryName && path.join(sourceRoot, 'assets/data', galleryName);
+    const galleries = galleryAsset
       ? JSON.parse(fs.readFileSync(galleryAsset + '-ja.json', 'utf8')).map(gallery => render(gallery, catalog, missing, false, false, true))
       : null;
     if (inventory) {

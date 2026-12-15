@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import { spawnSync } from "node:child_process";
-import { classifyBrowserChanges, parseNameStatus, changedIndexUrls, selectTestFiles, changedPhotoCreditPaths, PHOTO_CREDITS } from "./select-browser-scope.mjs";
+import { classifyBrowserChanges, parseNameStatus, changedIndexUrls, selectTestFiles, changedPhotoCreditPaths, PHOTO_CREDITS, registryPaths, changedRegistryUrls, changedSitemapLastmodUrls, pullRequestDiffBase } from "./select-browser-scope.mjs";
 
 function git(args, allowed = [0]) {
   const r = spawnSync("git", args, { encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
@@ -13,22 +13,25 @@ const readJson = p => JSON.parse(fs.readFileSync(p, "utf8"));
 function full(reason) { return { mode: "full", reason, routes: [], assets: [], slugs: [], country: false }; }
 function planBrowserTests() {
   const event = process.env.GITHUB_EVENT_NAME;
-  const base = process.env.JCONNECT_CI_BASE_SHA || "";
+  let base = process.env.JCONNECT_CI_BASE_SHA || "";
   const head = git(["rev-parse", "HEAD"]).trim();
   if (!["pull_request", "push"].includes(event) || process.env.JCONNECT_CI_FORCED === "true" ||
       !/^[0-9a-f]{40}$/.test(base) || /^0+$/.test(base) || head !== process.env.GITHUB_SHA) {
     return full("manual/scheduled run, new or forced branch, or unverified diff base");
   }
   try {
+    if (event === "pull_request") {
+      const parents = git(["show", "-s", "--format=%P", head]).trim().split(/\s+/);
+      base = pullRequestDiffBase(parents, process.env.JCONNECT_CI_PR_HEAD_SHA);
+      if (!base) return full("could not verify both PR merge parents");
+    }
     try { git(["cat-file", "-e", base + "^{commit}"]); }
     catch { git(["fetch", "--no-tags", "--depth=1", "origin", base]); }
-    if (event === "pull_request" && git(["rev-parse", "HEAD^1"]).trim() !== base) {
-      return full("PR merge commit does not match the recorded base");
-    }
     const changes = parseNameStatus(git(["diff", "--name-status", "-z", "--no-renames", base, head, "--"]));
     // Classify only tracked files. A clean deterministic build is checked by CI first.
     const records = ["events", "living"].flatMap(section => readJson("content/registry/" + section + ".json"));
-    const refs = Object.create(null), indices = Object.create(null);
+    const refs = Object.create(null), indices = Object.create(null), registries = Object.create(null);
+    let sitemap = null;
     const creditPaths = changes.some(change => change.path === PHOTO_CREDITS && change.status === "M")
       ? changedPhotoCreditPaths(JSON.parse(git(["show", base + ":" + PHOTO_CREDITS])), readJson(PHOTO_CREDITS))
       : null;
@@ -39,11 +42,17 @@ function planBrowserTests() {
         refs[p] = git(["grep", "-l", "-z", "-F", "-e", name, "--",
           "*.html", "*.md", "*.json", "*.mjs", "*.js", "*.css", "*.svg", "*.yml", "*.yaml", "*.ts", "*.tsx", "*.jsx"], [0, 1]).split("\0").filter(Boolean);
       }
+      if (registryPaths.includes(p)) {
+        registries[p] = changedRegistryUrls(JSON.parse(git(["show", base + ":" + p])), readJson(p));
+      }
+      if (p === "sitemap.xml") {
+        sitemap = changedSitemapLastmodUrls(git(["show", base + ":" + p]), fs.readFileSync(p, "utf8"));
+      }
       if (["assets/data/search-index.json", "assets/data/search-index-en.json"].includes(p)) {
         indices[p] = changedIndexUrls(JSON.parse(git(["show", base + ":" + p])), readJson(p));
       }
     }
-    const result = classifyBrowserChanges(changes, records, refs, indices, creditPaths);
+    const result = classifyBrowserChanges(changes, records, refs, indices, creditPaths, registries, sitemap);
     if (result.mode === "article" && result.routes.some(r => !fs.existsSync(r.url.slice(1) + "index.html"))) {
       return full("a paired edition or target HTML is missing");
     }

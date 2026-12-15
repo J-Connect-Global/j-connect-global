@@ -3,14 +3,14 @@ id: "L586"
 title: "ドイツのスーパーで買えるおすすめ冷凍食品10選｜和食に使える野菜から魚・アイスまで"
 slug: "germany-supermarket-frozen-food"
 category: "暮らし・買い物"
-summary: "ドイツの冷凍食品売り場で迷ったら。ALDI SÜDとREWEの10商品を、実際の商品名・容量・価格・献立で比較。ほうれん草の選び分け、オーブンがない家の副菜、2人分の買い物例も紹介します。"
+summary: "みそ汁に入れたいほうれん草と、じゃがいもに添えたいほうれん草。ALDI SÜDとREWEの冷凍食品10品を、ドイツ語の表示、商品写真、量と単価で比較。魚スティックを2人で8本食べた日の費用も計算します。"
 tags: ["冷凍食品", "スーパー", "食材", "ALDI SÜD", "REWE", "買い物"]
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
-last_verified: "2026-11-29"
-next_review: "2027-01-15"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2026-12-21"
 canonical_url: "/germany/ja/living/germany-supermarket-frozen-food/"
 article_standard: "2026-11"
 image: "/assets/img/living/germany-supermarket-frozen-food/cover.webp"
@@ -18,121 +18,172 @@ hero_image: "/assets/img/living/germany-supermarket-frozen-food/cover.webp"
 og_image: "/assets/img/living/germany-supermarket-frozen-food/cover-og.jpg"
 image_alt: "ガラス扉が通路の奥まで続くスーパーの冷凍食品売り場"
 image_caption: "冷凍食品売り場の一例。掲載する2チェーンの店舗を撮影した写真ではありません。"
-related_articles: ["germany-supermarket-wine", "german-regional-cuisine-guide", "germany-bread-guide", "germany-waste-sorting-guide"]
+related_articles: ["german-regional-cuisine-guide", "germany-bread-guide", "germany-waste-sorting-guide"]
 official_sources:
-  - title: "ALDI SÜD｜冷凍野菜の品揃え・価格"
-    url: "https://www.aldi-sued.de/produkte/tiefkuehlung/tk-gemuese/k/1588161425467150"
-  - title: "ALDI SÜD｜冷凍食品の品揃え・価格"
-    url: "https://www.aldi-sued.de/produkte/tiefkuehlung/k/1588161425467141"
-  - title: "REWE｜刻みほうれん草の容量と調理方法"
+  - title: "① REWE｜Junger Spinatの切り方、保存区分、200gの加熱方法"
     url: "https://www.rewe.de/shop/p/rewe-beste-wahl-junger-spinat-450g/157118"
-  - title: "REWE｜クリームほうれん草の原材料と調理方法"
+  - title: "② REWE｜ja! Rahmspinatの原材料と鍋での調理"
     url: "https://www.rewe.de/shop/p/ja-rahmspinat-450g/207470"
-  - title: "ALDI SÜD｜MUCCI Cookie Doughの価格と容量"
+  - title: "③ ALDI SÜD｜Rahmspinat 450gの特売表示"
+    url: "https://www.aldi-sued.de/produkt/all-seasons-rahmspinat-450-g-000000000000564789"
+  - title: "④ ALDI SÜD｜Buttergemüse 300g"
+    url: "https://www.aldi-sued.de/produkt/all-seasons-buttergemuese-300-g-000000000000564822"
+  - title: "⑤ ALDI SÜD｜アジア風のPfannengemüse"
+    url: "https://www.aldi-sued.de/produkt/all-seasons-pfannengemuese-750-g-asiatische-art-000000000577449002"
+  - title: "⑥ ALDI SÜD｜Fischstäbchenの衣と本数"
+    url: "https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-450-g-000000000000191386"
+  - title: "⑦ ALDI SÜD｜サーモン切り身の重量と切れ数"
+    url: "https://www.aldi-sued.de/produkt/golden-seafood-lachsfilets-250-g-000000000000191385"
+  - title: "⑧ ALDI SÜD｜ポテトの詰め物とエアフライヤーの表示"
+    url: "https://www.aldi-sued.de/produkt/speisezeit-kartoffeltaschen-600-g-frischkaese-kraeuter-000000000186680002"
+  - title: "⑨ ALDI SÜD｜4-Käseのフラムクーヘン"
+    url: "https://www.aldi-sued.de/produkt/frantastique-flammkuchen-255-g-4-kaese-000000000524158002"
+  - title: "⑩ ALDI SÜD｜MUCCI Cookie Doughの容量・単価"
     url: "https://www.aldi-sued.de/produkt/mucci-funky-american-500-ml-cookie-dough-000000000102354001"
+  - title: "ALDI SÜD｜比較用のBackfisch-Stäbchen 405g"
+    url: "https://www.aldi-sued.de/produkt/golden-seafood-backfisch-staebchen-405-g-000000000000198709"
+  - title: "ALDI SÜD｜12月14日発売の魚スティック30本入り"
+    url: "https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-900-g-000000000000304107"
+  - title: "ALDI SÜD｜12月14日発売の皮付きサーモン4切れ"
+    url: "https://www.aldi-sued.de/produkt/golden-seafood-lachsfiletportionen-500-g-000000000000267461"
+  - title: "ALDI SÜD｜店舗を探して営業日を調べる"
+    url: "https://www.aldi-sued.de/filialen/l/duesseldorf/friedrichstrasse-129-133/b215"
+  - title: "REWE｜デュッセルドルフ・Am Wehrhahn 43店の営業時間"
+    url: "https://www.rewe.de/marktseite/duesseldorf-stadtmitte/8700045/rewe-markt-am-wehrhahn-43/"
 ---
 
 # ドイツのスーパーで買えるおすすめ冷凍食品10選｜和食に使える野菜から魚・アイスまで
 
-冷凍ほうれん草をみそ汁に入れるなら、売り場でまず商品名を見てみてください。緑色の似た袋でも、**Rahm（クリーム）** は味付け、**gehackt（刻み）** は切り方を表します。ALDI SÜDとREWEの冷凍ケースから、夕食の主菜、あと一品、食後のお楽しみに使える10品を選びました。
+みそ汁の青みにほうれん草を少し。冷凍ケースを開けると、緑のパッケージが二つ並んでいて、どちらも450gです。片方はだしの味を残したまま青みを足せて、もう片方は、それだけでじゃがいもにかけるクリームソースになります。
 
-## まず結論
+## まず結論｜みそ汁の日は①、クリーム仕立てなら②か③
 
-- ご飯に合わせるなら、ALDI SÜDのサーモン切り身（250g、4.99€）と、REWEの小分けの刻みほうれん草が使いやすい組み合わせ。しょうゆ、ごま、みそなど家にある調味料に合わせられます。
-- 付け合わせを1€以内で足すなら、ALDI SÜDのクリームほうれん草450gは0.89€、バター野菜300gは0.99€。前者はソース代わりに、後者は皿の端に盛る彩りに向きます。
-- 表の価格は**2026年11月29日にドイツの公式サイトで確認した税込表示**。REWEは店舗を選んでから価格が決まるため、全国共通の金額は掲載していません。出発前に利用する店舗の在庫と価格を確かめてください。
+REWEの①は「Junger Spinat, gehackt, in Portionen」。若いほうれん草を刻み、小分けにした450g入りです。②と③のRahmspinatはクリームで仕上げたほうれん草。10品から選ぶときは小分けの形だけで決めず、RahmやSahneという言葉を探します。
 
-## あなたはどのケース？
+## あなたはどのケース？｜夕食から逆引きする冷凍食品10品
 
-| 今晩の予定 | 売り場で探すもの | 選ぶ理由 |
-|---|---|---|
-| ご飯は炊く。主菜だけ簡単にしたい | Lachsfilets、Fischstäbchen | 切り身は焼いて味を決められ、魚のスティックなら衣を付ける手間を省ける |
-| 鍋ひとつで野菜を足したい | Junger Spinat、Rahmspinat | どちらも鍋で調理できる。汁物には前者、洋風のソースには後者 |
-| オーブンやエアフライヤーを活用したい | Flammkuchen、Kartoffeltaschen | 薄焼き生地は取り分ける夕食に。ポテトポケットは小腹がすいたときにも便利 |
-| 冷凍室の引き出しが浅い | 袋入り野菜、アイスのカップは高さを確認 | 平たい箱も幅を取る。冷凍室の内寸と、開封後に戻すスペースで選ぶ |
+商品名からチェーン公式の商品写真を開けます。価格は2026年12月15日に確認したドイツの税込表示。REWEは購入先を指定すると価格が決まります。ALDI SÜDの③は当日の特売例です。どの品も掲載と最寄り店の在庫は別なので、購入時に店頭の表示を確認してください。
 
-## 商品名・容量・価格を一目で比較
+| 献立 | 店・商品名と公式写真 | 量と表示価格 | 中身の目印 |
+| --- | --- | --- | --- |
+| ① みそ汁・卵とじ | [REWE Beste Wahl Junger Spinat](https://www.rewe.de/shop/p/rewe-beste-wahl-junger-spinat-450g/157118) | 450g・店舗別 | 刻み、小分け。味は自分で決める |
+| ② ゆでた芋にかける | [REWE ja! Rahmspinat](https://www.rewe.de/shop/p/ja-rahmspinat-450g/207470) | 450g・店舗別 | 生クリーム8％入り。鍋で調理できる |
+| ③ 卵料理の付け合わせ | [ALDI SÜD ALL SEASONS Rahmspinat](https://www.aldi-sued.de/produkt/all-seasons-rahmspinat-450-g-000000000000564789) | 450g・0.59 €（1.31 €/kg） | クリーム仕立て。確認日の特売価格 |
+| ④ 魚に野菜を添える | [ALDI SÜD ALL SEASONS Buttergemüse](https://www.aldi-sued.de/produkt/all-seasons-buttergemuese-300-g-000000000000564822) | 300g・0.99 €（3.30 €/kg） | バター風味の野菜。2人で分けやすい量 |
+| ⑤ 焼きそばやご飯に | [ALDI SÜD ALL SEASONS Pfannengemüse, Asiatische Art](https://www.aldi-sued.de/produkt/all-seasons-pfannengemuese-750-g-asiatische-art-000000000577449002) | 750g・1.99 €（2.65 €/kg） | フライパン用のアジア風野菜 |
+| ⑥ 白身魚のフライ定食 | [ALDI SÜD GOLDEN SEAFOOD Fischstäbchen](https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-450-g-000000000000191386) | 450g・2.99 €（6.64 €/kg） | パン粉の衣付き。1箱15本 |
+| ⑦ 焼きサーモン丼 | [ALDI SÜD GOLDEN SEAFOOD Lachsfilets](https://www.aldi-sued.de/produkt/golden-seafood-lachsfilets-250-g-000000000000191385) | 250g・4.99 €（19.96 €/kg） | 2切れ入り。ほぐしてご飯にのせる |
+| ⑧ スープにもう一品 | [ALDI SÜD SPEISEZEIT Kartoffeltaschen, Frischkäse-Kräuter](https://www.aldi-sued.de/produkt/speisezeit-kartoffeltaschen-600-g-frischkaese-kraeuter-000000000186680002) | 600g・2.19 €（3.65 €/kg） | ハーブ入りクリームチーズを包んだポテト |
+| ⑨ 切り分ける軽食 | [ALDI SÜD FRANTASTIQUE! Flammkuchen, 4-Käse](https://www.aldi-sued.de/produkt/frantastique-flammkuchen-255-g-4-kaese-000000000524158002) | 255g・2.39 €（9.37 €/kg） | 薄い生地に4種のチーズをのせたもの |
+| ⑩ 食後のひとさじ | [ALDI SÜD MUCCI Funky American, Cookie Dough](https://www.aldi-sued.de/produkt/mucci-funky-american-500-ml-cookie-dough-000000000102354001) | 500mL・2.79 €（5.58 €/L） | 容器から量を決めて取り分けるアイス |
 
-| 店・商品名 | 容量・表示価格 | 何に使う？ |
-|---|---|---|
-| ALDI SÜD・ALL SEASONS Rahmspinat | 450g・0.89€（1.98€/kg） | クリーム仕立てのほうれん草。卵料理やポテトに添える |
-| ALDI SÜD・ALL SEASONS Buttergemüse | 300g・0.99€（3.30€/kg） | バター風味の野菜。魚の付け合わせを少量買う日に |
-| ALDI SÜD・ALL SEASONS Pfannengemüse, Asiatische Art | 750g・1.99€（2.65€/kg） | フライパン用のアジア風野菜。焼きそばやご飯に合わせるなら最初に味を確認 |
-| REWE・Beste Wahl Junger Spinat | 450g・店舗別 | 刻みほうれん草を必要な分だけ。みそ汁、カレー、卵とじに |
-| REWE・ja! Rahmspinat | 450g・店舗別 | 生クリーム入り。短いパスタにからめたり、ゆでたじゃがいもに添えたり |
-| ALDI SÜD・GOLDEN SEAFOOD Fischstäbchen | 450g・2.99€（6.64€/kg） | 衣付きの魚のスティック。千切りキャベツとご飯で洋食風の一皿に |
-| ALDI SÜD・GOLDEN SEAFOOD Lachsfilets | 250g・4.99€（19.96€/kg） | サーモンの切り身。魚の身を主役にしたい日の候補 |
-| ALDI SÜD・SPEISEZEIT Kartoffeltaschen, Frischkäse-Kräuter | 600g・2.19€（3.65€/kg） | ハーブ入りクリームチーズを詰めたポテト。サラダやスープに合わせる |
-| ALDI SÜD・FRANTASTIQUE! Flammkuchen, 4-Käse | 255g・2.39€（9.37€/kg） | 4種のチーズを使う薄焼き生地。焼いて切り分ける軽食に |
-| ALDI SÜD・MUCCI Funky American, Cookie Dough | 500ml・2.79€（5.58€/L） | クッキー生地風味のカップアイス。100mlずつ取り分ければ5回分、約0.56€/回 |
+③には特売の0.59ユーロと、比較用の0.89ユーロが並んでいました。2袋買うと差は60セントです。先に冷凍室に450gの箱が二つ入るかを考えておくと、安くなった日にまとめ買いする量を決められます。
 
-## 同じほうれん草でも、みそ汁向きとソース向きがある
+## ほうれん草｜袋の表で切り方、裏で味付けを読む
 
-**和風のだしを生かしたい日**は、REWEの「Junger Spinat」。商品説明には刻み・小分けとあり、葉の形を楽しむおひたしより、汁物や卵に混ぜる料理に向きます。公式の電子レンジ手順は、200gをふた付き容器で700W・3分、混ぜてさらに2分。加熱後の水分も一緒に使うなら、スープの水を最初から少し控えると調整しやすくなります。[REWEの商品写真・調理表示](https://www.rewe.de/shop/p/rewe-beste-wahl-junger-spinat-450g/157118)
+:::photo-gallery
+![小さな塊に分かれた冷凍クリームほうれん草](/assets/img/living/germany-supermarket-frozen-food/spinach.webp "Rahmspinatにも小分けがあります。「小分けなら味付けなし」とは限りません。")
+![解凍したクリームほうれん草の中の刻んだ緑の葉と淡い色のソース](/assets/images/living/l586-creamed-spinach.webp "解凍したRahmspinatの一例。葉の間にソースが見えます。写真はどちらも形を比べる例で、同一商品の調理前後ではありません。")
+:::
 
-**味付けを一から作りたくない日**は「Rahmspinat」。REWEのja!はほうれん草84％、生クリーム8％で、食塩や香辛料も入ります。鍋なら凍ったままふたをして弱火で溶かし、混ぜながら一度煮立てるのが公式の手順。まずそのまま味を見てから、塩気を足してください。[REWEの原材料・商品写真](https://www.rewe.de/shop/p/ja-rahmspinat-450g/207470)
+| ドイツ語の表示 | 分かること | 献立への生かし方 |
+| --- | --- | --- |
+| gehackt | 刻み。葉の形は残りにくい | みそ汁、卵とじ、カレーに混ぜる |
+| in Portionen | 小分け。味付けについては別に確認 | 必要な量だけ取り出して使う |
+| mit Sahne verfeinert | 生クリーム入り | ショートパスタやゆで芋と合わせる |
+| mild gewürzt | 控えめながら味付け済み | 加熱後に味を見てから塩を調整 |
 
-![小分け状に凍らせたクリームほうれん草](/assets/img/living/germany-supermarket-frozen-food/spinach.webp "クリームほうれん草の小分けタイプの一例。粒の形だけでは味付けの有無を判別できないので、袋の商品名も確認します。")
+①のパッケージを見つけたら、商品名のJungerだけで判断せず、その下のgehacktまで読みます。おひたしにして葉や茎を箸でつまむには細かく、汁物に緑を散らしたいときに便利です。だしを少し取り分けておき、加熱したほうれん草を合わせたあとに量を調整し、最後にみそを溶きます。
 
-## 魚は「衣を食べたいか」で決める
+①を200g使う場合のREWEの電子レンジ表示は、レンジ対応のふた付き容器で700W・3分、いったん混ぜ、さらに2分。これは200g分の手順です。みそ汁2杯に少しだけ加える場合は、必要量を鍋に入れ、弱火でこまめに混ぜながら加熱し、解凍したら短くひと煮立ちさせる鍋の表示も参考になります。
 
-魚のフライを作りたいなら、細長いFischstäbchenが候補です。名前が似ている **Backfisch-Stäbchen** もあり、ALDI SÜDの掲載例はどちらも2.99€ですが、前者は450g、後者は405g。魚の種類や配合が気になるときは、箱裏の原材料のうち「Fischfilet」の割合も見比べてください。
+②のja!は、ほうれん草84％、生クリーム8％のほか、食塩や香辛料が入ります。凍ったまま鍋に入れ、ふたをして弱火でゆっくり解凍し、混ぜながらひと煮立ちさせるのが表示の手順です。じゃがいもを割ったところへかけると、熱い芋がソースを吸います。③は同じRahmspinatでも別の商品。生クリームの比率や加熱時間は②の数字を流用せず、手元の表示を見ます。
 
-![パン粉の衣が付いた冷凍フィッシュスティック](/assets/img/living/germany-supermarket-frozen-food/fish.webp "加熱前のFischstäbchenの形と衣の例。盛り付けや銘柄の指定を示す写真ではありません。")
+## 魚の主菜｜衣の言葉と箱の中の本数を確かめる
 
-魚をほぐして丼の具にするならLachsfilets。250gを2人で分けると1人分は125g、購入価格の半分は約2.50€です。調理は購入した箱の表示に従い、焼き上がりにしょうゆとレモンを少し。衣を付けた商品と切り身では内容が違うので、魚の量を比べるときはパック総重量だけで決めないのがコツです。[ALDI SÜDの冷凍魚・調理品](https://www.aldi-sued.de/produkte/tiefkuehlung/k/1588161425467141)
+:::photo-gallery
+![長方形の冷凍魚スティックの表面に並ぶ細かなパン粉](/assets/img/living/germany-supermarket-frozen-food/fish.webp "Fischstäbchenの衣を拡大した例。⑥の箱ではPanadeと15 Stückの両方を確認します。")
+![冷凍サーモンの切り身に見えるオレンジ色の身と白い筋](/assets/images/living/l586-salmon-fillet.webp "衣のない冷凍サーモンの例。写真は大きな切り身で、表の⑦は合計250gの2切れ入りです。")
+:::
 
-## 冷凍室に常備するドイツの軽食とデザート
+魚スティックを探すときのPanadeは衣のこと。⑥の15 Stückは15本入りです。1箱450gを15で割ると、衣を含めた重さは平均1本30g。4本ずつ盛れば、2人分で約240gです。魚の身だけで240gあるわけではないので、魚の量が気になるときは箱の原材料欄（Zutaten）で配合を確かめます。
 
-**Kartoffeltaschen** はじゃがいもの中に具を詰めたポケット。今回のFrischkäse-Kräuterはひまわり油で予備加熱されており、メーカーがエアフライヤー対応を明示しています。スープに添える日に手頃な量だけ取り出せるのが利点。温度と時間は手元の袋の対応する調理欄を使います。[ALDI SÜDの実商品写真と調理機器表示](https://www.aldi-sued.de/produkt/speisezeit-kartoffeltaschen-600-g-frischkaese-kraeuter-000000000186680002)
+同じGOLDEN SEAFOODで隣に[Backfisch-Stäbchen](https://www.aldi-sued.de/produkt/golden-seafood-backfisch-staebchen-405-g-000000000000198709)があれば、価格の下の数字にも注目。確認時はどちらも2.99ユーロですが、こちらは405gで7.38ユーロ/kg。⑥は450gで6.64ユーロ/kgです。衣の好みで選ぶか、同じ金額で45g多いほうを選ぶかが分かれ目です。
 
-**Flammkuchen** は薄い生地を焼く料理。ピザを買う感覚で重さを見落とすと、思ったより軽い夕食になります。今回の4-Käseは1枚255g。2人ならスープと合わせて取り分け、1人なら夕食の主役にするなど、合わせる料理と食欲で選びます。[ALDI SÜDの4種チーズのフラムクーヘン](https://www.aldi-sued.de/produkt/frantastique-flammkuchen-255-g-4-kaese-000000000524158002)
+丼にするなら⑦。250g入りの2切れを一人1切れにすると、平均125gで約2.50ユーロ分です。箱の指示に従って加熱した身を大きめにほぐし、ご飯にのせて、しょうゆとレモンを少し。副菜を④にすると、バターの風味があるので魚の味付けは軽めから試せます。
 
-![MUCCI Funky American Cookie Doughのカップ](/assets/img/living/germany-supermarket-frozen-food/cookie-dough.webp "MUCCIのクッキードウアイス。ALDI SÜD提供の製品写真。パッケージは変更される場合があります。")
+## 2人分の買い物｜レジで払う金額と今夜食べる分
 
-デザートを家族で取り分けるなら、MUCCIの500mlカップは、個包装の本数に縛られず量を決められます。冷凍魚・野菜はkg当たり、アイスはL当たりで比べます。重さと体積の違う単価をそのまま並べると割安さを読み誤ります。[現行の商品写真・価格](https://www.aldi-sued.de/produkt/mucci-funky-american-500-ml-cookie-dough-000000000102354001)
+魚スティックとバター野菜を一つずつ買うと、会計は3.98ユーロです。15本入りをきっちり半分にするのは難しいので、今夜は1人4本、計8本で計算してみます。
 
-## 手順
+| 買うもの | 会計額 | 2人で食べる分 | 使った分の金額 |
+| --- | --- | --- | --- |
+| ⑥ 魚スティック | 2.99 € | 15本のうち8本 | 約1.59 € |
+| ④ バター野菜 | 0.99 € | 300g全部 | 0.99 € |
+| 冷凍品の合計 | 3.98 € | 残るのは魚7本 | 約2.58 € |
 
-1. **買い物前に今夜の調理器具を決める。** コンロをみそ汁で使うなら、主菜はオーブンに回せる品を。電子レンジだけなら、具体的な出力・時間の記載がある商品から選びます。
-2. **2人分の買い物額を先に計算する。** ALDI SÜDで魚スティック450g（2.99€）とバター野菜300g（0.99€）を1袋ずつ買うと、レジでの合計は3.98€です。魚を半袋、野菜を全量使う献立なら、その日に使う冷凍品は約2.49€分。ご飯・調味料・光熱費は別です。
-3. **売り場で調理欄を撮る。** オーブンなら熱風のUmluftか上下加熱のOber-/Unterhitzeか、レンジならワット数と調理する量を確認。外箱を捨てて袋で保管するときも温度と時間を参照できます。
-4. **冷凍品は会計直前にかごへ。** 保冷バッグで持ち帰り、帰宅したら冷凍室へ。冷蔵庫内の小さな製氷室は機種で温度が異なるので、扉の星印と包装にある保存期限を照合します。
+8本分は2.99 × 8 ÷ 15。野菜を合わせると2人で約2.58ユーロ、1人当たり約1.29ユーロです。ご飯、キャベツ、調味料、光熱費は別です。残りの7本は次の一食で何本使うか決めておくと、冷凍室で半端な数を持て余しません。
 
-## デュッセルドルフで寄れる2店舗
+まとめ買いなら、12月14日発売の限定品に[魚スティック30本入り](https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-900-g-000000000000304107)（900g・4.99ユーロ）と[皮付きサーモン4切れ入り](https://www.aldi-sued.de/produkt/golden-seafood-lachsfiletportionen-500-g-000000000000267461)（125g×4・7.49ユーロ）もあります。魚スティックは⑥を2箱買うと5.98ユーロなので、30本使い切れるなら差は0.99ユーロ。皮付きサーモンは⑦と商品名も仕様も違います。限定品の在庫と販売期間は店で確認してください。
 
-| 店舗 | 所在地・通常営業時間 | 買い物の組み立て方 |
-|---|---|---|
-| ALDI SÜD・Bilker Arcaden内 | Friedrichstraße 129–133, 40217 Düsseldorf。月〜土8:00〜21:00、日曜休業 | 商業施設でほかの用事を済ませた後、最後に冷凍品を買うと持ち歩く時間を短くできます。[店舗公式](https://www.aldi-sued.de/filialen/l/duesseldorf/friedrichstr-129-133/b215) |
-| REWE・Stadtmitte店 | Am Wehrhahn 43, 40211 Düsseldorf。月〜土7:00〜24:00、日曜休業 | 遅い帰宅時にも候補にしやすい店舗。店舗ページのチラシで当週の対象品を確認できます。[店舗公式](https://www.rewe.de/marktseite/duesseldorf-stadtmitte/8700045/rewe-markt-am-wehrhahn-43/) |
+## コンロやエアフライヤーで作る副菜と軽食
 
-営業時間は2026年11月29日確認。祝日・年末の特別営業時間と個別商品の当日在庫は、来店前に各店で確認してください。
+⑤のPfannengemüseはフライパン用の野菜です。Asiatische Artはアジア風という意味で、しょうゆ味とまでは分かりません。焼きそばに合わせるなら、袋の手順で野菜を加熱して味を見ます。麺のソースを最初に全部加えてしまうと、最後に塩気を調整しにくくなります。
 
-## 落とし穴
+⑧は、じゃがいもの生地で具を包んだKartoffeltaschen。Frischkäse-Kräuterはハーブ入りクリームチーズのことです。ひまわり油で予備加熱してあり、メーカーが熱風式のエアフライヤー（Heißluftfritteuse）に対応と案内しています。予備加熱済みでも仕上げの調理があるので、手元の袋で機器ごとの温度と時間を読みます。
 
-- **Rahm・Butterには味が付いています。** バターやクリームが入ると、和風の煮物には風味が強く出ます。乳成分を避ける場合も、野菜の写真と「vegetarisch」の表示だけで判断せず、原材料欄を確認します。
-- **同じブランドの別フレーバーを取り違える。** 「Spinat-Mozzarella」と「Frischkäse-Kräuter」は別のポテトポケット。価格札が同じでも具材は異なります。
-- **大袋ほど割安とは限りません。** ALDI SÜDのほうれん草は450gで0.89€、小分けのRahmspinat-Minisは800gで1.85€。kg単価はそれぞれ1.98€と2.31€です。使う量を調整しやすい形に差額を払うかで選べます。
-- **「冷凍で買ったからいつまでも同じ期限」は誤りです。** たとえばREWEの掲載ほうれん草は、1つ星（−6℃）で4日、2つ星（−12℃）で3週間、3つ星（−18℃）で箱側面の表示まで。食品ごとに手元の包装の指示を優先してください。
+⑨のフラムクーヘンは薄い生地の上に4種類のチーズをのせた軽食です。255gを2人で分けると1人約128g。スープが主役の日なら細長く切って添え、一皿で夕食にするなら量を確かめてから買います。
+
+![オレンジのスプーンですくったアイスの中にチョコチップとクッキー生地が見える](/assets/images/living/l586-cookie-dough-ice-cream.webp "Cookie Doughアイスの一例。⑩のMUCCIの現行パッケージは早見表の商品リンクで確認できます。")
+
+⑩の500mLを100mLずつ取り分けると5回分。1回は約0.56ユーロです。売り場ではアイスの単価が1L当たり、魚や野菜は1kg当たりなので、アイス同士、魚同士のように同じ単位で比べます。
+
+## 手順｜買い物前に冷凍室を見て、会計前に冷凍ケースへ
+
+1. 冷凍室の星印と温度を確かめ、入る箱の大きさを見ておきます。小さな製氷室と独立型の冷凍庫では、同じ商品の保存表示が違うことがあります。
+2. 使える調理器具を決めます。Topfは鍋、Pfanneはフライパン、Mikrowelleは電子レンジ。電子レンジなら加熱する量とワット数を両方確認します。
+3. ほかの買い物を済ませたら冷凍ケースへ。商品名、重さ、個数、調理表示を照合し、保冷バッグで持ち帰ります。
+4. 帰宅したら包装に合う冷凍室へ。外箱を外すときも、賞味期限、保存方法、原材料、調理欄を後で読めるように残します。
+
+①と②のREWEの保存表示を比べると、どちらも星1つ（−6℃）の区分は4日、星2つ（−12℃）は3週間、星3つ（−18℃）は箱の側面を参照とあります。この2品の表示例です。ほかの商品はそれぞれの箱や袋で確認してください。
+
+## デュッセルドルフで探すなら｜支店の選び方
+
+ビルク駅の近くでまとめて買う場合は、[ALDI SÜDの店舗検索](https://www.aldi-sued.de/filialen/l/duesseldorf/friedrichstrasse-129-133/b215)に「Friedrichstraße 129–133, 40217 Düsseldorf」と入力して、営業日を確認します。ほかの用事を済ませてから立ち寄ると、持ち歩く時間を短くできます。
+
+[REWEのAm Wehrhahn 43店](https://www.rewe.de/marktseite/duesseldorf-stadtmitte/8700045/rewe-markt-am-wehrhahn-43/)（40211 Düsseldorf）は通常、月〜土曜7時から深夜0時まで、日曜休業です。2026年12月24日は14時、31日は18時までと案内されています。①②の価格は商品ページの「Standort wählen」で購入先を指定して確認します。
+
+## 落とし穴｜似た言葉で間違えやすい3点
+
+- Jungerは「若い」、gehacktは「刻み」。葉の形を残したいならBlattspinatを探し、商品の説明と写真も確認します。
+- vegetarischでも乳製品を含むことがあります。原材料欄にあるSahne、Butter、Milcheiweißは、それぞれ生クリーム、バター、乳たんぱくです。
+- Umluftはオーブンの熱風、Ober-/Unterhitzeは上下加熱。エアフライヤーに対応するかは、別に機器名と調理欄で確かめます。
 
 ## そのまま使えるドイツ語
 
-| 売り場で聞きたいこと | 一言 |
-|---|---|
-| クリームなしの冷凍ほうれん草はありますか。 | Haben Sie tiefgekühlten Spinat ohne Sahne? |
-| この商品は電子レンジで調理できますか。 | Kann ich das in der Mikrowelle zubereiten? |
-| 一部だけ取り出して使えますか。 | Kann man das portionsweise entnehmen? |
+| 聞きたいこと | 店員に聞く一言 |
+| --- | --- |
+| クリームなしの刻みほうれん草はありますか。 | Haben Sie gehackten Spinat ohne Sahne? |
+| これは味付け済みですか。 | Ist das schon gewürzt? |
+| 一つずつ取り出せますか。 | Kann ich die Stücke einzeln entnehmen? |
+| フライパンでも作れますか。 | Kann ich das auch in der Pfanne zubereiten? |
 
-## 関連記事
-
-- [フラムクーヘン以外の一皿も知りたいときのドイツ郷土料理ガイド](/germany/ja/living/german-regional-cuisine-guide/)
-- [スープや野菜に合わせるドイツのパン図鑑](/germany/ja/living/germany-bread-guide/)
-- [食べた後の箱や袋はどこへ？ ドイツのごみ分別](/germany/ja/living/germany-waste-sorting-guide/)
+副菜に合わせる主菜を探すときは[ドイツの郷土料理ガイド](/germany/ja/living/german-regional-cuisine-guide/)を、箱や袋を片付けるときは[ドイツのごみ分別](/germany/ja/living/germany-waste-sorting-guide/)をご覧ください。
 
 ## 公式情報・参考ソース
 
-- [ALDI SÜD｜冷凍食品の売り場・容量・価格](https://www.aldi-sued.de/produkte/tiefkuehlung/k/1588161425467141)（2026年11月29日確認）
-- [ALDI SÜD｜冷凍野菜の種類とkg単価](https://www.aldi-sued.de/produkte/tiefkuehlung/tk-gemuese/k/1588161425467150)（2026年11月29日確認）
-- [REWE｜Beste Wahl Junger Spinatの調理・保存表示](https://www.rewe.de/shop/p/rewe-beste-wahl-junger-spinat-450g/157118)（2026年11月29日確認）
-- [REWE｜ja! Rahmspinatの原材料・調理・保存表示](https://www.rewe.de/shop/p/ja-rahmspinat-450g/207470)（2026年11月29日確認）
-- [ALDI SÜD｜MUCCI Funky American Cookie Dough](https://www.aldi-sued.de/produkt/mucci-funky-american-500-ml-cookie-dough-000000000102354001)（2026年11月29日確認）
+- [① REWE｜Junger Spinatの切り方、保存区分、200gの加熱方法](https://www.rewe.de/shop/p/rewe-beste-wahl-junger-spinat-450g/157118)（2026年12月15日確認）
+- [② REWE｜ja! Rahmspinatの原材料と鍋での調理](https://www.rewe.de/shop/p/ja-rahmspinat-450g/207470)（2026年12月15日確認）
+- [③ ALDI SÜD｜Rahmspinat 450gの特売表示](https://www.aldi-sued.de/produkt/all-seasons-rahmspinat-450-g-000000000000564789)（2026年12月15日確認）
+- [④ ALDI SÜD｜Buttergemüse 300g](https://www.aldi-sued.de/produkt/all-seasons-buttergemuese-300-g-000000000000564822)（2026年12月15日確認）
+- [⑤ ALDI SÜD｜アジア風のPfannengemüse](https://www.aldi-sued.de/produkt/all-seasons-pfannengemuese-750-g-asiatische-art-000000000577449002)（2026年12月15日確認）
+- [⑥ ALDI SÜD｜Fischstäbchenの衣と本数](https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-450-g-000000000000191386)（2026年12月15日確認）
+- [⑦ ALDI SÜD｜サーモン切り身の重量と切れ数](https://www.aldi-sued.de/produkt/golden-seafood-lachsfilets-250-g-000000000000191385)（2026年12月15日確認）
+- [⑧ ALDI SÜD｜ポテトの詰め物とエアフライヤーの表示](https://www.aldi-sued.de/produkt/speisezeit-kartoffeltaschen-600-g-frischkaese-kraeuter-000000000186680002)（2026年12月15日確認）
+- [⑨ ALDI SÜD｜4-Käseのフラムクーヘン](https://www.aldi-sued.de/produkt/frantastique-flammkuchen-255-g-4-kaese-000000000524158002)（2026年12月15日確認）
+- [⑩ ALDI SÜD｜MUCCI Cookie Doughの容量・単価](https://www.aldi-sued.de/produkt/mucci-funky-american-500-ml-cookie-dough-000000000102354001)（2026年12月15日確認）
+- [ALDI SÜD｜比較用のBackfisch-Stäbchen 405g](https://www.aldi-sued.de/produkt/golden-seafood-backfisch-staebchen-405-g-000000000000198709)（2026年12月15日確認）
+- [ALDI SÜD｜12月14日発売の魚スティック30本入り](https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-900-g-000000000000304107)（2026年12月15日確認）
+- [ALDI SÜD｜12月14日発売の皮付きサーモン4切れ](https://www.aldi-sued.de/produkt/golden-seafood-lachsfiletportionen-500-g-000000000000267461)（2026年12月15日確認）
+- [ALDI SÜD｜店舗を探して営業日を調べる](https://www.aldi-sued.de/filialen/l/duesseldorf/friedrichstrasse-129-133/b215)（2026年12月15日確認）
+- [REWE｜デュッセルドルフ・Am Wehrhahn 43店の営業時間](https://www.rewe.de/marktseite/duesseldorf-stadtmitte/8700045/rewe-markt-am-wehrhahn-43/)（2026年12月15日確認）

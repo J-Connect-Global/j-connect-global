@@ -2911,8 +2911,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
       "週末旅行",
@@ -2959,11 +2959,11 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（施設・観光局の案内を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-03-01"
     },
-    "image": "/assets/img/living/duesseldorf-weekend-trips.webp",
-    "image_alt": "川沿いの町とブドウ畑を見下ろす高台の古城",
+    "image": "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp",
+    "image_alt": "ストラスブールのプティット・フランス地区を流れる川と木組み家屋",
     "travel": {
       "regions": [
         "germany",
@@ -9164,8 +9164,8 @@
       "germany-train-travel-guide",
       "nrw-school-holidays-2026-2027"
     ],
-    "image": "/assets/img/living/nrw-family-day-trips.webp",
-    "image_alt": "秋の森で木柵越しにシカを観察する親子",
+    "image": "/assets/images/events/nrw-family-weekends-wild-01.webp",
+    "image_alt": "グラーフェンベルク野生動物公園の森で休むダマジカの群れ",
     "image_caption": "ケルン動物園で撮影された子ゾウのミン・ユング（2007年）。",
     "url": "/germany/ja/living/nrw-family-day-trips/",
     "markdown_path": "/content/living/nrw-family-day-trips.md",

@@ -13,10 +13,10 @@ last_verified: "2026-11-29"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/nrw-family-day-trips/"
 related_articles: ["duesseldorf-family-trip", "cologne-family-trip", "nrw-nature-relax-guide", "germany-train-travel-guide", "nrw-school-holidays-2026-2027"]
-image: "/assets/img/living/nrw-family-day-trips.webp"
-image_alt: "秋の森で木柵越しにシカを観察する親子"
-image_caption: "NRWの野生動物公園で過ごす週末をイメージしたAI生成画像。"
-image_credit: "J-Connect編集部（AI生成）"
+image: "/assets/images/events/nrw-family-weekends-wild-01.webp"
+image_alt: "グラーフェンベルク野生動物公園の森で休むダマジカの群れ"
+image_caption: "デュッセルドルフ市内で無料の森歩きと動物観察を楽しめるグラーフェンベルク野生動物公園。"
+image_credit: "Sven Volkens / Wikimedia Commons / CC BY-SA 4.0"
 official_sources:
   - title: "NRW観光局の雨の日の外出案内"
     url: "https://www.nrw-tourismus.de/kurztipps/regentage"
@@ -133,6 +133,12 @@ DASAは、家族で普段の仕事について話しながら道具や機械を�
 
 ゾウを見てから、雨が降ったら同じ一般入場券で入れる水族館へ。晴れた日でも、歩く距離を抑えたいときは園内図で遊び場を一つ決めて折り返すとよい。
 
+:::photo-gallery
+![上空から見たケルン動物園の園路と動物舎（2010年）](/assets/images/living/cologne-family-zoo-aerial-2010.webp "上空から見たケルン動物園。広い園内は、見たい動物と休憩場所を園内図で先に決めて回ると歩く距離を調整しやすい。")
+![上空から見たケルン動物園のゾウ舎（2010年）](/assets/images/living/cologne-family-elephant-house-2010.webp "ゾウ舎は園内で目印にしやすい大きな建物。ゾウを見た後に水族館へ移る順路も組める。")
+![ライン川を渡るケルン・ラインケーブルカー（2006年）](/assets/images/living/cologne-family-cable-car-2006.webp "動物園近くからライン公園側へ渡るケーブルカー。運行時期と当日の運行状況は、動物園とは別に確認する。")
+:::
+
 - **施設・所在地**　Kölner Zoo · Riehler Straße 173, 50735 Köln [地図](https://maps.google.com/?q=Riehler%20Stra%C3%9Fe%20173%2C%2050735%20K%C3%B6ln)
 - **料金・予約**　大人はネット€22.50〜・窓口€29.50、4〜12歳はネット€10.50〜・窓口€15、3歳以下無料。 公式ショップの日付別価格を比較。オンライン一般日券にはVRS圏内の交通券が付き、Düsseldorf発は適用区間を別途確認。
 - **駐車・アクセス**　動物園横に提携外の立体駐車場。混雑時は公共交通も候補。
@@ -174,6 +180,12 @@ DASAは、家族で普段の仕事について話しながら道具や機械を�
 **乳幼児・幼児・小学生｜晴天・無料｜車で15〜30分**
 
 森の中でシカやイノシシを観察する。動物が近くへ来るかはその日次第なので、見つからなければ遊び場や感覚の小径へ。入場も駐車も無料で、昼寝までの短時間でも組みやすい。
+
+:::photo-gallery
+![グラーフェンベルク野生動物公園の森にいるイノシシ](/assets/images/events/nrw-family-weekends-wild-02.webp "動物が見える距離は日によって違う。柵の前で待ち続けず、森歩きも予定に入れておく。")
+![グラーフェンベルク野生動物公園のWaldschule](/assets/images/events/nrw-family-weekends-wild-03.webp "交換室のあるWaldschule。開館日と家族プログラムは市の案内で確認する。")
+![グラーフェンベルク野生動物公園の木陰にあるピクニック席](/assets/images/events/nrw-family-weekends-wild-04.webp "森のピクニック席。寒い時期は日没に合わせて閉園が早まるため、昼前からの訪問が組みやすい。")
+:::
 
 - **施設・所在地**　Wildpark Grafenberg · Rennbahnstraße 60, 40629 Düsseldorf（市のナビ用住所） [地図](https://maps.google.com/?q=Rennbahnstra%C3%9Fe%2060%2C%2040629%20D%C3%BCsseldorf)
 - **料金・予約**　一般入場無料。 自由見学可。Waldschuleの家族プログラムは事前申込。冬は閉園が早いので市の季節別案内を確認。
@@ -229,7 +241,12 @@ DASAは、家族で普段の仕事について話しながら道具や機械を�
 
 公式案内　[入場](https://www.landschaftspark.de/besucherinformationen/eintritt/) ／ [駐車場](https://www.landschaftspark.de/besucherinformationen/anfahrt/) ／ [段差・トイレ](https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/) ／ [高炉と開園状況](https://www.landschaftspark.de/besucherinformationen/offnungszeiten/)
 
-![デュイスブルク北景観公園の遊歩道と草地の奥に見える製鉄所の煙突](/assets/images/living/nrw-family-park.webp "デュイスブルク北景観公園の遊歩道から見た旧製鉄所（2006年撮影）。")
+:::photo-gallery
+![デュイスブルク＝ノルト景観公園の高炉2号を望む産業景観](/assets/images/living/nrw-winter-duisburg-06.webp "高炉2号を望む産業景観。ベビーカーなら、まず平坦なビジターセンター周辺で距離を確かめる。")
+![デュイスブルク＝ノルト景観公園の高炉5号前に残る産業設備](/assets/images/living/nrw-winter-duisburg-03.webp "高炉5号前の産業設備。展望台は強風・雪・凍結時に閉鎖されるため、地上だけでも楽しめる順路を用意しておく。")
+![デュイスブルク＝ノルト景観公園に残る配管と高炉（2016年）](/assets/images/living/nrw-winter-duisburg-04.webp "配管と高炉が重なる園内風景。路面が変わる中心部の外では、ベビーカーを押す大人の負担も見込んでおく。")
+![デュイスブルク＝ノルト景観公園の高炉5号（2022年）](/assets/images/living/nrw-winter-duisburg-05.webp "公園の目印となる高炉5号。短時間ならビジターセンターと高炉の外観を結ぶ範囲に絞りやすい。")
+:::
 
 ### ナトゥアグート・オプホーフェン
 

@@ -10411,6 +10411,595 @@
         "/assets/images/living/pfand-inlet-768w.webp",
         "/assets/images/living/pfand-inlet-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feuerwerk5_Japantag_D%C3%BCssedorf_2014.JPG",
+      "author": "Bert.Kilanowski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/japan-day-duesseldorf-photo-20261202-480w.webp",
+        "/assets/img/events/japan-day-duesseldorf-photo-20261202-768w.webp",
+        "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp",
+        "/assets/img/events/japan-day-duesseldorf-photo-20261202-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GraphyArchy_-_Wikipedia_00564.jpg",
+      "author": "GraphyArchy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-mark-01.webp",
+        "/assets/images/events/japan-day-2027-mark-01-768w.webp",
+        "/assets/images/events/japan-day-2027-mark-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tiefl%C3%B6ffel,_Japantag_D%C3%BCsseldorf,_2023.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-mark-02.webp",
+        "/assets/images/events/japan-day-2027-mark-02-768w.webp",
+        "/assets/images/events/japan-day-2027-mark-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japan-Tag_2016_03.jpg",
+      "author": "Sven Volkens",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-prom-01.webp",
+        "/assets/images/events/japan-day-2027-prom-01-768w.webp",
+        "/assets/images/events/japan-day-2027-prom-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Rheinuferpromenade.jpg",
+      "author": "Joschi71",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-prom-02.webp",
+        "/assets/images/events/japan-day-2027-prom-02-768w.webp",
+        "/assets/images/events/japan-day-2027-prom-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_(6779874856).jpg",
+      "author": "Harald Hoyer from Schwerin, Germany",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-prom-03.webp",
+        "/assets/images/events/japan-day-2027-prom-03-768w.webp",
+        "/assets/images/events/japan-day-2027-prom-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rheinterrasse_in_Duesseldorf-Pempelfort,_von_Suedosten.jpg",
+      "author": "Wiegels",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-terr-01.webp",
+        "/assets/images/events/japan-day-2027-terr-01-768w.webp",
+        "/assets/images/events/japan-day-2027-terr-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rheinterrasse_in_Duesseldorf-Pempelfort,_von_Osten.jpg",
+      "author": "Wiegels",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-terr-02.webp",
+        "/assets/images/events/japan-day-2027-terr-02-768w.webp",
+        "/assets/images/events/japan-day-2027-terr-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japantag_2019_von_Oberkasseler_Br%C3%BCcke.jpg",
+      "author": "Alice Wiegand",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-terr-03.webp",
+        "/assets/images/events/japan-day-2027-terr-03-768w.webp",
+        "/assets/images/events/japan-day-2027-terr-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_-_Cecilienallee_-_Rheinpark_Golzheim_01_ies.jpg",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-park-01.webp",
+        "/assets/images/events/japan-day-2027-park-01-768w.webp",
+        "/assets/images/events/japan-day-2027-park-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_-_Cecilienallee_-_Rheinpark_Golzheim_04_ies.jpg",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-park-02.webp",
+        "/assets/images/events/japan-day-2027-park-02-768w.webp",
+        "/assets/images/events/japan-day-2027-park-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japan-Tag_D%C3%BCsseldorf,_2022_(1).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-fete-03.webp",
+        "/assets/images/events/japan-day-2027-fete-03-768w.webp",
+        "/assets/images/events/japan-day-2027-fete-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Rheinpromenade,_Japantag_2016_--_2016_--_2581.jpg",
+      "author": "Dietmar Rabich / Wikimedia Commons / Düsseldorf, Rheinpromenade, Japantag 2016 -- 2016 -- 2581",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-fete-04.webp",
+        "/assets/images/events/japan-day-2027-fete-04-768w.webp",
+        "/assets/images/events/japan-day-2027-fete-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:250523_Japantag_fireworks.jpg",
+      "author": "Iuliabac",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-fire-01.webp",
+        "/assets/images/events/japan-day-2027-fire-01-768w.webp",
+        "/assets/images/events/japan-day-2027-fire-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_(DE),_Rheinkniebr%C3%BCcke_--_2022_--_0131.jpg",
+      "author": "© Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-fire-02.webp",
+        "/assets/images/events/japan-day-2027-fire-02-768w.webp",
+        "/assets/images/events/japan-day-2027-fire-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feuerwerk3_Japantag_D%C3%BCssedorf_2014.JPG",
+      "author": "Bert.Kilanowski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/japan-day-2027-fire-04.webp",
+        "/assets/images/events/japan-day-2027-fire-04-768w.webp",
+        "/assets/images/events/japan-day-2027-fire-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Immermannstra%C3%9Fe_D%C3%BCsseldorf,_Blickrichtung_West,_April_2025.JPG",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-city-01.webp",
+        "/assets/images/events/japan-day-2027-city-01-768w.webp",
+        "/assets/images/events/japan-day-2027-city-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shochiku,_japanische_Lebensmittel,_Immermannstra%C3%9Fe,_D%C3%BCsseldorf,_2021.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-city-02.webp",
+        "/assets/images/events/japan-day-2027-city-02-768w.webp",
+        "/assets/images/events/japan-day-2027-city-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japanese_Restaurant_in_D%C3%BCsseldorf_III.jpg",
+      "author": "Nennokkk",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-city-03.webp",
+        "/assets/images/events/japan-day-2027-city-03-768w.webp",
+        "/assets/images/events/japan-day-2027-city-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kyoto_Porzellan,_Immermannstra%C3%9Fe,_D%C3%BCsseldorf,_November_2026_(1).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/japan-day-2027-city-04.webp",
+        "/assets/images/events/japan-day-2027-city-04-768w.webp",
+        "/assets/images/events/japan-day-2027-city-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D._dama,_D%C3%BCsseldorf_(DE)_--_2024_--_0076.jpg",
+      "author": "© Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/family-weekend-events-nrw-480w.webp",
+        "/assets/img/events/family-weekend-events-nrw-768w.webp",
+        "/assets/img/events/family-weekend-events-nrw.webp",
+        "/assets/img/events/family-weekend-events-nrw-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lnisches_Stadtmuseum_im_Haus_Sauer-9805.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-stadt-01.webp",
+        "/assets/images/events/nrw-family-weekends-stadt-01-768w.webp",
+        "/assets/images/events/nrw-family-weekends-stadt-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lnisches_Stadtmuseum_im_Haus_Sauer-9711.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-stadt-03.webp",
+        "/assets/images/events/nrw-family-weekends-stadt-03-768w.webp",
+        "/assets/images/events/nrw-family-weekends-stadt-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lnisches_Stadtmuseum_im_Haus_Sauer-9808.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-stadt-04.webp",
+        "/assets/images/events/nrw-family-weekends-stadt-04-768w.webp",
+        "/assets/images/events/nrw-family-weekends-stadt-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blick_in_die_Sonderausstellung_%22Werdendes_Ruhrgebiet%22.jpg",
+      "author": "Deimel und Wittmar (Photo) Ruhr Museum (copyright holder)",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-ruhr-02.webp",
+        "/assets/images/events/nrw-family-weekends-ruhr-02-768w.webp",
+        "/assets/images/events/nrw-family-weekends-ruhr-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenbahn_Essen_Zollverein_2007151236.jpg",
+      "author": "Clic",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-ruhr-03.webp",
+        "/assets/images/events/nrw-family-weekends-ruhr-03-768w.webp",
+        "/assets/images/events/nrw-family-weekends-ruhr-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenbahn_Essen_Zollverein_2007151239.jpg",
+      "author": "Clic",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-ruhr-04.webp",
+        "/assets/images/events/nrw-family-weekends-ruhr-04-768w.webp",
+        "/assets/images/events/nrw-family-weekends-ruhr-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sven_Volkens_-_Wildpark_D%C3%BCsseldorf_Sommerfest_2015_06.JPG",
+      "author": "Sven Volkens",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-wild-01.webp",
+        "/assets/images/events/nrw-family-weekends-wild-01-768w.webp",
+        "/assets/images/events/nrw-family-weekends-wild-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sus_scrofa,_D%C3%BCsseldorf_(DE)_--_2024_--_0268.jpg",
+      "author": "© Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-wild-02.webp",
+        "/assets/images/events/nrw-family-weekends-wild-02-768w.webp",
+        "/assets/images/events/nrw-family-weekends-wild-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wildpark_duesseldorf_waldschule.jpg",
+      "author": "Pixelcrew",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-wild-03.webp",
+        "/assets/images/events/nrw-family-weekends-wild-03-768w.webp",
+        "/assets/images/events/nrw-family-weekends-wild-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Picknickplatz_01_im_Wildpark_D%C3%BCsseldorf.jpg",
+      "author": "Clisch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-wild-04.webp",
+        "/assets/images/events/nrw-family-weekends-wild-04-768w.webp",
+        "/assets/images/events/nrw-family-weekends-wild-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-09-07-beuel-puetzchens-markt-handy-2024-003.jpg",
+      "author": "© Andreas Axel Kirch / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-bonn-01.webp",
+        "/assets/images/events/nrw-family-weekends-bonn-01-768w.webp",
+        "/assets/images/events/nrw-family-weekends-bonn-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019-09-06-bonn-puetzchens-markt-2019-festumzug-07.jpg",
+      "author": "© Andreas Axel Kirch / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-bonn-02.webp",
+        "/assets/images/events/nrw-family-weekends-bonn-02-768w.webp",
+        "/assets/images/events/nrw-family-weekends-bonn-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019-09-06-bonn-puetzchens-markt-2019-festumzug-92.jpg",
+      "author": "© Andreas Axel Kirch / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-bonn-03.webp",
+        "/assets/images/events/nrw-family-weekends-bonn-03-768w.webp",
+        "/assets/images/events/nrw-family-weekends-bonn-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-09-05-beuel-puetzchens-markt-2024-001.jpg",
+      "author": "© Andreas Axel Kirch / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-bonn-04.webp",
+        "/assets/images/events/nrw-family-weekends-bonn-04-768w.webp",
+        "/assets/images/events/nrw-family-weekends-bonn-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eingang_zur_Zentralbibliothek_D%C3%BCsseldorf_im_KAP1-0978.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-kap-01.webp",
+        "/assets/images/events/nrw-family-weekends-kap-01-768w.webp",
+        "/assets/images/events/nrw-family-weekends-kap-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022-10-15_Zentralbibliothek_D%C3%BCsseldorf_photo-1.jpg",
+      "author": "Velopilger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-kap-02.webp",
+        "/assets/images/events/nrw-family-weekends-kap-02-768w.webp",
+        "/assets/images/events/nrw-family-weekends-kap-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_D%C3%BCsseldorf,_Bibliothek_der_Dinge,_August_2024.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/nrw-family-weekends-kap-03.webp",
+        "/assets/images/events/nrw-family-weekends-kap-03-768w.webp",
+        "/assets/images/events/nrw-family-weekends-kap-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_-_Mannesmannufer%2BRheinkniebr%C3%BCcke_02_ies.jpg",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebPおよびJPEG変換。同一ライセンスで掲載。",
+      "files": [
+        "/assets/img/events/germany-belonging-three-layers.webp",
+        "/assets/img/events/germany-belonging-three-layers-768w.webp",
+        "/assets/img/events/germany-belonging-three-layers-480w.webp",
+        "/assets/img/events/germany-belonging-three-layers-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zeit_f%C3%BCr_Brot,_neue_B%C3%A4ckerei_in_der_D%C3%BCsseldorfer_Altstadt,_Juni_2025_(2).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/belonging-bakery-counter.webp",
+        "/assets/images/events/belonging-bakery-counter-768w.webp",
+        "/assets/images/events/belonging-bakery-counter-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_D%C3%BCsseldorf,_B%C3%BCcherablage,_2022.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/belonging-library-trolley.webp",
+        "/assets/images/events/belonging-library-trolley-768w.webp",
+        "/assets/images/events/belonging-library-trolley-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%BCdpark_D%C3%BCsseldorf_Deichsee_Bank.jpg",
+      "author": "Ralf Hüls",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/belonging-deichsee.webp",
+        "/assets/images/events/belonging-deichsee-768w.webp",
+        "/assets/images/events/belonging-deichsee-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A4ckerei_Pass,_D%C3%BCsseldorf-Benrath,_September_2026_(3).jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "トリミング・縮小・WebPおよびJPEG変換。同一ライセンスで掲載。",
+      "files": [
+        "/assets/img/living/germany-manners-mistakes-japanese.webp",
+        "/assets/img/living/germany-manners-mistakes-japanese-768w.webp",
+        "/assets/img/living/germany-manners-mistakes-japanese-480w.webp",
+        "/assets/img/living/germany-manners-mistakes-japanese-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:465c_Stadthagen_Radstreifen_Z241.jpg",
+      "author": "Ulamm",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/manners-stadthagen-241.webp",
+        "/assets/images/living/manners-stadthagen-241-768w.webp",
+        "/assets/images/living/manners-stadthagen-241-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Radfahrstreifen_Caffamacherreihe_(Hamburg).jpg",
+      "author": "Flor!an",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/manners-hamburg-cycle.webp",
+        "/assets/images/living/manners-hamburg-cycle-768w.webp",
+        "/assets/images/living/manners-hamburg-cycle-480w.webp"
+      ]
     }
   ]
 }

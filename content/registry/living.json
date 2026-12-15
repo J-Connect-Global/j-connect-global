@@ -8451,14 +8451,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-16：法令・公的機関の原典で確認。習慣の部分と責任の所在は記事内に未確認・編集部の整理と明記",
-      "last_reviewed_at": "2026-11-16",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-05-16"
     },
-    "title": "ドイツで日本人がやりがちな「知らずに失礼」8選｜チップ・あいさつ・日曜の音・自転車レーン【2026年】",
+    "title": "ドイツの生活マナー8場面｜チップ、日曜の音、自転車道で迷ったら",
     "category": "暮らし・買い物",
-    "summary": "ドイツ生活で日本人がうっかりやりがちな8つの場面を、チップ、お店でのあいさつ、日曜や夜の音、自転車レーン、遅刻の連絡などに分けて整理。法律で決まっていること、地域や建物ごとの決まり、ただの習慣を見分けるコツも紹介します。",
+    "summary": "レストランでいくら払う？ 日曜に棚を組み立ててもいい？ ドイツの8つの場面から、法律、建物や店の決まり、人によって違う習慣を見分けます。その場で尋ねるドイツ語も添えました。",
     "published_at": "2026-11-16",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-manners-mistakes-japanese/",
     "tags": [
       "マナー",
@@ -8470,7 +8470,7 @@
       "生活立ち上げ",
       "文化の違い"
     ],
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-first-30-days",
       "bicycle-rules-germany",
@@ -8478,6 +8478,18 @@
       "germany-waste-sorting-guide"
     ],
     "official_sources": [
+      {
+        "title": "道路交通規則別表2｜標識240・241",
+        "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
+      },
+      {
+        "title": "営業法107条3項｜任意で支払うチップ",
+        "url": "https://www.gesetze-im-internet.de/gewo/__107.html"
+      },
+      {
+        "title": "価格表示規則13条5項｜飲食店のサービス料など",
+        "url": "https://www.gesetze-im-internet.de/pangv_2022/__13.html"
+      },
       {
         "title": "価格表示規則2条：総額（税・その他の価格要素を含む価格）の定義",
         "url": "https://www.gesetze-im-internet.de/pangv_2022/__2.html"
@@ -8500,9 +8512,9 @@
       }
     ],
     "image": "/assets/img/living/germany-manners-mistakes-japanese.webp",
-    "image_alt": "ドイツのカフェで店員とあいさつを交わす客",
-    "image_caption": "AI生成の編集イメージ。ドイツのカフェで店員とあいさつを交わす客。",
-    "image_credit": "J-Connect"
+    "image_alt": "デュッセルドルフのベンラート地区にあるパン屋の入口",
+    "image_caption": "パン屋のドアを開けたら、まずは短い挨拶から。デュッセルドルフ、2026年9月。",
+    "image_credit": "Kürschner / Wikimedia Commons / CC0 1.0"
   },
   {
     "id": "L117",

@@ -481,5 +481,80 @@
       "返金券で迷いやすいこと": "返金券はどこで-いつまで使える",
       "参照日と図の出典": "暮らしに取り入れる小さな工夫"
     }
+  },
+  "/germany/ja/events/japan-day-duesseldorf/": {
+    "map": "/assets/images/events/japan-day-duesseldorf-guide-map-v2.webp",
+    "sources": [
+      "https://www.visitduesseldorf.de/attraktionen/marktplatz-am-rathaus-feff7cfc11",
+      "https://de.wikipedia.org/wiki/Marktplatz_(Düsseldorf)",
+      "https://www.visitduesseldorf.de/attraktionen/burgplatz-e71a019220",
+      "https://de.wikipedia.org/wiki/Burgplatz_(Düsseldorf)",
+      "https://www.rheinterrasse.de/",
+      "https://de.wikipedia.org/wiki/Rheinterrasse_(Düsseldorf)",
+      "https://www.duesseldorf.de/sportamt/laufen-in-duesseldorf/rheinparkrunde",
+      "https://de.wikipedia.org/wiki/Rheinpark_Golzheim"
+    ],
+    "aliases": {
+      "同じ会場に-いくつもの日本-がある": "昼の舞台-屋台-コスプレをどう楽しむ",
+      "食は-懐かしさ-と-翻訳-が交わる場所": "昼の舞台-屋台-コスプレをどう楽しむ",
+      "コスプレが公共空間を変える": "昼の舞台-屋台-コスプレをどう楽しむ",
+      "花火は一日の締めくくり以上のもの": "ライン川の花火まで残るなら-帰る駅も決める",
+      "在住日本人にとっての見え方": "なぜデュッセルドルフで日本デーなのか",
+      "訪問に必要な情報": "2027年の開催日-会場と-これから決まること",
+      "まとめ": "なぜデュッセルドルフで日本デーなのか"
+    }
+  },
+  "/germany/ja/events/family-weekend-events-nrw/": {
+    "map": "/assets/images/events/family-weekend-events-nrw-guide-map-v2.webp",
+    "sources": [
+      "https://www.koelnisches-stadtmuseum.de/besuchen/tickets-anfahrt/",
+      "https://de.wikipedia.org/wiki/Kölnisches_Stadtmuseum",
+      "https://ruhrmuseum.de/besuch/informationen",
+      "https://de.wikipedia.org/wiki/Ruhr_Museum",
+      "https://www.duesseldorf.de/stadtgruen/wald/wildpark",
+      "https://de.wikipedia.org/wiki/Wildpark_im_Grafenberger_Wald",
+      "https://www.bonn.de/veranstaltungskalender/veranstaltungen/hauptkalender/maerkte/Puetzchens-Markt",
+      "https://commons.wikimedia.org/wiki/Category:Pützchens_Markt",
+      "https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek",
+      "https://unternehmerschaft.wigadi.de/standorte/kap1-zentralbibliothek/"
+    ],
+    "aliases": {
+      "nrwは一つの観光地ではない": "何を一緒に発見したい",
+      "博物館は静かに歩くだけの場所ではない": "現地で見つける-地域の物語",
+      "市民祭で地域の顔を見る": "現地で見つける-地域の物語",
+      "産業遺産から-働く街-を知る": "現地で見つける-地域の物語",
+      "自然イベントは季節を読む時間": "現地で見つける-地域の物語",
+      "子どもが言葉を全部分からなくても": "現地で見つける-地域の物語",
+      "行く前に必要な確認": "行く前に確認したいこと",
+      "まとめ": "行く前に確認したいこと"
+    }
+  },
+  "/germany/ja/events/columns/germany-belonging-three-layers/": {
+    "aliases": {
+      "孤独は-社交性不足-だけではない": "今の生活に足りないのは-どんな時間だろう",
+      "居場所の三つの層": "今の生活に足りないのは-どんな時間だろう",
+      "顔見知りが街を生活圏に変える": "顔見知りができるまで-同じ店に戻ってみる",
+      "役割が会話の負担を軽くする": "雑談が苦手なら-一緒に何かできる場所へ",
+      "深い関係には予定が必要なこともある": "また今度-を-短い散歩の約束に変える",
+      "日本語の場と現地の場は競争しない": "日本語で話せる安心と-近所で会える心強さ",
+      "合わない場から離れてよい": "一度行った場所に-戻らない選択もある",
+      "孤独が生活を壊し始めたら": "一人で抱え込むのがつらいときの相談先",
+      "まとめ": "一人で抱え込むのがつらいときの相談先"
+    }
+  },
+  "/germany/ja/living/germany-manners-mistakes-japanese/": {
+    "aliases": {
+      "この記事の読み方-場面の例は-再構成-です": "迷ったら-まず何を確認する",
+      "1-会計でチップを渡さず-そのまま帰る": "1-チップは-払う総額を伝えると簡単",
+      "2-お店や待合室に無言で入る": "2-小さな店で-まだ注文が決まっていないとき",
+      "3-日曜-祝日に-音の出る作業をする": "3-日曜の棚作りと庭の芝刈りは-確認先が違う",
+      "4-自転車レーンの上を歩く-立ち止まる": "4-青い標識の白い線は-横か縦か",
+      "5-予約や約束に遅れるのに-連絡しない": "5-予約に遅れそうなら-着ける時刻を伝える",
+      "6-初対面の大人に-いきなり友達口調で話しかける": "6-初対面では-sie-と-du-のどちらを使う",
+      "7-レジで-袋詰めに時間をかける": "7-袋詰めの場所が小さなスーパーで",
+      "8-ドアを押さえない-お礼を言わない": "8-ドアを押さえてくれた人に-一言返すなら",
+      "まとめ-迷ったときの3つの確認": "聞き返したいときの三つの言い方",
+      "公式情報-参考ソース": "法令の確認先"
+    }
   }
 }

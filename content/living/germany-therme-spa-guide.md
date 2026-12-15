@@ -3,22 +3,22 @@ id: "T-THERME"
 title: "ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方"
 slug: "germany-therme-spa-guide"
 category: "季節・文化"
-summary: "ドイツの温泉・テルメ6施設を水着・サウナ・子どもの年齢条件で比較。ケルンとアーヘンの親子3人の入浴・駐車代、NRW4施設のクリスマスイブ・大みそか・元日の営業時間、予約と交通を確認できます。"
+summary: "ドイツの温泉・テルメ6施設を水着のルール、子どもの年齢、曜日で比較。温浴とサウナの券種、親子3人の土曜予算、最寄り駅からの行き方、2026〜27年の年末年始の特別営業を案内します。"
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
-last_verified: "2026-11-29"
-next_review: "2027-02-28"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/germany-therme-spa-guide/"
 article_standard: "2026-11"
 tags: ["ドイツの温泉", "テルメ", "サウナ", "デュッセルドルフ", "子連れ", "スパ"]
 image_url: "/assets/img/living/germany-therme-spa-guide.webp"
-image_caption: "ドイツのテルメをイメージしたAI生成画像。"
-image_credit: "J-Connect編集部"
+image_caption: "アーヘンのCarolus Thermen。青い光が天井と中央の温浴プールを照らす（2022年8月）。"
+image_credit: "CT.Henn / Wikimedia Commons / CC BY-SA 4.0"
 image: "/assets/img/living/germany-therme-spa-guide.webp"
 hero_image: "/assets/img/living/germany-therme-spa-guide.webp"
-image_alt: "森に面した温浴プールの湯気と木造のサウナ棟を描いたイメージ"
+image_alt: "高い柱に囲まれたアーヘンの温浴プールと雲を映す天井"
 related_articles: ["aachen-day-trip", "cologne-family-trip", "munich-weekend-trip", "germany-train-travel-guide"]
 official_sources:
   - title: "vabali Düsseldorf｜料金・地図・予約"
@@ -45,174 +45,242 @@ official_sources:
     url: "https://www.bad-wildbad.de/de/palais-thermal/"
   - title: "Therme Erding｜通常日と割増日の料金"
     url: "https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/"
-  - title: "Therme Erding｜家族エリアと予約"
+  - title: "Therme Erding｜家族向けエリアのギフト券"
     url: "https://shop.therme-erding.de/2-stunden-therme"
 ---
 
 # ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方
 
-「夫婦で同じお湯に入りたい。でも水着は脱ぎたくない」。デュッセルドルフからなら、ケルンの温浴券でこの希望がかないます。逆に、もっと近い湖畔のvabaliはプールも水着不可です。行き先を決める前に、同じ館内でも変わる服装と年齢の境界を見ておきましょう。
+「夫婦で一緒に温泉に入りたい。二人とも水着のままで」。デュッセルドルフからなら、ケルンまで足を延ばして温浴だけの券を買えば、この希望がかないます。もっと近い湖畔のvabaliでは、サウナを使わなくても、プールに入るときには水着を脱ぎます。
 
-## まず結論｜水着のままならどこまで行ける？
+行き先を決める鍵は、誰と、何曜日に、どの浴槽まで一緒に行きたいか。例えば2歳と7歳のきょうだいがオイスキルヒェンのヤシの下で一緒に泳げる日は、上の子の年齢で決まります。
 
-初めてなら、**水着で男女一緒に入れる温浴エリア（Thermalbad）のみ**を選ぶと過ごし方を想像しやすくなります。ケルンでは2時間19.50ユーロから、アーヘンでは3時間半19ユーロから。ゆっくり話しながら湯につかう日と、汗をかいて静かに休む日では、買う券も持ち物も変わります。
+## まず結論｜水着・子どもの年齢で選ぶ6施設
 
-日本の温泉でよく見る「のれんで男女に分かれ、その先は裸」という区切りは、次の6施設には当てはまりません。男女共用でも水着必須のプールがあります。**textilfrei** は水着を外して利用する区画の表示。裸で水に入ることと、休憩室や食堂でどう過ごすかは別の規則です。また「スパ」には天然温泉を主役にする浴場のほか、サウナやマッサージを中心にした施設も含まれます。
+男女共用かどうかと、水着が必要かどうかは別々に確かめます。Thermalbadは温浴エリア、textilfreiは水着を外す区画。水着が任意の日には、着る人と着ない人が同じ浴槽に入ります。
 
-:::article-info
-**服装の違い（Claudius Therme）**
-
-| 区画 | 服装 |
-| --- | --- |
-| 一般の温浴プール | 水着を着けて、男女一緒に入る。 |
-| サウナ室 | 水着を脱ぎ、大判タオルを敷く。 |
-| レストラン | バスローブを羽織る。 |
-
-施設の服装案内をもとにJ-Connect編集部作成。浮遊浴槽には別ルールがあります。
-:::
-
-## あなたはどのケース？｜同行者と服装で選ぶ6施設
-
-| こんな日に | 行き先 | 決め手 |
+| 施設 | 一緒に入るなら | 子どもの条件 |
 | --- | --- | --- |
-| 夫婦で水着のまま温浴 | ケルン・Claudius | 温浴のみの2時間券。サウナを買い足す必要がない |
-| 夫婦で湖を眺めてサウナ | デュッセルドルフ・vabali | 男女共用。プールを含め水着を外す |
-| 女性同士で女性専用サウナへ | ケルン・Claudius | 屋内に女性専用区画。一般浴場や館内動線は共用 |
-| 街歩きと湯めぐり | アーヘン・Carolus | 温浴のみでも最短券は3時間半。6歳から |
-| 小さい子とヤシの下で水遊び | オイスキルヒェン | 3歳以下と4〜15歳で利用日が変わる |
-| 建築を楽しむ温泉旅行 | 黒い森・Palais Thermal | 12歳から。火曜は屋内浴槽が水着必須 |
-| 子どもと波のプール・滑り台へ | ミュンヘン近郊・Therme Erding | 家族向けの基本券に波のプールとGalaxyを含む |
+| 1. ケルン・Claudius Therme | 温浴は水着必須。屋内に女性専用サウナもある | 6歳から。6〜15歳は親権者など保護者同伴 |
+| 2. アーヘン・Carolus Thermen | 温浴は水着必須。サウナ側のプールは水着不可 | 6歳から。6〜15歳は責任を持って付き添う人と |
+| 3. デュッセルドルフ・vabali | サウナもプールも水着不可 | 12歳から。12〜17歳は親権者など保護者同伴 |
+| 4. Therme Euskirchen | ヤシの温浴エリアは水着必須。サウナ区画は水着不可 | ヤシの下は0〜3歳は毎日、4〜15歳は家族日。サウナは16歳から |
+| 5. バート・ヴィルトバート・Palais Thermal | 屋内浴槽は火曜のみ水着必須。他の日は任意。水着サウナあり | 12歳から |
+| 6. Therme Erding | 温浴・波のプール・滑り台は水着。16歳から水着サウナも選べる | 家族エリアは全年齢。12歳未満は大人と。滑り台ごとの制限あり |
 
-## NRWで日帰りするなら｜4施設の料金・アクセス・予約
+1〜4はノルトライン＝ヴェストファーレン州（NRW）、5と6は南ドイツです。番号は施設の位置を見比べるためのもの。各地の最寄り駅と入口は下の施設別案内で確認できます。
 
-### デュッセルドルフのvabali spa｜湖畔で過ごす半日
+![NRWの4施設と、南ドイツのバート・ヴィルトバート、エルディングにある2施設](/assets/images/living/germany-therme-spa-guide-guide-map-v2.webp "①〜⑥は別々の旅先です。地図の点は各施設の所在地で、入口や駐車場の位置ではありません。編集部作成。地点データ © OpenStreetMap contributors。")
 
-Elbseeに面し、サウナの後に庭や暖炉のある休憩室でのんびりできる施設。夫婦で別々のサウナを試すなら、先に待ち合わせ場所を決めておきましょう。スマホなど撮影可能な機器は電源を切ってロッカーへ。サウナもプールも水着を外し、移動時はタオルかガウン、レストランと隣接ラウンジではガウンを着ます。
+[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
-- **入場料**　通常2時間27.50ユーロ、4時間36.50ユーロ。週末・祝日・クリスマス休暇期などの料金は順に29.50、39.50ユーロ。通常の4時間券を2人で買うと73ユーロです。
-- **年齢と予約**　12歳未満は入館不可。12〜17歳は親権者同伴。週末・休暇は公式ページの「Buchung & Shop」でDüsseldorfを選んで入場枠を予約。マッサージには別途入場券が必要です。
-- **行き方**　Schalbruch 210, 40721。デュッセルドルフ中心部ではなく市街地南東の湖畔です。ナビには公式ページ「Anfahrt」のピンを指定すると入口を探しやすくなります。[料金・地図・予約](https://www.vabali.de/duesseldorf/) ／ [持ち物・年齢](https://www.vabali.de/faq/)
+## 落とし穴｜年末年始の営業時間は日付ごとに変わる
 
-### ケルンのClaudius Therme｜水着派とサウナ派が一緒に行きやすい
+- 12月24日の午前中に8歳の子と出かけるなら、アーヘンの温浴とオイスキルヒェンの家族日が候補です。どちらも14時閉館。元日ならアーヘンは午後からなので、朝から泳ぎたい家族はケルンの11時開館と比べてみてください。
 
-一般浴場は水着必須。サウナ区画は水着不可で、屋内に女性専用部分があります。友人と女性だけでサウナに入りたい場合も、館内すべてが女性専用になるわけではありません。浮遊浴槽（Schwebebecken）では水着の有無を選べます。レストランを利用するならガウンを持参しましょう。
+| 施設・対象区画 | 12月24日（木） | 12月31日（木） | 1月1日（金） |
+| --- | --- | --- | --- |
+| 1. ケルン | 休館 | 09:00〜19:00 | 11:00〜24:00 |
+| 2. アーヘン | 09:00〜14:00 | 09:00〜14:00 | 15:00〜23:00 |
+| 3. デュッセルドルフ | 09:00〜16:00 | 09:00〜16:00 | 11:00〜24:00 |
+| 4. オイスキルヒェン・Palmenparadies | 09:00〜14:00 | 09:00〜17:00 | 10:00〜23:00 |
+| 5. バート・ヴィルトバート | 休館 | 10:00〜18:00 | 11:00〜22:00 |
+| 6. エルディング・温浴と屋内の家族エリア | 09:00〜14:00 | 09:00〜17:00 | 11:00〜23:00 |
 
-- **入場料**　2時間の温浴のみは平日19.50／週末・祝日22.50ユーロ。サウナ付きは同27.50／30.50ユーロ。子ども割引はなく、土曜に大人2人と8歳の子が一般浴場だけを使う場合、入浴料は計67.50ユーロです。
-- **入館条件**　6歳から。16歳未満は親権者同伴。個人客は事前予約不要で、公式料金ページ上部に混雑表示があります。グループは事前に人数・日付を施設へ連絡します。
-- **行き方**　Sachsenbergstraße 1, 50679 Köln。ライン川右岸のRheinpark側です。車は施設前の駐車場が1日3ユーロ。通常は9〜24時、最終入館22時30分。[料金・混雑状況](https://www.claudius-therme.de/oeffnungszeiten-preise/) ／ [地図](https://www.claudius-therme.de/kontakt-anfahrt/) ／ [館内の服装](https://www.claudius-therme.de/sauna-knigge/)
+- 閉館時刻から逆算すると、アーヘンの24日と31日は最終入館が12時30分、入浴終了が13時30分です。正午に着くと水に入れるのは着替えを含めて最大90分。ケルンの31日は17時30分が最終入館です。
 
-### アーヘンのCarolus Thermen｜街歩きの後、水着でゆっくり
+- オイスキルヒェンの公式カレンダーでFamilientag（家族日）と表示されたのは、この3日間では12月24日です。31日と元日は表示がありません。4〜15歳の子と訪れる場合は、券売画面に子どもの年齢を入れ、その日に家族全員分を選べるか確かめましょう。
 
-[アーヘン旧市街の日帰りガイド](/germany/ja/living/aachen-day-trip/)と組み合わせるなら、午後を市立の温浴施設に充てるプラン。水着を着る温浴エリアとサウナ利用を分けて買えます。共用サウナでは大判タオルを下に敷き、サウナ区画のプールには裸で入ります。移動時はガウンやタオルで体を覆えます。
+[ケルンの特別営業](https://www.claudius-therme.de/oeffnungszeiten-preise/) · [アーヘンの最終入館](https://carolus-thermen.de/oeffnungszeiten/) · [デュッセルドルフの営業時間](https://www.vabali.de/duesseldorf/) · [オイスキルヒェンの日付検索](https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/) · [バート・ヴィルトバートの冬休み](https://www.palais-thermal.de/sonderoeffnungszeiten) · [エルディングの区画別営業時間](https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/)
 
-- **入場料**　3時間半までの温浴のみは平日19／土日祝21ユーロ。サウナ込みは同40／44ユーロ。土日に2人なら温浴だけで42ユーロ、両方なら88ユーロです。
-- **入館条件**　6歳から。6〜15歳は責任を持てる同伴者が必要。一般入場の予約は受け付けていません。施術を希望する場合は別の予約ショップへ。
-- **行き方**　Passstraße 79, 52070 Aachen。中央駅から51番バスで「Carolus Thermen」下車。車なら館内直結の駐車場が滞在中6ユーロ、高さ制限1.95mです。[料金](https://carolus-thermen.de/preise/) ／ [入場と施術の予約](https://carolus-thermen.de/faq/) ／ [アクセス](https://carolus-thermen.de/anfahrt/)
+## あなたはどのケース？｜NRW4施設の料金・予約・アクセス
 
-![アーヘンのカロルス・テルメ、照明が水面に映る屋内の静養プール](/assets/images/living/carolus-thermen-ruhepool.webp "アーヘンのカロルス・テルメの静養プール。2013年撮影。")
+以下の料金は1人分。二つの料金を並べた箇所は、順に通常の平日、土日・祝日です。クリスマス休暇中の平日も割増になる施設があります。
 
-### Therme Euskirchen｜きょうだいの年齢で日付を決める
+### 1. ケルン｜Claudius Thermeで温浴券とサウナ券を使い分ける [Google マップ](https://www.google.com/maps/search/?api=1&query=50.950693%2C6.980456)
 
-水着で入るヤシの温浴エリア（Palmenparadies）、16歳以上で水着不可のVitaltherme & Sauna、年齢制限のないSportbadは、それぞれ別の利用先です。「子ども可」という表示だけで家族全員が同じ区画に入れるとは限りません。
-
-:::article-info
-**オイスキルヒェンの子ども券**
-
-| 年齢 | 利用条件 |
-| --- | --- |
-| 3歳以下 | ヤシの温浴エリアは毎日。無料券も予約。 |
-| 4〜15歳 | 家族日を選び、成人と一緒に入場。 |
-| 16歳から | 大人用のサウナ区画も利用できる。 |
-
-施設の家族日・入館条件をもとにJ-Connect編集部作成。
+:::photo-gallery
+![ケルンのZoobrückeとライン公園。橋のすぐ右、木立の間に見えるのがClaudius Therme（2020年5月）。](/assets/images/living/therme-germany-koeln-01.webp "ケルンのZoobrückeとライン公園。橋のすぐ右、木立の間に見えるのがClaudius Therme（2020年5月）。")
+![芝生越しのClaudius Thermeとライン川を渡るロープウェイの支柱（2009年3月）。](/assets/images/living/therme-germany-koeln-02.webp "芝生越しのClaudius Thermeとライン川を渡るロープウェイの支柱（2009年3月）。")
 :::
 
-- **3歳以下**　PalmenparadiesとSportbadは毎日無料。オンライン予約では無料の子ども券も人数に含めます。
-- **4〜15歳**　Palmenparadiesは成人同伴でFamilientagに利用。土日と指定の休暇日などが対象です。たとえば2歳と7歳のきょうだいなら、7歳の子が入れる日を先に選びます。
-- **予約・料金**　公式カレンダーの「Zieltag」に訪問日を入れ、区画と家族日の表示を確認。そのまま券売画面で希望日の合計額を確認できます。年齢証明を求められる場合があります。
-- **行き方**　Thermenallee 1, 53879 Euskirchen。駅から徒歩約1.8km、または866・985番バスで「Thermen & Badewelt Euskirchen」へ。小さい子と冬に出かけるなら帰りのバスも先に確認を。[日付別料金・予約](https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/) ／ [家族向けFAQ](https://www.badewelt-euskirchen.de/de/informationen/faq.php) ／ [交通案内](https://www.badewelt-euskirchen.de/de/informationen/kontakt-anfahrt.php)
+ライン公園の芝生の向こう、ロープウェイの支柱のそばにある浴場です。二人で温浴プールを楽しんだあと、一人はサウナ、もう一人はそのままお湯の中で過ごすなら、受付で券を分けます。土曜の2時間なら22.50＋30.50＝53ユーロ。合流は二人の券で入れる温浴側で。
 
-## 冬休みの営業早見表｜12月24日・大みそか・元日
+| 券種 | 2時間（平日／土日祝） | 4時間（平日／土日祝） |
+| --- | --- | --- |
+| 温浴のみ | €19.50／€22.50 | €26.50／€29.50 |
+| 温浴とサウナ | €27.50／€30.50 | €34.50／€37.50 |
 
-2026年12月24日（木）に8歳の子と泳ぐなら、オイスキルヒェンのヤシの温浴エリアは家族日で14時まで。ケルンのClaudius Thermeは終日休館です。元日にアーヘンへ行くなら、お昼を済ませてから出かけると15時の開館に合わせられます。
+サウナ側へ移るときに水着を脱ぎ、タオルかガウンを巻きます。屋内には女性専用のシャワーとサウナがあり、一般の温浴プールは男女共用です。浮遊浴槽（Schwebebecken）は服装が任意なので、利用するなら場所と料金を先に尋ねてください。食事をするならガウンが必要です。
 
-| 施設・区画 | 12月24日（木） | 12月31日（木） | 2027年1月1日（金） |
+通常は毎日9〜24時、最終入館は22時30分。個人は予約なしで当日受付、団体は事前に連絡します。子ども割引はありません。出発前に公式ページ上部の混雑表示を見ておくと、先に公園を歩くかどうか決めやすくなります。
+
+Sachsenbergstraße 1, 50679 Köln。Bf Deutz/MesseからKVBバス150番で、Im Rheinparkの次のThermalbad下車。車は正面の駐車場が1日3ユーロです。
+
+[ケルンの料金・混雑状況](https://www.claudius-therme.de/oeffnungszeiten-preise/) · [服装の決まり](https://www.claudius-therme.de/sauna-knigge/) · [屋内サウナ](https://www.claudius-therme.de/sauna/saunainnenbereich/) · [入口と駐車場](https://www.claudius-therme.de/kontakt-anfahrt/) · [KVBバス150番](https://www.kvb.koeln/haltestellen/showline/891/150/) · [子連れで歩くケルン](/germany/ja/living/cologne-family-trip/)
+
+### 2. アーヘン｜Carolus Thermenで旧市街歩きの後にひと休み [Google マップ](https://www.google.com/maps/search/?api=1&query=50.782937%2C6.0975208)
+
+:::photo-gallery
+![高い窓から光が入るアーヘンの温浴ホール。水着で利用する区画（2025年2月）。](/assets/images/living/therme-germany-aachen-01.webp "高い窓から光が入るアーヘンの温浴ホール。水着で利用する区画（2025年2月）。")
+![Carolus Thermenの静養用プール、Ruhepool（2013年7月）。](/assets/images/living/carolus-thermen-ruhepool.webp "Carolus Thermenの静養用プール、Ruhepool（2013年7月）。")
+![木陰に立つCarolus Thermenの案内板とガラス張りの入口（2019年6月）。](/assets/images/living/therme-germany-aachen-03.webp "木陰に立つCarolus Thermenの案内板とガラス張りの入口（2019年6月）。")
+![Passstraßeから見たアーヘンの立体駐車場。左手が車の入口（2013年7月）。](/assets/images/living/therme-germany-aachen-04.webp "Passstraßeから見たアーヘンの立体駐車場。左手が車の入口（2013年7月）。")
+:::
+
+ガラス張りの入口の先には、柱の並ぶ大きな温浴ホール。窓から外の緑が見える昼間と、天井に青い光が広がる夕方以降で印象が変わります。大聖堂を見て、旧市街で名物の焼き菓子プリンテンを買い、最後にここへ。夕食を街で食べるなら、帰りのバスの時刻まで決めてから入るとゆっくりできます。
+
+水着で入る温浴だけなら3時間半まで20／22ユーロ、4時間半まで22／24ユーロ、終日24／26ユーロ。サウナ込みは3時間半まで45／50ユーロです。サウナ側には水着で入れないプールもあります。移動中にガウンやタオルで体を覆っても、そちらの水に入るときは外します。
+
+通常は毎日9〜23時、最終入館21時30分、入浴終了22時30分。一般の入場は予約できません。マッサージなどの施術は別に事前予約できます。年齢確認用の顔写真付き公的身分証も持参を。
+
+Passstraße 79, 52070 Aachen。中央駅からバス51番でCarolus Thermen、市中心部からは34番でUngarnplatz（Carolus Thermen）下車。館内へ直接入れる立体駐車場は滞在中7ユーロ、高さ制限1.95m。背の高い車やルーフボックス付きの車は出発前に高さを確認しましょう。
+
+[アーヘンの券種と貸出料金](https://carolus-thermen.de/preise/) · [入館と施術の予約](https://carolus-thermen.de/faq/) · [バス・駐車場](https://carolus-thermen.de/anfahrt/) · [アーヘン日帰り観光](/germany/ja/living/aachen-day-trip/)
+
+### 3. デュッセルドルフ｜vabali spaでエルプ湖を眺める半日 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.183203%2C6.9103533)
+
+:::photo-gallery
+![vabaliのあるSchalbruch沿いから見たエルプ湖。施設の外の湖畔風景（2015年10月）。](/assets/images/living/therme-germany-vabali-01.webp "vabaliのあるSchalbruch沿いから見たエルプ湖。施設の外の湖畔風景（2015年10月）。")
+![手前左がウンターバッハ湖、奥の右がエルプ湖。隣り合う二つの湖を上空から望む（2016年6月）。](/assets/images/living/therme-germany-vabali-02.webp "手前左がウンターバッハ湖、奥の右がエルプ湖。隣り合う二つの湖を上空から望む（2016年6月）。")
+:::
+
+二つの湖が並ぶデュッセルドルフ南東部。vabaliが面しているのはエルプ湖（Elbsee）です。11のサウナと3つの蒸し風呂、3つのプールがあり、湯船を巡るよりも、サウナの合間に湖を眺めて長く休みたい日に向きます。12歳で入館できても、遊び場を目当てに子どもを誘うには不向きです。
+
+館内で水着は使いません。プールとサウナの外ではガウンを羽織り、レストランと隣のラウンジでも着用します。携帯電話とカメラは電源を切ってロッカーへ。ガウンのみのレンタルは6.50ユーロ、ガウンとサウナタオル2枚のセットは11.50ユーロです。
+
+通常は毎日9〜24時。2時間27.50／29.50ユーロ、4時間36.50／39.50ユーロ。2人で4時間なら通常の平日73ユーロ、土日祝79ユーロです。クリスマス休暇とギフト券には高い方の料金が適用されます。週末は予約画面でDüsseldorfを選んで入場枠を確保しましょう。日帰りのマッサージには別に最低2時間の入館券が必要です。
+
+公式案内の所在地はSchalbruch 210, 40721 Düsseldorf。中央駅からS1でHilden駅へ向かい、バスに乗り換えSchalbruch下車、そこから約900m歩きます。帰りの暗い時間にこの距離を歩くかどうかも、電車と車を選ぶ目安です。正面の駐車場は1.50ユーロ。
+
+[vabaliの料金と地図](https://www.vabali.de/duesseldorf/) · [デュッセルドルフの予約](https://www.vabali.de/duesseldorf/buchung-shop/) · [服装・年齢・交通のFAQ](https://www.vabali.de/faq/)
+
+### 4. オイスキルヒェン｜Therme Euskirchenの家族日を選ぶ [Google マップ](https://www.google.com/maps/search/?api=1&query=50.666345%2C6.802214)
+
+:::photo-gallery
+![Therme Euskirchenの正面入口。ヤシの間の階段の上がガラス張りの玄関（2020年6月）。](/assets/images/living/therme-germany-euskirchen-01.webp "Therme Euskirchenの正面入口。ヤシの間の階段の上がガラス張りの玄関（2020年6月）。")
+![オイスキルヒェン郊外。右奥の丸い屋根がテルメ。手前に並ぶ四角い池は別の施設（2018年9月）。](/assets/images/living/therme-germany-euskirchen-02.webp "オイスキルヒェン郊外。右奥の丸い屋根がテルメ。手前に並ぶ四角い池は別の施設（2018年9月）。")
+:::
+
+ヤシの下で水着で過ごしたいなら、入口で探す名前はPalmenparadiesです。競泳用プールなどがあるSportbadは別の区画。Vitaltherme & Saunaは水着を外す16歳以上の区画で、家族日でも年齢条件は変わりません。
+
+2歳と7歳のきょうだいなら、まずZieltag（希望日）に土日か指定の休暇日を入れ、PalmenparadiesにFamilientagと出る日を選びます。例えば2026年12月24日（木）は家族日。2027年最初の週末は1月2日（土）と3日（日）が候補です。4〜15歳の子には成人の同伴が必要です。
+
+次にオンラインショップで大人と子ども全員の券を選びます。3歳以下はPalmenparadiesとSportbadが毎日無料で、2歳の子にも無料券を取ります。7歳の子を加えたときに日付が灰色になる日は、窓口へ行ってもその組み合わせでは入れません。年齢を証明できるものを持参してください。
+
+営業時間と料金は日付・区画を選んで確認し、家族全員の合計額が出てから日付指定券を購入します。姉妹施設を含む案内では、施設名がEuskirchenになっているかも見てください。
+
+Thermenallee 1, 53879 Euskirchen。駅から歩くと約1.8km。バス866番または985番でThermen & Badewelt Euskirchenまで行けば、残りは約400mです。来館者用駐車場は無料です。
+
+[家族日と区画別料金](https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/) · [子ども券の条件](https://www.badewelt-euskirchen.de/de/informationen/faq.php) · [日付指定の入場券](https://www.badewelt-euskirchen.de/de/shop/mtp/) · [オイスキルヒェンへの行き方](https://www.badewelt-euskirchen.de/de/informationen/kontakt-anfahrt.php)
+
+## 親子3人でいくら？｜ケルンとアーヘンの土曜予算
+
+大人2人と8歳の子1人が、通常の土曜に車1台で訪れる場合の試算です。3人とも温浴のみ、割引なし。各施設の駐車代を含み、燃料・飲食・レンタルは含めません。時間は入館してからの滞在枠で、すべてをお湯の中で過ごせるわけではありません。
+
+| 施設・滞在枠 | 温浴3人分 | 駐車1台 | 合計 |
 | --- | --- | --- | --- |
-| [vabali Düsseldorf](https://www.vabali.de/duesseldorf/) | 9〜16時 | 9〜16時 | 11〜24時 |
-| [Claudius Therme・ケルン](https://www.claudius-therme.de/oeffnungszeiten-preise/) | 休館 | 9〜19時、最終入館17時30分 | 11〜24時 |
-| [Carolus Thermen・アーヘン](https://carolus-thermen.de/oeffnungszeiten/) | 9〜14時 | 9〜14時 | 15〜23時 |
-| [Euskirchen・Palmenparadies](https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/) | 9〜14時・家族日 | 9〜17時・家族日の表示なし | 10〜23時・家族日の表示なし |
+| 1. ケルン・2時間 | €22.50 × 3 | €3 | €70.50 |
+| 2. アーヘン・3時間半まで | €22 × 3 | €7 | €73 |
+| 1. ケルン・4時間 | €29.50 × 3 | €3 | €91.50 |
+| 2. アーヘン・4時間半まで | €24 × 3 | €7 | €79 |
 
-**アーヘンの14時閉館日は、12時30分が最終入館、13時30分が入浴終了**です。館内で3時間半過ごしたいなら午前中の到着を。12月25日も15時開館です。オイスキルヒェンの家族日表示は12月23〜27日と1月2・3日にあります。4〜15歳を連れる場合は、冬休み中でも人数と年齢を入れて希望日の券が選べるか確認してください。営業表は2026年11月29日確認。
+短い方の券同士なら、アーヘンは家族で2.50ユーロ多く払うと1時間半長くいられます。最初から4時間過ごす予定なら、アーヘンの方が12.50ユーロ安くなります。電車で行く場合、最初の2行から駐車代を引くとケルン67.50ユーロ、アーヘン66ユーロ。ここにそれぞれの往復運賃を足すと、自宅からの予算が出ます。
 
-### 車で行く家族の予算と、電車で行くときの最後の一区間
+## 旅先で訪ねたい南ドイツの2施設
 
-**大人2人と8歳の子が土曜に温浴だけを利用**し、タオルを持参する場合。ケルンは2時間の入浴料67.50ユーロに駐車3ユーロを加えて**70.50ユーロ**。アーヘンは3時間半までの入浴料63ユーロに駐車6ユーロを加えて**69ユーロ**です。滞在時間が違うので、昼食や着替えまで計画に含めて選びましょう。いずれも飲食・燃料・レンタルは別です。[ケルンの料金表](https://www.claudius-therme.de/oeffnungszeiten-preise/) ／ [アーヘンの料金表](https://carolus-thermen.de/preise/)
+### 5. バート・ヴィルトバート｜Palais Thermalで過ごす火曜日 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.749689%2C8.550747)
 
-- **vabali**　デュッセルドルフ中央駅からS1でHilden駅に向かい、Schalbruch停留所までバス、そこから約900m歩くのが施設の案内です。帰りに足元が暗くなる時期は、最後の徒歩区間とバスの発車時刻を照らし合わせてください。敷地前の駐車は滞在時間にかかわらず1台1.50ユーロ。クリスマス休暇の4時間券を大人2人で利用すると、駐車込み80.50ユーロです。[施設の交通・駐車案内](https://www.vabali.de/faq/)
-- **アーヘン**　中央駅から直接なら51番バス。旧市街で昼食を取った後なら、市内から34番でUngarnplatz (Carolus Thermen)へ向かう方法もあります。どちらの停留所からも入口までは短い徒歩です。大きな温浴プールには入水用リフトがあり、段差が気になる同行者は利用前に設備を確認できます。[交通案内](https://carolus-thermen.de/anfahrt/) ／ [館内設備](https://carolus-thermen.de/faq/)
-- **オイスキルヒェン**　利用者用駐車場は無料。駅からバスを使う場合も停留所から入口まで約400m歩きます。帰りのバスがすぐ出る日でも、着替え・精算・徒歩を先に引いて、湯から上がる時刻を決めておきましょう。[交通案内](https://www.badewelt-euskirchen.de/de/informationen/kontakt-anfahrt.php) ／ [駐車案内](https://www.badewelt-euskirchen.de/de/informationen/faq.php)
+:::photo-gallery
+![バート・ヴィルトバートのPalais Thermal。ケルナー通りに面したアーチのある正面玄関（2015年8月）。](/assets/images/living/palais-thermal-bad-wildbad-exterior.webp "バート・ヴィルトバートのPalais Thermal。ケルナー通りに面したアーチのある正面玄関（2015年8月）。")
+![カタリーナの噴水の向こうに見える赤い石造りの浴場（2015年8月）。](/assets/images/living/therme-germany-palais-02.webp "カタリーナの噴水の向こうに見える赤い石造りの浴場（2015年8月）。")
+![高いアーチに収まる窓。浴場の外からも細かな模様が見える（2015年8月）。](/assets/images/living/therme-germany-palais-03.webp "高いアーチに収まる窓。浴場の外からも細かな模様が見える（2015年8月）。")
+![ゾンマーベルク鉄道の山上駅から見下ろす浴場。背後には白い曲線の屋根が重なる（2015年8月）。](/assets/images/living/therme-germany-palais-04.webp "ゾンマーベルク鉄道の山上駅から見下ろす浴場。背後には白い曲線の屋根が重なる（2015年8月）。")
+:::
 
-## 旅行の目的地にしたい南ドイツの2施設
+黒い森の温泉町で、赤い石のアーチをくぐって入る歴史浴場です。1階には座って入れる小さな浴槽や気泡の出る浴槽など12の温浴プール。ムーア様式の広間で装飾を眺めながらお茶とケーキでひと休みする時間も、予定に入れておきたくなります。
 
-### Palais Thermal｜黒い森の歴史浴場は火曜が水着の日
+12歳から入館できます。屋内の浴槽で周りの人にも水着を着ていてほしいなら、火曜のTextilbadetagを選びます。普段の平日は13〜22時、土日祝は10〜22時。冬休みの火曜、2026年12月29日と2027年1月5日は特別に10時開館です。入浴とサウナは閉館30分前まで。
 
+ここでは「サウナ」の看板を二つに分けて読みます。2026年7月に加わったTextilsaunaは、温浴の入場料だけで使える水着サウナ。大きな窓が二つあり、温度は70℃です。一方、追加料金を払って入るSaunabereichは火曜も水着不可で、大判の敷きタオルが必要です。
 
-![ケルナー通りから見た歴史浴場パレ・テルマルの外観](/assets/images/living/palais-thermal-bad-wildbad-exterior.webp "パレ・テルマルの外観。バート・ヴィルトバート、2015年撮影。")
+3時間の温浴は22／23.50ユーロ、サウナ区画込みで28.50／30ユーロです。終日のサウナ込みは31／35ユーロで、温浴だけならここからも6.50ユーロ引き。通常の火曜日に2人で3時間、浴場と水着サウナだけなら合計44ユーロです。
 
-装飾のあるムーア様式の広間を抜け、小さな浴槽を巡るバート・ヴィルトバートの浴場。館内の歴史浴場と青い浴場では、通常は水着の人と裸の人が一緒に入れます。**ほかの人も水着の時間に入りたいなら、火曜に屋内浴槽を選びます。** サウナは火曜も水着不可。大判の敷きタオルが必要です。
+Kernerstraße 5, 75323 Bad Wildbad。プフォルツハイムからS6で終点Kurpark下車、入口まで歩いてすぐです。車ならP3 Palais ThermalかP4 Kurzentrumで利用客は最初の3時間が無料。駐車から入館、精算して車を出すまでを考えると、3時間券を使い切る日は駐車の超過分も見ておきましょう。
 
-12歳以上が対象。市の観光案内ではサウナ込み3時間が平日28.50／週末・祝日30ユーロ、1日31／35ユーロ。浴場のみは各6.50ユーロ引きです。所在地はKernerstraße 5, 75323 Bad Wildbad。P3「Palais Thermal」・P4「Kurzentrum」は利用者が3時間まで無料。入浴後に街を歩くなら駐車時間も計算に入れましょう。予約商品は施設ページの「Gutscheine & Reservierung」から選べます。[施設の曜日別案内・予約窓口](https://www.palais-thermal.de/preise-infos/) ／ [市の料金・駐車案内](https://www.bad-wildbad.de/de/palais-thermal/)
+[服装と通常営業時間](https://www.palais-thermal.de/preise-infos/) · [温浴券に含まれる水着サウナ](https://www.palais-thermal.de/therme) · [市の料金案内](https://www.bad-wildbad.de/de/palais-thermal/) · [鉄道と提携駐車場](https://www.palais-thermal.de/anfahrt)
 
-### Therme Erding｜子どもと遊ぶ区画、大人が静かに過ごす区画
+### 6. エルディング｜Therme Erdingの三つの区画を読み分ける [Google マップ](https://www.google.com/maps/search/?api=1&query=48.2902944%2C11.8867194)
 
-[ミュンヘン旅行](/germany/ja/living/munich-weekend-trip/)の一日を家族で使うなら、基本のTherme券で水着の温浴、波のプール、滑り台のGalaxyを回れます。滑り台は現地の個別の利用条件も確認してください。静かに休みたい16歳以上には水着のVitalOase、同じ16歳以上でもVitalTherme & Saunenは水着不可。予約画面で似た二つの名前を見分けてください。
+:::photo-gallery
+![エルディングのサウナ棟とドームの灯りが水面に映る。2010年に公開された施設写真。](/assets/images/living/therme-germany-erding-01.webp "エルディングのサウナ棟とドームの灯りが水面に映る。2010年に公開された施設写真。")
+![Galaxyの屋内スライダーが交差する様子。現在の運行情報は各コースの掲示を確認（2006年10月撮影）。](/assets/images/living/therme-germany-erding-02.webp "Galaxyの屋内スライダーが交差する様子。現在の運行情報は各コースの掲示を確認（2006年10月撮影）。")
+![夏の屋外スライダーとデッキチェア。冬の営業範囲とは異なる（2022年7月）。](/assets/images/living/therme-germany-erding-03.webp "夏の屋外スライダーとデッキチェア。冬の営業範囲とは異なる（2022年7月）。")
+:::
 
-基本券2時間は通常25ユーロ、週末・対象休暇・祝日32ユーロ。3歳以下は無料。2時間を超えると開始した30分ごとに3ユーロの延長料金がかかります。週末は入場予約を推奨。贈答券（Gutschein）を買っただけでは日時指定になりません。Thermenallee 1, 85435 Erding。ミュンヘンからS2でAltenerding駅へ向かい、案内に沿って約800m歩くか、曜日別の接続バスを使います。[料金・休止設備](https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/) ／ [公式券と予約条件](https://shop.therme-erding.de/2-stunden-therme) ／ [公共交通](https://www.therme-erding.de/infos/haeufige-fragen/)
+ミュンヘンから子どもと波のプールや滑り台を目当てに行くなら、まず基本のThermeを選びます。16歳以上で水着のサウナも試したい場合はVitalOase。よく似た名前のVitalTherme & Saunenを選ぶと、水着を外すサウナ側も含む券になります。
 
-## 手順｜出発前の荷造りから退館まで
+| 券・区画 | 入れる場所と服装 | 年齢と追加料金 |
+| --- | --- | --- |
+| Therme | 温浴、Wellenbad、Galaxy。水着で利用 | 全年齢。3歳以下は無料。各滑り台の制限は別 |
+| VitalOase | 水着で過ごす休息エリアと水着サウナ | 16歳以上。温浴券に1回の滞在につき10ユーロ加算 |
+| VitalTherme & Saunen | 水着不可のサウナ区画を含む全エリア券 | 16歳以上。専用の料金表で確認 |
 
-1. **券を選ぶ。** 日付、同行する子ども一人ひとりの年齢、入りたい区画を照合。時間券では着替え・精算の時間も予定に含めます。車や列車の所要時間は当日の経路で確認しましょう。[ドイツ鉄道の利用ガイド](/germany/ja/living/germany-train-travel-guide/)
-2. **荷物を分ける。** 一般浴場用の水着、体を拭くタオル、足先まで載せられる長いサウナタオル、移動用ガウン、浴場サンダル、ぬれ物袋。入場券・年齢証明と、レンタル用の支払い手段も用意します。ケルンでガウンを借りると8.50ユーロ。人数分必要なら持参との差が大きくなります。
-3. **更衣・シャワーを済ませる。** 水着を脱ぐ境界は入口の表示で確認。スマホをしまう前に集合場所と時刻を決めます。木製ベンチでは汗が直接付かないよう足の下までタオルを敷きます。
-4. **休憩・退館。** サウナを出たらガウンやタオルで体を覆い、飲食場所の服装を確認。リストバンドに飲食代を記録する施設では、返却時に入館時間・追加区画・飲食の明細を見て精算します。
+家族エリアは12歳未満なら大人と一緒に。波のプールも滑り台も終わるのは閉館20分前です。14時閉館のクリスマスイブに最後の一本を滑るなら、13時40分にはもう出る時間です。屋外スライダーの営業期間や点検で休止するコースは日付別に調べましょう。
 
-## 落とし穴｜入館してから困りやすいこと
+公式ページの表示はオンラインの最低料金です。基本の2時間は25ユーロから、土日・祝日・学校休暇は32ユーロから。4時間は37／44ユーロから。延長は30分に入るごとに3ユーロです。対象の月〜金曜に正午前に入る2時間の早朝枠（Frühschwimmer）は22ユーロからで、他の割引とは併用できません。
 
-- **「女性専用」の範囲を取り違える。** Damensaunaは女性専用のサウナ室・区画を指す場合があります。館内やプールも女性限定にしたい場合は対象範囲を尋ねましょう。
-- **水着で入れる日をサウナにも当てはめる。** Palais Thermalの火曜に水着必須なのは屋内浴槽。サウナのルールは別です。
-- **入場券とマッサージの予約を混同する。** アーヘンでは一般入場は当日、施術は事前予約が可能。vabaliでは施術だけの利用はできません。
-- **入館可能年齢だけで選ぶ。** 静かな休息を目的にする温浴施設と、子どもが滑り台で遊べる施設では過ごし方が違います。ケルンの観光も組み合わせるなら[子連れで回るケルン](/germany/ja/living/cologne-family-trip/)を参考に。
+当日窓口の料金は異なることがあります。予定が決まっているなら、ギフト用のGutscheinと日付指定のEintrittsticketを区別し、区画・人数・日付を入れて入場枠を確保します。オンラインで支払う金額は購入直前の合計欄を見てください。
 
-## そのまま使えるドイツ語
+Thermenallee 1, 85435 Erding。ミュンヘンからS2でAltenerdingへ。駅からは平日550・560・580番、土日祝570番のバスが施設へ向かいます。車なら屋外駐車場と立体駐車場は無料です。
 
-| 聞きたいこと | 受付での一言 |
+[料金・点検予定](https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/) · [購入方法・家族の条件・交通](https://www.therme-erding.de/infos/haeufige-fragen/) · [水着で入るVitalOase](https://www.therme-erding.de/therme-sauna/vitaloase/) · [VitalTherme & Saunenの案内](https://www.therme-erding.de/therme-sauna/vitaltherme-saunen/) · [入浴終了時刻と館内規則](https://www.therme-erding.de/unternehmen/haus-und-badeordnung/) · [ミュンヘンの週末旅行](/germany/ja/living/munich-weekend-trip/)
+
+## 手順｜初めてのテルメ、持ち物から退館まで
+
+水着で温浴だけ楽しむ日と、サウナと食事まで楽しむ日ではバッグの中身が変わります。特にタオルは、体を拭くものと、サウナで足先まで敷ける長いものを分けると便利です。
+
+1. 日付指定券、身分証、水着、タオル、浴場サンダル、ぬれ物袋を用意
+2. 人数ごとの券種と退館期限を確認
+3. 集合時刻と場所を決めてスマホをしまい、シャワーを浴びる
+4. リストバンドに記録された飲食、追加区画、延長分を確認
+
+| いつ | すること | 見落としやすい点 |
+| --- | --- | --- |
+| 出発前 | 日付指定券、身分証、水着、タオル、浴場サンダル、ぬれ物袋を用意 | ガウンはケルンで8.50ユーロ、アーヘンで8ユーロ。アーヘンは保証金も必要 |
+| 受付 | 人数ごとの券種と退館期限を確認 | 入浴終了と建物の閉館は別。駐車券の処理も聞く |
+| 更衣室 | 集合時刻と場所を決めてスマホをしまい、シャワーを浴びる | アーヘンで携帯を使えるのは入口付近とレストランKochkulturのみ。撮影不可 |
+| サウナの前 | 服装の表示を読み、木のベンチに足も含めてタオルを敷く | 移動時と休憩・食事の場所でガウンの決まりが変わる |
+| 精算 | リストバンドに記録された飲食、追加区画、延長分を確認 | 貸出品を返し保証金を受け取る時間も残す |
+
+[行き帰りの列車と乗り換えを調べる](/germany/ja/living/germany-train-travel-guide/)
+
+## そのまま使えるドイツ語｜受付とよくある質問
+
+| 確かめたいこと | ドイツ語 |
 | --- | --- |
-| このプールは水着が必要ですか？ | Muss ich in diesem Becken Badebekleidung tragen? |
-| 女性専用なのはどの区画ですか？ | Welcher Bereich ist nur für Frauen? |
-| 5歳の子は今日ヤシのプールに入れますか？ | Darf unser fünfjähriges Kind heute ins Palmenparadies? |
-| 温浴だけの2時間券を2枚ください。 | Zweimal zwei Stunden, bitte. Nur das Thermalbad, ohne Sauna. |
+| 2人のうち1人だけサウナ付きにできますか？ | Können wir einmal mit und einmal ohne Sauna buchen? |
+| このプールは水着が必須ですか、任意ですか？ | Muss man in diesem Becken Badekleidung tragen oder darf man selbst entscheiden? |
+| 子どもは7歳です。今日はヤシのエリアに入れますか？ | Mein Kind ist sieben. Dürfen wir heute ins Palmenparadies? |
+| 何時までに精算すれば延長料金がかかりませんか？ | Bis wann müssen wir an der Kasse sein, damit wir nichts nachzahlen müssen? |
 
-## よくある質問
+### 水着を脱がずにサウナにも入れますか？
 
-**男女共用なら夫婦でずっと一緒に過ごせますか？**　ケルンなら二人とも水着で温浴を楽しめます。片方だけサウナを利用するなら、別々の券種を選び、一般浴場で再集合するのが簡単です。
+バート・ヴィルトバートでは基本の温浴券に含まれるTextilsauna、エルディングでは16歳から入れるVitalOaseが候補です。ケルンの女性専用サウナは利用者の区分です。女性専用でも水着を着てよいという意味にはなりません。
 
-**裸で歩くことに抵抗があります。サウナには行けますか？**　水着不可の区画でも移動時にガウンを着る施設があります。アーヘンでは体をタオルで覆えますが、サウナ側のプールは裸で入ります。浴槽内でも体を覆いたいなら、最初から水着の温浴区画を選びましょう。
+### 子どもが4歳になったら、昨年と同じ曜日に行けますか？
 
-**親子3人で最も安くなるのはどこですか？**　子の年齢で変わります。3歳以下はEuskirchenやErdingの対象区画が無料ですが、ケルンとアーヘンは6歳になるまで入館できません。同じ滞在時間・曜日で、大人分、子ども分、駐車、レンタルを合計して比べるのが確実です。
+オイスキルヒェンでは3歳までの毎日無料という扱いが終わり、ヤシの温浴エリアには家族日を選ぶ必要が出てきます。エルディングでは4歳になると無料枠から外れますが、家族エリアへは引き続き大人と入れます。子どもの年齢は訪問日の満年齢で考えると、計画の立て直しが少なくなります。
+
+料金・年齢・曜日・特別営業時間は2026年12月15日に各施設と自治体の案内で確認しました。出発前には公式カレンダーで臨時休業と点検、券売画面で入館条件と総額を再確認してください。
 
 ## 公式情報・参考ソース
 
-- [vabali Düsseldorf｜料金・地図・予約](https://www.vabali.de/duesseldorf/)（2026年11月29日確認）
-- [vabali｜入館条件と服装](https://www.vabali.de/faq/)（2026年11月29日確認）
-- [Claudius Therme｜料金・営業時間](https://www.claudius-therme.de/oeffnungszeiten-preise/)（2026年11月29日確認）
-- [Claudius Therme｜服装と館内マナー](https://www.claudius-therme.de/sauna-knigge/)（2026年11月29日確認）
-- [Claudius Therme｜女性専用区画](https://www.claudius-therme.de/sauna/saunainnenbereich/)（2026年11月29日確認）
-- [Carolus Thermen｜料金](https://carolus-thermen.de/preise/)（2026年11月29日確認）
-- [Carolus Thermen｜予約とサウナの規則](https://carolus-thermen.de/faq/)（2026年11月29日確認）
-- [Therme Euskirchen｜日付別の営業・入場券](https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/)（2026年11月29日確認）
-- [Therme Euskirchen｜子どもと利用できる区画](https://www.badewelt-euskirchen.de/de/informationen/faq.php)（2026年11月29日確認）
-- [Palais Thermal｜曜日別の服装・営業時間](https://www.palais-thermal.de/preise-infos/)（2026年11月29日確認）
-- [Bad Wildbad市｜浴場・入場料・駐車場](https://www.bad-wildbad.de/de/palais-thermal/)（2026年11月29日確認）
-- [Therme Erding｜通常日と割増日の料金](https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/)（2026年11月29日確認）
-- [Therme Erding｜家族エリアと予約](https://shop.therme-erding.de/2-stunden-therme)（2026年11月29日確認）
+料金、年齢、服装、営業時間、交通の公式リンクは、比較表と各施設の末尾にまとめています。変動する条件は、訪問日を選んだ後の公式カレンダーと券売画面を最終確認に使ってください。
+
+- [ケルンの特別営業](https://www.claudius-therme.de/oeffnungszeiten-preise/) — 2026年12月15日確認
+- [アーヘンの最終入館](https://carolus-thermen.de/oeffnungszeiten/) — 2026年12月15日確認
+- [デュッセルドルフの営業時間](https://www.vabali.de/duesseldorf/) — 2026年12月15日確認
+- [オイスキルヒェンの日付検索](https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/) — 2026年12月15日確認
+- [バート・ヴィルトバートの冬休み](https://www.palais-thermal.de/sonderoeffnungszeiten) — 2026年12月15日確認
+- [エルディングの区画別営業時間](https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/) — 2026年12月15日確認

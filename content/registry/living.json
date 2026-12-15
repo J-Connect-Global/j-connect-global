@@ -302,14 +302,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（施設・観光局の公式料金・参加条件・予約先を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-04"
     },
     "title": "ドイツの体験型アクティビティ完全ガイド｜デュッセルドルフ発、夫婦・友人・子連れで選ぶ",
     "category": "季節・文化",
-    "summary": "デュッセルドルフ・NRWを中心に、ドイツのワイナリー、醸造所、チーズ・パン・チョコ作り、陶芸、乗馬、いちご狩り、伝統工芸を比較。料金・年齢・案内言語・予約先から、夫婦、友人グループ、子連れに合う週末の体験を選べます。",
+    "summary": "デュッセルドルフ発、親子・友人・夫婦で選ぶ15の体験。年齢と身長、教わる言葉、全員の予算、集合場所、当日持ち帰れるものを比べ、チョコ作りや陶芸、醸造所見学などの予約手順をたどります。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "体験型アクティビティ",
       "デュッセルドルフ",
@@ -320,13 +320,13 @@
       "子連れ",
       "週末"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "german-wine-regions-guide",
-      "german-beer-purity-law",
+      "germany-brewery-tours-altbier-koelsch",
       "germany-bread-guide",
       "duesseldorf-family-trip",
-      "cologne-family-trip"
+      "cologne-family-trip",
+      "germany-winery-tours"
     ],
     "official_sources": [
       {
@@ -343,7 +343,9 @@
       }
     ],
     "image": "/assets/img/living/germany-hands-on-experiences.webp",
-    "image_alt": "ろくろの上で、両手を使って赤土の器を形づくる様子"
+    "image_alt": "回転するろくろの上で、両手で粘土の壁を引き上げる手元",
+    "image_url": "/assets/img/living/germany-hands-on-experiences.webp",
+    "hero_image": "/assets/img/living/germany-hands-on-experiences.webp"
   },
   {
     "id": "T001",
@@ -768,17 +770,17 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-02-28"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
     "published": true,
     "status": "published",
     "image": "/assets/img/living/germany-therme-spa-guide.webp",
     "title": "ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方",
     "category": "季節・文化",
-    "summary": "ドイツの温泉・テルメ6施設を水着・サウナ・子どもの年齢条件で比較。ケルンとアーヘンの親子3人の入浴・駐車代、NRW4施設のクリスマスイブ・大みそか・元日の営業時間、予約と交通を確認できます。",
+    "summary": "ドイツの温泉・テルメ6施設を水着のルール、子どもの年齢、曜日で比較。温浴とサウナの券種、親子3人の土曜予算、最寄り駅からの行き方、2026〜27年の年末年始の特別営業を案内します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-therme-spa-guide/",
     "tags": [
       "ドイツの温泉",
@@ -788,7 +790,7 @@
       "子連れ",
       "スパ"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "aachen-day-trip",
       "cologne-family-trip",
@@ -845,12 +847,12 @@
         "url": "https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/"
       },
       {
-        "title": "Therme Erding｜家族エリアと予約",
+        "title": "Therme Erding｜家族向けエリアのギフト券",
         "url": "https://shop.therme-erding.de/2-stunden-therme"
       }
     ],
     "image_url": "/assets/img/living/germany-therme-spa-guide.webp",
-    "image_alt": "森に面した温浴プールの湯気と木造のサウナ棟を描いたイメージ",
+    "image_alt": "高い柱に囲まれたアーヘンの温浴プールと雲を映す天井",
     "hero_image": "/assets/img/living/germany-therme-spa-guide.webp"
   },
   {
@@ -8657,18 +8659,18 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（各講座・運営団体の公式案内、会費表を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-06"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-04"
     },
     "published": true,
     "image_caption": "陶芸体験をイメージしたAI生成画像です。",
     "image_credit": "J-Connect編集部制作",
     "title": "デュッセルドルフ周辺で始める大人の習い事｜スポーツ・陶芸・料理の料金と体験参加",
     "category": "季節・文化",
-    "summary": "デュッセルドルフのヨガ・ピラティス・水泳、ラーティンゲンの陶芸、ノイスの料理教室などを比較。体験料金と通常料金、通う回数、予約先を紹介します。",
+    "summary": "デュッセルドルフ・ラーティンゲン・ノイスの13会場で、無料体験から陶芸や料理の単発講座までを比較。総額と回数、指導言語、予約のタイミング、初めて教室に連絡するときの表現を紹介します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/nrw-adult-hobbies-guide/",
     "tags": [
       "デュッセルドルフ",
@@ -8679,11 +8681,12 @@
       "NRW",
       "駐在生活"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "duesseldorf-relocation-guide",
+      "germany-hands-on-experiences",
       "nrw-school-holidays-2026-2027",
-      "duesseldorf-city-guide"
+      "duesseldorf-city-guide",
+      "duesseldorf-relocation-guide"
     ],
     "official_sources": [
       {
@@ -8717,7 +8720,8 @@
     ],
     "image": "/assets/img/living/nrw-adult-hobbies-guide.webp",
     "image_url": "/assets/img/living/nrw-adult-hobbies-guide.webp",
-    "image_alt": "陶芸教室で、作った器を手に笑顔を交わす参加者たち"
+    "image_alt": "板状の粘土をつないだ器の内側を、手でなめらかに整える様子",
+    "hero_image": "/assets/img/living/nrw-adult-hobbies-guide.webp"
   },
   {
     "id": "L119",

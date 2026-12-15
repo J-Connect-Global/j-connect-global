@@ -680,5 +680,109 @@
       "ラインガウ-修道院と現役の醸造所を歩いて結ぶ": "3-ラインガウ-修道院から醸造所へ歩く1泊旅",
       "プファルツ-ドイツ-ワイン街道で-町を一つ選んで歩く": "4-プファルツ-ダイデスハイムでワイン街道を歩く"
     }
+  },
+  "/germany/ja/living/germany-therme-spa-guide/": {
+    "map": "/assets/images/living/germany-therme-spa-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.claudius-therme.de/kontakt-anfahrt/",
+      "https://commons.wikimedia.org/wiki/Category:Claudius_Therme",
+      "https://carolus-thermen.de/anfahrt/",
+      "https://de.wikipedia.org/wiki/Carolus_Thermen",
+      "https://www.vabali.de/duesseldorf/",
+      "https://maps.app.goo.gl/PXpBdT3VaBwqbaB5A",
+      "https://www.badewelt-euskirchen.de/de/informationen/kontakt-anfahrt.php",
+      "https://de.wikipedia.org/wiki/Therme_Euskirchen",
+      "https://www.palais-thermal.de/anfahrt",
+      "https://de.wikipedia.org/wiki/Palais_Thermal",
+      "https://www.therme-erding.de/impressum/",
+      "https://de.wikipedia.org/wiki/Therme_Erding"
+    ],
+    "aliases": {
+      "まず結論-水着のままならどこまで行ける": "まず結論-水着-子どもの年齢で選ぶ6施設",
+      "あなたはどのケース-同行者と服装で選ぶ6施設": "まず結論-水着-子どもの年齢で選ぶ6施設",
+      "nrwで日帰りするなら-4施設の料金-アクセス-予約": "あなたはどのケース-nrw4施設の料金-予約-アクセス",
+      "冬休みの営業早見表-12月24日-大みそか-元日": "落とし穴-年末年始の営業時間は日付ごとに変わる",
+      "旅行の目的地にしたい南ドイツの2施設": "旅先で訪ねたい南ドイツの2施設",
+      "手順-出発前の荷造りから退館まで": "手順-初めてのテルメ-持ち物から退館まで",
+      "落とし穴-入館してから困りやすいこと": "落とし穴-年末年始の営業時間は日付ごとに変わる",
+      "そのまま使えるドイツ語": "そのまま使えるドイツ語-受付とよくある質問",
+      "よくある質問": "そのまま使えるドイツ語-受付とよくある質問"
+    }
+  },
+  "/germany/ja/living/germany-hands-on-experiences/": {
+    "map": "/assets/images/living/germany-hands-on-experiences-guide-map-v2.webp",
+    "sources": [
+      "https://altbier-safari.de/tour",
+      "https://de.wikipedia.org/wiki/Schlossturm_(Düsseldorf)",
+      "https://www.zumschluessel.de/brauereibesichtigung-duesseldorf/",
+      "https://shop.bulle-baeckerei.de/products/bulle-brotbackkurs",
+      "https://www.visitduesseldorf.de/poi/detail/bulle-burger-fd29ecceda",
+      "https://www.kochschule-duesseldorf.de/product/tapas-mezze-und-antipasti-am-08-01-2027",
+      "https://maps.app.goo.gl/AouW5nFDuqof4u9LA",
+      "https://www.kochschule-medienhafen.de/kontakt/",
+      "https://adresse.dastelefonbuch.de/D%C3%BCsseldorf/1-Bildung-Kochschule-MedienHafen-GmbH-D%C3%BCsseldorf-Stromstr.html",
+      "https://hdf-waf.de/produkt/kaese-selber-machen-3/",
+      "https://mapcarta.com/de/W207042158",
+      "https://www.schokoladenmuseum.de/entdecken-erleben/kurse/",
+      "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/schokoladenmuseum",
+      "https://www.manufattura-keramikbemalen.de/info/",
+      "https://www.openstreetmap.org/way/188722744",
+      "https://www.the-clay-company.com/toepferkurse/drehscheiben-kurse/",
+      "https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html",
+      "https://de.wikipedia.org/wiki/Papiermühle_Alte_Dombach",
+      "https://www.dorotheenhuette.info/kontakt/anfahrt/",
+      "https://mapcarta.com/de/W284909741",
+      "https://www.erdbeerhof-dahmen.de/standorte-selberpfluecken/",
+      "https://horses4kids.de/kontakt/",
+      "https://reiten-kinder.net/horses4kids/",
+      "https://www.wg-mayschoss.de/UEber-uns/Unsere-Vinotheken/",
+      "https://www.openstreetmap.org/way/1498213114",
+      "https://www.juliusspital-weingut.de/besuch/besucherinfo/index.html",
+      "https://mapcarta.com/de/W39986025"
+    ],
+    "aliases": {
+      "誰と行く-人数-年齢から選ぶ早見表": "誰と行く-人数-年齢-予算で選ぶ15の体験",
+      "陶芸-紙すき-ガラス工芸-形から作るか-色で仕上げるか": "陶器の絵付け-ろくろ-紙すき-ガラス工芸を体験する",
+      "ワイナリーを訪ねる-アールの日帰りとフランケンの週末旅": "ワイン産地へ-アールの日帰りとフランケンの週末旅",
+      "デュッセルドルフ発-半日と週末の組み方": "デュッセルドルフ発-半日-日帰り-1泊の組み方",
+      "予約前によくある質問": "予約前によくある質問-人数を伝えて参加を確定するまで"
+    }
+  },
+  "/germany/ja/living/nrw-adult-hobbies-guide/": {
+    "map": "/assets/images/living/nrw-adult-hobbies-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.lt-duesseldorf-sued.de/sportarten/laufen",
+      "https://www.openstreetmap.org/node/1069400206",
+      "https://www.baeder-duesseldorf.de/baeder/freizeitbad/freizeitbad-duesselstrand/",
+      "https://www.openstreetmap.org/way/375287705",
+      "https://www.yogakitchen-duesseldorf.de/yogakitchen-kontakt.php",
+      "https://pilates-duesseldorf.net/de/kontakt/",
+      "https://www.openstreetmap.org/way/144326043",
+      "https://anima-dance.de/kontakt/",
+      "https://www.superblock.nrw/oeffnungszeiten/",
+      "https://goo.gl/maps/TMebaHznShevwRxP6",
+      "https://tanzhaus-nrw.de/de/dein-besuch",
+      "https://de.wikipedia.org/wiki/Tanzhaus_NRW",
+      "https://booking.locaboo.com/de/ratingen2/",
+      "https://www.openstreetmap.org/way/89922595",
+      "https://shop.ratinger-baeder.de/de/eticket_applications/select_location/",
+      "https://www.openstreetmap.org/way/87383648",
+      "https://www.fijnwerk.de/products/schnupper-topeferkurs-ratingen",
+      "https://www.openstreetmap.org/way/100484446",
+      "https://www.vhs-neuss.de/service/anfahrt",
+      "https://www.vhs-neuss.de/malen-und-zeichnen/kurs/Naehen-und-Zuschneiden-fuer-Einsteigerinnen-und-Fortgeschrittene/271K702121",
+      "https://de.wikipedia.org/wiki/Gymnasium_Norf",
+      "https://stadtgemeinde-neuss.de/gemeindeleben/kirchenmusik/gemeindechor",
+      "https://famgen.eu/NW_Kirche_NE.htm"
+    ],
+    "aliases": {
+      "単発-連続講座-クラブのどれを選ぶ-掲載例で比べる": "単発-連続講座-クラブ-料金と通い方の早見表",
+      "デュッセルドルフ-森のランニングと成人向けの水泳": "デュッセルドルフ-ランニング-水泳-スタジオ体験",
+      "ヨガやピラティスを1回だけ試したいとき": "デュッセルドルフ-ランニング-水泳-スタジオ体験",
+      "冬に試す屋内クラス-親子ダンス-ひとりでサルサ-初めてのボルダリング": "デュッセルドルフ-ランニング-水泳-スタジオ体験",
+      "ラーティンゲン-金曜のバレー-クロール-手びねり陶芸": "ラーティンゲン-趣味バレー-成人クロール-手びねり陶芸",
+      "ノイス-絵画-洋裁-料理を講座番号で選ぶ": "ノイス-絵画-洋裁-料理を講座番号で探す",
+      "ドイツ語はどのくらい必要-初回までの手順": "ドイツ語が不安でも申し込める-初回までの手順"
+    }
   }
 }

@@ -3545,14 +3545,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-26",
-      "next_review_due": "2027-03-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-08"
     },
     "title": "なぜカーニバルは11月11日11時11分に始まる？｜ケルンとデュッセルドルフの「第5の季節」",
     "category": "季節・文化",
-    "summary": "ラインラントのカーニバルは、毎年11月11日の11時11分に始まります。「11」が道化の数とされる理由、待降節前の断食とのつながり、1823年のケルンの改革、デュッセルドルフのホッペディッツ、「アラーフ」と「ヘラウ」の違い、2026/27年シーズンの日程を紹介します。",
+    "summary": "11月11日午前11時11分に始まるのは「第5の季節」。大行列は2027年2月8日です。道化と11の関係、クリスマス前の断食、ケルンとデュッセルドルフの開幕の違いをたどります。",
     "published_at": "2026-10-26",
-    "last_verified": "2026-10-26",
+    "last_verified": "2026-12-15",
     "tags": [
       "カーニバル",
       "11月11日",
@@ -3563,45 +3563,70 @@
       "NRW",
       "ラインラント"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-15",
     "related_articles": [
+      "cologne-carnival-2026-27-guide",
+      "duesseldorf-carnival-2026-27-guide",
       "kommern-saint-martin-2026-guide",
-      "christmas-markets-duesseldorf",
-      "cologne-city-guide",
-      "quiet-holidays-november-germany"
+      "quiet-holidays-november-germany",
+      "cologne-city-guide"
     ],
     "city": "ケルン・デュッセルドルフ",
     "location": "ケルン旧市街、デュッセルドルフ市庁舎前広場など",
-    "event_date": "2026-11-11 11:11 シーズン開始",
+    "event_date": "2026-11-11 11:11 シーズン開始／2027-02-08 バラの月曜日",
     "official_url": "https://www.stadt-koeln.de/artikel/08212/index.html",
     "official_sources": [
       {
-        "title": "LVR 地域研究所：「11」と、カーニバルの始まり",
-        "url": "https://rheinform.lvr.de/de/nav_main/beitraege/inhaltsseite_2.html"
+        "title": "フランクフルトのカーニバル団体連合｜道化と11、委員会の人数、開幕時刻の歴史（2026年12月15日確認）",
+        "url": "https://www.grosser-rat.de/mediathek/archiv-presseberichte/die-zahl-elf/"
       },
       {
-        "title": "LVR ラインラントの暮らしの文化：ランタン行列と道化の帽子",
-        "url": "https://alltagskulturen.lvr.de/de/themen/Von-Laternenzug-und-Narrenkappe/LVR/lido/5654752c6362c7.69245602"
+        "title": "katholisch.de｜聖マルティンの祝日とクリスマス前の断食（2026年12月15日確認）",
+        "url": "https://katholisch.de/artikel/15422-achtung-die-fastenzeit-beginnt"
       },
       {
-        "title": "LVR 地域研究所：アラーフとヘラウ",
-        "url": "https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/alaaf_und_helau/alaaf_helau_beitrag.html"
+        "title": "ケルン大司教区｜四旬節とカーニバル、待降節から公現祭までの休み（2026年12月15日確認）",
+        "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Karneval-Ursprung-Bedeutung-und-Brauchtum-des-Karnevals/"
       },
       {
-        "title": "ケルン市：ケルンのカーニバルの歴史",
+        "title": "ケルン大司教区｜聖マルティンと子どもたちのランタン行列（2026年12月15日確認）",
+        "url": "https://www.erzbistum-koeln.de/kultur_und_bildung/erwachsenen_und_familienbildung/planungshilfen/sankt-martin/"
+      },
+      {
+        "title": "ケルン祭典委員会｜2026年11月の開幕行事と各会場の開始時刻（2026年12月15日確認）",
+        "url": "https://koelnerkarneval.de/elfterimelften"
+      },
+      {
+        "title": "ケルン市｜中世の祝祭と1823年の行列（2026年12月15日確認）",
         "url": "https://www.stadt-koeln.de/artikel/05206/index.html"
       },
       {
-        "title": "ケルン市：カーニバルシーズンの日程",
-        "url": "https://www.stadt-koeln.de/artikel/08212/index.html"
+        "title": "ケルン祭典委員会｜200周年年表の1823年、1883年、1949年の項（PDF）（2026年12月15日確認）",
+        "url": "https://koelnerkarneval.de/fileadmin/user_upload/Pressemitteilungen/Jubilaeumspressemappe/FK_Jubilaeumspressemappe_Historie_Chronik.pdf"
       },
       {
-        "title": "デュッセルドルフ市：ホッペディッツが目覚めた",
-        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/der-hoppeditz-ist-erwacht-auftakt-des-karnevals/"
+        "title": "デュッセルドルフ祭典委員会｜ホッペディッツの役割と歴史（2026年12月15日確認）",
+        "url": "https://www.helau.cc/de/pages/hoppeditz"
+      },
+      {
+        "title": "デュッセルドルフ市｜市庁舎での演説と役の引き継ぎ（2025年11月11日）（2026年12月15日確認）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/karneval-in-duesseldorf-der-hoppeditz-ist-erwacht-2"
+      },
+      {
+        "title": "ラインラント地域連合｜ゲオルク・コルネリッセン「ラインラントのカーニバルの方言」第1・11節（PDF）（2026年12月15日確認）",
+        "url": "https://rheinform.lvr.de/media/medienrheinform/archiv/rheinform_magazin_v01_17_barrierefrei_Final.pdf"
+      },
+      {
+        "title": "デュッセルドルフ祭典委員会｜2026/27年の催しと行列の日程（2026年12月15日確認）",
+        "url": "https://www.helau.cc/de/pages/veranstaltungen-3"
+      },
+      {
+        "title": "ケルン大司教区｜2026年・2027年の移動祝日（2026年12月15日確認）",
+        "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
       }
     ],
     "image": "/assets/img/events/rhineland-carnival-11-11.webp",
-    "image_alt": "ラインラントの旧市街で赤や金の仮装をしてカーニバルを楽しむ人々",
+    "image_alt": "ケルンのタンズブルンネンで紙吹雪に手を伸ばす観客",
     "image_caption": "AI生成の編集イメージ。実際の人物・場所・催しを撮影したものではありません。",
     "image_credit": "J-Connect編集部（AI生成画像）"
   },
@@ -3858,14 +3883,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-27",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-07-01"
     },
-    "title": "ドイツ人はなぜ現金が好き？｜ドイツ連邦銀行の調査で見る、支払いの「今」",
+    "title": "ドイツではなぜ今も現金が使われる？｜連邦銀行の調査で見る支払いの変化",
     "category": "お金・税金",
-    "summary": "「ドイツはカードが使えない店が多い」と言われてきましたが、変化が進んでいます。ドイツ連邦銀行の調査によると、2025年には初めて、現金を使わない支払いが件数で半分を超えました。それでも現金が根強い理由、デビットカード「ギロカード」の存在、暮らしで困らないコツを紹介します。",
+    "summary": "現金以外が合わせて55％、一つの支払い方としては現金が45％で首位。ドイツ連邦銀行の2025年調査から、買い物の金額で変わる支払い方と、店先で手持ちのカードが使えるか確かめる方法を紹介します。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-12-15",
     "tags": [
       "現金",
       "キャッシュレス",
@@ -3875,7 +3900,7 @@
       "買い物",
       "支払い"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "bank-account-germany",
       "germany-sunday-rest-shops-closed",
@@ -4560,14 +4585,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-10-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-04-01"
     },
     "title": "ケルン大聖堂は完成までに632年かかった？｜300年以上止まった工事と、塔の上に残ったクレーン",
     "category": "季節・文化",
     "summary": "ケルン中央駅を出ると目の前にそびえるケルン大聖堂。1248年に工事が始まり、完成したのは1880年でした。工事が300年以上止まっていた理由、塔の上に残された木のクレーン、19世紀の完成を支えた市民、世界遺産と「危機遺産」の話、東方三博士の聖遺物まで紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ケルン大聖堂",
       "ケルン",
@@ -4577,7 +4602,7 @@
       "歴史",
       "NRW"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "cologne-city-guide",
       "cologne-family-trip",
@@ -4602,16 +4627,28 @@
         "url": "https://www.unesco.de/staette/koelner-dom/"
       },
       {
-        "title": "ユネスコ世界遺産センター：ケルン大聖堂",
-        "url": "https://whc.unesco.org/en/list/292/"
-      },
-      {
         "title": "ケルン大聖堂：東方三博士の聖櫃（歴史・美術史解説）",
         "url": "https://www.koelner-dom.de/kunstwerke/dreikoenigenschrein"
+      },
+      {
+        "title": "大聖堂工房の研究報告｜中断の背景と1513／14年度の会計（PDF、110頁）",
+        "url": "https://www.baslermuenster.ch/files/mbh/Dombaumeistertagung%202019.pdf#page=111"
+      },
+      {
+        "title": "ケルン大聖堂｜拝観・礼拝・塔の時間",
+        "url": "https://www.koelner-dom.de/besuchen/oeffnungszeiten"
+      },
+      {
+        "title": "ケルン大聖堂｜2026年7月以降の拝観料と入口",
+        "url": "https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-juli-2026"
+      },
+      {
+        "title": "ケルン大聖堂｜塔のチケットと入口",
+        "url": "https://tickets.koelner-dom.de/turmbesteigung"
       }
     ],
     "image": "/assets/img/events/cologne-cathedral-632-years.webp",
-    "image_alt": "夕日に照らされたドイツのゴシック様式の大聖堂の尖塔",
+    "image_alt": "ケルン旧市街の建物の間から見える大聖堂の尖塔",
     "image_caption": "AI生成の編集イメージ。夕日に照らされたドイツのゴシック様式の大聖堂の尖塔。",
     "image_credit": "J-Connect"
   },
@@ -4633,14 +4670,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-10-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-04-01"
     },
-    "title": "ルール地方は炭鉱の街だった？｜2018年に閉じた最後の炭鉱と、世界遺産ツォルフェアアインの今",
+    "title": "ルール地方の炭鉱史｜1986年のツォルフェアアイン閉山と2018年のドイツ硬炭採掘の終わり",
     "category": "季節・文化",
-    "summary": "エッセン、ドルトムント、ボーフムなどが連なるルール地方は、かつてヨーロッパ有数の炭鉱地帯でした。1950年代の最盛期、炭鉱の危機と閉山、2018年12月に閉じたドイツ最後の炭鉱、そして世界遺産になった炭鉱ツォルフェアアインまで、ルール地方の150年を紹介します。",
+    "summary": "エッセンの世界遺産ツォルフェアアインが閉山したのは1986年。ドイツ最後の硬炭鉱は、2018年にボットロップで閉じたプロスパー・ハニエルです。二つの閉山を結ぶルール地方の産業史を、立坑の櫓や選炭場、ボタ山に残る手がかりからたどります。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ルール地方",
       "炭鉱",
@@ -4651,7 +4688,7 @@
       "歴史",
       "NRW"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "duesseldorf-city-guide",
       "nrw-nature-relax-guide",
@@ -4668,10 +4705,6 @@
         "url": "https://www.bpb.de/shop/zeitschriften/apuz/283262/der-ruhrbergbau/"
       },
       {
-        "title": "LWL：20世紀の経済史（工業）",
-        "url": "https://www.lwl.org/westfaelische-geschichte/portal/Internet/input_felder/langDatensatz_ebene4.php?urlID=359&url_tabelle=tab_websegmente"
-      },
-      {
         "title": "ルール地域連合（RVR）：ルール地方の炭鉱との別れ",
         "url": "https://www.rvr.ruhr/news/startseite-news/news/blick-zurueck-nach-vorn-das-ruhrgebiet-verabschiedet-sich-vom-bergbau-zahlreiche-ausstellungen-und-aktionen/"
       },
@@ -4686,6 +4719,54 @@
       {
         "title": "ツォルフェアアイン：歴史",
         "url": "https://www.zollverein.de/ueber-zollverein/geschichte/"
+      },
+      {
+        "title": "LWL地理委員会｜ルール地方の炭鉱数・生産量・雇用（PDF、表61）",
+        "url": "https://www.geographische-kommission.lwl.org/media/filer_public/95/f8/95f85332-f089-4737-a817-ed5a2f36abfd/16_das_ruhrgebiet_im_19_und_20_jahrhundert.pdf#page=126"
+      },
+      {
+        "title": "ドイツ連邦大統領｜2018年12月21日、ボットロップでの演説（PDF）",
+        "url": "https://www.bundesregierung.de/resource/blob/975954/1564118/b979894c036fc1a6cbdd4f7828bb382b/144-1-bpr-steinkohleausstieg-data.pdf?download=1"
+      },
+      {
+        "title": "ルール博物館｜「Glück Auf!」の文字をあしらった楽器",
+        "url": "https://ruhrmuseum.de/museum/objektpatenschaften/vergebene-objekte/chor-lyra-metallophon-glueck-auf-hergestellt-von-joh-gottfried-dunger-erlbach-im-vogtland-anfang-20-jh"
+      },
+      {
+        "title": "ツォルフェアアイン｜選炭場の再利用",
+        "url": "https://www.zollverein.de/ueber-zollverein/aktuelle-entwicklung/bewahren-und-gestalten/"
+      },
+      {
+        "title": "ツォルフェアアイン｜交通案内",
+        "url": "https://www.zollverein.de/besuch-planen/anfahrt/"
+      },
+      {
+        "title": "ルール博物館｜常設展の順路と展示",
+        "url": "https://ruhrmuseum.de/ausstellungen/aktuell/natur-kultur-und-geschichte-des-ruhrgebiets"
+      },
+      {
+        "title": "ルール博物館｜開館日・料金・受付",
+        "url": "https://ruhrmuseum.de/besuch/informationen"
+      },
+      {
+        "title": "ボットロップ市｜ハニエルのボタ山",
+        "url": "https://www.bottrop.de/freizeit-tourismus/sehenswert/Bergarena_Halde_Haniel.php"
+      },
+      {
+        "title": "ハニエルの十字架の道｜各地点と登り口",
+        "url": "https://kreuzweghaniel.de/"
+      },
+      {
+        "title": "ドイツ鉱山博物館｜模擬坑道",
+        "url": "https://www.bergbaumuseum.de/besuch/ausstellung/anschauungsbergwerk"
+      },
+      {
+        "title": "ドイツ鉱山博物館｜ドルトムントから移した櫓",
+        "url": "https://www.bergbaumuseum.de/besuch/ausstellung/foerdergeruest"
+      },
+      {
+        "title": "ドイツ鉱山博物館｜営業日・坑道の見学条件",
+        "url": "https://www.bergbaumuseum.de/besuch"
       }
     ],
     "image": "/assets/img/events/ruhr-coal-mining-history.webp",
@@ -4711,14 +4792,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-11-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-16"
     },
-    "title": "ドアに書かれた「20*C+M+B+27」とは？｜1月6日の三賢王の日と、家々を回る子どもたち「シュテルンジンガー」",
+    "title": "ドアに書かれた「20∗C+M+B+27」とは？｜1月6日の三賢王の日と、家々を回る子どもたち「シュテルンジンガー」",
     "category": "季節・文化",
-    "summary": "年が明けると、ドイツの家のドアの上にチョークで「20*C+M+B+27」と書かれているのを見かけます。三賢王の姿をした子どもたち「シュテルンジンガー」が残していく祝福のしるしです。C+M+Bの意味、1959年から続く子どもたちの募金活動、ケルン大聖堂の三賢王の聖遺物とのつながりを紹介します。",
+    "summary": "「20*C+M+B+27」は2027年の家の祝福です。玄関に残る文字と星の読み方、シュテルンジンガーの訪問を希望するときの調べ方、ケルンの市章に冠が三つ並ぶ理由を紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "三賢王の日",
       "シュテルンジンガー",
@@ -4729,12 +4810,12 @@
       "ケルン",
       "募金"
     ],
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "cologne-cathedral-632-years",
       "saint-nicholas-day-germany",
-      "christmas-tree-origin-germany",
-      "germany-silvester-fireworks-rules"
+      "germany-silvester-fireworks-rules",
+      "christmas-tree-origin-germany"
     ],
     "city": "ドイツ全土",
     "location": "",
@@ -4742,28 +4823,36 @@
     "official_url": "https://www.sternsinger.de/sternsingen/",
     "official_sources": [
       {
-        "title": "シュテルンジンガー（子ども宣教会）：シュテルンジンガーがやってくる",
-        "url": "https://www.sternsinger.de/sternsingen/"
-      },
-      {
-        "title": "シュテルンジンガー：2027年の活動の開幕",
-        "url": "https://www.sternsinger.de/presse/pressemitteilungen/detail/sternsingerinnen-und-sternsinger-feiern-in-muenster-die-eroeffnung-ihrer-aktion-dreikoenigssingen-2027/"
-      },
-      {
-        "title": "シュテルンジンガー：2026年の募金結果",
-        "url": "https://www.sternsinger.de/sternsingen/sammelergebnis-2026/"
-      },
-      {
-        "title": "Kindermissionswerk Die Sternsinger：FAQ（2026年11月28日確認）",
+        "title": "シュテルンジンガー｜祝福の表記・訪問・参加・募金の仕組み（2026年12月15日確認）",
         "url": "https://www.sternsinger.de/sternsingen/faq/"
       },
       {
-        "title": "カトリック教会ポータル（katholisch.de）：家の祝福の歴史",
-        "url": "https://katholisch.de/artikel/42843-aelter-als-die-sternsinger-die-geschichte-der-haussegnung"
+        "title": "主催団体｜2027年の全国開幕式と活動の累計（2026年12月15日確認）",
+        "url": "https://www.sternsinger.de/presse/pressemitteilungen/detail/sternsingerinnen-und-sternsinger-feiern-in-muenster-die-eroeffnung-ihrer-aktion-dreikoenigssingen-2027/"
       },
       {
-        "title": "ドイツ・ユネスコ委員会：シュテルンジンゲン（無形文化遺産）",
+        "title": "主催団体｜2026年の募金結果（2026年12月15日確認）",
+        "url": "https://www.sternsinger.de/sternsingen/sammelergebnis-2026/"
+      },
+      {
+        "title": "ドイツ・ユネスコ委員会｜星を掲げて歌う風習（2026年12月15日確認）",
         "url": "https://www.unesco.de/staette/sternsingen/"
+      },
+      {
+        "title": "ドイツ連邦銀行｜2027年の州別祝日（PDF）（2026年12月15日確認）",
+        "url": "https://www.bundesbank.de/resource/blob/749314/d727f4a4d67d280c9d80b52c0f275e9c/472B63F073F071307366337C94F8C870/feiertage-in-deutschland-1-data.pdf"
+      },
+      {
+        "title": "ケルン大聖堂｜聖遺物の移送と大聖堂の歴史（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/erleben/geschichte"
+      },
+      {
+        "title": "ケルン大聖堂｜三賢王の聖遺物を納めた聖櫃（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/kunstwerke/dreikoenigenschrein"
+      },
+      {
+        "title": "ケルン市｜市章の冠と三賢王（PDF）（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/mediaasset/content/pdf-ob/reden/230106_rede_goldenes_buch_bundestagspr%C3%A4sidentin_bas.pdf"
       }
     ],
     "image": "/assets/img/events/three-kings-day-sternsinger.webp",

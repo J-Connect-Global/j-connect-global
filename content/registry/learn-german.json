@@ -580,7 +580,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-28",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-06-28",
     "tags": ["A1", "生活ドイツ語", "初心者", "新生活"],
     "home_visible": false,
@@ -594,7 +594,12 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "reading", "writing"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "Goethe-Institut：CEFRのA1〜C2（2026年12月15日確認）",
+        "url": "https://www.goethe.de/en/spr/kur/stu.html"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["shopping-phrases", "telephone-phrases", "appointment-phrase", "hospital-phrases", "behoerde-anmeldung-phrases", "dw-nicos-weg-guide", "duolingo-german-guide"],
     "related_living_guides": ["germany-first-30-days", "anmeldung-guide", "health-insurance-guide"],
@@ -825,7 +830,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-28",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-06-28",
     "tags": ["HelloTalk", "言語交換", "チャット", "会話練習"],
     "home_visible": false,
@@ -847,6 +852,14 @@
       {
         "title": "HelloTalk 公式サイト",
         "url": "https://www.hellotalk.com/en/"
+      },
+      {
+        "title": "HelloTalk：チャット・添削機能（2026年12月15日確認）",
+        "url": "https://www.hellotalk.com/en/features/chat"
+      },
+      {
+        "title": "HelloTalk：安全に利用するための公式案内（2026年12月15日確認）",
+        "url": "https://www.hellotalk.com/en/safety"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1019,7 +1032,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-28",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-06-28",
     "tags": ["VHS", "講座", "A1-B2", "統合コース"],
     "home_visible": false,
@@ -1041,6 +1054,14 @@
       {
         "title": "Volkshochschule 公式ポータル",
         "url": "https://www.volkshochschule.de/"
+      },
+      {
+        "title": "DVV：vhs-Kursfinder（2026年12月15日確認）",
+        "url": "https://www.volkshochschule.de/vhs-kursfinder"
+      },
+      {
+        "title": "BAMF：統合コースの案内（2026年12月15日確認）",
+        "url": "https://www.bamf.de/integrationskurse"
       }
     ],
     "disclaimer_type": "language_learning",

@@ -8,7 +8,7 @@ summary: "ストラスブールを、大聖堂、川の産業、フランスと�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-11-30"
+updated_at: "2026-12-15"
 last_verified: "2026-07-19"
 next_review: "2026-09-15"
 canonical_url: "/germany/ja/living/strasbourg-weekend-trip/"
@@ -30,6 +30,8 @@ official_sources:
     url: "https://www.visitstrasbourg.fr/en/discover/must-see-attractions/"
   - title: "Batorama：乗船・券売案内"
     url: "https://www.batorama.com/en/informations/access-and-contact"
+  - title: "Visit Strasbourg：天文時計の見学案内（2026年12月15日確認）"
+    url: "https://www.visitstrasbourg.fr/en/things-to-see-and-do/visiting/places-to-visit/other-places-to-visit/f223007613_the-astronomical-clock-strasbourg/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -42,6 +44,17 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ![Gare de StrasbourgからBarrage Vauban、Petite France、Grande Île、Cathédrale、Ill川沿いを巡る観光案内図](/assets/images/living/strasbourg-weekend-trip-guide-map-v2.webp "ストラスブール旧市街・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
 中央駅の東側にイル川で囲まれた旧市街があり、西端にプティット・フランス、中央に大聖堂があります。さらに北東へ進むと、ドイツ統治期に整備された新市街と欧州機関の地区です。初日は中世から近世の川と職人、二日目は国境と欧州の歴史に分けます。
+
+
+| 日程 | 基本ルート | 先に確認すること |
+| --- | --- | --- |
+| 1日目・午前 | 中央駅 → ヴォーバン堰 → プティット・フランス | 石畳や橋を歩くので歩きやすい靴 |
+| 1日目・午後 | 旧市街 → 大聖堂 → 川沿い | 内部見学か遊覧船を主目的に選ぶ |
+| 2日目 | レピュブリック広場 → 新市街 → 希望に応じ欧州地区 | 公開日、トラムの運行、帰りの列車 |
+
+**天文時計を見たい場合**
+
+観光局の公式案内では、正午前の有料見学に入口と入場時間の指定があります。日曜・祝日やクリスマスマーケット期間は映像上映がないため、必ず訪問日の案内を確認してください。川沿いの観光だけでも初日の旅程は成立します。
 
 ## 川が職人の街をつくった
 
@@ -74,6 +87,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 十九世紀末のドイツ統治期には、旧市街の北東に広い大通り、大学、公共建築、住宅からなる新市街が整備されました。フランス的に見える旧市街と比べると、帝国が建築で新しい支配を示そうとしたことが分かります。現在は旧市街とこの新市街が一体として世界遺産です。
 
 街路名や建物の用途が時代ごとに変わり、家族の中でも複数の言語が使われました。国境を地図上の線ではなく、人の人生に入ってくる制度として考えられる街です。
+
+![ストラスブール新市街のレピュブリック広場](/assets/images/living/strasbourg-republique-neustadt-2023-commons.webp "レピュブリック広場の庭園と新市街の建築（2023年撮影）")
 
 ## アルザス文化は二つの国の足し算ではない
 

@@ -107,6 +107,7 @@ jobs:
         env:
           PLAYWRIGHT_OUTPUT_DIR: ${{ runner.temp }}/j-connect-browser-results
           JCONNECT_CI_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || '' }}
+          JCONNECT_CI_PR_HEAD_SHA: ${{ github.event.pull_request.head.sha || '' }}
           JCONNECT_CI_FORCED: ${{ github.event.forced || false }}
         run: node scripts/run-selective-browser-ci.mjs
 

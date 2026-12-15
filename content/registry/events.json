@@ -7663,14 +7663,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_due": "2026-12-05"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-22"
     },
     "title": "NRWのアイスリンク2026/27｜デュッセルドルフ・ケルン・エッセンの期間と料金",
     "category": "遊び・スポーツ・家族",
-    "summary": "冬休みに家族で滑りたい人へ。デュッセルドルフ（11月6日〜1月10日）、ケルン旧市街、エッセンのツォルフェアアインの屋外スケートリンクを開催期間・営業時間・料金で比較します。",
+    "summary": "3会場で12月25日に滑れるのはデュッセルドルフだけ。元日はケルンとエッセンが営業します。3会場の祝日の時間と子ども料金、家族4人の貸し靴込みの総額を比べます。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-15",
     "tags": [
       "スケート",
       "家族向け",
@@ -7681,19 +7681,19 @@
       "2026年12月",
       "2027年1月"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "nrw-christmas-market-day-trips-2026",
-      "nrw-school-holidays-2026-2027",
-      "cologne-christmas-markets-2026-guide",
       "christmas-markets-duesseldorf",
+      "cologne-christmas-markets-2026-guide",
+      "nrw-school-holidays-2026-2027",
+      "nrw-christmas-market-day-trips-2026",
       "family-weekend-events-nrw",
       "nrw-christmas-opening-hours-2026"
     ],
     "content_type": "event",
     "city": "NRW",
-    "location": "ケルン旧市街ホイマルクト広場、エッセンのツォルフェアアイン炭鉱業遺産群コークス工場、デュッセルドルフのコルネリウス広場",
-    "event_date": "2026-11-06〜2027-01-10",
+    "location": "デュッセルドルフのコルネリウス広場、ケルンのホイマルクト広場、エッセンのツォルフェアアイン旧コークス工場",
+    "event_date": "2026-11-06〜2027-01-10（会場により異なる）",
     "official_url": "",
     "official_sources": [
       {
@@ -7731,6 +7731,30 @@
       {
         "title": "Kö on Ice主催者：2026/27年の開催期間・営業時間・料金",
         "url": "https://deg-winterwelt.de/"
+      },
+      {
+        "title": "deg-winterwelt.de｜ケー・オン・アイスの滑走料・貸し靴",
+        "url": "https://deg-winterwelt.de/eislaufen"
+      },
+      {
+        "title": "deg-winterwelt.de｜ケー・オン・アイスの特別営業時間",
+        "url": "https://deg-winterwelt.de/oeffnungszeiten"
+      },
+      {
+        "title": "www.zollverein.de｜ツォルフェアアインのアクセスと駐車場",
+        "url": "https://www.zollverein.de/besuch-planen/anfahrt/"
+      },
+      {
+        "title": "www.zollverein.de｜世界遺産の旧コークス工場の歴史",
+        "url": "https://www.zollverein.de/erleben/kokerei-zollverein/"
+      },
+      {
+        "title": "www.zollverein.de｜エッセンの2026/27年冬の公式パンフレット（PDF）",
+        "url": "https://www.zollverein.de/app/uploads/2026/11/Flyer-Zollverein-Eisbahn-2026-2027.pdf"
+      },
+      {
+        "title": "bass.schule.nrw｜NRW州学校省の休暇日程",
+        "url": "https://bass.schule.nrw/191.htm"
       }
     ],
     "image": "/assets/img/events/nrw-ice-rinks-winter-2026-27.webp",

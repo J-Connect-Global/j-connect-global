@@ -5,7 +5,7 @@
     {
       "slug": "aachen-day-trip",
       "title": "アーヘン旧市街の基本ルート",
-      "alt": "アーヘン中央駅から大聖堂、旧市街、Elisenbrunnenを巡る観光案内図",
+      "alt": "アーヘン中央駅から北西に向かい、温泉の泉亭、大聖堂、カチホーフ、市庁舎の順に歩く5地点",
       "asset": "/assets/images/living/aachen-day-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
@@ -13,105 +13,89 @@
       },
       "nodes": [
         {
-          "id": "hbf",
+          "id": "stop1",
           "label": "Aachen Hbf",
-          "note": "到着・荷物",
-          "x": 453.6,
-          "y": 430,
+          "note": "① アーヘン中央駅",
+          "x": 577.5,
+          "y": 411.0,
           "latitude": 50.7677663,
           "longitude": 6.0913818,
           "source": "https://www.openstreetmap.org/node/3070631211"
         },
         {
-          "id": "elisen",
+          "id": "stop2",
           "label": "Elisenbrunnen",
-          "note": "旧市街の入口",
-          "x": 249.6,
-          "y": 301,
-          "latitude": 50.7741045,
-          "longitude": 6.0868638,
+          "note": "② エリーゼンブルンネン",
+          "x": 368.5,
+          "y": 269.5,
+          "latitude": 50.7741063,
+          "longitude": 6.086911,
           "source": "https://www.openstreetmap.org/way/80716477"
         },
         {
-          "id": "dom",
-          "label": "Dom / Katschhof",
-          "note": "見学の固定点",
-          "x": 119.6,
-          "y": 287.7,
-          "latitude": 50.7747551,
-          "longitude": 6.0839856,
+          "id": "stop3",
+          "label": "Aachener Dom",
+          "note": "③ アーヘン大聖堂",
+          "x": 232.5,
+          "y": 221.5,
+          "latitude": 50.7747522,
+          "longitude": 6.0839593,
           "source": "https://www.openstreetmap.org/way/20470246"
         },
         {
-          "id": "markt",
+          "id": "stop4",
+          "label": "Katschhof",
+          "note": "④ カチホーフ",
+          "x": 226.0,
+          "y": 171.0,
+          "latitude": 50.7754323,
+          "longitude": 6.0838545,
+          "source": "https://www.openstreetmap.org/way/86973801"
+        },
+        {
+          "id": "stop5",
           "label": "Rathaus / Markt",
-          "note": "広場を通り抜け",
-          "x": 110,
-          "y": 260.9,
-          "latitude": 50.7760729,
-          "longitude": 6.0837735,
+          "note": "⑤ 市庁舎とマルクト広場",
+          "x": 216.5,
+          "y": 113.0,
+          "latitude": 50.7760715,
+          "longitude": 6.0837707,
           "source": "https://www.openstreetmap.org/way/8068434"
-        },
-        {
-          "id": "printen",
-          "label": "Printen休憩",
-          "note": "午後を選び直す",
-          "x": 136.4,
-          "y": 273.3,
-          "latitude": 50.7754632,
-          "longitude": 6.0843576,
-          "source": "https://www.openstreetmap.org/way/5168919"
-        },
-        {
-          "id": "therme",
-          "label": "温泉施設",
-          "note": "別目的の分岐",
-          "x": 710,
-          "y": 120,
-          "optional": true,
-          "latitude": 50.7829925,
-          "longitude": 6.0970593,
-          "source": "https://www.openstreetmap.org/way/105659501"
         }
       ],
       "edges": [
         [
-          "hbf",
-          "elisen"
+          "stop1",
+          "stop2"
         ],
         [
-          "elisen",
-          "dom"
+          "stop2",
+          "stop3"
         ],
         [
-          "dom",
-          "markt"
+          "stop3",
+          "stop4"
         ],
         [
-          "markt",
-          "printen"
+          "stop4",
+          "stop5"
         ]
       ],
-      "optionalEdges": [
-        [
-          "printen",
-          "therme"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/aachen-day-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
-      "caption": "アーヘン日帰りルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "大聖堂と市庁舎の間の広場が④カチホーフ。点線は見学順です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "amsterdam-weekend-trip",
@@ -227,238 +211,245 @@
     {
       "slug": "berlin-weekend-trip",
       "title": "ベルリン中心部を東へ進む基本ルート",
-      "alt": "Berlin HauptbahnhofからReichstag、Brandenburger Tor、Museum Islandへ向かう観光案内図",
+      "alt": "ベルリン中央駅から南の国会議事堂と門、記念碑を経て、東の博物館島へ。翌日は北のベルナウアー通りへ",
       "nodes": [
         {
-          "id": "hbf",
+          "id": "stop1",
           "label": "Berlin Hbf",
-          "note": "到着",
-          "x": 110,
-          "y": 283.9,
-          "latitude": 52.5250175,
-          "longitude": 13.369448,
+          "note": "① ベルリン中央駅",
+          "x": 129.0,
+          "y": 162.5,
+          "latitude": 52.5250143,
+          "longitude": 13.3694501,
           "source": "https://www.openstreetmap.org/relation/3600565"
         },
         {
-          "id": "reichstag",
+          "id": "stop2",
           "label": "Reichstag",
-          "note": "予約時刻を固定",
-          "x": 245.6,
-          "y": 367.3,
-          "latitude": 52.5186538,
-          "longitude": 13.3761015,
+          "note": "② 国会議事堂",
+          "x": 246.5,
+          "y": 273.5,
+          "latitude": 52.5185958,
+          "longitude": 13.3761008,
           "source": "https://www.openstreetmap.org/relation/2201742"
         },
         {
-          "id": "gate",
+          "id": "stop3",
           "label": "Brandenburger Tor",
-          "note": "東へ進む",
-          "x": 278.3,
-          "y": 398.6,
-          "latitude": 52.5162699,
-          "longitude": 13.3777034,
+          "note": "③ ブランデンブルク門",
+          "x": 271.0,
+          "y": 343.0,
+          "latitude": 52.5162749,
+          "longitude": 13.3777025,
           "source": "https://www.openstreetmap.org/way/518071791"
         },
         {
-          "id": "memorial",
+          "id": "stop4",
           "label": "Holocaust-Mahnmal",
-          "note": "南側",
-          "x": 299.3,
-          "y": 430,
-          "latitude": 52.5138731,
-          "longitude": 13.3787346,
+          "note": "④ ホロコースト記念碑",
+          "x": 283.5,
+          "y": 413.5,
+          "latitude": 52.5138996,
+          "longitude": 13.378714,
           "source": "https://www.openstreetmap.org/way/172234733"
         },
         {
-          "id": "linden",
+          "id": "stop5",
           "label": "Unter den Linden",
-          "note": "大通り",
-          "x": 613.6,
-          "y": 385.3,
-          "latitude": 52.5172847,
-          "longitude": 13.3941571,
+          "note": "⑤ ウンター・デン・リンデン",
+          "x": 495.0,
+          "y": 317.0,
+          "latitude": 52.517267,
+          "longitude": 13.3941597,
           "source": "https://www.openstreetmap.org/way/340498982"
         },
         {
-          "id": "island",
-          "label": "Museumsinsel",
-          "note": "初日の終点",
-          "x": 710,
-          "y": 385.6,
+          "id": "stop6",
+          "label": "U Museumsinsel",
+          "note": "⑥ 博物館島",
+          "x": 581.5,
+          "y": 316.5,
           "latitude": 52.5172626,
           "longitude": 13.3988844,
           "source": "https://www.openstreetmap.org/node/9082329700"
         },
         {
-          "id": "wall",
-          "label": "壁・地区散策",
-          "note": "2日目の選択",
-          "x": 624.2,
-          "y": 120,
-          "optional": true,
-          "latitude": 52.5375133,
-          "longitude": 13.3946755,
+          "id": "stop7",
+          "label": "Gedenkstätte Berliner Mauer",
+          "note": "⑦ ベルリンの壁記念館",
+          "x": 542.0,
+          "y": 117.5,
+          "latitude": 52.5366326,
+          "longitude": 13.3961789,
           "source": "https://www.openstreetmap.org/relation/14375945"
         }
       ],
       "edges": [
         [
-          "hbf",
-          "reichstag"
+          "stop1",
+          "stop2"
         ],
         [
-          "reichstag",
-          "gate"
+          "stop2",
+          "stop3"
         ],
         [
-          "gate",
-          "memorial"
+          "stop3",
+          "stop4"
         ],
         [
-          "memorial",
-          "linden"
+          "stop4",
+          "stop5"
         ],
         [
-          "linden",
-          "island"
+          "stop5",
+          "stop6"
         ]
       ],
-      "optionalEdges": [
-        [
-          "island",
-          "wall"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/berlin-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/berlin-weekend-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "ベルリンMitte歴史ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "緑の点線は初日の見学順。⑦は翌日、公共交通で訪ねる壁の記念館です。別案のイーストサイドギャラリーは図の東側の範囲外です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "bremen-weekend-trip",
       "title": "ブレーメン旧市街の基本ルート",
-      "alt": "Bremen HauptbahnhofからMarktplatz、Schnoor、Weser川沿いを巡る観光案内図",
+      "alt": "ブレーメン中央駅から南西の市場広場を経てヴェーザー川へ。短縮案は広場から南東のシュノーアへ進み駅に戻る",
       "asset": "/assets/images/living/bremen-weekend-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "nodes": [
         {
-          "id": "hbf",
+          "id": "stop1",
           "label": "Bremen Hbf",
-          "note": "荷物を預ける",
-          "x": 491.1,
-          "y": 120,
-          "latitude": 53.0831456,
-          "longitude": 8.8135421,
+          "note": "① ブレーメン中央駅",
+          "x": 607.5,
+          "y": 121.5,
+          "latitude": 53.0831259,
+          "longitude": 8.8135223,
           "source": "https://www.openstreetmap.org/relation/3340527"
         },
         {
-          "id": "markt",
+          "id": "stop2",
           "label": "Marktplatz",
-          "note": "市庁舎・ローラント",
-          "x": 290.3,
-          "y": 344.2,
-          "latitude": 53.0755914,
-          "longitude": 8.8071412,
+          "note": "② 市場広場",
+          "x": 339.5,
+          "y": 265.0,
+          "latitude": 53.0755944,
+          "longitude": 8.8071333,
           "source": "https://www.openstreetmap.org/relation/3316885"
         },
         {
-          "id": "boettcher",
+          "id": "stop3",
           "label": "Böttcherstraße",
-          "note": "旧市街の南西",
-          "x": 247.1,
-          "y": 359.6,
-          "latitude": 53.0750729,
-          "longitude": 8.8057624,
+          "note": "③ ベットヒャー通り",
+          "x": 295.5,
+          "y": 306.5,
+          "latitude": 53.0750714,
+          "longitude": 8.805789,
           "source": "https://www.openstreetmap.org/way/165241891"
         },
         {
-          "id": "schnoor",
-          "label": "Schnoor",
-          "note": "旧市街の南東",
-          "x": 369.5,
-          "y": 425.9,
-          "latitude": 53.0728372,
-          "longitude": 8.8096671,
-          "source": "https://www.openstreetmap.org/way/15515629"
-        },
-        {
-          "id": "schlachte",
+          "id": "stop4",
           "label": "Schlachte",
-          "note": "西側のWeser川沿い",
-          "x": 110,
-          "y": 302.7,
-          "latitude": 53.0769907,
-          "longitude": 8.8013932,
+          "note": "④ シュラハテ",
+          "x": 173.5,
+          "y": 207.5,
+          "latitude": 53.0769028,
+          "longitude": 8.8013392,
           "source": "https://www.openstreetmap.org/way/4020305"
         },
         {
-          "id": "viertel",
-          "label": "Viertel",
-          "note": "旧市街の東・翌日",
-          "x": 710,
-          "y": 430,
-          "latitude": 53.0726994,
-          "longitude": 8.820521,
-          "optional": true,
-          "source": "https://www.openstreetmap.org/way/43917771"
+          "id": "stop5",
+          "label": "Schnoor",
+          "note": "⑤ シュノーア地区",
+          "x": 414.5,
+          "y": 383.0,
+          "latitude": 53.0728204,
+          "longitude": 8.8096549,
+          "source": "https://www.openstreetmap.org/way/15515629"
+        },
+        {
+          "id": "stop6",
+          "label": "Kunsthalle",
+          "note": "⑥ ブレーメン美術館",
+          "x": 580.5,
+          "y": 394.0,
+          "latitude": 53.072758,
+          "longitude": 8.8134609,
+          "source": "https://www.openstreetmap.org/way/192685359"
+        },
+        {
+          "id": "stop7",
+          "label": "Übersee-Museum",
+          "note": "⑦ 海外博物館",
+          "x": 465.0,
+          "y": 115.5,
+          "latitude": 53.0833909,
+          "longitude": 8.810574,
+          "source": "https://www.openstreetmap.org/way/247135794"
         }
       ],
       "edges": [
         [
-          "hbf",
-          "markt"
+          "stop1",
+          "stop2"
         ],
         [
-          "markt",
-          "boettcher"
+          "stop2",
+          "stop3"
         ],
         [
-          "boettcher",
-          "schnoor"
-        ],
-        [
-          "schnoor",
-          "schlachte"
+          "stop3",
+          "stop4"
         ]
       ],
       "optionalEdges": [
         [
-          "markt",
-          "viertel"
+          "stop2",
+          "stop5"
+        ],
+        [
+          "stop5",
+          "stop1"
+        ],
+        [
+          "stop5",
+          "stop6"
         ]
       ],
       "illustration": {
         "asset": "/assets/images/living/bremen-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
-      "caption": "ブレーメン中心部の徒歩ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "初日は緑の①→②→③→④。時間が短ければ②で青い点線に移り、⑤から①へ。翌日の候補は⑤の東の⑥か、駅の西の⑦です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "brussels-weekend-trip",
@@ -574,118 +565,131 @@
     {
       "slug": "cologne-city-guide",
       "title": "ケルン中心部とライン川の基本ルート",
-      "alt": "Köln Hauptbahnhofから大聖堂、旧市街、ライン川沿い、Hohenzollernbrückeを巡る観光案内図",
+      "alt": "ケルン中央駅、大聖堂から南の旧市街へ。ライン川の西岸の美術館と東岸のドイツ地区に分かれる7地点",
       "nodes": [
         {
-          "id": "dom",
-          "label": "Köln Hbf / Dom",
-          "note": "到着・荷物",
-          "x": 110,
-          "y": 231,
-          "latitude": 50.9413035,
-          "longitude": 6.958138,
-          "source": "https://www.openstreetmap.org/way/4532022"
-        },
-        {
-          "id": "altstadt",
-          "label": "Altstadt",
-          "note": "広場をつなぐ",
-          "x": 199.8,
-          "y": 430,
-          "latitude": 50.9386483,
-          "longitude": 6.9601872,
-          "source": "https://www.openstreetmap.org/way/528946167"
-        },
-        {
-          "id": "river",
-          "label": "Rheinufer",
-          "note": "川沿い",
-          "x": 311.1,
-          "y": 406,
-          "latitude": 50.9389688,
-          "longitude": 6.9627291,
-          "source": "https://www.openstreetmap.org/way/4532046"
-        },
-        {
-          "id": "bridge",
-          "label": "Hohenzollernbrücke",
-          "note": "渡るか途中判断",
-          "x": 441.4,
-          "y": 220.9,
-          "latitude": 50.9414376,
-          "longitude": 6.9657041,
-          "source": "https://www.openstreetmap.org/way/268130024"
-        },
-        {
-          "id": "deutz",
-          "label": "Deutz側",
-          "note": "対岸の眺め",
-          "x": 710,
-          "y": 300,
-          "latitude": 50.9403829,
-          "longitude": 6.9718364,
-          "source": "https://www.openstreetmap.org/node/13396033603"
-        },
-        {
-          "id": "return",
-          "label": "駅へ戻る",
-          "note": "短縮ルート",
-          "x": 150.8,
-          "y": 120,
-          "optional": true,
+          "id": "stop1",
+          "label": "Köln Hbf",
+          "note": "① ケルン中央駅",
+          "x": 238.5,
+          "y": 109.0,
           "latitude": 50.9427839,
           "longitude": 6.9590705,
           "source": "https://www.openstreetmap.org/node/2399559029"
+        },
+        {
+          "id": "stop2",
+          "label": "Kölner Dom",
+          "note": "② ケルン大聖堂",
+          "x": 200.0,
+          "y": 202.0,
+          "latitude": 50.941307,
+          "longitude": 6.9581112,
+          "source": "https://www.openstreetmap.org/way/4532022"
+        },
+        {
+          "id": "stop3",
+          "label": "Alter Markt",
+          "note": "③ 旧市場",
+          "x": 275.0,
+          "y": 358.0,
+          "latitude": 50.9385973,
+          "longitude": 6.9600567,
+          "source": "https://www.openstreetmap.org/way/528946167"
+        },
+        {
+          "id": "stop4",
+          "label": "Fischmarkt / Rheingarten",
+          "note": "④ 魚市場と川辺",
+          "x": 359.5,
+          "y": 341.0,
+          "latitude": 50.9388008,
+          "longitude": 6.9625628,
+          "source": "https://www.openstreetmap.org/way/4532046"
+        },
+        {
+          "id": "stop5",
+          "label": "Museum Ludwig",
+          "note": "⑤ 屋内で過ごすならルートヴィヒ美術館",
+          "x": 321.5,
+          "y": 231.0,
+          "latitude": 50.9408347,
+          "longitude": 6.9600217,
+          "source": "https://www.openstreetmap.org/node/633480736"
+        },
+        {
+          "id": "stop6",
+          "label": "Hohenzollernbrücke",
+          "note": "⑥ ホーエンツォレルン橋",
+          "x": 475.0,
+          "y": 189.0,
+          "latitude": 50.9414395,
+          "longitude": 6.9657044,
+          "source": "https://www.openstreetmap.org/way/268130024"
+        },
+        {
+          "id": "stop7",
+          "label": "Rheinboulevard",
+          "note": "⑦ ドイツ地区の大階段",
+          "x": 599.0,
+          "y": 326.5,
+          "latitude": 50.9392002,
+          "longitude": 6.9684433,
+          "source": "https://www.openstreetmap.org/way/360111604"
         }
       ],
       "edges": [
         [
-          "dom",
-          "altstadt"
+          "stop1",
+          "stop2"
         ],
         [
-          "altstadt",
-          "river"
+          "stop2",
+          "stop3"
         ],
         [
-          "river",
-          "bridge"
-        ],
-        [
-          "bridge",
-          "deutz"
+          "stop3",
+          "stop4"
         ]
       ],
       "optionalEdges": [
         [
-          "river",
-          "return"
+          "stop4",
+          "stop5"
+        ],
+        [
+          "stop4",
+          "stop6"
+        ],
+        [
+          "stop6",
+          "stop7"
         ]
       ],
       "illustration": {
         "asset": "/assets/images/living/cologne-city-guide-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/cologne-city-guide-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "ケルン定番観光ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "④のピンは魚市場の前の川辺。ここから⑤の美術館へ戻るか、⑥の橋を渡って⑦の大階段へ。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "cologne-family-trip",
       "title": "ケルン家族旅行の基本ルート",
-      "alt": "子連れ向けにKöln Hauptbahnhof、大聖堂、休憩場所、ライン川沿いを結ぶ観光案内図",
+      "alt": "ライン川東岸の①ライン公園、西岸の②動物園と③市立博物館、中央駅と大聖堂の位置関係",
       "nodes": [
         {
           "id": "arrival",
@@ -710,7 +714,7 @@
         {
           "id": "indoor",
           "label": "Kölnisches Stadtmuseum",
-          "note": "雨天・乳幼児",
+          "note": "雨天は中央駅側で選ぶ",
           "x": 110,
           "y": 430,
           "optional": true,
@@ -736,35 +740,26 @@
           "park"
         ]
       ],
-      "optionalEdges": [
-        [
-          "park",
-          "indoor"
-        ],
-        [
-          "park",
-          "zoo"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/cologne-family-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
         "verified_at": "2026-07-22",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "原稿の地点と概略図の東西・南北を照合。道順や距離を示すものではありません。"
       },
       "asset": "/assets/images/living/cologne-family-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "家族向けケルン短時間ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "①だけがライン川の東岸。中央駅から③へは川を渡りません。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "copenhagen-weekend-trip",
@@ -881,168 +876,176 @@
     {
       "slug": "duesseldorf-city-guide",
       "title": "デュッセルドルフ中心部の基本ルート",
-      "alt": "Düsseldorf Hauptbahnhofから日本人街、Königsallee、旧市街、ライン川沿いへ歩く観光案内図",
+      "alt": "デュッセルドルフ中央駅から北西へ。日本人街、シャドー広場、ケーニヒスアレーを通り、旧市街からライン川に出る7地点",
       "nodes": [
         {
-          "id": "hbf",
+          "id": "stop1",
           "label": "Düsseldorf Hbf",
-          "note": "到着",
-          "x": 710,
-          "y": 329.9,
-          "latitude": 51.219734,
-          "longitude": 6.7943015,
-          "source": "https://www.openstreetmap.org/node/1880180223"
+          "note": "① 中央駅",
+          "x": 605.0,
+          "y": 402.5,
+          "latitude": 51.220312,
+          "longitude": 6.792701,
+          "source": "https://www.openstreetmap.org/node/492515483"
         },
         {
-          "id": "immermann",
+          "id": "stop2",
           "label": "Immermannstraße",
-          "note": "食事・買い物",
-          "x": 619.3,
-          "y": 223.6,
+          "note": "② 日本人街",
+          "x": 525.0,
+          "y": 302.5,
           "latitude": 51.2234269,
           "longitude": 6.7888916,
           "source": "https://www.openstreetmap.org/way/327140965"
         },
         {
-          "id": "koe",
-          "label": "Königsallee",
-          "note": "西へ進む",
-          "x": 458.4,
-          "y": 139,
-          "latitude": 51.2263661,
-          "longitude": 6.7793031,
-          "source": "https://www.openstreetmap.org/way/621308780"
+          "id": "stop3",
+          "label": "Schadowplatz / Kö-Bogen",
+          "note": "③ シャドー広場",
+          "x": 386.0,
+          "y": 177.5,
+          "latitude": 51.226353,
+          "longitude": 6.780552,
+          "source": "https://www.openstreetmap.org/way/142783051"
         },
         {
-          "id": "altstadt",
-          "label": "Altstadt / Burgplatz",
-          "note": "旧市街",
-          "x": 325.4,
-          "y": 120,
-          "latitude": 51.2270276,
-          "longitude": 6.7713702,
-          "source": "https://www.openstreetmap.org/relation/7360802"
+          "id": "stop4",
+          "label": "Königsallee / Triton-Brunnen",
+          "note": "④ ケーニヒスアレー",
+          "x": 338.5,
+          "y": 223.0,
+          "latitude": 51.225415,
+          "longitude": 6.778896,
+          "source": "https://www.openstreetmap.org/node/679757995"
         },
         {
-          "id": "river",
-          "label": "Rheinufer",
-          "note": "川沿い",
-          "x": 287.9,
-          "y": 215.5,
-          "latitude": 51.2237091,
-          "longitude": 6.7691356,
-          "source": "https://www.openstreetmap.org/way/150157819"
+          "id": "stop5",
+          "label": "Marktplatz",
+          "note": "⑤ 旧市街",
+          "x": 179.5,
+          "y": 210.5,
+          "latitude": 51.225853,
+          "longitude": 6.771975,
+          "source": "https://www.openstreetmap.org/node/1376306864"
         },
         {
-          "id": "hafen",
-          "label": "MedienHafen",
-          "note": "時間がある場合",
-          "x": 110,
-          "y": 430,
-          "optional": true,
-          "latitude": 51.2162541,
-          "longitude": 6.7585304,
-          "source": "https://www.openstreetmap.org/relation/214907"
+          "id": "stop6",
+          "label": "Burgplatz / Schlossturm",
+          "note": "⑥ ブルク広場",
+          "x": 137.5,
+          "y": 164.5,
+          "latitude": 51.227394,
+          "longitude": 6.771086,
+          "source": "https://www.openstreetmap.org/way/45774488"
+        },
+        {
+          "id": "stop7",
+          "label": "Rathausufer",
+          "note": "⑦ ライン川の遊歩道",
+          "x": 119.0,
+          "y": 244.0,
+          "latitude": 51.225157,
+          "longitude": 6.770069,
+          "source": "https://www.openstreetmap.org/way/150157818"
         }
       ],
       "edges": [
         [
-          "hbf",
-          "immermann"
+          "stop1",
+          "stop2"
         ],
         [
-          "immermann",
-          "koe"
+          "stop2",
+          "stop3"
         ],
         [
-          "koe",
-          "altstadt"
+          "stop3",
+          "stop4"
         ],
         [
-          "altstadt",
-          "river"
+          "stop4",
+          "stop5"
+        ],
+        [
+          "stop5",
+          "stop6"
+        ],
+        [
+          "stop6",
+          "stop7"
         ]
       ],
-      "optionalEdges": [
-        [
-          "river",
-          "hafen"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/duesseldorf-city-guide-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/duesseldorf-city-guide-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "デュッセルドルフ中心部の半日ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "①中央駅は右下、⑦川沿いは左下。点線は見学順を示します。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "duesseldorf-family-trip",
       "title": "デュッセルドルフ家族外出の基本ルート",
-      "alt": "子連れ向けに日本人街、Hofgarten、旧市街、ライン川沿いを結ぶ観光案内図",
+      "alt": "停留所の西にある①北公園の水盤、②日本庭園と③アクアズーの位置関係",
       "nodes": [
         {
           "id": "arrival",
           "label": "Nordpark/Aquazoo駅",
           "note": "到着・帰路",
-          "x": 710,
-          "y": 196.9,
-          "latitude": 51.2565018,
-          "longitude": 6.7555763,
-          "source": "https://www.openstreetmap.org/way/161776029"
+          "x": 680,
+          "y": 305,
+          "latitude": 51.256468,
+          "longitude": 6.755659,
+          "source": "https://www.openstreetmap.org/node/34233948"
         },
         {
           "id": "aquazoo",
           "label": "Aquazoo",
           "note": "屋内アンカー",
-          "x": 390.3,
-          "y": 202.5,
-          "latitude": 51.2564928,
-          "longitude": 6.7496195,
-          "source": "https://www.openstreetmap.org/node/672754483"
+          "x": 377,
+          "y": 274,
+          "latitude": 51.25651,
+          "longitude": 6.749814,
+          "source": "https://www.openstreetmap.org/node/5468662275"
         },
         {
           "id": "park",
-          "label": "Nordpark",
-          "note": "短い舗装ルート",
-          "x": 346.4,
-          "y": 120,
-          "latitude": 51.2566258,
-          "longitude": 6.7488009,
-          "source": "https://www.openstreetmap.org/way/38155856"
+          "label": "Nordpark · Wasserachse",
+          "note": "水盤",
+          "x": 493,
+          "y": 212,
+          "latitude": 51.257714,
+          "longitude": 6.752229,
+          "source": "https://www.openstreetmap.org/way/135697707"
         },
         {
           "id": "garden",
           "label": "日本庭園",
           "note": "余力がある場合",
-          "x": 110,
-          "y": 241.7,
+          "x": 125,
+          "y": 280,
           "optional": true,
-          "latitude": 51.2564295,
-          "longitude": 6.7443959,
+          "latitude": 51.256503,
+          "longitude": 6.744559,
           "source": "https://www.openstreetmap.org/way/455973746"
         }
       ],
       "edges": [
         [
           "arrival",
-          "aquazoo"
-        ],
-        [
-          "aquazoo",
           "park"
         ]
       ],
@@ -1050,138 +1053,154 @@
         [
           "park",
           "garden"
+        ],
+        [
+          "garden",
+          "aquazoo"
+        ],
+        [
+          "arrival",
+          "aquazoo"
         ]
       ],
       "illustration": {
         "asset": "/assets/images/living/duesseldorf-family-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "原稿の地点と概略図の東西・南北を照合。道順や距離を示すものではありません。"
       },
       "asset": "/assets/images/living/duesseldorf-family-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "家族向けデュッセルドルフ公園・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "右端のＵが北公園の停留所。日本庭園は公園の西側にあります。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "hamburg-weekend-trip",
       "title": "ハンブルク港へ西進する基本ルート",
-      "alt": "Hamburg HauptbahnhofからBinnenalster、Speicherstadt、Elbphilharmonie、Landungsbrückenへ向かう観光案内図",
+      "alt": "ハンブルク中央駅から南西の倉庫街へ。翌日は港の船着き場と、その西側の公園を訪ねる",
       "nodes": [
         {
-          "id": "hbf",
+          "id": "stop1",
           "label": "Hamburg Hbf",
-          "note": "到着",
-          "x": 710,
-          "y": 161.8,
-          "latitude": 53.5529844,
-          "longitude": 10.0067569,
+          "note": "① ハンブルク中央駅",
+          "x": 620.5,
+          "y": 114.0,
+          "latitude": 53.5529765,
+          "longitude": 10.0068238,
           "source": "https://www.openstreetmap.org/way/137538320"
         },
         {
-          "id": "rathaus",
+          "id": "stop2",
+          "label": "Binnenalster",
+          "note": "② 内アルスター湖畔",
+          "x": 519.0,
+          "y": 117.0,
+          "latitude": 53.5526115,
+          "longitude": 9.9940487,
+          "source": "https://www.openstreetmap.org/relation/6693624"
+        },
+        {
+          "id": "stop3",
           "label": "Rathaus",
-          "note": "中心部",
-          "x": 493.6,
-          "y": 222.7,
-          "latitude": 53.5503287,
-          "longitude": 9.9925658,
+          "note": "③ 市庁舎",
+          "x": 498.0,
+          "y": 190.5,
+          "latitude": 53.5504081,
+          "longitude": 9.9923709,
           "source": "https://www.openstreetmap.org/way/142944431"
         },
         {
-          "id": "speicher",
-          "label": "Speicherstadt",
-          "note": "赤レンガ地区",
-          "x": 408.4,
-          "y": 367.5,
-          "latitude": 53.5440149,
-          "longitude": 9.9869792,
-          "source": "https://www.openstreetmap.org/node/4417808181"
+          "id": "stop4",
+          "label": "Speicherstadtmuseum",
+          "note": "④ 倉庫街博物館の周辺",
+          "x": 441.0,
+          "y": 306.5,
+          "latitude": 53.543075,
+          "longitude": 9.9875264,
+          "source": "https://www.openstreetmap.org/node/302710293"
         },
         {
-          "id": "hafen",
-          "label": "HafenCity / Elbphilharmonie",
-          "note": "Plazaを確認",
-          "x": 366.2,
-          "y": 430,
-          "latitude": 53.5412917,
-          "longitude": 9.9842058,
+          "id": "stop5",
+          "label": "Elbphilharmonie",
+          "note": "⑤ エルプフィルハーモニー",
+          "x": 397.5,
+          "y": 372.5,
+          "latitude": 53.5412491,
+          "longitude": 9.9841054,
           "source": "https://www.openstreetmap.org/way/24981342"
         },
         {
-          "id": "landungs",
+          "id": "stop6",
           "label": "Landungsbrücken",
-          "note": "港の終点",
-          "x": 110,
-          "y": 338.4,
-          "latitude": 53.5452837,
-          "longitude": 9.9674055,
-          "source": "https://www.openstreetmap.org/way/57378505"
+          "note": "⑥ ランドゥングスブリュッケン",
+          "x": 251.0,
+          "y": 271.5,
+          "latitude": 53.5450752,
+          "longitude": 9.9698458,
+          "source": "https://www.openstreetmap.org/node/7503774437"
         },
         {
-          "id": "alster",
-          "label": "Alster",
-          "note": "別日の分岐",
-          "x": 534.9,
-          "y": 120,
-          "optional": true,
-          "latitude": 53.5548058,
-          "longitude": 9.99527,
-          "source": "https://www.openstreetmap.org/relation/6693624"
+          "id": "stop7",
+          "label": "Park Fiction",
+          "note": "⑦ パーク・フィクション",
+          "x": 118.0,
+          "y": 234.5,
+          "latitude": 53.5461929,
+          "longitude": 9.9570813,
+          "source": "https://www.openstreetmap.org/node/442010897"
         }
       ],
       "edges": [
         [
-          "hbf",
-          "rathaus"
+          "stop1",
+          "stop2"
         ],
         [
-          "rathaus",
-          "speicher"
+          "stop2",
+          "stop3"
         ],
         [
-          "speicher",
-          "hafen"
+          "stop3",
+          "stop4"
         ],
         [
-          "hafen",
-          "landungs"
+          "stop4",
+          "stop5"
+        ],
+        [
+          "stop6",
+          "stop7"
         ]
       ],
-      "optionalEdges": [
-        [
-          "rathaus",
-          "alster"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/hamburg-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/hamburg-weekend-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "ハンブルク港・運河ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "緑の①〜⑤は初日。茶色の⑥⑦は翌日、陸から港を眺める区間です。62番の航路は図外。点線は見学順です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "krakow-weekend-trip",
@@ -1381,235 +1400,208 @@
     {
       "slug": "munich-weekend-trip",
       "title": "ミュンヘン中心部の基本ルート",
-      "alt": "München HauptbahnhofからMarienplatz、Viktualienmarkt、Englischer Gartenへ向かう観光案内図",
+      "alt": "ミュンヘン中央駅から旧市街の王宮へ。翌日は北の美術館、北東の英国庭園、南のイーザル川から一つ選ぶ",
       "nodes": [
         {
-          "id": "hbf",
-          "label": "München Hbf",
-          "note": "到着",
-          "x": 110,
-          "y": 342.8,
-          "latitude": 48.1407253,
-          "longitude": 11.5569426,
+          "id": "stop1",
+          "label": "München Hauptbahnhof",
+          "note": "① ミュンヘン中央駅",
+          "x": 118.0,
+          "y": 252.5,
+          "latitude": 48.140725,
+          "longitude": 11.556943,
           "source": "https://www.openstreetmap.org/node/2470201868"
         },
         {
-          "id": "karls",
-          "label": "Karlsplatz",
-          "note": "旧市街の入口",
-          "x": 245.4,
-          "y": 364.1,
-          "latitude": 48.1398497,
-          "longitude": 11.5646112,
-          "source": "https://www.openstreetmap.org/way/107975496"
+          "id": "stop2",
+          "label": "Marienplatz • Mariensäule",
+          "note": "② マリエン広場",
+          "x": 437.0,
+          "y": 296.0,
+          "latitude": 48.137226,
+          "longitude": 11.575506,
+          "source": "https://www.openstreetmap.org/node/340004718"
         },
         {
-          "id": "marien",
-          "label": "Marienplatz",
-          "note": "中心部",
-          "x": 435.8,
-          "y": 430,
-          "latitude": 48.1371436,
-          "longitude": 11.5753989,
-          "source": "https://www.openstreetmap.org/node/2941687118"
+          "id": "stop3",
+          "label": "Viktualienmarkt",
+          "note": "③ ヴィクトアリエン市場",
+          "x": 461.0,
+          "y": 338.5,
+          "latitude": 48.135463,
+          "longitude": 11.576314,
+          "source": "https://www.openstreetmap.org/way/240014249"
         },
         {
-          "id": "residenz",
-          "label": "Residenz",
-          "note": "初日の固定点",
-          "x": 478.2,
-          "y": 323.4,
-          "latitude": 48.1415242,
-          "longitude": 11.5777992,
-          "source": "https://www.openstreetmap.org/node/617126144"
+          "id": "stop4",
+          "label": "Residenzmuseum und Schatzkammer",
+          "note": "④ レジデンツ",
+          "x": 496.0,
+          "y": 241.0,
+          "latitude": 48.140633,
+          "longitude": 11.578615,
+          "source": "https://www.openstreetmap.org/node/261030708"
         },
         {
-          "id": "kunst",
-          "label": "Kunstareal",
-          "note": "2日目A",
-          "x": 264.4,
-          "y": 222.5,
-          "optional": true,
-          "latitude": 48.1456681,
-          "longitude": 11.5656895,
-          "source": "https://www.openstreetmap.org/way/4592385"
-        },
-        {
-          "id": "isar",
-          "label": "Englischer Garten",
-          "note": "2日目B",
-          "x": 710,
-          "y": 120,
-          "optional": true,
-          "latitude": 48.1498811,
-          "longitude": 11.5909339,
-          "source": "https://www.openstreetmap.org/way/257323684"
+          "id": "stop5",
+          "label": "NS-Dokumentationszentrum",
+          "note": "⑤ ナチズム記録センター",
+          "x": 297.0,
+          "y": 189.0,
+          "latitude": 48.145338,
+          "longitude": 11.567672,
+          "source": "https://www.openstreetmap.org/way/280336045"
         }
       ],
       "edges": [
         [
-          "hbf",
-          "karls"
+          "stop1",
+          "stop2"
         ],
         [
-          "karls",
-          "marien"
+          "stop2",
+          "stop3"
         ],
         [
-          "marien",
-          "residenz"
+          "stop3",
+          "stop4"
         ]
       ],
       "optionalEdges": [
         [
-          "residenz",
-          "kunst"
-        ],
-        [
-          "residenz",
-          "isar"
+          "stop4",
+          "stop5"
         ]
       ],
       "illustration": {
         "asset": "/assets/images/living/munich-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/munich-weekend-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "ミュンヘン旧市街・公園ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "①〜④が旧市街の順路。王宮を外から見るだけなら、紫の点線の先の⑤も候補です。茶色の⑥⑦⑧は翌日の三択。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。",
+      "dayTwoOptions": [
+        {
+          "id": "stop6",
+          "label": "Alte Pinakothek",
+          "note": "⑥ 美術館地区",
+          "x": 346.5,
+          "y": 143.0,
+          "latitude": 48.148295,
+          "longitude": 11.570095,
+          "source": "https://www.openstreetmap.org/way/4647135"
+        },
+        {
+          "id": "stop7",
+          "label": "Englischer Garten • Chinesischer Turm",
+          "note": "⑦ 英国庭園",
+          "x": 631.5,
+          "y": 101.5,
+          "latitude": 48.152564,
+          "longitude": 11.592096,
+          "source": "https://www.openstreetmap.org/way/18961351"
+        },
+        {
+          "id": "stop8",
+          "label": "Isar • Reichenbachbrücke",
+          "note": "⑧ イーザル川",
+          "x": 474.0,
+          "y": 425.0,
+          "latitude": 48.127197,
+          "longitude": 11.577139,
+          "source": "https://www.openstreetmap.org/way/360823822"
+        }
+      ]
     },
     {
       "slug": "nrw-nature-relax-guide",
       "title": "NRW自然候補の相対位置",
-      "alt": "NRWの公園、湖、森の代表的な自然エリアを正しい方向と離隔で示した広域観光案内図",
+      "alt": "エッセンの公園、ケルンの湖、アイフェルの木道、北の森、東の奇岩。NRWの散歩先5か所",
       "nodes": [
         {
-          "id": "ruhr",
-          "label": "Ruhr主要都市",
-          "note": "起点",
-          "x": 249.5,
-          "y": 223.2,
-          "latitude": 51.4514769,
-          "longitude": 7.0144679,
-          "source": "https://www.openstreetmap.org/node/3010827615"
+          "id": "stop1",
+          "label": "Grugapark Eingang Mustergärten",
+          "note": "① グルーガ公園",
+          "x": 251.0,
+          "y": 211.0,
+          "latitude": 51.427967,
+          "longitude": 6.981783,
+          "source": "https://www.openstreetmap.org/node/330985477"
         },
         {
-          "id": "gruga",
-          "label": "Grugapark",
-          "note": "自然＋設備",
-          "x": 241.9,
-          "y": 229.2,
-          "latitude": 51.4273654,
-          "longitude": 6.9833074,
-          "source": "https://www.openstreetmap.org/relation/4760873"
+          "id": "stop2",
+          "label": "Fühlinger See • Seeberg",
+          "note": "② フューリンガー湖",
+          "x": 212.5,
+          "y": 310.5,
+          "latitude": 51.018457,
+          "longitude": 6.917878,
+          "source": "https://www.openstreetmap.org/node/1766034300"
         },
         {
-          "id": "uefter",
-          "label": "Üfter Mark",
-          "note": "静かな森林",
-          "x": 222.6,
-          "y": 158,
-          "latitude": 51.715512,
-          "longitude": 6.9034775,
-          "source": "https://www.openstreetmap.org/node/4692450246"
+          "id": "stop3",
+          "label": "Wilder Kermeter • Wilder Weg",
+          "note": "③ アイフェル国立公園",
+          "x": 136.5,
+          "y": 409.5,
+          "latitude": 50.616345,
+          "longitude": 6.436097,
+          "source": "https://www.openstreetmap.org/node/3875305257"
         },
         {
-          "id": "koeln",
-          "label": "Köln",
-          "note": "起点",
-          "x": 235.8,
-          "y": 349.4,
-          "latitude": 50.9413035,
-          "longitude": 6.958138,
-          "source": "https://www.openstreetmap.org/way/4532022"
+          "id": "stop4",
+          "label": "Üfter Mark • Wanderparkplatz Emmelkämper Mark",
+          "note": "④ ユフター・マルク",
+          "x": 245.0,
+          "y": 136.5,
+          "latitude": 51.70562,
+          "longitude": 6.956173,
+          "source": "https://www.openstreetmap.org/way/646043068"
         },
         {
-          "id": "fuehlinger",
-          "label": "Fühlinger See",
-          "note": "湖畔",
-          "x": 227.3,
-          "y": 328.3,
-          "latitude": 51.0264652,
-          "longitude": 6.9227485,
-          "source": "https://www.openstreetmap.org/relation/1626029"
-        },
-        {
-          "id": "kermeter",
-          "label": "Wilder Kermeter",
-          "note": "段階的な森歩き",
-          "x": 110,
-          "y": 430,
-          "latitude": 50.6151418,
-          "longitude": 6.4382289,
-          "source": "https://www.openstreetmap.org/node/1248318175"
-        },
-        {
-          "id": "extern",
-          "label": "Externsteine",
-          "note": "遠距離の候補",
-          "x": 710,
-          "y": 120,
-          "optional": true,
-          "latitude": 51.8690902,
-          "longitude": 8.9171201,
-          "source": "https://www.openstreetmap.org/relation/10524800"
+          "id": "stop5",
+          "label": "Infozentrum Externsteine",
+          "note": "⑤ エクステルンシュタイネ",
+          "x": 605.5,
+          "y": 106.0,
+          "latitude": 51.868425,
+          "longitude": 8.923695,
+          "source": "https://www.openstreetmap.org/node/3498674213"
         }
       ],
-      "edges": [
-        [
-          "ruhr",
-          "gruga"
-        ],
-        [
-          "ruhr",
-          "uefter"
-        ],
-        [
-          "koeln",
-          "fuehlinger"
-        ],
-        [
-          "koeln",
-          "kermeter"
-        ]
-      ],
-      "optionalEdges": [
-        [
-          "ruhr",
-          "extern"
-        ]
-      ],
+      "edges": [],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/nrw-nature-relax-guide-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/nrw-nature-relax-guide-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
         "height": 960
       },
-      "caption": "NRW自然エリアの広域概略図（各エリア間は徒歩接続ではありません・縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "一日で巡るルートではなく、五つの日帰り先の位置関係です。ピンは散歩の起点付近。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "paris-weekend-trip",
@@ -1807,125 +1799,134 @@
     {
       "slug": "rhine-river-relax-guide",
       "title": "ライン川沿いの区間選択",
-      "alt": "デュッセルドルフ旧市街とライン河畔を右岸、ケルン大聖堂と旧市街側のライン河畔を左岸に示した模式図",
+      "alt": "三つの地図。左はケルン、中央はバハラッハ、右はローレライ近くでライン川を挟む二つの駅",
       "nodes": [
         {
-          "id": "koeln",
-          "label": "Köln",
-          "note": "北側の起点",
-          "x": 110,
-          "y": 120,
-          "latitude": 50.9413035,
-          "longitude": 6.958138,
+          "id": "stop1",
+          "label": "Köln Hbf",
+          "note": "① ケルン中央駅",
+          "x": 124.0,
+          "y": 169.5,
+          "latitude": 50.942784,
+          "longitude": 6.959071,
+          "source": "https://www.openstreetmap.org/node/2399559029"
+        },
+        {
+          "id": "stop2",
+          "label": "Kölner Dom",
+          "note": "② ケルン大聖堂",
+          "x": 102.5,
+          "y": 254.0,
+          "latitude": 50.94132,
+          "longitude": 6.957955,
           "source": "https://www.openstreetmap.org/way/4532022"
         },
         {
-          "id": "bonn",
-          "label": "Bonn",
-          "note": "平地の都市散歩",
-          "x": 212.5,
-          "y": 193.2,
-          "latitude": 50.7320436,
-          "longitude": 7.0967647,
-          "source": "https://www.openstreetmap.org/node/2713060210"
+          "id": "stop3",
+          "label": "Fischmarkt",
+          "note": "③ フィッシュマルクト",
+          "x": 162.0,
+          "y": 356.5,
+          "latitude": 50.938481,
+          "longitude": 6.962941,
+          "source": "https://www.openstreetmap.org/way/635092846"
         },
         {
-          "id": "koenig",
-          "label": "Königswinter",
-          "note": "山側への分岐",
-          "x": 283.8,
-          "y": 211.9,
-          "latitude": 50.6788312,
-          "longitude": 7.1933425,
-          "source": "https://www.openstreetmap.org/node/4554623088"
+          "id": "stop4",
+          "label": "Bacharach Bahnhof",
+          "note": "④ バハラッハ駅",
+          "x": 353.5,
+          "y": 393.0,
+          "latitude": 50.055463,
+          "longitude": 7.769983,
+          "source": "https://www.openstreetmap.org/node/60621698",
+          "inset": "Bacharach"
         },
         {
-          "id": "linz",
-          "label": "Linz am Rhein",
-          "note": "短い町歩き",
-          "x": 344.6,
-          "y": 250,
-          "latitude": 50.5696973,
-          "longitude": 7.2755898,
-          "source": "https://www.openstreetmap.org/way/1082966669"
+          "id": "stop5",
+          "label": "Altes Haus",
+          "note": "⑤ アルテス・ハウス",
+          "x": 304.0,
+          "y": 183.5,
+          "latitude": 50.060367,
+          "longitude": 7.767962,
+          "source": "https://www.openstreetmap.org/node/313205175",
+          "inset": "Bacharach"
         },
         {
-          "id": "koblenz",
-          "label": "Koblenz",
-          "note": "中流域の接続点",
-          "x": 589.2,
-          "y": 321.7,
-          "latitude": 50.3649965,
-          "longitude": 7.6064752,
-          "source": "https://www.openstreetmap.org/node/30442968"
-        },
-        {
-          "id": "goar",
-          "label": "St. Goar",
-          "note": "Bacharachの北",
-          "x": 669,
-          "y": 396.9,
-          "latitude": 50.1500951,
-          "longitude": 7.7145404,
-          "source": "https://www.openstreetmap.org/node/3547509367"
-        },
-        {
-          "id": "bacharach",
-          "label": "Bacharach",
-          "note": "南側の候補",
-          "x": 710,
-          "y": 430,
-          "latitude": 50.0554626,
-          "longitude": 7.7699825,
-          "source": "https://www.openstreetmap.org/node/60621698"
+          "id": "stop6",
+          "label": "KD Bacharach",
+          "note": "⑥ バハラッハの川岸",
+          "x": 406.5,
+          "y": 222.5,
+          "latitude": 50.059952,
+          "longitude": 7.771191,
+          "source": "https://www.openstreetmap.org/node/1508531808",
+          "inset": "Bacharach"
         }
       ],
       "edges": [
         [
-          "koeln",
-          "bonn"
+          "stop1",
+          "stop2"
         ],
         [
-          "bonn",
-          "koenig"
+          "stop2",
+          "stop3"
         ],
         [
-          "koenig",
-          "linz"
+          "stop4",
+          "stop5"
         ],
         [
-          "linz",
-          "koblenz"
-        ],
-        [
-          "koblenz",
-          "goar"
-        ],
-        [
-          "goar",
-          "bacharach"
+          "stop5",
+          "stop6"
         ]
       ],
       "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/rhine-river-relax-guide-guide-map-v3.webp",
-        "generated_at": "2026-12-08",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "AI-generated schematic of the two urban riverbanks; not a navigation map"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "既存の地点データはライン川沿いの区間選択用。新図ではデュッセルドルフ旧市街が右岸、ケルン旧市街が左岸にあることを確認した。AI生成の模式図であり、河川形状・建物配置・距離・正確な方位を再現していない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
       "asset": "/assets/images/living/rhine-river-relax-guide-guide-map-v3.webp",
       "asset_dimensions": {
-        "width": 1408,
-        "height": 1056
+        "width": 1440,
+        "height": 960
       },
-      "caption": "AI生成の模式図。デュッセルドルフ旧市街は右岸、ケルン旧市街は左岸。河川形状・建物配置・距離は実際と異なり、都市間の徒歩ルートではありません。"
+      "caption": "左と中央は別々の散歩コース。右は下船後に向かう鉄道駅で、⑦が左岸、⑧が右岸です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。",
+      "returnStations": [
+        {
+          "id": "stop7",
+          "label": "St. Goar Bahnhof",
+          "note": "⑦ ザンクト・ゴアール駅",
+          "x": 599.5,
+          "y": 329.0,
+          "latitude": 50.150095,
+          "longitude": 7.71454,
+          "source": "https://www.openstreetmap.org/node/3547509367",
+          "inset": "St. Goar / St. Goarshausen"
+        },
+        {
+          "id": "stop8",
+          "label": "St. Goarshausen Bahnhof",
+          "note": "⑧ ザンクト・ゴアールスハウゼン駅",
+          "x": 602.5,
+          "y": 195.5,
+          "latitude": 50.155873,
+          "longitude": 7.714614,
+          "source": "https://www.openstreetmap.org/node/3547509368",
+          "inset": "St. Goar / St. Goarshausen"
+        }
+      ]
     },
     {
       "slug": "strasbourg-weekend-trip",
@@ -2139,7 +2140,7 @@
     {
       "slug": "bad-wildungen-weekend-trip",
       "title": "バート・ヴィルドゥンゲン中心部の基本ルート",
-      "alt": "Bad Wildungen駅から旧市街と市教会、Brunnenallee、Wandelhalleと療養公園を巡る観光案内図",
+      "alt": "東の駅から旧市街、観光案内所を経て南西の療養公園へ。北に城、南に森の泉",
       "asset": "/assets/images/living/bad-wildungen-weekend-trip-guide-map-v2.webp",
       "asset_dimensions": {
         "width": 1440,
@@ -2147,106 +2148,95 @@
       },
       "nodes": [
         {
-          "id": "bahnhof",
-          "label": "Bad Wildungen駅",
-          "note": "到着・荷物",
-          "x": 565.5,
-          "y": 165.8,
-          "latitude": 51.1196071,
-          "longitude": 9.1364632,
+          "id": "stop1",
+          "label": "Bahnhof Bad Wildungen",
+          "note": "① バート・ヴィルドゥンゲン駅",
+          "x": 628.0,
+          "y": 196.0,
+          "latitude": 51.119607,
+          "longitude": 9.136463,
           "source": "https://www.openstreetmap.org/node/3986945668"
         },
         {
-          "id": "altstadt",
-          "label": "旧市街・市教会",
-          "note": "祭壇画を見る",
-          "x": 451.2,
-          "y": 165.4,
-          "latitude": 51.1196314,
-          "longitude": 9.1233824,
+          "id": "stop2",
+          "label": "Evangelische Stadtkirche",
+          "note": "② 旧市街と市教会",
+          "x": 439.5,
+          "y": 196.0,
+          "latitude": 51.119658,
+          "longitude": 9.123353,
           "source": "https://www.openstreetmap.org/relation/17931608"
         },
         {
-          "id": "brunnenallee",
-          "label": "Brunnenallee",
-          "note": "保養地への並木道",
-          "x": 368.7,
-          "y": 214.8,
-          "latitude": 51.1160774,
-          "longitude": 9.113942,
-          "source": "https://www.openstreetmap.org/way/26218601"
+          "id": "stop3",
+          "label": "Touristinformation / Brunnenallee",
+          "note": "③ ブルンネンアレー",
+          "x": 360.5,
+          "y": 234.0,
+          "latitude": 51.118159,
+          "longitude": 9.118268,
+          "source": "https://www.openstreetmap.org/way/445986747"
         },
         {
-          "id": "wandelhalle",
-          "label": "Wandelhalle・療養公園",
-          "note": "鉱泉を飲み比べ",
-          "x": 254.5,
-          "y": 271,
-          "latitude": 51.1120363,
-          "longitude": 9.1008775,
-          "source": "https://www.openstreetmap.org/way/29130962"
+          "id": "stop4",
+          "label": "Wandelhalle / Kurpark",
+          "note": "④ ヴァンデルハレと療養公園",
+          "x": 145.5,
+          "y": 314.5,
+          "latitude": 51.111902,
+          "longitude": 9.100929,
+          "source": "https://www.openstreetmap.org/node/4517325194"
         },
         {
-          "id": "schloss",
+          "id": "stop5",
           "label": "Schloss Friedrichstein",
-          "note": "二日目の選択肢",
-          "x": 489.9,
-          "y": 100,
-          "optional": true,
-          "latitude": 51.1243371,
-          "longitude": 9.1278105,
-          "source": "https://www.openstreetmap.org/way/194295345"
+          "note": "⑤ フリードリヒシュタイン城",
+          "x": 495.0,
+          "y": 113.0,
+          "latitude": 51.124312,
+          "longitude": 9.128018,
+          "source": "https://www.openstreetmap.org/node/7707202352"
         },
         {
-          "id": "helenen",
+          "id": "stop6",
           "label": "Helenenquelle",
-          "note": "森への分岐",
-          "x": 371.6,
-          "y": 440,
-          "optional": true,
-          "latitude": 51.0998782,
-          "longitude": 9.1142745,
+          "note": "⑥ ヘレーネの泉",
+          "x": 311.0,
+          "y": 418.5,
+          "latitude": 51.099878,
+          "longitude": 9.114275,
           "source": "https://www.openstreetmap.org/node/6703096880"
         }
       ],
       "edges": [
         [
-          "bahnhof",
-          "altstadt"
+          "stop1",
+          "stop2"
         ],
         [
-          "altstadt",
-          "brunnenallee"
+          "stop2",
+          "stop3"
         ],
         [
-          "brunnenallee",
-          "wandelhalle"
+          "stop3",
+          "stop4"
         ]
       ],
-      "optionalEdges": [
-        [
-          "altstadt",
-          "schloss"
-        ],
-        [
-          "wandelhalle",
-          "helenen"
-        ]
-      ],
+      "optionalEdges": [],
       "illustration": {
         "asset": "/assets/images/living/bad-wildungen-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-11-15",
-        "style": "programmatic watercolor-style schematic guide map",
-        "role": "north-up bilingual schematic guide map; markers projected from OpenStreetMap coordinates, background shapes schematic, no street geometry or route lines"
+        "generated_at": "2026-12-15",
+        "style": "J-Connect schematic with original pictograms",
+        "role": "North-up, not to scale. Numbers correspond to the article and destination links."
       },
       "geography": {
-        "verified_at": "2026-11-15",
+        "verified_at": "2026-12-15",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データ（Nominatim）から緯度経度を北が上の図へ投影してマーカーを配置。背景の公園・旧市街・森・線路の向きは模式表現で、道路形状や縮尺の資料ではない。"
+        "note": "各地点の南北・東西と、本文と表の番号を確認。経路の距離や道路形状は示していません。"
       },
-      "caption": "バート・ヴィルドゥンゲン中心部の概略図（縮尺不同）。地点の位置はOpenStreetMapで確認し、背景の公園・旧市街・森は模式的に描いています。地理参照：© OpenStreetMap contributors。"
+      "caption": "初日は①駅から④鉱泉の歴史を伝えるホールへ。③は観光案内所です。翌日は⑤の城と⑥の泉から一つ選びます。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。"
     },
     {
       "slug": "duesseldorf-weekend-trips",

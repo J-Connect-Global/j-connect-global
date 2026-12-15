@@ -8,13 +8,13 @@ summary: "デュッセルドルフから車・鉄道で行ける週末旅行先3
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-30"
-last_verified: "2026-11-29"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
 canonical_url: "/germany/ja/living/duesseldorf-weekend-trips/"
-image: "/assets/img/living/duesseldorf-weekend-trips.webp"
-image_alt: "川沿いの町とブドウ畑を見下ろす高台の古城"
+image: "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp"
+image_alt: "ストラスブールのプティット・フランス地区を流れる川と木組み家屋"
 related_articles: ["germany-train-travel-guide", "aachen-day-trip", "nrw-nature-relax-guide", "brussels-weekend-trip", "strasbourg-weekend-trip"]
-image_caption: "モーゼル地方の城とワインの町をイメージしたAI生成画像。制作：J-Connect編集部。"
+image_caption: "プティット・フランス地区の川と伝統的な木組み家屋（2026年撮影）｜J-Connect編集部撮影"
 next_review: "2027-03-01"
 official_sources:
   - title: "ドイツ鉄道・国際列車検索"
@@ -109,6 +109,12 @@ official_sources:
 - **現地予算と予約**　大人1人1日€15〜40。通常の大聖堂入場は無料。礼拝中の観光見学は不可。ガイドや宝物館を加える場合はDominformationへ。
 - **現地の目印**　Aachener Dom、Domhof 1、52062 Aachen。[施設・観光局の公式案内](https://www.aachen-tourismus.de/aachen-entdecken/details/poi/aachener-dom/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Aachener%20Dom%E3%80%81Domhof%201%E3%80%8152062%20Aachen%20%E3%83%89%E3%82%A4%E3%83%84)
 
+:::photo-gallery
+![アーチの下にあるアーヘン大聖堂の両開きの青銅扉](/assets/images/living/aachen-cathedral-wolf-door-2023.webp "大聖堂西側の入口にある「狼の扉」（Wolfstür）。2023年撮影。")
+![カチホーフの南側に並ぶアーヘン大聖堂の内陣、八角堂と西の塔](/assets/images/living/aachen-katschhof-dom-summer-2008.webp "市庁舎側から見ると、異なる時代の建物が一つに連なる様子が分かります（2008年撮影）。")
+![アーヘン中央駅正面の丸時計とその上下に彫られた装飾](/assets/images/living/aachen-hbf-clock-2012.webp "入口の上を見上げると、正面の大きな時計を彫刻が取り囲んでいます（2012年撮影）。")
+:::
+
 ### ケーニヒスヴィンター｜ドラッヘンフェルス
 
 登山鉄道で山頂側に上り、蛇行するライン川を眺める。中間駅でドラッヘンブルク城に立ち寄るなら下りの最終列車を先に決める。
@@ -117,6 +123,12 @@ official_sources:
 - **おすすめの季節・子連れ**　晴れた春〜秋。ベビーカー積載には寸法・混雑条件がある。山頂の展望を主目的にすれば、城跡までの急坂を外せる。
 - **現地予算と予約**　大人1人1日€30〜55。2026年通常運賃は登山鉄道往復が大人€14、4〜13歳€7。公式Ticketsまたは山麓駅。城の入場を含む券は別商品。
 - **現地の目印**　Drachenfelsbahn山麓駅、Drachenfelsstraße 53、Königswinter。[施設・観光局の公式案内](https://www.drachenfelsbahn.de/preise) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Drachenfelsbahn%E5%B1%B1%E9%BA%93%E9%A7%85%E3%80%81Drachenfelsstra%C3%9Fe%2053%E3%80%81K%C3%B6nigswinter%20%E3%83%89%E3%82%A4%E3%83%84)
+
+:::photo-gallery
+![展望広場から見下ろすライン川と左手のバート・ホンネフ](/assets/images/living/nrw-winter-drachenfels-01.webp "展望広場から見下ろすライン川と左手のバート・ホンネフ。眺望の参考（2022年5月）")
+![山上駅のホームと登山電車](/assets/images/living/nrw-winter-drachenfels-06.webp "山上駅のホームと登山電車（2022年5月）")
+![展望広場から見上げるドラッヘンフェルス城跡](/assets/images/living/nrw-winter-drachenfels-08.webp "展望広場から見上げるドラッヘンフェルス城跡（2025年6月）")
+:::
 
 ### ミュンスター｜アー湖と自然史博物館
 
@@ -127,6 +139,12 @@ official_sources:
 - **現地予算と予約**　大人1人1日€20〜50。プラネタリウムの希望回は公式ショップで確保。館は工事による展示・入口の変更案内も掲載。
 - **現地の目印**　LWL-Museum für Naturkunde、Sentruper Straße 285、48161 Münster。[施設・観光局の公式案内](https://www.lwl-naturkundemuseum-muenster.de/de/mein-besuch/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LWL-Museum%20f%C3%BCr%20Naturkunde%E3%80%81Sentruper%20Stra%C3%9Fe%20285%E3%80%8148161%20M%C3%BCnster%20%E3%83%89%E3%82%A4%E3%83%84)
 
+:::photo-gallery
+![動物園行きのバスに乗り換えるミュンスター中央駅](/assets/images/living/new-year-trips-muenster-02.webp "動物園・自然史博物館方面へのバスに乗り換えるミュンスター中央駅（2019年）")
+![冬のアー湖と対岸に続く並木](/assets/images/living/new-year-trips-muenster-07.webp "冬のアー湖。手前の木々の向こうに対岸の並木が続く（2018年1月）")
+![アー湖の桟橋と水面に映る夕日](/assets/images/living/new-year-trips-muenster-08.webp "アー湖の桟橋と水面に映る夕日（2008年12月30日）")
+:::
+
 ### モンシャウ｜織物商の館と木組みの町
 
 ルール川を渡る小橋から木組みの家並みを眺め、織物商の邸宅Rotes Hausへ。館の入場時刻が合わなければ広場で昼食を先に取る。
@@ -136,9 +154,10 @@ official_sources:
 - **現地予算と予約**　大人1人1日€20〜40。大人€5、18歳未満は証明書提示で無料。通常シーズンは4〜11月、入場枠は正時。10人以上は事前連絡。
 - **現地の目印**　Museum Rotes Haus、Laufenstraße 10、Monschau。[施設・観光局の公式案内](https://rotes-haus-monschau.de/besucherinfos/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20Rotes%20Haus%E3%80%81Laufenstra%C3%9Fe%2010%E3%80%81Monschau%20%E3%83%89%E3%82%A4%E3%83%84)
 
+:::photo-gallery
 ![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
-
 ![丘の上から見下ろすモンシャウの町並み](/assets/images/living/monschau-hillside-overview-editorial-photo.webp "丘の上から見下ろすモンシャウの町並み（2025年撮影）（撮影：J-Connect編集部）")
+:::
 
 ### フェンロー（Venlo）
 
@@ -231,13 +250,12 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **現地予算と予約**　大人1人1日€25〜55。通常の城内ガイドは約40分、予約不要。大人は2026年€10、2027年€12。冬季・催事日は最終見学時刻や実施言語を確認。
 - **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
 
+:::photo-gallery
 ![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（2025年撮影）（撮影：J-Connect編集部）")
-
 ![コッヘム旧市街の木組み家屋と教会の塔](/assets/images/living/cochem-old-town-timber-editorial-photo.webp "コッヘム旧市街の木組み家屋と教会の塔（2025年撮影）（撮影：J-Connect編集部）")
-
 ![ライヒスブルク城を見上げる花壇と石垣](/assets/images/living/cochem-reichsburg-garden-editorial-photo.webp "ライヒスブルク城を見上げる花壇と石垣（2025年撮影）（撮影：J-Connect編集部）")
-
 ![モーゼル川とコッヘムの家並み、斜面のぶどう畑](/assets/images/living/cochem-moselle-vineyard-town-editorial-photo.webp "モーゼル川とコッヘムの家並み、斜面のぶどう畑（2025年撮影）（撮影：J-Connect編集部）")
+:::
 
 ### ベルンカステル＝クース｜モーゼルのワイン産地
 
@@ -277,11 +295,11 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **現地予算と予約**　大人1人1日€25～55。公式Book your ticketから購入。通常の見学は大人€17.50。体験は別枠で空きと料金を確認。
 - **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
+:::photo-gallery
 ![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（2026年撮影）（撮影：J-Connect編集部）")
-
 ![デルフトのマルクト広場と市庁舎](/assets/images/living/delft-markt-stadhuis-editorial-photo.webp "デルフトのマルクト広場と市庁舎（2026年撮影）（撮影：J-Connect編集部）")
-
 ![デルフトの街路から望む旧教会の塔](/assets/images/living/delft-oude-kerk-street-editorial-photo.webp "デルフトの街路から望む旧教会の塔（2026年撮影）（撮影：J-Connect編集部）")
+:::
 
 ### ブリュッセル（Bruxelles / Brussel）
 
@@ -291,6 +309,11 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **おすすめの季節・子連れ**　通年。雨の時期は回廊を組み込む。幼児連れなら壁画を探す区間を短くして広場で休憩。南駅（Midi）と中央駅（Central）は別駅なので帰路の乗車駅を確認。
 - **現地予算と予約**　大人1人1日€25〜55。広場と屋外の漫画壁画巡りは予約不要。国際列車は行き帰りを日付指定で検索する。
 - **現地の目印**　グランプラス、Grand-Place, 1000 Bruxelles。[施設・観光局の公式案内](https://www.visit.brussels/en/visitors/plan-your-trip/comic-strip-trail/comic-strip-trail-historical-centre) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B9%E3%80%81Grand-Place%2C%201000%20Bruxelles%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+
+:::photo-gallery
+![ブリュッセルのグランプラスの歴史的建物](/assets/images/living/brussels-grand-place-editorial-photo.webp "ブリュッセルの中央広場グランプラス（2025年撮影）（撮影：J-Connect編集部）")
+![サブロン地区のゴシック様式の教会と整えられた花壇](/assets/images/living/brussels-sablon-church-garden-editorial-photo.webp "ブリュッセルのサブロン地区にある教会と庭園（2025年撮影）（撮影：J-Connect編集部）")
+:::
 
 ### ディナン（Dinant）
 
@@ -398,6 +421,11 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 - **おすすめの季節・子連れ**　春・初秋は運河散歩、冬はクリスマスの街並み。石畳と橋が続く。歩く時間は初日にまとめ、翌日は座って見られる遊覧船にすると幼児連れにも組みやすい。
 - **現地予算と予約**　大人1人1日€30〜65。遊覧船はBatoramaのオンライン販売または大聖堂前の券売店で。券売店と桟橋は別なので、購入券の乗船場所を地図に保存。
 - **現地の目印**　大聖堂前のBatorama券売店（18 place de la Cathédrale, Strasbourg）。[施設・観光局の公式案内](https://www.visitstrasbourg.fr/en/professionals-area/professionals-area/activities-and-incentives-for-groups/F223008552_batorama-boat-tour-strasbourg/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E5%A0%82%E5%89%8D%E3%81%AEBatorama%E5%88%B8%E5%A3%B2%E5%BA%97%EF%BC%8818%20place%20de%20la%20Cath%C3%A9drale%2C%20Strasbourg%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
+
+:::photo-gallery
+![ストラスブール大聖堂の彫刻が並ぶ正面とバラ窓](/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp "ストラスブール大聖堂の正面に見える精緻な彫刻とバラ窓（2026年撮影）（撮影：J-Connect編集部）")
+![ストラスブールの欧州議会議事堂と加盟国旗](/assets/images/living/strasbourg-european-parliament-flags-editorial-photo.webp "ストラスブールの欧州議会の外観（2026年撮影）（撮影：J-Connect編集部）")
+:::
 
 
 ## 旅程の組み方と予約の順番

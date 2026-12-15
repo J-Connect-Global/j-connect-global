@@ -4,89 +4,207 @@ title: "ミュンヘン週末旅行｜旧市街・美術館・イーザル川か
 slug: "munich-weekend-trip"
 category: "観光"
 tags: ["ミュンヘン","週末旅行","バイエルン","美術館"]
-summary: "ミュンヘンを、バイエルン王家、宗教、美術、ビール文化、二十世紀史、川辺の暮らしから紹介。華やかな州都の複雑な個性を歩いて知ります。"
+summary: "土曜はマリエン広場と市場から王宮へ。日曜は美術館、英国庭園、イーザル川から一つを選ぶミュンヘン1泊2日の旅。仕掛け時計の人形や美術館ごとに異なる日曜料金も紹介します。"
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/munich-weekend-trip/"
-related_articles: ["aachen-day-trip", "germany-first-30-days", "german-beer-purity-law"]
+related_articles: ["aachen-day-trip", "berlin-weekend-trip", "german-beer-purity-law"]
 official_sources:
-  - title: "Simply Munich - Isarvorstadt"
-    url: "https://www.munich.travel/en/topics/urban-districts/districts-of-munich/disctricts-isarvorstadt"
-  - title: "MVV - Airport-City-Day-Ticket"
-    url: "https://www.mvv-muenchen.de/en/tickets-abos-preise/single-ticket-1-2-3/"
-  - title: "MVV - Single Ticket"
-    url: "https://www.mvv-muenchen.de/en/tickets-abos-preise/single-ticket-1/"
-  - title: "Pinakotheken - Visit"
-    url: "https://www.pinakothek.de/en/visit"
-  - title: "Munich Residence - Accessibility"
+  - title: "MVV｜運行当日の乗換検索"
+    url: "https://www.mvv-muenchen.de/fahrplanauskunft/index.html"
+  - title: "MVV｜2027年版の鉄道・地下鉄路線図（PDF）"
+    url: "https://www.mvv-muenchen.de/fileadmin/mediapool/downloads/plaene/netzplaene/2027/2027_layout_SUR_M_5_Screen.pdf"
+  - title: "MVV｜片道券の使い方"
+    url: "https://www.mvv-muenchen.de/tickets-abos-preise/einzelfahrkarte/"
+  - title: "MVV｜空港・市内1日券の有効範囲と時刻"
+    url: "https://www.mvv-muenchen.de/en/tickets-subscriptions-prices/airport-city-day-ticket"
+  - title: "MVV｜2027年1月の運賃改定"
+    url: "https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/presse/pressemeldung/neue-fahrpreise-im-mvv-zum-01012027"
+  - title: "ミュンヘン市｜新市庁舎の建築史"
+    url: "https://stadt.muenchen.de/infos/neues-rathaus-rundgang"
+  - title: "ミュンヘン市公式ポータル｜正面の石材と彫刻"
+    url: "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/neues-rathaus"
+  - title: "ミュンヘン市公式ポータル｜仕掛け時計の時刻と場面"
+    url: "https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel"
+  - title: "ミュンヘン市公式ポータル｜市場の歴史、日曜の営業とビアガーデン"
+    url: "https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/viktualienmarkt"
+  - title: "ミュンヘン市｜市場規則第29条、土曜の特例（PDF）"
+    url: "https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/550.pdf"
+  - title: "ミュンヘン市公式ポータル｜旧市街の散歩道"
+    url: "https://www.muenchen.de/sehenswuerdigkeiten/muenchen-einem-tag-tipps-fuer-einen-tagesausflug"
+  - title: "レジデンツ｜王宮の成り立ち"
+    url: "https://www.residenz-muenchen.de/englisch/residenc/bau.htm"
+  - title: "レジデンツ｜アンティクヴァリウムの絵と彫刻"
+    url: "https://www.residenz-muenchen.de/englisch/museum/antiquar.htm"
+  - title: "レジデンツ｜2026年の入場料と発券"
+    url: "https://www.residenz-muenchen.de/englisch/tourist/admiss.htm"
+  - title: "レジデンツ｜入場締切、休館日と音声ガイド"
+    url: "https://www.residenz-muenchen.de/englisch/tourist/opening.htm"
+  - title: "レジデンツ｜段差とエレベーター"
     url: "https://www.residenz-muenchen.de/englisch/tourist/mobility.htm"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+  - title: "ミュンヘン・ナチズム記録センター｜ホーフブロイハウスと1920年の集会"
+    url: "https://www.nsdoku.de/lexikon/artikel/hofbraeuhaus-355"
+  - title: "ミュンヘン・ナチズム記録センター｜旧党本部周辺"
+    url: "https://www.nsdoku.de/historischer-ort/parteiviertel"
+  - title: "ミュンヘン・ナチズム記録センター｜常設展の内容"
+    url: "https://www.nsdoku.de/en/munich-and-national-socialism"
+  - title: "ミュンヘン・ナチズム記録センター｜所在地と見学案内"
+    url: "https://www.nsdoku.de/en/visit/general-information"
+  - title: "アルテ・ピナコテーク｜コレクションの見どころ"
+    url: "https://www.pinakothek.de/en/alte-pinakothek"
+  - title: "ピナコテーク・デア・モデルネ｜近現代美術"
+    url: "https://www.pinakothek.de/en/pinakothek-der-moderne"
+  - title: "バイエルン州絵画収集館｜館別料金、開館日と改修情報"
+    url: "https://www.pinakothek.de/en/visit"
+  - title: "アルテ・ピナコテーク｜特別展「Liaisons françaises」"
+    url: "https://www.pinakothek.de/de/ausstellung/liaisons-francaises"
+  - title: "バイエルン州宮殿管理局｜英国庭園の成り立ちと勾配"
+    url: "https://www.schloesser.bayern.de/deutsch/garten/objekte/mu_engl.htm"
+  - title: "ミュンヘン市公式ポータル｜中国の塔の再建とアクセス"
+    url: "https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/chinesischer-turm"
+  - title: "ミュンヘン市公式ポータル｜庭園南部の散歩コース"
+    url: "https://www.muenchen.de/sehenswuerdigkeiten/tour-durch-den-englischen-garten-muenchen"
+  - title: "ミュンヘン市公式ポータル｜イーザル川の橋と河岸"
+    url: "https://www.muenchen.de/freizeit/diverse-orte/isar"
+  - title: "ミュンヘン水管理局｜イーザル川の再自然化事業（PDF）"
+    url: "https://www.wwa-m.bayern.de/projekte/isarplan/doc/isar_plan_flyer_de.pdf"
+  - title: "ミュンヘン市｜イーザル川の水位や川辺の注意事項"
+    url: "https://stadt.muenchen.de/infos/isar?lang=de"
+image: "/assets/img/living/munich-weekend-trip.webp"
+image_alt: "ミュンヘンのマリエン広場から青空にそびえる新市庁舎の塔を見上げる"
+image_caption: "マリエン広場に面する新市庁舎。高い塔の右側には、塔より先に完成した正面部分が続く（2023年10月）"
+image_credit: "Helmlechner / Wikimedia Commons / CC0"
 ---
 
 # ミュンヘン週末旅行｜旧市街・美術館・イーザル川から選ぶ
 
-ミュンヘンは、ビールとオクトーバーフェストだけの街ではありません。この記事では、旧市街から美術館地区、そしてイギリス庭園かイーザル川の川辺へ進む1泊2日のルートを紹介します。バイエルン王家が残した建物や美術、二十世紀の歴史など、関心に合わせて一つのテーマを選ぶ回り方も提案します。
+正午の鐘が鳴ると、ミュンヘンのマリエン広場では誰もが塔を見上げます。馬上の騎士がすれ違い、赤い上着の職人たちが踊る。人形が引っ込んだら、今度は塔の右に目を移してみてください。古い写真の中に、塔がまだなかった頃の広場が残っています。
+
+土曜に到着するなら、まず旧市街で昼の仕掛け時計と市場を楽しみ、午後は王宮か、ナチズムの歴史をたどる展示に時間を取ります。日曜は美術館、英国庭園、イーザル川から一つ。市場の買い物は土曜、美術館は割引のある日曜にすると、週末をうまく使えます。
 
 ## 位置関係と基本ルート
 
-![München HauptbahnhofからMarienplatz、Viktualienmarkt、Englischer Gartenへ向かう観光案内図](/assets/images/living/munich-weekend-trip-guide-map-v2.webp "ミュンヘン旧市街・公園ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
+![ミュンヘン中央駅から旧市街の王宮へ。翌日は北の美術館、北東の英国庭園、南のイーザル川から一つ選ぶ](/assets/images/living/munich-weekend-trip-guide-map-v2.webp "①〜④が旧市街の順路。王宮を外から見るだけなら、紫の点線の先の⑤も候補です。茶色の⑥⑦⑧は翌日の三択。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。")
 
-中央駅の東側に旧市街とマリエン広場があり、その北に王宮、さらに北西に主要美術館が集まります。旧市街の東側にはイーザル川、北東には英国庭園が広がります。初日は王都と市民生活、二日目は美術か自然のどちらかを主役にします。
+[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
-## バイエルン王家がつくった首都の舞台
+①の中央駅から東へ進むと②マリエン広場。南の③市場で昼食をとったら、北へ折り返して④王宮へ向かいます。⑤記録センターは旧市街の北西。翌朝の候補は、同じ北西側の⑥美術館地区、北東の⑦庭園、南の⑧橋です。
 
-ミュンヘンは、長くヴィッテルスバッハ家の宮廷都市でした。王宮には、中世の要塞から豪華な居室、宝物、劇場まで異なる時代の増築が重なります。部屋の装飾だけでなく、支配者がイタリアやフランスの文化を取り入れ、バイエルンの権威を表現した方法を見る場所です。
+| いつ | 行き先 | 時間の使い方 |
+| --- | --- | --- |
+| 土曜の昼前 | ① → ② → ③ | 11時か12時の仕掛け時計を見て市場で昼食 |
+| 土曜の午後 | ④館内、または④外観 → ⑤ | 王宮の大広間か、20世紀の街の記録をじっくり見る |
+| 日曜の午前 | ⑥、⑦、⑧のいずれか | 雨なら絵画、晴れたら庭園の池、短時間なら橋から川を眺める |
 
-旧市街の大通りと広場も、儀式、商業、宗教の舞台として整えられました。マリエン広場の新市庁舎は中世建築に見えますが、十九世紀から二十世紀初めの建物です。都市が近代化する時期に、あえて歴史的な様式で地域の伝統を演出した点が興味深いところです。
+## ① ミュンヘン中央駅｜地下のSバーンで旧市街へ [Google マップ](https://www.google.com/maps/search/?api=1&query=48.140725%2C11.556943)
 
-## 市場で見る農村と都市のつながり
+長距離列車で着いたら、緑地に白い「S」を目印に地下へ。通常は東駅（Ostbahnhof）方面へ旧市街を通るSバーンに乗り、Karlsplatz（Stachus）の次、Marienplatzで降ります。週末の工事で経路が変わる場合は[MVVの乗換検索](https://www.mvv-muenchen.de/fahrplanauskunft/index.html)で出発地を「Hauptbahnhof」、目的地を「Marienplatz」にします。
 
-ヴィクトアリエン市場には、野菜、肉、チーズ、パン、花などが並びます。現在は観光客も多い場所ですが、バイエルン各地の農産物と都市の食卓を結ぶ市場として発展しました。季節の食材や地域ごとの加工品を見ると、州都が周辺農村から切り離されていないことが分かります。
+片道券は有効時間と区間内で乗り換えられますが、復路は別です。空港着なら、空港と中心部を含むM〜5ゾーンの[Airport-City-Day-Ticket](https://www.mvv-muenchen.de/en/tickets-subscriptions-prices/airport-city-day-ticket)は翌朝6時まで。土曜の昼に買っても日曜の昼の空港行きには使えません。
 
-白ソーセージ、プレッツェル、チーズ料理などは、食べる時間や添える物に地域の慣習があります。ただし「正しい食べ方」を試験のように覚える必要はありません。店の人や地元客の様子を見て、一品の背景を知る方が食文化を楽しめます。
+## ② マリエン広場｜塔のない新市庁舎を探す [Google マップ](https://www.google.com/maps/search/?api=1&query=48.137226%2C11.575506)
 
-## ビール文化は共同体と政治の歴史でもある
+広場のマリア柱のそばから新市庁舎を正面に見ると、右手はれんが、塔が立つ左手は淡い色の凝灰岩。境目を教えてくれるのが、馬に乗った摂政ルイトポルトの像です。尖塔の並ぶネオゴシック建築に着工したのは1867年。人口が急増した街に、もっと広い市庁舎が必要になった時代でした。
 
-ミュンヘンのビアホールやビアガーデンは、飲酒の場であるだけでなく、都市住民が階層を越えて集まる社交空間として発達しました。木陰の共同テーブル、食べ物の持込みを認める伝統、地域醸造所との関係に、市民生活の歴史があります。
+:::photo-gallery
+![尖塔のある正面部分とその左隣の低い家並み、広場の馬車を写した歴史資料](/assets/images/living/t015-munich-town-hall-early.webp "1890〜1900年頃の写真をもとにした着色印刷（フォトクローム）。表紙の塔が立つ場所には別の建物が見える")
+![ヴァイン通りの青い標識の上で新市庁舎の角に巻きつく竜](/assets/images/living/t015-munich-wurmeck.webp "塔を通り過ぎて左へ。ヴァイン通りとの角「ヴルムエック」に潜む竜（2019年5月）")
+:::
 
-一方、大きな集会空間は政治運動にも利用され、ミュンヘンはナチ運動の初期拠点となりました。陽気な伝統だけを切り離さず、同じ都市の公共空間が排外的な動員に使われた過去も知る必要があります。市内の記録施設では、地域社会が独裁へどう関わったかを具体的に学べます。
+塔の[仕掛け時計（Glockenspiel）](https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel)は通常11時と12時、3〜10月は17時にも動きます。聖金曜日は終日お休み。広場から無料で見られます。43の鐘が奏でる曲は月替わりです。
 
-## 美術館地区で「集める国家」を見る
+上段は1568年、ヴィルヘルム5世とロレーヌのレナーテの婚礼を祝う馬上試合。下段は樽職人の踊りです。疫病のあと、外に出るのを怖がる市民を励まそうと職人たちが踊ったという言い伝えがあります。
 
-旧市街北西の美術館地区には、古典絵画、十九世紀美術、近現代美術、古代彫刻など異なる収集が集まります。王家が集めた作品から、市民社会が支える近代美術館へ、文化の所有と公開の形が変化してきました。
+:::photo-gallery
+![塔に張り出した緑色の二段の舞台と時計の文字盤](/assets/images/living/t015-munich-glockenspiel.webp "仕掛け時計の全景。上段の赤いひさしと下段の輪が目印（2019年11月）")
+![上段の赤いひさしの下に並ぶ婚礼の主役と左右の人形](/assets/images/living/t015-munich-wedding.webp "上段の婚礼の場面（2019年5月）")
+![輪を頭上に掲げて踊る赤い上着の樽職人の人形](/assets/images/living/t015-munich-coopers.webp "下段の樽職人たち（2019年5月）")
+:::
 
-一泊二日では一館を選びます。作者を数多く確認するより、一つの時代を通して色、宗教、都市、身体の表現がどう変わったかを見ると、美術館同士の違いも理解しやすくなります。
+## ③ ヴィクトアリエン市場｜屋台で土曜の昼食を探す [Google マップ](https://www.google.com/maps/search/?api=1&query=48.135463%2C11.576314)
 
-## 英国庭園とイーザル川は市民の居間
+聖ペーター教会の脇を南へ抜けると、青と白の柱に小さな飾りがいくつも付いたマイバウムが見えてきます。かつての市場は、いま人形劇を見上げた広場にありました。手狭になり、1807年に国王マックス1世ヨーゼフが市場を移すよう命じたのが、この場所の始まりです。
 
-![ミュンヘンのイーザル川沿いで、散歩や休憩を楽しむ市民と旅行者](/assets/images/living/munich-isar-rest-editorial-v1.webp "王都の記念建築から離れると、川と公園を共有する今の暮らしが見える。AI生成の編集イメージ。実際の現地写真ではありません。")
+![1858年のヴィクトアリエン市場を上から見た写真。広場と周りの家並みが広がる](/assets/images/living/t015-munich-market-1858.webp "移転からおよそ半世紀、1858年のヴィクトアリエン市場。広場を囲む屋根の形にも注目")
 
-英国庭園は、王侯のための閉じた庭ではなく、市民に開かれた大規模な公園として十八世紀末に整えられました。景観式の園路、草地、川、ビアガーデンがあり、都市の中に自然らしさを設計した場所です。
+パン屋で小さなパン、チーズ店で一切れ、青果店で季節の果物。[市場内のビアガーデン](https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/viktualienmarkt)の営業中は、自分の軽食（Brotzeit）を持ち込んで、飲み物をそこで買うことができます。他店ではその店の案内に従いましょう。
 
-イーザル川は、発電、防災、交通に利用されながら、市民が泳ぎ、座り、散歩する余暇空間にもなりました。河岸の自然化によって生態系と洪水対策を両立しようとした区間もあります。旧市街の整えられた広場と比べると、ミュンヘンの生活の自由さが見えます。
+土曜は10〜15時が市の規則で定める基本の販売時間帯です。店ごとの休みがあり、天候で早く閉まる屋台もあります。日曜の通常販売はなく、飲食店は個別営業。日曜なら、広場に点在する六つの人物像の噴水を探す散歩が向いています。
 
-水流は強く、遊泳や水辺利用は場所と状況によって危険です。現地表示に従い、川に入らなくても橋や河岸から景観と市民文化を十分に味わえます。
+## ④ レジデンツ｜王宮の窓辺に描かれた領地 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.140633%2C11.578615)
 
-## 一泊二日なら、王都と市民生活に分ける
+市場から旧市街の東側を回り、プラッツル（Platzl）のビアホール、ホーフブロイハウスの前を通ってマックス・ヨーゼフ広場へ。広場の北を占めるのが、1385年の要塞にさかのぼるヴィッテルスバッハ家の居城、レジデンツです。通りから門の彫刻を見るだけなら、ここから⑤へ進めます。
 
-初日はマリエン広場、教会、市場、王宮周辺を歩きます。宗教、商業、王権が旧市街の中心をどうつくったかを見る日です。内部見学は王宮か記録施設の一つに絞ります。
+![アーチの左右と窓の上を彫像が飾るレジデンツの門](/assets/images/living/t015-munich-residenz.webp "レジデンツ通りから見上げた門の装飾（2025年6月）。館内見学は「Residenzmuseum」の案内に沿って進む")
 
-二日目は、美術が目的なら美術館を一館選び、自然が目的なら英国庭園からイーザル川へ進みます。展示と公園を両方少しずつ見るより、自分の関心を主役にすることで、都市の印象がはっきり残ります。
+館内で足を止めたいのは第7室、全長66mの[アンティクヴァリウム](https://www.residenz-muenchen.de/englisch/museum/antiquar.htm)。公爵アルブレヒト5世が1568〜71年に彫刻を並べるために造らせ、のちに祝宴が開かれた大広間です。壁際に並ぶ胸像の上、窓のくぼみや半月形の面には、当時のバイエルン公国の町、市場町や宮殿の風景が計102点。客人が食卓から顔を上げると、公爵の領地が目に入ったわけです。
 
-## 交通・予約で必要なこと
+王宮博物館単独の一般券は2026年は10ユーロ。窓口かオンラインで購入でき、無料の音声ガイドは日本語・英語にも対応します。窓口に段差があるため、オンライン券でエレベーターの案内が必要な場合は入場口で係員に伝えます。通れる範囲は部屋により異なります。
 
-空港と市内、中心部と郊外では運賃区域が異なります。[鉄道旅行ガイドの乗車券の範囲確認](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)を参考に、出発地と目的地を公式経路検索へ入れ、券の有効範囲を確認します。
+10月25日〜3月19日は10〜17時、最終入場は16時。見学範囲が15時15分から狭まることもあるので、冬は昼食を早めに。3月20日〜10月24日は9〜18時、最終入場17時です。閉館日も含めて[王宮の開館カレンダー](https://www.residenz-muenchen.de/englisch/tourist/opening.htm)で確認できます。
 
-**確認手順**：訪れたい王宮または美術館を一つ選び、公式サイトで休館日、入場時間、公開中の展示室を確認します。大きな施設では改修によって見られる範囲が変わります。
+## ⑤ ナチズム記録センター｜ビアホールの街のもう一つの歴史 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.145338%2C11.567672)
 
-**確認手順**：当日朝に交通の工事と天気を確認し、晴れれば公園、雨なら美術館を長めにします。予約や入口を尋ねる表現は[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)から準備できます。
+先ほど通ったホーフブロイハウスは、大勢が集まれる場所でもありました。1920年2月24日、ドイツ労働者党（DAP）がここで最初の大集会を開きました。ヒトラーが反ユダヤ主義をあおり、ナチ党（NSDAP）の25か条の党綱領を発表した場所です。
 
-別のドイツ大都市で国家の記憶を深く見たい人は、[ベルリン週末旅行](/germany/ja/living/berlin-weekend-trip/)も参考になります。
+:::photo-gallery
+![馬車が止まるプラッツルのホーフブロイハウスを写した着色印刷](/assets/images/living/t015-munich-platzl.webp "集会より前、1890〜1900年頃のホーフブロイハウス（フォトクローム）")
+![マックス・マンハイマー広場の標識と縦長の窓が並ぶ白い記録センター](/assets/images/living/t015-munich-documentation-centre.webp "旧党本部のあった地区に立つ記録センター。所在地はMax-Mannheimer-Platz 1（2020年1月）")
+:::
+
+王宮から西へ、ケーニヒス広場に近づくと、かつてナチ党の機関が集まった一帯に白い建物が見えます。[ミュンヘン・ナチズム記録センターの常設展](https://www.nsdoku.de/en/munich-and-national-socialism)は、運動の台頭から独裁と迫害、1945年以降の街が過去にどう向き合ったかまでをたどります。プラッツルが地図のどこにあるかを意識すると、旧市街とこの地区のつながりが見えてきます。
+
+通常は火〜日曜の10〜19時で、祝日の月曜も開館。個人の見学は無料、予約不要です。[年末年始の開館案内](https://www.nsdoku.de/en/visit/general-information)では2026年12月24日が休館、25・26日は通常通り、31日は15時閉館です。
+
+## ⑥ 美術館地区｜アルテ・ピナコテークで自画像を見比べる [Google マップ](https://www.google.com/maps/search/?api=1&query=48.148295%2C11.570095)
+
+![芝生の向こうに窓の列が横に長く続くアルテ・ピナコテーク](/assets/images/living/t015-munich-alte-pinakothek.webp "アルテ・ピナコテークの外観（2010年9月、パノラマ撮影）")
+
+日曜の午前に絵を見に行くなら、画家自身の目を手がかりにしてみてください。デューラーの《毛皮の上着を着た自画像》（1500年）は正面からこちらを見据え、レンブラントの《自画像》（1629年）は目のあたりが影に沈んでいます。同じ自画像でも、目が合うように感じるのはどちらでしょう。両作とも所蔵品で、当日の展示は館で確認しましょう。
+
+| 美術館名 | 展示の選び方 | 一般料金 → 日曜 |
+| --- | --- | --- |
+| アルテ・ピナコテーク | 古典絵画。2027年4月4日までフランス美術の特別展も開催 | 12 → 4ユーロ |
+| ピナコテーク・デア・モデルネ（美術部門） | 20〜21世紀の美術、写真や映像 | 10 → 1ユーロ |
+| ノイエ・ピナコテーク | 改修のため休館。19世紀の一部作品はアルテの地上階東翼とシャック・コレクションへ | 入館不可 |
+
+上の2館は通常土・日曜とも10〜18時。表に挙げたアルテの料金は2026年9月25日〜2027年4月6日の設定で、特別展などの例外もあります。[館ごとの料金・休日一覧](https://www.pinakothek.de/en/visit)で館名の「Alte」「Neue」「Moderne」を見分けましょう。
+
+## ⑦ 英国庭園｜中国の塔から池を目指す [Google マップ](https://www.google.com/maps/search/?api=1&query=48.152564%2C11.592096)
+
+庭園を選ぶなら、バス停「Chinesischer Turm」を目指します。選帝侯カール・テオドールが1789年に整備を命じたのは、広く人々に開かれた庭園でした。高さ25mの木造の塔は何度も火災に遭い、いま見えるのは1952年に再建されたもの。古写真の軒先の反りを、今の塔と比べてみてください。
+
+![木立に囲まれたかつての中国の塔。何層にも連なる反った屋根が写る古写真](/assets/images/living/t015-munich-english-garden-tower.webp "1880年頃〜1899年に撮影された再建前の塔。アムステルダム国立美術館所蔵")
+
+塔の裏手の小さな館「Rumfordschlössl」を経て、北のクラインヘッセローア湖（Kleinhesseloher See）へ。[庭園南部の短い散歩コース](https://www.muenchen.de/sehenswuerdigkeiten/tour-durch-den-englischen-garten-muenchen)です。丘の上の円形神殿モノプテロスは塔より南。上り勾配が6%を超えるので、坂を避ける日は池の方を選びます。
+
+## ⑧ イーザル川｜ライヒェンバッハ橋から中州を眺める [Google マップ](https://www.google.com/maps/search/?api=1&query=48.127197%2C11.577139)
+
+帰りの列車まで少し時間があるなら、地下鉄U1かU2でFraunhoferstraßeへ。南東のライヒェンバッハ橋まで歩き、歩道から流れを見下ろします。水の色は両岸で同じでしょうか。小石の積もったところで分かれる流れと、橋脚に寄る流れを目で追ってみてください。
+
+:::photo-gallery
+![橋から見下ろすイーザル川。川幅いっぱいの流れと右岸寄りの明るい砂利が見える](/assets/images/living/t015-munich-isar-view.webp "ライヒェンバッハ橋から見た流れと砂利の岸（2021年9月）")
+![イーザル川を渡るアーチ橋と奥の聖マクシミリアン教会の双塔](/assets/images/living/t015-munich-isar-bridge.webp "河岸から見たライヒェンバッハ橋と聖マクシミリアン教会（2024年6月）")
+:::
+
+この景色には、川に幅を返した工事の跡が残っています。2000〜2011年、グロースヘッセローエ橋からドイツ博物館までの約8kmで、川幅を広げ、岸を緩やかにする再自然化が進みました。増水したときに水が通る余地が生まれ、砂利を動かす流れが動植物のすみかをつくります。
+
+中州の形や水位は写真と異なります。[ミュンヘン市の川辺の案内](https://stadt.muenchen.de/infos/isar?lang=de)と現地の掲示を優先し、増水時は岸に下りず、通行規制があれば引き返してください。
+
+![イーザル川沿いで木陰に座る二人と、並木道を自転車で行く人](/assets/images/living/munich-isar-rest-editorial-v1.webp "川辺まで下りずに、木陰でひと休み。AI生成の編集イメージ。実際の現地写真ではありません。")
+
+## 出発前に｜冬の休館日と帰りの切符
+
+**確認手順**　王宮は12月24・25・31日、1月1日、謝肉祭最終の火曜が休館です。年末に⑤へ予定を変える日は、記録センターの短縮開館日も確認します。
+
+**確認手順**　⑥〜⑧から中央駅までの帰りの便を先に検索。荷物を預けた宿やロッカーに寄る時間も見込みます。MVVは2027年1月1日に運賃改定を予定しています。
+
+切符や窓口で迷ったら、[列車と予定に合わせた切符の選び方](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)と[予約や入場口を尋ねるドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)をどうぞ。開館・料金情報は2026年12月15日確認。
 
 ## まとめ
 
-ミュンヘンは、祭りと伝統衣装だけでなく、王家の文化政策、市場と農村、ビールを介した共同体、独裁の歴史、市民の公園が重なる街です。旧市街を歩いた後、美術か川辺を一つ選ぶと、華やかなバイエルン像の背後にある複雑さと現在の暮らしが見えてきます。
+土曜に王宮の肖像彫刻に引かれたら、日曜は⑥で画家自身の顔を見に行く。塔のある古い風景をもっと見たければ⑦へ、街の輪郭を変えてきた川なら⑧へ。ビアホールの成り立ちが気になった方には[ドイツのビール純粋令](/germany/ja/events/columns/german-beer-purity-law/)を、20世紀史をたどる次の旅には[ベルリンの週末旅行](/germany/ja/living/berlin-weekend-trip/)を紹介します。

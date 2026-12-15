@@ -589,7 +589,7 @@
       "next_review_due": "2027-01-02"
     },
     "image_alt": "ライン川に架かるホーエンツォレルン橋のアーチと対岸のケルン大聖堂",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "ドイツ地区から見たホーエンツォレルン橋とケルン大聖堂。2026年9月撮影。",
     "travel": {
       "regions": [
         "germany"
@@ -605,21 +605,22 @@
       "image_alt": "ケルン旧市街のグロース・ザンクト・マルティン教会",
       "image_credit": "J-Connect編集部撮影"
     },
-    "image": "/assets/img/living/cologne-city-guide.webp"
+    "image": "/assets/img/living/cologne-city-guide.webp",
+    "image_credit": "TeKappa / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "T003",
     "title": "アーヘン日帰り観光｜大聖堂の見学時間から組み立てる旧市街の歩き方",
     "slug": "aachen-day-trip",
     "category": "観光",
-    "summary": "中央駅からエリーゼンブルンネン、大聖堂、市庁舎へ。平日と日曜の見学時間、12月13日・20日の例外、礼拝中に回れる広場とプリンテンの休憩を案内します。",
+    "summary": "日曜の午前にアーヘンに着いたら、大聖堂を見渡せる市庁舎の階段へ。平日と週末の見学時間、玉座を見られるツアーと宝物館の違い、名物菓子プリンテンの選び方を紹介します。",
     "url": "/germany/ja/living/aachen-day-trip/",
     "markdown_path": "/content/living/aachen-day-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-10",
-    "last_verified": "2026-12-10",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "アーヘン",
       "日帰り旅行",
@@ -635,40 +636,101 @@
     "canonical_url": "/germany/ja/living/aachen-day-trip/",
     "related_articles": [
       "cologne-city-guide",
-      "nrw-nature-relax-guide",
-      "aachen-christmas-market-2026-guide"
+      "germany-therme-spa-guide",
+      "aachen-christmas-market-2026-guide",
+      "germany-train-travel-guide"
     ],
     "official_sources": [
       {
-        "title": "Aachener Dom：見学時間",
+        "title": "アーヘン大聖堂｜通常の見学時間と特別日程（2026年12月15日確認）",
         "url": "https://www.aachenerdom.de/oeffnungszeiten/"
       },
       {
-        "title": "Aachener Dom：見学FAQ",
+        "title": "アーヘン大聖堂｜ガイドツアー、結婚式の際の変更、車いすでの見学（2026年12月15日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-besichtigung/"
+      },
+      {
+        "title": "アーヘン大聖堂｜無料で見学できる範囲、撮影とトイレ（2026年12月15日確認）",
         "url": "https://www.aachenerdom.de/ort-der-besichtigung/faqs/"
       },
       {
-        "title": "Aachen Tourismus：Elisenbrunnen",
-        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/"
+        "title": "大聖堂宝物館｜季節別の開館時間と休館日（2026年12月15日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/"
       },
       {
-        "title": "Aachen Tourismus：旅行FAQ",
+        "title": "大聖堂宝物館｜個人と家族の入館料（2026年12月15日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/"
+      },
+      {
+        "title": "大聖堂宝物館｜チケット売り場と入口（2026年12月15日確認）",
+        "url": "https://www.aachener-domschatz.de/"
+      },
+      {
+        "title": "大聖堂宝物館｜ロタールの十字架とカール大帝の胸像（2026年12月15日確認）",
+        "url": "https://www.aachener-domschatz.de/highlights/"
+      },
+      {
+        "title": "アーヘン観光局｜中央駅のロッカー（2026年12月15日確認）",
         "url": "https://www.aachen-tourismus.de/service/faq/"
       },
       {
-        "title": "ASEAG：movAアプリ",
+        "title": "ASEAG｜市内の移動を調べるmovAアプリ（2026年12月15日確認）",
         "url": "https://www.aseag.de/mova-app"
       },
       {
-        "title": "ASEAG：路線・停留所図",
+        "title": "ASEAG｜バスの経路と停留所（2026年12月15日確認）",
         "url": "https://www.aseag.de/service/downloads/plaene"
+      },
+      {
+        "title": "アーヘン市｜歩行者案内とカール大帝の印章（2026年12月15日確認）",
+        "url": "https://www.aachen.de/aachen-entdecken/anreise/zu-fuss-unterwegs/"
+      },
+      {
+        "title": "アーヘン観光局｜エリーゼンブルンネンの観光案内所（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/details/poi/tourist-info-elisenbrunnen/"
+      },
+      {
+        "title": "アーヘン観光局｜エリーゼンブルンネンの温泉と戦後の再建（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/"
+      },
+      {
+        "title": "アーヘン観光局｜旧市街散策、庭園の出土品と市庁舎の階段（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/stadtrundgaenge/kleine-stadtfuehrung/"
+      },
+      {
+        "title": "アーヘン大聖堂｜宮廷礼拝堂と王の戴冠式（2026年12月15日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-geschichte/"
+      },
+      {
+        "title": "アーヘン大聖堂｜八角堂、モザイクと内陣の建築史（2026年12月15日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/"
+      },
+      {
+        "title": "アーヘン大聖堂｜八角堂の寸法（2026年12月15日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/der-dom-in-zahlen/"
+      },
+      {
+        "title": "アーヘン観光局｜大聖堂と市庁舎を結ぶカチホーフ（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/"
+      },
+      {
+        "title": "アーヘン市庁舎｜宮殿と市庁舎正面の彫像（PDF 4〜8ページ）（2026年12月15日確認）",
+        "url": "https://rathaus-aachen.de/wp-content/uploads/2013/08/Das-Rathaus_DE_web.pdf"
+      },
+      {
+        "title": "アーヘン観光局｜プリンテンの木型と生地の変遷（PDF 1〜2ページ）（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Printen.pdf"
+      },
+      {
+        "title": "プリンテン専門店クライン｜焼き上がりと食感（2026年12月15日確認）",
+        "url": "https://printen.de/printen-tipps/"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-10",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2026-12-21"
     },
     "image_alt": "アーヘン大聖堂の外観",
@@ -889,8 +951,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-10",
-    "last_verified": "2026-12-10",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ライン川",
       "散歩",
@@ -911,31 +973,91 @@
     ],
     "official_sources": [
       {
-        "title": "MittelrheinBahn：RB26運行・工事",
+        "title": "ケルン観光局｜フィッシュマルクトの噴水と魚市の歴史",
+        "url": "https://willkommen.koelntourismus.de/sehenswuerdigkeiten/fischweiberbrunnen"
+      },
+      {
+        "title": "ケルン大聖堂｜拝観時間と礼拝",
+        "url": "https://www.koelner-dom.de/besuchen/oeffnungszeiten"
+      },
+      {
+        "title": "ケルン大聖堂｜2026年7月以降の観光入場料",
+        "url": "https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-juli-2026"
+      },
+      {
+        "title": "MittelrheinBahn｜2027年版の往復時刻表（Köln–Mainz）",
         "url": "https://www.mittelrheinbahn.de/de/strecken/linien-fahrplaene"
       },
       {
-        "title": "MittelrheinBahn：チケット",
-        "url": "https://www.mittelrheinbahn.de/en/tickets/tickets"
+        "title": "MittelrheinBahn｜RB26の停車駅と運行変更",
+        "url": "https://www.mittelrheinbahn.de/de/strecken/linien-fahrplaene/linie/rb-26"
       },
       {
-        "title": "MittelrheinBahn：バリアフリー",
+        "title": "MittelrheinBahn｜乗降に介助が必要な場合",
         "url": "https://www.mittelrheinbahn.de/de/tickets/informationen-rund-ums-ticket/barrierefreies-reisen"
       },
       {
-        "title": "KD：時刻表",
+        "title": "バハラッハ市｜旧市街の散策路と城壁",
+        "url": "https://www.bacharach.de/stadtinformationen/stadtrundgang"
+      },
+      {
+        "title": "バハラッハ市｜アルテス・ハウスの建築",
+        "url": "https://www.bacharach.de/stadtinformationen/stadtrundgang/das-alte-haus"
+      },
+      {
+        "title": "バハラッハ市｜シュターレック城の見学範囲",
+        "url": "https://www.bacharach.de/stadtinformationen/stadtrundgang/burg-stahleck"
+      },
+      {
+        "title": "バハラッハ市｜市場の塔とワイン市",
+        "url": "https://www.bacharach.de/a-marktturm"
+      },
+      {
+        "title": "バハラッハ市｜川沿いの国道B9号線の工事",
+        "url": "https://www.bacharach.de/leben/b9"
+      },
+      {
+        "title": "バハラッハ市｜ワインの積み替えと観光の始まり",
+        "url": "https://www.bacharach.de/stadtinformationen/geschichte"
+      },
+      {
+        "title": "ドイツ・ユネスコ委員会｜世界遺産ライン渓谷中流上部",
+        "url": "https://www.unesco.de/staette/oberes-mittelrheintal/"
+      },
+      {
+        "title": "KD｜季節ごとの時刻表",
         "url": "https://www.k-d.com/downloads/"
       },
       {
-        "title": "KD：低水位による運航変更",
-        "url": "https://www.k-d.com/en/2026/07/niedrigwasser/"
+        "title": "KD｜2026〜27年の中部ライン冬季便",
+        "url": "https://www.k-d.com/produkt/winterfahrplan-mittelrhein/"
       },
       {
-        "title": "Romantischer Rhein：谷の公共交通",
+        "title": "KD｜冬季便の運航日情報",
+        "url": "https://www.k-d.com/2026/11/winterfahrplan/"
+      },
+      {
+        "title": "KD｜バハラッハの桟橋と駅",
+        "url": "https://www.k-d.com/anlegestellen/bacharach/"
+      },
+      {
+        "title": "KD｜ザンクト・ゴアールの桟橋と駅",
+        "url": "https://www.k-d.com/anlegestellen/st-goar/"
+      },
+      {
+        "title": "KD｜ザンクト・ゴアールスハウゼンの桟橋と駅",
+        "url": "https://www.k-d.com/anlegestellen/st-goarshausen/"
+      },
+      {
+        "title": "KD｜ビンゲンの桟橋と二つの駅",
+        "url": "https://www.k-d.com/anlegestellen/bingen/"
+      },
+      {
+        "title": "ロマンティッシャー・ライン観光局｜渓谷の公共交通",
         "url": "https://www.romantischer-rhein.de/service/unterwegs-im-tal-oepnv"
       },
       {
-        "title": "Rheinsteig：Siebengebirge区間",
+        "title": "ラインシュタイク｜ジーベンゲビルゲのハイキングコース",
         "url": "https://www.rheinsteig.de/rheinsteig/rheinsteig-etappen/rheinsteig-etappen-siebengebirge"
       }
     ],
@@ -943,7 +1065,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-10",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-04-02"
     },
     "image_caption": "ライン川の岸辺とぶどう畑（2024年撮影）｜J-Connect編集部撮影",
@@ -972,14 +1094,14 @@
     "title": "ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場",
     "slug": "nrw-nature-relax-guide",
     "category": "観光",
-    "summary": "州内の公園、人工湖、国立公園、文化的な森、奇岩を、景観が生まれた歴史とともに紹介。自然を消費せず、地域との関係を味わう日帰りガイドです。",
+    "summary": "庭園を一周する1.3kmの道から、砂岩の塔を足元から見上げる散歩まで。NRWの自然散策先5か所を歩く距離、路面、入口、休憩場所で比べます。",
     "url": "/germany/ja/living/nrw-nature-relax-guide/",
     "markdown_path": "/content/living/nrw-nature-relax-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "NRW",
       "自然",
@@ -996,35 +1118,107 @@
     "related_articles": [
       "rhine-river-relax-guide",
       "duesseldorf-family-trip",
-      "aachen-day-trip"
+      "germany-wild-birds-guide"
     ],
     "official_sources": [
       {
-        "title": "Grugapark Essen：来園案内",
-        "url": "https://grugapark.de/besuchen/besuchen_1.de.html"
+        "title": "グルーガ公園｜植物園の周回路、路面と勾配",
+        "url": "https://grugapark.de/besuchen/barrierefreiheit/barrierefreier_rundweg.de.html"
       },
       {
-        "title": "Grugapark Essen：バリアフリー",
+        "title": "グルーガ公園｜入口の所在地と交通",
+        "url": "https://grugapark.de/besuchen/grugapark_eingaenge/grugapark_eingaenge.de.html"
+      },
+      {
+        "title": "グルーガ公園｜段差を避けるアクセス",
         "url": "https://grugapark.de/besuchen/barrierefreiheit/barrierefreiheit_2.de.html"
       },
       {
-        "title": "Stadt Köln：Fühlinger See FAQ",
+        "title": "グルーガ公園｜園芸展と公園の歴史",
+        "url": "https://grugapark.de/erleben/fuer_kunst__und_kulturinteressierte/geschichtlicher_ueberblick.de.html"
+      },
+      {
+        "title": "エッセン市｜2026年11月からの冬料金と休止施設",
+        "url": "https://www.essen.de/meldungen/pressemeldung_1607489.de.html"
+      },
+      {
+        "title": "グルーガ公園｜開園時間と入口閉鎖",
+        "url": "https://grugapark.de/besuchen/oeffnungszeiten_1/oeffnungszeiten_2.de.html"
+      },
+      {
+        "title": "グルーガ公園｜トイレの場所と利用時間",
+        "url": "https://grugapark.de/besuchen/oeffentliche_toiletten_1/toilettenanlagen.de.html"
+      },
+      {
+        "title": "ケルン市｜フューリンガー湖の成り立ちとアクセス",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/fuehlinger-see"
+      },
+      {
+        "title": "ケルン市｜水上競技場、施設と利用条件",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/sportstadt/sport-und-erholungsanlage-fuehlinger-see"
+      },
+      {
+        "title": "ケルン市｜各湖と遊泳区域の配置図（PDF）",
+        "url": "https://www.stadt-koeln.de/mediaasset/content/pdf52/fu%CC%88hlinger_see_gela%CC%88ndeplan_2024.pdf"
+      },
+      {
+        "title": "ケルン市｜遊泳場所と競技水路の制限",
         "url": "https://www.stadt-koeln.de/artikel/69905/index.html"
       },
       {
-        "title": "Nationalpark Eifel：Wilder Kermeter",
-        "url": "https://www.nationalpark-eifel.de/gs/nationalpark-erleben/barrierefrei-unterwegs/"
+        "title": "アイフェル国立公園｜ケルメーターの休憩場所とバス",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/"
       },
       {
-        "title": "Nationalpark Eifel：公共交通アクセス",
-        "url": "https://www.nationalpark-eifel.de/en/arrival-accommodation/bus-train-or-car/"
+        "title": "アイフェル国立公園｜ヴィルダー・ヴェークの木道と風倒木",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/der-wilde-weg/"
       },
       {
-        "title": "Naturpark Hohe Mark：公式サイト",
-        "url": "https://naturpark-hohe-mark.de/"
+        "title": "Reisen für Alle｜観察路とトイレの実測調査（2018年、PDF）",
+        "url": "https://www.nationalpark-eifel.de/cache/dl-Informationen-zur-Barrierefreiheit-Der-Wilde-Weg--2a3e2f0f7dffab774588970084237d60.pdf"
       },
       {
-        "title": "Externsteine：見学案内",
+        "title": "アイフェル国立公園｜ヒルシュライまでの距離と勾配",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/wilder-kermeter/"
+      },
+      {
+        "title": "アイフェル国立公園｜遊歩道の閉鎖など最新情報",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/aktuelles/"
+      },
+      {
+        "title": "ホーエ・マルク自然公園｜ユフター・マルクの周回路と駐車場",
+        "url": "https://naturpark-hohe-mark.de/ziel/barrierefreier-rundweg-uefter-mark/"
+      },
+      {
+        "title": "ルール地域連合｜ユフター・マルクの森林管理",
+        "url": "https://www.rvr.ruhr/themen/oekologie-umwelt/waelder-des-rvr/orte-detailansicht-waldgebiete/news/uefter-mark-kreis-wesel-1/"
+      },
+      {
+        "title": "ルール地域連合｜森に点在する草地の保全",
+        "url": "https://www.rvr.ruhr/themen/oekologie-umwelt/gruene-infrastruktur/projektdatenbank/detailpage/uefter-mark-offenlandkonzept/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜砂岩層の成り立ち",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/geologische-urgeschichte/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜十字架降下の浮彫",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/kreuzabnahmerelief/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜ナチ時代の発掘と現地規則",
+        "url": "https://www.externsteine-info.de/tickets-und-anreise/hausordnung/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜地上の道と階段、車いす対応トイレ",
+        "url": "https://www.externsteine-info.de/tickets-und-anreise/barrierefrei/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜バスと駐車場の目的地",
+        "url": "https://www.externsteine-info.de/tickets-und-anreise/anreise-und-parken/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜岩上見学、冬休みと料金",
         "url": "https://www.externsteine-info.de/tickets-und-anreise/tickets/"
       }
     ],
@@ -1032,10 +1226,10 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-30"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-04"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "アイフェル国立公園、ケルメーターの森を通る道（2019年9月撮影）",
     "travel": {
       "regions": [
         "germany"
@@ -1047,7 +1241,10 @@
       "durations": [
         "day"
       ]
-    }
+    },
+    "image": "/assets/img/living/nrw-nature-relax-guide.webp",
+    "image_alt": "緑の枝が道を覆い、斜面を縫って続くアイフェル国立公園の林道",
+    "image_credit": "Leonhard Lenz / Wikimedia Commons / CC0"
   },
   {
     "id": "T007",
@@ -1247,7 +1444,7 @@
       "last_reviewed_at": "2026-12-15",
       "next_review_due": "2026-12-18"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "ケルンのライン公園の芝生と園路、対岸の大聖堂（2006年撮影）",
     "travel": {
       "regions": [
         "germany"
@@ -1261,7 +1458,8 @@
       ]
     },
     "image": "/assets/img/living/cologne-family-trip.webp",
-    "image_alt": "ケルンのライン公園の芝生と園路、対岸の大聖堂（2006年撮影）"
+    "image_alt": "ケルンのライン公園の芝生と園路、対岸の大聖堂（2006年撮影）",
+    "image_credit": "Elke Wetzig (elya) / Wikimedia Commons / CC BY-SA 3.0"
   },
   {
     "id": "T009",
@@ -8581,7 +8779,9 @@
     ],
     "image": "/assets/img/living/nrw-winter-scenic-day-trips.webp",
     "image_alt": "雪のカーラー・アステンから望む冬の稜線（2016年撮影）",
-    "home_order": 301
+    "home_order": 301,
+    "image_caption": "雪のカーラー・アステンから望む冬の稜線（2016年撮影）",
+    "image_credit": "Jürgen Klemt / Wikimedia Commons / CC BY 3.0"
   },
   {
     "id": "S-NEW-YEAR-FAMILY",
@@ -8684,7 +8884,9 @@
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",
     "image_alt": "雪景色のファンタジアラントで回転ブランコに乗る来園者",
-    "home_order": 302
+    "home_order": 302,
+    "image_caption": "ブリュールのファンタジアラント「Wintertraum」の回転ブランコ。過去の開催時の写真。",
+    "image_credit": "Phantasialand DE / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "L581",

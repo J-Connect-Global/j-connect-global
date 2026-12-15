@@ -84,6 +84,16 @@
   for (const group of body.querySelectorAll('.article-editorial-photo-gallery.article-link-grid')) {
     const [lead, ...others] = group.querySelectorAll(':scope > figure');
     if (!others.length || ![lead, ...others].every(f => f.querySelector('a.article-inline-image-zoom') && f.querySelector('figcaption'))) continue;
+    // The viewer promotes the first grid cell to the full article width.
+    // A single supporting photo also occupies a complete row.
+    for (const figure of [lead, ...others]) {
+      const img = figure.querySelector('a.article-inline-image-zoom img[srcset]');
+      if (!img) continue;
+      const columns = figure === lead ? 1 : Math.min(4, others.length);
+      img.sizes = columns === 1
+        ? '(max-width: 760px) calc(100vw - 24px), min(960px, 100vw)'
+        : `auto, min(${Math.ceil(960 / columns)}px, ${100 / columns}vw)`;
+    }
     group.dataset.guideGallery = '';
   }
 })();

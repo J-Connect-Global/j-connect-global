@@ -38,7 +38,7 @@ body .reader-pilot .reader-intro p {
 
 .reader-pilot .reader-pilot-points p,
 .reader-pilot .reader-text .article-body > h2,
-.reader-pilot .reader-related-footer > h2 {
+.reader-pilot :is(.reader-related-footer, .reader-sources) > h2 {
   padding: 0;
   padding-inline-start: 10px;
   border: 0;
@@ -79,7 +79,7 @@ body .reader-pilot .reader-intro p {
 .reader-pilot .official-source-section { margin: 0; padding-top: 14px; }
 
 .reader-pilot .reader-related-footer { margin-top: 24px; }
-.reader-pilot .reader-related-footer > h2 {
+.reader-pilot :is(.reader-related-footer, .reader-sources) > h2 {
   margin: 0 0 12px;
   color: var(--article-ink-strong);
   font-size: 1.2rem;

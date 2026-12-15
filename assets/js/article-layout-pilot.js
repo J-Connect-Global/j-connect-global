@@ -1,7 +1,19 @@
-(() => {
+(async () => {
   const reader = document.querySelector('.reader-pilot');
   const toc = reader?.querySelector('.article-sidebar-toc-list');
   if (!reader) return;
+
+  const english = document.documentElement.lang === 'en';
+
+  if (!reader.querySelector('.cologne-sources') &&
+      reader.querySelector('section.official-source-section, .article-body > h2[id^="公式情報"], a.article-inline-image-zoom picture source')) {
+    try {
+      const { enhanceReader } = await import('/assets/js/reader-sources.js');
+      enhanceReader(reader, english);
+    } catch {
+      // The static sources and navigation still work if the module is unavailable.
+    }
+  }
 
   const header = document.querySelector('.site-header');
   const related = reader.querySelector('.reader-side-column > .reader-related');
@@ -77,7 +89,6 @@
     toggle.type = 'button';
     toggle.className = 'reader-toc-view-toggle';
     toggle.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 3h12M6 8h8M2 13h12"/><path class="reader-toc-icon-extension" d="M2 8h4"/></svg>';
-    const english = document.documentElement.lang === 'en';
     const headingsLabel = english ? 'Show main headings only' : '大見出しのみ表示';
     const allLabel = english ? 'Show all headings' : 'すべての見出しを表示';
     toc.id = 'reader-desktop-toc';

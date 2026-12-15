@@ -380,5 +380,69 @@
       "秋から年末-文化財の扉-ミュンヘンの秋祭り-旧市街のクリスマス": "秋から年末-文化財-オクトーバーフェスト-クリスマス",
       "nrwからいつ行く-年末に決めてよいこと-春まで待てること": "宿-入場券-プログラムはいつ決める"
     }
+  },
+  "/germany/ja/events/germany-opera-ballet-classical-guide/": {
+    "map": "/assets/images/events/germany-opera-ballet-classical-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.operamrhein.de/ihr-besuch/opernhaus-duesseldorf/",
+      "https://de.wikipedia.org/wiki/Deutsche_Oper_am_Rhein",
+      "https://www.operamrhein.de/ihr-besuch/theater-duisburg/",
+      "https://de.wikipedia.org/wiki/Theater_Duisburg",
+      "https://www.tonhalle.de/anfahrt-und-parken",
+      "https://de.wikipedia.org/wiki/Tonhalle_Düsseldorf",
+      "https://www.koelner-philharmonie.de/de/anreise",
+      "https://de.wikipedia.org/wiki/Kölner_Philharmonie",
+      "https://www.oper.koeln/anreise",
+      "https://de.wikipedia.org/wiki/Oper_Köln",
+      "https://www.theater-essen.de/ihr-besuch/anfahrt/",
+      "https://de.wikipedia.org/wiki/Aalto-Theater",
+      "https://de.wikipedia.org/wiki/Saalbau_Essen",
+      "https://www.theaterdo.de/ihr-theaterbesuch/anfahrt-spielstaetten/",
+      "https://de.wikipedia.org/wiki/Opernhaus_Dortmund",
+      "https://www.oper-wuppertal.de/service/anfahrtsbeschreibung",
+      "https://de.wikipedia.org/wiki/Opernhaus_Wuppertal",
+      "https://www.wuppertaler-buehnen.de/service/anfahrt",
+      "https://de.wikipedia.org/wiki/Stadthalle_Wuppertal"
+    ],
+    "aliases": {
+      "最初の一回を選ぶなら": "初めての一公演-nrwの10会場と二人分の予算",
+      "デュッセルドルフとデュースブルク-同じ演目を二つの街で比べる": "デュッセルドルフとデュースブルク-同じバレエを二つの街で比べる",
+      "ケルン-大聖堂の近くで音を聴くか-歌劇場で夜を過ごすか": "ケルン-昼の公開リハーサルと夜のオペラ",
+      "エッセン-ドルトムント-ヴッパータール-日帰りで舞台を選ぶ": "エッセン-ドルトムント-ヴッパータール-親子で出かける日",
+      "チケット購入と座席選び-並び席-字幕-見切れを確認": "チケットと座席-並び席から字幕と足元が見えるか",
+      "割引と二人分の予算-年齢-証明書-購入場所": "割引と二人分の予算-誰がどこで買えるか",
+      "服装-拍手-遅刻-開演前からカーテンコールまで": "当日の過ごし方-服装-クローク-遅刻と拍手"
+    }
+  },
+  "/germany/ja/living/nrw-winter-outlet-shopping/": {
+    "map": "/assets/images/living/nrw-winter-outlet-shopping-guide-map-v2.webp",
+    "sources": [
+      "https://www.openstreetmap.org/way/307137895",
+      "https://www.openstreetmap.org/way/148093776",
+      "https://www.openstreetmap.org/way/1021614099"
+    ],
+    "aliases": {
+      "まず結論-冬セールが始まる日と-避けたい日": "まず結論-12月26-27日に開くのはルールモント",
+      "あなたはどのケース-行き先を3か所から選ぶ": "あなたはどのケース-靴-調理器具-日曜の買い物",
+      "商品と価格-アウトレットの広告を見るときの比較材料": "1-オホトルプ-靴を試すなら-箱のラベルまで見る",
+      "手順-1点でも行く価値があるか計算する": "手順-交通費を足しても安くなる金額を出す",
+      "落とし穴-割引率-日曜営業-サイズ交換": "落とし穴-割引の基準-まとめ買い-贈り物の交換"
+    }
+  },
+  "/germany/ja/living/dm-action-year-end-cleaning/": {
+    "aliases": {
+      "まず結論-浴室なら1-84ユーロ-窓なら2-73ユーロから": "まず結論-手持ちの道具を引いて-いくらかかる",
+      "あなたはどのケース-作業場所から選ぶ7品": "あなたはどのケース-売り場で見分ける7品",
+      "手順-買う前から片付けまで": "手順-裏ラベルのどこを見て-どう使う",
+      "落とし穴-買う前に確認したいこと": "落とし穴-透明な板-付属ボトル-手洗い用の表示"
+    }
+  },
+  "/germany/ja/living/dm-rossmann-winter-essentials/": {
+    "aliases": {
+      "まず結論-手と唇をそろえるなら1-90ユーロから": "まず結論-手と唇を一度にそろえるなら",
+      "あなたはどのケース-冬用品8品の価格と選ぶ理由": "あなたはどのケース-冬の8品を容量と表示で比べる",
+      "手順-デュッセルドルフ中心部で実物を比べる": "手順-5-の隣の単語と-成分欄の香料を読む",
+      "落とし穴-似た表示と在庫の違い": "落とし穴-買う前にもう一度見る3つの表示"
+    }
   }
 }

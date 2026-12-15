@@ -9724,13 +9724,13 @@
     "title": "ドイツのdm・Rossmannで買う冬のおすすめ8品｜ハンドクリーム、リップ、充電式カイロ",
     "slug": "dm-rossmann-winter-essentials",
     "category": "暮らし・買い物",
-    "summary": "dmとRossmannの冬用品を0.95〜12.99ユーロで比較。香料の有無、容量、季節商品の在庫確認、デュッセルドルフ中心部の2店舗まで、買う前に確認したいポイントをまとめました。",
+    "summary": "ハンドクリームとリップはdmで€1.90、Rossmannで無香料の2品なら€3.38。実物ラベルの写真で香料と容量の見方を解説。冬のお茶や充電式カイロを含む8品と、来店前の在庫の確かめ方を紹介します。",
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
-    "next_review": "2026-12-09",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
+    "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/dm-rossmann-winter-essentials/",
     "article_standard": "2026-11",
     "tags": [
@@ -9764,8 +9764,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式の商品情報・価格・店舗案内を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-09"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-23"
     },
     "official_sources": [
       {
@@ -9801,26 +9801,34 @@
         "url": "https://www.rossmann.de/de/haushalt-ideenwelt-aufladbarer-handwaermer-und-powerbank/p/4068134213167"
       },
       {
-        "title": "dm Düsseldorf・Schadowstraße店",
+        "title": "Rossmann｜商品ページで店舗を選ぶ方法（公式チラシ、PDF）",
+        "url": "https://www.rossmann.de/de/kataloge/angebote/catalogs/2026_kw07_beilage/pdf/complete.pdf#page=18"
+      },
+      {
+        "title": "Rossmann｜アプリでの在庫確認（公式発表、PDF）",
+        "url": "https://unternehmen.rossmann.de/fileadmin/user_upload/04_presse/pressmitteilungen/2024/10_GE_2023/ROSSMANN_Geschaeftsentwicklung_2024.pdf#page=9"
+      },
+      {
+        "title": "dm デュッセルドルフ・シャドウ通り店",
         "url": "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
       },
       {
-        "title": "Rossmann Düsseldorf・Schadowstraße店",
+        "title": "Rossmann デュッセルドルフ・シャドウ通り店",
         "url": "https://www.rossmann.de/de/filialen/nordrhein-westfalen/duesseldorf/schadowstr--73.html"
       }
     ]
   },
   {
     "id": "L584",
-    "title": "ドイツ・NRW発のアウトレット3選｜オホトルプ・バートミュンスターアイフェル・ルールモントの冬セール",
+    "title": "デュッセルドルフ発の冬のアウトレット3選｜年末の営業時間と交通費で選ぶ",
     "slug": "nrw-winter-outlet-shopping",
     "category": "暮らし・買い物",
-    "summary": "デュッセルドルフ発の冬の買い物先を比較。2026年12月の冬セール・祝日営業・交通と駐車代、WMFやadidasの実際の価格例を使い、日帰りする価値を判断できます。",
+    "summary": "12月26・27日に開くのは3施設のどこか。デュッセルドルフからの冬の買い物を、日別の営業時間、WMFの新旧の特売価格、駐車代や往復の交通費で比べます。",
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/nrw-winter-outlet-shopping/",
     "tags": [
       "アウトレット",
@@ -9836,8 +9844,7 @@
     "related_articles": [
       "germany-year-end-sale-shopping",
       "nrw-christmas-opening-hours-2026",
-      "germany-train-travel-guide",
-      "duesseldorf-weekend-trips"
+      "germany-train-travel-guide"
     ],
     "url": "/germany/ja/living/nrw-winter-outlet-shopping/",
     "markdown_path": "/content/living/nrw-winter-outlet-shopping.md",
@@ -9850,35 +9857,101 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-05"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-22"
     },
     "official_sources": [
       {
-        "title": "オホトルプ｜冬セール・年末の営業時間",
+        "title": "オホトルプ｜冬セールと年末年始の営業時間",
         "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/"
       },
       {
-        "title": "オホトルプ｜12月11日の夜間営業と託児",
-        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/christmas-late-night-shopping/"
+        "title": "オホトルプ｜駅からの歩き方、通常の営業時間",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/plane-deinen-besuch/"
       },
       {
-        "title": "バート・ミュンスターアイフェル｜営業日",
+        "title": "オホトルプ｜駐車場とサービス",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/services/"
+      },
+      {
+        "title": "オホトルプ｜adidasの対象商品と最終価格の表示",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01"
+      },
+      {
+        "title": "オホトルプ｜adidasの購入特典と期間",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachtliches-extra-bei-adidas/"
+      },
+      {
+        "title": "バート・ミュンスターアイフェル｜祝日・短縮営業",
         "url": "https://www.cityoutletbadmuenstereifel.com/besuch-planen/oeffnungszeiten/"
       },
       {
-        "title": "バート・ミュンスターアイフェル｜ブランド別価格と期間",
+        "title": "バート・ミュンスターアイフェル｜鉄道・駐車場の案内",
+        "url": "https://www.cityoutletbadmuenstereifel.com/besuch-planen/anfahrt/"
+      },
+      {
+        "title": "バート・ミュンスターアイフェル｜開催中の特売一覧",
         "url": "https://www.cityoutletbadmuenstereifel.com/angebote/"
       },
       {
-        "title": "ルールモント｜アクセス・営業時間",
+        "title": "同施設｜Jack Wolfskinの住所",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/"
+      },
+      {
+        "title": "同施設｜Jack Wolfskinのメーカー希望小売価格からの値引き",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/sale-20/"
+      },
+      {
+        "title": "同施設｜WMF店舗番号と住所",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/"
+      },
+      {
+        "title": "同施設｜WMFのフライパン2点セット",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-pfannenset-2-teilig-4/"
+      },
+      {
+        "title": "同施設｜WMF Perfection 670の12月開始分",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-4/"
+      },
+      {
+        "title": "同施設｜終了済みのWMF Perfection 670の11月分",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-3/"
+      },
+      {
+        "title": "同施設｜Camel Activeの点数別割引",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/"
+      },
+      {
+        "title": "ルールモント｜日付別の営業時間、車と鉄道での行き方",
         "url": "https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/"
       },
       {
-        "title": "adidas｜Samba OG、品番LA2456",
-        "url": "https://www.adidas.de/samba-og-schuh/LA2456.html"
+        "title": "ルールモント｜クリスマスセールの期間と対象",
+        "url": "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/christmas-sale/"
+      },
+      {
+        "title": "ルールモント｜ブランド別の割引条件",
+        "url": "https://www.mcarthurglen.com/de/outlets/nl/designer-outlet-roermond/angebote/"
+      },
+      {
+        "title": "ルールモント｜通常駐車場の料金",
+        "url": "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/services/"
+      },
+      {
+        "title": "ドイツ鉄道｜日付・目的駅別の乗り継ぎ",
+        "url": "https://www.bahn.de/service/fahrplaene/"
+      },
+      {
+        "title": "オランダ鉄道｜運賃と運行状況",
+        "url": "https://www.ns.nl/en"
+      },
+      {
+        "title": "ドイツ消費者センター｜贈り物の店頭交換と不具合の違い",
+        "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498"
       }
-    ]
+    ],
+    "image_caption": "オランダ・ルールモントのアウトレット入口と観覧車（2024年11月撮影）",
+    "image_credit": "© Anil Öztas"
   },
   {
     "id": "L588",
@@ -9959,13 +10032,13 @@
     "title": "ドイツの大掃除に役立つdm・Actionの7品｜水垢、窓、キッチンの買い物リスト",
     "slug": "dm-action-year-end-cleaning",
     "category": "暮らし・買い物",
-    "summary": "浴室の水垢、窓の拭き跡、台所の油汚れに合わせて掃除用品を選ぶガイド。dmとActionの7品を容量・価格・使える素材で比較し、2〜4ユーロ台で始める組み合わせを紹介します。",
+    "summary": "浴室の水垢、窓の拭き筋、食器の洗い物に、今ある道具で足りる？ ドイツのdmとActionの7品を比較。浴室は€1.84、窓は道具があれば€0から。素材別の注意と裏ラベルの読み方も紹介します。",
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
-    "next_review": "2026-12-09",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
+    "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/dm-action-year-end-cleaning/",
     "article_standard": "2026-11",
     "tags": [
@@ -9998,21 +10071,13 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式の商品情報・価格・店舗案内を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-09"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-23"
     },
     "official_sources": [
       {
         "title": "Spargo Mikrofasertücher",
         "url": "https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/"
-      },
-      {
-        "title": "Denkmit Badreiniger",
-        "url": "https://www.dm.de/p/d/3157659/denkmit-badreiniger"
-      },
-      {
-        "title": "Denkmit Glasreiniger mit Glanzschutz-Formel",
-        "url": "https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel"
       },
       {
         "title": "C&C Teleskop-Fensterabzieher",
@@ -10023,6 +10088,14 @@
         "url": "https://www.action.com/de-de/p/2581914/fugenburste/"
       },
       {
+        "title": "Denkmit Badreiniger",
+        "url": "https://www.dm.de/p/d/3157659/denkmit-badreiniger"
+      },
+      {
+        "title": "Denkmit Glasreiniger mit Glanzschutz-Formel",
+        "url": "https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel"
+      },
+      {
         "title": "Denkmit Spülmittel Ultra Sensitive",
         "url": "https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive"
       },
@@ -10031,20 +10104,28 @@
         "url": "https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate"
       },
       {
-        "title": "dm Düsseldorf・Schadowstraße店",
-        "url": "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
-      },
-      {
-        "title": "Action Düsseldorf-Bilk店",
-        "url": "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
-      },
-      {
-        "title": "ドイツ消費者センター｜家庭の掃除用品",
+        "title": "ドイツ消費者センター｜日常の掃除道具と窓の拭き方",
         "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742"
       },
       {
-        "title": "ドイツ連邦リスク評価研究所｜家庭用品の扱い",
+        "title": "ドイツ消費者センター｜家庭の洗剤と混用の注意（PDF）",
+        "url": "https://www.verbraucherzentrale.de/media/21069/download#page=4"
+      },
+      {
+        "title": "ドイツ連邦リスク評価研究所｜子どもの誤飲事故と家庭用品の保管（PDF）",
         "url": "https://mobil.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf"
+      },
+      {
+        "title": "ボッシュ｜食洗機用洗剤の選び方（取扱説明書15ページ、PDF）",
+        "url": "https://media3.bosch-home.com/Documents/9000006533_B.pdf#page=15"
+      },
+      {
+        "title": "dm デュッセルドルフ・シャドウ通り店",
+        "url": "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
+      },
+      {
+        "title": "Action デュッセルドルフ・ビルク店",
+        "url": "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
       }
     ]
   },

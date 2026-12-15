@@ -9661,6 +9661,508 @@
         "/assets/images/events/hamburg-hafengeburtstag-einlaufparade-768w.webp",
         "/assets/images/events/hamburg-hafengeburtstag-einlaufparade-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deutsche_Oper_am_Rhein,_Heinrich-Heine-Allee_am_Abend,_D%C3%BCsseldorf.jpg",
+      "author": "Jula2812",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-cover-01.webp",
+        "/assets/images/events/germany-theatre-2027-cover-01-768w.webp",
+        "/assets/images/events/germany-theatre-2027-cover-01-480w.webp",
+        "/assets/img/events/germany-opera-ballet-classical-guide-480w.webp",
+        "/assets/img/events/germany-opera-ballet-classical-guide-768w.webp",
+        "/assets/img/events/germany-opera-ballet-classical-guide.webp",
+        "/assets/img/events/germany-opera-ballet-classical-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Opernhaus_in_Duesseldorf-Stadtmitte,_von_Suedwesten.jpg",
+      "author": "Wiegels",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-rhine-01.webp",
+        "/assets/images/events/germany-theatre-2027-rhine-01-768w.webp",
+        "/assets/images/events/germany-theatre-2027-rhine-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026_Theater_Duisburg_(1).jpg",
+      "author": "Chris06",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-rhine-02.webp",
+        "/assets/images/events/germany-theatre-2027-rhine-02-768w.webp",
+        "/assets/images/events/germany-theatre-2027-rhine-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duisburg_Theater_Foyer_2.jpg",
+      "author": "Andreas Praefcke",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-rhine-03.webp",
+        "/assets/images/events/germany-theatre-2027-rhine-03-768w.webp",
+        "/assets/images/events/germany-theatre-2027-rhine-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Tonhalle_Saal.jpg",
+      "author": "Andreas Praefcke",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-tonhalle-02.webp",
+        "/assets/images/events/germany-theatre-2027-tonhalle-02-768w.webp",
+        "/assets/images/events/germany-theatre-2027-tonhalle-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tonhallekuppel.jpg",
+      "author": "F.412",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-tonhalle-03.webp",
+        "/assets/images/events/germany-theatre-2027-tonhalle-03-768w.webp",
+        "/assets/images/events/germany-theatre-2027-tonhalle-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Philharmonie_(55691491385).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-cologne-01.webp",
+        "/assets/images/events/germany-theatre-2027-cologne-01-768w.webp",
+        "/assets/images/events/germany-theatre-2027-cologne-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Philharmonie_with_the_piano_on_stage..jpg",
+      "author": "Robert Douglass",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-cologne-02.webp",
+        "/assets/images/events/germany-theatre-2027-cologne-02-768w.webp",
+        "/assets/images/events/germany-theatre-2027-cologne-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-09-22-Oper_K%C3%B6ln-065456.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-cologne-03.webp",
+        "/assets/images/events/germany-theatre-2027-cologne-03-768w.webp",
+        "/assets/images/events/germany-theatre-2027-cologne-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oper_K%C3%B6ln_Foyer_2010_7583.jpg",
+      "author": "Elke Wetzig (Elya)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-cologne-04.webp",
+        "/assets/images/events/germany-theatre-2027-cologne-04-768w.webp",
+        "/assets/images/events/germany-theatre-2027-cologne-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20181007_essen001.jpg",
+      "author": "Jean Housen",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-essen-02.webp",
+        "/assets/images/events/germany-theatre-2027-essen-02-768w.webp",
+        "/assets/images/events/germany-theatre-2027-essen-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20181007_essen051.jpg",
+      "author": "Jean Housen",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-essen-03.webp",
+        "/assets/images/events/germany-theatre-2027-essen-03-768w.webp",
+        "/assets/images/events/germany-theatre-2027-essen-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Essen,_Saalbau,_2017-04_CN-05.jpg",
+      "author": "© Steffen Schmitz (Carschten) / Wikimedia Commons / CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-essen-04.webp",
+        "/assets/images/events/germany-theatre-2027-essen-04-768w.webp",
+        "/assets/images/events/germany-theatre-2027-essen-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Theater-Dortmund-Kuppel.jpg",
+      "author": "Ruhr Touristik GmbH",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-eastern-01.webp",
+        "/assets/images/events/germany-theatre-2027-eastern-01-768w.webp",
+        "/assets/images/events/germany-theatre-2027-eastern-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_Friedrich-Engels-Allee_2013_001.JPG",
+      "author": "Atamari",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-eastern-02.webp",
+        "/assets/images/events/germany-theatre-2027-eastern-02-768w.webp",
+        "/assets/images/events/germany-theatre-2027-eastern-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_Wuppertal,_Opernhaus_009.jpg",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-eastern-03.webp",
+        "/assets/images/events/germany-theatre-2027-eastern-03-768w.webp",
+        "/assets/images/events/germany-theatre-2027-eastern-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stadthallewuppertal20141.JPG",
+      "author": "Eurext",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-eastern-04.webp",
+        "/assets/images/events/germany-theatre-2027-eastern-04-768w.webp",
+        "/assets/images/events/germany-theatre-2027-eastern-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_Bahnhofstra%C3%9Fe_2018_097.jpg",
+      "author": "Atamari",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-seats-01.webp",
+        "/assets/images/events/germany-theatre-2027-seats-01-768w.webp",
+        "/assets/images/events/germany-theatre-2027-seats-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Historische_Stadthalle_Wuppertal_vor_Konzert.jpg",
+      "author": "Donat Nussbaumer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-seats-02.webp",
+        "/assets/images/events/germany-theatre-2027-seats-02-768w.webp",
+        "/assets/images/events/germany-theatre-2027-seats-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_Auf_dem_Johannisberg_2014_149.JPG",
+      "author": "Atamari",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-seats-03.webp",
+        "/assets/images/events/germany-theatre-2027-seats-03-768w.webp",
+        "/assets/images/events/germany-theatre-2027-seats-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mitte_-_Berlin_State_Opera_-_20180422190732.jpg",
+      "author": "Paulo SP/ Wikimedia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-berlin-01.webp",
+        "/assets/images/events/germany-theatre-2027-berlin-01-768w.webp",
+        "/assets/images/events/germany-theatre-2027-berlin-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20241025-Berlin-Staatsoper-1.jpg",
+      "author": "MHM55",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-berlin-02.webp",
+        "/assets/images/events/germany-theatre-2027-berlin-02-768w.webp",
+        "/assets/images/events/germany-theatre-2027-berlin-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Musentempel_-_panoramio.jpg",
+      "author": "Immanuel Giel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-berlin-03.webp",
+        "/assets/images/events/germany-theatre-2027-berlin-03-768w.webp",
+        "/assets/images/events/germany-theatre-2027-berlin-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nationaltheater_M%C3%BCnchen,_facade_at_night.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-travel-01.webp",
+        "/assets/images/events/germany-theatre-2027-travel-01-768w.webp",
+        "/assets/images/events/germany-theatre-2027-travel-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mozarts_Cosi_fan_tutte_in_der_Bayerischen_Staatsoper_02.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-travel-02.webp",
+        "/assets/images/events/germany-theatre-2027-travel-02-768w.webp",
+        "/assets/images/events/germany-theatre-2027-travel-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01067_Dresden,_Semperoper_2023-06-10.jpg",
+      "author": "Hangman'sDeath",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-travel-03.webp",
+        "/assets/images/events/germany-theatre-2027-travel-03-768w.webp",
+        "/assets/images/events/germany-theatre-2027-travel-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dresden_Germany_Interior-of-Semperoper-12.jpg",
+      "author": "© CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/germany-theatre-2027-travel-04.webp",
+        "/assets/images/events/germany-theatre-2027-travel-04-768w.webp",
+        "/assets/images/events/germany-theatre-2027-travel-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FOC_Ochtrup.jpg",
+      "author": "FOC Ochtrup",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/l584-ochtrup-east.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wohn-_und_Gesch%C3%A4ftsgeb%C3%A4ude,_Orchheimer_Stra%C3%9Fe_16,_Bad_M%C3%BCnstereifel-8050.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/l584-bad-muenstereifel-wmf.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roermond_-_Kazerneplein_-_View_East_on_Designer_Outlet_Roermond_-_Former_Ernst-Casimirkazerne.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/l584-roermond-kazerneplein.webp"
+      ]
+    },
+    {
+      "source_name": "Open Products Facts",
+      "source_url": "https://world.openproductsfacts.org/product/4066447791129",
+      "author": "smoothie-app",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-action-year-end-cleaning-sensitive-label.webp",
+        "/assets/images/living/dm-action-year-end-cleaning-sensitive-label-768w.webp",
+        "/assets/images/living/dm-action-year-end-cleaning-sensitive-label-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4070765001280",
+      "author": "maddoxschmidlkofer",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-urea-front.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-urea-front-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4070765001280",
+      "author": "maddoxschmidlkofer",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-urea-ingredients.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-urea-ingredients-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4070765001327",
+      "author": "sirmov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-panthenol-front.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-panthenol-front-768w.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-panthenol-front-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4070765001327",
+      "author": "sirmov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-panthenol-ingredients.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-panthenol-ingredients-768w.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-panthenol-ingredients-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4305615911052",
+      "author": "openfoodfacts-contributors",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-isana-older.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-isana-older-768w.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-isana-older-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4066447983562",
+      "author": "smoothie-app",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-lip-front.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-lip-front-768w.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-lip-front-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4066447983562",
+      "author": "smoothie-app",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-lip-ingredients.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-lip-ingredients-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Open Beauty Facts",
+      "source_url": "https://world.openbeautyfacts.org/product/4066447870251",
+      "author": "smoothie-app",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "回転・トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/dm-rossmann-winter-essentials-body-ingredients.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-body-ingredients-768w.webp",
+        "/assets/images/living/dm-rossmann-winter-essentials-body-ingredients-480w.webp"
+      ]
     }
   ]
 }

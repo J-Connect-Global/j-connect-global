@@ -5,7 +5,9 @@ export function compactWeekendTripArticle(html) {
   html = html.replace(/<figure\b[^>]*>[\s\S]*?<\/figure>/g, figure => {
     if (!figure.includes('class="article-inline-figure') || !figure.includes('class="article-inline-image-zoom"')) return figure;
     const image = figure.match(/<img\b[^>]*>/)?.[0];
-    if (!image || /[-/]map[-.]/.test(image) || !image.includes('srcset="') || !image.includes('loading="lazy"')) return figure;
+    if (!image || /[-/]map[-.]/.test(image) || !image.includes('loading="lazy"')) return figure;
+    if (!image.includes('srcset="')) return figure.replace(/<a class="article-inline-image-zoom"[^>]*>/, link =>
+      link.replace(/ (?:title|aria-label)="[^"]*"/g, '').replace(/ target="_blank" rel="noopener noreferrer"/, ' target="_blank" rel="noreferrer"'));
     const width = Number(image.match(/\bwidth="(\d+)"/)?.[1]);
     // Only discard <source> elements when they are the same resize candidates
     // already present in the image. Keep art-directed images and maps unchanged.
@@ -25,6 +27,13 @@ export function compactWeekendTripArticle(html) {
     compact = compact.replace(image, image.replace(/ sizes="[^"]+"/, ' sizes="auto,min(840px,100vw)"'));
     return compact.replace(/\n\s*(?=<)/g, '');
   });
+  // Unicode in an HTTPS URL is serialized by the browser to the same UTF-8
+  // percent-encoded URL. Keep ASCII delimiters encoded, saving repeated bytes
+  // in the long guide's 33 location links without changing their destinations.
+  html = html.replace(/href="https:\/\/www\.google\.com\/maps\/search\/[^"]+"/g, link =>
+    link.replace(/(?:%[89A-F][0-9A-F])+/gi, sequence => {
+      try { return decodeURIComponent(sequence); } catch { return sequence; }
+    }));
   // Drop pretty-print indentation without changing inline word boundaries or
   // the contents of scripts, styles and preformatted examples.
   html = html.replace(/<(script|style|pre|textarea)\b[^>]*>[\s\S]*?<\/\1>|^[ \t]+(?=<)/gm, match => match.startsWith('<') ? match : '');

@@ -3,12 +3,24 @@
   if (!body) return;
   const en = document.documentElement.lang === 'en';
   const mapPath = document.currentScript.dataset.guideMedia;
-  const illustration = [...body.querySelectorAll('figure img')].find(img => img.getAttribute('src') === mapPath)?.closest('figure');
-  const stops = [...body.querySelectorAll('a.article-heading-map')].map(link => ({
+  const illustration = mapPath === 'travel-atlas' ? body.querySelector('.travel-atlas') : [...body.querySelectorAll('figure img')].find(img => img.getAttribute('src') === mapPath)?.closest('figure');
+  let stops = [...body.querySelectorAll('a.article-heading-map')].map(link => ({
     name: document.getElementById(link.getAttribute('aria-describedby'))?.textContent.trim(),
     query: new URL(link.href).searchParams.get('query'),
     href: link.href
   })).filter(stop => stop.query && stop.name);
+
+  // The long weekend guide already has a precise location link in every
+  // destination section. Reuse those links rather than duplicating URLs.
+  if (!stops.length && mapPath === 'travel-atlas') {
+    stops = [...body.querySelectorAll('h3')].filter(h => h.querySelector('.travel-spot-number')).map(heading => {
+      for (let next = heading.nextElementSibling; next && !next.matches('h2,h3'); next = next.nextElementSibling) {
+        const link = next.querySelector('a[href^="https://www.google.com/maps/search/"]');
+        if (link) return { name: heading.textContent.trim(), query: new URL(link.href).searchParams.get('query'), href: link.href };
+      }
+      return null;
+    }).filter(stop => stop?.query);
+  }
 
   function make(tag, className, parent, text) {
     const node = document.createElement(tag);

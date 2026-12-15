@@ -3,8 +3,21 @@ import { openRoute, assertNoHorizontalOverflow } from './support.mjs';
 
 for (const lang of ['ja', 'en']) {
   test(`${lang} shows a real photo in every weekend destination and keeps credits accessible`, async ({ page }) => {
+    test.setTimeout(120_000);
     await openRoute(page, `/germany/${lang}/living/duesseldorf-weekend-trips/`);
     const body = page.locator('.article-body');
+    const map = body.locator('.travel-atlas');
+    await expect(map.locator('.christmas-atlas-map-markers a')).toHaveCount(33);
+    await expect(map.locator('.christmas-atlas-index a')).toHaveCount(33);
+    const targets = await map.locator('.christmas-atlas-map-markers a').evaluateAll(links => links.map(a => a.getAttribute('href')).every(h => document.getElementById(h.slice(1))));
+    expect(targets).toBe(true);
+    const galleries = body.locator('[data-article-gallery]');
+    await expect(galleries).toHaveCount(33);
+    // The Cologne viewer loads supporting photos when their destination enters the viewport.
+    for (const gallery of await galleries.all()) {
+      await gallery.scrollIntoViewIfNeeded();
+      await expect(gallery).toHaveClass(/is-gallery-ready/);
+    }
     const destinations = await body.evaluate(element => {
       const chapters = [...element.querySelectorAll(':scope > h3')].slice(0, 33);
       return chapters.map(heading => {
@@ -23,8 +36,9 @@ for (const lang of ['ja', 'en']) {
       });
     });
     expect(destinations).toHaveLength(33);
+    expect(destinations.reduce((n, d) => n + d.photos.length, 0)).toBe(231);
     for (const { name, photos } of destinations) {
-      expect(photos.length, name).toBeGreaterThan(0);
+      expect(photos.length, name).toBeGreaterThanOrEqual(2);
       expect(photos.every(p => p.alt && p.credited), name).toBe(true);
     }
     const added = body.locator('img[src*="/t022-"],img[src$="/c023-zollverein-xii-2013.webp"]');

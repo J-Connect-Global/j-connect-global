@@ -94,7 +94,7 @@ updated_at: "2026-12-15"
 - [DW・Nicos Wegとは？無料でドイツ語を学べるオンライン教材](/germany/ja/learn-german/dw-nicos-weg-guide/)
 - [ZDFでドイツ語リスニングを鍛える方法](/germany/ja/learn-german/zdf-listening-german-guide/)
 - [VHSとは？ドイツで通える市民講座のドイツ語コース](/germany/ja/learn-german/vhs-german-course-guide/)
-- [Goethe-Institut B1試験の練習教材（2026年12月15日確認）](https://www.goethe.de/ins/de/de/prf/gzb1/ueb.html)
+- [Goethe-Institut の公式練習教材](https://www.goethe.de/ins/de/de/prf/gzb1/ueb.html)（B1試験、2026年12月15日確認）
 
 B1試験を目標にする人は、公式の練習教材で読む・聞く・書く・話すの4技能を別に練習します。この生活ルートは試験合格を保証するものではありません。
 

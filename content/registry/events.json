@@ -3,17 +3,17 @@
     "id": "E001",
     "title": "デュッセルドルフ日本デー｜ライン川に映る日独交流と日本文化",
     "slug": "japan-day-duesseldorf",
-    "image_url": "/assets/img/placeholders/jconnect-default-card.webp",
-    "image_alt": "ライン川の風景をイメージした夜空を彩る華やかな花火と川面の反射",
+    "image_url": "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp",
+    "image_alt": "デュッセルドルフ日本デーで、金色の大輪の花火がライン川上空に重なって開く（2014年）",
     "category": "日本文化",
-    "summary": "デュッセルドルフ日本デーを、食・武道・舞台・ポップカルチャー・花火が集まる催しとして紹介。大きな日本人コミュニティと街の関係、現地で見たい文化の交わりを解説します。",
+    "summary": "第24回デュッセルドルフ日本デーは2027年5月22日（土）。旧市街と北側の公園から選ぶ歩き方、前年の花火と次回の発表の見分け方、舞台や店先に残る日独交流の歴史を紹介します。",
     "url": "/germany/ja/events/japan-day-duesseldorf/",
     "markdown_path": "/content/events/japan-day-duesseldorf.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "日本文化",
       "日独交流",
@@ -29,7 +29,7 @@
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/events/japan-day-duesseldorf/",
     "city": "Düsseldorf",
-    "location": "Rheinuferpromenade 周辺",
+    "location": "マルクト広場、ライン川遊歩道、ラインテラッセ、ラインパーク",
     "event_date": "2027-05-22（土）",
     "official_url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw",
     "official_sources": [
@@ -40,21 +40,40 @@
       {
         "title": "Visit Düsseldorf：デュッセルドルフの日本人コミュニティ",
         "url": "https://www.visitduesseldorf.de/en/experience/sights/little-tokyo"
+      },
+      {
+        "title": "デュッセルドルフ市｜戦後の商社進出と日系企業の歩み（日独語PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/B01/internationales/grafik/Staedtepartner/Chiba/Chiba_News_alt/Chiba_News_2021/Little_Toyko_am_Rhein/01-17_A_Japan-DUS_Japanstandort_web_bf.pdf"
+      },
+      {
+        "title": "デュッセルドルフ市｜日本ウィークから日本デーへ（日独語PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/B01/internationales/grafik/Staedtepartner/Chiba/Chiba_News_alt/Chiba_News_2021/Little_Toyko_am_Rhein/01-17_A_Japan-DUS_Japantag_web_bf.pdf"
+      },
+      {
+        "title": "2026年の公式プログラム・配置図（前回の記録、PDF）",
+        "url": "https://www.visitduesseldorf.de/_Resources/Persistent/da1ba464ec00a0d1b60e76ebe058a79740148d72/Flyer%20Japan-Tag%202026.pdf"
+      },
+      {
+        "title": "デュッセルドルフ市｜2026年の会場移転と交通規制（終了）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/japan-tag-am-23-mai-besondere-verkehrliche-regelungen"
       }
     ],
     "disclaimer_type": "event",
     "related_articles": [
+      "germany-events-2027",
+      "duesseldorf-city-guide",
+      "duesseldorf-family-trip",
       "germany-belonging-three-layers"
     ],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-06-28"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image": "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp",
-    "image_caption": "AI生成の編集イメージ。ライン川の風景をイメージした夜空を彩る華やかな花火と川面の反射。",
-    "image_credit": "J-Connect"
+    "image_caption": "ライン川の上に開く金色の花火。過去のデュッセルドルフ日本デーで撮影（2014年5月17日）",
+    "image_credit": "Bert.Kilanowski / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "E004",
@@ -170,17 +189,17 @@
     "id": "E005",
     "title": "NRWの週末を家族で楽しむ｜子どもと地域文化に出会うイベント選び",
     "slug": "family-weekend-events-nrw",
-    "image_url": "/assets/img/placeholders/jconnect-default-card.webp",
-    "image_alt": "Weekend event calendar card",
+    "image_url": "/assets/img/events/family-weekend-events-nrw.webp",
+    "image_alt": "デュッセルドルフの野生動物公園で、横に広がる角をつけたダマジカが森の中に立つ",
     "category": "遊び・スポーツ・家族",
-    "summary": "NRWの博物館、産業遺産、市民祭、自然、図書館などを、子どもの年齢だけでなく「何を一緒に発見したいか」から選ぶガイド。家族の会話が残る週末の作り方を紹介します。",
+    "summary": "ケルンの昔の街並み、エッセンの選炭場、デュッセルドルフの森や図書館、ボンの移動遊園地。親子の疑問からNRWの5か所を選び、公式カレンダーで開催日・年齢・予約・料金を確かめる方法を紹介します。",
     "url": "/germany/ja/events/family-weekend-events-nrw/",
     "markdown_path": "/content/events/family-weekend-events-nrw.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-06-12",
-    "last_verified": "2026-07-06",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "家族向け",
       "週末",
@@ -199,21 +218,48 @@
     "location": "NRW各地",
     "event_date": "週末ごとに異なる",
     "official_url": "",
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "ケルン市立博物館｜1580年ごろの都市模型と大聖堂の絵",
+        "url": "https://www.koelnisches-stadtmuseum.de/ausstellung/dauerausstellung/"
+      },
+      {
+        "title": "ケルン市立博物館｜旧衣料品店への移転",
+        "url": "https://www.koelnisches-stadtmuseum.de/ueber-uns/geschichte/"
+      },
+      {
+        "title": "ルール博物館｜石炭の通り道を下る常設展",
+        "url": "https://ruhrmuseum.de/ausstellungen/aktuell/natur-kultur-und-geschichte-des-ruhrgebiets"
+      },
+      {
+        "title": "デュッセルドルフ市｜森の動物と季節ごとの開園時間",
+        "url": "https://www.duesseldorf.de/stadtgruen/wald/wildpark"
+      },
+      {
+        "title": "ボン市｜2026年の行列への参加募集（終了）",
+        "url": "https://www.bonn.de/pressemitteilungen/juli-2026/Festumzug-zu-Puetzchens-Markt-Teilnehmer-gesucht.php?loc=de"
+      },
+      {
+        "title": "デュッセルドルフ市｜郵便施設からKAP1へ",
+        "url": "https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek/kap1"
+      }
+    ],
     "disclaimer_type": "event",
     "related_articles": [
-      "cologne-flea-market",
-      "kommern-saint-martin-2026-guide",
-      "german-bread-culture",
-      "cologne-museumsnacht-2026-guide"
+      "nrw-family-day-trips",
+      "cologne-family-trip",
+      "duesseldorf-family-trip",
+      "germany-hands-on-experiences"
     ],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-06",
-      "next_review_due": "2027-06-12"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+    "image_caption": "3. デュッセルドルフの森でこちらを向くダマジカ。角の先が手のひらのように広がる（2024年3月）",
+    "image": "/assets/img/events/family-weekend-events-nrw.webp",
+    "image_credit": "© Anil Öztas / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "E002",
@@ -2083,25 +2129,25 @@
   },
   {
     "id": "C001",
-    "title": "ドイツ生活の孤独を減らす｜居場所は「親友」より三つの層で育つ",
+    "title": "ドイツ暮らしで孤独を感じたら｜パン屋の挨拶から考える三つの居場所",
     "slug": "germany-belonging-three-layers",
     "image_url": "/assets/img/events/germany-belonging-three-layers.webp",
     "image": "/assets/img/events/germany-belonging-three-layers.webp",
-    "image_alt": "地域の交流会で次回の日程を相談する日本人とドイツ人の仲間",
-    "image_caption": "AI生成の編集用イメージ。人物、団体、会場は架空です。",
-    "image_credit": "AI-generated editorial image / J-Connect",
+    "image_alt": "デュッセルドルフのライン河畔、木陰のベンチから見るラインクニー橋",
+    "image_caption": "ライン川沿いのマンネスマン通りから。デュッセルドルフ、2012年10月。",
+    "image_credit": "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0",
     "category": "暮らし・買い物",
     "content_type": "column",
     "source_type": "manual",
     "area": "ドイツ生活",
-    "summary": "移住後、知り合いはいても孤独を感じる人へ。顔見知り、役割のある場、深く話せる一人という三つの層から、関係が育つ時間と日本語・現地コミュニティの役割を考えます。",
+    "summary": "ドイツに移り、話す人は増えたのに、疲れた日に電話できる相手がいない。パン屋で顔を合わせる人、役割を持てる場所、本音を話せる相手の違いを、日常の場面とドイツ語の一言から考えます。",
     "url": "/germany/ja/events/columns/germany-belonging-three-layers/",
     "markdown_path": "/content/events/columns/germany-belonging-three-layers.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "孤独",
       "居場所",
@@ -2122,6 +2168,10 @@
     "official_url": "https://www.telefonseelsorge.de/",
     "official_sources": [
       {
+        "title": "ドイツ連邦保健省｜緊急時の電話番号",
+        "url": "https://gesund.bund.de/notfallnummern"
+      },
+      {
         "title": "TelefonSeelsorge Deutschland",
         "url": "https://www.telefonseelsorge.de/"
       },
@@ -2139,7 +2189,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-02-28"
     }
   },

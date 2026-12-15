@@ -1,21 +1,22 @@
 ---
 id: "L043"
-title: "ドイツのPfand返却方法｜25セント・返金券・機械で返せないとき"
+title: "ドイツのPfand返却方法｜ボトルを返せる店と返金券を使える店"
 slug: "germany-pfand-return-guide"
 category: "暮らし・買い物"
-summary: "ドイツのPfandを、使い捨て容器とリユース瓶の違いから解説。スーパーでの返却手順、別の店で返せる条件、返金券の使い方、潰れた容器を機械が受け付けないときの対応を整理します。"
+summary: "別の店で買ったボトルは返せる？ レジで買い物は必要？ 25セントの使い捨て容器と再利用瓶の見分け方、機械が受け付けないときの伝え方、返金券の使い方を実写真で紹介します。"
 tags: ["Pfand", "買い物", "スーパー", "ペットボトル", "返金", "リサイクル"]
 published: true
 status: "published"
 published_at: "2026-09-28"
-updated_at: "2026-12-02"
-last_verified: "2026-09-28"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
 next_review: "2027-03-28"
 canonical_url: "/germany/ja/living/germany-pfand-return-guide/"
 image: "/assets/img/living/germany-pfand-return-guide.webp"
-image_alt: "スーパーの返却機に空のペットボトルを入れる様子"
-image_caption: "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。"
-related_articles: ["germany-waste-sorting-guide", "germany-first-30-days", "germany-bread-guide", "germany-cash-payment-habits", "eu-packaging-regulation-august-2026"]
+image_credit: "Donald Trung / Wikimedia Commons / CC BY-SA 4.0"
+image_alt: "Pfandautomatと書かれた返却機の丸い投入口と発券ボタン"
+image_caption: "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。"
+related_articles: ["germany-waste-sorting-guide", "germany-year-end-sale-shopping", "germany-first-30-days", "germany-cash-payment-habits", "eu-packaging-regulation-august-2026"]
 official_sources:
   - title: "DPG：消費者向けFAQ"
     url: "https://dpg-pfandsystem.de/de/faq-verbraucherfragen-umwelt.html"
@@ -23,11 +24,15 @@ official_sources:
     url: "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/fragen-und-antworten-alles-zum-einwegpfand-und-dosenpfand-11505"
 ---
 
-# ドイツのPfand返却方法｜25セント・返金券・機械で返せないとき
+# ドイツのPfand返却方法｜ボトルを返せる店と返金券を使える店
 
-ドイツの飲料に付く預り金（Pfand／プファンド）は、対象の空き容器を店に返すと戻るお金です。DPGマークのある使い捨て容器は1本25セントですが、リユース瓶は金額も返却条件も異なります。初めてスーパーで返却する人に向けて、容器の見分け方、返金券の使い方、機械に拒否されたときの確認順序をまとめます。
+A店で買った水の空きボトルをB店で返し、返金券を持ってC店のレジへ。ここでつまずきやすいのが、容器と返金券で「受け付けてくれる店」が変わることです。
+
+飲み物代に上乗せして払う預り金がPfand（プファンド）です。DPGマーク付きの使い捨て容器なら、条件を満たす別の店にも返せます。そこで受け取ったPfandbon（返金券）は、原則として発券した店のレジへ。先ほどの例ならB店です。買い物をせずに預り金だけ受け取れます。
 
 ## 最初に「使い捨て」か「リユース」かを見る
+
+![ケースに入ったミネラルウォーターの瓶。ドイツのバーデン＝バーデンで2006年2月に撮影。](/assets/images/living/pfand-refillable-crate.webp "ケースに入ったミネラルウォーターの瓶。ドイツのバーデン＝バーデンで2006年2月に撮影。")
 
 見た目がペットボトルでもリユース型があり、ガラス瓶でも使い捨て型があります。素材だけで判断せず、容器の表示を見てください。
 
@@ -39,23 +44,25 @@ official_sources:
 
 実際のDPGマークは[運営団体DPGの公式FAQ](https://dpg-pfandsystem.de/de/faq-verbraucherfragen-umwelt.html)で確認できます。DPGマークがないことだけを理由に、リユース瓶まで「預り金なし」と判断しないようにしましょう。
 
-:::article-info
-**飲料容器の３つの行き先**
-
-素材だけでなく、表示を確認
-
-- **DPG対象の使い捨て容器** — １本 25セント ／ 同素材を扱う店へ ※小規模店に例外
-- **リユース瓶** — 一般的な瓶は 8・15セントなど ／ 同じ種類の瓶を扱う店を確認
-- **預り金なしの容器** — 返金はなし ／ 紙・包装・ガラスなどに分別
-
-J-Connect作成｜根拠・条件は本文参照
-
-整理：J-Connect。根拠：DPG公式FAQ。金額だけで容器の種類を判断せず、表示を確認する。
-:::
-
 飲料用の紙パックは、DPGの使い捨て預り金制度の対象外です。空にした後の行き先は[ごみ分別ガイド](/germany/ja/living/germany-waste-sorting-guide/)で確認してください。
 
+## 買った店と違う店でも返せる？
+
+DPG対象の使い捨て容器では、販売店がその素材の使い捨て飲料容器を扱っていれば、原則としてブランドや購入店を問わず返却できます。ただし売場面積200平方メートル未満の小規模店には、自店で扱うブランドに限定できる例外があります。
+
+一方、リユース瓶にこのルールをそのまま当てはめることはできません。同じ種類の瓶を販売しているスーパーや飲料店を選ぶのが基本です。「どのスーパーでも、あらゆる瓶を返せる」という理解は避けましょう。[DPGの返却条件](https://dpg-pfandsystem.de/de/faq-verbraucherfragen-umwelt.html)と[消費者センターの説明](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/fragen-und-antworten-alles-zum-einwegpfand-und-dosenpfand-11505)が確認先です。
+
+たとえば、A店のプライベートブランドの水が入っていた、DPG対象の使い捨てペットボトル。売り場が200㎡以上のB店が使い捨てのプラスチック飲料ボトルを販売していれば、棚に同じ銘柄がなくても返却できます。一方、200㎡未満の売店がその銘柄を置いていなければ、別の店を探しましょう。
+
 ## スーパーで返す流れ
+
+:::photo-gallery
+![入口近くの返却機。上の丸い穴は1本ずつ、下はケース用です。ベルリンのALDI、2022年2月。](/assets/images/living/pfand-berlin-return.webp "入口近くの返却機。上の丸い穴は1本ずつ、下はケース用です。ベルリンのALDI、2022年2月。")
+![クレーフェルトのREWEでは、ボトル用の投入口の下にケース用の大きな口があります。2024年9月。](/assets/images/living/pfand-krefeld-return.webp "クレーフェルトのREWEでは、ボトル用の投入口の下にケース用の大きな口があります。2024年9月。")
+![投入口の奥に見える緑のベルト。次の容器は前の1本が進んでから入れます。2018年5月撮影。](/assets/images/living/pfand-inlet.webp "投入口の奥に見える緑のベルト。次の容器は前の1本が進んでから入れます。2018年5月撮影。")
+:::
+
+売り場で探す文字はLeergut（空き容器）やRückgabe（返却）。最後にBon、Pfandbon、Bon druckenなどと書かれたボタンで発券します。ボタンの位置や表示は機種によって違います。
 
 1. **出発前：** 中身を空にし、容器を潰さず、ラベルとバーコードを残して袋へ入れる。
 2. **店内：** 空き容器返却機を探し、機械の表示に従って1本ずつ入れる。箱入り容器は専用の投入口があるか確認する。
@@ -68,13 +75,13 @@ J-Connect作成｜根拠・条件は本文参照
 
 DPG対象の25セント容器を8本返せば、預り金は2ユーロです。8セントのリユース瓶などが混ざれば合計は変わります。飲料代の払い戻しではなく、購入時に別途支払った容器の預り金が戻る仕組みなので、商品価格と分けて考えてください。
 
-![スーパーの返却機に空の飲料ボトルを入れる手元](/assets/images/living/germany-pfand-return-guide-scene-20261202.webp "AI生成の編集イメージ。スーパーの返却機に空の飲料ボトルを入れる手元。")
+| 返した8本の内訳 | 計算 | 合計 |
+| --- | --- | --- |
+| すべて25セント | 8 × €0.25 | €2.00 |
+| 25セントが6本、15セントが2本 | 6 × €0.25 + 2 × €0.15 | €1.80 |
+| 25セントが6本、8セントが2本 | 6 × €0.25 + 2 × €0.08 | €1.66 |
 
-## 買った店と違う店でも返せる？
-
-DPG対象の使い捨て容器では、販売店がその素材の使い捨て飲料容器を扱っていれば、原則としてブランドや購入店を問わず返却できます。ただし売場面積200平方メートル未満の小規模店には、自店で扱うブランドに限定できる例外があります。
-
-一方、リユース瓶にこのルールをそのまま当てはめることはできません。同じ種類の瓶を販売しているスーパーや飲料店を選ぶのが基本です。「どのスーパーでも、あらゆる瓶を返せる」という理解は避けましょう。[DPGの返却条件](https://dpg-pfandsystem.de/de/faq-verbraucherfragen-umwelt.html)と[消費者センターの説明](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/fragen-und-antworten-alles-zum-einwegpfand-und-dosenpfand-11505)が確認先です。
+ケースの預り金を含まない計算例です。8本で1.80ユーロと印字されても、15セントの瓶が2本あれば計算が合います。
 
 ## 機械が受け付けないときは、この順番で確認
 
@@ -92,7 +99,13 @@ DPG対象の使い捨て容器では、販売店がその素材の使い捨て�
 
 条件に合うのに断られた場合は、まず店舗責任者に説明を求めます。解決しない場合の相談先として、DPGは地域の廃棄物担当当局を案内しています。容器、店舗、日時、断られた理由を記録すると状況を伝えやすくなります。
 
-## 返金券で迷いやすいこと
+| 店員に伝えたいこと | ドイツ語 |
+| --- | --- |
+| 機械がこの瓶を受け付けません | Der Automat nimmt diese Flasche nicht an. Könnten Sie bitte nachsehen? |
+| 返却機がいっぱいのようです | Der Leergutautomat scheint voll zu sein. |
+| 返金だけお願いします | Ich möchte mir bitte nur das Pfand auszahlen lassen. |
+
+## 返金券はどこで、いつまで使える？
 
 ### 買い物をしないと返金されませんか
 
@@ -106,10 +119,10 @@ DPG対象の使い捨て容器では、販売店がその素材の使い捨て�
 
 消費者センターは、発行年の年末から3年という一般的な期限を案内しています。ただし券をなくしたり印字が読めなくなったりすると確認が難しいため、長期保管はおすすめしません。期限や拒否に関する個別の争いは、[消費者センターの案内](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/fragen-und-antworten-alles-zum-einwegpfand-und-dosenpfand-11505)を確認してください。
 
+たとえば2026年12月の発券なら、消費者センターの説明に沿うと一般的な期限は2029年末。印字が薄くなってから発券店を探さずに済むよう、帰る前にその店で精算するのが簡単です。
+
 ## 暮らしに取り入れる小さな工夫
 
 返却用の袋を買い物袋の近くに置き、空き容器がたまったら一緒に持ち出すだけでも忘れにくくなります。預り金のない瓶は別にし、家族で「この袋は店へ返す」と共有しましょう。ドイツに来たばかりなら、[最初の30日の生活チェックリスト](/germany/ja/living/germany-first-30-days/)から買い物以外の準備も確認できます。
 
-## 参照日と図の出典
-
-DPG・消費者センターの案内は2026年9月28日時点の内容を参照しています。図はJ-Connectが作成した説明図で、実際の返却機やDPGマークの写真ではありません。個別商品の預り金は容器・店頭表示で確認してください。
+DPGとドイツ消費者センターの案内を2026年12月15日に確認。返金額の表は掲載した単価から編集部が計算しました。

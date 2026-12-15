@@ -164,14 +164,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-09-28",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-03-28"
     },
-    "title": "ドイツのPfand返却方法｜25セント・返金券・機械で返せないとき",
+    "title": "ドイツのPfand返却方法｜ボトルを返せる店と返金券を使える店",
     "category": "暮らし・買い物",
-    "summary": "ドイツのPfandを、使い捨て容器とリユース瓶の違いから解説。スーパーでの返却手順、別の店で返せる条件、返金券の使い方、潰れた容器を機械が受け付けないときの対応を整理します。",
+    "summary": "別の店で買ったボトルは返せる？ レジで買い物は必要？ 25セントの使い捨て容器と再利用瓶の見分け方、機械が受け付けないときの伝え方、返金券の使い方を実写真で紹介します。",
     "published_at": "2026-09-28",
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-pfand-return-guide/",
     "tags": [
       "Pfand",
@@ -181,11 +181,11 @@
       "返金",
       "リサイクル"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-waste-sorting-guide",
+      "germany-year-end-sale-shopping",
       "germany-first-30-days",
-      "germany-bread-guide",
       "germany-cash-payment-habits",
       "eu-packaging-regulation-august-2026"
     ],
@@ -200,7 +200,9 @@
       }
     ],
     "image": "/assets/img/living/germany-pfand-return-guide.webp",
-    "image_alt": "スーパーの返却機に空のペットボトルを入れる様子"
+    "image_alt": "Pfandautomatと書かれた返却機の丸い投入口と発券ボタン",
+    "image_credit": "Donald Trung / Wikimedia Commons / CC BY-SA 4.0",
+    "image_caption": "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。"
   },
   {
     "id": "L041",
@@ -4415,14 +4417,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "AI editorial official-source verification",
-      "last_reviewed_at": "2026-10-19",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-19"
     },
-    "title": "ドイツのDHL Packstationの使い方｜登録・宛先・受取コード・保管期限",
+    "title": "ドイツのDHL Packstationの使い方｜不在票と受取コード、画面なしの操作",
     "category": "暮らし・買い物",
-    "summary": "DHL Packstationで荷物を受け取る方法を日本語で解説。直接指定と不在後の移送、アプリと通知票のコード、宛先の書き方、画面なしロッカー、7日・9日の保管期限、コードが出ない場合を整理します。",
+    "summary": "不在票を持ってDHLのロッカーへ行ったら画面がない。そんなときに必要なアプリと通知の使い方、直接指定と不在後の保管日数、注文時の住所の書き方を実機写真と一緒に紹介します。",
     "published_at": "2026-10-19",
-    "last_verified": "2026-10-19",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/dhl-packstation-guide/",
     "tags": [
       "DHL",
@@ -4432,11 +4434,11 @@
       "通販",
       "受け取り"
     ],
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "dhl-delivered-but-not-received",
-      "germany-first-30-days",
-      "moving-checklist-germany"
+      "germany-pfand-return-guide",
+      "germany-first-30-days"
     ],
     "official_sources": [
       {
@@ -4461,7 +4463,9 @@
       }
     ],
     "image": "/assets/img/living/dhl-packstation-guide.webp",
-    "image_alt": "黄色い宅配ロッカーから荷物を受け取る人とスマートフォン"
+    "image_alt": "駅前の自転車置き場の隣に並ぶ黄色いDHLのロッカー",
+    "image_credit": "Molgreen / Wikimedia Commons / CC BY-SA 4.0",
+    "image_caption": "ドイツ東部シュトラウスベルクのPackstation 211。2024年3月撮影。"
   },
   {
     "id": "L048",
@@ -8954,14 +8958,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（各施設の収穫案内・料金告知と照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-04-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-20"
     },
-    "title": "ドイツのフルーツ狩り・農園体験ガイド｜デュッセルドルフ近郊のいちご狩りから秋のりんごまで",
+    "title": "デュッセルドルフ発・NRWのフルーツ狩りと花摘み｜親子で選ぶ農園体験9選",
     "category": "家族・子育て",
-    "summary": "ドイツで果物や花を摘める季節を年間カレンダーで紹介。デュッセルドルフ、エアクラート、ノイス、ケルン周辺の畑を、住所・最低収穫量・予約・交通・子連れの過ごし方で選べます。",
+    "summary": "いちご2.5kgを家族で摘むといくら？ 畑の入口、最低収穫量、車なしで行ける場所を比較。りんごの指定日や花摘み、かぼちゃ彫り、果樹園のジュース販売も紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/nrw-fruit-picking-guide/",
     "tags": [
       "フルーツ狩り",
@@ -8971,7 +8975,7 @@
       "デュッセルドルフ",
       "NRW"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "duesseldorf-family-trip",
       "nrw-nature-relax-guide",
@@ -8979,6 +8983,14 @@
       "nrw-school-holidays-2026-2027"
     ],
     "official_sources": [
+      {
+        "title": "Dahmen｜ノイスのいちご畑の住所",
+        "url": "https://www.erdbeerhof-dahmen.de/fronleichnam-bei-erdbeerhof-dahmen/"
+      },
+      {
+        "title": "Bruchhausen｜2026年12月19日の公開とりんごジュース販売",
+        "url": "https://www.naturschutzzentrum-bruchhausen.de/streuobstwiese_2025/"
+      },
       {
         "title": "Benninghoven｜直売所と収穫畑の地図",
         "url": "https://bauerngarten-benninghoven.de/index.html"
@@ -9030,7 +9042,9 @@
     ],
     "image": "/assets/img/living/nrw-fruit-picking-guide.webp",
     "hero_image": "/assets/img/living/nrw-fruit-picking-guide.webp",
-    "image_alt": "いちご畑で、大人が持つ収穫かごに子どもが赤い実を入れる様子"
+    "image_alt": "畝に沿っていちごを摘む人と、畑の奥まで続く通路",
+    "image_credit": "Michael Brandtner / Wikimedia Commons / CC BY 4.0",
+    "image_caption": "摘み取り用のいちご畑。ドイツ北部のGut Birkenmoorで2021年7月に撮影。本文の農園とは別の畑です。"
   },
   {
     "id": "L122",
@@ -9958,12 +9972,12 @@
     "title": "ドイツの年末セール2026｜スーパーの特売日・値札・アプリ割引の読み方",
     "slug": "germany-year-end-sale-shopping",
     "category": "暮らし・買い物",
-    "summary": "2026年12月のALDI SÜDの期間限定商品とデュッセルドルフのREWEの価格を例に、年末の買い出し日、kg単価、30日間の最低価格、Lidl・REWEのアプリ条件を解説します。",
+    "summary": "REWEの広告で合計4.63ユーロの3品をかごに入れると、レジでいくら払う？ 12月の実例でデポジットとアプリ還元を分け、ALDI SÜDとNRWのスーパーの年末営業日を確かめます。",
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-year-end-sale-shopping/",
     "tags": [
       "年末セール",
@@ -9993,39 +10007,81 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-07"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-20"
     },
     "official_sources": [
       {
-        "title": "ALDI SÜD｜週別の企画商品・開始日",
-        "url": "https://www.aldi-sued.de/tools/features/angebote"
+        "title": "REWE｜デュッセルドルフ・Oberbilker Allee 55支店の特別営業時間",
+        "url": "https://www.rewe.de/marktseite/duesseldorf/1478434/rewe-markt-oberbilker-allee-55/"
       },
       {
-        "title": "REWE｜デュッセルドルフ・Oberbilker Allee 55支店の広告",
+        "title": "REWE｜同店の週替わり広告（掲載商品は毎週更新）",
         "url": "https://www.rewe.de/angebote/duesseldorf/1478434/rewe-oberbilker-allee-55/"
       },
       {
-        "title": "REWE Bonus｜対象商品の還元",
+        "title": "ALDI SÜD｜12月23・24・31日の営業時間と例外",
+        "url": "https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-sued-oeffnungszeiten-weihnachten"
+      },
+      {
+        "title": "ALDI SÜD｜週替わり商品と販売開始日",
+        "url": "https://www.aldi-sued.de/tools/features/angebote"
+      },
+      {
+        "title": "ALDI SÜD｜スペイン産有機マンダリンの量と単価",
+        "url": "https://www.aldi-sued.de/produkt/bio-naturland-bio-mandarinen-750-g-000000000000484273"
+      },
+      {
+        "title": "ALDI SÜD｜シナモン風味のプラムの固形量と単価",
+        "url": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-pflaumen-580-ml-zimt-000000000595998001"
+      },
+      {
+        "title": "REWE｜Bonus-Aktionenの対象品と会員証",
         "url": "https://www.rewe.de/bonus/bonus-aktionen"
       },
       {
-        "title": "Lidl｜クーポンの使い方",
+        "title": "REWE｜Bonus-Couponsの有効化",
+        "url": "https://www.rewe.de/bonus/bonus-coupons"
+      },
+      {
+        "title": "REWE｜貯めた還元額の利用方法",
+        "url": "https://www.rewe.de/bonus/einloesen"
+      },
+      {
+        "title": "Lidl｜Lidl Plusの登録からクーポン利用まで",
         "url": "https://www.lidl.de/c/wie-funktioniert-lidl-plus/s10011363"
       },
       {
-        "title": "EDEKA｜支店別の営業時間・広告の探し方",
+        "title": "EDEKA｜店舗の探し方とチラシの対象店舗",
         "url": "https://www.edeka.de/services/fragen-und-antworten/"
       },
       {
-        "title": "ドイツ価格表示令｜単価の表示",
+        "title": "NRW州店舗営業時間法第4条など｜12月24日の一般の店",
+        "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
+      },
+      {
+        "title": "NRW州祝日法第2条｜年末年始の祝日",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "ドイツ価格表示令第4条｜単価表示の原則と例外",
         "url": "https://www.gesetze-im-internet.de/pangv_2022/__4.html"
       },
       {
-        "title": "ドイツ価格表示令｜値下げ時の最低価格表示と例外",
+        "title": "同第5条｜基準単位と固形量",
+        "url": "https://www.gesetze-im-internet.de/pangv_2022/__5.html"
+      },
+      {
+        "title": "同第7条｜デポジットの別表示",
+        "url": "https://www.gesetze-im-internet.de/pangv_2022/__7.html"
+      },
+      {
+        "title": "同第11条｜値下げ前の最低価格と例外",
         "url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
       }
-    ]
+    ],
+    "image_caption": "ミュンヘンのスーパーで売られていたクリスマス商品（2005年撮影）。記事の特売価格は2026年の公式情報に基づきます。",
+    "image_credit": "Mattes"
   },
   {
     "id": "L587",

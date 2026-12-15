@@ -10163,6 +10163,254 @@
         "/assets/images/living/dm-rossmann-winter-essentials-body-ingredients-768w.webp",
         "/assets/images/living/dm-rossmann-winter-essentials-body-ingredients-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kinder_Riegel_ak.jpg",
+      "author": "-donald-",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/l588-kinder-riegel.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erdbeerfeld_Gut_Birkenmoor.jpg",
+      "author": "Michael Brandtner",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "トリミング・縮小・WebPおよびJPEG変換。同一ライセンスで掲載。",
+      "files": [
+        "/assets/img/living/nrw-fruit-picking-guide.webp",
+        "/assets/img/living/nrw-fruit-picking-guide-768w.webp",
+        "/assets/img/living/nrw-fruit-picking-guide-480w.webp",
+        "/assets/img/living/nrw-fruit-picking-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2023Erdbeerplantage1.jpg",
+      "author": "Stefan Oemisch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/picking-covered-rows.webp",
+        "/assets/images/living/picking-covered-rows-768w.webp",
+        "/assets/images/living/picking-covered-rows-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%87ilek_kova.JPG",
+      "author": "Vikiçizer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/picking-strawberries.webp",
+        "/assets/images/living/picking-strawberries-768w.webp",
+        "/assets/images/living/picking-strawberries-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%87ilek_toplama.JPG",
+      "author": "Vikiçizer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/picking-strawberry-bucket.webp",
+        "/assets/images/living/picking-strawberry-bucket-768w.webp",
+        "/assets/images/living/picking-strawberry-bucket-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blueberries_(3442288145).jpg",
+      "author": "Kyle McDonald",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/picking-blueberries.webp",
+        "/assets/images/living/picking-blueberries-768w.webp",
+        "/assets/images/living/picking-blueberries-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Morello_Cherries_(11530343543).jpg",
+      "author": "Rod Waddington",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/picking-morellos.webp",
+        "/assets/images/living/picking-morellos-768w.webp",
+        "/assets/images/living/picking-morellos-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ripest_Morello_cherries.jpg",
+      "author": "Jeppestown",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/picking-morellos-ripe.webp",
+        "/assets/images/living/picking-morellos-ripe-768w.webp",
+        "/assets/images/living/picking-morellos-ripe-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blumen_zum_Selbst_schneiden.JPG",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/picking-flowers.webp",
+        "/assets/images/living/picking-flowers-768w.webp",
+        "/assets/images/living/picking-flowers-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canada_-_Ontario_Apple_picking_-_02_(4036966572).jpg",
+      "author": "McKay Savage",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/picking-apples.webp",
+        "/assets/images/living/picking-apples-768w.webp",
+        "/assets/images/living/picking-apples-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240327_xl_0602-DHL_Packstation_211,_15344_Strausberg.jpg",
+      "author": "Molgreen",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebPおよびJPEG変換。同一ライセンスで掲載。",
+      "files": [
+        "/assets/img/living/dhl-packstation-guide.webp",
+        "/assets/img/living/dhl-packstation-guide-768w.webp",
+        "/assets/img/living/dhl-packstation-guide-480w.webp",
+        "/assets/img/living/dhl-packstation-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meiningen_Bahnhof_DHL-Packstation_2026-06-26_HBP.jpg",
+      "author": "Urheber: Helge Busch-Paulick, Wikipedia",
+      "license": "CC BY-SA 3.0 DE",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/dhl-meiningen-display.webp",
+        "/assets/images/living/dhl-meiningen-display-768w.webp",
+        "/assets/images/living/dhl-meiningen-display-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parcel_Locker_in_Berlin_on_2026-05-24.jpg",
+      "author": "Shisma",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/dhl-berlin-app-only.webp",
+        "/assets/images/living/dhl-berlin-app-only-768w.webp",
+        "/assets/images/living/dhl-berlin-app-only-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Packstation_Kompakt.jpg",
+      "author": "Martin Reicher",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/dhl-kompakt-neumarkt.webp",
+        "/assets/images/living/dhl-kompakt-neumarkt-768w.webp",
+        "/assets/images/living/dhl-kompakt-neumarkt-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bottle_reverse_vending_machine,_Lidl_Heisfelderstra%C3%9Fe_(2018).jpg",
+      "author": "Donald Trung",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebPおよびJPEG変換。同一ライセンスで掲載。",
+      "files": [
+        "/assets/img/living/germany-pfand-return-guide.webp",
+        "/assets/img/living/germany-pfand-return-guide-768w.webp",
+        "/assets/img/living/germany-pfand-return-guide-480w.webp",
+        "/assets/img/living/germany-pfand-return-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sprudelkasten_(fcm).jpg",
+      "author": "Frank C. Müller, Baden-Baden",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/pfand-refillable-crate.webp",
+        "/assets/images/living/pfand-refillable-crate-768w.webp",
+        "/assets/images/living/pfand-refillable-crate-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ALDI_Leergutautomat.jpg",
+      "author": "Geoprofi Lars",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/pfand-berlin-return.webp",
+        "/assets/images/living/pfand-berlin-return-768w.webp",
+        "/assets/images/living/pfand-berlin-return-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Krefeld,_Germany_-_Bottle_reverse_vending_machine_in_Rewe.jpg",
+      "author": "Alexis Jazz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/pfand-krefeld-return.webp",
+        "/assets/images/living/pfand-krefeld-return-768w.webp",
+        "/assets/images/living/pfand-krefeld-return-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flaschenr%C3%BCckgabeautomat,_Eingabe%C3%B6ffnung,_2.jpeg",
+      "author": "Renardo la vulpo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/pfand-inlet.webp",
+        "/assets/images/living/pfand-inlet-768w.webp",
+        "/assets/images/living/pfand-inlet-480w.webp"
+      ]
     }
   ]
 }

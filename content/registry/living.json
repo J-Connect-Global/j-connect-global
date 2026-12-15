@@ -1711,14 +1711,14 @@
     "title": "ベルリン1泊2日｜分断と再統一、現代文化を歩いて知る",
     "slug": "berlin-weekend-trip",
     "category": "観光",
-    "summary": "ベルリンを、帝国、独裁、分断、再統一の記憶が重なる都市として紹介。記念碑、博物館、旧東西の街並みから、歴史との向き合い方を考える週末旅行です。",
+    "summary": "ベルリン中央駅から国会議事堂、ブランデンブルク門、追悼記念碑を経て博物館島へ。2日目はベルナウアー通りの住宅跡、壁画、クロイツベルクの市場から選びます。国会の新しい見学者入口と年末年始の休館日も紹介します。",
     "url": "/germany/ja/living/berlin-weekend-trip/",
     "markdown_path": "/content/living/berlin-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ベルリン",
       "週末旅行",
@@ -1733,52 +1733,173 @@
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/living/berlin-weekend-trip/",
     "related_articles": [
-      "munich-weekend-trip",
+      "berlin-wall-history",
       "hamburg-weekend-trip",
-      "berlin-wall-history"
+      "munich-weekend-trip"
     ],
     "official_sources": [
       {
-        "title": "BVG：運賃ゾーン",
-        "url": "https://www.bvg.de/en/subscriptions-and-tickets/tariff-zones-and-information"
+        "title": "ベルリン観光局｜中央駅の構造と政府地区（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/berlin-central-station"
       },
       {
-        "title": "BVG：観光客向け交通とBER",
-        "url": "https://www.bvg.de/en/tourists/transportation-tariff-zones"
+        "title": "ベルリン州｜中央駅南側の広場と歩道橋（都市計画資料、PDF）（2026年12月15日確認）",
+        "url": "https://www.berlin.de/sen/stadtentwicklung/_assets/planung/bebauungsplanverfahren/06_ii-201da_aenderungen_planzeichnung.pdf?ts=1752674585"
       },
       {
-        "title": "BVG：運休・エレベーター情報",
-        "url": "https://www.bvg.de/en/connections/traffic-news"
-      },
-      {
-        "title": "German Bundestag：Reichstagドーム予約",
+        "title": "ドイツ連邦議会｜ドームの登録・当日枠・閉鎖予定（2026年12月15日確認）",
         "url": "https://www.bundestag.de/en/visittheBundestag/dome/registration-245686"
       },
       {
-        "title": "Pergamonmuseum：改修と再開予定",
+        "title": "ドイツ連邦議会｜2026年11月30日からの新しい見学者入口と本人確認書類（2026年12月15日確認）",
+        "url": "https://www.bundestag.de/besuche/hinweise/aktuelles-1058424"
+      },
+      {
+        "title": "ドイツ連邦議会｜国会議事堂の建築と改修（2026年12月15日確認）",
+        "url": "https://www.bundestag.de/besuche/architektur/reichstag/geschichte"
+      },
+      {
+        "title": "ドイツ連邦議会｜議会地区を分断した壁（2026年12月15日確認）",
+        "url": "https://www.bundestag.de/besuche/architektur/reichstag/geschichte/symbol-246952"
+      },
+      {
+        "title": "ドイツ連邦議会調査局｜1990年10月3日の再統一と翌日の議会（PDF、56ページ）（2026年12月15日確認）",
+        "url": "https://www.bundestag.de/resource/blob/356574/0b87de4c6228ce5b44873ad4fc93be20/Historische-Jahres-und-Gedenktage-Auswahl-fuer-das-Jahr-2015.pdf#page=56"
+      },
+      {
+        "title": "ベルリン観光局｜ブランデンブルク門と1989年12月22日の開通（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/brandenburg-gate"
+      },
+      {
+        "title": "ベルリン観光局｜1989年11月9日の国境開放（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/berlin-wall"
+      },
+      {
+        "title": "追悼記念碑財団｜屋外と地下展示の開館日・見学時間・推奨年齢（2026年12月15日確認）",
+        "url": "https://www.stiftung-denkmal.de/en/memorials/memorial-to-the-murdered-jews-of-europe/"
+      },
+      {
+        "title": "追悼記念碑財団｜地下の「家族の部屋」と15家族の記録（PDF）（2026年12月15日確認）",
+        "url": "https://www.stiftung-denkmal.de/wp-content/uploads/StiftDenk_Holo_DE_Web.pdf"
+      },
+      {
+        "title": "ベルリン観光局｜ウンター・デン・リンデンの長さと沿道（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/unter-den-linden"
+      },
+      {
+        "title": "ベルリン観光局｜ベーベル広場と1933年の焚書（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/bebelplatz"
+      },
+      {
+        "title": "ベルリン国立博物館群｜新博物館の開館時間と入口（2026年12月15日確認）",
+        "url": "https://www.smb.museum/en/museums-institutions/neues-museum/plan-your-visit/"
+      },
+      {
+        "title": "ベルリン国立博物館群｜新博物館の入館料と日付指定券（2026年12月15日確認）",
+        "url": "https://www.smb.museum/en/museums-institutions/neues-museum/plan-your-visit/prices-tickets/"
+      },
+      {
+        "title": "ベルリン国立博物館群｜年末年始の特別開館（2026年12月15日確認）",
+        "url": "https://www.smb.museum/en/museums-institutions/neues-museum/plan-your-visit/special-opening-hours-during-public-holidays/"
+      },
+      {
+        "title": "ベルリン国立博物館群｜新博物館の戦災と修復（2026年12月15日確認）",
+        "url": "https://www.smb.museum/en/museums-institutions/neues-museum/about-us/profile/"
+      },
+      {
+        "title": "エジプト博物館・パピルスコレクション｜ネフェルティティの展示室と撮影規則（2026年12月15日確認）",
+        "url": "https://www.smb.museum/museen-einrichtungen/aegyptisches-museum-und-papyrussammlung/sammeln-forschen/bueste-der-nofretete/die-praesentation/"
+      },
+      {
+        "title": "ベルリン国立博物館群｜ペルガモン博物館の部分再開予定（2026年12月15日確認）",
         "url": "https://www.smb.museum/en/museums-institutions/pergamonmuseum/plan-your-visit/"
       },
       {
-        "title": "Staatliche Museen zu Berlin：チケット",
-        "url": "https://www.smb.museum/en/plan-your-visit/prices-tickets/"
+        "title": "ベルリンの壁財団｜記念施設の開館・交通・車いすでの見学（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/information"
       },
       {
-        "title": "Berlin.de：環境ゾーン",
-        "url": "https://www.berlin.de/en/tourism/travel-information/1760452-2862820-environmental-zone.en.html"
+        "title": "ベルリンの壁財団｜北駅の幽霊駅展（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/exhibitions/border-stations-and-ghost-stations-divided-berlin"
+      },
+      {
+        "title": "ベルリンの壁財団｜ベルナウアー通りの住宅と住民（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/historical-site/bernauer-strasse"
+      },
+      {
+        "title": "ベルリンの壁財団｜ベルナウアー通りの屋外展示（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/exhibitions/outdoor-exhibition"
+      },
+      {
+        "title": "ベルリンの壁財団｜1966年のアッカー通りとの交差点の写真（F-030994）（2026年12月15日確認）",
+        "url": "https://www.mauer-fotos.de/fotos/f-030994/"
+      },
+      {
+        "title": "ベルリンの壁財団｜イーストサイド・ギャラリーの制作と修復（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/east-side-gallery/historical-site/open-air-gallery"
+      },
+      {
+        "title": "ベルリンの壁財団｜壁画区間の行き方と案内所の休業日（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/east-side-gallery/visit/map-information"
+      },
+      {
+        "title": "ベルリン観光局｜オーバーバウム橋と国境（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/oberbaumbrucke"
+      },
+      {
+        "title": "ベルリン観光局｜クロイツベルクの屋内市場の再開（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/de/markthalle-neun"
+      },
+      {
+        "title": "マルクトハレ・ノイン｜市場の予定と最寄り駅（2026年12月15日確認）",
+        "url": "https://markthalleneun.de/"
+      },
+      {
+        "title": "ベルリン観光局｜カイザー・ヴィルヘルム記念教会の旧塔保存（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/kaiser-wilhelm-memorial-church"
+      },
+      {
+        "title": "ベルリン市交通局（BVG）｜路面電車M10の停留所と運行情報（2026年12月15日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/m10"
+      },
+      {
+        "title": "BVG｜地下鉄U5の停車駅（2026年12月15日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/u5"
+      },
+      {
+        "title": "BVG｜地下鉄U1の停車駅（2026年12月15日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/u1"
+      },
+      {
+        "title": "ベルリンSバーン｜2026年12月13日からのS3時刻表（PDF）（2026年12月15日確認）",
+        "url": "https://sbahn.berlin/fileadmin/user_upload/Linien/Regelfahrplaene/Neue_Fahrplaene/S_S3_13.12.2026.pdf"
+      },
+      {
+        "title": "BVG｜運賃区域とベルリン・ブランデンブルク空港（2026年12月15日確認）",
+        "url": "https://www.bvg.de/en/subscriptions-and-tickets/tariff-zones-and-information"
+      },
+      {
+        "title": "BVG｜片道券の料金と有効時間（2026年12月15日確認）",
+        "url": "https://www.bvg.de/en/subscriptions-and-tickets/all-tickets/single-tickets/single-ticket"
+      },
+      {
+        "title": "BVG｜24時間券の料金と同伴できる子ども（2026年12月15日確認）",
+        "url": "https://www.bvg.de/en/subscriptions-and-tickets/all-tickets/24h-tickets/24h-ticket"
+      },
+      {
+        "title": "BVG｜運行変更とエレベーターの稼働状況（2026年12月15日確認）",
+        "url": "https://www.bvg.de/en/connections/traffic-news"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-30"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "hero_image": "/assets/images/living/berlin-weekend-route.svg",
-    "hero_image_alt": "Berlin HbfからMitte主要スポットを回る週末旅行ルート図",
-    "hero_image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
-    "image_alt": "ベルリン週末旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "共和国広場から国会議事堂の石の正面とガラスのドームを望む",
+    "image_caption": "国会議事堂を西から見たところ。石柱の上にガラスのドームが重なります。写真は見学者入口の移転前の2021年撮影です。",
     "travel": {
       "regions": [
         "germany"
@@ -1789,7 +1910,9 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_credit": "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0",
+    "image": "/assets/img/living/berlin-weekend-trip.webp"
   },
   {
     "id": "T012",
@@ -2631,17 +2754,17 @@
   },
   {
     "id": "T021",
-    "title": "バート・ヴィルドゥンゲン1泊2日｜ヨーロッパ最大級の療養公園と鉱泉の町を歩く",
+    "title": "バート・ヴィルドゥンゲン1泊2日｜旧市街から鉱泉と療養公園へ",
     "slug": "bad-wildungen-weekend-trip",
     "category": "観光",
-    "summary": "北ヘッセンの保養地バート・ヴィルドゥンゲンを、丘の上の旧市街、1403年の祭壇画、鉱泉と飲泉ホール、50ヘクタールの療養公園から読む1泊2日ガイド。中世の町が保養地へ変わった道筋を歩いてたどります。",
+    "summary": "丘の上の市教会で1403年の祭壇画を見て、ブルンネンアレーを飲泉ホールまで歩きます。冬の公開時間、ゲストカード、翌日の城と森の選び方を紹介。",
     "url": "/germany/ja/living/bad-wildungen-weekend-trip/",
     "markdown_path": "/content/living/bad-wildungen-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-11-15",
-    "updated_at": "2026-11-25",
-    "last_verified": "2026-11-15",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "バート・ヴィルドゥンゲン",
       "週末旅行",
@@ -2661,44 +2784,100 @@
     ],
     "official_sources": [
       {
-        "title": "Staatsbad Bad Wildungen（公式観光・保養案内）",
-        "url": "https://www.bad-wildungen.de/"
+        "title": "ドイツ鉄道｜バート・ヴィルドゥンゲン駅の発着情報",
+        "url": "https://www.bahnhof.de/bad-wildungen/fahrplan"
       },
       {
-        "title": "Bad Wildungen 町案内パンフレット（旧市街の歴史・鉱泉・ゲストカード）",
+        "title": "北ヘッセン交通連合｜乗り継ぎと当日の交通情報",
+        "url": "https://www.nvv.de/"
+      },
+      {
+        "title": "北ヘッセン交通連合｜2026年12月13日のダイヤ改正",
+        "url": "https://www.nvv.de/presse/detail/fahrplanwechsel-im-nordhessischen-verkehrsverbund-am-13-dezember-verbesserungen-beim-bus-und-bahnangebot-bei-stabilen-ticketpreisen"
+      },
+      {
+        "title": "北ヘッセン交通連合｜市内バス1番の経路（PDF）",
+        "url": "https://www.nvv.de/api/vc-nvv-fahrplanbuch/route-pdf/175/391"
+      },
+      {
+        "title": "北ヘッセン交通連合｜公園方面への520番バス（PDF）",
+        "url": "https://www.nvv.de/api/vc-nvv-fahrplanbuch/route-pdf/175/319"
+      },
+      {
+        "title": "州立保養地バート・ヴィルドゥンゲン｜旧市街の地図と変遷（PDF）",
         "url": "https://www.edersee.com/fileadmin/Mediendatenbank_Edersee/Mediendatenbank_Edersee_Marketing/PDFs/Flyer/ImageB_BW_09___2024_fin_LR.pdf"
       },
       {
-        "title": "Kurpark Bad Wildungen パンフレット（面積・延長・散策路）",
-        "url": "https://www.edersee.com/fileadmin/Mediendatenbank_Edersee/Mediendatenbank_Edersee_Marketing/PDFs/Flyer/Kurpark-Flyer0222fin.pdf"
+        "title": "バート・ヴィルドゥンゲン市｜旧市街の建築と教会の見学",
+        "url": "https://www.bad-wildungen.de/leben/stadtfuehrungen/altstadtfuehrung/"
       },
       {
-        "title": "Hessen Kassel Heritage - Schloss Friedrichstein",
-        "url": "https://www.heritage-kassel.de/en/locations/schloss-friedrichstein"
+        "title": "教会共同体｜市教会の見学時間と礼拝",
+        "url": "https://www.ekbwe.de/wo-wir-uns-treffen"
       },
       {
-        "title": "Deutsche Digitale Bibliothek - Wildunger Altar, 1403",
-        "url": "https://www.deutsche-digitale-bibliothek.de/item/DXIBY7BJJIAGMOOGTX6VG6Y2BGSNCWOH"
+        "title": "バート・ヴィルドゥンゲン市｜市教会の建築と1403年の祭壇画",
+        "url": "https://www.bad-wildungen.de/adressen/stadtkirche-bad-wildungen/"
       },
       {
-        "title": "Nationalpark Kellerwald-Edersee",
-        "url": "https://www.nationalpark-kellerwald-edersee.de/"
+        "title": "クーアヘッセン＝ヴァルデック福音主義教会｜眼鏡の使徒（PDF、50ページ）",
+        "url": "https://www.ekkw.de/fileadmin/suchrelevant/ekkw_media/downloads/aktuell_160722_50_Insidertipps_blick.pdf"
       },
       {
-        "title": "Schneewittchendorf Bergfreiheit パンフレット",
+        "title": "バート・ヴィルドゥンゲン市｜保養地税、ゲストカードの無料・割引対象",
+        "url": "https://www.bad-wildungen.de/informieren/gaestekarte/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜15の鉱泉とゲオルク・ヴィクトーア泉の記録",
+        "url": "https://www.bad-wildungen.de/reha/heilquellen/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜飲泉ホールの歴史と館内映像",
+        "url": "https://www.bad-wildungen.de/entdecken/wandelhalle/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜鉱泉博物館の展示と保養地の発展",
+        "url": "https://www.bad-wildungen.de/entdecken/museen-kunst/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜療養公園の案内図と番号別の周回路",
+        "url": "https://www.bad-wildungen.de/entdecken/kurpark/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜保養地の楽団の演奏日と会場",
+        "url": "https://www.bad-wildungen.de/kurmusik/"
+      },
+      {
+        "title": "州立保養地バート・ヴィルドゥンゲン｜2026年12月の公開時間と特別日程（PDF、26・32ページ）",
+        "url": "https://media.canvayo.com/uploads/sites/144b6544638d8bee8cd592e0bb8c5851/2026/11/V-Flyer_12_26_105x210_32Seiten_fin_LR.pdf"
+      },
+      {
+        "title": "ヘッセン・カッセル文化財管理機構｜フリードリヒシュタイン城の展示とガイド見学",
+        "url": "https://www.heritage-kassel.de/standorte/schloss-friedrichstein"
+      },
+      {
+        "title": "エーダー湖地域観光局｜ヘレーネの泉の歴史と場所",
+        "url": "https://www.edersee.com/poi/helenenquelle"
+      },
+      {
+        "title": "エーダー湖地域観光局｜ゾンダー川とタールグラーベンの自然保護区",
+        "url": "https://www.edersee.com/poi/sondertal-und-talgraben"
+      },
+      {
+        "title": "エーダー湖地域観光局｜ヘレーネの泉を発着する4.64kmの周回路",
+        "url": "https://www.edersee.com/tour/joggen-durch-das-helenental-in-bad-wildungen"
+      },
+      {
+        "title": "州立保養地バート・ヴィルドゥンゲン｜ベルクフライハイトの鉱山と白雪姫の伝承（PDF）",
         "url": "https://www.edersee.com/fileadmin/Mediendatenbank_Edersee/Mediendatenbank_Edersee_Marketing/PDFs/Flyer/Schneewittchen-Flyer_032024_fin_LR.pdf"
-      },
-      {
-        "title": "bahnhof.de - Bad Wildungen 発着時刻",
-        "url": "https://www.bahnhof.de/bad-wildungen/fahrplan"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-15",
-      "next_review_due": "2027-03-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-03"
     },
     "image_alt": "南側から眺めたバート・ヴィルドゥンゲンの旧市街とフリードリヒシュタイン城（2017年撮影）",
     "image": "/assets/img/living/bad-wildungen-weekend-trip.webp",
@@ -2713,7 +2892,9 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_caption": "2017年8月3日に撮影された旧市街とフリードリヒシュタイン城。現在の景観と異なる場合があります。",
+    "image_credit": "Wikimedia Commons / Flodur63 / CC BY-SA 4.0"
   },
   {
     "id": "T022",

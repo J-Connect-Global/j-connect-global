@@ -1,3 +1,4 @@
+import { getTravelAtlas, renderTravelAtlas } from './travel-atlases.mjs';
 import fs from 'node:fs';
 import { imageInfo } from './image-asset-budget.mjs';
 import { headerNavigation, headerNewsLabels, headerNewsTopic, isTravelUrl } from './header-navigation.mjs';
@@ -529,7 +530,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-photo-credits">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${nationalChristmasAtlas ? '20261214-card-views' : christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
-  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) ? `\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css${nationalChristmasAtlas ? '?v=20261214-card-views' : ''}">` : ''}
+  <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) || getTravelAtlas(item.slug) ? `\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css${nationalChristmasAtlas ? '?v=20261214-card-views' : ''}">` : ''}${getTravelAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/travel-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
 ${indent(structuredData, 2)}
@@ -1204,12 +1205,17 @@ function markdownToHtml(markdown, context) {
           headingContent = `<span class="article-anchor-alias" id="${escapeAttribute(aliasId)}" aria-hidden="true"></span>${headingContent}`;
         }
       }
-      if (headingParts.mapHref) {
+      const travelStop = getTravelAtlas(context.item.slug)?.stops.find(stop => stop.anchor === headingId);
+      if (travelStop && context.item.slug === 'duesseldorf-weekend-trips') {
+        headingContent = `<span class="christmas-atlas-number travel-spot-number" aria-hidden="true">${travelStop.number}</span><span>${headingContent}</span>`;
+      }
+      const travelMapHref = headingParts.mapHref;
+      if (travelMapHref) {
         classAttribute = classAttribute
           ? classAttribute.replace(/"$/, ' article-heading-with-map"')
           : ' class="article-heading-with-map"';
         const labelId = `${headingId}-label`;
-        headingContent = `<span class="article-heading-label" id="${escapeAttribute(labelId)}">${headingContent}</span>${renderArticleMapLink(headingParts.mapHref, labelId)}`;
+        headingContent = `<span class="article-heading-label" id="${escapeAttribute(labelId)}">${headingContent}</span>${renderArticleMapLink(travelMapHref, labelId)}`;
       }
       html.push(`<h${level}${classAttribute} id="${escapeAttribute(headingId)}">${headingContent}</h${level}>`);
       index += 1;
@@ -1222,7 +1228,7 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    if (christmasCities.has(context.item.slug) && [':::market-venue-gallery', ':::cologne-venue-gallery'].includes(trimmed)) {
+    if ((christmasCities.has(context.item.slug) || context.item.slug === 'duesseldorf-weekend-trips') && [':::market-venue-gallery', ':::cologne-venue-gallery'].includes(trimmed)) {
       const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
       if (end < 0) throw new Error(`Unclosed venue gallery in ${context.item.slug}.`);
       const photos = lines.slice(index + 1, end).filter(line => line.trim()).map(line => parseInlineArticleImage(line.trim()));
@@ -1336,6 +1342,14 @@ ${indent(routes.join('\n'), 2)}
       const illustration = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
       html.push(renderMarketMap(illustration, christmasCities.get(context.item.slug)));
       index = end + 1;
+      continue;
+    }
+
+    if (trimmed === ':::travel-atlas-map') {
+      const travelAtlas = getTravelAtlas(context.item.slug);
+      if (!travelAtlas) throw new Error('Missing travel atlas: ' + context.item.slug);
+      html.push(renderTravelAtlas(travelAtlas, escapeAttribute));
+      index += 1;
       continue;
     }
 
@@ -2076,6 +2090,7 @@ function isBlockStart(lines, index) {
     || /^\s*\d+\.\s+/.test(lines[index])
     || trimmed === ':::article-info'
     || trimmed === ':::photo-gallery'
+    || trimmed === ':::travel-atlas-map'
     || /^:::(?:article-cards? |market-(?:schedule|map|faq)$)/.test(trimmed)
     || isBirdGridStart(lines, index)
     || isBreadGridStart(lines, index)

@@ -52,23 +52,27 @@ official_sources:
 
 ## 位置関係と基本ルート
 
-西へ向かえばオランダ・ベルギー、南へ向かえばモーゼルの城とワインの町々。最初の鉄道旅行なら、西の国境に近いアーヘンが手頃です。下図のように中央駅からエリーゼンブルンネンを経て大聖堂へ歩き、軽食のあと広場で折り返せます。
+デュッセルドルフから西のオランダ・ベルギー、南のモーゼル地方、さらにルクセンブルク・フランスまで。日程別の番号を選ぶと各旅行先の写真と案内へ移動できます。
 
-![アーヘン中央駅から大聖堂、旧市街、Elisenbrunnenを巡る観光案内図](/assets/images/living/aachen-day-trip-guide-map-v2.webp "アーヘン日帰りルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
+:::travel-atlas-map
 
 ## 日帰りで行く14か所
 
 翌日に疲れを残したくない日は、行きたい施設を一つ決め、散歩は帰りの時刻に合わせて伸縮させます。ハッセルトとモンシャウはとくに車向きです。
 
-- **ドイツ**　[エッセン](#エッセン-ツォルフェアアイン炭鉱) ／ [ゾーリンゲン](#ゾーリンゲン-ブルク城) ／ [ブリュール](#ブリュール-アウグストゥスブルク宮殿) ／ [クサンテン](#クサンテン-ローマ都市遺跡) ／ [アーヘン](#アーヘン-大聖堂と旧市街) ／ [ケーニヒスヴィンター](#ケーニヒスヴィンター-ドラッヘンフェルス) ／ [ミュンスター](#ミュンスター-アー湖と自然史博物館) ／ [モンシャウ](#モンシャウ-織物商の館と木組みの町)
-- **オランダ**　[フェンロー](#フェンロー-venlo) ／ [ナイメーヘン](#ナイメーヘン-nijmegen) ／ [アーネム](#アーネム-arnhem) ／ [マーストリヒト](#マーストリヒト-maastricht)
-- **ベルギー**　[ハッセルト](#ハッセルト-hasselt) ／ [ルーヴェン](#ルーヴェン-leuven)
-
 ### エッセン｜ツォルフェアアイン炭鉱
 
 赤い巻上塔を目印に第12立坑へ。旧選炭場のビジターセンターで地図を入手し、外観を歩くかRuhr Museumで炭鉱と地域の暮らしをたどる。
 
+:::market-venue-gallery
 ![エッセンのツォルフェアイン炭鉱第12立坑の入口](/assets/images/events/c023-zollverein-xii-2013.webp "エッセンのツォルフェアイン炭鉱第12立坑の入口（2013年撮影）")
+![採掘設備（2013年撮影）](/assets/images/living/weekend-travel-01-03.webp "採掘設備（2013年撮影）")
+![巻上塔と産業建築（2014年撮影）](/assets/images/living/weekend-travel-01-04.webp "巻上塔と産業建築（2014年撮影）")
+![第12立坑の裏側（2013年撮影）](/assets/images/living/weekend-travel-01-05.webp "第12立坑の裏側（2013年撮影）")
+![水路に映る旧工場](/assets/images/living/weekend-travel-01-06.webp "水路に映る旧工場")
+![石炭の展示（2026年撮影）](/assets/images/living/weekend-travel-01-07.webp "石炭の展示（2026年撮影）")
+![ビジターセンターへの赤いエスカレーター（2026年撮影）](/assets/images/living/weekend-travel-01-08.webp "ビジターセンターへの赤いエスカレーター（2026年撮影）")
+:::
 
 - **ドイツ・片道**　車 35分〜1時間。鉄道・バス 1〜1時間30分。Essen方面からトラムでZollvereinへ。
 - **おすすめの季節・子連れ**　春・秋／降雨時は博物館。広い敷地ではコークス工場まで欲張らず、第12立坑の一帯で折り返す。
@@ -79,7 +83,16 @@ official_sources:
 
 ヴッパー川沿いのUnterburgと尾根のOberburgを結ぶ小旅行。城の展示を先に見て、下の町でベルギッシェ・ヴァッフェルを休憩のおやつに。
 
+:::market-venue-gallery
 ![ゾーリンゲンのブルク城を見渡す外観](/assets/images/living/t022-solingen.webp "ゾーリンゲンのブルク城を見渡す外観（2022年撮影）")
+![城の正面（2014年撮影）](/assets/images/living/weekend-travel-02-01.webp "城の正面（2014年撮影）")
+![城の中庭（2014年撮影）](/assets/images/living/weekend-travel-02-02.webp "城の中庭（2014年撮影）")
+![石造りの回廊（2014年撮影）](/assets/images/living/weekend-travel-02-03.webp "石造りの回廊（2014年撮影）")
+![城壁の上の回廊（2014年撮影）](/assets/images/living/weekend-travel-02-04.webp "城壁の上の回廊（2014年撮影）")
+![城の入口付近](/assets/images/living/weekend-travel-02-06.webp "城の入口付近")
+![森の向こうのオーバーブルク（2021年撮影）](/assets/images/living/weekend-travel-02-09.webp "森の向こうのオーバーブルク（2021年撮影）")
+![城の木組み建築（2009年撮影）](/assets/images/living/weekend-travel-02-11.webp "城の木組み建築（2009年撮影）")
+:::
 
 - **ドイツ・片道**　車 35分〜1時間。鉄道・バス 1時間15分〜2時間。Solingen Mitteでバスに乗り換え、Burg Seilbahn下車後に上る。
 - **おすすめの季節・子連れ**　春〜秋。城内巡回路へベビーカーは持ち込めず、案内所に置ける。抱っこひも持参なら城の上側から入ると坂が短い。
@@ -90,7 +103,16 @@ official_sources:
 
 駅を出て宮殿へ。到着時に内部の見学枠を確かめ、待ち時間を庭園に。時間と体力があれば別邸Falkenlustまで並木道を歩く。
 
+:::market-venue-gallery
 ![ブリュールのアウグストゥスブルク宮殿の外観](/assets/images/living/t022-bruehl.webp "ブリュールのアウグストゥスブルク宮殿の外観")
+![花壇と宮殿庭園（2025年撮影）](/assets/images/living/weekend-travel-03-03.webp "花壇と宮殿庭園（2025年撮影）")
+![池に映る宮殿（2017年撮影）](/assets/images/living/weekend-travel-03-04.webp "池に映る宮殿（2017年撮影）")
+![雪の日の宮殿（2018年撮影）](/assets/images/living/weekend-travel-03-05.webp "雪の日の宮殿（2018年撮影）")
+![上空から見た宮殿と庭園（2019年撮影）](/assets/images/living/weekend-travel-03-06.webp "上空から見た宮殿と庭園（2019年撮影）")
+![メキシコ地区の水路。急流を下るチアパスの水しぶきが道のそばまで上がる（2019年）](/assets/images/living/new-year-trips-bruehl-02.webp "メキシコ地区の水路。急流を下るチアパスの水しぶきが道のそばまで上がる（2019年）")
+![塔の屋根が目印のファンタジー地区。広場から池の方へ下る道が見える（2019年）](/assets/images/living/new-year-trips-bruehl-03.webp "塔の屋根が目印のファンタジー地区。広場から池の方へ下る道が見える（2019年）")
+![赤い柱のあずまやを囲むチャイナタウンの広場（2019年）](/assets/images/living/new-year-trips-bruehl-04.webp "赤い柱のあずまやを囲むチャイナタウンの広場（2019年）")
+:::
 
 - **ドイツ・片道**　車 40分〜1時間15分。鉄道・バス 45分〜1時間20分。Köln経由または直通でBrühl駅。
 - **おすすめの季節・子連れ**　春末〜秋。低年齢なら宮殿前の花壇で折り返す。別邸往復と館内見学を連続させないと昼寝の時刻を守りやすい。
@@ -101,7 +123,16 @@ official_sources:
 
 復元された港の神殿を見上げてから、浴場跡を覆うローマ博物館へ。建物が点在するので入退園口と昼食を取る地点を先に決める。
 
+:::market-venue-gallery
 ![クサンテン考古学公園の復元された港の神殿](/assets/images/living/t022-xanten.webp "クサンテン考古学公園の復元された港の神殿（2009年撮影）")
+![考古学公園の石造遺物](/assets/images/living/weekend-travel-04-01.webp "考古学公園の石造遺物")
+![復元されたローマ建築（2010年撮影）](/assets/images/living/weekend-travel-04-02.webp "復元されたローマ建築（2010年撮影）")
+![上空から見た円形闘技場（2018年撮影）](/assets/images/living/weekend-travel-04-04.webp "上空から見た円形闘技場（2018年撮影）")
+![考古学公園の全景（2018年撮影）](/assets/images/living/weekend-travel-04-05.webp "考古学公園の全景（2018年撮影）")
+![大浴場跡の展示（2018年撮影）](/assets/images/living/weekend-travel-04-06.webp "大浴場跡の展示（2018年撮影）")
+![ローマ博物館の展示室（2009年撮影）](/assets/images/living/weekend-travel-04-08.webp "ローマ博物館の展示室（2009年撮影）")
+![復元された城門](/assets/images/living/weekend-travel-04-09.webp "復元された城門")
+:::
 
 - **ドイツ・片道**　車 50分〜1時間20分。鉄道・バス 1時間15分〜2時間。DuisburgからXantenへ、駅から入口は別途徒歩。
 - **おすすめの季節・子連れ**　春〜初秋。子どもと一緒なら神殿や円形闘技場を選んで歩き、雨が強ければ屋内展示を中心にする。
@@ -112,66 +143,92 @@ official_sources:
 
 大聖堂の八角形の中央空間を見て、市庁舎との間のKatschhofへ。旧市街をひと回りし、地元の焼き菓子Printenを選ぶ。
 
+:::market-venue-gallery
+![アーチの下にあるアーヘン大聖堂の両開きの青銅扉](/assets/images/living/aachen-cathedral-wolf-door-2023.webp "大聖堂西側の入口にある「狼の扉」（Wolfstür）。2023年撮影。")
+![カチホーフの南側に並ぶアーヘン大聖堂の内陣、八角堂と西の塔](/assets/images/living/aachen-katschhof-dom-summer-2008.webp "市庁舎側から見ると、異なる時代の建物が一つに連なる様子が分かります（2008年撮影）。")
+![アーヘン中央駅正面の丸時計とその上下に彫られた装飾](/assets/images/living/aachen-hbf-clock-2012.webp "入口の上を見上げると、正面の大きな時計を彫刻が取り囲んでいます（2012年撮影）。")
+![青い夕空の下で照明に浮かぶ列柱と円形の建物](/assets/images/living/aachen-elisenbrunnen-blue-hour-2019.webp "エリーゼンブルンネンの回廊。奥の丸い屋根が湯の出る場所の目印です（2019年撮影）。")
+![ミュンスター広場側から見上げたアーヘン大聖堂の八角堂と屋根](/assets/images/living/aachen-cathedral-octagon-exterior-2014.webp "八角堂を外から見ると、窓と窓の間で壁の向きが変わるのが分かります（2014年撮影）。")
+![カチホーフの北側で木立の間に見える市庁舎の階段と二つの塔](/assets/images/living/aachen-katschhof-hall-autumn-2009.webp "大聖堂側から北を向くと見える市庁舎の階段。次の写真とは反対向きです（2009年撮影）。")
+![薄茶色の生地とチョコレートをかけたものなど数種類の細長いプリンテン](/assets/images/living/aachen-printen-sample-2024.webp "アーヘンの専門店クラインのプリンテン。まずは表面を覆っていないものを選ぶと、生地の香りを比べられます（2024年撮影）。")
+:::
+
 - **ドイツ・片道**　車 50分〜1時間25分。鉄道・バス 1時間10分〜1時間40分。Aachen Hbfから旧市街まで別途徒歩。
 - **おすすめの季節・子連れ**　通年。礼拝の時間と重なったら広場や菓子店を先に回れる。短い行程で途中の休憩を入れやすい。
 - **現地予算と予約**　大人1人1日€15〜40。通常の大聖堂入場は無料。礼拝中の観光見学は不可。ガイドや宝物館を加える場合はDominformationへ。
 - **現地の目印**　Aachener Dom、Domhof 1、52062 Aachen。[施設・観光局の公式案内](https://www.aachen-tourismus.de/aachen-entdecken/details/poi/aachener-dom/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Aachener%20Dom%E3%80%81Domhof%201%E3%80%8152062%20Aachen%20%E3%83%89%E3%82%A4%E3%83%84)
 
-:::photo-gallery
-![アーチの下にあるアーヘン大聖堂の両開きの青銅扉](/assets/images/living/aachen-cathedral-wolf-door-2023.webp "大聖堂西側の入口にある「狼の扉」（Wolfstür）。2023年撮影。")
-![カチホーフの南側に並ぶアーヘン大聖堂の内陣、八角堂と西の塔](/assets/images/living/aachen-katschhof-dom-summer-2008.webp "市庁舎側から見ると、異なる時代の建物が一つに連なる様子が分かります（2008年撮影）。")
-![アーヘン中央駅正面の丸時計とその上下に彫られた装飾](/assets/images/living/aachen-hbf-clock-2012.webp "入口の上を見上げると、正面の大きな時計を彫刻が取り囲んでいます（2012年撮影）。")
-:::
-
 ### ケーニヒスヴィンター｜ドラッヘンフェルス
 
 登山鉄道で山頂側に上り、蛇行するライン川を眺める。中間駅でドラッヘンブルク城に立ち寄るなら下りの最終列車を先に決める。
+
+:::market-venue-gallery
+![展望広場から見下ろすライン川と左手のバート・ホンネフ](/assets/images/living/nrw-winter-drachenfels-01.webp "展望広場から見下ろすライン川と左手のバート・ホンネフ。眺望の参考（2022年5月）")
+![山上駅のホームと登山電車](/assets/images/living/nrw-winter-drachenfels-06.webp "山上駅のホームと登山電車（2022年5月）")
+![展望広場から見上げるドラッヘンフェルス城跡](/assets/images/living/nrw-winter-drachenfels-08.webp "展望広場から見上げるドラッヘンフェルス城跡（2025年6月）")
+![山麓駅に展示された緑と赤の蒸気機関車（2018年）](/assets/images/living/nrw-winter-drachenfels-02.webp "山麓駅に展示された緑と赤の蒸気機関車（2018年）")
+![レールの間にはしごのような歯形のレールが並ぶ（2024年）](/assets/images/living/nrw-winter-drachenfels-03.webp "レールの間にはしごのような歯形のレールが並ぶ（2024年）")
+![雪の森でカーブを描く登山鉄道の線路（2017年1月）](/assets/images/living/drachenfels-snow-railway.webp "雪の森でカーブを描く登山鉄道の線路（2017年1月）")
+![中間駅近くの緑の車両（2017年5月）](/assets/images/living/nrw-winter-drachenfels-05.webp "中間駅近くの緑の車両（2017年5月）")
+![広場と、その上に立つ城跡の位置関係（2013年）](/assets/images/living/nrw-winter-drachenfels-07.webp "広場と、その上に立つ城跡の位置関係（2013年）")
+:::
 
 - **ドイツ・片道**　車 50分〜1時間25分。鉄道・バス 1時間20分〜2時間。Bonn Hbfから市電66番などでKönigswinterへ、山麓駅まで別途徒歩。
 - **おすすめの季節・子連れ**　晴れた春〜秋。ベビーカー積載には寸法・混雑条件がある。山頂の展望を主目的にすれば、城跡までの急坂を外せる。
 - **現地予算と予約**　大人1人1日€30〜55。2026年通常運賃は登山鉄道往復が大人€14、4〜13歳€7。公式Ticketsまたは山麓駅。城の入場を含む券は別商品。
 - **現地の目印**　Drachenfelsbahn山麓駅、Drachenfelsstraße 53、Königswinter。[施設・観光局の公式案内](https://www.drachenfelsbahn.de/preise) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Drachenfelsbahn%E5%B1%B1%E9%BA%93%E9%A7%85%E3%80%81Drachenfelsstra%C3%9Fe%2053%E3%80%81K%C3%B6nigswinter%20%E3%83%89%E3%82%A4%E3%83%84)
 
-:::photo-gallery
-![展望広場から見下ろすライン川と左手のバート・ホンネフ](/assets/images/living/nrw-winter-drachenfels-01.webp "展望広場から見下ろすライン川と左手のバート・ホンネフ。眺望の参考（2022年5月）")
-![山上駅のホームと登山電車](/assets/images/living/nrw-winter-drachenfels-06.webp "山上駅のホームと登山電車（2022年5月）")
-![展望広場から見上げるドラッヘンフェルス城跡](/assets/images/living/nrw-winter-drachenfels-08.webp "展望広場から見上げるドラッヘンフェルス城跡（2025年6月）")
-:::
-
 ### ミュンスター｜アー湖と自然史博物館
 
 午前にプリンツィパルマルクトのアーケードを歩き、午後は市バスで自然史博物館へ。晴れていれば帰りにアー湖の岸を一部歩く。
+
+:::market-venue-gallery
+![動物園行きのバスに乗り換えるミュンスター中央駅](/assets/images/living/new-year-trips-muenster-02.webp "動物園・自然史博物館方面へのバスに乗り換えるミュンスター中央駅（2019年）")
+![冬のアー湖と対岸に続く並木](/assets/images/living/new-year-trips-muenster-07.webp "冬のアー湖。手前の木々の向こうに対岸の並木が続く（2018年1月）")
+![アー湖の桟橋と水面に映る夕日](/assets/images/living/new-year-trips-muenster-08.webp "アー湖の桟橋と水面に映る夕日（2008年12月30日）")
+![木陰から望むアー湖（2013年撮影）](/assets/images/living/weekend-travel-07-03.webp "木陰から望むアー湖（2013年撮影）")
+![湖畔の芝生（2010年撮影）](/assets/images/living/weekend-travel-07-04.webp "湖畔の芝生（2010年撮影）")
+![夕暮れの湖畔](/assets/images/living/weekend-travel-07-05.webp "夕暮れの湖畔")
+![アー湖に映る夕日](/assets/images/living/weekend-travel-07-06.webp "アー湖に映る夕日")
+![白い動物の輪郭をかたどった入口付近の広場（2006年）](/assets/images/living/new-year-trips-muenster-03.webp "白い動物の輪郭をかたどった入口付近の広場（2006年）")
+:::
 
 - **ドイツ・片道**　車 1時間20分〜2時間。鉄道・バス 1時間15分〜1時間50分でMünster Hbf。湖西側の博物館へはさらに市バス。
 - **おすすめの季節・子連れ**　春〜秋／雨ならプラネタリウム。湖一周を前提にせず、子どもが疲れたら西岸からバスで戻る。プラネタリウムは対象年齢と上映言語で選ぶ。
 - **現地予算と予約**　大人1人1日€20〜50。プラネタリウムの希望回は公式ショップで確保。館は工事による展示・入口の変更案内も掲載。
 - **現地の目印**　LWL-Museum für Naturkunde、Sentruper Straße 285、48161 Münster。[施設・観光局の公式案内](https://www.lwl-naturkundemuseum-muenster.de/de/mein-besuch/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LWL-Museum%20f%C3%BCr%20Naturkunde%E3%80%81Sentruper%20Stra%C3%9Fe%20285%E3%80%8148161%20M%C3%BCnster%20%E3%83%89%E3%82%A4%E3%83%84)
 
-:::photo-gallery
-![動物園行きのバスに乗り換えるミュンスター中央駅](/assets/images/living/new-year-trips-muenster-02.webp "動物園・自然史博物館方面へのバスに乗り換えるミュンスター中央駅（2019年）")
-![冬のアー湖と対岸に続く並木](/assets/images/living/new-year-trips-muenster-07.webp "冬のアー湖。手前の木々の向こうに対岸の並木が続く（2018年1月）")
-![アー湖の桟橋と水面に映る夕日](/assets/images/living/new-year-trips-muenster-08.webp "アー湖の桟橋と水面に映る夕日（2008年12月30日）")
-:::
-
 ### モンシャウ｜織物商の館と木組みの町
 
 ルール川を渡る小橋から木組みの家並みを眺め、織物商の邸宅Rotes Hausへ。館の入場時刻が合わなければ広場で昼食を先に取る。
+
+:::market-venue-gallery
+![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
+![丘の上から見下ろすモンシャウの町並み](/assets/images/living/monschau-hillside-overview-editorial-photo.webp "丘の上から見下ろすモンシャウの町並み（2025年撮影）（撮影：J-Connect編集部）")
+![モンシャウ城と旧市街](/assets/images/living/weekend-travel-08-02.webp "モンシャウ城と旧市街")
+![緑に囲まれたベレジーフの滝（2024年撮影）](/assets/images/living/weekend-travel-08-04.webp "緑に囲まれたベレジーフの滝（2024年撮影）")
+![城の下にある旧採掘坑（2018年撮影）](/assets/images/living/weekend-travel-08-05.webp "城の下にある旧採掘坑（2018年撮影）")
+:::
 
 - **ドイツ・片道**　車 1時間15分〜1時間55分。鉄道・バス 2時間30分〜3時間30分。Aachen-Rothe Erdeから急行バスでMonschau Altstadtへ。
 - **おすすめの季節・子連れ**　春〜秋／冬は街歩き。谷底の石畳と坂上の城跡では歩きやすさが違う。乳幼児連れは川沿いに絞ると休憩場所を確保しやすい。
 - **現地予算と予約**　大人1人1日€20〜40。大人€5、18歳未満は証明書提示で無料。通常シーズンは4〜11月、入場枠は正時。10人以上は事前連絡。
 - **現地の目印**　Museum Rotes Haus、Laufenstraße 10、Monschau。[施設・観光局の公式案内](https://rotes-haus-monschau.de/besucherinfos/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20Rotes%20Haus%E3%80%81Laufenstra%C3%9Fe%2010%E3%80%81Monschau%20%E3%83%89%E3%82%A4%E3%83%84)
 
-:::photo-gallery
-![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
-![丘の上から見下ろすモンシャウの町並み](/assets/images/living/monschau-hillside-overview-editorial-photo.webp "丘の上から見下ろすモンシャウの町並み（2025年撮影）（撮影：J-Connect編集部）")
-:::
-
 ### フェンロー（Venlo）
 
 駅の向かいのリンブルフ博物館で州の歴史に触れ、昼食後にMarktの市庁舎からマース河岸まで歩く。帰りの買い物は駅へ戻る途中にまとめる。
 
+:::market-venue-gallery
 ![フェンローの歴史ある市庁舎](/assets/images/living/t022-venlo.webp "フェンローの歴史ある市庁舎（2019年撮影）")
+![パラーデ通りの歴史的建物（2021年撮影）](/assets/images/living/weekend-travel-09-01.webp "パラーデ通りの歴史的建物（2021年撮影）")
+![マース川沿いの遊歩道（2015年撮影）](/assets/images/living/weekend-travel-09-02.webp "マース川沿いの遊歩道（2015年撮影）")
+![パラーデ通りの町並み](/assets/images/living/weekend-travel-09-03.webp "パラーデ通りの町並み")
+![マース川と彫刻（2022年撮影）](/assets/images/living/weekend-travel-09-04.webp "マース川と彫刻（2022年撮影）")
+![ローマー塔（2022年撮影）](/assets/images/living/weekend-travel-09-05.webp "ローマー塔（2022年撮影）")
+![緑のファサードの市庁舎（2019年撮影）](/assets/images/living/weekend-travel-09-06.webp "緑のファサードの市庁舎（2019年撮影）")
+![川沿いの広場（2018年撮影）](/assets/images/living/weekend-travel-09-07.webp "川沿いの広場（2018年撮影）")
+:::
 
 - **オランダ・片道**　車 40分～1時間。鉄道・バス 約1時間10分～1時間25分。RE13でVenloへ。
 - **おすすめの季節・子連れ**　通年。雨の日にも。昼寝や天候に合わせ、河岸の散歩だけを省ける。駅と博物館の間で長く歩かずに済む。
@@ -182,7 +239,16 @@ official_sources:
 
 Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ。川の歴史を見た後、Waalkadeから行き交う貨物船を見ると展示が実景につながる。
 
+:::market-venue-gallery
 ![ナイメーヘンのワール川に架かる橋](/assets/images/living/t022-nijmegen.webp "ナイメーヘンのワール川に架かる橋（2010年撮影）")
+![コンサートホール（2020年撮影）](/assets/images/living/weekend-travel-10-01.webp "コンサートホール（2020年撮影）")
+![グローテ・マルクト広場（2020年撮影）](/assets/images/living/weekend-travel-10-02.webp "グローテ・マルクト広場（2020年撮影）")
+![聖ステーフェンス教会（2017年撮影）](/assets/images/living/weekend-travel-10-03.webp "聖ステーフェンス教会（2017年撮影）")
+![モーレン通りのテラス（2020年撮影）](/assets/images/living/weekend-travel-10-05.webp "モーレン通りのテラス（2020年撮影）")
+![ナイメーヘン中央駅](/assets/images/living/weekend-travel-10-06.webp "ナイメーヘン中央駅")
+![クローネンブルガー公園（2018年撮影）](/assets/images/living/weekend-travel-10-07.webp "クローネンブルガー公園（2018年撮影）")
+![歴史ある旧計量所（2020年撮影）](/assets/images/living/weekend-travel-10-09.webp "歴史ある旧計量所（2020年撮影）")
+:::
 
 - **オランダ・片道**　車 1時間10分～1時間35分。鉄道・バス 1時間45分～2時間30分。Arnhemで乗換。
 - **おすすめの季節・子連れ**　春～秋。雨なら川の博物館へ。高台と川岸に高低差あり。公式案内はVeerpoortの階段の代わりにカジノ横の屋外エレベーターを案内。
@@ -193,7 +259,14 @@ Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ
 
 野外博物館でオランダ各地の家屋や農場をたどる。午前は園内図から興味のある家を二つ選び、午後は園内トラムの運行日に合わせて遠い展示へ。
 
+:::market-venue-gallery
 ![アーネムの野外博物館にあるベールタの農家](/assets/images/living/t022-arnhem.webp "アーネムの野外博物館にあるベールタの農家（2014年撮影）")
+![野外博物館の農家（2014年撮影）](/assets/images/living/weekend-travel-11-01.webp "野外博物館の農家（2014年撮影）")
+![野外博物館の商店（2014年撮影）](/assets/images/living/weekend-travel-11-02.webp "野外博物館の商店（2014年撮影）")
+![野外博物館の町並み（2024年撮影）](/assets/images/living/weekend-travel-11-03.webp "野外博物館の町並み（2024年撮影）")
+![歴史的な国境検問所の展示（2015年撮影）](/assets/images/living/weekend-travel-11-05.webp "歴史的な国境検問所の展示（2015年撮影）")
+![フェルウェの製紙水車（2014年撮影）](/assets/images/living/weekend-travel-11-07.webp "フェルウェの製紙水車（2014年撮影）")
+:::
 
 - **オランダ・片道**　車 1時間15分～1時間40分。鉄道・バス Arnhem Centraalまで1時間15分～1時間50分。園へはさらに市バス3番。
 - **おすすめの季節・子連れ**　春～秋。冬は公開範囲を確認。広い屋外施設なので歩行距離を先に決める。季節によって公園散策のみの日もあり、室内見学や乗車を当てにする前に運営暦を確認。
@@ -204,7 +277,15 @@ Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ
 
 駅前のWyck地区から聖セルファース橋を渡り、かつての教会を使ったドミニカネン書店へ。旧内陣のカフェで一息入れ、Vrijthof広場からマース河畔へ戻る。
 
+:::market-venue-gallery
 ![マーストリヒトのマース川に架かる聖セルファース橋](/assets/images/living/t022-maastricht.webp "マーストリヒトのマース川に架かる聖セルファース橋（2013年撮影）")
+![ドミニカ教会を利用した書店（2015年撮影）](/assets/images/living/weekend-travel-12-01.webp "ドミニカ教会を利用した書店（2015年撮影）")
+![マーストリヒト市庁舎（2013年撮影）](/assets/images/living/weekend-travel-12-03.webp "マーストリヒト市庁舎（2013年撮影）")
+![マース川越しに見るボンネファンテン美術館（2013年撮影）](/assets/images/living/weekend-travel-12-04.webp "マース川越しに見るボンネファンテン美術館（2013年撮影）")
+![夕暮れの聖ヤン教会と聖セルファース教会（2014年撮影）](/assets/images/living/weekend-travel-12-05.webp "夕暮れの聖ヤン教会と聖セルファース教会（2014年撮影）")
+![運河沿いの散策路（2018年撮影）](/assets/images/living/weekend-travel-12-06.webp "運河沿いの散策路（2018年撮影）")
+![ネールカンネ城（2009年撮影）](/assets/images/living/weekend-travel-12-08.webp "ネールカンネ城（2009年撮影）")
+:::
 
 - **オランダ・片道**　車 1時間15分～1時間45分。鉄道・バス 2時間30分～3時間30分。Aachen経由など。
 - **おすすめの季節・子連れ**　春・秋。冬は書店とカフェを軸に。書店と広場を中心にすると歩く距離を調整しやすい。ベビーカーなら旧市街の石畳に余裕を見ておく。
@@ -215,7 +296,16 @@ Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ
 
 日本庭園で池の鯉、滝、鐘を順に見て、昼は庭園でピクニック。午後は市中心部のGrote Marktへ。車なら庭園を最初の目的地にすると往復の市内移動を減らせる。
 
+:::market-venue-gallery
 ![ハッセルトの日本庭園](/assets/images/living/t022-hasselt.webp "ハッセルトの日本庭園（2026年撮影）")
+![日本庭園の池と新緑（2006年撮影）](/assets/images/living/weekend-travel-13-01.webp "日本庭園の池と新緑（2006年撮影）")
+![池に架かる橋（2006年撮影）](/assets/images/living/weekend-travel-13-02.webp "池に架かる橋（2006年撮影）")
+![庭園の滝（2006年撮影）](/assets/images/living/weekend-travel-13-03.webp "庭園の滝（2006年撮影）")
+![庭園の小川と芝生（2009年撮影）](/assets/images/living/weekend-travel-13-04.webp "庭園の小川と芝生（2009年撮影）")
+![庭園の散策路（2009年撮影）](/assets/images/living/weekend-travel-13-05.webp "庭園の散策路（2009年撮影）")
+![庭園の入口（2009年撮影）](/assets/images/living/weekend-travel-13-06.webp "庭園の入口（2009年撮影）")
+![春の花木（2026年撮影）](/assets/images/living/weekend-travel-13-16.webp "春の花木（2026年撮影）")
+:::
 
 - **ベルギー・片道**　車 1時間30分〜2時間。鉄道・バス 3時間45分〜4時間45分。ケルン・リエージュ経由でHasselt駅、庭園までの市内移動は別。
 - **おすすめの季節・子連れ**　桜を楽しむ春、葉の色が変わる秋。観光局は園内をベビーカー向けと案内。池の縁では手をつなぎ、ベンチを折り返し地点に。
@@ -226,7 +316,16 @@ Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ
 
 Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食後に大ベギン会院へ南下し、川を渡る小橋と赤れんがの家並みを一周する。
 
+:::market-venue-gallery
 ![ルーヴェンの大ベギン会院を流れるディル川](/assets/images/living/t022-leuven.webp "ルーヴェンの大ベギン会院を流れるディル川（2017年撮影）")
+![ベギン会院の古い家屋](/assets/images/living/weekend-travel-14-01.webp "ベギン会院の古い家屋")
+![煉瓦造りの家並み（2003年撮影）](/assets/images/living/weekend-travel-14-02.webp "煉瓦造りの家並み（2003年撮影）")
+![木組みの建物（2017年撮影）](/assets/images/living/weekend-travel-14-04.webp "木組みの建物（2017年撮影）")
+![橋のそばに建つ家（2017年撮影）](/assets/images/living/weekend-travel-14-05.webp "橋のそばに建つ家（2017年撮影）")
+![石に刻まれた装飾（2017年撮影）](/assets/images/living/weekend-travel-14-08.webp "石に刻まれた装飾（2017年撮影）")
+![石畳の路地（2015年撮影）](/assets/images/living/weekend-travel-14-10.webp "石畳の路地（2015年撮影）")
+![ディル川と家並み](/assets/images/living/weekend-travel-14-12.webp "ディル川と家並み")
+:::
 
 - **ベルギー・片道**　車 2〜2時間45分。鉄道・バス 2時間20分〜3時間40分。Liège-Guilleminsで国内ICへ乗換。
 - **おすすめの季節・子連れ**　春〜秋の散歩日和。石畳は小径車輪が揺れやすい。現在も人が暮らすため、走って遊ぶ休憩は会院の外で。
@@ -237,17 +336,20 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 城や国立公園は、町の駅から入口まで時間がかかります。初日に移動と町歩き、翌朝に予約が必要な見学を置くと、乗り遅れと入場時刻が重なるのを避けられます。
 
-- **ドイツ**　[ルール湖](#ルール湖-シュヴァメナウエル桟橋) ／ [ヴィアシェム](#ヴィアシェム-森のエルツ城) ／ [コッヘム](#コッヘム-モーゼルの城下町) ／ [ベルンカステル＝クース](#ベルンカステル-クース-モーゼルのワイン産地)
-- **オランダ**　[デ・ホーヘ・フェルウェ国立公園](#デ-ホーヘ-フェルウェ国立公園-otterlo) ／ [ユトレヒト](#ユトレヒト-utrecht) ／ [デルフト](#デルフト-delft)
-- **ベルギー**　[ブリュッセル](#ブリュッセル-bruxelles-brussel) ／ [ディナン](#ディナン-dinant) ／ [デュルビュイ](#デュルビュイ-durbuy) ／ [ゲント](#ゲント-gent)
-- **ルクセンブルク**　[ルクセンブルク市](#ルクセンブルク市-luxembourg) ／ [ヴィアンデン](#ヴィアンデン-vianden) ／ [エヒタナハと湖](#エヒタナハと湖-echternach)
-- **フランス**　[メッス](#メッス-metz)
-
 ### ルール湖｜シュヴァメナウエル桟橋
 
 初日はHeimbachの町、翌日はダム湖へ。SchwammenauelからRurbergへ船で渡り、対岸で散策する場合は戻りの船がある日を選ぶ。
 
+:::market-venue-gallery
 ![シュヴァメナウエル桟橋に停泊するルール湖の遊覧船](/assets/images/living/t022-rursee.webp "シュヴァメナウエル桟橋に停泊するルール湖の遊覧船（2021年撮影）")
+![水位が低い時のエシャウエル浜（2018年撮影）](/assets/images/living/weekend-travel-15-01.webp "水位が低い時のエシャウエル浜（2018年撮影）")
+![湖面のヨットと山並み（2010年撮影）](/assets/images/living/weekend-travel-15-04.webp "湖面のヨットと山並み（2010年撮影）")
+![湖を進む遊覧船（2009年撮影）](/assets/images/living/weekend-travel-15-05.webp "湖を進む遊覧船（2009年撮影）")
+![秋のルール湖（2011年撮影）](/assets/images/living/weekend-travel-15-06.webp "秋のルール湖（2011年撮影）")
+![シュミットの展望地から見た湖（2019年撮影）](/assets/images/living/weekend-travel-15-09.webp "シュミットの展望地から見た湖（2019年撮影）")
+![シュヴァメナウエルの水力発電所（2013年撮影）](/assets/images/living/weekend-travel-15-10.webp "シュヴァメナウエルの水力発電所（2013年撮影）")
+![緑に覆われた半島を囲むルール湖。眺望の参考（2021年5月）](/assets/images/living/eifel-hirschley-lake.webp "緑に覆われた半島を囲むルール湖。眺望の参考（2021年5月）")
+:::
 
 - **ドイツ・片道**　車 1時間25分〜2時間。鉄道・バス 2時間45分〜4時間。DürenからHeimbachへ、桟橋まで季節バスなどを接続。
 - **おすすめの季節・子連れ**　遊覧船運航期の晩春〜初秋。幼児連れは岸に上がらず往復する案も。風が強いデッキでは防寒着、下船時には桟橋と陸の段差を確認。
@@ -258,7 +360,16 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 到着日はモーゼル川沿いに泊まり、翌朝に森の谷に立つ城へ。駐車場から城の全景が見える道と城内見学を組み合わせる。
 
+:::market-venue-gallery
 ![森に囲まれたエルツ城](/assets/images/living/t022-eltz.webp "森に囲まれたエルツ城（2016年撮影）")
+![森に残るトルツエルツ城跡](/assets/images/living/weekend-travel-16-01.webp "森に残るトルツエルツ城跡")
+![秋の森のエルツ城（2013年撮影）](/assets/images/living/weekend-travel-16-02.webp "秋の森のエルツ城（2013年撮影）")
+![谷の向こうから見た城](/assets/images/living/weekend-travel-16-03.webp "谷の向こうから見た城")
+![早朝のエルツ城（2017年撮影）](/assets/images/living/weekend-travel-16-04.webp "早朝のエルツ城（2017年撮影）")
+![城へ向かう道（2020年撮影）](/assets/images/living/weekend-travel-16-06.webp "城へ向かう道（2020年撮影）")
+![城の石垣と森（2022年撮影）](/assets/images/living/weekend-travel-16-07.webp "城の石垣と森（2022年撮影）")
+![ハイキングコースからの眺め（2024年撮影）](/assets/images/living/weekend-travel-16-08.webp "ハイキングコースからの眺め（2024年撮影）")
+:::
 
 - **ドイツ・片道**　車 1時間40分〜2時間20分＋駐車場から徒歩。鉄道・バス 3〜4時間30分。Koblenz・Hatzenport経由、運行日に365番バスで城の駐車場へ。城門までは別。
 - **おすすめの季節・子連れ**　春の開城後〜秋。城内は階段が続く。歩き始めの子には抱っこひもが便利。森の往復を短くしたい人はシャトル運行を確認。
@@ -269,23 +380,35 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日は橋を渡って対岸からライヒスブルク城と川を一枚の景色に。翌日はMarktplatzから城へ歩き、ガイド見学の後に旧市街で昼食。
 
+:::market-venue-gallery
+![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（2025年撮影）（撮影：J-Connect編集部）")
+![コッヘム旧市街の木組み家屋と教会の塔](/assets/images/living/cochem-old-town-timber-editorial-photo.webp "コッヘム旧市街の木組み家屋と教会の塔（2025年撮影）（撮影：J-Connect編集部）")
+![ライヒスブルク城を見上げる花壇と石垣](/assets/images/living/cochem-reichsburg-garden-editorial-photo.webp "ライヒスブルク城を見上げる花壇と石垣（2025年撮影）（撮影：J-Connect編集部）")
+![モーゼル川とコッヘムの家並み、斜面のぶどう畑](/assets/images/living/cochem-moselle-vineyard-town-editorial-photo.webp "モーゼル川とコッヘムの家並み、斜面のぶどう畑（2025年撮影）（撮影：J-Connect編集部）")
+![ライヒスブルク城から望む川と町](/assets/images/living/weekend-travel-17-01.webp "ライヒスブルク城から望む川と町")
+![コッヘム旧市街の路地（2011年撮影）](/assets/images/living/weekend-travel-17-02.webp "コッヘム旧市街の路地（2011年撮影）")
+![モーゼル川越しの城（2024年撮影）](/assets/images/living/weekend-travel-17-04.webp "モーゼル川越しの城（2024年撮影）")
+![コッヘムのマルクト広場](/assets/images/living/weekend-travel-17-09.webp "コッヘムのマルクト広場")
+:::
+
 - **ドイツ・片道**　車 1時間45分〜2時間30分。鉄道・バス 2時間15分〜3時間20分。Koblenzでモーゼル川沿いの列車に乗り換えCochem駅へ。
 - **おすすめの季節・子連れ**　晩春／ブドウ畑の色づく秋。城へは坂道。季節運行の701番シャトルを使う場合は、幼児が歩ける残りの距離と帰りの便を確認する。
 - **現地予算と予約**　大人1人1日€25〜55。通常の城内ガイドは約40分、予約不要。大人は2026年€10、2027年€12。冬季・催事日は最終見学時刻や実施言語を確認。
 - **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
 
-:::photo-gallery
-![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（2025年撮影）（撮影：J-Connect編集部）")
-![コッヘム旧市街の木組み家屋と教会の塔](/assets/images/living/cochem-old-town-timber-editorial-photo.webp "コッヘム旧市街の木組み家屋と教会の塔（2025年撮影）（撮影：J-Connect編集部）")
-![ライヒスブルク城を見上げる花壇と石垣](/assets/images/living/cochem-reichsburg-garden-editorial-photo.webp "ライヒスブルク城を見上げる花壇と石垣（2025年撮影）（撮影：J-Connect編集部）")
-![モーゼル川とコッヘムの家並み、斜面のぶどう畑](/assets/images/living/cochem-moselle-vineyard-town-editorial-photo.webp "モーゼル川とコッヘムの家並み、斜面のぶどう畑（2025年撮影）（撮影：J-Connect編集部）")
-:::
-
 ### ベルンカステル＝クース｜モーゼルのワイン産地
 
 初日はBernkastelのMarktplatzで木組みの町並みを見て、橋を渡りKuesのワインを味わう。翌朝は川岸からブドウ畑の斜面を眺める。
 
+:::market-venue-gallery
 ![ベルンカステル＝クースの歴史的なマルクト広場](/assets/images/living/t022-bernkas.webp "ベルンカステル＝クースの歴史的なマルクト広場（2022年撮影）")
+![聖ミヒャエル教会の塔（2023年撮影）](/assets/images/living/weekend-travel-18-01.webp "聖ミヒャエル教会の塔（2023年撮影）")
+![上空から見たモーゼル川の蛇行（2025年撮影）](/assets/images/living/weekend-travel-18-03.webp "上空から見たモーゼル川の蛇行（2025年撮影）")
+![マルクト広場の木組み家屋（2017年撮影）](/assets/images/living/weekend-travel-18-04.webp "マルクト広場の木組み家屋（2017年撮影）")
+![モーゼル川を行く船（2018年撮影）](/assets/images/living/weekend-travel-18-05.webp "モーゼル川を行く船（2018年撮影）")
+![対岸から見たベルンカステル（2019年撮影）](/assets/images/living/weekend-travel-18-07.webp "対岸から見たベルンカステル（2019年撮影）")
+![丘から見下ろす町並み（2018年撮影）](/assets/images/living/weekend-travel-18-09.webp "丘から見下ろす町並み（2018年撮影）")
+:::
 
 - **ドイツ・片道**　車 2〜2時間45分。鉄道・バス 3時間45分〜5時間。Koblenz経由Wittlich Hbf下車、路線バスで川沿いの町へ。
 - **おすすめの季節・子連れ**　初夏／収穫期の秋。ベビーカーなら急な畑道を外し、両岸を橋でつなぐ散歩に。試飲は運転しない夕方に組み込む。
@@ -296,7 +419,13 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日はオッテルローに荷物を置き、園内の白い自転車で森とヒースの景色をめぐる。翌日はクレラー＝ミュラー美術館を主目的にし、入園日数と美術館券の組み合わせを予約前に比較。
 
+:::market-venue-gallery
 ![デ・ホーヘ・フェルウェ国立公園の砂地とデ・ウェット将軍像](/assets/images/living/t022-veluwe.webp "デ・ホーヘ・フェルウェ国立公園の砂地とデ・ウェット将軍像（2009年撮影）")
+![ホーンデルロー側の入口（2011年撮影）](/assets/images/living/weekend-travel-19-01.webp "ホーンデルロー側の入口（2011年撮影）")
+![国立公園の池（2007年撮影）](/assets/images/living/weekend-travel-19-03.webp "国立公園の池（2007年撮影）")
+![狩猟館ヒューバートゥスロット（2003年撮影）](/assets/images/living/weekend-travel-19-04.webp "狩猟館ヒューバートゥスロット（2003年撮影）")
+![ミュゼオンダーの樹木展示（2012年撮影）](/assets/images/living/weekend-travel-19-05.webp "ミュゼオンダーの樹木展示（2012年撮影）")
+:::
 
 - **オランダ・片道**　車 1時間30分～2時間。鉄道・バス オッテルロー入口まで2時間15分～3時間。Arnhemでバスに乗換、Ingang Otterloを検索。
 - **おすすめの季節・子連れ**　初夏・夏の終わり。風の弱い日。子供用自転車は補助輪なし。後部チャイルドシート付きもある。長距離をこげない場合は園内中心部と地下の自然展示Museonderに絞る。
@@ -307,47 +436,72 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日はOudegracht沿いを歩き、橋の上から道路と水面の二層に分かれた街を観察。翌日は中央駅からMaliebaan行き列車の時刻を合わせ、博物館の駅に列車で入る。
 
+:::market-venue-gallery
+![ユトレヒトの運河沿いにある水辺の低いテラスと建物](/assets/images/living/utrecht-oudegracht-canal-editorial-photo.webp "ユトレヒトの旧運河オウデグラハト（2026年撮影）（撮影：J-Connect編集部）")
+![夜のドム教会と広場](/assets/images/living/weekend-travel-20-02.webp "夜のドム教会と広場")
+![オウデグラハト沿いの歴史的建物（2010年撮影）](/assets/images/living/weekend-travel-20-06.webp "オウデグラハト沿いの歴史的建物（2010年撮影）")
+![ユトレヒトの街並み（2008年撮影）](/assets/images/living/weekend-travel-20-07.webp "ユトレヒトの街並み（2008年撮影）")
+![鉄道博物館の入口（2010年撮影）](/assets/images/living/weekend-travel-20-08.webp "鉄道博物館の入口（2010年撮影）")
+![高台から望む市街（2015年撮影）](/assets/images/living/weekend-travel-20-09.webp "高台から望む市街（2015年撮影）")
+:::
+
 - **オランダ・片道**　車 1時間50分～2時間30分。鉄道・バス 1時間50分～2時間20分。Utrecht Centraalへ国際列車。
 - **おすすめの季節・子連れ**　通年。雨なら鉄道博物館の日を先に。運河沿いの低いテラスには階段があるため、ベビーカーは上段の通りを基本に。博物館への直通列車が合わなければ市バスも選べる。
 - **現地予算と予約**　大人1人1日€25～60。博物館公式のTicketsへ。中央駅からの列車はNSで別途乗車券と時刻を確認。
 - **現地の目印**　Spoorwegmuseum, Maliebaanstation 16, Utrecht。[施設・観光局の公式案内](https://www.spoorwegmuseum.nl/en/visit/visitor-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Spoorwegmuseum%2C%20Maliebaanstation%2016%2C%20Utrecht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
-![ユトレヒトの運河沿いにある水辺の低いテラスと建物](/assets/images/living/utrecht-oudegracht-canal-editorial-photo.webp "ユトレヒトの旧運河オウデグラハト（2026年撮影）（撮影：J-Connect編集部）")
-
 ### デルフト（Delft）
 
 初日はMarktと旧市街の運河を巡り、翌日は中心部の南にあるRoyal Delftへ。街中の土産店で見た青い模様と工房の絵付けを見比べる。
+
+:::market-venue-gallery
+![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（2026年撮影）（撮影：J-Connect編集部）")
+![デルフトのマルクト広場と市庁舎](/assets/images/living/delft-markt-stadhuis-editorial-photo.webp "デルフトのマルクト広場と市庁舎（2026年撮影）（撮影：J-Connect編集部）")
+![デルフトの街路から望む旧教会の塔](/assets/images/living/delft-oude-kerk-street-editorial-photo.webp "デルフトの街路から望む旧教会の塔（2026年撮影）（撮影：J-Connect編集部）")
+![デルフトの運河（2019年撮影）](/assets/images/living/weekend-travel-21-01.webp "デルフトの運河（2019年撮影）")
+![新教会から旧教会を望む（2015年撮影）](/assets/images/living/weekend-travel-21-03.webp "新教会から旧教会を望む（2015年撮影）")
+![デルフト焼のバイオリン（2021年撮影）](/assets/images/living/weekend-travel-21-04.webp "デルフト焼のバイオリン（2021年撮影）")
+![東から見た夕暮れの街（2014年撮影）](/assets/images/living/weekend-travel-21-05.webp "東から見た夕暮れの街（2014年撮影）")
+:::
 
 - **オランダ・片道**　車 2時間40分～3時間30分。鉄道・バス 3時間10分～4時間。Utrecht Centraalで乗換。
 - **おすすめの季節・子連れ**　春～秋。工房見学は通年向き。絵付け体験を組み込むなら年齢条件と所要時間を予約画面で確認。駅から工房まではトラムやバスを使い、帰り道で歩く距離を減らせる。
 - **現地予算と予約**　大人1人1日€25～55。公式Book your ticketから購入。通常の見学は大人€17.50。体験は別枠で空きと料金を確認。
 - **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
-:::photo-gallery
-![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（2026年撮影）（撮影：J-Connect編集部）")
-![デルフトのマルクト広場と市庁舎](/assets/images/living/delft-markt-stadhuis-editorial-photo.webp "デルフトのマルクト広場と市庁舎（2026年撮影）（撮影：J-Connect編集部）")
-![デルフトの街路から望む旧教会の塔](/assets/images/living/delft-oude-kerk-street-editorial-photo.webp "デルフトの街路から望む旧教会の塔（2026年撮影）（撮影：J-Connect編集部）")
-:::
-
 ### ブリュッセル（Bruxelles / Brussel）
 
 初日はMidiからCentralへ移動し、グランプラスと屋根付きのサンチュベール・ギャラリーを歩く。翌朝は観光局の漫画壁画ルートを開き、中心部で好きな絵を3枚選んで巡る。
+
+:::market-venue-gallery
+![ブリュッセルのグランプラスの歴史的建物](/assets/images/living/brussels-grand-place-editorial-photo.webp "ブリュッセルの中央広場グランプラス（2025年撮影）（撮影：J-Connect編集部）")
+![サブロン地区のゴシック様式の教会と整えられた花壇](/assets/images/living/brussels-sablon-church-garden-editorial-photo.webp "ブリュッセルのサブロン地区にある教会と庭園（2025年撮影）（撮影：J-Connect編集部）")
+![グランプラスの市庁舎（2015年撮影）](/assets/images/living/weekend-travel-22-02.webp "グランプラスの市庁舎（2015年撮影）")
+![ブラバント公爵の館（2016年撮影）](/assets/images/living/weekend-travel-22-03.webp "ブラバント公爵の館（2016年撮影）")
+![ギルドハウスの装飾（2021年撮影）](/assets/images/living/weekend-travel-22-04.webp "ギルドハウスの装飾（2021年撮影）")
+![グランプラスの全景（2018年撮影）](/assets/images/living/weekend-travel-22-05.webp "グランプラスの全景（2018年撮影）")
+![青い夕空の下のグランプラス（2018年撮影）](/assets/images/living/weekend-travel-22-08.webp "青い夕空の下のグランプラス（2018年撮影）")
+![花の絨毯が広がる広場（2010年撮影）](/assets/images/living/weekend-travel-22-09.webp "花の絨毯が広がる広場（2010年撮影）")
+:::
 
 - **ベルギー・片道**　車 2時間30分〜3時間30分。鉄道・バス 2時間25分〜3時間40分。Eurostar直通またはアーヘン乗換でBruxelles-Midiへ。
 - **おすすめの季節・子連れ**　通年。雨の時期は回廊を組み込む。幼児連れなら壁画を探す区間を短くして広場で休憩。南駅（Midi）と中央駅（Central）は別駅なので帰路の乗車駅を確認。
 - **現地予算と予約**　大人1人1日€25〜55。広場と屋外の漫画壁画巡りは予約不要。国際列車は行き帰りを日付指定で検索する。
 - **現地の目印**　グランプラス、Grand-Place, 1000 Bruxelles。[施設・観光局の公式案内](https://www.visit.brussels/en/visitors/plan-your-trip/comic-strip-trail/comic-strip-trail-historical-centre) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B9%E3%80%81Grand-Place%2C%201000%20Bruxelles%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
-:::photo-gallery
-![ブリュッセルのグランプラスの歴史的建物](/assets/images/living/brussels-grand-place-editorial-photo.webp "ブリュッセルの中央広場グランプラス（2025年撮影）（撮影：J-Connect編集部）")
-![サブロン地区のゴシック様式の教会と整えられた花壇](/assets/images/living/brussels-sablon-church-garden-editorial-photo.webp "ブリュッセルのサブロン地区にある教会と庭園（2025年撮影）（撮影：J-Connect編集部）")
-:::
-
 ### ディナン（Dinant）
 
 駅側の川岸から、教会と崖上の要塞を一枚に収める。シャルル・ド・ゴール橋を渡って翌朝に要塞へ。船も目当てなら、運航日に限りクルーズ付き券が選べる。
 
+:::market-venue-gallery
 ![城塞から見下ろすムーズ川沿いのディナン](/assets/images/living/t022-dinant.webp "城塞から見下ろすムーズ川沿いのディナン（2017年撮影）")
+![緑の丘から見たディナン（2013年撮影）](/assets/images/living/weekend-travel-23-01.webp "緑の丘から見たディナン（2013年撮影）")
+![谷と川沿いの町（2013年撮影）](/assets/images/living/weekend-travel-23-02.webp "谷と川沿いの町（2013年撮影）")
+![ライトアップされたディナンの城塞（2016年撮影）](/assets/images/living/weekend-travel-23-04.webp "ライトアップされたディナンの城塞（2016年撮影）")
+![ディナンゆかりのサクソフォン（2013年撮影）](/assets/images/living/weekend-travel-23-05.webp "ディナンゆかりのサクソフォン（2013年撮影）")
+![歴史的建物の装飾（2019年撮影）](/assets/images/living/weekend-travel-23-07.webp "歴史的建物の装飾（2019年撮影）")
+![ムーズ川越しの教会と城塞（2024年撮影）](/assets/images/living/weekend-travel-23-08.webp "ムーズ川越しの教会と城塞（2024年撮影）")
+:::
 
 - **ベルギー・片道**　車 2時間30分〜3時間30分。鉄道・バス 4時間15分〜5時間30分。Liège-Guillemins、Namurで乗換。
 - **おすすめの季節・子連れ**　春〜初秋。川辺と展望を楽しめる晴天日。要塞の見学は公式目安約90分。階段を避けたい日は山上の駐車場を起点にし、内部の段差も先に問い合わせる。
@@ -358,7 +512,16 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日はウルト川の橋を渡り、対岸から城の外観を眺め、石造りの旧市街で夕食。翌日は川沿いのトピアリー庭園で動物の形をした植木を探す。
 
+:::market-venue-gallery
 ![デュルビュイの旧レコレ修道院](/assets/images/living/t022-durbuy.webp "デュルビュイの旧レコレ修道院（2026年撮影）")
+![森の散策路（2011年撮影）](/assets/images/living/weekend-travel-24-01.webp "森の散策路（2011年撮影）")
+![旧市街の石造りの路地（2018年撮影）](/assets/images/living/weekend-travel-24-02.webp "旧市街の石造りの路地（2018年撮影）")
+![夕暮れの城と旧市街（2021年撮影）](/assets/images/living/weekend-travel-24-04.webp "夕暮れの城と旧市街（2021年撮影）")
+![町の石灰岩の崖（2017年撮影）](/assets/images/living/weekend-travel-24-05.webp "町の石灰岩の崖（2017年撮影）")
+![花が飾られた旧市街（2017年撮影）](/assets/images/living/weekend-travel-24-07.webp "花が飾られた旧市街（2017年撮影）")
+![デュルビュイ城の外観（2017年撮影）](/assets/images/living/weekend-travel-24-08.webp "デュルビュイ城の外観（2017年撮影）")
+![修道院と教会、城の眺め（2026年撮影）](/assets/images/living/weekend-travel-24-12.webp "修道院と教会、城の眺め（2026年撮影）")
+:::
 
 - **ベルギー・片道**　車 2〜2時間45分。鉄道・バス 4時間45分〜6時間。リエージュからBarvauxへ。駅から旧市街はバスの接続を確認し、合わなければタクシーを手配。
 - **おすすめの季節・子連れ**　庭園の緑が映える晩春〜秋。庭園は約1時間で回れ、ピクニック可。旧市街の石畳で長時間ベビーカーを押さずに済むよう庭園で昼休憩を。
@@ -369,7 +532,13 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 到着日はKorenleiから水越しにGrasleiの商館を眺め、Sint-Michielsbrugで夜景を待つ。翌朝は北へ歩き、フランドル伯居城の見学から始める。
 
+:::market-venue-gallery
 ![ゲントのグラスレイに並ぶ歴史的な商館](/assets/images/living/t022-gent.webp "ゲントのグラスレイに並ぶ歴史的な商館（2017年撮影）")
+![聖ミカエル橋と教会（2024年撮影）](/assets/images/living/weekend-travel-25-01.webp "聖ミカエル橋と教会（2024年撮影）")
+![高台から見たゲントの町並み](/assets/images/living/weekend-travel-25-02.webp "高台から見たゲントの町並み")
+![川沿いの歴史的建物（2017年撮影）](/assets/images/living/weekend-travel-25-03.webp "川沿いの歴史的建物（2017年撮影）")
+![ゲントの運河と花（2011年撮影）](/assets/images/living/weekend-travel-25-05.webp "ゲントの運河と花（2011年撮影）")
+:::
 
 - **ベルギー・片道**　車 2時間45分〜3時間45分。鉄道・バス 3〜4時間30分。Bruxelles-MidiからICでGent-Sint-Pietersへ。旧市街はさらに公共交通で移動。
 - **おすすめの季節・子連れ**　春〜秋。夕暮れの川岸を歩くなら夏。城内部の階段を避けたい場合は橋から濠と城壁を見て、川沿いの散歩を長めに。車で中心部へ入る場合は観光局ページの低排出ゾーン案内を確認。
@@ -380,7 +549,16 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日は上の街を拠点に、ギヨーム2世広場からコルニッシュの遊歩道へ。翌日はボックの地下要塞を見学すると、前日に上から眺めた谷を今度は岩の窓越しに見渡せる。
 
+:::market-venue-gallery
 ![コルニッシュから見下ろすルクセンブルク市のグルント地区](/assets/images/living/t022-lux.webp "コルニッシュから見下ろすルクセンブルク市のグルント地区（2017年撮影）")
+![城壁沿いの石段（2015年撮影）](/assets/images/living/weekend-travel-26-05.webp "城壁沿いの石段（2015年撮影）")
+![旧市街の石畳の路地（2015年撮影）](/assets/images/living/weekend-travel-26-06.webp "旧市街の石畳の路地（2015年撮影）")
+![石造りの城壁（2015年撮影）](/assets/images/living/weekend-travel-26-07.webp "石造りの城壁（2015年撮影）")
+![城壁沿いの散策路（2015年撮影）](/assets/images/living/weekend-travel-26-08.webp "城壁沿いの散策路（2015年撮影）")
+![緑地にある噴水（2015年撮影）](/assets/images/living/weekend-travel-26-10.webp "緑地にある噴水（2015年撮影）")
+![ルクセンブルク市庁舎](/assets/images/living/weekend-travel-26-11.webp "ルクセンブルク市庁舎")
+![城壁とグルント地区の眺め（2026年撮影）](/assets/images/living/weekend-travel-26-13.webp "城壁とグルント地区の眺め（2026年撮影）")
+:::
 
 - **ルクセンブルク・片道**　車 2時間30分〜3時間。鉄道・バス 4〜5時間（コブレンツ・トリーア方面経由）。
 - **おすすめの季節・子連れ**　春・秋。城壁から谷を眺める散歩に。地下には狭いらせん階段がある。ベビーカーで回る日は地上の展望散歩を選び、谷底へ歩いて下りる行程は別に組む。
@@ -391,7 +569,10 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日はウール川の橋から尾根に建つ城の全景を見て、川辺に泊まる。翌朝は坂を上って城内へ。上りの時間を先に確保すると、見学後は川辺まで下るだけで昼食に戻れる。
 
+:::market-venue-gallery
 ![ヴィアンデン城とその麓の町](/assets/images/living/t022-vianden.webp "ヴィアンデン城とその麓の町（2023年撮影）")
+![丘の上に立つヴィアンデン城（2019年撮影）](/assets/images/living/weekend-travel-27-01.webp "丘の上に立つヴィアンデン城（2019年撮影）")
+:::
 
 - **ルクセンブルク・片道**　車 2〜2時間45分。鉄道・バス 6〜7時間（リエージュ、エテルブリュック経由。終区間はバス）。
 - **おすすめの季節・子連れ**　春〜秋。川岸から城を見上げる景色に。城までの上りと館内の階段を考慮し、乳幼児連れなら抱っこひもを用意。橋付近で待つ家族とも合流しやすい。
@@ -402,7 +583,16 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日は市街の広場と修道院界隈を散策。翌日は湖に移り、ガロ・ローマ時代のヴィラ跡から湖畔の遊歩道へ。対岸の冒険遊び場を折り返し候補にすれば、歩く距離を当日調整できる。
 
+:::market-venue-gallery
 ![エヒタナハ湖と水面に映る周囲の景色](/assets/images/living/t022-echter.webp "エヒタナハ湖と水面に映る周囲の景色（2011年撮影）")
+![エヒタナハの町並み（2026年撮影）](/assets/images/living/weekend-travel-28-02.webp "エヒタナハの町並み（2026年撮影）")
+![木立と夕空（2026年撮影）](/assets/images/living/weekend-travel-28-03.webp "木立と夕空（2026年撮影）")
+![博物館の壁画展示（2026年撮影）](/assets/images/living/weekend-travel-28-04.webp "博物館の壁画展示（2026年撮影）")
+![歴史的建物のファサード（2026年撮影）](/assets/images/living/weekend-travel-28-05.webp "歴史的建物のファサード（2026年撮影）")
+![エヒタナハ市庁舎（2016年撮影）](/assets/images/living/weekend-travel-28-06.webp "エヒタナハ市庁舎（2016年撮影）")
+![石造りのアーチと窓（2014年撮影）](/assets/images/living/weekend-travel-28-07.webp "石造りのアーチと窓（2014年撮影）")
+![博物館の兜の展示（2014年撮影）](/assets/images/living/weekend-travel-28-08.webp "博物館の兜の展示（2014年撮影）")
+:::
 
 - **ルクセンブルク・片道**　車 2〜2時間30分。鉄道・バス 5〜6時間（トリーア、ヴァッサービリヒ経由、バスで市街へ。湖までは別途移動）。
 - **おすすめの季節・子連れ**　晩春〜初秋。湖畔で半日過ごせる時期。湖と森のハイキングを同日に詰めず、乳幼児連れは湖岸を優先。遊び場には年齢の違う子が遊べる設備がある。
@@ -413,7 +603,16 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 列車なら駅の南側にあるポンピドゥー・センター・メッスを到着日に。翌朝は駅の北側へ向かい、サンテティエンヌ大聖堂のステンドグラスを見てモーゼル川畔まで歩く。
 
+:::market-venue-gallery
 ![メッスのモーゼル川沿いに建つテンプル・ヌフ](/assets/images/living/t022-metz.webp "メッスのモーゼル川沿いに建つテンプル・ヌフ（2015年撮影）")
+![サンテティエンヌ大聖堂の扉](/assets/images/living/weekend-travel-29-01.webp "サンテティエンヌ大聖堂の扉")
+![庭園と帝政地区の建築](/assets/images/living/weekend-travel-29-02.webp "庭園と帝政地区の建築")
+![メッス市庁舎（2013年撮影）](/assets/images/living/weekend-travel-29-03.webp "メッス市庁舎（2013年撮影）")
+![夕暮れの旧兵器庫](/assets/images/living/weekend-travel-29-06.webp "夕暮れの旧兵器庫")
+![噴水のある広場](/assets/images/living/weekend-travel-29-07.webp "噴水のある広場")
+![川越しに見るメッスの町並み](/assets/images/living/weekend-travel-29-08.webp "川越しに見るメッスの町並み")
+![セイユ川沿いの緑](/assets/images/living/weekend-travel-29-10.webp "セイユ川沿いの緑")
+:::
 
 - **フランス・片道**　車 3〜4時間。鉄道・バス 5時間45分〜7時間（ストラスブール経由などでMetz Villeへ）。
 - **おすすめの季節・子連れ**　通年。雨の週末にも駅近くで美術鑑賞。美術館と旧市街を丸一日で往復せず駅の南北で日を分けると、昼寝や雨に合わせやすい。
@@ -424,15 +623,15 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 遠方でも同じ町に2泊すれば、丸一日を移動なしで使えます。真ん中の日に美術館や運河を組み、最終日は駅へ戻りやすい範囲に絞ります。
 
-- **オランダ**　[ハールレム](#ハールレム-haarlem)
-- **ベルギー**　[ブルージュ](#ブルージュ-brugge)
-- **フランス**　[ナンシー](#ナンシー-nancy) ／ [ストラスブール](#ストラスブール-strasbourg)
-
 ### ハールレム（Haarlem）
 
 初日はGrote Marktとスパールネ川沿い。中日はZandvoort方面への列車で砂浜へ、最終日は川沿いのテイラーズ博物館で化石や科学機器を見てから帰る。海辺の日と博物館の日は天候で交換できる。
 
+:::market-venue-gallery
 ![ハールレムのグローテ・マルクト広場](/assets/images/living/t022-haarlem.webp "ハールレムのグローテ・マルクト広場（2006年撮影）")
+![ハールレムの水辺に停泊する船（2014年撮影）](/assets/images/living/weekend-travel-30-02.webp "ハールレムの水辺に停泊する船（2014年撮影）")
+![デ・プレッテライの外観（2025年撮影）](/assets/images/living/weekend-travel-30-03.webp "デ・プレッテライの外観（2025年撮影）")
+:::
 
 - **オランダ・片道**　車 2時間40分～3時間30分。鉄道・バス 2時間50分～3時間45分。Amsterdam Centraalで乗換。
 - **おすすめの季節・子連れ**　春～初秋。海岸に出るなら風の弱い日。砂浜はベビーカーで進みにくいので舗装された海岸通りを拠点に。旧館のある博物館はAccessibility案内で移動経路を確認。
@@ -443,7 +642,16 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日は駅からMinnewater経由でベギン会院へ。中日は朝のRozenhoedkaaiからBurg、Marktまで歩き、午後は宿で休憩。最終日は運河沿いを短く散歩して駅へ戻る。
 
+:::market-venue-gallery
 ![ブルージュのローゼンフートカーイから望む運河](/assets/images/living/t022-bruges.webp "ブルージュのローゼンフートカーイから望む運河（2008年撮影）")
+![橋の下を行く運河船](/assets/images/living/weekend-travel-31-01.webp "橋の下を行く運河船")
+![ベギン会院への橋（2022年撮影）](/assets/images/living/weekend-travel-31-02.webp "ベギン会院への橋（2022年撮影）")
+![夜の鐘楼（2024年撮影）](/assets/images/living/weekend-travel-31-03.webp "夜の鐘楼（2024年撮影）")
+![ブリンデ・エーゼル橋と運河（2025年撮影）](/assets/images/living/weekend-travel-31-04.webp "ブリンデ・エーゼル橋と運河（2025年撮影）")
+![運河沿いの家並み（2022年撮影）](/assets/images/living/weekend-travel-31-05.webp "運河沿いの家並み（2022年撮影）")
+![ミンネワーテルの橋（2023年撮影）](/assets/images/living/weekend-travel-31-06.webp "ミンネワーテルの橋（2023年撮影）")
+![木立の間に見える礼拝堂（2015年撮影）](/assets/images/living/weekend-travel-31-09.webp "木立の間に見える礼拝堂（2015年撮影）")
+:::
 
 - **ベルギー・片道**　車 3時間15分〜4時間15分。鉄道・バス 3時間30分〜5時間。Bruxelles-Midiから国内ICでBruggeへ。
 - **おすすめの季節・子連れ**　春は中庭の花、秋は運河沿いの散歩。会院はベビーカー可だが入口や通路で介助が必要な箇所あり。今も居住者が暮らす中庭では声を落とし、遊ぶ時間はMinnewaterparkで。
@@ -454,7 +662,16 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 初日はスタニスラス広場を夕方に訪れ、金色の門を眺めながら広場沿いで夕食。中日は同じ広場の市立美術館とペピニエール公園をセットに。最終日は旧市街でパンを買って駅へ戻る。
 
+:::market-venue-gallery
 ![ナンシーのスタニスラス広場にあるアンフィトリテの噴水](/assets/images/living/t022-nancy.webp "ナンシーのスタニスラス広場にあるアンフィトリテの噴水（2015年撮影）")
+![スタニスラス像（2012年撮影）](/assets/images/living/weekend-travel-32-01.webp "スタニスラス像（2012年撮影）")
+![エレ門（2013年撮影）](/assets/images/living/weekend-travel-32-02.webp "エレ門（2013年撮影）")
+![市庁舎前の花壇（2016年撮影）](/assets/images/living/weekend-travel-32-04.webp "市庁舎前の花壇（2016年撮影）")
+![ナンシー美術館（2010年撮影）](/assets/images/living/weekend-travel-32-05.webp "ナンシー美術館（2010年撮影）")
+![ネプチューンの噴水と鉄柵（2009年撮影）](/assets/images/living/weekend-travel-32-07.webp "ネプチューンの噴水と鉄柵（2009年撮影）")
+![広場の装飾的な街灯（2011年撮影）](/assets/images/living/weekend-travel-32-08.webp "広場の装飾的な街灯（2011年撮影）")
+![夜のスタニスラス広場（2013年撮影）](/assets/images/living/weekend-travel-32-09.webp "夜のスタニスラス広場（2013年撮影）")
+:::
 
 - **フランス・片道**　車 3時間45分〜4時間45分。鉄道・バス 6時間30分〜8時間（カールスルーエ、ストラスブール乗換例）。
 - **おすすめの季節・子連れ**　春〜秋。広場と公園を歩く旅に。美術館と公園が近く、家族が別行動しても広場で落ち合える。鑑賞が長引きそうなら公園で先に遊ぶ組を決めておく。
@@ -465,16 +682,18 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 到着日は駅からプティット・フランスの木組み建築と屋根付き橋へ。中日は大聖堂周辺とイル川遊覧船に時間を取り、歩いた運河を水面から見返す。最終日は駅側で朝食を取り、国際列車の乗換に余裕を。
 
+:::market-venue-gallery
+![ストラスブール大聖堂の彫刻が並ぶ正面とバラ窓](/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp "ストラスブール大聖堂の正面に見える精緻な彫刻とバラ窓（2026年撮影）（撮影：J-Connect編集部）")
+![ストラスブールの欧州議会議事堂と加盟国旗](/assets/images/living/strasbourg-european-parliament-flags-editorial-photo.webp "ストラスブールの欧州議会の外観（2026年撮影）（撮影：J-Connect編集部）")
+![ノイシュタットの緑豊かな水辺（2017年撮影）](/assets/images/living/weekend-travel-33-03.webp "ノイシュタットの緑豊かな水辺（2017年撮影）")
+![ライトアップされた大聖堂（2017年撮影）](/assets/images/living/weekend-travel-33-04.webp "ライトアップされた大聖堂（2017年撮影）")
+![イル川と屋根の連なる町並み](/assets/images/living/weekend-travel-33-06.webp "イル川と屋根の連なる町並み")
+:::
+
 - **フランス・片道**　車 4時間15分〜5時間。鉄道・バス 3時間45分〜5時間30分（カールスルーエ乗換など）。
 - **おすすめの季節・子連れ**　春・初秋は運河散歩、冬はクリスマスの街並み。石畳と橋が続く。歩く時間は初日にまとめ、翌日は座って見られる遊覧船にすると幼児連れにも組みやすい。
 - **現地予算と予約**　大人1人1日€30〜65。遊覧船はBatoramaのオンライン販売または大聖堂前の券売店で。券売店と桟橋は別なので、購入券の乗船場所を地図に保存。
 - **現地の目印**　大聖堂前のBatorama券売店（18 place de la Cathédrale, Strasbourg）。[施設・観光局の公式案内](https://www.visitstrasbourg.fr/en/professionals-area/professionals-area/activities-and-incentives-for-groups/F223008552_batorama-boat-tour-strasbourg/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E5%A0%82%E5%89%8D%E3%81%AEBatorama%E5%88%B8%E5%A3%B2%E5%BA%97%EF%BC%8818%20place%20de%20la%20Cath%C3%A9drale%2C%20Strasbourg%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
-
-:::photo-gallery
-![ストラスブール大聖堂の彫刻が並ぶ正面とバラ窓](/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp "ストラスブール大聖堂の正面に見える精緻な彫刻とバラ窓（2026年撮影）（撮影：J-Connect編集部）")
-![ストラスブールの欧州議会議事堂と加盟国旗](/assets/images/living/strasbourg-european-parliament-flags-editorial-photo.webp "ストラスブールの欧州議会の外観（2026年撮影）（撮影：J-Connect編集部）")
-:::
-
 
 ## 旅程の組み方と予約の順番
 
@@ -484,7 +703,7 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 **アルザスを味わう2泊3日**　初日はストラスブール駅から旧市街へ入り、プティット・フランスで夕食。中日は大聖堂と遊覧船を軸に、歩いた水路を船から眺めます。最終日はヴォーバン堰から駅へ。早い帰りの列車でも中日の見学を削らずに済みます。
 
-![ストラスブール中央駅とプティット・フランス、大聖堂、イル川沿いを結ぶ概略図](/assets/images/living/strasbourg-weekend-trip-guide-map-v2.webp "J-Connect編集部の観光概略図（縮尺不同）。地理参照 © OpenStreetMap contributors。")
+[ストラスブールの詳細ルートと地図](/germany/ja/living/strasbourg-weekend-trip/)
 
 1. **確認手順**　宿を取る前に、候補日を入れて往復の列車を検索します。小都市は日曜日のバスの最終便まで確認。鉄道の選び方は[ドイツの列車・切符ガイド](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)へ。
 2. **確認手順**　行きたい城・美術館の休館日、入場時刻、ガイド言語を確認し、時間指定枠を押さえます。冬の庭園や遊覧船が休止なら、街歩きだけでも行きたいかで決めます。

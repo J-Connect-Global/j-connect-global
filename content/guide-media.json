@@ -1,9 +1,10 @@
 {
   "/germany/ja/events/columns/german-bread-culture/": {},
   "/germany/ja/living/nrw-family-day-trips/": {},
-  "/germany/ja/living/duesseldorf-weekend-trips/": {},
+  "/germany/ja/living/duesseldorf-weekend-trips/": {
+    "atlas": true
+  },
   "/germany/ja/living/nrw-winter-scenic-day-trips/": {
-    "map": "/assets/images/living/nrw-winter-scenic-day-trips-guide-map-v2.webp",
     "sources": [
       "https://www.landschaftspark.de/besucherinformationen/anfahrt/",
       "https://commons.wikimedia.org/wiki/Category:Railway_station_K%C3%B6nigswinter_Drachenfelsbahn",
@@ -16,7 +17,8 @@
       "ドラッヘンフェルス-登山鉄道でライン川を見晴らす": "2-ドラッヘンフェルス-登山鉄道でライン川を見晴らす",
       "アイフェル国立公園-森の先にルール湖が広がるヒルシュライ": "3-アイフェル国立公園-森を歩いてヒルシュライからルール湖を望む",
       "カーラー-アステン-雪が降った日に訪ねたいザウアーラントの高原": "4-カーラー-アステン-山頂の雪と視界を確かめて高原へ"
-    }
+    },
+    "atlas": true
   },
   "/germany/ja/living/duesseldorf-family-trip/": {
     "map": "/assets/images/living/duesseldorf-family-trip-guide-map-v2.webp",

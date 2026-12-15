@@ -13809,6 +13809,58 @@
         "/assets/images/living/t022-nancy-768w.webp",
         "/assets/images/living/t022-nancy-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_facade_of_the_Rijksmuseum_Amsterdam_01.jpg",
+      "author": "Derbrauni",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/amsterdam-rijksmuseum-north-facade-2023-commons.webp",
+        "/assets/images/living/amsterdam-rijksmuseum-north-facade-2023-commons-768w.webp",
+        "/assets/images/living/amsterdam-rijksmuseum-north-facade-2023-commons-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Galeries_Royales_Saint-Hubert_(Brussels)_-_Interior_view_of_the_Italianate_arcade_with_a_glass-paned_barrel-vaulted_roof_(1).jpg",
+      "author": "iMahesh",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "建築上部を切り出し・縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/living/brussels-royal-galleries-roof-2026-commons.webp",
+        "/assets/images/living/brussels-royal-galleries-roof-2026-commons-768w.webp",
+        "/assets/images/living/brussels-royal-galleries-roof-2026-commons-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:107_-_March%C3%A9_aux_puces_place_du_Jeu_de_Balle_-_Bruxelles.jpg",
+      "author": "Patrick Despoix",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/living/brussels-jeu-de-balle-market-2013-commons.webp",
+        "/assets/images/living/brussels-jeu-de-balle-market-2013-commons-768w.webp",
+        "/assets/images/living/brussels-jeu-de-balle-market-2013-commons-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Design_Museum_Danmark_-_Copenhagen_-_DSC07845.JPG",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/copenhagen-designmuseum-facade-2012-commons.webp",
+        "/assets/images/living/copenhagen-designmuseum-facade-2012-commons-768w.webp",
+        "/assets/images/living/copenhagen-designmuseum-facade-2012-commons-480w.webp"
+      ]
     }
   ]
 }

@@ -6986,6 +6986,620 @@
       "files": [
         "/assets/images/living/t001-rathausufer-night-2014.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Front_of_Aachen_Hauptbahnhof.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/aachen-hbf-forecourt-2019.webp",
+        "/assets/images/living/aachen-hbf-forecourt-2019-768w.webp",
+        "/assets/images/living/aachen-hbf-forecourt-2019-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Hauptbahnhof_Fassade.jpg",
+      "author": "Hdamm",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-hbf-clock-2012.webp",
+        "/assets/images/living/aachen-hbf-clock-2012-768w.webp",
+        "/assets/images/living/aachen-hbf-clock-2012-480w.webp"
+      ],
+      "source_title": "Aachen Hauptbahnhof Fassade"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elisenbrunnen_Aachen_zur_blauen_Stunde.jpg",
+      "author": "Sascha Faber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-elisenbrunnen-blue-hour-2019.webp",
+        "/assets/images/living/aachen-elisenbrunnen-blue-hour-2019-768w.webp",
+        "/assets/images/living/aachen-elisenbrunnen-blue-hour-2019-480w.webp"
+      ],
+      "source_title": "Elisenbrunnen Aachen zur blauen Stunde"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elisenbrunnen_Thermalwasserauslauf.JPG",
+      "author": "Geolina163",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-elisenbrunnen-thermal-spout-2009.webp",
+        "/assets/images/living/aachen-elisenbrunnen-thermal-spout-2009-768w.webp",
+        "/assets/images/living/aachen-elisenbrunnen-thermal-spout-2009-480w.webp"
+      ],
+      "source_title": "Elisenbrunnen Thermalwasserauslauf"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Wasserausgabe_Elisenbrunnen.jpg",
+      "author": "Unknown / Stadt Aachen",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/aachen-elisenbrunnen-water-counter-1920s.webp",
+        "/assets/images/living/aachen-elisenbrunnen-water-counter-1920s-768w.webp",
+        "/assets/images/living/aachen-elisenbrunnen-water-counter-1920s-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_BD_Aachener_Dom_Eingangsportal_2023.jpg",
+      "author": "Sascha Faber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-cathedral-wolf-door-2023.webp",
+        "/assets/images/living/aachen-cathedral-wolf-door-2023-768w.webp",
+        "/assets/images/living/aachen-cathedral-wolf-door-2023-480w.webp"
+      ],
+      "source_title": "AC BD Aachener Dom Eingangsportal 2023"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_Pfalzkapelle_vom_M%C3%BCnsterplatz_2014.jpg",
+      "author": "CaS2000",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-cathedral-octagon-exterior-2014.webp",
+        "/assets/images/living/aachen-cathedral-octagon-exterior-2014-768w.webp",
+        "/assets/images/living/aachen-cathedral-octagon-exterior-2014-480w.webp"
+      ],
+      "source_title": "Aachener Dom Pfalzkapelle vom Münsterplatz 2014"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dehio_40_Aachen_Floor_plan.jpg",
+      "author": "Georg Dehio / Gustav von Bezold",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/aachen-cathedral-dehio-plan.webp",
+        "/assets/images/living/aachen-cathedral-dehio-plan-768w.webp",
+        "/assets/images/living/aachen-cathedral-dehio-plan-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Katschhof_mit_Rathaus.jpg",
+      "author": "Roswitha Eichberg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-katschhof-hall-autumn-2009.webp",
+        "/assets/images/living/aachen-katschhof-hall-autumn-2009-768w.webp",
+        "/assets/images/living/aachen-katschhof-hall-autumn-2009-480w.webp"
+      ],
+      "source_title": "Aachen Katschhof mit Rathaus"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NRW,_Aachen_-_Katschhof,_Dom.jpg",
+      "author": "Островский Александр, Киев",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-katschhof-dom-summer-2008.webp",
+        "/assets/images/living/aachen-katschhof-dom-summer-2008-768w.webp",
+        "/assets/images/living/aachen-katschhof-dom-summer-2008-480w.webp"
+      ],
+      "source_title": "NRW, Aachen - Katschhof, Dom"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Figuren_Heinrich_I._und_Otto_I.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-rathaus-heinrich-otto-2025.webp",
+        "/assets/images/living/aachen-rathaus-heinrich-otto-2025-768w.webp",
+        "/assets/images/living/aachen-rathaus-heinrich-otto-2025-480w.webp"
+      ],
+      "source_title": "AC SO Figuren Heinrich I. und Otto I"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Karlsbrunnen_-_Karl_der_Gro%C3%9Fe_2023.jpg",
+      "author": "Sascha Faber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-karlsbrunnen-statue-2023.webp",
+        "/assets/images/living/aachen-karlsbrunnen-statue-2023-768w.webp",
+        "/assets/images/living/aachen-karlsbrunnen-statue-2023-480w.webp"
+      ],
+      "source_title": "Karlsbrunnen - Karl der Große 2023"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_SO_Printenauswahl.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-printen-sample-2024.webp",
+        "/assets/images/living/aachen-printen-sample-2024-768w.webp",
+        "/assets/images/living/aachen-printen-sample-2024-480w.webp"
+      ],
+      "source_title": "AC SO Printenauswahl"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4uter-Mandel-Printenfigur_Nobis_Printen_Aachen.jpg",
+      "author": "Magdalena Baumgard",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-printen-almond-figure-2011.webp",
+        "/assets/images/living/aachen-printen-almond-figure-2011-768w.webp",
+        "/assets/images/living/aachen-printen-almond-figure-2011-480w.webp"
+      ],
+      "source_title": "Kräuter-Mandel-Printenfigur Nobis Printen Aachen"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nobis_Printen_Aachen_Printenmodel.jpg",
+      "author": "Magdalena Baumgard",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/aachen-printen-wooden-mould.webp",
+        "/assets/images/living/aachen-printen-wooden-mould-768w.webp",
+        "/assets/images/living/aachen-printen-wooden-mould-480w.webp"
+      ],
+      "source_title": "Nobis Printen Aachen Printenmodel"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_remains_at_Bernauer_Str_GartenStrasse_2013-11-25.jpg",
+      "author": "Slaunger",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/berlin-wall-sophien-2013.webp",
+        "/assets/images/events/berlin-wall-sophien-2013-768w.webp",
+        "/assets/images/events/berlin-wall-sophien-2013-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Memorial_-_01.jpg",
+      "author": "ബിപിൻ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/berlin-wall-concrete-2018.webp",
+        "/assets/images/events/berlin-wall-concrete-2018-768w.webp",
+        "/assets/images/events/berlin-wall-concrete-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Bernauerstra%C3%9Fe_Ackerstra%C3%9Fe_1989.jpg",
+      "author": "Gerd Danigel, ddr-fotograf.de",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/berlin-wall-ackerstrasse-1989.webp",
+        "/assets/images/events/berlin-wall-ackerstrasse-1989-768w.webp",
+        "/assets/images/events/berlin-wall-ackerstrasse-1989-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Januar_1974,_Berliner_Mauer_zwischen_Bernauer_Stra%C3%9Fe_und_Eberswalder_Stra%C3%9Fe.jpg",
+      "author": "Andreas Schwarzkopf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/berlin-wall-eberswalder-1974.webp",
+        "/assets/images/events/berlin-wall-eberswalder-1974-768w.webp",
+        "/assets/images/events/berlin-wall-eberswalder-1974-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlijn-Friedrichshain,_de_East_Side_Gallery_bij_Universal_Music_IMG_1895_2026-05-23_11.04.jpg",
+      "author": "Michielverbeek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/berlin-wall-gallery-2026.webp",
+        "/assets/images/events/berlin-wall-gallery-2026-768w.webp",
+        "/assets/images/events/berlin-wall-gallery-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boot_D%C3%BCsseldorf_2007.jpg",
+      "author": "Sir James",
+      "license": "CC BY-SA 2.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/img/events/boot-duesseldorf-2027-guide.webp",
+        "/assets/img/events/boot-duesseldorf-2027-guide-768w.webp",
+        "/assets/img/events/boot-duesseldorf-2027-guide-480w.webp",
+        "/assets/img/events/boot-duesseldorf-2027-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tauchturm.jpg",
+      "author": "Taucher1262",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-exhibits-01.webp",
+        "/assets/images/events/boot-2027-exhibits-01-768w.webp",
+        "/assets/images/events/boot-2027-exhibits-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Banana-boot_8245.jpg",
+      "author": "Ein Dahmer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-exhibits-02.webp",
+        "/assets/images/events/boot-2027-exhibits-02-768w.webp",
+        "/assets/images/events/boot-2027-exhibits-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bavaria_boot_D%C3%BCsseldorf_20070121a.jpg",
+      "author": "Sir James",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-exhibits-03.webp",
+        "/assets/images/events/boot-2027-exhibits-03-768w.webp",
+        "/assets/images/events/boot-2027-exhibits-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FLORENTIUS_2670.jpg",
+      "author": "Ein Dahmer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-exhibits-04.webp",
+        "/assets/images/events/boot-2027-exhibits-04-768w.webp",
+        "/assets/images/events/boot-2027-exhibits-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jeanneau_boot_2007_Duesseldorf.jpg",
+      "author": "Sir James",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-sailing-01.webp",
+        "/assets/images/events/boot-2027-sailing-01-768w.webp",
+        "/assets/images/events/boot-2027-sailing-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shosholoza_boot_Duesseldorf_2007.jpg",
+      "author": "Sir James",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-sailing-02.webp",
+        "/assets/images/events/boot-2027-sailing-02-768w.webp",
+        "/assets/images/events/boot-2027-sailing-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2007-01-21_boot_2007_Duesseldorf_Shosholoza_Detail_(2).jpg",
+      "author": "Sir James",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-sailing-03.webp",
+        "/assets/images/events/boot-2027-sailing-03-768w.webp",
+        "/assets/images/events/boot-2027-sailing-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:U-Bahnhof_Merkur-Spielarena_-_Messe_Nord,_2019_(02).jpg",
+      "author": "Kürschner",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:U-Bahnhof_Merkur-Spielarena_-_Messe_Nord,_2019_(02).jpg#Licensing",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/boot-2027-access-01.webp",
+        "/assets/images/events/boot-2027-access-01-768w.webp",
+        "/assets/images/events/boot-2027-access-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Messe_D%C3%BCsseldorf_Eingang_Nord_A.jpg",
+      "author": "Johann H. Addicks",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-access-02.webp",
+        "/assets/images/events/boot-2027-access-02-768w.webp",
+        "/assets/images/events/boot-2027-access-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_shuttle_bus_stop_at_the_northern_entrance_to_Messe_D%C3%BCsseldorf.jpg",
+      "author": "Robert von Oliva (naruciakk)",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/boot-2027-access-03.webp",
+        "/assets/images/events/boot-2027-access-03-768w.webp",
+        "/assets/images/events/boot-2027-access-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schiffshebekran,_Messe_Boot,_D%C3%BCsseldorf,_2019.jpg",
+      "author": "Kürschner",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Schiffshebekran,_Messe_Boot,_D%C3%BCsseldorf,_2019.jpg#Licensing",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/boot-2027-history-01.webp",
+        "/assets/images/events/boot-2027-history-01-768w.webp",
+        "/assets/images/events/boot-2027-history-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rheinhalle_-_Messe_D%C3%BCsseldorf_Halle_6.jpg",
+      "author": "Johann H. Addicks",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-history-02.webp",
+        "/assets/images/events/boot-2027-history-02-768w.webp",
+        "/assets/images/events/boot-2027-history-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pershing_50_at_boot_Duesseldorf.jpg",
+      "author": "Tim Dobbelaere from Ieper, Belgium",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-history-03.webp",
+        "/assets/images/events/boot-2027-history-03-768w.webp",
+        "/assets/images/events/boot-2027-history-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2005_boot_Duesseldorf.jpg",
+      "author": "Tim Dobbelaere from Ieper, Belgium",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/boot-2027-history-04.webp",
+        "/assets/images/events/boot-2027-history-04-768w.webp",
+        "/assets/images/events/boot-2027-history-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bunte_H%C3%A4user_am_Fischmarkt.jpg",
+      "author": "Renate Bomm",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t005-fischmarkt-gables.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bacharach_%E2%80%93_Fachwerkh%C3%A4user_in_der_Bl%C3%BCcherstra%C3%9Fe_und_Oberstra%C3%9Fe_-_panoramio.jpg",
+      "author": "giggel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t005-altes-haus.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bacharach_Kranenstra%C3%9Fe_Burg_Stahleck.jpg",
+      "author": "Corradox",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t005-kranenstrasse.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bacharach,_Marktturm_in_Rheinland-Pfalz_.2H1A7431WI.jpg",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t005-marktturm.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loreley_2025.jpg",
+      "author": "Jörg Braukmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t005-loreley.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bacharach_2025.jpg",
+      "author": "Jörg Braukmann",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t005-bacharach-valley.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trail_at_the_Kermeter_in_September_2019_28.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "トリミング・縮小・WebPおよびJPEG変換。",
+      "files": [
+        "/assets/img/living/nrw-nature-relax-guide-480w.webp",
+        "/assets/img/living/nrw-nature-relax-guide-768w.webp",
+        "/assets/img/living/nrw-nature-relax-guide.webp",
+        "/assets/img/living/nrw-nature-relax-guide-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gruga-Park-Eingang-Mustergaerten-2017.jpg",
+      "author": "Tuxyso / Wikimedia Commons / CC-BY-SA-3.0",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t006-mustergarten-gate.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_F%C3%BChlinger_See.jpg",
+      "author": "© El Grafo / CC-BY-SA-3.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t006-fuehlinger-lakes.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019-01-22-Regattastrecke-1495.jpg",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t006-regatta-course.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%BChlinger_See,_Naturschutzgebiet_in_K%C3%B6ln.jpg",
+      "author": "Sandra W.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t006-fuehlinger-reflections.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pilz_in_der_%C3%9Cfter_Mark.jpg",
+      "author": "Michael Kleerbaum",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t006-uefter-forest-floor.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Externstein,_II.,_Detmold,_Lippe,_Germany-LCCN2002713931.jpg",
+      "author": "Library of Congress, Prints and Photographs Division, ppmsca.00655",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/t006-externsteine-photochrom.webp"
+      ]
     }
   ]
 }

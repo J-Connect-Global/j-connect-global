@@ -146,5 +146,91 @@
       "半日か一日か": "位置関係と基本ルート",
       "交通-営業情報で必要なこと": "中央駅に戻る前に-路線と段差の確認"
     }
+  },
+  "/germany/ja/living/aachen-day-trip/": {
+    "map": "/assets/images/living/aachen-day-trip-guide-map-v2.webp",
+    "aliases": {
+      "何時に大聖堂へ行く": "大聖堂は何時に見学できる",
+      "アーヘンはなぜ-皇帝の街-なのか": "3-アーヘン大聖堂-八角堂から東の窓へ目を移す",
+      "大聖堂は八角形の空間から見る": "3-アーヘン大聖堂-八角堂から東の窓へ目を移す",
+      "広場と市庁舎が示す-市民の側の歴史": "5-市庁舎とマルクト広場-石像の中にオットー1世を探す",
+      "温泉は都市名より古い記憶": "2-エリーゼンブルンネン-列柱の奥で温泉の香りに気づく",
+      "名物菓子プリンテンから交易を見る": "プリンテンは硬めと軟らかめを食べ比べる",
+      "日帰りで歩くなら-物語の順に": "位置関係と基本ルート",
+      "交通-予約で必要なこと": "出発前と当日朝の確認-ツアーの集合場所と宝物館の入口"
+    }
+  },
+  "/germany/ja/living/rhine-river-relax-guide/": {
+    "sources": [
+      "https://www.openstreetmap.org/node/2399559029",
+      "https://www.openstreetmap.org/way/4532022",
+      "https://www.openstreetmap.org/way/635092846",
+      "https://www.openstreetmap.org/node/60621698",
+      "https://www.openstreetmap.org/node/313205175",
+      "https://www.openstreetmap.org/node/1508531808",
+      "https://www.openstreetmap.org/node/3547509367",
+      "https://www.openstreetmap.org/node/3547509368"
+    ],
+    "map": "/assets/images/living/rhine-river-relax-guide-guide-map-v3.webp",
+    "aliases": {
+      "冬の行き先と帰り方を決める": "位置関係と基本ルート",
+      "ライン川は境界であり-道でもあった": "城-石垣-貨物船-いま見えている風景の由来",
+      "都市の河岸は市民の居間になった": "1-3-ケルン半日-大聖堂から魚市の広場へ",
+      "ジーベンゲビルゲで伝説と国民像を見る": "城-石垣-貨物船-いま見えている風景の由来",
+      "ワインの斜面は人が維持する文化景観": "城-石垣-貨物船-いま見えている風景の由来",
+      "ロマン主義がつくったラインのイメージ": "城-石垣-貨物船-いま見えている風景の由来",
+      "今も働く川と気候の変化": "城-石垣-貨物船-いま見えている風景の由来",
+      "一日なら-一つのラインを選ぶ": "位置関係と基本ルート",
+      "交通-運航で必要なこと": "出発前に-運休や川沿いの通行止めがあったら"
+    }
+  },
+  "/germany/ja/living/nrw-nature-relax-guide/": {
+    "map": "/assets/images/living/nrw-nature-relax-guide-guide-map-v2.webp",
+    "aliases": {
+      "1-都市公園で見る-つくられた自然": "1-グルーガ公園-植物園の周回路に近い入口へ",
+      "2-採掘跡の湖が市民の余暇へ変わる": "2-フューリンガー湖-採掘跡にできた七つの水面",
+      "3-国立公園で-手を入れない-時間を見る": "3-アイフェル国立公園-木道から風で倒れた木を探す",
+      "4-森は野生と林業の間にある": "4-ユフター-マルク-森の中で日が差す場所を探す",
+      "5-奇岩に重ねられた信仰と政治": "5-エクステルンシュタイネ-地上から砂岩の層を見上げる",
+      "自然を-制覇-しない休日": "出発前に-入口と帰りの便を組み合わせる",
+      "日帰り先を選ぶときの考え方": "位置関係と基本ルート",
+      "交通-現地情報で必要なこと": "出発前に-入口と帰りの便を組み合わせる"
+    }
+  },
+  "/germany/ja/events/columns/berlin-wall-history/": {
+    "map": "/assets/images/events/berlin-wall-history-guide-map-v2.webp",
+    "sources": [
+      "https://gdi.berlin.de/services/wfs/berlinermauer?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=berlinermauer:a_grenzmauer&outputFormat=application/json&srsName=EPSG:4326",
+      "https://www.openstreetmap.org/way/53333454",
+      "https://www.openstreetmap.org/node/2077938208",
+      "https://www.openstreetmap.org/node/1947340096",
+      "https://www.openstreetmap.org/node/3658970189"
+    ],
+    "aliases": {
+      "地図で探す二つの見学先": "壁は西ベルリンをどう囲んでいた",
+      "2つのドイツと-1つの街": "東ドイツの中に-西ベルリンがあった",
+      "1961年8月13日-壁が造られ始める": "1961年8月13日-日曜の朝に通りが途切れた",
+      "壁で命を落とした人たち": "少なくとも140人-別の集計で251人とは",
+      "1989年11月9日-記者会見の-ひと言": "1989年11月9日-会見から国境が開くまで",
+      "今も壁の跡をたどれる場所": "1-ベルナウアー通り-家の前に境界線が引かれた場所",
+      "参考情報-2026年10月29日参照": "1989年11月9日-会見から国境が開くまで"
+    }
+  },
+  "/germany/ja/events/boot-duesseldorf-2027-guide/": {
+    "map": "/assets/images/events/boot-duesseldorf-2027-guide-guide-map-v2.webp",
+    "sources": [
+      "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/boo2702_00003_Gelaendeplan_reduziert_297x210_RZ01.pdf?oid=77747&lang=1&ticket=g_u_e_s_t",
+      "https://www.openstreetmap.org/#map=18/51.261861/6.737489",
+      "https://www.openstreetmap.org/#map=18/51.260488/6.747413",
+      "https://www.openstreetmap.org/#map=18/51.256544/6.741679"
+    ],
+    "aliases": {
+      "内陸の街で始まった-ボートの見本市": "1969年に始まった見本市の歴史-大型ヨットはどうやって内陸へ",
+      "一番寒い時期に-夏の計画を立てる": "子どもと半日なら-見学-会場で申し込む体験-事前予約の違い",
+      "ホールごとに-違う水辺の世界": "2027年のホール配置-見たいものから入口を選ぶ",
+      "2027年の開催情報": "1月23-31日-毎日10-18時-入場券と子ども無料の条件",
+      "誰に向いている": "子どもと半日なら-見学-会場で申し込む体験-事前予約の違い",
+      "冬の会場で-夏を思い描く": "1969年に始まった見本市の歴史-大型ヨットはどうやって内陸へ"
+    }
   }
 }

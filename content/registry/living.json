@@ -11987,8 +11987,8 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-12-02",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "canonical_url": "/germany/ja/living/christmas-tree-disposal-nrw/",
     "tags": [
@@ -12008,7 +12008,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-02",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2026-12-15"
     },
     "official_sources": [
@@ -12017,8 +12017,8 @@
         "url": "https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum"
       },
       {
-        "title": "AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）",
-        "url": "https://www.awista-kommunal.de/weihnachtsbaum"
+        "title": "AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）",
+        "url": "https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17"
       },
       {
         "title": "AWB Köln｜クリスマスツリーの回収・持込方法",

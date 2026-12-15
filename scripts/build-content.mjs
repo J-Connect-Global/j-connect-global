@@ -2435,6 +2435,7 @@ function renderLetterToolCta(type, item) {
 // ask about in-store observations rather than administrative procedures.
 const SHOPPING_REPORTS = new Set([
   'nrw-winter-outlet-shopping',
+  'germany-year-end-sale-shopping',
   'dm-action-year-end-cleaning',
   'dm-rossmann-winter-essentials',
 ]);

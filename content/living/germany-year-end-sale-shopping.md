@@ -3,13 +3,13 @@ id: "L588"
 title: "ドイツの年末セール2026｜スーパーの特売日・値札・アプリ割引の読み方"
 slug: "germany-year-end-sale-shopping"
 category: "暮らし・買い物"
-summary: "2026年12月のALDI SÜDの期間限定商品とデュッセルドルフのREWEの価格を例に、年末の買い出し日、kg単価、30日間の最低価格、Lidl・REWEのアプリ条件を解説します。"
+summary: "REWEの広告で合計4.63ユーロの3品をかごに入れると、レジでいくら払う？ 12月の実例でデポジットとアプリ還元を分け、ALDI SÜDとNRWのスーパーの年末営業日を確かめます。"
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-11-30"
-last_verified: "2026-11-29"
-next_review: "2026-12-07"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2026-12-20"
 canonical_url: "/germany/ja/living/germany-year-end-sale-shopping/"
 article_standard: "2026-11"
 tags: ["年末セール", "ドイツのスーパー", "ALDI SÜD", "REWE", "Lidl", "特売"]
@@ -21,105 +21,160 @@ image_caption: "ミュンヘンのスーパーで売られていたクリスマ�
 image_credit: "Mattes"
 related_articles: ["nrw-christmas-opening-hours-2026", "nrw-winter-outlet-shopping", "germany-pfand-return-guide"]
 official_sources:
-  - title: "ALDI SÜD｜週別の企画商品・開始日"
-    url: "https://www.aldi-sued.de/tools/features/angebote"
-  - title: "REWE｜デュッセルドルフ・Oberbilker Allee 55支店の広告"
+  - title: "REWE｜デュッセルドルフ・Oberbilker Allee 55支店の特別営業時間"
+    url: "https://www.rewe.de/marktseite/duesseldorf/1478434/rewe-markt-oberbilker-allee-55/"
+  - title: "REWE｜同店の週替わり広告（掲載商品は毎週更新）"
     url: "https://www.rewe.de/angebote/duesseldorf/1478434/rewe-oberbilker-allee-55/"
-  - title: "REWE Bonus｜対象商品の還元"
+  - title: "ALDI SÜD｜12月23・24・31日の営業時間と例外"
+    url: "https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-sued-oeffnungszeiten-weihnachten"
+  - title: "ALDI SÜD｜週替わり商品と販売開始日"
+    url: "https://www.aldi-sued.de/tools/features/angebote"
+  - title: "ALDI SÜD｜スペイン産有機マンダリンの量と単価"
+    url: "https://www.aldi-sued.de/produkt/bio-naturland-bio-mandarinen-750-g-000000000000484273"
+  - title: "ALDI SÜD｜シナモン風味のプラムの固形量と単価"
+    url: "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-pflaumen-580-ml-zimt-000000000595998001"
+  - title: "REWE｜Bonus-Aktionenの対象品と会員証"
     url: "https://www.rewe.de/bonus/bonus-aktionen"
-  - title: "Lidl｜クーポンの使い方"
+  - title: "REWE｜Bonus-Couponsの有効化"
+    url: "https://www.rewe.de/bonus/bonus-coupons"
+  - title: "REWE｜貯めた還元額の利用方法"
+    url: "https://www.rewe.de/bonus/einloesen"
+  - title: "Lidl｜Lidl Plusの登録からクーポン利用まで"
     url: "https://www.lidl.de/c/wie-funktioniert-lidl-plus/s10011363"
-  - title: "EDEKA｜支店別の営業時間・広告の探し方"
+  - title: "EDEKA｜店舗の探し方とチラシの対象店舗"
     url: "https://www.edeka.de/services/fragen-und-antworten/"
-  - title: "ドイツ価格表示令｜単価の表示"
+  - title: "NRW州店舗営業時間法第4条など｜12月24日の一般の店"
+    url: "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
+  - title: "NRW州祝日法第2条｜年末年始の祝日"
+    url: "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+  - title: "ドイツ価格表示令第4条｜単価表示の原則と例外"
     url: "https://www.gesetze-im-internet.de/pangv_2022/__4.html"
-  - title: "ドイツ価格表示令｜値下げ時の最低価格表示と例外"
+  - title: "同第5条｜基準単位と固形量"
+    url: "https://www.gesetze-im-internet.de/pangv_2022/__5.html"
+  - title: "同第7条｜デポジットの別表示"
+    url: "https://www.gesetze-im-internet.de/pangv_2022/__7.html"
+  - title: "同第11条｜値下げ前の最低価格と例外"
     url: "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
 ---
 
 # ドイツの年末セール2026｜スーパーの特売日・値札・アプリ割引の読み方
 
-ドイツのスーパーで年末の買い物をすると、一つの商品に販売価格、1kg当たりの単価、アプリの還元額が並んでいることがあります。家族が集まる日の食材や買い置きなら、どの数字を見れば近所の店と比べられるでしょうか。デュッセルドルフのREWEの値札と、12月発売のALDI SÜDの商品を使って読み解きます。
+チョコレートを一箱、オーツミルクを1本、缶入りの飲み物を一つ。広告の大きな数字を足すと4.63ユーロで、どの品にも小さく「0,10 €」とあります。財布に4.50ユーロ。アプリを見せれば足りるでしょうか。
 
-## まず結論｜買う日と比べる単位を先に決める
+デュッセルドルフのREWEで2026年12月15日に確認した広告なら、会計にはあと38セント必要です。この差をレシートの順に追ってから、クリスマス前と大みそか、いつ何を買うかを考えます。
 
-**NRWでクリスマス期間の食材が必要なら、12月23日（水）までに買っておくと安心です。** 2026年は25日（金）・26日（土）の祝日のあと、27日も日曜日。一般のスーパーで年末の買い足しを計画しやすいのは28日（月）〜30日（水）です。12月下旬の対象商品・値引き時刻は店ごとに変わり、11月29日時点で確認した翌週の価格がそのまま続くとは限りません。[NRWのクリスマス営業時間と例外](/germany/ja/living/nrw-christmas-opening-hours-2026/)
+## まず結論｜レジで4.88ユーロ、次の買い物に0.30ユーロ
 
-| 買い物の時期 | 確認した日程・行動 |
-|---|---|
-| 11月30日〜12月6日の週 | ALDI SÜDでは木曜12月3日と金曜4日で発売品が異なる。REWEは支店別に当週の広告を開く |
-| 12月21日（月）〜24日（木） | 23日までに冷蔵品を含む必要量を確保。24日はいつもの夕方の営業時間を当てにしない |
-| 12月25日（金）〜27日（日） | NRWの通常のスーパーは原則休業。季節菓子が値下がりしても食事に必要なものは前倒し |
-| 12月28日（月）〜31日（木） | 28日に最寄り支店の新しいチラシを開き、年越し用の食材を確認。31日の閉店時刻は支店別 |
-| 年明け | 冬服や靴の追加値下げは各施設・ブランドの日程を見る。[アウトレットの冬セール](/germany/ja/living/nrw-winter-outlet-shopping/) |
+例はREWEのOberbilker Allee 55支店。12月14〜20日と表示された週の広告を使います。3品とも対象の種類を1点ずつ買い、REWE Bonusの会員証を読み取ってもらい、貯めていた残高や別のクーポンを使わない場合です。
 
-## あなたはどのケース？｜店舗を使い分ける
+| 商品と量 | 商品代 | 比較用の単価 | 今回貯まる額 |
+| --- | --- | --- | --- |
+| Kinder Riegel 21g×10本 | 1.99 € | 9.48 €/kg | 0.10 € |
+| Oatly Haferdrink Barista 1L | 1.79 € | 1.79 €/L | 0.10 € |
+| Red Bull Energy Drink 250ml | 0.85 € | 3.40 €/L | 0.10 € |
 
-| 買いたいもの・条件 | 合う店 | 出かける前の確認 |
-|---|---|---|
-| 特定のメーカーの食品を普段より安く | REWE | 支店名・住所まで指定。値札の価格と、あとで使えるREWE Bonusの金額を分けて読む |
-| 会員登録をせず、調理家電や期間限定食品を選ぶ | ALDI SÜD | 「ab」は開始日。「Aktion」は期間限定企画で、以前より値引きされた商品とは限らない |
-| 買う予定の品にクーポンが出ている | Lidl | Lidl Plusで対象商品・有効日を見て、対応するクーポンを有効にしてから会員証を提示 |
-| 徒歩圏の支店だけでまとめたい | EDEKA | 公式の店舗検索から郵便番号を入れる。チラシ・個別オファーを掲載するかは店舗による |
+会計は、商品代4.63ユーロに缶の預かり金（zzgl. 0,25 € Pfand）を足して4.88ユーロ。チョコの10本は1箱で一つの対象商品です。0.10ユーロの還元は3点分で0.30ユーロ。今回の支払いからは引かれず、後の買い物で使える残高に入ります。
 
-![ALDI SÜDのロゴが付いたショッピングカート](/assets/images/living/year-end-aldi-shopping-carts.webp "ALDI SÜDの買い物カート。チラシを見るときも、住んでいる地域がALDI SÜDの対象か確かめます。")
+缶を返すと戻る0.25ユーロと、次にREWEで使える0.30ユーロは別々です。詳しくは[空き容器の返し方と返金券の使い方](/germany/ja/living/germany-pfand-return-guide/)をご覧ください。
 
-## 商品の価格を比べる｜12月のチラシと実際の値札
+週替わりの広告は同じURLで内容が変わります。以下の金額はその週の読み方の例です。クリスマス直前や大みそかには、買いに行く店と日を選んで価格を調べ直してください。
 
-以下は11月29日に小売店の公式サイトで確認した税込価格です。ALDI SÜDの期間限定品は初日でも売り切れる場合があります。REWEの例は**デュッセルドルフの特定店舗で確認した価格表示**です。全国の統一価格や12月末の予価には使えません。
+## あなたはどのケース？｜まとめ買いと少量買いの分かれ目
 
-| 商品・販売店 | 価格と単位 | 選ぶ理由・注意点 |
-|---|---|---|
-| [Manner Winterglück Spekulatius 185g、ALDI SÜD](https://www.aldi-sued.de/produkt/manner-winterglueck-spekulatius-185-g-000000000625605003) | 12月4日から1.79ユーロ、9.68ユーロ/kg | 小人数のお茶用に。少量パックが安いかは、同じ種類の菓子のkg単価と比較 |
-| [Gourmet Finest Cuisine Pflaumen Zimt、ALDI SÜD](https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-pflaumen-580-ml-zimt-000000000595998001) | 12月4日から2.29ユーロ。580ml瓶、固形量305g、7.51ユーロ/kg（固形量） | ヨーグルトに添えるシナモン風味のプラム。シロップを除いた果肉の量で比較できる |
-| [AMBIANO Raclette、ALDI SÜD](https://www.aldi-sued.de/produkt/ambiano-raclette-000000000761403001) | 12月3日から1台14.99ユーロ | 食卓でチーズを焼きたい人向け。同じ価格帯のフォンデュ器と選択欄が共通なので、商品名・箱を確認 |
-| [Ferrero Nutella 450g、REWE Oberbilker Allee 55](https://www.rewe.de/angebote/duesseldorf/1478434/rewe-oberbilker-allee-55/) | 掲載例2.49ユーロ、5.53ユーロ/kg。30日間の最低価格3.99ユーロ、ボーナス表示0.20ユーロ | 現金での値引きとアプリ還元を区別できる例。普段使う量なら単価を比較しやすい |
+| 買う場面 | 見る表示 | 比べ方 |
+| --- | --- | --- |
+| 来客用にチョコを配る | 10 × 21 g | 1箱で10人に1本ずつ。箱代を人数で割ると約20セントずつ |
+| 帰省前に果物を買う | Netz、kg | 食べ切れる重さを決めて、小袋と大袋の支払額を比べる |
+| ケーキに瓶詰めの果物を使う | ATG | シロップを切った後に必要な量で瓶数を決める |
+| 飲み物を箱で買う | zzgl. Pfand | 飲み物の単価に加え、容器の預かり金を含めた会計額を見積もる |
 
-**実際の計算**　Nutellaは450gが0.45kgなので、2.49÷0.45で約5.53ユーロ/kg。比較元3.99ユーロとの差は瓶1本で1.50ユーロです。対象のREWE Bonusが付与される場合も、この買い物で払う商品代は2.49ユーロ。新たに貯める0.20ユーロを引いた2.29ユーロを「レジ価格」として他店と比べるとずれます。家族がその店を再び使うかも考えてください。[REWEのボーナス付与](https://www.rewe.de/bonus/bonus-aktionen)
+:::photo-gallery
+![個包装を外したKinder Riegelのチョコレートと白いフィリングの断面](/assets/images/living/l588-kinder-riegel.webp "Kinder Riegelの1本の形。広告の「10 × 21 g」は、このようなバーが10本入った箱の表示です（2006年撮影）。")
+![Nutellaの瓶のふたの下にある黄色い「50 g GRATIS」の帯](/assets/images/living/year-end-nutella-jar.webp "増量を示す「50 g GRATIS」。この50gは瓶の中身全体の重さではありません。比較にはパッケージの総内容量を使います。")
+:::
 
-![パンのそばに置かれたNutellaの瓶と商品ラベル](/assets/images/living/year-end-nutella-jar.webp "Nutellaの瓶。撮影時の増量表示入りパッケージで、表の450g商品とは容量表示が異なります。")
+例えばALDI SÜDの12月14〜19日の広告に載ったスペイン産のBio-Mandarinenは1ネット750gで2.39ユーロ。2.39を0.75で割ると、棚札と同じ1kg当たり3.19ユーロになります。
 
-**売り場で読めると役立つ4つの表示**
+もし隣に同じ品質で1kg入り2.99ユーロの袋があったらどうでしょう。こちらは比較用の仮の値段です。大袋は1kg当たり20セント安く、レジでは60セント高くなります。750gで足りる人にとって、差額の60セントは追加の250gを買う代金です。
 
-| 表示 | 支払いの判断 |
-|---|---|
-| Grundpreis | 重さ・容量当たりの単価。食品の大きさが違えば、€／kgや€／Lをそろえる |
-| AbtropfgewichtまたはATG | 缶詰・瓶詰めなどの水切り後の固形量。果肉を使うならこの重さを比べる |
-| Niedrigster Preis der letzten 30 Tage | 値下げ告知の際、販売店が原則として示す直前30日間の最低価格。同じ地域の他店の最安値ではない |
-| zzgl. Pfand | 容器預り金を別途加算。レジで必要な金額に加える。返却方法は[ドイツのPfandガイド](/germany/ja/living/germany-pfand-return-guide/) |
+同じ売り場でも、シナモン風味のプラム（Pflaumen, Zimt）は580mlの瓶に「0,305 KG/ATG」とあります。ATGはAbtropfgewicht、つまり汁を切った固形量です。12月4日発売分の2.29ユーロを0.305kgで割ると7.51ユーロ/kg。レシピに果肉500gとあれば2瓶で計610g、代金は4.58ユーロです。限定品のため在庫は店によります。
 
-30日間の最低価格表示には、個別の値引きや、傷みやすい商品の期限接近を明示して行う割引などの例外があります。期限が迫った商品のシールには、値引きの大きさよりも、使える日までに食べ切れる量かをまず確認しましょう。[ドイツ価格表示令第11条](https://www.gesetze-im-internet.de/pangv_2022/__11.html)
+## 値札の小さな文字｜過去30日の最安値を読む
 
-![Dauertiefpreis（通常の低価格）と書かれた過去の店頭値札の例。現在の価格ではありません](/assets/images/living/retail-dauertiefpreis-label-editorial-photo.webp "Dauertiefpreis（通常の低価格）と書かれた過去の店頭値札の例。現在の価格ではありません（2023年撮影）（撮影：J-Connect編集部）")
+同じREWEの広告では、Oatlyの1Lパックに2.55ユーロと1.79ユーロが並びます。安くなった幅を考えるときは、星印の先の「Niedrigster Preis der letzten 30 Tage」も読みます。
 
-## 手順｜年末の買い物を、支店別チラシからレシートまで確認する
+| 同じ支店の広告 | 販売価格 | 直前30日間の最安値 | 最安値との差 |
+| --- | --- | --- | --- |
+| Oatly 1L | 1.79 € | 1.79 € | 同額 |
+| Barilla Pesto Rosso 200g | 1.59 € | 1.69 € | 10セント安い |
+| Red Bull 250ml | 0.85 € | 0.99 € | 14セント安い |
 
-1. **献立と人数を決める。** 当日必要な肉・野菜・乳製品、代替できるお菓子、来年にも回せる雑貨に分けます。前二者のうち確実に使う量だけを先に買うと、セールのために余計な買い置きが増えません。
-2. **チラシの支店と週を合わせる。** デュッセルドルフ市内でもREWEの店舗ページは別々です。EDEKAは郵便番号で店舗を選びます。目的のチラシが載らない場合は同じチェーンの別店舗の値段を転記せず、店頭掲示を優先します。[EDEKAの店舗検索案内](https://www.edeka.de/services/fragen-und-antworten/)
-3. **必要量の合計金額を比較する。** 仮に通常2.00ユーロの品が「3個で5.00ユーロ」なら、3個使えば1.00ユーロ節約。2個しか使わない家庭は必要な2個を通常価格で買った方が1.00ユーロ少なく済みます。「2点目半額」も同じ考え方です。
-4. **会計前にアプリの条件を確認する。** Lidl Plusは対象クーポンを「Aktivieren」にしてからLidl Plusカードをスキャン。REWE Bonusでは対象商品の購入で自動付与される企画と、別途有効化が必要なクーポンがあります。[Lidlの操作手順](https://www.lidl.de/c/wie-funktioniert-lidl-plus/s10011363) ／ [REWEのクーポン](https://www.rewe.de/bonus/bonus-coupons)
-5. **店を出る前にレシートを見る。** 値引き対象のサイズ・味・個数と、還元の明細を確認。隣の値札と取り違えていないか、対象外のフレーバーを混ぜていないかも確かめます。
+オーツミルクは直近の安値と同じ。ペストは隣に3.49ユーロと出ていても、直近の安値を下回ったのは10セントです。今月もう一度安くなったら買おう、と待っていた人にはこちらの差が参考になります。
 
-## 落とし穴｜得したつもりになりやすい3場面
+ドイツの価格表示令第11条では、値下げを告知する際、原則としてその販売者が値下げ前30日間に提示した最低価格を示します。他社を含めた地域最安値ではありません。個別の割引や、期限が迫ったことを明示した生鮮品などの値引きには例外があります。
 
-- **「ab 1.79 €」と「ab Freitag」を混同する。** 前者は1.79ユーロから、後者は金曜日から。同じチラシの中でも発売日が複数あります。
-- **別店舗に行く交通費を忘れる。** 1個あたり0.50ユーロ安くなる品を4個買っても差は2ユーロ。買い物だけのために運賃3ユーロを追加するなら、近所で買う方が合計1ユーロ安くなります。
-- **年明けの飾りを「半額になるはず」と決めつける。** いつ何が下がるかは各店・在庫次第。色柄を選びたい飾りと、来年使えれば十分な包装紙を分け、後者だけを値下げ待ちにすると買い逃しを減らせます。
+:::photo-gallery
+![替えブラシの棚札にあるDauertiefpreis、26.95ユーロとUVPの表示](/assets/images/living/retail-dauertiefpreis-label-editorial-photo.webp "別の売り場での例。Dauertiefpreisは継続的な低価格をうたう表示で、UVPはメーカー希望小売価格。どちらも直前30日間の最安値とは意味が異なります（2023年撮影）。（撮影：J-Connect編集部）")
+![青い持ち手にALDI SÜDとある買い物カートの列](/assets/images/living/year-end-aldi-shopping-carts.webp "広告を開くときはSÜDとNordの区別を。この記事のマンダリンとプラムはALDI SÜDの例です。")
+:::
+
+## クリスマスから年明けまで｜NRWで買い物に行く日
+
+2026年はクリスマスの祝日2日間のあとに日曜日が続きます。デュッセルドルフの下記のREWEなら、24日の午後2時を過ぎてから足りないものに気づくと、次に行けるのは28日の月曜日です。
+
+| 日付 | REWE・Oberbilker Allee 55 | 買っておくものの例 |
+| --- | --- | --- |
+| 12月23日（水） | 通常は7〜22時 | 飲料、瓶詰め、保存がきく食材 |
+| 24日（木） | 7〜14時 | 生鮮品、予約した品の受け取り |
+| 25日（金）〜27日（日） | 3日間休業 | 27日の夕食分まで手元に用意 |
+| 28日（月）〜30日（水） | 通常は7〜22時 | 年越し用の食材と元日の朝食 |
+| 31日（木） | 7〜18時 | 買い忘れを早めに補う |
+| 2027年1月1日（金） | 休業 | 2日以降の開店時間を確認 |
+
+NRWでは平日に当たるクリスマスイブの一般小売店の営業は原則14時まで。大みそかは同じチェーンでも支店を確認しましょう。ALDI SÜDはNRWでは23・24日とも原則7時開店、24日は14時、31日は16時閉店と発表しています。商業施設内の店や大みそかの一部国境付近の店では異なる場合があります。
+
+遠出をする日は[NRWのクリスマス休暇中の営業案内](/germany/ja/living/nrw-christmas-opening-hours-2026/)と[冬のアウトレット3施設の営業日](/germany/ja/living/nrw-winter-outlet-shopping/)も確認できます。
+
+## 手順｜支店のチラシからレシートまで
+
+1. 郵便番号で支店を選び、住所と日付を読む。EDEKAなら店舗ごとに広告への参加状況が異なるため、最寄り店のProspektを開きます。
+2. 買い物リストに必要量を入れる。品名が同じでも容量や味が対象外のことがあります。jeは「一つ当たり」、abは日付の前なら「その日から」です。
+3. Lidl Plusのクーポンを使うなら、期限や最低購入額を読み、事前にAktivierenを押します。レジで支払い前にアプリの会員証を読み取ります。
+4. REWEではBonus-Aktionenの対象品は会員証の読み取りで貯まります。Bonus-Couponsの分は先に有効化を。貯めてある分を今回使うには、アプリでEinlösenを選び、利用額を指定して会員証を提示します。
+5. 会計後はレシートの商品代、値引き、Pfandを確認し、貯まった金額はアプリの履歴と照合します。
+
+## 落とし穴｜レジに並ぶ前に気づきたい3点
+
+- 広告の終わりが日曜日でも営業日とは限りません。例のREWEでは20日が日曜休業なので、店頭で買える最終日は19日です。
+- 限定品の「ab 04.12.」は販売開始日です。年末まで確保される意味ではなく、初日でも売り切れる場合があります。
+- 預かり金は飲み物の単価に含めません。冒頭の缶はレジで1.10ユーロですが、1L当たりを計算するときは商品代0.85ユーロを4倍します。
 
 ## そのまま使えるドイツ語
 
-| 店内で確認したいこと | 聞き方 |
-|---|---|
-| この価格はアプリ会員限定ですか。 | Gilt dieser Preis nur mit der App? |
-| この種類も対象か確認していただけますか。 | Können Sie bitte prüfen, ob diese Sorte auch im Angebot ist? |
-| この商品はいつから特売ですか。 | Ab wann ist dieser Artikel im Angebot? |
+| 店員に聞く一言 | 日本語 |
+| --- | --- |
+| Gilt das Angebot auch in dieser Filiale? | この店も広告の対象ですか。 |
+| Ist das Pfand schon dabei? | 預かり金は込みですか。 |
+| Wird das gleich abgezogen oder als Guthaben gutgeschrieben? | 今引かれますか、それとも残高に入りますか。 |
+| Könnten Sie bitte den Preis auf dem Bon prüfen? | レシートの値段を確認していただけますか。 |
+| Bis wann haben Sie an Silvester geöffnet? | 大みそかは何時まで開いていますか。 |
 
 ## 公式情報・参考ソース
 
-- [ALDI SÜD｜週別の企画商品・開始日](https://www.aldi-sued.de/tools/features/angebote)（2026年11月29日確認）
-- [REWE｜デュッセルドルフ・Oberbilker Allee 55支店の広告](https://www.rewe.de/angebote/duesseldorf/1478434/rewe-oberbilker-allee-55/)（2026年11月29日確認）
-- [REWE Bonus｜対象商品の還元](https://www.rewe.de/bonus/bonus-aktionen)（2026年11月29日確認）
-- [Lidl｜クーポンの使い方](https://www.lidl.de/c/wie-funktioniert-lidl-plus/s10011363)（2026年11月29日確認）
-- [EDEKA｜支店別の営業時間・広告の探し方](https://www.edeka.de/services/fragen-und-antworten/)（2026年11月29日確認）
-- [ドイツ価格表示令｜単価の表示](https://www.gesetze-im-internet.de/pangv_2022/__4.html)（2026年11月29日確認）
-- [ドイツ価格表示令｜値下げ時の最低価格表示と例外](https://www.gesetze-im-internet.de/pangv_2022/__11.html)（2026年11月29日確認）
+- [REWE｜デュッセルドルフ・Oberbilker Allee 55支店の特別営業時間](https://www.rewe.de/marktseite/duesseldorf/1478434/rewe-markt-oberbilker-allee-55/)（2026年12月15日確認）
+- [REWE｜同店の週替わり広告（掲載商品は毎週更新）](https://www.rewe.de/angebote/duesseldorf/1478434/rewe-oberbilker-allee-55/)（2026年12月15日確認）
+- [ALDI SÜD｜12月23・24・31日の営業時間と例外](https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-sued-oeffnungszeiten-weihnachten)（2026年12月15日確認）
+- [ALDI SÜD｜週替わり商品と販売開始日](https://www.aldi-sued.de/tools/features/angebote)（2026年12月15日確認）
+- [ALDI SÜD｜スペイン産有機マンダリンの量と単価](https://www.aldi-sued.de/produkt/bio-naturland-bio-mandarinen-750-g-000000000000484273)（2026年12月15日確認）
+- [ALDI SÜD｜シナモン風味のプラムの固形量と単価](https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-pflaumen-580-ml-zimt-000000000595998001)（2026年12月15日確認）
+- [REWE｜Bonus-Aktionenの対象品と会員証](https://www.rewe.de/bonus/bonus-aktionen)（2026年12月15日確認）
+- [REWE｜Bonus-Couponsの有効化](https://www.rewe.de/bonus/bonus-coupons)（2026年12月15日確認）
+- [REWE｜貯めた還元額の利用方法](https://www.rewe.de/bonus/einloesen)（2026年12月15日確認）
+- [Lidl｜Lidl Plusの登録からクーポン利用まで](https://www.lidl.de/c/wie-funktioniert-lidl-plus/s10011363)（2026年12月15日確認）
+- [EDEKA｜店舗の探し方とチラシの対象店舗](https://www.edeka.de/services/fragen-und-antworten/)（2026年12月15日確認）
+- [NRW州店舗営業時間法第4条など｜12月24日の一般の店](https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/)（2026年12月15日確認）
+- [NRW州祝日法第2条｜年末年始の祝日](https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/)（2026年12月15日確認）
+- [ドイツ価格表示令第4条｜単価表示の原則と例外](https://www.gesetze-im-internet.de/pangv_2022/__4.html)（2026年12月15日確認）
+- [同第5条｜基準単位と固形量](https://www.gesetze-im-internet.de/pangv_2022/__5.html)（2026年12月15日確認）
+- [同第7条｜デポジットの別表示](https://www.gesetze-im-internet.de/pangv_2022/__7.html)（2026年12月15日確認）
+- [同第11条｜値下げ前の最低価格と例外](https://www.gesetze-im-internet.de/pangv_2022/__11.html)（2026年12月15日確認）

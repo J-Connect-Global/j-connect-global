@@ -887,6 +887,7 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "縮小・WebP変換",
+      "archived": true,
       "files": [
         "/assets/images/living/nrw-family-park.webp",
         "/assets/images/living/nrw-family-park-480w.webp",
@@ -12136,9 +12137,9 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
       "files": [
-      "/assets/img/living/germany-therme-spa-guide.webp",
-      "/assets/img/living/germany-therme-spa-guide-768w.webp",
-      "/assets/img/living/germany-therme-spa-guide-480w.webp"
+        "/assets/img/living/germany-therme-spa-guide.webp",
+        "/assets/img/living/germany-therme-spa-guide-768w.webp",
+        "/assets/img/living/germany-therme-spa-guide-480w.webp"
       ]
     },
     {
@@ -12344,9 +12345,9 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
       "files": [
-      "/assets/img/living/germany-hands-on-experiences.webp",
-      "/assets/img/living/germany-hands-on-experiences-768w.webp",
-      "/assets/img/living/germany-hands-on-experiences-480w.webp"
+        "/assets/img/living/germany-hands-on-experiences.webp",
+        "/assets/img/living/germany-hands-on-experiences-768w.webp",
+        "/assets/img/living/germany-hands-on-experiences-480w.webp"
       ]
     },
     {
@@ -12773,9 +12774,9 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "modifications": "横長にトリミング・WebP変換・リサイズ。元画像と同じライセンスで掲載。",
       "files": [
-      "/assets/img/living/nrw-adult-hobbies-guide.webp",
-      "/assets/img/living/nrw-adult-hobbies-guide-768w.webp",
-      "/assets/img/living/nrw-adult-hobbies-guide-480w.webp"
+        "/assets/img/living/nrw-adult-hobbies-guide.webp",
+        "/assets/img/living/nrw-adult-hobbies-guide-768w.webp",
+        "/assets/img/living/nrw-adult-hobbies-guide-480w.webp"
       ]
     },
     {
@@ -13075,6 +13076,42 @@
         "/assets/images/living/adult-hobbies-nrw-choir-01.webp",
         "/assets/images/living/adult-hobbies-nrw-choir-01-768w.webp",
         "/assets/images/living/adult-hobbies-nrw-choir-01-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rye_bread_Roggenbengel_2025-02-14_09.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/c003-roggenbengel-crust.webp",
+        "/assets/images/events/c003-roggenbengel-crust-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pumpernickel.jpg",
+      "author": "Rainer Zenz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/c003-westphalian-pumpernickel.webp",
+        "/assets/images/events/c003-westphalian-pumpernickel-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weckmann.jpg",
+      "author": "Flammingo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/c003-martin-weckmann.webp",
+        "/assets/images/events/c003-martin-weckmann-480w.webp"
       ]
     }
   ]

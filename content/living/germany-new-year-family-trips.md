@@ -1,14 +1,14 @@
 ---
 id: "S-NEW-YEAR-FAMILY"
-title: "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、大晦日・元日に遊べる3都市"
+title: "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン"
 slug: "germany-new-year-family-trips"
 category: "家族・子育て"
 summary: "ブリュールの遊園地、ミュンスターの動物園、ハンブルクのミニチュア・ワンダーランドを日別に比較。年末年始の家族料金、駐車場、休日の交通、雨の日の代案から日帰り・1泊・2泊の予定を立てられます。"
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
-last_verified: "2026-11-29"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
 next_review: "2026-12-23"
 canonical_url: "/germany/ja/living/germany-new-year-family-trips/"
 tags: ["年末年始", "家族旅行", "冬休み", "元日"]
@@ -26,63 +26,165 @@ official_sources:
     url: "https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/"
   - title: "www.miniatur-wunderland.de｜日別の営業案内"
     url: "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+  - title: "www.phantasialand.de｜遊園地の営業カレンダー"
+    url: "https://www.phantasialand.de/de/themenpark/oeffnungszeiten/"
+  - title: "www.phantasialand.de｜シャトル時刻表・臨時乗り場・駐車場"
+    url: "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/"
+  - title: "www.allwetterzoo.de｜動物園の家族券・駐車料金"
+    url: "https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/"
+  - title: "www.allwetterzoo.de｜メランティ熱帯館"
+    url: "https://www.allwetterzoo.de/de/zoo-entdecken/tierwelten/merantihalle/"
+  - title: "www.stadtwerke-muenster.de｜ミュンスター市バスの年末年始ダイヤ"
+    url: "https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel"
+  - title: "www.miniatur-wunderland.de｜入場枠のカレンダー"
+    url: "https://www.miniatur-wunderland.de/tickets"
+  - title: "www.miniatur-wunderland.de｜ミニチュア・ワンダーランドの入館料"
+    url: "https://www.miniatur-wunderland.de/besuchen/planen/preise/"
+  - title: "www.miniatur-wunderland.de｜倉庫街の入口・公共交通・駐車場"
+    url: "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/anfahrt/"
+  - title: "www.miniatur-wunderland.de｜模型空港の仕組み"
+    url: "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/flughafen-knuffingen-airport"
+  - title: "www.miniatur-wunderland.de｜模型のハンブルク"
+    url: "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/hamburg"
+  - title: "www.miniatur-wunderland.de｜クヌッフィンゲンの街と消防車"
+    url: "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen"
 ---
 
-# ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、大晦日・元日に遊べる3都市
+# ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン
 
-元日に子どもと出かけるなら、ミュンスターの動物園は朝9時から、ハンブルクのミニチュア・ワンダーランドは日別の時間枠で入れます。一方、ブリュールのファンタジアラントは大晦日18時で閉園し、元日は休園です。デュッセルドルフからの日帰り、1泊、2泊に分けて、子どもがいちばん楽しみにしている日に合わせて選べる3つの旅を紹介します。
+元日の朝、子どもと向かうなら、水中のオオカワウソに会えるミュンスターの熱帯館へ。遊園地の光を目当てにブリュールへ行くなら、元日は休園なので大晦日までに出かけましょう。2泊できる家族には、列車が遅れても模型飛行機の離陸を見逃さずにすむよう、真ん中の一日をハンブルクの倉庫街で過ごす旅を提案します。
 
-## 冬休みはいつ？ 3都市の大晦日・元日を比較
+## 大晦日と元日の営業早見表｜最終入場は何時？
 
-NRW州の学校のクリスマス休暇は**2026年12月23日（水）から2027年1月6日（水）まで**。12月31日は木曜、1月1日は金曜です。下表は各施設の通常入場についての案内です。夜間の特別イベントや夕食は別に予約が必要なことがあります。[NRW州学校省の休暇日程](https://bass.schule.nrw/191.htm)
+| デュッセルドルフ発 | 12月31日（木） | 1月1日（金） | 先に決めること |
+| --- | --- | --- | --- |
+| 1. ブリュールのファンタジアラント｜日帰りかケルンに1泊 | 11〜18時。18時は閉園時刻。朝から遊ぶなら11時着を目標に | 休園。専用シャトルも運休 | 入園日と家族全員のチケット代 |
+| 2. ミュンスターのアルヴェッター動物園｜日帰りか1泊 | 9〜13時。最終入園12時、動物舎は12時30分まで | 9〜17時。最終入園16時、動物舎は16時30分まで | 駅に着く時刻と、熱帯館で過ごせる時間 |
+| 3. ハンブルクのミニチュア・ワンダーランド｜2泊 | 開館。営業時間は日別カレンダーで確認 | 開館。予約できる入場枠は空き状況による | 列車と宿を手配する前に入場枠を確認 |
 
-| 行き先・おすすめの日数 | 12月24〜26日 | 12月31日 | 1月1日 | どんな家族に向く？ |
-| --- | --- | --- | --- | --- |
-| ブリュール／ケルン・日帰り〜1泊 | 24・25日休園、26日は11〜20時 | 11〜18時 | 休園 | 光の演出や乗り物を選びたい家族。夜更かしせず帰れる |
-| ミュンスター・日帰り〜1泊 | 24日は9〜13時、25・26日は9〜17時 | 9〜13時、入園は12時まで | 9〜17時、入園は16時まで | 短い距離を歩いて休みたい幼児連れ。午前に動ける家庭 |
-| ハンブルク・2泊 | ミニチュア・ワンダーランドは年中無休。時間は日別 | 日別の時間枠 | 日別の時間枠 | 模型や鉄道が好きな子、天気に左右されにくい宿泊旅行を選びたい家族 |
+![①ケルン南のブリュール、②ミュンスター、③北部のハンブルク](/assets/images/living/germany-new-year-family-trips-guide-map-v2.webp "番号は早見表と各見出しに対応します。三つの宿泊先候補の位置関係を示す概略図です。編集部作成、縮尺不同。")
 
-## ブリュールとケルン｜光に包まれる大晦日、夜は早めに宿へ
+地図の番号はそれぞれ別の旅行先です。1泊なら、ブリュールでは遊んだ後に、ミュンスターでは遊ぶ前日に泊まると、短い営業時間を無理なく使えます。
 
-冬季イベント「Wintertraum」は2027年1月24日まで。クリスマス後なら12月27〜30日は通常の11〜20時、大晦日は18時までです。日付指定のオンライン販売で、入場料は来園日と残数で変わります。家族全員の年齢を入力して出た総額を見てから、宿や列車を予約しましょう。冬に運休する水上アトラクションもあるので、子どもには公式の一覧から「乗りたいもの」と「見たいショー」を一つずつ選んでもらうと、暗くなる前から楽しめます。[冬のプログラム](https://www.phantasialand.de/de/themenpark/wintertraum/)・[日別営業カレンダー](https://www.phantasialand.de/de/themenpark/oeffnungszeiten/)
+NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027年1月6日（水）まで。クリスマスに出かける場合、遊園地は24・25日休園、26日は11〜20時。動物園は24日が大晦日と同じ短縮営業、25・26日が元日と同じ通常の冬時間です。模型の博物館は3日とも開館します。表は通常入場の案内で、年越しの特別プログラムや食事は別に予約が必要な場合があります。
 
-**デュッセルドルフからの入口は Brühl (Rheinl) 駅。** 駅から専用シャトルの往復は1人6ユーロ、身長1m以下の子どもは無料です。工事に伴う乗り場変更が案内されているため、駅の名前と一緒に公式の乗り場図を保存しておきましょう。車なら園のP1（Mystery）かP2（China）で、乗用車は1日8ユーロ、予約不可。大人2人と身長1m超の子ども1人なら、シャトル代だけで18ユーロです。[公式アクセス・駐車案内](https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/)
+[NRW州の学校休暇](https://bass.schule.nrw/191.htm) · [遊園地カレンダー](https://www.phantasialand.de/de/themenpark/oeffnungszeiten/) · [動物園の特別営業時間](https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/) · [ミニチュア・ワンダーランドの日別営業時間](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/)
 
-**1泊の組み方**は、12月30日に荷物をケルンの宿に預けてから遊園地へ行き、31日は駅近くで昼食をとって帰る方法。逆に31日に入園するなら、先に夕食の席を押さえ、帰りのシャトルと列車に余裕を取りましょう。元日まで泊まる家庭は、1月1日は休園なので、翌朝はホテルでゆっくりしてから川沿いを歩く程度に。ケルンでのベビーカー移動や休憩地点は[ケルン子連れ旅行ガイド](/germany/ja/living/cologne-family-trip/)で確認できます。
+## 1. ブリュールとケルン｜遊園地の明かりをゆっくり見るなら30日 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.8%2C6.87944444)
 
-## ミュンスター｜大晦日は昼まで、元日は熱帯館もゆっくり
+:::photo-gallery
+![冬の装飾がない時期のベルリン地区。回転ブランコの噴水（2019年）](/assets/images/living/new-year-trips-bruehl-01.webp "冬の装飾がない時期のベルリン地区。回転ブランコの噴水（2019年）")
+![メキシコ地区の水路。急流を下るチアパスの水しぶきが道のそばまで上がる（2019年）](/assets/images/living/new-year-trips-bruehl-02.webp "メキシコ地区の水路。急流を下るチアパスの水しぶきが道のそばまで上がる（2019年）")
+![塔の屋根が目印のファンタジー地区。広場から池の方へ下る道が見える（2019年）](/assets/images/living/new-year-trips-bruehl-03.webp "塔の屋根が目印のファンタジー地区。広場から池の方へ下る道が見える（2019年）")
+![赤い柱のあずまやを囲むチャイナタウンの広場（2019年）](/assets/images/living/new-year-trips-bruehl-04.webp "赤い柱のあずまやを囲むチャイナタウンの広場（2019年）")
+![水辺から見たホテル・リンバオ。庭の木々の向こうに客室の窓が並ぶ（2019年）](/assets/images/living/new-year-trips-bruehl-05.webp "水辺から見たホテル・リンバオ。庭の木々の向こうに客室の窓が並ぶ（2019年）")
+![岩の間を縫って走るディープ・イン・アフリカ地区のレール（2019年）](/assets/images/living/new-year-trips-bruehl-06.webp "岩の間を縫って走るディープ・イン・アフリカ地区のレール（2019年）")
+![中庭を囲むホテル・マタンバ。木々の間からコースターのレールがのぞく（2019年）](/assets/images/living/new-year-trips-bruehl-07.webp "中庭を囲むホテル・マタンバ。木々の間からコースターのレールがのぞく（2019年）")
+![ミステリー地区の上空から見た岩山とレール。奥に高い塔が立つ（2019年）](/assets/images/living/new-year-trips-bruehl-08.webp "ミステリー地区の上空から見た岩山とレール。奥に高い塔が立つ（2019年）")
+:::
 
-アー湖（Aasee）の西側にあるアルヴェッター動物園（Allwetterzoo）では、園内の散歩にメランティ熱帯館の屋内観察を組み合わせられます。**12月31日は12時で最終入園、動物舎は12時30分、園は13時で終了。** デュッセルドルフから朝遅めに出たい家族には、冬の通常営業時間が適用される元日のほうが歩きやすいでしょう。元日の動物舎は16時30分、園は17時までです。[動物園の特別営業時間・アクセス](https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/)
+大きな回転ブランコが噴水の上を飛ぶベルリン地区。最初の写真と冒頭の雪景色を見比べると、同じ乗り物を囲む広場の表情が冬にどう変わるかが分かります。子どもと一緒に昼間に目印を一つ決めて、夕方、明かりがともったらもう一度その場所に戻ってみましょう。
 
+冬のイベント「Wintertraum」は2027年1月24日まで。12月27〜30日は11〜20時で、大晦日より日暮れの後に2時間長く遊べます。年明けは1月1日と12・13日が休園。日付指定の公式ショップで家族分の入園料を比べてから、列車や宿を決めましょう。
+
+### シャトルの乗り場は駅前広場を抜けた先
+
+列車を降りるのは Brühl (Rheinl) 駅。工事中の臨時乗り場は Comesstraße にあります。駅前広場を宮殿に向かって渡り、右手の舗装路を約100m進んだら右折。Max-Ernst-Allee の道幅が狭まった所を渡り、約60m直進すると、地下道の手前左側に停留所があります。園の案内では徒歩約2分。ベビーカーや荷物がある場合は乗り換えに余裕を取りましょう。
+
+冬ダイヤの最初の便は駅を10時25分に出て、路面電車の Brühl Mitte に10時30分、園に10時45分着の予定です。運賃は往復1人6ユーロで現金のみ。身長1m以下の子どもは無料なので、大人2人と身長がちょうど1mの子なら計12ユーロ、1mを超えれば計18ユーロです。車ならP1（Mystery）かP2（China）が乗用車1台1日8ユーロ。予約はできません。
+
+### 雨が降ってきたときと、18時に閉まる日の帰り方
+
+晴れていればベルリン地区でスケートを。冷たい雨なら、屋内で遊べる「Maus au Chocolat」を候補に、利用条件を先に確認します。90cm未満は乗れず、90〜120cmの子どもには大人の同伴が必要です。水の乗り物はチアパスが冬の営業対象ですが、River Quest、Wakobato、Wözl’s Wassertreter は冬季休止。雨脚が強ければ点灯まで待たずに、ケルンの宿で着替えて早めの夕食に切り替えてもよいでしょう。
+
+1泊するなら、30日にケルンの宿へ荷物を預けて入園し、31日は駅の近くで昼食をとって帰るのが気楽です。大晦日に遊ぶ場合は、夕食の予約時刻から列車とシャトルを逆算し、当日の帰りの便を往路の停留所で確認。閉園の18時まで並ぶと間に合わないなら、最後の乗り物の代わりに広場を一周して出口へ。元日はケルンの川沿いを短く歩く程度にしましょう。
+
+[冬の乗り物とチケット](https://www.phantasialand.de/de/themenpark/wintertraum/) · [乗り場図・時刻表・駐車場](https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/) · [Maus au Chocolat の利用条件](https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/maus-au-chocolat/) · [子連れで歩くケルン](/germany/ja/living/cologne-family-trip/)
+
+## 2. ミュンスター｜動物舎が閉まるのは大晦日12時30分、元日16時30分 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.94638889%2C7.59166667)
+
+:::photo-gallery
+![ミュンスターのアルヴェッター動物園。旗の先に入園口がある（2024年3月）](/assets/images/living/new-year-trips-muenster-01.webp "ミュンスターのアルヴェッター動物園。旗の先に入園口がある（2024年3月）")
+![動物園行きのバスに乗り換えるミュンスター中央駅（2019年）](/assets/images/living/new-year-trips-muenster-02.webp "動物園行きのバスに乗り換えるミュンスター中央駅（2019年）")
+![白い動物の輪郭をかたどった入口付近の広場（2006年）](/assets/images/living/new-year-trips-muenster-03.webp "白い動物の輪郭をかたどった入口付近の広場（2006年）")
+![屋根のある園路と、木立の間の屋外の道が接するところ（2006年）](/assets/images/living/new-year-trips-muenster-04.webp "屋根のある園路と、木立の間の屋外の道が接するところ（2006年）")
 ![ミュンスターの動物園内にある種の保全施設の外観](/assets/images/living/muenster-zoo-campus.webp "ミュンスターの動物園内にある種の保全施設。2024年2月撮影。")
+![木々の間に網を張った猛禽類の飼育場（2006年当時）](/assets/images/living/new-year-trips-muenster-05.webp "木々の間に網を張った猛禽類の飼育場（2006年当時）")
+![水辺の鳥を見渡せる低い岸と池（2006年当時）](/assets/images/living/new-year-trips-muenster-06.webp "水辺の鳥を見渡せる低い岸と池（2006年当時）")
+![冬のアー湖。手前の木々の向こうに対岸の並木が続く（2018年1月）](/assets/images/living/new-year-trips-muenster-07.webp "冬のアー湖。手前の木々の向こうに対岸の並木が続く（2018年1月）")
+![アー湖の桟橋と水面に映る夕日。大晦日の前日に撮影（2008年12月30日）](/assets/images/living/new-year-trips-muenster-08.webp "アー湖の桟橋と水面に映る夕日。大晦日の前日に撮影（2008年12月30日）")
+:::
 
-**家族の実額**は、大人2人と3〜14歳の子1人ならオンライン家族券60.40ユーロ、当日窓口69.40ユーロ。同条件で子どもが2人ならオンライン73.90ユーロです。車の駐車は24時間5ユーロなので、家族4人の入園と駐車は計78.90ユーロ。電車なら Münster (Westf) Hbf で市バス14番に乗り「Zoo/LWL-Naturkundemuseum」で下車。駅から園入口まで約30分で、祝日の出発時刻は当日の日付で検索してください。[公式料金表](https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/)
+大晦日、11時40分に入園できても、メランティ熱帯館が閉まるまであと50分。ここには入口から歩く時間も含まれます。12時近くにミュンスター中央駅に着く列車なら、その日は駅の近くに宿を取り、動物園を元日の朝に回すほうがゆっくりできます。
 
-**乳幼児連れの1泊例**は、31日午後に駅周辺の宿へ入り、夕食と就寝を普段に合わせる過ごし方です。元日は午前に熱帯館、昼食のあと屋外で見たい動物を一つ選び、昼寝に合わせて帰途へ。動物園の名称は「全天候型」ですが、施設間は屋外を歩きます。雨よけと、熱帯館で脱いだ上着をしまう袋が役立ちます。
+### 中央駅から14番バスへ。駅に着くのが何時なら間に合う？
 
-## ハンブルク｜模型空港を旅の中心にした2泊3日
+Münster (Westf) Hbf から市バス14番で「Zoo/LWL-Naturkundemuseum」へ。動物園によると駅から入口まで約30分です。大晦日は中央駅を朝5時から出る市バスが土曜ダイヤ、元日は朝8時ごろから日曜ダイヤ。これは市バス全体の運行案内です。14番の発車時刻は利用日を指定して調べましょう。
 
-赤れんがの倉庫街にあるミニチュア・ワンダーランドは、鉄道の模型だけでなく、滑走路を備えたクヌッフィンゲン空港も見どころ。大晦日と元日を含む年中無休ですが、入場できる時間は日ごとに変わります。**予約する順番は、行きたい日の入場枠、列車、宿。** 休日は当日入場の待ち時間が長くなることもあり、幼児と一緒なら昼寝の前後に確実に入れる枠を選ぶほうが過ごしやすくなります。[日別の営業案内](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/)・[公式チケット](https://www.miniatur-wunderland.de/tickets)
+例えば、31日に熱帯館までの移動と見学に2時間を取りたいなら、10時30分までに入園を。10時ごろにはバスに乗れるよう、列車が着いてから停留所を探す時間も見込んでおきます。列車が遅れて昼にかかるなら、明るく風の穏やかなうちにアー湖を少し歩くか、雨なら宿でひと休みして翌朝に備えましょう。
 
-![ハンブルクのミニチュア・ワンダーランドに再現された空港](/assets/images/living/hamburg-wunderland-airport.webp "ミニチュア・ワンダーランドの模型空港「クヌッフィンゲン空港」。2025年撮影。")
+### メランティ熱帯館で、水の中から木の上まで
 
-大人22ユーロ、15歳以下13ユーロ、親または祖父母と一緒の身長1m未満の子どもは無料。大人2人と身長1m以上の小学生1人で57ユーロです。公共交通は「Baumwall」駅またはバス6番「Auf dem Sande/Speicherstadt」が目印。公式が案内する24時間駐車場の一つは Parkhaus Speicherstadt（Am Sandtorkai 6、高さ制限1.95m）。ルーフボックスを付けた車は実際の車高を確認しましょう。[入館料](https://www.miniatur-wunderland.de/besuchen/planen/preise/)・[入口と駐車場](https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/anfahrt/)
+約2,500㎡の熱帯館に入ったら、まず滝の音に耳を澄ませてみてください。ホエザルの声が混じっているかもしれません。低い位置からは水の中のオオカワウソを探し、橋や展望台に上がったら透明なドームの下を飛ぶ鳥を探します。上から見下ろしたとき、さっき立っていた水辺がどこにあるか、子どもと一緒に見つけられるでしょうか。
 
-| 日 | 晴れていれば | 冷たい雨・強い風なら |
+名前は「全天候型」でも、園内では屋根のない道も歩きます。上着をしまう袋を持ち、雨が強い日は熱帯館だけでも楽しめるように。ギャラリーの園路や飼育場は過去の様子です。当日は入口の園内図で熱帯館への道を確かめましょう。元日なら、昼食後に屋外で見たい動物を一つ選んでから、お昼寝に合わせて帰れます。
+
+### 家族券はどこで買う？ 大人2人と3〜14歳の子どもの例
+
+| 家族1日券の購入先 | 子ども1人 | 子ども2人 | 子ども2人と車1台の駐車料込み |
+| --- | --- | --- | --- |
+| オンライン | 60.40ユーロ | 73.90ユーロ | 78.90ユーロ |
+| 券売機 | 64.40ユーロ | 77.90ユーロ | 82.90ユーロ |
+| 当日窓口 | 69.40ユーロ | 82.90ユーロ | 87.90ユーロ |
+
+大人2人と子ども1人の「Familientageskarte GROSS」に、子どもを1人追加すると13.50ユーロ。駐車料は24時間5ユーロです。どちらの人数でも窓口よりオンラインが9ユーロ安く、当日券売機で買っても窓口より5ユーロ安くなります。
+
+[営業時間とアクセス](https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/) · [メランティ熱帯館](https://www.allwetterzoo.de/de/zoo-entdecken/tierwelten/merantihalle/) · [家族券と駐車料](https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/) · [市バスの年末年始ダイヤ](https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel)
+
+## 3. ハンブルク｜模型空港の離陸を間近で見る2泊3日 [Google マップ](https://www.google.com/maps/search/?api=1&query=53.54385%2C9.989303)
+
+:::photo-gallery
+![ミニチュア・ワンダーランドのクヌッフィンゲン空港。搭乗橋がつながった機体と地上車両（2025年）](/assets/images/living/hamburg-wunderland-airport.webp "ミニチュア・ワンダーランドのクヌッフィンゲン空港。搭乗橋がつながった機体と地上車両（2025年）")
+![本物のハンブルク倉庫街。運河を挟んで赤れんがの倉庫が並ぶ（2023年）](/assets/images/living/new-year-trips-hamburg-02.webp "本物のハンブルク倉庫街。運河を挟んで赤れんがの倉庫が並ぶ（2023年）")
+![模型のハンブルク市街。街路を目でたどると奥に駅の屋根が見える（2025年）](/assets/images/living/new-year-trips-hamburg-03.webp "模型のハンブルク市街。街路を目でたどると奥に駅の屋根が見える（2025年）")
+![ハーフェンシティの模型。波打つ屋根が目印のエルプフィルハーモニー（2025年）](/assets/images/living/new-year-trips-hamburg-04.webp "ハーフェンシティの模型。波打つ屋根が目印のエルプフィルハーモニー（2025年）")
+![クヌッフィンゲンの分かれ道を進む赤いトラック（2025年）](/assets/images/living/new-year-trips-hamburg-05.webp "クヌッフィンゲンの分かれ道を進む赤いトラック（2025年）")
+![ドイツ中部を再現した模型の移動遊園地。観覧車の後ろを列車が走る（2025年）](/assets/images/living/new-year-trips-hamburg-06.webp "ドイツ中部を再現した模型の移動遊園地。観覧車の後ろを列車が走る（2025年）")
+![スイスの模型。山を横切る高架橋の下にも線路がある（2025年）](/assets/images/living/new-year-trips-hamburg-07.webp "スイスの模型。山を横切る高架橋の下にも線路がある（2025年）")
+![港から丘の上まで建物が連なるモナコの模型（2025年）](/assets/images/living/new-year-trips-hamburg-08.webp "港から丘の上まで建物が連なるモナコの模型（2025年）")
+![パタゴニアの模型。切り立った岩山のすそを走る列車（2025年）](/assets/images/living/new-year-trips-hamburg-09.webp "パタゴニアの模型。切り立った岩山のすそを走る列車（2025年）")
+:::
+
+クヌッフィンゲン空港では、滑走路よりも先に、搭乗口に止まっている飛行機を一機選んでみてください。小さな車が機体を後ろへ押し出し、離れると、飛行機が自分で滑走路へ向かいます。エンジン音が高まって機首が上がるまで、親子で一機を追い続けられるでしょうか。
+
+広さ150㎡の空港を行き交うのは小型のセスナから大型のA380まで45種類。模型の世界に夜が来ると、機体の明かりで動きがよく分かります。時間が短ければ空港とハンブルクの街並みの2か所に絞り、前日に見た赤れんがの倉庫や運河を探してみてください。まだ余裕があれば、クヌッフィンゲンの消防署で次に出動する車を待つ楽しみもあります。
+
+### 営業時間と、家族全員が入れる時間枠を分けて確認
+
+ミニチュア・ワンダーランドは年中無休です。最初に公式の営業カレンダーで12月31日と1月1日の開館時間を見て、次にチケット画面で家族全員が入れる枠を選びます。ネットの販売枠が埋まっていても当日並べますが、待ち時間が長くなることがあります。元日に枠が取れなければ、到着日の夕方か、帰りの列車まで余裕のある2日午前も候補です。
+
+入館料は大人22ユーロ、15歳以下13ユーロ。親または祖父母と一緒の身長1m未満の子どもは無料です。ちょうど1mなら、ブリュールのシャトルは無料でも、ここでは子ども料金がかかります。大人2人と身長1mの子ども1人なら合計57ユーロです。
+
+入口は倉庫街の Kehrwieder 2。地下鉄なら Baumwall 駅、バスなら6番の「Auf dem Sande/Speicherstadt」が目印です。24時間営業の Parkhaus Speicherstadt（Am Sandtorkai 6）は車高制限1.95m。屋根に荷物を載せた車はルーフボックスも含めた高さを確認しておきましょう。
+
+| 元日に入館する場合 | 晴れていれば | 冷たい雨や強風なら |
 | --- | --- | --- |
-| 12月31日・到着 | 荷物を宿へ。日中に倉庫街の橋から運河を眺めて予約した夕食へ | 初日は移動と夕食に絞り、元日の入場時刻を確認 |
-| 1月1日・見学 | 午前または午後の予約枠で模型を見たあと、川沿いを少し歩く | 見学を一日の中心にして、昼食と休憩を館内や宿の近くで確保 |
-| 1月2日・帰宅 | 列車まで時間があれば内アルスター湖周辺へ | 荷物を預けず早めに中央駅へ。乗車ホームへの移動に余裕を取る |
+| 12月31日・到着 | 宿に荷物を預け、明るいうちに倉庫街の橋から運河を眺めて夕食へ | 宿へ直行。元日の入場枠とバス停を確認して早めの夕食に |
+| 1月1日・見学 | 模型で前日の景色を探したら、川沿いを少し散歩 | 見学を中心に、館内か宿の近くで食事と休憩を |
+| 1月2日・帰宅 | 列車まで余裕があれば内アルスター湖へ | 荷物を持って早めに中央駅へ。ホームまでの移動に余裕を取る |
 
-港までの位置関係や散歩の距離感は、地図付きの[ハンブルク1泊2日ガイド](/germany/ja/living/hamburg-weekend-trip/)で確認できます。
+[日別の営業時間](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/) · [入場枠の予約](https://www.miniatur-wunderland.de/tickets) · [入館料](https://www.miniatur-wunderland.de/besuchen/planen/preise/) · [公共交通と駐車場](https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/anfahrt/)
 
-デュッセルドルフやケルンで夕方から過ごす家族には、[大晦日の公演・ライン川沿いの花火規制・自宅での年越し](/germany/ja/events/columns/germany-silvester-fireworks-rules/)も参考になります。
+[模型空港](https://www.miniatur-wunderland.de/wunderland-entdecken/welten/flughafen-knuffingen-airport) · [模型のハンブルク](https://www.miniatur-wunderland.de/wunderland-entdecken/welten/hamburg) · [クヌッフィンゲン](https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen) · [港と倉庫街の歩き方](/germany/ja/living/hamburg-weekend-trip/)
 
-## 年越し当日に困らない予約チェック
+## 年越しの予約チェック｜夕食と帰りの便から決める
 
-1. **夕食は何時に、どの形式で食べられるか。** 宿にレストランがあっても、12月31日は時間指定のコースだけかもしれません。子ども用の食事、開始時刻、室料との別料金を宿に確認。キッチン付きなら到着前に朝食も用意します。[NRWの年末の店舗・交通の営業案内](/germany/ja/living/nrw-christmas-opening-hours-2026/)
-2. **部屋で何時に寝たいか。** 夜の花火の音を避けたい家族は、予約時に中庭側の部屋を希望し、館内の年越しイベント会場からの距離も確認。天候や混雑で帰りが遅れても夕食を取れるか、チェックイン期限も見ておきましょう。
-3. **宿泊を加えた総額はいくらか。** 施設料金に「予約画面に出た家族全員分の往復運賃＋家族の人数で検索した室料＋夕朝食＋駅や駐車場からの移動費」を加えます。ミュンスターなら近距離の日帰りと1泊で共通の入園料を固定し、宿と食事の差額だけで比較できます。
-4. **帰る時間から逆算する。** 入場枠や閉館時刻とは別に、施設を出る時刻、バス停、駅の乗換時間を家族で共有。とくに大晦日の時短営業と元日の休日ダイヤを分けて検索してください。[ドイツの列車旅行ガイド](/germany/ja/living/germany-train-travel-guide/)
+夕食の開始時刻と、子どもが寝たい時刻を並べてみましょう。大晦日の宿の夕食が遅い時間のコースだけなら、早い時間に子ども向けの食事を頼めるか、宿泊費に含まれるかを確認します。キッチン付きの宿なら、元日の朝食まで買ってからチェックインすると翌朝もゆっくりできます。
 
-日程・料金は2026年11月29日に施設と州の公式案内で確認。宿泊費、長距離列車の運賃、遊園地の入園料は予約日と家族構成で変わります。
+早く寝るなら中庭側で、館内の年越し会場から離れた部屋をリクエスト。列車が遅れたときのチェックイン期限と、夕食に間に合わない場合の対応も聞いておきます。日帰りなら、帰りたい時刻から列車、駅までのバス、施設の出口に立つ時刻までを順にメモします。行きと帰りで日付が違う場合はそれぞれ検索しましょう。
+
+日帰りと1泊で迷ったら、ミュンスターの例では入園料をそろえて、家族全員の往復運賃、現地のバス代か駐車料、人数を指定した部屋代、夕朝食を足してみましょう。宿泊で増える金額と、元日に熱帯館で増やせる時間を比べると、泊まる価値があるかを家族で相談しやすくなります。
+
+[NRW州の年末の買い物と交通](/germany/ja/living/nrw-christmas-opening-hours-2026/) · [ドイツの列車旅行](/germany/ja/living/germany-train-travel-guide/) · [デュッセルドルフとケルンでの年越し](/germany/ja/events/columns/germany-silvester-fireworks-rules/)
+
+施設、交通事業者、NRW州の公式案内を2026年12月15日に確認しました。時刻は現地時間です。入場枠の空き、列車と宿の料金、遊園地の入園料は予約時にご確認ください。写真は過去の撮影で、冬以外の季節のものも含みます。

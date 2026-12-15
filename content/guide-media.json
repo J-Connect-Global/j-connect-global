@@ -89,5 +89,62 @@
       "炭鉱の街を歩いてみる": "ルール地方の三つの見学先",
       "参考情報-2026年10月29日参照": "ルール地方の三つの見学先"
     }
+  },
+  "/germany/ja/living/germany-new-year-family-trips/": {
+    "map": "/assets/images/living/germany-new-year-family-trips-guide-map-v2.webp",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Phantasialand",
+      "https://de.wikipedia.org/wiki/Allwetterzoo_M%C3%BCnster",
+      "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+    ],
+    "aliases": {
+      "冬休みはいつ-3都市の大晦日-元日を比較": "大晦日と元日の営業早見表-最終入場は何時",
+      "ブリュールとケルン-光に包まれる大晦日-夜は早めに宿へ": "1-ブリュールとケルン-遊園地の明かりをゆっくり見るなら30日",
+      "ミュンスター-大晦日は昼まで-元日は熱帯館もゆっくり": "2-ミュンスター-動物舎が閉まるのは大晦日12時30分-元日16時30分",
+      "ハンブルク-模型空港を旅の中心にした2泊3日": "3-ハンブルク-模型空港の離陸を間近で見る2泊3日",
+      "年越し当日に困らない予約チェック": "年越しの予約チェック-夕食と帰りの便から決める"
+    }
+  },
+  "/germany/ja/events/nrw-ice-rinks-winter-2026-27/": {
+    "map": "/assets/images/events/nrw-ice-rinks-winter-2026-27-guide-map-v2.webp",
+    "sources": [
+      "https://www.visitduesseldorf.de/attraktionen/eisbahn-koe-on-ice-2900b3b21a",
+      "https://commons.wikimedia.org/wiki/Category:Reiterstandbild_Friedrich_Wilhelm_III_in_Köln",
+      "https://www.zollverein.de/erleben/zollverein-eisbahn/"
+    ],
+    "aliases": {
+      "リンクが立つ-場所-が-冬の思い出になる": "3会場の開催期間と料金-家族4人で靴を借りるといくら",
+      "ケルン-小人の伝説が息づく旧市街で-騎馬像の周りを滑る": "2-ケルン-ホイマルクト広場の騎馬像をひと回り",
+      "エッセン-世界遺産の炉の横を-150メートル滑る": "3-エッセン-世界遺産のコークス炉に沿って滑る150m",
+      "デュッセルドルフ-ケーの端で滑る-ケー-オン-アイス": "1-デュッセルドルフ-並木道の先-噴水を囲むケー-オン-アイス",
+      "国境を越えるなら-屋根付きのリンクも": "冬休みのいつ滑る-クリスマスと年末年始の営業時間",
+      "誰に-どこが向いている": "3会場の開催期間と料金-家族4人で靴を借りるといくら",
+      "公式情報の確認ポイント": "冬休みのいつ滑る-クリスマスと年末年始の営業時間",
+      "冬の街の-もう一つの楽しみ方": "冬休みのいつ滑る-クリスマスと年末年始の営業時間"
+    }
+  },
+  "/germany/ja/living/cologne-city-guide/": {
+    "map": "/assets/images/living/cologne-city-guide-guide-map-v2.webp",
+    "aliases": {
+      "大聖堂が街の尺度を決める": "2-ケルン大聖堂-西正面の彫刻からローマの北門へ",
+      "ローマ都市から中世の交易都市へ": "3-旧市場-時計の下で舌を出すのは誰",
+      "旧市街は-古いもの-だけではない": "4-魚市場と川辺-大聖マルティン教会を二枚の写真で見比べる",
+      "ライン川の対岸から街を見る": "7-ドイツ地区の大階段-夕暮れの旧市街を眺める",
+      "ビールと食堂から知るケルン気質": "食堂でひと休み-ケルシュのグラスとコースター",
+      "半日と一日の違い": "位置関係と基本ルート",
+      "交通-見学で必要なこと": "出発前に確認する荷物と休館日"
+    }
+  },
+  "/germany/ja/living/duesseldorf-city-guide/": {
+    "map": "/assets/images/living/duesseldorf-city-guide-guide-map-v2.webp",
+    "aliases": {
+      "日本人街は戦後の経済交流から生まれた": "2-日本人街-カタカナの通り名と二つの書店",
+      "ケーニヒスアレーは都市計画を見る場所": "4-ケーニヒスアレー-噴水から並木を見通す",
+      "旧市街は-世界一長いバー-以上のもの": "5-旧市街-マルクト広場で二つの塔を見分ける",
+      "ライン川の遊歩道が街を水辺へ戻した": "7-ライン川の遊歩道-時計に似た水位計まで",
+      "日本とのつながりを一日でどう見るか": "2-日本人街-カタカナの通り名と二つの書店",
+      "半日か一日か": "位置関係と基本ルート",
+      "交通-営業情報で必要なこと": "中央駅に戻る前に-路線と段差の確認"
+    }
   }
 }

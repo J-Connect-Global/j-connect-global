@@ -4155,14 +4155,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-27",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-04-01"
     },
     "title": "ドイツワインは「白」の国？｜13の産地、リースリング、ラベルの「カビネット」「シュペートレーゼ」の読み方",
     "category": "季節・文化",
-    "summary": "ビールの国として知られるドイツは、実はワインの国でもあります。13ある産地、最も多く植えられているリースリング、約7割を占める白ワイン、そしてラベルに書かれた「カビネット」「トロッケン」などの言葉の意味を、ドイツワイン協会と連邦統計局の資料をもとに紹介します。",
+    "summary": "辛口を探すなら、まずtrockenの文字を。同じRiesling Spätleseでも甘さの違う2本のラベルを比べ、産地名からドイツの13のワイン産地を地図でたどります。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-12-15",
     "tags": [
       "ワイン",
       "ドイツワイン",
@@ -4172,11 +4172,11 @@
       "食文化",
       "ライン川"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "german-beer-purity-law",
+      "germany-winery-tours",
       "rhine-river-relax-guide",
-      "german-bread-culture"
+      "germany-supermarket-wine"
     ],
     "city": "ドイツ全土",
     "location": "",
@@ -4184,34 +4184,74 @@
     "official_url": "https://www.deutscheweine.de/regionen",
     "official_sources": [
       {
-        "title": "ドイツワイン協会（DWI）：13の産地",
-        "url": "https://www.deutscheweine.de/regionen"
+        "title": "EU委任規則2019/33付属書III、31〜32ページ｜発泡性と非発泡性の糖分表示（PDF）（2026年12月15日確認）",
+        "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32019R0033_lblwine_annex_3_part_A.pdf"
       },
       {
-        "title": "ドイツワイン協会（DWI）：13の産地のプロフィール",
-        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/783/die-13-deutschen-weinbaugebiete-im-profil"
-      },
-      {
-        "title": "ドイツワイン協会（DWI）：プレディカート（品質の段階）",
-        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
-      },
-      {
-        "title": "ドイツワイン協会（DWI）：味の表示",
+        "title": "ドイツワイン協会（DWI）｜味わいの表現とfeinherb（2026年12月15日確認）",
         "url": "https://www.deutscheweine.de/wein-probieren/195/geschmacksrichtungen"
       },
       {
-        "title": "連邦統計局：2025年のワイン生産",
+        "title": "ドイツワイン法第20条｜プレディカートの審査、増醸と収穫条件（2026年12月15日確認）",
+        "url": "https://www.gesetze-im-internet.de/weing_1994/__20.html"
+      },
+      {
+        "title": "DWI｜プレディカートと収穫時の果汁の比重（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
+      },
+      {
+        "title": "DWI｜ヨハニスベルク城に伝わる1775年の遅摘みの逸話（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/hoehepunkt-der-weinkultur/308/schloss-johannisberg"
+      },
+      {
+        "title": "ドイツ連邦統計局｜2025年のワイン生産と色別の割合（2026年12月15日確認）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_105_412.html"
       },
       {
-        "title": "ワイン法 第20条（プレディカートワインの品質審査）",
-        "url": "https://www.gesetze-im-internet.de/weing_1994/__20.html"
+        "title": "ドイツ連邦統計局｜ワインと果汁の生産量、2025年の行と注記（2026年12月15日確認）",
+        "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Wein/Tabellen/weinerzeugung-deutschland.html"
+      },
+      {
+        "title": "ドイツ連邦統計局｜醸造用ブドウの品種別栽培面積、2025年の列（2026年12月15日確認）",
+        "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Wein/Tabellen/rebflaeche.html"
+      },
+      {
+        "title": "DWI｜リースリングの熟し方と香り（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/rebsorte/105/riesling"
+      },
+      {
+        "title": "DWI｜シュペートブルグンダーとピノ・ノワール（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/rebsorte/94/sp%C3%A4tburgunder-pinot-noir"
+      },
+      {
+        "title": "ドイツワイン法第3条第1項｜指定された13の産地（2026年12月15日確認）",
+        "url": "https://www.gesetze-im-internet.de/weing_1994/__3.html"
+      },
+      {
+        "title": "ドイツ連邦統計局｜2025年の産地別栽培面積（ha）（2026年12月15日確認）",
+        "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Wein/Tabellen/rebflaeche-weinanbaugebiete.html"
+      },
+      {
+        "title": "DWI｜フェーダーヴァイサーの発酵と持ち運び方（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/weinerzeugnis/169/federwei%C3%9Fer"
+      },
+      {
+        "title": "DWI催事記録｜ケーニヒスバッハでの2026年秋の提供例（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/veranstaltung/18712/federwei%C3%9Fer-ausschank-im-weinland-k%C3%B6nigsbach"
+      },
+      {
+        "title": "青少年保護法第9条第1・2項｜公共の場での酒類の提供と飲用（2026年12月15日確認）",
+        "url": "https://www.gesetze-im-internet.de/juschg/__9.html"
+      },
+      {
+        "title": "青少年保護法第1条第1項｜年齢区分と身上監護権者の定義（2026年12月15日確認）",
+        "url": "https://www.gesetze-im-internet.de/juschg/__1.html"
       }
     ],
     "image": "/assets/img/events/german-wine-regions-guide.webp",
-    "image_alt": "ライン川沿いのブドウ畑を眺めるワインのテラス",
-    "image_caption": "AI生成の編集イメージ。ライン川沿いのブドウ畑を眺めるワインのテラス。",
-    "image_credit": "J-Connect"
+    "image_alt": "ブレムの集落の横でモーゼル川が大きく曲がり、斜面のブドウ畑が紅葉する風景",
+    "image_caption": "⑥ モーゼル。ブレムで川が大きく折り返すところを、ブドウ畑の斜面から望む（2015年10月撮影）。",
+    "image_credit": "Kiefer. / Wikimedia Commons / CC BY 2.0"
   },
   {
     "slug": "germany-winery-tours",
@@ -4231,14 +4271,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-01-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-20"
     },
     "title": "ドイツのワイナリー巡り｜デュッセルドルフ発、4産地の試飲・見学・収穫体験",
     "category": "季節・文化",
-    "summary": "アール、モーゼル、ラインガウ、プファルツの醸造所を、試飲料金・人数・予約方法で比較。車を使わない日帰りと1泊の旅程、ワイン祭り、子どもと楽しめる修道院や公園を紹介します。",
+    "summary": "予約なしの木樽蔵はアール、英語で試すリースリングはモーゼル。ラインガウでは修道院から歩いてセラーへ、プファルツでは街道の町で地下蔵へ。デュッセルドルフから列車で訪ねる4産地の料金、集合場所、帰りの便を比べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ワイナリー巡り",
       "ワイン街道",
@@ -4247,11 +4287,13 @@
       "デュッセルドルフ発",
       "ワイン祭り"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "german-wine-regions-guide",
+      "germany-supermarket-wine",
+      "germany-train-travel-guide",
       "rhine-river-relax-guide",
-      "germany-train-travel-guide"
+      "germany-brewery-tours-altbier-koelsch"
     ],
     "city": "ドイツ西部",
     "location": "ドイツの4つのワイン産地",
@@ -4259,32 +4301,158 @@
     "official_url": "https://www.deutscheweine.de/regionen",
     "official_sources": [
       {
-        "title": "醸造組合の料金・実施条件（2026年11月29日確認）",
+        "title": "ドイツ鉄道｜旅行日を指定して往復の列車を検索（2026年12月15日確認）",
+        "url": "https://www.bahn.de/"
+      },
+      {
+        "title": "マイショス＝アルテナール醸造組合｜集合場所、2027年の料金と時刻、予約試飲（2026年12月15日確認）",
         "url": "https://www.wg-mayschoss.de/weinproben/"
       },
       {
-        "title": "市観光案内の施設情報（2026年11月29日確認）",
+        "title": "醸造組合の直売所案内｜マイショス店の番地と年末年始の休み（2026年12月15日確認）",
+        "url": "https://www.wg-mayschoss.de/UEber-uns/Unsere-Vinotheken/"
+      },
+      {
+        "title": "アール谷観光局｜地下蔵の所要時間と2026年12月の日別開催枠（2026年12月15日確認）",
+        "url": "https://www.ahrtal.com/de/weinproben/kellerfuehrung-bei-der-winzergenosse/event.html"
+      },
+      {
+        "title": "ドイツワイン協会｜アールの斜面と赤ワイン品種（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/anbaugebiet/64/ahr"
+      },
+      {
+        "title": "アール谷観光局｜レマーゲンとアール谷鉄道の接続（2026年12月15日確認）",
+        "url": "https://www.ahrtal.com/de/anreise"
+      },
+      {
+        "title": "mobil.nrw｜2026年12月13〜20日のRB30運休区間と代替列車（2026年12月15日確認）",
+        "url": "https://www.mobil.nrw/spnv-meldungen.html"
+      },
+      {
+        "title": "ミッテルライン鉄道｜アール谷のRB32とレマーゲンでの接続（2026年12月15日確認）",
+        "url": "https://www.mittelrheinbahn.de/de/ahrtalbahn-rb32/ahrtal"
+      },
+      {
+        "title": "モーゼルワイン鉄道｜ブライから支線をたどる18分間（2026年12月15日確認）",
+        "url": "https://www.moselwein-bahn.de/de/fahrplaene-strecke/strecke"
+      },
+      {
+        "title": "ライン・モーゼル交通連合｜旅行日の時刻表検索（2026年12月15日確認）",
+        "url": "https://www.vrminfo.de/fahrplanauskunft/"
+      },
+      {
+        "title": "トラーベン＝トラーバッハ市観光案内｜エミル・フランツの試飲と連絡先（2026年12月15日確認）",
         "url": "https://www.traben-trarbach.de/de/weingut-emil-franz.html"
       },
       {
-        "title": "公式予約・年齢別料金（2026年11月29日確認）",
+        "title": "マルティン・ミュレン｜試飲の言語と季節別の営業時間（2026年12月15日確認）",
+        "url": "https://muellen.de/index.php/de/weinprobe-traben-trarbach"
+      },
+      {
+        "title": "ウルリヒ・ラングート｜必要な大人人数、所要時間、子どもの飲み物（2026年12月15日確認）",
+        "url": "https://weingut-langguth.de/kontakt/"
+      },
+      {
+        "title": "ドイツワイン協会｜ラインガウの川の曲がりと南向きの斜面（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/anbaugebiet/69/rheingau"
+      },
+      {
+        "title": "シュタインベルクの公式予約｜駐車場、年齢別の料金、催行条件（2026年12月15日確認）",
         "url": "https://shop.kloster-eberbach.de/article/157"
       },
       {
-        "title": "Wiesbaden市のワイン祭り公式案内（2026年11月29日確認）",
+        "title": "エーバーバッハ修道院｜バス停と醸造所の所在地（2026年12月15日確認）",
+        "url": "https://kloster-eberbach.de/de/anfahrt"
+      },
+      {
+        "title": "ライン・マイン交通連合｜172番バスの運行期間と変更情報（2026年12月15日確認）",
+        "url": "https://www.rmv.de/c/de/start/rtv/mobilitaet-vor-ort/fahrplaene-linien-und-netze"
+      },
+      {
+        "title": "172番バス往復時刻表｜2026年12月13日から2027年12月11日まで（PDF）（2026年12月15日確認）",
+        "url": "https://www.rmv.de/c/fileadmin/import/timetable/RTV_Linienfahrplan_Linie_172_gueltig_ab_13.12.2026_1.pdf"
+      },
+      {
+        "title": "エーバーバッハ修道院｜家族向けの謎解き券と入場範囲（2026年12月15日確認）",
+        "url": "https://shop.kloster-eberbach.de/article/283"
+      },
+      {
+        "title": "ヴィースバーデン市｜2027年のラインガウ・ワイン週間（2026年12月15日確認）",
         "url": "https://www.wiesbaden.de/freizeit/feste/weinwoche"
       },
       {
-        "title": "公式の試飲条件・公開ツアー予約（2026年11月29日確認）",
+        "title": "ラインラント＝プファルツ州観光局｜ドイツ・ワイン街道の全体図（2026年12月15日確認）",
+        "url": "https://www.rlp-tourismus.com/de/touren/deutsche-weinstrasse-touristikrout/tour.html"
+      },
+      {
+        "title": "ダイデスハイム市｜鉄道と駅の設備（2026年12月15日確認）",
+        "url": "https://www.deidesheim.de/service/anreise-mobilitaet-vor-ort.html"
+      },
+      {
+        "title": "バッサーマン＝ヨルダン｜地下蔵見学の開催日と予約（2026年12月15日確認）",
+        "url": "https://shop.bassermann-jordan.de/kellerfuehrungen.html"
+      },
+      {
+        "title": "バッサーマン＝ヨルダン｜2026年12月19日の料金と試飲内容（2026年12月15日確認）",
+        "url": "https://shop.bassermann-jordan.de/kf12262-offentliche-kellerfuhrung-19-dezember-2026-11-uhr.html"
+      },
+      {
+        "title": "バッサーマン＝ヨルダン｜2027年2月6日の料金と試飲内容（2026年12月15日確認）",
+        "url": "https://shop.bassermann-jordan.de/kf0227-offentliche-kellerfuhrung-06-februar-2027-11-uhr.html"
+      },
+      {
+        "title": "バッサーマン＝ヨルダン｜醸造所の所在地と連絡先（2026年12月15日確認）",
+        "url": "https://www.bassermann-jordan.de/impressum"
+      },
+      {
+        "title": "ライヒスラート・フォン・ブール｜直売所の試飲条件と2027年の公開見学（2026年12月15日確認）",
         "url": "https://von-buhl.de/events/?sid=events-events"
       },
       {
-        "title": "IMI Wineryの募集要項（2026年11月29日確認）",
+        "title": "ライヒスラート・フォン・ブール｜直売所の年末年始の営業時間（2026年12月15日確認）",
+        "url": "https://von-buhl.de/kontakt/?sid=contact-approach-section"
+      },
+      {
+        "title": "ダイデスハイム市｜体験広場の設備と季節営業（2026年12月15日確認）",
+        "url": "https://www.deidesheim.de/familie-erlebnisgarten.html"
+      },
+      {
+        "title": "プファルツ観光局｜体験広場への徒歩アクセス（2026年12月15日確認）",
+        "url": "https://www.pfalz.de/de/sehenswuerdigkeit/deidesheim-erlebnisgarten"
+      },
+      {
+        "title": "ウルリヒ・ラングート｜ブドウの木の貸出料金と契約期間（PDF）（2026年12月15日確認）",
+        "url": "https://weingut-langguth.de/wp-content/uploads/2025/11/WUL-Rebstockpacht-Antrag_-Aktuell-2025-2.pdf"
+      },
+      {
+        "title": "IMI Winery｜マイカンマーでの収穫協力の募集（2026年12月15日確認）",
         "url": "https://www.imi-winery.de/mehr/erntehilfe/"
+      },
+      {
+        "title": "トラーベン＝トラーバッハ市観光案内｜町並みとワイン貯蔵庫（2026年12月15日確認）",
+        "url": "https://www.traben-trarbach.de/de/sehenswuerdigkeiten.html"
+      },
+      {
+        "title": "同市観光案内｜地下蔵ツアーの季節別日程と試飲の代替（2026年12月15日確認）",
+        "url": "https://www.traben-trarbach.de/de/unsere-fuehrungen.html"
+      },
+      {
+        "title": "エーバーバッハ修道院｜季節別の開館時間、入場料、段差の案内（2026年12月15日確認）",
+        "url": "https://kloster-eberbach.de/de/oeffnungszeiten-und-preise"
+      },
+      {
+        "title": "エーバーバッハ修道院｜圧搾機のある地下蔵と見学順路（2026年12月15日確認）",
+        "url": "https://kloster-eberbach.de/de/vor-ort/klosterrundgang"
+      },
+      {
+        "title": "RMVの鉄道時刻表G10｜ヴィースバーデン中央駅とエルトヴィレの土曜の接続（PDF）（2026年12月15日確認）",
+        "url": "https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf"
       }
     ],
     "image": "/assets/img/events/germany-winery-tours.webp",
-    "image_alt": "夕陽に透ける白ワインのグラスと、川の蛇行に沿って広がるぶどう畑のAI生成イメージ"
+    "image_alt": "トラーベン＝トラーバッハで大きく蛇行するモーゼル川と、両岸の町並みや斜面の畑",
+    "image_caption": "② トラーベン＝トラーバッハを南から望む。川が大きくカーブする内側が、駅とエミル・フランツがあるトラーベン地区（2025年5月撮影）。",
+    "image_credit": "Carsten Steger / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "slug": "germany-kleingarten-schrebergarten",
@@ -9027,14 +9195,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-03-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-10"
     },
     "title": "ドイツのビール醸造所見学ガイド｜デュッセルドルフのアルトとケルンのケルシュを訪ねる",
     "category": "季節・文化",
-    "summary": "旧市街のアルト5軒、ケルシュの貯蔵タンク、大聖堂前の老舗酒場、見学列車で巡るピルス工場を比較。料金、予約、アクセス、英語案内、飲まない方や子どもの参加条件から、半日のお出かけや週末旅行を選べます。",
+    "summary": "1人でアルトを飲み比べるならデュッセルドルフの城塔前へ。タンクからの試飲はケルン・カルク、酒場の舞台裏なら大聖堂前です。NRWの5つの見学を、集合場所、料金、案内言語、飲まない人や子どもの参加条件で比べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ドイツのビール",
       "醸造所見学",
@@ -9044,11 +9212,12 @@
       "ケルン",
       "NRW"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "german-beer-purity-law",
       "cologne-city-guide",
-      "duesseldorf-city-guide"
+      "duesseldorf-city-guide",
+      "germany-winery-tours"
     ],
     "city": "デュッセルドルフ・ケルンほか",
     "location": "",
@@ -9056,40 +9225,118 @@
     "official_url": "https://altbier-safari.de/faq",
     "official_sources": [
       {
-        "title": "アルトビール・サファリの料金・参加条件",
-        "url": "https://altbier-safari.de/faq"
+        "title": "アルトビール・サファリ｜5軒の名前、城塔前集合、料金と予約（2026年12月15日確認）",
+        "url": "https://altbier-safari.de/tour"
       },
       {
-        "title": "ユーリゲの見学予約",
+        "title": "ユーリゲ｜通常の団体見学と2027年の少人数向け日程（2026年12月15日確認）",
         "url": "https://uerige.de/reservierung/"
       },
       {
-        "title": "ブラウヴェルトの見学コース",
+        "title": "ユーリゲ｜所在地と年末の営業（2026年12月15日確認）",
+        "url": "https://uerige.de/kontakt/"
+      },
+      {
+        "title": "ユーリゲ｜仕込槽から冷却、貯蔵、樽詰めまで（2026年12月15日確認）",
+        "url": "https://uerige.de/brauerei/"
+      },
+      {
+        "title": "ブラウヴェルト・ケルン｜通常見学、コメディー付き、AR案内の違い（2026年12月15日確認）",
         "url": "https://www.brauwelt-koeln.de/pages/brauereifuhrungen"
       },
       {
-        "title": "ケルン観光局のフリュー見学案内",
+        "title": "ブラウヴェルト公式販売先｜2027年1月21日の回の手数料、言語、受付、最少催行人数（2026年12月15日確認）",
+        "url": "https://t.rausgegangen.de/tickets/brauereibesichtigung-brauwelt-koln-282"
+      },
+      {
+        "title": "ブラウヴェルト｜直売所の入口と営業時間（2026年12月15日確認）",
+        "url": "https://www.brauwelt-koeln.de/pages/oeffnungszeiten"
+      },
+      {
+        "title": "ブラウヴェルト｜所在地、最寄り停留所と問い合わせ先（2026年12月15日確認）",
+        "url": "https://www.brauwelt-koeln.de/pages/reservieren"
+      },
+      {
+        "title": "ケルン交通局（KVB）｜1番の停留所順（2026年12月15日確認）",
+        "url": "https://kvb.koeln/haltestellen/showline/512/1/"
+      },
+      {
+        "title": "KVB｜9番の停留所順（2026年12月15日確認）",
+        "url": "https://kvb.koeln/haltestellen/showline/512/9/"
+      },
+      {
+        "title": "ブラウヴェルト｜ジュンナーの仕込み、開放発酵とろ過（2026年12月15日確認）",
+        "url": "https://www.brauwelt-koeln.de/pages/brauerei"
+      },
+      {
+        "title": "ミューレン・ケルシュ｜団体向けの見学案内と英語のリクエスト（2026年12月15日確認）",
+        "url": "https://muehlenkoelsch.de/erleben/brauereifuehrung/"
+      },
+      {
+        "title": "フリュー直営案内｜集合場所、予約期限と定員（2026年12月15日確認）",
+        "url": "https://www.frueh-gastronomie.de/news-und-events/artikel/fruehs-brauhaus-tour.html"
+      },
+      {
+        "title": "フリュー申込書｜曜日別の時間枠と試飲の容量（PDF）（2026年12月15日確認）",
+        "url": "https://www.frueh-gastronomie.de/fileadmin/user_upload/BRAUHAUS-TOUR_Buchungsformular.pdf"
+      },
+      {
+        "title": "ケルン観光局｜フリューの施設所在地と見学内容（2026年12月15日確認）",
         "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/fruehs-brauhaus-tour"
       },
       {
-        "title": "ヴァルシュタイナーの来場案内",
+        "title": "ケルン観光局｜グラス、給仕、コースターの合図（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/essen-trinken/brauhaeuser"
+      },
+      {
+        "title": "ヴァルシュタイナー・ヴェルト｜見学列車、充填設備の休止日、年齢別料金（2026年12月15日確認）",
         "url": "https://warsteiner-welt.de/brauereibesichtigung/"
       },
       {
-        "title": "ドイツ醸造者連盟の地域別解説",
-        "url": "https://brauer-bund.de/biervielfalt/bierstile-in-deutschland/bierregionen/"
+        "title": "ヴァルシュタイナー・ヴェルト｜来場経路、駐車場と構内図（2026年12月15日確認）",
+        "url": "https://warsteiner-welt.de/kontakt/"
       },
       {
-        "title": "フランケン醸造博物館",
+        "title": "ドイツ醸造者連盟｜アルトの麦芽とホップの香り（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/bier/alt/"
+      },
+      {
+        "title": "ドイツ醸造者連盟｜ビールの種類と香り（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/biervielfalt/bierstile-in-deutschland/"
+      },
+      {
+        "title": "ドイツ醸造者連盟｜バンベルクのラオホビア（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/bier/rauchbier/"
+      },
+      {
+        "title": "ドイツ醸造者連盟｜ベルリーナー・ヴァイセ（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/bier/berliner-weisse/"
+      },
+      {
+        "title": "ヴァイエンシュテファン州立醸造所｜英語回、事前予約と同伴条件（2026年12月15日確認）",
+        "url": "https://www.weihenstephaner.de/en/our-brewery/brewery-tour"
+      },
+      {
+        "title": "同醸造所のドイツ語案内｜管理棟入口、靴と階段（2026年12月15日確認）",
+        "url": "https://www.weihenstephaner.de/unsere-brauerei/brauereifuehrung"
+      },
+      {
+        "title": "フランケン醸造博物館｜開館期、料金、冬季休館（2026年12月15日確認）",
+        "url": "https://brauereimuseum.de/"
+      },
+      {
+        "title": "フランケン醸造博物館｜5フロアの館内ツアーと追加の試飲（2026年12月15日確認）",
         "url": "https://brauereimuseum.de/fuehrungen/"
       },
       {
-        "title": "ヴァイエンシュテファン州立醸造所",
-        "url": "https://www.weihenstephaner.de/en/our-brewery/brewery-tour"
+        "title": "ドイツ醸造者連盟｜ピルスのホップと色（2026年12月15日確認）",
+        "url": "https://brauer-bund.de/bier/pils/"
       }
     ],
     "image": "/assets/img/events/germany-brewery-tours-altbier-koelsch.webp",
-    "image_alt": "木樽の注ぎ口のそばに並ぶ、濃い琥珀色のアルトと淡い金色のケルシュのイメージ"
+    "image_alt": "ケルン・カルクの仕込室に並ぶ銅色の釜と青いタイルの仕切り",
+    "image_caption": "③ ケルン・カルクのジュンナー醸造所の仕込室（2013年2月撮影）。現在のブラウヴェルトの敷地にある歴史的な設備。",
+    "image_credit": "M. Pfeiffer (Gordito1869) / Wikimedia Commons / CC BY 3.0"
   },
   {
     "id": "E042",

@@ -259,6 +259,8 @@ function render(source, catalog, missing, home, publicRecord = false, fragment =
       node.attrs = node.attrs.filter(entry => entry !== englishMetadata);
     }
     if (node.tagName === 'script') {
+      const guideMedia = attr('data-guide-media');
+      if (guideMedia) guideMedia.value = englishIllustrationUrl(guideMedia.value);
       if (attr('data-english-job-list')) {
         const data = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/jobs/jobs.json'), 'utf8'));
         const jobs = {};

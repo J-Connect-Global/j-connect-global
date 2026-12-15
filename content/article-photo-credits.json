@@ -11348,6 +11348,785 @@
         "/assets/images/living/germany-supermarket-wine-sekt-trocken-480w.webp"
       ],
       "source_title": "Rotkaeppchen Sekt Riesling Trocken"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moselschleife_Bremm,_Rheinland-Pfalz,_Germany_(21476475103).jpg",
+      "author": "Kiefer.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "トリミング・縮小・WebP変換。SNS用はJPEG。同ライセンスで掲載",
+      "files": [
+        "/assets/img/events/german-wine-regions-guide.webp",
+        "/assets/img/events/german-wine-regions-guide-768w.webp",
+        "/assets/img/events/german-wine-regions-guide-480w.webp"
+      ],
+      "source_title": "Moselschleife Bremm, Rheinland-Pfalz, Germany (21476475103)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2008_Selbach-Oster_Zeltinger_Schlossberg_Riesling_Sp%C3%A4tlese_Trocken_from_Zeltingen,_Mosel_(5026576199).jpg",
+      "author": "Michal Osmenda",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/mosel-riesling-spaetlese-trocken-2008.webp",
+        "/assets/images/events/mosel-riesling-spaetlese-trocken-2008-768w.webp",
+        "/assets/images/events/mosel-riesling-spaetlese-trocken-2008-480w.webp"
+      ],
+      "source_title": "2008 Selbach-Oster Zeltinger Schlossberg Riesling Spätlese Trocken from Zeltingen, Mosel (5026576199)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2007_Selbach-Oster_Graacher_Domprobst_Riesling_Sp%C3%A4tlese_Halbrtocken_from_Mosel_(5360436866).jpg",
+      "author": "Michal Osmenda",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/mosel-riesling-spaetlese-halbtrocken-2007.webp",
+        "/assets/images/events/mosel-riesling-spaetlese-halbtrocken-2007-768w.webp",
+        "/assets/images/events/mosel-riesling-spaetlese-halbtrocken-2007-480w.webp"
+      ],
+      "source_title": "2007 Selbach-Oster Graacher Domprobst Riesling Spätlese Halbrtocken from Mosel (5360436866)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Botrytis_riesling.jpg",
+      "author": "Tom Maack",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/riesling-noble-rot-rheingau-2005.webp",
+        "/assets/images/events/riesling-noble-rot-rheingau-2005-768w.webp",
+        "/assets/images/events/riesling-noble-rot-rheingau-2005-480w.webp"
+      ],
+      "source_title": "Botrytis riesling"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Riesling_grapes_leaves.jpg",
+      "author": "Tom Maack",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/rheingau-riesling-grapes-2005.webp",
+        "/assets/images/events/rheingau-riesling-grapes-2005-768w.webp",
+        "/assets/images/events/rheingau-riesling-grapes-2005-480w.webp"
+      ],
+      "source_title": "Riesling grapes leaves"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:VIVC9279_PINOT_NOIR_Cluster_in_the_field_17200.jpg",
+      "author": "Ursula Brühl, Julius Kühn-Institut (JKI), Federal Research Centre for Cultivated Plants, Institute for Grapevine Breeding Geilweilerhof - 76833 Siebeldingen, GERMANY",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/pinot-noir-cluster-field-2016.webp",
+        "/assets/images/events/pinot-noir-cluster-field-2016-768w.webp",
+        "/assets/images/events/pinot-noir-cluster-field-2016-480w.webp"
+      ],
+      "source_title": "VIVC9279 PINOT NOIR Cluster in the field 17200"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weinberg_Dernau.jpg",
+      "author": "Elvaube",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/ahr-dernau-vineyards-2015.webp",
+        "/assets/images/events/ahr-dernau-vineyards-2015-768w.webp",
+        "/assets/images/events/ahr-dernau-vineyards-2015-480w.webp"
+      ],
+      "source_title": "Weinberg Dernau"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Crziger_W%C3%BCrzgarten.jpg",
+      "author": "bn_mosel",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/mosel-uerzig-wuerzgarten-2007.webp",
+        "/assets/images/events/mosel-uerzig-wuerzgarten-2007-768w.webp",
+        "/assets/images/events/mosel-uerzig-wuerzgarten-2007-480w.webp"
+      ],
+      "source_title": "Ürziger Würzgarten"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bopparder_Hamm.jpg",
+      "author": "Frila",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/mittelrhein-bopparder-hamm-2007.webp",
+        "/assets/images/events/mittelrhein-bopparder-hamm-2007-768w.webp",
+        "/assets/images/events/mittelrhein-bopparder-hamm-2007-480w.webp"
+      ],
+      "source_title": "Bopparder Hamm"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2006-Dirmstein-Riesling-Weinberg.jpg",
+      "author": "Mundartpoet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/pfalz-dirmstein-riesling-2006.webp",
+        "/assets/images/events/pfalz-dirmstein-riesling-2006-768w.webp",
+        "/assets/images/events/pfalz-dirmstein-riesling-2006-480w.webp"
+      ],
+      "source_title": "2006-Dirmstein-Riesling-Weinberg"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Klein-Winternheim_-_im_rheinhessischen_Weinanbaugebiet.jpg",
+      "author": "Bodow",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/rheinhessen-klein-winternheim-2017.webp",
+        "/assets/images/events/rheinhessen-klein-winternheim-2017-768w.webp",
+        "/assets/images/events/rheinhessen-klein-winternheim-2017-480w.webp"
+      ],
+      "source_title": "Klein-Winternheim - im rheinhessischen Weinanbaugebiet"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starkenburg_30102015_006_2.jpg",
+      "author": "GSHD2023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hessische-bergstrasse-heppenheim-2015.webp",
+        "/assets/images/events/hessische-bergstrasse-heppenheim-2015-768w.webp",
+        "/assets/images/events/hessische-bergstrasse-heppenheim-2015-480w.webp"
+      ],
+      "source_title": "Starkenburg 30102015 006 2"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waldb%C3%B6ckelheim2.jpg",
+      "author": "Gerd W. Zinke",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/nahe-waldboeckelheim-2006.webp",
+        "/assets/images/events/nahe-waldboeckelheim-2006-768w.webp",
+        "/assets/images/events/nahe-waldboeckelheim-2006-480w.webp"
+      ],
+      "source_title": "Waldböckelheim2"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014.08.09.-10-Durbach--Weingut_Schloss_Staufenberg.jpg",
+      "author": "Andreas Eichler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/baden-durbach-staufenberg-2014.webp",
+        "/assets/images/events/baden-durbach-staufenberg-2014-768w.webp",
+        "/assets/images/events/baden-durbach-staufenberg-2014-480w.webp"
+      ],
+      "source_title": "2014.08.09.-10-Durbach--Weingut Schloss Staufenberg"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Der_Bocksbeutel.jpg",
+      "author": "Fränkischer Weinbauverband",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/franken-bocksbeutel-bottles-2012.webp",
+        "/assets/images/events/franken-bocksbeutel-bottles-2012-768w.webp",
+        "/assets/images/events/franken-bocksbeutel-bottles-2012-480w.webp"
+      ],
+      "source_title": "Der Bocksbeutel"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-11-01_Weinstadt-Karlstein_gegen_Remshalden-Buoch.jpg",
+      "author": "Bernhard Uff dem Sand",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/wuerttemberg-weinstadt-2016.webp",
+        "/assets/images/events/wuerttemberg-weinstadt-2016-768w.webp",
+        "/assets/images/events/wuerttemberg-weinstadt-2016-480w.webp"
+      ],
+      "source_title": "2016-11-01 Weinstadt-Karlstein gegen Remshalden-Buoch"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weinberge_Freyburg.JPG",
+      "author": "Michael Sander",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/saale-unstrut-freyburg-terraces-2010.webp",
+        "/assets/images/events/saale-unstrut-freyburg-terraces-2010-768w.webp",
+        "/assets/images/events/saale-unstrut-freyburg-terraces-2010-480w.webp"
+      ],
+      "source_title": "Weinberge Freyburg"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weinwanderweg_Pillnitz.jpg",
+      "author": "Geo-Loge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/sachsen-pillnitz-wine-trail-2006.webp",
+        "/assets/images/events/sachsen-pillnitz-wine-trail-2006-768w.webp",
+        "/assets/images/events/sachsen-pillnitz-wine-trail-2006-480w.webp"
+      ],
+      "source_title": "Weinwanderweg Pillnitz"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Federweisser_und_Zwiebelkuchen_2011.JPG",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/federweisser-zwiebelkuchen-baden-2011.webp",
+        "/assets/images/events/federweisser-zwiebelkuchen-baden-2011-768w.webp",
+        "/assets/images/events/federweisser-zwiebelkuchen-baden-2011-480w.webp"
+      ],
+      "source_title": "Federweisser und Zwiebelkuchen 2011"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Federwei%C3%9Fer_nicht_legen.JPG",
+      "author": "WissensDürster",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/federweisser-upright-bottle-cap-2009.webp",
+        "/assets/images/events/federweisser-upright-bottle-cap-2009-480w.webp"
+      ],
+      "source_title": "Federweißer nicht legen"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%BCnner_hist_Sudhaus_2013_1.JPG",
+      "author": "M. Pfeiffer (Gordito1869)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。SNS用はJPEG。同ライセンスで掲載",
+      "files": [
+        "/assets/img/events/germany-brewery-tours-altbier-koelsch.webp",
+        "/assets/img/events/germany-brewery-tours-altbier-koelsch-768w.webp",
+        "/assets/img/events/germany-brewery-tours-altbier-koelsch-480w.webp"
+      ],
+      "source_title": "Sünner hist Sudhaus 2013 1"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GER_D%C3%BCsseldorf,_Bolkerstra%C3%9Fe_0007.jpg",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-bolkerstrasse-schluessel-2024.webp",
+        "/assets/images/events/duesseldorf-bolkerstrasse-schluessel-2024-768w.webp",
+        "/assets/images/events/duesseldorf-bolkerstrasse-schluessel-2024-480w.webp"
+      ],
+      "source_title": "GER Düsseldorf, Bolkerstraße 0007"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schlossturm_D%C3%BCsseldorf_SJ_4.jpg",
+      "author": "S.John, Elsterwerda",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-schlossturm-burgplatz-2013.webp",
+        "/assets/images/events/duesseldorf-schlossturm-burgplatz-2013-768w.webp",
+        "/assets/images/events/duesseldorf-schlossturm-burgplatz-2013-480w.webp"
+      ],
+      "source_title": "Schlossturm Düsseldorf SJ 4"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf-Altstadt_Uerige.jpg",
+      "author": "Marek Gehrmann",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/duesseldorf-uerige-corner-2008.webp",
+        "/assets/images/events/duesseldorf-uerige-corner-2008-768w.webp",
+        "/assets/images/events/duesseldorf-uerige-corner-2008-480w.webp"
+      ],
+      "source_title": "Düsseldorf-Altstadt Uerige"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brauerei_zum_Uerige,_D%C3%BCsseldorf,_Eingangst%C3%BCr,_2020.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/duesseldorf-uerige-door-2020.webp",
+        "/assets/images/events/duesseldorf-uerige-door-2020-768w.webp",
+        "/assets/images/events/duesseldorf-uerige-door-2020-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lsch_by_Darafsh.jpg",
+      "author": "Darafsh",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/cologne-koelsch-stange-2025.webp",
+        "/assets/images/events/cologne-koelsch-stange-2025-768w.webp",
+        "/assets/images/events/cologne-koelsch-stange-2025-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bierkranz_Zunft-K%C3%B6lsch.jpg",
+      "author": "Trexer",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/koelsch-glasses-kranz-2006.webp",
+        "/assets/images/events/koelsch-glasses-kranz-2006-768w.webp",
+        "/assets/images/events/koelsch-glasses-kranz-2006-480w.webp"
+      ],
+      "source_title": "Bierkranz Zunft-Kölsch"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koeln-Kalk_Suenner1.JPG",
+      "author": "Rolf Heinrich (Köln)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-kalk-suenner-brewery-2010.webp",
+        "/assets/images/events/cologne-kalk-suenner-brewery-2010-768w.webp",
+        "/assets/images/events/cologne-kalk-suenner-brewery-2010-480w.webp"
+      ],
+      "source_title": "Koeln-Kalk Suenner1"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%BCnner_G%C3%A4rbecken_2013_1.JPG",
+      "author": "M. Pfeiffer (Gordito1869)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-kalk-suenner-fermentation-2013.webp",
+        "/assets/images/events/cologne-kalk-suenner-fermentation-2013-768w.webp",
+        "/assets/images/events/cologne-kalk-suenner-fermentation-2013-480w.webp"
+      ],
+      "source_title": "Sünner Gärbecken 2013 1"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%BCnner_Destillerie_2013_2.JPG",
+      "author": "M. Pfeiffer (Gordito1869)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-kalk-suenner-distillery-2013.webp",
+        "/assets/images/events/cologne-kalk-suenner-distillery-2013-768w.webp",
+        "/assets/images/events/cologne-kalk-suenner-distillery-2013-480w.webp"
+      ],
+      "source_title": "Sünner Destillerie 2013 2"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%BCnner_Keller_2013_1.JPG",
+      "author": "M. Pfeiffer (Gordito1869)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/cologne-suenner-keller-hall-2013.webp",
+        "/assets/images/events/cologne-suenner-keller-hall-2013-768w.webp",
+        "/assets/images/events/cologne-suenner-keller-hall-2013-480w.webp"
+      ],
+      "source_title": "Sünner Keller 2013 1"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fr%C3%BCh_Brauhaus_K%C3%B6ln_-_Gesamtansicht_(4602-04).jpg",
+      "author": "© Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/frueh-am-dom-hof-2009.webp",
+        "/assets/images/events/frueh-am-dom-hof-2009-768w.webp",
+        "/assets/images/events/frueh-am-dom-hof-2009-480w.webp"
+      ],
+      "source_title": "Früh Brauhaus Köln - Gesamtansicht (4602-04)",
+      "credit_format": "author-license-source"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FRUH_KOLSH_BEERHALL_KOLN_GERMANY_JULY_2012_(7687109380).jpg",
+      "author": "calflier001",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/frueh-cologne-beer-hall-sign-2012.webp",
+        "/assets/images/events/frueh-cologne-beer-hall-sign-2012-768w.webp",
+        "/assets/images/events/frueh-cologne-beer-hall-sign-2012-480w.webp"
+      ],
+      "source_title": "FRUH KOLSH BEERHALL KOLN GERMANY JULY 2012 (7687109380)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koeln-Brauhaus-Frueh-10-10-04-b.JPG",
+      "author": "Willy Horsch",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/frueh-cologne-barrel-counter.webp",
+        "/assets/images/events/frueh-cologne-barrel-counter-480w.webp"
+      ],
+      "source_title": "Koeln-Brauhaus-Frueh-10-10-04-b"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Warsteiner_Brauerei_mit_Besucherzentrum_FFSN-7601.jpg",
+      "author": "Petra Klawikowski",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/warstein-visitor-centre-and-brewery-2014.webp",
+        "/assets/images/events/warstein-visitor-centre-and-brewery-2014-768w.webp",
+        "/assets/images/events/warstein-visitor-centre-and-brewery-2014-480w.webp"
+      ],
+      "source_title": "Warsteiner Brauerei mit Besucherzentrum FFSN-7601"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Warsteiner_Besucherzentrum_1.JPG",
+      "author": "Roosterfan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/warsteiner-welt-visitor-centre-2006.webp",
+        "/assets/images/events/warsteiner-welt-visitor-centre-2006-768w.webp",
+        "/assets/images/events/warsteiner-welt-visitor-centre-2006-480w.webp"
+      ],
+      "source_title": "Warsteiner Besucherzentrum 1"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Warsteiner_Flaschenabf%C3%BCllung.jpg",
+      "author": "WARSTEINER Brauerei Haus Cramer KG",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/warstein-bottling-line-2010.webp",
+        "/assets/images/events/warstein-bottling-line-2010-768w.webp",
+        "/assets/images/events/warstein-bottling-line-2010-480w.webp"
+      ],
+      "source_title": "Warsteiner Flaschenabfüllung"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Warstein_Warsteiner_Brauerei_FFSN-3648.jpg",
+      "author": "Petra Klawikowski",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/warstein-rail-loading-yard-2014.webp",
+        "/assets/images/events/warstein-rail-loading-yard-2014-768w.webp",
+        "/assets/images/events/warstein-rail-loading-yard-2014-480w.webp"
+      ],
+      "source_title": "Warstein Warsteiner Brauerei FFSN-3648"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bamberg_Fr%C3%A4nkisches_Brauereimuseum-20210805-RM-123850.jpg",
+      "author": "Reinhold Möller",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/bamberg-brewery-museum-2021.webp",
+        "/assets/images/events/bamberg-brewery-museum-2021-768w.webp",
+        "/assets/images/events/bamberg-brewery-museum-2021-480w.webp"
+      ],
+      "source_title": "Bamberg Fränkisches Brauereimuseum-20210805-RM-123850"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Moselle_in_Traben-Trarbach_(view_from_the_south).jpg",
+      "author": "Carsten Steger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。SNS用はJPEG。同ライセンスで掲載",
+      "files": [
+        "/assets/img/events/germany-winery-tours.webp",
+        "/assets/img/events/germany-winery-tours-768w.webp",
+        "/assets/img/events/germany-winery-tours-480w.webp"
+      ],
+      "source_title": "Aerial image of the Moselle in Traben-Trarbach (view from the south)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mayschoss_und_Saffenburg.jpg",
+      "author": "Albert Gr.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/mayschoss-saffenburg-vines-2017.webp",
+        "/assets/images/events/mayschoss-saffenburg-vines-2017-768w.webp",
+        "/assets/images/events/mayschoss-saffenburg-vines-2017-480w.webp"
+      ],
+      "source_title": "Mayschoss und Saffenburg"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rotweinwanderweg_bei_Mayschoss_1.jpg",
+      "author": "© Superbass",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/mayschoss-red-wine-trail-2013.webp",
+        "/assets/images/events/mayschoss-red-wine-trail-2013-768w.webp",
+        "/assets/images/events/mayschoss-red-wine-trail-2013-480w.webp"
+      ],
+      "source_title": "Rotweinwanderweg bei Mayschoss 1",
+      "credit_format": "author-license-source"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eisenbahnbr%C3%BCcke_Saffenburg_-_Neubau.jpg",
+      "author": "Limes12",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/mayschoss-saffenburg-rail-bridge-2026.webp",
+        "/assets/images/events/mayschoss-saffenburg-rail-bridge-2026-768w.webp",
+        "/assets/images/events/mayschoss-saffenburg-rail-bridge-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mireo_Ahrtalbahn_in_Altenahr.jpg",
+      "author": "Tohma",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/ahr-valley-rail-altenahr-2025.webp",
+        "/assets/images/events/ahr-valley-rail-altenahr-2025-768w.webp",
+        "/assets/images/events/ahr-valley-rail-altenahr-2025-480w.webp"
+      ],
+      "source_title": "Mireo Ahrtalbahn in Altenahr"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Doppelstockbruecke,_Alf-Bullay_01_10.jpg",
+      "author": "Хрюша",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/mosel-double-deck-bridge-bullay-2010.webp",
+        "/assets/images/events/mosel-double-deck-bridge-bullay-2010-768w.webp",
+        "/assets/images/events/mosel-double-deck-bridge-bullay-2010-480w.webp"
+      ],
+      "source_title": "Doppelstockbruecke, Alf-Bullay 01 10"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rhenus_Veniro_Bahn_2016.jpg",
+      "author": "Andreas Vogel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/moselweinbahn-branch-train-2016.webp",
+        "/assets/images/events/moselweinbahn-branch-train-2016-768w.webp",
+        "/assets/images/events/moselweinbahn-branch-train-2016-480w.webp"
+      ],
+      "source_title": "Rhenus Veniro Bahn 2016"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Traben-Trarbach_Br%C3%BCckentor_BW_2019-06-23_14-59-09.jpg",
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/traben-trarbach-bridge-gate-2019.webp",
+        "/assets/images/events/traben-trarbach-bridge-gate-2019-768w.webp",
+        "/assets/images/events/traben-trarbach-bridge-gate-2019-480w.webp"
+      ],
+      "source_title": "Traben-Trarbach Brückentor BW 2019-06-23 14-59-09"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eberbach_Abbey_from_eastern_road.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/eberbach-eastern-road-2023.webp",
+        "/assets/images/events/eberbach-eastern-road-2023-768w.webp",
+        "/assets/images/events/eberbach-eastern-road-2023-480w.webp"
+      ],
+      "source_title": "Eberbach Abbey from eastern road"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SteinbergKlosterEberbachErbacherKopf.JPG",
+      "author": "Brühl",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/steinberg-vineyards-aerial-2010.webp",
+        "/assets/images/events/steinberg-vineyards-aerial-2010-768w.webp",
+        "/assets/images/events/steinberg-vineyards-aerial-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eberbach_Abbey,_view_from_Rehinsteig_to_Rhine_valley.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/rheinsteig-near-abbey-2026.webp",
+        "/assets/images/events/rheinsteig-near-abbey-2026-768w.webp",
+        "/assets/images/events/rheinsteig-near-abbey-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rheingauer_Weinwoche_2023.jpg",
+      "author": "Martin Kraft",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/wiesbaden-rheingau-wine-week-2023.webp",
+        "/assets/images/events/wiesbaden-rheingau-wine-week-2023-768w.webp",
+        "/assets/images/events/wiesbaden-rheingau-wine-week-2023-480w.webp"
+      ],
+      "source_title": "Rheingauer Weinwoche 2023"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deidesheim_Kirchgasse_10_Hochkellerhaus.jpg",
+      "author": "MR 2017",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/deidesheim-kirchgasse-10-2017.webp",
+        "/assets/images/events/deidesheim-kirchgasse-10-2017-768w.webp",
+        "/assets/images/events/deidesheim-kirchgasse-10-2017-480w.webp"
+      ],
+      "source_title": "Deidesheim Kirchgasse 10 Hochkellerhaus"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deidesheim-Bahnhof-04-2026-gje.jpg",
+      "author": "Gerd Eichmann",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "トリミング・縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/deidesheim-rail-station-2026.webp",
+        "/assets/images/events/deidesheim-rail-station-2026-768w.webp",
+        "/assets/images/events/deidesheim-rail-station-2026-480w.webp"
+      ],
+      "source_title": "Deidesheim-Bahnhof-04-2026-gje"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weinstr._18,_Deidesheim_(Weingut_v._Buhl).JPG",
+      "author": "Renate007",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/deidesheim-weinstrasse-18-2015.webp",
+        "/assets/images/events/deidesheim-weinstrasse-18-2015-768w.webp",
+        "/assets/images/events/deidesheim-weinstrasse-18-2015-480w.webp"
+      ],
+      "source_title": "Weinstr. 18, Deidesheim (Weingut v. Buhl)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schlosspark_Deidesheim_04.jpg",
+      "author": "LoKiLeCh",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/deidesheim-schlosspark-wall-2025.webp",
+        "/assets/images/events/deidesheim-schlosspark-wall-2025-768w.webp",
+        "/assets/images/events/deidesheim-schlosspark-wall-2025-480w.webp"
+      ],
+      "source_title": "Schlosspark Deidesheim 04"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maikammer_and_Hambach.JPG",
+      "author": "RudolfSimon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/maikammer-pfalz-village-vines-2013.webp",
+        "/assets/images/events/maikammer-pfalz-village-vines-2013-768w.webp",
+        "/assets/images/events/maikammer-pfalz-village-vines-2013-480w.webp"
+      ],
+      "source_title": "Maikammer and Hambach"
     }
   ]
 }

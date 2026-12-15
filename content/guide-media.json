@@ -608,5 +608,77 @@
       "ゼクトの選び方-brutとtrockenはどちらが辛口": "ゼクトで辛口を選ぶなら-brutとtrockenのどちら",
       "買い物中によく出る疑問": "店舗の在庫と-売り場で使えるドイツ語"
     }
+  },
+  "/germany/ja/events/columns/german-wine-regions-guide/": {
+    "map": "/assets/images/events/german-wine-regions-map.svg",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Bad_Neuenahr-Ahrweiler",
+      "https://www.deutscheweine.de/anbaugebiet/64/ahr",
+      "https://de.wikipedia.org/wiki/Freiburg_im_Breisgau",
+      "https://www.deutscheweine.de/anbaugebiet/65/baden",
+      "https://de.wikipedia.org/wiki/W%C3%BCrzburg",
+      "https://www.deutscheweine.de/anbaugebiet/66/franken",
+      "https://de.wikipedia.org/wiki/Heppenheim_(Bergstra%C3%9Fe)",
+      "https://www.deutscheweine.de/anbaugebiet/67/hessische-bergstrasse",
+      "https://de.wikipedia.org/wiki/Bacharach",
+      "https://www.deutscheweine.de/anbaugebiet/71/mittelrhein",
+      "https://de.wikipedia.org/wiki/Bernkastel-Kues",
+      "https://www.deutscheweine.de/anbaugebiet/72/mosel",
+      "https://de.wikipedia.org/wiki/Bad_Kreuznach",
+      "https://www.deutscheweine.de/anbaugebiet/73/nahe",
+      "https://de.wikipedia.org/wiki/Neustadt_an_der_Weinstra%C3%9Fe",
+      "https://www.deutscheweine.de/anbaugebiet/68/pfalz",
+      "https://de.wikipedia.org/wiki/R%C3%BCdesheim_am_Rhein",
+      "https://www.deutscheweine.de/anbaugebiet/69/rheingau",
+      "https://de.wikipedia.org/wiki/Nierstein",
+      "https://www.deutscheweine.de/anbaugebiet/70/rheinhessen",
+      "https://de.wikipedia.org/wiki/Freyburg_(Unstrut)",
+      "https://www.deutscheweine.de/anbaugebiet/74/saale-unstrut",
+      "https://de.wikipedia.org/wiki/Mei%C3%9Fen",
+      "https://www.deutscheweine.de/anbaugebiet/75/sachsen",
+      "https://de.wikipedia.org/wiki/Stuttgart",
+      "https://www.deutscheweine.de/anbaugebiet/76/wuerttemberg"
+    ],
+    "aliases": {
+      "ドイツには13のワイン産地がある": "地図で見るドイツの13ワイン産地",
+      "約7割が白ワイン-主役はリースリング": "白が約7割を占めるのは生産量-畑の面積",
+      "ラベルの読み方-1-熟し方を表す-プレディカート": "カビネットとシュペートレーゼは何を表す",
+      "ラベルの読み方-2-甘さを表す言葉": "甘口か辛口か-ラベルのどこを見る",
+      "ワインを楽しむヒント": "産地を訪ねる-試飲-ワイン祭りと秋の新酒",
+      "参考情報-2026年10月27日参照": "産地を訪ねる-試飲-ワイン祭りと秋の新酒"
+    }
+  },
+  "/germany/ja/events/columns/germany-brewery-tours-altbier-koelsch/": {
+    "map": "/assets/images/events/germany-brewery-tours-altbier-koelsch-guide-map-v2.webp",
+    "sources": [
+      "https://www.openstreetmap.org/way/45774488",
+      "https://www.openstreetmap.org/node/3503765535",
+      "https://www.openstreetmap.org/node/12000933869",
+      "https://www.openstreetmap.org/node/442572668",
+      "https://www.openstreetmap.org/way/166973397"
+    ],
+    "aliases": {
+      "行き先を選ぶ早見表": "5つの見学を比べる-どこまで中に入れる",
+      "ケルンでケルシュを知る": "ケルンでケルシュを知る-川のどちら側へ行く",
+      "nrwの工場見学なら-見学列車でヴァルシュタイナーへ": "5-ヴァルシュタイナー-ヴェルト-見学列車で工場の中へ",
+      "ドイツ各地のビールを旅先で選ぶ": "醸造所のドイツ語と-旅先で出会う6種類のビール",
+      "よくある質問": "予約前によくある質問"
+    }
+  },
+  "/germany/ja/events/columns/germany-winery-tours/": {
+    "map": "/assets/images/events/germany-winery-tours-guide-map-v2.webp",
+    "sources": [
+      "https://www.openstreetmap.org/way/1498213114",
+      "https://www.openstreetmap.org/node/2295632082",
+      "https://www.openstreetmap.org/way/223889354",
+      "https://www.openstreetmap.org/way/483054092"
+    ],
+    "aliases": {
+      "4産地を比べる-何を体験したい": "4産地の早見表-試飲-見学-予約条件",
+      "アール-木樽の地下蔵で-赤ワインを1杯から": "1-アール-マイショスの木樽蔵へ日帰りで",
+      "モーゼル-川沿いの列車でリースリングの畑へ": "2-モーゼル-トラーベン-トラーバッハで試飲先を選ぶ",
+      "ラインガウ-修道院と現役の醸造所を歩いて結ぶ": "3-ラインガウ-修道院から醸造所へ歩く1泊旅",
+      "プファルツ-ドイツ-ワイン街道で-町を一つ選んで歩く": "4-プファルツ-ダイデスハイムでワイン街道を歩く"
+    }
   }
 }

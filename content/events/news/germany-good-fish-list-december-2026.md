@@ -25,10 +25,10 @@ updated_at: "2026-12-16"
 last_verified: "2026-12-16"
 canonical_url: "/germany/ja/events/news/germany-good-fish-list-december-2026/"
 official_url: "https://www.vzhh.de/guter-fisch-liste"
-image: "/assets/images/living/l586-salmon-fillet.webp"
-image_alt: "冷凍サーモンの切り身"
-image_caption: "サーモンの資料写真。魚種・原産地・漁法の推奨条件を示す写真ではありません。"
-image_credit: "Medicalfools / David Chancey · CC BY-SA 4.0"
+image: "/assets/img/living/germany-supermarket-frozen-food/cover.webp"
+image_alt: "ガラス扉が並ぶスーパーの冷凍食品売り場"
+image_caption: "スーパーの冷凍食品売り場の資料写真。実際の推奨商品やドイツの特定店舗を示すものではありません。"
+image_credit: "Raysonho @ Open Grid Scheduler / Grid Engine · CC0 1.0"
 ---
 
 # ドイツの魚選び、12月14日に最新推奨リスト公開｜クリスマスの買い物で見るべき表示
@@ -50,7 +50,7 @@ image_credit: "Medicalfools / David Chancey · CC BY-SA 4.0"
 
 ## スーパーの表示で比べる
 
-![衣付き冷凍魚の資料写真](/assets/img/living/germany-supermarket-frozen-food/fish.webp "冷凍加工品の例。衣や商品名だけでは漁獲海域・漁法は判断できません。")
+![冷凍サーモンの切り身](/assets/images/living/l586-salmon-fillet.webp "サーモンの資料写真。魚種・原産地・漁法の推奨条件を示す写真ではありません。")
 
 1. 魚種名と学名を確認する。単にLachsと書いてある場合は詳細欄を見る。
 2. 漁獲海域（Fanggebiet）を推奨リストと照合する。FAO番号だけでは細かな海域を区別できないことがある。

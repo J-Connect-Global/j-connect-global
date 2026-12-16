@@ -3190,8 +3190,8 @@ function renderLifeArticleCard(item, { attributes, media, title, summary, save, 
 function renderEventHubCard(item) {
   const tags = item.tags.slice(0, 4).map((tag) => `<span class="jc-chip">${escapeHtml(tag)}</span>`).join('');
   const eventFilters = eventHubFilterValues(item);
+  // data-title supplies the original Japanese title in both editions.
   const searchText = [
-    item.title,
     item.summary,
     item.category,
     item.city,
@@ -3215,10 +3215,9 @@ ${media ? indent(media, 2) : ''}
 
 function renderManualNewsHubCard(item) {
   const newsFilters = manualNewsFilterValues(item);
-  // The rendered summary is already included by matchesHubText via card.textContent.
-  // Keep title, tags, and filter aliases without duplicating the full visible summary.
+  // matchesHubText reads data-title and the visible text separately. Keep the
+  // original-language title and summary searchable without storing the title twice.
   const searchText = [
-    item.title,
     item.category,
     item.area,
     item.city,

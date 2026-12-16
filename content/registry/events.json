@@ -10695,9 +10695,13 @@
     "id": "N046",
     "content_type": "news",
     "category": "交通・車",
-    "title": "ドイツのデジタル運転免許証、12月16日に発表予定｜スマホ版とカード版の違い",
-    "summary": "連邦交通省は12月16日にデジタル運転免許証の発表会見を予定。スマートフォンで使える新制度は当面ドイツ国内向けで、現行のカード免許証も引き続き有効です。利用開始前の注意点を整理します。",
+    "title": "ドイツのデジタル運転免許証、12月16日から利用開始｜i-Kfzアプリの使い方",
+    "summary": "ドイツのデジタル運転免許証が12月16日からi-Kfzアプリで利用可能になりました。当面はドイツ国内限定で、身分証または旅券の併用が必要です。登録条件とカード版との違いを解説します。",
     "official_sources": [
+      {
+        "title": "連邦交通省：デジタル運転免許証の公式案内・登録手順（2026年12月16日確認）",
+        "url": "https://www.bmv.de/SharedDocs/DE/Artikel/K/digitaler-fuehrerschein.html"
+      },
       {
         "title": "連邦交通省：12月16日13時の記者会見予定（2026年12月16日確認）",
         "url": "https://www.bmv.de/SharedDocs/DE/Termine/Bilger/2026/bilger-2026-12-16.html"
@@ -10727,7 +10731,7 @@
     "city": "ドイツ全土",
     "area": "ドイツ全土",
     "location": "",
-    "event_date": "2026-12-16 発表予定",
+    "event_date": "2026-12-16 利用開始",
     "next_review": "2026-12-17",
     "tags": [
       "運転免許証",
@@ -10742,7 +10746,7 @@
     "updated_at": "2026-12-16",
     "last_verified": "2026-12-16",
     "canonical_url": "/germany/ja/events/news/germany-digital-driving-licence-december-2026/",
-    "official_url": "https://www.bmv.de/SharedDocs/DE/Termine/Bilger/2026/bilger-2026-12-16.html",
+    "official_url": "https://www.bmv.de/SharedDocs/DE/Artikel/K/digitaler-fuehrerschein.html",
     "image": "/assets/img/living/drivers-license-japan-germany.webp",
     "image_alt": "車内で車の鍵と運転免許証を確認する手元",
     "image_caption": "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。",

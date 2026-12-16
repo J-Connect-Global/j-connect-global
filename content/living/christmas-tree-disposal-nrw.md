@@ -7,8 +7,8 @@ summary: "生木のクリスマスツリーはどこへ出す？ NRWの3都市�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
-last_verified: "2026-12-02"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
 next_review: "2026-12-15"
 canonical_url: "/germany/ja/living/christmas-tree-disposal-nrw/"
 article_standard: "2026-11"
@@ -20,8 +20,8 @@ related_articles: ["germany-waste-sorting-guide","nrw-christmas-opening-hours-20
 official_sources:
   - title: "AWISTA Kommunal｜クリスマスツリーの分別・回収条件"
     url: "https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum"
-  - title: "AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）"
-    url: "https://www.awista-kommunal.de/weihnachtsbaum"
+  - title: "AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）"
+    url: "https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17"
   - title: "AWB Köln｜クリスマスツリーの回収・持込方法"
     url: "https://www.awbkoeln.de/entsorgung-von-abfaellen/weihnachtsbaum"
   - title: "AWB Köln｜住所別回収カレンダー"
@@ -47,7 +47,24 @@ image_credit: "J-Connect"
 | ケルン | 午前7時まで | 2m以内、幹の直径15cm以内、飾りなし、プラスチック袋・鉢などなし | 指定集積場所または資源回収施設 |
 | ボン | 午前6時30分まで | 2m以内、飾りなし | 資源回収施設または指定の緑ごみコンテナ |
 
-**2027年の日程（12月2日確認）**：ケルンは1月7〜22日に無料の戸別回収を実施し、専用集積場所は1月4日〜2月13日に利用できるとAWBが案内しています。ボンの回収日検索は2027年版が初期表示です。デュッセルドルフの地区別一覧にはまだ2026年1月の日程が掲載されているため、[AWISTAの住所別カレンダー](https://www.awista-kommunal.de/abfallkalender)に通り名と番地を入力し、2027年の「Weihnachtsbaumabholung」を確認してください。
+**2027年の日程（12月2日確認）**：ケルンは1月7〜22日に無料の戸別回収を実施し、専用集積場所は1月4日〜2月13日に利用できるとAWBが案内しています。ボンの回収日検索は2027年版が初期表示です。デュッセルドルフの回収日は下表に掲載しています。住所で調べる場合は、[AWISTAの住所別カレンダー](https://www.awista-kommunal.de/abfallkalender)に通り名と番地を入力し、2027年の「Weihnachtsbaumabholung」を確認してください。
+
+**デュッセルドルフの地区別回収日（2027年1月）**
+
+回収は各日午前6時からです。
+
+| 回収日（現地時間） | 地区名 |
+| --- | --- |
+| 1月11日 | Altstadt, Bilk, Carlstadt, Friedrichstadt, Pempelfort, Stadtmitte |
+| 1月12日 | Derendorf, Düsseltal, Hafen, Hamm, Mörsenbroich, Unterbilk |
+| 1月13日 | Flehe, Golzheim, Lörick, Niederkassel, Oberbilk, Stockum, Volmerswerth |
+| 1月14日 | Heerdt, Lichtenbroich, Oberkassel, Rath, Unterrath |
+| 1月15日 | Angermund, Kaiserswerth, Kalkum, Lohausen, Reisholz, Wersten, Wittlaer |
+| 1月18日 | Gerresheim, Grafenberg, Hassels, Himmelgeist, Holthausen, Itter |
+| 1月19日 | Benrath, Flingern-Nord, Flingern-Süd, Hubbelrath, Knittkuhl, Ludenberg, Unterbach, Urdenbach |
+| 1月20日 | Eller, Garath, Hellerhof, Lierenfeld, Vennhausen |
+
+[AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）](https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17)（2026年12月15日確認）
 
 ![生木の長さ2m以内とケルンの幹の直径15cm以内を示す図](/assets/images/living/christmas-tree-disposal-size.svg "図解：J-Connect編集部。3都市の公式回収条件に基づく（2026年12月2日確認）。")
 
@@ -67,7 +84,7 @@ image_credit: "J-Connect"
 
 ## 手順｜住所別の回収日を調べて、当日までに準備する
 
-1. **自宅の回収日を調べる。** デュッセルドルフは[AWISTAの地区別案内](https://www.awista-kommunal.de/weihnachtsbaum)、ケルンは[AWBの住所別カレンダー](https://www.awbkoeln.de/abfuhrkalender)、ボンは[bonnorangeの回収日検索](https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine)を開きます。年が2027年になっているか確認してください。ケルンのカレンダーでは木のマークや「Weihnachtsbaum」の項目が目印です。ボンでは公式案内上、各住所に1月の回収日が2回設定されます。
+1. **自宅の回収日を調べる。** デュッセルドルフは[AWISTAの地区別案内](https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17)、ケルンは[AWBの住所別カレンダー](https://www.awbkoeln.de/abfuhrkalender)、ボンは[bonnorangeの回収日検索](https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine)を開きます。年が2027年になっているか確認してください。ケルンのカレンダーでは木のマークや「Weihnachtsbaum」の項目が目印です。ボンでは公式案内上、各住所に1月の回収日が2回設定されます。
 2. **飾りをすべて外す。** ライト、電池式飾り、リボン、細い金属状の飾り（Lametta）、オーナメントのフックも見落とさないようにします。ツリースタンドも取り外し、再利用するものは箱にまとめましょう。
 3. **長さを測る。** 3都市とも2mを超える木は短くするよう案内しています。ケルンでは幹の直径にも15cmの上限があります。室内から運び出すときに針葉が落ちる場合は、運搬用のシートで包むと片づけやすくなりますが、回収時にはシートやプラスチック袋を外します。
 4. **回収日に指定位置へ出す。** 通行人や自転車の邪魔にならない、回収車が近づきやすい場所を選びます。集合住宅では管理会社の案内も確認します。何日も前から路上に出すのではなく、自治体の指定に従いましょう。
@@ -113,7 +130,7 @@ image_credit: "J-Connect"
 ## 公式情報・参考ソース
 
 - [AWISTA Kommunal｜クリスマスツリーの分別・回収条件](https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum)（2026年12月2日確認）
-- [AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）](https://www.awista-kommunal.de/weihnachtsbaum)（2026年12月2日確認）
+- [AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）](https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17)（2026年12月15日確認）
 - [AWB Köln｜クリスマスツリーの回収・持込方法](https://www.awbkoeln.de/entsorgung-von-abfaellen/weihnachtsbaum)（2026年12月2日確認）
 - [AWB Köln｜住所別回収カレンダー](https://www.awbkoeln.de/abfuhrkalender)（2026年12月2日確認）
 - [bonnorange｜クリスマスツリーの回収条件](https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum)（2026年12月2日確認）

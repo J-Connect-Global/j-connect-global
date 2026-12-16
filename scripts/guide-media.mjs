@@ -16,11 +16,12 @@ export function guideMedia(html, url) {
   if (guide.map && (!html.includes(`src="${guide.map}"`) || !html.includes('class="article-heading-map"'))) {
     throw Error('Missing guide map or destination links on ' + url);
   }
-  if (guide.map) html = html.replaceAll('class="article-heading-with-map"', 'class="venue-heading article-heading-with-map"');
-  const styles = ['cologne-venue-gallery', ...(guide.map ? ['cologne-market-visit', 'christmas-guide-venues'] : []), 'guide-media'];
+  if (guide.atlas && (!html.includes('class="christmas-atlas-map-panel travel-atlas') || !html.includes('class="article-heading-map"') && !html.includes('travel-spot-number'))) throw Error('Missing travel atlas or destination links on ' + url);
+  if (guide.map || guide.atlas) html = html.replaceAll('class="article-heading-with-map"', 'class="venue-heading article-heading-with-map"');
+  const styles = ['cologne-venue-gallery', ...(guide.map || guide.atlas ? ['cologne-market-visit', 'christmas-guide-venues'] : []), 'guide-media'];
   const links = styles.map(name => `  <link rel="stylesheet" href="/assets/css/${name}.css">`).join('\n');
   // Use the same apostrophe entity as the photo credit catalogue for author names.
   return html.replaceAll('&#039;', '&#39;').replace('</head>', `${links}
-  <script defer src="/assets/js/guide-media.js" data-guide-media="${guide.map || ''}"></script>
+  <script defer src="/assets/js/guide-media.js" data-guide-media="${guide.atlas ? 'travel-atlas' : guide.map || ''}"></script>
 </head>`);
 }

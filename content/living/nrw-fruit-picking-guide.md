@@ -1,24 +1,29 @@
 ---
 id: "L163"
-title: "ドイツのフルーツ狩り・農園体験ガイド｜デュッセルドルフ近郊のいちご狩りから秋のりんごまで"
+title: "デュッセルドルフ発・NRWのフルーツ狩りと花摘み｜親子で選ぶ農園体験9選"
 slug: "nrw-fruit-picking-guide"
 category: "家族・子育て"
 tags: ["フルーツ狩り", "いちご狩り", "農園体験", "子連れ", "デュッセルドルフ", "NRW"]
-summary: "ドイツで果物や花を摘める季節を年間カレンダーで紹介。デュッセルドルフ、エアクラート、ノイス、ケルン周辺の畑を、住所・最低収穫量・予約・交通・子連れの過ごし方で選べます。"
+summary: "いちご2.5kgを家族で摘むといくら？ 畑の入口、最低収穫量、車なしで行ける場所を比較。りんごの指定日や花摘み、かぼちゃ彫り、果樹園のジュース販売も紹介します。"
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
-last_verified: "2026-11-29"
-next_review: "2027-04-15"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2026-12-20"
 canonical_url: "/germany/ja/living/nrw-fruit-picking-guide/"
 image: "/assets/img/living/nrw-fruit-picking-guide.webp"
 hero_image: "/assets/img/living/nrw-fruit-picking-guide.webp"
-image_alt: "いちご畑で、大人が持つ収穫かごに子どもが赤い実を入れる様子"
-image_caption: "親子で楽しむいちご狩りを描いたAI生成イメージ（J-Connect編集部制作）。"
-hero_image_caption: "親子で楽しむいちご狩りを描いたAI生成イメージ（J-Connect編集部制作）。"
+image_credit: "Michael Brandtner / Wikimedia Commons / CC BY 4.0"
+image_alt: "畝に沿っていちごを摘む人と、畑の奥まで続く通路"
+image_caption: "摘み取り用のいちご畑。ドイツ北部のGut Birkenmoorで2021年7月に撮影。本文の農園とは別の畑です。"
+hero_image_caption: "摘み取り用のいちご畑。ドイツ北部のGut Birkenmoorで2021年7月に撮影。本文の農園とは別の畑です。"
 related_articles: ["duesseldorf-family-trip", "nrw-nature-relax-guide", "cologne-city-guide", "nrw-school-holidays-2026-2027"]
 official_sources:
+  - title: "Dahmen｜ノイスのいちご畑の住所"
+    url: "https://www.erdbeerhof-dahmen.de/fronleichnam-bei-erdbeerhof-dahmen/"
+  - title: "Bruchhausen｜2026年12月19日の公開とりんごジュース販売"
+    url: "https://www.naturschutzzentrum-bruchhausen.de/streuobstwiese_2025/"
   - title: "Benninghoven｜直売所と収穫畑の地図"
     url: "https://bauerngarten-benninghoven.de/index.html"
   - title: "Brachter Hof｜いちごの料金・最低量（2026年5月23日の案内）"
@@ -45,69 +50,66 @@ official_sources:
     url: "https://www.naturschutzzentrum-bruchhausen.de/kontakt/"
 ---
 
-# ドイツのフルーツ狩り・農園体験ガイド｜デュッセルドルフ近郊のいちご狩りから秋のりんごまで
+# デュッセルドルフ発・NRWのフルーツ狩りと花摘み｜親子で選ぶ農園体験9選
 
-デュッセルドルフ近郊では、初夏にいちご、夏にブルーベリーや花、秋にりんごとかぼちゃを目当てに畑へ出かけられます。家族や友人と行くなら、最初に決めたいのは「何を摘むか」と「何キロなら持ち帰れるか」。エアクラートから近いいちご畑、ノイスの車なしで行ける畑、ケルン方面のカフェを組み合わせた寄り道まで、季節と過ごし方から選べます。
+いちごをひとつかみ摘んで帰るつもりが、家族の最低量を足すと約2.5kg。ラーティンゲンのBrachter Hofで、大人2人と子ども1人が2026年5月23日の条件で摘むと、約15ユーロです。週末の朝にどれだけ食べるか、残りをジャムにするか。持ち帰る量から決めると、畑選びがぐっと楽になります。
 
-## 年間カレンダー｜次に何を摘みに行く？
+少しだけ楽しむなら、夏は⑥フレッヒェンで好きな花を選ぶ日、冬は⑨エアクラートで果樹園のジュースを買う日も候補です。直売所はHofladen、畑に入って自分で摘める日はSelbstpflückeの案内を探してください。
 
-畑で自分で摘む体験はドイツ語で **Selbstpflücke**。直売所（Hofladen）に果物が並ぶ時期と、一般客が畑に入れる日は別です。下表はNRW周辺で行き先を探す目安。本文の2026年の日程・価格は実績で、翌年の開催や料金は各農園の新しい告知で確認してください。
+## 季節で選ぶ9か所｜畑に入れる日と必要な量
 
-:::article-info
-**季節ごとの収穫体験**
+時期は例年の目安です。2026年の摘み取り日と価格は、その年の告知に基づく実例です。2027年に訪れる際は、農園が新しく発表する条件を確認してください。
 
-| 季節 | 体験 | 地域 |
+| 時期の目安 | 行き先・体験 | 出発前に確認 |
 | --- | --- | --- |
-| 5〜6月 | いちごを摘む | Ratingen・Neuss・Im Hochfeld |
-| 6〜7月 | さくらんぼとブルーベリー | Langenfeld・Grevenbroich |
-| 夏 | 花を選んで小さな花束に | Frechen |
-| 9月 | 指定日にりんごを箱詰め | Meckenheim |
-| 秋 | かぼちゃを選んで彫る | Mettmann・グループ予約 |
-
-農園の案内をもとにJ-Connect編集部作成。時期は年によって前後します。
-:::
-
-| 時期 | 再訪の目当て | 予定の立て方 |
-|---|---|---|
-| 1〜3月 | 暖かくなったら行く畑を選ぶ | いちご畑の入口を地図に保存。団体でなら秋の体験先にも相談を |
-| 4月 | 果樹園の春と地域のりんごジュース | Erkrathの自然保護センターは公開日制。春に果樹園産品を販売した例あり |
-| 5月 | いちご狩りの初日 | RatingenのBrachter Hofで開始告知を探す。2026年は5月21日開始 |
-| 6月 | いちご・さくらんぼ・早いブルーベリー | さくらんぼは品種による。Weegerの酸果は6月末ごろ。Dahmenのブルーベリーは2026年6月19日開始 |
-| 7月 | ブルーベリーと夏の花 | Grevenbroichで摘み取り、別の週末にFrechenで花束づくり。ベリーは終了告知も確認 |
-| 8月 | ひまわりなどの夏花 | Gut Clarenhofでその日切れる品種を聞く。りんごは9月の指定日を探し始める |
-| 9月 | りんごを箱で持ち帰る | MeckenheimのKrämerは2026年に日曜2回開催。空の容器を車に積んでおく |
-| 10月 | かぼちゃ選びと彫刻 | MettmannのHalfeshofはグループ向け。人数と希望日を伝えて申込み |
-| 11〜12月 | 秋に搾ったジュース・次の年の計画 | Erkrathの販売日を確認。お気に入りの畑の告知ページを残しておく |
+| 5〜6月 | ① Im Hochfeld、② Ratingen、③ Neussでいちご | 直売所と畑の場所、最低量と早仕舞い |
+| 6月から夏 | ④ Grevenbroichでブルーベリー | 2026年は6月19日開始。量で単価が変わる |
+| 6月末ごろから | ⑤ Langenfeldでサワーチェリー | 1人1kg以上。付き添いの扱いも聞く |
+| 夏 | ⑥ Frechenで花摘み | 切ってよい列と支払い方法 |
+| 9月の指定日 | ⑦ Meckenheimでりんご | 2026年は9月13日と20日。木箱か持参容器か |
+| 秋・団体予約 | ⑧ Mettmannでかぼちゃ彫り | 人数・年齢・材料費 |
+| 公開日 | ⑨ Erkrathで果樹園のジュース | 収穫体験とは別の販売日。冬も告知を確認 |
 
 [いちごの開始告知](https://www.brachterhof.de/2026/05/21/erdbeeren-saison-ist-gestartet/)・[ブルーベリーの開始告知](https://www.erdbeerhof-dahmen.de/heidelbeeren-selbstpfluecken/)・[Erkrathの公開・販売日](https://www.naturschutzzentrum-bruchhausen.de/aktuelle-nachrichten/)
 
-![農園で熟したいちごを摘みかごに集める手元](/assets/images/living/nrw-fruit-picking-guide-scene-20261202.webp "AI生成の編集イメージ。農園で熟したいちごを摘みかごに集める手元。")
+![北のラーティンゲンから南のメッケンハイムまで、畑や農園など9か所の位置関係](/assets/images/living/nrw-fruit-picking-guide-guide-map-v2.webp "各施設の所在地をもとにした概略図。①③は畑のある通り、⑥⑦は直売所を示します。入口は農園の最新の案内と現地の看板を確認してください。")
+
+写真は、畑のつくりや作物を見分けるため、撮影地の異なる例も使っています。各農園の現在の様子は、本文の公式リンクから確認できます。
 
 ## 春から初夏｜いちごは出発地と最低量で畑を選ぶ
 
-### Düsseldorf東部・Erkrathから近い畑｜Benninghoven
+### 1. Düsseldorf東部・Erkrathから近い畑｜Benninghoven [Google マップ](https://www.google.com/maps/search/?api=1&query=Im+Hochfeld%2C+40627+D%C3%BCsseldorf)
+
+![雨よけのトンネルと畝の間の通路。ヘッセン州のいちご畑で2023年5月に撮影した例です。](/assets/images/living/picking-covered-rows.webp "雨よけのトンネルと畝の間の通路。ヘッセン州のいちご畑で2023年5月に撮影した例です。")
 
 **カーナビの目的地は Im Hochfeld, 40627 Düsseldorf。** 農園サイトでは「Unterfeldhaus – Düsseldorf」と表示されています。季節ごとにいちごとさくらんぼを摘める畑です。Erkrath側から行く人も、公式ページのこの欄にある地図ピンを使うと畑を見つけやすくなります。
 
 同じ農園のGerresheim店は **Ratinger Weg 16**、Ratingen本店は **Mauerweg 3**。こちらは直売所です。畑には番地の記載がないので、グループの待ち合わせには住所より公式の畑のピンを共有しましょう。農園は当日の収穫可否を **02102 134750** で案内しています。狙っている作物、当日の単価、車を置ける入口をまとめて聞けます。[Benninghovenの拠点・畑の地図](https://bauerngarten-benninghoven.de/index.html)
 
-### Ratingen-Homberg｜Brachter Hofで予算を計算する
+### 2. Ratingen-Homberg｜Brachter Hofで予算を計算する [Google マップ](https://www.google.com/maps/search/?api=1&query=Brachter+Stra%C3%9Fe+41%2C+40882+Ratingen)
+
+:::photo-gallery
+![容器に集めたいちご。トルコで2007年に撮影した例です。](/assets/images/living/picking-strawberries.webp "容器に集めたいちご。トルコで2007年に撮影した例です。")
+![深い容器の底に広がる実。持ち帰るときは上に重ねすぎないように。トルコ、2007年。](/assets/images/living/picking-strawberry-bucket.webp "深い容器の底に広がる実。持ち帰るときは上に重ねすぎないように。トルコ、2007年。")
+:::
 
 **Brachter Straße 41, 40882 Ratingen**。まず畑の小屋に寄って受付を済ませ、自分の容器を使う場合は空の重さを伝えます。2026年5月23日のいちごの公式案内は、自分で摘むと **6ユーロ/kg**、摘んであるものは **8ユーロ/kg**。大人は最低1kg、子どもは約500gが目安で、支払いは現金でした。
 
 たとえば大人2人・子ども1人なら、その日の条件で約2.5kg、**約15ユーロ**が出発点です。持ち帰れる量が1パック程度なら、直売のほうが総額を抑えやすくなります。開始日の5月21日には5.50ユーロ/kgと告知されており、同じシーズン中でも単価は動きます。来園者が多い日は実が少なくなって予定より早く閉まるため、出発前に最新情報を。[農園の当日案内](https://www.brachterhof.de/)・[料金と子連れルールの掲載例](https://www.brachterhof.de/2026/05/23/langes-wochenende-und-erdbeeren-pfluecken-%F0%9F%8D%93%F0%9F%8D%93%F0%9F%8D%93/)
 
-### Neuss｜Dahmenのいちご畑へ電車とバスで
+### 3. Neuss｜Dahmenのいちご畑へ電車とバスで [Google マップ](https://www.google.com/maps/search/?api=1&query=Neuenberger+Stra%C3%9Fe%2C+41470+Neuss)
 
-車を使わない家族なら、**Neuss-Allerheiligenの畑（Neuenberger Straße, 41470 Neuss）**が候補。農園はS11とバス851を使うアクセスを案内しています。Neuss-Hoistenの畑なら案内はバス843。畑ごとに場所も開く日も違うので、行きたい畑の地図ピンを開いてから当日の往復を検索してください。自分の容器は摘む前に計量してもらえます。帰りにバスに乗るなら、大きなバケツ一つより、浅いふた付き容器を分けて持つほうが実をつぶさず運べます。[Dahmenの畑の地図](https://www.erdbeerhof-dahmen.de/standorte/)・[農園の交通案内](https://www.erdbeerhof-dahmen.de/so-erreichen-sie-unsere-erdbeerfelder/)
+車を使わない家族なら、**Neuss-Allerheiligenの畑（Neuenberger Straße, 41470 Neuss）**が候補。農園はS11とバス851を使うアクセスを案内しています。Neuss-Hoistenの畑なら案内はバス843。畑ごとに場所も開く日も違うので、行きたい畑の地図ピンを開いてから当日の往復を検索してください。自分の容器は摘む前に計量してもらえます。帰りにバスに乗るなら、大きなバケツ一つより、浅いふた付き容器を分けて持つほうが実をつぶさず運べます。[アラーハイリゲンの畑の住所](https://www.erdbeerhof-dahmen.de/fronleichnam-bei-erdbeerhof-dahmen/)・[ノイキルヒェンの畑の地図](https://www.erdbeerhof-dahmen.de/standorte/)・[農園の交通案内](https://www.erdbeerhof-dahmen.de/so-erreichen-sie-unsere-erdbeerfelder/)
 
 ## 夏｜ブルーベリー、さくらんぼ、花束づくり
 
-### Grevenbroich-Neukirchen｜ブルーベリーは摘む量で単価が変わる
+### 4. Grevenbroich-Neukirchen｜ブルーベリーは摘む量で単価が変わる [Google マップ](https://www.google.com/maps/search/?api=1&query=Viehstra%C3%9Fe+56%2C+41516+Grevenbroich)
+
+![ブルーベリーの粒と果皮を覆う白い粉。2009年撮影の参考写真です。](/assets/images/living/picking-blueberries.webp "ブルーベリーの粒と果皮を覆う白い粉。2009年撮影の参考写真です。")
 
 Dahmenでブルーベリーを目指す日は、ノイスのいちご畑から目的地を **Viehstraße 56, 41516 Grevenbroich** に切り替えます。農園は2026年の一般向け告知で直接来園を案内。公共交通の候補はRB39とバス860です。**2026年のいちご・ブルーベリーの収穫は終了**しており、来季は最新の案内を待ちます。[農園トップ・シーズン情報](https://www.erdbeerhof-dahmen.de/)
 
-| 持ち帰る量 | 2026年6月公表の単価 | その量での合計 |
+| 持ち帰る量 | 2026年6月11日発表の単価 | その量での合計 |
 |---|---|---|
 | 1kg | 9ユーロ/kg | 9ユーロ |
 | 2kg | 2kgから7.50ユーロ/kg | 15ユーロ |
@@ -115,11 +117,18 @@ Dahmenでブルーベリーを目指す日は、ノイスのいちご畑から�
 
 2kgを家族で分ける場合は、1kgを別々に精算するときと合計が変わります。複数世帯で行くなら、容器ごとか合算かを受付で先に相談しましょう。冷凍する分・生で食べる分を決めておくと、割安な単価に合わせて摘み過ぎずに済みます。[Dahmenの数量別料金](https://www.erdbeerhof-dahmen.de/was-kostet-blaubeeren-pfluecken/)
 
-### Langenfeld｜ジャムやケーキにするならWeegerのサワーチェリー
+### 5. Langenfeld｜ジャムやケーキにするならWeegerのサワーチェリー [Google マップ](https://www.google.com/maps/search/?api=1&query=Rietherbach+84%2C+40764+Langenfeld)
+
+:::photo-gallery
+![枝に下がるモレロ種。サワーチェリーの一例です。2013年撮影。](/assets/images/living/picking-morellos.webp "枝に下がるモレロ種。サワーチェリーの一例です。2013年撮影。")
+![収穫したモレロ種の色の違い。2011年の参考写真で、紹介した畑の品種は未確認です。](/assets/images/living/picking-morellos-ripe.webp "収穫したモレロ種の色の違い。2011年の参考写真で、紹介した畑の品種は未確認です。")
+:::
 
 **Hofladen Weeger, Rietherbach 84, 40764 Langenfeld**。ここで品種まで確認できるのは酸味の強いサワーチェリー（Sauerkirschen）。農園の目安では6月末ごろからで、**1人最低1kg**。低く仕立てた木が多く、立ったまま摘めます。持ち帰ってコンポートにしたい家庭には選びやすい候補です。現金を用意し、収穫終了や一時休止のお知らせを先に確認しましょう。幼児や付き添いも最低量の対象になるかは、人数を伝えて確認してください。[Weegerの果樹・最低量](https://www.hofladen-weeger.de/sus-und-sauerkirschen/)・[畑の開放状況](https://www.hofladen-weeger.de/verkauf/selbstpflucken/)
 
-### ケルン西側・Frechen｜Gut Clarenhofで花摘みと農園カフェ
+### 6. ケルン西側・Frechen｜Gut Clarenhofで花摘みと農園カフェ [Google マップ](https://www.google.com/maps/search/?api=1&query=Gut+Clarenhof+5%2C+50226+Frechen)
+
+![Blumen zum Selbstschneidenは自分で切る花の畑。ドイツ南西部の別の畑で2011年3月に撮影。](/assets/images/living/picking-flowers.webp "Blumen zum Selbstschneidenは自分で切る花の畑。ドイツ南西部の別の畑で2011年3月に撮影。")
 
 **Gut Clarenhof 5, 50226 Frechen** は直売所の住所。農園は夏にひまわりをはじめとする花を畑で自分で摘めると案内しています。花屋の完成した花束もあるので、子どもは数本だけ選び、大人が持ち帰り用に束ねる過ごし方もできます。切れる列、1本ごとか束ごとか、はさみの貸出を最初に聞きましょう。車ならA4のFrechen-Nord出口からBonnstraße方面へ。Köln-Widdersdorfにも店舗があるので、待ち合わせでは「Frechen」と指定してください。[夏の花・所在地](https://gut-clarenhof.de/sonnenblumen/)・[観光局のアクセス案内](https://www.rhein-erft-tourismus.de/direktvermarkter/hofladen-gut-clarenhof-b91309f742)
 
@@ -127,17 +136,21 @@ Dahmenでブルーベリーを目指す日は、ノイスのいちご畑から�
 
 ## 秋｜りんごは指定日、かぼちゃ体験はグループ予約
 
-### ケルンから南へ｜Obstplantagen Krämerのりんご狩り
+### 7. ケルンから南へ｜Obstplantagen Krämerのりんご狩り [Google マップ](https://www.google.com/maps/search/?api=1&query=Bonner+Stra%C3%9Fe+1%2C+53340+Meckenheim)
 
-目的地は **Bonner Straße 1, 53340 Meckenheim**。直売所から収穫場所まで案内標識が出ます。2026年に農園が指定したのは **9月13日と20日**。毎週末の常設体験と考えて出かけると、直売所だけを訪ねることになります。公式案内では自分の容器に摘む方法と、**箱代込みの定額の木箱**を満たす方法が選べました。金額はその告知に記載されていません。箱の値段と大きさを先に聞き、徒歩・電車なら小さい自前容器を選ぶと持ち帰りやすくなります。[Krämerのりんご狩り告知](https://biokraemer.de/demeter-aepfel-zum-selber-pfluecken/)
+![容器に集めたりんご。カナダのオンタリオ州で2008年10月に撮影した例です。](/assets/images/living/picking-apples.webp "容器に集めたりんご。カナダのオンタリオ州で2008年10月に撮影した例です。")
 
-### Mettmann｜Gut Halfeshofで畑からかぼちゃのランタンへ
+目的地は **Bonner Straße 1, 53340 Meckenheim**。直売所から収穫場所まで案内標識が出ます。2026年に農園が指定したのは **9月13日と20日、各日11時〜17時**。毎週末の常設体験と考えて出かけると、直売所だけを訪ねることになります。公式案内では自分の容器に摘む方法と、**箱代込みの定額の木箱**を満たす方法が選べました。金額はその告知に記載されていません。箱の値段と大きさを先に聞き、徒歩・電車なら小さい自前容器を選ぶと持ち帰りやすくなります。[Krämerのりんご狩り告知](https://biokraemer.de/demeter-aepfel-zum-selber-pfluecken/)
+
+### 8. Mettmann｜Gut Halfeshofで畑からかぼちゃのランタンへ [Google マップ](https://www.google.com/maps/search/?api=1&query=Diepensiepen+20%2C+40822+Mettmann)
 
 **Diepensiepen 20, 40822 Mettmann**。幼稚園・学校・その他のグループ向けに、畑で一人ずつかぼちゃを選び、ブラシで土を落とし、中をくり抜いて彫る約2時間のプログラムがあります。雨天時は屋根のある納屋で作業可能。単独の家族がいつでも畑で収穫できるという案内ではないので、日本語プレイグループや誕生日会などは、**希望日・人数・子どもの年齢**を添えてフォームか電話で申し込みます。総額に材料代や付き添い分が含まれるかも、このときに聞けます。
 
 農園による案内はバス741・743の **Wiesental** 停留所から徒歩約5分。集合場所を農園の中にすると、小さな子の歩く速さに合わせて別々の便で来られます。[Halfeshofのプログラム・申込み・アクセス](https://www.halfeshof.de/Kuerbisschnitzen-fuer-Schulklassen--Kindergaerten--OGATA-s-_24.aspx)
 
-### Erkrath市内で短時間なら｜Bruchhausenのりんごジュース
+### 9. Erkrath市内で短時間なら｜Bruchhausenのりんごジュース [Google マップ](https://www.google.com/maps/search/?api=1&query=Bruchhauser+Stra%C3%9Fe+47-49%2C+40699+Erkrath)
+
+2026年の最終公開日は12月19日（土）9時30分〜13時。11月30日の告知には、果樹園のりんごジュースと蜂蜜の販売も載っています。訪問日が変わる場合は次の公開日を確かめてください。[12月19日の公式案内](https://www.naturschutzzentrum-bruchhausen.de/streuobstwiese_2025/)
 
 小さな子と果樹園の味を楽しみたい日に、**Naturschutzzentrum Bruchhausen（Bruchhauser Straße 47–49, 40699 Erkrath）** の公開日も候補です。地元の果樹草地にちなむりんごジュースを販売する日があり、2026年には春と秋に案内がありました。ここで紹介しているのは販売・環境学習の機会です。りんごを木から自分でもぐのが目的なら、上のKrämerの収穫日に合わせましょう。
 
@@ -163,6 +176,13 @@ Dahmenでブルーベリーを目指す日は、ノイスのいちご畑から�
 J-Connect編集部作成。容器の重さは説明用の例です。
 :::
 
+| 聞きたいこと | 受付で使えるドイツ語 |
+| --- | --- |
+| 子どもと付き添う親の両方に最低量がありますか？ | Gilt die Mindestmenge auch für Kinder und Begleitpersonen? |
+| この箱の重さを先に量ってもらえますか？ | Könnten Sie bitte zuerst die leere Schale wiegen? |
+| 家族で摘んだ分をまとめて量れますか？ | Können wir alles zusammen wiegen lassen? |
+| 今日はどの列で摘めますか？ | In welchen Reihen dürfen wir heute pflücken? |
+
 ## よくある質問
 
 ### 予約なしで行けるのはどこ？
@@ -177,4 +197,4 @@ Brachter Hofは大人と子どもの最低収穫量、Weegerのサワーチェ�
 
 農園カフェが目的の一つならFrechenの営業案内を、ErkrathならBruchhausenの公開日を確認。子どもが動ける屋内に切り替えたい場合は、デュッセルドルフの[北公園と水族館・自然博物館の家族向けガイド](/germany/ja/living/duesseldorf-family-trip/)に、天候に合わせた過ごし方があります。秋のグループ日程を決めるときには[NRWの学校休暇カレンダー](/germany/ja/living/nrw-school-holidays-2026-2027/)も使えます。
 
-施設情報・料金告知の確認日：2026年11月29日。カレンダーは農園・施設の収穫案内と開催実績をもとにJ-Connect編集部が作成しました。
+農園の案内と料金は2026年12月15日に確認しました。2026年の日付と価格は当時の告知に基づきます。

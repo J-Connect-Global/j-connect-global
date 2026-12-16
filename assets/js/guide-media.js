@@ -3,12 +3,24 @@
   if (!body) return;
   const en = document.documentElement.lang === 'en';
   const mapPath = document.currentScript.dataset.guideMedia;
-  const illustration = [...body.querySelectorAll('figure img')].find(img => img.getAttribute('src') === mapPath)?.closest('figure');
-  const stops = [...body.querySelectorAll('a.article-heading-map')].map(link => ({
+  const illustration = mapPath === 'travel-atlas' ? body.querySelector('.travel-atlas') : [...body.querySelectorAll('figure img')].find(img => img.getAttribute('src') === mapPath)?.closest('figure');
+  let stops = [...body.querySelectorAll('a.article-heading-map')].map(link => ({
     name: document.getElementById(link.getAttribute('aria-describedby'))?.textContent.trim(),
     query: new URL(link.href).searchParams.get('query'),
     href: link.href
   })).filter(stop => stop.query && stop.name);
+
+  // The long weekend guide already has a precise location link in every
+  // destination section. Reuse those links rather than duplicating URLs.
+  if (!stops.length && mapPath === 'travel-atlas') {
+    stops = [...body.querySelectorAll('h3')].filter(h => h.querySelector('.travel-spot-number')).map(heading => {
+      for (let next = heading.nextElementSibling; next && !next.matches('h2,h3'); next = next.nextElementSibling) {
+        const link = next.querySelector('a[href^="https://www.google.com/maps/search/"]');
+        if (link) return { name: heading.textContent.trim(), query: new URL(link.href).searchParams.get('query'), href: link.href };
+      }
+      return null;
+    }).filter(stop => stop?.query);
+  }
 
   function make(tag, className, parent, text) {
     const node = document.createElement(tag);
@@ -84,6 +96,19 @@
   for (const group of body.querySelectorAll('.article-editorial-photo-gallery.article-link-grid')) {
     const [lead, ...others] = group.querySelectorAll(':scope > figure');
     if (!others.length || ![lead, ...others].every(f => f.querySelector('a.article-inline-image-zoom') && f.querySelector('figcaption'))) continue;
+    // The viewer promotes the first grid cell to the full article width.
+    // A single supporting photo also occupies a complete row.
+    for (const figure of [lead, ...others]) {
+      const img = figure.querySelector('a.article-inline-image-zoom img[srcset]');
+      if (!img) continue;
+      const columns = figure === lead ? 1 : Math.min(4, others.length);
+      if (figure !== lead && columns === 1) {
+        img.style.aspectRatio = `auto ${img.getAttribute('width')} / ${img.getAttribute('height')}`;
+      }
+      img.sizes = columns === 1
+        ? '(max-width: 760px) calc(100vw - 24px), min(960px, 100vw)'
+        : `auto, min(${Math.ceil(960 / columns)}px, ${100 / columns}vw)`;
+    }
     group.dataset.guideGallery = '';
   }
 })();

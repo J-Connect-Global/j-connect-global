@@ -1,4 +1,5 @@
 import { guideMedia } from './guide-media.mjs';
+import { compactWeekendTripArticle } from './compact-weekend-trip-article.mjs';
 import fs from 'node:fs';
 import { headerNavigation } from './header-navigation.mjs';
 import path from 'node:path';
@@ -33,7 +34,11 @@ function main() {
     const url = fileToUrl(relPath);
     const page = pagesByUrl.get(url);
     const html = fs.readFileSync(file, 'utf8');
-    const nextHtml = guideMedia(applyCanonicalLayout(html, url, page), url);
+    let nextHtml = guideMedia(applyCanonicalLayout(html, url, page), url);
+    // The deploy workflow and the full local build both call apply-layout.
+    if (url === '/germany/ja/living/duesseldorf-weekend-trips/') {
+      nextHtml = compactWeekendTripArticle(nextHtml);
+    }
 
     if (nextHtml !== html) {
       fs.writeFileSync(file, nextHtml, 'utf8');

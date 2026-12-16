@@ -10689,5 +10689,275 @@
       "last_reviewed_at": "2026-12-09",
       "next_review_due": "2026-12-16"
     }
+  },
+  {
+    "slug": "germany-digital-driving-licence-december-2026",
+    "id": "N046",
+    "content_type": "news",
+    "category": "交通・車",
+    "title": "ドイツのデジタル運転免許証、12月16日に発表予定｜スマホ版とカード版の違い",
+    "summary": "連邦交通省は12月16日にデジタル運転免許証の発表会見を予定。スマートフォンで使える新制度は当面ドイツ国内向けで、現行のカード免許証も引き続き有効です。利用開始前の注意点を整理します。",
+    "official_sources": [
+      {
+        "title": "連邦交通省：12月16日13時の記者会見予定（2026年12月16日確認）",
+        "url": "https://www.bmv.de/SharedDocs/DE/Termine/Bilger/2026/bilger-2026-12-16.html"
+      },
+      {
+        "title": "連邦政府：デジタル免許証の制度とカード版（2026年12月16日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitaler-fuehrerschein-2392320"
+      },
+      {
+        "title": "連邦政府：国内利用と任意導入（2026年12月16日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/leichte-sprache/digitaler-fuehrerschein-2426958"
+      },
+      {
+        "title": "ADAC：12月16日朝の導入案内（2026年12月16日確認）",
+        "url": "https://www.adac.de/verkehr/rund-um-den-fuehrerschein/aktuelles/digitaler-fuehrerschein/"
+      },
+      {
+        "title": "連邦自動車庁：i-Kfzアプリの案内",
+        "url": "https://kba.de/DE/Themen/ZentraleRegister/iKfz_App/DFZ/dfz_node.html"
+      }
+    ],
+    "related_articles": [
+      "drivers-license-japan-germany",
+      "buying-registering-car-germany",
+      "winter-tires-germany-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "ドイツ全土",
+    "location": "",
+    "event_date": "2026-12-16 発表予定",
+    "next_review": "2026-12-17",
+    "tags": [
+      "運転免許証",
+      "交通・車",
+      "デジタル化",
+      "i-Kfz"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "canonical_url": "/germany/ja/events/news/germany-digital-driving-licence-december-2026/",
+    "official_url": "https://www.bmv.de/SharedDocs/DE/Termine/Bilger/2026/bilger-2026-12-16.html",
+    "image": "/assets/img/living/drivers-license-japan-germany.webp",
+    "image_alt": "車内で車の鍵と運転免許証を確認する手元",
+    "image_caption": "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/germany-digital-driving-licence-december-2026/",
+    "markdown_path": "/content/events/news/germany-digital-driving-licence-december-2026.md",
+    "home_visible": false,
+    "home_order": 9854,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect editorial (official sources checked 2026-12-16; dated news explainer)",
+      "last_reviewed_at": "2026-12-16",
+      "next_review_due": "2026-12-17"
+    }
+  },
+  {
+    "slug": "duesseldorf-secondary-residence-online-2026",
+    "id": "N045",
+    "content_type": "news",
+    "category": "住まい",
+    "title": "デュッセルドルフの住民登録が拡大｜12月15日から副住居もオンライン手続き対象に",
+    "summary": "デュッセルドルフ市は12月15日、副住居の登録・住所変更も無料のオンライン住民登録で手続きできると発表しました。日本人などEU域外国籍の方は本人確認書類の対応状況に注意してください。",
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市：12月15日の公式発表（2026年12月16日確認）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/wohnsitz-digital-anmelden-ab-sofort-auch-zweitwohnungen-online-an-und-ummelden"
+      },
+      {
+        "title": "公式オンライン住民登録（2026年12月16日確認）",
+        "url": "https://wohnsitzanmeldung.gov.de/"
+      },
+      {
+        "title": "連邦住民登録法第17条：登録期限（2026年12月16日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__17.html"
+      },
+      {
+        "title": "連邦住民登録法第27条：登録義務の例外（2026年12月16日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__27.html"
+      },
+      {
+        "title": "連邦住民登録法第19条：入居証明（2026年12月16日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__19.html"
+      }
+    ],
+    "related_articles": [
+      "anmeldung-guide",
+      "bundid-eat-registration-germany",
+      "germany-first-30-days"
+    ],
+    "city": "デュッセルドルフ",
+    "area": "Düsseldorf・NRW",
+    "location": "",
+    "event_date": "2026-12-15 サービス拡大",
+    "next_review": "2027-01-16",
+    "tags": [
+      "住民登録",
+      "手続き",
+      "副住居",
+      "Düsseldorf",
+      "BundID"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "canonical_url": "/germany/ja/events/news/duesseldorf-secondary-residence-online-2026/",
+    "official_url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/wohnsitz-digital-anmelden-ab-sofort-auch-zweitwohnungen-online-an-und-ummelden",
+    "image": "/assets/img/living/bundid-eat-registration-germany.webp",
+    "image_alt": "スマートフォンと身分証明書を使ってオンライン本人確認を準備する様子",
+    "image_caption": "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/duesseldorf-secondary-residence-online-2026/",
+    "markdown_path": "/content/events/news/duesseldorf-secondary-residence-online-2026.md",
+    "home_visible": false,
+    "home_order": 9855,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect editorial (official sources checked 2026-12-16; dated news explainer)",
+      "last_reviewed_at": "2026-12-16",
+      "next_review_due": "2027-01-16"
+    }
+  },
+  {
+    "slug": "germany-good-fish-list-december-2026",
+    "id": "N044",
+    "content_type": "news",
+    "category": "暮らし・買い物",
+    "title": "ドイツの魚選び、12月14日に最新推奨リスト公開｜クリスマスの買い物で見るべき表示",
+    "summary": "消費者センターと研究・環境団体が12月14日に魚介類の推奨リストを更新しました。魚種だけで判断せず、漁獲海域、漁法、養殖方法を組み合わせて確認するポイントを紹介します。",
+    "official_sources": [
+      {
+        "title": "ハンブルク消費者センター：魚介類の最新推奨一覧（2026年12月16日確認）",
+        "url": "https://www.vzhh.de/guter-fisch-liste"
+      },
+      {
+        "title": "ドイツ環境支援協会：12月14日の共同発表（2026年12月16日確認）",
+        "url": "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/nachhaltiger-fisch-zum-fest-neue-guter-fisch-liste-hilft-bei-der-richtigen-wahl/"
+      }
+    ],
+    "related_articles": [
+      "germany-supermarket-frozen-food",
+      "nrw-christmas-opening-hours-2026",
+      "germany-year-end-sale-shopping"
+    ],
+    "city": "ドイツ全土",
+    "area": "ドイツ全土",
+    "location": "",
+    "event_date": "2026-12-14 推奨リスト更新",
+    "next_review": "2027-12-15",
+    "tags": [
+      "魚介類",
+      "ドイツ生活",
+      "スーパー",
+      "持続可能性"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "canonical_url": "/germany/ja/events/news/germany-good-fish-list-december-2026/",
+    "official_url": "https://www.vzhh.de/guter-fisch-liste",
+    "image": "/assets/images/living/l586-salmon-fillet.webp",
+    "image_alt": "冷凍サーモンの切り身",
+    "image_caption": "サーモンの資料写真。魚種・原産地・漁法の推奨条件を示す写真ではありません。",
+    "image_credit": "Medicalfools / David Chancey · CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/germany-good-fish-list-december-2026/",
+    "markdown_path": "/content/events/news/germany-good-fish-list-december-2026.md",
+    "home_visible": false,
+    "home_order": 9856,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect editorial (official sources checked 2026-12-16; dated news explainer)",
+      "last_reviewed_at": "2026-12-16",
+      "next_review_due": "2027-12-15"
+    }
+  },
+  {
+    "slug": "siegstrecke-closure-2026-2027",
+    "id": "N043",
+    "content_type": "news",
+    "category": "交通・車",
+    "title": "ケルン―ジーゲン方面、12月13日から長期鉄道工事｜代行バスと2027年7月までの注意点",
+    "summary": "2026年12月13日から2027年7月9日まで、ヘンネフ―ジーゲン間の鉄道が工事で運休します。RE 9などの運行変更、ケルン中央駅からの直行代行バス、通勤・旅行時の確認方法を整理します。",
+    "official_sources": [
+      {
+        "title": "DB InfraGO：ジーク線工事・代行バスの詳細（2026年12月16日確認）",
+        "url": "https://www1.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14101224"
+      },
+      {
+        "title": "DB：工事プロジェクト（2026年12月16日確認）",
+        "url": "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke.html"
+      },
+      {
+        "title": "NRW鉄道運行情報：工事と代替交通",
+        "url": "https://www.zuginfo.nrw/?msg=141105"
+      }
+    ],
+    "related_articles": [
+      "db-2027-timetable-family-ticket",
+      "germany-train-travel-guide",
+      "deutsche-bahn-delays-why"
+    ],
+    "city": "ケルン・ジーゲン",
+    "area": "NRW・ラインラント＝プファルツ",
+    "location": "",
+    "event_date": "2026-12-13〜2027-07-09 工事予定",
+    "next_review": "2027-01-08",
+    "tags": [
+      "鉄道",
+      "交通",
+      "NRW",
+      "代行バス",
+      "ケルン"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "canonical_url": "/germany/ja/events/news/siegstrecke-closure-2026-2027/",
+    "official_url": "https://www1.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14101224",
+    "image": "/assets/images/living/german-regional-train-editorial-v1.webp",
+    "image_alt": "駅のホームで地域列車の運行をスマートフォンで確認する旅行者",
+    "image_caption": "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/siegstrecke-closure-2026-2027/",
+    "markdown_path": "/content/events/news/siegstrecke-closure-2026-2027.md",
+    "home_visible": false,
+    "home_order": 9857,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect editorial (official sources checked 2026-12-16; dated news explainer)",
+      "last_reviewed_at": "2026-12-16",
+      "next_review_due": "2027-01-08"
+    }
   }
 ]

@@ -6166,14 +6166,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-10-15"
     },
     "title": "ネットで買った物は14日以内なら返品できる？｜ドイツの「撤回の権利」と、ブラックフライデー前に知っておきたいこと",
     "category": "暮らし・買い物",
     "summary": "ドイツでは、ネットで買った物の多くは、受け取ってから14日以内なら理由を言わずに契約をやめられます。返品の送料は誰が払うのか、元の箱がなくても返せるのか、返金はいつか、対象にならない物は何か。2026年6月に始まった「撤回ボタン」と、11月27日のブラックフライデーで気をつけたい値引き表示もあわせて紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "ネット通販",
       "返品",
@@ -6183,7 +6183,7 @@
       "買い物",
       "ドイツ生活"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "dhl-packstation-guide",
       "dhl-delivered-but-not-received",
@@ -6218,6 +6218,14 @@
       {
         "title": "民法 第312g条（撤回の権利の例外）",
         "url": "https://www.gesetze-im-internet.de/bgb/__312g.html"
+      },
+      {
+        "title": "民法 第356条（撤回期間の開始・終了）",
+        "url": "https://www.gesetze-im-internet.de/bgb/__356.html"
+      },
+      {
+        "title": "民法 第357条（返送・返金・送料）",
+        "url": "https://www.gesetze-im-internet.de/bgb/__357.html"
       }
     ],
     "image": "/assets/img/events/online-shopping-returns-germany.webp",
@@ -6305,14 +6313,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-10-15"
     },
     "title": "残った有給休暇は年末で消える？｜ドイツの休暇は「その年のうちに」が原則、3月末までの持ち越しと会社の通知義務",
     "category": "仕事",
     "summary": "ドイツの法律では、有給休暇はその年のうちに取るのが原則で、特別な理由があるときだけ翌年3月31日まで持ち越せます。ただし、会社が休暇を取るよう促し、取らなければ消えることを知らせていなかった場合は、休暇は消えないと裁判所が判断しています。最低の日数、病気のときの扱い、退職のときの扱いを整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "有給休暇",
       "休暇",
@@ -6322,7 +6330,7 @@
       "働き方",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "sick-note-rules-germany-2026",
       "job-notice-period-germany",
@@ -6350,8 +6358,12 @@
         "url": "https://www.bundesarbeitsgericht.de/entscheidung/9-azr-107-20/"
       },
       {
+        "title": "連邦労働裁判所：具体的で透明な通知義務（判決 9 AZR 423/16）",
+        "url": "https://www.bundesarbeitsgericht.de/entscheidung/9-azr-423-16/"
+      },
+      {
         "title": "連邦労働裁判所：病気の場合の15か月の期限（プレスリリース）",
-        "url": "https://www.bundesarbeitsgericht.de/presse/verfall-des-urlaubs-bei-krankheit-gilt-die-15-monatsfrist-auch-bei-unterlassener-mitwirkung-des-arbeitgebers/"
+        "url": "https://www.bundesarbeitsgericht.de/presse/verfall-von-urlaub-aus-gesundheitlichen-gruenden/"
       },
       {
         "title": "連邦労働社会省：労働法の案内（PDF）",
@@ -6381,14 +6393,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-10-15"
     },
     "title": "ジムやスマホの契約、ドイツではどうやって解約する？｜最初の期間が過ぎれば「1か月前」でOK、ネット契約には解約ボタン",
     "category": "暮らし・買い物",
-    "summary": "ドイツの契約は「自動で1年延長」「3か月前までに解約」が当たり前だと思われがちですが、2022年3月1日以降に結んだ契約は、最初の契約期間が過ぎれば、1か月前の通知でいつでも解約できます。ネットで結べる契約には、ウェブサイトに解約ボタンを置くことも義務です。古い契約との違い、解約の手順、日本に帰るときの注意点を紹介します。",
+    "summary": "ジムや通信契約の解約は、契約の種類と開始日、自動更新の有無で条件が変わります。更新後に1か月以内の予告で解約できるケース、解約ボタンの手順、帰国前に残すべき記録を確認しましょう。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "契約",
       "解約",
@@ -6400,7 +6412,7 @@
       "帰国",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "electricity-internet-contracts-germany",
       "online-shopping-returns-germany",
@@ -6435,6 +6447,10 @@
       {
         "title": "民法 第312k条（解約ボタン）",
         "url": "https://www.gesetze-im-internet.de/bgb/__312k.html"
+      },
+      {
+        "title": "民法 第309条第9号（契約期間と自動更新）",
+        "url": "https://www.gesetze-im-internet.de/bgb/__309.html"
       }
     ],
     "image": "/assets/img/events/cancel-contracts-germany.webp",

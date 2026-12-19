@@ -3463,14 +3463,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-26",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-04-01"
     },
     "title": "アウトバーンは本当に速度無制限？｜「推奨130km/h」の意味と、最初のアウトバーンがケルンにあった話",
     "category": "交通・車",
-    "summary": "「ドイツの高速道路は速度無制限」は半分正解です。法律で決まっているのは推奨速度130km/hで、制限のない区間は全体の約7割。推奨速度の意味、車種ごとの制限、2026年の国会での議論、そして1932年にケルンとボンの間で開通した最初のアウトバーンまで紹介します。",
+    "summary": "「ドイツの高速道路は速度無制限」は半分正解です。一般の乗用車には推奨速度130km/hがあり、2015年調査では工事区間を除く約70%が制限なしでした。標識・車種・視界で変わる上限、2026年の国会審議、ケルン〜ボン道路の歴史を整理します。",
     "published_at": "2026-10-26",
-    "last_verified": "2026-10-26",
+    "last_verified": "2026-12-15",
     "tags": [
       "アウトバーン",
       "速度制限",
@@ -3481,7 +3481,7 @@
       "ボン",
       "NRW"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "winter-tires-germany-2026",
       "germany-train-travel-guide",
@@ -3720,14 +3720,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-27",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-10-01"
     },
     "title": "ドイツの水道水はそのまま飲める？｜「硬水」の正体と、古い建物で気をつけたいこと",
     "category": "暮らし・買い物",
-    "summary": "ドイツの水道水は、国の検査で「良い〜とても良い」と評価されています。それでも白い水あかがつくのはなぜ？ 水の硬さの決まり、デュッセルドルフやケルンの水の硬さ、古い建物の鉛管と「朝いちばんの水」の注意点まで、連邦環境庁などの資料をもとに紹介します。",
+    "summary": "ドイツの水道水は基本的に飲めますが、建物内の配管と長時間たまった水は別に確認が必要です。硬水と安全性の違い、4時間以上使わなかった蛇口、2026年の鉛管禁止、異臭・濁りや公式の使用制限が出たときの行動を整理します。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-12-15",
     "tags": [
       "水道水",
       "硬水",
@@ -3738,7 +3738,7 @@
       "ケルン",
       "NRW"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-winter-mold-ventilation",
       "rent-apartment-germany",
@@ -3764,6 +3764,10 @@
       {
         "title": "連邦環境庁（UBA）：鉛管と水道水",
         "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/bleirohre-blei-im-trinkwasser-ist"
+      },
+      {
+        "title": "水道水令（TrinkwV）：鉛管、PFAS、消費者への情報提供",
+        "url": "https://www.gesetze-im-internet.de/trinkwv_2023/BJNR09F0B0023.html"
       },
       {
         "title": "デュッセルドルフ都市公社：水の硬さ",
@@ -5238,14 +5242,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-08-01"
     },
     "title": "ドイツの学校は「成績1」が一番いい？｜1〜6の成績の意味と、高校の「15点満点」",
     "category": "家族・子育て",
-    "summary": "ドイツの学校の成績は、1が「とてもよい」、6が「不十分」。日本の5段階評価とは数字の向きが逆です。NRW州の学校法が定める6段階の意味、小学校1・2年生では成績を付けないこと、高校（ギムナジウム上級段階）の0〜15点の仕組み、成績表の読み方を紹介します。",
+    "summary": "ドイツの学校の成績は、1が最高、6が最低。日本の5段階評価とは数字の向きが逆です。NRW州の6段階の意味、学校入学期の文章評価、ギムナジウム上級段階の0〜15点、進級が一つの評定だけでは決まらない理由を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "学校",
       "成績",
@@ -5256,7 +5260,7 @@
       "ドイツ雑学",
       "NRW"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "kita-u3-tagesmutter-guide",
       "nrw-school-holidays-2026-2027",
@@ -5271,7 +5275,11 @@
     "official_sources": [
       {
         "title": "NRW州 学校法 第48条（成績評価の原則）",
-        "url": "https://recht.nrw.de/lmi/owa/br_bes_detail?sg=0&menu=1&bes_id=7345&anw_nr=2&aufgehoben=N&det_id=703715"
+        "url": "https://recht.nrw.de/lrgv/gesetz/15122026-schulgesetz-nrw-schulg/"
+      },
+      {
+        "title": "NRW州 小学校教育課程規則 第5〜7条（評価・成績表・進級）",
+        "url": "https://recht.nrw.de/lrgv/rechtsverordnung/01082025-ausbildungsordnung-grundschule-ao-gs/"
       },
       {
         "title": "NRW州学校省：成績表の成績はどう決まる？",

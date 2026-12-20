@@ -339,14 +339,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
-  // 一覧の表示切替がある画面では、スマホは写真の小さいリスト表示から始める。
-  window.addEventListener('load', function () {
-    if (!mobile.matches) return;
-    document.querySelectorAll('[data-view-mode="list"]').forEach(function (button) {
-      var active = button.classList.contains('is-active') || button.classList.contains('active') || button.getAttribute('aria-pressed') === 'true';
-      if (!active && !button.disabled && !button.closest('[data-jc-view-target], [data-view-changed]')) button.click();
-    });
-  });
 })();
 
 // スマホでは長い記事一覧を最初の12件だけ出し、「もっと見る」で12件ずつ足す。
@@ -378,7 +370,8 @@ document.addEventListener('DOMContentLoaded', function () {
       eligible.forEach(function (item, index) { if (index >= limit) item.classList.add('jc-more-hidden'); });
       var rest = eligible.length - Math.min(limit, eligible.length);
       button.hidden = rest <= 0;
-      button.textContent = 'もっと見る（残り' + rest + '件）';
+      button.textContent = document.documentElement.lang === 'en'
+        ? 'Show more (' + rest + ' remaining)' : 'もっと見る（残り' + rest + '件）';
     }
 
     button.addEventListener('click', function () {

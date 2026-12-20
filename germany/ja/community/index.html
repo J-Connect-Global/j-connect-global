@@ -54,20 +54,24 @@
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png" />
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
+  <link rel="stylesheet" href="/assets/css/primary-landing.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css" />
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <link rel="stylesheet" href="/assets/css/community.css" />
 
 <link rel="stylesheet" href="/assets/css/community-messaging.css?v=20261115">
 
+<link rel="stylesheet" href="/assets/css/category-hub-layout.css">
+<link rel="stylesheet" href="/assets/css/section-heading.css">
+
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"ドイツ掲示板｜在住日本人の交流・生活掲示板","description":"ドイツ在住日本人が日本語で使えるドイツ掲示板。売ります・譲ります、部屋探し、質問・相談、友達募集、イベント告知を、会員登録なしで投稿・検索できます。","inLanguage":"ja","url":"https://j-connect-global.com/germany/ja/community/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://j-connect-global.com/germany/ja/"},{"@type":"ListItem","position":2,"name":"ドイツ掲示板｜在住日本人の交流・生活掲示板","item":"https://j-connect-global.com/germany/ja/community/"}]}</script>
   <link rel="stylesheet" href="/assets/css/edition-link.css">
   <script defer src="/assets/js/edition-link.js"></script>
 </head>
-<body>
+<body class="jc-primary-landing">
   <a class="skip-link" href="#communityBoard">掲示板へ移動</a>
 
   <!-- LAYOUT:ja-header:start -->
@@ -134,99 +138,61 @@
     </div>
     <div class="header-navigation">
       <nav class="header-nav" aria-label="主要ナビゲーション">
-        <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
-        <a href="/germany/ja/living/">生活・手続き</a>
-        <a href="/germany/ja/living/travel/">観光・旅行</a>
-        <a href="/germany/ja/events/">ニュース・イベント</a>
-        <a href="/germany/ja/learn-german/">ドイツ語</a>
-        <a href="/germany/ja/community/" class="active" aria-current="page">交流・掲示板</a>
-        <a href="/germany/ja/jobs/">求人</a>
+        <a href="/germany/ja/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label>ホーム</span></a>
+        <a href="/germany/ja/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label>ニュース</span></a>
+        <a href="/germany/ja/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label>暮らし</span></a>
+        <a href="/germany/ja/community/" class="active" aria-current="page"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label>掲示板</span></a>
+        <a href="/germany/ja/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label>ドイツ語</span></a>
+        <a href="/germany/ja/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label>求人</span></a>
+      </nav>
+    </div>
+    <div class="header-secondary">
+      <nav class="header-subnav" aria-label="カテゴリ内ナビゲーション">
+        <a href="/germany/ja/community/?post_type=%E5%A3%B2%E3%82%8A%E3%81%BE%E3%81%99">売ります</a>
+        <a href="/germany/ja/community/?post_type=%E8%AD%B2%E3%82%8A%E3%81%BE%E3%81%99">譲ります</a>
+        <a href="/germany/ja/community/?post_type=%E8%B2%B7%E3%81%84%E3%81%BE%E3%81%99">買います</a>
+        <a href="/germany/ja/community/?post_type=%E6%8E%A2%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99">探す</a>
+        <a href="/germany/ja/community/?post_type=%E8%B3%AA%E5%95%8F">質問</a>
+        <a href="/germany/ja/community/?post_type=%E5%8F%8B%E9%81%94%E5%8B%9F%E9%9B%86%2C%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88">交流</a>
       </nav>
     </div>
   </header>
   <!-- LAYOUT:ja-header:end -->
 
-  <main id="main-content" tabindex="-1" class="community-shell jc-directory-page">
-    <section class="community-hero jc-directory-hero" aria-labelledby="communityTitle">
-      <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-community-hero.webp" alt="ドイツの街角で交流する人々" width="1200" height="600" srcset="/assets/img/entry-heroes/entry-community-hero-480w.webp 480w, /assets/img/entry-heroes/entry-community-hero-768w.webp 768w, /assets/img/entry-heroes/entry-community-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI生成イメージ</figcaption></figure>
-      <div class="hero-grid">
-        <div class="hero-copy jc-directory-hero-copy">
-          <div class="jc-directory-breadcrumb"><a href="/germany/ja/community/">交流・掲示板</a><span>投稿一覧</span></div>
-          <h1 id="communityTitle" class="hero-title">ドイツ掲示板｜在住日本人の交流・生活掲示板</h1>
-          <p class="hero-desc">売ります・買います、家具、部屋、無料譲渡、質問、友達募集、イベント、アルバイトまで。ドイツ在住者同士で使える日本語掲示板です。</p>
-          <div class="hero-search" role="search">
-            <div class="search-control">
+  <main id="main-content" tabindex="-1" class="community-shell jc-directory-page jc-section-frame" data-category-navigation="post_type">
+    <header class="jc-opening jc-directory-hero directory-list-heading">
+      <nav class="jc-opening-crumb" aria-label="パンくずリスト"><a href="/germany/ja/community/">交流・掲示板</a><span aria-hidden="true">›</span><span>投稿一覧</span></nav>
+      <div class="jc-opening-title-row">
+        <h1 id="communityTitle" data-category-heading class="jc-pillar-title">ドイツ掲示板</h1>
+        <a class="btn btn-primary directory-list-action" href="/germany/ja/community/post/">投稿する</a>
+      </div>
+    </header>
+
+    <div class="listing-toolbar directory-search-toolbar">
+          <div class="listing-query" role="search">
+            <div class="search-control directory-search-control">
               <span class="search-icon" aria-hidden="true">⌕</span>
               <input id="communitySearch" type="search" autocomplete="off" placeholder="家具、売ります、Berlin、ドイツ語" aria-label="投稿を検索" />
               <button class="search-clear" id="clearSearch" type="button" aria-label="検索をクリア">×</button>
             </div>
-            <a class="btn btn-primary" href="/germany/ja/community/post/">投稿する</a>
-            <p class="community-cta-helper">
-              J-Connect Germanyはログイン情報、銀行情報、公的ID番号を求めません。メールアドレスは公開されず、投稿連絡・管理連絡のためにのみ使用されます。
-              <a href="/germany/ja/privacy/">プライバシー</a>・<a href="/germany/ja/terms/">利用規約</a>・<a href="/germany/ja/impressum/">運営者情報</a>
-            </p>
           </div>
-        </div>
-        <aside class="hero-insight hero-safety" aria-label="安心して使うために">
-          <div class="safety-summary">安心して使うために</div>
-          <ul class="safety-list">
-            <li>個人情報は必要最小限に</li>
-            <li>受け渡しは公共の場所推奨</li>
-            <li>不審な投稿は通報</li>
-            <li>金銭取引は自己責任で確認</li>
-          </ul>
-          <p class="result-text">投稿内容や取引の成立をサイトが保証するものではありません。条件や受け渡し方法を相手と十分に確認してください。</p>
-        </aside>
-      </div>
-    </section>
+    </div>
 
-    <section class="community-onboarding" aria-labelledby="communityUseTitle">
-      <div class="community-onboarding-head">
-        <div>
-          <p class="community-section-kicker">はじめて使う方へ</p>
-          <h2 id="communityUseTitle">この掲示板でできること</h2>
-        </div>
-        <p>売買、質問、交流、イベント告知など、ドイツ生活に関する投稿をまとめて確認できます。</p>
-      </div>
-      <div class="community-use-cases" aria-label="投稿できる内容">
-        <article class="community-use-card">
-          <h3>売ります・譲ります</h3>
-          <p>家具・家電・ベビー用品など</p>
-        </article>
-        <article class="community-use-card">
-          <h3>質問・相談</h3>
-          <p>役所、保険、Kita、住まいなど</p>
-        </article>
-        <article class="community-use-card">
-          <h3>友達募集・交流</h3>
-          <p>地域交流、趣味仲間、家族交流など</p>
-        </article>
-        <article class="community-use-card">
-          <h3>イベント告知</h3>
-          <p>交流会、勉強会、食事会など</p>
-        </article>
-        <article class="community-use-card">
-          <h3>レッスン・アルバイト</h3>
-          <p>語学、家庭教師、単発仕事など</p>
-        </article>
-      </div>
-    </section>
-
-    <div class="marketplace-layout jc-directory-layout">
+    <div class="marketplace-layout jc-directory-layout directory-listing-layout">
       <aside class="filter-bar jc-control-panel jc-directory-sidebar" aria-label="検索と絞り込み">
-        <div class="filter-panel-heading">
+        <div class="filter-panel-heading directory-filter-heading">
           <h2>絞り込み</h2>
           <button class="chip-button reset-button" type="button" id="clearFilters">リセット</button>
         </div>
-        <p class="filter-panel-helper">国・地域や投稿の種類で絞り込めます。</p>
+        <p class="filter-panel-helper">国・地域や種類で絞り込めます。</p>
         <div class="filter-grid">
-          <div class="filter-row area-filter-row">
+          <div class="filter-row directory-location-field">
             <label class="filter-label" for="countryFilter">国</label>
             <select class="select" id="countryFilter" aria-label="国で絞り込み">
               <option value="">すべての国</option>
             </select>
           </div>
-          <div class="filter-row area-filter-row">
+          <div class="filter-row directory-location-field">
             <label class="filter-label" for="regionFilter">地域</label>
             <select class="select" id="regionFilter" aria-label="地域で絞り込み" disabled aria-describedby="regionFilterHint">
               <option value="">先に国を選択してください</option>
@@ -246,16 +212,8 @@
             </label>
           </div>
           <div class="filter-row">
-            <span class="filter-label">投稿の種類</span>
-            <div class="filter-rail jc-chip-group" id="postTypeRail" aria-label="投稿の種類フィルター">
-              <span class="chip-skeleton" aria-hidden="true"></span>
-              <span class="chip-skeleton" aria-hidden="true"></span>
-              <span class="chip-skeleton" aria-hidden="true"></span>
-            </div>
-          </div>
-          <div class="filter-row">
-            <span class="filter-label">詳しい内容</span>
-            <div class="subcategory-rail jc-chip-group" id="subcategoryRail" aria-label="詳しい内容フィルター">
+            <span class="filter-label">種類</span>
+            <div class="subcategory-rail jc-chip-group" id="subcategoryRail" aria-label="種類で絞り込み">
               <span class="chip-skeleton" aria-hidden="true"></span>
             </div>
           </div>
@@ -263,36 +221,32 @@
       </aside>
 
       <section id="communityBoard" aria-labelledby="boardTitle">
-        <div class="content-head jc-results-toolbar">
-          <div>
+        <div class="content-head jc-results-toolbar directory-results-toolbar">
+          <div class="directory-results-heading">
             <h2 id="boardTitle" class="content-title">コミュニティ投稿</h2>
             <p class="result-text" id="resultText" aria-live="polite"><!-- PUBLIC-SNAPSHOT:community-summary:start -->
 7件の公開中の投稿を表示しています。
 <!-- PUBLIC-SNAPSHOT:community-summary:end --></p>
             <noscript><p class="result-text">全公開投稿を表示しています。検索・絞り込み・保存機能には JavaScript が必要です。</p></noscript>
             <p class="community-cache-warning" id="communityCacheWarning" role="status" hidden></p>
-            <div class="community-quick-filters" aria-label="よく使う条件">
-              <div class="community-quick-filters__head">
-                <span>よく使う条件</span>
-                <button class="community-clear-all" type="button" id="quickClearFilters">すべて解除</button>
-              </div>
-              <div class="search-suggestions" id="searchSuggestions"></div>
-            </div>
           </div>
-          <div class="content-tools">
-            <div class="view-segment" id="viewSegment" role="group" aria-label="表示形式">
+          <div class="directory-results-controls">
+            <div class="community-quick-filters directory-quick-filters" aria-label="よく使う条件">
+              <div class="search-suggestions directory-quick-chips" id="searchSuggestions"></div>
+              <button class="community-clear-all" type="button" id="quickClearFilters">すべて解除</button>
+            </div>
+            <div class="view-segment directory-view" id="viewSegment" role="group" aria-label="表示形式">
               <button class="view-button active" type="button" data-view="list" aria-pressed="true">写真付きリスト</button>
               <button class="view-button" type="button" data-view="grid" aria-pressed="false">グリッド</button>
               <button class="view-button" type="button" data-view="compact" aria-pressed="false">1行リスト</button>
             </div>
-            <div class="active-filters jc-active-chips" id="activeFilters" role="group" aria-label="適用中の条件"></div>
           </div>
         </div>
 
         <div class="board-grid jc-result-grid" id="cards" aria-live="polite">
           <!-- PUBLIC-SNAPSHOT:community-list:start -->
           <article class="card jc-result-card" data-post-id="post_61853d2d-7545-4459-b666-eff428feb32b" data-status="active" data-photo-count="0" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="post_61853d2d-7545-4459-b666-eff428feb32b" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/community/posts/post_61853d2d-7545-4459-b666-eff428feb32b/" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="/germany/ja/community/posts/post_61853d2d-7545-4459-b666-eff428feb32b/" aria-label="現地在住の方へ：荷物の受け取り・日本への発送パートナー募集の詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -301,7 +255,10 @@
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">アルバイト</span><span class="subcategory-badge">その他</span></div>
-                <h3 class="card-title jc-result-title">現地在住の方へ：荷物の受け取り・日本への発送パートナー募集</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">現地在住の方へ：荷物の受け取り・日本への発送パートナー募集</h3>
+                  <span class="community-reply-count" data-reply-count="0">公開返信 0件</span>
+                </div>
                 <div class="card-price">1パッケージ発送完了につき1,500円</div>
                 <div class="card-meta jc-result-meta"><span>ドイツ国内全地域 / ドイツ</span><span>2026.11.07</span></div>
                 <p class="card-excerpt">日本でBUYMAの販売をしています。現地のECサイトで買い付けた商品をご自宅で受け取り、検品をして、購入されたお客様へ発送していただくお仕事です。 【仕事内容】 ・取り扱いはスニーカーや衣類が中心です ・商品はご自宅へ直送されます。お金の立て替えは一切ありません ・届いた商品を開封・検品し、写真を撮って報告してください ・こちらがデータでお渡しする配送ラベ…</p>
@@ -310,7 +267,7 @@
             <div class="card-actions jc-result-actions"><a class="detail-open-link" href="/germany/ja/community/posts/post_61853d2d-7545-4459-b666-eff428feb32b/" target="_blank" rel="noopener noreferrer">詳細を見る</a></div>
           </article>
           <article class="card jc-result-card" data-post-id="post_6a3a2ebd-71fd-4209-898d-6ac5947b5842" data-status="active" data-photo-count="0" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="post_6a3a2ebd-71fd-4209-898d-6ac5947b5842" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/community/posts/post_6a3a2ebd-71fd-4209-898d-6ac5947b5842/" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="/germany/ja/community/posts/post_6a3a2ebd-71fd-4209-898d-6ac5947b5842/" aria-label="美容健康に興味がある女性のビジネスパートナー募集の詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -319,7 +276,10 @@
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">アルバイト</span><span class="subcategory-badge">リモート</span></div>
-                <h3 class="card-title jc-result-title">美容健康に興味がある女性のビジネスパートナー募集</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">美容健康に興味がある女性のビジネスパートナー募集</h3>
+                  <span class="community-reply-count" data-reply-count="0">公開返信 0件</span>
+                </div>
                 <div class="card-price">要相談</div>
                 <div class="card-meta jc-result-meta"><span>ドイツ国内全地域 / ドイツ</span><span>2026.10.18</span></div>
                 <p class="card-excerpt">【パートナー募集】 新規事業立ち上げのため、 🇩🇪に在住女性ビジネスパートナーを3名探しています！ ・本気で自分自身変わりたい方 ・フリーランスの働き方に興味がある方 ・時間と場所に捉われたくない方 ・旅行が好きな方 ・女性として自立されたい方 ・駐在生活中も、自分の未来につながる何かを始めたい人 お人柄重視します 気になる方はご連絡をお待ちしています…</p>
@@ -328,7 +288,7 @@
             <div class="card-actions jc-result-actions"><a class="detail-open-link" href="/germany/ja/community/posts/post_6a3a2ebd-71fd-4209-898d-6ac5947b5842/" target="_blank" rel="noopener noreferrer">詳細を見る</a></div>
           </article>
           <article class="card jc-result-card" data-post-id="post_cd6cadde-3221-4de3-8f8d-935d66331457" data-status="active" data-photo-count="0" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="post_cd6cadde-3221-4de3-8f8d-935d66331457" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/community/posts/post_cd6cadde-3221-4de3-8f8d-935d66331457/" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="/germany/ja/community/posts/post_cd6cadde-3221-4de3-8f8d-935d66331457/" aria-label="Fiktionsbescheinigung中の一時帰国・再入国についての詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -337,7 +297,10 @@
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">質問</span><span class="subcategory-badge">ビザ・滞在許可</span></div>
-                <h3 class="card-title jc-result-title">Fiktionsbescheinigung中の一時帰国・再入国について</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">Fiktionsbescheinigung中の一時帰国・再入国について</h3>
+                  <span class="community-reply-count" data-reply-count="0">公開返信 0件</span>
+                </div>
 
                 <div class="card-meta jc-result-meta"><span>デュッセルドルフ周辺 / ドイツ</span><span>2026.07.07</span></div>
                 <p class="card-excerpt">こんにちは。 ドイツで滞在許可の延長申請中なのですが、外国人局の予約がなかなか取れず、現在はFiktionsbescheinigungで待っている状態です。 同じような経験をされた方がいれば教えていただきたいです。 特に気になっているのは以下の点です。 ・Fiktionsbescheinigungの状態で日本へ一時帰国した方はいますか？ ・ドイツへ再入国す…</p>
@@ -346,7 +309,7 @@
             <div class="card-actions jc-result-actions"><a class="detail-open-link" href="/germany/ja/community/posts/post_cd6cadde-3221-4de3-8f8d-935d66331457/" target="_blank" rel="noopener noreferrer">詳細を見る</a></div>
           </article>
           <article class="card jc-result-card" data-post-id="post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe" data-status="active" data-photo-count="3" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/community/posts/post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe/" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="/germany/ja/community/posts/post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe/" aria-label="キッチン用水栓・高圧式タイプ（中古）をお譲りしますの詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -355,7 +318,10 @@
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">譲ります</span><span class="subcategory-badge">家具・家電</span></div>
-                <h3 class="card-title jc-result-title">キッチン用水栓・高圧式タイプ（中古）をお譲りします</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">キッチン用水栓・高圧式タイプ（中古）をお譲りします</h3>
+                  <span class="community-reply-count" data-reply-count="0">公開返信 0件</span>
+                </div>
                 <div class="card-price">無料</div>
                 <div class="card-meta jc-result-meta"><span>デュッセルドルフ周辺 / ドイツ</span><span>2026.07.04</span></div>
                 <p class="card-excerpt">キッチン用の水栓（高圧式）をお譲りします。 自宅のキッチンがNiederdruck（低圧式）のため、この水栓は不要になりました。 当方では約2か月間、冷水のみで使用していました。中古品のため、細かい使用感はありますが、まだ使える状態です。 参考商品はこちらです：(シンクはついておりません) https://www.amazon.de/dp/B0CS312C…</p>
@@ -364,7 +330,7 @@
             <div class="card-actions jc-result-actions"><a class="detail-open-link" href="/germany/ja/community/posts/post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe/" target="_blank" rel="noopener noreferrer">詳細を見る</a></div>
           </article>
           <article class="card jc-result-card" data-post-id="post_361ec368-085b-42da-86e4-2c6d3dd2c28a" data-status="active" data-photo-count="2" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="post_361ec368-085b-42da-86e4-2c6d3dd2c28a" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/community/posts/post_361ec368-085b-42da-86e4-2c6d3dd2c28a/" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="/germany/ja/community/posts/post_361ec368-085b-42da-86e4-2c6d3dd2c28a/" aria-label="【新品未使用】キッチン用水栓・高圧式の詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -373,7 +339,10 @@
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">譲ります</span><span class="subcategory-badge">家具・家電</span></div>
-                <h3 class="card-title jc-result-title">【新品未使用】キッチン用水栓・高圧式</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">【新品未使用】キッチン用水栓・高圧式</h3>
+                  <span class="community-reply-count" data-reply-count="0">公開返信 0件</span>
+                </div>
                 <div class="card-price">無料</div>
                 <div class="card-meta jc-result-meta"><span>デュッセルドルフ周辺 / ドイツ</span><span>2026.07.04</span></div>
                 <p class="card-excerpt">キッチン用の高圧式水栓を購入しましたが、自宅のキッチンがNiederdruck（低圧式）だったため、取り付けできませんでした。 箱は一度開封しましたが、未使用・未設置です。 Hochdruck（高圧式）対応のキッチンで使用できるタイプです。 商品の詳細はこちらです： https://www.ebay.de/itm/187150957910 Düsseldo…</p>
@@ -382,7 +351,7 @@
             <div class="card-actions jc-result-actions"><a class="detail-open-link" href="/germany/ja/community/posts/post_361ec368-085b-42da-86e4-2c6d3dd2c28a/" target="_blank" rel="noopener noreferrer">詳細を見る</a></div>
           </article>
           <article class="card jc-result-card" data-post-id="post_23baeb1d-3d92-4438-9350-e04029bd3add" data-status="active" data-photo-count="0" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="post_23baeb1d-3d92-4438-9350-e04029bd3add" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/community/posts/post_23baeb1d-3d92-4438-9350-e04029bd3add/" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="/germany/ja/community/posts/post_23baeb1d-3d92-4438-9350-e04029bd3add/" aria-label="ドイツの家事代行サービスを探していますの詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -391,7 +360,10 @@
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">質問</span><span class="subcategory-badge">生活一般</span></div>
-                <h3 class="card-title jc-result-title">ドイツの家事代行サービスを探しています</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">ドイツの家事代行サービスを探しています</h3>
+                  <span class="community-reply-count" data-reply-count="0">公開返信 0件</span>
+                </div>
                 <div class="card-price">相談可</div>
                 <div class="card-meta jc-result-meta"><span>デュッセルドルフ周辺 / ドイツ</span><span>2026.07.04</span></div>
                 <p class="card-excerpt">こんにちは。 自宅の掃除などをお願いできる家事代行の方を探しています。 ドイツ語は少しできるので現地のサービスを探していますが、適切なポータルをご存じの方、ご経験がある方がいらっしゃれば教えていただけますと幸いです。 また、デュッセルドルフ周辺で信頼できる方をご存じの方がいれば、ぜひご連絡いただけますと嬉しいです。 よろしくお願いいたします。</p>
@@ -400,7 +372,7 @@
             <div class="card-actions jc-result-actions"><a class="detail-open-link" href="/germany/ja/community/posts/post_23baeb1d-3d92-4438-9350-e04029bd3add/" target="_blank" rel="noopener noreferrer">詳細を見る</a></div>
           </article>
           <article class="card jc-result-card" data-post-id="post_807cffe7-b1af-41c0-89ee-c54b57ce44c5" data-status="active" data-photo-count="0" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="post_807cffe7-b1af-41c0-89ee-c54b57ce44c5" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/community/posts/post_807cffe7-b1af-41c0-89ee-c54b57ce44c5/" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="/germany/ja/community/posts/post_807cffe7-b1af-41c0-89ee-c54b57ce44c5/" aria-label="日本の運転免許証がもうすぐ期限切れになります。の詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -409,7 +381,10 @@
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">質問</span><span class="subcategory-badge">生活一般</span></div>
-                <h3 class="card-title jc-result-title">日本の運転免許証がもうすぐ期限切れになります。</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">日本の運転免許証がもうすぐ期限切れになります。</h3>
+                  <span class="community-reply-count" data-reply-count="0">公開返信 0件</span>
+                </div>
 
                 <div class="card-meta jc-result-meta"><span>- / ドイツ</span><span>2026.07.04</span></div>
                 <p class="card-excerpt">こんにちは。 現在ドイツ在住で、しばらく日本へ帰国する予定がないのですが、日本の運転免許証の有効期限がそろそろ切れそうです。 同じように海外在住中に日本の免許証が期限切れになった方、または期限が近づいた方がいらっしゃいましたら、どのように対応されたか教えていただけないでしょうか。 特に、以下の点について経験談があれば知りたいです。 ・帰国せずに更新できる方…</p>
@@ -477,6 +452,20 @@
       </div>
     </section>
 
+            <p class="community-cta-helper">
+              J-Connect Germanyはログイン情報、銀行情報、公的ID番号を求めません。メールアドレスは公開されず、投稿連絡・管理連絡のためにのみ使用されます。
+              <a href="/germany/ja/privacy/">プライバシー</a>・<a href="/germany/ja/terms/">利用規約</a>・<a href="/germany/ja/impressum/">運営者情報</a>
+            </p>
+        <aside class="hero-insight hero-safety" aria-label="安心して使うために">
+          <div class="safety-summary">安心して使うために</div>
+          <ul class="safety-list">
+            <li>個人情報は必要最小限に</li>
+            <li>受け渡しは公共の場所推奨</li>
+            <li>不審な投稿は通報</li>
+            <li>金銭取引は自己責任で確認</li>
+          </ul>
+          <p class="result-text">投稿内容や取引の成立をサイトが保証するものではありません。条件や受け渡し方法を相手と十分に確認してください。</p>
+        </aside>
   </main>
 
   <div class="modal-shell" id="detailModal" role="dialog" aria-modal="true" aria-label="投稿詳細" aria-hidden="true">
@@ -490,7 +479,6 @@
   <div class="mobile-action-bar" aria-label="主要アクション">
     <a class="btn btn-secondary" href="#communityBoard">探す</a>
     <a class="btn btn-primary" href="/germany/ja/community/post/">投稿</a>
-    <button class="btn btn-secondary" type="button" id="mobileSavedButton" aria-pressed="false" aria-label="保存済みの投稿だけを表示">保存</button>
   </div>
 
   <!-- LAYOUT:ja-footer:start -->
@@ -565,21 +553,25 @@
     const DEFAULT_IMAGE = window.JCONNECT_IMAGE_FALLBACK?.DEFAULT_IMAGE || "/assets/img/placeholders/jconnect-default-card.webp";
     const COMMUNITY_LIST_CACHE_KEY = "jconnectCommunityPostsCacheV3";
     const COMMUNITY_LIST_CACHE_MAX_AGE_MS = 1000 * 60 * 60 * 6;
-    const SUBCATEGORY_OPTIONS = {
-      "売ります": ["帰国売り", "家具・家電", "生活用品", "子ども用品", "本・教材", "車・自転車", "その他"],
-      "買います": ["家具・家電", "生活用品", "子ども用品", "本・教材", "車・自転車", "その他"],
-      "譲ります": ["家具・家電", "生活用品", "子ども用品", "食品・日用品", "本・教材", "その他"],
-      "探しています": ["部屋・住まい", "引っ越し・運搬", "家具・家電", "人・サービス", "情報", "その他"],
-      "友達募集": ["友達", "ママ友・パパ友", "言語交換", "趣味仲間", "地域交流", "その他"],
-      "イベント": ["交流会", "食事会", "子ども向け", "勉強会", "オンライン", "その他"],
-      "レッスン": ["ドイツ語", "日本語", "英語", "音楽", "スポーツ", "家庭教師", "その他"],
-      "質問": ["ビザ・滞在許可", "住民登録・役所", "保険", "税金", "病院・医療", "妊娠・出産", "Kita・学校", "生活一般", "その他"],
-      "アルバイト": ["飲食", "販売", "ベビーシッター", "家庭教師", "通訳・翻訳", "単発", "リモート", "その他"]
-    };
+    const taxonomy = window.JCONNECT_COMMUNITY_SHARED;
+    const SUBCATEGORY_OPTIONS = taxonomy.communityTypeOptions;
     const POST_TYPES = ["すべて", ...Object.keys(SUBCATEGORY_OPTIONS)];
+    function postTypeFromUrl() {
+      const type = new URLSearchParams(location.search).get("post_type");
+      return POST_TYPES.includes(type) || Object.hasOwn(taxonomy.communityGroupTypes, type) ? type : "すべて";
+    }
+    function kindFromUrl() {
+      return new URLSearchParams(location.search).get("community_type") || "すべて";
+    }
+    function writeKind(resetGroup = false) {
+      const url = new URL(location.href);
+      if (resetGroup) url.searchParams.delete("post_type");
+      if (state.subcategory === "すべて") url.searchParams.delete("community_type");
+      else url.searchParams.set("community_type", state.subcategory);
+      if (url.href !== location.href) history.pushState(history.state, "", url);
+    }
+    const kindLabel = value => t(taxonomy.communityGroupLabels[value] || value);
     const SUBCATEGORIES = ["すべて", ...new Set(Object.values(SUBCATEGORY_OPTIONS).flat())];
-    const STORAGE_KEY = "ngg-community-saved-posts";
-    const VIEW_STORAGE_KEY = "ngg-community-view-mode";
     const CATEGORY_ICONS = {
       "帰国売り": "帰",
       "家具・家電": "具",
@@ -648,25 +640,23 @@
       posts: [],
       filtered: [],
       query: "",
-      postType: "すべて",
-      subcategory: "すべて",
+      postType: postTypeFromUrl(),
+      subcategory: kindFromUrl(),
       country: "",
       region: "",
       sort: "newest",
       freeOnly: false,
       photoOnly: false,
-      savedOnly: false,
       statusFilter: readStatusFilter(),
       hideClosed: readHideClosed(),
-      saved: new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]")),
-      viewMode: window.JConnectListViews.normalize(localStorage.getItem(VIEW_STORAGE_KEY), "list"),
+      viewMode: window.JConnectListViews.getPreference(),
       loading: true,
       filtersReady: false,
       evaluationComplete: false,
       loadError: false,
-      sourceNotice: "",
-      showAllSubcategories: false
+      sourceNotice: ""
     };
+    let modalPostId = "";
     let modalOpener = null;
     let modalOpenerPostId = "";
     const MODAL_FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
@@ -676,7 +666,6 @@
     const els = {
       search: document.getElementById("communitySearch"),
       clearSearch: document.getElementById("clearSearch"),
-      postTypeRail: document.getElementById("postTypeRail"),
       subcategoryRail: document.getElementById("subcategoryRail"),
       countryFilter: document.getElementById("countryFilter"),
       regionFilter: document.getElementById("regionFilter"),
@@ -687,7 +676,6 @@
       clearFilters: document.getElementById("clearFilters"),
       cards: document.getElementById("cards"),
       resultText: document.getElementById("resultText"),
-      activeFilters: document.getElementById("activeFilters"),
       searchSuggestions: document.getElementById("searchSuggestions"),
       quickClearFilters: document.getElementById("quickClearFilters"),
       emptyState: document.getElementById("emptyState"),
@@ -1064,74 +1052,39 @@
         _images: images,
         _contentImage: images[0] || DEFAULT_IMAGE,
         _free: isFree(post),
+        _publicReplyCount: Array.isArray(post.public_replies) ? post.public_replies.filter(reply => reply && !reply.deleted).length : null,
         _urgent: isUrgent(post),
         _japaneseOk: isJapaneseOk(post)
       };
     }
 
-    function isSaved(postId) {
-      return state.saved.has(String(postId));
-    }
-
-    function persistSaved() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify([...state.saved]));
-    }
-
-    function toggleSaved(postId) {
-      const id = String(postId);
-      if (state.saved.has(id)) state.saved.delete(id);
-      else state.saved.add(id);
-      persistSaved();
-      applyFilters();
-      if (els.modal.classList.contains("open")) {
-        const post = postByHash();
-        if (post) openDetail(post);
+    function orderedKinds() {
+      if (state.postType !== "すべて") {
+        return ["すべて", ...new Set(taxonomy.communityKinds(state.postType).map(kind => kind.value))];
       }
-    }
-
-    function orderedSubcategories() {
-      if (state.postType === "すべて") return [];
-      return ["すべて", ...(SUBCATEGORY_OPTIONS[state.postType] || [])];
+      const promoted = Object.entries(taxonomy.communityGroupTypes).flatMap(([group, types]) => types.filter(type => type !== group));
+      const published = state.posts.map(post => promoted.includes(post._postType) ? post._postType : post._subcategory);
+      return ["すべて", ...new Set([...promoted, ...published])];
     }
 
     function renderRails() {
-      const items = orderedSubcategories();
-      if (!items.length || !items.includes(state.subcategory)) {
-        state.subcategory = "すべて";
-      }
-      const postTypeHtml = POST_TYPES.map((postType) => (
-        `<button class="chip-button ${state.postType === postType ? "active" : ""}" type="button" data-post-type="${escapeHtml(postType)}" aria-pressed="${state.postType === postType ? "true" : "false"}">${escapeHtml(t(postType))}</button>`
-      )).join("");
-      const subcategoryHtml = items.length
-        ? items.map((subcategory) => (
-          `<button class="chip-button ${state.subcategory === subcategory ? "active" : ""}" type="button" data-subcategory="${escapeHtml(subcategory)}" aria-pressed="${state.subcategory === subcategory ? "true" : "false"}">${escapeHtml(t(subcategory))}</button>`
-        )).join("")
-        : `<button class="chip-button" type="button" disabled>${escapeHtml(t("投稿の種類を選択すると表示されます"))}</button>`;
-      els.postTypeRail.innerHTML = postTypeHtml;
-      els.subcategoryRail.innerHTML = subcategoryHtml;
+      const items = orderedKinds();
+      if (!items.includes(state.subcategory) && !state.loading) state.subcategory = "すべて";
+      els.subcategoryRail.innerHTML = items.map(kind => {
+        const active = kind === state.subcategory;
+        return `<button class="chip-button${active ? " active" : ""}" type="button" data-subcategory="${escapeHtml(kind)}" aria-pressed="${active}">${escapeHtml(kindLabel(kind))}</button>`;
+      }).join("");
       state.filtersReady = true;
-
-      els.postTypeRail.querySelectorAll("[data-post-type]").forEach((button) => {
-        button.addEventListener("click", () => {
-          setPostType(button.dataset.postType || "すべて");
-        });
-      });
-      els.subcategoryRail.querySelectorAll("[data-subcategory]").forEach((button) => {
-        button.addEventListener("click", () => {
-          setSubcategory(button.dataset.subcategory || "すべて");
-        });
-      });
     }
 
     function renderQuickChips() {
       const chips = [
-        { label: "保存済", filter: "savedOnly", active: state.savedOnly },
         { label: "写真あり", filter: "photoOnly", active: state.photoOnly },
         { label: "無料", filter: "freeOnly", active: state.freeOnly },
         { label: "新しい順", sort: "newest", active: state.sort === "newest" },
         { label: "古い順", sort: "oldest", active: state.sort === "oldest" }
       ];
-      const hasActiveFilters = Boolean(state.query || state.country || state.region || state.postType !== "すべて" || state.subcategory !== "すべて" || state.freeOnly || state.photoOnly || state.savedOnly || state.sort !== "newest" || state.statusFilter !== "all" || state.hideClosed);
+      const hasActiveFilters = Boolean(state.query || state.country || state.region || state.postType !== "すべて" || state.subcategory !== "すべて" || state.freeOnly || state.photoOnly || state.sort !== "newest" || state.statusFilter !== "all" || state.hideClosed);
       els.quickClearFilters.disabled = !hasActiveFilters;
       els.quickClearFilters.setAttribute("aria-disabled", String(!hasActiveFilters));
       els.searchSuggestions.innerHTML = chips.map((chip) => {
@@ -1152,14 +1105,6 @@
           applyFilters();
         });
       });
-      const mobileSavedButton = document.getElementById("mobileSavedButton");
-      if (mobileSavedButton) {
-        mobileSavedButton.classList.toggle("active", state.savedOnly);
-        mobileSavedButton.setAttribute("aria-pressed", String(state.savedOnly));
-        mobileSavedButton.setAttribute("aria-label", t(state.savedOnly
-          ? "保存済み投稿の絞り込みを解除"
-          : "保存済みの投稿だけを表示"));
-      }
     }
 
     function renderViewButtons() {
@@ -1177,17 +1122,16 @@
       if (els.hideClosedToggle) els.hideClosedToggle.checked = state.hideClosed;
     }
 
-    function setPostType(postType) {
-      state.postType = postType || "すべて";
-      state.showAllSubcategories = false;
-      state.subcategory = "すべて";
+    els.subcategoryRail.addEventListener("click", event => {
+      const button = event.target.closest("[data-subcategory]");
+      if (!button) return;
+      state.subcategory = button.dataset.subcategory;
+      writeKind();
       applyFilters();
-    }
-
-    function setSubcategory(subcategory) {
-      state.subcategory = subcategory || "すべて";
-      applyFilters();
-    }
+      const replacement = [...els.subcategoryRail.querySelectorAll("[data-subcategory]")]
+        .find(item => item.dataset.subcategory === state.subcategory);
+      focusWithoutScroll(replacement);
+    });
 
     function focusWithoutScroll(element) {
       if (!element) return;
@@ -1236,7 +1180,6 @@
 
     function renderSkeletons() {
       setEmptyStateVisible(false);
-      els.activeFilters.innerHTML = "";
       renderQuickChips();
       els.cards.innerHTML = Array.from({ length: 5 }).map(() => `
         <article class="card jc-result-card skeleton" aria-hidden="true">
@@ -1301,10 +1244,11 @@
       }
 
       const query = normalize(state.query);
+      const postTypes = taxonomy.communityGroupTypes[state.postType] || [state.postType];
       const list = state.posts.filter((post) => {
         const searchable = normalize([post._title, post._body, post._postTypeSearch, post._subcategory, post._categoryRaw, post._location, post._price, post.nickname, post.tags, post.city, post.region, titleFor(post), bodyFor(post), t(post._postType), t(post._subcategory), placeFor(post._location), priceFor(post)].join(" "));
-        const postTypeOk = state.postType === "すべて" || post._postType === state.postType;
-        const subcategoryOk = state.subcategory === "すべて" || post._subcategory === state.subcategory;
+        const postTypeOk = state.postType === "すべて" || postTypes.includes(post._postType);
+        const subcategoryOk = taxonomy.matchCommunityKind(post._postType, post._subcategory, state.subcategory);
         const postCountry = normalizeCommunityCountry(post.country);
         const countryOk = !state.country || postCountry === state.country;
         const city = String(post.city || "").trim();
@@ -1316,7 +1260,7 @@
         const publicOk = isPublicBoardPost(post);
         const statusOk = state.statusFilter === "all" || post._status === state.statusFilter;
         const closedOk = !state.hideClosed || !post._isClosed;
-        return publicOk && statusOk && closedOk && postTypeOk && subcategoryOk && countryOk && regionOk && queryOk && (!state.freeOnly || post._free) && (!state.photoOnly || post._images.length) && (!state.savedOnly || isSaved(post._id));
+        return publicOk && statusOk && closedOk && postTypeOk && subcategoryOk && countryOk && regionOk && queryOk && (!state.freeOnly || post._free) && (!state.photoOnly || post._images.length);
       });
 
       list.sort((a, b) => {
@@ -1333,7 +1277,6 @@
       state.evaluationComplete = true;
       renderCards();
       renderSummary();
-      renderActiveFilters();
       syncHashDetail();
     }
 
@@ -1349,12 +1292,10 @@
         const noPublicPosts = state.posts.length === 0;
         const emptyTitle = noPublicPosts
           ? "現在公開中の投稿はありません"
-          : state.savedOnly && !state.saved.size ? "保存済みの投稿はまだありません。" : "条件に合う投稿はありません";
+          : "条件に合う投稿はありません";
         const emptyBody = noPublicPosts
           ? "現在公開中の投稿はありません。最初の投稿を作成できます。"
-          : state.savedOnly && !state.saved.size
-            ? "気になる投稿を保存すると、ここからすぐに見返せます。"
-            : "条件を少し広げるか、絞り込みを解除してください。投稿したい場合は、上部の「投稿する」から作成できます。";
+          : "条件を少し広げるか、絞り込みを解除してください。投稿したい場合は、上部の「投稿する」から作成できます。";
         showEmptyState(emptyTitle, emptyBody, noPublicPosts ? "public-empty" : "filters");
         return;
       }
@@ -1368,11 +1309,12 @@
         const locationText = hasDisplayValue(post._location, ["地域未設定"]) ? placeFor(post._location) : "";
         const title = titleFor(post);
         const body = bodyFor(post);
-        const detailsLabel = englishEdition ? "Open details for: " + title : title + "の詳細ページを開く";
+        const detailsLabel = englishEdition ? "Open details for: " + title : title + "のプレビューを開く";
         const imageLabel = englishEdition ? "Image for " + title : title + " のイメージ";
         const tabLabel = englishEdition ? "View details in a new tab: " + title : title + "を新しいタブで詳しく見る";
         const contactDate = formatDate(post._date);
-        const saved = isSaved(post._id);
+        const replyCount = post._publicReplyCount;
+        const replyLabel = englishEdition ? `${replyCount} public ${replyCount === 1 ? "reply" : "replies"}` : `公開返信 ${replyCount}件`;
         const shareHref = detailUrl(post);
         const closedLabel = post._isClosed ? `<span class="closed-ribbon">${escapeHtml(t("募集終了"))}</span>` : "";
         const closedInlineLabel = post._isClosed ? `<span class="closed-inline-label">${escapeHtml(t("この投稿は募集終了しました"))}</span>` : "";
@@ -1382,8 +1324,8 @@
         ].filter(Boolean).join("");
         return `
           <article class="card jc-result-card ${post._isClosed ? "is-closed" : ""}" data-post-id="${escapeHtml(post._id)}" data-status="${escapeHtml(post._status)}" data-photo-count="${post._images.length}" data-free="${post._free ? "true" : "false"}">
-            <button class="save-button ${saved ? "saved" : ""}" type="button" data-save-id="${escapeHtml(post._id)}" aria-pressed="${saved ? "true" : "false"}" aria-label="${escapeHtml(t(saved ? "保存を解除" : "保存する"))}">${saved ? "★" : "☆"}</button>
-            <a class="card-link" href="${escapeHtml(detailUrl(post))}" aria-label="${escapeHtml(detailsLabel)}">
+            <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(shareHref)}" aria-pressed="false" aria-label="${escapeHtml(t("保存する"))}">☆</button>
+            <a class="card-link" href="${escapeHtml(detailUrl(post))}" aria-label="${escapeHtml(detailsLabel)}" aria-haspopup="dialog">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="${escapeHtml(englishEdition ? "C" : CATEGORY_ICONS[subcategory] || CATEGORY_ICONS[postType] || CATEGORY_ICONS["その他"])}"></div>
                 <img src="${escapeHtml(thumbnailSrc)}" alt="${escapeHtml(imageLabel)}" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
@@ -1396,7 +1338,10 @@
                   <span class="subcategory-badge">${escapeHtml(t(subcategory))}</span>
                 </div>
                 ${closedInlineLabel}
-                <h3 class="card-title jc-result-title">${escapeHtml(title)}</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">${escapeHtml(title)}</h3>
+                  ${replyCount === null ? "" : `<span class="community-reply-count" data-reply-count="${replyCount}">${escapeHtml(replyLabel)}</span>`}
+                </div>
                 ${priceText ? `<div class="card-price ${post._free ? "free" : ""}">${escapeHtml(priceText)}</div>` : ""}
                 <div class="card-meta jc-result-meta">
                   ${locationText ? `<span>${escapeHtml(locationText)}</span>` : ""}
@@ -1413,16 +1358,6 @@
         `;
       }).join("");
 
-      els.cards.querySelectorAll("[data-save-id]").forEach((button) => {
-        button.addEventListener("click", (event) => {
-          event.preventDefault();
-          event.stopPropagation();
-          toggleSaved(button.dataset.saveId);
-        });
-      });
-      els.cards.querySelectorAll(".detail-open-link").forEach((link) => {
-        link.addEventListener("click", (event) => event.stopPropagation());
-      });
     }
 
     function renderSummary() {
@@ -1430,24 +1365,7 @@
       els.resultText.textContent = englishEdition
         ? `Showing ${state.filtered.length} of ${state.posts.length} post${state.posts.length === 1 ? "" : "s"}${state.sourceNotice ? " · " + t(state.sourceNotice) : ""}`
         : `${state.posts.length}件中 ${state.filtered.length}件を表示${state.sourceNotice ? `・${state.sourceNotice}` : ""}`;
-      persistSaved();
       renderQuickChips();
-    }
-
-    function renderActiveFilters() {
-      const filters = [];
-      if (state.query) filters.push(`${t("検索")}: ${state.query}`);
-      if (state.postType !== "すべて") filters.push(`${t("投稿の種類")}: ${t(state.postType)}`);
-      if (state.subcategory !== "すべて") filters.push(`${t("詳しい内容")}: ${t(state.subcategory)}`);
-      if (state.country) filters.push(`${t("国")}: ${t(state.country)}`);
-      if (state.region) filters.push(`${t("地域")}: ${t(state.region)}`);
-      if (state.statusFilter === "active") filters.push("募集状況: 募集中");
-      if (state.statusFilter === "closed") filters.push("募集状況: 募集終了");
-      if (state.hideClosed) filters.push("募集終了を非表示");
-      if (state.freeOnly) filters.push("無料");
-      if (state.photoOnly) filters.push("写真あり");
-      if (state.savedOnly) filters.push("保存済");
-      els.activeFilters.innerHTML = filters.map((filter) => `<span class="active-pill">${escapeHtml(t(filter))}</span>`).join("");
     }
 
     function countBy(items, key) {
@@ -1471,11 +1389,11 @@
       state.sort = "newest";
       state.freeOnly = false;
       state.photoOnly = false;
-      state.savedOnly = false;
       state.statusFilter = "all";
       state.hideClosed = false;
       state.postType = "すべて";
       state.subcategory = "すべて";
+      writeKind(true);
       localStorage.setItem("ngg-community-status-filter", state.statusFilter);
       localStorage.setItem("ngg-community-hide-closed", "false");
       localStorage.setItem("ngg-community-filter-version", FILTER_STORAGE_VERSION);
@@ -1486,9 +1404,9 @@
       const params = new URLSearchParams(location.search);
       const queryId = params.get("post") || params.get("id");
       if (queryId) return queryId;
-      const match = decodeURIComponent(location.hash || "").match(/^#post-(.+)$/);
-      if (match) return match[1];
-      return "";
+      const match = location.hash.match(/^#post-(.+)$/);
+      if (!match) return "";
+      try { return decodeURIComponent(match[1]); } catch { return ""; }
     }
 
     function postByHash() {
@@ -1528,13 +1446,8 @@
 
     function syncHashDetail() {
       const post = postByHash();
-      if (englishEdition && currentDetailPostId()) {
-        const destination = post ? detailUrl(post) : editionLinks.listingPostUrl({post_id: currentDetailPostId()});
-        location.replace(destination);
-        return;
-      }
-      if (post) openDetail(post);
-      else closeDetail(false);
+      if (post && post._id !== modalPostId) openDetail(post);
+      else if (!post && modalPostId) closeDetail(false);
     }
 
     function openDetail(post) {
@@ -1547,12 +1460,11 @@
           ? String(active.closest("[data-post-id]")?.dataset.postId || "")
           : "";
       }
+      modalPostId = post._id;
       const relatedGroup = comparablePosts(state.posts, post, 3);
       const related = relatedGroup.items;
       const images = post._images.length ? post._images : [];
       const mainImage = images[0];
-      const saved = isSaved(post._id);
-      const contactHref = post._id ? `./contact/?post_id=${encodeURIComponent(post._id)}` : "./contact/";
       const reportHref = post._id ? `./report/?post_id=${encodeURIComponent(post._id)}` : "./report/";
       const shareHref = detailUrl(post);
       const manageHref = `./manage/?post=${encodeURIComponent(post._id)}`;
@@ -1560,19 +1472,18 @@
       const priceText = priceFor(post);
       const updatedText = post._updatedDate ? formatDate(post._updatedDate) : "";
       const hasImages = images.length > 0;
-      const marker = escapeHtml(CATEGORY_ICONS[post._subcategory] || CATEGORY_ICONS[post._postType] || CATEGORY_ICONS["その他"]);
       const closedNotice = post._isClosed
-        ? `<div class="closed-detail-notice" role="status"><strong>この投稿は募集終了しました。</strong><span>この投稿への新規問い合わせは現在できません。</span></div>`
+        ? `<div class="closed-detail-notice" role="status"><strong>${escapeHtml(t("この投稿は募集終了しました。"))}</strong><span>${escapeHtml(t("この投稿への新規問い合わせは現在できません。"))}</span></div>`
         : "";
       const galleryHtml = hasImages ? `
           <div class="detail-gallery">
             <div class="detail-main-image" id="detailMainImage">
-              <img id="detailMainPhoto" src="${escapeHtml(mainImage)}" alt="${escapeHtml(post._title)} のイメージ" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
+              <img id="detailMainPhoto" src="${escapeHtml(mainImage)}" alt="${escapeHtml(englishEdition ? "Image for " + titleFor(post) : titleFor(post) + " のイメージ")}" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
               </div>
             <div class="detail-thumbs" id="detailThumbs" ${images.length <= 1 ? "hidden" : ""}>
               ${images.map((src, index) => `
-                <button class="detail-thumb-button ${index === 0 ? "active" : ""}" type="button" data-image-src="${escapeHtml(src)}" aria-label="写真${index + 1}を表示">
-                  <img src="${escapeHtml(src)}" alt="${escapeHtml(post._title)} のイメージ" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
+                <button class="detail-thumb-button ${index === 0 ? "active" : ""}" type="button" data-image-src="${escapeHtml(src)}" aria-label="${englishEdition ? `Show photo ${index + 1}` : `写真${index + 1}を表示`}">
+                  <img src="${escapeHtml(src)}" alt="${escapeHtml(englishEdition ? "Image for " + titleFor(post) : titleFor(post) + " のイメージ")}" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
                 </button>
               `).join("")}
             </div>
@@ -1583,9 +1494,9 @@
           ${galleryHtml}
           <div class="detail-content">
             ${closedNotice}
-            <span class="category-badge">${escapeHtml(post._postType)}</span>
-            <span class="subcategory-badge">${escapeHtml(post._subcategory)}</span>
-            <h2 id="detailTitle">${escapeHtml(post._title)}</h2>
+            <span class="category-badge">${escapeHtml(t(post._postType))}</span>
+            <span class="subcategory-badge">${escapeHtml(t(post._subcategory))}</span>
+            <h2 id="detailTitle">${escapeHtml(titleFor(post))}</h2>
             ${socialShareTriggerHtml({
               url: shareHref,
               title: post._title,
@@ -1594,31 +1505,31 @@
             })}
             ${priceText ? `<div class="detail-price ${post._free ? "free" : ""}">${escapeHtml(priceText)}</div>` : ""}
             <div class="detail-meta">
-              <span class="status-badge ${post._isClosed ? "is-closed" : ""}">${escapeHtml(statusLabel)}</span>
-              ${post._urgent ? `<span class="trust-badge urgent">急募</span>` : ""}
-              ${post._japaneseOk ? `<span class="trust-badge japanese">日本語OK</span>` : ""}
-              ${post._images.length ? `<span class="trust-badge">写真あり</span>` : ""}
+              <span class="status-badge ${post._isClosed ? "is-closed" : ""}">${escapeHtml(t(statusLabel))}</span>
+              ${post._urgent ? `<span class="trust-badge urgent">${escapeHtml(t("急募"))}</span>` : ""}
+              ${post._japaneseOk ? `<span class="trust-badge japanese">${escapeHtml(t("日本語OK"))}</span>` : ""}
+              ${post._images.length ? `<span class="trust-badge">${escapeHtml(t("写真あり"))}</span>` : ""}
             </div>
             <div class="detail-facts">
-              <div class="fact"><div class="fact-label">地域</div><div class="fact-value">${escapeHtml(post._location)}</div></div>
-              <div class="fact"><div class="fact-label">投稿日</div><div class="fact-value">${escapeHtml(formatDate(post._date))}</div></div>
-              <div class="fact"><div class="fact-label">投稿の種類</div><div class="fact-value">${escapeHtml(post._postType)}</div></div>
-              <div class="fact"><div class="fact-label">詳しい内容</div><div class="fact-value">${escapeHtml(post._subcategory)}</div></div>
-              <div class="fact"><div class="fact-label">元カテゴリ</div><div class="fact-value">${escapeHtml(post._categoryRaw || "未設定")}</div></div>
-              ${updatedText ? `<div class="fact"><div class="fact-label">更新日</div><div class="fact-value">${escapeHtml(updatedText)}</div></div>` : ""}
+              <div class="fact"><div class="fact-label">${escapeHtml(t("地域"))}</div><div class="fact-value">${escapeHtml(placeFor(post._location))}</div></div>
+              <div class="fact"><div class="fact-label">${escapeHtml(t("投稿日"))}</div><div class="fact-value">${escapeHtml(formatDate(post._date))}</div></div>
+              <div class="fact"><div class="fact-label">${escapeHtml(t("投稿の種類"))}</div><div class="fact-value">${escapeHtml(t(post._postType))}</div></div>
+              <div class="fact"><div class="fact-label">${escapeHtml(t("詳しい内容"))}</div><div class="fact-value">${escapeHtml(t(post._subcategory))}</div></div>
+              <div class="fact"><div class="fact-label">${escapeHtml(t("元カテゴリ"))}</div><div class="fact-value">${escapeHtml(t(post._categoryRaw || "未設定"))}</div></div>
+              ${updatedText ? `<div class="fact"><div class="fact-label">${escapeHtml(t("更新日"))}</div><div class="fact-value">${escapeHtml(updatedText)}</div></div>` : ""}
             </div>
-            <p class="detail-body">${escapeHtml(post._body || "詳細本文は未設定です。")}</p>
+            <p class="detail-body">${escapeHtml(bodyFor(post) || t("詳細本文は未設定です。"))}</p>
             <div data-cm-dynamic></div>
             <div class="detail-actions">
-              <a class="btn btn-secondary" href="${escapeHtml(shareHref)}" target="_blank" rel="noopener noreferrer">新しいタブで詳細</a>
-              <a class="btn btn-secondary" href="${escapeHtml(manageHref)}">投稿者管理</a>
-              <button class="save-button inline ${saved ? "saved" : ""}" type="button" id="detailSaveButton" aria-pressed="${saved ? "true" : "false"}" aria-label="${saved ? "保存を解除" : "保存する"}">${saved ? "★ 保存済み" : "☆ 保存"}</button>
-              <a class="btn btn-soft" href="${escapeHtml(reportHref)}">通報</a>
+              <a class="btn btn-secondary" href="${escapeHtml(shareHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("新しいタブで詳細"))}</a>
+              <a class="btn btn-secondary" href="${escapeHtml(manageHref)}">${escapeHtml(t("投稿者管理"))}</a>
+              <button class="save-button inline" type="button" id="detailSaveButton" data-jcr-bookmark="${escapeHtml(shareHref)}" aria-pressed="false" aria-label="保存する">☆ 保存</button>
+              <a class="btn btn-soft" href="${escapeHtml(reportHref)}">${escapeHtml(t("通報"))}</a>
             </div>
             <div class="related-box">
-              <h3>${escapeHtml(relatedGroup.label)}</h3>
+              <h3>${escapeHtml(t(relatedGroup.label))}</h3>
               <div class="related-list">
-                ${related.length ? related.map((item) => `<a class="related-link" href="${escapeHtml(detailUrl(item))}"><span>${escapeHtml(item._title)}</span><span>${escapeHtml(item._location)}</span></a>`).join("") : `<p class="result-text">近い条件の投稿はまだありません。</p>`}
+                ${related.length ? related.map((item) => `<a class="related-link" href="${escapeHtml(detailUrl(item))}"><span>${escapeHtml(item._title)}</span><span>${escapeHtml(placeFor(item._location))}</span></a>`).join("") : `<p class="result-text">${escapeHtml(t("近い条件の投稿はまだありません。"))}</p>`}
               </div>
             </div>
           </div>
@@ -1642,7 +1553,6 @@
           els.detailContent.querySelectorAll(".detail-thumb-button").forEach((item) => item.classList.toggle("active", item === button));
         });
       });
-      document.getElementById("detailSaveButton")?.addEventListener("click", () => toggleSaved(post._id));
     }
 
     function closeDetail(updateHash = true) {
@@ -1655,7 +1565,7 @@
         url.searchParams.delete("post");
         url.searchParams.delete("id");
         url.hash = "";
-        history.pushState("", document.title, url.pathname + url.search);
+        history.replaceState(history.state, "", url);
       }
       if (wasOpen) {
         let returnTarget = modalOpener?.isConnected ? modalOpener : null;
@@ -1666,6 +1576,7 @@
         }
         if (returnTarget) focusWithoutScroll(returnTarget);
       }
+      modalPostId = "";
       modalOpener = null;
       modalOpenerPostId = "";
     }
@@ -1897,15 +1808,14 @@
     });
     els.viewSegment.querySelectorAll("[data-view]").forEach((button) => {
       button.addEventListener("click", () => {
-        state.viewMode = window.JConnectListViews.normalize(button.dataset.view, "list");
-        localStorage.setItem(VIEW_STORAGE_KEY, state.viewMode);
-        renderViewButtons();
-        renderCards();
+        window.JConnectListViews.setPreference(button.dataset.view);
       });
     });
-    document.getElementById("mobileSavedButton")?.addEventListener("click", () => {
-      state.savedOnly = !state.savedOnly;
-      applyFilters();
+    window.JConnectListViews.watchPreference(mode => {
+      if (mode === state.viewMode) return;
+      state.viewMode = mode;
+      renderViewButtons();
+      renderCards();
     });
     document.querySelectorAll("[data-query]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -1913,8 +1823,35 @@
         applyFilters();
       });
     });
+    els.cards.addEventListener("click", (event) => {
+      const link = event.target.closest("a.card-link");
+      if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const id = link.closest("[data-post-id]")?.dataset.postId;
+      const post = state.posts.find(item => item._id === id);
+      if (!post) return;
+      event.preventDefault();
+      const url = new URL(location.href);
+      url.searchParams.delete("post");
+      url.searchParams.delete("id");
+      url.hash = "post-" + encodeURIComponent(id);
+      history.pushState(history.state, "", url);
+      openDetail(post);
+    });
     document.querySelectorAll("[data-close-modal]").forEach((item) => item.addEventListener("click", () => closeDetail(true)));
     window.addEventListener("hashchange", syncHashDetail);
+    function restorePostType() {
+      const type = postTypeFromUrl();
+      const kind = kindFromUrl();
+      if (type === state.postType && kind === state.subcategory) return;
+      state.postType = type;
+      state.subcategory = kind;
+      applyFilters();
+    }
+    window.addEventListener("popstate", () => {
+      restorePostType();
+      syncHashDetail();
+    });
+    window.addEventListener("jconnect:header-filter", restorePostType);
     window.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && els.modal.classList.contains("open")) closeDetail(true);
       else trapModalFocus(event);

@@ -1,3 +1,9 @@
+const initializedArchives = new WeakSet();
+window.addEventListener('jconnect:life-archive', () => {
+  initEventSection();
+  initColumnSection();
+});
+
 (function () {
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initNewsEventsHub);
@@ -10,17 +16,22 @@ function initNewsEventsHub() {
   initNewsSection();
   initEventSection();
   initNewsEventsToc();
+  const news = document.querySelector('.news-events-hub');
+  if (news && new URLSearchParams(location.search).get('section') === 'events' && !location.hash) {
+    news.dataset.legacyArchive = 'events';
+  }
+  initColumnSection();
 }
 
 function isEnglishNewsHub() {
   return document.documentElement.lang === 'en';
 }
 function resultCount(total, count) {
-  return isEnglishNewsHub() ? `Showing ${count} of ${total}` : `${total}件中${count}件を表示しています`;
+  return window.JConnectListViews.resultCount(total, count);
 }
 
 function matchesHubText(card, keyword) {
-  return !keyword || normalize(card.dataset.search + ' ' + card.textContent).includes(keyword);
+  return !keyword || normalize([card.dataset.title || '', card.dataset.search || '', card.textContent].join(' ')).includes(keyword);
 }
 
 function renderSectionEmptyState(container, { show, title, body, resetAttribute, showReset }) {
@@ -52,49 +63,57 @@ function renderSectionEmptyState(container, { show, title, body, resetAttribute,
   container.replaceChildren(...children);
 }
 
+function mountNewsBookmarks(grid) {
+  const english = isEnglishNewsHub();
+  for (const link of grid.querySelectorAll('.news-card-link')) {
+    if (link.closest('.news-card').querySelector('.news-save')) continue;
+    const control = document.createElement('button');
+    control.type = 'button';
+    control.className = 'news-save';
+    control.dataset.jcrBookmark = link.href;
+    control.setAttribute('aria-pressed', 'false');
+    control.setAttribute('aria-label', english ? 'Save this article' : '記事を保存する');
+    control.textContent = '☆';
+    link.closest('.news-card').append(control);
+  }
+}
+
 function initNewsSection() {
   const hub = document.querySelector("[data-news-hub]");
   const grid = document.getElementById("newsGrid");
   if (!hub || !grid) return;
+  mountNewsBookmarks(grid);
 
   const empty = hub.querySelector("[data-news-empty]");
   const count = hub.querySelector("[data-news-count]");
-  const reset = hub.querySelector("[data-news-reset]");
   const search = hub.querySelector("#newsSearch");
-  const filters = Array.from(hub.querySelectorAll("[data-news-filter]"));
+  const period = hub.querySelector("#newsPeriodFilter");
+  let category = "all";
   const cards = Array.from(grid.querySelectorAll("[data-news-card]"));
   const totalCount = cards.length;
 
   setupViewToggle(hub.querySelector('[data-view-toggle="news"]'), grid);
-  setupLinkedCards(cards, (card) => {
-    const link = card.querySelector('a[href]');
-    return link ? link.getAttribute("href") : "";
-  });
 
   function activeFilters() {
     return {
       keyword: normalize(search ? search.value : ""),
-      category: valueOf(hub.querySelector("#newsCategoryFilter")),
-      area: valueOf(hub.querySelector("#newsAreaFilter")),
-      type: valueOf(hub.querySelector("#newsTypeFilter")),
-      period: valueOf(hub.querySelector("#newsPeriodFilter"))
+      category,
+      period: period.value
     };
   }
 
   function hasActiveFilter(state) {
     return Boolean(state.keyword)
       || state.category !== "all"
-      || state.area !== "all"
-      || state.type !== "all"
       || state.period !== "all";
   }
 
   function newsMatches(card, state) {
     return matchesHubText(card, state.keyword)
-      && matchesToken(card.dataset.newsCategory, state.category)
-      && matchesToken(card.dataset.newsArea, state.area)
-      && matchesToken(card.dataset.newsType, state.type)
-      && matchesNewsPeriod(card.dataset.newsDate, state.period);
+      && (state.category === "all" || (["admin", "transport", "economy", "politics", "community"].includes(state.category)
+        ? card.dataset.newsTopic === state.category
+        : matchesToken(card.dataset.newsCategory, state.category)))
+      && window.JConnectListViews.matchesPeriod(card.dataset.newsDate, state.period);
   }
 
   function updateNews() {
@@ -125,26 +144,44 @@ function initNewsSection() {
     });
   }
 
+  function readCategory() {
+    const params = new URLSearchParams(location.search);
+    const requested = params.get("news_category");
+    category = requested && (["admin", "transport", "economy", "politics", "community"].includes(requested)
+      || cards.some(card => matchesToken(card.dataset.newsCategory, requested))) ? requested : "all";
+    const requestedPeriod = params.get("period");
+    period.value = [...period.options].some(option => option.value === requestedPeriod) ? requestedPeriod : "all";
+    updateNews();
+  }
   function resetNewsFilters() {
-    if (search) search.value = "";
-    filters.forEach((filter) => { filter.value = "all"; });
+    search.value = "";
+    period.value = "all";
+    writePeriod();
+  }
+  function writePeriod() {
+    const url = new URL(location.href);
+    if (period.value === "all") url.searchParams.delete("period");
+    else url.searchParams.set("period", period.value);
+    history.replaceState(history.state, "", url);
     updateNews();
   }
 
-  if (search) search.addEventListener("input", updateNews);
-  filters.forEach((filter) => filter.addEventListener("change", updateNews));
-  if (reset) reset.addEventListener("click", resetNewsFilters);
+  search.addEventListener("input", updateNews);
+  period.addEventListener("change", writePeriod);
   if (empty) empty.addEventListener("click", (event) => {
     if (event.target.closest("[data-news-empty-reset]")) resetNewsFilters();
   });
 
-  updateNews();
+  window.addEventListener('popstate', readCategory);
+  window.addEventListener('jconnect:header-filter', readCategory);
+  readCategory();
 }
 
 function initEventSection() {
   const hub = document.querySelector("[data-events-hub]");
   const grid = document.getElementById("eventArticleGrid");
-  if (!hub || !grid) return;
+  if (!hub || !grid || initializedArchives.has(grid)) return;
+  initializedArchives.add(grid);
 
   const empty = hub.querySelector("[data-events-empty]");
   const count = hub.querySelector("[data-event-count]");
@@ -307,33 +344,7 @@ function initNewsEventsToc() {
 
 function setupViewToggle(toggle, container) {
   if (!toggle || !container) return;
-  const active = toggle.querySelector('[aria-pressed="true"]');
-  window.JConnectListViews.bind(toggle, container, active?.dataset.viewMode);
-}
-
-function setupLinkedCards(cards, getHref) {
-  cards.forEach((card) => {
-    const href = getHref(card);
-    if (!href) return;
-    card.setAttribute("role", "link");
-    card.setAttribute("tabindex", "0");
-    if (!card.getAttribute("aria-label")) {
-      const heading = card.querySelector("h3")?.textContent.trim();
-      card.setAttribute("aria-label", heading || card.dataset.title || card.textContent.trim());
-    }
-
-    card.addEventListener("click", (event) => {
-      if (event.defaultPrevented || event.target.closest("a, button, input, select, textarea, label, [role='button']")) return;
-      window.location.href = href;
-    });
-
-    card.addEventListener("keydown", (event) => {
-      if (event.defaultPrevented || event.target.closest("a, button, input, select, textarea, label, [role='button']")) return;
-      if (event.key !== "Enter" && event.key !== " ") return;
-      event.preventDefault();
-      window.location.href = href;
-    });
-  });
+  window.JConnectListViews.bind(toggle, container);
 }
 
 function setCardVisibility(card, isVisible) {
@@ -345,18 +356,6 @@ function setCardVisibility(card, isVisible) {
 function matchesToken(value, selected) {
   if (!selected || selected === "all") return true;
   return String(value || "").split(/\s+/).filter(Boolean).includes(selected);
-}
-
-function matchesNewsPeriod(value, selected) {
-  if (!selected || selected === "all") return true;
-  const date = parseComparableDate(value);
-  if (!date) return false;
-  const days = Number(selected);
-  if (!Number.isFinite(days)) return true;
-  const now = startOfDay(new Date());
-  const start = new Date(now);
-  start.setDate(now.getDate() - days);
-  return date >= start && date <= now;
 }
 
 function matchesEventPeriod(value, selected, today) {
@@ -391,16 +390,6 @@ function parseDateValue(value) {
   return date.toISOString().slice(0, 10);
 }
 
-function parseComparableDate(value) {
-  const parsed = parseDateValue(value);
-  if (!parsed) return null;
-  return startOfDay(new Date(`${parsed}T00:00:00`));
-}
-
-function startOfDay(value) {
-  return new Date(value.getFullYear(), value.getMonth(), value.getDate());
-}
-
 function valueOf(element) {
   return element ? element.value || "all" : "all";
 }
@@ -429,4 +418,10 @@ function escapeAttribute(value) {
   return escapeHtml(value).replaceAll("`", "&#096;");
 }
 
-setupViewToggle(document.querySelector('[data-view-toggle="columns"]'), document.getElementById("columnGrid"));
+function initColumnSection() {
+  const grid = document.getElementById('columnGrid');
+  if (!grid || initializedArchives.has(grid)) return;
+  mountNewsBookmarks(grid);
+  initializedArchives.add(grid);
+  setupViewToggle(document.querySelector('[data-view-toggle="columns"]'), grid);
+}

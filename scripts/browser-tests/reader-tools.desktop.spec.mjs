@@ -406,29 +406,29 @@ test('header bookmark menu and My J-Connect find saved articles by category or k
   await mockEndpoint(page);
   await page.addInitScript(({ a, b }) => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([a, b])), { a: registration, b: health });
   await page.goto('/germany/ja/living/');
-  const trigger = page.getByRole('button', { name: /保存した記事を開く/ });
-  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（2件）');
+  const trigger = page.getByRole('button', { name: /ブックマークを開く/ });
+  await expect(trigger).toHaveAttribute('aria-label', 'ブックマークを開く（2件）');
   const unsavedIndex = await page.locator('[data-living-save]').evaluateAll(buttons => buttons.findIndex(button => button.getAttribute('aria-pressed') === 'false' && button.offsetWidth > 0));
   const unsaved = page.locator('[data-living-save]').nth(unsavedIndex);
   await unsaved.click();
-  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（3件）');
+  await expect(trigger).toHaveAttribute('aria-label', 'ブックマークを開く（3件）');
   await unsaved.click();
-  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（2件）');
+  await expect(trigger).toHaveAttribute('aria-label', 'ブックマークを開く（2件）');
   await trigger.click();
-  const panel = page.getByRole('dialog', { name: '保存した記事', exact: true });
+  const panel = page.getByRole('dialog', { name: 'ブックマーク', exact: true });
   await expect(panel.getByRole('link', { name: /健康保険/ })).toBeVisible();
   await expect(panel.locator('.jcr-article-thumbnail')).toHaveCount(2);
   await panel.getByRole('link', { name: /My J-Connectで管理/ }).click();
   const sections = page.locator('.jcr-my-grid > section');
   await expect(sections.first()).toHaveAttribute('aria-labelledby', 'jcr-saved-title');
   await expect(page.locator('[data-jcr-saved] .jcr-article-thumbnail')).toHaveCount(2);
-  await page.getByRole('searchbox', { name: '保存した記事を検索' }).fill('健康保険');
+  await page.getByRole('searchbox', { name: 'ブックマークを検索' }).fill('健康保険');
   await expect(page.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(1);
   await expect(page.locator('[data-jcr-saved] a')).toHaveAttribute('href', health);
-  await page.getByRole('searchbox', { name: '保存した記事を検索' }).fill('');
+  await page.getByRole('searchbox', { name: 'ブックマークを検索' }).fill('');
   await page.getByLabel('並べ替え', { exact: true }).selectOption('oldest');
   await expect(page.locator('[data-jcr-saved] a').first()).toHaveAttribute('href', registration);
-  await page.getByLabel('カテゴリで絞り込み').selectOption('生活・手続き');
+  await page.locator('[data-jcr-saved-sections] [data-section=living]').click();
   await expect(page.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(2);
   await page.setViewportSize({ width: 360, height: 800 });
   expect(await page.locator('.site-header .header-actions').evaluate(el => el.getBoundingClientRect().right)).toBeLessThanOrEqual(352);
@@ -450,12 +450,12 @@ test('English My J-Connect finds saved articles by both published titles', async
   }, { key: savedKey, paths: [arrival, health] });
   await page.goto(englishMy);
 
-  const saved = page.getByRole('region', { name: 'Saved articles' });
-  const search = saved.getByRole('searchbox', { name: 'Search saved articles' });
-  const category = saved.getByRole('combobox', { name: 'Filter by category' });
+  const saved = page.getByRole('region', { name: 'Bookmarks' });
+  const search = saved.getByRole('searchbox', { name: 'Search bookmarks' });
+  const category = saved.getByRole('button', { name: /Living in Germany/ });
   const articles = saved.locator('.jcr-saved-row');
   await expect(category).toBeEnabled();
-  await category.selectOption({ label: 'Living in Germany' });
+  await category.click();
   await expect(articles).toHaveCount(2);
 
   const article = saved.getByRole('link', { name: 'New to Germany | Living' });
@@ -643,7 +643,7 @@ async function explainEnglishSelection(page) {
   return page.getByRole('dialog', { name: 'AI explanation of the selected text' });
 }
 
-test('My J-Connect preserves favorites and progress with data management in profile settings', async ({ page }) => {
+test('My J-Connect preserves bookmarks and backs up existing checklist data', async ({ page }) => {
   await mockEndpoint(page);
   await page.goto(health);
   await page.evaluate(path => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([path])), registration);
@@ -652,19 +652,19 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await page.evaluate(path => localStorage.setItem('jconnectMyTasksV1', JSON.stringify([{id: 'article:' + path, title: '既存の記事チェックリスト', url: path, due: '', done: false}])), health);
   await expect(page.locator('.article-header').getByRole('button', { name: /チェックリストに追加/ })).toHaveCount(0);
   await page.locator('.jcr-article-actions').getByRole('link', { name: /My J-Connect/ }).click();
-  await expect(page.getByRole('checkbox', { name: '既存の記事チェックリストを完了' })).toBeVisible();
+  await expect(page.locator('[data-jcr-tasks], [data-jcr-task-form]')).toHaveCount(0);
   await expect(page.locator('[data-jcr-saved] a[href="' + registration + '"]')).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toContainText('健康保険');
   await page.locator('.header-category-trigger').click();
   await expect(page.locator('.category-dropdown a[href="' + my + '"]')).toHaveCount(0);
-  const ribbon = await page.locator('.header-nav a').allTextContents();
+  const ribbon = await page.locator('.header-nav [data-nav-label]').allTextContents();
   const menu = await page.locator('.category-dropdown a span:not([aria-hidden])').allTextContents();
   expect(menu).toEqual(['AIツール', ...ribbon.map(text => text.trim()), 'このサイトについて']);
   await page.locator('.header-category-trigger').click();
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
   await expect(page.locator('.jcr-profile-menu a[href="' + my + '"]')).toBeVisible();
-  await page.getByRole('button', {name:'外観設定',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link', {name:'見た目の設定',exact:true}).click();
   await page.locator('select[data-settings-key=theme]').selectOption('dark');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   await page.locator('select[data-settings-key=theme]').selectOption('light');
@@ -694,18 +694,7 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await expect(page.locator('select[data-settings-key=density]')).toHaveValue('compact');
   await expect(opacity).toHaveValue('100');
   await page.locator('select[data-settings-key=density]').selectOption('comfortable');
-  await page.getByRole('button', {name:'閉じる',exact:true}).click();
-  await page.getByRole('button', { name: '渡独・引越し準備' }).click();
-  await page.getByRole('button', { name: '渡独・引越し準備' }).click();
-  await expect(page.locator('.jcr-task')).toHaveCount(6);
-  await page.getByLabel('タスク名', { exact: true }).fill('予約を確認する');
-  await page.getByLabel('期限（任意）').fill('2026-12-10');
-  await page.getByRole('button', { name: '追加', exact: true }).click();
-  await page.getByRole('checkbox', { name: '予約を確認するを完了' }).check();
-  await expect(page.locator('[data-jcr-progress-text]')).toHaveText('7件中 1件完了');
-  await page.reload();
-  await expect(page.getByRole('checkbox', { name: '予約を確認するを完了' })).toBeChecked();
-  await expect(page.getByLabel('予約を確認するの期限')).toHaveValue('2026-12-10');
+  await page.goBack();
   await expect(page.getByRole('heading', {name:'バックアップ',exact:true})).toHaveCount(0);
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
   await page.getByRole('button', {name:'ログイン・新規登録',exact:true}).click();
@@ -715,11 +704,11 @@ test('My J-Connect preserves favorites and progress with data management in prof
   const download = await downloadPromise;
   const backup = JSON.parse(await readFile(await download.path(), 'utf8'));
   expect(backup.saved).toContain(health);
-  expect(backup.tasks.find(task => task.title === '予約を確認する').done).toBe(true);
+  expect(backup.tasks).toContainEqual({id:'article:' + health,title:'既存の記事チェックリスト',url:health,due:'',done:false});
   await page.locator('[data-jcr-import]').setInputFiles({ name: 'restore.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({version: 1, saved: [health,'https://example.com/unsafe/'], tasks: [{id:'restored',title:'移行したタスク',done:false,due:'',url:''}]})) });
   await expect(page.locator('.jcr-profile-data [role=status]')).toContainText('既存データを保持');
   await page.getByRole('button', {name:'閉じる',exact:true}).click();
-  await expect(page.getByRole('checkbox', { name: '移行したタスクを完了' })).toBeVisible();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jconnectMyTasksV1')).map(task => task.id))).toContain('restored');
   await expect(page.locator('[data-jcr-saved] a')).toHaveCount(2);
 });
 
@@ -727,14 +716,13 @@ test('seasonal backgrounds preserve contrast and persist on public detail pages 
   await mockEndpoint(page);
   await page.goto(home);
   await page.getByRole('button',{name:'プロフィール・ログイン',exact:true}).click();
-  await page.getByRole('button',{name:'外観設定',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link',{name:'見た目の設定',exact:true}).click();
   const picker=page.locator('[data-settings-key=wallpaper]');
   await picker.locator('summary').click();
   await picker.locator('[data-wallpaper-group=seasonal]').click();
   await expect(picker.locator('[data-style-option]')).toHaveCount(6);
   await picker.locator('[data-style-option=newyear-fireworks]').click();
   await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
-  await page.getByRole('button',{name:'閉じる',exact:true}).click();
   const check=async (target,detail=false)=>{
     await page.goto(target);
     await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
@@ -782,16 +770,15 @@ test('reader tools fit a narrow dark-mode viewport', async ({ page }) => {
   expect(await page.locator('[data-jc-ai-search]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await page.goto(my);
   await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-  await page.getByRole('button', { name: '妊娠・出産後の手続き' }).click();
-  await expect(page.locator('.jcr-task')).toHaveCount(4);
+  await expect(page.locator('[data-jcr-saved-sections] button')).toHaveCount(6);
+  await expect(page.locator('.jcr-task')).toHaveCount(0);
   expect(await page.locator('[data-jc-my]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await expect(page.getByRole('button', {name:'プロフィール・ログイン',exact:true})).toBeInViewport({ratio:1});
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
-  await page.getByRole('button', {name:'外観設定',exact:true}).click();
-  const profileDialog = page.getByRole('dialog',{name:'外観設定'});
-  await expect(profileDialog).toBeVisible();
-  expect(await profileDialog.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
-  await page.getByRole('button',{name:'閉じる',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link', {name:'見た目の設定',exact:true}).click();
+  const appearance = page.locator('main [data-appearance-panel]');
+  await expect(appearance.locator('[data-settings-key="theme"]')).toBeVisible();
+  expect(await appearance.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await page.goto(health);
   await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
   const term = page.locator('.article-body strong').filter({ hasText: '公的医療保険（GKV）' }).first();

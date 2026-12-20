@@ -98,9 +98,11 @@ function apply(save=true){
 window.addEventListener('jcr-theme-changed',()=>apply(false));
 apply(false);
 
+export { apply as refreshAppearance };
+
 export function mountAppearance(panel){
  const top=el('div','settings-preview-dock');
- const title=el('p','',t('常時表示プレビュー','Live preview')+'　'+words.sampleHint);
+ const title=el('p','',t('プレビュー','Live preview')+'　'+words.sampleHint);
  const row=el('div','settings-preview-row');
  const stage=el('div','settings-live-stage');
  const nav=el('div','settings-stage-navigation');for(const symbol of ['◉','▤','✦'])nav.append(el('span','',symbol));
@@ -110,14 +112,14 @@ export function mountAppearance(panel){
  const replay=el('button','jcr-secondary settings-preview-all','▶ '+words.previewAll);replay.type='button';
  replay.onclick=()=>{
   const rect=stage.getBoundingClientRect();
-  playClickEffect(prefs,rect.left+rect.width/2,rect.top+rect.height/2,panel.closest('dialog'));
+  playClickEffect(prefs,rect.left+rect.width/2,rect.top+rect.height/2);
   card.classList.add('univita-hover-active');
   setTimeout(()=>card.classList.remove('univita-hover-active'),800);
  };
  stage.append(preview,nav,card,cursor);row.append(stage,replay);
  const credit=el('a','settings-photo-credit',t('写真出典：Unsplash（写真を開く）','Photo: Unsplash (view source)'));credit.target='_blank';credit.rel='noopener noreferrer';credit.hidden=true;
  top.append(title,row,credit);
- const basic=el('section','jcr-appearance-section');basic.append(el('h3','',playful.basic),el('p','jcr-muted',t('この端末に自動保存されます。','Automatically saved on this device.')));
+ const basic=el('section','jcr-appearance-section');basic.append(el('h2','',playful.basic),el('p','jcr-muted',t('この端末に自動保存されます。','Automatically saved on this device.')));
  const grid=el('div','jcr-appearance-quick');
  const controls={};
  function select(k,label,options,value,change,parent=grid){
@@ -138,14 +140,14 @@ export function mountAppearance(panel){
  const random=el('button','jcr-primary',playful.random),clear=el('button','jcr-secondary',playful.reset);
  random.type=clear.type='button';
  random.dataset.settingsKey='randomPlayful';clear.dataset.settingsKey='resetPlayful';
- actions.append(random,clear);funHead.append(el('h3','',words.title),actions);
+ actions.append(random,clear);funHead.append(el('h2','',words.title),actions);
  fun.append(funHead,el('p','jcr-muted',playful.intro));
  const funQuick=el('div','jcr-appearance-quick settings-playful-quick');
  for(const k of PLAYFUL_KEYS)select(k,names[k],quick[k],prefs[k],v=>{prefs[k]=v;apply()},funQuick);
  fun.append(funQuick);
  const features=el('div','settings-feature-grid');
  const drawFamily=(f,target)=>{
-  const wrap=el('div','settings-feature-item');wrap.append(el('h4','',f.icon+' '+words[f.id]));
+  const wrap=el('div','settings-feature-item');wrap.append(el('h3','',f.icon+' '+words[f.id]));
   const picker=createVisualPresetPicker({family:f,language:lang,value:prefs[f.key],onChoose:value=>{
    prefs[f.key]=value;prefs[f.enabled]=value!=='none';apply();drawFamily(f,wrap);
    features.querySelector('[data-settings-key="'+f.key+'"] summary')?.focus({preventScroll:true});
@@ -169,6 +171,10 @@ export function mountAppearance(panel){
  clear.onclick=()=>refreshPlayful(resetPlayful(prefs,defaults));
  fun.append(features,el('p','jcr-muted',words.desktopOnly));
  panel.append(top,basic,fun);
+ const header = document.querySelector('.site-header');
+ if (header) new ResizeObserver(() => {
+  panel.style.setProperty('--appearance-header-height', header.offsetHeight + 'px');
+ }).observe(header);
  refreshPreview=()=>{
   controls.theme.value=theme();
   const uri=cursorImageURI(prefs.cursorStyle,prefs.cursorPower);
@@ -179,5 +185,4 @@ export function mountAppearance(panel){
   preview.hidden=photo.hidden;if(!photo.hidden&&preview.src!==photo.src)preview.src=photo.src;
  };
  apply(false);
- return refreshPreview;
 }

@@ -418,5 +418,22 @@
   "AIによる検索語の拡張を利用できなかったため、通常検索から回答を作成しました。": "AI query expansion was unavailable; the answer used standard search candidates.",
   "回答の根拠となる関連記事は確認できませんでした。回答は記事に基づかないAIの参考情報です。": "No relevant supporting articles were confirmed. This is general AI guidance, not an article-based answer.",
   "AIによる記事選択を利用できなかったため、確認できる検索候補から回答を作成しました。": "AI article selection was unavailable; the answer used available search candidates.",
-  "回答の根拠として引用された記事はありません。関連する記事は下記をご参照ください。回答は一般的なAIの参考情報です。": "No articles were cited as evidence. See the related articles below; the answer is general AI guidance."
+  "回答の根拠として引用された記事はありません。関連する記事は下記をご参照ください。回答は一般的なAIの参考情報です。": "No articles were cited as evidence. See the related articles below; the answer is general AI guidance.",
+  "ドイツのニュース": "German news",
+  "ドイツの暮らし": "Living in Germany",
+  "ドイツの掲示板": "Community board",
+  "ドイツの求人": "Jobs in Germany",
+  "ドイツ語": "German learning",
+  "保存を解除": "Remove bookmark",
+  "My J-Connectに保存": "Save to My J-Connect",
+  "保存": "Save",
+  "保存できませんでした": "Could not save this bookmark",
+  "ブックマーク": "Bookmarks",
+  "☆を押すと、ここにブックマークが表示されます。": "Select a star to add a bookmark.",
+  "すべて": "All",
+  "条件に一致するブックマークはありません。": "No matching bookmarks.",
+  "記事・投稿・求人の☆を押すと、ここに表示されます。": "Select a star on an article, post or job to save it here.",
+  "保存を解除しました。": "Bookmark removed.",
+  "保存を解除できませんでした。": "Could not remove the bookmark.",
+  "ログインすると、ブックマークを複数の端末で使えます。このブラウザの既存データは、最初に同期するアカウントに取り込みます。": "Sign in to sync your bookmarks across devices. The first account you use for sync will import the data already saved in this browser."
 }

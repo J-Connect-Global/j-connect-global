@@ -1,0 +1,1587 @@
+{
+  "germany-christmas-markets-2026": {
+    "map": "germany",
+    "markets": [
+      {
+        "id": "duesseldorf",
+        "number": 1,
+        "name": [
+          "デュッセルドルフ",
+          "Düsseldorf"
+        ],
+        "area": [
+          "NRW",
+          "North Rhine-Westphalia"
+        ],
+        "venue": [
+          "Altstadt・Marktplatz",
+          "Old Town and Marktplatz"
+        ],
+        "coordinates": [
+          6.772,
+          51.225
+        ],
+        "dates": [
+          "11-19",
+          "12-30"
+        ],
+        "highlight": [
+          "市庁舎の職人屋台とブルク広場の観覧車",
+          "Craft stalls by city hall and the Burgplatz Ferris wheel"
+        ],
+        "access": [
+          "Heinrich-Heine-Allee駅から旧市街へ。12/24は15時まで、25日は休み、26日は14時開場。",
+          "Start at Heinrich-Heine-Allee. Closes at 15:00 on 24 Dec, closed 25 Dec and opens at 14:00 on 26 Dec."
+        ],
+        "note": [
+          "日〜木11〜20時、金・土11〜21時",
+          "Sun–Thu 11:00–20:00, Fri–Sat 11:00–21:00"
+        ],
+        "official": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf",
+        "photo": "/assets/images/events/duesseldorf-burgplatz-ferris-wheel-editorial-photo.webp",
+        "guide": "events/christmas-markets-duesseldorf",
+        "offset": [
+          25,
+          -18
+        ],
+        "oldAnchor": "1-デュッセルドルフ-仕事帰りに木の屋台をのぞく",
+        "region": "nrw",
+        "scheduleVenue": 3
+      },
+      {
+        "id": "neuss",
+        "number": 2,
+        "name": [
+          "ノイス",
+          "Neuss"
+        ],
+        "area": [
+          "NRW",
+          "North Rhine-Westphalia"
+        ],
+        "venue": [
+          "Münsterplatz",
+          "Münsterplatz"
+        ],
+        "coordinates": [
+          6.693,
+          51.199
+        ],
+        "dates": [
+          "11-18",
+          "12-23"
+        ],
+        "highlight": [
+          "クィリヌス教会前の市と、近くの冬の広場",
+          "A market by the minster and a nearby winter village"
+        ],
+        "access": [
+          "Neuss Hbfから中心部へ。年末年始は別会場のWinterzauberをチェックできます。",
+          "Walk from Neuss Hbf into the centre. For late December and early January, check the separate Winterzauber event."
+        ],
+        "note": [
+          "月〜木11〜20時、金・土11〜21時、日12〜20:30",
+          "Mon–Thu 11:00–20:00, Fri–Sat 11:00–21:00, Sun 12:00–20:30"
+        ],
+        "official": "https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/",
+        "photo": "/assets/images/events/neuss-muensterplatz-market-2007.webp",
+        "guide": "events/neuss-christmas-markets-2026-guide",
+        "offset": [
+          -19,
+          -29
+        ],
+        "region": "nrw",
+        "scheduleVenue": 1
+      },
+      {
+        "id": "cologne",
+        "number": 3,
+        "name": [
+          "ケルン",
+          "Cologne"
+        ],
+        "area": [
+          "NRW",
+          "North Rhine-Westphalia"
+        ],
+        "venue": [
+          "大聖堂前・Roncalliplatz",
+          "Cathedral at Roncalliplatz"
+        ],
+        "coordinates": [
+          6.958,
+          50.94
+        ],
+        "dates": [
+          "11-16",
+          "12-23"
+        ],
+        "highlight": [
+          "大聖堂と光の天蓋、旧市街ではスケート",
+          "Lights beneath the cathedral and skating in the Old Town"
+        ],
+        "access": [
+          "Köln Hbfの大聖堂側出口から広場へ。スケートが目当てなら別会場のHeumarktへ。",
+          "Use the cathedral exit at Köln Hbf. For skating, continue to the separate Heumarkt market."
+        ],
+        "note": [
+          "日〜水11〜21時、木・金11〜22時、土10〜22時",
+          "Sun–Wed 11:00–21:00, Thu–Fri 11:00–22:00, Sat 10:00–22:00"
+        ],
+        "official": "https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/",
+        "photo": "/assets/images/editorial/cologne-christmas-market.webp",
+        "guide": "events/cologne-christmas-markets-2026-guide",
+        "offset": [
+          17,
+          15
+        ],
+        "oldAnchor": "2-ケルン-列車を降りてすぐ-光の天蓋の下へ",
+        "region": "nrw",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ケルン大聖堂前のツリーと、金色に照らされた屋台",
+          "The tree and brightly lit stalls beside Cologne Cathedral"
+        ]
+      },
+      {
+        "id": "aachen",
+        "number": 4,
+        "name": [
+          "アーヘン",
+          "Aachen"
+        ],
+        "area": [
+          "NRW",
+          "North Rhine-Westphalia"
+        ],
+        "venue": [
+          "Katschhof・Markt",
+          "Katschhof and Markt"
+        ],
+        "coordinates": [
+          6.083,
+          50.775
+        ],
+        "dates": [
+          "11-20",
+          "12-23"
+        ],
+        "highlight": [
+          "大聖堂と市庁舎の間でプリンテンを選ぶ",
+          "Try Printen between the cathedral and city hall"
+        ],
+        "access": [
+          "Aachen Hbfから大聖堂を目印に歩き、市庁舎の裏手へ。プリンテンは硬さやチョコ掛けの違いを見比べられます。",
+          "Walk from Aachen Hbf towards the cathedral and around city hall. Compare firm, soft and chocolate-coated Printen."
+        ],
+        "note": [
+          "通常11〜21時、12/23は20時まで",
+          "Usually 11:00–21:00, until 20:00 on 23 Dec"
+        ],
+        "official": "https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/",
+        "photo": "/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp",
+        "guide": "events/aachen-christmas-market-2026-guide",
+        "offset": [
+          -11,
+          14
+        ],
+        "oldAnchor": "3-アーヘン-名物プリンテンを菓子店で選ぶ",
+        "region": "nrw",
+        "scheduleVenue": 2
+      },
+      {
+        "id": "frankfurt",
+        "number": 5,
+        "name": [
+          "フランクフルト",
+          "Frankfurt"
+        ],
+        "area": [
+          "ヘッセン",
+          "Hesse"
+        ],
+        "venue": [
+          "Römerberg",
+          "Römerberg"
+        ],
+        "coordinates": [
+          8.682,
+          50.11
+        ],
+        "dates": [
+          "11-23",
+          "12-22"
+        ],
+        "highlight": [
+          "切妻屋根の広場でマジパン菓子",
+          "Marzipan treats among the gabled houses"
+        ],
+        "access": [
+          "Dom/Römer駅からレーマーベルクへ。アーモンドを飾ったベートマンヒェンを買い、マイン川まで散歩できます。",
+          "From Dom/Römer, visit Römerberg for almond-topped Bethmännchen and walk on to the Main."
+        ],
+        "note": [
+          "月〜土10〜21時、日11〜21時",
+          "Mon–Sat 10:00–21:00, Sun 11:00–21:00"
+        ],
+        "official": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
+        "photo": "/assets/images/events/frankfurt-christmas-hero-20261206.webp",
+        "guide": "events/frankfurt-christmas-market-2026-guide",
+        "oldAnchor": "4-フランクフルト-マジパン菓子を手に旧市街から川へ",
+        "region": "southwest",
+        "photoAlt": [
+          "フランクフルトのレーマーベルクを埋める屋台と、夕暮れの木組みの建物",
+          "Glowing stalls and half-timbered buildings on Frankfurt’s Römerberg at dusk"
+        ]
+      },
+      {
+        "id": "heidelberg",
+        "number": 6,
+        "name": [
+          "ハイデルベルク",
+          "Heidelberg"
+        ],
+        "area": [
+          "バーデン＝ヴュルテンベルク",
+          "Baden-Württemberg"
+        ],
+        "venue": [
+          "旧市街・Universitätsplatz",
+          "Old Town and Universitätsplatz"
+        ],
+        "coordinates": [
+          8.706,
+          49.411
+        ],
+        "dates": [
+          "11-23",
+          "12-22"
+        ],
+        "highlight": [
+          "旧市街の屋台と、城を見上げるスケートリンク",
+          "Old Town stalls and an ice rink beneath the castle"
+        ],
+        "access": [
+          "BismarckplatzからHauptstraßeを東へ。屋台のあと、Karlsplatzのリンクへ足を延ばせます。",
+          "Follow Hauptstraße east from Bismarckplatz, then continue to the ice rink at Karlsplatz."
+        ],
+        "note": [
+          "日〜金11〜21時、土11〜22時。リンクは1/6まで",
+          "Sun–Fri 11:00–21:00, Sat 11:00–22:00. Rink through 6 Jan"
+        ],
+        "official": "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt",
+        "photo": "/assets/images/events/christmas-atlas/heidelberg-universitaetsplatz-press.webp",
+        "photoAlt": [
+          "ハイデルベルクの大学広場に立つ、金色に輝くクリスマスピラミッドと屋台",
+          "A golden Christmas pyramid and busy stalls in Heidelberg’s Universitätsplatz"
+        ],
+        "region": "southwest"
+      },
+      {
+        "id": "stuttgart",
+        "number": 7,
+        "name": [
+          "シュトゥットガルト",
+          "Stuttgart"
+        ],
+        "area": [
+          "バーデン＝ヴュルテンベルク",
+          "Baden-Württemberg"
+        ],
+        "venue": [
+          "Marktplatz・Schillerplatz",
+          "Marktplatz and Schillerplatz"
+        ],
+        "coordinates": [
+          9.178,
+          48.775
+        ],
+        "dates": [
+          "11-25",
+          "12-23"
+        ],
+        "highlight": [
+          "宮殿前の広場と趣向を凝らした屋台の屋根",
+          "Palace squares and elaborately decorated stalls"
+        ],
+        "access": [
+          "Schlossplatz駅から旧宮殿を経由して市庁舎へ。屋台は少し離れて見上げると屋根全体が見えます。",
+          "Walk from Schlossplatz past the Old Castle to city hall. Step back to see the full rooftop displays."
+        ],
+        "note": [
+          "日〜木11〜21時、金・土11〜22時",
+          "Sun–Thu 11:00–21:00, Fri–Sat 11:00–22:00"
+        ],
+        "official": "https://www.stuttgarter-weihnachtsmarkt.de/",
+        "photo": "/assets/images/events/christmas-market-stuttgart-square.webp",
+        "guide": "events/stuttgart-christmas-market-2026-guide",
+        "oldAnchor": "7-シュトゥットガルト-屋台の屋根を見上げて歩く",
+        "region": "southwest",
+        "scheduleVenue": 1
+      },
+      {
+        "id": "ravenna",
+        "number": 8,
+        "name": [
+          "ラヴェンナ渓谷",
+          "Ravenna Gorge"
+        ],
+        "area": [
+          "黒い森",
+          "Black Forest"
+        ],
+        "venue": [
+          "Ravennaschlucht・高架橋下",
+          "Ravennaschlucht below the viaduct"
+        ],
+        "coordinates": [
+          8.046,
+          47.917
+        ],
+        "dates": [
+          "11-26",
+          "12-20"
+        ],
+        "highlight": [
+          "黒い森の渓谷で、鉄道高架橋の下に並ぶ屋台",
+          "Stalls under a railway viaduct in the Black Forest"
+        ],
+        "access": [
+          "2026年は販売分完売。公式ショップに戻り券が出る場合のみ購入できます。移動手段は券種とあわせて確認を。",
+          "The 2026 allocation is sold out. Check the official shop for returned tickets and the access options attached to each ticket."
+        ],
+        "note": [
+          "木〜日のみ、入場は日時指定",
+          "Thu–Sun only, timed admission"
+        ],
+        "official": "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht",
+        "photo": "/assets/images/events/christmas-atlas/ravenna.webp",
+        "region": "southwest",
+        "weekdays": [
+          0,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "id": "rothenburg",
+        "number": 9,
+        "name": [
+          "ローテンブルク",
+          "Rothenburg ob der Tauber"
+        ],
+        "area": [
+          "バイエルン",
+          "Bavaria"
+        ],
+        "venue": [
+          "Reiterlesmarkt・Marktplatz",
+          "Reiterlesmarkt at Marktplatz"
+        ],
+        "coordinates": [
+          10.179,
+          49.377
+        ],
+        "dates": [
+          "11-20",
+          "12-23"
+        ],
+        "highlight": [
+          "城壁の内側で巡る中世の広場",
+          "Medieval squares inside the city walls"
+        ],
+        "access": [
+          "Rothenburg ob der Tauber駅から旧市街へ。市庁舎前からGrüner Markt・Kirchplatzも歩けます。",
+          "Walk from Rothenburg ob der Tauber station into the Old Town. From city hall, continue to Grüner Markt and Kirchplatz."
+        ],
+        "note": [
+          "日〜木11〜19時、金・土11〜20時",
+          "Sun–Thu 11:00–19:00, Fri–Sat 11:00–20:00"
+        ],
+        "official": "https://www.rothenburg-tourismus.de/reiterlesmarkt",
+        "photo": "/assets/images/events/christmas-atlas/rothenburg.webp",
+        "region": "bavaria",
+        "exceptions": {
+          "2026-11-22": [
+            "closed"
+          ]
+        }
+      },
+      {
+        "id": "nuremberg",
+        "number": 10,
+        "name": [
+          "ニュルンベルク",
+          "Nuremberg"
+        ],
+        "area": [
+          "バイエルン",
+          "Bavaria"
+        ],
+        "venue": [
+          "Hauptmarkt",
+          "Hauptmarkt"
+        ],
+        "coordinates": [
+          11.077,
+          49.454
+        ],
+        "dates": [
+          "11-27",
+          "12-24"
+        ],
+        "highlight": [
+          "赤白の屋台、焼きソーセージとレープクーヘン",
+          "Red-and-white stalls, grilled sausages and Lebkuchen"
+        ],
+        "access": [
+          "Lorenzkirche駅から中央広場へ。子ども連れなら、回転木馬のあるHans-Sachs-Platzの子ども市も回れます。",
+          "Walk from Lorenzkirche to the main square. Families can add the children’s market and carousel at Hans-Sachs-Platz."
+        ],
+        "note": [
+          "通常10〜21時、12/24は14時まで",
+          "Usually 10:00–21:00, until 14:00 on 24 Dec"
+        ],
+        "official": "https://www.christkindlesmarkt.de/",
+        "photo": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
+        "guide": "events/nuremberg-christkindlesmarkt-2026-guide",
+        "oldAnchor": "5-ニュルンベルク-赤白の屋台でフランケン地方の味を食べる",
+        "region": "bavaria",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ニュルンベルクの聖母教会と、中央広場に並ぶ赤白の屋台",
+          "Nuremberg’s Frauenkirche above rows of red-and-white stalls on Hauptmarkt"
+        ]
+      },
+      {
+        "id": "munich",
+        "number": 11,
+        "name": [
+          "ミュンヘン",
+          "Munich"
+        ],
+        "area": [
+          "バイエルン",
+          "Bavaria"
+        ],
+        "venue": [
+          "Marienplatz",
+          "Marienplatz"
+        ],
+        "coordinates": [
+          11.575,
+          48.137
+        ],
+        "dates": [
+          "11-20",
+          "12-24"
+        ],
+        "highlight": [
+          "新市庁舎のツリーと降誕飾り",
+          "New Town Hall tree and nativity figures"
+        ],
+        "access": [
+          "Marienplatz駅から広場へ。Lindermarktでは、キリスト降誕の場面を作る小さな人形や厩を探せます。",
+          "Exit at Marienplatz. At nearby Lindermarkt, look for miniature figures and stables for nativity scenes."
+        ],
+        "note": [
+          "月〜土10〜21時、日10〜20時、12/24は14時まで",
+          "Mon–Sat 10:00–21:00, Sun 10:00–20:00, until 14:00 on 24 Dec"
+        ],
+        "official": "https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise",
+        "photo": "/assets/img/events/munich-christmas-market-hero-20261206.webp",
+        "guide": "events/munich-christmas-markets-2026-guide",
+        "oldAnchor": "8-ミュンヘン-大きなツリーの先で-小さな厩を探す",
+        "region": "bavaria",
+        "scheduleVenue": 1
+      },
+      {
+        "id": "hamburg",
+        "number": 12,
+        "name": [
+          "ハンブルク",
+          "Hamburg"
+        ],
+        "area": [
+          "ハンブルク",
+          "Hamburg"
+        ],
+        "venue": [
+          "Rathausmarkt",
+          "Rathausmarkt"
+        ],
+        "coordinates": [
+          9.993,
+          53.55
+        ],
+        "dates": [
+          "11-23",
+          "12-23"
+        ],
+        "highlight": [
+          "市庁舎前の広場をそりで渡るサンタ",
+          "Santa’s sleigh flies over the city hall square"
+        ],
+        "access": [
+          "Rathaus駅が会場の目印。空飛ぶサンタは通常16・18・20時。早い回なら子どもと夕食前に立ち寄れます。",
+          "Use Rathaus station. The flying Santa is normally scheduled for 16:00, 18:00 and 20:00. The first show works well before dinner."
+        ],
+        "note": [
+          "通常11〜21時",
+          "Usually 11:00–21:00"
+        ],
+        "official": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+        "photo": "/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp",
+        "guide": "events/hamburg-christmas-markets-2026-guide",
+        "oldAnchor": "9-ハンブルク-空を渡るサンタを昼下がりに待つ",
+        "region": "east",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ハンブルク市庁舎前のクリスマスマーケットで赤く輝く回転木馬",
+          "A carousel glowing red at the Christmas market outside Hamburg Town Hall"
+        ]
+      },
+      {
+        "id": "berlin",
+        "number": 13,
+        "name": [
+          "ベルリン",
+          "Berlin"
+        ],
+        "area": [
+          "ベルリン",
+          "Berlin"
+        ],
+        "venue": [
+          "Gendarmenmarkt・WeihnachtsZauber",
+          "WeihnachtsZauber at Gendarmenmarkt"
+        ],
+        "coordinates": [
+          13.392,
+          52.513
+        ],
+        "dates": [
+          "11-23",
+          "12-31"
+        ],
+        "highlight": [
+          "白いテントの工芸市と大みそか",
+          "Crafts in white tents and a New Year’s Eve programme"
+        ],
+        "access": [
+          "U2 Hausvogteiplatz駅が最寄り候補。入場条件と大みそかの特別券は主催者案内へ。",
+          "U2 Hausvogteiplatz is a nearby station. Check the organiser for admission and special tickets on New Year’s Eve."
+        ],
+        "note": [
+          "日〜木11〜22時、金・土11〜23時、12/24は18時まで",
+          "Sun–Thu 11:00–22:00, Fri–Sat 11:00–23:00, until 18:00 on 24 Dec"
+        ],
+        "official": "https://www.weihnachtsmarkt-berlin.de/kontakt/",
+        "photo": "/assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206.webp",
+        "guide": "events/berlin-christmas-markets-2026-guide",
+        "oldAnchor": "10-ベルリン-白いテントで工芸を楽しむ年末の一日",
+        "region": "east",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ベルリンの別会場、赤の市庁舎前の青いスケートリンクと光る観覧車",
+          "The blue-lit ice rink and Ferris wheel at Berlin’s separate Rotes Rathaus market"
+        ],
+        "photoVenue": [
+          "写真：赤の市庁舎前（別会場）",
+          "Photo: Rotes Rathaus (separate market)"
+        ]
+      },
+      {
+        "id": "erfurt",
+        "number": 14,
+        "name": [
+          "エアフルト",
+          "Erfurt"
+        ],
+        "area": [
+          "テューリンゲン",
+          "Thuringia"
+        ],
+        "venue": [
+          "Domplatz",
+          "Domplatz"
+        ],
+        "coordinates": [
+          11.024,
+          50.976
+        ],
+        "dates": [
+          "11-24",
+          "12-22"
+        ],
+        "highlight": [
+          "大聖堂の階段と広場の屋台",
+          "Market stalls beneath the cathedral steps"
+        ],
+        "access": [
+          "Domplatz停留所から広場へ。年末のスケートは別会場のPetersberg「Winterberg」を確認してください。",
+          "Start at the Domplatz tram stop. For holiday skating, check the separate Winterberg event on Petersberg."
+        ],
+        "note": [
+          "日〜水10〜20時、木21時、金・土22時まで",
+          "Sun–Wed 10:00–20:00, Thu until 21:00, Fri–Sat until 22:00"
+        ],
+        "official": "https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/",
+        "photo": "/assets/images/events/christmas-atlas/erfurt.webp",
+        "region": "east"
+      },
+      {
+        "id": "leipzig",
+        "number": 15,
+        "name": [
+          "ライプツィヒ",
+          "Leipzig"
+        ],
+        "area": [
+          "ザクセン",
+          "Saxony"
+        ],
+        "venue": [
+          "Markt・中心街",
+          "Markt and the city centre"
+        ],
+        "coordinates": [
+          12.375,
+          51.34
+        ],
+        "dates": [
+          "11-24",
+          "12-23"
+        ],
+        "highlight": [
+          "旧市庁舎を囲む屋台と12月19日の鉱山パレード",
+          "Stalls around the Old Town Hall and a miners’ parade on 19 Dec"
+        ],
+        "access": [
+          "Leipzig Markt駅から広場へ。Augustusplatzも徒歩でつなげられます。",
+          "Start at Leipzig Markt station and continue on foot to Augustusplatz."
+        ],
+        "note": [
+          "通常11〜21時、金・土22時まで。12/22・23は20時まで",
+          "Usually 11:00–21:00, Fri–Sat until 22:00. Until 20:00 on 22–23 Dec"
+        ],
+        "official": "https://www.leipzig.travel/entdecken/weihnachten-in-leipzig-region",
+        "photo": "/assets/images/events/christmas-atlas/leipzig.webp",
+        "region": "east",
+        "exceptions": {
+          "2026-12-22": [
+            "short",
+            "11:00–20:00"
+          ],
+          "2026-12-23": [
+            "short",
+            "11:00–20:00"
+          ]
+        }
+      },
+      {
+        "id": "dresden",
+        "number": 16,
+        "name": [
+          "ドレスデン",
+          "Dresden"
+        ],
+        "area": [
+          "ザクセン",
+          "Saxony"
+        ],
+        "venue": [
+          "Altmarkt・Striezelmarkt",
+          "Striezelmarkt at Altmarkt"
+        ],
+        "coordinates": [
+          13.738,
+          51.049
+        ],
+        "dates": [
+          "11-25",
+          "12-24"
+        ],
+        "highlight": [
+          "シュトレンとエルツ山地の木工",
+          "Stollen and wooden crafts from the Ore Mountains"
+        ],
+        "access": [
+          "Altmarkt停留所から広場へ。大きなクリスマスピラミッドを見てから、屋台で卓上飾りを選ぶと違いが分かります。",
+          "Start at the Altmarkt tram stop. See the large Christmas pyramid before comparing the tabletop versions at the stalls."
+        ],
+        "note": [
+          "通常10〜21時、12/24は14時まで",
+          "Usually 10:00–21:00, until 14:00 on 24 Dec"
+        ],
+        "official": "https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt",
+        "photo": "/assets/img/events/dresden-christmas-markets-real-20261206.webp",
+        "guide": "events/dresden-striezelmarkt-2026-guide",
+        "oldAnchor": "6-ドレスデン-シュトレンとエルツ山地の木工を訪ねる",
+        "region": "east",
+        "scheduleVenue": 1,
+        "photoAlt": [
+          "ドレスデンのアルトマルクトを埋めるシュトリーツェルマルクトの屋台とツリー",
+          "Stalls and the Christmas tree of Dresden’s Striezelmarkt filling Altmarkt"
+        ]
+      }
+    ],
+    "previousBudgetId": "予算の立て方と-クリスマス後の行き先",
+    "regions": [
+      {
+        "id": "nrw",
+        "name": [
+          "ノルトライン＝ヴェストファーレン州",
+          "North Rhine-Westphalia"
+        ]
+      },
+      {
+        "id": "southwest",
+        "name": [
+          "ヘッセン・南西部",
+          "Hesse and the south-west"
+        ]
+      },
+      {
+        "id": "bavaria",
+        "name": [
+          "バイエルン州",
+          "Bavaria"
+        ]
+      },
+      {
+        "id": "east",
+        "name": [
+          "北部・東部",
+          "North and east"
+        ]
+      }
+    ]
+  },
+  "europe-christmas-markets-2026": {
+    "map": "europe",
+    "markets": [
+      {
+        "id": "paris",
+        "number": 1,
+        "name": [
+          "パリ",
+          "Paris"
+        ],
+        "area": [
+          "フランス",
+          "France"
+        ],
+        "venue": [
+          "チュイルリー庭園",
+          "Tuileries Garden"
+        ],
+        "coordinates": [
+          2.328,
+          48.864
+        ],
+        "dates": [
+          "11-14",
+          "01-03"
+        ],
+        "highlight": [
+          "庭園の観覧車とスケートリンク",
+          "A Ferris wheel and skating in the Tuileries"
+        ],
+        "access": [
+          "ConcordeまたはTuileries駅へ。午後の屋台と、暗くなってからの観覧車を組み合わせられます。",
+          "Use Concorde or Tuileries station. Browse the stalls in the afternoon and ride the wheel after dark."
+        ],
+        "note": [
+          "観覧車・リンクは個別料金",
+          "Separate charges for the wheel and rink"
+        ],
+        "official": "https://parisjetaime.com/evenement/la-magie-de-noel-aux-tuileries-e2680",
+        "photo": "/assets/images/events/christmas-atlas/paris.webp",
+        "guide": "living/paris-weekend-trip",
+        "locationPhoto": true
+      },
+      {
+        "id": "strasbourg",
+        "number": 2,
+        "name": [
+          "ストラスブール",
+          "Strasbourg"
+        ],
+        "area": [
+          "フランス",
+          "France"
+        ],
+        "venue": [
+          "旧市街の8会場",
+          "Eight Old Town markets"
+        ],
+        "coordinates": [
+          7.75,
+          48.583
+        ],
+        "dates": [
+          "11-27",
+          "12-24"
+        ],
+        "highlight": [
+          "木組みの街並みとクレベール広場の大ツリー",
+          "Half-timbered streets and the giant Kléber tree"
+        ],
+        "access": [
+          "中央駅からクレベール広場、大聖堂へ。12/25以降は屋台が閉まり、ツリーの点灯は年始まで続きます。",
+          "Walk from the main station to Place Kléber and the cathedral. From 25 Dec the stalls are closed, while the tree remains lit into January."
+        ],
+        "note": [
+          "12/24は18時閉場",
+          "Closes at 18:00 on 24 Dec"
+        ],
+        "official": "https://noel.strasbourg.eu/en/frequently-asked-questions",
+        "photo": "/assets/images/living/strasbourg-kleber-tree.webp",
+        "guide": "living/strasbourg-weekend-trip",
+        "offset": [
+          5,
+          -19
+        ]
+      },
+      {
+        "id": "reims",
+        "number": 3,
+        "name": [
+          "ランス",
+          "Reims"
+        ],
+        "area": [
+          "フランス",
+          "France"
+        ],
+        "venue": [
+          "Hautes Promenades Jean-Louis Schneiter",
+          "Hautes Promenades Jean-Louis Schneiter"
+        ],
+        "coordinates": [
+          4.026,
+          49.26
+        ],
+        "dates": [
+          "11-25",
+          "12-27"
+        ],
+        "highlight": [
+          "駅近くの並木道と、別に巡れる大聖堂",
+          "A tree-lined market near the station, with the cathedral a separate stop"
+        ],
+        "access": [
+          "Reims駅からPorte de Mars方向へ。大聖堂も見るなら広場名を分けて地図に保存すると歩きやすくなります。",
+          "From Reims station, head towards Porte de Mars. Save separate map pins for the market and cathedral."
+        ],
+        "note": [
+          "駅前のHautes Promenadesで開催",
+          "At Hautes Promenades near the station"
+        ],
+        "official": "https://www.marne.fr/agenda/marche-de-noel-de-reims/",
+        "photo": "/assets/images/events/christmas-atlas/reims.webp"
+      },
+      {
+        "id": "colmar",
+        "number": 4,
+        "name": [
+          "コルマール",
+          "Colmar"
+        ],
+        "area": [
+          "フランス",
+          "France"
+        ],
+        "venue": [
+          "旧市街各所",
+          "Old Town markets"
+        ],
+        "coordinates": [
+          7.358,
+          48.077
+        ],
+        "dates": [
+          "11-23",
+          "12-29"
+        ],
+        "highlight": [
+          "木組みの家と運河の間に点在する屋台",
+          "Stalls set among half-timbered houses and canals"
+        ],
+        "access": [
+          "旧市街ではPlace des DominicainsからPetite Veniseへ。観覧車など一部の催しは屋台と会期が異なります。",
+          "Start at Place des Dominicains and walk to Petite Venise. The Ferris wheel and some events follow separate dates."
+        ],
+        "note": [
+          "一部の催しは1/3まで",
+          "Selected attractions run through 3 Jan"
+        ],
+        "official": "https://noel-colmar.com/en/colmar-the-magic-of-christmas/practical",
+        "photo": "/assets/images/events/christmas-atlas/colmar.webp",
+        "offset": [
+          -27,
+          -2
+        ]
+      },
+      {
+        "id": "salzburg",
+        "number": 5,
+        "name": [
+          "ザルツブルク",
+          "Salzburg"
+        ],
+        "area": [
+          "オーストリア",
+          "Austria"
+        ],
+        "venue": [
+          "Domplatz・Residenzplatz",
+          "Domplatz and Residenzplatz"
+        ],
+        "coordinates": [
+          13.046,
+          47.798
+        ],
+        "dates": [
+          "11-19",
+          "01-01"
+        ],
+        "highlight": [
+          "大聖堂前の市と合唱・管楽器の演奏",
+          "Cathedral stalls, choirs and brass music"
+        ],
+        "access": [
+          "旧市街側の橋を渡って大聖堂へ。食事と買い物を両方するなら、大みそかは屋台の種類別の閉店時刻に注意。",
+          "Cross into the Old Town and head for the cathedral. On New Year’s Eve, retail and food stalls have different closing times."
+        ],
+        "note": [
+          "12/25・26と1/1は11〜18時",
+          "11:00–18:00 on 25–26 Dec and 1 Jan"
+        ],
+        "official": "https://www.salzburg.info/de/salzburg/advent-stille-nacht/salzburger-christkindlmarkt",
+        "photo": "/assets/images/events/christmas-atlas/salzburg.webp"
+      },
+      {
+        "id": "vienna",
+        "number": 6,
+        "name": [
+          "ウィーン",
+          "Vienna"
+        ],
+        "area": [
+          "オーストリア",
+          "Austria"
+        ],
+        "venue": [
+          "Rathausplatz",
+          "Rathausplatz"
+        ],
+        "coordinates": [
+          16.357,
+          48.211
+        ],
+        "dates": [
+          "11-13",
+          "12-26"
+        ],
+        "highlight": [
+          "ライトアップした市庁舎と公園のスケート",
+          "Illuminated city hall and skating in the park"
+        ],
+        "access": [
+          "RathausまたはSchottentorから市庁舎前へ。滑りたい日は主催者のリンク営業と券種も確認してください。",
+          "Walk from Rathaus or Schottentor. Check the organiser’s skating hours and tickets if you plan to skate."
+        ],
+        "note": [
+          "市庁舎前の会期。他会場は別日程",
+          "City hall market dates. Other venues differ"
+        ],
+        "official": "https://www.christkindlmarkt.at/en/your-visit/",
+        "photo": "/assets/images/events/christmas-atlas/vienna.webp"
+      },
+      {
+        "id": "prague",
+        "number": 7,
+        "name": [
+          "プラハ",
+          "Prague"
+        ],
+        "area": [
+          "チェコ",
+          "Czechia"
+        ],
+        "venue": [
+          "Old Town Square",
+          "Old Town Square"
+        ],
+        "coordinates": [
+          14.421,
+          50.087
+        ],
+        "dates": [
+          "11-28",
+          "01-06"
+        ],
+        "highlight": [
+          "旧市街広場の大ツリーと天文時計",
+          "The Old Town tree and astronomical clock"
+        ],
+        "access": [
+          "Staroměstská駅から広場へ。ヴァーツラフ広場にも足を延ばせます。",
+          "Walk from Staroměstská to the main square, then continue to the market on Wenceslas Square."
+        ],
+        "note": [
+          "旧市街広場・ヴァーツラフ広場は1/6まで",
+          "Both Old Town and Wenceslas squares run through 6 Jan"
+        ],
+        "official": "https://prague.eu/en/christmas-markets",
+        "photo": "/assets/images/events/christmas-atlas/prague.webp",
+        "guide": "living/prague-weekend-trip"
+      },
+      {
+        "id": "krumlov",
+        "number": 8,
+        "name": [
+          "チェスキー・クルムロフ",
+          "Český Krumlov"
+        ],
+        "area": [
+          "チェコ",
+          "Czechia"
+        ],
+        "venue": [
+          "Svornosti広場・Široká通り",
+          "Svornosti Square and Široká Street"
+        ],
+        "coordinates": [
+          14.315,
+          48.811
+        ],
+        "dates": [
+          "11-21",
+          "01-03"
+        ],
+        "highlight": [
+          "小さな旧市街の広場で楽しむアドベント",
+          "An Advent market in a compact Old Town"
+        ],
+        "access": [
+          "先にSvornosti広場へ。Široká通り側は11/27から。近郊からの日帰りは帰りのバスを先に確認します。",
+          "Start at Svornosti Square. The Široká Street market opens 27 Nov. Check return buses first if visiting for the day."
+        ],
+        "note": [
+          "日ごとの催しは市のカレンダーへ",
+          "See the town calendar for daily events"
+        ],
+        "official": "https://www.ckrumlov.info/en/events-18086-christmas-market-2026/",
+        "photo": "/assets/images/events/christmas-atlas/krumlov.webp",
+        "locationPhoto": true
+      },
+      {
+        "id": "valkenburg",
+        "number": 9,
+        "name": [
+          "ファルケンブルフ",
+          "Valkenburg"
+        ],
+        "area": [
+          "オランダ",
+          "Netherlands"
+        ],
+        "venue": [
+          "Gemeentegrot（市営洞窟）",
+          "Gemeentegrot municipal cave"
+        ],
+        "coordinates": [
+          5.828,
+          50.862
+        ],
+        "dates": [
+          "11-13",
+          "12-30"
+        ],
+        "highlight": [
+          "石灰岩の洞窟を歩いて屋台を巡る",
+          "Walk through limestone tunnels lined with stalls"
+        ],
+        "access": [
+          "Valkenburg駅から中心部を経由して洞窟へ。別会場のFluweelengrotは券・日程が異なります。",
+          "From Valkenburg station, walk through the centre to the cave. The separate Fluweelengrot has its own tickets and dates."
+        ],
+        "note": [
+          "有料。日時・券種を確認",
+          "Paid admission. Check ticket types and times"
+        ],
+        "official": "https://www.kerstmarktgemeentegrot.nl/en/information/information/",
+        "photo": "/assets/images/events/christmas-atlas/valkenburg.webp",
+        "guide": "events/nrw-christmas-market-day-trips-2026",
+        "guideFragment": "ファルケンブルフ-オランダ-石灰岩の洞窟の中に広がる市",
+        "offset": [
+          21,
+          -22
+        ]
+      },
+      {
+        "id": "maastricht",
+        "number": 10,
+        "name": [
+          "マーストリヒト",
+          "Maastricht"
+        ],
+        "area": [
+          "オランダ",
+          "Netherlands"
+        ],
+        "venue": [
+          "Vrijthof",
+          "Vrijthof"
+        ],
+        "coordinates": [
+          5.688,
+          50.849
+        ],
+        "dates": [
+          "11-27",
+          "12-27"
+        ],
+        "highlight": [
+          "広場ひとつで観覧車・スケート・買い物",
+          "A Ferris wheel, ice rink and stalls in one square"
+        ],
+        "access": [
+          "Maastricht駅からマース川を渡ってVrijthofへ。ベビーカー連れでも移動を短くしやすい会場です。",
+          "Cross the Meuse from Maastricht station to Vrijthof. With a pushchair, you can keep the visit to one square."
+        ],
+        "note": [
+          "12/24・25は18時まで。乗り物は別料金",
+          "Until 18:00 on 24–25 Dec. Rides cost extra"
+        ],
+        "official": "https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek",
+        "photo": "/assets/images/living/maastricht-vrijthof-market.webp",
+        "guide": "living/europe-christmas-cities-from-nrw",
+        "guideFragment": "マーストリヒト-広場ひとつで観覧車も買い物も",
+        "offset": [
+          21,
+          18
+        ]
+      },
+      {
+        "id": "antwerp",
+        "number": 11,
+        "name": [
+          "アントワープ",
+          "Antwerp"
+        ],
+        "area": [
+          "ベルギー",
+          "Belgium"
+        ],
+        "venue": [
+          "Grote Markt・Groenplaats周辺",
+          "Grote Markt and Groenplaats"
+        ],
+        "coordinates": [
+          4.4,
+          51.221
+        ],
+        "dates": [
+          "12-04",
+          "01-03"
+        ],
+        "highlight": [
+          "大聖堂とギルドハウスに囲まれた旧市街",
+          "A cathedral and guildhouses around the Old Town markets"
+        ],
+        "access": [
+          "中央駅から旧市街のGrote Marktへ。帰りにGroenplaatsにも寄れます。",
+          "Head from Antwerpen-Centraal to Grote Markt. Add Groenplaats on the way back."
+        ],
+        "note": [
+          "複数会場。営業時間は会場別",
+          "Multiple venues with different hours"
+        ],
+        "official": "https://www.winterinantwerpen.be/en/frequently-asked-questions",
+        "photo": "/assets/images/events/christmas-atlas/antwerp.webp",
+        "offset": [
+          0,
+          -33
+        ]
+      },
+      {
+        "id": "brussels",
+        "number": 12,
+        "name": [
+          "ブリュッセル",
+          "Brussels"
+        ],
+        "area": [
+          "ベルギー",
+          "Belgium"
+        ],
+        "venue": [
+          "Grand-Place・中心街のWinter Wonders",
+          "Winter Wonders at Grand-Place and in the city centre"
+        ],
+        "coordinates": [
+          4.352,
+          50.847
+        ],
+        "dates": [
+          "11-27",
+          "01-03"
+        ],
+        "highlight": [
+          "グランプラスの光の演出とサント・カトリーヌ周辺の屋台",
+          "Grand-Place light show and stalls around Sainte-Catherine"
+        ],
+        "access": [
+          "Brussel-Centraal駅からグランプラスに入り、Bourseを経て屋台へ。",
+          "From Brussels Central, start at Grand-Place and walk via Bourse to the stalls."
+        ],
+        "note": [
+          "会場によって終了日・時間が異なる",
+          "Closing dates and times vary by venue"
+        ],
+        "official": "https://www.winterwonders.be/en/practical-info",
+        "photo": "/assets/images/events/christmas-atlas/brussels.webp",
+        "guide": "living/brussels-weekend-trip",
+        "offset": [
+          10,
+          19
+        ]
+      },
+      {
+        "id": "bruges",
+        "number": 13,
+        "name": [
+          "ブルージュ",
+          "Bruges"
+        ],
+        "area": [
+          "ベルギー",
+          "Belgium"
+        ],
+        "venue": [
+          "Markt・Simon Stevinplein",
+          "Markt and Simon Stevinplein"
+        ],
+        "coordinates": [
+          3.225,
+          51.208
+        ],
+        "dates": [
+          "11-20",
+          "01-03"
+        ],
+        "highlight": [
+          "鐘楼の下の屋台と、屋根付きスケートリンク",
+          "Stalls below the belfry and a covered ice rink"
+        ],
+        "access": [
+          "Brugge駅からKoning Albert I-parkのリンク経由で広場へ。屋台とリンクは1/3まで。",
+          "Walk from Brugge station via the rink in Koning Albert I-park. The stalls and rink run through 3 Jan."
+        ],
+        "note": [
+          "冬のライトアップとは終了日が異なる",
+          "The winter light trail has a separate end date"
+        ],
+        "official": "https://www.visitbruges.be/en/winter-glow/christmas-markets",
+        "photo": "/assets/img/living/europe-christmas-cities-from-nrw.webp",
+        "guide": "living/europe-christmas-cities-from-nrw",
+        "guideFragment": "ブルージュ-石畳の広場-運河とスケートを年明けまで",
+        "offset": [
+          -19,
+          -6
+        ]
+      },
+      {
+        "id": "bern",
+        "number": 14,
+        "name": [
+          "ベルン",
+          "Bern"
+        ],
+        "area": [
+          "スイス",
+          "Switzerland"
+        ],
+        "venue": [
+          "Waisenhausplatz",
+          "Waisenhausplatz"
+        ],
+        "coordinates": [
+          7.445,
+          46.949
+        ],
+        "dates": [
+          "11-27",
+          "12-24"
+        ],
+        "highlight": [
+          "旧市街の屋台と、市を分けて巡る工芸品",
+          "Old Town stalls, with a second market for crafts"
+        ],
+        "access": [
+          "Bern駅からWaisenhausplatzへ。工芸品を見たいならMünsterplatzにも足を延ばしましょう。",
+          "Walk from Bern station to Waisenhausplatz. Add Münsterplatz for its crafts market."
+        ],
+        "note": [
+          "同じ広場で12/28から歳末市、1/4から新年市",
+          "The same square hosts a year-end market from 28 Dec and a New Year market from 4 Jan"
+        ],
+        "official": "https://www.bern.ch/themen/freizeit-und-sport/markte/weihnachtsmarkt",
+        "photo": "/assets/images/events/christmas-atlas/bern.webp",
+        "locationPhoto": true,
+        "offset": [
+          -22,
+          -1
+        ]
+      },
+      {
+        "id": "montreux",
+        "number": 15,
+        "name": [
+          "モントルー",
+          "Montreux"
+        ],
+        "area": [
+          "スイス",
+          "Switzerland"
+        ],
+        "venue": [
+          "レマン湖畔の遊歩道",
+          "Lake Geneva promenade"
+        ],
+        "coordinates": [
+          6.909,
+          46.432
+        ],
+        "dates": [
+          "11-20",
+          "12-24"
+        ],
+        "highlight": [
+          "レマン湖を背景に屋台と空飛ぶサンタ",
+          "Lakeside chalets and a flying Santa"
+        ],
+        "access": [
+          "Montreux駅から湖畔へ下り、屋台が並ぶ遊歩道を散策。サンタの飛行は時間に合わせて見に行けます。",
+          "Walk downhill from Montreux station to the lakeside chalets. Check the schedule if you want to see Santa fly."
+        ],
+        "note": [
+          "湖畔の市は12/24まで",
+          "Lakeside market through 24 Dec"
+        ],
+        "official": "https://www.montreuxriviera.com/fr/E1141",
+        "photo": "/assets/images/events/christmas-atlas/montreux.webp",
+        "offset": [
+          -20,
+          19
+        ]
+      },
+      {
+        "id": "basel",
+        "number": 16,
+        "name": [
+          "バーゼル",
+          "Basel"
+        ],
+        "area": [
+          "スイス",
+          "Switzerland"
+        ],
+        "venue": [
+          "Barfüsserplatz・Münsterplatz",
+          "Barfüsserplatz and Münsterplatz"
+        ],
+        "coordinates": [
+          7.589,
+          47.554
+        ],
+        "dates": [
+          "11-26",
+          "12-23"
+        ],
+        "highlight": [
+          "旧市街の二つの広場を結ぶ屋台巡り",
+          "Two market squares connected by an Old Town walk"
+        ],
+        "access": [
+          "Basel SBB駅からBarfüsserplatzへ向かい、大聖堂前へ。ライン川の散歩も組み合わせられます。",
+          "Head from Basel SBB to Barfüsserplatz and the cathedral square, then add a walk by the Rhine."
+        ],
+        "note": [
+          "通常11〜20時30分",
+          "Usually 11:00–20:30"
+        ],
+        "official": "https://www.basel.com/en/visit-basel/events/christmas/christmas-market",
+        "photo": "/assets/images/events/christmas-atlas/basel.webp",
+        "offset": [
+          24,
+          -11
+        ]
+      },
+      {
+        "id": "lucerne",
+        "number": 17,
+        "name": [
+          "ルツェルン",
+          "Lucerne"
+        ],
+        "area": [
+          "スイス",
+          "Switzerland"
+        ],
+        "venue": [
+          "Franziskanerplatz",
+          "Franziskanerplatz"
+        ],
+        "coordinates": [
+          8.302,
+          47.05
+        ],
+        "dates": [
+          "12-03",
+          "12-21"
+        ],
+        "highlight": [
+          "旧市街の広場の手仕事と温かい屋台料理",
+          "Crafts and hot food in an Old Town square"
+        ],
+        "access": [
+          "Luzern駅からカペル橋周辺を経て広場へ。湖畔の散歩と同じ日に回れます。",
+          "Walk from Luzern station via the Chapel Bridge area. Combine the market with a lakeside stroll."
+        ],
+        "note": [
+          "物販11〜20時、飲食21時まで。最終日19時まで",
+          "Shops 11:00–20:00, food until 21:00. Final day until 19:00"
+        ],
+        "official": "https://www.weihnachtsmarkt-luzern.com/datum-und-zeit",
+        "photo": "/assets/images/events/christmas-atlas/lucerne.webp",
+        "locationPhoto": true,
+        "offset": [
+          21,
+          14
+        ]
+      },
+      {
+        "id": "helsinki",
+        "number": 18,
+        "name": [
+          "ヘルシンキ",
+          "Helsinki"
+        ],
+        "area": [
+          "フィンランド",
+          "Finland"
+        ],
+        "venue": [
+          "元老院広場・Senate Square",
+          "Senate Square"
+        ],
+        "coordinates": [
+          24.952,
+          60.169
+        ],
+        "dates": [
+          "11-27",
+          "12-22"
+        ],
+        "highlight": [
+          "白い大聖堂の前で北欧の工芸を選ぶ",
+          "Nordic crafts below the white cathedral"
+        ],
+        "access": [
+          "中央駅から元老院広場まで歩けます。寒い日は大聖堂前の屋台と近隣の屋内休憩を組み合わせて。",
+          "Walk from the main station to Senate Square. On a cold day, combine the stalls with an indoor break nearby."
+        ],
+        "note": [
+          "月〜木・日11〜19時、金・土20時まで",
+          "Mon–Thu and Sun 11:00–19:00, Fri–Sat until 20:00"
+        ],
+        "official": "https://tuomaanmarkkinat.fi/en/",
+        "photo": "/assets/images/events/christmas-atlas/helsinki.webp"
+      },
+      {
+        "id": "copenhagen",
+        "number": 19,
+        "name": [
+          "コペンハーゲン",
+          "Copenhagen"
+        ],
+        "area": [
+          "デンマーク",
+          "Denmark"
+        ],
+        "venue": [
+          "チボリ公園",
+          "Tivoli Gardens"
+        ],
+        "coordinates": [
+          12.568,
+          55.673
+        ],
+        "dates": [
+          "11-13",
+          "01-03"
+        ],
+        "highlight": [
+          "遊園地のイルミネーションと冬の屋台",
+          "Amusement park lights and winter stalls"
+        ],
+        "access": [
+          "København H駅の向かい側が入口。入園券と乗り物券を分けて確認しておくと当日選びやすくなります。",
+          "The entrance is opposite København H. Check park admission and ride tickets separately."
+        ],
+        "note": [
+          "入園有料。乗り物は券種により別",
+          "Paid entry, with rides covered by some ticket types"
+        ],
+        "official": "https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli",
+        "photo": "/assets/images/events/christmas-atlas/copenhagen.webp",
+        "guide": "living/copenhagen-weekend-trip"
+      },
+      {
+        "id": "budapest",
+        "number": 20,
+        "name": [
+          "ブダペスト",
+          "Budapest"
+        ],
+        "area": [
+          "ハンガリー",
+          "Hungary"
+        ],
+        "venue": [
+          "聖イシュトヴァーン大聖堂前・Advent Bazilika",
+          "Advent Bazilika at St Stephen’s Basilica"
+        ],
+        "coordinates": [
+          19.054,
+          47.5
+        ],
+        "dates": [
+          "11-13",
+          "01-01"
+        ],
+        "highlight": [
+          "大聖堂前の光の演出を夜に楽しむ",
+          "Evening lights on St Stephen’s Basilica"
+        ],
+        "access": [
+          "Bajcsy-Zsilinszky út駅から広場へ。ヴェレシュマルティ広場を回る場合は会期を別に確認してください。",
+          "Walk from Bajcsy-Zsilinszky út to the basilica. Check separate dates if adding Vörösmarty Square."
+        ],
+        "note": [
+          "祝日は短縮営業。1/1は11〜18時",
+          "Reduced holiday hours. 11:00–18:00 on 1 Jan"
+        ],
+        "official": "https://adventbazilika.hu/en/contact",
+        "photo": "/assets/images/events/christmas-atlas/budapest.webp",
+        "locationPhoto": true
+      }
+    ]
+  }
+}

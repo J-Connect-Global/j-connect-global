@@ -745,5 +745,4 @@ assert.equal(normalizedReplies.length,1);
 assert.deepEqual(Object.keys(normalizedReplies[0]).sort(),['id','post_id','nickname','body','reply_to','published_at','is_post_author','number','deleted','reply_to_number'].sort());
 assertNoPrivateFields(normalizedReplies);
 assert.equal(normalizePublicReplies([replyDto],'question-safe','譲ります').length,1);
-const tombstone = normalizePublicReplies([{...replyDto,number:3,deleted:true,body:'',nickname:'削除済み'}],'question-safe','友達募集')[0];
-assert.equal(tombstone.number,3);assert.equal(tombstone.body,'');assert.equal(tombstone.deleted,true);
+assert.deepEqual(normalizePublicReplies([{...replyDto,number:3,deleted:true,body:'',nickname:'削除済み'}],'question-safe','友達募集'),[]);

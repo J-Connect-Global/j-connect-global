@@ -7,9 +7,9 @@ summary: "ドイツでクリスマス・年末年始に急病になったとき�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
-last_verified: "2026-11-29"
-next_review: "2026-12-15"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/christmas-holiday-medical-care-germany/"
 article_standard: "2026-11"
 tags: ["クリスマス", "急病", "救急", "116117", "112", "薬局", "小児科", "休日診療"]
@@ -27,6 +27,8 @@ official_sources:
     url: "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
   - title: "北ライン法定健康保険医協会：デュッセルドルフの当番診療"
     url: "https://patienten.kvno.de/service/notdienst/duesseldorf"
+  - title: "北ライン法定健康保険医協会：2026/27年末年始のオンライン診療"
+    url: "https://patienten.kvno.de/service/notdienst"
   - title: "連邦公的健康情報：子どもが医師の診察を必要とする場合"
     url: "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/"
   - title: "連邦薬剤師会データ：当番薬局検索"
@@ -40,6 +42,8 @@ official_sources:
 ドイツでクリスマス休暇中に突然体調を崩すと、普段の診療所が閉まっていて行き先に迷うことがあります。この記事は、家族や子どもの急病に備えて、緊急通報、休日診療、当番薬局をどの順番で利用するかをまとめたものです。症状の判断や治療は医療従事者に相談してください。
 
 ## まず結論
+
+**112と116117、どちらに電話する？**
 
 **命に関わる、または重い後遺症のおそれがあるときは、すぐに112へ。** 呼吸が苦しい、意識がない、突然の麻痺・言葉が出にくい、強い胸痛、大量出血などの場合、記事の続きを読むために通報を遅らせないでください。
 
@@ -92,6 +96,8 @@ official_sources:
 全国の時間外診療所は[116117の公式サイト](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php)から検索できます。現在地の郵便番号を用意し、成人用か小児用かを確認してください。
 
 北ライン法定健康保険医協会（KV Nordrhein）の[デュッセルドルフ公式案内](https://patienten.kvno.de/service/notdienst/duesseldorf)では、成人と小児の当番診療所（Düsseldorf-Unterbilk）の通常の祝日等の開設時間を9〜23時と掲載しています。24日・31日も同じ時間帯の案内があります。ここは休日の診療所を探すための公的な掲載例です。当日の変更と適切な受診先は、出発前に公式案内または116117で確認してください。
+
+**2026年12月23日〜2027年1月3日の追加選択肢**として、KV Nordrheinは成人・小児向けのオンライン初期評価とビデオ診療を毎日9〜21時に拡大しています。[116117 Nordrheinのデジタル窓口](https://www.116117-nordrhein.de/)で症状と居住地を入力し、ビデオ診療が適するか判定を受けます。カメラ越しの診療が向かない場合は別の受診先が案内されます。待機中に状態が大きく悪化した場合は112へ連絡してください。
 
 | 公式検索先 | 確認内容 |
 | --- | --- |
@@ -155,10 +161,11 @@ official_sources:
 
 ## 公式情報・参考ソース
 
-- [連邦保健省の健康情報：緊急連絡先](https://gesund.bund.de/notfallnummern)（2026年11月29日確認）
-- [連邦保健省の健康情報：緊急通報と救急外来](https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/notfaelle/notruf-und-notaufnahme)（2026年11月29日確認）
-- [法定健康保険医協会：時間外診療116117](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php)（2026年11月29日確認）
-- [北ライン法定健康保険医協会：デュッセルドルフの当番診療](https://patienten.kvno.de/service/notdienst/duesseldorf)（2026年11月29日確認）
+- [連邦保健省の健康情報：緊急連絡先](https://gesund.bund.de/notfallnummern)（2026年12月15日確認）
+- [連邦保健省の健康情報：緊急通報と救急外来](https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/notfaelle/notruf-und-notaufnahme)（2026年12月15日確認）
+- [法定健康保険医協会：時間外診療116117](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php)（2026年12月15日確認）
+- [北ライン法定健康保険医協会：デュッセルドルフの当番診療](https://patienten.kvno.de/service/notdienst/duesseldorf)（2026年12月15日確認）
+- [北ライン法定健康保険医協会：2026/27年末年始のオンライン診療](https://patienten.kvno.de/service/notdienst)（2026年12月15日確認）
 - [連邦公的健康情報：子どもが医師の診察を必要とする場合](https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/)（2026年11月29日確認）
 - [連邦薬剤師会データ：当番薬局検索](https://www.aponet.de/notdienstsuche)（2026年11月29日確認）
 - [連邦保健省の健康情報：電子処方箋](https://gesund.bund.de/das-e-rezept)（2026年11月29日確認）

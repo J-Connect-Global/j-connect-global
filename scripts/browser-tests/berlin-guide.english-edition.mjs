@@ -27,7 +27,7 @@ const legacySectionTargets = [
 ];
 
 async function openGuide(page, edition) {
-  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.addInitScript(() =>  window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
   installRuntimeDiagnostics(page);
   const response = await page.goto(`/germany/${edition}/events/${slug}/`);
   expect(response.ok()).toBe(true);
@@ -116,7 +116,7 @@ for (const edition of ['ja', 'en']) {
     await expect(heroCredit.locator('a').first()).toHaveAttribute('href', heroSource);
     await expect(heroCredit.locator('a').last()).toHaveAttribute('href', 'https://creativecommons.org/publicdomain/zero/1.0/');
 
-    const headings = article.locator('h2.venue-heading');
+    const headings = article.locator('h3.venue-heading');
     await expect(headings).toHaveCount(5);
     const photoSources = [];
     for (const [index, [name, query]] of venues.entries()) {
@@ -129,7 +129,7 @@ for (const edition of ['ja', 'en']) {
         return Number.parseFloat(style.borderLeftWidth) >= 3 && style.borderLeftStyle !== 'none'
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Numbered venue headings should keep their accent and pale background').toBe(true);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
       await expect(figure).toHaveClass(/article-inline-figure/);
       await expect(figure.locator('img')).toHaveCount(1);
       await expect(figure.locator('img')).toHaveAttribute('alt', /\S/);
@@ -158,12 +158,13 @@ for (const edition of ['ja', 'en']) {
       await expect(mapLink).toBeFocused();
     }
     expect(new Set(photoSources).size, 'Each venue needs its own photograph').toBe(5);
-    const timetableRows = article.locator('table').first().locator('tbody tr');
+    const timetableRows = article.locator('table.market-city-hours tbody tr');
     await expect(timetableRows).toHaveCount(5);
     if (edition === 'en') {
-      await expect(timetableRows.locator('td[data-label="Dates"]')).toHaveText([
-        '23 Nov–31 Dec', '23 Nov–27 Dec', '23 Nov 2026–3 Jan 2027',
-        '13 Nov 2026–1 Jan 2027', '23 Nov–22 Dec',
+      await expect(timetableRows.locator('td:nth-child(2) time')).toHaveText([
+        '2026-11-23', '2026-12-31', '2026-11-23', '2026-12-27',
+        '2026-11-23', '2027-01-03', '2026-11-13', '2027-01-01',
+        '2026-11-23', '2026-12-22'
       ]);
       await expect(article.locator('td[data-label="Date of visit"]')).toHaveText([
         '23 Dec', '24 Dec', '25–27 Dec', '28–30 Dec', '31 Dec', '1 Jan 2027', '2–3 Jan',
@@ -191,45 +192,18 @@ for (const edition of ['ja', 'en']) {
       await expect(alias).toHaveClass('article-anchor-alias');
       await expect(alias).toHaveAttribute('aria-hidden', 'true');
       await expect(alias).toBeEmpty();
-      await expect(alias.locator('xpath=ancestor::h2[1]')).toHaveAttribute('id', currentId);
+      await expect(alias.locator('xpath=ancestor::*[self::h2 or self::h3][1]')).toHaveAttribute('id', currentId);
     }
 
-    const foodTable = article.locator('table.article-illustrated-table');
+    const foodTable = article.locator('.cologne-food-grid:not(.cologne-local-food-grid)');
     await expect(foodTable).toHaveCount(1);
-    await expect(foodTable.locator('thead th')).toHaveCount(4);
-    if (edition === 'ja') await expect(foodTable.locator('thead th')).toHaveText(['イラスト', 'ドイツ語名', '日本語名', 'ひとこと']);
-    const foodRows = foodTable.locator('tbody tr');
-    await expect(foodRows).toHaveCount(5);
-    for (const row of await foodRows.all()) {
-      const cells = row.locator('td');
-      await expect(cells).toHaveCount(4);
-      await expect(cells.nth(0).locator('img')).toHaveCount(1);
-      await expect(cells.nth(0).locator('img')).toHaveAttribute('alt', /\S/);
-      await expect(cells.nth(1).locator('[lang="de"]')).toHaveCount(1);
-      await expect(cells.nth(2)).not.toBeEmpty();
-      await expect(cells.nth(3)).not.toBeEmpty();
-    }
-    const note = foodTable.locator('caption.article-illustrated-table-note');
-    await expect(note).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
-    await expect(note).toHaveCSS('caption-side', 'bottom');
-    await expect(foodTable.locator('tbody')).not.toContainText(/€|\bEUR\b|ユーロ|\bAI\b/i);
-    expect(await foodTable.evaluate(table => table.querySelector('caption').getBoundingClientRect().top
-      >= [...table.querySelectorAll('tbody tr')].at(-1).getBoundingClientRect().bottom - 1)).toBe(true);
-    if (page.viewportSize().width <= 640) {
-      for (const row of await foodRows.all()) {
-        expect(await row.evaluate(node => {
-          const image = node.querySelector('td').getBoundingClientRect();
-          const name = node.querySelectorAll('td')[1].getBoundingClientRect();
-          const description = node.querySelectorAll('td')[3].getBoundingClientRect();
-          return image.right <= name.left && name.top <= description.top && description.right <= innerWidth;
-        }), 'Mobile food rows must put readable names and descriptions beside the image').toBe(true);
-      }
-    }
+    await expect(foodTable.locator('.cologne-food-card')).toHaveCount(5);
+    await expect(article.locator('#cologne-food-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : /Food illustrations:/);
     const phrasesUrl = `/germany/${edition}/learn-german/christmas-market-phrases/`;
     await expect(article.locator(`a[href="${phrasesUrl}"]`)).not.toHaveCount(0);
     expect((await page.request.get(phrasesUrl)).ok()).toBe(true);
     if (edition === 'en') await expect(article).not.toContainText(/[ぁ-ゟ゠-ヿ一-鿿]/u);
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await image.evaluate(async node => { await node.decode(); });
@@ -251,8 +225,8 @@ for (const edition of ['ja', 'en']) {
     const mapAsset = `/assets/images/events/berlin-christmas-market-3d-winter-${edition}-20261206.webp`;
     const targets = [
       page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`),
-      page.locator('h2.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
-      page.locator('table.article-illustrated-table a.article-inline-image-zoom').first()
+      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom'),
+      page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first()
     ];
     const dialog = page.locator('#jc-article-image-dialog');
     for (const [index, target] of targets.entries()) {

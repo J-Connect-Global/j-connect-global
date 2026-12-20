@@ -1,19 +1,16 @@
-const phraseCards = Array.from(document.querySelectorAll("[data-learn-article-card]"));
+const phraseGrid = document.getElementById("learningArticleGrid");
+const phraseCards = Array.from(phraseGrid?.querySelectorAll("[data-learn-article-card]") || []);
 const phraseSearchInput = document.getElementById("articleSearch");
 const phraseFilterFields = ["situation", "goal", "level", "skill"];
-const sceneFilter = document.querySelector(".scene-filter");
-const sceneControls = Array.from(sceneFilter?.querySelectorAll("select") || []);
+const sceneFilter = document.querySelector("[data-phrase-search]");
+const learningControls = Array.from(document.querySelectorAll("[data-phrase-options] select"));
+const phrasePeriod = document.getElementById("phrasePeriodFilter");
 const sceneGrid = document.getElementById("scene-cards");
 const featuredSceneCards = Array.from(sceneGrid?.querySelectorAll(".scene-card") || []);
-const phraseFilterButtons = Array.from(document.querySelectorAll("[data-article-filter]"));
 const phraseFilterStatus = document.getElementById("articleFilterStatus");
 const phraseFilterReset = document.getElementById("articleFilterReset");
 const phraseEmpty = document.getElementById("articleEmpty");
-const phraseEmptyActions = Array.from(document.querySelectorAll("[data-empty-command]"));
 const selectedFilterChips = document.getElementById("selectedFilterChips");
-const learnFilterToggle = document.getElementById("learnFilterToggle");
-const learnFilterPanel = document.getElementById("learnFilterPanel");
-const learnFilterGroups = Array.from(document.querySelectorAll("[data-filter-group]"));
 const learnViewToggles = Array.from(document.querySelectorAll("[data-learn-view-toggle]"));
 
 const resourceCards = Array.from(document.querySelectorAll("[data-resource-article-card]"));
@@ -103,15 +100,19 @@ function hydratePhraseFiltersFromUrl() {
   }
   phraseFilterState.query = (params.get("article_q") || "").trim().toLowerCase();
   if (phraseSearchInput) phraseSearchInput.value = phraseFilterState.query;
+  if (phrasePeriod) {
+    const requestedPeriod = params.get("period");
+    phrasePeriod.value = [...phrasePeriod.options].some(option => option.value === requestedPeriod) ? requestedPeriod : "all";
+  }
   applyPhraseFilters({ updateUrl: false });
 }
 
 function getPhraseFilterState() {
   phraseFilterState.query = (phraseSearchInput?.value || "").trim().toLowerCase();
-  return { ...phraseFilterState };
+  return { ...phraseFilterState, period: phrasePeriod?.value || "all" };
 }
 
-function applyPhraseFilters({ updateUrl = true, scroll = false } = {}) {
+function applyPhraseFilters({ updateUrl = true } = {}) {
   if (!phraseCards.length) return;
   const state = getPhraseFilterState();
   let visibleCount = 0;
@@ -124,13 +125,14 @@ function applyPhraseFilters({ updateUrl = true, scroll = false } = {}) {
 
   updatePhraseFilterState(state, visibleCount);
   if (updateUrl) updatePhraseUrl(state);
-  if (scroll) document.getElementById("phrase-library")?.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function phraseMatches(card, state) {
-  const searchText = String(card.dataset.search || "").toLowerCase();
+  const searchText = String(card.dataset.search || "").normalize("NFKC").toLowerCase();
+  const keywords = state.query.normalize("NFKC").split(/\s+/).filter(Boolean);
   return (
-    (!state.query || searchText.includes(state.query)) &&
+    keywords.every(word => searchText.includes(word)) &&
+    window.JConnectListViews.matchesPeriod(card.querySelector("time")?.dateTime, state.period) &&
     matchesFilterValue(card.dataset.situation, state.situation) &&
     matchesFilterValue(card.dataset.goal, state.goal) &&
     matchesFilterValue(card.dataset.level, state.level) &&
@@ -139,27 +141,18 @@ function phraseMatches(card, state) {
 }
 
 function updatePhraseFilterState(state, visibleCount) {
-  const hasActiveFilter = hasActiveFilterState(state, phraseFilterFields);
+  const hasActiveFilter = state.period !== "all" || hasActiveFilterState(state, phraseFilterFields);
 
   if (phraseFilterStatus) {
-    phraseFilterStatus.textContent = hasActiveFilter
-      ? `${phraseCards.length} in total, ${visibleCount} shown.`
-      : `Showing all ${phraseCards.length} articles.`;
+    phraseFilterStatus.textContent = window.JConnectListViews.resultCount(phraseCards.length, visibleCount);
   }
 
-  for (const control of sceneControls) control.value = state[control.name] || "all";
+  for (const control of learningControls) control.value = state[control.name] || "all";
   updateSceneCards(hasActiveFilter);
   renderSelectedFilterChips(state);
+  phraseGrid.hidden = visibleCount === 0;
   if (phraseEmpty) phraseEmpty.hidden = visibleCount !== 0;
   if (phraseFilterReset) phraseFilterReset.disabled = !hasActiveFilter;
-
-  for (const button of phraseFilterButtons) {
-    const field = button.dataset.articleFilter;
-    const value = button.dataset.filterValue || "all";
-    const active = field && sameFilterValue(state[field], value);
-    button.classList.toggle("is-active", active);
-    button.setAttribute("aria-pressed", active ? "true" : "false");
-  }
 }
 
 function updateSceneCards(hasActiveFilter) {
@@ -177,15 +170,15 @@ function updateSceneCards(hasActiveFilter) {
     return;
   }
   const sorted = [
-    ...featuredSceneCards.map(scene => visibleCards.find(card => card.href === scene.href)).filter(Boolean),
+    ...featuredSceneCards.map(scene => visibleCards.find(card => card.querySelector("a").href === scene.href)).filter(Boolean),
     ...visibleCards
   ];
   const result = [...new Set(sorted)].map(card => {
-    const featured = featuredSceneCards.find(scene => scene.href === card.href);
+    const featured = featuredSceneCards.find(scene => scene.href === card.querySelector("a").href);
     if (featured) return featured;
     const link = document.createElement("a");
     link.className = "scene-card";
-    link.href = card.href;
+    link.href = card.querySelector("a").href;
     const image = card.querySelector("img");
     const media = document.createElement("div");
     media.className = "scene-photo";
@@ -213,14 +206,9 @@ function updatePhraseUrl(state) {
     if (state[key] && state[key] !== "all") url.searchParams.set(key, state[key]);
   }
   if (state.query) url.searchParams.set("article_q", state.query);
-  window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
-}
-
-function setPhraseFilter(field, value) {
-  if (!phraseFilterFields.includes(field)) return;
-  const normalizedValue = normalizeFilterValue(field, value, phraseFilterLabels);
-  phraseFilterState[field] = sameFilterValue(phraseFilterState[field], normalizedValue) ? "all" : normalizedValue;
-  applyPhraseFilters({ scroll: true });
+  if (state.period === "all") url.searchParams.delete("period");
+  else url.searchParams.set("period", state.period);
+  window.history.replaceState(window.history.state, "", url);
 }
 
 function removePhraseFilter(field) {
@@ -235,6 +223,7 @@ function removePhraseFilter(field) {
 
 function resetPhraseFilters() {
   if (phraseSearchInput) phraseSearchInput.value = "";
+  if (phrasePeriod) phrasePeriod.value = "all";
   phraseFilterState = {
     query: "",
     situation: "all",
@@ -249,19 +238,13 @@ function renderSelectedFilterChips(state) {
   if (!selectedFilterChips) return;
   const chips = [];
 
-  if (state.query) {
-    chips.push(`<button class="learn-selected-chip" type="button" data-chip-remove="query">Keyword: ${escapeHtml(state.query)} <span aria-hidden="true">×</span></button>`);
-  }
-
   for (const field of phraseFilterFields) {
     if (!state[field] || state[field] === "all") continue;
     const label = getFilterLabel(field, state[field], phraseFilterLabels);
     chips.push(`<button class="learn-selected-chip" type="button" data-chip-remove="${escapeAttribute(field)}">${escapeHtml(label)} <span aria-hidden="true">×</span></button>`);
   }
 
-  selectedFilterChips.innerHTML = chips.length
-    ? chips.join("")
-    : "\u003cspan class=\"learn-no-filters\">No filters selected\u003c/span>";
+  selectedFilterChips.innerHTML = chips.join("");
 }
 
 function getResourceFilterState() {
@@ -285,9 +268,11 @@ function applyResourceFilters({ scroll = false } = {}) {
 }
 
 function resourceMatches(card, state) {
-  const searchText = String(card.dataset.search || "").toLowerCase();
+  const searchText = String(card.dataset.search || "").normalize("NFKC").toLowerCase();
+  const keywords = state.query.normalize("NFKC").split(/\s+/).filter(Boolean);
   return (
-    (!state.query || searchText.includes(state.query)) &&
+    keywords.every(word => searchText.includes(word)) &&
+    window.JConnectListViews.matchesPeriod(card.querySelector("time")?.dateTime, state.period) &&
     matchesFilterValue(card.dataset.resourceSkill, state.skill) &&
     matchesFilterValue(card.dataset.resourceFormat, state.format) &&
     matchesFilterValue(card.dataset.resourceLevel, state.level) &&
@@ -395,23 +380,6 @@ function getFilterLabel(field, value, labels) {
   return label || value;
 }
 
-function setFilterPanelExpanded(expanded) {
-  if (!learnFilterPanel || !learnFilterToggle) return;
-  learnFilterPanel.classList.toggle("is-collapsed", !expanded);
-  learnFilterToggle.setAttribute("aria-expanded", expanded ? "true" : "false");
-  learnFilterToggle.textContent = expanded ? "Close filters" : "Change filters";
-}
-
-function setFilterGroupsOpen(open) {
-  for (const group of learnFilterGroups) {
-    if (open) {
-      group.setAttribute("open", "");
-    } else {
-      group.removeAttribute("open");
-    }
-  }
-}
-
 function setResourceFilterPanelExpanded(expanded) {
   if (!resourceFilterPanel || !resourceFilterToggle) return;
   resourceFilterPanel.classList.toggle("is-collapsed", !expanded);
@@ -434,8 +402,6 @@ function initializeResponsiveFilters() {
   const mobileQuery = window.matchMedia("(max-width: 759px)");
   const sync = () => {
     const isMobile = mobileQuery.matches;
-    setFilterPanelExpanded(!isMobile);
-    setFilterGroupsOpen(!isMobile);
     setResourceFilterPanelExpanded(!isMobile);
     setResourceFilterGroupsOpen(!isMobile);
   };
@@ -447,8 +413,10 @@ function initializeViewToggles() {
   for (const toggle of learnViewToggles) {
     const container = document.getElementById(toggle.dataset.viewTarget);
     if (!container) continue;
-    const active = toggle.querySelector('[aria-pressed="true"]');
-    window.JConnectListViews.bind(toggle, container, active?.dataset.viewMode);
+    const phraseList = container.closest("[data-learn-phrase-list]");
+    window.JConnectListViews.bind(toggle, container, mode => {
+      if (phraseList) phraseList.dataset.view = mode;
+    });
   }
 }
 
@@ -528,14 +496,7 @@ function escapeAttribute(value) {
   return escapeHtml(value);
 }
 
-phraseFilterButtons.forEach(button => {
-  button.setAttribute("aria-pressed", "false");
-  button.addEventListener("click", () => {
-    setPhraseFilter(button.dataset.articleFilter, button.dataset.filterValue || "all");
-  });
-});
-
-for (const control of sceneControls) {
+for (const control of learningControls) {
   control.addEventListener("change", () => {
     phraseFilterState[control.name] = control.value;
     applyPhraseFilters();
@@ -544,10 +505,10 @@ for (const control of sceneControls) {
 sceneFilter?.addEventListener("submit", event => {
   event.preventDefault();
   applyPhraseFilters();
-  window.location.hash = "phrase-library";
 });
 phraseSearchInput?.addEventListener("input", () => applyPhraseFilters());
 phraseSearchInput?.addEventListener("change", () => applyPhraseFilters());
+phrasePeriod?.addEventListener("change", () => applyPhraseFilters());
 phraseFilterReset?.addEventListener("click", resetPhraseFilters);
 
 selectedFilterChips?.addEventListener("click", event => {
@@ -556,9 +517,29 @@ selectedFilterChips?.addEventListener("click", event => {
   removePhraseFilter(button.dataset.chipRemove);
 });
 
-learnFilterToggle?.addEventListener("click", () => {
-  const expanded = learnFilterToggle.getAttribute("aria-expanded") === "true";
-  setFilterPanelExpanded(!expanded);
+const courseForm = document.querySelector("[data-course-search]");
+const courseGrid = document.getElementById("learningRouteGrid");
+const courseCards = Array.from(courseGrid?.querySelectorAll("[data-learn-route-card]") || []);
+const courseEmpty = document.getElementById("courseStatus");
+function filterCourses() {
+  const { q, level } = courseForm.elements;
+  const query = q.value.trim().normalize("NFKC").toLowerCase();
+  for (const card of courseCards) {
+    const text = card.dataset.search.normalize("NFKC").toLowerCase();
+    const visible = (!query || text.includes(query)) && matchesFilterValue(card.dataset.level, level.value);
+    setCardVisible(card, visible);
+  }
+  const hasMatches = courseCards.some(card => !card.hidden);
+  courseGrid.hidden = !hasMatches;
+  courseEmpty.hidden = hasMatches;
+}
+courseForm?.addEventListener("submit", event => { event.preventDefault(); filterCourses(); });
+courseForm?.addEventListener("input", filterCourses);
+courseForm?.addEventListener("change", filterCourses);
+courseEmpty?.querySelector("[data-course-empty-reset]")?.addEventListener("click", () => {
+  courseForm.reset();
+  filterCourses();
+  courseForm.elements.q.focus();
 });
 
 resourceFilterToggle?.addEventListener("click", () => {
@@ -566,8 +547,9 @@ resourceFilterToggle?.addEventListener("click", () => {
   setResourceFilterPanelExpanded(!expanded);
 });
 
-phraseEmptyActions.forEach(button => {
-  button.addEventListener("click", resetPhraseFilters);
+phraseEmpty?.querySelector("[data-article-empty-reset]")?.addEventListener("click", () => {
+  resetPhraseFilters();
+  phraseSearchInput?.focus();
 });
 
 resourceFilterButtons.forEach(button => {

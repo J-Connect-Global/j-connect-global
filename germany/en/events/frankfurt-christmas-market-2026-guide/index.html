@@ -49,12 +49,15 @@
   <meta property="article:tag" content="Winter">
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">
+  <link rel="stylesheet" href="/assets/css/article-info.css">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <link rel="stylesheet" href="/assets/css/cologne-guide.css?v=20261206-frankfurt">
+  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=20261214-city-parity">
+  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">
   <link rel="stylesheet" href="/assets/css/film-modal.css">
@@ -129,13 +132,22 @@
     </div>
     <div class="header-navigation">
       <nav class="header-nav" aria-label="Main navigation">
-        <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
-        <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-        <a href="/germany/en/living/travel/">Travel</a>
-        <a href="/germany/en/events/" class="active" aria-current="page">News &amp; events</a>
-        <a href="/germany/en/learn-german/">Learn German</a>
-        <a href="/germany/en/community/">Community</a>
-        <a href="/germany/en/jobs/">Jobs</a>
+        <a href="/germany/en/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label="">Home</span></a>
+        <a href="/germany/en/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label="">News</span></a>
+        <a href="/germany/en/living/" class="active" aria-current="location"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label="">Living</span></a>
+        <a href="/germany/en/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label="">Community</span></a>
+        <a href="/germany/en/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label="">German</span></a>
+        <a href="/germany/en/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label="">Jobs</span></a>
+      </nav>
+    </div>
+    <div class="header-secondary">
+      <nav class="header-subnav" aria-label="Section navigation">
+        <a href="/germany/en/living/?category=%E5%BD%B9%E6%89%80%E3%83%BB%E6%BB%9E%E5%9C%A8%2C%E8%A1%8C%E6%94%BF%E3%83%BB%E6%BB%9E%E5%9C%A8%2C%E4%BA%A4%E9%80%9A%E3%83%BB%E8%BB%8A%2C%E4%BB%95%E4%BA%8B#columns">Admin</a>
+        <a href="/germany/en/living/?category=%E4%BD%8F%E3%81%BE%E3%81%84#columns">Housing</a>
+        <a href="/germany/en/living/?category=%E3%81%8A%E9%87%91%E3%83%BB%E7%A8%8E%E9%87%91%2C%E4%BB%95%E4%BA%8B%E3%83%BB%E3%81%8A%E9%87%91%2C%E3%81%8A%E9%87%91%E3%83%BB%E5%A5%91%E7%B4%84%2C%E6%9A%AE%E3%82%89%E3%81%97%E3%83%BB%E8%B2%B7%E3%81%84%E7%89%A9#columns">Money</a>
+        <a href="/germany/en/living/?category=%E5%AE%B6%E6%97%8F%E3%83%BB%E5%AD%90%E8%82%B2%E3%81%A6%2C%E5%8C%BB%E7%99%82%E3%83%BB%E5%81%A5%E5%BA%B7#columns">Family &amp; health</a>
+        <a href="/germany/en/living/travel/" class="active" aria-current="location">Trips &amp; events</a>
+        <a href="/germany/en/living/?category=%E5%AD%A3%E7%AF%80%E3%83%BB%E6%96%87%E5%8C%96#columns">Culture</a>
       </nav>
     </div>
   </header>
@@ -157,7 +169,7 @@
 </figure>
         <div class="reader-text">
           <details class="article-mobile-toc">
-            <summary>Table of contents (12 items)</summary>
+            <summary>Contents (11 sections)</summary>
             <nav aria-label="Article contents on mobile">
               <a href="#2026年の開催日程-営業時間早見表" data-reader-heading="">2026 dates and opening hours at a glance</a>
               <a href="#目的別に選ぶ-フランクフルトらしい楽しみ" data-reader-heading="">Choose your Frankfurt Christmas market experience</a>
@@ -170,324 +182,449 @@
               <a href="#12月24日以降-年末年始はどうなる" data-reader-heading="">What is open on Christmas Eve and over New Year?</a>
               <a href="#金融の街に残る-600年以上の市の記憶" data-reader-heading="">More than 600 years of market history in a financial centre</a>
               <a href="#よくある質問-faq" data-reader-heading="">Frequently asked questions</a>
-              <a href="#次に行きたい街-関連記事" data-reader-heading="">Other cities and related guides</a>
             </nav>
           </details>
           <div class="article-body">
-          <p>Frankfurt’s Christmas market stretches from the skyscrapers of the shopping district through the half-timbered old town to the River Main. For a first visit, start with the Römerberg tree, local Bethmännchen sweets and brass music from the church tower, then add the pink lights of Rosa Weihnacht or the children’s activities by the river. Photos and a map of six areas help you plan anything from a short stop to a half-day stroll.</p>
-          <p><strong>Official information from the tourist board, organisers and transport providers checked on 6 December 2026.</strong> Market stalls, scheduled activities and indoor exhibitions have different opening hours.</p>
-          <h2 id="2026年の開催日程-営業時間早見表"><span class="article-anchor-alias" id="2026年の開催情報" aria-hidden="true"></span>2026 dates and opening hours at a glance</h2>
-          <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-1-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
-            <div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-1-scroll-hint" tabindex="0">
-              <table class="jc-info-table" role="table">
-                <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Area or activity</th><th role="columnheader" scope="col">2026 dates</th><th role="columnheader" scope="col">Regular opening hours</th><th role="columnheader" scope="col">Admission and notes</th></tr></thead>
-                <tbody role="rowgroup">
-                  <tr role="row"><td role="cell" data-label="Area or activity">Stall areas ①–④ and ⑥</td><td role="cell" data-label="2026 dates">Monday 23 November–Tuesday 22 December</td><td role="cell" data-label="Regular opening hours">Monday–Saturday 10:00–21:00; Sunday 11:00–21:00</td><td role="cell" data-label="Admission and notes">Free to browse. Food, shopping and rides cost extra</td></tr>
-                  <tr role="row"><td role="cell" data-label="Area or activity">⑤ Rosa Weihnacht at Friedrich-Stoltze-Platz</td><td role="cell" data-label="2026 dates">Monday 23 November–Tuesday 22 December</td><td role="cell" data-label="Regular opening hours">Monday–Saturday 10:00–21:00; Sunday 11:00–21:00</td><td role="cell" data-label="Admission and notes">These hours are also confirmed by its organiser. Group seating can be reserved separately</td></tr>
-                  <tr role="row"><td role="cell" data-label="Area or activity">⑥ Children’s crafts and onboard programmes</td><td role="cell" data-label="2026 dates">During the market season</td><td role="cell" data-label="Regular opening hours">Scheduled afternoon sessions; see the activities table below</td><td role="cell" data-label="Admission and notes">Some activities are free; some craft sessions have a charge</td></tr>
-                  <tr role="row"><td role="cell" data-label="Area or activity">Indoor art exhibitions at ① and ②</td><td role="cell" data-label="2026 dates">Römerhallen: 4–21 December; Paulskirche: 24 November–21 December</td><td role="cell" data-label="Regular opening hours">12:00–20:00; until 18:00 on 21 December</td><td role="cell" data-label="Admission and notes">Free admission. Dates and hours differ from the stalls</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <p><a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Tourist board’s 2026 market guide</a> ／ <a href="https://www.regenbogenevents.de/rosa-weihnacht">Rosa Weihnacht organiser</a> ／ <a href="https://bbk-frankfurt.de/index.php/home">Art exhibition organiser BBK</a></p>
-          <p><strong>The market stalls close for the season on 22 December and do not open on Christmas Eve or over New Year.</strong> The opening ceremony on 23 November has already taken place. Some tourist board information gives 20 December as the last day of the Paulskirche art exhibition; this guide follows the organiser BBK’s announcement of 21 December. Check the organiser’s latest information if you plan to visit on the final day.</p>
-          <h2 id="目的別に選ぶ-フランクフルトらしい楽しみ">Choose your Frankfurt Christmas market experience</h2>
-          <ul>
-            <li><strong>First visit and old-town photos: </strong> ② Paulsplatz → ① Römerberg → ⑥ Mainkai riverfront, combining historic buildings and riverside views.</li>
-            <li><strong>A short stop between shops: </strong> ③ Hauptwache and ④ Roßmarkt. Start near the station and add ⑤ if time allows.</li>
-            <li><strong>Evening atmosphere and drinks with friends: </strong> The pink tree at ⑤ and half-timbered buildings at ①. On Wednesdays and Saturdays, plan around the 18:00 brass performance.</li>
-            <li><strong>With children: </strong> Choose a craft session or onboard programme at ⑥ first, then add a short visit to the tree at ①.</li>
-            <li><strong>Local specialities and gifts: </strong> Bethmännchen, decorative prune figures and the art exhibition near ②. Deciding what to eat and what to take home makes browsing easier.</li>
-          </ul>
-          <h2 id="会場マップと徒歩アクセス"><span class="article-anchor-alias" id="会場マップと番号一覧" aria-hidden="true"></span>Venue map and walking access</h2>
-          <p>①–⑥ are areas of Frankfurt Christmas Market across the city centre, rather than six separately organised events. All are north of the Main: walk from the shopping district at ③ and ④ through ⑤ to the old town at ② and ①, then down to the river at ⑥.</p>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-christmas-market-3d-winter-en-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <img src="/assets/images/events/frankfurt-christmas-market-3d-winter-en-20261206.webp" alt="Snowy three-dimensional illustration of Frankfurt showing its six numbered Christmas market areas" width="1440" height="960" srcset="/assets/images/events/frankfurt-christmas-market-3d-winter-en-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>AI-generated bird’s-eye illustration. Venue locations are approximate; scale, roads and buildings differ from reality. Snow and decorations are illustrative. Use the map links in the table below for accurate directions. Geographic cross-check: © OpenStreetMap contributors (ODbL).</figcaption>
-          </figure>
-          <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-2-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
-            <div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-2-scroll-hint" tabindex="0">
-              <table class="jc-info-table" role="table">
-                <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Number and area</th><th role="columnheader" scope="col">Local name</th><th role="columnheader" scope="col">Nearby station or stop</th><th role="columnheader" scope="col">Map</th></tr></thead>
-                <tbody role="rowgroup">
-                  <tr role="row"><td role="cell" data-label="Number and area">① Römerberg</td><td role="cell" data-label="Local name">Römerberg</td><td role="cell" data-label="Nearby station or stop">Dom/Römer</td><td role="cell" data-label="Map"><a href="https://www.google.com/maps/search/?api=1&amp;query=50.11028,8.6822">Römerberg map</a></td></tr>
-                  <tr role="row"><td role="cell" data-label="Number and area">② Paulsplatz</td><td role="cell" data-label="Local name">Paulsplatz</td><td role="cell" data-label="Nearby station or stop">Römer/Paulskirche・Dom/Römer</td><td role="cell" data-label="Map"><a href="https://www.google.com/maps/search/?api=1&amp;query=50.111111,8.681389">Paulsplatz map</a></td></tr>
-                  <tr role="row"><td role="cell" data-label="Number and area">③ Hauptwache</td><td role="cell" data-label="Local name">Hauptwache</td><td role="cell" data-label="Nearby station or stop">Hauptwache</td><td role="cell" data-label="Map"><a href="https://www.google.com/maps/search/?api=1&amp;query=50.11349,8.67873">Hauptwache map</a></td></tr>
-                  <tr role="row"><td role="cell" data-label="Number and area">④ Roßmarkt</td><td role="cell" data-label="Local name">Roßmarkt</td><td role="cell" data-label="Nearby station or stop">Hauptwache</td><td role="cell" data-label="Map"><a href="https://www.google.com/maps/search/?api=1&amp;query=50.11228,8.67669">Roßmarkt map</a></td></tr>
-                  <tr role="row"><td role="cell" data-label="Number and area">⑤ Rosa Weihnacht</td><td role="cell" data-label="Local name">Rosa Weihnacht · Friedrich-Stoltze-Platz</td><td role="cell" data-label="Nearby station or stop">Hauptwache</td><td role="cell" data-label="Map"><a href="https://www.google.com/maps/search/?api=1&amp;query=50.11274,8.67975">Friedrich-Stoltze-Platz map</a></td></tr>
-                  <tr role="row"><td role="cell" data-label="Number and area">⑥ Mainkai riverfront</td><td role="cell" data-label="Local name">Mainkai / Fahrtor</td><td role="cell" data-label="Nearby station or stop">Dom/Römer</td><td role="cell" data-label="Map"><a href="https://www.google.com/maps/search/?api=1&amp;query=50.10934,8.68191">Mainkai riverfront map</a></td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <p>Pins mark representative locations. Area ⑥ combines the route from Fahrtor to the riverfront; for the children’s area and the boat, continue along <strong>the north bank east of the Eiserner Steg</strong>. There is no need to cross the bridge. For stalls and toilets, see <a href="https://www.visitfrankfurt.travel/fileadmin/Mediendatenbank/Feste/Weihnachtsmarkt/Frankfurter_Weihnachtsmarkt_2026_Orientierungsplan.jpg">the official 2026 site plan</a>; for precise routes, use the map links in the table above. <a href="https://www.openstreetmap.org/copyright">Map data terms of use</a></p>
-          <p>Visit durations and walking times are editorial planning estimates; crowds and shopping stops will affect them.</p>
-          <h3 class="venue-heading article-heading-with-map" id="1-レーマーベルク広場-römerberg-ツリーと木組みの旧市街"><span class="article-heading-label" id="1-レーマーベルク広場-römerberg-ツリーと木組みの旧市街-label">① Römerberg: the Christmas tree and half-timbered old town</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11028,8.6822" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="1-レーマーベルク広場-römerberg-ツリーと木組みの旧市街-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/img/events/frankfurt-christmas-market-2026-guide.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <source media="(max-width: 600px)" srcset="/assets/img/events/frankfurt-christmas-market-2026-guide-480w.webp">
-              <source media="(max-width: 960px)" srcset="/assets/img/events/frankfurt-christmas-market-2026-guide-768w.webp">
-              <img src="/assets/img/events/frankfurt-christmas-market-2026-guide.webp" alt="The old town hall, Christmas tree and market stalls at Römerberg" width="1200" height="675" srcset="/assets/img/events/frankfurt-christmas-market-2026-guide-480w.webp 480w, /assets/img/events/frankfurt-christmas-market-2026-guide-768w.webp 768w, /assets/img/events/frankfurt-christmas-market-2026-guide.webp 1200w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>① Römerberg. Stalls and lights beneath historic buildings form the heart of the market (photographed in 2024).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Christmas_market%2C_Frankfurt_am_Main_(LRM_20241212_205503-2).jpg">Wikimedia Commons</a>  / Author: Matti Blume / Usage conditions: <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>  / Edits: cropped to landscape format, resized and converted to WebP/JPEG. The adapted image is published under the original licence.</span></figcaption>
-          </figure>
-          <p><strong>First visits, evening views and local treats | Allow 40–60 minutes</strong></p>
-          <p>The market’s heart is framed by the Römer town hall and rows of half-timbered houses. The 2026 tree, named Nikolaus, is about 27 metres tall and comes from Austria. Take in the stall decorations, look for Bethmännchen and turn towards Old St Nicholas Church on the south side of the square for a taste of Frankfurt’s winter traditions.</p>
-          <p>On Wednesdays and Saturdays at 18:00, listen for brass music from the church tower. You do not need to squeeze towards the stage: find a spot where you can listen without blocking a walkway. Allow extra time if you also want to visit the indoor art exhibition in the Römer. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Official tree and music programme</a></p>
-          <h3 class="venue-heading article-heading-with-map" id="2-パウルス広場-paulsplatz-教会を囲む屋台とアート"><span class="article-heading-label" id="2-パウルス広場-paulsplatz-教会を囲む屋台とアート-label">② Paulsplatz: stalls around the church and local art</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.111111,8.681389" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="2-パウルス広場-paulsplatz-教会を囲む屋台とアート-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-paulsplatz-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-paulsplatz-20261206-480w.webp">
-              <source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-paulsplatz-20261206-768w.webp">
-              <img src="/assets/images/events/frankfurt-paulsplatz-20261206.webp" alt="Illuminated stalls on Paulsplatz at dusk, with St Paul’s Church behind them" width="1440" height="960" srcset="/assets/images/events/frankfurt-paulsplatz-20261206-480w.webp 480w, /assets/images/events/frankfurt-paulsplatz-20261206-768w.webp 768w, /assets/images/events/frankfurt-paulsplatz-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>② Paulsplatz. The outline of the church rises above the lights of the market stalls (photographed in 2025).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_3.jpg">Wikimedia Commons</a>  / Author: Dr. Thomas Liptak / License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP; shared under the same CC BY-SA 4.0 license.</span></figcaption>
-          </figure>
-          <p><strong>City walks, crafts and indoor art | Allow 20–35 minutes, plus exhibition time</strong></p>
-          <p>Northwest of ①, the stalls continue around St Paul’s Church. It is a good place to compare snacks and gifts on your way into the old town and photograph the stalls against the surrounding buildings. Extending your visit beyond ① reveals how the market connects with the city around it.</p>
-          <p>An exhibition inside the church showcases local artists. Its usual closing time is 20:00, earlier than the outdoor stalls at 21:00. Treat it as an indoor experience within your visit to ②, not a seventh market area. <a href="https://bbk-frankfurt.de/index.php/home">Exhibition information from organiser BBK</a></p>
-          <h3 class="venue-heading article-heading-with-map" id="3-ハウプトヴァッヘ-hauptwache-駅と買い物街から始める冬散歩"><span class="article-heading-label" id="3-ハウプトヴァッヘ-hauptwache-駅と買い物街から始める冬散歩-label">③ Hauptwache: start your winter walk by the station and shops</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11349,8.67873" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="3-ハウプトヴァッヘ-hauptwache-駅と買い物街から始める冬散歩-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-hauptwache-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-hauptwache-20261206-480w.webp">
-              <source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-hauptwache-20261206-768w.webp">
-              <img src="/assets/images/events/frankfurt-hauptwache-20261206.webp" alt="Hauptwache Christmas market at night, with skyscrapers rising behind it" width="1440" height="864" srcset="/assets/images/events/frankfurt-hauptwache-20261206-480w.webp 480w, /assets/images/events/frankfurt-hauptwache-20261206-768w.webp 768w, /assets/images/events/frankfurt-hauptwache-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>③ Hauptwache. Shopping-district skyscrapers share the view with Christmas stalls (photographed in 2025).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_-_Weihnachtsmarkt_an_der_Hauptwache.jpg">Wikimedia Commons / Flickr</a>  / Author: Jorge Franganillo / License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP.</span></figcaption>
-          </figure>
-          <p><strong>Arrival from the main station or airport, and shopping | Allow 15–30 minutes</strong></p>
-          <p>Close to S-Bahn and U-Bahn services, this northern gateway pairs easily with shopping on the Zeil. The historic building on the square, surrounding shops and illuminated stalls give the market a more urban character than the half-timbered setting of ①.</p>
-          <p>It is also a useful place to meet at the station and buy something warm before starting your walk. To cover the whole market, first visit ④ to the southwest, return to ③ and continue southeast to ⑤ towards the old town. Take care not to block station exits or gaps between stalls when stopping.</p>
-          <h3 class="venue-heading article-heading-with-map" id="4-ロスマルクト広場-roßmarkt-高層ビルとクリスマスピラミッド"><span class="article-heading-label" id="4-ロスマルクト広場-roßmarkt-高層ビルとクリスマスピラミッド-label">④ Roßmarkt: skyscrapers and a Christmas pyramid</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11228,8.67669" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="4-ロスマルクト広場-roßmarkt-高層ビルとクリスマスピラミッド-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-rossmarkt-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-rossmarkt-20261206-480w.webp">
-              <source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-rossmarkt-20261206-768w.webp">
-              <img src="/assets/images/events/frankfurt-rossmarkt-20261206.webp" alt="The large Christmas pyramid on Roßmarkt with skyscrapers behind it" width="1440" height="2160" srcset="/assets/images/events/frankfurt-rossmarkt-20261206-480w.webp 480w, /assets/images/events/frankfurt-rossmarkt-20261206-768w.webp 768w, /assets/images/events/frankfurt-rossmarkt-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>④ Roßmarkt. A Christmas pyramid against modern towers creates a distinctly Frankfurt scene (photographed in 2026).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Frankfurter_Weihnachtsmarkt_2026_(Roßmarkt).jpg">Wikimedia Commons</a>  / Author: Dr. Thomas Liptak / License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP; shared under the same CC BY-SA 4.0 license.</span></figcaption>
-          </figure>
-          <p><strong>City lights, drinks and short visits | Allow 20–35 minutes</strong></p>
-          <p>Weihnachts-Roßmarkt lies southwest of ③. Its large Christmas pyramid, with modern buildings beyond, offers a different photograph from the old town. The tourist board also lists a Ferris wheel here, but rides cost extra even though market admission is free. Check the signs on site for prices and operating information.</p>
-          <p>Stop for a warm drink before heading to ⑤, or take a break after shopping. Step back to see the whole pyramid, then move closer to the stalls for a different perspective. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Tourist board’s Roßmarkt guide</a></p>
-          <h3 class="venue-heading article-heading-with-map" id="5-シュトルツェ広場-rosa-weihnacht-friedrich-stoltze-platz-ピンクの灯りに集う"><span class="article-heading-label" id="5-シュトルツェ広場-rosa-weihnacht-friedrich-stoltze-platz-ピンクの灯りに集う-label">⑤ Rosa Weihnacht (Friedrich-Stoltze-Platz): an evening in pink</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11274,8.67975" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="5-シュトルツェ広場-rosa-weihnacht-friedrich-stoltze-platz-ピンクの灯りに集う-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-rosa-weihnacht-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-rosa-weihnacht-20261206-480w.webp">
-              <source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-rosa-weihnacht-20261206-768w.webp">
-              <img src="/assets/images/events/frankfurt-rosa-weihnacht-20261206.webp" alt="The pink Christmas tree and surrounding stalls at Rosa Weihnacht" width="1024" height="684" srcset="/assets/images/events/frankfurt-rosa-weihnacht-20261206-480w.webp 480w, /assets/images/events/frankfurt-rosa-weihnacht-20261206-768w.webp 768w, /assets/images/events/frankfurt-rosa-weihnacht-20261206.webp 1024w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>⑤ Rosa Weihnacht at Friedrich-Stoltze-Platz. A vivid pink tree and decorations brighten the small square (photographed in 2024).<span class="article-photo-credit">Source: <a href="https://www.flickr.com/photos/7c0/54169997060">Flickr — Pink Christmas tree</a>  / Author: conceptphoto.info / License: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP.</span></figcaption>
-          </figure>
-          <p><strong>Friends, dates and an inclusive atmosphere | Allow 25–45 minutes</strong></p>
-          <p>A little southeast of ③ is a small square decorated in pink. This is Rosa Weihnacht, presented as a place for the LGBTQ+ community and everyone to enjoy together. Wooden stalls around the pink tree, winery-produced Glühwein and rum-based Feuerzangenbowle are among its highlights. The organiser provides separate seating reservation information for group visits.</p>
-          <p>Food includes sausages, potato pancakes and soup, and there is covered seating. Groups wanting reserved seats should check the organiser’s booking information. From ⑤ to ②, follow Liebfrauenberg and Neue Kräme, browsing stalls as you approach the old town. <a href="https://www.regenbogenevents.de/rosa-weihnacht">Rosa Weihnacht stalls and seating</a></p>
-          <h3 class="venue-heading article-heading-with-map" id="6-マイン川沿い-mainkai-fahrtor-川風と家族の体験を楽しむ"><span class="article-heading-label" id="6-マイン川沿い-mainkai-fahrtor-川風と家族の体験を楽しむ-label">⑥ Mainkai riverfront (Mainkai / Fahrtor): river views and family activities</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.10934,8.68191" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="6-マイン川沿い-mainkai-fahrtor-川風と家族の体験を楽しむ-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-mainkai-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-mainkai-20261206-480w.webp">
-              <source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-mainkai-20261206-768w.webp">
-              <img src="/assets/images/events/frankfurt-mainkai-20261206.webp" alt="The Mainkai landing stage viewed across the river at dusk, with the Eiserner Steg extending to the right" width="1023" height="614" srcset="/assets/images/events/frankfurt-mainkai-20261206-480w.webp 480w, /assets/images/events/frankfurt-mainkai-20261206-768w.webp 768w, /assets/images/events/frankfurt-mainkai-20261206.webp 1023w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>⑥ Mainkai and the Eiserner Steg seen from the opposite bank (February 2020, outside the Christmas market season).<span class="article-photo-credit">Source: <a href="https://www.flickr.com/photos/franganillo/49846268963/">Flickr — Frankfurt</a>  / Author: Jorge Franganillo / License: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP.</span></figcaption>
-          </figure>
-          <p><strong>Families and river views | Allow 30–60 minutes, plus about an hour for an onboard programme</strong></p>
-          <p>Leave the south side of ① through Fahrtor and the view opens onto the Main. In 2026, the area east of the bridge offers craft activities, children’s rides, and music and storytelling on a boat. It is an easy place to plan separate time for browsing stalls and for children to join an activity.</p>
-          <p>Craft sessions and onboard programmes run at set times in the afternoon, so a morning visit will not necessarily offer the same activities. The riverfront is exposed to the wind: build in a warm break. There is also an evening Advent projection on the riverside of the Historical Museum. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Official children’s programme</a></p>
-          <h2 id="北から旧市街-川辺へ歩くモデルコース">Walking routes from the shopping district to the old town and river</h2>
-          <p>For a walk through all six areas, consider <strong>④ → ③ → ⑤ → ② → ① → ⑥</strong>. From ③ head southeast to ⑤, then south through Liebfrauenberg and Neue Kräme to ②. From ①, pass through Fahrtor to reach the river.</p>
-          <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-3-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
-            <div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-3-scroll-hint" tabindex="0">
-              <table class="jc-info-table" role="table">
-                <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Plan and approximate total duration</th><th role="columnheader" scope="col">Route and what to do</th></tr></thead>
-                <tbody role="rowgroup">
-                  <tr role="row"><td role="cell" data-label="Plan and approximate total duration">Around 90 minutes: a short first visit</td><td role="cell" data-label="Route and what to do">Dom/Römer station → ② Paulsplatz → ① Römerberg for the tree and local sweets → ⑥ Mainkai riverfront. Focus on the old town, leaving boat programmes and indoor exhibitions for a longer visit</td></tr>
-                  <tr role="row"><td role="cell" data-label="Plan and approximate total duration">3–4 hours: all six areas</td><td role="cell" data-label="Route and what to do">Hauptwache station → ④ Roßmarkt → ③ Hauptwache → a break at ⑤ Rosa Weihnacht → ② → ① → ⑥. Allow time for food, drinks and shopping</td></tr>
-                  <tr role="row"><td role="cell" data-label="Plan and approximate total duration">2–3 hours: evening views and tower brass music</td><td role="cell" data-label="Route and what to do">Lights at ⑤ → ② → the 18:00 Wednesday or Saturday performance at ① → the river at ⑥. For the animated projection, aim for five minutes past the hour</td></tr>
-                  <tr role="row"><td role="cell" data-label="Plan and approximate total duration">2–3 hours: with children</td><td role="cell" data-label="Route and what to do">Choose one craft session or onboard programme at ⑥ → the tree at ①. The earlier weekend boat session leaves more time for a stroll afterwards</td></tr>
-                  <tr role="row"><td role="cell" data-label="Plan and approximate total duration">Half a day: culture and shopping</td><td role="cell" data-label="Route and what to do">Paulskirche art exhibition at ② → Römerhallen and stalls at ① → ⑤ → ③. Check exhibition closing times first</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <p><strong>Walking times alone</strong> are roughly 3–5 minutes from ④ to ③, 3–5 from ③ to ⑤, 7–10 from ⑤ to ②, 3–5 from ② to ①, and 5–10 from ① to the children’s area at ⑥. Allow about 25–40 minutes in total, then add time at each area, at crossings and in crowds. The total durations above do not guarantee a train or flight connection.</p>
-          <h2 id="食べ物-飲み物-お土産と予算">Food, drinks, gifts and budgets</h2>
-          <p>If you try just one local speciality, make it <strong>Bethmännchen</strong>. Look for a small, rounded marzipan sweet with a slightly pointed top and three almond halves attached lengthwise. Hot apple wine is another distinctly local choice. Sausages and potato pancakes are familiar favourites at markets across Germany.</p>
-          <div class="jc-table-region">
-            <div class="jc-table-wrap article-illustrated-table-wrap">
-              <table class="jc-info-table article-illustrated-table" role="table">
-                <caption class="article-illustrated-table-note">Food illustrations: AI-generated.</caption>
-                <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Illustration</th><th role="columnheader" scope="col">German name</th><th role="columnheader" scope="col">English name</th><th role="columnheader" scope="col">Description</th></tr></thead>
-                <tbody role="rowgroup">
-                  <tr role="row"><td role="cell" class="article-illustrated-table-media" data-label="Illustration"><figure class="article-inline-figure">
-                    <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-                      <img src="/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206.webp" alt="Bethmännchen decorated with three almond halves" width="768" height="768" srcset="/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206-480w.webp 480w, /assets/images/events/frankfurt-food-bethmaennchen-ai-20261206.webp 768w" sizes="(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)" loading="lazy" decoding="async">
-                    </picture></a>
+<p>Frankfurt’s Christmas market stretches from the skyscrapers of the shopping district through the half-timbered old town to the River Main. For a first visit, start with the Römerberg tree, local Bethmännchen sweets and brass music from the church tower, then add the pink lights of Rosa Weihnacht or the children’s activities by the river. Photos and a map of six areas help you plan anything from a short stop to a half-day stroll.</p>
+<p><strong>Official information from the tourist board, organisers and transport providers checked on 6 December 2026.</strong> Market stalls, scheduled activities and indoor exhibitions have different opening hours.</p>
+<h2 id="2026年の開催日程-営業時間早見表"><span class="article-anchor-alias" id="2026年の開催情報" aria-hidden="true"></span>2026 dates and opening hours at a glance</h2>
+<div class="cologne-schedule" data-cologne-schedule="[{&quot;periods&quot;:[[&quot;2026-11-23&quot;,&quot;2026-12-22&quot;]],&quot;exceptions&quot;:[],&quot;limited&quot;:false},{&quot;periods&quot;:[[&quot;2026-11-23&quot;,&quot;2026-12-22&quot;]],&quot;exceptions&quot;:[],&quot;limited&quot;:false},{&quot;periods&quot;:[[&quot;2026-11-23&quot;,&quot;2026-12-22&quot;]],&quot;exceptions&quot;:[],&quot;limited&quot;:false},{&quot;periods&quot;:[[&quot;2026-11-23&quot;,&quot;2026-12-22&quot;]],&quot;exceptions&quot;:[],&quot;limited&quot;:false},{&quot;periods&quot;:[[&quot;2026-11-23&quot;,&quot;2026-12-22&quot;]],&quot;exceptions&quot;:[],&quot;limited&quot;:false},{&quot;periods&quot;:[[&quot;2026-11-23&quot;,&quot;2026-12-22&quot;]],&quot;exceptions&quot;:[],&quot;limited&quot;:false}]">
+<div class="cologne-schedule-switches" role="tablist" aria-label="Schedule display" hidden="">
+<button type="button" role="tab" id="cologne-schedule-timeline-tab" aria-controls="cologne-schedule-timeline" aria-selected="true">Timeline</button>
+<button type="button" role="tab" id="cologne-schedule-table-tab" aria-controls="cologne-schedule-table" aria-selected="false" tabindex="-1">Table</button>
+</div>
+<div id="cologne-schedule-table" role="tabpanel" aria-labelledby="cologne-schedule-table-tab"><div class="article-info-block">
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-1-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-1-scroll-hint" tabindex="0">
+<table class="jc-info-table cologne-mapped-table market-city-hours" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Market</th><th role="columnheader" scope="col">Dates</th><th role="columnheader" scope="col">Regular hours and exceptions</th><th role="columnheader" scope="col" class="cologne-table-map-cell">Map</th></tr></thead>
+<tbody role="rowgroup"><tr role="row"><td role="cell" data-label="Market" id="market-venue-1">① Römerberg</td>
+<td role="cell" data-label="Dates"><time datetime="2026-11-23">2026-11-23</time> – <time datetime="2026-12-22">2026-12-22</time></td><td role="cell" data-label="Regular hours and exceptions">Mon–Sat 10:00–21:00, Sun 11:00–21:00 <span class="market-schedule-admission"><b>Admission and charges</b> Free</span></td><td role="cell" class="cologne-table-map-cell"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11028,8.6822" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="market-venue-1" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="market-venue-2">② Paulsplatz</td>
+<td role="cell" data-label="Dates"><time datetime="2026-11-23">2026-11-23</time> – <time datetime="2026-12-22">2026-12-22</time></td><td role="cell" data-label="Regular hours and exceptions">Mon–Sat 10:00–21:00, Sun 11:00–21:00 <span class="market-schedule-admission"><b>Admission and charges</b> Free</span></td><td role="cell" class="cologne-table-map-cell"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.111111,8.681389" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="market-venue-2" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="market-venue-3">③ Hauptwache</td>
+<td role="cell" data-label="Dates"><time datetime="2026-11-23">2026-11-23</time> – <time datetime="2026-12-22">2026-12-22</time></td><td role="cell" data-label="Regular hours and exceptions">Mon–Sat 10:00–21:00, Sun 11:00–21:00 <span class="market-schedule-admission"><b>Admission and charges</b> Free</span></td><td role="cell" class="cologne-table-map-cell"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11349,8.67873" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="market-venue-3" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="market-venue-4">④ Roßmarkt</td>
+<td role="cell" data-label="Dates"><time datetime="2026-11-23">2026-11-23</time> – <time datetime="2026-12-22">2026-12-22</time></td><td role="cell" data-label="Regular hours and exceptions">Mon–Sat 10:00–21:00, Sun 11:00–21:00 <span class="market-schedule-admission"><b>Admission and charges</b> Free</span></td><td role="cell" class="cologne-table-map-cell"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11228,8.67669" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="market-venue-4" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="market-venue-5">⑤ Rosa Weihnacht</td>
+<td role="cell" data-label="Dates"><time datetime="2026-11-23">2026-11-23</time> – <time datetime="2026-12-22">2026-12-22</time></td><td role="cell" data-label="Regular hours and exceptions">Mon–Sat 10:00–21:00, Sun 11:00–21:00 <span class="market-schedule-admission"><b>Admission and charges</b> Free</span></td><td role="cell" class="cologne-table-map-cell"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11274,8.67975" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="market-venue-5" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="market-venue-6">⑥ Mainkai riverfront</td>
+<td role="cell" data-label="Dates"><time datetime="2026-11-23">2026-11-23</time> – <time datetime="2026-12-22">2026-12-22</time></td><td role="cell" data-label="Regular hours and exceptions">Mon–Sat 10:00–21:00, Sun 11:00–21:00 <span class="market-schedule-admission"><b>Admission and charges</b> Free</span></td><td role="cell" class="cologne-table-map-cell"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.10934,8.68191" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="market-venue-6" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr></tbody>
+</table>
+</div>
+</div>
+</div></div>
+<div id="cologne-schedule-timeline" role="tabpanel" aria-labelledby="cologne-schedule-timeline-tab" hidden="">
+<div class="cologne-timeline-exceptions"></div>
+<p class="cologne-timeline-scroll-help">Scroll to see later dates</p>
+<div class="cologne-timeline-scroll" tabindex="0" role="region" aria-label="Dates by market">
+<table class="cologne-timeline">
+<thead><tr><th scope="col">Market</th><th scope="col" aria-label="Period">
+<div class="cologne-timeline-axis">
+<div class="cologne-timeline-grid cologne-timeline-months"></div>
+<div class="cologne-timeline-grid cologne-timeline-weeks"></div>
+</div>
+</th><th scope="col">Map</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<ul class="cologne-timeline-legend">
+<li><span class="cologne-timeline-key" aria-hidden="true"></span>Open dates</li>
+<li><span class="cologne-timeline-key cologne-timeline-key--late" aria-hidden="true"></span>After Christmas</li>
+<li><span class="cologne-timeline-key cologne-timeline-key--closed" aria-hidden="true"></span>Closed dates</li>
+      
+</ul>
+</div>
+</div>
+<div class="article-info-block">
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-2-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-2-scroll-hint" tabindex="0">
+<table class="jc-info-table" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Area or activity</th><th role="columnheader" scope="col">2026 dates</th><th role="columnheader" scope="col">Regular opening hours</th><th role="columnheader" scope="col">Admission and notes</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Area or activity">⑥ Children’s crafts and onboard programmes</td><td role="cell" data-label="2026 dates">During the market season</td><td role="cell" data-label="Regular opening hours">Scheduled afternoon sessions; see the activities table below</td><td role="cell" data-label="Admission and notes">Some activities are free; some craft sessions have a charge</td></tr>
+<tr role="row"><td role="cell" data-label="Area or activity">Indoor art exhibitions at ① and ②</td><td role="cell" data-label="2026 dates">Römerhallen: 4–21 December; Paulskirche: 24 November–21 December</td><td role="cell" data-label="Regular opening hours">12:00–20:00; until 18:00 on 21 December</td><td role="cell" data-label="Admission and notes">Free admission. Dates and hours differ from the stalls</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<p><a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Tourist board’s 2026 market guide</a> ／ <a href="https://www.regenbogenevents.de/rosa-weihnacht">Rosa Weihnacht organiser</a> ／ <a href="https://bbk-frankfurt.de/index.php/home">Art exhibition organiser BBK</a></p>
+<p><strong>The market stalls close for the season on 22 December and do not open on Christmas Eve or over New Year.</strong> The opening ceremony on 23 November has already taken place. Some tourist board information gives 20 December as the last day of the Paulskirche art exhibition; this guide follows the organiser BBK’s announcement of 21 December. Check the organiser’s latest information if you plan to visit on the final day.</p>
+<h2 id="目的別に選ぶ-フランクフルトらしい楽しみ">Choose your Frankfurt Christmas market experience</h2>
+<ul>
+<li><strong>First visit and old-town photos: </strong> ② Paulsplatz → ① Römerberg → ⑥ Mainkai riverfront, combining historic buildings and riverside views.</li>
+<li><strong>A short stop between shops: </strong> ③ Hauptwache and ④ Roßmarkt. Start near the station and add ⑤ if time allows.</li>
+<li><strong>Evening atmosphere and drinks with friends: </strong> The pink tree at ⑤ and half-timbered buildings at ①. On Wednesdays and Saturdays, plan around the 18:00 brass performance.</li>
+<li><strong>With children: </strong> Choose a craft session or onboard programme at ⑥ first, then add a short visit to the tree at ①.</li>
+<li><strong>Local specialities and gifts: </strong> Bethmännchen, decorative prune figures and the art exhibition near ②. Deciding what to eat and what to take home makes browsing easier.</li>
+</ul>
+<h2 id="会場マップと徒歩アクセス"><span class="article-anchor-alias" id="会場マップと番号一覧" aria-hidden="true"></span>Venue map and walking access</h2>
+<p>①–⑥ are areas of Frankfurt Christmas Market across the city centre, rather than six separately organised events. All are north of the Main: walk from the shopping district at ③ and ④ through ⑤ to the old town at ② and ①, then down to the river at ⑥.</p>
+<div class="cologne-market-map" data-cologne-map="">
+<div class="cologne-map-switches" data-map-switches="" role="tablist" aria-label="Switch venue map view" hidden="">
+<button type="button" role="tab" id="cologne-map-illustration-tab" aria-controls="cologne-map-illustration" aria-selected="true">Illustrated map</button>
+<button type="button" role="tab" id="cologne-map-google-tab" aria-controls="cologne-map-google" aria-selected="false" tabindex="-1">Google Maps</button>
+</div>
+<div id="cologne-map-illustration" role="tabpanel" aria-labelledby="cologne-map-illustration-tab"><figure class="article-inline-figure">
+<a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-christmas-market-3d-winter-en-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
+<img src="/assets/images/events/frankfurt-christmas-market-3d-winter-en-20261206.webp" alt="Snowy three-dimensional illustration of Frankfurt showing its six numbered Christmas market areas" width="1440" height="960" srcset="/assets/images/events/frankfurt-christmas-market-3d-winter-en-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
+</picture></a>
+<figcaption>AI-generated illustrated map. Venue locations are approximate; scale, roads and buildings differ from reality. Snow and decorations are illustrative. Use the map icon beside each venue for directions. Geographic reference: © OpenStreetMap contributors (ODbL).</figcaption>
+</figure></div>
+<div id="cologne-map-google" class="cologne-map-google" role="tabpanel" aria-labelledby="cologne-map-google-tab" hidden="">
+<div data-map-media="" data-src="https://www.google.com/maps/d/embed?mid=1HhngWnZMyrOkRQdI4XOBQOVcP_36tjY" data-map-bounds="50.10934,8.67669,50.11349,8.6822" aria-label="Google Maps showing all the Christmas market venues"></div>
+<p><a data-map-external="" href="https://www.google.com/maps/d/viewer?mid=1HhngWnZMyrOkRQdI4XOBQOVcP_36tjY">Open all venues in Google Maps</a></p>
+<small><a href="https://www.openstreetmap.org/copyright">Map location data</a> © OpenStreetMap contributors</small>
+</div>
+</div>
+<p>Pins mark representative locations. Area ⑥ combines the route from Fahrtor to the riverfront; for the children’s area and the boat, continue along <strong>the north bank east of the Eiserner Steg</strong>. There is no need to cross the bridge. For stalls and toilets, see <a href="https://www.visitfrankfurt.travel/fileadmin/Mediendatenbank/Feste/Weihnachtsmarkt/Frankfurter_Weihnachtsmarkt_2026_Orientierungsplan.jpg">the official 2026 site plan</a> and use the map icon beside each venue for exact directions.<a href="https://www.openstreetmap.org/copyright"> Map data terms of use</a></p>
+<p>Visit durations and walking times are editorial planning estimates; crowds and shopping stops will affect them.</p>
+<h3 id="会場の比較">Compare the venues</h3>
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-3-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-3-scroll-hint" tabindex="0">
+<table class="jc-info-table cologne-mapped-table cologne-venue-table" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Market</th><th role="columnheader" scope="col">Highlights</th><th role="columnheader" scope="col">Photos</th><th role="columnheader" scope="col">Families</th><th role="columnheader" scope="col">Food and gifts</th><th role="columnheader" scope="col" class="cologne-table-map-cell">Map</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Market" id="cologne-map-3-1">① Römerberg</td><td role="cell" data-label="Highlights">Old Town square with timber-framed buildings and a tall tree</td><td role="cell" data-label="Photos"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" data-label="Families"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" data-label="Food and gifts"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" class="cologne-table-map-cell" data-label="Map"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11028,8.6822" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="cologne-map-3-1" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="cologne-map-3-2">② Paulsplatz</td><td role="cell" data-label="Highlights">Stalls by Paulskirche with an art exhibition nearby</td><td role="cell" data-label="Photos"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" data-label="Families"><span class="cologne-venue-score" data-score="2" role="img" aria-label="Recommended">○</span></td><td role="cell" data-label="Food and gifts"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" class="cologne-table-map-cell" data-label="Map"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.111111,8.681389" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="cologne-map-3-2" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="cologne-map-3-3">③ Hauptwache</td><td role="cell" data-label="Highlights">Beside a transport hub and shopping street, ideal for a quick stop</td><td role="cell" data-label="Photos"><span class="cologne-venue-score" data-score="2" role="img" aria-label="Recommended">○</span></td><td role="cell" data-label="Families"><span class="cologne-venue-score" data-score="2" role="img" aria-label="Recommended">○</span></td><td role="cell" data-label="Food and gifts"><span class="cologne-venue-score" data-score="2" role="img" aria-label="Recommended">○</span></td><td role="cell" class="cologne-table-map-cell" data-label="Map"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11349,8.67873" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="cologne-map-3-3" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="cologne-map-3-4">④ Roßmarkt</td><td role="cell" data-label="Highlights">Christmas pyramid framed against the skyline</td><td role="cell" data-label="Photos"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" data-label="Families"><span class="cologne-venue-score" data-score="2" role="img" aria-label="Recommended">○</span></td><td role="cell" data-label="Food and gifts"><span class="cologne-venue-score" data-score="2" role="img" aria-label="Recommended">○</span></td><td role="cell" class="cologne-table-map-cell" data-label="Map"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11228,8.67669" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="cologne-map-3-4" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="cologne-map-3-5">⑤ Rosa Weihnacht</td><td role="cell" data-label="Highlights">A square for food and drink under pink lights</td><td role="cell" data-label="Photos"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" data-label="Families"><span class="cologne-venue-score" data-score="1" role="img" aria-label="Depends on your plans">△</span></td><td role="cell" data-label="Food and gifts"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" class="cologne-table-map-cell" data-label="Map"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11274,8.67975" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="cologne-map-3-5" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+<tr role="row"><td role="cell" data-label="Market" id="cologne-map-3-6">⑥ Mainkai riverfront</td><td role="cell" data-label="Highlights">Riverside stalls and boat activities that may require booking</td><td role="cell" data-label="Photos"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" data-label="Families"><span class="cologne-venue-score" data-score="3" role="img" aria-label="Especially recommended">◎</span></td><td role="cell" data-label="Food and gifts"><span class="cologne-venue-score" data-score="2" role="img" aria-label="Recommended">○</span></td><td role="cell" class="cologne-table-map-cell" data-label="Map"><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.10934,8.68191" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="cologne-map-3-6" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<ul class="cologne-rating-legend" aria-label="Editorial ratings"><li><span class="cologne-venue-score" data-score="3" aria-hidden="true">◎</span> Especially recommended</li><li><span class="cologne-venue-score" data-score="2" aria-hidden="true">○</span> Recommended</li><li><span class="cologne-venue-score" data-score="1" aria-hidden="true">△</span> Depends on your plans</li></ul>
+<figure class="cologne-visit-video" data-cologne-video="">
+<div class="cologne-video-player" aria-label="Footage from the Christmas market" data-src="https://www.youtube-nocookie.com/embed/Dy4-cy_f3Ok?playsinline=1"></div>
+<figcaption><a href="https://www.youtube.com/watch?v=Dy4-cy_f3Ok">Magical Christmas Market in Frankfurt 🎄✨</a> · Walking Duo</figcaption>
+</figure>
+<h3 class="venue-heading article-heading-with-map" id="1-レーマーベルク広場-römerberg-ツリーと木組みの旧市街"><span class="article-heading-label" id="1-レーマーベルク広場-römerberg-ツリーと木組みの旧市街-label">① Römerberg: the Christmas tree and half-timbered old town</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11028,8.6822" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="1-レーマーベルク広場-römerberg-ツリーと木組みの旧市街-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
+<div data-article-gallery="frankfurt-christmas-market-2026-guide-venue-galleries:0" data-gallery-asset="frankfurt-christmas-market-2026-guide-venue-galleries">
+<figure class="article-inline-figure">
+<a class="article-inline-image-zoom" href="/assets/img/events/frankfurt-christmas-market-2026-guide.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
+<source media="(max-width: 600px)" srcset="/assets/img/events/frankfurt-christmas-market-2026-guide-480w.webp">
+<source media="(max-width: 960px)" srcset="/assets/img/events/frankfurt-christmas-market-2026-guide-768w.webp">
+<img src="/assets/img/events/frankfurt-christmas-market-2026-guide.webp" alt="The old town hall, Christmas tree and market stalls at Römerberg" width="1200" height="675" srcset="/assets/img/events/frankfurt-christmas-market-2026-guide-480w.webp 480w, /assets/img/events/frankfurt-christmas-market-2026-guide-768w.webp 768w, /assets/img/events/frankfurt-christmas-market-2026-guide.webp 1200w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
+</picture></a>
+<figcaption>① Römerberg. Stalls and lights beneath historic buildings form the heart of the market (photographed in 2024).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Christmas_market%2C_Frankfurt_am_Main_(LRM_20241212_205503-2).jpg">Wikimedia Commons</a>  / Author: Matti Blume / Usage conditions: <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>  / Edits: cropped to landscape format, resized and converted to WebP/JPEG. The adapted image is published under the original licence.</span></figcaption>
+</figure>
+</div>
+<p><strong>First visits, evening views and local treats | Allow 40–60 minutes</strong></p>
+<p>The market’s heart is framed by the Römer town hall and rows of half-timbered houses. The 2026 tree, named Nikolaus, is about 27 metres tall and comes from Austria. Take in the stall decorations, look for Bethmännchen and turn towards Old St Nicholas Church on the south side of the square for a taste of Frankfurt’s winter traditions.</p>
+<p>On Wednesdays and Saturdays at 18:00, listen for brass music from the church tower. You do not need to squeeze towards the stage: find a spot where you can listen without blocking a walkway. Allow extra time if you also want to visit the indoor art exhibition in the Römer. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Official tree and music programme</a></p>
+<h3 class="venue-heading article-heading-with-map" id="2-パウルス広場-paulsplatz-教会を囲む屋台とアート"><span class="article-heading-label" id="2-パウルス広場-paulsplatz-教会を囲む屋台とアート-label">② Paulsplatz: stalls around the church and local art</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.111111,8.681389" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="2-パウルス広場-paulsplatz-教会を囲む屋台とアート-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
+<figure class="article-inline-figure">
+<a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-paulsplatz-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
+<source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-paulsplatz-20261206-480w.webp">
+<source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-paulsplatz-20261206-768w.webp">
+<img src="/assets/images/events/frankfurt-paulsplatz-20261206.webp" alt="Illuminated stalls on Paulsplatz at dusk, with St Paul’s Church behind them" width="1440" height="960" srcset="/assets/images/events/frankfurt-paulsplatz-20261206-480w.webp 480w, /assets/images/events/frankfurt-paulsplatz-20261206-768w.webp 768w, /assets/images/events/frankfurt-paulsplatz-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
+</picture></a>
+<figcaption>② Paulsplatz. The outline of the church rises above the lights of the market stalls (photographed in 2025).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_3.jpg">Wikimedia Commons</a>  / Author: Dr. Thomas Liptak / License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP; shared under the same CC BY-SA 4.0 license.</span></figcaption>
+</figure>
+<p><strong>City walks, crafts and indoor art | Allow 20–35 minutes, plus exhibition time</strong></p>
+<p>Northwest of ①, the stalls continue around St Paul’s Church. It is a good place to compare snacks and gifts on your way into the old town and photograph the stalls against the surrounding buildings. Extending your visit beyond ① reveals how the market connects with the city around it.</p>
+<p>An exhibition inside the church showcases local artists. Its usual closing time is 20:00, earlier than the outdoor stalls at 21:00. Treat it as an indoor experience within your visit to ②, not a seventh market area. <a href="https://bbk-frankfurt.de/index.php/home">Exhibition information from organiser BBK</a></p>
+<h3 class="venue-heading article-heading-with-map" id="3-ハウプトヴァッヘ-hauptwache-駅と買い物街から始める冬散歩"><span class="article-heading-label" id="3-ハウプトヴァッヘ-hauptwache-駅と買い物街から始める冬散歩-label">③ Hauptwache: start your winter walk by the station and shops</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11349,8.67873" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="3-ハウプトヴァッヘ-hauptwache-駅と買い物街から始める冬散歩-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
+<figure class="article-inline-figure">
+<a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-hauptwache-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
+<source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-hauptwache-20261206-480w.webp">
+<source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-hauptwache-20261206-768w.webp">
+<img src="/assets/images/events/frankfurt-hauptwache-20261206.webp" alt="Hauptwache Christmas market at night, with skyscrapers rising behind it" width="1440" height="864" srcset="/assets/images/events/frankfurt-hauptwache-20261206-480w.webp 480w, /assets/images/events/frankfurt-hauptwache-20261206-768w.webp 768w, /assets/images/events/frankfurt-hauptwache-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
+</picture></a>
+<figcaption>③ Hauptwache. Shopping-district skyscrapers share the view with Christmas stalls (photographed in 2025).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_-_Weihnachtsmarkt_an_der_Hauptwache.jpg">Wikimedia Commons / Flickr</a>  / Author: Jorge Franganillo / License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP.</span></figcaption>
+</figure>
+<p><strong>Arrival from the main station or airport, and shopping | Allow 15–30 minutes</strong></p>
+<p>Close to S-Bahn and U-Bahn services, this northern gateway pairs easily with shopping on the Zeil. The historic building on the square, surrounding shops and illuminated stalls give the market a more urban character than the half-timbered setting of ①.</p>
+<p>It is also a useful place to meet at the station and buy something warm before starting your walk. To cover the whole market, first visit ④ to the southwest, return to ③ and continue southeast to ⑤ towards the old town. Take care not to block station exits or gaps between stalls when stopping.</p>
+<h3 class="venue-heading article-heading-with-map" id="4-ロスマルクト広場-roßmarkt-高層ビルとクリスマスピラミッド"><span class="article-heading-label" id="4-ロスマルクト広場-roßmarkt-高層ビルとクリスマスピラミッド-label">④ Roßmarkt: skyscrapers and a Christmas pyramid</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11228,8.67669" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="4-ロスマルクト広場-roßmarkt-高層ビルとクリスマスピラミッド-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
+<div data-article-gallery="frankfurt-christmas-market-2026-guide-venue-galleries:1" data-gallery-asset="frankfurt-christmas-market-2026-guide-venue-galleries">
+<figure class="article-inline-figure">
+<a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-rossmarkt-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
+<source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-rossmarkt-20261206-480w.webp">
+<source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-rossmarkt-20261206-768w.webp">
+<img src="/assets/images/events/frankfurt-rossmarkt-20261206.webp" alt="The large Christmas pyramid on Roßmarkt with skyscrapers behind it" width="1440" height="2160" srcset="/assets/images/events/frankfurt-rossmarkt-20261206-480w.webp 480w, /assets/images/events/frankfurt-rossmarkt-20261206-768w.webp 768w, /assets/images/events/frankfurt-rossmarkt-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
+</picture></a>
+<figcaption>④ Roßmarkt. A Christmas pyramid against modern towers creates a distinctly Frankfurt scene (photographed in 2026).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Frankfurter_Weihnachtsmarkt_2026_(Roßmarkt).jpg">Wikimedia Commons</a>  / Author: Dr. Thomas Liptak / License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP; shared under the same CC BY-SA 4.0 license.</span></figcaption>
+</figure>
+</div>
+<p><strong>City lights, drinks and short visits | Allow 20–35 minutes</strong></p>
+<p>Weihnachts-Roßmarkt lies southwest of ③. Its large Christmas pyramid, with modern buildings beyond, offers a different photograph from the old town. The tourist board also lists a Ferris wheel here, but rides cost extra even though market admission is free. Check the signs on site for prices and operating information.</p>
+<p>Stop for a warm drink before heading to ⑤, or take a break after shopping. Step back to see the whole pyramid, then move closer to the stalls for a different perspective. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Tourist board’s Roßmarkt guide</a></p>
+<h3 class="venue-heading article-heading-with-map" id="5-シュトルツェ広場-rosa-weihnacht-friedrich-stoltze-platz-ピンクの灯りに集う"><span class="article-heading-label" id="5-シュトルツェ広場-rosa-weihnacht-friedrich-stoltze-platz-ピンクの灯りに集う-label">⑤ Rosa Weihnacht (Friedrich-Stoltze-Platz): an evening in pink</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.11274,8.67975" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="5-シュトルツェ広場-rosa-weihnacht-friedrich-stoltze-platz-ピンクの灯りに集う-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
+<figure class="article-inline-figure">
+<a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-rosa-weihnacht-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
+<source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-rosa-weihnacht-20261206-480w.webp">
+<source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-rosa-weihnacht-20261206-768w.webp">
+<img src="/assets/images/events/frankfurt-rosa-weihnacht-20261206.webp" alt="The pink Christmas tree and surrounding stalls at Rosa Weihnacht" width="1024" height="684" srcset="/assets/images/events/frankfurt-rosa-weihnacht-20261206-480w.webp 480w, /assets/images/events/frankfurt-rosa-weihnacht-20261206-768w.webp 768w, /assets/images/events/frankfurt-rosa-weihnacht-20261206.webp 1024w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
+</picture></a>
+<figcaption>⑤ Rosa Weihnacht at Friedrich-Stoltze-Platz. A vivid pink tree and decorations brighten the small square (photographed in 2024).<span class="article-photo-credit">Source: <a href="https://www.flickr.com/photos/7c0/54169997060">Flickr — Pink Christmas tree</a>  / Author: conceptphoto.info / License: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP.</span></figcaption>
+</figure>
+<p><strong>Friends, dates and an inclusive atmosphere | Allow 25–45 minutes</strong></p>
+<p>A little southeast of ③ is a small square decorated in pink. This is Rosa Weihnacht, presented as a place for the LGBTQ+ community and everyone to enjoy together. Wooden stalls around the pink tree, winery-produced Glühwein and rum-based Feuerzangenbowle are among its highlights. The organiser provides separate seating reservation information for group visits.</p>
+<p>Food includes sausages, potato pancakes and soup, and there is covered seating. Groups wanting reserved seats should check the organiser’s booking information. From ⑤ to ②, follow Liebfrauenberg and Neue Kräme, browsing stalls as you approach the old town. <a href="https://www.regenbogenevents.de/rosa-weihnacht">Rosa Weihnacht stalls and seating</a></p>
+<h3 class="venue-heading article-heading-with-map" id="6-マイン川沿い-mainkai-fahrtor-川風と家族の体験を楽しむ"><span class="article-heading-label" id="6-マイン川沿い-mainkai-fahrtor-川風と家族の体験を楽しむ-label">⑥ Mainkai riverfront (Mainkai / Fahrtor): river views and family activities</span><a class="article-heading-map" href="https://www.google.com/maps/search/?api=1&amp;query=50.10934,8.68191" target="_blank" rel="noopener noreferrer" aria-label="Open in Google Maps" aria-describedby="6-マイン川沿い-mainkai-fahrtor-川風と家族の体験を楽しむ-label" title="Open in Google Maps"><img class="article-map-icon" src="/assets/icons/google-maps-pin.png" width="32" height="32" alt="" aria-hidden="true" decoding="async"></a></h3>
+<p><strong>Families and river views | Allow 30–60 minutes, plus about an hour for an onboard programme</strong></p>
+<p>Leave the south side of ① through Fahrtor and the view opens onto the Main. In 2026, the area east of the bridge offers craft activities, children’s rides, and music and storytelling on a boat. It is an easy place to plan separate time for browsing stalls and for children to join an activity.</p>
+<p>Craft sessions and onboard programmes run at set times in the afternoon, so a morning visit will not necessarily offer the same activities. The riverfront is exposed to the wind: build in a warm break. There is also an evening Advent projection on the riverside of the Historical Museum. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Official children’s programme</a></p>
+<h2 id="北から旧市街-川辺へ歩くモデルコース">Walking routes from the shopping district to the old town and river</h2>
+<p>For a walk through all six areas, consider <strong>④ → ③ → ⑤ → ② → ① → ⑥</strong>. From ③ head southeast to ⑤, then south through Liebfrauenberg and Neue Kräme to ②. From ①, pass through Fahrtor to reach the river.</p>
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-4-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-4-scroll-hint" tabindex="0">
+<table class="jc-info-table" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Plan and approximate total duration</th><th role="columnheader" scope="col">Route and what to do</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Plan and approximate total duration">Around 90 minutes: a short first visit</td><td role="cell" data-label="Route and what to do">Dom/Römer station → ② Paulsplatz → ① Römerberg for the tree and local sweets → ⑥ Mainkai riverfront. Focus on the old town, leaving boat programmes and indoor exhibitions for a longer visit</td></tr>
+<tr role="row"><td role="cell" data-label="Plan and approximate total duration">3–4 hours: all six areas</td><td role="cell" data-label="Route and what to do">Hauptwache station → ④ Roßmarkt → ③ Hauptwache → a break at ⑤ Rosa Weihnacht → ② → ① → ⑥. Allow time for food, drinks and shopping</td></tr>
+<tr role="row"><td role="cell" data-label="Plan and approximate total duration">2–3 hours: evening views and tower brass music</td><td role="cell" data-label="Route and what to do">Lights at ⑤ → ② → the 18:00 Wednesday or Saturday performance at ① → the river at ⑥. For the animated projection, aim for five minutes past the hour</td></tr>
+<tr role="row"><td role="cell" data-label="Plan and approximate total duration">2–3 hours: with children</td><td role="cell" data-label="Route and what to do">Choose one craft session or onboard programme at ⑥ → the tree at ①. The earlier weekend boat session leaves more time for a stroll afterwards</td></tr>
+<tr role="row"><td role="cell" data-label="Plan and approximate total duration">Half a day: culture and shopping</td><td role="cell" data-label="Route and what to do">Paulskirche art exhibition at ② → Römerhallen and stalls at ① → ⑤ → ③. Check exhibition closing times first</td></tr>
+<tr role="row"><td role="cell" data-label="Plan and approximate total duration">From 23 December</td><td role="cell" data-label="Route and what to do">The market has finished. From Dom/Römer station, walk to the timber-framed square at ① and the river at ⑥. Check other events if you want to visit stalls.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><strong>Walking times alone</strong> are roughly 3–5 minutes from ④ to ③, 3–5 from ③ to ⑤, 7–10 from ⑤ to ②, 3–5 from ② to ①, and 5–10 from ① to the children’s area at ⑥. Allow about 25–40 minutes in total, then add time at each area, at crossings and in crowds. The total durations above do not guarantee a train or flight connection.</p>
+<h2 id="食べ物-飲み物-お土産と予算">Food, drinks, gifts and budgets</h2>
+<h3 id="地元で楽しむ食べ物とお土産">Local food and gifts</h3>
+<p>Look for Bethmännchen and hot apple wine in Frankfurt. The marzipan sweets are recognisable by the three almond halves.</p>
+<p><strong>Prune figures are decorative souvenirs.</strong> Quetschemännchen have a body made of dried plums and a walnut head. In the 19th century, they were reportedly also given as tokens of affection. Browse them as little craft objects to take home, rather than as another dish to eat. <a href="https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html">City cultural reference</a> ／ <a href="/germany/en/events/columns/christmas-tree-origin-germany/">Related guide: the origins of the Christmas tree</a></p>
+<div class="bird-profile-grid cologne-food-grid cologne-local-food-grid">
+<article class="bird-profile-card cologne-food-card">
+<figure class="cologne-food-figure">
+<div class="bird-card-media"><img src="/assets/images/events/christmas-food/marzipan.webp" alt="Bethmännchen" class="bird-card-image" width="800" height="600" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+<figcaption><span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:German_Marzipan_L%C3%BCbecker_Vielfalt.jpg">Wikimedia Commons</a>  / Author: Like_the_Grand_Canyon / Licence: <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>  / Edited: resized and converted to WebP. Published under the same licence.</span></figcaption>
+</figure>
+<div class="bird-card-body">
+<h3>Bethmännchen</h3>
+<p>A Frankfurt marzipan speciality topped with three almond halves. The image illustrates marzipan generally.</p>
+<p><a href="https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt">Frankfurt Tourism Office Guide</a></p>
+</div>
+</article>
+</div>
 
-                  </figure></td><td role="cell" class="article-illustrated-table-name" data-label="German name"><span lang="de">Bethmännchen</span></td><td role="cell" class="article-illustrated-table-local-name" data-label="English name">Baked marzipan sweets</td><td role="cell" class="article-illustrated-table-description" data-label="Description">A bite-sized local sweet with three distinctive almond halves.</td></tr>
-                  <tr role="row"><td role="cell" class="article-illustrated-table-media" data-label="Illustration"><figure class="article-inline-figure">
-                    <a class="article-inline-image-zoom" href="/assets/images/events/cologne-food-bratwurst-ai-20261205.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-                      <img src="/assets/images/events/cologne-food-bratwurst-ai-20261205.webp" alt="Bratwurst" width="768" height="768" srcset="/assets/images/events/cologne-food-bratwurst-ai-20261205-480w.webp 480w, /assets/images/events/cologne-food-bratwurst-ai-20261205.webp 768w" sizes="(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)" loading="lazy" decoding="async">
-                    </picture></a>
-
-                  </figure></td><td role="cell" class="article-illustrated-table-name" data-label="German name"><span lang="de">Bratwurst</span></td><td role="cell" class="article-illustrated-table-local-name" data-label="English name">Grilled sausage</td><td role="cell" class="article-illustrated-table-description" data-label="Description">A freshly grilled sausage served with bread.</td></tr>
-                  <tr role="row"><td role="cell" class="article-illustrated-table-media" data-label="Illustration"><figure class="article-inline-figure">
-                    <a class="article-inline-image-zoom" href="/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-                      <img src="/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp" alt="Reibekuchen" width="768" height="768" srcset="/assets/images/events/cologne-food-reibekuchen-ai-20261205-480w.webp 480w, /assets/images/events/cologne-food-reibekuchen-ai-20261205.webp 768w" sizes="(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)" loading="lazy" decoding="async">
-                    </picture></a>
-
-                  </figure></td><td role="cell" class="article-illustrated-table-name" data-label="German name"><span lang="de">Reibekuchen</span></td><td role="cell" class="article-illustrated-table-local-name" data-label="English name">Potato pancakes</td><td role="cell" class="article-illustrated-table-description" data-label="Description">Finely grated potato formed into flat pancakes and fried.</td></tr>
-                  <tr role="row"><td role="cell" class="article-illustrated-table-media" data-label="Illustration"><figure class="article-inline-figure">
-                    <a class="article-inline-image-zoom" href="/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-                      <img src="/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp" alt="Gebrannte Mandeln" width="768" height="768" srcset="/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205-480w.webp 480w, /assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp 768w" sizes="(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)" loading="lazy" decoding="async">
-                    </picture></a>
-
-                  </figure></td><td role="cell" class="article-illustrated-table-name" data-label="German name"><span lang="de">Gebrannte Mandeln</span></td><td role="cell" class="article-illustrated-table-local-name" data-label="English name">Candied almonds</td><td role="cell" class="article-illustrated-table-description" data-label="Description">Toasted almonds with a crisp sugar coating.</td></tr>
-                  <tr role="row"><td role="cell" class="article-illustrated-table-media" data-label="Illustration"><figure class="article-inline-figure">
-                    <a class="article-inline-image-zoom" href="/assets/images/events/cologne-food-gluehwein-ai-20261205.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-                      <img src="/assets/images/events/cologne-food-gluehwein-ai-20261205.webp" alt="Mulled wine" width="768" height="768" srcset="/assets/images/events/cologne-food-gluehwein-ai-20261205-480w.webp 480w, /assets/images/events/cologne-food-gluehwein-ai-20261205.webp 768w" sizes="(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)" loading="lazy" decoding="async">
-                    </picture></a>
-
-                  </figure></td><td role="cell" class="article-illustrated-table-name" data-label="German name"><span lang="de">Glühwein</span></td><td role="cell" class="article-illustrated-table-local-name" data-label="English name">Mulled wine</td><td role="cell" class="article-illustrated-table-description" data-label="Description">Wine warmed with spices for a winter drink.</td></tr>
-                  <tr role="row"><td role="cell" class="article-illustrated-table-media" data-label="Illustration"><figure class="article-inline-figure">
-                    <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-                      <img src="/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206.webp" alt="Heißer Apfelwein" width="768" height="768" srcset="/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206-480w.webp 480w, /assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206.webp 768w" sizes="(max-width: 600px) calc(100vw - 32px), min(400px, 45vw)" loading="lazy" decoding="async">
-                    </picture></a>
-
-                  </figure></td><td role="cell" class="article-illustrated-table-name" data-label="German name"><span lang="de">Heißer Apfelwein</span></td><td role="cell" class="article-illustrated-table-local-name" data-label="English name">Hot apple wine</td><td role="cell" class="article-illustrated-table-description" data-label="Description">Warmed fermented apple wine, a Frankfurt speciality.</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <p><a href="https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt">The tourist board’s guide to local specialities</a> and <a href="https://www.regenbogenevents.de/rosa-weihnacht">Rosa Weihnacht’s stall guide</a> list these foods and drinks. Apple wine also contains alcohol. Ask individual stalls which warm alcohol-free drinks they serve.</p>
-          <p><strong>The story behind the sweet: </strong> Bethmännchen take their name from the Bethmann banking family. According to the traditional account, they were created around 1838, and the almond halves representing the family’s sons were reduced from four to three. <a href="https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-bethmaennchen">Hesse tourist board’s account of Bethmännchen</a></p>
-          <p><strong>Prune figures are decorative souvenirs.</strong> Quetschemännchen have a body made of dried plums and a walnut head. In the 19th century, they were reportedly also given as tokens of affection. Browse them as little craft objects to take home, rather than as another dish to eat. <a href="https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html">City cultural reference</a> ／ <a href="/germany/en/events/columns/christmas-tree-origin-germany/">Related guide: the origins of the Christmas tree</a></p>
-          <p><strong>Pfand is the refundable cup deposit.</strong> It is charged separately from the drink and refunded when you return the cup to an accepted return point. You forgo the refund if you keep the cup. Ask how much the deposit is and which stalls accept returns when ordering.</p>
-          <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-4-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
-            <div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-4-scroll-hint" tabindex="0">
-              <table class="jc-info-table" role="table">
-                <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Visit style</th><th role="columnheader" scope="col">Estimated budget per person, excluding transport</th></tr></thead>
-                <tbody role="rowgroup">
-                  <tr role="row"><td role="cell" data-label="Visit style">A snack and a warm drink</td><td role="cell" data-label="Estimated budget per person, excluding transport">Around €15–25</td></tr>
-                  <tr role="row"><td role="cell" data-label="Visit style">Food, drinks and something sweet over half a day</td><td role="cell" data-label="Estimated budget per person, excluding transport">Around €25–45</td></tr>
-                  <tr role="row"><td role="cell" data-label="Visit style">Crafts and rides as well</td><td role="cell" data-label="Estimated budget per person, excluding transport">Add the cost of the items or activities you choose</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <p>These are editorial planning estimates, not verified prices for individual stalls. Keep some extra cash available for refundable cup deposits, which you still need to pay up front.</p>
-          <p>Useful phrases include <strong>“Eine Tüte Bethmännchen, bitte.” (A bag of Bethmännchen, please)</strong> at a stall, and <strong>“Wo kann ich die Tasse zurückgeben?” (Where can I return the cup?)</strong> when returning a cup. Practise ordering, checking alcohol-free options, deposits and payment in <a href="/germany/en/learn-german/christmas-market-phrases/">Related guide: German for Christmas markets</a>.<a href="/germany/en/events/columns/gluehwein-christmas-market-guide/"> Related guide: enjoying Glühwein</a></p>
-          <h2 id="金管演奏-子どもの工作-船上プログラム">Tower brass music, children’s crafts and onboard programmes</h2>
-          <h3 id="塔から響く金管演奏-1-レーマーベルク広場">Brass music from the tower: ① Römerberg</h3>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-alte-nikolaikirche-20261206-480w.webp">
-              <source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-alte-nikolaikirche-20261206-768w.webp">
-              <img src="/assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp" alt="The rooftop gallery and spire of Alte Nikolaikirche above Christmas market stalls" width="1440" height="1529" srcset="/assets/images/events/frankfurt-alte-nikolaikirche-20261206-480w.webp 480w, /assets/images/events/frankfurt-alte-nikolaikirche-20261206-768w.webp 768w, /assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>The rooftop gallery and spire of Alte Nikolaikirche above the market stalls (photographed in 2025).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Ancienne_%C3%89glise_Saint_Nicolas_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_4.jpg">Wikimedia Commons</a>  / Author: Chabe01 / License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP; shared under the same CC BY-SA 4.0 license.</span></figcaption>
-          </figure>
-          <p>Christmas brass music rings out over the square from the rooftop gallery of Old St Nicholas Church. <strong>Regular performances are on Wednesdays and Saturdays at 18:00. As of 6 December, the remaining dates are 9, 12, 16 and 19 December.</strong> You can listen to the music across the square as part of a free visit to the market. Plan around these regular performances, separately from the opening ceremony that has already taken place. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">2026 performance dates</a></p>
-          <h3 id="子どもの工作と船-6-マイン川沿い">Children’s crafts and the boat: ⑥ Mainkai riverfront</h3>
-          <figure class="article-inline-figure">
-            <a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
-              <source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-480w.webp">
-              <source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-768w.webp">
-              <img src="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206.webp" alt="Illustration of hands making Christmas cards and bottle-cap magnets at a wooden table" width="1440" height="960" srcset="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-480w.webp 480w, /assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-768w.webp 768w, /assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
-            </picture></a>
-            <figcaption>Christmas card and bottle-cap magnet crafts, illustrated with AI.</figcaption>
-          </figure>
-          <p>Craft activities, rides and onboard performances have different times and charges even within the same riverside area. Pick one activity first and arrive for its opening or registration time, then fit a stroll around the stalls around it.</p>
-          <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-5-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
-            <div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-5-scroll-hint" tabindex="0">
-              <table class="jc-info-table" role="table">
-                <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Activity</th><th role="columnheader" scope="col">2026 schedule</th><th role="columnheader" scope="col">Prices and participation</th></tr></thead>
-                <tbody role="rowgroup">
-                  <tr role="row"><td role="cell" data-label="Activity">Craft workshop</td><td role="cell" data-label="2026 schedule">Monday–Friday 16:00–19:00; Saturday–Sunday 12:00–19:00</td><td role="cell" data-label="Prices and participation">Candle-making and wood crafts: €5. Cards and bottle-cap magnets: free. Check registration and available places on site</td></tr>
-                  <tr role="row"><td role="cell" data-label="Activity">Onboard music, storytelling and more</td><td role="cell" data-label="2026 schedule">Monday–Friday 16:00–17:00; Saturday–Sunday 13:00–14:00 and 15:00–16:00</td><td role="cell" data-label="Prices and participation">Free admission; no online reservations. Doors open at 15:30 on weekdays and 12:30 at weekends</td></tr>
-                  <tr role="row"><td role="cell" data-label="Activity">Bread on a stick over a fire (Stockbrot)</td><td role="cell" data-label="2026 schedule">Tuesday and Thursday 15:00–17:00</td><td role="cell" data-label="Prices and participation">Check participation conditions and prices on site</td></tr>
-                  <tr role="row"><td role="cell" data-label="Activity">Decorating gingerbread figures</td><td role="cell" data-label="2026 schedule">Daily during the market season, at a dedicated stall</td><td role="cell" data-label="Prices and participation">Check times and prices at the stall</td></tr>
-                  <tr role="row"><td role="cell" data-label="Activity">Children’s carousel and Ferris wheel</td><td role="cell" data-label="2026 schedule">Subject to the day’s operating schedule</td><td role="cell" data-label="Prices and participation">Rides cost extra. Check age, height and other requirements for each ride</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <p><a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Tourist board’s children’s programme</a> ／ <a href="https://www.primus-linie.de/de/fahrten/weihnachtsschiff-auf-dem-kinderweihnachtsmarkt-193">Primus-Linie’s 2026 onboard programme</a></p>
-          <p>The boat has space for <strong>about 60 children</strong>, and admission closes when it is full. The table describes activities aboard the boat; it does not advertise an included sightseeing cruise. Food and drink brought from outside may not be consumed on board.</p>
-          <h3 id="屋内のアート展と-川辺の光のカレンダー">Indoor art and a riverside calendar of light</h3>
-          <p>Paulskirche at ② and the Römerhallen at ① showcase work by local artists, offering an alternative to gifts from the market stalls. Both normally open from 12:00 to 20:00, closing at 18:00 on the final day, 21 December. For Paulskirche, this guide follows organiser BBK’s dates; the difference from the tourist board’s 20 December end date is explained at the beginning. <a href="https://bbk-frankfurt.de/index.php/home">Exhibition dates from the organiser</a></p>
-          <p>An Advent calendar is projected onto the riverside of the Historical Museum near ⑥. <strong>Short animations appear at five minutes past each hour from 17:05 to 21:05, on 1–24 December</strong>. The regular projection runs from 15:00 to 21:15. Unlike the market stalls, the projection is advertised to continue until Christmas Eve. <a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/adventskalender-als-lichtprojektion-am-hmf/">City of Frankfurt’s projection information</a></p>
-          <h2 id="中央駅-空港-車でのアクセス">Getting here from the main station, airport or by car</h2>
-          <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-6-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
-            <div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-6-scroll-hint" tabindex="0">
-              <table class="jc-info-table" role="table">
-                <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Starting point and destination</th><th role="columnheader" scope="col">Suggested approach</th></tr></thead>
-                <tbody role="rowgroup">
-                  <tr role="row"><td role="cell" data-label="Starting point and destination">Main station to ① and ②</td><td role="cell" data-label="Suggested approach">Take U4 or U5 to Dom/Römer. The Römer/Paulskirche stop for trams 11, 12 and 14 is also close to the market</td></tr>
-                  <tr role="row"><td role="cell" data-label="Starting point and destination">Main station to ③, ④ and ⑤</td><td role="cell" data-label="Suggested approach">Use Hauptwache station as your starting point. Check the day’s S-Bahn or U-Bahn connections in a journey planner</td></tr>
-                  <tr role="row"><td role="cell" data-label="Starting point and destination">On foot from the main station</td><td role="cell" data-label="Suggested approach">Allow roughly 20–30 minutes to the old town as a planning estimate. Luggage, crossings and market crowds affect the walk</td></tr>
-                  <tr role="row"><td role="cell" data-label="Starting point and destination">From the airport</td><td role="cell" data-label="Suggested approach">S8 and S9 provide a direct connection towards Frankfurt from the Regionalbahnhof. Plan for Hauptwache or a change at the main station, depending on your destination</td></tr>
-                  <tr role="row"><td role="cell" data-label="Starting point and destination">Drive, then use public transport</td><td role="cell" data-label="Suggested approach">The city lists P+R options including Stadion, Kalbach, Höchst Farbwerke and Borsigallee</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <p><a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/mit-bus-und-bahn-durch-die-adventszeit/">City’s Advent 2026 transport information</a> ／ <a href="https://www.rmv.de/c/de/start/">RMV journey and fare planner</a> ／ <a href="https://www.frankfurt-airport.com/de/anreise-parken/an-und-abreise/mit-der-bahn.html">Airport’s official rail information</a></p>
-          <p>The airport’s Regionalbahnhof is on the lower level, level 0, of Terminal 1. Allow time to reach it if arriving at another terminal. During a flight connection, first account for disembarkation, immigration, luggage, security and the boarding deadline, then check trains in both directions. There is no single airport-to-market time or minimum connection length that works for everyone.</p>
-          <p>There is no dedicated market car park, and traffic restrictions affect nearby streets. For central car parks such as Dom/Römer and Hauptwache, check space availability and prices with <a href="https://www.parkhausfrankfurt.de/">the parking operator</a>. Also check the parking conditions and public transport tickets required for your chosen P+R.<a href="/germany/en/living/germany-train-travel-guide/"> Related guide: travelling by train in Germany</a></p>
-          <h2 id="混雑-防寒-支払い-子連れの実用情報">Practical tips: crowds, cold weather, payment and families</h2>
-          <p><strong>Judge crowds on the day.</strong> Photograph and shop in daylight, then enjoy the lights at dusk for two different views of the same square. The tourist board points visitors to <a href="https://frankfurt.urbanpulse.de/">the city’s live crowd display</a> for Römer and Hauptwache. Do not assume a particular date or time will be quiet; leave room to move from ① towards ② or the river if it gets crowded.</p>
-          <p><strong>Prepare for slippery surfaces and river wind.</strong> Wear comfortable shoes with grip, gloves and a wind-resistant outer layer. You will stand still for drinks and food, so dress for those pauses as well as for walking.</p>
-          <p><strong>Check payment options at each stall.</strong> Do not assume every stall accepts cards. Carry a little cash for snacks and deposits, and ask where you can return a cup before moving to another area.</p>
-          <p><strong>Keep family plans manageable.</strong> One onboard programme at ⑥ already takes about an hour. Allow for toilets, food and warm breaks, and consider limiting your route to two or three areas. The official guide says free Kinder-Finder wristbands, on which you can write a phone number, are available at children’s rides.</p>
-          <p><strong>Check routes and facilities for wheelchairs and pushchairs.</strong> The tourist board describes the market as barrierearm, meaning designed to reduce barriers, but cobblestones, crowds and boat boarding present different conditions. Reduced-barrier toilets are listed at Mainkai, Paulsplatz, Hauptwache, Roßmarkt and Friedrich-Stoltze-Platz, among other locations. Check station lift operation and access arrangements for the craft activity or boat you plan to use.<a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"> Official FAQ, toilets and site plan</a></p>
-          <h2 id="12月24日以降-年末年始はどうなる">What is open on Christmas Eve and over New Year?</h2>
-          <div class="jc-table-region">
-            <p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-7-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
-            <div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-7-scroll-hint" tabindex="0">
-              <table class="jc-info-table" role="table">
-                <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">When you visit</th><th role="columnheader" scope="col">Areas and activities in this guide</th></tr></thead>
-                <tbody role="rowgroup">
-                  <tr role="row"><td role="cell" data-label="When you visit">Until 22 December</td><td role="cell" data-label="Areas and activities in this guide">Market stalls in areas ①–⑥. The indoor art exhibitions finish earlier, on 21 December</td></tr>
-                  <tr role="row"><td role="cell" data-label="When you visit">23 and 24 December</td><td role="cell" data-label="Areas and activities in this guide">The market stalls have closed. The Historical Museum’s riverside projection is officially advertised until 24 December</td></tr>
-                  <tr role="row"><td role="cell" data-label="When you visit">24 December, 17:00–17:30</td><td role="cell" data-label="Areas and activities in this guide">Frankfurter Stadtgeläut: church bells ring across the city. This is a separate event, not an extension of market opening</td></tr>
-                  <tr role="row"><td role="cell" data-label="When you visit">From Christmas Day through New Year</td><td role="cell" data-label="Areas and activities in this guide">The Christmas market in these six areas has ended. Check individual attractions and restaurants for holiday opening</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <p>The old town is still worth a walk after the stalls have gone, but visit by 22 December if the market is your main reason for coming. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Tourist board’s citywide bell-ringing guide</a> ／ <a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/adventskalender-als-lichtprojektion-am-hmf/">City’s Advent projection guide</a></p>
-          <h2 id="金融の街に残る-600年以上の市の記憶">More than 600 years of market history in a financial centre</h2>
-          <p>Frankfurt’s mix of skyscrapers and market stalls reflects a trading city with roots in the Middle Ages. The tourist board’s historical account dates written records of the Christmas-season market to 1393. It was once a place to buy local merchants’ and craftspeople’s wares and toys for children—a winter tradition that predates the Christmas trees visitors see today. <a href="https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2024">Tourist board’s historical account (2024 source)</a></p>
-          <p>The historic setting of ①, the towers at ④, the welcoming atmosphere of ⑤ and the children’s activities at ⑥ give this market several distinct faces within walking distance. Knowing the stories behind a sweet named after bankers or a traditional gift adds another dimension to browsing the stalls.</p>
-          <h2 id="よくある質問-faq">Frequently asked questions</h2>
-          <h3 id="フランクフルトの市場は一つですか-六つですか">Is there one Frankfurt Christmas market or six?</h3>
-          <p>This guide divides the central Frankfurt Christmas Market into six areas. Rosa Weihnacht has its own organiser information, but the six areas are not counted as six independent events. The number also does not include markets in other city districts.</p>
-          <h3 id="初めてなら何時間あるとよいですか">How much time should I allow for a first visit?</h3>
-          <p>Our planning estimate is around 90 minutes for a short walk through ①, ② and ⑥, or 3–4 hours for all six areas with food and shopping. Allow separate time for the boat programme, exhibitions, rides and travel to your train.</p>
-          <h3 id="予約や入場券は必要ですか">Do I need a reservation or admission ticket?</h3>
-          <p>Browsing the market is free. Group seating at Rosa Weihnacht and activities such as the boat or rides have their own conditions. The onboard programme is free, cannot be reserved online and stops admitting visitors once full.</p>
-          <h3 id="金管演奏は毎日ありますか">Does the tower brass music take place every day?</h3>
-          <p>The tower brass performances are on Wednesdays and Saturdays at 18:00. They are separate from the daily church bell music and stage programme. The remaining December performance dates are listed in the activities section.</p>
-          <h3 id="空港の乗り継ぎ中でも行けますか">Can I visit during a connection at the airport?</h3>
-          <p>Rail connections to the city are available, but usable time depends on your terminal, immigration, luggage, security and delays. First allow enough time for both journeys and boarding formalities; avoid squeezing in a market visit if the margin is too tight.</p>
-          <h3 id="12月24日にも屋台は開きますか">Will the stalls be open on Christmas Eve?</h3>
-          <p>The market stalls covered in this guide close for the season on 22 December. The projection and church bells on 24 December are separate events.</p>
-          <h2 id="次に行きたい街-関連記事">Other cities and related guides</h2>
-          <ul>
-            <li><a href="/germany/en/events/stuttgart-christmas-market-2026-guide/">Related guide: Stuttgart Christmas Market</a></li>
-            <li><a href="/germany/en/events/dresden-striezelmarkt-2026-guide/">Related guide: Dresden Striezelmarkt</a></li>
-            <li><a href="/germany/en/events/nuremberg-christkindlesmarkt-2026-guide/">Related guide: Nuremberg Christmas Market</a></li>
-          </ul>
+<h3 id="クリスマスマーケットの定番">Christmas market favourites</h3>
+<p>If you try just one local speciality, make it <strong>Bethmännchen</strong>. Look for a small, rounded marzipan sweet with a slightly pointed top and three almond halves attached lengthwise. Hot apple wine is another distinctly local choice. Sausages and potato pancakes are familiar favourites at markets across Germany.</p>
+<div class="bird-profile-grid cologne-food-grid" aria-describedby="cologne-food-note">
+<article class="bird-profile-card cologne-food-card">
+<figure class="cologne-food-figure">
+<div class="bird-card-media"><img src="/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206.webp" alt="Bethmännchen decorated with three almond halves" class="bird-card-image" width="768" height="768" srcset="/assets/images/events/frankfurt-food-bethmaennchen-ai-20261206-480w.webp 480w, /assets/images/events/frankfurt-food-bethmaennchen-ai-20261206.webp 768w" sizes="(max-width: 760px) calc(100vw - 32px), min(960px, 100vw - 64px)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+</figure>
+<div class="bird-card-body">
+<h3 lang="de">Bethmännchen</h3>
+<p><strong>Baked marzipan sweets</strong></p>
+<p>A bite-sized local sweet with three distinctive almond halves.</p>
+</div>
+</article>
+<article class="bird-profile-card cologne-food-card">
+<figure class="cologne-food-figure">
+<div class="bird-card-media"><img src="/assets/images/events/cologne-food-bratwurst-ai-20261205.webp" alt="Bratwurst" class="bird-card-image" width="768" height="768" srcset="/assets/images/events/cologne-food-bratwurst-ai-20261205-480w.webp 480w, /assets/images/events/cologne-food-bratwurst-ai-20261205.webp 768w" sizes="(max-width: 760px) calc(100vw - 32px), min(960px, 100vw - 64px)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+</figure>
+<div class="bird-card-body">
+<h3 lang="de">Bratwurst</h3>
+<p><strong>Grilled sausage</strong></p>
+<p>A freshly grilled sausage served with bread.</p>
+</div>
+</article>
+<article class="bird-profile-card cologne-food-card">
+<figure class="cologne-food-figure">
+<div class="bird-card-media"><img src="/assets/images/events/cologne-food-reibekuchen-ai-20261205.webp" alt="Reibekuchen" class="bird-card-image" width="768" height="768" srcset="/assets/images/events/cologne-food-reibekuchen-ai-20261205-480w.webp 480w, /assets/images/events/cologne-food-reibekuchen-ai-20261205.webp 768w" sizes="(max-width: 760px) calc(100vw - 32px), min(960px, 100vw - 64px)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+</figure>
+<div class="bird-card-body">
+<h3 lang="de">Reibekuchen</h3>
+<p><strong>Potato pancakes</strong></p>
+<p>Finely grated potato formed into flat pancakes and fried.</p>
+</div>
+</article>
+<article class="bird-profile-card cologne-food-card">
+<figure class="cologne-food-figure">
+<div class="bird-card-media"><img src="/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp" alt="Gebrannte Mandeln" class="bird-card-image" width="768" height="768" srcset="/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205-480w.webp 480w, /assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp 768w" sizes="(max-width: 760px) calc(100vw - 32px), min(960px, 100vw - 64px)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+</figure>
+<div class="bird-card-body">
+<h3 lang="de">Gebrannte Mandeln</h3>
+<p><strong>Candied almonds</strong></p>
+<p>Toasted almonds with a crisp sugar coating.</p>
+</div>
+</article>
+<article class="bird-profile-card cologne-food-card">
+<figure class="cologne-food-figure">
+<div class="bird-card-media"><img src="/assets/images/events/cologne-food-gluehwein-ai-20261205.webp" alt="Mulled wine" class="bird-card-image" width="768" height="768" srcset="/assets/images/events/cologne-food-gluehwein-ai-20261205-480w.webp 480w, /assets/images/events/cologne-food-gluehwein-ai-20261205.webp 768w" sizes="(max-width: 760px) calc(100vw - 32px), min(960px, 100vw - 64px)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+</figure>
+<div class="bird-card-body">
+<h3 lang="de">Glühwein</h3>
+<p><strong>Mulled wine</strong></p>
+<p>Wine warmed with spices for a winter drink.</p>
+</div>
+</article>
+<article class="bird-profile-card cologne-food-card">
+<figure class="cologne-food-figure">
+<div class="bird-card-media"><img src="/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206.webp" alt="Heißer Apfelwein" class="bird-card-image" width="768" height="768" srcset="/assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206-480w.webp 480w, /assets/images/events/frankfurt-food-heisser-apfelwein-ai-20261206.webp 768w" sizes="(max-width: 760px) calc(100vw - 32px), min(960px, 100vw - 64px)" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+</figure>
+<div class="bird-card-body">
+<h3 lang="de">Heißer Apfelwein</h3>
+<p><strong>Hot apple wine</strong></p>
+<p>Warmed fermented apple wine, a Frankfurt speciality.</p>
+</div>
+</article>
+</div>
+<p class="cologne-food-note" id="cologne-food-note">Food illustrations: AI-generated.</p>
+<p><a href="https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt">The tourist board’s guide to local specialities</a> and <a href="https://www.regenbogenevents.de/rosa-weihnacht">Rosa Weihnacht’s stall guide</a> list these foods and drinks. Apple wine also contains alcohol. Ask individual stalls which warm alcohol-free drinks they serve.</p>
+<p><strong>The story behind the sweet: </strong> Bethmännchen take their name from the Bethmann banking family. According to the traditional account, they were created around 1838, and the almond halves representing the family’s sons were reduced from four to three. <a href="https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-bethmaennchen">Hesse tourist board’s account of Bethmännchen</a></p>
+<p>These are editorial planning estimates, not verified prices for individual stalls. Keep some extra cash available for refundable cup deposits, which you still need to pay up front.</p>
+<figure class="reader-inline-card"><a class="reader-footer-card" href="/germany/en/events/columns/christmas-market-food-guide/" data-reader-card="">
+<div class="article-card-media card-media"><img src="/assets/img/events/christmas-market-food-guide-480w.webp" alt="" class="article-card-image" width="480" height="270" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+<div><strong data-reader-card-title="">German Christmas market food guide</strong><div class="reader-related-meta"><span data-reader-card-label="">Season &amp; culture</span><time datetime="2026-11-29">2026-11-29</time></div></div>
+</a><figcaption class="article-image-caption"><span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Reibekuchen_frying_on_a_large_griddle,_Erfurt_Christmas_market_2025.jpg">Wikimedia Commons</a>  / Author: Asif Masimov / FoodTour.info / Usage conditions: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>  / Processed: Trimmed to landscape format, resized, converted to WebP/JPEG. Published under the same license as the original image.</span></figcaption></figure>
+<h3 id="屋台での注文-支払い">Ordering and paying at stalls</h3>
+<p><strong>Pfand is the refundable cup deposit.</strong> It is charged separately from the drink and refunded when you return the cup to an accepted return point. You forgo the refund if you keep the cup. Ask how much the deposit is and which stalls accept returns when ordering.</p>
+<p>Useful phrases include <strong>“Eine Tüte Bethmännchen, bitte.” (A bag of Bethmännchen, please)</strong> at a stall, and <strong>“Wo kann ich die Tasse zurückgeben?” (Where can I return the cup?)</strong> when returning a cup. Practise ordering, checking alcohol-free options, deposits and payment in <a href="/germany/en/learn-german/christmas-market-phrases/">Related guide: German for Christmas markets</a>.<a href="/germany/en/events/columns/gluehwein-christmas-market-guide/"> Related guide: enjoying Glühwein</a></p>
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-5-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-5-scroll-hint" tabindex="0">
+<table class="jc-info-table" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">German phrases for the stalls</th><th role="columnheader" scope="col">Meaning</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="German phrases for the stalls">Einen Kinderpunsch, bitte.</td><td role="cell" data-label="Meaning">A children’s fruit punch, please.</td></tr>
+<tr role="row"><td role="cell" data-label="German phrases for the stalls">Kann ich mit Karte zahlen?</td><td role="cell" data-label="Meaning">Can I pay by card?</td></tr>
+<tr role="row"><td role="cell" data-label="German phrases for the stalls">Wo kann ich die Tasse zurückgeben?</td><td role="cell" data-label="Meaning">Where can I return the cup?</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figure class="reader-inline-card"><a class="reader-footer-card" href="/germany/en/learn-german/christmas-market-phrases/" data-reader-card="">
+<div class="article-card-media card-media"><img src="/assets/img/learn-german/christmas-market-phrases-munich-480w.webp" alt="" class="article-card-image" width="480" height="320" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+<div><strong data-reader-card-title="">German for Christmas markets</strong><div class="reader-related-meta"><span data-reader-card-label="">Seasonal occasions and greetings</span><time datetime="2026-12-06">2026-12-06</time></div></div>
+</a><figcaption class="article-image-caption"><span class="article-photo-credit">Source: <a href="https://www.pexels.com/photo/warm-mulled-wine-at-munich-christmas-market-29719838/">Pexels</a>  / Author: Bastian Riccardi / Licence: <a href="https://www.pexels.com/license/">Pexels License</a>  / Edits: landscape crop, resizing and conversion to WebP/JPEG.</span></figcaption></figure>
+<h3 id="1人分の予算">Budget per person</h3>
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-6-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-6-scroll-hint" tabindex="0">
+<table class="jc-info-table" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Visit style</th><th role="columnheader" scope="col">Estimated budget per person, excluding transport</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Visit style">A snack and a warm drink</td><td role="cell" data-label="Estimated budget per person, excluding transport">Around €15–25</td></tr>
+<tr role="row"><td role="cell" data-label="Visit style">Food, drinks and something sweet over half a day</td><td role="cell" data-label="Estimated budget per person, excluding transport">Around €25–45</td></tr>
+<tr role="row"><td role="cell" data-label="Visit style">Crafts and rides as well</td><td role="cell" data-label="Estimated budget per person, excluding transport">Add the cost of the items or activities you choose</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<h2 id="金管演奏-子どもの工作-船上プログラム">Tower brass music, children’s crafts and onboard programmes</h2>
+<h3 id="塔から響く金管演奏-1-レーマーベルク広場">Brass music from the tower: ① Römerberg</h3>
+<figure class="article-inline-figure">
+<a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
+<source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-alte-nikolaikirche-20261206-480w.webp">
+<source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-alte-nikolaikirche-20261206-768w.webp">
+<img src="/assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp" alt="The rooftop gallery and spire of Alte Nikolaikirche above Christmas market stalls" width="1440" height="1529" srcset="/assets/images/events/frankfurt-alte-nikolaikirche-20261206-480w.webp 480w, /assets/images/events/frankfurt-alte-nikolaikirche-20261206-768w.webp 768w, /assets/images/events/frankfurt-alte-nikolaikirche-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
+</picture></a>
+<figcaption>The rooftop gallery and spire of Alte Nikolaikirche above the market stalls (photographed in 2025).<span class="article-photo-credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Ancienne_%C3%89glise_Saint_Nicolas_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_4.jpg">Wikimedia Commons</a>  / Author: Chabe01 / License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>  / Changes: resized without changing the aspect ratio and converted to WebP; shared under the same CC BY-SA 4.0 license.</span></figcaption>
+</figure>
+<p>Christmas brass music rings out over the square from the rooftop gallery of Old St Nicholas Church. <strong>Regular performances are on Wednesdays and Saturdays at 18:00. As of 6 December, the remaining dates are 9, 12, 16 and 19 December.</strong> You can listen to the music across the square as part of a free visit to the market. Plan around these regular performances, separately from the opening ceremony that has already taken place. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">2026 performance dates</a></p>
+<h3 id="子どもの工作と船-6-マイン川沿い">Children’s crafts and the boat: ⑥ Mainkai riverfront</h3>
+<figure class="article-inline-figure">
+<a class="article-inline-image-zoom" href="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image (opens in a new tab)" title="Open full-size image"><picture>
+<source media="(max-width: 600px)" srcset="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-480w.webp">
+<source media="(max-width: 960px)" srcset="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-768w.webp">
+<img src="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206.webp" alt="Illustration of hands making Christmas cards and bottle-cap magnets at a wooden table" width="1440" height="960" srcset="/assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-480w.webp 480w, /assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206-768w.webp 768w, /assets/images/events/frankfurt-mainkai-family-illustration-ai-20261206.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 960px) calc(100vw - 48px), min(820px, 100vw - 64px)" loading="lazy" decoding="async">
+</picture></a>
+<figcaption>Christmas card and bottle-cap magnet crafts, illustrated with AI.</figcaption>
+</figure>
+<p>Craft activities, rides and onboard performances have different times and charges even within the same riverside area. Pick one activity first and arrive for its opening or registration time, then fit a stroll around the stalls around it.</p>
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-7-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-7-scroll-hint" tabindex="0">
+<table class="jc-info-table" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Activity</th><th role="columnheader" scope="col">2026 schedule</th><th role="columnheader" scope="col">Prices and participation</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Activity">Craft workshop</td><td role="cell" data-label="2026 schedule">Monday–Friday 16:00–19:00; Saturday–Sunday 12:00–19:00</td><td role="cell" data-label="Prices and participation">Candle-making and wood crafts: €5. Cards and bottle-cap magnets: free. Check registration and available places on site</td></tr>
+<tr role="row"><td role="cell" data-label="Activity">Onboard music, storytelling and more</td><td role="cell" data-label="2026 schedule">Monday–Friday 16:00–17:00; Saturday–Sunday 13:00–14:00 and 15:00–16:00</td><td role="cell" data-label="Prices and participation">Free admission; no online reservations. Doors open at 15:30 on weekdays and 12:30 at weekends</td></tr>
+<tr role="row"><td role="cell" data-label="Activity">Bread on a stick over a fire (Stockbrot)</td><td role="cell" data-label="2026 schedule">Tuesday and Thursday 15:00–17:00</td><td role="cell" data-label="Prices and participation">Check participation conditions and prices on site</td></tr>
+<tr role="row"><td role="cell" data-label="Activity">Decorating gingerbread figures</td><td role="cell" data-label="2026 schedule">Daily during the market season, at a dedicated stall</td><td role="cell" data-label="Prices and participation">Check times and prices at the stall</td></tr>
+<tr role="row"><td role="cell" data-label="Activity">Children’s carousel and Ferris wheel</td><td role="cell" data-label="2026 schedule">Subject to the day’s operating schedule</td><td role="cell" data-label="Prices and participation">Rides cost extra. Check age, height and other requirements for each ride</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Tourist board’s children’s programme</a> ／ <a href="https://www.primus-linie.de/de/fahrten/weihnachtsschiff-auf-dem-kinderweihnachtsmarkt-193">Primus-Linie’s 2026 onboard programme</a></p>
+<p>The boat has space for <strong>about 60 children</strong>, and admission closes when it is full. The table describes activities aboard the boat; it does not advertise an included sightseeing cruise. Food and drink brought from outside may not be consumed on board.</p>
+<h3 id="屋内のアート展と-川辺の光のカレンダー">Indoor art and a riverside calendar of light</h3>
+<p>Paulskirche at ② and the Römerhallen at ① showcase work by local artists, offering an alternative to gifts from the market stalls. Both normally open from 12:00 to 20:00, closing at 18:00 on the final day, 21 December. For Paulskirche, this guide follows organiser BBK’s dates; the difference from the tourist board’s 20 December end date is explained at the beginning. <a href="https://bbk-frankfurt.de/index.php/home">Exhibition dates from the organiser</a></p>
+<p>An Advent calendar is projected onto the riverside of the Historical Museum near ⑥. <strong>Short animations appear at five minutes past each hour from 17:05 to 21:05, on 1–24 December</strong>. The regular projection runs from 15:00 to 21:15. Unlike the market stalls, the projection is advertised to continue until Christmas Eve. <a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/adventskalender-als-lichtprojektion-am-hmf/">City of Frankfurt’s projection information</a></p>
+<h2 id="中央駅-空港-車でのアクセス">Getting here from the main station, airport or by car</h2>
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-8-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-8-scroll-hint" tabindex="0">
+<table class="jc-info-table" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Starting point and destination</th><th role="columnheader" scope="col">Suggested approach</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Starting point and destination">Main station to ① and ②</td><td role="cell" data-label="Suggested approach">Take U4 or U5 to Dom/Römer. The Römer/Paulskirche stop for trams 11, 12 and 14 is also close to the market</td></tr>
+<tr role="row"><td role="cell" data-label="Starting point and destination">Main station to ③, ④ and ⑤</td><td role="cell" data-label="Suggested approach">Use Hauptwache station as your starting point. Check the day’s S-Bahn or U-Bahn connections in a journey planner</td></tr>
+<tr role="row"><td role="cell" data-label="Starting point and destination">On foot from the main station</td><td role="cell" data-label="Suggested approach">Allow roughly 20–30 minutes to the old town as a planning estimate. Luggage, crossings and market crowds affect the walk</td></tr>
+<tr role="row"><td role="cell" data-label="Starting point and destination">From the airport</td><td role="cell" data-label="Suggested approach">S8 and S9 provide a direct connection towards Frankfurt from the Regionalbahnhof. Plan for Hauptwache or a change at the main station, depending on your destination</td></tr>
+<tr role="row"><td role="cell" data-label="Starting point and destination">Drive, then use public transport</td><td role="cell" data-label="Suggested approach">The city lists P+R options including Stadion, Kalbach, Höchst Farbwerke and Borsigallee</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/mit-bus-und-bahn-durch-die-adventszeit/">City’s Advent 2026 transport information</a> ／ <a href="https://www.rmv.de/c/de/start/">RMV journey and fare planner</a> ／ <a href="https://www.frankfurt-airport.com/de/anreise-parken/an-und-abreise/mit-der-bahn.html">Airport’s official rail information</a></p>
+<p>The airport’s Regionalbahnhof is on the lower level, level 0, of Terminal 1. Allow time to reach it if arriving at another terminal. During a flight connection, first account for disembarkation, immigration, luggage, security and the boarding deadline, then check trains in both directions. There is no single airport-to-market time or minimum connection length that works for everyone.</p>
+<p>There is no dedicated market car park, and traffic restrictions affect nearby streets. For central car parks such as Dom/Römer and Hauptwache, check space availability and prices with <a href="https://www.parkhausfrankfurt.de/">the parking operator</a>. Also check the parking conditions and public transport tickets required for your chosen P+R.<a href="/germany/en/living/germany-train-travel-guide/"> Related guide: travelling by train in Germany</a></p>
+<h2 id="混雑-防寒-支払い-子連れの実用情報">Practical tips: crowds, cold weather, payment and families</h2>
+<p><strong>Judge crowds on the day.</strong> Photograph and shop in daylight, then enjoy the lights at dusk for two different views of the same square. The tourist board points visitors to <a href="https://frankfurt.urbanpulse.de/">the city’s live crowd display</a> for Römer and Hauptwache. Do not assume a particular date or time will be quiet; leave room to move from ① towards ② or the river if it gets crowded.</p>
+<p><strong>Prepare for slippery surfaces and river wind.</strong> Wear comfortable shoes with grip, gloves and a wind-resistant outer layer. You will stand still for drinks and food, so dress for those pauses as well as for walking.</p>
+<p><strong>Check payment options at each stall.</strong> Do not assume every stall accepts cards. Carry a little cash for snacks and deposits, and ask where you can return a cup before moving to another area.</p>
+<p><strong>Keep family plans manageable.</strong> One onboard programme at ⑥ already takes about an hour. Allow for toilets, food and warm breaks, and consider limiting your route to two or three areas. The official guide says free Kinder-Finder wristbands, on which you can write a phone number, are available at children’s rides.</p>
+<p><strong>Check routes and facilities for wheelchairs and pushchairs.</strong> The tourist board describes the market as barrierearm, meaning designed to reduce barriers, but cobblestones, crowds and boat boarding present different conditions. Reduced-barrier toilets are listed at Mainkai, Paulsplatz, Hauptwache, Roßmarkt and Friedrich-Stoltze-Platz, among other locations. Check station lift operation and access arrangements for the craft activity or boat you plan to use.<a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"> Official FAQ, toilets and site plan</a></p>
+<h2 id="12月24日以降-年末年始はどうなる">What is open on Christmas Eve and over New Year?</h2>
+<div class="jc-table-region">
+<p class="jc-table-scroll-hint" id="frankfurt-christmas-market-2026-guide-table-9-scroll-hint">Scroll horizontally to see the whole table. You can also focus the table and use the left and right arrow keys.</p>
+<div class="jc-table-wrap" role="region" aria-label="Article table, scrollable horizontally" aria-describedby="frankfurt-christmas-market-2026-guide-table-9-scroll-hint" tabindex="0">
+<table class="jc-info-table" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">When you visit</th><th role="columnheader" scope="col">Areas and activities in this guide</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="When you visit">Until 22 December</td><td role="cell" data-label="Areas and activities in this guide">Market stalls in areas ①–⑥. The indoor art exhibitions finish earlier, on 21 December</td></tr>
+<tr role="row"><td role="cell" data-label="When you visit">23 and 24 December</td><td role="cell" data-label="Areas and activities in this guide">The market stalls have closed. The Historical Museum’s riverside projection is officially advertised until 24 December</td></tr>
+<tr role="row"><td role="cell" data-label="When you visit">24 December, 17:00–17:30</td><td role="cell" data-label="Areas and activities in this guide">Frankfurter Stadtgeläut: church bells ring across the city. This is a separate event, not an extension of market opening</td></tr>
+<tr role="row"><td role="cell" data-label="When you visit">From Christmas Day through New Year</td><td role="cell" data-label="Areas and activities in this guide">The Christmas market in these six areas has ended. Check individual attractions and restaurants for holiday opening</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The old town is still worth a walk after the stalls have gone, but visit by 22 December if the market is your main reason for coming. <a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Tourist board’s citywide bell-ringing guide</a> ／ <a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/adventskalender-als-lichtprojektion-am-hmf/">City’s Advent projection guide</a></p>
+<h2 id="金融の街に残る-600年以上の市の記憶">More than 600 years of market history in a financial centre</h2>
+<p>Frankfurt’s mix of skyscrapers and market stalls reflects a trading city with roots in the Middle Ages. The tourist board’s historical account dates written records of the Christmas-season market to 1393. It was once a place to buy local merchants’ and craftspeople’s wares and toys for children—a winter tradition that predates the Christmas trees visitors see today. <a href="https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2024">Tourist board’s historical account (2024 source)</a></p>
+<p>The historic setting of ①, the towers at ④, the welcoming atmosphere of ⑤ and the children’s activities at ⑥ give this market several distinct faces within walking distance. Knowing the stories behind a sweet named after bankers or a traditional gift adds another dimension to browsing the stalls.</p>
+<h2 id="よくある質問-faq">Frequently asked questions</h2>
+<div class="cologne-faq">
+<h3 id="フランクフルトの市場は一つですか-六つですか">Is there one Frankfurt Christmas market or six?</h3>
+<p>This guide divides the central Frankfurt Christmas Market into six areas. Rosa Weihnacht has its own organiser information, but the six areas are not counted as six independent events. The number also does not include markets in other city districts.</p>
+<h3 id="初めてなら何時間あるとよいですか">How much time should I allow for a first visit?</h3>
+<p>Our planning estimate is around 90 minutes for a short walk through ①, ② and ⑥, or 3–4 hours for all six areas with food and shopping. Allow separate time for the boat programme, exhibitions, rides and travel to your train.</p>
+<h3 id="予約や入場券は必要ですか">Do I need a reservation or admission ticket?</h3>
+<p>Browsing the market is free. Group seating at Rosa Weihnacht and activities such as the boat or rides have their own conditions. The onboard programme is free, cannot be reserved online and stops admitting visitors once full.</p>
+<h3 id="金管演奏は毎日ありますか">Does the tower brass music take place every day?</h3>
+<p>The tower brass performances are on Wednesdays and Saturdays at 18:00. They are separate from the daily church bell music and stage programme. The remaining December performance dates are listed in the activities section.</p>
+<h3 id="空港の乗り継ぎ中でも行けますか">Can I visit during a connection at the airport?</h3>
+<p>Rail connections to the city are available, but usable time depends on your terminal, immigration, luggage, security and delays. First allow enough time for both journeys and boarding formalities; avoid squeezing in a market visit if the margin is too tight.</p>
+<h3 id="12月24日にも屋台は開きますか">Will the stalls be open on Christmas Eve?</h3>
+<p>The market stalls covered in this guide close for the season on 22 December. The projection and church bells on 24 December are separate events.</p>
+<h3 id="どの時間帯に行けばよい">When should I visit?</h3>
+<p>The six central areas open Mon–Sat 10:00–21:00 and Sun 11:00–21:00. Exhibitions and activities on the boat have separate hours.</p>
+<h3 id="12月24日以降も市場は開いている">Are the markets open from 24 December?</h3>
+<p>All six city-centre areas finish on 22 December. For later dates, choose a separate event and check the organiser’s hours.</p>
+<h3 id="入場料はかかる">Is there an admission charge?</h3>
+<p>Market entry is free. Rides, food and craft activities have their own conditions.</p>
+<h3 id="子ども連れなら-どの会場がよい">Which venue works best with children?</h3>
+<p>Pair the tree at ① with crafts or a boat activity at ⑥, subject to the programme and availability.</p>
+<h3 id="カードだけで回れますか">Can I use a card everywhere?</h3>
+<p>Card acceptance varies by stall. Bring a card and some cash in small denominations, and ask before ordering.</p>
+</div>
             <p><a class="article-back-link" href="/germany/en/events/">Back to news &amp; events</a></p>
             <div class="article-disclaimer">
               Dates, venues and programmes can change from year to year. Before you set out, check the latest information from the organiser, local authority or transport operator.
@@ -500,14 +637,14 @@
           <section class="article-sidebar-card article-sidebar-toc">
             <h2>Contents</h2>
             <nav class="article-sidebar-toc-list" aria-label="On this page">
-              <ul class="reader-toc-chapters"><li><a href="#2026年の開催日程-営業時間早見表" data-reader-heading="">2026 dates and opening hours at a glance</a></li><li><a href="#目的別に選ぶ-フランクフルトらしい楽しみ" data-reader-heading="">Choose your Frankfurt Christmas market experience</a></li><li><a href="#会場マップと徒歩アクセス" data-reader-heading="">Venue map and walking access</a><ul><li><a href="#1-レーマーベルク広場-römerberg-ツリーと木組みの旧市街" data-reader-heading="">① Römerberg: the Christmas tree and half-timbered old town</a></li><li><a href="#2-パウルス広場-paulsplatz-教会を囲む屋台とアート" data-reader-heading="">② Paulsplatz: stalls around the church and local art</a></li><li><a href="#3-ハウプトヴァッヘ-hauptwache-駅と買い物街から始める冬散歩" data-reader-heading="">③ Hauptwache: start your winter walk by the station and shops</a></li><li><a href="#4-ロスマルクト広場-roßmarkt-高層ビルとクリスマスピラミッド" data-reader-heading="">④ Roßmarkt: skyscrapers and a Christmas pyramid</a></li><li><a href="#5-シュトルツェ広場-rosa-weihnacht-friedrich-stoltze-platz-ピンクの灯りに集う" data-reader-heading="">⑤ Rosa Weihnacht (Friedrich-Stoltze-Platz): an evening in pink</a></li><li><a href="#6-マイン川沿い-mainkai-fahrtor-川風と家族の体験を楽しむ" data-reader-heading="">⑥ Mainkai riverfront (Mainkai / Fahrtor): river views and family activities</a></li></ul></li><li><a href="#北から旧市街-川辺へ歩くモデルコース" data-reader-heading="">Walking routes from the shopping district to the old town and river</a></li><li><a href="#食べ物-飲み物-お土産と予算" data-reader-heading="">Food, drinks, gifts and budgets</a></li><li><a href="#金管演奏-子どもの工作-船上プログラム" data-reader-heading="">Tower brass music, children’s crafts and onboard programmes</a><ul><li><a href="#塔から響く金管演奏-1-レーマーベルク広場" data-reader-heading="">Brass music from the tower: ① Römerberg</a></li><li><a href="#子どもの工作と船-6-マイン川沿い" data-reader-heading="">Children’s crafts and the boat: ⑥ Mainkai riverfront</a></li><li><a href="#屋内のアート展と-川辺の光のカレンダー" data-reader-heading="">Indoor art and a riverside calendar of light</a></li></ul></li><li><a href="#中央駅-空港-車でのアクセス" data-reader-heading="">Getting here from the main station, airport or by car</a></li><li><a href="#混雑-防寒-支払い-子連れの実用情報" data-reader-heading="">Practical tips: crowds, cold weather, payment and families</a></li><li><a href="#12月24日以降-年末年始はどうなる" data-reader-heading="">What is open on Christmas Eve and over New Year?</a></li><li><a href="#金融の街に残る-600年以上の市の記憶" data-reader-heading="">More than 600 years of market history in a financial centre</a></li><li><a href="#よくある質問-faq" data-reader-heading="">Frequently asked questions</a><ul><li><a href="#フランクフルトの市場は一つですか-六つですか" data-reader-heading="">Is there one Frankfurt Christmas market or six?</a></li><li><a href="#初めてなら何時間あるとよいですか" data-reader-heading="">How much time should I allow for a first visit?</a></li><li><a href="#予約や入場券は必要ですか" data-reader-heading="">Do I need a reservation or admission ticket?</a></li><li><a href="#金管演奏は毎日ありますか" data-reader-heading="">Does the tower brass music take place every day?</a></li><li><a href="#空港の乗り継ぎ中でも行けますか" data-reader-heading="">Can I visit during a connection at the airport?</a></li><li><a href="#12月24日にも屋台は開きますか" data-reader-heading="">Will the stalls be open on Christmas Eve?</a></li></ul></li><li><a href="#次に行きたい街-関連記事" data-reader-heading="">Other cities and related guides</a></li></ul>
+              <ul class="reader-toc-chapters"><li><a href="#2026年の開催日程-営業時間早見表" data-reader-heading="">2026 dates and opening hours at a glance</a></li><li><a href="#目的別に選ぶ-フランクフルトらしい楽しみ" data-reader-heading="">Choose your Frankfurt Christmas market experience</a></li><li><a href="#会場マップと徒歩アクセス" data-reader-heading="">Venue map and walking access</a><ul><li><a href="#会場の比較" data-reader-heading="">Compare the venues</a></li><li><a href="#1-レーマーベルク広場-römerberg-ツリーと木組みの旧市街" data-reader-heading="">① Römerberg: the Christmas tree and half-timbered old town</a></li><li><a href="#2-パウルス広場-paulsplatz-教会を囲む屋台とアート" data-reader-heading="">② Paulsplatz: stalls around the church and local art</a></li><li><a href="#3-ハウプトヴァッヘ-hauptwache-駅と買い物街から始める冬散歩" data-reader-heading="">③ Hauptwache: start your winter walk by the station and shops</a></li><li><a href="#4-ロスマルクト広場-roßmarkt-高層ビルとクリスマスピラミッド" data-reader-heading="">④ Roßmarkt: skyscrapers and a Christmas pyramid</a></li><li><a href="#5-シュトルツェ広場-rosa-weihnacht-friedrich-stoltze-platz-ピンクの灯りに集う" data-reader-heading="">⑤ Rosa Weihnacht (Friedrich-Stoltze-Platz): an evening in pink</a></li><li><a href="#6-マイン川沿い-mainkai-fahrtor-川風と家族の体験を楽しむ" data-reader-heading="">⑥ Mainkai riverfront (Mainkai / Fahrtor): river views and family activities</a></li></ul></li><li><a href="#北から旧市街-川辺へ歩くモデルコース" data-reader-heading="">Walking routes from the shopping district to the old town and river</a></li><li><a href="#食べ物-飲み物-お土産と予算" data-reader-heading="">Food, drinks, gifts and budgets</a><ul><li><a href="#地元で楽しむ食べ物とお土産" data-reader-heading="">Local food and gifts</a></li><li><a href="#クリスマスマーケットの定番" data-reader-heading="">Christmas market favourites</a></li><li><a href="#屋台での注文-支払い" data-reader-heading="">Ordering and paying at stalls</a></li><li><a href="#1人分の予算" data-reader-heading="">Budget per person</a></li></ul></li><li><a href="#金管演奏-子どもの工作-船上プログラム" data-reader-heading="">Tower brass music, children’s crafts and onboard programmes</a><ul><li><a href="#塔から響く金管演奏-1-レーマーベルク広場" data-reader-heading="">Brass music from the tower: ① Römerberg</a></li><li><a href="#子どもの工作と船-6-マイン川沿い" data-reader-heading="">Children’s crafts and the boat: ⑥ Mainkai riverfront</a></li><li><a href="#屋内のアート展と-川辺の光のカレンダー" data-reader-heading="">Indoor art and a riverside calendar of light</a></li></ul></li><li><a href="#中央駅-空港-車でのアクセス" data-reader-heading="">Getting here from the main station, airport or by car</a></li><li><a href="#混雑-防寒-支払い-子連れの実用情報" data-reader-heading="">Practical tips: crowds, cold weather, payment and families</a></li><li><a href="#12月24日以降-年末年始はどうなる" data-reader-heading="">What is open on Christmas Eve and over New Year?</a></li><li><a href="#金融の街に残る-600年以上の市の記憶" data-reader-heading="">More than 600 years of market history in a financial centre</a></li><li><a href="#よくある質問-faq" data-reader-heading="">Frequently asked questions</a><ul><li><a href="#フランクフルトの市場は一つですか-六つですか" data-reader-heading="">Is there one Frankfurt Christmas market or six?</a></li><li><a href="#初めてなら何時間あるとよいですか" data-reader-heading="">How much time should I allow for a first visit?</a></li><li><a href="#予約や入場券は必要ですか" data-reader-heading="">Do I need a reservation or admission ticket?</a></li><li><a href="#金管演奏は毎日ありますか" data-reader-heading="">Does the tower brass music take place every day?</a></li><li><a href="#空港の乗り継ぎ中でも行けますか" data-reader-heading="">Can I visit during a connection at the airport?</a></li><li><a href="#12月24日にも屋台は開きますか" data-reader-heading="">Will the stalls be open on Christmas Eve?</a></li><li><a href="#どの時間帯に行けばよい" data-reader-heading="">When should I visit?</a></li><li><a href="#12月24日以降も市場は開いている" data-reader-heading="">Are the markets open from 24 December?</a></li><li><a href="#入場料はかかる" data-reader-heading="">Is there an admission charge?</a></li><li><a href="#子ども連れなら-どの会場がよい" data-reader-heading="">Which venue works best with children?</a></li><li><a href="#カードだけで回れますか" data-reader-heading="">Can I use a card everywhere?</a></li></ul></li></ul>
             </nav>
           </section>
         </aside>
 <aside class="reader-related" aria-label="Related articles">
           <h2>Related articles</h2>
           <a class="reader-related-card" href="/germany/en/learn-german/christmas-market-phrases/" data-reader-card="">
-              <div class="article-card-media card-media"><img src="/assets/img/events/gluehwein-christmas-market-guide.webp" alt="" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/gluehwein-christmas-market-guide-480w.webp 480w, /assets/img/events/gluehwein-christmas-market-guide-768w.webp 768w, /assets/img/events/gluehwein-christmas-market-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+              <div class="article-card-media card-media"><img src="/assets/img/learn-german/christmas-market-phrases-munich.webp" alt="" class="article-card-image" width="1440" height="960" srcset="/assets/img/learn-german/christmas-market-phrases-munich-480w.webp 480w, /assets/img/learn-german/christmas-market-phrases-munich-768w.webp 768w, /assets/img/learn-german/christmas-market-phrases-munich.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
               <div><h3 data-reader-card-title="">German for Christmas markets: mulled wine, mug deposits, food and gifts</h3><div class="reader-related-meta"><time datetime="2026-12-06">2026-12-06</time></div></div>
             </a>
           <a class="reader-related-card" href="/germany/en/events/columns/gluehwein-christmas-market-guide/" data-reader-card="">
@@ -530,29 +667,11 @@
         </aside>
       </div>
     </div>
-    <section class="related-section official-source-section">
-      <h3>Official information and reference sources</h3>
-      <ul>
-        <li><a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Check official information</a></li>
-        <li><a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Frankfurt tourist board: 2026 dates, hours, site plan, programme and FAQ (checked 6 December 2026)</a></li>
-        <li><a href="https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2026">Frankfurt tourist board: press release of 12 November 2026 (checked 6 December 2026)</a></li>
-        <li><a href="https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt">Frankfurt tourist board: event listing and free admission (checked 6 December 2026)</a></li>
-        <li><a href="https://www.regenbogenevents.de/rosa-weihnacht">Rosa Weihnacht organiser: 2026 dates, stalls and seating (checked 6 December 2026)</a></li>
-        <li><a href="https://www.primus-linie.de/de/fahrten/weihnachtsschiff-auf-dem-kinderweihnachtsmarkt-193">Primus-Linie: 2026 children’s onboard programme (checked 6 December 2026)</a></li>
-        <li><a href="https://bbk-frankfurt.de/index.php/home">BBK Frankfurt: 2026 art exhibitions and organiser’s hours (checked 6 December 2026)</a></li>
-        <li><a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/adventskalender-als-lichtprojektion-am-hmf/">City of Frankfurt: Historical Museum Advent projection (checked 6 December 2026)</a></li>
-        <li><a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/mit-bus-und-bahn-durch-die-adventszeit/">City of Frankfurt: Advent 2026 public transport and P+R (checked 6 December 2026)</a></li>
-        <li><a href="https://www.frankfurt-airport.com/de/anreise-parken/an-und-abreise/mit-der-bahn.html">Frankfurt Airport: rail stations, S8/S9 and terminal connections (checked 6 December 2026)</a></li>
-        <li><a href="https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-bethmaennchen">Hesse tourist board: the shape and history of Bethmännchen (checked 6 December 2026)</a></li>
-        <li><a href="https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html">Frankfurt statistical office: 2025 cultural account of the sweets and prune figures (checked 6 December 2026)</a></li>
-        <li><a href="https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2024">Frankfurt tourist board: 2024 historical account and records dating to 1393 (checked 6 December 2026)</a></li>
-      </ul>
-    </section>
     <section class="reader-related-footer" id="reader-related-articles" aria-labelledby="reader-related-title">
           <h2 id="reader-related-title">More related reading</h2>
           <div class="reader-related-grid">
             <a class="reader-footer-card" href="/germany/en/learn-german/christmas-market-phrases/" data-reader-card="">
-                <div class="article-card-media card-media"><img src="/assets/img/events/gluehwein-christmas-market-guide.webp" alt="" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/gluehwein-christmas-market-guide-480w.webp 480w, /assets/img/events/gluehwein-christmas-market-guide-768w.webp 768w, /assets/img/events/gluehwein-christmas-market-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+                <div class="article-card-media card-media"><img src="/assets/img/learn-german/christmas-market-phrases-munich.webp" alt="" class="article-card-image" width="1440" height="960" srcset="/assets/img/learn-german/christmas-market-phrases-munich-480w.webp 480w, /assets/img/learn-german/christmas-market-phrases-munich-768w.webp 768w, /assets/img/learn-german/christmas-market-phrases-munich.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
                 <div><h3 data-reader-card-title="">German for Christmas markets: mulled wine, mug deposits, food and gifts</h3><div class="reader-related-meta"><span data-reader-card-label="">Seasonal occasions and greetings</span><time datetime="2026-12-06">2026-12-06</time></div></div>
               </a>
             <a class="reader-footer-card" href="/germany/en/events/columns/gluehwein-christmas-market-guide/" data-reader-card="">
@@ -572,7 +691,7 @@
                 <div><h3 data-reader-card-title="">Stuttgart Christmas market: complete guide</h3><div class="reader-related-meta"><span data-reader-card-label="">Seasonal event</span><time datetime="2026-11-01">2026-11-01</time></div></div>
               </a>
             <a class="reader-footer-card" href="/germany/en/events/dresden-striezelmarkt-2026-guide/" data-reader-card="">
-                <div class="article-card-media card-media"><img src="/assets/img/events/dresden-christmas-markets-real-20261206.webp" alt="" class="article-card-image" width="1440" height="960" srcset="/assets/img/events/dresden-christmas-markets-real-20261206-480w.webp 480w, /assets/img/events/dresden-christmas-markets-real-20261206-768w.webp 768w, /assets/img/events/dresden-christmas-markets-real-20261206.webp 1440w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+                <div class="article-card-media card-media"><img src="/assets/img/events/dresden-altmarkt-market-2024-hero.webp" alt="" class="article-card-image" width="1200" height="800" srcset="/assets/img/events/dresden-altmarkt-market-2024-hero-480w.webp 480w, /assets/img/events/dresden-altmarkt-market-2024-hero-768w.webp 768w, /assets/img/events/dresden-altmarkt-market-2024-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
                 <div><h3 data-reader-card-title="">A Complete Guide to Dresden’s Christmas Markets</h3><div class="reader-related-meta"><span data-reader-card-label="">Seasonal event</span><time datetime="2026-11-01">2026-11-01</time></div></div>
               </a>
             <a class="reader-footer-card" href="/germany/en/living/germany-train-travel-guide/" data-reader-card="">
@@ -588,7 +707,7 @@
                 <div><h3 data-reader-card-title="">Christmas light and candle safety in Germany: GS, CE and IP markings and fire prevention</h3><div class="reader-related-meta"><span data-reader-card-label="">Seasonal event</span><time datetime="2026-11-25">2026-11-25</time></div></div>
               </a>
             <a class="reader-footer-card" href="/germany/en/events/neuss-christmas-markets-2026-guide/" data-reader-card="">
-                <div class="article-card-media card-media"><img src="/assets/img/events/neuss-christmas-markets-2026-guide.webp" alt="" class="article-card-image" width="1200" height="675" srcset="/assets/img/events/neuss-christmas-markets-2026-guide-480w.webp 480w, /assets/img/events/neuss-christmas-markets-2026-guide-768w.webp 768w, /assets/img/events/neuss-christmas-markets-2026-guide.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
+                <div class="article-card-media card-media"><img src="/assets/img/events/neuss-muensterplatz-market-2007-hero.webp" alt="" class="article-card-image" width="1200" height="800" srcset="/assets/img/events/neuss-muensterplatz-market-2007-hero-480w.webp 480w, /assets/img/events/neuss-muensterplatz-market-2007-hero-768w.webp 768w, /assets/img/events/neuss-muensterplatz-market-2007-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1120px) 50vw, 320px" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&amp;&amp;this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;this.classList.add('is-fallback-image');}"></div>
                 <div><h3 data-reader-card-title="">Neuss Christmas markets: the complete guide</h3><div class="reader-related-meta"><span data-reader-card-label="">Seasonal event</span><time datetime="2026-11-23">2026-11-23</time></div></div>
               </a>
             <a class="reader-footer-card" href="/germany/en/events/nrw-christmas-market-day-trips-2026/" data-reader-card="">
@@ -596,7 +715,19 @@
                 <div><h3 data-reader-card-title="">Family Christmas markets in NRW 2026: seven nearby and day-trip destinations from Düsseldorf and Cologne</h3><div class="reader-related-meta"><span data-reader-card-label="">Seasonal event</span><time datetime="2026-11-01">2026-11-01</time></div></div>
               </a>
           </div>
+          <div class="market-related-links"><h3 id="次に行きたい街-関連記事">Other cities and related guides</h3>
+    <ul>
+      <li><a href="/germany/en/events/stuttgart-christmas-market-2026-guide/">Related guide: Stuttgart Christmas Market</a></li>
+      <li><a href="/germany/en/events/dresden-striezelmarkt-2026-guide/">Related guide: Dresden Striezelmarkt</a></li>
+      <li><a href="/germany/en/events/nuremberg-christkindlesmarkt-2026-guide/">Related guide: Nuremberg Christmas Market</a></li>
+    </ul></div>
         </section>
+    <section class="related-section official-source-section cologne-sources">
+      <h2>Official information and reference sources</h2>
+      <p class="cologne-source-notice">Dates, venues and programmes can change from year to year. Before you set out, check the latest information from the organiser, local authority or transport operator.</p>
+      <p><span>Dates and hours checked on</span> <time datetime="2026-12-14">2026-12-14</time></p>
+      <div class="cologne-source-grid"><div class="cologne-source-group"><h3>Dates and official market information</h3><ul><li><a href="https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt">Frankfurt tourist board: 2026 dates, hours, site plan, programme and FAQ (checked 6 December 2026)</a></li><li><a href="https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2026">Frankfurt tourist board: press release of 12 November 2026 (checked 6 December 2026)</a></li><li><a href="https://bbk-frankfurt.de/index.php/home">BBK Frankfurt: 2026 art exhibitions and organiser’s hours (checked 6 December 2026)</a></li><li><a href="https://discoverfrankfurt.de/de/feste-veranstaltungen/weihnachtsmarkt/">Entdecke Frankfurt – Eintritt</a></li></ul></div><div class="cologne-source-group"><h3>Events, food and activities</h3><ul><li><a href="https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt">Frankfurt tourist board: event listing and free admission (checked 6 December 2026)</a></li><li><a href="https://www.regenbogenevents.de/rosa-weihnacht">Rosa Weihnacht organiser: 2026 dates, stalls and seating (checked 6 December 2026)</a></li><li><a href="https://www.primus-linie.de/de/fahrten/weihnachtsschiff-auf-dem-kinderweihnachtsmarkt-193">Primus-Linie: 2026 children’s onboard programme (checked 6 December 2026)</a></li><li><a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/adventskalender-als-lichtprojektion-am-hmf/">City of Frankfurt: Historical Museum Advent projection (checked 6 December 2026)</a></li><li><a href="https://www.frankfurt-airport.com/de/anreise-parken/an-und-abreise/mit-der-bahn.html">Frankfurt Airport: rail stations, S8/S9 and terminal connections (checked 6 December 2026)</a></li><li><a href="https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-bethmaennchen">Hesse tourist board: the shape and history of Bethmännchen (checked 6 December 2026)</a></li><li><a href="https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html">Frankfurt statistical office: 2025 cultural account of the sweets and prune figures (checked 6 December 2026)</a></li><li><a href="https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2024">Frankfurt tourist board: 2024 historical account and records dating to 1393 (checked 6 December 2026)</a></li></ul></div><div class="cologne-source-group"><h3>Transport and directions</h3><ul><li><a href="https://frankfurt.de/de-de/aktuelle-meldung/meldungen/mit-bus-und-bahn-durch-die-adventszeit/">City of Frankfurt: Advent 2026 public transport and P+R (checked 6 December 2026)</a></li><li><a href="https://www.rmv.de/">RMV</a></li></ul></div></div>
+    </section>
   </main>
 
   <dialog class="home-film-dialog" id="jc004-christmas-film-dialog" aria-labelledby="jc004-christmas-film-title">
@@ -644,6 +775,7 @@
     </div>
   </footer>
   <!-- LAYOUT:ja-footer:end -->
+  <script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer=""></script>
   <script src="/assets/js/common.js?v=20261208-standard-header"></script>
   <script src="/assets/js/main.js?v=20261210-reader-toc"></script>
   <script src="/assets/js/article-layout-pilot.js?v=20261211-reader-layout" defer=""></script>

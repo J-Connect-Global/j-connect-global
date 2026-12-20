@@ -13,7 +13,7 @@ const foods = new Map([
 ]);
 
 async function openGuide(page, edition) {
-  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  await page.addInitScript(() =>  window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
   const response = await page.goto(`/germany/${edition}/events/${slug}/`);
   expect(response.ok()).toBe(true);
   await expect(page.locator('#cookie-banner')).toHaveCount(0);
@@ -30,7 +30,7 @@ async function saveScreenshot(target, testInfo, edition, section, options = {}) 
 for (const edition of ['ja', 'en']) {
   const mapAsset = `/assets/images/events/nuremberg-christmas-market-3d-winter-${edition}-20261207.webp`;
 
-  test(`Nuremberg guide presents five distinct venues and a readable food table (${edition})`, async ({ page }, testInfo) => {
+  test(`Nuremberg guide presents five distinct venues and a readable food cards (${edition})`, async ({ page }, testInfo) => {
     test.setTimeout(90_000);
     await openGuide(page, edition);
     const header = page.locator('header.article-header');
@@ -79,18 +79,23 @@ for (const edition of ['ja', 'en']) {
     const venues = article.locator('h3.venue-heading');
     await expect(venues).toHaveCount(5);
     await expect(article.locator('h3').filter({ hasText: /^[①-⑳]/ })).toHaveCount(5);
-    const directions = article.locator('table').filter({ has: page.locator('a[href*="google.com/maps/search/"]') });
-    await expect(directions).toHaveCount(1);
-    await expect(directions.locator('tbody tr')).toHaveCount(5);
+    const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
+    await expect(directions).toHaveCount(0);
     for (let index = 0; index < venueNames.length; index += 1) {
       const heading = venues.nth(index);
       const label = heading.locator('.article-heading-label');
       await expect(label).toHaveText(new RegExp(`^${String.fromCharCode(0x2460 + index)} `));
       await expect(label).toContainText(venueNames[index]);
-      const figure = heading.locator('xpath=following-sibling::*[1]');
-      await expect(figure).toHaveClass(/article-inline-figure/);
-      await expect(figure.locator('img')).toHaveAttribute('alt', /\S/);
-      await expect(figure.locator('figcaption')).toContainText(/\S/);
+      const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
+      if (index === 3) {
+        await expect(figure.locator('img')).toHaveCount(0);
+      } else {
+        await expect(figure).toHaveClass(/article-inline-figure/);
+        await expect(figure.locator('img')).toHaveAttribute('alt', /\S/);
+        await expect(figure.locator('figcaption')).toContainText(/\S/);
+      }
       const mapLink = heading.locator('a.article-heading-map');
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
       await expect(mapLink).toHaveAccessibleName(edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps');
@@ -99,8 +104,6 @@ for (const edition of ['ja', 'en']) {
       expect(destination.origin + destination.pathname).toBe('https://www.google.com/maps/search/');
       expect(destination.searchParams.get('api')).toBe('1');
       expect(destination.searchParams.get('query')).toBe(mapQueries[index]);
-      const tableLink = directions.locator('tbody tr').nth(index).locator('a');
-      expect(new URL(await tableLink.getAttribute('href')).searchParams.get('query')).toBe(mapQueries[index]);
       const icon = mapLink.locator('img.article-map-icon');
       await expect(icon).toHaveAttribute('src', '/assets/icons/google-maps-pin.png');
       await expect(icon).toHaveAttribute('alt', '');
@@ -126,27 +129,19 @@ for (const edition of ['ja', 'en']) {
     expect(await page.locator('.article-mobile-toc a, .article-sidebar-toc-list a').evaluateAll(links =>
       links.every(link => document.getElementById(decodeURIComponent(link.hash.slice(1)))))).toBe(true);
 
-    const table = article.locator('table.article-illustrated-table');
+    const table = article.locator('.cologne-food-grid:not(.cologne-local-food-grid)');
     await expect(table).toHaveCount(1);
-    await expect(table.locator('thead th')).toHaveCount(4);
-    await expect(table.locator('caption.article-illustrated-table-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : 'Food illustrations: AI-generated.');
-    await expect(table.locator('tbody tr')).toHaveCount(foods.size);
+    await expect(table.locator('.cologne-food-card')).toHaveCount(foods.size);
     for (const [name, asset] of foods) {
-      const row = table.locator('tbody tr').filter({ has: page.locator('td.article-illustrated-table-name', { hasText: name }) });
-      await expect(row).toHaveCount(1);
-      await expect(row.locator('td')).toHaveCount(4);
-      await expect(row.locator('img')).toHaveAttribute('src', asset);
-      await expect(row.locator('td').nth(1).locator('[lang="de"]')).toHaveCount(1);
-      await expect(row.locator('td').nth(2)).not.toBeEmpty();
-      await expect(row.locator('td').nth(3)).not.toBeEmpty();
+      const card = table.locator('.cologne-food-card').filter({ has: page.getByRole('heading', { name: new RegExp(name, 'i') }) });
+      await expect(card.locator('img')).toHaveAttribute('src', asset);
     }
-    await expect(table.locator('tbody')).not.toContainText(/€|ユーロ|Zwetschgenmännle/);
-    expect(await table.evaluate(node => node.querySelector('caption').getBoundingClientRect().top
-      >= [...node.querySelectorAll('tbody tr')].at(-1).getBoundingClientRect().bottom - 1)).toBe(true);
-    // Both the food section and the related-reading list lead to the dedicated
-    // phrases article; generated sidebar cards are outside this article body.
-    await expect(article.locator(`a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(2);
-    for (const image of await page.locator('.article-hero-image, .article-body img').all()) {
+    await expect(table).not.toContainText(/€|ユーロ|Zwetschgenmännle/);
+    await expect(article.locator('#cologne-food-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : /Food illustrations:/);
+    const phrasesUrl = `/germany/${edition}/learn-german/christmas-market-phrases/`;
+    await expect(article.locator(`.reader-inline-card a[data-reader-card][href="${phrasesUrl}"]`)).toHaveCount(1);
+    await expect(page.locator(`#reader-related-articles .market-related-links a[href="${phrasesUrl}"]`).first()).toBeVisible();
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await image.evaluate(async node => { await node.decode(); });
@@ -168,8 +163,8 @@ for (const edition of ['ja', 'en']) {
     const triggers = [
       page.locator('.article-hero-image'),
       page.locator(`a.article-inline-image-zoom[href="${mapAsset}"]`),
-      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1]').locator('a.article-inline-image-zoom'),
-      page.locator('table.article-illustrated-table a.article-inline-image-zoom').first()
+      page.locator('h3.venue-heading').first().locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure').locator('a.article-inline-image-zoom'),
+      page.locator('.cologne-food-grid:not(.cologne-local-food-grid) a.article-inline-image-zoom').first()
     ];
     const dialog = page.locator('#jc-article-image-dialog');
     for (const [index, trigger] of triggers.entries()) {

@@ -494,8 +494,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-06-20",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": ["職場", "会議", "A2"],
     "home_visible": false,
     "home_order": 120,
@@ -512,6 +512,10 @@
       {
         "title": "Goethe-Institut：職場の呼びかけ du / Sie の練習（2026年11月27日確認）",
         "url": "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds1.html"
+      },
+      {
+        "title": "Goethe-Institut：Deutsch am Arbeitsplatz（2026年12月15日確認）",
+        "url": "https://www.goethe.de/de/spr/ueb/daa.html"
       }
     ],
     "disclaimer_type": "business_language",
@@ -520,8 +524,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-20",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image_alt": "ドイツのオフィスで仕事について話し合う同僚たち",
     "image_caption": "AI生成の編集イメージ。ドイツのオフィスで仕事について話し合う同僚たち。",
@@ -536,13 +540,13 @@
     "image_alt": "German learning route milestones",
     "category": "学習ルート",
     "content_type": "route",
-    "summary": "ドイツ到着直後に必要になりやすいAnmeldung、予約電話、銀行、保険、住まいの表現を読む順番で整理します。",
+    "summary": "渡独直後の用事を起点に、住民登録・電話予約・銀行・保険・住まいで使う最初の一言、聞き返し、確認を練習します。",
     "url": "/germany/ja/learn-german/arrival-german-learning-route/",
     "markdown_path": "/content/learn-german/arrival-german-learning-route.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-06-20",
     "tags": ["到着直後", "Anmeldung", "A1"],
     "home_visible": false,
@@ -580,7 +584,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-28",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-06-28",
     "tags": ["A1", "生活ドイツ語", "初心者", "新生活"],
     "home_visible": false,
@@ -594,7 +598,12 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "reading", "writing"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "Goethe-Institut：CEFRのA1〜C2（2026年12月15日確認）",
+        "url": "https://www.goethe.de/en/spr/kur/stu.html"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["shopping-phrases", "telephone-phrases", "appointment-phrase", "hospital-phrases", "behoerde-anmeldung-phrases", "dw-nicos-weg-guide", "duolingo-german-guide"],
     "related_living_guides": ["germany-first-30-days", "anmeldung-guide", "health-insurance-guide"],
@@ -612,13 +621,13 @@
     "slug": "job-seeker-german-route",
     "category": "学習ルート",
     "content_type": "route",
-    "summary": "求人応募前後のメール、電話、職場会話、今後追加予定の面接表現を整理する仕事探し向けルートです。",
+    "summary": "ドイツの求人を見つけたら、応募前の求人票、応募後の電話、面接、入社後の会話を段階別に練習するA2〜B1向けルートです。",
     "url": "/germany/ja/learn-german/job-seeker-german-route/",
     "markdown_path": "/content/learn-german/job-seeker-german-route.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-16",
     "tags": ["仕事探し", "メール", "B1"],
     "home_visible": false,
@@ -653,13 +662,13 @@
     "slug": "parenting-german-route",
     "category": "学習ルート",
     "content_type": "route",
-    "summary": "Kita、学校、病院、子どもの日常会話で使う表現を、子育て世帯向けに読む順番で整理します。",
+    "summary": "Kita・学校への欠席、早迎え、問い合わせ、持ち物や返信期限の確認、小児科の電話予約を場面別に練習します。",
     "url": "/germany/ja/learn-german/parenting-german-route/",
     "markdown_path": "/content/learn-german/parenting-german-route.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-16",
     "tags": ["子育て", "Kita", "A2"],
     "home_visible": false,
@@ -694,13 +703,13 @@
     "slug": "b1-daily-life-german-route",
     "category": "学習ルート",
     "content_type": "route",
-    "summary": "A2からB1を目指し、生活手続き、医療、住まい、仕事のやり取りを少し長く説明できるようにするルートです。",
+    "summary": "A2からB1を目指し、住まい・保険・役所・仕事で事実、理由、お願いを組み立て、メール・電話・対面で伝える練習をします。",
     "url": "/germany/ja/learn-german/b1-daily-life-german-route/",
     "markdown_path": "/content/learn-german/b1-daily-life-german-route.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-16",
     "tags": ["B1", "生活ドイツ語", "説明力"],
     "home_visible": false,
@@ -732,13 +741,13 @@
     "slug": "b2-work-german-route",
     "category": "学習ルート",
     "content_type": "route",
-    "summary": "B2で仕事に使うドイツ語を伸ばしたい人向けに、既存記事と今後追加予定の仕事表現を整理します。",
+    "summary": "B1からB2を目指す人と、すでにB2で働く人へ。日程変更を題材に、理由・影響・代案をメール・電話・会議で練習します。",
     "url": "/germany/ja/learn-german/b2-work-german-route/",
     "markdown_path": "/content/learn-german/b2-work-german-route.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-16",
     "tags": ["B2", "仕事", "職場"],
     "home_visible": false,
@@ -778,8 +787,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-10",
-    "last_verified": "2026-12-10",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": ["Tandem", "言語交換", "会話"],
     "home_visible": false,
     "home_order": 190,
@@ -808,7 +817,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-10",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-03-10"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
@@ -825,7 +834,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-28",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-06-28",
     "tags": ["HelloTalk", "言語交換", "チャット", "会話練習"],
     "home_visible": false,
@@ -847,6 +856,14 @@
       {
         "title": "HelloTalk 公式サイト",
         "url": "https://www.hellotalk.com/en/"
+      },
+      {
+        "title": "HelloTalk：チャット・添削機能（2026年12月15日確認）",
+        "url": "https://www.hellotalk.com/en/features/chat"
+      },
+      {
+        "title": "HelloTalk：安全に利用するための公式案内（2026年12月15日確認）",
+        "url": "https://www.hellotalk.com/en/safety"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -866,13 +883,13 @@
     "slug": "dw-nicos-weg-guide",
     "category": "教材・リソース",
     "content_type": "resource",
-    "summary": "DW・Nicos Wegを基礎固め、リスニング、読み取りに使うときの考え方と、実用フレーズ記事との組み合わせ方です。",
+    "summary": "DWの無料動画教材Nicos Wegを、A1〜B1の基礎学習から生活で使う一文までつなげる方法。レベル選び、25分の学習手順、復習例を紹介します。",
     "url": "/germany/ja/learn-german/dw-nicos-weg-guide/",
     "markdown_path": "/content/learn-german/dw-nicos-weg-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-16",
     "tags": ["DW", "Nicos Weg", "無料教材"],
     "home_visible": false,
@@ -916,13 +933,13 @@
     "slug": "duolingo-german-guide",
     "category": "教材・リソース",
     "content_type": "resource",
-    "summary": "Duolingoをドイツ語学習の習慣化や語彙の復習に使うときの向き不向きと注意点を整理します。",
+    "summary": "Duolingoを5〜10分の習慣化・語彙反復に使い、予約・電話・仕事で実際に使える表現へ移す方法。無料版と学習目的の判断、1週間の練習を紹介します。",
     "url": "/germany/ja/learn-german/duolingo-german-guide/",
     "markdown_path": "/content/learn-german/duolingo-german-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-16",
     "tags": ["Duolingo", "アプリ", "A1"],
     "home_visible": false,
@@ -969,8 +986,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-20",
-    "last_verified": "2026-07-16",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": ["ZDF", "リスニング", "B1"],
     "home_visible": false,
     "home_order": 230,
@@ -989,8 +1006,12 @@
     "resource_price_type": ["free"],
     "official_sources": [
       {
-        "title": "ZDF 公式サイト",
-        "url": "https://www.zdf.de/"
+        "title": "ZDF：動画の字幕・音声設定と検索フィルター（2026年12月15日確認）",
+        "url": "https://www.zdf.de/fragen-und-antworten-zdf-streaming-100"
+      },
+      {
+        "title": "ZDF：logo! ニュース（2026年12月15日確認）",
+        "url": "https://www.zdf.de/magazine/logo-154"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -999,8 +1020,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-16",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image_caption": "AI生成の編集イメージ。自宅のソファでタブレットからドイツ語のニュースを聴く学習者。",
     "image_credit": "J-Connect",
@@ -1019,7 +1040,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-06-28",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-06-28",
     "tags": ["VHS", "講座", "A1-B2", "統合コース"],
     "home_visible": false,
@@ -1041,6 +1062,14 @@
       {
         "title": "Volkshochschule 公式ポータル",
         "url": "https://www.volkshochschule.de/"
+      },
+      {
+        "title": "DVV：vhs-Kursfinder（2026年12月15日確認）",
+        "url": "https://www.volkshochschule.de/vhs-kursfinder"
+      },
+      {
+        "title": "BAMF：統合コースの案内（2026年12月15日確認）",
+        "url": "https://www.bamf.de/integrationskurse"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1065,13 +1094,13 @@
     "image_alt": "ニュース記事を使ったドイツ語読解練習",
     "category": "教材・リソース",
     "content_type": "resource",
-    "summary": "ドイツのニュース記事を、生活語彙・時事語彙・長文読解の練習として使う方法を整理します。難しすぎる記事の選び方、辞書の使い方、要約練習の進め方も紹介します。",
+    "summary": "A2〜B2向けに、読みやすいニュースの選び方、15分の読解、語彙の覚え方、事実・引用・推測を区別して短く要約する方法を紹介します。",
     "url": "/germany/ja/learn-german/german-news-reading-guide/",
     "markdown_path": "/content/learn-german/german-news-reading-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-06-28",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-16",
     "tags": ["ニュース", "読解", "B1-B2"],
     "home_visible": false,
@@ -1454,11 +1483,11 @@
       "last_reviewed_at": "2026-12-06",
       "next_review_due": "2027-11-01"
     },
-    "image": "/assets/img/events/gluehwein-christmas-market-guide.webp",
-    "image_alt": "オスナブリュックのクリスマスマーケットのグリューワイン（2015年撮影）",
-    "image_caption": "2015年のクリスマスマーケットの参考写真。撮影：Basotxerri / Wikimedia Commons / CC BY-SA 4.0。",
-    "image_credit": "Wikimedia Commons / Basotxerri / CC BY-SA 4.0",
-    "image_url": "/assets/img/events/gluehwein-christmas-market-guide.webp",
+    "image": "/assets/img/learn-german/christmas-market-phrases-munich.webp",
+    "image_alt": "ミュンヘンのクリスマスマーケットで木のカウンターに置かれたグリューワインのマグ",
+    "image_caption": "ミュンヘンのクリスマスマーケットのグリューワイン。2024年撮影。",
+    "image_credit": "Bastian Riccardi / Pexels",
+    "image_url": "/assets/img/learn-german/christmas-market-phrases-munich.webp",
     "home_phrase": {
       "de": "Einen Glühwein, bitte.",
       "ja": "グリューワインを1杯お願いします。"

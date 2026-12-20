@@ -8,9 +8,9 @@ summary: "ロンドンを、王権、議会、帝国、公共文化、多民族�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-08-31"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2027-03-15"
 canonical_url: "/germany/ja/living/london-weekend-trip/"
 related_articles: ["brussels-weekend-trip","paris-weekend-trip","hamburg-weekend-trip"]
 official_sources:
@@ -20,6 +20,8 @@ official_sources:
     url: "https://tfl.gov.uk/travel-information/visiting-london/getting-around-london/best-ways-for-visitors-to-pay"
   - title: "Transport for London - Pay the right fare"
     url: "https://tfl.gov.uk/fares/pay-the-right-fare"
+  - title: "Transport for London - Touching in and out"
+    url: "https://tfl.gov.uk/fares/touching-in-and-out"
   - title: "Visit London - South Bank sightseeing"
     url: "https://www.visitlondon.com/things-to-do/london-areas/south-bank/things-to-do/sightseeing"
   - title: "British Museum - Accessibility"
@@ -36,6 +38,17 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ![St Pancras InternationalからBritish Museum、Covent Garden、Westminster、South Bankを結ぶ観光案内図](/assets/images/living/london-weekend-trip-guide-map-v2.webp "ロンドン中心部の徒歩・公共交通ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
 国際列車が着くセント・パンクラス駅の南に大英博物館とコヴェント・ガーデンがあり、さらに南西へ進むとウェストミンスター、川を渡ると南岸です。すべてを徒歩で一本につなぐより、初日は政治と川、二日目は博物館と都市文化に分けます。
+
+## まず決める2日間の組み立て
+
+| 時間帯 | 歩く範囲 | ここで一つ選ぶ | 疲れたときの短縮案 |
+|---|---|---|---|
+| 1日目・午後 | ウェストミンスター→橋→南岸 | 寺院内部か国会周辺 | 対岸から景観を見て南岸へ渡る |
+| 1日目・夕方 | 南岸の遊歩道 | テート・モダンか川沿い散歩 | 一駅だけ地下鉄を使い宿へ戻る |
+| 2日目・午前 | 大英博物館 | **地域・時代を一テーマだけ** | 入口近くで館内図を見て三室に絞る |
+| 2日目・午後 | コヴェント・ガーデン周辺 | 市場、書店、劇場街の一つ | カフェと一つの街路で終える |
+
+内部見学を二つ以上予約すると、保安検査と移動で街を見る時間が減ります。政治建築を優先するならウェストミンスター、産業建築の再利用と現代美術ならテート・モダン、世界史の展示なら大英博物館を軸にします。無料入場の施設でも、公式サイトで予約推奨の有無、入口、手荷物条件を確認してください。
 
 ## ウェストミンスターは王と議会の緊張を見る
 
@@ -77,7 +90,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 世界最古の地下鉄網は、ロンドンが地上だけでは人と物を運べなくなった十九世紀に始まりました。路線図は地理を単純化し、遠い地区を近く感じさせますが、実際の乗換には長い通路や階段があります。
 
-決済カードや対応端末で乗る場合は、入場と出場で同じ媒体を使うことが基本です。便利さだけでなく、駅ごとの建築、古いタイル、路線の深さを見ると、交通網そのものが産業都市の歴史遺産だと分かります。
+決済カードや対応端末で乗る場合は、入場と出場で同じ媒体を使うことが基本です。スマートフォンで入場して物理カードで出場するような混在は避け、改札が開いていても出場時にタッチします。バスは乗車時、トラムは乗る前にホームでタッチします。通常は降りるときのタッチは不要ですが、トラムでウィンブルドン駅に着いて改札を出るときは、開いていてもタッチしてください。便利さだけでなく、駅ごとの建築、古いタイル、路線の深さを見ると、交通網そのものが産業都市の歴史遺産だと分かります。
 
 ## 一泊二日なら、政治と公共文化に分ける
 

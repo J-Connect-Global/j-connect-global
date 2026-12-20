@@ -3,13 +3,13 @@ id: "L587"
 title: "ドイツの大掃除に役立つdm・Actionの7品｜水垢、窓、キッチンの買い物リスト"
 slug: "dm-action-year-end-cleaning"
 category: "暮らし・買い物"
-summary: "浴室の水垢、窓の拭き跡、台所の油汚れに合わせて掃除用品を選ぶガイド。dmとActionの7品を容量・価格・使える素材で比較し、2〜4ユーロ台で始める組み合わせを紹介します。"
+summary: "浴室の水垢、窓の拭き筋、食器の洗い物に、今ある道具で足りる？ ドイツのdmとActionの7品を比較。浴室は€1.84、窓は道具があれば€0から。素材別の注意と裏ラベルの読み方も紹介します。"
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
-last_verified: "2026-11-29"
-next_review: "2026-12-09"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2026-12-23"
 canonical_url: "/germany/ja/living/dm-action-year-end-cleaning/"
 article_standard: "2026-11"
 tags: ["大掃除", "dm", "Action", "水垢", "窓掃除", "日用品"]
@@ -23,99 +23,173 @@ related_articles: ["dm-rossmann-winter-essentials", "germany-heating-ventilation
 official_sources:
   - title: "Spargo Mikrofasertücher"
     url: "https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/"
-  - title: "Denkmit Badreiniger"
-    url: "https://www.dm.de/p/d/3157659/denkmit-badreiniger"
-  - title: "Denkmit Glasreiniger mit Glanzschutz-Formel"
-    url: "https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel"
   - title: "C&C Teleskop-Fensterabzieher"
     url: "https://www.action.com/de-de/p/3216858/c-c-teleskop-fensterabzieher/"
   - title: "Fugenbürste"
     url: "https://www.action.com/de-de/p/2581914/fugenburste/"
+  - title: "Denkmit Badreiniger"
+    url: "https://www.dm.de/p/d/3157659/denkmit-badreiniger"
+  - title: "Denkmit Glasreiniger mit Glanzschutz-Formel"
+    url: "https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel"
   - title: "Denkmit Spülmittel Ultra Sensitive"
     url: "https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive"
   - title: "Denkmit Spülmittel Ultra Pro Climate"
     url: "https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate"
-  - title: "dm Düsseldorf・Schadowstraße店"
-    url: "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
-  - title: "Action Düsseldorf-Bilk店"
-    url: "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
-  - title: "ドイツ消費者センター｜家庭の掃除用品"
+  - title: "ドイツ消費者センター｜日常の掃除道具と窓の拭き方"
     url: "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742"
-  - title: "ドイツ連邦リスク評価研究所｜家庭用品の扱い"
+  - title: "ドイツ消費者センター｜家庭の洗剤と混用の注意（PDF）"
+    url: "https://www.verbraucherzentrale.de/media/21069/download#page=4"
+  - title: "ドイツ連邦リスク評価研究所｜子どもの誤飲事故と家庭用品の保管（PDF）"
     url: "https://mobil.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf"
+  - title: "ボッシュ｜食洗機用洗剤の選び方（取扱説明書15ページ、PDF）"
+    url: "https://media3.bosch-home.com/Documents/9000006533_B.pdf#page=15"
+  - title: "dm デュッセルドルフ・シャドウ通り店"
+    url: "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
+  - title: "Action デュッセルドルフ・ビルク店"
+    url: "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
+
 ---
 
 # ドイツの大掃除に役立つdm・Actionの7品｜水垢、窓、キッチンの買い物リスト
 
-シャワーの白い跡、窓の拭き筋、キッチンのべたつき。年末にまとめて落としたくても、三つとも同じ洗剤でこすると素材を傷めたり、二度拭きの手間が増えたりします。ドイツのdmとActionで買える7品から、家にある道具を活かして足りないものだけ選べるようにまとめました。
+冬の低い日差しが差し込むと、せっかく拭いた窓に白い筋。もう一度洗剤を吹きかけたくなりますが、筋のもとが洗剤のこともあります。まず試したいのは水と、洗って乾かしておいたきれいな布です。
 
-## まず結論｜浴室なら1.84ユーロ、窓なら2.73ユーロから
+大掃除の買い物は、洗面台の下と台所の引き出しを開けるところから。水切りワイパーはあるか、窓用にもう一枚、乾いた布を回せるか。手持ちの道具を確かめたら、浴室の水垢、窓ガラス、食器の手洗いのうち、困っているところだけ選んでください。
 
-水垢のついた浴室には、酸性の洗剤を使える素材だと確認したうえで、**dmの浴室洗剤€0.85＋Actionのクロス3枚€0.99**。鏡や普通の窓ガラスには**dmのガラス洗剤€0.85＋Actionの伸縮ワイパー€1.88**。ワイパーにはクロスが2枚付くので、窓だけならクロスセットをもう一つ買わずに始められます。
+## まず結論｜手持ちの道具を引いて、いくらかかる？
 
-## あなたはどのケース？｜作業場所から選ぶ7品
+浴室の素材が分からないときは、設備の取扱説明書で酸性洗剤が使えるかを確かめるまで購入を待ちます。酸性の水垢用洗剤と塩素系製品は混ぜないでください。
 
-2026年11月29日に各社のドイツ公式サイトで確認した表示価格です。商品名を押すと、売り場で見比べられる現行の商品写真と仕様が開きます。店頭在庫・価格は変わることがあります。
-
-| 掃除する場所 | 店・商品（公式写真） | 単位・価格 | 選ぶ理由 |
+:::article-info
+| 今日の作業 | 手元にあるもの | 買い足すもの | 合計 |
 | --- | --- | --- | --- |
-| 洗面台・台所など数カ所 | Action・[Spargo Mikrofasertücher](https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/) | 3枚 €0.99 | 1枚€0.33。異なる色を場所別に振り分けられる。乾燥機・アイロン不可 |
-| 白い水垢が付いた浴室 | dm・[Denkmit Badreiniger](https://www.dm.de/p/d/3157659/denkmit-badreiniger) | 750 ml €0.85 | クエン酸入り。メーカー指定は吹き付け後3〜5分で湿った布で拭き取る。広い面の一括清掃用ではない |
-| 窓・鏡の指紋や拭き筋 | dm・[Denkmit Glasreiniger mit Glanzschutz-Formel](https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel) | 1 L €0.85 | ガラス用を大量に使う家庭向け。アクリルガラス・液晶画面は対象外 |
-| 窓の上部・大きな鏡 | Action・[C&C Teleskop-Fensterabzieher](https://www.action.com/de-de/p/3216858/c-c-teleskop-fensterabzieher/) | 1セット €1.88 | 伸びる柄、スプレーボトル、クロス2枚付き。すでに水切りワイパーがあれば購入を省ける |
-| タイルの目地の凹み | Action・[Fugenbürste](https://www.action.com/de-de/p/2581914/fugenburste/) | 1本 €0.88 | 狭い溝に当てやすい細型。傷みのある目地や柔らかいシールには力をかけない |
-| 調理器具・食器 | dm・[Denkmit Spülmittel Ultra Sensitive](https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive) | 500 ml €1.25 | 手洗い用食器洗剤。香料・着色料を避けたい家庭向け。1 L換算€2.50 |
-| 洗い物の量が多い台所 | dm・[Denkmit Spülmittel Ultra Pro Climate](https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate) | 500 ml €0.95 | 同量の食器用洗剤を€0.30安く選べる。1 L換算€1.90 |
+| 普通の窓の拭き直し | 水切りワイパーと清潔な布 | まずは水だけで試す | €0 |
+| 浴室の水垢 | 素材に合う布 | 浴室洗剤 | €0.85 |
+| 水垢を落とし、台所と布を分ける | 布が足りない | 浴室洗剤とクロス3枚組 | €1.84 |
+| 窓の上部を拭く | 手拭き用の布だけ | 伸縮式の窓拭きセット | €1.88 |
+| 窓の上部に指紋も残る | 柄付きの道具も洗剤もない | 窓拭きセットとガラス洗剤 | €2.73 |
+| 鍋や食器の手洗い | 食器用スポンジ | 香り付きか無香料のどちらか1本 | €0.95／€1.25 |
+:::
 
+浴室用の€1.84と窓用の€2.73を合わせると4点で€4.57。目地に布が届かないときだけブラシを加えると€5.45です。窓のセットに付く2枚は窓用に残し、3枚組を浴室や台所に回す計算です。
+
+台所だけなら、食器用洗剤にクロス3枚組を足して€1.94、無香料なら€2.24。浴室用にすでに3枚組を選んだなら、台所用に1枚取り分ければ、もう一袋は要りません。
+
+## あなたはどのケース？｜売り場で見分ける7品
+
+2026年12月15日にドイツの各社公式サイトで確認した価格です。商品名を押すと公式写真と仕様が開きます。冒頭のイラストは道具の使い分けを示す一例です。実際の形やセットの中身は、下の品番と店頭の表示で照合してください。価格と在庫は店舗や時期で変わります。
+
+### Actionで探す道具3点
+
+:::article-info
+| 商品・公式写真 | 商品番号 | 内容・価格 | 家にあれば代用できるもの |
+| --- | --- | --- | --- |
+| [Spargo Mikrofasertücher](https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/) | 102235 | 3枚 €0.99 | 場所ごとに分けられる清潔な布。光沢面にはメーカー指定の柔らかい布を |
+| [C&C Teleskop-Fensterabzieher](https://www.action.com/de-de/p/3216858/c-c-teleskop-fensterabzieher/) | 3216858 | 1組 €1.88 | 手の届く窓なら、洗う布と仕上げ用の布。水切りにはゴムのワイパー |
+| [Fugenbürste](https://www.action.com/de-de/p/2581914/fugenburste/) | 2581914 | 27 cm €0.88 | 浅い溝なら布を折った角。ブラシを使うのは傷みのない目地だけ |
+:::
+
+Spargoは同じブランドに5枚組や大判もあります。ここで選んだのは「3 Stück」、1枚€0.33の色違い。ポリエステルとポリアミドのマイクロファイバーで、乾燥機とアイロンは使えません。
+
+伸縮式のC&Cは、公式サイトで「Baumarkt」から「Auto」とたどった先にあります。商品写真では三角形のヘッドに布をかぶせています。付属品はマイクロファイバークロス2枚とスプレーボトル。ゴム刃で水を切る道具を探しているなら、商品名の「Abzieher」だけで決めず、店頭で先端を見てください。
+
+### dmで探す洗剤4本
+
+:::article-info
+| 商品・公式写真 | 商品番号 | 容量・価格 | 裏面で確認すること |
+| --- | --- | --- | --- |
+| [Denkmit Badreiniger](https://www.dm.de/p/d/3157659/denkmit-badreiniger) | 3157659 | 750 ml €0.85 | クエン酸入り。大理石や酸に弱い素材には使えない |
+| [Denkmit Glasreiniger mit Glanzschutz-Formel](https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel) | 1427532 | 1 L €0.85 | 窓ガラスや鏡に。アクリルガラスや液晶・プラズマ画面には使えない |
+| [Denkmit Spülmittel Ultra Sensitive](https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive) | 1158670 | 500 ml €1.25 | 食器の手洗い用。無香料・無着色で1 Lあたり€2.50 |
+| [Denkmit Spülmittel Ultra Pro Climate](https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate) | 1299311 | 500 ml €0.95 | 食器の手洗い用。無着色でも香料入り。1 Lあたり€1.90 |
+:::
+
+浴室用とガラス用はどちらも€0.85でも、1 Lあたりでは浴室用€1.13、ガラス用€0.85。値札の大きい数字だけを見て隣のボトルを取ると、容量も使える素材も違います。浴室用は「Bad」、窓用は「Glas」を目印にします。
+
+## 手順｜裏ラベルのどこを見て、どう使う？
+
+### 1. 浴室の白い跡は、素材と目地を先に確認
+
+タイルの壁なら、洗剤が触れるのはタイルだけでしょうか。隣に大理石の棚があれば、垂れた液が届くかもしれません。今回のBadreinigerの裏面には、注意事項「Wichtig zu beachten」に、大理石、石灰質の表面、酸に弱い素材には使わないよう記載があります。周囲の素材も含めて使えると分かるまで、スプレーは置いておきます。
+
+換気のよい場所で使い、霧を吸い込まないこと。塩素系製品と一緒に使わず、別の洗剤が残っているところにも重ねません。素材に適する場合も、まず目立たない場所で試します。タイルに使うときは、先に目地を水で湿らせるよう指示があります。
+
+次に使い方「Anwendung」を読みます。ノズルを左に回して開け、対象部分に吹き付けます。通常は3〜5分置いて、湿らせたスポンジか布で拭き取ります。必要なら乾いた布で仕上げます。広い面の一括清掃には向かないため、浴室全体を一度に吹き付ける使い方は避けます。
+
+![タイルの間の溝に沿って細いブラシを当てる様子](/assets/images/living/dm-action-year-end-cleaning-grout.webp "目地を掃除するときのブラシの向き（AI生成イメージ）。商品の寸法は公式ページで確認してください。")
+
+Actionの目地ブラシはゴムの持ち手付きで、表示は27 cm。これはブラシの毛の幅ではありません。目地が割れていたり、シリコンが浮いていたりしたら、こする前に状態を記録し、賃貸なら管理会社に補修を相談します。
+
+### 2. 窓は水で一度拭き、乾いた後で見直す
+
+![窓の表面から水切りワイパーで水を取り除く様子](/assets/images/living/dm-action-year-end-cleaning-window.webp "手持ちのゴム製ワイパーを使う例（AI生成イメージ）。C&Cの布付きヘッドとは形が異なります。")
+
+普通の窓ガラスなら、枠の砂ぼこりを取り、ガラスを水で洗って、上から水を切ります。一列ごとにワイパーのゴムを拭くと、次の列に水を引きずらずに済みます。端の水滴は乾いた清潔な布で。作業は屋内から無理なく手が届くところまでにします。
+
+乾いた窓に指紋や脂の跡だけ残るならガラス洗剤の出番です。このGlasreinigerはノズルを「ON」にし、先端の網を上げると霧、下げると泡になります。目立たない場所で適合を試してから使い、乾いた毛羽の出ない布で拭き取ります。浴室用の「3〜5分」は、こちらには当てはまりません。
+
+冬の朝、きれいに拭いた窓の内側にまた水滴がつくなら、[暖房と換気の見直し方](/germany/ja/living/germany-heating-ventilation-mold-guide/)も確認してみてください。
+
+### 3. 食器の手洗いは香りと使用量で選ぶ
+
+:::photo-gallery
 ![dm店舗で撮影されたDenkmitの食器用洗剤のボトル](/assets/images/living/dm-action-year-end-cleaning-dish-soap.webp "dmが2021年に発表したDenkmitの食器用洗剤ボトル。ボトル本体への再生素材の採用を紹介した当時の写真です。現行の価格と容器は比較表の商品リンクで確認してください。")
+![Denkmit Ultra Sensitiveの裏ラベルに赤いひし形の感嘆符と目への刺激に関する注意](/assets/images/living/dm-action-year-end-cleaning-sensitive-label.webp "無香料のUltra Sensitiveにも赤いひし形と「Achtung」の表示があります。2026年6月投稿の実物写真。")
+:::
 
-### 予算別に買い物かごを組む
+台所の2本はどちらも食器や調理器具を手で洗うためのSpülmittelです。換気扇やコンロの油落とし用としては選んでいません。500 mlで€0.30の差があるので、香りが気にならないならPro Climate、無香料を選びたいならUltra Sensitiveが候補です。
 
-- **窓と浴室を両方掃除するなら€4.57。** 浴室洗剤、ガラス洗剤、色分けクロス、伸縮ワイパーの4点。目地に固まった汚れがあるときだけ、€0.88のブラシを追加します。
-- **賃貸住宅で使う素材がわからないときは、先にクロスだけ。** 既存の掃除用品と重複せず、洗面所や台所に振り分けやすい道具です。天然石やコーティング面に使う洗剤は、設備の取り扱い説明を確認してから選びます。
-- **台所中心なら€1.94。** Pro Climateの食器用洗剤とクロス3枚。無香料のUltra Sensitiveを選んでも€2.24です。手洗い用の「Spülmittel」を食洗機用タブレットの代わりに使わないでください。
+「Dosierung」は水の量とセットで読みます。普通の汚れなら、どちらも水5 Lに3 ml。Pro Climateには軽い汚れなら水5 Lに2 mlという別の目安もあります。香料の有無と目への刺激に関する注意は別です。どちらの裏面にも「Achtung」とあり、目を保護するよう指示されています。
 
-![窓ガラスの水気をワイパーで切る様子](/assets/images/living/dm-action-year-end-cleaning-window.webp "窓で水切りワイパーを使う様子（AI生成イメージ）。")
+### 4. 容器が変わったときはバーコードの数字で照合
 
-## 手順｜買う前から片付けまで
+商品の検索に使う「dm-Artikelnummer」と、裏のバーコードの下にある13桁の「GTIN」は別の番号です。旧容器の写真しか手元にないときは、次の番号と照らし合わせます。異なる番号なら、手に取った商品の素材表示や使用量をあらためて読んでください。
 
-1. **家で**、白い跡がある場所の素材を確認します。ガラスと透明樹脂は見た目が似ています。商品名と設備の説明を照合できないものには洗剤を使わず、すでに持っている説明書や家主の案内を優先します。
-2. **店で**、dmでは「Haushalt」「Putzen & Reinigen」の棚へ。「Bad」は浴室、「Glas」はガラス、「Spülmittel」は手洗い用の食器洗剤です。Actionではクロスの枚数を確認。似た名前のSpargoにはサイズ・枚数違いがあります。表の3枚組の商品番号は102235です。
-3. **窓から**始めるときは、枠のほこりと砂を先に取り、ガラスを洗って上から水を切ります。ひと筋ごとにワイパーの縁を布で拭き、ガラスの端と窓台の水気を最後に取ります。屋内から安全に手が届く範囲で行います。
-4. **浴室では**色の違う布を用意し、洗剤は説明どおりに1種類ずつ使います。掃除後は布をすすぎ、広げて乾かします。翌回用に「台所・浴室・窓」の色を決めておくと取り違えを防げます。
+:::article-info
+| ボトル | GTIN | 裏面の目印 |
+| --- | --- | --- |
+| Badreiniger | 4070765039641 | Wichtig zu beachten（使えない素材） |
+| Glasreiniger | 4066447921595 | Anwendungsbereiche（使える場所） |
+| Ultra Sensitive | 4066447791129 | Dosierung（使用量） |
+| Ultra Pro Climate | 4070765043501 | Inhaltsstoffangaben の Duftstoffe（香料） |
+:::
 
-![細いブラシとタイルの目地](/assets/images/living/dm-action-year-end-cleaning-grout.webp "目地に当てるブラシの幅の目安（AI生成イメージ）。")
+## 落とし穴｜透明な板、付属ボトル、手洗い用の表示
 
-### デュッセルドルフで探すとき
-
-中心部のdm（Schadowstraße 64–66）は通常月〜土曜8時30分〜21時。ActionのBilk店（Aachener Straße 70）は通常月〜土曜9〜20時です。dmは商品ページで店舗を選んで在庫を確認できます。Actionは比較表の商品番号と写真を保存し、店内で見つからなければ番号を見せて尋ねると、似た道具と区別できます。祝日前後は各店舗ページの日付別営業時間を確認してください。
-
-## 落とし穴｜買う前に確認したいこと
-
-- 塩素系と他の洗剤を混ぜないでください。特に酸性の水垢用洗剤と塩素系製品を混ぜると、有害なガスが発生するおそれがあります。製品は元の容器のまま保管します。
-- 「透明」だけではガラス用洗剤を使う根拠になりません。表のガラス洗剤はアクリルや液晶には使えません。浴室洗剤も天然石・特殊な表面加工などは設備の適合表示を優先します。
-- 目地が割れている、シリコンが剥がれている場合は、ブラシで強くこする前に状態を記録してください。掃除で取れる汚れと補修が要る傷みでは対処が異なります。
+- 透明なシャワー扉でもアクリルなら上のガラス洗剤は使えません。光沢面やコーティング面には、マイクロファイバーでも傷を付けるものがあります。扉の手入れ方法で、布と洗剤の両方を確認します。
+- 窓拭きセットのボトルが空でも、別の洗剤を小分けしません。注意事項を読める元の容器のまま、子どもの手の届かないところに保管します。使った布は場所別に分け、洗って広げて乾かします。
+- 手洗い用の食器洗剤は食洗機には使えません。食洗機には機器の取扱説明書に合った「Maschinengeschirrspülmittel」を選びます。
 
 ## そのまま使えるドイツ語
 
-| 売り場での疑問 | 店員への聞き方 |
+:::article-info
+| 確認したいこと | 店員への聞き方 |
 | --- | --- |
-| この洗剤はアクリルにも使えますか | Können Sie mir sagen, ob dieser Reiniger für Acryl geeignet ist? |
+| コーティングされたガラスに使えますか | Kann ich diesen Reiniger für beschichtetes Glas verwenden? |
 | この番号の目地ブラシはありますか | Haben Sie die Fugenbürste mit dieser Artikelnummer? |
-| クロスはワイパーのセットに入っていますか | Sind die Tücher beim Fensterabzieher dabei? |
+| この窓拭き道具にはゴムの水切り部分がありますか | Hat dieser Fensterwischer eine Gummilippe? |
+| クロスはセットに2枚入っていますか | Sind bei diesem Set zwei Tücher dabei? |
+| 香料の入っていない手洗い用の食器洗剤を探しています | Ich suche ein Handspülmittel ohne Duftstoffe. |
+:::
 
-窓枠を拭いても冬の結露が繰り返す場合は、[ドイツの住まいの暖房・換気・カビ対策](/germany/ja/living/germany-heating-ventilation-mold-guide/)も参考にしてください。
+### デュッセルドルフの店舗例
+
+dmのシャドウ通り店（Schadowstraße 64–66）は通常、月〜土曜8時30分〜21時。商品ページで店舗を選び、在庫を確認できます。Actionのビルク店（Aachener Straße 70）は通常、月〜土曜9〜20時。似た道具が並んでいたら、表の商品番号を見せて尋ねてください。
+
+年末は、[NRWのクリスマス前後の営業案内](/germany/ja/living/nrw-christmas-opening-hours-2026/)と、下記の各店舗ページで買い物に行く日の営業時間を確かめてください。
 
 ## 公式情報・参考ソース
 
-- [Spargo Mikrofasertücher](https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/)（2026年11月29日確認）
-- [Denkmit Badreiniger](https://www.dm.de/p/d/3157659/denkmit-badreiniger)（2026年11月29日確認）
-- [Denkmit Glasreiniger mit Glanzschutz-Formel](https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel)（2026年11月29日確認）
-- [C&C Teleskop-Fensterabzieher](https://www.action.com/de-de/p/3216858/c-c-teleskop-fensterabzieher/)（2026年11月29日確認）
-- [Fugenbürste](https://www.action.com/de-de/p/2581914/fugenburste/)（2026年11月29日確認）
-- [Denkmit Spülmittel Ultra Sensitive](https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive)（2026年11月29日確認）
-- [Denkmit Spülmittel Ultra Pro Climate](https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate)（2026年11月29日確認）
-- [dm Düsseldorf・Schadowstraße店](https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66)（2026年11月29日確認）
-- [Action Düsseldorf-Bilk店](https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/)（2026年11月29日確認）
-- [ドイツ消費者センター｜家庭の掃除用品](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742)（2026年11月29日確認）
-- [ドイツ連邦リスク評価研究所｜家庭用品の扱い](https://mobil.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf)（2026年11月29日確認）
+- [Spargo Mikrofasertücher](https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/)（2026年12月15日確認）
+- [C&C Teleskop-Fensterabzieher](https://www.action.com/de-de/p/3216858/c-c-teleskop-fensterabzieher/)（2026年12月15日確認）
+- [Fugenbürste](https://www.action.com/de-de/p/2581914/fugenburste/)（2026年12月15日確認）
+- [Denkmit Badreiniger](https://www.dm.de/p/d/3157659/denkmit-badreiniger)（2026年12月15日確認）
+- [Denkmit Glasreiniger mit Glanzschutz-Formel](https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel)（2026年12月15日確認）
+- [Denkmit Spülmittel Ultra Sensitive](https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive)（2026年12月15日確認）
+- [Denkmit Spülmittel Ultra Pro Climate](https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate)（2026年12月15日確認）
+- [ドイツ消費者センター｜日常の掃除道具と窓の拭き方](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742)（2026年12月15日確認）
+- [ドイツ消費者センター｜家庭の洗剤と混用の注意（PDF）](https://www.verbraucherzentrale.de/media/21069/download#page=4)（2026年12月15日確認）
+- [ドイツ連邦リスク評価研究所｜子どもの誤飲事故と家庭用品の保管（PDF）](https://mobil.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf)（2026年12月15日確認）
+- [ボッシュ｜食洗機用洗剤の選び方（取扱説明書15ページ、PDF）](https://media3.bosch-home.com/Documents/9000006533_B.pdf#page=15)（2026年12月15日確認）
+- [dm デュッセルドルフ・シャドウ通り店](https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66)（2026年12月15日確認）
+- [Action デュッセルドルフ・ビルク店](https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/)（2026年12月15日確認）

@@ -24,7 +24,7 @@
     if (typeof dialog.showModal !== 'function') return;
     const images = [...document.querySelectorAll('img.article-hero-image,.article-body img')].filter(img =>
       img.alt.trim() && sourceOf(img) && !img.hasAttribute('tabindex') &&
-      !img.closest('a,button,[role="button"],[role="link"],.learn-dialogue-character,[data-conversation-id]')
+      !img.closest('a,button,[role="button"],[role="link"],.learn-dialogue-character,[data-conversation-id],.christmas-atlas-card--linked')
     );
     const triggers = [...new Set([...links,...images])];
     if (!triggers.length) return;
@@ -64,7 +64,7 @@
     status.setAttribute('role','status');
     document.body.append(dialog);
 
-    let lastTrigger, lastScroll, currentImage, opening=false;
+    let lastTrigger, lastScroll, currentImage, gallery, opening=false;
     const altOf = trigger => trigger.matches('img') ? trigger.alt : (trigger.querySelector('img')?.alt || '');
     function setActualSize(enabled) {
       dialog.classList.toggle('is-actual-size',enabled);
@@ -81,37 +81,41 @@
         opening=false;
         if (!trigger.isConnected) return;
         if (!styled) { location.assign(source.href); return; }
-        const image=document.createElement('img');
-        image.alt=altOf(trigger); image.hidden=true;
-        currentImage=image;
-        canvas.replaceChildren(image);
-        status.hidden=false; status.textContent=copy.loading;
-        fit.disabled=actual.disabled=true;
-        setActualSize(false);
         lastScroll={left:window.scrollX,top:window.scrollY};
         try { dialog.showModal(); }
-        catch { currentImage=null; canvas.replaceChildren(); location.assign(source.href); return; }
+        catch { location.assign(source.href); return; }
         lastTrigger=trigger;
         document.documentElement.classList.add('jc-article-lightbox-open');
         close.focus({preventScroll:true});
-        image.addEventListener('load',()=>{
-          if(currentImage!==image || !dialog.open)return;
-          image.hidden=false; status.hidden=true; fit.disabled=actual.disabled=false;
-        },{once:true});
-        image.addEventListener('error',()=>{
-          if(currentImage===image && dialog.open) status.textContent=copy.error;
-        },{once:true});
-        image.src=source.href;
+        showImage(trigger);
       });
       return true;
     }
-    for (const trigger of triggers) {
+    function showImage(trigger) {
+      const image=document.createElement('img');
+      image.alt=altOf(trigger); image.hidden=true;
+      currentImage=image;
+      canvas.replaceChildren(image);
+      status.hidden=false; status.textContent=copy.loading;
+      fit.disabled=actual.disabled=true;
+      setActualSize(false);
+      gallery?.select(trigger);
+      image.addEventListener('load',()=>{
+        if(currentImage!==image || !dialog.open)return;
+        image.hidden=false; status.hidden=true; fit.disabled=actual.disabled=false;
+      },{once:true});
+      image.addEventListener('error',()=>{
+        if(currentImage===image && dialog.open) status.textContent=copy.error;
+      },{once:true});
+      image.src=sourceOf(trigger).href;
+    }
+    function enhanceTrigger(trigger, label) {
       const isImage=trigger.matches('img');
       trigger.setAttribute('role','button');
       trigger.setAttribute('aria-haspopup','dialog');
       trigger.setAttribute('aria-controls',dialog.id);
-      trigger.title=copy.preview;
-      trigger.setAttribute('aria-label',copy.preview+(altOf(trigger)?': '+altOf(trigger):''));
+      trigger.title=label||copy.preview;
+      trigger.setAttribute('aria-label',label||copy.preview+(altOf(trigger)?': '+altOf(trigger):''));
       if(isImage){trigger.tabIndex=0;trigger.classList.add('jc-article-image-trigger');}
       trigger.addEventListener('click',event=>{
         if(!event.defaultPrevented && event.button===0 && openImage(trigger))event.preventDefault();
@@ -120,6 +124,15 @@
         if(event.key===' ' || (isImage && event.key==='Enter')){event.preventDefault();openImage(trigger);}
       });
     }
+    for (const trigger of triggers) enhanceTrigger(trigger);
+    const groups = document.querySelectorAll('[data-article-gallery]');
+    if (groups.length) import('/assets/js/cologne-venue-gallery.js').then(({ mount }) => {
+      gallery = mount({ groups, dialog, toolbar, fit, showImage, enhanceTrigger, en });
+    }).catch(() => {});
+    const guides = document.querySelectorAll('[data-guide-gallery]');
+    if (guides.length) import('/assets/js/guide-gallery.js').then(({ mountGuide }) => {
+      gallery = mountGuide({ groups: guides, dialog, toolbar, fit, showImage, enhanceTrigger, en });
+    }).catch(() => {});
     fit.addEventListener('click',()=>setActualSize(false));
     actual.addEventListener('click',()=>setActualSize(true));
     close.addEventListener('click',()=>dialog.close());

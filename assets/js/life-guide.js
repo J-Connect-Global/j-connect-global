@@ -2,27 +2,14 @@
   const hub = document.querySelector('[data-living-hub]');
   if (!hub) return;
   const form = hub.querySelector('form');
-  const { q, category, audience, region, tag, sort, saved } = form.elements;
+  const { q, period } = form.elements;
   const grid = hub.querySelector('[data-living-results]');
-  const more = hub.querySelector('[data-life-more]');
   const status = hub.querySelector('[data-living-count]');
   const empty = hub.querySelector('[data-living-empty]');
-  const sidebar = hub.querySelector('.life-sidebar');
-  const narrow = matchMedia('(max-width: 759px)');
-  const filterToggle = form.querySelector('.life-mobile-filters');
   const views = Array.from(form.querySelectorAll('[data-living-view]'));
-  const topicPatterns = {
-    '留学生': /学生|ワーキングホリデー|留学|大学|Ausbildung/i,
-    '働く人': /仕事|雇用|労働|年金|失業|就職|就労|給与|会社員|赴任|ミニジョブ/i,
-    '家族・子育て': /子育て|Kita|育児|妊娠|出産|家族|子連れ|子ども|学校|保育|Kindergeld/i
-  };
-  const regionPatterns = {
-    'NRW': /NRW|ノルトライン|デュッセルドルフ|ケルン|アーヘン|エッセン|ボン/,
-    'ベルリン': /ベルリン/,
-    'バイエルン': /バイエルン|ミュンヘン/,
-    'ハンブルク': /ハンブルク/
-  };
+  const listViews = window.JConnectListViews;
   const english = document.documentElement.lang === 'en';
+
   const labels = {
     '住民登録': 'Address registration', '初渡独': 'New arrivals', '引っ越し': 'Moving home',
     '賃貸': 'Renting', 'デュッセルドルフ': 'Düsseldorf', '健康保険': 'Health insurance', '医療': 'Healthcare',
@@ -37,7 +24,7 @@
     '仕事': 'Work', '役所・滞在': 'Authorities and residence', '行政・滞在': 'Administration and residence',
     '季節・文化': 'Seasons and culture', '医療・健康': 'Health and healthcare',
     '家族・子育て': 'Families and children', '仕事・お金': 'Work and money', '交通・車': 'Transport and driving',
-    '暮らし・買い物': 'Daily life and shopping', 'お金・税金': 'Money and tax', '住まい': 'Housing',
+    '観光': 'Travel', '暮らし・買い物': 'Daily life and shopping', 'お金・税金': 'Money and tax', '住まい': 'Housing',
     '留学生': 'International students', '働く人': 'Working people', 'ベルリン': 'Berlin',
     'バイエルン': 'Bavaria', 'ハンブルク': 'Hamburg'
   };
@@ -48,132 +35,79 @@
     const fields = node.dataset;
     const tags = fields.tags.split(/\s+/).filter(Boolean);
     const text = `${title} ${node.querySelector('p').textContent} ${fields.search || ''} ${displayLabel(fields.category)} ${tags.map(displayLabel).join(' ')}`.normalize('NFKC').toLowerCase();
-    const topics = `${fields.search || ''} ${title} ${fields.category} ${tags.join(' ')}`;
-    const matching = patterns => Object.keys(patterns).filter(key => patterns[key].test(topics));
-    return { node, link, title, url: link.getAttribute('href').replace('/germany/en/', '/germany/ja/'), category: fields.category, tags, published: fields.published, text, audience: matching(topicPatterns), region: matching(regionPatterns) };
+    const date = fields.updated || fields.published;
+    const time = document.createElement('time');
+    time.className = 'life-list-date';
+    time.dateTime = date;
+    time.textContent = date;
+    const category = document.createElement('span');
+    category.className = 'life-list-category';
+    category.textContent = displayLabel(fields.category);
+    link.querySelector('.life-card-copy').prepend(time, category);
+    return { node, category: fields.category, date, text };
   });
-  const tagCounts = new Map();
-  cards.forEach(card => new Set(card.tags).forEach(value => tagCounts.set(value, (tagCounts.get(value) || 0) + 1)));
-  function addOptions(select, values) {
-    for (const value of [...new Set(values)].sort((a, b) => displayLabel(a).localeCompare(displayLabel(b), english ? 'en' : 'ja'))) select.add(new Option(displayLabel(value), value));
-  }
-  addOptions(category, cards.map(card => card.category));
-  addOptions(audience, cards.flatMap(card => card.audience));
-  addOptions(region, cards.flatMap(card => card.region));
-  addOptions(tag, [...tagCounts.keys()].filter(value => tagCounts.get(value) >= 3));
-  for (const group of sidebar.querySelectorAll('[data-life-shortcuts]')) {
-    const select = form.elements[group.dataset.lifeShortcuts];
-    const keys = select === category
-      ? ['住まい', '役所・滞在', '医療・健康', '家族・子育て', '暮らし・買い物', '交通・車']
-      : [...select.options].map(option => option.value).filter(Boolean);
-    for (const value of [...keys.filter(key => [...select.options].some(option => option.value === key)), '']) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = displayLabel(value) || (english ? 'All' : 'すべて');
-      button.dataset.shortcut = select.name;
-      button.value = value;
-      group.append(button);
-    }
-  }
-  function readStorage(key) {
-    try { return localStorage.getItem(key); } catch { return null; }
-  }
-  function writeStorage(key, value) {
-    try { localStorage.setItem(key, value); } catch { /* Storage is optional. */ }
-  }
-  function readBookmarks() {
-    try { if (window.JConnectBookmarks) return new Set(window.JConnectBookmarks.savedPaths());
-      if (localStorage.getItem('jcr:owner')) return new Set();
-      const values = JSON.parse(readStorage('jconnectLivingSavedArticles')); return new Set(Array.isArray(values) ? values : []); } catch { return new Set(); }
-  }
-  let bookmarks = readBookmarks();
+  const allTopics = new Set(cards.map(card => card.category));
+  const ribbonGroups = () => [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
+    const url = new URL(link.href);
+    const value = url.searchParams.get('category') || (url.pathname.endsWith('/living/travel/') ? '観光' : '');
+    return value ? [value.split(',')] : [];
+  });
+  let categories = [];
+  let archive;
+  import('/assets/js/life-archives.mjs').then(module => {
+    archive = module.mountLivingArchives(hub);
+    archive.show(categories);
+  });
   let mode = 'list';
-  const pageSize = () => narrow.matches ? 12 : 6;
-  let limit = pageSize();
   function readLocation() {
     const params = new URLSearchParams(location.search);
-    for (const field of [q, category, audience, region, tag, sort]) field.value = params.get(field.name) || '';
-    saved.checked = params.get('saved') === '1';
-    mode = window.JConnectListViews.normalize(params.get('view') || readStorage('jconnectLivingColumnView'), 'list');
-    limit = Math.max(pageSize(), Number(history.state?.livingLimit) || 0);
+    const selected = (params.get('category') || '').split(',').filter(value => allTopics.has(value));
+    const legacy = selected.length === 1 && ribbonGroups().find(group => group.length > 1 && group.includes(selected[0]));
+    categories = legacy || selected;
+    q.value = params.get('q') || '';
+    const requestedPeriod = params.get('period');
+    period.value = [...period.options].some(option => option.value === requestedPeriod) ? requestedPeriod : 'all';
   }
-  function writeLocation() {
+  function apply() {
     const url = new URL(location.href);
-    for (const field of [q, category, audience, region, tag, sort]) {
-      if (field.value) url.searchParams.set(field.name, field.value); else url.searchParams.delete(field.name);
-    }
-    if (saved.checked) url.searchParams.set('saved', '1'); else url.searchParams.delete('saved');
-    if (mode !== 'list') url.searchParams.set('view', mode); else url.searchParams.delete('view');
-    history.replaceState({ ...history.state, livingLimit: limit }, '', url);
+    if (q.value.trim()) url.searchParams.set('q', q.value.trim()); else url.searchParams.delete('q');
+    if (period.value !== 'all') url.searchParams.set('period', period.value); else url.searchParams.delete('period');
+    for (const key of ['topic', 'audience', 'region', 'tag', 'sort', 'saved', 'view']) url.searchParams.delete(key);
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
+    show();
   }
   function show() {
     const words = q.value.trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
-    const order = sort.value ? [...cards].sort((a, b) => (sort.value === 'oldest' ? 1 : -1) * a.published.localeCompare(b.published)) : cards;
     let matched = 0;
-    order.forEach((card, index) => {
-      if (grid.children[index] !== card.node) grid.insertBefore(card.node, grid.children[index]);
-      const kept = bookmarks.has(card.url);
-      const visible = words.every(word => card.text.includes(word)) && (!category.value || card.category === category.value)
-        && (!tag.value || card.tags.includes(tag.value)) && (!audience.value || card.audience.includes(audience.value))
-        && (!region.value || card.region.includes(region.value)) && (!saved.checked || kept);
+    let total = 0;
+    for (const card of cards) {
+      const inCategory = !categories.length || categories.includes(card.category);
+      if (inCategory) total += 1;
+      const visible = inCategory && words.every(word => card.text.includes(word))
+        && listViews.matchesPeriod(card.date, period.value);
       if (visible) matched += 1;
-      card.node.hidden = !visible || matched > limit;
-      const button = card.node.querySelector('[data-living-save]');
-      button.textContent = kept ? '★' : '☆';
-      button.setAttribute('aria-pressed', String(kept));
-      button.setAttribute('aria-label', english ? `${kept ? 'Remove bookmark' : 'Save'}: ${card.title}` : `${kept ? '保存を解除' : '保存'}：${card.title}`);
-    });
-    const hasFilter = !!(q.value || category.value || tag.value || audience.value || region.value || saved.checked);
-    status.textContent = hasFilter ? (english ? `${matched} ${matched === 1 ? 'article' : 'articles'} found` : `${matched}件の記事が見つかりました`) : '';
+      card.node.hidden = !visible;
+    }
+    status.textContent = listViews.resultCount(total, matched);
+    grid.hidden = matched === 0;
     empty.hidden = matched !== 0;
-    more.hidden = matched <= limit;
-    more.textContent = english ? `Show more (${Math.max(0, matched - limit)} remaining)` : `もっと見る（残り${Math.max(0, matched - limit)}件）`;
     hub.dataset.view = mode;
-    window.JConnectListViews.apply(grid, mode, views, button => button.dataset.livingView);
-    sidebar.hidden = mode !== 'list';
-    sidebar.querySelectorAll('[data-shortcut]').forEach(button => button.setAttribute('aria-pressed', String(form.elements[button.dataset.shortcut].value === button.value)));
-    const filtered = [category, audience, region].some(field => field.value);
-    filterToggle.textContent = english ? (filtered ? 'Filters (active)' : 'Filters') : `絞り込み${filtered ? '（選択中）' : ''}`;
+    listViews.apply(grid, mode, views, button => button.dataset.livingView);
+    archive?.show(categories);
   }
-  function apply() { limit = pageSize(); writeLocation(); show(); }
   form.addEventListener('submit', event => { event.preventDefault(); apply(); });
   q.addEventListener('input', apply);
-  form.addEventListener('change', apply);
-  views.forEach(button => button.addEventListener('click', () => {
-    mode = button.dataset.livingView;
-    writeStorage('jconnectLivingColumnView', mode);
-    writeLocation(); show();
-  }));
-  sidebar.addEventListener('click', event => {
-    const button = event.target.closest('[data-shortcut]');
-    if (button) { form.elements[button.dataset.shortcut].value = button.value; apply(); }
+  period.addEventListener('change', apply);
+  empty.querySelector('[data-living-reset]').addEventListener('click', () => {
+    q.value = '';
+    period.value = 'all';
+    apply();
+    q.focus();
   });
-  for (const reset of hub.querySelectorAll('[data-living-reset]')) reset.addEventListener('click', () => { form.reset(); apply(); });
-  filterToggle.addEventListener('click', () => filterToggle.setAttribute('aria-expanded', String(filterToggle.getAttribute('aria-expanded') !== 'true')));
-  grid.addEventListener('click', event => {
-    const button = event.target.closest('[data-living-save]');
-    if (!button) return;
-    const { url } = cards.find(card => card.node === button.closest('[data-living-card]'));
-    bookmarks = readBookmarks();
-    if (window.JConnectBookmarks) { window.JConnectBookmarks.setSaved(url, !bookmarks.has(url)); return; }
-    if (readStorage('jcr:owner')) return;
-    if (bookmarks.has(url)) bookmarks.delete(url); else bookmarks.add(url);
-    writeStorage('jconnectLivingSavedArticles', JSON.stringify([...bookmarks])); show();
-    window.dispatchEvent(new Event('jcr-personal-changed'));
-  });
-  more.addEventListener('click', () => {
-    const previous = new Set([...grid.children].filter(node => !node.hidden));
-    limit += pageSize(); writeLocation(); show();
-    const firstNew = [...grid.children].find(node => !node.hidden && !previous.has(node));
-    if (firstNew) firstNew.querySelector('a').focus({ preventScroll: true });
-  });
-  narrow.addEventListener('change', () => { limit = pageSize(); show(); });
-  window.addEventListener('pageshow', () => { bookmarks = readBookmarks(); readLocation(); show(); });
-  window.addEventListener('storage', event => { if (event.key === 'jconnectLivingSavedArticles') { bookmarks = readBookmarks(); show(); } });
-  window.addEventListener('jcr-personal-changed', () => {
-    const stored = readBookmarks();
-    if (stored.size !== bookmarks.size || [...stored].some(url => !bookmarks.has(url))) { bookmarks = stored; show(); }
-  });
-  window.addEventListener('popstate', () => { readLocation(); show(); });
-  readLocation(); show();
+  views.forEach(button => button.addEventListener('click', () => listViews.setPreference(button.dataset.livingView)));
+  for (const event of ['pageshow', 'popstate', 'jconnect:header-filter']) {
+    window.addEventListener(event, () => { readLocation(); show(); });
+  }
+  readLocation();
+  listViews.watchPreference(preference => { mode = preference; show(); });
 })();

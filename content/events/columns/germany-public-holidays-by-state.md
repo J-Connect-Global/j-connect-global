@@ -18,6 +18,10 @@ official_sources:
     url: "https://www.revosax.sachsen.de/vorschrift_gesamt/3997/26160.pdf"
   - title: "ケルン大司教区：2026年と2027年の移動祝日"
     url: "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
+  - title: "バイエルン州：祝日法第1条（2026年12月15日確認）"
+    url: "https://www.gesetze-bayern.de/Content/Document/BayFTG-1"
+  - title: "ベルリン州：日曜・祝日法の案内（2026年12月15日確認）"
+    url: "https://www.berlin.de/sen/inneres/buerger-und-staat/verfassungs-und-verwaltungsrecht/artikel.1435639.php"
 related_articles: ["nrw-public-holidays-2027", "germany-sunday-rest-shops-closed", "rhineland-carnival-11-11", "christmas-markets-duesseldorf", "quiet-holidays-november-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -29,7 +33,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-12-02"
+updated_at: "2026-12-15"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/germany-public-holidays-by-state/"
 official_url: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html"
@@ -41,9 +45,9 @@ image_credit: "J-Connect"
 
 # ドイツの祝日は州ごとに違う？｜国が決めた祝日は1日だけの理由と、州ごとの珍しい祝日
 
-11月1日、デュッセルドルフのお店はすべて閉まっているのに、同じ日にベルリンに住む友人は普通に仕事をしている。ドイツで暮らしていると、こんな「祝日のずれ」に出会うことがあります。
+2027年11月1日（月）はデュッセルドルフでは万聖節で多くの店が休みですが、ベルリンでは通常の月曜日です。ドイツで暮らしていると、州をまたいだ通勤や旅行で、このような「祝日のずれ」に出会います。
 
-ドイツの祝日は、州によって違うからです。全国共通の祝日と州だけの祝日を分け、なぜ州ごとに違うのか、州ごとの珍しい祝日を紹介します。ノルトライン＝ヴェストファーレン州（NRW）の2027年の祝日一覧もまとめました。
+ドイツの祝日は、州によって違うからです。全国共通の祝日と州だけの祝日を分け、なぜ州ごとに違うのか、州ごとの珍しい祝日を紹介します。ノルトライン＝ヴェストファーレン州（NRW）の2027年の祝日一覧に加え、州や市に限られる祝日も比較できます。
 
 ## 国の法律が決めた祝日は「10月3日」だけ
 
@@ -68,7 +72,7 @@ image_credit: "J-Connect"
 - **カトリックの祝日**：聖体祭（Fronleichnam）や11月1日の万聖節（Allerheiligen）は、カトリックの信者が多い南部や西部の州で祝日になっています。NRWもその一つです。
 - **プロテスタントの祝日**：10月31日の宗教改革記念日（Reformationstag）は、ルターの宗教改革にちなむ日で、東部の州のほか、2018年からは北部のいくつかの州でも祝日になりました。
 
-つまり、NRWでは10月31日は平日で、翌日の11月1日が祝日。北部の州では10月31日が祝日で、11月1日は平日。たった1日違いで、休みが入れ替わるのです。
+つまり、NRWでは10月31日は法定祝日ではなく、翌日の11月1日が祝日。宗教改革記念日を祝日とする北部の州などでは逆になります。ただし、法定祝日でない日も土日と重なれば通常の週末です。
 
 :::article-info
 **同じ日でも、州によって休みが違う**
@@ -86,6 +90,20 @@ image_credit: "J-Connect"
 ## 州ごとの、ちょっと珍しい祝日
 
 ほかにも、その州だけの祝日があります。
+
+**2027年の具体例：住む州と旅行先を比べる**
+
+次の表は全国の祝日一覧ではなく、州・市によって異なる日を比べるための早見表です。アウクスブルク市のように、市による例外もあります。
+
+| 日付（2027年） | 祝日・地域 | NRWでの扱い |
+| --- | --- | --- |
+| 3月8日（月） | 国際女性デー：ベルリンなど | 法定祝日ではない |
+| 5月27日（木） | 聖体祭：NRW・バイエルンなど | 法定祝日 |
+| 8月8日（日） | 平和祭：アウクスブルク市のみ | 法定祝日ではない |
+| 11月1日（月） | 万聖節：NRW・バイエルンなど | 法定祝日 |
+
+バイエルン州の8月15日（聖母被昇天祭）も、全州一律ではなく州法の条件を満たす市町村だけで祝日になります。市町村の最新案内を確認してください。
+
 
 - **ザクセン州：贖罪と祈りの日（Buß- und Bettag）**：11月の水曜日。かつては全国の祝日でしたが、1995年に介護保険の財源を確保するため、ほとんどの州で廃止されました。ザクセン州だけは祝日として残し、そのかわり働く人が介護保険料を多めに負担する仕組みになっています（[ザクセン州 日曜・祝日法](https://www.revosax.sachsen.de/vorschrift_gesamt/3997/26160.pdf)）。
 - **ベルリン：国際女性デー（3月8日）**：2019年から、ベルリンでは国際女性デーが祝日になりました。ドイツで初めてのことで、その後メクレンブルク＝フォアポンメルン州も続きました（[ベルリン市](https://www.berlin.de/en/events/specials/womens-day/)）。

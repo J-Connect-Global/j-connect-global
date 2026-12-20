@@ -34,7 +34,6 @@
 .jcr-result-copy{flex:1;min-width:0}.jcr-result-title{display:block;font-size:14px;font-weight:750;line-height:1.55;overflow-wrap:anywhere}.jcr-result p{font-size:12.5px;line-height:1.55;margin:5px 0 0;color:var(--jcr-muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .jcr-cited{display:inline-block;font-size:11px;line-height:1.5;font-weight:700;color:var(--jcr-blue);margin-bottom:4px}
 .jcr-bookmark-compact{width:37px;min-height:37px;flex:none;padding:0;font-size:22px;line-height:1}
-.jcr-bookmark[aria-pressed="true"]{background:var(--jcr-soft);border-color:var(--jcr-blue)}
 .jcr-article-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:13px 0 5px}
 .jcr-article-actions .jcr-secondary,.jcr-article-actions .jcr-bookmark{min-height:36px;font-size:12.5px;padding:6px 11px}
 .jcr-my-inline{font-size:12.5px;font-weight:700}
@@ -48,7 +47,7 @@
 .jcr-my-page{max-width:1180px!important;margin:0 auto;padding-top:30px!important;padding-bottom:60px!important;color:var(--jcr-text)}
 .jcr-my-header{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}.jcr-my-header h1{font-size:clamp(28px,4vw,40px);margin:0 0 6px;color:var(--jcr-text)}.jcr-my-header p{margin:0;color:var(--jcr-muted)}
 .jcr-storage-note{display:flex;gap:9px;align-items:center;padding:11px 15px;border:1px solid var(--jcr-border);border-radius:10px;background:var(--jcr-soft);font-size:13px;color:var(--jcr-muted);margin-bottom:18px}.jcr-storage-note strong{color:var(--jcr-text);flex:none}
-.jcr-my-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;align-items:start}
+.jcr-my-grid{display:block}
 .jcr-my-card{background:var(--jcr-surface);border:1px solid var(--jcr-border);padding:19px;border-radius:14px;min-width:0;box-shadow:0 4px 18px rgba(13,56,100,.05)}
 .jcr-my-card h2{font-size:18px;line-height:1.4;margin:0 0 5px;color:var(--jcr-text)}.jcr-my-card header p,.jcr-backup p{font-size:13px;color:var(--jcr-muted);margin:0 0 8px}
 .jcr-my-card progress{display:block;width:100%;height:13px;accent-color:#0756a0;margin:6px 0 16px}
@@ -69,12 +68,11 @@
 .jcr-saved-copy a{font-weight:700;line-height:1.55}
 .jcr-saved-category{color:var(--jcr-muted);font-size:11.5px;font-weight:650}
 .jcr-saved-row{align-items:center}
-.jcr-saved-controls{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px;margin:12px 0}
-.jcr-saved-controls input{grid-column:1/-1}
+.jcr-saved-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(10rem,16rem);gap:8px;margin:12px 0}
 .jcr-saved-controls input,.jcr-saved-controls select{width:100%;min-width:0;box-sizing:border-box;min-height:40px;padding:8px 11px;background:var(--jcr-soft);color:var(--jcr-text);border:1px solid var(--jcr-border);border-radius:8px;font:inherit;font-size:13px}
 .jcr-saved-controls input:focus-visible,.jcr-saved-controls select:focus-visible{outline:2px solid var(--jcr-blue);outline-offset:2px}
 .jcr-my-saved [data-jcr-saved]{margin-bottom:14px}
-.jcr-header-bookmarks{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;border:0;border-radius:9px;background:transparent;color:#e3a32b;cursor:pointer;font:700 23px/1 system-ui,sans-serif;padding:0}
+.jcr-header-bookmarks{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;border:0;border-radius:9px;background:transparent;color:var(--jcr-bookmark-gold);cursor:pointer;font:700 23px/1 system-ui,sans-serif;padding:0}
 .jcr-header-bookmarks:hover,.jcr-header-bookmarks[aria-expanded="true"]{background:var(--jcr-soft)}
 .jcr-header-bookmarks:focus-visible{outline:2px solid var(--jcr-blue);outline-offset:2px}
 .jcr-header-bookmark-count{position:absolute;top:0;right:0;min-width:16px;height:16px;padding:0 3px;border-radius:12px;background:#0756a0;color:white;font:700 10px/16px system-ui,sans-serif;text-align:center}
@@ -196,3 +194,25 @@ body .site-header .jcr-profile{position:relative;order:4;flex:none;display:flex;
 :root[data-theme="dark"] .jcr-robot-head{border-color:#84baf0;box-shadow:0 3px 0 #3f75a9}
 :root[data-theme="dark"] .jcr-robot-body{border-color:#84baf0}
 @media(prefers-reduced-motion:reduce){.jcr-search-robot,.jcr-robot-head::after,.jcr-robot-eyes,.jcr-robot-body::after{animation:none!important}}
+
+/* Use the same gold for the header, saved stars, and the bookmarks shortcut. */
+:root { --jcr-bookmark-gold:#e3a32b; --jcr-bookmark-bg:#fff5da; --jcr-bookmark-ink:#513507; }
+[data-jcr-bookmark] .jcr-bookmark-icon { line-height:1; }
+:root body [data-jcr-bookmark][aria-pressed="true"],
+:root body .jcr-header-my-link:is(:link,:visited,:hover) {
+  background:var(--jcr-bookmark-bg);
+  border-color:var(--jcr-bookmark-gold);
+  color:var(--jcr-bookmark-ink)!important;
+}
+:root body [data-jcr-bookmark][aria-pressed="true"] .jcr-bookmark-icon { color:var(--jcr-bookmark-gold); }
+:root body [data-jcr-bookmark]:focus-visible { outline:2px solid var(--jcr-blue); outline-offset:2px; }
+
+.jcr-bookmark-heading { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 12px; }
+.jcr-bookmark-sections { display:flex; flex-wrap:wrap; gap:6px; margin-block:0 16px; }
+.jcr-bookmark-sections button[aria-pressed="true"] {
+  background:var(--jcr-bookmark-bg);
+  border-color:var(--jcr-bookmark-gold);
+  color:var(--jcr-bookmark-ink);
+}
+.jcr-bookmark-section + .jcr-bookmark-section { margin-block-start:18px; }
+.jcr-bookmark-section h3 { margin:0 0 6px; font-size:1rem; color:var(--jcr-text); }

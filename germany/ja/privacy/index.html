@@ -46,7 +46,7 @@
 
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261210-footer-type">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
 <style>
@@ -328,13 +328,19 @@ h1{color:var(--site-navy);letter-spacing:0}
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="主要ナビゲーション">
-      <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
-      <a href="/germany/ja/living/">生活・手続き</a>
-      <a href="/germany/ja/living/travel/">観光・旅行</a>
-      <a href="/germany/ja/events/">ニュース・イベント</a>
-      <a href="/germany/ja/learn-german/">ドイツ語</a>
-      <a href="/germany/ja/community/">交流・掲示板</a>
-      <a href="/germany/ja/jobs/">求人</a>
+      <a href="/germany/ja/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label>ホーム</span></a>
+      <a href="/germany/ja/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label>ニュース</span></a>
+      <a href="/germany/ja/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label>暮らし</span></a>
+      <a href="/germany/ja/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label>掲示板</span></a>
+      <a href="/germany/ja/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label>ドイツ語</span></a>
+      <a href="/germany/ja/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label>求人</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="カテゴリ内ナビゲーション">
+      <a href="/germany/ja/?home=featured">特集</a>
+      <a href="/germany/ja/?home=weekly">今週の注目</a>
+      <a href="/germany/ja/?home=guide">サイト案内</a>
     </nav>
   </div>
 </header>
@@ -342,7 +348,7 @@ h1{color:var(--site-navy);letter-spacing:0}
   <main id="main-content" tabindex="-1" class="wrap">
     <section class="hero"><div class="eyebrow">Privacy Policy</div><h1>プライバシーポリシー</h1><p class="lead">このページでは、J-Connect Global のドイツ向けポータル「J-Connect Germany」が現在提供するフォーム、公開ディレクトリ、Community、Jobs、端末内保存およびアクセス解析に関する取扱いを説明します。</p></section>
     <div class="layout">
-      <aside class="toc"><h2>目次</h2><a href="#p1">1. 管理者</a><a href="#p2">2. 取得する情報</a><a href="#p3">3. 目的と法的根拠</a><a href="#p4">4. Cookie・端末内保存・GA4</a><a href="#p5">5. 受領者・外部サービス</a><a href="#p6">6. 公開と保管</a><a href="#p7">7. 国際移転</a><a href="#my-sync">My J-Connectの同期</a><a href="#p8">8. 利用者の権利・連絡先</a></aside>
+      <aside class="toc"><h2>目次</h2><a href="#p1">1. 管理者</a><a href="#p2">2. 取得する情報</a><a href="#p3">3. 目的と法的根拠</a><a href="#p4">4. Cookie・端末内保存・GA4</a><a href="#p5">5. 受領者・外部サービス</a><a href="#p6">6. 公開と保管</a><a href="#p7">7. 国際移転</a><a href="#my-sync">My J-Connectの同期</a><a href="#save-analytics">My J-Connectの運営管理</a><a href="#p8">8. 利用者の権利・連絡先</a></aside>
       <article class="article">
         <section id="p1"><h2>1. 管理者・連絡先</h2><p>本サイトの運営者・所在地は<a href="/germany/ja/impressum/">運営者情報</a>をご確認ください。個人情報の取り扱いに関するお問い合わせは<a href="/germany/ja/contact/">お問い合わせフォーム</a>または<a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>へお送りください。</p></section>
         <section id="p2"><h2>2. 取得する情報</h2><ul><li>Contact、Community の問い合わせ・通報、Jobs 掲載フォームで送信される氏名、メールアドレス、連絡内容、掲載に必要な事業者・求人情報。</li><li>Community 投稿フォームで送信されるニックネーム、地域、本文、任意の画像、投稿者の非公開メールアドレス、および投稿者管理に必要な情報。公開対象であることを明示した投稿内容は、承認後に公開されます。</li><li>「AIツール」（ドイツの手紙AI解説、AIへの質問、手紙・メール作成、手続きナビ、申請書の記入アシスタント、会話練習）および各ページ右下の「AIチャット」で利用者が入力・送信する文章、画像、PDF。入力内容には氏名・住所などの個人情報が含まれる場合があります。</li><li>「AIツール」の回答に対するフィードバック（評価、コメント、任意のメールアドレス、利用者が添付を選んだ場合のAIの解説内容）。お問い合わせフォームと同じ仕組み（Google Apps Script・Zoho Mail）で運営者に届き、改善のためにだけ使います。</li><li>GitHub Pages と各外部サービスが技術上処理する接続情報（IPアドレス、ブラウザ、リクエスト時刻、ログ等）。</li><li>同意後の GA4 が収集する利用状況データ（記事ページの閲覧、記事カードの画像表示・クリック、記事本文の90%到達など）。追加計測には公開記事・画像のパスと表示位置を使用し、検索語・入力フォームの内容・氏名・メールアドレスは追加計測に含めません。</li><li>ブラウザ内だけに保存するテーマ、Cookie 同意状態、保存した記事・投稿・求人の識別子、AIチャットの開閉状態・同意状態・1日の質問回数、AIチャットの会話履歴（最後の利用から24時間で消え、チャットの「新しい会話」ボタンでもすぐ消せます）、および暗記カードの評価回数・進捗・復習予定・中断位置などの学習記録。これらは通常、当サイトのサーバーへ送信しません。</li></ul></section>
@@ -360,7 +366,12 @@ h1{color:var(--site-navy);letter-spacing:0}
           <p>外観設定は端末内だけに保存します。実写背景を選択するか実写の選択肢を開くと、Unsplashから写真を読み込み、同社にIPアドレス等の接続情報が送られます。実写背景を使わない場合、Unsplashからの写真読み込みは行いません。 <a href="https://unsplash.com/privacy">Unsplashのプライバシーポリシー</a>。</p>
           <p>同期データはアカウントを削除するまで保持します。項目を削除すると、古い端末からの復活を防ぐため識別子と削除記録が残ります。プロフィール設定のデータ管理からJSON形式で取り出せます。「ログアウト」はこの端末の同期を終了し、「アカウント削除」は本人の同期データと認証アカウントを削除します。オフライン端末のコピーは直ちには消去できません。元からあった端末内データと手元のバックアップは個別に削除してください。提供者の技術ログやバックアップの保持は各サービスの条件に従います。権利行使の窓口は以下のとおりです。</p>
         </section>
-        <section id="p8"><h2>8. 利用者の権利・連絡先</h2><p>適用法令の範囲で、利用者はアクセス、訂正、削除、処理制限、データポータビリティ、正当な利益に基づく処理への異議、同意の撤回を求めることができます。依頼は本人確認に必要な範囲の情報を添えて <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a> または <a href="/germany/ja/contact/">お問い合わせフォーム</a>からお送りください。</p><p>監督機関への苦情申立ての権利もあります。運営者所在地の管轄機関は <a href="https://www.ldi.nrw.de/datei/beschwerdeformular" target="_blank" rel="noopener noreferrer">Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)</a> です。</p><p class="note">Last updated: 2026-12-04</p></section>
+        <section id="save-analytics"><h2>My J-Connectの運営管理</h2>
+          <p>運営者は、既存アカウントの管理とサービスの利用状況の把握のため、登録アカウント数・月別登録数と、個別のメールアドレス、登録日時、最終ログイン日時を限定された管理画面で確認します（GDPR第6条第1項f、サービス運営上の正当な利益）。管理画面は運営者に限定し、アクセス解析を読み込みません。これらの情報は既存の認証情報から取得し、別の一覧として保管しません。</p>
+          <p>保存記事の集計は任意です。別途同意した場合（GDPR第6条第1項a）に限り、同意時点と以後に同期されている対象記事の保存を、記事の企画・改善に使うランキングに集計します。対象は機微な情報を推測させないよう事前に選んだ観光・文化などの記事です。医療・妊娠などの記事、タスク、プロフィール、端末内だけの保存は集計しません。日英版を同じ記事としてアカウントごとに1件と数え、削除済みの保存を除きます。5アカウント未満の記事は表示せず、結果は運営者だけが件数帯で確認します。個人別の保存内容は管理画面に表示しません。</p>
+          <p>この同意は端末間同期やCookie解析の同意と別に管理します。同意の版と日時をアカウントに記録し、撤回、アカウント削除、または集計目的の終了まで保管します。My J-Connectの「保存記事の集計設定」でいつでも撤回でき、その後の集計から除外されます。撤回前の処理の適法性には影響しません。保存、同期、ログインはこの同意の有無にかかわらず利用できます。</p>
+        </section>
+        <section id="p8"><h2>8. 利用者の権利・連絡先</h2><p>適用法令の範囲で、利用者はアクセス、訂正、削除、処理制限、データポータビリティ、正当な利益に基づく処理への異議、同意の撤回を求めることができます。依頼は本人確認に必要な範囲の情報を添えて <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a> または <a href="/germany/ja/contact/">お問い合わせフォーム</a>からお送りください。</p><p>監督機関への苦情申立ての権利もあります。運営者所在地の管轄機関は <a href="https://www.ldi.nrw.de/datei/beschwerdeformular" target="_blank" rel="noopener noreferrer">Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)</a> です。</p><p class="note">Last updated: 2026-12-13</p></section>
       </article>
     </div>
   </main>

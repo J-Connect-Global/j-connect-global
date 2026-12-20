@@ -20,7 +20,7 @@ export async function start(guestData, setProfileSession = () => {}) {
     heading.textContent = session ? "Account and cross-device sync" : "Saved in this browser";
     box.querySelector('[data-account-info]').textContent = session
       ? (session.user.email || "Signed in")
-      : "Sign in to sync your saved articles and checklist items, including due dates and completion status. The first account you use for sync will import the articles and checklist items already saved in this browser.";
+      : "Sign in to sync your bookmarks across devices. The first account you use for sync will import the data already saved in this browser.";
   }
   function schedule(delay = 200) {
     clearTimeout(timer);

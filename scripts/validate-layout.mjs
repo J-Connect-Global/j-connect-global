@@ -40,10 +40,9 @@ const allowedPillars = new Set(['home', 'community', 'living', 'jobs', 'events',
 const allowedStatuses = new Set(['published', 'legacy', 'redirect', 'draft']);
 const requiredPrimaryNavLinks = [
   '/germany/ja/',
-  '/germany/ja/community/',
-  '/germany/ja/living/',
-  '/germany/ja/living/travel/',
   '/germany/ja/events/',
+  '/germany/ja/living/',
+  '/germany/ja/community/',
   '/germany/ja/learn-german/',
   '/germany/ja/jobs/'
 ];
@@ -315,10 +314,12 @@ function validateHtmlPage(url, file, page) {
     if (!/<script\b[^>]*src=["']\/assets\/js\/main\.js(?:\?[^"']*)?["'][^>]*>/i.test(html)) {
       problems.push(`${rel} must load /assets/js/main.js for shared header behavior.`);
     }
-    for (const requiredLink of requiredPrimaryNavLinks) {
-      if (!hasHref(primaryNavBlock, requiredLink)) {
-        problems.push(`${rel} primary header missing required portal nav link: ${requiredLink}`);
-      }
+    const primaryLinks = [...primaryNavBlock.matchAll(/<a\s+href="([^"]+)"/g)].map(([, href]) => href);
+    if (primaryLinks.join('|') !== requiredPrimaryNavLinks.join('|')) {
+      problems.push(`${rel} primary header must use the six portal links in navigation order.`);
+    }
+    if (!extractClassedTagBlock(headerBlock, 'nav', 'header-subnav')) {
+      problems.push(`${rel} header missing section navigation.`);
     }
     for (const forbiddenLink of forbiddenPrimaryHeaderLinks) {
       if (hasHref(primaryNavBlock, forbiddenLink)) {
@@ -571,9 +572,12 @@ function validateProductionFixPage(url, html, rel) {
 }
 
 function validateCommunityPostTypeInference(html, rel) {
-  const subcategoryOptions = html.match(/const SUBCATEGORY_OPTIONS = (\{[\s\S]*?\n    \});/)?.[1];
+  const shared = fs.readFileSync(path.join(root, 'assets/js/community-shared.js'), 'utf8');
+  const scope = { window: {} };
+  vm.runInNewContext(shared, scope);
+  const subcategoryOptions = scope.window.JCONNECT_COMMUNITY_SHARED?.communityTypeOptions;
   const snippets = [
-    subcategoryOptions && `const SUBCATEGORY_OPTIONS = ${subcategoryOptions};`,
+    subcategoryOptions && `const SUBCATEGORY_OPTIONS = ${JSON.stringify(subcategoryOptions)};`,
     extractFunction(html, 'normalize'),
     extractFunction(html, 'normalizeExplicitPostType'),
     extractFunction(html, 'validPostType'),

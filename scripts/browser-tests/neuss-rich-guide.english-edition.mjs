@@ -5,30 +5,49 @@ for (const edition of ['ja','en']) {
     test.setTimeout(110_000);
     const errors=[];
     page.on('pageerror',error=>errors.push(error.message));
-    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+    await page.addInitScript(()=> window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
     const response=await page.goto('/germany/'+edition+'/events/'+slug+'/');
     expect(response.ok()).toBe(true);
     const main=page.locator('main.article-main');
     await expect(main).toBeVisible();
     const text=await main.innerText();
-    for(const mark of ['①','②','③','④','⑤','2007','2025','2015','2023','2027','12'])expect(text).toContain(mark);
+    for(const mark of ['①','②','③','④','⑤','2007','2027','12'])expect(text).toContain(mark);
     await expect(main.locator('img[src="/assets/images/events/neuss-christmas-market-3d-winter-'+edition+'-20261207.webp"]')).toHaveCount(1);
-    const chosen=main.locator('img[src*="neuss-muensterplatz-market-2007.webp"],img[src*="neuss-quirinusmuenster-2025.webp"],img[src*="neuss-furth-st-josef-2015.webp"],img[src*="neuss-racecourse-tribune-2023.webp"]');
-    await expect(chosen).toHaveCount(4);
+    const chosen=main.locator('img[src*="neuss-muensterplatz-market-2007.webp"],img[src*="neuss-muensterplatz-market-2007-hero.webp"]');
+    await expect(chosen).toHaveCount(2);
+    // Every numbered venue uses the shared gallery. The four reference galleries
+    // must describe their surroundings, not imply that these are 2026 market photos.
+    const galleries=main.locator('[data-article-gallery]');
+    await expect(galleries).toHaveCount(5);
+    const gallerySizes=[3,2,3,2,3];
+    for (let i=0;i<gallerySizes.length;i++) {
+      const gallery=galleries.nth(i);
+      await gallery.scrollIntoViewIfNeeded();
+      await expect(gallery).toHaveClass(/is-gallery-ready/);
+      await expect(gallery.locator('a.article-inline-image-zoom')).toHaveCount(gallerySizes[i]);
+      const figure=gallery.locator(':scope > figure');
+      await expect(figure.locator('figcaption .article-photo-credit')).toBeVisible();
+      expect(await figure.locator('figcaption').innerText()).toMatch(edition==='ja'?/2007年|周辺|平常時/:/2007|reference|outside market season/i);
+      for(const img of await gallery.locator('img').all()){
+        await img.scrollIntoViewIfNeeded();
+        await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
+      }
+    }
+    await expect(main.locator('img[src*="neuss-am-konvent-2023.webp"]')).toHaveCount(0);
     for(const img of await chosen.all()){
       await img.scrollIntoViewIfNeeded();
       await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
     }
     const captions=await main.locator('figcaption').allTextContents();
-    for(const author of ['Helmut Wessels','Chris06','Solches'])expect(captions.join(' ')).toContain(author);
-    for(const title of (edition==='ja'?['会場別ガイド','モデルコース','よくある質問','食べ物・飲み物']:['Venue-by-venue','itineraries','Frequently asked','Food and drinks']))expect(text).toContain(title);
+    expect(captions.join(' ')).toContain('Helmut Wessels');
+    for(const title of (edition==='ja'?['会場別ガイド','モデルコース','よくある質問','食べ物・飲み物']:['Venue-by-venue','itineraries','Frequently asked','Food and drink']))expect(text).toContain(title);
     if(edition==='en') {
       expect(text).toContain('weekends only');
-      expect(text).toContain('As of 7 December');
+      expect(text).toContain('The final dates at ⑤ are 19–20 December.');
       expect(text).toContain('21–23 December');
       expect(text).not.toContain('Sunday 6 December is the final day');
     } else {
-      expect(text).toContain('12月7日時点で③フライトホーフ');
+      expect(text).toContain('⑤の最後の開催は12月19〜20日です。');
       expect(text).toContain('12月21〜23日');
       expect(text).not.toContain('12月6日（日）は④北部のニコラウス市の最終日です');
     }
@@ -38,6 +57,10 @@ for (const edition of ['ja','en']) {
     const modal=page.locator('#jc-article-image-dialog');
     await expect(modal).toBeVisible();
     await expect(modal.locator('img')).toBeVisible();
+    await expect(modal.locator('.jc-article-gallery-position')).toHaveText('1 / 3');
+    await page.keyboard.press('ArrowRight');
+    await expect(modal.locator('.jc-article-gallery-position')).toHaveText('2 / 3');
+    await expect(modal.locator('.jc-article-gallery-caption')).toContainText('JiriMatejicek');
     await page.keyboard.press('Escape');
     await expect(modal).not.toBeVisible();
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBe(true);
@@ -52,7 +75,7 @@ for (const edition of ['ja','en']) {
   });
   test('Neuss E039 localized map and same-page lightbox ('+edition+')',async ({page,context},testInfo)=>{
     test.setTimeout(60_000);
-    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+    await page.addInitScript(()=> window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
     const response=await page.goto('/germany/'+edition+'/events/'+slug+'/');
     expect(response.ok()).toBe(true);
     await page.evaluate(async()=>{await document.fonts.ready;});
@@ -84,13 +107,11 @@ for (const edition of ['ja','en']) {
     await expect(caption).toContainText('OpenStreetMap');
     await expect(caption).toContainText('ODbL');
     await expect(caption).toContainText(edition==='ja'?'会場の位置は概略':'Venue locations are approximate');
-    await expect(caption).toContainText(edition==='ja'?'③④は終了済み、⑤は週末限定':'Venues ③ and ④ have ended; ⑤ operates on specified weekends only');
-    const directions=page.locator('main.article-main table').filter({has:page.locator('a[href*="google.com/maps/search/"]')});
-    await expect(directions).toHaveCount(1);
-    const links=directions.locator('tbody a[href*="google.com/maps/search/"]');
-    await expect(links).toHaveCount(5);
-    const coords=['51.1991611,6.6925194','51.2001129,6.6902299','51.19888,6.69406','51.21726,6.66303','51.1974153,6.6993397'];
-    for(let i=0;i<coords.length;i++)expect(new URL(await links.nth(i).getAttribute('href')).searchParams.get('query')).toBe(coords[i]);
+    await expect(caption).toContainText(edition==='ja'?'③④は終了済み、⑤は週末限定':'③ and ④ have closed. ⑤ opens on selected weekends only');
+    const directions=page.locator('main.article-main table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
+      has: page.locator('a[href*="google.com/maps/search/"]')
+    });
+    await expect(directions).toHaveCount(0);
     const capture=async (target,label,options={})=>{
       const name='neuss-'+edition+'-'+testInfo.project.name+'-'+label;
       const path=testInfo.outputPath(name+'.png');

@@ -80,7 +80,7 @@ const examples = [
   ['living/lesotho-travel-guide', '16:9'],
   ['living/turkey-travel-guide', '3:2', '50% 0%'],
   ['events/munich-christmas-markets-2026-guide', 'original'],
-  ['events/dresden-striezelmarkt-2026-guide', 'original'],
+  ['events/dresden-striezelmarkt-2026-guide', '3:2'],
   ['living/german-regional-cuisine-guide', 'original']
 ];
 

@@ -1,3 +1,4 @@
+import { renderNavigation } from './header-navigation.mjs';
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,6 +12,10 @@ const SITE_NAME = SERVICE_NAME;
 const DEFAULT_IMAGE = `${ORIGIN}/assets/img/placeholders/jconnect-default-card-og.jpg`;
 const GENERATED_MARKER = "data-generated-public-detail";
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+function publicBookmark(route) {
+  return `<button class="jcr-bookmark" type="button" data-jcr-bookmark="${escapeHtml(route)}" aria-pressed="false" aria-label="保存する">☆ 保存</button>`;
+}
 
 function text(value) {
   return String(value ?? "").trim();
@@ -208,7 +213,10 @@ function metaHead({ title, description, canonical, robots, image, type = "articl
   <script type="application/ld+json">${jsonForHtml(jsonLd)}</script>` : ""}`;
 }
 
-function documentShell({ head, header, footer, kind, body }) {
+function documentShell({ head, header, footer, kind, body, route, postType }) {
+  const pillar = kind === 'community' ? 'community' : 'jobs';
+  const navigation = renderNavigation(route, pillar, postType);
+  header = header.replace(/<div class="header-navigation">[\s\S]*?<div class="header-secondary">[\s\S]*?<\/div>/, () => navigation);
   return `<!doctype html>
 <html lang="ja" ${GENERATED_MARKER}="${escapeHtml(kind)}">
 <head>
@@ -266,8 +274,8 @@ function communityPage(post, all, layout, now) {
   const contactHref = `/germany/ja/community/contact/?post_id=${encodeURIComponent(post.id)}`;
   const reportHref = `/germany/ja/community/report/?post_id=${encodeURIComponent(post.id)}`;
   const canContact = text(post.status) === "active" && !isExpired(post, now);
-  const replies = Array.isArray(post.public_replies) ? post.public_replies : [];
-  const replySection = `<section class="public-detail-section cm-thread" data-community-replies="${escapeHtml(post.id)}" data-post-title="${escapeHtml(post.title)}" data-post-status="${canContact ? 'active' : 'closed'}"><h2>公開返信</h2><p>公開返信はすぐに掲載されます。メールアドレスは公開されません。</p><div data-reply-items>${replies.length ? replies.map((reply, index) => `<article class="cm-reply" id="reply-${escapeHtml(reply.id)}" data-reply-id="${escapeHtml(reply.id)}" data-reply-number="${Number(reply.number) || index + 1}" data-reply-to="${escapeHtml(reply.reply_to || '')}" data-reply-to-number="${Number(reply.reply_to_number) || 0}" data-deleted="${reply.deleted === true}" data-post-author="${reply.is_post_author === true}"><h3>#${Number(reply.number) || index + 1} <span data-reply-nickname data-jconnect-original>${escapeHtml(reply.nickname)}</span></h3><p class="cm-body" data-reply-body${reply.deleted ? '' : ' data-jconnect-original'}>${reply.deleted ? 'この返信は削除されました。' : escapeHtml(reply.body)}</p><time datetime="${escapeHtml(reply.published_at)}">${escapeHtml(displayDate(reply.published_at))}</time></article>`).join('') : '<p>公開返信はまだありません。</p>'}</div><noscript><p>ページ内の返信・送信にはJavaScriptを有効にしてください。</p></noscript></section>`;
+  const replies = Array.isArray(post.public_replies) ? post.public_replies.filter(reply => reply && !reply.deleted) : [];
+  const replySection = `<section class="public-detail-section cm-thread" data-community-replies="${escapeHtml(post.id)}" data-post-title="${escapeHtml(post.title)}" data-post-status="${canContact ? 'active' : 'closed'}"><h2>公開返信</h2><p>公開返信はすぐに掲載されます。メールアドレスは公開されません。</p><div data-reply-items>${replies.length ? replies.map((reply, index) => `<article class="cm-reply" id="reply-${escapeHtml(reply.id)}" data-reply-id="${escapeHtml(reply.id)}" data-reply-number="${Number(reply.number) || index + 1}" data-reply-to="${escapeHtml(reply.reply_to || '')}" data-reply-to-number="${Number(reply.reply_to_number) || 0}" data-post-author="${reply.is_post_author === true}"><h3>#${Number(reply.number) || index + 1} <span data-reply-nickname data-jconnect-original>${escapeHtml(reply.nickname)}</span></h3><p class="cm-body" data-reply-body data-jconnect-original>${escapeHtml(reply.body)}</p><time datetime="${escapeHtml(reply.published_at)}">${escapeHtml(displayDate(reply.published_at))}</time></article>`).join('') : '<p>公開返信はまだありません。</p>'}</div><noscript><p>ページ内の返信・送信にはJavaScriptを有効にしてください。</p></noscript></section>`;
   const imageAlt = text(post.image_alt) || text(post.title) || "投稿画像";
   const gallery = images.length ? `<section class="public-detail-section" aria-label="投稿画像"><span id="public-detail-photo-action" hidden>投稿画像を拡大</span><div class="public-detail-gallery">${images.map((image, index) => {
     const alt = `${imageAlt}${images.length > 1 ? ` ${index + 1}` : ""}`;
@@ -288,6 +296,7 @@ function communityPage(post, all, layout, now) {
         <p class="public-detail-eyebrow" data-jconnect-original>${escapeHtml(text(post.category1) || "交流・掲示板")}</p>
         <h1 data-jconnect-original>${escapeHtml(text(post.title) || "投稿タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>投稿日 ${escapeHtml(displayDate(post.published_at || post.created_at) || "日付未設定")}</li>${displayDate(post.updated_at) ? `<li>更新日 ${escapeHtml(displayDate(post.updated_at))}</li>` : ""}</ul>
+        <div class="public-detail-actions">${publicBookmark(route)}</div>
         ${facts([["カテゴリ", [post.category1, post.category2].map(text).filter(Boolean).join(" / ")], ["地域", [post.city, post.region].map(text).filter(Boolean).join(" / ")], ["価格・条件", post.price], ["予定日", communityPlannedDate(post.event_date || post.availability_date)]])}
         ${gallery}
         <section class="public-detail-section"><h2>投稿内容</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(post.body || post.summary || "内容はありません。")}</div></section>
@@ -300,7 +309,7 @@ function communityPage(post, all, layout, now) {
 </main>`;
   return documentShell({
     head: metaHead({ title, description, canonical, robots: "noindex, follow", image: images[0] || DEFAULT_IMAGE }),
-    header: layout.header, footer: layout.footer, kind: "community", body
+    header: layout.header, footer: layout.footer, kind: "community", body, route, postType: text(post.category1)
   });
 }
 
@@ -389,6 +398,7 @@ function jobPage(job, layout, now) {
         <p class="public-detail-eyebrow"${companyName ? " data-jconnect-original" : ""}>${escapeHtml(companyName || defaultCompany)}</p>
         <h1${positionTitle ? " data-jconnect-original" : ""}>${escapeHtml(positionTitle || "求人タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>${escapeHtml(preferredDate?.label || "掲載日")} ${escapeHtml(preferredDate?.value || "日付未設定")}</li></ul>
+        <div class="public-detail-actions">${publicBookmark(route)}</div>
         ${text(job.summary) ? `<p class="public-detail-lead" data-jconnect-original>${escapeHtml(job.summary)}</p>` : ""}
         ${facts([["勤務地", job.location || job.city || job.region], ["雇用形態", job.employment_type], ["勤務形態", job.work_style], ["給与", ...salaryParts(job)], ["言語", job.language], ["ビザ支援", job.visa_support]])}
         <section class="public-detail-section"><h2>仕事内容</h2><div class="public-detail-copy"${jobDescription ? " data-jconnect-original" : ""}>${escapeHtml(jobDescription || "仕事内容は未掲載です。")}</div></section>
@@ -409,7 +419,7 @@ function jobPage(job, layout, now) {
         robots: indexable ? "index, follow" : "noindex, follow", image, type: "website", jsonLd,
         englishTitle, englishDescription: description ? undefined : publicRecordEnglish[defaultDescription]
       }),
-      header: layout.header, footer: layout.footer, kind: "jobs", body
+      header: layout.header, footer: layout.footer, kind: "jobs", body, route
     }),
     indexable,
     canonical

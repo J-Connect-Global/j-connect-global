@@ -30,7 +30,7 @@
   min-height:0; margin:0; padding:7px 0; border:0; border-bottom:1px solid var(--list-line); border-radius:0; box-shadow:none; background:var(--list-paper); color:var(--list-ink);
 }
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > .card--has-media {
-  grid-template-columns:var(--list-thumb) minmax(0,1fr); grid-template-areas:'media title' 'media summary' 'media meta' 'media action';
+  grid-template-columns:minmax(0,1fr) var(--list-thumb); grid-template-areas:'title media' 'summary media' 'meta media' 'action media';
 }
 .category-list-hub [data-category-list].is-list-view:not(.is-compact-view) > .card--has-media > .card-media {
   grid-area:media; width:100%; height:auto; min-height:0; margin:0; aspect-ratio:var(--list-ratio); align-self:center; border-radius:6px; overflow:hidden; background:var(--list-soft);

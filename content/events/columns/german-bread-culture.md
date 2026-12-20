@@ -10,6 +10,12 @@ official_sources:
     url: "https://www.unesco.de/staette/deutsche-brotkultur/"
   - title: "バイエルン州消費者センター：色や種だけでは全粒粉パンを判断できない"
     url: "https://www.verbraucherzentrale.bayern/faq/ist-mehrkornbrot-immer-auch-vollkornbrot-8688"
+  - title: "ドイツ食品規格委員会：パンと小型焼成品の指針"
+    url: "https://www.deutsche-lebensmittelbuch-kommission.de/fileadmin/Dokumente/leitsaetzekommissionen/brot_kleingebaeck/LS_Brot_Kleingebaeck.pdf"
+  - title: "ドイツパン研究所：ドイツ・パン登録簿"
+    url: "https://www.brotinstitut.de/brotkultur/deutsches-brotregister"
+  - title: "パンと芸術の博物館：パンの文化史"
+    url: "https://museumbrotundkunst.de/museum/"
 related_articles: ["kommern-saint-martin-2026-guide", "christmas-markets-duesseldorf", "germany-autumn-forest-walk", "germany-bread-guide", "german-wine-regions-guide"]
 city: "ドイツ全土"
 area: "ドイツの食文化"
@@ -43,7 +49,10 @@ image_credit: "Leonhard Lenz / CC0 / Wikimedia Commons"
 
 パンの名前を何十個も覚える必要はありません。「軽いものが好き」「少し酸味があるとおいしい」「皮は好きだが種は少ないほうがいい」。そうした自分の言葉があれば、売り場の多様さは難しさから楽しみに変わります。
 
+:::photo-gallery
 ![ライ麦パンの一切れと気泡のある切り口](/assets/images/events/october2026-bread-5.webp "2025年撮影。切り口を見ると、皮の色だけでは分からない食感の手がかりがあります。")
+![焼き色と割れ目がはっきりした丸いライ麦パン](/assets/images/events/c003-roggenbengel-crust.webp "同じライ麦パンでも、表面の割れ方や焼き色は香りと皮の食感を想像する手がかりになります。")
+:::
 
 ## 地域の違いが、パンの多様さを育てた
 
@@ -53,6 +62,12 @@ image_credit: "Leonhard Lenz / CC0 / Wikimedia Commons"
 
 ドイツのパン文化は2014年に国内の無形文化遺産目録へ登録されました。これは全てのパン店や商品へ品質のお墨付きを与える制度ではありません。職人の知識、受け継がれてきた製法、パンを囲む慣習など、人が続ける文化に目を向けるものです。
 
+### ヴェストファーレンの黒いパン、プンパーニッケル
+
+地域性が目に見える例が、ヴェストファーレンのプンパーニッケルです。ライ麦を主体にした生地を型に入れ、穏やかな温度で長く焼くため、薄く切れるほど密で、独特の甘みを感じます。ふわふわの食パンと同じ尺度で比べず、チーズや燻製魚を載せる小さな土台と考えると、このパンの長所が分かりやすくなります。
+
+![薄切りにしたヴェストファーレンのプンパーニッケル](/assets/images/events/c003-westphalian-pumpernickel.webp "密度の高いプンパーニッケルは、薄切りにすると具材との比率を整えやすくなります。")
+
 ## 色より、切り口を見てみる
 
 濃い色のパンを見ると、重そう、酸っぱそう、体に良さそうなど、いろいろな印象を持ちます。しかし、色だけでは原材料や食感をすべて判断できません。全粒穀物をどれだけ使うか知りたい場合は、商品説明や原材料を確認する必要があります。[消費者センターによる全粒粉パンの見分け方](https://www.verbraucherzentrale.bayern/faq/ist-mehrkornbrot-immer-auch-vollkornbrot-8688)
@@ -60,6 +75,13 @@ image_credit: "Leonhard Lenz / CC0 / Wikimedia Commons"
 味を選ぶ時には、切り口もヒントになります。気泡が大きいか細かいか、粒が残っているか、生地がしっとりして見えるか。もちろん見た目だけで味は決まりませんが、外側の茶色さだけで判断するより、食べた時の感じを想像しやすくなります。
 
 同じパンでも、切る厚さを少し変えると、皮と中身の割合や、具材とのバランスが変わります。厚く切ると食べにくかったパンが、薄い一切れではちょうどよく感じられることもあります。好みを探す時は、種類を増やすだけでなく、食べ方を一つ変える方法もあります。
+
+| 知りたいこと | 売り場で見る手がかり | 最後に確かめるもの |
+| --- | --- | --- |
+| 香ばしさと皮の強さ | 焼き色、表面の割れ目、皮の厚さ | 一口目の音と香り |
+| 中身の軽さ・密度 | 気泡の大きさ、粒の残り方、しっとり感 | 薄切りと厚切りで食べ比べる |
+| 全粒粉かどうか | 色や種の多さだけでは判断しない | 商品名、表示、店員への確認 |
+| 酸味との相性 | ライ麦の割合や発酵の説明 | まず何も載せず、次に具材と味わう |
 
 ## パンを中心にすると、具材との関係が変わる
 
@@ -69,8 +91,6 @@ image_credit: "Leonhard Lenz / CC0 / Wikimedia Commons"
 
 夕食にパンを取り入れる習慣も、すべての家庭が同じ形で続けているわけではありません。それでも、パン、チーズ、野菜などを同じ食卓に置いて、各自が自分の一切れを作る食べ方には、同じ料理を一皿ずつ配るのとは違う会話の間が生まれます。温かい料理中心の食事と比べて、どちらが優れていると考える必要はありません。日常の選択肢が一つ増えると捉えられます。
 
-![人形と鳥の形をした季節のパン](/assets/images/events/october2026-bread3-0.webp "2025年11月撮影。人形型のパンと、テックレンブルク地方で親しまれる鳥形のパン。")
-
 ## 飾りになるパン、贈り物になるパン
 
 パンは日々の食べ物であると同時に、季節の行事や人との関係にも現れます。ドイツ・ユネスコ委員会は、収穫を祝うパンや、引っ越してきた人にパンと塩を贈る慣習を紹介しています。単に空腹を満たすだけでなく、暮らしが続くことや人とのつながりを表す役割があるのです。
@@ -78,6 +98,11 @@ image_credit: "Leonhard Lenz / CC0 / Wikimedia Commons"
 写真のように、人形や鳥の形になるパンもあります。食べ物の輪郭そのものが、地域や季節を思い出す手がかりになるのです。売り場を歩く時、材料や価格だけでなく、編み方、切れ目、表面の仕上げに目を向けると、日用品の中にある手仕事を見つけられます。
 
 11月には人の形をしたパンを見かけることもあります。[聖マルティン祭の記事](/germany/ja/events/kommern-saint-martin-2026-guide/)で紹介するように、季節の行事と食べ物を一緒に知ると、パン屋の棚が小さな暦のようにも見えてきます。
+
+:::photo-gallery
+![人形と鳥の形をした季節のパン](/assets/images/events/october2026-bread3-0.webp "2025年11月撮影。人形型のパンと、テックレンブルク地方で親しまれる鳥形のパン。")
+![聖マルティンの頃に作られる人形パン、ヴェックマン](/assets/images/events/c003-martin-weckmann.webp "パイプを持つ人形の形も、季節を知らせるパン屋の意匠の一つです。")
+:::
 
 ## 次の一つを選ぶなら
 
@@ -96,5 +121,8 @@ image_credit: "Leonhard Lenz / CC0 / Wikimedia Commons"
 - 主画像：[ベルリンのパン店が作るライ麦パン](https://commons.wikimedia.org/wiki/File:Rye_bread_Roggenbengel_2025-02-14_03.jpg) — Leonhard Lenz / [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)。
 - 本文写真1：[ライ麦パンの一切れと気泡のある切り口](https://commons.wikimedia.org/wiki/File:Slice_of_rye_bread_Kartoffelkruste_2025-02-14_01.jpg) — Leonhard Lenz / [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)。
 - 本文写真2：[人形と鳥の形をした季節のパン](https://commons.wikimedia.org/wiki/File:20251111_181731_Stutenkerl_und_Klaush%C3%A4hnchen.jpg) — Ramsch / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。
+- 本文写真3：[丸いライ麦パン Roggenbengel](https://commons.wikimedia.org/wiki/File:Rye_bread_Roggenbengel_2025-02-14_09.jpg) — Leonhard Lenz / [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。
+- 本文写真4：[ヴェストファーレンのプンパーニッケル](https://commons.wikimedia.org/wiki/File:Pumpernickel.jpg) — Rainer Zenz / [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- 本文写真5：[ヴェックマン](https://commons.wikimedia.org/wiki/File:Weckmann.jpg) — Flammingo / [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
 
 写真は各出典の条件に基づき、縦横比を保って縮小しWebP形式へ変換しています。

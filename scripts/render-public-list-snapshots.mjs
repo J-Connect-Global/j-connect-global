@@ -312,8 +312,9 @@ function communityListCards(posts) {
     const date = displayDay(preferredCommunityDate(post));
     const excerpt = compact(post.summary || post.body) || "詳細は投稿ページで確認してください。";
     const imageCount = Array.isArray(post.image_urls) ? post.image_urls.filter(text).length : Number(Boolean(text(post.image_url)));
+    const replyCount = Array.isArray(post.public_replies) ? post.public_replies.filter(reply => reply && !reply.deleted).length : null;
     return `          <article class="card jc-result-card" data-post-id="${escapeHtml(post.id)}" data-status="active" data-photo-count="${imageCount}" data-public-snapshot-item="community">
-            <button class="save-button" type="button" data-save-id="${escapeHtml(post.id)}" aria-pressed="false" aria-label="保存する">☆</button>
+            <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(post.detail_url)}" aria-pressed="false" aria-label="保存する">☆</button>
             <a class="card-link" href="${escapeHtml(publicDetail("community", post))}" aria-label="${escapeHtml(post.title)}の詳細ページを開く">
               <div class="card-media">
                 <div class="placeholder-art" data-icon="掲"></div>
@@ -322,7 +323,10 @@ function communityListCards(posts) {
               </div>
               <div class="card-body">
                 <div class="card-top community-post-meta"><span class="category-badge">${escapeHtml(postType)}</span><span class="subcategory-badge">${escapeHtml(subcategory)}</span></div>
-                <h3 class="card-title jc-result-title">${escapeHtml(post.title || "投稿タイトル未設定")}</h3>
+                <div class="community-card-title-row">
+                  <h3 class="card-title jc-result-title">${escapeHtml(post.title || "投稿タイトル未設定")}</h3>
+                  ${replyCount === null ? "" : `<span class="community-reply-count" data-reply-count="${replyCount}">公開返信 ${replyCount}件</span>`}
+                </div>
                 ${text(post.price) ? `<div class="card-price">${escapeHtml(post.price)}</div>` : ""}
                 <div class="card-meta jc-result-meta">${location ? `<span>${escapeHtml(location)}</span>` : ""}${date ? `<span>${escapeHtml(date)}</span>` : ""}</div>
                 <p class="card-excerpt">${escapeHtml(excerpt)}</p>
@@ -340,7 +344,7 @@ function jobMetaItem(label, value, payCopy) {
 }
 
 function jobsListCards(jobs) {
-  return jobs.map((job, index) => {
+  return jobs.map((job) => {
     const location = text(job.location || job.city || job.region);
     const summary = text(job.short_description || job.summary || job.description || job.job_details);
     const tags = splitList(job.tags || job.skills).slice(0, 3);
@@ -348,18 +352,20 @@ function jobsListCards(jobs) {
     const dateValue = preferredJobDate(job);
     const datePrefix = text(job.last_modified_at || job.updated_at) ? "更新" : text(job.published_at) ? "掲載" : text(job.created_at) ? "作成" : "";
     const date = displayDay(dateValue);
-    return `        <article class="card job-card jobs-card jc-result-card${index === 0 ? " active" : ""}" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="保存する">☆</button>
+    return `        <article class="card job-card jobs-card jc-result-card" data-id="${escapeHtml(job.id)}" data-public-snapshot-item="jobs">
+          <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(job.detail_url)}" aria-pressed="false" aria-label="保存する">☆</button>
           <div class="job-card-body">
             <div class="job-main">
               <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(job.position_title || "求人タイトル未設定")}</h3>
               ${text(job.company_name) ? `<div class="jobs-card-company">${escapeHtml(job.company_name)}</div>` : ""}
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                ${jobMetaItem("勤務地", location)}
+                ${jobMetaItem("雇用形態", job.employment_type)}
+              </div>
               ${summary ? `<p class="job-summary jobs-card-summary">${escapeHtml(summary)}</p>` : ""}
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                ${jobMetaItem("勤務地", location)}
-                ${jobMetaItem("雇用形態", job.employment_type)}
                 ${jobMetaItem("勤務形態", job.work_style)}
                 ${jobMetaItem("言語", job.language)}
                 ${jobMetaItem("ビザ", job.visa_support)}

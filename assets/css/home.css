@@ -20,10 +20,7 @@
 .home-editorial, .home-editorial * { box-sizing: border-box; }
 main.home-editorial {
   display: block;
-  width: min(96%, 1380px);
-  max-width: none;
-  margin: 0 auto;
-  padding: 0 0 24px;
+  padding-block-end: 24px;
   color: var(--home-ink);
   font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
   line-height: 1.5;
@@ -36,19 +33,19 @@ main.home-editorial {
 .home-editorial h1, .home-editorial h2 { font-weight: 850; letter-spacing: .005em; line-height: 1.25; }
 .home-editorial h1 { font-size: clamp(1.7rem, 2.45vw, 2.2rem); }
 .home-editorial h2 { font-size: clamp(1.2rem, 1.9vw, 1.75rem); }
-.home-intro { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 16px 12px 18px; }
+.home-intro { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .home-intro-copy { min-width: 0; }
 .home-editorial .home-brand-film { display: inline-flex; align-items: center; justify-content: center; gap: 9px; flex: 0 0 auto; padding: 8px 14px; min-height: 42px; border: 1px solid currentColor; border-radius: 999px; color: var(--home-ink); font-size: .88rem; font-weight: 750; white-space: nowrap; }
 .home-brand-film:hover { background: var(--home-wash); }
 .home-brand-film small { font-size: .8rem; color: var(--home-muted); }
 .home-brand-film svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 1.5; fill: none; }
 .home-brand-film .home-film-play { fill: currentColor; stroke: none; }
-.home-intro h1, .home-section-title h2, .home-featured h2, .home-news h2 { position: relative; padding-inline-start: 16px; }
-.home-intro h1::before, .home-section-title h2::before, .home-featured h2::before, .home-news h2::before {
+.home-section-title h2, .home-featured h2, .home-news h2 { position: relative; padding-inline-start: 16px; }
+.home-section-title h2::before, .home-featured h2::before, .home-news h2::before {
   content: ""; position: absolute; inset: .13em auto .1em 0; width: 5px;
   background: linear-gradient(#8bc716, #3e8b16); border-radius: 2px;
 }
-.home-intro-copy > p { padding-left: 16px; margin-top: 3px; font-size: .95rem; color: var(--home-muted); }
+.home-intro-copy > p { padding-inline-start: 21px; margin-top: 3px; font-size: .95rem; color: var(--home-muted); }
 .home-banner { display: block; position: relative; overflow: hidden; border-radius: 10px; isolation: isolate; background: #152537; color: white; }
 .home-seasonal .home-banner { aspect-ratio: 4.65; }
 .home-banner img { position: absolute; inset: 0; }
@@ -173,10 +170,9 @@ main.home-editorial {
   .home-purpose { display: none; }
 }
 @media (max-width: 700px) {
-  main.home-editorial { width: 100%; padding: 0 14px 18px; }
-  .home-intro { display: grid; justify-items: start; gap: 10px; padding: 14px 0 12px; }
-  .home-intro h1 { font-size: clamp(1.25rem, 5.2vw, 1.7rem); padding-left: 11px; }
-  .home-intro-copy > p { padding-left: 11px; font-size: .8rem; }
+  main.home-editorial { padding-block-end: 18px; }
+  .home-intro { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 10px; }
+  .home-intro-copy > p { padding-inline-start: 14px; font-size: .8rem; }
   .home-editorial .home-brand-film { min-height: 38px; padding: 6px 12px; font-size: .8rem; justify-self: end; }
   .home-brand-film svg { width: 17px; height: 17px; }
   .home-seasonal { margin: 0 -14px; }
@@ -225,3 +221,11 @@ main.home-editorial {
   .home-ai .home-section-title p { padding-left: 11px; }
   .home-ai .home-primary { justify-self: start; }
 }
+
+/* Reserve the overview's space so changing views keeps the page's scroll position. */
+.home-top-grid { position: relative; }
+.home-top-grid [inert] { visibility: hidden; }
+.home-guide { position: absolute; inset: 18px 0 21px; }
+.home-guide .home-service-links { list-style: none; margin-block: 1rem; padding: 0; }
+.home-guide h2 { margin: 0; }
+.home-top-grid[data-home-view="weekly"] .home-news { border-inline-end: 0; }

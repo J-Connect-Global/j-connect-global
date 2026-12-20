@@ -19,8 +19,8 @@ official_sources:
     url: "https://www.duden.de/rechtschreibung/Rutsch"
   - title: "Duden：クリスマス・新年のあいさつの表記（2026年12月20日確認）"
     url: "https://www.duden.de/weihnachtsgruesse-2026"
-  - title: "Goethe-Institut：A1のあいさつと返答（2026年12月20日確認）"
-    url: "https://lernplattform.goethe.de/pluginfile.php/1504449/mod_folder/content/0/DT_Training_Online_A1_RM-GR_K01-18_en.pdf#page=46"
+  - title: "Goethe-Institut：行事に合わせたあいさつ（2026年12月20日確認）"
+    url: "https://www.goethe.de/resources/files/pdf352/goethe-institut_mein-deutschlandheft-v1.pdf#page=67"
   - title: "Deutsche Post：2026年のクリスマス郵便の差出目安（2026年12月20日確認）"
     url: "https://www.deutschepost.de/de/w/weihnachtspost.html"
 related_articles: ["work-email-phrases", "workplace-conversation-phrases", "kita-school-inquiry-phrases", "landlord-housing-email-phrases"]
@@ -49,7 +49,7 @@ image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
 ### 使う時期の目安
 
 - **Frohe Weihnachten**：12月に入り、クリスマス前にしばらく会わなくなる相手へ。クリスマス当日と26日にも使えます。通常は26日を過ぎたら年末年始のあいさつに切り替えます。
-- **Guten Rutsch**：年内に最後に会う人へ。1月1日以降は使いません。
+- **Guten Rutsch**：年内に最後に会う人へ。年が明けたら通常は新年のあいさつに切り替えます。
 - **Frohes neues Jahr**：年明けに初めて会った相手へ。1月前半を目安にできますが、決まった期限はなく、相手や会う頻度によって使い分けます。
 
 1月になってから「Guten Rutsch」と言うと、日本語で年明けに「よいお年を」と言うのと同じで、少し不自然に聞こえます。

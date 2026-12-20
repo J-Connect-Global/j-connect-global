@@ -1375,8 +1375,8 @@
         "url": "https://www.duden.de/weihnachtsgruesse-2026"
       },
       {
-        "title": "Goethe-Institut：A1のあいさつと返答（2026年12月20日確認）",
-        "url": "https://lernplattform.goethe.de/pluginfile.php/1504449/mod_folder/content/0/DT_Training_Online_A1_RM-GR_K01-18_en.pdf#page=46"
+        "title": "Goethe-Institut：行事に合わせたあいさつ（2026年12月20日確認）",
+        "url": "https://www.goethe.de/resources/files/pdf352/goethe-institut_mein-deutschlandheft-v1.pdf#page=67"
       },
       {
         "title": "Deutsche Post：2026年のクリスマス郵便の差出目安（2026年12月20日確認）",
@@ -1388,7 +1388,7 @@
     "related_living_guides": ["christmas-post-germany-to-japan-2026", "nrw-christmas-opening-hours-2026"],
     "review": {
       "status": "needs_review",
-      "reviewed_by": "AI draft; native-speaker review pending",
+      "reviewed_by": "AI-assisted editorial source and language recheck (Duden, Goethe-Institut, Deutsche Post); native-speaker review pending",
       "last_reviewed_at": "2026-12-20",
       "next_review_due": "2027-11-01"
     },

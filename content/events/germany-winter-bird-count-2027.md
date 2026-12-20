@@ -131,7 +131,6 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 - [NABU：2027年の開催日・参加方法・数え方（2026年12月20日確認）](https://aktionen.nabu.de/)
 - [NABU NRW：2027年の冬の野鳥調査・報告期限（2026年12月20日確認）](https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027)
 - [LBV：2027年の調査方法・報告（2026年12月20日確認）](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)
-- [NABU：参加方法・数え方（2026年12月9日確認）](https://www.nabu.de/so-funktioniert-die-teilnahme-0)
 - [NAJU：子ども・学校向け観察資料（2026年12月20日確認）](https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/)
 
 <!-- Editorial gate: live primary-source recheck, English catalog, build/validate and independent approval required. Do not publish this draft. -->

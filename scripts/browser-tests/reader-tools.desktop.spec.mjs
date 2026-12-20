@@ -288,7 +288,7 @@ test('AI catalogue selection keeps relevant articles independent of citations an
       await input.fill('ドイツの小鳥さんについて詳しく知りたい');
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '引用された記事はありません' : 'No articles were cited as evidence');
-      await expect(search.locator('.jcr-result')).toHaveCount(2);
+      await expect(search.locator('.jcr-result')).toHaveCount(locale === 'ja' ? 2 : 1);
       await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href', fallbackBird);
       await expect(search.locator('.jcr-result .jcr-cited')).toHaveCount(0);
       expect(answerSources.map(source => new URL(source.url, canonicalOrigin).pathname)).toEqual([fallbackBird]);

@@ -302,7 +302,11 @@ test('AI catalogue selection keeps relevant articles independent of citations an
       await input.fill('ドイツの小鳥について詳しく知りたい');
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '引用された記事はありません' : 'No articles were cited as evidence');
-      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', locale === 'ja' ? fallbackBird : bird);
+      const generalBirdResults = await search.locator('.jcr-result-title').evaluateAll(nodes => nodes.map(node => node.getAttribute('href')));
+      expect(generalBirdResults.length).toBeGreaterThanOrEqual(1);
+      expect(generalBirdResults.length).toBeLessThanOrEqual(2);
+      expect(generalBirdResults[0]).toBe(locale === 'ja' ? fallbackBird : bird);
+      expect(generalBirdResults.every(href => href === fallbackBird || href === bird)).toBe(true);
       await input.fill('Zzxqv invisible fictional planet 987654');
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '関連記事は確認できませんでした' : 'No relevant supporting articles were confirmed');

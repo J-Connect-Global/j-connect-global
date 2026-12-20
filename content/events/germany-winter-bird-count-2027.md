@@ -2,7 +2,7 @@
 id: "E044"
 slug: "germany-winter-bird-count-2027"
 title: "ドイツの冬の野鳥観察2027｜1月8〜10日、親子で参加する全国一斉調査「Stunde der Wintervögel」"
-summary: "2027年1月8〜10日のドイツ全国野鳥調査。庭・ベランダ・公園で1時間、鳥の種類ごとの同時最大数を記録する方法を、初心者や親子向けに解説します。"
+summary: "2027年1月8〜10日のドイツ全国野鳥調査。庭・ベランダ・公園で1時間、種類ごとの同時最大数を数え、1月18日までに報告する方法を初心者や親子向けに解説します。"
 content_type: "event"
 category: "季節行事"
 city: "ドイツ全土"
@@ -12,22 +12,20 @@ tags: ["野鳥","冬","自然観察","市民科学","NABU","子連れ","2027年"
 status: "draft"
 published: false
 published_at: ""
-updated_at: "2026-12-09"
-last_verified: "2026-12-09"
+updated_at: "2026-12-20"
+last_verified: "2026-12-20"
 next_review: "2027-01-05"
 canonical_url: "/germany/ja/events/germany-winter-bird-count-2027/"
-official_url: "https://www.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel"
+official_url: "https://aktionen.nabu.de/"
 related_articles: ["germany-wild-birds-guide","nrw-nature-relax-guide","germany-events-2027"]
 official_sources:
-  - title: "NABU：全国の開催日・概要（2026年12月9日確認）"
-    url: "https://www.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel"
-  - title: "NABU NRW：2027年の冬の野鳥調査（2026年12月9日確認）"
+  - title: "NABU：2027年の開催日・参加方法・数え方（2026年12月20日確認）"
+    url: "https://aktionen.nabu.de/"
+  - title: "NABU NRW：2027年の冬の野鳥調査・報告期限（2026年12月20日確認）"
     url: "https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027"
-  - title: "LBV：2027年の調査方法（2026年12月9日確認）"
+  - title: "LBV：2027年の調査方法・報告（2026年12月20日確認）"
     url: "https://www.lbv.de/mitmachen/stunde-der-wintervoegel/"
-  - title: "NABU：参加方法・数え方（2026年12月9日確認）"
-    url: "https://www.nabu.de/so-funktioniert-die-teilnahme-0"
-  - title: "NAJU：子ども・学校向け観察資料（2026年12月9日確認）"
+  - title: "NAJU：子ども・学校向け観察資料（2026年12月20日確認）"
     url: "https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/"
 source_type: "manual"
 image: "/assets/img/events/germany-winter-bird-count-2027.webp"
@@ -53,10 +51,10 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 | 観察場所 | 庭、ベランダから見える範囲、近所の公園など |
 | 持ち物 | 紙とペン、時計。双眼鏡はあれば便利 |
 | 費用 | 参加無料。道具の購入は必須ではない |
-| 報告 | NRWなどバイエルン州外はNABU、バイエルン州はLBVの公式案内へ |
+| 報告 | NRWなどバイエルン州外はNABU、バイエルン州はLBVへ。NABUの報告期限は1月18日 |
 :::
 
-集計するのは1時間に現れた鳥の延べ羽数ではなく、種類ごとに同時に見えた最大羽数です。参加するために野鳥の専門知識は必要ありません。NABUの2027年版の詳細案内は順次更新されるため、報告フォームの受付期間や方法は開催直前に公式サイトで再確認してください。
+集計するのは1時間に現れた鳥の延べ羽数ではなく、種類ごとに同時に見えた最大羽数です。参加するために野鳥の専門知識は必要ありません。NABUは2027年版のオンライン報告フォームを公開し、NABU NRWは報告期限を1月18日と案内しています。バイエルン州ではLBVのフォームを使います。郵送などオンライン以外の方法は地域の公式案内で確認してください。
 
 ## あなたはどのケース？
 
@@ -72,7 +70,7 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 1. **観察地点を決める。** 見渡せる一角を選び、日付、開始時刻、観察場所を記録します。鳥を追って歩き回るのではなく、同じ場所を見続けます。
 2. **鳥の名前を調べる。** 事前にNABUの識別資料や、[ドイツ・NRWの野鳥ガイド](/germany/ja/living/germany-wild-birds-guide/)を参照します。鳥に近づき過ぎず、形、色、動きなどを手掛かりにします。
 3. **1時間、種類別に最大数を更新する。** 同じ種類が同時に何羽見えるかを記録し、以前より多くなったときだけ数字を書き換えます。
-4. **観察が終わったら報告する。** 公式サイトの2027年版フォームへ進み、観察場所、時間、種類別の数など、求められた項目を入力します。個人情報の扱いは主催者の案内で確認してください。
+4. **観察が終わったら報告する。** NRWなどバイエルン州外はNABU、バイエルン州はLBVの2027年版フォームへ進みます。観察場所、時間、種類別の数などを入力し、NABUへの報告は1月18日までに送ります。個人情報の扱いは主催者の案内で確認してください。
 
 ## 数え方の例：合計ではなく、同時に見えた最多数
 
@@ -111,6 +109,7 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 - **少なかったからと報告をやめない。** 少数の観察も調査には大切です。
 - **見分けられない鳥を推測で登録しない。** 公式資料で確認してから入力します。
 - **子どもや犬と鳥を追いかけない。** 観察地点にとどまり、動物やほかの公園利用者に配慮します。
+- **グループで重複報告しない。** 同じ場所で一緒に数えた場合は、種類ごとの同時最大数をまとめ、1件として報告します。
 - **SNS投稿だけで報告したつもりにならない。** 主催者の公式フォームから調査データを送ります。
 
 ## そのまま使えるドイツ語
@@ -129,10 +128,10 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 
 ## 公式情報・参考ソース
 
-- [NABU：全国の開催日・概要（2026年12月9日確認）](https://www.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel)
-- [NABU NRW：2027年の冬の野鳥調査（2026年12月9日確認）](https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027)
-- [LBV：2027年の調査方法（2026年12月9日確認）](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)
+- [NABU：2027年の開催日・参加方法・数え方（2026年12月20日確認）](https://aktionen.nabu.de/)
+- [NABU NRW：2027年の冬の野鳥調査・報告期限（2026年12月20日確認）](https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027)
+- [LBV：2027年の調査方法・報告（2026年12月20日確認）](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)
 - [NABU：参加方法・数え方（2026年12月9日確認）](https://www.nabu.de/so-funktioniert-die-teilnahme-0)
-- [NAJU：子ども・学校向け観察資料（2026年12月9日確認）](https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/)
+- [NAJU：子ども・学校向け観察資料（2026年12月20日確認）](https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/)
 
 <!-- Editorial gate: live primary-source recheck, English catalog, build/validate and independent approval required. Do not publish this draft. -->

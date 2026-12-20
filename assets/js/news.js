@@ -31,7 +31,7 @@ function resultCount(total, count) {
 }
 
 function matchesHubText(card, keyword) {
-  return !keyword || normalize([card.dataset.title || '', card.dataset.search || '', card.textContent].join(' ')).includes(keyword);
+  return !keyword || normalize([card.dataset.title || '', card.dataset.search || '', card.dataset.category || '', card.dataset.location || '', card.dataset.tags || '', card.textContent].join(' ')).includes(keyword);
 }
 
 function renderSectionEmptyState(container, { show, title, body, resetAttribute, showReset }) {

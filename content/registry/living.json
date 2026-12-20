@@ -5743,8 +5743,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-10-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-04-30",
     "home_visible": false,
     "home_order": 118,
@@ -5756,8 +5756,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：112と116117の使い分けを連邦健康ポータル・116117で確認。外務省・在外公館の医療機関の案内はこの環境から接続を拒否され未確認（数値なし）",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-04-30"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "tags": [
       "医療・健康",
@@ -6031,14 +6031,14 @@
     "slug": "family-reunification-spouse-work-germany",
     "title": "家族をドイツに呼び寄せるとき｜配偶者・子どもの滞在許可、ドイツ語の条件、配偶者の仕事",
     "category": "役所・滞在",
-    "summary": "ドイツで働く人が配偶者や子どもを呼び寄せるときの手続きを解説します。ビザなしで入国できるかは来独する人の国籍、配偶者のドイツ語要件の免除は呼び寄せる人の国籍・滞在資格などで判定します。就労の可否と必要書類も確認できます。",
+    "summary": "配偶者・子どもの家族呼び寄せについて、来独する人の国籍、ドイツ側の滞在資格、A1免除、ビザなし入国後の申請、配偶者が働き始められる時点を整理します。",
     "url": "/germany/ja/living/family-reunification-spouse-work-germany/",
     "markdown_path": "/content/living/family-reunification-spouse-work-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-03",
-    "last_verified": "2026-12-03",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 122,
@@ -6050,8 +6050,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-12-03：滞在法第30条第1項第3文第4・5号・滞在令第41条第1項・BAMF資料を確認。国籍によるA1免除は呼び寄せる側、ビザなし入国は来独する側。",
-      "last_reviewed_at": "2026-12-03",
-      "next_review_due": "2027-10-29"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "tags": [
       "家族",
@@ -6077,7 +6077,7 @@
       },
       {
         "title": "Make it in Germany：EU以外の国の人への配偶者の呼び寄せ",
-        "url": "https://www.make-it-in-germany.com/de/leben-in-deutschland/familiennachzug/zu-nicht-eu-buerger/"
+        "url": "https://www.make-it-in-germany.com/de/visum-anerkennung/familiennachzug/ehegattennachzug-nicht-eu-buerger"
       },
       {
         "title": "滞在法 第4a条（就労）",
@@ -6086,6 +6086,10 @@
       {
         "title": "滞在法 第30条（配偶者の呼び寄せ）",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html"
+      },
+      {
+        "title": "滞在令 第41条（日本国籍などのビザなし長期入国）",
+        "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
       }
     ],
     "image_alt": "空港の到着ロビーで再会を喜ぶ家族",
@@ -6098,15 +6102,15 @@
     "slug": "eu-blue-card-germany",
     "title": "ドイツのEUブルーカードとは｜2026年の年収の条件、ほかの滞在許可との違い、家族と永住",
     "category": "役所・滞在",
-    "summary": "EUブルーカードは、大学を卒業した人などが、一定以上の年収でドイツで働くための滞在許可です。2026年の年収の条件は原則5万700ユーロ、人手が足りない職業などは4万5,934.20ユーロです。条件、申請の流れ、家族の呼び寄せ、永住につながるしくみを整理しました。",
+    "summary": "EUブルーカードの2026年年収条件、2027年の公表状況、6か月以上の雇用、最初の12か月の転職届、家族の呼び寄せ、21・27か月で永住を申請する条件を整理します。",
     "url": "/germany/ja/living/eu-blue-card-germany/",
     "markdown_path": "/content/living/eu-blue-card-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-10-29",
-    "next_review": "2027-01-15",
+    "updated_at": "2026-12-20",
+    "last_verified": "2026-12-20",
+    "next_review": "2027-01-05",
     "home_visible": false,
     "home_order": 123,
     "hub_visible": true,
@@ -6116,9 +6120,9 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：2026年の年収の条件5万700ユーロ・4万5,934.20ユーロ（連邦官報2025年12月18日）、滞在法第18g条、連邦経済省のQ&Aを確認",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-01-15"
+      "reviewed_by": "J-Connect編集部（AI照合）2026-12-20：2026年の年収条件、滞在法第18g条、2027年社会保険計算基準の12月18日公布、Make it in Germany公式案内の掲載年を確認",
+      "last_reviewed_at": "2026-12-20",
+      "next_review_due": "2027-01-05"
     },
     "tags": [
       "ブルーカード",
@@ -6149,6 +6153,14 @@
       {
         "title": "滞在法 第18g条（EUブルーカード）",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html"
+      },
+      {
+        "title": "滞在法 第18c条（EUブルーカードから永住）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html"
+      },
+      {
+        "title": "連邦労働社会省：2027年の社会保険計算基準",
+        "url": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html"
       },
       {
         "title": "連邦移民難民庁（BAMF）：第三国の人への家族の呼び寄せ",

@@ -9,9 +9,9 @@ city: "ドイツ全土"
 location: "庭・ベランダ・公園など"
 event_date: "2027年1月8〜10日"
 tags: ["野鳥","冬","自然観察","市民科学","NABU","子連れ","2027年"]
-status: "draft"
-published: false
-published_at: ""
+status: "published"
+published: true
+published_at: "2026-12-20"
 updated_at: "2026-12-20"
 last_verified: "2026-12-20"
 next_review: "2027-01-05"
@@ -54,7 +54,7 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 | 報告 | NRWなどバイエルン州外はNABU、バイエルン州はLBVへ。NABUの報告期限は1月18日 |
 :::
 
-集計するのは1時間に現れた鳥の延べ羽数ではなく、種類ごとに同時に見えた最大羽数です。参加するために野鳥の専門知識は必要ありません。NABUは2027年版の公式ページでオンライン報告を案内しており、NABU NRWは報告期限を1月18日と案内しています。バイエルン州では1月8日からLBVのオンライン報告が始まります。郵送などオンライン以外の方法は地域の公式案内で確認してください。
+集計するのは1時間に現れた鳥の延べ羽数ではなく、種類ごとに同時に見えた最大羽数です。参加するために野鳥の専門知識は必要ありません。NABUは2027年版の公式ページでオンライン報告を案内しており、NABU NRWは報告期限を1月18日と案内しています。バイエルン州では1月8日からLBVのオンライン報告が始まり、郵送報告の期限は1月18日です。オンライン以外の詳しい方法は地域の公式案内で確認してください。
 
 ## あなたはどのケース？
 
@@ -67,7 +67,7 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 
 ## 手順：1時間を調査に変える
 
-1. **観察地点を決める。** 住宅地やその周辺の公園など、見渡せる一角を選び、日付、開始時刻、観察場所を記録します。鳥を追って歩き回るのではなく、同じ場所を見続けます。住宅地外の森林・野原などは調査対象外です。
+1. **観察地点を決める。** 住宅地やその周辺の公園など、見渡せる一角を選び、日付、開始時刻、観察場所を記録します。鳥を追って歩き回るのではなく、同じ場所を見続けます。住宅地外の森林・野原などは原則対象外ですが、住居から直接見える林縁や水辺などは観察対象にできます。
 2. **鳥の名前を調べる。** 事前にNABUの識別資料や、[ドイツ・NRWの野鳥ガイド](/germany/ja/living/germany-wild-birds-guide/)を参照します。鳥に近づき過ぎず、形、色、動きなどを手掛かりにします。
 3. **1時間、種類別に最大数を更新する。** 同じ種類が同時に何羽見えるかを記録し、以前より多くなったときだけ数字を書き換えます。
 4. **観察が終わったら報告する。** NRWなどバイエルン州外はNABU、バイエルン州はLBVの2027年版フォームへ進みます。観察場所、時間、種類別の数などを入力し、NABUへの報告は1月18日までに送ります。個人情報の扱いは主催者の案内で確認してください。
@@ -132,5 +132,3 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 - [NABU NRW：2027年の冬の野鳥調査・報告期限（2026年12月20日確認）](https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027)
 - [LBV：2027年の調査方法・報告（2026年12月20日確認）](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)
 - [NAJU：子ども・学校向け観察資料（2026年12月20日確認）](https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/)
-
-<!-- Editorial gate: live primary-source recheck, English catalog, build/validate and independent approval required. Do not publish this draft. -->

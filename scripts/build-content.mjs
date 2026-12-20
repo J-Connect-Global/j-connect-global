@@ -3205,15 +3205,10 @@ function renderEventHubCard(item) {
   const tags = item.tags.slice(0, 4).map((tag) => `<span class="jc-chip">${escapeHtml(tag)}</span>`).join('');
   const eventFilters = eventHubFilterValues(item);
   // data-title supplies the original Japanese title in both editions.
-  const searchText = [
-    item.summary,
-    item.category,
-    item.city,
-    item.location,
-    item.event_date,
-    ...item.tags
-  ].join(' ');
-  // Category, location and tags already supply every term to the client filter.
+  // Keep the original Japanese summary and date searchable in either edition.
+  // Category, location and tags are already separate data attributes; avoid
+  // duplicating those terms inside data-search.
+  const searchText = [item.summary, item.event_date].join(' ');
   const media = renderCardMedia(item, 'events');
   const mediaClass = media ? ' card--has-media' : '';
 

@@ -16,3 +16,7 @@ CI 48218447046: build and generated-file parity passed; photo credit validation 
 
 - NABU’s live 2027 action page now directly confirms 8–10 January, a fixed observation point in a settled area, one hour, the highest simultaneous count per species, and online submission. NABU NRW confirms the reporting deadline of 18 January. LBV separately confirms the Bayern route and the same counting method.
 - Updated the draft and registry to the live NABU action URL, added the 18 January reporting deadline and the one-report-per-group warning, and removed the obsolete inaccessible participation URL. The article remains unpublished pending English catalogue, active photo-credit transfer, generated output, exact-head CI and final review.
+
+## Final release candidate — 2026-12-20
+
+Reopened NABU, NABU NRW, LBV and NAJU primary pages. Verified 8–10 January, one hour fixed-point survey, maximum simultaneous count for each species, single group submission and 18 January NABU reporting deadline. Clarified the permitted view of woodland edges/watersides directly from a house and LBV postal deadline. All five derivative image SHA-256 values match the acquisition log. English catalogue, active photo credit registry and bilingual published routes are being regenerated. Owner explicitly approved release; this remains a draft PR pending exact-head CI and merge, not a production publication. AI editorial review only; no human review claimed.

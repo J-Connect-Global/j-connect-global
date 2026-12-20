@@ -1351,8 +1351,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-05",
-    "updated_at": "2026-11-22",
-    "last_verified": "2026-11-05",
+    "updated_at": "2026-12-20",
+    "last_verified": "2026-12-20",
     "tags": ["クリスマス", "年末年始", "あいさつ", "カード", "メール", "A1", "A2"],
     "home_visible": true,
     "home_order": 1,
@@ -1365,14 +1365,31 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "writing"],
     "duration": ["15min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "Duden：Rutschの意味・語源（2026年12月20日確認）",
+        "url": "https://www.duden.de/rechtschreibung/Rutsch"
+      },
+      {
+        "title": "Duden：クリスマス・新年のあいさつの表記（2026年12月20日確認）",
+        "url": "https://www.duden.de/weihnachtsgruesse-2026"
+      },
+      {
+        "title": "Goethe-Institut：行事に合わせたあいさつ（2026年12月20日確認）",
+        "url": "https://www.goethe.de/resources/files/pdf352/goethe-institut_mein-deutschlandheft-v1.pdf#page=67"
+      },
+      {
+        "title": "Deutsche Post：2026年のクリスマス郵便の差出目安（2026年12月20日確認）",
+        "url": "https://www.deutschepost.de/de/w/weihnachtspost.html"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["work-email-phrases", "workplace-conversation-phrases", "kita-school-inquiry-phrases", "landlord-housing-email-phrases"],
     "related_living_guides": ["christmas-post-germany-to-japan-2026", "nrw-christmas-opening-hours-2026"],
     "review": {
       "status": "needs_review",
-      "reviewed_by": "AI draft; native-speaker review pending",
-      "last_reviewed_at": "2026-11-05",
+      "reviewed_by": "AI-assisted editorial source and language recheck (Duden, Goethe-Institut, Deutsche Post); native-speaker review pending",
+      "last_reviewed_at": "2026-12-20",
       "next_review_due": "2027-11-01"
     },
     "image_alt": "クリスマスの飾りがある机でドイツ語のグリーティングカードを書く人のAI生成イメージ",

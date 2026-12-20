@@ -8,9 +8,9 @@ summary: "プラハを、王都、宗教改革、多民族社会、国民文化�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-11-30"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2027-03-15"
 canonical_url: "/germany/ja/living/prague-weekend-trip/"
 related_articles: ["krakow-weekend-trip","warsaw-weekend-trip","munich-weekend-trip"]
 official_sources:
@@ -24,6 +24,10 @@ official_sources:
     url: "https://www.dpp.cz/en/fares/cashless-payment-of-fare"
   - title: "Prague City Tourism - Lesser Town Bridge Towers"
     url: "https://prague.eu/en/objevujte/lesser-town-bridge-towers-malostranske-mostecke-veze"
+  - title: "Prague Castle - Visitor information"
+    url: "https://www.hrad.cz/en/prague-castle-for-visitors"
+  - title: "Prague Castle - Current closures"
+    url: "https://www.hrad.cz/en/prague-castle-for-visitors/current-closures"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -36,6 +40,17 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ![Praha hlavní nádražíからOld Town Square、Charles Bridge、Prague Castle、Vltava川沿いを巡る観光案内図](/assets/images/living/prague-weekend-trip-guide-map-v2.webp "プラハ旧市街・城ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
 中央駅の西側に旧市街広場があり、さらに西へ進むとカレル橋とヴルタヴァ川です。対岸の丘には城、麓にはマラー・ストラナ地区が広がります。初日は商人と市民の旧市街、二日目は城から麓へ下り、王権と宗教の景観を見ます。
+
+## まず決める2日間の組み立て
+
+| 時間帯 | 歩く範囲 | ここで一つ選ぶ | 疲れたときの短縮案 |
+|---|---|---|---|
+| 1日目・午後 | 旧市街広場→旧市街 | 天文時計の塔か歴史展示 | 広場と路地を一周して川へ |
+| 1日目・夕方 | カレル橋→川辺 | 橋を渡るか岸から夕景を見る | 混雑時は一本隣の橋から眺める |
+| 2日目・午前 | 路面電車→プラハ城 | **城内施設は一つを主目的に** | 城の外部空間と眺望を中心にする |
+| 2日目・午後 | 城→マラー・ストラナ | 庭園か街路散歩 | 上りを避け、丘から下るだけにする |
+
+城は国家行事、宗教行事、工事で一部閉鎖されることがあります。前日に公式の「Current closures」を確認し、当日は大きな荷物を持ち込まない計画にします。上りを減らすなら公式案内どおりトラム22番で Pražský hrad 停留所へ行き、城からマラー・ストラナへ下る順番が分かりやすいです。
 
 ## 旧市街広場は多民族都市の中心
 
@@ -89,7 +104,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 交通・予約で必要なこと
 
-ドイツから鉄道で向かう場合は、[鉄道旅行ガイドの国境を越える列車の確認方法](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)で、指定、乗換、工事を確認します。市内交通では時間制の券や購入方法が複数あるため、公式案内に従います。
+ドイツから鉄道で向かう場合は、[鉄道旅行ガイドの国境を越える列車の確認方法](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)で、指定、乗換、工事を確認します。市内交通では時間制の券や購入方法が複数あるため、公式案内に従います。車内や駅の非接触端末で購入する券と、紙券・アプリ券では有効化の扱いが異なるため、「買った」だけで乗車条件を満たすと思い込まないでください。
 
 **確認手順**：城内施設またはユダヤ博物館群のどちらかを主な有料見学に選び、公式サイトで開館日、対象施設、入場口を確認します。複合券の範囲を名称だけで判断しません。
 

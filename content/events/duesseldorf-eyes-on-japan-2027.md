@@ -12,8 +12,8 @@ tags: ["デュッセルドルフ","日本映画","Eyes on Japan","2027年1月","
 status: "draft"
 published: false
 published_at: ""
-updated_at: "2026-12-12"
-last_verified: "2026-12-12"
+updated_at: "2026-12-20"
+last_verified: "2026-12-20"
 next_review: "2026-12-27"
 canonical_url: "/germany/ja/events/duesseldorf-eyes-on-japan-2027/"
 official_url: "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html"
@@ -61,7 +61,7 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 
 ## 上映日程：観たい回を選ぶ
 
-2026年12月12日に総領事館の公式プログラムを確認。時刻は現地時間・開演時刻です。各作品の字幕と年齢区分は主催者の今回の案内に基づきます。
+2026年12月20日に総領事館の公式プログラムを再確認。時刻は現地時間・開演時刻です。各作品の字幕と年齢区分は主催者の今回の案内に基づきます。
 
 :::article-info
 | 日付 | 開演 | 作品・企画 | 会場 | 字幕 | 年齢区分 |
@@ -89,6 +89,8 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 | 1/24（日） | 14:00 | きみの色 | Black Box | 独 | 0 |
 | 1/24（日） | 16:00 | 今日も嫌がらせ弁当・食文化紹介 | Black Box | 英 | 18 |
 :::
+
+市立博物館の案内は1月14日の企画を18:00〜21:00、Haus der Universitätは1月22日の上映・専門家トークを18:00〜21:30と案内しています。終了時刻は当日の進行で変わる可能性があります。
 
 独＝ドイツ語字幕、英＝英語字幕。年齢区分は公式プログラムに掲げられたFSKの数字です。作品の日本国内の区分とは必ずしも同じではありません。特に『仁太坊』はアニメですが、今回の公式案内では18と記載されています。未成年者と参加する場合は、会場の当日の入場条件を必ず確認してください。
 
@@ -131,9 +133,9 @@ Black Boxは旧市街の映画博物館内、市立博物館はBerger Alleeの�
 
 ## 公式情報・参考ソース
 
-- [在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法](https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html)（2026年12月12日確認）
-- [EKŌ-Haus：1月19日『仁太坊』の申込と会場](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)（2026年12月12日確認）
-- [デュッセルドルフ市：1月14日の市立博物館上映](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan)（2026年12月12日確認）
-- [ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク](https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf)（2026年12月12日確認）
+- [在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法](https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html)（2026年12月20日確認）
+- [EKŌ-Haus：1月19日『仁太坊』の申込と会場](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)（2026年12月20日確認）
+- [デュッセルドルフ市：1月14日の市立博物館上映](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan)（2026年12月20日確認）
+- [ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク](https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf)（2026年12月20日確認）
 
 掲載の日時・入場条件は変更されることがあります。直前には総領事館と各会場の最新情報を確認してください。

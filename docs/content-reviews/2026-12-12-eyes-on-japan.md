@@ -5,3 +5,9 @@
 - Original photographs acquired with read-only public Actions run 48922661545; 480w cover and body image visually reviewed, relevant venue names visible. Historical 2012/2010 photos, not event imagery. Rights and derivatives recorded in the accompanying staged photo-credit JSON. No movie stills used.
 - 294509 bytes across five images. Source log records dimensions and SHA-256.
 - Draft remains invisible in Home/hub/search/sitemap. Publication still needs English translation catalogue, photo-credit integration, standard generated outputs, latest-head CI and independent review/explicit approval; no permission bypass.
+
+
+## Live primary-source recheck — 2026-12-20
+
+- Reopened the Consulate-General programme, EKŌ-Haus registration page, Düsseldorf city listing and HHU event page. The 8–24 January dates, all 22 programme entries, venue-specific ticket rules, subtitle labels, organiser-listed age labels and the 28 December EKŌ-Haus registration start remain unchanged.
+- Added the official 18:00–21:00 Stadtmuseum and 18:00–21:30 Haus der Universität event windows and refreshed verification dates. The draft remains unpublished pending English catalogue, active photo-credit transfer, generated output, exact-head CI and final review.

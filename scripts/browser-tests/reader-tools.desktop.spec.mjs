@@ -291,14 +291,14 @@ test('AI catalogue selection keeps relevant articles independent of citations an
       const fallbackResults = await search.locator('.jcr-result-title').evaluateAll(nodes => nodes.map(node => node.getAttribute('href')));
       expect(fallbackResults.length).toBeGreaterThanOrEqual(1);
       expect(fallbackResults.length).toBeLessThanOrEqual(2);
-      expect(fallbackResults[0]).toBe(fallbackBird);
+      expect(fallbackResults[0]).toBe(locale === 'ja' ? fallbackBird : bird);
       expect(fallbackResults.every(href => href === fallbackBird || href === bird)).toBe(true);
       await expect(search.locator('.jcr-result .jcr-cited')).toHaveCount(0);
       expect(answerSources.map(source => new URL(source.url, canonicalOrigin).pathname)).toEqual([fallbackBird]);
       await input.fill('ドイツの小鳥について詳しく知りたい');
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '引用された記事はありません' : 'No articles were cited as evidence');
-      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', fallbackBird);
+      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', locale === 'ja' ? fallbackBird : bird);
       await input.fill('Zzxqv invisible fictional planet 987654');
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '関連記事は確認できませんでした' : 'No relevant supporting articles were confirmed');

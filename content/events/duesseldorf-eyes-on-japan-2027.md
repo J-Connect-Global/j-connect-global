@@ -9,9 +9,9 @@ city: "デュッセルドルフ"
 location: "Black Box、市立博物館、Haus der Universität、EKŌ-Haus"
 event_date: "2027-01-08〜2027-01-24"
 tags: ["デュッセルドルフ","日本映画","Eyes on Japan","2027年1月","無料イベント","日独交流"]
-status: "draft"
-published: false
-published_at: ""
+status: "published"
+published: true
+published_at: "2026-12-20"
 updated_at: "2026-12-20"
 last_verified: "2026-12-20"
 next_review: "2026-12-27"

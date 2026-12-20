@@ -11,3 +11,7 @@
 
 - Reopened the Consulate-General programme, EKŌ-Haus registration page, Düsseldorf city listing and HHU event page. The 8–24 January dates, all 22 programme entries, venue-specific ticket rules, subtitle labels, organiser-listed age labels and the 28 December EKŌ-Haus registration start remain unchanged.
 - Added the official 18:00–21:00 Stadtmuseum and 18:00–21:30 Haus der Universität event windows and refreshed verification dates. The draft remains unpublished pending English catalogue, active photo-credit transfer, generated output, exact-head CI and final review.
+
+## Release candidate — 2026-12-20
+
+English catalogue and licensed cover/body photo attributions integrated, with event registry and generated JA/EN routes, related links, hub, search and sitemap regenerated using the standard build. Home promotion remains disabled. The candidate is for the draft PR only; it is not a production publication. Exact-head CI, final review and explicit merge approval remain required. No human review is claimed.

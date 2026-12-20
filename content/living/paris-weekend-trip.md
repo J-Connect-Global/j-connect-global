@@ -8,9 +8,9 @@ summary: "パリを、セーヌ川、王権、革命、都市改造、多様な�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2027-03-15"
+updated_at: "2026-08-31"
+last_verified: "2026-07-19"
+next_review: "2026-10-15"
 canonical_url: "/germany/ja/living/paris-weekend-trip/"
 related_articles: ["brussels-weekend-trip","london-weekend-trip","strasbourg-weekend-trip"]
 official_sources:
@@ -22,12 +22,8 @@ official_sources:
     url: "https://www.iledefrance-mobilites.fr/en/comment-voyager-avec-ticket-dematerialise"
   - title: "Louvre - Accessibility"
     url: "https://www.louvre.fr/en/visit/accessibility"
-  - title: "Louvre - Visit, tickets and entrances"
-    url: "https://www.louvre.fr/en/visit"
   - title: "Musée d’Orsay - Accessibility services"
     url: "https://www.musee-orsay.fr/en/articles/accessibility-services-296252"
-  - title: "Musée d’Orsay - Visit"
-    url: "https://www.musee-orsay.fr/en/visit"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -40,17 +36,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ![Gare du Nord、Montmartre、Le Marais、Louvre、Seine川、Eiffel Towerの位置関係を示す観光案内図](/assets/images/living/paris-weekend-trip-guide-map-v2.webp "パリ中心部のエリア・公共交通ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
 北駅の南側に中心市街地が広がり、セーヌ川の北岸にはマレ地区とルーヴル美術館、さらに西にエッフェル塔があります。モンマルトルは北側の丘にあり、同じ徒歩ルートへ無理に加えると街の理解が薄くなります。初日は川と歴史地区、二日目は美術館と一つの地区に分けます。
-
-## まず決める2日間の組み立て
-
-| 時間帯 | 歩く範囲 | ここで一つ選ぶ | 疲れたときの短縮案 |
-|---|---|---|---|
-| 1日目・午後 | シテ島→セーヌ右岸→ルーヴル外観 | ノートルダム周辺かマレ地区 | 川沿いを一区間だけ歩き、地下鉄で宿へ |
-| 1日目・夕方 | チュイルリー周辺または橋上 | 川辺で休むかマレで夕食 | 夕景を見る橋を一つに絞る |
-| 2日目・午前 | ルーヴルまたはオルセー | **美術館は一館だけ** | 常設展の一時代・三〜五作品に絞る |
-| 2日目・午後 | マレまたはモンマルトル | **地区も一つだけ** | カフェと一つの広場で終える |
-
-予約を先に取るのは二日目の美術館だけで十分です。ルーヴルは古代から十九世紀前半までの大きな流れと宮殿建築を見たい人向き、オルセーは印象派、都市改造、鉄道時代を一つの建物で結びたい人向きです。公式サイトでは、日時指定の要否だけでなく、当日の入口、工事、手荷物条件も確認します。
 
 ## セーヌ川は都市の背骨
 

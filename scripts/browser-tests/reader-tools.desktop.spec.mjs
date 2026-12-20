@@ -234,7 +234,7 @@ test('AI search mascot is removed after an API error', async ({page}) => {
   await search.locator('button[type=submit]').click();
   await expect(search.locator('.jcr-ai-answer')).toHaveText('Test API error');
   await expect(search.locator('.jcr-search-robot')).toHaveCount(0);
-  await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href','/germany/ja/living/germany-wild-birds-guide/');
+  await expect(search.locator('.jcr-result-title').first()).toHaveAttribute('href','/germany/ja/events/germany-winter-bird-count-2027/');
 });
 
 
@@ -245,6 +245,7 @@ test('AI catalogue selection keeps relevant articles independent of citations an
   });
   for (const locale of ['ja', 'en']) {
     const bird = '/germany/' + locale + '/living/germany-wild-birds-guide/';
+    const fallbackBird = '/germany/' + locale + '/events/germany-winter-bird-count-2027/';
     const unrelated = '/germany/' + locale + '/events/munich-christmas-markets-2026-guide/';
     let answerSources = [];
     let noCitations = false;
@@ -288,13 +289,13 @@ test('AI catalogue selection keeps relevant articles independent of citations an
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '引用された記事はありません' : 'No articles were cited as evidence');
       await expect(search.locator('.jcr-result')).toHaveCount(1);
-      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', bird);
+      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', fallbackBird);
       await expect(search.locator('.jcr-cited')).toHaveCount(0);
-      expect(answerSources.map(source => new URL(source.url, canonicalOrigin).pathname)).toEqual([bird]);
+      expect(answerSources.map(source => new URL(source.url, canonicalOrigin).pathname)).toEqual([fallbackBird]);
       await input.fill('ドイツの小鳥について詳しく知りたい');
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '引用された記事はありません' : 'No articles were cited as evidence');
-      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', bird);
+      await expect(search.locator('.jcr-result-title')).toHaveAttribute('href', fallbackBird);
       await input.fill('Zzxqv invisible fictional planet 987654');
       await search.locator('button[type=submit]').click();
       await expect(search.locator('.jcr-ai-answer')).toContainText(locale === 'ja' ? '関連記事は確認できませんでした' : 'No relevant supporting articles were confirmed');

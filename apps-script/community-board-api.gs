@@ -2035,7 +2035,9 @@ function submitContact_(params) {
     sendZohoEmail_({
       to: fields.values.email,
       subject: '[J-Connect Global] We received your inquiry',
-      html: '<p>お問い合わせを受け付けました。内容を確認のうえ、ご連絡します。</p>'
+      html: params.site_language === 'en'
+        ? '<p>Thank you for getting in touch. We’ve received your inquiry and will reply after reviewing it.</p>'
+        : '<p>お問い合わせを受け付けました。内容を確認のうえ、ご連絡します。</p>'
     });
     return { ok: true, success: true };
   } catch (error) {

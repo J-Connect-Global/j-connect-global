@@ -1,15 +1,21 @@
+import { renderNavigation } from './header-navigation.mjs';
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { assertNoPrivateFields } from "./sync-public-data.mjs";
 import { assertPublicDetailUrl, publicDetailOutputPath } from "./public-detail-routes.mjs";
 import { SERVICE_NAME, SITE_ORIGIN } from "./site-identity.mjs";
+import publicRecordEnglish from "../content/english-ui/public-record.json" with { type: "json" };
 
 const ORIGIN = SITE_ORIGIN;
 const SITE_NAME = SERVICE_NAME;
 const DEFAULT_IMAGE = `${ORIGIN}/assets/img/placeholders/jconnect-default-card-og.jpg`;
 const GENERATED_MARKER = "data-generated-public-detail";
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+function publicBookmark(route) {
+  return `<button class="jcr-bookmark" type="button" data-jcr-bookmark="${escapeHtml(route)}" aria-pressed="false" aria-label="保存する">☆ 保存</button>`;
+}
 
 function text(value) {
   return String(value ?? "").trim();
@@ -34,6 +40,26 @@ function validDate(value) {
 function displayDate(value) {
   const timestamp = validDate(value);
   return timestamp === null ? "" : new Date(timestamp).toISOString().slice(0, 10);
+}
+
+const berlinCalendarTime = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Europe/Berlin",
+  year: "numeric", month: "2-digit", day: "2-digit",
+  hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23"
+});
+
+function communityPlannedDate(value) {
+  const date = text(value);
+  // Sheets exports date cells as UTC ISO strings for midnight in Berlin.
+  // Leave dates entered as text, including explicit offsets, unchanged.
+  if (!/^\d{4}-\d{2}-\d{2}T(?:22|23):00:00\.000Z$/.test(date)) return date;
+  const timestamp = validDate(date);
+  if (timestamp === null || new Date(timestamp).toISOString() !== date) return date;
+
+  const { year, month, day, hour, minute, second } = Object.fromEntries(
+    berlinCalendarTime.formatToParts(timestamp).map(({ type, value: part }) => [type, part])
+  );
+  return hour === "00" && minute === "00" && second === "00" ? `${year}-${month}-${day}` : date;
 }
 
 function isExpired(item, now) {
@@ -160,31 +186,37 @@ function extractLayout(html, name) {
   return match[0];
 }
 
-function metaHead({ title, description, canonical, robots, image, type = "article", jsonLd = null }) {
+function metaHead({ title, description, canonical, robots, image, type = "article", jsonLd = null, englishTitle, englishDescription }) {
   const safeTitle = escapeHtml(title);
   const safeDescription = escapeHtml(description);
   const safeCanonical = escapeHtml(canonical);
-  return `<title>${safeTitle}</title>
-  <meta name="description" content="${safeDescription}">
+  const original = (english) => english ? `data-jconnect-original data-english-meta="${escapeHtml(english)}"` : "data-jconnect-original";
+  const titleCopy = original(englishTitle);
+  const descriptionCopy = original(englishDescription);
+  return `<title ${titleCopy}>${safeTitle}</title>
+  <meta name="description" ${descriptionCopy} content="${safeDescription}">
   <meta name="robots" content="${escapeHtml(robots)}">
   <link rel="canonical" href="${safeCanonical}">
   <link rel="alternate" hreflang="ja" href="${safeCanonical}">
   <link rel="alternate" hreflang="x-default" href="${safeCanonical}">
-  <meta property="og:title" content="${safeTitle}">
-  <meta property="og:description" content="${safeDescription}">
+  <meta property="og:title" ${titleCopy} content="${safeTitle}">
+  <meta property="og:description" ${descriptionCopy} content="${safeDescription}">
   <meta property="og:url" content="${safeCanonical}">
   <meta property="og:image" content="${escapeHtml(image || DEFAULT_IMAGE)}">
   <meta property="og:type" content="${escapeHtml(type)}">
   <meta property="og:site_name" content="${SITE_NAME}">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${safeTitle}">
-  <meta name="twitter:description" content="${safeDescription}">
+  <meta name="twitter:title" ${titleCopy} content="${safeTitle}">
+  <meta name="twitter:description" ${descriptionCopy} content="${safeDescription}">
   <meta name="twitter:image" content="${escapeHtml(image || DEFAULT_IMAGE)}">${jsonLd ? `
   <script type="application/ld+json">${jsonForHtml(jsonLd)}</script>` : ""}`;
 }
 
-function documentShell({ head, header, footer, kind, body }) {
+function documentShell({ head, header, footer, kind, body, route, postType }) {
+  const pillar = kind === 'community' ? 'community' : 'jobs';
+  const navigation = renderNavigation(route, pillar, postType);
+  header = header.replace(/<div class="header-navigation">[\s\S]*?<div class="header-secondary">[\s\S]*?<\/div>/, () => navigation);
   return `<!doctype html>
 <html lang="ja" ${GENERATED_MARKER}="${escapeHtml(kind)}">
 <head>
@@ -218,7 +250,10 @@ ${kind === "community" ? '<script src="/assets/js/data-sources.js"></script><scr
 function facts(items) {
   const visible = items.filter(([, value]) => text(value));
   if (!visible.length) return "";
-  return `<ul class="public-detail-facts">${visible.map(([label, value]) => `<li><strong>${escapeHtml(label)}:</strong> ${escapeHtml(value)}</li>`).join("")}</ul>`;
+  return `<ul class="public-detail-facts">${visible.map(([label, value, qualifiers = []]) => {
+    const qualifierMarkup = qualifiers.map((qualifier) => `<span>${escapeHtml(qualifier)}</span>`).join("");
+    return `<li><strong>${escapeHtml(label)}:</strong> <span data-jconnect-original>${escapeHtml(value)}</span>${qualifierMarkup}</li>`;
+  }).join("")}</ul>`;
 }
 
 function relatedCommunity(post, all) {
@@ -239,12 +274,13 @@ function communityPage(post, all, layout, now) {
   const contactHref = `/germany/ja/community/contact/?post_id=${encodeURIComponent(post.id)}`;
   const reportHref = `/germany/ja/community/report/?post_id=${encodeURIComponent(post.id)}`;
   const canContact = text(post.status) === "active" && !isExpired(post, now);
-  const replies = Array.isArray(post.public_replies) ? post.public_replies : [];
-  const replySection = `<section class="public-detail-section cm-thread" data-community-replies="${escapeHtml(post.id)}" data-post-title="${escapeHtml(post.title)}" data-post-status="${canContact ? 'active' : 'closed'}"><h2>公開返信</h2><p>公開返信はすぐに掲載されます。メールアドレスは公開されません。</p><div data-reply-items>${replies.length ? replies.map((reply, index) => `<article class="cm-reply" id="reply-${escapeHtml(reply.id)}" data-reply-id="${escapeHtml(reply.id)}" data-reply-number="${Number(reply.number) || index + 1}" data-reply-to="${escapeHtml(reply.reply_to || '')}" data-reply-to-number="${Number(reply.reply_to_number) || 0}" data-deleted="${reply.deleted === true}" data-post-author="${reply.is_post_author === true}"><h3>#${Number(reply.number) || index + 1} <span data-reply-nickname>${escapeHtml(reply.nickname)}</span></h3><p class="cm-body" data-reply-body>${reply.deleted ? 'この返信は削除されました。' : escapeHtml(reply.body)}</p><time datetime="${escapeHtml(reply.published_at)}">${escapeHtml(displayDate(reply.published_at))}</time></article>`).join('') : '<p>公開返信はまだありません。</p>'}</div><noscript><p>ページ内の返信・送信にはJavaScriptを有効にしてください。</p></noscript></section>`;
+  const replies = Array.isArray(post.public_replies) ? post.public_replies.filter(reply => reply && !reply.deleted) : [];
+  const replySection = `<section class="public-detail-section cm-thread" data-community-replies="${escapeHtml(post.id)}" data-post-title="${escapeHtml(post.title)}" data-post-status="${canContact ? 'active' : 'closed'}"><h2>公開返信</h2><p>公開返信はすぐに掲載されます。メールアドレスは公開されません。</p><div data-reply-items>${replies.length ? replies.map((reply, index) => `<article class="cm-reply" id="reply-${escapeHtml(reply.id)}" data-reply-id="${escapeHtml(reply.id)}" data-reply-number="${Number(reply.number) || index + 1}" data-reply-to="${escapeHtml(reply.reply_to || '')}" data-reply-to-number="${Number(reply.reply_to_number) || 0}" data-post-author="${reply.is_post_author === true}"><h3>#${Number(reply.number) || index + 1} <span data-reply-nickname data-jconnect-original>${escapeHtml(reply.nickname)}</span></h3><p class="cm-body" data-reply-body data-jconnect-original>${escapeHtml(reply.body)}</p><time datetime="${escapeHtml(reply.published_at)}">${escapeHtml(displayDate(reply.published_at))}</time></article>`).join('') : '<p>公開返信はまだありません。</p>'}</div><noscript><p>ページ内の返信・送信にはJavaScriptを有効にしてください。</p></noscript></section>`;
   const imageAlt = text(post.image_alt) || text(post.title) || "投稿画像";
-  const gallery = images.length ? `<section class="public-detail-section" aria-label="投稿画像"><div class="public-detail-gallery">${images.map((image, index) => {
+  const gallery = images.length ? `<section class="public-detail-section" aria-label="投稿画像"><span id="public-detail-photo-action" hidden>投稿画像を拡大</span><div class="public-detail-gallery">${images.map((image, index) => {
     const alt = `${imageAlt}${images.length > 1 ? ` ${index + 1}` : ""}`;
-    return `<button class="public-detail-gallery-item" type="button" data-lightbox-open data-lightbox-index="${index}" aria-label="${escapeHtml(alt)}を拡大"><img src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" width="1200" height="900" loading="lazy" decoding="async"></button>`;
+    const imageId = `public-detail-photo-${index}`;
+    return `<button class="public-detail-gallery-item" type="button" data-lightbox-open data-lightbox-index="${index}" aria-labelledby="public-detail-photo-action ${imageId}"><img id="${imageId}" data-jconnect-original src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" width="1200" height="900" loading="lazy" decoding="async"></button>`;
   }).join("")}</div></section>
         <dialog class="public-detail-lightbox" data-public-lightbox aria-label="投稿画像の拡大表示">
           <button class="public-detail-lightbox-close" type="button" data-lightbox-close aria-label="拡大表示を閉じる">×</button>
@@ -257,46 +293,48 @@ function communityPage(post, all, layout, now) {
     <nav class="public-detail-breadcrumbs" aria-label="パンくず"><a href="/germany/ja/">ホーム</a> / <a href="/germany/ja/community/">交流・掲示板</a> / 投稿詳細</nav>
     <article class="public-detail-card">
       <div class="public-detail-content">
-        <p class="public-detail-eyebrow">${escapeHtml(text(post.category1) || "交流・掲示板")}</p>
-        <h1>${escapeHtml(text(post.title) || "投稿タイトル未設定")}</h1>
+        <p class="public-detail-eyebrow" data-jconnect-original>${escapeHtml(text(post.category1) || "交流・掲示板")}</p>
+        <h1 data-jconnect-original>${escapeHtml(text(post.title) || "投稿タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>投稿日 ${escapeHtml(displayDate(post.published_at || post.created_at) || "日付未設定")}</li>${displayDate(post.updated_at) ? `<li>更新日 ${escapeHtml(displayDate(post.updated_at))}</li>` : ""}</ul>
-        ${facts([["カテゴリ", [post.category1, post.category2].map(text).filter(Boolean).join(" / ")], ["地域", [post.city, post.region].map(text).filter(Boolean).join(" / ")], ["価格・条件", post.price], ["予定日", post.event_date || post.availability_date]])}
+        <div class="public-detail-actions">${publicBookmark(route)}</div>
+        ${facts([["カテゴリ", [post.category1, post.category2].map(text).filter(Boolean).join(" / ")], ["地域", [post.city, post.region].map(text).filter(Boolean).join(" / ")], ["価格・条件", post.price], ["予定日", communityPlannedDate(post.event_date || post.availability_date)]])}
         ${gallery}
-        <section class="public-detail-section"><h2>投稿内容</h2><div class="public-detail-copy">${escapeHtml(post.body || post.summary || "内容はありません。")}</div></section>
+        <section class="public-detail-section"><h2>投稿内容</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(post.body || post.summary || "内容はありません。")}</div></section>
         ${replySection}
         <div class="public-detail-section public-detail-actions"><a class="public-detail-button public-detail-button--secondary" href="${escapeHtml(reportHref)}">投稿を通報</a></div>
-        <section class="public-detail-section"><h2>関連する投稿</h2><div class="public-detail-related">${related.length ? related.map((item) => `<a href="${escapeHtml(assertPublicDetailUrl("community", item.detail_url, item.id || item.post_id))}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml([item.category1, item.city || item.region].map(text).filter(Boolean).join(" / "))}</span></a>`).join("") : "<p>関連する公開投稿はまだありません。</p>"}</div></section>
+        <section class="public-detail-section"><h2>関連する投稿</h2><div class="public-detail-related">${related.length ? related.map((item) => `<a href="${escapeHtml(assertPublicDetailUrl("community", item.detail_url, item.id || item.post_id))}"><strong data-jconnect-original>${escapeHtml(item.title)}</strong><span data-jconnect-original>${escapeHtml([item.category1, item.city || item.region].map(text).filter(Boolean).join(" / "))}</span></a>`).join("") : "<p>関連する公開投稿はまだありません。</p>"}</div></section>
       </div>
     </article>
   </div>
 </main>`;
   return documentShell({
     head: metaHead({ title, description, canonical, robots: "noindex, follow", image: images[0] || DEFAULT_IMAGE }),
-    header: layout.header, footer: layout.footer, kind: "community", body
+    header: layout.header, footer: layout.footer, kind: "community", body, route, postType: text(post.category1)
   });
 }
 
-function salaryLabel(job) {
-  const unitLabels = { HOUR: "時給", DAY: "日給", WEEK: "週給", MONTH: "月給", YEAR: "年収" };
+function salaryParts(job) {
+  const unitLabels = { HOUR: "（時給）", DAY: "（日給）", WEEK: "（週給）", MONTH: "（月給）", YEAR: "（年収）" };
   const period = unitLabels[text(job.salary_unit).toUpperCase()];
+  const unspecifiedPeriod = "（支給期間は各求人で確認）";
   const suppliedLabel = text(job.salary_label);
   if (suppliedLabel) {
     const hasPeriod = Boolean(period) || /(時給|日給|週給|月給|年収|hour|day|week|month|year|stunde|tag|woche|monat|jahr)/i.test(suppliedLabel);
     if (/\d/.test(suppliedLabel) && !hasPeriod && !/支給期間/.test(suppliedLabel)) {
-      return `${suppliedLabel}（支給期間は各求人で確認）`;
+      return [suppliedLabel, [unspecifiedPeriod]];
     }
-    return suppliedLabel;
+    return [suppliedLabel];
   }
   const minimum = Number(job.salary_min_eur);
   const maximum = Number(job.salary_max_eur);
-  if (!(minimum > 0) && !(maximum > 0)) return "";
+  if (!(minimum > 0) && !(maximum > 0)) return [""];
   const currency = /^[A-Z]{3}$/.test(text(job.salary_currency).toUpperCase()) ? text(job.salary_currency).toUpperCase() : "EUR";
-  const amount = minimum > 0 && maximum > 0
-    ? `${minimum.toLocaleString("en-US")}–${maximum.toLocaleString("en-US")} ${currency}`
-    : minimum > 0
-      ? `${minimum.toLocaleString("en-US")} ${currency} 以上`
-      : `${maximum.toLocaleString("en-US")} ${currency} 以下`;
-  return period ? `${period} ${amount}` : `給与額 ${amount}（支給期間は各求人で確認）`;
+  if (minimum > 0 && maximum > 0) {
+    const amount = `${minimum.toLocaleString("en-US")}–${maximum.toLocaleString("en-US")} ${currency}`;
+    return [amount, [period || unspecifiedPeriod]];
+  }
+  const amount = `${(minimum > 0 ? minimum : maximum).toLocaleString("en-US")} ${currency}`;
+  return [amount, [minimum > 0 ? " 以上" : " 以下", period || unspecifiedPeriod]];
 }
 
 const jobDatePriority = [
@@ -335,8 +373,17 @@ function jobPage(job, layout, now) {
   const indexable = isIndexableJob(job, now);
   const expired = isExpired(job, now);
   const jsonLd = buildJobPosting(job, canonical, now);
-  const title = `${text(job.position_title) || "求人詳細"} | ${text(job.company_name) || "公開求人"} | ${SITE_NAME}`;
-  const description = compact(job.summary || job.description || job.job_details || job.position_title) || `${SITE_NAME}の公開求人情報です。`;
+  const companyName = text(job.company_name);
+  const positionTitle = text(job.position_title);
+  const jobDescription = [job.description, job.job_details, job.summary].find((value) => text(value));
+  const defaultPosition = "求人詳細";
+  const defaultCompany = "公開求人";
+  const defaultDescription = `${SITE_NAME}の公開求人情報です。`;
+  const title = `${positionTitle || defaultPosition} | ${companyName || defaultCompany} | ${SITE_NAME}`;
+  const description = compact(job.summary || job.description || job.job_details || job.position_title);
+  const englishTitle = !positionTitle || !companyName
+    ? `${positionTitle || publicRecordEnglish[defaultPosition]} | ${companyName || publicRecordEnglish[defaultCompany]} | ${SITE_NAME}`
+    : undefined;
   const applicationUrl = safeHttpsUrl(job.apply_url || job.application_url || job.apply_link);
   const applicationMethod = text(job.apply_method);
   const companyUrl = safeHttpsUrl(job.company_url);
@@ -348,15 +395,16 @@ function jobPage(job, layout, now) {
     <nav class="public-detail-breadcrumbs" aria-label="パンくず"><a href="/germany/ja/">ホーム</a> / <a href="/germany/ja/jobs/">仕事・求人</a> / 求人詳細</nav>
     <article class="public-detail-card">
       <div class="public-detail-content">
-        <p class="public-detail-eyebrow">${escapeHtml(text(job.company_name) || "公開求人")}</p>
-        <h1>${escapeHtml(text(job.position_title) || "求人タイトル未設定")}</h1>
+        <p class="public-detail-eyebrow"${companyName ? " data-jconnect-original" : ""}>${escapeHtml(companyName || defaultCompany)}</p>
+        <h1${positionTitle ? " data-jconnect-original" : ""}>${escapeHtml(positionTitle || "求人タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>${escapeHtml(preferredDate?.label || "掲載日")} ${escapeHtml(preferredDate?.value || "日付未設定")}</li></ul>
-        ${text(job.summary) ? `<p class="public-detail-lead">${escapeHtml(job.summary)}</p>` : ""}
-        ${facts([["勤務地", job.location || job.city || job.region], ["雇用形態", job.employment_type], ["勤務形態", job.work_style], ["給与", salaryLabel(job)], ["言語", job.language], ["ビザ支援", job.visa_support]])}
-        <section class="public-detail-section"><h2>仕事内容</h2><div class="public-detail-copy">${escapeHtml(job.description || job.job_details || job.summary || "仕事内容は未掲載です。")}</div></section>
-        ${text(job.requirements) ? `<section class="public-detail-section"><h2>応募条件</h2><div class="public-detail-copy">${escapeHtml(job.requirements)}</div></section>` : ""}
-        ${text(job.benefits) ? `<section class="public-detail-section"><h2>待遇・福利厚生</h2><div class="public-detail-copy">${escapeHtml(job.benefits)}</div></section>` : ""}
-        ${expired ? "" : applicationUrl ? `<section class="public-detail-section"><h2>応募方法</h2><div class="public-detail-actions"><a class="public-detail-button" href="${escapeHtml(applicationUrl)}" rel="noopener noreferrer">応募先を開く</a></div></section>` : applicationMethod && hasSafeApplication(job) ? `<section class="public-detail-section"><h2>応募方法</h2><div class="public-detail-copy">${escapeHtml(applicationMethod)}</div></section>` : `<section class="public-detail-section"><h2>応募方法</h2><p>この求人には公開できる応募先が設定されていません。応募先を確認できるまで、履歴書や個人情報を送信しないでください。</p></section>`}
+        <div class="public-detail-actions">${publicBookmark(route)}</div>
+        ${text(job.summary) ? `<p class="public-detail-lead" data-jconnect-original>${escapeHtml(job.summary)}</p>` : ""}
+        ${facts([["勤務地", job.location || job.city || job.region], ["雇用形態", job.employment_type], ["勤務形態", job.work_style], ["給与", ...salaryParts(job)], ["言語", job.language], ["ビザ支援", job.visa_support]])}
+        <section class="public-detail-section"><h2>仕事内容</h2><div class="public-detail-copy"${jobDescription ? " data-jconnect-original" : ""}>${escapeHtml(jobDescription || "仕事内容は未掲載です。")}</div></section>
+        ${text(job.requirements) ? `<section class="public-detail-section"><h2>応募条件</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(job.requirements)}</div></section>` : ""}
+        ${text(job.benefits) ? `<section class="public-detail-section"><h2>待遇・福利厚生</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(job.benefits)}</div></section>` : ""}
+        ${expired ? "" : applicationUrl ? `<section class="public-detail-section"><h2>応募方法</h2><div class="public-detail-actions"><a class="public-detail-button" href="${escapeHtml(applicationUrl)}" rel="noopener noreferrer">応募先を開く</a></div></section>` : applicationMethod && hasSafeApplication(job) ? `<section class="public-detail-section"><h2>応募方法</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(applicationMethod)}</div></section>` : `<section class="public-detail-section"><h2>応募方法</h2><p>この求人には公開できる応募先が設定されていません。応募先を確認できるまで、履歴書や個人情報を送信しないでください。</p></section>`}
         ${(companyUrl || sourceUrl) ? `<section class="public-detail-section"><h2>会社・掲載元</h2><div class="public-detail-actions">${companyUrl ? `<a class="public-detail-button public-detail-button--secondary" href="${escapeHtml(companyUrl)}" rel="noopener noreferrer">会社公式サイト</a>` : ""}${sourceUrl && sourceUrl !== companyUrl ? `<a class="public-detail-button public-detail-button--secondary" href="${escapeHtml(sourceUrl)}" rel="noopener noreferrer">掲載元を確認</a>` : ""}</div></section>` : ""}
         ${jobTrustNotice()}
         <section class="public-detail-section"><div class="public-detail-actions"><a class="public-detail-button public-detail-button--secondary" href="/germany/ja/jobs/">求人一覧へ戻る</a><a class="public-detail-button public-detail-button--secondary" href="/germany/ja/contact/?subject=${encodeURIComponent(`求人 ${job.id} の通報`)}">求人を通報</a></div></section>
@@ -366,8 +414,12 @@ function jobPage(job, layout, now) {
 </main>`;
   return {
     html: documentShell({
-      head: metaHead({ title, description, canonical, robots: indexable ? "index, follow" : "noindex, follow", image, type: "website", jsonLd }),
-      header: layout.header, footer: layout.footer, kind: "jobs", body
+      head: metaHead({
+        title, description: description || defaultDescription, canonical,
+        robots: indexable ? "index, follow" : "noindex, follow", image, type: "website", jsonLd,
+        englishTitle, englishDescription: description ? undefined : publicRecordEnglish[defaultDescription]
+      }),
+      header: layout.header, footer: layout.footer, kind: "jobs", body, route
     }),
     indexable,
     canonical

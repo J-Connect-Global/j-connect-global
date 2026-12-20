@@ -41,13 +41,14 @@
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <style>
     .search-page {
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 22px;
     }
 
@@ -128,8 +129,10 @@
     .search-result-list.is-grid-view { grid-template-columns:repeat(3,minmax(0,1fr)); }
     .search-result-list.is-list-view:not(.is-compact-view) .search-result-image { object-fit:contain; background:var(--jc-soft); }
     .search-result-list.is-list-view:not(.is-compact-view) .search-result-card:has(.search-result-image) {
-      grid-template-columns:minmax(100px,22%) minmax(0,1fr); align-items:center;
+      grid-template-columns:minmax(0,1fr) minmax(84px,22%); align-items:center;
     }
+    .search-result-list.is-list-view:not(.is-compact-view) .search-result-media { grid-column:2; grid-row:1; }
+    .search-result-list.is-list-view:not(.is-compact-view) .search-result-copy { grid-column:1; grid-row:1; }
     .search-result-list.is-compact-view .search-result-card {
       grid-template-columns:1fr; padding:9px 12px; border-radius:7px; gap:0;
     }
@@ -289,7 +292,11 @@
 
     @media (max-width: 640px) {
       .search-form-main {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .search-results-heading .jc-view-toggle {
+        flex-wrap: wrap;
       }
 
       .search-form-main .site-button {
@@ -365,13 +372,19 @@
     </div>
     <div class="header-navigation">
       <nav class="header-nav" aria-label="Main navigation">
-        <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
-        <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-        <a href="/germany/en/living/travel/">Travel</a>
-        <a href="/germany/en/events/">News &amp; events</a>
-        <a href="/germany/en/learn-german/">Learn German</a>
-        <a href="/germany/en/community/">Community</a>
-        <a href="/germany/en/jobs/">Jobs</a>
+        <a href="/germany/en/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label="">Home</span></a>
+        <a href="/germany/en/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label="">News</span></a>
+        <a href="/germany/en/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label="">Living</span></a>
+        <a href="/germany/en/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label="">Community</span></a>
+        <a href="/germany/en/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label="">German</span></a>
+        <a href="/germany/en/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label="">Jobs</span></a>
+      </nav>
+    </div>
+    <div class="header-secondary">
+      <nav class="header-subnav" aria-label="Section navigation">
+        <a href="/germany/en/?home=featured">Features</a>
+        <a href="/germany/en/?home=weekly">This week</a>
+        <a href="/germany/en/?home=guide">Site guide</a>
       </nav>
     </div>
   </header>
@@ -415,21 +428,20 @@
           <div class="footer-heading">Explore</div>
           <a href="/germany/en/">Home</a>
           <a href="/germany/en/about/">About J-Connect</a>
-          <a href="/germany/en/living/">Guides</a>
         </div>
         <div class="footer-group">
           <div class="footer-heading">Categories</div>
-          <a href="/germany/en/community/">Community</a>
           <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-          <a href="/germany/en/jobs/">Work &amp; jobs</a>
+          <a href="/germany/en/living/travel/">Travel</a>
           <a href="/germany/en/events/">News &amp; events</a>
-          <a href="/germany/en/learn-german/">Learning German</a>
+          <a href="/germany/en/learn-german/">Learn German</a>
+          <a href="/germany/en/community/">Community</a>
+          <a href="/germany/en/jobs/">Jobs</a>
         </div>
         <div class="footer-group">
           <div class="footer-heading">Help &amp; information</div>
           <a href="/germany/en/jobs/posting/">List a job</a>
           <a href="/germany/en/contact/">contact us</a>
-          <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
           <a href="/germany/en/terms/">Terms of use</a>
           <a href="/germany/en/privacy/">Privacy</a>
           <a href="/germany/en/impressum/">Legal notice</a>
@@ -611,6 +623,8 @@
       `;
     }
 
+    let unsubscribeSearchView;
+
     function renderResults(query, results) {
       els.meta.textContent = `Results for “${query}” (${results.length})`;
       els.results.innerHTML = `
@@ -639,13 +653,10 @@
           ${categoryLinks.slice(0, 5).map(([href, label]) => `<a class="site-chip" href="${escapeHtml(href)}">${escapeHtml(label)}</a>`).join("")}
         </div>
       `;
-      let savedMode = 'list';
-      try { savedMode = window.JConnectListViews.normalize(localStorage.getItem('jconnect-search-view'), 'list'); } catch { /* Optional preference. */ }
       const toggle = els.results.querySelector('[data-search-view-toggle]');
       const list = els.results.querySelector('.search-result-list');
-      window.JConnectListViews.bind(toggle, list, savedMode, mode => {
-        try { localStorage.setItem('jconnect-search-view', mode); } catch { /* Optional preference. */ }
-      });
+      unsubscribeSearchView?.();
+      unsubscribeSearchView = window.JConnectListViews.bind(toggle, list);
     }
 
     function renderLoadError(query) {
@@ -658,7 +669,10 @@
       `;
     }
 
+    // A changed or cleared query can overtake a pending index request.
+    let searchRenderId = 0;
     async function renderSearchPage() {
+      const renderId = ++searchRenderId;
       const params = new URLSearchParams(location.hash.startsWith('#q=') ? location.hash.slice(1) : location.search);
       const query = (params.get("q") || "").trim();
       els.input.value = query;
@@ -673,11 +687,13 @@
       try {
         [searchIndex] = await Promise.all([loadSearchIndex(), synonymsPromise]);
       } catch (error) {
+        if (renderId !== searchRenderId) return;
         console.warn(error);
         renderLoadError(query);
         return;
       }
 
+      if (renderId !== searchRenderId) return;
       const results = search(searchIndex, query);
       if (!results.length) {
         renderNoResults(query);

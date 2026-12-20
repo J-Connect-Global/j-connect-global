@@ -34,10 +34,10 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
   ]);
   await expect(page.locator("main h1")).toBeVisible();
   const nav = page.locator(".header-navigation .header-nav");
-  await expect(nav.locator("a")).toHaveCount(7);
+  await expect(nav.locator("a")).toHaveCount(6);
   await expect(nav).toHaveCSS("flex-wrap", "nowrap");
   if (page.viewportSize().width <= 500) {
-    expect(await nav.evaluate(element => element.scrollWidth > element.clientWidth)).toBe(true);
+    expect(await nav.evaluate(element => element.scrollWidth <= element.clientWidth)).toBe(true);
   }
   await expect(page.locator(".home-crumb, .header-quick-nav")).toHaveCount(0);
   await expect(page.getByRole("link", { name: /公式ブランドムービー.*40秒/ })).toBeVisible();
@@ -49,7 +49,7 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
   await activateDarkMode(page);
   expect(await hero.evaluate(img => img.currentSrc)).toBe(heroUrl);
   const phone = page.viewportSize().width <= 700;
-  await expect(page.locator(".home-featured .home-card:visible")).toHaveCount(phone ? 2 : 3);
+  await expect(page.locator(".home-featured .home-card:visible")).toHaveCount(3);
   await expect(page.locator(".home-news-item:visible")).toHaveCount(phone ? 2 : 3);
   await expect(page.locator("#living .home-primary")).toHaveAccessibleName("生活・手続きの記事一覧へ");
   for (const section of ["#community", "#living", "#jobs", "#news-events", "#travel", "#learn-german"]) {
@@ -57,6 +57,35 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
     await expect(page.locator(section + " h2")).toBeVisible();
   }
   await assertRouteReady(page);
+});
+
+test("the Dresden feature and its photo credit are visible on mobile in both editions", async ({ page }) => {
+  for (const locale of ["ja", "en"]) {
+    await openRoute(page, `/germany/${locale}/`);
+    const feature = page.locator(".home-featured .home-card-credit-group").filter({
+      has: page.locator('a[href$="/dresden-striezelmarkt-2026-guide/"]')
+    });
+    const card = feature.locator(".home-card");
+    const image = card.locator("img");
+    const credit = feature.locator(".home-photo-credit");
+    const source = credit.getByRole("link", { name: /Wikimedia Commons/ });
+    await card.scrollIntoViewIfNeeded();
+    await expect(card).toBeVisible();
+    await expect.poll(() => image.evaluate(node =>
+      node.complete && node.naturalWidth > 0 && node.currentSrc.includes("dresden-altmarkt-market-2024-hero")
+    )).toBe(true);
+    await expect(source).toBeHidden();
+    await credit.locator("summary").click();
+    await expect(source).toBeVisible();
+    await expect(credit.getByRole("link", { name: "CC BY 4.0" })).toBeVisible();
+    await expect(credit.locator(".article-photo-credit")).toHaveCSS("display", "block");
+    const clearance = await feature.evaluate(node =>
+      node.querySelector(".article-photo-credit").getBoundingClientRect().top -
+      node.querySelector(".home-card").getBoundingClientRect().bottom
+    );
+    expect(clearance).toBeGreaterThanOrEqual(0);
+    await assertNoHorizontalOverflow(page);
+  }
 });
 
 test("article thumbnails omit AI badges while article image credits remain", async ({ page }) => {
@@ -70,16 +99,17 @@ test("article thumbnails omit AI badges while article image credits remain", asy
   ]) {
     await openRoute(page, route);
     await expect(page.locator(".home-image-label, .life-credit")).toHaveCount(0);
-    await expect(page.locator(".edition-thumb-credit, .scene-photo small").filter({
+    await expect(page.locator(".edition-thumb-credit, .scene-photo-credit").filter({
       hasText: /AI生成|生成AI|AIイメージ/
     })).toHaveCount(0);
   }
   const featuredPhrase = page.locator("#scene-cards .scene-card").first();
   await expect(featuredPhrase).toHaveAttribute("href", "/germany/ja/learn-german/christmas-market-phrases/");
   await expect(featuredPhrase.locator(".scene-photo img")).toHaveAttribute("src", "/assets/img/events/gluehwein-christmas-market-guide.webp");
-  const photoCredit = featuredPhrase.locator(".scene-photo small");
+  const photoCredit = featuredPhrase.locator(".scene-copy .scene-photo-credit");
   await expect(photoCredit).toHaveText("Wikimedia Commons / Basotxerri / CC BY-SA 4.0");
   await expect(photoCredit).toBeVisible();
+  await expect(featuredPhrase.locator(".scene-photo small")).toHaveCount(0);
   await openRoute(page, "/germany/ja/living/germany-bread-guide/");
   await expect(page.locator(".article-hero-media figcaption")).toContainText("AI生成");
 });
@@ -114,15 +144,8 @@ for (const route of [
 test("mobile Community renders the active fixtures", async ({ page }) => {
   await openDataRoute(page, "/germany/ja/community/", "/assets/data/community/posts.json");
   await assertCommunityCards(page);
-  const savedOnlyButton = page.locator("#mobileSavedButton");
-  await expect(savedOnlyButton).toHaveAttribute("aria-pressed", "false");
-  await expect(savedOnlyButton).toHaveAttribute("aria-label", "保存済みの投稿だけを表示");
-  await savedOnlyButton.focus();
-  await page.keyboard.press("Enter");
-  await expect(savedOnlyButton).toHaveAttribute("aria-pressed", "true");
-  await expect(savedOnlyButton).toHaveAttribute("aria-label", "保存済み投稿の絞り込みを解除");
-  await page.keyboard.press("Enter");
-  await expect(savedOnlyButton).toHaveAttribute("aria-pressed", "false");
+  await expect(page.locator("#mobileSavedButton")).toHaveCount(0);
+  await expect(page.locator('#searchSuggestions [data-filter="savedOnly"]')).toHaveCount(0);
   await assertCommunityCards(page);
   await assertRouteReady(page);
 });
@@ -273,37 +296,43 @@ test("mobile legal disclosure remains readable in light and dark modes", async (
   await assertRouteReady(page);
 });
 
-test("phone filters start collapsed, keep keyword search open and report selections", async ({ page }) => {
+test("phone news offers a period filter without a collapsible panel", async ({ page }) => {
   test.skip((page.viewportSize()?.width || 360) >= 760, "phone layout only");
   await openRoute(page, "/germany/ja/events/");
-  const toggle = page.locator(".news-events-filter-pane .jc-filter-toggle").first();
-  await expect(toggle).toHaveAttribute("aria-expanded", "false");
   await expect(page.locator("#newsSearch")).toBeVisible();
-  await expect(page.locator("#newsCategoryFilter")).toBeHidden();
-  await toggle.click();
-  await expect(toggle).toHaveAttribute("aria-expanded", "true");
-  await page.locator("#newsCategoryFilter").selectOption({ index: 1 });
-  await toggle.click();
-  await expect(toggle).toContainText("1件を選択中");
-  await expect(page.locator("#newsCategoryFilter")).toBeHidden();
+  await expect(page.locator("#newsCategoryFilter, #newsAreaFilter, #newsTypeFilter")).toHaveCount(0);
+  const period = page.locator("#newsPeriodFilter");
+  await expect(period).toBeVisible();
+  await period.selectOption("30");
+  await page.reload();
+  await expect(period).toHaveValue("30");
   await assertNoHorizontalOverflow(page);
 });
 
-test("phone living guide switches from cards to a compact list and reveals more in steps", async ({ page }) => {
+test("phone living guide switches among all three catalogue layouts and filters by keyword", async ({ page }) => {
   test.skip((page.viewportSize()?.width || 360) >= 760, "phone layout only");
   await openRoute(page, "/germany/ja/living/");
   const grid = page.locator(".living-column-grid");
   await expect(grid).toHaveClass(/is-list-view/);
   await page.locator('[data-living-view="grid"]').click();
   await expect(grid).toHaveClass(/is-grid-view/);
+  await page.locator('[data-living-view="compact"]').click();
+  await expect(grid).toHaveClass(/is-compact-view/);
+  const cards = grid.locator(":scope > [data-living-card]");
+  const visibleCards = grid.locator(":scope > [data-living-card]:visible");
+  const count = await cards.count();
+  expect(count).toBeGreaterThan(12);
+  await expect(visibleCards).toHaveCount(count);
+  await expect(page.locator('[data-living-count]')).toHaveText(`${count}件中${count}件を表示しています`);
+  const search = page.locator('[data-living-hub] input[name="q"]');
+  await search.fill("住民登録");
+  const filteredCount = await visibleCards.count();
+  expect(filteredCount).toBeGreaterThan(0);
+  expect(filteredCount).toBeLessThan(count);
+  await expect(page.locator('[data-living-count]')).toHaveText(`${count}件中${filteredCount}件を表示しています`);
   await page.locator('[data-living-view="list"]').click();
   await expect(grid).toHaveClass(/is-list-view/);
-  const visibleCards = grid.locator(":scope > [data-living-card]:visible");
-  await expect(visibleCards).toHaveCount(12);
-  const more = page.locator(".living-column-grid + .jc-show-more");
-  await expect(more).toContainText("もっと見る");
-  await more.click();
-  await expect(visibleCards).toHaveCount(24);
+  await expect(visibleCards).toHaveCount(filteredCount);
   await assertNoHorizontalOverflow(page);
 });
 
@@ -403,6 +432,7 @@ test('ordinary guides hide page-wide German speed controls on mobile in both lan
 });
 
 test('illustrated guide keeps TOC outside the body on mobile in both languages', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
   for (const locale of ['ja', 'en']) {
     
     await openRoute(page, `/germany/${locale}/living/germany-bread-guide/`);
@@ -411,7 +441,7 @@ test('illustrated guide keeps TOC outside the body on mobile in both languages',
     const desktopToc = main.locator('.article-sidebar .article-sidebar-toc');
     const mobileToc = main.locator('.article-mobile-toc');
     await expect(main.locator('.reader-contents')).toHaveCount(0);
-    await expect(desktopToc.locator('a')).toHaveCount(8);
+    await expect(desktopToc.locator('.reader-toc-chapters > li > a')).toHaveCount(8);
     await expect(mobileToc.locator('a')).toHaveCount(8);
     
     await expect(desktopToc).toBeHidden();
@@ -420,7 +450,8 @@ test('illustrated guide keeps TOC outside the body on mobile in both languages',
     await mobileToc.locator('summary').click();
     await expect(mobileToc.locator('a').first()).toBeVisible();
     await expect(mobileToc.locator('a').last()).toBeVisible();
-    await expect(main.locator('.reader-related')).toBeVisible();
+    await expect(main.locator('.reader-related')).toBeHidden();
+    await expect(main.locator('.reader-related-footer')).toBeVisible();
     await assertNoHorizontalOverflow(page);
   }
 });
@@ -432,7 +463,7 @@ test('language article opening stays compact in both editions on mobile', async 
     const summary = opening.locator('.article-summary');
     await expect(summary).toBeVisible();
     await expect(summary).toHaveCSS('max-width', 'none');
-    await expect(opening.locator('.article-ai-notice')).toBeHidden();
+    await expect(page.locator('.article-ai-notice, .article-freshness')).toHaveCount(0);
     await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
     const [openingBox, summaryBox] = await Promise.all([opening.boundingBox(), summary.boundingBox()]);
     expect(Math.abs(openingBox.width - summaryBox.width)).toBeLessThan(2);
@@ -440,5 +471,20 @@ test('language article opening stays compact in both editions on mobile', async 
     await assertNoHorizontalOverflow(page);
   }
   await openRoute(page, '/germany/ja/living/rent-apartment-germany/');
-  await expect(page.locator('.article-opening-context .article-ai-notice')).toBeVisible();
+  await expect(page.locator('.article-ai-notice, .article-freshness')).toHaveCount(0);
+  await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/events/news/afd-first-state-premier-saxony-anhalt-2026/`);
+    const article = page.locator('.article-content-shell');
+    await expect(article.locator('.article-opening-context, .article-summary, .article-ai-notice, .article-freshness')).toHaveCount(0);
+    const firstParagraph = article.locator('.article-body > p').first();
+    await expect(firstParagraph).toBeVisible();
+    const lead = (await firstParagraph.innerText()).trim();
+    expect(lead.length).toBeGreaterThan(50);
+    await expect(article.getByText(lead, { exact: true })).toHaveCount(1);
+    await expect(article.locator('.article-header--standard .article-ai-link')).toBeVisible();
+    await expect(article.locator('.article-hero-media figcaption')).toBeVisible();
+    await expect(page.locator('.official-source-section')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
 });

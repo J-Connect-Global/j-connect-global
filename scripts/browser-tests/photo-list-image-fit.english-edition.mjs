@@ -10,7 +10,7 @@ const sections = [
   ['living/travel/family/', '#destination-results', '[data-jc-view-target="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
   ['living/travel/relax/', '#destination-results', '[data-jc-view-target="destination-results"] [data-view-mode]', 'data-view-mode', '.edition-thumb', 'img'],
   ...[['newsGrid','news'], ['eventArticleGrid','events'], ['columnGrid','columns']].map(([id,name]) =>
-    ['events/', '#' + id, '[data-view-toggle="' + name + '"] [data-view-mode]', 'data-view-mode', '.card-media', 'img']),
+    ['events/' + (name === 'news' ? '' : '#' + name), '#' + id, '[data-view-toggle="' + name + '"] [data-view-mode]', 'data-view-mode', '.card-media', 'img']),
   ...['learningArticleGrid','learningRouteGrid','resourceArticleGrid'].map(id =>
     ['learn-german/', '#' + id, '[data-view-target="' + id + '"] [data-view-mode]', 'data-view-mode', '.card-media', 'img']),
   ['search/?q=Germany', '.search-result-list', '[data-search-view-toggle] [data-view-mode]', 'data-view-mode', '.search-result-image', 'self']

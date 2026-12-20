@@ -266,6 +266,7 @@
         const example = document.createElement('details');
         example.className = 'learn-spoken-example';
         const summary = document.createElement('summary');
+        summary.lang = document.documentElement.lang;
         const template = element.dataset.learnTemplate;
         summary.textContent = template ? "Show the template" : "Show the spoken example";
         const phrase = document.createElement('p');

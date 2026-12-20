@@ -16,7 +16,7 @@ image: "/assets/img/living/germany-bread-guide-cover-v2.webp"
 hero_image: "/assets/img/living/germany-bread-guide-cover-v2.webp"
 image_alt: "焼きたてのドイツパン、プレッツェル、ライ麦パン、種入りの小型パンが並ぶ明るいパン店（AI生成イメージ）"
 image_caption: "画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。"
-related_articles: ["german-bread-culture", "germany-hands-on-experiences", "cafe-restaurant-phrases"]
+related_articles: ["german-bread-culture", "german-regional-cuisine-guide", "cafe-restaurant-phrases", "german-stollen-guide", "saint-nicholas-day-germany", "shopping-phrases", "germany-sunday-rest-shops-closed", "germany-supermarket-frozen-food", "german-christmas-dinner", "germany-supermarket-wine", "german-christmas-supermarket-sweets"]
 official_sources:
   - title: "ドイツ食品典委員会：パン・小型パンの表示指針（2026年3月改訂版PDF）"
     url: "https://www.deutsche-lebensmittelbuch-kommission.de/fileadmin/Dokumente/LS/leitsaetze_fuer_brot_und_kleingebaeck_barrierefrei_maerz_2026.pdf"

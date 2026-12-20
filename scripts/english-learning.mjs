@@ -43,7 +43,65 @@ export function buildEnglishDecks(output) {
   }
   const destination = path.join(output, directory);
   fs.mkdirSync(destination, {recursive: true});
+  const englishDecks = [];
+  buildReviewedFlashcardDeck(englishDecks, data, directory, destination, {
+    sourceId: 'a1-practical-50',
+    catalogue: 'flashcards-a1-practical-reviewed.json',
+    translationFile: 'cards-en-a1-practical-50.json',
+    title: 'Everyday German – English edition',
+    description: 'Practise vocabulary and phrases for everyday situations with English meanings, examples and grammar notes.',
+  });
+  buildReviewedFlashcardDeck(englishDecks, data, directory, destination, {
+    sourceId: 'a1-life-basics',
+    catalogue: 'flashcards-a1-life-basics-reviewed.json',
+    translationFile: 'cards-en-a1-life-basics.json',
+    title: 'A1 core vocabulary – English edition',
+    description: 'Start with reviewed A1 words, examples and grammar notes in German and English.',
+  });
+  data.decks.unshift(...englishDecks);
   fs.writeFileSync(path.join(destination, 'decks-en.json'), JSON.stringify(data) + '\n');
+}
+
+function buildReviewedFlashcardDeck(englishDecks, data, directory, destination, {
+  sourceId, catalogue, translationFile, title, description,
+}) {
+  const sourceDeck = data.decks.find(deck => deck.deck_id === sourceId);
+  const reviewed = read('content/english-ui/' + catalogue);
+  const sources = new Map(sourceDeck.card_files.flatMap(file => read(directory + '/' + file).cards)
+    .map(card => [card.card_id, card]));
+  const translations = {};
+  for (const [id, {source_sha256, ...entry}] of Object.entries(reviewed)) {
+    if (!sourceDeck.card_ids.includes(id)) throw new Error('Review outside the source flashcard deck: ' + id);
+    const card = sources.get(id);
+    const digest = createHash('sha256').update(JSON.stringify(card)).digest('hex');
+    if (digest !== source_sha256) {
+      console.warn('Stale flashcard translation omitted: ' + id);
+      continue;
+    }
+    const fields = ['meaning', 'example', 'grammar'];
+    if (card.usage_note_ja) fields.push('usage');
+    if (card.practice_prompt_ja) fields.push('practice');
+    if (Object.keys(entry).length !== fields.length || fields.some(key =>
+      typeof entry[key] !== 'string' || !entry[key].trim() || japanese.test(entry[key]))) {
+      throw new Error('Invalid reviewed flashcard translation: ' + id);
+    }
+    translations[id] = entry;
+  }
+  const cardIds = sourceDeck.card_ids.filter(id => Object.hasOwn(translations, id));
+  if (cardIds.length) {
+    englishDecks.push({
+      ...sourceDeck,
+      deck_id: sourceDeck.deck_id + '-en',
+      source_deck_id: sourceDeck.deck_id,
+      title_ja: title,
+      description_ja: description,
+      card_ids: cardIds,
+      card_count: cardIds.length,
+      estimated_minutes: Math.ceil(cardIds.length / 2),
+      translation_file: translationFile,
+    });
+  }
+  fs.writeFileSync(path.join(destination, translationFile), JSON.stringify({cards: translations}) + '\n');
 }
 
 // Keep scene keys, German dialogue, speaker ownership and audio identifiers

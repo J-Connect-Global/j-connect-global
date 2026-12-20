@@ -7,19 +7,37 @@ summary: "ZDFの動画や番組を、B1以上のリスニング練習として�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-07-16"
+last_verified: "2026-12-15"
 tags: ["ZDF","リスニング","B1"]
 canonical_url: "/germany/ja/learn-german/zdf-listening-german-guide/"
 image_caption: "AI生成の編集イメージ。自宅のソファでタブレットからドイツ語のニュースを聴く学習者。"
 image: "/assets/img/learn-german/zdf-listening-german-guide.webp"
 image_alt: "自宅のソファでタブレットからドイツ語のニュースを聴く学習者"
 image_credit: "J-Connect"
-updated_at: "2026-06-20"
+updated_at: "2026-12-15"
+next_review: "2027-03-15"
+official_sources:
+  - title: "ZDF：動画の字幕・音声設定と検索フィルター（2026年12月15日確認）"
+    url: "https://www.zdf.de/fragen-und-antworten-zdf-streaming-100"
+  - title: "ZDF：logo! ニュース（2026年12月15日確認）"
+    url: "https://www.zdf.de/magazine/logo-154"
 ---
 
 # ZDFでドイツ語リスニングを鍛える方法
 
 この記事は、ZDFの動画や番組を、B1以上のドイツ語リスニング練習に使いたい人向けのガイドです。難しい放送を長時間聞き流すのではなく、短い素材の選び方、字幕の使い方、聞き直す回数を説明します。読み終えると、ニュースや番組を自分の水準に合わせて継続できるようになります。
+
+最初は動画全体ではなく、話題を予想できる30〜90秒だけを選びます。同じ区間を、目的を変えて3回聞いてください。
+
+:::article-info
+| 回 | 字幕・原稿 | やること |
+| --- | --- | --- |
+| 1回目 | 見ない | 誰が、何について話しているかを取る |
+| 2回目 | あれば使う | 名前・数字・つなぎ言葉を最大3点確認する |
+| 3回目 | 見ない | 要点を自分の一文にする |
+:::
+
+字幕も原稿もない場合は、2回目に確認する点を一つだけ決めます。ZDFの動画は、対応していればプレーヤーの言語設定からドイツ語字幕を有効にでき、一覧では字幕付き作品に絞り込めます。字幕の有無や公開期間は動画ごとに異なるため、再生前に表示を確認してください。
 
 ## これは何か
 
@@ -60,6 +78,13 @@ J-Connectの職場会話やメール記事で実用表現を確認し、ZDFで�
 動画から拾うのは名詞だけでなく、動詞を含む短い組み合わせです。たとえば *einen Termin verschieben*、*über etwas berichten*、*eine Entscheidung treffen* のようにメモし、翌日に自分の生活に置き換えた一文を作ります。仕事の話題なら、同じ表現を[ビジネスメール](/germany/ja/learn-german/work-email-phrases/)や[職場会話](/germany/ja/learn-german/workplace-conversation-phrases/)で使える形に直します。
 
 配信地域、字幕、公開期間は変わることがあります。映像で見た事実を手続きや健康の判断に使う場合は、番組とは別に自治体・医療機関などの一次情報を確認してください。
+
+## 最初の素材を選ぶ
+
+タイトルだけで話題を想像でき、ドイツ語字幕の表示がある短いニュースや解説から始めます。ZDFの子ども向けニュース「logo!」は複雑な話題を平易に説明しますが、子ども向けであることと、学習者向け教材であることは同じではありません。語彙や速度が難しいときは、30秒に短くして構いません。
+
+- [ZDFの字幕・音声設定と検索フィルター（2026年12月15日確認）](https://www.zdf.de/fragen-und-antworten-zdf-streaming-100)
+- [ZDF「logo!」ニュース（2026年12月15日確認）](https://www.zdf.de/magazine/logo-154)
 
 ## 関連する実用フレーズ
 

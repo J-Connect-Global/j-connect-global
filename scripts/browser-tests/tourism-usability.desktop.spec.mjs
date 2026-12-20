@@ -47,8 +47,8 @@ for (const slug of representativeRoutes) {
     await expect(routeImage).toHaveAttribute("width", String(media.width));
     await expect(routeImage).toHaveAttribute("height", String(media.height));
 
-    for (const selector of [".official-source-section", ".article-main > .related-section"]) {
-      const list = page.locator(`${selector} ul`).first();
+    {
+      const list = page.locator(".official-source-section ul").first();
       await list.scrollIntoViewIfNeeded();
       const indentation = await list.evaluate((element) => {
         const firstItem = element.querySelector("li");
@@ -67,6 +67,9 @@ for (const slug of representativeRoutes) {
       await activateDarkMode(page);
       await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     }
+    const related = page.locator(".reader-related-footer .reader-footer-card:visible");
+    await related.first().scrollIntoViewIfNeeded();
+    await expect(related.first()).toHaveAttribute("href", /^\/germany\/ja\//);
     await assertNoHorizontalOverflow(page);
   });
 }

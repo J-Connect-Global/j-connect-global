@@ -14,6 +14,11 @@
     "headline": "ライン川の休日",
     "subtitle": "古城とワインの風景をたどる"
   },
+  "travel": {
+    "slug": "duesseldorf-weekend-trips",
+    "headline": "デュッセルドルフ発の週末旅行33選",
+    "subtitle": "日帰りから2泊3日まで、5か国を巡る"
+  },
   "bread": {
     "slug": "germany-bread-guide",
     "headline": "ドイツのパン図鑑",
@@ -31,21 +36,21 @@
       "subtitle": "入居後の期限、必要書類、予約の取り方。"
     },
     {
-      "slug": "health-insurance-guide",
-      "headline": "ドイツの健康保険と加入の流れ",
-      "subtitle": "公的・民間の違いと、加入手続きのポイント。"
+      "slug": "rent-apartment-germany",
+      "headline": "ドイツの賃貸・家探し",
+      "subtitle": "必要書類、内見、契約、敷金のポイント。"
     },
     {
-      "slug": "kita-u3-tagesmutter-guide",
-      "headline": "NRWでKitaと保育ママを探す",
-      "subtitle": "保育先の探し方と入園までの流れ。"
+      "slug": "germany-political-system-guide",
+      "headline": "ドイツの政治の仕組み",
+      "subtitle": "選挙・議会・政府・州とEUをやさしく解説。"
     }
   ],
   "language": [
     {
-      "slug": "cafe-restaurant-phrases",
-      "headline": "カフェで使えるドイツ語フレーズ",
-      "subtitle": "注文からお会計まで、カフェでのやりとり。"
+      "slug": "travel-german-phrases",
+      "headline": "旅行で使えるドイツ語フレーズ",
+      "subtitle": "駅・ホテル・観光案内所で使える表現。"
     },
     {
       "slug": "hospital-phrases",

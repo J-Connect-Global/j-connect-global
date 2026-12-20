@@ -139,5 +139,12 @@
   "自由コメント / Additional Comment：": "Additional Comment: ",
   "送信が完了しました。無料掲載パイロットへの掲載内容を受け付けました。内容確認後、必要に応じてご連絡します。送信によって掲載が保証されるものではありません。": "We received your free pilot listing. We will review it and contact you if necessary. Submission does not guarantee publication.",
   "送信に失敗しました。しばらくしてから再度お試しください。": "We could not submit your listing. Please try again later.",
+  "必須項目を入力してください。": "Fill in all required fields.",
+  "メールアドレスをご確認ください。": "Check the format of your email address.",
+  "URLの形式をご確認ください。": "Enter a valid website address.",
+  "入力内容が長すぎます。": "Some entries are too long. Shorten them and try again.",
+  "送信を完了できませんでした。しばらくしてから再度お試しください。": "We could not submit your listing. Please wait a moment and try again.",
+  "短時間に複数回送信されています。しばらくしてから再度お試しください。": "You’ve submitted several requests in a short time. Please wait a while and try again.",
+  "求人掲載依頼を保存できませんでした。時間をおいて再度お試しください。": "We could not save your job posting request. Please try again later.",
   "通信エラーが発生しました。時間をおいて再度お試しください。": "There was a connection error. Please try again later."
 }

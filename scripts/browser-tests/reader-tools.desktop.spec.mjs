@@ -10,7 +10,7 @@ const englishHealth = health.replace('/ja/', '/en/');
 const englishMy = my.replace('/ja/', '/en/');
 const canonicalOrigin = 'https://j-connect-global.com';
 
-async function mockEndpoint(page, consent = false, locale = 'ja') {
+async function mockEndpoint(page, consent = false, locale = 'ja', responseSources = sources => ({ sources })) {
   const requests = [];
   const source = locale === 'en'
     ? { title: 'Health insurance', url: canonicalOrigin + englishHealth }
@@ -28,7 +28,7 @@ async function mockEndpoint(page, consent = false, locale = 'ja') {
       await route.fulfill({ json: { ok: true, result: { answer: JSON.stringify([id]), sources: [] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
       return;
     }
-    await route.fulfill({ json: { ok: true, result: { answer: locale === 'en' ? 'This answer is based on the article.' : '記事に基づくAI回答です。', sources: [source] } }, headers: { 'Access-Control-Allow-Origin': '*' } });
+    await route.fulfill({ json: { ok: true, result: { answer: locale === 'en' ? 'This answer is based on the article.' : '記事に基づくAI回答です。', ...responseSources([source]), follow_ups: [], confidence: 'high' } }, headers: { 'Access-Control-Allow-Origin': '*' } });
   });
   return requests;
 }
@@ -42,7 +42,7 @@ function catalogueRows(sources) {
   expect(sources.length).toBeGreaterThan(0);
   expect(sources.length).toBeLessThanOrEqual(4);
   const rows = sources.flatMap(source => {
-    expect(source.url).toBe('');
+    expect(new URL(source.url, 'https://j-connect-global.com').pathname).toMatch(/^\/germany\/(ja|en)\/$/);
     expect(source.text.length).toBeLessThanOrEqual(6700);
     return source.text.split('\n');
   });
@@ -303,33 +303,132 @@ test('AI catalogue selection keeps relevant articles independent of citations an
   }
 });
 
+
+test('AI catalogue failure never discards multiple real birth articles', async ({page}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent','denied');
+    localStorage.setItem('jcChatWidgetConsent','yes');
+  });
+  const expected = ['pregnancy-birth-germany','birth-day-germany','birth-procedures-germany'];
+  for (const locale of ['ja','en']) {
+    let calls = [];
+    let mode = 'prose';
+    const handler = async route => {
+      if (route.request().method() !== 'POST') return route.abort();
+      const form = await new Response(route.request().postDataBuffer(), {
+        headers:{'Content-Type':route.request().headers()['content-type']}
+      }).formData();
+      const sources = JSON.parse(form.get('sources'));
+      const question = form.get('question');
+      calls.push({question,sources});
+      if (question.includes('[JCONNECT_ARTICLE_SELECTION]')) {
+        catalogueRows(sources);
+        if (mode === 'code') {
+          const id = catalogueId(sources,/ドイツで妊娠・出産する日本人へ|Pregnancy and childbirth in Germany/i);
+          return route.fulfill({json:{ok:true,result:{answer:'おすすめ記事：JC'+String(id).padStart(4,'0'),sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+        }
+        if (mode === 'empty') return route.fulfill({json:{ok:true,result:{answer:'[]',sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+        if (mode === 'error') return route.fulfill({json:{ok:false,error:'Catalogue request failed'},headers:{'Access-Control-Allow-Origin':'*'}});
+        return route.fulfill({json:{ok:true,result:{answer:'Here is some general guidance without article identifiers.',sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+      }
+      return route.fulfill({json:{ok:true,result:{answer:'Test birth answer',sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+    };
+    await page.route('https://script.google.com/**',handler);
+    try {
+      await page.goto('/germany/'+locale+'/');
+      const search = page.locator('[data-jc-ai-search]');
+      for (mode of ['prose','empty','error','code']) {
+        await search.getByRole('textbox').fill('出産');
+        await search.locator('button[type=submit]').click();
+        await expect(search.locator('.jcr-answer-text')).toHaveText('Test birth answer');
+        const answerCall = calls.at(-1);
+        expect(answerCall.question).not.toContain('[JCONNECT_ARTICLE_SELECTION]');
+        expect(answerCall.sources.length).toBeGreaterThanOrEqual(3);
+        expect(answerCall.sources.every(source=>source.text.length>100)).toBe(true);
+        const cards = await search.locator('.jcr-result-title').evaluateAll(nodes=>nodes.map(node=>node.getAttribute('href')));
+        for (const slug of expected) expect(cards.some(path=>path.endsWith('/'+slug+'/')),slug).toBe(true);
+        expect(cards.some(path=>path.includes('christmas'))).toBe(false);
+        await expect(search.locator('.jcr-cited')).toHaveCount(0);
+        if(mode !== 'code') await expect(search.locator('.jcr-ai-answer')).toContainText(locale==='ja'?'AIによる記事選択を利用できなかった':'AI article selection was unavailable');
+      }
+      expect(calls).toHaveLength(8);
+    } finally { await page.unroute('https://script.google.com/**',handler); }
+  }
+});
+
+
+test('AI article discovery includes exact topic headings and late passages, independently of citations', async ({page}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('jconnect_cookie_consent','denied');
+    localStorage.setItem('jcChatWidgetConsent','yes');
+  });
+  for (const locale of ['ja','en']) {
+    const mainGuide='/germany/'+locale+'/living/pregnancy-birth-germany/';
+    const paperwork='/germany/'+locale+'/living/birth-procedures-germany/';
+    const calls=[];
+    const handler=async route=>{
+      if(route.request().method()!=='POST')return route.abort();
+      const form=await new Response(route.request().postDataBuffer(),{headers:{'Content-Type':route.request().headers()['content-type']}}).formData();
+      const question=form.get('question');
+      const sources=JSON.parse(form.get('sources'));
+      calls.push({question,sources});
+      if(question.includes('[JCONNECT_ARTICLE_SELECTION]')){
+        // The live model selected/cited just one guide in the reported regression.
+        const id=catalogueId(sources,/ドイツで妊娠・出産する日本人へ|Pregnancy and childbirth in Germany/i);
+        return route.fulfill({json:{ok:true,result:{answer:JSON.stringify([id]),sources:[]}},headers:{'Access-Control-Allow-Origin':'*'}});
+      }
+      return route.fulfill({json:{ok:true,result:{answer:'Maternity protection test answer',sources:[{url:mainGuide}]}},headers:{'Access-Control-Allow-Origin':'*'}});
+    };
+    await page.route('https://script.google.com/**',handler);
+    try {
+      await page.goto('/germany/'+locale+'/');
+      const search=page.locator('[data-jc-ai-search]');
+      for (const query of ['産休','Mutterschutz','maternity leave']) {
+        await search.locator('textarea').fill(query);
+        await search.locator('button[type=submit]').click();
+        await expect(search.locator('.jcr-answer-text')).toHaveText('Maternity protection test answer');
+        const cards=await search.locator('.jcr-result').evaluateAll(nodes=>nodes.map(node=>({url:node.querySelector('.jcr-result-title').getAttribute('href'),cited:!!node.querySelector('.jcr-cited')})));
+        expect(cards.some(card=>card.url===mainGuide && card.cited)).toBe(true);
+        expect(cards.some(card=>card.url===paperwork && !card.cited)).toBe(true);
+        expect(cards.some(card=>/birth-day-germany|christmas/.test(card.url))).toBe(false);
+        const answerCall=calls.at(-1);
+        const source=answerCall.sources.find(source=>new URL(source.url,canonicalOrigin).pathname===paperwork);
+        expect(source).toBeTruthy();
+        expect(source.text).toMatch(/Mutterschutz|maternity protection|産前産後保護/i);
+        expect(source.text.length).toBeLessThanOrEqual(6000);
+      }
+      expect(calls).toHaveLength(6);
+    } finally { await page.unroute('https://script.google.com/**',handler); }
+  }
+});
+
 test('header bookmark menu and My J-Connect find saved articles by category or keyword', async ({ page }) => {
   await mockEndpoint(page);
   await page.addInitScript(({ a, b }) => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([a, b])), { a: registration, b: health });
   await page.goto('/germany/ja/living/');
-  const trigger = page.getByRole('button', { name: /保存した記事を開く/ });
-  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（2件）');
+  const trigger = page.getByRole('button', { name: /ブックマークを開く/ });
+  await expect(trigger).toHaveAttribute('aria-label', 'ブックマークを開く（2件）');
   const unsavedIndex = await page.locator('[data-living-save]').evaluateAll(buttons => buttons.findIndex(button => button.getAttribute('aria-pressed') === 'false' && button.offsetWidth > 0));
   const unsaved = page.locator('[data-living-save]').nth(unsavedIndex);
   await unsaved.click();
-  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（3件）');
+  await expect(trigger).toHaveAttribute('aria-label', 'ブックマークを開く（3件）');
   await unsaved.click();
-  await expect(trigger).toHaveAttribute('aria-label', '保存した記事を開く（2件）');
+  await expect(trigger).toHaveAttribute('aria-label', 'ブックマークを開く（2件）');
   await trigger.click();
-  const panel = page.getByRole('dialog', { name: '保存した記事', exact: true });
+  const panel = page.getByRole('dialog', { name: 'ブックマーク', exact: true });
   await expect(panel.getByRole('link', { name: /健康保険/ })).toBeVisible();
   await expect(panel.locator('.jcr-article-thumbnail')).toHaveCount(2);
   await panel.getByRole('link', { name: /My J-Connectで管理/ }).click();
   const sections = page.locator('.jcr-my-grid > section');
   await expect(sections.first()).toHaveAttribute('aria-labelledby', 'jcr-saved-title');
   await expect(page.locator('[data-jcr-saved] .jcr-article-thumbnail')).toHaveCount(2);
-  await page.getByRole('searchbox', { name: '保存した記事を検索' }).fill('健康保険');
+  await page.getByRole('searchbox', { name: 'ブックマークを検索' }).fill('健康保険');
   await expect(page.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(1);
   await expect(page.locator('[data-jcr-saved] a')).toHaveAttribute('href', health);
-  await page.getByRole('searchbox', { name: '保存した記事を検索' }).fill('');
+  await page.getByRole('searchbox', { name: 'ブックマークを検索' }).fill('');
   await page.getByLabel('並べ替え', { exact: true }).selectOption('oldest');
   await expect(page.locator('[data-jcr-saved] a').first()).toHaveAttribute('href', registration);
-  await page.getByLabel('カテゴリで絞り込み').selectOption('生活・手続き');
+  await page.locator('[data-jcr-saved-sections] [data-section=living]').click();
   await expect(page.locator('[data-jcr-saved] .jcr-saved-row')).toHaveCount(2);
   await page.setViewportSize({ width: 360, height: 800 });
   expect(await page.locator('.site-header .header-actions').evaluate(el => el.getBoundingClientRect().right)).toBeLessThanOrEqual(352);
@@ -339,6 +438,38 @@ test('header bookmark menu and My J-Connect find saved articles by category or k
   const bounds = await panel.boundingBox();
   expect(bounds.x).toBeGreaterThanOrEqual(0);
   expect(bounds.x + bounds.width).toBeLessThanOrEqual(360);
+});
+
+test('English My J-Connect finds saved articles by both published titles', async ({ page }) => {
+  const savedKey = 'jconnectLivingSavedArticles';
+  const arrival = '/germany/ja/living/routes/new-arrival/';
+  const englishArrival = '/germany/en/living/routes/new-arrival/';
+  await page.addInitScript(({ key, paths }) => {
+    localStorage.setItem('jconnect_cookie_consent', 'denied');
+    localStorage.setItem(key, JSON.stringify(paths));
+  }, { key: savedKey, paths: [arrival, health] });
+  await page.goto(englishMy);
+
+  const saved = page.getByRole('region', { name: 'Bookmarks' });
+  const search = saved.getByRole('searchbox', { name: 'Search bookmarks' });
+  const category = saved.getByRole('button', { name: /Living in Germany/ });
+  const articles = saved.locator('.jcr-saved-row');
+  await expect(category).toBeEnabled();
+  await category.click();
+  await expect(articles).toHaveCount(2);
+
+  const article = saved.getByRole('link', { name: 'New to Germany | Living' });
+  await search.fill('New to Germany | Living');
+  await expect(articles).toHaveCount(1);
+  await expect(article).toHaveAttribute('href', englishArrival);
+
+  await page.setViewportSize({ width: 360, height: 800 });
+  await search.fill('初めてドイツに来た人');
+  await expect(articles).toHaveCount(1);
+  await expect(article).toHaveAttribute('href', englishArrival);
+  expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key)), savedKey)).toEqual([arrival, health]);
+  await article.click();
+  await expect(page).toHaveURL(new RegExp(englishArrival + '$'));
 });
 
 test('home introduces the chatbot, offers themed questions and plays voice only on request', async ({ page }) => {
@@ -395,11 +526,15 @@ test('selecting an article term opens a contextual explanation after one explici
   const dialog = page.getByRole('dialog', { name: '選択した文章のAI解説' });
   await expect(dialog.locator('blockquote')).toContainText('公的医療保険（GKV）');
   await expect(dialog.locator('.jcr-answer-text')).toHaveText('記事に基づくAI回答です。');
+  const sources = dialog.locator('.jcr-answer-text + .jcr-explanation-sources');
+  await expect(sources.getByRole('heading', { name: '出典', exact: true })).toBeVisible();
+  await expect(sources.getByRole('link', { name: await page.locator('main h1').innerText(), exact: true })).toHaveAttribute('href', health);
   expect(requests).toHaveLength(1);
   expect(requests[0]).toContain('公的医療保険（GKV）');
   assertChatRequest(requests[0], 'ja', health);
   await dialog.getByRole('button', { name: '解説を閉じる' }).click();
   await expect(dialog).toHaveCount(0);
+  await expect(term.locator('xpath=ancestor::p[1]')).toBeFocused();
 });
 
 test('English reader tools share saved articles and cite the displayed English article for a contextual explanation', async ({ page }) => {
@@ -421,21 +556,94 @@ test('English reader tools share saved articles and cite the displayed English a
   const trigger = page.getByRole('button', { name: 'Get an AI explanation of the selected text' });
   await expect(trigger).toBeVisible();
   expect(requests).toHaveLength(0);
-  await trigger.click();
+  await trigger.focus();
+  await page.keyboard.press('Enter');
   const dialog = page.getByRole('dialog', { name: 'AI explanation of the selected text' });
+  await expect(dialog.getByRole('button', { name: 'Close explanation' })).toBeFocused();
   await expect(dialog.locator('blockquote')).toContainText('statutory health insurance (GKV)');
   await expect(dialog.locator('.jcr-answer-text')).toHaveText('This answer is based on the article.');
+  const citation = dialog.locator('.jcr-explanation-sources').getByRole('link');
+  await expect(citation).toHaveAttribute('href', englishHealth);
   expect(requests).toHaveLength(1);
   expect(formField(requests[0], 'question')).toContain('statutory health insurance (GKV)');
   const sources = assertChatRequest(requests[0], 'en', englishHealth);
   expect(sources).toHaveLength(1);
   expect(sources[0].text).toMatch(/statutory health insurance \(GKV\)/i);
 
+  await page.keyboard.press('Escape');
+  await expect(dialog).toHaveCount(0);
+  const paragraph = term.locator('xpath=ancestor::p[1]');
+  await expect(paragraph).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(paragraph).not.toHaveAttribute('tabindex');
+
   await page.goto(health);
   await expect(page.getByRole('button', { name: '記事の保存を解除する', exact: true })).toHaveAttribute('aria-pressed', 'true');
 });
 
-test('My J-Connect preserves favorites and progress with data management in profile settings', async ({ page }) => {
+test('English bread guide citation stays in the narrow explanation panel and opens the English article', async ({ page }) => {
+  const bread = '/germany/en/living/germany-bread-guide/';
+  const mockedTitle = 'German Bread Guide: How to Identify, Taste and Enjoy 12 Common Types';
+  await mockEndpoint(page, true, 'en', () => ({
+    sources: [{ title: mockedTitle, url: bread }]
+  }));
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto(bread + '?selection-test=1');
+  const title = await page.locator('main h1').innerText();
+  const dialog = await explainEnglishSelection(page);
+  const sources = dialog.locator('.jcr-answer-text + .jcr-explanation-sources');
+  await expect(sources.getByRole('heading', { name: 'Sources', exact: true })).toBeVisible();
+  const link = sources.getByRole('link', { name: title, exact: true });
+  await expect(link).toHaveAttribute('href', bread);
+  expect(await dialog.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  const navigation = page.waitForNavigation();
+  await link.click();
+  const response = await navigation;
+  expect(response.ok()).toBe(true);
+  await expect(page).toHaveURL(new RegExp(bread + '$'));
+  await expect(page.locator('main h1')).toHaveText(title);
+});
+
+for (const [label, responseSources] of [
+  ['empty sources', () => ({ sources: [] })],
+  ['missing sources', () => ({})],
+  ['only unrelated or external sources', () => ({
+    sources: [
+      { title: 'Unrelated', url: '/germany/en/living/anmeldung-guide/' },
+      { title: 'External', url: 'https://example.com' + englishHealth },
+      { title: 'Other edition', url: health }
+    ]
+  })]
+]) {
+  test(`selection explanation preserves its body and layout with ${label}`, async ({ page }) => {
+    await mockEndpoint(page, true, 'en', responseSources);
+    await page.goto(englishHealth);
+    const dialog = await explainEnglishSelection(page);
+    await expect(dialog.locator('.jcr-answer-text')).toHaveText('This answer is based on the article.');
+    await expect(dialog.locator('.jcr-answer-text + .jcr-muted')).toBeVisible();
+    await expect(dialog.locator('.jcr-explanation-sources')).toHaveCount(0);
+  });
+}
+
+async function explainEnglishSelection(page) {
+  const paragraph = page.locator('.article-body p').filter({ hasText: /[a-z]{6}/i }).first();
+  await paragraph.scrollIntoViewIfNeeded();
+  await paragraph.evaluate(element => {
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+    let text = walker.nextNode();
+    while (text && text.length < 6) text = walker.nextNode();
+    const range = document.createRange();
+    range.setStart(text, 0);
+    range.setEnd(text, Math.min(20, text.length));
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+  });
+  await page.getByRole('button', { name: 'Get an AI explanation of the selected text' }).click();
+  return page.getByRole('dialog', { name: 'AI explanation of the selected text' });
+}
+
+test('My J-Connect preserves bookmarks and backs up existing checklist data', async ({ page }) => {
   await mockEndpoint(page);
   await page.goto(health);
   await page.evaluate(path => localStorage.setItem('jconnectLivingSavedArticles', JSON.stringify([path])), registration);
@@ -444,19 +652,19 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await page.evaluate(path => localStorage.setItem('jconnectMyTasksV1', JSON.stringify([{id: 'article:' + path, title: '既存の記事チェックリスト', url: path, due: '', done: false}])), health);
   await expect(page.locator('.article-header').getByRole('button', { name: /チェックリストに追加/ })).toHaveCount(0);
   await page.locator('.jcr-article-actions').getByRole('link', { name: /My J-Connect/ }).click();
-  await expect(page.getByRole('checkbox', { name: '既存の記事チェックリストを完了' })).toBeVisible();
+  await expect(page.locator('[data-jcr-tasks], [data-jcr-task-form]')).toHaveCount(0);
   await expect(page.locator('[data-jcr-saved] a[href="' + registration + '"]')).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toBeVisible();
   await expect(page.locator('[data-jcr-saved] a[href="' + health + '"]')).toContainText('健康保険');
   await page.locator('.header-category-trigger').click();
   await expect(page.locator('.category-dropdown a[href="' + my + '"]')).toHaveCount(0);
-  const ribbon = await page.locator('.header-nav a').allTextContents();
+  const ribbon = await page.locator('.header-nav [data-nav-label]').allTextContents();
   const menu = await page.locator('.category-dropdown a span:not([aria-hidden])').allTextContents();
   expect(menu).toEqual(['AIツール', ...ribbon.map(text => text.trim()), 'このサイトについて']);
   await page.locator('.header-category-trigger').click();
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
   await expect(page.locator('.jcr-profile-menu a[href="' + my + '"]')).toBeVisible();
-  await page.getByRole('button', {name:'外観設定',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link', {name:'見た目の設定',exact:true}).click();
   await page.locator('select[data-settings-key=theme]').selectOption('dark');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   await page.locator('select[data-settings-key=theme]').selectOption('light');
@@ -486,18 +694,7 @@ test('My J-Connect preserves favorites and progress with data management in prof
   await expect(page.locator('select[data-settings-key=density]')).toHaveValue('compact');
   await expect(opacity).toHaveValue('100');
   await page.locator('select[data-settings-key=density]').selectOption('comfortable');
-  await page.getByRole('button', {name:'閉じる',exact:true}).click();
-  await page.getByRole('button', { name: '渡独・引越し準備' }).click();
-  await page.getByRole('button', { name: '渡独・引越し準備' }).click();
-  await expect(page.locator('.jcr-task')).toHaveCount(6);
-  await page.getByLabel('タスク名', { exact: true }).fill('予約を確認する');
-  await page.getByLabel('期限（任意）').fill('2026-12-10');
-  await page.getByRole('button', { name: '追加', exact: true }).click();
-  await page.getByRole('checkbox', { name: '予約を確認するを完了' }).check();
-  await expect(page.locator('[data-jcr-progress-text]')).toHaveText('7件中 1件完了');
-  await page.reload();
-  await expect(page.getByRole('checkbox', { name: '予約を確認するを完了' })).toBeChecked();
-  await expect(page.getByLabel('予約を確認するの期限')).toHaveValue('2026-12-10');
+  await page.goBack();
   await expect(page.getByRole('heading', {name:'バックアップ',exact:true})).toHaveCount(0);
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
   await page.getByRole('button', {name:'ログイン・新規登録',exact:true}).click();
@@ -507,11 +704,11 @@ test('My J-Connect preserves favorites and progress with data management in prof
   const download = await downloadPromise;
   const backup = JSON.parse(await readFile(await download.path(), 'utf8'));
   expect(backup.saved).toContain(health);
-  expect(backup.tasks.find(task => task.title === '予約を確認する').done).toBe(true);
+  expect(backup.tasks).toContainEqual({id:'article:' + health,title:'既存の記事チェックリスト',url:health,due:'',done:false});
   await page.locator('[data-jcr-import]').setInputFiles({ name: 'restore.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({version: 1, saved: [health,'https://example.com/unsafe/'], tasks: [{id:'restored',title:'移行したタスク',done:false,due:'',url:''}]})) });
   await expect(page.locator('.jcr-profile-data [role=status]')).toContainText('既存データを保持');
   await page.getByRole('button', {name:'閉じる',exact:true}).click();
-  await expect(page.getByRole('checkbox', { name: '移行したタスクを完了' })).toBeVisible();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jconnectMyTasksV1')).map(task => task.id))).toContain('restored');
   await expect(page.locator('[data-jcr-saved] a')).toHaveCount(2);
 });
 
@@ -519,14 +716,13 @@ test('seasonal backgrounds preserve contrast and persist on public detail pages 
   await mockEndpoint(page);
   await page.goto(home);
   await page.getByRole('button',{name:'プロフィール・ログイン',exact:true}).click();
-  await page.getByRole('button',{name:'外観設定',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link',{name:'見た目の設定',exact:true}).click();
   const picker=page.locator('[data-settings-key=wallpaper]');
   await picker.locator('summary').click();
   await picker.locator('[data-wallpaper-group=seasonal]').click();
   await expect(picker.locator('[data-style-option]')).toHaveCount(6);
   await picker.locator('[data-style-option=newyear-fireworks]').click();
   await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
-  await page.getByRole('button',{name:'閉じる',exact:true}).click();
   const check=async (target,detail=false)=>{
     await page.goto(target);
     await expect(page.locator('html')).toHaveAttribute('data-wallpaper','newyear-fireworks');
@@ -574,16 +770,15 @@ test('reader tools fit a narrow dark-mode viewport', async ({ page }) => {
   expect(await page.locator('[data-jc-ai-search]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await page.goto(my);
   await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-  await page.getByRole('button', { name: '妊娠・出産後の手続き' }).click();
-  await expect(page.locator('.jcr-task')).toHaveCount(4);
+  await expect(page.locator('[data-jcr-saved-sections] button')).toHaveCount(6);
+  await expect(page.locator('.jcr-task')).toHaveCount(0);
   expect(await page.locator('[data-jc-my]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await expect(page.getByRole('button', {name:'プロフィール・ログイン',exact:true})).toBeInViewport({ratio:1});
   await page.getByRole('button', {name:'プロフィール・ログイン',exact:true}).click();
-  await page.getByRole('button', {name:'外観設定',exact:true}).click();
-  const profileDialog = page.getByRole('dialog',{name:'外観設定'});
-  await expect(profileDialog).toBeVisible();
-  expect(await profileDialog.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
-  await page.getByRole('button',{name:'閉じる',exact:true}).click();
+  await page.locator('.jcr-profile-menu').getByRole('link', {name:'見た目の設定',exact:true}).click();
+  const appearance = page.locator('main [data-appearance-panel]');
+  await expect(appearance.locator('[data-settings-key="theme"]')).toBeVisible();
+  expect(await appearance.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await page.goto(health);
   await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
   const term = page.locator('.article-body strong').filter({ hasText: '公的医療保険（GKV）' }).first();

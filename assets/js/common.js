@@ -221,38 +221,16 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   const edition = location.pathname.startsWith('/germany/en/') ? 'en' : location.pathname.startsWith('/germany/ja/') ? 'ja' : '';
   if (!edition) return;
-  const menu = document.querySelector('.site-header .category-dropdown');
-  const ribbon = [...document.querySelectorAll('.site-header .header-nav a')];
-  if (menu && ribbon.length) {
-    const root = '/germany/' + edition + '/';
-    const links = [...menu.querySelectorAll('a')];
-    const tools = links.find(link => link.pathname === root + 'tools/');
-    const about = links.find(link => link.pathname === root + 'about/');
-    const icons = new Map([
-      ['tools/','✨'], ['', '🏠'], ['living/','📋'], ['living/travel/','🧳'],
-      ['events/','📰'], ['learn-german/','📚'], ['community/','💬'], ['jobs/','💼'], ['about/','ℹ️']
-    ]);
-    function decorate(link) {
-      const emoji = document.createElement('span');
-      emoji.setAttribute('aria-hidden', 'true');
-      emoji.textContent = icons.get(link.pathname.slice(root.length)) || '•';
-      const label = document.createElement('span');
-      label.textContent = link.textContent.trim();
-      const copy = link.cloneNode(false);
-      copy.append(emoji, label);
-      return copy;
-    }
-    menu.replaceChildren(...[tools, ...ribbon, about].filter(Boolean).map(decorate));
-  }
+  import('/assets/js/header-section-navigation.mjs').then(module => module.initializeHeaderNavigation(edition));
   if (!document.querySelector('.site-header .header-actions, [data-jc-ai-search], [data-jc-my], main .article-body')) return;
-  const css = '/assets/css/jc-reader-tools.css?v=20261204-otp-appearance';
+  const css = '/assets/css/jc-reader-tools.css?v=20261214-bookmarks';
   if (!document.querySelector('link[href="' + css + '"]')) {
     const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css;
     document.head.append(link);
   }
   if (document.querySelector('script[data-jcr-script]')) return;
   const reader = document.createElement('script');
-  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261208-standard-header';
+  reader.src = '/assets/js/' + (edition === 'en' ? 'en/' : '') + 'jc-reader-tools.js?v=20261214-bookmarks';
   reader.setAttribute('data-jcr-script', '');
   reader.async = true;
   document.head.append(reader);

@@ -1,0 +1,72 @@
+/* The six section pages use the same title treatment at every width. */
+body .jc-pillar-title:is(h1,h2) {
+  position:relative;
+  margin:0;
+  padding:0 0 0 16px;
+  border:0;
+  border-inline-start:5px solid #68ad22;
+  color:#111b38;
+  font-family:system-ui,-apple-system,'Segoe UI','Noto Sans JP',sans-serif;
+  font-size:clamp(1.7rem,2.7vw,2.55rem);
+  font-weight:800;
+  line-height:1.26;
+  letter-spacing:-.03em;
+  overflow-wrap:anywhere;
+}
+:root[data-theme="dark"] body .jc-pillar-title:is(h1,h2) { color:var(--color-text-strong,#edf2fa); }
+body .jc-pillar-title::before { content:none; }
+body .edition-intro.jc-pillar-heading > div:first-child { padding:0; border:0; }
+/* Keep the start of every section on the same content rail. */
+.jc-primary-landing {
+  --jc-section-width:min(calc(100% - 64px),1280px);
+  --jc-opening-top:14px;
+}
+.jc-primary-landing :is(.jc-section-frame,.jc-shell.jc-section-frame) {
+  width:var(--jc-section-width);
+  max-width:none;
+  margin-inline:auto;
+  padding-inline:0;
+}
+.jc-primary-landing :is(main.jc-section-frame,.jc-shell.jc-section-frame) { padding-block-start:0; }
+.jc-primary-landing .jc-opening {
+  position:relative;
+  margin-block:0;
+  padding-block:var(--jc-opening-top) 16px;
+}
+.jc-opening-crumb {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:0 6px;
+  min-height:18px;
+  margin:0 0 12px;
+  color:var(--color-text-muted,#465368);
+  font-size:.78rem;
+  font-weight:650;
+  line-height:1.45;
+}
+.jc-opening-crumb a { color:inherit; text-decoration:none; }
+.jc-opening-crumb a:hover { text-decoration:underline; }
+.jc-opening-title-row {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) max-content;
+  align-items:start;
+  gap:10px 16px;
+}
+.jc-opening-title-row > .directory-list-action { align-self:center; }
+:root body .jc-opening.jc-directory-hero {
+  border:0;
+  border-radius:0;
+  background:none;
+  box-shadow:none;
+}
+@media (max-width:860px) {
+  .jc-primary-landing {
+    --jc-section-width:calc(100% - 28px);
+    --jc-opening-top:12px;
+  }
+}
+@media (max-width:759px) {
+  body .jc-pillar-title:is(h1,h2) { font-size:clamp(1.45rem,6.2vw,2rem); padding-inline-start:9px; }
+  .jc-opening-title-row { column-gap:10px; }
+}

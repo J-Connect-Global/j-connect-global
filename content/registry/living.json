@@ -164,14 +164,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-09-28",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-03-28"
     },
-    "title": "ドイツのPfand返却方法｜25セント・返金券・機械で返せないとき",
+    "title": "ドイツのPfand返却方法｜ボトルを返せる店と返金券を使える店",
     "category": "暮らし・買い物",
-    "summary": "ドイツのPfandを、使い捨て容器とリユース瓶の違いから解説。スーパーでの返却手順、別の店で返せる条件、返金券の使い方、潰れた容器を機械が受け付けないときの対応を整理します。",
+    "summary": "別の店で買ったボトルは返せる？ レジで買い物は必要？ 25セントの使い捨て容器と再利用瓶の見分け方、機械が受け付けないときの伝え方、返金券の使い方を実写真で紹介します。",
     "published_at": "2026-09-28",
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-pfand-return-guide/",
     "tags": [
       "Pfand",
@@ -181,11 +181,11 @@
       "返金",
       "リサイクル"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-waste-sorting-guide",
+      "germany-year-end-sale-shopping",
       "germany-first-30-days",
-      "germany-bread-guide",
       "germany-cash-payment-habits",
       "eu-packaging-regulation-august-2026"
     ],
@@ -200,7 +200,9 @@
       }
     ],
     "image": "/assets/img/living/germany-pfand-return-guide.webp",
-    "image_alt": "スーパーの返却機に空のペットボトルを入れる様子"
+    "image_alt": "Pfandautomatと書かれた返却機の丸い投入口と発券ボタン",
+    "image_credit": "Donald Trung / Wikimedia Commons / CC BY-SA 4.0",
+    "image_caption": "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。"
   },
   {
     "id": "L041",
@@ -240,8 +242,16 @@
     "updated_at": "2026-11-30",
     "related_articles": [
       "german-bread-culture",
-      "germany-hands-on-experiences",
-      "cafe-restaurant-phrases"
+      "german-regional-cuisine-guide",
+      "cafe-restaurant-phrases",
+      "german-stollen-guide",
+      "saint-nicholas-day-germany",
+      "shopping-phrases",
+      "germany-sunday-rest-shops-closed",
+      "germany-supermarket-frozen-food",
+      "german-christmas-dinner",
+      "germany-supermarket-wine",
+      "german-christmas-supermarket-sweets"
     ],
     "official_sources": [
       {
@@ -292,14 +302,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（施設・観光局の公式料金・参加条件・予約先を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-04"
     },
     "title": "ドイツの体験型アクティビティ完全ガイド｜デュッセルドルフ発、夫婦・友人・子連れで選ぶ",
     "category": "季節・文化",
-    "summary": "デュッセルドルフ・NRWを中心に、ドイツのワイナリー、醸造所、チーズ・パン・チョコ作り、陶芸、乗馬、いちご狩り、伝統工芸を比較。料金・年齢・案内言語・予約先から、夫婦、友人グループ、子連れに合う週末の体験を選べます。",
+    "summary": "デュッセルドルフ発、親子・友人・夫婦で選ぶ15の体験。年齢と身長、教わる言葉、全員の予算、集合場所、当日持ち帰れるものを比べ、チョコ作りや陶芸、醸造所見学などの予約手順をたどります。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "体験型アクティビティ",
       "デュッセルドルフ",
@@ -310,13 +320,13 @@
       "子連れ",
       "週末"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "german-wine-regions-guide",
-      "german-beer-purity-law",
+      "germany-brewery-tours-altbier-koelsch",
       "germany-bread-guide",
       "duesseldorf-family-trip",
-      "cologne-family-trip"
+      "cologne-family-trip",
+      "germany-winery-tours"
     ],
     "official_sources": [
       {
@@ -333,21 +343,23 @@
       }
     ],
     "image": "/assets/img/living/germany-hands-on-experiences.webp",
-    "image_alt": "ろくろの上で、両手を使って赤土の器を形づくる様子"
+    "image_alt": "回転するろくろの上で、両手で粘土の壁を引き上げる手元",
+    "image_url": "/assets/img/living/germany-hands-on-experiences.webp",
+    "hero_image": "/assets/img/living/germany-hands-on-experiences.webp"
   },
   {
     "id": "T001",
-    "title": "デュッセルドルフ観光ガイド｜日本人街・ケーニヒスアレー・旧市街・ライン川の歩き方",
+    "title": "デュッセルドルフ半日観光｜中央駅から日本人街・旧市街・ライン川へ",
     "slug": "duesseldorf-city-guide",
     "category": "観光",
-    "summary": "デュッセルドルフを日本人街、ケーニヒスアレー、旧市街、ライン川という異なる都市文化から紹介。在住者にも旅行者にも役立つ街歩きガイドです。",
+    "summary": "中央駅から日本人街、ケーニヒスアレー、旧市街のブルク広場まで歩く半日コース。地図と現地写真で道順を確認し、日曜の買い物や雨の日の船舶博物館を計画できます。",
     "url": "/germany/ja/living/duesseldorf-city-guide/",
     "markdown_path": "/content/living/duesseldorf-city-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
       "日本人街",
@@ -369,39 +381,79 @@
     ],
     "official_sources": [
       {
-        "title": "Visit Düsseldorf：Little Tokyo",
+        "title": "DB｜デュッセルドルフ中央駅の出口案内（PDF）",
+        "url": "https://www.bahnhof.de/downloads/station-plans/1401.pdf"
+      },
+      {
+        "title": "Visit Düsseldorf｜日本人街の店舗と地図",
         "url": "https://www.visitduesseldorf.de/erleben/sehenswertes/little-tokyo-duesseldorf"
       },
       {
-        "title": "Visit Düsseldorf：Little Tokyo Map",
-        "url": "https://www.visitduesseldorf.de/_Resources/Persistent/91698292dfbbdc276b61f057dd07db75a7a783ac/LittleTokyoMap_EN.pdf"
+        "title": "市の記録｜日独併記の道路標識を設けた場所",
+        "url": "https://www.duesseldorf.de/medienportal/pressemitteilung?cHash=712e1f8eed835624e220ccb589e66ca2&tx_pld_frontpage%5Baction%5D=detail&tx_pld_frontpage%5Bcontroller%5D=FrontendNews&tx_pld_frontpage%5Bnews%5D=40480"
       },
       {
-        "title": "Rheinbahn：チケット・運賃",
-        "url": "https://www.rheinbahn.de/tickets-und-tarife"
+        "title": "市の日本語・ドイツ語資料｜日本企業の進出（PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/B01/internationales/grafik/Staedtepartner/Chiba/Chiba_News_alt/Chiba_News_2021/Little_Toyko_am_Rhein/01-17_A_Japan-DUS_Japanstandort_web_bf.pdf"
       },
       {
-        "title": "VRR：eezy.nrw",
-        "url": "https://www.vrr.de/en/tickets-fares/eezynrw/"
+        "title": "市の日本語・ドイツ語資料｜日本料理店の歴史（PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/B01/internationales/grafik/Staedtepartner/Chiba/Chiba_News_alt/Chiba_News_2021/Little_Toyko_am_Rhein/01-17_A_Japan-DUS_Gastronomie_web_bf.pdf"
       },
       {
-        "title": "Rheinbahn：バリアフリー",
+        "title": "市の文化財案内｜ケーニヒスアレーと橋（PDF、15頁）",
+        "url": "https://www.duesseldorf.de/fileadmin/Amt63/denkmalschutz/pdf/Broschuere_Tag-des-offenen-Denkmals-2024_barrierefrei.pdf#page=15"
+      },
+      {
+        "title": "デュッセルドルフ市｜トリトンの噴水",
+        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/der-tritonenbrunnen-auf-der-koe-sprudelt-wieder/"
+      },
+      {
+        "title": "デュッセルドルフ市｜市庁舎とヤン・ヴェレム騎馬像",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/medientermin-22126-offizieller-abschluss-der-arbeiten-an-den-leuchten-am-jan-wellem-denkmal"
+      },
+      {
+        "title": "デュッセルドルフ市｜ブルク広場の城塔と火災の歴史",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/ein-schlossturm-auf-dem-burgplatz"
+      },
+      {
+        "title": "船舶博物館｜展示・休館日・料金・館内の段差",
+        "url": "https://www.schifffahrtmuseum.de/"
+      },
+      {
+        "title": "デュッセルドルフ市｜船舶博物館の住所・開館時間",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/einrichtung/62291/show"
+      },
+      {
+        "title": "デュッセルドルフ市｜ライン河岸トンネルと大階段",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/zoepel-wuerdigt-meilensteine-des-duesseldorfer-staedtebaus-1"
+      },
+      {
+        "title": "市立文書館｜1995年の遊歩道開通",
+        "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/zeitleiste/zeitleiste-11-1980-bis-2000/1995"
+      },
+      {
+        "title": "デュッセルドルフ市｜2026年の水位計の修復",
+        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/pegeluhr-am-rathausufer-wieder-in-betrieb"
+      },
+      {
+        "title": "Rheinbahn｜デュッセルドルフの路線図（PDF）",
+        "url": "https://cdn.rheinbahn.de/76026075ae63185f/562ad923fc8f/Duesseldorf_Barrierefrei.pdf"
+      },
+      {
+        "title": "Rheinbahn｜段差のない駅とエレベーター",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
-      },
-      {
-        "title": "Düsseldorf市：環境ゾーン",
-        "url": "https://www.duesseldorf.de/kfz/feinstaub/faq-und-rechtliches"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-10"
     },
-    "image_alt": "デュッセルドルフ観光ガイドの記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会",
+    "image_caption": "ブルク広場の城塔と聖ランベルトゥス教会｜J-Connect編集部撮影",
     "travel": {
       "regions": [
         "germany"
@@ -412,21 +464,22 @@
       "durations": [
         "day"
       ]
-    }
+    },
+    "image": "/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp"
   },
   {
     "id": "T002",
     "title": "ケルン観光ガイド｜大聖堂・旧市街・ライン川から街を読む",
     "slug": "cologne-city-guide",
     "category": "観光",
-    "summary": "ケルンを大聖堂、ローマ都市、戦後復興、ライン川の街という四つの層から紹介。半日から一日で文化の輪郭をつかむ観光ガイドです。",
+    "summary": "半日ならケルン中央駅から大聖堂、旧市場、魚市場を経てライン川へ。一日ならルートヴィヒ美術館か対岸の大階段を加えます。大聖堂の見学料、塔と宝物館の共通券の範囲、工事中の迂回路も紹介します。",
     "url": "/germany/ja/living/cologne-city-guide/",
     "markdown_path": "/content/living/cologne-city-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-22",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ケルン",
       "大聖堂",
@@ -442,45 +495,105 @@
     "canonical_url": "/germany/ja/living/cologne-city-guide/",
     "related_articles": [
       "cologne-family-trip",
+      "cologne-cathedral-632-years",
       "rhine-river-relax-guide",
-      "duesseldorf-city-guide",
-      "rhine-low-water-august-2026"
+      "germany-train-travel-guide"
     ],
     "official_sources": [
       {
-        "title": "Kölner Dom：見学・塔・宝物館チケット",
-        "url": "https://tickets.koelner-dom.de/en"
+        "title": "ケルン市｜大聖堂北側の工事と歩行者の迂回路（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung"
       },
       {
-        "title": "DB Bahnhof：Köln Hbfロッカー",
+        "title": "ドイツ鉄道｜ケルン中央駅のロッカー（2026年12月15日確認）",
         "url": "https://www.bahnhof.de/koeln-hbf/schliessfaecher"
       },
       {
-        "title": "KVB：チケット一覧",
-        "url": "https://www.kvb.koeln/abos-und-tickets/alle-tickets/"
+        "title": "ケルン大聖堂｜観光見学と礼拝、手荷物の制限（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/faq"
       },
       {
-        "title": "KVB：アプリとeezy.nrw",
-        "url": "https://www.kvb.koeln/abos-und-tickets/ticketkauf/kvb-app.html"
+        "title": "ケルン大聖堂｜2026年7月導入の観光見学料（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-juli-2026"
       },
       {
-        "title": "KVB：バリアフリー",
-        "url": "https://www.kvb.koeln/service/barrierefreiheit.html"
+        "title": "ケルン大聖堂｜公式チケットと入場口（2026年12月15日確認）",
+        "url": "https://tickets.koelner-dom.de/en"
       },
       {
-        "title": "KölnTourismus：Brauhaus文化",
+        "title": "ケルン大聖堂｜南塔の階段・持ち物・休業日・料金（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/turmbesteigung"
+      },
+      {
+        "title": "ケルン大聖堂｜宝物館の展示・休館日・料金（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/domschatzkammer"
+      },
+      {
+        "title": "ケルン大聖堂｜段差のないアクセス（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/barrierefreiheit"
+      },
+      {
+        "title": "ケルン大聖堂｜礎石から完成までの歴史（2026年12月15日確認）",
+        "url": "https://www.koelner-dom.de/erleben/geschichte"
+      },
+      {
+        "title": "ケルン観光局｜ローマの北門のアーチ（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/roemertorbogen"
+      },
+      {
+        "title": "ケルン観光局｜旧市場（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/alter-markt"
+      },
+      {
+        "title": "ケルン観光局｜歴史的市庁舎と時計の下の木彫り（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/historisches-rathaus"
+      },
+      {
+        "title": "ケルン観光局｜大聖マルティン教会の再建（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/gross-st-martin"
+      },
+      {
+        "title": "ルートヴィヒ美術館｜所蔵作品と美術館の始まり（2026年12月15日確認）",
+        "url": "https://www.museum-ludwig.de/de/museum/sammlung/die-sammlung-des-museum-ludwig"
+      },
+      {
+        "title": "ルートヴィヒ美術館｜入館料・開館日・例外（2026年12月15日確認）",
+        "url": "https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten"
+      },
+      {
+        "title": "ルートヴィヒ美術館｜荷物・館内の移動（2026年12月15日確認）",
+        "url": "https://www.museum-ludwig.de/de/besuch/informationen/faq-besuch-planen"
+      },
+      {
+        "title": "ケルン市｜ホーエンツォレルン橋の沿革と歩行者通路（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/bruecken/hohenzollernbruecke"
+      },
+      {
+        "title": "ケルン観光局｜橋を渡った先の線路跡と眺望（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/hohenzollernbruecke"
+      },
+      {
+        "title": "ケルン観光局｜ドイツ地区の大階段（2026年12月15日確認）",
+        "url": "https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/rheinboulevard"
+      },
+      {
+        "title": "ケルン観光局｜食堂の習慣とケルシュのグラス（2026年12月15日確認）",
         "url": "https://www.koelntourismus.de/essen-trinken/brauhaeuser"
+      },
+      {
+        "title": "ライン・ジーク運輸連合（VRS）｜乗り継ぎとダイヤ変更（2026年12月15日確認）",
+        "url": "https://www.vrs.de/fahren/fahrplanauskunft"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-22",
-      "next_review_due": "2026-09-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "image_alt": "ケルン観光ガイドの記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "ライン川に架かるホーエンツォレルン橋のアーチと対岸のケルン大聖堂",
+    "image_caption": "ドイツ地区から見たホーエンツォレルン橋とケルン大聖堂。2026年9月撮影。",
     "travel": {
       "regions": [
         "germany"
@@ -495,21 +608,23 @@
       "image": "/assets/images/living/cologne-gross-st-martin-old-town-editorial-photo.webp",
       "image_alt": "ケルン旧市街のグロース・ザンクト・マルティン教会",
       "image_credit": "J-Connect編集部撮影"
-    }
+    },
+    "image": "/assets/img/living/cologne-city-guide.webp",
+    "image_credit": "TeKappa / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "T003",
-    "title": "アーヘン日帰り観光｜皇帝の都の歴史と名物菓子を味わう",
+    "title": "アーヘン日帰り観光｜大聖堂の見学時間から組み立てる旧市街の歩き方",
     "slug": "aachen-day-trip",
     "category": "観光",
-    "summary": "アーヘンを皇帝都市、温泉地、国境の街という三つの背景から紹介。大聖堂、旧市街、名物菓子を味わう日帰り旅行を文化中心に案内します。",
+    "summary": "日曜の午前にアーヘンに着いたら、大聖堂を見渡せる市庁舎の階段へ。平日と週末の見学時間、玉座を見られるツアーと宝物館の違い、名物菓子プリンテンの選び方を紹介します。",
     "url": "/germany/ja/living/aachen-day-trip/",
     "markdown_path": "/content/living/aachen-day-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "アーヘン",
       "日帰り旅行",
@@ -525,44 +640,105 @@
     "canonical_url": "/germany/ja/living/aachen-day-trip/",
     "related_articles": [
       "cologne-city-guide",
-      "nrw-nature-relax-guide",
-      "aachen-christmas-market-2026-guide"
+      "germany-therme-spa-guide",
+      "aachen-christmas-market-2026-guide",
+      "germany-train-travel-guide"
     ],
     "official_sources": [
       {
-        "title": "Aachener Dom：見学時間",
+        "title": "アーヘン大聖堂｜通常の見学時間と特別日程（2026年12月15日確認）",
         "url": "https://www.aachenerdom.de/oeffnungszeiten/"
       },
       {
-        "title": "Aachener Dom：見学FAQ",
+        "title": "アーヘン大聖堂｜ガイドツアー、結婚式の際の変更、車いすでの見学（2026年12月15日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-besichtigung/"
+      },
+      {
+        "title": "アーヘン大聖堂｜無料で見学できる範囲、撮影とトイレ（2026年12月15日確認）",
         "url": "https://www.aachenerdom.de/ort-der-besichtigung/faqs/"
       },
       {
-        "title": "Aachen Tourismus：Elisenbrunnen",
-        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/"
+        "title": "大聖堂宝物館｜季節別の開館時間と休館日（2026年12月15日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/"
       },
       {
-        "title": "Aachen Tourismus：旅行FAQ",
+        "title": "大聖堂宝物館｜個人と家族の入館料（2026年12月15日確認）",
+        "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/"
+      },
+      {
+        "title": "大聖堂宝物館｜チケット売り場と入口（2026年12月15日確認）",
+        "url": "https://www.aachener-domschatz.de/"
+      },
+      {
+        "title": "大聖堂宝物館｜ロタールの十字架とカール大帝の胸像（2026年12月15日確認）",
+        "url": "https://www.aachener-domschatz.de/highlights/"
+      },
+      {
+        "title": "アーヘン観光局｜中央駅のロッカー（2026年12月15日確認）",
         "url": "https://www.aachen-tourismus.de/service/faq/"
       },
       {
-        "title": "ASEAG：movAアプリ",
+        "title": "ASEAG｜市内の移動を調べるmovAアプリ（2026年12月15日確認）",
         "url": "https://www.aseag.de/mova-app"
       },
       {
-        "title": "ASEAG：路線・停留所図",
+        "title": "ASEAG｜バスの経路と停留所（2026年12月15日確認）",
         "url": "https://www.aseag.de/service/downloads/plaene"
+      },
+      {
+        "title": "アーヘン市｜歩行者案内とカール大帝の印章（2026年12月15日確認）",
+        "url": "https://www.aachen.de/aachen-entdecken/anreise/zu-fuss-unterwegs/"
+      },
+      {
+        "title": "アーヘン観光局｜エリーゼンブルンネンの観光案内所（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/details/poi/tourist-info-elisenbrunnen/"
+      },
+      {
+        "title": "アーヘン観光局｜エリーゼンブルンネンの温泉と戦後の再建（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/"
+      },
+      {
+        "title": "アーヘン観光局｜旧市街散策、庭園の出土品と市庁舎の階段（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/stadtrundgaenge/kleine-stadtfuehrung/"
+      },
+      {
+        "title": "アーヘン大聖堂｜宮廷礼拝堂と王の戴冠式（2026年12月15日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-geschichte/"
+      },
+      {
+        "title": "アーヘン大聖堂｜八角堂、モザイクと内陣の建築史（2026年12月15日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/"
+      },
+      {
+        "title": "アーヘン大聖堂｜八角堂の寸法（2026年12月15日確認）",
+        "url": "https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/der-dom-in-zahlen/"
+      },
+      {
+        "title": "アーヘン観光局｜大聖堂と市庁舎を結ぶカチホーフ（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/"
+      },
+      {
+        "title": "アーヘン市庁舎｜宮殿と市庁舎正面の彫像（PDF 4〜8ページ）（2026年12月15日確認）",
+        "url": "https://rathaus-aachen.de/wp-content/uploads/2013/08/Das-Rathaus_DE_web.pdf"
+      },
+      {
+        "title": "アーヘン観光局｜プリンテンの木型と生地の変遷（PDF 1〜2ページ）（2026年12月15日確認）",
+        "url": "https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Printen.pdf"
+      },
+      {
+        "title": "プリンテン専門店クライン｜焼き上がりと食感（2026年12月15日確認）",
+        "url": "https://printen.de/printen-tipps/"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-21"
     },
-    "image_alt": "アーヘン日帰り旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "アーヘン大聖堂の外観",
+    "image_caption": "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影",
     "travel": {
       "regions": [
         "germany"
@@ -577,7 +753,8 @@
       "image": "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp",
       "image_alt": "アーヘンの旧市街から見上げる大聖堂",
       "image_credit": "J-Connect編集部撮影"
-    }
+    },
+    "image": "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
   },
   {
     "id": "T-THERME",
@@ -593,17 +770,17 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-02-28"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
     "published": true,
     "status": "published",
     "image": "/assets/img/living/germany-therme-spa-guide.webp",
     "title": "ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方",
     "category": "季節・文化",
-    "summary": "ドイツの温泉・テルメ6施設を水着・サウナ・子どもの年齢条件で比較。ケルンとアーヘンの親子3人の入浴・駐車代、NRW4施設のクリスマスイブ・大みそか・元日の営業時間、予約と交通を確認できます。",
+    "summary": "ドイツの温泉・テルメ6施設を水着のルール、子どもの年齢、曜日で比較。温浴とサウナの券種、親子3人の土曜予算、最寄り駅からの行き方、2026〜27年の年末年始の特別営業を案内します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-therme-spa-guide/",
     "tags": [
       "ドイツの温泉",
@@ -613,7 +790,7 @@
       "子連れ",
       "スパ"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "aachen-day-trip",
       "cologne-family-trip",
@@ -670,12 +847,12 @@
         "url": "https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/"
       },
       {
-        "title": "Therme Erding｜家族エリアと予約",
+        "title": "Therme Erding｜家族向けエリアのギフト券",
         "url": "https://shop.therme-erding.de/2-stunden-therme"
       }
     ],
     "image_url": "/assets/img/living/germany-therme-spa-guide.webp",
-    "image_alt": "森に面した温浴プールの湯気と木造のサウナ棟を描いたイメージ",
+    "image_alt": "高い柱に囲まれたアーヘンの温浴プールと雲を映す天井",
     "hero_image": "/assets/img/living/germany-therme-spa-guide.webp"
   },
   {
@@ -689,7 +866,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "ストラスブール",
@@ -741,6 +918,10 @@
       {
         "title": "Batorama：乗船・券売案内",
         "url": "https://www.batorama.com/en/informations/access-and-contact"
+      },
+      {
+        "title": "Visit Strasbourg：天文時計の見学案内（2026年12月15日確認）",
+        "url": "https://www.visitstrasbourg.fr/en/things-to-see-and-do/visiting/places-to-visit/other-places-to-visit/f223007613_the-astronomical-clock-strasbourg/"
       }
     ],
     "disclaimer_type": "tourism",
@@ -769,17 +950,17 @@
   },
   {
     "id": "T005",
-    "title": "ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる",
+    "title": "ライン川の日帰り旅行｜ケルンの河畔とバハラッハの列車・船の選び方",
     "slug": "rhine-river-relax-guide",
     "category": "観光",
-    "summary": "ライン川を、都市の生活、城と通行税、ワイン、文学、世界遺産、現代の水運が重なる文化景観として紹介。一般旅行者向けに区間ごとの魅力を案内します。",
+    "summary": "半日ならケルン旧市街の川辺、一日ならバハラッハへ。RB26と季節運航の船をどう組み合わせるか、帰路の決め方、右岸と左岸で間違いやすい駅名を紹介します。",
     "url": "/germany/ja/living/rhine-river-relax-guide/",
     "markdown_path": "/content/living/rhine-river-relax-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ライン川",
       "散歩",
@@ -800,31 +981,91 @@
     ],
     "official_sources": [
       {
-        "title": "MittelrheinBahn：RB26運行・工事",
+        "title": "ケルン観光局｜フィッシュマルクトの噴水と魚市の歴史",
+        "url": "https://willkommen.koelntourismus.de/sehenswuerdigkeiten/fischweiberbrunnen"
+      },
+      {
+        "title": "ケルン大聖堂｜拝観時間と礼拝",
+        "url": "https://www.koelner-dom.de/besuchen/oeffnungszeiten"
+      },
+      {
+        "title": "ケルン大聖堂｜2026年7月以降の観光入場料",
+        "url": "https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-juli-2026"
+      },
+      {
+        "title": "MittelrheinBahn｜2027年版の往復時刻表（Köln–Mainz）",
         "url": "https://www.mittelrheinbahn.de/de/strecken/linien-fahrplaene"
       },
       {
-        "title": "MittelrheinBahn：チケット",
-        "url": "https://www.mittelrheinbahn.de/en/tickets/tickets"
+        "title": "MittelrheinBahn｜RB26の停車駅と運行変更",
+        "url": "https://www.mittelrheinbahn.de/de/strecken/linien-fahrplaene/linie/rb-26"
       },
       {
-        "title": "MittelrheinBahn：バリアフリー",
+        "title": "MittelrheinBahn｜乗降に介助が必要な場合",
         "url": "https://www.mittelrheinbahn.de/de/tickets/informationen-rund-ums-ticket/barrierefreies-reisen"
       },
       {
-        "title": "KD：時刻表",
+        "title": "バハラッハ市｜旧市街の散策路と城壁",
+        "url": "https://www.bacharach.de/stadtinformationen/stadtrundgang"
+      },
+      {
+        "title": "バハラッハ市｜アルテス・ハウスの建築",
+        "url": "https://www.bacharach.de/stadtinformationen/stadtrundgang/das-alte-haus"
+      },
+      {
+        "title": "バハラッハ市｜シュターレック城の見学範囲",
+        "url": "https://www.bacharach.de/stadtinformationen/stadtrundgang/burg-stahleck"
+      },
+      {
+        "title": "バハラッハ市｜市場の塔とワイン市",
+        "url": "https://www.bacharach.de/a-marktturm"
+      },
+      {
+        "title": "バハラッハ市｜川沿いの国道B9号線の工事",
+        "url": "https://www.bacharach.de/leben/b9"
+      },
+      {
+        "title": "バハラッハ市｜ワインの積み替えと観光の始まり",
+        "url": "https://www.bacharach.de/stadtinformationen/geschichte"
+      },
+      {
+        "title": "ドイツ・ユネスコ委員会｜世界遺産ライン渓谷中流上部",
+        "url": "https://www.unesco.de/staette/oberes-mittelrheintal/"
+      },
+      {
+        "title": "KD｜季節ごとの時刻表",
         "url": "https://www.k-d.com/downloads/"
       },
       {
-        "title": "KD：低水位による運航変更",
-        "url": "https://www.k-d.com/en/2026/07/niedrigwasser/"
+        "title": "KD｜2026〜27年の中部ライン冬季便",
+        "url": "https://www.k-d.com/produkt/winterfahrplan-mittelrhein/"
       },
       {
-        "title": "Romantischer Rhein：谷の公共交通",
+        "title": "KD｜冬季便の運航日情報",
+        "url": "https://www.k-d.com/2026/11/winterfahrplan/"
+      },
+      {
+        "title": "KD｜バハラッハの桟橋と駅",
+        "url": "https://www.k-d.com/anlegestellen/bacharach/"
+      },
+      {
+        "title": "KD｜ザンクト・ゴアールの桟橋と駅",
+        "url": "https://www.k-d.com/anlegestellen/st-goar/"
+      },
+      {
+        "title": "KD｜ザンクト・ゴアールスハウゼンの桟橋と駅",
+        "url": "https://www.k-d.com/anlegestellen/st-goarshausen/"
+      },
+      {
+        "title": "KD｜ビンゲンの桟橋と二つの駅",
+        "url": "https://www.k-d.com/anlegestellen/bingen/"
+      },
+      {
+        "title": "ロマンティッシャー・ライン観光局｜渓谷の公共交通",
         "url": "https://www.romantischer-rhein.de/service/unterwegs-im-tal-oepnv"
       },
       {
-        "title": "Rheinsteig：Siebengebirge区間",
+        "title": "ラインシュタイク｜ジーベンゲビルゲのハイキングコース",
         "url": "https://www.rheinsteig.de/rheinsteig/rheinsteig-etappen/rheinsteig-etappen-siebengebirge"
       }
     ],
@@ -832,10 +1073,10 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-04-02"
     },
-    "image_caption": "画像：J-Connect編集部。ライン川中流域の文化景観を題材にしたAI生成の編集イメージ。特定の城や町の実景ではありません。",
+    "image_caption": "ライン川の岸辺とぶどう畑（2024年撮影）｜J-Connect編集部撮影",
     "travel": {
       "regions": [
         "germany"
@@ -848,26 +1089,27 @@
         "day"
       ],
       "order": 4,
-      "image": "/assets/img/living/rhine-river-relax-guide-cover-v2.webp",
-      "image_alt": "ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）",
-      "image_credit": "AI生成イメージ"
+      "image": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp",
+      "image_alt": "ライン川沿いに連なるぶどう畑の斜面",
+      "image_credit": "J-Connect編集部撮影"
     },
-    "image_url": "/assets/img/living/rhine-river-relax-guide-cover-v2.webp",
-    "image_alt": "ライン川、古城、ぶどう畑、川辺の町をイメージした明るい風景（AI生成イメージ）"
+    "image_url": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp",
+    "image_alt": "ライン川沿いに連なるぶどう畑の斜面",
+    "image": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
   },
   {
     "id": "T006",
     "title": "ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場",
     "slug": "nrw-nature-relax-guide",
     "category": "観光",
-    "summary": "州内の公園、人工湖、国立公園、文化的な森、奇岩を、景観が生まれた歴史とともに紹介。自然を消費せず、地域との関係を味わう日帰りガイドです。",
+    "summary": "庭園を一周する1.3kmの道から、砂岩の塔を足元から見上げる散歩まで。NRWの自然散策先5か所を歩く距離、路面、入口、休憩場所で比べます。",
     "url": "/germany/ja/living/nrw-nature-relax-guide/",
     "markdown_path": "/content/living/nrw-nature-relax-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "NRW",
       "自然",
@@ -884,35 +1126,107 @@
     "related_articles": [
       "rhine-river-relax-guide",
       "duesseldorf-family-trip",
-      "aachen-day-trip"
+      "germany-wild-birds-guide"
     ],
     "official_sources": [
       {
-        "title": "Grugapark Essen：来園案内",
-        "url": "https://grugapark.de/besuchen/besuchen_1.de.html"
+        "title": "グルーガ公園｜植物園の周回路、路面と勾配",
+        "url": "https://grugapark.de/besuchen/barrierefreiheit/barrierefreier_rundweg.de.html"
       },
       {
-        "title": "Grugapark Essen：バリアフリー",
+        "title": "グルーガ公園｜入口の所在地と交通",
+        "url": "https://grugapark.de/besuchen/grugapark_eingaenge/grugapark_eingaenge.de.html"
+      },
+      {
+        "title": "グルーガ公園｜段差を避けるアクセス",
         "url": "https://grugapark.de/besuchen/barrierefreiheit/barrierefreiheit_2.de.html"
       },
       {
-        "title": "Stadt Köln：Fühlinger See FAQ",
+        "title": "グルーガ公園｜園芸展と公園の歴史",
+        "url": "https://grugapark.de/erleben/fuer_kunst__und_kulturinteressierte/geschichtlicher_ueberblick.de.html"
+      },
+      {
+        "title": "エッセン市｜2026年11月からの冬料金と休止施設",
+        "url": "https://www.essen.de/meldungen/pressemeldung_1607489.de.html"
+      },
+      {
+        "title": "グルーガ公園｜開園時間と入口閉鎖",
+        "url": "https://grugapark.de/besuchen/oeffnungszeiten_1/oeffnungszeiten_2.de.html"
+      },
+      {
+        "title": "グルーガ公園｜トイレの場所と利用時間",
+        "url": "https://grugapark.de/besuchen/oeffentliche_toiletten_1/toilettenanlagen.de.html"
+      },
+      {
+        "title": "ケルン市｜フューリンガー湖の成り立ちとアクセス",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/fuehlinger-see"
+      },
+      {
+        "title": "ケルン市｜水上競技場、施設と利用条件",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/sportstadt/sport-und-erholungsanlage-fuehlinger-see"
+      },
+      {
+        "title": "ケルン市｜各湖と遊泳区域の配置図（PDF）",
+        "url": "https://www.stadt-koeln.de/mediaasset/content/pdf52/fu%CC%88hlinger_see_gela%CC%88ndeplan_2024.pdf"
+      },
+      {
+        "title": "ケルン市｜遊泳場所と競技水路の制限",
         "url": "https://www.stadt-koeln.de/artikel/69905/index.html"
       },
       {
-        "title": "Nationalpark Eifel：Wilder Kermeter",
-        "url": "https://www.nationalpark-eifel.de/gs/nationalpark-erleben/barrierefrei-unterwegs/"
+        "title": "アイフェル国立公園｜ケルメーターの休憩場所とバス",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/"
       },
       {
-        "title": "Nationalpark Eifel：公共交通アクセス",
-        "url": "https://www.nationalpark-eifel.de/en/arrival-accommodation/bus-train-or-car/"
+        "title": "アイフェル国立公園｜ヴィルダー・ヴェークの木道と風倒木",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/der-wilde-weg/"
       },
       {
-        "title": "Naturpark Hohe Mark：公式サイト",
-        "url": "https://naturpark-hohe-mark.de/"
+        "title": "Reisen für Alle｜観察路とトイレの実測調査（2018年、PDF）",
+        "url": "https://www.nationalpark-eifel.de/cache/dl-Informationen-zur-Barrierefreiheit-Der-Wilde-Weg--2a3e2f0f7dffab774588970084237d60.pdf"
       },
       {
-        "title": "Externsteine：見学案内",
+        "title": "アイフェル国立公園｜ヒルシュライまでの距離と勾配",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/wilder-kermeter/"
+      },
+      {
+        "title": "アイフェル国立公園｜遊歩道の閉鎖など最新情報",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/aktuelles/"
+      },
+      {
+        "title": "ホーエ・マルク自然公園｜ユフター・マルクの周回路と駐車場",
+        "url": "https://naturpark-hohe-mark.de/ziel/barrierefreier-rundweg-uefter-mark/"
+      },
+      {
+        "title": "ルール地域連合｜ユフター・マルクの森林管理",
+        "url": "https://www.rvr.ruhr/themen/oekologie-umwelt/waelder-des-rvr/orte-detailansicht-waldgebiete/news/uefter-mark-kreis-wesel-1/"
+      },
+      {
+        "title": "ルール地域連合｜森に点在する草地の保全",
+        "url": "https://www.rvr.ruhr/themen/oekologie-umwelt/gruene-infrastruktur/projektdatenbank/detailpage/uefter-mark-offenlandkonzept/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜砂岩層の成り立ち",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/geologische-urgeschichte/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜十字架降下の浮彫",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/kreuzabnahmerelief/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜ナチ時代の発掘と現地規則",
+        "url": "https://www.externsteine-info.de/tickets-und-anreise/hausordnung/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜地上の道と階段、車いす対応トイレ",
+        "url": "https://www.externsteine-info.de/tickets-und-anreise/barrierefrei/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜バスと駐車場の目的地",
+        "url": "https://www.externsteine-info.de/tickets-und-anreise/anreise-und-parken/"
+      },
+      {
+        "title": "エクステルンシュタイネ｜岩上見学、冬休みと料金",
         "url": "https://www.externsteine-info.de/tickets-und-anreise/tickets/"
       }
     ],
@@ -920,10 +1234,10 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-30"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-04"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "アイフェル国立公園、ケルメーターの森を通る道（2019年9月撮影）",
     "travel": {
       "regions": [
         "germany"
@@ -935,7 +1249,10 @@
       "durations": [
         "day"
       ]
-    }
+    },
+    "image": "/assets/img/living/nrw-nature-relax-guide.webp",
+    "image_alt": "緑の枝が道を覆い、斜面を縫って続くアイフェル国立公園の林道",
+    "image_credit": "Leonhard Lenz / Wikimedia Commons / CC0"
   },
   {
     "id": "T007",
@@ -948,8 +1265,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "子連れ",
       "デュッセルドルフ",
@@ -970,27 +1287,47 @@
     ],
     "official_sources": [
       {
-        "title": "Düsseldorf市：Nordpark",
+        "title": "デュッセルドルフ市｜北公園の水景と遊び場",
         "url": "https://www.duesseldorf.de/stadtgruen/park/nordpark"
       },
       {
-        "title": "Düsseldorf市：日本庭園",
+        "title": "市の園内案内図（PDF）",
+        "url": "https://www.duesseldorf.de/fileadmin/Amt68/gartenamt/pdf/parks/nordpark_orientierung.pdf"
+      },
+      {
+        "title": "デュッセルドルフ市｜1937年の博覧会と北公園の歴史",
+        "url": "https://www.duesseldorf.de/stadtgruen/park/nordpark/reichsausstellung"
+      },
+      {
+        "title": "デュッセルドルフ市｜日本庭園の設計と寄贈の経緯",
         "url": "https://www.duesseldorf.de/stadtgruen/park/nordpark/japanischer-garten"
       },
       {
-        "title": "Aquazoo：来館案内",
-        "url": "https://www.duesseldorf.de/int/aquazoo-loebbecke-museum/plan-your-visit"
+        "title": "アクアズー公式｜開館日・入館枠・料金・設備",
+        "url": "https://aquazoo-duesseldorf.de/besuchen"
       },
       {
-        "title": "Düsseldorf市：水遊び場",
-        "url": "https://www.duesseldorf.de/stadtgruen/spielplaetze/wasserspielplaetze"
+        "title": "デュッセルドルフ市｜2026年7月の料金改定と任意の寄付",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/moderate-preisanpassung-und-neue-angebote-im-aquazoo-loebbecke-museum"
       },
       {
-        "title": "Rheinbahn：バリアフリー",
+        "title": "アクアズー公式｜常設展と360度ツアー",
+        "url": "https://aquazoo-duesseldorf.de/ausstellungen"
+      },
+      {
+        "title": "アクアズーの館内図（PDF）",
+        "url": "https://aquazoo-duesseldorf.de/media/2026/7/31/92c9841f-f285-4249-86f5-1de93f3ada4a/rundgang-aquazoo-infos.pdf"
+      },
+      {
+        "title": "アクアズー公式｜館内規則（PDF）",
+        "url": "https://aquazoo-duesseldorf.de/media/download/521"
+      },
+      {
+        "title": "ラインバーン｜段差のない乗降と駅の設備",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
       },
       {
-        "title": "Rheinbahn：路線図",
+        "title": "ラインバーン｜路線図",
         "url": "https://www.rheinbahn.de/fahren/verbindungen/netzplaene"
       }
     ],
@@ -998,8 +1335,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-01"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -1020,14 +1357,14 @@
     "title": "子連れケルン｜ライン公園と屋内施設で街を楽しむ",
     "slug": "cologne-family-trip",
     "category": "観光",
-    "summary": "子どもとケルンを訪れる家庭向けに、ライン公園、動物園、市立博物館を遊びと文化の両面から紹介。年齢や天候に合う一日の考え方を案内します。",
+    "summary": "子連れでケルンへ。ライン公園の遊び場、動物園の餌やり、市立博物館の街の模型を、中央駅からの行き方、料金、雨天時の切り替え方で比べます。",
     "url": "/germany/ja/living/cologne-family-trip/",
     "markdown_path": "/content/living/cologne-family-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "子連れ",
       "ケルン",
@@ -1048,38 +1385,74 @@
     ],
     "official_sources": [
       {
-        "title": "Stadt Köln：Rheinpark",
-        "url": "https://www.stadt-koeln.de/artikel/05321/index.html"
+        "title": "ケルン市｜ライン公園の遊び場と歴史（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/rheinpark"
       },
       {
-        "title": "Stadt Köln：公共トイレ",
+        "title": "ケルン市｜ライン公園への行き方と利用条件（2026年12月15日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/adresse-erreichbarkeit-rheinpark"
+      },
+      {
+        "title": "ケルン市｜公共トイレの場所と利用時間（2026年12月15日確認）",
         "url": "https://www.stadt-koeln.de/artikel/01841/index.html"
       },
       {
-        "title": "Kölner Zoo：来園案内",
-        "url": "https://koelnerzoo.de/besuch"
+        "title": "ケルン交通局｜150番バスの停留所（2026年12月15日確認）",
+        "url": "https://www.kvb.koeln/haltestellen/showline/51/150/"
       },
       {
-        "title": "Kölner Seilbahn：運行案内",
+        "title": "ケルン交通局｜段差を避ける路線図とエレベーターの稼働状況（2026年12月15日確認）",
+        "url": "https://www.kvb.koeln/service/barrierefreiheit.html"
+      },
+      {
+        "title": "ケルンのロープウェイ｜運行案内（2026年12月15日確認）",
         "url": "https://www.koelner-seilbahn.de/fahrten.html"
       },
       {
-        "title": "Kölnisches Stadtmuseum：見学案内",
-        "url": "https://museenkoeln.de/portal/Die-neue-Dauerausstellung-ndash-KoeLN-NEU-ERZaeHLT"
+        "title": "ケルン動物園｜開園時間・入園料・餌やり・アクセス（2026年12月15日確認）",
+        "url": "https://koelnerzoo.de/besuch/"
       },
       {
-        "title": "KVB：バリアフリー",
-        "url": "https://www.kvb.koeln/service/barrierefreiheit.html"
+        "title": "ケルン動物園｜オンライン変動料金の仕組み（2026年12月15日確認）",
+        "url": "https://koelnerzoo.de/article/eintrittspreise/"
+      },
+      {
+        "title": "ケルン動物園｜園内規則・ベビーカー（PDF）（2026年12月15日確認）",
+        "url": "https://www.koelnerzoo.de/images/pdf/zoo-ordnung.pdf"
+      },
+      {
+        "title": "ケルン動物園｜開園の歴史と動物の展示施設（PDF）（2026年12月15日確認）",
+        "url": "https://koelnerzoo.de/images/pdf/pressemappe/Faktenblatt_Website_neu.pdf"
+      },
+      {
+        "title": "ケルン市立博物館｜開館時間と冬の休館日（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/besuchen/oeffnungszeiten/"
+      },
+      {
+        "title": "ケルン市立博物館｜チケットと来館者入口（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/besuchen/tickets-anfahrt/"
+      },
+      {
+        "title": "ケルン市立博物館｜常設展示の見どころと所要時間（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/ausstellung/dauerausstellung/"
+      },
+      {
+        "title": "ケルン市立博物館｜入口・エレベーター・トイレ（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/besuchen/museum-fur-alle/"
+      },
+      {
+        "title": "ケルン市立博物館｜旧洋品店から博物館へ（2026年12月15日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/ausstellung/neuer-standort/"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-18"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "ケルンのライン公園の芝生と園路、対岸の大聖堂（2006年撮影）",
     "travel": {
       "regions": [
         "germany"
@@ -1091,7 +1464,10 @@
       "durations": [
         "day"
       ]
-    }
+    },
+    "image": "/assets/img/living/cologne-family-trip.webp",
+    "image_alt": "ケルンのライン公園の芝生と園路、対岸の大聖堂（2006年撮影）",
+    "image_credit": "Elke Wetzig (elya) / Wikimedia Commons / CC BY-SA 3.0"
   },
   {
     "id": "T009",
@@ -1104,7 +1480,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "アムステルダム",
@@ -1180,14 +1556,14 @@
     "title": "ハンブルク1泊2日｜港・倉庫街・公共交通の船で水都を知る",
     "slug": "hamburg-weekend-trip",
     "category": "観光",
-    "summary": "ハンブルクを、ハンザ交易、港湾労働、倉庫街、現代建築、市民の水辺から読む週末ガイド。エルベ川と運河が街を変えてきた歴史をたどります。",
+    "summary": "1日目は内アルスター湖から市庁舎、倉庫街、エルプフィルハーモニーへ。2日目は公共フェリー62番と倉庫街博物館のどちらかを選び、午後はザンクト・パウリで港を見渡します。展望フロアの新料金と船の乗り場も紹介します。",
     "url": "/germany/ja/living/hamburg-weekend-trip/",
     "markdown_path": "/content/living/hamburg-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ハンブルク",
       "週末旅行",
@@ -1203,38 +1579,126 @@
     "related_articles": [
       "bremen-weekend-trip",
       "cologne-city-guide",
-      "advent-wreath-calendar-origin"
+      "germany-train-travel-guide"
     ],
     "official_sources": [
       {
-        "title": "Hamburg Tourismus",
-        "url": "https://www.hamburg-travel.com/"
+        "title": "ハンブルク市｜中央駅の構造と駅のホール（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/getting-here/stations-22580"
       },
       {
-        "title": "HVV",
-        "url": "https://www.hvv.de/en/"
+        "title": "ハンブルク市｜中央駅から旧市街への歩行者通り（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/shopping/destinations/spitalerstrasse-19340"
       },
       {
-        "title": "Elbphilharmonie visitor information",
-        "url": "https://www.elbphilharmonie.de/en/visit"
+        "title": "ハンブルク市｜内アルスター湖畔のユングフェルンシュティーク（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/shopping/destinations/jungfernstieg-19334"
       },
       {
-        "title": "Speicherstadt UNESCO Site",
+        "title": "ハンブルク市｜市庁舎の再建と中庭（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/sights/history-heritage/city-hall-18802"
+      },
+      {
+        "title": "ハンブルク市｜市庁舎の窓の上に並ぶ職人の像（英語版PDF 21〜22ページ）（2026年12月15日確認）",
+        "url": "https://www.hamburg.de/resource/blob/146334/d53480cc8a11ead68d637610eceed305/hamburgerrathaus-english-230613-web-einzelseiten-data.pdf"
+      },
+      {
+        "title": "ハンブルク市｜市庁舎からダイヒ通りへ歩く（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/hamburg-by/old-town-route-22742"
+      },
+      {
+        "title": "ハンブルク市｜倉庫街の建設と世界遺産登録（2026年12月15日確認）",
         "url": "https://www.hamburg.com/visitors/sights/architecture/speicherstadt-19324"
       },
       {
-        "title": "Landungsbrücken Piers",
+        "title": "ハンブルク歴史博物館財団｜倉庫の巻き上げ機とコーヒーの取引（2026年12月15日確認）",
+        "url": "https://www.shmh.de/journal-logistikzentrum-speicherstadt-handel-und-warenverkehr/"
+      },
+      {
+        "title": "ハンブルク歴史博物館財団｜港ではしけが果たした役割（2026年12月15日確認）",
+        "url": "https://www.shmh.de/journal-damals-im-hafen-die-schuten/"
+      },
+      {
+        "title": "ハンブルク大学｜倉庫街に運び込まれた植民地産品と砂糖の交易（2026年12月15日確認）",
+        "url": "https://kolonialismus.blogs.uni-hamburg.de/2017/10/06/hamburg-und-das-deutsche-kolonialreich/"
+      },
+      {
+        "title": "倉庫街博物館｜常設展、倉庫の仕事と立ち退きの歴史（2026年12月15日確認）",
+        "url": "https://www.shmh.de/ausstellungen/staendige-ausstellungen-speicherstadtmuseum/"
+      },
+      {
+        "title": "倉庫街博物館｜入館料、季節別開館時間、交通（2026年12月15日確認）",
+        "url": "https://www.shmh.de/speicherstadtmuseum/speicherstadtmuseum-besuchen/"
+      },
+      {
+        "title": "ハンブルク市｜ザントーアハーフェンに係留された歴史的な船（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/museums/sandtorhafen-21476"
+      },
+      {
+        "title": "ハーフェンシティ開発会社｜水辺の遊歩道と高い基壇（2026年12月15日確認）",
+        "url": "https://www.hafencity.com/en/urban-development/infrastructure"
+      },
+      {
+        "title": "エルプフィルハーモニー｜設計者が解説する旧倉庫の構造（PDF 2ページ）（2026年12月15日確認）",
+        "url": "https://www.elbphilharmonie.de/media/filer_public/ef/c1/efc1de7d-7694-48f7-ad00-f462ada76035/12_project_description_hdm.pdf"
+      },
+      {
+        "title": "エルプフィルハーモニー｜プラザの料金、年末の開場時間と公演券（2026年12月15日確認）",
+        "url": "https://www.elbphilharmonie.de/en/plaza"
+      },
+      {
+        "title": "エルプフィルハーモニー｜2026年10月5日以降のプラザ入場券（2026年12月15日確認）",
+        "url": "https://www.elbphilharmonie.de/en/plaza-tickets"
+      },
+      {
+        "title": "エルプフィルハーモニー｜ホール見学とプラザ見学の違い、集合場所（2026年12月15日確認）",
+        "url": "https://www.elbphilharmonie.de/en/tours"
+      },
+      {
+        "title": "ハンブルク市｜船着き場の水位計と公共フェリー（2026年12月15日確認）",
         "url": "https://www.hamburg.com/visitors/sights/architecture/landungsbruecken-19332"
+      },
+      {
+        "title": "HADAG｜62番の乗り場と停留所（2026年12月15日確認）",
+        "url": "https://www.hadag.de/de/linien/62/"
+      },
+      {
+        "title": "HADAG｜有効な乗車券、乗降の順番、潮位による傾斜（2026年12月15日確認）",
+        "url": "https://www.hadag.de/de/faq/"
+      },
+      {
+        "title": "HADAG｜冬ダイヤと運航変更（2026年12月15日確認）",
+        "url": "https://hadag.de/de/aktuelles/"
+      },
+      {
+        "title": "ハンブルク運輸連合（hvv）｜片道券、1日券、グループ券（2026年12月15日確認）",
+        "url": "https://www.hvv.de/en/tickets/single-day-tickets"
+      },
+      {
+        "title": "ハンブルク観光局｜フェリーから見える造船所と船着き場（2026年12月15日確認）",
+        "url": "https://www.hamburg-tourism.de/sehen-erleben/hamburg-maritim/hafenfaehren-in-hamburg/"
+      },
+      {
+        "title": "ハンブルク市｜エーフェルゲンネの保存船（2026年12月15日確認）",
+        "url": "https://www.hamburg.com/visitors/museums/oevelgoenne-21474"
+      },
+      {
+        "title": "港湾物流会社HHLA｜ブルヒャルトカイのコンテナ荷役と鉄道輸送（2026年12月15日確認）",
+        "url": "https://hhla.de/the-power-of-networks/automatisierung/ctb-hamburg-container-terminal-burchardkai"
+      },
+      {
+        "title": "ハンブルク市｜パーク・フィクションの住民参加と公園の設計（2026年12月15日確認）",
+        "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/parkanlagen/park-fiction-278948"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "シュパイヒャーシュタットの夕暮れ。運河に面した倉庫の上階まで、かつて船から荷物を吊り上げました（2014年撮影）。",
     "travel": {
       "regions": [
         "germany"
@@ -1245,21 +1709,24 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_credit": "Tony Webster / Wikimedia Commons / CC BY 2.0",
+    "image": "/assets/img/living/hamburg-weekend-trip.webp",
+    "image_alt": "ハンブルクの赤れんがの倉庫の間を流れる運河に夕日が映る"
   },
   {
     "id": "T011",
     "title": "ベルリン1泊2日｜分断と再統一、現代文化を歩いて知る",
     "slug": "berlin-weekend-trip",
     "category": "観光",
-    "summary": "ベルリンを、帝国、独裁、分断、再統一の記憶が重なる都市として紹介。記念碑、博物館、旧東西の街並みから、歴史との向き合い方を考える週末旅行です。",
+    "summary": "ベルリン中央駅から国会議事堂、ブランデンブルク門、追悼記念碑を経て博物館島へ。2日目はベルナウアー通りの住宅跡、壁画、クロイツベルクの市場から選びます。国会の新しい見学者入口と年末年始の休館日も紹介します。",
     "url": "/germany/ja/living/berlin-weekend-trip/",
     "markdown_path": "/content/living/berlin-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ベルリン",
       "週末旅行",
@@ -1274,52 +1741,173 @@
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/living/berlin-weekend-trip/",
     "related_articles": [
-      "munich-weekend-trip",
+      "berlin-wall-history",
       "hamburg-weekend-trip",
-      "berlin-wall-history"
+      "munich-weekend-trip"
     ],
     "official_sources": [
       {
-        "title": "BVG：運賃ゾーン",
-        "url": "https://www.bvg.de/en/subscriptions-and-tickets/tariff-zones-and-information"
+        "title": "ベルリン観光局｜中央駅の構造と政府地区（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/berlin-central-station"
       },
       {
-        "title": "BVG：観光客向け交通とBER",
-        "url": "https://www.bvg.de/en/tourists/transportation-tariff-zones"
+        "title": "ベルリン州｜中央駅南側の広場と歩道橋（都市計画資料、PDF）（2026年12月15日確認）",
+        "url": "https://www.berlin.de/sen/stadtentwicklung/_assets/planung/bebauungsplanverfahren/06_ii-201da_aenderungen_planzeichnung.pdf?ts=1752674585"
       },
       {
-        "title": "BVG：運休・エレベーター情報",
-        "url": "https://www.bvg.de/en/connections/traffic-news"
-      },
-      {
-        "title": "German Bundestag：Reichstagドーム予約",
+        "title": "ドイツ連邦議会｜ドームの登録・当日枠・閉鎖予定（2026年12月15日確認）",
         "url": "https://www.bundestag.de/en/visittheBundestag/dome/registration-245686"
       },
       {
-        "title": "Pergamonmuseum：改修と再開予定",
+        "title": "ドイツ連邦議会｜2026年11月30日からの新しい見学者入口と本人確認書類（2026年12月15日確認）",
+        "url": "https://www.bundestag.de/besuche/hinweise/aktuelles-1058424"
+      },
+      {
+        "title": "ドイツ連邦議会｜国会議事堂の建築と改修（2026年12月15日確認）",
+        "url": "https://www.bundestag.de/besuche/architektur/reichstag/geschichte"
+      },
+      {
+        "title": "ドイツ連邦議会｜議会地区を分断した壁（2026年12月15日確認）",
+        "url": "https://www.bundestag.de/besuche/architektur/reichstag/geschichte/symbol-246952"
+      },
+      {
+        "title": "ドイツ連邦議会調査局｜1990年10月3日の再統一と翌日の議会（PDF、56ページ）（2026年12月15日確認）",
+        "url": "https://www.bundestag.de/resource/blob/356574/0b87de4c6228ce5b44873ad4fc93be20/Historische-Jahres-und-Gedenktage-Auswahl-fuer-das-Jahr-2015.pdf#page=56"
+      },
+      {
+        "title": "ベルリン観光局｜ブランデンブルク門と1989年12月22日の開通（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/brandenburg-gate"
+      },
+      {
+        "title": "ベルリン観光局｜1989年11月9日の国境開放（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/berlin-wall"
+      },
+      {
+        "title": "追悼記念碑財団｜屋外と地下展示の開館日・見学時間・推奨年齢（2026年12月15日確認）",
+        "url": "https://www.stiftung-denkmal.de/en/memorials/memorial-to-the-murdered-jews-of-europe/"
+      },
+      {
+        "title": "追悼記念碑財団｜地下の「家族の部屋」と15家族の記録（PDF）（2026年12月15日確認）",
+        "url": "https://www.stiftung-denkmal.de/wp-content/uploads/StiftDenk_Holo_DE_Web.pdf"
+      },
+      {
+        "title": "ベルリン観光局｜ウンター・デン・リンデンの長さと沿道（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/unter-den-linden"
+      },
+      {
+        "title": "ベルリン観光局｜ベーベル広場と1933年の焚書（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/bebelplatz"
+      },
+      {
+        "title": "ベルリン国立博物館群｜新博物館の開館時間と入口（2026年12月15日確認）",
+        "url": "https://www.smb.museum/en/museums-institutions/neues-museum/plan-your-visit/"
+      },
+      {
+        "title": "ベルリン国立博物館群｜新博物館の入館料と日付指定券（2026年12月15日確認）",
+        "url": "https://www.smb.museum/en/museums-institutions/neues-museum/plan-your-visit/prices-tickets/"
+      },
+      {
+        "title": "ベルリン国立博物館群｜年末年始の特別開館（2026年12月15日確認）",
+        "url": "https://www.smb.museum/en/museums-institutions/neues-museum/plan-your-visit/special-opening-hours-during-public-holidays/"
+      },
+      {
+        "title": "ベルリン国立博物館群｜新博物館の戦災と修復（2026年12月15日確認）",
+        "url": "https://www.smb.museum/en/museums-institutions/neues-museum/about-us/profile/"
+      },
+      {
+        "title": "エジプト博物館・パピルスコレクション｜ネフェルティティの展示室と撮影規則（2026年12月15日確認）",
+        "url": "https://www.smb.museum/museen-einrichtungen/aegyptisches-museum-und-papyrussammlung/sammeln-forschen/bueste-der-nofretete/die-praesentation/"
+      },
+      {
+        "title": "ベルリン国立博物館群｜ペルガモン博物館の部分再開予定（2026年12月15日確認）",
         "url": "https://www.smb.museum/en/museums-institutions/pergamonmuseum/plan-your-visit/"
       },
       {
-        "title": "Staatliche Museen zu Berlin：チケット",
-        "url": "https://www.smb.museum/en/plan-your-visit/prices-tickets/"
+        "title": "ベルリンの壁財団｜記念施設の開館・交通・車いすでの見学（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/information"
       },
       {
-        "title": "Berlin.de：環境ゾーン",
-        "url": "https://www.berlin.de/en/tourism/travel-information/1760452-2862820-environmental-zone.en.html"
+        "title": "ベルリンの壁財団｜北駅の幽霊駅展（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/exhibitions/border-stations-and-ghost-stations-divided-berlin"
+      },
+      {
+        "title": "ベルリンの壁財団｜ベルナウアー通りの住宅と住民（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/historical-site/bernauer-strasse"
+      },
+      {
+        "title": "ベルリンの壁財団｜ベルナウアー通りの屋外展示（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/exhibitions/outdoor-exhibition"
+      },
+      {
+        "title": "ベルリンの壁財団｜1966年のアッカー通りとの交差点の写真（F-030994）（2026年12月15日確認）",
+        "url": "https://www.mauer-fotos.de/fotos/f-030994/"
+      },
+      {
+        "title": "ベルリンの壁財団｜イーストサイド・ギャラリーの制作と修復（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/east-side-gallery/historical-site/open-air-gallery"
+      },
+      {
+        "title": "ベルリンの壁財団｜壁画区間の行き方と案内所の休業日（2026年12月15日確認）",
+        "url": "https://www.stiftung-berliner-mauer.de/en/east-side-gallery/visit/map-information"
+      },
+      {
+        "title": "ベルリン観光局｜オーバーバウム橋と国境（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/oberbaumbrucke"
+      },
+      {
+        "title": "ベルリン観光局｜クロイツベルクの屋内市場の再開（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/de/markthalle-neun"
+      },
+      {
+        "title": "マルクトハレ・ノイン｜市場の予定と最寄り駅（2026年12月15日確認）",
+        "url": "https://markthalleneun.de/"
+      },
+      {
+        "title": "ベルリン観光局｜カイザー・ヴィルヘルム記念教会の旧塔保存（2026年12月15日確認）",
+        "url": "https://www.visitberlin.de/en/kaiser-wilhelm-memorial-church"
+      },
+      {
+        "title": "ベルリン市交通局（BVG）｜路面電車M10の停留所と運行情報（2026年12月15日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/m10"
+      },
+      {
+        "title": "BVG｜地下鉄U5の停車駅（2026年12月15日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/u5"
+      },
+      {
+        "title": "BVG｜地下鉄U1の停車駅（2026年12月15日確認）",
+        "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/u1"
+      },
+      {
+        "title": "ベルリンSバーン｜2026年12月13日からのS3時刻表（PDF）（2026年12月15日確認）",
+        "url": "https://sbahn.berlin/fileadmin/user_upload/Linien/Regelfahrplaene/Neue_Fahrplaene/S_S3_13.12.2026.pdf"
+      },
+      {
+        "title": "BVG｜運賃区域とベルリン・ブランデンブルク空港（2026年12月15日確認）",
+        "url": "https://www.bvg.de/en/subscriptions-and-tickets/tariff-zones-and-information"
+      },
+      {
+        "title": "BVG｜片道券の料金と有効時間（2026年12月15日確認）",
+        "url": "https://www.bvg.de/en/subscriptions-and-tickets/all-tickets/single-tickets/single-ticket"
+      },
+      {
+        "title": "BVG｜24時間券の料金と同伴できる子ども（2026年12月15日確認）",
+        "url": "https://www.bvg.de/en/subscriptions-and-tickets/all-tickets/24h-tickets/24h-ticket"
+      },
+      {
+        "title": "BVG｜運行変更とエレベーターの稼働状況（2026年12月15日確認）",
+        "url": "https://www.bvg.de/en/connections/traffic-news"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-30"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "hero_image": "/assets/images/living/berlin-weekend-route.svg",
-    "hero_image_alt": "Berlin HbfからMitte主要スポットを回る週末旅行ルート図",
-    "hero_image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
-    "image_alt": "ベルリン週末旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "共和国広場から国会議事堂の石の正面とガラスのドームを望む",
+    "image_caption": "国会議事堂を西から見たところ。石柱の上にガラスのドームが重なります。写真は見学者入口の移転前の2021年撮影です。",
     "travel": {
       "regions": [
         "germany"
@@ -1330,21 +1918,23 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_credit": "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0",
+    "image": "/assets/img/living/berlin-weekend-trip.webp"
   },
   {
     "id": "T012",
     "title": "ブレーメン週末旅行｜ハンザ都市の歴史とシュノーア地区を歩く",
     "slug": "bremen-weekend-trip",
     "category": "観光",
-    "summary": "ブレーメンを、自治都市、ハンザ交易、童話、表現主義建築、港の記憶から読む週末ガイド。小さな旧市街に重なる市民文化を歩いて味わいます。",
+    "summary": "ブレーメン中央駅から市庁舎と音楽隊の像、磁器の鐘が鳴るベットヒャー通りを抜けて川へ。翌日はシュノーアの小さな家々を訪ね、美術館か海外博物館を選びます。市場広場と路地を半日で歩く短縮案も紹介します。",
     "url": "/germany/ja/living/bremen-weekend-trip/",
     "markdown_path": "/content/living/bremen-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-22",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ブレーメン",
       "週末旅行",
@@ -1360,58 +1950,126 @@
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-city-guide",
-      "nrw-nature-relax-guide"
+      "germany-train-travel-guide"
     ],
     "official_sources": [
       {
-        "title": "Bremen Tourism",
-        "url": "https://www.bremen.eu/tourism"
+        "title": "ブレーメン州経済当局｜中央駅と旧市街を結ぶ道（中心市街地計画、PDF）（2026年12月15日確認）",
+        "url": "https://www.wirtschaft.bremen.de/sixcms/media.php/13/Bremer_Innenstadtkonzept_2025.pdf"
       },
       {
-        "title": "BSAG",
-        "url": "https://www.bsag.de/"
+        "title": "ブレーメン市｜城壁跡の公園ヴァルアンラーゲン（2026年12月15日確認）",
+        "url": "https://www.bremen.de/leben-in-bremen/parks-in-bremen/die-wallanlagen"
       },
       {
-        "title": "Bremen Town Hall and Roland",
+        "title": "ブレーメン市｜旧市街の歩行者通り（2026年12月15日確認）",
+        "url": "https://www.bremen.de/leben-in-bremen/shopping/shopping-innenstadt"
+      },
+      {
+        "title": "ブレーメンの交通事業者BSAG｜停留所から経路を検索（2026年12月15日確認）",
+        "url": "https://www.bsag.de/fahrplan/fahrplaner"
+      },
+      {
+        "title": "ブレーメン観光局｜市場広場と周辺の建物（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/market-square"
+      },
+      {
+        "title": "ブレーメン観光局｜世界遺産の市庁舎とローラント像（2026年12月15日確認）",
         "url": "https://www.bremen.eu/tourism/sights/world-heritage-town-hall-and-roland"
       },
       {
-        "title": "Schnoor Quarter",
-        "url": "https://www.bremen.eu/tourism/sights/schnoor-quarter"
+        "title": "ブレーメン市庁舎｜二つの広間の寸法と正面の改築（2026年12月15日確認）",
+        "url": "https://www.rathaus.bremen.de/geschichte-architektur-3127"
       },
       {
-        "title": "Accessible Bremen",
-        "url": "https://www.bremen.eu/tourism/activities/accessibility-in-bremen"
+        "title": "ブレーメン市庁舎｜正面に並ぶ皇帝と選帝侯（2026年12月15日確認）",
+        "url": "https://www.rathaus.bremen.de/der-kaiser-und-die-kurfuersten-2090"
       },
       {
-        "title": "Böttcherstraße",
+        "title": "ブレーメン観光局｜旧市街の音声ガイドと全文、シュノーアは第11地点（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/activities/audio-guides/free-audioguide-historic-city-centre"
+      },
+      {
+        "title": "ブレーメン観光局｜商人の会館シュッティング（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/sch%C3%BCtting"
+      },
+      {
+        "title": "ブレーメン観光局｜ローラント像の歴史（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/roland-statue"
+      },
+      {
+        "title": "ブレーメン観光局｜音楽隊の像の位置と作者（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/bremen-town-musicians"
+      },
+      {
+        "title": "ブレーメン市｜グリム童話「ブレーメンの音楽隊」（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tale-of-the-bremen-town-musicians"
+      },
+      {
+        "title": "ブレーメン観光局｜市庁舎の英語ツアーの予約・料金・持ち物（2026年12月15日確認）",
+        "url": "https://tourism.bremen.eu/bremen/experience/detail/tickets-tours-Guided-tour-of-town-hall-engl-Bremen-DEU99999990083824263"
+      },
+      {
+        "title": "ブレーメン観光局｜ベットヒャー通りの建築と季節ごとの演奏時刻（2026年12月15日確認）",
         "url": "https://www.bremen.eu/tourism/sights/boettcherstrasse"
       },
       {
-        "title": "Schlachte Embankment",
+        "title": "ベットヒャー通り運営団体｜鐘の演奏案内（2026年12月15日確認）",
+        "url": "https://boettcherstrasse.de/"
+      },
+      {
+        "title": "ブレーメン観光局｜旧港の歴史と川辺へ下りる道（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/activities/walking-and-hiking/buildings-tell-history"
+      },
+      {
+        "title": "ブレーメン観光局｜シュラハテの遊歩道（2026年12月15日確認）",
         "url": "https://www.bremen.eu/tourism/activities/maritime-bremen/schlachte-embankment"
       },
       {
-        "title": "Kunsthalle Bremen",
-        "url": "https://www.kunsthalle-bremen.de/en/plan-your-visit/your-visit"
+        "title": "ブレーメン観光局｜シュノーア地区の家並みと職人（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/sights/schnoor-quarter"
       },
       {
-        "title": "Übersee-Museum Bremen",
-        "url": "https://www.uebersee-museum.de/en/visit-us/plan-your-visit/entrance-and-opening/"
+        "title": "ブレーメン観光局｜路面のくぎをたどる旧市街の散策路（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/activities/walking-and-hiking/bremens-old-quarter-discover-it-on-your-own"
       },
       {
-        "title": "Bremen Umweltzone",
-        "url": "https://umwelt.bremen.de/umwelt/luft/luftreinhalteplanung/umweltzone-bremen-24570"
+        "title": "ブレーメン観光局｜旧市街の石畳と段差（2026年12月15日確認）",
+        "url": "https://www.bremen.eu/tourism/activities/accessibility-in-bremen"
+      },
+      {
+        "title": "ブレーメン美術館｜入館料と年末年始の開館時間（2026年12月15日確認）",
+        "url": "https://www.kunsthalle-bremen.de/de/besuch-planen/ihr-besuch"
+      },
+      {
+        "title": "ブレーメン美術館｜特別展「ダックスフント」（2026年12月15日確認）",
+        "url": "https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/the-dachshund"
+      },
+      {
+        "title": "海外博物館｜中央駅からの行き方（2026年12月15日確認）",
+        "url": "https://www.uebersee-museum.de/en/museum-visit/plan-your-visit/contact/"
+      },
+      {
+        "title": "海外博物館｜常設展・特別展の料金と変則開館日（2026年12月15日確認）",
+        "url": "https://www.uebersee-museum.de/en/museum-visit/plan-your-visit/admission-and-opening/"
+      },
+      {
+        "title": "海外博物館｜収蔵品の来歴調査（2026年12月15日確認）",
+        "url": "https://www.uebersee-museum.de/en/about-the-museum/collection/provenance-research/"
+      },
+      {
+        "title": "海外博物館｜ティバティとブレーメンの共同事業をめぐる展示（2026年12月15日確認）",
+        "url": "https://www.uebersee-museum.de/ausstellung/tibati-bremen-und-zurueck-kabinettausstellung/"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-22",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "ブレーメン市庁舎の南側。広場の反対側まで下がると、中央の出窓を挟んで左右に並ぶ像が見渡せます（2014年撮影）。",
     "travel": {
       "regions": [
         "germany"
@@ -1422,7 +2080,10 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_credit": "Wickler / Wikimedia Commons / CC BY-SA 3.0",
+    "image": "/assets/img/living/bremen-weekend-trip.webp",
+    "image_alt": "市場広場に面したブレーメン市庁舎のアーチと窓、左手前に立つローラント像"
   },
   {
     "id": "T013",
@@ -1435,7 +2096,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "ブリュッセル",
@@ -1503,8 +2164,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "パリ",
       "週末旅行",
@@ -1540,16 +2201,24 @@
         "url": "https://www.louvre.fr/en/visit/accessibility"
       },
       {
+        "title": "Louvre - Visit, tickets and entrances",
+        "url": "https://www.louvre.fr/en/visit"
+      },
+      {
         "title": "Musée d’Orsay - Accessibility services",
         "url": "https://www.musee-orsay.fr/en/articles/accessibility-services-296252"
+      },
+      {
+        "title": "Musée d’Orsay - Visit",
+        "url": "https://www.musee-orsay.fr/en/visit"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -1569,14 +2238,14 @@
     "title": "ミュンヘン週末旅行｜旧市街・美術館・イーザル川から選ぶ",
     "slug": "munich-weekend-trip",
     "category": "観光",
-    "summary": "ミュンヘンを、バイエルン王家、宗教、美術、ビール文化、二十世紀史、川辺の暮らしから紹介。華やかな州都の複雑な個性を歩いて知ります。",
+    "summary": "土曜はマリエン広場と市場から王宮へ。日曜は美術館、英国庭園、イーザル川から一つを選ぶミュンヘン1泊2日の旅。仕掛け時計の人形や美術館ごとに異なる日曜料金も紹介します。",
     "url": "/germany/ja/living/munich-weekend-trip/",
     "markdown_path": "/content/living/munich-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ミュンヘン",
       "週末旅行",
@@ -1591,39 +2260,139 @@
     "canonical_url": "/germany/ja/living/munich-weekend-trip/",
     "related_articles": [
       "aachen-day-trip",
-      "germany-first-30-days",
+      "berlin-weekend-trip",
       "german-beer-purity-law"
     ],
     "official_sources": [
       {
-        "title": "Simply Munich - Isarvorstadt",
-        "url": "https://www.munich.travel/en/topics/urban-districts/districts-of-munich/disctricts-isarvorstadt"
+        "title": "MVV｜運行当日の乗換検索",
+        "url": "https://www.mvv-muenchen.de/fahrplanauskunft/index.html"
       },
       {
-        "title": "MVV - Airport-City-Day-Ticket",
-        "url": "https://www.mvv-muenchen.de/en/tickets-abos-preise/single-ticket-1-2-3/"
+        "title": "MVV｜2027年版の鉄道・地下鉄路線図（PDF）",
+        "url": "https://www.mvv-muenchen.de/fileadmin/mediapool/downloads/plaene/netzplaene/2027/2027_layout_SUR_M_5_Screen.pdf"
       },
       {
-        "title": "MVV - Single Ticket",
-        "url": "https://www.mvv-muenchen.de/en/tickets-abos-preise/single-ticket-1/"
+        "title": "MVV｜片道券の使い方",
+        "url": "https://www.mvv-muenchen.de/tickets-abos-preise/einzelfahrkarte/"
       },
       {
-        "title": "Pinakotheken - Visit",
+        "title": "MVV｜空港・市内1日券の有効範囲と時刻",
+        "url": "https://www.mvv-muenchen.de/en/tickets-subscriptions-prices/airport-city-day-ticket"
+      },
+      {
+        "title": "MVV｜2027年1月の運賃改定",
+        "url": "https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/presse/pressemeldung/neue-fahrpreise-im-mvv-zum-01012027"
+      },
+      {
+        "title": "ミュンヘン市｜新市庁舎の建築史",
+        "url": "https://stadt.muenchen.de/infos/neues-rathaus-rundgang"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜正面の石材と彫刻",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/neues-rathaus"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜仕掛け時計の時刻と場面",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜市場の歴史、日曜の営業とビアガーデン",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/viktualienmarkt"
+      },
+      {
+        "title": "ミュンヘン市｜市場規則第29条、土曜の特例（PDF）",
+        "url": "https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/550.pdf"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜旧市街の散歩道",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/muenchen-einem-tag-tipps-fuer-einen-tagesausflug"
+      },
+      {
+        "title": "レジデンツ｜王宮の成り立ち",
+        "url": "https://www.residenz-muenchen.de/englisch/residenc/bau.htm"
+      },
+      {
+        "title": "レジデンツ｜アンティクヴァリウムの絵と彫刻",
+        "url": "https://www.residenz-muenchen.de/englisch/museum/antiquar.htm"
+      },
+      {
+        "title": "レジデンツ｜2026年の入場料と発券",
+        "url": "https://www.residenz-muenchen.de/englisch/tourist/admiss.htm"
+      },
+      {
+        "title": "レジデンツ｜入場締切、休館日と音声ガイド",
+        "url": "https://www.residenz-muenchen.de/englisch/tourist/opening.htm"
+      },
+      {
+        "title": "レジデンツ｜段差とエレベーター",
+        "url": "https://www.residenz-muenchen.de/englisch/tourist/mobility.htm"
+      },
+      {
+        "title": "ミュンヘン・ナチズム記録センター｜ホーフブロイハウスと1920年の集会",
+        "url": "https://www.nsdoku.de/lexikon/artikel/hofbraeuhaus-355"
+      },
+      {
+        "title": "ミュンヘン・ナチズム記録センター｜旧党本部周辺",
+        "url": "https://www.nsdoku.de/historischer-ort/parteiviertel"
+      },
+      {
+        "title": "ミュンヘン・ナチズム記録センター｜常設展の内容",
+        "url": "https://www.nsdoku.de/en/munich-and-national-socialism"
+      },
+      {
+        "title": "ミュンヘン・ナチズム記録センター｜所在地と見学案内",
+        "url": "https://www.nsdoku.de/en/visit/general-information"
+      },
+      {
+        "title": "アルテ・ピナコテーク｜コレクションの見どころ",
+        "url": "https://www.pinakothek.de/en/alte-pinakothek"
+      },
+      {
+        "title": "ピナコテーク・デア・モデルネ｜近現代美術",
+        "url": "https://www.pinakothek.de/en/pinakothek-der-moderne"
+      },
+      {
+        "title": "バイエルン州絵画収集館｜館別料金、開館日と改修情報",
         "url": "https://www.pinakothek.de/en/visit"
       },
       {
-        "title": "Munich Residence - Accessibility",
-        "url": "https://www.residenz-muenchen.de/englisch/tourist/mobility.htm"
+        "title": "アルテ・ピナコテーク｜特別展「Liaisons françaises」",
+        "url": "https://www.pinakothek.de/de/ausstellung/liaisons-francaises"
+      },
+      {
+        "title": "バイエルン州宮殿管理局｜英国庭園の成り立ちと勾配",
+        "url": "https://www.schloesser.bayern.de/deutsch/garten/objekte/mu_engl.htm"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜中国の塔の再建とアクセス",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/chinesischer-turm"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜庭園南部の散歩コース",
+        "url": "https://www.muenchen.de/sehenswuerdigkeiten/tour-durch-den-englischen-garten-muenchen"
+      },
+      {
+        "title": "ミュンヘン市公式ポータル｜イーザル川の橋と河岸",
+        "url": "https://www.muenchen.de/freizeit/diverse-orte/isar"
+      },
+      {
+        "title": "ミュンヘン水管理局｜イーザル川の再自然化事業（PDF）",
+        "url": "https://www.wwa-m.bayern.de/projekte/isarplan/doc/isar_plan_flyer_de.pdf"
+      },
+      {
+        "title": "ミュンヘン市｜イーザル川の水位や川辺の注意事項",
+        "url": "https://stadt.muenchen.de/infos/isar?lang=de"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "マリエン広場に面する新市庁舎。高い塔の右側には、塔より先に完成した正面部分が続く（2023年10月）",
     "travel": {
       "regions": [
         "germany"
@@ -1634,7 +2403,10 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_credit": "Helmlechner / Wikimedia Commons / CC0",
+    "image": "/assets/img/living/munich-weekend-trip.webp",
+    "image_alt": "ミュンヘンのマリエン広場から青空にそびえる新市庁舎の塔を見上げる"
   },
   {
     "id": "T016",
@@ -1647,8 +2419,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-31",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "ロンドン",
       "週末旅行",
@@ -1680,6 +2452,10 @@
         "url": "https://tfl.gov.uk/fares/pay-the-right-fare"
       },
       {
+        "title": "Transport for London - Touching in and out",
+        "url": "https://tfl.gov.uk/fares/touching-in-and-out"
+      },
+      {
         "title": "Visit London - South Bank sightseeing",
         "url": "https://www.visitlondon.com/things-to-do/london-areas/south-bank/things-to-do/sightseeing"
       },
@@ -1692,8 +2468,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -1719,7 +2495,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "コペンハーゲン",
@@ -1791,7 +2567,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "ワルシャワ",
@@ -1830,6 +2606,10 @@
       {
         "title": "Royal Castle - Architectural accessibility",
         "url": "https://zamek-krolewski.pl/en/strona/accessibility/2508-description-architectural-accessibility-royal-castle"
+      },
+      {
+        "title": "POLIN：開館・最終入場・見学案内（2026年12月15日確認）",
+        "url": "https://polin.pl/en/planning-your-visit/basic-information"
       }
     ],
     "disclaimer_type": "tourism",
@@ -1839,7 +2619,9 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image": "/assets/images/living/warsaw-old-town-market-houses-editorial-photo.webp",
+    "image_alt": "ワルシャワ旧市街の広場に並ぶ色彩豊かな家屋",
+    "image_caption": "ワルシャワ旧市街市場広場の建物｜J-Connect編集部撮影",
     "travel": {
       "regions": [
         "europe"
@@ -1863,7 +2645,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "クラクフ",
@@ -1902,6 +2684,10 @@
       {
         "title": "Museum of Krakow - Rynek Underground visiting rules",
         "url": "https://muzeumkrakowa.pl/en/branches/visiting-rules-for-the-permanent-exhibition-traces-of-krakows-european-identity-at-the-rynek-underground-branch"
+      },
+      {
+        "title": "Museum of Kraków：旧シナゴーグの見学案内（2026年12月15日確認）",
+        "url": "https://www.muzeumkrakowa.pl/en/branches/old-synagogue"
       }
     ],
     "disclaimer_type": "tourism",
@@ -1911,7 +2697,9 @@
       "last_reviewed_at": "2026-07-19",
       "next_review_due": "2026-10-15"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image": "/assets/images/living/krakow-cloth-hall-market-editorial-photo.webp",
+    "image_alt": "クラクフの中央市場広場に建つ織物会館",
+    "image_caption": "中央市場広場にある織物会館｜J-Connect編集部撮影",
     "travel": {
       "regions": [
         "europe"
@@ -1935,8 +2723,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "プラハ",
       "週末旅行",
@@ -1974,14 +2762,22 @@
       {
         "title": "Prague City Tourism - Lesser Town Bridge Towers",
         "url": "https://prague.eu/en/objevujte/lesser-town-bridge-towers-malostranske-mostecke-veze"
+      },
+      {
+        "title": "Prague Castle - Visitor information",
+        "url": "https://www.hrad.cz/en/prague-castle-for-visitors"
+      },
+      {
+        "title": "Prague Castle - Current closures",
+        "url": "https://www.hrad.cz/en/prague-castle-for-visitors/current-closures"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -1998,17 +2794,17 @@
   },
   {
     "id": "T021",
-    "title": "バート・ヴィルドゥンゲン1泊2日｜ヨーロッパ最大級の療養公園と鉱泉の町を歩く",
+    "title": "バート・ヴィルドゥンゲン1泊2日｜旧市街から鉱泉と療養公園へ",
     "slug": "bad-wildungen-weekend-trip",
     "category": "観光",
-    "summary": "北ヘッセンの保養地バート・ヴィルドゥンゲンを、丘の上の旧市街、1403年の祭壇画、鉱泉と飲泉ホール、50ヘクタールの療養公園から読む1泊2日ガイド。中世の町が保養地へ変わった道筋を歩いてたどります。",
+    "summary": "丘の上の市教会で1403年の祭壇画を見て、ブルンネンアレーを飲泉ホールまで歩きます。冬の公開時間、ゲストカード、翌日の城と森の選び方を紹介。",
     "url": "/germany/ja/living/bad-wildungen-weekend-trip/",
     "markdown_path": "/content/living/bad-wildungen-weekend-trip.md",
     "published": true,
     "status": "published",
     "published_at": "2026-11-15",
-    "updated_at": "2026-11-25",
-    "last_verified": "2026-11-15",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "バート・ヴィルドゥンゲン",
       "週末旅行",
@@ -2028,44 +2824,100 @@
     ],
     "official_sources": [
       {
-        "title": "Staatsbad Bad Wildungen（公式観光・保養案内）",
-        "url": "https://www.bad-wildungen.de/"
+        "title": "ドイツ鉄道｜バート・ヴィルドゥンゲン駅の発着情報",
+        "url": "https://www.bahnhof.de/bad-wildungen/fahrplan"
       },
       {
-        "title": "Bad Wildungen 町案内パンフレット（旧市街の歴史・鉱泉・ゲストカード）",
+        "title": "北ヘッセン交通連合｜乗り継ぎと当日の交通情報",
+        "url": "https://www.nvv.de/"
+      },
+      {
+        "title": "北ヘッセン交通連合｜2026年12月13日のダイヤ改正",
+        "url": "https://www.nvv.de/presse/detail/fahrplanwechsel-im-nordhessischen-verkehrsverbund-am-13-dezember-verbesserungen-beim-bus-und-bahnangebot-bei-stabilen-ticketpreisen"
+      },
+      {
+        "title": "北ヘッセン交通連合｜市内バス1番の経路（PDF）",
+        "url": "https://www.nvv.de/api/vc-nvv-fahrplanbuch/route-pdf/175/391"
+      },
+      {
+        "title": "北ヘッセン交通連合｜公園方面への520番バス（PDF）",
+        "url": "https://www.nvv.de/api/vc-nvv-fahrplanbuch/route-pdf/175/319"
+      },
+      {
+        "title": "州立保養地バート・ヴィルドゥンゲン｜旧市街の地図と変遷（PDF）",
         "url": "https://www.edersee.com/fileadmin/Mediendatenbank_Edersee/Mediendatenbank_Edersee_Marketing/PDFs/Flyer/ImageB_BW_09___2024_fin_LR.pdf"
       },
       {
-        "title": "Kurpark Bad Wildungen パンフレット（面積・延長・散策路）",
-        "url": "https://www.edersee.com/fileadmin/Mediendatenbank_Edersee/Mediendatenbank_Edersee_Marketing/PDFs/Flyer/Kurpark-Flyer0222fin.pdf"
+        "title": "バート・ヴィルドゥンゲン市｜旧市街の建築と教会の見学",
+        "url": "https://www.bad-wildungen.de/leben/stadtfuehrungen/altstadtfuehrung/"
       },
       {
-        "title": "Hessen Kassel Heritage - Schloss Friedrichstein",
-        "url": "https://www.heritage-kassel.de/en/locations/schloss-friedrichstein"
+        "title": "教会共同体｜市教会の見学時間と礼拝",
+        "url": "https://www.ekbwe.de/wo-wir-uns-treffen"
       },
       {
-        "title": "Deutsche Digitale Bibliothek - Wildunger Altar, 1403",
-        "url": "https://www.deutsche-digitale-bibliothek.de/item/DXIBY7BJJIAGMOOGTX6VG6Y2BGSNCWOH"
+        "title": "バート・ヴィルドゥンゲン市｜市教会の建築と1403年の祭壇画",
+        "url": "https://www.bad-wildungen.de/adressen/stadtkirche-bad-wildungen/"
       },
       {
-        "title": "Nationalpark Kellerwald-Edersee",
-        "url": "https://www.nationalpark-kellerwald-edersee.de/"
+        "title": "クーアヘッセン＝ヴァルデック福音主義教会｜眼鏡の使徒（PDF、50ページ）",
+        "url": "https://www.ekkw.de/fileadmin/suchrelevant/ekkw_media/downloads/aktuell_160722_50_Insidertipps_blick.pdf"
       },
       {
-        "title": "Schneewittchendorf Bergfreiheit パンフレット",
+        "title": "バート・ヴィルドゥンゲン市｜保養地税、ゲストカードの無料・割引対象",
+        "url": "https://www.bad-wildungen.de/informieren/gaestekarte/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜15の鉱泉とゲオルク・ヴィクトーア泉の記録",
+        "url": "https://www.bad-wildungen.de/reha/heilquellen/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜飲泉ホールの歴史と館内映像",
+        "url": "https://www.bad-wildungen.de/entdecken/wandelhalle/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜鉱泉博物館の展示と保養地の発展",
+        "url": "https://www.bad-wildungen.de/entdecken/museen-kunst/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜療養公園の案内図と番号別の周回路",
+        "url": "https://www.bad-wildungen.de/entdecken/kurpark/"
+      },
+      {
+        "title": "バート・ヴィルドゥンゲン市｜保養地の楽団の演奏日と会場",
+        "url": "https://www.bad-wildungen.de/kurmusik/"
+      },
+      {
+        "title": "州立保養地バート・ヴィルドゥンゲン｜2026年12月の公開時間と特別日程（PDF、26・32ページ）",
+        "url": "https://media.canvayo.com/uploads/sites/144b6544638d8bee8cd592e0bb8c5851/2026/11/V-Flyer_12_26_105x210_32Seiten_fin_LR.pdf"
+      },
+      {
+        "title": "ヘッセン・カッセル文化財管理機構｜フリードリヒシュタイン城の展示とガイド見学",
+        "url": "https://www.heritage-kassel.de/standorte/schloss-friedrichstein"
+      },
+      {
+        "title": "エーダー湖地域観光局｜ヘレーネの泉の歴史と場所",
+        "url": "https://www.edersee.com/poi/helenenquelle"
+      },
+      {
+        "title": "エーダー湖地域観光局｜ゾンダー川とタールグラーベンの自然保護区",
+        "url": "https://www.edersee.com/poi/sondertal-und-talgraben"
+      },
+      {
+        "title": "エーダー湖地域観光局｜ヘレーネの泉を発着する4.64kmの周回路",
+        "url": "https://www.edersee.com/tour/joggen-durch-das-helenental-in-bad-wildungen"
+      },
+      {
+        "title": "州立保養地バート・ヴィルドゥンゲン｜ベルクフライハイトの鉱山と白雪姫の伝承（PDF）",
         "url": "https://www.edersee.com/fileadmin/Mediendatenbank_Edersee/Mediendatenbank_Edersee_Marketing/PDFs/Flyer/Schneewittchen-Flyer_032024_fin_LR.pdf"
-      },
-      {
-        "title": "bahnhof.de - Bad Wildungen 発着時刻",
-        "url": "https://www.bahnhof.de/bad-wildungen/fahrplan"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-15",
-      "next_review_due": "2027-03-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-03"
     },
     "image_alt": "南側から眺めたバート・ヴィルドゥンゲンの旧市街とフリードリヒシュタイン城（2017年撮影）",
     "image": "/assets/img/living/bad-wildungen-weekend-trip.webp",
@@ -2080,7 +2932,9 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image_caption": "2017年8月3日に撮影された旧市街とフリードリヒシュタイン城。現在の景観と異なる場合があります。",
+    "image_credit": "Wikimedia Commons / Flodur63 / CC BY-SA 4.0"
   },
   {
     "id": "T022",
@@ -2093,8 +2947,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
       "週末旅行",
@@ -2102,7 +2956,7 @@
       "子連れ旅行",
       "鉄道旅行"
     ],
-    "home_visible": false,
+    "home_visible": true,
     "home_order": 222,
     "hub_visible": true,
     "search_visible": true,
@@ -2141,11 +2995,11 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（施設・観光局の案内を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-03-01"
     },
-    "image": "/assets/img/living/duesseldorf-weekend-trips.webp",
-    "image_alt": "川沿いの町とブドウ畑を見下ろす高台の古城",
+    "image": "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp",
+    "image_alt": "ストラスブールのプティット・フランス地区を流れる川と木組み家屋",
     "travel": {
       "regions": [
         "germany",
@@ -2807,17 +3661,17 @@
   },
   {
     "id": "L002",
-    "title": "ドイツ移住後の手続きチェックリスト｜最初の30日にすること",
+    "title": "ドイツ移住後30日の手続き｜住民登録の期限と入居証明が届かないとき",
     "slug": "germany-first-30-days",
     "category": "役所・滞在",
-    "summary": "ドイツ移住・赴任後の手続きを時期別に整理。住民登録、保険、銀行、税務ID、滞在許可を並行して進める順番と、書類未着・予約待ちで止まった場合の確認先が分かります。",
+    "summary": "ドイツへの移住後、実際の入居日を起点に住民登録の期限を確認。入居証明が間に合わない場合の連絡先、保険・給与・滞在許可を並行して進める順番を案内します。",
     "url": "/germany/ja/living/germany-first-30-days/",
     "markdown_path": "/content/living/germany-first-30-days.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-10-17",
-    "last_verified": "2026-08-31",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
     "tags": [
       "初渡独",
       "住民登録",
@@ -2845,8 +3699,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-31",
-      "next_review_due": "2026-11-30"
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-03-10"
     },
     "image_caption": "AI生成の編集イメージ。ドイツの新居で荷物を広げ新生活を始める夫婦。",
     "image_alt": "ドイツの新居で荷物を広げ新生活を始める夫婦",
@@ -3060,7 +3914,7 @@
     "sitemap_visible": true,
     "title": "ドイツの電車の乗り方｜列車の違い・切符・乗り換え・遅延",
     "category": "交通・車",
-    "summary": "ドイツの鉄道を初めて使う人向けに、長距離列車と地域交通の違い、切符の選び方、駅表示の読み方、乗り換え、遅延時の考え方を整理します。",
+    "summary": "ドイツ鉄道（DB）の切符を買う前に、ICEと地域列車の違い、早割の列車指定、Deutschlandticketで乗り継ぐときの注意点を確認。乗り遅れたときのドイツ語と子どもの予約方法も紹介します。",
     "published_at": "2026-08-03",
     "last_verified": "2026-11-21",
     "canonical_url": "/germany/ja/living/germany-train-travel-guide/",
@@ -3072,7 +3926,7 @@
       "切符",
       "遅延"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-19",
     "related_articles": [
       "cologne-city-guide",
       "duesseldorf-city-guide",
@@ -3601,14 +4455,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "AI editorial official-source verification",
-      "last_reviewed_at": "2026-10-19",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-19"
     },
-    "title": "ドイツのDHL Packstationの使い方｜登録・宛先・受取コード・保管期限",
+    "title": "ドイツのDHL Packstationの使い方｜不在票と受取コード、画面なしの操作",
     "category": "暮らし・買い物",
-    "summary": "DHL Packstationで荷物を受け取る方法を日本語で解説。直接指定と不在後の移送、アプリと通知票のコード、宛先の書き方、画面なしロッカー、7日・9日の保管期限、コードが出ない場合を整理します。",
+    "summary": "不在票を持ってDHLのロッカーへ行ったら画面がない。そんなときに必要なアプリと通知の使い方、直接指定と不在後の保管日数、注文時の住所の書き方を実機写真と一緒に紹介します。",
     "published_at": "2026-10-19",
-    "last_verified": "2026-10-19",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/dhl-packstation-guide/",
     "tags": [
       "DHL",
@@ -3618,11 +4472,11 @@
       "通販",
       "受け取り"
     ],
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "dhl-delivered-but-not-received",
-      "germany-first-30-days",
-      "moving-checklist-germany"
+      "germany-pfand-return-guide",
+      "germany-first-30-days"
     ],
     "official_sources": [
       {
@@ -3647,7 +4501,9 @@
       }
     ],
     "image": "/assets/img/living/dhl-packstation-guide.webp",
-    "image_alt": "黄色い宅配ロッカーから荷物を受け取る人とスマートフォン"
+    "image_alt": "駅前の自転車置き場の隣に並ぶ黄色いDHLのロッカー",
+    "image_credit": "Molgreen / Wikimedia Commons / CC BY-SA 4.0",
+    "image_caption": "ドイツ東部シュトラウスベルクのPackstation 211。2024年3月撮影。"
   },
   {
     "id": "L048",
@@ -4291,8 +5147,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-28",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "home_visible": true,
     "home_order": 110,
@@ -4304,8 +5160,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-02"
     },
     "tags": [
       "クリスマス",
@@ -4438,14 +5294,14 @@
     "slug": "liability-household-insurance-germany",
     "title": "ドイツの個人賠償責任保険と家財保険｜入るべき理由・補償額の目安・選び方",
     "category": "お金・税金",
-    "summary": "ドイツでは、他人にけがをさせたり物を壊したりしたときの賠償に上限がありません。個人賠償責任保険（Privathaftpflicht）は消費者センターが「全員に必須」とする保険で、年数十ユーロから入れます。補償額の目安、家財保険が必要な人、日本の保険との違いを整理しました。",
+    "summary": "ドイツの個人賠償責任保険と家財保険を、補償額、賃貸住宅の損害、鍵の紛失、子ども、家財評価、自然災害の追加補償まで実用的に比較します。",
     "url": "/germany/ja/living/liability-household-insurance-germany/",
     "markdown_path": "/content/living/liability-household-insurance-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-11-14",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 112,
@@ -4457,8 +5313,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：補償額1,000万ユーロ以上の推奨、自己負担なしの推奨、家財の650ユーロ/平方メートルの目安を消費者センターで確認、民法第823条を確認。確認できない保険料の相場（年50〜80ユーロ）を削除",
-      "last_reviewed_at": "2026-11-14",
-      "next_review_due": "2027-10-29"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-06-15"
     },
     "tags": [
       "保険",
@@ -4510,7 +5366,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-10-29",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -4581,8 +5437,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-10-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 114,
@@ -4594,7 +5450,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：受給条件（30か月中12か月、週15時間、短期の6か月）、給付率60％・67％（社会法典第3編第149条）、受給期間の表（第147条第2項）、求職の届出は3か月前、届出遅れの1週間・自己都合の最長12週間の支給停止を連邦雇用庁と条文で確認。計算例を検算",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-10-29"
     },
     "tags": [
@@ -4618,6 +5474,10 @@
       {
         "title": "連邦雇用エージェンシー：求職者として届け出る方法",
         "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden"
+      },
+      {
+        "title": "連邦雇用エージェンシー：失業者として届け出る方法",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden"
       },
       {
         "title": "連邦労働社会省：失業手当の条件",
@@ -4652,8 +5512,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-11-14",
-    "last_verified": "2026-11-14",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-08-01",
     "home_visible": false,
     "home_order": 115,
@@ -4665,7 +5525,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：小学校は1〜4年（NRW学校法第11条）、前年11月15日までの申込み（AO-GS第1条）、中等教育の学校の種類と進学の推薦をNRW州学校省で確認。開けない学校省のページの出典をAO-GSに差し替え。日本人学校・補習校の記述は数値なし",
-      "last_reviewed_at": "2026-11-14",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-08-01"
     },
     "tags": [
@@ -4717,14 +5577,14 @@
     "slug": "drivers-license-japan-germany",
     "title": "日本の運転免許とドイツ｜ドイツの免許への切り替え（試験なし）と、海外にいる間の日本の免許の期限切れ",
     "category": "交通・車",
-    "summary": "日本の運転免許は、ドイツで試験を受けずにドイツの免許に切り替えられます。住み始めてから6か月は、日本の免許とドイツ語訳で運転できます。海外にいる間に日本の免許が切れた場合も、帰国後の手続きで試験が免除されることがあります。両方の手続きを整理しました。",
+    "summary": "日本の運転免許で運転できる6か月の起算点、翻訳、試験なしのドイツ免許切替、自治体ごとの必要書類と処理期間、日本の免許が失効した場合の手続きを整理します。",
     "url": "/germany/ja/living/drivers-license-japan-germany/",
     "markdown_path": "/content/living/drivers-license-japan-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-11-14",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 116,
@@ -4736,8 +5596,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：運転免許規則第29条（6か月）、別表11（日本はすべての車種で試験なし）、警察庁資料（3年以内・帰国後1か月以内の試験免除）を確認。外国免許を持つ人は失効期間を問わず試験免除になる点（道路交通法第97条の2第3項）を追記。図の説明は旧のまま（要更新）",
-      "last_reviewed_at": "2026-11-14",
-      "next_review_due": "2027-10-29"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-06-15"
     },
     "tags": [
       "運転免許",
@@ -4805,8 +5665,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-11-14",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 117,
@@ -4818,7 +5678,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：協定発効・通算、受給資格5年、払い戻しの24か月、日本在住の日本国籍者は60か月で任意加入権（払い戻し不可）、協定国での加入義務が払い戻しを妨げる場合、受給年齢での払い戻しをドイツ年金保険の日本向け資料で確認し追記",
-      "last_reviewed_at": "2026-11-14",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-10-29"
     },
     "tags": [
@@ -4861,6 +5721,10 @@
       {
         "title": "厚生労働省：海外で働かれている皆様へ（社会保障協定）",
         "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/shakaihoshou.html"
+      },
+      {
+        "title": "日本年金機構：社会保障協定の申請書・添付書類",
+        "url": "https://www.nenkin.go.jp/shinsei/kyotei/tenpu.html"
       }
     ],
     "image_alt": "年金関係の書類を自宅で確認する夫婦",
@@ -4879,8 +5743,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-10-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-04-30",
     "home_visible": false,
     "home_order": 118,
@@ -4892,8 +5756,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：112と116117の使い分けを連邦健康ポータル・116117で確認。外務省・在外公館の医療機関の案内はこの環境から接続を拒否され未確認（数値なし）",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-04-30"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "tags": [
       "医療・健康",
@@ -5089,14 +5953,14 @@
     "slug": "overseas-voting-japan",
     "title": "ドイツから日本の選挙に投票する（在外選挙）｜在外選挙人名簿の登録と、3つの投票方法",
     "category": "役所・滞在",
-    "summary": "ドイツに住む日本人も、国政選挙に投票できます。そのためには、先に「在外選挙人名簿」への登録が必要で、登録には時間がかかります。出国前と出国後の申請のしかた、在外選挙人証、在外公館・郵便・日本国内での3つの投票方法をまとめました。",
+    "summary": "ドイツから日本の国政選挙へ投票するための在外選挙人名簿登録、必要書類、3か月の居住確認、在外公館・郵便・日本国内の投票方法、住所変更を整理します。",
     "url": "/germany/ja/living/overseas-voting-japan/",
     "markdown_path": "/content/living/overseas-voting-japan.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 121,
@@ -5108,8 +5972,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：在外選挙人名簿の2つの申請方法、3か月以上の居住で登録、出国前申請の期間、3つの投票方法を総務省で確認。外務省のページはこの環境から未確認",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-10-29"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-06-15"
     },
     "tags": [
       "在外選挙",
@@ -5143,6 +6007,18 @@
       {
         "title": "在デュッセルドルフ日本国総領事館：在外選挙",
         "url": "https://www.dus.emb-japan.go.jp/itpr_ja/k_election.html"
+      },
+      {
+        "title": "外務省：在外公館等投票",
+        "url": "https://www.mofa.go.jp/mofaj/toko/senkyo/vote1.html"
+      },
+      {
+        "title": "外務省：郵便等投票",
+        "url": "https://www.mofa.go.jp/mofaj/toko/senkyo/vote2.html"
+      },
+      {
+        "title": "外務省：日本国内における投票",
+        "url": "https://www.mofa.go.jp/mofaj/toko/senkyo/vote3.html"
       }
     ],
     "image_alt": "投票箱に投票用紙を入れる手元",
@@ -5155,14 +6031,14 @@
     "slug": "family-reunification-spouse-work-germany",
     "title": "家族をドイツに呼び寄せるとき｜配偶者・子どもの滞在許可、ドイツ語の条件、配偶者の仕事",
     "category": "役所・滞在",
-    "summary": "ドイツで働く人が配偶者や子どもを呼び寄せるときの手続きを解説します。ビザなしで入国できるかは来独する人の国籍、配偶者のドイツ語要件の免除は呼び寄せる人の国籍・滞在資格などで判定します。就労の可否と必要書類も確認できます。",
+    "summary": "配偶者・子どもの家族呼び寄せについて、来独する人の国籍、ドイツ側の滞在資格、A1免除、ビザなし入国後の申請、配偶者が働き始められる時点を整理します。",
     "url": "/germany/ja/living/family-reunification-spouse-work-germany/",
     "markdown_path": "/content/living/family-reunification-spouse-work-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-03",
-    "last_verified": "2026-12-03",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2027-10-29",
     "home_visible": false,
     "home_order": 122,
@@ -5174,8 +6050,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-12-03：滞在法第30条第1項第3文第4・5号・滞在令第41条第1項・BAMF資料を確認。国籍によるA1免除は呼び寄せる側、ビザなし入国は来独する側。",
-      "last_reviewed_at": "2026-12-03",
-      "next_review_due": "2027-10-29"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-03-15"
     },
     "tags": [
       "家族",
@@ -5201,7 +6077,7 @@
       },
       {
         "title": "Make it in Germany：EU以外の国の人への配偶者の呼び寄せ",
-        "url": "https://www.make-it-in-germany.com/de/leben-in-deutschland/familiennachzug/zu-nicht-eu-buerger/"
+        "url": "https://www.make-it-in-germany.com/de/visum-anerkennung/familiennachzug/ehegattennachzug-nicht-eu-buerger"
       },
       {
         "title": "滞在法 第4a条（就労）",
@@ -5210,6 +6086,10 @@
       {
         "title": "滞在法 第30条（配偶者の呼び寄せ）",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html"
+      },
+      {
+        "title": "滞在令 第41条（日本国籍などのビザなし長期入国）",
+        "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
       }
     ],
     "image_alt": "空港の到着ロビーで再会を喜ぶ家族",
@@ -5222,15 +6102,15 @@
     "slug": "eu-blue-card-germany",
     "title": "ドイツのEUブルーカードとは｜2026年の年収の条件、ほかの滞在許可との違い、家族と永住",
     "category": "役所・滞在",
-    "summary": "EUブルーカードは、大学を卒業した人などが、一定以上の年収でドイツで働くための滞在許可です。2026年の年収の条件は原則5万700ユーロ、人手が足りない職業などは4万5,934.20ユーロです。条件、申請の流れ、家族の呼び寄せ、永住につながるしくみを整理しました。",
+    "summary": "EUブルーカードの2026年年収条件、2027年の公表状況、6か月以上の雇用、最初の12か月の転職届、家族の呼び寄せ、21・27か月で永住を申請する条件を整理します。",
     "url": "/germany/ja/living/eu-blue-card-germany/",
     "markdown_path": "/content/living/eu-blue-card-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-10-29",
-    "next_review": "2027-01-15",
+    "updated_at": "2026-12-20",
+    "last_verified": "2026-12-20",
+    "next_review": "2027-01-05",
     "home_visible": false,
     "home_order": 123,
     "hub_visible": true,
@@ -5240,9 +6120,9 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：2026年の年収の条件5万700ユーロ・4万5,934.20ユーロ（連邦官報2025年12月18日）、滞在法第18g条、連邦経済省のQ&Aを確認",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2027-01-15"
+      "reviewed_by": "J-Connect編集部（AI照合）2026-12-20：2026年の年収条件、滞在法第18g条、2027年社会保険計算基準の12月18日公布、Make it in Germany公式案内の掲載年を確認",
+      "last_reviewed_at": "2026-12-20",
+      "next_review_due": "2027-01-05"
     },
     "tags": [
       "ブルーカード",
@@ -5273,6 +6153,14 @@
       {
         "title": "滞在法 第18g条（EUブルーカード）",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html"
+      },
+      {
+        "title": "滞在法 第18c条（EUブルーカードから永住）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html"
+      },
+      {
+        "title": "連邦労働社会省：2027年の社会保険計算基準",
+        "url": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html"
       },
       {
         "title": "連邦移民難民庁（BAMF）：第三国の人への家族の呼び寄せ",
@@ -7633,14 +8521,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-16：法令・公的機関の原典で確認。習慣の部分と責任の所在は記事内に未確認・編集部の整理と明記",
-      "last_reviewed_at": "2026-11-16",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-05-16"
     },
-    "title": "ドイツで日本人がやりがちな「知らずに失礼」8選｜チップ・あいさつ・日曜の音・自転車レーン【2026年】",
+    "title": "ドイツの生活マナー8場面｜チップ、日曜の音、自転車道で迷ったら",
     "category": "暮らし・買い物",
-    "summary": "ドイツ生活で日本人がうっかりやりがちな8つの場面を、チップ、お店でのあいさつ、日曜や夜の音、自転車レーン、遅刻の連絡などに分けて整理。法律で決まっていること、地域や建物ごとの決まり、ただの習慣を見分けるコツも紹介します。",
+    "summary": "レストランでいくら払う？ 日曜に棚を組み立ててもいい？ ドイツの8つの場面から、法律、建物や店の決まり、人によって違う習慣を見分けます。その場で尋ねるドイツ語も添えました。",
     "published_at": "2026-11-16",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-manners-mistakes-japanese/",
     "tags": [
       "マナー",
@@ -7652,7 +8540,7 @@
       "生活立ち上げ",
       "文化の違い"
     ],
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-first-30-days",
       "bicycle-rules-germany",
@@ -7660,6 +8548,18 @@
       "germany-waste-sorting-guide"
     ],
     "official_sources": [
+      {
+        "title": "道路交通規則別表2｜標識240・241",
+        "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
+      },
+      {
+        "title": "営業法107条3項｜任意で支払うチップ",
+        "url": "https://www.gesetze-im-internet.de/gewo/__107.html"
+      },
+      {
+        "title": "価格表示規則13条5項｜飲食店のサービス料など",
+        "url": "https://www.gesetze-im-internet.de/pangv_2022/__13.html"
+      },
       {
         "title": "価格表示規則2条：総額（税・その他の価格要素を含む価格）の定義",
         "url": "https://www.gesetze-im-internet.de/pangv_2022/__2.html"
@@ -7682,9 +8582,9 @@
       }
     ],
     "image": "/assets/img/living/germany-manners-mistakes-japanese.webp",
-    "image_alt": "ドイツのカフェで店員とあいさつを交わす客",
-    "image_caption": "AI生成の編集イメージ。ドイツのカフェで店員とあいさつを交わす客。",
-    "image_credit": "J-Connect"
+    "image_alt": "デュッセルドルフのベンラート地区にあるパン屋の入口",
+    "image_caption": "パン屋のドアを開けたら、まずは短い挨拶から。デュッセルドルフ、2026年9月。",
+    "image_credit": "Kürschner / Wikimedia Commons / CC0 1.0"
   },
   {
     "id": "L117",
@@ -7770,7 +8670,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-16",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-11-16",
     "tags": [
       "デュッセルドルフ",
@@ -7827,18 +8727,18 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（各講座・運営団体の公式案内、会費表を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-06"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-04"
     },
     "published": true,
     "image_caption": "陶芸体験をイメージしたAI生成画像です。",
     "image_credit": "J-Connect編集部制作",
     "title": "デュッセルドルフ周辺で始める大人の習い事｜スポーツ・陶芸・料理の料金と体験参加",
     "category": "季節・文化",
-    "summary": "デュッセルドルフのヨガ・ピラティス・水泳、ラーティンゲンの陶芸、ノイスの料理教室などを比較。体験料金と通常料金、通う回数、予約先を紹介します。",
+    "summary": "デュッセルドルフ・ラーティンゲン・ノイスの13会場で、無料体験から陶芸や料理の単発講座までを比較。総額と回数、指導言語、予約のタイミング、初めて教室に連絡するときの表現を紹介します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/nrw-adult-hobbies-guide/",
     "tags": [
       "デュッセルドルフ",
@@ -7849,11 +8749,12 @@
       "NRW",
       "駐在生活"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "duesseldorf-relocation-guide",
+      "germany-hands-on-experiences",
       "nrw-school-holidays-2026-2027",
-      "duesseldorf-city-guide"
+      "duesseldorf-city-guide",
+      "duesseldorf-relocation-guide"
     ],
     "official_sources": [
       {
@@ -7887,7 +8788,8 @@
     ],
     "image": "/assets/img/living/nrw-adult-hobbies-guide.webp",
     "image_url": "/assets/img/living/nrw-adult-hobbies-guide.webp",
-    "image_alt": "陶芸教室で、作った器を手に笑顔を交わす参加者たち"
+    "image_alt": "板状の粘土をつないだ器の内側を、手でなめらかに整える様子",
+    "hero_image": "/assets/img/living/nrw-adult-hobbies-guide.webp"
   },
   {
     "id": "L119",
@@ -8066,14 +8968,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（観光局・店舗公式メニュー・製品表示を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-02-28"
     },
     "title": "ドイツ料理・郷土料理ガイド｜地域別の名物、味と注文のしかた",
     "category": "暮らし・買い物",
-    "summary": "デュッセルドルフの血のソーセージとリンゴ、港町の魚サンド、南西部の包み麺。ドイツ各地の名物を写真・ドイツ語名・味で引き、NRWの店での予算や注文、スーパーの食材選びまで使える保存版です。",
+    "summary": "ケルンで「半羽の鶏」を頼むと何が来る？ 旅先のメニューを料理名と実際の皿で見比べ、デュッセルドルフとケルンの予算、北の魚サンドの選び方、南西部の包み麺を家で楽しむ方法まで紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/german-regional-cuisine-guide/",
     "tags": [
       "ドイツ料理",
@@ -8083,7 +8985,7 @@
       "食文化",
       "買い物"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "germany-bread-guide",
       "duesseldorf-city-guide",
@@ -8092,37 +8994,110 @@
     ],
     "official_sources": [
       {
-        "title": "デュッセルドルフ観光局｜醸造所とラインラント料理",
+        "title": "デュッセルドルフ観光局｜醸造所で味わうライン料理",
         "url": "https://www.visitduesseldorf.de/storys/2026/01/29/6-hotspots-brauhaus-duesseldorf-altbier/"
       },
       {
-        "title": "Himmel & Ähd｜定番メニュー・日替わり・予約",
+        "title": "Himmel & Ähd｜予約フォーム、団体の条件と最新のメニュー",
         "url": "https://www.himmel-aehd.de/"
       },
       {
-        "title": "FRÜH am Dom｜現行メニューと予約",
+        "title": "Himmel & Ähd｜通常メニューの料理と価格（PDF）",
+        "url": "https://y4aeancddtcpxjga.public.blob.vercel-storage.com/01a19c6a-f4a9-725b-b602-3f02544096e8/websites/12/photos/gallery-d167d4f8-FINAL_EDITION_SPEISE_.pdf"
+      },
+      {
+        "title": "ケルン観光局｜郷土料理のメニュー表記例",
+        "url": "https://www.koelntourismus.de/essen-trinken/gastronomie/brauhaus-puetz"
+      },
+      {
+        "title": "FRÜH am Dom｜通常予約と10人以上の手続き",
         "url": "https://www.frueh-am-dom.de/brauhaus.html"
       },
       {
-        "title": "ベルギッシェス・ラント観光案内｜伝統のコーヒーテーブル",
+        "title": "FRÜH am Dom｜月曜のライベクーヘンと定番料理（PDF）",
+        "url": "https://www.frueh-am-dom.de/fileadmin/menus/Brauhaus/SpeisekarteBrauhaus.pdf"
+      },
+      {
+        "title": "ドルトムント市｜Pfefferpotthastの由来とレシピ（PDF）",
+        "url": "https://www.dortmund.de/dortmund/projekte/dortmund-erleben/museen/kindermuseum-adlerturm/dokumente/arturs_lieblingsessen_rezept_vom_pfefferpotthast.pdf"
+      },
+      {
+        "title": "ベルギッシェス・ラント観光案内｜コーヒーの卓に並ぶ料理",
         "url": "https://www.dasbergische.de/uebernachtung-und-einkehr/essen-und-trinken/bergische-kaffeetafel"
       },
       {
-        "title": "ハンブルク観光局｜港町の魚料理",
+        "title": "ベルギッシェス・ラント自然公園｜ワッフル店の営業時間と道順",
+        "url": "https://www.naturparkbergischesland.de/gastro/das-waffelhaus-zum-bergischen-loewen"
+      },
+      {
+        "title": "ハンブルク観光局｜魚市場そばの食堂と郷土料理",
         "url": "https://www.hamburg-tourism.de/shoppen-geniessen/restaurants-cafes/fischerhaus/"
       },
       {
-        "title": "バイエルン州観光案内｜オーバーバイエルンの名物",
+        "title": "Fischerhaus｜最新の料理メニュー",
+        "url": "https://www.restaurant-fischerhaus.de/"
+      },
+      {
+        "title": "Fischerhaus｜料理番号93、100の魚と付け合わせ（PDF）",
+        "url": "https://restaurant-fischerhaus.de/wp-content/uploads/2026/11/Fischerhaus_Menu_Deutsch.pdf"
+      },
+      {
+        "title": "ハンブルク市｜ラプスカウスの由来と作り方",
+        "url": "https://www.hamburg.de/freizeit/essen-trinken/hamburger-kueche/restaurants-labskaus-313168"
+      },
+      {
+        "title": "NORDSEE｜魚サンドのメニュー名",
+        "url": "https://www.nordsee.com/de/produkte/snacks"
+      },
+      {
+        "title": "ベルリン観光局｜カリーヴルスト",
+        "url": "https://www.visitberlin.de/de/berliner-currywurst/bezirk/mitte"
+      },
+      {
+        "title": "ベルリン観光局｜アイスバインを出す旧市街の店",
+        "url": "https://www.visitberlin.de/de/zur-gerichtslaube"
+      },
+      {
+        "title": "ニュルンベルク観光局｜パンに3本挟む焼きソーセージ",
+        "url": "https://tourismus.nuernberg.de/geniessen/spezialitaeten/nuernberger-bratwuerste/3-im-weggla/"
+      },
+      {
+        "title": "バイエルン州観光案内｜ミュンヘンの白ソーセージ",
         "url": "https://erlebe.bayern/listicles/oberbayern-kulinarisch/"
       },
       {
-        "title": "BÜRGER｜野菜入りスープ用マウルタッシェの材料と調理法",
+        "title": "フランクフルト観光局｜卵とグリーンソースを出す店",
+        "url": "https://www.visitfrankfurt.travel/gastro/zum-sachs"
+      },
+      {
+        "title": "ヘッセン州観光案内｜7種のハーブとソースの配合",
+        "url": "https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-grie-soss"
+      },
+      {
+        "title": "プファルツ地方観光案内｜ザウマーゲンの材料と作り方",
+        "url": "https://www.pfalz.de/de/pfaelzer-saumagen"
+      },
+      {
+        "title": "ザクセン州公開資料｜クワルクコイルヒェンの材料（PDF）",
+        "url": "https://publikationen.sachsen.de/bdb/artikel/26266/documents/36618"
+      },
+      {
+        "title": "BÜRGER｜野菜入りスープ用マウルタッシェの原材料と調理表示",
         "url": "https://www.buerger.de/produkte/gemuese-suppenmaultaschen-250g"
+      },
+      {
+        "title": "NRWアスパラガス街道｜収穫期の目安",
+        "url": "https://www.spargelstrasse-nrw.de/spargel/einkauf/"
+      },
+      {
+        "title": "ドレスデンの生産者団体｜クリスマスのシュトレン",
+        "url": "https://www.dresdnerstollen.com/dresdner-christstollen/"
       }
     ],
     "image": "/assets/img/living/german-regional-cuisine-guide/regional-table.webp",
     "hero_image": "/assets/img/living/german-regional-cuisine-guide/regional-table.webp",
-    "image_alt": "牛肉のルラーデンの断面、芋団子、赤キャベツと小皿の焼きソーセージ"
+    "image_alt": "牛肉のルラーデンの断面、芋団子、赤キャベツと小皿の焼きソーセージ",
+    "image_caption": "牛肉のルラーデンに芋団子と赤キャベツを添えた食卓。郷土料理を紹介するためのAI生成イメージです。"
   },
   {
     "id": "L163",
@@ -8140,14 +9115,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（各施設の収穫案内・料金告知と照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-04-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-20"
     },
-    "title": "ドイツのフルーツ狩り・農園体験ガイド｜デュッセルドルフ近郊のいちご狩りから秋のりんごまで",
+    "title": "デュッセルドルフ発・NRWのフルーツ狩りと花摘み｜親子で選ぶ農園体験9選",
     "category": "家族・子育て",
-    "summary": "ドイツで果物や花を摘める季節を年間カレンダーで紹介。デュッセルドルフ、エアクラート、ノイス、ケルン周辺の畑を、住所・最低収穫量・予約・交通・子連れの過ごし方で選べます。",
+    "summary": "いちご2.5kgを家族で摘むといくら？ 畑の入口、最低収穫量、車なしで行ける場所を比較。りんごの指定日や花摘み、かぼちゃ彫り、果樹園のジュース販売も紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/nrw-fruit-picking-guide/",
     "tags": [
       "フルーツ狩り",
@@ -8157,7 +9132,7 @@
       "デュッセルドルフ",
       "NRW"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "duesseldorf-family-trip",
       "nrw-nature-relax-guide",
@@ -8165,6 +9140,14 @@
       "nrw-school-holidays-2026-2027"
     ],
     "official_sources": [
+      {
+        "title": "Dahmen｜ノイスのいちご畑の住所",
+        "url": "https://www.erdbeerhof-dahmen.de/fronleichnam-bei-erdbeerhof-dahmen/"
+      },
+      {
+        "title": "Bruchhausen｜2026年12月19日の公開とりんごジュース販売",
+        "url": "https://www.naturschutzzentrum-bruchhausen.de/streuobstwiese_2025/"
+      },
       {
         "title": "Benninghoven｜直売所と収穫畑の地図",
         "url": "https://bauerngarten-benninghoven.de/index.html"
@@ -8216,7 +9199,9 @@
     ],
     "image": "/assets/img/living/nrw-fruit-picking-guide.webp",
     "hero_image": "/assets/img/living/nrw-fruit-picking-guide.webp",
-    "image_alt": "いちご畑で、大人が持つ収穫かごに子どもが赤い実を入れる様子"
+    "image_alt": "畝に沿っていちごを摘む人と、畑の奥まで続く通路",
+    "image_credit": "Michael Brandtner / Wikimedia Commons / CC BY 4.0",
+    "image_caption": "摘み取り用のいちご畑。ドイツ北部のGut Birkenmoorで2021年7月に撮影。本文の農園とは別の畑です。"
   },
   {
     "id": "L122",
@@ -8247,8 +9232,8 @@
       "germany-train-travel-guide",
       "nrw-school-holidays-2026-2027"
     ],
-    "image": "/assets/img/living/nrw-family-day-trips.webp",
-    "image_alt": "秋の森で木柵越しにシカを観察する親子",
+    "image": "/assets/images/events/nrw-family-weekends-wild-01.webp",
+    "image_alt": "グラーフェンベルク野生動物公園の森で休むダマジカの群れ",
     "image_caption": "ケルン動物園で撮影された子ゾウのミン・ユング（2007年）。",
     "url": "/germany/ja/living/nrw-family-day-trips/",
     "markdown_path": "/content/living/nrw-family-day-trips.md",
@@ -8367,7 +9352,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2026-12-21"
     },
     "published": true,
@@ -8376,7 +9361,7 @@
     "summary": "NRWで冬景色を楽しむ4コース。デュイスブルクの工場夜景、ドラッヘンフェルスの登山鉄道、アイフェル国立公園の湖、カーラー・アステンを、交通・駐車場・費用・子どもと歩く距離で比較します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/nrw-winter-scenic-day-trips/",
     "tags": [
       "冬の日帰り",
@@ -8384,7 +9369,7 @@
       "NRW",
       "冬景色"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "nrw-nature-relax-guide",
       "rhine-river-relax-guide",
@@ -8411,7 +9396,9 @@
     ],
     "image": "/assets/img/living/nrw-winter-scenic-day-trips.webp",
     "image_alt": "雪のカーラー・アステンから望む冬の稜線（2016年撮影）",
-    "home_order": 301
+    "home_order": 301,
+    "image_caption": "雪のカーラー・アステンから望む冬の稜線（2016年撮影）",
+    "image_credit": "Jürgen Klemt / Wikimedia Commons / CC BY 3.0"
   },
   {
     "id": "S-NEW-YEAR-FAMILY",
@@ -8426,16 +9413,16 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2026-12-23"
     },
     "published": true,
-    "title": "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、大晦日・元日に遊べる3都市",
+    "title": "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン",
     "category": "家族・子育て",
     "summary": "ブリュールの遊園地、ミュンスターの動物園、ハンブルクのミニチュア・ワンダーランドを日別に比較。年末年始の家族料金、駐車場、休日の交通、雨の日の代案から日帰り・1泊・2泊の予定を立てられます。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-new-year-family-trips/",
     "tags": [
       "年末年始",
@@ -8443,7 +9430,7 @@
       "冬休み",
       "元日"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-family-trip",
@@ -8466,11 +9453,57 @@
       {
         "title": "www.miniatur-wunderland.de｜日別の営業案内",
         "url": "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+      },
+      {
+        "title": "www.phantasialand.de｜遊園地の営業カレンダー",
+        "url": "https://www.phantasialand.de/de/themenpark/oeffnungszeiten/"
+      },
+      {
+        "title": "www.phantasialand.de｜シャトル時刻表・臨時乗り場・駐車場",
+        "url": "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/"
+      },
+      {
+        "title": "www.allwetterzoo.de｜動物園の家族券・駐車料金",
+        "url": "https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/"
+      },
+      {
+        "title": "www.allwetterzoo.de｜メランティ熱帯館",
+        "url": "https://www.allwetterzoo.de/de/zoo-entdecken/tierwelten/merantihalle/"
+      },
+      {
+        "title": "www.stadtwerke-muenster.de｜ミュンスター市バスの年末年始ダイヤ",
+        "url": "https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜入場枠のカレンダー",
+        "url": "https://www.miniatur-wunderland.de/tickets"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜ミニチュア・ワンダーランドの入館料",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/preise/"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜倉庫街の入口・公共交通・駐車場",
+        "url": "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/anfahrt/"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜模型空港の仕組み",
+        "url": "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/flughafen-knuffingen-airport"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜模型のハンブルク",
+        "url": "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/hamburg"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜クヌッフィンゲンの街と消防車",
+        "url": "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen"
       }
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",
     "image_alt": "雪景色のファンタジアラントで回転ブランコに乗る来園者",
-    "home_order": 302
+    "home_order": 302,
+    "image_caption": "ブリュールのファンタジアラント「Wintertraum」の回転ブランコ。過去の開催時の写真。",
+    "image_credit": "Phantasialand DE / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "L581",
@@ -8594,12 +9627,12 @@
     "title": "日本への一時帰国におすすめのドイツ土産7選｜配りやすいお菓子からNRWの名物まで",
     "slug": "germany-souvenirs-for-japan",
     "category": "暮らし・買い物",
-    "summary": "一時帰国のお土産を、職場に配る小袋、家族向けのアーヘン菓子、甘いものを避けたい人向けの文具など7品から選べます。公式価格、デュッセルドルフの購入先、機内持ち込みと日本の検疫・税関を解説します。",
+    "summary": "職場に一人ずつ、親戚3世帯に一包ずつ。ドイツ土産7品の価格と包装、アーヘン直営店の年末営業を比較。陶器入りマスタードを選ぶ前に、手荷物の制限と日本到着時の検疫・税関を確認できます。",
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-souvenirs-for-japan/",
     "tags": [
       "ドイツ土産",
@@ -8630,67 +9663,77 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（メーカー・小売公式と日独公的機関を照合）",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-15"
     },
     "official_sources": [
       {
-        "title": "HARIBO｜Goldbären Minis 250g",
+        "title": "HARIBO｜Goldbären Minisの容量・原材料・価格",
         "url": "https://onlineshop.haribo.com/p/goldbaeren-minis-250g-DE10002077.html"
       },
       {
-        "title": "dm｜ミニチョコビスケット125g",
+        "title": "dm｜スペルト小麦のミニチョコビスケット",
         "url": "https://www.dm.de/p/d/1593466/dmbio-mini-schokokekse-dinkel"
       },
       {
-        "title": "dm｜ブルボンバニラシュガー4袋",
+        "title": "dm｜ブルボンバニラ入りの砂糖4袋",
         "url": "https://www.dm.de/p/d/1465655/dmbio-vanillezucker-mit-bourbon-vanille-4x8g"
       },
       {
-        "title": "Lambertz｜Kräuter-Printen",
+        "title": "Lambertz｜Kräuter-Printenの香辛料と氷砂糖",
         "url": "https://www.lambertz-shop.de/printen-lebkuchen-lambertz/kraeuter-printen.html"
       },
       {
-        "title": "Lambertz｜Aachener Bruchprinten",
+        "title": "Lambertz｜Bruchprintenの包装と総重量",
         "url": "https://www.lambertz-shop.de/printen-lebkuchen-lambertz/aachener-printen-lambertz/aachener-bruchprinten.html"
       },
       {
-        "title": "Löwensenf｜ABB陶器入りマスタード",
+        "title": "Löwensenf｜ABBマスタード陶器入り1個",
         "url": "https://www.loewensenf.de/de/shop/184730/abb-aeltester-deutscher-mostert-gruss-aus-duesseldorf-1x250ml-"
       },
       {
-        "title": "Müller｜STAEDTLER Noris 120 HB",
+        "title": "Müller｜Noris 120のHB、商品番号32483",
         "url": "https://www.mueller.de/p/staedtler-bleistift-noris-120-bleistift-hb-gelb-schwarz-PPN32483/"
       },
       {
-        "title": "dm｜Schadow-Arkaden店",
+        "title": "dm｜Schadow-Arkaden店の所在地と営業時間",
         "url": "https://www.dm.de/store/d2ei/duesseldorf"
       },
       {
-        "title": "Visit Düsseldorf｜旧市街のマスタード専門店",
+        "title": "デュッセルドルフ観光局｜旧市街のマスタード店",
         "url": "https://www.visitduesseldorf.de/attraktionen/duesseldorfer-senfladen-56bbf686b5"
       },
       {
-        "title": "Lambertz｜アーヘンの直営店と工場直売店",
+        "title": "Lambertz｜アーヘンの直営店・工場直売店、2026年末の営業",
         "url": "https://www.lambertz.de/de/shop/werksverkaeufe.html"
       },
       {
-        "title": "デュッセルドルフ空港｜手荷物の保安検査",
+        "title": "デュッセルドルフ空港｜保安検査と透明の1L袋",
         "url": "https://www.dus.com/de-de/informieren/sicherheitskontrolle"
       },
       {
-        "title": "農林水産省｜肉製品などのおみやげについて",
+        "title": "デュッセルドルフ空港｜ペースト類と手荷物の条件",
+        "url": "https://www.dus.com/de-de/informieren/gepäck/hand-und-reisegepäck"
+      },
+      {
+        "title": "欧州連合｜機内持ち込みと預け荷物、空港免税品の条件",
+        "url": "https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_de.htm"
+      },
+      {
+        "title": "農林水産省動物検疫所｜肉製品の持ち込み、証明書と検査",
         "url": "https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html"
       },
       {
-        "title": "農林水産省｜日本に持ち込む植物・肉製品",
+        "title": "農林水産省植物防疫所｜持ち込みに制限のある果物・野菜など",
         "url": "https://www.maff.go.jp/pps/j/pqaqinfo_j.html"
       },
       {
-        "title": "日本税関｜海外旅行者の免税範囲",
+        "title": "日本税関｜海外旅行者の免税範囲と1品目の考え方",
         "url": "https://www.customs.go.jp/kaigairyoko/menzei.htm"
       }
-    ]
+    ],
+    "image_caption": "一時帰国のお土産と荷造りを描いたAI生成画像。",
+    "image_credit": "J-Connect編集部"
   },
   {
     "id": "L585",
@@ -8711,68 +9754,92 @@
       "EDEKA",
       "Lidl"
     ],
-    "summary": "trockenは辛口、süßは甘口。ドイツのワインラベルを図解し、甘さ・酸味・渋み、6品種の特徴、ゼクトのbrutとtrockenの違いを日独対照表で解説。スーパー4社の8本を和食と予算から選べます。",
+    "summary": "塩で食べる天ぷらなら辛口、照り焼きならほのかに甘いリースリング。ドイツのスーパー4社の8本を、今夜の献立、容量、価格で比較します。実物のラベルと図で、ゼクトと白ワインのtrockenの違いも確かめましょう。",
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
-    "next_review": "2026-12-07",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
+    "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/germany-supermarket-wine/",
     "image": "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp",
     "hero_image": "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp",
     "image_alt": "ベルリンのREWEで、通路の左右にドイツなどのワインが並ぶ売り場",
     "image_caption": "ベルリンのREWEのワイン売り場。棚の構成や取扱銘柄は店舗によって異なります。",
     "related_articles": [
-      "germany-supermarket-frozen-food",
       "german-wine-regions-guide",
       "german-regional-cuisine-guide",
+      "germany-supermarket-frozen-food",
       "germany-winery-tours",
       "nrw-christmas-opening-hours-2026"
     ],
     "official_sources": [
       {
-        "title": "EU規則2019/33 附属書III｜ワイン・スパークリングの糖分表示",
-        "url": "https://eur-lex.europa.eu/eli/reg_del/2019/33/2025-01-18/eng"
+        "title": "EU規則2019/33 附属書III A・B｜発泡性ワインとその他のワインの糖分表示、31〜32ページ（PDF）（2026年12月15日確認）",
+        "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32019R0033_lblwine_annex_3_part_A.pdf"
       },
       {
-        "title": "ドイツワイン協会｜ぶどうの収穫条件とプレディカート",
-        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
-      },
-      {
-        "title": "ドイツワイン協会｜品種とテイスティング用語の解説",
-        "url": "https://www.deutscheweine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf"
-      },
-      {
-        "title": "ALDI SÜD｜白ピノの容量・産地・価格",
-        "url": "https://www.aldi-sued.de/produkt/no-brand-weisser-burgunder-qba-0-75-l-000000000000557207"
-      },
-      {
-        "title": "ALDI SÜD｜Raimund Prümの温度と価格",
-        "url": "https://www.aldi-sued.de/produkt/raimund-prum-riesling-mosel-0-75-l-000000000000182716"
-      },
-      {
-        "title": "Lidl｜バーデンのシュペートブルグンダー2023",
-        "url": "https://www.lidl.de/p/spaetburgunder-baden-qba-trocken-rotwein-2023/p100354624"
-      },
-      {
-        "title": "REWE｜Breeの銘柄と店舗別価格表示",
-        "url": "https://www.rewe.de/shop/p/bree-weisswein-riesling-qba-feinherb-0-75l/2426078"
-      },
-      {
-        "title": "EDEKA｜グラウブルグンダーの商品仕様",
-        "url": "https://www.edeka.de/sortiment/4311605701305/"
-      },
-      {
-        "title": "ドイツワイン協会｜甘辛表示",
+        "title": "ドイツワイン協会｜甘辛表示とfeinherb（2026年12月15日確認）",
         "url": "https://www.deutscheweine.de/wein-probieren/195/geschmacksrichtungen"
       },
       {
-        "title": "ALDI SÜD｜12月4日からの数量限定ロゼゼクト",
+        "title": "ドイツワイン協会｜プレディカートと収穫条件（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/qualitaetstandard/449/pr%C3%A4dikate"
+      },
+      {
+        "title": "ドイツワイン協会｜品種、テイスティング、ラベル、ゼクトの解説（PDF）（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf"
+      },
+      {
+        "title": "ドイツワイン協会｜白のブルグンダー系品種と別名（2026年12月15日確認）",
+        "url": "https://www.deutscheweine.de/news-medien/meldungen/meldung/1427/white-pinots-on-the-rise-in-germany"
+      },
+      {
+        "title": "ALDI SÜD｜ヴァイスブルグンダー 750 ml（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-weisser-burgunder-qba-0-75-l-000000000000557207"
+      },
+      {
+        "title": "ALDI SÜD｜ライムント・プリュムのモーゼル産リースリング 750 ml（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/raimund-prum-riesling-mosel-0-75-l-000000000000182716"
+      },
+      {
+        "title": "ALDI SÜD｜リースリング 1 L（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-riesling-qba-1-l-000000000000182632"
+      },
+      {
+        "title": "ALDI SÜD｜ドルンフェルダーのロゼ（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-dornfelder-rose-qba-0-75-l-000000000000557221"
+      },
+      {
+        "title": "Lidl｜マルクグレーフラー・ヴィンツァーのシュペートブルグンダー 2024年産（2026年12月15日確認）",
+        "url": "https://www.lidl.de/p/markgraefler-winzer-spaetburgunder-rotwein-qba-trocken-literflasche-rotwein-2024/p100262322"
+      },
+      {
+        "title": "ALDI SÜD｜ドルンフェルダーの赤（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-dornfelder-lieblich-qba-0-75-l-000000000000557189"
+      },
+      {
+        "title": "REWE｜ブリーのリースリングと店舗別価格（2026年12月15日確認）",
+        "url": "https://www.rewe.de/shop/p/bree-weisswein-riesling-qba-feinherb-0-75l/2426078"
+      },
+      {
+        "title": "EDEKA｜ラインヘッセン産グラウブルグンダー（2026年12月15日確認）",
+        "url": "https://www.edeka.de/sortiment/4311605701305/"
+      },
+      {
+        "title": "ALDI SÜD｜ミュラー・オスヴァルトの期間限定ブレンド（2026年12月15日確認）",
+        "url": "https://www.aldi-sued.de/produkt/no-brand-mueller-oswald-bio-weissburgunder-chardonnay-qba-0-75-l-000000000000626912"
+      },
+      {
+        "title": "ALDI SÜD｜12月4日からの数量限定ロゼ（2026年12月15日確認）",
         "url": "https://www.aldi-sued.de/produkt/no-brand-geldermann-les-premier-rose-0-75-l-000000000000773339"
       },
       {
-        "title": "EDEKA｜デュッセルドルフ中心部の店舗・営業時間",
+        "title": "ゲルダーマン｜レ・プルミエの瓶内発酵（2026年12月15日確認）",
+        "url": "https://shop.geldermann.de/les-premiers"
+      },
+      {
+        "title": "EDEKA｜デュッセルドルフのツアハイデ店（2026年12月15日確認）",
         "url": "https://www.edeka.de/maerkte/072322/"
       }
     ],
@@ -8787,8 +9854,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（4社の公式商品ページ・価格条件・店舗営業時間・画像利用条件を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-07"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-23"
     }
   },
   {
@@ -8807,15 +9874,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部：ALDI SÜDとREWEの公式商品情報、画像提供条件と写真出典を照合",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2027-01-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-21"
     },
     "home_order": 586,
     "title": "ドイツのスーパーで買えるおすすめ冷凍食品10選｜和食に使える野菜から魚・アイスまで",
     "category": "暮らし・買い物",
-    "summary": "ドイツの冷凍食品売り場で迷ったら。ALDI SÜDとREWEの10商品を、実際の商品名・容量・価格・献立で比較。ほうれん草の選び分け、オーブンがない家の副菜、2人分の買い物例も紹介します。",
+    "summary": "みそ汁に入れたいほうれん草と、じゃがいもに添えたいほうれん草。ALDI SÜDとREWEの冷凍食品10品を、ドイツ語の表示、商品写真、量と単価で比較。魚スティックを2人で8本食べた日の費用も計算します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-15",
     "tags": [
       "冷凍食品",
       "スーパー",
@@ -8824,51 +9891,91 @@
       "REWE",
       "買い物"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-15",
     "related_articles": [
-      "germany-supermarket-wine",
       "german-regional-cuisine-guide",
       "germany-bread-guide",
       "germany-waste-sorting-guide"
     ],
     "official_sources": [
       {
-        "title": "ALDI SÜD｜冷凍野菜の品揃え・価格",
-        "url": "https://www.aldi-sued.de/produkte/tiefkuehlung/tk-gemuese/k/1588161425467150"
-      },
-      {
-        "title": "ALDI SÜD｜冷凍食品の品揃え・価格",
-        "url": "https://www.aldi-sued.de/produkte/tiefkuehlung/k/1588161425467141"
-      },
-      {
-        "title": "REWE｜刻みほうれん草の容量と調理方法",
+        "title": "① REWE｜Junger Spinatの切り方、保存区分、200gの加熱方法",
         "url": "https://www.rewe.de/shop/p/rewe-beste-wahl-junger-spinat-450g/157118"
       },
       {
-        "title": "REWE｜クリームほうれん草の原材料と調理方法",
+        "title": "② REWE｜ja! Rahmspinatの原材料と鍋での調理",
         "url": "https://www.rewe.de/shop/p/ja-rahmspinat-450g/207470"
       },
       {
-        "title": "ALDI SÜD｜MUCCI Cookie Doughの価格と容量",
+        "title": "③ ALDI SÜD｜Rahmspinat 450gの特売表示",
+        "url": "https://www.aldi-sued.de/produkt/all-seasons-rahmspinat-450-g-000000000000564789"
+      },
+      {
+        "title": "④ ALDI SÜD｜Buttergemüse 300g",
+        "url": "https://www.aldi-sued.de/produkt/all-seasons-buttergemuese-300-g-000000000000564822"
+      },
+      {
+        "title": "⑤ ALDI SÜD｜アジア風のPfannengemüse",
+        "url": "https://www.aldi-sued.de/produkt/all-seasons-pfannengemuese-750-g-asiatische-art-000000000577449002"
+      },
+      {
+        "title": "⑥ ALDI SÜD｜Fischstäbchenの衣と本数",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-450-g-000000000000191386"
+      },
+      {
+        "title": "⑦ ALDI SÜD｜サーモン切り身の重量と切れ数",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-lachsfilets-250-g-000000000000191385"
+      },
+      {
+        "title": "⑧ ALDI SÜD｜ポテトの詰め物とエアフライヤーの表示",
+        "url": "https://www.aldi-sued.de/produkt/speisezeit-kartoffeltaschen-600-g-frischkaese-kraeuter-000000000186680002"
+      },
+      {
+        "title": "⑨ ALDI SÜD｜4-Käseのフラムクーヘン",
+        "url": "https://www.aldi-sued.de/produkt/frantastique-flammkuchen-255-g-4-kaese-000000000524158002"
+      },
+      {
+        "title": "⑩ ALDI SÜD｜MUCCI Cookie Doughの容量・単価",
         "url": "https://www.aldi-sued.de/produkt/mucci-funky-american-500-ml-cookie-dough-000000000102354001"
+      },
+      {
+        "title": "ALDI SÜD｜比較用のBackfisch-Stäbchen 405g",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-backfisch-staebchen-405-g-000000000000198709"
+      },
+      {
+        "title": "ALDI SÜD｜12月14日発売の魚スティック30本入り",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-fischstaebchen-900-g-000000000000304107"
+      },
+      {
+        "title": "ALDI SÜD｜12月14日発売の皮付きサーモン4切れ",
+        "url": "https://www.aldi-sued.de/produkt/golden-seafood-lachsfiletportionen-500-g-000000000000267461"
+      },
+      {
+        "title": "ALDI SÜD｜店舗を探して営業日を調べる",
+        "url": "https://www.aldi-sued.de/filialen/l/duesseldorf/friedrichstrasse-129-133/b215"
+      },
+      {
+        "title": "REWE｜デュッセルドルフ・Am Wehrhahn 43店の営業時間",
+        "url": "https://www.rewe.de/marktseite/duesseldorf-stadtmitte/8700045/rewe-markt-am-wehrhahn-43/"
       }
     ],
     "image": "/assets/img/living/germany-supermarket-frozen-food/cover.webp",
     "hero_image": "/assets/img/living/germany-supermarket-frozen-food/cover.webp",
-    "image_alt": "ガラス扉が通路の奥まで続くスーパーの冷凍食品売り場"
+    "image_alt": "ガラス扉が通路の奥まで続くスーパーの冷凍食品売り場",
+    "image_caption": "冷凍食品売り場の一例。掲載する2チェーンの店舗を撮影した写真ではありません。"
   },
   {
     "id": "L582",
     "title": "ドイツのdm・Rossmannで買う冬のおすすめ8品｜ハンドクリーム、リップ、充電式カイロ",
     "slug": "dm-rossmann-winter-essentials",
     "category": "暮らし・買い物",
-    "summary": "dmとRossmannの冬用品を0.95〜12.99ユーロで比較。香料の有無、容量、季節商品の在庫確認、デュッセルドルフ中心部の2店舗まで、買う前に確認したいポイントをまとめました。",
+    "summary": "ハンドクリームとリップはdmで€1.90、Rossmannで無香料の2品なら€3.38。実物ラベルの写真で香料と容量の見方を解説。冬のお茶や充電式カイロを含む8品と、来店前の在庫の確かめ方を紹介します。",
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
-    "next_review": "2026-12-09",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
+    "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/dm-rossmann-winter-essentials/",
     "article_standard": "2026-11",
     "tags": [
@@ -8902,8 +10009,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式の商品情報・価格・店舗案内を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-09"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-23"
     },
     "official_sources": [
       {
@@ -8939,26 +10046,34 @@
         "url": "https://www.rossmann.de/de/haushalt-ideenwelt-aufladbarer-handwaermer-und-powerbank/p/4068134213167"
       },
       {
-        "title": "dm Düsseldorf・Schadowstraße店",
+        "title": "Rossmann｜商品ページで店舗を選ぶ方法（公式チラシ、PDF）",
+        "url": "https://www.rossmann.de/de/kataloge/angebote/catalogs/2026_kw07_beilage/pdf/complete.pdf#page=18"
+      },
+      {
+        "title": "Rossmann｜アプリでの在庫確認（公式発表、PDF）",
+        "url": "https://unternehmen.rossmann.de/fileadmin/user_upload/04_presse/pressmitteilungen/2024/10_GE_2023/ROSSMANN_Geschaeftsentwicklung_2024.pdf#page=9"
+      },
+      {
+        "title": "dm デュッセルドルフ・シャドウ通り店",
         "url": "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
       },
       {
-        "title": "Rossmann Düsseldorf・Schadowstraße店",
+        "title": "Rossmann デュッセルドルフ・シャドウ通り店",
         "url": "https://www.rossmann.de/de/filialen/nordrhein-westfalen/duesseldorf/schadowstr--73.html"
       }
     ]
   },
   {
     "id": "L584",
-    "title": "ドイツ・NRW発のアウトレット3選｜オホトルプ・バートミュンスターアイフェル・ルールモントの冬セール",
+    "title": "デュッセルドルフ発の冬のアウトレット3選｜年末の営業時間と交通費で選ぶ",
     "slug": "nrw-winter-outlet-shopping",
     "category": "暮らし・買い物",
-    "summary": "デュッセルドルフ発の冬の買い物先を比較。2026年12月の冬セール・祝日営業・交通と駐車代、WMFやadidasの実際の価格例を使い、日帰りする価値を判断できます。",
+    "summary": "12月26・27日に開くのは3施設のどこか。デュッセルドルフからの冬の買い物を、日別の営業時間、WMFの新旧の特売価格、駐車代や往復の交通費で比べます。",
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/nrw-winter-outlet-shopping/",
     "tags": [
       "アウトレット",
@@ -8974,8 +10089,7 @@
     "related_articles": [
       "germany-year-end-sale-shopping",
       "nrw-christmas-opening-hours-2026",
-      "germany-train-travel-guide",
-      "duesseldorf-weekend-trips"
+      "germany-train-travel-guide"
     ],
     "url": "/germany/ja/living/nrw-winter-outlet-shopping/",
     "markdown_path": "/content/living/nrw-winter-outlet-shopping.md",
@@ -8988,47 +10102,113 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-05"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-22"
     },
     "official_sources": [
       {
-        "title": "オホトルプ｜冬セール・年末の営業時間",
+        "title": "オホトルプ｜冬セールと年末年始の営業時間",
         "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/"
       },
       {
-        "title": "オホトルプ｜12月11日の夜間営業と託児",
-        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/christmas-late-night-shopping/"
+        "title": "オホトルプ｜駅からの歩き方、通常の営業時間",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/plane-deinen-besuch/"
       },
       {
-        "title": "バート・ミュンスターアイフェル｜営業日",
+        "title": "オホトルプ｜駐車場とサービス",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/services/"
+      },
+      {
+        "title": "オホトルプ｜adidasの対象商品と最終価格の表示",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01"
+      },
+      {
+        "title": "オホトルプ｜adidasの購入特典と期間",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachtliches-extra-bei-adidas/"
+      },
+      {
+        "title": "バート・ミュンスターアイフェル｜祝日・短縮営業",
         "url": "https://www.cityoutletbadmuenstereifel.com/besuch-planen/oeffnungszeiten/"
       },
       {
-        "title": "バート・ミュンスターアイフェル｜ブランド別価格と期間",
+        "title": "バート・ミュンスターアイフェル｜鉄道・駐車場の案内",
+        "url": "https://www.cityoutletbadmuenstereifel.com/besuch-planen/anfahrt/"
+      },
+      {
+        "title": "バート・ミュンスターアイフェル｜開催中の特売一覧",
         "url": "https://www.cityoutletbadmuenstereifel.com/angebote/"
       },
       {
-        "title": "ルールモント｜アクセス・営業時間",
+        "title": "同施設｜Jack Wolfskinの住所",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/"
+      },
+      {
+        "title": "同施設｜Jack Wolfskinのメーカー希望小売価格からの値引き",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/sale-20/"
+      },
+      {
+        "title": "同施設｜WMF店舗番号と住所",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/"
+      },
+      {
+        "title": "同施設｜WMFのフライパン2点セット",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-pfannenset-2-teilig-4/"
+      },
+      {
+        "title": "同施設｜WMF Perfection 670の12月開始分",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-4/"
+      },
+      {
+        "title": "同施設｜終了済みのWMF Perfection 670の11月分",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-3/"
+      },
+      {
+        "title": "同施設｜Camel Activeの点数別割引",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/"
+      },
+      {
+        "title": "ルールモント｜日付別の営業時間、車と鉄道での行き方",
         "url": "https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/"
       },
       {
-        "title": "adidas｜Samba OG、品番LA2456",
-        "url": "https://www.adidas.de/samba-og-schuh/LA2456.html"
+        "title": "ルールモント｜クリスマスセールの期間と対象",
+        "url": "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/christmas-sale/"
+      },
+      {
+        "title": "ルールモント｜ブランド別の割引条件",
+        "url": "https://www.mcarthurglen.com/de/outlets/nl/designer-outlet-roermond/angebote/"
+      },
+      {
+        "title": "ルールモント｜通常駐車場の料金",
+        "url": "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/services/"
+      },
+      {
+        "title": "ドイツ鉄道｜日付・目的駅別の乗り継ぎ",
+        "url": "https://www.bahn.de/service/fahrplaene/"
+      },
+      {
+        "title": "オランダ鉄道｜運賃と運行状況",
+        "url": "https://www.ns.nl/en"
+      },
+      {
+        "title": "ドイツ消費者センター｜贈り物の店頭交換と不具合の違い",
+        "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498"
       }
-    ]
+    ],
+    "image_caption": "オランダ・ルールモントのアウトレット入口と観覧車（2024年11月撮影）",
+    "image_credit": "© Anil Öztas"
   },
   {
     "id": "L588",
     "title": "ドイツの年末セール2026｜スーパーの特売日・値札・アプリ割引の読み方",
     "slug": "germany-year-end-sale-shopping",
     "category": "暮らし・買い物",
-    "summary": "2026年12月のALDI SÜDの期間限定商品とデュッセルドルフのREWEの価格を例に、年末の買い出し日、kg単価、30日間の最低価格、Lidl・REWEのアプリ条件を解説します。",
+    "summary": "REWEの広告で合計4.63ユーロの3品をかごに入れると、レジでいくら払う？ 12月の実例でデポジットとアプリ還元を分け、ALDI SÜDとNRWのスーパーの年末営業日を確かめます。",
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-year-end-sale-shopping/",
     "tags": [
       "年末セール",
@@ -9058,52 +10238,94 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-07"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-20"
     },
     "official_sources": [
       {
-        "title": "ALDI SÜD｜週別の企画商品・開始日",
-        "url": "https://www.aldi-sued.de/tools/features/angebote"
+        "title": "REWE｜デュッセルドルフ・Oberbilker Allee 55支店の特別営業時間",
+        "url": "https://www.rewe.de/marktseite/duesseldorf/1478434/rewe-markt-oberbilker-allee-55/"
       },
       {
-        "title": "REWE｜デュッセルドルフ・Oberbilker Allee 55支店の広告",
+        "title": "REWE｜同店の週替わり広告（掲載商品は毎週更新）",
         "url": "https://www.rewe.de/angebote/duesseldorf/1478434/rewe-oberbilker-allee-55/"
       },
       {
-        "title": "REWE Bonus｜対象商品の還元",
+        "title": "ALDI SÜD｜12月23・24・31日の営業時間と例外",
+        "url": "https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-sued-oeffnungszeiten-weihnachten"
+      },
+      {
+        "title": "ALDI SÜD｜週替わり商品と販売開始日",
+        "url": "https://www.aldi-sued.de/tools/features/angebote"
+      },
+      {
+        "title": "ALDI SÜD｜スペイン産有機マンダリンの量と単価",
+        "url": "https://www.aldi-sued.de/produkt/bio-naturland-bio-mandarinen-750-g-000000000000484273"
+      },
+      {
+        "title": "ALDI SÜD｜シナモン風味のプラムの固形量と単価",
+        "url": "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-pflaumen-580-ml-zimt-000000000595998001"
+      },
+      {
+        "title": "REWE｜Bonus-Aktionenの対象品と会員証",
         "url": "https://www.rewe.de/bonus/bonus-aktionen"
       },
       {
-        "title": "Lidl｜クーポンの使い方",
+        "title": "REWE｜Bonus-Couponsの有効化",
+        "url": "https://www.rewe.de/bonus/bonus-coupons"
+      },
+      {
+        "title": "REWE｜貯めた還元額の利用方法",
+        "url": "https://www.rewe.de/bonus/einloesen"
+      },
+      {
+        "title": "Lidl｜Lidl Plusの登録からクーポン利用まで",
         "url": "https://www.lidl.de/c/wie-funktioniert-lidl-plus/s10011363"
       },
       {
-        "title": "EDEKA｜支店別の営業時間・広告の探し方",
+        "title": "EDEKA｜店舗の探し方とチラシの対象店舗",
         "url": "https://www.edeka.de/services/fragen-und-antworten/"
       },
       {
-        "title": "ドイツ価格表示令｜単価の表示",
+        "title": "NRW州店舗営業時間法第4条など｜12月24日の一般の店",
+        "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
+      },
+      {
+        "title": "NRW州祝日法第2条｜年末年始の祝日",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "ドイツ価格表示令第4条｜単価表示の原則と例外",
         "url": "https://www.gesetze-im-internet.de/pangv_2022/__4.html"
       },
       {
-        "title": "ドイツ価格表示令｜値下げ時の最低価格表示と例外",
+        "title": "同第5条｜基準単位と固形量",
+        "url": "https://www.gesetze-im-internet.de/pangv_2022/__5.html"
+      },
+      {
+        "title": "同第7条｜デポジットの別表示",
+        "url": "https://www.gesetze-im-internet.de/pangv_2022/__7.html"
+      },
+      {
+        "title": "同第11条｜値下げ前の最低価格と例外",
         "url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
       }
-    ]
+    ],
+    "image_caption": "ミュンヘンのスーパーで売られていたクリスマス商品（2005年撮影）。記事の特売価格は2026年の公式情報に基づきます。",
+    "image_credit": "Mattes"
   },
   {
     "id": "L587",
     "title": "ドイツの大掃除に役立つdm・Actionの7品｜水垢、窓、キッチンの買い物リスト",
     "slug": "dm-action-year-end-cleaning",
     "category": "暮らし・買い物",
-    "summary": "浴室の水垢、窓の拭き跡、台所の油汚れに合わせて掃除用品を選ぶガイド。dmとActionの7品を容量・価格・使える素材で比較し、2〜4ユーロ台で始める組み合わせを紹介します。",
+    "summary": "浴室の水垢、窓の拭き筋、食器の洗い物に、今ある道具で足りる？ ドイツのdmとActionの7品を比較。浴室は€1.84、窓は道具があれば€0から。素材別の注意と裏ラベルの読み方も紹介します。",
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
-    "next_review": "2026-12-09",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
+    "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/dm-action-year-end-cleaning/",
     "article_standard": "2026-11",
     "tags": [
@@ -9136,21 +10358,13 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式の商品情報・価格・店舗案内を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-09"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-23"
     },
     "official_sources": [
       {
         "title": "Spargo Mikrofasertücher",
         "url": "https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/"
-      },
-      {
-        "title": "Denkmit Badreiniger",
-        "url": "https://www.dm.de/p/d/3157659/denkmit-badreiniger"
-      },
-      {
-        "title": "Denkmit Glasreiniger mit Glanzschutz-Formel",
-        "url": "https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel"
       },
       {
         "title": "C&C Teleskop-Fensterabzieher",
@@ -9161,6 +10375,14 @@
         "url": "https://www.action.com/de-de/p/2581914/fugenburste/"
       },
       {
+        "title": "Denkmit Badreiniger",
+        "url": "https://www.dm.de/p/d/3157659/denkmit-badreiniger"
+      },
+      {
+        "title": "Denkmit Glasreiniger mit Glanzschutz-Formel",
+        "url": "https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel"
+      },
+      {
         "title": "Denkmit Spülmittel Ultra Sensitive",
         "url": "https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive"
       },
@@ -9169,20 +10391,28 @@
         "url": "https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate"
       },
       {
-        "title": "dm Düsseldorf・Schadowstraße店",
-        "url": "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
-      },
-      {
-        "title": "Action Düsseldorf-Bilk店",
-        "url": "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
-      },
-      {
-        "title": "ドイツ消費者センター｜家庭の掃除用品",
+        "title": "ドイツ消費者センター｜日常の掃除道具と窓の拭き方",
         "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742"
       },
       {
-        "title": "ドイツ連邦リスク評価研究所｜家庭用品の扱い",
+        "title": "ドイツ消費者センター｜家庭の洗剤と混用の注意（PDF）",
+        "url": "https://www.verbraucherzentrale.de/media/21069/download#page=4"
+      },
+      {
+        "title": "ドイツ連邦リスク評価研究所｜子どもの誤飲事故と家庭用品の保管（PDF）",
         "url": "https://mobil.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf"
+      },
+      {
+        "title": "ボッシュ｜食洗機用洗剤の選び方（取扱説明書15ページ、PDF）",
+        "url": "https://media3.bosch-home.com/Documents/9000006533_B.pdf#page=15"
+      },
+      {
+        "title": "dm デュッセルドルフ・シャドウ通り店",
+        "url": "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
+      },
+      {
+        "title": "Action デュッセルドルフ・ビルク店",
+        "url": "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
       }
     ]
   },
@@ -9203,8 +10433,8 @@
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "canonical_url": "/germany/ja/living/christmas-holiday-medical-care-germany/",
     "tags": [
@@ -9230,8 +10460,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-04"
     },
     "official_sources": [
       {
@@ -9249,6 +10479,10 @@
       {
         "title": "北ライン法定健康保険医協会：デュッセルドルフの当番診療",
         "url": "https://patienten.kvno.de/service/notdienst/duesseldorf"
+      },
+      {
+        "title": "北ライン法定健康保険医協会：2026/27年末年始のオンライン診療",
+        "url": "https://patienten.kvno.de/service/notdienst"
       },
       {
         "title": "連邦公的健康情報：子どもが医師の診察を必要とする場合",
@@ -10825,8 +12059,8 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-12-02",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "canonical_url": "/germany/ja/living/christmas-tree-disposal-nrw/",
     "tags": [
@@ -10846,8 +12080,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-02",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2027-01-04"
     },
     "official_sources": [
       {
@@ -10855,8 +12089,16 @@
         "url": "https://www.awista-kommunal.de/abfall-abc/weihnachtsbaum"
       },
       {
-        "title": "AWISTA Kommunal｜地区別回収日（掲載は2026年1月分）",
-        "url": "https://www.awista-kommunal.de/weihnachtsbaum"
+        "title": "AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）",
+        "url": "https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17"
+      },
+      {
+        "title": "AWISTA Kommunal｜2027年の住所別回収日が公開",
+        "url": "https://www.awista-kommunal.de/aktuelles/abfallkalender-2027-verteilung-hat-begonnen-termine-fuer-2027-sind-online"
+      },
+      {
+        "title": "AWISTA Kommunal｜住所別回収カレンダー",
+        "url": "https://www.awista-kommunal.de/abfallkalender"
       },
       {
         "title": "AWB Köln｜クリスマスツリーの回収・持込方法",
@@ -10876,6 +12118,85 @@
       }
     ],
     "image_caption": "AI生成の編集イメージ。冬の住宅街でクリスマスツリーを回収場所に運ぶ住民。",
+    "image_credit": "J-Connect"
+  },
+  {
+    "id": "L591",
+    "slug": "germany-political-system-guide",
+    "url": "/germany/ja/living/germany-political-system-guide/",
+    "markdown_path": "/content/living/germany-political-system-guide.md",
+    "home_visible": true,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "living",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（AI照合）2026-12-10：Bundestag、Bundeswahlleiterin、Bundesrat、EU Commissionの公式資料に照合",
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-06-10"
+    },
+    "title": "ドイツの政治の仕組み完全ガイド｜選挙・議会・政府・州とEUを図でやさしく解説",
+    "category": "役所・滞在",
+    "summary": "ドイツ政治の全体像を初心者向けの立体模型と図で解説。連邦・州・自治体、二つの票、連立政権、連邦議会と連邦参議院、法律の成立、EUとの関係、日本人の選挙権まで一冊でわかります。",
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-10",
+    "updated_at": "2026-12-10",
+    "last_verified": "2026-12-10",
+    "next_review": "2027-06-10",
+    "canonical_url": "/germany/ja/living/germany-political-system-guide/",
+    "tags": [
+      "ドイツ政治",
+      "選挙",
+      "連邦議会",
+      "連邦参議院",
+      "連立政権",
+      "州",
+      "EU",
+      "初心者"
+    ],
+    "related_articles": [
+      "einbuergerung-germany-japanese"
+    ],
+    "official_sources": [
+      {
+        "title": "ドイツ連邦議会｜基本法",
+        "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+      },
+      {
+        "title": "ドイツ連邦議会｜役割と権力分立",
+        "url": "https://www.bundestag.de/parlament/aufgaben-197186"
+      },
+      {
+        "title": "連邦選挙管理官｜2025年以降の連邦議会選挙制度",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/informationen-waehler/wahlsystem.html"
+      },
+      {
+        "title": "ドイツ連邦議会｜法律の制定",
+        "url": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu"
+      },
+      {
+        "title": "ドイツ連邦議会｜首相の選出",
+        "url": "https://www.bundestag.de/parlament/aufgaben/kanzlerwahl"
+      },
+      {
+        "title": "連邦参議院｜州の参加",
+        "url": "https://www.bundesrat.de/"
+      },
+      {
+        "title": "連邦選挙管理官｜EU市民の選挙権",
+        "url": "https://www.bundeswahlleiterin.de/service/glossar/u/unionsbuerger.html"
+      },
+      {
+        "title": "欧州委員会｜EU法の種類",
+        "url": "https://commission.europa.eu/law/law-making-process/types-eu-law_en"
+      }
+    ],
+    "image": "/assets/img/living/germany-political-system-guide.webp",
+    "image_alt": "連邦議会、州議会、自治体と住民のつながりを表現した立体模型",
+    "image_caption": "AI生成の編集イメージ。連邦・州・自治体のつながりを立体模型で表現。実際の建物や人物の再現ではありません。",
     "image_credit": "J-Connect"
   }
 ]

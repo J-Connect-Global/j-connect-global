@@ -1491,11 +1491,10 @@
 
       els.detailContent.innerHTML = `
         <div class="detail-layout${hasImages ? "" : " no-image"}">
-          ${galleryHtml}
           <div class="detail-content">
             ${closedNotice}
             <span class="category-badge">${escapeHtml(t(post._postType))}</span>
-            <span class="subcategory-badge">${escapeHtml(t(post._subcategory))}</span>
+            ${post._subcategory && post._subcategory !== "その他" && post._subcategory !== post._postType ? `<span class="subcategory-badge">${escapeHtml(t(post._subcategory))}</span>` : ""}
             <h2 id="detailTitle">${escapeHtml(titleFor(post))}</h2>
             ${socialShareTriggerHtml({
               url: shareHref,
@@ -1508,17 +1507,16 @@
               <span class="status-badge ${post._isClosed ? "is-closed" : ""}">${escapeHtml(t(statusLabel))}</span>
               ${post._urgent ? `<span class="trust-badge urgent">${escapeHtml(t("急募"))}</span>` : ""}
               ${post._japaneseOk ? `<span class="trust-badge japanese">${escapeHtml(t("日本語OK"))}</span>` : ""}
-              ${post._images.length ? `<span class="trust-badge">${escapeHtml(t("写真あり"))}</span>` : ""}
             </div>
             <div class="detail-facts">
               <div class="fact"><div class="fact-label">${escapeHtml(t("地域"))}</div><div class="fact-value">${escapeHtml(placeFor(post._location))}</div></div>
               <div class="fact"><div class="fact-label">${escapeHtml(t("投稿日"))}</div><div class="fact-value">${escapeHtml(formatDate(post._date))}</div></div>
-              <div class="fact"><div class="fact-label">${escapeHtml(t("投稿の種類"))}</div><div class="fact-value">${escapeHtml(t(post._postType))}</div></div>
-              <div class="fact"><div class="fact-label">${escapeHtml(t("詳しい内容"))}</div><div class="fact-value">${escapeHtml(t(post._subcategory))}</div></div>
-              <div class="fact"><div class="fact-label">${escapeHtml(t("元カテゴリ"))}</div><div class="fact-value">${escapeHtml(t(post._categoryRaw || "未設定"))}</div></div>
               ${updatedText ? `<div class="fact"><div class="fact-label">${escapeHtml(t("更新日"))}</div><div class="fact-value">${escapeHtml(updatedText)}</div></div>` : ""}
             </div>
-            <p class="detail-body">${escapeHtml(bodyFor(post) || t("詳細本文は未設定です。"))}</p>
+            <div class="detail-reading">
+              ${galleryHtml}
+              <p class="detail-body">${escapeHtml(bodyFor(post) || t("詳細本文は未設定です。"))}</p>
+            </div>
             <div data-cm-dynamic></div>
             <div class="detail-actions">
               <a class="btn btn-secondary" href="${escapeHtml(shareHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("新しいタブで詳細"))}</a>

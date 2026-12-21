@@ -277,10 +277,10 @@ function communityPage(post, all, layout, now) {
   const replies = Array.isArray(post.public_replies) ? post.public_replies.filter(reply => reply && !reply.deleted) : [];
   const replySection = `<section class="public-detail-section cm-thread" data-community-replies="${escapeHtml(post.id)}" data-post-title="${escapeHtml(post.title)}" data-post-status="${canContact ? 'active' : 'closed'}"><h2>公開返信</h2><p>公開返信はすぐに掲載されます。メールアドレスは公開されません。</p><div data-reply-items>${replies.length ? replies.map((reply, index) => `<article class="cm-reply" id="reply-${escapeHtml(reply.id)}" data-reply-id="${escapeHtml(reply.id)}" data-reply-number="${Number(reply.number) || index + 1}" data-reply-to="${escapeHtml(reply.reply_to || '')}" data-reply-to-number="${Number(reply.reply_to_number) || 0}" data-post-author="${reply.is_post_author === true}"><h3>#${Number(reply.number) || index + 1} <span data-reply-nickname data-jconnect-original>${escapeHtml(reply.nickname)}</span></h3><p class="cm-body" data-reply-body data-jconnect-original>${escapeHtml(reply.body)}</p><time datetime="${escapeHtml(reply.published_at)}">${escapeHtml(displayDate(reply.published_at))}</time></article>`).join('') : '<p>公開返信はまだありません。</p>'}</div><noscript><p>ページ内の返信・送信にはJavaScriptを有効にしてください。</p></noscript></section>`;
   const imageAlt = text(post.image_alt) || text(post.title) || "投稿画像";
-  const gallery = images.length ? `<section class="public-detail-section" aria-label="投稿画像"><span id="public-detail-photo-action" hidden>投稿画像を拡大</span><div class="public-detail-gallery">${images.map((image, index) => {
+  const gallery = images.length ? `<section class="board-photos" aria-label="投稿画像"><span id="public-detail-photo-action" hidden>投稿画像を拡大</span><div class="public-detail-gallery">${images.map((image, index) => {
     const alt = `${imageAlt}${images.length > 1 ? ` ${index + 1}` : ""}`;
     const imageId = `public-detail-photo-${index}`;
-    return `<button class="public-detail-gallery-item" type="button" data-lightbox-open data-lightbox-index="${index}" aria-labelledby="public-detail-photo-action ${imageId}"><img id="${imageId}" data-jconnect-original src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" width="1200" height="900" loading="lazy" decoding="async"></button>`;
+    return `<button class="public-detail-gallery-item" type="button" data-lightbox-open data-lightbox-index="${index}" aria-labelledby="public-detail-photo-action ${imageId}"><img id="${imageId}" data-jconnect-original src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" width="1200" height="900" loading="${index ? "lazy" : "eager"}" decoding="async">${index ? "" : '<span aria-hidden="true">投稿画像を拡大</span>'}</button>`;
   }).join("")}</div></section>
         <dialog class="public-detail-lightbox" data-public-lightbox aria-label="投稿画像の拡大表示">
           <button class="public-detail-lightbox-close" type="button" data-lightbox-close aria-label="拡大表示を閉じる">×</button>
@@ -293,13 +293,18 @@ function communityPage(post, all, layout, now) {
     <nav class="public-detail-breadcrumbs" aria-label="パンくず"><a href="/germany/ja/">ホーム</a> / <a href="/germany/ja/community/">交流・掲示板</a> / 投稿詳細</nav>
     <article class="public-detail-card">
       <div class="public-detail-content">
-        <p class="public-detail-eyebrow" data-jconnect-original>${escapeHtml(text(post.category1) || "交流・掲示板")}</p>
+        <div class="board-topline">
+          <p class="public-detail-eyebrow" data-jconnect-original>${escapeHtml([text(post.category1) || "交流・掲示板", text(post.category2) !== "その他" && text(post.category2) !== text(post.category1) ? text(post.category2) : ""].filter(Boolean).join(" / "))}</p>
+          <div class="public-detail-actions">${publicBookmark(route)}</div>
+        </div>
         <h1 data-jconnect-original>${escapeHtml(text(post.title) || "投稿タイトル未設定")}</h1>
         <ul class="public-detail-meta"><li>投稿日 ${escapeHtml(displayDate(post.published_at || post.created_at) || "日付未設定")}</li>${displayDate(post.updated_at) ? `<li>更新日 ${escapeHtml(displayDate(post.updated_at))}</li>` : ""}</ul>
-        <div class="public-detail-actions">${publicBookmark(route)}</div>
-        ${facts([["カテゴリ", [post.category1, post.category2].map(text).filter(Boolean).join(" / ")], ["地域", [post.city, post.region].map(text).filter(Boolean).join(" / ")], ["価格・条件", post.price], ["予定日", communityPlannedDate(post.event_date || post.availability_date)]])}
-        ${gallery}
-        <section class="public-detail-section"><h2>投稿内容</h2><div class="public-detail-copy" data-jconnect-original>${escapeHtml(post.body || post.summary || "内容はありません。")}</div></section>
+        ${facts([["地域", [post.city, post.region].map(text).filter(Boolean).join(" / ")], ["価格・条件", post.price], ["予定日", communityPlannedDate(post.event_date || post.availability_date)]])}
+        <section class="board-story">
+          ${gallery}
+          <h2>投稿内容</h2>
+          <div class="public-detail-copy" data-jconnect-original>${escapeHtml(post.body || post.summary || "内容はありません。")}</div>
+        </section>
         ${replySection}
         <div class="public-detail-section public-detail-actions"><a class="public-detail-button public-detail-button--secondary" href="${escapeHtml(reportHref)}">投稿を通報</a></div>
         <section class="public-detail-section"><h2>関連する投稿</h2><div class="public-detail-related">${related.length ? related.map((item) => `<a href="${escapeHtml(assertPublicDetailUrl("community", item.detail_url, item.id || item.post_id))}"><strong data-jconnect-original>${escapeHtml(item.title)}</strong><span data-jconnect-original>${escapeHtml([item.category1, item.city || item.region].map(text).filter(Boolean).join(" / "))}</span></a>`).join("") : "<p>関連する公開投稿はまだありません。</p>"}</div></section>

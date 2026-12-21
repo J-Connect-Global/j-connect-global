@@ -5831,15 +5831,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect editorial (ELSTER 2022 instructions, NRW tax FAQ, EStG §§32b/46, AO §§169/170 and BMF EStH 2022 §9a checked 2026-12-21; cross-border cases retain professional-review advice)",
+      "last_reviewed_at": "2026-12-21",
+      "next_review_due": "2027-01-02"
     },
     "title": "2022年分の税金の還付申告は2026年12月31日まで｜会社員が自分から出す申告は4年が期限",
     "category": "お金・税金",
     "summary": "ドイツでは、申告の義務がない会社員でも、自分から確定申告を出せば払いすぎた所得税が戻ることがあります。この「任意の申告」は4年以内が期限で、2022年分は2026年12月31日までに税務署に届く必要があり、延長はできません。戻りやすい人の例と、間に合わせるための手順を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-21",
     "tags": [
       "確定申告",
       "税金",
@@ -5851,7 +5851,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-21",
     "related_articles": [
       "tax-id-steuernummer-steuerklasse",
       "germany-january-2027-changes",
@@ -5887,6 +5887,14 @@
         "url": "https://www.gesetze-im-internet.de/ao_1977/__169.html"
       },
       {
+        "title": "連邦司法省：所得税法 第32b条（累進留保）",
+        "url": "https://www.gesetze-im-internet.de/estg/__32b.html"
+      },
+      {
+        "title": "連邦財務省：2022年所得税ハンドブック 第9a条（給与所得者の概算控除）",
+        "url": "https://ao.bundesfinanzministerium.de/esth/2022/A-Einkommensteuergesetz/II-Einkommen/4-Ueberschuss-der-Einnahmen-ueber-die-Werbungskosten/Paragraf-9a/paragraf-9a.html"
+      },
+      {
         "title": "NRW州財務行政：会社員のための税のヒント（様式N）",
         "url": "https://www.finanzverwaltung.nrw.de/steuertipps-fuer-arbeitnehmerinnen-und-arbeitnehmer"
       },
@@ -5901,7 +5909,7 @@
     ],
     "image": "/assets/img/events/tax-refund-2022-deadline-december-2026.webp",
     "image_alt": "年末に自宅で確定申告書類を整理する人",
-    "next_review": "2026-12-15",
+    "next_review": "2027-01-02",
     "image_caption": "AI生成の編集イメージ。年末に自宅で確定申告書類を整理する人。",
     "image_credit": "J-Connect"
   },

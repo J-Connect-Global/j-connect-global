@@ -457,8 +457,14 @@
     #detailModal .detail-layout.no-image{max-width:none}
     #detailModal .detail-layout.no-image .detail-content{padding:16px clamp(18px,4vw,36px) 28px}
     #detailModal .detail-content .cm-thread > h2{font-size:clamp(18px,2vw,21px);line-height:1.35;margin-bottom:8px}
-    #detailModal .detail-facts{gap:6px;margin-top:12px}
-    #detailModal .detail-facts .fact{padding:5px 8px}
+    #detailModal .detail-meta{margin:0;align-items:center;gap:6px}
+    #detailModal .detail-meta .social-share{margin:0 0 0 auto;width:auto}
+    #detailModal .detail-meta .status-badge{border-radius:6px;padding:3px 8px;font-size:12px;font-weight:700}
+    #detailModal .detail-facts{gap:6px 14px;margin-top:10px;align-items:center}
+    #detailModal .detail-facts .detail-price{margin:0;font-size:18px}
+    #detailModal .detail-content #detailTitle{text-wrap:balance}
+    #detailModal .detail-facts .fact{padding:0;border:0;background:transparent}
+    #detailModal .fact-label,#detailModal .fact-value{font-size:13px;font-weight:500;color:var(--color-text-muted,#50647b)}
     #detailModal .detail-body{overflow-wrap:anywhere}
     @media (max-width:520px){
       #detailModal .detail-layout.no-image .detail-content{padding:12px 16px 22px}

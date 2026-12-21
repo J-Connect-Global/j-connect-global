@@ -270,6 +270,10 @@ function communityPage(post, all, layout, now) {
   const title = `${text(post.title) || "交流・掲示板の投稿"} | ${SITE_NAME}`;
   const description = compact(post.summary || post.body || post.title) || `${SITE_NAME}の交流・掲示板の公開投稿です。`;
   const images = [...new Set([...(Array.isArray(post.image_urls) ? post.image_urls : []), post.image_url].map(safeImageUrl).filter(Boolean))];
+  const category = text(post.category1) || "交流・掲示板";
+  const subcategory = text(post.category2);
+  const categoryLabel = subcategory && subcategory !== "その他" && subcategory !== category
+    ? `${category} / ${subcategory}` : category;
   const related = relatedCommunity(post, all);
   const contactHref = `/germany/ja/community/contact/?post_id=${encodeURIComponent(post.id)}`;
   const reportHref = `/germany/ja/community/report/?post_id=${encodeURIComponent(post.id)}`;
@@ -294,7 +298,7 @@ function communityPage(post, all, layout, now) {
     <article class="public-detail-card">
       <div class="public-detail-content">
         <div class="board-topline">
-          <p class="public-detail-eyebrow" data-jconnect-original>${escapeHtml([text(post.category1) || "交流・掲示板", text(post.category2) !== "その他" && text(post.category2) !== text(post.category1) ? text(post.category2) : ""].filter(Boolean).join(" / "))}</p>
+          <p class="public-detail-eyebrow" data-jconnect-original>${escapeHtml(categoryLabel)}</p>
           <div class="public-detail-actions">${publicBookmark(route)}</div>
         </div>
         <h1 data-jconnect-original>${escapeHtml(text(post.title) || "投稿タイトル未設定")}</h1>

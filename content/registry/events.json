@@ -2790,9 +2790,13 @@
     "id": "N021",
     "content_type": "news",
     "category": "交通・車",
-    "title": "Deutschlandticketは2027年66.80ユーロへ｜DB利用者は11月30日までに確認",
-    "summary": "2027年1月から66.80ユーロ。DBの既存契約は注文日と契約者で11月30日の同意要否が変わり、全額会社負担のJobticketや学生定期券には別扱いがあります。DB以外の期限は各社の案内を確認します。",
+    "title": "Deutschlandticketは2027年66.80ユーロへ｜DB契約は12月31日まで再有効化",
+    "summary": "DBで11月30日の回答期限を逃して解約予定になったDeutschlandticketは、2026年12月31日まで再有効化できます。2027年1月以降は新規契約が必要です。",
     "official_sources": [
+      {
+        "title": "Deutsche Bahn：解約予定のDeutschlandticketを2026年12月31日まで再有効化する方法",
+        "url": "https://www.bahn.de/faq/kuendigung"
+      },
       {
         "title": "Deutsche Bahn：Deutschlandticketの契約変更FAQ（回答期限・撤回・48時間の反映）",
         "url": "https://www.bahn.de/bahnbusiness/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt"
@@ -2818,7 +2822,7 @@
     "area": "ドイツ全土",
     "location": "",
     "event_date": "2027年1月1日から新料金",
-    "next_review": "2026-11-15",
+    "next_review": "2027-01-02",
     "tags": [
       "Deutschlandticket",
       "公共交通",
@@ -2833,10 +2837,10 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-11-20",
-    "last_verified": "2026-11-20",
+    "updated_at": "2026-12-21",
+    "last_verified": "2026-12-21",
     "canonical_url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
-    "official_url": "https://www.bahn.de/bahnbusiness/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt",
+    "official_url": "https://www.bahn.de/faq/kuendigung",
     "url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
     "markdown_path": "/content/events/news/deutschlandticket-2027-price-consent.md",
     "home_visible": false,
@@ -2847,9 +2851,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-20",
-      "next_review_due": "2026-11-25"
+      "reviewed_by": "J-Connect editorial (DB official FAQs checked 2026-12-21; seller-specific deadlines not generalized)",
+      "last_reviewed_at": "2026-12-21",
+      "next_review_due": "2027-01-02"
     },
     "image": "/assets/images/living/german-regional-train-editorial-v1.webp",
     "image_alt": "地域列車のホームで公式アプリを確認する旅行者の編集イメージ",

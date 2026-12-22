@@ -27,8 +27,10 @@ for (const lang of ['ja', 'en']) {
       expect(await index.evaluateAll(links => links.map(a => a.getAttribute('href')))).toEqual(targets);
       expect(await pins.evaluateAll(links => links.every(a => !!document.getElementById(a.getAttribute('href').slice(1))))).toBe(true);
       allTargets.push(...targets);
-      await index.first().click();
+      await pins.first().click();
       await expect.poll(() => decodeURIComponent(new URL(page.url()).hash)).toBe(targets[0]);
+      await index.last().click();
+      await expect.poll(() => decodeURIComponent(new URL(page.url()).hash)).toBe(targets.at(-1));
     }
     expect(new Set(allTargets).size).toBe(33);
     const galleries = body.locator('[data-article-gallery]');

@@ -19,7 +19,6 @@ export function travelAtlasTranslations() {
 export function renderTravelAtlas(atlas, escape) {
   if (!atlas.splitByGroup) return renderTravelAtlasPanel(atlas, escape);
   return `<div class="travel-atlas-by-duration">
-  <p>${labels.hint[0]}</p>
   ${atlas.groups.map((group, i) => `<section class="travel-atlas-duration" aria-labelledby="travel-atlas-duration-${i + 1}">
     <h3 id="travel-atlas-duration-${i + 1}" class="travel-atlas-duration-heading">${escape(group[0])}</h3>
     ${renderTravelAtlasPanel(atlas, escape, i)}
@@ -36,7 +35,9 @@ function renderTravelAtlasPanel(atlas, escape, groupIndex) {
   const countryText = countries.map(([name, x, y]) => `<text x="${x}" y="${y}">${escape(name)}</text>`).join('');
   const [ox, oy, tx, ty] = origin;
   const originText = `<circle class="travel-atlas-origin" cx="${ox}" cy="${oy}" r="4.3"/><text class="travel-atlas-origin-label" x="${tx}" y="${ty}">Düsseldorf</text>`;
-  const markers = stops.map(({number, anchor, name, marker: [x,y]}) => `<a href="#${escape(anchor)}" aria-label="${escape(number + ' ' + name[0])}"><circle cx="${x}" cy="${y}" r="12"/><text x="${x}" y="${y}" aria-hidden="true">${number}</text></a>`).join('');
+  const markers = stops.map(({number, anchor, name, marker: [x,y]}) => split
+    ? `<a href="#${escape(anchor)}" aria-label="${escape(number + ' ' + name[0])}" transform="translate(${x} ${y})"><circle r="12"/><text>${number}</text></a>`
+    : `<a href="#${escape(anchor)}" aria-label="${escape(number + ' ' + name[0])}"><circle cx="${x}" cy="${y}" r="12"/><text x="${x}" y="${y}" aria-hidden="true">${number}</text></a>`).join('');
   const links = items => items.map(s => `<li><a href="#${escape(s.anchor)}"><span class="christmas-atlas-number">${s.number}</span><span>${escape(s.name[0])}</span></a></li>`).join('');
   const index = split
     ? `<ol>${links(stops)}</ol>`
@@ -44,13 +45,13 @@ function renderTravelAtlasPanel(atlas, escape, groupIndex) {
   return `<div class="christmas-atlas-map-panel travel-atlas${stops.length > 10 ? ' travel-atlas--many' : ''}"${split ? ' data-travel-map-mode="illustrated-only"' : ''}>
   <figure class="christmas-atlas-map">
     <svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" aria-label="${escape(split ? groups[groupIndex][0] : labels.title[0])}">
-      <g aria-hidden="true">${land}</g>
+      ${split && groupIndex > 0 ? '<use href="#weekend-atlas-background" aria-hidden="true"/>' : `${split ? '<g id="weekend-atlas-background">' : ''}<g aria-hidden="true">${land}</g>
       <g class="travel-atlas-labels" aria-hidden="true">${countryText}</g>
-      <g aria-hidden="true">${originText}</g>
+      <g aria-hidden="true">${originText}</g>${split ? '</g>' : ''}`}
       <g class="christmas-atlas-map-leaders" aria-hidden="true">${leaders}</g>
       <g class="christmas-atlas-map-markers">${markers}</g>
     </svg>
-    <figcaption>${labels.data[0]} · <a href="https://www.naturalearthdata.com/">Natural Earth</a></figcaption>
+    ${!split || groupIndex === 0 ? `<figcaption>${labels.data[0]} · <a href="https://www.naturalearthdata.com/">Natural Earth</a></figcaption>` : ''}
   </figure>
   <nav class="christmas-atlas-index" aria-label="${escape(split ? groups[groupIndex][0] : labels.index[0])}">${split ? '' : `<p>${labels.hint[0]}</p>`}${index}</nav>
 </div>`;

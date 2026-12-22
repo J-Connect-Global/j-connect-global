@@ -128,6 +128,8 @@ for (const article of articles) {
   const html = read(htmlRel);
   if (atlas) {
     assert(html.includes('class="christmas-atlas-map-panel travel-atlas'), `${slug}: rendered numbered map missing`);
+    assert(count(html, 'data-travel-map-mode="illustrated-only"') === 3, `${slug}: expected one numbered map per trip duration`);
+    assert(html.includes('data-guide-media=""'), `${slug}: Google map switch must be disabled`);
     assert(count(html, 'data-gallery-asset="duesseldorf-weekend-trips-venue-galleries"') === 33, `${slug}: expected 33 destination galleries`);
   } else if (isCountry) {
     assert(html.includes(`src="/assets/images/living/${slug.replace(/-travel-guide$/, '')}-route-overview.svg"`), `${slug}: rendered country overview is absent`);

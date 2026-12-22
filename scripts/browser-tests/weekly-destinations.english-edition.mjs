@@ -7,10 +7,32 @@ for (const lang of ['ja', 'en']) {
     await openRoute(page, `/germany/${lang}/living/duesseldorf-weekend-trips/`);
     const body = page.locator('.article-body');
     const map = body.locator('.travel-atlas');
-    await expect(map.locator('.christmas-atlas-map-markers a')).toHaveCount(33);
-    await expect(map.locator('.christmas-atlas-index a')).toHaveCount(33);
-    const targets = await map.locator('.christmas-atlas-map-markers a').evaluateAll(links => links.map(a => a.getAttribute('href')).every(h => document.getElementById(h.slice(1))));
-    expect(targets).toBe(true);
+    await expect(map).toHaveCount(3);
+    await expect(body.locator('.guide-map, .cologne-map-switches, iframe[src*="google.com/maps"]')).toHaveCount(0);
+    const durations = lang === 'ja'
+      ? ['日帰り（14か所）', '1泊2日（15か所）', '2泊3日（4か所）']
+      : ['Day trips (14)', '1 night, 2 days (15)', '2 nights, 3 days (4)'];
+    await expect(body.locator('.travel-atlas-duration-heading')).toHaveText(durations);
+    const allTargets = [];
+    for (const [i, [start, count]] of [[1, 14], [15, 15], [30, 4]].entries()) {
+      const panel = map.nth(i);
+      await expect(panel).toBeVisible();
+      const pins = panel.locator('.christmas-atlas-map-markers a');
+      const index = panel.locator('.christmas-atlas-index a');
+      await expect(pins).toHaveCount(count);
+      await expect(index).toHaveCount(count);
+      await expect(pins.locator('text')).toHaveText(Array.from({ length: count }, (_, n) => String(start + n)));
+      await expect(index.locator('.christmas-atlas-number')).toHaveText(Array.from({ length: count }, (_, n) => String(start + n)));
+      const targets = await pins.evaluateAll(links => links.map(a => a.getAttribute('href')));
+      expect(await index.evaluateAll(links => links.map(a => a.getAttribute('href')))).toEqual(targets);
+      expect(await pins.evaluateAll(links => links.every(a => !!document.getElementById(a.getAttribute('href').slice(1))))).toBe(true);
+      allTargets.push(...targets);
+      await pins.first().click();
+      await expect.poll(() => decodeURIComponent(new URL(page.url()).hash)).toBe(targets[0]);
+      await index.last().click();
+      await expect.poll(() => decodeURIComponent(new URL(page.url()).hash)).toBe(targets.at(-1));
+    }
+    expect(new Set(allTargets).size).toBe(33);
     const galleries = body.locator('[data-article-gallery]');
     await expect(galleries).toHaveCount(33);
     // The Cologne viewer loads supporting photos when their destination enters the viewport.

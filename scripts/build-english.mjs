@@ -523,7 +523,9 @@ function main() {
     const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
     const publicRecord = isGeneratedPublicRecord(source);
     const catalog = publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {};
-    const result = render(source, catalog, missing, key === 'index', publicRecord);
+    // The combined Living list reuses the event and column cards' reviewed translations.
+    const pageCatalog = key === 'living' ? { ...readCatalog('events'), ...catalog } : catalog;
+    const result = render(source, pageCatalog, missing, key === 'index', publicRecord);
     const galleryName = source.match(/data-gallery-asset="([a-z0-9-]+)"/)?.[1];
     const galleryAsset = galleryName && path.join(sourceRoot, 'assets/data', galleryName);
     const galleries = galleryAsset

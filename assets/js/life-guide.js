@@ -29,12 +29,40 @@
     'バイエルン': 'Bavaria', 'ハンブルク': 'Hamburg'
   };
   const displayLabel = value => english ? (labels[value] || value) : value;
+  const kinds = english
+    ? { event: 'Event', column: 'Column', guide: 'Guide' }
+    : { event: 'イベント', column: 'コラム', guide: 'ガイド' };
+  const normalize = value => value.normalize('NFKC').toLowerCase();
+  const fallback = '/assets/img/placeholders/jconnect-default-card.webp';
+  function recoverImage(image) {
+    if (image.getAttribute('src') === fallback) return;
+    image.removeAttribute('srcset');
+    image.src = fallback;
+    image.classList.add('is-fallback-image');
+  }
+  grid.addEventListener('error', event => {
+    if (event.target instanceof HTMLImageElement) recoverImage(event.target);
+  }, true);
   const cards = Array.from(grid.children, node => {
     const link = node.querySelector('a.life-card-link');
     const title = link.getAttribute('aria-label');
     const fields = node.dataset;
     const tags = fields.tags.split(/\s+/).filter(Boolean);
-    const text = `${title} ${node.querySelector('p').textContent} ${fields.search || ''} ${displayLabel(fields.category)} ${tags.map(displayLabel).join(' ')}`.normalize('NFKC').toLowerCase();
+    const kind = kinds[fields.kind] || kinds.guide;
+    const topic = fields.kind === 'guide' ? displayLabel(fields.category) : kind;
+    const text = normalize([title, node.querySelector('p').textContent, fields.search,
+      displayLabel(fields.category), kind, ...tags, ...tags.map(displayLabel)].join(' '));
+    const image = link.querySelector('img');
+    if (image?.complete && !image.naturalWidth) recoverImage(image);
+    const save = document.createElement('button');
+    save.type = 'button';
+    save.className = 'life-save';
+    save.dataset.livingSave = '';
+    save.dataset.jcrBookmark = link.pathname;
+    save.setAttribute('aria-pressed', 'false');
+    save.setAttribute('aria-label', english ? 'Save this article' : '記事を保存する');
+    save.textContent = '☆';
+    node.append(save);
     const date = fields.updated || fields.published;
     const time = document.createElement('time');
     time.className = 'life-list-date';
@@ -42,10 +70,11 @@
     time.textContent = date;
     const category = document.createElement('span');
     category.className = 'life-list-category';
-    category.textContent = displayLabel(fields.category);
+    category.textContent = topic;
     link.querySelector('.life-card-copy').prepend(time, category);
     return { node, category: fields.category, date, text };
   });
+  listViews.markNew(grid);
   const allTopics = new Set(cards.map(card => card.category));
   const ribbonGroups = () => [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
     const url = new URL(link.href);
@@ -77,7 +106,7 @@
     show();
   }
   function show() {
-    const words = q.value.trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
+    const words = normalize(q.value.trim()).split(/\s+/).filter(Boolean);
     let matched = 0;
     let total = 0;
     for (const card of cards) {
@@ -108,6 +137,9 @@
   for (const event of ['pageshow', 'popstate', 'jconnect:header-filter']) {
     window.addEventListener(event, () => { readLocation(); show(); });
   }
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) listViews.markNew(grid);
+  });
   readLocation();
   listViews.watchPreference(preference => { mode = preference; show(); });
 })();

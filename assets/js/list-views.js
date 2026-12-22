@@ -13,7 +13,18 @@
     return preference;
   }
 
+  // Compare calendar days in Berlin, including across daylight-saving changes.
+  const berlinDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' });
+  function markNew(grid) {
+    const today = Date.parse(berlinDay.format(new Date()));
+    for (const card of grid.querySelectorAll('[data-published]')) {
+      const age = (today - Date.parse(card.dataset.published.slice(0, 10))) / 86400000;
+      card.toggleAttribute('data-new', age >= 0 && age < 7);
+    }
+  }
+
   window.JConnectListViews = {
+    markNew,
     normalize(mode, fallback = 'grid') {
       return modes.includes(mode) ? mode : fallback;
     },

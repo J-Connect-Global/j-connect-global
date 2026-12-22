@@ -319,7 +319,7 @@ function main() {
     for (const item of items.filter((entry) => entry.published)) {
       writeArticlePage(type, item, allItems, conversations);
     }
-    updateHub(type, items);
+    updateHub(type, items, datasets.events);
   }
 
   const libraryPage = pages.find(page => page.url === CONVERSATION_LIBRARY_URL);
@@ -2790,7 +2790,7 @@ function findRelatedItem(reference, allItems) {
   return allItems.find((item) => item.id === value || item.slug === value) || null;
 }
 
-function updateHub(type, items) {
+function updateHub(type, items, events) {
   if (type === 'learn-german') {
     updateLearnGermanHub(items);
     return;
@@ -2803,11 +2803,13 @@ function updateHub(type, items) {
   const config = contentTypes[type];
   const hubPath = config.hubPath;
   const features = readJson('content/registry/living-features.json');
-  const priority = new Map(features.map((feature, index) => [feature.slug, index]));
-  const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
-  published.sort((a, b) => (priority.get(a.slug) ?? features.length) - (priority.get(b.slug) ?? features.length));
+  const bySlug = new Map(features.map(feature => [feature.slug, feature]));
+  // Include legacy event records without a content_type, just like the event archive.
+  const published = uniqueItems([...items, ...events.filter(item => item.content_type !== 'news')]
+    .filter(item => item.published && item.hub_visible));
+  published.sort(compareListingDates);
   const cards = published
-    .map(item => renderLivingHubCard(item, features[priority.get(item.slug)]).replace(/^[ \t]+/gm, ''))
+    .map(item => renderLivingHubCard(item, item.type === 'living' && bySlug.get(item.slug)).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
 
   const html = readText(hubPath);
@@ -2950,14 +2952,14 @@ function updateEventsHub(items) {
   }, credits) : '';
   html = replaceMarkedDivContent(html, 'events-feature', /<div class="edition-row-list" id="event-feature">/,
     [featuredCard, renderEditionCredits(credits)].filter(Boolean).join('\n'), 0);
-  const eventCards = sortForHub(items)
+  const eventCards = [...items].sort(compareListingDates)
     .filter((item) => item.published && item.hub_visible && !['news', 'column'].includes(item.content_type))
     .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const newsCards = homeNewsItems(items, items.length)
     .map(item => renderManualNewsHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
-  const columnCards = sortForHub(items)
+  const columnCards = [...items].sort(compareListingDates)
     .filter((item) => item.published && item.hub_visible && item.content_type === 'column')
     .map(item => renderColumnHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
@@ -3181,13 +3183,28 @@ function renderHubCard(type, item) {
   return renderLivingHubCard(item);
 }
 
+function listingDate(item) {
+  return latestContentDate([{ published_at: item.published_at, updated_at: item.source_updated_at }]);
+}
+
+function compareListingDates(a, b) {
+  return compareDateDesc(listingDate(a), listingDate(b)) || compareDateDesc(a.published_at, b.published_at);
+}
+
 function renderLivingHubCard(item, feature) {
-  const media = feature
-    ? `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(feature.image, feature.alt, 'article-card-image')}></div>`
-    : renderCardMedia(item, 'living');
-  const [shortTitle, subtitle] = item.title.split('｜');
-  const attributes = `data-living-card${item.category === '観光' ? ' hidden' : ''} data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}" data-updated="${escapeAttribute((item.source_updated_at || '').slice(0, 10))}"`;
-  return renderLifeArticleCard(item, { attributes, media, title: shortTitle, summary: subtitle || item.summary, save: 'data-living-save', saveLabel: `保存: ${shortTitle}` });
+  const guide = item.type === 'living';
+  const column = item.content_type === 'column';
+  const group = guide ? item.category : column ? '季節・文化' : '観光';
+  const kind = guide ? 'guide' : column ? 'column' : 'event';
+  const src = getArticleThumbnailSrc(feature?.image || getArticleImageSrc(item, item.type));
+  const alt = feature?.alt || getArticleImageAlt(item);
+  // Fixed-size list previews use the same small image as search. Delegate fallback
+  // and bookmark setup to the grid instead of repeating them in hundreds of cards.
+  const media = `<div class="card-media"><img class="article-card-image" src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy" decoding="async"></div>`;
+  const [title, subtitle] = guide ? item.title.split('｜') : [item.title];
+  const terms = [subtitle && item.summary, !guide && item.category, item.city, item.area, item.location, item.event_date].filter(Boolean).join(' ');
+  const attributes = `data-living-card data-kind="${kind}" data-search="${escapeAttribute(terms)}" data-category="${escapeAttribute(group || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}" data-updated="${escapeAttribute(listingDate(item))}"`;
+  return renderLifeArticleCard(item, { attributes, media, title, summary: subtitle || item.summary });
 }
 
 function renderLifeArticleCard(item, { attributes, media, title, summary, save, saveLabel, date = "" }) {
@@ -3197,7 +3214,7 @@ function renderLifeArticleCard(item, { attributes, media, title, summary, save, 
     <div class="life-media">${media}</div>
     <div class="life-card-copy">${metadata}<h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
   </a>
-  <button class="life-save" type="button" ${save} data-jcr-bookmark="${escapeAttribute(item.url)}" aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>
+  ${save ? `<button class="life-save" type="button" ${save} data-jcr-bookmark="${escapeAttribute(item.url)}" aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>` : ''}
 </article>`;
 }
 
@@ -3241,7 +3258,7 @@ function renderManualNewsHubCard(item) {
   const label = headerNewsLabels[topic] || 'その他';
   const date = getPreferredHomeDateValue(item).slice(0, 10);
 
-  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-date="${escapeAttribute(date)}">
+  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-published="${escapeAttribute(item.published_at || '')}" data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-date="${escapeAttribute(date)}">
 ${media ? indent(media, 2) : ''}
   <div class="news-card__badges"><span>${escapeHtml(label)}</span></div>
   <h3><a class="news-card-link" href="${escapeAttribute(item.url)}">${escapeHtml(item.title)}</a></h3>
@@ -3255,7 +3272,7 @@ function renderColumnHubCard(item) {
   const mediaClass = media ? ' card--has-media' : '';
   const badges = [item.category || '暮らしの視点', item.area || item.city || 'ドイツ生活', 'J-Connectコラム'];
 
-  return `<article class="news-card manual-news-card${mediaClass}">
+  return `<article class="news-card manual-news-card${mediaClass}" data-published="${escapeAttribute(item.published_at || '')}">
 ${media ? indent(media, 2) : ''}
   <div class="news-card__badges">${badges.map((badge) => `<span>${escapeHtml(badge)}</span>`).join('')}</div>
   <h3>${escapeHtml(item.title)}</h3>

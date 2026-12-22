@@ -60,3 +60,21 @@
 @media (max-width:359px) {
   .jc-primary-landing { --jc-catalogue-columns:1; }
 }
+
+/* Keep the badge within the title line in all three views. */
+:is([data-living-results],.news-events-grid) [data-new] h3::before {
+  content:"NEW";
+  display:inline-block;
+  margin-inline-end:.55em;
+  padding:.22em .46em;
+  border-radius:4px;
+  background:#086248;
+  color:#fff;
+  font:800 .69rem/1.2 system-ui,sans-serif;
+  letter-spacing:.04em;
+  vertical-align:.14em;
+}
+:root[data-theme="dark"] :is([data-living-results],.news-events-grid) [data-new] h3::before {
+  background:#93edca;
+  color:#073f32;
+}

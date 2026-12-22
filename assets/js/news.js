@@ -344,6 +344,7 @@ function initNewsEventsToc() {
 
 function setupViewToggle(toggle, container) {
   if (!toggle || !container) return;
+  window.JConnectListViews.initializeCards(container);
   window.JConnectListViews.bind(toggle, container);
 }
 

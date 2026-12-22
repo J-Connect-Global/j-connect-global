@@ -244,7 +244,7 @@ function render(source, catalog, missing, home, publicRecord = false, fragment =
         return;
       }
     }
-    if (attr('data-reader-card')) cardCatalog = readerCardCatalog(attr('href').value);
+    if (attr('data-reader-card') || (attr('class')?.value === 'life-card-link' && node.parentNode?.attrs?.some(a => a.name === 'data-living-card'))) cardCatalog = readerCardCatalog(attr('href').value);
     if (attr('data-reader-card-title') || attr('data-reader-card-label')) {
       const label = node.childNodes[0];
       if (label) {
@@ -324,7 +324,10 @@ function render(source, catalog, missing, home, publicRecord = false, fragment =
       if (live && translated !== value) listingLabels[value.trim()] = translated.trim();
       return translated;
     }
-    if (node.nodeName === '#text') node.value = copy(node.value);
+    if (node.nodeName === '#text') {
+      const summary = node.parentNode?.tagName === 'p' && node.parentNode.parentNode?.attrs?.some(a => a.value === 'life-card-copy');
+      node.value = (summary && cardCatalog?.[node.value]) || copy(node.value);
+    }
     const isSwitch = attr('data-edition') !== undefined;
     if (attr('data-learn-article-card') || attr('data-learn-route-card') || attr('data-resource-article-card')) {
       const english = [];
@@ -523,7 +526,21 @@ function main() {
     const source = fs.readFileSync(path.join(sourceRoot, route, 'index.html'), 'utf8');
     const publicRecord = isGeneratedPublicRecord(source);
     const catalog = publicRecord ? readCatalog('../english-ui/public-record') : routes.has(route) ? readCatalog(key) : {};
-    const result = render(source, catalog, missing, key === 'index', publicRecord);
+    // The combined Living list reuses the event and column cards' reviewed translations.
+    const pageCatalog = key === 'living' ? { ...readCatalog('events'), ...catalog } : catalog;
+    if (key === 'living' || key === 'events') {
+      // Source and licence strings are also used by the linked article pages.
+      for (const [, href] of source.matchAll(/href="(\/germany\/ja\/(?:living|events)\/[^"]+?\/)"/g)) {
+        if (!routes.has(href)) continue;
+        const article = readCatalog(href.slice('/germany/ja/'.length, -1));
+        for (const [original, translation] of Object.entries(article)) {
+          if (original.startsWith('／ ') || original.includes('利用条件：') || original.includes('加工：')) {
+            pageCatalog[original] ??= translation;
+          }
+        }
+      }
+    }
+    const result = render(source, pageCatalog, missing, key === 'index', publicRecord);
     const galleryName = source.match(/data-gallery-asset="([a-z0-9-]+)"/)?.[1];
     const galleryAsset = galleryName && path.join(sourceRoot, 'assets/data', galleryName);
     const galleries = galleryAsset

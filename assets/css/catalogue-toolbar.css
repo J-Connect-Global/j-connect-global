@@ -41,7 +41,7 @@
   .news-list-toolbar .listing-query,
   .news-list-toolbar .news-events-view-toggle { grid-column:1 / -1; }
   .news-list-toolbar .news-events-view-toggle { width:min(100%,19rem); }
-  .news-list-toolbar .news-list-count { justify-self:end; text-align:end; }
+  .news-list-toolbar .news-list-count { justify-self:end; text-align:end; text-wrap:balance; }
 }
 @media print {
   .listing-toolbar.news-list-toolbar { display:none; }
@@ -78,3 +78,5 @@
   background:#93edca;
   color:#073f32;
 }
+
+:is(.life-credits,.edition-credits) li { overflow-wrap:anywhere; margin-block:.45em; }

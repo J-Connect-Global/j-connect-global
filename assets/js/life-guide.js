@@ -64,6 +64,14 @@
     return { node, category: fields.category, date, text };
   });
   listViews.initializeCards(grid);
+  const generated = document.querySelector('[data-generated-images]');
+  generated?.closest('details').addEventListener('toggle', () => {
+    for (const image of grid.querySelectorAll('img[data-ai]')) {
+      const row = document.createElement('li');
+      row.textContent = image.alt;
+      generated.append(row);
+    }
+  }, { once: true });
   const allTopics = new Set(cards.map(card => card.category));
   const ribbonGroups = () => [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
     const url = new URL(link.href);

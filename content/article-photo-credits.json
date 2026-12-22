@@ -16007,6 +16007,30 @@
       "files": [
         "/assets/images/events/germany-winter-bird-count-2027-robin.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barbarazweig_4011.JPG",
+      "author": "KarlGruber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "トリミング・縮小・圧縮。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/img/events/barbara-branches-germany.webp",
+        "/assets/img/events/barbara-branches-germany-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moderne_Weihnachtspyramide_mit_Krippe.jpg",
+      "author": "Richard Huber",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・横長の余白追加・圧縮。同じCC BY-SA 3.0で掲載",
+      "files": [
+        "/assets/img/events/german-christmas-pyramid-erzgebirge.webp",
+        "/assets/img/events/german-christmas-pyramid-erzgebirge-480w.webp"
+      ]
     }
   ]
 }

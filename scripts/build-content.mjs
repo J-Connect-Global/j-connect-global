@@ -2821,11 +2821,7 @@ function updateHub(type, items, events) {
     0 // Avoid repeating outer indentation across the growing Living card inventory.
   );
 
-  const credits = features.filter(feature => published.some(item => item.slug === feature.slug))
-    .map(feature => {
-      const credit = renderArticlePhotoCredit(feature.image);
-      return credit ? `<li>${escapeHtml(feature.alt)}　${credit}</li>` : '';
-    }).filter(Boolean).join('\n');
+  const credits = catalogueCredits(published, bySlug);
   writeText(hubPath, replaceMarkedContent(nextHtml, 'living-photo-credits', credits, 0));
 }
 
@@ -2987,6 +2983,13 @@ function updateEventsHub(items) {
     0
   );
 
+  for (const [section, records] of [
+    ['news', homeNewsItems(items, items.length)],
+    ['columns', archive.filter(item => item.content_type === 'column')],
+    ['events', archive.filter(item => !['news', 'column'].includes(item.content_type))]
+  ]) {
+    html = replaceMarkedContent(html, section + '-photo-credits', catalogueCredits(records), 0);
+  }
   writeText(hubPath, html);
 }
 
@@ -3192,12 +3195,44 @@ function compareListingDates(a, b) {
   return compareDateDesc(listingDate(a), listingDate(b)) || compareDateDesc(a.published_at, b.published_at);
 }
 
-// Use the search preview and a single error handler per grid. This keeps both
-// bilingual catalogues within the initial page budget as the library grows.
-function renderCatalogueMedia(item, feature) {
-  const src = getArticleThumbnailSrc(feature?.image || getArticleImageSrc(item, item.type));
+function catalogueImage(item, feature) {
+  const original = feature?.image || getArticleImageSrc(item, item.type);
+  const src = getArticleThumbnailSrc(original);
   const alt = feature?.alt || getArticleImageAlt(item);
-  return `<div class="article-card-media card-media"><img class="article-card-image" src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy" decoding="async"></div>`;
+  const credit = renderArticlePhotoCredit(src) || renderArticlePhotoCredit(original);
+  const note = [alt, item.image_caption, item.image_credit].join(' ');
+  const ai = !credit && (feature?.ai || /AI生成|生成AI|AIイメージ|AI[- ]generated/i.test(note));
+  return { src, alt, credit, ai };
+}
+
+function catalogueCredits(items, features) {
+  const photos = new Map();
+  const generated = [];
+  const editorial = [];
+  for (const item of items) {
+    const feature = item.type === 'living' && features?.get(item.slug);
+    const { src, alt, credit, ai } = catalogueImage(item, feature);
+    const label = `<span>${escapeHtml(alt)}</span>`;
+    if (credit) photos.set(src, `<li>${label}　${credit}</li>`);
+    else if (ai) generated.push(label);
+    else if (/J-Connect/.test([item.image_caption, item.image_credit].join(' '))) editorial.push(label);
+    else throw new Error('Missing catalogue image attribution: ' + src);
+  }
+  const lines = [...photos.values()];
+  if (generated.length) {
+    // The combined list already has the localized descriptions on its images.
+    const list = features ? '<ul data-generated-images></ul>' : `<ul><li>${generated.join('</li><li>')}</li></ul>`;
+    lines.push(`<li><strong>AI生成イメージ</strong>${list}</li>`);
+  }
+  if (editorial.length) lines.push(`<li><strong>J-Connect編集部撮影</strong><ul><li>${editorial.join('</li><li>')}</li></ul></li>`);
+  return lines.join('\n');
+}
+
+// Use the search preview and a single error handler per grid.
+function renderCatalogueMedia(item, feature, living = false) {
+  const { src, alt, ai } = catalogueImage(item, feature);
+  const frame = living ? 'life-media' : 'article-card-media';
+  return `<div class="${frame} card-media"><img class="article-card-image" src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy"${living && ai ? ' data-ai' : ''}></div>`;
 }
 
 function renderLivingHubCard(item, feature) {
@@ -3205,9 +3240,8 @@ function renderLivingHubCard(item, feature) {
   const column = item.content_type === 'column';
   const group = guide ? item.category : column ? '季節・文化' : '観光';
   const kind = guide ? 'guide' : column ? 'column' : 'event';
-  const media = renderCatalogueMedia(item, feature);
-  const [title, subtitle] = guide ? item.title.split('｜') : [item.title];
-  const terms = [subtitle && item.summary, !guide && item.category, item.city, item.area, item.location, item.event_date].filter(Boolean).join(' ');
+  const media = renderCatalogueMedia(item, feature, true);
+  const terms = guide ? '' : [item.category, item.city, item.area, item.location, item.event_date].filter(Boolean).join(' ');
   const date = listingDate(item);
   const attributes = [
     'data-living-card',
@@ -3218,16 +3252,15 @@ function renderLivingHubCard(item, feature) {
     `data-published="${escapeAttribute((item.published_at || '').slice(0, 10))}"`,
     date && date !== item.published_at && `data-updated="${date}"`
   ].filter(Boolean).join(' ');
-  return renderLifeArticleCard(item, { attributes, media, title, summary: subtitle || item.summary });
+  return renderLifeArticleCard(item, { attributes, media, title: item.title, summary: item.summary });
 }
 
 function renderLifeArticleCard(item, { attributes, media, title, summary, save, saveLabel, date = "" }) {
   const metadata = date ? `<time class="life-list-date" datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time><span class="life-list-category">${escapeHtml(item.category || "")}</span>` : "";
-  // Only short titles need a separate full title in the static Living list.
-  const label = save || title !== item.title ? ` aria-label="${escapeAttribute(item.title)}"` : '';
+  const label = save ? ` aria-label="${escapeAttribute(item.title)}"` : '';
   return `<article ${attributes}>
   <a class="life-card-link" href="${escapeAttribute(item.url)}"${label}>
-    <div class="life-media">${media}</div>
+    ${save ? `<div class="life-media">${media}</div>` : media}
     <div class="life-card-copy">${metadata}<h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
   </a>
   ${save ? `<button class="life-save" type="button" ${save} data-jcr-bookmark="${escapeAttribute(item.url)}" aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>` : ''}

@@ -7210,7 +7210,7 @@
     "content_type": "event",
     "category": "遊び・スポーツ・家族",
     "title": "ボート・デュッセルドルフ2027｜冬の見本市会場に、海と湖の季節がやってくる",
-    "summary": "2027年1月23〜31日、メッセ・デュッセルドルフで開催。12歳以下は入場無料です。新しいホール配置をもとに、見たい船や水上体験に近い入口と、当日参加できるプログラムの選び方を紹介します。",
+    "summary": "2027年1月23〜31日、メッセ・デュッセルドルフで開催。12歳以下は入場無料。水上体験の無料予約は12月16日から順次開始し、Train with a Proは1月7日から。入場券、ホール配置、当日受付の体験を案内します。",
     "official_sources": [
       {
         "title": "ボート・デュッセルドルフ公式サイト",
@@ -7257,6 +7257,22 @@
         "url": "https://www.boot.de/de/Programm/probiersaus"
       },
       {
+        "title": "boot Düsseldorf｜Train with a Pro（2027年1月7日受付開始）",
+        "url": "https://www.boot.de/de/Programm/Probier_s_aus!/Surfsport/Train_with_a_Pro"
+      },
+      {
+        "title": "boot Düsseldorf｜Paddle Island・Paddle Race",
+        "url": "https://www.boot.de/de/Programm/Probier_s_aus!/Paddeln"
+      },
+      {
+        "title": "boot Düsseldorf｜Sailing School",
+        "url": "https://www.boot.de/de/Programm/Probier_s_aus!/Segeln"
+      },
+      {
+        "title": "boot Düsseldorf｜ダイビング体験の一覧",
+        "url": "https://www.boot.de/de/Programm/Probier_s_aus!/Tauchen/Probier_s_aus_Tauchen"
+      },
+      {
         "title": "www.boot.de｜公共交通と駐車場",
         "url": "https://www.boot.de/de/Besuchen/Vorbereitung/Anreise"
       },
@@ -7277,7 +7293,7 @@
     "city": "デュッセルドルフ",
     "location": "デュッセルドルフ見本市会場",
     "event_date": "2027-01-23〜2027-01-31",
-    "next_review": "2026-12-18",
+    "next_review": "2027-01-08",
     "tags": [
       "デュッセルドルフ",
       "ボート",
@@ -7290,8 +7306,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-22",
+    "last_verified": "2026-12-22",
     "canonical_url": "/germany/ja/events/boot-duesseldorf-2027-guide/",
     "official_url": "https://www.boot.de/",
     "image": "/assets/img/events/boot-duesseldorf-2027-guide.webp",
@@ -7309,9 +7325,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-18"
+      "reviewed_by": "J-Connect Global editorial (ticket, hall layout and activity booking primary sources)",
+      "last_reviewed_at": "2026-12-22",
+      "next_review_due": "2027-01-08"
     }
   },
   {

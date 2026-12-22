@@ -4,7 +4,8 @@
   function initLightbox(root) {
     const dialog = root.querySelector('[data-public-lightbox]');
     const triggers = Array.from(root.querySelectorAll('[data-lightbox-open]'));
-    if (!dialog || !triggers.length) return;
+    if (!dialog || !triggers.length || dialog.dataset.initialized) return;
+    dialog.dataset.initialized = 'true';
 
     const image = dialog.querySelector('[data-lightbox-image]');
     const caption = dialog.querySelector('[data-lightbox-caption]');
@@ -66,5 +67,6 @@
     });
   }
 
+  window.JConnectPublicDetail = { initLightbox };
   document.addEventListener('DOMContentLoaded', function () { initLightbox(document); });
 })();

@@ -27,7 +27,6 @@
 <rect x="357" y="226" width="726" height="56" rx="8" fill="#246970"/>
 <rect x="533" y="226" width="11" height="56" fill="white"/>
 <rect x="885" y="226" width="11" height="56" fill="white"/>
-<rect x="973" y="226" width="11" height="56" fill="white"/>
 <text x="55" y="343" text-anchor="start" font-size="24" fill="#17314c" font-weight="700">2. Cologne</text>
 <text x="55" y="375" text-anchor="start" font-size="22" fill="#365174" font-weight="500">23 Nov–10 Jan</text>
 <rect x="544" y="323" width="539" height="56" rx="8" fill="#365ca2"/>
@@ -39,6 +38,6 @@
 <rect x="885" y="420" width="11" height="56" fill="white"/>
 <rect x="896" y="420" width="11" height="56" fill="white"/>
 <rect x="962" y="420" width="11" height="56" fill="white"/>
-<text x="48" y="602" text-anchor="start" font-size="25" fill="#17314c" font-weight="700">White gaps mark closures. Cologne and Essen open on New Year’s Day.</text>
-<text x="48" y="641" text-anchor="start" font-size="21" fill="#365174" font-weight="500">Rink operators and NRW school calendar · Checked 15 December 2026</text>
+<text x="48" y="602" text-anchor="start" font-size="25" fill="#17314c" font-weight="700">White gaps mark closures. All three rinks are scheduled to open on New Year’s Day.</text>
+<text x="48" y="641" text-anchor="start" font-size="21" fill="#365174" font-weight="500">Rink operators and NRW school calendar · Checked 22 December 2026</text>
 </g></svg>

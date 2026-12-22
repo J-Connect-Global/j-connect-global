@@ -620,6 +620,51 @@ test("home Jobs fallback actions keep their intrinsic flex layout in light and d
   await assertRouteReady(page);
 });
 
+test("Community posts awaiting a static page keep the full flyer and readable text", async ({ page }) => {
+  const post = {
+    id: "post_flyer", post_id: "post_flyer", status: "active", category1: "イベント", category2: "その他",
+    city: "München", price: "無料", published_at: "2026-12-20T08:00:00Z",
+    title: "【海外の大学生・大学院生向け】オンライン就職説明会と個別相談のお知らせ",
+    body: "イベントの詳細です。\n\nhttps://example.com/" + "a".repeat(180),
+    image_urls: ["/assets/images/flyer-test.svg"]
+  };
+  await page.route("**/assets/images/flyer-test.svg", route => route.fulfill({
+    contentType: "image/svg+xml",
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000"><rect width="600" height="1000" fill="#dbeafe"/><rect y="960" width="600" height="40" fill="#07315f"/></svg>'
+  }));
+  await page.route("**/assets/data/community/posts.json*", route => route.fulfill({
+    json: { ...communityFixture, count: 1, items: [post] }
+  }));
+  await openRoute(page, "/germany/ja/community/post/?id=post_flyer");
+  const detail = page.locator("#detailMode");
+  await expect(detail.locator("h1")).toHaveText(post.title);
+  await expect(detail.locator(".detail-body")).toHaveText(post.body);
+  await expect(detail).not.toContainText("元カテゴリ");
+  await expect(detail.locator("[data-share-trigger]")).toHaveCount(1);
+  const photo = detail.locator("[data-lightbox-open]");
+  await expect(photo.locator("img")).toHaveCSS("object-fit", "contain");
+  await expect(detail.locator("[data-cm-form]")).toBeVisible();
+  for (const width of [1280, 768, 390, 320]) {
+    await page.setViewportSize({ width, height: 844 });
+    await assertNoHorizontalOverflow(page);
+    const heading = await detail.locator("h1").boundingBox();
+    const image = await photo.boundingBox();
+    expect(heading.y + heading.height).toBeLessThan(image.y);
+    expect(image.height).toBeLessThan(width <= 760 ? 340 : 560);
+  }
+  await photo.click();
+  const dialog = detail.locator("dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog.locator("[data-lightbox-next]")).toBeHidden();
+  await page.keyboard.press("Escape");
+  await expect(photo).toBeFocused();
+  post.image_urls = [];
+  await page.reload();
+  await expect(detail.locator("h1")).toHaveText(post.title);
+  await expect(detail.locator(".public-detail-gallery")).toHaveCount(0);
+  await assertNoHorizontalOverflow(page);
+});
+
 test("legacy Community detail safely redirects and the no-ID route remains the post form", async ({ page }) => {
   expect(fixtureCommunityPost, "an active Community detail fixture is required").toBeTruthy();
   const legacyPath = `/germany/ja/community/post/?id=${encodeURIComponent(fixtureCommunityPostId)}`;

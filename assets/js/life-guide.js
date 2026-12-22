@@ -35,7 +35,8 @@
   const normalize = value => value.normalize('NFKC').toLowerCase();
   const cards = Array.from(grid.children, node => {
     const link = node.querySelector('a.life-card-link');
-    const title = link.getAttribute('aria-label');
+    const title = link.getAttribute('aria-label') || link.querySelector('h3').textContent;
+    link.setAttribute('aria-label', title);
     const fields = node.dataset;
     const tags = fields.tags.split(/\s+/).filter(Boolean);
     const kind = kinds[fields.kind] || kinds.guide;

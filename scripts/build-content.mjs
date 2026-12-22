@@ -3208,14 +3208,25 @@ function renderLivingHubCard(item, feature) {
   const media = renderCatalogueMedia(item, feature);
   const [title, subtitle] = guide ? item.title.split('｜') : [item.title];
   const terms = [subtitle && item.summary, !guide && item.category, item.city, item.area, item.location, item.event_date].filter(Boolean).join(' ');
-  const attributes = `data-living-card data-kind="${kind}" data-search="${escapeAttribute(terms)}" data-category="${escapeAttribute(group || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}" data-updated="${escapeAttribute(listingDate(item))}"`;
+  const date = listingDate(item);
+  const attributes = [
+    'data-living-card',
+    `data-kind="${kind}"`,
+    terms && `data-search="${escapeAttribute(terms)}"`,
+    `data-category="${escapeAttribute(group || '')}"`,
+    `data-tags="${escapeAttribute(item.tags.join(' '))}"`,
+    `data-published="${escapeAttribute((item.published_at || '').slice(0, 10))}"`,
+    date && date !== item.published_at && `data-updated="${date}"`
+  ].filter(Boolean).join(' ');
   return renderLifeArticleCard(item, { attributes, media, title, summary: subtitle || item.summary });
 }
 
 function renderLifeArticleCard(item, { attributes, media, title, summary, save, saveLabel, date = "" }) {
   const metadata = date ? `<time class="life-list-date" datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time><span class="life-list-category">${escapeHtml(item.category || "")}</span>` : "";
+  // Only short titles need a separate full title in the static Living list.
+  const label = save || title !== item.title ? ` aria-label="${escapeAttribute(item.title)}"` : '';
   return `<article ${attributes}>
-  <a class="life-card-link" href="${escapeAttribute(item.url)}" aria-label="${escapeAttribute(item.title)}">
+  <a class="life-card-link" href="${escapeAttribute(item.url)}"${label}>
     <div class="life-media">${media}</div>
     <div class="life-card-copy">${metadata}<h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
   </a>

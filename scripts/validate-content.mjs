@@ -540,7 +540,7 @@ function validateHubs(datasets) {
     const html = readText(config.hubPath);
     const markerContent = extractMarker(html, config.gridMarker);
     const travelHtml = type === 'living' ? readText('germany/ja/living/travel/index.html') : '';
-    const scopedTravelUrls = new Set([...markerContent.matchAll(/<article data-living-card hidden [^>]*data-category="観光"[^>]*>\s*<a [^>]*href="([^"]+)"/g)]
+    const scopedTravelUrls = new Set([...markerContent.matchAll(/<article data-living-card data-kind="guide" [^>]*data-category="観光"[^>]*>\s*<a [^>]*href="([^"]+)"/g)]
       .map(([, url]) => url));
 
     for (const item of items.filter((entry) => entry.published === true && entry.hub_visible === true)) {
@@ -558,6 +558,14 @@ function validateHubs(datasets) {
       }
     }
 
+    if (type === 'living') {
+      const expected = [...items, ...datasets.events.filter(item => item.content_type !== 'news')]
+        .filter(item => item.published && item.hub_visible !== false).map(item => item.url);
+      const urls = extractUrls(markerContent);
+      if (urls.length !== expected.length || expected.some(url => !urls.includes(url))) {
+        problems.push('Living must list every visible guide, event and column exactly once.');
+      }
+    }
     validateNoPlaceholderHash(markerContent, `${config.hubPath} generated grid`);
     validateNoDuplicateUrls(extractUrls(markerContent), `${config.hubPath} generated grid`);
   }

@@ -13,7 +13,40 @@
     return preference;
   }
 
+  // Compare calendar days in Berlin, including across daylight-saving changes.
+  const berlinDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' });
+  function markNew(grid) {
+    const today = Date.parse(berlinDay.format(new Date()));
+    for (const card of grid.querySelectorAll('[data-published]')) {
+      const age = (today - Date.parse(card.dataset.published.slice(0, 10))) / 86400000;
+      card.toggleAttribute('data-new', age >= 0 && age < 7);
+    }
+  }
+
+  const fallback = '/assets/img/placeholders/jconnect-default-card.webp';
+  function recoverImage(image) {
+    if (image.getAttribute('src') === fallback) return;
+    image.removeAttribute('srcset');
+    image.src = fallback;
+    image.classList.add('is-fallback-image');
+  }
+  function initializeCards(grid) {
+    grid.addEventListener('error', event => {
+      if (event.target instanceof HTMLImageElement) recoverImage(event.target);
+    }, true);
+    for (const image of grid.querySelectorAll('img')) {
+      if (image.complete && !image.naturalWidth) recoverImage(image);
+    }
+    markNew(grid);
+  }
+
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) markNew(document);
+  });
+
   window.JConnectListViews = {
+    initializeCards,
+    markNew,
     normalize(mode, fallback = 'grid') {
       return modes.includes(mode) ? mode : fallback;
     },

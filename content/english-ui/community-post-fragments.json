@@ -26,5 +26,10 @@
   "投稿者管理": "Manage your post",
   "通報": "Report",
   "aria-label=\"保存する\"": "aria-label=\"Save to My J-Connect\"",
-  ">☆ 保存</button>": ">☆ Save</button>"
+  ">☆ 保存</button>": ">☆ Save</button>",
+  "投稿画像を拡大": "Enlarge photo",
+  "投稿画像の拡大表示": "Enlarged post photo",
+  "拡大表示を閉じる": "Close enlarged photo",
+  "前の画像": "Previous photo",
+  "次の画像": "Next photo"
 }

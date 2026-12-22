@@ -465,10 +465,7 @@
   to{background-position:-220% 0}
 }
 
-.detail-page{
-  display:grid;
-  gap:18px;
-}
+
 
 .detail-loading,
 .detail-not-found{
@@ -502,128 +499,57 @@
   margin-top:20px;
 }
 
-.detail-shell{
+.detail-page{
   display:grid;
-  grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);
-  gap:18px;
-  align-items:start;
+  width:min(100%,1040px);
+  margin-inline:auto;
+  grid-template-columns:minmax(0,1fr);
+  overflow-wrap:anywhere;
+  gap:14px;
 }
-
-.detail-shell.no-image{
-  display:block;
-  max-width:860px;
-}
-
-.detail-gallery,
+.detail-shell.no-image{max-width:820px;width:100%;margin-inline:auto}
 .detail-panel,
 .related-panel{
   background:#fff;
   border:1px solid var(--line);
-  border-radius:9px;
+  border-radius:12px;
   box-shadow:var(--shadow);
 }
-
-.detail-gallery{
-  padding:14px;
-  display:grid;
-  gap:10px;
-}
-
-.detail-main-image{
-  position:relative;
-  aspect-ratio:4/3;
-  border-radius:18px;
-  overflow:hidden;
-  background:linear-gradient(135deg,#f7fbff,#eef5f0);
-  display:grid;
-  place-items:center;
-}
-
-.detail-main-image img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.detail-placeholder{
-  width:min(156px,42%);
-  aspect-ratio:1;
-  border-radius:10px;
-  background:#fff;
-  border:1px solid #d9e2ec;
-  box-shadow:0 16px 32px rgba(25,39,52,.08);
-  display:grid;
-  place-items:center;
-  font-size:44px;
-  font-weight:800;
-  color:#3d4a56;
-}
-
-.detail-compact-marker{
-  width:64px;
-  height:64px;
-  border-radius:20px;
-  background:#f7fafc;
-  border:1px solid var(--line);
-  box-shadow:0 12px 24px rgba(25,39,52,.07);
-  display:grid;
-  place-items:center;
-  font-size:28px;
-  font-weight:800;
-  color:#3d4a56;
-  margin-bottom:14px;
-}
-
-.detail-thumbs{
+.detail-panel{padding:clamp(16px,3vw,34px)}
+.detail-summary{
   display:flex;
-  gap:8px;
-  overflow-x:auto;
-  scrollbar-width:thin;
-  padding:2px;
+  align-items:center;
+  gap:8px 16px;
+  flex-wrap:wrap;
 }
-
-.detail-thumb-button{
-  flex:0 0 78px;
-  border:2px solid transparent;
-  border-radius:13px;
-  padding:0;
-  background:transparent;
-  overflow:hidden;
+.detail-summary .social-share{margin:0 0 0 auto;width:auto}
+.detail-panel .detail-title{
+  margin:10px 0;
+  font-size:clamp(1.25rem,2.4vw,1.8rem);
+  line-height:1.45;
+  letter-spacing:0;
+  font-weight:750;
+  text-wrap:balance;
 }
-
-.detail-thumb-button.active{border-color:#17202a}
-
-.detail-thumb-button img{
-  display:block;
-  width:100%;
-  aspect-ratio:1;
-  object-fit:cover;
-  border-radius:10px;
-  background:#e9eff5;
+.detail-panel .badge-row{margin:0;gap:6px;align-items:center}
+.detail-panel .badge{padding:3px 9px;border-radius:6px;font-weight:700}
+.detail-panel .fact-row{
+  color:var(--color-text-muted,#50647b);
+  font-size:.875rem;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:4px 18px;
 }
-
-.detail-thumbs[hidden]{display:none}
-
-.detail-panel{
-  padding:24px;
-}
-
-.detail-kicker{
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:.08em;
-  color:var(--brand);
-  text-transform:uppercase;
-}
-
-.detail-title{
-  margin-top:8px;
-  font-size:clamp(28px,3.6vw,42px);
-  line-height:1.16;
-  letter-spacing:-.02em;
-  font-weight:800;
+.detail-panel .detail-price{margin:0;font-size:1.15rem}
+.detail-panel .detail-body{margin:0;line-height:1.9;font-size:1.0625rem}
+@media (max-width:640px){
+  .detail-panel .detail-body{font-size:1rem}
+  .detail-panel .fact-row{gap:4px 12px;font-size:.8125rem}
+  .detail-page .hero-actions{justify-content:space-between;gap:6px}
+  .detail-summary{gap:6px}
+  .detail-summary .badge-row{display:contents}
+  .detail-page .pill-link{font-size:.8125rem;padding-inline:10px}
 }
 
 .detail-price{
@@ -637,7 +563,6 @@
 .detail-price.free{color:#0f6a3d}
 
 .badge-row,
-.fact-row,
 .detail-actions{
   display:flex;
   flex-wrap:wrap;
@@ -645,8 +570,7 @@
   margin-top:14px;
 }
 
-.badge,
-.fact{
+.badge{
   display:inline-flex;
   align-items:center;
   gap:6px;
@@ -1224,13 +1148,11 @@
 
 .form-field{grid-column:1/-1;min-width:0}
 
-.detail-shell{grid-template-columns:1fr}
 
 .detail-loading{grid-template-columns:1fr}
 
 .detail-loading-media{min-height:220px}
 
-.detail-panel{padding:20px}
 
 .safety-list{grid-template-columns:1fr}
 
@@ -1248,6 +1170,7 @@
 }
 
 </style>
+<link rel="stylesheet" href="/assets/css/public-detail-pages.css">
 <link rel="stylesheet" href="/assets/css/community-messaging.css?v=20261115">
   <link rel="stylesheet" href="/assets/css/edition-link.css">
   <script defer="" src="/assets/js/edition-link.js"></script>
@@ -1542,6 +1465,7 @@
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
 <script src="/assets/js/en/community-messaging.js"></script>
+<script src="/assets/js/public-detail-pages.js"></script>
 <script src="/assets/js/community-shared.js"></script>
 <script src="/assets/js/community-edition-links.js" data-community-listing=""></script>
 <script data-english-community-form="">
@@ -2652,14 +2576,6 @@ function getImages(post) {
   })));
 }
 
-function getCommunityThumbnail(post) {
-  const shared = window.JCONNECT_COMMUNITY_SHARED;
-  if (shared && typeof shared.getCommunityThumbnail === 'function') {
-    return shared.getCommunityThumbnail(post);
-  }
-  return getImages(post)[0] || DEFAULT_IMAGE;
-}
-
 function getPostId(post, index) {
   return String(field(post, ['post_id', 'postId', 'id', '_id']) || 'community-' + (index + 1));
 }
@@ -2983,10 +2899,8 @@ function renderNotFound() {
 function renderStandaloneDetail(post, posts) {
   const detailMode = document.getElementById('detailMode');
   const images = post._images || [];
-  const mainImage = images[0] || getCommunityThumbnail(post);
   const hasImages = images.length > 0;
   const priceText = post._price;
-  const contactHref = '../contact/?post_id=' + encodeURIComponent(post._id);
   const reportHref = '../report/?post_id=' + encodeURIComponent(post._id);
   const shareHref = detailUrl(post);
   const manageHref = '../manage/?post=' + encodeURIComponent(post._id);
@@ -2997,20 +2911,20 @@ function renderStandaloneDetail(post, posts) {
     : '';
   const relatedGroup = comparablePosts(posts, post, 4);
   const related = relatedGroup.items;
-  const marker = escapeHtml(CATEGORY_ICONS[post._subcategory] || CATEGORY_ICONS[post._postType] || CATEGORY_ICONS['その他']);
-  const galleryHtml = `
-      <div class="detail-gallery">
-        <div class="detail-main-image" id="detailMainImage">
-          <img id="detailMainPhoto" src="${escapeHtml(mainImage)}" alt="${escapeHtml(post._title)} — illustration" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
-          </div>
-        <div class="detail-thumbs" id="detailThumbs" ${images.length <= 1 ? 'hidden' : ''}>
-          ${images.map(function(src, index) {
-            return `<button class="detail-thumb-button ${index === 0 ? 'active' : ''}" type="button" data-image-src="${escapeHtml(src)}" aria-label="Show photo ${index + 1}">
-              <img src="${escapeHtml(src)}" alt="${escapeHtml(post._title)} — illustration" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
-            </button>`;
-          }).join('')}
-        </div>
-      </div>`;
+  const galleryHtml = hasImages ? `
+    <div class="public-detail-gallery">
+      ${images.map((src, index) => `
+        <button class="public-detail-gallery-item" type="button" data-lightbox-open aria-label="Enlarge photo ${index + 1} / ${images.length}">
+          <img src="${escapeHtml(src)}" alt="${escapeHtml(post._title)} ${index + 1}" decoding="async">
+          ${index ? '' : `<span aria-hidden="true">Enlarge photo</span>`}
+        </button>`).join('')}
+    </div>
+    <dialog class="public-detail-lightbox" data-public-lightbox aria-label="Enlarged post photo">
+      <button class="public-detail-lightbox-close" type="button" data-lightbox-close aria-label="Close enlarged photo">×</button>
+      <button class="public-detail-lightbox-nav public-detail-lightbox-prev" type="button" data-lightbox-prev aria-label="Previous photo">‹</button>
+      <figure><img data-lightbox-image alt=""><figcaption data-lightbox-caption aria-live="polite"></figcaption></figure>
+      <button class="public-detail-lightbox-nav public-detail-lightbox-next" type="button" data-lightbox-next aria-label="Next photo">›</button>
+    </dialog>` : '';
 
   document.title = post._title + ' | J-Connect Germany';
   detailMode.innerHTML = `
@@ -3018,38 +2932,36 @@ function renderStandaloneDetail(post, posts) {
       <a class="pill-link" href="../">← Back to the community board</a>
       <a class="pill-link" href="./">Create a post</a>
     </div>
-    <section class="detail-shell" aria-labelledby="detailTitle">
-      ${galleryHtml}
-
+    <section class="detail-shell${hasImages ? '' : ' no-image'}" aria-labelledby="detailTitle">
       <article class="detail-panel">
         ${closedNotice}
-        <p class="detail-kicker">COMMUNITY POST</p>
+        <div class="detail-summary">
+          <div class="badge-row">
+            <span class="badge category">${escapeHtml(postEdition.displayLabel(post._postType))}</span>
+            ${post._subcategory && post._subcategory !== 'その他' && post._subcategory !== post._postType ? `<span class="badge subcategory">${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>` : ''}
+            <span class="badge ${post._isClosed ? 'is-closed' : 'is-active'}">${escapeHtml(statusLabel)}</span>
+            ${post._urgent ? "\u003cspan class=\"badge urgent\">Urgent\u003c/span>" : ''}
+            ${post._japaneseOk ? "\u003cspan class=\"badge japanese\">Japanese spoken\u003c/span>" : ''}
+          </div>
+          <div class="social-share social-share--detail" data-social-share="manual">
+            <button class="social-share__trigger" type="button" data-share-trigger="true" data-share-url="${escapeHtml(shareHref)}" data-share-title="${escapeHtml(post._title)}" data-share-text="${escapeHtml(post._body || post._title)}" data-share-type="community" aria-haspopup="dialog" aria-expanded="false" aria-label="Share">
+              <svg class="social-share__trigger-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 16.1c-.76 0-1.44.3-1.96.77L8.9 12.7a3.3 3.3 0 0 0 0-1.39l7.05-4.12A2.98 2.98 0 1 0 15 5c0 .24.03.47.08.69L8.03 9.81a3 3 0 1 0 0 4.38l7.12 4.18c-.05.2-.07.42-.07.63a2.92 2.92 0 1 0 2.92-2.9Z" fill="currentColor"/></svg>
+              <span class="social-share__trigger-label">Share</span>
+              <span class="social-share__trigger-label social-share__trigger-label--short">Share</span>
+            </button>
+          </div>
+        </div>
         <h1 id="detailTitle" class="detail-title">${escapeHtml(post._title)}</h1>
-        <div class="social-share social-share--detail" data-social-share="manual">
-          <button class="social-share__trigger" type="button" data-share-trigger="true" data-share-url="${escapeHtml(shareHref)}" data-share-title="${escapeHtml(post._title)}" data-share-text="${escapeHtml(post._body || post._title)}" data-share-type="community" aria-haspopup="dialog" aria-expanded="false" aria-label="Share">
-            <svg class="social-share__trigger-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 16.1c-.76 0-1.44.3-1.96.77L8.9 12.7a3.3 3.3 0 0 0 0-1.39l7.05-4.12A2.98 2.98 0 1 0 15 5c0 .24.03.47.08.69L8.03 9.81a3 3 0 1 0 0 4.38l7.12 4.18c-.05.2-.07.42-.07.63a2.92 2.92 0 1 0 2.92-2.9Z" fill="currentColor"/></svg>
-            <span class="social-share__trigger-label">Share</span>
-            <span class="social-share__trigger-label social-share__trigger-label--short">Share</span>
-          </button>
-        </div>
-        ${priceText ? `<div class="detail-price ${post._free ? 'free' : ''}">${escapeHtml(priceText)}</div>` : ''}
-        <div class="badge-row">
-          <span class="badge category">${escapeHtml(postEdition.displayLabel(post._postType))}</span>
-          <span class="badge subcategory">${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>
-          <span class="badge ${post._isClosed ? 'is-closed' : 'is-active'}">${escapeHtml(statusLabel)}</span>
-          ${post._urgent ? "\u003cspan class=\"badge urgent\">Urgent\u003c/span>" : ''}
-          ${post._japaneseOk ? "\u003cspan class=\"badge japanese\">Japanese spoken\u003c/span>" : ''}
-          ${images.length ? "\u003cspan class=\"badge\">Photos available\u003c/span>" : ''}
-        </div>
         <div class="fact-row">
-          <span class="fact">Area: ${escapeHtml(post._location.split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
-          <span class="fact">Posted: ${escapeHtml(formatDate(post._date))}</span>
-          <span class="fact">Post type: ${escapeHtml(postEdition.displayLabel(post._postType))}</span>
-          <span class="fact">Subcategory: ${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>
-          <span class="fact">Original category: ${escapeHtml((post._categoryRaw || "Not specified").split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
-          ${updatedText ? `<span class="fact">Updated: ${escapeHtml(updatedText)}</span>` : ''}
+          ${priceText ? `<span class="detail-price ${post._free ? 'free' : ''}">${escapeHtml(priceText)}</span>` : ''}
+          <span>Area: ${escapeHtml(post._location.split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
+          <span>Posted: ${escapeHtml(formatDate(post._date))}</span>
+          ${updatedText ? `<span>Updated: ${escapeHtml(updatedText)}</span>` : ''}
         </div>
-        <p class="detail-body">${escapeHtml(post._body || "No further details provided.")}</p>
+        <div class="board-story">
+          ${galleryHtml}
+          <p class="detail-body">${escapeHtml(post._body || "No further details provided.")}</p>
+        </div>
         <div data-cm-dynamic></div>
         <div class="detail-actions community-detail-actions">
           <a class="btn btn-secondary" href="${escapeHtml(manageHref)}">Manage your post</a>
@@ -3071,21 +2983,7 @@ function renderStandaloneDetail(post, posts) {
   `;
 
   window.JConnectMessaging?.mount(detailMode.querySelector("[data-cm-dynamic]"), post);
-  detailMode.querySelectorAll('.detail-thumb-button').forEach(function(button) {
-    button.addEventListener('click', function() {
-      const img = document.getElementById('detailMainPhoto');
-      const placeholder = document.getElementById('detailMainPlaceholder');
-      if (img) {
-        img.src = button.dataset.imageSrc || '';
-        img.hidden = false;
-      }
-      if (placeholder) placeholder.hidden = true;
-      detailMode.querySelectorAll('.detail-thumb-button').forEach(function(item) {
-        item.classList.toggle('active', item === button);
-      });
-    });
-  });
-
+  if (hasImages) window.JConnectPublicDetail?.initLightbox(detailMode);
 }
 
 async function loadStandaloneDetail(id) {

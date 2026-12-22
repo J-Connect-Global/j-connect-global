@@ -102,18 +102,33 @@
     if (url.href !== location.href) history.replaceState(history.state, '', url);
     show();
   }
+  function reset() {
+    q.value = '';
+    period.value = 'all';
+    apply();
+  }
+  const topics = listViews.topicFilters(q, [
+    ['住民登録', 'Anmeldung'], ['賃貸', 'Renting'], ['健康保険', 'Health insurance'],
+    ['Kita', 'Kita'], ['パン', 'Bread'], ['週末', 'Weekend'], ['デュッセルドルフ', 'Düsseldorf']
+  ], reset);
   function show() {
     const words = normalize(q.value.trim()).split(/\s+/).filter(Boolean);
+    const available = [];
     let matched = 0;
     let total = 0;
     for (const card of cards) {
       const inCategory = !categories.length || categories.includes(card.category);
       if (inCategory) total += 1;
-      const visible = inCategory && words.every(word => card.text.includes(word))
-        && listViews.matchesPeriod(card.date, period.value);
+      const eligible = inCategory && listViews.matchesPeriod(card.date, period.value);
+      if (eligible) available.push(card.text);
+      const visible = eligible && words.every(word => card.text.includes(word));
       if (visible) matched += 1;
       card.node.hidden = !visible;
     }
+    topics(term => {
+      const parts = normalize(term).split(/\s+/);
+      return available.some(text => parts.every(part => text.includes(part)));
+    }, words.length > 0 || period.value !== 'all', matched > 0);
     status.textContent = listViews.resultCount(total, matched);
     grid.hidden = matched === 0;
     empty.hidden = matched !== 0;
@@ -125,9 +140,7 @@
   q.addEventListener('input', apply);
   period.addEventListener('change', apply);
   empty.querySelector('[data-living-reset]').addEventListener('click', () => {
-    q.value = '';
-    period.value = 'all';
-    apply();
+    reset();
     q.focus();
   });
   views.forEach(button => button.addEventListener('click', () => listViews.setPreference(button.dataset.livingView)));

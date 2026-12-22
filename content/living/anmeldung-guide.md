@@ -15,7 +15,7 @@ next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/anmeldung-guide/"
 image_alt: "ドイツの住民登録窓口で書類を渡す日本人の住民と職員（AI生成イメージ）"
 image_url: "/assets/img/living/anmeldung-guide-cover-v2.webp"
-related_articles: ["germany-first-30-days", "moving-checklist-germany", "tax-id-steuernummer-steuerklasse", "bank-account-germany", "health-insurance-guide"]
+related_articles: ["germany-first-30-days","moving-checklist-germany","duesseldorf-secondary-residence-online-2026","bundid-eat-registration-germany","tax-id-steuernummer-steuerklasse","bank-account-germany","health-insurance-guide"]
 official_sources:
   - title: "連邦住民登録法第17条：登録と転出"
     url: "https://www.gesetze-im-internet.de/bmg/__17.html"

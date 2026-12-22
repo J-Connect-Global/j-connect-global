@@ -16,7 +16,7 @@ official_sources:
     url: "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065470"
   - title: "Deutsche Bahn：家族券の商品案内・近郊鉄道を含めた場合の料金（2026年12月12日確認）"
     url: "https://www.bahn.de/angebot/kinder/familienticket"
-related_articles: ["deutschlandticket-2027-price-consent", "germany-train-travel-guide", "cologne-antwerp-direct-ice-2026", "deutsche-bahn-delays-why"]
+related_articles: ["germany-train-travel-guide","deutschlandticket-2027-price-consent","cologne-antwerp-direct-ice-2026","deutsche-bahn-delays-why"]
 city: "ドイツ全土"
 area: "ドイツ全土・欧州"
 location: ""

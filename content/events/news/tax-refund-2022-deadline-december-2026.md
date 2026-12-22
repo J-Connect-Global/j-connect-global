@@ -28,7 +28,7 @@ official_sources:
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/steuererklaerung-wer-sie-wann-beim-finanzamt-abgeben-muss-24899"
   - title: "連邦財務省：租税通則法 第170条（課税期間の時効の始まり）"
     url: "https://ao.bundesfinanzministerium.de/ao/2022/Abgabenordnung/Vierter-Teil/Dritter-Abschnitt/Erster-Unterabschnitt/II/Paragraf-170/inhalt.html"
-related_articles: ["tax-id-steuernummer-steuerklasse", "germany-january-2027-changes", "altersvorsorgedepot-2027"]
+related_articles: ["income-tax-return-germany","tax-id-steuernummer-steuerklasse","germany-january-2027-changes","altersvorsorgedepot-2027"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""

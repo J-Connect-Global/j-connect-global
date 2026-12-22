@@ -75,6 +75,25 @@ for (const relative of ['index.html', 'living/index.html', 'events/index.html', 
   }
 }
 
+// A catalogue can use a resized derivative even when only the original is registered.
+for (const section of ['living', 'events']) {
+  for (const language of ['ja', 'en']) {
+    const relative = `germany/${language}/${section}/index.html`;
+    const html = fs.readFileSync(path.join(root, relative), 'utf8');
+    const entries = [...html.matchAll(/<span class="article-photo-credit">([\s\S]*?)<\/span>/g)].map(match => match[1]);
+    for (const [, src] of html.matchAll(/<img class="article-card-image" src="([^"]+)"/g)) {
+      const credit = credits.get(src) || credits.get(src.replace(/-480w\.webp$/, '.webp'));
+      if (!credit) continue;
+      const match = entries.find(entry => entry.includes(`href="${escapeHtml(credit.source_url)}"`) &&
+        entry.includes(`href="${escapeHtml(credit.license_url)}"`) &&
+        (language === 'en' || entry.includes(escapeHtml(credit.author))));
+      assert.ok(match, `${relative}: missing catalogue photo source or licence for ${src}`);
+      if (language === 'ja') verifyAttribution(match, credit, relative);
+      seen.add(credit);
+    }
+  }
+}
+
 function verifyAttribution(attribution, credit, label, compact = false) {
   // Official press pages can provide both the photograph and its permission terms.
   const links = [...attribution.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)]

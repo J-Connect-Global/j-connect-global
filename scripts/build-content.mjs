@@ -2952,15 +2952,16 @@ function updateEventsHub(items) {
   }, credits) : '';
   html = replaceMarkedDivContent(html, 'events-feature', /<div class="edition-row-list" id="event-feature">/,
     [featuredCard, renderEditionCredits(credits)].filter(Boolean).join('\n'), 0);
-  const eventCards = [...items].sort(compareListingDates)
-    .filter((item) => item.published && item.hub_visible && !['news', 'column'].includes(item.content_type))
+  const archive = items.filter(item => item.published && item.hub_visible).sort(compareListingDates);
+  const eventCards = archive
+    .filter(item => !['news', 'column'].includes(item.content_type))
     .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const newsCards = homeNewsItems(items, items.length)
     .map(item => renderManualNewsHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
-  const columnCards = [...items].sort(compareListingDates)
-    .filter((item) => item.published && item.hub_visible && item.content_type === 'column')
+  const columnCards = archive
+    .filter(item => item.content_type === 'column')
     .map(item => renderColumnHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
 
@@ -3191,16 +3192,20 @@ function compareListingDates(a, b) {
   return compareDateDesc(listingDate(a), listingDate(b)) || compareDateDesc(a.published_at, b.published_at);
 }
 
+// Use the search preview and a single error handler per grid. This keeps both
+// bilingual catalogues within the initial page budget as the library grows.
+function renderCatalogueMedia(item, feature) {
+  const src = getArticleThumbnailSrc(feature?.image || getArticleImageSrc(item, item.type));
+  const alt = feature?.alt || getArticleImageAlt(item);
+  return `<div class="article-card-media card-media"><img class="article-card-image" src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy" decoding="async"></div>`;
+}
+
 function renderLivingHubCard(item, feature) {
   const guide = item.type === 'living';
   const column = item.content_type === 'column';
   const group = guide ? item.category : column ? '季節・文化' : '観光';
   const kind = guide ? 'guide' : column ? 'column' : 'event';
-  const src = getArticleThumbnailSrc(feature?.image || getArticleImageSrc(item, item.type));
-  const alt = feature?.alt || getArticleImageAlt(item);
-  // Fixed-size list previews use the same small image as search. Delegate fallback
-  // and bookmark setup to the grid instead of repeating them in hundreds of cards.
-  const media = `<div class="card-media"><img class="article-card-image" src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy" decoding="async"></div>`;
+  const media = renderCatalogueMedia(item, feature);
   const [title, subtitle] = guide ? item.title.split('｜') : [item.title];
   const terms = [subtitle && item.summary, !guide && item.category, item.city, item.area, item.location, item.event_date].filter(Boolean).join(' ');
   const attributes = `data-living-card data-kind="${kind}" data-search="${escapeAttribute(terms)}" data-category="${escapeAttribute(group || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}" data-updated="${escapeAttribute(listingDate(item))}"`;
@@ -3226,7 +3231,7 @@ function renderEventHubCard(item) {
   // Category, location and tags are already separate data attributes; avoid
   // duplicating those terms inside data-search.
   const searchText = [item.summary, item.event_date].join(' ');
-  const media = renderCardMedia(item, 'events');
+  const media = renderCatalogueMedia(item);
   const mediaClass = media ? ' card--has-media' : '';
 
   return `<a class="jc-article-card events-hub-card${mediaClass}" href="${escapeAttribute(item.url)}" data-events-card data-title="${escapeAttribute(item.title)}" data-category="${escapeAttribute(item.category || '')}" data-location="${escapeAttribute([item.city, item.location].filter(Boolean).join(' '))}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}" data-event-date="${escapeAttribute(eventFilters.date)}" data-event-periods="${escapeAttribute(eventFilters.periods.join(' '))}" data-event-area="${escapeAttribute(eventFilters.area.join(' '))}" data-event-category="${escapeAttribute(eventFilters.category.join(' '))}" data-event-format="${escapeAttribute(eventFilters.format.join(' '))}" data-event-language="${escapeAttribute(eventFilters.language.join(' '))}" data-event-price="${escapeAttribute(eventFilters.price.join(' '))}">
@@ -3252,7 +3257,7 @@ function renderManualNewsHubCard(item) {
     ...newsFilters.area,
     ...newsFilters.type
   ].join(' ');
-  const media = renderCardMedia(item, 'events');
+  const media = renderCatalogueMedia(item);
   const mediaClass = media ? ' card--has-media' : '';
   const topic = headerNewsTopic(item);
   const label = headerNewsLabels[topic] || 'その他';
@@ -3268,7 +3273,7 @@ ${media ? indent(media, 2) : ''}
 }
 
 function renderColumnHubCard(item) {
-  const media = renderCardMedia(item, 'events');
+  const media = renderCatalogueMedia(item);
   const mediaClass = media ? ' card--has-media' : '';
   const badges = [item.category || '暮らしの視点', item.area || item.city || 'ドイツ生活', 'J-Connectコラム'];
 

@@ -23,7 +23,29 @@
     }
   }
 
+  const fallback = '/assets/img/placeholders/jconnect-default-card.webp';
+  function recoverImage(image) {
+    if (image.getAttribute('src') === fallback) return;
+    image.removeAttribute('srcset');
+    image.src = fallback;
+    image.classList.add('is-fallback-image');
+  }
+  function initializeCards(grid) {
+    grid.addEventListener('error', event => {
+      if (event.target instanceof HTMLImageElement) recoverImage(event.target);
+    }, true);
+    for (const image of grid.querySelectorAll('img')) {
+      if (image.complete && !image.naturalWidth) recoverImage(image);
+    }
+    markNew(grid);
+  }
+
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) markNew(document);
+  });
+
   window.JConnectListViews = {
+    initializeCards,
     markNew,
     normalize(mode, fallback = 'grid') {
       return modes.includes(mode) ? mode : fallback;

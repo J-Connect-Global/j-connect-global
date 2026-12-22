@@ -33,16 +33,6 @@
     ? { event: 'Event', column: 'Column', guide: 'Guide' }
     : { event: 'イベント', column: 'コラム', guide: 'ガイド' };
   const normalize = value => value.normalize('NFKC').toLowerCase();
-  const fallback = '/assets/img/placeholders/jconnect-default-card.webp';
-  function recoverImage(image) {
-    if (image.getAttribute('src') === fallback) return;
-    image.removeAttribute('srcset');
-    image.src = fallback;
-    image.classList.add('is-fallback-image');
-  }
-  grid.addEventListener('error', event => {
-    if (event.target instanceof HTMLImageElement) recoverImage(event.target);
-  }, true);
   const cards = Array.from(grid.children, node => {
     const link = node.querySelector('a.life-card-link');
     const title = link.getAttribute('aria-label');
@@ -52,8 +42,6 @@
     const topic = fields.kind === 'guide' ? displayLabel(fields.category) : kind;
     const text = normalize([title, node.querySelector('p').textContent, fields.search,
       displayLabel(fields.category), kind, ...tags, ...tags.map(displayLabel)].join(' '));
-    const image = link.querySelector('img');
-    if (image?.complete && !image.naturalWidth) recoverImage(image);
     const save = document.createElement('button');
     save.type = 'button';
     save.className = 'life-save';
@@ -74,7 +62,7 @@
     link.querySelector('.life-card-copy').prepend(time, category);
     return { node, category: fields.category, date, text };
   });
-  listViews.markNew(grid);
+  listViews.initializeCards(grid);
   const allTopics = new Set(cards.map(card => card.category));
   const ribbonGroups = () => [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
     const url = new URL(link.href);
@@ -137,9 +125,6 @@
   for (const event of ['pageshow', 'popstate', 'jconnect:header-filter']) {
     window.addEventListener(event, () => { readLocation(); show(); });
   }
-  window.addEventListener('pageshow', event => {
-    if (event.persisted) listViews.markNew(grid);
-  });
   readLocation();
   listViews.watchPreference(preference => { mode = preference; show(); });
 })();

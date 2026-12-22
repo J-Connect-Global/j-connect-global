@@ -15,7 +15,7 @@ canonical_url: "/germany/ja/living/kita-u3-tagesmutter-guide/"
 article_standard: "2026-11"
 image_url: "/assets/img/living/kita-u3-tagesmutter-guide-cover-v2.webp"
 image_alt: "日差しが入る保育施設で積み木を楽しむ子どもと保育者（AI生成イメージ）"
-related_articles: ["pregnancy-birth-germany","birth-procedures-germany","nrw-school-holidays-2026-2027","moving-checklist-germany"]
+related_articles: ["kindergeld-application-germany","elterngeld-guide-germany","pregnancy-birth-germany","birth-procedures-germany","nrw-school-holidays-2026-2027","moving-checklist-germany"]
 official_sources:
   - title: "連邦社会法第8編第24条：保育を利用する権利"
     url: "https://www.gesetze-im-internet.de/sgb_8/__24.html"

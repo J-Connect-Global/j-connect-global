@@ -60,7 +60,7 @@ official_sources:
   - title: "Bimmelbahn：クリスマスマーケット・エクスプレス"
     url: "https://www.bimmelbahnen.de/"
     group: "travel"
-related_articles: ["christmas-post-germany-to-japan-2026", "christmas-markets-duesseldorf", "aachen-christmas-market-2026-guide", "gluehwein-christmas-market-guide", "cologne-cathedral-632-years", "nrw-christmas-opening-hours-2026", "nuremberg-christkindlesmarkt-2026-guide", "christmas-market-food-guide", "nrw-ice-rinks-winter-2026-27"]
+related_articles: ["nrw-christmas-markets-after-christmas-2026","christmas-post-germany-to-japan-2026","christmas-markets-duesseldorf","aachen-christmas-market-2026-guide","gluehwein-christmas-market-guide","cologne-cathedral-632-years","nrw-christmas-opening-hours-2026","nuremberg-christkindlesmarkt-2026-guide","christmas-market-food-guide","nrw-ice-rinks-winter-2026-27"]
 city: "ケルン"
 location: "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか"
 event_date: "2026-11-13〜2027-01-10"

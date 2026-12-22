@@ -69,3 +69,51 @@ test("visible photo cards are counted once and clicks do not include search text
   expect((await events(page, "jc_article_card_click")).find(event => event.article_path === target))
     .toMatchObject({ article_path: target, thumbnail_path: before.thumbnail_path, card_placement: "site_search" });
 });
+
+for (const lang of ['ja', 'en']) {
+  for (const section of ['living','events']) {
+    test(`Consented ${section} card CTR separates compact headings and images (${lang})`, async ({page}) => {
+      await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'accepted'));
+      const route = '/germany/' + lang + '/' + section + '/';
+      await page.goto(route + '?probe=private-test');
+      const card = page.locator(section === 'living' ? '[data-living-card]' : '#newsGrid [data-news-card]').first();
+      const link = card.locator('a').first();
+      const article_path = await link.evaluate(a => a.pathname);
+      await link.evaluate(a => a.addEventListener('click', e => e.preventDefault()));
+      const matching = async (action, where) => (await events(page, 'jc_article_card_' + action))
+        .filter(row => row.article_path === article_path && row.card_placement === where);
+      await card.scrollIntoViewIfNeeded();
+      await expect.poll(() => matching('impression','category_list')).toHaveLength(1);
+      await card.locator('button[data-jcr-bookmark]').click();
+      expect(await events(page, 'jc_article_card_click')).toHaveLength(0);
+      await link.click();
+      await link.click();
+      expect(await matching('click','category_list')).toHaveLength(1);
+      await page.locator('.news-list-toolbar [data-living-view="compact"], .news-list-toolbar [data-view-mode="compact"]').click();
+      await expect.poll(() => matching('impression','compact_list')).toHaveLength(1);
+      await link.click();
+      const clicks = await matching('click','compact_list');
+      expect(clicks).toHaveLength(1);
+      expect(clicks[0]).not.toHaveProperty('thumbnail_path');
+      expect(clicks[0].page_location).toBe(new URL(route,page.url()).href);
+      expect(await page.evaluate(() => JSON.stringify(window.dataLayer))).not.toContain('private-test');
+    });
+  }
+}
+
+test('English cards and related links respect consent and identify their position', async ({page}) => {
+  await page.goto('/germany/en/living/');
+  await page.locator('#cookie-decline').click();
+  await expect(page.locator('script[data-jconnect-ga4]')).toHaveCount(0);
+  await page.evaluate(() => localStorage.setItem('jconnect_cookie_consent','accepted'));
+  await page.goto('/germany/en/events/news/wohngeld-reform-2027/');
+  await expect.poll(() => events(page,'jc_article_view')).toHaveLength(1);
+  await page.setViewportSize({width:390,height:844});
+  const related = page.locator('.reader-related-footer [data-reader-card]').first();
+  await expect(related).toHaveAttribute('href','/germany/en/living/wohngeld-antrag-germany-2026/');
+  await related.scrollIntoViewIfNeeded();
+  await expect.poll(async () => (await events(page,'jc_article_card_impression')).some(row =>
+    row.card_placement === 'related_footer' && row.article_path === '/germany/en/living/wohngeld-antrag-germany-2026/')).toBe(true);
+  await page.goto('/germany/en/my/');
+  await expect(page.locator('script[data-jconnect-ga4]')).toHaveCount(0);
+});

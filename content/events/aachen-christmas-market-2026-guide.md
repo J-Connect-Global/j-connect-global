@@ -68,7 +68,7 @@ official_sources:
     url: "https://geoserver.aachen.de/DenkmalDetail/Info?id=4248"
   - title: "Centre Charlemagne：プリンテンの歴史（2021年展覧会の解説）（2026年12月6日確認）"
     url: "https://centre-charlemagne.eu/ausstellungen/much-more-than-a-christmas-treat-the-printe-of-aachen/"
-related_articles: ["aachen-day-trip", "cologne-christmas-markets-2026-guide", "christmas-markets-duesseldorf", "christmas-market-phrases", "christmas-market-food-guide", "gluehwein-christmas-market-guide", "nrw-christmas-opening-hours-2026"]
+related_articles: ["nrw-christmas-markets-after-christmas-2026","aachen-day-trip","cologne-christmas-markets-2026-guide","christmas-markets-duesseldorf","christmas-market-phrases","christmas-market-food-guide","gluehwein-christmas-market-guide","nrw-christmas-opening-hours-2026"]
 city: "アーヘン"
 location: "①市庁舎前広場（Markt）、②カッチュホーフ、③ミュンスター広場と周辺の通り"
 event_date: "2026-11-20〜2026-12-23"

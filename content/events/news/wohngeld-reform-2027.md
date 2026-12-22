@@ -14,7 +14,7 @@ official_sources:
     url: "https://dserver.bundestag.de/btd/21/082/2108284.pdf"
   - title: "連邦議会：住宅手当法改正の審議経過（DIP）"
     url: "https://dip.bundestag.de/vorgang/gesetz-zur-vereinfachung-und-fortentwicklung-des-wohngeldgesetzes/338373"
-related_articles: ["germany-rent-law-reform-furnished-2026", "rent-apartment-germany", "germany-january-2027-changes", "altersvorsorgedepot-2027"]
+related_articles: ["wohngeld-antrag-germany-2026","germany-rent-law-reform-furnished-2026","rent-apartment-germany","germany-january-2027-changes","altersvorsorgedepot-2027"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""

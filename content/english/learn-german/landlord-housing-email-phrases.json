@@ -187,5 +187,9 @@
   "メールでお知らせします。": "We'll let you know by email.",
   "業者名も教えていただけますか。": "Could you also tell me the name of the contractor?",
   "はい、確認時にお伝えします。": "Yes, we'll tell you when confirming the appointment.",
-  "ありがとうございます。": "Thank you."
+  "ありがとうございます。": "Thank you.",
+  "写真を実際に添付した場合だけ「Ich habe Fotos beigefügt.（写真を添付しました）」を加えてください。発生日・場所・症状が分かるように書き、添付ファイルに不要な個人情報が写り込んでいないか確認しましょう。": "Add “Ich habe Fotos beigefügt.” (I have attached photos) only if you really attached them. State the date, location and symptoms, and check that photos do not reveal unnecessary personal information.",
+  "以下は退去時の物件引き渡しについて問い合わせる文例で、賃貸契約の解約通知ではありません。解約に必要な形式や期限を確認する場合は、契約書と専門家の案内を参照してください。": "This template asks about handing back the property when moving out; it is not a notice terminating the tenancy. Check the contract and qualified advice regarding the form and deadline for termination.",
+  "Warmmiete の金額だけでは、電気代や暖房などのどの費用が含まれるかは判断できません。募集広告と契約条件によって違うため、金額と含まれる費用を別々に尋ねましょう。": "The Warmmiete amount alone does not tell you which items, such as electricity or heating, are included. Ask separately for the amount and included costs; details depend on the listing and contract.",
+  "最終更新: 2026-12-23": "Last updated: 23 December 2026"
 }

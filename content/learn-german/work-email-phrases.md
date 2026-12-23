@@ -13,7 +13,7 @@ canonical_url: "/germany/ja/learn-german/work-email-phrases/"
 image_caption: "画像：J-Connect編集部。職場でのメール作成を描いたAI生成の編集イメージ。実在の人物や企業、画面を記録したものではありません。"
 image_url: "/assets/img/learn-german/work-email-phrases-cover-v2.webp"
 image_alt: "ドイツの明るいオフィスでメール作成について相談する同僚（AI生成イメージ）"
-updated_at: "2026-12-02"
+updated_at: "2026-12-23"
 next_review: "2027-06-02"
 related_articles: ["workplace-conversation-phrases", "telephone-phrases", "appointment-phrase", "job-seeker-german-route"]
 official_sources: [{"title":"Goethe-Institut：Deutsch Online A1（第12章・フォーマルなメールの構成、2026年12月2日確認）","url":"https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_1-18.pdf#page=55"}]
@@ -22,6 +22,18 @@ official_sources: [{"title":"Goethe-Institut：Deutsch Online A1（第12章・�
 # ドイツ語のビジネスメール完全ガイド｜場面別フレーズ・そのまま使える15の文例
 
 ドイツの職場でメールを書くときは、件名と最初の二文で用件を伝え、相手が何をいつまでにすればよいかを具体的に示すと伝わりやすくなります。このガイドでは、初めての取引先への連絡から同僚への依頼、催促、謝罪、日程調整まで、A2〜B2を目安に使える表現を日本語訳とともに紹介します。文例の角括弧は自分の情報に置き換えてください。
+
+## いま書きたいメールを選ぶ
+
+急いでいる場合は、下のリンクから件名と全文メールに移動できます。まず相手・用件・期限の3点を決め、角括弧を自分の情報に差し替えてください。
+
+| 場面 | 全文メール | 先に整理すること |
+| --- | --- | --- |
+| 資料を依頼 | [資料依頼の文例](#1-取引先に資料を依頼する) | 資料名と期限 |
+| 返信がない | [催促の文例](#3-返信がないときに確認する) | 前回の送信日と希望返答日 |
+| 会議の日程を変更 | [日程変更の文例](#6-会議を変更する) | 元の日時と代案 |
+| 納期が遅れる | [遅延連絡の文例](#9-納期が遅れることを伝える) | 新しい見込みと次の連絡 |
+| 誤情報を訂正 | [訂正の文例](#10-間違った情報を訂正する) | 正しい数値や添付資料 |
 
 ## まず押さえるメールの基本構成
 
@@ -78,7 +90,7 @@ official_sources: [{"title":"Goethe-Institut：Deutsch Online A1（第12章・�
 | Könnten Sie mir mitteilen, wer dafür zuständig ist? | どなたが担当か教えていただけますか。 | 担当者確認 |
 | Im Anhang finden Sie [Dokument]. | 添付に[資料]があります。 | 添付案内 |
 | Können Sie mir kurz den Empfang bestätigen? | 受領した旨を簡単にご連絡いただけますか。 | 受領確認 |
-| Falls Sie weitere Informationen benötigen, gebe ich Ihnen gern Bescheid. | 追加情報が必要であれば、喜んでお知らせします。 | 補足 |
+| Bei Bedarf stelle ich Ihnen gern weitere Informationen zur Verfügung. | 必要でしたら、追加情報をお送りします。 | 補足 |
 
 ### 確認・丁寧な催促
 
@@ -373,9 +385,11 @@ official_sources: [{"title":"Goethe-Institut：Deutsch Online A1（第12章・�
 
 | レベルの目安 | 資料を依頼する場合 | 日本語 |
 | --- | --- | --- |
-| A2 | Können Sie mir bitte die Datei schicken? | ファイルを送っていただけますか。 |
+| A2 | Können Sie mir bitte die aktuelle Datei bis Freitag schicken? | 最新版のファイルを金曜までに送っていただけますか。 |
 | B1 | Könnten Sie mir bitte die aktuelle Datei bis Freitag zusenden? | 最新のファイルを金曜までにお送りいただけますか。 |
-| B2 | Damit wir die Unterlagen rechtzeitig prüfen können, wäre ich Ihnen für die Zusendung bis Freitag dankbar. | 期日までに資料を確認できるよう、金曜までに送っていただけるとありがたいです。 |
+| B2 | Damit wir die Unterlagen rechtzeitig prüfen können, wäre ich Ihnen dankbar, wenn Sie mir die aktuelle Datei bis Freitag zusenden könnten. | 期日までに資料を確認できるよう、最新版のファイルを金曜までに送っていただけるとありがたいです。 |
+
+すべて同じ件名・対象・期限での依頼です。CEFRレベルは学習上の目安であり、B2の方が必ず丁寧という意味ではありません。社内で合意済みの期限なら、短くはっきり書く方が読みやすい場合もあります。
 
 複雑な構文がなくても十分に丁寧なメールを書けます。まずは一文一用件で、背景、依頼、期限を明確にするところから練習してください。
 

@@ -16583,6 +16583,34 @@
         "/assets/img/events/german-christmas-pyramid-erzgebirge.webp",
         "/assets/img/events/german-christmas-pyramid-erzgebirge-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Train_in_the_Middle_Rhine_Valley_(18468072844).jpg",
+      "author": "Markus Trienke",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "captured_at": "2015-06-13",
+      "files": [
+        "/assets/images/living/rhine-bacharach-right-bank-freight-2015.webp",
+        "/assets/images/living/rhine-bacharach-right-bank-freight-2015-480w.webp",
+        "/assets/images/living/rhine-bacharach-right-bank-freight-2015-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altes_F%C3%A4hrterminal_in_Hamburg-Altona_im_Nebel.jpg",
+      "author": "Minderbinder",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "captured_at": "2024-10-26",
+      "files": [
+        "/assets/images/living/hamburg-route62-altona-fog-2024.webp",
+        "/assets/images/living/hamburg-route62-altona-fog-2024-480w.webp",
+        "/assets/images/living/hamburg-route62-altona-fog-2024-768w.webp"
+      ]
     }
   ]
 }

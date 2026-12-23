@@ -193,7 +193,7 @@ test('previously visited My page reopens offline and retains guest bookmark remo
   await page.reload();
   await expect(page.locator('[data-jcr-saved] a')).toHaveCount(2);
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });
-  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+  await expect.poll(() => page.evaluate(() => navigator.serviceWorker.controller?.scriptURL)).toContain("/my/offline.js");
   await context.setOffline(true);
   await page.reload({waitUntil:'domcontentloaded'});
   await page.locator('#bookmarks-jobs + .jcr-saved-row button').click();

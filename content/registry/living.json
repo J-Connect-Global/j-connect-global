@@ -4867,14 +4867,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：NRW州の休暇規則（BASS 12-65 Nr.1、PDF）の2026/27年度の秋・冬・春・聖霊降臨祭と2027年夏の日付を全件確認",
-      "last_reviewed_at": "2026-10-27",
+      "last_reviewed_at": "2026-12-23",
       "next_review_due": "2027-01-27"
     },
     "title": "NRWの学校休暇2026/27年度｜2027年の春・夏・年末年始",
     "category": "家族・子育て",
     "summary": "ノルトライン＝ヴェストファーレン州の2026/27年度の学校休暇を一覧化。州共通の日程と学校ごとの移動休日、保育施設の休園日との違いを確認できます。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-12-23",
     "next_review": "2027-01-27",
     "canonical_url": "/germany/ja/living/nrw-school-holidays-2026-2027/",
     "tags": [
@@ -4885,7 +4885,7 @@
       "保育",
       "休暇計画"
     ],
-    "updated_at": "2026-10-27",
+    "updated_at": "2026-12-23",
     "related_articles": [
       "kita-u3-tagesmutter-guide",
       "duesseldorf-family-trip",
@@ -4927,14 +4927,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：NRW州日曜・祝日法第2条の祝日11日を原典で確認し、2027年の日付と曜日を計算で検算（復活祭3月28日）。学校休暇はBASSで確認",
-      "last_reviewed_at": "2026-11-29",
+      "last_reviewed_at": "2026-12-23",
       "next_review_due": "2027-01-27"
     },
     "title": "NRWの祝日2027年一覧｜連休・ブリッジデー・学校休暇との違い",
     "category": "暮らし・買い物",
     "summary": "NRWの2027年の法定祝日11日を曜日つきで一覧化。休暇を1日取ると連休になる日、週末に重なる祝日の注意点、学校休暇やKitaの休園日との違いを整理します。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-23",
     "next_review": "2027-01-27",
     "canonical_url": "/germany/ja/living/nrw-public-holidays-2027/",
     "tags": [
@@ -4945,7 +4945,7 @@
       "休暇計画",
       "学校休暇"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-23",
     "related_articles": [
       "nrw-school-holidays-2026-2027",
       "germany-public-holidays-by-state",

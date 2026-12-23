@@ -1,4 +1,4 @@
-import {articlePath, valid, storeFor, changes, nextSeason} from './state.js';
+import {articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline} from './state.js';
 
 const route = articlePath(location.pathname.replace(/index\.html$/,''));
 const en = document.documentElement.lang === 'en';
@@ -46,9 +46,7 @@ const catalog = ()=> catalogPromise ||= fetch('/assets/data/living-updates/'+lan
 async function stamp(key, index){
   if (key==='duesseldorf'||key==='local-trends'){
     await import('./news.js');
-    const data=window.JCNews;
-    const topicText = JSON.stringify(data.topics);
-    return {title:topics[key][Number(en)],hash:data.checked+':'+topicText,parts:[]};
+    return councilStamp(key,window.JCNews.topics,lang,topics[key][Number(en)]);
   }
   const path=topics[key]?.[2]||key;
   const current=index?.[path];
@@ -59,11 +57,11 @@ function followHandler(note){
   return async key=>{
     if(!Object.hasOwn(topics,key)&&!valid(key))return;
     const state=storage.load();
-    if(!Object.hasOwn(state,key)){
+    if(!state[key]?.[lang]){
       const snapshot=await stamp(key,await catalog());
       if(!snapshot){note.textContent=retry;return;}
       const latest=storage.load();
-      if(!Object.hasOwn(latest,key))latest[key]={[lang]:snapshot};
+      if(!latest[key]?.[lang])latest[key]={...latest[key],[lang]:snapshot};
       if(!storage.save(latest)){note.textContent=failed;return;}
     }
     note.replaceChildren(document.createTextNode(t('この端末でフォロー中。次回の更新は ','Following on this device. Check ')),link('My J-Connect',base+'my/#my-updates'),document.createTextNode(t(' に表示します。',' for changes.')));
@@ -91,7 +89,7 @@ async function myUpdates(){
       const current=await stamp(key,index);
       if(n!==serial)return;
       const row=el('section',undefined,'jcu-item');
-      const old=state[key]?.[lang];
+      const old=normalizeBaseline(key,state[key]?.[lang],lang);
       const path=topics[key]?.[2]||key;
       if(current){
         row.append(link(current.title,base+path));
@@ -100,7 +98,7 @@ async function myUpdates(){
         if(newer||diff.length)updated++;
         if(newer)row.append(link(t('次のシーズンの記事を読む','Open the next season’s guide'),base+current.next));
         const label=!old?t('この言語で比較を開始できます','Start comparing this language'):diff.length?
-          t('変更箇所　','Changed · ')+diff.map(i=>names[i]).join(' / '):t('比較開始時から変更なし','Unchanged since your last baseline');
+          t('変更箇所　','Changed · ')+diff.map(i=>names[i]).join(' / '):newer?t('翌年版が公開されました','Next season’s guide is available'):t('比較開始時から変更なし','Unchanged since your last baseline');
         row.append(el('p',label));
         if(!old||diff.length||newer)row.append(button(old?t('確認済みにする','Mark reviewed'):t('比較を開始','Start tracking'),()=>save(key,current)));
       } else row.append(el('p',t('現在の版を確認できません　','Current edition unavailable · ')+(old?.title||key)));
@@ -136,8 +134,11 @@ async function init(){
   const api={t,el,link,button,panel,status,base,main,en,route};
   if(route==='my/')return myUpdates();
   if(route==='living/travel/')return (await import('./explore.js')).photos(api);
-  if(route==='community/post/')return (await import('./explore.js')).draft(api);
-  if(route==='community/')return (await import('./explore.js')).reports(api);
+  if(route==='community/'||route==='community/post/'){
+    if(route==='community/post/'&&!new URLSearchParams(location.search).has('jcVisit'))return;
+    const [explore]=await Promise.all([import('./explore.js'),import('./plan.js')]);
+    return route==='community/'?explore.reports(api):explore.draft(api);
+  }
   if(route==='events/'||route.startsWith('events/news/')){
     const anchor=body||main.querySelector('#news .jc-opening');
     if(!anchor)return;

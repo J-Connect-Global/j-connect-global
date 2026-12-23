@@ -4,7 +4,8 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { inspectSource, reviewCatalog } from './official-source-review.mjs';
+import { articleStamp } from './publish-reader-updates.mjs';
+import { inspectSource, reviewCatalog, prices } from './official-source-review.mjs';
 import { formatReport, runCheck } from './check-official-sources.mjs';
 
 const compare = (a, b) => inspectSource(inspectSource(null, a, 'before').state, b, 'after').review;
@@ -124,4 +125,35 @@ test('common translated holiday ranges, durations and budgets do not cause false
     '3時間コース': 'Three-hour tour',
     '15〜25 €': '€15–25'
   }), []);
+});
+
+test('related links and cards outside a nested article body cannot trigger a price change', () => {
+  const page = (price, sidebar) => articleStamp(
+    '<main><article><h1>Winter</h1><div class="summary article-body story">' +
+    '<div data-x=">">Intro<div>Location</div></div><!-- </div> -->' +
+    '<script>const card = "</div>"</script><div><p>' + price + '</p></div></div>' +
+    '<aside>Related: ' + sidebar + '</aside></article><aside>' + sidebar + '</aside></main>'
+  );
+  const prior = page('€1,500', '€15');
+  assert.ok(prior);
+  assert.deepEqual(prior, page('€1,500', '€17'));
+  assert.notEqual(prior.parts[2], page('€1,501', '€15').parts[2]);
+  assert.equal(articleStamp('<h1>Test</h1><div class="article-body-preview">Teaser</div>'), null);
+  assert.equal(articleStamp('<h1>Test</h1><div class="article-body">Broken'), null);
+});
+
+test('grouped prices compare the whole amount across decimal and grouping conventions', () => {
+  assert.deepEqual(prices('€1,250.50 / 1.250,50 € / 1 250,50 EUR / 1,250.50ユーロ'), Array(4).fill('1250.5EUR'));
+  assert.deepEqual(prices('€15,25 + 15%'), ['15%', '15.25EUR']);
+  assert.deepEqual(reviewCatalog({ '1.500,50 €': '€1,500.50' }), []);
+  assert.deepEqual(reviewCatalog({ '€1,500': '€1,501' })[0].fields, ['cost']);
+  assert.deepEqual(compare('€1,500', '€1,501').fields, ['cost']);
+});
+
+test('explicit opening and closure dates must agree even if both days occur on each side', () => {
+  const ja = '12月21日は営業、12月22日は休業';
+  const backwards = 'Closed on 21 December, open on 22 December';
+  assert.deepEqual(reviewCatalog({ [ja]: backwards })[0].fields, ['exception']);
+  assert.deepEqual(reviewCatalog({ [ja]: 'Closed on 22 December, open on 21 December' }), []);
+  assert.deepEqual(reviewCatalog({ [ja]: 'December 21: closed. December 22: open.' })[0].fields, ['exception']);
 });

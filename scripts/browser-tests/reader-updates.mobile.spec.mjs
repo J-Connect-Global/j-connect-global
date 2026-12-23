@@ -73,6 +73,8 @@ for (const lang of ['ja', 'en']) {
 
 for (const lang of ['ja','en']) {
   test(lang + ' · search original photos, compare blank forms and create an unsent board draft', async ({page})=>{
+    // Keep the example visit inside the report window even after the 2026 season.
+    await page.clock.setFixedTime(new Date('2026-12-23T09:00:00Z'));
     const base='/germany/'+lang+'/';
     await openRoute(page,base+'living/travel/#photo-search');
     const photos=page.locator('#photo-search');

@@ -8,6 +8,8 @@
 //
 // 使い方: node scripts/check-official-sources.mjs [--state .cache/official-sources.json] [--report report.md]
 import fs from 'node:fs';
+import { weeklyCouncil } from './weekly-council.mjs';
+import { checkBlankForm } from './weekly-blank-form.mjs';
 import path from 'node:path';
 import { inspectSource, reviewCatalog, reviewCases } from './official-source-review.mjs';
 
@@ -154,13 +156,14 @@ export function formatReport(report, max = 62000) {
     compact += line;
     remaining--;
   }
-  if (remaining) compact += '\n残り ' + remaining + ' 件。全件は確認レポートのJSONを参照してください。\n';
+  if (remaining) compact += '\n残り ' + remaining + ' 件。' + (process.env.GITHUB_STEP_SUMMARY
+    ? '省略分は週次実行のジョブサマリーを確認してください。' : '全件はローカル出力のJSONを参照してください。') + '\n';
   return compact;
 }
 
 export async function runCheck({
   base = root, state = statePath, report = reportPath, read = fetchPage,
-  auditOnly = args.includes('--review-only'), json = report + '.json'
+  auditOnly = args.includes('--review-only'), json = report + '.json', councilRead
 } = {}) {
   const articles = walk(path.join(base, 'content')).map(readArticle).filter(Boolean);
   const byUrl = new Map(), catalogs = Object.create(null);
@@ -212,10 +215,16 @@ export async function runCheck({
   changed.sort((a, b) => Number(a.fields.includes('text')) - Number(b.fields.includes('text')) ||
     a.url.localeCompare(b.url));
   const result = { version: 1, checkedAt, checked: urls.length, isBaseline, changed, broken, unavailable, skipped, catalogs };
+  // Use the existing weekly cache and queue. Limit/offline checks never fetch additional URLs.
+  const council = !Number.isFinite(limit) && (councilRead || read === fetchPage)
+    ? await weeklyCouncil(previous, nextState, result, councilRead)
+    : '';
+  const form = !Number.isFinite(limit) && read === fetchPage ? await checkBlankForm(result) : '';
+  const extra = council + form;
   fs.writeFileSync(json, JSON.stringify(result, null, 2));
-  if (changed.length || broken.length) {
+  if (changed.length || broken.length || extra) {
     fs.mkdirSync(path.dirname(report), { recursive: true });
-    fs.writeFileSync(report, formatReport(result));
+    fs.writeFileSync(report, formatReport(result, 62000 - extra.length) + extra);
   } else if (fs.existsSync(report) && fs.readFileSync(report, 'utf8').startsWith('公式情報の更新チェック（')) {
     // Avoid re-posting last week's generated report when a workspace is reused.
     fs.unlinkSync(report);
@@ -230,5 +239,17 @@ if (import.meta.main) {
   const fallback = args.includes('--review-only')
     ? path.join(root, '.cache/bilingual-review.json')
     : path.join(path.dirname(reportPath), path.parse(reportPath).name + '.json');
-  await runCheck({ json: path.resolve(argValue('--json', fallback)) });
+  const review = await runCheck({ json: path.resolve(argValue('--json', fallback)) });
+  if (review && process.env.GITHUB_STEP_SUMMARY) {
+    let summary = '### 要確認の出典 / Sources to review\n\n';
+    for (const item of [...review.changed, ...review.broken]) {
+      const line = '    ' + JSON.stringify([item.url, item.fields || ['unavailable'], item.articles.map(a => a.url)]) + '\n';
+      if (Buffer.byteLength(summary) + Buffer.byteLength(line) > 950000) {
+        summary += '\n出力上限により以下を省略 / Summary truncated.\n';
+        break;
+      }
+      summary += line;
+    }
+    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary);
+  }
 }

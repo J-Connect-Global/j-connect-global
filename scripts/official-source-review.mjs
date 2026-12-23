@@ -16,7 +16,21 @@ function oldHash(text) {
 
 const dates = /(?<!\d)(?:\d{4}[-/年]\d{1,2}[-/月]\d{1,2}日?|\d{1,2}\.\d{1,2}\.\d{4}|\d{1,2}月\d{1,2}日|\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{4})?|\d{1,2}\. ?(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)(?: \d{4})?|\d{1,2}\.\d{1,2}\.)(?!\d)/giu;
 const times = /(?<!\d)(?:[01]?\d|2[0-4])(?::[0-5]\d(?:\s*Uhr)?|(?:[–-]\d{1,2})?\s*Uhr|時(?!間)(?:\d{1,2}分)?)(?!\d)/giu;
-const amounts = /(?:€\s*\d+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?\s*(?:€|Euro(?:s)?\b|EUR\b|ユーロ|%))/giu;
+// Keep thousands groups intact on either side of the currency. A final separator
+// with one or two digits is decimal, so 1.250,50 € compares equal to €1,250.50.
+const valuePattern = '(?:\\d{1,3}(?:[., \\u00a0\\u202f]\\d{3})+|\\d+)(?:[.,]\\d{1,2})?(?!\\d)';
+const amounts = new RegExp(
+  '(?:€|\\bEUR\\b)\\s*' + valuePattern + '|(?<!\\d)' + valuePattern + '\\s*(?:€|Euro(?:s)?\\b|EUR\\b|ユーロ|%)',
+  'giu'
+);
+export function prices(text) {
+  return (text.match(amounts) || []).map(value => {
+    const number = value.replace(/[^\d.,]/g, '').replace(/[.,](\d{1,2})$/, ':$1')
+      .replace(/[.,]/g, '').replace(':', '.');
+    return Number(number) + (value.includes('%') ? '%' : 'EUR');
+  }).sort();
+}
+
 const exceptions = /(?:\b(?:außer|ausser|ausgenommen|geschlossen|ruhetage?|betriebsferien|entfällt|abweichende|ausnahme|except|exceptions?|excluding|closed|closes?(?= (?:on|\d\d?\b)(?!:))|closures?|closing (?:on|days)|unless|exempt)\b|除く|除き|除い|費別|通行規制|特則|例外|休業|閉庁|休館|対象外)/giu;
 const proposals = /(?:\b(?:voraussichtlich|geplant|entwurf|vorschlag|vorbehaltlich|proposed|planned|expected|draft|tentative)\b|(?<!滞在)予定(?!表)|見込み|未確定|法案|検討中)/giu;
 const tokens = { date: dates, time: times, cost: amounts, exception: exceptions, proposal: proposals };
@@ -110,6 +124,22 @@ const englishMdy = new RegExp('\\b(' + monthPattern + ') (\\d{1,2})(?:,? (\\d{4}
 const pad = n => String(n).padStart(2, '0');
 const day = (year, month, date) => (year ? year + '-' : '') + pad(month) + '-' + pad(date);
 
+// Only compare explicit day-to-status pairs. Do not infer the meaning of an
+// unlabelled date from its neighbours, or reduce mixed hours to one status.
+function dayStatuses(text) {
+  const result = new Map();
+  function add(date, label) {
+    const key = date.slice(-5);
+    const value = /^(?:休業|閉庁|休館|定休日|休み|closed)$/i.test(label) ? 'closed' : 'open';
+    if (!result.has(key)) result.set(key, value);
+    else if (result.get(key) !== value) result.set(key, null);
+  }
+  for (const [,date, label] of text.matchAll(/(\d{2}-\d{2})(?:\([月火水木金土日]\))?(?:は|のみ)?\s*(休業|閉庁|休館|定休日|休み|営業|開館|開庁)/g)) add(date, label);
+  for (const [,label, date] of text.matchAll(/\b(closed|open)\s+(?:on\s+)?((?:\d{4}-)?\d{2}-\d{2})\b/gi)) add(date, label);
+  for (const [,date, label] of text.matchAll(/\b((?:\d{4}-)?\d{2}-\d{2})\s*(?::|is|–|-)?\s*\b(closed|open)\b/gi)) add(date, label);
+  return result;
+}
+
 // Catalogs map each Japanese segment to its English edition. A mismatch is a review
 // question, not proof of an error (the next segment can contain the missing detail).
 function facts(text) {
@@ -132,7 +162,7 @@ function facts(text) {
   return {
     date: [years, calendar.map(v => v.slice(-5)).sort()],
     time: (normal.match(/\b\d{1,2}:\d\d\b/g) || []).map(v => v.padStart(5, '0')).sort(),
-    cost: (normal.match(amounts) || []).map(v => Number(v.match(/[\d.,]+/)[0].replace(',', '.')) + (v.includes('%') ? '%' : 'EUR')).sort(),
+    cost: prices(normal), dayStatuses: dayStatuses(normal),
     exception: Boolean(normal.match(exceptions)), proposal: Boolean(normal.match(proposals))
   };
 }
@@ -143,6 +173,10 @@ export function reviewCatalog(catalog) {
     if (typeof en !== 'string' || !en.trim()) continue;
     const left = facts(ja), right = facts(en);
     const fields = Object.keys(tokens).filter(key => !same(left[key], right[key]));
+    for (const [date, status] of left.dayStatuses) {
+      const translated = right.dayStatuses.get(date);
+      if (status && translated && status !== translated && !fields.includes('exception')) fields.push('exception');
+    }
     if (fields.length) issues.push({ fields, ja: ja.slice(0, 250), en: en.slice(0, 250) });
   }
   return issues;

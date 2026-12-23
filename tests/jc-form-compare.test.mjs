@@ -33,6 +33,9 @@ test('scanned pages and likely personal entries require manual intervention',asy
   assert.throws(()=>compareBlankForms('A','A'),/blank forms/);
   assert.throws(()=>diff('Name\f\f','Name'),/Unreadable/);
   assert.throws(()=>diff('Vorname: Beispiel','Name'),/blank forms/);
+  assert.throws(()=>diff('Vorname:    Vorname(n): Beispiel','Name'),/blank forms/);
+  const parallel = 'Nachname:    Bei Mehrlingen (Anzahl der Kinder):\nVorname:     Vornamen:\nNachname:    Nachname:\nVorname:     Vorname(n):';
+  assert.equal(diff(parallel, parallel).changes.length,0);
   assert.throws(()=>diff('DE12 1111 2222 3333 4444 55','Name'),/blank forms/);
   await assert.rejects(readBlankForm('https://invalid.example/a.pdf',options),/OLD.pdf/);
 });

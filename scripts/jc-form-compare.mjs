@@ -47,7 +47,10 @@ export async function readBlankForm(file, options) {
 function parse(text) {
   if (typeof text !== 'string' || text.length > limit || /[\0\uFFFD]/.test(text)) throw Error(unreadable);
   // This catches only common signs of a completed form. Manual pre-screening is essential.
-  if (/^\s*(?:Vorname|Nachname|Familienname|first name|last name|署名|氏名)\s*[:：]\s*\p{L}{2,}/imu.test(text) ||
+  // The official NRW form has adjacent blank columns ("Vorname:    Vorname(n):").
+  // Strip just these empty rows before looking for actual values, keeping line breaks.
+  const checked = text.replace(/^[ \t]*(?:Nachname|Vorname):[ \t]{2,}(?:Nachname|Vorname(?:n|\(n\))?|Bei Mehrlingen \(Anzahl der Kinder\)):[ \t]*$/gim, '');
+  if (/^[ \t]*(?:Vorname|Nachname|Familienname|first name|last name|署名|氏名)[ \t]*[:：][ \t]*\p{L}{2,}/imu.test(checked) ||
       /\bDE\s*\d{2}(?:\s*\d){18}\b/i.test(text)) throw Error(blankWarning);
   const pages = text.normalize('NFC').replace(/\r\n?/g,'\n').replace(/\f[ \t\n]*$/,'').split('\f');
   const rows = [];

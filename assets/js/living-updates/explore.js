@@ -1,4 +1,4 @@
-import {countReports} from './state.js';
+import {countReports,reportDay} from './state.js';
 
 // Search approved photos already visible in the travel index. Never infer accessibility from a photo.
 const scenes={
@@ -87,14 +87,19 @@ const places={port:['ケルン港','Cologne Harbour'],dom:['大聖堂前','Cathe
 function todayBerlin(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(new Date());}
 export async function reports({main,base,t,el,panel,link,status}){
   const root=panel(main.querySelector('header')||main.querySelector('h1'),t('ケルンの冬 ｜ ベビーカーで入れましたか？','Cologne in winter · Could you enter with a stroller?'),'access-reports');
-  root.append(el('p',t('90日以内の公開投稿を集計。読者の訪問時の経験で、公式の通行保証ではありません。','Counts of public reports from the last 90 days. Individual visits do not establish current accessibility.')));
+  root.append(el('p',t('2026/27年冬の各会場の開催日で、過去90日以内の訪問報告を集計。読者の訪問時の経験で、公式の通行保証ではありません。','Public visits reported for scheduled market days in winter 2026/27 within the past 90 days. Individual visits do not establish current accessibility.')));
   const summary=status(root);
   root.append(link(t('ケルン港のバリアフリー案内','Official harbour access information'),'https://hafen-weihnachtsmarkt.de/de/besuch'),
     el('p',t('入口を利用できたか、訪問日と一緒に共有できます。次の画面で内容を確認してから掲示板に投稿してください。','Share the date and whether you could enter. Review your draft on the board before submitting.')));
   const grid=el('div',undefined,'jcu-row');
   for(const [id,names] of Object.entries(places)){
     const row=el('div',undefined,'jcu-item');row.append(el('strong',t(...names)));
-    for(const choice of ['yes','no'])row.append(link(choice==='yes'?t('入れた','Yes'):t('入れなかった','No'),base+'community/post/?jcVisit='+id+'-'+choice));
+    for(const choice of ['yes','no']){
+      const label=choice==='yes'?t('入れた','Yes'):t('入れなかった','No');
+      const action=link(label,base+'community/post/?jcVisit='+id+'-'+choice);
+      action.setAttribute('aria-label',label+' · '+t(...names)+' · '+t('ベビーカーでの入場','Stroller access'));
+      row.append(action);
+    }
     grid.append(row);
   }
   root.append(grid);
@@ -105,7 +110,7 @@ export async function reports({main,base,t,el,panel,link,status}){
       if(!data.ok)throw Error();
       const rows=(await data.json()).items;
       if(!Array.isArray(rows))throw Error();
-      const totals=countReports(rows,window.JCONNECT_COMMUNITY_SHARED.isPubliclyVisible,todayBerlin());
+      const totals=countReports(rows,window.JCONNECT_COMMUNITY_SHARED.isPubliclyVisible,todayBerlin(),window.JCPlan.trip);
       summary.replaceChildren();
       for(const [place,n] of totals){
         const flags=n.yes&&n.no?t(' · 報告が分かれています',' · Mixed reports'):'';
@@ -130,6 +135,10 @@ export function draft({t,el,button,status}){
   box.append(button(t('タイトルと本文の下書きを入れる','Fill in a draft'),()=>{
     const title=form.elements.namedItem('title'),body=form.elements.namedItem('body');
     if(!date.value||!date.validity.valid){note.textContent=t('訪問日を確認してください。','Check the visit date.');return;}
+    if(!reportDay(site,date.value,todayBerlin(),window.JCPlan.trip)){
+      note.textContent=t('2026/27年冬のこの会場の開催日のうち、過去90日以内の訪問日を選んでください。','Choose a visit in the past 90 days on a scheduled market day for this venue in winter 2026/27.');
+      return;
+    }
     if(!title||!body||title.value||body.value){note.textContent=t('既存の入力を保持しました。','Existing draft left unchanged.');return;}
     title.value=topic;
     body.value=topic+' · '+date.value+'\n[JC-ACCESS '+site+' '+date.value+' '+choice+']\n';

@@ -134,6 +134,21 @@ async function download(url, maxSize) {
   return Buffer.concat(chunks);
 }
 
+export async function collectAgenda() {
+  const rows = [];
+  const docs = latestDocuments((await download(notices, 4e6)).toString('utf8'));
+  if (!docs.length || docs.length > 10 || docs.every(d => d.supplement)) throw Error('Check the council notices page manually');
+  for (const doc of docs) {
+    const input = await download(doc.url, 12e6);
+    if (input.toString('ascii', 0, 5) !== '%PDF-') throw Error('Expected council PDF');
+    const result = spawnSync('pdftotext', ['-layout', '-nopgbrk', '-enc', 'UTF-8', '-', '-'],
+      { env: { PATH: process.env.PATH, LANG: 'C.UTF-8' }, input, encoding: 'utf8', timeout: 15000, maxBuffer: 3e6 });
+    if (result.status !== 0) throw Error('PDF extraction failed. Check Poppler pdftotext.');
+    rows.push(...extractAgenda(result.stdout, doc));
+  }
+  return rows;
+}
+
 async function main() {
   const { values } = parseArgs({ options: {
     live: { type: 'boolean' }, text: { type: 'string' }, previous: { type: 'string' }
@@ -141,21 +156,7 @@ async function main() {
   if (!!values.live === !!values.text) throw Error('Choose --live or --text agenda.txt');
   const old = values.previous ? JSON.parse(await readFile(values.previous, 'utf8')).snapshot : [];
   if (!Array.isArray(old)) throw Error('Invalid previous snapshot');
-  const rows = [];
-  if (values.live) {
-    const docs = latestDocuments((await download(notices, 4e6)).toString('utf8'));
-    if (!docs.length || docs.length > 10 || docs.every(d => d.supplement)) throw Error('Check the council notices page manually');
-    for (const doc of docs) {
-      const input = await download(doc.url, 12e6);
-      if (input.toString('ascii', 0, 5) !== '%PDF-') throw Error('Expected council PDF');
-      const result = spawnSync('pdftotext', ['-layout', '-nopgbrk', '-enc', 'UTF-8', '-', '-'],
-        { input, encoding: 'utf8', timeout: 15000, maxBuffer: 3e6 });
-      if (result.status !== 0) throw Error('PDF extraction failed. Check Poppler pdftotext.');
-      rows.push(...extractAgenda(result.stdout, doc));
-    }
-  } else {
-    rows.push(...extractAgenda(await readFile(values.text, 'utf8')));
-  }
+  const rows = values.live ? await collectAgenda() : extractAgenda(await readFile(values.text, 'utf8'));
   console.log(JSON.stringify(compareAgenda(rows, old), null, 2));
 }
 

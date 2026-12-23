@@ -109,14 +109,14 @@
 .jcp input,.jcp select,.jcp button{font:inherit;background:white;color:#114f50;border:1px solid #96b6b5;border-radius:8px;padding:8px 10px;min-height:44px;max-width:100%;margin:0;white-space:normal}
 .jcp input,.jcp select{font-size:16px;display:block;width:100%;min-width:0;margin-top:3px}
 .jcp .jcp-actions{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.jcp button{cursor:pointer;font-size:.88rem;font-weight:650}
-.jcp button:hover{background:#e2f2ef}.jcp :focus-visible{outline:3px solid #ac5a20;outline-offset:3px}
+.jcp button:hover{color:#114f50;background:#e2f2ef}.jcp :focus-visible{outline:3px solid #ac5a20;outline-offset:3px}
 .jcp .jcp-summary{font-weight:bold;font-size:1rem;margin:14px 0 8px}
 .jcp .jcp-list{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr))}
 .jcp .jcp-card{border:1px solid #d5dfdf;border-radius:9px;padding:10px 12px;background:white;font-size:.9rem}
 .jcp .jcp-card strong{display:block;color:#173c42;margin-bottom:3px;font-size:1rem}.jcp .jcp-state{color:#8a4224;font-weight:700}
 .jcp .jcp-ok .jcp-state{color:#006550}.jcp .jcp-ok{border-top:3px solid #17836a}
 .jcp a{display:inline-block;color:#075b68;text-decoration:underline;text-underline-offset:3px;font-size:.84rem;margin:5px 12px 0 0}
-.jcp .jcp-follow{color:white;background:#096560;border-color:#096560;margin-top:7px}.jcp .jcp-follow:hover{background:#154c50}
+.jcp .jcp-follow{color:white;background:#096560;border-color:#096560;margin-top:7px}.jcp .jcp-follow:hover{color:white;background:#154c50}
 `;
   function el(tag, text, cls) {
     const node = document.createElement(tag);
@@ -124,9 +124,10 @@
     if (cls) node.className = cls;
     return node;
   }
-  function link(label, href) {
+  function link(label, href, context) {
     const a = el('a', label);
     a.href = href;
+    if (context) a.setAttribute('aria-label', label + ' · ' + context);
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
     return a;
@@ -179,14 +180,14 @@
       for (let h=10; h<=22; h++) option(arrival,String(h),clock(h));
       field(t('到着時刻','Local arrival'),arrival);
       actions.append(
-        button(t('12月26日に行くなら？','On 26 Dec 2026?'),()=>{day.value='2026-12-26';arrival.value='';render();}),
+        button(t('2026年12月26日に行くなら？','On 26 Dec 2026?'),()=>{day.value='2026-12-26';arrival.value='';render();}),
         button(t('20時到着なら？','Arriving at 20:00?'),()=>{arrival.value='20';render();}),
         button(t('ベビーカーで港へ？','Harbour with a stroller?'),()=>render('stroller'))
       );
     } else {
       actions.append(
-        button(t('年末の12月28日は？','On 28 Dec 2026?'),()=>{day.value='2026-12-28';render();}),
-        button(t('1月4日（月）は予約不要？','Walk in on 4 Jan 2027?'),()=>{day.value='2027-01-04';render();}),
+        button(t('2026年12月28日は？','On 28 Dec 2026?'),()=>{day.value='2026-12-28';render();}),
+        button(t('2027年1月4日（月）は予約不要？','Walk in on 4 Jan 2027?'),()=>{day.value='2027-01-04';render();}),
         button(t('賃貸契約書だけでいい？','Is a lease enough?'),()=>render('lease'))
       );
     }
@@ -202,6 +203,7 @@
         }
         p(t('2026/27年冬のケルン港の案内では、地下駐車場からはエレベーターのある出口1.03へ。おむつ替え室はマラコフ塔のトイレにあります。','For winter 2026/27, Cologne Harbour lists a lift at exit 1.03 of the underground car park and baby changing facilities in the Malakoffturm toilets.'));
       }
+      if (isMove && question === 'lease') p(t('2026年12月23日の確認では、両市とも賃貸契約書だけでは足りません。貸主等の入居証明書と身分証明書を用意し、個別の必要書類を各市で確認してください。','Checked on 23 December 2026. Neither city accepts a lease alone. Prepare your housing provider’s confirmation and ID, then check the city’s full list for your situation.'));
       if (!rows.length) {
         p(!valid(d) ? t('日付を入力してください。','Enter a valid date.') : isMove ?
           t('この日の窓口案内は未確認です。各市の最新情報をご確認ください。','Office arrangements for this date are unverified. Check the city pages.') :
@@ -212,7 +214,6 @@
       }
       const list = el('div', undefined, 'jcp-list');
       if (isMove) {
-        if (question === 'lease') p(t('両市とも賃貸契約書だけでは足りません。貸主等の入居証明書と身分証明書を用意し、個別の必要書類を各市で確認してください。','Neither city accepts a lease alone. Prepare your housing provider’s confirmation and ID, then check the city’s full list for your situation.'));
         const status = {
           holiday:t('9窓口とも休業。緊急の旅券窓口では転入届を受け付けません。','All nine centres are closed. Emergency passport desks do not handle registration.'),
           limited:t('年末年始の休業期間です。通常業務は1月4日から。予約先で確認を。','Holiday closure period. Regular service resumes on 4 January. Check the booking page.'),
@@ -225,8 +226,8 @@
           const [ja,english,source,notice] = offices[i];
           const card = el('div',undefined,'jcp-card' + (state === 'walk' ? ' jcp-ok':''));
           card.append(el('strong',t(ja,english)),el('div',status[state],'jcp-state'),
-            link(t('窓口・書類・予約','Offices, documents & booking'),source),
-            link(t('休業案内','Holiday notice'),notice));
+            link(t('窓口・書類・予約','Offices, documents & booking'),source,t(ja,english)),
+            link(t('休業案内','Holiday notice'),notice,t(ja,english)));
           list.append(card);
         });
       } else {
@@ -268,8 +269,8 @@
           const card = el('div',undefined,'jcp-card' + (row.status==='match' ? ' jcp-ok':''));
           card.append(el('strong',t(ja,english)),el('div',phrases[row.status]+(row.edge||''),'jcp-state'));
           if (row.start) card.append(el('div',clock(row.start)+'–'+clock(row.end)));
-          card.append(link(t('公式案内','Official details'),url));
-          if (exception) card.append(link(t('特別営業','Exceptions'),exception));
+          card.append(link(t('公式案内','Official details'),url,t(ja,english)));
+          if (exception) card.append(link(t('特別営業','Exceptions'),exception,t(ja,english)));
           list.append(card);
         }
       }

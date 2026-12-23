@@ -4,15 +4,25 @@ import path from "node:path";
 const brand = "J-Connect Germany";
 const icon = "/assets/images/brand/";
 
+export const pwaTranslations = Object.freeze({
+  "J-Connectをスマホに": "Take J-Connect with you",
+  "ホーム画面からすぐにドイツ生活の情報へ。": "Open J-Connect from your home screen.",
+  "アプリをインストール": "Install app",
+  "インストール方法": "How to install",
+  "Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。": "In Chrome, open the ⋮ menu, choose Add to home screen or Install app, and confirm.",
+  "Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。": "In Safari, open Share, choose Add to Home Screen, enable Open as Web App if offered, and tap Add.",
+  "ホーム画面からJ-Connectを開けます。": "J-Connect is ready to open from your home screen."
+});
+
 function installPanel(locale) {
-  const ja = locale === "ja";
-  const title = ja ? "J-Connectをスマホに" : "Take J-Connect with you";
-  const description = ja ? "ホーム画面からすぐにドイツ生活の情報へ。" : "Open J-Connect from your home screen.";
-  const button = ja ? "アプリをインストール" : "Install app";
-  const instructions = ja ? "インストール方法" : "How to install";
-  const android = ja ? "Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。" : "In Chrome, open the ⋮ menu, choose Add to home screen or Install app, and confirm.";
-  const ios = ja ? "Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。" : "In Safari, open Share, choose Add to Home Screen, enable Open as Web App if offered, and tap Add.";
-  const done = ja ? "ホーム画面からJ-Connectを開けます。" : "J-Connect is ready to open from your home screen.";
+  const label = japanese => locale === "ja" ? japanese : pwaTranslations[japanese];
+  const title = label("J-Connectをスマホに");
+  const description = label("ホーム画面からすぐにドイツ生活の情報へ。");
+  const button = label("アプリをインストール");
+  const instructions = label("インストール方法");
+  const android = label("Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。");
+  const ios = label("Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。");
+  const done = label("ホーム画面からJ-Connectを開けます。");
   return `<section class="jc-pwa-install" aria-label="${title}">
   <img src="${icon}pwa-icon-192.png" width="44" height="44" alt="">
   <div><strong>${title}</strong><span>${description}</span></div>

@@ -35,6 +35,40 @@ for (const lang of ['ja', 'en']) {
   const en = lang === 'en';
   const unfollow = en ? 'Unfollow' : 'フォローを解除';
 
+  test(lang + ' · keep the family date on the device and review only changes for that visit', async ({page})=>{
+    await page.clock.setFixedTime(new Date('2026-12-23T09:00:00Z'));
+    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+    const path=base+'events/nrw-christmas-market-day-trips-2026/';
+    await openRoute(page,path+'#visit-planner');
+    const plan=page.locator('#visit-planner');
+    const click=async locator=>{
+      await locator.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+      await locator.click();
+    };
+    await plan.locator('input[type=date]').fill('2026-12-31');
+    await click(plan.getByRole('button',{name:/20時到着|Arriving at 20/}));
+    await click(plan.locator('.jcp-follow'));
+    await click(plan.locator('.jcu-status a'));
+    await expect(page).toHaveURL(base+'my/#my-updates');
+    const item=page.locator('#my-updates .jcu-item');
+    await expect(item.locator('a').first()).toHaveAttribute('href',path);
+    await expect(item).toContainText('2026-12-31 20:00');
+    await expect(item).toContainText(en?'Unchanged':'変更なし');
+    await page.evaluate(lang=>{
+      const key='jcr:guest:reader-updates-v1';
+      const data=JSON.parse(localStorage.getItem(key));
+      const row=data['nrw-winter'][lang].visit.rows.find(r=>r.key==='port');
+      row.end=21;row.status='match';
+      localStorage.setItem(key,JSON.stringify(data));
+    },lang);
+    await page.reload({waitUntil:'domcontentloaded'});
+    await expect(item).toContainText(/21:00 → .*20:00/);
+    await click(item.getByRole('button',{name:en?'Mark reviewed':'確認済みにする'}));
+    await expect(item).toContainText(en?'Unchanged':'変更なし');
+    await expect(item).toContainText('2026-12-31 20:00');
+    await expect(item).not.toContainText('→');
+  });
+
   test(lang + ' · follow a council update, compare parking zones and remove it in My', async ({page}) => {
     await openRoute(page, base + 'events/#local-fees');
     const card = page.locator('#local-fees');
@@ -103,6 +137,7 @@ for (const lang of ['ja', 'en']) {
 for (const lang of ['ja','en']) {
   test(lang + ' · search original photos, compare blank forms and create an unsent board draft', async ({page})=>{
     // Keep the example visit inside the report window even after the 2026 season.
+    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
     await page.clock.setFixedTime(new Date('2026-12-23T09:00:00Z'));
     const base='/germany/'+lang+'/';
     await openRoute(page,base+'living/travel/#photo-search');
@@ -113,7 +148,9 @@ for (const lang of ['ja','en']) {
     await page.locator('#form-changes').getByRole('button',{name:'ab 01.09.2021'}).click();
     await expect(page.locator('#form-changes')).toContainText('GdB');
     await openRoute(page,base+'community/#access-reports');
-    await page.locator('#access-reports a[href*="jcVisit=port-yes"]').click();
+    const report=page.locator('#access-reports a[href*="jcVisit=port-yes"]');
+    await report.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+    await report.click();
     const card=page.locator('.jcu').first();
     await card.locator('input[type=date]').fill('2026-12-01');
     await card.locator('button').click();

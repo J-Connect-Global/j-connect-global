@@ -90,13 +90,39 @@ for (const en of [false,true]) test('mount and interact in ' + (en ? 'EN':'JA'),
   assert.match(box.text(),en ? /0 of 7/ : /0／7/);
   btn(/ベビーカー|stroller/).click();
   assert.match(box.text(),/1\.03/);
-  btn(/続報|Follow/).click();
+  btn(/My/).click();
   mount(box,{en,mode:'move',onFollow:key=>follow.push(key)});
   setDay('2026-12-28');
   assert.match(box.text(),en ? /All nine/ : /9窓口/);
   btn(/賃貸|lease/).click();
   assert.match(box.text(),en ? /Neither city/ : /両市とも/);
-  btn(/変更を追う|Follow/).click();
-  assert.deepEqual(follow,['cologne-winter','registration']);
+  btn(/My/).click();
+  assert.deepEqual(follow,['nrw-winter','registration']);
   for (const element of box.all().filter(n=>n.tag==='a')) assert.ok(element.href.startsWith('https://'));
+});
+
+const {schedule,reviewVisit}=env.window.JCPlan;
+test('a visit distinguishes changes from an unchanged early close',()=>{
+  const baseline=schedule('cologne-winter','2026-12-31',20);
+  const first=reviewVisit('cologne-winter',baseline,true);
+  assert.equal(first.changed.length,0);
+  assert.deepEqual(Array.from(first.matches),['Heumarkt · Scheduled 11:00–21:00']);
+  assert.deepEqual(Array.from(first.notes),['Cologne Harbour · Outside hours 11:00–20:00']);
+  const old=baseline.rows.find(r=>r.key==='port');
+  old.status='match';old.end=21;
+  const next=reviewVisit('cologne-winter',baseline,false);
+  assert.equal(next.changed.length,1);
+  assert.match(next.changed[0],/ケルン港.+21:00 → 指定時間外.+20:00/);
+  assert.equal(reviewVisit('cologne-winter',next.current,false).changed.length,0);
+});
+test('registration, family visits and invalid data do not bleed into each other',()=>{
+  const baseline=schedule('registration','2026-12-28');
+  baseline.rows[0].status='walk';
+  assert.match(reviewVisit('registration',baseline,true).changed[0],/Cologne.*Usually walk-in → Closed/);
+  assert.equal(schedule('nrw-winter','2026-12-26').rows.length,7);
+  assert.equal(schedule('cologne-winter','2026-12-26').rows.length,3);
+  assert.equal(schedule('registration','2026-12-28',20),null);
+  assert.equal(schedule('nrw-winter','2026-12-26','20'),null);
+  assert.equal(schedule('constructor','2026-12-26'),null);
+  assert.equal(reviewVisit('nrw-winter',{...baseline,day:'2028-12-12'}),null);
 });

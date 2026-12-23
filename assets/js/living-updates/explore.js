@@ -5,51 +5,135 @@ const scenes={
   'aachen-day-trip':'大聖堂 教会 アーヘン 旧市街 建築 cathedral church old town architecture',
   'cologne-city-guide':'教会 ケルン 旧市街 建築 church old town architecture Köln Cologne',
   'strasbourg-weekend-trip':'運河 水辺 川沿い 木組み 旧市街 ストラスブール canal river waterfront timber old town',
+  'duesseldorf-city-guide':'デュッセルドルフ 旧市街 塔 城塔 教会 聖ランベルトゥス Düsseldorf tower church old town',
   'rhine-river-relax-guide':'川沿い ライン川 ぶどう畑 丘 自然 河畔 水辺 river vineyard hills nature rhine',
   'hamburg-weekend-trip':'水辺 川沿い 運河 倉庫 夕暮れ 夕日 赤れんが 港 ハンブルク water sunset canal brick warehouse evening harbour',
-  'nrw-nature-relax-guide':'森 林道 緑 自然 ハイキング forest green hike nature',
-  'cologne-family-trip':'公園 ケルン 川沿い 緑 水辺 river park greenery family Köln',
+  'nrw-nature-relax-guide':'森 林道 緑 自然 ハイキング アイフェル 国立公園 forest green hike nature Eifel national park',
+  'cologne-family-trip':'公園 ケルン 川沿い 緑 水辺 大聖堂 ライン公園 ライン川 river park greenery family Köln Rheinpark cathedral',
   'berlin-weekend-trip':'ベルリン 建築 国会議事堂 広場 ドーム square parliament architecture dome',
   'bremen-weekend-trip':'旧市街 広場 ブレーメン 市庁舎 market square town hall old town',
   'munich-weekend-trip':'旧市街 広場 市庁舎 塔 ミュンヘン square town hall tower Munich',
   'warsaw-weekend-trip':'広場 旧市街 色彩 ワルシャワ square old town colourful Warsaw',
   'krakow-weekend-trip':'広場 旧市街 クラクフ square old town Krakow',
-  'duesseldorf-weekend-trips':'ストラスブール 川沿い 木組み 旧市街 水辺 timber old town river Strasbourg'
+  'duesseldorf-weekend-trips':'ストラスブール 運河 川沿い 木組み 旧市街 水辺 timber old town river Strasbourg'
 };
+// The first two spellings are the labels shown when a filter can be relaxed.
+// Fold kana and Latin accents independently so が and か remain distinct.
+const fold = text => text.normalize('NFKC').toLowerCase()
+  .replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96))
+  .replace(/[äöüó]/g,c=>({ä:'a',ö:'o',ü:'u',ó:'o'})[c]).replace(/ß/g,'ss')
+  .replace(/['’]s\b/g,'').replace(/[-‐‑–]/g,' ').replace(/\s+/g,' ').trim();
+const aliases = [
+  '木組み|timber|木組みの家|木組みの建物|木組み家屋|木組みの家屋|木組|きぐみ|きぐみの家|きぐみのいえ|ファッハヴェルク|half timbered houses|half timbered|timber framed houses|timber framed|timber houses|fachwerk|fachwerkhauser',
+  '旧市街|old town|きゅうしがい|歴史地区|oldtown|historic centre|historic center|altstadt',
+  '川沿い|river|川ぞい|かわぞい|川辺|河畔|riverside|riverbank|flussufer',
+  '水辺|waterfront|みずべ|waterside|am wasser',
+  '運河|canal|うんが|canals|kanal',
+  '夕暮れ|sunset|夕暮|夕方|夕日|夕陽|夕焼け|夕やけ|ゆうぐれ|ゆうひ|ゆうやけ|dusk|evening|sonnenuntergang',
+  'ぶどう畑|vineyard|葡萄畑|ブドウばたけ|ワイン畑|vineyards|weinberg|weinberge',
+  '広場|square|ひろば|platz','市庁舎|town hall|しちょうしゃ|city hall|rathaus',
+  '大聖堂|cathedral|だいせいどう|dom','教会|church|きょうかい|kirche',
+  '赤れんが|red brick|赤煉瓦|あかれんが|backstein','倉庫|warehouse|そうこ|warehouses|speicherstadt',
+  '港|harbour|みなと|harbor|hafen','公園|park|こうえん','自然|nature|しぜん|natur',
+  '森|forest|もり|woodland|wald','塔|tower|とう|turm',
+  'ライン川|Rhine|らいんがわ|rhein','アーヘン|Aachen','ケルン|Cologne|köln|koeln|kölner|koelner',
+  'ストラスブール|Strasbourg|ストラスブルグ|ストラスブルク|Straßburg',
+  'デュッセルドルフ|Düsseldorf|duesseldorf','ハンブルク|Hamburg|ハンブルグ',
+  'ベルリン|Berlin','ブレーメン|Bremen','ミュンヘン|Munich|München|Muenchen',
+  'ワルシャワ|Warsaw|Warschau|Warszawa','クラクフ|Kraków|Krakau'
+].map(group=>group.split('|'));
+const vocabulary = new Map(aliases.flatMap(group=>group.map(name=>[fold(name),group])));
+const phrases = new RegExp([...vocabulary.keys()].sort((a,b)=>b.length-a.length)
+  .map(word=>/^[a-z]/.test(word)?'\\b'+word+'\\b':word).join('|'),'gu');
+
+function photoFilters(value,t) {
+  const input=fold(value),filters=new Map();
+  function remaining(fragment){
+    for(const word of fragment.split(/[\s,、。・/!?;:.]+/)){
+      if(!word||/^(?:a|an|in|the|of|by|over|i|want|to|see|show|find|me|and|with|on|at|along|photos?|pictures?|please|der|die|das|mit|am|und|im|vom|の|と|が|で|にある|沿いの|を|な|がある|のある|が見たい|を見たい|が見える|の写真|の写真を見たい|の風景|を探して|を探したい|がみたい|をみたい)$/.test(word))continue;
+      filters.set(word,word);
+    }
+  }
+  let offset=0;
+  for(const match of input.matchAll(phrases)){
+    remaining(input.slice(offset,match.index));
+    const [ja,en]=vocabulary.get(match[0]);
+    filters.set(fold(ja),t(ja,en));
+    offset=match.index+match[0].length;
+  }
+  remaining(input.slice(offset));
+  if(!filters.size && input)filters.set(input,input);
+  return filters;
+}
+
 export function photos({main,t,panel,el,button,status}){
   const root=panel(main.querySelector('.edition-intro')||main.querySelector('h1'),t('実写で探す ｜ 見たい風景から旅先へ','Find a place by the scenery in its photos'),'photo-search');
   const label=el('label',t('風景や街の名前','Scene or city'));
-  const search=el('input');search.type='search';search.placeholder=t('例　川沿い 木組み','Try river timber');
+  const search=el('input');search.type='search';search.maxLength=160;search.placeholder=t('例　川沿いの木組みの家','Try half-timbered houses by the river');
   label.append(search);
   const tags=el('div',undefined,'jcu-row'),grid=el('div',undefined,'jcu-photos');
   root.append(label,tags);
   const message=status(root);
-  root.append(grid,el('small',t('掲載写真を編集部のキーワードで検索。撮影情報・クレジットは各記事で確認できます。','Search selected travel photos by editorial keywords. See each guide for photo credits and details.')));
+  const options=el('div',undefined,'jcu-row');
+  root.append(options,grid,el('small',t('掲載写真を編集部のキーワードで検索。撮影情報・クレジットは各記事で確認できます。','Search selected travel photos by editorial keywords. See each guide for photo credits and details.')));
   const items=[];
   for(const a of main.querySelectorAll('[data-destination] a.hub-story-link')){
     const slug=a.pathname.split('/').filter(Boolean).pop();
     const img=a.querySelector('img');
-    if(!Object.hasOwn(scenes,slug)||!img||/placeholder|(?:AI生成|AI.generated|のイメージ|illustration)/i.test(img.src+' '+img.alt))continue;
-    items.push({a,img,terms:(scenes[slug]+' '+img.alt+' '+a.textContent).toLowerCase()});
+    if(!Object.hasOwn(scenes,slug)||!img||/placeholder|AI生成|AI[ -]?generated|generated by AI|のイメージ|記事イメージ|illustration|cover image/i.test(img.src+' '+img.alt))continue;
+    // Destination titles can include a departure city outside the picture.
+    items.push({a,img,terms:fold(scenes[slug]+' '+img.alt)});
   }
+  function use(query){search.value=query;show();search.focus();}
   function show(){
-    const tokens=search.value.toLowerCase().trim().split(/[\s,、・]+/).filter(Boolean);
+    const filters=photoFilters(search.value,t),tokens=[...filters.keys()];
     const matches=items.filter(o=>tokens.every(k=>o.terms.includes(k)));
-    message.textContent=matches.length?t('条件に合う写真　'+matches.length+'件',matches.length+' matching photos'):t('別のキーワードを試してください。','Try another keyword.');
+    const groups=new Map();
+    for(const item of matches){
+      if(!groups.has(item.img.src))groups.set(item.img.src,[]);
+      groups.get(item.img.src).push(item);
+    }
+    options.replaceChildren();
+    message.textContent=groups.size?t('条件に合う写真　'+groups.size+'件',groups.size===1?'1 matching photo':groups.size+' matching photos'):t('一致する写真がありません。','No photos match all filters.');
+    if(!matches.length){
+      // Suggest only subsets present in a single photo. Never relax silently.
+      const subsets=new Map();
+      for(const item of items){
+        const kept=tokens.filter(k=>item.terms.includes(k));
+        if(kept.length)subsets.set(kept.join(' '),kept);
+      }
+      const choices=[...subsets.values()].sort((a,b)=>b.length-a.length)
+        .filter((a,i,all)=>!all.slice(0,i).some(b=>a.every(k=>b.includes(k)))).slice(0,3);
+      if(choices.length)options.append(el('strong',t('条件を減らして再検索','Try fewer filters')));
+      for(const keys of choices){
+        const query=keys.map(k=>filters.get(k)).join(' ');
+        options.append(button(query,()=>use(query)));
+      }
+      if(!choices.length)message.textContent+=t(' 別のキーワードをお試しください。',' Try another keyword.');
+    }
     grid.replaceChildren();
-    for(const {a,img} of matches){
+    for(const [{a,img},...others] of groups.values()){
       const card=el('a');card.href=a.href;
       const photo=img.cloneNode(false);photo.removeAttribute('onerror');photo.removeAttribute('id');photo.loading='lazy';
       card.append(photo,el('strong',a.querySelector('strong')?.textContent||img.alt),el('small',img.alt));
       const credit=a.querySelector('.edition-thumb-credit');
       if(credit)card.append(el('small',credit.textContent));
-      grid.append(card);
+      if(!others.length){grid.append(card);continue;}
+      // Two approved guides can use the same picture. Keep both links with one image.
+      const group=el('div');group.append(card);
+      for(const other of others){
+        const related=el('a',other.a.querySelector('strong')?.textContent||other.img.alt);
+        related.href=other.a.href;
+        group.append(related);
+      }
+      grid.append(group);
     }
   }
-  for(const word of [t('水辺','river'),t('夕暮れ','sunset'),t('木組み','timber'),t('旧市街','old town'),t('広場','square'),'']){
-    tags.append(button(word||t('すべて','All'),()=>{search.value=word;show();}));
+  for(const word of [t('水辺','waterfront'),t('夕暮れ','sunset'),t('木組み','timber'),t('旧市街','old town'),t('広場','square'),'']){
+    tags.append(button(word||t('すべて','All'),()=>use(word)));
   }
-  search.addEventListener('input',show);
+  search.addEventListener('input',e=>{if(!e.isComposing)show();});
+  search.addEventListener('compositionend',show);
   root.parentElement.addEventListener('toggle',()=>{if(root.parentElement.open&&!grid.childElementCount)show();});
   if(root.parentElement.open)show();
 }

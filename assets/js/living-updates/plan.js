@@ -1,5 +1,5 @@
 /* J-Connect Germany. Public dates and exceptions checked 2026-12-23.
- * The selected date is local to the destination and never leaves this widget.
+ * The selected date is local to the destination. Saving it is device-only and opt-in.
  * Renew the source review before extending the validity windows. */
 (function () {
   'use strict';
@@ -100,6 +100,53 @@
     return [w === 1 || w === 3 ? 'walk' : 'book', 'book'];
   }
 
+  const destinations = {'cologne-winter':'cologne', 'nrw-winter':'family', registration:'offices'};
+  // Keep the actual published hours, not just a checksum. The selected day and
+  // arrival hour never become part of a URL or an analytics event.
+  function schedule(key,day,hour=null) {
+    if (!Object.hasOwn(destinations,key) || !valid(day)) return null;
+    const group=destinations[key];
+    if (hour!==null && (group==='offices'||!Number.isInteger(hour)||hour<10||hour>22)) return null;
+    const rows=group==='offices'
+      ? move(day).map((status,i)=>({key:['koeln','dusOffice'][i],status}))
+      : trip(day,group,hour);
+    return rows.length ? {day,hour,rows} : null;
+  }
+  function reviewVisit(key,saved,en=false) {
+    if (!saved || !Array.isArray(saved.rows)) return null;
+    const current=schedule(key,saved.day,saved.hour);
+    if (!current) return null;
+    const t=(ja,eng)=>en?eng:ja;
+    const clock=n=>String(n).padStart(2,'0')+':00';
+    const state={
+      before:t('開催前','Before opening day'), ended:t('終了','Season over'),
+      closed:t('休業','Closed'), outside:t('指定時間外','Outside hours'),
+      match:t('営業予定','Scheduled'), holiday:t('休業','Closed'),
+      limited:t('通常業務は休止','Regular services suspended'), weekend:t('週末は要確認','Check weekend hours'),
+      walk:t('通常は予約不要','Usually walk-in'), book:t('予約制','By appointment')
+    };
+    const describe=r=>{
+      if(!r || !Object.hasOwn(state,r.status))return '';
+      if(['match','outside'].includes(r.status)){
+        if(!Number.isInteger(r.start)||!Number.isInteger(r.end)||r.start<0||r.end>24||r.start>=r.end)return '';
+        return state[r.status]+' '+clock(r.start)+'–'+clock(r.end);
+      }
+      return state[r.status]+(valid(r.edge)?' '+r.edge:'');
+    };
+    const when=current.day+(current.hour===null?'':' '+clock(current.hour));
+    const notes=[],changed=[],matches=[];
+    for (const row of current.rows) {
+      const names=row.key==='koeln'?offices[0]:row.key==='dusOffice'?offices[1]:venues[row.key];
+      const name=t(names[0],names[1]);
+      const before=describe(saved.rows.find(r=>r?.key===row.key));
+      const now=describe(row);
+      if(before && before!==now)changed.push(name+' · '+before+' → '+now);
+      if(key==='registration'||row.status==='match')matches.push(name+' · '+now);
+      if(row.status==='outside'||row.status==='closed')notes.push(name+' · '+now);
+    }
+    if(!matches.length)matches.push(t('条件に合う会場はありません。','No markets match this visit.'));
+    return {current,when,changed,matches,notes};
+  }
   const css = `
 .jcp{font:inherit;line-height:1.6;color:#173c42;background:#f5faf9;border:1px solid #ccdeda;border-radius:14px;padding:clamp(12px,3vw,22px);margin:18px 0;overflow-wrap:anywhere;min-width:0;color-scheme:light}
 .jcp *{box-sizing:border-box}.jcp p{margin:8px 0;line-height:1.65;color:inherit}
@@ -153,6 +200,8 @@
     const fields = el('div', undefined, 'jcp-fields');
     const actions = el('div', undefined, 'jcp-actions');
     const output = el('div');
+    const followKey=()=>isMove?'registration':group.value==='family'?'nrw-winter':'cologne-winter';
+    let follow;
     output.setAttribute('aria-live','polite');
     output.setAttribute('aria-atomic','true');
     const day = el('input');
@@ -195,6 +244,12 @@
     function render(question) {
       const d = day.value, h = arrival.value ? Number(arrival.value) : null;
       const rows = isMove ? move(d) : trip(d, group.value, h);
+      if(follow){
+        follow.disabled=!rows.length;
+        follow.textContent=isMove?t('この日の窓口情報をMyで追う','Follow this office visit in My'):
+          group.value==='family'?t('NRW発の7会場をこの日時でMyに保存','Save this visit to the 7 markets in My'):
+          t('ケルン3会場をこの日時でMyに保存','Save this Cologne visit in My');
+      }
       output.replaceChildren();
       const p = (text,cls) => output.append(el('p',text,cls));
       if (question === 'stroller') {
@@ -281,11 +336,15 @@
       t('2026/11/13〜2027/1/10の公表日程。入場枠、臨時変更、個別催事やスケートの時間は各公式案内で確認してください。','Published dates for 13 Nov 2026–10 Jan 2027. Confirm tickets, changes, activities and skating hours separately.'),
       'jcp-small'),el('p', t('出典確認日　','Sources checked ') + checked,'jcp-small'));
     if (typeof onFollow === 'function') {
-      wrap.append(button(isMove ? t('住民登録の変更を追う','Follow registration updates') : t('ケルンの冬の続報を追う','Follow Cologne winter updates'),
-        ()=>onFollow(isMove ? 'registration' : 'cologne-winter'), 'jcp-follow'));
+      follow=button('',()=>{
+        const key=followKey();
+        const visit=schedule(key,day.value,arrival.value?Number(arrival.value):null);
+        if(visit)onFollow(key,visit);
+      },'jcp-follow');
+      wrap.append(follow,el('p',t('選んだ日時はこの端末にのみ保存します。同じテーマで保存し直すと前の日時を置き換えます。','Your visit stays on this device. Saving another date for this topic replaces the previous one.'),'jcp-small'));
     }
     render();
     root.replaceChildren(wrap);
   }
-  window.JCPlan = Object.freeze({mount, trip, move, nextVisit});
+  window.JCPlan = Object.freeze({mount, trip, move, nextVisit, schedule, reviewVisit});
 }());

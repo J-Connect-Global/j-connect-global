@@ -1,4 +1,4 @@
-import {articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline} from './state.js';
+import {articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline, feeDifferences} from './state.js';
 
 const route = articlePath(location.pathname.replace(/index\.html$/,''));
 const en = document.documentElement.lang === 'en';
@@ -34,6 +34,7 @@ const retry=t('情報を読み込めません。オンラインで再度お試�
 const failed=t('この端末に保存できません。ブラウザの保存設定を確認してください。','Cannot save here. Check your browser storage settings.');
 const topics={
   'cologne-winter':['ケルンの冬','Cologne in winter','events/cologne-christmas-markets-2026-guide/'],
+  'nrw-winter':['NRW発・子連れ7会場','Seven family outings from NRW','events/nrw-christmas-market-day-trips-2026/'],
   registration:['転入届','Residence registration','living/anmeldung-guide/'],
   duesseldorf:['デュッセルドルフの市政','Düsseldorf council','events/#local-fees'],
   'local-trends':['地域の料金推移','Local fee trends','events/#local-fees']
@@ -57,18 +58,20 @@ async function stamp(key, index){
   return {...current,next:nextSeason(path,index)};
 }
 function followHandler(note,view){
-  return async key=>{
+  return async (key,visit)=>{
     if(!Object.hasOwn(topics,key)&&!valid(key))return;
     const storage=view||currentStorage();
     const state=storage.load();
-    if(!state[key]?.[lang]){
+    if(!state[key]?.[lang]||visit){
       const snapshot=await stamp(key,await catalog());
       if(!snapshot){note.textContent=retry;return;}
       const latest=storage.load();
-      if(!latest[key]?.[lang])latest[key]={...latest[key],[lang]:snapshot};
+      const baseline=latest[key]?.[lang]||snapshot;
+      latest[key]={...latest[key],[lang]:visit?{...baseline,visit}:baseline};
       if(!storage.save(latest)){note.textContent=failed;return;}
     }
-    note.replaceChildren(document.createTextNode(t('この端末でフォロー中。次回の更新は ','Following on this device. Check ')),link('My J-Connect',base+'my/#my-updates'),document.createTextNode(t(' に表示します。',' for changes.')));
+    const saved=visit?visit.day+(visit.hour===null?'':' '+visit.hour+':00')+' · ':'';
+    note.replaceChildren(document.createTextNode(saved+t('この端末でフォロー中。次回の更新は ','Following on this device. Check ')),link('My J-Connect',base+'my/#my-updates'),document.createTextNode(t(' に表示します。',' for changes.')));
   };
 }
 async function myUpdates(){
@@ -92,7 +95,11 @@ async function myUpdates(){
     if(!index){note.textContent=retry;return;}
     const state=storage.load();
     const keys=Object.keys(state).filter(k=>valid(k)||Object.hasOwn(topics,k));
+    if(keys.some(k=>state[k]?.[lang]?.visit))await import('./plan.js');
+    if(n!==serial)return;
     const list=el('div'),choices=el('div',undefined,'jcu-row');
+    const urgent=[],revised=[];
+    const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(new Date());
     const candidates=[...new Set([...Object.keys(topics),...(window.JConnectBookmarks?.savedPaths()||[]).map(articlePath).filter(k=>valid(k)&&index[k])])];
     let updated=0;
     for(const key of keys){
@@ -101,26 +108,52 @@ async function myUpdates(){
       const row=el('section',undefined,'jcu-item');
       const old=normalizeBaseline(key,state[key]?.[lang],lang);
       const path=topics[key]?.[2]||key;
+      let priority=false,changed=false;
       if(current){
         row.append(link(current.title,base+path));
         const diff=changes(old,current);
         const newer=current.next&&old&&old.next!==current.next;
-        if(newer||diff.length)updated++;
+        const visit=old?.visit && window.JCPlan?.reviewVisit(key,old.visit,en);
+        const scheduleChange=!!visit?.changed.length;
+        changed=!!(newer||diff.length||scheduleChange);
+        if(changed)updated++;
+        if(visit){
+          const past=visit.current.day<today;
+          priority=scheduleChange&&!past;
+          const heading=past?t('過去の予定','Past visit'):t('保存した予定','Saved visit');
+          row.append(el('strong',heading+' · '+visit.when));
+          if(scheduleChange){
+            row.append(el('p',t('選んだ日時の変更','Changes affecting this visit')));
+            visit.changed.forEach(line=>row.append(el('p',line)));
+          }
+          const detail=el('details');
+          detail.append(el('summary',t('当日の注意・公表日程','Visit notes and published schedule')));
+          detail.open=!past;
+          for(const text of [...visit.matches,...visit.notes])detail.append(el('p',text));
+          row.append(detail,link(t('別の日を調べる','Check another date'),base+path+'#visit-planner'));
+          current.visit=visit.current;
+        }else if(old?.visit){
+          row.append(el('p',t('保存した日時の予定は現在確認できません。','The saved visit is outside the verified schedule.')));
+          current.visit=old.visit;
+        }
         if(newer)row.append(link(t('次のシーズンの記事を読む','Open the next season’s guide'),base+current.next));
         const label=!old?t('この言語で比較を開始できます','Start comparing this language'):diff.length?
           t('変更箇所　','Changed · ')+diff.map(i=>names[i]).join(' / '):newer?t('翌年版が公開されました','Next season’s guide is available'):t('比較開始時から変更なし','Unchanged since your last baseline');
-        row.append(el('p',label));
-        if(!old||diff.length||newer)row.append(button(old?t('確認済みにする','Mark reviewed'):t('比較を開始','Start tracking'),()=>save(key,current)));
+        if(!scheduleChange||diff.length||newer)row.append(el('p',label));
+        if(diff.includes(2)&&(key==='duesseldorf'||key==='local-trends')){
+          for(const line of feeDifferences(old,current,window.JCNews.topics,en))row.append(el('p',line));
+        }
+        if(!old||changed)row.append(button(old?t('確認済みにする','Mark reviewed'):t('比較を開始','Start tracking'),()=>save(key,current)));
       } else row.append(el('p',t('現在の版を確認できません　','Current edition unavailable · ')+(old?.title||key)));
       row.append(button(t('フォローを解除','Unfollow'),()=>save(key,null)));
-      if(newerFirst(row))list.prepend(row);else list.append(row);
-      function newerFirst(){return !!current && !!old && (old.hash!==current.hash||old.next!==current.next);}
+      if(priority)urgent.push(row);else if(changed)revised.push(row);else list.append(row);
     }
     for (const key of candidates.filter(k=>!keys.includes(k))) {
       const title=topics[key]?.[Number(en)]||index[key]?.title;
       if(title)choices.append(button('+ '+title,async()=>{await followHandler(note,storage)(key);await render();}));
     }
     if(n!==serial)return;
+    list.prepend(...urgent,...revised);
     results.replaceChildren(list);
     suggestions.replaceChildren(choices);
     if(choices.childElementCount)suggestions.prepend(el('strong',t('テーマ・ブックマークから選ぶ','Choose a topic or bookmark')));

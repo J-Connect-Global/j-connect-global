@@ -29,6 +29,58 @@ export function councilStamp(key,rows,lang,title) {
     ordered.map(r=>[r.rule,r.agenda,r.page,r.label[local],r.title[local],r.note[local]]);
   return {title,hash:JSON.stringify([prices,details]),parts:[null,null,JSON.stringify(prices),null]};
 }
+// These are the fixed columns in news.js. Never infer a new period from today's
+// date or compare a proposed zone fee with the former city-wide flat rate.
+const feeColumns = new Map([
+  ['waste', [2025, 2026, 2027]],
+  ['certificate', [2026, 2027]],
+  ['parking', ['I', 'II', 'III']]
+]);
+function feeRows(stamp) {
+  const raw = stamp?.parts?.[2];
+  if (!Array.isArray(stamp?.parts) || typeof raw !== 'string') return [];
+  try {
+    const rows = JSON.parse(raw);
+    return Array.isArray(rows) ? rows : [];
+  } catch { return []; }
+}
+export function feeDifferences(old, current, topics, en) {
+  if (!Array.isArray(topics)) return [];
+  const before = feeRows(old), after = feeRows(current);
+  const lines = [], lang = en ? 1 : 0;
+  const money = n => '€' + Math.floor(n / 100) + (n % 100 ? '.' + String(n % 100).padStart(2, '0') : '');
+  const cents = n => Number.isSafeInteger(n) && n >= 0;
+  for (const [rule, columns] of feeColumns) {
+    const matches = topics.filter(row => row?.rule === rule);
+    if (matches.length !== 1) continue;
+    const topic = matches[0], parking = rule === 'parking';
+    const unit = topic.unit?.[lang], label = topic.label?.[lang];
+    if (!Array.isArray(topic.unit) || !Array.isArray(topic.label) ||
+        ![unit,label].every(s => typeof s === 'string' && s.trim())) continue;
+    const published = parking ? topic.zones : topic.amounts;
+    if (!Array.isArray(published) || published.length !== columns.length) continue;
+    const select = rows => {
+      const found = rows.filter(row => Array.isArray(row) && row[0] === rule);
+      if (found.length !== 1) return;
+      const row = found[0];
+      if (row.length !== 4 || row[1] !== unit || row[parking ? 2 : 3] !== null) return;
+      const values = row[parking ? 3 : 2];
+      if (Array.isArray(values) && values.length === columns.length) return values;
+    };
+    const a = select(before), b = select(after);
+    if (!a || !b) continue;
+    columns.forEach((column, i) => {
+      if (!cents(a[i]) || !cents(b[i]) || a[i] === b[i] || b[i] !== published[i]) return;
+      const scope = parking
+        ? (en ? 'Zone ' + column + ' · 2027 planned fee' : '区域' + column + '・2027年予定額')
+        : (en ? String(column) : column + '年');
+      lines.push(en
+        ? label + ' · ' + scope + ' · ' + unit + ' — Saved ' + money(a[i]) + ' → Latest ' + money(b[i])
+        : label + '（' + scope + '・' + unit + '） 比較開始時の表記 ' + money(a[i]) + ' → 最新の表記 ' + money(b[i]));
+    });
+  }
+  return lines;
+}
 export function normalizeBaseline(key,old,lang) {
   if (!old || !['duesseldorf','local-trends'].includes(key) ||
       !/^\d{4}-\d{2}-\d{2}:\[/.test(old.hash)) return old;

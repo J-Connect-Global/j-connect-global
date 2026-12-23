@@ -118,7 +118,14 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ① ブルク広場・観覧車（Burgplatz / Wheel of Vision）：ライン川と旧市街を一望 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.227027358533,6.7712849378586)
 
+:::market-venue-gallery
 ![ブルク広場の観覧車Wheel of Visionと手前に続くクリスマスマーケットの灯り](/assets/images/events/duesseldorf-wheel-real-20261206.webp "① ブルク広場の観覧車「Wheel of Vision」と周囲の灯り（撮影年不明）。")
+![ブルク広場の観覧車と青い照明に浮かぶ城塔（2025年撮影）](/assets/images/events/duesseldorf-venue-1-blue-wheel-and-schlossturm-20261222.webp "ブルク広場の観覧車と青い照明に浮かぶ城塔（2025年撮影）")
+![ブルク広場で見上げた観覧車の青い支柱とゴンドラ（2025年撮影）](/assets/images/events/duesseldorf-venue-1-wheel-from-below-20261222.webp "ブルク広場で見上げた観覧車の青い支柱とゴンドラ（2025年撮影）")
+![ブルク広場に連なる屋台と城塔、夕暮れの観覧車（2014年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-stalls-and-tower-20261222.webp "ブルク広場に連なる屋台と城塔、夕暮れの観覧車（2014年撮影）")
+![ブルク広場の観覧車のゴンドラと電飾の近景（2014年撮影）](/assets/images/events/duesseldorf-venue-1-wheel-gondola-detail-20261222.webp "ブルク広場の観覧車のゴンドラと電飾の近景（2014年撮影）")
+![ブルク広場に点灯した観覧車と足元のクリスマス装飾（2025年撮影）](/assets/images/events/duesseldorf-venue-1-wheel-and-christmas-village-20261222.webp "ブルク広場に点灯した観覧車と足元のクリスマス装飾（2025年撮影）")
+:::
 
 高さ55mの観覧車は、ライン川と旧市街を一緒に見渡せる体験です。閉鎖型で暖房のあるゴンドラに乗り、通常の1回は約10〜12分。日中の街並みと夜の灯りで見え方が変わるので、②を歩く時間に合わせて選べます。
 
@@ -136,7 +143,13 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ② ロンカリの川沿いマーケット（Roncalli’s Weihnachtspromenade）：川辺の灯りとサーカスの世界 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.226923,6.771376)
 
+:::market-venue-gallery
 ![ロンカリの川沿いマーケットに並ぶガラス張りの屋台とイルミネーション](/assets/images/events/duesseldorf-roncalli-real-20261206.webp "② ロンカリのヴァイナハツプロムナーデ。ガラス張りの屋台と川沿いの灯り（撮影年不明）。")
+![ライン川沿いにあるロンカリのクリスマスマーケットの入口（2026年撮影）](/assets/images/events/duesseldorf-venue-2-riverside-gate-20261222.webp "ライン川沿いにあるロンカリのクリスマスマーケットの入口（2026年撮影）")
+![川沿いのガラス張りの屋台に並ぶ冬の衣類（2025年撮影）](/assets/images/events/duesseldorf-venue-2-glass-stall-display-20261222.webp "川沿いのガラス張りの屋台に並ぶ冬の衣類（2025年撮影）")
+![ロンカリの川沿い市場の入口から見える屋台と青い観覧車（2025年撮影）](/assets/images/events/duesseldorf-venue-2-promenade-at-night-20261222.webp "ロンカリの川沿い市場の入口から見える屋台と青い観覧車（2025年撮影）")
+![ロンカリの会場にあるガラス張りのウール製品の屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-2-wool-stall-20261222.webp "ロンカリの会場にあるガラス張りのウール製品の屋台（2026年撮影）")
+:::
 
 **初めて・デート・食事｜滞在目安：45〜75分**
 
@@ -151,6 +164,8 @@ image_credit: "Düsseldorf Tourismus"
 :::market-venue-gallery
 ![旧市街マルクト広場で両側に並ぶクリスマス屋台と来場者、周囲の建物](/assets/images/events/duesseldorf-altstadt-wide-real-20261206.webp "③ 旧市街マルクト広場（Marktplatz）の屋台と来場者、周囲の建物（2014年撮影）。")
 ![デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）](/assets/images/events/duesseldorf-market-gallery-01.webp "デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）")
+![市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）](/assets/images/events/duesseldorf-venue-3-town-hall-and-red-roofs-20261222.webp "市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）")
+![市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）](/assets/images/events/duesseldorf-venue-3-marktplatz-tree-at-night-20261222.webp "市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）")
 :::
 
 **初めて・街歩き・お土産｜滞在目安：45〜75分**
@@ -187,7 +202,10 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ⑥ シャドー通りマーケット（Schadow-Markt）：買い物の通りで見つける小さな贈り物 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22664,6.7835)
 
+:::market-venue-gallery
 ![シャドー通りに並ぶ青いクリスマス屋台と歩行空間、回転木馬、周囲の建物](/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp "⑥ シャドー通りのマーケット。青い屋台が続く通りと回転木馬、周囲の建物（撮影年不明）。")
+![シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-6-toy-stall-on-schadowstrasse-20261222.webp "シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）")
+:::
 
 **ショッピング・お土産・短時間の散策｜滞在目安：30〜45分**
 

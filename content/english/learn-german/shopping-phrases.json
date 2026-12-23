@@ -351,7 +351,6 @@
   "こんにちは。この商品に不具合があるので、対応をお願いしたいです。": "Hello. There’s a problem with this item. Could you help me with it?",
   "ドイツ語": "German",
   "最終更新: 2026-12-23": "Last updated: 23 December 2026",
-  "「ohne Zuckerzusatz」は砂糖などを加えていないという意味で、果物などに由来する糖類を含むことがあります。糖類ゼロを表す「zuckerfrei」とは区別しましょう。": "“Ohne Zuckerzusatz” means no added sugars. The product can still contain sugars from fruit, for example. “Zuckerfrei” means sugar-free.",
   "聞き取りのコツは「Karte」の前の音です。「Kundenkarte?」なら会員カードの有無、「Bar oder mit Karte?」なら支払い方法を聞いています。会員カードは持っていないけれどカードで払う場合、最初は「Nein.」、次は「Mit Karte, bitte.」と答えます。": "Listen for what comes before “Karte”. “Kundenkarte?” asks about a loyalty card. “Bar oder mit Karte?” asks how you want to pay. If you have no loyalty card but want to pay by card, answer “Nein.” to the first question and “Mit Karte, bitte.” to the second.",
   "練習では条件を逆にしてみましょう。袋が必要で、現金払い、レシートは不要です。店員の質問ごとに止めて答えてから、次の例と比べてください。": "Try changing the order. You need a bag, want to pay in cash and don’t need a receipt. Pause after each question and answer aloud before checking the example below.",
   "答えの例は「Ja, eine Tüte, bitte.」「Bar, bitte.」「Nein, danke.」です。": "Sample answers are “Ja, eine Tüte, bitte.”, “Bar, bitte.” and “Nein, danke.”",
@@ -362,5 +361,11 @@
   "できればもう少し減らしてください。": "A little less, please.",
   "今195グラムです。これでいいですか。": "That’s 195 grams now. Is that OK?",
   "はい、それで大丈夫です。ありがとうございます。": "Yes, that’s fine. Thank you!",
-  "欧州委員会：栄養表示の「無糖」と「糖類無添加」（2026年12月23日確認）": "European Commission: Sugar-free and no added sugars (checked 23 December 2026)"
+  "欧州委員会：栄養表示の「無糖」と「糖類無添加」（2026年12月23日確認）": "European Commission: Sugar-free and no added sugars (checked 23 December 2026)",
+  "ほかにご注文はありますか。": "Anything else?",
+  "いいえ、以上です。ありがとうございます。": "No, that’s all. Thank you!",
+  "チーズをどうぞ。よい一日を！": "Here’s your cheese. Have a nice day!",
+  "「ohne Zuckerzusatz」は糖類を加えていないという意味で、果物などに由来する糖類を含むことがあります。EUでは「zuckerfrei」（無糖）も、100gまたは100mlあたりの糖類が0.5g以下なら表示できます。実際の量は栄養成分表の「davon Zucker」で確認しましょう。": "“Ohne Zuckerzusatz” means no added sugars. The product can still contain sugars from fruit, for example. In the EU, “zuckerfrei” (sugar-free) allows up to 0.5 g of sugars per 100 g or 100 ml. Look for “davon Zucker” in the nutrition table to check the amount.",
+  "厚さと枚数を伝える": "Asking for a specific thickness and number of slices",
+  "合計量を二つに分けてもらう": "Splitting an order into two packets"
 }

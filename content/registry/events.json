@@ -3009,12 +3009,36 @@
     "summary": "2027年1月からドイツで変わる制度を、在独日本人の生活に関わる項目に絞って整理。決定済みのものと、まだ法案段階のものを分けて解説します。",
     "official_sources": [
       {
+        "title": "連邦官報：社会保険計算値令2027（2026年I第387号）",
+        "url": "https://www.recht.bund.de/bgbl/1/2026/387/regelungstext.pdf?__blob=publicationFile&v=1"
+      },
+      {
+        "title": "所得税法第66条：児童手当の額",
+        "url": "https://www.gesetze-im-internet.de/estg/__66.html"
+      },
+      {
+        "title": "連邦議会：所得税改革法案の審議記録",
+        "url": "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787"
+      },
+      {
+        "title": "EU規則2024/1624：第80・90条",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj"
+      },
+      {
+        "title": "連邦官報：私的年金制度改革法（2026年I第156号）",
+        "url": "https://recht.bund.de/bgbl/1/2026/156/VO.html"
+      },
+      {
         "title": "連邦参議院の同意決議（2026年11月20日）",
         "url": "https://dserver.bundestag.de/brd/2026/0576-26B.pdf"
       },
       {
-        "title": "連邦議会の所得税改革法案の審議記録",
-        "url": "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787"
+        "title": "連邦官報｜EUブルーカード最低給与の告示（BAnz AT 22.12.2026 B2、12月23日確認）",
+        "url": "https://www.bundesanzeiger.de/pub/de/amtlicher-teil?0=&edition=BAnz+AT+22.12.2026&year=2026"
+      },
+      {
+        "title": "シュトゥットガルト市｜2027年のEUブルーカードの年収基準（12月23日確認）",
+        "url": "https://welcome.stuttgart.de/microsite/welcome-center/ankommen/aufenthalt/blaue-karte-eu"
       },
       {
         "title": "ドイツ鉄道のドイツチケット料金と継続手続き",
@@ -3079,7 +3103,7 @@
     "area": "ドイツ全土",
     "location": "",
     "event_date": "2027年1月1日前後",
-    "next_review": "2026-11-14",
+    "next_review": "2026-12-27",
     "tags": [
       "ドイツ生活",
       "制度改正",
@@ -3093,8 +3117,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-21",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-20",
     "canonical_url": "/germany/ja/events/news/germany-january-2027-changes/",
     "official_url": "",
     "url": "/germany/ja/events/news/germany-january-2027-changes/",
@@ -3107,9 +3131,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "needs_review",
-      "reviewed_by": "AI-assisted update; human editorial review pending",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "AI-assisted targeted official-source update; human specialist review pending",
+      "last_reviewed_at": "2026-12-20",
+      "next_review_due": "2026-12-27"
     },
     "image": "/assets/img/events/germany-january-2027-changes-cover-v2.webp",
     "image_alt": "ドイツの冬の街で路面電車に乗る家族（AI生成イメージ）",

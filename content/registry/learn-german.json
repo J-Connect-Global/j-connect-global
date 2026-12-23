@@ -152,8 +152,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": ["役所", "Anmeldung", "A1"],
     "home_visible": true,
     "home_order": 40,
@@ -166,15 +166,24 @@
     "level": ["A1"],
     "skill": ["speaking", "reading"],
     "duration": ["15min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市：住民登録の案内（自治体の例、2026年12月24日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+      },
+      {
+        "title": "連邦登録法（BMG）第17条：登録と登録解除（2026年12月24日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__17.html"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["appointment-phrase", "bank-account-phrases", "telephone-phrases"],
     "related_living_guides": ["anmeldung-guide", "germany-first-30-days", "moving-checklist-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-12-19"
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2027-03-24"
     },
     "home_image_class": "img-office",
     "home_phrase": {

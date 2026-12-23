@@ -89,3 +89,23 @@ DBの最新FAQを再確認した結果、既存契約と新規契約の違いは
 ### 実装状態
 
 Markdown本文はPRブランチで更新済み。npm run buildによるregistry、生成HTML、hub、search index、sitemapの再生成と npm run validate・ブラウザーテストは未完了。公開mainへの反映・検索流入の改善は確認していない。
+
+## 2026-12-21 期限後の緊急更新
+
+DBの現行FAQを再確認し、11月30日を過ぎた読者が今できる操作を記事の結論・タイトル・チェックリストへ移した。
+
+- DB個人契約で解約が開始された場合、契約状態は `Kündigung eingeleitet`。2026年12月31日まではAboportalまたはDB Navigatorの `Abo reaktivieren` から再有効化できる。
+- 再有効化後は月66.80ユーロと追加運賃条件で継続し、状態は `aktiv` になる。
+- 2026年12月31日を過ぎた場合、2027年分はDB Navigatorまたはbahn.deで新規契約が必要。
+- 2027年1月1日以降に無効な券で乗車した場合、DBは最低60ユーロの増額運賃を案内している。
+- Jobticketは月最大63.46ユーロから個別の勤務先補助を差し引くというDB FAQの記載を再確認。勤務先が全額負担し、DBとの枠組み契約を維持する場合は個人同意不要。
+- Deutschland-Semesterticketは2026/27冬学期・2027夏学期に今回の価格変更の影響なし。2027年6月1日以降に始まる学期から新価格を適用。
+
+確認した一次資料（2026年12月21日）：
+
+- https://www.bahn.de/faq/kuendigung
+- https://www.bahn.de/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt
+- https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/kuendigung
+- https://www.bahn.de/faq/deutschlandsemesterticket
+
+画像は既存のAI生成編集画像を維持し、ライセンス表記も変更しない。DB以外の販売事業者の期限は推測しない。

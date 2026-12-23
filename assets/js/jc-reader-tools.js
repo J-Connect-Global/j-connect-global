@@ -81,7 +81,11 @@
       } catch { /* Leave the legacy data available for a later retry. */ }
     }
   }
-  function bookmarkSection(path) { return path.split('/')[3]; }
+  function bookmarkSection(path) {
+    // Events and columns retain their original URLs but belong to Living.
+    if (/^\/germany\/(?:ja|en)\/events\/(?!news\/)/.test(path)) return 'living';
+    return path.split('/')[3];
+  }
   function loadBookmarkSource(url) {
     if (!bookmarkSources.has(url)) {
       bookmarkSources.set(url, fetch(url).then(response => {

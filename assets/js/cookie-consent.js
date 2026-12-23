@@ -8,6 +8,8 @@
   const LEGACY_STORAGE_KEY = "ng_cookie_consent";
   const IS_GERMANY_JA_PAGE = location.pathname === "/germany/ja" || location.pathname.indexOf("/germany/ja/") === 0;
 
+  const isEditorialPage = () => /^\/germany\/(?:ja|en)\/(?:living|events)(?:\/|$)/.test(location.pathname)
+    && document.querySelector("main[data-living-hub], main [data-living-hub], main [data-news-hub], main.reader-pilot .article-body");
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () {
     window.dataLayer.push(arguments);
@@ -24,7 +26,8 @@
   // GA4 Loader（同意後のみ実行）
   // -------------------------------
   function loadGA() {
-    if (!IS_GERMANY_JA_PAGE || /^\/germany\/ja\/my(?:\/|$)/.test(location.pathname)) return;
+    if (!IS_GERMANY_JA_PAGE && !isEditorialPage()) return;
+    if (/^\/germany\/(?:ja|en)\/my(?:\/|$)/.test(location.pathname)) return;
 
     window.gtag("consent", "update", {
       ad_storage: "denied",
@@ -46,6 +49,10 @@
 
     window.gtag("js", new Date());
     window.gtag("config", GA_MEASUREMENT_ID, {
+      ...(isEditorialPage() ? {
+        page_location: location.origin + location.pathname,
+        page_referrer: document.referrer ? new URL(document.referrer).origin : ""
+      } : {}),
       anonymize_ip: true,
       allow_ad_personalization_signals: false,
       allow_google_signals: false

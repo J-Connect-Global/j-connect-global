@@ -22,6 +22,6 @@ export function guideMedia(html, url) {
   const links = styles.map(name => `  <link rel="stylesheet" href="/assets/css/${name}.css">`).join('\n');
   // Use the same apostrophe entity as the photo credit catalogue for author names.
   return html.replaceAll('&#039;', '&#39;').replace('</head>', `${links}
-  <script defer src="/assets/js/guide-media.js" data-guide-media="${guide.atlas ? 'travel-atlas' : guide.map || ''}"></script>
+  <script defer src="/assets/js/guide-media.js" data-guide-media="${guide.googleMap === false ? '' : guide.atlas ? 'travel-atlas' : guide.map || ''}"></script>
 </head>`);
 }

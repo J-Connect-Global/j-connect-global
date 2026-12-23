@@ -4,7 +4,7 @@ id: "E026"
 content_type: "event"
 category: "遊び・スポーツ・家族"
 title: "ボート・デュッセルドルフ2027｜冬の見本市会場に、海と湖の季節がやってくる"
-summary: "2027年1月23〜31日、メッセ・デュッセルドルフで開催。12歳以下は入場無料です。新しいホール配置をもとに、見たい船や水上体験に近い入口と、当日参加できるプログラムの選び方を紹介します。"
+summary: "2027年1月23〜31日、メッセ・デュッセルドルフで開催。12歳以下は入場無料。水上体験の無料予約は12月16日から順次開始し、Train with a Proは1月7日から。入場券、ホール配置、当日受付の体験を案内します。"
 official_sources:
   - title: "ボート・デュッセルドルフ公式サイト"
     url: "https://www.boot.de/"
@@ -28,6 +28,14 @@ official_sources:
     url: "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/boo2702_00003_Gelaendeplan_reduziert_297x210_RZ01.pdf?oid=77747&lang=1&ticket=g_u_e_s_t"
   - title: "www.boot.de｜体験の予約方法"
     url: "https://www.boot.de/de/Programm/probiersaus"
+  - title: "boot Düsseldorf｜Train with a Pro（2027年1月7日受付開始）"
+    url: "https://www.boot.de/de/Programm/Probier_s_aus!/Surfsport/Train_with_a_Pro"
+  - title: "boot Düsseldorf｜Paddle Island・Paddle Race"
+    url: "https://www.boot.de/de/Programm/Probier_s_aus!/Paddeln"
+  - title: "boot Düsseldorf｜Sailing School"
+    url: "https://www.boot.de/de/Programm/Probier_s_aus!/Segeln"
+  - title: "boot Düsseldorf｜ダイビング体験の一覧"
+    url: "https://www.boot.de/de/Programm/Probier_s_aus!/Tauchen/Probier_s_aus_Tauchen"
   - title: "www.boot.de｜公共交通と駐車場"
     url: "https://www.boot.de/de/Besuchen/Vorbereitung/Anreise"
   - title: "www.messe-duesseldorf.de｜ラインバーンの路線図（PDF）"
@@ -38,14 +46,14 @@ related_articles: ["duesseldorf-city-guide", "family-weekend-events-nrw", "essen
 city: "デュッセルドルフ"
 location: "デュッセルドルフ見本市会場"
 event_date: "2027-01-23〜2027-01-31"
-next_review: "2026-12-18"
+next_review: "2027-01-08"
 tags: ["デュッセルドルフ", "ボート", "水上スポーツ", "見本市", "2027年1月", "家族"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
+updated_at: "2026-12-22"
+last_verified: "2026-12-22"
 canonical_url: "/germany/ja/events/boot-duesseldorf-2027-guide/"
 official_url: "https://www.boot.de/"
 image: "/assets/img/events/boot-duesseldorf-2027-guide.webp"
@@ -57,6 +65,10 @@ image_credit: "Sir James / Wikimedia Commons / CC BY-SA 2.0 DE"
 # ボート・デュッセルドルフ2027｜冬の見本市会場に、海と湖の季節がやってくる
 
 大きな帆が天井に届きそうな展示ホールで、子どもが小さなヨットに乗り、送風機の風を受けて進む。真冬のデュッセルドルフで、水に浮かぶ感覚をひと足早く試せる見本市が「boot Düsseldorf」です。2027年は9番ホールが工事中。帆船を目当てにするか、カヌーに乗ってみるかで、会場に入る場所から変わってきます。
+
+体験を予約したい方へ（12月22日更新）：無料事前予約の対象は公式体験一覧で確認できます。カヌー・カヤックとセーリング教室は当日会場で申し込み。プロの少人数レッスン「Train with a Pro」は2027年1月7日から予約受付です。入場券と体験の予約は別で、空き枠は保証されません。
+
+[公式体験一覧](https://www.boot.de/de/Programm/probiersaus) · [Train with a Proの詳細](https://www.boot.de/de/Programm/Probier_s_aus!/Surfsport/Train_with_a_Pro)
 
 ## 1月23〜31日、毎日10〜18時｜入場券と子ども無料の条件
 
@@ -101,7 +113,7 @@ image_credit: "Sir James / Wikimedia Commons / CC BY-SA 2.0 DE"
 | 潜水塔とダイビング旅行 | 13番。中央に潜水塔 | 入口2 東入口から14番の先へ |
 | ハウスボートや船の貸し出し、寄港地 | 14番。海の環境や水中写真の展示も | 入口2 東入口から14番へ |
 | 帆船や小型ヨットの体験 | 15・16番。セーリング教室は15番 | 入口2 東入口から15番へ |
-| モーターボート、釣り、スーパーヨット | モーターボートは1・3・4・17番、釣りは3番、大型ヨットは6番と7a | 入口3 南入口から1番へ。6番だけなら入口1 北入口も候補 |
+| モーターボート、釣り、スーパーヨット | モーターボートは1・3・4・17番、釣りは3番、スーパーヨットは6番。7aは仲介・設計関連 | 入口3 南入口から1番へ。6番だけなら入口1 北入口も候補 |
 
 入口1〜3はこのガイドと地図で使う番号です。会場のホール番号とは別なので、現地では北（Nord）、東（Ost）、南（Süd）の表示を探してください。公式図の北東入口（Nord-Ost）はシャトルバス専用です。
 
@@ -131,10 +143,10 @@ image_credit: "Sir James / Wikimedia Commons / CC BY-SA 2.0 DE"
 | --- | --- | --- |
 | 11番の子ども向け工作 | クラシック・フォーラムの子ども造船所へ。終日開催の案内 | 木の帆船を作る。近くには子どもの遊び場やおむつ替えの場所も |
 | 12番のカヌー・カヤックと15番のヨット | 無料。オンライン予約はなく当日会場で受付 | カヌー水路では18歳未満は成人の同伴が必要。保護者の署名欄を事前に確認 |
-| 12番のサーフィン関連体験 | 種目によりオンラインで無料予約。ウインド・ウイングサーフィン教室はVDWSブースで受付 | 通常のカヌー体験とは別のパドルレースはオンライン予約 |
-| 13番のダイビング体験 | 初心者の体験やマーメイドスイムは専用の枠を確認 | 資格が必要な講習もあるので、年齢や経験の条件は各プログラムで確認 |
+| 12番のサーフィン関連体験 | 種目により無料のオンライン予約。Surf AcademyはVDWSブースで当日受付。Train with a Proは1月7日から予約 | 通常のカヌー体験は12C53で受付。別企画のPaddle Race（毎日1回）はオンライン予約 |
+| 13番のダイビング体験 | 未経験者向けのTry Scuba、Try Mermaiding、Try Freedivingは各専用枠を確認 | 資格が必要な講習もあるので、年齢や経験の条件は各プログラムで確認 |
 
-サーフィンやダイビングの無料オンライン予約は、主催者が2026年12月16日開始と案内しています。入場無料の子どもにも体験の席が自動で付くわけではありません。実演の時刻は日別プログラム、参加枠は体験ページで別々に確認してください。
+主催者の体験一覧では、無料オンライン予約は2026年12月16日から順次受付。別枠のTrain with a Proは2027年1月7日から予約できると案内されています。初心者・経験者向けの少人数レッスンで、通常は60分、スキムボードは90分、使用する用具は貸出品です。最新の空き枠や参加条件は個別ページで確認してください。入場無料の子どもにも体験の席が自動で付くわけではありません。実演の時刻は日別プログラム、参加枠は体験ページで別々に確認しましょう。
 
 [体験の予約一覧](https://www.boot.de/de/Programm/probiersaus) · [日別プログラム](https://www.boot.de/de/Tagesprogramm) · [家族向けの展示と設備](https://www.boot.de/de/Programm/kinder)
 
@@ -183,4 +195,4 @@ image_credit: "Sir James / Wikimedia Commons / CC BY-SA 2.0 DE"
 
 [写真でたどる見本市の歴史](https://www.boot.de/de/Media_News/Presse/Pressematerial/Pressemeldungen/Geschichte_boot_D%C3%BCsseldorf_vom_B%C3%B6tchen_zur_Superyacht) · [2026年の開催実績（PDF）](https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/Web_boo2102_00044_DE.pdf?lang=1&oid=50968) · [デュッセルドルフの街歩き](/germany/ja/living/duesseldorf-city-guide/) · [NRW州の家族向け週末ガイド](/germany/ja/events/family-weekend-events-nrw/)
 
-主催者と交通事業者の公式情報を2026年12月15日に確認しました。写真は過去の催しと会場周辺を撮影したものです。2027年の展示場所と体験の時間は公式会場図と日別プログラムでご確認ください。
+主催者・交通事業者の公式情報は2026年12月15日に確認し、入場券・開場時間・子ども無料入場・新ホール配置・体験予約方法を2026年12月22日に再確認しました。写真は過去の催しと会場周辺を撮影したものです。2027年の展示場所、参加条件・空き枠と体験の時間は公式会場図・個別体験ページ・日別プログラムでご確認ください。

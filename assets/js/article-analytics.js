@@ -1,13 +1,15 @@
-// Consent-only GA4 events for public editorial articles and their photo cards.
+// Consent-only GA4 events for public editorial articles and their cards.
 (function () {
   const consentKey = "jconnect_cookie_consent";
-  const articleRoute = /^\/germany\/ja\/(?:living\/[a-z0-9-]+|learn-german\/[a-z0-9-]+|events\/(?:news\/|columns\/)?[a-z0-9-]+)\/$/;
+  const articleRoute = /^\/germany\/(?:ja|en)\/(?:living\/[a-z0-9-]+|learn-german\/[a-z0-9-]+|events\/(?:news\/|columns\/)?[a-z0-9-]+)\/$/;
   const hubRoutes = new Set([
     "/germany/ja/living/travel/", "/germany/ja/living/routes/",
     "/germany/ja/events/news/", "/germany/ja/events/columns/",
     "/germany/ja/learn-german/resources/"
   ]);
   const thumbnailSelector = "img.home-card-image, img.article-card-image, img.edition-hero-image, img.search-result-image, .jcr-result img";
+  const headingSelector = "[data-news-card] h3, [data-living-card] h3";
+  const targetSelector = thumbnailSelector + ", " + headingSelector;
   const seen = new Set();
   const clicked = new Set();
   const main = document.querySelector("main");
@@ -27,7 +29,7 @@
     const url = new URL(href, location.origin);
     if (url.origin !== location.origin) return "";
     const path = url.pathname.endsWith("/") ? url.pathname : url.pathname + "/";
-    return articleRoute.test(path) && !hubRoutes.has(path) ? path : "";
+    return articleRoute.test(path) && !hubRoutes.has(path.replace("/germany/en/", "/germany/ja/")) ? path : "";
   }
 
   function publicImagePath(image) {
@@ -38,21 +40,28 @@
     return url.pathname.replace(/-\d+w(?=\.webp$)/, "");
   }
 
-  function cardDetails(image) {
-    const aiResult = image.closest(".jcr-result");
-    const link = image.closest("a[href]") || aiResult?.querySelector("a.jcr-result-title[href]");
+  function cardDetails(target) {
+    const compact = !!target.closest(".is-compact-view");
+    const heading = target.matches(headingSelector);
+    if (compact !== heading) return null;
+    const aiResult = target.closest(".jcr-result");
+    const link = target.closest("a[href]") || aiResult?.querySelector("a.jcr-result-title[href]")
+      || target.closest("[data-news-card]")?.querySelector("a.news-card-link[href]");
     if (!link || !main.contains(link)) return null;
     const path = articlePath(link.href);
-    const thumbnail = publicImagePath(image);
-    if (!path || !thumbnail) return null;
+    const thumbnail = compact ? "" : publicImagePath(target);
+    if (!path || (!compact && !thumbnail)) return null;
     let placement = "category_list";
-    if (aiResult) placement = "ai_search";
+    if (compact) placement = "compact_list";
+    else if (link.matches(".reader-related-card")) placement = "related_sidebar";
+    else if (link.matches(".reader-footer-card")) placement = link.closest(".reader-related-footer") ? "related_footer" : "related_inline";
+    else if (aiResult) placement = "ai_search";
     else if (link.matches(".home-banner")) placement = "home_feature";
     else if (link.matches(".home-news-item")) placement = "home_news";
     else if (link.matches(".home-card")) placement = "home_card";
     else if (link.matches(".hub-hero-link")) placement = "category_feature";
     else if (link.matches(".search-result-card")) placement = "site_search";
-    return { article_path: path, thumbnail_path: thumbnail, card_placement: placement };
+    return { article_path: path, ...(thumbnail ? { thumbnail_path: thumbnail } : {}), card_placement: placement };
   }
 
   function event(name, params) {
@@ -66,16 +75,17 @@
     return true;
   }
 
-  function imageRendered(image) {
-    if (!image.isConnected || !image.complete || !image.naturalWidth) return false;
-    if (image.checkVisibility && !image.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) return false;
-    const rect = image.getBoundingClientRect();
-    return rect.width > 0 && rect.height > 0 && getComputedStyle(image).visibility === "visible";
+  function rendered(target) {
+    if (!target.isConnected) return false;
+    if (target instanceof HTMLImageElement && (!target.complete || !target.naturalWidth)) return false;
+    if (target.checkVisibility && !target.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) return false;
+    const rect = target.getBoundingClientRect();
+    return rect.width > 0 && rect.height > 0 && getComputedStyle(target).visibility === "visible";
   }
 
-  function imageVisible(image) {
-    if (!imageRendered(image)) return false;
-    const rect = image.getBoundingClientRect();
+  function visible(target) {
+    if (!rendered(target)) return false;
+    const rect = target.getBoundingClientRect();
     const width = Math.max(0, Math.min(rect.right, innerWidth) - Math.max(rect.left, 0));
     const height = Math.max(0, Math.min(rect.bottom, innerHeight) - Math.max(rect.top, 0));
     return width * height >= rect.width * rect.height * 0.5;
@@ -85,9 +95,9 @@
     return [details.article_path, details.thumbnail_path, details.card_placement].join("|");
   }
 
-  function impression(image) {
-    if (!imageVisible(image)) return;
-    const details = cardDetails(image);
+  function impression(target) {
+    if (!visible(target)) return;
+    const details = cardDetails(target);
     if (!details) return;
     const key = cardKey(details);
     if (!seen.has(key) && event("jc_article_card_impression", details)) seen.add(key);
@@ -100,26 +110,33 @@
       }
     }, { threshold: 0.5 });
 
-    function observeImages(node, callback) {
+    function observeTargets(node, callback) {
       if (!(node instanceof Element)) return;
-      if (node.matches(thumbnailSelector)) callback(node);
-      node.querySelectorAll(thumbnailSelector).forEach(callback);
+      if (node.matches(targetSelector)) callback(node);
+      node.querySelectorAll(targetSelector).forEach(callback);
     }
 
-    observeImages(main, image => observer.observe(image));
+    observeTargets(main, target => observer.observe(target));
     new MutationObserver(records => {
       for (const record of records) {
-        record.removedNodes.forEach(node => observeImages(node, image => observer.unobserve(image)));
-        record.addedNodes.forEach(node => observeImages(node, image => observer.observe(image)));
+        record.removedNodes.forEach(node => observeTargets(node, target => observer.unobserve(target)));
+        record.addedNodes.forEach(node => observeTargets(node, target => observer.observe(target)));
       }
     }).observe(main, { childList: true, subtree: true });
 
+    // A heading may stay in view when the user switches to the compact list.
+    for (const grid of main.querySelectorAll("[data-living-results], #newsGrid")) {
+      new MutationObserver(() => {
+        if (grid.classList.contains("is-compact-view")) grid.querySelectorAll(headingSelector).forEach(impression);
+      }).observe(grid, { attributes: true, attributeFilter: ["class"] });
+    }
+
     // Lazy-loaded images can intersect before loading completes.
     main.addEventListener("load", e => {
-      if (e.target instanceof Element && e.target.matches(thumbnailSelector)) impression(e.target);
+      if (e.target instanceof Element && e.target.matches(targetSelector)) impression(e.target);
     }, true);
     document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible") main.querySelectorAll(thumbnailSelector).forEach(impression);
+      if (document.visibilityState === "visible") main.querySelectorAll(targetSelector).forEach(impression);
     });
   }
 
@@ -127,11 +144,13 @@
     if (e.type === "auxclick" && e.button !== 1) return;
     const link = e.target instanceof Element ? e.target.closest("a[href]") : null;
     if (!link || !main.contains(link)) return;
-    const image = link.querySelector(thumbnailSelector) || link.closest(".jcr-result")?.querySelector("img");
-    if (!image || !imageRendered(image)) return;
-    const details = cardDetails(image);
+    const card = link.closest("[data-news-card], [data-living-card]");
+    const target = card?.closest(".is-compact-view") ? card.querySelector("h3")
+      : (card || link).querySelector(thumbnailSelector) || link.closest(".jcr-result")?.querySelector("img");
+    if (!target || !rendered(target)) return;
+    const details = cardDetails(target);
     if (!details || details.article_path !== articlePath(link.href)) return;
-    impression(image);
+    impression(target);
     const key = cardKey(details);
     if (seen.has(key) && !clicked.has(key) && event("jc_article_card_click", details)) clicked.add(key);
   }

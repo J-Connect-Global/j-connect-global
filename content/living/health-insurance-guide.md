@@ -14,7 +14,7 @@ next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/health-insurance-guide/"
 image_url: "/assets/img/living/health-insurance-guide-cover-v2.webp"
 image_alt: "明るい診療所の受付で保険証を提示する日本人の住民（AI生成イメージ）"
-related_articles: ["germany-first-30-days","anmeldung-guide","doctor-appointment-germany","residence-permit-renewal-germany","pregnancy-birth-germany","epa-guide-germany"]
+related_articles: ["health-insurance-zusatzbeitrag-2027","japanese-speaking-doctors-germany","germany-first-30-days","anmeldung-guide","doctor-appointment-germany","residence-permit-renewal-germany","pregnancy-birth-germany","epa-guide-germany"]
 official_sources:
   - title: "連邦保健省：公的医療保険の加入者・2026年の基準"
     url: "https://www.bundesgesundheitsministerium.de/gesetzlich-versicherte/seite"

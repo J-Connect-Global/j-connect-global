@@ -319,7 +319,7 @@ function main() {
     for (const item of items.filter((entry) => entry.published)) {
       writeArticlePage(type, item, allItems, conversations);
     }
-    updateHub(type, items);
+    updateHub(type, items, datasets.events);
   }
 
   const libraryPage = pages.find(page => page.url === CONVERSATION_LIBRARY_URL);
@@ -527,7 +527,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=editorial-20261202">
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
-  <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${bodyHtml.includes('article-editorial-photo-credit') ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}${bodyHtml.includes('class="reader-guide ') ? '\n  <link rel="stylesheet" href="/assets/css/news-reader-guide.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${(bodyHtml.includes('article-editorial-photo-credit') || (item.content_type === 'news' && bodyHtml.includes('article-editorial-photo-gallery'))) ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}${bodyHtml.includes('class="reader-guide ') ? '\n  <link rel="stylesheet" href="/assets/css/news-reader-guide.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-photo-credits">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
   <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${nationalChristmasAtlas ? '20261214-card-views' : christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) || getTravelAtlas(item.slug) ? `\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css${nationalChristmasAtlas ? '?v=20261214-card-views' : ''}">` : ''}${getTravelAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/travel-atlas.css">' : ''}
@@ -2790,7 +2790,7 @@ function findRelatedItem(reference, allItems) {
   return allItems.find((item) => item.id === value || item.slug === value) || null;
 }
 
-function updateHub(type, items) {
+function updateHub(type, items, events) {
   if (type === 'learn-german') {
     updateLearnGermanHub(items);
     return;
@@ -2803,11 +2803,13 @@ function updateHub(type, items) {
   const config = contentTypes[type];
   const hubPath = config.hubPath;
   const features = readJson('content/registry/living-features.json');
-  const priority = new Map(features.map((feature, index) => [feature.slug, index]));
-  const published = sortForHub(items).filter((item) => item.published && item.hub_visible);
-  published.sort((a, b) => (priority.get(a.slug) ?? features.length) - (priority.get(b.slug) ?? features.length));
+  const bySlug = new Map(features.map(feature => [feature.slug, feature]));
+  // Include legacy event records without a content_type, just like the event archive.
+  const published = uniqueItems([...items, ...events.filter(item => item.content_type !== 'news')]
+    .filter(item => item.published && item.hub_visible));
+  published.sort(compareListingDates);
   const cards = published
-    .map(item => renderLivingHubCard(item, features[priority.get(item.slug)]).replace(/^[ \t]+/gm, ''))
+    .map(item => renderLivingHubCard(item, item.type === 'living' && bySlug.get(item.slug)).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
 
   const html = readText(hubPath);
@@ -2819,11 +2821,7 @@ function updateHub(type, items) {
     0 // Avoid repeating outer indentation across the growing Living card inventory.
   );
 
-  const credits = features.filter(feature => published.some(item => item.slug === feature.slug))
-    .map(feature => {
-      const credit = renderArticlePhotoCredit(feature.image);
-      return credit ? `<li>${escapeHtml(feature.alt)}　${credit}</li>` : '';
-    }).filter(Boolean).join('\n');
+  const credits = catalogueCredits(published, bySlug);
   writeText(hubPath, replaceMarkedContent(nextHtml, 'living-photo-credits', credits, 0));
 }
 
@@ -2950,15 +2948,16 @@ function updateEventsHub(items) {
   }, credits) : '';
   html = replaceMarkedDivContent(html, 'events-feature', /<div class="edition-row-list" id="event-feature">/,
     [featuredCard, renderEditionCredits(credits)].filter(Boolean).join('\n'), 0);
-  const eventCards = sortForHub(items)
-    .filter((item) => item.published && item.hub_visible && !['news', 'column'].includes(item.content_type))
+  const archive = items.filter(item => item.published && item.hub_visible).sort(compareListingDates);
+  const eventCards = archive
+    .filter(item => !['news', 'column'].includes(item.content_type))
     .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const newsCards = homeNewsItems(items, items.length)
     .map(item => renderManualNewsHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
-  const columnCards = sortForHub(items)
-    .filter((item) => item.published && item.hub_visible && item.content_type === 'column')
+  const columnCards = archive
+    .filter(item => item.content_type === 'column')
     .map(item => renderColumnHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
 
@@ -2984,6 +2983,13 @@ function updateEventsHub(items) {
     0
   );
 
+  for (const [section, records] of [
+    ['news', homeNewsItems(items, items.length)],
+    ['columns', archive.filter(item => item.content_type === 'column')],
+    ['events', archive.filter(item => !['news', 'column'].includes(item.content_type))]
+  ]) {
+    html = replaceMarkedContent(html, section + '-photo-credits', catalogueCredits(records), 0);
+  }
   writeText(hubPath, html);
 }
 
@@ -3181,23 +3187,83 @@ function renderHubCard(type, item) {
   return renderLivingHubCard(item);
 }
 
+function listingDate(item) {
+  return latestContentDate([{ published_at: item.published_at, updated_at: item.source_updated_at }]);
+}
+
+function compareListingDates(a, b) {
+  return compareDateDesc(listingDate(a), listingDate(b)) || compareDateDesc(a.published_at, b.published_at);
+}
+
+function catalogueImage(item, feature) {
+  const original = feature?.image || getArticleImageSrc(item, item.type);
+  const src = getArticleThumbnailSrc(original);
+  const alt = feature?.alt || getArticleImageAlt(item);
+  const credit = renderArticlePhotoCredit(src) || renderArticlePhotoCredit(original);
+  const note = [alt, item.image_caption, item.image_credit].join(' ');
+  const ai = !credit && (feature?.ai || /AI生成|生成AI|AIイメージ|AI[- ]generated/i.test(note));
+  return { src, alt, credit, ai };
+}
+
+function catalogueCredits(items, features) {
+  const photos = new Map();
+  const generated = [];
+  const editorial = [];
+  for (const item of items) {
+    const feature = item.type === 'living' && features?.get(item.slug);
+    const { src, alt, credit, ai } = catalogueImage(item, feature);
+    const label = `<span>${escapeHtml(alt)}</span>`;
+    if (credit) photos.set(src, `<li>${label}　${credit}</li>`);
+    else if (ai) generated.push(label);
+    else if (/J-Connect/.test([item.image_caption, item.image_credit].join(' '))) editorial.push(label);
+    else throw new Error('Missing catalogue image attribution: ' + src);
+  }
+  const lines = [...photos.values()];
+  if (generated.length) {
+    // The combined list already has the localized descriptions on its images.
+    const list = features ? '<ul data-generated-images></ul>' : `<ul><li>${generated.join('</li><li>')}</li></ul>`;
+    lines.push(`<li><strong>AI生成イメージ</strong>${list}</li>`);
+  }
+  if (editorial.length) lines.push(`<li><strong>J-Connect編集部撮影</strong><ul><li>${editorial.join('</li><li>')}</li></ul></li>`);
+  return lines.join('\n');
+}
+
+// Use the search preview and a single error handler per grid.
+function renderCatalogueMedia(item, feature, living = false) {
+  const { src, alt, ai } = catalogueImage(item, feature);
+  const frame = living ? 'life-media' : 'article-card-media';
+  return `<div class="${frame} card-media"><img class="article-card-image" src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy"${living && ai ? ' data-ai' : ''}></div>`;
+}
+
 function renderLivingHubCard(item, feature) {
-  const media = feature
-    ? `<div class="article-card-media card-media"><img ${renderArticleImageAttributes(feature.image, feature.alt, 'article-card-image')}></div>`
-    : renderCardMedia(item, 'living');
-  const [shortTitle, subtitle] = item.title.split('｜');
-  const attributes = `data-living-card${item.category === '観光' ? ' hidden' : ''} data-search="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-published="${escapeAttribute(item.published_at || '')}" data-updated="${escapeAttribute((item.source_updated_at || '').slice(0, 10))}"`;
-  return renderLifeArticleCard(item, { attributes, media, title: shortTitle, summary: subtitle || item.summary, save: 'data-living-save', saveLabel: `保存: ${shortTitle}` });
+  const guide = item.type === 'living';
+  const column = item.content_type === 'column';
+  const group = guide ? item.category : column ? '季節・文化' : '観光';
+  const kind = guide ? 'guide' : column ? 'column' : 'event';
+  const media = renderCatalogueMedia(item, feature, true);
+  const terms = guide ? '' : [item.category, item.city, item.area, item.location, item.event_date].filter(Boolean).join(' ');
+  const date = listingDate(item);
+  const attributes = [
+    'data-living-card',
+    `data-kind="${kind}"`,
+    terms && `data-search="${escapeAttribute(terms)}"`,
+    `data-category="${escapeAttribute(group || '')}"`,
+    `data-tags="${escapeAttribute(item.tags.join(' '))}"`,
+    `data-published="${escapeAttribute((item.published_at || '').slice(0, 10))}"`,
+    date && date !== item.published_at && `data-updated="${date}"`
+  ].filter(Boolean).join(' ');
+  return renderLifeArticleCard(item, { attributes, media, title: item.title, summary: item.summary });
 }
 
 function renderLifeArticleCard(item, { attributes, media, title, summary, save, saveLabel, date = "" }) {
   const metadata = date ? `<time class="life-list-date" datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time><span class="life-list-category">${escapeHtml(item.category || "")}</span>` : "";
+  const label = save ? ` aria-label="${escapeAttribute(item.title)}"` : '';
   return `<article ${attributes}>
-  <a class="life-card-link" href="${escapeAttribute(item.url)}" aria-label="${escapeAttribute(item.title)}">
-    <div class="life-media">${media}</div>
+  <a class="life-card-link" href="${escapeAttribute(item.url)}"${label}>
+    ${save ? `<div class="life-media">${media}</div>` : media}
     <div class="life-card-copy">${metadata}<h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
   </a>
-  <button class="life-save" type="button" ${save} data-jcr-bookmark="${escapeAttribute(item.url)}" aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>
+  ${save ? `<button class="life-save" type="button" ${save} data-jcr-bookmark="${escapeAttribute(item.url)}" aria-pressed="false" aria-label="${escapeAttribute(saveLabel)}">☆</button>` : ''}
 </article>`;
 }
 
@@ -3209,7 +3275,7 @@ function renderEventHubCard(item) {
   // Category, location and tags are already separate data attributes; avoid
   // duplicating those terms inside data-search.
   const searchText = [item.summary, item.event_date].join(' ');
-  const media = renderCardMedia(item, 'events');
+  const media = renderCatalogueMedia(item);
   const mediaClass = media ? ' card--has-media' : '';
 
   return `<a class="jc-article-card events-hub-card${mediaClass}" href="${escapeAttribute(item.url)}" data-events-card data-title="${escapeAttribute(item.title)}" data-category="${escapeAttribute(item.category || '')}" data-location="${escapeAttribute([item.city, item.location].filter(Boolean).join(' '))}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}" data-event-date="${escapeAttribute(eventFilters.date)}" data-event-periods="${escapeAttribute(eventFilters.periods.join(' '))}" data-event-area="${escapeAttribute(eventFilters.area.join(' '))}" data-event-category="${escapeAttribute(eventFilters.category.join(' '))}" data-event-format="${escapeAttribute(eventFilters.format.join(' '))}" data-event-language="${escapeAttribute(eventFilters.language.join(' '))}" data-event-price="${escapeAttribute(eventFilters.price.join(' '))}">
@@ -3235,13 +3301,13 @@ function renderManualNewsHubCard(item) {
     ...newsFilters.area,
     ...newsFilters.type
   ].join(' ');
-  const media = renderCardMedia(item, 'events');
+  const media = renderCatalogueMedia(item);
   const mediaClass = media ? ' card--has-media' : '';
   const topic = headerNewsTopic(item);
   const label = headerNewsLabels[topic] || 'その他';
   const date = getPreferredHomeDateValue(item).slice(0, 10);
 
-  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-date="${escapeAttribute(date)}">
+  return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-published="${escapeAttribute(item.published_at || '')}" data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-date="${escapeAttribute(date)}">
 ${media ? indent(media, 2) : ''}
   <div class="news-card__badges"><span>${escapeHtml(label)}</span></div>
   <h3><a class="news-card-link" href="${escapeAttribute(item.url)}">${escapeHtml(item.title)}</a></h3>
@@ -3251,11 +3317,11 @@ ${media ? indent(media, 2) : ''}
 }
 
 function renderColumnHubCard(item) {
-  const media = renderCardMedia(item, 'events');
+  const media = renderCatalogueMedia(item);
   const mediaClass = media ? ' card--has-media' : '';
   const badges = [item.category || '暮らしの視点', item.area || item.city || 'ドイツ生活', 'J-Connectコラム'];
 
-  return `<article class="news-card manual-news-card${mediaClass}">
+  return `<article class="news-card manual-news-card${mediaClass}" data-published="${escapeAttribute(item.published_at || '')}">
 ${media ? indent(media, 2) : ''}
   <div class="news-card__badges">${badges.map((badge) => `<span>${escapeHtml(badge)}</span>`).join('')}</div>
   <h3>${escapeHtml(item.title)}</h3>

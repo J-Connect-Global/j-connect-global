@@ -108,9 +108,18 @@ function initNewsSection() {
       || state.period !== "all";
   }
 
+  const topics = window.JConnectListViews.topicFilters(search, [
+    ['Deutschlandticket', 'Deutschlandticket'], ['鉄道', 'Train'], ['税金', 'Tax'],
+    ['健康保険', 'Health insurance'], ['住宅手当', 'Wohngeld'], ['NRW', 'NRW']
+  ], resetNewsFilters);
+  const index = new Map(cards.map(card => [card, normalize([
+    card.dataset.title, card.dataset.search, card.dataset.newsCategory, card.textContent
+  ].join(' '))]));
+  function containsWords(card, words) {
+    return words.every(word => index.get(card).includes(word));
+  }
   function newsMatches(card, state) {
-    return matchesHubText(card, state.keyword)
-      && (state.category === "all" || (["admin", "transport", "economy", "politics", "community"].includes(state.category)
+    return (state.category === "all" || (["admin", "transport", "economy", "politics", "community"].includes(state.category)
         ? card.dataset.newsTopic === state.category
         : matchesToken(card.dataset.newsCategory, state.category)))
       && window.JConnectListViews.matchesPeriod(card.dataset.newsDate, state.period);
@@ -118,7 +127,13 @@ function initNewsSection() {
 
   function updateNews() {
     const state = activeFilters();
-    const filtered = cards.filter((card) => newsMatches(card, state));
+    const available = cards.filter(card => newsMatches(card, state));
+    const words = state.keyword.trim().split(/\s+/);
+    const filtered = available.filter(card => containsWords(card, words));
+    topics(term => {
+      const parts = normalize(term).split(/\s+/);
+      return available.some(card => containsWords(card, parts));
+    }, Boolean(state.keyword.trim()) || state.period !== 'all', filtered.length > 0);
 
     cards.forEach((card) => setCardVisibility(card, filtered.includes(card)));
 
@@ -344,6 +359,7 @@ function initNewsEventsToc() {
 
 function setupViewToggle(toggle, container) {
   if (!toggle || !container) return;
+  window.JConnectListViews.initializeCards(container);
   window.JConnectListViews.bind(toggle, container);
 }
 

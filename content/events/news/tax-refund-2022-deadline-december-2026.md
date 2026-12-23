@@ -18,25 +18,29 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/estg/__46.html"
   - title: "連邦司法省：租税通則法 第169条（課税の確定期間）"
     url: "https://www.gesetze-im-internet.de/ao_1977/__169.html"
+  - title: "連邦司法省：所得税法 第32b条（累進留保）"
+    url: "https://www.gesetze-im-internet.de/estg/__32b.html"
+  - title: "連邦財務省：2022年所得税ハンドブック 第9a条（給与所得者の概算控除）"
+    url: "https://ao.bundesfinanzministerium.de/esth/2022/A-Einkommensteuergesetz/II-Einkommen/4-Ueberschuss-der-Einnahmen-ueber-die-Werbungskosten/Paragraf-9a/paragraf-9a.html"
   - title: "NRW州財務行政：会社員のための税のヒント（様式N）"
     url: "https://www.finanzverwaltung.nrw.de/steuertipps-fuer-arbeitnehmerinnen-und-arbeitnehmer"
   - title: "消費者センター：確定申告は誰がいつ出すのか"
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/steuererklaerung-wer-sie-wann-beim-finanzamt-abgeben-muss-24899"
   - title: "連邦財務省：租税通則法 第170条（課税期間の時効の始まり）"
     url: "https://ao.bundesfinanzministerium.de/ao/2022/Abgabenordnung/Vierter-Teil/Dritter-Abschnitt/Erster-Unterabschnitt/II/Paragraf-170/inhalt.html"
-related_articles: ["tax-id-steuernummer-steuerklasse", "germany-january-2027-changes", "altersvorsorgedepot-2027"]
+related_articles: ["income-tax-return-germany","tax-id-steuernummer-steuerklasse","germany-january-2027-changes","altersvorsorgedepot-2027"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
 event_date: "2026-12-31 2022年分の任意の申告の期限"
-next_review: "2026-12-15"
+next_review: "2027-01-02"
 tags: ["確定申告", "税金", "還付", "ELSTER", "所得税", "会社員", "期限", "お金", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-10"
-last_verified: "2026-11-01"
+updated_at: "2026-12-21"
+last_verified: "2026-12-21"
 canonical_url: "/germany/ja/events/news/tax-refund-2022-deadline-december-2026/"
 official_url: "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022"
 image: "/assets/img/events/tax-refund-2022-deadline-december-2026.webp"
@@ -70,9 +74,9 @@ NRW州税務当局は、申告義務のない人が自分から申告する場�
 - **2023年分** — 2027年12月31日まで
 - **2022年分は今年が最後のチャンス** — 郵送によるELSTERの本人確認には最長2週間ほど。未登録なら早めに手続きを
 
-出典：NRW州財務行政、ELSTER（2026年10月29日参照）
+出典：NRW州財務行政、ELSTER（2026年12月21日確認）
 
-整理：J-Connect。NRW州財務行政とELSTERの資料に基づく（2026年11月1日参照）。
+整理：J-Connect。NRW州財務行政とELSTERの資料に基づく（2026年12月21日確認）。
 :::
 
 ![年別の税金関係の書類と電卓を使って申告する手元](/assets/images/events/tax-refund-2022-deadline-december-2026-scene-20261202.webp "AI生成の編集イメージ。年別の税金関係の書類と電卓を使って申告する手元。")
@@ -98,16 +102,18 @@ NRW州税務当局は、申告義務のない人が自分から申告する場�
 
 ## 「申告の義務がある人」は別のルール
 
-次のような人は、もともと申告の義務があることが多く、期限や遅れたときの扱いが違います（[消費者センター](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/steuererklaerung-wer-sie-wann-beim-finanzamt-abgeben-muss-24899)）。
+次のような人は、もともと申告の義務があることが多く、期限や遅れたときの扱いが違います。
+
+根拠：[所得税法第46条](https://www.gesetze-im-internet.de/estg/__46.html)、[ELSTERの2022年分手引き](https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022)
 
 - 夫婦双方が給与を受け取り、一方が税区分VまたはVIで課税された年、または税区分IVに係数（Faktor）が設定された年（その年の一部でも該当する場合を含む）
 - 同じ年に複数の雇用主から同時に給与を受け取った人
-- 給与以外の所得や、失業手当・育児手当（Elterngeld）などの所得代替給付が一定額を超えた人
+- 給与から源泉徴収されていない課税所得の合計、または失業手当・育児手当（Elterngeld）など累進留保の対象となる所得・給付の合計が、それぞれ410ユーロを超えた人
 - 税務署が給与からの天引きに特別な控除額を設定した人など、その他の法定条件に該当する人
 
 ELSTERの2022年分手引きは、夫婦双方が給与を受け取り、一方に税区分V/VIまたはIVの係数方式が適用されていた場合を、申告義務の例として挙げています。所得税法第46条第2項第3a号にも同じ条件があります。**この場合、4年間の任意申告期限を自分の提出期限として使うことはできません。** 2022年分が義務申告に当たる可能性がある人は、2026年12月31日まで待たず、該当年度の義務申告期限と未提出時の扱いを税務署または税理士に確認してください。
 
-自分がどちらに当たるか分からない場合は、税の区分の仕組みを紹介した「[ドイツの税番号と税の区分](/germany/ja/living/tax-id-steuernummer-steuerklasse/)」もあわせて確認してください。
+自分がどちらに当たるか分からない場合は、「[ドイツの確定申告入門](/germany/ja/living/income-tax-return-germany/)」と、税の区分の仕組みを紹介した「[ドイツの税番号と税の区分](/germany/ja/living/tax-id-steuernummer-steuerklasse/)」もあわせて確認してください。
 
 :::article-info
 **あなたの申告はどっち？**
@@ -117,9 +123,9 @@ ELSTERの2022年分手引きは、夫婦双方が給与を受け取り、一方�
 - **自分から出す申告（任意）** — 給与だけの会社員の多く ／ 払いすぎた税金が戻ることがある ／ 期限：4年以内（延長不可） ／ 例：年の途中で赴任・帰国した
 - **出す義務がある申告** — 税区分V/VIまたはIVの係数方式の夫婦 ／ 同時に複数の勤務先から給与 ／ 一定額を超える別収入・給付 ／ 期限や遅れたときの扱いが別
 
-出典：ELSTER、所得税法第46条、NRW州財務行政（2026年11月1日参照）
+出典：ELSTER、所得税法第46条、NRW州財務行政（2026年12月21日確認）
 
-整理：J-Connect。ELSTER、所得税法第46条、NRW州財務行政などの資料に基づく（2026年11月1日参照）。
+整理：J-Connect。ELSTER、所得税法第46条、NRW州財務行政などの資料に基づく（2026年12月21日確認）。
 :::
 
 ## 12月31日に間に合わせる手順
@@ -131,13 +137,15 @@ ELSTERの2022年分手引きは、夫婦双方が給与を受け取り、一方�
 
 2023年分の申告は2027年12月31日まで出せます。まとめて2年分を出すこともできるので、この機会に確認してみてください。
 
-## 参考情報（2026年11月1日参照）
+## 参考情報（2026年12月21日確認）
 
 - [ELSTER：2022年分の所得税申告の手引き](https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022)
 - [NRW州税務当局：任意申告の4年期限に関するFAQ](https://www.finanzamt.nrw.de/faq)
 - [NRW州税務当局：申告義務と提出期限](https://www.finanzamt.nrw.de/steuerinfos/weitere-themen/steuererklaerung/abgabepflichten-und-fristen)
 - [所得税法 第46条：給与所得者の申告義務](https://www.gesetze-im-internet.de/estg/__46.html)
+- [所得税法 第32b条：国外所得などの累進留保](https://www.gesetze-im-internet.de/estg/__32b.html)
 - [租税通則法 第169条：課税の確定期間](https://www.gesetze-im-internet.de/ao_1977/__169.html)
+- [連邦財務省：2022年所得税ハンドブック 第9a条（給与所得者の概算控除1,200ユーロ）](https://ao.bundesfinanzministerium.de/esth/2022/A-Einkommensteuergesetz/II-Einkommen/4-Ueberschuss-der-Einnahmen-ueber-die-Werbungskosten/Paragraf-9a/paragraf-9a.html)
 - [NRW州財務行政：会社員のための税のヒント](https://www.finanzverwaltung.nrw.de/steuertipps-fuer-arbeitnehmerinnen-und-arbeitnehmer)
 - [消費者センター：確定申告は誰がいつ出すのか](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/steuererklaerung-wer-sie-wann-beim-finanzamt-abgeben-muss-24899)
 - [連邦財務省：租税通則法 第170条](https://ao.bundesfinanzministerium.de/ao/2022/Abgabenordnung/Vierter-Teil/Dritter-Abschnitt/Erster-Unterabschnitt/II/Paragraf-170/inhalt.html)

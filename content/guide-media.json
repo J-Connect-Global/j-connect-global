@@ -2,7 +2,8 @@
   "/germany/ja/events/columns/german-bread-culture/": {},
   "/germany/ja/living/nrw-family-day-trips/": {},
   "/germany/ja/living/duesseldorf-weekend-trips/": {
-    "atlas": true
+    "atlas": true,
+    "googleMap": false
   },
   "/germany/ja/living/nrw-winter-scenic-day-trips/": {
     "sources": [

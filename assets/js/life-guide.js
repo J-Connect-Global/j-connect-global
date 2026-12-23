@@ -29,12 +29,29 @@
     'バイエルン': 'Bavaria', 'ハンブルク': 'Hamburg'
   };
   const displayLabel = value => english ? (labels[value] || value) : value;
+  const kinds = english
+    ? { event: 'Event', column: 'Column', guide: 'Guide' }
+    : { event: 'イベント', column: 'コラム', guide: 'ガイド' };
+  const normalize = value => value.normalize('NFKC').toLowerCase();
   const cards = Array.from(grid.children, node => {
     const link = node.querySelector('a.life-card-link');
-    const title = link.getAttribute('aria-label');
+    const title = link.getAttribute('aria-label') || link.querySelector('h3').textContent;
+    link.setAttribute('aria-label', title);
     const fields = node.dataset;
     const tags = fields.tags.split(/\s+/).filter(Boolean);
-    const text = `${title} ${node.querySelector('p').textContent} ${fields.search || ''} ${displayLabel(fields.category)} ${tags.map(displayLabel).join(' ')}`.normalize('NFKC').toLowerCase();
+    const kind = kinds[fields.kind] || kinds.guide;
+    const topic = fields.kind === 'guide' ? displayLabel(fields.category) : kind;
+    const text = normalize([title, node.querySelector('p').textContent, fields.search,
+      displayLabel(fields.category), kind, ...tags, ...tags.map(displayLabel)].join(' '));
+    const save = document.createElement('button');
+    save.type = 'button';
+    save.className = 'life-save';
+    save.dataset.livingSave = '';
+    save.dataset.jcrBookmark = link.pathname;
+    save.setAttribute('aria-pressed', 'false');
+    save.setAttribute('aria-label', english ? 'Save this article' : '記事を保存する');
+    save.textContent = '☆';
+    node.append(save);
     const date = fields.updated || fields.published;
     const time = document.createElement('time');
     time.className = 'life-list-date';
@@ -42,10 +59,19 @@
     time.textContent = date;
     const category = document.createElement('span');
     category.className = 'life-list-category';
-    category.textContent = displayLabel(fields.category);
+    category.textContent = topic;
     link.querySelector('.life-card-copy').prepend(time, category);
     return { node, category: fields.category, date, text };
   });
+  listViews.initializeCards(grid);
+  const generated = document.querySelector('[data-generated-images]');
+  generated?.closest('details').addEventListener('toggle', () => {
+    for (const image of grid.querySelectorAll('img[data-ai]')) {
+      const row = document.createElement('li');
+      row.textContent = image.alt;
+      generated.append(row);
+    }
+  }, { once: true });
   const allTopics = new Set(cards.map(card => card.category));
   const ribbonGroups = () => [...document.querySelectorAll('.header-subnav a')].flatMap(link => {
     const url = new URL(link.href);
@@ -76,18 +102,33 @@
     if (url.href !== location.href) history.replaceState(history.state, '', url);
     show();
   }
+  function reset() {
+    q.value = '';
+    period.value = 'all';
+    apply();
+  }
+  const topics = listViews.topicFilters(q, [
+    ['住民登録', 'Anmeldung'], ['賃貸', 'Renting'], ['健康保険', 'Health insurance'],
+    ['Kita', 'Kita'], ['パン', 'Bread'], ['週末', 'Weekend'], ['デュッセルドルフ', 'Düsseldorf']
+  ], reset);
   function show() {
-    const words = q.value.trim().normalize('NFKC').toLowerCase().split(/\s+/).filter(Boolean);
+    const words = normalize(q.value.trim()).split(/\s+/).filter(Boolean);
+    const available = [];
     let matched = 0;
     let total = 0;
     for (const card of cards) {
       const inCategory = !categories.length || categories.includes(card.category);
       if (inCategory) total += 1;
-      const visible = inCategory && words.every(word => card.text.includes(word))
-        && listViews.matchesPeriod(card.date, period.value);
+      const eligible = inCategory && listViews.matchesPeriod(card.date, period.value);
+      if (eligible) available.push(card.text);
+      const visible = eligible && words.every(word => card.text.includes(word));
       if (visible) matched += 1;
       card.node.hidden = !visible;
     }
+    topics(term => {
+      const parts = normalize(term).split(/\s+/);
+      return available.some(text => parts.every(part => text.includes(part)));
+    }, words.length > 0 || period.value !== 'all', matched > 0);
     status.textContent = listViews.resultCount(total, matched);
     grid.hidden = matched === 0;
     empty.hidden = matched !== 0;
@@ -99,9 +140,7 @@
   q.addEventListener('input', apply);
   period.addEventListener('change', apply);
   empty.querySelector('[data-living-reset]').addEventListener('click', () => {
-    q.value = '';
-    period.value = 'all';
-    apply();
+    reset();
     q.focus();
   });
   views.forEach(button => button.addEventListener('click', () => listViews.setPreference(button.dataset.livingView)));

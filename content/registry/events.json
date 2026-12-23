@@ -161,6 +161,7 @@
     ],
     "disclaimer_type": "event",
     "related_articles": [
+      "nrw-christmas-markets-after-christmas-2026",
       "cologne-christmas-markets-2026-guide",
       "aachen-christmas-market-2026-guide",
       "germany-christmas-markets-2026",
@@ -2790,9 +2791,13 @@
     "id": "N021",
     "content_type": "news",
     "category": "交通・車",
-    "title": "Deutschlandticketは2027年66.80ユーロへ｜DB利用者は11月30日までに確認",
-    "summary": "2027年1月から66.80ユーロ。DBの既存契約は注文日と契約者で11月30日の同意要否が変わり、全額会社負担のJobticketや学生定期券には別扱いがあります。DB以外の期限は各社の案内を確認します。",
+    "title": "Deutschlandticketは2027年66.80ユーロへ｜DB契約は12月31日まで再有効化",
+    "summary": "DBで11月30日の回答期限を逃して解約予定になったDeutschlandticketは、2026年12月31日まで再有効化できます。2027年1月以降は新規契約が必要です。",
     "official_sources": [
+      {
+        "title": "Deutsche Bahn：解約予定のDeutschlandticketを2026年12月31日まで再有効化する方法",
+        "url": "https://www.bahn.de/faq/kuendigung"
+      },
       {
         "title": "Deutsche Bahn：Deutschlandticketの契約変更FAQ（回答期限・撤回・48時間の反映）",
         "url": "https://www.bahn.de/bahnbusiness/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt"
@@ -2818,7 +2823,7 @@
     "area": "ドイツ全土",
     "location": "",
     "event_date": "2027年1月1日から新料金",
-    "next_review": "2026-11-15",
+    "next_review": "2027-01-02",
     "tags": [
       "Deutschlandticket",
       "公共交通",
@@ -2833,10 +2838,10 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-11-20",
-    "last_verified": "2026-11-20",
+    "updated_at": "2026-12-21",
+    "last_verified": "2026-12-21",
     "canonical_url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
-    "official_url": "https://www.bahn.de/bahnbusiness/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt",
+    "official_url": "https://www.bahn.de/faq/kuendigung",
     "url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
     "markdown_path": "/content/events/news/deutschlandticket-2027-price-consent.md",
     "home_visible": false,
@@ -2847,9 +2852,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-20",
-      "next_review_due": "2026-11-25"
+      "reviewed_by": "J-Connect editorial (DB official FAQs checked 2026-12-21; seller-specific deadlines not generalized)",
+      "last_reviewed_at": "2026-12-21",
+      "next_review_due": "2027-01-02"
     },
     "image": "/assets/images/living/german-regional-train-editorial-v1.webp",
     "image_alt": "地域列車のホームで公式アプリを確認する旅行者の編集イメージ",
@@ -2887,8 +2892,8 @@
       }
     ],
     "related_articles": [
-      "deutschlandticket-2027-price-consent",
       "germany-train-travel-guide",
+      "deutschlandticket-2027-price-consent",
       "cologne-antwerp-direct-ice-2026",
       "deutsche-bahn-delays-why"
     ],
@@ -3028,8 +3033,12 @@
         "url": "https://dserver.bundestag.de/brd/2026/0576-26B.pdf"
       },
       {
-        "title": "連邦議会の所得税改革法案の審議記録",
-        "url": "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787"
+        "title": "連邦官報｜EUブルーカード最低給与の告示（BAnz AT 22.12.2026 B2、12月23日確認）",
+        "url": "https://www.bundesanzeiger.de/pub/de/amtlicher-teil?0=&edition=BAnz+AT+22.12.2026&year=2026"
+      },
+      {
+        "title": "シュトゥットガルト市｜2027年のEUブルーカードの年収基準（12月23日確認）",
+        "url": "https://welcome.stuttgart.de/microsite/welcome-center/ankommen/aufenthalt/blaue-karte-eu"
       },
       {
         "title": "ドイツ鉄道のドイツチケット料金と継続手続き",
@@ -3108,7 +3117,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-21",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-20",
     "canonical_url": "/germany/ja/events/news/germany-january-2027-changes/",
     "official_url": "",
@@ -5576,9 +5585,9 @@
     ],
     "updated_at": "2026-12-19",
     "related_articles": [
+      "health-insurance-guide",
       "health-insurance-zusatzbeitrag-2027",
-      "germany-january-2027-changes",
-      "health-insurance-guide"
+      "germany-january-2027-changes"
     ],
     "city": "ドイツ全土",
     "location": "",
@@ -5724,6 +5733,7 @@
     ],
     "updated_at": "2026-12-11",
     "related_articles": [
+      "wohngeld-antrag-germany-2026",
       "germany-rent-law-reform-furnished-2026",
       "rent-apartment-germany",
       "germany-january-2027-changes",
@@ -5847,15 +5857,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect editorial (ELSTER 2022 instructions, NRW tax FAQ, EStG §§32b/46, AO §§169/170 and BMF EStH 2022 §9a checked 2026-12-21; cross-border cases retain professional-review advice)",
+      "last_reviewed_at": "2026-12-21",
+      "next_review_due": "2027-01-02"
     },
     "title": "2022年分の税金の還付申告は2026年12月31日まで｜会社員が自分から出す申告は4年が期限",
     "category": "お金・税金",
     "summary": "ドイツでは、申告の義務がない会社員でも、自分から確定申告を出せば払いすぎた所得税が戻ることがあります。この「任意の申告」は4年以内が期限で、2022年分は2026年12月31日までに税務署に届く必要があり、延長はできません。戻りやすい人の例と、間に合わせるための手順を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-11-01",
+    "last_verified": "2026-12-21",
     "tags": [
       "確定申告",
       "税金",
@@ -5867,8 +5877,9 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-21",
     "related_articles": [
+      "income-tax-return-germany",
       "tax-id-steuernummer-steuerklasse",
       "germany-january-2027-changes",
       "altersvorsorgedepot-2027"
@@ -5903,6 +5914,14 @@
         "url": "https://www.gesetze-im-internet.de/ao_1977/__169.html"
       },
       {
+        "title": "連邦司法省：所得税法 第32b条（累進留保）",
+        "url": "https://www.gesetze-im-internet.de/estg/__32b.html"
+      },
+      {
+        "title": "連邦財務省：2022年所得税ハンドブック 第9a条（給与所得者の概算控除）",
+        "url": "https://ao.bundesfinanzministerium.de/esth/2022/A-Einkommensteuergesetz/II-Einkommen/4-Ueberschuss-der-Einnahmen-ueber-die-Werbungskosten/Paragraf-9a/paragraf-9a.html"
+      },
+      {
         "title": "NRW州財務行政：会社員のための税のヒント（様式N）",
         "url": "https://www.finanzverwaltung.nrw.de/steuertipps-fuer-arbeitnehmerinnen-und-arbeitnehmer"
       },
@@ -5917,7 +5936,7 @@
     ],
     "image": "/assets/img/events/tax-refund-2022-deadline-december-2026.webp",
     "image_alt": "年末に自宅で確定申告書類を整理する人",
-    "next_review": "2026-12-15",
+    "next_review": "2027-01-02",
     "image_caption": "AI生成の編集イメージ。年末に自宅で確定申告書類を整理する人。",
     "image_credit": "J-Connect"
   },
@@ -6728,6 +6747,7 @@
       }
     ],
     "related_articles": [
+      "nrw-christmas-markets-after-christmas-2026",
       "christmas-post-germany-to-japan-2026",
       "christmas-markets-duesseldorf",
       "aachen-christmas-market-2026-guide",
@@ -6912,6 +6932,7 @@
       }
     ],
     "related_articles": [
+      "nrw-christmas-markets-after-christmas-2026",
       "aachen-day-trip",
       "cologne-christmas-markets-2026-guide",
       "christmas-markets-duesseldorf",
@@ -7218,7 +7239,7 @@
     "content_type": "event",
     "category": "遊び・スポーツ・家族",
     "title": "ボート・デュッセルドルフ2027｜冬の見本市会場に、海と湖の季節がやってくる",
-    "summary": "2027年1月23〜31日、メッセ・デュッセルドルフで開催。12歳以下は入場無料です。新しいホール配置をもとに、見たい船や水上体験に近い入口と、当日参加できるプログラムの選び方を紹介します。",
+    "summary": "2027年1月23〜31日、メッセ・デュッセルドルフで開催。12歳以下は入場無料。水上体験の無料予約は12月16日から順次開始し、Train with a Proは1月7日から。入場券、ホール配置、当日受付の体験を案内します。",
     "official_sources": [
       {
         "title": "ボート・デュッセルドルフ公式サイト",
@@ -7265,6 +7286,22 @@
         "url": "https://www.boot.de/de/Programm/probiersaus"
       },
       {
+        "title": "boot Düsseldorf｜Train with a Pro（2027年1月7日受付開始）",
+        "url": "https://www.boot.de/de/Programm/Probier_s_aus!/Surfsport/Train_with_a_Pro"
+      },
+      {
+        "title": "boot Düsseldorf｜Paddle Island・Paddle Race",
+        "url": "https://www.boot.de/de/Programm/Probier_s_aus!/Paddeln"
+      },
+      {
+        "title": "boot Düsseldorf｜Sailing School",
+        "url": "https://www.boot.de/de/Programm/Probier_s_aus!/Segeln"
+      },
+      {
+        "title": "boot Düsseldorf｜ダイビング体験の一覧",
+        "url": "https://www.boot.de/de/Programm/Probier_s_aus!/Tauchen/Probier_s_aus_Tauchen"
+      },
+      {
         "title": "www.boot.de｜公共交通と駐車場",
         "url": "https://www.boot.de/de/Besuchen/Vorbereitung/Anreise"
       },
@@ -7285,7 +7322,7 @@
     "city": "デュッセルドルフ",
     "location": "デュッセルドルフ見本市会場",
     "event_date": "2027-01-23〜2027-01-31",
-    "next_review": "2026-12-18",
+    "next_review": "2027-01-08",
     "tags": [
       "デュッセルドルフ",
       "ボート",
@@ -7298,8 +7335,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-22",
+    "last_verified": "2026-12-22",
     "canonical_url": "/germany/ja/events/boot-duesseldorf-2027-guide/",
     "official_url": "https://www.boot.de/",
     "image": "/assets/img/events/boot-duesseldorf-2027-guide.webp",
@@ -7317,9 +7354,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-18"
+      "reviewed_by": "J-Connect Global editorial (ticket, hall layout and activity booking primary sources)",
+      "last_reviewed_at": "2026-12-22",
+      "next_review_due": "2027-01-08"
     }
   },
   {
@@ -8151,15 +8188,15 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-22"
+      "reviewed_by": "J-Connect Global editorial (operators’ official hours and prices, NRW school calendar; 26 Dec closing time unconfirmed)",
+      "last_reviewed_at": "2026-12-22",
+      "next_review_due": "2026-12-24"
     },
     "title": "NRWのアイスリンク2026/27｜デュッセルドルフ・ケルン・エッセンの期間と料金",
     "category": "遊び・スポーツ・家族",
-    "summary": "3会場で12月25日に滑れるのはデュッセルドルフだけ。元日はケルンとエッセンが営業します。3会場の祝日の時間と子ども料金、家族4人の貸し靴込みの総額を比べます。",
+    "summary": "3会場で12月25日に滑れるのはデュッセルドルフだけ。2027年元日は3会場とも営業予定（デュッセルドルフは13〜19時）。祝日の営業時間、子ども料金、家族4人の貸し靴込みの総額を比べます。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-22",
     "tags": [
       "スケート",
       "家族向け",
@@ -8170,7 +8207,7 @@
       "2026年12月",
       "2027年1月"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-22",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "cologne-christmas-markets-2026-guide",
@@ -8249,7 +8286,8 @@
     "image": "/assets/img/events/nrw-ice-rinks-winter-2026-27.webp",
     "image_alt": "冬の街の屋外スケートリンクで家族が滑る様子",
     "image_caption": "AI生成の編集イメージ。実際の会場・人物を撮影したものではありません。",
-    "image_credit": "J-Connect編集部（AI生成画像）"
+    "image_credit": "J-Connect編集部（AI生成画像）",
+    "next_review": "2026-12-24"
   },
   {
     "slug": "munich-christmas-markets-2026-guide",
@@ -11154,5 +11192,296 @@
     "image_alt": "雪の枝にとまるシジュウカラ（2014年、ベルリン）",
     "image_caption": "2014年1月27日、ベルリン植物園で撮影。2027年の調査記録ではありません。",
     "image_credit": "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
+  },
+  {
+    "id": "E046",
+    "slug": "nrw-christmas-markets-after-christmas-2026",
+    "title": "クリスマス後も開くマーケット2026｜ケルン・デュッセルドルフの12月24日〜1月10日早見表",
+    "summary": "12月25日は3会場とも休み。26日はケルンが11時、デュッセルドルフが14時から。大晦日・元日の営業時間、港と旧市街の歩き方、家族4人のスケート代まで日付別に確認できます。",
+    "content_type": "event",
+    "category": "季節行事",
+    "city": "デュッセルドルフ・ケルン",
+    "location": "市中心部・ホイマルクト・チョコレート博物館前",
+    "event_date": "2026-12-24、2026-12-26〜2027-01-10",
+    "tags": [
+      "クリスマスマーケット",
+      "ケルン",
+      "デュッセルドルフ",
+      "年末年始",
+      "スケート"
+    ],
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "last_verified": "2026-12-22",
+    "next_review": "2026-12-30",
+    "canonical_url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
+    "official_url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/",
+    "related_articles": [
+      "cologne-christmas-markets-2026-guide",
+      "christmas-markets-duesseldorf",
+      "germany-silvester-fireworks-rules",
+      "nrw-christmas-opening-hours-2026"
+    ],
+    "official_sources": [
+      {
+        "title": "旧市街の会期・休業日と最寄り駅（2026年12月22日確認）",
+        "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
+      },
+      {
+        "title": "港の特別営業時間とアクセス（2026年12月22日確認）",
+        "url": "https://hafen-weihnachtsmarkt.de/de/besuch"
+      },
+      {
+        "title": "デュッセルドルフ観光局の年末営業案内（2026年12月22日確認）",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
+      },
+      {
+        "title": "ケルン大聖堂前の開催期間（2026年12月22日確認）",
+        "url": "https://www.koelnerweihnachtsmarkt.com/de/"
+      },
+      {
+        "title": "ホイマルクトの滑走時間・料金（2026年12月22日確認）",
+        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/"
+      },
+      {
+        "title": "旧市街の年末年始プログラム（2026年12月22日確認）",
+        "url": "https://www.heinzels-wintermaerchen.de/programm/"
+      }
+    ],
+    "source_type": "manual",
+    "image": "/assets/images/events/cologne-heumarkt-real-20261205.webp",
+    "image_alt": "ケルン旧市街の屋台の間を縫うホイマルクトのスケートリンク",
+    "image_caption": "ケルンのホイマルクト（2023年撮影）。",
+    "image_credit": "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0",
+    "url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
+    "markdown_path": "/content/events/nrw-christmas-markets-after-christmas-2026.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（AIによる一次資料・画像出典照合）",
+      "last_reviewed_at": "2026-12-22",
+      "next_review_due": "2026-12-30"
+    }
+  },
+  {
+    "id": "C037",
+    "slug": "german-berliner-krapfen-silvester",
+    "title": "ベルリンで「ベルリーナー」は何と呼ぶ？ ドイツの年越しドーナツ、4つの名前と中身の選び方",
+    "summary": "ドイツの大晦日に並ぶ丸い揚げ菓子。ベルリンのPfannkuchen、バイエルンのKrapfen、ケルンで同じ名前を頼むと出会う別のお菓子まで、パン屋で使える言葉と写真風イメージで紹介します。",
+    "content_type": "column",
+    "category": "季節・文化",
+    "city": "ドイツ全土",
+    "location": "",
+    "event_date": "",
+    "tags": [
+      "ベルリーナー",
+      "大晦日",
+      "ドイツのお菓子",
+      "パン屋",
+      "カーニバル"
+    ],
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "last_verified": "2026-12-22",
+    "next_review": "2027-11-15",
+    "canonical_url": "/germany/ja/events/columns/german-berliner-krapfen-silvester/",
+    "official_url": "https://www.atlas-alltagssprache.de/runde-4/f03/",
+    "related_articles": [
+      "germany-silvester-fireworks-rules",
+      "germany-bread-guide",
+      "cologne-carnival-2026-27-guide",
+      "germany-flour-types-405-550"
+    ],
+    "official_sources": [
+      {
+        "title": "ドイツ語日常語地図の地域別調査（2026年12月22日確認）",
+        "url": "https://www.atlas-alltagssprache.de/runde-4/f03/"
+      },
+      {
+        "title": "ベルリン市の言葉と食文化の解説（2026年12月22日確認）",
+        "url": "https://www.berlin.de/tourismus/berlinerisch/5078282-4528094-pfannkuchen.html"
+      },
+      {
+        "title": "ケルンのパン店 Schmitz & Nittenwilm の解説（2026年12月22日確認）",
+        "url": "https://schmitz-nittenwilm.de/die-geschichte-des-berliners/"
+      },
+      {
+        "title": "パン店 BrotHaus のクラプフェンの特徴（2026年12月22日確認）",
+        "url": "https://brot-haus.de/schmecken/backwaren/krapfen/"
+      }
+    ],
+    "source_type": "manual",
+    "image": "/assets/img/events/silvester-berliner-ai-20261222.webp",
+    "image_alt": "粉砂糖のかかった丸い揚げ菓子と赤いジャムの断面",
+    "image_caption": "大晦日の食卓に並ぶベルリーナー。（AI生成イメージ）",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/columns/german-berliner-krapfen-silvester/",
+    "markdown_path": "/content/events/columns/german-berliner-krapfen-silvester.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "editorial_column",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（AIによる一次資料・画像出典照合）",
+      "last_reviewed_at": "2026-12-22",
+      "next_review_due": "2027-11-15"
+    }
+  },
+  {
+    "id": "C038",
+    "slug": "germany-flour-types-405-550",
+    "title": "ドイツの小麦粉、薄力粉は405で強力粉は550？ 日本のレシピで迷わない選び方",
+    "summary": "いちごのショートケーキ、クッキー、食パン、うどんにはどの粉を選ぶ？ ドイツのType 405・550・1050の意味と、日本の薄力粉・強力粉との違いを、メーカーの栄養表示を例に解説します。",
+    "content_type": "column",
+    "category": "暮らし・買い物",
+    "city": "ドイツ全土",
+    "location": "",
+    "event_date": "",
+    "tags": [
+      "小麦粉",
+      "薄力粉",
+      "強力粉",
+      "お菓子作り",
+      "スーパー"
+    ],
+    "status": "published",
+    "published": true,
+    "published_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "last_verified": "2026-12-22",
+    "next_review": "2027-11-15",
+    "canonical_url": "/germany/ja/events/columns/germany-flour-types-405-550/",
+    "official_url": "https://www.mein-mehl.de/mehl/mehltypen",
+    "related_articles": [
+      "germany-bread-guide",
+      "german-bread-culture",
+      "german-berliner-krapfen-silvester",
+      "german-stollen-guide"
+    ],
+    "official_sources": [
+      {
+        "title": "ドイツ製粉業界の解説・粉の番号と用途（2026年12月22日確認）",
+        "url": "https://www.mein-mehl.de/mehl/mehltypen"
+      },
+      {
+        "title": "農林水産省・小麦粉の種類とグルテンの強さ（2026年12月22日確認）",
+        "url": "https://www.maff.go.jp/j/heya/sodan/1106/02.html"
+      },
+      {
+        "title": "Bauck Mühle・小麦粉405の用途と栄養表示（2026年12月22日確認）",
+        "url": "https://www.bauck.de/shop/weizenmehl-hell-type-405-demeter-1000-g"
+      },
+      {
+        "title": "Bauck Mühle・小麦粉550の用途と栄養表示（2026年12月22日確認）",
+        "url": "https://www.bauck.de/shop/produkte/mehle/weizenmehl/weizenmehl-hell-type-550-demeter-1000-g"
+      }
+    ],
+    "source_type": "manual",
+    "image": "/assets/img/events/weizenmehl-backen-ai-20261222.webp",
+    "image_alt": "小麦粉の入った器と卵、白パン、スポンジケーキ",
+    "image_caption": "パンとケーキで使い分けたい小麦粉。（AI生成イメージ）",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/columns/germany-flour-types-405-550/",
+    "markdown_path": "/content/events/columns/germany-flour-types-405-550.md",
+    "home_visible": false,
+    "home_order": 999,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "editorial_column",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（AIによる一次資料・画像出典照合）",
+      "last_reviewed_at": "2026-12-22",
+      "next_review_due": "2027-11-15"
+    }
+  },
+  {
+    "slug": "germany-import-prices-november-2026",
+    "id": "N047",
+    "content_type": "news",
+    "category": "経済",
+    "title": "ドイツの11月輸入物価は11.3％上昇｜輸入電力の価格は2倍超、家庭の電気代はなぜ下落？",
+    "summary": "輸入電力の価格は前年同月比132.5％上昇し、家庭向けの電気料金は3.9％下落。12月23日発表のドイツの統計を、年次精算書の計算例やクリスマスの食材の値動きから読み解きます。",
+    "official_sources": [
+      {
+        "title": "ドイツ連邦統計局｜11月の輸入・輸出物価、12月23日発表（第455号）（2026年12月23日確認）",
+        "url": "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html"
+      },
+      {
+        "title": "ドイツ連邦統計局｜11月の消費者物価、12月10日発表（第429号）（2026年12月23日確認）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+      },
+      {
+        "title": "ドイツ連邦ネットワーク庁｜電気料金の内訳、従量単価、基本料金と概算払い（2026年12月23日確認）",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
+      },
+      {
+        "title": "ドイツ連邦政府｜電力網の利用料に対する補助、12月7日付（2026年12月23日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/niedrigere-netzentgelte-2382396"
+      },
+      {
+        "title": "ダウ・ジョーンズ通信｜輸入エネルギーの動き、12月23日配信（2026年12月23日確認）",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70455727-deutsche-importpreise-mit-starkem-anstieg-im-november-015.htm"
+      }
+    ],
+    "related_articles": [
+      "electricity-internet-contracts-germany",
+      "germany-heating-ventilation-mold-guide",
+      "germany-inflation-october-2026",
+      "germany-good-fish-list-december-2026",
+      "german-christmas-supermarket-sweets",
+      "germany-import-prices-june-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "ドイツ全土",
+    "location": "",
+    "event_date": "2026年12月23日発表・11月分",
+    "next_review": "2027-01-29",
+    "tags": [
+      "ドイツ経済",
+      "輸入物価",
+      "電気代",
+      "消費者物価",
+      "家計"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-23",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
+    "canonical_url": "/germany/ja/events/news/germany-import-prices-november-2026/",
+    "official_url": "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html",
+    "image": "/assets/images/living/hamburg-burchardkai-cargo-2023.webp",
+    "image_alt": "夕暮れのハンブルク港に並ぶコンテナ船とクレーン",
+    "image_caption": "ハンブルク港のコンテナ埠頭、ブルヒャルトカイ（Burchardkai）に並ぶ貨物船。2023年の資料写真。",
+    "image_credit": "Shotbyp4ul · CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/germany-import-prices-november-2026/",
+    "markdown_path": "/content/events/news/germany-import-prices-november-2026.md",
+    "home_visible": false,
+    "home_order": 9853,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦統計局第455号・第429号、連邦ネットワーク庁、連邦政府、写真の利用条件を照合）",
+      "last_reviewed_at": "2026-12-23",
+      "next_review_due": "2027-01-29"
+    }
   }
 ]

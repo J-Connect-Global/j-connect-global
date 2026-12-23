@@ -9,7 +9,7 @@ city: "ドイツ全土"
 location: ""
 event_date: "2027年1月1日前後"
 published_at: "2026-10-21"
-updated_at: "2026-12-20"
+updated_at: "2026-12-23"
 last_verified: "2026-12-20"
 next_review: "2026-12-27"
 summary: "2027年1月からドイツで変わる制度を、在独日本人の生活に関わる項目に絞って整理。決定済みのものと、まだ法案段階のものを分けて解説します。"
@@ -37,8 +37,10 @@ official_sources:
     url: "https://recht.bund.de/bgbl/1/2026/156/VO.html"
   - title: "連邦参議院の同意決議（2026年11月20日）"
     url: "https://dserver.bundestag.de/brd/2026/0576-26B.pdf"
-  - title: "連邦議会の所得税改革法案の審議記録"
-    url: "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787"
+  - title: "連邦官報｜EUブルーカード最低給与の告示（BAnz AT 22.12.2026 B2、12月23日確認）"
+    url: "https://www.bundesanzeiger.de/pub/de/amtlicher-teil?0=&edition=BAnz+AT+22.12.2026&year=2026"
+  - title: "シュトゥットガルト市｜2027年のEUブルーカードの年収基準（12月23日確認）"
+    url: "https://welcome.stuttgart.de/microsite/welcome-center/ankommen/aufenthalt/blaue-karte-eu"
   - title: "ドイツ鉄道のドイツチケット料金と継続手続き"
     url: "https://www.bahn.de/angebot/regio/deutschland-Ticket"
   - title: "連邦労働社会省：2027年の社会保険計算値を閣議決定（2026年10月7日）"
@@ -188,7 +190,7 @@ image_url: "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
 
 ## 6. 2027年中のその他の変更
 
-- **EUブルーカードの年収の条件**：年金保険の保険料算定上限に連動して毎年変わります。12月18日公布の算定上限に法定比率を適用すると原則5万3,100ユーロ、人手が足りない職業などは4万8,108.60ユーロです（J-Connectによる計算）。2027年の連邦政府の正式告示は12月20日時点で未確認です。詳しくは[EUブルーカードのガイド](/germany/ja/living/eu-blue-card-germany/)を参照してください。
+- **EUブルーカードの年収の条件**：連邦内務省は2027年の最低給与に関する告示を12月22日付の連邦官報に掲載しました。シュトゥットガルト市の案内によると、必要な税込み年収は原則5万3,100ユーロです。対象となる人手不足職種や、学位取得から3年以内の新卒者などには4万8,108.60ユーロの基準が適用されます。職種や学位の条件もあるので、年収だけでは取得の可否は決まりません。詳しくは[EUブルーカードのガイド](/germany/ja/living/eu-blue-card-germany/)を参照してください。
 - **放送負担金（Rundfunkbeitrag）**：算定委員会（KEF）は2027年1月から月18.36ユーロを月18.64ユーロにすることを勧告していますが、実際に変わるには州の決定が必要です。最新の状況は[放送負担金のガイド](/germany/ja/living/rundfunkbeitrag-guide/)で確認してください。
 - **EU域内の現金払い上限（2027年7月10日〜）**：EUのマネーロンダリング対策規則第80条により、物品やサービスの事業取引での現金払いは、関連する複数取引の合計も含め最大10,000ユーロまでになります。加盟国はさらに低い上限を設定でき、事業として行わない個人同士の取引はこの上限の対象外です。
 - **新しい私的年金制度**：2026年5月29日公布の私的年金改革法に基づき、2027年からETFなどで運用できる国の補助付き「老後資産形成口座（Altersvorsorgedepot）」を含む新制度が始まります。商品ごとの提供開始時期は金融機関に確認してください。既存のRiester契約は継続できます。
@@ -204,6 +206,8 @@ image_url: "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
 
 ## 参考情報（初回確認：2026年10月21日／主要制度の進捗再確認：2026年12月20日）
 
+- [連邦官報｜EUブルーカード最低給与の告示（BAnz AT 22.12.2026 B2、12月23日確認）](https://www.bundesanzeiger.de/pub/de/amtlicher-teil?0=&edition=BAnz+AT+22.12.2026&year=2026)
+- [シュトゥットガルト市｜2027年のEUブルーカードの年収基準（12月23日確認）](https://welcome.stuttgart.de/microsite/welcome-center/ankommen/aufenthalt/blaue-karte-eu)
 - [連邦官報：社会保険計算値令2027（2026年I第387号）](https://www.recht.bund.de/bgbl/1/2026/387/regelungstext.pdf?__blob=publicationFile&v=1)
 - [所得税法第66条：児童手当の額](https://www.gesetze-im-internet.de/estg/__66.html)
 - [連邦議会：所得税改革法案の審議記録](https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787)

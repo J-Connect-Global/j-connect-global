@@ -22,7 +22,7 @@
   "会場: 市中心部・ホイマルクト・チョコレート博物館前": "Locations: Düsseldorf city centre, Heumarkt and the Chocolate Museum",
   "日程: 2026-12-24、2026-12-26〜2027-01-10": "Dates: 24 Dec 2026 and 26 Dec 2026–10 Jan 2027",
   "クリスマスが終わってからケルンへ行くなら、待ち合わせ場所は大聖堂前よりホイマルクトがおすすめです。大聖堂前の市は12月23日で終了しますが、旧市街のリンクの周りでは、年が明けて1月10日まで屋台の灯りがともります。日本から家族が来る日がもう決まっている方は、下の表からその日の行き先を選んでください。": "If your family arrives in Cologne after Christmas, meet at Heumarkt. The cathedral market packs up on 23 December, but the stalls around the old town ice rink stay lit until 10 January. Pick your visitors’ arrival date below to see where you can still go.",
-  "12月25日は全休。元日ならケルンの2会場へ": "All three close on Christmas Day. Two reopen in Cologne on New Year’s Day",
+  "12月25日は全休。元日ならケルンの2会場へ": "All three markets close on Christmas Day. Two are open in Cologne on New Year’s Day",
   "比較するのはデュッセルドルフ中心部、ケルン旧市街のホイマルクト（Heumarkt）、ケルンのチョコレート博物館前に立つ港の市（Hafen-Weihnachtsmarkt）の3つ。時刻はすべてドイツ現地時間です。": "This table covers Düsseldorf city centre, Heumarkt in Cologne’s old town and the harbour market outside Cologne’s Chocolate Museum. All times are local.",
   "日付": "Date",
   "デュッセルドルフ中心部": "Central Düsseldorf",
@@ -37,7 +37,6 @@
   "会期終了": "Season over",
   "1/1（金）〜3（日）": "1–3 Jan",
   "1/4（月）〜10（日）": "4–10 Jan",
-  "デュッセルドルフでは店ごとに22時まで延長できる日もあります。全員で食事をするなら表の時間内に。観覧車やリンク、博物館の営業時間は屋台と別です。": "Individual stalls in Düsseldorf can sometimes stay open until 22:00. Plan a group meal within the listed hours. The wheel, ice rinks and museum keep their own schedules.",
   "24日と26日、同じ広場でも待ち合わせは3時間ずれる": "The same square opens three hours later on Boxing Day",
   "デュッセルドルフ市庁舎前の広場に並ぶ屋台と来場者": "Stalls outside Düsseldorf town hall",
   "旧市街のマルクト広場（2014年撮影）。市庁舎を目印にすると、屋台の列を探し回らずに合流できます。": "Marktplatz in 2014. Meet at the town hall to avoid searching the rows of stalls for each other.",
@@ -126,5 +125,13 @@
   "／ 作者：Düsseldorf Tourismus ／ 利用条件：": " / Creator: Düsseldorf Tourismus / Licence: ",
   ") ／ 加工：縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載": ") / Changes: Resized and converted to WebP. Thumbnails are displayed cropped. Published under the same licence.",
   "／ 作者：Bohao Zhao ／ 利用条件：": " / Photographer: Bohao Zhao / Licence:",
-  "／ 作者：Daderot ／ 利用条件：": " / Photographer: Daderot / Licence:"
+  "／ 作者：Daderot ／ 利用条件：": " / Photographer: Daderot / Licence:",
+  "デュッセルドルフでは店ごとに22時まで延長できる日もあります。全員で食事をするなら表の時間内に。この表はマーケットの屋台の営業時間です。": "Individual stalls in Düsseldorf can sometimes stay open until 22:00. Plan a group meal within the listed hours. The table shows when market stalls are open.",
+  "デュッセルドルフの観覧車とスケートは別の営業時間": "Düsseldorf’s Ferris wheel and ice rink have their own hours",
+  "12月25日は屋台が休みでも、ブルク広場の観覧車は13〜19時、Kö on Iceのリンクは13〜18時に滑れます。この日のKö on Iceはリンクのみ営業です。翌26日は観覧車が13〜19時、リンクは13時開場。クリスマスイブはどちらも休みます。": "On 25 December, the market stalls close, but the Burgplatz Ferris wheel runs from 13:00 to 19:00 and the Kö on Ice rink opens for skating from 13:00 to 18:00. Only the rink operates at Kö on Ice that day. On 26 December the wheel runs from 13:00 to 19:00 and the rink opens at 13:00. Both close on Christmas Eve.",
+  "屋台の会期が終わった大晦日も、観覧車は11〜19時、リンクは11〜18時。元日は両方とも13〜19時です。観覧車は1月3日まで、リンクは1月10日まで。観覧車は強風で早めに閉まることがあるので、出発前に公式案内を確認してください。": "After the market season ends, the wheel still runs on New Year’s Eve from 11:00 to 19:00 and the rink opens from 11:00 to 18:00. Both are open from 13:00 to 19:00 on New Year’s Day. The wheel runs through 3 January and the rink through 10 January. Strong winds can close the wheel early, so check the operator’s notice before leaving.",
+  "ブルク広場の観覧車": "Burgplatz Ferris wheel hours",
+  "Kö on Iceのリンク": "Kö on Ice rink hours",
+  "（12月24日確認）": " (checked 24 December)",
+  "最終更新: 2026-12-24": "Last updated: 24 December 2026"
 }

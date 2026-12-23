@@ -62,6 +62,13 @@ for (const [locale, title, instructions, offlineTitle] of locales) {
       const registrations = await navigator.serviceWorker.getRegistrations();
       return registrations.some(r => r.scope.endsWith("/my/") && r.active?.state === "activated");
     })).toBe(true);
+    await expect.poll(() => page.evaluate(() => navigator.serviceWorker.controller?.scriptURL)).toContain("/my/offline.js");
+    await context.setOffline(true);
+    try {
+      await page.reload({ waitUntil: "domcontentloaded" });
+      await expect(page.getByRole("heading", { name: "My J-Connect" })).toBeVisible();
+      await expect(page.locator(".jc-pwa-install")).toBeVisible();
+    } finally { await context.setOffline(false); }
   });
 
   test(`${locale}: manual install instructions without a native prompt`, async ({ page }) => {

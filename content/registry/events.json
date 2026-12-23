@@ -11403,5 +11403,81 @@
       "last_reviewed_at": "2026-12-22",
       "next_review_due": "2027-11-15"
     }
+  },
+  {
+    "slug": "germany-import-prices-november-2026",
+    "id": "N047",
+    "content_type": "news",
+    "category": "経済",
+    "title": "ドイツの11月輸入物価は11.3％上昇｜輸入電力の価格は2倍超、家庭の電気代はなぜ下落？",
+    "summary": "輸入電力の価格は前年同月比132.5％上昇し、家庭向けの電気料金は3.9％下落。12月23日発表のドイツの統計を、年次精算書の計算例やクリスマスの食材の値動きから読み解きます。",
+    "official_sources": [
+      {
+        "title": "ドイツ連邦統計局｜11月の輸入・輸出物価、12月23日発表（第455号）（2026年12月23日確認）",
+        "url": "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html"
+      },
+      {
+        "title": "ドイツ連邦統計局｜11月の消費者物価、12月10日発表（第429号）（2026年12月23日確認）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+      },
+      {
+        "title": "ドイツ連邦ネットワーク庁｜電気料金の内訳、従量単価、基本料金と概算払い（2026年12月23日確認）",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
+      },
+      {
+        "title": "ドイツ連邦政府｜電力網の利用料に対する補助、12月7日付（2026年12月23日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/niedrigere-netzentgelte-2382396"
+      },
+      {
+        "title": "ダウ・ジョーンズ通信｜輸入エネルギーの動き、12月23日配信（2026年12月23日確認）",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70455727-deutsche-importpreise-mit-starkem-anstieg-im-november-015.htm"
+      }
+    ],
+    "related_articles": [
+      "electricity-internet-contracts-germany",
+      "germany-heating-ventilation-mold-guide",
+      "germany-inflation-october-2026",
+      "germany-good-fish-list-december-2026",
+      "german-christmas-supermarket-sweets",
+      "germany-import-prices-june-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "ドイツ全土",
+    "location": "",
+    "event_date": "2026年12月23日発表・11月分",
+    "next_review": "2027-01-29",
+    "tags": [
+      "ドイツ経済",
+      "輸入物価",
+      "電気代",
+      "消費者物価",
+      "家計"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-23",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
+    "canonical_url": "/germany/ja/events/news/germany-import-prices-november-2026/",
+    "official_url": "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html",
+    "image": "/assets/images/living/hamburg-burchardkai-cargo-2023.webp",
+    "image_alt": "夕暮れのハンブルク港に並ぶコンテナ船とクレーン",
+    "image_caption": "ハンブルク港のコンテナ埠頭、ブルヒャルトカイ（Burchardkai）に並ぶ貨物船。2023年の資料写真。",
+    "image_credit": "Shotbyp4ul · CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/germany-import-prices-november-2026/",
+    "markdown_path": "/content/events/news/germany-import-prices-november-2026.md",
+    "home_visible": false,
+    "home_order": 9853,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦統計局第455号・第429号、連邦ネットワーク庁、連邦政府、写真の利用条件を照合）",
+      "last_reviewed_at": "2026-12-23",
+      "next_review_due": "2027-01-29"
+    }
   }
 ]

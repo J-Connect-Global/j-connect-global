@@ -590,8 +590,13 @@ test('English Home preserves original public cards and the mobile menu stays wit
   for (const section of ['#homeCommunityMini', '#homeCommunityCards']) {
     const post = page.locator(`${section} a[data-post-id]`).first();
     await expect(post).not.toHaveAttribute('data-public-snapshot-item', 'community');
-    const postTitle = await post.locator('strong').innerText();
-    await expect(post.locator('img')).toHaveAttribute('alt', 'Image for ' + postTitle);
+    // The live feed may replace the first card between two Playwright reads.
+    // Inspect its title and alternative text together on the same DOM node.
+    await expect.poll(() => post.evaluate(card => {
+      const title = card.querySelector('strong')?.innerText;
+      const alt = card.querySelector('img')?.getAttribute('alt');
+      return !card.hasAttribute('data-public-snapshot-item') && !!title && alt === 'Image for ' + title;
+    })).toBe(true);
     await expect(post).toHaveAttribute('href', /\/germany\/en\/community\/posts\//);
   }
   const menu = page.locator('.site-header .header-category-trigger');

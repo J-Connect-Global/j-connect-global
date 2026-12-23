@@ -86,7 +86,9 @@ export function forms({t,panel,el,link,button},body){
 const places={port:['ケルン港','Cologne Harbour'],dom:['大聖堂前','Cathedral market'],heumarkt:['ホイマルクト','Heumarkt']};
 function todayBerlin(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(new Date());}
 export async function reports({main,base,t,el,panel,link,status}){
-  const root=panel(main.querySelector('header')||main.querySelector('h1'),t('ケルンの冬 ｜ ベビーカーで入れましたか？','Cologne in winter · Could you enter with a stroller?'),'access-reports');
+  // Keep the search, filters and list controls aligned with the jobs directory.
+  const guide=main.querySelector('.community-guide');
+  const root=panel(guide||main.lastElementChild,t('ケルンの冬 ｜ ベビーカーで入れましたか？','Cologne in winter · Could you enter with a stroller?'),'access-reports',!!guide);
   root.append(el('p',t('2026/27年冬の各会場の開催日で、過去90日以内の訪問報告を集計。読者の訪問時の経験で、公式の通行保証ではありません。','Public visits reported for scheduled market days in winter 2026/27 within the past 90 days. Individual visits do not establish current accessibility.')));
   const summary=status(root);
   root.append(link(t('ケルン港のバリアフリー案内','Official harbour access information'),'https://hafen-weihnachtsmarkt.de/de/besuch'),

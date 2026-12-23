@@ -12,22 +12,22 @@ tags: ["クリスマスマーケット","ケルン","デュッセルドルフ","
 status: "published"
 published: true
 published_at: "2026-12-22"
-updated_at: "2026-12-22"
+updated_at: "2026-12-23"
 last_verified: "2026-12-22"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/"
 official_url: "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
 related_articles: ["cologne-christmas-markets-2026-guide","christmas-markets-duesseldorf","germany-silvester-fireworks-rules","nrw-christmas-opening-hours-2026"]
 official_sources:
-  - title: "旧市街の会期・休業日と最寄り駅（2026年12月22日確認）"
+  - title: "旧市街の会期・休業日と最寄り駅（2026年12月23日確認）"
     url: "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
-  - title: "港の特別営業時間とアクセス（2026年12月22日確認）"
+  - title: "港の特別営業時間とアクセス（2026年12月23日確認）"
     url: "https://hafen-weihnachtsmarkt.de/de/besuch"
-  - title: "デュッセルドルフ観光局の年末営業案内（2026年12月22日確認）"
+  - title: "デュッセルドルフ観光局の年末営業案内（2026年12月23日確認）"
     url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
   - title: "ケルン大聖堂前の開催期間（2026年12月22日確認）"
     url: "https://www.koelnerweihnachtsmarkt.com/de/"
-  - title: "ホイマルクトの滑走時間・料金（2026年12月22日確認）"
+  - title: "ホイマルクトの滑走時間・料金（2026年12月23日確認）"
     url: "https://www.heinzels-wintermaerchen.de/eislaufen/"
   - title: "旧市街の年末年始プログラム（2026年12月22日確認）"
     url: "https://www.heinzels-wintermaerchen.de/programm/"
@@ -70,6 +70,14 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 ![市庁舎前の赤い屋台とクリスマスツリー](/assets/images/events/duesseldorf-market-gallery-01.webp "デュッセルドルフのマルクト広場（2014年撮影）。写真は過去の様子です。")
 
+**子どもと短時間なら、Heinrich-Heine-Allee駅からシャドー広場へ。** 市観光局は中心部の同駅を到着地点として案内しています。市庁舎前の木造屋台と、シャドー広場の回転木馬やケーボーゲンの灯りでは楽しみ方が違います。24日・26日は上の表の営業時刻を優先し、遊具や個々の屋台は当日の営業時間を確認してください。
+
+:::photo-gallery
+![シャドー広場のメルヘンマーケット。屋台の奥に回転木馬。](/assets/images/events/duesseldorf-maerchen-real-20261206.webp "シャドー広場のメルヘンマーケット。屋台の奥に回転木馬。")
+![ケーボーゲンのマーケット。灯りをまとった二階建ての屋台。](/assets/images/events/duesseldorf-koebogen-real-20261206.webp "ケーボーゲンのマーケット。灯りをまとった二階建ての屋台。")
+![シャドー通りのマーケット。青い屋台が続く歩行空間。](/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp "シャドー通りのマーケット。青い屋台が続く歩行空間。")
+:::
+
 マーケットで昼食が取れる日でも、そのままスーパーで夕食の材料を買えるとは限りません。特に26日と翌日の日曜をまたいで人を迎える家庭は、食料品の買い出しも別に計画しておきましょう。
 
 [NRWのスーパー・店舗の年末営業時間を確認する](/germany/ja/living/nrw-christmas-opening-hours-2026/)
@@ -84,6 +92,11 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 [ホイマルクトを地図で開く](https://www.google.com/maps/search/?api=1&query=Heumarkt%2C%20K%C3%B6ln)
 
+:::photo-gallery
+![大聖堂の尖塔が見える日中のホイマルクト（2013年撮影）。](/assets/images/events/cologne-gallery-heumarkt-daytime-rink.webp "大聖堂の尖塔が見える日中のホイマルクト（2013年撮影）。")
+![屋台とスケートリンクの位置関係が分かるホイマルクトの夜景（2025年撮影）。](/assets/images/events/cologne-gallery-heumarkt-overhead-ice-rink.webp "屋台とスケートリンクの位置関係が分かるホイマルクトの夜景（2025年撮影）。")
+:::
+
 ## 12月27日〜1月3日、午後だけで旧市街から港へ
 
 ![マラコフ塔と港の水面に映るマーケットの灯り](/assets/images/events/cologne-harbour-real-20261205.webp "港の目印はマラコフ塔。夕暮れに合わせると水面に映る光も楽しめます。")
@@ -95,6 +108,13 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 ![港マーケットの入口から見上げる観覧車](/assets/images/events/cologne-gallery-harbour-4381872.webp "観覧車を見上げる港の入口。博物館に入らず、屋外を歩くプランです。")
 
 16時ごろに港へ。川沿いの風が冷たい日は旧市街だけで切り上げても十分です。大晦日は港が20時、ホイマルクトも21時で閉まるので、カウントダウンまで屋台で過ごす計画には向きません。
+
+:::photo-gallery
+![港の屋台の先に見えるマラコフ塔（2015年撮影）。](/assets/images/events/cologne-gallery-harbour-market-and-tower.webp "港の屋台の先に見えるマラコフ塔（2015年撮影）。")
+![ライン川沿いに並ぶ屋台と大観覧車。](/assets/images/events/cologne-gallery-harbour-4381874.webp "ライン川沿いに並ぶ屋台と大観覧車。")
+:::
+
+**ベビーカーや車いすでの移動**　歩く距離を短くしたいなら、Heumarktからチョコレート博物館を結ぶ133番バスを候補にできます。主催者によるとマラコフ塔付近のトイレにはおむつ替えスペースとスロープ付きトイレがあり、観覧車の港側にもトイレがあります。車ならRheinauhafen地下駐車場の出口1.03に段差のないエレベーターがあります。年末年始のバス時刻、駐車料金、屋内施設の開館日は別途確認してください。
 
 [旧市街から港までの徒歩ルート](https://www.google.com/maps/dir/?api=1&origin=Heumarkt%2C%20K%C3%B6ln&destination=Schokoladenmuseum%20K%C3%B6ln&travelmode=walking)
 
@@ -117,6 +137,8 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 この例では家族券で11ユーロ節約できます。オンラインの前売り手数料は別です。貸し靴は欧州サイズ26〜50。12月26日以降の滑走時間は11時〜20時45分で、19時45分からは6ユーロの夜間券もあります。
 
+親の片方だけ滑るなら、ミニグループ券（大人1人＋子ども2人）€18と3人分の貸し靴€17.50、合計€35.50が目安です。滑らない家族と屋台で合流するなら、全員分の入場券を買う前に組み合わせを決めましょう。飲食代・オンライン手数料は含めていません。
+
 1月4日以降に出かけるなら、港へ移動する時間をスケートに回せます。4日は月曜日で、5〜12歳の子どもは入場5ユーロの子どもデー。誰が実際に滑るかを決めてから、家族券と個別券を比べてください。
 
 [ケルンの会場マップと行き方](/germany/ja/events/cologne-christmas-markets-2026-guide/)
@@ -125,9 +147,9 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 ## 公式情報・参考ソース
 
-- [旧市街の会期・休業日と最寄り駅（2026年12月22日確認）](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
-- [港の特別営業時間とアクセス（2026年12月22日確認）](https://hafen-weihnachtsmarkt.de/de/besuch)
-- [デュッセルドルフ観光局の年末営業案内（2026年12月22日確認）](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf)
+- [旧市街の会期・休業日と最寄り駅（2026年12月23日確認）](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
+- [港の特別営業時間とアクセス（2026年12月23日確認）](https://hafen-weihnachtsmarkt.de/de/besuch)
+- [デュッセルドルフ観光局の年末営業案内（2026年12月23日確認）](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf)
 - [ケルン大聖堂前の開催期間（2026年12月22日確認）](https://www.koelnerweihnachtsmarkt.com/de/)
-- [ホイマルクトの滑走時間・料金（2026年12月22日確認）](https://www.heinzels-wintermaerchen.de/eislaufen/)
+- [ホイマルクトの滑走時間・料金（2026年12月23日確認）](https://www.heinzels-wintermaerchen.de/eislaufen/)
 - [旧市街の年末年始プログラム（2026年12月22日確認）](https://www.heinzels-wintermaerchen.de/programm/)

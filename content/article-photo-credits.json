@@ -16031,6 +16031,58 @@
         "/assets/img/events/german-christmas-pyramid-erzgebirge.webp",
         "/assets/img/events/german-christmas-pyramid-erzgebirge-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Garni_Temple_(1).jpg",
+      "author": "Palickap",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/armenia-garni-temple-2019.webp",
+        "/assets/images/living/armenia-garni-temple-2019-480w.webp",
+        "/assets/images/living/armenia-garni-temple-2019-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Armenia.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/armenia-geghard-monastery-2014.webp",
+        "/assets/images/living/armenia-geghard-monastery-2014-480w.webp",
+        "/assets/images/living/armenia-geghard-monastery-2014-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+      "author": "Herokk",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/living/morocco-jemaa-el-fnaa-2024.webp",
+        "/assets/images/living/morocco-jemaa-el-fnaa-2024-480w.webp",
+        "/assets/images/living/morocco-jemaa-el-fnaa-2024-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud_(Fes,_Marocco).jpg",
+      "author": "Petar Milošević",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/living/morocco-bab-bou-jeloud-2024.webp",
+        "/assets/images/living/morocco-bab-bou-jeloud-2024-480w.webp",
+        "/assets/images/living/morocco-bab-bou-jeloud-2024-768w.webp"
+      ]
     }
   ]
 }

@@ -40,7 +40,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-06"
+updated_at: "2026-12-23"
 last_verified: "2026-12-06"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
@@ -134,7 +134,16 @@ image_credit: "© Florian Trykowski"
 :::market-venue-gallery
 ![市庁舎広場に集まる姉妹都市のマーケットの屋台](/assets/images/events/nuremberg-partnerstaedte-real-20261206.webp "都市名を掲げた赤白の屋台が並ぶ姉妹都市のマーケット。2023年撮影。")
 ![雪が積もったニュルンベルクの姉妹都市マーケットの入口（2010年撮影）](/assets/images/events/nuremberg-market-gallery-16.webp "雪が積もったニュルンベルクの姉妹都市マーケットの入口（2010年撮影）")
+![夜空の下に電球で浮かぶ姉妹都市マーケットの看板](/assets/images/events/nuremberg-partner-2023-001.webp "姉妹都市のマーケットの入口を示す電飾看板（2023年撮影）")
+![ぬれた石畳沿いに赤白屋根の屋台と丸い立ちテーブル](/assets/images/events/nuremberg-partner-2023-004.webp "石畳の通りに並ぶ屋台と立ちテーブル（2023年撮影）")
+![カヴァラの看板の下に明かりがともる屋台](/assets/images/events/nuremberg-partner-2023-010.webp "カヴァラの名を掲げた屋台（2023年撮影）")
+![ハルキウの看板の下に飾りや工芸品が並ぶ屋台](/assets/images/events/nuremberg-partner-2023-011.webp "ハルキウ（Charkiw）の名を掲げた屋台（2023年撮影）")
+![赤い背景に刺繍の入った白い衣服や飾りが並ぶ屋台](/assets/images/events/nuremberg-partner-2023-016.webp "衣服や装飾品が並ぶ展示（2023年撮影）")
+![赤い布と織物を掛けた屋台の奥に商品が並ぶ棚](/assets/images/events/nuremberg-partner-2023-017.webp "織物を掛けた屋台の内側（2023年撮影）")
+![サンティアゴ・デ・クーバと書かれた屋台に小物が並ぶ](/assets/images/events/nuremberg-partner-2023-021.webp "サンティアゴ・デ・クーバの名を掲げた屋台（2023年撮影）")
 :::
+
+写真の看板や品物は撮影当時の記録です。2026年の出店者や当日の品ぞろえは、下の公式案内で確認してください。
 
 ①の北、市庁舎広場にはニュルンベルクとつながりのある都市が、それぞれの食べ物や工芸品を持ち寄ります。赤白の屋根という共通の景色の中で、屋台ごとに国や地域が変わるのが面白いところ。中央広場とは違う贈り物や軽食を探すのに向いています。
 

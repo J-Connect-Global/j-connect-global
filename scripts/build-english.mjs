@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse, parseFragment, serialize } from 'parse5';
+import { pwaTranslations } from './pwa.mjs';
 import { travelAtlasTranslations } from './travel-atlases.mjs';
 import { christmasAtlasTranslations } from './christmas-atlases.mjs';
 import { headerEnglishLabels } from './header-navigation.mjs';
@@ -22,7 +23,7 @@ const filmAssets = new Map([
     ['/assets/img/brand/' + name + '.webp', '/assets/img/brand/' + name + '-en.webp'])
 ]);
 const attributes = new Set(['alt', 'title', 'aria-label', 'placeholder', 'data-label', 'data-share-title', 'data-share-text', 'data-query', 'data-learn-template']);
-const shared = { ...readCatalog('shared'), ...christmasAtlasTranslations(), ...travelAtlasTranslations() };
+const shared = { ...readCatalog('shared'), ...christmasAtlasTranslations(), ...travelAtlasTranslations(), ...pwaTranslations };
 const communityTaxonomy = readCatalog('../english-ui/community-taxonomy');
 const routes = new Set();
 const readerCatalogs = new Map();

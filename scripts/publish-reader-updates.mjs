@@ -23,11 +23,11 @@ export async function publishUpdates(site, english) {
   const dest = join(site,'assets/data/living-updates');
   await mkdir(dest,{recursive:true});
   const rows = [];
-  for (const name of ['events','living']) rows.push(...JSON.parse(await readFile(new URL('../content/registry/'+name+'.json',import.meta.url),'utf8')));
+  for (const name of ['events','living','learn-german']) rows.push(...JSON.parse(await readFile(new URL('../content/registry/'+name+'.json',import.meta.url),'utf8')));
   for (const lang of english ? ['ja','en'] : ['ja']) {
     const out = {};
     for (const row of rows) {
-      if (!row.published || row.status !== 'published' || !/^\/germany\/ja\/(?:events|living)\/[a-z0-9/-]+\/$/.test(row.url)) continue;
+      if (!row.published || row.status !== 'published' || !/^\/germany\/ja\/(?:events|living|learn-german)\/[a-z0-9/-]+\/$/.test(row.url)) continue;
       const key = row.url.slice('/germany/ja/'.length);
       let html;
       try { html = await readFile(join(site,'germany',lang,key,'index.html'),'utf8'); }

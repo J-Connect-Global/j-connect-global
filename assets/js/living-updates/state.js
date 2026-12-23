@@ -1,6 +1,6 @@
 // Only a reader's own browser sees the list of followed topics and comparison baseline.
 export const articlePath = u => u.replace(/^\/germany\/(?:ja|en)\//, '');
-export const valid = k => /^(?:events|living)\/[a-z0-9/-]+\/$/.test(k);
+export const valid = k => /^(?:events|living|learn-german)\/[a-z0-9/-]+\/$/.test(k);
 export function changes(a,b){
   if (!a || !b || a.hash === b.hash && a.title === b.title) return [];
   const changed = [0,1,2,3].filter(i=>a.parts?.[i]!==b.parts?.[i]);

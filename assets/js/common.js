@@ -221,9 +221,6 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   const edition = location.pathname.startsWith('/germany/en/') ? 'en' : location.pathname.startsWith('/germany/ja/') ? 'ja' : '';
   if (!edition) return;
-  if (/\/(?:my|events|community|community\/post|living\/(?:travel|anmeldung-guide|elterngeld-guide-germany|birth-procedures-germany)|events\/(?:[^/]*christmas[^/]*|dresden-striezelmarkt-2026-guide|news\/[^/]+))\/(?:index\.html)?$/.test(location.pathname)) {
-    import('/assets/js/living-updates/start.js').catch(() => { /* Keep the original site usable offline. */ });
-  }
   import('/assets/js/header-section-navigation.mjs').then(module => module.initializeHeaderNavigation(edition));
   if (!document.querySelector('.site-header .header-actions, [data-jc-ai-search], [data-jc-my], main .article-body')) return;
   const css = '/assets/css/jc-reader-tools.css?v=20261214-bookmarks';

@@ -73,7 +73,12 @@ for (const lang of ['ja', 'en']) {
       await expect(stop).toHaveAttribute('target', '_blank');
       expect(new URL(await stop.getAttribute('href')).searchParams.get('query')).toBe(queries[i]);
     }
-    await expect(body.locator('.article-editorial-photo-gallery')).toHaveCount(3);
+    // The lightbox upgrades the source photo-gallery class to guide-gallery.
+    const galleries = body.locator('.guide-gallery.is-gallery-ready[data-article-gallery="inline"]');
+    await expect(galleries).toHaveCount(3);
+    for (const [i, photos] of [6, 7, 8].entries()) {
+      await expect(galleries.nth(i).locator('a.article-inline-image-zoom')).toHaveCount(photos);
+    }
     await expect(body.locator('img[src*="nrw-ice-rinks-2026-27-seasons"]')).toHaveCount(1);
     expect(requests).toEqual([]);
     await assertNoHorizontalOverflow(page);

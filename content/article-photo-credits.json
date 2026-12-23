@@ -8510,6 +8510,20 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Regattabahn_am_F%C3%BChlinger_See_in_K%C3%B6ln%2C_Deutschland_%2848331288861%29.jpg",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "captured_at": "2019-06-30",
+      "files": [
+        "/assets/images/living/nrw-fuehlinger-regatta-water-2019.webp",
+        "/assets/images/living/nrw-fuehlinger-regatta-water-2019-480w.webp",
+        "/assets/images/living/nrw-fuehlinger-regatta-water-2019-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%BChlinger_See,_Naturschutzgebiet_in_K%C3%B6ln.jpg",
       "author": "Sandra W.",
       "license": "CC BY-SA 4.0",
@@ -9999,6 +10013,20 @@
         "/assets/images/living/berlin-reichstag-wall-december-1989-480w.webp"
       ],
       "source_title": "Mauer hinter Reichstag"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Hauptbahnhof_mit_Weihnachtsbeleuchtung%2C_Ausgang_Europaplatz_%282023%29.jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "captured_at": "2023-12-02",
+      "files": [
+        "/assets/images/living/berlin-hbf-europaplatz-december-2023.webp",
+        "/assets/images/living/berlin-hbf-europaplatz-december-2023-480w.webp",
+        "/assets/images/living/berlin-hbf-europaplatz-december-2023-768w.webp"
+      ]
     },
     {
       "source_name": "Wikimedia Commons",

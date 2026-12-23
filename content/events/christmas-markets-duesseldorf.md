@@ -32,7 +32,7 @@ official_sources:
     url: "https://www.visitduesseldorf.de/attraktionen/postamt-604371877a"
   - title: "デュッセルドルフ市：12月の交通規制・公共交通・P+R（2026年12月6日確認）"
     url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
-related_articles: ["cologne-christmas-markets-2026-guide", "aachen-christmas-market-2026-guide", "germany-christmas-markets-2026", "christmas-market-food-guide", "gluehwein-christmas-market-guide", "nrw-ice-rinks-winter-2026-27", "nrw-christmas-opening-hours-2026", "duesseldorf-family-trip"]
+related_articles: ["nrw-christmas-markets-after-christmas-2026","cologne-christmas-markets-2026-guide","aachen-christmas-market-2026-guide","germany-christmas-markets-2026","christmas-market-food-guide","gluehwein-christmas-market-guide","nrw-ice-rinks-winter-2026-27","nrw-christmas-opening-hours-2026","duesseldorf-family-trip"]
 city: "デュッセルドルフ"
 location: "ライン川沿い・旧市街・ケーニヒスアレー・シャドー通り周辺"
 event_date: "2026-11-19〜2026-12-30"

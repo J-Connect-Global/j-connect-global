@@ -16,7 +16,7 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/sgb_11/__55.html"
   - title: "連邦議会：介護再編法の審議経過（DIP）"
     url: "https://dip.bundestag.de/vorgang/gesetz-zur-neuordnung-der-pflegeversicherung-pflegeneuordnungsgesetz/340168"
-related_articles: ["health-insurance-zusatzbeitrag-2027", "germany-january-2027-changes", "health-insurance-guide"]
+related_articles: ["health-insurance-guide","health-insurance-zusatzbeitrag-2027","germany-january-2027-changes"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""

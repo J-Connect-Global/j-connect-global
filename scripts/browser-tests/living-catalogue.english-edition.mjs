@@ -59,3 +59,32 @@ test('NEW lasts seven Berlin calendar days from publication, independent of edit
   await page.reload();
   await expect(page.locator('[data-published="2026-12-22"][data-new]')).toHaveCount(0);
 });
+
+for (const lang of ['ja', 'en']) {
+  test(`Topic shortcuts filter and reset both catalogues without changing category (${lang})`, async ({page}) => {
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent','denied'));
+    for (const [section, term, input, card, slug] of [
+      ['living/', lang === 'ja' ? '住民登録' : 'Anmeldung', '#life-q', '[data-living-card]', 'anmeldung-guide'],
+      ['events/?news_category=transport', 'Deutschlandticket', '#newsSearch', '#newsGrid [data-news-card]', 'deutschlandticket-2027-price-consent']
+    ]) {
+      await page.goto('/germany/' + lang + '/' + section);
+      const topic = page.locator('.catalogue-topics').getByRole('button',{name:term,exact:true});
+      const visible = page.locator(card + ':visible');
+      const total = await visible.count();
+      await topic.click();
+      await expect(page.locator(input)).toHaveValue(term);
+      await expect(topic).toHaveAttribute('aria-pressed','true');
+      await expect(page.locator(card + ' a[href$="/' + slug + '/"]')).toBeVisible();
+      expect(await visible.count()).toBeLessThan(total);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize().width);
+      await page.locator('.catalogue-clear').click();
+      await expect(page.locator(input)).toHaveValue('');
+      await expect(visible).toHaveCount(total);
+      if (section.startsWith('events')) {
+        expect(new URL(page.url()).searchParams.get('news_category')).toBe('transport');
+        await page.locator(input).fill('Deutschlandticket ２０２７');
+        await expect(page.locator(card + ' a[href$="/' + slug + '/"]')).toBeVisible();
+      }
+    }
+  });
+}

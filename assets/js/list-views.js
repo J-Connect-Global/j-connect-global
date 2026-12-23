@@ -44,7 +44,47 @@
     if (event.persisted) markNew(document);
   });
 
+  // The shortcuts use exactly the same matching and results as typed queries.
+  function topicFilters(input, topics, onReset) {
+    const english = document.documentElement.lang === 'en';
+    const bar = document.createElement('div');
+    bar.className = 'catalogue-topics';
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', english ? 'Filter by topic' : 'テーマで絞り込む');
+    function add(label, action) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = label;
+      button.addEventListener('click', action);
+      bar.append(button);
+      return button;
+    }
+    const clear = add(english ? 'Clear filters' : '絞り込みを解除', () => {
+      onReset();
+      input.focus({ preventScroll: true });
+    });
+    clear.className = 'catalogue-clear';
+    const pills = topics.map(pair => {
+      const term = pair[english ? 1 : 0];
+      const button = add(term, () => {
+        input.value = input.value.trim() === term ? '' : term;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      });
+      return { button, term };
+    });
+    input.closest('.news-list-toolbar').after(bar);
+    return (matches, filtered, hasResults) => {
+      clear.hidden = !filtered || !hasResults;
+      for (const { button, term } of pills) {
+        button.hidden = !matches(term);
+        button.setAttribute('aria-pressed', String(input.value.trim() === term));
+      }
+      bar.hidden = clear.hidden && pills.every(item => item.button.hidden);
+    };
+  }
+
   window.JConnectListViews = {
+    topicFilters,
     initializeCards,
     markNew,
     normalize(mode, fallback = 'grid') {

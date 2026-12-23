@@ -1,0 +1,87 @@
+import { test, expect } from "@playwright/test";
+
+const locales = [
+  ["ja", "J-Connectをスマホに", "インストール方法", "オフラインです"],
+  ["en", "Take J-Connect with you", "How to install", "You're offline"]
+];
+
+for (const [locale, title, instructions, offlineTitle] of locales) {
+  test(`${locale}: installable portal and safe offline fallback`, async ({ page, context, request }) => {
+    const base = `/germany/${locale}/`;
+    await page.goto(base);
+    const install = page.getByRole("region", { name: title });
+    await expect(install).toBeVisible();
+    const manifestLink = page.locator('link[rel="manifest"]');
+    await expect(manifestLink).toHaveAttribute("href", base + "app.webmanifest");
+    const response = await request.get(base + "app.webmanifest");
+    expect(response.ok()).toBeTruthy();
+    const manifest = await response.json();
+    expect(manifest).toMatchObject({
+      id: "/germany/", start_url: base, scope: "/germany/", display: "standalone", lang: locale
+    });
+    for (const icon of manifest.icons) {
+      expect((await request.get(icon.src)).ok()).toBeTruthy();
+    }
+    for (const shortcut of manifest.shortcuts) {
+      expect(shortcut.url.startsWith(base)).toBeTruthy();
+      expect((await request.get(shortcut.url)).ok()).toBeTruthy();
+    }
+    await expect.poll(() => page.evaluate(async () => {
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      return registrations.some(r => r.scope.endsWith("/germany/") && r.active?.state === "activated");
+    })).toBe(true);
+    await expect.poll(() => page.evaluate(() => navigator.serviceWorker.controller?.scriptURL)).toContain("/germany/app-worker.js");
+    const cdp = await context.newCDPSession(page);
+    const info = await cdp.send("Page.getAppManifest");
+    expect(info.errors.filter(error => error.critical)).toEqual([]);
+    const eligibility = await cdp.send("Page.getInstallabilityErrors");
+    expect(eligibility.installabilityErrors).toEqual([]);
+
+    // Installation UI remains in the existing responsive content area.
+    const box = await install.boundingBox();
+    expect(box.x).toBeGreaterThanOrEqual(0);
+    expect(box.x + box.width).toBeLessThanOrEqual((await page.viewportSize()).width + 1);
+    // The browser may offer its native installation prompt. Simulate the
+    // normal manual guidance path on browsers without this event separately.
+    await page.evaluate(() => window.dispatchEvent(new Event("appinstalled")));
+    await expect(install.getByRole("status")).toBeVisible();
+
+    await context.setOffline(true);
+    try {
+      await page.reload({ waitUntil: "domcontentloaded" });
+      await expect(page.getByRole("heading", { name: offlineTitle })).toBeVisible();
+      await expect(page.getByRole("link", { name: "My J-Connect" })).toHaveAttribute("href", base + "my/");
+      expect(await page.evaluate(async () => (await caches.keys()).filter(k => k.startsWith("jc-pwa")))).toEqual([]);
+    } finally { await context.setOffline(false); }
+    await page.reload();
+    await expect(install).toBeVisible();
+    await page.goto(base + "my/");
+    await expect(page.locator('link[rel="manifest"]')).toHaveAttribute("href", base + "app.webmanifest");
+    await expect(page.getByRole("region", { name: title })).toBeVisible();
+    await expect.poll(() => page.evaluate(async () => {
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      return registrations.some(r => r.scope.endsWith("/my/") && r.active?.state === "activated");
+    })).toBe(true);
+  });
+
+  test(`${locale}: manual install instructions without a native prompt`, async ({ page }) => {
+    // Suppress the native event before the application registers its listener,
+    // so the fallback works on browsers that never expose beforeinstallprompt.
+    await page.addInitScript(() => {
+      window.addEventListener("beforeinstallprompt", event => {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+      }, { capture: true });
+    });
+    await page.goto(`/germany/${locale}/`);
+    const install = page.getByRole("region", { name: title });
+    const summary = install.locator("summary");
+    await expect(summary).toHaveText(instructions);
+    await summary.click();
+    await expect(install.locator("details")).toHaveAttribute("open", "");
+    await expect(install.getByText("Android", {exact: true})).toBeVisible();
+    await expect(install.getByText("iPhone", {exact: true})).toBeVisible();
+    await summary.click();
+    await expect(install.locator("details")).not.toHaveAttribute("open", "");
+  });
+}

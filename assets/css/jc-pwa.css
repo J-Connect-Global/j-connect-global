@@ -1,0 +1,41 @@
+.jc-pwa-install {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0 18px;
+  padding: 12px 14px;
+  border: 1px solid #d5dfef;
+  border-radius: 12px;
+  background: #f3f7ff;
+  color: #152239;
+}
+.jc-pwa-install[hidden], .jc-pwa-install p[hidden] { display: none; }
+.jc-pwa-install img { width: 44px; height: 44px; border-radius: 10px; }
+.jc-pwa-install strong, .jc-pwa-install span { display: block; }
+.jc-pwa-install strong { font-size: .95rem; line-height: 1.4; }
+.jc-pwa-install span { font-size: .82rem; line-height: 1.45; color: #465772; }
+.jc-pwa-install button {
+  min-height: 44px; max-width: 100%; padding: 8px 12px;
+  background: #092c91; color: #fff; font: inherit; font-size: .86rem;
+  font-weight: 650; border: 0; border-radius: 8px; cursor: pointer;
+}
+.jc-pwa-install button:focus-visible { outline: 2px solid #092c91; outline-offset: 3px; }
+.jc-pwa-install button:disabled { opacity: .8; cursor: default; }
+.jc-pwa-install p { grid-column: 1 / -1; margin: 0; font-size: .9rem; line-height: 1.6; }
+:root[data-theme="dark"] .jc-pwa-install { background: #172541; color: #f3f7ff; border-color: #445674; }
+:root[data-theme="dark"] .jc-pwa-install span { color: #cfdbef; }
+:root[data-theme="dark"] .jc-pwa-install button { background: #dce8ff; color: #10244f; }
+@media (max-width: 520px) {
+  .jc-pwa-install { grid-template-columns: 44px minmax(0, 1fr); gap: 8px 10px; }
+  .jc-pwa-install button { grid-column: 1 / -1; }
+}
+.jc-pwa-install [hidden] { display: none; }
+.jc-pwa-actions { display: grid; gap: 5px; }
+.jc-pwa-install details { text-align: left; font-size: .85rem; }
+.jc-pwa-install details[open] { max-width: 20rem; }
+.jc-pwa-install summary { min-height: 44px; display: list-item; padding: 11px 5px; cursor: pointer; color: #092c91; font-weight: 650; }
+.jc-pwa-install details p { margin: 6px 0; }
+:root[data-theme="dark"] .jc-pwa-install summary { color: #dce8ff; }
+@media (max-width: 520px) { .jc-pwa-actions { grid-column: 1 / -1; } }
+@media (display-mode: standalone) { .jc-pwa-install { display: none; } }

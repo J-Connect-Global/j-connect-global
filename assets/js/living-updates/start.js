@@ -38,8 +38,11 @@ const topics={
   duesseldorf:['デュッセルドルフの市政','Düsseldorf council','events/#local-fees'],
   'local-trends':['地域の料金推移','Local fee trends','events/#local-fees']
 };
-let storage={load:()=>({}),save:()=>false};
-try {storage=storeFor(localStorage,localStorage.getItem('jcr:owner')||'');} catch { /* Optional personalisation */ }
+// Pin each render/action to one account. A sign-in may finish without navigation.
+function currentStorage(){
+  try {return storeFor(localStorage,localStorage.getItem('jcr:owner')||'');}
+  catch {return {owner:null,load:()=>({}),save:()=>false};}
+}
 let catalogPromise;
 const catalog = ()=> catalogPromise ||= fetch('/assets/data/living-updates/'+lang+'.json',{cache:'no-cache'})
   .then(r=>{if(!r.ok)throw Error();return r.json();}).catch(()=>{catalogPromise=null;return null;});
@@ -53,9 +56,10 @@ async function stamp(key, index){
   if(!current)return null;
   return {...current,next:nextSeason(path,index)};
 }
-function followHandler(note){
+function followHandler(note,view){
   return async key=>{
     if(!Object.hasOwn(topics,key)&&!valid(key))return;
+    const storage=view||currentStorage();
     const state=storage.load();
     if(!state[key]?.[lang]){
       const snapshot=await stamp(key,await catalog());
@@ -74,9 +78,15 @@ async function myUpdates(){
   const suggestions=el('div',undefined,'jcu-row'), results=el('div');
   root.prepend(help);root.append(results,suggestions);
   const names=[t('日付','Dates'),t('時刻','Times'),t('金額','Prices'),t('予約・販売','Bookings'),t('本文・見出し','Text or title')];
-  let serial=0;
+  let serial=0, owner;
   async function render(){
     const n=++serial;
+    const storage=currentStorage();
+    if(storage.owner!==owner){
+      owner=storage.owner;
+      results.replaceChildren();suggestions.replaceChildren();note.replaceChildren();
+      root.parentElement.querySelector('summary').textContent=t('続報・保存記事の変更','Followed updates');
+    }
     const index=await catalog();
     if(n!==serial)return;
     if(!index){note.textContent=retry;return;}
@@ -108,7 +118,7 @@ async function myUpdates(){
     }
     for (const key of candidates.filter(k=>!keys.includes(k))) {
       const title=topics[key]?.[Number(en)]||index[key]?.title;
-      if(title)choices.append(button('+ '+title,async()=>{await followHandler(note)(key);await render();}));
+      if(title)choices.append(button('+ '+title,async()=>{await followHandler(note,storage)(key);await render();}));
     }
     if(n!==serial)return;
     results.replaceChildren(list);
@@ -124,7 +134,8 @@ async function myUpdates(){
     }
   }
   window.addEventListener('jcr-personal-changed',render);
-  window.addEventListener('storage',e=>{if(e.key?.endsWith('reader-updates-v1'))render();});
+  window.addEventListener('storage',e=>{if(!e.key||e.key==='jcr:owner'||e.key.endsWith('reader-updates-v1'))render();});
+  window.addEventListener('pageshow',e=>{if(e.persisted)render();});
   await render();
 }
 async function init(){

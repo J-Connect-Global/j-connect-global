@@ -39,6 +39,7 @@ export function storeFor(storage, owner) {
   const id = () => storage.getItem('jcr:owner') || '';
   const key = (owner ? 'jcr:user:'+owner+':' : 'jcr:guest:')+'reader-updates-v1';
   return {
+    owner,
     load(){
       try {
         if(id()!==owner) return {};

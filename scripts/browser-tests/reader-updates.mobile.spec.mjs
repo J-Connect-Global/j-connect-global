@@ -1,6 +1,29 @@
 import { expect, test } from '@playwright/test';
 import { openRoute } from './support.mjs';
 
+test('My rebinds local follows on account changes without a reload', async ({page}) => {
+  await openRoute(page, '/germany/en/my/#my-updates');
+  const my = page.locator('#my-updates');
+  const toggle = my.getByRole('button',{name:'+ Düsseldorf council',exact:true});
+  const item = my.locator('.jcu-item');
+  await toggle.click();
+  await expect(item).toHaveCount(1);
+  const switchTo = owner => page.evaluate(id=>{
+    if (id) localStorage.setItem('jcr:owner',id);
+    else localStorage.removeItem('jcr:owner');
+    window.dispatchEvent(new Event('jcr-personal-changed'));
+  },owner);
+  await switchTo('local-test');
+  await expect(item).toHaveCount(0);
+  await toggle.click();
+  await expect(item).toHaveCount(1);
+  await expect.poll(()=>page.evaluate(()=>localStorage.getItem('jcr:user:local-test:reader-updates-v1'))).toContain('duesseldorf');
+  await item.getByRole('button',{name:'Unfollow',exact:true}).click();
+  await expect(item).toHaveCount(0);
+  await switchTo('');
+  await expect(item).toHaveCount(1);
+});
+
 for (const lang of ['ja', 'en']) {
   const base = '/germany/' + lang + '/';
   const en = lang === 'en';

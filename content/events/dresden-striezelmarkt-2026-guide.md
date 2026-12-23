@@ -122,6 +122,12 @@ image_credit: "Bybbisch94"
 ![雪をまとったシュトリーツェルマルクトのグリューワインの屋台と針葉樹の飾り](/assets/images/events/dresden-striezelmarkt-real-20261206.webp "① シュトリーツェルマルクトのグリューワイン屋台。雪をまとった飾りも散策の楽しみです（2023年撮影）。")
 ![ドレスデンのアルトマルクトで灯りに包まれたツリーと屋台（2004年撮影）](/assets/images/events/dresden-market-gallery-19.webp "ドレスデンのアルトマルクトで灯りに包まれたツリーと屋台（2004年撮影）")
 ![ドレスデンのシュトリーツェルマルクトの屋台に吊り下げられたガラス飾り（2004年撮影）](/assets/images/events/dresden-market-gallery-20.webp "ドレスデンのシュトリーツェルマルクトの屋台に吊り下げられたガラス飾り（2004年撮影）")
+![青空の下に立つシュトリーツェルマルクトの巨大な木製ピラミッド（2026年撮影）](/assets/images/events/dresden-venue-1-pyramid-daylight-20261222.webp "青空の下に立つシュトリーツェルマルクトの巨大な木製ピラミッド（2026年撮影）")
+![屋根に星形の飾りを並べたアルトマルクトの屋台（2026年撮影）](/assets/images/events/dresden-venue-1-star-decorations-20261222.webp "屋根に星形の飾りを並べたアルトマルクトの屋台（2026年撮影）")
+![高い位置から見たアルトマルクトの赤い屋根と屋台の列（2026年撮影）](/assets/images/events/dresden-venue-1-altmarkt-overview-20261222.webp "高い位置から見たアルトマルクトの赤い屋根と屋台の列（2026年撮影）")
+![シュトリーツェルマルクトの名前が光る木製アーチと来場者（2026年撮影）](/assets/images/events/dresden-venue-1-illuminated-entrance-20261222.webp "シュトリーツェルマルクトの名前が光る木製アーチと来場者（2026年撮影）")
+![夜のシュトリーツェルマルクトで観覧車と屋台が灯る風景（2026年撮影）](/assets/images/events/dresden-venue-1-ferris-wheel-at-night-20261222.webp "夜のシュトリーツェルマルクトで観覧車と屋台が灯る風景（2026年撮影）")
+![ろうそく型の飾りと「Destille」の看板が目を引く夜の屋台（2026年撮影）](/assets/images/events/dresden-venue-1-destille-stall-20261222.webp "ろうそく型の飾りと「Destille」の看板が目を引く夜の屋台（2026年撮影）")
 :::
 
 **初めて・食べ比べ・工芸品探し｜滞在目安：60〜90分。** 第592回となる2026年も、アルトマルクトに200を超える屋台が集まります。最初に広場を一周し、シュトレンの販売店、実演工房、気になる木工品の位置を見てから戻ると、買い物と食事を組み合わせやすくなります。
@@ -134,7 +140,17 @@ image_credit: "Bybbisch94"
 
 ### ② ノイマルクトの市（Advent auf dem Neumarkt）：フラウエン教会と昔の市の風景 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.05128,13.74076)
 
+:::market-venue-gallery
 ![フラウエン教会を背にしたノイマルクトの屋台と星飾りのクリスマスツリー](/assets/images/events/dresden-neumarkt-real-20261206.webp "② ノイマルクトの市。教会と広場の建物を背景に、歴史を感じる屋台が並びます（2025年撮影）。")
+![木の屋台の先にフラウエン教会が見えるノイマルクトの通路（2026年撮影）](/assets/images/events/dresden-venue-2-church-and-street-20261222.webp "木の屋台の先にフラウエン教会が見えるノイマルクトの通路（2026年撮影）")
+![赤い縞模様の屋根が付いたノイマルクトの屋台（2026年撮影）](/assets/images/events/dresden-venue-2-striped-stall-20261222.webp "赤い縞模様の屋根が付いたノイマルクトの屋台（2026年撮影）")
+![彫像とツリーの向こうに屋台が見えるノイマルクト広場（2026年撮影）](/assets/images/events/dresden-venue-2-statue-and-tree-20261222.webp "彫像とツリーの向こうに屋台が見えるノイマルクト広場（2026年撮影）")
+![昼のノイマルクトで広場の建物を背に並ぶ屋台（2026年撮影）](/assets/images/events/dresden-venue-2-market-square-20261222.webp "昼のノイマルクトで広場の建物を背に並ぶ屋台（2026年撮影）")
+![フラウエン教会を見上げる通りで屋台を巡る来場者（2026年撮影）](/assets/images/events/dresden-venue-2-from-the-church-20261222.webp "フラウエン教会を見上げる通りで屋台を巡る来場者（2026年撮影）")
+![青空とツリーの下、ノイマルクトの屋台を巡る来場者（2022年撮影）](/assets/images/events/dresden-venue-2-tree-and-shoppers-20261222.webp "青空とツリーの下、ノイマルクトの屋台を巡る来場者（2022年撮影）")
+![日が暮れたノイマルクトで灯りがともるツリーと屋台（2023年撮影）](/assets/images/events/dresden-venue-2-tree-at-dusk-20261222.webp "日が暮れたノイマルクトで灯りがともるツリーと屋台（2023年撮影）")
+![暖色の照明が続く夜のノイマルクトの屋台通り（2023年撮影）](/assets/images/events/dresden-venue-2-night-market-lanes-20261222.webp "暖色の照明が続く夜のノイマルクトの屋台通り（2023年撮影）")
+:::
 
 **建築・写真・工芸品｜滞在目安：40〜60分。** フラウエン教会の目の前で、1830〜1920年ごろの市場の描写を手がかりにした屋台の景観を楽しむ会場です。現在の屋台が当時から残っているという意味ではなく、昔の市を表現したデザイン。工芸品を見ながら広場を回り、教会を背景に全景を見る時間も取ってみてください。
 
@@ -144,7 +160,17 @@ image_credit: "Bybbisch94"
 
 ### ③ 中世のクリスマス市（Adventsspektakel · Stallhof）：回廊に囲まれた手仕事の世界 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.05261,13.73893)
 
+:::market-venue-gallery
 ![夕暮れのシュタルホーフ中庭で歴史的な回廊と木組みの屋台を歩く人々](/assets/images/events/dresden-stallhof-real-20261206.webp "③ 中世のクリスマス市。城の中庭と回廊が、旧市街の広場とは違う雰囲気をつくります（2025年撮影）。")
+![青い夕空の下、シュタルホーフの回廊と木造屋台に灯る明かり（2025年撮影）](/assets/images/events/dresden-venue-3-evening-courtyard-20261222.webp "青い夕空の下、シュタルホーフの回廊と木造屋台に灯る明かり（2025年撮影）")
+![灯りのともるアーチと屋台の間を歩く夜の来場者（2025年撮影）](/assets/images/events/dresden-venue-3-lanterns-under-arches-20261222.webp "灯りのともるアーチと屋台の間を歩く夜の来場者（2025年撮影）")
+![青い旗が掲げられたシュタルホーフ中庭の屋台（2024年撮影）](/assets/images/events/dresden-venue-3-blue-banners-20261222.webp "青い旗が掲げられたシュタルホーフ中庭の屋台（2024年撮影）")
+![長い回廊沿いに屋台と来場者が続くシュタルホーフ（2024年撮影）](/assets/images/events/dresden-venue-3-long-gallery-20261222.webp "長い回廊沿いに屋台と来場者が続くシュタルホーフ（2024年撮影）")
+![ロープで囲った木桶と木組みの建物（2024年撮影）](/assets/images/events/dresden-venue-3-wooden-tub-display-20261222.webp "ロープで囲った木桶と木組みの建物（2024年撮影）")
+![飾りを付けた木造屋台が両側に並ぶシュタルホーフの通路（2024年撮影）](/assets/images/events/dresden-venue-3-lanterned-stall-lane-20261222.webp "飾りを付けた木造屋台が両側に並ぶシュタルホーフの通路（2024年撮影）")
+![屋台の間から中庭奥の建物を見渡すシュタルホーフの市（2024年撮影）](/assets/images/events/dresden-venue-3-courtyard-passage-20261222.webp "屋台の間から中庭奥の建物を見渡すシュタルホーフの市（2024年撮影）")
+![城の建物を背景にしたシュタルホーフの通路と屋台（2025年撮影）](/assets/images/events/dresden-venue-3-castle-view-20261222.webp "城の建物を背景にしたシュタルホーフの通路と屋台（2025年撮影）")
+:::
 
 **手仕事・音楽・歴史ある空間｜滞在目安：45〜60分。** 君主の行列の壁画の裏側にある、ドレスデン城の中庭が会場です。職人の実演、楽師や大道芸人の催しを、回廊のある空間で楽しめます。②から徒歩5分ほどですが、食べ歩き中心の大きな市場とは景色が変わります。
 
@@ -165,6 +191,13 @@ image_credit: "Bybbisch94"
 :::market-venue-gallery
 ![ハウプト通りに白いとんがり屋根の屋台とイルミネーションが続くアウグストゥスマルクト](/assets/images/events/dresden-augustusmarkt-real-20261206.webp "④ アウグストゥスの市。旧市街からエルベ川を渡ると、白い屋台が並ぶ北岸の市場へ（2026年撮影）。")
 ![アウグストゥス・マルクトのツリー前に集まった仮装の人々（ドレスデン、2023年）](/assets/images/events/dresden-market-gallery-43.webp "アウグストゥス・マルクトのツリー前に集まった仮装の人々（ドレスデン、2023年）")
+![アウグストゥスマルクトの屋台に並ぶミニチュアの飾り（2024年撮影）](/assets/images/events/dresden-venue-4-crafts-at-the-stall-20261222.webp "アウグストゥスマルクトの屋台に並ぶミニチュアの飾り（2024年撮影）")
+![ハウプト通りに並ぶ光のオブジェと屋台（2026年撮影）](/assets/images/events/dresden-venue-4-street-light-sculptures-20261222.webp "ハウプト通りに並ぶ光のオブジェと屋台（2026年撮影）")
+![金色のピラミッドとアウグストゥスマルクトの来場者（2026年撮影）](/assets/images/events/dresden-venue-4-festive-pyramid-20261222.webp "金色のピラミッドとアウグストゥスマルクトの来場者（2026年撮影）")
+![白いテントの奥に青いツリーが見えるハウプト通り（2026年撮影）](/assets/images/events/dresden-venue-4-blue-tree-20261222.webp "白いテントの奥に青いツリーが見えるハウプト通り（2026年撮影）")
+![白い屋台の屋根とその奥に光る観覧車（2026年撮影）](/assets/images/events/dresden-venue-4-wheel-above-tents-20261222.webp "白い屋台の屋根とその奥に光る観覧車（2026年撮影）")
+![アウグストゥスマルクトの屋台前に置かれた赤いトラバント（2026年撮影）](/assets/images/events/dresden-venue-4-red-trabant-20261222.webp "アウグストゥスマルクトの屋台前に置かれた赤いトラバント（2026年撮影）")
+![通りの上にアウグストゥスマルクトの名前が光る夜の市場（2026年撮影）](/assets/images/events/dresden-venue-4-market-sign-20261222.webp "通りの上にアウグストゥスマルクトの名前が光る夜の市場（2026年撮影）")
 :::
 
 **食べ歩き・夜景・旧市街と違う雰囲気｜滞在目安：45〜75分。** 黄金の騎士像からAlbertplatz寄りのGomondai-Platzまで、約500mのハウプト通りに広がる会場です。白いテント型の屋台と金色の灯り、青く輝くツリーが目印。ザクセンの手工芸と各国の食を組み合わせた市場で、主催者はテューリンゲンの焼きソーセージなども紹介しています。
@@ -180,6 +213,11 @@ image_credit: "Bybbisch94"
 ![プラーガー通りのヴィンターリヒターでスケートを楽しむ人とリンクのイルミネーション](/assets/images/events/dresden-winterlichter-ice-real-20261206.webp "⑤ ヴィンターリヒターのスケートリンク。屋台散策に、氷の上の体験を組み合わせられます（2023年撮影）。")
 ![プラーガー通りのヴィンターリヒター、飾りを付けた屋台（ドレスデン、2025年）](/assets/images/events/dresden-market-gallery-40.webp "プラーガー通りのヴィンターリヒター、飾りを付けた屋台（ドレスデン、2025年）")
 ![ヴィンターリヒターの屋台と光る雪だるま（ドレスデン、2025年）](/assets/images/events/dresden-market-gallery-41.webp "ヴィンターリヒターの屋台と光る雪だるま（ドレスデン、2025年）")
+![夕方のプラーガー通りに灯る屋台と観覧車（2025年撮影）](/assets/images/events/dresden-venue-5-rides-and-rooftops-20261222.webp "夕方のプラーガー通りに灯る屋台と観覧車（2025年撮影）")
+![ヴィンターリヒターの青い夕空に映える円すい形のツリー（2025年撮影）](/assets/images/events/dresden-venue-5-illuminated-tree-20261222.webp "ヴィンターリヒターの青い夕空に映える円すい形のツリー（2025年撮影）")
+![プラーガー通りに広がる色鮮やかな灯りと夜の屋台（2025年撮影）](/assets/images/events/dresden-venue-5-market-square-at-night-20261222.webp "プラーガー通りに広がる色鮮やかな灯りと夜の屋台（2025年撮影）")
+![ヴィンターリヒターへ向かうプラーガー通りの人並みと木々の灯り（2025年撮影）](/assets/images/events/dresden-venue-5-pedestrian-approach-20261222.webp "ヴィンターリヒターへ向かうプラーガー通りの人並みと木々の灯り（2025年撮影）")
+![ゴンドラが色とりどりに光るヴィンターリヒターの観覧車（2025年撮影）](/assets/images/events/dresden-venue-5-ferris-wheel-detail-20261222.webp "ゴンドラが色とりどりに光るヴィンターリヒターの観覧車（2025年撮影）")
 :::
 
 **中央駅からのアクセス・買い物・家族の体験｜滞在目安：30〜45分、スケートは別に60分以上。** 名前は「冬の灯り」ですが、照明を眺めるだけの催しではありません。ホテルBarcelóとCentrum Galerieの間に屋台が広がり、ハンドブロートなどの食べ物、観覧車、メリーゴーランド、スケートリンクを楽しめます。

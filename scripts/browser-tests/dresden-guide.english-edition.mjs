@@ -154,6 +154,14 @@ for (const edition of ['ja', 'en']) {
       expect(await figure.locator('figcaption .article-photo-credit a').count()).toBeGreaterThanOrEqual(2);
       await expect(figure.locator('figcaption')).not.toContainText(/AI生成|AI.generated/i);
       await expect(figure.locator('img')).not.toHaveAttribute('alt', '');
+      const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+      await gallery.scrollIntoViewIfNeeded();
+      await expect(gallery).toHaveClass(/is-gallery-ready/);
+      const thumbnails = gallery.locator('.cologne-gallery-previews figure');
+      const additionalPhotos = await thumbnails.count();
+      expect(additionalPhotos).toBeGreaterThanOrEqual(8);
+      await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(4);
+      await expect(gallery.locator('[data-gallery-more]')).toHaveText(`+${additionalPhotos - 3}`);
 
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
@@ -223,13 +231,13 @@ for (const edition of ['ja', 'en']) {
       expect(await article.innerText(), 'English article should contain no Japanese copy').not.toMatch(/[ぁ-ゟ゠-ヿ一-鿿]/u);
     }
 
-    // Validate every included image without constraining the number of cultural photos.
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
+    // Hidden overflow photos load at full size when opened in the lightbox.
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalHeight > 0; })).toBe(true);
     }
-    expect(await article.locator('figure > a > img').evaluateAll(images => images.every(image => {
+    expect(await article.locator('figure > a > img:not(.cologne-gallery-previews img)').evaluateAll(images => images.every(image => {
       const box = image.getBoundingClientRect();
       return box.width > 0 && box.height > 0
         && Math.abs(box.width / box.height - image.naturalWidth / image.naturalHeight) < 0.02;

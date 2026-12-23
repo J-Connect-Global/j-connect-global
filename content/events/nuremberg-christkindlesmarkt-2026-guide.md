@@ -116,9 +116,6 @@ image_credit: "© Florian Trykowski"
 ![中央広場の屋台の奥に高く見える美しの泉](/assets/images/events/nuremberg-hauptmarkt-2022-121.webp "中央広場の「美しの泉」と屋台（2022年撮影）")
 ![乾燥プラムの人形を並べた赤白屋根の屋台](/assets/images/events/nuremberg-hauptmarkt-2022-127.webp "乾燥プラムで作るツヴェッチュゲンメンレの屋台（2022年撮影）")
 ![色とりどりの小さな人形が何列にも並ぶ屋台](/assets/images/events/nuremberg-hauptmarkt-2022-091.webp "手のひらサイズの人形が並ぶ売り場（2022年撮影）")
-:::
-
-:::photo-gallery
 ![ランタンの下に吊り飾りが並ぶ屋台](/assets/images/events/nuremberg-hauptmarkt-2022-037.webp "ランタンが照らす吊り飾りの屋台（2022年撮影）")
 ![ラベルの付いた小袋が木の台の上に並ぶ屋台](/assets/images/events/nuremberg-hauptmarkt-2022-079.webp "小袋を一つずつ並べた屋台の陳列（2022年撮影）")
 ![ガラスケースに並ぶフルーツ入りのパンと飾り菓子](/assets/images/events/nuremberg-hauptmarkt-2022-103.webp "フルーツ入りのパンと馬の形の焼き菓子（2022年撮影）")
@@ -139,9 +136,6 @@ image_credit: "© Florian Trykowski"
 ![石造りの建物の前に並ぶ子どものクリスマス市の屋台](/assets/images/events/nuremberg-kinderweihnacht-2022-017.webp "屋台の後ろに歴史的な石造りの建物が見える（2022年撮影）")
 ![赤白屋根の屋台と右奥の観覧車](/assets/images/events/nuremberg-kinderweihnacht-2022-016.webp "広場の屋台の奥に見える小型の観覧車（2022年撮影）")
 ![赤白屋根の屋台が石畳の広場を囲む様子](/assets/images/events/nuremberg-kinderweihnacht-2022-021.webp "石畳の広場を囲む赤白屋根の屋台（2022年撮影）")
-:::
-
-:::photo-gallery
 ![人形や小物を照明で照らしたショーケース](/assets/images/events/nuremberg-kinderweihnacht-2022-003.webp "人形や小物を並べたショーケース（2022年撮影）")
 ![赤い内装の屋台に並ぶ色とりどりの球とサンタの飾り](/assets/images/events/nuremberg-kinderweihnacht-2022-007.webp "サンタの飾りをあしらった屋台（2022年撮影）")
 ![緑の内装を電球で照らした子どもの市の屋台](/assets/images/events/nuremberg-kinderweihnacht-2022-011.webp "緑色の内装と電球が目を引く屋台（2022年撮影）")
@@ -164,9 +158,6 @@ image_credit: "© Florian Trykowski"
 ![夜空の下に電球で浮かぶ姉妹都市マーケットの看板](/assets/images/events/nuremberg-partner-2023-001.webp "姉妹都市のマーケットの入口を示す電飾看板（2023年撮影）")
 ![ぬれた石畳沿いに赤白屋根の屋台と丸い立ちテーブル](/assets/images/events/nuremberg-partner-2023-004.webp "石畳の通りに並ぶ屋台と立ちテーブル（2023年撮影）")
 ![カヴァラの看板の下に明かりがともる屋台](/assets/images/events/nuremberg-partner-2023-010.webp "カヴァラの名を掲げた屋台（2023年撮影）")
-:::
-
-:::photo-gallery
 ![ハルキウの看板の下に飾りや工芸品が並ぶ屋台](/assets/images/events/nuremberg-partner-2023-011.webp "ハルキウ（Charkiw）の名を掲げた屋台（2023年撮影）")
 ![赤い背景に刺繍の入った白い衣服や飾りが並ぶ屋台](/assets/images/events/nuremberg-partner-2023-016.webp "衣服や装飾品が並ぶ展示（2023年撮影）")
 ![赤い布と織物を掛けた屋台の奥に商品が並ぶ棚](/assets/images/events/nuremberg-partner-2023-017.webp "織物を掛けた屋台の内側（2023年撮影）")

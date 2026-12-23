@@ -2,11 +2,17 @@ import { expect, test } from '@playwright/test';
 import { openRoute } from './support.mjs';
 
 test('My rebinds local follows on account changes without a reload', async ({page}) => {
+  await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
   await openRoute(page, '/germany/en/my/#my-updates');
   const my = page.locator('#my-updates');
   const toggle = my.getByRole('button',{name:'+ Düsseldorf council',exact:true});
   const item = my.locator('.jcu-item');
-  await toggle.click();
+  // The number of rows changes when switching account. Re-centre below the sticky header.
+  const clickVisible = async control => {
+    await control.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+    await control.click();
+  };
+  await clickVisible(toggle);
   await expect(item).toHaveCount(1);
   const switchTo = owner => page.evaluate(id=>{
     if (id) localStorage.setItem('jcr:owner',id);
@@ -15,10 +21,10 @@ test('My rebinds local follows on account changes without a reload', async ({pag
   },owner);
   await switchTo('local-test');
   await expect(item).toHaveCount(0);
-  await toggle.click();
+  await clickVisible(toggle);
   await expect(item).toHaveCount(1);
   await expect.poll(()=>page.evaluate(()=>localStorage.getItem('jcr:user:local-test:reader-updates-v1'))).toContain('duesseldorf');
-  await item.getByRole('button',{name:'Unfollow',exact:true}).click();
+  await clickVisible(item.getByRole('button',{name:'Unfollow',exact:true}));
   await expect(item).toHaveCount(0);
   await switchTo('');
   await expect(item).toHaveCount(1);

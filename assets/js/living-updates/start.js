@@ -1,4 +1,4 @@
-import {articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline, feeDifferences} from './state.js';
+import {articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline, feeDifferences, withSections, changedSections} from './state.js';
 
 const route = articlePath(location.pathname.replace(/index\.html$/,''));
 const en = document.documentElement.lang === 'en';
@@ -47,6 +47,19 @@ function currentStorage(){
 let catalogPromise;
 const catalog = ()=> catalogPromise ||= fetch('/assets/data/living-updates/'+lang+'.json',{cache:'no-cache'})
   .then(r=>{if(!r.ok)throw Error();return r.json();}).catch(()=>{catalogPromise=null;return null;});
+// One optional, language-wide resource. Never put a followed path, visit or
+// user identifier in a request. Unchanged guides need no additional download.
+let sectionsPromise;
+async function loadSections(key,snapshot){
+  if(!snapshot?.sectionRef)return snapshot;
+  const path=topics[key]?.[2]||key;
+  sectionsPromise ||= fetch('/assets/data/living-updates/'+lang+'-sections.json',{
+    cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer',
+    signal:globalThis.AbortSignal?.timeout?.(3000)
+  }).then(r=>r.ok?r.json():null).catch(()=>null);
+  const index=await sectionsPromise;
+  return withSections(snapshot,index?.[path]);
+}
 async function stamp(key, index){
   if (key==='duesseldorf'||key==='local-trends'){
     await import('./news.js');
@@ -63,7 +76,7 @@ function followHandler(note,view){
     const storage=view||currentStorage();
     const state=storage.load();
     if(!state[key]?.[lang]||visit){
-      const snapshot=await stamp(key,await catalog());
+      const snapshot=await loadSections(key,await stamp(key,await catalog()));
       if(!snapshot){note.textContent=retry;return;}
       const latest=storage.load();
       const baseline=latest[key]?.[lang]||snapshot;
@@ -140,6 +153,22 @@ async function myUpdates(){
         const label=!old?t('この言語で比較を開始できます','Start comparing this language'):diff.length?
           t('変更箇所　','Changed · ')+diff.map(i=>names[i]).join(' / '):newer?t('翌年版が公開されました','Next season’s guide is available'):t('比較開始時から変更なし','Unchanged since your last baseline');
         if(!scheduleChange||diff.length||newer)row.append(el('p',label));
+        if(diff.length && old?.sections && current.sectionRef){
+          const links=el('div');row.append(links);
+          // Show the article-level notice immediately, even offline or if
+          // the optional section list is still downloading.
+          loadSections(key,current).then(latest=>{
+            if(n!==serial || storage.owner!==currentStorage().owner)return;
+            const sections=changedSections(old,latest);
+            if(!sections.length)return;
+            links.append(el('strong',t('変更のあった節を読む','Read updated sections')));
+            for(const [id,title] of sections){
+              const entry=el('div');
+              entry.append(link(title,base+path+'#'+encodeURIComponent(id)));
+              links.append(entry);
+            }
+          });
+        }
         if(diff.includes(2)&&(key==='duesseldorf'||key==='local-trends')){
           for(const line of feeDifferences(old,current,window.JCNews.topics,en))row.append(el('p',line));
         }
@@ -158,7 +187,11 @@ async function myUpdates(){
     suggestions.replaceChildren(choices);
     if(choices.childElementCount)suggestions.prepend(el('strong',t('テーマ・ブックマークから選ぶ','Choose a topic or bookmark')));
     root.parentElement.querySelector('summary').textContent=t('続報・保存記事の変更','Followed updates')+' · '+updated+t('件の変更',' changed');
-    function save(k,value){
+    async function save(k,value){
+      if(value?.sectionRef){
+        value=await loadSections(k,value);
+        if(n!==serial)return;
+      }
       const data=storage.load();
       if(value)data[k]={...data[k],[lang]:value};else delete data[k];
       if(!storage.save(data)){note.textContent=failed;return;}

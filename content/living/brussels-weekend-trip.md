@@ -8,9 +8,9 @@ summary: "ブリュッセルを、ギルドの広場、職人街、多言語社�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-07-19"
-next_review: "2026-10-15"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/brussels-weekend-trip/"
 related_articles: ["paris-weekend-trip","london-weekend-trip","cologne-city-guide"]
 official_sources:
@@ -49,6 +49,12 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 古物市を目的にするなら二日目の順番を入れ替え、朝のうちにマロル地区へ向かってください。開催・片付けの時間は旅行日ごとに確認し、午後に訪れれば必ず市場が見られるとは考えないようにしましょう。
 
+
+### 年末のウィンターワンダーズを日程に入れるなら
+
+ブリュッセルの冬の催し「Winter Wonders」は2027年1月3日まで。2026年12月24日は屋台が12時から18時までなので、広場と屋台を見たい日は昼過ぎにグランプラスへ。そこから北西に歩き、サントカトリーヌ広場と魚市場跡の並びで食べ歩きの時間を取りましょう。遅く着く日は屋台に頼らず、宿の近くで食事を確保しておくと、初日の移動に余裕ができます。
+
+[主催者の会場案内と当日の営業時間](https://www.winterwonders.be/en)（12月24日確認）
 
 ## 中央広場は商人たちの舞台
 
@@ -97,7 +103,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## サブロンからマロルへ歩く
 
-![雨上がりのブリュッセルで、サブロンの骨董店からマロル地区へ歩く旅行者](/assets/images/living/brussels-sablon-walk-editorial-v1.webp "丘の上の工芸・美術と、坂下の庶民文化を一続きに歩く。AI生成の編集イメージ。実際の現地写真ではありません。")
+![ブリュッセルのジュ・ド・バル広場に面する赤れんがのノートルダム・イマキュレ教会](/assets/images/living/brussels-marolles-2020.webp "ジュ・ド・バル広場の教会。サブロンから坂を下って着いたとき、広場の端を見分ける目印に。2020年撮影。")
 
 サブロンの整った広場からマロルの古物市へ向かうと、数十分の徒歩で都市の社会的な表情が変わります。売られている物、店構え、建物の修復状態、人の滞在の仕方を比べると、観光名所ではない都市の層が見えます。
 

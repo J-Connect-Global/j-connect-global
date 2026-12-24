@@ -17716,6 +17716,47 @@
         "/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223.webp",
         "/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bruxelles%2C_Notre-Dame-Immacul%C3%A9e.JPG",
+      "author": "Grentidez",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/brussels-marolles-2020.webp",
+        "/assets/images/living/brussels-marolles-2020-480w.webp",
+        "/assets/images/living/brussels-marolles-2020-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pont_Neuf%2C_Paris_10_August_2019.jpg",
+      "author": "Pierre Blaché",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/paris-pont-neuf-evening-2019.webp",
+        "/assets/images/living/paris-pont-neuf-evening-2019-480w.webp",
+        "/assets/images/living/paris-pont-neuf-evening-2019-768w.webp"
+      ],
+      "captured_at": "2019-08-10"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Westminster_station_entrance_2020.jpg",
+      "author": "TheFrog001",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/london-westminster-station-2020.webp",
+        "/assets/images/living/london-westminster-station-2020-480w.webp",
+        "/assets/images/living/london-westminster-station-2020-768w.webp"
+      ],
+      "captured_at": "2020-08-08"
     }
   ]
 }

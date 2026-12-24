@@ -8,9 +8,9 @@ summary: "ロンドンを、王権、議会、帝国、公共文化、多民族�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
-next_review: "2027-03-15"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/london-weekend-trip/"
 related_articles: ["brussels-weekend-trip","paris-weekend-trip","hamburg-weekend-trip"]
 official_sources:
@@ -86,11 +86,19 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 地下鉄は巨大都市の距離感を変える
 
-![ロンドン地下鉄の改札で、同じ決済カードを使って入退場する旅行者](/assets/images/living/london-contactless-gates-editorial-v1.webp "地下鉄と近郊鉄道の網が、離れた歴史地区を一つの都市体験へ結ぶ。AI生成の編集イメージ。実際の現地写真ではありません。")
+![ロンドンのウェストミンスター駅の青い駅名標と地下へ下りる入口](/assets/images/living/london-westminster-station-2020.webp "ウェストミンスター駅の入口。橋へ向かう日は、構内で出口の地上側を確認しておくと移動がスムーズです。2020年8月撮影。")
 
 世界最古の地下鉄網は、ロンドンが地上だけでは人と物を運べなくなった十九世紀に始まりました。路線図は地理を単純化し、遠い地区を近く感じさせますが、実際の乗換には長い通路や階段があります。
 
 決済カードや対応端末で乗る場合は、入場と出場で同じ媒体を使うことが基本です。スマートフォンで入場して物理カードで出場するような混在は避け、改札が開いていても出場時にタッチします。バスは乗車時、トラムは乗る前にホームでタッチします。通常は降りるときのタッチは不要ですが、トラムでウィンブルドン駅に着いて改札を出るときは、開いていてもタッチしてください。便利さだけでなく、駅ごとの建築、古いタイル、路線の深さを見ると、交通網そのものが産業都市の歴史遺産だと分かります。
+
+### 12月25日は歩ける範囲で計画する
+
+2026年12月25日はロンドンの地下鉄・鉄道とTfLのバスが運休します。中心部に泊まる日は、宿から徒歩で戻れる範囲に絞り、ウェストミンスター橋から南岸へ渡って川沿いを散策します。暗くなる前に同じ橋へ戻れる短い行程にすると、施設が休館の日も行き先を選びやすくなります。空港から移動する人は、宿へ向かう手段と運行時刻を出発前に確認してください。
+
+12月26日以降も路線によって工事や時刻の変更があります。乗車前にTfLで往復を検索し、ウォータールー駅へ向かう場合は利用する路線と駅名を取り違えないように確認しましょう。
+
+[TfLのクリスマス・年末年始運行](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel) · [地下鉄と鉄道の運行変更](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel/christmas-tube-and-rail-changes)（12月24日確認）
 
 ## 一泊二日なら、政治と公共文化に分ける
 

@@ -540,13 +540,10 @@ for (const [relative, asset] of [
 }
 const tourismEditorialImages = [
   ['bremen-weekend-trip', 'bremen-schnoor-walk-editorial-v1'],
-  ['brussels-weekend-trip', 'brussels-sablon-walk-editorial-v1'],
   ['copenhagen-weekend-trip', 'copenhagen-christianshavn-bike-editorial-v1'],
   ['hamburg-weekend-trip', 'hamburg-harbour-ferry-editorial-v1'],
   ['krakow-weekend-trip', 'krakow-kazimierz-courtyard-editorial-v1'],
-  ['london-weekend-trip', 'london-contactless-gates-editorial-v1'],
   ['munich-weekend-trip', 'munich-isar-rest-editorial-v1'],
-  ['paris-weekend-trip', 'paris-seine-walking-break-editorial-v1'],
   ['prague-weekend-trip', 'prague-mala-strana-tram-editorial-v1'],
   ['warsaw-weekend-trip', 'warsaw-vistula-promenade-editorial-v1'],
   ['aachen-day-trip', 'aachen-printen-break-editorial-v1'],

@@ -175,5 +175,8 @@
   "機械にスマホがつながらない": "Your phone will not connect",
   "扉が開かなかった": "The door did not open",
   "買い物中に使えるひと言": "German phrases for shopping",
-  "DHLの案内を2026年12月15日に確認。最終的な受取場所と期限は、荷物ごとの最新の通知でご確認ください。": "DHL guidance checked on 15 December 2026. Use the latest notification for your parcel’s collection point and deadline."
+  "DHLの案内を2026年12月15日に確認。最終的な受取場所と期限は、荷物ごとの最新の通知でご確認ください。": "DHL guidance checked on 15 December 2026. Use the latest notification for your parcel’s collection point and deadline.",
+  "たとえば2026年12月24日にロッカーに入った荷物なら、7暦日は12月30日、9暦日は2027年1月1日が最終日の目安です。祝日でも暦日は進みます。期限は通知で確かめ、店舗や施設の敷地にあるロッカーは、現地に入れる時間も確認してください。": "If a parcel reaches the locker on 24 December 2026, the seventh calendar day is 30 December and the ninth is 1 January 2027. Public holidays count. Follow the deadline in your notification and check when you can enter the premises if the locker is inside a shop or on managed property.",
+  "不在後に預けられた荷物のうち対象のものは、保管期限の2日前まで、元の自宅住所への再配達を1回申し込めます。DHLの案内では通常、申し込みから2営業日後です。最初からロッカーを指定した荷物の受取期限を延ばす手続きではありません。": "For eligible parcels left at a locker after a failed home delivery, DHL lets you request one redelivery to the original home address up to two days before the collection deadline. DHL says it normally takes two working days from the request. This service does not extend the collection deadline for parcels originally addressed to the locker.",
+  "DHLの再配達対象・申し込み": "DHL redelivery eligibility and request form"
 }

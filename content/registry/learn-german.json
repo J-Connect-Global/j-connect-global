@@ -1309,8 +1309,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": ["電気", "インターネット", "引っ越し", "解約", "Zählerstand", "A2", "B1"],
     "home_visible": true,
     "home_order": 7,
@@ -1335,6 +1335,14 @@
       {
         "title": "Bundesnetzagentur：通信契約",
         "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html"
+      },
+      {
+        "title": "Bundesnetzagentur：電気・ガスの請求書",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/RechnungenSperrungen/Rechnungen-table.html"
+      },
+      {
+        "title": "Bundesnetzagentur：通信障害",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Stoerung/artikel.html"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1343,7 +1351,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
+      "last_reviewed_at": "2026-12-24",
       "next_review_due": "2027-02-01"
     },
     "home_phrase": {
@@ -1365,7 +1373,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-05",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-20",
     "last_verified": "2026-12-20",
     "tags": ["クリスマス", "年末年始", "あいさつ", "カード", "メール", "A1", "A2"],
     "home_visible": true,

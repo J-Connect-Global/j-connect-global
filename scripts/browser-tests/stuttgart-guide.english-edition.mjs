@@ -113,7 +113,7 @@ for (const edition of ['ja', 'en']) {
         await expect(gallery).toHaveClass(/is-gallery-ready/);
         const photos = gallery.locator('.cologne-gallery-previews figure');
         const extraCount = await photos.count();
-        expect(extraCount).toBeGreaterThanOrEqual(4);
+        expect(extraCount).toBeGreaterThanOrEqual(venue.de === 'Schlossplatz' ? 5 : 4);
         await expect(photos.filter({ visible: true })).toHaveCount(4);
         if (extraCount > 4) await expect(photos.nth(3).locator('[data-gallery-more]')).toHaveText(`+${extraCount - 3}`);
       }

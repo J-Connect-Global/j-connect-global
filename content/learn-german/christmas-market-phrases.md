@@ -8,7 +8,7 @@ summary: "クリスマスマーケットで使えるドイツ語をA1〜B1向け
 status: "published"
 published: true
 published_at: "2026-12-06"
-updated_at: "2026-12-06"
+updated_at: "2026-12-24"
 last_verified: "2026-12-06"
 next_review: "2027-11-01"
 tags: ["クリスマスマーケット","グリューワイン","Pfand","屋台グルメ","買い物","A1","A2","B1"]
@@ -18,7 +18,7 @@ image_alt: "ミュンヘンのクリスマスマーケットで木のカウン�
 image_caption: "ミュンヘンのクリスマスマーケットのグリューワイン。2024年撮影。"
 image_credit: "Bastian Riccardi / Pexels"
 related_articles: ["cafe-restaurant-phrases","christmas-new-year-greetings","travel-german-phrases","shopping-phrases"]
-official_sources: [{"title":"ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"},{"title":"ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/"},{"title":"Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）","url":"https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html"},{"title":"Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）","url":"https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit"}]
+official_sources: [{"title":"ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月24日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"},{"title":"ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/"},{"title":"Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）","url":"https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html"},{"title":"Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）","url":"https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit"}]
 image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 ---
 
@@ -42,6 +42,8 @@ image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 - `Eine Portion Reibekuchen, bitte.` ライベクーヘンを1人前お願いします。
 - `Ist hier noch frei?` ここは空いていますか？
 - `Könnten Sie das bitte wiederholen?` もう一度言っていただけますか？
+
+**注文前の注意：** Ohne Schuss は追加のお酒なしという意味で、alkoholfrei（ノンアルコール）とは異なります。Pfand は飲み物代に含まれるか、返却時に何が必要かを確認しましょう。
 
 ## 会場に着いたら：案内板・営業時間・列
 
@@ -70,6 +72,35 @@ image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 - `Wir gehören zusammen.` 私たちは一緒です。
 - `Dürfen wir uns hier dazustellen?` ここに一緒に立ってもいいですか？
 - `Wo findet das Konzert statt?` コンサートはどこで行われますか？
+
+### 12月24日から年末：営業時間の看板を読む
+
+クリスマスイブ（Heiligabend）、12月25・26日（Weihnachtsfeiertage）、大晦日（Silvester）は日付ごとの案内を確認しましょう。会場が営業していても、目当ての屋台・乗り物が同じ時間に営業するとは限りません。次の看板は読み方のための架空例で、実際の市場の営業日時ではありません。
+
+| 看板のドイツ語 | 読み方・意味 |
+| --- | --- |
+| `Am 24.12. nur bis 14 Uhr geöffnet` | 12月24日は14時までの短縮営業。 |
+| `Am 25. und 26.12. geschlossen` | 12月25日と26日は休業。 |
+| `Ab dem 27.12. wieder geöffnet` | 12月27日から営業再開。 |
+| `Bis einschließlich 30.12. geöffnet` | 12月30日を含めて、その日まで営業。 |
+| `Öffnungszeiten einzelner Stände können abweichen` | 個別の屋台で営業時間が異なる場合があります。 |
+
+**聞き取れないときは、日付と時刻を復唱する**
+
+| 確認したいこと | そのまま使える一言 | 日本語 |
+| --- | --- | --- |
+| 会場の営業 | `Hat der Markt am 26. Dezember geöffnet?` | マーケットは12月26日に営業していますか？ |
+| 屋台の営業 | `Hat dieser Stand morgen auch geöffnet?` | この屋台も明日は営業していますか？ |
+| 閉場か再開か | `Ist der Markt bis zum 27. Dezember geöffnet oder erst ab dem 27. Dezember?` | 市場は12月27日まで営業ですか、それとも27日からですか？ |
+| 時刻の復唱 | `Also am 24. Dezember nur bis 14 Uhr, richtig?` | つまり12月24日は14時までですね？ |
+
+A2練習：上の看板の ab と bis einschließlich を見比べ、開始日と最終日を口に出しましょう。答えが分からない場合は、次のように聞き返します。
+
+- `Können Sie mir die Öffnungszeiten für diesen Tag zeigen?` この日の営業時間を見せていただけますか？
+
+実際の予定を決めるときは、目当ての会場の主催者情報を確認してください。
+
+- [クリスマス後も楽しめるNRWのマーケット案内](/germany/ja/events/nrw-christmas-markets-after-christmas-2026/)
 
 ## 飲み物の注文：Glühwein・Punsch・mit Schuss
 
@@ -136,8 +167,20 @@ Mit Schuss? は、ラム酒やアマレットなどを追加するか尋ねる�
 
 Pfand はカップなどを返したときに返金される預かり金です。飲み物の代金とは別に請求されることがあり、返却場所や目印となるトークンは屋台によって異なります。ケルン大聖堂前の市場では主催者がカップの返却と記念品としての持ち帰りを案内していますが、ほかの会場でも同じルールとは限りません。持ち帰る前に許可を確認しましょう。
 
+![鉱夫の絵が入ったグリューワインのカップが木の台に2つ並ぶ](/assets/images/events/christmas-atlas/annaberg-gluehwein-cups.webp "アンナベルク＝ブーフホルツのクリスマスマーケットのグリューワイン。2015年撮影。カップの実物例であり、現在の預かり金額や返却ルールを示すものではありません。")
+
 :::article-info
-計算例：飲み物5 €、カップのPfand 3 €という架空の設定なら、最初に8 €を払い、カップを条件どおり返却すると3 €が戻り、飲み物にかかった金額は5 €です。2人分なら最初に16 €、2個とも返却すると6 €が戻る計算です。実際の価格を示すものではありません。
+**支払いと返金の早見表**
+
+架空の学習例：飲み物1杯5 €、預かり金はカップ1個3 €。返却条件を満たした場合の計算で、実際の価格ではありません。
+
+| 場面 | 最初に払う | 返却時に戻る | 差し引きの負担 |
+| --- | --- | --- | --- |
+| 1杯・カップ1個を返却 | 8 € | 3 € | 5 € |
+| 2杯・カップ2個とも返却 | 16 € | 6 € | 10 € |
+| 2杯・カップ1個だけ返却 | 16 € | 3 € | 13 € |
+
+返却しないカップの扱いは、持ち帰る前に屋台の許可を確認してください。
 
 :::
 
@@ -487,7 +530,7 @@ Pfand を払っただけでカップを購入したことにはなりません�
 
 ## 参考資料・確認日
 
-- [ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）](https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/)
+- [ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月24日確認）](https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/)
 - [ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）](https://www.koelnerweihnachtsmarkt.com/de/)
 - [Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）](https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html)
 - [Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）](https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit)

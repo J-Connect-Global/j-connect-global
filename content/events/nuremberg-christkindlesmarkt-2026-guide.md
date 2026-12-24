@@ -18,7 +18,7 @@ official_sources:
     url: "https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt"
   - title: "観光局：地域産品の市の営業時間（2026年12月6日確認）"
     url: "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/"
-  - title: "フォイヤーツァンゲンボウレ：主催者の2026年営業案内（2026年12月6日確認）"
+  - title: "フォイヤーツァンゲンボウレ：主催者の2026年営業案内（2026年12月24日確認）"
     url: "https://www.nuernberger-feuerzangenbowle.de/"
   - title: "観光局：2026年公式プログラム・会場案内（2026年12月6日確認）"
     url: "https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf"
@@ -40,7 +40,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-06"
+updated_at: "2026-12-23"
 last_verified: "2026-12-06"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
@@ -113,7 +113,16 @@ image_credit: "© Florian Trykowski"
 :::market-venue-gallery
 ![中央広場の市に並ぶレープクーヘンの屋台](/assets/images/events/nuremberg-hauptmarkt-real-20261206.webp "中央広場の市で、丸いレープクーヘンや飾り菓子が並ぶ屋台。2023年撮影。")
 ![ニュルンベルク中央広場で聖母教会に面して並ぶ屋台の屋根（2005年撮影）](/assets/images/events/nuremberg-market-gallery-15.webp "ニュルンベルク中央広場で聖母教会に面して並ぶ屋台の屋根（2005年撮影）")
+![中央広場の屋台の奥に高く見える美しの泉](/assets/images/events/nuremberg-hauptmarkt-2022-121.webp "中央広場の「美しの泉」と屋台（2022年撮影）")
+![乾燥プラムの人形を並べた赤白屋根の屋台](/assets/images/events/nuremberg-hauptmarkt-2022-127.webp "乾燥プラムで作るツヴェッチュゲンメンレの屋台（2022年撮影）")
+![色とりどりの小さな人形が何列にも並ぶ屋台](/assets/images/events/nuremberg-hauptmarkt-2022-091.webp "手のひらサイズの人形が並ぶ売り場（2022年撮影）")
+![ランタンの下に吊り飾りが並ぶ屋台](/assets/images/events/nuremberg-hauptmarkt-2022-037.webp "ランタンが照らす吊り飾りの屋台（2022年撮影）")
+![ラベルの付いた小袋が木の台の上に並ぶ屋台](/assets/images/events/nuremberg-hauptmarkt-2022-079.webp "小袋を一つずつ並べた屋台の陳列（2022年撮影）")
+![ガラスケースに並ぶフルーツ入りのパンと飾り菓子](/assets/images/events/nuremberg-hauptmarkt-2022-103.webp "フルーツ入りのパンと馬の形の焼き菓子（2022年撮影）")
+![赤い内装の屋台に並ぶ金色や青のクリスマス飾り](/assets/images/events/nuremberg-hauptmarkt-2022-109.webp "金色の飾りが並ぶ屋台（2022年撮影）")
 :::
+
+広場の位置をつかむ目印は、屋台の上に見える「美しの泉」と東側の聖母教会。ギャラリーは過去の会場の記録で、屋台の品ぞろえは年や日によって変わります。
 
 まず訪れたいのは、聖母教会を正面に赤白の屋根が連なる中央広場です。木の屋台が続く列を歩き、レープクーヘン、ガラスの飾り、金色の天使を見比べるのが楽しみ。昼は細かな手仕事、夕方以降は屋台と教会の灯りに目が向きます。
 
@@ -121,7 +130,19 @@ image_credit: "© Florian Trykowski"
 
 ### ② 子どものクリスマス市（Hans-Sachs-Platz） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.45361,11.08006)
 
+:::market-venue-gallery
 ![ハンス・ザックス広場の子どものクリスマス市と回転木馬](/assets/images/events/nuremberg-kinderweihnacht-real-20261206.webp "白い馬と華やかな装飾が目を引く、子どもの市の回転木馬。2022年撮影。")
+![子どものクリスマス市の電飾看板が架かる石畳の通り](/assets/images/events/nuremberg-kinderweihnacht-2022-023.webp "会場側から見た入口の電飾看板（2022年撮影）")
+![石造りの建物の前に並ぶ子どものクリスマス市の屋台](/assets/images/events/nuremberg-kinderweihnacht-2022-017.webp "屋台の後ろに歴史的な石造りの建物が見える（2022年撮影）")
+![赤白屋根の屋台と右奥の観覧車](/assets/images/events/nuremberg-kinderweihnacht-2022-016.webp "広場の屋台の奥に見える小型の観覧車（2022年撮影）")
+![赤白屋根の屋台が石畳の広場を囲む様子](/assets/images/events/nuremberg-kinderweihnacht-2022-021.webp "石畳の広場を囲む赤白屋根の屋台（2022年撮影）")
+![人形や小物を照明で照らしたショーケース](/assets/images/events/nuremberg-kinderweihnacht-2022-003.webp "人形や小物を並べたショーケース（2022年撮影）")
+![赤い内装の屋台に並ぶ色とりどりの球とサンタの飾り](/assets/images/events/nuremberg-kinderweihnacht-2022-007.webp "サンタの飾りをあしらった屋台（2022年撮影）")
+![緑の内装を電球で照らした子どもの市の屋台](/assets/images/events/nuremberg-kinderweihnacht-2022-011.webp "緑色の内装と電球が目を引く屋台（2022年撮影）")
+![夜の子どものクリスマス市で回転木馬の屋根が光る様子](/assets/images/events/nuremberg-kinderweihnacht-2015-013.webp "夜に光る回転木馬の屋根（2015年撮影）")
+:::
+
+写真は2015年と2022年の記録です。2026年の乗り物や体験屋台は、以下の公式案内で確認できます。
 
 ①から東へ歩くと、回転木馬や小さな列車、手作り体験の屋台が集まります。買い物の合間に子どもが参加できる場所を探すなら、ここを旅の中心に。ろうそく作り、焼き菓子作りなどは[体験屋台の案内](https://www.christkindlesmarkt.de/fuer-kinder/mitmachbuden-fur-kleine-handwerker-und-hobbykunstler-1.3224776)で内容と参加方法を確認できます。
 
@@ -134,7 +155,16 @@ image_credit: "© Florian Trykowski"
 :::market-venue-gallery
 ![市庁舎広場に集まる姉妹都市のマーケットの屋台](/assets/images/events/nuremberg-partnerstaedte-real-20261206.webp "都市名を掲げた赤白の屋台が並ぶ姉妹都市のマーケット。2023年撮影。")
 ![雪が積もったニュルンベルクの姉妹都市マーケットの入口（2010年撮影）](/assets/images/events/nuremberg-market-gallery-16.webp "雪が積もったニュルンベルクの姉妹都市マーケットの入口（2010年撮影）")
+![夜空の下に電球で浮かぶ姉妹都市マーケットの看板](/assets/images/events/nuremberg-partner-2023-001.webp "姉妹都市のマーケットの入口を示す電飾看板（2023年撮影）")
+![ぬれた石畳沿いに赤白屋根の屋台と丸い立ちテーブル](/assets/images/events/nuremberg-partner-2023-004.webp "石畳の通りに並ぶ屋台と立ちテーブル（2023年撮影）")
+![カヴァラの看板の下に明かりがともる屋台](/assets/images/events/nuremberg-partner-2023-010.webp "カヴァラの名を掲げた屋台（2023年撮影）")
+![ハルキウの看板の下に飾りや工芸品が並ぶ屋台](/assets/images/events/nuremberg-partner-2023-011.webp "ハルキウ（Charkiw）の名を掲げた屋台（2023年撮影）")
+![赤い背景に刺繍の入った白い衣服や飾りが並ぶ屋台](/assets/images/events/nuremberg-partner-2023-016.webp "衣服や装飾品が並ぶ展示（2023年撮影）")
+![赤い布と織物を掛けた屋台の奥に商品が並ぶ棚](/assets/images/events/nuremberg-partner-2023-017.webp "織物を掛けた屋台の内側（2023年撮影）")
+![サンティアゴ・デ・クーバと書かれた屋台に小物が並ぶ](/assets/images/events/nuremberg-partner-2023-021.webp "サンティアゴ・デ・クーバの名を掲げた屋台（2023年撮影）")
 :::
+
+写真の看板や品物は撮影当時の記録です。2026年の出店者や当日の品ぞろえは、下の公式案内で確認してください。
 
 ①の北、市庁舎広場にはニュルンベルクとつながりのある都市が、それぞれの食べ物や工芸品を持ち寄ります。赤白の屋根という共通の景色の中で、屋台ごとに国や地域が変わるのが面白いところ。中央広場とは違う贈り物や軽食を探すのに向いています。
 
@@ -261,10 +291,12 @@ image_credit: "© Florian Trykowski"
 | 日付 | ①中央広場 | ②子どもの市 | ③姉妹都市・④地域産品 | ⑤フォイヤーツァンゲンボウレ |
 | --- | --- | --- | --- | --- |
 | 12月24日 | 10:00〜14:00、最終日 | 10:00〜14:00 | 終了済み | 10:00〜16:00 |
-| 12月25日 | 終了済み | 休業 | 終了済み | 15:00〜23:00 |
-| 12月26日 | 終了済み | 11:00〜20:00 | 終了済み | 15:00〜23:00 |
+| 12月25日 | 終了済み | 休業 | 終了済み | 11:00〜23:00 |
+| 12月26日 | 終了済み | 11:00〜20:00 | 終了済み | 11:00〜23:00 |
 | 12月27〜30日 | 終了済み | 11:00〜20:00、30日が最終日 | 終了済み | 11:00〜21:00 |
 | 12月31日 | 終了済み | 終了済み | 終了済み | 18:00から、終了時刻は固定せず案内 |
+
+12月25・26日の⑤は主催者が11:00〜23:00と案内しています。[主催者の営業時間（12月24日確認）](https://www.nuernberger-feuerzangenbowle.de/)
 
 ⑤の12月31日は主催者が「Open End」としています。翌年1月に通常営業するという意味ではなく、**2027年1月の継続開催は案内されていません**。当日の変更や特別な参加条件は[主催者サイト](https://www.nuernberger-feuerzangenbowle.de/)で確認してください。
 
@@ -287,7 +319,7 @@ image_credit: "© Florian Trykowski"
 
 ### 12月25日でもメインの市を見られる？
 
-①は12月24日14時で終了し、③④は23日で終了します。②は25日休業、26日から再開。25日に営業する掲載会場は⑤で、15:00〜23:00です。中央広場のクリスマスマーケット全体が続くわけではありません。
+①は12月24日14時で終了し、③④は23日で終了します。②は25日休業、26日から再開。25日に営業する掲載会場は⑤で、11:00〜23:00です。中央広場のクリスマスマーケット全体が続くわけではありません。
 
 ### 子どもの市は予約が必要？
 
@@ -307,7 +339,7 @@ image_credit: "© Florian Trykowski"
 
 ### 12月24日以降も市場は開いている？
 
-12月25日は⑤が15:00〜23:00。②は休業し、26日から30日まで11:00〜20:00です。⑤は大晦日18時から営業します。
+12月25日は⑤が11:00〜23:00。②は休業し、26日から30日まで11:00〜20:00です。⑤は大晦日18時から営業します。
 
 ### 子ども連れなら、どの会場がよい？
 

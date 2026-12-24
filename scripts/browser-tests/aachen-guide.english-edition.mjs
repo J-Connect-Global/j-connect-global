@@ -136,9 +136,13 @@ for (const edition of ['ja', 'en']) {
       const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
       await gallery.scrollIntoViewIfNeeded();
       await expect(gallery).toHaveClass(/is-gallery-ready/);
-      const additionalPhotos = [3, 6, 1][index];
-      await expect(gallery.locator('.cologne-gallery-previews figure')).toHaveCount(additionalPhotos);
-      await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(Math.min(4, additionalPhotos));
+      const thumbnails = gallery.locator('.cologne-gallery-previews figure');
+      const additionalPhotos = await thumbnails.count();
+      expect(additionalPhotos).toBeGreaterThanOrEqual([5, 9, 1][index]);
+      await expect(thumbnails.filter({ visible: true })).toHaveCount(Math.min(4, additionalPhotos));
+      if (additionalPhotos > 4) {
+        await expect(thumbnails.nth(3).locator('[data-gallery-more]')).toHaveText(`+${additionalPhotos - 3}`);
+      }
       const link = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(link).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
       const destination = new URL(await link.getAttribute('href'));

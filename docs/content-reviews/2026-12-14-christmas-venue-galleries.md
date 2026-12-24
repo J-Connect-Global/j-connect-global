@@ -1,5 +1,91 @@
 # クリスマスマーケット会場ギャラリーの素材確認
 
+## 2026年12月24日の追加調査・デュッセルドルフのメルヘンマーケット
+
+④シャドー広場の市場に2022年12月6日の開催写真を1枚追加。星形の灯りの下にクリスマス飾りが並ぶ屋台の正面が写る。撮影者の同日の写真と、2022年の出店資料、屋根を縁取る電飾と背景の建物を照合した。撮影者は Charles (usf1fan2)、CC BY 2.0。縮小・WebP変換後も帰属を表示する。フリンガー通りの別候補は開店前の屋台が閉まった状態、シャドー通りの候補は会場看板が主題のため採用しなかった。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| デュッセルドルフ ④ メルヘン | 1 | 4 | 4 |
+
+[Flickrの原典](https://www.flickr.com/photos/charles79/52576450211/)・[同じ日のナッツ屋台](https://www.flickr.com/photos/charles79/52575993262/)・[2022年の主催者案内](https://www.visitduesseldorf.de/_Resources/Persistent/75863d1a662f28e636d7923b2de8c03b2b07f290/Weihnachten_2022_Kinderprogramm_Online.pdf)
+
+## 2026年12月24日の追加調査・デュッセルドルフのシャドー広場
+
+デュッセルドルフ④に、2023年11月24日にKürschnerが撮影した屋台の写真1枚を追加した。白い童話の切り絵と屋根全体を縁取る照明は、シャドー広場のメルヘンマーケットの装飾として主催者の案内に記載がある。2022年12月6日に同広場で撮影された別の屋台の屋根とも照合した。同じ撮影者の別写真は商品の近接写真や赤い屋台で、掲載会場を特定できないため選外。原典はCC0。
+
+さらに、Kai Damm-Jonasが2021年11月28日に同じ広場で撮影した2枚を追加した。白や青の灯りがともる飲み物屋台と、メリーゴーラウンドが写る夕景を選んだ。原典の会場説明、背景の建物、配布元が公開する撮影日時のメタデータを照合。原典のUnsplash Licenseに従い、縦横比を保った縮小・WebP変換を行い、写真ごとに作者、原典、利用条件を表示する。残り1枚は開催会場と再掲載条件を確認できる別カットが未確定。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| デュッセルドルフ ④ メルヘン | 1 | 7 | 1 |
+
+[Commonsの原典](https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Weihnachtsmarkt_2023_(03).JPG)・[主催者の会場説明](https://www.d-live.de/en/events/special-events/christmas-market/site-plan)・[2023年の会場図](https://www.visitduesseldorf.de/_Resources/Persistent/3430b24eced7698758539ce6f2bbea6d47157459/Weihnachten_2023_Faltplan_315x500_Online.pdf)
+
+[2021年の飲み物屋台](https://unsplash.com/photos/a-group-of-people-standing-around-a-christmas-market-d4iop8FaZgg)・[夕暮れのメリーゴーラウンド](https://unsplash.com/photos/a-crowd-of-people-standing-around-a-christmas-market-EhJJ34GJJkk)・[利用条件](https://unsplash.com/license)
+
+## 2026年12月24日の追加調査・デュッセルドルフのケーボーゲン
+
+⑤ケーボーゲンの市場に2024年12月30日の開催写真を1枚追加。トナカイを飾った飲み物屋台「Düsseltreff」と来場者が写る。撮影者はKürschner、原典はCC0。看板の店名と背景の池を照合し、2024年の記録ではケーボーゲンとランドスクローネの間に出店していたことを確認。運営者が翌年以降に屋台の場所を変更する場合があるため、キャプションに2024年を明記した。場所や撮影年・利用条件が確認できる別写真を引き続き調査する。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| デュッセルドルフ ⑤ ケーボーゲン | 1 | 1 | 7 |
+
+[Commonsの原典](https://commons.wikimedia.org/wiki/File:D%C3%BCsseltreff,_Weihnachtsmarkt_D%C3%BCsseldorf,_Dezember_2024.jpg)・[2024年の屋台の位置を記録した記事](https://www.duesseldorf-entdecken.de/bratapfel-likoer-schmeckt-wie-gedeckter-apfelkuchen/)・[観光局の出店案内](https://www.visitduesseldorf.de/attraktionen/fellerhoffs-duesseltreff-c3e8b140ea)
+
+## 2026年12月24日の追加調査・デュッセルドルフ旧市街
+
+③旧市街マーケットに2001年12月23日の開催写真を2枚追加。市庁舎のあるマルクト広場の屋台入口と、フリンガー通りのクリスマスピラミッドを、原典の会場分類とデュッセルドルフ観光局の当該会場資料で照合した。撮影年を各写真に表示。撮影者の別カットは、場所が現在の③に含まれるか確定できない写真、屋台が写っていないボルカー通りの写真を見送った。残る3枚は、現会場内で撮影され利用条件が確認できる別の写真を調査する。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| デュッセルドルフ ③ 市庁舎前・フリンガー通り | 1 | 5 | 3 |
+
+撮影者 Rainer Driesen、CC BY-SA 3.0。縮小・WebP変換後も同ライセンスで掲載。[マルクト広場の原典](https://commons.wikimedia.org/wiki/File:Duesseldorf_christmas_fair_01.jpg)・[フリンガー通りの原典](https://commons.wikimedia.org/wiki/File:Duesseldorf_christmas_fair_04.jpg)・[観光局資料](https://www.visitduesseldorf.de/files/epaper/Kerstmarkt/)
+
+## 2026年12月24日の追加調査・トールウッド冬祭り
+
+ミュンヘン⑤に会場実写を8枚追加し、既存の代表写真と合わせて9枚になった。夜の会場全景、屋台通り、陶器、星形・惑星形の灯り、雪景色を日英の同じギャラリーで公開する。開催地は冬祭りのテレージエンヴィーゼ。2019・2022・2024・2025年は公式配布ページのキャプション、2023年の雪景色はキャプションとオリジナルの撮影日時の両方を照合した。ほぼ同じ角度の俯瞰と、配布ページで撮影年を特定できない照明写真は選外。代表写真は別の作者が地上から撮影した既存のCC0写真を維持した。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| ミュンヘン ⑤ トールウッド冬祭り | 1 | 8 | 0 |
+
+主催者の写真は告知・編集報道用で、著作権表示が指定されている。記事中に各写真の作者を表示し、縦横比を保つ縮小とWebP変換を行った。広告などへの転用には別途許諾が必要。原典、撮影者、二次利用条件は[写真クレジット台帳](../../content/article-photo-credits.json)に記録した。[主催者の冬祭り写真と利用条件](https://www.tollwood.de/presse/impressionen-winterfestivals/)・[工芸市の写真と利用条件](https://www.tollwood.de/presse/pressefotos-tollwood-marktderideen/)
+
+## 2026年12月24日の追加調査
+
+ミュンヘン14枚、シュトゥットガルト2枚を追加した。ミュンヘンは素材ごとのCommons原典、撮影年、作者、CC条件を照合。シュトゥットガルトは公式配布写真の対象会場と2022年12月14日の撮影日を照合した。出典指定は in.Stuttgart / Thomas Niedermüller。編集用途の掲載に使用し、写真の縦横比を保持した。[シュトゥットガルト主催者の配布条件](https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse)
+
+| 都市・会場 | 代表 | 追加 | 8枚まで | 素材の確認結果 |
+| --- | ---: | ---: | ---: | --- |
+| ミュンヘン ① マリエン広場 | 1 | 3 | 5 | 2009年の夕暮れの屋台とツリーを追加。俯瞰の撮影年を確定できない候補は保留。 |
+| ミュンヘン ② クリッペ市 | 1 | 0 | 8 | 2016年のクリッペ市はRichard-Strauss-Brunnen側で、現在の会場の代用として使用しない。 |
+| ミュンヘン ③ レジデンツ | 1 | 5 | 3 | 2022年の門、日中の屋台、木の札、2026年の夜の開催風景を追加。建物や住所表示のみの写真は除外。 |
+| ミュンヘン ④ 中世風マーケット | 1 | 2 | 6 | 2022年の木造屋台と来場者を追加。通常期の広場写真は除外。 |
+| ミュンヘン ⑤ トールウッド | 1 | 0 | 8 | 冬の会場・撮影年・再掲載条件がそろう別素材は未確定。 |
+| ミュンヘン ⑥ ピンク・クリスマス | 1 | 1 | 7 | 前回のランタン写真を保持。追加素材は未確定。 |
+| ミュンヘン ⑦ シュヴァービング | 1 | 8 | 0 | 主催者写真から2011・2018・2019年の電飾・全景・工芸品、Commonsから2010年の屋台通りを別角度で写した2枚を追加。 |
+| シュトゥットガルト ① マルクト広場 | 1 | 4 | 4 | 配布写真は代表・ヒーローと同一のため追加なし。 |
+| シュトゥットガルト ② シラー広場 | 1 | 4 | 4 | 公式写真から雪の屋台とシュティフト教会を追加。 |
+| シュトゥットガルト ③ シュロス広場 | 1 | 4 | 4 | 公式写真から雪と青い灯り、観覧車を追加。 |
+| シュトゥットガルト ④ カール広場 | 0 | 0 | 8 | 骨董市の主催者写真は写真ごとの転載条件と作者が未確定。一般の蚤の市は除外。 |
+
+シュヴァービングの公式報道写真は主催者のフリー掲載条件と、オリジナルの撮影日時・撮影者を照合。指定の © Schwabinger Weihnachtsmarkt と撮影者Thomas Gießnerを両言語に表示した。[主催者の掲載条件](https://www.schwabingerweihnachtsmarkt.de/presse/fotos/)
+
+8枚目のシュヴァービング実写は2010年11月28日撮影。ファイルページの作者・撮影日と作者によるパブリックドメイン指定を確認。[Wikimedia Commons原典](https://commons.wikimedia.org/wiki/File:Schwabinger_Weihnachtsmarkt_1.JPG)
+
+## 2026年12月24日の追加調査・アーヘン
+
+①市庁舎前に雪の日の開催写真1枚、②カッチュホーフに昼の屋台通り、市庁舎南面の電飾、回廊前の屋台の3枚を追加。撮影者・撮影年・再掲載条件は写真ごとに確認し、[写真クレジット台帳](../../content/article-photo-credits.json)に記録した。回廊は写真に写る窓列と右隣の建物を[バウクンストNRWのカッチュホーフ資料](https://www.baukunst-nrw.de/objekte/2821-katschhof-aachen)の南西角と照合した。②は追加8枚の目安に到達。①の同じ入口を撮影した別カットと、場所を特定できない出店写真、展示作品の再掲載条件を確認できない写真は採用しなかった。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| アーヘン ① 市庁舎前 | 1 | 4 | 4 |
+| アーヘン ② カッチュホーフ | 1 | 9 | 0 |
+| アーヘン ③ ミュンスター広場 | 1 | 1 | 7 |
+
 ## 2026年12月23日の追加調査
 
 デュッセルドルフ8枚、アーヘン7枚、フランクフルト13枚、ハンブルク12枚、シュトゥットガルト5枚、ミュンヘン1枚、ベルリン24枚を追加した。フランクフルト⑥の1枚を代表写真に採用し、残り69枚をギャラリーに追加した。日英で同じ写真を使い、撮影年・説明・出典を各言語で表示する。全70枚の原典、作者、ライセンス、加工条件は[写真クレジット台帳](../../content/article-photo-credits.json)に収録した。
@@ -52,6 +138,14 @@
 
 ベルリンはCommonsのファイルごとに会場・撮影日を照合し、フリッカーのジャンダルメンマルクトは作者とCC BY 2.0を確認した。[主催者の報道写真条件](https://www.weihnachtsmarkt-berlin.de/presse/)・[Flickr原典](https://www.flickr.com/photos/oezguerc/21055789678/)
 
+## 2026年12月24日の追加調査・ミュンヘンのマリエン広場
+
+ミュンヘン①のギャラリーに5枚を追加し、代表写真1枚と追加8枚になった。2022年の雪が舞う屋台通り、2010年の夜のツリーと雪に覆われた会場の俯瞰、1973年の屋台前の人だかりと飾り売り場を選んだ。1973年の2枚は撮影日の記録とドイツ連邦公文書館指定の資料番号・クレジットを確認した。2014年のクランプスの写真は記事内で掲載済み。2010年に撮影された旧クリッペ市の行列、2025年の開催前のカウフィンガー通り、2022年の利用許諾が明記されていない屋台写真は選外。原典、撮影者、利用条件、加工内容は[写真クレジット台帳](../../content/article-photo-credits.json)に収録した。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| ミュンヘン ① マリエン広場 | 1 | 8 | 0 |
+
 ## 2026年12月22日の追加調査
 
 デュッセルドルフで12枚、ドレスデンで34枚の開催写真を追加した。日英は同じ写真を使用し、撮影年・説明・出典はそれぞれの言語で表示する。Commonsの原典、作者、ライセンス、加工条件は[写真クレジット台帳](../../content/article-photo-credits.json)に収録した。代表写真は集計に含めない。
@@ -72,6 +166,27 @@
 | ドレスデン ⑤ ヴィンターリヒター | 8 | 0 | プラーガー通りの屋台、照明、観覧車など5枚を追加。 |
 
 [メルヘン](https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-maerchen-markt)・[ケーボーゲン](https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-koe-bogen-markt)・[ウィンター・ヴィレッジ](https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village)では、候補の撮影年を公開ページと配布画像から確認できなかった。シャドー通りの写真は[背景に写る店舗の公式所在地](https://www.hunkemoller.com/stores/duesseldorf/schadowstrasse-5658)を照合。ノイスは後続の[#855](https://github.com/J-Connect-Global/j-connect-global/pull/855)で5会場・代表写真込み13枚になった。
+
+## 2026年12月24日の追加調査・ハンブルクのサンタ・パウリ
+
+③サンタ・パウリに、C.Suthornが2018年11月26日の開場時刻前後にシュピールブーデン広場で撮影した屋台、入口、舞台、電飾の5枚を追加した。代表写真1枚と追加8枚になった。現地が分かる店並みや照明、市を歩く人々を選んだ。閉じた屋台の背面、工事用の柵、同じ角度の通路写真は選外。原典の指定に従い、拡大画面の出典から作者・CC BY-SA 4.0・原画像に移動できる。縮小・WebP変換後も同ライセンスで掲載する。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| ハンブルク ③ サンタ・パウリ | 1 | 8 | 0 |
+
+[撮影日と作者指定のクレジット](https://commons.wikimedia.org/wiki/File:Santa_Pauli_2018_27.jpg)・[2018年の会場と曜日別の開場時刻](https://nic.hamburg/weihnachtsmarkt/)
+
+## 2026年12月24日の追加調査・アーヘンとシュトゥットガルトの屋台
+
+| 都市・会場 | 代表 | 追加 | 8枚まで | 撮影場所と掲載条件 |
+| --- | ---: | ---: | ---: | --- |
+| アーヘン ① 市庁舎前広場 | 1 | 5 | 3 | Oyut Jargalsaikhan、2024年12月14日。市庁舎の北面の彫像と塔、広場に面する建物を照合。Unsplash License。 |
+| シュトゥットガルト ③ シュロス広場 | 1 | 5 | 3 | Anvit Priyam、2025年12月10日。撮影データの座標、主催者の会場図、背景の美術館とピラミッドを照合。Unsplash License。 |
+
+撮影日時は各写真の配布元が公開するメタデータを確認。元の縦横比を保持し、縮小とWebP変換を行った。両会場とも残り3枚は開催風景と再掲載条件を確認できる別カットが未確定。
+
+[アーヘンの原典](https://unsplash.com/photos/crowded-street-with-historic-building-and-market-stalls-yUkt8zmgHxY)・[市庁舎の北面と南面](https://www.baukunst-nrw.de/index.php/objekte/641-rathaus-aachen)・[シュトゥットガルトの原典](https://unsplash.com/photos/stuttgart-christmas-market-with-illuminated-windmill-tower-at-night-477n9OJWQqc)・[2025年の会場図](https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2025/Flyer/2025_10_23_INS_Flyer_Weihnachtsmarkt.pdf#page=7)・[利用条件](https://unsplash.com/license)
 
 ## 2026年12月14日時点の記録
 

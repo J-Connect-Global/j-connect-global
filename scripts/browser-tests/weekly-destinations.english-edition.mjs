@@ -58,14 +58,15 @@ for (const lang of ['ja', 'en']) {
       });
     });
     expect(destinations).toHaveLength(33);
-    expect(destinations.reduce((n, d) => n + d.photos.length, 0)).toBe(231);
+    expect(destinations.reduce((n, d) => n + d.photos.length, 0)).toBe(236);
     for (const { name, photos } of destinations) {
       expect(photos.length, name).toBeGreaterThanOrEqual(2);
       expect(photos.every(p => p.alt && p.credited), name).toBe(true);
     }
     const added = body.locator('img[src*="/t022-"],img[src$="/c023-zollverein-xii-2013.webp"]');
-    await expect(added).toHaveCount(24);
-    for (const image of await added.all()) {
+    await expect(added).toHaveCount(29);
+    const windmillSelector = 'img[src$="/t022-haarlem-windmill.webp"]';
+    for (const image of await added.and(body.locator(`img:not(${windmillSelector})`)).all()) {
       await image.scrollIntoViewIfNeeded();
       const pixels = await image.evaluate(async img => {
         await img.decode();
@@ -76,6 +77,28 @@ for (const lang of ['ja', 'en']) {
       });
       expect(pixels.loaded).toBeGreaterThanOrEqual(pixels.displayed - 2);
     }
+    const windmill = page.locator(windmillSelector);
+    const haarlem = galleries.filter({ has: windmill });
+    await expect(haarlem.locator('[data-gallery-overflow]').filter({ has: windmill })).toHaveCount(1);
+    const openHaarlem = haarlem.getByRole('button', {
+      name: lang === 'ja' ? '残り2枚の写真を見る' : 'View 2 more photos'
+    });
+    await openHaarlem.click();
+    const galleryDialog = page.locator('#jc-article-image-dialog');
+    const galleryPosition = galleryDialog.locator('.jc-article-gallery-position');
+    await expect(galleryPosition).toHaveText('5 / 6');
+    await page.keyboard.press('ArrowRight');
+    await expect(galleryPosition).toHaveText('6 / 6');
+    const windmillPreview = galleryDialog.locator('img');
+    await expect(windmillPreview).toHaveAttribute('src', /\/t022-haarlem-windmill\.webp$/);
+    await expect.poll(() => windmillPreview.evaluate(image => image.naturalWidth)).toBeGreaterThan(0);
+    const creditLinks = galleryDialog.locator('.article-photo-credit a');
+    await expect(creditLinks).toHaveCount(2);
+    await expect(creditLinks.filter({ hasText: 'Wikimedia Commons' })).toBeVisible();
+    await expect(creditLinks.filter({ hasText: 'CC BY-SA 3.0' })).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(galleryDialog).toBeHidden();
+    await expect(openHaarlem).toBeFocused();
     const lead = body.locator('a.article-inline-image-zoom[href$="/t022-venlo.webp"]');
     await lead.click();
     await expect(page.locator('#jc-article-image-dialog')).toBeVisible();

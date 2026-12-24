@@ -22,12 +22,12 @@ official_sources:
     url: "https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/muenchen-tiflis"
   - title: "Eurowings：ケルン／ボン発トビリシ便"
     url: "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/CGN/nach/GE/TBS.html"
-  - title: "ジョージア外務省：ビザ免除対象"
-    url: "https://www.geoconsul.gov.ge/en/HtmlPage/html/View?id=25"
+  - title: "在ジョージア日本大使館：査証免除の対象"
+    url: "https://www.ge.emb-japan.go.jp/itpr_ja/11_000001_00602.html"
   - title: "駐日ジョージア大使館：旅行保険の義務化"
-    url: "https://japan.mfa.gov.ge/en"
+    url: "https://japan.mfa.gov.ge/en/news/859509-attention-regarding-the-mandatory-presentation-of-overseas-travel-insurance-when-entering-georgia"
   - title: "ドイツ外務省：ジョージア渡航・安全情報"
-    url: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/georgiensicherheit-201918"
+    url: "https://www.auswaertiges-amt.de/de/service/laender/georgien-node/georgiensicherheit-201918"
   - title: "日本外務省：ジョージア危険情報"
     url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_200.html"
   - title: "Georgia Travel：ガブリアゼの時計塔"
@@ -298,16 +298,16 @@ Georgian Railwayの公式時刻表ではトビリシ〜バトゥミが約5時間
 
 ## 入国条件・2026年の旅行保険義務・安全情報
 
-**確認手順**：日本国籍の一般旅券保持者について、ジョージア外務省のビザ免除一覧は1年間の査証免除を案内しています。国籍が異なる家族は各自の旅券に応じた条件を確認してください。ドイツへ戻るための有効な滞在許可証なども忘れずに携行しましょう。
+**確認手順**：日本の一般旅券で観光する場合、原則として1年以内の滞在は査証が免除されます。家族でも旅券ごとに入国条件を確認し、ドイツへ戻るための有効な滞在許可証などを携行しましょう。
 
-**2026年1月1日から旅行者には有効な健康・傷害保険の保持が求められます。** ドイツ外務省の渡航情報（2026年11月30日時点）では、全滞在期間を対象に最低30,000 GELの補償があり、英語またはジョージア語の証明書を紙または電子形式で提示する必要があると説明しています。契約前に保険会社へジョージアが対象国か、旅行中の活動に対応するかを確認しましょう。
+**2026年1月1日から、観光客は有効な健康・傷害保険に加入する必要があります。** 駐日ジョージア大使館の案内では、入国日から出国日までの全日程を補償し、保険金額は最低30,000 GELです。英語かジョージア語の保険証券を紙または電子形式で提示できるようにしましょう。契約当事者、補償地域・対象・期間、対象リスク、限度額、保険料と支払い場所・条件が記載されているか、出発前に保険会社と確認してください。
 
 また、日本外務省の危険情報では、アブハジアと南オセチアおよび周辺はレベル3（渡航中止勧告）、ロシアとの国境周辺はレベル2（不要不急の渡航中止）、その他の地域はレベル1（十分注意）です。古い写真の撮影地に再び訪れられるとは限りません。山岳旅行では具体的な旅行ルートを地図と最新の危険情報で照合し、勧告対象地域を避けてください。トビリシではデモや大規模な集会を避け、現地の情報を随時確認します。
 
 - [日本外務省：最新のジョージア危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_200.html)
-- [ドイツ外務省：ジョージア渡航・安全情報](https://www.auswaertiges-amt.de/de/reiseundsicherheit/georgiensicherheit-201918)
-- [ジョージア外務省：ビザ免除](https://www.geoconsul.gov.ge/en/HtmlPage/html/View?id=25)
-- [駐日ジョージア大使館：入国保険案内](https://japan.mfa.gov.ge/en)
+- [ドイツ外務省：ジョージア渡航・安全情報](https://www.auswaertiges-amt.de/de/service/laender/georgien-node/georgiensicherheit-201918)
+- [在ジョージア日本大使館：査証免除](https://www.ge.emb-japan.go.jp/itpr_ja/11_000001_00602.html)
+- [駐日ジョージア大使館：入国保険案内](https://japan.mfa.gov.ge/en/news/859509-attention-regarding-the-mandatory-presentation-of-overseas-travel-insurance-when-entering-georgia)
 
 ## 出発前チェックリスト
 

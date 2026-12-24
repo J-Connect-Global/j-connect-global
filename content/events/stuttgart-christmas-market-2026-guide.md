@@ -144,6 +144,7 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ![シュトゥットガルトのシラー広場で夜の屋台を巡る人々（2013年撮影）](/assets/images/events/stuttgart-market-gallery-11.webp "シュトゥットガルトのシラー広場で夜の屋台を巡る人々（2013年撮影）")
 ![シュトゥットガルトのシラー広場。参事会教会を背景に輝く屋台の屋根（2013年撮影）](/assets/images/events/stuttgart-market-gallery-12.webp "シュトゥットガルトのシラー広場。参事会教会を背景に輝く屋台の屋根（2013年撮影）")
 ![夕暮れのシラー広場に集まる来場者とシュティフト教会（2004年撮影）](/assets/images/events/stuttgart-venue-2-schillerplatz-early-evening-20261223.webp "夕暮れのシラー広場に集まる来場者とシュティフト教会（2004年撮影）")
+![シラー広場の雪化粧した屋台とシュティフト教会。旧宮殿のそばからの夜景（2022年撮影）](/assets/images/events/stuttgart-venue-2-schillerplatz-snow-church-20261224.webp "シラー広場の雪化粧した屋台とシュティフト教会。旧宮殿のそばからの夜景（2022年撮影）")
 :::
 
 **歴史ある街並み・写真・工芸品｜滞在目安：40〜60分**
@@ -159,6 +160,8 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ![美術館から見下ろしたシュトゥットガルトのシュロス広場と赤く光るピラミッド](/assets/images/events/stuttgart-market-gallery-14.webp "美術館から見下ろしたシュトゥットガルトのシュロス広場と赤く光るピラミッド")
 ![シュロス広場周辺に出た大観覧車のイルミネーション（2024年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-large-ferris-wheel-20261223.webp "シュロス広場周辺に出た大観覧車のイルミネーション（2024年撮影）")
 ![シュロス広場のクリスマス催事で光る馬の装飾とツリー（2024年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-golden-horse-20261223.webp "シュロス広場のクリスマス催事で光る馬の装飾とツリー（2024年撮影）")
+![シュロス広場の雪と青い照明。奥に観覧車とクリスマスピラミッドが見える（2022年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-snow-lights-20261224.webp "シュロス広場の雪と青い照明。奥に観覧車とクリスマスピラミッドが見える（2022年撮影）")
+![シュロス広場のクリスマスピラミッド。電飾の羽根が輝く木造屋台の前に来場者が集まる（2025年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-pyramid-stall-2025.webp "シュロス広場のクリスマスピラミッド。電飾の羽根が輝く木造屋台の前に来場者が集まる（2025年撮影）")
 :::
 
 **子ども連れ・広場の夜景・買い物と組み合わせる人｜滞在目安：45〜90分**

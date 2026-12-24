@@ -128,6 +128,12 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 ![マリエン広場の伝統的なクリスマス屋台と冬の買い物客](/assets/img/events/munich-christmas-markets-2026-guide.webp "① マリエン広場。飾りを眺めながら屋台を巡る楽しみは、ツリーの夜景とともにこの市の魅力です（2013年撮影）。")
 ![ミュンヘンのマリエン広場で新市庁舎の前に並ぶ屋台と買い物客（2024年撮影）](/assets/images/events/munich-market-gallery-21.webp "ミュンヘンのマリエン広場で新市庁舎の前に並ぶ屋台と買い物客（2024年撮影）")
 ![聖ペーター教会から見下ろしたミュンヘンのマリエン広場のクリスマスマーケット（2013年撮影）](/assets/images/events/munich-market-gallery-22.webp "聖ペーター教会から見下ろしたミュンヘンのマリエン広場のクリスマスマーケット（2013年撮影）")
+![夕暮れのマリエン広場で、新市庁舎の足元に並ぶ屋台とツリー（2009年撮影）](/assets/images/events/munich-venue-1-marienplatz-blue-hour-20261224.webp "夕暮れのマリエン広場で、新市庁舎の足元に並ぶ屋台とツリー（2009年撮影）")
+![雪が舞うマリエン広場で、新市庁舎の前の屋台通りを歩く来場者（2022年撮影）](/assets/images/events/munich-venue-1-marienplatz-snowy-crowd-2022.webp "雪が舞うマリエン広場で、新市庁舎の前の屋台通りを歩く来場者（2022年撮影）")
+![夜のマリエン広場で、光をまとった大きなツリーと周囲に並ぶ屋台（2010年撮影）](/assets/images/events/munich-venue-1-marienplatz-tree-and-stall-lights-2010.webp "夜のマリエン広場で、光をまとった大きなツリーと周囲に並ぶ屋台（2010年撮影）")
+![マリエン広場のクリスマスマーケット。飾りを並べた屋台の前に買い物客が集まる（1973年撮影）](/assets/images/events/munich-venue-1-marienplatz-archive-market-crowd-1973.webp "マリエン広場のクリスマスマーケット。飾りを並べた屋台の前に買い物客が集まる（1973年撮影）")
+![マリエン広場で、吊るされたクリスマス飾りの下から屋台をのぞき込む来場者（1973年撮影）](/assets/images/events/munich-venue-1-marienplatz-archive-ornament-stall-1973.webp "マリエン広場で、吊るされたクリスマス飾りの下から屋台をのぞき込む来場者（1973年撮影）")
+![聖ペーター教会から見たマリエン広場。雪をかぶった屋台と新市庁舎のツリーが見える（2010年撮影）](/assets/images/events/munich-venue-1-marienplatz-snow-covered-rooftops-2010.webp "聖ペーター教会から見たマリエン広場。雪をかぶった屋台と新市庁舎のツリーが見える（2010年撮影）")
 :::
 
 新市庁舎を背景に、クリスマス飾りや木のおもちゃ、ガラス工芸、蜜ろう製品が並ぶ中心会場。起源は14世紀にさかのぼり、現在のマリエン広場で開かれるようになったのは1972年です。2026年は周辺を含め138の屋台が参加します。初めての人は、昼に工芸品を見て、夕暮れにツリーの明かりを楽しむと雰囲気の違いが分かります。[市の会場紹介](https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz)
@@ -155,6 +161,10 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 :::market-venue-gallery
 ![レジデンツの宮殿を背景に明かりがともる焼き菓子の屋台](/assets/images/events/munich-residenz-courtyard-20261206.webp "③ レジデンツの村。宮殿の中庭で、焼きアーモンドやレープクーヘンの屋台に温かい灯りがともります（2022年撮影）。")
 ![ミュンヘンのレジデンツで木組みの飾りを載せた飲食屋台（2024年撮影）](/assets/images/events/munich-market-gallery-24.webp "ミュンヘンのレジデンツで木組みの飾りを載せた飲食屋台（2024年撮影）")
+![レジデンツの村の門。宮殿のアーチに掲げられた電飾の看板（2022年撮影）](/assets/images/events/munich-venue-3-residenz-gateway-20261224.webp "レジデンツの村の門。宮殿のアーチに掲げられた電飾の看板（2022年撮影）")
+![レジデンツの中庭の日中の景色。石畳のそばに木の屋台が並ぶ（2022年撮影）](/assets/images/events/munich-venue-3-residenz-daytime-stalls-20261224.webp "レジデンツの中庭の日中の景色。石畳のそばに木の屋台が並ぶ（2022年撮影）")
+![レジデンツの村で焼きアーモンドやレープクーヘンを案内する木の札（2022年撮影）](/assets/images/events/munich-venue-3-residenz-food-signs-20261224.webp "レジデンツの村で焼きアーモンドやレープクーヘンを案内する木の札（2022年撮影）")
+![宮殿の壁がライトアップされた中庭で屋台を巡る来場者（2026年撮影）](/assets/images/events/munich-venue-3-residenz-night-crowd-20261224.webp "宮殿の壁がライトアップされた中庭で屋台を巡る来場者（2026年撮影）")
 :::
 
 宮殿レジデンツのKaiserhofに入ると、屋台と「赤ずきん」などのおとぎ話の演出が広がります。無料のMärchenwaldを歩き、降誕の飾りや季節の小物を眺める時間は、家族連れにも合わせやすい過ごし方です。宮殿内の博物館見学は、屋外の村への入場とは別に計画してください。[主催者の会場・家族向け案内](https://www.dasweihnachtsdorf.de/)
@@ -168,6 +178,7 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 :::market-venue-gallery
 ![Wittelsbacherplatzの中世風マーケットに並ぶ木造の屋台と来場者](/assets/images/events/munich-medieval-market-20261206.webp "④ 中世風マーケット。歴史を意識した屋台の意匠が、ほかの市と違う雰囲気をつくります（2018年撮影）。")
 ![ミュンヘンのヴィッテルスバッハー広場で騎馬像の前に並ぶ中世風の屋台（2022年撮影）](/assets/images/events/munich-market-gallery-26.webp "ミュンヘンのヴィッテルスバッハー広場で騎馬像の前に並ぶ中世風の屋台（2022年撮影）")
+![ヴィッテルスバッハー広場の中世風マーケット。とんがり屋根の屋台と来場者（2022年撮影）](/assets/images/events/munich-venue-4-wittelsbacherplatz-wooden-stalls-20261224.webp "ヴィッテルスバッハー広場の中世風マーケット。とんがり屋根の屋台と来場者（2022年撮影）")
 :::
 
 歴史的な市場をイメージした木造の屋台が並ぶ「Münchner Adventsspektakel」。封蝋、書の実演、金細工やガラス玉など、品物と手仕事を一緒に見られるのが魅力です。アドベントの週末には音楽などの文化プログラムがあり、鍛冶や昔の市衛兵の実演も週末の催しとして案内されています。出演内容・時刻は当日のプログラムを確認してください。[主催者](https://www.mittelaltermarkt-muenchen.de/)／[職人と料理の一覧](https://www.mittelaltermarkt-muenchen.de/kaufleute)
@@ -178,7 +189,17 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 
 ### ⑤ トールウッド冬祭り（Theresienwiese）：音楽・舞台・世界の料理 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.13485,11.55114)
 
+:::market-venue-gallery
 ![雪の積もったTheresienwieseのTollwood冬祭りとテント](/assets/images/events/munich-tollwood-20261206.webp "⑤ トールウッド冬祭り。広い会場で、屋台と文化プログラムを組み合わせて過ごせます（2023年撮影）。")
+![日没後のテレージエンヴィーゼ。色とりどりのテントと光の円が広い会場を彩る（2025年撮影）](/assets/images/events/munich-venue-5-tollwood-dusk-overview-press.webp "日没後のテレージエンヴィーゼ。色とりどりのテントと光の円が広い会場を彩る（2025年撮影）")
+![屋台が並ぶ冬祭りの通路。奥に聖パウロ教会の塔が見える（2022年撮影）](/assets/images/events/munich-venue-5-tollwood-market-lane-press.webp "屋台が並ぶ冬祭りの通路。奥に聖パウロ教会の塔が見える（2022年撮影）")
+![「Markt der Ideen」の工芸品売り場で陶器を手に取る来場者（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-pottery-stall-press.webp "「Markt der Ideen」の工芸品売り場で陶器を手に取る来場者（2019年撮影）")
+![「Planetenstraße」の頭上に浮かぶ球体のランタンと行き交う来場者（2022年撮影）](/assets/images/events/munich-venue-5-tollwood-planet-lanterns-press.webp "「Planetenstraße」の頭上に浮かぶ球体のランタンと行き交う来場者（2022年撮影）")
+![「Markt der Ideen」の売り場に吊るされた赤い星形のランタン（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-star-lantern-stall-press.webp "「Markt der Ideen」の売り場に吊るされた赤い星形のランタン（2019年撮影）")
+![空から見たトールウッドの夜。赤いテントが並び、手前に照明を当てた木々が見える（2024年撮影）](/assets/images/events/munich-venue-5-tollwood-illuminated-tents-press.webp "空から見たトールウッドの夜。赤いテントが並び、手前に照明を当てた木々が見える（2024年撮影）")
+![「Markt der Ideen」の屋台前で、装飾や通りの灯りを眺める来場者（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-market-garlands-press.webp "「Markt der Ideen」の屋台前で、装飾や通りの灯りを眺める来場者（2019年撮影）")
+![雪に覆われたテレージエンヴィーゼを夕暮れに上空から撮影。中央に冬祭りの屋台とテントが集まる（2023年撮影）](/assets/images/events/munich-venue-5-tollwood-snowy-aerial-press.webp "雪に覆われたテレージエンヴィーゼを夕暮れに上空から撮影。中央に冬祭りの屋台とテントが集まる（2023年撮影）")
+:::
 
 旧市街とは規模も雰囲気も変わる、テレージエンヴィーゼの冬祭り。「Markt der Ideen」の工芸品、各国のオーガニック料理、Hexenkesselのライブ音楽、サーカスや舞台を目的に訪れる会場です。マーケットへの入場は無料ですが、Grand Chapiteauの指定公演などには別途チケットが必要です。[来場案内](https://www.tollwood.de/rund-um-ihren-besuch/)
 
@@ -205,7 +226,17 @@ LGBTQ+コミュニティを中心に、家族、近隣の人、旅行者も迎�
 
 ### ⑦ シュヴァービングの市（Münchner Freiheit）：作家の作品を選ぶ [Google マップ](https://www.google.com/maps/search/?api=1&query=48.1628785,11.5870169)
 
+:::market-venue-gallery
 ![Münchner FreiheitのSchwabingクリスマスマーケットに並ぶ灯りのともった屋台](/assets/images/events/munich-schwabing-20261206.webp "⑦ シュヴァービングの市。工芸の屋台を一つずつ巡りたくなる、温かい夜の景色です（2018年撮影）。")
+![ミュンヒナー・フライハイトのクリスマスマーケットで屋台の間を歩く人々（2010年撮影）](/assets/images/events/munich-venue-7-schwabing-market-lane-20261224.webp "ミュンヒナー・フライハイトのクリスマスマーケットで屋台の間を歩く人々（2010年撮影）")
+![屋台の灯りを背にしたガラスの天使。シュヴァービングの市の工芸品（2018年撮影）](/assets/images/events/munich-venue-7-schwabing-glass-angel-20261224.webp "屋台の灯りを背にしたガラスの天使。シュヴァービングの市の工芸品（2018年撮影）")
+![シュヴァービングの市の屋台通りの頭上を彩る色とりどりの球形ランタン（2019年撮影）](/assets/images/events/munich-venue-7-schwabing-colourful-lanterns-20261224.webp "シュヴァービングの市の屋台通りの頭上を彩る色とりどりの球形ランタン（2019年撮影）")
+![シュヴァービングの市の白い布飾りとランタン。下の通路を来場者が行き交う（2011年撮影）](/assets/images/events/munich-venue-7-schwabing-white-cloth-canopy-20261224.webp "シュヴァービングの市の白い布飾りとランタン。下の通路を来場者が行き交う（2011年撮影）")
+![夕暮れのミュンヒナー・フライハイト。シュヴァービングの市の屋台と飾りを高い位置から眺める（2019年撮影）](/assets/images/events/munich-venue-7-schwabing-market-overview-20261224.webp "夕暮れのミュンヒナー・フライハイト。シュヴァービングの市の屋台と飾りを高い位置から眺める（2019年撮影）")
+![シュヴァービングの市で文字を彫った木のランタン。木の内側から灯りがにじむ（2018年撮影）](/assets/images/events/munich-venue-7-schwabing-wooden-lantern-20261224.webp "シュヴァービングの市で文字を彫った木のランタン。木の内側から灯りがにじむ（2018年撮影）")
+![シュヴァービングの市の出店に吊るされた青緑色のガラス細工（2018年撮影）](/assets/images/events/munich-venue-7-schwabing-glass-pendant-20261224.webp "シュヴァービングの市の出店に吊るされた青緑色のガラス細工（2018年撮影）")
+![球形のランタンと色鮮やかな飾りの下、シュヴァービングの市の屋台通りを歩く人々（2010年撮影）](/assets/images/events/munich-venue-7-schwabing-market-crowd-20261224.webp "球形のランタンと色鮮やかな飾りの下、シュヴァービングの市の屋台通りを歩く人々（2010年撮影）")
+:::
 
 1976年に始まり、2026年で50年を迎える作家たちの市。ガラス、陶器、木、ジュエリー、紙や布など、素材と作り手の違いを見ながら買い物できます。大きな作品を展示するKunstzeltもあり、火〜日曜18:00には無料の音楽が案内されています。一部の出店者は会期途中で入れ替わるため、目当ての作家がいる場合は屋台配置を確認してください。[主催者](https://www.schwabingerweihnachtsmarkt.de/)／[2026年の屋台・作家一覧](https://www.schwabingerweihnachtsmarkt.de/der-markt/budenplan/)
 

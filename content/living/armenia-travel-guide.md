@@ -18,12 +18,14 @@ image_alt: "エレバンのブルーモスクの青いドーム"
 image_caption: "エレバンのブルーモスクの青いドーム｜J-Connect編集部撮影"
 related_articles: ["turkey-travel-guide", "georgia-travel-guide", "duesseldorf-weekend-trips", "iran-culture-guide"]
 official_sources:
+  - title: "アルメニア外務省：年間の査証免除日数"
+    url: "https://www.mfa.am/en/visafreelist"
   - title: "日本外務省：入国条件（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/m/mbimmigration_199.html"
   - title: "日本外務省：危険情報（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_199.html"
   - title: "ドイツ外務省：安全・帰国書類（2026年12月2日確認）"
-    url: "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/armeniensicherheit-201872"
+    url: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/armeniensicherheit-201872"
   - title: "Eurowings：ドイツ〜アルメニア（2026年12月2日確認）"
     url: "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/nach/AM.html"
   - title: "アルメニア観光局：近郊の見どころ（2026年12月2日確認）"
@@ -40,7 +42,7 @@ official_sources:
 
 アルメニアは、首都エレバンを拠点に石造りの修道院、山の景色、ラヴァシュや郷土料理を組み合わせたい人に向く旅先です。ドイツからの短期旅行なら4〜6日を出発点にし、国境近くの危険地域を避けて訪問先を選びます。日本の旅券での入国だけでなく、ドイツへ戻るための書類まで確認して計画しましょう。
 
-掲載写真は編集部が過去に撮影した記録です。施設・道路・景観の現況とは異なる場合があります。
+編集部の写真に加え、撮影者と出典を明記した写真を掲載しています。施設や道路、景観は撮影当時と異なる場合があります。
 
 
 ## 位置関係と基本ルート
@@ -68,7 +70,7 @@ official_sources:
 
 ## 入国とドイツへの帰路｜仮滞在証明書は特に注意
 
-日本外務省は、日本国籍者の観光等180日以内の短期滞在を査証免除と案内しています。一方、**ドイツの在留資格があることと、アルメニアから問題なく帰国便に乗れることは別です。** ドイツ外務省は、Fiktionsbescheinigung（仮滞在証明書）だけではアルメニアからドイツへ出国できず、有効なカード型滞在許可証が必要とする注意を掲載しています。延長申請中の人は航空券の購入前に、自分の書類について関係当局と航空会社へ確認してください。
+日本国籍で観光する場合、査証なしで滞在できるのは年間通算180日までです。一方、**ドイツの在留資格があることと、アルメニアから問題なく帰国便に乗れることは別です。** ドイツ外務省は、Fiktionsbescheinigung（仮滞在証明書）だけではアルメニアからドイツへ出国できず、有効なカード型滞在許可証が必要とする注意を掲載しています。延長申請中の人は航空券の購入前に、自分の書類について関係当局と航空会社へ確認してください。
 
 アゼルバイジャンやトルコとの陸路移動も、地図上の道路があることを根拠に計画しません。国境の開放状況、入国資格、危険地域は別々に確認する必要があります。家族の国籍が異なる場合は一人ずつ条件を調べ、子どもの同行書類も用意します。
 
@@ -125,7 +127,7 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 セヴァン湖は、首都とは違う高地の景観を知る候補です。セヴァナヴァンク周辺から湖を望む行程など、目的を一つに絞ると日帰りでも組み立てやすくなります。湖畔では風が冷たく感じられることがあるため、夏でも羽織るものを用意します。
 
-湖があるゲガルクニク州の中でも国境との位置関係で危険度が変わります。単純な「州名で安全」「湖は全部安全」という判断は避け、往復する道路を日本・ドイツ両外務省の警戒地域と照合してください。東岸を含む一周ドライブを自動的に組み込むことは勧めません。
+セヴァン湖の東側を通る周遊を計画する前に、往路と復路を日本とドイツの両外務省の警戒情報に照らしてください。ドイツ外務省はM14やヴァルデニス以東のM11などの通行に警告を出しています。警告対象の道路を含むルートは避けてください。
 
 [セヴァナヴァンクの位置](https://www.google.com/maps/search/?api=1&query=Sevanavank+Armenia)
 
@@ -188,9 +190,10 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 入国条件・日本外務省の危険区分・ドイツ大使館の帰路書類案内は2026年12月23日に再確認しました。その他の資料は2026年12月2日確認です。安全勧告と国境運用は出発直前にも確認してください。
 
+- [アルメニア外務省：年間の査証免除日数](https://www.mfa.am/en/visafreelist)
 - [日本外務省：入国条件](https://www.anzen.mofa.go.jp/m/mbimmigration_199.html)
 - [日本外務省：危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_199.html)
-- [ドイツ外務省：安全・帰国書類](https://www.auswaertiges-amt.de/de/service/laender/armenien-node/armeniensicherheit-201872)
+- [ドイツ外務省：安全・帰国書類](https://www.auswaertiges-amt.de/de/reiseundsicherheit/armeniensicherheit-201872)
 - [ドイツ大使館：帰路の滞在書類と安全情報](https://eriwan.diplo.de/am-de/themen/reise-sicherheit)
 - [Eurowings：ドイツ〜アルメニア](https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/nach/AM.html)
 - [アルメニア観光局：近郊の見どころ](https://armenia.travel/articles/short-sweet-3-4-day-itinerary-for-first-time-visitors/)

@@ -152,8 +152,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": ["役所", "Anmeldung", "A1"],
     "home_visible": true,
     "home_order": 40,
@@ -166,15 +166,24 @@
     "level": ["A1"],
     "skill": ["speaking", "reading"],
     "duration": ["15min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市：住民登録の案内（自治体の例、2026年12月24日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+      },
+      {
+        "title": "連邦登録法（BMG）第17条：登録と登録解除（2026年12月24日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__17.html"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["appointment-phrase", "bank-account-phrases", "telephone-phrases"],
     "related_living_guides": ["anmeldung-guide", "germany-first-30-days", "moving-checklist-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-12-19"
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2027-03-24"
     },
     "home_image_class": "img-office",
     "home_phrase": {
@@ -368,8 +377,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
     "tags": ["買い物", "スーパー", "レジ", "Pfand", "返品", "A1", "A2"],
     "home_visible": false,
     "home_order": 90,
@@ -382,15 +391,20 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "writing"],
     "duration": ["5min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "欧州委員会：栄養表示の「無糖」と「糖類無添加」（2026年12月23日確認）",
+        "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/nutrition-claims_en"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["telephone-phrases", "appointment-phrase", "pharmacy-prescription-phrases"],
     "related_living_guides": ["dhl-delivered-but-not-received", "dhl-packstation-guide", "germany-pfand-return-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-23",
+      "next_review_due": "2027-03-23"
     },
     "image_alt": "スーパーのレジでカード払いをする女性と買い物袋",
     "image": "/assets/img/learn-german/shopping-phrases.webp"
@@ -1295,8 +1309,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": ["電気", "インターネット", "引っ越し", "解約", "Zählerstand", "A2", "B1"],
     "home_visible": true,
     "home_order": 7,
@@ -1321,6 +1335,14 @@
       {
         "title": "Bundesnetzagentur：通信契約",
         "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html"
+      },
+      {
+        "title": "Bundesnetzagentur：電気・ガスの請求書",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/RechnungenSperrungen/Rechnungen-table.html"
+      },
+      {
+        "title": "Bundesnetzagentur：通信障害",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Stoerung/artikel.html"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1329,7 +1351,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
+      "last_reviewed_at": "2026-12-24",
       "next_review_due": "2027-02-01"
     },
     "home_phrase": {
@@ -1409,8 +1431,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-28",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-11-28",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
     "tags": ["カフェ", "レストラン", "注文", "会計", "A1", "A2"],
     "home_visible": true,
     "home_order": 1,
@@ -1425,16 +1447,16 @@
     "duration": ["15min"],
     "official_sources": [
       {
-        "title": "Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年11月28日確認）",
+        "title": "Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年12月23日確認）",
         "url": "https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf"
       }
     ],
     "disclaimer_type": "language_learning",
     "related_articles": ["shopping-phrases", "travel-german-phrases", "telephone-phrases"],
     "review": {
-      "status": "needs_review",
-      "reviewed_by": "AI-assisted editorial draft; independent review pending",
-      "last_reviewed_at": "2026-11-28",
+      "status": "reviewed",
+      "reviewed_by": "DW Deutschtrainer 54でメニュー・注文・会計依頼を照合。編集部の別会計例について品数・金額・日英対訳を確認。",
+      "last_reviewed_at": "2026-12-23",
       "next_review_due": "2027-05-28"
     },
     "image": "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp",
@@ -1459,7 +1481,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-12-06",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-06",
     "tags": ["クリスマスマーケット", "グリューワイン", "Pfand", "屋台グルメ", "買い物", "A1", "A2", "B1"],
     "home_visible": false,
@@ -1475,7 +1497,7 @@
     "duration": ["30min"],
     "official_sources": [
       {
-        "title": "ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）",
+        "title": "ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月24日確認）",
         "url": "https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"
       },
       {

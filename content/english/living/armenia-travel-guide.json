@@ -30,7 +30,7 @@
   "J-Connectの記事をもとに、AIが日本語で答えます。根拠の記事リンク付き。無料・登録不要。": "The AI answers questions based on J-Connect articles, in Japanese, with references and links. Free and requires no registration.",
   "AIに質問する": "Ask a question",
   "アルメニアは、首都エレバンを拠点に石造りの修道院、山の景色、ラヴァシュや郷土料理を組み合わせたい人に向く旅先です。ドイツからの短期旅行なら4〜6日を出発点にし、国境近くの危険地域を避けて訪問先を選びます。日本の旅券での入国だけでなく、ドイツへ戻るための書類まで確認して計画しましょう。": "Base yourself in Yerevan for Armenia’s stone monasteries, mountain scenery, lavash and regional dishes. Four to six days are a useful starting point for a short trip from Germany. Choose routes well away from high-risk border areas, and check both entry with a Japanese passport and the documents you need to return to Germany.",
-  "掲載写真は編集部が過去に撮影した記録です。施設・道路・景観の現況とは異なる場合があります。": "The photographs featured in this article were taken by the J-Connect editorial team in the past. Current conditions of facilities, roads, and scenery may differ.",
+  "編集部の写真に加え、撮影者と出典を明記した写真を掲載しています。施設や道路、景観は撮影当時と異なる場合があります。": "The photographs include work by the J-Connect team and other photographers credited alongside their images. Facilities, roads and scenery may have changed since the photographs were taken.",
   "この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。": "This map provides a general overview of the regions discussed in the article. Travel times and road conditions should be confirmed using Google Maps and official local guides in each section.",
   "主な拠点の位置関係": "Main hub locations and their relative positions",
   "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。": "Approximate location map of major tourist destinations. Map data: Natural Earth. Prepared by J-Connect editorial team.",
@@ -71,7 +71,7 @@
   "縦方向の柱状節理が見える岩壁": "A rock face with vertical columnar joints",
   "縦方向の柱状節理が見える岩壁。アルメニアで撮影": "A rock face with vertical columnar joints, photographed in Armenia",
   "セヴァン湖は、首都とは違う高地の景観を知る候補です。セヴァナヴァンク周辺から湖を望む行程など、目的を一つに絞ると日帰りでも組み立てやすくなります。湖畔では風が冷たく感じられることがあるため、夏でも羽織るものを用意します。": "Lake Sevan offers a high-altitude landscape very different from the capital. For a day trip, choose one aim, such as the lake view near Sevanavank. Bring an extra layer even in summer, as the wind can feel cool.",
-  "湖があるゲガルクニク州の中でも国境との位置関係で危険度が変わります。単純な「州名で安全」「湖は全部安全」という判断は避け、往復する道路を日本・ドイツ両外務省の警戒地域と照合してください。東岸を含む一周ドライブを自動的に組み込むことは勧めません。": "Travel advice varies within Gegharkunik Province according to proximity to the border. Compare your outward and return roads with the Japanese and German foreign ministries’ advisory maps. A circuit of the lake including the eastern shore needs a separate route assessment.",
+  "セヴァン湖の東側を通る周遊を計画する前に、往路と復路を日本とドイツの両外務省の警戒情報に照らしてください。ドイツ外務省はM14やヴァルデニス以東のM11などの通行に警告を出しています。警告対象の道路を含むルートは避けてください。": "Before planning a circuit along the eastern shore of Lake Sevan, check both legs of your route against Japanese and German travel advisories. Germany’s Federal Foreign Office warns against using the M14 and the section of the M11 east of Vardenis, among other roads. Avoid any route that includes roads under warning.",
   "セヴァナヴァンクの位置": "Sevanavank on the map",
   "緑の平原の向こうにかすむ山並み": "A hazy mountain range beyond a green plain",
   "緑の平原の向こうにかすむ山並み。アルメニアで撮影": "A hazy mountain range beyond a green plain, photographed in Armenia",
@@ -127,7 +127,7 @@
   "保険・荷物・ドイツ側交通費は別": "Excludes insurance, luggage and travel to the airport in Germany.",
   "通貨はアルメニア・ドラム（AMD）。カードで払えるか、日帰り手配に入場料が含まれるかを事前に確認し、両替費用も加えます。価格だけで決めず、帰国便への接続と変更・取消条件を合わせて比較してください。": "The currency is the Armenian dram (AMD). Ask whether cards are accepted and whether admission is included in an excursion. Add currency exchange fees, and compare the return-flight connections and cancellation terms as well as fares.",
   "アルメニアとドイツは1992年に外交関係を樹立しました。現在は貿易や開発協力に加え、DAADの学術交流、ドイツ考古学研究所、Goethe-Institutなどによる文化・教育活動があります。古い修道院を訪れる旅に、現代の都市文化や教育交流という視点を加えると、国を過去の遺産だけで捉えずに済みます。": "Germany and Armenia established diplomatic relations in 1992. Their links include trade and development cooperation, DAAD academic exchanges and the work of the German Archaeological Institute and Goethe-Institut. Contemporary education and city culture add another dimension to a visit centred on historic monasteries.",
-  "日本外務省は、日本国籍者の観光等180日以内の短期滞在を査証免除と案内しています。一方、": "Japan’s Ministry of Foreign Affairs lists visa-free entry for Japanese nationals making short visits of up to 180 days for tourism and similar purposes. Before booking, ",
+  "日本国籍で観光する場合、査証なしで滞在できるのは年間通算180日までです。一方、": "Japanese nationals may visit Armenia for tourism without a visa for a total of up to 180 days per year. Before booking, ",
   "ドイツの在留資格があることと、アルメニアから問題なく帰国便に乗れることは別です。": "check the documents needed to board your return flight to Germany.",
   "ドイツ外務省は、Fiktionsbescheinigung（仮滞在証明書）だけではアルメニアからドイツへ出国できず、有効なカード型滞在許可証が必要とする注意を掲載しています。延長申請中の人は航空券の購入前に、自分の書類について関係当局と航空会社へ確認してください。": "The German Federal Foreign Office warns that Armenian border officials will not allow travellers relying on a German Fiktionsbescheinigung (temporary residence certificate) alone to depart for Germany. Its guidance calls for a valid German residence permit card. If your renewal is pending, check your exact documents with the authorities and the airline before buying tickets.",
   "アゼルバイジャンやトルコとの陸路移動も、地図上の道路があることを根拠に計画しません。国境の開放状況、入国資格、危険地域は別々に確認する必要があります。家族の国籍が異なる場合は一人ずつ条件を調べ、子どもの同行書類も用意します。": "Check border operations, entry eligibility and security advice individually before considering any land journey to Azerbaijan or Türkiye. A road shown on a map does not establish that the crossing is open. If family members hold different passports, check each person’s rules and the documents children may need.",
@@ -191,5 +191,6 @@
   "ガルニで神殿以外に何を見る？": "What is there to see at Garni besides the temple?",
   "ガルニの史跡は神殿だけでなく、城壁や王の浴場跡も含みます。公式案内は、浴場に温度の異なる部屋と床のモザイクが残ると説明しています。神殿の写真を撮ったあと、敷地内で見学できる範囲の城壁と浴場を探すと、崖の上に築かれた場所の使われ方が見えてきます。": "Garni’s archaeological site also includes fortifications and the remains of a royal bathhouse. The site operator identifies rooms of different temperatures and a surviving floor mosaic. After seeing the temple, look for accessible stretches of the walls and the bathhouse to understand how the promontory was used.",
   "現地に60〜90分ほど取るのは編集上の計画例です。エレバンからの往復とゲガルドの見学時間は別に考え、送迎車を手配する場合は待ち時間を両施設で分けて確認してください。料金・開館・立入範囲は訪問日の運営案内を確認します。": "Allowing 60–90 minutes on site is an editorial planning example. Budget separate time for the journey from Yerevan and the visit to Geghard. If booking a vehicle, agree on the time allowed at both stops. Check the operator for admission, opening and access arrangements on your date.",
-  "ガルニ史跡の運営者：所在地と見学案内": "Garni site operator: location and visitor information"
+  "ガルニ史跡の運営者：所在地と見学案内": "Garni site operator: location and visitor information",
+  "アルメニア外務省：年間の査証免除日数": "Armenian Ministry of Foreign Affairs – annual visa-free limit"
 }

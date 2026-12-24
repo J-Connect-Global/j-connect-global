@@ -2325,6 +2325,76 @@
       ]
     },
     {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 24.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Santa_Pauli_2018_24.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-wooden-stalls-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-wooden-stalls-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 27.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Santa_Pauli_2018_27.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-arched-stage-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-arched-stage-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 28.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Santa_Pauli_2018_28.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-lights-under-trees-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-lights-under-trees-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 29.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Santa_Pauli_2018_29.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-illuminated-entrance-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-illuminated-entrance-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 31.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Santa_Pauli_2018_31.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-wheel-and-stall-lane-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-wheel-and-stall-lane-2018-480w.webp"
+      ]
+    },
+    {
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Pauli_2024-12-23_45.jpg",
       "author": "C.Suthorn",

@@ -7,8 +7,8 @@ summary: "ドイツの温泉・テルメ6施設を水着のルール、子ども
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
+updated_at: "2026-12-24"
+last_verified: "2026-12-24"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/germany-therme-spa-guide/"
 article_standard: "2026-11"
@@ -87,11 +87,17 @@ official_sources:
 | 5. バート・ヴィルトバート | 休館 | 10:00〜18:00 | 11:00〜22:00 |
 | 6. エルディング・温浴と屋内の家族エリア | 09:00〜14:00 | 09:00〜17:00 | 11:00〜23:00 |
 
-- 閉館時刻から逆算すると、アーヘンの24日と31日は最終入館が12時30分、入浴終了が13時30分です。正午に着くと水に入れるのは着替えを含めて最大90分。ケルンの31日は17時30分が最終入館です。
+- アーヘンの24日と31日は最終入館12時30分、入浴終了13時30分です。正午に到着しても、受付の列と着替えの分だけ入浴できる時間は90分より短くなります。ケルンの31日は17時30分が最終入館です。
 
-- オイスキルヒェンの公式カレンダーでFamilientag（家族日）と表示されたのは、この3日間では12月24日です。31日と元日は表示がありません。4〜15歳の子と訪れる場合は、券売画面に子どもの年齢を入れ、その日に家族全員分を選べるか確かめましょう。
+- オイスキルヒェンのPalmenparadiesは12月24・25・26日がFamilientag（家族日）。31日と元日は家族日の表示がありません。4〜15歳の子と訪れる場合は、券売画面に年齢を入れ、その日に家族全員分を選べるか確かめましょう。
 
 [ケルンの特別営業](https://www.claudius-therme.de/oeffnungszeiten-preise/) · [アーヘンの最終入館](https://carolus-thermen.de/oeffnungszeiten/) · [デュッセルドルフの営業時間](https://www.vabali.de/duesseldorf/) · [オイスキルヒェンの日付検索](https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/) · [バート・ヴィルトバートの冬休み](https://www.palais-thermal.de/sonderoeffnungszeiten) · [エルディングの区画別営業時間](https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/)
+
+### 12月25・26日なら、朝から入るか午後に行くか
+
+アーヘンの温浴は12月25日が15:00〜23:00、26日は通常どおり09:00〜23:00。両日とも最終入館21:30、入浴終了22:30です。25日の午前ならオイスキルヒェンの家族日が候補です。
+
+オイスキルヒェンのPalmenparadiesは12月25日10:00〜23:00、26日09:00〜23:59。子連れなら、営業時間の長さより、希望する入館枠があるかを先に確認します。予約が取れなければ、26日午前のアーヘンを年齢条件に合わせて検討してください。
 
 ## あなたはどのケース？｜NRW4施設の料金・予約・アクセス
 

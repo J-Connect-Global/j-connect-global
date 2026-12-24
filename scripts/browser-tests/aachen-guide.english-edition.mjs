@@ -138,7 +138,7 @@ for (const edition of ['ja', 'en']) {
       await expect(gallery).toHaveClass(/is-gallery-ready/);
       const thumbnails = gallery.locator('.cologne-gallery-previews figure');
       const additionalPhotos = await thumbnails.count();
-      expect(additionalPhotos).toBeGreaterThanOrEqual([4, 9, 1][index]);
+      expect(additionalPhotos).toBeGreaterThanOrEqual([5, 9, 1][index]);
       await expect(thumbnails.filter({ visible: true })).toHaveCount(Math.min(4, additionalPhotos));
       if (additionalPhotos > 4) {
         await expect(thumbnails.nth(3).locator('[data-gallery-more]')).toHaveText(`+${additionalPhotos - 3}`);

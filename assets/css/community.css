@@ -841,3 +841,14 @@
 .board-grid.is-compact-view .card-body { display:block; padding:10px; min-height:0; }
 .board-grid.is-compact-view .card-title { display:block; font-size:.93rem; line-height:1.4; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; }
 .board-grid.is-compact-view .save-button { top:50%; transform:translateY(-50%); right:8px; }
+
+    /* Keep the chat launcher in the action bar, clear of the cards' save buttons. */
+    @media (max-width:860px){
+      body:has(#communitySearch) .mobile-action-bar{padding-right:72px}
+      body:has(#communitySearch) .mobile-action-bar .btn{min-width:0;padding-inline:6px}
+      body:has(#communitySearch):has(.mobile-action-bar) #jcChatWidget:not(.is-open){
+        right:12px;
+        bottom:calc(10px + env(safe-area-inset-bottom));
+      }
+      #cards .save-button{scroll-margin-bottom:calc(76px + env(safe-area-inset-bottom))}
+    }

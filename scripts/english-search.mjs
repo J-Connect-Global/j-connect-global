@@ -59,5 +59,5 @@ export function buildEnglishSearchIndex(site, rewriteUrl) {
     if (item.image_credit) index.image_credit = indexLabels[item.image_credit] || item.image_credit;
     entries.push(index);
   }
-  fs.writeFileSync(path.join(data, 'search-index-en.json'), JSON.stringify(entries) + '\n');
+  fs.writeFileSync(path.join(data, 'search-index-en.json'), '[\n' + entries.map(item => JSON.stringify(item)).join(',\n') + '\n]\n');
 }

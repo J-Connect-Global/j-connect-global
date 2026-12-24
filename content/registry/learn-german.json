@@ -1423,8 +1423,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-28",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-11-28",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
     "tags": ["カフェ", "レストラン", "注文", "会計", "A1", "A2"],
     "home_visible": true,
     "home_order": 1,
@@ -1439,16 +1439,16 @@
     "duration": ["15min"],
     "official_sources": [
       {
-        "title": "Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年11月28日確認）",
+        "title": "Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年12月23日確認）",
         "url": "https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf"
       }
     ],
     "disclaimer_type": "language_learning",
     "related_articles": ["shopping-phrases", "travel-german-phrases", "telephone-phrases"],
     "review": {
-      "status": "needs_review",
-      "reviewed_by": "AI-assisted editorial draft; independent review pending",
-      "last_reviewed_at": "2026-11-28",
+      "status": "reviewed",
+      "reviewed_by": "DW Deutschtrainer 54でメニュー・注文・会計依頼を照合。編集部の別会計例について品数・金額・日英対訳を確認。",
+      "last_reviewed_at": "2026-12-23",
       "next_review_due": "2027-05-28"
     },
     "image": "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp",

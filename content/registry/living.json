@@ -1108,7 +1108,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "NRW",
@@ -1265,7 +1265,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-12-15",
     "tags": [
       "子連れ",
@@ -1350,9 +1350,7 @@
       "durations": [
         "day"
       ]
-    },
-    "image": "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp",
-    "image_alt": "北公園の日本庭園で、池のそばに松や小道が続く"
+    }
   },
   {
     "id": "T008",
@@ -1365,7 +1363,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-12-15",
     "tags": [
       "子連れ",
@@ -1452,7 +1450,7 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2027-01-02"
+      "next_review_due": "2026-12-18"
     },
     "image_caption": "ケルンのライン公園の芝生と園路、対岸の大聖堂（2006年撮影）",
     "travel": {
@@ -1727,7 +1725,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "ベルリン",
@@ -2246,7 +2244,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-12-15",
     "tags": [
       "ミュンヘン",

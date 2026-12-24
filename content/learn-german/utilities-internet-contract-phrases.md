@@ -9,8 +9,8 @@ tags: ["電気", "インターネット", "引っ越し", "解約", "Zählerstan
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-12-02"
-last_verified: "2026-08-01"
+updated_at: "2026-12-24"
+last_verified: "2026-12-24"
 canonical_url: "/germany/ja/learn-german/utilities-internet-contract-phrases/"
 image_alt: "新居の電気メーター番号とインターネット契約書を見ながらカスタマーサービスへ電話する様子"
 official_sources:
@@ -20,14 +20,20 @@ official_sources:
     url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/artikel.html"
   - title: "Bundesnetzagentur：通信契約"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html"
+  - title: "Bundesnetzagentur：電気・ガスの請求書"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/RechnungenSperrungen/Rechnungen-table.html"
+  - title: "Bundesnetzagentur：通信障害"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Stoerung/artikel.html"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # 電気・インターネット契約で使うドイツ語｜開通・引っ越し・解約のフレーズ
 
-電力会社や通信会社への連絡では、**住所、日付、顧客番号、メーター番号、希望する処理**を最初に分けて伝えると話が進みます。
+電力会社や通信会社への連絡は、まず住所・日付・用件の3点を伝えます。契約済みなら顧客番号、電気の連絡なら必要に応じてメーター番号と検針値を添えます。
 
 `Ich bin umgezogen.`（引っ越しました）だけでは、旧契約を終了したいのか、新住所へ移したいのか分かりません。`abmelden`、`anmelden`、`umziehen`、`kündigen`を使い分けます。
+
+電話前は下の12文から用件に合うものを選び、電話後は受付番号・次回の連絡予定・書面確認の有無を控えましょう。契約条件は会社の正式な書面で確認します。
 
 ## まず覚える12文
 
@@ -64,9 +70,20 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ZählernummerとZählerstandは似ています。
 
 - `Zählernummer`：メーター機器の識別番号
-- `Zählerstand`：その時点の使用量の数値
+- `Zählerstand`：その時点のメーター表示値（累積値）
 
 電話では、`Die Nummer ist ...`だけにせず、どちらかを必ず言います。
+
+以下は架空の検針記録です。入居時の表示値とその後の使用量を分けて読んでみましょう。
+
+| 表示・記録 | 架空例 | 伝える内容 |
+| --- | --- | --- |
+| Zählernummer | [メーター番号] | 機器を識別する番号 |
+| Zählerstand beim Einzug | 12 295 kWh | 入居日の表示値 |
+| Aktueller Zählerstand | 12 345 kWh | 今回の表示値 |
+| Verbrauch | 50 kWh | 2つの表示値の差（この例の場合） |
+
+数字を復唱するときは、`Habe ich Sie richtig verstanden: 12 345 Kilowattstunden?`（12,345 kWhで正しいでしょうか）と確認できます。メーター写真や顧客情報は、確認済みの契約会社の公式窓口だけに送ります。
 
 ## 電気料金を確認する
 
@@ -152,6 +169,14 @@ ZählernummerとZählerstandは似ています。
 
 ## 引っ越し：契約を移すか終了するか
 
+退去日を連絡すること、新居への回線移転を依頼すること、解約の意思を伝えることは別の用件です。どの処理を希望するか、次の表で選びます。
+
+| 目的 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 退去手続きの相談 | Was muss ich tun, um den Strom an meiner bisherigen Adresse abzumelden? | 旧住所の電気の利用終了を届けるには、何をすればよいですか。 |
+| 新住所への移転 | Ich möchte meinen Internetanschluss an die neue Adresse verlegen lassen. | インターネット回線を新住所へ移したいです。 |
+| 解約日の問い合わせ | Zu welchem Termin kann ich den Vertrag frühestens kündigen? | 最も早く解約できる日はいつですか。 |
+
 ### 電気
 
 | 目的 | ドイツ語 | 日本語 |
@@ -179,13 +204,20 @@ ZählernummerとZählerstandは似ています。
 
 > Sehr geehrte Damen und Herren,
 > hiermit kündige ich meinen Vertrag mit der Kundennummer [番号] zum nächstmöglichen Termin.
-> Bitte bestätigen Sie mir schriftlich das Vertragsende und das Datum der letzten Belieferung.
-> Meine Vertragsadresse lautet: [旧住所]
-> Meine neue Anschrift für die Schlussrechnung lautet: [新住所]
+> Bitte bestätigen Sie mir das Vertragsende schriftlich.
+> Der Vertrag betrifft meine bisherige Wohnung in [旧住所].
 > Mit freundlichen Grüßen
 > [氏名]
 
-`zum nächstmöglichen Termin`は可能な最短日という意味です。特定の日付で終了できる根拠がある場合は、その日付と理由を明記します。
+`zum nächstmöglichen Termin`は解約できる最も早い日という意味で、即日ではありません。`Ich möchte kündigen.`は意向を伝える表現、`Hiermit kündige ich …`は解約の意思を正式に伝える表現です。送信前に契約に適用される通知方法と条件を確認します。
+
+メールの意味：顧客番号[番号]の契約を解約できる最も早い日で終了したいので、契約終了日を書面で確認してください。契約住所は[旧住所]です。
+
+| 追加する用件 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 電気の最終供給日 | Bitte bestätigen Sie mir auch das Datum der letzten Stromlieferung. | 電気の最終供給日も確認してください。 |
+| 電気の最終請求 | Bitte schicken Sie die Schlussrechnung an meine neue Anschrift in [新住所]. | 最終請求書の送付先は[新住所]です。 |
+| ネットの機器返却 | Muss ich den Router zurücksenden, und wenn ja, bis wann? | ルーターの返送が必要ですか。必要なら期限はいつですか。 |
 
 ## メーター値を送るメール
 
@@ -197,6 +229,8 @@ ZählernummerとZählerstandは似ています。
 > Bitte bestätigen Sie mir den Vertragsbeginn und den erfassten Zählerstand schriftlich.
 > Mit freundlichen Grüßen
 > [氏名]
+
+メールの意味：入居日と住所、メーター番号、入居日の検針値を伝え、契約開始日と登録された検針値について書面確認を求めます。写真を添付していない場合は、添付を意味する一文を削除してください。
 
 ## よく聞く返答
 

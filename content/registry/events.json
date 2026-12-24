@@ -724,19 +724,19 @@
     "title": "ケルン東アジア美術館2026｜日本・中国・韓国を比べて見る",
     "slug": "cologne-east-asian-art-museum-2026",
     "image_url": "/assets/img/events/cologne-east-asian-art-museum-2026.webp",
-    "image": "/assets/images/events/cologne-mok-exterior.webp",
-    "image_alt": "アーヘナー池の水面とケルン東アジア美術館のレンガ造りの外観、秋の木々",
+    "image": "/assets/img/events/cologne-east-asian-art-museum-2026.webp",
+    "image_alt": "東アジアの陶磁器や漆芸を展示する静かな美術館を見学する来館者",
     "image_caption": "AI生成の編集イメージ。実際の美術館内装・展示作品・来館者を撮影または複製したものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "芸術・文化",
-    "summary": "ケルン東アジア美術館の開館時間・入館料・年末年始の休館日と、日本・中国・韓国の美術を比べる鑑賞プラン。所蔵品と建物の実写真、2026〜27年の展覧会情報を紹介します。",
+    "summary": "ケルン東アジア美術館の2026年展示を、日本美術だけ切り離さず、中国・韓国との共通点と違い、宗教・素材・現代作家の対話から紹介。作品を比較して見る視点を解説します。",
     "url": "/germany/ja/events/cologne-east-asian-art-museum-2026/",
     "markdown_path": "/content/events/cologne-east-asian-art-museum-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-23",
-    "last_verified": "2026-12-23",
+    "updated_at": "2026-08-30",
+    "last_verified": "2026-08-29",
     "tags": [
       "ケルン",
       "日本美術",
@@ -757,10 +757,6 @@
     "official_url": "https://museum-fuer-ostasiatische-kunst.de/Exhibitions",
     "official_sources": [
       {
-        "title": "東アジア美術館の歴史と建築（2026年12月23日確認）",
-        "url": "https://museum-fuer-ostasiatische-kunst.de/Museum"
-      },
-      {
         "title": "ケルン東アジア美術館 展覧会一覧",
         "url": "https://museum-fuer-ostasiatische-kunst.de/Exhibitions"
       },
@@ -771,22 +767,6 @@
       {
         "title": "East Asia in Motion",
         "url": "https://museum-fuer-ostasiatische-kunst.de/East-Asia-in-Motion"
-      },
-      {
-        "title": "漆芸展（Layers and Cuts）",
-        "url": "https://museum-fuer-ostasiatische-kunst.de/Layers-and-Cuts"
-      },
-      {
-        "title": "馬の年を祝う展覧会（Celebrating the Lunar Year of the Horse）",
-        "url": "https://museum-fuer-ostasiatische-kunst.de/Celebrating-the-Lunar-Year-of-the-Horse"
-      },
-      {
-        "title": "生きる像（Living Images）",
-        "url": "https://museum-fuer-ostasiatische-kunst.de/Living-Images"
-      },
-      {
-        "title": "99の器、一つの宇宙（終了済み）",
-        "url": "https://museum-fuer-ostasiatische-kunst.de/99-Bowls-One-Cosmos"
       },
       {
         "title": "Gods, spirits and demons 日本常設展示",
@@ -801,8 +781,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-23",
-      "next_review_due": "2027-01-15"
+      "last_reviewed_at": "2026-08-29",
+      "next_review_due": "2026-10-20"
     }
   },
   {
@@ -10245,21 +10225,21 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-18"
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2027-11-15"
     },
     "title": "ドイツのクリスマスイブの過ごし方｜贈り物を開ける時間、礼拝、招かれたときのドイツ語",
     "category": "季節・文化",
-    "summary": "ドイツのクリスマスイブ、Heiligabendの過ごし方を紹介。贈り物を開けるBescherungの由来、招待への返事と手土産、子連れでの礼拝の探し方、2026年のデュッセルドルフで買い物やマーケットに行ける時間をまとめました。",
+    "summary": "ドイツのクリスマスイブに招かれたときのドイツ語、贈り物、手土産を紹介。2026年12月24日のデュッセルドルフでは、子連れで行ける礼拝と市中心部のマーケット、NRWの買い物時間を確認できます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-24",
     "canonical_url": "/germany/ja/events/columns/christmas-eve-in-germany/",
     "tags": [
       "クリスマスイブ",
       "贈り物",
       "デュッセルドルフ"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "german-christmas-dinner",
       "german-japanese-christmas-traditions",
@@ -10273,6 +10253,10 @@
     "official_url": "https://www.evdus.de/kalender/weihnachten",
     "official_sources": [
       {
+        "title": "デュッセルドルフ福音主義教会：2026年12月24日の礼拝一覧（2026年12月24日確認）",
+        "url": "https://www.evdus.de/b/gottesdienste-an-heiligabend-70391797"
+      },
+      {
         "title": "デュッセルドルフ福音主義教会：季節の行事予定（2026年11月29日確認）",
         "url": "https://www.evdus.de/kalender/weihnachten"
       },
@@ -10285,20 +10269,16 @@
         "url": "https://www.deutschland.de/de/topic/leben/wie-deutschland-weihnachten-feiert"
       },
       {
-        "title": "NRW州店舗営業時間法 第4条ほか（2026年11月29日確認）",
+        "title": "NRW州店舗営業時間法 第4条ほか（2026年12月24日確認）",
         "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
       },
       {
-        "title": "NRW州の祝日法 第2条（ラインラント福音主義教会収録）（2026年11月29日確認）",
+        "title": "NRW州の祝日法 第2条（ラインラント福音主義教会収録）（2026年12月24日確認）",
         "url": "https://www.kirchenrecht-ekir.de/document/2956"
       },
       {
-        "title": "Visit Düsseldorf：市中心部の特別営業時間（2026年11月29日確認）",
+        "title": "Visit Düsseldorf：市中心部の特別営業時間（2026年12月24日確認）",
         "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
-      },
-      {
-        "title": "dm：季節限定商品の表示価格（2026年11月29日確認）",
-        "url": "https://www.dm.de/app-root-context/dmbio-weihnachts-limited-edition-940478"
       }
     ],
     "image": "/assets/img/events/christmas-eve-in-germany.webp",

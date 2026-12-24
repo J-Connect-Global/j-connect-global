@@ -17716,6 +17716,58 @@
         "/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223.webp",
         "/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Aachen Christmas Market (10. Dezember 2017).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Christmas_Market_(10._Dezember_2017).jpg",
+      "author": "Nima j72",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-1-markt-snowfall-2017.webp",
+        "/assets/images/events/aachen-venue-1-markt-snowfall-2017-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Aachener Weihnachtsmarkt 2021 (51724976087).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Weihnachtsmarkt_2021_(51724976087).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/aachen-venue-2-katschhof-cathedral-lane-2021.webp",
+        "/assets/images/events/aachen-venue-2-katschhof-cathedral-lane-2021-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "AC Weihnachtsmarkt Rathaus.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_Weihnachtsmarkt_Rathaus.jpg",
+      "author": "Geolina163",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-2-katschhof-town-hall-lights-2010.webp",
+        "/assets/images/events/aachen-venue-2-katschhof-town-hall-lights-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Cathédrale d'Aix-la-Chapelle 14.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_d%27Aix-la-Chapelle_14.jpg",
+      "author": "Alex Riechert",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-2-katschhof-cloister-stalls-2009.webp",
+        "/assets/images/events/aachen-venue-2-katschhof-cloister-stalls-2009-480w.webp"
+      ]
     }
   ]
 }

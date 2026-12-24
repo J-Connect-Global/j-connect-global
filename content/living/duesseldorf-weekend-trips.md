@@ -8,7 +8,7 @@ summary: "デュッセルドルフから車・鉄道で行ける週末旅行先3
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-23"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/living/duesseldorf-weekend-trips/"
 image: "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp"
@@ -80,9 +80,9 @@ official_sources:
 :::
 
 - **ドイツ・片道**　車 35分〜1時間。鉄道・バス 1〜1時間30分。Essen方面からトラムでZollvereinへ。
-- **おすすめの季節・子連れ**　春・秋／降雨時は博物館。広い敷地ではコークス工場まで欲張らず、第12立坑の一帯で折り返す。
+- **おすすめの季節・子連れ**　12月24・25・31日はRuhr Museumも案内所も休館。雨なら別日に。屋外だけなら第12立坑一帯で折り返す。
 - **現地予算と予約**　大人1人1日€15〜45。屋外敷地は無料。産業施設内部のガイドは公式サイトのFührungenで言語・年齢・集合場所を選ぶ。
-- **現地の目印**　Zeche Zollverein・Ehrenhof入口、Gelsenkirchener Straße、Essen。[施設・観光局の公式案内](https://www.zollverein.de/besuch-planen/anfahrt/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Zeche%20Zollverein%E3%83%BBEhrenhof%E5%85%A5%E5%8F%A3%E3%80%81Gelsenkirchener%20Stra%C3%9Fe%E3%80%81Essen%20%E3%83%89%E3%82%A4%E3%83%84)
+- **現地の目印**　Zeche Zollverein・Ehrenhof入口、Gelsenkirchener Straße、Essen。[施設・観光局の公式案内](https://www.zollverein.de/news/oeffnungszeiten-waehrend-der-feiertage-auf-dem-unesco-welterbe-zollverein/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Zeche%20Zollverein%E3%83%BBEhrenhof%E5%85%A5%E5%8F%A3%E3%80%81Gelsenkirchener%20Stra%C3%9Fe%E3%80%81Essen%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ゾーリンゲン｜ブルク城
 
@@ -101,12 +101,12 @@ official_sources:
 
 - **ドイツ・片道**　車 35分〜1時間。鉄道・バス 1時間15分〜2時間。Solingen Mitteでバスに乗り換え、Burg Seilbahn下車後に上る。
 - **おすすめの季節・子連れ**　春〜秋。城内巡回路へベビーカーは持ち込めず、案内所に置ける。抱っこひも持参なら城の上側から入ると坂が短い。
-- **現地予算と予約**　大人1人1日€25〜50。通常入場は大人€10、3〜15歳€5。特別催事は別設定。公式イベントカレンダーを見て訪問日を選ぶ。
+- **現地予算と予約**　大人1人1日€25〜50。通常入場は大人€10、3〜15歳€5。城は12月24・25・31日休館。特別催事は料金と日程を別途確認。
 - **現地の目印**　Schloss Burg、Schlossplatz 2、42659 Solingen。[施設・観光局の公式案内](https://www.schlossburg.de/information/preise-zeiten/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schloss%20Burg%E3%80%81Schlossplatz%202%E3%80%8142659%20Solingen%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ブリュール｜アウグストゥスブルク宮殿
 
-駅を出て宮殿へ。到着時に内部の見学枠を確かめ、待ち時間を庭園に。時間と体力があれば別邸Falkenlustまで並木道を歩く。
+駅から宮殿前の庭園へ。庭園は通年開園。屋内が目的なら、訪問前に宮殿と別邸の開館を分けて確認する。
 
 :::market-venue-gallery
 ![ブリュールのアウグストゥスブルク宮殿の外観](/assets/images/living/t022-bruehl.webp "ブリュールのアウグストゥスブルク宮殿の外観")
@@ -121,8 +121,8 @@ official_sources:
 
 - **ドイツ・片道**　車 40分〜1時間15分。鉄道・バス 45分〜1時間20分。Köln経由または直通でBrühl駅。
 - **おすすめの季節・子連れ**　春末〜秋。低年齢なら宮殿前の花壇で折り返す。別邸往復と館内見学を連続させないと昼寝の時刻を守りやすい。
-- **現地予算と予約**　大人1人1日€20〜45。宮殿窓口で購入。アウグストゥスブルクの60分ガイドは大人€11、別邸のみ€8、共通券€17。10人以上と特別ガイドは事前予約。
-- **現地の目印**　Schloss Augustusburg、Brühl駅西側。[施設・観光局の公式案内](https://www.schlossbruehl.de/tickets-und-preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schloss%20Augustusburg%E3%80%81Br%C3%BChl%E9%A7%85%E8%A5%BF%E5%81%B4%20%E3%83%89%E3%82%A4%E3%83%84)
+- **現地予算と予約**　両館は2027年2月末まで休館。別邸は3月2日再開予定。アウグストゥスブルク宮殿の再開日は未定。庭園の開門時間は公式案内へ。
+- **現地の目印**　Schloss Augustusburg、Brühl駅西側。[施設・観光局の公式案内](https://www.schlossbruehl.de/schloss-augustusburg-in-bruehl-nrw/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schloss%20Augustusburg%E3%80%81Br%C3%BChl%E9%A7%85%E8%A5%BF%E5%81%B4%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### クサンテン｜ローマ都市遺跡
 
@@ -141,7 +141,7 @@ official_sources:
 
 - **ドイツ・片道**　車 50分〜1時間20分。鉄道・バス 1時間15分〜2時間。DuisburgからXantenへ、駅から入口は別途徒歩。
 - **おすすめの季節・子連れ**　春〜初秋。子どもと一緒なら神殿や円形闘技場を選んで歩き、雨が強ければ屋内展示を中心にする。
-- **現地予算と予約**　大人1人1日€25〜45。公園・博物館は大人€11、18歳未満無料。団体ガイドや体験はLVRの予約窓口へ。冬季は使用する入口も確認。
+- **現地予算と予約**　大人1人1日€25〜45。公園・博物館は大人€11、18歳未満無料。12月24・25・31日は休園・休館、元日開館。冬は来園口を確認。
 - **現地の目印**　LVR-Archäologischer Park Xanten、港の神殿入口 Am Rheintor、46509 Xanten。[施設・観光局の公式案内](https://www.lvr.de/archaeologischer-park-xanten/ihr-besuch/eintrittspreise-und-oeffnungszeiten/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LVR-Arch%C3%A4ologischer%20Park%20Xanten%E3%80%81%E6%B8%AF%E3%81%AE%E7%A5%9E%E6%AE%BF%E5%85%A5%E5%8F%A3%20Am%20Rheintor%E3%80%8146509%20Xanten%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### アーヘン｜大聖堂と旧市街
@@ -179,7 +179,7 @@ official_sources:
 :::
 
 - **ドイツ・片道**　車 50分〜1時間25分。鉄道・バス 1時間20分〜2時間。Bonn Hbfから市電66番などでKönigswinterへ、山麓駅まで別途徒歩。
-- **おすすめの季節・子連れ**　晴れた春〜秋。ベビーカー積載には寸法・混雑条件がある。山頂の展望を主目的にすれば、城跡までの急坂を外せる。
+- **おすすめの季節・子連れ**　登山鉄道は12月21〜31日運休。2027年1月1日と1〜2月の土日は11〜18時。運休日は旧市街とライン川岸へ。ベビーカーの積載条件を確認。
 - **現地予算と予約**　大人1人1日€30〜55。2026年通常運賃は登山鉄道往復が大人€14、4〜13歳€7。公式Ticketsまたは山麓駅。城の入場を含む券は別商品。
 - **現地の目印**　Drachenfelsbahn山麓駅、Drachenfelsstraße 53、Königswinter。[施設・観光局の公式案内](https://www.drachenfelsbahn.de/preise) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Drachenfelsbahn%E5%B1%B1%E9%BA%93%E9%A7%85%E3%80%81Drachenfelsstra%C3%9Fe%2053%E3%80%81K%C3%B6nigswinter%20%E3%83%89%E3%82%A4%E3%83%84)
 
@@ -398,7 +398,7 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 
 - **ドイツ・片道**　車 1時間45分〜2時間30分。鉄道・バス 2時間15分〜3時間20分。Koblenzでモーゼル川沿いの列車に乗り換えCochem駅へ。
 - **おすすめの季節・子連れ**　晩春／ブドウ畑の色づく秋。城へは坂道。季節運行の701番シャトルを使う場合は、幼児が歩ける残りの距離と帰りの便を確認する。
-- **現地予算と予約**　大人1人1日€25〜55。通常の城内ガイドは約40分、予約不要。大人は2026年€10、2027年€12。冬季・催事日は最終見学時刻や実施言語を確認。
+- **現地予算と予約**　大人1日€25〜55。城内案内は約40分、一般€10（2026年）・€12（2027年）。12月24日最終13時、25日は城内案内なし。26日〜1月10日は最終15時。休止日は対岸の川辺へ。
 - **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ベルンカステル＝クース｜モーゼルのワイン産地
@@ -433,7 +433,7 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 :::
 
 - **オランダ・片道**　車 1時間30分～2時間。鉄道・バス オッテルロー入口まで2時間15分～3時間。Arnhemでバスに乗換、Ingang Otterloを検索。
-- **おすすめの季節・子連れ**　初夏・夏の終わり。風の弱い日。子供用自転車は補助輪なし。後部チャイルドシート付きもある。長距離をこげない場合は園内中心部と地下の自然展示Museonderに絞る。
+- **おすすめの季節・子連れ**　11〜3月は公園9〜18時、白い自転車9:30〜17:30。冬もオッテルロー入口を確認。子供用は補助輪なし、後部チャイルドシート付きもある。短距離なら園内中心とMuseonderへ。
 - **現地予算と予約**　大人1人1日€30～65。入園は13歳以上が2026年€13.85、2027年€14.35。入口での支払いはカードのみ。クレラー＝ミュラー美術館は別料金なので、公式サイトで入館枠も確認。
 - **現地の目印**　オッテルロー入口, Houtkampweg 9, Otterlo。[施設・観光局の公式案内](https://hogeveluwe.nl/en/plan-your-trip/admission-prices) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%83%E3%83%86%E3%83%AB%E3%83%AD%E3%83%BC%E5%85%A5%E5%8F%A3%2C%20Houtkampweg%209%2C%20Otterlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
@@ -509,7 +509,7 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 :::
 
 - **ベルギー・片道**　車 2時間30分〜3時間30分。鉄道・バス 4時間15分〜5時間30分。Liège-Guillemins、Namurで乗換。
-- **おすすめの季節・子連れ**　春〜初秋。川辺と展望を楽しめる晴天日。要塞の見学は公式目安約90分。階段を避けたい日は山上の駐車場を起点にし、内部の段差も先に問い合わせる。
+- **おすすめの季節・子連れ**　川辺と展望なら晴れた日。要塞見学は約90分。ロープウェーは改修で運休中。中心街から408段の階段を上るか、車で山上の無料駐車場へ。館内の段差は事前に確認。 [ディナン要塞への行き方](https://www.citadellededinant.be/actualites/citadelle-de-dinant-mnd)
 - **現地予算と予約**　大人1人1日€30〜55。基本券は大人€15、4〜12歳€13。当日は上下の窓口で購入可。ハイシーズンのオンライン予約は24時間前まで。
 - **現地の目印**　ディナン要塞の麓、Place Reine Astrid, 5500 Dinant。[施設・観光局の公式案内](https://www.citadellededinant.be/tarifs-horaires) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%82%A3%E3%83%8A%E3%83%B3%E8%A6%81%E5%A1%9E%E3%81%AE%E9%BA%93%E3%80%81Place%20Reine%20Astrid%2C%205500%20Dinant%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
@@ -546,7 +546,7 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 :::
 
 - **ベルギー・片道**　車 2時間45分〜3時間45分。鉄道・バス 3〜4時間30分。Bruxelles-MidiからICでGent-Sint-Pietersへ。旧市街はさらに公共交通で移動。
-- **おすすめの季節・子連れ**　春〜秋。夕暮れの川岸を歩くなら夏。城内部の階段を避けたい場合は橋から濠と城壁を見て、川沿いの散歩を長めに。車で中心部へ入る場合は観光局ページの低排出ゾーン案内を確認。
+- **おすすめの季節・子連れ**　城は12月24・25・31日と1月1日休館。閉館日や階段を避けたい日は、グラスレイとコーレンレイを歩く。車で中心部へ入る前に低排出ゾーンを確認。
 - **現地予算と予約**　大人1人1日€30〜60。城は一般€15、12歳未満無料。観光局のKoop je ticketから時間枠を選ぶ。
 - **現地の目印**　Gravensteen, Sint-Veerleplein 11, 9000 Gent。[施設・観光局の公式案内](https://visit.gent.be/nl/zien-doen/gravensteen) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Gravensteen%2C%20Sint-Veerleplein%2011%2C%209000%20Gent%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 

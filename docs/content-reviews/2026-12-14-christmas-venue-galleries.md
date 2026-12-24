@@ -10,6 +10,12 @@
 
 [Flickrの原典](https://www.flickr.com/photos/charles79/52576450211/)・[同じ日のナッツ屋台](https://www.flickr.com/photos/charles79/52575993262/)・[2022年の主催者案内](https://www.visitduesseldorf.de/_Resources/Persistent/75863d1a662f28e636d7923b2de8c03b2b07f290/Weihnachten_2022_Kinderprogramm_Online.pdf)
 
+## 2026年12月24日の追加調査・デュッセルドルフのシャドー通り
+
+⑥シャドー通りへ、Kürschnerが2025年12月28日に撮影した屋台「Weihnachtsgrill」と来場者の実写を1枚追加。写真内の通り名と屋台の看板、観光局の出店所在地で会場を照合。原典はCC0。縦横比を保ち、縮小・WebP変換した。代表1枚と追加3枚で、残り5枚は同じ会場の開催風景と再掲載条件を確認できるカットが未確定。
+
+[写真原典と撮影日](https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Schadowstra%C3%9Fe,_D%C3%BCsseldorf,_Dezember_2025.jpg)・[観光局の出店案内](https://www.visitduesseldorf.de/attraktionen/weihnachtsgrill-933de9747c)・[利用条件](https://creativecommons.org/publicdomain/zero/1.0/)
+
 ## 2026年12月24日の追加調査・デュッセルドルフのシャドー広場
 
 デュッセルドルフ④に、2023年11月24日にKürschnerが撮影した屋台の写真1枚を追加した。白い童話の切り絵と屋根全体を縁取る照明は、シャドー広場のメルヘンマーケットの装飾として主催者の案内に記載がある。2022年12月6日に同広場で撮影された別の屋台の屋根とも照合した。同じ撮影者の別写真は商品の近接写真や赤い屋台で、掲載会場を特定できないため選外。原典はCC0。

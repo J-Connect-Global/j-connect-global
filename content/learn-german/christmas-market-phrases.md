@@ -8,7 +8,7 @@ summary: "クリスマスマーケットで使えるドイツ語をA1〜B1向け
 status: "published"
 published: true
 published_at: "2026-12-06"
-updated_at: "2026-12-06"
+updated_at: "2026-12-24"
 last_verified: "2026-12-06"
 next_review: "2027-11-01"
 tags: ["クリスマスマーケット","グリューワイン","Pfand","屋台グルメ","買い物","A1","A2","B1"]
@@ -18,15 +18,15 @@ image_alt: "ミュンヘンのクリスマスマーケットで木のカウン�
 image_caption: "ミュンヘンのクリスマスマーケットのグリューワイン。2024年撮影。"
 image_credit: "Bastian Riccardi / Pexels"
 related_articles: ["cafe-restaurant-phrases","christmas-new-year-greetings","travel-german-phrases","shopping-phrases"]
-official_sources: [{"title":"ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"},{"title":"ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/"},{"title":"Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）","url":"https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html"},{"title":"Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）","url":"https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit"}]
+official_sources: [{"title":"ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月24日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"},{"title":"ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/"},{"title":"Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）","url":"https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html"},{"title":"Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）","url":"https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit"}]
 image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 ---
 
 # ドイツのクリスマスマーケットで使えるドイツ語｜グリューワインの注文・Pfand・屋台グルメ・お土産の実践会話
 
-湯気の立つグリューワインを頼む、屋台で初めて見る料理について質問する、カップを返してお金を受け取る。ドイツのクリスマスマーケットでは、レストランとは違う短いやり取りが何度もあります。このガイドでは、初めての人でも使えるA1の一言から、食材や返却条件を確認するA2、友人と感想を話すB1まで、訪問の流れに沿って練習します。
+屋台で「Mit Schuss?」と聞かれたら、何と答えますか？ 注文からカップの返却まで、まずは次の12文で練習しましょう。
 
-文例・会話・練習中の金額はすべて編集部作成の架空の学習例です。商品の提供、価格、デポジット、返却先、支払い方法、設備は会場や屋台によって異なります。看板や係員の案内を確認してください。
+価格と会話は練習用の架空例です。実際の料金や返却条件は各屋台で確認してください。
 
 ## まず覚える12のフレーズ
 
@@ -43,9 +43,11 @@ image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 - `Ist hier noch frei?` ここは空いていますか？
 - `Könnten Sie das bitte wiederholen?` もう一度言っていただけますか？
 
+**注文前に** Ohne Schuss でも元のワインにはアルコールが含まれます。ノンアルコールなら alkoholfrei と確認を。
+
 ## 会場に着いたら：案内板・営業時間・列
 
-**語彙・看板表現**
+**単語・表示**
 
 - `der Weihnachtsmarkt, die Weihnachtsmärkte` クリスマスマーケット
 - `der Stand, die Stände` 屋台・出店
@@ -59,7 +61,7 @@ image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 - `der Treffpunkt, die Treffpunkte` 集合場所
 - `die Bühne, die Bühnen` ステージ
 
-**実践フレーズ**
+**使える一言**
 
 - `Wo ist der Eingang zum Weihnachtsmarkt?` マーケットの入口はどこですか？
 - `Bis wann hat der Markt heute geöffnet?` 今日は何時まで開いていますか？
@@ -71,9 +73,32 @@ image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 - `Dürfen wir uns hier dazustellen?` ここに一緒に立ってもいいですか？
 - `Wo findet das Konzert statt?` コンサートはどこで行われますか？
 
+### 12月24日から年末：営業時間の看板を読む
+
+Heiligabend（12月24日）、Weihnachtsfeiertage（25・26日）、Silvester（31日）は会場と屋台の両方を確認します。次の看板は架空の例です。
+
+- `Am 24.12. nur bis 14 Uhr geöffnet` 12月24日は14時までの短縮営業。
+- `Am 25. und 26.12. geschlossen` 12月25日と26日は休業。
+- `Ab dem 27.12. wieder geöffnet` 12月27日から営業再開。
+- `Bis einschließlich 30.12. geöffnet` 12月30日も営業し、その日で終了。
+- `Öffnungszeiten einzelner Stände können abweichen` 個別の屋台で営業時間が異なる場合があります。
+
+**日付と時刻を聞き返す**
+
+- `Hat der Markt am 26. Dezember geöffnet?` マーケットは12月26日に営業していますか？
+- `Hat dieser Stand morgen auch geöffnet?` この屋台も明日は営業していますか？
+- `Ist der Markt bis zum 27. Dezember geöffnet oder erst ab dem 27. Dezember?` 市場は12月27日まで営業ですか、それとも27日からですか？
+- `Also am 24. Dezember nur bis 14 Uhr, richtig?` つまり12月24日は14時までですね？
+
+A2練習　ab は「〜から」、bis einschließlich は「その日を含めて〜まで」。再開日と最終日を声に出しましょう。
+
+- `Können Sie mir die Öffnungszeiten für diesen Tag zeigen?` この日の営業時間を見せていただけますか？
+
+- [クリスマス後も楽しめるNRWのマーケット案内](/germany/ja/events/nrw-christmas-markets-after-christmas-2026/)
+
 ## 飲み物の注文：Glühwein・Punsch・mit Schuss
 
-**語彙・看板表現**
+**単語・表示**
 
 - `der Glühwein` 温めたスパイス入りワイン
 - `der rote Glühwein` 赤のグリューワイン
@@ -88,9 +113,9 @@ image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 - `die Tasse, die Tassen` 持ち手付きカップ
 - `der Becher, die Becher` カップ・容器
 
-Mit Schuss? は、ラム酒やアマレットなどを追加するか尋ねる表現です。Ohne Schuss は追加しないという意味で、元のグリューワインがノンアルコールになるわけではありません。アルコールを避ける必要がある場合は飲み物そのものの原材料を確認し、分からなければ別の飲み物を選びましょう。
+Mit Schuss? はラム酒などを足すかという質問です。お酒を避けるなら飲み物自体の原材料を確かめ、不明なら別のものを選びましょう。
 
-**実践フレーズ**
+**使える一言**
 
 - `Zweimal Glühwein und einmal Kinderpunsch, bitte.` グリューワイン2杯とキンダープンシュ1杯をお願いします。
 - `Für mich einen weißen Glühwein, bitte.` 私は白のグリューワインをお願いします。
@@ -134,14 +159,24 @@ Mit Schuss? は、ラム酒やアマレットなどを追加するか尋ねる�
 
 ## Pfandの仕組み：支払う・返す・持ち帰る
 
-Pfand はカップなどを返したときに返金される預かり金です。飲み物の代金とは別に請求されることがあり、返却場所や目印となるトークンは屋台によって異なります。ケルン大聖堂前の市場では主催者がカップの返却と記念品としての持ち帰りを案内していますが、ほかの会場でも同じルールとは限りません。持ち帰る前に許可を確認しましょう。
+Pfand はカップ返却時に戻る預かり金です。ケルン大聖堂前の市場ではグリューワインの屋台で返却でき、記念に持ち帰ることもできます。ほかの会場では返却先、引換券の要否、持ち帰りの可否を確かめましょう。
+
+![鉱夫の絵が入ったグリューワインのカップが木の台に2つ並ぶ](/assets/images/events/christmas-atlas/annaberg-gluehwein-cups.webp "アンナベルク＝ブーフホルツのクリスマスマーケットのグリューワイン。2015年撮影。カップの実物例であり、現在の預かり金額や返却ルールを示すものではありません。")
 
 :::article-info
-計算例：飲み物5 €、カップのPfand 3 €という架空の設定なら、最初に8 €を払い、カップを条件どおり返却すると3 €が戻り、飲み物にかかった金額は5 €です。2人分なら最初に16 €、2個とも返却すると6 €が戻る計算です。実際の価格を示すものではありません。
+**支払いと返金の早見表**
+
+架空例　飲み物1杯5 €、カップ1個の預かり金3 €。返却条件を満たした場合で計算します。
+
+| 場面 | 支払額 | 返金額 | 実費 |
+| --- | --- | --- | --- |
+| 1杯・1個返却 | 8 € | 3 € | 5 € |
+| 2杯・2個返却 | 16 € | 6 € | 10 € |
+| 2杯・1個返却 | 16 € | 3 € | 13 € |
 
 :::
 
-**語彙・看板表現**
+**単語・表示**
 
 - `das Pfand` デポジット・預かり金
 - `die Pfandmarke, die Pfandmarken` 返却用の目印・トークン
@@ -150,7 +185,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 - `das Andenken, die Andenken` 記念品
 - `das Wechselgeld` お釣り
 
-**実践フレーズ**
+**使える一言**
 
 - `Kommt das Pfand noch dazu?` デポジットは別にかかりますか？
 - `Ist das mit oder ohne Pfand?` これはデポジット込みですか、別ですか？
@@ -188,7 +223,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 屋台グルメ：看板で読める料理名と注文
 
-**語彙・看板表現**
+**単語・表示**
 
 - `die Bratwurst, die Bratwürste` 焼きソーセージ
 - `die Currywurst` カレー風味のソースをかけたソーセージ
@@ -220,7 +255,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 写真：Fidan Masimova / FoodTour.info / Wikimedia Commons / CC BY 4.0。元画像は縮小・WebP変換済みです。
 
-**実践フレーズ**
+**使える一言**
 
 - `Eine Bratwurst im Brötchen mit Senf, bitte.` パンにはさんだソーセージをマスタード付きでお願いします。
 - `Eine Portion Reibekuchen mit Apfelmus, bitte.` ライベクーヘン1人前をりんごのピューレ付きでお願いします。
@@ -258,7 +293,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 アレルギーがある場合は、料理名や見た目だけで判断しないでください。食材だけでなく共用の調理器具や油も確認し、店員が確実に答えられない場合は注文を見送るのが安全です。Vegetarisch、vegan、glutenfrei はそれぞれ異なる意味で、相互に代用できません。
 
-**実践フレーズ**
+**使える一言**
 
 - `Ist das vegetarisch?` これはベジタリアン向けですか？
 - `Haben Sie eine vegane Variante?` ヴィーガン向けのものはありますか？
@@ -286,7 +321,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 支払い・値札・聞き返し
 
-**語彙・看板表現**
+**単語・表示**
 
 - `bar` 現金で
 - `nur Barzahlung` 現金払いのみ
@@ -298,7 +333,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 - `ausverkauft` 売り切れ
 - `der Kassenbon, die Kassenbons` レシート
 
-**実践フレーズ**
+**使える一言**
 
 - `Nehmen Sie auch Kreditkarten?` クレジットカードも使えますか？
 - `Kann ich kontaktlos bezahlen?` タッチ決済できますか？
@@ -313,11 +348,11 @@ Pfand はカップなどを返したときに返金される預かり金です�
 - `Können Sie mir das auf dem Schild zeigen?` 看板のどこか示していただけますか？
 - `Entschuldigung, ich hatte zwei Portionen bestellt.` すみません、2人前注文しました。
 
-価格の聞き取り例：4,50 € は vier Euro fünfzig、13 € は dreizehn Euro、30 € は dreißig Euro。数字の聞き違いが気になる場合は、表示された価格を指して確認してください。
+4,50 € は vier Euro fünfzig。13（dreizehn）と30（dreißig）を聞き分けにくければ値札を指しましょう。
 
 ## お土産・クリスマス雑貨・手工芸品
 
-**語彙・看板表現**
+**単語・表示**
 
 - `das Kunsthandwerk` 手工芸品
 - `der Weihnachtsbaumschmuck` クリスマスツリーの飾り
@@ -333,7 +368,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 - `das Geschenk, die Geschenke` プレゼント
 - `die Geschenkverpackung` 贈り物用包装
 
-**実践フレーズ**
+**使える一言**
 
 - `Ich suche ein kleines Geschenk aus Deutschland.` ドイツのちょっとしたお土産を探しています。
 - `Ist das handgemacht?` これは手作りですか？
@@ -362,7 +397,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 家族・子ども連れ：遊び・設備・困ったとき
 
-**語彙・看板表現**
+**単語・表示**
 
 - `das Kinderkarussell, die Kinderkarussells` 子ども向けメリーゴーラウンド
 - `das Riesenrad, die Riesenräder` 観覧車
@@ -374,7 +409,7 @@ Pfand はカップなどを返したときに返金される預かり金です�
 - `die Information` 案内所
 - `das Fundbüro, die Fundbüros` 遺失物取扱所
 
-**実践フレーズ**
+**使える一言**
 
 - `Was kostet eine Fahrt mit dem Karussell?` メリーゴーラウンドは1回いくらですか？
 - `Ab welchem Alter dürfen Kinder mitfahren?` 何歳から子どもは乗れますか？
@@ -400,9 +435,9 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 友人・同僚を誘う：自然な会話と感想
 
-店員や初対面の大人には Sie が無難です。親しい友人や、普段から du で話す同僚には du や ihr を使います。クリスマスマーケットでは一言で誘い、曜日・時刻・集合場所まで具体化すると予定を立てやすくなります。
+店員には Sie、親しい人には du（複数なら ihr）を使います。誘うときは曜日・時刻・場所を添えましょう。
 
-**実践フレーズ**
+**使える一言**
 
 - `Hast du Lust, auf den Weihnachtsmarkt zu gehen?` クリスマスマーケットに行かない？
 - `Wollen wir nach der Arbeit einen Glühwein trinken gehen?` 仕事の後にグリューワインを飲みに行かない？
@@ -467,32 +502,24 @@ Pfand はカップなどを返したときに返金される預かり金です�
 
 ## 15〜30分のロールプレイ：レベル別に練習
 
-A1：最初の12フレーズから5つ選び、飲み物・個数・支払いを言い換えましょう。店員役は質問を一つ返します。
+A1　冒頭の12文から5つ選び、飲み物と個数を替えて注文。店員役は質問を一つ返します。
 
-A2：2杯を注文し、Pfand の金額と返却先を確認して、片方のカップだけ返却する場面を演じます。別の人は屋台で料理の量とソースを確認します。
+A2　2杯注文し、預かり金と返却先を聞いて、カップを1個だけ返します。
 
-B1：友人を誘い、待ち合わせ場所を決め、食事制限のある人が選べる飲み物や料理を尋ねます。最後に市場の雰囲気や好きな料理について1分間ドイツ語で話します。
+B1　友人を誘い、待ち合わせと食事制限に合う料理を相談。最後に市場の感想を1分間話します。
 
 ## よくあるつまずき・現地での注意点
 
-Ohne Schuss と alkoholfrei を混同しないこと。通常のグリューワインは追加のお酒を入れなくてもアルコールを含みます。
-
-Pfand を払っただけでカップを購入したことにはなりません。返却時の条件、持ち帰りの可否、トークンの必要性は屋台で確認しましょう。
-
-支払い方法を決めつけないこと。現金のみの屋台もあるため、カードを使いたい場合は注文前に聞いておきましょう。
-
-聞き取れないときは Ja だけで返答せず、品物、金額、アルコールの有無など、重要な部分を復唱しましょう。
-
-屋台での会話では、短い表現に bitte と danke を添えるだけでも十分丁寧です。長い文章を作ることより、希望を正確に伝えることを優先してください。
+カード払いは注文前に確認。聞き取れなければ、品名・金額・アルコールの有無を復唱します。短い注文にも bitte と danke を添えましょう。
 
 ## 参考資料・確認日
 
-- [ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）](https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/)
+- [ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月24日確認）](https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/)
 - [ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）](https://www.koelnerweihnachtsmarkt.com/de/)
 - [Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）](https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html)
 - [Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）](https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit)
 
-会話例、和訳、発音のポイント、練習問題はJ-Connect編集部の独自作成です。上記団体による監修を受けた教材ではありません。写真の元画像とライセンス情報は以下から確認できます。
+教材はJ-Connect編集部作成。上記団体の監修は受けていません。
 
 - [Basotxerri – Glühwein Weinnachtsmarkt OS (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_Weinnachtsmarkt_OS.JPG)
 - [Fidan Masimova / FoodTour.info – Bratwurst and bread rolls (CC BY 4.0)](https://commons.wikimedia.org/wiki/File:Bratwurst_and_bread_rolls_on_a_large_grill,_Hamburg_Christmas_market_2025.jpg)
@@ -505,4 +532,3 @@ Pfand を払っただけでカップを購入したことにはなりません�
 - [クリスマスマーケットの屋台グルメ図鑑](/germany/ja/events/columns/christmas-market-food-guide/)
 - [グリューワインとは？](/germany/ja/events/columns/gluehwein-christmas-market-guide/)
 - [ケルンのクリスマスマーケットガイド](/germany/ja/events/cologne-christmas-markets-2026-guide/)
-

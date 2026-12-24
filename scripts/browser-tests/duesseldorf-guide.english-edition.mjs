@@ -181,7 +181,7 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('figcaption')).toContainText(index === 2 ? '2014'
         : edition === 'ja' ? /撮影年(?:不明|未確認)/ : /(?:year(?: of photograph| taken)? unknown|year of the photograph is unconfirmed)/i);
 
-      const minimumPhotos = [8, 5, 5, 5, 1, 2, 0][index];
+      const minimumPhotos = [8, 5, 5, 7, 1, 2, 0][index];
       const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
       if (minimumPhotos) await expect(gallery).toHaveCount(1);
       if (await gallery.count()) {

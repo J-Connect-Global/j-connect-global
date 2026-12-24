@@ -6,7 +6,7 @@ const mapDimensions = { width: 1440, height: 960 };
 const heroAsset = '/assets/img/events/munich-christmas-market-hero-20261206.webp';
 const heroOgAsset = '/assets/img/events/munich-christmas-market-hero-20261206-og.jpg';
 const heroAspectRatio = 1440 / 961;
-const minimumGalleryPhotos = [3, 0, 5, 2, 0, 1, 8];
+const minimumGalleryPhotos = [8, 0, 5, 2, 0, 1, 8];
 // Keep the editorial stop contract independent of the renderer and registry.
 // These numbers identify venues, not the order of every suggested walking route.
 const venues = [

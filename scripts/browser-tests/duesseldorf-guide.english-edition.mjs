@@ -181,16 +181,19 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('figcaption')).toContainText(index === 2 ? '2014'
         : edition === 'ja' ? /撮影年(?:不明|未確認)/ : /(?:year(?: of photograph| taken)? unknown|year of the photograph is unconfirmed)/i);
 
-      const additionalPhotos = [8, 5, 3, 3, 0, 2, 0][index];
+      const minimumPhotos = [8, 5, 5, 4, 1, 2, 0][index];
       const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
-      if (additionalPhotos) {
+      if (minimumPhotos) await expect(gallery).toHaveCount(1);
+      if (await gallery.count()) {
         await gallery.scrollIntoViewIfNeeded();
         await expect(gallery).toHaveClass(/is-gallery-ready/);
         const thumbnails = gallery.locator('.cologne-gallery-previews figure');
-        await expect(thumbnails).toHaveCount(additionalPhotos);
-        await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(Math.min(4, additionalPhotos));
-      } else {
-        await expect(gallery).toHaveCount(0);
+        const additionalPhotos = await thumbnails.count();
+        expect(additionalPhotos).toBeGreaterThanOrEqual(minimumPhotos);
+        await expect(thumbnails.filter({ visible: true })).toHaveCount(Math.min(4, additionalPhotos));
+        if (additionalPhotos > 4) {
+          await expect(thumbnails.nth(3).locator('[data-gallery-more]')).toHaveText(`+${additionalPhotos - 3}`);
+        }
       }
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));

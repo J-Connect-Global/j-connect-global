@@ -96,13 +96,10 @@
   "冬の開館時間と注意点": "Winter opening hours and notes",
   "デュッセルドルフのアクアツォーで魚を観察": "Watch fish at Düsseldorf's Aquazoo",
   "実子・孫の家族券は窓口€22、前売€24（いずれも任意の保護寄付€2込み）": "Family ticket for parents or grandparents with their own children or grandchildren: €22 at the door or €24 in advance, including a voluntary €2 conservation donation.",
-  "通常10〜18時。12月24・25・31日と1月1日は休館。雨が強ければ北公園を組み込まず帰れる": "Normally 10:00–18:00. Closed 24, 25 and 31 December and 1 January. If it is pouring, skip the adjoining Nordpark.",
   "K20の「Playground」で登る、組む、想像する": "Climb, build and imagine at K20 Playground",
   "遊び場のみ大人各€5、子ども無料で計€10": "Playground only: €5 per adult and free for children, €10 total",
-  "2027年5月9日までの企画。土日祝の通常枠は11〜13時、13時30分〜15時30分、16〜18時。12月24・25・31日は美術館休館": "Runs until 9 May 2027. Standard weekend and public holiday sessions are 11:00–13:00, 13:30–15:30 and 16:00–18:00. Museum closed 24, 25 and 31 December.",
   "ドルトムントのDASAで仕事の道具・機械を見比べる": "Explore tools and machinery at DASA in Dortmund",
   "大人各€6、18歳以下無料で計€12": "€6 per adult, free up to and including age 18, €12 total",
-  "通常は平日9〜17時、土日祝10〜18時。2026年12月24・25・31日は休館、26日は開館": "Usually 09:00–17:00 weekdays and 10:00–18:00 weekends and holidays. Closed 24, 25 and 31 December 2026, open 26 December.",
   "幼児と市内で遊ぶなら、K20の靴下を忘れずに": "Taking young children to K20? Pack socks",
   "旧市街のK20（Grabbeplatz 5）に、美術館の中で子ども自身が動いて遊ぶ「Playground」があります。主な対象は3〜10歳で、赤ちゃんや年上のきょうだいも入場できます。": "K20 at Grabbeplatz 5 in Düsseldorf's Altstadt has a Playground installation where children can move and play in the museum. It is mainly for ages 3–10, though babies and older siblings can join.",
   "無料の赤ちゃんを含めて一人ずつ時間指定券が必要": "Everyone needs their own timed ticket, including babies with free entry",
@@ -488,5 +485,12 @@
   "／ 作者：Clisch ／ 利用条件：": " / Creator: Clisch / Licence:",
   "／ 作者：Ra'ike ／ 利用条件：": " / Creator: Ra'ike / Licence:",
   "／ 作者：Alice Wiegand ／ 利用条件：": " / Creator: Alice Wiegand / Licence:",
-  "／ 作者：Dietmar Rabich / Wikimedia Commons / Duisburg, Landschaftspark Duisburg-Nord -- 2016 -- 1151-7 ／ 利用条件：": " / Creator: Dietmar Rabich / Wikimedia Commons / Duisburg, Landschaftspark Duisburg-Nord -- 2016 -- 1151-7 / Licence:"
+  "／ 作者：Dietmar Rabich / Wikimedia Commons / Duisburg, Landschaftspark Duisburg-Nord -- 2016 -- 1151-7 ／ 利用条件：": " / Creator: Dietmar Rabich / Wikimedia Commons / Duisburg, Landschaftspark Duisburg-Nord -- 2016 -- 1151-7 / Licence:",
+  "12月26日は通常どおり10〜18時。12月24・25・31日と1月1日は休館": "Open as usual on 26 December, 10:00–18:00. Closed on 24, 25 and 31 December and 1 January.",
+  "2027年5月9日まで。土日祝の通常枠は11〜13時、13時30分〜15時30分、16〜18時。遊び場は12月24・25・26・31日と2027年1月1日は休み": "Runs until 9 May 2027. Usual weekend and public-holiday sessions are 11:00–13:00, 13:30–15:30 and 16:00–18:00. The play area is closed on 24, 25, 26 and 31 December and 1 January 2027.",
+  "2026年12月26日は10〜18時。12月24・25・31日と2027年1月1日は休館。2027年からNRWの学校休暇中は10〜18時": "Open 10:00–18:00 on 26 December 2026. Closed on 24, 25 and 31 December and 1 January 2027. From 2027, DASA opens 10:00–18:00 during NRW school holidays.",
+  "2026年12月26日に幼児と屋内で過ごすなら、デュッセルドルフのアクアツォーを先に確認しましょう。K20の美術館は祝日の開館日でも、この日は遊び場が休みです。小学生と体験展示を見たいならDASAが候補。12月24・25日と31日はいずれの施設も休館です。年末年始は施設の営業と交通機関のダイヤをそれぞれ確認してから出発しましょう。": "For an indoor outing with a young child on 26 December 2026, check the Aquazoo in Düsseldorf first. K20’s play area is closed that day even though the museum opens for the public holiday. DASA is an option for primary-school children who enjoy hands-on exhibits. All three venues are closed on 24, 25 and 31 December. Check the venue’s hours and your transport timetable separately before travelling over Christmas or New Year.",
+  "アクアツォーの営業時間": "Aquazoo opening hours",
+  "K20と遊び場の開館日": "K20 and Playground opening days",
+  "DASAの祝日・学校休暇の営業時間": "DASA hours on public holidays and during school breaks"
 }

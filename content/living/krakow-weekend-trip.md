@@ -8,9 +8,9 @@ summary: "クラクフを、王都、中世の市場、大学文化、ユダヤ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-07-19"
-next_review: "2026-10-15"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/krakow-weekend-trip/"
 related_articles: ["prague-weekend-trip","warsaw-weekend-trip","munich-weekend-trip"]
 official_sources:
@@ -52,6 +52,14 @@ image_caption: "中央市場広場にある織物会館｜J-Connect編集部撮�
 **旧シナゴーグの見学**
 
 旧シナゴーグはカジミエシュのSzeroka通りにあります。クラクフ博物館の公式案内では個人の最終入場は閉館30分前です。休館日・年末年始の営業時間は訪問日で確認し、宗教施設や追悼の場所では現地の掲示に従いましょう。
+
+### クリスマスと大晦日は見学先を一つに絞る
+
+クラクフ博物館の各館は2026年12月24・25日と2027年1月1日に休館します。12月26日は、中央市場広場の地下博物館が10〜18時、カジミエシュの旧シナゴーグが10〜17時。旧市街を中心に歩くなら地下博物館、地区の生活史を深く知りたいなら旧シナゴーグと、行きたい地区から一館を決めると移動を減らせます。
+
+12月31日は地下博物館が10〜15時。先に見学枠を確かめ、午後は中央市場広場からグロツカ通りを南へ進む短い散歩にすると組みやすい日です。地下博物館の枠が合わなければ、広場と大学周辺を歩く行程に切り替えます。ヴァヴェル城の展示は別運営なので、訪問日と見たい展示の券を城の案内で個別に確認してください。
+
+[クラクフ博物館の年末年始の各館案内](https://www.muzeumkrakowa.pl/en/news/modified-opening-hours-for-the-museum-of-krakow-during-the-christmas-season-new-years-eve-new-years-day-and-epiphany) · [ヴァヴェル城の見学カレンダー](https://wawel.krakow.pl/en/zwiedzanie)（2026年12月24日確認）
 
 ## 中央市場は中世都市の経済装置
 

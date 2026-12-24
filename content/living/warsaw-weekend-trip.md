@@ -8,9 +8,9 @@ summary: "ワルシャワを、破壊と再建、王都、蜂起、ユダヤ人�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-07-19"
-next_review: "2026-10-15"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/warsaw-weekend-trip/"
 related_articles: ["krakow-weekend-trip","prague-weekend-trip","brussels-weekend-trip"]
 official_sources:
@@ -50,6 +50,14 @@ image_caption: "ワルシャワ旧市街市場広場の建物｜J-Connect編集�
 **博物館は一館に絞る**
 
 POLINの公式案内では、常設展の最終入場は閉館の2時間前です。日本語の音声ガイドも案内されています。休日の開館時間や臨時休館は日によって異なるので、予約時に確認し、展示後に休憩する余裕を取ります。
+
+### 12月24〜26日のPOLINと旧市街を分けて計画する
+
+POLINは2026年12月24・25日と31日が休館です。12月26日は通常の土曜より早く18時に閉館します。26日に常設展を見たい場合は、旧市街の散策とは別に午前か昼過ぎの見学枠を取り、見学後の移動と休憩にも時間を残しましょう。
+
+休館日は行程表の1日目から、旧市街市場広場 → 王城広場 → 王の道の北側を選べます。広場から大学周辺までを一区切りにすると、博物館の入場を前提にせずに、再建された街並みと街路のつながりを見られます。川沿いは別の短い散歩として、風や足元の状態を見て追加しましょう。
+
+[POLINの開館日・年末年始案内](https://www.polin.pl/en/basic-information) · [ワルシャワ観光局の王の道案内](https://go2warsaw.pl/en/royal-route/)（2026年12月24日確認）
 
 ## 旧市街は「古さ」ではなく再建の意思を見る
 

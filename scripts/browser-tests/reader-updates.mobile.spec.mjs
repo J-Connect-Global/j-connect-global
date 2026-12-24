@@ -158,3 +158,23 @@ for (const lang of ['ja','en']) {
     await expect(page.locator('#postForm input[name=contact_email_private]')).toHaveValue('');
   });
 }
+
+test('Community keeps the chat launcher in the action bar and off the cards', async ({page}) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, '/germany/' + locale + '/community/');
+    const launcher = page.locator('#jcChatWidget .jcw-launcher');
+    await expect(launcher).toBeVisible({timeout: 10000});
+    const bar = page.locator('.mobile-action-bar');
+    await expect(bar).toBeVisible();
+    await expect.poll(async () => {
+      const [chat, actions, post] = await Promise.all([
+        launcher.boundingBox(), bar.boundingBox(), bar.locator('.btn-primary').boundingBox()
+      ]);
+      if (!chat || !actions || !post) return false;
+      return chat.y >= actions.y && chat.y + chat.height <= actions.y + actions.height + 1
+        && chat.x >= post.x + post.width && chat.x + chat.width <= actions.x + actions.width;
+    }).toBe(true);
+    await expect(page.locator('#cards .save-button').first()).toBeVisible();
+  }
+});

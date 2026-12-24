@@ -184,7 +184,17 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 
 ### ⑤ トールウッド冬祭り（Theresienwiese）：音楽・舞台・世界の料理 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.13485,11.55114)
 
+:::market-venue-gallery
 ![雪の積もったTheresienwieseのTollwood冬祭りとテント](/assets/images/events/munich-tollwood-20261206.webp "⑤ トールウッド冬祭り。広い会場で、屋台と文化プログラムを組み合わせて過ごせます（2023年撮影）。")
+![日没後のテレージエンヴィーゼ。色とりどりのテントと光の円が広い会場を彩る（2025年撮影）](/assets/images/events/munich-venue-5-tollwood-dusk-overview-press.webp "日没後のテレージエンヴィーゼ。色とりどりのテントと光の円が広い会場を彩る（2025年撮影）")
+![屋台が並ぶ冬祭りの通路。奥に聖パウロ教会の塔が見える（2022年撮影）](/assets/images/events/munich-venue-5-tollwood-market-lane-press.webp "屋台が並ぶ冬祭りの通路。奥に聖パウロ教会の塔が見える（2022年撮影）")
+![「Markt der Ideen」の工芸品売り場で陶器を手に取る来場者（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-pottery-stall-press.webp "「Markt der Ideen」の工芸品売り場で陶器を手に取る来場者（2019年撮影）")
+![「Planetenstraße」の頭上に浮かぶ球体のランタンと行き交う来場者（2022年撮影）](/assets/images/events/munich-venue-5-tollwood-planet-lanterns-press.webp "「Planetenstraße」の頭上に浮かぶ球体のランタンと行き交う来場者（2022年撮影）")
+![「Markt der Ideen」の売り場に吊るされた赤い星形のランタン（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-star-lantern-stall-press.webp "「Markt der Ideen」の売り場に吊るされた赤い星形のランタン（2019年撮影）")
+![空から見たトールウッドの夜。赤いテントが並び、手前に照明を当てた木々が見える（2024年撮影）](/assets/images/events/munich-venue-5-tollwood-illuminated-tents-press.webp "空から見たトールウッドの夜。赤いテントが並び、手前に照明を当てた木々が見える（2024年撮影）")
+![「Markt der Ideen」の屋台前で、装飾や通りの灯りを眺める来場者（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-market-garlands-press.webp "「Markt der Ideen」の屋台前で、装飾や通りの灯りを眺める来場者（2019年撮影）")
+![雪に覆われたテレージエンヴィーゼを夕暮れに上空から撮影。中央に冬祭りの屋台とテントが集まる（2023年撮影）](/assets/images/events/munich-venue-5-tollwood-snowy-aerial-press.webp "雪に覆われたテレージエンヴィーゼを夕暮れに上空から撮影。中央に冬祭りの屋台とテントが集まる（2023年撮影）")
+:::
 
 旧市街とは規模も雰囲気も変わる、テレージエンヴィーゼの冬祭り。「Markt der Ideen」の工芸品、各国のオーガニック料理、Hexenkesselのライブ音楽、サーカスや舞台を目的に訪れる会場です。マーケットへの入場は無料ですが、Grand Chapiteauの指定公演などには別途チケットが必要です。[来場案内](https://www.tollwood.de/rund-um-ihren-besuch/)
 

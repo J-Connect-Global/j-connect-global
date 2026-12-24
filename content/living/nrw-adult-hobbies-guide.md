@@ -8,7 +8,7 @@ summary: "デュッセルドルフ・ラーティンゲン・ノイスの13会�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/nrw-adult-hobbies-guide/"
@@ -337,6 +337,12 @@ Jahnstraße 105, 40215 Düsseldorfの中庭にあるAnima Dance Communityでは�
 | スポーツクラブ（Sportverein） | 年会費や月会費のほか、入会金や講座別の費用 | 体験回数、会員外の参加条件、支払周期、退会の期限 |
 | 大学スポーツ（Hochschulsport） | 参加資格の費用と種目ごとの追加料金 | 自分の区分で参加できるか、別途予約が必要か |
 | 民間スタジオ・工房 | 体験、都度払い、定期契約、単発の制作費など | 自動更新、取消期限、仕上げや配送の費用 |
+
+### 陶芸の市民大学講座が満席なら、どうする？
+
+デュッセルドルフ市民大学のろくろ講座J731002は、2027年1月21日から全8回、掲載の受講料は€220です。会場はデーレンドルフのYorckstraße 23。12月24日確認時はキャンセル待ちでした。2027年前半の陶芸講座は、まずウェブか窓口から待機リストに登録し、受講確定のメールを待ちます。メールでの待機登録は受け付けず、確保できるのは1人1枠です。 [市民大学の講座・待機登録](https://vhs.duesseldorf.de/monatsuebersicht/kurs/Drehen-an-der-Toepferscheibe-und-Keramik-rundherum/J731002)
+
+日程を先に決めたいなら、ラーティンゲンのfijnwerkで空いている単発の手びねりを探せます。ろくろを習う講座とは内容が異なり、3時間€99。自分で色釉をかける回を追加する場合は計€129です。焼き上がりは約6週間後なので、帰国や引っ越しが近い場合は送料も確認してください。 [単発の手びねり・料金](https://www.fijnwerk.de/products/schnupper-topeferkurs-ratingen)
 
 ### 学生でなくても大学スポーツに参加できる？
 

@@ -156,6 +156,11 @@ image_credit: "Frank Rietsch / Pexels License"
 ![夜のシュピールブーデン広場で屋台を巡る来場者を写した白黒写真（2015年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-evening-from-square-20261223.webp "夜のシュピールブーデン広場で屋台を巡る来場者を写した白黒写真（2015年撮影）")
 ![レーパーバーン沿いのサンタ・パウリに並ぶ屋台と夜の人出（2014年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-stall-lane-20261223.webp "レーパーバーン沿いのサンタ・パウリに並ぶ屋台と夜の人出（2014年撮影）")
 ![サンタ・パウリの屋台の屋根を飾る人形と下の来場者（2014年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-rooftop-decoration-20261223.webp "サンタ・パウリの屋台の屋根を飾る人形と下の来場者（2014年撮影）")
+![シュピールブーデン広場で、木造屋台のショーケースに灯りがともる（2018年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-wooden-stalls-2018.webp "シュピールブーデン広場で、木造屋台のショーケースに灯りがともる（2018年撮影）")
+![サンタ・パウリのアーチ状のステージと、隣にそびえるクリスマスツリー（2018年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-arched-stage-2018.webp "サンタ・パウリのアーチ状のステージと、隣にそびえるクリスマスツリー（2018年撮影）")
+![木立の間の電飾と、サンタ・パウリの通路に並ぶガラス張りの屋台（2018年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-lights-under-trees-2018.webp "木立の間の電飾と、サンタ・パウリの通路に並ぶガラス張りの屋台（2018年撮影）")
+![「Santa Pauli」の看板を掲げた、電飾で縁取られた入口と来場者（2018年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-illuminated-entrance-2018.webp "「Santa Pauli」の看板を掲げた、電飾で縁取られた入口と来場者（2018年撮影）")
+![シュピールブーデン広場の屋台通り。木造屋台の先に車輪形の電飾が見える（2018年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-wheel-and-stall-lane-2018.webp "シュピールブーデン広場の屋台通り。木造屋台の先に車輪形の電飾が見える（2018年撮影）")
 :::
 
 写真クレジット：[C.Suthorn](https://commons.wikimedia.org/wiki/Creator:C.Suthorn) / [cc-by-sa-4.0](https://creativecommons.org/licenses/by-sa/4.0/) / [commons.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/d/d7/Santa_Pauli_2024-12-23_45.jpg)

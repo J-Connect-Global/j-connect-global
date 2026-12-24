@@ -1933,7 +1933,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "ブレーメン",
@@ -2010,8 +2010,8 @@
         "url": "https://tourism.bremen.eu/bremen/experience/detail/tickets-tours-Guided-tour-of-town-hall-engl-Bremen-DEU99999990083824263"
       },
       {
-        "title": "ブレーメン観光局｜ベットヒャー通りの建築と季節ごとの演奏時刻（2026年12月15日確認）",
-        "url": "https://www.bremen.eu/tourism/sights/boettcherstrasse"
+        "title": "ブレーメン市｜磁器の鐘の演奏時刻と霜による休止（2026年12月24日確認）",
+        "url": "https://www.bremen.de/tourismus/glockenspiel"
       },
       {
         "title": "ベットヒャー通り運営団体｜鐘の演奏案内（2026年12月15日確認）",
@@ -2495,7 +2495,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "コペンハーゲン",
@@ -2541,7 +2541,7 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2027-01-04"
+      "next_review_due": "2026-10-15"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -2567,7 +2567,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "ワルシャワ",
@@ -2617,7 +2617,7 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2027-01-04"
+      "next_review_due": "2026-10-15"
     },
     "image": "/assets/images/living/warsaw-old-town-market-houses-editorial-photo.webp",
     "image_alt": "ワルシャワ旧市街の広場に並ぶ色彩豊かな家屋",
@@ -2645,7 +2645,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "last_verified": "2026-07-19",
     "tags": [
       "クラクフ",
@@ -2695,7 +2695,7 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2027-01-04"
+      "next_review_due": "2026-10-15"
     },
     "image": "/assets/images/living/krakow-cloth-hall-market-editorial-photo.webp",
     "image_alt": "クラクフの中央市場広場に建つ織物会館",

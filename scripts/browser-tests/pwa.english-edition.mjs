@@ -1,16 +1,30 @@
 import { test, expect } from "@playwright/test";
 
 const locales = [
-  ["ja", "J-Connectをスマホに", "インストール方法", "オフラインです"],
-  ["en", "Take J-Connect with you", "How to install", "You're offline"]
+  ["ja", "アプリのダウンロード", "スマホアプリ版をダウンロード", "デスクトップ版をダウンロード", "J-Connectをスマホに", "オフラインです"],
+  ["en", "Download J-Connect", "Download mobile app", "Download desktop app", "Take J-Connect with you", "You're offline"]
 ];
 
-for (const [locale, title, instructions, offlineTitle] of locales) {
+for (const [locale, title, mobile, desktop, myTitle, offlineTitle] of locales) {
   test(`${locale}: installable portal and safe offline fallback`, async ({ page, context, request }) => {
     const base = `/germany/${locale}/`;
     await page.goto(base);
     const install = page.getByRole("region", { name: title });
     await expect(install).toBeVisible();
+    await expect(page.locator(".home-intro-copy, .jc-pwa-install")).toHaveCount(0);
+    await expect(page.locator(".home-intro h1")).toHaveText("J-Connect Germany");
+    await expect(install.locator("summary")).toHaveText([mobile, desktop]);
+    const film = page.locator(".home-intro .home-brand-film");
+    await expect(film).toBeVisible();
+    const headerBox = await page.locator(".home-intro").boundingBox();
+    const viewport = page.viewportSize();
+    expect(headerBox.height).toBeLessThan(viewport.width >= 900 ? 80 : 155);
+    if (viewport.width >= 900) {
+      const filmBox = await film.boundingBox();
+      const buttons = await install.boundingBox();
+      expect(buttons.x + buttons.width).toBeLessThanOrEqual(filmBox.x + 1);
+      expect(Math.abs(buttons.y - filmBox.y)).toBeLessThan(3);
+    }
     const manifestLink = page.locator('link[rel="manifest"]');
     await expect(manifestLink).toHaveAttribute("href", base + "app.webmanifest");
     const response = await request.get(base + "app.webmanifest");
@@ -57,7 +71,7 @@ for (const [locale, title, instructions, offlineTitle] of locales) {
     await expect(install).toBeVisible();
     await page.goto(base + "my/");
     await expect(page.locator('link[rel="manifest"]')).toHaveAttribute("href", base + "app.webmanifest");
-    await expect(page.getByRole("region", { name: title })).toBeVisible();
+    await expect(page.getByRole("region", { name: myTitle })).toBeVisible();
     await expect.poll(() => page.evaluate(async () => {
       const registrations = await navigator.serviceWorker.getRegistrations();
       return registrations.some(r => r.scope.endsWith("/my/") && r.active?.state === "activated");
@@ -82,13 +96,40 @@ for (const [locale, title, instructions, offlineTitle] of locales) {
     });
     await page.goto(`/germany/${locale}/`);
     const install = page.getByRole("region", { name: title });
-    const summary = install.locator("summary");
-    await expect(summary).toHaveText(instructions);
-    await summary.click();
-    await expect(install.locator("details")).toHaveAttribute("open", "");
+    const mobileChoice = install.locator('[data-pwa-device="mobile"]');
+    const desktopChoice = install.locator('[data-pwa-device="desktop"]');
+    await expect(mobileChoice.locator("summary")).toHaveText(mobile);
+    await expect(desktopChoice.locator("summary")).toHaveText(desktop);
+    await mobileChoice.locator("summary").click();
+    await expect(mobileChoice).toHaveAttribute("open", "");
     await expect(install.getByText("Android", {exact: true})).toBeVisible();
     await expect(install.getByText("iPhone", {exact: true})).toBeVisible();
-    await summary.click();
-    await expect(install.locator("details")).not.toHaveAttribute("open", "");
+    await desktopChoice.locator("summary").click();
+    await expect(mobileChoice).not.toHaveAttribute("open", "");
+    await expect(desktopChoice).toHaveAttribute("open", "");
+    await expect(install.getByText("Windows / Mac", {exact: true})).toBeVisible();
+    await desktopChoice.locator("summary").press("Escape");
+    await expect(desktopChoice).not.toHaveAttribute("open", "");
+    await expect(desktopChoice.locator("summary")).toBeFocused();
+  });
+  test(`${locale}: matching device invokes the install prompt`, async ({ page }) => {
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, "userAgent", { configurable: true, value: "Mock desktop browser" });
+      Object.defineProperty(navigator, "userAgentData", { configurable: true, value: { mobile: false } });
+      window.addEventListener("beforeinstallprompt", event => {
+        if (event.isTrusted) { event.preventDefault(); event.stopImmediatePropagation(); }
+      }, { capture: true });
+    });
+    await page.goto(`/germany/${locale}/`);
+    await page.evaluate(() => {
+      window.__pwaPromptCalls = 0;
+      const event = new Event("beforeinstallprompt", { cancelable: true });
+      event.prompt = async () => { window.__pwaPromptCalls++; };
+      event.userChoice = Promise.resolve({ outcome: "dismissed" });
+      window.dispatchEvent(event);
+    });
+    await page.locator('.jc-pwa-home [data-pwa-device="desktop"] summary').click();
+    await expect.poll(() => page.evaluate(() => window.__pwaPromptCalls)).toBe(1);
+    await expect(page.locator('.jc-pwa-home [data-pwa-device="desktop"]')).toHaveAttribute("open", "");
   });
 }

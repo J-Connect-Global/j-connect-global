@@ -545,7 +545,7 @@ const tourismEditorialImages = [
   ['hamburg-weekend-trip', 'hamburg-harbour-ferry-editorial-v1'],
   ['krakow-weekend-trip', 'krakow-kazimierz-courtyard-editorial-v1'],
   ['london-weekend-trip', 'london-contactless-gates-editorial-v1'],
-  ['munich-weekend-trip', 'munich-isar-rest-editorial-v1'],
+  ['munich-weekend-trip', 'munich-isar-reichenbach-2024', { width: 1280, height: 853, author: 'Strubbl' }],
   ['paris-weekend-trip', 'paris-seine-walking-break-editorial-v1'],
   ['prague-weekend-trip', 'prague-mala-strana-tram-editorial-v1'],
   ['warsaw-weekend-trip', 'warsaw-vistula-promenade-editorial-v1'],
@@ -553,23 +553,26 @@ const tourismEditorialImages = [
   ['amsterdam-weekend-trip', 'amsterdam-bike-lane-crossing-editorial-v1'],
   ['berlin-weekend-trip', 'berlin-transit-transfer-editorial-v1'],
   ['cologne-city-guide', 'cologne-rhine-handsfree-walk-editorial-v1'],
-  ['cologne-family-trip', 'cologne-rheinpark-family-rest-editorial-v1'],
-  ['duesseldorf-family-trip', 'duesseldorf-family-park-rest-editorial-v1'],
+  ['cologne-family-trip', 'cologne-elephant-house-interior-2024', { width: 1280, height: 960, author: 'Lukas Beck' }],
+  ['duesseldorf-family-trip', 't007-winter-2021', { width: 1280, height: 593, author: 'Alice Wiegand' }],
   ['nrw-nature-relax-guide', 'nrw-lakeside-short-loop-editorial-v1'],
   ['rhine-river-relax-guide', 'rhine-regional-train-walk-editorial-v1'],
   ['strasbourg-weekend-trip', 'strasbourg-tram-arrival-editorial-v1']
 ];
 const buildContentSource = read('scripts/build-content.mjs');
 assert.match(buildContentSource, /function resolveLocalInlineWebpVariant\(src\)/, 'generic local inline WebP variant detection is missing');
-for (const [slug, asset] of tourismEditorialImages) {
+for (const [slug, asset, photo] of tourismEditorialImages) {
+  const { width, height } = photo ?? { width: 1440, height: 810 };
   assert.equal(buildContentSource.includes(asset), false, `${asset} must not be hard-coded in the responsive renderer`);
   const relative = `germany/ja/living/${slug}/index.html`;
   const html = read(relative);
   const assetBase = `/assets/images/living/${asset}`;
   assert.match(html, new RegExp(`<source media="\\(max-width: 600px\\)" srcset="${assetBase}-480w\\.webp">`), `${relative} is missing its 480px mobile source`);
   assert.match(html, new RegExp(`<source media="\\(max-width: 960px\\)" srcset="${assetBase}-768w\\.webp">`), `${relative} is missing its 768px tablet source`);
-  assert.match(html, new RegExp(`<img src="${assetBase}\\.webp"[^>]*width="1440" height="810"[^>]*srcset="[^"]*${assetBase}-480w\\.webp 480w[^"]*${assetBase}-768w\\.webp 768w[^"]*${assetBase}\\.webp 1440w"[^>]*sizes="[^"]+"[^>]*loading="lazy" decoding="async">`), `${relative} is missing generic responsive inline image markup`);
-  assert.equal((html.match(/AI生成の編集イメージ。実際の現地写真ではありません。/g) || []).length, 1, `${relative} must disclose its editorial image exactly once`);
+  assert.match(html, new RegExp(`<img src="${assetBase}\\.webp"[^>]*width="${width}" height="${height}"[^>]*srcset="[^"]*${assetBase}-480w\\.webp 480w[^"]*${assetBase}-768w\\.webp 768w[^"]*${assetBase}\\.webp ${width}w"[^>]*sizes="[^"]+"[^>]*loading="lazy" decoding="async">`), `${relative} is missing generic responsive inline image markup`);
+  const disclosures = (html.match(/AI生成の編集イメージ。実際の現地写真ではありません。/g) || []).length;
+  assert.equal(disclosures, photo ? 0 : 1, `${relative} has an incorrect editorial-image disclosure`);
+  if (photo) assert.ok(html.includes(`作者：${photo.author}`), `${relative} is missing the field photo credit`);
 }
 for (const relative of ["germany/ja/index.html", "germany/ja/community/index.html", "germany/ja/jobs/index.html"]) {
   const source = read(relative);

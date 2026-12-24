@@ -8,7 +8,7 @@ summary: "子どもとデュッセルドルフを訪れる家庭向けに、北�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/duesseldorf-family-trip/"
@@ -36,7 +36,10 @@ official_sources:
     url: "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
   - title: "ラインバーン｜路線図"
     url: "https://www.rheinbahn.de/fahren/verbindungen/netzplaene"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image: "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp"
+image_alt: "北公園の日本庭園で、池のそばに松や小道が続く"
+image_caption: "北公園の日本庭園。松の枝と池の間を、小道が曲がりながら続く。2012年6月撮影。"
+image_credit: "Catatine / Wikimedia Commons / CC BY-SA 3.0"
 ---
 
 # 子連れデュッセルドルフ｜北公園と水族館・自然博物館を楽しむ
@@ -52,6 +55,12 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 雨の日、入館枠を予約済みの日 | ③ アクアズーを先に。雨が上がれば①へ | 館内を出たら、停留所へ戻るか公園に寄るかを選べます。 |
 
 アクアズーの通常開館は10〜18時。年末年始は12月24日・25日・31日と1月1日が休館です。前売りの時間枠は入館する時間を指定するもの。たとえば12〜14時の券なら、14時に見学を終える必要はありません。
+
+### 休館日に、屋外だけで切り上げられる回り方
+
+12月24日・25日・31日と1月1日は水族館が休館です。晴れていても屋外で長く過ごせるとは限らないので、入口側の①北公園から始め、②日本庭園へ進むかは子どもの様子を見て決めましょう。ベビーカーの日は往路と同じ道で電停「Nordpark/Aquazoo」へ。館内のおむつ交換台は休館日に使えないため、園外での休憩場所も先に考えておくと安心です。
+
+[市の北公園案内と園内図](https://www.duesseldorf.de/stadtgruen/park/nordpark) · [アクアズー公式の来館案内](https://aquazoo-duesseldorf.de/besuchen)（12月24日確認）
 
 ## 位置関係と基本ルート
 
@@ -78,7 +87,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ![木を囲む青と白の花壇](/assets/images/living/t007-beds-2014.webp "花の色で描いた曲線。2014年撮影。")
 ![紫の花壇越しに見える北公園の建物](/assets/images/living/t007-ballhaus-2017.webp "花の高さまで目線を下げた景色。2017年撮影。")
 ![芝生に大きく枝を広げる木々](/assets/images/living/t007-cedars-2017.webp "日本庭園の松と枝の広がりを比べてみましょう。2017年撮影。")
-![雪の積もった北公園の水の庭](/assets/images/living/t007-winter-2021.webp "雪の日の水の庭。枝ぶりがよく分かります。2021年撮影。")
 :::
 
 入口から見える長い水盤は、端から端まで170メートル。噴水が動いている日は、左右から飛ぶ水が真ん中で重なり、向こうまでトンネルが続くように見えます。正面でその形を見たら、横の道に回ってみましょう。ひと続きに見えた水の屋根が、何本もの細い弧にほどけます。
@@ -161,7 +169,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## ベビーカーと休憩｜入館前に済ませたいこと
 
-![デュッセルドルフの舗装された公園路でベビーカーと休憩する家族](/assets/images/living/duesseldorf-family-park-rest-editorial-v1.webp "北公園では、子どもが動く時間と大人が庭の設計を味わう時間を一緒に持てる。AI生成の編集イメージ。実際の現地写真ではありません。")
+![雪の日のデュッセルドルフ北公園、水の庭と背の低い植え込み](/assets/images/living/t007-winter-2021.webp "北公園の水の庭、2021年2月。木立と足元の様子を見ながら、冬は入口へ戻れる短い散歩を。")
 
 館内にカフェテリアはなく、館内規則では飲食が禁止されています。ちょうどお昼に当たるなら、先に食事を済ませてから入館できる時間枠を選ぶと落ち着いて回れます。園内にカフェがありますが、利用する日は営業時間も確認しておきましょう。
 

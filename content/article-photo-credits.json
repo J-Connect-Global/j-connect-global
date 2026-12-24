@@ -18456,6 +18456,32 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_title": "Alpaka Love, Weihnachtsmarkt Düsseldorf, November 2026.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alpaka_Love,_Weihnachtsmarkt_D%C3%BCsseldorf,_November_2026.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-5-koebogen-alpaca-stall-2026.webp",
+        "/assets/images/events/duesseldorf-venue-5-koebogen-alpaca-stall-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Peruanische Kartoffeltache mit Rinderhackfüllung, Weihnachtsmarkt Königsallee, Düsseldorf, Dezember 2025.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peruanische_Kartoffeltache_mit_Rinderhackf%C3%BCllung,_Weihnachtsmarkt_K%C3%B6nigsallee,_D%C3%BCsseldorf,_Dezember_2025.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-7-winter-village-peruvian-food-stall-2025.webp",
+        "/assets/images/events/duesseldorf-venue-7-winter-village-peruvian-food-stall-2025-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Winterland_Phantasialand.jpg",
       "author": "Iscream icecream",
       "license": "CC0 1.0",

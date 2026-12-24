@@ -9,7 +9,6 @@
   "ロンドン1泊2日｜ウェストミンスターと南岸から都市を読む": "Two days in London: Westminster and the South Bank",
   "観光": "Travel",
   "公開: 2026-06-29": "Published: 29 June 2026",
-  "最終更新: 2026-12-15": "Last updated: 15 December 2026",
   "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。": "Image: J-Connect editorial team. This AI-generated illustration does not document an actual place or event.",
   "目次（11項目）": "Contents (11 sections)",
   "位置関係と基本ルート": "Finding your way around",
@@ -64,8 +63,6 @@
   "ロンドンの演劇は王室の保護だけでなく、商業と大衆の支持によって発展しました。公演を見ない場合でも、劇場の建物、当日券の案内、作品のポスターを眺めると、その時代にどんな物語が観客を引き付けているかが分かります。": "London theatre grew through trade and paying audiences as well as royal patronage. Even if you cannot see a show, look at the buildings, posters and notices for same-day tickets. They offer a glimpse of the stories drawing audiences today.",
   "ロンドンの食文化は、伝統的な英国料理だけでは説明できません。南アジア、カリブ海地域、アフリカ、中東、東アジア、ヨーロッパ各地から来た人々が、地域ごとに市場、食堂、商店を育てました。帝国と移民の歴史は、街の言語と食に現在形で残っています。": "People from South Asia, the Caribbean, Africa, the Middle East, East Asia and across Europe have established markets, cafés and shops in different parts of London. The city’s food reaches far beyond traditional British dishes. The histories of empire and migration live on in what people eat and the languages they speak.",
   "短い旅行では有名市場を複数回るより、宿や目的地に近い一地区で食事を選びます。料理名だけでなく、その地域にどのような人が暮らし、店がいつからあるかを知ると、「世界の料理がある街」という表現の背後に個人の移動と仕事が見えます。": "On a short visit, try eating in one neighbourhood near your hotel or your next stop. Look beyond the dish itself: who lives here, and how long has the shop been open? Behind the familiar idea of London as a place to eat food from around the world are individual stories of moving and making a living.",
-  "ロンドン地下鉄の改札で、同じ決済カードを使って入退場する旅行者": "A traveller using the same payment card to touch in and out on the London Underground",
-  "地下鉄と近郊鉄道の網が、離れた歴史地区を一つの都市体験へ結ぶ。AI生成の編集イメージ。実際の現地写真ではありません。": "The Underground and suburban railways connect distant historic neighbourhoods. AI-generated editorial illustration, not a photograph taken on location.",
   "世界最古の地下鉄網は、ロンドンが地上だけでは人と物を運べなくなった十九世紀に始まりました。路線図は地理を単純化し、遠い地区を近く感じさせますが、実際の乗換には長い通路や階段があります。": "The world’s oldest underground railway network began in the 19th century, when London could no longer move all its people and goods above ground. The Tube map simplifies the geography and makes far-flung neighbourhoods look close together. A change of line can still mean long passages and flights of stairs.",
   "決済カードや対応端末で乗る場合は、入場と出場で同じ媒体を使うことが基本です。スマートフォンで入場して物理カードで出場するような混在は避け、改札が開いていても出場時にタッチします。バスは乗車時、トラムは乗る前にホームでタッチします。通常は降りるときのタッチは不要ですが、トラムでウィンブルドン駅に着いて改札を出るときは、開いていてもタッチしてください。便利さだけでなく、駅ごとの建築、古いタイル、路線の深さを見ると、交通網そのものが産業都市の歴史遺産だと分かります。": "When paying by contactless card or device, use the same medium to touch in and out. Do not enter with a phone and leave with the physical card, and touch out even when the gates are open. Touch in as you board a bus or on the platform before boarding a tram. You usually do not touch out on either. If you arrive at Wimbledon by tram and leave through the station gates, touch out even if the gates are open. Beyond the convenience, station architecture, old tiles and the depth of the lines reveal the network itself as part of the industrial city’s heritage.",
   "初日はウェストミンスター寺院と国会議事堂の周辺を歩き、橋を渡って南岸を進みます。王権、議会、戦後の公共文化を川に沿って見る日です。内部見学は寺院、議会、現代美術館のどれか一つに絞ります。": "On day one, walk around Westminster Abbey and the Houses of Parliament, then cross the bridge and follow the South Bank. The route takes you from the Crown and Parliament to the cultural spaces built after the war. Choose just one interior to explore: the abbey, Parliament or Tate Modern.",
@@ -88,5 +85,15 @@
   "関連記事": "Related guides",
   "ブリュッセル1泊2日｜広場、職人街、欧州都市の多層性を歩く": "Two days in Brussels: squares, artisan neighbourhoods and the layers of a European capital",
   "パリ1泊2日｜セーヌ川・マレ地区と美術館一館を味わう": "Two days in Paris: the Seine, the Marais and time for one museum",
-  "ハンブルク1泊2日｜港・倉庫街・公共交通の船で水都を知る": "Two days in Hamburg: explore the port and warehouse district by public ferry"
+  "ハンブルク1泊2日｜港・倉庫街・公共交通の船で水都を知る": "Two days in Hamburg: explore the port and warehouse district by public ferry",
+  "12月25日は歩ける範囲で計画する": "Plan a walkable day on Christmas Day",
+  "2026年12月25日はロンドンの地下鉄・鉄道とTfLのバスが運休します。中心部に泊まる日は、宿から徒歩で戻れる範囲に絞り、ウェストミンスター橋から南岸へ渡って川沿いを散策します。暗くなる前に同じ橋へ戻れる短い行程にすると、施設が休館の日も行き先を選びやすくなります。空港から移動する人は、宿へ向かう手段と運行時刻を出発前に確認してください。": "London’s Tube, rail and TfL buses do not run on 25 December 2026. If you are staying centrally, plan a route within walking distance of your accommodation. Cross Westminster Bridge for a stroll on the South Bank and turn back in time to cross before dark. If you are arriving at an airport, confirm transport to your accommodation and its timetable before setting off.",
+  "12月26日以降も路線によって工事や時刻の変更があります。乗車前にTfLで往復を検索し、ウォータールー駅へ向かう場合は利用する路線と駅名を取り違えないように確認しましょう。": "Engineering works and timetable changes still affect some routes from 26 December. Check the outward and return journeys with TfL before travelling and confirm your line and station name if you are heading towards Waterloo.",
+  "ロンドンのウェストミンスター駅の青い駅名標と地下へ下りる入口": "Blue Westminster Station sign above steps leading down to the Underground",
+  "ウェストミンスター駅の入口。橋へ向かう日は、構内で出口の地上側を確認しておくと移動がスムーズです。2020年8月撮影。": "Westminster Underground station entrance. If you are walking to the bridge, check which side of the street your exit reaches. Photographed in August 2020.",
+  "／ 作者：TheFrog001 ／ 利用条件：": " / Creator: TheFrog001 / Licence: ",
+  "TfLのクリスマス・年末年始運行": "TfL Christmas and New Year services",
+  "地下鉄と鉄道の運行変更": "Tube and rail service changes",
+  "（12月24日確認）": " (checked 24 December)",
+  "最終更新: 2026-12-24": "Last updated: 24 December 2026"
 }

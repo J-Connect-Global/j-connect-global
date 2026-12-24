@@ -8,9 +8,9 @@ summary: "パリを、セーヌ川、王権、革命、都市改造、多様な�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
-next_review: "2027-03-15"
+next_review: "2027-01-05"
 canonical_url: "/germany/ja/living/paris-weekend-trip/"
 related_articles: ["brussels-weekend-trip","london-weekend-trip","strasbourg-weekend-trip"]
 official_sources:
@@ -82,9 +82,17 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 一泊二日ではどちらか一館を選びます。有名作品をすべて追うより、三つから五つの作品を長く見て、その後に川や街路で同じ時代の景色を探す方が深い体験になります。
 
+### 12月24日・31日にルーヴルを組み込むなら
+
+2026年12月24日と31日はルーヴルが17時に閉館します。12月19日〜2027年1月4日は一般の来館者が事前に日時を予約する期間です。見たい作品を二つか三つに絞り、先に取れた枠を旅程の軸にしましょう。午前枠なら午後をマレ地区へ。午後枠なら、朝のうちにセーヌ川とポン・ヌフを歩くと、移動に追われずにすみます。
+
+12月25日と1月1日はルーヴルが休館です。川辺と島を歩く半日の行程に変える場合は、休憩場所と帰りの交通も出発前に決めておきます。
+
+[ルーヴル公式の開館日・時間](https://www.louvre.fr/en/visit/hours-admission/tickets-and-prices/) · [冬休み期間の予約条件](https://www.louvre.fr/en/reservations-required-from-19-december-2026-to-4-january-2027)（12月24日確認）
+
 ## 川辺の余白で都市を観察する
 
-![パリのセーヌ川沿いで、橋、住宅、船の動きを眺めながら休む旅行者](/assets/images/living/paris-seine-walking-break-editorial-v1.webp "予定を詰めずに川辺へ座ると、記念建築と市民の日常が同じ都市をつくることが見える。AI生成の編集イメージ。実際の現地写真ではありません。")
+![夕暮れのセーヌ川に光を落とすポン・ヌフの連続した石のアーチ](/assets/images/living/paris-pont-neuf-evening-2019.webp "ポン・ヌフをセーヌ川の水面越しに眺めると、橋のアーチと向こう岸の家並みが一緒に見えます。2019年8月撮影。")
 
 セーヌ川沿いには、散歩、読書、会話、運動をする人々が集まります。大都市の中心に座って過ごせる余白があることは、建築と同じくらいパリの公共文化を示します。
 

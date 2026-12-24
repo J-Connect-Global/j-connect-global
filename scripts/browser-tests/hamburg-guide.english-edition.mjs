@@ -146,7 +146,7 @@ for (const edition of ['ja', 'en']) {
           await expect(figure.locator('figcaption')).toContainText(edition === 'ja' ? /AI生成/ : /AI.generated/i);
         }
       }
-      const additionalPhotos = [8, 4, 3, 0, 1][index];
+      const additionalPhotos = [8, 4, 8, 0, 1][index];
       const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
       if (additionalPhotos) {
         await gallery.scrollIntoViewIfNeeded();

@@ -1,5 +1,18 @@
 # クリスマスマーケット会場ギャラリーの素材確認
 
+## 2026年12月24日の追加調査・ケーボーゲンとウィンター・ヴィレッジ
+
+デュッセルドルフの2会場に1枚ずつ、Kürschnerの開催写真を追加した。写真はCC0。両言語に撮影年・作者・原典・利用条件を表示し、縦横比を保って縮小・WebP変換した。
+
+| 会場 | 代表 | 追加 | 8枚まで | 撮影場所の確認と残りの課題 |
+| --- | ---: | ---: | ---: | --- |
+| ⑤ ケーボーゲン | 1 | 2 | 6 | 2026年11月29日のアルパカ製品屋台。写真の店名と観光局の出店番号711、2026年の公式会場図を照合。残りは同会場の開催場面と再掲載条件を確認できる別のカットが未確定。 |
+| ⑦ ウィンター・ヴィレッジ | 1 | 1 | 7 | 2025年12月28日のペルー料理屋台。写真に写る店名・Königsallee 20・出店番号506を、2025年の公式会場図と主催者の出店者紹介に照合。別カットを確認できたFlickrの写真は再掲載許諾が確認できなかった。 |
+
+[⑤の写真原典](https://commons.wikimedia.org/wiki/File:Alpaka_Love,_Weihnachtsmarkt_D%C3%BCsseldorf,_November_2026.jpg)・[観光局の出店案内](https://www.visitduesseldorf.de/attraktionen/alpaca-love-20503f9521)・[2026年公式会場図](https://prospektbestellung.toubiz.de/media/prospekt/file/7140434_Weihnachten_2026_Faltplan_315x500_Online_1.pdf)
+
+[⑦の写真原典](https://commons.wikimedia.org/wiki/File:Peruanische_Kartoffeltache_mit_Rinderhackf%C3%BCllung,_Weihnachtsmarkt_K%C3%B6nigsallee,_D%C3%BCsseldorf,_Dezember_2025.jpg)・[2025年公式会場図](https://prospektbestellung.toubiz.de/media/prospekt/file/7645926_Weihnachten_2025_Faltplan_315x500_Ansicht.pdf)・[主催者の出店者紹介](https://thewintervillage-dus.de/partner/)・[Flickrの候補](https://www.flickr.com/photos/hhs/54954293202)
+
 ## 2026年12月24日の追加調査・デュッセルドルフのメルヘンマーケット
 
 ④シャドー広場の市場に2022年12月6日の開催写真を1枚追加。星形の灯りの下にクリスマス飾りが並ぶ屋台の正面が写る。撮影者の同日の写真と、2022年の出店資料、屋根を縁取る電飾と背景の建物を照合した。撮影者は Charles (usf1fan2)、CC BY 2.0。縮小・WebP変換後も帰属を表示する。フリンガー通りの別候補は開店前の屋台が閉まった状態、シャドー通りの候補は会場看板が主題のため採用しなかった。

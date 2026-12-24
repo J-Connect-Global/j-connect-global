@@ -9,7 +9,7 @@ summary: "ドイツから直行便で約4時間。トビリシの旧市街、ス
 status: "published"
 published: true
 published_at: "2026-12-01"
-updated_at: "2026-12-01"
+updated_at: "2026-12-23"
 last_verified: "2026-12-01"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/georgia-travel-guide/"
@@ -22,12 +22,12 @@ official_sources:
     url: "https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/muenchen-tiflis"
   - title: "Eurowings：ケルン／ボン発トビリシ便"
     url: "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/CGN/nach/GE/TBS.html"
-  - title: "ジョージア外務省：ビザ免除対象"
-    url: "https://www.geoconsul.gov.ge/en/HtmlPage/html/View?id=25"
+  - title: "在ジョージア日本大使館：査証免除の対象"
+    url: "https://www.ge.emb-japan.go.jp/itpr_ja/11_000001_00602.html"
   - title: "駐日ジョージア大使館：旅行保険の義務化"
-    url: "https://japan.mfa.gov.ge/en"
+    url: "https://japan.mfa.gov.ge/en/news/859509-attention-regarding-the-mandatory-presentation-of-overseas-travel-insurance-when-entering-georgia"
   - title: "ドイツ外務省：ジョージア渡航・安全情報"
-    url: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/georgiensicherheit-201918"
+    url: "https://www.auswaertiges-amt.de/de/service/laender/georgien-node/georgiensicherheit-201918"
   - title: "日本外務省：ジョージア危険情報"
     url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_200.html"
   - title: "Georgia Travel：ガブリアゼの時計塔"
@@ -77,7 +77,16 @@ official_sources:
 
 ![ジョージアの西部・東部の旅行拠点の位置関係](/assets/images/living/georgia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
-西部の黒海岸から、コーカサスの山岳地方、東部の首都へ。移動の拠点を先に選び、旅程に合わせて組み合わせます。
+| 地図の番号・地点 | 旅程での使い方 |
+| --- | --- |
+| [① トビリシ](https://www.google.com/maps/search/?api=1&query=Tbilisi+Georgia) | 東部の宿泊拠点 |
+| [② ムツヘタ](https://www.google.com/maps/search/?api=1&query=Historical+Monuments+of+Mtskheta) | 首都近郊の歴史文化 |
+| [③ クタイシ](https://www.google.com/maps/search/?api=1&query=Kutaisi+Georgia) | 西部の宿泊候補 |
+| [④ ズグディディ](https://www.google.com/maps/search/?api=1&query=Zugdidi+Georgia) | 西部から山岳地方への位置関係をつかむ目印 |
+| [⑤ メスティア](https://www.google.com/maps/search/?api=1&query=Mestia+Georgia) | 石塔と山岳景観を見る拠点 |
+| [⑥ バトゥミ](https://www.google.com/maps/search/?api=1&query=Batumi+Georgia) | 黒海沿いの滞在拠点 |
+
+地図で拠点を選んでから宿を探します。トビリシ中心なら近郊の日帰りを一つ、西部を巡るならクタイシか黒海沿岸を別の宿泊拠点にするのが基本形です。山岳地方を含める場合は、帰路に必要な移動日を先に確保してください。
 
 ## ドイツからジョージアへ｜航空券の選び方
 
@@ -100,20 +109,21 @@ official_sources:
 
 旧市街の南側の丘に城壁が残り、麓には硫黄温泉地区が広がります。坂の上から赤い屋根と川の両岸を見渡すと、古い城塞都市の地形がよく分かります。温泉地区にはドーム屋根の浴場があり、予約制の個室を選べる施設もあります。営業時間・予約方法は希望の浴場で確認しましょう。[地図で見る](https://www.google.com/maps/search/?api=1&query=Narikala+Fortress+Tbilisi)
 
+:::photo-gallery
 ![丘の斜面に続くトビリシ旧市街の赤い屋根と城壁](/assets/images/living/georgia-tbilisi-fortress-editorial-photo.webp "ナリカラ要塞周辺から見たトビリシの旧市街（2014年）（撮影：J-Connect編集部）")
-
 ![ロープウェイから望むトビリシの街と大聖堂](/assets/images/living/georgia-tbilisi-view-editorial-photo.webp "トビリシの屋根と丘陵に広がる市街地（2014年）（撮影：J-Connect編集部）")
+:::
 
 
 ### 平和の橋とメテヒ教会（Bridge of Peace / Metekhi Church）
 
 ムトゥクヴァリ川（Mtkvari）のガラスの橋、川沿いの公園、対岸の歴史的な教会は、徒歩で都市の変化を感じられる場所です。高台と川辺をつなぐロープウェイは、運行状況によって利用できない場合もあるため、当日の現地案内を確認してください。[平和の橋](https://www.google.com/maps/search/?api=1&query=Bridge+of+Peace+Tbilisi)・[メテヒ教会](https://www.google.com/maps/search/?api=1&query=Metekhi+Church+Tbilisi)
 
+:::photo-gallery
 ![ガラスの曲面屋根を持つ平和の橋](/assets/images/living/georgia-tbilisi-peace-bridge-editorial-photo.webp "平和の橋を渡る歩行者の視点（2014年）（撮影：J-Connect編集部）")
-
 ![ムトゥクヴァリ川を越えるトビリシのロープウェイ](/assets/images/living/georgia-tbilisi-cable-car-editorial-photo.webp "川を越えるロープウェイと旧市街（2014年）（撮影：J-Connect編集部）")
-
 ![ムトゥクヴァリ川沿いに建つ教会と街の景色](/assets/images/living/georgia-tbilisi-metekhi-editorial-photo.webp "メテヒ教会とトビリシ中心部の街並み（2014年）（撮影：J-Connect編集部）")
+:::
 
 
 ### サメバ大聖堂（Holy Trinity Cathedral of Tbilisi）
@@ -139,37 +149,38 @@ official_sources:
 
 ジョージア西部の山岳地方スヴァネティでは、石造りの塔が住宅の間に建ち、山々が村を囲みます。塔には住居と防衛を兼ねた歴史があり、集落そのものが地域の文化を伝えています。メスティアは周辺を知る拠点の一つです。山からの冷たい風や季節による温度差を想定し、防寒着を携行しましょう。[地図で見る](https://www.google.com/maps/search/?api=1&query=Mestia+Georgia)
 
+:::photo-gallery
 ![住宅の間に建つ石造の塔](/assets/images/living/georgia-svaneti-towers-editorial-photo.webp "スヴァネティの村に残る石造りの塔（2024年撮影）（撮影：J-Connect編集部）")
-
 ![石造りの塔と石積みの小道](/assets/images/living/georgia-svaneti-tower-lane-editorial-photo.webp "スヴァネティの石造建築と小道（2014年）（撮影：J-Connect編集部）")
-
 ![紅葉と遠くに望むコーカサス山脈](/assets/images/living/georgia-svaneti-autumn-editorial-photo.webp "秋のコーカサスの山と森林（2024年）（撮影：J-Connect編集部）")
+:::
 
 
 ### 上スヴァネティ（Upper Svaneti）の世界遺産
 
 中世の塔状住居と山岳景観の組み合わせが、ユネスコ世界遺産として認められています。ウシュグリ（Ushguli）周辺には、特にこうした建築がまとまって残ります。ただし、山岳道路や国境周辺の渡航には当日の安全情報が必要です。外務省が不要不急の渡航中止を勧告する国境周辺には立ち入らず、訪問可否を事前に確認してください。[地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Ushguli+Georgia)
 
+:::photo-gallery
 ![雪山を背にしたコーカサスの山村](/assets/images/living/georgia-svaneti-village-valley-editorial-photo.webp "スヴァネティ地方の山村と周囲の山並み（2014年）（撮影：J-Connect編集部）")
-
 ![斜面に石造りの建物が集まる村](/assets/images/living/georgia-svaneti-stone-village-editorial-photo.webp "コーカサス山麓の石造集落（2024年撮影）（撮影：J-Connect編集部）")
+:::
 
 
 ### 緑の谷、雪山、秋の紅葉
 
 同じコーカサスの景観でも、夏の緑と秋の紅葉では印象が大きく変わります。編集部の過去の写真からも、山の谷の風景や山岳集落の魅力が伝わります。リフト、展望台、散策路の利用は運行・天候・安全を確認し、国境に近いルートや無理な単独行動は避けてください。
 
+:::photo-gallery
 ![雪山の谷で草を食べる馬](/assets/images/living/georgia-svaneti-horses-editorial-photo.webp "緑の斜面と雪山、放牧された馬（2014年）（撮影：J-Connect編集部）")
-
 ![雪山の下の緑の峡谷と川](/assets/images/living/georgia-svaneti-river-valley-editorial-photo.webp "山の谷を流れる川と高峰（2014年）（撮影：J-Connect編集部）")
-
 ![山岳地帯のゴンドラと紅葉した木々](/assets/images/living/georgia-svaneti-gondola-editorial-photo.webp "山岳リフトから眺めるコーカサスの山並み（2024年撮影）（撮影：J-Connect編集部）")
+:::
 
+:::photo-gallery
 ![色づく山の斜面と谷を流れる川](/assets/images/living/georgia-svaneti-autumn-river-editorial-photo.webp "秋のコーカサスの谷と雪山（2024年撮影）（撮影：J-Connect編集部）")
-
 ![夕方の赤い光を浴びる雪山](/assets/images/living/georgia-svaneti-sunset-editorial-photo.webp "スヴァネティ地方の山岳夕景（2014年）（撮影：J-Connect編集部）")
-
 ![秋の山の斜面に放牧される牛](/assets/images/living/georgia-svaneti-pasture-2024-editorial-photo.webp "コーカサスの秋の山岳風景と放牧（2024年）（撮影：J-Connect編集部）")
+:::
 
 ## クタイシ（Kutaisi）｜西部の歴史都市と自然
 
@@ -196,9 +207,10 @@ official_sources:
 
 黒海沿いのバトゥミでは、装飾的な建物や広場の景観、現代的な高層建築が共存しています。ヨーロッパ広場のメデア像にはギリシャ神話のコルキスにちなんだ象徴が見られます。昼の建築散策と夕方の海岸散歩を組み合わせると、町の異なる表情を楽しめます。[地図で見る](https://www.google.com/maps/search/?api=1&query=Europe+Square+Batumi)
 
+:::photo-gallery
 ![バトゥミの広場に面する装飾的な建物](/assets/images/living/georgia-batumi-europe-square-editorial-photo.webp "バトゥミ中心部のヨーロッパ広場周辺（2014年）（撮影：J-Connect編集部）")
-
 ![夜に照らされたバトゥミの塔](/assets/images/living/georgia-batumi-night-editorial-photo.webp "バトゥミ中心部の夜景（2014年）（撮影：J-Connect編集部）")
+:::
 
 
 ### 黒海の海岸と遊歩道（Batumi Boulevard）
@@ -221,15 +233,13 @@ official_sources:
 | ロビオ（Lobio） | 豆を使った煮込み料理 |
 | チュルチヘラ（Churchkhela） | くるみなどを果汁を使った生地で包んだ菓子 |
 
+:::photo-gallery
 ![船型のパンにチーズと卵を載せたハチャプリ](/assets/images/living/georgia-adjaruli-khachapuri-2024-editorial-photo.webp "アジャリア風ハチャプリ（2024年）（撮影：J-Connect編集部）")
-
 ![ひだを寄せたジョージアの包み料理ヒンカリ](/assets/images/living/georgia-khinkali-2024-editorial-photo.webp "ヒンカリ（2024年）（撮影：J-Connect編集部）")
-
 ![クリームソースで煮込んだ鶏肉料理](/assets/images/living/georgia-georgia-chicken-cream-editorial-photo.webp "ジョージアで撮影した鶏肉のクリームソース料理（2024年撮影）（撮影：J-Connect編集部）")
-
 ![籠に入った焼きパン](/assets/images/living/georgia-georgia-bread-editorial-photo.webp "ジョージアの食卓のパンの一例（撮影：J-Connect編集部）")
-
 ![野菜とハーブの煮込み料理](/assets/images/living/georgia-georgia-stew-editorial-photo.webp "ハーブを添えたジョージアの料理の一例（撮影：J-Connect編集部）")
+:::
 
 
 ワイン好きにはカヘティ（Kakheti）も魅力的です。地中に埋めた陶製の壺クヴェヴリ（Qvevri）を使う伝統的な醸造法は、ユネスコ無形文化遺産に2013年登録されました。ワイナリーの見学や試飲は、予約の可否と移動方法を先に確認しましょう。ドイツでのワイン選びには[ドイツのスーパーで迷わないワインの選び方](/germany/ja/living/germany-supermarket-wine/)も参考になります。
@@ -246,6 +256,16 @@ official_sources:
 | 8〜10日目 | — | バトゥミ、帰路に備えた予備日、帰国 |
 
 山岳地方と黒海を一度に巡る場合は、長距離移動が旅のかなりの部分を占めます。日数が足りなければ、希望する一方に絞りましょう。トビリシへ戻る日はフライト直前と同日に固定せず、道路や列車の遅延に備える余裕を持たせます。
+
+### トビリシと黒海を短い旅で両方見るなら？
+
+移動日を差し引くと滞在が短くなります。市街地と食文化が目当てならトビリシを中心に、黒海の散策が目当てならバトゥミを軸にすると、予約する宿と乗車日を決めやすくなります。
+
+### トビリシで屋内に切り替える日
+
+旧市街を歩く予定の日に雨が続く場合は、ルスタヴェリ通りのシモン・ジャナシア博物館を候補にできます。考古資料から近代の展示まであるため、全館を急いで回らず、最初に見たい展示を一つ選びます。60〜90分は展示を絞って見る場合の計画例です。当日の開館・特別展・入館料は運営者の最新案内で確認してください。
+
+[ジョージア観光局：シモン・ジャナシア博物館](https://georgia.travel/the-museum-of-georgia)
 
 ## 現地の交通と予算を組み立てる
 
@@ -278,16 +298,16 @@ Georgian Railwayの公式時刻表ではトビリシ〜バトゥミが約5時間
 
 ## 入国条件・2026年の旅行保険義務・安全情報
 
-**確認手順**：日本国籍の一般旅券保持者について、ジョージア外務省のビザ免除一覧は1年間の査証免除を案内しています。国籍が異なる家族は各自の旅券に応じた条件を確認してください。ドイツへ戻るための有効な滞在許可証なども忘れずに携行しましょう。
+**確認手順**：日本の一般旅券で観光する場合、原則として1年以内の滞在は査証が免除されます。家族でも旅券ごとに入国条件を確認し、ドイツへ戻るための有効な滞在許可証などを携行しましょう。
 
-**2026年1月1日から旅行者には有効な健康・傷害保険の保持が求められます。** ドイツ外務省の渡航情報（2026年11月30日時点）では、全滞在期間を対象に最低30,000 GELの補償があり、英語またはジョージア語の証明書を紙または電子形式で提示する必要があると説明しています。契約前に保険会社へジョージアが対象国か、旅行中の活動に対応するかを確認しましょう。
+**2026年1月1日から、観光客は有効な健康・傷害保険に加入する必要があります。** 駐日ジョージア大使館の案内では、入国日から出国日までの全日程を補償し、保険金額は最低30,000 GELです。英語かジョージア語の保険証券を紙または電子形式で提示できるようにしましょう。契約当事者、補償地域・対象・期間、対象リスク、限度額、保険料と支払い場所・条件が記載されているか、出発前に保険会社と確認してください。
 
 また、日本外務省の危険情報では、アブハジアと南オセチアおよび周辺はレベル3（渡航中止勧告）、ロシアとの国境周辺はレベル2（不要不急の渡航中止）、その他の地域はレベル1（十分注意）です。古い写真の撮影地に再び訪れられるとは限りません。山岳旅行では具体的な旅行ルートを地図と最新の危険情報で照合し、勧告対象地域を避けてください。トビリシではデモや大規模な集会を避け、現地の情報を随時確認します。
 
 - [日本外務省：最新のジョージア危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_200.html)
-- [ドイツ外務省：ジョージア渡航・安全情報](https://www.auswaertiges-amt.de/de/reiseundsicherheit/georgiensicherheit-201918)
-- [ジョージア外務省：ビザ免除](https://www.geoconsul.gov.ge/en/HtmlPage/html/View?id=25)
-- [駐日ジョージア大使館：入国保険案内](https://japan.mfa.gov.ge/en)
+- [ドイツ外務省：ジョージア渡航・安全情報](https://www.auswaertiges-amt.de/de/service/laender/georgien-node/georgiensicherheit-201918)
+- [在ジョージア日本大使館：査証免除](https://www.ge.emb-japan.go.jp/itpr_ja/11_000001_00602.html)
+- [駐日ジョージア大使館：入国保険案内](https://japan.mfa.gov.ge/en/news/859509-attention-regarding-the-mandatory-presentation-of-overseas-travel-insurance-when-entering-georgia)
 
 ## 出発前チェックリスト
 

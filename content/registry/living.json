@@ -10523,7 +10523,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-12-01",
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-01",
     "tags": [
       "ジョージア",
@@ -10550,16 +10550,16 @@
         "url": "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/CGN/nach/GE/TBS.html"
       },
       {
-        "title": "ジョージア外務省：ビザ免除対象",
-        "url": "https://www.geoconsul.gov.ge/en/HtmlPage/html/View?id=25"
+        "title": "在ジョージア日本大使館：査証免除の対象",
+        "url": "https://www.ge.emb-japan.go.jp/itpr_ja/11_000001_00602.html"
       },
       {
         "title": "駐日ジョージア大使館：旅行保険の義務化",
-        "url": "https://japan.mfa.gov.ge/en"
+        "url": "https://japan.mfa.gov.ge/en/news/859509-attention-regarding-the-mandatory-presentation-of-overseas-travel-insurance-when-entering-georgia"
       },
       {
         "title": "ドイツ外務省：ジョージア渡航・安全情報",
-        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/georgiensicherheit-201918"
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/georgien-node/georgiensicherheit-201918"
       },
       {
         "title": "日本外務省：ジョージア危険情報",
@@ -10752,7 +10752,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/armenia-travel-guide/",
@@ -10767,6 +10767,10 @@
     ],
     "official_sources": [
       {
+        "title": "アルメニア外務省：年間の査証免除日数",
+        "url": "https://www.mfa.am/en/visafreelist"
+      },
+      {
         "title": "日本外務省：入国条件（2026年12月2日確認）",
         "url": "https://www.anzen.mofa.go.jp/m/mbimmigration_199.html"
       },
@@ -10776,7 +10780,7 @@
       },
       {
         "title": "ドイツ外務省：安全・帰国書類（2026年12月2日確認）",
-        "url": "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/armeniensicherheit-201872"
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/armeniensicherheit-201872"
       },
       {
         "title": "Eurowings：ドイツ〜アルメニア（2026年12月2日確認）",
@@ -11353,7 +11357,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/morocco-travel-guide/",
@@ -11372,7 +11376,7 @@
       },
       {
         "title": "ドイツ外務省（2026年12月2日確認）",
-        "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080"
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/marokkosicherheit-224080"
       },
       {
         "title": "Eurowings（2026年12月2日確認）",
@@ -11391,8 +11395,8 @@
         "url": "https://www.visitmorocco.com/en/travel-info/food-drinks"
       },
       {
-        "title": "ONCF（2026年12月2日確認）",
-        "url": "https://www.oncf-voyages.ma/media/static/ar/images/Marrakech-fes.pdf"
+        "title": "ONCF（2026年9月14日からの時刻表）",
+        "url": "https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf"
       },
       {
         "title": "独モロッコ関係（2026年12月2日確認）",

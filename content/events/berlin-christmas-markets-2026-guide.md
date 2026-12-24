@@ -125,6 +125,9 @@ image_credit: "Leonhard Lenz"
 :::market-venue-gallery
 ![ジャンダルメンマルクトのコンツェルトハウスとシラー像、周囲の屋台](/assets/images/events/berlin-gendarmenmarkt-real-20261206.webp "① ジャンダルメンマルクト。コンツェルトハウスとシラー像の前に広がる市場（2016年撮影）。")
 ![ベルリンのジャンダルメンマルクトで木造の飲食屋台を囲む人々（2016年撮影）](/assets/images/events/berlin-market-gallery-27.webp "ベルリンのジャンダルメンマルクトで木造の飲食屋台を囲む人々（2016年撮影）")
+![コンツェルトハウスの階段脇から眺めるジャンダルメンマルクト。白いテントの奥に夜の広場が広がります（2025年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-tents-and-concert-hall-20261223.webp "コンツェルトハウスの階段脇から眺めるジャンダルメンマルクト。白いテントの奥に夜の広場が広がります（2025年撮影）")
+![夕暮れのジャンダルメンマルクトで光るツリーと白いテント。屋台を巡る来場者（2014年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-blue-hour-20261223.webp "夕暮れのジャンダルメンマルクトで光るツリーと白いテント。屋台を巡る来場者（2014年撮影）")
+![ジャンダルメンマルクトの入り口。ツリーとヴァイナハツツァウバーの光る看板（2016年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-entrance-sign-20261223.webp "ジャンダルメンマルクトの入り口。ツリーとヴァイナハツツァウバーの光る看板（2016年撮影）")
 :::
 
 コンサートホールを背景に白い屋根が連なる「ヴァイナハツツァウバー」は、建築の眺めと手仕事を一緒に楽しめる市場です。暖房付きの工芸テントでは、ガラス、金属、木工、陶器、アクセサリーなどを見比べられます。職人の実演を眺めてから作品を選ぶ時間が、この会場の魅力です。[主催者の工芸案内](https://www.weihnachtsmarkt-berlin.de/kunsthandwerk/)
@@ -160,6 +163,13 @@ image_credit: "Leonhard Lenz"
 :::market-venue-gallery
 ![赤の市庁舎を背景ににぎわうベルリーナー・ヴァイナハツツァイトの屋台](/assets/images/events/berlin-rotes-rathaus-real-20261206.webp "③ 赤の市庁舎前。歴史ある市庁舎と、食事や散策を楽しむ人々（2024年撮影）。")
 ![ネプチューンの噴水を囲むスケートリンクと観覧車の冬景色](/assets/images/events/berlin-rotes-rathaus-ice-rink-real-20261206.webp "③のスケートリンクと観覧車。屋台散策に、滑る・乗る体験を加えられます（2018年撮影）。")
+![赤の市庁舎前の市場で、木造屋台の間を歩く人々（2023年撮影）](/assets/images/events/berlin-venue-3-rotes-rathaus-stall-lane-20261223.webp "赤の市庁舎前の市場で、木造屋台の間を歩く人々（2023年撮影）")
+![聖マリア教会のそばに並ぶ屋台。赤い正面の店と紫に染まる木（2023年撮影）](/assets/images/events/berlin-venue-3-rotes-rathaus-st-marys-stalls-20261223.webp "聖マリア教会のそばに並ぶ屋台。赤い正面の店と紫に染まる木（2023年撮影）")
+![ベルリーナー・ヴァイナハツツァイトの正面入口と広場の奥に見える観覧車（2023年撮影）](/assets/images/events/berlin-venue-3-rotes-rathaus-entry-arch-20261223.webp "ベルリーナー・ヴァイナハツツァイトの正面入口と広場の奥に見える観覧車（2023年撮影）")
+![屋台の屋根と来場者越しに見上げる赤の市庁舎の時計塔（2024年撮影）](/assets/images/events/berlin-venue-3-rotes-rathaus-town-hall-tower-20261223.webp "屋台の屋根と来場者越しに見上げる赤の市庁舎の時計塔（2024年撮影）")
+![電飾とガーランドで飾った飲食屋台。赤の市庁舎前の市場の通路（2024年撮影）](/assets/images/events/berlin-venue-3-rotes-rathaus-food-lane-20261223.webp "電飾とガーランドで飾った飲食屋台。赤の市庁舎前の市場の通路（2024年撮影）")
+![赤の市庁舎前の市場を見下ろす、色とりどりに光る観覧車（2024年撮影）](/assets/images/events/berlin-venue-3-rotes-rathaus-wheel-lights-20261223.webp "赤の市庁舎前の市場を見下ろす、色とりどりに光る観覧車（2024年撮影）")
+![赤の市庁舎前の市場。冬の飾りを付けた木造屋台と夜のにぎわい（2024年撮影）](/assets/images/events/berlin-venue-3-rotes-rathaus-stall-decorations-20261223.webp "赤の市庁舎前の市場。冬の飾りを付けた木造屋台と夜のにぎわい（2024年撮影）")
 :::
 
 ネプチューンの噴水と聖マリア教会の周囲には、屋台、スケートリンク、高さ50 mの観覧車が集まります。古いベルリンの街並みを表した通りと、中世風の一角を歩きながら、焼きリンゴやパン料理などを選べるにぎやかな会場です。工芸品を静かに選ぶ①とは雰囲気が変わり、乗り物を目当てに訪れる家族にも向いています。[ベルリン観光局の会場紹介](https://www.visitberlin.de/de/weihnachtsmarkt-berliner-weihnachtszeit-berlin)
@@ -176,6 +186,13 @@ image_credit: "Leonhard Lenz"
 :::market-venue-gallery
 ![カイザー・ヴィルヘルム記念教会とブライトシャイト広場のクリスマスマーケット](/assets/images/events/berlin-breitscheidplatz-real-20261206.webp "④ 記念教会前。教会のそばに木のおもちゃや飾りの屋台が並びます（2026年撮影）。")
 ![ベルリンの記念教会前で金色の照明に彩られた飲食屋台（2016年撮影）](/assets/images/events/berlin-market-gallery-28.webp "ベルリンの記念教会前で金色の照明に彩られた飲食屋台（2016年撮影）")
+![夕暮れのブライトシャイト広場。木の枝の灯りと屋台通り（2026年撮影）](/assets/images/events/berlin-venue-4-breitscheidplatz-twilight-stalls-20261223.webp "夕暮れのブライトシャイト広場。木の枝の灯りと屋台通り（2026年撮影）")
+![赤い布と電飾を飾った、ブライトシャイト広場の木造屋台（2026年撮影）](/assets/images/events/berlin-venue-4-breitscheidplatz-wooden-stall-20261223.webp "赤い布と電飾を飾った、ブライトシャイト広場の木造屋台（2026年撮影）")
+![ブライトシャイト広場の屋台通りで光るクマの飾り（2026年撮影）](/assets/images/events/berlin-venue-4-breitscheidplatz-light-sculpture-20261223.webp "ブライトシャイト広場の屋台通りで光るクマの飾り（2026年撮影）")
+![ブライトシャイト広場で光の天幕の下を歩く来場者（2022年撮影）](/assets/images/events/berlin-venue-4-breitscheidplatz-light-canopy-20261223.webp "ブライトシャイト広場で光の天幕の下を歩く来場者（2022年撮影）")
+![屋台通りを彩るサンタの飾り。ブライトシャイト広場の夜（2022年撮影）](/assets/images/events/berlin-venue-4-breitscheidplatz-santa-display-20261223.webp "屋台通りを彩るサンタの飾り。ブライトシャイト広場の夜（2022年撮影）")
+![屋台の赤と白のひさしと行き交う人々。ブライトシャイト広場（2022年撮影）](/assets/images/events/berlin-venue-4-breitscheidplatz-striped-canopy-20261223.webp "屋台の赤と白のひさしと行き交う人々。ブライトシャイト広場（2022年撮影）")
+![ブライトシャイト広場の飲食屋台。鉄板で焼き上げる小さな丸い生地（2026年撮影）](/assets/images/events/berlin-venue-4-breitscheidplatz-food-griddle-20261223.webp "ブライトシャイト広場の飲食屋台。鉄板で焼き上げる小さな丸い生地（2026年撮影）")
 :::
 
 クーダム周辺の街歩きと組み合わせやすい、市内西側の市場です。光の天幕の下に工芸品や食べ物の屋台が並び、焼きソーセージ、ワッフル、温かい飲み物を選べます。長めの会期も特徴で、2027年1月1日まで開かれます。[主催者の会場案内](https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html)
@@ -189,6 +206,13 @@ image_credit: "Leonhard Lenz"
 :::market-venue-gallery
 ![クルトゥーアブラウエライの赤レンガの中庭に並ぶルチア市の屋台と冬の灯り](/assets/images/events/berlin-lucia-real-20261206.webp "⑤ ルチア・クリスマス市。旧醸造所の中庭に包まれた北欧風の市場（2022年撮影）。")
 ![ルチア市の屋外で温めた毛皮コートを体験する人々](/assets/images/events/berlin-lucia-mantelheizung-real-20261206.webp "温めたコートを羽織る「屋外コート暖房」の様子（2011年撮影）。現在も主催者が案内する、この市場ならではの体験です。")
+![ルチア市の中庭で緑色に光る回転木馬と来場者（2022年撮影）](/assets/images/events/berlin-venue-5-lucia-carousel-20261223.webp "ルチア市の中庭で緑色に光る回転木馬と来場者（2022年撮影）")
+![ルチア市の赤い照明に染まる醸造所跡の中庭と屋台（2023年撮影）](/assets/images/events/berlin-venue-5-lucia-red-brick-courtyard-20261223.webp "ルチア市の赤い照明に染まる醸造所跡の中庭と屋台（2023年撮影）")
+![レイキャビク、ストックホルム、ヘルシンキを指すルチア市の木の案内板（2023年撮影）](/assets/images/events/berlin-venue-5-lucia-nordic-signpost-20261223.webp "レイキャビク、ストックホルム、ヘルシンキを指すルチア市の木の案内板（2023年撮影）")
+![照明が当たる旧醸造所の壁とルチア市の屋台（2023年撮影）](/assets/images/events/berlin-venue-5-lucia-brewery-facade-20261223.webp "照明が当たる旧醸造所の壁とルチア市の屋台（2023年撮影）")
+![ルチア市の石畳の通路。左右に並ぶ屋台と来場者（2023年撮影）](/assets/images/events/berlin-venue-5-lucia-stall-lane-20261223.webp "ルチア市の石畳の通路。左右に並ぶ屋台と来場者（2023年撮影）")
+![ルチア市の灯りが見える旧醸造所の入口（2024年撮影）](/assets/images/events/berlin-venue-5-lucia-entrance-20261223.webp "ルチア市の灯りが見える旧醸造所の入口（2024年撮影）")
+![回転木馬とクリスマスツリーが迎えるルチア市の中庭（2024年撮影）](/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223.webp "回転木馬とクリスマスツリーが迎えるルチア市の中庭（2024年撮影）")
 :::
 
 プレンツラウアー・ベルクの旧醸造所「クルトゥーアブラウエライ」の中庭に、北欧の味と冬の灯りが集まります。フィンランドのグロギ、スウェーデン風の温かいワイン、ヘラジカのソーセージ、植物性のミートボールなど、食から会場を選ぶ人におすすめです。市の名前は、暗い季節に光を届ける聖ルチアの伝統に由来します。[ルチア市の紹介](https://www.lucia-weihnachtsmarkt.de/lucia/)

@@ -111,6 +111,12 @@ image_credit: "Frank Rietsch / Pexels License"
 ![市庁舎前の屋台通りとクリスマスツリーを見渡す夜景](/assets/img/events/hamburg-christmas-markets-2026-guide.webp "① 市庁舎前マーケットのにぎわいと光のツリー（2010年撮影）。")
 ![市庁舎前マーケットで夜の灯りが輪を描く回転木馬](/assets/images/events/hamburg-rathaus-carousel-real-20261206.webp "① 屋台の間で回る回転木馬。長時間露光が金色の光の軌跡を描いています（撮影年未確認）。")
 ![ハンブルク市庁舎前のマーケットでサンタのそりが灯る入口（2014年撮影）](/assets/images/events/hamburg-market-gallery-29.webp "ハンブルク市庁舎前のマーケットでサンタのそりが灯る入口（2014年撮影）")
+![市庁舎前マーケットの魚介の屋台。木組みの庇と灯りに照らされた看板（2010年撮影）](/assets/images/events/hamburg-venue-1-rathaus-seafood-stall-20261223.webp "市庁舎前マーケットの魚介の屋台。木組みの庇と灯りに照らされた看板（2010年撮影）")
+![市庁舎前マーケットの屋台で働く店の人と調理台（2010年撮影）](/assets/images/events/hamburg-venue-1-rathaus-stall-counter-20261223.webp "市庁舎前マーケットの屋台で働く店の人と調理台（2010年撮影）")
+![夜の市庁舎前マーケットを歩く来場者。屋台の灯りの奥に市庁舎の塔（2014年撮影）](/assets/images/events/hamburg-venue-1-rathaus-crowd-and-tower-20261223.webp "夜の市庁舎前マーケットを歩く来場者。屋台の灯りの奥に市庁舎の塔（2014年撮影）")
+![日中に市庁舎前マーケットを歩く人々と、屋台の屋根に載ったサンタのそり（2008年撮影）](/assets/images/events/hamburg-venue-1-rathaus-daytime-sleigh-20261223.webp "日中に市庁舎前マーケットを歩く人々と、屋台の屋根に載ったサンタのそり（2008年撮影）")
+![市庁舎前広場の光のツリーと夜の屋台（2016年撮影）](/assets/images/events/hamburg-venue-1-rathaus-tree-lights-20261223.webp "市庁舎前広場の光のツリーと夜の屋台（2016年撮影）")
+![聖ペトリ教会の塔から見下ろした市庁舎前マーケットと屋台通り（2019年撮影）](/assets/images/events/hamburg-venue-1-rathaus-from-st-petri-20261223.webp "聖ペトリ教会の塔から見下ろした市庁舎前マーケットと屋台通り（2019年撮影）")
 :::
 
 **初めて・家族・工芸品｜滞在目安：60〜90分（公演待ちを除く）**
@@ -129,6 +135,9 @@ image_credit: "Frank Rietsch / Pexels License"
 :::market-venue-gallery
 ![ユングフェルンシュティークに並ぶ白い屋台と買い物客](/assets/images/events/hamburg-jungfernstieg-real-20261206.webp "② 白い屋台と頭上の灯りが続くユングフェルンシュティーク（2024年撮影）。")
 ![アルスター湖に映るユングフェルンシュティークの白い屋台と船の灯り](/assets/images/events/hamburg-alster-waterfront-real-20261206.webp "② アルスター湖に映る白いテントと星の灯り。水辺の散策も楽しめます（2012年撮影）。")
+![ユングフェルンシュティークで白いテントの屋根に灯る星と、明るい屋台（2010年撮影）](/assets/images/events/hamburg-venue-2-jungfernstieg-star-stall-20261223.webp "ユングフェルンシュティークで白いテントの屋根に灯る星と、明るい屋台（2010年撮影）")
+![ユングフェルンシュティークに連なる白いテントと、夜の会場を歩く人々（2010年撮影）](/assets/images/events/hamburg-venue-2-jungfernstieg-tent-row-20261223.webp "ユングフェルンシュティークに連なる白いテントと、夜の会場を歩く人々（2010年撮影）")
+![ユングフェルンシュティーク西側の屋台と、頭上に灯る雪の結晶の飾り（2010年撮影）](/assets/images/events/hamburg-venue-2-jungfernstieg-snowflake-lights-20261223.webp "ユングフェルンシュティーク西側の屋台と、頭上に灯る雪の結晶の飾り（2010年撮影）")
 :::
 
 **水辺の夜景・家族・贈り物｜滞在目安：45〜75分（船の体験を除く）**
@@ -142,7 +151,12 @@ image_credit: "Frank Rietsch / Pexels License"
 
 ### ③ サンタ・パウリ（Spielbudenplatz）：音楽と夜のにぎわい [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5495639,9.96475)
 
+:::market-venue-gallery
 ![シュピールブーデン広場で開催されるサンタ・パウリのクリスマスマーケット](/assets/images/events/hamburg-santa-pauli-real-20261206.webp "③ 夕暮れのサンタ・パウリ。木の屋台と音楽の広場に人々が集まります（2024年撮影）。")
+![夜のシュピールブーデン広場で屋台を巡る来場者を写した白黒写真（2015年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-evening-from-square-20261223.webp "夜のシュピールブーデン広場で屋台を巡る来場者を写した白黒写真（2015年撮影）")
+![レーパーバーン沿いのサンタ・パウリに並ぶ屋台と夜の人出（2014年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-stall-lane-20261223.webp "レーパーバーン沿いのサンタ・パウリに並ぶ屋台と夜の人出（2014年撮影）")
+![サンタ・パウリの屋台の屋根を飾る人形と下の来場者（2014年撮影）](/assets/images/events/hamburg-venue-3-santa-pauli-rooftop-decoration-20261223.webp "サンタ・パウリの屋台の屋根を飾る人形と下の来場者（2014年撮影）")
+:::
 
 写真クレジット：[C.Suthorn](https://commons.wikimedia.org/wiki/Creator:C.Suthorn) / [cc-by-sa-4.0](https://creativecommons.org/licenses/by-sa/4.0/) / [commons.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/d/d7/Santa_Pauli_2024-12-23_45.jpg)
 

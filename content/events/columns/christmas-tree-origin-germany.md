@@ -64,7 +64,7 @@ image_credit: "Wikimedia Commons / Kora27 / CC BY-SA 4.0"
 ドイツの科学広報事業「科学年2022」は、後に登場する丸いツリー飾りを、このリンゴに重ねて解説しています。起源をめぐる説の一つです。劇の小道具として木があったことと、家庭の居間に毎冬ツリーが立つことの間には、まだ距離があります。
 
 :::photo-gallery
-![大聖堂を背に輝く星の飾り](/assets/images/events/cologne-gallery-dom-dom-tree.webp "星が一つ、夜の大聖堂を背景に浮かぶ。ケルン、2025年。")
+![大聖堂を背に輝く星の飾り](/assets/images/events/cologne-gallery-dom-dom-tree.webp "大聖堂を背に、ツリーの先で金色の星が輝く。ケルン、2025年。")
 ![屋台の棚に並んだ白いひげの人形](/assets/images/events/cologne-gallery-dom-wooden-ornaments.webp "白いひげの人形が並ぶロンカリ広場の屋台。ケルン、2018年。")
 :::
 

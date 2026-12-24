@@ -108,6 +108,10 @@ for (const edition of ['ja', 'en']) {
         photoSources.push(await figure.locator('img').getAttribute('src'));
         await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
         await expect(figure.locator('figcaption')).not.toContainText(/AI生成|AI.generated/i);
+        const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+        await gallery.scrollIntoViewIfNeeded();
+        await expect(gallery).toHaveClass(/is-gallery-ready/);
+        await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount([4, 3, 3][index]);
       }
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));

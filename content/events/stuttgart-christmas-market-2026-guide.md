@@ -127,6 +127,8 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ![マルクト広場を囲む建物、大きなクリスマスツリー、飾り付けた屋台の屋根を見渡す実写真](/assets/img/events/stuttgart-marktplatz-real-20261206.webp "① マルクト広場。広場全体に屋台が並び、屋根の上にも飾りが広がります。")
 ![シュトゥットガルトのマルクト広場で屋台の屋根に並ぶサンタと飾り（2019年撮影）](/assets/images/events/stuttgart-market-gallery-09.webp "シュトゥットガルトのマルクト広場で屋台の屋根に並ぶサンタと飾り（2019年撮影）")
 ![シュトゥットガルトのマルクト広場で青く光る屋台の屋根飾り（2023年撮影）](/assets/images/events/stuttgart-market-gallery-10.webp "シュトゥットガルトのマルクト広場で青く光る屋台の屋根飾り（2023年撮影）")
+![シュトゥットガルトのマルクト広場。市庁舎の足元に並ぶ屋台と灯り（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-lit-stalls-20261223.webp "シュトゥットガルトのマルクト広場。市庁舎の足元に並ぶ屋台と灯り（2013年撮影）")
+![マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-town-hall-tower-20261223.webp "マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）")
 :::
 
 **初めて・屋根飾り・食事・お土産｜滞在目安：60〜90分**
@@ -141,6 +143,7 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ![シラー広場の屋台の間を歩く人々、頭上の飾りと奥のシュティフト教会](/assets/img/events/stuttgart-schillerplatz-real-20261206.webp "② シラー広場。屋台の灯りの向こうにシュティフト教会が見えます。")
 ![シュトゥットガルトのシラー広場で夜の屋台を巡る人々（2013年撮影）](/assets/images/events/stuttgart-market-gallery-11.webp "シュトゥットガルトのシラー広場で夜の屋台を巡る人々（2013年撮影）")
 ![シュトゥットガルトのシラー広場。参事会教会を背景に輝く屋台の屋根（2013年撮影）](/assets/images/events/stuttgart-market-gallery-12.webp "シュトゥットガルトのシラー広場。参事会教会を背景に輝く屋台の屋根（2013年撮影）")
+![夕暮れのシラー広場に集まる来場者とシュティフト教会（2004年撮影）](/assets/images/events/stuttgart-venue-2-schillerplatz-early-evening-20261223.webp "夕暮れのシラー広場に集まる来場者とシュティフト教会（2004年撮影）")
 :::
 
 **歴史ある街並み・写真・工芸品｜滞在目安：40〜60分**
@@ -154,6 +157,8 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 :::market-venue-gallery
 ![シュロス広場のクリスマスツリー、照明、ピラミッドや屋台と周囲の建物を見渡す夜景](/assets/img/events/stuttgart-schlossplatz-real-20261206.webp "③ シュロス広場。ツリーと灯りが広がる、中心街の大きな広場です。")
 ![美術館から見下ろしたシュトゥットガルトのシュロス広場と赤く光るピラミッド](/assets/images/events/stuttgart-market-gallery-14.webp "美術館から見下ろしたシュトゥットガルトのシュロス広場と赤く光るピラミッド")
+![シュロス広場周辺に出た大観覧車のイルミネーション（2024年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-large-ferris-wheel-20261223.webp "シュロス広場周辺に出た大観覧車のイルミネーション（2024年撮影）")
+![シュロス広場のクリスマス催事で光る馬の装飾とツリー（2024年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-golden-horse-20261223.webp "シュロス広場のクリスマス催事で光る馬の装飾とツリー（2024年撮影）")
 :::
 
 **子ども連れ・広場の夜景・買い物と組み合わせる人｜滞在目安：45〜90分**

@@ -67,7 +67,8 @@ async function saveScreenshot(target, testInfo, edition, section, options = {}) 
 
 for (const edition of ['ja', 'en']) {
   test(`Düsseldorf Christmas guide keeps its compact layout, mapped venues and food guide (${edition})`, async ({ page }, testInfo) => {
-    test.setTimeout(60_000);
+    // The full-page evidence includes the loaded venue galleries.
+    test.setTimeout(90_000);
     await openGuide(page, edition);
     const header = page.locator('header.article-header');
     const article = page.locator('.article-body');
@@ -179,6 +180,18 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
       await expect(figure.locator('figcaption')).toContainText(index === 2 ? '2014'
         : edition === 'ja' ? /撮影年(?:不明|未確認)/ : /(?:year(?: of photograph| taken)? unknown|year of the photograph is unconfirmed)/i);
+
+      const additionalPhotos = [8, 5, 3, 3, 0, 2, 0][index];
+      const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+      if (additionalPhotos) {
+        await gallery.scrollIntoViewIfNeeded();
+        await expect(gallery).toHaveClass(/is-gallery-ready/);
+        const thumbnails = gallery.locator('.cologne-gallery-previews figure');
+        await expect(thumbnails).toHaveCount(additionalPhotos);
+        await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(Math.min(4, additionalPhotos));
+      } else {
+        await expect(gallery).toHaveCount(0);
+      }
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
       await expect(mapLink).toHaveAttribute('target', '_blank');
@@ -228,7 +241,7 @@ for (const edition of ['ja', 'en']) {
     });
     await expect(directions).toHaveCount(0);
     await expect(timetableRows).toHaveCount(7);
-    expect(await article.locator('figure img').evaluateAll((images, approvedMap) => images
+    expect(await article.locator('figure img:not(.cologne-gallery-previews img)').evaluateAll((images, approvedMap) => images
       .map(image => image.getAttribute('src'))
       .filter(source => source?.startsWith('/assets/images/events/duesseldorf-') && source !== approvedMap), mapAsset),
     'Photographs must follow the numbered route once each, then the unnumbered ice rink').toEqual(spotPhotoAssets);
@@ -272,7 +285,7 @@ for (const edition of ['ja', 'en']) {
     await expect(phraseCard.locator('xpath=following-sibling::h3[1]')).toHaveText(edition === 'ja' ? '1人分の予算' : 'Budget per person');
 
     // Load the lazy photographs and food illustrations before saving visual evidence.
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);

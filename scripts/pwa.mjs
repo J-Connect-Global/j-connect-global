@@ -11,7 +11,12 @@ export const pwaTranslations = Object.freeze({
   "インストール方法": "How to install",
   "Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。": "In Chrome, open the ⋮ menu, choose Add to home screen or Install app, and confirm.",
   "Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。": "In Safari, open Share, choose Add to Home Screen, enable Open as Web App if offered, and tap Add.",
-  "ホーム画面からJ-Connectを開けます。": "J-Connect is ready to open from your home screen."
+  "ホーム画面からJ-Connectを開けます。": "J-Connect is ready to open from your home screen.",
+  "アプリのダウンロード": "Download J-Connect",
+  "スマホアプリ版をダウンロード": "Download mobile app",
+  "デスクトップ版をダウンロード": "Download desktop app",
+  "Chromeのアドレスバーのインストールアイコン、またはメニューの「このページをアプリとしてインストール」を選びます。Edgeではアプリのメニューから、MacのSafariでは「ファイル」→「Dockに追加」から追加できます。": "In Chrome, use the install icon in the address bar or the Install page as app menu. In Edge, use the Apps menu; in Safari on Mac, choose File → Add to Dock.",
+  "インストール完了": "App installed"
 });
 
 function installPanel(locale) {
@@ -36,21 +41,20 @@ function installPanel(locale) {
 
 
 function homeInstallPanel(locale) {
-  const japanese = locale === "ja";
-  const label = (ja, en) => japanese ? ja : en;
-  const android = label("Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。", pwaTranslations["Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。"]);
-  const ios = label("Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。", pwaTranslations["Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。"]);
-  const desktop = label("Chromeのアドレスバーのインストールアイコン、またはメニューの「このページをアプリとしてインストール」を選びます。Edgeではアプリのメニューから、MacのSafariでは「ファイル」→「Dockに追加」から追加できます。", "In Chrome, use the install icon in the address bar or the Install page as app menu. In Edge, use the Apps menu; in Safari on Mac, choose File → Add to Dock.");
-  return `<div class="jc-pwa-home" role="region" aria-label="${label("アプリのダウンロード", "Download J-Connect")}">
+  const label = japanese => locale === "ja" ? japanese : pwaTranslations[japanese];
+  const android = label("Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。");
+  const ios = label("Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。");
+  const desktop = label("Chromeのアドレスバーのインストールアイコン、またはメニューの「このページをアプリとしてインストール」を選びます。Edgeではアプリのメニューから、MacのSafariでは「ファイル」→「Dockに追加」から追加できます。");
+  return `<div class="jc-pwa-home" role="region" aria-label="${label("アプリのダウンロード")}">
     <details data-pwa-device="mobile">
-      <summary>${label("スマホアプリ版をダウンロード", "Download mobile app")}</summary>
+      <summary>${label("スマホアプリ版をダウンロード")}</summary>
       <div class="jc-pwa-guide"><p><strong>Android</strong> ${android}</p><p><strong>iPhone</strong> ${ios}</p></div>
     </details>
     <details data-pwa-device="desktop">
-      <summary>${label("デスクトップ版をダウンロード", "Download desktop app")}</summary>
+      <summary>${label("デスクトップ版をダウンロード")}</summary>
       <div class="jc-pwa-guide"><p><strong>Windows / Mac</strong> ${desktop}</p></div>
     </details>
-    <span data-pwa-installed role="status" hidden>${label("インストール完了", "App installed")}</span>
+    <span data-pwa-installed role="status" hidden>${label("インストール完了")}</span>
   </div>`;
 }
 

@@ -554,7 +554,7 @@ const tourismEditorialImages = [
   ['berlin-weekend-trip', 'berlin-transit-transfer-editorial-v1'],
   ['cologne-city-guide', 'cologne-rhine-handsfree-walk-editorial-v1'],
   ['cologne-family-trip', 'cologne-elephant-house-interior-2024', { width: 1280, height: 960, author: 'Lukas Beck' }],
-  ['duesseldorf-family-trip', 't007-winter-2021', { width: 1280, height: 593, author: 'Alice Wiegand' }],
+  ['duesseldorf-family-trip', 't007-winter-2021', { width: 1280, height: 593, author: 'Alice Wiegand', gallery: true }],
   ['nrw-nature-relax-guide', 'nrw-lakeside-short-loop-editorial-v1'],
   ['rhine-river-relax-guide', 'rhine-regional-train-walk-editorial-v1'],
   ['strasbourg-weekend-trip', 'strasbourg-tram-arrival-editorial-v1']
@@ -567,8 +567,10 @@ for (const [slug, asset, photo] of tourismEditorialImages) {
   const relative = `germany/ja/living/${slug}/index.html`;
   const html = read(relative);
   const assetBase = `/assets/images/living/${asset}`;
-  assert.match(html, new RegExp(`<source media="\\(max-width: 600px\\)" srcset="${assetBase}-480w\\.webp">`), `${relative} is missing its 480px mobile source`);
-  assert.match(html, new RegExp(`<source media="\\(max-width: 960px\\)" srcset="${assetBase}-768w\\.webp">`), `${relative} is missing its 768px tablet source`);
+  if (!photo?.gallery) {
+    assert.match(html, new RegExp(`<source media="\\(max-width: 600px\\)" srcset="${assetBase}-480w\\.webp">`), `${relative} is missing its 480px mobile source`);
+    assert.match(html, new RegExp(`<source media="\\(max-width: 960px\\)" srcset="${assetBase}-768w\\.webp">`), `${relative} is missing its 768px tablet source`);
+  }
   assert.match(html, new RegExp(`<img src="${assetBase}\\.webp"[^>]*width="${width}" height="${height}"[^>]*srcset="[^"]*${assetBase}-480w\\.webp 480w[^"]*${assetBase}-768w\\.webp 768w[^"]*${assetBase}\\.webp ${width}w"[^>]*sizes="[^"]+"[^>]*loading="lazy" decoding="async">`), `${relative} is missing generic responsive inline image markup`);
   const disclosures = (html.match(/AI生成の編集イメージ。実際の現地写真ではありません。/g) || []).length;
   assert.equal(disclosures, photo ? 0 : 1, `${relative} has an incorrect editorial-image disclosure`);

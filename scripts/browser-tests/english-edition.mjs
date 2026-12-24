@@ -888,8 +888,9 @@ test('English travel filters retain English counts, location names, image credit
   await expect(count).toHaveText('3 results');
   await expect(page.locator('[data-destination]:visible')).toHaveCount(3);
   await page.getByText('Image credits and usage terms').click();
-  await expect(page.locator('#edition-credits')).toContainText('Aquazoo Löbbecke Museum');
-  await expect(page.locator('#edition-credits')).toContainText('Not a photograph of the actual location');
+  await expect(page.locator('#edition-credits')).toContainText('Creator: Catatine');
+  await expect(page.locator('#edition-credits').getByRole('link', { name: 'CC BY-SA 3.0' }).first()).toBeVisible();
+  await expect(page.locator('#edition-credits')).toContainText('Creator: Elke Wetzig');
   await page.locator('select[name="theme"]').selectOption('nature');
   await page.getByRole('link', { name: '日本語', exact: true }).click();
   await expect(page).toHaveURL(url => url.pathname === '/germany/ja/living/travel/family/' && url.searchParams.get('theme') === 'nature');

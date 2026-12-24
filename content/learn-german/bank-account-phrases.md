@@ -11,15 +11,17 @@ last_verified: "2026-06-20"
 tags: ["銀行口座","本人確認","A1"]
 canonical_url: "/germany/ja/learn-german/bank-account-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-02"
+updated_at: "2026-12-23"
 official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres Onlinebanking（2026年12月2日確認）","url":"https://www.verbraucherzentrale.de/sites/default/files/2021-12/smsu_modul_4_risiken_im_netz_2112.pdf#page=33"}]
 ---
 
 # ドイツの銀行口座開設で使うドイツ語｜本人確認・手数料・カード・オンラインバンキング
 
-ドイツで銀行口座を開くときは、必要書類、毎月の維持費、カードやオンラインバンキングの使い方を確認する必要があります。このガイドは、初めての口座開設や銀行から届くドイツ語の案内に困った人向けに、窓口・電話・メールで使える日本語訳付きフレーズを整理したものです。会話例を練習して自分が聞きたい条件に置き換えられます。
+ドイツで銀行口座を開きたいときは、まず予約と持ち物を確認し、次に毎月の維持費とカードの費用を分けて聞きましょう。窓口・電話・メールで使えるドイツ語と、相手の返答から確認すべきポイントをまとめました。電話が不安なら、末尾のメール文例から始めても構いません。会話は架空の学習例で、実際の口座条件は申込先に確認してください。
 
-## 銀行でまず確認する6つの質問
+## 銀行でまず使う6つのフレーズ
+
+窓口ではまず口座を開きたいと伝えます。電話なら、そのまま予約と必要書類の質問を続けましょう。dafür は「口座を開くために」という意味です。
 
 | 場面 | ドイツ語 | 日本語 |
 | --- | --- | --- |
@@ -28,11 +30,20 @@ official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres 
 | 書類 | Welche Unterlagen benötige ich? | どの書類が必要ですか。 |
 | 費用 | Welche monatlichen Gebühren fallen an? | 毎月どの費用がかかりますか。 |
 | カード | Welche Karten sind im Kontomodell enthalten? | この口座プランにはどのカードが含まれますか。 |
-| アプリ | Wie richte ich das Online-Banking ein? | オンラインバンキングはどう設定しますか。 |
+| オンラインバンキング | Wie richte ich das Online-Banking ein? | オンラインバンキングはどう設定しますか。 |
 
 ![銀行の窓口で口座開設について相談する人](/assets/images/learn-german/bank-account-phrases-scene-20261202.webp "AI生成の編集イメージ。銀行の窓口で口座開設について相談する人。")
 
 口座の条件は銀行やプランによって違います。口座の選び方や書類については[ドイツの銀行口座開設ガイド](/germany/ja/living/bank-account-germany/)も参照してください。
+
+返答を聞いたら、次のように自分の行動へ結び付けます。聞き取れない条件をそのままにせず、書面で確認してから申し込みましょう。
+
+| 返答で聞く語 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| Termin erforderlich（予約が必要） | Kann ich online einen Termin buchen? | オンラインで予約できますか。 |
+| Unterlagen fehlen（書類不足） | Welche Unterlagen fehlen noch? | まだどの書類が不足していますか。 |
+| Mindestgeldeingang（最低入金額） | Wie hoch muss der monatliche Geldeingang sein? | 毎月いくら以上の入金が必要ですか。 |
+| zusätzliche Gebühren（追加料金） | Können Sie mir die Gebühren schriftlich nennen? | 手数料を書面で教えていただけますか。 |
 
 ## 会話例1：窓口で口座開設を申し込む
 
@@ -58,6 +69,7 @@ official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres 
 | Kann ich das fehlende Dokument nachreichen? | 不足している書類を後から提出できますか。 |
 | Wie funktioniert die Identitätsprüfung? | 本人確認はどう行いますか。 |
 | Ist eine persönliche Vorsprache notwendig? | 本人が窓口に行く必要がありますか。 |
+| Muss ich persönlich vorbeikommen? | 自分で窓口に行かなければなりませんか（より口語的）。 |
 | Kann ich die Unterlagen online einreichen? | 書類をオンラインで提出できますか。 |
 | Gibt es eine Anleitung für die Identifizierung per Video? | ビデオによる本人確認の案内はありますか。 |
 
@@ -76,6 +88,17 @@ official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres 
 
 `kostenlos`（無料）がどのサービスを指すのかを確認しましょう。口座維持、カード、ATM、送金では条件が異なることがあります。
 
+### 料金を比較するときのメモ
+
+| 確認対象 | ドイツ語 | 記録すること |
+| --- | --- | --- |
+| 口座維持 | Gibt es Bedingungen für die kostenlose Kontoführung? | 無料条件と条件を満たさない月の費用 |
+| カード | Welche Gebühren fallen für die Karte an? | 発行費・年会費・再発行費 |
+| ATM | An welchen Automaten kann ich kostenlos Geld abheben? | 無料になるATMや条件 |
+| 送金 | Was kostet eine Überweisung ins Ausland? | 手数料と適用される条件 |
+
+この表は料金表ではなく、銀行ごとの条件を比較するための確認メモです。窓口では Preis- und Leistungsverzeichnis を見せていただき、契約前に分からない項目を確認してください。
+
 ## 会話例2：無料の条件を窓口で確認する
 
 | 話す人 | ドイツ語 | 日本語 |
@@ -90,6 +113,8 @@ official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres 
 費用を比較したいときは `Preisübersicht` や `Preis- und Leistungsverzeichnis`（料金・サービス一覧）を尋ねると確認しやすくなります。
 
 ## オンラインバンキング・カードのトラブル
+
+カードの紛失や不審な取引は、練習よりも銀行への連絡を優先しましょう。公式の連絡先を自分で確認してから相談してください。
 
 | ドイツ語 | 日本語 |
 | --- | --- |

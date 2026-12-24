@@ -7,8 +7,8 @@ city: "Düsseldorf"
 location: "マルクト広場、ライン川遊歩道、ラインテラッセ、ラインパーク"
 event_date: "2027-05-22（土）"
 published_at: "2026-06-12"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
+updated_at: "2026-12-24"
+last_verified: "2026-12-24"
 summary: "第24回デュッセルドルフ日本デーは2027年5月22日（土）。旧市街と北側の公園から選ぶ歩き方、前年の花火と次回の発表の見分け方、舞台や店先に残る日独交流の歴史を紹介します。"
 image: "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp"
 image_alt: "デュッセルドルフ日本デーで、金色の大輪の花火がライン川上空に重なって開く（2014年）"
@@ -32,6 +32,8 @@ official_sources:
     url: "https://www.visitduesseldorf.de/_Resources/Persistent/da1ba464ec00a0d1b60e76ebe058a79740148d72/Flyer%20Japan-Tag%202026.pdf"
   - title: "デュッセルドルフ市｜2026年の会場移転と交通規制（終了）"
     url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/japan-tag-am-23-mai-besondere-verkehrliche-regelungen"
+  - title: "ラインバーン：リアルタイムの公共交通案内"
+    url: "https://www.rheinbahn.de/fahren/mehr-mobilitaet/mobilitymap"
 related_articles: ["germany-events-2027", "duesseldorf-city-guide", "duesseldorf-family-trip", "germany-belonging-three-layers"]
 next_review: "2027-03-15"
 image_url: "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp"
@@ -53,7 +55,7 @@ image_url: "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp"
 | 舞台と体験 | 出展者の募集が開始。個別の出演者・時刻は未確認 | Programm で出演団体・場所・開始時刻を確認 |
 | 夜の花火 | 観光局が日本式花火を予告。2027年の開始時刻は未確認 | 観覧案内、通行規制と帰りの便をまとめて確認 |
 
-2026年12月15日に確認した時点で、公式トップには次回の5月22日、プログラム欄には前回の2026年5月23日（土）の案内が載っています。検索から直接開いたら、まず「Programm 2027」の見出しと開催日がそろっているかを確かめてください。
+2026年12月24日現在、観光局は2027年5月22日の開催と出展者募集を案内しています。演目ごとの時刻・花火の開始時刻・当日の通行規制は、この時点で確認できていません。検索からプログラムや会場図を開いたら、日付が2027年5月22日かを先に確認してください。
 
 [観光局の2027年開催案内](https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e) · [日本デー公式ページ・入場FAQ](https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw) · [出展者の募集状況](https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw/aussteller)
 
@@ -115,6 +117,18 @@ image_url: "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp"
 ラインテラッセの北に広がる芝生がRheinpark Golzheimです。前回はここにスポーツ舞台がありました。公園の端まで着いても、観客の後ろを回って見やすい場所に出るまでにはもう少しかかります。3と4を続けて見る日は、旧市街の舞台と開始時刻が近い演目を詰め込まないほうがゆっくり楽しめます。
 
 [公式のアクセス案内](https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw/anreise) · [ブルク広場と城の塔](https://www.visitduesseldorf.de/attraktionen/burgplatz-e71a019220) · [普段のデュッセルドルフを半日で歩く](/germany/ja/living/duesseldorf-city-guide/)
+
+## 滞在時間と同行者からコースを選ぶ
+
+| 予定の長さ | 歩く順番 | 予定を変える目安 |
+| --- | --- | --- |
+| 90分ほど | ハインリヒ・ハイネ・アレー駅 → ①マルクト広場 → ②ブルク広場 | 舞台か出店のどちらかを選び、混んできたら①側から駅へ戻る。 |
+| 半日・子連れ | トーンハレ／エーレンホーフ駅 → ③ラインテラッセ → ④ラインパーク | 北側の2地点に絞り、食事とトイレの休憩を先に入れる。演目を待てなければ公園で休み、早めに帰る。 |
+| 昼から花火まで | ①・②か③・④の一方を昼に回り、夜は当年の公式観覧案内に合わせる。 | 夜の規制に備え、帰路は同じ岸にある駅を2つ候補にする。宿泊先までの最終接続も確認。 |
+
+時間は混雑や行列を含まない計画の目安です。観覧前に、同行者へ「どの駅・どの出口に戻るか」を共有しておきます。車いすやベビーカーを使う場合は、2の川下へ続く階段を前提にせず、上の遊歩道へ戻る道と利用駅のエレベーターの稼働状況を当日に確認してください。
+
+[運行状況と帰りの接続をラインバーンで確認](https://www.rheinbahn.de/fahren/mehr-mobilitaet/mobilitymap)
 
 ## 昼の舞台、屋台、コスプレをどう楽しむ？
 

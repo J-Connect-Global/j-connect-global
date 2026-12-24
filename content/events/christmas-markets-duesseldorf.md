@@ -189,6 +189,7 @@ image_credit: "Düsseldorf Tourismus"
 ![シャドー広場のメルヘンマーケット。星とおとぎ話の切り絵を飾ったナッツ屋台（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-roasted-nut-stall-20261223.webp "シャドー広場のメルヘンマーケット。星とおとぎ話の切り絵を飾ったナッツ屋台（2022年撮影）")
 ![シャドー広場のメルヘンマーケット。電飾で縁取られた屋台の前を行き交う人々（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-evening-square-20261223.webp "シャドー広場のメルヘンマーケット。電飾で縁取られた屋台の前を行き交う人々（2022年撮影）")
 ![シャドー広場のメルヘンマーケット。とんがり屋根の屋台が並ぶ通路と来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-busy-stall-lane-20261223.webp "シャドー広場のメルヘンマーケット。とんがり屋根の屋台が並ぶ通路と来場者（2022年撮影）")
+![シャドー広場のメルヘンマーケット。星形の灯りに照らされたクリスマス飾りの屋台（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022.webp "シャドー広場のメルヘンマーケット。星形の灯りに照らされたクリスマス飾りの屋台（2022年撮影）")
 :::
 
 **子ども連れ・甘いもの・買い物の合間｜滞在目安：45〜60分**

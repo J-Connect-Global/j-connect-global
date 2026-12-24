@@ -6,6 +6,7 @@ const mapDimensions = { width: 1440, height: 960 };
 const heroAsset = '/assets/img/events/munich-christmas-market-hero-20261206.webp';
 const heroOgAsset = '/assets/img/events/munich-christmas-market-hero-20261206-og.jpg';
 const heroAspectRatio = 1440 / 961;
+const minimumGalleryPhotos = [3, 0, 5, 2, 0, 1, 8];
 // Keep the editorial stop contract independent of the renderer and registry.
 // These numbers identify venues, not the order of every suggested walking route.
 const venues = [
@@ -233,10 +234,31 @@ for (const edition of ['ja', 'en']) {
       }), 'Venue photos should retain their source proportions instead of being cropped').toBeLessThan(0.02);
       const caption = figure.locator('figcaption');
       await expect(caption).not.toBeEmpty();
-      if (index === 5) {
-        const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+      const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+      if (minimumGalleryPhotos[index] > 0) await expect(gallery).toHaveCount(1);
+      if (await gallery.count()) {
+        await gallery.scrollIntoViewIfNeeded();
         await expect(gallery).toHaveClass(/is-gallery-ready/);
-        await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(1);
+        const photos = gallery.locator('.cologne-gallery-previews figure');
+        const extraCount = await photos.count();
+        expect(extraCount).toBeGreaterThanOrEqual(minimumGalleryPhotos[index]);
+        await expect(photos.filter({ visible: true })).toHaveCount(Math.min(4, extraCount));
+        await expect(gallery.locator('figure[data-gallery-overflow]:visible')).toHaveCount(0);
+        if (extraCount > 4) {
+          const trigger = photos.nth(3).locator('a.article-inline-image-zoom');
+          await expect(trigger.locator('[data-gallery-more]')).toHaveText(`+${extraCount - 3}`);
+          await trigger.press('Enter');
+          const dialog = page.locator('#jc-article-image-dialog');
+          await expect(dialog.locator('.jc-article-gallery-position')).toHaveText(`5 / ${extraCount + 1}`);
+          await page.keyboard.press('ArrowRight');
+          await expect(dialog.locator('.jc-article-gallery-position')).toHaveText(`6 / ${extraCount + 1}`);
+          const overflow = gallery.locator('[data-gallery-overflow] a').first();
+          await expect(dialog.locator('img')).toHaveAttribute('src', new URL(await overflow.getAttribute('href'), page.url()).href);
+          await expect(dialog.locator('.jc-article-gallery-caption .article-photo-credit')).toBeVisible();
+          await page.keyboard.press('Escape');
+          await expect(dialog).not.toBeVisible();
+          await expect(trigger).toBeFocused();
+        }
       }
       const credit = caption.locator('.article-photo-credit');
       if (await credit.count()) {
@@ -293,7 +315,7 @@ for (const edition of ['ja', 'en']) {
     await expect(article.locator(`a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).not.toHaveCount(0);
     await expect(article.locator('[data-learn-de]')).toHaveCount(0);
 
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) await decodeImage(image);
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) await decodeImage(image);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'The page must not overflow horizontally').toBe(true);
     if (edition === 'en') {
       const japanese = /[\u3040-\u30ff\u3400-\u9fff]/u;

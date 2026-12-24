@@ -152,8 +152,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": ["役所", "Anmeldung", "A1"],
     "home_visible": true,
     "home_order": 40,
@@ -166,15 +166,24 @@
     "level": ["A1"],
     "skill": ["speaking", "reading"],
     "duration": ["15min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市：住民登録の案内（自治体の例、2026年12月24日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+      },
+      {
+        "title": "連邦登録法（BMG）第17条：登録と登録解除（2026年12月24日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__17.html"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["appointment-phrase", "bank-account-phrases", "telephone-phrases"],
     "related_living_guides": ["anmeldung-guide", "germany-first-30-days", "moving-checklist-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-12-19"
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2027-03-24"
     },
     "home_image_class": "img-office",
     "home_phrase": {
@@ -368,8 +377,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
     "tags": ["買い物", "スーパー", "レジ", "Pfand", "返品", "A1", "A2"],
     "home_visible": false,
     "home_order": 90,
@@ -382,15 +391,20 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "writing"],
     "duration": ["5min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "欧州委員会：栄養表示の「無糖」と「糖類無添加」（2026年12月23日確認）",
+        "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/nutrition-claims_en"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["telephone-phrases", "appointment-phrase", "pharmacy-prescription-phrases"],
     "related_living_guides": ["dhl-delivered-but-not-received", "dhl-packstation-guide", "germany-pfand-return-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-23",
+      "next_review_due": "2027-03-23"
     },
     "image_alt": "スーパーのレジでカード払いをする女性と買い物袋",
     "image": "/assets/img/learn-german/shopping-phrases.webp"

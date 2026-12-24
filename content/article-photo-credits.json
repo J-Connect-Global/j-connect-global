@@ -17718,6 +17718,32 @@
         "/assets/images/events/munich-venue-5-tollwood-snowy-aerial-press.webp",
         "/assets/images/events/munich-venue-5-tollwood-snowy-aerial-press-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Duesseldorf christmas fair 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duesseldorf_christmas_fair_01.jpg",
+      "author": "Rainer Driesen",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-3-historical-nikolausdoerfchen-2001.webp",
+        "/assets/images/events/duesseldorf-venue-3-historical-nikolausdoerfchen-2001-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Duesseldorf christmas fair 04.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duesseldorf_christmas_fair_04.jpg",
+      "author": "Rainer Driesen",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-3-historical-flinger-pyramid-2001.webp",
+        "/assets/images/events/duesseldorf-venue-3-historical-flinger-pyramid-2001-480w.webp"
+      ]
     }
   ]
 }

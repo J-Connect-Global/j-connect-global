@@ -170,6 +170,8 @@ image_credit: "Düsseldorf Tourismus"
 ![デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）](/assets/images/events/duesseldorf-market-gallery-01.webp "デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）")
 ![市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）](/assets/images/events/duesseldorf-venue-3-town-hall-and-red-roofs-20261222.webp "市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）")
 ![市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）](/assets/images/events/duesseldorf-venue-3-marktplatz-tree-at-night-20261222.webp "市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）")
+![デュッセルドルフのマルクト広場。「Nikolausdörfchen」の入口に屋台の灯りが並ぶ（2001年撮影）](/assets/images/events/duesseldorf-venue-3-historical-nikolausdoerfchen-2001.webp "デュッセルドルフのマルクト広場。「Nikolausdörfchen」の入口に屋台の灯りが並ぶ（2001年撮影）")
+![フリンガー通りのクリスマスピラミッド。灯りを見上げる来場者（2001年撮影）](/assets/images/events/duesseldorf-venue-3-historical-flinger-pyramid-2001.webp "フリンガー通りのクリスマスピラミッド。灯りを見上げる来場者（2001年撮影）")
 :::
 
 **初めて・街歩き・お土産｜滞在目安：45〜75分**

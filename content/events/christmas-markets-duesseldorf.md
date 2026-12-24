@@ -224,6 +224,7 @@ image_credit: "Düsseldorf Tourismus"
 ![シャドー通りに並ぶ青いクリスマス屋台と歩行空間、回転木馬、周囲の建物](/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp "⑥ シャドー通りのマーケット。青い屋台が続く通りと回転木馬、周囲の建物（撮影年不明）。")
 ![シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-6-toy-stall-on-schadowstrasse-20261222.webp "シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）")
 ![シャドー通りのマーケットで人形劇を待つ観客とカスペルの舞台（2022年撮影）](/assets/images/events/duesseldorf-venue-6-schadow-puppet-theatre-20261223.webp "シャドー通りのマーケットで人形劇を待つ観客とカスペルの舞台（2022年撮影）")
+![シャドー通りを歩く来場者の奥に、グリル屋台「Weihnachtsgrill」の看板が見える（2025年撮影）](/assets/images/events/duesseldorf-venue-6-schadow-weihnachtsgrill-2025.webp "シャドー通りを歩く来場者の奥に、グリル屋台「Weihnachtsgrill」の看板が見える（2025年撮影）")
 :::
 
 **ショッピング・お土産・短時間の散策｜滞在目安：30〜45分**

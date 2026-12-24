@@ -205,7 +205,7 @@ official_sources:
 
 ### モンシャウ｜織物商の館と木組みの町
 
-ルール川を渡る小橋から木組みの家並みを眺め、織物商の邸宅Rotes Hausへ。館の入場時刻が合わなければ広場で昼食を先に取る。
+ルール川の小橋から木組みの家並みへ。織物商の邸宅Rotes Hausは冬季休館。冬は川沿いと広場の街歩きにし、館内が目当てなら4月以降に。
 
 :::market-venue-gallery
 ![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
@@ -274,9 +274,9 @@ Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ
 :::
 
 - **オランダ・片道**　車 1時間15分～1時間40分。鉄道・バス Arnhem Centraalまで1時間15分～1時間50分。園へはさらに市バス3番。
-- **おすすめの季節・子連れ**　春～秋。冬は公開範囲を確認。広い屋外施設なので歩行距離を先に決める。季節によって公園散策のみの日もあり、室内見学や乗車を当てにする前に運営暦を確認。
+- **おすすめの季節・子連れ**　冬の特別期は2027年1月10日まで。1月11日〜2月12日は全園休園。再開後の閑散期は歴史的建物の内部を見られず、園内トラムも休止。入園日と公開範囲を先に確認。
 - **現地予算と予約**　大人1人1日€30～55。公式Ticket shopで訪問日を選択。駅からはOpenluchtmuseum停留所下車。
-- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/en/plan-your-visit) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/nl/openingstijden) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### マーストリヒト（Maastricht）
 

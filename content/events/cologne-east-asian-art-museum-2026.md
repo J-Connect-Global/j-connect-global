@@ -7,26 +7,37 @@ city: "Köln"
 location: "Museum für Ostasiatische Kunst Köln"
 event_date: "2026年の展覧会・催し"
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
-last_verified: "2026-08-29"
-next_review: "2026-10-20"
-summary: "ケルン東アジア美術館の2026年展示を、日本美術だけ切り離さず、中国・韓国との共通点と違い、宗教・素材・現代作家の対話から紹介。作品を比較して見る視点を解説します。"
+updated_at: "2026-12-23"
+last_verified: "2026-12-23"
+next_review: "2027-01-15"
+summary: "ケルン東アジア美術館の開館時間・入館料・年末年始の休館日と、日本・中国・韓国の美術を比べる鑑賞プラン。所蔵品と建物の実写真、2026〜27年の展覧会情報を紹介します。"
 tags: ["ケルン", "日本美術", "中国美術", "韓国美術", "東アジア美術", "美術館"]
 status: "published"
 published: true
 canonical_url: "/germany/ja/events/cologne-east-asian-art-museum-2026/"
 official_url: "https://museum-fuer-ostasiatische-kunst.de/Exhibitions"
-image_alt: "東アジアの陶磁器や漆芸を展示する静かな美術館を見学する来館者"
-image_caption: "AI生成の編集イメージ。実際の美術館内装・展示作品・来館者を撮影または複製したものではありません。"
-image_credit: "AI-generated editorial image / J-Connect"
+image: "/assets/images/events/cologne-mok-exterior.webp"
+image_alt: "アーヘナー池の水面とケルン東アジア美術館のレンガ造りの外観、秋の木々"
+image_caption: "ケルン東アジア美術館の池側の外観（2012年撮影）。"
+image_credit: "© Raimond Spekking / Wikimedia Commons / CC BY-SA 3.0"
 related_articles: ["family-weekend-events-nrw", "cologne-museumsnacht-2026-guide"]
 official_sources:
+  - title: "東アジア美術館の歴史と建築（2026年12月23日確認）"
+    url: "https://museum-fuer-ostasiatische-kunst.de/Museum"
   - title: "ケルン東アジア美術館 展覧会一覧"
     url: "https://museum-fuer-ostasiatische-kunst.de/Exhibitions"
   - title: "ケルン東アジア美術館 利用案内"
     url: "https://museum-fuer-ostasiatische-kunst.de/Information"
   - title: "East Asia in Motion"
     url: "https://museum-fuer-ostasiatische-kunst.de/East-Asia-in-Motion"
+  - title: "漆芸展（Layers and Cuts）"
+    url: "https://museum-fuer-ostasiatische-kunst.de/Layers-and-Cuts"
+  - title: "馬の年を祝う展覧会（Celebrating the Lunar Year of the Horse）"
+    url: "https://museum-fuer-ostasiatische-kunst.de/Celebrating-the-Lunar-Year-of-the-Horse"
+  - title: "生きる像（Living Images）"
+    url: "https://museum-fuer-ostasiatische-kunst.de/Living-Images"
+  - title: "99の器、一つの宇宙（終了済み）"
+    url: "https://museum-fuer-ostasiatische-kunst.de/99-Bowls-One-Cosmos"
   - title: "Gods, spirits and demons 日本常設展示"
     url: "https://museum-fuer-ostasiatische-kunst.de/Gods-spirits-and-demons"
 ---
@@ -34,6 +45,28 @@ official_sources:
 # ケルン東アジア美術館2026｜日本・中国・韓国を比べて見る
 
 この記事は、ケルン東アジア美術館の2026年展示を、日本の作品だけを探す場所ではなく、日本・中国・韓国の表現がどう影響し合い、異なる道を歩んだかを見る場所として紹介します。美術史に詳しくない人や、海外の美術館が東アジアをどう見せるかに関心がある人向けです。素材、宗教、動物、器という身近な入口から作品を比較できます。
+
+年末年始の訪問は、開館日と入館料を先に確認すると計画を立てやすくなります。
+
+## 開館時間・料金・アクセス
+
+| 確認項目 | 案内 |
+| --- | --- |
+| 通常の開館時間 | 火曜〜日曜 11〜17時、月曜休館 |
+| 第1木曜日 | 祝日を除き11〜22時 |
+| 年末年始の休館 | 12月24日・25日・31日、1月1日 |
+| 入館料 | 通常9.50ユーロ、割引5.50ユーロ |
+| 電車・バス | トラム1・7番、バス142番のUniversitätsstraße停留所 |
+| 所在地 | Universitätsstraße 100, 50674 Köln |
+| バリアフリー | 展示室は段差のないフロア。現在、ホワイエへの段差なしアクセスには職員の支援が必要 |
+
+12月26日は英語版の公式案内で開館日とされています。当日の時間は出発前に公式サイトで確認してください。大人2人が通常料金で入館する場合は合計19ユーロです。割引対象の条件は窓口または公式案内で確認しましょう。
+
+## 池のほとりにある美術館で半日を過ごす
+
+1913年に開館した美術館は、戦後の1977年にアーヘナー池のほとりの新館へ移りました。日本人建築家・前川國男の設計による建物も鑑賞の一部です。天気がよければ訪問前後に池沿いを散策し、落ち着いた水辺の風景と建物の関係を楽しみましょう。
+
+![美術館側から眺めるアーヘナー池と水辺の並木](/assets/images/events/cologne-mok-pond.webp "美術館のテラス側から池を眺めた写真（2010年撮影）。現在のカフェの営業状況を示すものではありません。")
 
 ## 東アジアを一つにまとめず、切り離さず見る
 
@@ -46,14 +79,16 @@ official_sources:
 | 展示 | 会期 | 見る入口 |
 | --- | --- | --- |
 | 「層と切断」（Layers and Cuts） | 2026年6月18日〜2027年1月31日 | 中国漆芸の素材と技法 |
-| 「99の器、一つの宇宙」（99 Bowls – One Cosmos） | 2026年4月23日〜10月25日 | 器、反復、建築と自然 |
+| 「99の器、一つの宇宙」（99 Bowls – One Cosmos） | 2026年4月23日〜10月25日（終了） | 器、反復、建築と自然 |
 | 「馬の年を祝う」（Celebrating the Lunar Year of the Horse） | 2025年12月3日〜2027年1月31日 | 三国の馬の表現 |
-| 「生きる像」（Living Images） | 2025年11月6日〜2027年春 | 日本の大日如来像を含む仏教美術 |
-| 「動く東アジア」（East Asia in Motion） | 2025年9月11日〜2027年春 | 新収蔵品と現代美術 |
+| 「生きる像」（Living Images） | 2025年11月6日〜2027年2月14日 | 日本の大日如来像を含む仏教美術 |
+| 「動く東アジア」（East Asia in Motion） | 2025年9月11日〜2027年2月14日 | 新収蔵品と現代美術 |
+
+「99の器、一つの宇宙」は終了済みです。「生きる像」と「動く東アジア」は、従来の春までという案内から、現在は2027年2月14日までと公式ページに掲載されています。会期は2026年12月23日に確認しました。
 
 作品は保存や貸出で入れ替わる場合があります。特定作品が目的なら美術館へ確認してください。
 
-![展示を詰め込みすぎず、作品同士を比べて見る来館者](/assets/images/events/cologne-museum-visit-plan.webp "AI生成の編集イメージ。実在する館内、作品、来館者を再現したものではありません。")
+以下の作品写真は所蔵品や過去の展示を紹介するための資料です。現在の会期中に同じ作品を見られるかは、美術館で確認してください。
 
 ## 「馬」を比べると何が見える？
 
@@ -67,13 +102,23 @@ official_sources:
 
 本来は寺院など特定の空間で人と関わった像が、美術館の展示ケースへ移ると見え方は変わります。作品の美しさと同時に、どこから来て、なぜここにあるのかを考えると、海外で日本美術を見る意味が深まります。
 
+![中国・遼または金時代の柳材による坐像の菩薩](/assets/images/events/cologne-mok-bodhisattva.webp "同館所蔵の中国の菩薩坐像（11〜12世紀、2015年撮影）。現在の展示は未確認。")
+
+中国の菩薩坐像では木の彫刻が表す姿勢と表情を、日本の物語絵巻では龍や人物が画面の中でどう配置されるかを見比べてみましょう。
+
+![仏の一行と龍が描かれた日本の物語絵巻の一場面](/assets/images/events/cologne-mok-scroll.webp "同館の日本の絵巻の一場面（2020年撮影、原画像は部分図）。現在の展示は未確認。")
+
 ## 器と漆から「時間」を見る
 
 器は日用品に近い形だからこそ、手の痕跡、反復、わずかな違いが分かります。漆は塗り重ね、乾燥、彫りなど長い工程を持ち、表面の奥に時間が蓄積します。
 
 作品名や年代を覚えるより、光の反射、縁の厚さ、連続する形を見ます。現代作家の作品と古い工芸を並べると、伝統が固定された技法ではなく、今も選び直される表現だと分かります。
 
-![ケルンの街と公園を歩き、美術館で見た形を日常の風景と比べるイメージ](/assets/images/living/cologne-rhine-handsfree-walk-editorial-v1.webp "AI生成の編集イメージ。実在する美術館、展示、来館者ではありません。")
+![菊の象嵌文様を持つ高麗青磁の油瓶](/assets/images/events/cologne-mok-celadon.webp "同館の高麗青磁の油瓶（13世紀、2015年撮影）。釉薬の色と象嵌文様に注目。現在の展示は未確認。")
+
+高麗青磁は、淡い緑色の釉薬だけでなく菊のような象嵌文様と器の曲線にも注目すると面白くなります。漆芸展では塗り重ねた層と彫り出された模様の関係を、螺鈿の箱では光を反射する貝の模様を見てみましょう。
+
+![黒漆と螺鈿で鳳凰や牡丹などを表した朝鮮時代の箱](/assets/images/events/cologne-mok-lacquer.webp "朝鮮時代初期の装飾箱（15世紀初頭、同館の2022年の展覧会で撮影）。現在の展示は未確認。")
 
 ## 海外の美術館が作る「東アジア像」
 
@@ -86,6 +131,16 @@ official_sources:
 開館日、料金、目的展の会期、ガイドの言語、アクセシビリティは公式案内で確認します。初訪問は、日本関連展示一つと、同じテーマを扱う中国または韓国の展示一つを比べるだけで十分です。
 
 子どもとは「馬の姿を三つ比べる」「丸い器と角のある器を探す」など、答えが一つでない観察を共有できます。
+
+## 訪問時間に合わせた鑑賞プラン
+
+| 所要時間の目安（編集部提案） | 見る順番 |
+| --- | --- |
+| 約45〜60分 | 漆芸展で表面の違いを見て、馬の展示から異なる素材の作品を2点選ぶ |
+| 約90分 | 漆芸・馬・仏教美術を順に比較し、最後に印象的な作品を再訪する |
+| 約2時間 | 上記に現代美術と建物の空間を加え、展示解説や収蔵経緯も読む |
+
+これは展示の所要時間を保証するものではなく、初訪問のための編集部提案です。展示室の開放状況や作品の入替に合わせて順番を変えてください。
 
 ## まとめ
 

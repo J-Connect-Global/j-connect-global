@@ -311,7 +311,6 @@
   "電話予約と焼成後に受け取れる日": "Book by phone and check the collection date",
   "雨の日の半日": "A rainy half day",
   "7の板チョコ実習と博物館の常設展示": "Combine the workshop at 7 with the museum galleries",
-  "身長・2席・入館込みの表示。館内見学に使える時間": "Height, two places, included entry and time for the galleries",
   "家族で日帰り": "Family day trip",
   "10で紙をすき、屋外と屋内の機械を見比べる": "Make paper at 10 and compare machines indoors and out",
   "休館期間と帰りのバス。特に冬休みは注意": "Closures and the return bus, especially during winter break",
@@ -545,5 +544,11 @@
   "その日に作品を持ち帰れる体験は？": "Which activities let us take our work home the same day?",
   "チョコは完成品を持ち帰れます。チーズは水切りしたものを入れる容器を用意します。ろくろの器は焼成後の受け取りまで約4〜5週間。プレゼントする日が決まっている場合は、体験日より先に引き取り予定日を確認してください。": "Take home your finished chocolate. For cheese, bring a container for the drained curds. Wheel-thrown pottery is ready after firing, around four to five weeks later. If it is a gift, check the collection date before choosing the workshop date.",
   "デュッセルドルフ周辺を中心に、NRW各地と黒い森、ヴュルツブルクへ広がる15の体験場所": "Fifteen activity locations, centred on Düsseldorf with day trips across NRW and farther trips to the Black Forest and Würzburg.",
-  "①〜⑮は早見表と各見出しに対応します。デュッセルドルフ市内の8地点は右の拡大図で確認できます。編集部作成。地点データ © OpenStreetMap contributors。": "Pins 1–15 match the table and headings. The inset separates the eight Düsseldorf locations. Illustration by J-Connect. Locations © OpenStreetMap contributors."
+  "①〜⑮は早見表と各見出しに対応します。デュッセルドルフ市内の8地点は右の拡大図で確認できます。編集部作成。地点データ © OpenStreetMap contributors。": "Pins 1–15 match the table and headings. The inset separates the eight Düsseldorf locations. Illustration by J-Connect. Locations © OpenStreetMap contributors.",
+  "冬休みで講座が満席の日や、子どもの身長が130cmに届かない日は、展示だけの入館券でも工場の製造ラインを見学できます。土日祝に大人1人と9歳1人で見学する場合は€30.50（€19＋€11.50）。6歳未満は入館無料です。チケット購入画面で、選んだ券が講座付きか入館のみかを確認してください。": "If the holiday workshop is full or your child is under 130 cm, you can still see the production line on a museum admission ticket. On weekends and public holidays, one adult and one nine-year-old pay €30.50 (€19 + €11.50) for museum admission. Children under six enter free. At checkout, check whether you have chosen a workshop ticket or museum admission only.",
+  "2026年は12月24・25日が休館。12月31日は10〜16時、2027年1月1日は10〜18時です。閉館1時間前に入場が締め切られ、製造ラインは閉館の約30分前に停止します。大みそかは15時が最終入場なので、製造工程を見たい場合は早めの枠を選ぶと安心です。": "The museum is closed on 24 and 25 December 2026. It opens 10:00–16:00 on 31 December and 10:00–18:00 on 1 January 2027. Last admission is one hour before closing, and production stops about 30 minutes before close. On New Year's Eve, last admission is at 15:00. Pick an earlier slot if you want to watch the production line.",
+  "入館のみの料金・祝日の営業時間": "Museum-only prices and holiday hours",
+  "身長・2席・入館込みの表示。満席なら展示券、12月31日の最終入場は15時": "Height limit, two workshop places and whether admission is included. If full, choose museum admission. Last entry on 31 December is 15:00.",
+  "紙すきを目当てにする場合は、2027年1月2日以降で営業日を選び直してください。冬休みに体験先を決めるときは、開館日と実習の受付時間を確認してから出発しましょう。": "If papermaking is the reason for your visit, choose an opening day from 2 January 2027 onwards. Before setting off during the school holidays, check both the museum’s opening day and the hours for joining the activity.",
+  "LVR全館の特別休館日": "Special closures across the LVR museums"
 }

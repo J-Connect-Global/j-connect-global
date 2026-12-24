@@ -108,6 +108,14 @@ for (const edition of ['ja', 'en']) {
         photoSources.push(await figure.locator('img').getAttribute('src'));
         await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
         await expect(figure.locator('figcaption')).not.toContainText(/AI生成|AI.generated/i);
+        const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+        await gallery.scrollIntoViewIfNeeded();
+        await expect(gallery).toHaveClass(/is-gallery-ready/);
+        const photos = gallery.locator('.cologne-gallery-previews figure');
+        const extraCount = await photos.count();
+        expect(extraCount).toBeGreaterThanOrEqual(4);
+        await expect(photos.filter({ visible: true })).toHaveCount(4);
+        if (extraCount > 4) await expect(photos.nth(3).locator('[data-gallery-more]')).toHaveText(`+${extraCount - 3}`);
       }
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
@@ -159,8 +167,8 @@ for (const edition of ['ja', 'en']) {
     if (edition === 'en') {
       expect(await article.innerText(), 'English prose must not retain Japanese').not.toMatch(/[\p{Script=Hiragana}\p{Script=Katakana}]/u);
     }
-    // Load every lazy photo before visual capture, including those below the fold.
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
+    // Load every photo displayed in the article before visual capture.
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);

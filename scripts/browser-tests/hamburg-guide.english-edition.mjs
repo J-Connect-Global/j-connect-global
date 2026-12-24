@@ -146,6 +146,16 @@ for (const edition of ['ja', 'en']) {
           await expect(figure.locator('figcaption')).toContainText(edition === 'ja' ? /AI生成/ : /AI.generated/i);
         }
       }
+      const additionalPhotos = [8, 4, 3, 0, 1][index];
+      const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+      if (additionalPhotos) {
+        await gallery.scrollIntoViewIfNeeded();
+        await expect(gallery).toHaveClass(/is-gallery-ready/);
+        await expect(gallery.locator('.cologne-gallery-previews figure')).toHaveCount(additionalPhotos);
+        await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(Math.min(4, additionalPhotos));
+      } else {
+        await expect(gallery).toHaveCount(0);
+      }
       const mapLink = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await checkMapDestination(mapLink, venue.coordinates);
       await expect(mapLink).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
@@ -200,7 +210,7 @@ for (const edition of ['ja', 'en']) {
     }
 
     // Load every lazy image before collecting the six language/viewport records.
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await expect(image).not.toHaveClass(/is-fallback-image/);

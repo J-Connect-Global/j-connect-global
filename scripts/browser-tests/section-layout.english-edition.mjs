@@ -145,6 +145,13 @@ test('Section titles and shared photo-list preferences agree across editions', a
 });
 
 test('Directory location lives in the sidebar and only public replies are counted', async ({ page }) => {
+  // Feed both refresh paths the same one-public, one-deleted reply fixture.
+  await page.route(url => url.searchParams.get('action') === 'getPosts', async route => {
+    const resp = await page.request.get('/assets/data/community/posts.json');
+    const data = await resp.json();
+    for (const post of data.items) post.public_replies = [{ deleted:false }, { deleted:true }];
+    await route.fulfill({ json:{...data,ok:true}, headers:{'access-control-allow-origin':'*'} });
+  });
   await page.route('**/assets/data/community/posts.json*', async route => {
     const response = await route.fetch();
     const data = await response.json();

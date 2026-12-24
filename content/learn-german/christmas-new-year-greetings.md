@@ -7,7 +7,7 @@ summary: "Frohe Weihnachten、Guten Rutsch、Frohes neues Jahrをいつまで使
 status: "published"
 published: true
 published_at: "2026-11-05"
-updated_at: "2026-12-20"
+updated_at: "2026-12-24"
 last_verified: "2026-12-20"
 tags: ["クリスマス", "年末年始", "あいさつ", "カード", "メール", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/christmas-new-year-greetings/"
@@ -225,6 +225,17 @@ Kitaや学校の先生へは、子どもの名前を入れて「Danke, dass Mia 
 「zu Weihnachten」と「an Weihnachten」は、どちらも「クリスマスに」という意味です。地域や話し手によって選び方が異なりますが、どちらも使われます。
 
 新年のあいさつはFrohes neues Jahr!とFrohes Neues Jahr!の両方のつづりが認められています。一方、Neujahrは1月1日の元日を指す名詞です。文中では「Wir wünschen Ihnen frohe Weihnachten.」のように、あいさつを文頭に置かないときのfroheは小文字にします。
+
+## 練習｜日付と相手を見て、ひと言返す
+
+日付と相手を見て、まず声に出して答えます。答えを開いたら、同僚にはdu、お客さまにはSieと、相手を入れ替えてもう一度言ってみましょう。
+
+:::questions
+1．12月24日、パン屋の店員に「Schöne Feiertage!」と言われました。どう返しますか？~Danke, Ihnen auch!~「ありがとうございます。あなたも」。お店でSieを使う相手にはIhnen。どちらの呼び方か迷ったらDanke, gleichfalls!も使えます。
+2．12月29日、今年最後に会う同僚に「よいお年を」と伝えます。どう言いますか？~Guten Rutsch! Bis nächstes Jahr!~「よいお年を。また来年！」。年内の別れ際なら、短くGuten Rutsch!だけでも自然です。
+3．1月4日、仕事始めにチームへ短く新年のメッセージを送ります。Ich wünsche ___ ein frohes neues Jahr!~Ich wünsche euch ein frohes neues Jahr!~普段duで話す複数の相手にはeuch、Sieで話す相手にはIhnenです。年が明けたらGuten Rutschから新年のあいさつに切り替えます。
+4．12月の同報メールで、クリスマスを祝うか分からない相手にもよい休暇を願います。どんな一文を添えますか？~Ich wünsche Ihnen erholsame Feiertage.~「ゆっくり休める祝日をお過ごしください」。Feiertageなら、どの行事を祝うかを前提にせずに伝えられます。
+:::
 
 ## よくある質問
 

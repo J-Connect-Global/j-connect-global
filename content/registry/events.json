@@ -199,8 +199,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-12-24",
-    "last_verified": "2026-12-24",
+    "updated_at": "2026-12-15",
+    "last_verified": "2026-12-15",
     "tags": [
       "家族向け",
       "週末",
@@ -243,18 +243,6 @@
       {
         "title": "デュッセルドルフ市｜郵便施設からKAP1へ",
         "url": "https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek/kap1"
-      },
-      {
-        "title": "ケルン市立博物館｜年末年始の営業時間",
-        "url": "https://www.koelnisches-stadtmuseum.de/besuchen/oeffnungszeiten/"
-      },
-      {
-        "title": "ツォルフェアアイン財団｜2026年末と年始の開館日",
-        "url": "https://www.zollverein.de/news/oeffnungszeiten-waehrend-der-feiertage-auf-dem-unesco-welterbe-zollverein/"
-      },
-      {
-        "title": "デュッセルドルフ市｜KAP1のクリスマス休暇の開館情報",
-        "url": "https://www.duesseldorf.de/stadtbuechereien/news/newsdetailseite/newsdetail/die-zentralbibliothek-im-kap1-ist-erstmals-am-zweiten-weihnachtstag-geoeffnet"
       }
     ],
     "disclaimer_type": "event",
@@ -267,7 +255,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-24",
+      "last_reviewed_at": "2026-12-15",
       "next_review_due": "2027-01-15"
     },
     "image_caption": "3. デュッセルドルフの森でこちらを向くダマジカ。角の先が手のひらのように広がる（2024年3月）",
@@ -11510,6 +11498,101 @@
       "reviewed_by": "J-Connect編集部（連邦統計局第455号・第429号、連邦ネットワーク庁、連邦政府、写真の利用条件を照合）",
       "last_reviewed_at": "2026-12-23",
       "next_review_due": "2027-01-29"
+    }
+  },
+  {
+    "slug": "nrw-christmas-together-2026",
+    "id": "N048",
+    "content_type": "news",
+    "category": "文化",
+    "title": "クリスマスイブを誰かと過ごす｜ケルンの地域カフェとミュールハイムの劇場が開く午後",
+    "summary": "2026年12月24日、ケルンの地域カフェとミュールハイムの劇場が14時から交流の場を開きます。定員・参加方法の違い、初めて訪れる人が気をつけたいこと、26日以降の選択肢を紹介します。",
+    "official_sources": [
+      {
+        "title": "Theater an der Ruhr｜24日のホワイエ開放、無料入場と事前連絡（2026年12月24日確認）",
+        "url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen"
+      },
+      {
+        "title": "ミュールハイム市｜24日の劇場の行事案内（2026年12月24日確認）",
+        "url": "https://www1.muelheim-ruhr.de/node/485531"
+      },
+      {
+        "title": "CAFE mittendrin｜24日のイベント、定員と申し込み（2026年12月24日確認）",
+        "url": "https://www.cafe-mittendrin.de/aktuelles-events/events/Weihnachten-im-CAFE/"
+      },
+      {
+        "title": "CAFE mittendrin｜近隣支援、年明けの展示と行事（2026年12月24日確認）",
+        "url": "https://www.cafe-mittendrin.de/"
+      },
+      {
+        "title": "Radio Köln｜ケルンの交流企画、12月17日報道（2026年12月24日確認）",
+        "url": "https://www.radiokoeln.de/artikel/weihnachten-nicht-allein-diese-angebote-gibt-es-in-koeln-2835537"
+      },
+      {
+        "title": "WDR／Tagesschau｜祝日の交流企画、12月22日報道（2026年12月24日確認）",
+        "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-weihnachten-gemeinsam-angebote-gegen-einsamkeit-an-den-feiertagen-100.html"
+      },
+      {
+        "title": "ARD Tagesschau｜ケルンの近隣ボランティア、12月23日報道（2026年12月24日確認）",
+        "url": "https://www.youtube.com/watch?v=R8LGVa4e8Dk"
+      },
+      {
+        "title": "WDR／Tagesschau｜NRWの祝日の交通見通し、12月22日報道（2026年12月24日確認）",
+        "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-stau-an-weihnachten-in-nrw-wann-und-wo-es-auf-strassen-und-schienen-voll-wird-100.html"
+      },
+      {
+        "title": "ケルン市｜クリスマスと年末年始の文化施設の開館日（2026年12月24日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/kultur/kultur-zwischen-den-jahren"
+      },
+      {
+        "title": "Kompetenznetz Einsamkeit｜一人でいることと孤独感（2026年12月24日確認）",
+        "url": "https://kompetenznetz-einsamkeit.de/einsamkeit"
+      }
+    ],
+    "related_articles": [
+      "christmas-eve-in-germany",
+      "cologne-christmas-markets-2026-guide",
+      "cologne-city-guide",
+      "nrw-christmas-markets-after-christmas-2026",
+      "germany-import-prices-november-2026"
+    ],
+    "city": "ケルン・ミュールハイム",
+    "area": "NRW",
+    "location": "",
+    "event_date": "2026年12月24日・クリスマスイブ",
+    "next_review": "2026-12-27",
+    "tags": [
+      "クリスマスイブ",
+      "地域交流",
+      "文化施設",
+      "NRW",
+      "ケルン"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
+    "canonical_url": "/germany/ja/events/news/nrw-christmas-together-2026/",
+    "official_url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen",
+    "image": "/assets/img/living/cologne-city-guide.webp",
+    "image_alt": "ライン川に架かるホーエンツォレルン橋とケルン大聖堂",
+    "image_caption": "ケルンのホーエンツォレルン橋と大聖堂（2026年9月の資料写真）。交流会の会場は市の北東にあるデュンヴァルト地区です。",
+    "image_credit": "TeKappa · CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/nrw-christmas-together-2026/",
+    "markdown_path": "/content/events/news/nrw-christmas-together-2026.md",
+    "home_visible": false,
+    "home_order": 9854,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（主催者2件、ミュールハイム・ケルンの自治体、WDR／ARD、Radio Köln、写真出典を照合）",
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2026-12-27"
     }
   }
 ]

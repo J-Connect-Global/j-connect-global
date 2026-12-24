@@ -1,8 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { articleStamp } from '../scripts/publish-reader-updates.mjs';
-import { changes, storeFor, nextSeason, countReports, councilStamp, normalizeBaseline, feeDifferences } from '../assets/js/living-updates/state.js';
-import { readFile } from 'node:fs/promises';
+import { articleStamp, articleSections, publishUpdates } from '../scripts/publish-reader-updates.mjs';
+import { changes, storeFor, nextSeason, countReports, councilStamp, normalizeBaseline, feeDifferences, changedSections, withSections } from '../assets/js/living-updates/state.js';
+import { readFile, mkdir, writeFile, mkdtemp, rm } from 'node:fs/promises';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
 import { runInNewContext } from 'node:vm';
 const guide=body=>articleStamp('<main><h1>Test</h1><div class="article-body">'+body+'</div></main>');
 test('ignore changes outside the body and format-only changes',()=>{
@@ -16,6 +18,71 @@ test('dates, hours, fees and ticket announcements in both languages',()=>{
   assert.deepEqual(changes(guide('Open 18:00'),guide('Open 20:00')), [1]);
   assert.deepEqual(changes(guide('€15'),guide('€20')), [2]);
   assert.deepEqual(changes(guide('予定'),guide('予約開始')), [3]);
+});
+const sectionPage=body=>'<h1>Test</h1><div class="article-body">'+body+'</div>';
+const snapshot=body=>({...guide(body),sections:articleSections(sectionPage(body))});
+test('only a matching anchor and heading can identify a changed section',()=>{
+  const first='<h2 id="出発"><span class="article-anchor-alias" id="alias"></span>Time &amp; place</h2>';
+  const fixed='<h2 id="帰り">帰りの便</h2>17:30';
+  const old=snapshot(first+'09:00'+fixed);
+  const now=snapshot(fixed+first+'10:00');
+  assert.deepEqual(changes(old,now),[1]);
+  assert.deepEqual(changedSections(old,now).map(row=>row.slice(0,2)),[['出発','Time & place']]);
+  assert.deepEqual(changedSections(old,snapshot(fixed+first+'09:00')),[]);
+  assert.deepEqual(changedSections(old,snapshot(first.replace('Time','Fare')+'€20')),[]);
+  assert.deepEqual(changedSections(old,snapshot(first.replace('出発','到着')+'11:00')),[]);
+  assert.deepEqual(changedSections(guide('unchanged legacy format'),now),[]);
+  assert.deepEqual(changedSections(now,now),[]);
+});
+test('invalid headings stop the previous section and unrelated panels do not leak into links',()=>{
+  const html='<h2 id="a">One</h2>First<h2>No id</h2>Second'+
+    '<h2 id="b">Two</h2>A<h2 id="c">Two</h2>B<h2 id="d">Three</h2>C'+
+    '<h2 id="bad#fragment">Four</h2>D<h2 id="hidden" hidden>Five</h2>E';
+  const rows=articleSections(sectionPage(html)+'<aside id="d"><h2 id="links">Related</h2></aside>');
+  assert.deepEqual(rows,articleSections(sectionPage('<h2 id="a">One</h2>First')));
+  const before=snapshot('<h2 id="a">One</h2>First');
+  const after=snapshot('<h2 id="a">One</h2><p>First</p><nav>Next</nav><aside>Related</aside>'+
+    '<!-- <h2 id="a">HTML</h2> --><script>1</script><div hidden>Hidden</div>');
+  assert.deepEqual(changedSections(before,after),[]);
+});
+test('show at most three known changes and reject stale, duplicate or corrupted snapshots',()=>{
+  const list=n=>[1,2,3,4].map(i=>'<h2 id="section-'+i+'">Line '+i+'</h2>'+n).join('');
+  const old=snapshot(list('before')), now=snapshot(list('after'));
+  assert.deepEqual(changedSections(old,now).map(row=>row[0]),['section-1','section-2','section-3']);
+  const bare={...guide(list('after')),sectionRef:'a'.repeat(20)};
+  const extra=withSections(bare,[bare.sectionRef,now.sections]);
+  assert.equal(changedSections(old,extra).length,3);
+  assert.equal(withSections(bare,['b'.repeat(20),now.sections]),bare);
+  for(const rows of [null,{},[],[null],[[{},'Title',old.hash]],[['a?b','Title',old.hash]],
+      [['id','',old.hash]],[['id','Title','?']],[...now.sections,now.sections[0]]]){
+    assert.equal(withSections(bare,[bare.sectionRef,rows]),bare);
+    assert.deepEqual(changedSections({...old,sections:rows},extra),[]);
+  }
+});
+test('publisher pairs each language with its own optional index and excludes noindex pages',async t=>{
+  const site=await mkdtemp(join(tmpdir(),'jc-section-test-'));
+  t.after(()=>rm(site,{recursive:true,force:true}));
+  const guideKey='living/anmeldung-guide/', excluded='events/cologne-christmas-markets-2026-guide/';
+  const folder=join(site,'assets/data/living-updates');
+  for(const lang of ['ja','en']){
+    const write=async (key,html)=>{
+      const dir=join(site,'germany',lang,key);
+      await mkdir(dir,{recursive:true});
+      await writeFile(join(dir,'index.html'),html);
+    };
+    const html=sectionPage('<h2 id="窓口">'+(lang==='ja'?'窓口':'Office')+'</h2>12:00');
+    await write(guideKey,html);
+    await write(excluded,'<meta content="noindex,follow" name="robots">'+html);
+  }
+  await publishUpdates(site,true);
+  for(const lang of ['ja','en']){
+    const read=async ending=>JSON.parse(await readFile(join(folder,lang+ending+'.json'),'utf8'));
+    const index=await read(''), sections=await read('-sections');
+    assert.deepEqual(Object.keys(index),[guideKey]);
+    assert.deepEqual(Object.keys(sections),[guideKey]);
+    const row=withSections(index[guideKey],sections[guideKey]).sections[0];
+    assert.deepEqual(row.slice(0,2),['窓口',lang==='ja'?'窓口':'Office']);
+  }
 });
 test('no calendar guess or stale season extrapolation',()=>{
   const key='events/cologne-christmas-markets-2026-guide/';

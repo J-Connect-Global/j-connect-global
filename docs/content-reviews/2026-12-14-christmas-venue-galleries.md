@@ -153,6 +153,16 @@
 
 [メルヘン](https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-maerchen-markt)・[ケーボーゲン](https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-koe-bogen-markt)・[ウィンター・ヴィレッジ](https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village)では、候補の撮影年を公開ページと配布画像から確認できなかった。シャドー通りの写真は[背景に写る店舗の公式所在地](https://www.hunkemoller.com/stores/duesseldorf/schadowstrasse-5658)を照合。ノイスは後続の[#855](https://github.com/J-Connect-Global/j-connect-global/pull/855)で5会場・代表写真込み13枚になった。
 
+## 2026年12月24日の追加調査・デュッセルドルフの羊皮製品の屋台
+
+デュッセルドルフ④に、2023年11月24日にKürschnerが撮影した屋台の写真1枚を追加した。白い童話の切り絵と屋根全体を縁取る照明は、シャドー広場のメルヘンマーケットの装飾として主催者の案内に記載がある。2022年12月6日に同広場で撮影された別の屋台の屋根とも照合した。同じ撮影者の別写真は商品の近接写真や赤い屋台で、掲載会場を特定できないため選外。原典はCC0。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| デュッセルドルフ ④ メルヘン | 1 | 5 | 3 |
+
+[Commonsの原典](https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Weihnachtsmarkt_2023_(03).JPG)・[主催者の会場説明](https://www.d-live.de/en/events/special-events/christmas-market/site-plan)・[2023年の会場図](https://www.visitduesseldorf.de/_Resources/Persistent/3430b24eced7698758539ce6f2bbea6d47157459/Weihnachten_2023_Faltplan_315x500_Online.pdf)
+
 ## 2026年12月14日時点の記録
 
 2026年12月14日時点の11都市・全61会場。日英は同じ写真を使用し、代替テキストと出典ラベルを各言語で表示する。「追加」は代表写真を除いた枚数。

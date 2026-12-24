@@ -129,14 +129,16 @@ for (const edition of ['ja', 'en']) {
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       })).toBe(true);
       const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
-      if (index === 2) {
-        await expect(figure.locator('img')).toHaveCount(0);
-      } else {
-        await expect(figure).toHaveClass(/article-inline-figure/);
-        await expect(figure.locator('img')).toHaveCount(1);
-        await expect(figure.locator('figcaption')).not.toBeEmpty();
-        venuePhotos.push(await figure.locator('img').getAttribute('src'));
-      }
+      await expect(figure).toHaveClass(/article-inline-figure/);
+      await expect(figure.locator('img')).toHaveCount(1);
+      await expect(figure.locator('figcaption')).not.toBeEmpty();
+      venuePhotos.push(await figure.locator('img').getAttribute('src'));
+      const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+      await gallery.scrollIntoViewIfNeeded();
+      await expect(gallery).toHaveClass(/is-gallery-ready/);
+      const additionalPhotos = [3, 6, 1][index];
+      await expect(gallery.locator('.cologne-gallery-previews figure')).toHaveCount(additionalPhotos);
+      await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(Math.min(4, additionalPhotos));
       const link = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(link).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
       const destination = new URL(await link.getAttribute('href'));
@@ -158,7 +160,7 @@ for (const edition of ['ja', 'en']) {
       await link.focus();
       await expect(link).toBeFocused();
     }
-    expect(new Set(venuePhotos).size).toBe(2);
+    expect(new Set(venuePhotos).size).toBe(3);
     const directions = article.locator('table:not(.market-city-hours, .cologne-timeline, .cologne-venue-table)').filter({
       has: page.locator('a[href*="google.com/maps/search/"]')
     });
@@ -205,7 +207,7 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('.article-photo-credit a')).toHaveCount(2);
     }
     const muenster = article.locator(`img[src="${muensterAsset}"]`);
-    const muensterFigure = muenster.locator('xpath=ancestor::figure[1]');
+    const muensterGallery = muenster.locator('xpath=ancestor::*[@data-article-gallery][1]');
     const muensterLayout = await muenster.evaluate(image => {
       const box = image.getBoundingClientRect();
       const style = getComputedStyle(image);
@@ -226,7 +228,7 @@ for (const edition of ['ja', 'en']) {
       expect(await article.innerText(), 'English body has no untranslated Japanese').not.toMatch(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u);
       for (const image of await article.locator('img').all()) expect(await image.getAttribute('alt')).not.toMatch(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u);
     }
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       expect(await image.evaluate(async node => { await node.decode(); return node.naturalWidth > 0 && node.naturalHeight > 0; })).toBe(true);
@@ -253,7 +255,7 @@ for (const edition of ['ja', 'en']) {
     await saveScreenshot(mapFigure, testInfo, edition, 'map');
     await saveScreenshot(foodTable, testInfo, edition, 'food');
     await saveScreenshot(portraitFigure, testInfo, edition, 'treasury');
-    await saveScreenshot(muensterFigure, testInfo, edition, 'muensterplatz');
+    await saveScreenshot(muensterGallery, testInfo, edition, 'muensterplatz');
     await scrollToTop(page);
     await saveScreenshot(page, testInfo, edition, 'full', { fullPage: true });
   });

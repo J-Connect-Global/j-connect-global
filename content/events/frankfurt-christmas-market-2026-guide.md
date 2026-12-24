@@ -120,6 +120,12 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 ![レーマーベルク広場の旧市庁舎、ツリーとクリスマスマーケットの屋台](/assets/img/events/frankfurt-christmas-market-2026-guide.webp "① レーマーベルク広場。歴史ある建物の前に屋台と灯りが重なる、市場の中心風景です（2024年撮影）。")
 ![レーマーベルクの木組みの建物とツリーの下に並ぶ屋台（2026年撮影）](/assets/images/events/frankfurt-market-gallery-05.webp "レーマーベルクの木組みの建物とツリーの下に並ぶ屋台（2026年撮影）")
 ![レーマーベルクの電飾に彩られた回転木馬と来場者（2026年撮影）](/assets/images/events/frankfurt-market-gallery-06.webp "レーマーベルクの電飾に彩られた回転木馬と来場者（2026年撮影）")
+![夕暮れのレーマーベルク広場。赤い照明の屋台とツリー、木組みの建物（2026年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-tree-and-stalls-20261223.webp "夕暮れのレーマーベルク広場。赤い照明の屋台とツリー、木組みの建物（2026年撮影）")
+![レーマーベルク広場の回転木馬と、屋台の屋根に立つ雪だるまの飾り（2025年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-carousel-and-snowman-20261223.webp "レーマーベルク広場の回転木馬と、屋台の屋根に立つ雪だるまの飾り（2025年撮影）")
+![レーマーベルク広場に連なる屋台と旧ニコライ教会の赤く照らされた塔（2025年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-nikolai-church-20261223.webp "レーマーベルク広場に連なる屋台と旧ニコライ教会の赤く照らされた塔（2025年撮影）")
+![レーマーベルク広場の旧市庁舎前で屋台を見て回る来場者（2025年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-market-crowd-20261223.webp "レーマーベルク広場の旧市庁舎前で屋台を見て回る来場者（2025年撮影）")
+![レーマーベルク広場の南側。屋台の飾りと、奥に見える旧ニコライ教会（2025年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-stall-decorations-20261223.webp "レーマーベルク広場の南側。屋台の飾りと、奥に見える旧ニコライ教会（2025年撮影）")
+![昼のレーマーベルク広場。旧市庁舎前に立つクリスマスツリーと屋台の屋根（2021年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-daytime-tree-20261223.webp "昼のレーマーベルク広場。旧市庁舎前に立つクリスマスツリーと屋台の屋根（2021年撮影）")
 :::
 
 **初めて・夜景・名物｜滞在目安：40〜60分**
@@ -130,7 +136,10 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 ### ② パウルス広場（Paulsplatz）：教会を囲む屋台とアート [Google マップ](https://www.google.com/maps/search/?api=1&query=50.111111,8.681389)
 
+:::market-venue-gallery
 ![パウルス教会を背景に夕暮れのパウルス広場で光る屋台](/assets/images/events/frankfurt-paulsplatz-20261206.webp "② パウルス広場。教会の輪郭と屋台の灯りを一緒に眺められる広場です（2025年撮影）。")
+![パウルス教会の赤い塔と、日中にパウルス広場を歩く来場者（2023年撮影）](/assets/images/events/frankfurt-venue-2-paulsplatz-daytime-20261223.webp "パウルス教会の赤い塔と、日中にパウルス広場を歩く来場者（2023年撮影）")
+:::
 
 **街歩き・工芸品・屋内展示｜滞在目安：20〜35分、展示は別途**
 
@@ -140,7 +149,13 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 ### ③ ハウプトヴァッヘ（Hauptwache）：駅と買い物街から始める冬散歩 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11349,8.67873)
 
+:::market-venue-gallery
 ![ハウプトヴァッヘのクリスマスマーケットと背後に立つ高層ビルの夜景](/assets/images/events/frankfurt-hauptwache-20261206.webp "③ ハウプトヴァッヘ。繁華街の高層ビルと屋台が同じ景色に収まります（2025年撮影）。")
+![ハウプトヴァッヘの屋根飾りが並ぶ屋台と高層ビル（2019年撮影）](/assets/images/events/frankfurt-venue-3-hauptwache-stalls-and-skyline-20261223.webp "ハウプトヴァッヘの屋根飾りが並ぶ屋台と高層ビル（2019年撮影）")
+![ハウプトヴァッヘの市場に出た子ども用の回転遊具（2025年撮影）](/assets/images/events/frankfurt-venue-3-hauptwache-childrens-ride-20261223.webp "ハウプトヴァッヘの市場に出た子ども用の回転遊具（2025年撮影）")
+![ハウプトヴァッヘに並ぶ木造屋台と屋根のサンタ飾り（2025年撮影）](/assets/images/events/frankfurt-venue-3-hauptwache-rooftop-santa-20261223.webp "ハウプトヴァッヘに並ぶ木造屋台と屋根のサンタ飾り（2025年撮影）")
+![夜のハウプトヴァッヘ。木の屋台に灯るランプと冬の飾り（2025年撮影）](/assets/images/events/frankfurt-venue-3-hauptwache-lit-stalls-20261223.webp "夜のハウプトヴァッヘ。木の屋台に灯るランプと冬の飾り（2025年撮影）")
+:::
 
 **中央駅・空港からの入口・買い物｜滞在目安：15〜30分**
 
@@ -172,6 +187,11 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 ソーセージ、じゃがいもの揚げ焼き、スープなどを食べられ、屋根付き席もあります。席を確保して集まりたいグループは主催者の予約案内を確認してください。⑤から②へはリープフラウエンベルク、ノイエ・クレーメ（Neue Kräme）を通ると、屋台を見ながら旧市街へ進めます。[Rosa Weihnachtの屋台・座席案内](https://www.regenbogenevents.de/rosa-weihnacht)
 
 ### ⑥ マイン川沿い（Mainkai / Fahrtor）：川風と家族の体験を楽しむ [Google マップ](https://www.google.com/maps/search/?api=1&query=50.10934,8.68191)
+
+:::market-venue-gallery
+![マイン川沿いの子どもクリスマスマーケットで紫色に光るミニ観覧車（2026年撮影）](/assets/images/events/frankfurt-venue-6-mainkai-mini-ferris-wheel-20261223.webp "⑥ マイン川沿い。子どもクリスマスマーケットの小さな観覧車（2026年撮影）。")
+![マイン川の対岸から望む子どもクリスマスマーケットの観覧車とフランクフルトの街並み（2026年撮影）](/assets/images/events/frankfurt-venue-6-mainkai-across-the-river-20261223.webp "マイン川の対岸から望む子どもクリスマスマーケットの観覧車とフランクフルトの街並み（2026年撮影）")
+:::
 
 **子ども連れ・川辺の景色｜滞在目安：30〜60分、船の催しは別途約1時間**
 

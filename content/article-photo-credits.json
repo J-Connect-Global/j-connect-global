@@ -2325,6 +2325,76 @@
       ]
     },
     {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 24.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Santa_Pauli_2018_24.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-wooden-stalls-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-wooden-stalls-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 27.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Santa_Pauli_2018_27.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-arched-stage-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-arched-stage-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 28.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Santa_Pauli_2018_28.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-lights-under-trees-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-lights-under-trees-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 29.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Santa_Pauli_2018_29.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-illuminated-entrance-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-illuminated-entrance-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "commons.wikimedia.org",
+      "source_title": "Santa Pauli 2018 31.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Santa_Pauli_2018_31.jpg",
+      "author": "C.Suthorn",
+      "author_url": "https://commons.wikimedia.org/wiki/Creator:C.Suthorn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/hamburg-venue-3-santa-pauli-wheel-and-stall-lane-2018.webp",
+        "/assets/images/events/hamburg-venue-3-santa-pauli-wheel-and-stall-lane-2018-480w.webp"
+      ]
+    },
+    {
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Pauli_2024-12-23_45.jpg",
       "author": "C.Suthorn",
@@ -6368,20 +6438,6 @@
     },
     {
       "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:JapanischerGarten-Nordpark1.JPG",
-      "author": "Catatine",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
-      "captured_at": "2012-06-21",
-      "files": [
-        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp",
-        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012-480w.webp",
-        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012-768w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Anton-Lendle-Riff_Korallenbecken_Aquazoo_%C2%A9_Aquazoo_L%C3%B6bbecke_Museum.jpg",
       "author": "Aquazoo Löbbecke Museum",
       "license": "CC BY 4.0",
@@ -6654,20 +6710,6 @@
         "/assets/images/living/cologne-family-elephant-house-2010-480w.webp"
       ],
       "source_title": "Kölner Zoo, Elefantenhaus (Flight over Cologne)"
-    },
-    {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Zoo_lub_2024-06-01_img03_Elefantenhaus.jpg",
-      "author": "Lukas Beck",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "modifications": "縮小・WebP変換。",
-      "captured_at": "2024-06-01",
-      "files": [
-        "/assets/images/living/cologne-elephant-house-interior-2024.webp",
-        "/assets/images/living/cologne-elephant-house-interior-2024-480w.webp",
-        "/assets/images/living/cologne-elephant-house-interior-2024-768w.webp"
-      ]
     },
     {
       "source_name": "Wikimedia Commons",
@@ -10025,6 +10067,20 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_Schnoor_3.jpg",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-schnoor-cobbled-lane-2024.webp",
+        "/assets/images/living/bremen-schnoor-cobbled-lane-2024-768w.webp",
+        "/assets/images/living/bremen-schnoor-cobbled-lane-2024-480w.webp"
+      ],
+      "source_title": "Bremen Schnoor 3"
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Schnoor_Teest%C3%BCbchen_Caf%C3%A9_Hinter_der_Holzpforte_4_in_Bremen_(2026).jpg",
       "author": "JoachimKohler-HB",
       "license": "CC BY-SA 4.0",
@@ -10213,20 +10269,6 @@
       "modifications": "縮小・WebP変換。",
       "files": [
         "/assets/images/living/t015-munich-alte-pinakothek.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Isar_und_Kleine_Isar_an_der_Reichenbachbr%C3%BCcke_2024-06-07.jpg",
-      "author": "Strubbl",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
-      "captured_at": "2024-06-07",
-      "files": [
-        "/assets/images/living/munich-isar-reichenbach-2024.webp",
-        "/assets/images/living/munich-isar-reichenbach-2024-480w.webp",
-        "/assets/images/living/munich-isar-reichenbach-2024-768w.webp"
       ]
     },
     {
@@ -17005,6 +17047,58 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_title": "Aachen Christmas Market (10. Dezember 2017).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Christmas_Market_(10._Dezember_2017).jpg",
+      "author": "Nima j72",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-1-markt-snowfall-2017.webp",
+        "/assets/images/events/aachen-venue-1-markt-snowfall-2017-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Aachener Weihnachtsmarkt 2021 (51724976087).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Weihnachtsmarkt_2021_(51724976087).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/aachen-venue-2-katschhof-cathedral-lane-2021.webp",
+        "/assets/images/events/aachen-venue-2-katschhof-cathedral-lane-2021-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "AC Weihnachtsmarkt Rathaus.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_Weihnachtsmarkt_Rathaus.jpg",
+      "author": "Geolina163",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-2-katschhof-town-hall-lights-2010.webp",
+        "/assets/images/events/aachen-venue-2-katschhof-town-hall-lights-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Cathédrale d'Aix-la-Chapelle 14.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_d%27Aix-la-Chapelle_14.jpg",
+      "author": "Alex Riechert",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 3.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-2-katschhof-cloister-stalls-2009.webp",
+        "/assets/images/events/aachen-venue-2-katschhof-cloister-stalls-2009-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Aachen,_Eingang_(2025).jpg",
       "author": "ArthurMcGill",
       "license": "CC BY-SA 4.0",
@@ -17827,6 +17921,71 @@
       ]
     },
     {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Neues Rathaus München mit Weihnachtsmarkt davor 2022-12-10.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_mit_Weihnachtsmarkt_davor_2022-12-10.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-snowy-crowd-2022.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-snowy-crowd-2022-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Münchner Christkindlmarkt 3.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchner_Christkindlmarkt_3.JPG",
+      "author": "X",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-tree-and-stall-lights-2010.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-tree-and-stall-lights-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Bundesarchiv",
+      "source_title": "Bundesarchiv B 145 Bild-F041677-0025, München, Marienplatz, Weihnachtsmarkt.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F041677-0025,_M%C3%BCnchen,_Marienplatz,_Weihnachtsmarkt.jpg",
+      "author": "Bundesarchiv, B 145 Bild-F041677-0025 / Storz / CC-BY-SA 3.0",
+      "license": "CC BY-SA 3.0 DE",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-archive-market-crowd-1973.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-archive-market-crowd-1973-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Bundesarchiv",
+      "source_title": "Bundesarchiv B 145 Bild-F041677-0036, München, Marienplatz, Weihnachtsmarkt.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F041677-0036,_M%C3%BCnchen,_Marienplatz,_Weihnachtsmarkt.jpg",
+      "author": "Bundesarchiv, B 145 Bild-F041677-0036 / Storz / CC-BY-SA 3.0",
+      "license": "CC BY-SA 3.0 DE",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-archive-ornament-stall-1973.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-archive-ornament-stall-1973-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Münchner Christkindlmarkt 1.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchner_Christkindlmarkt_1.JPG",
+      "author": "X",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-snow-covered-rooftops-2010.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-snow-covered-rooftops-2010-480w.webp"
+      ]
+    },
+    {
       "source_name": "Muc MarienplatzChristkindlesmarkt.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Muc_MarienplatzChristkindlesmarkt.jpg",
       "author": "Bbb",
@@ -18163,6 +18322,48 @@
       "files": [
         "/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022.webp",
         "/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JapanischerGarten-Nordpark1.JPG",
+      "author": "Catatine",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2012-06-21",
+      "files": [
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp",
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012-480w.webp",
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Zoo_lub_2024-06-01_img03_Elefantenhaus.jpg",
+      "author": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。",
+      "captured_at": "2024-06-01",
+      "files": [
+        "/assets/images/living/cologne-elephant-house-interior-2024.webp",
+        "/assets/images/living/cologne-elephant-house-interior-2024-480w.webp",
+        "/assets/images/living/cologne-elephant-house-interior-2024-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isar_und_Kleine_Isar_an_der_Reichenbachbr%C3%BCcke_2024-06-07.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2024-06-07",
+      "files": [
+        "/assets/images/living/munich-isar-reichenbach-2024.webp",
+        "/assets/images/living/munich-isar-reichenbach-2024-480w.webp",
+        "/assets/images/living/munich-isar-reichenbach-2024-768w.webp"
       ]
     }
   ]

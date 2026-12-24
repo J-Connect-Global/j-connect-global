@@ -129,6 +129,11 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 ![ミュンヘンのマリエン広場で新市庁舎の前に並ぶ屋台と買い物客（2024年撮影）](/assets/images/events/munich-market-gallery-21.webp "ミュンヘンのマリエン広場で新市庁舎の前に並ぶ屋台と買い物客（2024年撮影）")
 ![聖ペーター教会から見下ろしたミュンヘンのマリエン広場のクリスマスマーケット（2013年撮影）](/assets/images/events/munich-market-gallery-22.webp "聖ペーター教会から見下ろしたミュンヘンのマリエン広場のクリスマスマーケット（2013年撮影）")
 ![夕暮れのマリエン広場で、新市庁舎の足元に並ぶ屋台とツリー（2009年撮影）](/assets/images/events/munich-venue-1-marienplatz-blue-hour-20261224.webp "夕暮れのマリエン広場で、新市庁舎の足元に並ぶ屋台とツリー（2009年撮影）")
+![雪が舞うマリエン広場で、新市庁舎の前の屋台通りを歩く来場者（2022年撮影）](/assets/images/events/munich-venue-1-marienplatz-snowy-crowd-2022.webp "雪が舞うマリエン広場で、新市庁舎の前の屋台通りを歩く来場者（2022年撮影）")
+![夜のマリエン広場で、光をまとった大きなツリーと周囲に並ぶ屋台（2010年撮影）](/assets/images/events/munich-venue-1-marienplatz-tree-and-stall-lights-2010.webp "夜のマリエン広場で、光をまとった大きなツリーと周囲に並ぶ屋台（2010年撮影）")
+![マリエン広場のクリスマスマーケット。飾りを並べた屋台の前に買い物客が集まる（1973年撮影）](/assets/images/events/munich-venue-1-marienplatz-archive-market-crowd-1973.webp "マリエン広場のクリスマスマーケット。飾りを並べた屋台の前に買い物客が集まる（1973年撮影）")
+![マリエン広場で、吊るされたクリスマス飾りの下から屋台をのぞき込む来場者（1973年撮影）](/assets/images/events/munich-venue-1-marienplatz-archive-ornament-stall-1973.webp "マリエン広場で、吊るされたクリスマス飾りの下から屋台をのぞき込む来場者（1973年撮影）")
+![聖ペーター教会から見たマリエン広場。雪をかぶった屋台と新市庁舎のツリーが見える（2010年撮影）](/assets/images/events/munich-venue-1-marienplatz-snow-covered-rooftops-2010.webp "聖ペーター教会から見たマリエン広場。雪をかぶった屋台と新市庁舎のツリーが見える（2010年撮影）")
 :::
 
 新市庁舎を背景に、クリスマス飾りや木のおもちゃ、ガラス工芸、蜜ろう製品が並ぶ中心会場。起源は14世紀にさかのぼり、現在のマリエン広場で開かれるようになったのは1972年です。2026年は周辺を含め138の屋台が参加します。初めての人は、昼に工芸品を見て、夕暮れにツリーの明かりを楽しむと雰囲気の違いが分かります。[市の会場紹介](https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz)

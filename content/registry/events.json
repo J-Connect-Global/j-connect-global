@@ -11201,7 +11201,7 @@
     "id": "E046",
     "slug": "nrw-christmas-markets-after-christmas-2026",
     "title": "クリスマス後も開くマーケット2026｜ケルン・デュッセルドルフの12月24日〜1月10日早見表",
-    "summary": "12月25日は3会場とも休み。26日はケルンが11時、デュッセルドルフが14時から。大晦日・元日の営業時間、港と旧市街の歩き方、家族4人のスケート代まで日付別に確認できます。",
+    "summary": "12月25日は3つの市場が休み。デュッセルドルフの観覧車とスケートは13時から。26日・大晦日・元日の営業時間、ケルン旧市街から港への散策、家族で滑る費用を比較します。",
     "content_type": "event",
     "category": "季節行事",
     "city": "デュッセルドルフ・ケルン",
@@ -11217,7 +11217,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-22",
     "next_review": "2026-12-30",
     "canonical_url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
@@ -11230,15 +11230,15 @@
     ],
     "official_sources": [
       {
-        "title": "旧市街の会期・休業日と最寄り駅（2026年12月22日確認）",
+        "title": "旧市街の会期・休業日と最寄り駅（2026年12月23日確認）",
         "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
       },
       {
-        "title": "港の特別営業時間とアクセス（2026年12月22日確認）",
+        "title": "港の特別営業時間とアクセス（2026年12月23日確認）",
         "url": "https://hafen-weihnachtsmarkt.de/de/besuch"
       },
       {
-        "title": "デュッセルドルフ観光局の年末営業案内（2026年12月22日確認）",
+        "title": "デュッセルドルフ観光局の年末営業案内（2026年12月23日確認）",
         "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
       },
       {
@@ -11246,12 +11246,24 @@
         "url": "https://www.koelnerweihnachtsmarkt.com/de/"
       },
       {
-        "title": "ホイマルクトの滑走時間・料金（2026年12月22日確認）",
+        "title": "ホイマルクトの滑走時間・料金（2026年12月23日確認）",
         "url": "https://www.heinzels-wintermaerchen.de/eislaufen/"
       },
       {
         "title": "旧市街の年末年始プログラム（2026年12月22日確認）",
         "url": "https://www.heinzels-wintermaerchen.de/programm/"
+      },
+      {
+        "title": "Kö on Iceの施設別・祝日営業時間（2026年12月24日確認）",
+        "url": "https://deg-winterwelt.de/oeffnungszeiten"
+      },
+      {
+        "title": "ブルク広場の観覧車の年末年始営業時間（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.riesenrad.info/informationen/"
+      },
+      {
+        "title": "ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）",
+        "url": "https://thewintervillage-dus.de/besucherinfo/"
       }
     ],
     "source_type": "manual",

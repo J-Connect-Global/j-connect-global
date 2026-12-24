@@ -539,7 +539,7 @@ for (const [relative, asset] of [
   assert.match(html, /AI生成の編集イメージ/, `${relative} does not label its generated editorial photography`);
 }
 const tourismEditorialImages = [
-  ['bremen-weekend-trip', 'bremen-schnoor-walk-editorial-v1'],
+  ['bremen-weekend-trip', 'bremen-schnoor-cobbled-lane-2024', { width: 1280, height: 1920, author: "Andrzej Otrębski" }],
   ['brussels-weekend-trip', 'brussels-sablon-walk-editorial-v1'],
   ['copenhagen-weekend-trip', 'copenhagen-christianshavn-bike-editorial-v1'],
   ['hamburg-weekend-trip', 'hamburg-harbour-ferry-editorial-v1'],

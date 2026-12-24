@@ -33,7 +33,7 @@ official_sources:
   - title: "Visit Strasbourg：天文時計の見学案内（2026年12月15日確認）"
     url: "https://www.visitstrasbourg.fr/en/things-to-see-and-do/visiting/places-to-visit/other-places-to-visit/f223007613_the-astronomical-clock-strasbourg/"
 image_caption: "ヴォーバン堰から見たイル川とポン・クヴェール。三つの塔を目印にプティット・フランスへ歩けます。2015年7月撮影。"
-image: "/assets/images/living/strasbourg-ponts-couverts-vauban-2015.webp"
+image: "/assets/img/living/strasbourg-vauban.webp"
 image_alt: "ヴォーバン堰から見たストラスブールの屋根付き橋とイル川"
 image_credit: "Elizaveta Butryn / Wikimedia Commons / CC BY-SA 4.0"
 ---

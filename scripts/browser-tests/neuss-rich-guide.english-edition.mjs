@@ -15,23 +15,24 @@ for (const edition of ['ja','en']) {
     await expect(main.locator('img[src="/assets/images/events/neuss-christmas-market-3d-winter-'+edition+'-20261207.webp"]')).toHaveCount(1);
     const chosen=main.locator('img[src*="neuss-muensterplatz-market-2007.webp"],img[src*="neuss-muensterplatz-market-2007-hero.webp"]');
     await expect(chosen).toHaveCount(2);
-    // Every numbered venue uses the shared gallery. The four reference galleries
-    // must describe their surroundings, not imply that these are 2026 market photos.
-    const galleries=main.locator('[data-article-gallery]');
-    await expect(galleries).toHaveCount(5);
-    const gallerySizes=[3,2,3,2,3];
-    for (let i=0;i<gallerySizes.length;i++) {
-      const gallery=galleries.nth(i);
-      await gallery.scrollIntoViewIfNeeded();
-      await expect(gallery).toHaveClass(/is-gallery-ready/);
-      await expect(gallery.locator('a.article-inline-image-zoom')).toHaveCount(gallerySizes[i]);
-      const figure=gallery.locator(':scope > figure');
-      await expect(figure.locator('figcaption .article-photo-credit')).toBeVisible();
-      expect(await figure.locator('figcaption').innerText()).toMatch(edition==='ja'?/2007年|周辺|平常時/:/2007|reference|outside market season/i);
-      for(const img of await gallery.locator('img').all()){
-        await img.scrollIntoViewIfNeeded();
-        await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
-      }
+    const venues = main.locator('h3.venue-heading');
+    await expect(venues).toHaveCount(5);
+    const marketFigure = venues.first().locator('xpath=following-sibling::*[1][self::figure]');
+    await expect(marketFigure.locator('img[src*="neuss-muensterplatz-market-2007.webp"]')).toBeVisible();
+    await expect(marketFigure.locator('figcaption .article-photo-credit')).toContainText('Helmut Wessels');
+    for (const venue of await venues.all()) {
+      await expect(venue.locator('xpath=following-sibling::*[1][@data-article-gallery]')).toHaveCount(0);
+    }
+    const landmarkTitle = edition === 'ja' ? '会場周辺の目印' : 'Landmarks near the venues';
+    const landmarks = main.getByRole('heading', { name: landmarkTitle, exact: true });
+    await expect(landmarks).toBeVisible();
+    const references = main.locator('.article-editorial-photo-gallery').filter({ has: page.locator('img[src*="/neuss-"]') });
+    await expect(references).toHaveCount(3);
+    await expect(references.locator('figure')).toHaveCount(12);
+    await expect(references.locator('figure .article-photo-credit')).toHaveCount(12);
+    for (const img of await references.locator('img').all()) {
+      await img.scrollIntoViewIfNeeded();
+      await expect.poll(() => img.evaluate(el => el.complete && el.naturalWidth > 0)).toBe(true);
     }
     await expect(main.locator('img[src*="neuss-am-konvent-2023.webp"]')).toHaveCount(0);
     for(const img of await chosen.all()){
@@ -57,10 +58,10 @@ for (const edition of ['ja','en']) {
     const modal=page.locator('#jc-article-image-dialog');
     await expect(modal).toBeVisible();
     await expect(modal.locator('img')).toBeVisible();
-    await expect(modal.locator('.jc-article-gallery-position')).toHaveText('1 / 3');
+    await expect(modal.locator('img')).toHaveAttribute('src', /neuss-muensterplatz-market-2007\.webp$/);
+    await expect(modal.locator('.jc-article-gallery-position')).toBeHidden();
     await page.keyboard.press('ArrowRight');
-    await expect(modal.locator('.jc-article-gallery-position')).toHaveText('2 / 3');
-    await expect(modal.locator('.jc-article-gallery-caption')).toContainText('JiriMatejicek');
+    await expect(modal.locator('img')).toHaveAttribute('src', /neuss-muensterplatz-market-2007\.webp$/);
     await page.keyboard.press('Escape');
     await expect(modal).not.toBeVisible();
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBe(true);

@@ -14650,6 +14650,71 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_-_Chapel.jpg",
+      "author": "Christophe.Finot",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-vianden-chapel.webp",
+        "/assets/images/living/t022-vianden-chapel-768w.webp",
+        "/assets/images/living/t022-vianden-chapel-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_from_the_bridge_Vianden.JPG",
+      "author": "JuliasTravels",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-vianden-river.webp",
+        "/assets/images/living/t022-vianden-river-768w.webp",
+        "/assets/images/living/t022-vianden-river-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teylers_Oval_Room_01.jpg",
+      "author": "Hnapel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-haarlem-oval.webp",
+        "/assets/images/living/t022-haarlem-oval-768w.webp",
+        "/assets/images/living/t022-haarlem-oval-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Haarlem_on_the_spaarne.JPG",
+      "author": "Jane023",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-haarlem-spaarne.webp",
+        "/assets/images/living/t022-haarlem-spaarne-768w.webp",
+        "/assets/images/living/t022-haarlem-spaarne-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:De_Adriaan_windmill_in_Haarlem.jpg",
+      "author": "Dfarrell07",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-haarlem-windmill.webp",
+        "/assets/images/living/t022-haarlem-windmill-768w.webp",
+        "/assets/images/living/t022-haarlem-windmill-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Zeche-Zollverein_-_F%C3%B6rdermaschine_der_Maschinenfabrik_Gustav_Schade_-_2013.jpg",
       "author": "Avda",
       "license": "CC BY-SA 3.0",

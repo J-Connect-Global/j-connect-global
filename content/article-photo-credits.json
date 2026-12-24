@@ -6360,7 +6360,9 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "縮小・WebP変換。同ライセンスで掲載。",
       "files": [
-        "/assets/images/living/t007-winter-2021.webp"
+        "/assets/images/living/t007-winter-2021.webp",
+        "/assets/images/living/t007-winter-2021-480w.webp",
+        "/assets/images/living/t007-winter-2021-768w.webp"
       ],
       "archived": true
     },
@@ -18426,6 +18428,48 @@
       "files": [
         "/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022.webp",
         "/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JapanischerGarten-Nordpark1.JPG",
+      "author": "Catatine",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2012-06-21",
+      "files": [
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp",
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012-480w.webp",
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Zoo_lub_2024-06-01_img03_Elefantenhaus.jpg",
+      "author": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。",
+      "captured_at": "2024-06-01",
+      "files": [
+        "/assets/images/living/cologne-elephant-house-interior-2024.webp",
+        "/assets/images/living/cologne-elephant-house-interior-2024-480w.webp",
+        "/assets/images/living/cologne-elephant-house-interior-2024-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isar_und_Kleine_Isar_an_der_Reichenbachbr%C3%BCcke_2024-06-07.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2024-06-07",
+      "files": [
+        "/assets/images/living/munich-isar-reichenbach-2024.webp",
+        "/assets/images/living/munich-isar-reichenbach-2024-480w.webp",
+        "/assets/images/living/munich-isar-reichenbach-2024-768w.webp"
       ]
     }
   ]

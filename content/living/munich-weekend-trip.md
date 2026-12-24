@@ -8,7 +8,7 @@ summary: "土曜はマリエン広場と市場から王宮へ。日曜は美術�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/munich-weekend-trip/"
@@ -158,7 +158,7 @@ image_credit: "Helmlechner / Wikimedia Commons / CC0"
 
 王宮から西へ、ケーニヒス広場に近づくと、かつてナチ党の機関が集まった一帯に白い建物が見えます。[ミュンヘン・ナチズム記録センターの常設展](https://www.nsdoku.de/en/munich-and-national-socialism)は、運動の台頭から独裁と迫害、1945年以降の街が過去にどう向き合ったかまでをたどります。プラッツルが地図のどこにあるかを意識すると、旧市街とこの地区のつながりが見えてきます。
 
-通常は火〜日曜の10〜19時で、祝日の月曜も開館。個人の見学は無料、予約不要です。[年末年始の開館案内](https://www.nsdoku.de/en/visit/general-information)では2026年12月24日が休館、25・26日は通常通り、31日は15時閉館です。
+通常は火〜日曜の10〜19時で、祝日の月曜も開館。個人の見学は無料、予約不要です。[年末年始の開館案内](https://www.nsdoku.de/en/visit/general-information)では2026年12月24日は休館、25・26日と2027年1月1日は10〜19時、12月31日は10〜15時です。
 
 ## ⑥ 美術館地区｜アルテ・ピナコテークで自画像を見比べる [Google マップ](https://www.google.com/maps/search/?api=1&query=48.148295%2C11.570095)
 
@@ -172,7 +172,7 @@ image_credit: "Helmlechner / Wikimedia Commons / CC0"
 | ピナコテーク・デア・モデルネ（美術部門） | 20〜21世紀の美術、写真や映像 | 10 → 1ユーロ |
 | ノイエ・ピナコテーク | 改修のため休館。19世紀の一部作品はアルテの地上階東翼とシャック・コレクションへ | 入館不可 |
 
-上の2館は通常土・日曜とも10〜18時。表に挙げたアルテの料金は2026年9月25日〜2027年4月6日の設定で、特別展などの例外もあります。[館ごとの料金・休日一覧](https://www.pinakothek.de/en/visit)で館名の「Alte」「Neue」「Moderne」を見分けましょう。
+上の2館は通常土・日曜とも10〜18時。表に挙げたアルテの12ユーロ（日曜4ユーロ）は特別展「Liaisons françaises」の会期、2026年11月26日〜2027年4月4日の設定です。[館ごとの料金・休日一覧](https://www.pinakothek.de/en/visit)で館名の「Alte」「Neue」「Moderne」を見分けましょう。
 
 ## ⑦ 英国庭園｜中国の塔から池を目指す [Google マップ](https://www.google.com/maps/search/?api=1&query=48.152564%2C11.592096)
 
@@ -195,13 +195,19 @@ image_credit: "Helmlechner / Wikimedia Commons / CC0"
 
 中州の形や水位は写真と異なります。[ミュンヘン市の川辺の案内](https://stadt.muenchen.de/infos/isar?lang=de)と現地の掲示を優先し、増水時は岸に下りず、通行規制があれば引き返してください。
 
-![イーザル川沿いで木陰に座る二人と、並木道を自転車で行く人](/assets/images/living/munich-isar-rest-editorial-v1.webp "川辺まで下りずに、木陰でひと休み。AI生成の編集イメージ。実際の現地写真ではありません。")
+![ライヒェンバッハ橋近くのイーザル川で、水路の間に砂州が広がる](/assets/images/living/munich-isar-reichenbach-2024.webp "ライヒェンバッハ橋の近くでイーザル川と小イーザル川を撮影。砂州の見え方は水位で変わります。2024年6月。")
 
 ## 出発前に｜冬の休館日と帰りの切符
 
 **確認手順**　王宮は12月24・25・31日、1月1日、謝肉祭最終の火曜が休館です。年末に⑤へ予定を変える日は、記録センターの短縮開館日も確認します。
 
-**確認手順**　⑥〜⑧から中央駅までの帰りの便を先に検索。荷物を預けた宿やロッカーに寄る時間も見込みます。MVVは2027年1月1日に運賃改定を予定しています。
+**確認手順**　⑥〜⑧から中央駅までの帰りの便を先に検索。荷物を預けた宿やロッカーに寄る時間も見込みます。MVVは2027年1月1日に運賃改定します。
+
+### 2027年からのMVV券｜市内と空港の区間を分けて考える
+
+2027年1月1日から、中心部を含むMゾーンの大人1日券は10.10ユーロから10.80ユーロに変わります。子どもの片道券は2.00ユーロから2.10ユーロ、子どもの1日券は3.80ユーロのままです。空港を含むM〜5ゾーンのグループ1日券は32.60ユーロから33.90ユーロに。市内だけを回る日と、空港まで行く日では必要なゾーンが変わるので、帰路を決めてから人数分の券を比べましょう。
+
+[MVVの2027年運賃改定](https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/presse/pressemeldung/neue-fahrpreise-im-mvv-zum-01012027/)（12月24日確認）
 
 切符や窓口で迷ったら、[列車と予定に合わせた切符の選び方](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)と[予約や入場口を尋ねるドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)をどうぞ。開館・料金情報は2026年12月15日確認。
 

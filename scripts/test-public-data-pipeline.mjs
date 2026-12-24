@@ -539,13 +539,13 @@ for (const [relative, asset] of [
   assert.match(html, /AI生成の編集イメージ/, `${relative} does not label its generated editorial photography`);
 }
 const tourismEditorialImages = [
-  ['bremen-weekend-trip', 'bremen-schnoor-cobbled-lane-2024', 1280, 1920, 0],
+  ['bremen-weekend-trip', 'bremen-schnoor-cobbled-lane-2024', 1280, 1920, 0, 'Andrzej Otrębski'],
   ['brussels-weekend-trip', 'brussels-sablon-walk-editorial-v1'],
   ['copenhagen-weekend-trip', 'copenhagen-christianshavn-bike-editorial-v1'],
   ['hamburg-weekend-trip', 'hamburg-harbour-ferry-editorial-v1'],
   ['krakow-weekend-trip', 'krakow-kazimierz-courtyard-editorial-v1'],
   ['london-weekend-trip', 'london-contactless-gates-editorial-v1'],
-  ['munich-weekend-trip', 'munich-isar-rest-editorial-v1'],
+  ['munich-weekend-trip', 'munich-isar-reichenbach-2024', 1280, 853, 0, 'Strubbl'],
   ['paris-weekend-trip', 'paris-seine-walking-break-editorial-v1'],
   ['prague-weekend-trip', 'prague-mala-strana-tram-editorial-v1'],
   ['warsaw-weekend-trip', 'warsaw-vistula-promenade-editorial-v1'],
@@ -553,21 +553,23 @@ const tourismEditorialImages = [
   ['amsterdam-weekend-trip', 'amsterdam-bike-lane-crossing-editorial-v1'],
   ['berlin-weekend-trip', 'berlin-hbf-europaplatz-december-2023', 1280, 960, 0, 'JoachimKohler-HB'],
   ['cologne-city-guide', 'cologne-rhine-handsfree-walk-editorial-v1'],
-  ['cologne-family-trip', 'cologne-rheinpark-family-rest-editorial-v1'],
-  ['duesseldorf-family-trip', 'duesseldorf-family-park-rest-editorial-v1'],
+  ['cologne-family-trip', 'cologne-elephant-house-interior-2024', 1280, 960, 0, 'Lukas Beck'],
+  ['duesseldorf-family-trip', 't007-winter-2021', 1280, 593, 0, 'Alice Wiegand', true],
   ['nrw-nature-relax-guide', 'nrw-fuehlinger-regatta-water-2019', 1280, 853, 0, 'dronepicr'],
   ['rhine-river-relax-guide', 'rhine-regional-train-walk-editorial-v1'],
   ['strasbourg-weekend-trip', 'strasbourg-tram-arrival-editorial-v1']
 ];
 const buildContentSource = read('scripts/build-content.mjs');
 assert.match(buildContentSource, /function resolveLocalInlineWebpVariant\(src\)/, 'generic local inline WebP variant detection is missing');
-for (const [slug, asset, width = 1440, height = 810, editorialDisclosureCount = 1, author] of tourismEditorialImages) {
+for (const [slug, asset, width = 1440, height = 810, editorialDisclosureCount = 1, author, gallery = false] of tourismEditorialImages) {
   assert.equal(buildContentSource.includes(asset), false, `${asset} must not be hard-coded in the responsive renderer`);
   const relative = `germany/ja/living/${slug}/index.html`;
   const html = read(relative);
   const assetBase = `/assets/images/living/${asset}`;
-  assert.match(html, new RegExp(`<source media="\\(max-width: 600px\\)" srcset="${assetBase}-480w\\.webp">`), `${relative} is missing its 480px mobile source`);
-  assert.match(html, new RegExp(`<source media="\\(max-width: 960px\\)" srcset="${assetBase}-768w\\.webp">`), `${relative} is missing its 768px tablet source`);
+  if (!gallery) {
+    assert.match(html, new RegExp(`<source media="\\(max-width: 600px\\)" srcset="${assetBase}-480w\\.webp">`), `${relative} is missing its 480px mobile source`);
+    assert.match(html, new RegExp(`<source media="\\(max-width: 960px\\)" srcset="${assetBase}-768w\\.webp">`), `${relative} is missing its 768px tablet source`);
+  }
   assert.match(html, new RegExp(`<img src="${assetBase}\\.webp"[^>]*width="${width}" height="${height}"[^>]*srcset="[^"]*${assetBase}-480w\\.webp 480w[^"]*${assetBase}-768w\\.webp 768w[^"]*${assetBase}\\.webp ${width}w"[^>]*sizes="[^"]+"[^>]*loading="lazy" decoding="async">`), `${relative} is missing generic responsive inline image markup`);
   assert.equal((html.match(/AI生成の編集イメージ。実際の現地写真ではありません。/g) || []).length, editorialDisclosureCount, `${relative} has an unexpected number of editorial image disclosures`);
   if (author) assert.ok(html.includes(`作者：${author}`), `${relative} is missing the field photo credit`);

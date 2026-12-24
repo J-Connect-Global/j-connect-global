@@ -8,7 +8,7 @@ summary: "半日ならケルン中央駅から大聖堂、旧市場、魚市場�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/cologne-city-guide/"
@@ -158,6 +158,8 @@ image_credit: "TeKappa / Wikimedia Commons / CC BY-SA 4.0"
 
 半日なら、魚市場の前から川沿いの緑地、ラインガルテン（Rheingarten）へ。川を右手に見て北へ歩き、鉄橋の手前で大聖堂と中央駅の方へ戻ります。時間があれば、次の二つから午後の行き先を選びましょう。
 
+![上空から見たケルン旧市街の魚市場と大聖マルティン教会](/assets/images/living/cologne-fischmarkt-aerial-2021.webp "川側から見た魚市場と大聖マルティン教会。④魚市場の色鮮やかな家並みと、⑥橋へ続く旧市街の屋根が見渡せます。2021年2月撮影。")
+
 ## ⑤ 屋内で過ごすならルートヴィヒ美術館 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.9408347%2C6.9600217)
 
 :::photo-gallery
@@ -197,8 +199,6 @@ image_credit: "TeKappa / Wikimedia Commons / CC BY-SA 4.0"
 
 ## 出発前に確認する荷物と休館日
 
-![小さなデイパックでケルンのライン川沿いを歩く旅行者](/assets/images/living/cologne-rhine-handsfree-walk-editorial-v1.webp "大聖堂から旧市街、ライン川へ歩くと、都市と水運の関係が見えてくる。AI生成の編集イメージ。実際の現地写真ではありません。")
-
 **確認手順**　大聖堂の一般案内では手荷物の上限は高さ40×幅35×奥行き15センチですが、南塔の個別案内は奥行き10センチです。塔にも上るなら小さい方の寸法で準備しましょう。塔の受付にロッカーやベビーカー置き場はありません。
 
 **確認手順**　南塔、宝物館、ルートヴィヒ美術館はいずれも2026年12月24日、25日、31日、2027年1月1日が休みです。2月4日と8日も三施設とも休みで、南塔と宝物館は2月6日、7日も閉まります。大聖堂内部の見学は、礼拝や行事で時間が短くなることがあります。
@@ -206,6 +206,12 @@ image_credit: "TeKappa / Wikimedia Commons / CC BY-SA 4.0"
 橋を渡った先から鉄道で帰る場合は、切符の出発駅が Köln Hbf と Köln Messe/Deutz のどちらかを確認しましょう。市内の電車やバスの時刻変更はライン・ジーク運輸連合（VRS）の検索で確認できます。
 
 列車の運行情報は[鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)、駅で乗り場や遅延について尋ねるときは[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#駅でホーム-乗換-遅延を確認する)を参考にしてください。
+
+### 12月26日に半日だけあるなら
+
+2026年12月26日、⑤ルートヴィヒ美術館は10〜18時に開館します。晴れた午前は②大聖堂から③旧市場、④魚市場へ。雨なら先に⑤へ入り、午後の天気を見て⑦ドイツ地区の大階段を加えます。大聖堂の南塔は冬季9〜16時、最終入場15時30分。533段あるので、階段が苦手な人やベビーカーの家族は大聖堂前で別行動にするか、全員で広場と川辺へ回ると予定を立てやすくなります。
+
+[ルートヴィヒ美術館の特別開館日](https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten) · [ケルン大聖堂の南塔](https://www.koelner-dom.de/besuchen/turmbesteigung)（12月24日確認）
 
 ## まとめ
 

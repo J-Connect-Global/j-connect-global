@@ -17,7 +17,6 @@
   "本記事は一般情報です。行政・税務・医療・保険などの条件は自治体、滞在資格、雇用状況、家族構成、申請時期により異なる場合があります。必ず公式窓口や専門家の最新情報を確認してください。": "This article provides general information. Rules on administration, tax, health care and insurance can vary by municipality, residence status, employment, family circumstances and application date. Check current guidance with the responsible office or a qualified professional.",
   "公式情報・参考ソース": "Official sources and further reading",
   "関連記事": "Related articles",
-  "最終更新: 2026-12-15": "Last updated: 15 December 2026",
   "子連れケルン｜ライン公園と屋内施設で街を楽しむ": "Cologne with children: the Rheinpark, zoo and city museum",
   "ケルン大聖堂は完成までに632年かかった？｜300年以上止まった工事と、塔の上に残ったクレーン": "Why did Cologne Cathedral take 632 years to build? The long pause and the crane above the city",
   "ライン川の日帰り旅行｜ケルンの河畔とバハラッハの列車・船の選び方": "Rhine day trips: a Cologne riverside walk or a train and boat trip to Bacharach",
@@ -168,8 +167,6 @@
   "歩く途中で食事をするなら、旧市場の周りにある Brauhaus（醸造所直営などの食堂）も候補です。地元のビール、ケルシュ（Kölsch）を入れる細長いグラスは Stange と呼ばれ、伝統的な大きさは0.2リットル。給仕の人をケルンでは Köbes と呼びます。": "Around Alter Markt you’ll find a choice of traditional brewery restaurants, or Brauhäuser. Watch for the tall, straight glass used for Kölsch, the local beer. Called a Stange, it traditionally holds 0.2 litres. The local word for the person bringing the drinks is Köbes.",
   "店によっては、グラスが空くと次の一杯が運ばれます。お代わりを希望しないときは、コースターをグラスの上に載せるのが合図です。飲み物を決めるときに、ノンアルコールのものを尋ねるなら「Was haben Sie ohne Alkohol?」が使えます。": "In some places a fresh glass arrives when yours is empty. To signal you’ve finished, put your coaster on top of the glass. If you’d like to ask about alcohol-free options when you order, try “Was haben Sie ohne Alkohol?”",
   "出発前に確認する荷物と休館日": "Before you go – bags and closures",
-  "小さなデイパックでケルンのライン川沿いを歩く旅行者": "A traveller with a small daypack walking by the Rhine in Cologne",
-  "大聖堂から旧市街、ライン川へ歩くと、都市と水運の関係が見えてくる。AI生成の編集イメージ。実際の現地写真ではありません。": "Walking from the cathedral through the old town to the Rhine reveals the city’s links to river transport. AI-generated editorial illustration, not a photograph of the location.",
   "確認手順": "Check before you go",
   "大聖堂の一般案内では手荷物の上限は高さ40×幅35×奥行き15センチですが、南塔の個別案内は奥行き10センチです。塔にも上るなら小さい方の寸法で準備しましょう。塔の受付にロッカーやベビーカー置き場はありません。": "The cathedral’s general limit for bags is 40 cm high, 35 cm wide and 15 cm deep. The south tower page gives a stricter depth of 10 cm. Pack to the smaller limit if you plan to climb. There are no lockers or pushchair spaces at the tower entrance.",
   "南塔、宝物館、ルートヴィヒ美術館はいずれも2026年12月24日、25日、31日、2027年1月1日が休みです。2月4日と8日も三施設とも休みで、南塔と宝物館は2月6日、7日も閉まります。大聖堂内部の見学は、礼拝や行事で時間が短くなることがあります。": "The south tower, treasury and Museum Ludwig all close on 24, 25 and 31 December 2026 and 1 January 2027. All three are also closed on 4 and 8 February. The tower and treasury close on 6 and 7 February as well. Services and special events can shorten sightseeing hours inside the cathedral.",
@@ -182,5 +179,14 @@
   "まとめ": "What to look for on the way back",
   "帰りに駅前でもう一度大聖堂を見上げると、広場の向こうに塔の先だけが見えた旧市場や、かつて島だった魚市場の辺りを思い出すかもしれません。川を渡らない日も、駅へ急ぐ前に、川辺から家々の屋根と大聖マルティン教会を一緒に眺めてみてください。": "When you look up from the station on the way home, think back to how little of the cathedral you could see from Alter Markt. Even on a short visit, take a moment by the river to pick out Great St Martin above the rooftops and picture the island that once stood there.",
   "ケルン中央駅、大聖堂から南の旧市街へ。ライン川の西岸の美術館と東岸のドイツ地区に分かれる7地点": "Seven stops in Cologne, heading south from the station past the cathedral into the Old Town, then to the museum on the west bank or Deutz on the east.",
-  "④のピンは魚市場の前の川辺。ここから⑤の美術館へ戻るか、⑥の橋を渡って⑦の大階段へ。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。": "Pin 4 marks the river garden by the fish market. Turn back towards the museum (5) or cross the bridge (6) to the steps in Deutz (7). Schematic by J-Connect, not to scale. Locations © OpenStreetMap contributors."
+  "④のピンは魚市場の前の川辺。ここから⑤の美術館へ戻るか、⑥の橋を渡って⑦の大階段へ。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。": "Pin 4 marks the river garden by the fish market. Turn back towards the museum (5) or cross the bridge (6) to the steps in Deutz (7). Schematic by J-Connect, not to scale. Locations © OpenStreetMap contributors.",
+  "上空から見たケルン旧市街の魚市場と大聖マルティン教会": "Aerial view of Cologne’s Fish Market and Great St Martin in the old town",
+  "川側から見た魚市場と大聖マルティン教会。④魚市場の色鮮やかな家並みと、⑥橋へ続く旧市街の屋根が見渡せます。2021年2月撮影。": "The Fish Market and Great St Martin from the river side, photographed in February 2021. Look for the colourful houses at ④ and the old-town rooftops on the way to ⑥.",
+  "／ 作者：Raimond Spekking ／ 利用条件：": " / Creator: Raimond Spekking / Licence: ",
+  "12月26日に半日だけあるなら": "A half-day visit on 26 December",
+  "2026年12月26日、⑤ルートヴィヒ美術館は10〜18時に開館します。晴れた午前は②大聖堂から③旧市場、④魚市場へ。雨なら先に⑤へ入り、午後の天気を見て⑦ドイツ地区の大階段を加えます。大聖堂の南塔は冬季9〜16時、最終入場15時30分。533段あるので、階段が苦手な人やベビーカーの家族は大聖堂前で別行動にするか、全員で広場と川辺へ回ると予定を立てやすくなります。": "Museum Ludwig ⑤ is open from 10:00 to 18:00 on 26 December 2026. On a clear morning, walk from the cathedral ② through the Old Market ③ to the Fish Market ④. If it rains, start in the museum and see whether the afternoon clears enough to visit the riverside steps in Deutz ⑦. The cathedral’s south tower opens from 09:00 to 16:00 in winter, with last admission at 15:30. With 533 steps, groups that include people who find stairs hard or families with pushchairs can split up at the cathedral or spend the time together on the square and riverfront.",
+  "ルートヴィヒ美術館の特別開館日": "Museum Ludwig’s holiday hours",
+  "ケルン大聖堂の南塔": "Cologne Cathedral’s south tower",
+  "（12月24日確認）": " (checked 24 December)",
+  "最終更新: 2026-12-24": "Last updated: 24 December 2026"
 }

@@ -690,6 +690,32 @@
       ]
     },
     {
+      "source_name": "Unsplash",
+      "source_title": "Crowded street with historic building and market stalls",
+      "source_url": "https://unsplash.com/photos/crowded-street-with-historic-building-and-market-stalls-yUkt8zmgHxY",
+      "author": "Oyut Jargalsaikhan",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024.webp",
+        "/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Unsplash",
+      "source_title": "Stuttgart christmas market with illuminated windmill tower at night",
+      "source_url": "https://unsplash.com/photos/stuttgart-christmas-market-with-illuminated-windmill-tower-at-night-477n9OJWQqc",
+      "author": "Anvit Priyam",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-pyramid-stall-2025.webp",
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-pyramid-stall-2025-480w.webp"
+      ]
+    },
+    {
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_-_Flickr_-_HeinzDS.jpg",
       "author": "Heinz Bunse",

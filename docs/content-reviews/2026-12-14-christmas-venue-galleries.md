@@ -163,6 +163,17 @@
 
 [撮影日と作者指定のクレジット](https://commons.wikimedia.org/wiki/File:Santa_Pauli_2018_27.jpg)・[2018年の会場と曜日別の開場時刻](https://nic.hamburg/weihnachtsmarkt/)
 
+## 2026年12月24日の追加調査・アーヘンとシュトゥットガルトの屋台
+
+| 都市・会場 | 代表 | 追加 | 8枚まで | 撮影場所と掲載条件 |
+| --- | ---: | ---: | ---: | --- |
+| アーヘン ① 市庁舎前広場 | 1 | 5 | 3 | Oyut Jargalsaikhan、2024年12月14日。市庁舎の北面の彫像と塔、広場に面する建物を照合。Unsplash License。 |
+| シュトゥットガルト ③ シュロス広場 | 1 | 5 | 3 | Anvit Priyam、2025年12月10日。撮影データの座標、主催者の会場図、背景の美術館とピラミッドを照合。Unsplash License。 |
+
+撮影日時は各写真の配布元が公開するメタデータを確認。元の縦横比を保持し、縮小とWebP変換を行った。両会場とも残り3枚は開催風景と再掲載条件を確認できる別カットが未確定。
+
+[アーヘンの原典](https://unsplash.com/photos/crowded-street-with-historic-building-and-market-stalls-yUkt8zmgHxY)・[市庁舎の北面と南面](https://www.baukunst-nrw.de/index.php/objekte/641-rathaus-aachen)・[シュトゥットガルトの原典](https://unsplash.com/photos/stuttgart-christmas-market-with-illuminated-windmill-tower-at-night-477n9OJWQqc)・[2025年の会場図](https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2025/Flyer/2025_10_23_INS_Flyer_Weihnachtsmarkt.pdf#page=7)・[利用条件](https://unsplash.com/license)
+
 ## 2026年12月14日時点の記録
 
 2026年12月14日時点の11都市・全61会場。日英は同じ写真を使用し、代替テキストと出典ラベルを各言語で表示する。「追加」は代表写真を除いた枚数。

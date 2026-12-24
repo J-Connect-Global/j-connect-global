@@ -201,7 +201,10 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ⑤ ケーボーゲンのマーケット（Kö-Bogen-Markt）：街の建築と手仕事、子どもの体験 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.2276,6.7834)
 
+:::market-venue-gallery
 ![ケーボーゲンマーケットで灯りに包まれた二階建てのグリュートゥルムヒェン](/assets/images/events/duesseldorf-koebogen-real-20261206.webp "⑤ ケーボーゲンマーケットのグリュートゥルムヒェン（GlühTürmchen）。灯りをまとった二階建ての屋台（撮影年不明）。")
+![ケーボーゲンの市場の木造屋台「Düsseltreff」。トナカイの飾りの下で来場者が休憩している（2024年撮影）](/assets/images/events/duesseldorf-venue-5-koebogen-duesseltreff-2024.webp "ケーボーゲンの市場の木造屋台「Düsseltreff」。トナカイの飾りの下で来場者が休憩している（2024年撮影）")
+:::
 
 **子ども連れ・贈り物・街の建築｜滞在目安：45〜75分**
 

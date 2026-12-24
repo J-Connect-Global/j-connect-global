@@ -6,6 +6,7 @@ import { buildEnglishDetails } from "./build-english.mjs";
 import { publishEnglishEdition } from "./english-edition-release.mjs";
 import { generatePublicDetails } from "./generate-public-details.mjs";
 
+import { publishUpdates } from "./publish-reader-updates.mjs";
 import { publishPwa } from "./pwa.mjs";
 import { checkEditorialLanguage } from "./validate-editorial-language.mjs";
 
@@ -81,6 +82,7 @@ export async function buildPagesArtifact({
   buildEnglishDetails(resolvedSite, generated.outputPaths);
   const englishRelease = JSON.parse(await readFile(path.join(rootDir, 'content/english-edition-release.json'), 'utf8'));
   publishEnglishEdition({ siteDir: resolvedSite, catalogDir: path.join(rootDir, 'content/english'), enabled: englishRelease.enabled });
+  await publishUpdates(resolvedSite, englishRelease.enabled);
   if (englishRelease.enabled) await publishPwa(resolvedSite);
   await checkEditorialLanguage(path.join(rootDir, "content"));
   await checkEditorialLanguage(resolvedSite);

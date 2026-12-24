@@ -358,7 +358,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
@@ -623,7 +623,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-15",
     "tags": [
       "アーヘン",
@@ -646,11 +646,11 @@
     ],
     "official_sources": [
       {
-        "title": "アーヘン大聖堂｜通常の見学時間と特別日程（2026年12月15日確認）",
+        "title": "アーヘン大聖堂｜通常の見学時間と特別日程（2026年12月23日確認）",
         "url": "https://www.aachenerdom.de/oeffnungszeiten/"
       },
       {
-        "title": "アーヘン大聖堂｜ガイドツアー、結婚式の際の変更、車いすでの見学（2026年12月15日確認）",
+        "title": "アーヘン大聖堂｜ガイドツアー、結婚式の際の変更、車いすでの見学（2026年12月23日確認）",
         "url": "https://www.aachenerdom.de/ort-der-besichtigung/"
       },
       {
@@ -658,11 +658,11 @@
         "url": "https://www.aachenerdom.de/ort-der-besichtigung/faqs/"
       },
       {
-        "title": "大聖堂宝物館｜季節別の開館時間と休館日（2026年12月15日確認）",
+        "title": "大聖堂宝物館｜季節別の開館時間と休館日（2026年12月23日確認）",
         "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/"
       },
       {
-        "title": "大聖堂宝物館｜個人と家族の入館料（2026年12月15日確認）",
+        "title": "大聖堂宝物館｜個人と家族の入館料（2026年12月23日確認）",
         "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/"
       },
       {
@@ -1933,7 +1933,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "ブレーメン",
@@ -2010,8 +2010,8 @@
         "url": "https://tourism.bremen.eu/bremen/experience/detail/tickets-tours-Guided-tour-of-town-hall-engl-Bremen-DEU99999990083824263"
       },
       {
-        "title": "ブレーメン観光局｜ベットヒャー通りの建築と季節ごとの演奏時刻（2026年12月15日確認）",
-        "url": "https://www.bremen.eu/tourism/sights/boettcherstrasse"
+        "title": "ブレーメン市｜磁器の鐘の演奏時刻と霜による休止（2026年12月24日確認）",
+        "url": "https://www.bremen.de/tourismus/glockenspiel"
       },
       {
         "title": "ベットヒャー通り運営団体｜鐘の演奏案内（2026年12月15日確認）",
@@ -2947,7 +2947,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
@@ -2989,6 +2989,14 @@
       {
         "title": "フランス国鉄・列車検索",
         "url": "https://www.sncf-connect.com/en-en/"
+      },
+      {
+        "title": "ヴィアンデン城｜開館時間と入場料（2026年12月23日確認）",
+        "url": "https://castle-vianden.lu/gb/besuch/"
+      },
+      {
+        "title": "テイラーズ博物館｜2026年末と2027年料金（2026年12月23日確認）",
+        "url": "https://teylersmuseum.nl/en/plan-your-visit"
       }
     ],
     "disclaimer_type": "tourism",

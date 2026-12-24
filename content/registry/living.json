@@ -8677,17 +8677,17 @@
   },
   {
     "id": "L118",
-    "title": "デュッセルドルフ赴任ガイド｜渡独前から到着後・本帰国まで、やることと読む記事の順番",
+    "title": "デュッセルドルフ赴任完全ガイド｜住まい・生活費・手続き・家族帯同・本帰国",
     "slug": "duesseldorf-relocation-guide",
     "category": "役所・滞在",
-    "summary": "デュッセルドルフへの赴任が決まった人向けの入口ガイド。渡独前、到着直後、最初の1か月、生活が落ち着いてからの順に、やることと読むべき記事をまとめました。単身・家族帯同の違い、日本語で相談できる先、ドイツ語の手紙が届いたときのAIツールも案内します。",
+    "summary": "デュッセルドルフに赴任する人の完全ガイド。住む地区の選び方、家賃・生活費の試算、賃貸契約、渡独前から最初の90日、住民登録・滞在許可、医療・教育・交通、日本側の手続きと本帰国まで、写真・比較表・チェックリストで解説。",
     "url": "/germany/ja/living/duesseldorf-relocation-guide/",
     "markdown_path": "/content/living/duesseldorf-relocation-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-11-16",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-11-16",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": [
       "デュッセルドルフ",
       "赴任",
@@ -8714,19 +8714,92 @@
       "duesseldorf-city-guide",
       "returning-to-japan-checklist"
     ],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市｜住民登録サービス（2026年12月24日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+      },
+      {
+        "title": "デュッセルドルフ市｜住民登録義務（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/einwohnerangelegenheiten/meldeangelegenheiten/informationen-zur-meldepflicht/"
+      },
+      {
+        "title": "連邦住民登録法第17条｜登録・抹消（2026年12月24日、公式検索結果参照・直接閲覧未確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__17.html"
+      },
+      {
+        "title": "連邦住民登録法第19条｜入居証明（2026年12月24日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__19.html"
+      },
+      {
+        "title": "ドイツ外務省｜就労と滞在許可（2026年12月24日、公式検索結果参照・直接閲覧未確認）",
+        "url": "https://www.auswaertiges-amt.de/en/visa-service/229964-229964"
+      },
+      {
+        "title": "連邦ポータル｜就労・ビザFAQ（2026年12月24日確認）",
+        "url": "https://www.make-it-in-germany.com/en/advice-support/faq"
+      },
+      {
+        "title": "デュッセルドルフ市｜外国人局（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/auslaenderamt"
+      },
+      {
+        "title": "デュッセルドルフ市｜地区と行政区（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/bv"
+      },
+      {
+        "title": "デュッセルドルフ市｜2025年募集家賃調査（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/angebotsmieten-in-duesseldorf-2025-gestiegen"
+      },
+      {
+        "title": "ドイツ民法第551条｜住宅賃貸の敷金（2026年12月24日、公式検索結果参照・直接閲覧未確認）",
+        "url": "https://www.gesetze-im-internet.de/bgb/__551.html"
+      },
+      {
+        "title": "連邦ポータル｜医療保険（2026年12月24日確認）",
+        "url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance"
+      },
+      {
+        "title": "116117｜医療当番と緊急時（2026年12月24日確認）",
+        "url": "https://www.116117.de/de/englisch.php"
+      },
+      {
+        "title": "連邦中央税務庁｜税務ID（2026年12月24日確認）",
+        "url": "https://bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer_node.html"
+      },
+      {
+        "title": "連邦中央税務庁｜税務ID再通知（2026年12月24日確認）",
+        "url": "https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html"
+      },
+      {
+        "title": "デュッセルドルフ市｜Kita-Navigator（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/familie/kinderbetreuung/kita-navigator"
+      },
+      {
+        "title": "Rheinbahn｜公共交通（2026年12月24日確認）",
+        "url": "https://www.rheinbahn.de/fahren"
+      },
+      {
+        "title": "観光局｜Little Tokyo（2026年12月24日確認）",
+        "url": "https://www.visitduesseldorf.de/erleben/sehenswertes/little-tokyo-duesseldorf"
+      },
+      {
+        "title": "在デュッセルドルフ日本国総領事館｜在留届（2026年12月24日確認）",
+        "url": "https://www.dus.emb-japan.go.jp/itpr_ja/k_zairyutodoke.html"
+      }
+    ],
     "disclaimer_type": "administrative",
     "review": {
-      "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI作成。既存記事への案内のみで、新しい制度情報は含まない）",
-      "last_reviewed_at": "2026-11-16",
-      "next_review_due": "2027-02-16"
+      "status": "legal-review-pending",
+      "reviewed_by": "J-Connect編集部（2026-12-24：市・連邦機関の一次情報を照合。BGB §551・BMG §17・ドイツ外務省の一部は公式検索抜粋まで。直接閲覧と公開前レビュー、ビルド・日英表示検証待ち）",
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2027-02-24"
     },
-    "image": "/assets/img/living/duesseldorf-relocation-guide-photo-20261202.webp",
-    "image_alt": "ドイツのライン川沿いを荷物とともに歩く新生活を始める人",
-    "image_url": "/assets/images/living/first-month-checklist.webp",
+    "image": "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp",
+    "image_alt": "デュッセルドルフのライン川とラインタワー",
+    "image_url": "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp",
     "home_order": 999,
-    "image_caption": "AI生成の編集イメージ。ドイツのライン川沿いを荷物とともに歩く新生活を始める人。",
+    "image_caption": "デュッセルドルフのライン川とラインタワー。撮影：J-Connect編集部。",
     "image_credit": "J-Connect"
   },
   {

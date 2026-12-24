@@ -170,6 +170,8 @@ image_credit: "Düsseldorf Tourismus"
 ![デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）](/assets/images/events/duesseldorf-market-gallery-01.webp "デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）")
 ![市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）](/assets/images/events/duesseldorf-venue-3-town-hall-and-red-roofs-20261222.webp "市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）")
 ![市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）](/assets/images/events/duesseldorf-venue-3-marktplatz-tree-at-night-20261222.webp "市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）")
+![デュッセルドルフのマルクト広場。「Nikolausdörfchen」の入口に屋台の灯りが並ぶ（2001年撮影）](/assets/images/events/duesseldorf-venue-3-historical-nikolausdoerfchen-2001.webp "デュッセルドルフのマルクト広場。「Nikolausdörfchen」の入口に屋台の灯りが並ぶ（2001年撮影）")
+![フリンガー通りのクリスマスピラミッド。灯りを見上げる来場者（2001年撮影）](/assets/images/events/duesseldorf-venue-3-historical-flinger-pyramid-2001.webp "フリンガー通りのクリスマスピラミッド。灯りを見上げる来場者（2001年撮影）")
 :::
 
 **初めて・街歩き・お土産｜滞在目安：45〜75分**
@@ -187,6 +189,7 @@ image_credit: "Düsseldorf Tourismus"
 ![シャドー広場のメルヘンマーケット。星とおとぎ話の切り絵を飾ったナッツ屋台（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-roasted-nut-stall-20261223.webp "シャドー広場のメルヘンマーケット。星とおとぎ話の切り絵を飾ったナッツ屋台（2022年撮影）")
 ![シャドー広場のメルヘンマーケット。電飾で縁取られた屋台の前を行き交う人々（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-evening-square-20261223.webp "シャドー広場のメルヘンマーケット。電飾で縁取られた屋台の前を行き交う人々（2022年撮影）")
 ![シャドー広場のメルヘンマーケット。とんがり屋根の屋台が並ぶ通路と来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-busy-stall-lane-20261223.webp "シャドー広場のメルヘンマーケット。とんがり屋根の屋台が並ぶ通路と来場者（2022年撮影）")
+![シャドー広場のメルヘンマーケット。星形の灯りに照らされたクリスマス飾りの屋台（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022.webp "シャドー広場のメルヘンマーケット。星形の灯りに照らされたクリスマス飾りの屋台（2022年撮影）")
 :::
 
 **子ども連れ・甘いもの・買い物の合間｜滞在目安：45〜60分**
@@ -199,7 +202,10 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ⑤ ケーボーゲンのマーケット（Kö-Bogen-Markt）：街の建築と手仕事、子どもの体験 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.2276,6.7834)
 
+:::market-venue-gallery
 ![ケーボーゲンマーケットで灯りに包まれた二階建てのグリュートゥルムヒェン](/assets/images/events/duesseldorf-koebogen-real-20261206.webp "⑤ ケーボーゲンマーケットのグリュートゥルムヒェン（GlühTürmchen）。灯りをまとった二階建ての屋台（撮影年不明）。")
+![ケーボーゲンの市場の木造屋台「Düsseltreff」。トナカイの飾りの下で来場者が休憩している（2024年撮影）](/assets/images/events/duesseldorf-venue-5-koebogen-duesseltreff-2024.webp "ケーボーゲンの市場の木造屋台「Düsseltreff」。トナカイの飾りの下で来場者が休憩している（2024年撮影）")
+:::
 
 **子ども連れ・贈り物・街の建築｜滞在目安：45〜75分**
 

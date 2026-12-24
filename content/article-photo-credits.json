@@ -18531,6 +18531,84 @@
         "/assets/images/events/berlin-venue-1-gendarmenmarkt-dining-tent-2016.webp",
         "/assets/images/events/berlin-venue-1-gendarmenmarkt-dining-tent-2016-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Ostasiatische_Kunst_K%C3%B6ln_-_Aachener_Weiher_und_Plastik-1959.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-exterior.webp",
+        "/assets/images/events/cologne-mok-exterior-768w.webp",
+        "/assets/images/events/cologne-mok-exterior-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_ostasiatische_Kunst_-_Aachener_Weiher_%280489-93%29.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-pond.webp",
+        "/assets/images/events/cologne-mok-pond-768w.webp",
+        "/assets/images/events/cologne-mok-pond-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Museum_f%C3%BCr_Ostasiatische_Kunst_03012015_Bodhisattva_assis_1.jpg",
+      "author": "Vassil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-bodhisattva.webp",
+        "/assets/images/events/cologne-mok-bodhisattva-768w.webp",
+        "/assets/images/events/cologne-mok-bodhisattva-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Museum_f%C3%BCr_Ostasiatische_Kunst_%4Borean_celadon_02.jpg",
+      "author": "Vassil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-celadon.webp",
+        "/assets/images/events/cologne-mok-celadon-768w.webp",
+        "/assets/images/events/cologne-mok-celadon-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%4Boreanischer_Hochzeitskasten_20221022_MOK.jpg",
+      "author": "Enyavar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-lacquer.webp",
+        "/assets/images/events/cologne-mok-lacquer-768w.webp",
+        "/assets/images/events/cologne-mok-lacquer-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dragon_and_the_Buddhist_triad_blessing_a_child_%28cropped%29.jpg",
+      "author": "Arnoldius",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-scroll.webp",
+        "/assets/images/events/cologne-mok-scroll-768w.webp",
+        "/assets/images/events/cologne-mok-scroll-480w.webp"
+      ]
     }
   ]
 }

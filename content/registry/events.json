@@ -724,19 +724,19 @@
     "title": "ケルン東アジア美術館2026｜日本・中国・韓国を比べて見る",
     "slug": "cologne-east-asian-art-museum-2026",
     "image_url": "/assets/img/events/cologne-east-asian-art-museum-2026.webp",
-    "image": "/assets/img/events/cologne-east-asian-art-museum-2026.webp",
-    "image_alt": "東アジアの陶磁器や漆芸を展示する静かな美術館を見学する来館者",
+    "image": "/assets/images/events/cologne-mok-exterior.webp",
+    "image_alt": "アーヘナー池の水面とケルン東アジア美術館のレンガ造りの外観、秋の木々",
     "image_caption": "AI生成の編集イメージ。実際の美術館内装・展示作品・来館者を撮影または複製したものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "芸術・文化",
-    "summary": "ケルン東アジア美術館の2026年展示を、日本美術だけ切り離さず、中国・韓国との共通点と違い、宗教・素材・現代作家の対話から紹介。作品を比較して見る視点を解説します。",
+    "summary": "ケルン東アジア美術館の開館時間・入館料・年末年始の休館日と、日本・中国・韓国の美術を比べる鑑賞プラン。所蔵品と建物の実写真、2026〜27年の展覧会情報を紹介します。",
     "url": "/germany/ja/events/cologne-east-asian-art-museum-2026/",
     "markdown_path": "/content/events/cologne-east-asian-art-museum-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
     "tags": [
       "ケルン",
       "日本美術",
@@ -757,6 +757,10 @@
     "official_url": "https://museum-fuer-ostasiatische-kunst.de/Exhibitions",
     "official_sources": [
       {
+        "title": "東アジア美術館の歴史と建築（2026年12月23日確認）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/Museum"
+      },
+      {
         "title": "ケルン東アジア美術館 展覧会一覧",
         "url": "https://museum-fuer-ostasiatische-kunst.de/Exhibitions"
       },
@@ -767,6 +771,22 @@
       {
         "title": "East Asia in Motion",
         "url": "https://museum-fuer-ostasiatische-kunst.de/East-Asia-in-Motion"
+      },
+      {
+        "title": "漆芸展（Layers and Cuts）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/Layers-and-Cuts"
+      },
+      {
+        "title": "馬の年を祝う展覧会（Celebrating the Lunar Year of the Horse）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/Celebrating-the-Lunar-Year-of-the-Horse"
+      },
+      {
+        "title": "生きる像（Living Images）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/Living-Images"
+      },
+      {
+        "title": "99の器、一つの宇宙（終了済み）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/99-Bowls-One-Cosmos"
       },
       {
         "title": "Gods, spirits and demons 日本常設展示",
@@ -781,8 +801,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-10-20"
+      "last_reviewed_at": "2026-12-23",
+      "next_review_due": "2027-01-15"
     }
   },
   {
@@ -7529,7 +7549,7 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "city": "ケルン",
     "location": "クロートヴィヒ広場、市中心部、各地区（行事ごとに異なる）",
     "event_date": "2026-11-11 開幕／2027-01-30 幽霊の行列／2027-02-04〜2027-02-10 街頭カーニバルから灰の水曜日まで",
@@ -7693,7 +7713,7 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "city": "デュッセルドルフ",
     "location": "市庁舎前のマルクト広場、旧市街、ケーニヒスアレー、市中心部の行列ルートなど",
     "event_date": "2026-11-11 ホッペディッツの目覚め／2027-02-04〜2027-02-10 街頭カーニバル",
@@ -10403,7 +10423,7 @@
       "NRW",
       "年間カレンダー"
     ],
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "duesseldorf-carnival-2026-27-guide",
       "japan-day-duesseldorf",

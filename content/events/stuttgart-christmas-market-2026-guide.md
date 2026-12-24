@@ -161,6 +161,7 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ![シュロス広場周辺に出た大観覧車のイルミネーション（2024年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-large-ferris-wheel-20261223.webp "シュロス広場周辺に出た大観覧車のイルミネーション（2024年撮影）")
 ![シュロス広場のクリスマス催事で光る馬の装飾とツリー（2024年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-golden-horse-20261223.webp "シュロス広場のクリスマス催事で光る馬の装飾とツリー（2024年撮影）")
 ![シュロス広場の雪と青い照明。奥に観覧車とクリスマスピラミッドが見える（2022年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-snow-lights-20261224.webp "シュロス広場の雪と青い照明。奥に観覧車とクリスマスピラミッドが見える（2022年撮影）")
+![シュロス広場のクリスマスピラミッド。電飾の羽根が輝く木造屋台の前に来場者が集まる（2025年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-pyramid-stall-2025.webp "シュロス広場のクリスマスピラミッド。電飾の羽根が輝く木造屋台の前に来場者が集まる（2025年撮影）")
 :::
 
 **子ども連れ・広場の夜景・買い物と組み合わせる人｜滞在目安：45〜90分**

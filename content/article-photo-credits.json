@@ -690,6 +690,32 @@
       ]
     },
     {
+      "source_name": "Unsplash",
+      "source_title": "Crowded street with historic building and market stalls",
+      "source_url": "https://unsplash.com/photos/crowded-street-with-historic-building-and-market-stalls-yUkt8zmgHxY",
+      "author": "Oyut Jargalsaikhan",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024.webp",
+        "/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Unsplash",
+      "source_title": "Stuttgart christmas market with illuminated windmill tower at night",
+      "source_url": "https://unsplash.com/photos/stuttgart-christmas-market-with-illuminated-windmill-tower-at-night-477n9OJWQqc",
+      "author": "Anvit Priyam",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-pyramid-stall-2025.webp",
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-pyramid-stall-2025-480w.webp"
+      ]
+    },
+    {
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_-_Flickr_-_HeinzDS.jpg",
       "author": "Heinz Bunse",
@@ -8866,6 +8892,20 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Regattabahn_am_F%C3%BChlinger_See_in_K%C3%B6ln%2C_Deutschland_%2848331288861%29.jpg",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "captured_at": "2019-06-30",
+      "files": [
+        "/assets/images/living/nrw-fuehlinger-regatta-water-2019.webp",
+        "/assets/images/living/nrw-fuehlinger-regatta-water-2019-480w.webp",
+        "/assets/images/living/nrw-fuehlinger-regatta-water-2019-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%BChlinger_See,_Naturschutzgebiet_in_K%C3%B6ln.jpg",
       "author": "Sandra W.",
       "license": "CC BY-SA 4.0",
@@ -10369,6 +10409,20 @@
         "/assets/images/living/berlin-reichstag-wall-december-1989-480w.webp"
       ],
       "source_title": "Mauer hinter Reichstag"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Hauptbahnhof_mit_Weihnachtsbeleuchtung%2C_Ausgang_Europaplatz_%282023%29.jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "captured_at": "2023-12-02",
+      "files": [
+        "/assets/images/living/berlin-hbf-europaplatz-december-2023.webp",
+        "/assets/images/living/berlin-hbf-europaplatz-december-2023-480w.webp",
+        "/assets/images/living/berlin-hbf-europaplatz-december-2023-768w.webp"
+      ]
     },
     {
       "source_name": "Wikimedia Commons",
@@ -17589,6 +17643,45 @@
         "/assets/images/events/duesseldorf-venue-1-burgplatz-red-wheel-20261223-480w.webp"
       ],
       "source_title": "Ferris Wheel and Weihnachtsmarkt at Burgplatz, Düsseldorf, Deutschland"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Düsseldorf, Weihnachtsmarkt 2023 (03).JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Weihnachtsmarkt_2023_(03).JPG",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-4-maerchen-sheepskin-stall-2023.webp",
+        "/assets/images/events/duesseldorf-venue-4-maerchen-sheepskin-stall-2023-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Unsplash",
+      "source_title": "A group of people standing around a christmas market",
+      "source_url": "https://unsplash.com/photos/a-group-of-people-standing-around-a-christmas-market-d4iop8FaZgg",
+      "author": "Kai Damm-Jonas",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-4-maerchen-lit-drink-stalls-2021.webp",
+        "/assets/images/events/duesseldorf-venue-4-maerchen-lit-drink-stalls-2021-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Unsplash",
+      "source_title": "A crowd of people standing around a christmas market",
+      "source_url": "https://unsplash.com/photos/a-crowd-of-people-standing-around-a-christmas-market-EhJJ34GJJkk",
+      "author": "Kai Damm-Jonas",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-4-maerchen-carousel-at-dusk-2021.webp",
+        "/assets/images/events/duesseldorf-venue-4-maerchen-carousel-at-dusk-2021-480w.webp"
+      ]
     },
     {
       "source_name": "Weihnachtsmarkt am Schadowplatz, Düsseldorf, Deutschland (Flickr)",

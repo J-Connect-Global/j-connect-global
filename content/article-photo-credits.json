@@ -10065,6 +10065,20 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bremen_Schnoor_3.jpg",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/living/bremen-schnoor-cobbled-lane-2024.webp",
+        "/assets/images/living/bremen-schnoor-cobbled-lane-2024-768w.webp",
+        "/assets/images/living/bremen-schnoor-cobbled-lane-2024-480w.webp"
+      ],
+      "source_title": "Bremen Schnoor 3"
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Schnoor_Teest%C3%BCbchen_Caf%C3%A9_Hinter_der_Holzpforte_4_in_Bremen_(2026).jpg",
       "author": "JoachimKohler-HB",
       "license": "CC BY-SA 4.0",

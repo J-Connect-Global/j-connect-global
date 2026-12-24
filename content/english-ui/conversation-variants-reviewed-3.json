@@ -194,5 +194,35 @@
         "Thank you, you too."
       ]
     }
+  ],
+  "shopping-phrases--量り売りで少し多くてもいいか聞かれたら": [
+    {
+      "source_sha256": "87b476e8a5f9045cec9457b9ca82a8742f619c143cac05ef607d56ba1fa26db6",
+      "title": "Asking for a specific thickness and number of slices",
+      "turns": [
+        "I’d like four slices of this cheese.",
+        "How thick would you like the slices?",
+        "Very thin, please.",
+        "Is this all right?",
+        "A little thicker, please.",
+        "Like this one?",
+        "Yes, just like that. Thanks!",
+        "I’ll wrap up the four slices for you."
+      ]
+    },
+    {
+      "source_sha256": "753cda3896beff1c8b7a2680fb7ff7e0ce9e4ff8bb3d35d8e58d7f9a669d2c32",
+      "title": "Splitting an order into two packets",
+      "turns": [
+        "300 grams of Gouda, please.",
+        "In one piece or sliced?",
+        "Sliced. Could you split that into two packets?",
+        "300 grams each?",
+        "No, 300 grams in total.",
+        "So two packets of 150 grams?",
+        "Exactly, thank you.",
+        "Here are the two packets."
+      ]
+    }
   ]
 }

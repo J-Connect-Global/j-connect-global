@@ -17716,6 +17716,76 @@
         "/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223.webp",
         "/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gro%C3%9F_St._Martin%2C_Fischmarkt%2C_Rheingarten%2C_K%C3%B6ln-0394.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2021-02-03",
+      "files": [
+        "/assets/images/living/cologne-fischmarkt-aerial-2021.webp",
+        "/assets/images/living/cologne-fischmarkt-aerial-2021-480w.webp",
+        "/assets/images/living/cologne-fischmarkt-aerial-2021-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Strasbourg%2C_France%2C_Ponts_Couverts_seen_from_Barrage_Vauban.jpg",
+      "author": "Elizaveta Butryn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2015-07-12",
+      "files": [
+        "/assets/images/living/strasbourg-ponts-couverts-vauban-2015.webp",
+        "/assets/images/living/strasbourg-ponts-couverts-vauban-2015-480w.webp",
+        "/assets/images/living/strasbourg-ponts-couverts-vauban-2015-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tramway_de_Strasbourg_-_Homme_de_Fer.jpg",
+      "author": "Amaury Belle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2022-04-02",
+      "files": [
+        "/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp",
+        "/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022-480w.webp",
+        "/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amsterdam%2C_old_city%3B_picture_of_crossing_of_canals_Prinsengracht_and_Reguliersgracht_-_free_photo_Fons_Heijnsbroek%2C_2022-01.jpg",
+      "author": "Fons Heijnsbroek",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "captured_at": "2022-01-03",
+      "files": [
+        "/assets/images/living/amsterdam-prinsengracht-winter-2022.webp",
+        "/assets/images/living/amsterdam-prinsengracht-winter-2022-480w.webp",
+        "/assets/images/living/amsterdam-prinsengracht-winter-2022-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canal_at_night_with_bicycles%2C_Amsterdam_-_June_2024.jpg",
+      "author": "Tetiana Stepanets",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2024-06-13",
+      "files": [
+        "/assets/images/living/amsterdam-canal-bicycles-night-2024.webp",
+        "/assets/images/living/amsterdam-canal-bicycles-night-2024-480w.webp",
+        "/assets/images/living/amsterdam-canal-bicycles-night-2024-768w.webp"
+      ]
     }
   ]
 }

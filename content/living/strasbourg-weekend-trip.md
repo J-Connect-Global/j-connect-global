@@ -8,9 +8,9 @@ summary: "ストラスブールを、大聖堂、川の産業、フランスと�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-07-19"
-next_review: "2026-09-15"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/strasbourg-weekend-trip/"
 related_articles: ["aachen-day-trip", "amsterdam-weekend-trip", "cologne-city-guide"]
 official_sources:
@@ -32,7 +32,10 @@ official_sources:
     url: "https://www.batorama.com/en/informations/access-and-contact"
   - title: "Visit Strasbourg：天文時計の見学案内（2026年12月15日確認）"
     url: "https://www.visitstrasbourg.fr/en/things-to-see-and-do/visiting/places-to-visit/other-places-to-visit/f223007613_the-astronomical-clock-strasbourg/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "ヴォーバン堰から見たイル川とポン・クヴェール。三つの塔を目印にプティット・フランスへ歩けます。2015年7月撮影。"
+image: "/assets/images/living/strasbourg-ponts-couverts-vauban-2015.webp"
+image_alt: "ヴォーバン堰から見たストラスブールの屋根付き橋とイル川"
+image_credit: "Elizaveta Butryn / Wikimedia Commons / CC BY-SA 4.0"
 ---
 
 # ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる
@@ -54,6 +57,14 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 **天文時計を見たい場合**
 
 観光局の公式案内では、正午前の有料見学に入口と入場時間の指定があります。日曜・祝日やクリスマスマーケット期間は映像上映がないため、必ず訪問日の案内を確認してください。川沿いの観光だけでも初日の旅程は成立します。
+
+### 12月24日と25日以降で夕方の行程を分ける
+
+2026年12月24日はクリスマスマーケットの最終日で、屋台は18時に閉まります。買い物をする日は、昼間のヴォーバン堰から大聖堂へ向かった後、夕方早めに広場へ。12月25日以降は、日があるうちに川と橋を歩き、夕方はクレベール広場の大ツリーを見に行くと、屋台の営業時間に頼らず回れます。大ツリーの点灯は2027年1月3日までです。
+
+クリスマスイブと祝日は、食事と帰りのトラムを先に確認すると安心です。オム・ド・フェールへ戻る場合も、混雑時の運行情報をCTSで見て、宿までの徒歩ルートを一つ控えておきましょう。
+
+[ストラスブール市のクリスマス公式FAQ](https://noel.strasbourg.eu/foire-aux-questions) · [トラム・バスの運行情報](https://www.cts-strasbourg.eu/fr/)（12月24日確認）
 
 ## 川が職人の街をつくった
 
@@ -107,7 +118,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 路面電車で歴史地区をつなぐ
 
-![ストラスブールの低床路面電車から降り、旧市街と新市街を歩く週末旅行者](/assets/images/living/strasbourg-tram-arrival-editorial-v1.webp "路面電車は中世の島、十九世紀の新市街、現代の国境地域を日常的につなぐ。AI生成の編集イメージ。実際の現地写真ではありません。")
+![夜のオム・ド・フェール電停で、交差する線路と円形の屋根](/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp "旧市街のトラム乗換地点、オム・ド・フェール。円い屋根の周りに乗り場があるので、案内板には行き先も表示されているか確かめましょう。2022年4月撮影。")
 
 ストラスブールの路面電車は、中心部の自動車交通を減らし、公共空間を歩行者へ戻す都市政策と結び付いています。路線の一部はライン川を越えてドイツ側へ続き、かつて争われた国境を日常の通勤・買物で越えられます。
 

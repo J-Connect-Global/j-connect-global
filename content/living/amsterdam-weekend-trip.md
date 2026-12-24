@@ -2,16 +2,16 @@
 id: "T009"
 title: "アムステルダム週末旅行｜運河都市の成り立ちと市民文化を歩く"
 slug: "amsterdam-weekend-trip"
-image_alt: "アムステルダム週末旅行の記事イメージ"
+image_alt: "冬のアムステルダムでプリンセン運河とレギュリールス運河が交わる橋"
 category: "観光"
 tags: ["アムステルダム", "週末旅行", "オランダ", "OVpay", "美術館"]
 summary: "アムステルダムを、運河、商業、市民の住まい、美術、自転車文化から読み解く1泊2日ガイド。定番を並べるのではなく、水と暮らす都市の個性を味わいます。"
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-07-19"
-next_review: "2026-10-01"
+next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/amsterdam-weekend-trip/"
 related_articles: ["berlin-weekend-trip", "strasbourg-weekend-trip", "cologne-city-guide"]
 official_sources:
@@ -29,7 +29,9 @@ official_sources:
     url: "https://www.rijksmuseum.nl/en/tickets/articles"
   - title: "I amsterdam：自転車利用"
     url: "https://www.iamsterdam.com/en/travel-stay/getting-around/cycling-in-amsterdam"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "プリンセン運河とレギュリールス運河が交わる場所。水面に沿うれんがの橋と家の幅を見比べてみましょう。2022年1月撮影。"
+image: "/assets/images/living/amsterdam-prinsengracht-winter-2022.webp"
+image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
 ---
 
 # アムステルダム週末旅行｜運河都市の成り立ちと市民文化を歩く
@@ -60,6 +62,14 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 荷物が多い日は中央駅や宿を起点にし、石畳・階段・橋の通行を考えて徒歩区間を短くしましょう。雨の場合は、予約済み美術館とカフェを軸にし、運河散策は短い区間に絞ると過ごしやすくなります。
 
+
+### 冬の夜は運河の光、12月31日は帰りの交通から
+
+アムステルダム・ライト・フェスティバルは2027年1月17日まで。通常は16時30分〜23時、12月31日は21時に消灯します。徒歩ルートは約4.5kmで出発点は自由です。夕食前の短い散歩なら、主催者が出発候補に挙げるAmstel 1から一部だけ歩き、滞在に余裕のある日は区間を延ばせます。
+
+12月31日のGVBのトラム・バス・地下鉄は通常運行が20時まで。中心部の外に泊まる日は、光の散歩を16時30分から始め、20時より前に宿側へ戻る便を決めましょう。元日1時30分ごろから一部の夜間バスと地下鉄52・54系統が動きますが、54系統はAmstel駅に停まりません。中央駅構内の通り抜けも20時に閉まるため、駅を横切るなら歩行者・自転車用のCuyperspassageを確認してください。
+
+[ライト・フェスティバルの公式日程](https://amsterdamlightfestival.com/en/dates-hours) · [GVBの年末年始運行](https://www.gvb.nl/feestdagen)（12月24日確認）
 
 ## 水を制御してつくった商業都市
 
@@ -102,7 +112,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 自転車は名物ではなく都市の仕組み
 
-![アムステルダムの運河沿いで、自転車と歩行者がそれぞれの空間を行き交う様子](/assets/images/living/amsterdam-bike-lane-crossing-editorial-v1.webp "自転車は観光の小道具ではなく、通勤、通学、買物を支える日常の交通です。AI生成の編集イメージ。実際の現地写真ではありません。")
+![夜のアムステルダムで運河の手すりに並ぶ自転車と対岸の街灯](/assets/images/living/amsterdam-canal-bicycles-night-2024.webp "運河沿いの手すりに停められた自転車。写真を撮るときも駐輪スペースや通り道をふさがない場所を選びましょう。2024年6月撮影。")
 
 アムステルダムの自転車の多さは、単なる国民性ではなく、道路空間を自動車中心から組み替えてきた政策と市民運動の結果です。自転車専用の信号、立体的な駐輪施設、鉄道との接続を見ると、移動手段が都市の暮らし方を変えることが分かります。
 

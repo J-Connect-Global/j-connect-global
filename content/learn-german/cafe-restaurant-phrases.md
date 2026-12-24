@@ -7,8 +7,8 @@ summary: "ドイツのカフェで何と言えばよい？注文、店内か持�
 status: "published"
 published: true
 published_at: "2026-11-28"
-updated_at: "2026-11-30"
-last_verified: "2026-11-28"
+updated_at: "2026-12-23"
+last_verified: "2026-12-23"
 next_review: "2027-05-28"
 tags: ["カフェ", "レストラン", "注文", "会計", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/cafe-restaurant-phrases/"
@@ -17,17 +17,15 @@ image_alt: "ドイツの街角の明るいカフェで楽しむカプチーノ�
 image_caption: "画像：J-Connect編集部。ドイツのカフェ文化を描いたAI生成の編集イメージ。実在の人物や店舗、商品を撮影したものではありません。"
 image_credit: "AI-generated editorial image / J-Connect Global"
 related_articles: ["shopping-phrases", "travel-german-phrases", "telephone-phrases"]
-official_sources: [{"title":"Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年11月28日確認）","url":"https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf"}]
+official_sources: [{"title":"Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年12月23日確認）","url":"https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf"}]
 image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
 ---
 
 # カフェ・レストランで使うドイツ語｜注文・聞き返し・別会計のフレーズ
 
-コーヒーを頼む言葉は覚えたのに、店員の返事で止まってしまう。そんなときのために、注文する一言だけでなく、「店内ですか」「お会計は一緒ですか」と聞かれた後の返し方までまとめました。ドイツ語を学び始めた人や、旅行・渡独直後の人が、注文から会計までを短い文で練習できるA1〜A2向けのガイドです。
+「Hier oder zum Mitnehmen?」と聞かれたら、店内なら「Hier, bitte.」、持ち帰りなら「Zum Mitnehmen, bitte.」。食べ物にも飲み物にも使えます。A1〜A2の方は、まずお店で自分が聞かれそうな質問を一つ選んで、声に出して答えてみてください。
 
 ## まずはこの3つで始める
-
-長い文を暗記するより、「頼む」「聞き返す」「会計する」を一つずつ覚えると使いやすくなります。注文では、商品名をメニューで指しながら話しても構いません。
 
 | したいこと | ドイツ語 | 日本語 |
 | --- | --- | --- |
@@ -35,23 +33,11 @@ image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
 | もう一度聞く | Könnten Sie das bitte wiederholen? | もう一度言っていただけますか。 |
 | 会計をお願いする | Ich würde gern bezahlen. | お会計をお願いします。 |
 
-:::article-info
-**カフェで使う3つの一言**
-
-- **1　注文する** — Ich hätte gern einen Kaffee, bitte. ／ コーヒーを1杯お願いします。
-- **2　聞き返す** — Könnten Sie das bitte wiederholen? ／ もう一度言っていただけますか。
-- **3　会計する** — Ich würde gern bezahlen. ／ お会計をお願いします。
-
-編集部整理（学習用） / 2026-11-28
-
-J-Connect編集部作成。会話の順序を示す学習用図解です。下の各節でも同じ表現を確認できます。
-:::
-
-以下の文例・会話・金額は、編集部が作成した架空の学習例です。店舗での実録や、実際のメニュー価格ではありません。注文・支払いの方法は店によって異なるので、文例で確認してください。
+会話と金額は編集部が作った練習例です。実際の店では、注文する場所や使える支払い方法を先に確認しましょう。
 
 ## 注文の前に：席とメニューを確認する
 
-カウンターで注文するのか、席で待つのかが分からなければ、先に聞くと落ち着いて話せます。店の形式を決めつけず、一つだけ質問しましょう。
+席に着いたものの、注文を取りに来るのか分からない。カウンターで店員に声をかけるときは、次の表の「注文場所を確認」の一言から始めてみましょう。
 
 | 場面 | 自分が言う文 | 日本語 |
 | --- | --- | --- |
@@ -59,6 +45,8 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 | 2人で入る | Gibt es einen freien Tisch für zwei Personen? | 2人で座れる空席はありますか。 |
 | 注文場所を確認 | Bestelle ich hier an der Theke? | ここ、カウンターで注文するのでしょうか。 |
 | メニューが欲しい | Könnten Sie mir bitte die Speisekarte bringen? | メニューを持ってきていただけますか。 |
+
+「Bestelle ich hier an der Theke?」への返事が「Ja, genau.」なら、そのままカウンターで注文します。「Wir kommen an den Tisch.」なら「テーブルに伺います」という意味なので、席で待ちましょう。
 
 **まだ決めていないとき**は、`Wir brauchen noch einen Moment, bitte.`（もう少し時間をください）で大丈夫です。`wir`は「私たち」。1人なら`Ich brauche noch einen Moment, bitte.`に替えます。
 
@@ -72,24 +60,27 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 | ケーキを1切れ | Für mich ein Stück Apfelkuchen, bitte. | 私にはアップルケーキを1切れお願いします。 |
 | 炭酸なしの水 | Ein stilles Wasser, bitte. | 炭酸なしの水をお願いします。 |
 | 持ち帰り | Zum Mitnehmen, bitte. | 持ち帰りでお願いします。 |
-| 店内で | Zum Hiertrinken, bitte. | ここで飲みます。 |
+| 店内で（飲食共通） | Hier, bitte. | 店内でお願いします。 |
+| 店内で飲むときの別の言い方 | Zum Hiertrinken, bitte. | ここで飲みます。 |
 | 砂糖なし | Ohne Zucker, bitte. | 砂糖なしでお願いします。 |
 | 注文を終える | Das wäre alles, danke. | 以上です、ありがとうございます。 |
-
-`ein stilles Wasser`だけでは容器・量・料金までは決まりません。必要なら`Welche Größen haben Sie?`（どのサイズがありますか）や`Wie viel kostet das?`（いくらですか）と確認します。
-
-![カップに入ったコーヒーとデザートの一例](/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp "カップに入ったコーヒーとデザートの一例（2023年撮影）（撮影：J-Connect編集部）")
 
 ### 相手から聞かれたら
 
 | 店員の質問 | 日本語 | 返答例 |
 | --- | --- | --- |
-| Hier oder zum Mitnehmen? | 店内ですか、持ち帰りですか。 | Zum Mitnehmen, bitte.（持ち帰りでお願いします） |
+| Hier oder zum Mitnehmen? | 店内ですか、持ち帰りですか。 | Hier, bitte.（店内）／ Zum Mitnehmen, bitte.（持ち帰り） |
 | Möchten Sie noch etwas dazu? | ほかにも何かいかがですか。 | Nein, danke. Das wäre alles.（いいえ、以上です） |
 | Mit oder ohne Milch? | ミルクありですか、なしですか。 | Ohne Milch, bitte.（ミルクなしでお願いします） |
 | Klein oder groß? | 小さい方ですか、大きい方ですか。 | Die kleine Größe, bitte.（小さいサイズでお願いします） |
 
-## 会話例1：カウンターで注文する
+「Klein oder groß?」のように二つの選択肢が聞こえたら、どちらか一方を繰り返せば伝わります。「Klein, bitte.」だけでも小さい方を選べます。
+
+`ein stilles Wasser`だけでは容器・量・料金までは決まりません。必要なら`Welche Größen haben Sie?`（どのサイズがありますか）や`Wie viel kostet das?`（いくらですか）と確認します。
+
+![カップに入ったコーヒーとデザートの一例](/assets/images/learn-german/coffee-dessert-example-editorial-photo.webp "カップに入ったコーヒーとデザートの一例（2023年撮影）（撮影：J-Connect編集部）")
+
+### 会話例1：カウンターで注文する
 
 | 話す人 | ドイツ語 | 日本語 |
 | --- | --- | --- |
@@ -101,13 +92,13 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 | 客 | Ja, ich bleibe hier. Kann ich mit Karte bezahlen? | はい、ここでいただきます。カードで払えますか。 |
 | 店員 | Ja, das geht. | はい、大丈夫です。 |
 
-この例ではカード払いができますが、すべての店で使えるという意味ではありません。利用したい支払い方法がある場合は、注文前に確認する文としても使えます。
+この例ではカードが使えます。支払い方法が気になるときは、注文の前に「Kann ich mit Karte bezahlen?」と聞いておきましょう。「Leider nur bar.」と返ってきたら「すみません、現金のみです」という意味です。
 
 ![コーヒーとチョコレートケーキの組み合わせの一例](/assets/images/learn-german/coffee-chocolate-cake-example-editorial-photo.webp "コーヒーとチョコレートケーキの組み合わせの一例（2026年撮影）（撮影：J-Connect編集部）")
 
 ## 聞き取れない・注文が違うとき
 
-聞き取れなかったときは、答えを推測してうなずくより、分からなかった部分を聞き直しましょう。全部を言い直してもらう代わりに、「持ち帰りかどうかですか」と内容を絞って確認することもできます。
+聞こえたのが「mitnehmen」だけなら、「持ち帰りかどうかですか」と聞き返せます。質問がまったく分からなければ、まず一度言い直してもらいましょう。
 
 | 状況 | ドイツ語 | 日本語 |
 | --- | --- | --- |
@@ -117,7 +108,18 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 | 品物が違う | Entschuldigung, ich hatte einen Tee bestellt, keinen Kaffee. | すみません、注文したのは紅茶で、コーヒーではありません。 |
 | 注文の追加 | Könnte ich noch ein Glas Wasser bekommen? | お水をもう1杯いただけますか。 |
 
-`Entschuldigung`（すみません）から始め、何を頼んだかを具体的に伝えると、相手も確認しやすくなります。追加の水についても、無料かどうかや提供方法をこの文だけで決めつけないでください。
+### 聞き違いを直すときは、数と品名を一緒に
+
+紅茶は店内で飲み、ケーキは1切れだけ持ち帰りたい場面です。店員が2切れと復唱しました。まず数を直し、次にどちらを包んでほしいか伝えます。
+
+| 役 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 店員 | Also, einen Tee und zwei Stück Apfelkuchen? | では、紅茶1杯とアップルケーキ2切れですね。 |
+| 客 | Nur ein Stück Apfelkuchen, bitte. | アップルケーキは1切れだけお願いします。 |
+| 店員 | Alles zum Mitnehmen? | 全部お持ち帰りですか。 |
+| 客 | Den Tee trinke ich hier. Den Kuchen hätte ich gern zum Mitnehmen. | 紅茶はここで飲みます。ケーキは持ち帰りでお願いします。 |
+
+もしテーブルにコーヒーが届いたら、上の表の「Ich hatte einen Tee bestellt …」で注文を伝え、「Könnte ich bitte stattdessen den Tee bekommen?」（代わりに紅茶をいただけますか）と続けます。
 
 ## 会計する：一緒か、別々かを伝える
 
@@ -125,7 +127,7 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 
 | したいこと | ドイツ語 | 日本語 |
 | --- | --- | --- |
-| 会計を呼ぶ | Wir würden gern bezahlen. | 私たちの会計をお願いします。 |
+| 2人以上で会計を頼む | Wir würden gern bezahlen. | 私たちの会計をお願いします。 |
 | まとめて払う | Alles zusammen, bitte. | 全部まとめてお願いします。 |
 | 会計を分けたい | Könnten wir bitte getrennt bezahlen? | 別々に払えますか。 |
 | 自分の注文を伝える | Ich hatte den Tee und den Kuchen. | 私は紅茶とケーキをいただきました。 |
@@ -133,7 +135,7 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 | カード払いを確認 | Kann ich mit Karte bezahlen? | カードで払えますか。 |
 | レシートが必要 | Könnte ich bitte einen Kassenbon bekommen? | レシートをいただけますか。 |
 
-別会計にしたいときは、支払いを始める前に希望を伝えます。対応できる方法は店に確認し、自分が頼んだ品物を言えるようにしておきましょう。
+別会計を頼むときは、支払う前に「Getrennt, bitte.」と伝えます。「Was hatten Sie?」（何を召し上がりましたか）と聞かれたら、「Ich hatte …」の後に自分の分だけを挙げます。
 
 ### 会話例2：2人で別々に払う
 
@@ -144,9 +146,40 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 | 客 | Getrennt, bitte. Ich hatte den Tee und den Apfelkuchen. | 別々でお願いします。私は紅茶とアップルケーキです。 |
 | 店員 | Für Sie sind es sieben Euro zwanzig. | お客様の分は7ユーロ20セントです。 |
 | 客 | Kann ich mit Karte bezahlen? | カードで払えますか。 |
-| 店員 | Ja. Und was hatten Sie? | はい。もうお一方は何を召し上がりましたか。 |
+| 店員 | Ja. Und was hatten Sie? | はい。そちらのお客様は何を召し上がりましたか。 |
 
-金額の`sieben Euro zwanzig`は`7,20 €`の読み方の例です。実際の請求はメニュー・注文内容と照合してください。チップの割合や支払いの習慣はこの記事では扱わず、ここでは希望の支払い方法を確認する会話に絞っています。
+### 明細を見て、2人分を分けてみる
+
+会話例2の基本の会話に合わせた架空の明細です。紅茶を頼んだのが客A、コーヒーを頼んだのが客Bです。
+
+| 支払う人 | 品名 | 数量 × 単価 |
+| --- | --- | --- |
+| 客A | 紅茶（Tee） | 1 × 3,00 € |
+| 客A | アップルケーキ（Apfelkuchen） | 1 × 4,20 € |
+| 客B | コーヒー（Kaffee） | 1 × 3,50 € |
+| 客B | チョコレートケーキ（Schokoladenkuchen） | 1 × 5,00 € |
+
+:::article-info
+客Aは 3,00 € ＋ 4,20 € ＝ 7,20 €。耳で聞くと「sieben Euro zwanzig」です。
+
+客Bは 3,50 € ＋ 5,00 € ＝ 8,50 €。「acht Euro fünfzig」と聞こえます。
+
+合計は 15,70 €。半分ずつなら1人 7,85 € です。均等に払いたいときは「Könnten wir den Betrag halbieren?」（合計を半分ずつにできますか）と聞いてみましょう。
+:::
+
+### 客Bの番で「12ユーロです」と言われたら
+
+今度は客Bが自分で答えます。コーヒーが2杯と記載されていたら、支払う前に数を確かめましょう。
+
+| 役 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 店員 | Und was hatten Sie? | そちらのお客様は何を召し上がりましたか。 |
+| 客B | Ich hatte einen Kaffee und ein Stück Schokoladenkuchen. | コーヒー1杯とチョコレートケーキ1切れです。 |
+| 店員 | Das macht zwölf Euro. | 12ユーロです。 |
+| 客B | Entschuldigung, hier steht zweimal Kaffee. Ich hatte nur einen. Könnten Sie das bitte prüfen? | すみません、ここにコーヒーが2杯とあります。私は1杯だけです。確認していただけますか。 |
+| 店員 | Sie haben recht. Das sind dann acht Euro fünfzig. | おっしゃる通りです。では8ユーロ50セントです。 |
+
+12,00 € と 8,50 € の差は 3,50 €。ちょうどコーヒー1杯分です。金額を聞き取れなければ「Acht Euro fünfzig?」と聞き返し、明細と照らし合わせます。
 
 ## 文法はここだけ：なぜ「einen Kaffee」？
 
@@ -163,13 +196,15 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 
 ## 3分の練習：自分の注文に替えてみる
 
-これは編集部が提案する練習時間の目安です。習得に必要な時間を保証するものではありません。
+1問に約1分。まず自分で声に出し、次に各問を開いて答えの例と比べます。2周目は飲み物や数量を替えてみましょう。
 
-1. **1分目：** 好きな飲み物を決め、`Ich hätte gern …, bitte.`を声に出す。
-2. **2分目：** `Hier oder zum Mitnehmen?`に答え、続けて聞き返しの文を言う。
-3. **3分目：** `Zusammen oder getrennt?`に答え、自分が頼んだ2品を説明する。
+:::questions
+1．コーヒーを店内で。店員に「Zum Mitnehmen oder hier?」と聞かれたら？~Hier, bitte.~「店内でお願いします」。選択肢の順番が逆でも、聞こえた「hier」をそのまま使えます。
+2．紅茶を2杯頼んだのに「Einen Tee?」と復唱されたら？~Zwei Tassen Tee, bitte.~「紅茶を2杯お願いします」。数を強調し、2杯を表す「zwei Tassen」に続けて品名を伝えます。
+3．客Bとして「Zusammen oder getrennt?」に答え、自分の2品と金額を言えますか。~Getrennt, bitte. Ich hatte den Kaffee und den Schokoladenkuchen. Macht das acht Euro fünfzig?~「別々でお願いします。私はコーヒーとチョコレートケーキです。8ユーロ50セントですか」。合計の半分とは違う金額です。
+:::
 
-最後に、空欄を埋めてください。答えは直後にあるので、先に自分で言ってみましょう。
+### 仕上げに、空欄のある文を声に出す
 
 | 問題 | 空欄 |
 | --- | --- |
@@ -177,20 +212,11 @@ J-Connect編集部作成。会話の順序を示す学習用図解です。下�
 | 持ち帰りでお願いします。 | Zum ___, bitte. |
 | 別々に払えますか。 | Könnten wir bitte ___ bezahlen? |
 
-**答え：** `einen`／`Mitnehmen`／`getrennt`。上の会話例は、客と店員の役を交代して読むと、質問を聞く練習にもなります。
+:::questions
+穴埋め3問の答えを確認する~einen · Mitnehmen · getrennt~「der Tee」は注文の文で「einen Tee」に。「zum」の後の「Mitnehmen」は名詞として使うので、大文字で始まります。「getrennt」は別々に、という意味です。
+:::
 
-## よくあるつまずき
-
-- **自分の一言だけ覚えてしまう：** 注文文の後に来る「サイズ」「店内か持ち帰りか」も一緒に練習する。
-- **`getrennt`だけで割り勘の方法まで決まると思う：** 希望を伝えた後、自分の注文や分け方を確認する。
-- **分からないまま`Ja`と答える：** `Könnten Sie das bitte wiederholen?`で聞き直す。
-- **文例の条件を実際の店に当てはめる：** カード・別会計の対応、価格、注文場所はその店で確かめる。
-
-## 公式教材・確認日
-
-- [Deutsche Welle：Deutschtrainer 54「Im Restaurant」語彙・表現（英語対訳、PDF）](https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf)（2026年11月28日確認）。注文、会計、まとめ払い・別払いの基本表現を確認できます。
-
-このページの会話・和訳・練習問題は編集部の独自例です。公式教材の全文転載や同機関の監修を受けた教材ではありません。
+末尾の参考教材「Deutschtrainer 54」で、メニューを頼む表現と会計をお願いする表現を探してみてください。その二つの間に自分の好きな料理の注文を挟めば、レストランでの一連のやり取りを練習できます。別会計の会話と明細は編集部のオリジナルです。
 
 ## 次に練習するなら
 

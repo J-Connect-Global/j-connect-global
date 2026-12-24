@@ -9385,7 +9385,7 @@
       "NRW",
       "冬景色"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "nrw-nature-relax-guide",
       "rhine-river-relax-guide",
@@ -9429,8 +9429,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-23",
-      "next_review_due": "2026-12-30"
+      "last_reviewed_at": "2026-12-15",
+      "next_review_due": "2026-12-23"
     },
     "published": true,
     "title": "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン",
@@ -9438,7 +9438,7 @@
     "summary": "ブリュールの遊園地、ミュンスターの動物園、ハンブルクのミニチュア・ワンダーランドを日別に比較。年末年始の家族料金、駐車場、休日の交通、雨の日の代案から日帰り・1泊・2泊の予定を立てられます。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-new-year-family-trips/",
     "tags": [
       "年末年始",
@@ -9446,7 +9446,7 @@
       "冬休み",
       "元日"
     ],
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-15",
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-family-trip",
@@ -9513,22 +9513,6 @@
       {
         "title": "www.miniatur-wunderland.de｜クヌッフィンゲンの街と消防車",
         "url": "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen"
-      },
-      {
-        "title": "www.phantasialand.de｜冬の子ども向け設備",
-        "url": "https://www.phantasialand.de/de/themenpark/wintertraum/kindertraum/"
-      },
-      {
-        "title": "www.phantasialand.de｜チケットとベビーカーの規定",
-        "url": "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/"
-      },
-      {
-        "title": "www.allwetterzoo.de｜家族連れとバリアフリー",
-        "url": "https://www.allwetterzoo.de/de/zoo-erleben/familienausflug-in-nrw/"
-      },
-      {
-        "title": "www.miniatur-wunderland.de｜子ども向けサービス",
-        "url": "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/service/"
       }
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",

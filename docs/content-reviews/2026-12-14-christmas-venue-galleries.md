@@ -1,5 +1,16 @@
 # クリスマスマーケット会場ギャラリーの素材確認
 
+## 2026年12月24日の追加調査・ベルリンのジャンダルメンマルクト
+
+①ジャンダルメンマルクトの開催写真を4枚追加。代表1枚と追加8枚になった。入口の電飾と夜の人出、会場のツリー、木造の料理屋台、飲食テント内の席を日英で案内する。2006年の撮影日は画像のEXIF、2012・2014年の場所は原典の座標、2016年の会場と撮影日は作者の説明と原典メタデータを照合した。撮影年・作者・再掲載条件は写真ごとに表示。縦横比を保って縮小・WebP変換し、CC BY-SA 2.0の写真は同じ条件で掲載する。
+
+| 写真 | 撮影日 | 作者 | 利用条件 |
+| --- | --- | --- | --- |
+| [入口と来場者](https://commons.wikimedia.org/wiki/File:Christmas_Gendarmenmarkt,_Berlin_2006.jpg) | 2006年12月21日 | Clouha | CC BY 3.0 |
+| [会場のツリー](https://commons.wikimedia.org/wiki/File:Weihnachtsbaum_2012_Gendarmenmarkt_-_panoramio.jpg) | 2012年12月17日 | Jan Gumpinger | CC BY 3.0 |
+| [木造の屋台](https://commons.wikimedia.org/wiki/File:Berlin_Gendarmenmarkt_(16157376506).jpg) | 2014年12月26日 | Jorge Franganillo | CC BY 2.0 |
+| [飲食テント内](https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin_02.jpg) | 2016年11月22日 | Sergey Galyonkin | CC BY-SA 2.0 |
+
 ## 2026年12月24日の追加調査・ケーボーゲンとウィンター・ヴィレッジ
 
 デュッセルドルフの2会場に1枚ずつ、Kürschnerの開催写真を追加した。写真はCC0。両言語に撮影年・作者・原典・利用条件を表示し、縦横比を保って縮小・WebP変換した。

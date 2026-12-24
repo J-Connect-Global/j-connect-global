@@ -18482,6 +18482,58 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_title": "Christmas Gendarmenmarkt, Berlin 2006.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_Gendarmenmarkt,_Berlin_2006.jpg",
+      "author": "Clouha",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-historic-market-arch-2006.webp",
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-historic-market-arch-2006-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Weihnachtsbaum 2012 Gendarmenmarkt - panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsbaum_2012_Gendarmenmarkt_-_panoramio.jpg",
+      "author": "Jan Gumpinger",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-illuminated-tree-2012.webp",
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-illuminated-tree-2012-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Berlin Gendarmenmarkt (16157376506).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Gendarmenmarkt_(16157376506).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-hot-food-stall-2014.webp",
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-hot-food-stall-2014-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "2016-11-22 Christmas market on Gendarmenmarkt, Berlin 02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin_02.jpg",
+      "author": "Sergey Galyonkin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 2.0で掲載。",
+      "files": [
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-dining-tent-2016.webp",
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-dining-tent-2016-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Winterland_Phantasialand.jpg",
       "author": "Iscream icecream",
       "license": "CC0 1.0",

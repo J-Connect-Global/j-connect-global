@@ -145,6 +145,8 @@ image_credit: "Corradox"
 :::market-venue-gallery
 ![青い夕空の下のアーヘン市庁舎とクリスマスマーケットの飾り](/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp "① 市庁舎前広場。過去のクリスマスマーケットの夕景（撮影：J-Connect編集部）")
 ![夜の市庁舎とクリスマスツリー、屋台が集まるマルクト広場](/assets/images/events/aachen-markt-night-rich-20261206.webp "マルクト広場のクリスマスツリーと市庁舎北側。2025年12月18日撮影。")
+![マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）](/assets/images/events/aachen-venue-1-markt-gingerbread-entrance-20261223.webp "マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）")
+![マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）](/assets/images/events/aachen-venue-1-markt-stall-roofs-20261223.webp "マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）")
 :::
 
 **市庁舎の正面と屋台の灯りを一緒に楽しむ｜立ち寄り目安20〜40分**
@@ -166,6 +168,10 @@ image_credit: "Corradox"
 ![アーヘン大聖堂と屋台を望むカッチュホーフのクリスマスマーケット](/assets/images/events/aachen-katschhof-real-20261206.webp "② カッチュホーフ。大聖堂と市庁舎の間に屋台が集まります（2026年撮影）。")
 ![大聖堂の屋根から見下ろす、灯りに包まれたカッチュホーフの屋台と市庁舎](/assets/images/events/aachen-katschhof-panorama-rich-20261206.webp "大聖堂の屋根から望むカッチュホーフと市庁舎。2013年12月1日のクリスマスマーケット。")
 ![アーヘンのカッチュホーフに並ぶ木工品の屋台（2010年撮影）](/assets/images/events/aachen-market-gallery-04.webp "アーヘンのカッチュホーフに並ぶ木工品の屋台（2010年撮影）")
+![昼のカッチュホーフ。市庁舎を奥に、屋根を飾った屋台の間を来場者が歩く（2021年撮影）](/assets/images/events/aachen-venue-2-katschhof-daytime-20261223.webp "昼のカッチュホーフ。市庁舎を奥に、屋根を飾った屋台の間を来場者が歩く（2021年撮影）")
+![カッチュホーフから市庁舎を望む夜景。屋根飾りが通路を照らす（2026年撮影）](/assets/images/events/aachen-venue-2-katschhof-toward-town-hall-20261223.webp "カッチュホーフから市庁舎を望む夜景。屋根飾りが通路を照らす（2026年撮影）")
+![カッチュホーフの屋台に下がるガラスのクリスマス飾り（2009年撮影）](/assets/images/events/aachen-venue-2-katschhof-glass-ornaments-20261223.webp "カッチュホーフの屋台に下がるガラスのクリスマス飾り（2009年撮影）")
+![カッチュホーフの大きなプリンテン人形と奥の市庁舎（2013年撮影）](/assets/images/events/aachen-venue-2-katschhof-printen-figure-20261223.webp "カッチュホーフの大きなプリンテン人形と奥の市庁舎（2013年撮影）")
 :::
 
 **大聖堂と市庁舎、二つの景色を往復する｜立ち寄り目安30〜45分**
@@ -185,11 +191,14 @@ image_credit: "Corradox"
 
 ### ③ ミュンスター広場（Münsterplatz） [Google マップ](https://www.google.com/maps/search/?api=1&query=50.77448,6.08406)
 
+:::market-venue-gallery
+![クリスマスの灯りがともるミュンスター広場を大聖堂の屋根から見下ろした縦写真](/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp "大聖堂の屋根から見たミュンスター広場とハルトマン通り。2013年12月1日、クリスマスの灯りがともる夕景。 拡大すると写真全体を表示します。")
+![ミュンスター広場へ入るハルトマン通り側の木造パンチ屋台（2021年撮影）](/assets/images/events/aachen-venue-3-muensterplatz-hartmann-stall-20261223.webp "ミュンスター広場へ入るハルトマン通り側の木造パンチ屋台（2021年撮影）")
+:::
+
 **大聖堂のすぐそばで、屋台と小さな路地を楽しむ｜立ち寄り目安15〜30分**
 
 中央駅やエリーゼンブルンネンの方向から来ると、旧市街の散策の入口にしやすい広場です。①のように建物の正面を大きく眺める景色に対して、ここでは大聖堂の壁面や周囲の家並みが近く感じられます。まず屋台の位置をつかみ、広場の外周も歩いてみると、建築の大きさと細い通りの対比が楽しめます。
-
-![クリスマスの灯りがともるミュンスター広場を大聖堂の屋根から見下ろした縦写真](/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp "大聖堂の屋根から見たミュンスター広場とハルトマン通り。2013年12月1日、クリスマスの灯りがともる夕景。 拡大すると写真全体を表示します。")
 
 大聖堂は、丸みのある八角堂だけでできているわけではありません。東側に伸びるゴシック様式の聖歌隊席は1414年に完成しました。石の壁の存在感と、高い窓を多く使う部分の軽やかさを見比べると、数世紀かけて建物が育ったことが分かります。屋台を手前に入れる写真と、窓や石組みを近くから見る写真を分けると、見どころを記録しやすくなります。
 

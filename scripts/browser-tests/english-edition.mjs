@@ -578,6 +578,11 @@ test('a shared English article opens in a fresh browser and switches back to the
 });
 
 test('English Home preserves original public cards and the mobile menu stays within the viewport', async ({ page }) => {
+  // Test the generated detail URL against posts present at build time.
+  // A later post has a different URL until the next publication.
+  await page.route(url => url.searchParams.get('action') === 'getPosts', route => route.fulfill({
+    json:{ok:true,items:activeCommunityPosts},headers:{'access-control-allow-origin':'*'}
+  }));
   await page.goto('/germany/en/');
   await page.getByRole('button', { name: 'Decline' }).click();
   for (const section of ['#homeJobsMini', '#homeJobsCards']) {
@@ -605,6 +610,23 @@ test('English Home preserves original public cards and the mobile menu stays wit
   await page.locator('.category-dropdown').getByRole('link', {name:'About J-Connect'}).click();
   await expect(page).toHaveURL(url => url.pathname === '/germany/en/about/');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('English Home links a new post by ID before its detail page is generated', async ({page})=>{
+  const id='post_home-live-only';
+  const fresh={...activeCommunityPosts[0],id,post_id:id,detail_url:undefined,
+    title:'同期前の新しい投稿', published_at:'2099-01-01T12:00:00Z',
+    created_at:'2099-01-01T12:00:00Z', updated_at:'2099-01-01T12:00:00Z'};
+  await page.route(url=>url.searchParams.get('action')==='getPosts',route=>route.fulfill({
+    json:{ok:true,items:[fresh,...activeCommunityPosts]},headers:{'access-control-allow-origin':'*'}
+  }));
+  await page.goto('/germany/en/');
+  for(const area of ['#homeCommunityMini','#homeCommunityCards']){
+    const card=page.locator(area+' a[data-post-id="'+id+'"]');
+    await expect(card.locator('strong')).toHaveText(fresh.title);
+    await expect(card.locator('img')).toHaveAttribute('alt','Image for '+fresh.title);
+    await expect(card).toHaveAttribute('href',/\/germany\/en\/community\/\?id=post_home-live-only$/);
+  }
 });
 
 test.describe('English homepage Community dates in another time zone', () => {

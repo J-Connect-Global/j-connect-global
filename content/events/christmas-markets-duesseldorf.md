@@ -125,6 +125,9 @@ image_credit: "Düsseldorf Tourismus"
 ![ブルク広場に連なる屋台と城塔、夕暮れの観覧車（2014年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-stalls-and-tower-20261222.webp "ブルク広場に連なる屋台と城塔、夕暮れの観覧車（2014年撮影）")
 ![ブルク広場の観覧車のゴンドラと電飾の近景（2014年撮影）](/assets/images/events/duesseldorf-venue-1-wheel-gondola-detail-20261222.webp "ブルク広場の観覧車のゴンドラと電飾の近景（2014年撮影）")
 ![ブルク広場に点灯した観覧車と足元のクリスマス装飾（2025年撮影）](/assets/images/events/duesseldorf-venue-1-wheel-and-christmas-village-20261222.webp "ブルク広場に点灯した観覧車と足元のクリスマス装飾（2025年撮影）")
+![ブルク広場で観覧車の前に連なる屋台と来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-front-stalls-20261223.webp "ブルク広場で観覧車の前に連なる屋台と来場者（2022年撮影）")
+![夕方のブルク広場。赤く光る観覧車の足元で屋台を巡る来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-wheel-and-visitors-20261223.webp "夕方のブルク広場。赤く光る観覧車の足元で屋台を巡る来場者（2022年撮影）")
+![広場の外から見たブルク広場の赤い観覧車の全景（2022年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-red-wheel-20261223.webp "広場の外から見たブルク広場の赤い観覧車の全景（2022年撮影）")
 :::
 
 高さ55mの観覧車は、ライン川と旧市街を一緒に見渡せる体験です。閉鎖型で暖房のあるゴンドラに乗り、通常の1回は約10〜12分。日中の街並みと夜の灯りで見え方が変わるので、②を歩く時間に合わせて選べます。
@@ -149,6 +152,7 @@ image_credit: "Düsseldorf Tourismus"
 ![川沿いのガラス張りの屋台に並ぶ冬の衣類（2025年撮影）](/assets/images/events/duesseldorf-venue-2-glass-stall-display-20261222.webp "川沿いのガラス張りの屋台に並ぶ冬の衣類（2025年撮影）")
 ![ロンカリの川沿い市場の入口から見える屋台と青い観覧車（2025年撮影）](/assets/images/events/duesseldorf-venue-2-promenade-at-night-20261222.webp "ロンカリの川沿い市場の入口から見える屋台と青い観覧車（2025年撮影）")
 ![ロンカリの会場にあるガラス張りのウール製品の屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-2-wool-stall-20261222.webp "ロンカリの会場にあるガラス張りのウール製品の屋台（2026年撮影）")
+![開設初年のロンカリの川沿いマーケット。モミの木に囲まれた入口と木造屋台（2024年撮影）](/assets/images/events/duesseldorf-venue-2-roncalli-first-season-20261223.webp "開設初年のロンカリの川沿いマーケット。モミの木に囲まれた入口と木造屋台（2024年撮影）")
 :::
 
 **初めて・デート・食事｜滞在目安：45〜75分**
@@ -178,7 +182,12 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ④ メルヘンマーケット（Märchen-Markt）：お話と甘い香りを楽しむ広場 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22633,6.78037)
 
+:::market-venue-gallery
 ![シャドー広場のメルヘンマーケットに並ぶ白い屋台と回転木馬](/assets/images/events/duesseldorf-maerchen-real-20261206.webp "④ シャドー広場のメルヘンマーケット。白い屋台と回転木馬（撮影年不明）。")
+![シャドー広場のメルヘンマーケット。星とおとぎ話の切り絵を飾ったナッツ屋台（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-roasted-nut-stall-20261223.webp "シャドー広場のメルヘンマーケット。星とおとぎ話の切り絵を飾ったナッツ屋台（2022年撮影）")
+![シャドー広場のメルヘンマーケット。電飾で縁取られた屋台の前を行き交う人々（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-evening-square-20261223.webp "シャドー広場のメルヘンマーケット。電飾で縁取られた屋台の前を行き交う人々（2022年撮影）")
+![シャドー広場のメルヘンマーケット。とんがり屋根の屋台が並ぶ通路と来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-busy-stall-lane-20261223.webp "シャドー広場のメルヘンマーケット。とんがり屋根の屋台が並ぶ通路と来場者（2022年撮影）")
+:::
 
 **子ども連れ・甘いもの・買い物の合間｜滞在目安：45〜60分**
 
@@ -205,6 +214,7 @@ image_credit: "Düsseldorf Tourismus"
 :::market-venue-gallery
 ![シャドー通りに並ぶ青いクリスマス屋台と歩行空間、回転木馬、周囲の建物](/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp "⑥ シャドー通りのマーケット。青い屋台が続く通りと回転木馬、周囲の建物（撮影年不明）。")
 ![シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-6-toy-stall-on-schadowstrasse-20261222.webp "シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）")
+![シャドー通りのマーケットで人形劇を待つ観客とカスペルの舞台（2022年撮影）](/assets/images/events/duesseldorf-venue-6-schadow-puppet-theatre-20261223.webp "シャドー通りのマーケットで人形劇を待つ観客とカスペルの舞台（2022年撮影）")
 :::
 
 **ショッピング・お土産・短時間の散策｜滞在目安：30〜45分**
@@ -345,16 +355,16 @@ image_credit: "Düsseldorf Tourismus"
 | --- | --- | --- | --- |
 | 12月24日 | 11:00–15:00 | 休業 | 休業 |
 | 12月25日 | 休業 | 13:00–19:00 | 13:00–18:00（スケートのみ） |
-| 12月26日 | 14時開場。②⑦は20時、③〜⑥は21時まで | 13:00–19:00 | 13:00–18:00 |
+| 12月26日 | 14時開場。②⑦は20時、③〜⑥は21時まで | 13:00–19:00 | 13:00開場（終了時刻は公式で当日確認） |
 | 12月27〜30日 | 各会場の通常営業時間 | 11:00–20:00 | 11:00–21:00 |
 | 12月31日 | 終了 | 11:00–19:00 | 11:00–18:00 |
-| 2027年1月1日 | 終了 | 13:00–19:00 | 13:00–18:00 |
+| 2027年1月1日 | 終了 | 13:00–19:00 | 13:00–19:00 |
 | 1月2日 | 終了 | 11:00–21:00 | 11:00–21:00 |
 | 1月3日 | 終了 | 11:00–20:00（最終日） | 11:00–20:00 |
 | 1月4〜10日 | 終了 | 終了 | 日〜木11:00–20:00、金・土11:00–21:00 |
 :::
 
-観覧車・スケートとも11月22日は休業です。12月25日はKö on Iceの飲食やアイスシュトックまで営業するという意味ではありません。現地の運行状況と帰りの交通も確認し、[NRWのクリスマス・年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)も参考にしてください。
+12月25日はKö on Iceの滑走のみ営業予定です。元日はスケートリンクと飲食スタンドが13:00–19:00、Füchschen-Almは休業です。26日の滑走終了時刻は施設の当日案内を確認してください。観覧車の運行状況と帰りの交通も確認し、[NRWのクリスマス・年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)も参考にしてください。
 
 ## よくある質問（FAQ）
 

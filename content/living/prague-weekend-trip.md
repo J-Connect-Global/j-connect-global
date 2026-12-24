@@ -8,9 +8,9 @@ summary: "プラハを、王都、宗教改革、多民族社会、国民文化�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2027-03-15"
+updated_at: "2026-12-24"
+last_verified: "2026-12-24"
+next_review: "2027-01-07"
 canonical_url: "/germany/ja/living/prague-weekend-trip/"
 related_articles: ["krakow-weekend-trip","warsaw-weekend-trip","munich-weekend-trip"]
 official_sources:
@@ -28,12 +28,24 @@ official_sources:
     url: "https://www.hrad.cz/en/prague-castle-for-visitors"
   - title: "Prague Castle - Current closures"
     url: "https://www.hrad.cz/en/prague-castle-for-visitors/current-closures"
+  - title: "Prague Castle - Holiday opening hours 2026/27"
+    url: "https://www.hrad.cz/en/prague-castle-for-visitors/current-closures/limited-opening-hours-in-st.-vitus-cathedral-in-december-2026-and-january-2027-13924"
+  - title: "Prague City Tourism - Old Town Hall hours and admission"
+    url: "https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/"
+  - title: "Jewish Museum in Prague - Opening hours"
+    url: "https://www.jewishmuseum.cz/en/info/visit/opening-hours/"
+  - title: "Jewish Museum in Prague - Admission"
+    url: "https://www.jewishmuseum.cz/en/info/visit/admission/"
+  - title: "Prague Integrated Transport - City fares"
+    url: "https://pid.cz/en/tickets-and-fare/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
 # プラハ1泊2日｜王都の建築と市民文化をヴルタヴァ川沿いに歩く
 
 プラハは、ヴルタヴァ川をはさんで、旧市街とプラハ城が向かい合う街です。この記事では、旧市街からカレル橋を渡り、プラハ城とマラー・ストラナ地区へ進む1泊2日のルートを紹介します。王都の時代から二十世紀まで、建物が語る歴史を順に見ていきます。
+
+![川向こうからプラハ城と赤い屋根の旧市街を望む](/assets/images/living/prague-castle-city-panorama-editorial-photo.webp "ヴルタヴァ川の向こうに広がるプラハ城周辺（2013年撮影）（撮影：J-Connect編集部）")
 
 ## 位置関係と基本ルート
 
@@ -46,11 +58,19 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 時間帯 | 歩く範囲 | ここで一つ選ぶ | 疲れたときの短縮案 |
 |---|---|---|---|
 | 1日目・午後 | 旧市街広場→旧市街 | 天文時計の塔か歴史展示 | 広場と路地を一周して川へ |
-| 1日目・夕方 | カレル橋→川辺 | 橋を渡るか岸から夕景を見る | 混雑時は一本隣の橋から眺める |
+| 1日目・夕方 | カレル橋→川辺 | 橋を渡るか岸から夕景を見る | 混雑時はマーネス橋から城を眺める |
 | 2日目・午前 | 路面電車→プラハ城 | **城内施設は一つを主目的に** | 城の外部空間と眺望を中心にする |
-| 2日目・午後 | 城→マラー・ストラナ | 庭園か街路散歩 | 上りを避け、丘から下るだけにする |
+| 2日目・午後 | 城→マラー・ストラナ | 広場からカンパ島へ散歩 | 上りを避け、丘から下るだけにする |
 
 城は国家行事、宗教行事、工事で一部閉鎖されることがあります。前日に公式の「Current closures」を確認し、当日は大きな荷物を持ち込まない計画にします。上りを減らすなら公式案内どおりトラム22番で Pražský hrad 停留所へ行き、城からマラー・ストラナへ下る順番が分かりやすいです。
+
+### 2026年12月24日・25日と2027年1月1日の回り方
+
+12月24日はプラハ城管理局の施設が休館。聖ヴィート大聖堂のみ、聖堂参事会の運営で9:00〜12:00に開きます。午後は旧市庁舎の塔（15:00閉館）を先に見て、カレル橋へ。塔に間に合わない場合も、旧市街広場から天文時計の外観を見られます。
+
+12月25日の大聖堂は13:00〜15:30（最終入場15:10）。12月26日と1月1日は12:30〜17:00（最終16:40）です。12月31日は9:00〜15:00（最終14:40）なので、城を午前に回します。旧市庁舎の塔は12月25日・1月1日とも11:00開館です。
+
+ヨゼフォフのユダヤ博物館群は土曜とユダヤ教の祝日が休館です。土曜は旧市庁舎と川岸を組み合わせ、博物館は日曜へ。12月24日の博物館運営施設は9:00〜14:00、1月1日は11:00〜16:30。旧新シナゴーグは別運営のため、訪問前に個別の時間も確認します。
 
 ## 旧市街広場は多民族都市の中心
 
@@ -78,13 +98,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 すべての有料区域を回るより、大聖堂、旧王宮、修道院など関心を一つ決めます。建物間の広場や眺望からは、城が丘の上で市民都市を見下ろす配置も理解できます。
 
-![川向こうからプラハ城と赤い屋根の旧市街を望む](/assets/images/living/prague-castle-city-panorama-editorial-photo.webp "ヴルタヴァ川の向こうに広がるプラハ城周辺（2013年撮影）（撮影：J-Connect編集部）")
-
 ![聖ヴィート大聖堂の彫刻のある正面とバラ窓](/assets/images/living/prague-st-vitus-cathedral-editorial-photo.webp "プラハ城内の聖ヴィート大聖堂（撮影：J-Connect編集部）")
 
 ## マラー・ストラナで城下の生活を見る
-
-![プラハのマラー・ストラナ地区で、坂道、住宅、路面電車がつくる城下の日常を歩く旅行者](/assets/images/living/prague-mala-strana-tram-editorial-v1.webp "丘上の権力の建築から、麓の商店、住宅、庭園へ視点を移す。AI生成の編集イメージ。実際の現地写真ではありません。")
 
 城の麓にあるマラー・ストラナ地区には、貴族の館、教会、庭園、職人の家が坂道に沿って並びます。大使館や観光施設が増えた現在も、城を支えた生活地区の縮尺が残ります。
 
@@ -109,6 +125,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 **確認手順**：城内施設またはユダヤ博物館群のどちらかを主な有料見学に選び、公式サイトで開館日、対象施設、入場口を確認します。複合券の範囲を名称だけで判断しません。
 
 **確認手順**：当日朝に交通事業者の運行と券の有効化方法を確認し、坂や石畳の負担に応じて路面電車を使います。ドイツ側の駅で乗換を尋ねる表現は[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#駅でホーム-乗換-遅延を確認する)から準備できます。
+
+2026年12月確認の市内交通の大人運賃は、30分券がPID Lítačkaアプリ36 CZK・紙39 CZK、90分券が46・50 CZK、24時間券が140・150 CZK。旧市街を歩き、城へ片道だけトラムを使うなら、まず短時間券を検討します。
+
+旧市庁舎の塔の一般券は350 CZK。ユダヤ博物館の一般券は600 CZKで、全施設を回るなら公式の目安は2〜3時間です。塔と博物館を同じ午後に詰め込まず、どちらかを主目的にするとカレル橋と川岸を歩く時間が取れます。
 
 別の中欧の王都を歩きたい人は、[クラクフ週末旅行](/germany/ja/living/krakow-weekend-trip/)も参考になります。
 

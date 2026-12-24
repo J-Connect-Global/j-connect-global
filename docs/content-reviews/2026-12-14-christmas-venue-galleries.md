@@ -153,6 +153,16 @@
 
 [メルヘン](https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorfer-maerchen-markt)・[ケーボーゲン](https://www.nrw-tourismus.de/events/weihnachtsmarkt-duesseldorf-koe-bogen-markt)・[ウィンター・ヴィレッジ](https://www.nrw-tourismus.de/events/weihnachtsmarkt-winter-village)では、候補の撮影年を公開ページと配布画像から確認できなかった。シャドー通りの写真は[背景に写る店舗の公式所在地](https://www.hunkemoller.com/stores/duesseldorf/schadowstrasse-5658)を照合。ノイスは後続の[#855](https://github.com/J-Connect-Global/j-connect-global/pull/855)で5会場・代表写真込み13枚になった。
 
+## 2026年12月24日の追加調査・ハンブルクのサンタ・パウリ
+
+③サンタ・パウリに、C.Suthornが2018年11月26日の開場時刻前後にシュピールブーデン広場で撮影した屋台、入口、舞台、電飾の5枚を追加した。代表写真1枚と追加8枚になった。現地が分かる店並みや照明、市を歩く人々を選んだ。閉じた屋台の背面、工事用の柵、同じ角度の通路写真は選外。原典の指定に従い、拡大画面の出典から作者・CC BY-SA 4.0・原画像に移動できる。縮小・WebP変換後も同ライセンスで掲載する。
+
+| 都市・会場 | 代表 | 追加 | 8枚まで |
+| --- | ---: | ---: | ---: |
+| ハンブルク ③ サンタ・パウリ | 1 | 8 | 0 |
+
+[撮影日と作者指定のクレジット](https://commons.wikimedia.org/wiki/File:Santa_Pauli_2018_27.jpg)・[2018年の会場と曜日別の開場時刻](https://nic.hamburg/weihnachtsmarkt/)
+
 ## 2026年12月14日時点の記録
 
 2026年12月14日時点の11都市・全61会場。日英は同じ写真を使用し、代替テキストと出典ラベルを各言語で表示する。「追加」は代表写真を除いた枚数。

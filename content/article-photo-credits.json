@@ -3,6 +3,32 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neanderkirche,_Portal_Bolkerstra%C3%9Fe,_D%C3%BCsseldorf-Altstadt.jpg",
+      "author": "Jula2812",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019-768w.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Neanderkirche_n_SO.jpg",
+      "author": "Beckstet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010-768w.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Die_St._Petri_Kirche_%2C_St._Peter%27s_Church_Hamburg_1.jpg",
       "author": "Делфина",
       "license": "CC BY-SA 4.0",
@@ -18426,6 +18452,32 @@
       "files": [
         "/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022.webp",
         "/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Alpaka Love, Weihnachtsmarkt Düsseldorf, November 2026.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alpaka_Love,_Weihnachtsmarkt_D%C3%BCsseldorf,_November_2026.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-5-koebogen-alpaca-stall-2026.webp",
+        "/assets/images/events/duesseldorf-venue-5-koebogen-alpaca-stall-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Peruanische Kartoffeltache mit Rinderhackfüllung, Weihnachtsmarkt Königsallee, Düsseldorf, Dezember 2025.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peruanische_Kartoffeltache_mit_Rinderhackf%C3%BCllung,_Weihnachtsmarkt_K%C3%B6nigsallee,_D%C3%BCsseldorf,_Dezember_2025.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-7-winter-village-peruvian-food-stall-2025.webp",
+        "/assets/images/events/duesseldorf-venue-7-winter-village-peruvian-food-stall-2025-480w.webp"
       ]
     }
   ]

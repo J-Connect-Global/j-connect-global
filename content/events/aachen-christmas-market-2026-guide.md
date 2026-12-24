@@ -147,6 +147,8 @@ image_credit: "Corradox"
 ![夜の市庁舎とクリスマスツリー、屋台が集まるマルクト広場](/assets/images/events/aachen-markt-night-rich-20261206.webp "マルクト広場のクリスマスツリーと市庁舎北側。2025年12月18日撮影。")
 ![マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）](/assets/images/events/aachen-venue-1-markt-gingerbread-entrance-20261223.webp "マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）")
 ![マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）](/assets/images/events/aachen-venue-1-markt-stall-roofs-20261223.webp "マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）")
+![雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）](/assets/images/events/aachen-venue-1-markt-snowfall-2017.webp "雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）")
+![マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）](/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024.webp "マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）")
 :::
 
 **市庁舎の正面と屋台の灯りを一緒に楽しむ｜立ち寄り目安20〜40分**
@@ -172,6 +174,9 @@ image_credit: "Corradox"
 ![カッチュホーフから市庁舎を望む夜景。屋根飾りが通路を照らす（2026年撮影）](/assets/images/events/aachen-venue-2-katschhof-toward-town-hall-20261223.webp "カッチュホーフから市庁舎を望む夜景。屋根飾りが通路を照らす（2026年撮影）")
 ![カッチュホーフの屋台に下がるガラスのクリスマス飾り（2009年撮影）](/assets/images/events/aachen-venue-2-katschhof-glass-ornaments-20261223.webp "カッチュホーフの屋台に下がるガラスのクリスマス飾り（2009年撮影）")
 ![カッチュホーフの大きなプリンテン人形と奥の市庁舎（2013年撮影）](/assets/images/events/aachen-venue-2-katschhof-printen-figure-20261223.webp "カッチュホーフの大きなプリンテン人形と奥の市庁舎（2013年撮影）")
+![大聖堂を背にしたカッチュホーフの昼。飾りを付けた屋台の間を来場者が歩く（2021年撮影）](/assets/images/events/aachen-venue-2-katschhof-cathedral-lane-2021.webp "大聖堂を背にしたカッチュホーフの昼。飾りを付けた屋台の間を来場者が歩く（2021年撮影）")
+![カッチュホーフの夜。市庁舎の南面の前に人形の電飾と飾りを付けた柵（2010年撮影）](/assets/images/events/aachen-venue-2-katschhof-town-hall-lights-2010.webp "カッチュホーフの夜。市庁舎の南面の前に人形の電飾と飾りを付けた柵（2010年撮影）")
+![大聖堂回廊のそばに並ぶ白い屋根の屋台。カッチュホーフ南西側の開催風景（2009年撮影）](/assets/images/events/aachen-venue-2-katschhof-cloister-stalls-2009.webp "大聖堂回廊のそばに並ぶ白い屋根の屋台。カッチュホーフ南西側の開催風景（2009年撮影）")
 :::
 
 **大聖堂と市庁舎、二つの景色を往復する｜立ち寄り目安30〜45分**

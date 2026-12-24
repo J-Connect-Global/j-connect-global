@@ -97,7 +97,7 @@ export async function publishPwa(siteDir) {
         `<link rel="manifest" href="${base}app.webmanifest">`,
         `<link rel="apple-touch-icon" href="${icon}favicon.png">`,
         `<link rel="stylesheet" href="/assets/css/jc-pwa.css${entry === "index.html" ? "?v=20261224-compact-home" : ""}">`,
-        `<script src="/assets/js/jc-pwa.js${entry === "index.html" ? "?v=20261224-compact-home" : ""}" defer></script>`
+        `<script src="/assets/js/${entry === "index.html" ? "jc-pwa-home.js?v=20261224-compact-home" : "jc-pwa.js"}" defer></script>`
       ].join("\n  ");
       if (!html.includes("</head>")) throw new Error("Missing PWA entry point head: " + file);
       const header = /<header class="(?:home-intro|jcr-my-header)[^"]*">[\s\S]*?<\/header>/;

@@ -129,6 +129,11 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 ![ミュンヘンのマリエン広場で新市庁舎の前に並ぶ屋台と買い物客（2024年撮影）](/assets/images/events/munich-market-gallery-21.webp "ミュンヘンのマリエン広場で新市庁舎の前に並ぶ屋台と買い物客（2024年撮影）")
 ![聖ペーター教会から見下ろしたミュンヘンのマリエン広場のクリスマスマーケット（2013年撮影）](/assets/images/events/munich-market-gallery-22.webp "聖ペーター教会から見下ろしたミュンヘンのマリエン広場のクリスマスマーケット（2013年撮影）")
 ![夕暮れのマリエン広場で、新市庁舎の足元に並ぶ屋台とツリー（2009年撮影）](/assets/images/events/munich-venue-1-marienplatz-blue-hour-20261224.webp "夕暮れのマリエン広場で、新市庁舎の足元に並ぶ屋台とツリー（2009年撮影）")
+![雪が舞うマリエン広場で、新市庁舎の前の屋台通りを歩く来場者（2022年撮影）](/assets/images/events/munich-venue-1-marienplatz-snowy-crowd-2022.webp "雪が舞うマリエン広場で、新市庁舎の前の屋台通りを歩く来場者（2022年撮影）")
+![夜のマリエン広場で、光をまとった大きなツリーと周囲に並ぶ屋台（2010年撮影）](/assets/images/events/munich-venue-1-marienplatz-tree-and-stall-lights-2010.webp "夜のマリエン広場で、光をまとった大きなツリーと周囲に並ぶ屋台（2010年撮影）")
+![マリエン広場のクリスマスマーケット。飾りを並べた屋台の前に買い物客が集まる（1973年撮影）](/assets/images/events/munich-venue-1-marienplatz-archive-market-crowd-1973.webp "マリエン広場のクリスマスマーケット。飾りを並べた屋台の前に買い物客が集まる（1973年撮影）")
+![マリエン広場で、吊るされたクリスマス飾りの下から屋台をのぞき込む来場者（1973年撮影）](/assets/images/events/munich-venue-1-marienplatz-archive-ornament-stall-1973.webp "マリエン広場で、吊るされたクリスマス飾りの下から屋台をのぞき込む来場者（1973年撮影）")
+![聖ペーター教会から見たマリエン広場。雪をかぶった屋台と新市庁舎のツリーが見える（2010年撮影）](/assets/images/events/munich-venue-1-marienplatz-snow-covered-rooftops-2010.webp "聖ペーター教会から見たマリエン広場。雪をかぶった屋台と新市庁舎のツリーが見える（2010年撮影）")
 :::
 
 新市庁舎を背景に、クリスマス飾りや木のおもちゃ、ガラス工芸、蜜ろう製品が並ぶ中心会場。起源は14世紀にさかのぼり、現在のマリエン広場で開かれるようになったのは1972年です。2026年は周辺を含め138の屋台が参加します。初めての人は、昼に工芸品を見て、夕暮れにツリーの明かりを楽しむと雰囲気の違いが分かります。[市の会場紹介](https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz)
@@ -184,7 +189,17 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 
 ### ⑤ トールウッド冬祭り（Theresienwiese）：音楽・舞台・世界の料理 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.13485,11.55114)
 
+:::market-venue-gallery
 ![雪の積もったTheresienwieseのTollwood冬祭りとテント](/assets/images/events/munich-tollwood-20261206.webp "⑤ トールウッド冬祭り。広い会場で、屋台と文化プログラムを組み合わせて過ごせます（2023年撮影）。")
+![日没後のテレージエンヴィーゼ。色とりどりのテントと光の円が広い会場を彩る（2025年撮影）](/assets/images/events/munich-venue-5-tollwood-dusk-overview-press.webp "日没後のテレージエンヴィーゼ。色とりどりのテントと光の円が広い会場を彩る（2025年撮影）")
+![屋台が並ぶ冬祭りの通路。奥に聖パウロ教会の塔が見える（2022年撮影）](/assets/images/events/munich-venue-5-tollwood-market-lane-press.webp "屋台が並ぶ冬祭りの通路。奥に聖パウロ教会の塔が見える（2022年撮影）")
+![「Markt der Ideen」の工芸品売り場で陶器を手に取る来場者（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-pottery-stall-press.webp "「Markt der Ideen」の工芸品売り場で陶器を手に取る来場者（2019年撮影）")
+![「Planetenstraße」の頭上に浮かぶ球体のランタンと行き交う来場者（2022年撮影）](/assets/images/events/munich-venue-5-tollwood-planet-lanterns-press.webp "「Planetenstraße」の頭上に浮かぶ球体のランタンと行き交う来場者（2022年撮影）")
+![「Markt der Ideen」の売り場に吊るされた赤い星形のランタン（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-star-lantern-stall-press.webp "「Markt der Ideen」の売り場に吊るされた赤い星形のランタン（2019年撮影）")
+![空から見たトールウッドの夜。赤いテントが並び、手前に照明を当てた木々が見える（2024年撮影）](/assets/images/events/munich-venue-5-tollwood-illuminated-tents-press.webp "空から見たトールウッドの夜。赤いテントが並び、手前に照明を当てた木々が見える（2024年撮影）")
+![「Markt der Ideen」の屋台前で、装飾や通りの灯りを眺める来場者（2019年撮影）](/assets/images/events/munich-venue-5-tollwood-market-garlands-press.webp "「Markt der Ideen」の屋台前で、装飾や通りの灯りを眺める来場者（2019年撮影）")
+![雪に覆われたテレージエンヴィーゼを夕暮れに上空から撮影。中央に冬祭りの屋台とテントが集まる（2023年撮影）](/assets/images/events/munich-venue-5-tollwood-snowy-aerial-press.webp "雪に覆われたテレージエンヴィーゼを夕暮れに上空から撮影。中央に冬祭りの屋台とテントが集まる（2023年撮影）")
+:::
 
 旧市街とは規模も雰囲気も変わる、テレージエンヴィーゼの冬祭り。「Markt der Ideen」の工芸品、各国のオーガニック料理、Hexenkesselのライブ音楽、サーカスや舞台を目的に訪れる会場です。マーケットへの入場は無料ですが、Grand Chapiteauの指定公演などには別途チケットが必要です。[来場案内](https://www.tollwood.de/rund-um-ihren-besuch/)
 

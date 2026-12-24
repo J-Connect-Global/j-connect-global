@@ -7,9 +7,9 @@ summary: "12月26・27日に開くのは3施設のどこか。デュッセルド
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-22"
+updated_at: "2026-12-24"
+last_verified: "2026-12-24"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/nrw-winter-outlet-shopping/"
 article_standard: "2026-11"
 tags: ["アウトレット", "冬セール", "デュッセルドルフ", "オホトルプ", "ルールモント"]
@@ -86,8 +86,11 @@ official_sources:
 | 28〜30日（月〜水） | 10〜21時 | 通常10〜19時 | 9〜22時 |
 | 31日（木） | 10〜15時 | 10〜14時 | 9〜17時 |
 | 2027年1月1日（金） | 休業 | 年明けの営業表を確認 | 休業 |
+| 2027年1月2日（土） | 10〜21時 | 通常土曜10〜19時。個別店を確認 | 9〜22時 |
 
 ②の祝日一覧は確認時点で2026年分までです。出発前に[①の年末営業](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/)、[②の特別営業時間](https://www.cityoutletbadmuenstereifel.com/besuch-planen/oeffnungszeiten/)、[③の日別営業時間](https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/)で来店日を照合してください。
+
+12月26・27日にドイツ側が休みなら③、年明けに待てるなら1月2日の①と③を比べられます。①は施設の冬セール期間内です。③は開いていてもクリスマスセールの期間外なので、営業日と店ごとの特典期間を別に確認します。②は2027年の特別営業を確認できなかったため、通常の土曜時間を目安に、目当ての店舗へ確認してください。
 
 ## あなたはどのケース？｜靴、調理器具、日曜の買い物
 
@@ -170,7 +173,7 @@ Designer Outlet RoermondはオランダのStadsweide 2, 6041 TD Roermond。[施�
 ## 落とし穴｜割引の基準、まとめ買い、贈り物の交換
 
 - 同じ「最大」でも基準が違います。仮に希望小売価格が100ユーロで70％引きなら30ユーロ。アウトレット価格60ユーロからさらに50％引きでも30ユーロです。
-- [②のCamel Active](https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/)では12月14〜21日、値下げ済みの品を2点買うと20％引き、3点なら30％引き。仮に各50ユーロなら2点で80ユーロ、3点で105ユーロ。追加の1点に25ユーロ払う計算です。
+- [②のCamel Active](https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/)の12月14〜21日の割引は終了しました。まとめ買いの計算例として、各50ユーロで2点が20％引き、3点が30％引きなら、2点で80ユーロ、3点で105ユーロ。追加の1点には25ユーロを払います。
 - [ドイツ消費者センターの案内](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498)によると、ドイツの店頭で買った不具合のない商品の自己都合交換は店の対応次第です。贈り物は交換期限、別店舗での可否、必要な控えを会計前に確認。③はオランダの店舗なので購入店に条件を尋ねます。
 
 ## そのまま使えるドイツ語

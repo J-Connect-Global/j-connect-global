@@ -17783,6 +17783,71 @@
       ]
     },
     {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Neues Rathaus München mit Weihnachtsmarkt davor 2022-12-10.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_mit_Weihnachtsmarkt_davor_2022-12-10.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-snowy-crowd-2022.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-snowy-crowd-2022-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Münchner Christkindlmarkt 3.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchner_Christkindlmarkt_3.JPG",
+      "author": "X",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-tree-and-stall-lights-2010.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-tree-and-stall-lights-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Bundesarchiv",
+      "source_title": "Bundesarchiv B 145 Bild-F041677-0025, München, Marienplatz, Weihnachtsmarkt.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F041677-0025,_M%C3%BCnchen,_Marienplatz,_Weihnachtsmarkt.jpg",
+      "author": "Bundesarchiv, B 145 Bild-F041677-0025 / Storz / CC-BY-SA 3.0",
+      "license": "CC BY-SA 3.0 DE",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-archive-market-crowd-1973.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-archive-market-crowd-1973-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons / Bundesarchiv",
+      "source_title": "Bundesarchiv B 145 Bild-F041677-0036, München, Marienplatz, Weihnachtsmarkt.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F041677-0036,_M%C3%BCnchen,_Marienplatz,_Weihnachtsmarkt.jpg",
+      "author": "Bundesarchiv, B 145 Bild-F041677-0036 / Storz / CC-BY-SA 3.0",
+      "license": "CC BY-SA 3.0 DE",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-archive-ornament-stall-1973.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-archive-ornament-stall-1973-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Münchner Christkindlmarkt 1.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchner_Christkindlmarkt_1.JPG",
+      "author": "X",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-snow-covered-rooftops-2010.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-snow-covered-rooftops-2010-480w.webp"
+      ]
+    },
+    {
       "source_name": "Muc MarienplatzChristkindlesmarkt.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Muc_MarienplatzChristkindlesmarkt.jpg",
       "author": "Bbb",

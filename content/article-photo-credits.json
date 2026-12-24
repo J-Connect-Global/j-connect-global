@@ -14674,6 +14674,71 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_-_Chapel.jpg",
+      "author": "Christophe.Finot",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-vianden-chapel.webp",
+        "/assets/images/living/t022-vianden-chapel-768w.webp",
+        "/assets/images/living/t022-vianden-chapel-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_from_the_bridge_Vianden.JPG",
+      "author": "JuliasTravels",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-vianden-river.webp",
+        "/assets/images/living/t022-vianden-river-768w.webp",
+        "/assets/images/living/t022-vianden-river-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teylers_Oval_Room_01.jpg",
+      "author": "Hnapel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-haarlem-oval.webp",
+        "/assets/images/living/t022-haarlem-oval-768w.webp",
+        "/assets/images/living/t022-haarlem-oval-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Haarlem_on_the_spaarne.JPG",
+      "author": "Jane023",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-haarlem-spaarne.webp",
+        "/assets/images/living/t022-haarlem-spaarne-768w.webp",
+        "/assets/images/living/t022-haarlem-spaarne-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:De_Adriaan_windmill_in_Haarlem.jpg",
+      "author": "Dfarrell07",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/t022-haarlem-windmill.webp",
+        "/assets/images/living/t022-haarlem-windmill-768w.webp",
+        "/assets/images/living/t022-haarlem-windmill-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Zeche-Zollverein_-_F%C3%B6rdermaschine_der_Maschinenfabrik_Gustav_Schade_-_2013.jpg",
       "author": "Avda",
       "license": "CC BY-SA 3.0",
@@ -17739,6 +17804,198 @@
       "files": [
         "/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223.webp",
         "/assets/images/events/berlin-venue-5-lucia-front-courtyard-20261223-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Muc MarienplatzChristkindlesmarkt.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Muc_MarienplatzChristkindlesmarkt.jpg",
+      "author": "Bbb",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-1-marienplatz-blue-hour-20261224.webp",
+        "/assets/images/events/munich-venue-1-marienplatz-blue-hour-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Residenz München Weihnachtsdorf 04.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Residenz_M%C3%BCnchen_Weihnachtsdorf_04.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-3-residenz-gateway-20261224.webp",
+        "/assets/images/events/munich-venue-3-residenz-gateway-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Residenz München Weihnachtsdorf 07.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Residenz_M%C3%BCnchen_Weihnachtsdorf_07.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-3-residenz-daytime-stalls-20261224.webp",
+        "/assets/images/events/munich-venue-3-residenz-daytime-stalls-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Residenz München Weihnachtsdorf 08.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Residenz_M%C3%BCnchen_Weihnachtsdorf_08.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-3-residenz-food-signs-20261224.webp",
+        "/assets/images/events/munich-venue-3-residenz-food-signs-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Weihnachtsdorf im Kaiserhof der Residenz München.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsdorf_im_Kaiserhof_der_Residenz_M%C3%BCnchen.jpg",
+      "author": "Gather24",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-3-residenz-night-crowd-20261224.webp",
+        "/assets/images/events/munich-venue-3-residenz-night-crowd-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Stand Bier auf dem Weihnachtsmarkt Wittelsbacherplatz 2022-12-10.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stand_Bier_auf_dem_Weihnachtsmarkt_Wittelsbacherplatz_2022-12-10.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-4-wittelsbacherplatz-wooden-stalls-20261224.webp",
+        "/assets/images/events/munich-venue-4-wittelsbacherplatz-wooden-stalls-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "MUC SchwabingWeihnachtsmarktA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MUC_SchwabingWeihnachtsmarktA.jpg",
+      "author": "Bbb",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/munich-venue-7-schwabing-market-lane-20261224.webp",
+        "/assets/images/events/munich-venue-7-schwabing-market-lane-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart Pressebilder – Stiftskirche",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2022/221214_TN_Weihnachtsmarkt096.JPG",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/stuttgart-venue-2-schillerplatz-snow-church-20261224.webp",
+        "/assets/images/events/stuttgart-venue-2-schillerplatz-snow-church-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "in.Stuttgart Pressebilder – Schlossplatz",
+      "source_url": "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/images/pressebilder/2022/221214_TN_Weihnachtsmarkt027.JPG",
+      "author": "in.Stuttgart / Thomas Niedermüller",
+      "license": "公式プレス写真（編集用途限定）",
+      "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-snow-lights-20261224.webp",
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-snow-lights-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schwabinger Weihnachtsmarkt Pressefotos",
+      "source_url": "https://www.schwabingerweihnachtsmarkt.de/wp-content/gallery/pressefotos-2020/Schwabinger-Weihnachtsmarkt-Foto-Thomas-Giessner-6855.jpg",
+      "author": "© Schwabinger Weihnachtsmarkt / Thomas Gießner",
+      "license": "公式プレス写真（指定クレジット付き編集利用）",
+      "license_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-7-schwabing-glass-angel-20261224.webp",
+        "/assets/images/events/munich-venue-7-schwabing-glass-angel-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schwabinger Weihnachtsmarkt Pressefotos",
+      "source_url": "https://www.schwabingerweihnachtsmarkt.de/wp-content/gallery/pressefotos-2020/Schwabinger-Weihnachtsmarkt-Foto-Thomas-Giessner-9312.jpg",
+      "author": "© Schwabinger Weihnachtsmarkt / Thomas Gießner",
+      "license": "公式プレス写真（指定クレジット付き編集利用）",
+      "license_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-7-schwabing-colourful-lanterns-20261224.webp",
+        "/assets/images/events/munich-venue-7-schwabing-colourful-lanterns-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schwabinger Weihnachtsmarkt Pressefotos",
+      "source_url": "https://www.schwabingerweihnachtsmarkt.de/wp-content/gallery/pressefotos-2020/9Schwabinger_Weihnachtsmarkt_%C2%A9_Thomas_Giessner-6628.jpg",
+      "author": "© Schwabinger Weihnachtsmarkt / Thomas Gießner",
+      "license": "公式プレス写真（指定クレジット付き編集利用）",
+      "license_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-7-schwabing-white-cloth-canopy-20261224.webp",
+        "/assets/images/events/munich-venue-7-schwabing-white-cloth-canopy-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schwabinger Weihnachtsmarkt Pressefotos",
+      "source_url": "https://www.schwabingerweihnachtsmarkt.de/wp-content/gallery/pressefotos-2020/1_Schwabinger-Weihnachtsmarkt-Foto-Thomas-Giessner-9254.jpg",
+      "author": "© Schwabinger Weihnachtsmarkt / Thomas Gießner",
+      "license": "公式プレス写真（指定クレジット付き編集利用）",
+      "license_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-7-schwabing-market-overview-20261224.webp",
+        "/assets/images/events/munich-venue-7-schwabing-market-overview-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schwabinger Weihnachtsmarkt Pressefotos",
+      "source_url": "https://www.schwabingerweihnachtsmarkt.de/wp-content/gallery/pressefotos-2020/Schwabinger-Weihnachtsmarkt-Foto-Thomas-Giessner-6527.jpg",
+      "author": "© Schwabinger Weihnachtsmarkt / Thomas Gießner",
+      "license": "公式プレス写真（指定クレジット付き編集利用）",
+      "license_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-7-schwabing-wooden-lantern-20261224.webp",
+        "/assets/images/events/munich-venue-7-schwabing-wooden-lantern-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schwabinger Weihnachtsmarkt Pressefotos",
+      "source_url": "https://www.schwabingerweihnachtsmarkt.de/wp-content/gallery/pressefotos-2020/Schwabinger-Weihnachtsmarkt-Foto-Thomas-Giessner-6521.jpg",
+      "author": "© Schwabinger Weihnachtsmarkt / Thomas Gießner",
+      "license": "公式プレス写真（指定クレジット付き編集利用）",
+      "license_url": "https://www.schwabingerweihnachtsmarkt.de/presse/fotos/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-7-schwabing-glass-pendant-20261224.webp",
+        "/assets/images/events/munich-venue-7-schwabing-glass-pendant-20261224-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Schwabinger Weihnachtsmarkt 1.JPG (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schwabinger_Weihnachtsmarkt_1.JPG",
+      "author": "X (Wikimedia Commons)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Schwabinger_Weihnachtsmarkt_1.JPG#Licensing",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/munich-venue-7-schwabing-market-crowd-20261224.webp",
+        "/assets/images/events/munich-venue-7-schwabing-market-crowd-20261224-480w.webp"
       ]
     }
   ]

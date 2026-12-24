@@ -18609,6 +18609,30 @@
         "/assets/images/events/cologne-mok-scroll-768w.webp",
         "/assets/images/events/cologne-mok-scroll-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Winterland_Phantasialand.jpg",
+      "author": "Iscream icecream",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/new-year-trips-bruehl-winter-ice.webp",
+        "/assets/images/living/new-year-trips-bruehl-winter-ice-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taron_noite_Phantasialand.jpg",
+      "author": "Iscream icecream",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/new-year-trips-bruehl-winter-taron.webp",
+        "/assets/images/living/new-year-trips-bruehl-winter-taron-480w.webp"
+      ]
     }
   ]
 }

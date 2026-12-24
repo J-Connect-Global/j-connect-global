@@ -192,7 +192,10 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 
 ### ⑥ ピンク・クリスマス（Stephansplatz）：小さな広場の華やかな夜 [Google マップ](https://www.google.com/maps/search/?api=1&query=48.13098,11.56665)
 
+:::market-venue-gallery
 ![ピンク色の照明に包まれたStephansplatzのPink Christmasと来場者](/assets/images/events/munich-pink-christmas-20261206.webp "⑥ ピンク・クリスマス。色鮮やかな灯りと舞台が、広場の夜を明るく彩ります。")
+![シュテファンス広場のピンク・クリスマス。来場者の頭上を彩る球形のランタン（2017年撮影）](/assets/images/events/munich-venue-6-pink-christmas-lanterns-20261223.webp "シュテファンス広場のピンク・クリスマス。来場者の頭上を彩る球形のランタン（2017年撮影）")
+:::
 
 LGBTQ+コミュニティを中心に、家族、近隣の人、旅行者も迎える小さな市です。グロッケンバッハ地区のStephansplatzで、ピンクの照明と音楽を楽しめます。月〜土曜18:00からはDJ、12月6日・13日・20日の日曜19:00にはGene Pascaleのショーが予定されています。特定日の出演を、毎晩同じショーがあるものとして扱わないようにしましょう。[主催者の2026年プログラム](https://www.pink-christmas.de/)
 

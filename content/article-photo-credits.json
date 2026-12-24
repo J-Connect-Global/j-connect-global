@@ -3,6 +3,32 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neanderkirche,_Portal_Bolkerstra%C3%9Fe,_D%C3%BCsseldorf-Altstadt.jpg",
+      "author": "Jula2812",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019-768w.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Neanderkirche_n_SO.jpg",
+      "author": "Beckstet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010-768w.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Die_St._Petri_Kirche_%2C_St._Peter%27s_Church_Hamburg_1.jpg",
       "author": "Делфина",
       "license": "CC BY-SA 4.0",

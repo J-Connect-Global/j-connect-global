@@ -233,6 +233,11 @@ for (const edition of ['ja', 'en']) {
       }), 'Venue photos should retain their source proportions instead of being cropped').toBeLessThan(0.02);
       const caption = figure.locator('figcaption');
       await expect(caption).not.toBeEmpty();
+      if (index === 5) {
+        const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+        await expect(gallery).toHaveClass(/is-gallery-ready/);
+        await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(1);
+      }
       const credit = caption.locator('.article-photo-credit');
       if (await credit.count()) {
         await expect(credit).toBeVisible();

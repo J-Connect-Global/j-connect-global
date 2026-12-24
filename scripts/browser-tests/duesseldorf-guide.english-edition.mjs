@@ -67,7 +67,8 @@ async function saveScreenshot(target, testInfo, edition, section, options = {}) 
 
 for (const edition of ['ja', 'en']) {
   test(`Düsseldorf Christmas guide keeps its compact layout, mapped venues and food guide (${edition})`, async ({ page }, testInfo) => {
-    test.setTimeout(60_000);
+    // The full-page evidence includes the loaded venue galleries.
+    test.setTimeout(90_000);
     await openGuide(page, edition);
     const header = page.locator('header.article-header');
     const article = page.locator('.article-body');
@@ -180,7 +181,7 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('figcaption')).toContainText(index === 2 ? '2014'
         : edition === 'ja' ? /撮影年(?:不明|未確認)/ : /(?:year(?: of photograph| taken)? unknown|year of the photograph is unconfirmed)/i);
 
-      const additionalPhotos = [5, 4, 3, 0, 0, 1, 0][index];
+      const additionalPhotos = [8, 5, 3, 3, 0, 2, 0][index];
       const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
       if (additionalPhotos) {
         await gallery.scrollIntoViewIfNeeded();

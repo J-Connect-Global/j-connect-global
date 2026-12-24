@@ -8,7 +8,7 @@ summary: "デュッセルドルフ発、親子・友人・夫婦で選ぶ15の�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/germany-hands-on-experiences/"
@@ -197,6 +197,10 @@ Deine Schokoladentafelはチョコの種類やトッピングを選んで、自�
 
 所在地はAm Schokoladenmuseum 1a, 50678 Köln。ケルン市内ではHeumarktから徒歩約8分です。公式の一覧と購入画面で開始時刻が異なる表示を確認したため、決済前に選択日時を見直し、当日は購入した券の時刻に合わせてください。
 
+冬休みで講座が満席の日や、子どもの身長が130cmに届かない日は、展示だけの入館券でも工場の製造ラインを見学できます。土日祝に大人1人と9歳1人で見学する場合は€30.50（€19＋€11.50）。6歳未満は入館無料です。チケット購入画面で、選んだ券が講座付きか入館のみかを確認してください。
+
+2026年は12月24・25日が休館。12月31日は10〜16時、2027年1月1日は10〜18時です。閉館1時間前に入場が締め切られ、製造ラインは閉館の約30分前に停止します。大みそかは15時が最終入場なので、製造工程を見たい場合は早めの枠を選ぶと安心です。 [入館のみの料金・祝日の営業時間](https://www.schokoladenmuseum.de/besuch-planen/)
+
 [博物館の地図](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum%20K%C3%B6ln%20Am%20Schokoladenmuseum%201a) · [講座の種類と身長条件](https://www.schokoladenmuseum.de/entdecken-erleben/kurse/) · [板チョコ講座の日時・残席・入館料](https://shop.schokoladenmuseum.de/de/guided-tours/6507) · [実習言語の案内](https://www.schokoladenmuseum.de/en/discover-experience/courses/) · [駅からの所要時間](https://www.koelntourismus.de/kunst-kultur/sehenswuerdigkeiten/detail/schokoladenmuseum) · [子連れで歩くケルン](/germany/ja/living/cologne-family-trip/)
 
 ## 陶器の絵付け・ろくろ・紙すき・ガラス工芸を体験する
@@ -244,6 +248,8 @@ Schwerinstraße 7。火〜土曜の営業時間中に電話でのみ予約でき
 通常の見学中に紙をすくことができます。大人6ユーロ、18歳未満無料は博物館の入館料で、団体プログラムや催事は別です。毎月第1金曜は通常入館無料ですが、2027年1月1日（金）は休館期間中。年始の無料日と取り違えないようにしてください。紙すきの最低年齢や英語での説明は明記されていません。
 
 Alte Dombach, 51465 Bergisch Gladbach。駅からバス426番でDombach下車、約300mです。通常は火〜金曜10〜17時、土日祝11〜18時、月曜休館。2026年12月23日〜2027年1月1日は全館休館で、カーニバルにも特別休館があります。
+
+紙すきを目当てにする場合は、2027年1月2日以降で営業日を選び直してください。冬休みに体験先を決めるときは、開館日と実習の受付時間を確認してから出発しましょう。 [LVR全館の特別休館日](https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html)
 
 [製紙博物館の地図](https://www.google.com/maps/search/?api=1&query=LVR%20Industriemuseum%20Papierm%C3%BChle%20Alte%20Dombach%20Bergisch%20Gladbach) · [展示と団体プログラム](https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/) · [開館日・入館料・交通](https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html)
 
@@ -335,7 +341,7 @@ Klinikstraße 1, 97070 Würzburgを目印に徒歩で敷地へ入り、Zehntsche
 | 使える時間 | 行程例 | 最初に押さえるもの |
 | --- | --- | --- |
 | 市内で親子の半日 | 8の絵付けと近くでの昼食 | 電話予約と焼成後に受け取れる日 |
-| 雨の日の半日 | 7の板チョコ実習と博物館の常設展示 | 身長・2席・入館込みの表示。館内見学に使える時間 |
+| 雨の日の半日 | 7の板チョコ実習と博物館の常設展示 | 身長・2席・入館込みの表示。満席なら展示券、12月31日の最終入場は15時 |
 | 家族で日帰り | 10で紙をすき、屋外と屋内の機械を見比べる | 休館期間と帰りのバス。特に冬休みは注意 |
 | 大人の鉄道日帰り | 14の午後の蔵見学を中心に昼食を組む | 営業日、見学開始、Remagenでの帰りの接続 |
 | 週末に1泊 | 11でガラス工房を訪ねるか、15で地下の蔵を歩く | ガラスは体験日、ワインは日付指定の予約。その後に宿 |

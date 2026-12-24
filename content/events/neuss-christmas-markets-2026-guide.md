@@ -106,26 +106,17 @@ disclaimer_type: "event"
 
 ### 会場別ガイド：地図①〜⑤の順番で紹介
 
-①の市場写真は2007年の記録です。②〜⑤は転載条件を確認できた会場・周辺施設の実写真を掲載していますが、2026年の開催中の写真ではありません。現在の屋台や装飾は主催者の写真・案内でご確認ください。
+①の開催写真は2007年の記録です。②〜⑤の開催写真は撮影場所と掲載条件を確認中です。現在の屋台や装飾は各会場の主催者案内をご覧ください。
 
 ### ① ミュンスター広場（Münsterplatz）｜大聖堂を望む王道のマーケット [Google マップ](https://www.google.com/maps/search/?api=1&query=51.1991611,6.6925194)
 
-:::market-venue-gallery
 ![ミュンスター広場のクリスマスマーケット（2007年撮影）](/assets/images/events/neuss-muensterplatz-market-2007.webp "会場の実写真：2007年12月、ミュンスター広場のクリスマスマーケット。2026年の屋台配置ではありません。")
-![ミュンスター広場から望むクィリヌス教会](/assets/images/events/neuss-gallery-munsterplatz-church-2017.webp "会場の周辺風景：ミュンスター広場とクィリヌス教会（2017年5月撮影）。")
-![ミュンスター広場10–12番地のカリヨン](/assets/images/events/neuss-gallery-munsterplatz-carillon-2017.webp "会場の周辺風景：広場沿いのカリヨン（2017年5月撮影）。")
-:::
 
 会場の見どころは、ロマネスク建築のクィリヌス教会を背景にした冬の風景です。教会の現存建物は1209年に着工し、1741年の落雷後には特徴的なドームが造られました。街の歴史を感じながら、屋台で飲み物や贈り物を探せる中心街の定番スポットです。写真は2007年の記録で、今年の装飾や出店内容を保証するものではありません。
 
 開催は11月18日〜12月23日。月〜木11:00〜20:00、金・土11:00〜21:00、日12:00〜20:30。11月22日のTotensonntagは休業済みです。一般的な市場の定番はソーセージ、温かい飲み物、飾り物ですが、個別の店や品目は当日の出店状況によります。目安は45〜90分。Neuss Hbfから中心街を通って徒歩でアクセスし、正確な経路は地図で確認してください。
 
 ### ② アム・コンヴェント（Am Konvent）｜年明け1月6日まで [Google マップ](https://www.google.com/maps/search/?api=1&query=51.2001129,6.6902299)
-
-:::market-venue-gallery
-![アム・コンヴェントの近くにある聖セバスティアヌス教会](/assets/images/events/neuss-gallery-konvent-sebastianus-2010.webp "周辺の街並み：会場近くの聖セバスティアヌス教会（2010年5月撮影）。市場の開催風景ではありません。")
-![ノイマルクトとミュンスター学校の間に残る城壁](/assets/images/events/neuss-gallery-konvent-city-wall-2024.webp "周辺の街並み：ノイマルクト近くの旧市壁（2024年5月撮影）。市場の開催風景ではありません。")
-:::
 
 ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のアドベント市。公式紹介にあるのは、子ども用メリーゴーランド、グリューワイン、ライベクーヘン、焼きソーセージ、アーモンド、フルーツ串などです。大規模な観光型マーケットとは違い、買い物の合間に軽食や休憩を組み合わせたい人に向いています。
 
@@ -135,12 +126,6 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 
 ### ③ フライトホーフ（Freithof）｜11月29日の特別市は終了 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.19888,6.69406)
 
-:::market-venue-gallery
-![フライトホーフからミュンスター広場方面を望む](/assets/images/events/neuss-gallery-freithof-square-2025.webp "会場の平常時の風景：フライトホーフからミュンスター広場方面（2025年3月撮影）。")
-![フライトホーフの噴水](/assets/images/events/neuss-gallery-freithof-fountain-2018.webp "会場の平常時の風景：フライトホーフの噴水（2018年10月撮影）。")
-![フライトホーフのツォイクハウス](/assets/images/events/neuss-gallery-freithof-zeughaus-2010.webp "会場の周辺風景：ツォイクハウス（2010年5月撮影）。")
-:::
-
 クィリヌス・アドベント市は11月29日（日）11:00〜18:30の1日だけでした。フライトホーフに設けられた催しでは舞台プログラム、食事と飲み物の屋台、子ども向けのフェイスペインティングが案内され、16:00には一緒にクリスマスソングを歌う企画もありました。周辺店舗の特別日曜営業（13:00〜18:00）も同日限りです。
 
 12月の訪問先としては案内できません。地図の灰色③は歴史的な開催地点を示すだけで、営業中を意味しません。中心街を散策して教会の建築を見たい場合の滞在目安は15〜30分ですが、現在の市場で飲食できる場所として予定に組み込まないでください。
@@ -149,11 +134,6 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 
 ### ④ ファーター・ニコラウス市（Further Nikolausmarkt）｜12月6日終了 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.21726,6.66303)
 
-:::market-venue-gallery
-![ノイス北部の聖ヨゼフ教会](/assets/images/events/neuss-furth-st-josef-2015.webp "周辺の街並み：ニコラウス市の近くにある聖ヨゼフ教会（2015年12月撮影）。市場の開催風景ではありません。")
-![ノイス・フルトの聖ヨゼフ教会の塔](/assets/images/events/neuss-gallery-furth-church-2012.webp "周辺の街並み：聖ヨゼフ教会の塔（2012年1月撮影）。")
-:::
-
 地元のInitiativkreis Nordstadt e.V.が手掛ける北部の地域行事で、中心街ではなくNeusser Weyhe（41462 Neuss）にあります。聖ニコラウスの日（12月6日）に合わせた催しで、子どもと街の人が集まる地域のアドベント文化を感じられます。郡の案内では12月6日16:00に子どもたちによる降誕劇が紹介されています。
 
 2026年の開催は12月3〜6日で終了しました。営業時間は木16:00〜21:00、金15:00〜21:00、土14:00〜21:00、日11:00〜20:00でした。12月7日以降は開催していません。食べ物・各出店品目・決済方法は公式一覧に詳細がないため断定しません。会場は中心街①②から離れた北部にあり、当時の見学目安は45〜75分です。
@@ -161,12 +141,6 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 [④ 郡の開催案内](https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/)
 
 ### ⑤ レンバーン・ヴァイナハト（Rennbahn-Weihnacht）｜指定週末の体験型市 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.1974153,6.6993397)
-
-:::market-venue-gallery
-![旧競馬場の観覧席](/assets/images/events/neuss-racecourse-tribune-2023.webp "周辺施設：旧競馬場の観覧席（2023年6月撮影）。市場会場Wetthalleの開催風景ではありません。")
-![旧競馬場の厩舎](/assets/images/events/neuss-gallery-rennbahn-stables-2023.webp "周辺施設：旧競馬場の厩舎（2023年6月撮影）。")
-![競馬場公園の広い緑地](/assets/images/events/neuss-gallery-rennbahn-park-2021.webp "周辺の風景：競馬場公園の緑地（2021年6月撮影、2026年の会場配置ではありません）。")
-:::
 
 会場は競馬場公園内のWetthalle Neuss（Am Rennbahnpark 1、41460 Neuss）です。旧競馬場の土地が公園として使われるようになった場所で、会場名はレースに由来します。体験の目玉はEisstockschießen（氷を使わない専用レーンで行うアイスストック）、画面上のトナカイが競争するRentierrennen、記念撮影用フォトボックスです。小さな子向けの専用ストックも用意されています。
 
@@ -257,6 +231,37 @@ RegioBahnによると、デュッセルドルフ＝ゲレスハイム駅での�
 12月20日（日）は、Wetthalleで午前から昼ごろに子ども向けのクリスマスのお話、15:00から歌の催しが予定されています。工事で利用できる便が限られるため、VRRやDB Navigatorで帰りの経路も確認してから出発してください。
 
 交通工事・子ども向け催しの追加確認：2026年12月9日。
+
+### 会場周辺の目印
+
+徒歩で移動するときの参考に、広場や教会、旧競馬場の普段の姿を掲載しています。地図の①〜⑤とあわせてご覧ください。
+
+**①〜③ ミュンスター広場・アム・コンヴェント・フライトホーフ**
+
+:::photo-gallery
+![ミュンスター広場から望むクィリヌス教会](/assets/images/events/neuss-gallery-munsterplatz-church-2017.webp "会場の周辺風景：ミュンスター広場とクィリヌス教会（2017年5月撮影）。")
+![ミュンスター広場10–12番地のカリヨン](/assets/images/events/neuss-gallery-munsterplatz-carillon-2017.webp "会場の周辺風景：広場沿いのカリヨン（2017年5月撮影）。")
+![アム・コンヴェントの近くにある聖セバスティアヌス教会](/assets/images/events/neuss-gallery-konvent-sebastianus-2010.webp "周辺の街並み：会場近くの聖セバスティアヌス教会（2010年5月撮影）。")
+![ノイマルクトとミュンスター学校の間に残る城壁](/assets/images/events/neuss-gallery-konvent-city-wall-2024.webp "周辺の街並み：ノイマルクト近くの旧市壁（2024年5月撮影）。")
+![フライトホーフからミュンスター広場方面を望む](/assets/images/events/neuss-gallery-freithof-square-2025.webp "会場の平常時の風景：フライトホーフからミュンスター広場方面（2025年3月撮影）。")
+![フライトホーフの噴水](/assets/images/events/neuss-gallery-freithof-fountain-2018.webp "会場の平常時の風景：フライトホーフの噴水（2018年10月撮影）。")
+![フライトホーフのツォイクハウス](/assets/images/events/neuss-gallery-freithof-zeughaus-2010.webp "会場の周辺風景：ツォイクハウス（2010年5月撮影）。")
+:::
+
+**④ ノイス北部**
+
+:::photo-gallery
+![ノイス北部の聖ヨゼフ教会](/assets/images/events/neuss-furth-st-josef-2015.webp "周辺の街並み：ニコラウス市の近くにある聖ヨゼフ教会（2015年12月撮影）。")
+![ノイス・フルトの聖ヨゼフ教会の塔](/assets/images/events/neuss-gallery-furth-church-2012.webp "周辺の街並み：聖ヨゼフ教会の塔（2012年1月撮影）。")
+:::
+
+**⑤ 競馬場公園**
+
+:::photo-gallery
+![旧競馬場の観覧席](/assets/images/events/neuss-racecourse-tribune-2023.webp "周辺施設：旧競馬場の観覧席（2023年6月撮影）。")
+![旧競馬場の厩舎](/assets/images/events/neuss-gallery-rennbahn-stables-2023.webp "周辺施設：旧競馬場の厩舎（2023年6月撮影）。")
+![競馬場公園の広い緑地](/assets/images/events/neuss-gallery-rennbahn-park-2021.webp "周辺の風景：競馬場公園の緑地（2021年6月撮影、2026年の会場配置ではありません）。")
+:::
 
 ## 歴史・文化：5会場が映すノイスのアドベント
 

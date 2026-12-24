@@ -148,6 +148,7 @@ image_credit: "Corradox"
 ![マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）](/assets/images/events/aachen-venue-1-markt-gingerbread-entrance-20261223.webp "マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）")
 ![マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）](/assets/images/events/aachen-venue-1-markt-stall-roofs-20261223.webp "マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）")
 ![雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）](/assets/images/events/aachen-venue-1-markt-snowfall-2017.webp "雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）")
+![マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）](/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024.webp "マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）")
 :::
 
 **市庁舎の正面と屋台の灯りを一緒に楽しむ｜立ち寄り目安20〜40分**

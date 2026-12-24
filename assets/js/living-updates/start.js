@@ -36,8 +36,8 @@ const topics={
   'cologne-winter':['ケルンの冬','Cologne in winter','events/cologne-christmas-markets-2026-guide/'],
   'nrw-winter':['NRW発・子連れ7会場','Seven family outings from NRW','events/nrw-christmas-market-day-trips-2026/'],
   registration:['転入届','Residence registration','living/anmeldung-guide/'],
-  duesseldorf:['デュッセルドルフの市政','Düsseldorf council','events/#local-fees'],
-  'local-trends':['地域の料金推移','Local fee trends','events/#local-fees']
+  duesseldorf:['デュッセルドルフの市政','Düsseldorf council','events/'],
+  'local-trends':['地域の料金推移','Local fee trends','events/']
 };
 // Pin each render/action to one account. A sign-in may finish without navigation.
 function currentStorage(){
@@ -206,6 +206,8 @@ async function myUpdates(){
 }
 async function init(){
   if(!main||document.querySelector('[data-jcu-ready]'))return;
+  // The regional council panel is no longer shown above public news content.
+  if(route==='events/'||route.startsWith('events/news/'))return;
   const style=el('link');style.rel='stylesheet';style.href='/assets/js/living-updates/style.css';style.dataset.jcuReady='';document.head.append(style);
   const body=main.querySelector('.article-body');
   const api={t,el,link,button,panel,status,base,main,en,route};
@@ -215,16 +217,6 @@ async function init(){
     if(route==='community/post/'&&!new URLSearchParams(location.search).has('jcVisit'))return;
     const [explore]=await Promise.all([import('./explore.js'),import('./plan.js')]);
     return route==='community/'?explore.reports(api):explore.draft(api);
-  }
-  if(route==='events/'||route.startsWith('events/news/')){
-    const anchor=body||main.querySelector('#news .jc-opening');
-    if(!anchor)return;
-    const root=panel(anchor,t('地域の続報 ｜ デュッセルドルフ市の料金と決定の経緯','Local follow-up · Düsseldorf fees and decisions'),'local-fees',!!body);
-    const card=el('div');root.append(card);
-    const note=status(root);
-    await import('./news.js');
-    window.JCNews.mount(card,{en,onFollow:followHandler(note)});
-    return;
   }
   if(!body)return;
   if(/\/(?:elterngeld-guide-germany|birth-procedures-germany)\/$/.test(route))return (await import('./explore.js')).forms(api,body);

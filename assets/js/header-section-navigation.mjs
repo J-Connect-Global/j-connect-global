@@ -1,4 +1,9 @@
 export function initializeHeaderNavigation(edition) {
+  // Load page-specific reader actions alongside section navigation.
+  if (/\/(?:my|events|community|community\/post|living\/(?:travel|anmeldung-guide|elterngeld-guide-germany|birth-procedures-germany)|events\/(?:[^/]*christmas[^/]*|dresden-striezelmarkt-2026-guide|news\/[^/]+))\/(?:index\.html)?$/.test(location.pathname)) {
+    import('/assets/js/living-updates/start.js').catch(() => { /* Keep the original site usable offline. */ });
+  }
+
   const editionRoot = '/germany/' + edition + '/';
   const en = edition === 'en';
   const menu = document.querySelector('.site-header .category-dropdown');

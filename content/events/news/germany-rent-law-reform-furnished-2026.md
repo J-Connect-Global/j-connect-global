@@ -20,15 +20,15 @@ related_articles: ["rent-apartment-germany", "building-modernisation-law-germany
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
-event_date: "2026-10-14 連邦議会で公聴会（法案は審議中）"
-next_review: "2026-12-15"
+event_date: "2026-12-17 連邦議会が修正案を可決"
+next_review: "2027-01-04"
 tags: ["賃貸", "家具付き物件", "短期賃貸", "インデックス賃料", "家賃", "法改正", "住まい", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
 updated_at: "2026-10-29"
-last_verified: "2026-10-29"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/germany-rent-law-reform-furnished-2026/"
 official_url: "https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/0429_Miete_II.html"
 image: "/assets/img/events/germany-rent-law-reform-furnished-2026.webp"
@@ -40,6 +40,10 @@ image_credit: "J-Connect"
 # 家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会
 
 ドイツ政府がまとめた賃貸法の改正案「賃貸法II（Mietrecht II）」について、連邦議会の法務委員会が2026年10月14日に公聴会を開きました。家具付きの物件、期間を決めた短期の賃貸、物価に連動する「インデックス賃料」のルールを見直す内容です。
+
+12月17日、連邦議会は修正案を可決しました。インデックス賃料の引き上げ制限について、議会が示した対象は、州が地域の比較家賃までの引き上げに低い上限（Kappungsgrenze）を設定した地域です。契約の住所が対象か、州の指定を確認してください。
+
+[連邦議会の採決と修正内容（2026年12月17日）](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302)
 
 このニュースでは、ドイツで部屋を借りている方や、これから借りる予定の方に向けて、改正案の中身を整理します。駐在や留学の最初の住まいとして家具付き物件を選ぶ日本人は多いので、何が変わりそうか、そしてまだ決まっていない点はどこかを知っておくと役に立つはずです。
 
@@ -61,7 +65,7 @@ image_credit: "J-Connect"
 :::article-info
 **賃貸法改正案「賃貸法II」の4つの柱**
 
-連邦議会で審議中（2026年10月14日に公聴会）
+10月14日に公聴会、12月17日に連邦議会が修正案を可決
 
 - **家具付きの物件** — 家具代を契約で分けて書く ／ 書かないと「家具なし」扱い
 - **家具代の目安** — すべての家具がそろった物件 ／ 家具を除く家賃の10％まで
@@ -126,7 +130,7 @@ image_credit: "J-Connect"
 
 ## まだ決定ではない
 
-今回の改正案は、連邦議会で審議中で、まだ法律として決まったわけではありません。審議の中で、家具代の目安や短期賃貸の期間が変わる可能性もあります。いつから適用されるかも、法律が成立するまでは確定しません。
+連邦議会での可決日と、各規定が契約に適用される日は異なります。上の比較は公聴会時点の政府案です。家賃の変更通知を受け取ったら、契約の締結日、通知の到着日、新家賃の開始日を並べ、公布された条文の施行日と経過措置を確認してください。
 
 ## 部屋を借りる人が今できること
 
@@ -144,4 +148,4 @@ image_credit: "J-Connect"
 - [連邦議会：専門家が賃貸法の改正を評価](https://www.bundestag.de/dokumente/textarchiv/2026/kw42-pa-recht-mieten-1221718)
 - [連邦議会：賃貸法の改正案への賛否](https://www.bundestag.de/presse/hib/kurzmeldungen-1224894)
 
-本記事は2026年10月29日時点の公開情報をもとにした一般的な情報で、法律相談ではありません。法案は連邦議会で審議中で、内容は変わる可能性があります。個別の契約については、借りる人の団体（Mieterverein）や弁護士にご相談ください。
+2026年10月の公聴会と12月17日の連邦議会での採決を扱った記事です。個別の契約については、借主団体（Mieterverein）や弁護士にご相談ください。

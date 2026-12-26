@@ -842,8 +842,9 @@ test('English woodland article preserves image provenance, dates and the corresp
   await expect(page.locator('main h1')).toContainText('Walking the same German woodland path through autumn');
   const edition = page.locator('.article-header--standard .article-edition');
   await expect(edition).toBeVisible();
-  await expect(edition).toHaveText('Published 2026-09');
-  await expect(edition.locator('time')).toHaveAttribute('datetime', '2026-09-18');
+  await expect(edition).toHaveText('Updated 2026-12');
+  await expect(edition.locator('time')).toHaveAttribute('datetime', '2026-12-26');
+  await expect(page.locator('meta[property="article:modified_time"]')).toHaveAttribute('content', '2026-12-26');
   await expect(page.locator('.article-freshness, .article-ai-notice')).toHaveCount(0);
   await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute('content', '2026-09-18');
   const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();

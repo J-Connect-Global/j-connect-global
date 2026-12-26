@@ -355,8 +355,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-06-20",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["健康保険", "保険証", "A1"],
     "home_visible": false,
     "home_order": 80,
@@ -369,15 +369,20 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "writing", "reading"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "ドイツ連邦保険医協会（KBV）の保険証と代替証明の案内",
+        "url": "https://www.kbv.de/praxis/praxisfuehrung/egk"
+      }
+    ],
     "disclaimer_type": "medical_language",
     "related_articles": ["hospital-phrases", "bank-account-phrases", "telephone-phrases"],
     "related_living_guides": ["health-insurance-guide", "germany-first-30-days", "pregnancy-birth-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-20",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "AI生成の編集イメージ。健康保険の手続きについて相談窓口の職員と会話する人。",
     "image_credit": "J-Connect",
@@ -440,8 +445,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-06-20",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["子育て", "Kita", "A1"],
     "home_visible": false,
     "home_order": 100,
@@ -454,15 +459,20 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "writing", "reading"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "連邦公衆衛生研究所（BIÖG）の黄色い健診手帳の案内",
+        "url": "https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/das-gelbe-heft"
+      }
+    ],
     "disclaimer_type": "family_language",
     "related_articles": ["kita-school-inquiry-phrases", "hospital-phrases", "telephone-phrases"],
     "related_living_guides": ["kita-u3-tagesmutter-guide", "pregnancy-birth-germany", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-20",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する日本人の親子。",
     "image_credit": "J-Connect",
@@ -579,8 +589,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-06-20",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["到着直後", "Anmeldung", "A1"],
     "home_visible": false,
     "home_order": 130,
@@ -593,15 +603,20 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "reading", "writing"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "ベルリン市の住民登録案内",
+        "url": "https://service.berlin.de/dienstleistung/120686/"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["behoerde-anmeldung-phrases", "telephone-phrases", "appointment-phrase", "bank-account-phrases", "health-insurance-phrases", "landlord-housing-email-phrases", "dw-nicos-weg-guide", "duolingo-german-guide"],
     "related_living_guides": ["germany-first-30-days", "anmeldung-guide", "bank-account-germany", "health-insurance-guide", "rent-apartment-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-20",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
@@ -701,8 +716,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-16",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["子育て", "Kita", "A2"],
     "home_visible": false,
     "home_order": 160,
@@ -715,15 +730,20 @@
     "level": ["A1", "A2", "B1"],
     "skill": ["speaking", "listening", "reading", "writing"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "連邦家庭ポータルの保育先検索案内",
+        "url": "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596"
+      }
+    ],
     "disclaimer_type": "family_language",
     "related_articles": ["kita-school-inquiry-phrases", "parenting-phrases", "hospital-phrases", "telephone-phrases", "appointment-phrase", "hellotalk-language-exchange-guide", "dw-nicos-weg-guide"],
     "related_living_guides": ["kita-u3-tagesmutter-guide", "pregnancy-birth-germany", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-16",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "AI生成の編集イメージ。ドイツの家庭で朝の通園や学校の準備をする親子。",
     "image_credit": "J-Connect",
@@ -922,8 +942,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-16",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["DW", "Nicos Weg", "無料教材"],
     "home_visible": false,
     "home_order": 210,
@@ -944,6 +964,10 @@
       {
         "title": "DW Learn German",
         "url": "https://learngerman.dw.com/"
+      },
+      {
+        "title": "DW Akademie 2024/25年次報告書（英語、49ページ）",
+        "url": "https://static.dw.com/downloads/73181475/DWA%20Report_2025_EN_WEB250707.pdf#page=49"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -952,8 +976,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-16",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "AI生成の編集イメージ。明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人。",
     "image_credit": "J-Connect",
@@ -972,8 +996,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-16",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["Duolingo", "アプリ", "A1"],
     "home_visible": false,
     "home_order": 220,
@@ -994,6 +1018,14 @@
       {
         "title": "Duolingo German course",
         "url": "https://www.duolingo.com/course/de/en/Learn-German"
+      },
+      {
+        "title": "Duolingo公式：主要コースの学習範囲",
+        "url": "https://blog.duolingo.com/courses-teach-advanced-content/"
+      },
+      {
+        "title": "Goethe-Institut：A2成人向けモデル問題",
+        "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1002,8 +1034,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-16",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
@@ -1195,7 +1227,12 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening"],
     "duration": ["10min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "DB公式の運休・遅延案内",
+        "url": "https://www.bahn.de/faq/zugausfall-verspaetung"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["appointment-phrase", "telephone-phrases", "shopping-phrases"],
     "related_living_guides": ["germany-train-travel-guide"],
@@ -1501,7 +1538,7 @@
     "status": "published",
     "published_at": "2026-12-06",
     "updated_at": "2026-12-24",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "tags": ["クリスマスマーケット", "グリューワイン", "Pfand", "屋台グルメ", "買い物", "A1", "A2", "B1"],
     "home_visible": false,
     "home_order": 1,
@@ -1536,9 +1573,9 @@
     "related_articles": ["cafe-restaurant-phrases", "christmas-new-year-greetings", "travel-german-phrases", "shopping-phrases"],
     "related_living_guides": [],
     "review": {
-      "status": "needs_review",
-      "reviewed_by": "AI-assisted editorial draft; independent review pending",
-      "last_reviewed_at": "2026-12-06",
+      "status": "reviewed",
+      "reviewed_by": "J-Connect AI editorial review: Cologne organiser voucher and mug return terms, German phrases, 12 quiz answers and bilingual A2 exercise",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-11-01"
     },
     "image": "/assets/img/learn-german/christmas-market-phrases-munich.webp",

@@ -13,8 +13,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-09",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-10-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["予約", "電話", "メール", "キャンセル", "日時変更", "A1", "A2"],
     "home_visible": true,
     "home_order": 10,
@@ -27,14 +27,19 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "writing"],
     "duration": ["10min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "市民窓口の予約案内（2026年12月26日確認）",
+        "url": "https://www.duesseldorf.de/einwohnerangelegenheiten/"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-phrases", "work-email-phrases", "pharmacy-prescription-phrases"],
     "related_living_guides": ["doctor-appointment-germany", "anmeldung-guide", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-19",
+      "reviewed_by": "J-Connect編集部（市民窓口の予約案内を確認し、日英の問い合わせ例と応答練習を照合）",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-04-19"
     },
     "home_image_class": "img-office",
@@ -106,8 +111,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-12-02",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["仕事", "メール", "ビジネスドイツ語", "A2", "B1", "B2"],
     "home_visible": true,
     "home_order": 30,
@@ -131,8 +136,8 @@
     "related_living_guides": ["tax-id-steuernummer-steuerklasse", "bank-account-germany"],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-02",
+      "reviewed_by": "J-Connect編集部（Goethe-InstitutのA1表現集を確認し、日英の問い合わせ例と応答練習を照合）",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-06-02"
     },
     "home_image_class": "img-meeting",
@@ -204,8 +209,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-06-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["住まい", "大家", "メール"],
     "home_visible": true,
     "home_order": 50,
@@ -218,15 +223,20 @@
     "level": ["A2", "B1"],
     "skill": ["speaking", "listening", "writing", "reading"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "消費者センターの内見教材（2026年12月26日確認）",
+        "url": "https://www.verbraucherzentrale.de/media/21087/download?file=Baustein_5_komplett.pdf#page=8"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["work-email-phrases", "telephone-phrases", "appointment-phrase"],
     "related_living_guides": ["rent-apartment-germany", "schufa-guide", "moving-checklist-germany", "rundfunkbeitrag-guide"],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-19",
-      "next_review_due": "2026-12-19"
+      "reviewed_by": "J-Connect編集部（消費者センターの内見教材を確認し、日英の問い合わせ例と応答練習を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "home_image_class": "img-meeting",
     "home_phrase": {
@@ -250,8 +260,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-06-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["Kita", "学校", "メール"],
     "home_visible": true,
     "home_order": 60,
@@ -264,15 +274,20 @@
     "level": ["A2", "B1"],
     "skill": ["speaking", "listening", "writing", "reading"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市のKita-Navigator利用案内（2026年12月26日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["parenting-phrases", "telephone-phrases", "appointment-phrase"],
     "related_living_guides": ["kita-u3-tagesmutter-guide", "pregnancy-birth-germany", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-19",
-      "next_review_due": "2026-12-19"
+      "reviewed_by": "J-Connect編集部（デュッセルドルフ市のKita-Navigator利用案内を確認し、日英の問い合わせ例と応答練習を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "home_image_class": "img-office",
     "home_phrase": {

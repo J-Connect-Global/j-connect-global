@@ -588,7 +588,7 @@
     "status": "published",
     "published_at": "2026-06-29",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-07-19",
+    "last_verified": "2026-12-26",
     "tags": [
       "日本文化",
       "ケルン",
@@ -619,9 +619,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-08-20"
+      "reviewed_by": "J-Connect編集部（2026年の会場別案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     },
     "image": "/assets/img/events/natsu-hikari-editorial-v2.webp"
   },
@@ -642,7 +642,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-01",
+    "last_verified": "2026-12-26",
     "tags": [
       "gamescom",
       "ケルン",
@@ -690,9 +690,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
-      "next_review_due": "2026-08-24"
+      "reviewed_by": "J-Connect編集部（ケルンメッセのイベント別日程）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -712,7 +712,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "EKŌ-Haus",
       "デュッセルドルフ",
@@ -757,9 +757,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-09-08"
+      "reviewed_by": "J-Connect編集部（EKŌ-Hausの写真展案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-07"
     }
   },
   {
@@ -865,7 +865,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "ベートーヴェン音楽祭",
       "ボン",
@@ -909,9 +909,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-09-01"
+      "reviewed_by": "J-Connect編集部（主催者の会期と前売り案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-07"
     }
   },
   {
@@ -1718,7 +1718,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "公開文化財の日",
       "文化遺産",
@@ -1754,9 +1754,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-09-12"
+      "reviewed_by": "J-Connect編集部（公開文化財の日の次回テーマ）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -1777,7 +1777,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "Düsseldorf",
       "オクトーバーフェスト",
@@ -1817,9 +1817,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-09-09"
+      "reviewed_by": "J-Connect編集部（デュッセルドルフのイベントカレンダー）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -1840,7 +1840,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-11-29",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "ケルンマラソン",
       "ケルン",
@@ -1880,9 +1880,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-10-03"
+      "reviewed_by": "J-Connect編集部（ケルンマラソンの次回大会案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -1969,7 +1969,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-10-19",
-    "last_verified": "2026-10-19",
+    "last_verified": "2026-12-26",
     "tags": [
       "ART COLOGNE",
       "ケルン",
@@ -2009,9 +2009,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-19",
-      "next_review_due": "2026-11-09"
+      "reviewed_by": "J-Connect編集部（ART COLOGNEの次回会期とチケット）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {

@@ -21,10 +21,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Install pinned Chromium dependency
+      - name: Prepare the browser runner
         run: |
           npm ci --ignore-scripts
-          npx playwright install --with-deps chromium
+          if command -v google-chrome >/dev/null 2>&1; then
+            printf '%s\n' 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
       - name: Check production pages and reader controls
         run: |
           node --input-type=module <<'JS'
@@ -48,7 +52,7 @@ jobs:
             await new Promise(resolve => setTimeout(resolve, 8000));
           }
           assert.equal(before, expected, 'Unexpected production deployment');
-          const browser = await chromium.launch();
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
           const outcomes = [];
           try {
             await Promise.all(['ja','en'].map(async lang => {

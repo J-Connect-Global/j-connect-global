@@ -959,7 +959,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "ライン川",
@@ -1562,7 +1562,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "ハンブルク",
@@ -2803,7 +2803,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "バート・ヴィルドゥンゲン",
@@ -2947,7 +2947,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
@@ -11756,7 +11756,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/botswana-travel-guide/",
@@ -11854,7 +11854,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/zambia-travel-guide/",
@@ -12121,7 +12121,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/iran-culture-guide/",
@@ -12135,7 +12135,7 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省（全土レベル4）（2026年12月2日確認）",
+        "title": "日本外務省（全土レベル4）（2026年12月24日確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_046.html"
       },
       {

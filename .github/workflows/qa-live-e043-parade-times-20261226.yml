@@ -1,0 +1,68 @@
+name: Live E043 timetable checks
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-e043-parade-times-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-e043:
+    if: github.head_ref == 'qa/live-e043-parade-times-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check schedules, links and images on both production pages
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          const origin = 'https://j-connect-global.com';
+          const expected = '321837712e3ae793e5a9c1ac67b48ff8c6f95e4d';
+          const resource = async path => {
+            const url = new URL(path, origin);
+            url.searchParams.set('qa', Date.now());
+            const response = await fetch(url, {cache: 'no-store', signal: AbortSignal.timeout(25000)});
+            assert.equal(response.status, 200, url.href);
+            return response;
+          };
+          const manifest = async () => (await (await resource('/deployment-manifest.json')).json()).commit_sha;
+          let deployed;
+          for (let attempt = 0; attempt < 56; attempt++) {
+            deployed = await manifest();
+            if (deployed === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 7500));
+          }
+          assert.equal(deployed, expected, 'Unexpected live deployment');
+          const results = [];
+          for (const lang of ['ja', 'en']) {
+            const article = '/germany/' + lang + '/events/germany-events-2027/';
+            const feature = '/germany/' + lang + '/events/nrw-carnival-2027/';
+            const html = await (await resource(article)).text();
+            assert(html.includes('href="' + origin + article + '"'));
+            assert(html.includes('href="' + feature + '"'));
+            assert(html.includes('href="https://www.helau.cc/de/pages/informationen-kinder-jugendumzug"'));
+            for (const phrase of lang === 'ja'
+              ? ['正午に出発', '総合日程では14時から', '12月26日確認']
+              : ['a noon departure from Burgplatz', 'its general calendar gives a 14:00 start', 'both checked on 26 December']) {
+              assert(html.includes(phrase), phrase);
+            }
+            const cover = html.match(/<img\b[^>]+src="([^"]+)"[^>]+class="article-hero-image"/)?.[1];
+            const map = html.match(/data-guide-media="([^"]+\.webp)"/)?.[1];
+            assert(cover && map);
+            for (const src of [cover,map]) {
+              const response = await resource(src);
+              assert.match(response.headers.get('content-type'), /^image\//);
+              assert((await response.arrayBuffer()).byteLength > 1024);
+            }
+            assert((await (await resource(feature)).text()).includes('og:title'));
+            results.push({lang, schedule:true, feature:true, images:2});
+          }
+          assert.equal(await manifest(), expected);
+          console.log(JSON.stringify({deployment: deployed, results}));
+          JS

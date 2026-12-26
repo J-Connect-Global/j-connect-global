@@ -7,11 +7,19 @@ summary: "Duolingoを5〜10分の習慣化・語彙反復に使い、予約・�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-07-16"
+last_verified: "2026-12-26"
+next_review: "2027-06-26"
 tags: ["Duolingo","アプリ","A1"]
+official_sources:
+  - title: "Duolingo German course"
+    url: "https://www.duolingo.com/course/de/en/Learn-German"
+  - title: "Duolingo公式：主要コースの学習範囲"
+    url: "https://blog.duolingo.com/courses-teach-advanced-content/"
+  - title: "Goethe-Institut：A2成人向けモデル問題"
+    url: "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf"
 canonical_url: "/germany/ja/learn-german/duolingo-german-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
 ---
 
 # Duolingoはドイツ語学習に使える？向いている人と弱点
@@ -63,6 +71,16 @@ Duolingoは、短いレッスンを毎日進めるタイプの語学学習アプ
 
 公式案内は2026年12月15日に確認。実際に表示される価格・無料体験の終了日・自動更新・解約方法は申込画面で確認してください。ここでは有料版の購入を勧めるものではありません。
 
+
+## B2まで表示されるコースで、実際に話せることを確かめる
+
+Duolingoは、ドイツ語を含む主要コースでCEFR B2までの内容を案内しています。自分のコースで利用できる範囲は、アプリのコース画面で確認します。試験を受ける予定があれば、受験する級の公式問題で、どの課題を時間内にこなせるかを確認しましょう。
+
+たとえばA2なら、公開されているGoetheのモデル問題の話す課題を一つ使います。文を入力する代わりに、相手へ質問を声に出し、答えを受けて次の質問をします。会話を始めても途中で止まる場合は、その場面だけを翌週の練習に取り入れます。
+
+[Duolingo公式：主要コースの学習範囲](https://blog.duolingo.com/courses-teach-advanced-content/)
+
+[Goethe-Institut：A2成人向けモデル問題](https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf)
 
 ## J-Connectでの使い方
 

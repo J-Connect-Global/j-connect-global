@@ -18633,6 +18633,71 @@
         "/assets/images/living/new-year-trips-bruehl-winter-taron.webp",
         "/assets/images/living/new-year-trips-bruehl-winter-taron-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waste_of_new_year_celebration_2023_at_Rheinstra%C3%9Fe_Berlin-Friedenau_04.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-berlin-new-year-debris-2023.webp",
+        "/assets/images/events/n049-berlin-new-year-debris-2023-768w.webp",
+        "/assets/images/events/n049-berlin-new-year-debris-2023-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Westpark_Muenchen_abgebranntes_Feuerwerk.JPG",
+      "author": "Usien",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-munich-westpark-debris-2012.webp",
+        "/assets/images/events/n049-munich-westpark-debris-2012-768w.webp",
+        "/assets/images/events/n049-munich-westpark-debris-2012-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AWB_K%C3%B6ln_An_Gross_St._Martin.jpg",
+      "author": "G. Friedrich",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-awb-old-town-2009.webp",
+        "/assets/images/events/n049-cologne-awb-old-town-2009-768w.webp",
+        "/assets/images/events/n049-cologne-awb-old-town-2009-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Poller_Zug_2011_Kehraus.jpg",
+      "author": "Duhon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011.webp",
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011-768w.webp",
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AWB_K%C3%B6ln%2C_Container_f%C3%BCr_Picknickabf%C3%A4lle.jpg",
+      "author": "Duhon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009.webp",
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009-768w.webp",
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009-480w.webp"
+      ]
     }
   ]
 }

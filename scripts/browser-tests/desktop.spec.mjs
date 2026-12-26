@@ -445,7 +445,7 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
   await expect(page.locator('#jobs .home-service-links a[href="/germany/ja/jobs/"]')).toHaveAccessibleName(/求人を探す/);
 
   const contrastTargets = [
-    [".home-intro p", "intro text"],
+    [".home-brand-film small", "brand film duration"],
     [".home-card-copy small", "content card metadata"],
     [".home-news-item time", "news date"],
     ["#living .home-primary", "living article action"],

@@ -69,28 +69,26 @@ for (const lang of ['ja', 'en']) {
     await expect(item).not.toContainText('→');
   });
 
-  test(lang + ' · follow a council update, compare parking zones and remove it in My', async ({page}) => {
-    await openRoute(page, base + 'events/#local-fees');
-    const card = page.locator('#local-fees');
-    await expect(card.locator('.jc-council')).toHaveAttribute('lang', lang);
-    await card.locator('[data-jcn-topic="1"]').click();
-    await expect(card.locator('[data-jcn-view]')).toContainText('Kindergeld');
-    await card.locator('[data-jcn-topic="2"]').click();
-    await card.locator('[data-jcn-zone="2"]').click();
-    await expect(card.locator('.jc-rate').last()).toContainText('€80');
-    await expect(card.locator('.jc-history')).toContainText(en ? 'Expected start' : '開始予定');
-    await card.locator('[data-jcn-follow="duesseldorf"]').click();
-    await card.locator('.jcu-status a').click();
-    await expect(page).toHaveURL(base + 'my/#my-updates');
+  test(lang + ' · news omits the regional panel while My preserves council follows', async ({page}) => {
+    for (const route of ['events/', 'events/news/germany-january-2027-changes/']) {
+      await openRoute(page, base + route);
+      await page.waitForLoadState('load');
+      await expect(page.locator('#local-fees')).toHaveCount(0);
+      await expect(page.getByText(en ? 'Local follow-up · Düsseldorf fees and decisions' : '地域の続報 ｜ デュッセルドルフ市の料金と決定の経緯', {exact:true})).toHaveCount(0);
+    }
+    await openRoute(page, base + 'my/#my-updates');
     const my = page.locator('#my-updates');
+    const toggle = my.getByRole('button', {name: en ? '+ Düsseldorf council' : '+ デュッセルドルフの市政', exact:true});
+    await toggle.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+    await toggle.click();
     const item = my.locator('.jcu-item');
-    await expect(item.locator('a').first()).toHaveAttribute('href', base + 'events/#local-fees');
+    await expect(item.locator('a').first()).toHaveAttribute('href', base + 'events/');
     await expect(item).toContainText(en ? 'Unchanged' : '変更なし');
     await item.getByRole('button', { name: unfollow, exact: true }).click();
     await expect(my.locator('.jcu-status')).toContainText(en ? 'Unfollowed' : '解除しました');
     await expect(item).toHaveCount(0);
     await page.reload({waitUntil:'domcontentloaded'});
-    await expect(my.getByRole('button', {name: en ? '+ Düsseldorf council' : '+ デュッセルドルフの市政', exact:true})).toBeVisible();
+    await expect(toggle).toBeVisible();
     await expect(item).toHaveCount(0);
   });
 
@@ -112,11 +110,15 @@ for (const lang of ['ja', 'en']) {
     await date.fill('2026-12-31');
     await planner.getByRole('button', { name: en ? 'Arriving at 20:00?' : '20時到着なら？', exact:true }).click();
     await expect(planner.locator('.jcp-ok')).toHaveCount(1);
+    await expect(planner.locator("a[href^=\"#\"]").first()).toBeVisible();
+    await planner.getByRole('button',{name:/最初に閉まる|closes first/}).click();
+    await expect(planner).toContainText(en?'1 hour after arrival':'到着から1時間');
     await expect(planner.locator('.jcp-ok')).toContainText(en ? 'Heumarkt' : 'ホイマルクト');
     await follow();
 
     await openRoute(page, base + registration + '#visit-planner');
     await date.fill('2026-12-28');
+    await expect(planner.locator('a[href*="bonn.de"]')).toHaveCount(1);
     await expect(planner.locator('.jcp-card').first()).toContainText(en ? 'All nine centres are closed' : '9窓口とも休業');
     await planner.getByRole('button', { name: en ? /4 Jan 2027/ : /1月4日/ }).click();
     await expect(date).toHaveValue('2027-01-04');
@@ -142,12 +144,15 @@ for (const lang of ['ja','en']) {
     const base='/germany/'+lang+'/';
     await openRoute(page,base+'living/travel/#photo-search');
     const photos=page.locator('#photo-search');
+    await photos.locator('input').fill(lang==='ja'?'ゾウ':'elephants');
+    await expect(photos.locator('.jcu-photos a')).toHaveCount(2);
     await photos.locator('input').fill(lang==='ja'?'木組み':'timber');
     await expect(photos.locator('.jcu-photos a[href*="strasbourg-weekend-trip"]')).toHaveCount(1);
     await openRoute(page,base+'living/elterngeld-guide-germany/#form-changes');
     await page.locator('#form-changes').getByRole('button',{name:'ab 01.09.2021'}).click();
     await expect(page.locator('#form-changes')).toContainText('GdB');
     await openRoute(page,base+'community/#access-reports');
+    await expect(page.locator('#access-reports a[href*="jcVisit=dus-"]')).toHaveCount(2);
     const report=page.locator('#access-reports a[href*="jcVisit=port-yes"]');
     await report.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
     await report.click();

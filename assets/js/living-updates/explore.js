@@ -2,6 +2,22 @@ import {countReports,reportDay} from './state.js';
 
 // Search approved photos already visible in the travel index. Never infer accessibility from a photo.
 const scenes={
+  'namibia-travel-guide':'namibia ナミビア 砂丘 砂漠 dune desert',
+  'armenia-travel-guide':'armenia アルメニア エレバン モスク 青 ドーム mosque Yerevan blue dome',
+  'kenya-travel-guide':'kenya ケニア ゾウ 草原 自然 elephant savanna nature',
+  'turkey-travel-guide':'turkey トルコ カッパドキア 気球 岩山 Cappadocia balloon rock Türkiye',
+  'egypt-travel-guide':'egypt エジプト ギザ ピラミッド Giza pyramid',
+  'south-africa-travel-guide':'south africa 南アフリカ 岩山 湾 海 水辺 mountain bay sea waterfront',
+  'tanzania-travel-guide':'tanzania タンザニア 海 砂浜 ヤシ 水辺 beach sea palm waterfront',
+  'morocco-travel-guide':'morocco モロッコ 城塞集落 丘 village hill',
+  'uae-travel-guide':'uae ドバイ ブルジュ ハリファ 塔 ヤシ Dubai Burj Khalifa tower palm',
+  'jordan-travel-guide':'jordan ヨルダン ペトラ 遺跡 岩山 Petra ruins monastery',
+  'botswana-travel-guide':'botswana ボツワナ ゾウ 水辺 自然 elephant waterfront nature',
+  'zambia-travel-guide':'zambia ザンビア 滝 峡谷 自然 waterfall gorge nature Victoria Falls',
+  'zimbabwe-travel-guide':'zimbabwe ジンバブエ 滝 虹 自然 waterfall rainbow nature Victoria Falls',
+  'lesotho-travel-guide':'lesotho レソト 円すい 屋根 建築 roof architecture',
+  'iran-culture-guide':'iran イラン ペルセポリス 柱 遺跡 Persepolis column ruins',
+
   'aachen-day-trip':'大聖堂 教会 アーヘン 旧市街 建築 cathedral church old town architecture',
   'cologne-city-guide':'教会 ケルン 旧市街 建築 church old town architecture Köln Cologne',
   'strasbourg-weekend-trip':'運河 水辺 川沿い 木組み 旧市街 ストラスブール canal river waterfront timber old town',
@@ -24,6 +40,9 @@ const fold = text => text.normalize('NFKC').toLowerCase()
   .replace(/[äöüó]/g,c=>({ä:'a',ö:'o',ü:'u',ó:'o'})[c]).replace(/ß/g,'ss')
   .replace(/['’]s\b/g,'').replace(/[-‐‑–]/g,' ').replace(/\s+/g,' ').trim();
 const aliases = [
+  'ゾウ|elephant|象|elephants|elefant|elefanten','滝|waterfall|たき|waterfalls|wasserfall',
+  '砂丘|dune|dunes|düne','気球|balloon|熱気球|hot air balloon|balloons','遺跡|ruins|ruin',
+  'ケニア|Kenya','ボツワナ|Botswana','ザンビア|Zambia','ジンバブエ|Zimbabwe',
   '木組み|timber|木組みの家|木組みの建物|木組み家屋|木組みの家屋|木組|きぐみ|きぐみの家|きぐみのいえ|ファッハヴェルク|half timbered houses|half timbered|timber framed houses|timber framed|timber houses|fachwerk|fachwerkhauser',
   '旧市街|old town|きゅうしがい|歴史地区|oldtown|historic centre|historic center|altstadt',
   '川沿い|river|川ぞい|かわぞい|川辺|河畔|riverside|riverbank|flussufer',
@@ -129,7 +148,7 @@ export function photos({main,t,panel,el,button,status}){
       grid.append(group);
     }
   }
-  for(const word of [t('水辺','waterfront'),t('夕暮れ','sunset'),t('木組み','timber'),t('旧市街','old town'),t('広場','square'),'']){
+  for(const word of [t('水辺','waterfront'),t('夕暮れ','sunset'),t('木組み','timber'),t('旧市街','old town'),t('広場','square'),t('ゾウ','elephant'),t('滝','waterfall'),t('遺跡','ruins'),'']){
     tags.append(button(word||t('すべて','All'),()=>use(word)));
   }
   search.addEventListener('input',e=>{if(!e.isComposing)show();});
@@ -164,15 +183,22 @@ export function forms({t,panel,el,link,button},body){
   }
   dates.forEach((s,i)=>bar.append(button('ab '+s,()=>render(i))));
   render(1);
+  const annex=el('details');
+  annex.append(el('summary',t('別紙を見比べる（NRW公式PDF）','Compare supporting forms (NRW PDFs)')));
+  annex.append(el('p',t('出生後の収益計算','Profit after birth')),link('PDF · nach Geburt','https://www.familienportal.nrw/sites/default/files/2024-03/Gewinnermittlung%20nach%20Geburt%20BEEG%20NRW%20Stand%20April%202024.pdf'));
+  annex.append(el('p',t('出生前の収益計算','Profit before birth')),link('PDF · vor Geburt','https://www.familienportal.nrw/sites/default/files/2024-03/Gewinnermittlung%20vor%20Geburt%20BEEG%20NRW%20Stand%20April%202024.pdf'));
+  annex.append(el('p',t('自営業の税・社会保険料','Taxes and social contributions for self-employment')),link('PDF · Selbstständige','https://www.familienportal.nrw/sites/default/files/2024-03/Angaben%20zu%20Steuern%20und%20Sozialabgaben%20Selbststa%CC%88ndige%20BEEG%20NRW%20Stand%20April%202024_0.pdf'));
+  annex.append(el('p',t('国外勤務等の税・社会保険料','Taxes and social contributions for work abroad and related cases')),link('PDF · Ausland','https://www.familienportal.nrw/sites/default/files/2024-03/Angaben%20zu%20Steuern%20und%20Sozialabgaben%20Ausland%20BEEG%20NRW%20Stand%20April%202024.pdf'));
+  root.append(annex);
   root.append(el('small',t('空欄の公式様式の主な差です。旧版の受理、個別の受給資格、必要な添付書類は担当窓口に確認してください。','Selected differences in blank official forms. Ask the office about older versions, eligibility and documents for your case.')),link(t('NRW州の申請案内・最新版','NRW application portal and latest forms'),'https://www.familienportal.nrw/de/elterngeld'));
 }
 
-const places={port:['ケルン港','Cologne Harbour'],dom:['大聖堂前','Cathedral market'],heumarkt:['ホイマルクト','Heumarkt']};
+const places={dus:['デュッセルドルフ中心部','Central Düsseldorf'],port:['ケルン港','Cologne Harbour'],dom:['大聖堂前','Cathedral market'],heumarkt:['ホイマルクト','Heumarkt']};
 function todayBerlin(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(new Date());}
 export async function reports({main,base,t,el,panel,link,status}){
   // Keep the search, filters and list controls aligned with the jobs directory.
   const guide=main.querySelector('.community-guide');
-  const root=panel(guide||main.lastElementChild,t('ケルンの冬 ｜ ベビーカーで入れましたか？','Cologne in winter · Could you enter with a stroller?'),'access-reports',!!guide);
+  const root=panel(guide||main.lastElementChild,t('ケルンとデュッセルドルフの冬 ｜ ベビーカーで入れましたか？','Cologne and Düsseldorf · Could you enter with a stroller?'),'access-reports',!!guide);
   root.append(el('p',t('2026/27年冬の各会場の開催日で、過去90日以内の訪問報告を集計。読者の訪問時の経験で、公式の通行保証ではありません。','Public visits reported for scheduled market days in winter 2026/27 within the past 90 days. Individual visits do not establish current accessibility.')));
   const summary=status(root);
   root.append(link(t('ケルン港のバリアフリー案内','Official harbour access information'),'https://hafen-weihnachtsmarkt.de/de/besuch'),
@@ -208,7 +234,7 @@ export async function reports({main,base,t,el,panel,link,status}){
   root.parentElement.addEventListener('toggle',load);load();
 }
 export function draft({t,el,button,status}){
-  const match=new URLSearchParams(location.search).get('jcVisit')?.match(/^(port|heumarkt|dom)-(yes|no)$/);
+  const match=new URLSearchParams(location.search).get('jcVisit')?.match(/^(port|heumarkt|dom|dus)-(yes|no)$/);
   const form=document.querySelector('#postForm');
   if(!match||!form)return;
   const [,site,choice]=match;

@@ -273,10 +273,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![フェルウェの製紙水車（2014年撮影）](/assets/images/living/weekend-travel-11-07.webp "フェルウェの製紙水車（2014年撮影）")
 :::
 
-- **オランダ・片道**　車 1時間15分～1時間40分。鉄道・バス Arnhem Centraalまで1時間15分～1時間50分。園へはさらに市バス3番。
-- **おすすめの季節・子連れ**　冬の特別期は2027年1月10日まで。1月11日〜2月12日は全園休園。再開後の閑散期は歴史的建物の内部を見られず、園内トラムも休止。入園日と公開範囲を先に確認。
+- **オランダ・片道**　車 1時間15分～1時間40分。RE19直通はArnhem Centraalまで約1時間50分。園へは市バス3番、降車後約450m。
+- **おすすめの季節・子連れ**　冬の特別期は2027年1月10日まで。2026年12月31日は全館17時終了、元日は休園。1月11日〜2月12日も全園休園。再開後の閑散期は歴史的建物の内部を見られず、園内トラムも休止。
 - **現地予算と予約**　大人1人1日€30～55。公式Ticket shopで訪問日を選択。駅からはOpenluchtmuseum停留所下車。
-- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/nl/openingstijden) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/nl/openingstijden) ／ [RE19時刻表（12月26日確認）](https://www.vias-online.de/wp-content/uploads/sites/5/2026/12/NRN_RE19_Kundenfahrplan_13_12_2026_12_06_2027.pdf) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### マーストリヒト（Maastricht）
 

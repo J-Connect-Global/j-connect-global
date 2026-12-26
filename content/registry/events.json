@@ -7432,10 +7432,11 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-08"
     },
     "related_articles": [
+      "nrw-carnival-2027",
       "rhineland-carnival-11-11",
       "duesseldorf-carnival-2026-27-guide",
       "cologne-city-guide",
@@ -7443,6 +7444,10 @@
       "nrw-school-holidays-2026-2027"
     ],
     "official_sources": [
+      {
+        "title": "ケルン観光局｜街頭カーニバルの主な行事",
+        "url": "https://www.koelntourismus.de/erlebnisse-lifestyle/karneval"
+      },
       {
         "title": "ケルン市：カーニバルシーズンの日程",
         "url": "https://www.stadt-koeln.de/artikel/08212/index.html"
@@ -7568,7 +7573,7 @@
     "category": "季節行事",
     "summary": "2027年2月4日は南の城門で「ヤンとグリート」の劇、7日は学校と地区の行列、8日は風刺の山車が進むバラの月曜日。幽霊の行列はひと足早い1月30日です。日を選ぶ手がかりと、行列の時刻・交通規制の確かめ方をまとめました。",
     "published_at": "2026-10-31",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "tags": [
       "カーニバル",
       "ケルン",
@@ -7579,7 +7584,7 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-26",
     "city": "ケルン",
     "location": "クロートヴィヒ広場、市中心部、各地区（行事ごとに異なる）",
     "event_date": "2026-11-11 開幕／2027-01-30 幽霊の行列／2027-02-04〜2027-02-10 街頭カーニバルから灰の水曜日まで",
@@ -7608,10 +7613,11 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-05"
     },
     "related_articles": [
+      "nrw-carnival-2027",
       "rhineland-carnival-11-11",
       "cologne-carnival-2026-27-guide",
       "duesseldorf-city-guide",
@@ -7619,6 +7625,10 @@
       "nrw-school-holidays-2026-2027"
     ],
     "official_sources": [
+      {
+        "title": "主催委員会｜2月6日の子どもパレード専用経路図と出発案内",
+        "url": "https://www.helau.cc/de/pages/informationen-kinder-jugendumzug"
+      },
       {
         "title": "デュッセルドルフ・カーニバル委員会：2026/27年シーズンの催し",
         "url": "https://www.helau.cc/de/pages/veranstaltungen-3"
@@ -7732,7 +7742,7 @@
     "category": "季節行事",
     "summary": "2027年2月6日は子どもと若者の行列、7日はケーニヒスアレーの仮装散歩、8日は風刺の山車を迎えるバラの月曜日。市庁舎の観覧席、行列が通る順番、旧市街のガラス容器禁止の日時と区域を紹介します。",
     "published_at": "2026-10-31",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "tags": [
       "カーニバル",
       "デュッセルドルフ",
@@ -7743,7 +7753,7 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-26",
     "city": "デュッセルドルフ",
     "location": "市庁舎前のマルクト広場、旧市街、ケーニヒスアレー、市中心部の行列ルートなど",
     "event_date": "2026-11-11 ホッペディッツの目覚め／2027-02-04〜2027-02-10 街頭カーニバル",
@@ -11737,5 +11747,125 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-05"
     }
+  },
+  {
+    "id": "E-KAR-NRW-27",
+    "slug": "nrw-carnival-2027",
+    "url": "/germany/ja/events/nrw-carnival-2027/",
+    "markdown_path": "/content/events/nrw-carnival-2027.md",
+    "home_visible": true,
+    "home_order": 1,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-22"
+    },
+    "image_url": "/assets/img/events/rhineland-carnival-11-11.webp",
+    "image_caption": "ケルンのタンツブルンネンに舞う紙吹雪。過去のカーニバル開幕の様子"
+  },
+  {
+    "id": "E-KAR-BONN-27",
+    "slug": "bonn-carnival-2026-27-guide",
+    "url": "/germany/ja/events/bonn-carnival-2026-27-guide/",
+    "markdown_path": "/content/events/bonn-carnival-2026-27-guide.md",
+    "home_visible": false,
+    "home_order": 83,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-22"
+    },
+    "image_url": "/assets/images/events/karneval-2027/bonn-01.webp",
+    "image_caption": "ボン｜手を振るカーニバルの王子（2018年）"
+  },
+  {
+    "id": "E-KAR-AACHEN-27",
+    "slug": "aachen-carnival-2026-27-guide",
+    "url": "/germany/ja/events/aachen-carnival-2026-27-guide/",
+    "markdown_path": "/content/events/aachen-carnival-2026-27-guide.md",
+    "home_visible": false,
+    "home_order": 84,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-22"
+    },
+    "image_url": "/assets/images/events/karneval-2027/aachen-01.webp",
+    "image_caption": "アーヘン｜コルネリミュンスターの野外舞台で踊るダンス隊（2016年）"
+  },
+  {
+    "id": "E-KAR-MUENSTER-27",
+    "slug": "muenster-carnival-2026-27-guide",
+    "url": "/germany/ja/events/muenster-carnival-2026-27-guide/",
+    "markdown_path": "/content/events/muenster-carnival-2026-27-guide.md",
+    "home_visible": false,
+    "home_order": 85,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-22"
+    },
+    "image_url": "/assets/images/events/karneval-2027/muenster-01.webp",
+    "image_caption": "ミュンスター｜オレンジ色の衣装と旗が彩る行列（2023年）"
+  },
+  {
+    "id": "E-KAR-DORTMUND-27",
+    "slug": "dortmund-carnival-2026-27-guide",
+    "url": "/germany/ja/events/dortmund-carnival-2026-27-guide/",
+    "markdown_path": "/content/events/dortmund-carnival-2026-27-guide.md",
+    "home_visible": false,
+    "home_order": 86,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-22"
+    },
+    "image_url": "/assets/images/events/karneval-2027/dortmund-01.webp",
+    "image_caption": "ドルトムント｜赤い山車から顔を出す魔女たち（2011年）"
+  },
+  {
+    "id": "E-KAR-MOENCHENGLADBACH-27",
+    "slug": "moenchengladbach-carnival-2026-27-guide",
+    "url": "/germany/ja/events/moenchengladbach-carnival-2026-27-guide/",
+    "markdown_path": "/content/events/moenchengladbach-carnival-2026-27-guide.md",
+    "home_visible": false,
+    "home_order": 87,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-22"
+    },
+    "image_url": "/assets/images/events/karneval-2027/moenchengladbach-01.webp",
+    "image_caption": "メンヒェングラートバッハ｜白馬をかたどった山車（2014年）"
   }
 ]

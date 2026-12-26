@@ -6,6 +6,8 @@ category: "季節行事"
 title: "ケルンのカーニバル2026/27｜11月11日の開幕から、バラの月曜日の行列まで"
 summary: "2027年2月4日は南の城門で「ヤンとグリート」の劇、7日は学校と地区の行列、8日は風刺の山車が進むバラの月曜日。幽霊の行列はひと足早い1月30日です。日を選ぶ手がかりと、行列の時刻・交通規制の確かめ方をまとめました。"
 official_sources:
+  - title: "ケルン観光局｜街頭カーニバルの主な行事"
+    url: "https://www.koelntourismus.de/erlebnisse-lifestyle/karneval"
   - title: "ケルン市：カーニバルシーズンの日程"
     url: "https://www.stadt-koeln.de/artikel/08212/index.html"
   - title: "ケルン市：11月11日の旧市街周辺の交通規制（2026年）"
@@ -66,7 +68,7 @@ official_sources:
     url: "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
   - title: "bass.schule.nrw｜学校が日を決める休暇"
     url: "https://bass.schule.nrw/191.htm"
-related_articles: ["rhineland-carnival-11-11", "duesseldorf-carnival-2026-27-guide", "cologne-city-guide", "nrw-public-holidays-2027", "nrw-school-holidays-2026-2027"]
+related_articles: ["nrw-carnival-2027", "rhineland-carnival-11-11", "duesseldorf-carnival-2026-27-guide", "cologne-city-guide", "nrw-public-holidays-2027", "nrw-school-holidays-2026-2027"]
 city: "ケルン"
 location: "クロートヴィヒ広場、市中心部、各地区（行事ごとに異なる）"
 event_date: "2026-11-11 開幕／2027-01-30 幽霊の行列／2027-02-04〜2027-02-10 街頭カーニバルから灰の水曜日まで"
@@ -76,8 +78,8 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-31"
-updated_at: "2026-12-24"
-last_verified: "2026-12-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/cologne-carnival-2026-27-guide/"
 official_url: "https://koelnerkarneval.de/"
 image: "/assets/img/events/cologne-carnival-2026-27-guide.webp"
@@ -89,6 +91,8 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 # ケルンのカーニバル2026/27｜11月11日の開幕から、バラの月曜日の行列まで
 
 日曜日に見た手作りの衣装が、月曜日の大行列にも現れる。ケルンでは、地区の仮装グループが日曜の審査で選ばれると、翌日の大舞台にも進めます。日曜はその年の力作を見つける日。月曜は、風刺の山車と楽隊の間に、昨日の顔ぶれを探す楽しみもあります。
+
+[NRWの7都市を日程と地図で比べる](/germany/ja/events/nrw-carnival-2027/)
 
 ## 2027年のケルン、どの日に何を見る？
 
@@ -105,23 +109,17 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 
 [市の主要日程](https://www.stadt-koeln.de/artikel/08212/index.html) · [今季の行事一覧](https://www.koeln.de/karneval/veranstaltungen-termine-karneval/) · [幽霊の行列の最新案内](https://www.geisterzug.de/)
 
-### 地図にある三つの場所の読み方
+## 街の見どころと会場マップ
 
-| 地点 | 場所 | この記事での役割 |
-| --- | --- | --- |
-| 1 | クロートヴィヒ広場のゼヴェリン門 | 2月4日の劇の舞台 |
-| 2 | 旧市街のホイマルクト広場 | 11月11日の開幕会場 |
-| 3 | 学生街のラーテナウ広場 | 11月11日の通行規制が及んだ一角 |
+南の城門、旧市街、西の学生街に加え、土曜に楽隊が集まる広場と木曜の開幕会場を載せました。番号は行列の順番を表しません。
 
-地点1は旧市街の南、地点3は西の学生街にあります。地点2と3は2026年11月の開幕を振り返るための目印です。番号は行列の順番を表しません。2027年の経路や規制の境界は、各行事と市の発表で確かめてください。
-
-![ケルン旧市街南の①ゼヴェリン門、②ホイマルクト広場、西の③ラーテナウ広場](/assets/images/events/cologne-carnival-2026-27-guide-guide-map-v2.webp "①は2月4日の劇の舞台。②と③は11月の開幕を振り返るための地点です。行列の経路や規制範囲は示していません。編集部作成の概略図（縮尺不同）。")
+:::carnival-map
 
 ## 城門の芝居、手作りの衣装、風刺の山車
 
 ### 1. クロートヴィヒ広場のゼヴェリン門で、ヤンとグリートに会う [Google マップ](https://www.google.com/maps/search/?api=1&query=50.921939%2C6.959261)
 
-:::photo-gallery
+:::market-venue-gallery
 ![クロートヴィヒ広場の奥に立つゼヴェリン門（2017年）](/assets/images/events/cologne-carnival-gate-01.webp "クロートヴィヒ広場の奥に立つゼヴェリン門（2017年）")
 ![放射状に道が延びる広場を真上から。8枚の空撮写真を接合したもの（2020年）](/assets/images/events/cologne-carnival-gate-02.webp "放射状に道が延びる広場を真上から。8枚の空撮写真を接合したもの（2020年）")
 ![門に取り付けられたヤン・フォン・ヴェルト騎馬隊の記念板（2021年）](/assets/images/events/cologne-carnival-gate-03.webp "門に取り付けられたヤン・フォン・ヴェルト騎馬隊の記念板（2021年）")
@@ -140,7 +138,7 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 
 ### 日曜は看板と衣装を一緒に見る
 
-:::photo-gallery
+:::market-venue-gallery
 ![大聖堂を背に、赤と白の仮装で進む日曜の行列（2012年）](/assets/images/events/cologne-carnival-sunday-01.webp "大聖堂を背に、赤と白の仮装で進む日曜の行列（2012年）")
 ![自転車を押して進む緑と黄色のグループ（2012年）](/assets/images/events/cologne-carnival-sunday-02.webp "自転車を押して進む緑と黄色のグループ（2012年）")
 ![通りの奥まで続く行列。教会の大きさと見比べてみたい（2012年）](/assets/images/events/cologne-carnival-sunday-03.webp "通りの奥まで続く行列。教会の大きさと見比べてみたい（2012年）")
@@ -160,7 +158,7 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 
 ### バラの月曜日、10時にどこにいればいい？
 
-:::photo-gallery
+:::market-venue-gallery
 ![青い制服の隊が乗る山車と、両側から迎える観衆（2019年）](/assets/images/events/cologne-carnival-monday-01.webp "青い制服の隊が乗る山車と、両側から迎える観衆（2019年）")
 ![騎馬隊と、それを見下ろす窓辺の人々（2023年）](/assets/images/events/cologne-carnival-monday-02.webp "騎馬隊と、それを見下ろす窓辺の人々（2023年）")
 ![大きな飾りをつけた徒歩の一団と、すぐ隣に並ぶ見物客（2023年）](/assets/images/events/cologne-carnival-monday-03.webp "大きな飾りをつけた徒歩の一団と、すぐ隣に並ぶ見物客（2023年）")
@@ -199,7 +197,7 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 
 ## 1月30日の夜、自分も幽霊になって歩く
 
-:::photo-gallery
+:::market-venue-gallery
 ![ケルン方言で「幽霊の行列」と書いた幕の前を行く白いお化け（2026年）](/assets/images/events/cologne-carnival-ghost-01.webp "ケルン方言で「幽霊の行列」と書いた幕の前を行く白いお化け（2026年）")
 ![門の下を行く隊列。アイゲルシュタインを通った年（2025年）](/assets/images/events/cologne-carnival-ghost-02.webp "門の下を行く隊列。アイゲルシュタインを通った年（2025年）")
 ![暗がりで輪郭が光る道化の仮面（2026年）](/assets/images/events/cologne-carnival-ghost-03.webp "暗がりで輪郭が光る道化の仮面（2026年）")
@@ -250,7 +248,7 @@ KVBはケルンの市内交通を運行しています。案内の「Haltestelle
 
 ## 「Kölle Alaaf!」と、王子・農夫・乙女の三人組
 
-:::photo-gallery
+:::market-venue-gallery
 ![夜の大聖堂を背景に浮かび上がる金色の翼（2013年）](/assets/images/events/cologne-carnival-trio-01.webp "夜の大聖堂を背景に浮かび上がる金色の翼（2013年）")
 ![二体の金色の獣を載せて進む山車（2013年）](/assets/images/events/cologne-carnival-trio-02.webp "二体の金色の獣を載せて進む山車（2013年）")
 ![大きな赤い球をかたどった山車と沿道の人々（2013年）](/assets/images/events/cologne-carnival-trio-03.webp "大きな赤い球をかたどった山車と沿道の人々（2013年）")
@@ -297,4 +295,4 @@ KVBはケルンの市内交通を運行しています。案内の「Haltestelle
 
 [ケルン市がたどる祭りの歴史](https://www.stadt-koeln.de/artikel/05206/index.html) · [11月11日と掛け声の由来](/germany/ja/events/columns/rhineland-carnival-11-11/) · [デュッセルドルフのカーニバル](/germany/ja/events/duesseldorf-carnival-2026-27-guide/) · [ケルン街歩きガイド](/germany/ja/living/cologne-city-guide/)
 
-ケルン市、主催者、交通機関と地域の行事案内を2026年12月15日に確認しました。写真は各キャプションに記した年の記録です。
+開催情報は2026年12月26日に確認しました。写真は過去の行事や街並みの記録です。

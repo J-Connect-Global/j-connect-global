@@ -1,0 +1,60 @@
+.ks-panel, .ks-places {
+  --ks-ink:#111f42;
+  --ks-wine:#aa123c;
+  --ks-gold:#f7ce7f;
+  --ks-paper:#fffaf0;
+  color-scheme:light;
+}
+.ks-panel {margin:1rem 0}
+.ks-art {
+  background:#112950 url("/assets/images/events/karneval-2027/festival.webp") center / cover no-repeat;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 6px 20px #071a3826;
+  isolation:isolate;
+}
+.ks-map {display:block;width:100%;height:auto;aspect-ratio:3/2}
+.ks-map text {font-family:Georgia,"Times New Roman",serif;font-weight:700;text-anchor:middle;pointer-events:none}
+.ks-map a {cursor:pointer;text-decoration:none}
+.ks-map a:is(:hover,:focus-visible) .ks-plaque {stroke:#ed3656;stroke-width:6;fill:white}
+.ks-panel small {display:block;font-size:.78rem;line-height:1.55;margin:.6rem 0;overflow-wrap:anywhere}
+.ks-panel .cologne-map-switches [aria-selected="true"] {background:var(--ks-wine);color:white}
+.ks-panel .cologne-map-google {padding:1rem;border-radius:12px;background:var(--ks-paper);color:var(--ks-ink)}
+.ks-panel .cologne-map-google a {color:#143865;text-decoration:underline}
+.ks-panel select {max-width:100%;font:inherit;color:#132243;padding:.5rem;border:1px solid #c19144;border-radius:6px;background:#fff;margin-block:.6rem}
+.ks-panel .cologne-map-google iframe {width:100%;height:clamp(280px,48vh,520px);border:0;border-radius:8px}
+.ks-places {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:16px;margin:1.2rem 0 2rem}
+.ks-point {display:flex;flex-direction:column;min-width:0;background:var(--ks-paper);color:var(--ks-ink);box-shadow:0 4px 12px #11285c0e;border:1px solid #e6d3ac;border-radius:14px;overflow:hidden;scroll-margin-top:185px}
+.ks-point:is(:target,:focus-visible){outline:3px solid #e54562;outline-offset:3px}
+.ks-point .ks-copy {padding:16px;flex:auto;display:flex;flex-direction:column;gap:8px}
+.ks-name {display:flex;align-items:center;gap:10px;font-size:1.12rem;line-height:1.4;overflow-wrap:anywhere}
+.ks-number {display:grid;place-items:center;flex:none;width:2rem;height:2rem;background:var(--ks-wine);box-shadow:0 0 0 2px var(--ks-gold);border-radius:50%;font:bold 1.24rem Georgia,serif;color:#fff}
+.ks-meta {display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;font-size:.88rem;line-height:1.4;overflow-wrap:anywhere}
+.ks-meta b {color:#97163e;font-variant-numeric:tabular-nums}
+.ks-places .ks-point p {color:var(--ks-ink);margin:0 0 .45rem;font-size:.95rem;line-height:1.7}
+.ks-places .ks-point figure {margin:0;padding:0;border:0;background:var(--ks-ink);color:#fff;border-radius:0}
+.ks-places .ks-point .ks-photo {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:0}
+.ks-places .ks-point figcaption {color:#fff4d8;background:var(--ks-ink);text-align:left;margin:0;font-size:.78rem;padding:5px 13px;overflow-wrap:anywhere}
+.ks-places .ks-point :is(summary,figcaption a,figcaption span) {cursor:pointer;color:#fff4d8}
+.ks-links {margin-top:auto;display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.ks-places .ks-links a {color:#214266;font-size:.9rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.ks-places .ks-links a.ks-read {padding:10px 14px;border-radius:24px;color:white;background:var(--ks-wine);text-decoration:none}
+.ks-places .ks-links a.ks-read:is(:hover,:focus-visible){background:var(--ks-ink)}
+.ks-places .ks-links a.ks-read::after {content:" ›"}
+.ks-places .ks-name strong {color:#111f42}
+@media(min-width:700px) {
+  .ks-cities .ks-point:last-child:nth-child(odd) {grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px) {
+  .ks-panel :is(.cologne-map-switches, .cologne-map-switches button){max-width:100%;font-size:.82rem}
+  .ks-panel .cologne-map-switches button {padding:9px 10px}
+  .ks-art {overflow-x:auto;overscroll-behavior-inline:contain}
+  .ks-map {min-width:0}
+  .ks-point {scroll-margin-top:130px}
+}
+.ks-cities .ks-point[hidden] {display:none!important}
+.ks-filter {display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:1rem}
+.ks-filter button {min-height:40px;padding:6px 12px;border:1px solid #aeb8c9;border-radius:22px;background:#fff;color:#152341;font:inherit;font-weight:bold;font-size:.94rem;cursor:pointer}
+.ks-filter button:is(:hover,:focus-visible) {outline:2px solid #d78342;outline-offset:1px}
+.ks-filter button[aria-pressed="true"] {background:#a7113a;color:#fff;border-color:#a7113a}
+.ks-filter [role="status"] {font-size:.87rem;font-weight:bold;margin-inline-start:5px}

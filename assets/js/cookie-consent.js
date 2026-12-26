@@ -6,6 +6,31 @@
   const GA_MEASUREMENT_ID = "G-BSKBFKQY19";
   const STORAGE_KEY = "jconnect_cookie_consent"; // accepted / denied
   const LEGACY_STORAGE_KEY = "ng_cookie_consent";
+  const OWNER_OPTOUT_KEY = "jconnect_analytics_optout";
+
+  // A browser-local preference, not an authentication or geographic rule.
+  // The query switch forces navigation even from the same page. Remove it
+  // before analytics initialization, preserving all other URL components.
+  function readAnalyticsOptOut() {
+    const url = new URL(location.href);
+    const values = url.searchParams.getAll("jc_analytics");
+    const choice = values.length === 1 ? values[0] : null;
+    if (choice === "off" || choice === "on") {
+      try {
+        if (choice === "off") localStorage.setItem(OWNER_OPTOUT_KEY, "true");
+        else localStorage.removeItem(OWNER_OPTOUT_KEY);
+      } catch (_) {
+        // Storage can be blocked; still honor an opt-out for this page.
+        if (choice === "off") return true;
+      }
+      url.searchParams.delete("jc_analytics");
+      try { history.replaceState(history.state, "", url.pathname + url.search + url.hash); } catch (_) {}
+    }
+    try { return localStorage.getItem(OWNER_OPTOUT_KEY) === "true"; }
+    catch (_) { return false; }
+  }
+  const analyticsOptOut = readAnalyticsOptOut();
+  if (analyticsOptOut) window["ga-disable-" + GA_MEASUREMENT_ID] = true;
   const IS_GERMANY_JA_PAGE = location.pathname === "/germany/ja" || location.pathname.indexOf("/germany/ja/") === 0;
 
   const isEditorialPage = () => /^\/germany\/(?:ja|en)\/(?:living|events)(?:\/|$)/.test(location.pathname)
@@ -26,6 +51,7 @@
   // GA4 Loader（同意後のみ実行）
   // -------------------------------
   function loadGA() {
+    if (analyticsOptOut) return;
     if (!IS_GERMANY_JA_PAGE && !isEditorialPage()) return;
     if (/^\/germany\/(?:ja|en)\/my(?:\/|$)/.test(location.pathname)) return;
 

@@ -80,6 +80,8 @@ official_sources:
 
 「規制を減らす」「デジタル化する」という言葉だけでなく、提出項目、回数、処理時間が具体的にどう変わるかを見ると、生活者にとっての価値を判断しやすくなります。
 
+統計の見方として、[連邦銀行の企業調査](https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-july-2026-1003480?article=bureaucratic-burdens-in-germany-s-corporate-sector-causes-and-effects-1001558)を読むときは、企業の事務負担と個人が提出する書類を分けて考えましょう。入社前なら[雇用契約の確認項目](/germany/ja/living/employment-contract-germany/)で、勤務開始日と担当窓口を控えておけます。
+
 ## まとめ
 
 約7％という数字は、企業が感じる手続き負担が重くなったという調査上の警告で、税率でも全国一律の実額でもありません。小規模な会社ほど本業へ使える時間を失いやすく、働き方や地域サービスへ間接的に影響する可能性があります。簡素化の効果は、必要な保護を残しながら重複入力と待ち時間が本当に減ったかで見ていく必要があります。

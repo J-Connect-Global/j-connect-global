@@ -87,6 +87,8 @@ official_sources:
 
 雇用統計は背景を知る資料で、個人の権利や採用結果を決めるものではありません。
 
+自分の雇用契約が終わるときは、[連邦雇用庁の手続き案内](https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld)で「arbeitsuchend」と「arbeitslos」を探し、[失業給付の申請手順](/germany/ja/living/unemployment-benefit-germany/)と照らして、それぞれの登録日を控えてください。
+
 ## まとめ
 
 2026年7月に登録失業者が300万人台となったことは注意すべき動きですが、未調整の増加には夏の季節要因があります。仕事探しでは職種・地域ごとの求人を見て、契約終了が分かった人は求職・失業登録、健康保険、在留資格を先に確認してください。全国統計の解釈より、自分の期限を守ることが重要です。

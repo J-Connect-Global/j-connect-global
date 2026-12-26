@@ -103,3 +103,5 @@ image_credit: "J-Connect"
 大家から証明書が届かないときは？~Könnten Sie mir bitte die Wohnungsgeberbestätigung ausstellen?~「入居証明書を発行していただけますか」。発行を断られた場合や期限内に受け取れない場合は、第19条に従い速やかに登録当局へ知らせます。
 申請後に何を保存する？~Meldebestätigung~送信時の受付画面と、市が処理した後の登録確認書を区別します。確認書をダウンロードし、住所と氏名を確認してください。
 :::
+
+手元の書類は[オンライン住民登録の公式窓口](https://wohnsitzanmeldung.gov.de/)と[住民登録の持ち物一覧](/germany/ja/living/anmeldung-guide/)を見比べ、オンラインで入力する情報と窓口に持参する原本に分けて準備しましょう。

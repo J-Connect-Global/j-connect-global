@@ -40,7 +40,7 @@ official_sources:
     url: "https://www.duesseldorf.de/stadtbuechereien"
 review:
   status: "reviewed"
-  reviewed_by: "J-Connect編集部（2026-11-21、デュッセルドルフ市・AWISTA・キャンペーン公式案内を照合）"
+  reviewed_by: "J-Connect Global editorial"
   last_reviewed_at: "2026-12-26"
   next_review_due: "2027-06-26"
 disclaimer_type: "event"

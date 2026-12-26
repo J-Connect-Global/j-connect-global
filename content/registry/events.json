@@ -2419,6 +2419,14 @@
     "summary": "2026年11月8日、コメルン野外博物館で聖マルティンの行列。ランタン、マントを分ける物語、人形型のパンから、ラインラントで受け継がれる秋の文化を読み解きます。",
     "official_sources": [
       {
+        "title": "LVRのラインラント方言辞典：Weckmann",
+        "url": "https://dat-portal.lvr.de/woerterbuch?page=275"
+      },
+      {
+        "title": "メヒャーニヒ市：コメルン野外博物館",
+        "url": "https://www.mechernich.de/tourismus-und-freizeit/erlebenswert/lvr-freilichtmuseum-kommern"
+      },
+      {
         "title": "メヒャーニヒ市：2026年の聖マルティン行列一覧",
         "url": "https://www.mechernich.de/detail/martinszuege-im-stadtgebiet-mechernich-1"
       },
@@ -2429,14 +2437,6 @@
       {
         "title": "ドイツ・ユネスコ委員会：ラインラントの聖マルティンの伝統",
         "url": "https://www.unesco.de/staette/martinstradition-im-rheinland/"
-      },
-      {
-        "title": "LVRのラインラント方言辞典：Weckmann",
-        "url": "https://dat-portal.lvr.de/woerterbuch?page=275"
-      },
-      {
-        "title": "メヒャーニヒ市：コメルン野外博物館",
-        "url": "https://www.mechernich.de/tourismus-und-freizeit/erlebenswert/lvr-freilichtmuseum-kommern"
       }
     ],
     "related_articles": [
@@ -7213,6 +7213,26 @@
     "summary": "2026年のエッセン・モーターショーを、改造車・レースカー・旧車の展示とともに振り返ります。主催者が発表した2027年12月4〜12日の会期と、12月3日のプレビュー、入場券の確認先も紹介します。",
     "official_sources": [
       {
+        "title": "エッセン・モーターショー主催者：2026年の会場構成と開場時間",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-grosse-festival-der-automobilen-leidenschaft-2302"
+      },
+      {
+        "title": "エッセン見本市：公共交通でのアクセス",
+        "url": "https://www.messe-essen.de/besuchen/anreise"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2025年の開催報告",
+        "url": "https://www.essen-motorshow.de/press/press-texts/detail-ems/over-200000-visitors-celebrate-the-entire-world-of-automobiles-2193"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2026年の開催報告と2027年の日程",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-zehn-tage-im-zeichen-der-autoliebe-2330"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2026年の前売り料金の発表",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-festival-fuer-autofans-nimmt-fahrt-auf-2201"
+      },
+      {
         "title": "エッセン・モーターショー公式サイト：入場券",
         "url": "https://www.essen-motorshow.de/tickets/index-6.html"
       },
@@ -7231,26 +7251,6 @@
       {
         "title": "エッセン見本市：イベントカレンダー",
         "url": "https://www.messe-essen.de/en/events-calendar/detail/essen-motor-show"
-      },
-      {
-        "title": "エッセン・モーターショー主催者：2026年の開催報告と2027年の日程",
-        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-zehn-tage-im-zeichen-der-autoliebe-2330"
-      },
-      {
-        "title": "エッセン・モーターショー主催者：2026年の前売り料金の発表",
-        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-festival-fuer-autofans-nimmt-fahrt-auf-2201"
-      },
-      {
-        "title": "エッセン・モーターショー主催者：2026年の会場構成と開場時間",
-        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-grosse-festival-der-automobilen-leidenschaft-2302"
-      },
-      {
-        "title": "エッセン見本市：公共交通でのアクセス",
-        "url": "https://www.messe-essen.de/besuchen/anreise"
-      },
-      {
-        "title": "エッセン・モーターショー主催者：2025年の開催報告",
-        "url": "https://www.essen-motorshow.de/press/press-texts/detail-ems/over-200000-visitors-celebrate-the-entire-world-of-automobiles-2193"
       }
     ],
     "related_articles": [
@@ -9101,6 +9101,10 @@
     "official_url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/europaeische-woche-der-abfallvermeidung-vom-19-bis-zum-30-november",
     "official_sources": [
       {
+        "title": "GarageLab：デュッセルドルフのRepair Caféと次回案内",
+        "url": "https://garage-lab.de/repair-cafe-duesseldorf/"
+      },
+      {
         "title": "デュッセルドルフ市：欧州ごみ削減週間の市内プログラム（2026年11月12日）",
         "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/europaeische-woche-der-abfallvermeidung-vom-19-bis-zum-30-november"
       },
@@ -9123,10 +9127,6 @@
       {
         "title": "デュッセルドルフ市：中央図書館・市立図書館",
         "url": "https://www.duesseldorf.de/stadtbuechereien"
-      },
-      {
-        "title": "GarageLab：デュッセルドルフのRepair Caféと次回案内",
-        "url": "https://garage-lab.de/repair-cafe-duesseldorf/"
       }
     ],
     "disclaimer_type": "event",
@@ -9137,7 +9137,7 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（2026-11-21、デュッセルドルフ市・AWISTA・キャンペーン公式案内を照合）",
+      "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-06-26"
     },

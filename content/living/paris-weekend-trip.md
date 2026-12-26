@@ -8,9 +8,9 @@ summary: "パリを、セーヌ川、王権、革命、都市改造、多様な�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2027-03-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/paris-weekend-trip/"
 related_articles: ["brussels-weekend-trip","london-weekend-trip","strasbourg-weekend-trip"]
 official_sources:
@@ -36,6 +36,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 パリを1泊2日で訪れるなら、名所を詰め込むより、セーヌ川沿いを軸に歩くのがおすすめです。この記事では、川沿いからマレ地区、美術館へと進むルートを紹介します。王の時代、革命、19世紀の大改造が、今の美しい街並みをどうつくったかも、歩きながら説明します。
 
 ## 位置関係と基本ルート
+
+ルーヴル美術館は2026年12月31日は17時閉館です。2027年1月4日までは一部の会員などを除き日時予約が必要です。大みそかに午後の枠を取ったら、優先したい作品を一つ決め、セーヌ川の散歩は見学後に回しましょう。
+
+[ルーヴルの予約条件と例外](https://www.louvre.fr/en/reservations-required-from-19-december-2026-to-4-january-2027) · [開館時間と入館案内](https://www.louvre.fr/en/visit)
 
 ![Gare du Nord、Montmartre、Le Marais、Louvre、Seine川、Eiffel Towerの位置関係を示す観光案内図](/assets/images/living/paris-weekend-trip-guide-map-v2.webp "パリ中心部のエリア・公共交通ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 

@@ -9,9 +9,9 @@ summary: "アムステルダムを、運河、商業、市民の住まい、美�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
-last_verified: "2026-07-19"
-next_review: "2026-10-01"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/amsterdam-weekend-trip/"
 related_articles: ["berlin-weekend-trip", "strasbourg-weekend-trip", "cologne-city-guide"]
 official_sources:
@@ -37,6 +37,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 アムステルダムでは、中央駅を出るとすぐに運河と細長い家並みが始まります。この記事では、中央駅から運河地区、美術館地区、かつての庶民街へと歩く1泊2日のルートを紹介します。水と商業と市民の暮らしが、なぜこの景色をつくったのかも、建物や通りを見ながら説明します。
 
 ## 位置関係と基本ルート
+
+アムステルダム・ライトフェスティバルは2027年1月17日まで。通常は16時30分から23時まで点灯しますが、12月31日は21時に消灯します。大みそかに運河沿いを歩くなら、食事の前に作品を見ておくと、夕食が長引いても安心です。
+
+[ライトフェスティバルの点灯時間](https://amsterdamlightfestival.com/en/dates-hours) · [GVBの祝日ダイヤ](https://www.gvb.nl/feestdagen)
 
 ![Amsterdam Centraalから運河地区、Museumplein、Vondelparkを巡る観光案内図](/assets/images/living/amsterdam-weekend-trip-guide-map-v2.webp "アムステルダム1泊2日ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 

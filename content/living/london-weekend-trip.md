@@ -8,9 +8,9 @@ summary: "ロンドンを、王権、議会、帝国、公共文化、多民族�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2027-03-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/london-weekend-trip/"
 related_articles: ["brussels-weekend-trip","paris-weekend-trip","hamburg-weekend-trip"]
 official_sources:
@@ -34,6 +34,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ロンドンは広く、1泊2日ですべてを回るのは無理です。この記事では、ウェストミンスターからテムズ川の南岸、博物館、劇場街の2つの地域に絞ったルートを紹介します。王室と議会、帝国の歴史、無料で入れる博物館、多くの民族が暮らす街の今を、歩きながら見ていきます。
 
 ## 位置関係と基本ルート
+
+2026年12月31日から2027年1月2日まで、エリザベス線はウェスト・ドレイトンとレディングの間が運休します。レディング方面に宿泊する場合は、ロンドン中心部からホテルまでの帰りの経路を、実際に乗る日付で検索してください。深夜0時を過ぎて出発するなら翌日を選びます。
+
+[TfLの年末年始の運行案内](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel) · [地下鉄と鉄道の運休区間](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel/christmas-tube-and-rail-changes)
 
 ![St Pancras InternationalからBritish Museum、Covent Garden、Westminster、South Bankを結ぶ観光案内図](/assets/images/living/london-weekend-trip-guide-map-v2.webp "ロンドン中心部の徒歩・公共交通ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 

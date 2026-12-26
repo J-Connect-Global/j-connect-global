@@ -1,0 +1,233 @@
+// Start the static server separately. LIVE_ORIGIN=https://j-connect-global.com for production.
+// SHOTS=1 runs only the Japanese screenshot pass. No third-party or write requests.
+import { chromium } from '@playwright/test';
+
+const env = process.env;
+const origin = new URL(env.LIVE_ORIGIN || env.LOCAL_ORIGIN || 'http://127.0.0.1:' + (env.PORT || 4287)).origin;
+if (env.LIVE_ORIGIN && !origin.startsWith('https://')) throw Error('LIVE_ORIGIN must use HTTPS');
+const names = ['nrw','cologne','duesseldorf','bonn','aachen','muenster','dortmund','moenchengladbach'];
+const slugs = names.map((c,i) => i ? c+'-carnival-2026-27-guide' : 'nrw-carnival-2027');
+const counts = [7,5,5,4,4,4,4,4];
+const shots = !!env.SHOTS;
+const sizes = [[1440,960],[390,844]];
+const jobs = sizes.flatMap(([width,height]) => (shots ? ['ja'] : ['ja','en']).flatMap(lang =>
+  names.flatMap((city,i) => shots && width===390 && i!==2 ? [] : [{width,height,lang,city,i}])));
+const failures = [];
+let passed=0, lightboxes=0, pictures=0;
+const assert = (ok,msg) => { if (!ok) throw Error(msg); };
+
+async function theme(page,name) {
+  await page.evaluate(async name => {
+    document.documentElement.dataset.theme = name;
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  },name);
+}
+
+// Measure computed sRGB colours after compositing translucent backgrounds.
+function contrast() {
+  const ctx=document.createElement('canvas').getContext('2d',{willReadFrequently:true});
+  const cache=new Map();
+  function rgba(c) {
+    if (!cache.has(c)) {
+      ctx.clearRect(0,0,1,1); ctx.fillStyle=c; ctx.fillRect(0,0,1,1);
+      cache.set(c,Array.from(ctx.getImageData(0,0,1,1).data,x=>x/255));
+    }
+    return cache.get(c);
+  }
+  const mix=(fg,bg,a=fg[3]) => bg.map((v,i)=>fg[i]*a+v*(1-a));
+  const lum=c=>c.slice(0,3).reduce((s,v,i)=>s+[.2126,.7152,.0722][i]*(v<=.04045?v/12.92:((v+.055)/1.055)**2.4),.05);
+  const minima={}, bad=[];
+  for (const el of document.querySelectorAll('.ks-places .ks-point *')) {
+    if (!el.getClientRects().length || ![...el.childNodes].some(n=>n.nodeType===3 && n.data.trim())) continue;
+    const cs=getComputedStyle(el);
+    if (cs.visibility==='hidden') continue;
+    const kind=el.closest('button,.ks-read')?'button':el.closest('a')?'link':el.closest('.ks-meta b,time')?'date':el.closest('p')?'body':'label';
+    const layers=[];
+    for (let a=el;a;a=a.parentElement) layers.unshift(getComputedStyle(a));
+    let bg=[1,1,1], fg=rgba(cs.color);
+    for(const style of layers) bg=mix(rgba(style.backgroundColor),bg);
+    const x=lum(mix(fg,bg,fg[3]*Number(cs.opacity))), y=lum(bg);
+    const ratio=Math.max(x,y)/Math.min(x,y), size=parseFloat(cs.fontSize);
+    minima[kind]=Math.min(minima[kind]??21, +ratio.toFixed(2));
+    if(ratio < (size>=24 || (size>=18.67 && +cs.fontWeight>=700) ? 3 : 4.5))
+      bad.push([kind,el.textContent.trim().slice(0,25),+ratio.toFixed(2),cs.color,bg.map(v=>Math.round(255*v))]);
+  }
+  return {minima,bad:bad.slice(0,4),overflow:document.documentElement.scrollWidth-innerWidth};
+}
+
+async function shot(page,locator,key) {
+  await locator.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+  const raw=await locator.screenshot({type:'png',animations:'disabled',timeout:12000});
+  const jpeg=await page.evaluate(async data=>{
+    const im=new Image(); im.src='data:image/png;base64,'+data; await im.decode();
+    const c=document.createElement('canvas'), scale=Math.min(1,760/im.width);
+    c.width=Math.round(im.width*scale); c.height=Math.round(im.height*scale);
+    const ctx=c.getContext('2d'); ctx.imageSmoothingQuality='high'; ctx.drawImage(im,0,0,c.width,c.height);
+    return c.toDataURL('image/jpeg',.76).split(',')[1];
+  },raw.toString('base64'));
+  for(const chunk of jpeg.match(/.{1,2000}/g)) console.log('SHOT '+key+' '+chunk);
+  pictures++;
+}
+
+function extent(el) {
+  const pins=[...el.querySelectorAll('a[href^="#ks-"]')].map(a=>a.getBoundingClientRect());
+  let span=0;
+  for(const a of pins) for(const b of pins) span=Math.max(span,Math.hypot((a.left+a.right-b.left-b.right)/2,(a.top+a.bottom-b.top-b.bottom)/2));
+  if(span>1) return span;
+  const line=el.querySelector('svg .ks-line') || el.querySelector('svg');
+  const box=line.getBoundingClientRect();
+  return Math.hypot(box.width,box.height);
+}
+
+async function checkMap(map,expected,route) {
+  await map.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+  const data=await map.evaluate(el=>{
+    const pins=[...el.querySelectorAll('a[href^="#ks-"]')];
+    const hashes=pins.map(pin=>pin.getAttribute('href').slice(1));
+    const valid=pins.every((pin,i)=>document.getElementById(hashes[i])?.matches('.ks-places .ks-point') && pin.getBoundingClientRect().width>0);
+    const red=[...el.querySelectorAll('svg .ks-line')].some(path=>{
+      const cs=getComputedStyle(path), [r,g,b]=(cs.stroke.match(/\d+/g)||[]).map(Number);
+      return r>120 && r>g*1.35 && r>b*1.25 && +cs.opacity>0 && +cs.strokeOpacity>0 && parseFloat(cs.strokeWidth)>0 &&
+        cs.visibility!=='hidden' && path.getBoundingClientRect().width>0 && (!path.getTotalLength || path.getTotalLength()>0);
+    });
+    return {hashes,valid,red};
+  });
+  assert(data.valid && (!expected || new Set(data.hashes).size===expected && data.hashes.length===expected),'Pins '+JSON.stringify(data));
+  assert(!route || data.red,'Missing visible red route');
+  const initial=await map.evaluate(extent);
+  async function press(selector,done) {
+    await map.locator(selector).click();
+    let value;
+    for(let n=0;n<12;n++) {
+      await map.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+      value=await map.evaluate(extent);
+      if(done(value))break;
+    }
+    return value;
+  }
+  const zoom=await press('.ks-plus',v=>v>initial*1.02);
+  const reset=await press('.ks-home',v=>Math.abs(v-initial)<1.5);
+  assert(initial>0 && zoom>initial*1.02 && Math.abs(reset-initial)<1.5,'Zoom/reset '+[initial,zoom,reset].join('/'));
+  return data.hashes.length;
+}
+
+async function check(context,{width,lang,city,i}) {
+  const page=await context.newPage(), tag=[city,lang,width].join('-');
+  const base='/germany/'+lang+'/events/', path=base+slugs[i]+'/', hub=base+slugs[0]+'/';
+  const errors=[], metrics={tag,ratios:{},pins:[]};
+  const test=async (label,fn)=>{try {await fn();} catch(e){errors.push(label+' '+e.message.slice(0,320));}};
+  page.setDefaultTimeout(6000);
+  page.on('pageerror',e=>errors.push('JS '+e.message.slice(0,180)));
+  page.on('response',r=>{if(r.url().startsWith(origin+'/assets/') && r.status()>=400) errors.push('HTTP '+r.status()+' '+r.url());});
+  try {
+    const res=await page.goto(origin+path,{waitUntil:'domcontentloaded',timeout:30000});
+    assert(res?.status()===200 && new URL(page.url()).pathname===path,'HTTP '+res?.status()+' '+page.url());
+    await page.addStyleTag({content:'html {scroll-behavior:auto!important} *,*::before,*::after {transition:none!important;animation:none!important}'});
+    const maps=page.locator('.ks-panel .ks-map'), mapCount=await maps.count();
+    const cards=page.locator('.ks-places .ks-point'), gallery=page.locator('[data-article-gallery]');
+    if (shots) {
+      await theme(page,i?'light':'dark');
+      await page.evaluate(async () => {
+        await Promise.all([document.fonts.ready,...Array.from(document.querySelectorAll('.ks-places img,.ks-panel img'),im=>{
+          im.loading='eager'; return im.decode();
+        })]);
+      });
+      if(!i) {
+        await shot(page,page.locator('.ks-cities .ks-point').first(),'nrw-dark-card');
+        await theme(page,'light');
+      }
+      assert(mapCount>0,'Missing map');
+      for(let j=0;j<mapCount;j++) await shot(page,maps.nth(j),city+'-'+width+'-'+(j+1));
+    } else {
+      await test('Navigation',async()=>{
+        assert(await page.locator('html').getAttribute('lang')===lang,'Wrong language');
+        const canon=await page.locator('link[rel=canonical]').getAttribute('href');
+        assert(canon==='https://j-connect-global.com'+path,'Canonical '+canon);
+        assert(await cards.count()===counts[i],'Wrong number of cards');
+        assert(await page.locator('.ks-places .ks-links a[href^="https://www.google.com/maps"]').count()===counts[i],'Map links');
+        if (width===1440) {
+          const social=new URL(await page.locator('meta[property="og:image"]').getAttribute('content'));
+          assert(social.origin==='https://j-connect-global.com' && social.pathname.startsWith('/assets/'),'Social card off site');
+          const response=await context.request.get(origin+social.pathname,{maxRedirects:0,timeout:10000});
+          assert(response.ok() && response.headers()['content-type']?.includes('image/'),'Social card '+response.status());
+          await response.dispose();
+        }
+        if(!i) {
+          const links=await page.locator('.ks-cities a.ks-read').evaluateAll(as=>as.map(a=>a.pathname));
+          assert(links.length===7 && slugs.slice(1).every(s=>links.includes(base+s+'/')),'City links');
+          assert(await page.locator('.ks-cities .ks-photo:visible').count()===7,'City covers');
+          const filters=page.locator('.ks-filter button'), totals=[7,1,1,6,2,3,5,7,3];
+          assert(await filters.count()===totals.length,'Missing date filters');
+          for(const j of [1,2,3,4,5,6,7,8,0]) {
+            await filters.nth(j).click();
+            assert(await page.locator('.ks-cities .ks-point:visible').count()===totals[j],'Date '+j);
+          }
+        } else assert(await page.locator('a[href="'+hub+'"]').count()>0,'Missing return link');
+      });
+      await test('Map panels',async()=>{
+        assert(mapCount===((i===2||i===3)?2:1),'Map count '+mapCount);
+        assert(await page.locator('.ks-panel select').count()===0,'Unexpected selector');
+      });
+      for(let j=0;j<mapCount;j++) await test('Map '+(j+1),async()=>{
+        metrics.pins.push(await checkMap(maps.nth(j),j===0?counts[i]:i===3?2:0,!!i && !(i===3 && !j)));
+      });
+      for(const mode of ['dark','light']) await test(mode,async()=>{
+        await theme(page,mode);
+        const {minima,bad,overflow}=await page.evaluate(contrast);
+        metrics.ratios[mode]=minima;
+        assert(overflow<=1,'Overflow '+overflow+'px');
+        assert(minima.body && minima.date && minima.link && (i || minima.button),'Text missing '+JSON.stringify(minima));
+        assert(!bad.length,'Low contrast '+JSON.stringify(bad));
+      });
+      await test('Galleries',async()=>{
+        metrics.galleries=await gallery.count();
+        assert(metrics.galleries>0,'Missing gallery');
+        const selector='.cologne-gallery-previews a.article-inline-image-zoom';
+        for(const group of await gallery.all()) {
+          await group.scrollIntoViewIfNeeded();
+          await group.locator(selector).first().waitFor({state:'visible'});
+        }
+        const thumb=gallery.first().locator(selector).first(), box=page.locator('#jc-article-image-dialog[open]');
+        await thumb.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+        await thumb.click();
+        const opened=box.locator('.jc-article-lightbox-canvas img');
+        await opened.waitFor({state:'visible'});
+        assert(await opened.evaluate(async el=>{await el.decode();return el.src;})===await thumb.evaluate(a=>a.href),'Wrong lightbox image');
+        await page.keyboard.press('Escape');
+        await box.waitFor({state:'hidden'});
+        lightboxes++;
+      });
+      await test('Images',async()=>{
+        const result=await page.evaluate(async()=>{
+          const images=[...document.images].filter(el=>el.hasAttribute('src') || el.hasAttribute('srcset'));
+          for (const im of images) im.loading='eager';
+          await Promise.race([Promise.allSettled([document.fonts.ready,...images.map(im=>im.decode())]),new Promise(r=>setTimeout(r,12000))]);
+          const broken=images.filter(im=>!im.complete || !im.naturalWidth).map(im=>im.currentSrc||im.src).filter(s=>!s || s.startsWith(location.origin+'/') || s.startsWith('data:'));
+          return {count:images.length,broken,overflow:document.documentElement.scrollWidth-innerWidth};
+        });
+        metrics.images=result.count;
+        assert(result.count && !result.broken.length && result.overflow<=1,JSON.stringify(result));
+      });
+    }
+  } catch(e) {errors.push(e.message.slice(0,400));}
+  finally {await page.close().catch(()=>{});}
+  if(errors.length){failures.push(tag);console.error('FAIL',JSON.stringify({...metrics,errors}));}
+  else {passed++;if(!shots) console.log('OK',JSON.stringify(metrics));}
+}
+
+const browser=await chromium.launch({executablePath:env.JCONNECT_LOCAL_CHROMIUM || undefined});
+try {
+  await Promise.all(sizes.map(async ([width,height])=>{
+    const context=await browser.newContext({viewport:{width,height},isMobile:width<900,hasTouch:width<900,timezoneId:'Europe/Berlin',serviceWorkers:'block',reducedMotion:'reduce'});
+    await context.route('**/*',route=>{
+      const req=route.request(), url=new URL(req.url());
+      return url.origin===origin && req.method()==='GET' && !/^\/(?:api|cdn-cgi)\//.test(url.pathname)
+        ? route.continue() : route.abort('blockedbyclient');
+    });
+    const queue=jobs.filter(j=>j.width===width);
+    await Promise.all(Array.from({length:shots?1:2},async()=>{while(queue.length)await check(context,queue.shift());}));
+    await context.close();
+  }));
+} finally {await browser.close();}
+console.log(JSON.stringify({origin,cases:jobs.length,passed,failures,lightboxes,pictures}));
+if (failures.length || passed!==jobs.length || (!shots && lightboxes!==jobs.length)) process.exitCode=1;

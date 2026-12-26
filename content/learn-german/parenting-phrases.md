@@ -148,7 +148,7 @@ image_credit: "J-Connect"
 
 「どの健診の証明が必要ですか？」。返答で聞いたUの後の番号を、カードの欄と照らし合わせましょう。
 
-[連邦公衆衛生研究所（BIÖG）の黄色い健診手帳の案内](https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/das-gelbe-heft)
+[連邦公衆衛生研究所（BIÖG）の黄色い健診手帳の案内](https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/das-gelbe-heft/)
 
 ## 保育者と面談するときの質問
 

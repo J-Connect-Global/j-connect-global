@@ -2,7 +2,7 @@
   const body = document.querySelector('.article-body');
   if (!body) return;
   const en = document.documentElement.lang === 'en';
-  const mapPath = document.currentScript.dataset.guideMedia;
+  const { guideMedia: mapPath, guideMyMaps } = document.currentScript.dataset;
   const illustration = mapPath === 'travel-atlas' ? body.querySelector('.travel-atlas') : [...body.querySelectorAll('figure img')].find(img => img.getAttribute('src') === mapPath)?.closest('figure');
   let stops = [...body.querySelectorAll('a.article-heading-map')].map(link => ({
     name: document.getElementById(link.getAttribute('aria-describedby'))?.textContent.trim(),
@@ -46,17 +46,20 @@
     const external = make('a', '', links, en ? 'Open in Google Maps' : 'Google マップで開く');
     external.target = '_blank';
     external.rel = 'noopener noreferrer';
+    function showMap(url, title) {
+      const frame = document.createElement('iframe');
+      frame.title = title;
+      frame.referrerPolicy = 'no-referrer';
+      frame.allowFullscreen = true;
+      frame.src = url.href;
+      frameBox.replaceChildren(frame);
+    }
     function loadStop() {
       const stop = stops[choose.selectedIndex];
       external.href = stop.href;
-      const frame = document.createElement('iframe');
-      frame.title = stop.name + ' · Google Maps';
-      frame.referrerPolicy = 'no-referrer';
-      frame.allowFullscreen = true;
       const url = new URL('https://www.google.com/maps');
       url.search = new URLSearchParams({ q: stop.query, hl: en ? 'en' : 'ja', z: '16', output: 'embed' });
-      frame.src = url.href;
-      frameBox.replaceChildren(frame);
+      showMap(url, stop.name + ' · Google Maps');
     }
     choose.addEventListener('change', loadStop);
     const titles = en ? ['Illustrated map', 'Google Maps'] : ['イラストマップ', 'Google マップ'];
@@ -115,6 +118,20 @@
       external.href = stops[0].href;
       panels[1].insertBefore(links, frameBox);
       bar.prepend(tabs[1]);
+    }
+    if (guideMyMaps) {
+      const overview = new URL('https://www.google.com/maps/d/embed');
+      overview.search = new URLSearchParams({ mid: guideMyMaps, hl: en ? 'en' : 'ja' });
+      const viewer = new URL('https://www.google.com/maps/d/viewer');
+      viewer.search = overview.search;
+      const overviewLink = make('a', '', links, en ? 'Open all stops in Google My Maps' : 'Google マイマップで全地点を開く');
+      overviewLink.href = viewer.href;
+      overviewLink.target = '_blank';
+      overviewLink.rel = 'noopener noreferrer';
+      const overviewButton = make('button', '', links, en ? 'Show all stops on the map' : '全地点を地図で表示');
+      overviewButton.type = 'button';
+      overviewButton.addEventListener('click', () => showMap(overview, overviewLink.textContent));
+      links.prepend(overviewButton, overviewLink);
     }
     activate(cologneWalk ? 1 : 0);
   }

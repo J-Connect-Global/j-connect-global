@@ -8225,14 +8225,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial (operators’ official hours and prices, NRW school calendar; 26 Dec closing time unconfirmed)",
-      "last_reviewed_at": "2026-12-22",
-      "next_review_due": "2026-12-24"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-05"
     },
     "title": "NRWのアイスリンク2026/27｜デュッセルドルフ・ケルン・エッセンの期間と料金",
     "category": "遊び・スポーツ・家族",
-    "summary": "3会場で12月25日に滑れるのはデュッセルドルフだけ。2027年元日は3会場とも営業予定（デュッセルドルフは13〜19時）。祝日の営業時間、子ども料金、家族4人の貸し靴込みの総額を比べます。",
+    "summary": "大みそかに滑れるのはデュッセルドルフとケルン。元日は3会場が営業予定です。冬休みの滑走時間と、子どもを含む家族4人の貸し靴込み料金を比べます。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-26",
     "tags": [
       "スケート",
       "家族向け",
@@ -8243,7 +8243,7 @@
       "2026年12月",
       "2027年1月"
     ],
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "cologne-christmas-markets-2026-guide",
@@ -8323,7 +8323,7 @@
     "image_alt": "冬の街の屋外スケートリンクで家族が滑る様子",
     "image_caption": "AI生成の編集イメージ。実際の会場・人物を撮影したものではありません。",
     "image_credit": "J-Connect編集部（AI生成画像）",
-    "next_review": "2026-12-24"
+    "next_review": "2027-01-05"
   },
   {
     "slug": "munich-christmas-markets-2026-guide",

@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-12-26"
 last_verified: "2026-11-29"
 canonical_url: "/germany/ja/events/columns/german-christmas-dinner/"
 official_url: "https://www.stiftshof-ramrath.de/kontakt-bestellung/"
@@ -80,6 +80,8 @@ Kerrygoldの公式レシピは4人分でもも肉4本。キャベツと団子も
 ロマースキルヒェンの農場直売店 Der Gänsepeter（Kölner Straße 2, 41569 Rommerskirchen/Ramrath）は、部位を選んで注文できます。2026/27年秋冬の直売価格表でガチョウのもも肉は**1kgあたり48ユーロ**。1本の値段ではありません。たとえば合計800gなら肉代は38.40ユーロです。通常の土曜営業は9〜13時。2026年12月23日（水）のクリスマス販売は事前予約分の受け取り専用で、時間は10〜17時です。予約は農場からの確認を受けて成立します。もも肉の重さと受取時間を返信で確かめてください。
 
 予約するときは「Ich möchte zwei Gänsekeulen vorbestellen. Wie viel wiegen sie ungefähr, und wann kann ich sie abholen?」（ガチョウのもも肉を2本予約したいです。重さはどのくらいで、いつ受け取れますか？）。直売店の[予約フォーム](https://www.stiftshof-ramrath.de/kontakt-bestellung/)で受取希望日を伝えられます。スーパーで選ぶ場合も冷蔵・冷凍と、100g表示か1kg表示かを確かめてください。
+
+12月23日の予約品受け取りは2026年の実績です。次の年の注文を考えるなら、価格表の年度と受取日を確認してから予約してください。受け取れる日が食事に間に合わない場合は、家にある野菜とチーズでラクレットにする方法もあります。
 
 ## 肉を使わず、野菜とチーズのラクレットにする
 

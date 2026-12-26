@@ -90,6 +90,8 @@ image_credit: "Ampelseite / CC BY-SA 4.0 / Wikimedia Commons"
 
 掲載写真は過去の警報表示や機器の資料写真です。実際の災害発生を伝えるものでも、2026年の訓練当日の写真でもありません。今後の評価は、発表時期と対象を確かめながら[連邦当局の公式情報](https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html)で追うことができます。
 
+訓練の通知を教材にするなら、[ドイツ語ニュースの読み方](/germany/ja/learn-german/german-news-reading-guide/)を使って、地名、対象時刻、行動を促す動詞の順に印を付けてみてください。
+
 ## 写真の出典
 
 - 主画像：[ドイツの屋外に設置された電子サイレン](https://commons.wikimedia.org/wiki/File:Elektronische_Sirene_H%C3%B6rmann_ECL_400_Grafing-Bahnhof.jpg) — Ampelseite / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。

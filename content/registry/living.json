@@ -10373,7 +10373,7 @@
     "status": "published",
     "published_at": "2026-11-29",
     "updated_at": "2026-12-26",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/germany-year-end-sale-shopping/",
     "tags": [
       "年末セール",
@@ -10402,9 +10402,9 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-20"
+      "reviewed_by": "J-Connect編集部（AI補助、REWE・dmの年末年始の店舗別営業時間と在庫確認手順を再照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-02"
     },
     "official_sources": [
       {

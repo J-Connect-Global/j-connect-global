@@ -8,8 +8,8 @@ published: true
 status: "published"
 published_at: "2026-11-29"
 updated_at: "2026-12-26"
-last_verified: "2026-12-15"
-next_review: "2026-12-20"
+last_verified: "2026-12-26"
+next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/germany-year-end-sale-shopping/"
 article_standard: "2026-11"
 tags: ["年末セール", "ドイツのスーパー", "ALDI SÜD", "REWE", "Lidl", "特売"]
@@ -135,7 +135,9 @@ NRWでは平日に当たるクリスマスイブの一般小売店の営業は�
 
 遠出をする日は[NRWのクリスマス休暇中の営業案内](/germany/ja/living/nrw-christmas-opening-hours-2026/)と[冬のアウトレット3施設の営業日](/germany/ja/living/nrw-winter-outlet-shopping/)も確認できます。
 
-12月31日に買い足すなら、REWEのOberbilker Allee 55支店は7〜18時の特別営業、元日は休業です（12月26日に支店ページで確認）。ALDI SÜDはNRWの一般店舗を16時までと案内しています。夜に買いたいものがあるときは、両方の店に同じ時間に行けると思わず、支店ページの「Sonderöffnung」を開いてから出発しましょう。
+12月31日はデュッセルドルフ市内でも、REWEのKönigsallee 60店は7〜16時、Oberbilker Allee 55店は7〜18時です。たとえば17時に買い足すなら後者です。元日は両店とも休業。出発前に店舗の住所と「Sonderöffnung」（特別営業時間）を照らし合わせましょう。
+
+[REWE Königsallee 60店の特別営業時間](https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/)
 
 ## 手順｜支店のチラシからレシートまで
 

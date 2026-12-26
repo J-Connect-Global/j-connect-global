@@ -32,6 +32,8 @@ official_sources:
 
 この記事は、ドイツの役所サイト、友人の経験、SNS、AIが違う答えを示すとき、どれを信じればよいか迷う人向けです。情報源ごとの役割と限界を分け、在留、保険、賃貸、学校など生活に影響する判断を安全に進める方法を説明します。読み終えると、情報を増やし続けるのではなく、不明点を明確にして次の窓口へ進めます。
 
+練習には[連邦政府の9月の変更一覧](https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-september-2026-2450158)から一項目を選び、[ドイツ語ニュースの読み方](/germany/ja/learn-german/german-news-reading-guide/)に沿って、発表日と実際に変わる日を別々に抜き出してみましょう。
+
 ## 情報源は競争相手ではない
 
 | 情報源 | 得意なこと | 苦手なこと |

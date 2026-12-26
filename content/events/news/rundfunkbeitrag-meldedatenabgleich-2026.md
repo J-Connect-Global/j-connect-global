@@ -126,6 +126,8 @@ image_credit: "AI-generated editorial image / J-Connect Global"
 
 あります。過去の照合後に個人データや解約済みの登録情報が削除されている場合など、再び確認の手紙が届く可能性があると公式FAQは説明しています。今回の手紙にも回答してください。
 
+同居人がすでに支払っているなら、[放送負担金の世帯別手続き](/germany/ja/living/rundfunkbeitrag-guide/)を開き、届いた手紙の照会番号と同居人の支払番号を別々に控えてください。
+
 ## 公式情報
 
 - [放送負担金事務局：2026年の全国住民データ照合に関する発表（2026年11月5日）](https://www.rundfunkbeitrag.de/presse-und-aktuelles/presse/beitragsservice-startet-bundesweiten-meldedatenabgleich-2026)

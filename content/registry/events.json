@@ -9231,6 +9231,10 @@
     "official_url": "https://www.feuerwehrverband.de/zehn-tipps-des-deutschen-feuerwehrverbandes-fuer-ein-sicheres-weihnachtsfest/",
     "official_sources": [
       {
+        "title": "EU公式 Your Europe：CE表示と製造者の責任",
+        "url": "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/indexamp_en.htm"
+      },
+      {
         "title": "ドイツ消防協会：クリスマスの安全対策（2025年12月17日）",
         "url": "https://www.feuerwehrverband.de/zehn-tipps-des-deutschen-feuerwehrverbandes-fuer-ein-sicheres-weihnachtsfest/"
       },
@@ -9245,10 +9249,6 @@
       {
         "title": "ミュンスター市消防局：クリスマスの防火対策",
         "url": "https://www.stadt-muenster.de/feuerwehr/berufsfeuerwehr/vorbeugender-brandschutz/tipps-fuer-ein-sicheres-weihnachtsfest"
-      },
-      {
-        "title": "EU公式 Your Europe：CE表示と製造者の責任",
-        "url": "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/indexamp_en.htm"
       }
     ],
     "disclaimer_type": "event",

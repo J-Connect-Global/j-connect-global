@@ -96,6 +96,8 @@ related_articles: ["eu-ai-act-transparency-august-2026", "mobile-phone-sim-germa
 
 店舗への連絡に不安がある場合は、[買い物・返品で使う表現](/germany/ja/learn-german/shopping-phrases/)を参照し、製品名、購入日、故障内容、希望する解決を短く伝えてください。
 
+修理を依頼するなら、[欧州委員会の修理指令の解説](https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en)で製品の種類を調べる前に、型番ラベルの写真と購入時の明細を用意しましょう。修理窓口にも同じ情報を伝えられます。
+
 ## まとめ
 
 新制度は、修理を選びやすくするための情報と権利を整えますが、すべてを無料で直す制度ではありません。まず販売店への法定請求か、メーカーへの保証外修理かを分け、型番、購入日、故障原因、見積り、データ保護を確認します。修理と買替えは、今日の価格だけでなく、修理後の使用年数と製品全体の負担で比べてください。

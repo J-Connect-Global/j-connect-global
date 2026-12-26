@@ -1,6 +1,6 @@
 {
   "ドイツのインフレ率は2026年7月2.8％｜自分の家計との比べ方 | J-Connect Germany": "Germany’s July 2026 inflation rate was 2.8%. How does your household compare? | J-Connect Germany",
-  "ドイツの2026年7月消費者物価指数は前年同月比2.8％、前月比0.8％の暫定値。全国平均と各家庭の負担が違う理由、食費・エネルギー・固定費を自分の家計で確かめる方法を解説します。": "Provisional figures put German consumer prices 2.8% higher than a year earlier and 0.8% above June. Use your receipts and bills to see how changes in food, energy and fixed costs compare with the national figure.",
+  "ドイツの2026年7月消費者物価指数は前年同月比2.8％、前月比0.8％で、確報も暫定値と一致しました。全国平均と各家庭の負担が違う理由、食費・エネルギー・固定費を自分の家計で確かめる方法を解説します。": "Provisional figures put German consumer prices 2.8% higher than a year earlier and 0.8% above June. Use your receipts and bills to see how changes in food, energy and fixed costs compare with the national figure.",
   "ドイツの家庭で食料品のレシートと光熱費を確認する日本人の夫婦": "A Japanese couple in Germany checking their grocery receipts and utility bills",
   "ドイツ物価": "German inflation rates",
   "インフレ": "Inflation",
@@ -76,5 +76,7 @@
   "連邦統計局の消費者物価指数": "Destatis consumer price index",
   "と": " with the ",
   "8月の家計への影響": "August household breakdown",
-  "を比べるときは、両方とも前年同月比にそろえましょう。7月から8月に店頭価格が何％動いたかは、前月比で読み取ります。": " using annual rates for both. To track the change from July to August, use the monthly rate."
+  "を比べるときは、両方とも前年同月比にそろえましょう。7月から8月に店頭価格が何％動いたかは、前月比で読み取ります。": " using annual rates for both. To track the change from July to August, use the monthly rate.",
+  "連邦統計局の確報でも、7月の物価は前年同月比で2.8％、6月比で0.8％上昇しました。例えば、前年7月に100ユーロだった買い物と、直前の6月に100ユーロだった買い物では、比べる出発点が異なります。レシートを比べるときは購入月と内容量をそろえてください。": "The final release confirmed a rise of 2.8% from July 2025 and 0.8% from June 2026. A €100 basket in July last year and a €100 basket last June have different starting dates. When checking receipts, match both the comparison month and the package size.",
+  "連邦統計局の7月の確報": "Destatis final July figures"
 }

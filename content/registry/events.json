@@ -7198,7 +7198,7 @@
     "content_type": "event",
     "category": "遊び・スポーツ・家族",
     "title": "エッセン・モーターショー2026｜改造車、レースカー、旧車がそろうドイツの車好きの祭典",
-    "summary": "2026年11月28日〜12月6日（11月27日はプレビューデー）、エッセン見本市会場で開かれるエッセン・モーターショーを紹介。改造車やレースカー、旧車の展示の見どころ、ドイツの車文化との関係、開場時間と入場券を整理します。",
+    "summary": "2026年のエッセン・モーターショーを、改造車・レースカー・旧車の展示とともに振り返ります。主催者が発表した2027年12月4〜12日の会期と、12月3日のプレビュー、入場券の確認先も紹介します。",
     "official_sources": [
       {
         "title": "エッセン・モーターショー公式サイト：入場券",
@@ -7219,6 +7219,14 @@
       {
         "title": "エッセン見本市：イベントカレンダー",
         "url": "https://www.messe-essen.de/en/events-calendar/detail/essen-motor-show"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2026年の開催報告と2027年の日程",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-zehn-tage-im-zeichen-der-autoliebe-2330"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2026年の前売り料金の発表",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-festival-fuer-autofans-nimmt-fahrt-auf-2201"
       }
     ],
     "related_articles": [
@@ -7243,7 +7251,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-10-30",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-10-30",
     "canonical_url": "/germany/ja/events/essen-motor-show-2026-guide/",
     "official_url": "https://www.essen-motorshow.de/",
@@ -9041,13 +9049,13 @@
     "title": "デュッセルドルフの欧州ごみ削減週間2026｜日程・会場・Repair Café・図書館展示",
     "slug": "duesseldorf-european-week-waste-reduction-2026",
     "category": "地域イベント",
-    "summary": "2026年11月19〜30日にデュッセルドルフで行われるごみ削減週間の催しを、日付・会場・参加条件で整理。Südparkの体験ブース、プラスチック削減の講演、リサイクルクイズ、KAP1のRepair Caféと図書館展示を紹介します。",
+    "summary": "デュッセルドルフの欧州ごみ削減週間2026の開催案内を記録し、KAP1のRepair Café、図書館展示、体験ブースを紹介。現在参加できる修理カフェは主催者の日程から探せます。",
     "url": "/germany/ja/events/duesseldorf-european-week-waste-reduction-2026/",
     "markdown_path": "/content/events/duesseldorf-european-week-waste-reduction-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-11-21",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-11-21",
     "tags": [
       "デュッセルドルフ",
@@ -9091,6 +9099,10 @@
       {
         "title": "デュッセルドルフ市：中央図書館・市立図書館",
         "url": "https://www.duesseldorf.de/stadtbuechereien"
+      },
+      {
+        "title": "GarageLab：デュッセルドルフのRepair Caféと次回案内",
+        "url": "https://garage-lab.de/repair-cafe-duesseldorf/"
       }
     ],
     "disclaimer_type": "event",

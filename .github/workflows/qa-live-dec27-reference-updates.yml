@@ -1,0 +1,108 @@
+name: December reference updates production verification
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-dec27-reference-updates.yml'
+permissions:
+  contents: read
+jobs:
+  verify-production:
+    if: github.head_ref == 'qa/live-dec27-reference-updates'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Verify published article changes
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const expected = "4f0122d3abc41f9fb11c98e9dcb36593cf439f0b";
+          const doctorSummary = 'Find the right doctor in Germany, book an appointment and check what to bring. Learn when to call 116117 or 112.';
+          const courseURL = 'https://bamf-navi.bamf.de/de/Themen/Integrationskurse/';
+          const federalPDF = "https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline=";
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(), { cache: 'no-store' });
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          }
+          
+          let deployed;
+          for (let attempt = 0; attempt < 110; attempt++) {
+            deployed = await manifest();
+            if (deployed === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 5000));
+          }
+          assert.equal(deployed, expected, 'Production SHA');
+          
+          const browser = await chromium.launch();
+          const failures = [];
+          let passed = 0;
+          const routes = [["L035","en","/germany/en/living/doctor-appointment-germany/"],["L072","ja","/germany/ja/living/eu-blue-card-germany/"],["L072","en","/germany/en/living/eu-blue-card-germany/"],["G024","ja","/germany/ja/learn-german/vhs-german-course-guide/"],["G024","en","/germany/en/learn-german/vhs-german-course-guide/"]];
+          
+          async function check(id, lang, route, width) {
+            const page = await browser.newPage({ viewport: { width, height: 900 } });
+            try {
+              const response = await page.goto(origin + route + '?qa=' + expected.slice(0,7), { waitUntil: 'domcontentloaded', timeout: 25000 });
+              assert.equal(response.status(), 200);
+              assert.equal(await page.locator('html').getAttribute('lang'), lang);
+              const article = page.locator('.article-body');
+              assert.ok(await article.isVisible());
+              if (id === 'L035') {
+                assert.equal(await page.locator('meta[name=description]').getAttribute('content'), doctorSummary);
+                assert.notEqual(await page.locator('body').textContent(), null);
+                const old = await page.locator('body').getByText(/all in Japanese/i).count();
+                assert.equal(old, 0);
+              }
+              if (id === 'L072') {
+                const match = lang === 'ja'
+                  ? ['5万3,100ユーロ以上', '4万8,108.60ユーロ以上']
+                  : ['€53,100 or more', '€48,108.60 or more'];
+                for (const salary of match) assert.equal(await article.locator('table').getByText(salary, { exact: true }).count(), 1);
+                const notice = page.locator('a[href="' + federalPDF + '"]');
+                assert.ok(await notice.count() >= 1);
+              }
+              if (id === 'G024') {
+                const notice = article.locator('a[href="' + courseURL + '"]');
+                assert.equal(await notice.count(), 1);
+                const paragraph = article.locator('p').filter({ has: notice });
+                const guidance = await paragraph.textContent();
+                assert.match(guidance, lang === 'ja' ? /郵便番号/ : /postcode|postal code/i);
+              }
+              console.log('PASS', id, lang, width);
+              passed++;
+            } catch (error) {
+              failures.push(id + ' ' + lang + ' ' + width + ': ' + error.message);
+              console.error(failures.at(-1));
+            } finally {
+              await page.close();
+            }
+          }
+          
+          try {
+            const cases = routes.flatMap(route => [390,1440].map(width => [...route,width]));
+            for (let i=0; i<cases.length; i+=3) await Promise.all(cases.slice(i,i+3).map(args => check(...args)));
+            const response = await fetch(origin + '/assets/data/search-index-en.json?qa=' + expected);
+            assert.equal(response.status, 200);
+            const index = await response.json();
+            const candidates = index.filter(entry => entry.url === '/germany/en/living/doctor-appointment-germany/');
+            assert.equal(candidates.length, 1);
+            assert.equal(candidates[0].description,doctorSummary);
+            assert.equal(await manifest(), expected, 'Production SHA after checks');
+            console.log(passed + '/' + cases.length + ' production scenarios passed.');
+            assert.deepEqual(failures, []);
+          } finally {
+            await browser.close();
+          }
+          JS

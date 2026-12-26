@@ -15,15 +15,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - name: Install pinned Chromium dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
       - name: Check schedules, links and images on both production pages
         run: |
           node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
           const origin = 'https://j-connect-global.com';
-          const expected = '321837712e3ae793e5a9c1ac67b48ff8c6f95e4d';
+          const expected = '0f5eb834ca094832d5b03868ef895383167700fb';
           const resource = async path => {
             const url = new URL(path, origin);
             url.searchParams.set('qa', Date.now());
@@ -63,6 +71,32 @@ jobs:
             assert((await (await resource(feature)).text()).includes('og:title'));
             results.push({lang, schedule:true, feature:true, images:2});
           }
+          const browser = await chromium.launch();
+          const screens = [];
+          try {
+            for (const lang of ['ja','en']) for (const width of [390,768,1440]) {
+              const page = await browser.newPage({viewport:{width,height:900}});
+              const errors = [], maps = [];
+              page.on('pageerror', e => errors.push(e.message));
+              page.on('request', request => {
+                const url = new URL(request.url());
+                if (url.hostname === 'maps.google.com' || url.hostname === 'maps.googleapis.com' ||
+                    url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) maps.push(url.href);
+              });
+              try {
+                const response = await page.goto(origin + '/germany/' + lang + '/events/germany-events-2027/',
+                  {waitUntil:'domcontentloaded',timeout:30000});
+                assert.equal(response.status(),200);
+                const hero = page.locator('.article-hero-image');
+                assert((await hero.evaluate(async img => {await img.decode(); return img.naturalWidth;})) > 0);
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth));
+                assert.deepEqual(errors,[]);
+                assert.deepEqual(maps,[]);
+                screens.push({lang,width});
+              } finally { await page.close(); }
+            }
+          } finally { await browser.close(); }
+          assert.equal(screens.length,6);
           assert.equal(await manifest(), expected);
-          console.log(JSON.stringify({deployment: deployed, results}));
+          console.log(JSON.stringify({deployment: deployed, results, screens}));
           JS

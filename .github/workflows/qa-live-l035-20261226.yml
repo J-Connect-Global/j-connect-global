@@ -1,0 +1,86 @@
+name: Live editorial article checks
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-l035-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-l035:
+    if: github.head_ref == 'qa/live-l035-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Check both production languages on three screen widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache:'no-store', signal:AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          };
+          const deployed = await manifest();
+          assert.match(deployed, /^[a-f0-9]{40}$/);
+          const browser = await chromium.launch();
+          const cases = [];
+          try {
+            for (const lang of ['ja', 'en']) {
+              const path = '/germany/' + lang + '/living/doctor-appointment-germany/';
+              const local = await readFile('.' + path + 'index.html', 'utf8');
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                try {
+                  const response = await page.goto(origin + path + '?qa=' + Date.now(),
+                    {waitUntil:'domcontentloaded', timeout:30000});
+                  assert.equal(response.status(), 200);
+                  assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), origin + path);
+                  const text = await page.evaluate(local => {
+                    const expected = new DOMParser().parseFromString(local, 'text/html').querySelector('.article-body');
+                    const actual = document.querySelector('.article-body');
+                    const norm = node => node?.textContent?.replace(/\s+/gu, ' ').trim();
+                    const paragraphs = [...expected.querySelectorAll('p')].map(norm).filter(p => p.length >= 24);
+                    const rendered = norm(actual);
+                    return {total:paragraphs.length, matches:paragraphs.filter(p => rendered.includes(p)).length};
+                  },local);
+                  assert(text.total > 8);
+                  assert.equal(text.matches, text.total, 'Article paragraphs differ from the committed version');
+                  const phrase = lang === 'ja' ? '紙の代替証明を発行できるか' : 'ask the insurer for a paper certificate';
+                  assert((await page.locator('.article-body').innerText()).includes(phrase));
+                  assert((await page.locator('a[href="https://www.kbv.de/praxis/praxisfuehrung/egk"]').count()) >= 1);
+                  const image = page.locator('.article-body img').filter({visible:true}).first();
+                  assert(await image.evaluate(async element => {
+                    element.loading='eager';
+                    await element.decode();
+                    return element.naturalWidth > 0 && Boolean(element.alt.trim());
+                  }));
+                  assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
+                  cases.push({lang,width,paragraphs:text.matches});
+                } finally { await page.context().close(); }
+              }
+            }
+          } finally { await browser.close(); }
+          assert.equal(await manifest(), deployed, 'Deployment changed during verification');
+          assert.equal(cases.length, 6);
+          console.log(JSON.stringify({deployment:deployed, cases, passed:cases.length}));
+          JS
